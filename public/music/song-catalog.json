@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 114,
+  "nextNumber": 119,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -1421,6 +1421,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "113 One More Look - MapKAI - Basic Programmes and Qualifications - Mastery Learning"
+    },
+    {
+      "id": "b5c11e01-7743-439d-872e-d688392db52c",
+      "number": 114,
+      "numberLabel": "114",
+      "songName": "When the Timer Rings",
+      "subjectName": "Basic programmes and qualifications",
+      "canonicalSubjectName": "Basic programmes and qualifications",
+      "conceptName": "Transfer of Learning",
+      "createdAt": "2026-12-05T06:10:54.172Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "114 When the Timer Rings - MapKAI - Basic programmes and qualifications - Transfer of Learning"
+    },
+    {
+      "id": "908b1585-885a-4696-bbd0-c4675d7a136e",
+      "number": 115,
+      "numberLabel": "115",
+      "songName": "Eight Centimeters",
+      "subjectName": "Personal skills and development",
+      "canonicalSubjectName": "Personal skills and development",
+      "conceptName": "Deliberate practice",
+      "createdAt": "2026-12-05T06:10:54.172Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "115 Eight Centimeters - MapKAI - Personal skills and development - Deliberate practice"
+    },
+    {
+      "id": "d6673b11-0c59-4a72-8da1-d4667599cccd",
+      "number": 116,
+      "numberLabel": "116",
+      "songName": "Stay Open",
+      "subjectName": "Handicrafts",
+      "canonicalSubjectName": "Handicrafts",
+      "conceptName": "Iterative craftsmanship",
+      "createdAt": "2026-12-05T06:10:54.172Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "116 Stay Open - MapKAI - Handicrafts - Iterative craftsmanship"
+    },
+    {
+      "id": "bd331414-31a6-482c-8ad1-01ff3d9683d9",
+      "number": 117,
+      "numberLabel": "117",
+      "songName": "Leave It Yellow",
+      "subjectName": "Management and administration",
+      "canonicalSubjectName": "Management and administration",
+      "conceptName": "Psychological safety",
+      "createdAt": "2026-12-05T06:10:54.172Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "117 Leave It Yellow - MapKAI - Management and administration - Psychological safety"
+    },
+    {
+      "id": "b192885c-5e2e-4148-a70f-65c707d95c1c",
+      "number": 118,
+      "numberLabel": "118",
+      "songName": "Two Lines",
+      "subjectName": "Natural environments and wildlife",
+      "canonicalSubjectName": "Natural environments and wildlife",
+      "conceptName": "Habitat fragmentation",
+      "createdAt": "2026-12-05T06:10:54.172Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "118 Two Lines - MapKAI - Natural environments and wildlife - Habitat fragmentation"
     }
   ]
 }

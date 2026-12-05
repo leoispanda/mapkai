@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.379";
+const appVersion = "0.1.380";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15910,7 +15910,12 @@ function renderConceptFableModule(fable) {
 const storyThemeSongIds = {
   "0011-prerequisite-structure": "7fc66d32-03e6-41e8-bd72-044582308385",
   "0211-framing": "bf2cc9c5-407a-4bbd-81c0-b051c09ebd3a",
-  "0011-mastery-learning": "f4446f54-73d1-4fda-bb98-6d5d5ffbad07"
+  "0011-mastery-learning": "f4446f54-73d1-4fda-bb98-6d5d5ffbad07",
+  "0011-transfer-of-learning": "b5c11e01-7743-439d-872e-d688392db52c",
+  "0031-deliberate-practice": "908b1585-885a-4696-bbd0-c4675d7a136e",
+  "0214-iterative-craftsmanship": "d6673b11-0c59-4a72-8da1-d4667599cccd",
+  "0413-psychological-safety": "bd331414-31a6-482c-8ad1-01ff3d9683d9",
+  "0522-habitat-fragmentation": "b192885c-5e2e-4148-a70f-65c707d95c1c"
 };
 
 function renderStoryThemeSong(fable) {
@@ -18881,6 +18886,27 @@ const categoryGroupSongEditions = {
         "zh": "基础课程与资格",
         "en": "Basic Programmes and Qualifications"
       }
+    },
+    {
+      "id": "b5c11e01-7743-439d-872e-d688392db52c",
+      "title": "114 When the Timer Rings - MapKAI - Basic programmes and qualifications - Transfer of Learning",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《计时器响了以后》创作。烘焙师换了厨房：旧经验需要随环境调整。",
+        "en": "A story-theme song for After the Timer Rang. Carry reasons and notice changed conditions rather than repeat a timetable."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "基础课程与资格",
+        "en": "Basic programmes and qualifications"
+      }
     }
   ],
   "002": [
@@ -18922,6 +18948,27 @@ const categoryGroupSongEditions = {
       "style": {
         "zh": "原版 · 内容待听审",
         "en": "Original · Content review pending"
+      },
+      "subjectLabel": {
+        "zh": "个人技能与发展",
+        "en": "Personal skills and development"
+      }
+    },
+    {
+      "id": "908b1585-885a-4696-bbd0-c4675d7a136e",
+      "title": "115 Eight Centimeters - MapKAI - Personal skills and development - Deliberate practice",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《最后八厘米》创作。裁缝练最后八厘米：把时间用在真正需要改进的地方。",
+        "en": "A story-theme song for The Last Eight Centimeters. Improvement comes from seeing and correcting a specific weak part, with feedback and rest."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
       },
       "subjectLabel": {
         "zh": "个人技能与发展",
@@ -18995,6 +19042,73 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "视听技术与媒体制作",
         "en": "Audio-visual techniques and media production"
+      }
+    },
+    {
+      "id": "d6673b11-0c59-4a72-8da1-d4667599cccd",
+      "title": "116 Stay Open - MapKAI - Handicrafts - Iterative craftsmanship",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《摊开以后还会合上的书》创作。一本在膝上合拢的书：让真实使用留下的痕迹指导修改。",
+        "en": "A story-theme song for The Book That Would Not Stay Open. Use reveals things a bench test misses; each revision follows a specific mark."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "手工艺",
+        "en": "Handicrafts"
+      }
+    }
+  ],
+  "041": [
+    {
+      "id": "bd331414-31a6-482c-8ad1-01ff3d9683d9",
+      "title": "117 Leave It Yellow - MapKAI - Management and administration - Psychological safety",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《黄色格先别清掉》创作。黄色待核实格：疑问可以先提出，答案仍要查证。",
+        "en": "A story-theme song for Leave the Yellow Cell Until It Is Checked. An unresolved question can be visible and welcome while a final answer still needs checking."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "管理与行政",
+        "en": "Management and administration"
+      }
+    }
+  ],
+  "052": [
+    {
+      "id": "b192885c-5e2e-4148-a70f-65c707d95c1c",
+      "title": "118 Two Lines - MapKAI - Natural environments and wildlife - Habitat fragmentation",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《通道照样铺，花带换了位置》创作。花园的通道与花带：总面积相同，连接方式可能不同。",
+        "en": "A story-theme song for The Path Still Gets Built; the Flower Strip Moves. An equal total can hide a different arrangement; preserve access and investigate ecological connection together."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "自然环境与野生生物",
+        "en": "Natural environments and wildlife"
       }
     }
   ]
@@ -19366,7 +19480,12 @@ const categorySongTopicLabelsZh = {
   "Worked Examples": "例题示范",
   "Prerequisite Structure": "先备知识结构",
   "Framing": "取景",
-  "Mastery Learning": "掌握学习"
+  "Mastery Learning": "掌握学习",
+  "Transfer of Learning": "学习迁移",
+  "Deliberate practice": "刻意练习",
+  "Iterative craftsmanship": "迭代式工艺",
+  "Psychological safety": "心理安全感",
+  "Habitat fragmentation": "栖息地破碎化"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -19423,6 +19542,21 @@ const categorySongEditionFieldCodes = {
   ],
   "f4446f54-73d1-4fda-bb98-6d5d5ffbad07": [
     "0011"
+  ],
+  "b5c11e01-7743-439d-872e-d688392db52c": [
+    "0011"
+  ],
+  "908b1585-885a-4696-bbd0-c4675d7a136e": [
+    "0031"
+  ],
+  "d6673b11-0c59-4a72-8da1-d4667599cccd": [
+    "0214"
+  ],
+  "bd331414-31a6-482c-8ad1-01ff3d9683d9": [
+    "0413"
+  ],
+  "b192885c-5e2e-4148-a70f-65c707d95c1c": [
+    "0522"
   ]
 };
 
@@ -22685,7 +22819,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.379").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.380").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
