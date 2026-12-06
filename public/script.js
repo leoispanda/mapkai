@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.380";
+const appVersion = "0.1.381";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15915,7 +15915,12 @@ const storyThemeSongIds = {
   "0031-deliberate-practice": "908b1585-885a-4696-bbd0-c4675d7a136e",
   "0214-iterative-craftsmanship": "d6673b11-0c59-4a72-8da1-d4667599cccd",
   "0413-psychological-safety": "bd331414-31a6-482c-8ad1-01ff3d9683d9",
-  "0522-habitat-fragmentation": "b192885c-5e2e-4148-a70f-65c707d95c1c"
+  "0522-habitat-fragmentation": "b192885c-5e2e-4148-a70f-65c707d95c1c",
+  "0213-negative-space": "04ce2c2e-7964-4dcc-92ce-cad9de1da702",
+  "0416-bullwhip-effect": "963e0422-eae3-4873-b09d-b38de2cd9677",
+  "0531-chemical-equilibrium": "638ab2f7-2cd5-4be8-b483-65efc3fdb23a",
+  "0732-load-path": "7f9bb7c7-3796-4fc1-b5dd-483678e95d89",
+  "0812-microclimate": "1c7d01f0-4a05-47b8-9807-477ab9db1dd2"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19064,6 +19069,27 @@ const categoryGroupSongEditions = {
         "zh": "手工艺",
         "en": "Handicrafts"
       }
+    },
+    {
+      "id": "04ce2c2e-7964-4dcc-92ce-cad9de1da702",
+      "title": "119 A Sliver of White - MapKAI - Fine arts - Negative space",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《椅背旁那块米白》创作。负空间｜一条留白，让版画里的舞步显形",
+        "en": "A story-theme song for The Off-White Shape Beside the Chair Back. The uninked gap has a shape of its own. Changing that shape makes the boundary between two forms legible."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "美术",
+        "en": "Fine arts"
+      }
     }
   ],
   "041": [
@@ -19087,6 +19113,27 @@ const categoryGroupSongEditions = {
         "zh": "管理与行政",
         "en": "Management and administration"
       }
+    },
+    {
+      "id": "963e0422-eae3-4873-b09d-b38de2cd9677",
+      "title": "120 Four More at the Door - MapKAI - Wholesale and retail sales - Bullwhip effect",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《四个滤芯挤上周转架》创作。牛鞭效应｜顾客只多买四件，为什么仓库多发了八件？",
+        "en": "A story-theme song for Four Filter Cartridges Spill onto the Overflow Rack. A replenishment policy can amplify small changes in customer sales into bigger swings in orders sent upstream."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "批发与零售销售",
+        "en": "Wholesale and retail sales"
+      }
     }
   ],
   "052": [
@@ -19109,6 +19156,75 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "自然环境与野生生物",
         "en": "Natural environments and wildlife"
+      }
+    }
+  ],
+  "053": [
+    {
+      "id": "638ab2f7-2cd5-4be8-b483-65efc3fdb23a",
+      "title": "121 Same Pace, Two Ways - MapKAI - Chemistry - Chemical equilibrium",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《A和B几乎不再变化，反应是不是结束了》创作。化学平衡｜两边的反应都在继续，数量却可以保持稳定",
+        "en": "A story-theme song for A and B Hardly Change Anymore—Has the Reaction Ended?. A reversible reaction at dynamic equilibrium keeps running in both directions at equal rates, so the quantities remain steady even when they are unequal."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "化学",
+        "en": "Chemistry"
+      }
+    }
+  ],
+  "073": [
+    {
+      "id": "7f9bb7c7-3796-4fc1-b5dd-483678e95d89",
+      "title": "122 Down to the Ground - MapKAI - Building and civil engineering - Load path",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《粗柱旁的那条空隙》创作。荷载路径｜一根粗柱就在旁边，有了连接才真正分担重量",
+        "en": "A story-theme song for The Gap Beside the Thick Column. A load can pass into an additional support only when there is a physical route for force to travel through it."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "建筑与土木工程",
+        "en": "Building and civil engineering"
+      }
+    }
+  ],
+  "081": [
+    {
+      "id": "1c7d01f0-4a05-47b8-9807-477ab9db1dd2",
+      "title": "123 Three Steps to Shade - MapKAI - Horticulture - Microclimate",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《院子两边》创作。小气候｜同一个院子，隔几步的花盆就遇上不同的阳光与风",
+        "en": "A story-theme song for Two Sides of the Courtyard. Nearby spots can experience different sun and airflow at the same time because their immediate surroundings differ."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "园艺",
+        "en": "Horticulture"
       }
     }
   ]
@@ -19485,7 +19601,12 @@ const categorySongTopicLabelsZh = {
   "Deliberate practice": "刻意练习",
   "Iterative craftsmanship": "迭代式工艺",
   "Psychological safety": "心理安全感",
-  "Habitat fragmentation": "栖息地破碎化"
+  "Habitat fragmentation": "栖息地破碎化",
+  "Negative space": "负空间",
+  "Bullwhip effect": "牛鞭效应",
+  "Chemical equilibrium": "化学平衡",
+  "Load path": "荷载路径",
+  "Microclimate": "微气候"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -19557,6 +19678,21 @@ const categorySongEditionFieldCodes = {
   ],
   "b192885c-5e2e-4148-a70f-65c707d95c1c": [
     "0522"
+  ],
+  "04ce2c2e-7964-4dcc-92ce-cad9de1da702": [
+    "0213"
+  ],
+  "963e0422-eae3-4873-b09d-b38de2cd9677": [
+    "0416"
+  ],
+  "638ab2f7-2cd5-4be8-b483-65efc3fdb23a": [
+    "0531"
+  ],
+  "7f9bb7c7-3796-4fc1-b5dd-483678e95d89": [
+    "0732"
+  ],
+  "1c7d01f0-4a05-47b8-9807-477ab9db1dd2": [
+    "0812"
   ]
 };
 
@@ -22819,7 +22955,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.380").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.381").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

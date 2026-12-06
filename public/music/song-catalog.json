@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 119,
+  "nextNumber": 124,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -1486,6 +1486,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "118 Two Lines - MapKAI - Natural environments and wildlife - Habitat fragmentation"
+    },
+    {
+      "id": "04ce2c2e-7964-4dcc-92ce-cad9de1da702",
+      "number": 119,
+      "numberLabel": "119",
+      "songName": "A Sliver of White",
+      "subjectName": "Fine arts",
+      "canonicalSubjectName": "Fine arts",
+      "conceptName": "Negative space",
+      "createdAt": "2026-12-06T07:38:15.846Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "119 A Sliver of White - MapKAI - Fine arts - Negative space"
+    },
+    {
+      "id": "963e0422-eae3-4873-b09d-b38de2cd9677",
+      "number": 120,
+      "numberLabel": "120",
+      "songName": "Four More at the Door",
+      "subjectName": "Wholesale and retail sales",
+      "canonicalSubjectName": "Wholesale and retail sales",
+      "conceptName": "Bullwhip effect",
+      "createdAt": "2026-12-06T07:38:15.847Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "120 Four More at the Door - MapKAI - Wholesale and retail sales - Bullwhip effect"
+    },
+    {
+      "id": "638ab2f7-2cd5-4be8-b483-65efc3fdb23a",
+      "number": 121,
+      "numberLabel": "121",
+      "songName": "Same Pace, Two Ways",
+      "subjectName": "Chemistry",
+      "canonicalSubjectName": "Chemistry",
+      "conceptName": "Chemical equilibrium",
+      "createdAt": "2026-12-06T07:38:15.848Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "121 Same Pace, Two Ways - MapKAI - Chemistry - Chemical equilibrium"
+    },
+    {
+      "id": "7f9bb7c7-3796-4fc1-b5dd-483678e95d89",
+      "number": 122,
+      "numberLabel": "122",
+      "songName": "Down to the Ground",
+      "subjectName": "Building and civil engineering",
+      "canonicalSubjectName": "Building and civil engineering",
+      "conceptName": "Load path",
+      "createdAt": "2026-12-06T07:38:15.849Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "122 Down to the Ground - MapKAI - Building and civil engineering - Load path"
+    },
+    {
+      "id": "1c7d01f0-4a05-47b8-9807-477ab9db1dd2",
+      "number": 123,
+      "numberLabel": "123",
+      "songName": "Three Steps to Shade",
+      "subjectName": "Horticulture",
+      "canonicalSubjectName": "Horticulture",
+      "conceptName": "Microclimate",
+      "createdAt": "2026-12-06T07:38:15.850Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "123 Three Steps to Shade - MapKAI - Horticulture - Microclimate"
     }
   ]
 }
