@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 155,
+  "nextNumber": 160,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -1954,6 +1954,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "154 Where Does This Bus Go? - MapKAI - Training for pre-school teachers - Play-based learning"
+    },
+    {
+      "id": "e236ee82-52bc-40dc-a0a3-27ea98d6d453",
+      "number": 155,
+      "numberLabel": "155",
+      "songName": "Room for My Hand",
+      "subjectName": "Fashion interior and industrial design",
+      "canonicalSubjectName": "Fashion interior and industrial design",
+      "conceptName": "Affordance",
+      "createdAt": "2026-12-07T21:20:09.382Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "155 Room for My Hand - MapKAI - Fashion interior and industrial design - Affordance"
+    },
+    {
+      "id": "49e19508-4cce-401e-a548-4711017f04bc",
+      "number": 156,
+      "numberLabel": "156",
+      "songName": "We Could Have Opened on the Street",
+      "subjectName": "History and archaeology",
+      "canonicalSubjectName": "History and archaeology",
+      "conceptName": "Historical contingency",
+      "createdAt": "2026-12-07T21:20:09.383Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "156 We Could Have Opened on the Street - MapKAI - History and archaeology - Historical contingency"
+    },
+    {
+      "id": "65cb1d39-639e-4365-8b09-7351ce188950",
+      "number": 157,
+      "numberLabel": "157",
+      "songName": "We Filled the Lane",
+      "subjectName": "Transport services",
+      "canonicalSubjectName": "Transport services",
+      "conceptName": "Induced demand",
+      "createdAt": "2026-12-07T21:20:09.384Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "157 We Filled the Lane - MapKAI - Transport services - Induced demand"
+    },
+    {
+      "id": "caee75a5-e40a-477c-bb3a-9af3838ba092",
+      "number": 158,
+      "numberLabel": "158",
+      "songName": "Meet Me on the Seam",
+      "subjectName": "Textiles clothes footwear and leather",
+      "canonicalSubjectName": "Textiles clothes footwear and leather",
+      "conceptName": "Grain and pattern alignment",
+      "createdAt": "2026-12-07T21:20:09.385Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "158 Meet Me on the Seam - MapKAI - Textiles clothes footwear and leather - Grain and pattern alignment"
+    },
+    {
+      "id": "c0da5adf-4050-43fd-b8ab-c80b37b4e909",
+      "number": 159,
+      "numberLabel": "159",
+      "songName": "Count Them on the Hill",
+      "subjectName": "Literacy and numeracy",
+      "canonicalSubjectName": "Literacy and numeracy",
+      "conceptName": "Number sense",
+      "createdAt": "2026-12-07T21:20:09.386Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "159 Count Them on the Hill - MapKAI - Literacy and numeracy - Number sense"
     }
   ]
 }

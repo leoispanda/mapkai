@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.382";
+const appVersion = "0.1.383";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15951,7 +15951,12 @@ const storyThemeSongIds = {
   "0311-marginal-analysis": "683734f8-1dec-4fbb-9b52-238cc41bdf63",
   "0542-regression-to-the-mean": "a1f1f483-fc16-4389-8bbd-b6c1937c4b54",
   "0731-adaptive-reuse": "1e2468a3-ca7a-4ed5-bc32-5d8b93d4daa7",
-  "0112-play-based-learning": "e7f84287-1518-45b0-bec6-3a840c6138b6"
+  "0112-play-based-learning": "e7f84287-1518-45b0-bec6-3a840c6138b6",
+  "0212-affordance": "e236ee82-52bc-40dc-a0a3-27ea98d6d453",
+  "0222-historical-contingency": "49e19508-4cce-401e-a548-4711017f04bc",
+  "1041-induced-demand": "65cb1d39-639e-4365-8b09-7351ce188950",
+  "0723-grain-and-pattern-alignment": "caee75a5-e40a-477c-bb3a-9af3838ba092",
+  "0021-number-sense": "c0da5adf-4050-43fd-b8ab-c80b37b4e909"
 };
 
 function renderStoryThemeSong(fable) {
@@ -18966,6 +18971,27 @@ const categoryGroupSongEditions = {
         "zh": "读写与计算能力",
         "en": "Literacy and Numeracy"
       }
+    },
+    {
+      "id": "c0da5adf-4050-43fd-b8ab-c80b37b4e909",
+      "title": "159 Count Them on the Hill - MapKAI - Literacy and numeracy - Number sense",
+      "durationSeconds": 118.047333,
+      "meta": {
+        "zh": "英文 · 原版 · 1:58 · 待听审",
+        "en": "English · Original · 1:58 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《十二个黑格》创作。",
+        "en": "A story-theme song for Twelve Black Squares."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "读写与计算能力",
+        "en": "Literacy and numeracy"
+      }
     }
   ],
   "003": [
@@ -19267,6 +19293,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "视听技术与媒体制作",
         "en": "Audio-visual techniques and media production"
+      }
+    },
+    {
+      "id": "e236ee82-52bc-40dc-a0a3-27ea98d6d453",
+      "title": "155 Room for My Hand - MapKAI - Fashion interior and industrial design - Affordance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那只绿色拉环》创作。",
+        "en": "A story-theme song for The Green Pull Loop."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "时尚、室内与工业设计",
+        "en": "Fashion interior and industrial design"
       }
     }
   ],
@@ -19927,6 +19974,75 @@ const categoryGroupSongEditions = {
         "en": "Statistics"
       }
     }
+  ],
+  "022": [
+    {
+      "id": "49e19508-4cce-401e-a548-4711017f04bc",
+      "title": "156 We Could Have Opened on the Street - MapKAI - History and archaeology - Historical contingency",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《侧巷那扇绿门》创作。",
+        "en": "A story-theme song for The Green Door in the Side Alley."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "历史与考古",
+        "en": "History and archaeology"
+      }
+    }
+  ],
+  "104": [
+    {
+      "id": "65cb1d39-639e-4365-8b09-7351ce188950",
+      "title": "157 We Filled the Lane - MapKAI - Transport services - Induced demand",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《多出来的第四条车道》创作。",
+        "en": "A story-theme song for The Extra Fourth Lane."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "运输服务",
+        "en": "Transport services"
+      }
+    }
+  ],
+  "072": [
+    {
+      "id": "caee75a5-e40a-477c-bb3a-9af3838ba092",
+      "title": "158 Meet Me on the Seam - MapKAI - Textiles clothes footwear and leather - Grain and pattern alignment",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《落剪之前》创作。",
+        "en": "A story-theme song for Before the First Cut."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "纺织：服装、鞋类与皮革",
+        "en": "Textiles clothes footwear and leather"
+      }
+    }
   ]
 };
 
@@ -20337,7 +20453,12 @@ const categorySongTopicLabelsZh = {
   "Marginal analysis": "边际分析",
   "Regression to the mean": "均值回归",
   "Adaptive reuse": "适应性再利用",
-  "Play-based learning": "游戏本位学习"
+  "Play-based learning": "游戏本位学习",
+  "Affordance": "可供性（Affordance）",
+  "Historical contingency": "历史偶然性",
+  "Induced demand": "诱发需求",
+  "Grain and pattern alignment": "纹理与版型对齐",
+  "Number sense": "数感"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -20517,6 +20638,21 @@ const categorySongEditionFieldCodes = {
   ],
   "e7f84287-1518-45b0-bec6-3a840c6138b6": [
     "0112"
+  ],
+  "e236ee82-52bc-40dc-a0a3-27ea98d6d453": [
+    "0212"
+  ],
+  "49e19508-4cce-401e-a548-4711017f04bc": [
+    "0222"
+  ],
+  "65cb1d39-639e-4365-8b09-7351ce188950": [
+    "1041"
+  ],
+  "caee75a5-e40a-477c-bb3a-9af3838ba092": [
+    "0723"
+  ],
+  "c0da5adf-4050-43fd-b8ab-c80b37b4e909": [
+    "0021"
   ]
 };
 
