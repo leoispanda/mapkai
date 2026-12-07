@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.381";
+const appVersion = "0.1.382";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15920,7 +15920,38 @@ const storyThemeSongIds = {
   "0416-bullwhip-effect": "963e0422-eae3-4873-b09d-b38de2cd9677",
   "0531-chemical-equilibrium": "638ab2f7-2cd5-4be8-b483-65efc3fdb23a",
   "0732-load-path": "7f9bb7c7-3796-4fc1-b5dd-483678e95d89",
-  "0812-microclimate": "1c7d01f0-4a05-47b8-9807-477ab9db1dd2"
+  "0812-microclimate": "1c7d01f0-4a05-47b8-9807-477ab9db1dd2",
+  "0111-cognitive-load": "4f682618-d626-4233-8b90-d63efbb48d0e",
+  "0313-cognitive-dissonance": "be167ea9-0255-48a7-8d4d-d662fd66ef8e",
+  "0613-modularity": "96f230f8-e694-4a92-851f-8076e1879180",
+  "0714-signal-to-noise-ratio": "9664a006-6b26-4f7c-a4a8-2c62323c5fc9",
+  "0913-continuity-of-care": "f2f376fa-718a-41d4-ad60-54b6d1d81ade",
+  "0213-medium-specificity": "2f66784e-3d83-4bc0-b09d-c3612a630fcb",
+  "0112-joint-attention": "f617ed93-c3a3-41e3-9ad4-71deb5e2361d",
+  "0211-montage": "f03fe021-04c2-4ff4-b1be-8d871822a262",
+  "0215-tension-and-resolution": "a108de4d-5e8b-4412-8883-8cc0d059373b",
+  "0313-fundamental-attribution-error": "8634339a-ba7d-4510-b141-53a12c837b3d",
+  "0322-archival-silence": "beff47e0-2e41-4c1c-9e29-8fe9bb5f4aec",
+  "0416-inventory-turnover": "0adf3d13-094d-4f7b-85a2-f681058ed634",
+  "0731-human-scale": "a9775cde-9054-4c1c-b966-93633aaf5461",
+  "0812-phenology": "a9ac0c71-3087-45ec-b13a-795d4ebc806c",
+  "1011-invisible-labour": "55075e34-4402-4f8e-80d4-af5619beb77a",
+  "1015-experience-economy": "a34cefab-3713-4fd4-b249-1d92a420dfef",
+  "1015-tourism-leakage": "c6677c11-4e2c-405c-a188-3e632ba7fa86",
+  "1021-sanitation-service-chain": "44087073-7293-4f30-b83f-606e17b2757b",
+  "1021-wash-behaviour-change": "59730edc-8734-484b-b20f-b44c6df9df1c",
+  "1021-wastewater-surveillance": "de23ae03-4f68-49e4-a304-1644e3d4f5ac",
+  "1022-swiss-cheese-model": "b17301ca-9db8-4e4e-afe0-26c8fb250f94",
+  "1022-normalisation-of-deviance": "226c335d-9a38-463b-a181-be97cfa20e3a",
+  "1031-deterrence": "e17b2265-26db-4d23-ab6c-674aca2d708c",
+  "1031-ooda-loop": "30becf03-11a0-4a0b-b4d9-4ee248c561f5",
+  "1031-civilian-control": "b7e543c6-277b-4320-9ccb-51773927a721",
+  "1032-situational-crime-prevention": "fe30d999-2c82-4d35-843b-0a688df4a95b",
+  "0211-diegetic-sound": "3ba19ac4-3aeb-40d7-a99e-c44119b2b790",
+  "0311-marginal-analysis": "683734f8-1dec-4fbb-9b52-238cc41bdf63",
+  "0542-regression-to-the-mean": "a1f1f483-fc16-4389-8bbd-b6c1937c4b54",
+  "0731-adaptive-reuse": "1e2468a3-ca7a-4ed5-bc32-5d8b93d4daa7",
+  "0112-play-based-learning": "e7f84287-1518-45b0-bec6-3a840c6138b6"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19025,6 +19056,69 @@ const categoryGroupSongEditions = {
         "zh": "教育",
         "en": "Education"
       }
+    },
+    {
+      "id": "4f682618-d626-4233-8b90-d63efbb48d0e",
+      "title": "124 Finger on the Line - MapKAI - Education science - Cognitive load",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《开门前的七件事》创作。",
+        "en": "A story-theme song for Seven Things Before the Doors Open."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "教育科学",
+        "en": "Education science"
+      }
+    },
+    {
+      "id": "f617ed93-c3a3-41e3-9ad4-71deb5e2361d",
+      "title": "130 Tug My Sleeve - MapKAI - Training for pre-school teachers - Joint attention",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《窗外那根细线》创作。",
+        "en": "A story-theme song for The Thin Line Outside the Window."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "学前教师培养",
+        "en": "Training for pre-school teachers"
+      }
+    },
+    {
+      "id": "e7f84287-1518-45b0-bec6-3a840c6138b6",
+      "title": "154 Where Does This Bus Go? - MapKAI - Training for pre-school teachers - Play-based learning",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《纸箱公交站》创作。",
+        "en": "A story-theme song for The Cardboard Bus Stop."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "学前教师培养",
+        "en": "Training for pre-school teachers"
+      }
     }
   ],
   "021": [
@@ -19090,6 +19184,90 @@ const categoryGroupSongEditions = {
         "zh": "美术",
         "en": "Fine arts"
       }
+    },
+    {
+      "id": "2f66784e-3d83-4bc0-b09d-c3612a630fcb",
+      "title": "129 Catch the Blue Line - MapKAI - Fine arts - Medium specificity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《站台屏没有第一页》创作。",
+        "en": "A story-theme song for The Platform Screen Has No First Page."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "美术",
+        "en": "Fine arts"
+      }
+    },
+    {
+      "id": "f03fe021-04c2-4ff4-b1be-8d871822a262",
+      "title": "131 Twenty-Seven Twice - MapKAI - Audio-visual techniques and media production - Montage",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《二十七号袋》创作。",
+        "en": "A story-theme song for Bag No. 27."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "视听技术与媒体制作",
+        "en": "Audio-visual techniques and media production"
+      }
+    },
+    {
+      "id": "a108de4d-5e8b-4412-8883-8cc0d059373b",
+      "title": "132 Till Your Hand Finds Mine - MapKAI - Music and performing arts - Tension and resolution",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第八拍没有落下》创作。",
+        "en": "A story-theme song for The Eighth Beat Does Not Land."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "音乐与表演艺术",
+        "en": "Music and performing arts"
+      }
+    },
+    {
+      "id": "3ba19ac4-3aeb-40d7-a99e-c44119b2b790",
+      "title": "150 Four Notes Further - MapKAI - Audio-visual techniques and media production - Diegetic and nondiegetic sound",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《街角之后的四个音》创作。",
+        "en": "A story-theme song for The Four Notes After the Street Corner."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "视听技术与媒体制作",
+        "en": "Audio-visual techniques and media production"
+      }
     }
   ],
   "041": [
@@ -19125,6 +19303,27 @@ const categoryGroupSongEditions = {
       "core": {
         "zh": "根据《四个滤芯挤上周转架》创作。牛鞭效应｜顾客只多买四件，为什么仓库多发了八件？",
         "en": "A story-theme song for Four Filter Cartridges Spill onto the Overflow Rack. A replenishment policy can amplify small changes in customer sales into bigger swings in orders sent upstream."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "批发与零售销售",
+        "en": "Wholesale and retail sales"
+      }
+    },
+    {
+      "id": "0adf3d13-094d-4f7b-85a2-f681058ed634",
+      "title": "135 Four Turns - MapKAI - Wholesale and retail sales - Inventory turnover",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《架子上的刹车碟》创作。",
+        "en": "A story-theme song for The Brake Rotors on the Shelf."
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -19203,6 +19402,48 @@ const categoryGroupSongEditions = {
         "zh": "建筑与土木工程",
         "en": "Building and civil engineering"
       }
+    },
+    {
+      "id": "a9775cde-9054-4c1c-b966-93633aaf5461",
+      "title": "136 Room to Wait - MapKAI - Architecture and town planning - Human scale",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《入口前的两只花箱》创作。",
+        "en": "A story-theme song for The Two Planters by the Entrance."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "建筑学与城市规划",
+        "en": "Architecture and town planning"
+      }
+    },
+    {
+      "id": "1e2468a3-ca7a-4ed5-bc32-5d8b93d4daa7",
+      "title": "153 The Light Still Knows This Room - MapKAI - Architecture and town planning - Adaptive reuse",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《旧厂房的新课表》创作。",
+        "en": "A story-theme song for A New Timetable for the Old Printing Works."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "建筑学与城市规划",
+        "en": "Architecture and town planning"
+      }
     }
   ],
   "081": [
@@ -19225,6 +19466,465 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "园艺",
         "en": "Horticulture"
+      }
+    },
+    {
+      "id": "a9ac0c71-3087-45ec-b13a-795d4ebc806c",
+      "title": "137 April on the Wall - MapKAI - Horticulture - Phenology",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《日历没有迟到》创作。",
+        "en": "A story-theme song for The Calendar Was Not Late."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "园艺",
+        "en": "Horticulture"
+      }
+    }
+  ],
+  "031": [
+    {
+      "id": "be167ea9-0255-48a7-8d4d-d662fd66ef8e",
+      "title": "125 Open Twenty-Three - MapKAI - Psychology - Cognitive dissonance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那段一直没点开的录音》创作。",
+        "en": "A story-theme song for The Recording She Kept Not Opening."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "心理学",
+        "en": "Psychology"
+      }
+    },
+    {
+      "id": "8634339a-ba7d-4510-b141-53a12c837b3d",
+      "title": "133 Stand Where She Stood - MapKAI - Psychology - Fundamental attribution error",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那本旧版教材卡在A柜台》创作。",
+        "en": "A story-theme song for The Old Textbook That Stalled at Counter A."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "心理学",
+        "en": "Psychology"
+      }
+    },
+    {
+      "id": "683734f8-1dec-4fbb-9b52-238cc41bdf63",
+      "title": "151 What the Next Tray Takes - MapKAI - Economics - Marginal analysis",
+      "durationSeconds": 110.02775,
+      "meta": {
+        "zh": "英文 · 原版 · 1:50 · 待听审",
+        "en": "English · Original · 1:50 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《十二点前的最后一个烤盘》创作。",
+        "en": "A story-theme song for The Last Oven Slot Before Noon."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "经济学",
+        "en": "Economics"
+      }
+    }
+  ],
+  "061": [
+    {
+      "id": "96f230f8-e694-4a92-851f-8076e1879180",
+      "title": "126 Find the Blue Again - MapKAI - Software and applications development and analysis - Modularity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《蓝字典的封面去了哪里》创作。",
+        "en": "A story-theme song for Where Did the Blue Dictionary’s Cover Go?."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "软件与应用开发及分析",
+        "en": "Software and applications development and analysis"
+      }
+    }
+  ],
+  "071": [
+    {
+      "id": "9664a006-6b26-4f7c-a4a8-2c62323c5fc9",
+      "title": "127 Hear the Ending - MapKAI - Electronics and automation - Signal-to-noise ratio",
+      "durationSeconds": 150.047333,
+      "meta": {
+        "zh": "英文 · 原版 · 2:30 · 待听审",
+        "en": "English · Original · 2:30 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《耳机更响，句尾还是听不清》创作。",
+        "en": "A story-theme song for Louder Headphones, the Same Lost Words."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "电子与自动化",
+        "en": "Electronics and automation"
+      }
+    }
+  ],
+  "091": [
+    {
+      "id": "f2f376fa-718a-41d4-ad60-54b6d1d81ade",
+      "title": "128 Who Takes the Next Page - MapKAI - Nursing and midwifery - Continuity of care",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第七次从头说起》创作。",
+        "en": "A story-theme song for Beginning Again for the Seventh Time."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "护理与助产",
+        "en": "Nursing and midwifery"
+      }
+    }
+  ],
+  "032": [
+    {
+      "id": "beff47e0-2e41-4c1c-9e29-8fe9bb5f4aec",
+      "title": "134 Keys in the Picture - MapKAI - Library information and archival studies - Archival silence",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《托儿角里没有全名》创作。",
+        "en": "A story-theme song for No Full Name in the Childcare Corner."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "图书馆、信息与档案研究",
+        "en": "Library information and archival studies"
+      }
+    }
+  ],
+  "101": [
+    {
+      "id": "55075e34-4402-4f8e-80d4-af5619beb77a",
+      "title": "138 Nothing Went Wrong - MapKAI - Domestic services - Invisible labour",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《从不出故障的房子》创作。",
+        "en": "A story-theme song for The House Where Nothing Ever Went Wrong."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "家政服务",
+        "en": "Domestic services"
+      }
+    },
+    {
+      "id": "a34cefab-3713-4fd4-b249-1d92a420dfef",
+      "title": "139 The Crooked One - MapKAI - Travel tourism and leisure - Experience economy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那只歪掉的茶杯》创作。",
+        "en": "A story-theme song for The Crooked Teacup."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "旅行、旅游与休闲",
+        "en": "Travel tourism and leisure"
+      }
+    },
+    {
+      "id": "c6677c11-4e2c-405c-a188-3e632ba7fa86",
+      "title": "140 Which Bowl Does It Ring In? - MapKAI - Travel tourism and leisure - Tourism leakage",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《只在岛上住了一夜的一百枚金币》创作。",
+        "en": "A story-theme song for One Hundred Coins That Stayed on the Island for One Night."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "旅行、旅游与休闲",
+        "en": "Travel tourism and leisure"
+      }
+    }
+  ],
+  "102": [
+    {
+      "id": "44087073-7293-4f30-b83f-606e17b2757b",
+      "title": "141 Past the River Turn - MapKAI - Community sanitation - Sanitation service chain",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《城里最干净的厕所，城外最脏的河》创作。",
+        "en": "A story-theme song for The City's Cleanest Toilets and Its Dirtiest River."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "社区环境卫生",
+        "en": "Community sanitation"
+      }
+    },
+    {
+      "id": "59730edc-8734-484b-b20f-b44c6df9df1c",
+      "title": "142 Where Her Hands Can Reach - MapKAI - Community sanitation - WASH behaviour change",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《每个人都知道该洗手的村庄》创作。",
+        "en": "A story-theme song for The Village Where Everyone Knew to Wash."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "社区环境卫生",
+        "en": "Community sanitation"
+      }
+    },
+    {
+      "id": "de23ae03-4f68-49e4-a304-1644e3d4f5ac",
+      "title": "143 The Blank Number Card - MapKAI - Community sanitation - Wastewater surveillance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《下水道发出的早信号》创作。",
+        "en": "A story-theme song for The Early Signal from the Sewer."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "社区环境卫生",
+        "en": "Community sanitation"
+      }
+    },
+    {
+      "id": "b17301ca-9db8-4e4e-afe0-26c8fb250f94",
+      "title": "144 Five Red Strings - MapKAI - Occupational health and safety - Swiss cheese model",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《五道防线同时开着的夜班》创作。",
+        "en": "A story-theme song for The Night Shift When Five Defences Were Open."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "职业健康与安全",
+        "en": "Occupational health and safety"
+      }
+    },
+    {
+      "id": "226c335d-9a38-463b-a181-be97cfa20e3a",
+      "title": "145 We Made It Home - MapKAI - Occupational health and safety - Normalization of deviance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《从未用过的救生艇》创作。",
+        "en": "A story-theme song for The Lifeboat That Had Never Been Needed."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "职业健康与安全",
+        "en": "Occupational health and safety"
+      }
+    }
+  ],
+  "103": [
+    {
+      "id": "e17b2265-26db-4d23-ab6c-674aca2d708c",
+      "title": "146 The Other Letter - MapKAI - Military and defence - Deterrence",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《没有人看见的城墙》创作。",
+        "en": "A story-theme song for The Wall No One Could See."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "军事与国防",
+        "en": "Military and defence"
+      }
+    },
+    {
+      "id": "30becf03-11a0-4a0b-b4d9-4ee248c561f5",
+      "title": "147 Move the Arrow - MapKAI - Military and defence - OODA loop",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《最快下令的指挥官》创作。",
+        "en": "A story-theme song for The Commander Who Issued Orders Fastest."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "军事与国防",
+        "en": "Military and defence"
+      }
+    },
+    {
+      "id": "b7e543c6-277b-4320-9ccb-51773927a721",
+      "title": "148 The Smaller Stamp - MapKAI - Military and defence - Civilian control of the military",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《将军桌上的第二枚印章》创作。",
+        "en": "A story-theme song for The Second Seal on the General's Desk."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "军事与国防",
+        "en": "Military and defence"
+      }
+    },
+    {
+      "id": "fe30d999-2c82-4d35-843b-0a688df4a95b",
+      "title": "149 Leave the Aisle Clear - MapKAI - Protection of persons and property - Situational crime prevention",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《总在第三排消失的自行车》创作。",
+        "en": "A story-theme song for The Bicycles That Vanished from Row Three."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "人身与财产保护",
+        "en": "Protection of persons and property"
+      }
+    }
+  ],
+  "054": [
+    {
+      "id": "a1f1f483-fc16-4389-8bbd-b6c1937c4b54",
+      "title": "152 No One Touched the Scale - MapKAI - Statistics - Regression to the mean",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《红签下的第二行数字》创作。",
+        "en": "A story-theme song for The Second Row beneath the Red Tags."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "统计学",
+        "en": "Statistics"
       }
     }
   ]
@@ -19606,7 +20306,38 @@ const categorySongTopicLabelsZh = {
   "Bullwhip effect": "牛鞭效应",
   "Chemical equilibrium": "化学平衡",
   "Load path": "荷载路径",
-  "Microclimate": "微气候"
+  "Microclimate": "微气候",
+  "Cognitive load": "认知负荷",
+  "Cognitive dissonance": "认知失调",
+  "Modularity": "模块化",
+  "Signal-to-noise ratio": "信噪比",
+  "Continuity of care": "照护连续性",
+  "Medium specificity": "媒介特性",
+  "Joint attention": "共同注意",
+  "Montage": "蒙太奇",
+  "Tension and resolution": "张力与解决",
+  "Fundamental attribution error": "基本归因错误",
+  "Archival silence": "档案沉默",
+  "Inventory turnover": "库存周转",
+  "Human scale": "人性尺度",
+  "Phenology": "物候学",
+  "Invisible labour": "隐形劳动",
+  "Experience economy": "体验经济",
+  "Tourism leakage": "旅游收入外流",
+  "Sanitation service chain": "环境卫生服务链",
+  "WASH behaviour change": "水、环境卫生与个人卫生行为改变",
+  "Wastewater surveillance": "污水监测",
+  "Swiss cheese model": "瑞士奶酪模型",
+  "Normalization of deviance": "偏差正常化",
+  "Deterrence": "威慑",
+  "OODA loop": "观察、判断、决策与行动循环",
+  "Civilian control of the military": "文官统制",
+  "Situational crime prevention": "情境犯罪预防",
+  "Diegetic and nondiegetic sound": "叙事内声与叙事外声",
+  "Marginal analysis": "边际分析",
+  "Regression to the mean": "均值回归",
+  "Adaptive reuse": "适应性再利用",
+  "Play-based learning": "游戏本位学习"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -19693,6 +20424,99 @@ const categorySongEditionFieldCodes = {
   ],
   "1c7d01f0-4a05-47b8-9807-477ab9db1dd2": [
     "0812"
+  ],
+  "4f682618-d626-4233-8b90-d63efbb48d0e": [
+    "0111"
+  ],
+  "be167ea9-0255-48a7-8d4d-d662fd66ef8e": [
+    "0313"
+  ],
+  "96f230f8-e694-4a92-851f-8076e1879180": [
+    "0613"
+  ],
+  "9664a006-6b26-4f7c-a4a8-2c62323c5fc9": [
+    "0714"
+  ],
+  "f2f376fa-718a-41d4-ad60-54b6d1d81ade": [
+    "0913"
+  ],
+  "2f66784e-3d83-4bc0-b09d-c3612a630fcb": [
+    "0213"
+  ],
+  "f617ed93-c3a3-41e3-9ad4-71deb5e2361d": [
+    "0112"
+  ],
+  "f03fe021-04c2-4ff4-b1be-8d871822a262": [
+    "0211"
+  ],
+  "a108de4d-5e8b-4412-8883-8cc0d059373b": [
+    "0215"
+  ],
+  "8634339a-ba7d-4510-b141-53a12c837b3d": [
+    "0313"
+  ],
+  "beff47e0-2e41-4c1c-9e29-8fe9bb5f4aec": [
+    "0322"
+  ],
+  "0adf3d13-094d-4f7b-85a2-f681058ed634": [
+    "0416"
+  ],
+  "a9775cde-9054-4c1c-b966-93633aaf5461": [
+    "0731"
+  ],
+  "a9ac0c71-3087-45ec-b13a-795d4ebc806c": [
+    "0812"
+  ],
+  "55075e34-4402-4f8e-80d4-af5619beb77a": [
+    "1011"
+  ],
+  "a34cefab-3713-4fd4-b249-1d92a420dfef": [
+    "1015"
+  ],
+  "c6677c11-4e2c-405c-a188-3e632ba7fa86": [
+    "1015"
+  ],
+  "44087073-7293-4f30-b83f-606e17b2757b": [
+    "1021"
+  ],
+  "59730edc-8734-484b-b20f-b44c6df9df1c": [
+    "1021"
+  ],
+  "de23ae03-4f68-49e4-a304-1644e3d4f5ac": [
+    "1021"
+  ],
+  "b17301ca-9db8-4e4e-afe0-26c8fb250f94": [
+    "1022"
+  ],
+  "226c335d-9a38-463b-a181-be97cfa20e3a": [
+    "1022"
+  ],
+  "e17b2265-26db-4d23-ab6c-674aca2d708c": [
+    "1031"
+  ],
+  "30becf03-11a0-4a0b-b4d9-4ee248c561f5": [
+    "1031"
+  ],
+  "b7e543c6-277b-4320-9ccb-51773927a721": [
+    "1031"
+  ],
+  "fe30d999-2c82-4d35-843b-0a688df4a95b": [
+    "1032"
+  ],
+  "3ba19ac4-3aeb-40d7-a99e-c44119b2b790": [
+    "0211"
+  ],
+  "683734f8-1dec-4fbb-9b52-238cc41bdf63": [
+    "0311"
+  ],
+  "a1f1f483-fc16-4389-8bbd-b6c1937c4b54": [
+    "0542"
+  ],
+  "1e2468a3-ca7a-4ed5-bc32-5d8b93d4daa7": [
+    "0731"
+  ],
+  "e7f84287-1518-45b0-bec6-3a840c6138b6": [
+    "0112"
   ]
 };
 
