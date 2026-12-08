@@ -70,6 +70,7 @@ export const PUBLIC_PREVIEW_FIELDS = Object.freeze({
   '0921': 'Care of the elderly and of disabled adults',
   '0922': 'Child care and youth services',
   '0923': 'Social work and counselling',
+  '1011': 'Domestic services',
 });
 
 export const PUBLIC_PREVIEW_FIELD_IDS = Object.freeze(
