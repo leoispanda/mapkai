@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 170,
+  "nextNumber": 175,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2149,6 +2149,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "169 The Green Line Around - MapKAI - Transport services - Transport network topology"
+    },
+    {
+      "id": "a307474a-76af-4fc6-a5fd-ec4066429c14",
+      "number": 170,
+      "numberLabel": "170",
+      "songName": "Heel, Meet Drum",
+      "subjectName": "Music and performing arts",
+      "canonicalSubjectName": "Music and performing arts",
+      "conceptName": "Entrainment",
+      "createdAt": "2026-12-08T14:50:00.394Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "170 Heel, Meet Drum - MapKAI - Music and performing arts - Entrainment"
+    },
+    {
+      "id": "2eb24242-ab25-43e2-a967-5a5a042b0031",
+      "number": 171,
+      "numberLabel": "171",
+      "songName": "Same Chalk Line",
+      "subjectName": "Law",
+      "canonicalSubjectName": "Law",
+      "conceptName": "Rule of law",
+      "createdAt": "2026-12-08T14:50:00.395Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "171 Same Chalk Line - MapKAI - Law - Rule of law"
+    },
+    {
+      "id": "bdaba6c8-8e24-405b-98e2-47aac3ccae2e",
+      "number": 172,
+      "numberLabel": "172",
+      "songName": "Follow the Leaf",
+      "subjectName": "Horticulture",
+      "canonicalSubjectName": "Horticulture",
+      "conceptName": "Grafting and propagation",
+      "createdAt": "2026-12-08T14:50:00.396Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "172 Follow the Leaf - MapKAI - Horticulture - Grafting and propagation"
+    },
+    {
+      "id": "578f3748-f324-4ddc-971c-dbf1ab40ffac",
+      "number": 173,
+      "numberLabel": "173",
+      "songName": "Keep the Lights On",
+      "subjectName": "Electricity and energy",
+      "canonicalSubjectName": "Electricity and energy",
+      "conceptName": "Energy storage and intermittency",
+      "createdAt": "2026-12-08T14:50:00.397Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "173 Keep the Lights On - MapKAI - Electricity and energy - Energy storage and intermittency"
+    },
+    {
+      "id": "f84ae446-7315-4a0c-8abc-9c21a94a620d",
+      "number": 174,
+      "numberLabel": "174",
+      "songName": "The Room Says No",
+      "subjectName": "Computer use",
+      "canonicalSubjectName": "Computer use",
+      "conceptName": "Mental models in human-computer interaction",
+      "createdAt": "2026-12-08T14:50:00.398Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "174 The Room Says No - MapKAI - Computer use - Mental models in human-computer interaction"
     }
   ]
 }

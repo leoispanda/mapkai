@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.386";
+const appVersion = "0.1.387";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15966,7 +15966,12 @@ const storyThemeSongIds = {
   "0417-community-of-practice": "def6d119-4e30-4903-a29f-7128e225c244",
   "0521-ecosystem-services": "5fc42225-a018-47a3-b1c3-e575e2cb5e7d",
   "1013-service-dominant-logic": "eec3cade-f962-4f25-a994-6df74b327cfc",
-  "1041-network-topology": "7654d279-2298-4ad6-8c5d-89899184a827"
+  "1041-network-topology": "7654d279-2298-4ad6-8c5d-89899184a827",
+  "0215-entrainment": "a307474a-76af-4fc6-a5fd-ec4066429c14",
+  "0421-rule-of-law": "2eb24242-ab25-43e2-a967-5a5a042b0031",
+  "0812-grafting": "bdaba6c8-8e24-405b-98e2-47aac3ccae2e",
+  "0713-energy-storage": "578f3748-f324-4ddc-971c-dbf1ab40ffac",
+  "0611-mental-models": "f84ae446-7315-4a0c-8abc-9c21a94a620d"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19346,6 +19351,27 @@ const categoryGroupSongEditions = {
         "zh": "音乐与表演艺术",
         "en": "Music and performing arts"
       }
+    },
+    {
+      "id": "a307474a-76af-4fc6-a5fd-ec4066429c14",
+      "title": "170 Heel, Meet Drum - MapKAI - Music and performing arts - Entrainment",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《转身之后还要接回第一拍》创作。",
+        "en": "A story-theme song for After the Turn, Back to the First Beat."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "音乐与表演艺术",
+        "en": "Music and performing arts"
+      }
     }
   ],
   "041": [
@@ -19629,6 +19655,27 @@ const categoryGroupSongEditions = {
         "zh": "园艺",
         "en": "Horticulture"
       }
+    },
+    {
+      "id": "bdaba6c8-8e24-405b-98e2-47aac3ccae2e",
+      "title": "172 Follow the Leaf - MapKAI - Horticulture - Grafting and propagation",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《照片里的最高枝》创作。",
+        "en": "A story-theme song for The Tallest Shoot in the Photograph."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "园艺",
+        "en": "Horticulture"
+      }
     }
   ],
   "031": [
@@ -19717,6 +19764,27 @@ const categoryGroupSongEditions = {
         "zh": "软件与应用开发及分析",
         "en": "Software and applications development and analysis"
       }
+    },
+    {
+      "id": "f84ae446-7315-4a0c-8abc-9c21a94a620d",
+      "title": "174 The Room Says No - MapKAI - Computer use - Mental models in human-computer interaction",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《6:30还在手机上》创作。",
+        "en": "A story-theme song for 6:30 Is Still on the Phone."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "计算机使用",
+        "en": "Computer use"
+      }
     }
   ],
   "071": [
@@ -19760,6 +19828,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "机械与金属工艺",
         "en": "Mechanics and metal trades"
+      }
+    },
+    {
+      "id": "578f3748-f324-4ddc-971c-dbf1ab40ffac",
+      "title": "173 Keep the Lights On - MapKAI - Electricity and energy - Energy storage and intermittency",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《明早还要再来吗》创作。",
+        "en": "A story-theme song for Another Trip Tomorrow?."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "电力与能源",
+        "en": "Electricity and energy"
       }
     }
   ],
@@ -20267,6 +20356,29 @@ const categoryGroupSongEditions = {
         "en": "Forestry"
       }
     }
+  ],
+  "042": [
+    {
+      "id": "2eb24242-ab25-43e2-a967-5a5a042b0031",
+      "title": "171 Same Chalk Line - MapKAI - Law - Rule of law",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《四张桌子和一条1.8米通道》创作。",
+        "en": "A story-theme song for Four Tables and a 1.8-Meter Passage."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "法律",
+        "en": "Law"
+      }
+    }
   ]
 };
 
@@ -20692,7 +20804,12 @@ const categorySongTopicLabelsZh = {
   "Community of practice": "实践共同体",
   "Ecosystem services": "生态系统服务",
   "Service-dominant logic": "服务主导逻辑",
-  "Transport network topology": "运输网络拓扑"
+  "Transport network topology": "运输网络拓扑",
+  "Entrainment": "节律同步",
+  "Rule of law": "法治",
+  "Grafting and propagation": "嫁接与繁殖",
+  "Energy storage and intermittency": "储能与间歇性",
+  "Mental models in human-computer interaction": "人机交互中的心智模型"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -20917,6 +21034,21 @@ const categorySongEditionFieldCodes = {
   ],
   "7654d279-2298-4ad6-8c5d-89899184a827": [
     "1041"
+  ],
+  "a307474a-76af-4fc6-a5fd-ec4066429c14": [
+    "0215"
+  ],
+  "2eb24242-ab25-43e2-a967-5a5a042b0031": [
+    "0421"
+  ],
+  "bdaba6c8-8e24-405b-98e2-47aac3ccae2e": [
+    "0812"
+  ],
+  "578f3748-f324-4ddc-971c-dbf1ab40ffac": [
+    "0713"
+  ],
+  "f84ae446-7315-4a0c-8abc-9c21a94a620d": [
+    "0611"
   ]
 };
 
