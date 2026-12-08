@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 165,
+  "nextNumber": 170,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2084,6 +2084,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "164 One Pull Doesn't Tell - MapKAI - Mechanics and metal trades - Material fatigue"
+    },
+    {
+      "id": "5123105d-aacc-44d8-9776-15261e12103e",
+      "number": 165,
+      "numberLabel": "165",
+      "songName": "Both Carts in the Picture",
+      "subjectName": "Philosophy and ethics",
+      "canonicalSubjectName": "Philosophy and ethics",
+      "conceptName": "Moral luck",
+      "createdAt": "2026-12-08T06:54:39.329Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "165 Both Carts in the Picture - MapKAI - Philosophy and ethics - Moral luck"
+    },
+    {
+      "id": "def6d119-4e30-4903-a29f-7128e225c244",
+      "number": 166,
+      "numberLabel": "166",
+      "songName": "Leave the Card by the Light",
+      "subjectName": "Work skills",
+      "canonicalSubjectName": "Work skills",
+      "conceptName": "Community of practice",
+      "createdAt": "2026-12-08T06:54:39.330Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "166 Leave the Card by the Light - MapKAI - Work skills - Community of practice"
+    },
+    {
+      "id": "5fc42225-a018-47a3-b1c3-e575e2cb5e7d",
+      "number": 167,
+      "numberLabel": "167",
+      "songName": "Leave the Hedge in Bloom",
+      "subjectName": "Environmental sciences",
+      "canonicalSubjectName": "Environmental sciences",
+      "conceptName": "Ecosystem services",
+      "createdAt": "2026-12-08T06:54:39.331Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "167 Leave the Hedge in Bloom - MapKAI - Environmental sciences - Ecosystem services"
+    },
+    {
+      "id": "eec3cade-f962-4f25-a994-6df74b327cfc",
+      "number": 168,
+      "numberLabel": "168",
+      "songName": "Soup Before the Song",
+      "subjectName": "Hotel restaurants and catering",
+      "canonicalSubjectName": "Hotel restaurants and catering",
+      "conceptName": "Service-dominant logic",
+      "createdAt": "2026-12-08T06:54:39.332Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "168 Soup Before the Song - MapKAI - Hotel restaurants and catering - Service-dominant logic"
+    },
+    {
+      "id": "7654d279-2298-4ad6-8c5d-89899184a827",
+      "number": 169,
+      "numberLabel": "169",
+      "songName": "The Green Line Around",
+      "subjectName": "Transport services",
+      "canonicalSubjectName": "Transport services",
+      "conceptName": "Transport network topology",
+      "createdAt": "2026-12-08T06:54:39.333Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "169 The Green Line Around - MapKAI - Transport services - Transport network topology"
     }
   ]
 }

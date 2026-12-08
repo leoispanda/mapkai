@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.384";
+const appVersion = "0.1.385";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15961,7 +15961,12 @@ const storyThemeSongIds = {
   "0231-comprehensible-input": "6539ad65-8ffe-4a6a-9e78-d3898849f3de",
   "0411-double-entry-bookkeeping": "984e2890-a63a-4396-a2f6-fa8c71d2c69a",
   "0821-ecological-succession": "893aef34-3b5e-42f6-ab27-446b368cbb65",
-  "0715-fatigue": "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09"
+  "0715-fatigue": "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09",
+  "0223-moral-luck": "5123105d-aacc-44d8-9776-15261e12103e",
+  "0417-community-of-practice": "def6d119-4e30-4903-a29f-7128e225c244",
+  "0521-ecosystem-services": "5fc42225-a018-47a3-b1c3-e575e2cb5e7d",
+  "1013-service-dominant-logic": "eec3cade-f962-4f25-a994-6df74b327cfc",
+  "1041-network-topology": "7654d279-2298-4ad6-8c5d-89899184a827"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19427,6 +19432,27 @@ const categoryGroupSongEditions = {
         "zh": "会计与税务",
         "en": "Accounting and taxation"
       }
+    },
+    {
+      "id": "def6d119-4e30-4903-a29f-7128e225c244",
+      "title": "166 Leave the Card by the Light - MapKAI - Work skills - Community of practice",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那支偶尔失声的单簧管》创作。",
+        "en": "A story-theme song for The Clarinet That Sometimes Lost Its Low Note."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "工作技能",
+        "en": "Work skills"
+      }
     }
   ],
   "052": [
@@ -19449,6 +19475,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "自然环境与野生生物",
         "en": "Natural environments and wildlife"
+      }
+    },
+    {
+      "id": "5fc42225-a018-47a3-b1c3-e575e2cb5e7d",
+      "title": "167 Leave the Hedge in Bloom - MapKAI - Environmental sciences - Ecosystem services",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《花篱只开了两米》创作。",
+        "en": "A story-theme song for A Two-Meter Gap in the Hedge."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "环境科学",
+        "en": "Environmental sciences"
       }
     }
   ],
@@ -19825,6 +19872,27 @@ const categoryGroupSongEditions = {
         "zh": "旅行、旅游与休闲",
         "en": "Travel tourism and leisure"
       }
+    },
+    {
+      "id": "eec3cade-f962-4f25-a994-6df74b327cfc",
+      "title": "168 Soup Before the Song - MapKAI - Hotel restaurants and catering - Service-dominant logic",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《每道菜都完美的晚餐》创作。",
+        "en": "A story-theme song for The Dinner Where Every Dish Was Perfect."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "酒店、餐厅与餐饮服务",
+        "en": "Hotel restaurants and catering"
+      }
     }
   ],
   "102": [
@@ -20064,6 +20132,27 @@ const categoryGroupSongEditions = {
         "zh": "历史与考古",
         "en": "History and archaeology"
       }
+    },
+    {
+      "id": "5123105d-aacc-44d8-9776-15261e12103e",
+      "title": "165 Both Carts in the Picture - MapKAI - Philosophy and ethics - Moral luck",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第三条绑带没有用上》创作。",
+        "en": "A story-theme song for The Third Strap Was Never Used."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "哲学与伦理",
+        "en": "Philosophy and ethics"
+      }
     }
   ],
   "104": [
@@ -20078,6 +20167,27 @@ const categoryGroupSongEditions = {
       "core": {
         "zh": "根据《多出来的第四条车道》创作。",
         "en": "A story-theme song for The Extra Fourth Lane."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "运输服务",
+        "en": "Transport services"
+      }
+    },
+    {
+      "id": "7654d279-2298-4ad6-8c5d-89899184a827",
+      "title": "169 The Green Line Around - MapKAI - Transport services - Transport network topology",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《所有路都经过同一座车站》创作。",
+        "en": "A story-theme song for Every Route Passed Through One Station."
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20577,7 +20687,12 @@ const categorySongTopicLabelsZh = {
   "Comprehensible input": "可理解输入",
   "Double-entry bookkeeping": "复式记账",
   "Ecological succession": "生态演替",
-  "Material fatigue": "材料疲劳"
+  "Material fatigue": "材料疲劳",
+  "Moral luck": "道德运气",
+  "Community of practice": "实践共同体",
+  "Ecosystem services": "生态系统服务",
+  "Service-dominant logic": "服务主导逻辑",
+  "Transport network topology": "运输网络拓扑"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -20787,6 +20902,21 @@ const categorySongEditionFieldCodes = {
   ],
   "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09": [
     "0715"
+  ],
+  "5123105d-aacc-44d8-9776-15261e12103e": [
+    "0223"
+  ],
+  "def6d119-4e30-4903-a29f-7128e225c244": [
+    "0417"
+  ],
+  "5fc42225-a018-47a3-b1c3-e575e2cb5e7d": [
+    "0521"
+  ],
+  "eec3cade-f962-4f25-a994-6df74b327cfc": [
+    "1013"
+  ],
+  "7654d279-2298-4ad6-8c5d-89899184a827": [
+    "1041"
   ]
 };
 
