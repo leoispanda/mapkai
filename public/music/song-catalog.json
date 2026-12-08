@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 160,
+  "nextNumber": 165,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2019,6 +2019,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "159 Count Them on the Hill - MapKAI - Literacy and numeracy - Number sense"
+    },
+    {
+      "id": "5b3e56e8-a1a4-463e-9142-b6905286ed58",
+      "number": 160,
+      "numberLabel": "160",
+      "songName": "Leave the Last Note Room",
+      "subjectName": "Music and performing arts",
+      "canonicalSubjectName": "Music and performing arts",
+      "conceptName": "Ensemble coordination",
+      "createdAt": "2026-12-08T06:23:21.378Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "160 Leave the Last Note Room - MapKAI - Music and performing arts - Ensemble coordination"
+    },
+    {
+      "id": "6539ad65-8ffe-4a6a-9e78-d3898849f3de",
+      "number": 161,
+      "numberLabel": "161",
+      "songName": "It Still Has to Dry",
+      "subjectName": "Language acquisition",
+      "canonicalSubjectName": "Language acquisition",
+      "conceptName": "Comprehensible input",
+      "createdAt": "2026-12-08T06:23:21.379Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "161 It Still Has to Dry - MapKAI - Language acquisition - Comprehensible input"
+    },
+    {
+      "id": "984e2890-a63a-4396-a2f6-fa8c71d2c69a",
+      "number": 162,
+      "numberLabel": "162",
+      "songName": "Two Lines for the Money",
+      "subjectName": "Accounting and taxation",
+      "canonicalSubjectName": "Accounting and taxation",
+      "conceptName": "Double-entry bookkeeping",
+      "createdAt": "2026-12-08T06:23:21.380Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "162 Two Lines for the Money - MapKAI - Accounting and taxation - Double-entry bookkeeping"
+    },
+    {
+      "id": "893aef34-3b5e-42f6-ab27-446b368cbb65",
+      "number": 163,
+      "numberLabel": "163",
+      "songName": "The Stake Stays Here",
+      "subjectName": "Forestry",
+      "canonicalSubjectName": "Forestry",
+      "conceptName": "Ecological succession",
+      "createdAt": "2026-12-08T06:23:21.381Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "163 The Stake Stays Here - MapKAI - Forestry - Ecological succession"
+    },
+    {
+      "id": "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09",
+      "number": 164,
+      "numberLabel": "164",
+      "songName": "One Pull Doesn't Tell",
+      "subjectName": "Mechanics and metal trades",
+      "canonicalSubjectName": "Mechanics and metal trades",
+      "conceptName": "Material fatigue",
+      "createdAt": "2026-12-08T06:23:21.382Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "164 One Pull Doesn't Tell - MapKAI - Mechanics and metal trades - Material fatigue"
     }
   ]
 }

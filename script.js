@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.383";
+const appVersion = "0.1.384";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15956,7 +15956,12 @@ const storyThemeSongIds = {
   "0222-historical-contingency": "49e19508-4cce-401e-a548-4711017f04bc",
   "1041-induced-demand": "65cb1d39-639e-4365-8b09-7351ce188950",
   "0723-grain-and-pattern-alignment": "caee75a5-e40a-477c-bb3a-9af3838ba092",
-  "0021-number-sense": "c0da5adf-4050-43fd-b8ab-c80b37b4e909"
+  "0021-number-sense": "c0da5adf-4050-43fd-b8ab-c80b37b4e909",
+  "0215-ensemble-coordination": "5b3e56e8-a1a4-463e-9142-b6905286ed58",
+  "0231-comprehensible-input": "6539ad65-8ffe-4a6a-9e78-d3898849f3de",
+  "0411-double-entry-bookkeeping": "984e2890-a63a-4396-a2f6-fa8c71d2c69a",
+  "0821-ecological-succession": "893aef34-3b5e-42f6-ab27-446b368cbb65",
+  "0715-fatigue": "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19315,6 +19320,27 @@ const categoryGroupSongEditions = {
         "zh": "时尚、室内与工业设计",
         "en": "Fashion interior and industrial design"
       }
+    },
+    {
+      "id": "5b3e56e8-a1a4-463e-9142-b6905286ed58",
+      "title": "160 Leave the Last Note Room - MapKAI - Music and performing arts - Ensemble coordination",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《最后四小节谁先动》创作。",
+        "en": "A story-theme song for Who Moves First in the Last Four Bars."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "音乐与表演艺术",
+        "en": "Music and performing arts"
+      }
     }
   ],
   "041": [
@@ -19379,6 +19405,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "批发与零售销售",
         "en": "Wholesale and retail sales"
+      }
+    },
+    {
+      "id": "984e2890-a63a-4396-a2f6-fa8c71d2c69a",
+      "title": "162 Two Lines for the Money - MapKAI - Accounting and taxation - Double-entry bookkeeping",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《到账的一万二》创作。",
+        "en": "A story-theme song for The Twelve Thousand That Arrived."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "会计与税务",
+        "en": "Accounting and taxation"
       }
     }
   ],
@@ -19645,6 +19692,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "电子与自动化",
         "en": "Electronics and automation"
+      }
+    },
+    {
+      "id": "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09",
+      "title": "164 One Pull Doesn't Tell - MapKAI - Mechanics and metal trades - Material fatigue",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《弹片还要再等几天》创作。",
+        "en": "A story-theme song for A Few More Days for the Spring Element."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "机械与金属工艺",
+        "en": "Mechanics and metal trades"
       }
     }
   ],
@@ -20041,6 +20109,52 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "纺织：服装、鞋类与皮革",
         "en": "Textiles clothes footwear and leather"
+      }
+    }
+  ],
+  "023": [
+    {
+      "id": "6539ad65-8ffe-4a6a-9e78-d3898849f3de",
+      "title": "161 It Still Has to Dry - MapKAI - Language acquisition - Comprehensible input",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《还要再晾一会儿》创作。",
+        "en": "A story-theme song for It Still Needs More Time to Dry."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "语言习得",
+        "en": "Language acquisition"
+      }
+    }
+  ],
+  "082": [
+    {
+      "id": "893aef34-3b5e-42f6-ab27-446b368cbb65",
+      "title": "163 The Stake Stays Here - MapKAI - Forestry - Ecological succession",
+      "durationSeconds": 118.047333,
+      "meta": {
+        "zh": "英文 · 原版 · 1:58 · 待听审",
+        "en": "English · Original · 1:58 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《旧观察点的新树影》创作。",
+        "en": "A story-theme song for New Shadows at the Old Stop."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "林业",
+        "en": "Forestry"
       }
     }
   ]
@@ -20458,7 +20572,12 @@ const categorySongTopicLabelsZh = {
   "Historical contingency": "历史偶然性",
   "Induced demand": "诱发需求",
   "Grain and pattern alignment": "纹理与版型对齐",
-  "Number sense": "数感"
+  "Number sense": "数感",
+  "Ensemble coordination": "合奏协调",
+  "Comprehensible input": "可理解输入",
+  "Double-entry bookkeeping": "复式记账",
+  "Ecological succession": "生态演替",
+  "Material fatigue": "材料疲劳"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -20653,6 +20772,21 @@ const categorySongEditionFieldCodes = {
   ],
   "c0da5adf-4050-43fd-b8ab-c80b37b4e909": [
     "0021"
+  ],
+  "5b3e56e8-a1a4-463e-9142-b6905286ed58": [
+    "0215"
+  ],
+  "6539ad65-8ffe-4a6a-9e78-d3898849f3de": [
+    "0231"
+  ],
+  "984e2890-a63a-4396-a2f6-fa8c71d2c69a": [
+    "0411"
+  ],
+  "893aef34-3b5e-42f6-ab27-446b368cbb65": [
+    "0821"
+  ],
+  "4a6c3d2f-e50b-41f2-a83f-8ec7f2ed8d09": [
+    "0715"
   ]
 };
 
