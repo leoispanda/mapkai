@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 175,
+  "nextNumber": 180,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2214,6 +2214,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "174 The Room Says No - MapKAI - Computer use - Mental models in human-computer interaction"
+    },
+    {
+      "id": "24146658-3f1d-47d3-af20-497c888cb0ab",
+      "number": 175,
+      "numberLabel": "175",
+      "songName": "Press It Down",
+      "subjectName": "Fashion interior and industrial design",
+      "canonicalSubjectName": "Fashion interior and industrial design",
+      "conceptName": "Ergonomics",
+      "createdAt": "2026-12-08T20:52:23.305Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "175 Press It Down - MapKAI - Fashion interior and industrial design - Ergonomics"
+    },
+    {
+      "id": "89ec034a-c5f7-4414-a9b1-8ee3ad7a85b4",
+      "number": 176,
+      "numberLabel": "176",
+      "songName": "On the Front Page",
+      "subjectName": "Journalism and reporting",
+      "canonicalSubjectName": "Journalism and reporting",
+      "conceptName": "Agenda-setting",
+      "createdAt": "2026-12-08T20:52:23.306Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "176 On the Front Page - MapKAI - Journalism and reporting - Agenda-setting"
+    },
+    {
+      "id": "6a457c48-30be-46af-8cd5-d1030e753a33",
+      "number": 177,
+      "numberLabel": "177",
+      "songName": "Save Me a Slot",
+      "subjectName": "Marketing and advertising",
+      "canonicalSubjectName": "Marketing and advertising",
+      "conceptName": "Signaling",
+      "createdAt": "2026-12-08T20:52:23.307Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "177 Save Me a Slot - MapKAI - Marketing and advertising - Signaling"
+    },
+    {
+      "id": "dbf71ec4-bda1-4f71-90e5-6c73dd47cb83",
+      "number": 178,
+      "numberLabel": "178",
+      "songName": "Grain by Grain",
+      "subjectName": "Earth sciences",
+      "canonicalSubjectName": "Earth sciences",
+      "conceptName": "Rock cycle",
+      "createdAt": "2026-12-08T20:52:23.308Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "178 Grain by Grain - MapKAI - Earth sciences - Rock cycle"
+    },
+    {
+      "id": "63130df7-9742-43a4-81c0-08a93367e1b5",
+      "number": 179,
+      "numberLabel": "179",
+      "songName": "Say It Slow",
+      "subjectName": "Protection of persons and property",
+      "canonicalSubjectName": "Protection of persons and property",
+      "conceptName": "De-escalation",
+      "createdAt": "2026-12-08T20:52:23.309Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "179 Say It Slow - MapKAI - Protection of persons and property - De-escalation"
     }
   ]
 }

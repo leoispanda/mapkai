@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.387";
+const appVersion = "0.1.388";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15971,7 +15971,12 @@ const storyThemeSongIds = {
   "0421-rule-of-law": "2eb24242-ab25-43e2-a967-5a5a042b0031",
   "0812-grafting": "bdaba6c8-8e24-405b-98e2-47aac3ccae2e",
   "0713-energy-storage": "578f3748-f324-4ddc-971c-dbf1ab40ffac",
-  "0611-mental-models": "f84ae446-7315-4a0c-8abc-9c21a94a620d"
+  "0611-mental-models": "f84ae446-7315-4a0c-8abc-9c21a94a620d",
+  "0212-ergonomics": "24146658-3f1d-47d3-af20-497c888cb0ab",
+  "0321-agenda-setting": "89ec034a-c5f7-4414-a9b1-8ee3ad7a85b4",
+  "0414-signaling": "6a457c48-30be-46af-8cd5-d1030e753a33",
+  "0532-rock-cycle": "dbf71ec4-bda1-4f71-90e5-6c73dd47cb83",
+  "1032-de-escalation": "63130df7-9742-43a4-81c0-08a93367e1b5"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19372,6 +19377,27 @@ const categoryGroupSongEditions = {
         "zh": "音乐与表演艺术",
         "en": "Music and performing arts"
       }
+    },
+    {
+      "id": "24146658-3f1d-47d3-af20-497c888cb0ab",
+      "title": "175 Press It Down - MapKAI - Fashion interior and industrial design - Ergonomics",
+      "durationSeconds": 102.03425,
+      "meta": {
+        "zh": "英文 · 原版 · 1:42 · 待听审",
+        "en": "English · Original · 1:42 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《四点前的按扣》创作。",
+        "en": "A story-theme song for The Snaps Before Four."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "时尚、室内与工业设计",
+        "en": "Fashion interior and industrial design"
+      }
     }
   ],
   "041": [
@@ -19479,6 +19505,27 @@ const categoryGroupSongEditions = {
         "zh": "工作技能",
         "en": "Work skills"
       }
+    },
+    {
+      "id": "6a457c48-30be-46af-8cd5-d1030e753a33",
+      "title": "177 Save Me a Slot - MapKAI - Marketing and advertising - Signaling",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《发票后面的六十天卡》创作。",
+        "en": "A story-theme song for The Sixty-Day Card Behind the Invoice."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "市场营销与广告",
+        "en": "Marketing and advertising"
+      }
     }
   ],
   "052": [
@@ -19545,6 +19592,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "化学",
         "en": "Chemistry"
+      }
+    },
+    {
+      "id": "dbf71ec4-bda1-4f71-90e5-6c73dd47cb83",
+      "title": "178 Grain by Grain - MapKAI - Earth sciences - Rock cycle",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《一层松砂，离砂岩还差什么》创作。",
+        "en": "A story-theme song for A Layer of Loose Sand—What Is Still Missing Before Sandstone?."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "地球科学",
+        "en": "Earth sciences"
       }
     }
   ],
@@ -19896,6 +19964,27 @@ const categoryGroupSongEditions = {
         "zh": "图书馆、信息与档案研究",
         "en": "Library information and archival studies"
       }
+    },
+    {
+      "id": "89ec034a-c5f7-4414-a9b1-8ee3ad7a85b4",
+      "title": "176 On the Front Page - MapKAI - Journalism and reporting - Agenda-setting",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《咖啡机旁的第三张问题卡》创作。",
+        "en": "A story-theme song for The Third Question Card Beside the Coffee Machine."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "新闻与报道",
+        "en": "Journalism and reporting"
+      }
     }
   ],
   "101": [
@@ -20166,6 +20255,27 @@ const categoryGroupSongEditions = {
       "core": {
         "zh": "根据《总在第三排消失的自行车》创作。",
         "en": "A story-theme song for The Bicycles That Vanished from Row Three."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "人身与财产保护",
+        "en": "Protection of persons and property"
+      }
+    },
+    {
+      "id": "63130df7-9742-43a4-81c0-08a93367e1b5",
+      "title": "179 Say It Slow - MapKAI - Protection of persons and property - De-escalation",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《声音越大，门厅越小》创作。",
+        "en": "A story-theme song for The Louder the Voices, the Smaller the Lobby."
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20809,7 +20919,12 @@ const categorySongTopicLabelsZh = {
   "Rule of law": "法治",
   "Grafting and propagation": "嫁接与繁殖",
   "Energy storage and intermittency": "储能与间歇性",
-  "Mental models in human-computer interaction": "人机交互中的心智模型"
+  "Mental models in human-computer interaction": "人机交互中的心智模型",
+  "Ergonomics": "人体工学",
+  "Agenda-setting": "议程设置",
+  "Signaling": "信号传递",
+  "Rock cycle": "岩石循环",
+  "De-escalation": "降级冲突"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21049,6 +21164,21 @@ const categorySongEditionFieldCodes = {
   ],
   "f84ae446-7315-4a0c-8abc-9c21a94a620d": [
     "0611"
+  ],
+  "24146658-3f1d-47d3-af20-497c888cb0ab": [
+    "0212"
+  ],
+  "89ec034a-c5f7-4414-a9b1-8ee3ad7a85b4": [
+    "0321"
+  ],
+  "6a457c48-30be-46af-8cd5-d1030e753a33": [
+    "0414"
+  ],
+  "dbf71ec4-bda1-4f71-90e5-6c73dd47cb83": [
+    "0532"
+  ],
+  "63130df7-9742-43a4-81c0-08a93367e1b5": [
+    "1032"
   ]
 };
 
