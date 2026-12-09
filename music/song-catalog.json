@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 185,
+  "nextNumber": 190,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2344,6 +2344,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "184 When the Bell Goes - MapKAI - Teacher training without subject specialisation - Classroom routines"
+    },
+    {
+      "id": "323fa891-218e-4a31-b2af-8b86b193d1b1",
+      "number": 185,
+      "numberLabel": "185",
+      "songName": "Hear That Beat",
+      "subjectName": "Economics",
+      "canonicalSubjectName": "Economics",
+      "conceptName": "Negative externality",
+      "createdAt": "2026-12-09T20:49:49.143Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "185 Hear That Beat - MapKAI - Economics - Negative externality"
+    },
+    {
+      "id": "b8367d5f-ca51-4663-ae23-efd744ce4cf9",
+      "number": 186,
+      "numberLabel": "186",
+      "songName": "Send It Through",
+      "subjectName": "Secretarial and office work",
+      "canonicalSubjectName": "Secretarial and office work",
+      "conceptName": "Coordination cost",
+      "createdAt": "2026-12-09T20:49:49.144Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "186 Send It Through - MapKAI - Secretarial and office work - Coordination cost"
+    },
+    {
+      "id": "dfbf78f2-1030-42cb-a504-f6b4de2cc706",
+      "number": 187,
+      "numberLabel": "187",
+      "songName": "Over the Rise",
+      "subjectName": "Chemistry",
+      "canonicalSubjectName": "Chemistry",
+      "conceptName": "Activation energy",
+      "createdAt": "2026-12-09T20:49:49.145Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "187 Over the Rise - MapKAI - Chemistry - Activation energy"
+    },
+    {
+      "id": "27765e58-c9c5-426d-b538-af2dfe83073b",
+      "number": 188,
+      "numberLabel": "188",
+      "songName": "Clear the Mirror",
+      "subjectName": "Hair and beauty services",
+      "canonicalSubjectName": "Hair and beauty services",
+      "conceptName": "Ethical consultation and body image",
+      "createdAt": "2026-12-09T20:49:49.146Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "188 Clear the Mirror - MapKAI - Hair and beauty services - Ethical consultation and body image"
+    },
+    {
+      "id": "77ec7c84-f1ca-4445-bdbe-6882315c196e",
+      "number": 189,
+      "numberLabel": "189",
+      "songName": "Look in the Net",
+      "subjectName": "Fisheries",
+      "canonicalSubjectName": "Fisheries",
+      "conceptName": "Bycatch and ecosystem-based fisheries",
+      "createdAt": "2026-12-09T20:49:49.147Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "189 Look in the Net - MapKAI - Fisheries - Bycatch and ecosystem-based fisheries"
     }
   ]
 }

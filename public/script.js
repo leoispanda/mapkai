@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.389";
+const appVersion = "0.1.390";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15981,7 +15981,12 @@ const storyThemeSongIds = {
   "0521-tragedy-of-the-commons": "4b70dffd-a635-4113-81f7-1ebdb027c03b",
   "0231-interlanguage": "f3899364-9355-4f56-ba15-5805ef766750",
   "0921-dignity-of-risk": "5b095b29-4a84-47f8-b91d-ae12df83d129",
-  "0113-classroom-routines": "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6"
+  "0113-classroom-routines": "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6",
+  "0311-negative-externality": "323fa891-218e-4a31-b2af-8b86b193d1b1",
+  "0415-coordination-cost": "b8367d5f-ca51-4663-ae23-efd744ce4cf9",
+  "0531-activation-energy": "dfbf78f2-1030-42cb-a504-f6b4de2cc706",
+  "1012-ethical-consultation": "27765e58-c9c5-426d-b538-af2dfe83073b",
+  "0831-bycatch": "77ec7c84-f1ca-4445-bdbe-6882315c196e"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19552,6 +19557,27 @@ const categoryGroupSongEditions = {
         "zh": "市场营销与广告",
         "en": "Marketing and advertising"
       }
+    },
+    {
+      "id": "b8367d5f-ca51-4663-ae23-efd744ce4cf9",
+      "title": "186 Send It Through - MapKAI - Secretarial and office work - Coordination cost",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《四点前要发出去》创作。",
+        "en": "A story-theme song for It Has to Go Out Before Four."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "秘书与办公室工作",
+        "en": "Secretarial and office work"
+      }
     }
   ],
   "052": [
@@ -19660,6 +19686,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "地球科学",
         "en": "Earth sciences"
+      }
+    },
+    {
+      "id": "dfbf78f2-1030-42cb-a504-f6b4de2cc706",
+      "title": "187 Over the Rise - MapKAI - Chemistry - Activation energy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《产物更低，模拟为什么还是判得很慢》创作。",
+        "en": "A story-theme song for The Product Is Lower in Energy—So Why Is the Simulation Still Slow?."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "化学",
+        "en": "Chemistry"
       }
     }
   ],
@@ -19847,6 +19894,27 @@ const categoryGroupSongEditions = {
       "core": {
         "zh": "根据《十二点前的最后一个烤盘》创作。",
         "en": "A story-theme song for The Last Oven Slot Before Noon."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "经济学",
+        "en": "Economics"
+      }
+    },
+    {
+      "id": "323fa891-218e-4a31-b2af-8b86b193d1b1",
+      "title": "185 Hear That Beat - MapKAI - Economics - Negative externality",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《院子里多出来的第三个早晨》创作。",
+        "en": "A story-theme song for The Third Morning in the Courtyard."
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20117,6 +20185,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "酒店、餐厅与餐饮服务",
         "en": "Hotel restaurants and catering"
+      }
+    },
+    {
+      "id": "27765e58-c9c5-426d-b538-af2dfe83073b",
+      "title": "188 Clear the Mirror - MapKAI - Hair and beauty services - Ethical consultation and body image",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《镜子旁多出来的红圈》创作。",
+        "en": "A story-theme song for The Extra Red Circles Beside the Mirror."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "美发与美容服务",
+        "en": "Hair and beauty services"
       }
     }
   ],
@@ -20601,6 +20690,29 @@ const categoryGroupSongEditions = {
         "en": "Care of the elderly and of disabled adults"
       }
     }
+  ],
+  "083": [
+    {
+      "id": "77ec7c84-f1ca-4445-bdbe-6882315c196e",
+      "title": "189 Look in the Net - MapKAI - Fisheries - Bycatch and ecosystem-based fisheries",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《签字栏上的便签》创作。",
+        "en": "A story-theme song for The Note on the Signature Line."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "渔业",
+        "en": "Fisheries"
+      }
+    }
   ]
 };
 
@@ -21041,7 +21153,12 @@ const categorySongTopicLabelsZh = {
   "Tragedy of the commons": "公地悲剧",
   "Interlanguage": "中介语",
   "Dignity of risk": "风险尊严",
-  "Classroom routines": "课堂常规"
+  "Classroom routines": "课堂常规",
+  "Negative externality": "负外部性",
+  "Coordination cost": "协调成本",
+  "Activation energy": "活化能",
+  "Ethical consultation and body image": "伦理咨询与身体意象",
+  "Bycatch and ecosystem-based fisheries": "兼捕与生态系统渔业"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21311,6 +21428,21 @@ const categorySongEditionFieldCodes = {
   ],
   "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6": [
     "0113"
+  ],
+  "323fa891-218e-4a31-b2af-8b86b193d1b1": [
+    "0311"
+  ],
+  "b8367d5f-ca51-4663-ae23-efd744ce4cf9": [
+    "0415"
+  ],
+  "dfbf78f2-1030-42cb-a504-f6b4de2cc706": [
+    "0531"
+  ],
+  "27765e58-c9c5-426d-b538-af2dfe83073b": [
+    "1012"
+  ],
+  "77ec7c84-f1ca-4445-bdbe-6882315c196e": [
+    "0831"
   ]
 };
 
