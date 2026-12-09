@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 190,
+  "nextNumber": 193,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2409,6 +2409,45 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "189 Look in the Net - MapKAI - Fisheries - Bycatch and ecosystem-based fisheries"
+    },
+    {
+      "id": "e1e6b73f-2c80-4b9d-b446-ea5d599865b5",
+      "number": 190,
+      "numberLabel": "190",
+      "songName": "Run It Again",
+      "subjectName": "Software and applications development and analysis",
+      "canonicalSubjectName": "Software and applications development and analysis",
+      "conceptName": "Software testing and feedback",
+      "createdAt": "2026-12-09T21:05:42.996Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "190 Run It Again - MapKAI - Software and applications development and analysis - Software testing and feedback"
+    },
+    {
+      "id": "6bc726c7-8858-45c6-9524-c863e9903da0",
+      "number": 191,
+      "numberLabel": "191",
+      "songName": "Can You Hear Me?",
+      "subjectName": "Literature and linguistics",
+      "canonicalSubjectName": "Literature and linguistics",
+      "conceptName": "Focalization",
+      "createdAt": "2026-12-09T21:05:42.997Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "191 Can You Hear Me? - MapKAI - Literature and linguistics - Focalization"
+    },
+    {
+      "id": "cf195e53-985b-4f23-a6d0-7c91d131ac40",
+      "number": 192,
+      "numberLabel": "192",
+      "songName": "I'll Be Right Here",
+      "subjectName": "Child care and youth services",
+      "canonicalSubjectName": "Child care and youth services",
+      "conceptName": "Attachment",
+      "createdAt": "2026-12-09T21:05:42.998Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "192 I'll Be Right Here - MapKAI - Child care and youth services - Attachment"
     }
   ]
 }

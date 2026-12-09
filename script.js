@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.390";
+const appVersion = "0.1.391";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15986,7 +15986,10 @@ const storyThemeSongIds = {
   "0415-coordination-cost": "b8367d5f-ca51-4663-ae23-efd744ce4cf9",
   "0531-activation-energy": "dfbf78f2-1030-42cb-a504-f6b4de2cc706",
   "1012-ethical-consultation": "27765e58-c9c5-426d-b538-af2dfe83073b",
-  "0831-bycatch": "77ec7c84-f1ca-4445-bdbe-6882315c196e"
+  "0831-bycatch": "77ec7c84-f1ca-4445-bdbe-6882315c196e",
+  "0613-software-testing": "e1e6b73f-2c80-4b9d-b446-ea5d599865b5",
+  "0232-focalization": "6bc726c7-8858-45c6-9524-c863e9903da0",
+  "0922-attachment": "cf195e53-985b-4f23-a6d0-7c91d131ac40"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19968,6 +19971,27 @@ const categoryGroupSongEditions = {
         "zh": "计算机使用",
         "en": "Computer use"
       }
+    },
+    {
+      "id": "e1e6b73f-2c80-4b9d-b446-ea5d599865b5",
+      "title": "190 Run It Again - MapKAI - Software and applications development and analysis - Software testing and feedback",
+      "durationSeconds": 105.038333,
+      "meta": {
+        "zh": "英文 · 原版 · 1:45 · 待听审",
+        "en": "English · Original · 1:45 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《优惠入口等到€21.60才打开》创作。",
+        "en": "A story-theme song for The Discount Stays Closed Until the Total Reaches €21.60."
+      },
+      "style": {
+        "zh": "音乐剧喜剧群唱 · 原始歌词",
+        "en": "Musical theater comedy ensemble · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "软件与应用开发及分析",
+        "en": "Software and applications development and analysis"
+      }
     }
   ],
   "071": [
@@ -20620,6 +20644,27 @@ const categoryGroupSongEditions = {
         "zh": "语言习得",
         "en": "Language acquisition"
       }
+    },
+    {
+      "id": "6bc726c7-8858-45c6-9524-c863e9903da0",
+      "title": "191 Can You Hear Me? - MapKAI - Literature and linguistics - Focalization",
+      "durationSeconds": 126.040792,
+      "meta": {
+        "zh": "英文 · 原版 · 2:06 · 待听审",
+        "en": "English · Original · 2:06 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《耳机里没有那句话》创作。",
+        "en": "A story-theme song for The Sentence She Could Not Hear."
+      },
+      "style": {
+        "zh": "音乐剧后台对唱 · 原始歌词",
+        "en": "Musical theater backstage duet · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "文学与语言学",
+        "en": "Literature and linguistics"
+      }
     }
   ],
   "082": [
@@ -20688,6 +20733,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "老年人与残障成人照护",
         "en": "Care of the elderly and of disabled adults"
+      }
+    },
+    {
+      "id": "cf195e53-985b-4f23-a6d0-7c91d131ac40",
+      "title": "192 I'll Be Right Here - MapKAI - Child care and youth services - Attachment",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《每次哭声都换一个人》创作。",
+        "en": "A story-theme song for A Different Person for Every Cry."
+      },
+      "style": {
+        "zh": "音乐剧钢琴独唱 · 原始歌词",
+        "en": "Musical theater piano solo · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "儿童照护与青少年服务",
+        "en": "Child care and youth services"
       }
     }
   ],
@@ -21158,7 +21224,10 @@ const categorySongTopicLabelsZh = {
   "Coordination cost": "协调成本",
   "Activation energy": "活化能",
   "Ethical consultation and body image": "伦理咨询与身体意象",
-  "Bycatch and ecosystem-based fisheries": "兼捕与生态系统渔业"
+  "Bycatch and ecosystem-based fisheries": "兼捕与生态系统渔业",
+  "Software testing and feedback": "软件测试与反馈",
+  "Focalization": "叙事聚焦",
+  "Attachment": "依恋"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21443,6 +21512,15 @@ const categorySongEditionFieldCodes = {
   ],
   "77ec7c84-f1ca-4445-bdbe-6882315c196e": [
     "0831"
+  ],
+  "e1e6b73f-2c80-4b9d-b446-ea5d599865b5": [
+    "0613"
+  ],
+  "6bc726c7-8858-45c6-9524-c863e9903da0": [
+    "0232"
+  ],
+  "cf195e53-985b-4f23-a6d0-7c91d131ac40": [
+    "0922"
   ]
 };
 
