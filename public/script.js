@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.388";
+const appVersion = "0.1.389";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15976,7 +15976,12 @@ const storyThemeSongIds = {
   "0321-agenda-setting": "89ec034a-c5f7-4414-a9b1-8ee3ad7a85b4",
   "0414-signaling": "6a457c48-30be-46af-8cd5-d1030e753a33",
   "0532-rock-cycle": "dbf71ec4-bda1-4f71-90e5-6c73dd47cb83",
-  "1032-de-escalation": "63130df7-9742-43a4-81c0-08a93367e1b5"
+  "1032-de-escalation": "63130df7-9742-43a4-81c0-08a93367e1b5",
+  "0722-design-for-circularity": "ea8fd3a6-d55b-48d3-b110-c3bdb1878687",
+  "0521-tragedy-of-the-commons": "4b70dffd-a635-4113-81f7-1ebdb027c03b",
+  "0231-interlanguage": "f3899364-9355-4f56-ba15-5805ef766750",
+  "0921-dignity-of-risk": "5b095b29-4a84-47f8-b91d-ae12df83d129",
+  "0113-classroom-routines": "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19165,6 +19170,27 @@ const categoryGroupSongEditions = {
         "zh": "学前教师培养",
         "en": "Training for pre-school teachers"
       }
+    },
+    {
+      "id": "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6",
+      "title": "184 When the Bell Goes - MapKAI - Teacher training without subject specialisation - Classroom routines",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《铃响以后，谁先动》创作。",
+        "en": "A story-theme song for Who Moves First After the Bell."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "非学科专项教师培养",
+        "en": "Teacher training without subject specialisation"
+      }
     }
   ],
   "021": [
@@ -19561,6 +19587,27 @@ const categoryGroupSongEditions = {
       "core": {
         "zh": "根据《花篱只开了两米》创作。",
         "en": "A story-theme song for A Two-Meter Gap in the Hedge."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "环境科学",
+        "en": "Environmental sciences"
+      }
+    },
+    {
+      "id": "4b70dffd-a635-4113-81f7-1ebdb027c03b",
+      "title": "181 Hold Some Back - MapKAI - Environmental sciences - Tragedy of the commons",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《补水栏每天都是60升》创作。",
+        "en": "A story-theme song for The Refill Column Always Says 60 Liters."
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20419,6 +20466,27 @@ const categoryGroupSongEditions = {
         "zh": "纺织：服装、鞋类与皮革",
         "en": "Textiles clothes footwear and leather"
       }
+    },
+    {
+      "id": "ea8fd3a6-d55b-48d3-b110-c3bdb1878687",
+      "title": "180 Pack It Up - MapKAI - Materials glass paper plastic and wood - Design for circularity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《展架的下一站》创作。",
+        "en": "A story-theme song for The Frame’s Next Stop."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "材料：玻璃、纸、塑料与木材",
+        "en": "Materials glass paper plastic and wood"
+      }
     }
   ],
   "023": [
@@ -20433,6 +20501,27 @@ const categoryGroupSongEditions = {
       "core": {
         "zh": "根据《还要再晾一会儿》创作。",
         "en": "A story-theme song for It Still Needs More Time to Dry."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "语言习得",
+        "en": "Language acquisition"
+      }
+    },
+    {
+      "id": "f3899364-9355-4f56-ba15-5805ef766750",
+      "title": "182 Keep My Page - MapKAI - Language acquisition - Interlanguage",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《交班本上的第三种过去时》创作。",
+        "en": "A story-theme song for The Third Past Tense in the Handover Log."
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20487,6 +20576,29 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "法律",
         "en": "Law"
+      }
+    }
+  ],
+  "092": [
+    {
+      "id": "5b095b29-4a84-47f8-b91d-ae12df83d129",
+      "title": "183 Put the Kettle On - MapKAI - Care of the elderly and of disabled adults - Dignity of risk",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《一条永远不让他独自走的路》创作。",
+        "en": "A story-theme song for The Route He Was Never Allowed to Travel Alone."
+      },
+      "style": {
+        "zh": "故事主题曲 · 原始歌词",
+        "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "老年人与残障成人照护",
+        "en": "Care of the elderly and of disabled adults"
       }
     }
   ]
@@ -20924,7 +21036,12 @@ const categorySongTopicLabelsZh = {
   "Agenda-setting": "议程设置",
   "Signaling": "信号传递",
   "Rock cycle": "岩石循环",
-  "De-escalation": "降级冲突"
+  "De-escalation": "降级冲突",
+  "Design for circularity": "循环设计",
+  "Tragedy of the commons": "公地悲剧",
+  "Interlanguage": "中介语",
+  "Dignity of risk": "风险尊严",
+  "Classroom routines": "课堂常规"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21179,6 +21296,21 @@ const categorySongEditionFieldCodes = {
   ],
   "63130df7-9742-43a4-81c0-08a93367e1b5": [
     "1032"
+  ],
+  "ea8fd3a6-d55b-48d3-b110-c3bdb1878687": [
+    "0722"
+  ],
+  "4b70dffd-a635-4113-81f7-1ebdb027c03b": [
+    "0521"
+  ],
+  "f3899364-9355-4f56-ba15-5805ef766750": [
+    "0231"
+  ],
+  "5b095b29-4a84-47f8-b91d-ae12df83d129": [
+    "0921"
+  ],
+  "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6": [
+    "0113"
   ]
 };
 

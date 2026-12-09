@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 180,
+  "nextNumber": 185,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2279,6 +2279,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "179 Say It Slow - MapKAI - Protection of persons and property - De-escalation"
+    },
+    {
+      "id": "ea8fd3a6-d55b-48d3-b110-c3bdb1878687",
+      "number": 180,
+      "numberLabel": "180",
+      "songName": "Pack It Up",
+      "subjectName": "Materials glass paper plastic and wood",
+      "canonicalSubjectName": "Materials glass paper plastic and wood",
+      "conceptName": "Design for circularity",
+      "createdAt": "2026-12-09T19:34:41.999Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "180 Pack It Up - MapKAI - Materials glass paper plastic and wood - Design for circularity"
+    },
+    {
+      "id": "4b70dffd-a635-4113-81f7-1ebdb027c03b",
+      "number": 181,
+      "numberLabel": "181",
+      "songName": "Hold Some Back",
+      "subjectName": "Environmental sciences",
+      "canonicalSubjectName": "Environmental sciences",
+      "conceptName": "Tragedy of the commons",
+      "createdAt": "2026-12-09T19:34:42.000Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "181 Hold Some Back - MapKAI - Environmental sciences - Tragedy of the commons"
+    },
+    {
+      "id": "f3899364-9355-4f56-ba15-5805ef766750",
+      "number": 182,
+      "numberLabel": "182",
+      "songName": "Keep My Page",
+      "subjectName": "Language acquisition",
+      "canonicalSubjectName": "Language acquisition",
+      "conceptName": "Interlanguage",
+      "createdAt": "2026-12-09T19:34:42.001Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "182 Keep My Page - MapKAI - Language acquisition - Interlanguage"
+    },
+    {
+      "id": "5b095b29-4a84-47f8-b91d-ae12df83d129",
+      "number": 183,
+      "numberLabel": "183",
+      "songName": "Put the Kettle On",
+      "subjectName": "Care of the elderly and of disabled adults",
+      "canonicalSubjectName": "Care of the elderly and of disabled adults",
+      "conceptName": "Dignity of risk",
+      "createdAt": "2026-12-09T19:34:42.002Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "183 Put the Kettle On - MapKAI - Care of the elderly and of disabled adults - Dignity of risk"
+    },
+    {
+      "id": "d3b23ac1-8432-4ff7-a2ff-b1daa2010ec6",
+      "number": 184,
+      "numberLabel": "184",
+      "songName": "When the Bell Goes",
+      "subjectName": "Teacher training without subject specialisation",
+      "canonicalSubjectName": "Teacher training without subject specialisation",
+      "conceptName": "Classroom routines",
+      "createdAt": "2026-12-09T19:34:42.003Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "184 When the Bell Goes - MapKAI - Teacher training without subject specialisation - Classroom routines"
     }
   ]
 }
