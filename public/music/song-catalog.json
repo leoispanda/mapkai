@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 201,
+  "nextNumber": 203,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2552,6 +2552,32 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "200 Leave the Gloves Out - MapKAI - Personal skills and development - Metacognitive regulation"
+    },
+    {
+      "id": "0e5f3be7-cb24-4e46-8b6f-a3016c800116",
+      "number": 201,
+      "numberLabel": "201",
+      "songName": "From the Top",
+      "subjectName": "Personal skills and development",
+      "canonicalSubjectName": "Personal skills and development",
+      "conceptName": "Self-efficacy",
+      "createdAt": "2026-12-10T19:32:56.884Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "201 From the Top - MapKAI - Personal skills and development - Self-efficacy"
+    },
+    {
+      "id": "936fbf0b-1406-4108-a5c6-d4c756f3b818",
+      "number": 202,
+      "numberLabel": "202",
+      "songName": "Watch Where the Corner Goes",
+      "subjectName": "Education science",
+      "canonicalSubjectName": "Education science",
+      "conceptName": "Constructivist learning",
+      "createdAt": "2026-12-10T19:32:56.885Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "202 Watch Where the Corner Goes - MapKAI - Education science - Constructivist learning"
     }
   ]
 }

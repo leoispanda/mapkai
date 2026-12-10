@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.420";
+const appVersion = "0.1.421";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15997,7 +15997,9 @@ const storyThemeSongIds = {
   "0214-tacit-knowledge": "3a520734-bb86-4b44-bcd3-32da6f7f695f",
   "0713-grid-balancing": "5bd90955-11a1-46a3-a260-1c049c051491",
   "0021-orthographic-mapping": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9",
-  "0031-metacognitive-regulation": "9b324a9e-7938-40cd-afd2-28b44809ec0a"
+  "0031-metacognitive-regulation": "9b324a9e-7938-40cd-afd2-28b44809ec0a",
+  "0031-self-efficacy": "0e5f3be7-cb24-4e46-8b6f-a3016c800116",
+  "0111-constructivist-learning": "936fbf0b-1406-4108-a5c6-d4c756f3b818"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -19153,6 +19155,27 @@ const categoryGroupSongEditions = {
         "zh": "个人技能与发展",
         "en": "Personal skills and development"
       }
+    },
+    {
+      "id": "0e5f3be7-cb24-4e46-8b6f-a3016c800116",
+      "title": "201 From the Top - MapKAI - Personal skills and development - Self-efficacy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《话筒还在手里》创作。",
+        "en": "A story-theme song for She Still Had the Microphone."
+      },
+      "style": {
+        "zh": "独立民谣 · 室内流行钢琴 · 原始歌词",
+        "en": "Indie folk with chamber pop piano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "个人技能与发展",
+        "en": "Personal skills and development"
+      }
     }
   ],
   "009": [
@@ -19282,6 +19305,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "非学科专项教师培养",
         "en": "Teacher training without subject specialisation"
+      }
+    },
+    {
+      "id": "936fbf0b-1406-4108-a5c6-d4c756f3b818",
+      "title": "202 Watch Where the Corner Goes - MapKAI - Education science - Constructivist learning",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《转不过去的书架》创作。",
+        "en": "A story-theme song for The Bookcase That Wouldn’t Turn."
+      },
+      "style": {
+        "zh": "民谣摇滚 · 室内流行弦乐 · 原始歌词",
+        "en": "Folk rock with light chamber-pop strings · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "教育科学",
+        "en": "Education science"
       }
     }
   ],
@@ -21445,7 +21489,9 @@ const categorySongTopicLabelsZh = {
   "Tacit knowledge": "默会知识",
   "Grid balancing": "电网平衡",
   "Orthographic mapping": "正字法映射",
-  "Metacognitive regulation": "元认知调节"
+  "Metacognitive regulation": "元认知调节",
+  "Self-efficacy": "自我效能感",
+  "Constructivist learning": "建构主义学习"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21763,6 +21809,12 @@ const categorySongEditionFieldCodes = {
   ],
   "9b324a9e-7938-40cd-afd2-28b44809ec0a": [
     "0031"
+  ],
+  "0e5f3be7-cb24-4e46-8b6f-a3016c800116": [
+    "0031"
+  ],
+  "936fbf0b-1406-4108-a5c6-d4c756f3b818": [
+    "0111"
   ]
 };
 
@@ -25020,7 +25072,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.420").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.421").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
