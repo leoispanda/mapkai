@@ -23236,49 +23236,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Fisheries",
     "fieldTitleZh": "渔业",
     "mode": "mechanism-explainer",
-    "titleZh": "午前的仓位预约",
-    "summaryZh": "午前就要回复冷库了。唐沅想拿整排仓位的折扣，却还不能确定合作社下一季的稳定到货量。",
+    "titleZh": "“每回都拿二十五格？”",
+    "summaryZh": "配音说每一轮都能取走二十五格，小成却把模型湖的起点拨到二十格。照拿以后，湖就没回到原样。",
     "storyParagraphsZh": [
-      "渔业合作社必须在中午前回复冷库：是整季锁下一整排仓位，还是按月订较灵活的小批仓位。整排方案更便宜，但要求唐沅提前给出较稳定的到货承诺。她负责协调合作社的供货和仓储，原本觉得科学人员既然已经解释过一个“长期捕量参照”，就足以支撑他们把仓位订得更固定一些。",
-      "唐沅给科学人员打了电话。对方没有给她一个可直接填进订单的鱼货数字，而是重新打开那张教学增长图：在简化模型里，三个独立的种群状态分别是生物量20、50和80个单位，对应的瞬时净增加速度分别是16、25和16个单位每教学时间单位。25描述的是模型在特定状态下的增长峰值，不是合作社下一季必然拥有的鱼货。",
-      "她这才发现自己缺的不是一个更漂亮的峰值，而是现实种群此刻处在哪个状态、环境条件有没有变化，以及评估本身有多大不确定性。唐沅能决定的是冷库怎么订，不能替有权限的管理程序设定捕捞许可或年度限制。她把原来准备支持整季固定仓位的内部建议撤回，改选按月调整的方案。",
-      "冷库经理在电话里确认：“那整排折扣就不要了？”唐沅答应下来。灵活方案价格更高，旺季也可能拿不到最方便的库位，于是她同时在合作社自己的排程里留出临时转运余量。科学图仍留在内部资料里，只作为理解增长与移除关系的参照。",
-      "中午前，新预约单传回冷库。原来整排锁仓的位置改成了按月更新的栏位，旁边多了一行灵活仓储附加费。唐沅签完字，把增长图放回资源评估资料夹，将预约单发给冷库经理。"
+      "扬声器里响了半句：“每回都可以——”杜宁伸手按了停。小成贴着自然馆的触摸屏，把模型湖里开头的鱼量拨到二十格。“就这么多，也给我拿二十五格？”展台明天就开放，别的声音都录完了，只有这句他们刚才还觉得说得顺口。",
+      "屏幕上的鱼用重量格算，模型假定这个湖能容下最多一百格。鱼少的时候，能生出新鱼的也少。快到一百格时，食物和空间就紧了。两头自然增加的都不如中间多。小成把开头的鱼量拨到曲线最高点所对应的五十格。他先让模型跑一轮，鱼量从五十加到七十五。再从湖里取走二十五格，屏上的数就回到五十。他又按这个顺序试了一轮，还是回到五十。杜宁录音时试的就是这个起点。",
+      "小成重新开了一局，这回从二十格开始。湖里这一轮只多了十六格。再取同样的二十五格，剩的比开始还少，只有十一格。杜宁自己另开一局，把初始鱼量拨到八十格。屏幕上的鱼还是只多了十六格。这个模型里，二十五格是补回能力刚好到最高的时候才有的净增量，取同一个数并不总能回到原来的状态。",
+      "杜宁删掉了录好的那句，把三个起点都留在屏幕上。小成就坐在她旁边，把试到的三个数一个个念进了话筒。念到二十五，他拍拍屏上那格五十。“从这儿开始。”"
     ],
-    "overallZh": "最大可持续产量是在给定环境和模型条件下可长期支持的最大平均捕量参照。现实当期能承受多少捕捞，还取决于当前种群状态和不确定性；模型参照不能直接代替年度限制或商业到货承诺。",
+    "overallZh": "配音说每一轮都能取走二十五格，小成却把模型湖的起点拨到二十格。照拿以后，湖就没回到原样。",
     "conceptNameZh": "最大可持续产量",
     "explanationParagraphsZh": [
-      "在此简化模型中，生物量很少时总增长受基数小的限制；接近环境上限时，资源限制又压低净增加速度。B表示生物量，承载量K=100单位，低密度每单位生物量的净增长参数r=1/教学时间单位。",
-      "无捕捞时瞬时净增长率G(B)=rB(1-B/K)。三个独立状态B=20、50、80，对应G=16、25、16个生物量单位每教学时间单位，并非连续三年或上岸量。模型可写成G(B)=25-(B-50)^2/100，所以在0≤B≤100内，B=50时增长率最高为25。",
-      "只有在这个定参、无迁移的连续时间模型中，生物量维持在50、持续移除率恰与净增长率相等，25才对应模型内可维持的最大捕获率。这不是从三个点直接推出实际年配额。",
-      "现实MSY是在给定条件下可长期支持的最大平均捕量参照。年度限制还需当前种群状态、环境、补充与不确定性信息，通常需要缓冲；参照本身不能保证下一季固定到货。"
+      "最大可持续产量是特定条件下种群长期能支撑的最高平均移除量。这个简化模型先计算一轮自然净增，再取走一部分。五十格时净增达到二十五格，取走二十五格恰好回到五十。起点换成二十格时净增只有十六格，取走二十五格后比原来更少。"
     ],
     "moduleZh": {
-      "intro": "把模型中的长期增长参照与现实年度捕捞控制分开：先理解增长如何随种群状态变化，再检查现实状态和不确定性是否足以支持具体管理决定。",
-      "diagramTitle": "为什么模型里的增长峰值25不能直接变成下一季固定鱼货承诺",
+      "intro": "先问模型从哪里开始，再把长出的数量与取走的数量分开看。",
+      "diagramTitle": "同样取走二十五格，湖里会剩什么",
       "diagramSteps": [
-        "先说明模型如何把种群生物量与净增加速度联系起来，再设K=100、r=1并写出G(B)",
-        "分别代入三个独立种群状态B=20、50、80，得到瞬时净增长率16、25、16单位每教学时间单位",
-        "将模型改写为G(B)=25-(B-50)^2/100，确认仅在该模型内部B=50时峰值为25",
-        "在此定参模型内，只有种群维持相应状态、持续移除与净增长相等时，增长参照才对应可维持的捕获率",
-        "在现实年度控制前继续使用当前种群监测、环境信息和不确定性，并由有权限的管理程序设置适当限制与缓冲"
+        "设定开始的鱼量",
+        "查看自然净增",
+        "在中间起点试取走二十五",
+        "在另一个起点重复",
+        "知道这个峰值能说明什么"
       ],
       "diagramStepNotes": [
-        "K和r都是本教学模型的设定，不是某个真实鱼群的测量结果。",
-        "20、50、80是三个独立状态，不是连续三年的种群变化轨迹。",
-        "三个示例点本身不足以证明全局峰值；峰值来自完整模型关系及其代数形式。",
-        "增长率25的单位是生物量单位每教学时间单位，不是一步后的种群数量、上岸量或年度配额。",
-        "模型或环境条件变化时，参照也可能改变；年度控制需要监测和不确定性缓冲。"
+        "重量用格表示，模型的容量固定为一百格。",
+        "三组起点二十、五十、八十，对应净增十六、二十五、十六。",
+        "50＋25－25＝50，同样条件下可走回原状态。",
+        "20＋16－25＝11，取走超过当期净增，存量下降。",
+        "它在当前模型中成立。现实的存量、增长与环境仍要另作评估。"
       ],
       "mapping": [
-        "整排固定仓位 → 需要较稳定商业到货承诺的仓储选择。",
-        "按月灵活仓位 → 唐沅在缺少足够现实资源信息时选择的可调整商业安排。",
-        "B=20/50/80 → 简化模型中的三个独立种群状态。",
-        "16/25/16 → 各状态下的瞬时净增长率，不是现实鱼货数量。",
-        "管理程序 → 有权根据现实评估与不确定性设置年度捕捞控制的主体，而不是合作社仓储协调人。"
+        "重量格 → 模型中的种群生物量单位。",
+        "自然净增 → 不移除时一轮里的增减合计。",
+        "曲线的最高点 → 这个简化模型中净增最大的状态。"
       ],
-      "boundary": "最大可持续产量并不是所有物种都在某个简单‘中等种群’状态达到固定峰值的自然定律。本篇K=100、r=1以及16/25/16均为虚构纸面模型数字。年龄结构、环境条件、补充过程、观测误差和执行误差都会影响现实结论；旧模型或环境变化时参照需要更新。稳定上岸量也不能单独证明种群稳定。本篇不提供真实配额、捕捞许可或特定司法管辖区的管理程序。",
-      "reflection": "如果环境变化使模型承载量不再是100，你还会沿用原来的50和25吗？重新考虑参照与下一季承诺时，需要更新哪些信息？"
+      "boundary": "三次试验按模型里的固定环境和顺序运行，数值不是实地评估或一年配额。在真实管理中，要结合当前种群状态、预测不确定性、其他生态影响与管理目标。",
+      "reflection": "模拟池把重量写成 30、60、90 三种起点，三者这一轮分别净增 12、18、12。一直宣传“每次取十八”会带来什么误解？你还想知道模型里的什么？"
     },
     "referencesZh": [
       {
@@ -23294,49 +23288,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持区分MSY等长期参照与实际年度捕捞限制，并说明科学不确定性、管理不确定性和缓冲会进入年度控制；本篇只借用‘参照不等于操作承诺’的逻辑，不把美国程序描述成世界统一的法定做法。"
       }
     ],
-    "title": "A Storage Booking Before Noon",
-    "summary": "Tang Yuan must reply to the cold-storage operator before noon. She wants the full-row discount, but the cooperative’s steady arrival volume for next season is still uncertain.",
+    "title": "“Twenty-Five Every Time?”",
+    "summary": "The recording says visitors can take twenty-five units every round. Ben changes the starting amount and can’t get the lake back to where it began.",
     "storyParagraphs": [
-      "The fisheries cooperative has to reply to the cold-storage operator before noon: either lock in a full row of storage for the entire season or reserve smaller, more flexible amounts month by month. The full-row option is cheaper, but it requires Tang Yuan to give a relatively stable arrival commitment in advance. She coordinates the cooperative's supply and storage and initially thinks that, since the scientists have already explained a 'long-term catch reference', that should be enough to justify making the storage reservation more fixed.",
-      "Tang Yuan calls the scientist. Instead of giving her a fish quantity that can be entered directly into the order, the scientist reopens the teaching growth graph. In the simplified model, three independent stock states have biomasses of 20, 50, and 80 units, with corresponding instantaneous rates of net increase of 16, 25, and 16 biomass units per teaching-time unit. The 25 describes the growth peak under a particular state in the model; it is not fish that the cooperative is guaranteed to have next season.",
-      "She realizes that what she is missing is not a more attractive peak value but information about the stock's actual current state, whether environmental conditions have changed, and how uncertain the assessment is. Tang Yuan can decide how to reserve cold storage, but she cannot set harvesting permits or annual catch controls on behalf of the authorized management process. She withdraws her internal recommendation to reserve fixed full-season space and chooses the month-by-month adjustable option instead.",
-      "The cold-storage manager confirms over the phone: “So you don't want the full-row discount?” Tang Yuan agrees. The flexible option costs more, and during the busiest period they may not get the most convenient storage location, so she also leaves room in the cooperative's own schedule for temporary transfers. The scientific graph remains in the internal file only as a reference for understanding the relationship between stock growth and removals.",
-      "Before noon, the revised reservation form reaches the cold-storage operator. The fixed full-row booking has become a set of monthly update fields, with an extra line for the flexible-storage surcharge. Tang Yuan signs it, returns the growth graph to the resource-assessment file, and sends the reservation to the cold-storage manager."
+      "“You can take this much every—” Meg reached over and stopped the recording. Ben was standing close to the museum touchscreen. He’d moved the starting amount in the model lake down to twenty units. “Can I still take twenty-five if there’s only this much?” The display was opening the next day. They’d recorded everything else. Until then, they’d both thought that line sounded fine.",
+      "The touchscreen measured fish in units of weight, and the model assumed the lake could support up to a hundred units. When there were few fish, there were fewer fish to produce young. Near a hundred, food and space ran short. The net gain was smaller at both ends than in the middle. Ben moved the starting point to fifty, the amount at which the curve showed the largest gain. After one round of growth it went from fifty to seventy-five. Then he removed twenty-five and it dropped back to fifty. He tried the same steps again and got back to fifty once more. This was the starting point Meg had tried before making the recording.",
+      "Ben started a new round from twenty. The lake gained only sixteen. Removing twenty-five left eleven, fewer than the lake had started with. Meg started a separate round from eighty. That time the lake also gained just sixteen. Twenty-five was the biggest net gain in the model. The same removal wouldn’t leave the lake where it started at every setting.",
+      "Meg deleted the line and left all three starting points on screen. Ben sat next to her and read the three results into the microphone, one by one. When he said “twenty-five,” he tapped the starting value of fifty on the display. “Starting here.”"
     ],
-    "overall": "Maximum sustainable yield is a reference for the largest average catch that can be supported over the long term under specified environmental and model conditions. What a stock can support now also depends on its current state and uncertainty; the reference cannot replace an annual limit or a commercial arrival commitment.",
+    "overall": "The recording says visitors can take twenty-five units every round. Ben changes the starting amount and can’t get the lake back to where it began.",
     "conceptName": "Maximum sustainable yield",
     "explanationParagraphs": [
-      "In this simplified model, low biomass limits total growth through a small starting base; near carrying capacity, resource limits reduce net increase. B denotes biomass, K=100 biomass units is carrying capacity, and r=1 per teaching-time unit is the low-density net growth parameter per unit of biomass.",
-      "Without fishing, instantaneous net growth is G(B)=rB(1-B/K). Independent states B=20, 50, 80 give G=16, 25, 16 biomass units per teaching-time unit, not successive years or landed catch. Since G(B)=25-(B-50)^2/100, within 0≤B≤100 the peak is 25 at B=50.",
-      "Only in this fixed-parameter, no-migration, continuous-time model, with biomass maintained at 50 and ongoing removal exactly matching net growth, does 25 correspond to the maximum sustainable model catch rate. Three sample points do not establish a real annual quota.",
-      "Real MSY is a reference for the largest average catch supportable over time under specified conditions. Annual limits still require current stock status, environmental and recruitment information, uncertainty, and typically a buffer. The reference alone cannot guarantee next season’s arrivals."
+      "Maximum sustainable yield is the greatest average removal a stock can sustain over the long term under specified conditions. This simple model works out net growth for the round before anything is removed. Starting at fifty, it gains twenty-five and removing twenty-five returns it to fifty. Starting at twenty, it gains just sixteen and removing twenty-five reduces the stock."
     ],
     "module": {
-      "intro": "Keep the model's long-run growth reference separate from real annual catch control: first understand how growth changes with stock state, then ask whether real stock information and uncertainty are sufficient to support a specific management decision.",
-      "diagramTitle": "Why Can't a Model Growth Peak of 25 Be Turned Directly into a Fixed Fish-Supply Commitment for Next Season?",
+      "intro": "Check where the model starts, and keep net growth separate from what is taken out.",
+      "diagramTitle": "What’s left after taking twenty-five units?",
       "diagramSteps": [
-        "First explain how the model links biomass to net increase, then set K=100 and r=1 and write G(B)",
-        "Substitute three independent stock states B=20, 50, and 80 to obtain instantaneous net growth rates of 16, 25, and 16 biomass units per teaching-time unit",
-        "Rewrite the model as G(B)=25-(B-50)^2/100 to confirm that only within this model the peak is 25 at B=50",
-        "Within this fixed-parameter model, a growth reference corresponds to a maintainable catch rate only when the stock is kept at that state and ongoing removal equals net growth",
-        "Before setting real annual controls, continue using current stock monitoring, environmental information, and uncertainty, with appropriate limits and buffers set by the authorized management process"
+        "Set the starting amount",
+        "Check the net gain",
+        "Remove twenty-five from the middle setup",
+        "Use the same removal from a different start",
+        "Use the peak within its scope"
       ],
       "diagramStepNotes": [
-        "K and r are settings of this teaching model, not measurements from a real fish stock.",
-        "20, 50, and 80 are three independent states, not a three-year sequence of stock change.",
-        "The three sample points alone are insufficient to prove the global peak; the peak follows from the full model relationship and its algebraic form.",
-        "The unit of the growth rate 25 is biomass units per teaching-time unit, not stock quantity after one step, landed catch, or an annual quota.",
-        "If model conditions or environmental conditions change, the reference may also change; annual control requires monitoring and buffers for uncertainty."
+        "The model measures fish in weight units and fixes the lake’s capacity at one hundred.",
+        "Starting amounts of twenty, fifty and eighty give net gains of sixteen, twenty-five and sixteen.",
+        "50 + 25 − 25 = 50. Under the same conditions, the stock returns to where it began.",
+        "20 + 16 − 25 = 11. More was taken than the stock gained, so it shrank.",
+        "The peak belongs to the model. A real stock, its growth and its environment still have to be assessed."
       ],
       "mapping": [
-        "Fixed full-row cold storage → a storage choice that requires a relatively stable commercial arrival commitment.",
-        "Flexible monthly storage → the adjustable commercial arrangement Tang Yuan chooses when real resource information is insufficient for a fixed commitment.",
-        "B=20/50/80 → three independent stock states in the simplified model.",
-        "16/25/16 → instantaneous rates of net growth at those states, not real fish quantities.",
-        "Authorized management process → the body that sets annual catch controls using real assessment and uncertainty, rather than the cooperative's storage coordinator."
+        "Weight units → The biomass of fish in the model.",
+        "Net gain → Growth after losses over one model round, before removal.",
+        "Peak of the curve → The state with the highest net gain in this simple model."
       ],
-      "boundary": "Maximum sustainable yield is not a natural law stating that every species reaches a fixed growth peak at some simple 'middle' stock size. The values K=100, r=1, and 16/25/16 in this article are fictional teaching-model values. Age structure, environmental conditions, recruitment, observation error, and implementation error can all affect real conclusions, and references need updating when models or environmental conditions change. Stable landings alone also do not prove that a stock is stable. This article provides no real quota, harvesting permit, or management procedure for any specific jurisdiction.",
-      "reflection": "If environmental change means the model’s carrying capacity is no longer 100, would you retain the old 50 and 25? Which information would need updating before reconsidering the reference and next season’s commitment?"
+      "boundary": "The runs use the model’s fixed conditions and order of events. These figures are for understanding a reference point, and real decisions must account for stock status, uncertainty, effects on the wider ecosystem and management objectives.",
+      "reflection": "A pond model starts at 30, 60 or 90 weight units. In one round, the respective gains are 12, 18 and 12. What would be misleading about a sign that simply said “Take eighteen every time”? What else would you want to know about the model?"
     },
     "references": [
       {
@@ -23369,10 +23357,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One Codex editor,13 perspectives; four actual GPT-5.6 Sol High writer stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The fisheries cooperative has to reply to the cold-storage operator before noon: either lock in a full row of storage for the entire season or reserve smaller, more flexible amounts month by month. The full-row option is cheaper, but it requires Tang Yuan to give a relatively stable arrival commitment in advance. She coordinates the cooperative's supply and storage and initially thinks that, since the scientists have already explained a 'long-term catch reference', that should be enough to justify making the storage reservation more fixed.\n\nTang Yuan calls the scientist. Instead of giving her a fish quantity that can be entered directly into the order, the scientist reopens the teaching growth graph. In the simplified model, three independent stock states have biomasses of 20, 50, and 80 units, with corresponding instantaneous rates of net increase of 16, 25, and 16 biomass units per teaching-time unit. The 25 describes the growth peak under a particular state in the model; it is not fish that the cooperative is guaranteed to have next season.\n\nShe realizes that what she is missing is not a more attractive peak value but information about the stock's actual current state, whether environmental conditions have changed, and how uncertain the assessment is. Tang Yuan can decide how to reserve cold storage, but she cannot set harvesting permits or annual catch controls on behalf of the authorized management process. She withdraws her internal recommendation to reserve fixed full-season space and chooses the month-by-month adjustable option instead.\n\nThe cold-storage manager confirms over the phone: “So you don't want the full-row discount?” Tang Yuan agrees. The flexible option costs more, and during the busiest period they may not get the most convenient storage location, so she also leaves room in the cooperative's own schedule for temporary transfers. The scientific graph remains in the internal file only as a reference for understanding the relationship between stock growth and removals.\n\nBefore noon, the revised reservation form reaches the cold-storage operator. The fixed full-row booking has become a set of monthly update fields, with an extra line for the flexible-storage surcharge. Tang Yuan signs it, returns the growth graph to the resource-assessment file, and sends the reservation to the cold-storage manager.",
-    "storyBodyZh": "渔业合作社必须在中午前回复冷库：是整季锁下一整排仓位，还是按月订较灵活的小批仓位。整排方案更便宜，但要求唐沅提前给出较稳定的到货承诺。她负责协调合作社的供货和仓储，原本觉得科学人员既然已经解释过一个“长期捕量参照”，就足以支撑他们把仓位订得更固定一些。\n\n唐沅给科学人员打了电话。对方没有给她一个可直接填进订单的鱼货数字，而是重新打开那张教学增长图：在简化模型里，三个独立的种群状态分别是生物量20、50和80个单位，对应的瞬时净增加速度分别是16、25和16个单位每教学时间单位。25描述的是模型在特定状态下的增长峰值，不是合作社下一季必然拥有的鱼货。\n\n她这才发现自己缺的不是一个更漂亮的峰值，而是现实种群此刻处在哪个状态、环境条件有没有变化，以及评估本身有多大不确定性。唐沅能决定的是冷库怎么订，不能替有权限的管理程序设定捕捞许可或年度限制。她把原来准备支持整季固定仓位的内部建议撤回，改选按月调整的方案。\n\n冷库经理在电话里确认：“那整排折扣就不要了？”唐沅答应下来。灵活方案价格更高，旺季也可能拿不到最方便的库位，于是她同时在合作社自己的排程里留出临时转运余量。科学图仍留在内部资料里，只作为理解增长与移除关系的参照。\n\n中午前，新预约单传回冷库。原来整排锁仓的位置改成了按月更新的栏位，旁边多了一行灵活仓储附加费。唐沅签完字，把增长图放回资源评估资料夹，将预约单发给冷库经理。",
-    "explanation": "In this simplified model, low biomass limits total growth through a small starting base; near carrying capacity, resource limits reduce net increase. B denotes biomass, K=100 biomass units is carrying capacity, and r=1 per teaching-time unit is the low-density net growth parameter per unit of biomass.\n\nWithout fishing, instantaneous net growth is G(B)=rB(1-B/K). Independent states B=20, 50, 80 give G=16, 25, 16 biomass units per teaching-time unit, not successive years or landed catch. Since G(B)=25-(B-50)^2/100, within 0≤B≤100 the peak is 25 at B=50.\n\nOnly in this fixed-parameter, no-migration, continuous-time model, with biomass maintained at 50 and ongoing removal exactly matching net growth, does 25 correspond to the maximum sustainable model catch rate. Three sample points do not establish a real annual quota.\n\nReal MSY is a reference for the largest average catch supportable over time under specified conditions. Annual limits still require current stock status, environmental and recruitment information, uncertainty, and typically a buffer. The reference alone cannot guarantee next season’s arrivals.",
-    "explanationZh": "在此简化模型中，生物量很少时总增长受基数小的限制；接近环境上限时，资源限制又压低净增加速度。B表示生物量，承载量K=100单位，低密度每单位生物量的净增长参数r=1/教学时间单位。\n\n无捕捞时瞬时净增长率G(B)=rB(1-B/K)。三个独立状态B=20、50、80，对应G=16、25、16个生物量单位每教学时间单位，并非连续三年或上岸量。模型可写成G(B)=25-(B-50)^2/100，所以在0≤B≤100内，B=50时增长率最高为25。\n\n只有在这个定参、无迁移的连续时间模型中，生物量维持在50、持续移除率恰与净增长率相等，25才对应模型内可维持的最大捕获率。这不是从三个点直接推出实际年配额。\n\n现实MSY是在给定条件下可长期支持的最大平均捕量参照。年度限制还需当前种群状态、环境、补充与不确定性信息，通常需要缓冲；参照本身不能保证下一季固定到货。"
+    "storyBody": "“You can take this much every—” Meg reached over and stopped the recording. Ben was standing close to the museum touchscreen. He’d moved the starting amount in the model lake down to twenty units. “Can I still take twenty-five if there’s only this much?” The display was opening the next day. They’d recorded everything else. Until then, they’d both thought that line sounded fine.\n\nThe touchscreen measured fish in units of weight, and the model assumed the lake could support up to a hundred units. When there were few fish, there were fewer fish to produce young. Near a hundred, food and space ran short. The net gain was smaller at both ends than in the middle. Ben moved the starting point to fifty, the amount at which the curve showed the largest gain. After one round of growth it went from fifty to seventy-five. Then he removed twenty-five and it dropped back to fifty. He tried the same steps again and got back to fifty once more. This was the starting point Meg had tried before making the recording.\n\nBen started a new round from twenty. The lake gained only sixteen. Removing twenty-five left eleven, fewer than the lake had started with. Meg started a separate round from eighty. That time the lake also gained just sixteen. Twenty-five was the biggest net gain in the model. The same removal wouldn’t leave the lake where it started at every setting.\n\nMeg deleted the line and left all three starting points on screen. Ben sat next to her and read the three results into the microphone, one by one. When he said “twenty-five,” he tapped the starting value of fifty on the display. “Starting here.”",
+    "storyBodyZh": "扬声器里响了半句：“每回都可以——”杜宁伸手按了停。小成贴着自然馆的触摸屏，把模型湖里开头的鱼量拨到二十格。“就这么多，也给我拿二十五格？”展台明天就开放，别的声音都录完了，只有这句他们刚才还觉得说得顺口。\n\n屏幕上的鱼用重量格算，模型假定这个湖能容下最多一百格。鱼少的时候，能生出新鱼的也少。快到一百格时，食物和空间就紧了。两头自然增加的都不如中间多。小成把开头的鱼量拨到曲线最高点所对应的五十格。他先让模型跑一轮，鱼量从五十加到七十五。再从湖里取走二十五格，屏上的数就回到五十。他又按这个顺序试了一轮，还是回到五十。杜宁录音时试的就是这个起点。\n\n小成重新开了一局，这回从二十格开始。湖里这一轮只多了十六格。再取同样的二十五格，剩的比开始还少，只有十一格。杜宁自己另开一局，把初始鱼量拨到八十格。屏幕上的鱼还是只多了十六格。这个模型里，二十五格是补回能力刚好到最高的时候才有的净增量，取同一个数并不总能回到原来的状态。\n\n杜宁删掉了录好的那句，把三个起点都留在屏幕上。小成就坐在她旁边，把试到的三个数一个个念进了话筒。念到二十五，他拍拍屏上那格五十。“从这儿开始。”",
+    "explanation": "Maximum sustainable yield is the greatest average removal a stock can sustain over the long term under specified conditions. This simple model works out net growth for the round before anything is removed. Starting at fifty, it gains twenty-five and removing twenty-five returns it to fifty. Starting at twenty, it gains just sixteen and removing twenty-five reduces the stock.",
+    "explanationZh": "最大可持续产量是特定条件下种群长期能支撑的最高平均移除量。这个简化模型先计算一轮自然净增，再取走一部分。五十格时净增达到二十五格，取走二十五格恰好回到五十。起点换成二十格时净增只有十六格，取走二十五格后比原来更少。"
   },
   {
     "id": "0831-bycatch",
@@ -23382,48 +23370,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Fisheries",
     "fieldTitleZh": "渔业",
     "mode": "concept-fable",
-    "titleZh": "签字栏上的便签",
-    "summaryZh": "餐厅们等着确定下一季度的食材成本。孟青手里的两份鱼货记录，目标鱼到货量差不多，附件却不一样。",
+    "titleZh": "小鱼没有上岸",
+    "summaryZh": "两张秤台照看着像差不多的一天，姚文却在底下翻出一条没有上岸的小鱼。",
     "storyParagraphsZh": [
-      "海边几家餐厅已经把下一季度的菜单排好，只等采购合作社锁定鱼货供应。孟青负责在两家长期供货方之间做选择：两边记录里的目标鱼上岸量相近，其中一家价格明显更低。厨师们等着固定成本，她也已经把那份便宜的季度合同放到了签字夹最上面。",
-      "下午，她在另一家供应记录的附件里看到了一页平时很少进入菜单会议的内容：作业过程中还有一些没有作为目标鱼上岸销售的生物，其中一部分被弃回，而这些弃回个体中有些后续情况无法确认。记录旁还注明，有些非目标生物也是其他动物的食物，还有一些属于别的渔民赖以谋生的种群。孟青第一次发现，餐厅最终收到多少目标鱼，只描述了捕捞活动的一部分。",
-      "她又翻回价格更低的那份记录，弃获一栏只有零散备注。两边到底有多大差别，还比不出来。另一份资料里，一尾非目标鱼放回时仍能游动，之后是否存活却不知道。孟青在这一行旁边贴上“未知”，没有把空格填成零。",
-      "孟青把季度合同收回签字夹，先让合作社延长一小段现有采购安排，同时请两边用可比较的方式补充能提供的弃获和后续信息。当天主厨来问下一季价格，她只能先给出更贵的短期报价。菜单已经排好，固定成本却还得再等等。",
-      "第二天早上，主厨们来开菜单会。桌上仍摆着两份目标鱼到货记录，旁边多了一张画着简单食物关系箭头的便签和几处标着“未知”的黄色标签。有人把季度合同推到孟青面前，她没有拿笔，而是先把那张便签压在合同签字栏上，请大家把没进餐厅箱子的那部分也看完。"
+      "海港展把两张秤台照片排在一起。志愿者把纸角扶平，姚文看见底下还压了一张。那条小鱼只有人手那么长，在船舷边的水里刚露了个背。两份说明今天要定了。姚文原先写的是，两条船带回了重量相近的同种目标鱼，差不多的一天。",
+      "她看了随船观察记录，才知道小鱼从哪儿来。左边那条船的观察员记了这尾鱼。它是随目标鱼一起被捕到的，放回海时还能游。那一页就到那里，它后来活没活，没有记录。右边那条船，展览拿到的只有岸上目标鱼的重量，没有海上的观察资料。两张秤台照片上看不出的事情，不能写成没发生。",
+      "隔壁的展墙上，一张放大的照片里，海鸟嘴里叼着同种小鱼。姚文本来要把两张秤台照排成一条等宽的窄边，摄影师正准备裁字卡。这下她请他把两张照片移开一点，在正中留出小鱼的位置。左边写下有一尾误捕的小鱼被放回、后续不明，右边写没有收到海上观察资料。当天要重裁两张字卡，旧标题也放不回原处了。",
+      "开门后，一个孩子在小鱼下面认了半天。妈妈问他去哪儿了。他走到隔壁展墙，指着海鸟嘴里那点银色。“这也是那种鱼。”"
     ],
-    "overallZh": "这篇在讲：目标渔获上岸量只描述捕捞影响的一部分；未上岸的非目标生物仍可能受伤或死亡，并与其他物种、栖息地和人的利用关系相连，因此不能把未知或弃回自动记成零影响。",
+    "overallZh": "两张秤台照看着像差不多的一天，姚文却在底下翻出一条没有上岸的小鱼。",
     "conceptNameZh": "兼捕与生态系统渔业",
     "explanationParagraphsZh": [
-      "捕捞活动除了目标渔获，还可能捕到非目标生物，其中一部分会被弃回。释放时还能游动并不能证明最终存活，因为之后仍可能受到受伤、应激或捕食等影响。",
-      "如果后续结果未知，合理做法是保留未知，而不是填成零死亡或自行编出死亡率。",
-      "未上岸生物仍可能属于其他种群、参与食物关系，或与其他渔业和栖息地相联系，因此只看目标鱼上岸量不足以描述全部影响。但一份记录更完整也不等于对应供应方实际影响一定更小，记录不足也不证明另一方更差。把这些信息纳入判断只是生态系统视角的一个入口，不等于完成了完整的生态系统渔业管理。"
+      "兼捕包括捕捞时意外捕获的非目标生物。上岸称重只看到了记录的一部分，误捕后放回的个体也可能受伤或死亡。生态系统视角还会问这些生物与食物、栖息地和其他使用者有什么关系。故事中的记录足以显示该问的问题，无法用两趟船给总体影响排名。"
     ],
     "moduleZh": {
-      "intro": "把‘卖上岸的目标鱼’和‘捕捞过程中还影响了什么’分开，再把未知的释放后结果保留为未知。",
-      "diagramTitle": "为什么两家目标鱼上岸量相近，仍不足以说明捕捞影响相近",
+      "intro": "别让码头的称重成为唯一的画面。",
+      "diagramTitle": "秤台照之外还有什么",
       "diagramSteps": [
-        "先比较两家相近的目标鱼上岸记录，确认这只描述进入销售链的目标渔获",
-        "再查看是否存在被捕获但未作为目标鱼上岸销售的非目标生物和弃回记录",
-        "对释放个体区分‘释放时仍活着’与‘最终存活’，缺少后续信息时保留未知",
-        "考虑非目标生物被移除或受伤死亡后，可能怎样影响以它们为食的动物、相关种群和其他渔民的生计",
-        "据此把采购或管理判断从单一上岸量扩展到更多影响信息，但不把一次记录扩充当成完整生态系统管理"
+        "确认码头记录的范围",
+        "加入有的海上证据",
+        "给未知留位置",
+        "看它在海里还有什么作用",
+        "只写证据能支持的结论"
       ],
       "diagramStepNotes": [
-        "目标鱼上岸量不能代表捕捞过程中所有生物影响。",
-        "不同制度对兼捕和保留非目标渔获的术语可能不同，本篇聚焦未上岸弃获及其影响。",
-        "释放时游动只是当下状态，不等于之后一定存活；未知既不能记零，也不能自行编死亡数。",
-        "生态关系意味着未售出的生物仍可能影响或受到其他种群和人类利用的联系，但不能据此把某一鱼群变化全部归因于兼捕。",
-        "一次记录变得更完整只是让判断信息增加，不等于已经建立完整生态系统模型或现实捕捞处方。"
+        "两条船上岸的是同种目标鱼，重量相近。",
+        "左边随船记录写下一尾非目标鱼被误捕并放回。",
+        "放回时能游，之后如何未记录；右边没有拿到海上资料。",
+        "展墙上的海鸟以这种小鱼为食。",
+        "记下误捕和两种空缺，无法直接给总体影响排次序。"
       ],
       "mapping": [
-        "相近的目标鱼到货记录 → 两家在销售端看起来相似的部分。",
-        "未上岸的非目标生物 → 原本没有进入餐厅采购比较的捕捞影响。",
-        "释放时仍能游动 → 当下观察，不能替代最终存活信息。",
-        "黄色‘未知’标签 → 不把缺失信息自动当作零影响。",
-        "食物关系便签 → 提醒未上岸生物仍属于更广的生态和人类利用关系。"
+        "秤台照 → 已上岸的目标鱼记录。",
+        "随船观察 → 可补充记录未上岸的捕获。",
+        "海鸟食物照片 → 目标鱼之外的生态联系。"
       ],
-      "boundary": "本篇不根据两份商业记录判断哪一家真实生态影响更大，也不把记录缺失当作实际兼捕更严重。目标渔获变化可能同时受环境、捕捞努力和种群状态等因素影响，不能把任何种群衰退全部归因于一艘船或一种兼捕关系。释放时活着不保证最终存活，未知不能填零或虚构死亡率。把弃获、生态关系和人的取舍纳入判断只是生态系统渔业视角的一部分，不提供现实配额、放流操作或法域法律结论。",
-      "reflection": "如果两家供应方后来都提供了同样完整的弃获记录，但其中一种非目标生物在当地食物关系和其他渔业中的作用明显不同，你还会只比较弃获数量吗？为什么？"
+      "boundary": "有一次误捕并不能估计发生频率，空白也不能作零。比较实际影响要看观察覆盖、对象和条件是否可比，并考虑能否取得放回后及生态关系的证据。",
+      "reflection": "两份海洋展档案的目标鱼重量一样，其中一份记有被意外捕到的非目标生物。另一份海上记录尚未交给展馆，你会怎样准确写图注？还要找哪些证据才可能比较？"
     },
     "referencesZh": [
       {
@@ -23445,48 +23428,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持渔业判断需要考虑物种相互作用、环境与栖息地、人类活动、多重压力及其取舍；本篇只借用这一更广视角说明为什么目标上岸量不足以代表全部影响，不把一次记录扩充写成完整生态系统模型，也不据此给出现实配额或唯一归因。"
       }
     ],
-    "title": "The Note on the Signature Line",
-    "summary": "The restaurants are waiting to fix next quarter's ingredient costs. Meng Qing has two fish-supply records with similar target-fish deliveries but different supporting information.",
+    "title": "The Little Fish Never Reached the Quay",
+    "summary": "The two pictures at the quay look like much the same day. Then Joan finds a photograph of a fish that never came ashore.",
     "storyParagraphs": [
-      "Several seaside restaurants have already planned their menus for the next quarter and are waiting only for their purchasing cooperative to secure the fish supply. Meng Qing is responsible for choosing between two long-term suppliers. Their records show similar landed quantities of the target fish, while one supplier offers a clearly lower price. The chefs are waiting for fixed costs, and she has already placed the cheaper quarterly contract at the top of the signature folder.",
-      "That afternoon, she finds a page in the other supplier's supporting records that rarely appears in menu meetings. During fishing operations, other organisms had also been caught without being landed and sold as the target fish; some were discarded, and the later outcomes of some of those discarded animals could not be confirmed. The notes also indicate that some non-target organisms are food for other animals, while others belong to populations on which other fishers depend for their livelihoods. Meng Qing realizes for the first time that the amount of target fish eventually received by the restaurants describes only part of the fishing activity.",
-      "She turns back to the cheaper supplier's record. The discard column holds only scattered notes; she cannot yet tell how the two suppliers' impacts compare. In the other file, one non-target fish was still swimming at release, but its later survival is unknown. Meng Qing puts an “unknown” label beside that entry and leaves the blank without a zero.",
-      "Meng Qing returns the quarterly contract to the folder. She arranges a short extension of the existing supply and asks both suppliers for comparable discard and follow-up information where available. When a chef calls that day to ask about next season's price, she can offer only the more expensive short-term quote. The menus are ready; the fixed costs will have to wait.",
-      "The next morning, the chefs arrive for the menu meeting. The two target-fish delivery records are still on the table, now beside a note with a simple food-web arrow and several yellow labels marked “unknown.” Someone pushes the quarterly contract toward Meng Qing. She does not pick up the pen. Instead, she places the note over the signature line and asks everyone to finish looking at the part that never entered the restaurant boxes."
+      "The harbour exhibition had two photos of the weighing station side by side. A volunteer straightened a corner, and Joan found another picture underneath. The fish was barely as long as a hand. All she could see was its back in the water alongside the boat. Joan needed to finish both captions that day. Both boats had landed about the same weight of the same target fish. “Two very similar trips,” she’d written.",
+      "She checked the onboard records to find out where the little fish came from. An observer on the boat on the left had made a note of it. It came up with the fish the crew were after and was still able to swim when it was put back. The note ended there. Nobody had recorded whether it lived afterwards. For the boat on the right, the exhibition had only the weight of the target fish on the quay. It had no observations from the trip. The photos of the scales couldn’t tell her what had or hadn’t happened at sea.",
+      "On the next exhibition wall there was a close-up of a seabird with the same kind of small fish in its beak. Joan had meant to keep a narrow, even border around the two photos of the scales. The photographer was about to trim the cards. She asked him to move the two photos apart and leave space for the little fish in the middle. On the left she recorded the incidental catch, the return to the water and the unknown outcome. On the right she said the exhibition hadn’t received any onboard observations. Both cards would have to be cut again, and the old heading no longer fitted.",
+      "After opening, a child stood under the photo for a long time. His mum asked where he was going. He walked to the next wall, pointed to a flash of silver in the bird’s beak and said, “That’s the same kind of fish.”"
     ],
-    "overall": "This article explains that landed target catch describes only part of fishing impacts. Non-target organisms that are not landed can still be injured or die and can remain connected to other species, habitats, and human uses, so unknown outcomes or discarded organisms cannot automatically be counted as zero impact.",
+    "overall": "The two pictures at the quay look like much the same day. Then Joan finds a photograph of a fish that never came ashore.",
     "conceptName": "Bycatch and ecosystem-based fisheries",
     "explanationParagraphs": [
-      "Fishing can catch non-target organisms in addition to the target catch, and some of these organisms may be discarded. Being able to swim at the time of release does not prove eventual survival, because injury, stress, predation, or other effects may still lead to later mortality.",
-      "When the later outcome is unknown, the appropriate representation is to retain that uncertainty rather than record zero mortality or invent a mortality rate.",
-      "Organisms that are not landed may still belong to other populations, participate in food-web relationships, or connect to other fisheries and habitats, so target-fish landings alone cannot describe the full set of impacts. But more complete records do not mean that the corresponding supplier necessarily had lower actual impacts, and missing records do not prove that another supplier was worse. Bringing this information into a decision is only one entry point into an ecosystem perspective, not a complete implementation of ecosystem-based fisheries management."
+      "Bycatch includes animals caught incidentally when crews are fishing for something else. Weighing the fish brought ashore captures only part of what happened. Even animals that enter the water alive can be injured or die later. An ecosystem view also asks how those animals fit into food webs, habitats and human uses. Two boat records can raise those questions without supplying a ranking."
     ],
     "module": {
-      "intro": "Separate 'target fish sold after landing' from 'what else was affected during fishing,' and preserve unknown post-release outcomes as unknown.",
-      "diagramTitle": "Why Are Similar Target-Fish Landings Still Not Enough to Show Similar Fishing Impacts?",
+      "intro": "A weight at the quay tells only part of the story.",
+      "diagramTitle": "What the weighing station can’t show",
       "diagramSteps": [
-        "First compare the two suppliers' similar target-fish landing records and recognize that these describe only the target catch entering the sales chain",
-        "Then check whether non-target organisms were caught but not landed and sold as target fish, including any discard records",
-        "For released organisms, distinguish 'alive at release' from 'eventual survival' and retain unknown outcomes when follow-up information is missing",
-        "Consider how removal, injury, or death of non-target organisms could affect animals that eat them, related populations, and other fishers' livelihoods",
-        "Use that broader information to expand purchasing or management judgment beyond landing quantity alone without treating one improvement in records as complete ecosystem management"
+        "Check the scope of the landing records",
+        "Add the evidence from the trip",
+        "Record what remains unknown",
+        "Look for a wider role",
+        "Keep the conclusion within the evidence"
       ],
       "diagramStepNotes": [
-        "Target-fish landings do not represent every biological effect of fishing activity.",
-        "Terminology for bycatch and retained non-target catch can vary across management systems; this article focuses on discarded organisms that were not landed and their impacts.",
-        "Swimming at release is only an immediate condition and does not mean the organism definitely survives afterward; unknown outcomes cannot be recorded as zero or replaced by an invented mortality number.",
-        "Ecological relationships mean that organisms not sold can still affect or be connected to other populations and human uses, but this does not prove that all change in a particular stock was caused by bycatch.",
-        "More complete records increase the information available for judgment; they do not by themselves constitute a complete ecosystem model or a real-world fishing prescription."
+        "The boats brought back similar weights of the same target species.",
+        "An observer recorded one small non-target fish caught and returned to the water.",
+        "The fish could swim when returned, but nobody recorded its later fate. The other trip has no onboard data in the exhibition.",
+        "The next panel shows a seabird eating the same kind of small fish.",
+        "Record the incident and the gaps. The two records cannot establish a ranking of overall effects."
       ],
       "mapping": [
-        "Similar target-fish delivery records → the part of the two suppliers that looks similar at the sales end.",
-        "Non-target organisms that were not landed → fishing impacts that had originally been absent from the restaurant purchasing comparison.",
-        "Still able to swim at release → an immediate observation that cannot replace information about eventual survival.",
-        "Yellow 'unknown' labels → preserving missing information rather than automatically treating it as zero impact.",
-        "Food-web note → a reminder that organisms that never reach the market still belong to wider ecological and human-use relationships."
+        "Photos at the quay → Records of target fish landed.",
+        "Onboard observations → Evidence about catch that may never reach the dock.",
+        "Seabird photo → A food-web link beyond the target species."
       ],
-      "boundary": "This article does not use the two commercial records to determine which supplier has the larger real ecological impact, and it does not treat missing records as evidence of more severe actual bycatch. Changes in target catch or stock condition may also be influenced by the environment, fishing effort, stock dynamics, and other factors, so decline in a population cannot be attributed entirely to one vessel or one bycatch relationship. Being alive at release does not guarantee eventual survival, and unknown outcomes must not be recorded as zero or assigned an invented mortality rate. Bringing discards, ecological relationships, and human trade-offs into judgment is only one part of an ecosystem-based fisheries perspective and does not provide real quotas, release procedures, or jurisdiction-specific legal conclusions.",
-      "reflection": "If both suppliers later provided equally complete discard records, but one non-target species played a clearly different role in the local food web and in other fisheries, would you still compare only the number discarded? Why or why not?"
+      "boundary": "One observation cannot establish an overall rate, and an empty log cannot be treated as zero. Comparisons need comparable observation coverage, species and conditions, plus evidence about what happens after release and how ecological links may be affected.",
+      "reflection": "Two fishing records show the same weight of target fish. One lists an animal that was caught incidentally. For the other, the museum hasn’t received any onboard notes. What can the captions say now, and what evidence would be needed to compare the trips?"
     },
     "references": [
       {
@@ -23524,10 +23502,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using13perspectives;4real ordinary ChatGPT GPT-5.6 Sol High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "Several seaside restaurants have already planned their menus for the next quarter and are waiting only for their purchasing cooperative to secure the fish supply. Meng Qing is responsible for choosing between two long-term suppliers. Their records show similar landed quantities of the target fish, while one supplier offers a clearly lower price. The chefs are waiting for fixed costs, and she has already placed the cheaper quarterly contract at the top of the signature folder.\n\nThat afternoon, she finds a page in the other supplier's supporting records that rarely appears in menu meetings. During fishing operations, other organisms had also been caught without being landed and sold as the target fish; some were discarded, and the later outcomes of some of those discarded animals could not be confirmed. The notes also indicate that some non-target organisms are food for other animals, while others belong to populations on which other fishers depend for their livelihoods. Meng Qing realizes for the first time that the amount of target fish eventually received by the restaurants describes only part of the fishing activity.\n\nShe turns back to the cheaper supplier's record. The discard column holds only scattered notes; she cannot yet tell how the two suppliers' impacts compare. In the other file, one non-target fish was still swimming at release, but its later survival is unknown. Meng Qing puts an “unknown” label beside that entry and leaves the blank without a zero.\n\nMeng Qing returns the quarterly contract to the folder. She arranges a short extension of the existing supply and asks both suppliers for comparable discard and follow-up information where available. When a chef calls that day to ask about next season's price, she can offer only the more expensive short-term quote. The menus are ready; the fixed costs will have to wait.\n\nThe next morning, the chefs arrive for the menu meeting. The two target-fish delivery records are still on the table, now beside a note with a simple food-web arrow and several yellow labels marked “unknown.” Someone pushes the quarterly contract toward Meng Qing. She does not pick up the pen. Instead, she places the note over the signature line and asks everyone to finish looking at the part that never entered the restaurant boxes.",
-    "storyBodyZh": "海边几家餐厅已经把下一季度的菜单排好，只等采购合作社锁定鱼货供应。孟青负责在两家长期供货方之间做选择：两边记录里的目标鱼上岸量相近，其中一家价格明显更低。厨师们等着固定成本，她也已经把那份便宜的季度合同放到了签字夹最上面。\n\n下午，她在另一家供应记录的附件里看到了一页平时很少进入菜单会议的内容：作业过程中还有一些没有作为目标鱼上岸销售的生物，其中一部分被弃回，而这些弃回个体中有些后续情况无法确认。记录旁还注明，有些非目标生物也是其他动物的食物，还有一些属于别的渔民赖以谋生的种群。孟青第一次发现，餐厅最终收到多少目标鱼，只描述了捕捞活动的一部分。\n\n她又翻回价格更低的那份记录，弃获一栏只有零散备注。两边到底有多大差别，还比不出来。另一份资料里，一尾非目标鱼放回时仍能游动，之后是否存活却不知道。孟青在这一行旁边贴上“未知”，没有把空格填成零。\n\n孟青把季度合同收回签字夹，先让合作社延长一小段现有采购安排，同时请两边用可比较的方式补充能提供的弃获和后续信息。当天主厨来问下一季价格，她只能先给出更贵的短期报价。菜单已经排好，固定成本却还得再等等。\n\n第二天早上，主厨们来开菜单会。桌上仍摆着两份目标鱼到货记录，旁边多了一张画着简单食物关系箭头的便签和几处标着“未知”的黄色标签。有人把季度合同推到孟青面前，她没有拿笔，而是先把那张便签压在合同签字栏上，请大家把没进餐厅箱子的那部分也看完。",
-    "explanation": "Fishing can catch non-target organisms in addition to the target catch, and some of these organisms may be discarded. Being able to swim at the time of release does not prove eventual survival, because injury, stress, predation, or other effects may still lead to later mortality.\n\nWhen the later outcome is unknown, the appropriate representation is to retain that uncertainty rather than record zero mortality or invent a mortality rate.\n\nOrganisms that are not landed may still belong to other populations, participate in food-web relationships, or connect to other fisheries and habitats, so target-fish landings alone cannot describe the full set of impacts. But more complete records do not mean that the corresponding supplier necessarily had lower actual impacts, and missing records do not prove that another supplier was worse. Bringing this information into a decision is only one entry point into an ecosystem perspective, not a complete implementation of ecosystem-based fisheries management.",
-    "explanationZh": "捕捞活动除了目标渔获，还可能捕到非目标生物，其中一部分会被弃回。释放时还能游动并不能证明最终存活，因为之后仍可能受到受伤、应激或捕食等影响。\n\n如果后续结果未知，合理做法是保留未知，而不是填成零死亡或自行编出死亡率。\n\n未上岸生物仍可能属于其他种群、参与食物关系，或与其他渔业和栖息地相联系，因此只看目标鱼上岸量不足以描述全部影响。但一份记录更完整也不等于对应供应方实际影响一定更小，记录不足也不证明另一方更差。把这些信息纳入判断只是生态系统视角的一个入口，不等于完成了完整的生态系统渔业管理。"
+    "storyBody": "The harbour exhibition had two photos of the weighing station side by side. A volunteer straightened a corner, and Joan found another picture underneath. The fish was barely as long as a hand. All she could see was its back in the water alongside the boat. Joan needed to finish both captions that day. Both boats had landed about the same weight of the same target fish. “Two very similar trips,” she’d written.\n\nShe checked the onboard records to find out where the little fish came from. An observer on the boat on the left had made a note of it. It came up with the fish the crew were after and was still able to swim when it was put back. The note ended there. Nobody had recorded whether it lived afterwards. For the boat on the right, the exhibition had only the weight of the target fish on the quay. It had no observations from the trip. The photos of the scales couldn’t tell her what had or hadn’t happened at sea.\n\nOn the next exhibition wall there was a close-up of a seabird with the same kind of small fish in its beak. Joan had meant to keep a narrow, even border around the two photos of the scales. The photographer was about to trim the cards. She asked him to move the two photos apart and leave space for the little fish in the middle. On the left she recorded the incidental catch, the return to the water and the unknown outcome. On the right she said the exhibition hadn’t received any onboard observations. Both cards would have to be cut again, and the old heading no longer fitted.\n\nAfter opening, a child stood under the photo for a long time. His mum asked where he was going. He walked to the next wall, pointed to a flash of silver in the bird’s beak and said, “That’s the same kind of fish.”",
+    "storyBodyZh": "海港展把两张秤台照片排在一起。志愿者把纸角扶平，姚文看见底下还压了一张。那条小鱼只有人手那么长，在船舷边的水里刚露了个背。两份说明今天要定了。姚文原先写的是，两条船带回了重量相近的同种目标鱼，差不多的一天。\n\n她看了随船观察记录，才知道小鱼从哪儿来。左边那条船的观察员记了这尾鱼。它是随目标鱼一起被捕到的，放回海时还能游。那一页就到那里，它后来活没活，没有记录。右边那条船，展览拿到的只有岸上目标鱼的重量，没有海上的观察资料。两张秤台照片上看不出的事情，不能写成没发生。\n\n隔壁的展墙上，一张放大的照片里，海鸟嘴里叼着同种小鱼。姚文本来要把两张秤台照排成一条等宽的窄边，摄影师正准备裁字卡。这下她请他把两张照片移开一点，在正中留出小鱼的位置。左边写下有一尾误捕的小鱼被放回、后续不明，右边写没有收到海上观察资料。当天要重裁两张字卡，旧标题也放不回原处了。\n\n开门后，一个孩子在小鱼下面认了半天。妈妈问他去哪儿了。他走到隔壁展墙，指着海鸟嘴里那点银色。“这也是那种鱼。”",
+    "explanation": "Bycatch includes animals caught incidentally when crews are fishing for something else. Weighing the fish brought ashore captures only part of what happened. Even animals that enter the water alive can be injured or die later. An ecosystem view also asks how those animals fit into food webs, habitats and human uses. Two boat records can raise those questions without supplying a ranking.",
+    "explanationZh": "兼捕包括捕捞时意外捕获的非目标生物。上岸称重只看到了记录的一部分，误捕后放回的个体也可能受伤或死亡。生态系统视角还会问这些生物与食物、栖息地和其他使用者有什么关系。故事中的记录足以显示该问的问题，无法用两趟船给总体影响排名。"
   },
   {
     "id": "0831-fisheries-co-management",
@@ -23537,48 +23515,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Fisheries",
     "fieldTitleZh": "渔业",
     "mode": "concept-fable",
-    "titleZh": "透明纸上的边界",
-    "summaryZh": "程放想在周五前定好一条渔业作业边界。办公室里的直线很省事，渔民带来的几张透明纸却让它不再那么简单。",
+    "titleZh": "最后一班谁来等",
+    "summaryZh": "登记窗口要关了，最后一批船还没回。新办法该让谁留下，渔业站要和两个组织一起定。",
     "storyParagraphsZh": [
-      "渔港管理站准备试行一条临时作业边界，把一小片水域里的定置网作业和流动作业尽量分开，看看两类作业反复挤到同一处的情况能不能减少。程放负责在周五前把线定下来。办公室已经画好一版：沿着图上最直的方向切过去，标记少，之后巡查看图也方便。",
-      "第一次看图时，两类作业的人都来了。长期布设定置网的使用者把不同潮位下常用的网位画在透明纸上，做流动作业的人则标出常用作业水面。几张纸叠起来后，程放发现，原直线会把一段常用网位排出定置网可用区域；如果这些作业转到试行分区外的相邻水面，就可能与那里已有的流动作业重新重叠。图内分开了，问题却可能被挤到图外。",
-      "两边也没有同一个答案。定置网一方希望保留一段长期使用的位置，流动作业一方则担心那会让可用水面变窄。按原先做法，程放完全可以听完意见后由管理站自己选一个折中方案；但这项试行的授权文件本来就允许管理站把这一个边界位置与两类作业代表共同确定。程放于是把三个可选方案并排摊开，管理人员和两类受影响代表一起删掉不能接受的版本，最后共同定下一条。",
-      "管理站要把共同定下的边界正式发出，再汇总记录、安排复看。两类作业代表也分好任务，记下重叠、异常和各自使用位置的变化，到时一起解释记录。管理站得重做一套试行图，几位代表则把原定离港的下午留给了记录方法的核对。墙上的钟走过了原本散会的时间，三张方案纸还铺在桌上。",
-      "周五下午，新图被铺在码头仓库的木桌上。程放拿起原来的直线稿，和新图比了几秒，最后把旧稿卷起来塞进图筒。桌边那支用了半截的铅笔还压着新边界，旁边空出一小块位置，留给下一次复看时继续画。"
+      "“这格写零，还是空着？”林悦拿着渔港的回港登记本，码头管理员都在收外套了。半小时后还有几条船回来。有人昨天也没赶上登记，下船时只把没盖章的单子塞进衣袋。月底要把记下来的上岸量整理出来，少一张单就不知道那条船带了多少回来。",
+      "地方渔业站要试行新的登记办法。早回港的渔船组想把人员都放在白天忙的两小时，常晚回的那组希望晚一些还能当面递交。林悦把两组回岸的时段分别写在两块纸板上，递给来开会的人圈。“这回定下来，要你们一起签。”试点说明写得很清楚。只限这个月的登记点和开放时段，由渔业站和两组的代表共同定。",
+      "没人愿意把早班撤掉。他们把两块纸板并在一起，留下白天本来就排队的时段，在几个常有晚船回来的日子加一段晚班，登记点还设在上岸用的那扇门边。两组代表和渔业站的人都同意并签了字。两边都要找人留下轮值，渔业站负责发出新安排、派人值守并整理记录。月底三方还得再坐一次，把回岸名单和交到的单子对起来，看看哪些时段仍有人没交上，再共同决定要不要换。",
+      "晚班第一天，年轻船员走到原来总是关着门的窗口，把上岸单从衣袋里拿出来。这回林悦还在。她让他把单子边角摊平，盖完章才问：“你明天也差不多这个点？”"
     ],
-    "overallZh": "这篇在讲一种共同决策形式：资源使用者在明确授权范围内与公共机构共同选择管理安排，并承担相应的记录和复核责任，参与因此不止于提供意见。",
+    "overallZh": "登记窗口要关了，最后一批船还没回。新办法该让谁留下，渔业站要和两个组织一起定。",
     "conceptNameZh": "渔业共同管理",
     "explanationParagraphsZh": [
-      "本例把共同决定限制在一个很窄的管理事项：定置网与流动作业之间的临时作业边界。管理站原本拥有决定权，但既有授权允许把这个边界选择与两类受影响使用者共同决定，因此使用者提供的信息不仅进入记录，还实际改变了可选方案和最终边界。",
-      "本例选的是共同作出这一决定的合作形式；现实共同管理还包括不同程度的咨询、合作或委托安排，不能把本例当成唯一合法模板。",
-      "共同管理并不要求各方拥有完全相同的权力，也不表示公共机构退出。管理站仍承担正式发布、汇总和复核责任，使用者则承担约定的观察、记录和解释责任。一次共同决定也不能证明作业冲突、资源状况或生态结果已经改善，后续仍需要实际记录和复看。"
+      "渔业共同管理让主管部门和资源使用者在约定范围里共同决定，也共同承担实施和复核的事。这个试点只共同定当月登记点与时段。三方要同意安排，再把岗位、发布和核对记录分给能办的人。月底还由原来的三方一起看数据、讨论是否改动。"
     ],
     "moduleZh": {
-      "intro": "本例关注共同作出决定的合作形式：在一个明确授权的事项上分享选择，并让后续责任与之相配。现实共同管理还有其他权责分配形式。",
-      "diagramTitle": "为什么提供作业数据还不等于共同管理",
+      "intro": "先看哪些决定真是一起作的，再看作完以后谁负责。",
+      "diagramTitle": "从共同定轮值到一起复查",
       "diagramSteps": [
-        "管理站先明确试行事项：只决定定置网与流动作业之间的一条临时作业边界",
-        "两类受影响作业代表提供各自实际使用位置，使原先直线方案暴露出新的重叠问题",
-        "依据既有授权，管理站不再独自决定，而是让管理人员与两类代表共同从可选边界中作出选择",
-        "最终边界确定后，管理站保留正式发布和汇总职责，两类代表承担约定的使用记录和异常说明责任",
-        "到复看时间，各方用共同收集和解释的信息重新评估这条边界是否需要维持或调整"
+        "明确可共同决定的范围",
+        "拿出各组实际碰到的问题",
+        "三方定下试行办法",
+        "分好实施工作",
+        "回来共看结果"
       ],
       "diagramStepNotes": [
-        "具体管理对象必须明确；本例讨论的是两类作业安排，不是通航权、配额或整个渔业治理体系。",
-        "地方经验显示原分区可能把作业挤到相邻水面；这仍需实际记录检验。收集意见和数据本身不能证明已经分享了本例的共同决定权。",
-        "共享权力可以是不均等的；关键是使用者在授权范围内确实能影响决定，而不是只旁听结果。",
-        "权力与责任需要相配：谁参与选择，也需要承担与该范围相符的实施、记录或复核责任。",
-        "一次共同选择只是一个治理安排，不能单凭会议或新边界宣称冲突、渔获或生态状况已经改善。"
+        "这一月的试点只涉及渔获上岸登记的点位和时间。",
+        "早回有排队，晚回时窗口已经关上。",
+        "保留早班，在常有晚归船的几个日子加一段晚班，一起签字。",
+        "两方组织帮忙轮值，渔业站公布、安排值班并整理记录。",
+        "把回岸名单与收到的单子对上，三方共同决定是否调整。"
       ],
       "mapping": [
-        "三条可选边界 → 授权范围内真正可以共同决定的管理选项。",
-        "定置网代表与流动作业代表 → 两类直接受该边界影响的资源使用者。",
-        "透明纸上的实际作业位置 → 地方使用经验进入管理判断的证据。",
-        "管理站正式发布与汇总 → 公共机构仍保留的职责。",
-        "下一次共同复看 → 决定、实施、记录与评估形成连续责任链。"
+        "三方签字 → 有限范围内共同决定，不止征询意见。",
+        "轮值、发布和记录 → 分别承担试行的职责。",
+        "回岸名单与上岸单 → 复核缺报需要的不同记录。"
       ],
-      "boundary": "本篇只展示一个已存在授权下的局部共同管理环节，不说明现实法域中的具体法权、配额或许可安排。共享权力不必均等，各方能力和责任也可能不同；仅参加会议、提供数据或听取汇报并不自动构成共同管理。地方经验和调查资料都需要检验，任何单一代表也不能自动代表所有受影响者。一次共同决定不保证冲突、渔获或生态状况改善，也不把作业边界解释为禁航线。",
-      "reflection": "如果管理站仍让两类作业者记录数据、参加每次讨论，却规定最终边界只能由管理站在会后独自选择，这和故事里的安排相比，真正少了哪一部分？"
+      "boundary": "各地的代表范围、正式权限、执行职责和不一致时的处理方式都可能不同。这里讲的是一个经约定的登记试点，收上一张单只能说明当晚有一人办成，不能证明整体缺报已经解决。",
+      "reflection": "湖边试点请渔民帮忙记录巡查，但何时复核和怎样用记录都由办公室自行决定。如果希望让使用者一起决定其中一件事，应明确哪些范围、职责和复核依据？"
     },
     "referencesZh": [
       {
@@ -23594,48 +23567,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持共同管理中的角色、数据收集与解释、决策实施和评估职责需要相互匹配，并支持不同伙伴和问题尺度下的分享安排并非固定比例；本篇只展示一个授权边界决定，明确协助采数本身不等于获得完整管理权。"
       }
     ],
-    "title": "The Boundary on the Transparent Sheets",
-    "summary": "Cheng Fang wants a fishing boundary settled by Friday. The office's straight line is convenient, until fishers lay their transparent sheets over it.",
+    "title": "Who Will Wait for the Last Boats?",
+    "summary": "The reporting desk is about to close and the last boats are still out. The fisheries office and two groups have to agree who will keep it open.",
     "storyParagraphs": [
-      "The fishing port management office is preparing to trial a temporary operating boundary intended to separate set-net operations and mobile fishing operations in a small area of water and see whether repeated overlap between the two can be reduced. Cheng Fang is responsible for fixing the line by Friday. The office has already drawn one version: it cuts across the chart in the straightest direction, requires fewer markers, and will be easy to read during later inspections.",
-      "Representatives of both activities attend the first map review. Set-net users draw their usual net positions at different tides on transparent sheets; mobile operators mark their usual fishing areas. When the sheets are overlaid, Cheng Fang sees that the original line would exclude some customary net positions from the area available to set nets. If those operations moved into adjacent water outside the small zoning trial, they could overlap with mobile fishing already there. Separation inside the trial might simply displace the problem beyond it.",
-      "The two sides do not share a single preferred answer either. The set-net side wants to retain a section it has long used, while the mobile-operation side worries that doing so would narrow the water available to them. Under the original process, Cheng Fang could simply listen to both sides and let the management office choose a compromise afterward. But the authorization for this trial already allows the management office to determine this particular boundary jointly with representatives of both affected groups. Cheng Fang therefore lays out three alternative lines, and management staff and representatives from both sides jointly eliminate the unacceptable versions and settle on one together.",
-      "The office will formally issue the jointly chosen boundary, consolidate the records, and arrange the review. Representatives of both activities divide up the work of recording overlap, unusual events, and changes in their own operating locations, then interpreting those records together. The office has to redo the trial charts, and several representatives stay to check recording methods on an afternoon they had planned to leave port. The clock passes the original finishing time while the three alternative charts still lie on the table.",
-      "On Friday afternoon, the new chart is spread across the wooden table in the dockside warehouse. Cheng Fang lifts the original straight-line draft and compares it with the new one for a few seconds, then rolls the old version up and puts it into the map tube. A half-used pencil still rests across the new boundary, with a small blank area beside it left for the next review."
+      "“Do I put zero here or leave it blank?” Elise was holding the harbour log. The quay attendants were already putting their coats on. There were boats due back in half an hour. One crew had missed the desk the day before too. They’d tucked the unstamped form into a jacket pocket and gone home. When it came time to tally the month’s landings, a missing form meant they wouldn’t know how much that boat had brought back.",
+      "The local fisheries office wanted to try a new reporting arrangement. Boats that got back early wanted both attendants at the desk for the busiest two hours in the afternoon. The group that often came in late wanted a chance to hand in their forms too. Elise marked both groups’ return times on pieces of card and passed them around the meeting. “You’ll both have to sign before we go ahead.” The trial agreement was clear. For this month, the office and the two groups’ representatives would decide the reporting point and hours together.",
+      "Nobody wanted to lose the early shift. They laid the two cards side by side. They kept the busy afternoon hours, added a later period on days more boats arrived late and kept the desk by the door the crews used when they came ashore. Both representatives and the office agreed and signed. Each group would find people to help with the shifts. The office would announce the hours, staff the desk and keep the records together. At the end of the month all three parties would check the list of returning boats against the forms that had come in, then jointly decide whether to change the hours again.",
+      "On the first late shift a young crew member came up to the window that was usually closed by then. He pulled the landing form out of his pocket. This time Elise was still there. She asked him to flatten the corners, stamped the form and said, “About the same time tomorrow?”"
     ],
-    "overall": "This article illustrates a cooperative form of co-management: within a defined authorization, resource users and the public authority choose a management arrangement jointly and take on corresponding recording and review responsibilities, so participation goes beyond supplying comments.",
+    "overall": "The reporting desk is about to close and the last boats are still out. The fisheries office and two groups have to agree who will keep it open.",
     "conceptName": "Fisheries co-management",
     "explanationParagraphs": [
-      "This example limits the shared decision to one narrow management matter: a temporary operating boundary between set-net and mobile fishing operations. The management office originally held the decision authority, but the existing authorization allows this boundary to be determined jointly with representatives of both affected groups. Their information therefore does more than enter the record; it actually changes the available options and the final boundary.",
-      "This story selects a cooperative form involving a joint decision. Real co-management spans different consultative, cooperative, and delegated arrangements; this example is not the only valid template.",
-      "Co-management does not require every party to hold exactly equal power, nor does it mean that the public authority withdraws. The management office still carries responsibility for formal issuance, consolidation, and review, while resource users carry the agreed responsibilities for observation, recording, and interpretation. A single joint decision also cannot demonstrate that operational conflict, resource condition, or ecological outcomes have already improved; actual records and subsequent review are still needed."
+      "Fisheries co-management shares decisions and responsibilities between public authorities and resource users within an agreed scope. Here the trial shares the choice of reporting hours and location for one month. The partners also divide the work of running the trial and meet again to judge whether the arrangement should change."
     ],
     "module": {
-      "intro": "This example focuses on a cooperative form involving a joint decision: share a choice within a defined authorization and align follow-up duties with it. Other co-management forms distribute authority and responsibility differently.",
-      "diagramTitle": "Why Does Providing Fishing-Use Data Still Not Automatically Mean Co-Management?",
+      "intro": "Ask which decision the partners actually share and who will do the work afterwards.",
+      "diagramTitle": "Agreeing on the reporting shift and checking the result",
       "diagramSteps": [
-        "The management office first defines the trial task narrowly: only the temporary operating boundary between set-net and mobile fishing operations is being decided",
-        "Representatives of both affected fishing activities provide their actual use locations, revealing that the original straight-line option could create new overlap",
-        "Under the existing authorization, the management office does not decide alone but shares the choice among alternative boundaries with representatives of both groups",
-        "After the final boundary is selected, the management office retains formal issuance and record-consolidation duties, while both groups take on agreed recording and explanation responsibilities",
-        "At the scheduled review, all parties use the jointly collected and interpreted information to reconsider whether the boundary should be maintained or adjusted"
+        "Set the scope of the shared decision",
+        "Bring the groups’ needs to the table",
+        "Agree and sign",
+        "Divide the work",
+        "Review the outcome together"
       ],
       "diagramStepNotes": [
-        "The management object must be specific. This example concerns two fishing-operation arrangements, not navigation rights, quotas, or the entire fisheries governance system.",
-        "Local knowledge suggests the original zoning could displace activity into adjacent water; actual records are still needed to test that possibility. Collecting comments and data alone does not establish the joint decision authority illustrated here.",
-        "Shared authority does not have to be equal. The key point is that resource users genuinely influence the decision within the authorized scope rather than merely hearing the result.",
-        "Power and responsibility should correspond: parties that participate in the choice should also take on implementation, recording, or review responsibilities appropriate to that scope.",
-        "One jointly chosen arrangement is only a governance mechanism; the meeting or the new boundary alone cannot demonstrate that conflict, catches, or ecological conditions have improved."
+        "The one-month trial covers only the landing-report desk and hours.",
+        "Early arrivals have queues. Later arrivals find the desk closed.",
+        "Keep the earlier desk hours and add a later period on some days. All three parties sign.",
+        "The groups help with shifts. The office announces the plan, staffs the desk and compiles the records.",
+        "Match returning boats to their forms, then decide jointly whether anything needs to change."
       ],
       "mapping": [
-        "Three alternative boundaries → management options that can genuinely be decided jointly within the authorized scope.",
-        "Set-net and mobile-operation representatives → the two groups of resource users directly affected by the boundary.",
-        "Actual operating locations drawn on transparent sheets → local-use knowledge entering the management decision as evidence.",
-        "Formal issuance and consolidation by the management office → responsibilities that remain with the public authority.",
-        "The next joint review → a continuing chain linking decision, implementation, recording, and evaluation."
+        "Three signatures → Shared authority over a specific decision.",
+        "Staffing, publication and records → Separate responsibilities within the joint trial.",
+        "Returning boats and forms received → Two records needed to identify missed reports."
       ],
-      "boundary": "This article shows only one local co-management step within an existing authorization and does not describe actual legal powers, quotas, or licensing arrangements in any jurisdiction. Shared authority need not be equal, and the capacities and responsibilities of different parties may differ; attending a meeting, supplying data, or hearing a report does not automatically constitute co-management. Local knowledge and survey information both require scrutiny, and no single representative can automatically stand for every affected user. One joint decision does not guarantee improvement in conflict, catch, or ecological condition, and the operating boundary in this story is not a navigation prohibition.",
-      "reflection": "If the management office still asked both groups to collect data and attend every discussion but required the final boundary to be chosen by the office alone after the meeting, what essential element would be missing compared with the arrangement in this story?"
+      "boundary": "Who is represented, who has authority and how disagreements are handled differ across fisheries. This example covers a reporting trial. One form received after hours shows that one crew could use it, and the month-end comparison is still needed.",
+      "reflection": "A lakeside trial asks fishers to help record observations, but the office sets the review and decides how to use the notes. If the parties wanted to share one of those decisions, what scope, responsibilities and evidence would they need to agree on?"
     },
     "references": [
       {
@@ -23667,10 +23635,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using13perspectives;4actual original-conversation ordinary ChatGPT GPT-5.6 Sol High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The fishing port management office is preparing to trial a temporary operating boundary intended to separate set-net operations and mobile fishing operations in a small area of water and see whether repeated overlap between the two can be reduced. Cheng Fang is responsible for fixing the line by Friday. The office has already drawn one version: it cuts across the chart in the straightest direction, requires fewer markers, and will be easy to read during later inspections.\n\nRepresentatives of both activities attend the first map review. Set-net users draw their usual net positions at different tides on transparent sheets; mobile operators mark their usual fishing areas. When the sheets are overlaid, Cheng Fang sees that the original line would exclude some customary net positions from the area available to set nets. If those operations moved into adjacent water outside the small zoning trial, they could overlap with mobile fishing already there. Separation inside the trial might simply displace the problem beyond it.\n\nThe two sides do not share a single preferred answer either. The set-net side wants to retain a section it has long used, while the mobile-operation side worries that doing so would narrow the water available to them. Under the original process, Cheng Fang could simply listen to both sides and let the management office choose a compromise afterward. But the authorization for this trial already allows the management office to determine this particular boundary jointly with representatives of both affected groups. Cheng Fang therefore lays out three alternative lines, and management staff and representatives from both sides jointly eliminate the unacceptable versions and settle on one together.\n\nThe office will formally issue the jointly chosen boundary, consolidate the records, and arrange the review. Representatives of both activities divide up the work of recording overlap, unusual events, and changes in their own operating locations, then interpreting those records together. The office has to redo the trial charts, and several representatives stay to check recording methods on an afternoon they had planned to leave port. The clock passes the original finishing time while the three alternative charts still lie on the table.\n\nOn Friday afternoon, the new chart is spread across the wooden table in the dockside warehouse. Cheng Fang lifts the original straight-line draft and compares it with the new one for a few seconds, then rolls the old version up and puts it into the map tube. A half-used pencil still rests across the new boundary, with a small blank area beside it left for the next review.",
-    "storyBodyZh": "渔港管理站准备试行一条临时作业边界，把一小片水域里的定置网作业和流动作业尽量分开，看看两类作业反复挤到同一处的情况能不能减少。程放负责在周五前把线定下来。办公室已经画好一版：沿着图上最直的方向切过去，标记少，之后巡查看图也方便。\n\n第一次看图时，两类作业的人都来了。长期布设定置网的使用者把不同潮位下常用的网位画在透明纸上，做流动作业的人则标出常用作业水面。几张纸叠起来后，程放发现，原直线会把一段常用网位排出定置网可用区域；如果这些作业转到试行分区外的相邻水面，就可能与那里已有的流动作业重新重叠。图内分开了，问题却可能被挤到图外。\n\n两边也没有同一个答案。定置网一方希望保留一段长期使用的位置，流动作业一方则担心那会让可用水面变窄。按原先做法，程放完全可以听完意见后由管理站自己选一个折中方案；但这项试行的授权文件本来就允许管理站把这一个边界位置与两类作业代表共同确定。程放于是把三个可选方案并排摊开，管理人员和两类受影响代表一起删掉不能接受的版本，最后共同定下一条。\n\n管理站要把共同定下的边界正式发出，再汇总记录、安排复看。两类作业代表也分好任务，记下重叠、异常和各自使用位置的变化，到时一起解释记录。管理站得重做一套试行图，几位代表则把原定离港的下午留给了记录方法的核对。墙上的钟走过了原本散会的时间，三张方案纸还铺在桌上。\n\n周五下午，新图被铺在码头仓库的木桌上。程放拿起原来的直线稿，和新图比了几秒，最后把旧稿卷起来塞进图筒。桌边那支用了半截的铅笔还压着新边界，旁边空出一小块位置，留给下一次复看时继续画。",
-    "explanation": "This example limits the shared decision to one narrow management matter: a temporary operating boundary between set-net and mobile fishing operations. The management office originally held the decision authority, but the existing authorization allows this boundary to be determined jointly with representatives of both affected groups. Their information therefore does more than enter the record; it actually changes the available options and the final boundary.\n\nThis story selects a cooperative form involving a joint decision. Real co-management spans different consultative, cooperative, and delegated arrangements; this example is not the only valid template.\n\nCo-management does not require every party to hold exactly equal power, nor does it mean that the public authority withdraws. The management office still carries responsibility for formal issuance, consolidation, and review, while resource users carry the agreed responsibilities for observation, recording, and interpretation. A single joint decision also cannot demonstrate that operational conflict, resource condition, or ecological outcomes have already improved; actual records and subsequent review are still needed.",
-    "explanationZh": "本例把共同决定限制在一个很窄的管理事项：定置网与流动作业之间的临时作业边界。管理站原本拥有决定权，但既有授权允许把这个边界选择与两类受影响使用者共同决定，因此使用者提供的信息不仅进入记录，还实际改变了可选方案和最终边界。\n\n本例选的是共同作出这一决定的合作形式；现实共同管理还包括不同程度的咨询、合作或委托安排，不能把本例当成唯一合法模板。\n\n共同管理并不要求各方拥有完全相同的权力，也不表示公共机构退出。管理站仍承担正式发布、汇总和复核责任，使用者则承担约定的观察、记录和解释责任。一次共同决定也不能证明作业冲突、资源状况或生态结果已经改善，后续仍需要实际记录和复看。"
+    "storyBody": "“Do I put zero here or leave it blank?” Elise was holding the harbour log. The quay attendants were already putting their coats on. There were boats due back in half an hour. One crew had missed the desk the day before too. They’d tucked the unstamped form into a jacket pocket and gone home. When it came time to tally the month’s landings, a missing form meant they wouldn’t know how much that boat had brought back.\n\nThe local fisheries office wanted to try a new reporting arrangement. Boats that got back early wanted both attendants at the desk for the busiest two hours in the afternoon. The group that often came in late wanted a chance to hand in their forms too. Elise marked both groups’ return times on pieces of card and passed them around the meeting. “You’ll both have to sign before we go ahead.” The trial agreement was clear. For this month, the office and the two groups’ representatives would decide the reporting point and hours together.\n\nNobody wanted to lose the early shift. They laid the two cards side by side. They kept the busy afternoon hours, added a later period on days more boats arrived late and kept the desk by the door the crews used when they came ashore. Both representatives and the office agreed and signed. Each group would find people to help with the shifts. The office would announce the hours, staff the desk and keep the records together. At the end of the month all three parties would check the list of returning boats against the forms that had come in, then jointly decide whether to change the hours again.\n\nOn the first late shift a young crew member came up to the window that was usually closed by then. He pulled the landing form out of his pocket. This time Elise was still there. She asked him to flatten the corners, stamped the form and said, “About the same time tomorrow?”",
+    "storyBodyZh": "“这格写零，还是空着？”林悦拿着渔港的回港登记本，码头管理员都在收外套了。半小时后还有几条船回来。有人昨天也没赶上登记，下船时只把没盖章的单子塞进衣袋。月底要把记下来的上岸量整理出来，少一张单就不知道那条船带了多少回来。\n\n地方渔业站要试行新的登记办法。早回港的渔船组想把人员都放在白天忙的两小时，常晚回的那组希望晚一些还能当面递交。林悦把两组回岸的时段分别写在两块纸板上，递给来开会的人圈。“这回定下来，要你们一起签。”试点说明写得很清楚。只限这个月的登记点和开放时段，由渔业站和两组的代表共同定。\n\n没人愿意把早班撤掉。他们把两块纸板并在一起，留下白天本来就排队的时段，在几个常有晚船回来的日子加一段晚班，登记点还设在上岸用的那扇门边。两组代表和渔业站的人都同意并签了字。两边都要找人留下轮值，渔业站负责发出新安排、派人值守并整理记录。月底三方还得再坐一次，把回岸名单和交到的单子对起来，看看哪些时段仍有人没交上，再共同决定要不要换。\n\n晚班第一天，年轻船员走到原来总是关着门的窗口，把上岸单从衣袋里拿出来。这回林悦还在。她让他把单子边角摊平，盖完章才问：“你明天也差不多这个点？”",
+    "explanation": "Fisheries co-management shares decisions and responsibilities between public authorities and resource users within an agreed scope. Here the trial shares the choice of reporting hours and location for one month. The partners also divide the work of running the trial and meet again to judge whether the arrangement should change.",
+    "explanationZh": "渔业共同管理让主管部门和资源使用者在约定范围里共同决定，也共同承担实施和复核的事。这个试点只共同定当月登记点与时段。三方要同意安排，再把岗位、发布和核对记录分给能办的人。月底还由原来的三方一起看数据、讨论是否改动。"
   },
   {
     "id": "0841-one-health",
@@ -23680,48 +23648,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Veterinary",
     "fieldTitleZh": "兽医学",
     "mode": "concept-fable",
-    "titleZh": "暂缓开放的院角",
-    "summaryZh": "第一次家庭开放日前，顾遥把农场路线排得很紧凑。一场雨和一次共同试走，让最方便的院角有了新的问题。",
+    "titleZh": "池塘边那条路",
+    "summaryZh": "长椅放在围栏边，孩子看得到羊，大人也能歇一歇。顺路走一遍，顾遥发现还要给别的东西留地方。",
     "storyParagraphsZh": [
-      "社区农场第一次办家庭开放日，顾遥负责把动物接触区、休息桌和小菜园串成一条路线。她最初只想解决一个现实问题：场地不大，带孩子的家庭越少绕路越好。于是她把最热闹的几处都安排在主棚旁边，工作人员站在一个位置就能照看到大半个院子。",
-      "试走时，动物照护员先指出，连续排队会占掉动物平时可以退到后侧安静区域的空间。当天傍晚又下了一场雨，环境维护人员沿着院子的低处看了一遍，发现棚边的水会流过原定休息区，再汇向菜园边的土带。他没有说水里一定有什么，只提醒顾遥：如果开放日人多，这里既是人停留的地方，也是场地水流经过的地方。",
-      "第二天，负责访客健康安排的人和照护、环境维护人员一起重走路线。他们在同一张图上标出洗手与接触动物的位置、动物能退开的空间，以及水流经过的地方。环境人员又圈住土带和菜园：接水的土壤和植物本身也要了解，不能只看水是否绕开游客。顾遥看着几种需要挤在同一个院角，发现手里的资料还不足以决定这里在忙碌或降雨之后怎样开放。",
-      "顾遥把主棚旁的低处休息区和相邻菜园暂时留在首日开放范围之外，动物接触安排也移开连续排队的位置，等不同专业把需要进一步判断的信息补齐后再决定是否扩大开放。这样一来，家庭少了一个参观点，休息位置更远，当天能接待的人数也必须下调。",
-      "开放当天上午，孩子们从新入口进来，主棚旁那条原本画满箭头的地面没有摆桌子。顾遥走过去，把围住低处区域的最后一根绳带扣好，又把原路线图折成四折塞进外套口袋。她从口袋里取出一张小小的“暂缓”标签，贴在绳带旁的牌子上。"
+      "“座位能不能摆这儿？”贝姨把童车停在山羊围栏旁的转角。她答应和顾遥一起走一遍社区农场的开放日路线。孩子已经问了两遍能不能下来自己走。顾遥在图上给长椅标了个位置。孩子要看羊，贝姨就能在这里坐一会儿。",
+      "照护员正在篱笆另一边。两只羊从他身边走过，钻进棚后的小院。“我们平常让那一头清静一点，羊想躲开的时候有地方去。”顾遥图上的队伍正排在进小院那截路旁边。她把长椅的记号往前挪，先画到了池塘边。",
+      "阵雨过后，园地维护员带他们过去看。贝姨把童车停在拐角。积水横在小路上，想绕开只能踩那截干些的塘岸。维护员指了指裸土里刚冒出来的几棵苗。他正想让这段塘岸重新长出一层草和野花。绕水去长椅的人，脚下正是那些嫩苗。",
+      "大家又回去看路线图。贝姨沿着图比划了一下，正门进院那条路是干的，椅子可以摆到那里。大家来坐就不用经过湿的塘岸，也不用在山羊的小院旁排队。院门比较窄，顾遥把每组人数减了些，又把池塘边那一段从当天路线里去掉。到长椅得多走几步。",
+      "开门以后，贝姨帮着给人指去院里的门。孩子自己一路走到椅子边，隔着篱笆看见有只羊转过角，钻到棚后不见了。"
     ],
-    "overallZh": "这篇在讲：当同一个场地决定同时影响人的接触活动、动物使用空间和环境条件时，只优化其中一个方向可能把负担转移给另外两个方向，因此需要不同专业把信息放在同一判断中共同取舍。",
+    "overallZh": "长椅放在围栏边，孩子看得到羊，大人也能歇一歇。顺路走一遍，顾遥发现还要给别的东西留地方。",
     "conceptNameZh": "同一健康",
     "explanationParagraphsZh": [
-      "本例中的关键不是三个人分别提供三份意见，而是不同专业的信息实际改变了同一个开放决定。公共健康关注访客停留和动物接触，动物照护关注动物能否退开及其使用空间，环境人员关注雨后水流和低处土带；这些关系在同一小块场地交汇，因此只按游客便利优化路线不足以覆盖全部健康相关条件。",
-      "环境端也不是单纯替人寻找暴露通道，还包括接水土壤和植物本身的状态；本例没有声称这些地方已经受污染。",
-      "这种共同判断不表示人、动物和环境一定共享同一个病原，也不能从一次降雨、位置接近或空间共现证明传播。资料不足时可以保留未知并暂缓部分开放。协作仍需尊重各专业的诊断、环境判断、权限和隐私边界，新方案也不能被当作已经证明安全。"
+      "同一健康（One Health）把人的健康、动物的健康与福利、植物和周围生态放在一起考虑。开放路线决定人在哪儿走、在哪儿停，也会改变山羊能不能安静地退开，以及池边新长的植物会不会被踩到。",
+      "贝姨带着童车走了一遍，照护员说明山羊怎么使用小院，园地维护员指出塘岸正在恢复。几个人一起看图，才找到干处的长椅位置，也看见了多走几步、减少每组人数的代价。"
     ],
     "moduleZh": {
-      "intro": "把同一个场地选择同时放到人的接触、动物使用空间和环境条件中看，检查一个方向的便利是否把风险或负担转移到另一个方向。",
-      "diagramTitle": "为什么最方便的开放路线仍需要人、动物与环境信息一起判断",
+      "intro": "在同一张图上找出人的路线、羊能退到的地方和长着嫩苗的塘岸。",
+      "diagramTitle": "一张路线图上的三个需要",
       "diagramSteps": [
-        "先确定原方案把动物接触、游客休息和菜园参观集中在主棚旁的同一小块区域",
-        "动物照护信息显示连续排队会占用动物平时退开的空间",
-        "环境观察显示雨后场地水流会经过原定休息区并汇向菜园边低处，但并未因此证明污染",
-        "公共健康、动物照护和环境人员把访客接触、动物使用空间与水流信息叠到同一场地判断中",
-        "由于现有信息仍不足，首日暂缓开放其中一部分区域，并保留之后根据进一步专业判断调整的可能"
+        "试走长椅旁的路线",
+        "看山羊怎么退开",
+        "雨后去池塘边看看",
+        "找一个同时顾到三边的位置"
       ],
       "diagramStepNotes": [
-        "人的便利只是场地选择的一项目标，不能单独代表整体健康条件。",
-        "动物是否拥有退开和安静空间是动物健康与福利相关信息，但不能由一次行为直接诊断疾病。",
-        "水流提供环境连接关系，不代表已经检测到污染物、病原或传播。",
-        "跨专业信息需要进入同一评估和判断；评估可能支持维持原方案，也可能要求改变。本故事中，它们确实改变了开放范围。",
-        "暂缓意味着保留未知并继续判断，不等于已经证明该区域危险，也不等于其他区域获得健康安全认证。"
+        "想休息的家庭需要一条推童车也能走到长椅的路。",
+        "围栏边的队伍会挨着山羊退到安静小院的通道。",
+        "人要绕开横在路上的积水，就会踩到正在恢复的塘岸。",
+        "把长椅挪到院里，保留安静的角落和新长的植物，每组少接待一些人。"
       ],
       "mapping": [
-        "访客停留与动物接触位置 → 人的健康相关接触情境。",
-        "动物后侧退避空间 → 动物使用同一场地的健康与福利条件。",
-        "雨后水流、土带和菜园 → 既连接不同区域，也提醒评估接水土壤和植物本身的状态。",
-        "三类信息叠在同一张图上 → 不同专业共同修正同一个选择。",
-        "“暂缓”标签 → 资料不足时保留判断而非强行给出安全或危险结论。"
+        "童车和长椅 → 访客如何走到能休息的地方。",
+        "山羊退到棚后 → 动物能否自行离开人多的区域。",
+        "绕开积水的脚印经过嫩苗 → 人的选择会影响塘岸恢复。"
       ],
-      "boundary": "同一健康强调人、动物、植物和生态系统健康之间的关联以及跨专业预防与取舍，但不表示同时发生或空间接近的问题一定来自同一病原。一次雨水流动、动物接触或位置共现不能证明传播、污染或疾病。协作不替代医疗、兽医或环境专业诊断，也不改变各自权限、隐私和责任。本篇只展示预防性的共同场地判断，不提供真实消杀、采样、动物转移、医疗或环境工程操作，也不把新方案称为安全认证。",
-      "reflection": "如果后来确认雨后水流完全不会经过游客停留区，但动物仍无法在高峰时段从人群旁退开，你会期待首日开放方案恢复原样吗？为什么？"
+      "boundary": "这次试走说明路线会同时影响人、动物和植物。不同天气、人流或场地条件下，要请了解各方面情况的人重新看一遍。",
+      "reflection": "一个小公园想在草地旁加一条观鸟步道。附近有人散步，有动物在安静时来喝水，也有一块刚开始恢复的草地。画新路线前，你会和谁一起确认哪些情况？"
     },
     "referencesZh": [
       {
@@ -23737,48 +23700,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持从系统层面共同预防健康风险，并把人的健康与动物、植物和环境条件联系起来，同时保留不同专业的职责与专长；本篇不把网页所述2022–2026计划期冒称为最新政策，也不据此提供现实审批、医疗、防疫或环境工程方案。"
       }
     ],
-    "title": "The Courtyard Corner That Waited",
-    "summary": "Before the farm's first family open day, Gu Yao has planned a compact route. Rain and a joint walk-through raise new questions about its most convenient corner.",
+    "title": "The Route by the Pond",
+    "summary": "A bench by the pen would let adults rest while their children watched the goats. Trying the route shows Lena what else needs room.",
     "storyParagraphs": [
-      "The community farm is preparing its first family open day, and Gu Yao is responsible for linking the animal-contact area, rest tables, and small vegetable garden into one route. At first she wants to solve only one practical problem: the site is small, so families with children should have to make as few detours as possible. She therefore places the busiest activities beside the main shed, where staff can see most of the courtyard from one position.",
-      "During the trial walk, the animal-care worker first points out that a continuous visitor queue would occupy the space animals normally use to retreat toward the quieter rear area. That evening it rains, and the environmental-maintenance worker follows the low points of the courtyard and notices that water from beside the shed flows across the planned rest area and then toward the low soil strip beside the vegetable garden. He does not claim that the water necessarily contains anything harmful; he simply points out that during a busy open day this would be both a place where people linger and a place crossed by site runoff.",
-      "The next day, the person responsible for visitor health walks the route with the care and environmental-maintenance staff. On one map they mark handwashing and animal-contact locations, the animals' retreat space, and the water's path. The environmental worker circles the soil strip and garden: the receiving soil and plants need attention themselves, not only whether water avoids visitors. Looking at these needs crowded into one corner, Gu Yao finds that her information is still insufficient to decide how it should open under heavy use or after rain.",
-      "Gu Yao keeps the low rest area beside the main shed and the adjacent vegetable garden outside the opening-day area, and moves the animal-contact arrangement away from the location where visitors would otherwise queue continuously. Those parts can be reconsidered after the different professionals obtain the additional information they need. The trade-off is immediate: families lose one stop, the rest area is farther away, and the number of visitors that can be received that day has to be reduced.",
-      "On the morning of the open day, children enter through the new entrance, and no tables stand on the section of ground beside the main shed that had originally been covered with route arrows. Gu Yao walks over, fastens the last rope barrier around the low area, and folds the original route map into quarters before slipping it into her coat pocket. She takes a small “temporarily deferred” label from her pocket and fixes it to the sign beside the rope."
+      "“Could we put the seat here?” Bea parked the pushchair at the corner by the goat pen. She’d agreed to try out the community farm’s open-day route with Lena. Her little boy had already asked twice to get out and walk. Lena marked the place for a bench on the map. Bea could sit there while he had a look at the goats.",
+      "The goat keeper was on the other side of the fence. Two goats walked past him and slipped into the little yard behind the shed. “We keep that end quiet so they can get away when they want,” he said. The queue on Lena’s map was right beside the way into that yard. She pencilled the bench farther along, near the pond.",
+      "The gardener took them to see that part after a shower. Bea stopped the pushchair at the bend. There was a puddle across the path, and the dry bit went around it over the bank. The gardener pointed out the shoots pushing through the bare soil. He was trying to get that stretch of the bank to grow back. People skirting the puddle would step right across the shoots to get to Lena’s bench.",
+      "Back at the map, Bea traced the dry path from the main door into the courtyard. The bench could go there. Families could reach it without passing the wet bank or waiting beside the goats’ quiet yard. The courtyard gate was narrower, so Lena booked fewer families at a time and took the pond stretch off that day’s route. The route to the bench would be longer.",
+      "When they opened, Bea helped point out the courtyard gate. Her boy walked all the way to the bench. Through the fence, he watched a goat turn the corner towards the shed and disappear."
     ],
-    "overall": "This article explains that when one site decision simultaneously affects human contact, animal-use space, and environmental conditions, optimizing only one of those dimensions can shift burdens onto the others, so different professional perspectives need to be brought into the same preventive judgment and trade-off.",
+    "overall": "A bench by the pen would let adults rest while their children watched the goats. Trying the route shows Lena what else needs room.",
     "conceptName": "One Health",
     "explanationParagraphs": [
-      "The key in this example is not that three people each supply separate opinions, but that information from different specialties actually changes the same opening decision. Public health focuses on where visitors stop and contact animals, animal care focuses on whether animals can withdraw and how they use the space, and environmental staff focus on post-rain water flow and the low soil strip. Because these relationships converge in the same small area, optimizing the route only for visitor convenience is not enough to cover all health-related conditions.",
-      "The environmental perspective also concerns the receiving soil and plants themselves, rather than treating the environment only as an exposure route to people. The example does not establish that either is contaminated.",
-      "This kind of joint judgment does not mean that humans, animals, and the environment necessarily share the same pathogen, nor can one infer transmission merely from rain, proximity, or spatial co-occurrence. When information is incomplete, uncertainty can be retained and part of the site can remain temporarily unopened. Collaboration still has to respect the diagnostic roles, environmental judgments, authority, and privacy boundaries of each profession, and a revised plan cannot be treated as proof that the site is safe."
+      "One Health considers the health and welfare of people, animals, plants and the environments they share. A visitor route changes where people walk and rest. It can also change the quiet space the goats can use and whether new plants are stepped on at the pond.",
+      "Bea tries the route with a pushchair, the keeper explains how the goats use the yard, and the gardener points out a bank that is growing back. Looking at the same map helps them find a dry approach to the bench and see the cost of the new route. It is longer and can take fewer families at a time."
     ],
     "module": {
-      "intro": "Evaluate the same site choice simultaneously through human contact, animal-use space, and environmental conditions, and ask whether convenience in one direction shifts risk or burden into another.",
-      "diagramTitle": "Why Does the Most Convenient Visitor Route Still Need Human, Animal, and Environmental Information to Be Considered Together?",
+      "intro": "Use one map to follow the visitors, the goats’ route into their quiet yard and the new shoots at the pond.",
+      "diagramTitle": "Three needs on one visitor route",
       "diagramSteps": [
-        "Start with the original plan, which concentrates animal contact, visitor rest, and vegetable-garden access in the same small area beside the main shed",
-        "Animal-care information shows that continuous queuing would occupy the space animals normally use to withdraw",
-        "Environmental observation shows that post-rain runoff crosses the planned rest area and reaches the low ground beside the garden, without thereby proving contamination",
-        "Public-health, animal-care, and environmental staff combine information about visitor contact, animal-use space, and water movement in the same site decision",
-        "Because the available information remains incomplete, part of the area is deferred on the first day while the option to revise the plan after further professional judgment is kept open"
+        "Try the approach to the bench",
+        "See where the goats can retreat",
+        "Look at the pond path after rain",
+        "Find a route that accounts for all three"
       ],
       "diagramStepNotes": [
-        "Human convenience is only one objective in the site decision and cannot by itself represent the overall health conditions.",
-        "Whether animals have access to retreat and quiet space is relevant to animal health and welfare, but one observed behavior cannot by itself diagnose disease.",
-        "Water movement provides an environmental connection between locations; it does not prove that pollutants, pathogens, or transmission are present.",
-        "Information from different specialties needs to inform the same assessment and judgment. That assessment may support retaining or changing a plan; in this story it changes the opening area.",
-        "Deferral means retaining uncertainty and continuing assessment. It does not prove that the deferred area is dangerous, nor does it certify the other areas as safe."
+        "Families need a place to sit that they can reach with a pushchair.",
+        "The proposed queue sits beside the goats’ way into the quiet yard.",
+        "Going round the puddle would take people across shoots growing on the bank.",
+        "The courtyard keeps waiting visitors away from both the bank and the quiet yard. The group has to be smaller."
       ],
       "mapping": [
-        "Visitor stopping and animal-contact locations → the human-health-related contact context.",
-        "The animals' rear retreat space → animal health and welfare conditions within the same site.",
-        "Runoff, soil strip, and garden → connections between areas and a reason to assess the receiving soil and plants themselves.",
-        "The three information layers on one map → different professional perspectives jointly modifying one decision.",
-        "The “temporarily deferred” sign → retaining uncertainty rather than forcing a conclusion of either safety or danger."
+        "Pushchair and bench → How visitors reach somewhere to rest.",
+        "Goats heading behind the shed → Animals’ opportunity to move away from crowds.",
+        "Shoots on the detour around the puddle → How a visitor route can affect a recovering bank."
       ],
-      "boundary": "One Health emphasizes links among human, animal, plant, and ecosystem health, together with cross-disciplinary prevention and trade-offs, but it does not mean that problems occurring at the same time or place must come from the same pathogen. A single episode of runoff, animal contact, or spatial proximity cannot prove transmission, contamination, or disease. Collaboration does not replace medical, veterinary, or environmental diagnosis and does not alter each profession's authority, privacy, or responsibilities. This article shows only preventive joint site judgment and provides no real disinfection, sampling, animal relocation, medical, or environmental-engineering procedure, nor does it treat the revised plan as a safety certification.",
-      "reflection": "If later assessment showed that post-rain runoff never crosses the visitor rest area, but animals still could not withdraw from crowds during peak periods, would you expect the original opening plan to be fully restored? Why or why not?"
+      "boundary": "The walk-through shows how choices at this site can affect visitors, animals and plants together. Different weather, crowds or site conditions can call for a fresh look from the people who understand them.",
+      "reflection": "A small park wants to add a birdwatching path. People walk nearby, animals use a quiet watering spot and a patch of grass is growing back. Who would you talk to and what would you check before drawing the route?"
     },
     "references": [
       {
@@ -23810,10 +23768,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using13perspectives;4actual original-conversation ordinary ChatGPT GPT-5.6 Sol High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The community farm is preparing its first family open day, and Gu Yao is responsible for linking the animal-contact area, rest tables, and small vegetable garden into one route. At first she wants to solve only one practical problem: the site is small, so families with children should have to make as few detours as possible. She therefore places the busiest activities beside the main shed, where staff can see most of the courtyard from one position.\n\nDuring the trial walk, the animal-care worker first points out that a continuous visitor queue would occupy the space animals normally use to retreat toward the quieter rear area. That evening it rains, and the environmental-maintenance worker follows the low points of the courtyard and notices that water from beside the shed flows across the planned rest area and then toward the low soil strip beside the vegetable garden. He does not claim that the water necessarily contains anything harmful; he simply points out that during a busy open day this would be both a place where people linger and a place crossed by site runoff.\n\nThe next day, the person responsible for visitor health walks the route with the care and environmental-maintenance staff. On one map they mark handwashing and animal-contact locations, the animals' retreat space, and the water's path. The environmental worker circles the soil strip and garden: the receiving soil and plants need attention themselves, not only whether water avoids visitors. Looking at these needs crowded into one corner, Gu Yao finds that her information is still insufficient to decide how it should open under heavy use or after rain.\n\nGu Yao keeps the low rest area beside the main shed and the adjacent vegetable garden outside the opening-day area, and moves the animal-contact arrangement away from the location where visitors would otherwise queue continuously. Those parts can be reconsidered after the different professionals obtain the additional information they need. The trade-off is immediate: families lose one stop, the rest area is farther away, and the number of visitors that can be received that day has to be reduced.\n\nOn the morning of the open day, children enter through the new entrance, and no tables stand on the section of ground beside the main shed that had originally been covered with route arrows. Gu Yao walks over, fastens the last rope barrier around the low area, and folds the original route map into quarters before slipping it into her coat pocket. She takes a small “temporarily deferred” label from her pocket and fixes it to the sign beside the rope.",
-    "storyBodyZh": "社区农场第一次办家庭开放日，顾遥负责把动物接触区、休息桌和小菜园串成一条路线。她最初只想解决一个现实问题：场地不大，带孩子的家庭越少绕路越好。于是她把最热闹的几处都安排在主棚旁边，工作人员站在一个位置就能照看到大半个院子。\n\n试走时，动物照护员先指出，连续排队会占掉动物平时可以退到后侧安静区域的空间。当天傍晚又下了一场雨，环境维护人员沿着院子的低处看了一遍，发现棚边的水会流过原定休息区，再汇向菜园边的土带。他没有说水里一定有什么，只提醒顾遥：如果开放日人多，这里既是人停留的地方，也是场地水流经过的地方。\n\n第二天，负责访客健康安排的人和照护、环境维护人员一起重走路线。他们在同一张图上标出洗手与接触动物的位置、动物能退开的空间，以及水流经过的地方。环境人员又圈住土带和菜园：接水的土壤和植物本身也要了解，不能只看水是否绕开游客。顾遥看着几种需要挤在同一个院角，发现手里的资料还不足以决定这里在忙碌或降雨之后怎样开放。\n\n顾遥把主棚旁的低处休息区和相邻菜园暂时留在首日开放范围之外，动物接触安排也移开连续排队的位置，等不同专业把需要进一步判断的信息补齐后再决定是否扩大开放。这样一来，家庭少了一个参观点，休息位置更远，当天能接待的人数也必须下调。\n\n开放当天上午，孩子们从新入口进来，主棚旁那条原本画满箭头的地面没有摆桌子。顾遥走过去，把围住低处区域的最后一根绳带扣好，又把原路线图折成四折塞进外套口袋。她从口袋里取出一张小小的“暂缓”标签，贴在绳带旁的牌子上。",
-    "explanation": "The key in this example is not that three people each supply separate opinions, but that information from different specialties actually changes the same opening decision. Public health focuses on where visitors stop and contact animals, animal care focuses on whether animals can withdraw and how they use the space, and environmental staff focus on post-rain water flow and the low soil strip. Because these relationships converge in the same small area, optimizing the route only for visitor convenience is not enough to cover all health-related conditions.\n\nThe environmental perspective also concerns the receiving soil and plants themselves, rather than treating the environment only as an exposure route to people. The example does not establish that either is contaminated.\n\nThis kind of joint judgment does not mean that humans, animals, and the environment necessarily share the same pathogen, nor can one infer transmission merely from rain, proximity, or spatial co-occurrence. When information is incomplete, uncertainty can be retained and part of the site can remain temporarily unopened. Collaboration still has to respect the diagnostic roles, environmental judgments, authority, and privacy boundaries of each profession, and a revised plan cannot be treated as proof that the site is safe.",
-    "explanationZh": "本例中的关键不是三个人分别提供三份意见，而是不同专业的信息实际改变了同一个开放决定。公共健康关注访客停留和动物接触，动物照护关注动物能否退开及其使用空间，环境人员关注雨后水流和低处土带；这些关系在同一小块场地交汇，因此只按游客便利优化路线不足以覆盖全部健康相关条件。\n\n环境端也不是单纯替人寻找暴露通道，还包括接水土壤和植物本身的状态；本例没有声称这些地方已经受污染。\n\n这种共同判断不表示人、动物和环境一定共享同一个病原，也不能从一次降雨、位置接近或空间共现证明传播。资料不足时可以保留未知并暂缓部分开放。协作仍需尊重各专业的诊断、环境判断、权限和隐私边界，新方案也不能被当作已经证明安全。"
+    "storyBody": "“Could we put the seat here?” Bea parked the pushchair at the corner by the goat pen. She’d agreed to try out the community farm’s open-day route with Lena. Her little boy had already asked twice to get out and walk. Lena marked the place for a bench on the map. Bea could sit there while he had a look at the goats.\n\nThe goat keeper was on the other side of the fence. Two goats walked past him and slipped into the little yard behind the shed. “We keep that end quiet so they can get away when they want,” he said. The queue on Lena’s map was right beside the way into that yard. She pencilled the bench farther along, near the pond.\n\nThe gardener took them to see that part after a shower. Bea stopped the pushchair at the bend. There was a puddle across the path, and the dry bit went around it over the bank. The gardener pointed out the shoots pushing through the bare soil. He was trying to get that stretch of the bank to grow back. People skirting the puddle would step right across the shoots to get to Lena’s bench.\n\nBack at the map, Bea traced the dry path from the main door into the courtyard. The bench could go there. Families could reach it without passing the wet bank or waiting beside the goats’ quiet yard. The courtyard gate was narrower, so Lena booked fewer families at a time and took the pond stretch off that day’s route. The route to the bench would be longer.\n\nWhen they opened, Bea helped point out the courtyard gate. Her boy walked all the way to the bench. Through the fence, he watched a goat turn the corner towards the shed and disappear.",
+    "storyBodyZh": "“座位能不能摆这儿？”贝姨把童车停在山羊围栏旁的转角。她答应和顾遥一起走一遍社区农场的开放日路线。孩子已经问了两遍能不能下来自己走。顾遥在图上给长椅标了个位置。孩子要看羊，贝姨就能在这里坐一会儿。\n\n照护员正在篱笆另一边。两只羊从他身边走过，钻进棚后的小院。“我们平常让那一头清静一点，羊想躲开的时候有地方去。”顾遥图上的队伍正排在进小院那截路旁边。她把长椅的记号往前挪，先画到了池塘边。\n\n阵雨过后，园地维护员带他们过去看。贝姨把童车停在拐角。积水横在小路上，想绕开只能踩那截干些的塘岸。维护员指了指裸土里刚冒出来的几棵苗。他正想让这段塘岸重新长出一层草和野花。绕水去长椅的人，脚下正是那些嫩苗。\n\n大家又回去看路线图。贝姨沿着图比划了一下，正门进院那条路是干的，椅子可以摆到那里。大家来坐就不用经过湿的塘岸，也不用在山羊的小院旁排队。院门比较窄，顾遥把每组人数减了些，又把池塘边那一段从当天路线里去掉。到长椅得多走几步。\n\n开门以后，贝姨帮着给人指去院里的门。孩子自己一路走到椅子边，隔着篱笆看见有只羊转过角，钻到棚后不见了。",
+    "explanation": "One Health considers the health and welfare of people, animals, plants and the environments they share. A visitor route changes where people walk and rest. It can also change the quiet space the goats can use and whether new plants are stepped on at the pond.\n\nBea tries the route with a pushchair, the keeper explains how the goats use the yard, and the gardener points out a bank that is growing back. Looking at the same map helps them find a dry approach to the bench and see the cost of the new route. It is longer and can take fewer families at a time.",
+    "explanationZh": "同一健康（One Health）把人的健康、动物的健康与福利、植物和周围生态放在一起考虑。开放路线决定人在哪儿走、在哪儿停，也会改变山羊能不能安静地退开，以及池边新长的植物会不会被踩到。\n\n贝姨带着童车走了一遍，照护员说明山羊怎么使用小院，园地维护员指出塘岸正在恢复。几个人一起看图，才找到干处的长椅位置，也看见了多走几步、减少每组人数的代价。"
   },
   {
     "id": "0841-herd-immunity",
@@ -23823,48 +23781,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Veterinary",
     "fieldTitleZh": "兽医学",
     "mode": "mechanism-explainer",
-    "titleZh": "红片会走到哪里",
-    "summaryZh": "两张接触图都是八蓝两白。季岚只有十分钟，要让听众明白为什么红片未必能走到同一个地方。",
+    "titleZh": "红片停在哪儿",
+    "summaryZh": "两块演示板都是八张蓝卡、两张白卡。小林拿着红片，想看看两块板上是不是都能走到同一个地方。",
     "storyParagraphsZh": [
-      "兽医学院晚上有一场面向公众的短课，季岚只有十分钟。她桌上摆着两张接触图，每张各放十张动物卡：八张蓝卡代表演示中已假定具有阻断传播免疫的动物，两张白卡代表仍可能被感染的动物。投影片上只有“8/10有效免疫”，助教看完问：“那两张白卡，为什么会因为别的动物有免疫而不一样？”",
-      "季岚拿来一枚红色磁片，指着第一张图说：“先假设其中一只白卡动物感染了。”她把红片放在那张卡上；另一张白卡还没有感染。两张白卡之间有一条直接接触线，她沿线推动红片，不经过蓝卡就到了另一张白卡。",
-      "她把红片放回起点，再换到第二张图。这里仍是八蓝两白，但两个白点没有直接连线；从起点去另一白点，沿画出的线走，总会先碰到蓝点。演示规定蓝卡在这段时间里完全阻断传播，红片便停在蓝点前。另一张白卡没有因此变成蓝卡，却没有被这些画出的路径抵达。",
-      "季岚因此把原来准备收尾的百分比大字删掉，把两张图并排放到桌面中央。她多花时间重新画清每一条接触边，原本能讲的另一张疫苗历史幻灯片只好拿掉。正式上课时，她先让观众猜红片在两张图里各能走到哪里，再请他们自己沿线检查。",
-      "轮到一个孩子操作时，他先把红片从第一张图的起点白点推到另一个白点。换到第二张图，他沿着线推了一格，在第一个蓝点前停下。季岚没有替他跨过去。孩子把红片拿回起点，转头对助教说：“下一组也从这个白点开始吧。”助教点点头，把两张图重新摆齐。"
+      "“我都数了两遍，一样多。”小林把兽医学院开放日的两块演示板推到桌边。每块板上都是八张蓝色动物卡、两张白色动物卡。季岚给了他一枚红片。“你猜红片在两块板上都能走到另一张白卡吗？”",
+      "季岚先在两块板子的一张白卡上各放了一个红色标记，那是游戏里假想感染开始的地方。蓝卡代表有免疫的动物。在这个游戏里，它们自己不会被感染，红片也不能从它们那里再传下去。两张卡之间的线代表接触。红片只能沿画出来的线走，遇到蓝卡就停。",
+      "小林在第一块板上找到了一条直连两张白卡的线，就把手里的红片推过去。换到第二块板，他从起点出发，碰到了一张蓝卡。他再试试沿着板边走的那条，也碰上了蓝卡。去另一张白卡的几条岔路他都看过了，怎么走都得先遇上蓝卡。",
+      "姐姐过来看他怎么停下了。小林朝板的那头一指：“你看，那张还是白的。”那张卡还是有可能被感染，只是这一轮没有一条能让红片过去的路。他把两块板都推给姐姐，两个起点的红色标记还留在原处。"
     ],
-    "overallZh": "这篇在讲：群体免疫的一个核心机制是，部分动物具有能够阻断传播的有效免疫后，会切断某些传播链，从而间接减少其他易感动物被传播路径抵达的机会。总接种比例本身不足以说明每个接触群的保护情况。",
+    "overallZh": "两块演示板都是八张蓝卡、两张白卡。小林拿着红片，想看看两块板上是不是都能走到同一个地方。",
     "conceptNameZh": "群体免疫",
     "explanationParagraphsZh": [
-      "两张图初始各有10个节点：8个假设完全阻断所设病原传播，另2个易感，有效免疫比例均为80%。演示从其中一个原本易感的节点引入假设感染；放上红片后，该点成为感染起点，另一个白点仍易感。",
-      "第一图的两个白点有直接边，传播路径可以继续；第二图去另一白点的所有画出路径都先遇到免疫节点。另一个白点没有自己变得免疫，受的是传播链被截断带来的间接保护。",
-      "推演假定同一时段内免疫完全且不衰减，传播只沿画出的边发生，没有其他通路。现实接种覆盖不等于有效免疫，不是每种疾病或疫苗都完全阻断感染传播，易感动物也可能聚集。80%不是通用安全阈值。"
+      "群体免疫能给仍然易感的个体带来间接保护。游戏设定蓝卡在这轮完全阻断传播，白卡起初仍易感。两块板上的比例相同，红色起点也都放在一张原先易感的白卡上。差别是接触线怎样连。第一块板可以直接到另一张白卡，第二块板的每条路线都先碰到蓝卡。",
+      "第二块板那张没被红片碰到的白卡仍是易感的。它从周围阻断的路线得到了间接保护。现实中的接触比图上更多样，受到保护的程度也会变。"
     ],
     "moduleZh": {
-      "intro": "不要只数有多少动物具有有效免疫，还要沿接触网络追踪：假设病原从一个易感节点进入后，传播路径是否在抵达另一个易感节点前被有效免疫节点切断。",
-      "diagramTitle": "为什么两张图起始都是8/10有效免疫，另一个易感节点的传播机会却不同",
+      "intro": "数过蓝卡之后，把两张白卡之间画出的线也看一遍。",
+      "diagramTitle": "为什么一样多的蓝卡会有不同的结果",
       "diagramSteps": [
-        "建立两张各10节点的图，每张起始都有8个有效免疫节点和2个易感节点",
-        "在第一张图中，把一个易感节点设为假设感染起点，并沿其与另一个易感节点之间的直接边追踪传播",
-        "重置第二张图，再把对应易感节点设为假设感染起点",
-        "沿第二图所有画出的路径追踪，发现抵达另一个易感节点前都会先遇到假设完全阻断传播的免疫节点",
-        "比较两图：总有效免疫比例相同，但接触结构不同，使第二图中的另一个易感节点得到路径中断带来的间接保护"
+        "在两块板上找相同数量的蓝卡和白卡",
+        "各在同样的起点放上红色标记",
+        "沿第一块板的线走到另一张白卡",
+        "在第二块板的蓝卡前停下"
       ],
       "diagramStepNotes": [
-        "起始时8/10表示本教学模型中的有效免疫比例，不是现实接种覆盖率或安全阈值。",
-        "红色磁片代表演示中的假设感染起点；一旦演示开始，该起点不再同时被描述为未感染易感节点。",
-        "第二图与第一图使用相同节点数量和免疫假设，改变的是节点之间画出的接触关系。",
-        "路径停止依赖模型假定免疫节点在该固定教学时段内完全阻断所设病原，且不存在未画出的其他通路。",
-        "间接保护指另一个易感节点自身仍易感，但部分到达它的传播链被其他具有有效免疫的节点截断。"
+        "两块板各有十张卡，八张在这轮游戏里完全阻断传播。",
+        "每块板有一张原先易感的白卡成为假想感染起点，另一张仍易感。",
+        "两个白点直接相连，红片可以走到另一头。",
+        "从起点去另一张白卡的画出路线都会先碰到蓝卡，那张白卡仍易感。"
       ],
       "mapping": [
-        "8个蓝色节点 → 教学模型中假设具有完全传播阻断作用的有效免疫节点。",
-        "2个白色节点 → 演示开始前的两个易感节点。",
-        "红色磁片 → 将其中一个易感节点设为假设感染起点后的传播追踪标记。",
-        "第一图白点间直接边 → 不经过免疫节点即可抵达另一易感节点的传播路径。",
-        "第二图先经过蓝点的路径 → 有效免疫节点截断传播并为另一易感节点提供间接保护的机制。"
+        "蓝卡 → 本轮能阻断传播的假设免疫。",
+        "连线 → 游戏中考虑的接触。",
+        "另一张白卡未被红片到达 → 路线受阻带来的间接保护。"
       ],
-      "boundary": "群体免疫不能由单一接种覆盖百分比直接判断。接种覆盖与同一时刻的有效免疫不同，疫苗也可能只减少临床症状、病原排出或部分传播，而不是完全阻止感染。接触网络、易感动物是否聚集、免疫随时间变化和疾病本身都会影响传播。本篇的10节点和80%只是纸面教学设定，不提供真实疫苗阈值、产品、剂量、程序、隔离或换栏方案；重新摆卡片也不等于现实动物管理建议。",
-      "reflection": "如果蓝卡只表示“较少发病”，却不保证阻断感染和传播，红片遇蓝点就停止的规则还能沿用吗？为什么？"
+      "boundary": "游戏只看画出的线路，蓝卡按规则全程阻断传播。现实中，免疫对传播的作用和接触方式各不相同，图上的八成是例子里的数字。",
+      "reflection": "另一个棋盘游戏里，两组蓝卡和白卡一样多。甲组两张白卡之间没有直线，中间只有蓝卡。乙组两张白卡紧挨着并有线相连。按本篇规则，为什么接触不同会改变另一张白卡有机会被红片碰到？"
     },
     "referencesZh": [
       {
@@ -23874,48 +23826,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持接种覆盖与有效群体免疫的区分，以及不同疫苗对感染、症状、传播和病原排出的作用可能不同。免疫需求还与流行病学和易感动物分布有关；本篇借用一般概念，不把80%当真实阈值或提供具体兽医处置建议。"
       }
     ],
-    "title": "Where Will the Red Token Go?",
-    "summary": "Both contact diagrams have eight blue cards and two white ones. Ji Lan has ten minutes to show her audience why a red token may travel differently on them.",
+    "title": "Where the Red Counter Stops",
+    "summary": "The demonstration boards each have eight blue cards and two white ones. Sam wants to know whether the red counter can get to the other white card on both boards.",
     "storyParagraphs": [
-      "The veterinary school is holding an evening class for the public, and Ji Lan has only ten minutes. Two contact diagrams sit on her table, each holding ten animal cards: eight blue cards represent animals assumed in the demonstration to have immunity that blocks transmission; two white cards represent animals that can still become infected. Her slide says only “8/10 effectively immune.” The teaching assistant asks, “Why would the other animals’ immunity make a difference to those two white cards?”",
-      "Ji Lan brings over a red token and points to the first diagram. “Suppose one of the white-card animals becomes infected.” She places the token on that card; the other white-card animal has not been infected. A direct contact line joins the two white cards. She pushes the token along it and reaches the other white card without passing a blue one.",
-      "She returns the token to the starting point and switches to the second diagram. It still has eight blue cards and two white ones, but no direct line joins the white points. Every drawn route from the starting point to the other white point meets a blue point first. The demonstration assumes that blue cards completely block transmission during this period, so the token stops before the blue point. The other white card has not turned blue, but these drawn paths do not reach it.",
-      "Ji Lan therefore removes the large percentage figure she had planned to use as the conclusion and places the two diagrams side by side in the centre of the table. She spends extra time redrawing every contact edge clearly, so another slide on vaccination history has to be dropped. During the actual class, she first asks the audience to guess how far the red token can travel on each diagram and then asks them to trace the lines themselves.",
-      "When it is one child's turn, he first pushes the red token from the starting white node to the other white node on the first diagram. On the second diagram, he follows the line one step and stops before the first blue node. Ji Lan does not move it across for him. The child returns the token to the starting point and turns to the teaching assistant. “Let's have the next group start from this white node too.” The assistant nods and straightens the two diagrams again."
+      "“I counted those twice. They’re the same.” Sam held both of the vet school’s demonstration boards against the edge of the table. On each board he’d counted eight blue animal cards and two white ones. Ruth gave him a red counter. “Do you think it’ll reach the other white card on both boards?”",
+      "Ruth left a red marker on one of the white cards on each board. That marked the animal where the pretend infection started. In this game the blue cards stood for animals whose immunity prevented the pretend infection from reaching them or passing through them. A line between two cards was a contact. The rules let red move along the drawn lines to any white card it could reach without crossing blue.",
+      "Sam found the line straight from the first white card to the other, and moved his counter along it. He started again on the second board. A blue card was in the way. He tried the line that went round the edge of the board and met another blue card. He checked each branch to the far white card. They all met a blue card first.",
+      "His sister came to see why he’d stopped. He pointed across the table. “That one’s still white.” It could still get the pretend infection, and in this round there was no path for red to get there. He slid both boards over to his sister but left the two starting markers in place."
     ],
-    "overall": "This article explains one core mechanism of herd immunity: when some animals have effective immunity that interrupts transmission, they can break certain transmission chains and indirectly reduce the chance that transmission paths reach other susceptible animals. Overall vaccination coverage alone is not enough to describe protection within every contact group.",
+    "overall": "The demonstration boards each have eight blue cards and two white ones. Sam wants to know whether the red counter can get to the other white card on both boards.",
     "conceptName": "Herd immunity",
     "explanationParagraphs": [
-      "Both diagrams initially contain 10 nodes: 8 are assumed to completely block transmission of the specified pathogen and 2 are susceptible, giving 80% effective immunity. A hypothetical infection is introduced at one initially susceptible node. Once the red token is placed, that node is the infected starting point; the other white node remains susceptible.",
-      "The white nodes in the first diagram have a direct edge, so a transmission path remains. Every drawn route to the other white node in the second diagram first encounters an immune node. That white node has not acquired immunity itself: it receives indirect protection from interruption of the transmission chain.",
-      "The model assumes complete immunity without waning during one period, transmission only along drawn edges, and no other routes. Real vaccination coverage is not the same as effective immunity, not every disease or vaccine completely blocks infection and transmission, and susceptibility can cluster. 80% is not a universal safety threshold."
+      "Herd immunity can provide indirect protection for individuals who are still susceptible. The blue cards in the game completely block spread for that round, and the white cards start out susceptible. Each board has the same proportion of blue cards and a pretend infection starts on one previously susceptible card. A direct line reaches the other white card on the first board. On the second board, every drawn route to it meets a blue card first.",
+      "The other white card on the second board is still susceptible. It benefits from the routes being blocked around it. Actual contacts are more varied than the drawing, and the degree of protection can vary too."
     ],
     "module": {
-      "intro": "Do not only count how many animals have effective immunity. Trace the contact network instead: after a pathogen is hypothetically introduced through one susceptible node, ask whether effective immunity interrupts the transmission path before it reaches another susceptible node.",
-      "diagramTitle": "Why Can Two Diagrams Both Start at 8/10 Effective Immunity Yet Give the Other Susceptible Node Different Transmission Opportunities?",
+      "intro": "Count the blue cards, then follow the lines between the white ones.",
+      "diagramTitle": "The same number of blue cards, with different routes",
       "diagramSteps": [
-        "Create two 10-node diagrams, each starting with 8 effectively immune nodes and 2 susceptible nodes",
-        "In the first diagram, designate one susceptible node as the hypothetical infected starting point and trace transmission along its direct edge to the other susceptible node",
-        "Reset the second diagram and designate the corresponding susceptible node as the hypothetical infected starting point",
-        "Trace every drawn route in the second diagram and observe that each encounters an immune node assumed to completely block transmission before reaching the other susceptible node",
-        "Compare the diagrams: the total effective-immunity proportion is the same, but the contact structure differs, giving the other susceptible node in the second diagram indirect protection through interruption of transmission paths"
+        "Count the cards on each board",
+        "Mark one starting white card on each",
+        "Follow the direct line on the first board",
+        "Stop at the blue cards on the second board"
       ],
       "diagramStepNotes": [
-        "At the start, 8/10 represents effective immunity in this teaching model, not a real vaccination-coverage figure or safety threshold.",
-        "The red token marks the hypothetical infected starting point used in the demonstration; once the demonstration begins, that node is no longer simultaneously described as an uninfected susceptible node.",
-        "The second diagram uses the same number of nodes and the same immunity assumptions as the first; what changes is the drawn contact relationship among the nodes.",
-        "The path stops only because the model assumes that immune nodes completely block the specified pathogen during that fixed teaching period and that no unshown transmission routes exist.",
-        "Indirect protection means that the other susceptible node remains susceptible itself, but some transmission chains that could reach it are interrupted by other nodes with effective immunity."
+        "Each board has ten cards, eight that block spread completely under the game’s rules.",
+        "One previously susceptible card becomes the pretend starting case and the other white card remains susceptible.",
+        "A line joins the two white cards directly and the red counter reaches the other end.",
+        "Every drawn route to the other white card meets a blue card first. The white card remains susceptible."
       ],
       "mapping": [
-        "8 blue nodes → effectively immune nodes assumed in the teaching model to completely block transmission.",
-        "2 white nodes → the two susceptible nodes before the demonstration begins.",
-        "Red token → the transmission-tracing marker after one of the susceptible nodes is designated as the hypothetical infected starting point.",
-        "Direct edge between white nodes in the first diagram → a transmission route that can reach the other susceptible node without passing through an immune node.",
-        "Routes in the second diagram that first meet blue nodes → the mechanism by which effectively immune nodes interrupt transmission and provide indirect protection to the other susceptible node."
+        "Blue card → Assumed immunity that blocks spread for this round.",
+        "Drawn line → A contact the game considers.",
+        "White card the counter cannot reach → Indirect protection from the blocked routes."
       ],
-      "boundary": "Herd immunity cannot be determined directly from a single vaccination-coverage percentage. Vaccination coverage differs from effective immunity at a particular moment, and some vaccines may reduce clinical disease, pathogen shedding, or some transmission without completely preventing infection. Contact networks, clustering of susceptible animals, changes in immunity over time, and the disease itself all affect transmission. The 10-node structure and 80% figure in this article are only paper-model assumptions and provide no real vaccine threshold, product, dose, schedule, isolation procedure, or animal-group rearrangement plan. Rearranging cards is not equivalent to a real animal-management recommendation.",
-      "reflection": "If blue cards mean only “less clinical illness” without guaranteeing that infection and transmission are blocked, can the rule that stops the red token at a blue point still be used? Why?"
+      "boundary": "The blue cards block spread throughout the game, and the drawing shows all the contacts the game uses. The degree to which immunity blocks spread and the contacts that occur vary in real groups. Eight out of ten is the proportion in this example.",
+      "reflection": "Two more boards have the same number of blue and white cards. One has the white cards linked through a blue card, and the other has a line directly between them. Under the game’s rules, why do these arrangements give the other white card different chances of being reached?"
     },
     "references": [
       {
@@ -23942,10 +23888,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One Codex editor,13 perspectives; four actual GPT-5.6 Sol High writer stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The veterinary school is holding an evening class for the public, and Ji Lan has only ten minutes. Two contact diagrams sit on her table, each holding ten animal cards: eight blue cards represent animals assumed in the demonstration to have immunity that blocks transmission; two white cards represent animals that can still become infected. Her slide says only “8/10 effectively immune.” The teaching assistant asks, “Why would the other animals’ immunity make a difference to those two white cards?”\n\nJi Lan brings over a red token and points to the first diagram. “Suppose one of the white-card animals becomes infected.” She places the token on that card; the other white-card animal has not been infected. A direct contact line joins the two white cards. She pushes the token along it and reaches the other white card without passing a blue one.\n\nShe returns the token to the starting point and switches to the second diagram. It still has eight blue cards and two white ones, but no direct line joins the white points. Every drawn route from the starting point to the other white point meets a blue point first. The demonstration assumes that blue cards completely block transmission during this period, so the token stops before the blue point. The other white card has not turned blue, but these drawn paths do not reach it.\n\nJi Lan therefore removes the large percentage figure she had planned to use as the conclusion and places the two diagrams side by side in the centre of the table. She spends extra time redrawing every contact edge clearly, so another slide on vaccination history has to be dropped. During the actual class, she first asks the audience to guess how far the red token can travel on each diagram and then asks them to trace the lines themselves.\n\nWhen it is one child's turn, he first pushes the red token from the starting white node to the other white node on the first diagram. On the second diagram, he follows the line one step and stops before the first blue node. Ji Lan does not move it across for him. The child returns the token to the starting point and turns to the teaching assistant. “Let's have the next group start from this white node too.” The assistant nods and straightens the two diagrams again.",
-    "storyBodyZh": "兽医学院晚上有一场面向公众的短课，季岚只有十分钟。她桌上摆着两张接触图，每张各放十张动物卡：八张蓝卡代表演示中已假定具有阻断传播免疫的动物，两张白卡代表仍可能被感染的动物。投影片上只有“8/10有效免疫”，助教看完问：“那两张白卡，为什么会因为别的动物有免疫而不一样？”\n\n季岚拿来一枚红色磁片，指着第一张图说：“先假设其中一只白卡动物感染了。”她把红片放在那张卡上；另一张白卡还没有感染。两张白卡之间有一条直接接触线，她沿线推动红片，不经过蓝卡就到了另一张白卡。\n\n她把红片放回起点，再换到第二张图。这里仍是八蓝两白，但两个白点没有直接连线；从起点去另一白点，沿画出的线走，总会先碰到蓝点。演示规定蓝卡在这段时间里完全阻断传播，红片便停在蓝点前。另一张白卡没有因此变成蓝卡，却没有被这些画出的路径抵达。\n\n季岚因此把原来准备收尾的百分比大字删掉，把两张图并排放到桌面中央。她多花时间重新画清每一条接触边，原本能讲的另一张疫苗历史幻灯片只好拿掉。正式上课时，她先让观众猜红片在两张图里各能走到哪里，再请他们自己沿线检查。\n\n轮到一个孩子操作时，他先把红片从第一张图的起点白点推到另一个白点。换到第二张图，他沿着线推了一格，在第一个蓝点前停下。季岚没有替他跨过去。孩子把红片拿回起点，转头对助教说：“下一组也从这个白点开始吧。”助教点点头，把两张图重新摆齐。",
-    "explanation": "Both diagrams initially contain 10 nodes: 8 are assumed to completely block transmission of the specified pathogen and 2 are susceptible, giving 80% effective immunity. A hypothetical infection is introduced at one initially susceptible node. Once the red token is placed, that node is the infected starting point; the other white node remains susceptible.\n\nThe white nodes in the first diagram have a direct edge, so a transmission path remains. Every drawn route to the other white node in the second diagram first encounters an immune node. That white node has not acquired immunity itself: it receives indirect protection from interruption of the transmission chain.\n\nThe model assumes complete immunity without waning during one period, transmission only along drawn edges, and no other routes. Real vaccination coverage is not the same as effective immunity, not every disease or vaccine completely blocks infection and transmission, and susceptibility can cluster. 80% is not a universal safety threshold.",
-    "explanationZh": "两张图初始各有10个节点：8个假设完全阻断所设病原传播，另2个易感，有效免疫比例均为80%。演示从其中一个原本易感的节点引入假设感染；放上红片后，该点成为感染起点，另一个白点仍易感。\n\n第一图的两个白点有直接边，传播路径可以继续；第二图去另一白点的所有画出路径都先遇到免疫节点。另一个白点没有自己变得免疫，受的是传播链被截断带来的间接保护。\n\n推演假定同一时段内免疫完全且不衰减，传播只沿画出的边发生，没有其他通路。现实接种覆盖不等于有效免疫，不是每种疾病或疫苗都完全阻断感染传播，易感动物也可能聚集。80%不是通用安全阈值。"
+    "storyBody": "“I counted those twice. They’re the same.” Sam held both of the vet school’s demonstration boards against the edge of the table. On each board he’d counted eight blue animal cards and two white ones. Ruth gave him a red counter. “Do you think it’ll reach the other white card on both boards?”\n\nRuth left a red marker on one of the white cards on each board. That marked the animal where the pretend infection started. In this game the blue cards stood for animals whose immunity prevented the pretend infection from reaching them or passing through them. A line between two cards was a contact. The rules let red move along the drawn lines to any white card it could reach without crossing blue.\n\nSam found the line straight from the first white card to the other, and moved his counter along it. He started again on the second board. A blue card was in the way. He tried the line that went round the edge of the board and met another blue card. He checked each branch to the far white card. They all met a blue card first.\n\nHis sister came to see why he’d stopped. He pointed across the table. “That one’s still white.” It could still get the pretend infection, and in this round there was no path for red to get there. He slid both boards over to his sister but left the two starting markers in place.",
+    "storyBodyZh": "“我都数了两遍，一样多。”小林把兽医学院开放日的两块演示板推到桌边。每块板上都是八张蓝色动物卡、两张白色动物卡。季岚给了他一枚红片。“你猜红片在两块板上都能走到另一张白卡吗？”\n\n季岚先在两块板子的一张白卡上各放了一个红色标记，那是游戏里假想感染开始的地方。蓝卡代表有免疫的动物。在这个游戏里，它们自己不会被感染，红片也不能从它们那里再传下去。两张卡之间的线代表接触。红片只能沿画出来的线走，遇到蓝卡就停。\n\n小林在第一块板上找到了一条直连两张白卡的线，就把手里的红片推过去。换到第二块板，他从起点出发，碰到了一张蓝卡。他再试试沿着板边走的那条，也碰上了蓝卡。去另一张白卡的几条岔路他都看过了，怎么走都得先遇上蓝卡。\n\n姐姐过来看他怎么停下了。小林朝板的那头一指：“你看，那张还是白的。”那张卡还是有可能被感染，只是这一轮没有一条能让红片过去的路。他把两块板都推给姐姐，两个起点的红色标记还留在原处。",
+    "explanation": "Herd immunity can provide indirect protection for individuals who are still susceptible. The blue cards in the game completely block spread for that round, and the white cards start out susceptible. Each board has the same proportion of blue cards and a pretend infection starts on one previously susceptible card. A direct line reaches the other white card on the first board. On the second board, every drawn route to it meets a blue card first.\n\nThe other white card on the second board is still susceptible. It benefits from the routes being blocked around it. Actual contacts are more varied than the drawing, and the degree of protection can vary too.",
+    "explanationZh": "群体免疫能给仍然易感的个体带来间接保护。游戏设定蓝卡在这轮完全阻断传播，白卡起初仍易感。两块板上的比例相同，红色起点也都放在一张原先易感的白卡上。差别是接触线怎样连。第一块板可以直接到另一张白卡，第二块板的每条路线都先碰到蓝卡。\n\n第二块板那张没被红片碰到的白卡仍是易感的。它从周围阻断的路线得到了间接保护。现实中的接触比图上更多样，受到保护的程度也会变。"
   },
   {
     "id": "0841-five-domains-welfare",
@@ -23956,47 +23902,41 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "兽医学",
     "mode": "concept-fable",
     "titleZh": "两场探访之间",
-    "summaryZh": "兔舍吃喝稳定，干净又安静，苏岑已排好全天探访。照护员却请她多看几次走廊有人经过时的情形。",
+    "summaryZh": "兔舍周六要重新开放。有一个空格就在两场探访之间，孩子想把名字填进去。",
     "storyParagraphsZh": [
-      "动物收容中心准备重新开放公众探访，苏岑负责安排兔舍一天开放多久。饲料、饮水和环境记录都很稳定，近期也没有发现明显健康异常；从门口看进去，兔舍干净又安静。她原本已经把整天的开放时段排进周末预约系统。",
-      "照护员却提醒她，最近几次有人从走廊经过时，有几只兔会长时间停住。苏岑没有把这个动作马上解释成害怕，也没有反过来把“安静”当成没问题。接下来几天，她在不同时间经过兔舍：有的兔在有人靠近时停住，走廊安静后才重新探索；有的会退到遮蔽处，之后再出来；也有兔在同样时段继续休息，没有出现前两种变化。",
-      "这些差别让她重新看那张“条件都不错”的清单。吃得够、喝得到、环境整洁、近期没发现明显疾病都很重要，但这些信息还需要和动物如何使用空间、能否选择接近或退开、是否探索和正常休息等观察放在一起。兽医也提醒，若出现健康或疼痛疑问，仍要按专业方式继续评估，不能拿行为观察替代健康判断。",
-      "苏岑把全天开放改成几个分开的短时段，中间保留没有访客的空档，并减少同一时间进入走廊的人数。这样做意味着周末能预约的人变少，志愿者原本连续排好的讲解班次也要拆开，但动物仍保留了更多退开、休息和在安静时段探索的机会。",
-      "第一场探访结束后，走廊门合上了。前排一只兔过了一会儿从遮蔽处出来，另一只仍趴在原地。苏岑没有因为前一只出来就去改下一场安排，只在观察卡上记下时间，又把笔插回门边的小夹槽里。门外的新时段表已经提前贴好，下一场仍按原定的间隔开始。"
+      "“这个空格能写我的名字吗？”小男孩指着收容中心门口的探访表。苏岑答应他，周六就可以再来看看兔舍了。他记得那只灰耳朵的兔子。它这会儿就坐在浅浅的水碟旁边。表上那个空格是苏岑特意留下的。",
+      "这一周前几天，照护员小琴分几次去看过兔舍。饲料、饮水都照常，有能遮住身子的休息处，上次健康检查的记录也没有发现问题。志愿者试走路线时，小琴和苏岑看见灰耳朵那只在人进走廊时一动不动。有一回走廊安静，它在水碟旁也是这么坐着。另一次它先停下来，再钻进遮蔽处，等走廊没人了才出来。还有一只在有人和没人时都伏在原处。苏岑把这些动作也记到照护记录里。",
+      "苏岑打电话给几家人，给他们换一天。她把探访改成小组，中间留出安静的空档。周六的志愿者得重新分班。这会儿，苏岑指给孩子看，下一组还有位置。孩子把指着空格的手收了回来。",
+      "第一组人离开后，苏岑坐到能看见遮蔽处的位置。先露出来的是一双灰耳朵。兔子走出来，到了水碟旁边。另一只还待在原来趴的地方。她把各自做了什么记下来，看看兔子怎样用这段安静的时间。下一场前那一格仍空着。"
     ],
-    "overallZh": "这篇在讲：判断动物福利不能只看吃得够、环境整洁或没有明显疾病，还需要结合行为互动等多类证据，谨慎推断动物可能经历的负面与积极精神状态。",
+    "overallZh": "兔舍周六要重新开放。有一个空格就在两场探访之间，孩子想把名字填进去。",
     "conceptNameZh": "动物福利五域模型",
     "explanationParagraphsZh": [
-      "五域模型先从四类可观察证据入手：营养、物理环境、健康以及行为互动。它们不是四个互不相干的分数，而是共同提供线索，用来谨慎推断动物可能经历的第五类精神状态。",
-      "例如，充足饮食和整洁环境重要，但仍需同时关注健康问题，以及动物与环境、同伴和人互动时是否有退开、探索、休息或其他行为机会。",
-      "第五域不是独立再测一次的量尺，也不能把五项简单相加得到福利总分。一次安静、一次接近、一次退开或一次探索都不足以直接读出动物内心；安静可能与休息、害怕、抑制或身体不适等多种情况相符。评估既要减少可能的负面体验，也要注意是否存在积极体验的机会，而健康或疼痛疑问仍需要相应专业评估。"
+      "动物福利的五域模型先看营养、物理环境、健康与行为互动四方面的证据，结合起来推断动物可能有怎样的精神体验。这里兔子有平常的食物和水，有遮蔽处，例行体检记录也没有发现异常。苏岑再看同一只兔子在走廊安静和有人时各做什么，以及不同兔子在相似情境中的反应。",
+      "安静时和有人时都可能看到一只兔子一动不动，这个动作能够有几种解释。留出间隔给兔子多一些机会选择留在遮蔽处或出来，苏岑继续观察各自怎样利用这段时间。"
     ],
     "moduleZh": {
-      "intro": "先从营养、环境、健康和行为互动收集不同类型的证据，再把它们合在一起谨慎判断动物可能经历怎样的精神状态。",
-      "diagramTitle": "为什么兔舍干净、吃喝正常、没有明显疾病，仍不足以说明整体体验良好",
+      "intro": "把食物、环境、健康和几次行为观察放在一起，再判断动物可能经历了什么。",
+      "diagramTitle": "探访前后，怎样读兔舍里的线索",
       "diagramSteps": [
-        "查看营养相关证据，例如采食与饮水是否保持稳定",
-        "查看物理环境证据，例如空间、遮蔽、安静条件和环境状态",
-        "查看健康证据，并在出现健康或疼痛疑问时继续由专业人员评估",
-        "查看行为互动证据，包括动物是否能选择接近、退开、探索、休息以及对访客出现的不同反应",
-        "把前四类证据综合起来，谨慎推断可能的负面和积极精神体验，而不是把它们加成一个总分"
+        "看原来的照护记录",
+        "观察不同情境与不同个体",
+        "在预约表上留出空档",
+        "继续看兔子怎样用这段时间"
       ],
       "diagramStepNotes": [
-        "营养充足是重要条件，但不能单独代表整体福利。",
-        "物理环境不仅是干净与否，也包括动物实际能够使用和选择的空间条件。",
-        "行为变化不能替代健康评估；身体不适也可能改变安静、活动或互动方式。",
-        "一次停住、接近或退开都可能有多种解释，因此需要结合情境和连续观察。",
-        "第五域是由前四类证据支持的谨慎精神状态推断，不是第五个独立可相加分数；同时应考虑减少负面体验与提供积极体验机会。"
+        "食物和水照常，有遮蔽处，最近的检查没有发现问题。",
+        "一只在人来时停住，也曾在安静时静坐。另一只多次待在原处。",
+        "人少一些，两场之间不排访客。周末要改一些预约和班次。",
+        "灰耳兔从里面出来，另一只待在原处。下一场前仍保留空档。"
       ],
       "mapping": [
-        "稳定的采食和饮水 → 营养领域的证据。",
-        "整洁兔舍、遮蔽处和安静空档 → 物理环境领域的证据。",
-        "近期健康记录与必要时继续评估 → 健康领域的证据。",
-        "停住、退开、探索、休息和与访客的互动 → 行为互动领域的证据。",
-        "不贴情绪标签而继续综合观察 → 用前四域证据谨慎推断精神状态。"
+        "食物、饮水、遮蔽处与健康记录 → 了解基本条件。",
+        "是否停住、出入遮蔽处或留在原处 → 行为与情境的线索。",
+        "合看这些材料 → 谨慎推断第五域的精神状态。"
       ],
-      "boundary": "动物福利五域模型不是五个独立项目简单加分，也不是通过某一个动作直接读取动物精神状态。安静、接近、退开、探索或休息都可能有多种解释，需要结合营养、物理环境、健康和行为互动等证据以及时间情境综合判断。健康或疼痛问题不能被行为观察跳过，精神状态推断也不是诊断。本篇不提供治疗、饲养处方或通用评分阈值，只展示如何从多类证据同时考虑潜在负面体验与积极体验机会。",
-      "reflection": "如果兔舍的访客全部取消后，一只兔仍持续减少探索，而采食和健康记录也开始变化，你还会把原先的访客安排当成主要解释吗？接下来哪些证据的重要性会改变？"
+      "boundary": "精神状态来自对多种证据的谨慎判断。相同姿势可能出现在不同情境，动物也会有个体差异。长期的变化和健康疑问需要分别继续评估。",
+      "reflection": "一只收容所里的狗在访客来到时一直趴着。除了这个姿势，哪些证据可以帮助照护人员理解它的状态？如果给它更多选择，之后会看什么？"
     },
     "referencesZh": [
       {
@@ -24013,47 +23953,41 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "title": "Between Two Visits",
-    "summary": "The rabbit housing is clean and quiet, feeding is stable, and Su Cen has scheduled visits all day. The care worker asks her to watch more closely when people pass along the corridor.",
+    "summary": "The rabbit room reopens on Saturday. One slot on the sheet is empty, and a boy wants to put his name in it.",
     "storyParagraphs": [
-      "The animal shelter is preparing to reopen public visits, and Su Cen is responsible for deciding how long the rabbit housing should be open each day. Feed, water, and environmental records are stable, and no obvious recent health abnormality has been identified; from the doorway, the housing looks clean and quiet. She has already entered a full day's visiting schedule into the weekend booking system.",
-      "The animal-care worker, however, points out that during several recent occasions when people passed along the corridor, some rabbits remained still for long periods. Su Cen does not immediately interpret that behavior as fear, nor does she treat “quiet” as proof that nothing is wrong. Over the next several days, she passes through the housing at different times: some rabbits become still when people approach and begin exploring again after the corridor becomes quiet; some retreat into covered areas and later come back out; others continue resting during the same periods without showing either of those changes.",
-      "Those differences make her reconsider the checklist that had seemed to show that “conditions are good.” Having enough food and water, a clean environment, and no obvious recent disease are all important, but this information also needs to be considered together with how the animals use the space, whether they can choose to approach or withdraw, and whether they explore and rest normally. The veterinarian also reminds her that if questions about health or pain arise, they still need appropriate professional assessment rather than having behavioral observations substitute for health evaluation.",
-      "Su Cen replaces full-day opening with several separate shorter visiting periods, keeps visitor-free intervals between them, and reduces the number of people entering the corridor at one time. The change means fewer weekend bookings and requires the volunteers' previously continuous interpretation shifts to be split apart, but it also preserves more opportunities for the rabbits to withdraw, rest, and explore during quiet periods.",
-      "After the first visiting period ends, the corridor door closes. One rabbit near the front emerges from a covered area after a while, while another remains lying where it was. Su Cen does not change the next session because the first rabbit came out. She simply records the time on the observation card and returns the pen to the small holder beside the door. The new timetable is already posted outside, and the next group will still begin after the planned interval."
+      "“Can I put my name in that one?” A boy was pointing to a gap on the shelter’s visitor sheet. Kate had told him they’d be able to look into the rabbit room again this Saturday. The rabbit he knew by its grey ears was sitting there now, beside a shallow dish of water. The gap on the sheet had been Kate’s idea.",
+      "Earlier that week the keeper, June, had been looking at the room at different times for several days. Food and water were as usual, the rabbits had sheltered places to rest, and the last health check had raised no concerns. During the volunteers’ trial visits, June and Kate saw the grey-eared rabbit stop moving as people came into the corridor. On one quiet visit it had been just as still beside the water. Another time it stopped, went into cover and came out once the corridor emptied. A second rabbit carried on resting in the same spot when people came and went. Kate added those observations to the notes on the room and the rabbits’ care.",
+      "Kate rang a few families and offered them another date. She set up smaller visits with quiet breaks in between. The volunteers would have to split the Saturday shift. Now Kate showed the boy where the next group still had a place. He took his finger off the gap.",
+      "After the first group left, Kate sat where she could see the covered area. The grey ears came out first, then the rabbit walked over to the dish. The other rabbit stayed where it was. Kate wrote down what each did. She could watch what they did with the quiet time, and she kept the gap before the next visit empty."
     ],
-    "overall": "This article explains that animal welfare cannot be judged only from adequate feeding, a clean environment, or the absence of obvious disease. Evidence from behavior and interactions also needs to be considered alongside other domains to cautiously infer possible negative and positive mental experiences.",
+    "overall": "The rabbit room reopens on Saturday. One slot on the sheet is empty, and a boy wants to put his name in it.",
     "conceptName": "Five Domains model of animal welfare",
     "explanationParagraphs": [
-      "The Five Domains model begins with four categories of observable evidence: nutrition, physical environment, health, and behavioral interactions. These are not four unrelated scores. Together they provide evidence used to cautiously infer the fifth domain, the animal's possible mental state.",
-      "Adequate food and a clean environment are important, for example, but health concerns still need attention, as do whether animals can withdraw, explore, rest, and engage with their environment, other animals, and people.",
-      "The fifth domain is not an independent extra measuring scale, and the five domains cannot simply be added together into a welfare total. One episode of stillness, approach, withdrawal, or exploration is not enough to read an animal's internal state directly. Quiet behavior may be consistent with rest, fear, suppression, physical discomfort, or other possibilities. Welfare assessment therefore considers both reducing potential negative experiences and providing opportunities for positive experiences, while health or pain concerns still require appropriate professional evaluation."
+      "The Five Domains model brings together evidence about nutrition, physical environment, health and behavioural interactions to infer what an animal might be experiencing in the fifth domain, mental state. The rabbits have their usual food and water, places to shelter and no recent health concern on the record. Kate also compares what the same rabbit does while the corridor is quiet or busy, and sees how another rabbit behaves in similar conditions.",
+      "A rabbit can be still when it is quiet or when people approach, so the same posture can have different meanings. The breaks give the rabbits more opportunity to choose when to emerge or stay under cover. Kate watches what each animal does with the quiet time."
     ],
     "module": {
-      "intro": "Begin with different kinds of evidence from nutrition, environment, health, and behavioral interactions, then consider them together when cautiously inferring what kinds of mental experiences the animal may be having.",
-      "diagramTitle": "Why Are a Clean Rabbit Area, Normal Eating and Drinking, and No Obvious Disease Still Not Enough to Show That Overall Experience Is Good?",
+      "intro": "Read the food, surroundings and health records with observations of what the rabbits do.",
+      "diagramTitle": "What the shelter can observe around a visit",
       "diagramSteps": [
-        "Examine nutrition-related evidence, such as whether feeding and drinking remain stable",
-        "Examine evidence from the physical environment, including space, shelter, quiet conditions, and the state of the surroundings",
-        "Examine health evidence and continue professional assessment whenever health or pain concerns arise",
-        "Examine behavioral-interaction evidence, including whether animals can choose to approach, withdraw, explore, rest, and how they respond differently to visitors",
-        "Consider the first four categories of evidence together to cautiously infer possible negative and positive mental experiences rather than adding them into a single score"
+        "Check what the care records already show",
+        "Watch different animals and situations",
+        "Make a break in the visitor schedule",
+        "Keep observing during the break"
       ],
       "diagramStepNotes": [
-        "Adequate nutrition is important but cannot by itself represent overall welfare.",
-        "The physical environment concerns not only cleanliness but also the space and choices animals can actually use.",
-        "Behavioral change cannot replace health assessment; physical discomfort can also alter stillness, activity, or interaction.",
-        "A single episode of stillness, approach, or withdrawal may have several explanations and therefore needs to be interpreted with context and repeated observation.",
-        "The fifth domain is a cautious inference about mental state supported by evidence from the first four domains, not a fifth independent score that can be added to them; assessment also considers both reducing negative experiences and providing opportunities for positive ones."
+        "Food and water are as usual, cover is available and the last health check raised no concerns.",
+        "One rabbit pauses around people and has also sat still in quiet. Another stays where it is in both situations.",
+        "Smaller groups and empty slots give quieter periods and mean fewer Saturday appointments.",
+        "One rabbit comes out and another stays put. The shelter keeps the next gap in the schedule."
       ],
       "mapping": [
-        "Stable feeding and drinking → evidence from the nutrition domain.",
-        "Clean housing, covered retreat areas, and quiet intervals → evidence from the physical-environment domain.",
-        "Recent health records and further assessment when needed → evidence from the health domain.",
-        "Stillness, withdrawal, exploration, rest, and interactions with visitors → evidence from the behavioral-interactions domain.",
-        "Continuing integrated observation without assigning emotion labels → cautiously inferring mental state from evidence across the first four domains."
+        "Food, water, cover and health records → Evidence about basic conditions.",
+        "When rabbits stay put, move under cover or come out → Behaviour in context.",
+        "Consider all of the evidence together → Cautious inference about mental state."
       ],
-      "boundary": "The Five Domains model of animal welfare is not a system in which five independent items are simply added together, nor is it a way to read an animal's mental state directly from one behavior. Stillness, approach, withdrawal, exploration, or rest can each have multiple explanations and need to be interpreted together with evidence from nutrition, physical environment, health, behavioral interactions, and the relevant time and context. Health or pain concerns cannot be skipped because behavioral observations are available, and an inference about mental state is not a diagnosis. This article provides no treatment, husbandry prescription, or universal welfare scoring threshold and only illustrates how multiple kinds of evidence can be used to consider both possible negative experiences and opportunities for positive ones.",
-      "reflection": "If all visitors were removed but one rabbit still continued to explore less, while its feeding and health records also began to change, would you still treat the original visitor arrangement as the main explanation? Which kinds of evidence would become more important next?"
+      "boundary": "Mental state is inferred from several kinds of evidence. A posture can occur under different conditions, and animals can respond differently. Persistent changes and any health concerns need their own assessment.",
+      "reflection": "A shelter dog stays lying down when visitors arrive. What evidence besides its posture might help staff understand its experience? What would you look for after giving it more choice about where to be?"
     },
     "references": [
       {
@@ -24085,10 +24019,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using13perspectives;4actual original-conversation ordinary ChatGPT GPT-5.6 Sol High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The animal shelter is preparing to reopen public visits, and Su Cen is responsible for deciding how long the rabbit housing should be open each day. Feed, water, and environmental records are stable, and no obvious recent health abnormality has been identified; from the doorway, the housing looks clean and quiet. She has already entered a full day's visiting schedule into the weekend booking system.\n\nThe animal-care worker, however, points out that during several recent occasions when people passed along the corridor, some rabbits remained still for long periods. Su Cen does not immediately interpret that behavior as fear, nor does she treat “quiet” as proof that nothing is wrong. Over the next several days, she passes through the housing at different times: some rabbits become still when people approach and begin exploring again after the corridor becomes quiet; some retreat into covered areas and later come back out; others continue resting during the same periods without showing either of those changes.\n\nThose differences make her reconsider the checklist that had seemed to show that “conditions are good.” Having enough food and water, a clean environment, and no obvious recent disease are all important, but this information also needs to be considered together with how the animals use the space, whether they can choose to approach or withdraw, and whether they explore and rest normally. The veterinarian also reminds her that if questions about health or pain arise, they still need appropriate professional assessment rather than having behavioral observations substitute for health evaluation.\n\nSu Cen replaces full-day opening with several separate shorter visiting periods, keeps visitor-free intervals between them, and reduces the number of people entering the corridor at one time. The change means fewer weekend bookings and requires the volunteers' previously continuous interpretation shifts to be split apart, but it also preserves more opportunities for the rabbits to withdraw, rest, and explore during quiet periods.\n\nAfter the first visiting period ends, the corridor door closes. One rabbit near the front emerges from a covered area after a while, while another remains lying where it was. Su Cen does not change the next session because the first rabbit came out. She simply records the time on the observation card and returns the pen to the small holder beside the door. The new timetable is already posted outside, and the next group will still begin after the planned interval.",
-    "storyBodyZh": "动物收容中心准备重新开放公众探访，苏岑负责安排兔舍一天开放多久。饲料、饮水和环境记录都很稳定，近期也没有发现明显健康异常；从门口看进去，兔舍干净又安静。她原本已经把整天的开放时段排进周末预约系统。\n\n照护员却提醒她，最近几次有人从走廊经过时，有几只兔会长时间停住。苏岑没有把这个动作马上解释成害怕，也没有反过来把“安静”当成没问题。接下来几天，她在不同时间经过兔舍：有的兔在有人靠近时停住，走廊安静后才重新探索；有的会退到遮蔽处，之后再出来；也有兔在同样时段继续休息，没有出现前两种变化。\n\n这些差别让她重新看那张“条件都不错”的清单。吃得够、喝得到、环境整洁、近期没发现明显疾病都很重要，但这些信息还需要和动物如何使用空间、能否选择接近或退开、是否探索和正常休息等观察放在一起。兽医也提醒，若出现健康或疼痛疑问，仍要按专业方式继续评估，不能拿行为观察替代健康判断。\n\n苏岑把全天开放改成几个分开的短时段，中间保留没有访客的空档，并减少同一时间进入走廊的人数。这样做意味着周末能预约的人变少，志愿者原本连续排好的讲解班次也要拆开，但动物仍保留了更多退开、休息和在安静时段探索的机会。\n\n第一场探访结束后，走廊门合上了。前排一只兔过了一会儿从遮蔽处出来，另一只仍趴在原地。苏岑没有因为前一只出来就去改下一场安排，只在观察卡上记下时间，又把笔插回门边的小夹槽里。门外的新时段表已经提前贴好，下一场仍按原定的间隔开始。",
-    "explanation": "The Five Domains model begins with four categories of observable evidence: nutrition, physical environment, health, and behavioral interactions. These are not four unrelated scores. Together they provide evidence used to cautiously infer the fifth domain, the animal's possible mental state.\n\nAdequate food and a clean environment are important, for example, but health concerns still need attention, as do whether animals can withdraw, explore, rest, and engage with their environment, other animals, and people.\n\nThe fifth domain is not an independent extra measuring scale, and the five domains cannot simply be added together into a welfare total. One episode of stillness, approach, withdrawal, or exploration is not enough to read an animal's internal state directly. Quiet behavior may be consistent with rest, fear, suppression, physical discomfort, or other possibilities. Welfare assessment therefore considers both reducing potential negative experiences and providing opportunities for positive experiences, while health or pain concerns still require appropriate professional evaluation.",
-    "explanationZh": "五域模型先从四类可观察证据入手：营养、物理环境、健康以及行为互动。它们不是四个互不相干的分数，而是共同提供线索，用来谨慎推断动物可能经历的第五类精神状态。\n\n例如，充足饮食和整洁环境重要，但仍需同时关注健康问题，以及动物与环境、同伴和人互动时是否有退开、探索、休息或其他行为机会。\n\n第五域不是独立再测一次的量尺，也不能把五项简单相加得到福利总分。一次安静、一次接近、一次退开或一次探索都不足以直接读出动物内心；安静可能与休息、害怕、抑制或身体不适等多种情况相符。评估既要减少可能的负面体验，也要注意是否存在积极体验的机会，而健康或疼痛疑问仍需要相应专业评估。"
+    "storyBody": "“Can I put my name in that one?” A boy was pointing to a gap on the shelter’s visitor sheet. Kate had told him they’d be able to look into the rabbit room again this Saturday. The rabbit he knew by its grey ears was sitting there now, beside a shallow dish of water. The gap on the sheet had been Kate’s idea.\n\nEarlier that week the keeper, June, had been looking at the room at different times for several days. Food and water were as usual, the rabbits had sheltered places to rest, and the last health check had raised no concerns. During the volunteers’ trial visits, June and Kate saw the grey-eared rabbit stop moving as people came into the corridor. On one quiet visit it had been just as still beside the water. Another time it stopped, went into cover and came out once the corridor emptied. A second rabbit carried on resting in the same spot when people came and went. Kate added those observations to the notes on the room and the rabbits’ care.\n\nKate rang a few families and offered them another date. She set up smaller visits with quiet breaks in between. The volunteers would have to split the Saturday shift. Now Kate showed the boy where the next group still had a place. He took his finger off the gap.\n\nAfter the first group left, Kate sat where she could see the covered area. The grey ears came out first, then the rabbit walked over to the dish. The other rabbit stayed where it was. Kate wrote down what each did. She could watch what they did with the quiet time, and she kept the gap before the next visit empty.",
+    "storyBodyZh": "“这个空格能写我的名字吗？”小男孩指着收容中心门口的探访表。苏岑答应他，周六就可以再来看看兔舍了。他记得那只灰耳朵的兔子。它这会儿就坐在浅浅的水碟旁边。表上那个空格是苏岑特意留下的。\n\n这一周前几天，照护员小琴分几次去看过兔舍。饲料、饮水都照常，有能遮住身子的休息处，上次健康检查的记录也没有发现问题。志愿者试走路线时，小琴和苏岑看见灰耳朵那只在人进走廊时一动不动。有一回走廊安静，它在水碟旁也是这么坐着。另一次它先停下来，再钻进遮蔽处，等走廊没人了才出来。还有一只在有人和没人时都伏在原处。苏岑把这些动作也记到照护记录里。\n\n苏岑打电话给几家人，给他们换一天。她把探访改成小组，中间留出安静的空档。周六的志愿者得重新分班。这会儿，苏岑指给孩子看，下一组还有位置。孩子把指着空格的手收了回来。\n\n第一组人离开后，苏岑坐到能看见遮蔽处的位置。先露出来的是一双灰耳朵。兔子走出来，到了水碟旁边。另一只还待在原来趴的地方。她把各自做了什么记下来，看看兔子怎样用这段安静的时间。下一场前那一格仍空着。",
+    "explanation": "The Five Domains model brings together evidence about nutrition, physical environment, health and behavioural interactions to infer what an animal might be experiencing in the fifth domain, mental state. The rabbits have their usual food and water, places to shelter and no recent health concern on the record. Kate also compares what the same rabbit does while the corridor is quiet or busy, and sees how another rabbit behaves in similar conditions.\n\nA rabbit can be still when it is quiet or when people approach, so the same posture can have different meanings. The breaks give the rabbits more opportunity to choose when to emerge or stay under cover. Kate watches what each animal does with the quiet time.",
+    "explanationZh": "动物福利的五域模型先看营养、物理环境、健康与行为互动四方面的证据，结合起来推断动物可能有怎样的精神体验。这里兔子有平常的食物和水，有遮蔽处，例行体检记录也没有发现异常。苏岑再看同一只兔子在走廊安静和有人时各做什么，以及不同兔子在相似情境中的反应。\n\n安静时和有人时都可能看到一只兔子一动不动，这个动作能够有几种解释。留出间隔给兔子多一些机会选择留在遮蔽处或出来，苏岑继续观察各自怎样利用这段时间。"
   },
   {
     "id": "0911-caries-biofilm",
@@ -24097,31 +24031,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0911",
     "fieldTitle": "Dental studies",
     "fieldTitleZh": "牙科研究",
-    "title": "The Tooth That Had No Hole Yet",
-    "titleZh": "还没有洞的那颗牙",
-    "summary": "A pastry apprentice keeps tasting tiny spoonfuls to save a wedding order, until an intact white mark on his tooth forces him to choose between speed and changing the conditions that produced it.",
-    "summaryZh": "糕点学徒为保住婚宴订单不断试味，牙面一块尚未成洞的白斑，迫使他在赶工与改变致病条件之间选择。",
+    "title": "The Missing Middle Card",
+    "titleZh": "两张卡之间还缺一张",
+    "summary": "Tessa’s exhibition has just two labels: “Looks whole” and “Has a hole.” The tooth model needs a place for changes that occur before the surface breaks.",
+    "summaryZh": "展板只留了“完整”和“有洞”两栏。周艾用三幅模型图，给表面尚完整而内部已发生变化的牙留出位置。",
     "storyParagraphs": [
-      "Before dawn, three hundred honey cakes waited in copper pans, and A-Cen's master lay upstairs with a fever. The wedding cart would arrive at noon. A-Cen had never led the kitchen, so he tasted every batch: one drop when the syrup cleared, another after the nuts went in, a third before glazing. He swallowed almost nothing. By sunrise the little brass spoon had touched his tongue twenty-seven times, and every pan tasted alike. He believed the smallness of each taste protected him from harm. The order left on time, and the master promised him the next empty stall in the shop.",
-      "That evening A-Cen saw a chalk-white crescent beside a back tooth. It did not hurt and the surface had no hole, but he imagined rot spreading under it. The spring fair was ten days away; he wanted the place drilled and filled before customers could see him visiting a dentist. Dr. Lin dried the tooth, photographed it, and showed him purple stain clinging around the same edge. She would not cut an intact surface merely to make the mark disappear. A-Cen heard only the delay. He booked a review, then returned to the kitchen and kept the spoon beside his mouth.",
-      "The fair doubled production. The crescent lost its shine, and a second pale patch appeared near another groove. At the next visit Dr. Lin placed twenty-seven red beads on a tray, one for each tasting he had recorded. She moved a bead toward a small tooth model, then turned an hourglass. Before its sand settled, she moved the next. A-Cen watched the intervals vanish. The film on his teeth was being fed again and again; the local surface had too little time to recover between acidic episodes. A filling in one spot would not stop the next spot from forming.",
-      "The master refused to change the recipe and warned that a missed wedding batch would cost A-Cen the promised stall. Under an individualized plan with the dentist, A-Cen reorganized the work: ingredients were weighed, one appointed taster checked each stage, and the spoon was washed and hung away between checks. He also followed the agreed cleaning, fluoride protection, and review plan. The first week, a glaze went out too bitter and he paid for the ruined cakes from his savings. He nearly returned to constant tasting. Instead he brought the blackened tray to the master and accepted the loss.",
-      "Months later the first pale area remained visible, but it was hard and had not enlarged. The second had settled too. A different tooth, already broken into a cavity, still needed a restoration; Dr. Lin did not pretend every lesion could be watched. On the day A-Cen opened his own stall, he fixed the brass spoon to a hook beyond arm's reach. At noon the kitchen grew loud and hot, just as before. After one measured taste, he washed the spoon, turned it upside down, and left the hook swinging empty."
+      "“Where does this one go?” asked the boy delivering the exhibition board. Tessa spread out two big labels, “Looks whole” and “Has a hole.” The tooth in the picture had a smooth surface and a pale patch in the cutaway view. He moved the picture back and forth between the labels.",
+      "Dr Reed, who was helping with the exhibition, brought over the full set of enlarged diagrams. They represented a process and weren’t photographs for judging an individual tooth. She asked Tessa to look at the first one. A thin film clung to the surface of the tooth. When some of the bacteria in the film encounter sugars from food, they make acids. In the next diagram, a patch just beneath the surface was paler. Minerals leave and return to the surface over time. Dr Reed said the pale area showed what happens beneath a surface when losses have been greater than gains. The outside was still intact.",
+      "Tessa wanted a photograph of a real tooth beside the middle drawing. Dr Reed leafed through some pictures with her. A pale patch in a photo could have several causes. Tessa put the photographs away and laid out the three diagrams instead. The last diagram showed the surface breaking down. Tessa set it a little farther away so a visitor wouldn’t assume every early change must reach it.",
+      "When the exhibition opened, a boy moved “With a hole” over by the width of his palm. He pointed to the diagram next to the space. “I’d leave that one in the middle.”"
     ],
     "storyParagraphsZh": [
-      "天还没亮，三百只蜂蜜糕已经排在铜盘里，阿岑的师傅却发着烧躺在楼上。婚宴的车午时来取货，这是阿岑第一次独自掌灶。他不敢让任何一锅走味，糖浆起亮时尝一滴，拌入果仁后再尝一滴，上釉前还要尝。每次几乎都不咽下去。日出时，小铜勺已经碰过他的舌头二十七次，所有糕的甜度也确实一样。阿岑觉得每次只有一点，不会有什么代价。货准时送走，师傅答应把铺里下一个空摊位交给他。",
-      "当晚刷牙时，阿岑在一颗后牙边缘看见一道粉白月牙。它不疼，表面也没有洞，他却已经想到里面悄悄烂开的样子。十天后就是春集，他怕顾客看见自己往牙医处跑，坚持要立刻钻掉填平。林医生吹干牙面，拍了照片，又让紫色染剂显出白斑周围黏着的薄膜。她不肯为了让颜色消失就切开完整牙面。阿岑只听见“还要等”。他约了复查，回到糕房，仍把铜勺放在嘴边。",
-      "春集让产量翻了一倍。那道月牙渐渐失去光泽，另一条牙沟旁也冒出淡斑。复诊时，林医生按阿岑的记录，在托盘里摆了二十七颗红珠。她把一颗推向小牙模，翻过沙漏；沙还没落定，又推来下一颗。恢复的空隙就这样一段段消失。牙面薄膜反复得到糖，局部一次次变酸，矿物离开的时间多，回来的时间少。即使把第一处填上，第二处仍会继续长出来。阿岑盯着那堆红珠，第一次没有催她拿钻头。",
-      "师傅不肯改配方，还提醒他：婚宴若退货，答应的摊位就归别人。阿岑在牙医为他评估后，重新安排工序：原料精确称量，每道工序只由一人试味，铜勺试过便洗净，挂到远处；他也按商定方案清洁、使用含氟防护并复查。第一周，一盘糖衣因苦味被退回，他用积蓄赔了整盘糕。那晚他把勺摸了又放下，最后抱着焦黑的铜盘去见师傅，认下这笔损失。",
-      "几个月后，最早的白斑仍看得见，却已经变硬，没有扩大；第二处也稳定下来。另一颗已经塌成空洞的牙仍接受了修复，林医生没有说所有病变都能等待。阿岑开自己摊位那天，把小铜勺钉在伸手够不到的挂钩上。午时，糕房依旧又热又吵。尝完一次，他洗净勺子，倒扣回去，空挂钩还轻轻摇了几下。"
+      "“这张放哪儿？”送展板的孩子夹着一张图问。周艾在台上摊开两张大字卡，一张写“看起来完整”，另一张写“已经有洞”。图片里牙面平平的，切面里却白了一小块。孩子把图在两张卡之间来回挪。",
+      "带孩子们做展览的陈医生把完整一套图搬来。铺在版上的图只是放大示意，不是给真实牙齿判病用的照片。她让周艾先看图上的牙面，一层薄薄的膜贴在那里。有些住在膜里的细菌遇到食物里的糖，会产生酸。第二幅图在表层下面画了一小片变浅的地方。医生解释，如果失去的矿物长期多过补回去的，表面下会先出现变化。有的地方还保住了原来的一整面。",
+      "周艾想给中间那幅图配一张真的牙齿照片。陈医生翻给她看，照片上的浅色斑点可能有不同来历。周艾又把照片收起来，用医生那套模型图挨着排。最后一幅才画出牙面塌下去。周艾把它摆远了一点，免得来看的人以为图上每一颗牙都会走到那里。",
+      "开展时，一个男孩把“有洞”卡往右挪了半掌。他朝那张留白的图指了指。“我要把这一张留在中间。”"
     ],
     "conceptName": "Dental caries as a biofilm-mediated process",
     "conceptNameZh": "龋病的生物膜过程",
     "explanationParagraphs": [
-      "Dental caries is a dynamic, biofilm-mediated process. Frequent exposure to fermentable carbohydrates can shift the local ecology toward acid production, so demineralization exceeds remineralization. After individual assessment, some early non-cavitated lesions can be arrested or reversed through risk control, effective biofilm removal, fluoride-based measures, and monitoring; a cavitated or structurally compromised tooth may require restoration. The condition is not caused by a single bacterium, one sweet, or sugar quantity alone, and filling a defect does not by itself change the process that produced it. Management must be tailored to lesion activity, surface integrity, risk, and the patient."
+      "Microbes can form a film on the surface of teeth. Some bacteria in that film make acids from sugars in food. Minerals can be lost and replaced over time. If losses keep exceeding gains, a change can begin beneath a surface that still looks intact. Assessing whether it is likely to progress is a separate matter."
     ],
     "explanationParagraphsZh": [
-      "龋病是牙面生物膜介导的动态过程。频繁接触可发酵碳水会促使局部反复产酸，使脱矿超过再矿化。经个体评估，部分早期未成洞病变可借助风险控制、有效清洁、含氟措施与监测而停止或逆转；已成洞或结构受损者可能需要修复。它不由一次吃糖或单一细菌决定，填洞也不能替代对致病条件的管理。"
+      "牙面附着的微生物可形成生物膜，其中一些在利用食物中的糖时产生酸。局部矿物可以随时间流失或补回。如果流失长期多过补回，牙表面下面可先发生变化，牙面仍平整。病变会不会继续，需要另外评估。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -24131,11 +24063,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "外面没有洞，中间可以放什么",
+      "diagramTitle": "龋病的示意过程",
+      "diagramSteps": [
+        "一层薄膜在牙表面",
+        "其中一些细菌利用糖",
+        "酸改变局部环境",
+        "表面下可先损失矿物",
+        "持续发展时可能形成洞"
+      ],
+      "diagramStepNotes": [
+        "示意图用颜色标出生物膜。",
+        "生成的酸作用在周围。",
+        "矿物会流失，也有机会补回。",
+        "外观平整不代表没有早期变化。",
+        "不是每个早期变化都一定发展到此。"
+      ],
+      "mapping": [
+        "薄膜 → 牙面生物膜。",
+        "切面中色块 → 模型所示矿物变化。",
+        "外表缺口 → 牙体结构发生了更晚的变化。"
+      ],
+      "boundary": "颜色可有不同来历。图解说明一种过程，不能凭照片给一个人判病。",
+      "reflection": "如果一张科普图里的牙还没出现洞，你会怎样说明接下来需要另看哪些信息？"
+    },
+    "module": {
+      "intro": "Make room for the middle card",
+      "diagramTitle": "One process shown in the tooth models",
+      "diagramSteps": [
+        "A thin film clings to the surface",
+        "Some bacteria use sugars",
+        "Acid changes the local conditions",
+        "Mineral loss can begin below the surface",
+        "Continued loss can lead to a cavity"
+      ],
+      "diagramStepNotes": [
+        "The colour in the model shows the film.",
+        "The acids affect the nearby surface.",
+        "Minerals can be lost and gained over time.",
+        "The outside may still look whole.",
+        "An early change need not reach this stage."
+      ],
+      "mapping": [
+        "The thin film → Dental biofilm.",
+        "Shading in the cutaway → A model of mineral loss.",
+        "A visible opening → A later change in tooth structure."
+      ],
+      "boundary": "Pale spots can have different causes. These illustrations explain a process. Diagnosing an individual tooth requires an examination.",
+      "reflection": "If the tooth in an educational picture still has no hole, what other information would help describe what is happening?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Before dawn, three hundred honey cakes waited in copper pans, and A-Cen's master lay upstairs with a fever. The wedding cart would arrive at noon. A-Cen had never led the kitchen, so he tasted every batch: one drop when the syrup cleared, another after the nuts went in, a third before glazing. He swallowed almost nothing. By sunrise the little brass spoon had touched his tongue twenty-seven times, and every pan tasted alike. He believed the smallness of each taste protected him from harm. The order left on time, and the master promised him the next empty stall in the shop.\n\nThat evening A-Cen saw a chalk-white crescent beside a back tooth. It did not hurt and the surface had no hole, but he imagined rot spreading under it. The spring fair was ten days away; he wanted the place drilled and filled before customers could see him visiting a dentist. Dr. Lin dried the tooth, photographed it, and showed him purple stain clinging around the same edge. She would not cut an intact surface merely to make the mark disappear. A-Cen heard only the delay. He booked a review, then returned to the kitchen and kept the spoon beside his mouth.\n\nThe fair doubled production. The crescent lost its shine, and a second pale patch appeared near another groove. At the next visit Dr. Lin placed twenty-seven red beads on a tray, one for each tasting he had recorded. She moved a bead toward a small tooth model, then turned an hourglass. Before its sand settled, she moved the next. A-Cen watched the intervals vanish. The film on his teeth was being fed again and again; the local surface had too little time to recover between acidic episodes. A filling in one spot would not stop the next spot from forming.\n\nThe master refused to change the recipe and warned that a missed wedding batch would cost A-Cen the promised stall. Under an individualized plan with the dentist, A-Cen reorganized the work: ingredients were weighed, one appointed taster checked each stage, and the spoon was washed and hung away between checks. He also followed the agreed cleaning, fluoride protection, and review plan. The first week, a glaze went out too bitter and he paid for the ruined cakes from his savings. He nearly returned to constant tasting. Instead he brought the blackened tray to the master and accepted the loss.\n\nMonths later the first pale area remained visible, but it was hard and had not enlarged. The second had settled too. A different tooth, already broken into a cavity, still needed a restoration; Dr. Lin did not pretend every lesion could be watched. On the day A-Cen opened his own stall, he fixed the brass spoon to a hook beyond arm's reach. At noon the kitchen grew loud and hot, just as before. After one measured taste, he washed the spoon, turned it upside down, and left the hook swinging empty.",
-    "storyBodyZh": "天还没亮，三百只蜂蜜糕已经排在铜盘里，阿岑的师傅却发着烧躺在楼上。婚宴的车午时来取货，这是阿岑第一次独自掌灶。他不敢让任何一锅走味，糖浆起亮时尝一滴，拌入果仁后再尝一滴，上釉前还要尝。每次几乎都不咽下去。日出时，小铜勺已经碰过他的舌头二十七次，所有糕的甜度也确实一样。阿岑觉得每次只有一点，不会有什么代价。货准时送走，师傅答应把铺里下一个空摊位交给他。\n\n当晚刷牙时，阿岑在一颗后牙边缘看见一道粉白月牙。它不疼，表面也没有洞，他却已经想到里面悄悄烂开的样子。十天后就是春集，他怕顾客看见自己往牙医处跑，坚持要立刻钻掉填平。林医生吹干牙面，拍了照片，又让紫色染剂显出白斑周围黏着的薄膜。她不肯为了让颜色消失就切开完整牙面。阿岑只听见“还要等”。他约了复查，回到糕房，仍把铜勺放在嘴边。\n\n春集让产量翻了一倍。那道月牙渐渐失去光泽，另一条牙沟旁也冒出淡斑。复诊时，林医生按阿岑的记录，在托盘里摆了二十七颗红珠。她把一颗推向小牙模，翻过沙漏；沙还没落定，又推来下一颗。恢复的空隙就这样一段段消失。牙面薄膜反复得到糖，局部一次次变酸，矿物离开的时间多，回来的时间少。即使把第一处填上，第二处仍会继续长出来。阿岑盯着那堆红珠，第一次没有催她拿钻头。\n\n师傅不肯改配方，还提醒他：婚宴若退货，答应的摊位就归别人。阿岑在牙医为他评估后，重新安排工序：原料精确称量，每道工序只由一人试味，铜勺试过便洗净，挂到远处；他也按商定方案清洁、使用含氟防护并复查。第一周，一盘糖衣因苦味被退回，他用积蓄赔了整盘糕。那晚他把勺摸了又放下，最后抱着焦黑的铜盘去见师傅，认下这笔损失。\n\n几个月后，最早的白斑仍看得见，却已经变硬，没有扩大；第二处也稳定下来。另一颗已经塌成空洞的牙仍接受了修复，林医生没有说所有病变都能等待。阿岑开自己摊位那天，把小铜勺钉在伸手够不到的挂钩上。午时，糕房依旧又热又吵。尝完一次，他洗净勺子，倒扣回去，空挂钩还轻轻摇了几下。",
-    "explanation": "Dental caries is a dynamic, biofilm-mediated process. Frequent exposure to fermentable carbohydrates can shift the local ecology toward acid production, so demineralization exceeds remineralization. After individual assessment, some early non-cavitated lesions can be arrested or reversed through risk control, effective biofilm removal, fluoride-based measures, and monitoring; a cavitated or structurally compromised tooth may require restoration. The condition is not caused by a single bacterium, one sweet, or sugar quantity alone, and filling a defect does not by itself change the process that produced it. Management must be tailored to lesion activity, surface integrity, risk, and the patient.",
-    "explanationZh": "龋病是牙面生物膜介导的动态过程。频繁接触可发酵碳水会促使局部反复产酸，使脱矿超过再矿化。经个体评估，部分早期未成洞病变可借助风险控制、有效清洁、含氟措施与监测而停止或逆转；已成洞或结构受损者可能需要修复。它不由一次吃糖或单一细菌决定，填洞也不能替代对致病条件的管理。"
+    "storyBody": "“Where does this one go?” asked the boy delivering the exhibition board. Tessa spread out two big labels, “Looks whole” and “Has a hole.” The tooth in the picture had a smooth surface and a pale patch in the cutaway view. He moved the picture back and forth between the labels.\n\nDr Reed, who was helping with the exhibition, brought over the full set of enlarged diagrams. They represented a process and weren’t photographs for judging an individual tooth. She asked Tessa to look at the first one. A thin film clung to the surface of the tooth. When some of the bacteria in the film encounter sugars from food, they make acids. In the next diagram, a patch just beneath the surface was paler. Minerals leave and return to the surface over time. Dr Reed said the pale area showed what happens beneath a surface when losses have been greater than gains. The outside was still intact.\n\nTessa wanted a photograph of a real tooth beside the middle drawing. Dr Reed leafed through some pictures with her. A pale patch in a photo could have several causes. Tessa put the photographs away and laid out the three diagrams instead. The last diagram showed the surface breaking down. Tessa set it a little farther away so a visitor wouldn’t assume every early change must reach it.\n\nWhen the exhibition opened, a boy moved “With a hole” over by the width of his palm. He pointed to the diagram next to the space. “I’d leave that one in the middle.”",
+    "storyBodyZh": "“这张放哪儿？”送展板的孩子夹着一张图问。周艾在台上摊开两张大字卡，一张写“看起来完整”，另一张写“已经有洞”。图片里牙面平平的，切面里却白了一小块。孩子把图在两张卡之间来回挪。\n\n带孩子们做展览的陈医生把完整一套图搬来。铺在版上的图只是放大示意，不是给真实牙齿判病用的照片。她让周艾先看图上的牙面，一层薄薄的膜贴在那里。有些住在膜里的细菌遇到食物里的糖，会产生酸。第二幅图在表层下面画了一小片变浅的地方。医生解释，如果失去的矿物长期多过补回去的，表面下会先出现变化。有的地方还保住了原来的一整面。\n\n周艾想给中间那幅图配一张真的牙齿照片。陈医生翻给她看，照片上的浅色斑点可能有不同来历。周艾又把照片收起来，用医生那套模型图挨着排。最后一幅才画出牙面塌下去。周艾把它摆远了一点，免得来看的人以为图上每一颗牙都会走到那里。\n\n开展时，一个男孩把“有洞”卡往右挪了半掌。他朝那张留白的图指了指。“我要把这一张留在中间。”",
+    "explanation": "Microbes can form a film on the surface of teeth. Some bacteria in that film make acids from sugars in food. Minerals can be lost and replaced over time. If losses keep exceeding gains, a change can begin beneath a surface that still looks intact. Assessing whether it is likely to progress is a separate matter.",
+    "explanationZh": "牙面附着的微生物可形成生物膜，其中一些在利用食物中的糖时产生酸。局部矿物可以随时间流失或补回。如果流失长期多过补回，牙表面下面可先发生变化，牙面仍平整。病变会不会继续，需要另外评估。"
   },
   {
     "id": "0911-occlusion",
@@ -24144,33 +24126,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0911",
     "fieldTitle": "Dental studies",
     "fieldTitleZh": "牙科研究",
-    "title": "The Tooth That Always Met First",
-    "titleZh": "总是先碰到的那颗牙",
-    "summary": "A dentist rushes a musician's new crown by trusting one still bite, then must choose between grinding more healthy tooth and admitting the crown needs to be remade.",
-    "summaryZh": "牙医为赶上琴师演出，只凭一次静态咬纸完成牙冠，随后不得不在继续磨牙与承认重做之间选择。",
+    "title": "Which Model Tooth Touches First?",
+    "titleZh": "模型先碰到哪一颗",
+    "summary": "The model teeth click on the left before the right side closes. Owen and his partner use two strips of paper to see where the teeth touch in different positions.",
+    "summaryZh": "同样的模型牙，合上时却先在左边响一声。钟鸣和同学用纸条观察不同位置下真正接触的是哪一部分。",
     "storyParagraphs": [
-      "Three days before Shen Xian's first solo concert, a temporary crown split on a sesame seed. He arrived at Dr. Qiao's clinic carrying his cello and a train ticket for the next morning. The laboratory could finish a permanent crown by dusk if nobody asked for alterations. Shen said he could tolerate almost anything except missing rehearsal. Dr. Qiao also needed the laboratory bill paid before month-end. When the new crown arrived, she seated it, asked him to close on blue paper, and saw neat dots no darker than those beside them. Shen smiled. The fast choice seemed to serve them both.",
-      "He returned before closing. During soup, the new tooth had made the first hard click; during scales, his jaw tightened around the bow changes. Dr. Qiao placed fresh paper and asked him to bite again. The dots still looked orderly. With the porter waiting to lock the building, she polished the tallest dot and sent him back to rehearsal. The click disappeared when he closed straight down. That small success made the second shortcut easier.",
-      "By midnight Shen could not chew bread on that side, and an ache had spread toward his temple. He missed the morning train and arrived with the blue papers folded in his ticket wallet. This time Dr. Qiao watched him close, slide forward, move sideways, and imitate the jaw position he held while playing. A pale streak appeared only during one side movement. She examined the restored tooth, its supporting tissues, the jaw joints, and the tense muscles rather than assigning every symptom to the paper mark.",
-      "The crown was acceptable in one still position but crowded a movement that several teeth had previously shared. Dr. Qiao could grind the crown again, yet the remaining correction would thin its ceramic; she could also reshape the opposing natural tooth, which had never been treated. Shen asked whether one more touch of the bur could save the concert. Dr. Qiao held the blue paper against the light. A tidy pattern would not prove that the force, movement, and symptoms had been understood.",
-      "She called the hall, admitted that her rush had helped create the problem, and recommended remaking the crown. Shen lost his rehearsal and Dr. Qiao paid the laboratory twice. While the temporary replacement was fitted, she also discussed his clenching and arranged review, making clear that tooth contact was only one possible contributor to facial pain. Neither of them received the quick ending they had bought that first evening.",
-      "Two weeks later Shen tested the remade crown with soft bread, then with the side movement that had exposed the streak. There was no first click, though Dr. Qiao promised no permanent silence: restorations, tissues, habits, and adaptation can change. Before leaving for the rescheduled concert, Shen unfolded the original blue strip. One corner had been ground almost white. Dr. Qiao put it in his chart without trimming the blank corner away."
+      "The model teeth gave a small tap on the left. The right was still open. Owen thought the model they’d made for the school exhibition was broken. The other model had come from the same mould and it closed without leaving that gap. His partner was already reaching over to push the top row left.",
+      "The teacher asked them to put a thin strip of paper between the back teeth on each side of the model. They closed it gently and pulled one strip each. The right-hand strip slipped out. The one on the left stayed until they opened the model. Owen put their other model beside it. The teeth were arranged in the same positions. They’d added a small raised piece on the lower left of the first model. It was what touched first. The second model lacked that piece. When they closed it both strips stayed put.",
+      "Then they took a hinged model whose lower row could slide a little sideways. Two surfaces that were touching came apart and two others touched. The teacher asked them to draw the model in two positions, closed and still, then with the lower row moved to the side. The individual teeth still looked the same. Owen marked the contacts with dots. On the second drawing the dots were on different surfaces of the same model teeth.",
+      "When the exhibition opened, a child took a paper strip in each hand and put his eyes close to the table. “Don’t tell me. Let me hear which side makes the tap.”"
     ],
     "storyParagraphsZh": [
-      "沈弦第一次独奏会前第三天，临时牙冠被一粒芝麻硌裂了。他背着大提琴来到乔医生诊所，口袋里装着次日清晨的火车票。技工室答应傍晚交出新牙冠，条件是不要再改。沈弦说，除了耽误排练，别的都能忍；乔医生也正等这笔费用在月底前入账。新冠送到后，她让沈弦咬住蓝纸，几个印点整齐，深浅与旁边差不多。沈弦笑了。这次赶工看起来同时救了两个人。",
-      "关门前，沈弦又回来了。喝汤时，新牙先发出一声硬响；拉音阶时，他随着运弓把下颌越咬越紧。乔医生换了一张蓝纸让他再咬，印点依旧规整。门房已经等着落锁，她磨亮最高的一个点，便让沈弦回去排练。直直合牙时，那声轻响消失了。这个小小的成功，让第二次省事显得更合理。",
-      "午夜前，沈弦已无法用那侧咬面包，酸痛还爬到太阳穴。他错过早班车，把两张蓝纸折在车票夹里又来到诊所。这一次，乔医生看他轻合、前伸、左右移动，还请他模仿拉琴时习惯保持的下颌位置。一道浅蓝擦痕只在侧向时出现。她接着检查修复牙、周围支持组织、关节和绷紧的肌肉，没有把所有不适都归给一个印点。",
-      "牙冠在静止位置尚可，却挡住了原本由多颗牙共同承担的一段运动。继续磨牙冠，剩余的瓷会变薄；改磨对面的天然牙，则要牺牲一颗从未治疗过的牙。沈弦问，再轻轻碰一下钻针，能不能保住音乐会。乔医生把蓝纸举向灯光。纸上的图案可以被修得很漂亮，却不能替她弄清力量、运动与症状究竟怎样连在一起。",
-      "她给演出厅打电话，承认自己的赶工参与造成了麻烦，并决定重做牙冠。沈弦失去一次排练，乔医生付了两次技工费。安装临时替代物时，她也和沈弦谈到练琴时紧咬的习惯，并安排复查，明确牙齿接触只是面部疼痛的可能因素之一。第一晚用速度换来的方便，最终由两个人一起付账。",
-      "两周后，沈弦先用软面包试新冠，又做了曾留下擦痕的侧向动作，没有哪颗牙抢先发出声响。乔医生没有许诺这种安静会永远持续：修复体、支持组织、习惯和适应都会变化。赶往延期音乐会前，沈弦展开最初那条蓝纸，一角已被反复磨得发白。乔医生把它放回病历，没有剪掉那块空白。"
+      "左边的模型牙轻轻“嗒”了一声，右边还张着。学校展览要让孩子看上下牙怎么合上，钟鸣觉得这套是坏的。另一副从同一个模子翻出来，合起来却没有那条缝。跟他搭档的同学已经伸手要把上排往左推。",
+      "负责展台的老师让两人把两张薄纸条夹在模型左右后牙之间。模型轻轻一合，两人各拽一张。右边那张一提就出来，左边要等模型打开才松开。钟鸣把另一副放在旁边对照。两副摆齿的位置一样，刚才那副模型在左下方加过一小块凸起，所以先在那儿接触；第二副没有那块凸起，合拢之后两条纸都留在原处。",
+      "接着两人拿出侧面本来就会滑的一个模型，让下排在里面稍微往一侧移动。原来接触的两个面分开了，另两处贴上。老师请他们先在说明牌上画出“合上停住”的位置，再画一张“往旁边移动”的位置。钟鸣在图上用小点标出接触处。两张图上的牙还是同一组，点却落到了不同表面。",
+      "开展时，一个孩子两手各捏一张纸，眼睛贴近桌面。“别告诉我，先让我听听哪边嗒一声。”"
     ],
     "conceptName": "Occlusion",
     "conceptNameZh": "咬合",
     "explanationParagraphs": [
-      "Occlusion concerns how upper and lower teeth relate in static contact and during jaw movement, together with loading of supporting tissues, muscles, temporomandibular joints, restorations, and neural adaptation. A bite-paper mark records contact, not force or an entire functional diagnosis. Relevant assessment can include symptoms, movement, loading, habits, tissue condition, and changes over time. Contact abnormalities may contribute to a problem, but they are not the sole explanation for all facial pain or headache. Irreversible adjustment needs a clear individualized basis and should preserve sound tooth structure whenever possible."
+      "Occlusion concerns how the opposing teeth contact in a particular position. If the model makes contact on the left first, there may still be a gap on the right. The same teeth can meet at other surfaces as the lower row moves. Recording closed and moving positions separately shows which contact is being described."
     ],
     "explanationParagraphsZh": [
-      "咬合涉及上下牙在静态接触和下颌运动中的关系，也牵涉支持组织、肌肉、颞下颌关节、修复体与神经适应。咬纸只记录接触，不能单独代表受力或诊断；评估还需结合运动、症状、习惯与时间变化。接触异常可能参与问题，却不能解释所有面部疼痛。不可逆调磨应有明确的个体化依据，并尽量保存健康牙体。"
+      "咬合关注上下牙在特定位置怎样接触。模型在左侧先有接触时，右侧可能还没有接上。下排移到另一位置，同一组牙也会在不同表面接触。把静止时的接触与移动中的接触分开记，才能说清观察的是哪种关系。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -24180,11 +24158,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先响的那一边",
+      "diagramTitle": "两种位置下的纸条",
+      "diagramSteps": [
+        "合上模型听见左侧轻响",
+        "两张纸条分别夹在左右",
+        "与无凸起的那副对照",
+        "把下排移到另一位置",
+        "在两个图上记实际接触"
+      ],
+      "diagramStepNotes": [
+        "两边可在不同时间接触。",
+        "右边的纸可抽出时，左边仍夹住。",
+        "位置相同但表面接触条件不同。",
+        "原来紧贴的两处可以分开。",
+        "同一组牙的接触位置随动作而变。"
+      ],
+      "mapping": [
+        "左右两张纸 → 模型里的两处观测点。",
+        "闭合与侧移 → 不同的牙齿位置关系。",
+        "标在模型图上的点 → 对应位置下观察到的接触。"
+      ],
+      "boundary": "这个模型说明位置关系，纸条不能判断真实的牙受多少力，也不是自我检查牙齿或调牙的方法。",
+      "reflection": "如果一副合拢的模型侧移后，图上的接触点变了，怎样把姿势和点分别记清？"
+    },
+    "module": {
+      "intro": "The side that clicks first",
+      "diagramTitle": "How the contact changes position",
+      "diagramSteps": [
+        "Hear a small click on the left",
+        "Place a strip at each side",
+        "Compare a model without the raised piece",
+        "Slide the lower row to one side",
+        "Mark contacts on both pictures"
+      ],
+      "diagramStepNotes": [
+        "The two sides need not touch at the same moment.",
+        "One strip slides free while the other stays put.",
+        "The tooth positions are otherwise the same.",
+        "The surfaces that touched earlier can separate.",
+        "Contacts can change without changing the model teeth."
+      ],
+      "mapping": [
+        "Two paper strips → Two observed positions in the model.",
+        "Closing or sliding → Changing the relationship between the rows.",
+        "Dots on the drawings → Observed contacts in each position."
+      ],
+      "boundary": "This model shows contact relationships. A strip cannot measure the load on an actual tooth or tell a person how to adjust one.",
+      "reflection": "When the contacts on a model move after it slides, how would you record the positions so another visitor can repeat the observation?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Three days before Shen Xian's first solo concert, a temporary crown split on a sesame seed. He arrived at Dr. Qiao's clinic carrying his cello and a train ticket for the next morning. The laboratory could finish a permanent crown by dusk if nobody asked for alterations. Shen said he could tolerate almost anything except missing rehearsal. Dr. Qiao also needed the laboratory bill paid before month-end. When the new crown arrived, she seated it, asked him to close on blue paper, and saw neat dots no darker than those beside them. Shen smiled. The fast choice seemed to serve them both.\n\nHe returned before closing. During soup, the new tooth had made the first hard click; during scales, his jaw tightened around the bow changes. Dr. Qiao placed fresh paper and asked him to bite again. The dots still looked orderly. With the porter waiting to lock the building, she polished the tallest dot and sent him back to rehearsal. The click disappeared when he closed straight down. That small success made the second shortcut easier.\n\nBy midnight Shen could not chew bread on that side, and an ache had spread toward his temple. He missed the morning train and arrived with the blue papers folded in his ticket wallet. This time Dr. Qiao watched him close, slide forward, move sideways, and imitate the jaw position he held while playing. A pale streak appeared only during one side movement. She examined the restored tooth, its supporting tissues, the jaw joints, and the tense muscles rather than assigning every symptom to the paper mark.\n\nThe crown was acceptable in one still position but crowded a movement that several teeth had previously shared. Dr. Qiao could grind the crown again, yet the remaining correction would thin its ceramic; she could also reshape the opposing natural tooth, which had never been treated. Shen asked whether one more touch of the bur could save the concert. Dr. Qiao held the blue paper against the light. A tidy pattern would not prove that the force, movement, and symptoms had been understood.\n\nShe called the hall, admitted that her rush had helped create the problem, and recommended remaking the crown. Shen lost his rehearsal and Dr. Qiao paid the laboratory twice. While the temporary replacement was fitted, she also discussed his clenching and arranged review, making clear that tooth contact was only one possible contributor to facial pain. Neither of them received the quick ending they had bought that first evening.\n\nTwo weeks later Shen tested the remade crown with soft bread, then with the side movement that had exposed the streak. There was no first click, though Dr. Qiao promised no permanent silence: restorations, tissues, habits, and adaptation can change. Before leaving for the rescheduled concert, Shen unfolded the original blue strip. One corner had been ground almost white. Dr. Qiao put it in his chart without trimming the blank corner away.",
-    "storyBodyZh": "沈弦第一次独奏会前第三天，临时牙冠被一粒芝麻硌裂了。他背着大提琴来到乔医生诊所，口袋里装着次日清晨的火车票。技工室答应傍晚交出新牙冠，条件是不要再改。沈弦说，除了耽误排练，别的都能忍；乔医生也正等这笔费用在月底前入账。新冠送到后，她让沈弦咬住蓝纸，几个印点整齐，深浅与旁边差不多。沈弦笑了。这次赶工看起来同时救了两个人。\n\n关门前，沈弦又回来了。喝汤时，新牙先发出一声硬响；拉音阶时，他随着运弓把下颌越咬越紧。乔医生换了一张蓝纸让他再咬，印点依旧规整。门房已经等着落锁，她磨亮最高的一个点，便让沈弦回去排练。直直合牙时，那声轻响消失了。这个小小的成功，让第二次省事显得更合理。\n\n午夜前，沈弦已无法用那侧咬面包，酸痛还爬到太阳穴。他错过早班车，把两张蓝纸折在车票夹里又来到诊所。这一次，乔医生看他轻合、前伸、左右移动，还请他模仿拉琴时习惯保持的下颌位置。一道浅蓝擦痕只在侧向时出现。她接着检查修复牙、周围支持组织、关节和绷紧的肌肉，没有把所有不适都归给一个印点。\n\n牙冠在静止位置尚可，却挡住了原本由多颗牙共同承担的一段运动。继续磨牙冠，剩余的瓷会变薄；改磨对面的天然牙，则要牺牲一颗从未治疗过的牙。沈弦问，再轻轻碰一下钻针，能不能保住音乐会。乔医生把蓝纸举向灯光。纸上的图案可以被修得很漂亮，却不能替她弄清力量、运动与症状究竟怎样连在一起。\n\n她给演出厅打电话，承认自己的赶工参与造成了麻烦，并决定重做牙冠。沈弦失去一次排练，乔医生付了两次技工费。安装临时替代物时，她也和沈弦谈到练琴时紧咬的习惯，并安排复查，明确牙齿接触只是面部疼痛的可能因素之一。第一晚用速度换来的方便，最终由两个人一起付账。\n\n两周后，沈弦先用软面包试新冠，又做了曾留下擦痕的侧向动作，没有哪颗牙抢先发出声响。乔医生没有许诺这种安静会永远持续：修复体、支持组织、习惯和适应都会变化。赶往延期音乐会前，沈弦展开最初那条蓝纸，一角已被反复磨得发白。乔医生把它放回病历，没有剪掉那块空白。",
-    "explanation": "Occlusion concerns how upper and lower teeth relate in static contact and during jaw movement, together with loading of supporting tissues, muscles, temporomandibular joints, restorations, and neural adaptation. A bite-paper mark records contact, not force or an entire functional diagnosis. Relevant assessment can include symptoms, movement, loading, habits, tissue condition, and changes over time. Contact abnormalities may contribute to a problem, but they are not the sole explanation for all facial pain or headache. Irreversible adjustment needs a clear individualized basis and should preserve sound tooth structure whenever possible.",
-    "explanationZh": "咬合涉及上下牙在静态接触和下颌运动中的关系，也牵涉支持组织、肌肉、颞下颌关节、修复体与神经适应。咬纸只记录接触，不能单独代表受力或诊断；评估还需结合运动、症状、习惯与时间变化。接触异常可能参与问题，却不能解释所有面部疼痛。不可逆调磨应有明确的个体化依据，并尽量保存健康牙体。"
+    "storyBody": "The model teeth gave a small tap on the left. The right was still open. Owen thought the model they’d made for the school exhibition was broken. The other model had come from the same mould and it closed without leaving that gap. His partner was already reaching over to push the top row left.\n\nThe teacher asked them to put a thin strip of paper between the back teeth on each side of the model. They closed it gently and pulled one strip each. The right-hand strip slipped out. The one on the left stayed until they opened the model. Owen put their other model beside it. The teeth were arranged in the same positions. They’d added a small raised piece on the lower left of the first model. It was what touched first. The second model lacked that piece. When they closed it both strips stayed put.\n\nThen they took a hinged model whose lower row could slide a little sideways. Two surfaces that were touching came apart and two others touched. The teacher asked them to draw the model in two positions, closed and still, then with the lower row moved to the side. The individual teeth still looked the same. Owen marked the contacts with dots. On the second drawing the dots were on different surfaces of the same model teeth.\n\nWhen the exhibition opened, a child took a paper strip in each hand and put his eyes close to the table. “Don’t tell me. Let me hear which side makes the tap.”",
+    "storyBodyZh": "左边的模型牙轻轻“嗒”了一声，右边还张着。学校展览要让孩子看上下牙怎么合上，钟鸣觉得这套是坏的。另一副从同一个模子翻出来，合起来却没有那条缝。跟他搭档的同学已经伸手要把上排往左推。\n\n负责展台的老师让两人把两张薄纸条夹在模型左右后牙之间。模型轻轻一合，两人各拽一张。右边那张一提就出来，左边要等模型打开才松开。钟鸣把另一副放在旁边对照。两副摆齿的位置一样，刚才那副模型在左下方加过一小块凸起，所以先在那儿接触；第二副没有那块凸起，合拢之后两条纸都留在原处。\n\n接着两人拿出侧面本来就会滑的一个模型，让下排在里面稍微往一侧移动。原来接触的两个面分开了，另两处贴上。老师请他们先在说明牌上画出“合上停住”的位置，再画一张“往旁边移动”的位置。钟鸣在图上用小点标出接触处。两张图上的牙还是同一组，点却落到了不同表面。\n\n开展时，一个孩子两手各捏一张纸，眼睛贴近桌面。“别告诉我，先让我听听哪边嗒一声。”",
+    "explanation": "Occlusion concerns how the opposing teeth contact in a particular position. If the model makes contact on the left first, there may still be a gap on the right. The same teeth can meet at other surfaces as the lower row moves. Recording closed and moving positions separately shows which contact is being described.",
+    "explanationZh": "咬合关注上下牙在特定位置怎样接触。模型在左侧先有接触时，右侧可能还没有接上。下排移到另一位置，同一组牙也会在不同表面接触。把静止时的接触与移动中的接触分开记，才能说清观察的是哪种关系。"
   },
   {
     "id": "0911-minimal-intervention-dentistry",
@@ -24193,35 +24221,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0911",
     "fieldTitle": "Dental studies",
     "fieldTitleZh": "牙科研究",
-    "title": "A Tooth's Fourth Repair",
-    "titleZh": "一颗牙的第四次修补",
-    "summary": "Merchant Lu Ming has trusted three complete replacements of the same filling; at the fourth repair, he and his dentist must face how much sound tooth those tidy renewals have already spent.",
-    "summaryZh": "商人陆明曾三次相信整块更换旧填料最可靠；第四次修补时，他与牙医不得不面对那些整齐更新已经耗去多少真牙。",
+    "title": "Leave the Whole Piece in the Picture",
+    "titleZh": "别把整块都擦掉",
+    "summary": "A small grey patch on a tooth model makes Dad think an entire section is damaged. Maya puts the healthy white area back before he takes the picture.",
+    "summaryZh": "看见牙模型上一小块灰色，爸爸误以为整片积木都代表坏掉的牙。程亚最后把大片白色放回照片。",
     "storyParagraphs": [
-      "On the morning merchant Lu Ming was due to leave for his daughter's wedding, a corner of an old filling caught on thread. He went to Dr. Meng, who had treated that tooth three times in twelve years. Each earlier visit had ended the same way: a dark margin looked suspicious, the old material came out, and a larger clean-edged filling went in. Lu Ming had always said that new material must be safer than old. The work was efficient and easy to explain. Dr. Meng's appointment book showed a crown-sized gap that afternoon. If she prepared the tooth now, he could return from the wedding to something new and strong.",
-      "Lu Ming wanted certainty. He had negotiated three months for the wedding banquet and did not want to count every bite in front of his guests. Dr. Meng pointed to a plaster model made before the first filling. On it, the repaired area was a small circle. The current radiograph and photograph showed three wider circles, one inside another, like rings cut into a tree. Only one edge had chipped this time; much of the latest restoration and the surrounding tooth appeared serviceable. Still, replacing everything would be faster than explaining why leaving old material could sometimes be deliberate.",
-      "Dr. Meng opened the crown kit. Her assistant, Tao, set the smallest repair bur beside it without speaking. Twelve years earlier, Tao had also passed her the first bur. Dr. Meng remembered how each complete replacement had removed not only filling but another rim of sound tooth needed for access and shape. The previous success had hidden its cost because the tooth looked whole when Lu Ming left. Now one wall was thin enough to glow under the lamp.",
-      "She almost followed the familiar route. A crown could protect a substantially weakened tooth in the right case, and preserving tissue did not mean refusing necessary restoration. But her assessment had not found a fracture or loss that justified removing every remaining wall that morning. The active problem was a local defect. The larger risks—new decay, difficult cleaning, repeated loading, and future fracture—would also need attention, whichever material she placed.",
-      "Lu Ming objected when Dr. Meng proposed a localized repair, risk management, and review. 'You replaced it last time. Was that wrong?' he asked. The waiting room went quiet. Dr. Meng looked at the crown kit, closed its lid, and placed the first model beside the newest image. She said the old choices had bought years of service but also enlarged the next decision. She could not put the removed rings back. She could only avoid taking another without a reason.",
-      "They chose the smaller repair after discussing its uncertainty and alternatives. Dr. Meng lost the crown fee, kept an extra review slot unpaid, and stayed late because the explanation took longer than the procedure. Lu Ming missed the first train and paid to change his ticket. At the wedding he avoided the hardest sugared nuts until the repaired edge had been reviewed; the inconvenience was real, and nobody called it a perfect solution.",
-      "A year later the repair remained serviceable, while Dr. Meng continued to check the lesion activity, margins, cleaning, and structure rather than promising permanence. The plaster model stayed on her shelf. She painted the first three circles in gray and left the fourth circle only in pencil. Each time she reached for a large bur, the unfinished line was the first thing under her fingers."
+      "“Does this whole piece come out?” Maya held the model tooth on the exhibition table. It was bigger than her hand. Dad had followed the join in the blocks and assumed the entire piece stood for damaged tooth. To Maya, the grey patch in the middle looked too small for that.",
+      "Dr Bell lifted the top block. It was an exhibition model with a lamp behind it. The first drawing showed a small change beneath a surface that was still intact. The second showed a different tooth with a small area missing. The lamp shone past the edge of the gap. In both drawings there was still a large white area that represented intact tooth structure.",
+      "Dr Bell brought out two empty trays for the drawings. He put the first in the tray labelled “Find out what has happened.” Some early changes can be held in check. The card for the other tray said “If it needs repair, keep as much healthy structure as possible.” Dr Bell said a photograph or a model can’t decide whether an individual tooth needs repair. A dentist has to examine it first. He put the second diagram against the lamp again. This time Maya noticed how much of it was still white.",
+      "Dad asked her to hold the model up so he could photograph the blocks apart. Maya put the big white piece representing the intact tooth back. She held it there while Dad moved to find a different angle."
     ],
     "storyParagraphsZh": [
-      "商人陆明要去参加女儿婚礼的早晨，一根牙线勾住了旧填料边角。他赶到孟医生诊所，这颗牙十二年里已处理过三次。每次都很相似：边缘出现黑线，旧填料被整块取出，再换成更大、更整齐的新填料。陆明总说新东西比旧东西可靠，这样处理也快而好解释。孟医生下午正好空着一段足够做牙冠的时间。若现在预备，陆明婚礼回来就能得到一颗看起来又新又结实的牙。",
-      "陆明想要确定。他为婚宴谈了三个月生意，不愿当着宾客的面每咬一口都提心吊胆。孟医生拿出第一次修复前留下的石膏牙模，上面的填补区只是一个小圆。如今的照片和影像里，三个更大的圆圈套在一起，像树干年轮。这次只有一处边角崩落，大部分旧材料和周围牙体仍可使用。可整块更换比解释“为什么有时故意留下旧材料”省时得多。",
-      "孟医生打开牙冠器械盒。助手小陶没有说话，只把最细的修补钻针放在旁边。十二年前，第一根钻针也是小陶递来的。孟医生想起，每次完整更换不仅拿走填料，还会为了进入、成形，再削去一圈健康牙体。过去的成功把代价藏了起来，因为陆明每次离开时，牙齿看上去都完整。如今，一侧薄壁在灯下已经透出亮光。",
-      "她差点沿着熟路继续。牙冠在牙体确实大幅削弱时可以有必要，保存组织也不等于拒绝该做的修复。可这次个体检查没有发现足以支持当天磨除所有牙壁的断裂或缺损，眼前只是局部崩边。无论选择什么材料，新的龋坏、难以清洁、反复受力和未来断裂等风险，也不能靠一次“大工程”自动消失。",
-      "听到局部修补、风险管理和复查的方案，陆明皱起眉：“你上次明明整块换了。那次做错了吗？”候诊室忽然安静。孟医生看了一眼牙冠器械盒，把盒盖合上，再将最初牙模与最新照片并排。她说过去的选择换来了若干年使用，也把下一次选择越做越大。已经拿走的圆圈无法放回去，她现在能做的，是不再无故多拿一圈。",
-      "在讨论不确定性与替代方案后，两人选择了较小的修补。孟医生放弃牙冠费用，额外留下一个不收费的复查时段，还因解释比操作更久而延迟下班。陆明错过第一班车，花钱改签；婚宴上，他在复查前没有碰最硬的糖果仁。麻烦和代价都真实存在，没有人把这叫作完美结局。",
-      "一年后，修补仍可使用，孟医生继续观察病变活动、边缘、清洁与剩余结构，没有许诺永久。那只石膏牙模一直放在诊室架上。她把前三个圆圈涂成灰色，第四圈只留了一道铅笔线。以后每次伸手取大钻针，她的指尖都会先碰到那条没刻下去的线。"
+      "“这一片也拿掉？”程亚扶住展台上手掌那么大的白牙。爸爸顺着积木的接缝，以为这一整片都代表坏掉的牙。程亚看见中间那块小小的灰斑，怎么也比不出跟整片白积木一样大。",
+      "讲解员温医生把上面一块拿起。他们用的是教学模型，准备让参观的人看到光从哪一部分穿过。第一张示意图画着范围很小、表面尚完整的变化。第二张是另一颗牙，已经缺了一小块，光能从缺口边照过去。两张图旁边的大片白色都代表还完整的牙体。",
+      "温医生拿出两个空盒，请程亚暂时把图放回去。他把第一张放到“先分清发生了什么”的格子。有些早期变化可以稳定。第二格的标牌写“需要修的时候，尽量保留健康的部分”。温医生说，一张图不能代替对真实牙的检查，是否要修及修到哪里得由牙医判断。他把图放回灯下，这次程亚先看见的是那一大块仍完整的白色。",
+      "爸爸请她举起模型，想拍一张两块积木分开的照片。程亚把代表没坏的那一大片白色重新放回去。她举着它，等爸爸换个角度。"
     ],
     "conceptName": "Minimal intervention dentistry",
     "conceptNameZh": "微创牙科学",
     "explanationParagraphs": [
-      "Minimal intervention dentistry aims to detect disease early, control causes and risk, and preserve sound tooth structure across a lifetime. Depending on lesion activity, cleanability, structural integrity, patient factors, and uncertainty, care may include prevention, monitoring, non-operative or micro-invasive measures, selective tissue removal, or repair of a serviceable restoration. It does not mean doing nothing, always choosing the smallest procedure, or avoiding a necessary restoration. Replacing a restoration can begin a cycle of progressively larger treatment, so intervention should be proportionate to the diagnosed problem and revisited over time."
+      "Minimal intervention dentistry aims to preserve healthy tooth structure. It starts by finding out the stage of a change and whether it is progressing. Some early changes can be held in check. In other cases a repair may be needed. The examination and follow-up help establish the appropriate scope of care."
     ],
     "explanationParagraphsZh": [
-      "微创牙科学强调早期识别、控制病因与风险，并在一生中尽量保存健康牙体。依据病变活动、可清洁性、结构完整、患者条件与不确定性，可选择预防、监测、非手术或微创措施、选择性去除组织及修补旧修复体。它不等于什么都不做或永远选最小操作；必要修复仍应进行。整块更换可能开启越做越大的循环，干预需与已诊断问题相称。"
+      "微创牙科学关注在需要处理时尽量保留健康的牙体，同时先弄清变化的阶段和是否发展。早期变化可以稳定，其他情况下可能需要修复。需要多大范围、怎么处理，取决于牙科专业检查与持续随访。模型在这里用来理解原则。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -24231,11 +24253,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "把还完整的部分留在照片里",
+      "diagramTitle": "先了解变化，再决定范围",
+      "diagramSteps": [
+        "发现一小块变化",
+        "观察表面是否完整",
+        "看见图中仍保存的牙体",
+        "由专业检查判断下一步",
+        "确有修复需要时保留健康组织"
+      ],
+      "diagramStepNotes": [
+        "整块模型的接缝只是展品结构。",
+        "两个示意图描绘不同牙和状态。",
+        "大部分白色仍表示完整牙体。",
+        "病变阶段和多项个体条件要核对。",
+        "保存牙体与判断疾病进展同样重要。"
+      ],
+      "mapping": [
+        "小灰斑 → 需要进一步了解的变化。",
+        "大片白色 → 应保留的健康牙体。",
+        "两个展盘 → 分开评估病变与考虑修复范围。"
+      ],
+      "boundary": "展品不对应一个实际病例。真实情况和可选择的处理方式由牙科专业人员检查和判断。",
+      "reflection": "一幅图只画了一个不规则小块，为什么还要画出它旁边原本的牙体？"
+    },
+    "module": {
+      "intro": "Keep the healthy part in view",
+      "diagramTitle": "Assess the change and consider how much needs treating",
+      "diagramSteps": [
+        "Notice the small change",
+        "Look at whether the surface remains intact",
+        "See the intact structure around it",
+        "Have a dental professional assess the next step",
+        "If repair is needed, preserve healthy structure"
+      ],
+      "diagramStepNotes": [
+        "The join in the model is part of the exhibit.",
+        "The drawings show different teeth and conditions.",
+        "The white area represents healthy structure.",
+        "The clinical stage and individual factors matter.",
+        "The extent of a repair does not follow from the model."
+      ],
+      "mapping": [
+        "The small patch → A change to assess.",
+        "The broad white area → Tooth structure to preserve.",
+        "The two exhibit trays → Separate assessment from deciding the extent of repair."
+      ],
+      "boundary": "The models do not represent individual cases. Choosing what to do for an actual tooth requires a dental professional’s assessment.",
+      "reflection": "Why should a drawing of a damaged area still show the healthy structure that surrounds it?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "On the morning merchant Lu Ming was due to leave for his daughter's wedding, a corner of an old filling caught on thread. He went to Dr. Meng, who had treated that tooth three times in twelve years. Each earlier visit had ended the same way: a dark margin looked suspicious, the old material came out, and a larger clean-edged filling went in. Lu Ming had always said that new material must be safer than old. The work was efficient and easy to explain. Dr. Meng's appointment book showed a crown-sized gap that afternoon. If she prepared the tooth now, he could return from the wedding to something new and strong.\n\nLu Ming wanted certainty. He had negotiated three months for the wedding banquet and did not want to count every bite in front of his guests. Dr. Meng pointed to a plaster model made before the first filling. On it, the repaired area was a small circle. The current radiograph and photograph showed three wider circles, one inside another, like rings cut into a tree. Only one edge had chipped this time; much of the latest restoration and the surrounding tooth appeared serviceable. Still, replacing everything would be faster than explaining why leaving old material could sometimes be deliberate.\n\nDr. Meng opened the crown kit. Her assistant, Tao, set the smallest repair bur beside it without speaking. Twelve years earlier, Tao had also passed her the first bur. Dr. Meng remembered how each complete replacement had removed not only filling but another rim of sound tooth needed for access and shape. The previous success had hidden its cost because the tooth looked whole when Lu Ming left. Now one wall was thin enough to glow under the lamp.\n\nShe almost followed the familiar route. A crown could protect a substantially weakened tooth in the right case, and preserving tissue did not mean refusing necessary restoration. But her assessment had not found a fracture or loss that justified removing every remaining wall that morning. The active problem was a local defect. The larger risks—new decay, difficult cleaning, repeated loading, and future fracture—would also need attention, whichever material she placed.\n\nLu Ming objected when Dr. Meng proposed a localized repair, risk management, and review. 'You replaced it last time. Was that wrong?' he asked. The waiting room went quiet. Dr. Meng looked at the crown kit, closed its lid, and placed the first model beside the newest image. She said the old choices had bought years of service but also enlarged the next decision. She could not put the removed rings back. She could only avoid taking another without a reason.\n\nThey chose the smaller repair after discussing its uncertainty and alternatives. Dr. Meng lost the crown fee, kept an extra review slot unpaid, and stayed late because the explanation took longer than the procedure. Lu Ming missed the first train and paid to change his ticket. At the wedding he avoided the hardest sugared nuts until the repaired edge had been reviewed; the inconvenience was real, and nobody called it a perfect solution.\n\nA year later the repair remained serviceable, while Dr. Meng continued to check the lesion activity, margins, cleaning, and structure rather than promising permanence. The plaster model stayed on her shelf. She painted the first three circles in gray and left the fourth circle only in pencil. Each time she reached for a large bur, the unfinished line was the first thing under her fingers.",
-    "storyBodyZh": "商人陆明要去参加女儿婚礼的早晨，一根牙线勾住了旧填料边角。他赶到孟医生诊所，这颗牙十二年里已处理过三次。每次都很相似：边缘出现黑线，旧填料被整块取出，再换成更大、更整齐的新填料。陆明总说新东西比旧东西可靠，这样处理也快而好解释。孟医生下午正好空着一段足够做牙冠的时间。若现在预备，陆明婚礼回来就能得到一颗看起来又新又结实的牙。\n\n陆明想要确定。他为婚宴谈了三个月生意，不愿当着宾客的面每咬一口都提心吊胆。孟医生拿出第一次修复前留下的石膏牙模，上面的填补区只是一个小圆。如今的照片和影像里，三个更大的圆圈套在一起，像树干年轮。这次只有一处边角崩落，大部分旧材料和周围牙体仍可使用。可整块更换比解释“为什么有时故意留下旧材料”省时得多。\n\n孟医生打开牙冠器械盒。助手小陶没有说话，只把最细的修补钻针放在旁边。十二年前，第一根钻针也是小陶递来的。孟医生想起，每次完整更换不仅拿走填料，还会为了进入、成形，再削去一圈健康牙体。过去的成功把代价藏了起来，因为陆明每次离开时，牙齿看上去都完整。如今，一侧薄壁在灯下已经透出亮光。\n\n她差点沿着熟路继续。牙冠在牙体确实大幅削弱时可以有必要，保存组织也不等于拒绝该做的修复。可这次个体检查没有发现足以支持当天磨除所有牙壁的断裂或缺损，眼前只是局部崩边。无论选择什么材料，新的龋坏、难以清洁、反复受力和未来断裂等风险，也不能靠一次“大工程”自动消失。\n\n听到局部修补、风险管理和复查的方案，陆明皱起眉：“你上次明明整块换了。那次做错了吗？”候诊室忽然安静。孟医生看了一眼牙冠器械盒，把盒盖合上，再将最初牙模与最新照片并排。她说过去的选择换来了若干年使用，也把下一次选择越做越大。已经拿走的圆圈无法放回去，她现在能做的，是不再无故多拿一圈。\n\n在讨论不确定性与替代方案后，两人选择了较小的修补。孟医生放弃牙冠费用，额外留下一个不收费的复查时段，还因解释比操作更久而延迟下班。陆明错过第一班车，花钱改签；婚宴上，他在复查前没有碰最硬的糖果仁。麻烦和代价都真实存在，没有人把这叫作完美结局。\n\n一年后，修补仍可使用，孟医生继续观察病变活动、边缘、清洁与剩余结构，没有许诺永久。那只石膏牙模一直放在诊室架上。她把前三个圆圈涂成灰色，第四圈只留了一道铅笔线。以后每次伸手取大钻针，她的指尖都会先碰到那条没刻下去的线。",
-    "explanation": "Minimal intervention dentistry aims to detect disease early, control causes and risk, and preserve sound tooth structure across a lifetime. Depending on lesion activity, cleanability, structural integrity, patient factors, and uncertainty, care may include prevention, monitoring, non-operative or micro-invasive measures, selective tissue removal, or repair of a serviceable restoration. It does not mean doing nothing, always choosing the smallest procedure, or avoiding a necessary restoration. Replacing a restoration can begin a cycle of progressively larger treatment, so intervention should be proportionate to the diagnosed problem and revisited over time.",
-    "explanationZh": "微创牙科学强调早期识别、控制病因与风险，并在一生中尽量保存健康牙体。依据病变活动、可清洁性、结构完整、患者条件与不确定性，可选择预防、监测、非手术或微创措施、选择性去除组织及修补旧修复体。它不等于什么都不做或永远选最小操作；必要修复仍应进行。整块更换可能开启越做越大的循环，干预需与已诊断问题相称。"
+    "storyBody": "“Does this whole piece come out?” Maya held the model tooth on the exhibition table. It was bigger than her hand. Dad had followed the join in the blocks and assumed the entire piece stood for damaged tooth. To Maya, the grey patch in the middle looked too small for that.\n\nDr Bell lifted the top block. It was an exhibition model with a lamp behind it. The first drawing showed a small change beneath a surface that was still intact. The second showed a different tooth with a small area missing. The lamp shone past the edge of the gap. In both drawings there was still a large white area that represented intact tooth structure.\n\nDr Bell brought out two empty trays for the drawings. He put the first in the tray labelled “Find out what has happened.” Some early changes can be held in check. The card for the other tray said “If it needs repair, keep as much healthy structure as possible.” Dr Bell said a photograph or a model can’t decide whether an individual tooth needs repair. A dentist has to examine it first. He put the second diagram against the lamp again. This time Maya noticed how much of it was still white.\n\nDad asked her to hold the model up so he could photograph the blocks apart. Maya put the big white piece representing the intact tooth back. She held it there while Dad moved to find a different angle.",
+    "storyBodyZh": "“这一片也拿掉？”程亚扶住展台上手掌那么大的白牙。爸爸顺着积木的接缝，以为这一整片都代表坏掉的牙。程亚看见中间那块小小的灰斑，怎么也比不出跟整片白积木一样大。\n\n讲解员温医生把上面一块拿起。他们用的是教学模型，准备让参观的人看到光从哪一部分穿过。第一张示意图画着范围很小、表面尚完整的变化。第二张是另一颗牙，已经缺了一小块，光能从缺口边照过去。两张图旁边的大片白色都代表还完整的牙体。\n\n温医生拿出两个空盒，请程亚暂时把图放回去。他把第一张放到“先分清发生了什么”的格子。有些早期变化可以稳定。第二格的标牌写“需要修的时候，尽量保留健康的部分”。温医生说，一张图不能代替对真实牙的检查，是否要修及修到哪里得由牙医判断。他把图放回灯下，这次程亚先看见的是那一大块仍完整的白色。\n\n爸爸请她举起模型，想拍一张两块积木分开的照片。程亚把代表没坏的那一大片白色重新放回去。她举着它，等爸爸换个角度。",
+    "explanation": "Minimal intervention dentistry aims to preserve healthy tooth structure. It starts by finding out the stage of a change and whether it is progressing. Some early changes can be held in check. In other cases a repair may be needed. The examination and follow-up help establish the appropriate scope of care.",
+    "explanationZh": "微创牙科学关注在需要处理时尽量保留健康的牙体，同时先弄清变化的阶段和是否发展。早期变化可以稳定，其他情况下可能需要修复。需要多大范围、怎么处理，取决于牙科专业检查与持续随访。模型在这里用来理解原则。"
   },
   {
     "id": "0912-differential-diagnosis",
