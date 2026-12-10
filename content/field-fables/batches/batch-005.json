@@ -368,93 +368,83 @@
       "fieldCode": "0321",
       "fieldTitle": "Journalism and reporting",
       "fieldTitleZh": "新闻与报道",
-      "title": "The Fourteen-Second Video",
-      "titleZh": "那段十四秒的视频",
-      "summary": "A fourteen-second video says a mall ceiling has collapsed and people are injured. With less than an hour to deadline, Su Yao finds that the footage is real, but the sentence may not be.",
-      "summaryZh": "一段十四秒视频写着“天花板坍塌，已经有人受伤”。离截稿不到一小时，苏遥发现画面是真的，那句话却未必是。",
+      "title": "“Did It Collapse?”",
+      "titleZh": "那声“塌了”",
+      "summary": "Nora’s aunt is already at the corner. The video is real, but how did the person who shared it know the ceiling had collapsed?",
+      "summaryZh": "姨妈已经到了路口。视频是真的，可转发的人怎么知道天花板塌了？",
       "storyParagraphs": [
-        "At 17:12, community reporter Su Yao received a fourteen-second video. People on the mall’s ground floor were moving quickly toward the exits; the camera jerked, and a cloud of white dust fell in the distance. The forwarded caption said, “The ceiling has collapsed and people have been injured.” She had to decide before 18:00 whether to publish a breaking update. She pasted the sentence into the headline field and left the cursor blinking after the words “ceiling collapse.”",
-        "The earliest uploader quickly sent her the original file. Its timestamp was 17:03, and the shop signs in the frame matched the mall’s north side. The person who filmed it said he had been standing by the second-floor escalator. He had seen security staff directing people out and had seen the white dust fall, but he had not seen a ceiling come down or anyone injured. He had heard someone nearby shout that there had been a collapse. Su Yao deleted “people have been injured” from the headline and added a separate note: “Seen firsthand: evacuation, dust.”",
-        "A little after 17:20, the mall duty desk said the 17:02 evacuation might be connected to a dust alarm in the renovation area. The fire-safety inspector on shift confirmed the evacuation time but would say only that no report of a structural collapse had reached him. Su Yao pasted the two replies into separate notes and moved neither into the headline. She marked ‘collapse’ as unverified and asked a colleague to complete the timeline from outside the mall.",
-        "Her colleague found public footage from the street on the north side: at 17:05, two ambulances passed but did not stop at the mall. Then a construction notice arrived in Su Yao’s inbox stating that after 17:00 workers would be removing a plasterboard partition in an empty unit on the north side. She dragged the fourteen-second video back to its 17:03 frame; the white dust appeared close to the construction barrier. By then she had removed “ceiling collapse” from any publishable headline, but she still did not replace it with the definitive claim that the dust was “only construction dust.”",
-        "At 17:47, the fire department issued its first briefing: demolition work in the renovation area had triggered a detector and the mall had briefly evacuated; an on-site inspection found no structural collapse, and no injuries had been reported. Su Yao used the briefing to add the inspection result that had previously been missing, but she still wrote “no structural collapse found” and “no injuries reported.” She also kept one sentence stating that the source of the white dust in the video had not been independently confirmed by the reporter.",
-        "At 18:02, the update went live. In the editor’s version history, the earliest draft still showed the deleted words “ceiling collapse.” Su Yao saved the original video, the 17:03 screenshot, the 17:02 evacuation record, the 17:05 street footage, the construction notice, and the 17:47 fire briefing in the reporting folder. She added “v1” to the end of the filename."
+        "“Can I still get to the pharmacy by the north entrance?” Nora’s aunt sent a fourteen-second video, then another message. “I’m at the corner.” In the clip, people were walking away from the escalator when white dust fell in front of a shop. The caption said the ceiling had collapsed and people were hurt.",
+        "Nora wrote for the community paper. She asked her aunt to wait at the corner. Her editor wanted a news alert by six. She typed “Ceiling collapse” in the headline box, held off on sending it, and traced the shared clip to Lena, who had filmed it.",
+        "Lena sent the original she’d taken that day. Nora recognised the watch shop by the north entrance and turned up the sound. Nine seconds in, someone shouted, “Did it collapse?” From beside the escalator, Lena could see a guard directing people outside and the dust coming down. She couldn’t see the ceiling from there, and she hadn’t seen anyone injured.",
+        "Nora’s colleague reached the north entrance and called. “Shoppers are still coming out. The guard isn’t letting anyone in.” Nora cleared the headline box. Her alert said the shopping centre was evacuating customers and the north entrance was temporarily closed. She left out the claims of collapse and injuries.",
+        "Just before six, the fire service sent the results of its inspection. It had found no structural collapse and had yet to receive any reports of injury. Nora added those findings to the alert and said where they came from. A message came from her aunt too. “I went round the corner and found the pharmacy’s street-facing collection window. Glad I didn’t try to get through the crowd.”"
       ],
       "storyParagraphsZh": [
-        "下午五点十二分，社区记者苏遥收到一段十四秒视频：商场一楼有人快步往出口走，镜头一晃，远处落下一片白色粉尘，转发文字写着“天花板坍塌，已经有人受伤”。晚六点前她要决定是否发快讯。她先把这句话贴进标题框，光标停在“坍塌”两个字后面。",
-        "最早上传者很快发来原文件。时间是17:03，画面里的店铺招牌能对上商场北侧；拍摄者说自己站在二楼扶梯口，只看到保安让人往外走和白色粉尘落下，“坍塌”是听旁边人喊的，伤者也没亲眼见到。苏遥把“已经有人受伤”从标题删掉，又在笔记里把“亲见：疏散、粉尘”单独写了一行。",
-        "五点二十几分，商场值班台说17:02的疏散可能与装修区粉尘报警有关；当班消防巡查员也确认了疏散时间，却只肯说自己没有接到结构坍塌报告。苏遥把两句回复分别贴进笔记，没有移进标题。她将第一版里的“坍塌”标成待核，又让同事从商场外面补齐17:02之后的时间线。",
-        "同事调来北侧街口公开视频：17:05有两辆救护车经过，却没有停在商场门口。随后一张施工通知发到苏遥邮箱，写着北侧空铺17:00后拆石膏板隔墙。她把十四秒视频拖回17:03那一帧，白色粉尘正靠近围挡。到这时，她已经把“天花板坍塌”从可发标题中拿掉，但仍没有把“只是装修粉尘”写成确定事实。",
-        "17:47，消防部门才发出第一条简报：装修区拆除时粉尘触发探测器，商场短时疏散；现场检查未发现结构坍塌，暂无人员受伤报告。苏遥用这条材料补上此前缺失的现场检查结果，却仍把正文写成“未发现”和“暂无报告”，并保留一句：视频中的白色粉尘来源尚未由记者独立确认。",
-        "18:02，快讯上线。编辑器历史版本里，最早那一栏还留着被删掉的“天花板坍塌”。苏遥把原视频、17:03截图、17:02疏散记录、17:05街口视频、施工通知和17:47消防简报一起存进报道文件夹，文件名最后加了“v1”。"
+        "“北门那家药房还能进吗？”苏遥的姨妈先发来一段十四秒的视频，又发来一句：“我到路口了。”视频里，有人从扶梯边往外走，一阵白灰落到店门前。转发文字说，天花板塌了，有人受伤。",
+        "苏遥在社区报当记者。她回姨妈，说先在路口等一等。编辑问能不能赶在六点前发条快讯。她把“天花板坍塌”打进标题框，没发，先顺着转发找到了拍视频的罗娟。",
+        "罗娟发来当天拍的原片。苏遥认出了北门那家钟表铺，把声音开大。第九秒，有人喊的是：“是不是塌了？”罗娟站在扶梯边，亲眼看见保安让人往外走，也看见白灰落下来。再往上，她的角度看不到天花板。她也没见过伤者。",
+        "同事赶到北门，打来电话：“顾客还在往外走，保安只让出，不让进。”苏遥删掉原题，发了一条快讯，说商场正在疏散顾客，北门暂时不能进。转发里提到的坍塌和受伤，她没有写进去。",
+        "快六点时，消防部门发来现场检查结果。检查没有发现结构坍塌，当时也还没接到伤情报告。苏遥把这两句加到快讯里，注明消息来自消防部门。姨妈也回了消息：“我绕到药房侧面，找到临街那个取药窗了。还好没往北门挤。”"
       ],
       "conceptName": "Verification",
       "conceptNameZh": "新闻核实",
       "explanationParagraphs": [
-        "News verification tests a specific claim through a reviewable process: trace original sources, limit each source to what it actually encountered, check time and place, seek independent evidence and alternative explanations, and match the strength of the report to the strength of the evidence.",
-        "Verification is not simply waiting for an authoritative answer, and it does not guarantee absolute certainty. The key is to separate what is known, inferred, and unknown, then update or correct the report as evidence changes."
+        "Journalists check the claims they plan to report one at a time. Genuine footage can show part of what happened, while a guess in the audio or a claim in a caption needs other evidence. Nora checks the original clip, its time and location, and what the person who filmed it could see. She reports what a colleague can confirm at the scene and adds the inspection findings once she has them."
       ],
       "explanationParagraphsZh": [
-        "新闻核实是用可复查过程检验具体主张：追原始来源，限定来源实际接触范围，核对时地，寻找独立证据和替代解释，并让报道强度匹配证据。",
-        "核实不等于等待一个权威答案，也不保证绝对确定。关键是区分已知、推断与未知，并随证据更新或更正。"
+        "新闻核实要逐条检查要报道的说法。真实画面可以证实部分情况，画外的猜测和转发文字仍需另找证据。苏遥先核对原片、时间地点和拍摄者亲眼所见，再让同事确认仍在疏散。她先发能核实的事实，有新检查结果再注明来源更新。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "The 17:47 fire briefing is not the single authoritative answer that overturns the rumor. Before it appears, Su Yao has already weakened the headline using the 17:03 original file, the filming location, the 17:02 evacuation information, the 17:05 street footage, and the post-17:00 construction notice. The briefing adds an on-site inspection result, but even then she writes only “no structural collapse found” and “no injuries reported,” rather than converting remaining uncertainty into certainty.",
-      "overallZh": "17:47消防简报不是推翻传闻的唯一答案。苏遥在它出现前，已经用17:03原文件、拍摄位置、17:02疏散信息、17:05街口视频和17:00施工通知逐步删弱标题；简报只是进一步补入现场检查结果。即使如此，她仍只写“未发现”“暂无报告”，没有把未知改写成绝对确定。",
+      "overall": "Nora’s aunt is already at the corner. The video is real, but how did the person who shared it know the ceiling had collapsed?",
+      "overallZh": "姨妈已经到了路口。视频是真的，可转发的人怎么知道天花板塌了？",
       "module": {
-        "intro": "Authentic material may support only part of a claim. Journalistic verification asks what a source actually witnessed, whether time and place match, and what independent evidence or alternative explanations remain, then matches the wording to the evidence.",
-        "diagramTitle": "How a breaking claim narrows as reviewable evidence accumulates",
+        "intro": "One real video can carry several claims, each requiring its own check.",
+        "diagramTitle": "From a shared video to a verified alert",
         "diagramSteps": [
-          "Trace the claim back to the earliest publisher and obtain the original file",
-          "Limit the source to what it actually encountered",
-          "Check whether time, place, and content correspond",
-          "Use independent material to test alternative explanations",
-          "Rewrite to match the evidence and preserve what remains unknown"
+          "Identify the claims",
+          "Find the original footage",
+          "Ask what the witness saw",
+          "Report what can be confirmed on the ground",
+          "Update with attributed findings"
         ],
         "diagramStepNotes": [
-          "The 17:03 original file and north-side shop signs establish time and place, but directly show only evacuation and dust.",
-          "The filmer did not witness a collapse or injuries, so the two stronger claims in the forwarded caption are separated from what he actually saw.",
-          "The 17:02 evacuation record and 17:05 street footage add distinct points to the timeline but do not determine the cause on their own.",
-          "The post-17:00 construction notice makes renovation dust a plausible alternative explanation, but not a conclusion before 17:47.",
-          "The fire briefing provides an inspection result, yet the final article still uses “no structural collapse found” and “no injuries reported,” preserving the evidentiary boundary."
+          "Evacuation, a ceiling collapse and injuries each need evidence.",
+          "Lena shot the clip that day. Nora recognises the watch shop by the north entrance.",
+          "Lena saw dust and people leaving. She couldn’t see the ceiling and hadn’t seen anyone hurt.",
+          "A colleague confirms people are still leaving and no one is being let in through the north entrance.",
+          "Nora gives the fire service’s inspection findings and its account of injury reports at the time."
         ],
         "mapping": [
-          "The fourteen-second original video → reviewable original material with a limited information range.",
-          "Successive edits in the headline field → the strength of the report changes with the evidence.",
-          "17:02, 17:03, and 17:05 → timeline verification.",
-          "The post-17:00 construction notice and the 17:47 fire briefing → independent material constraining an alternative explanation and the on-site conclusion.",
-          "The filename “v1” → the report remains open to updating as new evidence arrives."
+          "The question in the original audio shows someone was guessing.",
+          "The colleague’s observation supports a quick report limited to evacuation and access."
         ],
-        "boundary": "Verification does not mean that only firsthand observation is credible, nor does it require absolute certainty. Honest eyewitnesses, mall staff, and fire officials may each know only part of an event, and multiple sources may share the same mistaken origin. What matters is a reviewable method, the limits of each source’s access, independent evidence, alternative explanations, and explicit uncertainty. The mall, reporter, and event in this story are fictional.",
-        "reflection": "Why is the 17:47 fire briefing important while still being only the final piece in Su Yao’s verification chain rather than an authoritative answer that replaces all earlier checking?"
+        "boundary": "An inspection finding applies to what was checked. The absence of an injury report at that point leaves open whether an injury might later be reported.",
+        "reflection": "A group chat shares footage of smoke at street level. The caption claims the whole building is on fire. Which claims would you check first, and what could you tell others in the meantime?"
       },
       "moduleZh": {
-        "intro": "真实材料也可能只支持一项断言的一部分。新闻核实追问来源看见了什么、时间地点能否对上、还有哪些独立线索和替代解释，再让措辞强度服从当前证据。",
-        "diagramTitle": "一条突发主张怎样在可复查证据中逐步收缩",
+        "intro": "一段真的视频，带来几件要分别确认的事。",
+        "diagramTitle": "把视频看清楚，也把标题查清楚",
         "diagramSteps": [
-          "追到原始发布者并取得原文件",
-          "限定来源实际接触事件的范围",
-          "核对时间、地点与内容是否相符",
-          "用独立材料比较替代解释",
-          "按证据强度改写并保留未知项"
+          "拆开转发里的说法",
+          "找原片和拍摄者",
+          "核对拍摄者看见什么",
+          "用现场消息确定先发什么",
+          "有新的发现再更新"
         ],
         "diagramStepNotes": [
-          "17:03原文件和北侧招牌固定了时间地点，却只直接显示疏散和粉尘。",
-          "拍摄者没有亲见坍塌或伤者，使转发文字中的两项断言先被拆开。",
-          "17:02疏散和17:05街口视频分别补上不同时间节点，但都不能单独决定原因。",
-          "17:00施工通知让装修粉尘成为替代解释，却仍不足以在17:47前写成定论。",
-          "消防简报提供现场检查结果，但最终稿仍使用“未发现”“暂无报告”，保留证据边界。"
+          "疏散、天花板坍塌、有人受伤，各自需要证据。",
+          "原片来自当天，北门的钟表铺能对得上。",
+          "罗娟看到白灰和人往外走，没有看清天花板，也没见到伤者。",
+          "到场同事核实仍在疏散、北门只出不进。",
+          "注明消防检查结果和当时收到伤情报告的情况。"
         ],
         "mapping": [
-          "十四秒原视频 → 可复查但信息范围有限的原始材料。",
-          "标题框中的逐次删改 → 报道强度随着证据变化。",
-          "17:02、17:03、17:05 → 时间线核对。",
-          "17:00施工通知与17:47消防简报 → 独立材料分别约束替代解释与现场结论。",
-          "文件名“v1” → 报道仍允许随新证据更新。"
+          "原片里的问话 → 声音真实，喊话者仍在猜。",
+          "到场同事确认北门状况 → 足以先写进一条范围明确的快讯。"
         ],
-        "boundary": "核实不等于只有亲眼所见才可信，也不等于最终必须达到绝对确定。诚实目击者、商场和消防都可能只掌握事件的一部分；多个来源也可能共享同一错误起点。关键是可复查方法、来源接触范围、独立证据、替代解释和明确限制。故事中的商场、记者与事件均为虚构。",
-        "reflection": "为什么17:47消防简报很重要，却仍只是苏遥核实链条中的最后一块材料，而不是替代此前全部核对工作的权威答案？"
+        "boundary": "检查未发现结构坍塌，只说明这次检查的结果。暂未接到伤情报告也有时间边界，与确认现场无人受伤是两种说法。",
+        "reflection": "群里发了一段街边冒烟的视频，配文说整栋楼着火。你先查哪些说法，能先告诉别人什么？"
       },
       "references": [
         {
@@ -499,47 +489,42 @@
       "fieldTitle": "Journalism and reporting",
       "fieldTitleZh": "新闻与报道",
       "mode": "concept-fable",
-      "title": "The Third Question Card Beside the Coffee Machine",
-      "summary": "Before the public Q&A, Lin Zhen writes a question card for the clinic and another for drainage repairs. Each morning she turns through the weekly beside her coffee machine.",
+      "title": "The Third Card by the Coffee Machine",
+      "summary": "The last bus still leaves at the same time. Nina reaches for a third question card by the coffee machine anyway.",
       "storyParagraphs": [
-        "At the beginning of September, Lin Zhen sits behind the counter of her café writing question cards for a public Q&A at the library. The community clinic her mother uses is being renovated, so her first card asks, “When will the temporary entrance be removed?” The second concerns repairs to the drainage channel behind the shop. Two late-shift employees have long had to cycle or carpool after finishing at 22:30 because the last bus does not connect with their shift. Lin Zhen knows this, but she has never put it on the list of issues she plans to raise at the meeting.",
-        "That week, the front page of the Hexi Weekly covers late-night buses, using four weeks of timetable data and interviews with night-shift passengers. In the second week, the bus figures are broadly similar to the week before, yet the front page again carries a service piece about options after the last bus. In the third week, a route map for services after 22:00 takes up a large part of the front page. The clinic and drainage work also receive updates, but on inside pages.",
-        "Lin Zhen glances through the front page while opening the café each day. In the first week, she simply folds the paper and leaves it beside the coffee machine. While preparing Friday’s rota in the second week, she sees the last-bus story again and looks back at the “bike” and “carpool” notes her employees have been writing beside their shifts for several weeks. When the route map appears in the third week, she cuts it out, clips it into the rota folder, and writes a third question card: “Can the existing night routes connect with shifts ending after 22:30?”",
-        "Her mother calls to ask again whether someone will show her the way at the clinic’s temporary entrance. Lin Zhen finds the contractor’s earlier text and adds its date and time to the back of the first card. She also prints the drainage photograph from the residents’ group and attaches it to the second. Before leaving, she puts both cards and the new bus question in a clear folder. The “bike” and “carpool” notes in the rota have accumulated in different colors of ink; the clipped route map sits behind that same page.",
-        "In the fourth week, question cards cover a long table at the library. The bakery owner beside Lin Zhen has written “late-night buses,” adding a question about the cost of extra departures. Hearing him, a night-shift worker takes a pen and asks on her own card whether the existing last departure could simply be moved later. A staff member groups the bus cards together. Clinic and drainage cards lie elsewhere on the table, waiting for the relevant departments to answer.",
-        "After the session, Lin Zhen slips her three cards back into the café’s clear folder. The next morning, the clinic card is still in front, the bus card sits behind the staff rota, and the clipped route map remains beside the coffee machine. The new issue of the weekly has already switched its front page to the clinic renovation."
+        "After closing, there was still a blue helmet by the coffee machine. Nina called Amy to tell her to come back for it. Amy said she was getting a lift tonight. The late shift ended at half past ten. The last bus left the corner at ten twenty. They’d been getting by like this all winter, so Nina put the helmet in the cupboard.",
+        "In four weeks the town was holding a public meeting at the library. Nina had written two question cards. One asked when her mother’s clinic would reopen its front entrance. The other asked when the town would fix the alley that flooded whenever it rained. She tucked them beside the coffee machine so she wouldn’t forget them.",
+        "For three issues in a row the Riverside Weekly put late buses on the front page. The first week, Nina saw a photo of an empty bus stop and turned the page. The second week, Amy asked if she could leave fifteen minutes early on Friday. Nina remembered the paper and pulled out the rota. On three nights Amy had to wait for a colleague to finish before she could get a lift. The third week, a map of evening routes was on the front page. The stop at the corner still said ten twenty. Nina found another card, wrote down a question about moving that bus a little later and slipped it under the other two beside the coffee machine.",
+        "Before the meeting started, the owner of the bakery next door spotted her card. “The last bus? I want to ask how much it’d cost to run one more.” Nina pushed her card over. “I want to ask if they can move the one they’ve got.” They placed both cards in front of the transit staff. Nina felt for the others in her pocket. The clinic card was still on top, ready for when her number was called."
       ],
-      "overall": "Agenda-setting concerns how repeated selection and prominent placement in the media influence which issues enter public attention and discussion. Greater attention to an issue can coexist with disagreement about how to address it.",
+      "overall": "The last bus still leaves at the same time. Nina reaches for a third question card by the coffee machine anyway.",
       "conceptName": "Agenda-setting",
       "explanationParagraphs": [
-        "The late-shift connection problem already exists, and the bus data do not suddenly worsen. What changes across three weeks of front-page coverage is how often Lin Zhen revisits an existing problem and eventually adds it to her formal question list.",
-        "The clinic remains her main concern, the residents’ group supplies drainage information, and people raising buses disagree. The visible change is the known bus problem entering formal discussion. Its relative ranking is not measured, and media coverage cannot be identified as the sole cause."
+        "Agenda-setting research asks how repeated or prominent coverage can influence which issues people see as worth their attention. The late shift had been missing the bus for months. After several front pages on night buses, Nina looks back at her rota and adds a question about the service. She and her neighbour both bring it up, while favouring different changes."
       ],
       "module": {
-        "intro": "Observe whether an issue receives more attention, checking, and discussion after repeated prominent coverage.",
-        "diagramTitle": "How an Old Problem Becomes the Third Formal Question Card",
+        "intro": "Putting the same issue in a prominent place repeatedly can bring a familiar problem back to mind.",
+        "diagramTitle": "How a familiar problem makes the list",
         "diagramSteps": [
-          "Record the person’s existing priorities and a known issue not yet on the list",
-          "Give the same issue repeated prominent coverage",
-          "Let repeated exposure prompt renewed attention to existing everyday records",
-          "Add the issue to the formal question list without displacing all earlier priorities",
-          "The issue appears in public questions while specific positions remain different"
+          "The problem is already there",
+          "Coverage keeps it in view",
+          "A familiar problem gets a closer look",
+          "The issue enters public discussion",
+          "Solutions and priorities can still differ"
         ],
         "diagramStepNotes": [
-          "Lin Zhen first writes clinic and drainage cards; she already knows her employees have late-bus problems.",
-          "Buses occupy the front page for three weeks while the underlying timetable facts remain broadly stable.",
-          "She revisits the long-standing bike and carpool notes in the staff rota.",
-          "Buses become the third card, while the clinic remains first.",
-          "At the Q&A, several people raise buses but focus on cost, timing, and other different concerns."
+          "The last bus leaves ten minutes before the late shift ends.",
+          "The weekly paper puts evening buses on the front page three times.",
+          "When Amy asks to leave early, Nina remembers the paper and checks the rota.",
+          "Nina writes a third card. The baker brings a question about the last bus too.",
+          "One wants to move a departure and the other wants another bus. Nina still wants to ask about the clinic first."
         ],
         "mapping": [
-          "Old “bike/carpool” notes on the rota → evidence that the problem already existed.",
-          "Three consecutive front pages → repeated source of issue salience.",
-          "Clipped route map → the media issue entering everyday decision materials.",
-          "Three question cards → the known bus problem enters formal discussion while earlier concerns remain."
+          "Three front pages show repeated, prominent coverage of the same issue.",
+          "The extra card shows a familiar issue gaining attention and entering a public discussion."
         ],
-        "boundary": "Agenda-setting does not mean that media coverage single-handedly creates demand or persuades audiences to support one policy position. Personal experience, real-world changes, other media, and social information sources all affect issue importance; a fictional story can illustrate a possible mechanism but cannot prove a unique causal effect.",
-        "reflection": "When a known problem enters a formal question list, what evidence would you examine to distinguish possible contributions from coverage, personal experience, and changing facts?"
+        "boundary": "Experience, conversations and other information can all shape what people pay attention to. One meeting alone cannot tell us how much difference the coverage made.",
+        "reflection": "A neighbourhood newsletter puts broken streetlights on its front page for several editions. Residents ask more about streetlights at a meeting but disagree about which street to repair first. What has changed?"
       },
       "references": [
         {
@@ -555,47 +540,42 @@
           "use": "McCombs’s review of agenda-setting research across its past, present, and future, for further reading."
         }
       ],
-      "titleZh": "咖啡机旁的第三张问题卡",
-      "summaryZh": "问答会前，林真给诊所和排水各写一张问题卡。咖啡机旁的周报，她每天早上都会翻一遍。",
+      "titleZh": "咖啡机旁的第三张卡",
+      "summaryZh": "街口的末班车还是十点二十，林真却多写了一张问题卡。",
       "storyParagraphsZh": [
-        "九月初，林真在咖啡店柜台后写图书馆公开问答会的问题卡。她母亲常去的社区诊所正在改造，所以第一张写“临时入口什么时候撤”；第二张是店后巷的雨水沟维修。店里两名晚班员工早就常在二十二点半下班后改骑车或拼车，因为末班公交接不上，林真知道这件事，却一直没把它列进要带到问答会的问题。",
-        "那周《河西周报》首页做晚班公交：记者用了连续四周的班次表和夜班乘客采访。第二周，班次数据和前周大致一样，首页仍是一篇末班车服务稿；第三周，晚十点后的线路图又占了首页大块位置。诊所和排水也有更新，但都在内页。",
-        "林真每天开店会顺手翻首页。第一周她只是把报纸折回咖啡机旁；第二周做周五排班时，她又看见末班车那篇，把员工过去几周写在班表边的“骑车”“拼车”标记重新看了一遍。第三周的线路图出来后，她剪下那一块，夹进排班夹，才写了第三张问题卡：“现有夜班线路能不能接上十点半后的下班时间？”",
-        "母亲打来电话，又问诊所的临时入口有没有人指路。林真把施工方先前发来的短信找出来，在第一张卡背面补了时间。居民群里的雨水沟照片，她也打印一张贴到第二张卡上。出门前，她把这两张和新写的公交卡装进透明夹；排班夹里那几处“骑车”“拼车”的笔迹已经用了不同颜色，剪下的线路图夹在同一页后面。",
-        "第四周，图书馆长桌上铺开问题卡。林真旁边的烘焙店老板也写了“晚班公交”，在下面补问增加班次要花多少钱。一位夜班员工听到这话，拿过笔，在自己的卡上写能否只调整现有末班车的时间。工作人员将几张公交卡放在一起，诊所和排水的卡另放在桌面上，等待各部门的人来答。",
-        "散场后，林真把自己的三张卡塞回店里的透明夹。第二天早上，诊所卡仍放在最前面，公交卡夹在员工排班表后，剪下的线路图压在咖啡机旁。新一期周报首页已经换成诊所施工进度。"
+        "打烊后，咖啡机旁还搁着一顶蓝头盔。林真打电话叫小夏回来拿。小夏说不用，她今晚搭同事的车。晚班十点半才下班，末班公交十点二十就从街口开走。她们这个冬天一直这么凑合，林真把头盔收进柜子。",
+        "镇上四周后要在图书馆办一场居民问答会。林真写了两张问题卡，一张问妈妈常去的诊所什么时候能走正门，一张问下雨就积水的后巷什么时候修。她都压在咖啡机旁，免得出门忘拿。",
+        "那几周，《河西周报》连续三期把夜间公交放在头版。第一期，林真看见一张空站台的照片，顺手翻了过去。第二期，小夏问周五能不能早十五分钟走，林真想起报纸，又翻出班表。小夏有三天得等同事收工才有车坐。第三期，头版印着晚班线路图。街口那一站仍是十点二十。林真找了张空白卡，问能不能把那班车往后挪一点，把它塞进咖啡机旁那两张下面。",
+        "问答会还没开始，隔壁面包店老板看见她桌上的卡。“你也问末班车？我想问加一班得花多少钱。”林真把自己的卡推过去。“我想先问能不能挪原来那一班。”两个人把卡并排放到公交工作人员面前。林真摸了摸口袋。诊所那张还在最上面，等着她叫到号再拿出来。"
       ],
-      "overallZh": "议程设置关注媒体怎样通过持续选择、重复和显著位置，影响哪些问题更容易进入公众注意与讨论。一个议题受到更多关注时，人们对解决方案仍可能意见不同。",
+      "overallZh": "街口的末班车还是十点二十，林真却多写了一张问题卡。",
       "conceptNameZh": "议程设置",
       "explanationParagraphsZh": [
-        "晚班接驳问题早已存在，公交数据也没有突然恶化；连续三周首页报道改变的是林真重新查看既有问题的频率，并最终把公交加入正式提问清单。",
-        "诊所仍是她首要关切，居民群也提供排水信息；提公交的人意见不同。可见变化是已知公交问题进入正式讨论，未测出它相对其他议题的排序幅度，也不能据此认定媒体是唯一原因。"
+        "议程设置研究媒体怎样通过反复报道和显眼的位置，影响公众觉得哪些事情值得先关注。晚班员工赶不上车的事早就存在。几期头版让林真重新看班表，把公交写进提问清单。她和面包店老板都开始问公交，想要的改法却不同。"
       ],
       "moduleZh": {
-        "intro": "观察一个议题被反复突出后，是否更常被看见、查阅和带入讨论。",
-        "diagramTitle": "一个旧问题怎样变成第三张正式问题卡",
+        "intro": "头版连续出现同一个议题，已有的烦恼就可能更常被想起。",
+        "diagramTitle": "一件早就知道的事，怎么进入提问清单",
         "diagramSteps": [
-          "记录人物原有问题与已知但未列入的议题",
-          "同一议题连续获得首页显著位置",
-          "重复曝光促使人物回看既有生活记录",
-          "议题进入正式提问清单但不取代全部旧问题",
-          "公开讨论出现更多该议题的提问，具体立场仍不同"
+          "问题早已存在",
+          "媒体持续给它显眼位置",
+          "熟悉的事重新引起关注",
+          "进入正式讨论",
+          "不同看法可以同时存在"
         ],
         "diagramStepNotes": [
-          "林真先写诊所和排水，早已知道员工晚班接驳困难。",
-          "公交连续三周占首页，班次事实大致稳定。",
-          "她重新查看班表上长期存在的骑车、拼车标记。",
-          "公交成为第三张卡，诊所仍排第一。",
-          "问答会上多人提公交，但关心成本、时刻等不同方向。"
+          "晚班结束时，末班车已经走了十分钟。",
+          "周报连续三期把夜间公交放上头版。",
+          "员工问能不能早走，林真想到报纸，重看排班。",
+          "林真加写第三张卡，和邻店老板都提出末班车问题。",
+          "一人想挪班次，一人想加班次。诊所仍是林真最在意的问题。"
         ],
         "mapping": [
-          "班表上的旧“骑车/拼车”标记 → 问题早已存在。",
-          "连续三周首页 → 议题显著性的重复来源。",
-          "剪下的线路图 → 媒体议题进入日常决策材料。",
-          "三张问题卡 → 已知公交问题开始进入正式讨论，原有关切仍在。"
+          "周报三次头版 → 同一议题连续得到显眼的报道。",
+          "林真加写第三张卡 → 一个已知问题得到更多关注并进入公共讨论。"
         ],
-        "boundary": "议程设置不等于媒体单向制造需求或说服受众接受某一政策立场。个人经历、现实变化、其他媒体和社交信息源都会影响议题重要性；虚构故事只能展示可能机制，不能证明唯一因果。",
-        "reflection": "一个早已知道的问题开始进入正式提问清单，你会检查哪些材料，判断报道、个人经历和事实变化分别可能起了什么作用？"
+        "boundary": "现实经历、谈话和其他消息也会影响大家注意什么。仅凭一次会议看不出报道产生了多大的影响。",
+        "reflection": "小区简报连续几期把路灯坏了放在首页。住户在会上开始集中问路灯，却对先修哪条街有争议。你观察到了哪一种变化？"
       },
       "referencesZh": [
         {
@@ -629,93 +609,81 @@
       "fieldCode": "0321",
       "fieldTitle": "Journalism and reporting",
       "fieldTitleZh": "新闻与报道",
-      "title": "How Many Homes Were Still Cold?",
-      "titleZh": "到底有多少户没修好",
-      "summary": "After the same heating repair, property management says 7 homes remain, the contractor reports 92% completion, and 11 residents still report cold rooms. None of the three sheets is false, yet they cannot become the same answer.",
-      "summaryZh": "同一次供暖维修，物业说只剩7户，维修公司说完成92%，回访却有11户仍冷。三张纸都没撒谎，却不能写成同一个答案。",
+      "title": "This Ticket Is Closed",
+      "titleZh": "这张单已经结了",
+      "summary": "The repair ticket says “Completed.” Anita guides the reporter’s hand toward the bottom of her radiator.",
+      "summaryZh": "报修单说“已完成”。金阿姨把记者的手往暖气片下面带了带。",
       "storyParagraphs": [
-        "On Monday afternoon, community editor Zhou Ji stood in a resident’s living room in Building 3. The radiator was slightly warm across the top and still cold below. The resident handed him a phone showing a message circulating in the owners’ chat: “At least half the households still have no heat.” Property management, however, had sent him the figure “7 open work orders,” while the repair company said “92% completion.” With the evening edition closing at 17:30, he had to decide which way the headline should go.",
-        "Back at the newsroom, Zhou Ji spread out the property-management work-order sheet. Seven homes were indeed marked “open,” but more than ten entries marked “completed” carried the note “resident not home, awaiting recheck.” He called the Building 3 resident he had just visited. The resident said the system showed “completed,” while the living room was still cold. The sheet made Zhou Ji drop the headline “Only 7 homes remain,” but it still told him which problems the administrative system had not yet closed.",
-        "The repair company then sent outlet-temperature readings from the boiler room and pressure records from the main risers in each building. An engineer checked the Building 3 address and found that the main riser there was within normal parameters. He explained that 92% referred to repair tasks completed. Zhou Ji did not erase the cold living room, because the system-level readings could not see an individual radiator. But the wording “large-scale system failure continues” also became harder to support. On the second sheet, he wrote two separate headings: “system level” and “household level.”",
-        "Before 16:00, the residents’ committee delivered its callback sheet for 36 households. Eleven had said that morning that their homes still felt colder than usual. For a moment, that number pulled the headline back toward “the problem remains widespread,” until Zhou Ji noticed the callbacks had taken place from 08:00 to 10:00, while the repair company’s final venting round had ended at 10:30. He asked the committee to contact 6 of those households for an afternoon recheck. Only 2 were still clearly below normal, including the Building 3 home. The other 30 households had not been rechecked that afternoon, so those 6 could not stand in for the entire development either.",
-        "Zhou Ji laid the three sheets side by side and placed a different draft headline beneath each one. ‘Only 7 homes remain’ sat under the work-order sheet, but the sheet still contained ‘completed, awaiting recheck.’ ‘Large-scale system failure continues’ sat under the equipment readings, but Building 3's main riser was normal. ‘Fully restored’ sat under the callback sheet, but 2 homes were still cold that afternoon. He opened a new line and wrote, ‘Main heating system restored; a small number of homes still awaiting recheck,’ then returned 7, 92%, 11/36, and 2/6 to the article with their separate meanings.",
-        "At 17:28, the page was sent. The three sheets were still spread across the editor’s desk. Zhou Ji deleted the last occurrence of “large-scale” from the headline and crossed out “fully restored” in the alternative version. The Building 3 resident’s phone number was still tucked beneath the callback sheet, with one note beside it: “Ask again tomorrow morning.”"
+        "“Feel the bottom again.” Anita guided Jay’s hand down the radiator. The top was a little warm. The bottom was cold. The room was chilly too. Anita still had her coat on. Jay reported for the community paper. The building manager’s notice that morning had said the heating was fixed. He’d come to Building Three to ask people when it had come back on.",
+        "Anita’s repair ticket also said “Completed.” She handed Jay her phone. “I was out this morning. Did they come in?” Jay rang the building manager with the ticket number. The manager read out the note. “Main pipe repaired. Resident out. No visit to flat.” The manager also sent him a list of the tickets that were still open in the building. There were seven. Anita’s wasn’t one of them.",
+        "The technician showed Jay the ten-thirty readings for Building Three. The temperature and pressure in the main pipe were back in their usual range. The sheet didn’t say which flats had warmed up. A neighbour upstairs had messaged Jay first thing because it was cold enough for two jumpers. When Jay rang in the afternoon, the neighbour had taken one off and was hanging clothes near the warm radiator. At Anita’s, Jay had felt for himself that afternoon how cold the bottom of hers still was.",
+        "The evening story went out under the headline “Main heating pipe back in service at Building Three, but at least one flat is still cold.” The seven open tickets were in the story, along with a line saying how many flats were affected was still unknown. Anita wrote her ticket number on a slip of paper and called again. “When can you come up and have a feel of this radiator?”"
       ],
       "storyParagraphsZh": [
-        "周一下午，社区编辑周霁站在3号楼一户居民的客厅里，暖气片上半截微温，下半截仍凉。屋主把手机递给他，业主群里正转着一句话：“至少一半住户家里还不热。”物业发来的数字却是“未关闭工单7户”，维修公司则说“完成率92%”。晚报五点半截稿，他必须决定标题该往哪边写。",
-        "回编辑部后，周霁摊开物业工单表。七户确实标着“未关闭”，可十几条“已完成”后面写着“住户不在家，待复测”。他打电话给刚才那户，屋主说系统里显示“已完成”，客厅却还冷。工单表因此让他放弃“只剩7户”的标题，但它仍告诉他哪些问题在行政系统里尚未关闭。",
-        "维修公司随后发来锅炉房出口温度和各楼栋主立管压力记录。工程师查到3号楼主立管参数正常，并解释92%指维修任务完成率。周霁没有因此删掉那间冷客厅，因为这些参数看不到单户散热器；但“大面积系统仍坏着”的写法也开始站不住。他在第二张纸上把“系统层”和“单户层”分开写。",
-        "下午四点前，居民委员会送来36户回访表，其中11户说上午家里仍比平时冷。这个数字一度把标题又往“问题很大”拉回去，可周霁看见回访时间是8:00到10:00，维修公司的最后一轮排气却到10:30才结束。他让居委会帮忙联系其中6户下午复测，只有2户仍明显偏低，3号楼那户就是其中之一。其余30户没有下午复测，因此这6户也不能替全小区作结论。",
-        "周霁把三张纸并排压在桌上，又把三个备选标题各放在一张纸下面。“只剩7户”压在工单表下，可“已完成待复测”还在表里；“系统仍大面积故障”压在设备记录下，可3号楼主立管参数正常；“完全恢复”压在回访表下，可下午仍有2户偏低。他最后另起一行，写成“主系统已恢复，少数住户仍待复测”，再把7户、92%、11/36和2/6分别写回正文。",
-        "17:28，版面送出。编辑台上三张纸还摊着，周霁把标题里最后一个“大面积”删掉，又把备选标题中的“完全恢复”划掉。3号楼那户的电话号码还夹在回访表下面，旁边写着“明早再问”。"
+        "“你再摸摸下面。”金阿姨把周霁的手往暖气片底下带了带。上沿有点温，下面凉。屋里也冷，金阿姨还穿着外套。周霁是社区报的记者，上午收到一条物业通知，说供暖已经修好。他上三号楼，本来是来问大家暖气是什么时候回来的。",
+        "金阿姨的报修单也显示“已完成”。她把手机递给周霁。“我上午不在家。他们进来过？”周霁拿着单号打给物业。对方翻出记录，念了句备注：“主管道修完，住户不在，未入户。”对方又发来楼里没关的工单，一共七张，里面没有金阿姨这张。",
+        "维修师傅给周霁看了三号楼上午十点半的设备记录。主管道的水温和压力那时已经回到正常范围，表上没有哪家暖气热了这一栏。楼上有人一早就给周霁发过消息，说冷得要套两件毛衣。下午周霁再打过去，那人已经脱了一件毛衣，正往热起来的暖气旁搭衣服。金阿姨家这片，周霁午后亲手摸过，下面仍凉。",
+        "晚报发出的时候，标题写的是“三号楼供暖主管道恢复，至少一户家里仍冷”。七张未结工单放在正文里，旁边说还没查清有多少户受影响。金阿姨看完，把自己的报修号抄在纸上，又打了一遍电话。这回她问：“您哪天能上来摸摸这个暖气片？”"
       ],
       "conceptName": "Source triangulation",
       "conceptNameZh": "来源三角验证",
       "explanationParagraphs": [
-        "Source triangulation tests the same claim using sources, records, or methods with genuinely different paths of access, interests, and failure modes. A larger number of sources is not the same as independence, and conclusions are not decided by majority vote.",
-        "Each line of evidence can be useful while retaining blind spots. Disagreement can expose differences in time, scope, unit, or definition, allowing several paths together to narrow, revise, or qualify a claim."
+        "Source triangulation brings evidence gathered in different ways to bear on the same claim. Seven is the number of open tickets. The readings refer to the main pipe. Residents’ accounts and a visit can tell the reporter about conditions inside individual flats. Matching the place, time and scope of each check supports a more precise story, while the total affected remains unknown."
       ],
       "explanationParagraphsZh": [
-        "来源三角验证让接触路径、利益和失败方式不同的来源、资料或方法共同检验同一主张。数量本身不等于独立性，也不能靠多数票决定结论。",
-        "每条证据都可能有用又有盲区。分歧能暴露时间、范围、单位或定义差异，从而共同收窄、改写或限定主张。"
+        "来源三角验证是把从不同途径取得的证据用来检验同一个说法。七张是物业没关的工单，设备记录只量主管道，住户感受和入户观察才涉及屋里还冷不冷。把地点、时间和各项实际测到的东西对齐，记者能写清哪一层已经恢复、哪里仍有问题，户数留待核实。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "The work orders, equipment measurements, morning callback, and afternoon rechecks all change Zhou Ji’s next judgment, yet none can finish the story alone. The work-order system misses “completed, awaiting recheck” cases; system measurements cannot see individual radiators; the morning callback comes before the 10:30 final venting; and the 6 afternoon rechecks cover only part of the 11 households that had reported being cold. The conclusion is therefore narrowed by several different evidence paths together, rather than determined by the Building 3 case, one number, or a single better sample.",
-      "overallZh": "工单、设备测量、上午回访和下午复测都改变了周霁的下一步判断，却没有任何一条足够单独收尾：工单漏掉“已完成待复测”，设备参数看不到单户，上午回访早于10:30排气，下午6户复测又只覆盖11户中的一部分。结论因此由多条不同路径共同收窄，而不是由3号楼个案、某个数字或一次更好抽样单独决定。",
+      "overall": "The repair ticket says “Completed.” Anita guides the reporter’s hand toward the bottom of her radiator.",
+      "overallZh": "报修单说“已完成”。金阿姨把记者的手往暖气片下面带了带。",
       "module": {
-        "intro": "Source triangulation uses evidence with different access paths and blind spots to bound a claim. Agreement can strengthen a judgment, while disagreement reveals differences in timing, scope, and definition.",
-        "diagramTitle": "How different evidence paths jointly constrain one claim",
+        "intro": "The sources describe the same repair, but each records a different part of it.",
+        "diagramTitle": "Three kinds of evidence about one repair",
         "diagramSteps": [
-          "Start with a disputed claim that needs testing",
-          "Bring in evidence that reaches the issue through different paths",
-          "Identify what each line of evidence can and cannot see",
-          "Use disagreement to locate differences in time, scope, and definition",
-          "Let several evidence paths jointly narrow the final claim"
+          "Make the claim specific",
+          "Check what a ticket records",
+          "Read the equipment data at its actual scale",
+          "Compare conditions in flats at the right time",
+          "Report a claim at the scale the evidence supports"
         ],
         "diagramStepNotes": [
-          "The cold Building 3 living room proves that an individual problem exists, but cannot represent the whole development.",
-          "Work orders record administrative status but place some “completed, awaiting recheck” cases among closed items.",
-          "Main-riser readings reflect system-level operation but cannot observe every household radiator.",
-          "The 11/36 figure comes from callbacks before the 10:30 final venting; 2 of 6 afternoon rechecks remain cold, but those 6 are only a partial sample.",
-          "The final headline keeps both system recovery and a small number of unresolved households instead of letting any one source win."
+          "Ask whether Building Three’s main pipe is back in service and whether the flats have warmed up.",
+          "Seven remain open. A ticket can also close before anyone has checked the flat.",
+          "At ten thirty, the main pipe’s temperature and pressure were back in range.",
+          "One flat warms up by afternoon. Jay visits and finds that another is still cold.",
+          "Building Three’s main pipe is working. At least one flat remains cold, and the number affected is unknown."
         ],
         "mapping": [
-          "The cold living room in Building 3 → a real case with limited power to generalize.",
-          "7 open work orders → an administrative-record path and its blind spot.",
-          "92% completion and main-riser readings → a technical-measurement path and its blind spot.",
-          "11/36, the 10:30 venting point, and 2 of 6 afternoon rechecks → a resident-outcome path constrained by time and sample range.",
-          "Deleting both “large-scale” and “fully restored” at 17:28 → several independent paths jointly change the scope of the claim."
+          "A ticket status records how a repair request was handled.",
+          "Equipment readings and observations in the flats bring different kinds of evidence to the same repair."
         ],
-        "boundary": "Source triangulation is not mechanically finding three people who agree, and official, technical, or resident sources are not inherently more reliable. If several sources share the same origin, they may only be echoes; a larger sample also does not automatically replace other evidence paths. What matters is whether the paths of access, blind spots, and failure modes are genuinely different. The residential complex, people, and data in this story are fictional.",
-        "reflection": "Why are the 6 afternoon rechecks highly useful while still being unable, by themselves, to replace the work orders, system measurements, and broader callback?"
+        "boundary": "Several reports quoting the same ticket list share one source. A few visits can show that a problem remains without estimating how many flats are affected.",
+        "reflection": "A water main is back at normal pressure and only three tickets are open, but a resident still has no water at the tap. How would you check and report the situation?"
       },
       "moduleZh": {
-        "intro": "来源三角验证依靠接触路径和盲区不同的证据共同限定主张。相符之处可以增强判断，分歧则帮助发现时间、范围和定义差异。",
-        "diagramTitle": "不同证据路径怎样共同限定一个主张",
+        "intro": "几条消息说的是同一次维修，所量的情况却各有不同。",
+        "diagramTitle": "三种证据，各自照见什么",
         "diagramSteps": [
-          "从具体争议提出待检验主张",
-          "引入接触路径不同的证据",
-          "确认每条证据能看见与看不见什么",
-          "用分歧定位时间、范围和定义差异",
-          "让多条证据共同收窄最终主张"
+          "把说法缩到可查的范围",
+          "看工单到底记的是什么",
+          "读设备记录的范围",
+          "看同一栋楼的住户当时怎样",
+          "按证据写出结论"
         ],
         "diagramStepNotes": [
-          "3号楼冷客厅证明单户问题真实存在，却不能代表全小区。",
-          "工单能记录行政状态，却把“已完成待复测”放在关闭项中。",
-          "主立管参数反映系统层运行，却看不到每户散热器。",
-          "11/36来自10:30前回访；下午6户复测中2户仍冷，但这6户只是部分样本。",
-          "最终标题同时保留系统恢复与少数待复测，而不是让任何一条证据获胜。"
+          "具体核对三号楼主管道是否恢复，以及家里还冷不冷。",
+          "物业记录未关闭的七张单。已关单里也可能有未入户的。",
+          "师傅提供十点半主管道的水温和压力。",
+          "早上的冷不必延续到下午。记者亲手摸到仍冷的一片，也知道一家已经暖了。",
+          "确认三号楼主管道恢复，仍有住户家里不暖，影响户数尚未确定。"
         ],
         "mapping": [
-          "3号楼冷客厅 → 真实个案，但外推范围有限。",
-          "7户工单 → 行政记录路径及其盲区。",
-          "92%与主立管参数 → 技术测量路径及其盲区。",
-          "11/36、10:30、6户复测中2户 → 居民结果路径与时间范围限制。",
-          "17:28删掉两种极端标题 → 多条独立路径共同改变主张范围。"
+          "工单状态是处理记录，不能替代现场结果。",
+          "设备记录和住户观察来自不同途径，可用来检验不同范围内的同一次维修。"
         ],
-        "boundary": "来源三角验证不是机械找三个人赞同，也不意味着官方、技术或民间来源天然更可靠。多个来源若共享同一原点，只是回声；更大的样本也不自动取代其他证据路径。关键是接触路径、盲区和失败方式是否真正不同。故事中的小区、人物与数据均为虚构。",
-        "reflection": "为什么下午复测的6户非常有价值，却仍不能单独替代工单、系统参数和更大范围的回访？"
+        "boundary": "多次转引同一张表仍依靠同一来源。少数上门观察能发现例外，无法估算整栋楼还有多少户受影响。",
+        "reflection": "停水后，主管道压力恢复，报修表只剩三单。一户住民说自己家水龙头仍没水。你会怎么查和写？"
       },
       "references": [
         {
@@ -759,93 +727,83 @@
       "fieldCode": "0322",
       "fieldTitle": "Library information and archival studies",
       "fieldTitleZh": "图书馆、信息与档案研究",
-      "title": "The Pencil Number on the Back of the Photograph",
-      "titleZh": "照片背后的铅笔编号",
-      "summary": "An authentic 1986 photograph already has a label calling its subjects the city's first female bus drivers. Two days before installation, TR-4/12 on the back makes Gu Xia pull the label out again.",
-      "summaryZh": "一张1986年的真实照片已经配好“第一批女司机”展签。布展前两天，背后的TR-4/12让顾夏把展签又抽了出来。",
+      "title": "Six People by the Bus Door",
+      "titleZh": "公交车门前的六个人",
+      "summary": "An old photograph already has a museum caption. A pencil mark on the back leads Sarah to a booklet the picture once belonged to.",
+      "summaryZh": "一张旧合照已经有了展签。顾夏在背面发现一行铅笔字，顺着它翻出了一本被拆开的样稿。",
       "storyParagraphs": [
-        "On Wednesday afternoon, the community museum had only two days left before installation. In front of Gu Xia lay a 1986 black-and-white photograph showing six women in bus uniforms beside a vehicle door. Blue ink on the back said “first female drivers.” The aging paper, photo-lab mark, people, and street scene all matched the period. The old label draft—“The city’s first group of female bus drivers”—had already been printed and needed only to be placed in the display case.",
-        "As Gu Xia prepared to scan the photograph, she noticed a faint pencil number in one corner, partly covered by an old glue mark: ‘TR-4/12.’ The donation record said only ‘from the Chen family's belongings’ and did not say what the photograph had originally been stored with. The paper, people, and street scene still looked credible, but she put the old label draft back into the folder and turned to the accession list for the rest of the same donation.",
-        "The list connected TR-4 to a group titled “Spring 1986 Driver Training Publicity Materials.” Item 12 was the photograph in front of her. In neighboring photographs, the same six women appeared beside a simulated steering wheel and seated at classroom desks. A course schedule tucked into the publicity booklet read, “12 candidates; positions assigned after final assessment.” Gu Xia could now confirm that the six women were part of the training activity, but she still could not find a record showing that all six had formally entered service.",
-        "The next morning, she found a loan slip inside the donor’s father’s work notebook. The training center had once lent the TR-4 group to a bus-company publicity officer to produce recruitment posters, then received it back with the booklet. When the family later sorted the belongings, the photograph was placed by itself in an album while the publicity booklet went into another bag; after accessioning, the two were again placed in different boxes. The photograph itself had always remained genuine. What changed was its separation from the materials that had once made its use and context visible.",
-        "With only a few hours left before the gallery closed for installation, Gu Xia did not remove the photograph, and she did not treat TR-4/12 as proof that none of the six women ever became drivers. She rewrote the label: “Publicity photograph from a 1986 women’s bus-driver training course. Existing records confirm that all six women attended training; separate records are still needed to establish which later entered formal service.” She then relinked the scan to the publicity-booklet page, course schedule, loan slip, and donation batch while retaining the TR-4/12 identifier.",
-        "The night before installation, the photograph finally went into the display case. The TR-4/12 marking on the back was no longer visible, but a small line had been added to the lower-right corner of the new label: ‘Record relationship: TR-4/12, Training Publicity Materials group.’ Gu Xia placed the old label draft reading ‘The city’s first group of female bus drivers’ back into the folder."
+        "The exhibition on old buses opened that afternoon. Sarah had just set a photograph in the case when her colleague held up the caption. “Were all six of them among the first women out on the road?” In the picture, six women in uniform stood by the bus door. One held her hat in her hands. The blue writing on the back said “First Women Bus Drivers.” The community museum had already printed a caption with those words.",
+        "Sarah took the photograph out again. There was faint pencil writing on the back too: “Spring Training 12.” The donor said her father had worked on publicity at the bus training centre. When he retired he’d brought home a bag of mock-ups. The family had taken out the photographs for an album. The rest of the papers were still in the bag.",
+        "Sarah found a booklet mock-up marked “Spring Driver Training.” On the page marked “Spring Training 12,” four paper corners framed an empty square. The small caption read “Women trainees in front of the practice bus.” On the facing page the woman who’d been holding her hat was sitting at a practice steering wheel. A sheet tucked inside the back said trainees had to pass a test before they were assigned to routes.",
+        "“We’ll need a new caption.” With fifteen minutes till opening her colleague fetched some paper and asked if they should drop the picture altogether. Sarah opened the mock-up to the right page and set the photograph beside it. “Keep it. We can say it’s from the training class. We’d have to look elsewhere to find out who went on to drive.” In the catalogue she recorded both the family album and the mock-up, noting that the family had separated them.",
+        "After the doors opened, a woman who had come to see the old buses stopped at the case. She pushed up her glasses and bent over the picture of the woman at the practice wheel. “Look, she’s still learning.” She pointed out the woman and called over the person she’d come with."
       ],
       "storyParagraphsZh": [
-        "周三下午，社区博物馆只剩两天布展。顾夏面前是一张1986年的黑白照片：六名穿公交制服的女性站在车门旁，背面蓝墨水写着“第一批女司机”。纸张老化、冲印店标记、人物和街景都与年代吻合，旧展签草稿已经打印好，只差塞进展柜。",
-        "顾夏准备扫描时，看见背面角落一串被旧胶痕压住的铅笔号“TR-4/12”。捐赠登记只写“来自陈家旧物”，没有说明照片原来和什么放在一起。纸张、人物与街景仍然可信，她却把旧展签夹回文件夹，转去翻同批捐赠物的入藏清单。",
-        "清单把TR-4指向一组“1986春季驾驶培训宣传材料”。第12张正是这张照片；相邻照片里，同样六个人有人站在模拟方向盘旁，有人在课堂桌前。宣传册夹页上的课程表写着“候选学员12人，结业考核后分配岗位”。顾夏因此能确认六人处在培训活动中，却仍找不到六人都已正式上岗的记录。",
-        "第二天上午，她又在捐赠者父亲的工作手册里找到借片单：培训中心曾把TR-4这组照片借给车队宣传员制作招募海报，之后随宣传册归还。家庭后来整理遗物时，把照片单独塞进相册，宣传册另装一袋；入藏时两者又分到不同盒位。照片本身始终真实，变化发生在它与原来材料的关系被拆开以后。",
-        "距离闭馆布展只剩几个小时，顾夏没有撤掉照片，也没有把TR-4/12当成“六人都未上岗”的反证。她重写展签：“1986年女性公交驾驶培训班宣传照。现存材料可确认六人参加培训；其中几人后来正式上岗，仍需其他记录支持。”随后把扫描文件重新关联到宣传册页码、课程表、借片单和同批捐赠记录。",
-        "布展前一晚，照片终于装进展柜。背面的TR-4/12看不见了，新展签右下角却多了一行小字：“来源关系：TR-4/12，培训宣传材料组。”顾夏把那张写着“第一批女性公交司机合影”的旧展签草稿收进文件夹。"
+        "老公交展下午开门。顾夏刚把一张照片放进展柜，同事就举着展签问：“她们六个，都是第一批上路的？”照片里，六个穿制服的人站在公交车门前，其中一个把帽子拿在手里。背面的蓝字写着“第一批女司机”。社区博物馆已经用这句话印好了展签。",
+        "顾夏把照片抽了回来。背面还有一排很淡的铅笔字：“春训 12”。捐赠人说，她父亲当年在公交培训中心做宣传，退休时带回一袋样稿。家里整理旧物，只把照片抽出来装进相册。剩下的纸还塞在原来的袋子里。",
+        "顾夏从袋子里翻出一本剪贴样稿，封面写着“春季驾驶培训班”。到了标着“春训 12”那一页，方框里正好空着，框边留有四个夹照片的纸角。旁边印着一行小字：“女学员在练习车前合影”。隔壁页上，那个把帽子拿在手里的人正坐在练习用的方向盘前。册子最后夹着考核安排：考过了才派去开线路车。",
+        "“牌子得重印。”离开门还有一刻钟，同事取了新纸，问要不要干脆撤下这张。顾夏把样稿摊在展柜一侧，照片放在原来那一页的旁边。“留着。这里写培训班，后来谁上路得另外查。”她把相册和样稿的编号都记在目录里，注明家里拆开过。",
+        "开门后，一位来看旧公交的女士站在柜前。她把眼镜往上推了推，先看看照片上拿帽子的人，又弯下腰看册子里的练习座。“她还在学呢。”她指着那个人手边的方向盘，让一起来的人也过来看。"
       ],
       "conceptName": "Provenance",
       "conceptNameZh": "来源原则",
       "explanationParagraphs": [
-        "The provenance principle holds that the meaning and evidential value of a record depend on its relationships of creation, use, custody, movement, and reorganization. Recovering those relationships helps determine what the record can actually support.",
-        "Provenance does not automatically prove content true and is not the same as authenticating an object. Its main role here is to explain and limit the evidential scope of the record. Gaps in custody or damage to original order should be recorded explicitly rather than repaired with a neat story."
+        "The archival principle of provenance calls for preserving traceable links between a record, the people who created or handled it, and the materials it belonged with. On its own the photograph looks like a picture of new recruits. In the training centre’s mock-up its original purpose is clear. The family album is part of the photograph’s later history too. Finding its context still leaves open who went on to drive."
       ],
       "explanationParagraphsZh": [
-        "来源原则强调记录的意义与证据价值依赖其创建、使用、保管、移动和重组关系。恢复这些关系能帮助判断记录到底支持什么。",
-        "来源关系不自动证明内容为真，也不等于鉴定真伪。它主要限制和解释记录的证据范围；保管空缺或原序受损应明确记录，不能用整齐故事补平。"
+        "档案的来源原则要求保留记录与形成者、经手人和原材料之间可查的联系。照片单独看像是一场就职合影，放回培训中心的样稿，才能看见它原来用于介绍驾驶培训。家中相册也是照片后来经历的一部分。两处关系都值得记录；确认拍摄场合以后，谁后来正式上路仍需另找证据。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "The photograph remains an authentic 1986 photograph throughout; the problem is not a mistaken-material test or a discovery that it is fake. TR-4/12, the training publicity materials, course schedule, loan slip, and donation batch restore the record’s relationships of creation, use, and custody, separating “attended training” from “formally entered service.” Recovering provenance cannot prove who ultimately became a driver; it can only bring the label back within the range that the surviving records actually support.",
-      "overallZh": "照片从始至终都是可信的1986年真实照片，问题不是标注笔误或真假鉴定。TR-4/12、培训宣传材料、课程表、借片单和捐赠批次恢复了它原先的创建、使用与保管关系，使“参加培训”与“正式上岗”重新分开。恢复来源关系不能证明谁最终上岗，只能让展签回到现有记录真正能支持的范围。",
+      "overall": "An old photograph already has a museum caption. A pencil mark on the back leads Sarah to a booklet the picture once belonged to.",
+      "overallZh": "一张旧合照已经有了展签。顾夏在背面发现一行铅笔字，顺着它翻出了一本被拆开的样稿。",
       "module": {
-        "intro": "An archival record can remain authentic yet acquire an overextended meaning after it is separated from the relationships of creation, use, and custody. Provenance preserves those relationships so description stays within what the surviving record can support.",
-        "diagramTitle": "How provenance relationships constrain the evidential meaning of a genuine record",
+        "intro": "The photograph served a different purpose in each place it was kept. Recording both links lets another person follow them.",
+        "diagramTitle": "Follow the pencil mark back to the photograph’s first use",
         "diagramSteps": [
-          "Begin with the individual record and its existing description",
-          "Trace its identifier back to the original record group",
-          "Recover the chain of creation, use, and custody",
-          "Compare interpretations before and after the relationships were broken",
-          "Limit the claim to what the surviving relationships support and preserve the provenance information"
+          "Read the later caption",
+          "Find the earlier marking",
+          "Match the marking to the mock-up",
+          "Check the context of creation",
+          "Record both parts of its history"
         ],
         "diagramStepNotes": [
-          "The paper, people, date, and street scene remain credible throughout, so the story does not depend on exposing a fake.",
-          "TR-4/12 reconnects the photograph to the Spring 1986 Driver Training Publicity Materials.",
-          "The course schedule and loan slip place the photograph within training and recruitment-publicity activities but do not record the six women’s final employment status.",
-          "The family album, separately bagged publicity booklet, and later placement in different archival boxes gradually break the original visible relationship and make a stronger interpretation easier.",
-          "The final label confirms only that all six attended training and explicitly states that later formal employment requires other records, showing provenance as a limit on interpretation rather than proof of content."
+          "The uniforms make “First Women Bus Drivers” sound plausible.",
+          "The back also has “Spring Training 12” in pencil.",
+          "The training centre’s matching page has a space and a caption for the photograph.",
+          "The photograph supports a claim about a training class. Check other records to learn who was sent out on routes.",
+          "Record both the booklet and the family album, and note when family members separated the materials."
         ],
         "mapping": [
-          "The genuine 1986 photograph → authentic content whose evidential meaning still depends on context.",
-          "TR-4/12 → the entry point for restoring the original record relationship.",
-          "The publicity booklet, course schedule, and loan slip → contexts of creation and use.",
-          "The photograph placed alone in an album and later in a separate box → custodial reorganization that breaks visible relationships.",
-          "The new label kept alongside the old draft → restoring provenance narrows the claim’s supported scope."
+          "Training mock-up and number → where the photograph was created and used.",
+          "Family album → a later home and arrangement."
         ],
-        "boundary": "The provenance principle is not material authentication, dating, or the idea that finding an original box automatically proves a record’s content. Provenance relationships do not validate every statement in a record by themselves. They show who created the record, in what activity, how it was used, and how it was kept, helping define the range of evidence it can support. The museum, photograph, and people in this story are fictional.",
-        "reflection": "Why does recovering TR-4/12 give Gu Xia stronger grounds to say that the six women attended training while still leaving her unable to say that all six later entered formal service?"
+        "boundary": "Reconnecting a record to its context changes what you can infer. If an earlier order or a link is uncertain, make the gap visible.",
+        "reflection": "A photo of an old theatre turns up loose in a bag of ticket stubs. What could you check to find where it was first used, and why?"
       },
       "moduleZh": {
-        "intro": "档案记录离开创建、使用和保管关系后，仍可能真实，却被赋予过强的意义。来源原则保留这些关系，让说明停在现有记录真正能支持的位置。",
-        "diagramTitle": "来源关系怎样限定一件真实记录的证据意义",
+        "intro": "一张照片经过两个地方，在两处各有用途。把这些联系留在目录里，后来的读者也可以追查。",
+        "diagramTitle": "顺着铅笔字找回照片过去的用途",
         "diagramSteps": [
-          "先确认记录本身及其既有描述",
-          "追查编号与原始记录群的连接",
-          "恢复创建、使用与保管链条",
-          "比较关系断裂前后的解释差异",
-          "据现有关系限定主张并保留来源信息"
+          "读到相册上的旧说法",
+          "找出照片原来的编号",
+          "把编号与样稿对上",
+          "回到照片形成时的用途",
+          "把两段经历一并记下"
         ],
         "diagramStepNotes": [
-          "照片的纸张、人物、年代和街景始终可信，因此不依赖赝品发现。",
-          "TR-4/12把照片重新接回1986春季驾驶培训宣传材料。",
-          "课程表和借片单说明照片处于培训与招募宣传活动中，但不记录六人最终岗位。",
-          "家庭相册、另装宣传册和入藏后的分盒使原有关系逐步断裂，造成更强解释。",
-          "最终展签只确认六人参加培训，并明确正式上岗仍需其他记录，体现来源关系限制而非证明内容。"
+          "制服让“第一批女司机”的说法显得合理。",
+          "照片背面另有铅笔写的“春训 12”。",
+          "培训中心的样稿在同号页留有一格和原说明。",
+          "学员合影可以支持培训一事；上路名单要另查。",
+          "同时记录培训样稿和家庭相册，注明后来拆开过。"
         ],
         "mapping": [
-          "真实的1986照片 → 内容真实但证据意义仍需上下文。",
-          "TR-4/12 → 恢复原始记录关系的入口。",
-          "宣传册、课程表与借片单 → 创建和使用背景。",
-          "照片被单独收入相册并分盒 → 保管重组造成关系断裂。",
-          "新展签与旧草稿并存 → 恢复来源后主张范围被重新限定。"
+          "培训样稿与编号 → 形成和使用照片的场合。",
+          "家庭相册 → 后来的保管经历与另一次编排。"
         ],
-        "boundary": "来源原则不是材质鉴定、年代鉴定，也不是“找到原盒就能证明内容为真”。来源关系本身不会自动验证记录中的每个陈述；它说明记录由谁在何种活动中产生、怎样被使用和保管，从而帮助判断证据范围。本故事中的博物馆、照片与人物均为虚构。",
-        "reflection": "为什么恢复TR-4/12以后，顾夏能更有把握说“六人参加培训”，却仍不能据此说六人后来都正式上岗？"
+        "boundary": "恢复原来的关系可以改变对记录的理解。来源复杂、材料不齐或原顺序无法确定时，保留缺口，分别说明哪些关系有证据。",
+        "reflection": "一张老戏院的照片散落在一袋票根里。你还想查它在哪一组材料里使用过？为什么？"
       },
       "references": [
         {
@@ -889,93 +847,83 @@
       "fieldCode": "0322",
       "fieldTitle": "Library information and archival studies",
       "fieldTitleZh": "图书馆、信息与档案研究",
-      "title": "The Loan Card in the Blue Violin Case",
-      "titleZh": "蓝琴盒里的那张借用卡",
-      "summary": "On Saturday morning, Zhou Yu must assemble six violins by 9:30. V-12 is still in its blue case, but its loan card, three bows, and the afternoon performance point to different answers.",
-      "summaryZh": "周六早上，周羽要在九点半前凑齐六套小提琴。蓝琴盒里的V-12还在，借用卡、三支弓和下午演出却指向不同答案。",
+      "title": "No Bow in the Blue Case",
+      "titleZh": "蓝琴盒里少了一根弓",
+      "summary": "The violin is still in the blue case, but the bow is gone. With the children waiting for their concert bus, which bow should Sophie look for?",
+      "summaryZh": "小提琴还在蓝盒里，琴弓却不见了。孩子们等车去演出，晓琴沿着几条旧记录找的是哪一根？",
       "storyParagraphs": [
-        "At 8:40 on Saturday morning, two extra children arrived at the community music school, and Zhou Yu had to assemble six half-size violins by 9:30. Not a single violin was missing, and the regular teachers knew the old instruments well. But when she opened the blue case in B2, it contained only V-12 and its shoulder rest. The loan card still read: ‘Bow B-12 / Cabinet B2 / Permitted for off-site performance.’ The lesson began at 9:30, and the assistant had planned to start tuning and bow-hold practice at 9:15. Outside, the children were already lining up to have their arms measured.",
-        "Zhou Yu first looked for B-12. A note on the repair table said that B-12 had been sent for rehairing on Friday, and that V-12 had temporarily been paired with B-31 for an afternoon rehearsal and moved to B1. After rehearsal, a teacher had returned V-12’s blue case to its old empty space in B2, while B-31 stayed in B1 because it was for school use only. Both teachers on duty remembered those steps, but the loan card was still frozen at the state before Friday’s repair, and the shared record had only had its cabinet location changed once.",
-        "Zhou Yu opened the shared equipment record. V-12 was still listed in B1, its paired bow was still B-12, and its off-site permission still reflected V-12’s original status. V-12 was already booked for a small off-site performance that afternoon. If she trusted only the card in the blue case, she would go looking for B-12, which was still being repaired. If she relied only on memory from Friday’s rehearsal, she might pack B-31, which was not permitted off-site. On the spare rack she found B-18, currently unassigned to any other violin and permitted to leave the school. After checking its length and hair tension, she placed it beside V-12.",
-        "At 9:22, V-12 with B-18 stood beside five other violin sets outside the classroom. B-31 remained in B1, and B-12 was still under repair. The first group therefore began tuning seven minutes late, and the assistant had to skip one bow-hold exercise. While the children went into class, Zhou Yu changed the blue case card to B-18 and brought the shared record’s location, paired bow, and off-site relationship back into line with the physical set in front of her.",
-        "Before lunch, she and the repair teacher turned Friday’s changes into one continuous record: when B-12 had gone for rehairing, when V-12 had temporarily moved to B1 with B-31 for rehearsal, when it had returned to B2, and why it had been paired with B-18 for Saturday’s off-site performance. When another teacher came to collect the instrument for the afternoon performance, Zhou Yu was teaching in another room. He did not call her. Using V-12’s identity, B2 location, B-18 pairing, and off-site permission, he found the complete set on his own. After the performance, he recorded that V-12 had been returned to B2.",
-        "Before the cabinets were locked that evening, the blue case was settled back in B2. Its loan card still contained only a few lines: “V-12 / Bow B-18 / Cabinet B2 / Permitted for off-site performance.” In the final field, “Last updated,” there was now that day’s date and Zhou Yu’s initials."
+        "The moment Sophie opened the blue violin case, her hand dropped into an empty slot. The violin was there. The bow was gone. Downstairs, the children already had their concert bow ties on. She’d promised them time to play through the opening together before the bus came.",
+        "The tag on the handle said “Violin 7.” The card inside still said “Bow 12.” At the repair desk she learnt that it had been sent away yesterday. The violin teacher passed by and remembered lending bow 31 for last night’s rehearsal. It should still be on the shelf upstairs. Sophie ran up and found number 31 with a red band round it. The band read “For Use at School Only.”",
+        "The red-banded bow had to stay. The teacher helped Sophie find a spare that hadn’t been assigned to another violin and could go off site. The teacher played a couple of notes to check the bow, then handed the violin back to Sophie. By the time Sophie came back down with the case, the assistant was leading the children out to the bus. The girl at the back asked, “Can we try it through when we get there?”",
+        "Back after the concert, Sophie found that the shared list still said “Bow 12” too. With the case in front of her, she updated both places: “Violin 7, blue case, upstairs cupboard. Bow 18, can go off site.” She put her name and the date beside the change. When the old bow came back, the teacher put it on the spare shelf and updated its location in the shared list.",
+        "Before the next concert Sophie was downstairs calling the roll. The new assistant went straight to the cupboard on the list. He checked the seven on the handle and the eighteen on the bow, then took the whole set downstairs. While the children waited for the bus, they played the opening all the way through."
       ],
       "storyParagraphsZh": [
-        "周六早上八点四十分，社区音乐学校临时多来两个孩子，周羽要在九点半前凑出六套二分之一小提琴。琴一把没丢，常驻老师也认得这些旧琴。可她打开B2里的蓝色琴盒时，里面只有V-12和肩托，借用卡还写着“配弓B-12／柜B2／可带出演出”。课程九点半开始，助教原定九点一刻带孩子调弦和练持弓，门外已经排着量手臂。",
-        "周羽先找B-12。维修桌上的纸条写着：周五B-12送去重装马尾，V-12下午排练时临时改配B-31，并搬到B1。排练结束后，有老师把V-12的蓝琴盒送回了原来的B2空位，B-31则留回B1，因为它只供校内练习。两位当班老师都记得这些动作，只是借用卡仍停在周五维修前，共享表只改过一次柜位。",
-        "周羽打开共享器材表：V-12的位置仍是B1，配弓却还是B-12，外借状态则沿用V-12原本可外出的条件。下午还有一场校外小演出预订V-12；如果只信蓝琴盒里的卡，她会去找正在维修的B-12，如果只信周五排练的记忆，又可能把不能外借的B-31装进去。她到备用架找到暂时未配给其他琴、可外借的B-18，试过长度和弓毛张力后放到V-12旁边。",
-        "九点二十二分，V-12配B-18和另外五套琴一起摆到教室门边，B-31仍留在B1，B-12还在维修。第一组孩子因此晚了七分钟开始调弦，助教少做了一轮持弓练习。周羽趁孩子进教室，把蓝琴盒借用卡改成B-18，也把共享表上的位置、配弓和外借关系对回眼前这套实物。",
-        "午休前，她和维修老师把周五的变化补成一条连续记录：B-12何时送修，V-12何时临时到B1配B-31排练，何时回到B2，以及周六为何改配B-18外出演出。下午负责演出的另一位老师来取琴时，周羽正在另一间教室。他没有打电话问她，只按V-12的身份、B2位置、B-18配弓和外借状态找到整套器材；演出归还后，又在记录里确认V-12仍回B2。",
-        "傍晚关柜前，蓝琴盒重新放稳在B2。盒内借用卡仍只有几行字：“V-12／配弓B-18／柜B2／可带出演出”。最下面“最后更新”一栏，多了当天日期和周羽的姓名缩写。"
+        "晓琴一掀开蓝琴盒，手便落到一条空槽里。琴好好地在里头，弓没了。楼下的几个孩子已经戴上演出的领结。她答应过，大伙儿在车来之前还有时间试拉一遍开头。",
+        "琴盒提手上有块牌，刻着“七号琴”。夹在盒里的卡还写着“配十二号弓”。她赶到维修桌，才知道那根弓昨天送修了。带队的小提琴老师正好经过，说昨晚排练给蓝琴盒借了三十一号弓，应该还在楼上的架子上。晓琴跑上去，架上果然有一根系红带的弓，柄上是三十一。带子上印着“只在校内用”。",
+        "她不能带走红带弓。老师帮她找出一根还没配给别的琴、可以带出学校的备用弓。老师用那把琴试拉两下，再把琴交给晓琴。晓琴提着琴下来时，助教已经领孩子们去上车。跑在后头的女孩问：“到了那边，我们还能先试一遍吗？”",
+        "散场回来，晓琴看见共享表里也写着“十二号弓”。她对着琴盒把两处都更新了：“七号琴，蓝盒，二楼柜子。配十八号弓，可带出演出。”这次她还签了名，记下日期。维修的那根送回来后，老师把它收进备用架，在共享表里写明它现在放在哪儿。",
+        "下周又有演出，晓琴在楼下给孩子们点名。新来的助教没去喊她，照共享表打开二楼那个柜子，看看盒把上的“七”，又看看弓柄上的“十八”，整套提了下来。孩子们等车时，拉完了开头那一小段。"
       ],
       "conceptName": "Metadata",
       "conceptNameZh": "元数据",
       "explanationParagraphs": [
-        "Metadata uses stable identity, location, component relationships, events, permissions, and update responsibility so the same resource can be identified, found, assembled, used, and managed over time by different people.",
-        "Metadata is not the resource itself, and more is not always better. If only part of a record is updated, or maintenance stops, the record can gradually drift away from the physical object that still exists."
+        "Metadata is information people use to identify, find and work with a resource. The violin number identifies it. Its location tells someone where to go, and the bow number and lending permission tell them how to get a usable set. Once the equipment changes, a stale card or shared list can send the next teacher in the wrong direction. Keep the few details that matter up to date and someone else can find the set on their own."
       ],
       "explanationParagraphsZh": [
-        "元数据用稳定身份、位置、部件关系、事件、权限和更新责任，使同一资源能被不同人识别、找到、组合、使用并持续管理。",
-        "元数据不是资源本身，也不是越多越好。记录若只更新一部分或停止维护，就会与仍然存在的实物逐渐分离。"
+        "元数据是用来识别、查找和使用资源的信息。琴的编号说明是哪件，柜位说明去哪取，配弓号码和外出权限说明怎样才能拿到合适的一套。实物更换以后，旧卡和共享表仍能让下一位老师走错路。把必要的信息保持一致，下一班就能自己照着找。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "The problem is not that one teacher forgot to change a card or that the equipment room is unmanaged. Friday’s repair simultaneously changed B-12’s status, V-12’s location, B-31’s temporary role, and the combination that could legally be taken off-site that afternoon, while the loan card, shared record, and personal memory each retained only part of those changes. What rules out the idea that “Zhou Yu just needs to remember” is the afternoon teacher’s ability, while Zhou Yu is elsewhere, to retrieve V-12 and B-18 independently from the aligned identity, location, pairing, event, and permission information, then complete the return update.",
-      "overallZh": "问题不是某位老师忘记一张卡，也不是器材室无人管理。周五维修同时改变了B-12状态、V-12位置、B-31临时代用关系和下午外借可用组合，但借用卡、共享表和个人记忆各只保留了其中一部分。真正排除“靠周羽记住就行”的，是下午另一位老师在周羽不在场时，能依据已经对齐的身份、位置、配弓、事件和权限独立取走V-12并完成归还。",
+      "overall": "The violin is still in the blue case, but the bow is gone. With the children waiting for their concert bus, which bow should Sophie look for?",
+      "overallZh": "小提琴还在蓝盒里，琴弓却不见了。孩子们等车去演出，晓琴沿着几条旧记录找的是哪一根？",
       "module": {
-        "intro": "Whether another teacher can collect the right instrument depends on its identity, location, bow pairing, repair history, and permission records still pointing to the physical set in front of them.",
-        "diagramTitle": "How metadata keeps the same resource usable across people and tasks",
+        "intro": "A person using the shared list needs to identify both pieces, find them and know whether they can take them to the concert.",
+        "diagramTitle": "A lending record that someone else can use",
         "diagramSteps": [
-          "Use a stable identity to identify the specific resource",
-          "Record relationships among location, components, and permissions",
-          "Update maintenance, movement, and temporary substitution as events",
-          "Let different people complete different tasks from the same relationships",
-          "Record update responsibility so later changes remain traceable"
+          "Identify the violin",
+          "Compare the old record to what is there",
+          "Check the part and its lending condition",
+          "Update the card and the shared list",
+          "Let the next user put the record to work"
         ],
         "diagramStepNotes": [
-          "The V-12 identifier keeps the blue case, shared record, and physical violin tied to the same instrument.",
-          "B-12 under repair, B-31 for school use only, B-18 permitted off-site, and B1/B2 each represent different relationships that an old single card cannot replace.",
-          "V-12’s temporary move to B1 with B-31 for Friday rehearsal and later return to B2 show how one maintenance episode can alter several related facts at once.",
-          "The afternoon teacher finds V-12 with B-18 and checks the off-site permission without Zhou Yu present, showing that shared records—not personal memory—support use across shifts.",
-          "Confirming B2 on return and leaving an update date and initials gives the next person a way to judge whether the record still matches the physical equipment."
+          "The seven on the handle gives staff a shared way to refer to the violin.",
+          "The card still points to bow twelve, which has been sent for repair.",
+          "Bow thirty-one must stay at school. The teacher checks bow eighteen, which can go off site.",
+          "Both records have the new bow number, cupboard, lending condition, date and updater.",
+          "The new assistant checks the numbers and finds the complete set without asking Sophie."
         ],
         "mapping": [
-          "V-12 → stable resource identity.",
-          "B1/B2 and B-12, B-31, B-18 → location and component relationships.",
-          "Friday repair, temporary rehearsal pairing, and Saturday reassignment → the event chain that changes resource relationships.",
-          "“School use only” and “permitted for off-site performance” → usage permissions.",
-          "Update date and initials → maintenance responsibility and traceability."
+          "The seven on the handle → which item this is.",
+          "Bow number and permission to take it away → relationship and terms of use."
         ],
-        "boundary": "Metadata is not the violin, bow, or repair itself, and clearer labels, more fields, or new software do not automatically solve the problem. Structured information is useful only when it is designed for specific identification, location, relationship, permission, and management tasks and kept in sync as objects change. Outdated, missing, or mutually inconsistent records can mislead just as easily. The school, people, and equipment in this story are fictional.",
-        "reflection": "If all the teachers remembered what happened on Friday and none of the three bows was lost, why could the afternoon teacher reliably collect V-12 only after the identity, location, event, and permission information had been realigned?"
+        "boundary": "Record the details that are useful for the job. A detailed record can still be out of date, so check it against the object and current lending rules when needed.",
+        "reflection": "An events group shares two identical-looking speakers. Only one has a battery for outdoor use. What information would the next borrower need?"
       },
       "moduleZh": {
-        "intro": "同一把琴能不能被另一位老师准确取走，取决于编号、位置、配弓、维修与权限记录是否仍指向眼前实物。",
-        "diagramTitle": "元数据怎样让同一资源跨人员、跨任务保持可用",
+        "intro": "拿琴的人只带着一行共享记录，必须能凭它辨认两件实物、到对的地方取，并知道能不能带走。",
+        "diagramTitle": "一条能用的借用记录",
         "diagramSteps": [
-          "用稳定身份识别具体资源",
-          "记录位置、部件和权限之间的关系",
-          "把维修、移动和临时代用作为事件更新",
-          "让不同人员据同一关系完成不同任务",
-          "记录更新责任，使资源变化继续可追查"
+          "认出目标是哪把琴",
+          "对照旧记录和现状",
+          "核对配件和使用条件",
+          "同步更新两处记录",
+          "由下一位使用者验证"
         ],
         "diagramStepNotes": [
-          "V-12编号使蓝琴盒、共享表和实物始终指向同一把琴。",
-          "B-12送修、B-31仅校内、B-18可外借以及B1/B2位置分别承担不同关系，不能由一张旧卡代替。",
-          "周五V-12临时到B1配B-31排练后又回B2，说明一次维护事件可以同时改变多项关联。",
-          "下午老师在周羽不在场时依记录找到V-12与B-18并核对外借状态，说明共同记录而非个人记忆支撑使用。",
-          "归还后确认B2并留下最后更新日期和姓名缩写，使下一班人员能判断记录是否仍贴近实物。"
+          "提手上的七号让几个人都能指向同一把小提琴。",
+          "卡仍指向十二号弓，维修桌已经送出那根。",
+          "三十一号只供校内，十八号经老师试过且可以外借。",
+          "卡和共享表都记新弓号、柜位、权限、日期和修改人。",
+          "新助教自己照表核对号码并拿到整套琴。"
         ],
         "mapping": [
-          "V-12 → 稳定的资源身份。",
-          "B1／B2与B-12、B-31、B-18 → 位置和部件关系。",
-          "周五送修、临时排练与周六改配 → 资源关系变化的事件链。",
-          "“仅校内练习”与“可带出演出” → 使用权限。",
-          "最后更新日期和姓名缩写 → 维护责任与可追查性。"
+          "提手上的七号 → 资源身份。",
+          "弓号和能外借的条件 → 配件关系与使用权限。"
         ],
-        "boundary": "元数据不是小提琴、琴弓或维修本身，也不是贴清楚标签、增加字段或换软件就能自动解决。只有为具体识别、定位、关联、权限和管理任务设计，并在对象变化时共同维护的结构化信息才有作用；过时、遗漏或彼此不同步的记录同样会误导。本故事中的学校、人员和器材均为虚构。",
-        "reflection": "为什么周五所有老师都记得发生过什么、三支弓也都没有丢，下午那位老师仍只有在身份、位置、事件和权限被重新对齐后，才能在周羽不在场时可靠取走V-12？"
+        "boundary": "字段按实际使用需要选。一条写得详细却已经过时的记录，仍然需要与实物和实际权限核对。",
+        "reflection": "活动小组共用两只外观相同的音箱，只有一只带户外电池。下一位借用者需要查哪些信息？"
       },
       "references": [
         {
@@ -1019,93 +967,83 @@
       "fieldCode": "0322",
       "fieldTitle": "Library information and archival studies",
       "fieldTitleZh": "图书馆、信息与档案研究",
-      "title": "No Full Name in the Childcare Corner",
+      "title": "The Name Missing from the Children’s Room",
       "titleZh": "托儿角里没有全名",
-      "summary": "The exhibition panel goes to print the next day, but the woman holding the keys in two photographs has no full name. Qin Yue follows the keys, and every new trace illuminates only part of her role.",
-      "summaryZh": "展板第二天就要送印，照片里拿钥匙的女人却没有全名。秦悦沿着那串钥匙查下去，找到的每条线索都只照亮她的一部分。",
+      "summary": "All three night-school teachers are named in full. The woman buttoning a child’s coat in the photograph is harder to introduce in the recording.",
+      "summaryZh": "夜校的三位老师都有全名。照片里那个人蹲在门口替孩子系外套，录音稿却不知道该怎么叫她。",
       "storyParagraphs": [
-        "On Thursday afternoon, the community archive was due to send its “1998 Workers’ Evening School” exhibition panel to print the next day. At the edge of one classroom photograph, Qin Yue noticed a woman fastening the coats of two children. In another, the same woman held a ring of small-room keys. The course register listed 28 learners and 3 teachers, while the draft panel said only, “The evening school provided childcare for learners with children.” Qin Yue placed the photographs beside the panel and tried to find out, before printing, who had been opening that room.",
-        "She first checked the original registration forms. They had fields only for learner name, course, attendance, and teacher. The expense ledger repeatedly listed milk, crayons, and folding mats, but no caregiver wages. Qin Yue had tentatively written “childcare provided by evening-school staff” on the panel, then circled the word “staff” after reading the two records. In an older file she found a destruction list: the childcare corner’s children’s sign-in sheets had been destroyed a year after the course under a privacy rule. The list showed that those sheets mainly recorded children’s names, family phone numbers, and pickup contacts; they did not have a stable field for the caregiver’s full name. Even if the sheets had survived, they might not have supplied the name she wanted.",
-        "She then checked the accession list. When the archive received the evening-school materials, it kept the course registers, teachers’ lesson plans, photographs, and financial records. Several photographs had arrived without original captions and were catalogued together as “evening-school classroom and break scenes.” No one had deliberately erased the childcare corner; the teaching register, expense records, privacy disposal, and accession choices had each served different practical purposes. Qin Yue changed the panel to “the evening school had a childcare corner,” but the name space stayed blank. The keys in the photograph became the only thing she could still follow.",
-        "That afternoon, a retired learner came in to donate her completion certificate. She recognized the photograph at once. ‘That’s Sister Xiaoqin.’ Qin Yue typed ‘Sister Xiaoqin’ into the caption, then asked for a full name. The woman remembered that she often opened the childcare corner before 19:00 and sometimes held children for learners who arrived late, but she was not sure whether Sister Xiaoqin was a learner’s relative, a temporary factory worker, or someone from the neighborhood. She could not say that she had seen her every evening. Qin Yue deleted the name she had just typed and moved it to the margin: ‘Oral name; identity unconfirmed.’ The name still gave her a new search term.",
-        "Near closing time, she found two entries in a duty-and-repair notebook: “18:55 childcare-room key handed to Sister Xiaoqin” and “21:10 key returned to front desk.” The entries finally connected the name to the keys in the photographs. They were enough for Qin Yue to write, more cautiously, that “someone known as ‘Sister Xiaoqin’ took part in opening and closing the childcare corner,” but they still gave no surname, age, employment relationship, or proof that she came every day. Qin Yue deleted the last sentence on the panel that claimed too much and replaced it with: “Surviving records show that the childcare corner operated over time; the caregiver’s name and status are incompletely recorded in the archive.”",
-        "The next morning, during the final proof before printing, Qin Yue enlarged the photograph until the ring of keys was clearly visible. She did not add a full name to the woman. The footnote listed the course register, the privacy destruction list, the accession record, the duty-and-repair notebook, and the retired learner’s oral account. The final line of the panel still read: “Sister Xiaoqin — full name unconfirmed.”"
+        "“What was her name?” The sound engineer paused the recording. June was making a recording for an exhibition about the old night school. She’d just read out three teachers’ full names. The next line said “She opened the room every evening and watched the students’ children.” She slid over a photograph from the archive. A woman was crouching in the doorway of the children’s room, buttoning a child’s coat.",
+        "A former student came in that afternoon to record her memories. June showed her the photograph. The woman leaned over for a closer look. “The one crouching down? That’s Miss May. I came to class after work and my boy waited in there. On the first night he wouldn’t go in. Miss May handed him a green crayon. When I came back after class he’d filled the page with grass.” June asked for her full name. The woman shook her head. “That’s what we all called her. I don’t know if she got paid.”",
+        "While the former student was in the booth, June opened the old books again. The class register gave the names of the students and teachers. There was no space to write who looked after the children. The accounts listed crayons, milk and mats, each with a room beside it. They didn’t name anyone in the room. In the front desk’s key book she found one entry for a Tuesday evening: “Gave key to children’s room to Miss May.” On the surrounding pages the returns column listed times with no names. June crossed out “opened every evening” in her recording notes.",
+        "The engineer called June back to the microphone. “Shall we let her tell it?” He held the pointer over “every evening” in the old script. June played the woman what she’d recorded and asked if they could use it. When she got to the green crayon, the woman laughed. “Leave that bit in.”",
+        "When the exhibition opened, June heard her own voice read out the third teacher’s full name. Later in the recording she said, “A former student remembers her as Miss May. We haven’t found her full name in the records here.” Two seconds went by. In the headphones came the mother’s voice: “He wouldn’t go in, so Miss May handed him a green crayon. When I came back, the page was all grass…”"
       ],
       "storyParagraphsZh": [
-        "周四下午，社区档案馆第二天就要把“1998工人夜校”展板送去印刷。秦悦在一张课堂照片边缘看到一位女性替两个孩子系外套，另一张里她手上挂着一串小房间钥匙。课程名册列着28名学员和3名教师，展板草稿却只写“夜校为有孩子的学员提供照看”。秦悦把照片放到展板旁边，想在送印前弄清这个开门的人是谁。",
-        "她先翻原始登记表，只有学员姓名、课程、出勤和授课教师几栏；经费本连续记着牛奶、蜡笔和折叠垫，却没有照看者工资。秦悦原本在展板上试写“由夜校工作人员照看”，看完两本册子又把“工作人员”圈掉。旧文件里还有一张销毁清单：托儿角儿童签到纸一年后按隐私要求销毁。清单说明那些纸主要记孩子姓名、家庭电话和接送人，未设置固定的“照看者全名”栏，因此即使纸还在，也未必能替她补出名字。",
-        "她又翻入藏清单。档案馆当年接收夜校材料时保留了课程名册、教师教案、照片和财务凭证；几张照片没有原始说明，目录便统一写成“夜校课堂与休息场景”。没有谁专门把托儿角删掉，只是教学名册、经费记录、隐私处置和入藏选择各自服务不同目的。秦悦把展板改成“夜校设有托儿角”，名字那一格仍空着，照片里的钥匙成了她下一步唯一能继续追的东西。",
-        "下午，一位退休学员来送自己的结业证。她一眼认出照片：“这是小琴姐。”秦悦把“小琴姐”打进照片说明，接着追问全名。老人只记得她常在十九点前开托儿角，有时替迟到的学员抱孩子，却不确定她是学员家属、厂里临时工还是附近居民，也不能保证自己每晚都见到她。秦悦删掉刚打出的称呼，移到边栏写成：“口述称呼；身份未确认。”这个称呼却给了她新的检索词。",
-        "临近下班，她在值班维修本里找到两条记录：“18:55托儿角钥匙交小琴姐”“21:10钥匙归前台”。两条记录和照片里的钥匙终于扣在一起，足以让她更谨慎地写“有人以‘小琴姐’这一称呼参与托儿角开关门”，却仍没有姓氏、年龄、工作关系，也不能证明她每天都来。秦悦删掉展板上最后一个过强的句子，改成：“现存记录显示托儿角长期运作；照看者的姓名与身份在馆藏中记录不完整。”",
-        "第二天早上，送印前最后一次校样，秦悦把照片放大到能看清那串钥匙，没有给女性补上姓名。脚注列着课程名册、隐私销毁清单、入藏记录、维修本和退休学员口述。展板最下面仍留着一行：“‘小琴姐’——全名未确认。”"
+        "“她叫什么？”录音师按下暂停。秦悦正给老夜校做一段展览录音，刚念完三位老师的全名。录音稿下一行写着“她每天开门，替学员照看孩子”。她把从档案馆借来的照片推过去。里头那个人蹲在托儿角门口，替一个孩子系外套。",
+        "午后有位当年的学员来录回忆。秦悦把照片给她看。她低头找了找：“蹲着那个是小琴姐。我下班来上课，孩子就在这儿等我。第一晚他不肯进门，小琴姐递了支绿蜡笔给他。我上完课回来，纸上画了满满一片草。”秦悦问她全名。她摇摇头：“都这么叫她。我也不知道她是不是领工资。”",
+        "等学员进了录音间，秦悦重新摊开那几本旧册子。课程名册把上课的人和教师写得清楚，表上没有一处要写谁看孩子。经费簿里有蜡笔、牛奶、软垫，买给哪个房间都看得见，谁在房间里却看不出来。她又找到前台钥匙本。一个周二的傍晚，有人写下“托儿角钥匙给小琴姐”。前后几页，归还那一栏只记了时间。她把录音提纲上的“每晚开门”划掉。",
+        "录音师把秦悦请回话筒前。“要不让那位妈妈讲这一段？”他把鼠标停在旧稿的“她每天开门”上。秦悦请学员听了一遍刚录下的话，问她愿不愿意把这一段放进去。学员听到绿色蜡笔时笑了：“就用这句吧。”",
+        "展览开了。秦悦听见自己的声音念出第三位老师的全名。再往后，她只说：“有人记得她叫小琴姐。馆里现有的记录还没有查到她的全名。”隔了两秒，耳机里是那位妈妈的声音：“他不肯进门，小琴姐就递了支绿蜡笔给他。我回来一看，纸上全是草……”"
       ],
       "conceptName": "Archival silence",
       "conceptNameZh": "档案沉默",
       "explanationParagraphs": [
-        "Archival silence can emerge gradually across record creation, administrative purpose, privacy decisions, selection for preservation, description, and later narration, leaving some experiences visible only in fragments.",
-        "Indirect evidence and reading against the grain can clarify how a silence formed, but they cannot restore an absence into a complete and certain life. Unknowns and evidentiary limits should remain explicit in the final account."
+        "An archival silence makes some people and experiences hard to see in the records that remain. The school register served teaching and the accounts tracked spending. Neither had a regular place for the name of the person who watched the children. An interview and one entry in a key book add something to what the photograph can tell us. The exhibition shares the name someone remembers and leaves the full name open."
       ],
       "explanationParagraphsZh": [
-        "档案沉默会在记录产生、管理用途、隐私处置、选择保存、描述和后来叙述等环节逐渐形成，使某些经验只留下侧面痕迹。",
-        "旁证和逆向阅读可以帮助理解沉默怎样形成，却不能把缺席恢复成完整、确定的人生。未知与证据边界仍应明确留在最终说明里。"
+        "档案沉默是有些人和经历很难从留下的记录里看到。课程表格为教学登记，账本为开销报账，托儿角照看者的名字没有固定地方写。口述和钥匙本给照片多添了一条线索，但一次领钥匙和一位学员的回忆只说明各自能证实的事。展览把记得的称呼和找不到的全名都说出来。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "This is not a single gap caused by the destruction of one crucial list. The teaching register was designed around learners and teachers; the expense ledger had no reason to maintain a stable name for unpaid childcare work; the children’s sign-in sheets served pickup and contact purposes and, even if preserved, may not have recorded a caregiver’s full name; the photographs later lost their original captions during accession. The retired learner’s name “Sister Xiaoqin” and the 18:55 and 21:10 key records expand what can be said, but still cannot establish that she came every day, define her status, or recover her complete name.",
-      "overallZh": "这不是一张被销毁的关键名单造成的单点空缺。教学登记表本就只记录学员和教师，经费本不需要为无薪照看劳动留下稳定姓名，儿童签到主要服务接送与联系方式，即使未销毁也未必记录照看者全名；照片入藏时又失去原说明。退休学员的称呼和18:55、21:10钥匙记录能扩大可说范围，却仍不能确定“小琴姐”每天都来、她的身份或完整姓名。",
+      "overall": "All three night-school teachers are named in full. The woman buttoning a child’s coat in the photograph is harder to introduce in the recording.",
+      "overallZh": "夜校的三位老师都有全名。照片里那个人蹲在门口替孩子系外套，录音稿却不知道该怎么叫她。",
       "module": {
-        "intro": "Archival silence can accumulate through form design, disposal, accession, and description. Indirect evidence can expand what may be said, but it cannot turn the unknown into certainty.",
-        "diagramTitle": "How archival silence can accumulate across several stages of recording and preservation",
+        "intro": "There can be traces of someone’s work in several places, while the line that would name them is missing.",
+        "diagramTitle": "Follow a missing name through ordinary records",
         "diagramSteps": [
-          "Record forms make some roles visible according to a specific task",
-          "Different administrative purposes leave different partial traces",
-          "Privacy and preservation decisions remove some traces",
-          "Accession choices and later description reshape visibility again",
-          "Indirect evidence expands what can be said while leaving some facts unresolved"
+          "Notice who is easier to name",
+          "Look at what the forms were for",
+          "Listen to a person who was there",
+          "Check one detail in the key book",
+          "Let visitors hear both the evidence and the gap"
         ],
         "diagramStepNotes": [
-          "The course register lists only 28 learners and 3 teachers, so the childcare worker never had a fixed name field at the point of record creation.",
-          "The expense ledger records supplies rather than an unpaid caregiver; the children’s sign-in sheets served pickup and family-contact purposes and did not stably record a caregiver’s full name.",
-          "The children’s sign-in sheets were destroyed for privacy, reducing possible side evidence but not eliminating a single decisive list that would have solved everything.",
-          "The photographs arrived without original captions and were catalogued broadly as classroom and break scenes, making the keys and childcare work less visible.",
-          "The retired learner’s “Sister Xiaoqin” and the 18:55 and 21:10 key entries confirm limited participation but cannot establish daily attendance, employment status, or a full name."
+          "The recording can give all three teachers’ names, but it has no full name for the woman in the doorway.",
+          "The register tracks classes. The accounts track purchases. Each leaves a different kind of trace.",
+          "A former student remembers Miss May giving her son a green crayon.",
+          "One dated key entry uses the same name and shows a single handover.",
+          "The student tells the part she remembers, and the recording leaves the missing full name open."
         ],
         "mapping": [
-          "The register of 28 learners and 3 teachers → the visibility boundaries set by the original teaching records.",
-          "The purpose and privacy destruction of the children’s sign-in sheets → a trace that was limited even before it disappeared.",
-          "Uncaptioned photographs and accession description → later loss of visibility through selection and description.",
-          "The 18:55 and 21:10 key entries → indirect evidence of some of Sister Xiaoqin’s activity.",
-          "“Full name unconfirmed” → the specific unresolved point that remains even after new evidence appears."
+          "School register and accounts → everyday paperwork records only some parts of an activity.",
+          "Interview and key entry → separate traces that let us make a limited connection."
         ],
-        "boundary": "Archival silence does not have to come from malicious deletion. It may arise from form design, financial purpose, privacy, self-protection, resource limits, damage, accession choices, or later cataloguing. Finding side evidence, more elderly witnesses, or an old list does not automatically restore a complete truth; such materials can only expand, narrow, or redefine what the surviving evidence supports. The evening school, people, and archive in this story are fictional.",
-        "reflection": "Why might the children’s sign-in sheets still have failed to identify Sister Xiaoqin even if they had never been destroyed, while the retired learner and the two key entries make her more visible without recovering her full identity?"
+        "boundary": "A gap can arise while records are made, kept, or shared. An absence in paperwork leaves open what happened. A few new clues cannot establish a full biography.",
+        "reflection": "A community sports archive names the coaches and keeps receipts for shoes. It never names the people who brought children to practice. What are the first two questions you would ask?"
       },
       "moduleZh": {
-        "intro": "档案沉默会在表格设计、处置、入藏和描述中逐层形成。旁证能扩大可说范围，却不能把未知改成确定。",
-        "diagramTitle": "档案沉默怎样在多个记录与保存环节中逐步形成",
+        "intro": "有些人做的事件件有痕迹，档案里却没留下能叫出他们名字的那一行。",
+        "diagramTitle": "从缺掉的名字追到日常记录",
         "diagramSteps": [
-          "记录表格先按特定任务决定可见角色",
-          "不同管理用途留下不同侧面的痕迹",
-          "隐私和保存决定使部分痕迹不再存在",
-          "入藏选择与后续描述再次改变可见性",
-          "旁证扩大可说范围，但仍保留无法确认处"
+          "发现档案里谁更容易叫出名字",
+          "看当年的表格记什么",
+          "听一段亲历者的记忆",
+          "用钥匙本核对一处细节",
+          "让已知和仍未知的都能听见"
         ],
         "diagramStepNotes": [
-          "课程名册只列28名学员和3名教师，托儿照看者从记录产生阶段就没有固定姓名栏。",
-          "经费本记录物资而非无薪照看者；儿童签到服务孩子接送与家庭联系方式，也未稳定设置照看者全名字段。",
-          "儿童签到因隐私要求被销毁，减少了可能的侧面线索，但并非一张足以解决全部问题的关键名单。",
-          "入藏时照片缺少原说明并被统一描述为课堂与休息场景，使钥匙和托儿劳动进一步不易被识别。",
-          "“小琴姐”口述与18:55、21:10钥匙记录能确认部分参与，却不能证明每天出现、工作身份或完整姓名。"
+          "录音念得出三位教师的全名，照看者还没有名字可以念。",
+          "名册围绕上课，账簿围绕采购，各自留下不同痕迹。",
+          "一位学员记得小琴姐递给孩子一支绿蜡笔。",
+          "一条交钥匙的记录也有这个称呼，只能确认一次。",
+          "录音让学员谈自己亲历的事，保留全名目前未查到的状态。"
         ],
         "mapping": [
-          "28名学员与3名教师的名册 → 教学记录最初划定的可见范围。",
-          "儿童签到的用途与隐私销毁 → 一条可能存在却本身有限的痕迹链。",
-          "无说明照片与入藏描述 → 后续选择和描述造成的可见性损失。",
-          "18:55与21:10钥匙记录 → 对“小琴姐”部分活动的旁证。",
-          "“全名未确认” → 新证据增加后仍保留的具体未决处。"
+          "有课程名册和经费账 → 记录用途决定哪些事有人专门写下来。",
+          "学员的口述、一次交钥匙 → 从旁证恢复有限联系。"
         ],
-        "boundary": "档案沉默不必来自恶意删除，也可能源于表格目的、财务用途、隐私、自我保护、资源限制、毁损、入藏选择或后来编目。找到旁证、更多老人证词或一份旧清单，也不自动恢复完整真相；这些材料只能扩大、缩小或重新界定可支持的叙述。本故事中的夜校、人物与档案均为虚构。",
-        "reflection": "为什么儿童签到即使当年没有被销毁也未必能解决“小琴姐”是谁，而退休学员和两条钥匙记录虽然让她更可见，却仍不足以补出完整身份？"
+        "boundary": "档案的缺漏可以在记录、保存或公开等不同阶段形成。没有记录不等于事情未发生；旁证也不能推出一段未被证实的生活史。",
+        "reflection": "社区球场的档案有教练姓名和购买球鞋的小票，却没人登记每天把孩子送来的人。你会先问哪两个问题？"
       },
       "references": [
         {
@@ -1161,91 +1099,81 @@
       "fieldCode": "0411",
       "fieldTitle": "Accounting and taxation",
       "fieldTitleZh": "会计与税务",
-      "title": "The Twelve Thousand That Arrived",
-      "titleZh": "到账的一万二",
-      "summary": "The bonus pool must be confirmed before four o’clock, and Cen Ning’s course place expires at 16:15. A newly arrived equipment loan makes Luo Ning want to send the provisionally completed bonus sheet early.",
-      "summaryZh": "四点前要确认奖金，16:15课程名额就到期；刚到账的设备贷款，让罗宁想把暂填的奖金表提前发出去。",
+      "title": "The Envelope by the Baking Trays",
+      "titleZh": "烤盘上的信封",
+      "summary": "An extra €600 appears in the bakery’s account. Nina reaches for a bonus envelope. Her sister opens the loan agreement and writes two lines.",
+      "summaryZh": "银行里多了六百欧元，苏宁拿出奖金信封。妹妹翻开合同，在同一笔进账下记了两行。",
       "storyParagraphs": [
-        "On Thursday morning, Luo Ning had to send the monthly bonus pool to the payroll agent before four o’clock. The studio accrued bonuses at 20% of the month’s operating profit, and before payment it also checked how much cash was in the bank. The bonus sheet already carried a provisional €2,400, but the operating books had not yet been closed. Just then, a €12,000 equipment loan arrived, and Luo Ning felt the payment-capacity check had effectively been cleared, so he wanted to send the sheet early. Glassworker Cen Ning was waiting for news: her place on a weekend professional course could be held only until 16:15, and without a confirmed bonus figure she could not decide whether to enroll.",
-        "Xu Wen took the sheet but did not sign it. She placed the loan agreement beside the bank statement and entered two accounts on the same voucher: debit Cash €12,000 and credit Loan Payable €12,000, then posted both to the general ledger. When Luo Ning received the account details, the €12,000 bank inflow was already matched by an equal loan balance. The money could still be used for payments, but the bank statement alone could not confirm the bonus amount. He messaged Cen Ning and promised a final answer before four.",
-        "At noon, the new kiln arrived under the contract, and the supplier collected €8,000. Xu Wen posted the invoice to the Equipment and Cash accounts: Equipment increased by €8,000 and Cash decreased by €8,000. Taken together, the two transactions left bank cash €4,000 higher, the studio with a new kiln worth €8,000, and a €12,000 loan liability still outstanding; looking only at these two transactions, equity had not increased.",
-        "After the supplier left, Luo Ning pulled back the bonus sheet he had been about to send and returned the €2,400 to the pending-verification column. Cen Ning came back after lunch to ask again; the course had just sent a payment reminder, and she was worried that a transfer after four might be too late. Luo Ning reread the registration email with her. The deadline for submitting the payment receipt was still 16:15. He asked Xu Wen to call him as soon as the operating books were closed, put his phone beside the keyboard, and did not send the temporary sheet to the payroll agent.",
-        "At 15:30, Xu Wen called Luo Ning over to the screen to review the two vouchers. The loan carried €12,000 on each side, and the kiln purchase €8,000 on each side; the corresponding accounts had been posted, and the contract and invoice were attached. Luo Ning multiplied the now-closed monthly operating profit by 20%, entered the result into the bonus pool, and then checked whether the bank balance could cover the payment. The new kiln was still standing in the middle of the studio, and the loan balance was still on the books. He signed this verified bonus sheet, not the morning’s provisional €2,400 reserve.",
-        "Before four o’clock, Luo Ning sent the final bonus figure to the payroll agent and confirmed it with Cen Ning. She completed her course enrollment before 16:15. The draft bonus sheet still showed the crossed-out note “€2,400 provisional reserve,” the new kiln was already powered on, and the €4,000 net increase in bank cash created by the two transactions was still there."
+        "Hannah had just put the last two pieces of dough on the tray when the oven light went out. Nina flicked the switch twice. It stayed dark. Hannah had the eleven o’clock bus to catch with her daughter. She pointed to the two rolls she’d bought. “Can we pick them up after the circus?”",
+        "Nina said the new oven would be there by noon. She opened the shop’s bank account. Yesterday’s card takings usually came through the next day. Now there was a €600 deposit on the screen. She took it for the card payment. She’d promised Hannah an extra €50 if last night’s batch sold well, so she pulled an envelope out from under the stack of paper bags.",
+        "Her sister called to her from the doorway and spread the loan agreement on the counter. Nina tapped on the deposit. It had come from the bank. Her sister wrote two lines under the same entry. The shop had €600 more in the bank and owed the bank €600. Nina glanced at the date of the first payment and took the empty envelope away from the tray.",
+        "The new oven came and Nina paid €400. Her sister recorded another pair of changes. There was €400 less in the bank and €400 more in equipment. Nina pushed on the oven door. There was still €200 more in the account than before the loan came in, as well as a new oven in the shop. Her sister slipped the invoice into the ledger. The loan entry still showed €600.",
+        "Hannah came back that afternoon. Her daughter was still wearing her paper circus hat. Nina handed over the warm rolls. “You’ll get your usual pay for today. What came in this morning was the oven loan. I’ll check last night’s till receipts to see what we sold, then work out the extra.” Hannah folded the top of the bag down twice and gave it to her daughter to carry."
       ],
       "storyParagraphsZh": [
-        "周四上午，罗宁要在下午四点前把月度奖金池报给工资代理。工作室按当月经营利润的20%计提奖金，付款前还要核对银行里有多少钱。奖金表上已经暂列了2,400欧元，但经营账尚未关完；恰好12,000欧元设备贷款到账，罗宁觉得支付这一关已经过了，想把表先发出去。玻璃师岑宁在等消息，她周末专业课程的名额只能保留到16:15，迟迟拿不到奖金数字，就没法决定是否报名。",
-        "许雯接过表，没有先签字。她把贷款合同夹到银行流水旁，在同一张凭证里填上两个账户：现金借方12,000，贷款应付款贷方12,000，再将它们分别过入总账。罗宁拿到账户明细时，入账的12,000旁边已有一笔等额贷款余额。那笔钱仍可用于付款，但他还不能凭这张流水确认奖金数额。他给岑宁回了消息，约好四点前给她最终答复。",
-        "中午，新窑按合同送到，供应商收走8,000欧元。许雯把发票过账到设备和现金两个账户：设备增加8,000，现金减少8,000。两笔交易合在一起后，银行现金净增加4,000，工作室多了一台8,000欧元的新窑，同时仍有12,000欧元贷款负债；仅看这两笔，权益没有因此增加。",
-        "供应商离开后，罗宁撤下准备发出的奖金表，把2,400重新留在待核实栏。午休后岑宁又来问了一次；课程那边刚发来付款提醒，她担心四点以后转账来不及。罗宁和她重看报名邮件，16:15前提交付款回执的时限还在。他请许雯关好经营账就先叫他，把电话放在键盘边，没有再把临时表交给工资代理。",
-        "下午三点半，许雯叫罗宁到屏幕前核对两张凭证。贷款的借贷各为12,000，窑款的借贷各为8,000；对应账户已经过账，合同和发票也分别钉好。他把已关账的当月经营利润乘以20%，重新填进奖金池，再查银行余款能否支付。新窑还在工作室中央，贷款余额也仍在账上；他签下的是这张核对后的奖金表，而不是上午那张2,400的临时预留。",
-        "四点前，罗宁把最终奖金数字发给工资代理，也给岑宁发了确认消息。她在16:15前完成了课程报名。奖金表的草稿还留着被划掉的“2,400预留”，新窑已经通电；银行账户里，由这两笔交易形成的4,000欧元净现金增加也仍然在。"
+        "晓苒刚把最后两块面团摆上烤盘，炉灯就灭了。苏宁拨了两下开关，还是没亮。晓苒得赶十一点那班车，带女儿去看马戏。她指了指自己买的那两块面包：“散场以后来拿，赶得上吗？”",
+        "苏宁说新炉子中午就到。她打开店里的银行账户。昨晚刷卡卖的面包，照例要等到今天才结算。屏幕上多了一笔六百欧元的进账，她以为就是这笔。她答应过晓苒，昨晚那批卖得好就多给五十欧元，便从一摞纸袋下面抽出一只信封。",
+        "妹妹在门口叫住她，把贷款合同摊在烤台上。苏宁再点开那笔进账，转款人是银行。妹妹把两行记在同一笔下面。一行写店的银行存款多了六百，另一行写店欠银行六百。苏宁扫了眼首期还款日，把空信封从烤盘边拿了下来。",
+        "新炉子到了，苏宁付了四百欧元。妹妹又把同一笔生意记了两处：存款少四百，设备多四百。苏宁按了按炉门。现在账上的钱比贷款到账前多两百，店里也添了个炉子。妹妹把炉款单据夹进账本，贷款那行仍写着六百。",
+        "下午晓苒回来时，女儿还戴着马戏团的纸帽。苏宁把刚出炉的面包递过去。“今天工钱照算。早上到账的是炉子贷款。昨晚卖了多少，我得去翻收银小票，再算奖金。”晓苒捏着纸袋两边，往下折了两道，交给女儿抱着。"
       ],
       "conceptName": "Double-entry bookkeeping",
       "conceptNameZh": "复式记账",
       "explanationParagraphs": [
-        "Double-entry bookkeeping makes the same transaction affect at least two accounts and records equal debits and credits, preserving Assets = Liabilities + Equity. Debit and credit are account positions; they do not simply mean receipt, payment, plus, or minus.",
-        "A €12,000 loan increases both cash and liabilities; an €8,000 kiln purchase increases equipment and reduces cash. Together, cash rises by €4,000, assets by €12,000, liabilities by €12,000, and equity is unchanged by these two transactions. A balanced entry still does not prove that the transaction is real."
+        "Double-entry bookkeeping records a transaction in at least two accounts. The debit and credit totals for that transaction are equal. The loan adds €600 to the shop’s bank balance and €600 to its debt. Buying the oven adds €400 in equipment and takes €400 out of the bank. Together, the two transactions leave the shop with €200 more in cash, a new oven and a €600 debt. Neither transaction adds to sales revenue."
       ],
       "explanationParagraphsZh": [
-        "复式记账让同一交易至少影响两个账户，并以相等借方与贷方记录，使资产＝负债＋权益保持对应。借方、贷方是账户位置，不等于收款、付款或正负号。",
-        "贷款12,000使现金与负债同增；买窑8,000使设备增加、现金减少。两笔合计现金净增4,000、资产净增12,000、负债增12,000，权益不因这两笔改变。平衡本身仍不保证交易真实。"
+        "复式记账用一组借贷记录同一笔交易，涉及至少两个账户，借方合计等于贷方合计。贷款到账时，银行存款和贷款负债各增六百欧元。买烤炉时，设备增四百欧元，银行存款减四百欧元。两笔合起来，现金多了两百，还有新炉子和六百欧元的债务。这两笔都没增加销售收入。"
       ],
-      "overall": "A loan receipt and an equipment purchase change cash, assets, and liabilities at the same time. Looking at the corresponding accounts together makes it possible to distinguish how much money is in the bank, how much the studio owes, and which changes come from operating performance.",
-      "overallZh": "贷款到账、设备购入，会同时改变现金、资产和负债。把一项交易的对应账户一起看，才能分清银行里有多少钱、工作室欠多少钱，以及哪些变化来自经营成果。",
+      "overall": "An extra €600 appears in the bakery’s account. Nina reaches for a bonus envelope. Her sister opens the loan agreement and writes two lines.",
+      "overallZh": "银行里多了六百欧元，苏宁拿出奖金信封。妹妹翻开合同，在同一笔进账下记了两行。",
       "module": {
-        "intro": "Double-entry bookkeeping places one economic event into linked accounts at the same time, so changes in cash, resources, and sources of funding do not become disconnected numbers.",
-        "diagramTitle": "How two transactions keep debits equal to credits and preserve the accounting equation",
+        "intro": "Find out where the money came from, then look at what else the same transaction changed.",
+        "diagramTitle": "What the €600 changed in the books",
         "diagramSteps": [
-          "Identify the linked accounts affected by each transaction",
-          "Determine debit and credit according to account category",
-          "Record equal amounts on both sides",
-          "Combine successive transactions to check assets, liabilities, and equity",
-          "Use source documents and operating rules to bring the accounting result back into the real decision"
+          "Identify the deposit",
+          "Record two sides of the loan",
+          "Record two sides of the purchase",
+          "Put both transactions together",
+          "Check the basis for the bonus"
         ],
         "diagramStepNotes": [
-          "The loan affects Cash and Loan Payable; the kiln purchase affects Equipment and Cash.",
-          "Cash and Equipment are assets, while Loan Payable is a liability; account type and direction of change determine the debit or credit.",
-          "The loan entry has €12,000 on each side; the kiln purchase has €8,000 on each side.",
-          "After both transactions, cash is up €4,000, equipment is up €8,000, and liabilities are up €12,000, so Assets = Liabilities + Equity still holds.",
-          "The contract, invoice, and standing rule that bonuses equal 20% of operating profit prevent financing inflows from becoming the bonus base automatically."
+          "The payment came from the bank and matches the loan agreement.",
+          "Debit the bank account €600 and credit the loan liability €600.",
+          "Debit equipment €400 and credit the bank account €400.",
+          "Cash rises by a net €200, equipment by €400 and debt by €600.",
+          "Check last night’s orders and receipts against the agreed condition for the bonus."
         ],
         "mapping": [
-          "€12,000 loan → cash and loan liability increase together.",
-          "€8,000 new kiln → equipment increases and cash decreases.",
-          "€4,000 net cash increase → the calculable cash change after combining the two transactions.",
-          "€2,400 provisional reserve → a pre-close payment reserve, not a promised bonus.",
-          "Cen Ning’s 16:15 course place → the four o’clock close has a concrete timing consequence."
+          "Loan agreement → The bank balance and the debt rise together.",
+          "Oven invoice → The bakery gives up cash and gains equipment."
         ],
-        "boundary": "Double-entry bookkeeping can show linked accounts and preserve the accounting equation, but it does not automatically prove that a transaction is real or correctly classified; fabricated transactions and incorrect valuations can also balance. This example covers only loan principal and equipment purchase, not loan interest, later depreciation, taxes, or other operating items. Financing cash is not inherently prohibited from being used to pay bonuses.",
-        "reflection": "When a bank balance increases, would you first check whether the money came from sales, borrowing, or contributed capital? How would the corresponding accounts change your view of spendable cash and operating profit?"
+        "boundary": "Balanced debits and credits tell you the two totals match. An entire transaction can be missing, posted to the wrong account or entered for the wrong amount while the books still balance.",
+        "reflection": "A shop owes a supplier €100 and pays it off today. What happens to its cash and what it owes?"
       },
       "moduleZh": {
-        "intro": "复式记账把一项交易同时放进关联账户，使现金变化、资源变化与资金来源不会被拆成互不相干的数字。",
-        "diagramTitle": "两笔交易怎样同时保持借贷相等与会计等式平衡",
+        "intro": "看一笔钱的来路，再看它同时改变了哪些账户。",
+        "diagramTitle": "六百欧元在账上去了哪里",
         "diagramSteps": [
-          "识别每笔交易影响的关联账户",
-          "按账户类别确定借方与贷方",
-          "以相等金额完成双边记录",
-          "把连续交易合并检查资产、负债与权益",
-          "用凭证和经营规则把账面结果带回实际决策"
+          "先认来款",
+          "把借款记两处",
+          "买炉子再记两处",
+          "把两笔合起来",
+          "再查奖金的依据"
         ],
         "diagramStepNotes": [
-          "贷款影响现金和贷款应付款；买窑影响设备和现金。",
-          "现金、设备属于资产，贷款应付款属于负债；借贷方向由账户类型和变化决定。",
-          "贷款分录借贷各12,000；买窑分录借贷各8,000。",
-          "两笔后现金净增4,000、设备增8,000、负债增12,000，资产＝负债＋权益仍成立。",
-          "合同、发票与奖金按经营利润20%的既定规则，防止把融资流入直接变成奖金基数。"
+          "打开流水详情，转款人是银行，金额与贷款合同相符。",
+          "借记银行存款六百欧元，贷记贷款负债六百欧元。",
+          "借记设备四百欧元，贷记银行存款四百欧元。",
+          "只看这两笔，银行存款净增两百，设备增四百，贷款负债增六百。",
+          "回到昨晚卖面包的订单和收款记录，核对约定的奖金条件。"
         ],
         "mapping": [
-          "12,000欧元贷款 → 现金与贷款负债同时增加。",
-          "8,000欧元新窑 → 设备增加、现金减少。",
-          "4,000欧元净现金增加 → 两笔交易合并后的可核算现金变化。",
-          "2,400欧元临时预留 → 关账前的支付预留，而非已承诺奖金。",
-          "岑宁16:15课程名额 → 四点关账决定具有具体时间后果。"
+          "贷款凭证 → 银行存款与偿还义务同时增加。",
+          "烤炉发票 → 店里换来设备，付出去的是存款。"
         ],
-        "boundary": "复式记账能显示关联账户并维持会计等式，却不自动证明交易真实或分类正确；虚构交易和错误估值也可能借贷平衡。本例只演示贷款本金与设备购置，不处理贷款利息、后续折旧、税费或其他经营事项；融资现金本身也并非禁止用于支付奖金。",
-        "reflection": "当银行余额增加时，你会先检查这笔钱来自销售、借款还是投入资本？对应账户会怎样改变你对可支付金额与经营利润的判断？"
+        "boundary": "借贷平衡说明每组入账的金额相等。金额错记、漏记整笔或用错账户时，账面也可能仍然平衡。",
+        "reflection": "一家小店欠货商一百欧元，今天付款还清。钱和欠款分别怎么变？"
       },
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1291,91 +1219,79 @@
       "fieldCode": "0411",
       "fieldTitle": "Accounting and taxation",
       "fieldTitleZh": "会计与税务",
-      "title": "The €6,000 on June’s Books",
-      "titleZh": "六月账上的六千欧元",
-      "summary": "On the last day of June, €6,000 has just arrived, but Lin Cheng is still waiting for Shen Yan’s answer: how many workdays can the studio hold for her next month?",
-      "summaryZh": "六月最后一天，6,000欧元刚刚到账，林澄却还在等沈妍答复：下个月能给她留多少工作日？",
+      "title": "Two Dresses for Later",
+      "titleZh": "下个月的两条裙子",
+      "summary": "The €600 is already in the bank. Two dresses under the dust sheet still need altering, and Beth needs an answer about two Wednesdays in July.",
+      "summaryZh": "六百欧元已经到账，防尘布下还有两条裙子没改。小满在等答复，好定下七月的两个星期三。",
       "storyParagraphs": [
-        "On the afternoon of June 30, Shen Yan had to give freelance assistant Lin Cheng a clear answer before evening: could the studio guarantee her three days of work per week in July? Another client was also waiting for Lin Cheng, so she could not keep the time open indefinitely. The studio had just received €6,000, prepaid by a client for a three-month content package covering June through August, and Shen Yan had originally planned to use that cash receipt as the basis for sending “three days a week.”",
-        "Shen Yan spread the package contract and the June delivery records beside the schedule. The contract listed €2,000 for each of the three months; the agreed June work had been completed, and the client confirmation email was there. She changed the €6,000 in the monthly report to €2,000 of June revenue, recorded the other €4,000 under advance service payments, and attached the still-unfinished July and August arrangements. The scheduling message she had been about to send remained open, and she moved the cursor back to before the words “three days a week.”",
-        "Lin Cheng sent over the folder for the June 28 product shoot and asked which day in the first week of July she should come in to archive the files. Shen Yan opened the client-signed delivery confirmation: the final images had been fully delivered and accepted, while the €1,200 invoice was not due to be issued until July 3 under the contract. She added another €1,200 to June revenue and recorded a receivable. Lin Cheng would still come in that day for file archiving and feedback organization, but the contractual photography delivery had already been completed. Shen Yan left one day on the schedule without moving that revenue into July.",
-        "The outsourced retouching completed on June 29 had also been finished and accepted by the studio, while the €700 bill would arrive in July. Because the service had already been consumed in June, €700 was recorded as a June expense and as a payable. Looking only at the three listed items, June revenue was €2,000 + €1,200 = €3,200, and after subtracting the €700 expense the result was €2,500. At the same time, the June net cash inflow from those three items remained €6,000. Neither figure was the company’s total bank balance or full net profit.",
-        "Shen Yan deleted the message she had prepared saying “fixed three days a week from July.” Looking at the July projects that were already confirmed, she changed it to a guarantee of eight workdays. On the phone, she read Lin Cheng the dates one by one and agreed to revisit any fixed arrangement for September onward at the end of August. Lin Cheng accepted the eight days and gave two other August dates to another client. Shen Yan sent out the July schedule and added a note to the partners’ brief: the June result from the three items was €2,500 and the net cash inflow was €6,000; other costs and future projects still had to be considered separately.",
-        "At the end of the day, Shen Yan received the schedule back from Lin Cheng. Eight July dates were confirmed, and two August dates were marked “other client.” She clipped the schedule behind three supporting documents: the €6,000 package contract, the June 28 acceptance for the €1,200 delivery, and the June 29 completion record for the €700 outsourced work. The message that had said “three days a week” was never sent."
+        "On the last day of June, Zoe handed Beth her phone. A payment of €600 had just come in. Beth read out the name. “Can I put you down for those two Wednesdays in July? The theatre next door is asking for me as well.” She often helped Zoe with alterations and was paid by the job.",
+        "Zoe was about to say yes. She lifted the dust sheet. Two dresses lay folded underneath, still untouched. One was due in July and the other in August. The customer had ordered three alterations at €200 apiece. She’d tried on and picked up the June dress two days ago and transferred payment for all three last night. The money reached the account this morning. Zoe booked €200 for the dress she’d handed over in June and marked the other €400 against the two orders still to do.",
+        "A collection slip was tucked under the scissors. A different customer had picked up a finished costume at the weekend. That job was worth €100, to be paid in July. Beth had replaced the zip and was still owed €60. Zoe added the hundred to June’s income and put the sixty down as a June cost. These jobs accounted for €300 in June revenue. After the €60 cost of the zip work, they contributed €240 to June’s result. The only money that had moved in the bank for those jobs was the €600 deposit.",
+        "“The July one will take a morning,” Beth said, turning the dress inside out. “Have you got another job for the other Wednesday?” Zoe looked through her diary. The second Wednesday was still empty. She booked the first and told Beth to give the other one to the theatre. Beth sent the message there and then. She picked up the dress and ran her finger down to the part of the side seam they would need to unpick."
       ],
       "storyParagraphsZh": [
-        "六月三十日下午，沈妍要在傍晚前给自由助理林澄一个明确答复：七月是否能保证每周三天的排班。林澄手里还有另一家客户在等，不能一直留着时间。工作室刚收到6,000欧元，是客户预付的六月到八月三个月内容套餐；沈妍原本想凭这笔到账直接把“每周三天”发出去。",
-        "沈妍把套餐合同和六月交付记录摊到排班表旁。合同把三个月服务各列为2,000欧元，六月的约定内容已完成，客户确认邮件也在。她把月报里那笔6,000改为六月收入2,000，将另外4,000记到预收服务款下面，附上七月、八月尚未完成的安排。原本准备发出的排班消息还开着，她先把光标退回了“每周三天”之前。",
-        "林澄发来六月二十八日的产品拍摄文件夹，问七月第一周哪天来归档。沈妍打开客户签过的交片确认：最终成片已经全部交付验收，1,200欧元按合同到七月三日才开票。她给六月收入再加1,200，同时列出应收。林澄那天仍要来做文件归档和反馈整理，合同要求的拍摄交付却已完成。沈妍在排班表上留下一天，没有把这项收入搬到七月。",
-        "六月二十九日的修图外包也已经完成并被工作室接收，700欧元账单会在七月寄来。服务已在六月耗用，所以700计入六月费用，同时形成应付。只看列出的三项业务，六月收入是2,000＋1,200＝3,200，减去700后为2,500；同时，这三项的六月现金净流入仍是6,000。两个数字都不是全公司的银行余额或完整净利润。",
-        "沈妍删掉准备发给林澄的“七月起固定每周三天”，对照已确定的七月项目，改成保证八个工作日。她在电话里把能保证的日期逐一念给林澄，并约好八月底再谈九月以后的固定安排。林澄接受八天，把另外两个八月日期给了另一家客户。沈妍将七月排班表发出去，又在合伙人简报中注明：三项业务的六月结果为2,500，现金净流入为6,000；其他成本与未来项目还须另算。",
-        "下班时，沈妍收到林澄回传的排班表，七月八个日期已经确认，八月另有两个日期标着“其他客户”。她把这张表夹在三份凭据之后：6,000欧元套餐合同、六月二十八日1,200欧元交片验收、六月二十九日700欧元外包完成单。原来写着“每周三天”的消息没有发出。"
+        "六月最后一天，陈溪把手机给小满看。六百欧元刚到账。小满念完付款人的名字，问：“那我七月的两个星期三能留给你吗？隔壁剧团也在问我。”她常来帮陈溪做改衣的活，按件拿钱。",
+        "陈溪本来已经要点头。她掀开桌上的防尘布，底下叠着两条还没动过的裙子。一条七月交，另一条八月交。这位客人订的是三次修改，每条两百欧元。六月那条前天已经试好交出去了，客户昨晚把三条的钱一起转来，今天才进账。陈溪给六月交掉的那条记了两百，另外四百标在七月和八月的两张工作单上。",
+        "剪刀下面还压着一张交接单。周末取走的那件演出服是另一单，一百欧元，客人七月才付。小满替它换了拉链，约好的六十欧元还没给。陈溪把一百添到六月的收入页，六十也记为六月的工钱。这几单在六月交完了三百欧元的活，扣掉这笔工钱是两百四十。这些活在银行流水上只有一笔六百欧元的进账。",
+        "“七月那条一上午够了，”小满把裙子翻到反面，“另一个星期三你还有活吗？”陈溪翻了翻预约本，第二个星期三下面还空着。她定下第一个，让小满把第二个留给剧团。小满给剧团回了消息。这才拿起裙子，沿着侧缝摸到那一段要拆的线。"
       ],
       "conceptName": "Accrual accounting",
       "conceptNameZh": "权责发生制",
       "explanationParagraphs": [
-        "Accrual accounting assigns revenue that has been earned and meets the recognition conditions, and expenses already consumed, to the period in which they occur rather than mechanically following cash dates. Advance receipts for unperformed work create liabilities, earned but uncollected amounts create receivables, and consumed but unpaid costs create payables.",
-        "For the three listed items, June revenue is €2,000 + €1,200 = €3,200; after the €700 expense, the result is €2,500. The June net cash inflow from those three items remains €6,000. Neither figure is the company’s total net profit or bank balance."
+        "Accrual accounting puts revenue in the period it is earned and costs in the period they are incurred. The dress and costume handed over in June earned €300. The costume is paid for in July and the €60 zip work is still unpaid. Both the costume revenue and the cost of the zip work belong in June. The other €400 received is an obligation to do future work. For these jobs, revenue less that cost is €240 in June, while the bank received €600."
       ],
       "explanationParagraphsZh": [
-        "权责发生制把已履行且满足确认条件的收入、已耗用的费用归入实际发生期间，不机械跟随收付款日。预收未履约部分形成负债，已赚未收形成应收，已耗用未付形成应付。",
-        "本例列出的三项六月收入为2,000＋1,200＝3,200，减700费用为2,500；三项六月现金净流入仍为6,000。两者都不是全公司净利润或银行余额。"
+        "权责发生制看收入在哪段时间赚到、费用在哪段时间发生。六月交完的裙子和已经取走的演出服合计收入三百欧元。演出服七月才收钱，换拉链的六十欧元工钱也没付，仍分别归入六月的收入和费用。六百欧元里余下的四百对应之后要做的活，暂作预收款负债。这几单的六月收入减这笔工钱是两百四十欧元，六月的现金净流入是六百欧元。"
       ],
-      "overall": "The same money can arrive before a service is performed or be collected only after delivery. Accrual accounting assigns completed services and consumed costs to the relevant period, so operating performance and cash receipts or payments each answer a distinct question.",
-      "overallZh": "同一笔钱可能先于服务到达，也可能在交付后才收到。权责发生制把已完成的服务和已耗用的成本归入相应期间，让经营表现与现金收付各自回答一个清楚的问题。",
+      "overall": "The €600 is already in the bank. Two dresses under the dust sheet still need altering, and Beth needs an answer about two Wednesdays in July.",
+      "overallZh": "六百欧元已经到账，防尘布下还有两条裙子没改。小满在等答复，好定下七月的两个星期三。",
       "module": {
-        "intro": "Accrual accounting first asks when a service or resource consumption actually occurred and met the recognition conditions, then determines which period receives the revenue, expense, receivable, payable, or advance-service obligation.",
-        "diagramTitle": "How three cross-month items are assigned to June",
+        "intro": "Separate the date money moves from the date the work is done.",
+        "diagramTitle": "Which amounts belong in June?",
         "diagramSteps": [
-          "Identify the June portion already performed and the future portion still unperformed in the package",
-          "Recognize June revenue already earned but not yet collected",
-          "Keep cash received in advance for unperformed work as a liability",
-          "Recognize June costs already consumed but not yet paid",
-          "Separate period results from cash changes when making the scheduling decision"
+          "Check what the €600 bought",
+          "Record the dress delivered in June",
+          "Add the finished costume",
+          "Record the June zip work",
+          "Compare the June result with the cash"
         ],
         "diagramStepNotes": [
-          "The €6,000 package covers June through August at €2,000 per month; the June work has been completed and confirmed.",
-          "The €1,200 June 28 project was delivered and accepted, but will not be invoiced until July 3, so June recognizes revenue and a receivable.",
-          "The remaining €4,000 of the package relates to services not yet performed in July and August and remains a future obligation.",
-          "The €700 retouching completed on June 29 was finished and accepted, while the bill arrives in July, so June recognizes an expense and a payable.",
-          "For the three listed items, the June period result is €2,500 and the net cash inflow is €6,000; Shen Yan therefore commits only to eight July workdays, while the longer-term arrangement remains a separate decision."
+          "The customer paid €200 each for three alterations due in June, July and August.",
+          "Only €200 is earned in June on that order. The other €400 covers work still owed to the customer.",
+          "The client picked up the costume in June. There is €100 in June revenue and an amount still to collect.",
+          "The zip work was done in June. Record €60 in costs and the amount still owed to Beth.",
+          "These jobs earned €300 in June. That leaves €240 after the zip work, with €600 cash received that month."
         ],
         "mapping": [
-          "€6,000 advance payment → cash arrives first while revenue is recognized over three months as performance occurs.",
-          "Remaining €4,000 → liability tied to unperformed July and August services.",
-          "€1,200 delivery acceptance → June earned-but-uncollected revenue and receivable.",
-          "€700 outsourced completion record → June consumed-but-unpaid expense and payable.",
-          "Eight guaranteed July workdays → period assignment changes the scope of the commitment without becoming a permanent hiring decision."
+          "June collection slip → Completed work earns revenue even before payment.",
+          "Dresses under the dust sheet → The customer has paid and the shop still owes the work."
         ],
-        "boundary": "Accrual accounting does not replace cash budgeting, and these three items cannot determine whether the studio should permanently add fixed staff. Recognition still depends on the contract, acceptance, estimates, and applicable accounting rules, and receivables may still carry collection risk. The €2,500 here covers only the three listed items, while the €6,000 refers only to their June net cash inflow.",
-        "reflection": "Before using an advance payment to promise future workdays, which completed services, outstanding obligations, incurred costs, and cash arrangements would you need to check separately?"
+        "boundary": "This comparison covers only the jobs in the story. Total profit also depends on other revenue and costs. Ability to pay depends on cash available and payments due, including expected future cash movements.",
+        "reflection": "A recording studio delivers a job at month’s end, to be paid next month. It also collects an advance for next month’s rehearsal. What does each amount represent at month’s end?"
       },
       "moduleZh": {
-        "intro": "权责发生制先判断服务或耗用何时实际发生并满足确认条件，再决定收入、费用、应收、应付或预收义务归属哪个期间。",
-        "diagramTitle": "三项跨月业务怎样归入六月",
+        "intro": "把一笔钱什么时候收付，和这笔活什么时候完成分开看。",
+        "diagramTitle": "把三笔活放回实际发生的月份",
         "diagramSteps": [
-          "确认套餐中六月已履约与未来未履约部分",
-          "确认六月已赚取但尚未收款的收入",
-          "把预收但尚未履约的金额保留为负债",
-          "确认六月已耗用但尚未付款的费用",
-          "将期间结果与现金变化分开用于排班决策"
+          "先看六百买了什么",
+          "确认六月交出的裙子",
+          "把已交的演出服算进去",
+          "把六月的工钱记进去",
+          "把六月结果和进账摆在一起"
         ],
         "diagramStepNotes": [
-          "6,000套餐覆盖六月至八月，每月2,000；六月内容已完成并获确认。",
-          "6月28日1,200项目已交付验收，7月3日才开票，因此六月确认收入并形成应收。",
-          "套餐剩余4,000对应七月、八月尚未履行服务，继续作为未来义务。",
-          "6月29日700修图已完成并被接收，七月才收账单，因此六月确认费用并形成应付。",
-          "列出三项的六月期间结果为2,500、现金净流入为6,000；沈妍据此只承诺七月八个工作日，长期安排另行判断。"
+          "三条裙子每条两百，按约分别在六月、七月和八月交。",
+          "六月只确认交掉那条的两百。尚未完成的两条还有四百欧元的服务要交付。",
+          "演出服六月交付，六月收入再加一百。未收款列作应收。",
+          "六月已经用到换拉链的服务，六十欧元记六月费用。未付的款列作应付。",
+          "只算这些项目，六月收入三百，扣这笔工钱为两百四十，同月收到现金六百。"
         ],
         "mapping": [
-          "6,000欧元预付款 → 现金先到，收入按三个月履约分期确认。",
-          "剩余4,000欧元 → 七月、八月未履约服务对应的负债。",
-          "1,200欧元交片验收 → 六月已赚未收的收入与应收。",
-          "700欧元外包完成单 → 六月已耗用未付的费用与应付。",
-          "七月八个保证工作日 → 期间归属改变承诺范围，但不等于永久增员决定。"
+          "六月的交接单 → 已完成的收入归六月，未收款先列应收。",
+          "防尘布下待改的裙子 → 顾客已付钱，店还欠服务。"
         ],
-        "boundary": "权责发生制不替代现金预算，也不能凭这三项业务判断是否永久增加固定人手。实际确认仍受合同、验收、估计和适用会计规则约束，应收也可能存在回收风险。本例的2,500只计算列出的三项，6,000也只表示这三项在六月的净现金流入。",
-        "reflection": "准备依据一笔预付款承诺未来排班时，你需要分别查哪些已完成服务、待履行义务、已发生费用和现金安排？"
+        "boundary": "这里只核算列出的业务。完整利润还要查其他收入和费用。能不能按期付款要看可用现金、已有付款承诺及今后的收支。",
+        "reflection": "一家录音棚月底完成一单，下月收款，同时收到了下月排练的预付款。两笔在月底各代表什么？"
       },
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1422,47 +1338,43 @@
       "fieldTitle": "Accounting and taxation",
       "fieldTitleZh": "会计与税务",
       "mode": "mechanism-explainer",
-      "title": "The Price Tag for the Next Exhibition",
-      "summary": "On the first Saturday under a new tax, Zhou Lan changes the all-day rental sign from €10 to €14. A customer reads it and puts his charging cable away.",
+      "title": "The Two Empty Bike Racks",
+      "summary": "Leah adds four euros to the bike rental and a customer goes elsewhere. The family comes back weeks later to a day rate of twelve.",
       "storyParagraphs": [
-        "Zhou Lan runs an all-day power-bank rental stand at the Saturday makers’ fair. A device borrowed in the morning is returned before closing. In the pre-tax weeks, comparable stands usually charge €10 for that rental. A new rule introduces a €4 tax per completed all-day rental, declared and remitted by the seller at every similar stand in the venue. On the first taxed Saturday, Zhou Lan takes a thick marker, crosses out €10 on her sign, and writes €14.",
-        "The first customers that morning quickly give her feedback. Some walk to the free fixed charging tables in the main hall, some compare the three other similar rental stands, and others rely on their own power banks. At €14, her rentals are clearly lower. Meanwhile, a few stands keep the price at €10; after paying the tax, the seller keeps only €6 per rental. By the next fair, those sellers prepare fewer fully charged units than they did before the tax.",
-        "Over the following Saturdays, Zhou Lan checks the signs as she arrives. Comparable stands’ all-day prices gradually settle around €12.50, with fewer devices prepared than before the tax. Customers can still use the free charging tables or bring their own power. In her preparation log, the numbers of units left unrented at the previous fair remain blank. While filling in the quantity for the next event, she crosses out €14 and writes €12.50 beside it, then arranges time with her helper to charge, check, and clean the devices.",
-        "At the next fair, a customer pays €12.50 by card and takes a power bank to return before closing. Zhou Lan lays the receipt over the old sign and works it out: the customer pays €2.50 more than the former €10. She receives €12.50, sets aside €4 for tax, and has €8.50 of price revenue left—€1.50 less than before tax. Device preparation and her helper must still be paid from that €8.50. She writes €2.50 and €1.50 on the same line; their sum is €4.",
-        "That afternoon, she and her helper check the daily sheet together, entering the number of all-day rentals before attaching the receipts. The count is lower than on pre-tax Saturdays, and several units often rented in earlier weeks have no checkout entry today. Her helper puts them back in their case for the next event. Beside each receipt, Zhou Lan records the amount received and the tax set aside; device-preparation costs go on the expense page behind it.",
-        "After closing, the final power bank returns to its numbered slot. Zhou Lan clips the €12.50 sign into her accounts, keeping the earlier €10 and €14 signs behind it. One rental’s record has three lines: buyer pays €12.50; per-unit tax €4; seller’s price revenue after tax €8.50. Her helper closes the equipment case. The next fair’s date is still taped to its lid."
+        "A father and son came past Leah’s stand on bikes with mud up their tyres. They’d stopped to ask the price that morning. They saw fourteen euros for the day on the handlebar tag and walked away. Leah knew the green plates on the bikes they were riding now. They had come from the self-service station a few minutes farther along the main road.",
+        "Last month all the stands by the bridge charged €10 a day for an ordinary bike. The town brought in a new tax. The stand owners had to send in €4 every time they rented out a bike for the day. Leah put all four euros on the price tag. Some customers went elsewhere rather than pay it. Joe across the street stuck with ten at first. Once he paid the tax he had only six euros left from each rental. The next weekend he put out one row fewer.",
+        "A few weekends went by with much the same weather. The stands by the bridge were charging around €12 a day for an ordinary bike. Leah changed her tag to twelve as well. Two bikes had sat there unrented for several weekends, so she sent them back to her supplier and hung spare helmets from the empty racks.",
+        "The father and son came again. The boy pointed across the bridge. “Let’s start here. Then we won’t have to go all the way round by the main road.” His father paid €12. Leah noted the €4 due to the town beside his receipt. “We’re the ones sending it in,” said Beth, who was helping. “Does that mean it all comes out of our pocket?”",
+        "“Remember when it cost ten?” Leah said. “He pays two more now. We get twelve, send in four and keep eight. That’s two less than before.” The boy had fastened his helmet. He stood on tiptoe to ring the bell twice."
       ],
-      "overall": "Tax incidence describes who ultimately bears a tax’s economic burden. The statutory taxpayer declares and remits it; the buyer’s extra payment and the seller’s reduced tax-exclusive receipt are measured against the pre-tax price. In this example, the two amounts add to the €4 tax per rental.",
+      "overall": "Leah adds four euros to the bike rental and a customer goes elsewhere. The family comes back weeks later to a day rate of twelve.",
       "conceptName": "Tax incidence",
       "explanationParagraphs": [
-        "The transaction unit remains one comparable all-day power-bank rental at the same event. The story assumes a pre-tax price of €10, a €4 unit tax, a post-tax buyer price of €12.50, and a seller net price of €8.50, so the buyer bears €2.50 and the seller €1.50.",
-        "The €12.50 price is an illustrative competitive-market outcome with other conditions held constant, not a forecast of real tax prices. The €8.50 deducts only this tax, not operating costs. The side with fewer substitutes and less ability to adjust generally bears more; lost transactions are separate from the €4 per-unit tax wedge."
+        "Tax incidence follows what happens to prices. At first the rider paid €10 and the stand got €10. Now the rider pays €12 and the stand keeps €8 after sending in €4 in tax, before its other costs. The rider pays €2 more and the stand receives €2 less per rental. The stand sends in the whole tax, and the change in prices splits the burden."
       ],
       "module": {
-        "intro": "Fix the transaction unit, then separate legal remittance, the buyer’s price, the seller’s after-tax price, and changes in transaction quantity.",
-        "diagramTitle": "The €4 Tax Wedge on One All-Day Rental",
+        "intro": "Compare what the rider pays and what the stand keeps after tax with the old price for the same rental.",
+        "diagramTitle": "Who bears the €4 on a day’s rental?",
         "diagramSteps": [
-          "Record the pre-tax all-day rental price of €10",
-          "Add the €4 per-unit tax remitted by sellers",
-          "Observe buyer substitution and seller preparation adjustments across consecutive fairs",
-          "Record the example market’s €12.50 buyer price and €8.50 tax-exclusive seller price",
-          "Use the pre-tax price to check each side’s per-unit burden"
+          "Find the comparable rental",
+          "See the tax and the initial response",
+          "Read the rider’s price",
+          "Work out what the stand keeps",
+          "Compare both with the old price"
         ],
         "diagramStepNotes": [
-          "All comparisons concern one rental of the same all-day product.",
-          "All comparable stands face the same €4 per-unit tax.",
-          "Customers can use other stands, free charging, or their own power; sellers can change next week’s prepared quantity.",
-          "The story assumes the buyer pays €12.50 and the seller keeps €8.50 after remitting tax.",
-          "€2.50 + €1.50 = €4.00; lower quantity is recorded separately."
+          "A day’s rental on an ordinary bike cost €10, which the stand kept.",
+          "The stand pays €4 per rental. Some people go elsewhere at €14. A stand that holds at €10 puts out fewer bikes.",
+          "The father pays €12 on the new rental, €2 more than before.",
+          "Twelve minus four leaves €8 before other costs, €2 less than before.",
+          "Two euros on each side add up to €4 on this completed rental."
         ],
         "mapping": [
-          "First-week €14 price tag → the seller tries to pass the full tax onto buyers.",
-          "Fewer units prepared for the next fair → sellers also respond to a lower after-tax net price.",
-          "€12.50 receipt and €8.50 net price → the price wedge on the same completed unit.",
-          "Return to the numbered slot → confirms the transaction is a rental, not a sale."
+          "A green plate on the bike → Riders can rent somewhere else when the price goes up.",
+          "A shorter row of bikes → Stands may offer fewer when they keep less per rental."
         ],
-        "boundary": "The story uses a fictional market and simplified assumption that other conditions are broadly unchanged; it does not represent real tax law or a necessarily implied equilibrium price. Actual incidence depends on supply and demand elasticity, market structure, and time horizon. The less adjustable side often bears more, but the split is not set by statute or freely chosen by either side.",
-        "reflection": "For the same all-day rental, the pre-tax price is €10; afterward the buyer pays €12.50 and the seller receives €8.50 after this tax. How would you separately record the tax, both price changes, operating expenses, and number of rentals?"
+        "boundary": "The equal split belongs to this example. In the standard competitive model, the side that adjusts its purchases or supply less readily usually bears more, all else equal. Lost rentals have separate effects.",
+        "reflection": "A stand used to charge €10. After the same tax, the rider pays €13 and the stand remits €4. How much does each side bear on the new rental?"
       },
       "references": [
         {
@@ -1478,47 +1390,43 @@
           "use": "An official MIT public-finance teaching resource on tax incidence, with links to the Chapter18 and19 handouts."
         }
       ],
-      "titleZh": "下一场展会的价签",
-      "summaryZh": "新税开始的第一个周六，周岚把全天租借价从10改成14欧元。客人看过价签，收起了手机线。",
+      "titleZh": "空出来的两个车架",
+      "summaryZh": "唐梨给自行车租金加了四欧元，客人去别处借了。几周后他们重新来到桥头，车把上的价牌换成了十二欧元。",
       "storyParagraphsZh": [
-        "周岚在每周六的创客展做充电宝全天租借，同一台设备从早上借出、闭馆前归还。税前几周，同类柜台的全天租借大多在10欧元。新规则开始后，每完成一笔全天租借都要缴4欧元单位税，展馆里的几家同类柜台都适用，由卖方申报缴纳。第一个征税周六，周岚拿出粗头笔，在自己的价签上将10划掉，写成14欧元。",
-        "上午第一批客人很快给了她反馈：有人转去大厅免费固定充电桌，有人比较另外三家同类柜台，还有人直接用自带电源。14欧元下，她的租借明显少。另一边，少数柜台仍标10欧元，卖方每单缴税后只净得6欧元；到下一场展会，他们准备的充满设备数量也比税前少。",
-        "又过了几个周六，周岚每次来都会看大厅里的价签。几家同类柜台的全天租借价逐渐接近12.50欧元，准备的设备也比税前少；顾客仍能去免费充电桌或拿出自己的电源。她翻着自己的备货表，上一场未租出的设备编号还空着。给下一场填准备数量时，她把纸上的14划掉，在旁边写12.50，再和帮工约好充电、检查和擦拭设备的时间。",
-        "下一场展会，一位客人刷卡12.50欧元，带走一台准备闭馆前归还的充电宝。周岚将这笔收据压在旧价签上算：客人比原来的10欧元多付2.50；她收到12.50，拨出4欧元缴税，剩下8.50欧元价款，比税前少1.50。设备准备和帮工的费用还要从这8.50里另付。她把2.50与1.50写在同一行，两数之和是4。",
-        "下午，她和帮工一起核对日结表，先填全天租借的次数，再贴当天的收据。次数那一栏比税前几个周末少，往日常租出的几个设备编号今天没有登记。帮工将它们放回箱里，留待下一场。周岚在收据旁继续记每笔收到多少、拨出多少税，把设备准备费用另记在后面的支出页。",
-        "闭馆后，最后一台充电宝回到编号槽。周岚把当天12.50欧元的价签夹进账页，前几周的10欧元和14欧元价签留在后面。一笔租借的记录分三行：买方支付12.50；每单位税4.00；卖方扣税后价款8.50。帮工合上设备箱，箱盖上还贴着下一场展会的日期。"
+        "一对父子骑着沾满泥的自行车，从唐梨眼前过去。早上他们来问过价，看见把手上挂着“一天十四欧元”，就走了。唐梨认得两辆车上的绿牌，是沿大路再走几分钟的自助租车点。",
+        "上个月，桥头几家摊的普通车都是十欧元一天。镇里开始收一笔新税。每租出一辆车一天，摊主就得交四欧元。唐梨把四块全加到价牌上。有客人嫌贵，宁可到别处去借。对街老乔起初还收十块。他每单缴完税只剩六块，下个周末摆出来的车少了一排。",
+        "又过了几个天气差不多的周末，桥头普通车一天的价都在十二欧元左右。唐梨也改成十二。还有两辆车接连几个周末没租出去，她把车退给了供车商，在空出来的架子上挂了几顶头盔。",
+        "父子俩又来了。男孩指着桥对面：“咱们从这儿骑吧，就不用绕大路了。”父亲扫了码，付了十二欧元。唐梨照例在收据旁记下应缴的四欧元。帮忙的小满问：“都是我们交，那不就都算我们的？”",
+        "唐梨说：“你记得原来的十块吧？他现在多付了两块。咱们拿到十二块，交掉四块，留下八块，也比原来少两块。”男孩已经把头盔扣好，踮脚试了两下车铃。"
       ],
-      "overallZh": "税负归宿描述税的经济负担最终由谁承担。法定缴税者负责申报缴纳；买方多付多少、卖方扣税后的价款少了多少，则要与税前价格比较。在这个例子中，两部分合计等于每笔4欧元税额。",
+      "overallZh": "唐梨给自行车租金加了四欧元，客人去别处借了。几周后他们重新来到桥头，车把上的价牌换成了十二欧元。",
       "conceptNameZh": "税负归宿",
       "explanationParagraphsZh": [
-        "故事单位始终是同一场活动中的一笔“全天充电宝租借”。假设税前价10欧元、单位税4欧元、税后买方价12.50、卖方净价8.50，因此买方负担2.50、卖方负担1.50。",
-        "12.50是其他条件不变的竞争模型示例，非现实税价预测；8.50是仅扣该税的价款，尚未扣经营成本。较缺乏替代、较难调整的一侧通常承担更多；减少成交的损失与每单位4欧元税楔分开。"
+        "税负归宿看税后交易价格怎样变化。原来租一天，客人付十欧元，摊主也收到十欧元。现在客人付十二欧元，摊主缴掉四欧元后剩八欧元，其他成本还没扣。比较税前，客人每单多付两欧元，摊主每单少收两欧元。四欧元由摊主缴，负担却通过价格变动落在两边。"
       ],
       "moduleZh": {
-        "intro": "固定同一交易单位后，分开法律缴税义务、买方支付价、卖方税后净价和成交数量变化。",
-        "diagramTitle": "一笔全天租借的4欧元税楔",
+        "intro": "同时看顾客付多少、摊主缴税后拿到多少，再和同一服务原来的价格比较。",
+        "diagramTitle": "一辆车租一天的四欧元由谁承担",
         "diagramSteps": [
-          "记录税前全天租借价10欧元",
-          "加入卖方申报的4欧元单位税",
-          "跨连续展会观察买方替代与卖方准备量调整",
-          "记录示例市场买方价12.50与扣税后卖方价8.50",
-          "用税前价核对双方每单位负担"
+          "找到同一项租车服务",
+          "看新税和最初的反应",
+          "读出顾客实付价",
+          "算摊主扣税后所得",
+          "和税前比一次"
         ],
         "diagramStepNotes": [
-          "所有比较都针对一笔同规格全天租借。",
-          "同类柜台都适用4欧元单位税。",
-          "顾客可转向其他柜台、免费充电或自带电源；卖方可调整下一周设备准备量。",
-          "故事设定买方支付12.50，卖方缴税后净得8.50。",
-          "2.50＋1.50＝4.00；销量下降另列。"
+          "原先普通车一天十欧元，顾客付十，摊主得十。",
+          "每单四欧元由摊主缴。标十四时有顾客改去别处，照收十的店主减少了备车。",
+          "新一单父亲付了十二欧元，比原来多两欧元。",
+          "十二减四等于八。摊主每单扣税后的价款比原来少两欧元。",
+          "两个两欧元加起来等于四欧元税额。这只是成交的一单。"
         ],
         "mapping": [
-          "14欧元首周价签 → 卖方尝试把全部税额转给买方。",
-          "下一场减少准备量 → 卖方也会对较低税后净价作出调整。",
-          "12.50收据与8.50净得 → 同一成交单位的价格楔。",
-          "归还编号槽 → 明确这是租借而非出售。"
+          "绿牌自行车 → 顾客能选别的租借点，摊主涨价时会失去一部分生意。",
+          "少摆一排的摊位 → 税后每单净价太低时，摊主也会选择少提供。"
         ],
-        "boundary": "故事使用虚构市场和其他条件大致不变的简化假设，不代表现实税法或必然均衡价格。真实归宿取决于供求弹性、市场结构和时间范围；较难调整的一侧往往承担更多，但比例不是由法律指定或任一方随意决定。",
-        "reflection": "同一笔全天租借税前收10欧元，税后买方付12.50、卖方扣税后余8.50。怎样分别记录税额、双方价格变化、经营支出和租借次数？"
+        "boundary": "两边各负担两欧元是这组数字的结果。其他条件相近的竞争市场上，较不容易因价格变化而调整购买或供给的一边通常承担更多。税后减少的成交及其影响要另算。",
+        "reflection": "另一处的租车点原价十欧元，收同样的税后顾客付十三。摊主交四欧元，双方每单各负担多少？"
       },
       "referencesZh": [
         {
