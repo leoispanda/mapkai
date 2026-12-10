@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.421";
+const appVersion = "0.1.422";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15999,7 +15999,8 @@ const storyThemeSongIds = {
   "0021-orthographic-mapping": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9",
   "0031-metacognitive-regulation": "9b324a9e-7938-40cd-afd2-28b44809ec0a",
   "0031-self-efficacy": "0e5f3be7-cb24-4e46-8b6f-a3016c800116",
-  "0111-constructivist-learning": "936fbf0b-1406-4108-a5c6-d4c756f3b818"
+  "0111-constructivist-learning": "936fbf0b-1406-4108-a5c6-d4c756f3b818",
+  "0112-emergent-curriculum": "aedc8eb6-39d3-4b4f-80dd-005af0e76331"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -19327,6 +19328,27 @@ const categoryGroupSongEditions = {
         "zh": "教育科学",
         "en": "Education science"
       }
+    },
+    {
+      "id": "aedc8eb6-39d3-4b4f-80dd-005af0e76331",
+      "title": "203 Leave a Little Room for Rain - MapKAI - Training for pre-school teachers - Emergent curriculum",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《雨后那条粉笔河》创作。",
+        "en": "A story-theme song for The Chalk River After the Rain."
+      },
+      "style": {
+        "zh": "原声流行 · 巴萨诺瓦吉他节奏 · 原始歌词",
+        "en": "Acoustic pop with a bossa nova guitar pulse · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "学前教师培养",
+        "en": "Training for pre-school teachers"
+      }
     }
   ],
   "021": [
@@ -21491,7 +21513,8 @@ const categorySongTopicLabelsZh = {
   "Orthographic mapping": "正字法映射",
   "Metacognitive regulation": "元认知调节",
   "Self-efficacy": "自我效能感",
-  "Constructivist learning": "建构主义学习"
+  "Constructivist learning": "建构主义学习",
+  "Emergent curriculum": "生成课程"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21815,6 +21838,9 @@ const categorySongEditionFieldCodes = {
   ],
   "936fbf0b-1406-4108-a5c6-d4c756f3b818": [
     "0111"
+  ],
+  "aedc8eb6-39d3-4b4f-80dd-005af0e76331": [
+    "0112"
   ]
 };
 
@@ -25072,7 +25098,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.421").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.422").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

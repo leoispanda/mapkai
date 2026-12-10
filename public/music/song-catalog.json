@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 203,
+  "nextNumber": 204,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2578,6 +2578,19 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "202 Watch Where the Corner Goes - MapKAI - Education science - Constructivist learning"
+    },
+    {
+      "id": "aedc8eb6-39d3-4b4f-80dd-005af0e76331",
+      "number": 203,
+      "numberLabel": "203",
+      "songName": "Leave a Little Room for Rain",
+      "subjectName": "Training for pre-school teachers",
+      "canonicalSubjectName": "Training for pre-school teachers",
+      "conceptName": "Emergent curriculum",
+      "createdAt": "2026-12-10T19:37:16.392Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "203 Leave a Little Room for Rain - MapKAI - Training for pre-school teachers - Emergent curriculum"
     }
   ]
 }
