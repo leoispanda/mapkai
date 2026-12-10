@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.417";
+const appVersion = "0.1.418";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15998,13 +15998,48 @@ const storyThemeSongIds = {
   "0713-grid-balancing": "5bd90955-11a1-46a3-a260-1c049c051491"
 };
 
-function renderStoryThemeSong(fable) {
-  const id = storyThemeSongIds[fable.id];
-  if (!id) return "";
-  const song = Object.values(categoryGroupSongEditions).flat().find(item => item.id === id);
-  if (!song) return "";
-  const label = currentLanguage === "zh" ? "故事主题曲 · AI 生成" : "Story theme song · AI-generated";
-  return `<section class="field-music" aria-label="${escapeHtml(label)}"><h2>${escapeHtml(label)}</h2><div class="field-music-grid">${renderCategorySongModule(song, fable.fieldCode.slice(0, 2), `/concept-fables/${fable.id}`)}</div></section>`;
+// Reviewed concept matches for individual stories. Titles follow the public recording catalog.
+const storyRelatedSongs = [
+  {"id": "738f6165-d1c7-4d94-864b-a88f484318d9", "title": "Show Me What Changed (Draft 1)", "storyIds": ["0111-formative-assessment"]},
+  {"id": "1977976d-4585-4194-bbee-49068a5620f1", "title": "Ask Me What I Need (Draft 1)", "storyIds": ["0921-person-centred-care"]},
+  {"id": "06f9d872-0c71-4bb5-aaef-8a0b07116c47", "title": "Show Me What Changed (Draft 2)", "storyIds": ["0111-formative-assessment"]},
+  {"id": "90fdbcee-57ee-4014-a34a-a6c797da2acb", "title": "Ask Me What I Need (Draft 2)", "storyIds": ["0921-person-centred-care"]},
+  {"id": "dd6263c6-5da3-4e67-8856-c97f0e293663", "title": "Ask Me What I Need (Draft 3)", "storyIds": ["0921-person-centred-care"]},
+  {"id": "d6a470e4-db68-4023-81dc-9b04b8e662a2", "title": "Who Did We Ask", "storyIds": ["0542-sampling-bias"]},
+  {"id": "361ce603-1e4b-4446-8473-89cffba7ada1", "title": "Will It Fit", "storyIds": ["0715-engineering-tolerance"]},
+  {"id": "46b5a636-42ae-40fd-aeec-52989eece8be", "title": "Show Me Why", "storyIds": ["0111-formative-assessment"]},
+  {"id": "c72ee55f-ee05-4e97-82eb-1fcb34ac1234", "title": "Before I Guess", "storyIds": ["0232-pragmatics"]},
+  {"id": "4f8a674a-4647-470c-b591-fdf11d6e0886", "title": "Before You Share", "storyIds": ["0321-verification"]},
+  {"id": "5107ad5f-8340-43b4-9feb-774beaaa0e2f", "title": "Same Stop", "storyIds": ["0321-source-triangulation"]},
+  {"id": "fc7d3cdd-f5c9-4d4b-b3d8-fddd65d2d0dc", "title": "Before We Rush", "storyIds": ["0711-process-control", "0714-feedback-control"]},
+  {"id": "4d248746-5274-47e7-8db5-5ebc7e20dd9e", "title": "Who Has to Show", "storyIds": ["0421-burden-of-proof"]},
+  {"id": "bf37d0a7-a6a7-40ae-ab11-4842f8e4febc", "title": "Beyond the Receipt", "storyIds": ["0724-extraction-externalities"]},
+  {"id": "8de6f005-8b77-4d3e-a677-8a077076e999", "title": "Close Again", "storyIds": ["0914-calibration"]},
+  {"id": "d9b0dea1-5d10-434b-ba86-cdfedd82ae5c", "title": "What Has to Fit", "storyIds": ["0212-design-constraints"]},
+  {"id": "2fdd5250-0a16-4aa9-8c95-585267dafff8", "title": "A Little Either Way", "storyIds": ["0715-engineering-tolerance"]},
+  {"id": "9a806f20-44d1-4e87-8844-799f1d0e669d", "title": "What Stays", "storyIds": ["0711-mass-balance"]},
+  {"id": "797c9984-644c-4c52-bb2b-e6104949b50b", "title": "Side by Side", "storyIds": ["0841-one-health"]},
+  {"id": "b0bc9407-b3c7-425e-84f2-a1470ac9a1ba", "title": "Follow the Little Number", "storyIds": ["0723-supply-chain-traceability"]},
+  {"id": "910ed1ef-f802-47d1-945d-96a2e638a818", "title": "Start at the Source", "storyIds": ["1022-hierarchy-of-controls"]},
+  {"id": "25422116-ab16-4dad-b6e6-112be1d30ede", "title": "Keep the Whole Line", "storyIds": ["0021-functional-literacy"]},
+];
+
+function renderStoryMusic(fable) {
+  const themeId = storyThemeSongIds[fable.id];
+  const theme = themeId && Object.values(categoryGroupSongEditions).flat().find(song => song.id === themeId);
+  const related = storyRelatedSongs.filter(song => song.id !== theme?.id && song.storyIds.includes(fable.id));
+  if (!theme && !related.length) return "";
+  const categoryCode = fable.fieldCode.slice(0, 2);
+  const route = `/concept-fables/${fable.id}`;
+  function section(label, songs, subject) {
+    const controls = songs.map(song => renderCategorySongModule(song, categoryCode, route, subject)).join("");
+    return `<section class="field-music" aria-label="${escapeHtml(label)}"><h2>${escapeHtml(label)}</h2><div class="field-music-grid">${controls}</div></section>`;
+  }
+  const zh = currentLanguage === "zh";
+  const sections = [];
+  if (theme) sections.push(section(zh ? "故事主题曲 · AI 生成" : "Story theme song · AI-generated", [theme]));
+  if (related.length) sections.push(section(zh ? "相关歌曲 · AI 生成" : "Related songs · AI-generated", related, getConceptFableValue(fable, "conceptName")));
+  return sections.join("");
 }
 
 function renderConceptFableDetail(fableId) {
@@ -16066,8 +16101,7 @@ function renderConceptFableDetail(fableId) {
       </div>
     </aside>
     ${renderConceptFableModule(fable)}
-    ${renderStoryThemeSong(fable)}
-    ${renderFieldSongs(connectedField, `/concept-fables/${fable.id}`, storyThemeSongIds[fable.id] || "")}
+    ${renderStoryMusic(fable)}
     ${renderSiblingConceptFables(fable)}
     ${renderStoryRatingPanel(ratingArticle)}
     ${renderStoryNavigation(ratingArticle)}`;
@@ -21696,8 +21730,8 @@ function getFieldSongs(field) {
   return [...new Map(songs.filter(Boolean).map(song => [song.id, song])).values()];
 }
 
-function renderFieldSongs(field, songRoute, excludeSongId = "") {
-  const songs = getFieldSongs(field).filter(song => song.id !== excludeSongId);
+function renderFieldSongs(field, songRoute) {
+  const songs = getFieldSongs(field);
   if (!songs.length) return "";
   const label = currentLanguage === "zh" ? "学科歌曲 · AI 生成" : "Music from this subject · AI-generated";
   return `<section class="field-music" data-field-music="${escapeHtml(field.code)}" aria-label="${escapeHtml(label)}">
@@ -21717,9 +21751,8 @@ function getCategorySongSubject(song, categoryCode) {
   return [...new Set([subject, topic].filter(Boolean))].join(" · ");
 }
 
-function renderCategorySongButton(song, categoryCode, songRoute = `/categories/${categoryCode}`) {
+function renderCategorySongButton(song, categoryCode, songRoute = `/categories/${categoryCode}`, subject = getCategorySongSubject(song, categoryCode)) {
   const title = getCategorySongDisplayTitle(song);
-  const subject = getCategorySongSubject(song, categoryCode);
   const play = currentLanguage === "zh" ? "播放歌曲" : "Play song";
   return `<button type="button" class="category-song-trigger" data-category-song-id="${escapeHtml(song.id)}" data-song-category="${escapeHtml(categoryCode)}" data-song-route="${escapeHtml(songRoute)}" data-song-title="${escapeHtml(title)}" data-song-subject="${escapeHtml(subject)}" data-state="idle" aria-pressed="false" aria-label="${escapeHtml([play, title, subject].filter(Boolean).join(" · "))}">
     <span class="category-song-note" aria-hidden="true">♫</span>
@@ -21728,8 +21761,8 @@ function renderCategorySongButton(song, categoryCode, songRoute = `/categories/$
   </button><p class="category-song-module-status" role="status"></p>`;
 }
 
-function renderCategorySongModule(song, categoryCode, songRoute) {
-  return `<div class="category-song-module">${renderCategorySongButton(song, categoryCode, songRoute)}</div>`;
+function renderCategorySongModule(song, categoryCode, songRoute, subject) {
+  return `<div class="category-song-module">${renderCategorySongButton(song, categoryCode, songRoute, subject)}</div>`;
 }
 
 function refreshCategorySongModules() {
@@ -21760,14 +21793,10 @@ function resetCategorySongModules() {
 
 async function playCategorySongModule(button) {
   if (button.disabled) return;
-  const category = categories.find(item => item.code === button.dataset.songCategory);
-  const songs = category ? [categorySongTracks[category.code],
-    ...category.groups.flatMap(group => [categoryGroupSongTracks[group.code], ...(typeof categoryGroupSongEditions === "undefined" ? [] : categoryGroupSongEditions[group.code] || [])]),
-    ...(category.code === "02" ? ownerCulturalSongs : [])].filter(Boolean) : [];
-  const song = songs.find(item => item.id === button.dataset.categorySongId);
-  if (!song) return;
+  const songId = button.dataset.categorySongId;
+  if (!songId) return;
   const language = currentLanguage;
-  const songRoute = button.dataset.songRoute || `/categories/${category.code}`;
+  const songRoute = button.dataset.songRoute || `/categories/${button.dataset.songCategory}`;
   const renderToken = categorySongRenderToken;
   const operation = ++categorySongPlaybackToken;
   const isCurrent = () => operation === categorySongPlaybackToken && renderToken === categorySongRenderToken
@@ -21777,17 +21806,17 @@ async function playCategorySongModule(button) {
   const status = button.closest(".category-song-module").querySelector(".category-song-module-status");
   document.querySelectorAll(".category-song-module-status").forEach(item => { item.textContent = ""; });
   button.disabled = true;
-  categorySongPendingId = song.id;
+  categorySongPendingId = songId;
   refreshCategorySongModules();
   try {
     const player = await waitForCategorySongPlayer();
     if (!isCurrent()) return;
     const before = player.snapshot?.();
-    if (before?.id === song.id && before.playing) {
-      player.pause(song.id);
+    if (before?.id === songId && before.playing) {
+      player.pause(songId);
     } else {
-      const started = before?.id === song.id && typeof player.resume === "function"
-        ? await player.resume(song.id) : await player.play(song.id);
+      const started = before?.id === songId && typeof player.resume === "function"
+        ? await player.resume(songId) : await player.play(songId);
       if (isCurrent() && !started && player.snapshot?.().failed) {
         status.textContent = language === "zh" ? "暂时无法播放，请重试。" : "Could not play this song. Please retry.";
       }
@@ -24939,7 +24968,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.417").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.418").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

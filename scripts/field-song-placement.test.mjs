@@ -6,6 +6,10 @@ import vm from 'node:vm';
 const source = await readFile(new URL('../script.js', import.meta.url), 'utf8');
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 const ledger = JSON.parse(await readFile(new URL('../music/song-catalog.json', import.meta.url), 'utf8'));
+const storyData = {};
+vm.runInNewContext(await readFile(new URL('../content/field-fables.js', import.meta.url), 'utf8'), storyData);
+const stories = Array.from(storyData.MAPKAI_FIELD_CONCEPT_FABLES);
+const catalogById = new Map(ledger.songs.map(row => [row.id, row]));
 function literal(name, array = false) {
   const marker = `const ${name} = `, start = source.indexOf(marker);
   const end = source.indexOf(array ? '\n];' : '\n};', start);
@@ -70,16 +74,14 @@ test('the original broad-category recordings now appear inside their matching fo
   assert.ok(!h.render('0531').includes(song('Thermal Insulation').id));
 });
 
-test('subject and story music render accessible in-place controls for their own route in both languages', () => {
+test('the subject player renders accessible in-place controls in both languages', () => {
   for (const language of ['en', 'zh']) {
     const h = harness(language);
-    for (const route of ['/fields/0021', '/concept-fables/0021-literacy-story']) {
-      const markup = h.render('0021', route);
-      assert.match(markup, /class="field-music/);
-      assert.ok(markup.includes(`data-song-route="${route}"`));
-      assert.match(markup, /type="button"[^>]*class="category-song-trigger"/);
-      assert.doesNotMatch(markup, /aria-describedby="categoryCompanionTitle"|href="\/share\/song/);
-    }
+    const markup = h.render('0021');
+    assert.match(markup, /class="field-music/);
+    assert.ok(markup.includes('data-song-route="/fields/0021"'));
+    assert.match(markup, /type="button"[^>]*class="category-song-trigger"/);
+    assert.doesNotMatch(markup, /aria-describedby="categoryCompanionTitle"|href="\/share\/song/);
   }
 });
 
@@ -138,28 +140,121 @@ test('a real field with a slug id plays on both its short code route and full sl
   }
 });
 
-test('story theme is bound to its source and remains available in its subject', () => {
-  const id = '7fc66d32-03e6-41e8-bd72-044582308385';
-  for (const language of ['en', 'zh']) {
-    const h = harness(language);
-    assert.equal(h.songs('0011').filter(x => x.id === id).length, 1);
-    const field = fields.find(x => x.code === '0011');
-    assert.ok(h.render('0011').includes(id));
-    assert.ok(!h.context.renderFieldSongs(field, '/concept-fables/0011-prerequisite-structure', id).includes(id));
-    assert.equal(literal("storyThemeSongIds")["0011-prerequisite-structure"], id);
-    assert.ok(handler("renderConceptFableDetail").includes("renderStoryThemeSong(fable)"));
+function storyReader(language) {
+  const { context } = harness(language);
+  const reader = { innerHTML: '' };
+  const blank = () => '';
+  Object.assign(context, {
+    storyThemeSongIds: literal('storyThemeSongIds'), storyRelatedSongs: literal('storyRelatedSongs', true),
+    document: { getElementById: id => id === 'conceptFableReader' ? reader : null, querySelector: () => null },
+    getConceptFableById: id => stories.find(story => story.id === id),
+    getFieldByCode: code => fields.find(field => field.code === code),
+    getRatingArticleForConceptFable: () => null, t: key => key, resetCategorySongModules: blank,
+    refreshCategorySongModules: blank, getConceptFableDetailMetaText: blank,
+    renderStoryDetailHeader: blank, renderKnowledgeCrossLinks: blank, renderConceptFableModule: blank,
+    renderSiblingConceptFables: blank, renderStoryRatingPanel: blank, renderStoryNavigation: blank,
+  });
+  vm.runInContext(['getConceptFableValue', 'getConceptFableList', 'renderStoryMusic',
+    'renderConceptFableDetail'].map(handler).join('\n'), context);
+  return { context, render(id) { context.renderConceptFableDetail(id); return reader.innerHTML; } };
+}
+
+function controls(markup) {
+  return Array.from(markup.matchAll(/<button\b[^>]*\bdata-category-song-id="[^"]+"[^>]*>/g), ([button]) => {
+    const value = name => button.match(new RegExp(`\\b${name}="([^"]*)"`))?.[1];
+    return { categorySongId: value('data-category-song-id'), songTitle: value('data-song-title'),
+      songRoute: value('data-song-route'), songCategory: value('data-song-category'), songSubject: value('data-song-subject') };
+  });
+}
+
+test('each configured theme is available in its story and its formal subject', () => {
+  const h = harness();
+  const byId = new Map(stories.map(story => [story.id, story]));
+  for (const [storyId, recordingId] of Object.entries(literal('storyThemeSongIds'))) {
+    const story = byId.get(storyId);
+    assert.ok(story && catalogById.has(recordingId), storyId);
+    assert.equal(h.songs(story.fieldCode).filter(song => song.id === recordingId).length, 1, storyId);
   }
 });
 
-
-test('each new theme points to one story and its subject field', () => {
-  const map = literal('storyThemeSongIds');
-  for (const [story, id, field] of [['0211-framing','bf2cc9c5-407a-4bbd-81c0-b051c09ebd3a','0211'], ['0011-mastery-learning','f4446f54-73d1-4fda-bb98-6d5d5ffbad07','0011']]) {
-    assert.equal(map[story], id);
-    for (const language of ['en','zh']) {
-      const h = harness(language);
-      assert.equal(h.songs(field).filter(song => song.id === id).length, 1);
-      assert.ok(!h.context.renderFieldSongs(fields.find(f => f.code === field), '/concept-fables/'+story, id).includes(id));
+test('all story pages render only their own themes and eligible related recordings in both languages', () => {
+  const knownStories = new Set(stories.map(story => story.id));
+  for (const language of ['zh', 'en']) {
+    const h = storyReader(language);
+    const { storyThemeSongIds: themes, storyRelatedSongs: related } = h.context;
+    for (const [id, trackId] of Object.entries(themes)) {
+      assert.ok(knownStories.has(id) && catalogById.has(trackId), `Unknown theme mapping: ${id} / ${trackId}`);
+    }
+    for (const track of related) {
+      assert.equal(track.title, catalogById.get(track.id)?.songName, `Unknown title: ${track.id}`);
+      assert.ok(track.storyIds.length > 0, track.title);
+      for (const id of track.storyIds) assert.ok(knownStories.has(id), id);
+    }
+    for (const story of stories) {
+      const expected = new Set(related.filter(row => row.storyIds.includes(story.id)).map(row => row.id));
+      if (themes[story.id]) expected.add(themes[story.id]);
+      const buttons = controls(h.render(story.id));
+      assert.deepEqual(buttons.map(b => b.categorySongId).sort(), [...expected].sort(), `${language}: ${story.id}`);
+      for (const button of buttons) {
+        assert.equal(button.songRoute, '/concept-fables/' + story.id);
+        assert.equal(button.songTitle, h.context.escapeHtml(catalogById.get(button.categorySongId).songName));
+        if (button.categorySongId !== themes[story.id]) {
+          const concept = h.context.getConceptFableValue(story, 'conceptName');
+          assert.equal(button.songSubject, h.context.escapeHtml(concept), `${language}: ${story.id}`);
+        }
+      }
+    }
+    for (const [id, number] of [['0542-sampling-bias', 31], ['0921-person-centred-care', 19]]) {
+      const track = ledger.songs.find(row => row.number === number);
+      assert.ok(related.some(row => row.id === track.id && row.storyIds.includes(id)), `Missing ${number} on ${id}`);
+      assert.notEqual(themes[id], track.id, `Related track ${number} shown as a dedicated theme`);
+      for (const sibling of stories.filter(story => story.fieldCode === id.slice(0, 4) && story.id !== id)) {
+        assert.ok(!controls(h.render(sibling.id)).some(button => button.categorySongId === track.id), sibling.id);
+      }
     }
   }
+});
+
+test('matching theme and related IDs render once while a distinct related song keeps its own heading', () => {
+  for (const language of ['zh', 'en']) {
+    const h = storyReader(language);
+    const id = '0011-prerequisite-structure', theme = catalogById.get(h.context.storyThemeSongIds[id]);
+    const other = ledger.songs.find(track => track.number === 31);
+    h.context.storyRelatedSongs = [theme, other].map(track => ({ id: track.id, title: track.songName, storyIds: [id] }));
+    const sections = [...h.render(id).matchAll(/<section\b[^>]*>([\s\S]*?)<\/section>/g)]
+      .map(([, content]) => ({ heading: content.match(/<h2[^>]*>(.*?)<\/h2>/)?.[1], buttons: controls(content) }))
+      .filter(section => section.buttons.length);
+    assert.equal(sections.length, 2);
+    const themeSection = sections.find(s => s.buttons.some(b => b.categorySongId === theme.id));
+    const relatedSection = sections.find(s => s.buttons.some(b => b.categorySongId === other.id));
+    assert.match(themeSection.heading, language === 'zh' ? /主题曲/ : /theme song/i);
+    assert.match(relatedSection.heading, language === 'zh' ? /相关|延伸/ : /related|companion/i);
+    assert.equal(themeSection.buttons.length, 1);
+    assert.equal(relatedSection.buttons.length, 1);
+  }
+});
+
+test('a related track from a different subject plays, pauses and resumes on its story page', async () => {
+  const h = storyReader('zh'), ctx = h.context, storyId = '0542-sampling-bias';
+  const id = ledger.songs.find(song => song.number === 31).id;
+  const dataset = controls(h.render(storyId)).find(song => song.categorySongId === id);
+  assert.ok(dataset, 'Expected sampling-bias recording from the social sciences catalog');
+  const status = { textContent: '' }, calls = [];
+  const button = { dataset, disabled: false, isConnected: true, setAttribute() {}, removeAttribute() {},
+    closest: () => ({ querySelector: () => status }) };
+  let state = { id: null, playing: false };
+  const dock = { snapshot: () => state, play: async id => { calls.push(['play', id]); state = { id, playing: true }; return true; },
+    pause: id => { calls.push(['pause', id]); state = { id, playing: false }; },
+    resume: async id => { calls.push(['resume', id]); state = { id, playing: true }; return true; } };
+  const route = '/concept-fables/' + storyId;
+  Object.assign(ctx, { window: { location: { pathname: route }, MapKAIMusicDock: dock },
+    waitForCategorySongPlayer: () => Promise.resolve(dock), normalizeRoute: value => value,
+    ownerCulturalSongs: [], categorySongRenderToken: 0, categorySongPlaybackToken: 0, categorySongPendingId: null });
+  ctx.document.querySelectorAll = selector => selector === '[data-category-song-id]' ? [button] : [status];
+  vm.runInContext(['playCategorySongModule', 'refreshCategorySongModules'].map(handler).join('\n'), ctx);
+  await ctx.playCategorySongModule(button);
+  await ctx.playCategorySongModule(button);
+  await ctx.playCategorySongModule(button);
+  assert.deepEqual(calls, [['play', id], ['pause', id], ['resume', id]]);
+  assert.equal(ctx.window.location.pathname, route);
 });
