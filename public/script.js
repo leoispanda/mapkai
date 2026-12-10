@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.391";
+const appVersion = "0.1.392";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15989,7 +15989,10 @@ const storyThemeSongIds = {
   "0831-bycatch": "77ec7c84-f1ca-4445-bdbe-6882315c196e",
   "0613-software-testing": "e1e6b73f-2c80-4b9d-b446-ea5d599865b5",
   "0232-focalization": "6bc726c7-8858-45c6-9524-c863e9903da0",
-  "0922-attachment": "cf195e53-985b-4f23-a6d0-7c91d131ac40"
+  "0922-attachment": "cf195e53-985b-4f23-a6d0-7c91d131ac40",
+  "0222-source-criticism": "9c2e9f0d-0f37-42fc-a2c5-7538d3b6c94f",
+  "0221-theological-hermeneutics": "9714c8f7-efc3-4d77-9e1b-b216eaf3515c",
+  "0312-collective-action-problem": "a06bf8c3-7933-4ec1-9d93-3e83e90196db"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19927,6 +19930,27 @@ const categoryGroupSongEditions = {
         "zh": "经济学",
         "en": "Economics"
       }
+    },
+    {
+      "id": "a06bf8c3-7933-4ec1-9d93-3e83e90196db",
+      "title": "195 Put My Name Down - MapKAI - Political sciences and civics - Collective action problem",
+      "durationSeconds": 110.02775,
+      "meta": {
+        "zh": "英文 · 原版 · 1:50 · 待听审",
+        "en": "English · Original · 1:50 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《星期三早上的六个名字》创作。",
+        "en": "A story-theme song for Six Names for Wednesday Morning."
+      },
+      "style": {
+        "zh": "歌剧终场合唱 · 原始歌词",
+        "en": "Operatic choral finale · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "政治科学与公民学",
+        "en": "Political sciences and civics"
+      }
     }
   ],
   "061": [
@@ -20511,6 +20535,48 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "哲学与伦理",
         "en": "Philosophy and ethics"
+      }
+    },
+    {
+      "id": "9c2e9f0d-0f37-42fc-a2c5-7538d3b6c94f",
+      "title": "193 What Shall I Write? - MapKAI - History and archaeology - Source criticism",
+      "durationSeconds": 108.042417,
+      "meta": {
+        "zh": "英文 · 原版 · 1:48 · 待听审",
+        "en": "English · Original · 1:48 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那间仓库该写成什么》创作。",
+        "en": "A story-theme song for What Should the Label Say About That Warehouse?."
+      },
+      "style": {
+        "zh": "歌剧女中音咏叹调 · 原始歌词",
+        "en": "Operatic mezzo-soprano aria · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "历史与考古",
+        "en": "History and archaeology"
+      }
+    },
+    {
+      "id": "9714c8f7-efc3-4d77-9e1b-b216eaf3515c",
+      "title": "194 Wait for One Another - MapKAI - Religion and theology - Theological hermeneutics",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那张写着“彼此等候”的卡片》创作。",
+        "en": "A story-theme song for The Card That Says “Wait for One Another”."
+      },
+      "style": {
+        "zh": "歌剧女高音与男高音二重唱 · 原始歌词",
+        "en": "Operatic soprano–tenor duet · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "宗教与神学",
+        "en": "Religion and theology"
       }
     }
   ],
@@ -21227,7 +21293,10 @@ const categorySongTopicLabelsZh = {
   "Bycatch and ecosystem-based fisheries": "兼捕与生态系统渔业",
   "Software testing and feedback": "软件测试与反馈",
   "Focalization": "叙事聚焦",
-  "Attachment": "依恋"
+  "Attachment": "依恋",
+  "Source criticism": "史料批判",
+  "Theological hermeneutics": "神学诠释",
+  "Collective action problem": "集体行动困境"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21521,6 +21590,15 @@ const categorySongEditionFieldCodes = {
   ],
   "cf195e53-985b-4f23-a6d0-7c91d131ac40": [
     "0922"
+  ],
+  "9c2e9f0d-0f37-42fc-a2c5-7538d3b6c94f": [
+    "0222"
+  ],
+  "9714c8f7-efc3-4d77-9e1b-b216eaf3515c": [
+    "0221"
+  ],
+  "a06bf8c3-7933-4ec1-9d93-3e83e90196db": [
+    "0312"
   ]
 };
 

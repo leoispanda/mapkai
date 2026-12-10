@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 193,
+  "nextNumber": 196,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2448,6 +2448,45 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "192 I'll Be Right Here - MapKAI - Child care and youth services - Attachment"
+    },
+    {
+      "id": "9c2e9f0d-0f37-42fc-a2c5-7538d3b6c94f",
+      "number": 193,
+      "numberLabel": "193",
+      "songName": "What Shall I Write?",
+      "subjectName": "History and archaeology",
+      "canonicalSubjectName": "History and archaeology",
+      "conceptName": "Source criticism",
+      "createdAt": "2026-12-10T06:56:23.847Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "193 What Shall I Write? - MapKAI - History and archaeology - Source criticism"
+    },
+    {
+      "id": "9714c8f7-efc3-4d77-9e1b-b216eaf3515c",
+      "number": 194,
+      "numberLabel": "194",
+      "songName": "Wait for One Another",
+      "subjectName": "Religion and theology",
+      "canonicalSubjectName": "Religion and theology",
+      "conceptName": "Theological hermeneutics",
+      "createdAt": "2026-12-10T06:56:23.848Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "194 Wait for One Another - MapKAI - Religion and theology - Theological hermeneutics"
+    },
+    {
+      "id": "a06bf8c3-7933-4ec1-9d93-3e83e90196db",
+      "number": 195,
+      "numberLabel": "195",
+      "songName": "Put My Name Down",
+      "subjectName": "Political sciences and civics",
+      "canonicalSubjectName": "Political sciences and civics",
+      "conceptName": "Collective action problem",
+      "createdAt": "2026-12-10T06:56:23.849Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "195 Put My Name Down - MapKAI - Political sciences and civics - Collective action problem"
     }
   ]
 }
