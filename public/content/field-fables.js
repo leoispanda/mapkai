@@ -27694,33 +27694,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1014",
     "fieldTitle": "Sports",
     "fieldTitleZh": "体育",
-    "title": "The Barbell That Grew Heavier Every Day",
-    "titleZh": "每天都比昨天重的杠铃",
-    "summary": "A lifter defines progress as adding one plate every day; strength rises first, then technique fails before pain stops the programme.",
-    "summaryZh": "举重手把进步理解为每天多加一片铁，力量最初上升，后来动作先坏，疼痛再替训练表喊停。",
+    "title": "The Tape Line Moved Again",
+    "titleZh": "胶带线又往后移了",
+    "summary": "Rory wants to stand farther from the bowl each week. At the far line his red beanbag stops short.",
+    "summaryZh": "小陶每周都想离筐更远一点。到了最远那道线，沙包在筐前停住了。",
     "storyParagraphs": [
-      "Weightlifter Tao Rui had eight weeks before national selection and one season left on a small sponsorship. His sponsor wanted a heavier training clip every morning. Tao adopted a rule simple enough for viewers to understand: add one plate every day. The first two weeks brought quick gains, applause, and renewed product orders. He treated soreness as proof that the rule worked and filmed even after nights of poor sleep.",
-      "By week four the bar was heavier but his squat twisted toward the right. His grip opened during pulls, and warm-up weights felt slow. Coach Wei erased the day's target. Tao restored it, arguing that a repeated or lighter load would look like retreat. He completed one ugly lift for the camera; afterward his hand shook too much to fasten the collar on the bar.",
-      "The sponsor had already printed Tao's name across the exhibition tickets. Wei signed his withdrawal, returned the appearance fee, and accepted the contract penalty. At the empty platform she showed him the records: demand had risen daily while sleep, technique, and performance were falling. A body could adapt when challenge exceeded what it had already accommodated and recovery remained possible. When demand outran recovery, fatigue and breakdown accumulated instead. Outside the curtain, an assistant pasted refund notices across every ticket bearing Tao's name; the sponsor telephoned twice that hour. Tao sat behind the platform curtain listening to another athlete receive the applause, with the unused lifting belt across his knees.",
-      "The replacement plan still progressed, but not by weight alone. Sets, repetitions, speed, range, complexity, and frequency changed according to the selection goal. Lighter days and a recovery week created space between rises. Wei tracked technique, performance, sleep, and symptoms and adjusted for Tao; pain or abnormal loss of function triggered assessment rather than a test of character. No single percentage was suitable for every athlete or sport.",
-      "Tao rebuilt a stable movement with lighter loads. One week repeated the same weight, and the next reduced total work before increasing again. The sponsor posted no daily record and threatened to leave. Tao kept the plan. At a closed trial he lifted less than his old social-media promise but completed every attempt cleanly, preserving his chance to appear at selection.",
-      "In his final heavy session, Tao asked for the large plate leaning against the wall. Wei waited. He looked at the day's bar speed, chose a small plate instead, and locked it on each side. The larger pair remained dusty where his early videos had placed them."
+      "The red beanbag landed on its corner and stopped short of the bowl. Rory’s sister had already moved his name back one line on the park club board. He was about to send her back for it. He’d promised to move farther from the bowl every week and he’d just reached the far line. From the near line, putting a beanbag in the bowl had started to feel easy.",
+      "Ed gave him the red bag again. “Want to see what the middle line feels like?” Rory took a step towards the same bowl and tried from there. He watched one bag catch the rim and the next land inside. Two of his five went in. At the far line only one had gone in.",
+      "The next Saturday Rory nearly moved his name before he picked up a bag. He remembered the pile in front of the bowl and played from the middle line again. His sister started to walk forwards to fetch one, then stopped because it had dropped in. Four out of five went in that day. When he came back the following week, he used the same bowl and the same line and got four again.",
+      "Before they put the bowl away, he pulled the tape up and pressed it down a little farther away. His sister reached for his name on the board. “Where this time?” He pointed to the new strip of tape. “Here. Let’s see how this goes.”"
     ],
     "storyParagraphsZh": [
-      "举重手陶锐距离全国选拔还有八周，小额赞助也只剩一个赛季。赞助商要求他每天早晨发布更重的训练片段。陶锐定下观众最容易理解的规则：每天多一片铁。头两周进步很快，掌声和产品订单一起来。他把酸痛当成规则有效的证明，睡眠不足也照样开机拍摄。",
-      "第四周，杠铃更重，深蹲却总向右歪；抓举时手指松开，连热身重量都显得迟缓。魏教练擦掉当天目标，陶锐又写回去，说重复或减轻会像退步。他为镜头勉强完成一次变形动作，结束后手抖得连杠铃卡扣都扣不上。",
-      "赞助方早把陶锐的名字印满表演赛门票。魏教练签下退赛单，退回出场费，并承担合同罚款。在空训练台上，她把记录摊开：要求每天增加，睡眠、动作和表现却一起下降。身体在挑战超过既有适应、又有恢复余地时才可能改变；若要求跑在恢复前面，堆积的只是疲劳与动作崩坏。帘外，助理正把退款通知贴到每张印着陶锐名字的票上，赞助商也连打两次电话。陶锐坐在举重台后的帘子里，听另一名选手接过掌声，没用上的腰带横在膝上。",
-      "替代计划仍然进步，却不只增加重量。组数、次数、速度、动作范围、复杂度和频率依照选拔目标改变；轻日和恢复周隔开上升。魏教练观察动作、表现、睡眠与症状，按陶锐本人调整；疼痛或异常功能下降要接受评估，不拿来考验意志。一个百分比无法适合所有人和所有项目。",
-      "陶锐先用轻重量重建稳定动作。一周重复原重量，下一周还降低总量，然后才再次增加。赞助商等不到每日纪录，威胁撤约，陶锐仍守住计划。一次封闭测试里，他举得低于旧视频承诺，却把每次试举都干净完成，保住了参加选拔的机会。",
-      "最后一次重训，陶锐指向靠墙的大铁片。魏教练没有回答。他看过当天杠速，改拿一块小片锁在两边。那对大铁片仍积着灰，停在他早期视频摆放的位置。"
+      "红沙包尖儿先着地，停在筐前面一点。妹妹已经把公园小组板上小陶的名字往回挪了一格。他差点让她放回去。他说好了每周都要站得离筐远一些，今天刚挪到最远那道线。从近线投的时候，沙包进筐已经挺容易了。",
+      "老魏把红沙包递回去：“想不想试试中间那条？”小陶朝原来的筐走近一步，从那儿投。一个沙包擦着筐沿掉了下来，下一个进了筐。五个里进了两个。站最远那条线时，五个只进了一个。",
+      "下个周六再来，他差点还没拿沙包就先去挪名字，又想起上回落在筐前的那一堆。这次他还是站中线。妹妹刚想上前捡一个沙包，就停下了，沙包落在筐里。那天五个进了四个。下周再来，还是这条线和这个筐，他又投进了四个。",
+      "收筐以前，他把胶带揭起来，往后一点又贴下去。妹妹伸手去挪板上他的名字。“这回去哪儿？”他指给她看新贴的那一截：“这儿。先试试。”"
     ],
     "conceptName": "Progressive overload",
     "conceptNameZh": "渐进超负荷",
     "explanationParagraphs": [
-      "Progressive overload gradually increases or changes training demands beyond the accustomed level to stimulate specific adaptation while balancing recovery, technique, goals, and individual response. Load can change through weight, repetitions, sets, speed, range, complexity, or frequency. It is not continuous maximal effort, a fixed progression formula, or permission to train through pain and danger signs."
+      "Progressive overload means gradually increasing training demands as a person adapts, allowing for recovery and the quality of the movement. Rory’s game illustrates the smaller idea of increasing a challenge in steps. At the far line only one of five bags goes in. At the middle line he starts with two and later gets four on two separate visits using the same bowl. That is the evidence he uses to try a small change in distance.",
+      "The game shows performance on this particular task. Keeping most of the conditions the same makes it easier to see how someone is doing at the current challenge before deciding whether to increase it."
     ],
     "explanationParagraphsZh": [
-      "渐进超负荷是逐步提高或改变训练要求，使刺激超过已适应水平并促成特异适应，同时同恢复、技术、目标和个体反应平衡。负荷可通过重量、次数、组数、速度、范围、复杂度或频率变化。它不是持续最大努力、固定增长公式，也不许可带着疼痛和危险警讯强行训练。"
+      "渐进超负荷指随适应的变化有计划地增加训练要求，并给恢复和动作质量留空间。本篇用投沙包说明其中的逐步加挑战。站到远线时小陶五个只进一个。在同一个筐与中线处，他起初进两个，后来两次进四个。这给他现有难度下比较稳定的线索，才决定试一小截更远的线。",
+      "投进更多是这项小游戏里的表现变化。逐步加难度可以只改一个与目标相干的条件，等新的表现有了依据，再商量接下来要不要变。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -27730,11 +27728,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "看他站在哪一条线，以及在同一条线上重复看到的结果。",
+      "diagramTitle": "挑战可以一步一步加",
+      "diagramSteps": [
+        "远线落短",
+        "换中线、筐保持原样",
+        "同一处再试几回",
+        "决定要不要再退一点"
+      ],
+      "diagramStepNotes": [
+        "离筐最远时五投一中，进筐还不稳定。",
+        "五个进两个，至少有几次能够对准。",
+        "后面两次是同一线、同一个筐，各进四个。",
+        "挪一小截再试，先看新的结果。"
+      ],
+      "mapping": [
+        "胶带线的位置 → 这项任务的难度。",
+        "同样条件下反复投中的记录 → 在这个难度上做到什么。",
+        "一小截新的位置 → 依已有表现增加的一点要求。"
+      ],
+      "boundary": "沙包游戏示意如何按可观察表现逐步加难度。实际体能训练还取决于目标、动作、个人状况与恢复，需要按人和活动判断。",
+      "reflection": "桌上滚珠游戏有大小不同的目标圈。一个人两回都能进大圈。怎样下一次只改一点挑战，并知道要不要暂时保留新难度？"
+    },
+    "module": {
+      "intro": "Track the line he uses and what happens when he uses that line again.",
+      "diagramTitle": "A challenge can grow one step at a time",
+      "diagramSteps": [
+        "Watch bags fall short from the far line",
+        "Use the middle line and the same bowl",
+        "Repeat with the same setup",
+        "Decide whether to move a little farther away"
+      ],
+      "diagramStepNotes": [
+        "Rory gets one bag in out of five from the far line.",
+        "He gets two in out of five from the middle line the first time.",
+        "He gets four in on each of two later visits under the same conditions.",
+        "He moves a small amount and sees how the next round goes."
+      ],
+      "mapping": [
+        "Position of the tape → Difficulty of this particular task.",
+        "Repeated results under the same conditions → How Rory is doing at the current difficulty.",
+        "A short move back → One modest change in the demand."
+      ],
+      "boundary": "The beanbag example is about an observable increase in game difficulty. Physical training loads depend on the person, the activity, the movement and recovery.",
+      "reflection": "A tabletop marble game has targets with different-sized rings. Someone reaches the largest ring on two visits. What small change in difficulty could they try, and what would help them decide whether to stay with it for a while?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Weightlifter Tao Rui had eight weeks before national selection and one season left on a small sponsorship. His sponsor wanted a heavier training clip every morning. Tao adopted a rule simple enough for viewers to understand: add one plate every day. The first two weeks brought quick gains, applause, and renewed product orders. He treated soreness as proof that the rule worked and filmed even after nights of poor sleep.\n\nBy week four the bar was heavier but his squat twisted toward the right. His grip opened during pulls, and warm-up weights felt slow. Coach Wei erased the day's target. Tao restored it, arguing that a repeated or lighter load would look like retreat. He completed one ugly lift for the camera; afterward his hand shook too much to fasten the collar on the bar.\n\nThe sponsor had already printed Tao's name across the exhibition tickets. Wei signed his withdrawal, returned the appearance fee, and accepted the contract penalty. At the empty platform she showed him the records: demand had risen daily while sleep, technique, and performance were falling. A body could adapt when challenge exceeded what it had already accommodated and recovery remained possible. When demand outran recovery, fatigue and breakdown accumulated instead. Outside the curtain, an assistant pasted refund notices across every ticket bearing Tao's name; the sponsor telephoned twice that hour. Tao sat behind the platform curtain listening to another athlete receive the applause, with the unused lifting belt across his knees.\n\nThe replacement plan still progressed, but not by weight alone. Sets, repetitions, speed, range, complexity, and frequency changed according to the selection goal. Lighter days and a recovery week created space between rises. Wei tracked technique, performance, sleep, and symptoms and adjusted for Tao; pain or abnormal loss of function triggered assessment rather than a test of character. No single percentage was suitable for every athlete or sport.\n\nTao rebuilt a stable movement with lighter loads. One week repeated the same weight, and the next reduced total work before increasing again. The sponsor posted no daily record and threatened to leave. Tao kept the plan. At a closed trial he lifted less than his old social-media promise but completed every attempt cleanly, preserving his chance to appear at selection.\n\nIn his final heavy session, Tao asked for the large plate leaning against the wall. Wei waited. He looked at the day's bar speed, chose a small plate instead, and locked it on each side. The larger pair remained dusty where his early videos had placed them.",
-    "storyBodyZh": "举重手陶锐距离全国选拔还有八周，小额赞助也只剩一个赛季。赞助商要求他每天早晨发布更重的训练片段。陶锐定下观众最容易理解的规则：每天多一片铁。头两周进步很快，掌声和产品订单一起来。他把酸痛当成规则有效的证明，睡眠不足也照样开机拍摄。\n\n第四周，杠铃更重，深蹲却总向右歪；抓举时手指松开，连热身重量都显得迟缓。魏教练擦掉当天目标，陶锐又写回去，说重复或减轻会像退步。他为镜头勉强完成一次变形动作，结束后手抖得连杠铃卡扣都扣不上。\n\n赞助方早把陶锐的名字印满表演赛门票。魏教练签下退赛单，退回出场费，并承担合同罚款。在空训练台上，她把记录摊开：要求每天增加，睡眠、动作和表现却一起下降。身体在挑战超过既有适应、又有恢复余地时才可能改变；若要求跑在恢复前面，堆积的只是疲劳与动作崩坏。帘外，助理正把退款通知贴到每张印着陶锐名字的票上，赞助商也连打两次电话。陶锐坐在举重台后的帘子里，听另一名选手接过掌声，没用上的腰带横在膝上。\n\n替代计划仍然进步，却不只增加重量。组数、次数、速度、动作范围、复杂度和频率依照选拔目标改变；轻日和恢复周隔开上升。魏教练观察动作、表现、睡眠与症状，按陶锐本人调整；疼痛或异常功能下降要接受评估，不拿来考验意志。一个百分比无法适合所有人和所有项目。\n\n陶锐先用轻重量重建稳定动作。一周重复原重量，下一周还降低总量，然后才再次增加。赞助商等不到每日纪录，威胁撤约，陶锐仍守住计划。一次封闭测试里，他举得低于旧视频承诺，却把每次试举都干净完成，保住了参加选拔的机会。\n\n最后一次重训，陶锐指向靠墙的大铁片。魏教练没有回答。他看过当天杠速，改拿一块小片锁在两边。那对大铁片仍积着灰，停在他早期视频摆放的位置。",
-    "explanation": "Progressive overload gradually increases or changes training demands beyond the accustomed level to stimulate specific adaptation while balancing recovery, technique, goals, and individual response. Load can change through weight, repetitions, sets, speed, range, complexity, or frequency. It is not continuous maximal effort, a fixed progression formula, or permission to train through pain and danger signs.",
-    "explanationZh": "渐进超负荷是逐步提高或改变训练要求，使刺激超过已适应水平并促成特异适应，同时同恢复、技术、目标和个体反应平衡。负荷可通过重量、次数、组数、速度、范围、复杂度或频率变化。它不是持续最大努力、固定增长公式，也不许可带着疼痛和危险警讯强行训练。"
+    "storyBody": "The red beanbag landed on its corner and stopped short of the bowl. Rory’s sister had already moved his name back one line on the park club board. He was about to send her back for it. He’d promised to move farther from the bowl every week and he’d just reached the far line. From the near line, putting a beanbag in the bowl had started to feel easy.\n\nEd gave him the red bag again. “Want to see what the middle line feels like?” Rory took a step towards the same bowl and tried from there. He watched one bag catch the rim and the next land inside. Two of his five went in. At the far line only one had gone in.\n\nThe next Saturday Rory nearly moved his name before he picked up a bag. He remembered the pile in front of the bowl and played from the middle line again. His sister started to walk forwards to fetch one, then stopped because it had dropped in. Four out of five went in that day. When he came back the following week, he used the same bowl and the same line and got four again.\n\nBefore they put the bowl away, he pulled the tape up and pressed it down a little farther away. His sister reached for his name on the board. “Where this time?” He pointed to the new strip of tape. “Here. Let’s see how this goes.”",
+    "storyBodyZh": "红沙包尖儿先着地，停在筐前面一点。妹妹已经把公园小组板上小陶的名字往回挪了一格。他差点让她放回去。他说好了每周都要站得离筐远一些，今天刚挪到最远那道线。从近线投的时候，沙包进筐已经挺容易了。\n\n老魏把红沙包递回去：“想不想试试中间那条？”小陶朝原来的筐走近一步，从那儿投。一个沙包擦着筐沿掉了下来，下一个进了筐。五个里进了两个。站最远那条线时，五个只进了一个。\n\n下个周六再来，他差点还没拿沙包就先去挪名字，又想起上回落在筐前的那一堆。这次他还是站中线。妹妹刚想上前捡一个沙包，就停下了，沙包落在筐里。那天五个进了四个。下周再来，还是这条线和这个筐，他又投进了四个。\n\n收筐以前，他把胶带揭起来，往后一点又贴下去。妹妹伸手去挪板上他的名字。“这回去哪儿？”他指给她看新贴的那一截：“这儿。先试试。”",
+    "explanation": "Progressive overload means gradually increasing training demands as a person adapts, allowing for recovery and the quality of the movement. Rory’s game illustrates the smaller idea of increasing a challenge in steps. At the far line only one of five bags goes in. At the middle line he starts with two and later gets four on two separate visits using the same bowl. That is the evidence he uses to try a small change in distance.\n\nThe game shows performance on this particular task. Keeping most of the conditions the same makes it easier to see how someone is doing at the current challenge before deciding whether to increase it.",
+    "explanationZh": "渐进超负荷指随适应的变化有计划地增加训练要求，并给恢复和动作质量留空间。本篇用投沙包说明其中的逐步加挑战。站到远线时小陶五个只进一个。在同一个筐与中线处，他起初进两个，后来两次进四个。这给他现有难度下比较稳定的线索，才决定试一小截更远的线。\n\n投进更多是这项小游戏里的表现变化。逐步加难度可以只改一个与目标相干的条件，等新的表现有了依据，再商量接下来要不要变。"
   },
   {
     "id": "1014-periodisation",
@@ -27743,33 +27787,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1014",
     "fieldTitle": "Sports",
     "fieldTitleZh": "体育",
-    "title": "The Runner Who Had to Peak Every Week",
-    "titleZh": "每个星期都要到达巅峰的跑手",
-    "summary": "A sponsor demands a runner's best time every Saturday; she wins repeated training trials and reaches the real final with no fresh strength left.",
-    "summaryZh": "赞助商要求跑手每周六都跑出最好成绩，她在训练场一次次获胜，真正决赛到来时，双腿却没有留下任何新鲜力气。",
+    "title": "The Saturday They Were Saving For",
+    "titleZh": "留给那个周六",
+    "summary": "Nina has already drawn four more boxes for singles scores. A tap of paddles reminds her that the open-day match is doubles.",
+    "summaryZh": "黎澄已经画好四个单打比分空格。阿里的球拍碰上她的球拍，提醒他们开放日要打的是双打。",
     "storyParagraphs": [
-      "Runner Li Cheng's first sponsor renewed its support only if she posted a public time trial every Saturday. Her coach feared that an easy week would look like lost fitness, so he scheduled near-race intensity again and again and kept Friday training hard. At first Li improved. Each weekend brought a faster number, a new clip, and another month of funding. The sponsor called the schedule proof that she could peak on command.",
-      "After two months, Li woke before dawn, her calves stayed tight, and small injuries returned. Speed stopped improving. The coach answered every poor result with extra repetitions because the next Saturday was already advertised. One week before the national final, Li forced out her fastest trial. At the real start she knew the pace perfectly, but on the last lap her legs would no longer answer. She finished outside selection.",
-      "The sponsor immediately proposed another test to show recovery. The station advertisement was already lit. Mara, the new training lead, turned down the public schedule and withdrew Li for six quiet weeks, losing a campaign payment. She spread the season's race dates, travel, and recovery needs across the floor. The weekly peaks had spent readiness before the only day on which it mattered. Li packed the sponsor vest into a drawer and watched the campaign disappear from the station screens. For six Saturdays she trained without a camera, recording resting pulse, sleep, soreness, and pace in a paper notebook. The first week felt humiliating because the empty page where a public result should have been looked like failure. Her old trial bib stayed folded underneath it.",
-      "Early blocks now developed general capacity and robust movement; later work increased event-specific speed and tactics. Total work reduced before key races so accumulated adaptation could appear, and recovery followed competition. Strength, speed, technique, and endurance took turns receiving emphasis. Short cycles nested inside longer ones, and no session tried to maximize every ability.",
-      "Mara did not worship the calendar. Performance, fatigue, injury, travel, sleep, and life pressure could change the next week. The sequence was revised when Li's response differed from the forecast, and another runner used a different pattern. Names on phases mattered less than arranging stress and recovery so the required ability was available at the target moment.",
-      "The night before Li's next final, the sponsor asked for one last timed lap. She completed only a brief easy run, wiped rain from her shoes, and set them beside the hotel door. When the message came again, the laces remained tucked inside until morning."
+      "“Is it your ball or mine?” Eli went after Nina’s return and bumped his paddle against hers. The community centre’s open day was a month away. They’d agreed to play doubles, and the card for the event said the partners had to alternate. Above the table was a row of Saturday singles scores. Nina had already drawn another four boxes.",
+      "They took the calendar off the wall. Nina left the first slots for controlling the ball, since Eli still sent his returns too far across the table. They used the middle slots to play in pairs and check the order as they went. The last slot was shorter. They would confirm who served first and where each partner waited, then put the equipment in the hall.",
+      "Before their last doubles practice, the centre rang. The table wouldn’t be free. A friend offered a table that afternoon, but only two of them would be able to get there. Nina checked when all four could come, crossed out an extra singles game in the following week and gave that slot to the pairs. They kept the short check before the open day.",
+      "At the match, Eli picked up his paddle and watched Nina return the ball. There was room for him to step in on the next shot. At the side of the table, Nina’s pencil lay across the old score sheet in its box."
     ],
     "storyParagraphsZh": [
-      "跑手黎澄获得第一份赞助，续约条件是每周六公开一次计时。教练怕轻松一周会被看成退步，便反复安排接近比赛的强度，星期五也照常练重。起初黎澄不断提高，每个周末都有更快数字、新影片和下个月经费。赞助商说，这证明她能按要求到达巅峰。",
-      "两个月后，黎澄总在天亮前醒来，小腿持续发紧，小伤反复，速度也不再提高。每次成绩下降，教练就增加训练，因为下周直播已经宣传。全国决赛前一周，她硬跑出最快测试；真正站上起点时，她熟悉每一段节奏，最后一圈双腿却不再听使唤，最终落选。",
-      "赞助商马上提出再测一次，证明她已恢复，车站广告也已经亮起。新训练负责人玛拉退掉公开日程，让黎澄安静退出六周，也失去一笔宣传费用。她把全季比赛、旅行和恢复日摊在地板上；那些每周制造的高峰，已经在真正需要之前花掉了准备状态。黎澄把赞助背心收进抽屉，眼看宣传从车站屏幕撤下。此后六个星期六没有镜头，她只在纸本记录静息脉搏、睡眠、酸痛和配速。第一周尤其难熬，原本该放公开成绩的位置一片空白，看起来就像失败。",
-      "前段训练改为建立一般能力和稳健动作，后段才增加专项速度与战术；关键比赛前减少总量，让已经形成的适应显露，赛后安排恢复。力量、速度、技术和耐力轮流成为重点，小周期嵌在更长周期里，没有一天同时把所有能力推到最高。",
-      "玛拉没有把日历当命令。表现、疲劳、伤病、旅行、睡眠和生活压力都可能改变下一周；黎澄的反应若偏离预测，次序就会重排，另一名跑手也使用不同方案。阶段名称并不值钱，重要的是把压力与恢复排好，让目标能力在目标时刻可用。",
-      "下一次决赛前夜，赞助商要求再跑一个计时圈。黎澄只完成短暂轻松跑，擦去鞋面的雨水，把跑鞋放在酒店门边。催促消息再次亮起时，鞋带仍收在鞋内，直到清晨。"
+      "“这球你接还是我接？”阿里上去接球时，自己的拍子碰到了黎澄的拍子。离社区中心开放日还有一个月。他俩答应打一场双打，比赛卡上写着搭档要轮流接球。球台上方是一排周六单打比分。黎澄已经又画好四个空格。",
+      "他们把日历从墙上拿下来。最前面几次还是留着练控球，阿里回过来的球时常飞到桌外。中间几次两两配对，边打边确认顺序。最后一次少留些时间，确认谁先发球、搭档等在哪里，再把器材摆到礼堂去。",
+      "最后一次双打练习前，中心打来电话，说那次球台腾不出来。朋友说下午能借一张台，不过这次只有两个人去得了。黎澄问过四个人都有空的时间，把下一周临时加的单打赛划掉，把那个时间留给两对搭档。开放日前那次短一点的检查还照常做。",
+      "打到双打那场时，阿里拿着球拍，看黎澄把球回过去。他旁边留着空，他能往前一步接下一球。球台侧边，黎澄的铅笔还横在盒子里的旧比分表上。"
     ],
     "conceptName": "Periodisation",
     "conceptNameZh": "周期化训练",
     "explanationParagraphs": [
-      "Periodisation organizes training load and content across time, coordinating adaptation, fatigue, recovery, specificity, and sequencing within nested cycles so target performance is ready at important periods. Plans should respond to performance, injury, competition, and life stress. It is not weekly peak testing, and no named model is universally best for every athlete."
+      "Periodisation organises the focus, demands and recovery in different phases around a performance goal. This month of doubles preparation illustrates the planning part. The club starts with returning the ball, spends the middle sessions working on alternation in pairs, and finishes with a shorter check of the serving order and positions.",
+      "When the table is unavailable, the club moves the doubles practice to a time when all four can come and keeps the final short check. Each phase has a job, and the calendar can change while they keep preparing for what the open day calls for."
     ],
     "explanationParagraphsZh": [
-      "周期化训练有计划地组织训练负荷与内容随时间的分布，在嵌套周期中协调适应、疲劳、恢复、专项性和能力顺序，使运动员在重要时期准备目标表现。计划应根据实际反应、伤病、赛程和生活压力调整。它不是每周都测试巅峰，也没有一种命名模型对所有运动员普遍最优。"
+      "周期化训练根据目标日期安排不同阶段的重点、练习要求和恢复。这个故事用一个月的双打准备演示时间安排。先练回球，再用完整搭档练轮流接球。临近周六正式上场，只用一次短时段确认发球和等球的位置。",
+      "场地取消后，小组重新选四个人都能来的时候，保留双打练习及最后的短检查。日历说明每段准备要完成什么，也允许情况变化时重排，重点仍是开放日实际需要的能力。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -27779,11 +27821,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "把要上场的周六放在最后，再往前看每段时间最适合准备什么。",
+      "diagramTitle": "为一次双打倒排练习",
+      "diagramSteps": [
+        "定下开放日的双打任务",
+        "前段练回球",
+        "用搭档练习并检查顺序",
+        "改掉冲突场次，保留最后的短检查"
+      ],
+      "diagramStepNotes": [
+        "比赛卡要求轮流接球，平常的单打比分答不出下一拍是谁。",
+        "先解决球常回不到台面的问题。",
+        "安排两对都能参加的练习，把轮次和落位放进一次实际对打。",
+        "球台临时没了，用下一周可用的时段代替。上场前确认发球和位置。"
+      ],
+      "mapping": [
+        "一个不能随练习改掉的日期 → 安排各段的锚点。",
+        "先回球、再双打、最后短检查 → 按阶段排不同的准备任务。",
+        "场地取消后重排 → 让计划跟着实际资源变化。"
+      ],
+      "boundary": "这里只演示练习内容怎样随着日期和条件安排。真实训练还需要考虑负荷、恢复、能力特点和实际反应，计划因活动及人而异。",
+      "reflection": "学校的趣味接力赛还有一个月。组员接棒常常搞错，两周后又有一周场地不能用。你可以怎样在赛前几个阶段分配练习内容？怎样知道需要调整？"
+    },
+    "module": {
+      "intro": "Put the doubles match on the calendar, then work back through what the players need before it.",
+      "diagramTitle": "Preparing for one doubles match",
+      "diagramSteps": [
+        "Identify what the match requires",
+        "Use the first sessions for returns",
+        "Practise alternating as pairs",
+        "Rebook when the table is unavailable and keep the last check"
+      ],
+      "diagramStepNotes": [
+        "The event requires alternating shots. The singles score sheet does not check that.",
+        "Early sessions address returns that often go off the table.",
+        "Both pairs play together and check who goes next and where to stand.",
+        "The practice moves to a slot all four can attend. The final shorter check stays in place."
+      ],
+      "mapping": [
+        "A fixed match date → A point to plan the preceding phases around.",
+        "Returns, pairs and short final check → Different purposes at different stages.",
+        "A lost table slot → Change the plan as conditions change."
+      ],
+      "boundary": "The example illustrates organising the content of practice. Planning an actual training programme also takes account of workload, recovery, individual abilities and how people respond.",
+      "reflection": "A school fun relay is a month away. The group often fumbles the baton exchange, and the hall will be unavailable one week. How could they sequence what to practise before the event? What might tell them to change their plan?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Runner Li Cheng's first sponsor renewed its support only if she posted a public time trial every Saturday. Her coach feared that an easy week would look like lost fitness, so he scheduled near-race intensity again and again and kept Friday training hard. At first Li improved. Each weekend brought a faster number, a new clip, and another month of funding. The sponsor called the schedule proof that she could peak on command.\n\nAfter two months, Li woke before dawn, her calves stayed tight, and small injuries returned. Speed stopped improving. The coach answered every poor result with extra repetitions because the next Saturday was already advertised. One week before the national final, Li forced out her fastest trial. At the real start she knew the pace perfectly, but on the last lap her legs would no longer answer. She finished outside selection.\n\nThe sponsor immediately proposed another test to show recovery. The station advertisement was already lit. Mara, the new training lead, turned down the public schedule and withdrew Li for six quiet weeks, losing a campaign payment. She spread the season's race dates, travel, and recovery needs across the floor. The weekly peaks had spent readiness before the only day on which it mattered. Li packed the sponsor vest into a drawer and watched the campaign disappear from the station screens. For six Saturdays she trained without a camera, recording resting pulse, sleep, soreness, and pace in a paper notebook. The first week felt humiliating because the empty page where a public result should have been looked like failure. Her old trial bib stayed folded underneath it.\n\nEarly blocks now developed general capacity and robust movement; later work increased event-specific speed and tactics. Total work reduced before key races so accumulated adaptation could appear, and recovery followed competition. Strength, speed, technique, and endurance took turns receiving emphasis. Short cycles nested inside longer ones, and no session tried to maximize every ability.\n\nMara did not worship the calendar. Performance, fatigue, injury, travel, sleep, and life pressure could change the next week. The sequence was revised when Li's response differed from the forecast, and another runner used a different pattern. Names on phases mattered less than arranging stress and recovery so the required ability was available at the target moment.\n\nThe night before Li's next final, the sponsor asked for one last timed lap. She completed only a brief easy run, wiped rain from her shoes, and set them beside the hotel door. When the message came again, the laces remained tucked inside until morning.",
-    "storyBodyZh": "跑手黎澄获得第一份赞助，续约条件是每周六公开一次计时。教练怕轻松一周会被看成退步，便反复安排接近比赛的强度，星期五也照常练重。起初黎澄不断提高，每个周末都有更快数字、新影片和下个月经费。赞助商说，这证明她能按要求到达巅峰。\n\n两个月后，黎澄总在天亮前醒来，小腿持续发紧，小伤反复，速度也不再提高。每次成绩下降，教练就增加训练，因为下周直播已经宣传。全国决赛前一周，她硬跑出最快测试；真正站上起点时，她熟悉每一段节奏，最后一圈双腿却不再听使唤，最终落选。\n\n赞助商马上提出再测一次，证明她已恢复，车站广告也已经亮起。新训练负责人玛拉退掉公开日程，让黎澄安静退出六周，也失去一笔宣传费用。她把全季比赛、旅行和恢复日摊在地板上；那些每周制造的高峰，已经在真正需要之前花掉了准备状态。黎澄把赞助背心收进抽屉，眼看宣传从车站屏幕撤下。此后六个星期六没有镜头，她只在纸本记录静息脉搏、睡眠、酸痛和配速。第一周尤其难熬，原本该放公开成绩的位置一片空白，看起来就像失败。\n\n前段训练改为建立一般能力和稳健动作，后段才增加专项速度与战术；关键比赛前减少总量，让已经形成的适应显露，赛后安排恢复。力量、速度、技术和耐力轮流成为重点，小周期嵌在更长周期里，没有一天同时把所有能力推到最高。\n\n玛拉没有把日历当命令。表现、疲劳、伤病、旅行、睡眠和生活压力都可能改变下一周；黎澄的反应若偏离预测，次序就会重排，另一名跑手也使用不同方案。阶段名称并不值钱，重要的是把压力与恢复排好，让目标能力在目标时刻可用。\n\n下一次决赛前夜，赞助商要求再跑一个计时圈。黎澄只完成短暂轻松跑，擦去鞋面的雨水，把跑鞋放在酒店门边。催促消息再次亮起时，鞋带仍收在鞋内，直到清晨。",
-    "explanation": "Periodisation organizes training load and content across time, coordinating adaptation, fatigue, recovery, specificity, and sequencing within nested cycles so target performance is ready at important periods. Plans should respond to performance, injury, competition, and life stress. It is not weekly peak testing, and no named model is universally best for every athlete.",
-    "explanationZh": "周期化训练有计划地组织训练负荷与内容随时间的分布，在嵌套周期中协调适应、疲劳、恢复、专项性和能力顺序，使运动员在重要时期准备目标表现。计划应根据实际反应、伤病、赛程和生活压力调整。它不是每周都测试巅峰，也没有一种命名模型对所有运动员普遍最优。"
+    "storyBody": "“Is it your ball or mine?” Eli went after Nina’s return and bumped his paddle against hers. The community centre’s open day was a month away. They’d agreed to play doubles, and the card for the event said the partners had to alternate. Above the table was a row of Saturday singles scores. Nina had already drawn another four boxes.\n\nThey took the calendar off the wall. Nina left the first slots for controlling the ball, since Eli still sent his returns too far across the table. They used the middle slots to play in pairs and check the order as they went. The last slot was shorter. They would confirm who served first and where each partner waited, then put the equipment in the hall.\n\nBefore their last doubles practice, the centre rang. The table wouldn’t be free. A friend offered a table that afternoon, but only two of them would be able to get there. Nina checked when all four could come, crossed out an extra singles game in the following week and gave that slot to the pairs. They kept the short check before the open day.\n\nAt the match, Eli picked up his paddle and watched Nina return the ball. There was room for him to step in on the next shot. At the side of the table, Nina’s pencil lay across the old score sheet in its box.",
+    "storyBodyZh": "“这球你接还是我接？”阿里上去接球时，自己的拍子碰到了黎澄的拍子。离社区中心开放日还有一个月。他俩答应打一场双打，比赛卡上写着搭档要轮流接球。球台上方是一排周六单打比分。黎澄已经又画好四个空格。\n\n他们把日历从墙上拿下来。最前面几次还是留着练控球，阿里回过来的球时常飞到桌外。中间几次两两配对，边打边确认顺序。最后一次少留些时间，确认谁先发球、搭档等在哪里，再把器材摆到礼堂去。\n\n最后一次双打练习前，中心打来电话，说那次球台腾不出来。朋友说下午能借一张台，不过这次只有两个人去得了。黎澄问过四个人都有空的时间，把下一周临时加的单打赛划掉，把那个时间留给两对搭档。开放日前那次短一点的检查还照常做。\n\n打到双打那场时，阿里拿着球拍，看黎澄把球回过去。他旁边留着空，他能往前一步接下一球。球台侧边，黎澄的铅笔还横在盒子里的旧比分表上。",
+    "explanation": "Periodisation organises the focus, demands and recovery in different phases around a performance goal. This month of doubles preparation illustrates the planning part. The club starts with returning the ball, spends the middle sessions working on alternation in pairs, and finishes with a shorter check of the serving order and positions.\n\nWhen the table is unavailable, the club moves the doubles practice to a time when all four can come and keeps the final short check. Each phase has a job, and the calendar can change while they keep preparing for what the open day calls for.",
+    "explanationZh": "周期化训练根据目标日期安排不同阶段的重点、练习要求和恢复。这个故事用一个月的双打准备演示时间安排。先练回球，再用完整搭档练轮流接球。临近周六正式上场，只用一次短时段确认发球和等球的位置。\n\n场地取消后，小组重新选四个人都能来的时候，保留双打练习及最后的短检查。日历说明每段准备要完成什么，也允许情况变化时重排，重点仍是开放日实际需要的能力。"
   },
   {
     "id": "1014-constraints-led-approach",
@@ -27792,33 +27880,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1014",
     "fieldTitle": "Sports",
     "fieldTitleZh": "体育",
-    "title": "The Forward Who Never Failed Without an Opponent",
-    "titleZh": "没有对手时从不失误的前锋",
-    "summary": "A forward perfects one dribble among cones; in the match, the first defender refuses to stand where the coach drew him.",
-    "summaryZh": "前锋在标志桶间把同一套过人动作练得毫无差错，比赛里第一个后卫没有站在教练画好的位置。",
+    "title": "The Gap Was On the Other Side",
+    "titleZh": "空当换了一边",
+    "summary": "Leo follows the tape by his shoe and the foam ball hits a blocker. This time the other gate is open.",
+    "summaryZh": "小宋照着脚边的胶带滚球，泡沫球却撞上了挡板。两扇门里，这次空着的是另一扇。",
     "storyParagraphs": [
-      "The academy coach's contract rewarded clean drill scores, so he placed six cones in a line and required forward Xiao Song to follow fixed footwork before shooting at a white mark. Song repeated it hundreds of times. With no opponent and a dry indoor floor, he could finish almost without looking. His clips led the academy table, and the coach selected him for a cup match over a teammate whose practice looked messier.",
-      "Rain slowed the match grass. One defender closed the white mark early and another approached from the side. Song looked down for the familiar sequence, reached the space where the cone should have been, and lost the ball. The coach shouted the numbered steps louder. On the next attack a teammate became free behind him, but Song was watching his own feet.",
-      "At halftime the coach could repeat the pattern or change the problem. He removed the step numbers from his board and told Song to notice the nearest defender, support runner, and speed of the pass. Song objected that those signs had never appeared in the drill. The team lost, and the coach's perfect training score was posted beside a match report containing no shots on target.",
-      "He then rebuilt practice by changing field width, player numbers, scoring rules, balls, and time. A narrow area encouraged quick combinations; a wide one offered space to carry; numerical disadvantage forced scanning. Song had to find solutions from information that moved as it did in competition. His ability, the task, and the surroundings shaped which action became available together.",
-      "The academy director wanted the orderly cone video back for inspection. The coach kept a short isolated segment where a basic movement needed attention, then spent the rest on safe, representative games. He gave technical feedback and adjusted difficulty for different bodies and experience. Every change had a match reason on his clipboard; if players merely became confused, he simplified it and tried again. He accepted a lower drill score. Practice became noisier and the first inspection video contained missed passes. Parents complained that the team looked less polished. The coach kept a log linking each game condition to decisions players later recognized in matches, then showed the director both the errors and the growing number of scans, supporting runs, and usable choices.",
-      "In the next match a defender again closed the line early. Song passed backward, watched the defender turn, and ran into the open side before the coach could call anything. One unused cone lay behind the bench, still marked with the white shooting line."
+      "The foam ball hit the blocker with a little thump. Leo stared at the right-hand gate. There was a strip of tape beside his shoe that pointed straight at it. He’d been using that line all week. The visitors’ game was in an hour, and this time a helper had covered the gate while Leo got ready.",
+      "Mae picked up the strip that pointed right and kept the two gates in place. Before each roll, her helper could choose where to put the blocker. The game still gave a point for rolling the foam ball through either gate. Leo set his feet and went right again. The helper put a hand on the top of the blocker. Leo looked up and saw the gap on the left before he let go of the next ball.",
+      "On the next round the right gate was open again. Leo asked if he could move to the other end of the starting line. He tried the roll from there and had room for the ball to go through without touching the blocker. Mae asked what he’d seen that made him move. He pointed at the space between the edge of the blocker and the gate.",
+      "The first visitor got to choose where to put the blocker. She left the left gate open. Leo waited a moment, then sent the ball that way. The piece of tape lay in a curl in Mae’s palm."
     ],
     "storyParagraphsZh": [
-      "青训教练的合同奖励整齐的练习评分，于是他把六只标志桶排成直线，要求前锋小宋按固定脚步过完，再在白线处射门。小宋练了几百遍，在没有对手、地面干燥的室内几乎不用抬头。他的影片排在学院榜首，教练也因此让他顶替一名练习看起来较乱的队友参加杯赛。",
-      "比赛草地被雨拖慢。第一名后卫提前封住白线，第二人从侧面逼近。小宋低头寻找熟悉次序，跑向本该摆着标志桶的位置，球立刻被断。教练把脚步编号喊得更响。下一次进攻，队友已经在身后空出，小宋却仍盯着自己的鞋尖。",
-      "中场时，教练可以继续重复路线，也可以换掉问题。他擦去战术板上的步数，让小宋注意最近后卫、接应队友和来球速度。小宋说，这些信号在训练里从未出现。球队最后输球，教练的满分练习表贴在一份全场零射正的赛报旁。",
-      "此后训练开始改变场地宽度、人数、得分规则、球和时间。窄区鼓励快速配合，宽区提供带球空间，人数劣势逼迫球员扫描；小宋必须根据像比赛一样移动的信息寻找解法。个人能力、任务要求与周围环境一起改变可用动作。",
-      "学院主任要求恢复便于检查的整齐影片。教练只在基本动作确需修正时保留短暂拆分练习，其余时间设计安全而有代表性的对抗，给技术反馈，也按不同身体与经验调整难度。每项改变都在夹板上写明比赛理由；球员若只是困惑，他便降低难度重来。他接受了较低的练习评分。训练变得嘈杂，第一次检查影片里还有传丢的球。家长抱怨球队看起来不再漂亮。教练仍把每种练习条件同球员后来在比赛识别出的决定逐项相连，再把失误、抬头观察、接应跑动和可用选择一起交给主任。那张表不再全是满分，却第一次写下球员看见了什么。",
-      "下一场，后卫再次提前封线。小宋把球回传，看见对方转身，立刻跑向空出的侧边，教练还没来得及喊。替补席后躺着一只没用上的标志桶，桶身仍贴着那条白色射门线。"
+      "泡沫球扑一声撞上了挡板。小宋还盯着右边那扇门。他鞋边贴着一条正指着右门的胶带，这星期一直照着它滚。再过一个小时就给来参观的人开游戏了。这一回，他还没出手，助手就把右门给挡了。",
+      "梅教练揭下指向右门的那条胶带，把两扇门都留着。每回滚球以前，助手可以选挡板放在哪儿。泡沫球进任意一扇门还是得一分。小宋站好，又朝右边滚了一回。助手的手还搭在挡板上。小宋准备再滚之前抬眼看，发现左边有空当。",
+      "再下一轮，右门又开着了。小宋问能不能挪到发球线另一头。他从那儿试了一球，球可以不蹭挡板就过去。梅教练问他看见了什么才挪过去。他指着挡板边沿到门之间那段空地。",
+      "第一位游客可以自己选挡板放在哪儿。她把左门留空了。小宋等了一下，把球朝那边送了过去。揭下来的胶带还卷在梅教练手心里。"
     ],
     "conceptName": "Constraints-led approach",
     "conceptNameZh": "限制导向训练",
     "explanationParagraphs": [
-      "A constraints-led approach manipulates interacting individual, task, and environmental constraints so learners use information, explore, and self-organize functional movement solutions in representative settings. It links perception and action and develops adaptability. It does not mean an absent coach or rejection of technical teaching; safety, representativeness, feedback, inclusion, necessary guidance, and transfer still require professional design."
+      "A constraints-led approach changes features of a task or its environment so the learner has to use relevant information to find an action. Leo has rehearsed aiming along a fixed strip of tape. When the right gate is covered, that route fails. Mae keeps the two gates and the scoring rule and lets the blocker move, so Leo looks at the gap before deciding where to roll.",
+      "The blocker changes the available route in practice and in the visitors’ game. Mae still asks what Leo saw, prompting him to connect his choice with the information available at the time."
     ],
     "explanationParagraphsZh": [
-      "限制导向训练通过操纵个体、任务和环境限制，让学习者在具有代表性的情境中利用信息、探索并自组织出功能性动作方案，从而连接感知与行动并发展适应性。它不等于教练缺席或拒绝技术教学；安全、代表性、反馈、包容、必要指导和迁移仍需专业设计。"
+      "限制导向训练通过改变任务或环境中的条件，让学习者根据实际看到的信息寻找动作。小宋照着固定箭头练过，拦住右门以后，原来的滚球方向就失效了。教练保留两扇门和得分规则，让挡板的位置可以变，小宋就得看空当再决定从哪儿滚球。",
+      "练习中的挡板和参观者游戏里的挡板作用相同。它们都会改变哪条路线通得过。教练还问小宋看见了什么，使他有机会把动作和当时的信息联系起来。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -27828,11 +27914,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "看哪个条件变了，再看小宋用哪条线索决定怎么滚球。",
+      "diagramTitle": "从照着箭头滚球，到看空当选择路线",
+      "diagramSteps": [
+        "照固定指向出手",
+        "让挡板的位置可以变",
+        "用空当决定从哪里滚",
+        "遇到新对手再看一次"
+      ],
+      "diagramStepNotes": [
+        "过去练的一直是右门。彩排右门被挡，照旧滚球就撞板。",
+        "两扇门都能得分，助手在每轮之前选挡板的位置。",
+        "小宋看准门和挡板之间的空余，也能从发球线另一头试滚。",
+        "游客把左门留空，小宋看见后把球送过去。"
+      ],
+      "mapping": [
+        "固定箭头 → 提前给了一条解法。",
+        "可移动挡板和开放的门 → 保留真实游戏里会变的信息。",
+        "发球位置、滚球方向 → 学习者根据当时信息作出的选择。"
+      ],
+      "boundary": "这个小游戏只展示用相关线索改变选择。改变条件要能保留目标情境里的关键信息，还要给学习者适合的难度和必要反馈。",
+      "reflection": "桌上滚球游戏里，每轮会换一个挡板的位置。怎样布置练习可以让人学会看哪个通道空着？怎样观察他遇到新摆法时也能根据空当作决定？"
+    },
+    "module": {
+      "intro": "Find the condition that changed and see what Leo looks at before making a choice.",
+      "diagramTitle": "From a fixed arrow to choosing an open route",
+      "diagramSteps": [
+        "Follow the fixed direction",
+        "Make the blocker’s position variable",
+        "Choose a route using the gap",
+        "Try again when a new player sets the blocker"
+      ],
+      "diagramStepNotes": [
+        "The rehearsal blocks the right gate that Leo has been aiming for all week.",
+        "Either gate still scores a point. The helper chooses where to put the blocker before each round.",
+        "Leo notices the space at the gate and tries rolling from another point on the starting line.",
+        "The visitor leaves the left gate open and Leo rolls that way."
+      ],
+      "mapping": [
+        "Fixed tape arrow → A route selected in advance.",
+        "Moveable blocker and gates → Information the game actually gives the player.",
+        "Where and which way to roll → Choices the learner makes in response."
+      ],
+      "boundary": "The demonstration shows a relevant cue changing a choice. Practice conditions need to preserve information that matters in the game and allow for suitable challenge and feedback.",
+      "reflection": "In a tabletop rolling game a blocker moves to a new position before each turn. How could practice help players notice the open route? What would show that someone can use the cue with a new layout?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The academy coach's contract rewarded clean drill scores, so he placed six cones in a line and required forward Xiao Song to follow fixed footwork before shooting at a white mark. Song repeated it hundreds of times. With no opponent and a dry indoor floor, he could finish almost without looking. His clips led the academy table, and the coach selected him for a cup match over a teammate whose practice looked messier.\n\nRain slowed the match grass. One defender closed the white mark early and another approached from the side. Song looked down for the familiar sequence, reached the space where the cone should have been, and lost the ball. The coach shouted the numbered steps louder. On the next attack a teammate became free behind him, but Song was watching his own feet.\n\nAt halftime the coach could repeat the pattern or change the problem. He removed the step numbers from his board and told Song to notice the nearest defender, support runner, and speed of the pass. Song objected that those signs had never appeared in the drill. The team lost, and the coach's perfect training score was posted beside a match report containing no shots on target.\n\nHe then rebuilt practice by changing field width, player numbers, scoring rules, balls, and time. A narrow area encouraged quick combinations; a wide one offered space to carry; numerical disadvantage forced scanning. Song had to find solutions from information that moved as it did in competition. His ability, the task, and the surroundings shaped which action became available together.\n\nThe academy director wanted the orderly cone video back for inspection. The coach kept a short isolated segment where a basic movement needed attention, then spent the rest on safe, representative games. He gave technical feedback and adjusted difficulty for different bodies and experience. Every change had a match reason on his clipboard; if players merely became confused, he simplified it and tried again. He accepted a lower drill score. Practice became noisier and the first inspection video contained missed passes. Parents complained that the team looked less polished. The coach kept a log linking each game condition to decisions players later recognized in matches, then showed the director both the errors and the growing number of scans, supporting runs, and usable choices.\n\nIn the next match a defender again closed the line early. Song passed backward, watched the defender turn, and ran into the open side before the coach could call anything. One unused cone lay behind the bench, still marked with the white shooting line.",
-    "storyBodyZh": "青训教练的合同奖励整齐的练习评分，于是他把六只标志桶排成直线，要求前锋小宋按固定脚步过完，再在白线处射门。小宋练了几百遍，在没有对手、地面干燥的室内几乎不用抬头。他的影片排在学院榜首，教练也因此让他顶替一名练习看起来较乱的队友参加杯赛。\n\n比赛草地被雨拖慢。第一名后卫提前封住白线，第二人从侧面逼近。小宋低头寻找熟悉次序，跑向本该摆着标志桶的位置，球立刻被断。教练把脚步编号喊得更响。下一次进攻，队友已经在身后空出，小宋却仍盯着自己的鞋尖。\n\n中场时，教练可以继续重复路线，也可以换掉问题。他擦去战术板上的步数，让小宋注意最近后卫、接应队友和来球速度。小宋说，这些信号在训练里从未出现。球队最后输球，教练的满分练习表贴在一份全场零射正的赛报旁。\n\n此后训练开始改变场地宽度、人数、得分规则、球和时间。窄区鼓励快速配合，宽区提供带球空间，人数劣势逼迫球员扫描；小宋必须根据像比赛一样移动的信息寻找解法。个人能力、任务要求与周围环境一起改变可用动作。\n\n学院主任要求恢复便于检查的整齐影片。教练只在基本动作确需修正时保留短暂拆分练习，其余时间设计安全而有代表性的对抗，给技术反馈，也按不同身体与经验调整难度。每项改变都在夹板上写明比赛理由；球员若只是困惑，他便降低难度重来。他接受了较低的练习评分。训练变得嘈杂，第一次检查影片里还有传丢的球。家长抱怨球队看起来不再漂亮。教练仍把每种练习条件同球员后来在比赛识别出的决定逐项相连，再把失误、抬头观察、接应跑动和可用选择一起交给主任。那张表不再全是满分，却第一次写下球员看见了什么。\n\n下一场，后卫再次提前封线。小宋把球回传，看见对方转身，立刻跑向空出的侧边，教练还没来得及喊。替补席后躺着一只没用上的标志桶，桶身仍贴着那条白色射门线。",
-    "explanation": "A constraints-led approach manipulates interacting individual, task, and environmental constraints so learners use information, explore, and self-organize functional movement solutions in representative settings. It links perception and action and develops adaptability. It does not mean an absent coach or rejection of technical teaching; safety, representativeness, feedback, inclusion, necessary guidance, and transfer still require professional design.",
-    "explanationZh": "限制导向训练通过操纵个体、任务和环境限制，让学习者在具有代表性的情境中利用信息、探索并自组织出功能性动作方案，从而连接感知与行动并发展适应性。它不等于教练缺席或拒绝技术教学；安全、代表性、反馈、包容、必要指导和迁移仍需专业设计。"
+    "storyBody": "The foam ball hit the blocker with a little thump. Leo stared at the right-hand gate. There was a strip of tape beside his shoe that pointed straight at it. He’d been using that line all week. The visitors’ game was in an hour, and this time a helper had covered the gate while Leo got ready.\n\nMae picked up the strip that pointed right and kept the two gates in place. Before each roll, her helper could choose where to put the blocker. The game still gave a point for rolling the foam ball through either gate. Leo set his feet and went right again. The helper put a hand on the top of the blocker. Leo looked up and saw the gap on the left before he let go of the next ball.\n\nOn the next round the right gate was open again. Leo asked if he could move to the other end of the starting line. He tried the roll from there and had room for the ball to go through without touching the blocker. Mae asked what he’d seen that made him move. He pointed at the space between the edge of the blocker and the gate.\n\nThe first visitor got to choose where to put the blocker. She left the left gate open. Leo waited a moment, then sent the ball that way. The piece of tape lay in a curl in Mae’s palm.",
+    "storyBodyZh": "泡沫球扑一声撞上了挡板。小宋还盯着右边那扇门。他鞋边贴着一条正指着右门的胶带，这星期一直照着它滚。再过一个小时就给来参观的人开游戏了。这一回，他还没出手，助手就把右门给挡了。\n\n梅教练揭下指向右门的那条胶带，把两扇门都留着。每回滚球以前，助手可以选挡板放在哪儿。泡沫球进任意一扇门还是得一分。小宋站好，又朝右边滚了一回。助手的手还搭在挡板上。小宋准备再滚之前抬眼看，发现左边有空当。\n\n再下一轮，右门又开着了。小宋问能不能挪到发球线另一头。他从那儿试了一球，球可以不蹭挡板就过去。梅教练问他看见了什么才挪过去。他指着挡板边沿到门之间那段空地。\n\n第一位游客可以自己选挡板放在哪儿。她把左门留空了。小宋等了一下，把球朝那边送了过去。揭下来的胶带还卷在梅教练手心里。",
+    "explanation": "A constraints-led approach changes features of a task or its environment so the learner has to use relevant information to find an action. Leo has rehearsed aiming along a fixed strip of tape. When the right gate is covered, that route fails. Mae keeps the two gates and the scoring rule and lets the blocker move, so Leo looks at the gap before deciding where to roll.\n\nThe blocker changes the available route in practice and in the visitors’ game. Mae still asks what Leo saw, prompting him to connect his choice with the information available at the time.",
+    "explanationZh": "限制导向训练通过改变任务或环境中的条件，让学习者根据实际看到的信息寻找动作。小宋照着固定箭头练过，拦住右门以后，原来的滚球方向就失效了。教练保留两扇门和得分规则，让挡板的位置可以变，小宋就得看空当再决定从哪儿滚球。\n\n练习中的挡板和参观者游戏里的挡板作用相同。它们都会改变哪条路线通得过。教练还问小宋看见了什么，使他有机会把动作和当时的信息联系起来。"
   },
   {
     "id": "1015-tourism-carrying-capacity",
@@ -27841,33 +27973,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1015",
     "fieldTitle": "Travel tourism and leisure",
     "fieldTitleZh": "旅行、旅游与休闲",
-    "title": "The Island Where Five Hundred Was Always Perfect",
-    "titleZh": "五百人永远刚好的小岛",
-    "summary": "An island fixes a permanent daily limit of five hundred, yet four hundred visitors enter its most fragile bay during the same low tide.",
-    "summaryZh": "海岛把每日上限定为五百人，以为一个数字能永久保护所有地方，四百名游客却在同一场低潮挤进了最脆弱的海湾。",
+    "title": "There Were Still Tickets Today",
+    "titleZh": "今天明明还有票",
+    "summary": "The park has sixty tickets left today. At the path to the window for watching birds, Gail has already put up a rope.",
+    "summaryZh": "公园今天还有六十张票。可孩子要去的看鸟窗前，赵姐已经拉上了绳。",
     "storyParagraphs": [
-      "White Shell Island had promised a ferry company five hundred admissions a day. The figure came from one calm-season study and soon appeared on tickets, budgets, and election posters. A counting gate at the quay made the rule reassuringly simple: visitor 499 was acceptable and 501 was refused. No one recorded where people went, what the tide exposed, or how much water they used.",
-      "On a hot low-tide morning, four hundred visitors entered tiny Coral Bay together. Paths widened under their feet, toilets and waste points overflowed, and the village tank dropped toward its emergency line. Guests queued two hours and photographed mostly one another's hats. The harbour still showed one hundred unused admissions, so the mayor admitted six coach groups to meet the ferry promise.",
-      "By afternoon a section of exposed reef had been trampled and residents received a water interruption notice. Rangers asked to close the bay. The mayor said the official limit had not been reached and pointed to the green counter. A winter report complicated his defence: on a cloudy day six hundred visitors had dispersed among villages, museums, and forest routes without crossing any observed threshold.",
-      "Although the island counter still sat below its marketable number, the council closed the bay, refunded paid entries, and paid the ferry penalty. The ferry horn kept sounding. The decision angered traders near the beach, but it prevented another coach from entering the exposed area. The mayor had to stand at the quay beneath his own five-hundred-person poster. Ticket clerks spent the afternoon returning cash, and two beach stalls threw away prepared lunches. Rangers carried temporary fencing across the hot sand while visitors shouted that the counter promised entry. At sunset the damaged reef patch remained uncovered beside an empty water tank; neither could be repaired with the unused quota. The cancelled coach stood at the quay until dark, its driver returning every passenger's paper voucher by hand.",
-      "The replacement system defined desired conditions and watched several signals: erosion, habitat disturbance, water, waste, crowding, resident acceptance, cultural sites, and visitor experience. Reservations were divided by place and time; low tide triggered closure; transport, prices, and guidance redistributed use. Approaching thresholds led to agreed action. New infrastructure prompted reassessment rather than automatic permission for more growth.",
-      "The following low tide, the quay counter showed 398 and the ferry still had seats. At Coral Bay, the attendant kept the rope tied and wrote the tank level on a board. The green counter blinked above an entrance nobody was allowed to use."
+      "“What can you see through the window now?” The child had two park tickets in his hand. He wanted to see the bird that dived for fish in the river. Gail was putting a rope across the little path to the bird window. The board back at the entrance said there were sixty tickets left.",
+      "On a dry day the year before, some visitors went to the old pump house and some went along the river. Both paths were open. It had just rained. The wider riverside path was closed for now and everyone was asking for the same window. People at the back of the queue stepped onto the wet grass and left a line of muddy prints. Two residents with shopping bags had to wait for a way through.",
+      "Gail noted where people were waiting at the busiest point, where they’d stepped onto the grass and how long residents had to wait. The park could still sell tickets for the day, but there was no more room to wait on this path without standing on the grass. She paused entry to the bird path and brought out the time cards they usually used for small school groups. She’d let a few people in at a time. She pointed anyone who didn’t want to wait towards the old pump house to see the bird photographs and asked a colleague to check whether a queue was forming there instead.",
+      "The child and his mum went to the pump house first and came back later. Gail waited for someone with a shopping bag to come out along the path before she unhooked the rope. At the window, the child asked his mum if the bird that had just flown past was the one with the pointed beak from the photograph."
     ],
     "storyParagraphsZh": [
-      "白贝岛曾向渡轮公司承诺每天接待五百人。数字来自一次平静季节的调查，很快印上船票、预算和竞选海报。码头计数门让规则显得可靠：第四百九十九人可以，五百零一人拒绝。至于游客去哪、潮水露出什么、用了多少水，没有人记录。",
-      "一个炎热低潮日，四百人同时涌向小小珊瑚湾。步道在脚下变宽，厕所与垃圾点溢出，村庄水箱逼近应急线；游客排队两小时，照片里大多是前人的帽子。港口仍显示还剩一百名额，镇长为了兑现渡轮承诺，又放进六辆旅游车。",
-      "下午，裸露礁石已有一段被踩坏，居民收到停水通知。巡护员要求关闭海湾，镇长却指着绿色计数器，说官方上限尚未达到。冬季的一份记录又让辩解更难：某个多云日，六百人分散在村落、博物馆和林道，没有任何指标明显越界。",
-      "全岛计数仍低于那个易宣传的数字，议会却封了海湾，退还已售门票，并支付渡轮违约金，码头汽笛还在不断催促。海边商贩很生气，下一辆旅游车却没能进入裸露区。镇长只得站在码头，头顶就是自己印过的五百人海报。售票员整个下午退钱，两家海边摊位丢掉备好的午餐。巡护员顶着热沙搬来临时围栏，游客则指着计数器高声要求入内。日落时，被踩坏的礁石仍裸露在空水箱旁；剩余名额修不好任何一样。被取消的旅游车一直停到天黑，司机逐个把纸券退回乘客手里。",
-      "新制度先写明希望维持的状态，再监测侵蚀、栖息地、水量、垃圾、拥挤、居民接受、文化地点与游客体验。预约按地点和时段分开，低潮触发关闭，交通、价格和引导用来分散使用；指标逼近界限便执行预定措施。新设施建成后也要重新评估，不自动换成更多增长。",
-      "下一次低潮，码头计数器显示三百九十八，渡轮仍有空位。珊瑚湾守门人没有解绳，只在木板上更新水箱刻度。绿色数字在无人获准进入的入口上方闪着。"
+      "“现在窗里能看见什么？”孩子抓着两张公园票，想看河上那只会俯冲抓鱼的鸟。赵姐正给去看鸟窗的小道系一根绳。入口的小牌子写着，今天还有六十张票。",
+      "去年晴天，来的人有的去旧泵房，有的到河边，两条路都能走。今天刚下过雨，河边的大路暂时不通，来的人一下都问同一扇窗。队尾有人退到湿草上，昨天没脚印的地方多了一排泥印。旁边借这条路回家的两个人，也得提着菜站在原地等。",
+      "赵姐在小道这一段记下人最多时的等候位置、泥印和居民过不去的时间。全天公园还有余票，小道这会儿却已经放不下等候的人，除非再往草上站。她先暂停这一段，拿出本来供学校小团用的时段牌，隔一阵才放一小组去窗前。另给不想等的人指了去旧泵房看河鸟照片的路，留同事照看有没有把队伍挤到那边。",
+      "孩子和妈妈先去了泵房。晚一点他们又回来。两人进去前，赵姐等一个拎菜的人从小道上走出来，才解开绳。孩子摸着窗台问妈妈，照片里那只鸟嘴尖尖的，窗外刚飞过的会不会就是它。"
     ],
     "conceptName": "Tourism carrying capacity",
     "conceptNameZh": "旅游承载力",
     "explanationParagraphs": [
-      "Tourism carrying capacity is the level and pattern of visitor use a destination can accommodate without unacceptable environmental, physical, sociocultural, economic, or experiential deterioration. It is multidimensional and specific to place, time, and values, changing with behaviour, infrastructure, management, and desired conditions. Monitoring indicators, defining trigger actions, and adapting controls are usually more useful than one permanent total."
+      "Tourism carrying capacity is about what amount and kinds of use can take place while the desired conditions and experience are maintained. The park still has tickets, but after rain visitors gather on one small path, blocking residents and trampling wet grass. A decision about the actual path and time can address those effects by pausing entry, offering a different place or using smaller groups."
     ],
     "explanationParagraphsZh": [
-      "旅游承载力是目的地可容纳的游客使用水平与方式，使环境、物理设施、社会文化、经济和体验不发生不可接受恶化。它是地点、时间和价值相关的多维概念，受行为、基础设施、管理和期望状态影响。持续监测指标、设置触发行动并适应性调整，通常比一个永久总人数更有用。"
+      "旅游承载力关心在某个地点和时段，可以容纳哪种、多少使用，同时维持想保护的条件和体验。今天全园还有票，但雨后只有一条路通看鸟窗，挤满的队伍挡住居民，也踩到湿草。按小道的实际情况暂缓进入，让来的人选不同地点或时段，比只看全天总票数更贴近问题。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -27877,11 +28005,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先写清想维持的条件，再看人实际在哪、什么时候聚在一起。",
+      "diagramTitle": "为什么有票还要暂停一条路",
+      "diagramSteps": [
+        "确认需要维持什么",
+        "对照开放地点",
+        "记下出现的变化",
+        "按地点和时段应对",
+        "看别处是否出现积压"
+      ],
+      "diagramStepNotes": [
+        "保住湿草边，让居民和游客能经过，同时让人有机会在窗前看鸟。",
+        "大路暂时不通，人向同一条小道集中。",
+        "留下多少排队空间，草上有脚印，居民等多久。",
+        "小道暂缓，安排小组分时；泵房也是可选活动。",
+        "同事看泵房有无队伍，晚一点再核小道是否留出路。"
+      ],
+      "mapping": [
+        "票房的余票 → 全园全天的数量。",
+        "小道脚印、等待与通行 → 此处此时的承载条件。"
+      ],
+      "boundary": "今天的地点、时段和雨后状态改变了可接待的使用。另一个日子，或活动、人群分布和可达空间变了，应按当地新记录重新判断。",
+      "reflection": "街区艺术节全日未满额，雨后观众都挤同一狭廊，旁通的居民路线被挡，边上潮土被压。你希望维持什么？怎样分流、暂缓，并看别处是否积压？"
+    },
+    "module": {
+      "intro": "Name the conditions you want to maintain and check where and when people actually gather.",
+      "diagramTitle": "Why the path can pause while the park still has tickets",
+      "diagramSteps": [
+        "Name the conditions that matter",
+        "Check what places are open",
+        "Record what is changing",
+        "Respond by place and time",
+        "Keep track of other places"
+      ],
+      "diagramStepNotes": [
+        "Protect the wet edge, allow passage and give people a chance to see the birds.",
+        "The wider path is closed, so visitors gather at one window.",
+        "Look at the waiting space, footprints and the wait for people passing through.",
+        "Pause the small path, offer timed groups and point out the pump house.",
+        "Check whether lines build up at the pump house and whether there is space on the path again."
+      ],
+      "mapping": [
+        "Tickets left at the entrance → A number for the whole park and day.",
+        "Trampling, waiting and the way through → Conditions at one site and hour."
+      ],
+      "boundary": "The weather, open space, timing and types of use can change. Decide again if the observation or desired conditions change; the story’s daily ticket figure is not a lasting limit for a particular path.",
+      "reflection": "A street arts festival has places left overall. After rain, crowds fill one narrow corridor, block the residents’ passage and tread on wet ground. What conditions would you maintain? What would you monitor when pausing or redirecting people?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "White Shell Island had promised a ferry company five hundred admissions a day. The figure came from one calm-season study and soon appeared on tickets, budgets, and election posters. A counting gate at the quay made the rule reassuringly simple: visitor 499 was acceptable and 501 was refused. No one recorded where people went, what the tide exposed, or how much water they used.\n\nOn a hot low-tide morning, four hundred visitors entered tiny Coral Bay together. Paths widened under their feet, toilets and waste points overflowed, and the village tank dropped toward its emergency line. Guests queued two hours and photographed mostly one another's hats. The harbour still showed one hundred unused admissions, so the mayor admitted six coach groups to meet the ferry promise.\n\nBy afternoon a section of exposed reef had been trampled and residents received a water interruption notice. Rangers asked to close the bay. The mayor said the official limit had not been reached and pointed to the green counter. A winter report complicated his defence: on a cloudy day six hundred visitors had dispersed among villages, museums, and forest routes without crossing any observed threshold.\n\nAlthough the island counter still sat below its marketable number, the council closed the bay, refunded paid entries, and paid the ferry penalty. The ferry horn kept sounding. The decision angered traders near the beach, but it prevented another coach from entering the exposed area. The mayor had to stand at the quay beneath his own five-hundred-person poster. Ticket clerks spent the afternoon returning cash, and two beach stalls threw away prepared lunches. Rangers carried temporary fencing across the hot sand while visitors shouted that the counter promised entry. At sunset the damaged reef patch remained uncovered beside an empty water tank; neither could be repaired with the unused quota. The cancelled coach stood at the quay until dark, its driver returning every passenger's paper voucher by hand.\n\nThe replacement system defined desired conditions and watched several signals: erosion, habitat disturbance, water, waste, crowding, resident acceptance, cultural sites, and visitor experience. Reservations were divided by place and time; low tide triggered closure; transport, prices, and guidance redistributed use. Approaching thresholds led to agreed action. New infrastructure prompted reassessment rather than automatic permission for more growth.\n\nThe following low tide, the quay counter showed 398 and the ferry still had seats. At Coral Bay, the attendant kept the rope tied and wrote the tank level on a board. The green counter blinked above an entrance nobody was allowed to use.",
-    "storyBodyZh": "白贝岛曾向渡轮公司承诺每天接待五百人。数字来自一次平静季节的调查，很快印上船票、预算和竞选海报。码头计数门让规则显得可靠：第四百九十九人可以，五百零一人拒绝。至于游客去哪、潮水露出什么、用了多少水，没有人记录。\n\n一个炎热低潮日，四百人同时涌向小小珊瑚湾。步道在脚下变宽，厕所与垃圾点溢出，村庄水箱逼近应急线；游客排队两小时，照片里大多是前人的帽子。港口仍显示还剩一百名额，镇长为了兑现渡轮承诺，又放进六辆旅游车。\n\n下午，裸露礁石已有一段被踩坏，居民收到停水通知。巡护员要求关闭海湾，镇长却指着绿色计数器，说官方上限尚未达到。冬季的一份记录又让辩解更难：某个多云日，六百人分散在村落、博物馆和林道，没有任何指标明显越界。\n\n全岛计数仍低于那个易宣传的数字，议会却封了海湾，退还已售门票，并支付渡轮违约金，码头汽笛还在不断催促。海边商贩很生气，下一辆旅游车却没能进入裸露区。镇长只得站在码头，头顶就是自己印过的五百人海报。售票员整个下午退钱，两家海边摊位丢掉备好的午餐。巡护员顶着热沙搬来临时围栏，游客则指着计数器高声要求入内。日落时，被踩坏的礁石仍裸露在空水箱旁；剩余名额修不好任何一样。被取消的旅游车一直停到天黑，司机逐个把纸券退回乘客手里。\n\n新制度先写明希望维持的状态，再监测侵蚀、栖息地、水量、垃圾、拥挤、居民接受、文化地点与游客体验。预约按地点和时段分开，低潮触发关闭，交通、价格和引导用来分散使用；指标逼近界限便执行预定措施。新设施建成后也要重新评估，不自动换成更多增长。\n\n下一次低潮，码头计数器显示三百九十八，渡轮仍有空位。珊瑚湾守门人没有解绳，只在木板上更新水箱刻度。绿色数字在无人获准进入的入口上方闪着。",
-    "explanation": "Tourism carrying capacity is the level and pattern of visitor use a destination can accommodate without unacceptable environmental, physical, sociocultural, economic, or experiential deterioration. It is multidimensional and specific to place, time, and values, changing with behaviour, infrastructure, management, and desired conditions. Monitoring indicators, defining trigger actions, and adapting controls are usually more useful than one permanent total.",
-    "explanationZh": "旅游承载力是目的地可容纳的游客使用水平与方式，使环境、物理设施、社会文化、经济和体验不发生不可接受恶化。它是地点、时间和价值相关的多维概念，受行为、基础设施、管理和期望状态影响。持续监测指标、设置触发行动并适应性调整，通常比一个永久总人数更有用。"
+    "storyBody": "“What can you see through the window now?” The child had two park tickets in his hand. He wanted to see the bird that dived for fish in the river. Gail was putting a rope across the little path to the bird window. The board back at the entrance said there were sixty tickets left.\n\nOn a dry day the year before, some visitors went to the old pump house and some went along the river. Both paths were open. It had just rained. The wider riverside path was closed for now and everyone was asking for the same window. People at the back of the queue stepped onto the wet grass and left a line of muddy prints. Two residents with shopping bags had to wait for a way through.\n\nGail noted where people were waiting at the busiest point, where they’d stepped onto the grass and how long residents had to wait. The park could still sell tickets for the day, but there was no more room to wait on this path without standing on the grass. She paused entry to the bird path and brought out the time cards they usually used for small school groups. She’d let a few people in at a time. She pointed anyone who didn’t want to wait towards the old pump house to see the bird photographs and asked a colleague to check whether a queue was forming there instead.\n\nThe child and his mum went to the pump house first and came back later. Gail waited for someone with a shopping bag to come out along the path before she unhooked the rope. At the window, the child asked his mum if the bird that had just flown past was the one with the pointed beak from the photograph.",
+    "storyBodyZh": "“现在窗里能看见什么？”孩子抓着两张公园票，想看河上那只会俯冲抓鱼的鸟。赵姐正给去看鸟窗的小道系一根绳。入口的小牌子写着，今天还有六十张票。\n\n去年晴天，来的人有的去旧泵房，有的到河边，两条路都能走。今天刚下过雨，河边的大路暂时不通，来的人一下都问同一扇窗。队尾有人退到湿草上，昨天没脚印的地方多了一排泥印。旁边借这条路回家的两个人，也得提着菜站在原地等。\n\n赵姐在小道这一段记下人最多时的等候位置、泥印和居民过不去的时间。全天公园还有余票，小道这会儿却已经放不下等候的人，除非再往草上站。她先暂停这一段，拿出本来供学校小团用的时段牌，隔一阵才放一小组去窗前。另给不想等的人指了去旧泵房看河鸟照片的路，留同事照看有没有把队伍挤到那边。\n\n孩子和妈妈先去了泵房。晚一点他们又回来。两人进去前，赵姐等一个拎菜的人从小道上走出来，才解开绳。孩子摸着窗台问妈妈，照片里那只鸟嘴尖尖的，窗外刚飞过的会不会就是它。",
+    "explanation": "Tourism carrying capacity is about what amount and kinds of use can take place while the desired conditions and experience are maintained. The park still has tickets, but after rain visitors gather on one small path, blocking residents and trampling wet grass. A decision about the actual path and time can address those effects by pausing entry, offering a different place or using smaller groups.",
+    "explanationZh": "旅游承载力关心在某个地点和时段，可以容纳哪种、多少使用，同时维持想保护的条件和体验。今天全园还有票，但雨后只有一条路通看鸟窗，挤满的队伍挡住居民，也踩到湿草。按小道的实际情况暂缓进入，让来的人选不同地点或时段，比只看全天总票数更贴近问题。"
   },
   {
     "id": "1015-experience-economy",
@@ -27890,33 +28066,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1015",
     "fieldTitle": "Travel tourism and leisure",
     "fieldTitleZh": "旅行、旅游与休闲",
-    "title": "The Crooked Teacup",
-    "titleZh": "那只歪掉的茶杯",
-    "summary": "A pottery studio stages a polished show and offers perfect souvenir cups; visitors forget them after photographs, but carry home one cup they shaped crookedly themselves.",
-    "summaryZh": "陶坊为游客准备了整齐表演和一排完美纪念杯，大家拍完照便忘了，只有一只亲手拉歪的杯子被带回了家。",
+    "title": "The Ticket That Came Out Crooked",
+    "titleZh": "那张票印歪了",
+    "summary": "Every souvenir ticket carries the same station. Alfie wants one for the place his nan used to get off the train.",
+    "summaryZh": "每张纪念票都印着同一个站名。小木想印的，却是外婆小时候下车的那一站。",
     "storyParagraphs": [
-      "The old-town pottery studio borrowed heavily to launch Master for a Day. Visitors sat behind a rope, watched a potter follow a fixed script, and received a perfect machine-made cup engraved with the date. Lighting, costume, and music were carefully staged so forty people could pass through each hour. Reviews called it beautiful, but compared it with watching a film. Owner Qiu blamed the potter for not appearing enthusiastic enough.",
-      "During one show a girl asked to touch the clay. The potter glanced at the clock, then took her into the safe work area and gave her a small piece. Her father steadied the wheel and her mother pressed a family mark into the base. The cup leaned to one side and its handle sagged. The group ran twelve minutes late, yet the family discussed only that imperfect object as they left.",
-      "Qiu first ordered the potter never to break the script again. Then the family's photograph of the crooked cup drew more responses than a month of polished advertising. He copied the scene by instructing every visitor to make the same tilted cup. The next group followed his new steps obediently and complained that even the mistake felt manufactured.",
-      "The studio could keep moving forty spectators an hour or create room for different degrees of participation. Qiu cut group size, refunded several advance bookings, and gave up the fast loan-repayment schedule. Guests could choose to watch, try, learn, or make together. Clay, tools, guidance, and the room supported action, but memory still depended on the visitor's purpose, effort, companions, and later use. It could not be guaranteed like an identical product. The smaller sessions needed twice as many staff hours per visitor. Qiu sold one of the decorative projectors to pay the first month's wages and turned the old souvenir shelves into drying racks. The room looked less theatrical, but guests waited for their own pieces to change under their hands. Several customers chose refunds; others accepted later collection dates and signed their names on unfinished clay labels.",
-      "The potters set boundaries before reopening. Safe equipment, accessibility, honest accounts of the craft, community consent, and fair pay came first. Workers did not have to impersonate historical characters or supply endless cheerfulness, and visitors could choose observation only. A vivid event was not worth fabricating tradition, displacing residents, or turning skilled labour into an unpaid performance.",
-      "Months later the family sent a breakfast photograph. The crooked cup had lost a chip from its handle but still held the father's tea. The perfect engraved souvenir stood behind glass in a cabinet, its gold date unwashed."
+      "At the old railway station each visitor got a printed ticket to take home. All the gold souvenir tickets carried the same station name. Alfie looked at his and said that wasn’t the stop his nan remembered. He pulled an old timetable from his pocket. She’d stuck a marker beside the name.",
+      "Ruth, the attendant, was just about to take a box of ready-printed tickets to the exit. Alfie asked if they could print one for Nan’s stop. She brought them to the worktable and stayed with them as they picked out the wooden letters for the name. Nan found the letters and Alfie put them in order. Ruth asked where he wanted the blank card and helped print the line. Alfie pointed to a spot a little askew, and the last letter came out lower than the first.",
+      "Alfie stared at it. Nan said she could still read it. That was the stop where she’d got off when she was his age. She showed him the time on the old schedule and told him whom she used to go and see when she got there. Alfie tucked the crooked ticket into the timetable. Ruth didn’t need to fetch him one with a straight line.",
+      "Ruth talked to the shop about giving people a choice. Anyone with a train to catch could still pick up a ticket straight away. Anyone who wanted to make one could book a short slot, with someone from the counter there to help. They wouldn’t turn out a whole box of tickets in the same time. When they closed on Sunday, a mother and daughter were still at the window with an old timetable of their own, trying to agree how to say the name."
     ],
     "storyParagraphsZh": [
-      "古镇陶坊借了重款推出“大师一日”。游客隔着绳栏看师傅按固定台词拉坯，最后领取一只机器预制、刻有日期的完美茶杯。灯光、服装和音乐都为每小时通过四十人精心安排。评价却说它虽好看，同看影片无异。老板邱先生便怪师傅表现得不够热情。",
-      "一次展示中，小女孩问能不能碰泥。师傅看了看钟，仍把她带到安全工作区，给她一小团。父亲帮忙稳住转盘，母亲在杯底压下家庭记号。杯身向一边歪，把手也下垂，整团因此晚了十二分钟；全家离开时却只谈这件不完美的东西。",
-      "邱先生先命令师傅以后绝不能脱稿。后来，那家人发布的歪杯照片，回应却超过陶坊一个月的精致广告。他便照抄场面，要求每名游客都做同一只斜杯。下一组按新步骤乖乖完成，却抱怨连错误都像机器制造。",
-      "陶坊可以继续每小时输送四十名旁观者，也可以为不同深度的参与留出时间。邱先生缩小每组人数，退掉几笔预订，放弃快速还贷安排。游客可选择观看、尝试、学习或共同制作；泥、工具、指导和空间支持行动，记忆却仍取决于来访目的、投入、同伴与日后使用，无法像同款商品那样保证。缩小后的活动让每名游客需要两倍员工工时。邱先生卖掉一台装饰投影机支付首月工资，又把旧纪念品架改成晾坯架。房间不再那么像舞台，客人却会等着看自己手中的泥一点点改变。几名顾客选择退款，另一些人接受延后取件，把名字写在未干泥坯的标签上。",
-      "重开前，工匠先划定边界：设备安全、可及性、诚实讲述工艺、社区同意与合理报酬不能让步。员工不必扮演古人或持续提供笑脸，游客也可只观看。若靠伪造传统、挤走居民或把技能变成无薪表演换取鲜明记忆，这种热闹不值得。",
-      "几个月后，那家人寄来早餐照片。歪杯把手已经掉了一角，仍盛着父亲的茶；刻金色日期的完美纪念杯则立在玻璃柜后，从未留下水痕。"
+      "老车站给参观的人印一张票带回家。金字纪念票都印着同一个站名。小木拿到自己的一张，说外婆记得的可不是上面那个站。他从口袋里抽出外婆带来的旧车次表，地名贴着她做的小记号。",
+      "印票员方岚刚要把盒里印好的票送去出口，听小木问能不能把外婆那站印出来。她让他们到桌边，在她照看下从木活字里挑出地名用的字。外婆从木块里找字，小木把它们顺起来。方岚问他空白卡要放在哪儿，帮他把那行字印上去。小木指定的位置有点歪，出来的地名最后一个字比第一个低。",
+      "小木先是愣住，外婆说还认得出来，正是她小时候下车那个站。她指给小木看旧车次表上的出发时刻，又讲下车后去见谁。小木把歪字的那张放进旧车次表里，没有要方岚再取一张字齐的。",
+      "方岚跟店里商量，赶车的人照样可以拿一张现成的票，想拼地名的人下一场可约一小段时间，她得从柜台匀出人在桌边照看。原来一盒印完就走，现在同样的时间做不了那么多份。周日打烊，一对母女坐在窗边，拿着自己的旧时刻表，还在争那个站名怎么念。"
     ],
     "conceptName": "Experience economy",
     "conceptNameZh": "体验经济",
     "explanationParagraphs": [
-      "The experience economy describes organizations staging services and using goods as supporting elements so people participate in memorable, personally meaningful events. Value emerges through participation and context; an organization can design conditions but cannot guarantee the same experience for everyone. Experiences extend beyond entertainment, while ethical design includes accessibility, honest representation, choice, worker and community rights, pay, and distribution of benefit."
+      "The experience economy looks at the value visitors can find in what they do, as well as what they take home. Here, a ready-made ticket is one option. Nan and Alfie can also choose a stop from their own timetable and help set its name. The ticket matters to them because of what they did and remembered together. Ruth can make that possible with space and help. She cannot guarantee the same memory for everyone."
     ],
     "explanationParagraphsZh": [
-      "体验经济描述组织以服务作为舞台、物品作为支持，让人参与具有记忆与个人意义的事件。价值在参与和情境中形成，组织只能设计条件，不能保证每个人获得相同体验。体验不限于娱乐；伦理设计还需考虑可及性、真实呈现、选择、劳动者和社区权利、报酬与收益分配。"
+      "体验经济关注到访者经历的活动可以带来怎样的价值。现成票可以留作纪念，在老车站也可以让来访者拿着自己的旧时刻表挑地名、参与排字，在共同做的过程中把票变成与自己经历相关的东西。方岚能安排选择、材料和有人看顾的时间，不会因此知道每个人会怎样记这一次。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -27926,11 +28098,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "问参与者愿意做什么，然后把工具和时间留给那一种选择。",
+      "diagramTitle": "纪念票怎样变成这家人的票",
+      "diagramSteps": [
+        "先看看现成的票",
+        "听他们带来的记忆",
+        "给参与的人留出位置",
+        "让物件带回这次经历",
+        "为两种来访方式留出选择"
+      ],
+      "diagramStepNotes": [
+        "每人都有一张印齐的纪念票。",
+        "外婆记得的站和她带来的旧表有关。",
+        "印票员留时间、指导操作，祖孙选字。",
+        "小木保留的就是那张稍歪的票，他夹在旧时刻表里。",
+        "赶时间仍可直接领；愿意参与的可约短时段。"
+      ],
+      "mapping": [
+        "准备好的普通票 → 可直接带走的纪念物。",
+        "选地名、共同排字和听外婆讲故事 → 实际参与赋予的体验。"
+      ],
+      "boundary": "可以让人选、提供指导并保留时间，这不保证每个人都会留下同样的记忆，也不要求每个人都动手。",
+      "reflection": "老磨坊原来摆现成纪念品，来访家庭想用旧图挑一个亲人经常工作的房间做纪念贴。怎样保留旁观与选择、支持自愿参与？时间和人力花在哪里？能保证每人留下同样记忆吗？"
+    },
+    "module": {
+      "intro": "Make room for what visitors want to do, with the time and support they need.",
+      "diagramTitle": "How the ticket became personal",
+      "diagramSteps": [
+        "Look at the ready-made ticket",
+        "Hear what the family brings",
+        "Let them take part if they choose",
+        "Keep what comes out of the experience",
+        "Keep both options available"
+      ],
+      "diagramStepNotes": [
+        "Everyone can pick up the same finished ticket.",
+        "Nan and Alfie bring their own timetable and a story about a different stop.",
+        "Ruth gives them time to choose and set out letters and helps with printing.",
+        "Alfie takes the crooked one and tucks it into their timetable.",
+        "Visitors can take the ready-made ticket or book a short time to make one."
+      ],
+      "mapping": [
+        "A ticket ready to take home → A physical souvenir.",
+        "Choosing, doing and remembering together → Value in the experience around the object."
+      ],
+      "boundary": "A venue can offer materials, time and assistance while leaving people free to watch. Different visitors may remember or value different things.",
+      "reflection": "An old mill sells ready-made souvenirs. A family wants to choose a room from an old plan, where a relative worked, and make its own label. How could the staff support participation without requiring it, and what time or staff trade-off might that have? Would everyone take home the same memory?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The old-town pottery studio borrowed heavily to launch Master for a Day. Visitors sat behind a rope, watched a potter follow a fixed script, and received a perfect machine-made cup engraved with the date. Lighting, costume, and music were carefully staged so forty people could pass through each hour. Reviews called it beautiful, but compared it with watching a film. Owner Qiu blamed the potter for not appearing enthusiastic enough.\n\nDuring one show a girl asked to touch the clay. The potter glanced at the clock, then took her into the safe work area and gave her a small piece. Her father steadied the wheel and her mother pressed a family mark into the base. The cup leaned to one side and its handle sagged. The group ran twelve minutes late, yet the family discussed only that imperfect object as they left.\n\nQiu first ordered the potter never to break the script again. Then the family's photograph of the crooked cup drew more responses than a month of polished advertising. He copied the scene by instructing every visitor to make the same tilted cup. The next group followed his new steps obediently and complained that even the mistake felt manufactured.\n\nThe studio could keep moving forty spectators an hour or create room for different degrees of participation. Qiu cut group size, refunded several advance bookings, and gave up the fast loan-repayment schedule. Guests could choose to watch, try, learn, or make together. Clay, tools, guidance, and the room supported action, but memory still depended on the visitor's purpose, effort, companions, and later use. It could not be guaranteed like an identical product. The smaller sessions needed twice as many staff hours per visitor. Qiu sold one of the decorative projectors to pay the first month's wages and turned the old souvenir shelves into drying racks. The room looked less theatrical, but guests waited for their own pieces to change under their hands. Several customers chose refunds; others accepted later collection dates and signed their names on unfinished clay labels.\n\nThe potters set boundaries before reopening. Safe equipment, accessibility, honest accounts of the craft, community consent, and fair pay came first. Workers did not have to impersonate historical characters or supply endless cheerfulness, and visitors could choose observation only. A vivid event was not worth fabricating tradition, displacing residents, or turning skilled labour into an unpaid performance.\n\nMonths later the family sent a breakfast photograph. The crooked cup had lost a chip from its handle but still held the father's tea. The perfect engraved souvenir stood behind glass in a cabinet, its gold date unwashed.",
-    "storyBodyZh": "古镇陶坊借了重款推出“大师一日”。游客隔着绳栏看师傅按固定台词拉坯，最后领取一只机器预制、刻有日期的完美茶杯。灯光、服装和音乐都为每小时通过四十人精心安排。评价却说它虽好看，同看影片无异。老板邱先生便怪师傅表现得不够热情。\n\n一次展示中，小女孩问能不能碰泥。师傅看了看钟，仍把她带到安全工作区，给她一小团。父亲帮忙稳住转盘，母亲在杯底压下家庭记号。杯身向一边歪，把手也下垂，整团因此晚了十二分钟；全家离开时却只谈这件不完美的东西。\n\n邱先生先命令师傅以后绝不能脱稿。后来，那家人发布的歪杯照片，回应却超过陶坊一个月的精致广告。他便照抄场面，要求每名游客都做同一只斜杯。下一组按新步骤乖乖完成，却抱怨连错误都像机器制造。\n\n陶坊可以继续每小时输送四十名旁观者，也可以为不同深度的参与留出时间。邱先生缩小每组人数，退掉几笔预订，放弃快速还贷安排。游客可选择观看、尝试、学习或共同制作；泥、工具、指导和空间支持行动，记忆却仍取决于来访目的、投入、同伴与日后使用，无法像同款商品那样保证。缩小后的活动让每名游客需要两倍员工工时。邱先生卖掉一台装饰投影机支付首月工资，又把旧纪念品架改成晾坯架。房间不再那么像舞台，客人却会等着看自己手中的泥一点点改变。几名顾客选择退款，另一些人接受延后取件，把名字写在未干泥坯的标签上。\n\n重开前，工匠先划定边界：设备安全、可及性、诚实讲述工艺、社区同意与合理报酬不能让步。员工不必扮演古人或持续提供笑脸，游客也可只观看。若靠伪造传统、挤走居民或把技能变成无薪表演换取鲜明记忆，这种热闹不值得。\n\n几个月后，那家人寄来早餐照片。歪杯把手已经掉了一角，仍盛着父亲的茶；刻金色日期的完美纪念杯则立在玻璃柜后，从未留下水痕。",
-    "explanation": "The experience economy describes organizations staging services and using goods as supporting elements so people participate in memorable, personally meaningful events. Value emerges through participation and context; an organization can design conditions but cannot guarantee the same experience for everyone. Experiences extend beyond entertainment, while ethical design includes accessibility, honest representation, choice, worker and community rights, pay, and distribution of benefit.",
-    "explanationZh": "体验经济描述组织以服务作为舞台、物品作为支持，让人参与具有记忆与个人意义的事件。价值在参与和情境中形成，组织只能设计条件，不能保证每个人获得相同体验。体验不限于娱乐；伦理设计还需考虑可及性、真实呈现、选择、劳动者和社区权利、报酬与收益分配。"
+    "storyBody": "At the old railway station each visitor got a printed ticket to take home. All the gold souvenir tickets carried the same station name. Alfie looked at his and said that wasn’t the stop his nan remembered. He pulled an old timetable from his pocket. She’d stuck a marker beside the name.\n\nRuth, the attendant, was just about to take a box of ready-printed tickets to the exit. Alfie asked if they could print one for Nan’s stop. She brought them to the worktable and stayed with them as they picked out the wooden letters for the name. Nan found the letters and Alfie put them in order. Ruth asked where he wanted the blank card and helped print the line. Alfie pointed to a spot a little askew, and the last letter came out lower than the first.\n\nAlfie stared at it. Nan said she could still read it. That was the stop where she’d got off when she was his age. She showed him the time on the old schedule and told him whom she used to go and see when she got there. Alfie tucked the crooked ticket into the timetable. Ruth didn’t need to fetch him one with a straight line.\n\nRuth talked to the shop about giving people a choice. Anyone with a train to catch could still pick up a ticket straight away. Anyone who wanted to make one could book a short slot, with someone from the counter there to help. They wouldn’t turn out a whole box of tickets in the same time. When they closed on Sunday, a mother and daughter were still at the window with an old timetable of their own, trying to agree how to say the name.",
+    "storyBodyZh": "老车站给参观的人印一张票带回家。金字纪念票都印着同一个站名。小木拿到自己的一张，说外婆记得的可不是上面那个站。他从口袋里抽出外婆带来的旧车次表，地名贴着她做的小记号。\n\n印票员方岚刚要把盒里印好的票送去出口，听小木问能不能把外婆那站印出来。她让他们到桌边，在她照看下从木活字里挑出地名用的字。外婆从木块里找字，小木把它们顺起来。方岚问他空白卡要放在哪儿，帮他把那行字印上去。小木指定的位置有点歪，出来的地名最后一个字比第一个低。\n\n小木先是愣住，外婆说还认得出来，正是她小时候下车那个站。她指给小木看旧车次表上的出发时刻，又讲下车后去见谁。小木把歪字的那张放进旧车次表里，没有要方岚再取一张字齐的。\n\n方岚跟店里商量，赶车的人照样可以拿一张现成的票，想拼地名的人下一场可约一小段时间，她得从柜台匀出人在桌边照看。原来一盒印完就走，现在同样的时间做不了那么多份。周日打烊，一对母女坐在窗边，拿着自己的旧时刻表，还在争那个站名怎么念。",
+    "explanation": "The experience economy looks at the value visitors can find in what they do, as well as what they take home. Here, a ready-made ticket is one option. Nan and Alfie can also choose a stop from their own timetable and help set its name. The ticket matters to them because of what they did and remembered together. Ruth can make that possible with space and help. She cannot guarantee the same memory for everyone.",
+    "explanationZh": "体验经济关注到访者经历的活动可以带来怎样的价值。现成票可以留作纪念，在老车站也可以让来访者拿着自己的旧时刻表挑地名、参与排字，在共同做的过程中把票变成与自己经历相关的东西。方岚能安排选择、材料和有人看顾的时间，不会因此知道每个人会怎样记这一次。"
   },
   {
     "id": "1015-tourism-leakage",
@@ -27939,33 +28159,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1015",
     "fieldTitle": "Travel tourism and leisure",
     "fieldTitleZh": "旅行、旅游与休闲",
-    "title": "One Hundred Coins That Stayed on the Island for One Night",
-    "titleZh": "只在岛上住了一夜的一百枚金币",
-    "summary": "A visitor spends one hundred coins at an island resort; officials celebrate, but by the next day most coins leave through commissions, imports, and remitted profit.",
-    "summaryZh": "游客在海岛度假村花下一百枚金币，政府庆祝收入增长，第二天却有大半金币随佣金、进口和利润离开了港口。",
+    "title": "The Receipt Had the Village Name on It",
+    "titleZh": "账单印着村子的名字",
+    "summary": "A visitor pays one hundred euros for a walk and gets a receipt bearing the village name. Sam looks at the payments and finds another outgoing cost in the booklet sleeve.",
+    "summaryZh": "游客付了一百元，票据印着山谷村。小邱把收款拆开核对，发现纸封套里还有一笔会离村的款。",
     "storyParagraphs": [
-      "Coral Olive Island announced a record season. At the press table, the finance official poured one visitor's hundred coins into a glass bowl and said every coin proved residents were richer. Fisher Nalo listened from the doorway. His catch had gone unsold because resorts bought imported frozen portions, while his rent rose with beachfront demand. Street inns also remained half empty despite crowded beaches.",
-      "Junior accountant Isa was told to prepare a celebration chart. Instead she marked each coin and followed the payments. The booking platform took commission; external airlines and insurers received their shares. The resort imported food and equipment, repaid overseas debt, paid management fees, and remitted profit to distant shareholders. Some money remained as wages, taxes, local purchases, and shop income, but it reached households unevenly.",
-      "The resort manager objected that Isa's tracing made investment look like theft. She agreed that the island could not make certain safety equipment and that outside finance, expertise, and exchange created real value. The question was not whether every departing coin was bad. It was what the payment bought, whether local people could supply or own part of it, where bargaining power sat, and who paid for roads, waste, housing pressure, and damaged shore.",
-      "On the eve of the election, the official sent the hundred-coin headline to the printer and withheld the smaller, uneven local balance. Isa refused to sign it and lost her promotion. Nalo then brought the council three months of resort rejection slips while residents presented water and rent bills. The council ordered a second account that included procurement, public costs, job conditions, retained earnings, and distribution. The rejected chart had already been printed for the election hall, and Isa's name was removed from the candidate list for chief accountant. She carried one copy home. Rain blurred the golden headline in her bicycle basket, while Nalo's three dry rejection slips remained inside her folder.",
-      "Qualified local suppliers received standards support rather than automatic preference; workers gained skills and routes to employee or community ownership; small firms gained fairer access to booking channels. Procurement and tax reporting became visible. Not every import disappeared, and quality and safety limits remained. The aim was to increase useful local recirculation and resilience, not seal the island from exchange or replace one gross slogan with another.",
-      "Next season the official poured out another hundred coins. Isa, still at the same small desk, placed two wooden bowls beside them: RECIRCULATES HERE and EXTERNAL PAYMENTS. Nalo's first resort invoice lay beneath the local bowl. Nobody applauded until the final coin had been sorted."
+      "Everyone who took the valley village walk got a hundred-euro receipt. The organiser asked Sam to put them on the noticeboard. He said people could add up the visits and see how much the village had earned. That evening the owner of the village shop that packed the guidebooks brought over a delivery note. The walk had finished, but payment for the sleeves hadn’t come through.",
+      "Sam took a hundred-euro walking pass to the accounts desk. The booking site based away from the village kept ten euros. A printer in the next town got twenty for the booklets. The local guide earned forty, and thirty was due to the village shop for the sleeves. That made a hundred. The shop was still waiting for its thirty, so Sam marked it as due. She asked if all thirty would stay in the village once it was paid. The shop owner brought one sleeve over from his counter.",
+      "He pointed to the strip of paper along the edge. For each sleeve, five of his thirty euros went to an outside paper supplier. It was a payment out of the same thirty, not more money from the visitor. Beside the shop, Sam wrote that twenty-five would stay in the village at this step once the bill and the five-euro payment had both gone through. They hadn’t followed later purchases or what the owner did with that balance.",
+      "The total ticket price stayed at the top of the noticeboard. Sam left room beneath it for arrows showing where each payment went first and which one paid for something from outside later. The shop owner came to check his own bill and pointed at a line. “Next time we could ask the village paper shop if they stock that weight.”"
     ],
     "storyParagraphsZh": [
-      "珊榄岛宣布旺季收入创新高。发布会上，财政官把一名游客的一百枚金币倒进玻璃碗，说每一枚都证明居民更富。渔民纳洛站在门边听着。他的鲜鱼因度假村改买进口冻货而卖不出，房租却随海滨需求上涨；街边旅店也仍有一半空房，尽管海滩已经挤满。",
-      "年轻会计伊莎奉命制作庆祝图表。她却给每枚金币做记号，继续追踪支付。预订平台取走佣金，外地航空与保险分走一部分；度假村进口食物和设备，偿还境外贷款，支付管理费，再把利润汇给远方股东。部分钱以工资、税、本地采购和小店收入留下，却不均匀地到达各家。",
-      "度假村经理抗议，说这种追踪把投资写成了偷窃。伊莎同意岛上无法生产某些安全设备，外部资金、专业知识与交换也创造价值。问题不是每枚离岛金币都坏，而是这笔支付换来什么，本地人能否供应或拥有一部分，议价权在哪，以及道路、废物、住房压力和受损海岸由谁付钱。",
-      "选举前夜，财政官把百枚金币的标题送去印刷，压下更小、更不均的本地余额。伊莎拒绝签名，失去晋升。随后纳洛向议会带来三个月的采购拒单，居民也摆出水费和房租账单。议会要求第二套账，把采购、公共成本、工作条件、留存收益和分配一起列入。那张被拒签的图表已经印好，准备挂进选举大厅；伊莎的名字也从总会计候选名单划掉。她带走一份，骑车回家时雨水把金色标题泡花，文件夹里纳洛的三张拒单却仍是干的。",
-      "合格本地供应商得到达标支持，而非无条件照顾；员工获得技能培训和进入员工或社区持股的路径，小企业也能较公平地接入预订渠道。采购与税务报告变得可见。进口没有全被赶走，质量和安全界限仍在。目标是增加有用的本地再流通与韧性，不是封闭交换，也不是另换一句总额口号。",
-      "下一季，财政官又倒出一百枚金币。仍坐在小桌旁的伊莎摆出两个木碗，一个写“留岛流通”，一个写“离岛支付”。纳洛的第一张度假村供货发票压在本地碗下。最后一枚分完以前，没有人鼓掌。"
+      "来山谷村徒步的人都拿一张百元小票。村口办展示报，主办人请小邱把票据贴到墙上。他说，只要把来过的人加起来，大家就知道村里赚了多少。晚上一个本地装画册的店主把送货单递回来。路走完了，买画册封套的钱却还没收到。",
+      "小邱拿一份百元步行团通票问账房。外地预订网站留了十元，邻镇印厂的图册款是二十。核到的还有本地导览员报酬四十，本地装封套的小店应收三十。正好一百。这三十元小店还在等。他们把它按已约定该付的款记着。小邱问，小店收到以后是不是都留在村里，店主从柜台拿来一只封套。",
+      "店主指出压边的一小条纸。做这一只的材料里，有五元付给村外的纸商。三十元本地店铺名下的钱里，这五元是下一步又要付出去的，不能再加出一笔游客消费。小邱在这三十旁边另写一行，应收、应付都结清以后，五元向外，二十五元在这一步留在店里。至于店里以后怎么用这笔余额，她还没查。",
+      "展报贴上去时，票面总额还在最上面。小邱在下面留下来钱先到哪儿和后来又有一笔往外付的线。店主来对自己的结账单，指着其中一条说：“下回可以问问村里那家纸铺有没有这种厚度。”"
     ],
     "conceptName": "Tourism leakage",
     "conceptNameZh": "旅游收入外流",
     "explanationParagraphs": [
-      "Tourism leakage is the share of tourism income that leaves or never circulates locally through imports, external ownership, profit remittance, debt, commissions, and other outside payments, so gross visitor spending may overstate local benefit. Not every outflow is avoidable or harmful. Analysis also considers value created by outside inputs, local ownership and supply links, work, taxation, public costs, distribution, and resilience."
+      "Tourism revenue leakage is the part of visitor spending that flows outside the destination through arrangements such as bookings and suppliers elsewhere. Take the village as the boundary. From one payment, ten euros go to an outside platform, twenty to the printer outside the village, forty to the local guide and thirty is due to the local shop. The shop then pays five of its thirty to an outside supplier. At this traced stage, the estimate is sixty-five staying locally and thirty-five going out."
     ],
     "explanationParagraphsZh": [
-      "旅游收入外流是旅游收入经进口、外部所有权、利润汇回、债务、佣金和其他对外支付离开或未进入本地循环的部分，因此游客总支出可能夸大本地获益。并非所有流出都可避免或有害；分析还应看外部投入创造的价值、本地所有权和供应联系、工作、税收、公共成本、分配与韧性。"
+      "旅游收入外流是游客支出中，有一部分通过外地预订、供应、所有权等渠道流到目的地之外。故事把村作为边界，按一张票的已核分配算：十元平台、二十元外地印刷，本地四十元导览与三十元封套款。封套店拿到三十后，还要付外地纸商五元。按已查到的这一轮，本地留存估为六十五元，流出三十五元。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -27975,11 +28191,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先确认什么算在本地，再跟同一笔钱的去向。",
+      "diagramTitle": "村名在票上，钱到哪里",
+      "diagramSteps": [
+        "圈出村的边界",
+        "查出去的第一笔款",
+        "查本地收到或应收",
+        "跟到本地店的外购",
+        "算本轮已核的分账"
+      ],
+      "diagramStepNotes": [
+        "按山谷村边界，追一张百元通票。",
+        "外地平台十元，外地印厂二十元。",
+        "本地导览员四十元，本地店应收三十元。",
+        "店铺三十里面的五元付外地纸商。",
+        "已核外付三十五，预计本地留存六十五，尚未跟踪以后消费。"
+      ],
+      "mapping": [
+        "百元通票 → 游客支出总额。",
+        "平台、印厂和店铺再付的款 → 按这一边界已经查到的流出。"
+      ],
+      "boundary": "账内含一笔已约定尚待支付的费用，数字为逐笔教学估计。这一轮余额不是村内净收益，也不代表每户获得相同份额或已经算出长期循环。",
+      "reflection": "游客付 100，外地平台和供应商先拿 30，70 给本地。当中本地店再付 8 给外地材料商。这时已追踪的外付和本地余额怎么算，不重复数？能将其等同于均分、净利润或长期收益吗？"
+    },
+    "module": {
+      "intro": "Set a local boundary and follow each part of the same payment.",
+      "diagramTitle": "The village is on the receipt. Where does the money go?",
+      "diagramSteps": [
+        "Set the boundary at the village",
+        "Trace the first payments outside",
+        "Trace what is received or due locally",
+        "Follow supplier spending",
+        "Tally the part checked so far"
+      ],
+      "diagramStepNotes": [
+        "The account follows one hundred-euro walking pass.",
+        "Ten goes to the booking site outside the village, twenty to the outside printer.",
+        "The guide earns forty and the shop is due thirty.",
+        "Five of the shop’s thirty goes to a paper supplier outside the village.",
+        "Thirty-five goes outside and sixty-five stays at this step, before later spending."
+      ],
+      "mapping": [
+        "One hundred on the receipt → The visitor’s total spending.",
+        "The platform, printer and shop’s outside paper cost → Known payments outside the chosen boundary."
+      ],
+      "boundary": "The example includes a payment still due as agreed. The amount staying at this stage is not a measure of local profit, how much each household gets or longer-term effects.",
+      "reflection": "A visitor pays 100. Thirty goes to an outside platform and supplier and seventy goes to local firms. One local firm then spends eight of that seventy on supplies outside. What are the amounts outside and remaining at the traced stage? Can they show net profit, equal benefits or long-term effects?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Coral Olive Island announced a record season. At the press table, the finance official poured one visitor's hundred coins into a glass bowl and said every coin proved residents were richer. Fisher Nalo listened from the doorway. His catch had gone unsold because resorts bought imported frozen portions, while his rent rose with beachfront demand. Street inns also remained half empty despite crowded beaches.\n\nJunior accountant Isa was told to prepare a celebration chart. Instead she marked each coin and followed the payments. The booking platform took commission; external airlines and insurers received their shares. The resort imported food and equipment, repaid overseas debt, paid management fees, and remitted profit to distant shareholders. Some money remained as wages, taxes, local purchases, and shop income, but it reached households unevenly.\n\nThe resort manager objected that Isa's tracing made investment look like theft. She agreed that the island could not make certain safety equipment and that outside finance, expertise, and exchange created real value. The question was not whether every departing coin was bad. It was what the payment bought, whether local people could supply or own part of it, where bargaining power sat, and who paid for roads, waste, housing pressure, and damaged shore.\n\nOn the eve of the election, the official sent the hundred-coin headline to the printer and withheld the smaller, uneven local balance. Isa refused to sign it and lost her promotion. Nalo then brought the council three months of resort rejection slips while residents presented water and rent bills. The council ordered a second account that included procurement, public costs, job conditions, retained earnings, and distribution. The rejected chart had already been printed for the election hall, and Isa's name was removed from the candidate list for chief accountant. She carried one copy home. Rain blurred the golden headline in her bicycle basket, while Nalo's three dry rejection slips remained inside her folder.\n\nQualified local suppliers received standards support rather than automatic preference; workers gained skills and routes to employee or community ownership; small firms gained fairer access to booking channels. Procurement and tax reporting became visible. Not every import disappeared, and quality and safety limits remained. The aim was to increase useful local recirculation and resilience, not seal the island from exchange or replace one gross slogan with another.\n\nNext season the official poured out another hundred coins. Isa, still at the same small desk, placed two wooden bowls beside them: RECIRCULATES HERE and EXTERNAL PAYMENTS. Nalo's first resort invoice lay beneath the local bowl. Nobody applauded until the final coin had been sorted.",
-    "storyBodyZh": "珊榄岛宣布旺季收入创新高。发布会上，财政官把一名游客的一百枚金币倒进玻璃碗，说每一枚都证明居民更富。渔民纳洛站在门边听着。他的鲜鱼因度假村改买进口冻货而卖不出，房租却随海滨需求上涨；街边旅店也仍有一半空房，尽管海滩已经挤满。\n\n年轻会计伊莎奉命制作庆祝图表。她却给每枚金币做记号，继续追踪支付。预订平台取走佣金，外地航空与保险分走一部分；度假村进口食物和设备，偿还境外贷款，支付管理费，再把利润汇给远方股东。部分钱以工资、税、本地采购和小店收入留下，却不均匀地到达各家。\n\n度假村经理抗议，说这种追踪把投资写成了偷窃。伊莎同意岛上无法生产某些安全设备，外部资金、专业知识与交换也创造价值。问题不是每枚离岛金币都坏，而是这笔支付换来什么，本地人能否供应或拥有一部分，议价权在哪，以及道路、废物、住房压力和受损海岸由谁付钱。\n\n选举前夜，财政官把百枚金币的标题送去印刷，压下更小、更不均的本地余额。伊莎拒绝签名，失去晋升。随后纳洛向议会带来三个月的采购拒单，居民也摆出水费和房租账单。议会要求第二套账，把采购、公共成本、工作条件、留存收益和分配一起列入。那张被拒签的图表已经印好，准备挂进选举大厅；伊莎的名字也从总会计候选名单划掉。她带走一份，骑车回家时雨水把金色标题泡花，文件夹里纳洛的三张拒单却仍是干的。\n\n合格本地供应商得到达标支持，而非无条件照顾；员工获得技能培训和进入员工或社区持股的路径，小企业也能较公平地接入预订渠道。采购与税务报告变得可见。进口没有全被赶走，质量和安全界限仍在。目标是增加有用的本地再流通与韧性，不是封闭交换，也不是另换一句总额口号。\n\n下一季，财政官又倒出一百枚金币。仍坐在小桌旁的伊莎摆出两个木碗，一个写“留岛流通”，一个写“离岛支付”。纳洛的第一张度假村供货发票压在本地碗下。最后一枚分完以前，没有人鼓掌。",
-    "explanation": "Tourism leakage is the share of tourism income that leaves or never circulates locally through imports, external ownership, profit remittance, debt, commissions, and other outside payments, so gross visitor spending may overstate local benefit. Not every outflow is avoidable or harmful. Analysis also considers value created by outside inputs, local ownership and supply links, work, taxation, public costs, distribution, and resilience.",
-    "explanationZh": "旅游收入外流是旅游收入经进口、外部所有权、利润汇回、债务、佣金和其他对外支付离开或未进入本地循环的部分，因此游客总支出可能夸大本地获益。并非所有流出都可避免或有害；分析还应看外部投入创造的价值、本地所有权和供应联系、工作、税收、公共成本、分配与韧性。"
+    "storyBody": "Everyone who took the valley village walk got a hundred-euro receipt. The organiser asked Sam to put them on the noticeboard. He said people could add up the visits and see how much the village had earned. That evening the owner of the village shop that packed the guidebooks brought over a delivery note. The walk had finished, but payment for the sleeves hadn’t come through.\n\nSam took a hundred-euro walking pass to the accounts desk. The booking site based away from the village kept ten euros. A printer in the next town got twenty for the booklets. The local guide earned forty, and thirty was due to the village shop for the sleeves. That made a hundred. The shop was still waiting for its thirty, so Sam marked it as due. She asked if all thirty would stay in the village once it was paid. The shop owner brought one sleeve over from his counter.\n\nHe pointed to the strip of paper along the edge. For each sleeve, five of his thirty euros went to an outside paper supplier. It was a payment out of the same thirty, not more money from the visitor. Beside the shop, Sam wrote that twenty-five would stay in the village at this step once the bill and the five-euro payment had both gone through. They hadn’t followed later purchases or what the owner did with that balance.\n\nThe total ticket price stayed at the top of the noticeboard. Sam left room beneath it for arrows showing where each payment went first and which one paid for something from outside later. The shop owner came to check his own bill and pointed at a line. “Next time we could ask the village paper shop if they stock that weight.”",
+    "storyBodyZh": "来山谷村徒步的人都拿一张百元小票。村口办展示报，主办人请小邱把票据贴到墙上。他说，只要把来过的人加起来，大家就知道村里赚了多少。晚上一个本地装画册的店主把送货单递回来。路走完了，买画册封套的钱却还没收到。\n\n小邱拿一份百元步行团通票问账房。外地预订网站留了十元，邻镇印厂的图册款是二十。核到的还有本地导览员报酬四十，本地装封套的小店应收三十。正好一百。这三十元小店还在等。他们把它按已约定该付的款记着。小邱问，小店收到以后是不是都留在村里，店主从柜台拿来一只封套。\n\n店主指出压边的一小条纸。做这一只的材料里，有五元付给村外的纸商。三十元本地店铺名下的钱里，这五元是下一步又要付出去的，不能再加出一笔游客消费。小邱在这三十旁边另写一行，应收、应付都结清以后，五元向外，二十五元在这一步留在店里。至于店里以后怎么用这笔余额，她还没查。\n\n展报贴上去时，票面总额还在最上面。小邱在下面留下来钱先到哪儿和后来又有一笔往外付的线。店主来对自己的结账单，指着其中一条说：“下回可以问问村里那家纸铺有没有这种厚度。”",
+    "explanation": "Tourism revenue leakage is the part of visitor spending that flows outside the destination through arrangements such as bookings and suppliers elsewhere. Take the village as the boundary. From one payment, ten euros go to an outside platform, twenty to the printer outside the village, forty to the local guide and thirty is due to the local shop. The shop then pays five of its thirty to an outside supplier. At this traced stage, the estimate is sixty-five staying locally and thirty-five going out.",
+    "explanationZh": "旅游收入外流是游客支出中，有一部分通过外地预订、供应、所有权等渠道流到目的地之外。故事把村作为边界，按一张票的已核分配算：十元平台、二十元外地印刷，本地四十元导览与三十元封套款。封套店拿到三十后，还要付外地纸商五元。按已查到的这一轮，本地留存估为六十五元，流出三十五元。"
   },
   {
     "id": "1021-sanitation-service-chain",
@@ -27988,35 +28252,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1021",
     "fieldTitle": "Community sanitation",
     "fieldTitleZh": "社区环境卫生",
-    "title": "The City's Cleanest Toilets and Its Dirtiest River",
-    "titleZh": "城里最干净的厕所，城外最脏的河",
-    "summary": "After building ten thousand toilets, a city declares its sanitation problem solved while unregulated trucks dump the waste beside the river at night.",
-    "summaryZh": "城市建成一万座新厕所后宣布卫生问题解决，粪污却由无监管车辆在夜里运到城外河岸倾倒。",
+    "title": "The Photo Stopped at the Door",
+    "titleZh": "照片只拍到门口",
+    "summary": "The green door has fresh paint. May is ready to post “Open all day” until she sees why last week’s service stopped beyond that doorway.",
+    "summaryZh": "市集的绿门刚刷好。梁雪准备贴“全天开放”，却发现过去暂停使用的原因在门外还没有接上的服务。",
     "storyParagraphs": [
-      "River City built ten thousand toilets in three years, and Mayor Qiao planned to seek re-election beneath a banner reading CLEAN STREETS. The new rooms were private, convenient, and safer than the old open sites. Engineers warned that the budget covered construction but not the years after pits filled. Qiao chose another ribbon cutting; pipes, workers, transport, and treatment were not visible in campaign photographs.",
-      "For two years the choice looked successful. Families used the toilets, lanes smelled better, and visitors praised the white tiles. Then pits in the oldest district reached their marks. Residents called whoever would come at night. Unlicensed emptiers worked without suitable protection or equipment, and leaking hoses left a dark trail through streets that still displayed the mayor's cleanliness posters.",
-      "The treatment plant was far away and charged a fee never included in the household contract. Its queue ticket consumed half a driver's day; the ditch beyond the city boundary took minutes. Tank clocks kept advancing until one driver turned toward the ditch, overturned, and contaminated a downstream water point. Qiao ordered the ditch covered before a visiting delegation arrived, but rain lifted the fresh soil and carried the waste back into the river.",
-      "An investigation followed one load from toilet use to containment, emptying, transport, treatment, and final disposition. The team found narrow access that made safe emptying difficult, informal labour carrying the greatest exposure, records ending at the city edge, and a plant unable to receive the daily volume. A clean front room had moved the unfinished work and risk out of sight.",
-      "Five thousand new toilets were printed on the next groundbreaking banner while the final expansion grant sat unsigned. Qiao took down the banner, cancelled the ceremony, returned a contractor's advance, and spent the grant repairing the links already failing. Residents still waiting for facilities confronted him at the empty site. The city redesigned accessible containment, licensed and trained providers, financed worker protection and contained transport, and matched collection schedules to treatment capacity. Fees and subsidies included low-income and distant households.",
-      "Loads received traceable handover records, and treated material was reused or disposed of only under applicable requirements. Operations, monitoring, funding, oversight, and wet-season contingencies entered one long-term service agreement. The change did not make every toilet identical; it made each route end at a managed destination instead of another community's water.",
-      "At the next emptying, a driver passed the old river turn without slowing. The treatment-plant guard scanned the tank record and lifted the barrier. Qiao's unused silver groundbreaking shovel lay strapped behind the cab, its blade stained by rain rather than ditch mud. The guard's screen also showed the plant had room before he waved the vehicle through."
+      "The child put his finger on the new green door. “You go in there. Where does everything else go?” May was making the public toilet signs for Saturday’s market. Her picture showed clean tiles and a freshly painted door. She had already printed “Open all day.”",
+      "The volunteer helping with the signs brought over the old one. It had said “Open all day” the previous Saturday too, but visitors who arrived after lunch found the toilets closed. They had to walk back to the crossroads for directions to the other site. May checked the organiser’s sheet. The entrance had been signed off. The lines for collection and receipt at the treatment site were blank. May asked the cleaner and learned the time for collection had come, but there was no arrangement for anybody to receive it further along.",
+      "May made the picture of the green door smaller. She left room beside it for the record of where things went. She and the organiser looked for the collection schedule, the receiving site’s acknowledgement and the record that would show treatment was complete. They had no completed chain for the previous weekend. Only the entrance had been signed off for Saturday so far. They marked the opening time as awaiting confirmation and booked another available location in case they needed it.",
+      "On Saturday the market asked her to put the sign up. The organiser could now show an agreed collection arrangement and the receiving site’s confirmation. They had written down which record to collect after the service. She put the green door in the first box and left the directions to the other site underneath. A child asked her to crouch down. There ought to be a line, he said, to the part they couldn't see in the photo."
     ],
     "storyParagraphsZh": [
-      "河川城三年建起一万座厕所，乔市长准备在“街道洁净”的横幅下竞选连任。新设施私密、方便，也比旧露天场所安全。工程人员提醒，预算只够建设，没有覆盖粪池装满后的多年服务。乔市长仍选择下一次剪彩；管路、工人、运输和处理都进不了竞选照片。",
-      "头两年，决定显得成功。家庭开始使用，巷道气味减轻，来访者称赞白瓷砖。随后老城区粪池陆续到线，住户只能找夜间愿意来的人。无证清掏者缺少合适防护与设备，渗漏软管在街上拖出深色痕迹，沿途墙上仍贴着市长的洁净海报。",
-      "处理厂很远，收费也从未写进家庭合同。那里一张排队票要耗掉司机半天，城界外的沟只需几分钟。罐车计时表不停走，终于有司机转向沟边，翻车后污染了下游取水点。乔市长命人在参观团到来前填沟，雨水却掀起新土，把污物重新带进河里。",
-      "调查队跟着一车污物，从厕所使用、容纳、清掏、运输、处理走到最终去向。他们看见狭窄入口妨碍安全作业，非正式工人承担最大暴露，记录到城界便中断，处理厂也接不下每日总量。前端洁白房间只是把未完成的工作和风险移出视线。",
-      "下一场奠基礼的横幅上已经印着“五千座”，最后一笔扩建款却还等着签字。乔市长摘下横幅，取消典礼，退还承建商预付款，把钱转去修补已经断开的环节，并在空工地面对仍等待设施的居民。城市改造便于作业的容纳设施，许可并培训服务者，为劳动保护和密闭运输付费，又让清运量配合处理能力；收费与补贴覆盖低收入和偏远家庭。",
-      "每车有可追踪交接记录，处理后的产物只有符合相应要求才回用或处置。运营、监测、资金、监管和雨季应变进入同一份长期合同。厕所不必全部长得相同，但每条路线必须结束在受管理的去处，而非别处社区的水源。",
-      "下一次清掏，司机经过旧河岸没有减速。处理厂门卫扫描罐车记录，抬起栏杆。乔市长未用过的银色奠基铲绑在车后，铲面沾的是雨水，不是沟泥。屏幕还显示厂内有接收余量，门卫才放车进入。"
+      "小孩把手指按在新刷的绿门上。“从这儿进去，那出来的东西去哪儿？”梁雪赶着替周六市集做开放指示，照片里只看见白瓷砖和新门，她已经把“全天开放”印好了。",
+      "帮她贴指示的人捧着上个月那块旧牌。上周也挂过“全天开放”，午后人到了才发现暂停使用，只好回到路口去看备选地点。梁雪去看组织者当天留下的单，入口开放一栏已经有人签，上门接收和处理方签收两栏还是空白。她问清洁员，才知道那天已经到上门时间，外面的接收点却没有人安排。",
+      "梁雪把那张绿门照片缩小了一点，旁边留地方放接收记录。她和负责人一起找收运安排、接收方签收和处理结果的登记。上次没有办完，这周目前也只签了入口，另外几步还要对方确认。她保留开放时间暂待确认，预订另一个开放的地点作备选。",
+      "周六，市集请她贴说明。负责人补齐了收运安排和接收方的确认，写好了服务结束后要收回哪份记录。她把绿门放进第一格，把备选地点也留在指示下面。孩子要她蹲下来，说边上还应该画一条线，接到照片没有拍到的地方。"
     ],
     "conceptName": "Sanitation service chain",
     "conceptNameZh": "环境卫生服务链",
     "explanationParagraphs": [
-      "The sanitation service chain connects toilet use and safe containment with emptying, transport or conveyance, treatment, and final safe reuse or disposal. Failure at any link can transfer risk to users, workers, communities, or the environment. Effective service requires more than toilet technology: operations, finance, inclusion, regulation, monitoring, worker protection, and risk management for changes such as flooding."
+      "A sanitation service chain covers capture, containment, collection or transport, handling and the final outcome. A clean entrance does not settle whether the next organisation can take over. Evidence that an arrangement exists is different from confirmation that the material reached its destination and the service was completed."
     ],
     "explanationParagraphsZh": [
-      "环境卫生服务链把厕所使用和安全容纳，同清掏、运输或输送、处理及最终安全回用或处置连接起来。任一环节失效都可能把风险转给使用者、劳动者、社区或环境。有效服务不只需要厕所技术，还需要运营、资金、包容、监管、监测、劳动保护和面对洪水等变化的风险管理。"
+      "环境卫生服务链涵盖收集、暂存、清运、接收并妥善处理与最终去向。入口干净、设施可开门，仍要确认后续由谁接手。一个上游签名不等于已完成后续工作，安排和实际完成也须按不同记录核实。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -28026,11 +28284,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "绿门之后还有谁接手",
+      "diagramTitle": "从设施开放到最终处理",
+      "diagramSteps": [
+        "看确认的入口",
+        "查暂存与清运安排",
+        "核接收方的确认",
+        "预计何处收回完成凭据",
+        "保留备选直到安排明确"
+      ],
+      "diagramStepNotes": [
+        "照片只能看到使用端。",
+        "上次清运环节没有衔接。",
+        "谁接收要由两头确认。",
+        "实际结束另有一份记录。",
+        "当日人仍要知道去哪儿。"
+      ],
+      "mapping": [
+        "刷好的绿门 → 服务接触端。",
+        "收运及签收单 → 后续责任转交。",
+        "处理结束的记录 → 实际完成的证据。"
+      ],
+      "boundary": "这幅图说明服务责任与记录，不涉及实际处理设备或流程。不同设施有不同收运与处理安排。",
+      "reflection": "如果活动现场只展示了一个干净入口，下一步要找哪种凭据才能知道后续服务已接上？"
+    },
+    "module": {
+      "intro": "Who takes over after the green door?",
+      "diagramTitle": "Follow the service all the way through",
+      "diagramSteps": [
+        "See that the entrance is signed off",
+        "Check containment and collection arrangements",
+        "Check who receives the material",
+        "Identify the record of actual completion",
+        "Keep an alternative available"
+      ],
+      "diagramStepNotes": [
+        "The photograph only shows the user’s end.",
+        "The previous collection handover was missing.",
+        "Confirm that the planned receiver expects it.",
+        "Actual completion gets a record of its own.",
+        "Visitors still need a clear destination on the day."
+      ],
+      "mapping": [
+        "The painted door → Where users enter the service.",
+        "Collection and receipt records → The handover of responsibility.",
+        "The record of completion → Evidence of what actually happened."
+      ],
+      "boundary": "The story concerns responsibility and records. Different facilities have different transport and treatment arrangements.",
+      "reflection": "What evidence would tell you the next stage was covered if an event offered only a photo of a clean entrance?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "River City built ten thousand toilets in three years, and Mayor Qiao planned to seek re-election beneath a banner reading CLEAN STREETS. The new rooms were private, convenient, and safer than the old open sites. Engineers warned that the budget covered construction but not the years after pits filled. Qiao chose another ribbon cutting; pipes, workers, transport, and treatment were not visible in campaign photographs.\n\nFor two years the choice looked successful. Families used the toilets, lanes smelled better, and visitors praised the white tiles. Then pits in the oldest district reached their marks. Residents called whoever would come at night. Unlicensed emptiers worked without suitable protection or equipment, and leaking hoses left a dark trail through streets that still displayed the mayor's cleanliness posters.\n\nThe treatment plant was far away and charged a fee never included in the household contract. Its queue ticket consumed half a driver's day; the ditch beyond the city boundary took minutes. Tank clocks kept advancing until one driver turned toward the ditch, overturned, and contaminated a downstream water point. Qiao ordered the ditch covered before a visiting delegation arrived, but rain lifted the fresh soil and carried the waste back into the river.\n\nAn investigation followed one load from toilet use to containment, emptying, transport, treatment, and final disposition. The team found narrow access that made safe emptying difficult, informal labour carrying the greatest exposure, records ending at the city edge, and a plant unable to receive the daily volume. A clean front room had moved the unfinished work and risk out of sight.\n\nFive thousand new toilets were printed on the next groundbreaking banner while the final expansion grant sat unsigned. Qiao took down the banner, cancelled the ceremony, returned a contractor's advance, and spent the grant repairing the links already failing. Residents still waiting for facilities confronted him at the empty site. The city redesigned accessible containment, licensed and trained providers, financed worker protection and contained transport, and matched collection schedules to treatment capacity. Fees and subsidies included low-income and distant households.\n\nLoads received traceable handover records, and treated material was reused or disposed of only under applicable requirements. Operations, monitoring, funding, oversight, and wet-season contingencies entered one long-term service agreement. The change did not make every toilet identical; it made each route end at a managed destination instead of another community's water.\n\nAt the next emptying, a driver passed the old river turn without slowing. The treatment-plant guard scanned the tank record and lifted the barrier. Qiao's unused silver groundbreaking shovel lay strapped behind the cab, its blade stained by rain rather than ditch mud. The guard's screen also showed the plant had room before he waved the vehicle through.",
-    "storyBodyZh": "河川城三年建起一万座厕所，乔市长准备在“街道洁净”的横幅下竞选连任。新设施私密、方便，也比旧露天场所安全。工程人员提醒，预算只够建设，没有覆盖粪池装满后的多年服务。乔市长仍选择下一次剪彩；管路、工人、运输和处理都进不了竞选照片。\n\n头两年，决定显得成功。家庭开始使用，巷道气味减轻，来访者称赞白瓷砖。随后老城区粪池陆续到线，住户只能找夜间愿意来的人。无证清掏者缺少合适防护与设备，渗漏软管在街上拖出深色痕迹，沿途墙上仍贴着市长的洁净海报。\n\n处理厂很远，收费也从未写进家庭合同。那里一张排队票要耗掉司机半天，城界外的沟只需几分钟。罐车计时表不停走，终于有司机转向沟边，翻车后污染了下游取水点。乔市长命人在参观团到来前填沟，雨水却掀起新土，把污物重新带进河里。\n\n调查队跟着一车污物，从厕所使用、容纳、清掏、运输、处理走到最终去向。他们看见狭窄入口妨碍安全作业，非正式工人承担最大暴露，记录到城界便中断，处理厂也接不下每日总量。前端洁白房间只是把未完成的工作和风险移出视线。\n\n下一场奠基礼的横幅上已经印着“五千座”，最后一笔扩建款却还等着签字。乔市长摘下横幅，取消典礼，退还承建商预付款，把钱转去修补已经断开的环节，并在空工地面对仍等待设施的居民。城市改造便于作业的容纳设施，许可并培训服务者，为劳动保护和密闭运输付费，又让清运量配合处理能力；收费与补贴覆盖低收入和偏远家庭。\n\n每车有可追踪交接记录，处理后的产物只有符合相应要求才回用或处置。运营、监测、资金、监管和雨季应变进入同一份长期合同。厕所不必全部长得相同，但每条路线必须结束在受管理的去处，而非别处社区的水源。\n\n下一次清掏，司机经过旧河岸没有减速。处理厂门卫扫描罐车记录，抬起栏杆。乔市长未用过的银色奠基铲绑在车后，铲面沾的是雨水，不是沟泥。屏幕还显示厂内有接收余量，门卫才放车进入。",
-    "explanation": "The sanitation service chain connects toilet use and safe containment with emptying, transport or conveyance, treatment, and final safe reuse or disposal. Failure at any link can transfer risk to users, workers, communities, or the environment. Effective service requires more than toilet technology: operations, finance, inclusion, regulation, monitoring, worker protection, and risk management for changes such as flooding.",
-    "explanationZh": "环境卫生服务链把厕所使用和安全容纳，同清掏、运输或输送、处理及最终安全回用或处置连接起来。任一环节失效都可能把风险转给使用者、劳动者、社区或环境。有效服务不只需要厕所技术，还需要运营、资金、包容、监管、监测、劳动保护和面对洪水等变化的风险管理。"
+    "storyBody": "The child put his finger on the new green door. “You go in there. Where does everything else go?” May was making the public toilet signs for Saturday’s market. Her picture showed clean tiles and a freshly painted door. She had already printed “Open all day.”\n\nThe volunteer helping with the signs brought over the old one. It had said “Open all day” the previous Saturday too, but visitors who arrived after lunch found the toilets closed. They had to walk back to the crossroads for directions to the other site. May checked the organiser’s sheet. The entrance had been signed off. The lines for collection and receipt at the treatment site were blank. May asked the cleaner and learned the time for collection had come, but there was no arrangement for anybody to receive it further along.\n\nMay made the picture of the green door smaller. She left room beside it for the record of where things went. She and the organiser looked for the collection schedule, the receiving site’s acknowledgement and the record that would show treatment was complete. They had no completed chain for the previous weekend. Only the entrance had been signed off for Saturday so far. They marked the opening time as awaiting confirmation and booked another available location in case they needed it.\n\nOn Saturday the market asked her to put the sign up. The organiser could now show an agreed collection arrangement and the receiving site’s confirmation. They had written down which record to collect after the service. She put the green door in the first box and left the directions to the other site underneath. A child asked her to crouch down. There ought to be a line, he said, to the part they couldn't see in the photo.",
+    "storyBodyZh": "小孩把手指按在新刷的绿门上。“从这儿进去，那出来的东西去哪儿？”梁雪赶着替周六市集做开放指示，照片里只看见白瓷砖和新门，她已经把“全天开放”印好了。\n\n帮她贴指示的人捧着上个月那块旧牌。上周也挂过“全天开放”，午后人到了才发现暂停使用，只好回到路口去看备选地点。梁雪去看组织者当天留下的单，入口开放一栏已经有人签，上门接收和处理方签收两栏还是空白。她问清洁员，才知道那天已经到上门时间，外面的接收点却没有人安排。\n\n梁雪把那张绿门照片缩小了一点，旁边留地方放接收记录。她和负责人一起找收运安排、接收方签收和处理结果的登记。上次没有办完，这周目前也只签了入口，另外几步还要对方确认。她保留开放时间暂待确认，预订另一个开放的地点作备选。\n\n周六，市集请她贴说明。负责人补齐了收运安排和接收方的确认，写好了服务结束后要收回哪份记录。她把绿门放进第一格，把备选地点也留在指示下面。孩子要她蹲下来，说边上还应该画一条线，接到照片没有拍到的地方。",
+    "explanation": "A sanitation service chain covers capture, containment, collection or transport, handling and the final outcome. A clean entrance does not settle whether the next organisation can take over. Evidence that an arrangement exists is different from confirmation that the material reached its destination and the service was completed.",
+    "explanationZh": "环境卫生服务链涵盖收集、暂存、清运、接收并妥善处理与最终去向。入口干净、设施可开门，仍要确认后续由谁接手。一个上游签名不等于已完成后续工作，安排和实际完成也须按不同记录核实。"
   },
   {
     "id": "1021-wash-behaviour-change",
@@ -28039,33 +28347,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1021",
     "fieldTitle": "Community sanitation",
     "fieldTitleZh": "社区环境卫生",
-    "title": "The Village Where Everyone Knew to Wash",
-    "titleZh": "每个人都知道该洗手的村庄",
-    "summary": "After training, every villager can recite the handwashing steps, yet the new station is rarely used because it is far from kitchens and the soap is locked away.",
-    "summaryZh": "村民在培训后都能背出洗手步骤，新水台却因离厨房太远、肥皂锁在柜里而很少有人使用。",
+    "title": "There Was Soap Behind the Door",
+    "titleZh": "门后有一块肥皂",
+    "summary": "Children can read the handwashing poster and still go straight to lunch. May follows their route and looks at what it takes to stop.",
+    "summaryZh": "孩子会念吃饭前洗手的画，却跟队走过水池。杨真看看肥皂放哪儿、队伍怎样走，再观察同一组人。",
     "storyParagraphs": [
-      "Clear Spring Village received handwashing stations and bright posters before a donor visit. At the final class, nearly every resident answered when and how hands should be cleaned, and project manager Mara submitted the high quiz score as success. Closing the programme on time released her team's final payment. A month later, the soil around the taps remained dry and the soap bars looked new. Mara had already packed the survey tablets when the village nurse asked her to weigh one soap bar. It had lost almost nothing. The final-payment form in Mara's bag said every household had been reached.",
-      "Mara first proposed another lecture. A village carer asked her to follow one ordinary day instead. The main tap stood at the entrance, far from cooking areas and toilets; children could not reach its valve; soap was locked in a custodian's cupboard to prevent loss; evening pressure often failed. People agreed with the posters but, while carrying food or calming children, followed the easier old route. Few neighbours used the station, so stopping there also felt conspicuous.",
-      "The donor's photographer arrived Friday while the same unused control still shone beneath the banner. Mara asked him to lower the camera, postponed closure, and kept the team for six unpaid weeks. The completion bonus disappeared from her form. Residents mapped their daily movements and selected practical locations near relevant activities, adjusted one control for children's reach, and assigned visible responsibility for water, cleaning, repair, and soap access. The donor's banner came down before any ribbon was cut. Mara used the remaining travel budget to buy local replacement parts rather than print a second set of posters.",
-      "Teachers, food sellers, and trusted families demonstrated the new arrangement without public shaming. Small prompts appeared where decisions occurred rather than on a distant wall. Designs were tested with older people, children, people with disabilities, and households under different cost and care pressures. When one station failed, the review asked what opportunity or support was missing before blaming motivation.",
-      "The team counted whether water and soap were actually available and observed use at agreed, respectful levels; it did not rely on another knowledge test. Results varied by location, so residents moved one station, changed refill timing, and replaced a soap cord that tangled. Information, access, social expectations, habit, trust, and maintenance changed together over several rounds.",
-      "At the delayed closing visit, a child walked from the toilet and pressed the lower valve without standing on her toes. She returned the soap box to its cord and ran to carry a bowl of rice. Behind her, the old poster had faded, but the wet footprints around the new station were fresh."
+      "“Wash your hands before lunch.” A child read every word on the poster and kept walking with the line. The lunch bell had just rung. May marked five who stopped at the sink and eight who went straight through the other entrance. The picture on the poster was only a week old.",
+      "She walked the route with the children. The sink stood beside the equipment cupboard, and the soap was behind that door. The teacher with the key was leading the line, so she couldn’t stop and open it for each child. Another child came up to the sink, then turned back. He thought his class would go round the corner while he was waiting.",
+      "They put a box of soap beside the sink and marked the turn from the usual route. The teacher let the end of the line pause nearby before going into lunch. The next group waited until they'd moved on. The same class arrived first the next day. The teacher waited another two minutes by the turn. From the same spot May counted only those thirteen children again, and ten stopped to wash. Both the soap and the waiting routine had changed, so the notes couldn’t show which one mattered more.",
+      "Three days later May went to the corner again. She counted the soap that was left and saw three people still waiting at the sink. The child who knew the whole sign had put his bag against the wall and was waiting his turn. May showed the lunch teacher the half-empty soap box."
     ],
     "storyParagraphsZh": [
-      "清泉村在捐助方来访前收到洗手设施和鲜艳海报。结课测验里，几乎人人能答出何时、怎样清洁双手；项目负责人玛拉便把高分报成成功。按时结项还能释放团队尾款。一个月后，水台周围泥土仍干，肥皂也像新的一样。村护士请玛拉称一称肥皂时，她已经收好调查平板。皂块几乎没有变轻，玛拉包里的尾款表却写着每户都已覆盖。",
-      "玛拉起初想再讲一次课，一位照护者请她先跟着村民过普通一天。主水台在村口，离做饭处和厕所都远；儿童够不到阀门，肥皂怕丢而锁在保管员柜里，傍晚水压还常不足。大家同意海报，却在端饭、哄孩子时沿用更省事的旧路径。邻居很少停下，新动作也显得不像本村习惯。",
-      "星期五，捐助方摄影师已经到场，那只无人使用的控制器仍在横幅下发亮。玛拉请他放下相机，推迟结项，让团队无薪多留六周；完成奖金随即从表上消失。居民沿一天活动画图，在相关地点附近共同选位，调整一只阀门让儿童可及，并明确补水、清洁、维修和肥皂取用责任。捐助方横幅没等剪彩便被收走。玛拉把剩余差旅款用于采购本地替换零件，没有再印第二批海报。",
-      "教师、食品摊主和受信任家庭先示范，没有公开羞辱谁。提示放在实际作决定的位置，不再只贴远墙；老人、儿童、残障者，以及费用和照护压力不同的家庭都参与试用。一座设施坏掉时，复核先问缺了什么机会或支持，而非马上归咎动机。",
-      "团队记录水与肥皂是否实际可用，并在约定且尊重隐私的范围观察使用，不再只靠知识题。不同地点结果不同，居民于是移动一座水台、改换补充时段，又换掉总会缠住的皂绳。信息、可及、他人做法、习惯、信任与维护经过数轮一起调整。",
-      "延迟的结项日，一个孩子从厕所出来，不用踮脚便按下低阀。她把皂盒推回绳扣，转身去端米饭。身后的旧海报已经褪色，新水台周围的湿脚印却刚刚留下。"
+      "“吃饭前洗手。”一个孩子把画上的字全念了出来，脚却跟着队伍一直往食堂走。开饭铃响过，杨真正拿着小本子数，五个在水池前停下洗手，八个从另一头直接进了门。上星期贴的那幅画还很新。",
+      "她跟着孩子的步子走了一趟。水池在器材间旁边，肥皂还锁在里面。拿钥匙的老师正带队，她顾不上停下来给每个孩子开门。另一个孩子走近水池，又折回自己那队，怕等会轮到时队尾已经拐过去了。",
+      "他们把一盒肥皂移到水池旁，换个亮面标原路线的转角。老师让进食堂前的最后一段队伍在附近停一停，下一个队等前面走开再进。第二天同样是这个班先到，老师多等了两分钟。杨真在原来的位置只数这十三个孩子，这次有十个停下来洗手。肥皂和等队的做法这回一起变了，她没有从这些数里挑一种当作唯一原因。",
+      "过了三天，杨真又到转角等。她数完剩下的肥皂，又看见水池还排了三人。那个会背提示的孩子已经把书包靠到墙边，正在排队。杨真把空了一半的肥皂盒拿给老师看。"
     ],
     "conceptName": "WASH behaviour change",
     "conceptNameZh": "水、环境卫生与个人卫生行为改变",
     "explanationParagraphs": [
-      "WASH behaviour change supports sustained water, sanitation, and hygiene practices by addressing technology, context, capability, opportunity, motivation, habit, trust, and social norms together. Knowledge and infrastructure are necessary but often insufficient; location, accessibility, maintenance, cost, and responsibility determine whether behaviour can occur. Effective interventions use local inquiry, co-design, observation of real use, and continuing revision rather than one educational session."
+      "Hygiene behaviour depends on knowledge, access to equipment and supplies, and everyday routines. A sign can remind people what to do. Reachable soap and time to stop make it possible to act. When two things change together, a small observation describes the combined change."
     ],
     "explanationParagraphsZh": [
-      "水、环境卫生与个人卫生行为改变通过同时处理技术、情境、能力、机会、动机、习惯、信任和社会规范，使相关实践能够持续。知识和设施必要但常不足；位置、可及性、维护、费用和责任会决定行为能否发生。有效干预依赖当地调查、共同设计、实际使用监测和持续修订，而非一次宣教。"
+      "卫生行为同时受知识、设施、用品和日常路线影响。提示语可以让人记住该做什么，而把肥皂放在能取到的地方、在队伍里留时间才让人更容易停下来。两项改动一起实施，观察只能描述共同发生的变化。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28075,11 +28379,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "会背提示以后还能不能停",
+      "diagramTitle": "从食堂门口回到水池",
+      "diagramSteps": [
+        "看五人停下、八人走过",
+        "跟着队伍找锁住的肥皂",
+        "让肥皂可取并留出时间",
+        "同位置再次观察十三人",
+        "看情况是否持续并补充用品"
+      ],
+      "diagramStepNotes": [
+        "会复述提示的人也可能不停。",
+        "伸手和排队都受现场条件限制。",
+        "用品与过程一起改变。",
+        "十人停下，未分开两项的效果。",
+        "一次更多人停下不等于持续养成或健康改变。"
+      ],
+      "mapping": [
+        "画上的字 → 指示行为。",
+        "锁住的用品和离开的队伍 → 行动障碍。",
+        "再次统计停下的人 → 描述现场变化。"
+      ],
+      "boundary": "案例观察停留与洗手举动，没有测洗手质量或健康结果。人数与同一班的对照也不能分离习惯、时间和多项调整。",
+      "reflection": "如果图书室里大家口头会说应归还材料却来不及做，你会先在路上看什么？"
+    },
+    "module": {
+      "intro": "Can the children stop where they need to?",
+      "diagramTitle": "Follow the route to lunch",
+      "diagramSteps": [
+        "See five stop and eight walk past",
+        "Follow the route and find the soap locked away",
+        "Make soap available and leave time to stop",
+        "Observe the same group again",
+        "See if it continues and check supplies"
+      ],
+      "diagramStepNotes": [
+        "Even children who know the sign may keep walking.",
+        "There are practical barriers along the route.",
+        "Access and the waiting routine both change.",
+        "Ten stop. The change cannot be assigned to just one feature.",
+        "One observation does not establish a lasting habit or a health outcome."
+      ],
+      "mapping": [
+        "The words on the sign → A reminder.",
+        "A cupboard and a moving line → Barriers to taking action.",
+        "Counting who stops → An observed behaviour."
+      ],
+      "boundary": "This teaching example observes behaviour without measuring the quality of washing or any health effect. The small comparison cannot isolate each change.",
+      "reflection": "If library users know they are meant to return materials but seldom do, what would you see if you followed their actual route?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Clear Spring Village received handwashing stations and bright posters before a donor visit. At the final class, nearly every resident answered when and how hands should be cleaned, and project manager Mara submitted the high quiz score as success. Closing the programme on time released her team's final payment. A month later, the soil around the taps remained dry and the soap bars looked new. Mara had already packed the survey tablets when the village nurse asked her to weigh one soap bar. It had lost almost nothing. The final-payment form in Mara's bag said every household had been reached.\n\nMara first proposed another lecture. A village carer asked her to follow one ordinary day instead. The main tap stood at the entrance, far from cooking areas and toilets; children could not reach its valve; soap was locked in a custodian's cupboard to prevent loss; evening pressure often failed. People agreed with the posters but, while carrying food or calming children, followed the easier old route. Few neighbours used the station, so stopping there also felt conspicuous.\n\nThe donor's photographer arrived Friday while the same unused control still shone beneath the banner. Mara asked him to lower the camera, postponed closure, and kept the team for six unpaid weeks. The completion bonus disappeared from her form. Residents mapped their daily movements and selected practical locations near relevant activities, adjusted one control for children's reach, and assigned visible responsibility for water, cleaning, repair, and soap access. The donor's banner came down before any ribbon was cut. Mara used the remaining travel budget to buy local replacement parts rather than print a second set of posters.\n\nTeachers, food sellers, and trusted families demonstrated the new arrangement without public shaming. Small prompts appeared where decisions occurred rather than on a distant wall. Designs were tested with older people, children, people with disabilities, and households under different cost and care pressures. When one station failed, the review asked what opportunity or support was missing before blaming motivation.\n\nThe team counted whether water and soap were actually available and observed use at agreed, respectful levels; it did not rely on another knowledge test. Results varied by location, so residents moved one station, changed refill timing, and replaced a soap cord that tangled. Information, access, social expectations, habit, trust, and maintenance changed together over several rounds.\n\nAt the delayed closing visit, a child walked from the toilet and pressed the lower valve without standing on her toes. She returned the soap box to its cord and ran to carry a bowl of rice. Behind her, the old poster had faded, but the wet footprints around the new station were fresh.",
-    "storyBodyZh": "清泉村在捐助方来访前收到洗手设施和鲜艳海报。结课测验里，几乎人人能答出何时、怎样清洁双手；项目负责人玛拉便把高分报成成功。按时结项还能释放团队尾款。一个月后，水台周围泥土仍干，肥皂也像新的一样。村护士请玛拉称一称肥皂时，她已经收好调查平板。皂块几乎没有变轻，玛拉包里的尾款表却写着每户都已覆盖。\n\n玛拉起初想再讲一次课，一位照护者请她先跟着村民过普通一天。主水台在村口，离做饭处和厕所都远；儿童够不到阀门，肥皂怕丢而锁在保管员柜里，傍晚水压还常不足。大家同意海报，却在端饭、哄孩子时沿用更省事的旧路径。邻居很少停下，新动作也显得不像本村习惯。\n\n星期五，捐助方摄影师已经到场，那只无人使用的控制器仍在横幅下发亮。玛拉请他放下相机，推迟结项，让团队无薪多留六周；完成奖金随即从表上消失。居民沿一天活动画图，在相关地点附近共同选位，调整一只阀门让儿童可及，并明确补水、清洁、维修和肥皂取用责任。捐助方横幅没等剪彩便被收走。玛拉把剩余差旅款用于采购本地替换零件，没有再印第二批海报。\n\n教师、食品摊主和受信任家庭先示范，没有公开羞辱谁。提示放在实际作决定的位置，不再只贴远墙；老人、儿童、残障者，以及费用和照护压力不同的家庭都参与试用。一座设施坏掉时，复核先问缺了什么机会或支持，而非马上归咎动机。\n\n团队记录水与肥皂是否实际可用，并在约定且尊重隐私的范围观察使用，不再只靠知识题。不同地点结果不同，居民于是移动一座水台、改换补充时段，又换掉总会缠住的皂绳。信息、可及、他人做法、习惯、信任与维护经过数轮一起调整。\n\n延迟的结项日，一个孩子从厕所出来，不用踮脚便按下低阀。她把皂盒推回绳扣，转身去端米饭。身后的旧海报已经褪色，新水台周围的湿脚印却刚刚留下。",
-    "explanation": "WASH behaviour change supports sustained water, sanitation, and hygiene practices by addressing technology, context, capability, opportunity, motivation, habit, trust, and social norms together. Knowledge and infrastructure are necessary but often insufficient; location, accessibility, maintenance, cost, and responsibility determine whether behaviour can occur. Effective interventions use local inquiry, co-design, observation of real use, and continuing revision rather than one educational session.",
-    "explanationZh": "水、环境卫生与个人卫生行为改变通过同时处理技术、情境、能力、机会、动机、习惯、信任和社会规范，使相关实践能够持续。知识和设施必要但常不足；位置、可及性、维护、费用和责任会决定行为能否发生。有效干预依赖当地调查、共同设计、实际使用监测和持续修订，而非一次宣教。"
+    "storyBody": "“Wash your hands before lunch.” A child read every word on the poster and kept walking with the line. The lunch bell had just rung. May marked five who stopped at the sink and eight who went straight through the other entrance. The picture on the poster was only a week old.\n\nShe walked the route with the children. The sink stood beside the equipment cupboard, and the soap was behind that door. The teacher with the key was leading the line, so she couldn’t stop and open it for each child. Another child came up to the sink, then turned back. He thought his class would go round the corner while he was waiting.\n\nThey put a box of soap beside the sink and marked the turn from the usual route. The teacher let the end of the line pause nearby before going into lunch. The next group waited until they'd moved on. The same class arrived first the next day. The teacher waited another two minutes by the turn. From the same spot May counted only those thirteen children again, and ten stopped to wash. Both the soap and the waiting routine had changed, so the notes couldn’t show which one mattered more.\n\nThree days later May went to the corner again. She counted the soap that was left and saw three people still waiting at the sink. The child who knew the whole sign had put his bag against the wall and was waiting his turn. May showed the lunch teacher the half-empty soap box.",
+    "storyBodyZh": "“吃饭前洗手。”一个孩子把画上的字全念了出来，脚却跟着队伍一直往食堂走。开饭铃响过，杨真正拿着小本子数，五个在水池前停下洗手，八个从另一头直接进了门。上星期贴的那幅画还很新。\n\n她跟着孩子的步子走了一趟。水池在器材间旁边，肥皂还锁在里面。拿钥匙的老师正带队，她顾不上停下来给每个孩子开门。另一个孩子走近水池，又折回自己那队，怕等会轮到时队尾已经拐过去了。\n\n他们把一盒肥皂移到水池旁，换个亮面标原路线的转角。老师让进食堂前的最后一段队伍在附近停一停，下一个队等前面走开再进。第二天同样是这个班先到，老师多等了两分钟。杨真在原来的位置只数这十三个孩子，这次有十个停下来洗手。肥皂和等队的做法这回一起变了，她没有从这些数里挑一种当作唯一原因。\n\n过了三天，杨真又到转角等。她数完剩下的肥皂，又看见水池还排了三人。那个会背提示的孩子已经把书包靠到墙边，正在排队。杨真把空了一半的肥皂盒拿给老师看。",
+    "explanation": "Hygiene behaviour depends on knowledge, access to equipment and supplies, and everyday routines. A sign can remind people what to do. Reachable soap and time to stop make it possible to act. When two things change together, a small observation describes the combined change.",
+    "explanationZh": "卫生行为同时受知识、设施、用品和日常路线影响。提示语可以让人记住该做什么，而把肥皂放在能取到的地方、在队伍里留时间才让人更容易停下来。两项改动一起实施，观察只能描述共同发生的变化。"
   },
   {
     "id": "1021-wastewater-surveillance",
@@ -28088,31 +28442,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1021",
     "fieldTitle": "Community sanitation",
     "fieldTitleZh": "社区环境卫生",
-    "title": "The Early Signal from the Sewer",
-    "titleZh": "下水道发出的早信号",
-    "summary": "A pathogen marker rises sharply in city wastewater; the mayor wants individual patients identified, but the laboratory can confirm only a change across the catchment.",
-    "summaryZh": "城市污水中的病原标记突然上升，市长想据此寻找具体患者，实验室却只能确认整片汇水区正在发生变化。",
+    "title": "The Line Covered Half the Town",
+    "titleZh": "那条线只有一半的城",
+    "summary": "A boy asks about houses beyond the blue line. Sam checks what the fictional wastewater readings cover before writing about a rising number.",
+    "summaryZh": "图上第二周数值比第一周高。男孩指着地图边上没接入的一片屋子，陆思重新检查这条线可以代表哪里。",
     "storyParagraphs": [
-      "During an autumn routine sample, pathogen markers in North District wastewater rose twice before clinics reported an obvious change. The mayor saw a chance to announce an exact early case count. He asked the laboratory to name affected streets and place a number above the curve. The press room was booked for noon, and an accurate-looking figure promised him credit for seeing what doctors had missed. A communications officer had already prepared a neighbourhood map with red shading. If the laboratory supplied one number, the mayor intended to release both before the afternoon council vote.",
-      "Laboratory lead Imani refused to produce it. The sample combined waste from many people with different shedding levels and timing. Rain, industrial inflow, population movement, sewer boundaries, flow, sampling, and laboratory methods all changed the signal. The same concentration did not translate directly to the same number of cases, and a treatment-plant sample could not diagnose an individual household. She left the mayor's blank number card on his desk. That morning's rain had doubled flow, and a factory shutdown had changed the usual mixture. Imani placed those notes beside two reference controls and asked the mayor which uncertainty he wanted erased by arithmetic. He left without taking the map.",
-      "The team checked the catchment and flow, repeated sampling with quality controls, and compared the sustained trend with clinical testing, visits, sentinel reports, and other public-health evidence. The city cancelled the press conference, losing its deposit, and issued a cautious notice instead. Health services reviewed readiness, accessible testing and communication were strengthened, and later decisions used converging evidence rather than waiting for crowded clinics or treating one curve as certainty. A week later, several clinical indicators also began to rise. The earlier signal had bought preparation time without becoming an exact prediction. When the trend later fell, the team still checked whether rainfall or catchment change explained part of the decline before calling it improvement.",
-      "Governance rules defined purpose, minimum reporting scale, access, retention, and community communication. When one official requested a smaller map to blame a migrant neighbourhood, the request was denied and documented. The programme reported uncertainty, blind spots, and method changes. Its value lay in population trends and early changes, not a hidden list of sick people. The rejected small-area map cost the mayor an easy headline. Community representatives attended the next review and saw the same uncertainty notes as officials. Access to raw data required a stated purpose and approval rather than curiosity.",
-      "At the curve's peak, the mayor did not write a case count. He pinned the unused number card to the chart and drew a small flag beside it: investigate with other evidence. Rain later smudged the blank card, while the line beneath remained visible."
+      "“Would my house be on that line?” The boy put a hand on the map’s western corner. At the bridge museum, Sam was using a fictional town to show how to read wastewater data. She’d just typed “The number went up across the town.” The boy flattened the transparent map. Under it a row of houses stood just beyond the blue line.",
+      "All the numbers in the teaching set were already on paper. Sam put the first and second weeks beside each other. The area connected to the marked outlet had stayed the same, and the second reading for the same marker was higher. For the next two weeks the sheet said “no record.” She crossed out “the whole town” and ended the line at week two, leaving the other spaces empty.",
+      "The designer wondered how many households they could put against the highest dot. Sam followed the blue lines around the map and watched them meet at the same spot. The readings combined contributions and could not tell her what any one household had added. School holidays had started, so the same connected area might contain a different number of people. A separate map showed that one new street wasn’t connected.",
+      "Sam put up a shorter label. “For the area with records, the result in week two was higher than in week one.” When the boy came back, he flattened the western corner again. A little card now said “These homes aren’t in the data.” He ran his finger from the houses he’d pointed to toward the nearest blue line."
     ],
     "storyParagraphsZh": [
-      "秋季例行取样中，北区污水里的病原标记连续两次上升，诊所尚未报告明显变化。市长看见一次宣布精确早期病例数的机会，要求实验室指出受影响街道，在曲线上方填一个数字。新闻厅已订在中午，一个看似准确的结果能让他抢先于医生获得声望。传播官已经备好一张涂红社区的地图。只要实验室交出一个数字，市长就准备在下午议会表决前一起发布。",
-      "实验负责人伊曼尼拒绝。样本汇集许多人的排出，个体排出量与时间不同；雨水、工业流入、人口移动、管网边界、流量、采样和实验方法都会改变信号。同一浓度不能直接换算同一病例数，处理厂样本也无法诊断某户。她把市长那张空白数字卡留在桌上。当天雨水让流量翻倍，一家工厂停工又改变平常混合。伊曼尼把这些记录同两份质量参照放在一起，问市长想让算术抹去哪项不确定。市长没有带走地图。",
-      "团队核对汇水区与流量，按质量要求重复取样，再把持续趋势同临床检测、就诊、哨点和其他公共卫生证据比较。城市取消发布会，损失订金，改发谨慎通知；卫生服务检查准备，可及检测与沟通得到加强。后续决定依靠多种证据相互支持，既不等诊所拥挤才行动，也不把一条曲线当成确定事实。一周后，几项临床指标也开始上升。早期信号争取到准备时间，却没有变成精确预言。趋势后来下降时，团队仍先检查雨量或汇水区变化是否解释部分降幅，再决定能否称为改善。",
-      "治理规则限定用途、最小报告尺度、访问、保存与社区沟通。一名官员要求缩小地图、归咎移民社区，申请被拒并留档。项目同时报告不确定、盲区和方法变化。它适合看群体趋势与早期改变，不是一张藏在下水道里的病人名单。拒绝小区域地图，让市长失去一个容易的标题。社区代表参加下次复核，看见与官员相同的不确定说明；原始数据访问必须写明用途并获批准，不能只凭好奇。",
-      "曲线到达最高处时，市长没有填病例数。他把未用的数字卡钉在图边，只画一面小旗：结合其他证据调查。后来雨水晕开空白卡，下面那条曲线仍清楚可见。"
+      "“我家也在这条线上吗？”男孩把手放到透明地图的西边。桥头博物馆用虚构城镇的管网图做展览，陆思刚打出一句“全城数值上升”。男孩压平地图的一角，透明纸下有一串房子，蓝线从它们旁边绕走了。",
+      "这是一组教学数据，所有数字都已经在纸上。陆思把第一周和第二周的图挨着看。接入共同管口的一片地方不变，同一种标记在第二周的数高一些。她又翻后两周的页，分别标着“没有记录”。她拿笔划掉“全城”，让曲线只到第二周，两格留空。",
+      "设计师问能不能在最高的点旁边写有多少户她认识。陆思把整片蓝线沿着地图动了一圈，汇到同一个点。这些数是合在一起的，没法拆成哪个家庭出了多少。学校那周放假，接入范围相同也不保证在这儿的人一样多。另一份地图还标着新街道没有接入。",
+      "她在展墙写了一个短一点的说明：“有记录的这部分，第二周数值比第一周高。”男孩再过来时，先把西边掀起的一角按回去。旁边新摆的卡上写着“这里不在这条数据线里”。他用手指从自己刚才指的那片房子，走到离它最近的蓝线。"
     ],
     "conceptName": "Wastewater surveillance",
     "conceptNameZh": "污水监测",
     "explanationParagraphs": [
-      "Wastewater surveillance analyses population-level markers and trends in pooled wastewater or environmental samples alongside clinical and other public-health data to provide early signals and detect change. Catchment, shedding variation, flow, dilution, sampling, and laboratory methods affect results. It cannot diagnose individuals or independently produce exact case counts and requires quality control, validation, privacy governance, and careful communication."
+      "Public wastewater data combines signals to help track trends. Its interpretation depends on the contributing area, the time and measure being compared, and any missing readings. An aggregate cannot identify individuals or give an exact count. Even the same connected area may have a changing population."
     ],
     "explanationParagraphsZh": [
-      "污水监测分析汇总污水或环境样本中的群体标记和趋势，并同临床与其他公共卫生资料配合，用于早期信号和变化判断。结果受汇水区、排出差异、流量、稀释、采样和实验方法影响。它不能独立诊断个人或精确换算病例数，还需要质量控制、验证、隐私治理和谨慎沟通。"
+      "公开污水监测用汇总信号帮助看社区趋势。要核对数据来自哪些连接范围、是否是同一时期和同一指标、以及哪些点缺失。汇总信号不能当人数或个体身份，连接范围一样也不能保证当时在其中的人完全相同。"
     ],
     "mode": "lens-fable",
     "status": "approved",
@@ -28122,11 +28474,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "地图上哪些房子在数据里",
+      "diagramTitle": "先看范围，再看两周变化",
+      "diagramSteps": [
+        "发现地图边上的屋子",
+        "沿线看汇总范围",
+        "比较同指标的两周",
+        "留下没有记录的位置",
+        "用文字写出证据覆盖边界"
+      ],
+      "diagramStepNotes": [
+        "模型示意有一部分未接入。",
+        "许多来源共同贡献一个结果。",
+        "第二周较第一周高。",
+        "没有记录不等于零。",
+        "不能标出一个家庭或者解释变大的原因。"
+      ],
+      "mapping": [
+        "蓝线 → 汇总信号覆盖范围。",
+        "高点 → 有记录的该期总体测量。",
+        "留白 → 未观察，不是零。"
+      ],
+      "boundary": "展品使用预先写好的虚构零散数据。真实公共监测需要专业处理和其他来源的验证，不能从一个高点确定每户、每类或真实患病率。",
+      "reflection": "如果公共图上的一个点只统计部分街区，还有几个日期缺测，你会怎样给这张图写一句没有误导的说明？"
+    },
+    "module": {
+      "intro": "Which homes are included in the chart?",
+      "diagramTitle": "Check the map before comparing readings",
+      "diagramSteps": [
+        "Notice the houses beyond the line",
+        "Follow the contributing area",
+        "Compare the same marker in two weeks",
+        "Leave missing observations blank",
+        "Explain what the label covers"
+      ],
+      "diagramStepNotes": [
+        "Some homes on the fictional map are not connected.",
+        "Many contributions reach one area-wide measure.",
+        "Week two is higher than week one.",
+        "No observation does not mean zero.",
+        "One reading cannot identify households or establish a cause."
+      ],
+      "mapping": [
+        "Blue lines → Which areas contribute to the signal.",
+        "A high point → A recorded aggregate reading.",
+        "The gap in the chart → No observed value."
+      ],
+      "boundary": "The exhibit uses a prepared fictional dataset. Interpreting actual public data requires expertise and other records. A single high point does not establish who is affected or the exact rate.",
+      "reflection": "If a public line chart leaves out streets and misses several dates, how would you write its caption without misleading visitors?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "During an autumn routine sample, pathogen markers in North District wastewater rose twice before clinics reported an obvious change. The mayor saw a chance to announce an exact early case count. He asked the laboratory to name affected streets and place a number above the curve. The press room was booked for noon, and an accurate-looking figure promised him credit for seeing what doctors had missed. A communications officer had already prepared a neighbourhood map with red shading. If the laboratory supplied one number, the mayor intended to release both before the afternoon council vote.\n\nLaboratory lead Imani refused to produce it. The sample combined waste from many people with different shedding levels and timing. Rain, industrial inflow, population movement, sewer boundaries, flow, sampling, and laboratory methods all changed the signal. The same concentration did not translate directly to the same number of cases, and a treatment-plant sample could not diagnose an individual household. She left the mayor's blank number card on his desk. That morning's rain had doubled flow, and a factory shutdown had changed the usual mixture. Imani placed those notes beside two reference controls and asked the mayor which uncertainty he wanted erased by arithmetic. He left without taking the map.\n\nThe team checked the catchment and flow, repeated sampling with quality controls, and compared the sustained trend with clinical testing, visits, sentinel reports, and other public-health evidence. The city cancelled the press conference, losing its deposit, and issued a cautious notice instead. Health services reviewed readiness, accessible testing and communication were strengthened, and later decisions used converging evidence rather than waiting for crowded clinics or treating one curve as certainty. A week later, several clinical indicators also began to rise. The earlier signal had bought preparation time without becoming an exact prediction. When the trend later fell, the team still checked whether rainfall or catchment change explained part of the decline before calling it improvement.\n\nGovernance rules defined purpose, minimum reporting scale, access, retention, and community communication. When one official requested a smaller map to blame a migrant neighbourhood, the request was denied and documented. The programme reported uncertainty, blind spots, and method changes. Its value lay in population trends and early changes, not a hidden list of sick people. The rejected small-area map cost the mayor an easy headline. Community representatives attended the next review and saw the same uncertainty notes as officials. Access to raw data required a stated purpose and approval rather than curiosity.\n\nAt the curve's peak, the mayor did not write a case count. He pinned the unused number card to the chart and drew a small flag beside it: investigate with other evidence. Rain later smudged the blank card, while the line beneath remained visible.",
-    "storyBodyZh": "秋季例行取样中，北区污水里的病原标记连续两次上升，诊所尚未报告明显变化。市长看见一次宣布精确早期病例数的机会，要求实验室指出受影响街道，在曲线上方填一个数字。新闻厅已订在中午，一个看似准确的结果能让他抢先于医生获得声望。传播官已经备好一张涂红社区的地图。只要实验室交出一个数字，市长就准备在下午议会表决前一起发布。\n\n实验负责人伊曼尼拒绝。样本汇集许多人的排出，个体排出量与时间不同；雨水、工业流入、人口移动、管网边界、流量、采样和实验方法都会改变信号。同一浓度不能直接换算同一病例数，处理厂样本也无法诊断某户。她把市长那张空白数字卡留在桌上。当天雨水让流量翻倍，一家工厂停工又改变平常混合。伊曼尼把这些记录同两份质量参照放在一起，问市长想让算术抹去哪项不确定。市长没有带走地图。\n\n团队核对汇水区与流量，按质量要求重复取样，再把持续趋势同临床检测、就诊、哨点和其他公共卫生证据比较。城市取消发布会，损失订金，改发谨慎通知；卫生服务检查准备，可及检测与沟通得到加强。后续决定依靠多种证据相互支持，既不等诊所拥挤才行动，也不把一条曲线当成确定事实。一周后，几项临床指标也开始上升。早期信号争取到准备时间，却没有变成精确预言。趋势后来下降时，团队仍先检查雨量或汇水区变化是否解释部分降幅，再决定能否称为改善。\n\n治理规则限定用途、最小报告尺度、访问、保存与社区沟通。一名官员要求缩小地图、归咎移民社区，申请被拒并留档。项目同时报告不确定、盲区和方法变化。它适合看群体趋势与早期改变，不是一张藏在下水道里的病人名单。拒绝小区域地图，让市长失去一个容易的标题。社区代表参加下次复核，看见与官员相同的不确定说明；原始数据访问必须写明用途并获批准，不能只凭好奇。\n\n曲线到达最高处时，市长没有填病例数。他把未用的数字卡钉在图边，只画一面小旗：结合其他证据调查。后来雨水晕开空白卡，下面那条曲线仍清楚可见。",
-    "explanation": "Wastewater surveillance analyses population-level markers and trends in pooled wastewater or environmental samples alongside clinical and other public-health data to provide early signals and detect change. Catchment, shedding variation, flow, dilution, sampling, and laboratory methods affect results. It cannot diagnose individuals or independently produce exact case counts and requires quality control, validation, privacy governance, and careful communication.",
-    "explanationZh": "污水监测分析汇总污水或环境样本中的群体标记和趋势，并同临床与其他公共卫生资料配合，用于早期信号和变化判断。结果受汇水区、排出差异、流量、稀释、采样和实验方法影响。它不能独立诊断个人或精确换算病例数，还需要质量控制、验证、隐私治理和谨慎沟通。"
+    "storyBody": "“Would my house be on that line?” The boy put a hand on the map’s western corner. At the bridge museum, Sam was using a fictional town to show how to read wastewater data. She’d just typed “The number went up across the town.” The boy flattened the transparent map. Under it a row of houses stood just beyond the blue line.\n\nAll the numbers in the teaching set were already on paper. Sam put the first and second weeks beside each other. The area connected to the marked outlet had stayed the same, and the second reading for the same marker was higher. For the next two weeks the sheet said “no record.” She crossed out “the whole town” and ended the line at week two, leaving the other spaces empty.\n\nThe designer wondered how many households they could put against the highest dot. Sam followed the blue lines around the map and watched them meet at the same spot. The readings combined contributions and could not tell her what any one household had added. School holidays had started, so the same connected area might contain a different number of people. A separate map showed that one new street wasn’t connected.\n\nSam put up a shorter label. “For the area with records, the result in week two was higher than in week one.” When the boy came back, he flattened the western corner again. A little card now said “These homes aren’t in the data.” He ran his finger from the houses he’d pointed to toward the nearest blue line.",
+    "storyBodyZh": "“我家也在这条线上吗？”男孩把手放到透明地图的西边。桥头博物馆用虚构城镇的管网图做展览，陆思刚打出一句“全城数值上升”。男孩压平地图的一角，透明纸下有一串房子，蓝线从它们旁边绕走了。\n\n这是一组教学数据，所有数字都已经在纸上。陆思把第一周和第二周的图挨着看。接入共同管口的一片地方不变，同一种标记在第二周的数高一些。她又翻后两周的页，分别标着“没有记录”。她拿笔划掉“全城”，让曲线只到第二周，两格留空。\n\n设计师问能不能在最高的点旁边写有多少户她认识。陆思把整片蓝线沿着地图动了一圈，汇到同一个点。这些数是合在一起的，没法拆成哪个家庭出了多少。学校那周放假，接入范围相同也不保证在这儿的人一样多。另一份地图还标着新街道没有接入。\n\n她在展墙写了一个短一点的说明：“有记录的这部分，第二周数值比第一周高。”男孩再过来时，先把西边掀起的一角按回去。旁边新摆的卡上写着“这里不在这条数据线里”。他用手指从自己刚才指的那片房子，走到离它最近的蓝线。",
+    "explanation": "Public wastewater data combines signals to help track trends. Its interpretation depends on the contributing area, the time and measure being compared, and any missing readings. An aggregate cannot identify individuals or give an exact count. Even the same connected area may have a changing population.",
+    "explanationZh": "公开污水监测用汇总信号帮助看社区趋势。要核对数据来自哪些连接范围、是否是同一时期和同一指标、以及哪些点缺失。汇总信号不能当人数或个体身份，连接范围一样也不能保证当时在其中的人完全相同。"
   },
   {
     "id": "1022-hierarchy-of-controls",
