@@ -7,33 +7,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0011",
     "fieldTitle": "Basic programmes and qualifications",
     "fieldTitleZh": "基础课程与资格",
-    "title": "The Exemption Card in the Chart Folder",
-    "titleZh": "海图夹里的免修卡",
-    "summary": "A student who excels at chart work and has passed a fundamentals exemption test discovers during a comprehensive solo voyage that the deck basics long handled for him by the training division of labor are still part of what makes advanced navigation possible on his own.",
-    "summaryZh": "一名海图成绩出色、且通过基础免修测试的学生，在综合单独航行中发现：被训练分工长期代办的甲板基础，仍是高阶航行能否独立完成的一环。",
+    "title": "The First Stitch Never Formed",
+    "titleZh": "第一针没落下",
+    "summary": "Nora runs the sewing machine and finds only a row of holes. One step in setting it up has always been done by her classmate.",
+    "summaryZh": "周荃明明踩下踏板，帆布上却只留下了一排针孔。原来有一步，练习时一直由同桌替她做。",
     "storyParagraphs": [
-      "In the last comprehensive practical before the spring floods, Ji Heng had to deliver a cylinder of weather records to the outer-reef lighthouse before low tide, then return through the northern channel. Pass this test and he could still take a spring trainee berth on a merchant vessel; miss it, and he would wait another six months. Ji Heng’s chart work and tidal calculations had always been the best in the class. On admission, he brought a deck-completion record from his former sailing school and, in front of the instructor, tied the required knot correctly three times in a row with a practice rope. On that evidence, the school exempted him from the month-long deck fundamentals course. From then on, the exemption card stayed tucked inside the chart folder he used most.",
-      "For the next few weeks, the exemption seemed to carry no cost at all. Navigation training was divided by role: the duty sailors prepared the mooring lines, sheets, and hoisting lines, while the students judged wind, tide, and route. Twice Ji Heng altered course for a cross-current and reached the marker ahead of the others in his group. Once, during a sail change, a loose rope end was casually retied by a sailor while Ji Heng looked down to check his position; another time, before a lamp was hoisted, a sailor tightened the loaded knot first. The ropes Ji Heng took over were always already ready to work. The exemption card in his chart folder looked more and more like proof that the decision had been right.",
-      "The comprehensive practical had different rules: from departure to return, the student had to handle everything alone, and shore staff were not allowed to touch the ropes for him. The forecast clearly said the crosswind would strengthen after ten, and Ji Heng had already marked “reef before the red buoy” on his route. The first half went exactly to plan. At the red buoy, wearing wet gloves, he wrapped the damp sheet around the cleat and tied the same knot he had used in his entrance test. As soon as the sail came under load again, the rope end slowly slipped back half a finger-width. He untied it and tried again. At rest it looked neat; under load it began to slide once more. The line on the chart was correct, but the sail he had failed to shorten was pushing the bow toward the pale water over the shallows.",
-      "Ji Heng first pinned the rope end with the heel of his hand, still trying to get the record cylinder to the lighthouse. But the moment he released it to reach for the hoisting line, the rope slid farther and the boat swung broadside; another examination boat was approaching behind him along the same safe line. He shoved the cylinder back into the cabin, turned the helm into the wind, and raised the return flag. By the time he reached harbor, his tide window had passed. The test was recorded as incomplete, and the spring trainee berth went to the reserve student. The instructor did not change the equipment. Using Ji Heng’s same wet rope and the same cleat, he tied the knot and had three people pull backward together; it did not move. Then he asked Ji Heng to tie it once more on an unloaded rope. Ji Heng still performed every step correctly.",
-      "Ji Heng did not redraw his charts or do more paper exercises. He took the exemption card out and carried it, together with his charts, into the ground-floor deck room. For the next four weeks, he practiced first with dry rope, then with wet rope, thick gloves, and different directions of load. Sometimes the instructor put the sail under tension first and only then told him which knot to change to; sometimes he made Ji Heng switch continuously among reefing, mooring, and hoisting a lamp. When Ji Heng moved too slowly, the rope immediately bit into his glove. When he chose poorly, the model boat drifted off its marked line. More than once, the bell for the chart class upstairs had already rung while he was still untying the knot he had just made and starting again under a different condition.",
-      "The second practical again followed the outer reef, and the forecast crosswind was stronger than before. Before the red buoy, Ji Heng reefed the sail; once the wet rope took the load, it stayed where he had set it. Near the lighthouse, he changed hands to reach for the hoisting line, and the rope end on the cleat did not move. When he signed back in at harbor, a new passing stamp was pressed onto the inside cover of his chart folder. Ji Heng folded the old exemption card into a narrow strip and wrapped it around the rolled chart. Then, with the rope he had just taken off the deck, he tied the two together."
+      "Nora placed two cut pieces of canvas together, ready to sew the bottom of her sister’s lunch bag. She pressed the pedal, and the needle moved up and down through the fabric. When she stopped, the pieces still came apart easily. All the needle had left behind was a row of tiny holes.",
+      "The instructor lifted a little cover under the needle. Nora leaned over. There was usually a tiny spool of thread down there. Today the round compartment was empty. The needle had carried its thread all that way with no thread underneath to catch it.",
+      "During earlier practice, Nora had measured the fabric, cut the pieces and guided them through the machine. Tess, who shared the machine with her, had always wound the bobbin, fitted it into place and brought the lower thread up through the needle plate. By the time Nora took over, the machine was already ready to sew. She had never completed that step herself.",
+      "“Try it on a scrap first,” the instructor said. Nora looked at the clock. An hour till closing. Nora put away the outer pocket she had planned to add and used several scraps of fabric to practise fitting the little spool, or bobbin. The first time, she could not pull up the lower thread. The second time, both threads gathered into a knot beneath the fabric. After fitting the bobbin again, she finally produced a continuous row of stitches on both sides of the cloth.",
+      "She returned to the bag and threaded the machine again from the beginning. When the bottom seam was finished, she pulled the two pieces of canvas in opposite directions. They no longer came apart. The next day, her sister placed a lunch box inside and ran her hand down the smooth side. “What happened to the pocket?” she asked. Nora fastened the bag for her. “I’ll add one to the next bag.”"
     ],
     "storyParagraphsZh": [
-      "春汛前最后一次综合实操，季衡要在退潮前把一筒气象记录送到外礁灯塔，再沿北侧水道返回。通过这次考核，他就能赶上商船的春季见习位；错过，要再等半年。季衡的海图和潮汐计算一直是全班最好。入学时，他拿着旧帆校的甲板结业记录，又在教员面前用练习绳连续三次系对规定绳结。凭这两项证据，学校准许他免修一个月的甲板基础课。那张免修卡，从此一直夹在他最常用的海图夹里。",
-      "之后几周，免修看不出任何代价。导航训练本来就按岗位分工：值班水手先把靠泊绳、缭绳和吊索理到位，学员负责判断风、潮和航线。季衡两次根据横流改线，都比同组的人更早到标记点。一次换帆时，一根绳头松了，水手在他低头核对方位时顺手重系；另一次吊灯前，水手先把受力的绳结压紧。季衡接过来的，总是已经能工作的绳。海图夹里的免修卡越来越像一张正确的证明。",
-      "综合实操的规则不同：学生从离岸到返港都要独立操作，岸上人员不得替他碰绳。当天预报写明十点后侧风会增强，季衡也把“红浮标前缩帆”画进了自己的路线。前半程一切照计划进行。到红浮标时，他戴着湿手套，把受潮的缭绳绕上羊角桩，系出自己在入学测试里做过的那个结。帆一重新受力，绳头却缓慢退出半指；他解开重系，静止时仍整齐，一吃力又开始滑。海图上的线没错，船头却被没有收住的帆推向浅色水面。",
-      "季衡先用掌根压住绳头，仍想把记录筒送上灯塔。可他一松手去取吊索，绳又滑出一截，船身随即横过去；后方另一艘考核艇正按同一条安全线接近。他把记录筒塞回舱内，转舵迎风，升起返航旗。返港后，他的潮窗已经过去，考核记为未完成，春季见习位由候补学生补上。教员没有换器材，就用季衡那根湿绳、同一只羊角桩系好，让三个人一起向后拉；绳结没有移动。随后让季衡在不受力的绳上再系一次，他仍能完整做对。",
-      "季衡没有重画海图，也没有再做更多纸面题。他把免修卡抽出来，连同海图一起带进一楼甲板室。接下来的四周，他先在干绳上练，再换湿绳、厚手套和不同受力方向；有时教员先让帆吃上力，再临时指定他改结，有时让他在收帆、靠泊和吊灯之间连续切换。动作慢时，绳会立刻把手套勒紧；选错时，船模会偏离标线。几次楼上海图课的钟已经响了，他仍把刚系好的结拆开，换一种条件重来。",
-      "第二次实操仍走外礁，预报中的侧风比上次更硬。到红浮标前，季衡先缩帆，湿绳受力后停在原处；靠近灯塔时，他换手去接吊索，羊角桩上的绳头也没有动。返航登记时，新的合格章盖在海图夹内页。季衡把旧免修卡折成一条窄带，绕住卷起的海图，最后用那根刚从甲板上解下来的绳，把两样东西系在一起。"
+      "周荃把给妹妹做饭袋的两片帆布叠在一起，准备缝袋底。她踩下踏板，针一路穿过帆布。她松开踏板，一看，两片布仍能轻易分开，只留下了一排小孔。",
+      "老师掀开针板下的小盖子。周荃探过头去。平常这里坐着一个绕满线的小轴，今天那个圆槽是空的。上面那根线跟着针走了半天，也没有底线能把它扣住。",
+      "过去练习时，她负责量尺寸、裁布和控制走线，同桌的小越每次都先把底线绕在线轴上，装进机器，再把线头引上来。周荃接手时，机器已经能缝，她从没独自做过这一步。",
+      "老师让她在碎布上先试一针。墙上的钟离关门只剩一个小时。周荃收起原本要加在外侧的小口袋，拿几块碎布练习装这个小线轴，也就是梭芯。第一次，底线拉不出来；第二次，两根线在布背面挤成一团。重新装过以后，她终于缝出一排正反两面都连贯的针脚。",
+      "她换回饭袋，从空机开始重新穿线。底边缝完后，她用双手向两侧拉了拉，两片帆布没有再分开。第二天，妹妹把饭盒放进袋里，摸了摸空着的外侧：“口袋呢？”周荃替她扣好袋口：“下一只再加。”"
     ],
     "conceptName": "Prerequisite structure",
     "conceptNameZh": "先备知识结构",
     "explanationParagraphs": [
-      "A prerequisite structure means that complex learning depends on foundational components that can be called upon reliably. Advanced performance can sometimes appear successful because other people, tools, or familiar conditions quietly fill a gap. It does not require everyone to follow exactly the same sequence, but when a later task genuinely depends on a foundation, the learner must be able to use it independently."
+      "A complete skill often depends on small prerequisite actions that are easy to overlook. Nora already knew how to cut fabric and guide it through the machine, but she could not sew independently until she learned how to fit the bobbin and bring up the lower thread."
     ],
     "explanationParagraphsZh": [
-      "先备知识结构指复杂学习依赖若干能被稳定调用的基础成分。高阶表现有时看似成立，只因他人、工具或熟悉环境暗中补上了缺口。它并不要求所有人遵循完全相同的顺序，但当后续任务真正需要某项基础时，学习者必须能够独立使用它。"
+      "完整技能里常藏着不起眼的前置动作。周荃原本会裁布和控制走线，却缺少安装梭芯并带出底线这一步，补上后才真正完成了独立缝合。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -44,58 +42,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Advanced tasks often require more than having used a basic skill once; they require those foundations to be available on demand under real conditions.",
-      "diagramTitle": "From a Gap Hidden by Support to Independent Performance",
+      "intro": "Independent work includes the setup someone else used to do.",
+      "diagramTitle": "Without a bobbin, the needle leaves holes but no seam",
       "diagramSteps": [
-        "Identify the foundational components required by the complex task",
-        "Show advanced performance in an environment with support",
-        "Remove the support and expose an unstable foundation",
-        "Rebuild and reintegrate the foundation under varied conditions",
-        "Test independent stability through the complete task"
+        "Notice the row of holes",
+        "Find who used to prepare the machine",
+        "Practise the small step on scraps",
+        "Return to the whole bag",
+        "Check what she can do on her own"
       ],
       "diagramStepNotes": [
-        "First ask which capabilities the final task actually requires at the same time.",
-        "Strong results may partly come from other people preparing things in advance, tool prompts, or familiar conditions.",
-        "A hidden gap enters the task outcome only when the learner must perform independently.",
-        "Remedial practice should not only repeat a standard example, but also cover changes in load, wetness, time pressure, and other conditions.",
-        "The final check should return to the whole task rather than looking only at whether a single drill has been passed."
+        "The two pieces pull apart even though the needle went through both.",
+        "Her classmate used to wind and fit the bobbin, then bring up the lower thread.",
+        "First the thread will not come up, then it tangles. Nora keeps trying on scrap cloth.",
+        "She starts with an empty machine, stitches the bottom and pulls the seam to check it.",
+        "The lunch bag is finished. The pocket can wait. The prerequisite now works inside the whole task."
       ],
       "mapping": [
-        "Leading scores in chart work and tidal calculation → The advanced component itself is not the source of the problem",
-        "Duty sailors prepare the ropes in advance → External support has long substituted for part of the foundational performance",
-        "Wet rope under load in the solo practical → Once the support is removed, the foundational gap directly changes the course of the boat",
-        "Retie knots under varied conditions → “Knowing how” becomes a skill that can be called upon reliably",
-        "The exemption card and chart are tied together with the same rope → The foundation and the advanced skill were always part of the same capability chain"
+        "Find who used to prepare the machine → Her classmate used to wind and fit the bobbin, then bring up the lower thread.",
+        "Return to the whole bag → She starts with an empty machine, stitches the bottom and pulls the seam to check it."
       ],
-      "boundary": "A prerequisite structure does not mean that everyone must learn through the same course sequence, nor does it mean that every mistake comes from a missing foundation. If a learner can already perform the foundational component reliably under the target conditions, a justified exemption can still be appropriate; the key question is whether the capabilities required by the final task are genuinely available.",
-      "reflection": "If someone always prepared the ropes before Ji Heng’s navigation practice, which of his results could not actually prove that he could complete the whole task independently?"
+      "boundary": "The bobbin is a prerequisite for this task on this machine. A task may have several workable methods, and one finished product does not establish mastery of every foundation.",
+      "reflection": "A teammate always sets up the video project for you. What would you try first in an empty project?"
     },
     "moduleZh": {
-      "intro": "高阶任务常常不是把基础能力“用过一次”就够了，而是要求它们在真实条件下随时可被调用。",
-      "diagramTitle": "从被支架遮住的缺口到独立完成",
+      "intro": "能独自做好一件事，也包括原先由别人完成的准备。",
+      "diagramTitle": "没有底线，针走过去也缝不住",
       "diagramSteps": [
-        "明确复杂任务需要的基础成分",
-        "在有支架的环境中出现高阶表现",
-        "撤去支架并暴露不稳定的基础能力",
-        "在变化条件下补齐并重新整合",
-        "用完整任务检验独立稳定性"
+        "发现一排针孔",
+        "找出原来由谁准备",
+        "把小动作单独练",
+        "回到整个饭袋",
+        "确认这次能自己做"
       ],
       "diagramStepNotes": [
-        "先问最终任务实际要同时调用哪些能力。",
-        "好成绩可能部分来自他人预先处理、工具提示或熟悉条件。",
-        "只有必须独立完成时，隐藏缺口才会真正进入任务结果。",
-        "补练不只重复标准样例，还要覆盖受力、湿滑、时间压力等变化。",
-        "最终要回到完整任务，而不是只看单项练习是否通过。"
+        "两片布一拉就分开，缝袋底的动作没有产生缝线。",
+        "同桌以前总先绕好梭芯、装进去，把底线引出来。",
+        "第一次拉不出线，第二次线打结，她在碎布上接着试。",
+        "她从空机开始，重新穿线，缝完用双手拉一拉接缝。",
+        "饭袋做好，外袋留到下一只。先备技能要能在整件事里独立用上。"
       ],
       "mapping": [
-        "海图与潮汐成绩领先 → 高阶部分本身并非问题来源",
-        "值班水手预先理绳 → 外部支架长期替代了部分基础调用",
-        "单独实操中的湿绳受力 → 支架撤走后基础缺口直接改变航线",
-        "变化条件下重新练结 → 把“会做”提升为可稳定调用",
-        "免修卡与海图被同一根绳系住 → 基础与高阶原本属于同一条能力链"
+        "找出原来由谁准备 → 同桌以前总先绕好梭芯、装进去，把底线引出来。",
+        "回到整个饭袋 → 她从空机开始，重新穿线，缝完用双手拉一拉接缝。"
       ],
-      "boundary": "先备结构不等于所有人必须按同一课程顺序学习，也不意味着一次失误都源于基础不足。若学习者已经能在目标条件下稳定完成基础环节，合理免修仍然成立；关键是最终任务所需能力是否真实可用。",
-      "reflection": "如果季衡在导航训练中始终有人先把绳理好，哪些成绩其实无法证明他已经能独立完成整项任务？"
+      "boundary": "梭芯是这台机器在这项任务中的前置条件。同一学习目标还可能有其他做法，不能只凭一次成品判定每项基础都已掌握。",
+      "reflection": "视频组员一直替你建好项目。换成空白项目，你会先独立试哪一步？"
     },
     "referencesZh": [
       {
@@ -138,10 +130,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "In the last comprehensive practical before the spring floods, Ji Heng had to deliver a cylinder of weather records to the outer-reef lighthouse before low tide, then return through the northern channel. Pass this test and he could still take a spring trainee berth on a merchant vessel; miss it, and he would wait another six months. Ji Heng’s chart work and tidal calculations had always been the best in the class. On admission, he brought a deck-completion record from his former sailing school and, in front of the instructor, tied the required knot correctly three times in a row with a practice rope. On that evidence, the school exempted him from the month-long deck fundamentals course. From then on, the exemption card stayed tucked inside the chart folder he used most.\n\nFor the next few weeks, the exemption seemed to carry no cost at all. Navigation training was divided by role: the duty sailors prepared the mooring lines, sheets, and hoisting lines, while the students judged wind, tide, and route. Twice Ji Heng altered course for a cross-current and reached the marker ahead of the others in his group. Once, during a sail change, a loose rope end was casually retied by a sailor while Ji Heng looked down to check his position; another time, before a lamp was hoisted, a sailor tightened the loaded knot first. The ropes Ji Heng took over were always already ready to work. The exemption card in his chart folder looked more and more like proof that the decision had been right.\n\nThe comprehensive practical had different rules: from departure to return, the student had to handle everything alone, and shore staff were not allowed to touch the ropes for him. The forecast clearly said the crosswind would strengthen after ten, and Ji Heng had already marked “reef before the red buoy” on his route. The first half went exactly to plan. At the red buoy, wearing wet gloves, he wrapped the damp sheet around the cleat and tied the same knot he had used in his entrance test. As soon as the sail came under load again, the rope end slowly slipped back half a finger-width. He untied it and tried again. At rest it looked neat; under load it began to slide once more. The line on the chart was correct, but the sail he had failed to shorten was pushing the bow toward the pale water over the shallows.\n\nJi Heng first pinned the rope end with the heel of his hand, still trying to get the record cylinder to the lighthouse. But the moment he released it to reach for the hoisting line, the rope slid farther and the boat swung broadside; another examination boat was approaching behind him along the same safe line. He shoved the cylinder back into the cabin, turned the helm into the wind, and raised the return flag. By the time he reached harbor, his tide window had passed. The test was recorded as incomplete, and the spring trainee berth went to the reserve student. The instructor did not change the equipment. Using Ji Heng’s same wet rope and the same cleat, he tied the knot and had three people pull backward together; it did not move. Then he asked Ji Heng to tie it once more on an unloaded rope. Ji Heng still performed every step correctly.\n\nJi Heng did not redraw his charts or do more paper exercises. He took the exemption card out and carried it, together with his charts, into the ground-floor deck room. For the next four weeks, he practiced first with dry rope, then with wet rope, thick gloves, and different directions of load. Sometimes the instructor put the sail under tension first and only then told him which knot to change to; sometimes he made Ji Heng switch continuously among reefing, mooring, and hoisting a lamp. When Ji Heng moved too slowly, the rope immediately bit into his glove. When he chose poorly, the model boat drifted off its marked line. More than once, the bell for the chart class upstairs had already rung while he was still untying the knot he had just made and starting again under a different condition.\n\nThe second practical again followed the outer reef, and the forecast crosswind was stronger than before. Before the red buoy, Ji Heng reefed the sail; once the wet rope took the load, it stayed where he had set it. Near the lighthouse, he changed hands to reach for the hoisting line, and the rope end on the cleat did not move. When he signed back in at harbor, a new passing stamp was pressed onto the inside cover of his chart folder. Ji Heng folded the old exemption card into a narrow strip and wrapped it around the rolled chart. Then, with the rope he had just taken off the deck, he tied the two together.",
-    "storyBodyZh": "春汛前最后一次综合实操，季衡要在退潮前把一筒气象记录送到外礁灯塔，再沿北侧水道返回。通过这次考核，他就能赶上商船的春季见习位；错过，要再等半年。季衡的海图和潮汐计算一直是全班最好。入学时，他拿着旧帆校的甲板结业记录，又在教员面前用练习绳连续三次系对规定绳结。凭这两项证据，学校准许他免修一个月的甲板基础课。那张免修卡，从此一直夹在他最常用的海图夹里。\n\n之后几周，免修看不出任何代价。导航训练本来就按岗位分工：值班水手先把靠泊绳、缭绳和吊索理到位，学员负责判断风、潮和航线。季衡两次根据横流改线，都比同组的人更早到标记点。一次换帆时，一根绳头松了，水手在他低头核对方位时顺手重系；另一次吊灯前，水手先把受力的绳结压紧。季衡接过来的，总是已经能工作的绳。海图夹里的免修卡越来越像一张正确的证明。\n\n综合实操的规则不同：学生从离岸到返港都要独立操作，岸上人员不得替他碰绳。当天预报写明十点后侧风会增强，季衡也把“红浮标前缩帆”画进了自己的路线。前半程一切照计划进行。到红浮标时，他戴着湿手套，把受潮的缭绳绕上羊角桩，系出自己在入学测试里做过的那个结。帆一重新受力，绳头却缓慢退出半指；他解开重系，静止时仍整齐，一吃力又开始滑。海图上的线没错，船头却被没有收住的帆推向浅色水面。\n\n季衡先用掌根压住绳头，仍想把记录筒送上灯塔。可他一松手去取吊索，绳又滑出一截，船身随即横过去；后方另一艘考核艇正按同一条安全线接近。他把记录筒塞回舱内，转舵迎风，升起返航旗。返港后，他的潮窗已经过去，考核记为未完成，春季见习位由候补学生补上。教员没有换器材，就用季衡那根湿绳、同一只羊角桩系好，让三个人一起向后拉；绳结没有移动。随后让季衡在不受力的绳上再系一次，他仍能完整做对。\n\n季衡没有重画海图，也没有再做更多纸面题。他把免修卡抽出来，连同海图一起带进一楼甲板室。接下来的四周，他先在干绳上练，再换湿绳、厚手套和不同受力方向；有时教员先让帆吃上力，再临时指定他改结，有时让他在收帆、靠泊和吊灯之间连续切换。动作慢时，绳会立刻把手套勒紧；选错时，船模会偏离标线。几次楼上海图课的钟已经响了，他仍把刚系好的结拆开，换一种条件重来。\n\n第二次实操仍走外礁，预报中的侧风比上次更硬。到红浮标前，季衡先缩帆，湿绳受力后停在原处；靠近灯塔时，他换手去接吊索，羊角桩上的绳头也没有动。返航登记时，新的合格章盖在海图夹内页。季衡把旧免修卡折成一条窄带，绕住卷起的海图，最后用那根刚从甲板上解下来的绳，把两样东西系在一起。",
-    "explanation": "A prerequisite structure means that complex learning depends on foundational components that can be called upon reliably. Advanced performance can sometimes appear successful because other people, tools, or familiar conditions quietly fill a gap. It does not require everyone to follow exactly the same sequence, but when a later task genuinely depends on a foundation, the learner must be able to use it independently.",
-    "explanationZh": "先备知识结构指复杂学习依赖若干能被稳定调用的基础成分。高阶表现有时看似成立，只因他人、工具或熟悉环境暗中补上了缺口。它并不要求所有人遵循完全相同的顺序，但当后续任务真正需要某项基础时，学习者必须能够独立使用它。"
+    "storyBody": "Nora placed two cut pieces of canvas together, ready to sew the bottom of her sister’s lunch bag. She pressed the pedal, and the needle moved up and down through the fabric. When she stopped, the pieces still came apart easily. All the needle had left behind was a row of tiny holes.\n\nThe instructor lifted a little cover under the needle. Nora leaned over. There was usually a tiny spool of thread down there. Today the round compartment was empty. The needle had carried its thread all that way with no thread underneath to catch it.\n\nDuring earlier practice, Nora had measured the fabric, cut the pieces and guided them through the machine. Tess, who shared the machine with her, had always wound the bobbin, fitted it into place and brought the lower thread up through the needle plate. By the time Nora took over, the machine was already ready to sew. She had never completed that step herself.\n\n“Try it on a scrap first,” the instructor said. Nora looked at the clock. An hour till closing. Nora put away the outer pocket she had planned to add and used several scraps of fabric to practise fitting the little spool, or bobbin. The first time, she could not pull up the lower thread. The second time, both threads gathered into a knot beneath the fabric. After fitting the bobbin again, she finally produced a continuous row of stitches on both sides of the cloth.\n\nShe returned to the bag and threaded the machine again from the beginning. When the bottom seam was finished, she pulled the two pieces of canvas in opposite directions. They no longer came apart. The next day, her sister placed a lunch box inside and ran her hand down the smooth side. “What happened to the pocket?” she asked. Nora fastened the bag for her. “I’ll add one to the next bag.”",
+    "storyBodyZh": "周荃把给妹妹做饭袋的两片帆布叠在一起，准备缝袋底。她踩下踏板，针一路穿过帆布。她松开踏板，一看，两片布仍能轻易分开，只留下了一排小孔。\n\n老师掀开针板下的小盖子。周荃探过头去。平常这里坐着一个绕满线的小轴，今天那个圆槽是空的。上面那根线跟着针走了半天，也没有底线能把它扣住。\n\n过去练习时，她负责量尺寸、裁布和控制走线，同桌的小越每次都先把底线绕在线轴上，装进机器，再把线头引上来。周荃接手时，机器已经能缝，她从没独自做过这一步。\n\n老师让她在碎布上先试一针。墙上的钟离关门只剩一个小时。周荃收起原本要加在外侧的小口袋，拿几块碎布练习装这个小线轴，也就是梭芯。第一次，底线拉不出来；第二次，两根线在布背面挤成一团。重新装过以后，她终于缝出一排正反两面都连贯的针脚。\n\n她换回饭袋，从空机开始重新穿线。底边缝完后，她用双手向两侧拉了拉，两片帆布没有再分开。第二天，妹妹把饭盒放进袋里，摸了摸空着的外侧：“口袋呢？”周荃替她扣好袋口：“下一只再加。”",
+    "explanation": "A complete skill often depends on small prerequisite actions that are easy to overlook. Nora already knew how to cut fabric and guide it through the machine, but she could not sew independently until she learned how to fit the bobbin and bring up the lower thread.",
+    "explanationZh": "完整技能里常藏着不起眼的前置动作。周荃原本会裁布和控制走线，却缺少安装梭芯并带出底线这一步，补上后才真正完成了独立缝合。"
   },
   {
     "id": "0011-mastery-learning",
@@ -150,35 +142,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0011",
     "fieldTitle": "Basic programmes and qualifications",
     "fieldTitleZh": "基础课程与资格",
-    "title": "Twenty-Eight Seconds",
-    "titleZh": "二十八秒",
-    "summary": "Before a new café opens, A-Lan moves into a more complex multi-order task after a single apparently successful attempt because everyone follows the same training timetable. By separating the task and gathering repeated evidence, the trainer later pinpoints a tamping gap; only after targeted correction and repeated checks against the original standard does A-Lan continue to the next stage of training.",
-    "summaryZh": "新咖啡店开业前，阿岚因统一训练时刻表在一次表面合格后进入更复杂的连单任务，随后用拆分任务与重复证据定位压粉缺口，经过针对性纠正并按原标准反复验证后才继续后续训练。",
+    "title": "Three Table Numbers",
+    "titleZh": "三张桌号",
+    "summary": "Two lattes were ordered, but a third is already being made. Maya has to find the missed step and try again with three orders.",
+    "summaryZh": "只点了两杯拿铁，吧台却在做第三杯。沈檬得找出哪一步出了错，再用三张订单过一次关。",
     "storyParagraphs": [
-      "The new café was due to open on Saturday, and A-Lan had been assigned the first morning shift. What worried her most was not whether her latte art looked beautiful, but whether, at 7:30, when the first wave of commuters came in from the metro station, she could get the cups out one by one on time. On Thursday morning, four new employees began two days of training: espresso at nine, milk steaming at eleven, consecutive orders in the afternoon, then a full simulation the next day. The shop had only one training espresso machine and one grinder, and coffee beans and milk were prepared by time slot, so whenever the timer on the wall rang, everyone moved to the next task. That way, no one occupied the equipment for too long, and the manager could still schedule Saturday's shifts as planned.",
-      "During the morning single-shot check, A-Lan weighed out 18 grams of coffee, tamped it, locked in the portafilter, and started the timer. At 27.8 seconds, 36 grams of espresso had reached the cup, and the taste showed no obvious problem. It sat neatly within the standard of 26 to 30 seconds and 36 grams, plus or minus 2 grams. Mei put a check mark on the form. But as A-Lan rinsed the portafilter, she noticed that the edge of the coffee puck was uneven in depth. She could not explain why, so she weighed another 18 grams and prepared to pull a second shot immediately to check. Then the eleven o'clock bell rang. According to the training schedule, espresso practice was over, and all four moved on to milk steaming. The coffee she had already weighed had to be tipped into the waste bin.",
-      "The problem properly surfaced that afternoon when they practised making two drinks in sequence. A-Lan steamed the milk first, then prepared two espressos one after the other: one ran through in 23 seconds, while the other dragged on to 33, and the milk foam she had made first slowly coarsened while she waited. Mei did not ask her to repeat the whole routine, nor did she adjust the machine first. Instead, she had a colleague take over the milk pitcher, leaving A-Lan only the dosing, distribution, and tamping; the grinder setting, the 18-gram dose, and the training machine all remained unchanged. Her colleague produced an espresso within range on the same equipment. When A-Lan tried again, the flow still began from the right side of the portafilter. With a bottomless portafilter fitted, two consecutive shots again started on the right; when the basket was removed, the tamped coffee bed was also lower on the right both times. Even after the multitasking had been taken away, the same deviation remained.",
-      "Under the original timetable, the other three had already moved on to practising heart-shaped latte art. Mei kept A-Lan at the espresso station and changed only one action. She placed a small strip of white tape on the right side of the portafilter so that, after tamping, A-Lan would check the height all the way around the basket; she kept her wrist straight and moved her elbow directly above the portafilter. For the first three attempts, she practised only making the surface level, without using the machine. The fourth extraction took 31.4 seconds and still failed the standard. A-Lan shifted her stance half a step to the left and tried again: 28.9 seconds, then 28.1 seconds. Both shots were judged against exactly the same morning standard. She was not given an extra second, nor was a gram taken away.",
-      "As a result, she began latte-art practice more than twenty minutes later than the other three and used several extra portions of coffee beans. When she returned to the consecutive-order exercise that afternoon, Mei handed the milk pitcher back to her. The two espressos finished at 28.3 and 27.9 seconds. The flow no longer pulled to the right, and the milk foam no longer coarsened while she waited. Only then did Mei add the date beside the morning check mark and let her move on to the full simulation the next day. The bell on the wall continued to ring on schedule; it simply no longer decided whether this particular action was stable enough.",
-      "At 7:30 on Saturday morning, the first ticket slid out of the printer: two lattes and one flat white. A-Lan weighed the coffee, tamped it level, locked in the portafilter, then reached for the milk pitcher. As the steam began to hiss, she glanced sideways at the timer. Dark coffee fell evenly from the bottom of the portafilter, and the number stopped at 28.4 seconds."
+      "Table four was waiting for a small latte. Table seven had theirs, and a second cup stood on the counter. Maya counted again. Two lattes ordered. Why was her colleague steaming milk for a third?",
+      "She had been working the till for months and was learning to make coffee. Making a single latte was easy by now. That afternoon she’d tried to save time by leaving both table labels till last. One drink had gone out, yet both labels were still in her hand. The ticket for table four was still hanging on the rail. Her colleague thought nobody had made it.",
+      "In this shop, a new employee had to complete three consecutive orders with drinks that met the house standard and labels that matched the correct table numbers. The shift lead did not ask Maya to practise steaming milk again. Instead, she placed three empty cups beneath three order tickets. Maya labelled each cup before making the drinks. Once a cup was finished, she moved it to the service counter together with its ticket.",
+      "While the others started on latte art, Maya was still matching empty cups with table numbers. During a quiet period the next day, three orders arrived in succession, each for one small latte. Maya arranged and labelled the cups before preparing the drinks one by one. As each drink came to the counter, the shift lead checked the foam and the table label. All three reached the right tables. The server moved the last ticket to the “served” board.",
+      "The shift lead handed Maya the next practice card. Maya turned it over. “Two cup sizes this time?”"
     ],
     "storyParagraphsZh": [
-      "周六新咖啡店就要开门，阿岚被排在清晨第一班。她最担心的不是拉花漂不漂亮，而是七点半地铁口第一拨客人同时进来时，自己能不能把杯子一杯杯准时送出去。周四早上，四名新员工开始两天训练：九点练浓缩，十一点练奶泡，下午练连续出单，第二天做整套模拟。店里只有一台训练机，磨豆机也只有一台，咖啡豆和牛奶按时段备好，所以墙上的计时铃一响，所有人就换到下一项。这样没人长期占住设备，店长也能按计划安排周六班次。",
-      "上午的单杯检查，阿岚称了十八克咖啡粉，压粉、扣上手柄，按下计时。二十七点八秒，杯里落下三十六克浓缩，味道也没有明显问题，正好落在二十六到三十秒、三十六克上下两克的标准里。梅姐在表格上画了一个勾。阿岚冲洗手柄时，却看见粉饼边缘深浅不太一样。她说不上原因，便又称好十八克，准备马上做第二杯确认。十一点铃响，按训练表浓缩练习结束，四个人一起转去奶泡。那份已经称好的粉只好倒进废粉盒。",
-      "下午练两杯连做，问题才真正露出来。阿岚先打奶，再连续准备两份浓缩：一杯二十三秒就流完，另一杯拖到三十三秒，先打好的奶泡在等待里慢慢变粗。梅姐没有让她把整套流程重做，也没有先调机器，而是让同伴接手奶缸，只留下称粉、布粉和压粉；磨豆刻度、十八克粉量和那台训练机都不变。同伴用同一套设备做出的浓缩落在范围内，阿岚再做时，细流仍总从手柄右侧先落下。换上能看见萃取底部的手柄，连续两次都向右先出液；拆下粉碗，压过的粉面也连续两次右侧偏低。多任务被拿掉后，同一个偏差还在。",
-      "按原来的时刻表，其他三个人已经去练心形拉花。梅姐把阿岚留在浓缩台旁，只改一个动作：在手柄右侧贴一小段白胶带，让她压完后沿粉碗看一圈高度，手腕放直，肘部移到手柄正上方。前三次只练压平，不上机；第四次萃取用了三十一点四秒，仍不合格。阿岚把站姿向左挪了半步，再做一杯二十八点九秒，又一杯二十八点一秒；两杯都仍按上午同一条标准判断，没有多给一秒，也没有少要一克。",
-      "她因此比另外三个人晚了二十多分钟进入拉花练习，也多用了几份咖啡豆。下午重新做连单时，梅姐把奶缸重新交还给她。两杯浓缩分别在二十八点三秒和二十七点九秒结束，粉流没有再偏向右侧，奶泡也没有因等待变粗。到这时，梅姐才在上午那个勾旁补上日期，让她进入第二天的整套模拟。墙上的铃仍照常响，只是不再替她决定这个动作是否已经学稳。",
-      "周六七点半，第一张小票从机器里吐出来：两杯拿铁，一杯馥芮白。阿岚称粉，压平，扣上手柄，再去拿奶缸。蒸汽声起来时，她侧头看了一眼计时器。深色咖啡从手柄底部均匀落下，数字停在二十八点四秒。"
+      "四桌等着一杯小拿铁。七桌已经喝上了，台上还摆着一杯。沈檬数了一遍：明明一共只点了两杯，怎么同事又在打第三杯的奶泡？",
+      "她在收银台干了几个月，刚开始学做咖啡。她做一杯拿铁早就能过关，这天下午却想省点时间，把两张桌号签留到最后贴。七桌的杯子已经端走，两个杯签却都在她手里。四桌的单还挂在横杆上，同事以为那杯没人做。",
+      "这家店要求新人连续完成三张订单，饮品达到本店标准，杯签和桌号也必须一一对应。领班没有让沈檬重练打奶泡，只把三只空杯摆在三张订单下面。沈檬先给每只杯子贴好桌号，再开始制作；一杯完成，就连同订单一起移到交付台。",
+      "别人开始学拉花的时候，沈檬还在给空杯找桌号。第二天的安静时段，三张各有一杯小拿铁的订单接连进来。沈檬先摆杯、贴签，再逐杯制作。每做完一杯，领班在出杯台看一眼奶泡和杯签。三杯都顺利端到对应桌上，跑堂把最后一张单移到了“已送达”的夹板上。",
+      "领班把下一张练习卡递给她。沈檬翻过来：“这回要做两种杯型了？”"
     ],
     "conceptName": "Mastery Learning",
     "conceptNameZh": "掌握学习",
     "explanationParagraphs": [
-      "Mastery learning begins by defining goals clearly enough to be tested, then using formative evidence to identify specific gaps. Learners do not automatically move to the next stage simply because they have spent the same amount of time. When a gap appears, targeted correction, feedback, and another attempt can be provided, and progression follows after the same standard has been met. Holding the standard constant does not require every learner to take the same amount of time or follow exactly the same path.",
-      "This approach does not mean extending learning time without limit or lowering expectations. Bloom (1968) emphasized explicit mastery, quality of instruction, perseverance, and the time allowed for learning. Bloom (1984) discussed mastery learning, tutoring, time on task, corrective feedback, and other alterable factors; its well-known historical effect estimates should not be treated as universal guarantees. Kulik, Kulik, and Bangert-Drowns (1990), in a meta-analysis of 108 controlled evaluations, reported generally positive but variable results, while also noting that mastery approaches may increase learning time and, in some self-paced college programs, may carry completion-rate costs."
+      "In mastery learning, the goal stays put. Someone who needs another afternoon gets time and help with the particular snag, then another chance to meet the same standard on their own. Three orders was this shop’s way of checking."
     ],
     "explanationParagraphsZh": [
-      "掌握学习强调先把目标定义得清楚、可检验，再依据形成性证据判断具体缺口。学习者不因相同课时自动进入下一阶段；发现缺口后，可以采用针对性纠正、反馈和再次尝试，达到同一标准后再继续。相同标准并不要求所有人用相同时间或完全相同的学习路径。",
-      "这一思路并不等于无限延长学习时间或降低要求。Bloom 1968 强调明确掌握、教学质量、坚持与允许的学习时间；Bloom 1984 讨论了掌握学习、辅导、任务时间、纠正性反馈等可改变因素，其中著名的历史效应估计不应被当作普遍保证。Kulik、Kulik 与 Bangert-Drowns 1990 对108项对照评估的元分析报告总体积极但有差异的结果，也指出学习时间可能增加，并在部分自定进度大学项目中出现完成率成本。"
+      "这家店先定好本领要练到什么程度。有人要多花一个下午，就给她时间和针对那一步的帮助，再用同一把尺子看她能不能独立做好。这是掌握学习。三张订单是这家店选的考法。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -189,58 +177,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "This module helps readers see that a learning problem does not necessarily come from a learner's lack of ability. It may arise because a common pace carries one unstable action into a more complex task. The key is not simply to add more practice, but to use evidence to locate the gap, correct it specifically, and then verify performance again against the original standard.",
-      "diagramTitle": "From Common Pace to Mastery-Based Progression",
+      "intro": "People can need different amounts of time and help to reach the same standard.",
+      "diagramTitle": "Three table numbers, one standard",
       "diagramSteps": [
-        "Shared goal",
-        "Identify the gap",
-        "Targeted correction",
-        "Try again",
-        "Meet the standard, then progress"
+        "Find the extra coffee",
+        "Find where the process breaks",
+        "Practise that step",
+        "Recheck against the same criteria",
+        "Add a harder task after the check"
       ],
       "diagramStepNotes": [
-        "Define a clear, testable goal and standard first.",
-        "Use formative evidence to identify the specific element that is not yet stable.",
-        "Adjust support or practice only for the gap that has been identified.",
-        "Try again under the same standard and receive feedback.",
-        "Move into the more complex next task only after the standard has been met."
+        "A coworker sees table four’s ticket is still in place and starts another drink.",
+        "She can make a latte, but the labels have stopped following the orders.",
+        "Label the empty cups first, then move each finished cup and its order together.",
+        "The shift lead checks every drink and table number across three consecutive orders.",
+        "Only after that run does she get the next card. Extra time changes the route to the standard."
       ],
       "mapping": [
-        "The eleven o'clock bell and the single training machine → The common timetable has a real resource rationale, but it also moves everyone to the next task at the same time.",
-        "The 27.8-second, 36-gram single shot and the second check interrupted by the bell → One apparently successful attempt does not show whether the action is stable, and the fixed pace lets an unverified gap move forward.",
-        "Flow starting on the same side, the lower right side of the coffee bed, and the same pattern remaining after milk steaming is removed → Formative evidence narrows the problem from 'struggling with consecutive orders' to the tamping action.",
-        "The white tape, straight wrist, repositioned elbow, and the first three repetitions devoted only to levelling the coffee bed → Correction is aimed at one identified gap rather than mechanically repeating the entire routine.",
-        "28.9 and 28.1 seconds, followed by 28.3 and 27.9 seconds during consecutive orders → Performance is repeatedly checked against the same morning standard, and only then does A-Lan return to latte art and the full simulation."
+        "Find where the process breaks → She can make a latte, but the labels have stopped following the orders.",
+        "Recheck against the same criteria → The shift lead checks every drink and table number across three consecutive orders."
       ],
-      "boundary": "Mastery learning is most applicable when goals can be reasonably defined, observed, and tested, and when there is some room for additional time and support. It does not mean that everyone must achieve identical outcomes, nor does it mean unlimited extensions, lower standards, or repeatedly doing the same task. In practice, targeted support can add time, material, and organizational costs. Research findings are generally positive but vary across programs, subjects, and study designs, and some self-paced settings may face completion-rate costs. The historical effect estimates reported in Bloom (1984) should not be treated as universal guarantees.",
-      "reflection": "If the eleven o'clock bell had not rung, what might A-Lan's second 18-gram dose have changed?"
+      "boundary": "Three similar orders are the shop’s entry test. A quiet run does not establish readiness for a rush, changed orders or mixed sizes.",
+      "reflection": "A trainee mixes up tickets when groups arrive together. What would you use to retest the same skill after practice?"
     },
     "moduleZh": {
-      "intro": "这个模块帮助读者看见：问题不一定来自学习者能力不足，而可能来自统一进度把一个尚未稳定的具体动作带进了更复杂任务。关键不是简单增加练习次数，而是先用证据定位缺口，再针对纠正，并用原来的标准重新验证。",
-      "diagramTitle": "从统一进度到达标前进",
+      "intro": "练到同一个标准，需要的时间和帮助可以因人而异。",
+      "diagramTitle": "三张桌号，追的是同一个标准",
       "diagramSteps": [
-        "共同目标",
-        "发现缺口",
-        "针对纠正",
-        "再次尝试",
-        "达标前进"
+        "多出来一杯",
+        "找到真正容易出错的一步",
+        "针对这一步补练",
+        "用同一要求重新检查",
+        "通过再增加难度"
       ],
       "diagramStepNotes": [
-        "先把可检验的目标和标准说清楚。",
-        "用形成性证据找出尚未稳定的具体环节。",
-        "只针对已识别的缺口调整支持或练习。",
-        "在相同标准下重新尝试并获得反馈。",
-        "达到标准后再进入更复杂的后续任务。"
+        "同事看到四桌的订单还在，以为没人做。",
+        "沈檬会做拿铁，杯签却没有及时跟上订单。",
+        "先给空杯贴桌号，完成一杯就把订单和杯子一起交出去。",
+        "领班在出杯时核对饮品和桌号，看她能否连续做好三张单。",
+        "做对这组才递进阶卡。需要更多时间，标准本身仍在那里。"
       ],
       "mapping": [
-        "十一点计时铃与唯一训练机 → 统一时刻表有真实资源理由，也会把所有人同时推向下一项。",
-        "27.8秒、36克的单杯与被铃声打断的第二次确认 → 一次表面合格没有暴露动作是否稳定，固定进度使未确认的缺口继续向前。",
-        "同侧先出液、右侧粉面偏低以及拿掉奶泡后的重复出现 → 形成性证据把问题从“连单做不好”缩小到压粉动作。",
-        "白胶带、手腕放直、肘部移正与前三次只练压平 → 纠正只针对已定位的一个缺口，而不是把整套流程机械重做。",
-        "28.9、28.1以及连单中的28.3、27.9秒 → 使用上午同一标准重复验证，达标后才恢复拉花和整套模拟。"
+        "找到真正容易出错的一步 → 沈檬会做拿铁，杯签却没有及时跟上订单。",
+        "用同一要求重新检查 → 领班在出杯时核对饮品和桌号，看她能否连续做好三张单。"
       ],
-      "boundary": "掌握学习适合目标能够被合理定义、观察和检验，并且有一定时间与支持空间的情境。它不意味着所有人都必须得到完全相同结果，也不意味着无限延时、降低标准或反复做同一任务。现实中，针对性支持会增加时间、材料与组织成本；研究结果总体积极但会随程序、学科和研究设计而变化，部分自定进度情境还可能面临完成率成本。Bloom 1984 的历史效应估计也不能当作普遍保证。",
-      "reflection": "如果十一点的铃没有响，阿岚手里那第二份十八克咖啡粉可能会改变什么？"
+      "boundary": "三张同类单是店里选的入门标准。安静时做对，还不能说明能在高峰处理改签或不同杯型。",
+      "reflection": "验票员总在几组人同时到场时拿错票，补练之后你会给什么同标准复测？"
     },
     "references": [
       {
@@ -263,10 +245,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "The new café was due to open on Saturday, and A-Lan had been assigned the first morning shift. What worried her most was not whether her latte art looked beautiful, but whether, at 7:30, when the first wave of commuters came in from the metro station, she could get the cups out one by one on time. On Thursday morning, four new employees began two days of training: espresso at nine, milk steaming at eleven, consecutive orders in the afternoon, then a full simulation the next day. The shop had only one training espresso machine and one grinder, and coffee beans and milk were prepared by time slot, so whenever the timer on the wall rang, everyone moved to the next task. That way, no one occupied the equipment for too long, and the manager could still schedule Saturday's shifts as planned.\n\nDuring the morning single-shot check, A-Lan weighed out 18 grams of coffee, tamped it, locked in the portafilter, and started the timer. At 27.8 seconds, 36 grams of espresso had reached the cup, and the taste showed no obvious problem. It sat neatly within the standard of 26 to 30 seconds and 36 grams, plus or minus 2 grams. Mei put a check mark on the form. But as A-Lan rinsed the portafilter, she noticed that the edge of the coffee puck was uneven in depth. She could not explain why, so she weighed another 18 grams and prepared to pull a second shot immediately to check. Then the eleven o'clock bell rang. According to the training schedule, espresso practice was over, and all four moved on to milk steaming. The coffee she had already weighed had to be tipped into the waste bin.\n\nThe problem properly surfaced that afternoon when they practised making two drinks in sequence. A-Lan steamed the milk first, then prepared two espressos one after the other: one ran through in 23 seconds, while the other dragged on to 33, and the milk foam she had made first slowly coarsened while she waited. Mei did not ask her to repeat the whole routine, nor did she adjust the machine first. Instead, she had a colleague take over the milk pitcher, leaving A-Lan only the dosing, distribution, and tamping; the grinder setting, the 18-gram dose, and the training machine all remained unchanged. Her colleague produced an espresso within range on the same equipment. When A-Lan tried again, the flow still began from the right side of the portafilter. With a bottomless portafilter fitted, two consecutive shots again started on the right; when the basket was removed, the tamped coffee bed was also lower on the right both times. Even after the multitasking had been taken away, the same deviation remained.\n\nUnder the original timetable, the other three had already moved on to practising heart-shaped latte art. Mei kept A-Lan at the espresso station and changed only one action. She placed a small strip of white tape on the right side of the portafilter so that, after tamping, A-Lan would check the height all the way around the basket; she kept her wrist straight and moved her elbow directly above the portafilter. For the first three attempts, she practised only making the surface level, without using the machine. The fourth extraction took 31.4 seconds and still failed the standard. A-Lan shifted her stance half a step to the left and tried again: 28.9 seconds, then 28.1 seconds. Both shots were judged against exactly the same morning standard. She was not given an extra second, nor was a gram taken away.\n\nAs a result, she began latte-art practice more than twenty minutes later than the other three and used several extra portions of coffee beans. When she returned to the consecutive-order exercise that afternoon, Mei handed the milk pitcher back to her. The two espressos finished at 28.3 and 27.9 seconds. The flow no longer pulled to the right, and the milk foam no longer coarsened while she waited. Only then did Mei add the date beside the morning check mark and let her move on to the full simulation the next day. The bell on the wall continued to ring on schedule; it simply no longer decided whether this particular action was stable enough.\n\nAt 7:30 on Saturday morning, the first ticket slid out of the printer: two lattes and one flat white. A-Lan weighed the coffee, tamped it level, locked in the portafilter, then reached for the milk pitcher. As the steam began to hiss, she glanced sideways at the timer. Dark coffee fell evenly from the bottom of the portafilter, and the number stopped at 28.4 seconds.",
-    "storyBodyZh": "周六新咖啡店就要开门，阿岚被排在清晨第一班。她最担心的不是拉花漂不漂亮，而是七点半地铁口第一拨客人同时进来时，自己能不能把杯子一杯杯准时送出去。周四早上，四名新员工开始两天训练：九点练浓缩，十一点练奶泡，下午练连续出单，第二天做整套模拟。店里只有一台训练机，磨豆机也只有一台，咖啡豆和牛奶按时段备好，所以墙上的计时铃一响，所有人就换到下一项。这样没人长期占住设备，店长也能按计划安排周六班次。\n\n上午的单杯检查，阿岚称了十八克咖啡粉，压粉、扣上手柄，按下计时。二十七点八秒，杯里落下三十六克浓缩，味道也没有明显问题，正好落在二十六到三十秒、三十六克上下两克的标准里。梅姐在表格上画了一个勾。阿岚冲洗手柄时，却看见粉饼边缘深浅不太一样。她说不上原因，便又称好十八克，准备马上做第二杯确认。十一点铃响，按训练表浓缩练习结束，四个人一起转去奶泡。那份已经称好的粉只好倒进废粉盒。\n\n下午练两杯连做，问题才真正露出来。阿岚先打奶，再连续准备两份浓缩：一杯二十三秒就流完，另一杯拖到三十三秒，先打好的奶泡在等待里慢慢变粗。梅姐没有让她把整套流程重做，也没有先调机器，而是让同伴接手奶缸，只留下称粉、布粉和压粉；磨豆刻度、十八克粉量和那台训练机都不变。同伴用同一套设备做出的浓缩落在范围内，阿岚再做时，细流仍总从手柄右侧先落下。换上能看见萃取底部的手柄，连续两次都向右先出液；拆下粉碗，压过的粉面也连续两次右侧偏低。多任务被拿掉后，同一个偏差还在。\n\n按原来的时刻表，其他三个人已经去练心形拉花。梅姐把阿岚留在浓缩台旁，只改一个动作：在手柄右侧贴一小段白胶带，让她压完后沿粉碗看一圈高度，手腕放直，肘部移到手柄正上方。前三次只练压平，不上机；第四次萃取用了三十一点四秒，仍不合格。阿岚把站姿向左挪了半步，再做一杯二十八点九秒，又一杯二十八点一秒；两杯都仍按上午同一条标准判断，没有多给一秒，也没有少要一克。\n\n她因此比另外三个人晚了二十多分钟进入拉花练习，也多用了几份咖啡豆。下午重新做连单时，梅姐把奶缸重新交还给她。两杯浓缩分别在二十八点三秒和二十七点九秒结束，粉流没有再偏向右侧，奶泡也没有因等待变粗。到这时，梅姐才在上午那个勾旁补上日期，让她进入第二天的整套模拟。墙上的铃仍照常响，只是不再替她决定这个动作是否已经学稳。\n\n周六七点半，第一张小票从机器里吐出来：两杯拿铁，一杯馥芮白。阿岚称粉，压平，扣上手柄，再去拿奶缸。蒸汽声起来时，她侧头看了一眼计时器。深色咖啡从手柄底部均匀落下，数字停在二十八点四秒。",
-    "explanation": "Mastery learning begins by defining goals clearly enough to be tested, then using formative evidence to identify specific gaps. Learners do not automatically move to the next stage simply because they have spent the same amount of time. When a gap appears, targeted correction, feedback, and another attempt can be provided, and progression follows after the same standard has been met. Holding the standard constant does not require every learner to take the same amount of time or follow exactly the same path.\n\nThis approach does not mean extending learning time without limit or lowering expectations. Bloom (1968) emphasized explicit mastery, quality of instruction, perseverance, and the time allowed for learning. Bloom (1984) discussed mastery learning, tutoring, time on task, corrective feedback, and other alterable factors; its well-known historical effect estimates should not be treated as universal guarantees. Kulik, Kulik, and Bangert-Drowns (1990), in a meta-analysis of 108 controlled evaluations, reported generally positive but variable results, while also noting that mastery approaches may increase learning time and, in some self-paced college programs, may carry completion-rate costs.",
-    "explanationZh": "掌握学习强调先把目标定义得清楚、可检验，再依据形成性证据判断具体缺口。学习者不因相同课时自动进入下一阶段；发现缺口后，可以采用针对性纠正、反馈和再次尝试，达到同一标准后再继续。相同标准并不要求所有人用相同时间或完全相同的学习路径。\n\n这一思路并不等于无限延长学习时间或降低要求。Bloom 1968 强调明确掌握、教学质量、坚持与允许的学习时间；Bloom 1984 讨论了掌握学习、辅导、任务时间、纠正性反馈等可改变因素，其中著名的历史效应估计不应被当作普遍保证。Kulik、Kulik 与 Bangert-Drowns 1990 对108项对照评估的元分析报告总体积极但有差异的结果，也指出学习时间可能增加，并在部分自定进度大学项目中出现完成率成本。"
+    "storyBody": "Table four was waiting for a small latte. Table seven had theirs, and a second cup stood on the counter. Maya counted again. Two lattes ordered. Why was her colleague steaming milk for a third?\n\nShe had been working the till for months and was learning to make coffee. Making a single latte was easy by now. That afternoon she’d tried to save time by leaving both table labels till last. One drink had gone out, yet both labels were still in her hand. The ticket for table four was still hanging on the rail. Her colleague thought nobody had made it.\n\nIn this shop, a new employee had to complete three consecutive orders with drinks that met the house standard and labels that matched the correct table numbers. The shift lead did not ask Maya to practise steaming milk again. Instead, she placed three empty cups beneath three order tickets. Maya labelled each cup before making the drinks. Once a cup was finished, she moved it to the service counter together with its ticket.\n\nWhile the others started on latte art, Maya was still matching empty cups with table numbers. During a quiet period the next day, three orders arrived in succession, each for one small latte. Maya arranged and labelled the cups before preparing the drinks one by one. As each drink came to the counter, the shift lead checked the foam and the table label. All three reached the right tables. The server moved the last ticket to the “served” board.\n\nThe shift lead handed Maya the next practice card. Maya turned it over. “Two cup sizes this time?”",
+    "storyBodyZh": "四桌等着一杯小拿铁。七桌已经喝上了，台上还摆着一杯。沈檬数了一遍：明明一共只点了两杯，怎么同事又在打第三杯的奶泡？\n\n她在收银台干了几个月，刚开始学做咖啡。她做一杯拿铁早就能过关，这天下午却想省点时间，把两张桌号签留到最后贴。七桌的杯子已经端走，两个杯签却都在她手里。四桌的单还挂在横杆上，同事以为那杯没人做。\n\n这家店要求新人连续完成三张订单，饮品达到本店标准，杯签和桌号也必须一一对应。领班没有让沈檬重练打奶泡，只把三只空杯摆在三张订单下面。沈檬先给每只杯子贴好桌号，再开始制作；一杯完成，就连同订单一起移到交付台。\n\n别人开始学拉花的时候，沈檬还在给空杯找桌号。第二天的安静时段，三张各有一杯小拿铁的订单接连进来。沈檬先摆杯、贴签，再逐杯制作。每做完一杯，领班在出杯台看一眼奶泡和杯签。三杯都顺利端到对应桌上，跑堂把最后一张单移到了“已送达”的夹板上。\n\n领班把下一张练习卡递给她。沈檬翻过来：“这回要做两种杯型了？”",
+    "explanation": "In mastery learning, the goal stays put. Someone who needs another afternoon gets time and help with the particular snag, then another chance to meet the same standard on their own. Three orders was this shop’s way of checking.",
+    "explanationZh": "这家店先定好本领要练到什么程度。有人要多花一个下午，就给她时间和针对那一步的帮助，再用同一把尺子看她能不能独立做好。这是掌握学习。三张订单是这家店选的考法。"
   },
   {
     "id": "0011-transfer-of-learning",
@@ -275,35 +257,33 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0011",
     "fieldTitle": "Basic programmes and qualifications",
     "fieldTitleZh": "基础课程与资格",
-    "title": "After the Timer Rang",
-    "titleZh": "计时器响了以后",
-    "summary": "On the morning a new bakery opens, a pastry chef follows the reliable twenty-minute rhythm she learned in a stable kitchen, only to discover that the same amount of time no longer means the same state under different temperatures and equipment conditions.",
-    "summaryZh": "新店开业早晨，一名西点师沿用在稳定厨房里可靠的二十分钟节奏，却逐渐发现同样的时间在新的温度与设备条件下已不再代表同样的面团状态。",
+    "title": "When the Timer Rang",
+    "titleZh": "计时器响了",
+    "summary": "The timer goes off as it always did. In a new bakery, Kate has to work out when the dough and butter are actually ready.",
+    "summaryZh": "计时器和从前一样响，第一盘点心却漏了油。罗茵得在新厨房重新判断什么时候能擀。",
     "storyParagraphs": [
-      "At six on Saturday morning, the lights were already on in the new bakery on the corner. Lin Qiao had to deliver ninety croissants by eight for the café next door to serve at its opening breakfast. She had spent three years working in a hotel pastry kitchen. The laminating room there stayed at eighteen degrees, the refrigerator held only dough and butter, and after each fold the dough rested for twenty minutes; when it came out, dough and butter were usually soft enough to bend together without leaking. She had followed that rhythm hundreds of times. The first round in the new shop went smoothly too. When the timer rang, the edges of the dough were neat and the butter had not broken through.",
-      "After half past six, the ovens began warming the room, deliveries started coming through the front door, and cream, milk, and fruit were added to the refrigerator. After the second twenty-minute rest, the dough felt a little softer than it had at the hotel, but it still rolled out cleanly, and a small trimmed piece puffed into visible layers in the test oven. With more than an hour left before delivery, the owner went out front to arrange the cups, and Lin Qiao continued with the familiar rhythm for the third round. At that point, there was no clear reason to disrupt the whole batch because of one uncertain difference in feel.",
-      "When the timer rang for the third time, she opened the refrigerator but did not take the dough out at once. The edge of the paper around the butter had softened. She pressed the dough with the back of a finger, then the butter sheet: one still had some resistance, while the other yielded quickly. She set them side by side on the counter for five minutes, and the difference became clearer. The wall thermometer read twenty-six degrees, and the refrigerator door had been opened several times for milk. Lin Qiao reset the phone for twenty minutes, but did not press start. She pushed this batch back into the refrigerator and decided that from then on she would first check whether dough and butter could bend with similar firmness without becoming soft, and only then decide when to roll.",
-      "Meanwhile, the earlier batch at the other end of the counter had already been shaped and placed in the proofing cabinet. Fifteen minutes later, the tips of several pieces began to sag, and butter seeped from the lower edges, gathering in bright circles on the trays. In the end, thirty-six could not be delivered. The café staff arrived at the door pushing an empty insulated box, and Lin Qiao could only send over part of the acceptable batch, promise the rest forty minutes late, and waive part of the charge. The owner moved the order clip marked “90” from the doorway to the till, but did not urge her to rush the remaining dough through in the old way.",
-      "Lin Qiao divided the remaining dough into smaller portions, used ice water for the next mix, and chilled the butter sheets in advance. From then on, after each rest she snapped off a small corner, felt the resistance of the dough, and lightly pressed the butter: if they were too firm, she waited longer; if they began softening too quickly, she took them out sooner. The timer now only reminded her to check; it no longer made the decision for her. When the first small tray came out of the oven, there were no rings of butter around the edges, and when she cut one open, the layers had lifted into separate pockets. She continued the same way. It was slower, but she did not lose another whole tray.",
-      "At 8:47, the last insulated box reached the café next door. Early the next morning, Lin Qiao set her phone for twenty minutes again. When the alarm sounded, she opened the refrigerator, pressed the dough with the back of a finger, touched the butter, and closed the door again. Seven minutes later, she finally took the tray out. The phone screen was still showing “00:00”."
+      "On Kate’s first day at a new bakery, she needed to prepare two trays of laminated pastries before opening time. As usual, she chilled the dough wrapped around the butter for twenty minutes. Once the first tray went into the oven, however, butter leaked from the edges onto the baking tray, and the thin layers did not separate as they normally did.",
+      "Back at the bench for the second tray, Kate pushed up her sleeves. She could feel the heat of the oven on her bare arms. At her old bakery the rolling bench stood in a cool prep room. The dough had felt firmer there even before she put it in the fridge.",
+      "A second portion from the same batch remained. After twenty minutes of chilling, Kate pulled its tray partway out from the middle shelf of the fridge. She gently lifted one corner of the dough. The outside had cooled, but the butter visible at the edge still shifted beneath her finger and left a soft bulge.",
+      "She did not return the tray to the workbench. She pushed it back onto the middle shelf of the fridge and closed the door. When the bakery opened, the top display shelf remained empty because of the delay. After waiting longer, Kate pulled the tray to the cabinet door again. This time, the dough and the butter inside bent together. The butter neither slid towards the edge nor felt so hard that it forced cracks into the dough.",
+      "When the second tray came out, Kate broke a pastry in half. The thin layers had opened up. The shop assistant straightened the price card in the empty space and Kate lined up the warm pastries behind it.",
+      "The next day, the timer rang again after twenty minutes. Kate silenced it, opened the fridge and pulled the tray towards the door to examine it. The butter was still shifting at the edge, so she pushed the tray back onto the middle shelf and closed the door again."
     ],
     "storyParagraphsZh": [
-      "周六早上六点，街角新开的面包房已经亮灯。林乔要在八点前交出九十只羊角包，供隔壁咖啡馆做开业早餐。她在酒店西点房做了三年：折叠间常年十八度，冷柜只放面团和黄油，折好后冷藏二十分钟，出柜时两样东西通常都能一起弯、又不会渗油。这个节奏她做过上百次。新店第一轮也很顺，计时器一响，面团边角齐整，黄油没有破。",
-      "六点半以后，烤箱陆续升温，前门开始进货，冷柜里多了奶油、牛奶和水果。第二轮二十分钟后，面团比酒店里软一点，但擀开仍然干净，一块切下来的边角料进小烤箱后也鼓出了层次。离交货还有一个多小时，老板去前厅摆杯子，林乔继续按原来的节奏做第三轮；眼下没有理由为了一个不确定的手感打乱整批进度。",
-      "第三次铃声响时，她拉开冷柜，却没有马上把面团端走。包黄油的纸边已经发软，她用指背压了压面团，又压了压黄油片：一个还带着韧劲，一个却很快陷下去。她把两样东西并排放了五分钟，差别更明显。墙上的温度计指着二十六度，冷柜门又因取牛奶开合了几次。林乔把手机重新设到二十分钟，却没有按开始；她先把这一批推回冷柜，决定以后先看两者能不能以相近的软硬一起弯，再决定什么时候擀。",
-      "这时，案台另一端那批较早开始、已经整形好的生坯进了醒发箱。十五分钟后，几只尖角开始塌，黄油从底边渗出来，在烤盘上聚成亮圈。三十六只最后没能交货，咖啡馆的人推着空保温箱等在门口，林乔只能先送出合格的一部分，并答应晚四十分钟补齐，还免掉了一部分货款。老板把写着“90”的订单夹从门口移到收银台，没有催她把剩下的面团照旧赶完。",
-      "林乔把剩下的面团分成小份，用冰水和下一盆，黄油片提前冷好。之后每次冷藏，她都先掰一小角，摸面团的韧劲，再轻压黄油：太硬就多等，开始发软就提前收回；计时器只负责提醒她去看，不再替她决定。第一小盘出炉时，底边没有油圈，切开后能看见层层撑起的空隙。她照这个办法继续，速度慢了些，却没有再出现整盘报废。",
-      "八点四十七分，最后一个保温箱送到隔壁。第二天清晨，林乔又把手机设成二十分钟。铃声响起时，她拉开冷柜，用指背压了压面团，又碰了碰黄油，随即把门重新关上。七分钟后，她才把那一盘端出来；手机屏幕还停在“00:00”。"
+      "罗茵换到新面包房的第一天，要在开门前做出两盘起酥点心。她照旧把包好黄油的面团冷藏二十分钟，可第一盘进炉后，黄油从边缘渗到烤盘上，薄层也没有像往常那样分开。",
+      "她回来准备第二盘，挽起袖子。手臂一靠近长台，就觉出烤炉的热气。在旧店，擀面台设在凉快的准备间，面团放进冷柜前摸起来就比今天硬挺。",
+      "同一批面团还剩下第二份。冷藏二十分钟后，罗茵把托盘从冷柜中层拉到门边，轻轻抬起面团的一角。外面的面团已经变凉，边缘露出的黄油却仍会随着手指挤动，留下一道柔软的鼓痕。",
+      "她没有把托盘放回工作台，而是重新推到冷柜中层，关上柜门。开门营业时，展示架最上面因此空了一格。又等了一阵，她再次把托盘拉到门边：这回面团弯起时，里面的黄油跟着一起弯，没有从边缘滑动，也没有硬得顶出裂纹。",
+      "第二盘出炉，罗茵掰开一只点心。里头的薄层分开了。店员伸手把空格里的价签扶正，她把还温热的点心一只只排进去。",
+      "第二天，计时器又在二十分钟时响起。罗茵关掉铃声，打开冷柜，把托盘拉到门边看了看；黄油仍会在边缘滑动，她便把托盘推回中层，再次关上柜门。"
     ],
     "conceptName": "Transfer of Learning",
     "conceptNameZh": "学习迁移",
     "explanationParagraphs": [
-      "Transfer of learning means using knowledge or skills gained in one situation in a different situation. Effective transfer is not the mechanical repetition of familiar steps. It requires identifying which underlying principles or relationships from earlier experience still hold, then adapting the action to cues in the new context. Differences in content, physical setting, time, and social context can all affect transfer distance, so near and far transfer should not be treated as one single, fixed effect.",
-      "Transfer is also not only about whether someone can immediately reproduce an old answer. A new situation may require the learner to identify available resources, notice what information is still missing, ask better questions, and keep learning and adapting through feedback. Looking at whether learners are prepared for future learning therefore broadens transfer beyond one-time reproduction of previous performance."
+      "At the old shop, twenty minutes usually left the butter and dough supple enough to bend together. Knowing which feel to look for in the new kitchen is transfer of learning. The leaky tray alone couldn’t tell Kate the cause. Feeling the second portion gave her a reason to chill it a little longer."
     ],
     "explanationParagraphsZh": [
-      "学习迁移指把一种情境中获得的知识或技能用于不同情境。有效迁移不是机械复现熟悉步骤，而是识别旧经验中仍成立的原理或关系，再依据新情境线索调整做法。内容、物理环境、时间、社会情境等方面的差异都会影响迁移距离，因此近迁移与远迁移不能被理解为单一、固定的效果。",
-      "迁移也不只看一个人能否立即复现旧答案。新的情境可能要求先识别可用资源、发现需要补充的信息、提出更好的问题，并利用反馈继续学习和适应。把学习者是否为后续学习做好准备纳入考察，可以看到迁移还包括在变化中继续学习，而不只是一次性复制既有表现。"
+      "在旧店，二十分钟后黄油和面团差不多一样软，擀开时能一起弯。罗茵把这个判断带到了新店，这就是学习迁移。看到第一盘漏油，她还不能断定原因；摸过第二份面团，她才有理由让它再冷藏一会儿。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -314,58 +294,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "This module helps readers distinguish between remembering a set of steps and carrying what is genuinely useful into a new situation. Lin Qiao does not abandon her previous experience. Instead, she reconsiders which part of that experience still holds and which part was only a reliable time signal under stable conditions, then uses feedback from the new environment to adjust what she does.",
-      "diagramTitle": "From Repeating Steps to Adapting to a New Context",
+      "intro": "Carry a judgment to a new setting and check it against the conditions there.",
+      "diagramTitle": "The timer stays, but the kitchen changes the judgment",
       "diagramSteps": [
-        "Old context",
-        "Extract the principle",
-        "Identify new conditions",
-        "Adapt the application",
-        "Use outcome feedback"
+        "Bring the old timing into the new kitchen",
+        "Notice what changed",
+        "Check for the familiar feel",
+        "Adapt to what the test shows",
+        "Check the actual state next time"
       ],
       "diagramStepNotes": [
-        "In the hotel's stable temperature and dedicated refrigerator, twenty minutes usually produced a state suitable for the next fold.",
-        "What needs to carry over is not the fixed number of minutes, but the relative state in which dough and butter can bend together without becoming too soft or leaking.",
-        "The warmer new shop, shared refrigerator, and frequent door opening mean that the same twenty minutes no longer reliably produce the old state.",
-        "Lin Qiao turns the timer into a reminder to inspect, checking dough and butter first before deciding whether to keep chilling or start rolling.",
-        "Losses from the earlier batch reveal the risk, while the adjusted small tray and later croissants provide new feedback."
+        "She still chills the dough for twenty minutes. The first tray leaks butter and the layers do not separate.",
+        "The new worktop is near the oven, and the dough starts out softer.",
+        "The outside is cool, but the butter at the edge still shifts when pressed.",
+        "She returns the tray to the fridge until the dough and butter bend together.",
+        "The second tray has layers. The next day, the alarm still prompts an inspection."
       ],
       "mapping": [
-        "The “twenty-minute” timer → a reliable surface cue in the old environment, but not a rule that remains valid across all contexts.",
-        "An eighteen-degree laminating room versus a twenty-six-degree new shop, and a dedicated refrigerator versus a shared one → contextual differences change the relationship between the old procedure and its result.",
-        "Pressing the dough and butter side by side → a shift from copying a timed step to judging the relative state the two materials need to reach.",
-        "Using the timer only as a reminder while making the actual chilling time longer or shorter → adapting the old method to new conditions rather than discarding prior experience altogether.",
-        "Thirty-six discarded croissants and the restored layers in the adjusted small tray → outcome feedback used to test and continue refining the new judgment."
+        "Notice what changed → The new worktop is near the oven, and the dough starts out softer.",
+        "Adapt to what the test shows → She returns the tray to the fridge until the dough and butter bend together."
       ],
-      "boundary": "Transfer has something to build on only when the new task shares some structure with the old one. In near transfer, where content and context differ less, old cues are more likely to remain useful. In far transfer, or when transfer distance is greater, surface similarities may mislead, so learners need to extract principles, identify resources, ask questions, and experiment more actively. Transfer is not automatic, and one success or failure should not be generalized to every situation.",
-      "reflection": "Which fixed step I rely on now is actually only a proxy signal from an old environment? In a new context, what should I observe first?"
+      "boundary": "The first tray alone cannot identify the cause of the leak. The useful knowledge is how to recognise readiness. Twenty minutes came from the old setting.",
+      "reflection": "You move a plant to a sunnier window. What part of your old three-day watering routine is worth transferring?"
     },
     "moduleZh": {
-      "intro": "这个模块帮助读者区分“记住一套步骤”和“把真正有用的东西带到新情境”。林乔没有抛弃旧经验，而是重新判断旧经验里什么仍然成立、什么只是稳定环境下可靠的时间信号，再用新环境的反馈修正做法。",
-      "diagramTitle": "从照搬步骤到适应新情境",
+      "intro": "把学到的判断带到新环境，再用现在的条件检验它。",
+      "diagramTitle": "铃照响，判断跟着厨房变",
       "diagramSteps": [
-        "旧情境",
-        "抽取原理",
-        "识别新条件",
-        "调整应用",
-        "结果反馈"
+        "旧时间带到新厨房",
+        "留意不同的条件",
+        "按熟悉的手感检查",
+        "按结果改做法",
+        "下一次仍看实际状态"
       ],
       "diagramStepNotes": [
-        "在酒店的稳定温度和专用冷柜中，二十分钟通常能带来适合继续折叠的状态。",
-        "真正需要保留的不是固定分钟数，而是让面团与黄油达到能够一起弯曲、又不过软渗油的相对状态。",
-        "新店升温、冷柜混放且频繁开门，使同样二十分钟不再稳定地产生原来的状态。",
-        "林乔把计时器改成提醒工具，先检查面团和黄油，再决定继续冷藏还是开始擀制。",
-        "旧批次的损失暴露风险，调整后的第一小盘和后续成品则提供了新的反馈。"
+        "罗茵仍冷藏二十分钟。第一盘却漏了油，薄层没有分开。",
+        "新台面挨着烤炉，进冷柜前的面团比旧店软。",
+        "二十分钟后外层变凉，边缘的黄油却仍会被挤动。",
+        "她把托盘推回冷柜，等黄油和面团能一起弯再用。",
+        "第二盘出了层次。次日铃响，她也先检查再决定。"
       ],
       "mapping": [
-        "“二十分钟”计时器 → 旧环境中可靠的表面线索，但不是跨情境都成立的规则。",
-        "十八度折叠间与二十六度新店、专用冷柜与混用冷柜 → 情境差异改变了原做法与结果之间的关系。",
-        "并排按压面团和黄油 → 从复制时间步骤转向判断两者应达到的相对状态。",
-        "计时器只提醒检查、实际冷藏可延长或缩短 → 根据新条件调整原有做法，而不是完全丢弃旧经验。",
-        "三十六只报废与调整后小盘重新起层 → 结果反馈用来检验并继续修正判断。"
+        "留意不同的条件 → 新台面挨着烤炉，进冷柜前的面团比旧店软。",
+        "按结果改做法 → 她把托盘推回冷柜，等黄油和面团能一起弯再用。"
       ],
-      "boundary": "当新任务与旧任务共享一定结构时，迁移才有可利用的基础。近迁移中，内容和情境差异较小，旧线索往往更容易继续有效；远迁移或迁移距离较大时，表面相似可能误导，需要更主动地抽取原理、识别资源、提问和试验。迁移并非必然发生，也不能把一次成功或失败直接推广到所有场景。",
-      "reflection": "我现在坚持的哪个固定步骤，其实只是旧环境中的代理信号？换到新情境，我该先观察什么？"
+      "boundary": "第一盘的结果本身无法验证漏油的唯一原因。可带走的是检验手感和适应条件的判断，二十分钟属于旧环境下的经验。",
+      "reflection": "把一盆植物搬到窗边后，原来每三天浇一次的经验里，哪一部分值得带过去？"
     },
     "references": [
       {
@@ -388,10 +362,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "At six on Saturday morning, the lights were already on in the new bakery on the corner. Lin Qiao had to deliver ninety croissants by eight for the café next door to serve at its opening breakfast. She had spent three years working in a hotel pastry kitchen. The laminating room there stayed at eighteen degrees, the refrigerator held only dough and butter, and after each fold the dough rested for twenty minutes; when it came out, dough and butter were usually soft enough to bend together without leaking. She had followed that rhythm hundreds of times. The first round in the new shop went smoothly too. When the timer rang, the edges of the dough were neat and the butter had not broken through.\n\nAfter half past six, the ovens began warming the room, deliveries started coming through the front door, and cream, milk, and fruit were added to the refrigerator. After the second twenty-minute rest, the dough felt a little softer than it had at the hotel, but it still rolled out cleanly, and a small trimmed piece puffed into visible layers in the test oven. With more than an hour left before delivery, the owner went out front to arrange the cups, and Lin Qiao continued with the familiar rhythm for the third round. At that point, there was no clear reason to disrupt the whole batch because of one uncertain difference in feel.\n\nWhen the timer rang for the third time, she opened the refrigerator but did not take the dough out at once. The edge of the paper around the butter had softened. She pressed the dough with the back of a finger, then the butter sheet: one still had some resistance, while the other yielded quickly. She set them side by side on the counter for five minutes, and the difference became clearer. The wall thermometer read twenty-six degrees, and the refrigerator door had been opened several times for milk. Lin Qiao reset the phone for twenty minutes, but did not press start. She pushed this batch back into the refrigerator and decided that from then on she would first check whether dough and butter could bend with similar firmness without becoming soft, and only then decide when to roll.\n\nMeanwhile, the earlier batch at the other end of the counter had already been shaped and placed in the proofing cabinet. Fifteen minutes later, the tips of several pieces began to sag, and butter seeped from the lower edges, gathering in bright circles on the trays. In the end, thirty-six could not be delivered. The café staff arrived at the door pushing an empty insulated box, and Lin Qiao could only send over part of the acceptable batch, promise the rest forty minutes late, and waive part of the charge. The owner moved the order clip marked “90” from the doorway to the till, but did not urge her to rush the remaining dough through in the old way.\n\nLin Qiao divided the remaining dough into smaller portions, used ice water for the next mix, and chilled the butter sheets in advance. From then on, after each rest she snapped off a small corner, felt the resistance of the dough, and lightly pressed the butter: if they were too firm, she waited longer; if they began softening too quickly, she took them out sooner. The timer now only reminded her to check; it no longer made the decision for her. When the first small tray came out of the oven, there were no rings of butter around the edges, and when she cut one open, the layers had lifted into separate pockets. She continued the same way. It was slower, but she did not lose another whole tray.\n\nAt 8:47, the last insulated box reached the café next door. Early the next morning, Lin Qiao set her phone for twenty minutes again. When the alarm sounded, she opened the refrigerator, pressed the dough with the back of a finger, touched the butter, and closed the door again. Seven minutes later, she finally took the tray out. The phone screen was still showing “00:00”.",
-    "storyBodyZh": "周六早上六点，街角新开的面包房已经亮灯。林乔要在八点前交出九十只羊角包，供隔壁咖啡馆做开业早餐。她在酒店西点房做了三年：折叠间常年十八度，冷柜只放面团和黄油，折好后冷藏二十分钟，出柜时两样东西通常都能一起弯、又不会渗油。这个节奏她做过上百次。新店第一轮也很顺，计时器一响，面团边角齐整，黄油没有破。\n\n六点半以后，烤箱陆续升温，前门开始进货，冷柜里多了奶油、牛奶和水果。第二轮二十分钟后，面团比酒店里软一点，但擀开仍然干净，一块切下来的边角料进小烤箱后也鼓出了层次。离交货还有一个多小时，老板去前厅摆杯子，林乔继续按原来的节奏做第三轮；眼下没有理由为了一个不确定的手感打乱整批进度。\n\n第三次铃声响时，她拉开冷柜，却没有马上把面团端走。包黄油的纸边已经发软，她用指背压了压面团，又压了压黄油片：一个还带着韧劲，一个却很快陷下去。她把两样东西并排放了五分钟，差别更明显。墙上的温度计指着二十六度，冷柜门又因取牛奶开合了几次。林乔把手机重新设到二十分钟，却没有按开始；她先把这一批推回冷柜，决定以后先看两者能不能以相近的软硬一起弯，再决定什么时候擀。\n\n这时，案台另一端那批较早开始、已经整形好的生坯进了醒发箱。十五分钟后，几只尖角开始塌，黄油从底边渗出来，在烤盘上聚成亮圈。三十六只最后没能交货，咖啡馆的人推着空保温箱等在门口，林乔只能先送出合格的一部分，并答应晚四十分钟补齐，还免掉了一部分货款。老板把写着“90”的订单夹从门口移到收银台，没有催她把剩下的面团照旧赶完。\n\n林乔把剩下的面团分成小份，用冰水和下一盆，黄油片提前冷好。之后每次冷藏，她都先掰一小角，摸面团的韧劲，再轻压黄油：太硬就多等，开始发软就提前收回；计时器只负责提醒她去看，不再替她决定。第一小盘出炉时，底边没有油圈，切开后能看见层层撑起的空隙。她照这个办法继续，速度慢了些，却没有再出现整盘报废。\n\n八点四十七分，最后一个保温箱送到隔壁。第二天清晨，林乔又把手机设成二十分钟。铃声响起时，她拉开冷柜，用指背压了压面团，又碰了碰黄油，随即把门重新关上。七分钟后，她才把那一盘端出来；手机屏幕还停在“00:00”。",
-    "explanation": "Transfer of learning means using knowledge or skills gained in one situation in a different situation. Effective transfer is not the mechanical repetition of familiar steps. It requires identifying which underlying principles or relationships from earlier experience still hold, then adapting the action to cues in the new context. Differences in content, physical setting, time, and social context can all affect transfer distance, so near and far transfer should not be treated as one single, fixed effect.\n\nTransfer is also not only about whether someone can immediately reproduce an old answer. A new situation may require the learner to identify available resources, notice what information is still missing, ask better questions, and keep learning and adapting through feedback. Looking at whether learners are prepared for future learning therefore broadens transfer beyond one-time reproduction of previous performance.",
-    "explanationZh": "学习迁移指把一种情境中获得的知识或技能用于不同情境。有效迁移不是机械复现熟悉步骤，而是识别旧经验中仍成立的原理或关系，再依据新情境线索调整做法。内容、物理环境、时间、社会情境等方面的差异都会影响迁移距离，因此近迁移与远迁移不能被理解为单一、固定的效果。\n\n迁移也不只看一个人能否立即复现旧答案。新的情境可能要求先识别可用资源、发现需要补充的信息、提出更好的问题，并利用反馈继续学习和适应。把学习者是否为后续学习做好准备纳入考察，可以看到迁移还包括在变化中继续学习，而不只是一次性复制既有表现。"
+    "storyBody": "On Kate’s first day at a new bakery, she needed to prepare two trays of laminated pastries before opening time. As usual, she chilled the dough wrapped around the butter for twenty minutes. Once the first tray went into the oven, however, butter leaked from the edges onto the baking tray, and the thin layers did not separate as they normally did.\n\nBack at the bench for the second tray, Kate pushed up her sleeves. She could feel the heat of the oven on her bare arms. At her old bakery the rolling bench stood in a cool prep room. The dough had felt firmer there even before she put it in the fridge.\n\nA second portion from the same batch remained. After twenty minutes of chilling, Kate pulled its tray partway out from the middle shelf of the fridge. She gently lifted one corner of the dough. The outside had cooled, but the butter visible at the edge still shifted beneath her finger and left a soft bulge.\n\nShe did not return the tray to the workbench. She pushed it back onto the middle shelf of the fridge and closed the door. When the bakery opened, the top display shelf remained empty because of the delay. After waiting longer, Kate pulled the tray to the cabinet door again. This time, the dough and the butter inside bent together. The butter neither slid towards the edge nor felt so hard that it forced cracks into the dough.\n\nWhen the second tray came out, Kate broke a pastry in half. The thin layers had opened up. The shop assistant straightened the price card in the empty space and Kate lined up the warm pastries behind it.\n\nThe next day, the timer rang again after twenty minutes. Kate silenced it, opened the fridge and pulled the tray towards the door to examine it. The butter was still shifting at the edge, so she pushed the tray back onto the middle shelf and closed the door again.",
+    "storyBodyZh": "罗茵换到新面包房的第一天，要在开门前做出两盘起酥点心。她照旧把包好黄油的面团冷藏二十分钟，可第一盘进炉后，黄油从边缘渗到烤盘上，薄层也没有像往常那样分开。\n\n她回来准备第二盘，挽起袖子。手臂一靠近长台，就觉出烤炉的热气。在旧店，擀面台设在凉快的准备间，面团放进冷柜前摸起来就比今天硬挺。\n\n同一批面团还剩下第二份。冷藏二十分钟后，罗茵把托盘从冷柜中层拉到门边，轻轻抬起面团的一角。外面的面团已经变凉，边缘露出的黄油却仍会随着手指挤动，留下一道柔软的鼓痕。\n\n她没有把托盘放回工作台，而是重新推到冷柜中层，关上柜门。开门营业时，展示架最上面因此空了一格。又等了一阵，她再次把托盘拉到门边：这回面团弯起时，里面的黄油跟着一起弯，没有从边缘滑动，也没有硬得顶出裂纹。\n\n第二盘出炉，罗茵掰开一只点心。里头的薄层分开了。店员伸手把空格里的价签扶正，她把还温热的点心一只只排进去。\n\n第二天，计时器又在二十分钟时响起。罗茵关掉铃声，打开冷柜，把托盘拉到门边看了看；黄油仍会在边缘滑动，她便把托盘推回中层，再次关上柜门。",
+    "explanation": "At the old shop, twenty minutes usually left the butter and dough supple enough to bend together. Knowing which feel to look for in the new kitchen is transfer of learning. The leaky tray alone couldn’t tell Kate the cause. Feeling the second portion gave her a reason to chill it a little longer.",
+    "explanationZh": "在旧店，二十分钟后黄油和面团差不多一样软，擀开时能一起弯。罗茵把这个判断带到了新店，这就是学习迁移。看到第一盘漏油，她还不能断定原因；摸过第二份面团，她才有理由让它再冷藏一会儿。"
   },
   {
     "id": "0021-orthographic-mapping",
@@ -400,33 +374,41 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0021",
     "fieldTitle": "Literacy and numeracy",
     "fieldTitleZh": "读写与计算能力",
-    "title": "The Silhouette Book Bound in Blue Thread",
-    "titleZh": "蓝线捆住的剪影本",
-    "summary": "A flower-delivery apprentice who recognizes addresses quickly by the overall shape of whole words finds that the method does not transfer once the business routinely includes handwriting from many different people, and begins linking letters and sounds to meanings he already knows.",
-    "summaryZh": "一名靠整词外形快速认地址的送花学徒，在业务固定包含多种手写订单后发现这种方法无法迁移，转而把字母、声音与已知词义连接起来。",
+    "title": "The Sign Outside the Bakery",
+    "titleZh": "面包店门口那块纸板",
+    "summary": "Anna knows CASH on a machine. At the bakery she mistakes a handwritten sign and only finds out at the till.",
+    "summaryZh": "安岚认识取款机上的 CASH，却把面包店门口的手写小牌看成了另一回事。",
     "storyParagraphs": [
-      "The flower shop in the north of the city was entering wedding season, and Alo wanted to win a permanent delivery position for the winter. The owner’s condition was practical: for one month, no order could arrive late because Alo had misread an address. Alo spoke the local language and had heard most of the street names on his regular routes, but he had been learning its alphabet for less than half a year. To keep up with the work, he memorized common street names by their overall outlines: one looked like two pointed roofs, another ended in a long tail. He drew these “silhouettes” in a small notebook and tied it shut with blue thread. The shop’s printed labels used a fixed typeface, and he could often recognize them at a glance, much faster than sounding out each word.",
-      "For the first two weeks, the method genuinely worked. The signs downtown looked much like the shop’s labels, and Alo delivered quickly and accurately; soon even the urgent afternoon orders were being given to him. At the end of the month, the shop signed long-term contracts with four wedding venues. Each venue would write last-minute additions directly on cards and send them with different reception staff. This was not an exception but part of the new contract. On the first day, the handwriting on several cards still resembled print closely enough that Alo needed to add only two or three new silhouettes to his notebook and finished on time as usual. He tightened the blue thread by another notch.",
-      "On the third day, one card carried the name “Melo Lane,” a street Alo knew well by ear. The writer’s letters were thin and joined together, so the overall outline looked more like “Merlin Road” in his notebook. Alo chose the latter by shape, went two blocks out of his way, and arrived with the bouquet after the couple had already entered. The flower shop refunded the delivery fee. Back at the shop, Alo did not blame the handwriting. Instead, he found two other cards from that day that also said “Melo Lane.” Three people had written the same name, yet the three overall shapes barely resembled one another. Alo copied all three silhouettes into the notebook, and a single page was crowded at once.",
-      "That afternoon another unfamiliar handwritten order arrived. A second apprentice had never seen this customer’s handwriting, yet he pointed to several letters in the word, quietly joined their familiar sounds, and soon pronounced a street name Alo knew. Alo looked at the same card again. The paper had not become clearer, nor had the street become more familiar; only the lines he had treated as one solid shape now began to separate into internal positions. He stopped the pen he had been about to use for a fourth silhouette, broke the street name into the sounds he heard, and marked the corresponding letters beneath them one by one. The blue thread still held the old notebook together, but for the first time that page gained no new outline around a whole word.",
-      "Over the next few weeks, he read the same set of street names in different forms: the shop’s print, the joined handwriting of the four venues, and hurried notes from customers. With a familiar spoken word, he first listened for the sounds inside it, then looked for the corresponding letters; with a new word, he decoded it gradually from the parts he could identify. At first he slowed down noticeably, and several of the most urgent deliveries were assigned to someone else, costing him some commission. But after the same word had been read accurately a few times in different handwriting, Alo no longer needed to draw a new picture for every version. Some street names began to call up their familiar pronunciation and location as soon as they appeared.",
-      "The test for the permanent winter position was an order filled out on the spot by a customer whose handwriting Alo had never seen, and the address included a new street he had never delivered to. He read the opening sound first, joined the later letters to it, confirmed the district, and set out; he returned without asking anyone for help. Alo took the old silhouette notebook from his pocket and untied the blue thread. The “two pointed roofs” on the first page were still there. He did not tear them out. He only added small notes for letters and sounds beside them, then moved the blue thread from around the whole notebook to that page, where it served as a bookmark."
+      "Anna held her card up to the reader. The cashier pointed back towards the door.",
+      "“Cash only.”",
+      "She understood the words as soon as she heard them. On the way in she’d caught the first two letters, ca, and assumed the sign said card.",
+      "She knew the word CASH from the screen at the cash machine. She could recognize those four block letters straight away. On the bakery sign the letters were small and handwritten, with the last two squeezed together. She’d glanced at the sign and joined the queue without sounding out the word.",
+      "The cash machine was two blocks away. By the time she’d paid for the bread and reached the bus stop, the six-thirty had gone. She opened the paper bag on the bench and tore off a piece while it was still warm.",
+      "In English class the next day, Anna asked why she could read a word one way but couldn’t recognize it when somebody wrote it differently. Her teacher wrote CASH and cash on a sheet of paper and asked her to say the word she already knew, slowly.",
+      "As Anna made the first sound, the teacher tapped the c. Anna stretched out the vowel she knew from the spoken word. The teacher moved her finger to the a. At the end, Anna let out a little breath, like she was asking someone to be quiet. The teacher drew one circle around sh.",
+      "Anna tried the lowercase word. Her finger reached sh, and she joined the three sounds. That was the word the cashier had said.",
+      "Over the next few days she came across cash in a café and a supermarket. She still stopped to sound it out. On Friday she saw a handwritten sign at the night market. It said “cash only.” Before she thought to point to the letters, the word was already on her lips.",
+      "She felt in her pocket, went past the queue and chose a stall with a card logo by the till. This time, dinner was in her hands as the six-thirty bus pulled in."
     ],
     "storyParagraphsZh": [
-      "城北花店进入婚礼旺季，阿洛想争到冬季的固定送货位。老板给他的条件很实际：一个月内，订单上的地址不能因为认错字而迟到。阿洛会说当地话，常跑的街名也大多听过，只是学习这套字母还不到半年。为了跟上工作，他把常见街名记成整体轮廓：有的像两座尖屋顶，有的末尾拖着长尾。他把这些“剪影”画进一本小册子，用蓝线捆住。店里的打印标签字体固定，他常常一眼就能认出，比逐字拼读快得多。",
-      "前两周，这套办法确实有效。市中心的路牌和店内标签样式接近，阿洛送得又快又准，午后的急单也开始交给他。月底花店接下四家婚礼场地的长期合作，场地方会把临时加单直接写在卡片上，由不同接待员随车送来；这不是例外，而是新合同的一部分。第一天的几张字迹还算接近印刷体，阿洛只需在剪影本里补两三个新轮廓，照样按时完成。他于是把蓝线又勒紧了一格。",
-      "第三天，一张卡片写着阿洛口头上很熟的“梅洛巷”。写单人的字母细长连在一起，整体轮廓和他本里的“梅林路”更像。阿洛按外形选了后者，多绕了两个街区，捧花送到时新人已经进场，花店退掉了配送费。回店后，他没有把责任推给笔迹，而是找到当天另外两张同样写着“梅洛巷”的卡片：三个人写的是同一个名字，三个整体形状却几乎不像。阿洛把三幅剪影都描进本子，一页立刻挤满。",
-      "下午又来一张陌生手写单。另一名学徒没见过这位客人的笔迹，却用手指点着词里的几个字母，低声把常见声音接起来，很快念出了阿洛认识的街名。阿洛拿过同一张卡片再看，纸没有变清楚，街道也没有变熟；只是那些原本被他当成一整团的线条，开始能分出内部位置。他停下准备画第四幅剪影的笔，把街名按听到的声音拆开，在下面逐个标出相应字母。蓝线仍捆着旧本，但那一页第一次没有新增整词外框。",
-      "接下来几周，他把同一批街名换着读：店内印刷体、四家场地的连笔、顾客匆忙写的便签。遇到熟悉的口语词，他先听清内部声音，再去找对应字母；遇到新词，就从能确定的部分逐步解码。最初明显慢下来，几单最急的配送被分给别人，他少拿了一些提成。但同一个词在不同笔迹里被准确读过几次后，阿洛不再需要为每一种写法新画一张图，有些街名甚至一出现就能连到原来的读音和地点。",
-      "冬季固定岗的测试是一张现场填写的订单，字迹来自阿洛从未见过的客人，地址里还有一条他没送过的新街名。他先读出开头的声音，再把后面的字母接上，确认路区后出门；回来时没有问过任何人。阿洛从口袋里掏出旧剪影本，解开蓝线。最上面那幅“两座屋顶”还在，他没有撕掉，只在旁边留下字母和声音的小记号，再把蓝线从整本外面绕到那一页做了书签。"
+      "安岚把银行卡伸到收银机前，店员却指了指门口的纸板。",
+      "“Cash only.”",
+      "她听得懂。只收现金。刚才进门时，她看见那一行开头的 ca，还以为写的是 card。",
+      "她在取款机上认得大写的 CASH。那几个方方正正的字母一出现，她就知道是现金。面包店的牌子却是手写的小字，最后两个字母挤在一起。她扫了一眼就去排队，没把那个词念出来。",
+      "取款机在两个街口外。等她买好面包走到车站，六点半那班车已经走了。她在长椅上拆开纸袋，趁面包还热，先掰了一块。",
+      "第二天上英语课，安岚问老师，为什么一个词换了个写法，自己就认不出了。老师把 CASH 和 cash 写在纸上，请她慢慢说一遍自己早就会说的那个词。",
+      "她刚发出开头的声音，老师就点了点 c。安岚把熟词中间的元音拖长了些，老师的手指移到 a。最后安岚把气轻轻送出去，像是叫屋里的人小声点。老师把 sh 圈在一起。",
+      "安岚照着小写的那一行再来一遍。手指走到 sh，她把三个声音接起来。是收银员昨天说的那个词。",
+      "接下来几天，她在咖啡店和超市里碰到 cash，还是会停下来慢慢念。到周五，她在夜市看见摊主写的小牌子，上面也是“cash only”。等她想起该用手指点字母时，那个词已经在嘴边了。",
+      "她摸摸口袋，从排队的人身后走过去，挑了一家收银台旁亮着刷卡标志的摊子。这回，拿到晚饭时，六点半那班车刚进站。"
     ],
     "conceptName": "Orthographic mapping",
     "conceptNameZh": "正字法映射",
     "explanationParagraphs": [
-      "Orthographic mapping is the process by which a written word becomes stably linked in memory with its pronunciation and meaning. In alphabetic writing, readers use phonological awareness and letter-sound correspondences to decode words, and repeated accurate reading gradually supports automatic recognition. With practice, familiar words can then be recognized quickly. This differs from memorizing each whole word as one fixed visual picture."
+      "Anna already knew how cash sounded and what it meant. She learned to connect its three sounds to c, a and sh. Once a spelling becomes linked to its sounds and meaning in memory, a word she has practised can be quicker to recognize. Hard-to-read handwriting or a new word may still take time."
     ],
     "explanationParagraphsZh": [
-      "正字法映射是书面词形与词语的发音、意义在记忆中建立稳定联系的过程。在字母文字中，读者依靠语音意识和字母—声音对应完成解码，并在反复准确识读后逐渐自动化，熟练后才能快速认词。它不同于把每个整词当成一幅固定图画死记。"
+      "对安岚来说，cash 的读音和意思早就是熟的。她学的是把听到的三个声音和纸上的 c、a、sh 对起来。拼写、声音和意义在记忆里连上以后，遇见练过的词就能认得更快。碰到难辨的笔迹或没见过的词，她仍然可能需要慢慢读。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -437,58 +419,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "In alphabetic writing, rapid word recognition does not come from permanently memorizing each word as a picture, but from forming stable links among its internal spelling, sounds, and existing meaning.",
-      "diagramTitle": "From Whole-Word Shape to Transferable Word Memory",
+      "intro": "Fast recognition of a familiar word grows out of linking its spelling to its sounds and meaning.",
+      "diagramTitle": "From recognising the first letters to mapping spelling and sound",
       "diagramSteps": [
-        "See a written word that needs to be read",
-        "Identify the letters and speech-sound units within it",
-        "Connect spelling, pronunciation, and an existing word meaning",
-        "Read the word accurately across different writing styles",
-        "Let familiar words gradually become fast and automatic to recognize"
+        "The first two letters give the wrong clue",
+        "Start with a spoken word she knows",
+        "Connect the three sounds to the spelling",
+        "Blend the sounds and meet the word again",
+        "Recognise the familiar word more quickly"
       ],
       "diagramStepNotes": [
-        "Start with a real word that needs to be understood or spoken.",
-        "The key cues lie in internal correspondences, not only in the overall outline.",
-        "Existing spoken vocabulary allows the decoded sounds to connect with meaning.",
-        "Each accurate decoding strengthens a stable memory for the same word rather than storing a separate picture for every new typeface or handwriting style.",
-        "Once recognition becomes automatic, more attention can go to the address, sentence meaning, and real task."
+        "Anna catches ca and mistakes handwritten cash for card.",
+        "Hearing cash from the cashier, Anna knows what it means.",
+        "As she says the word, the teacher points to c, a and circles sh together.",
+        "She reads the lowercase word and sounds it out as she sees it elsewhere.",
+        "At the night market the word comes to her before she points to the letters."
       ],
       "mapping": [
-        "The silhouette method is fast with fixed printed labels → Whole-word images can temporarily work in a stable environment",
-        "The same street name appears in three handwritten shapes → Overall outline does not transfer reliably",
-        "A coworker reads the same unfamiliar handwriting through letter sounds → Usable information is still present in the internal correspondences",
-        "Alo repeatedly decodes across different writing styles → Spelling, pronunciation, and location become increasingly linked",
-        "The blue thread changes from binding the whole book to marking one page → The old visual strategy is not erased, but it no longer carries the main burden of word recognition"
+        "Start with a spoken word she knows → Hearing cash from the cashier, Anna knows what it means.",
+        "Blend the sounds and meet the word again → She reads the lowercase word and sounds it out as she sees it elsewhere."
       ],
-      "boundary": "This account concerns orthographic mapping in alphabetic writing and should not be used to assume that every writing system is learned in exactly the same way. Skilled reading also depends on more than one mechanism; vocabulary, language comprehension, and context matter as well. Overall visual features can support recognition, but they cannot replace stable internal letter-sound connections.",
-      "reflection": "Why, by the time Alo drew a third silhouette for the same street, was the problem no longer simply “one more card is missing”?"
+      "boundary": "This is one familiar spoken word becoming linked to its spelling and meaning. New words and hard-to-read handwriting can still take time.",
+      "reflection": "A child can say ship but cannot yet recognise it in print. Which sounds and letters would you help them match?"
     },
     "moduleZh": {
-      "intro": "在字母文字中，快速认词并不是把每个词永久记成一幅图，而是把内部字形、声音和已有意义建立稳定联系。",
-      "diagramTitle": "从整词外形到可迁移的词形记忆",
+      "intro": "熟词认得快，靠的是把拼写与已知的声音和意思接起来。",
+      "diagramTitle": "从认字头到把拼写和声音连起来",
       "diagramSteps": [
-        "看见需要识读的书面词",
-        "辨认内部字母与语音单位",
-        "把拼写、读音和已有词义连接",
-        "在不同书写样式中反复准确识读",
-        "熟悉词逐渐实现快速自动识别"
+        "开头两个字母给错了线索",
+        "声音和意思已经熟悉",
+        "把三个声音对上拼写",
+        "自己连读，再多次遇见同一个词",
+        "熟词认得更快"
       ],
       "diagramStepNotes": [
-        "先有一个需要读懂或说出的真实词。",
-        "关键线索位于词的内部对应关系，而不只是整体轮廓。",
-        "已有口语词汇让解码出的声音能够接上意义。",
-        "每次准确解码都巩固同一词的稳定记忆，而不是为新字体另存一幅图。",
-        "自动化后，注意力可以更多用于地址、句意和实际任务。"
+        "安岚扫见 ca，把写着 cash 的小牌读成了 card。",
+        "她听到收银员说 cash，就知道对方要现金。",
+        "老师随她发音点 c、a，再把两个字母 sh 圈在一起。",
+        "她从小写拼写接起三个声音，后来在别处遇见仍会慢慢念。",
+        "夜市上不用指着字母，那个词已经到了嘴边。"
       ],
       "mapping": [
-        "固定打印标签下剪影法很快 → 整词图像在稳定环境中可以暂时奏效",
-        "同一街名出现三种手写形状 → 整体轮廓无法稳定迁移",
-        "同事从同一张陌生笔迹中按字母读音识读 → 可用信息仍存在于内部对应关系",
-        "阿洛跨多种字体反复解码 → 拼写、读音与地点逐渐绑定",
-        "蓝线从捆整本改作书签 → 旧的图像策略没有被抹掉，但不再承担主要识读功能"
+        "声音和意思已经熟悉 → 她听到收银员说 cash，就知道对方要现金。",
+        "自己连读，再多次遇见同一个词 → 她从小写拼写接起三个声音，后来在别处遇见仍会慢慢念。"
       ],
-      "boundary": "这里讨论的是字母文字中的正字法映射，不能简单推断所有书写系统都以完全相同方式学习。熟练阅读也不只依靠一种机制；词汇、语言理解和语境同样重要。整体视觉特征可以辅助识别，但不能替代稳定的内部字形—声音联系。",
-      "reflection": "为什么阿洛为同一条街画到第三幅剪影时，问题已经不再是“还差一张卡片”？"
+      "boundary": "故事说明一个熟词怎样建立拼写、声音与意义的联系。手写难辨或换了生词时，仍可能需要仔细辨读。",
+      "reflection": "一个孩子会说 ship，却认不出纸上的 ship。你会请他对上哪几个声音和拼写？"
     },
     "referencesZh": [
       {
@@ -531,10 +507,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "The flower shop in the north of the city was entering wedding season, and Alo wanted to win a permanent delivery position for the winter. The owner’s condition was practical: for one month, no order could arrive late because Alo had misread an address. Alo spoke the local language and had heard most of the street names on his regular routes, but he had been learning its alphabet for less than half a year. To keep up with the work, he memorized common street names by their overall outlines: one looked like two pointed roofs, another ended in a long tail. He drew these “silhouettes” in a small notebook and tied it shut with blue thread. The shop’s printed labels used a fixed typeface, and he could often recognize them at a glance, much faster than sounding out each word.\n\nFor the first two weeks, the method genuinely worked. The signs downtown looked much like the shop’s labels, and Alo delivered quickly and accurately; soon even the urgent afternoon orders were being given to him. At the end of the month, the shop signed long-term contracts with four wedding venues. Each venue would write last-minute additions directly on cards and send them with different reception staff. This was not an exception but part of the new contract. On the first day, the handwriting on several cards still resembled print closely enough that Alo needed to add only two or three new silhouettes to his notebook and finished on time as usual. He tightened the blue thread by another notch.\n\nOn the third day, one card carried the name “Melo Lane,” a street Alo knew well by ear. The writer’s letters were thin and joined together, so the overall outline looked more like “Merlin Road” in his notebook. Alo chose the latter by shape, went two blocks out of his way, and arrived with the bouquet after the couple had already entered. The flower shop refunded the delivery fee. Back at the shop, Alo did not blame the handwriting. Instead, he found two other cards from that day that also said “Melo Lane.” Three people had written the same name, yet the three overall shapes barely resembled one another. Alo copied all three silhouettes into the notebook, and a single page was crowded at once.\n\nThat afternoon another unfamiliar handwritten order arrived. A second apprentice had never seen this customer’s handwriting, yet he pointed to several letters in the word, quietly joined their familiar sounds, and soon pronounced a street name Alo knew. Alo looked at the same card again. The paper had not become clearer, nor had the street become more familiar; only the lines he had treated as one solid shape now began to separate into internal positions. He stopped the pen he had been about to use for a fourth silhouette, broke the street name into the sounds he heard, and marked the corresponding letters beneath them one by one. The blue thread still held the old notebook together, but for the first time that page gained no new outline around a whole word.\n\nOver the next few weeks, he read the same set of street names in different forms: the shop’s print, the joined handwriting of the four venues, and hurried notes from customers. With a familiar spoken word, he first listened for the sounds inside it, then looked for the corresponding letters; with a new word, he decoded it gradually from the parts he could identify. At first he slowed down noticeably, and several of the most urgent deliveries were assigned to someone else, costing him some commission. But after the same word had been read accurately a few times in different handwriting, Alo no longer needed to draw a new picture for every version. Some street names began to call up their familiar pronunciation and location as soon as they appeared.\n\nThe test for the permanent winter position was an order filled out on the spot by a customer whose handwriting Alo had never seen, and the address included a new street he had never delivered to. He read the opening sound first, joined the later letters to it, confirmed the district, and set out; he returned without asking anyone for help. Alo took the old silhouette notebook from his pocket and untied the blue thread. The “two pointed roofs” on the first page were still there. He did not tear them out. He only added small notes for letters and sounds beside them, then moved the blue thread from around the whole notebook to that page, where it served as a bookmark.",
-    "storyBodyZh": "城北花店进入婚礼旺季，阿洛想争到冬季的固定送货位。老板给他的条件很实际：一个月内，订单上的地址不能因为认错字而迟到。阿洛会说当地话，常跑的街名也大多听过，只是学习这套字母还不到半年。为了跟上工作，他把常见街名记成整体轮廓：有的像两座尖屋顶，有的末尾拖着长尾。他把这些“剪影”画进一本小册子，用蓝线捆住。店里的打印标签字体固定，他常常一眼就能认出，比逐字拼读快得多。\n\n前两周，这套办法确实有效。市中心的路牌和店内标签样式接近，阿洛送得又快又准，午后的急单也开始交给他。月底花店接下四家婚礼场地的长期合作，场地方会把临时加单直接写在卡片上，由不同接待员随车送来；这不是例外，而是新合同的一部分。第一天的几张字迹还算接近印刷体，阿洛只需在剪影本里补两三个新轮廓，照样按时完成。他于是把蓝线又勒紧了一格。\n\n第三天，一张卡片写着阿洛口头上很熟的“梅洛巷”。写单人的字母细长连在一起，整体轮廓和他本里的“梅林路”更像。阿洛按外形选了后者，多绕了两个街区，捧花送到时新人已经进场，花店退掉了配送费。回店后，他没有把责任推给笔迹，而是找到当天另外两张同样写着“梅洛巷”的卡片：三个人写的是同一个名字，三个整体形状却几乎不像。阿洛把三幅剪影都描进本子，一页立刻挤满。\n\n下午又来一张陌生手写单。另一名学徒没见过这位客人的笔迹，却用手指点着词里的几个字母，低声把常见声音接起来，很快念出了阿洛认识的街名。阿洛拿过同一张卡片再看，纸没有变清楚，街道也没有变熟；只是那些原本被他当成一整团的线条，开始能分出内部位置。他停下准备画第四幅剪影的笔，把街名按听到的声音拆开，在下面逐个标出相应字母。蓝线仍捆着旧本，但那一页第一次没有新增整词外框。\n\n接下来几周，他把同一批街名换着读：店内印刷体、四家场地的连笔、顾客匆忙写的便签。遇到熟悉的口语词，他先听清内部声音，再去找对应字母；遇到新词，就从能确定的部分逐步解码。最初明显慢下来，几单最急的配送被分给别人，他少拿了一些提成。但同一个词在不同笔迹里被准确读过几次后，阿洛不再需要为每一种写法新画一张图，有些街名甚至一出现就能连到原来的读音和地点。\n\n冬季固定岗的测试是一张现场填写的订单，字迹来自阿洛从未见过的客人，地址里还有一条他没送过的新街名。他先读出开头的声音，再把后面的字母接上，确认路区后出门；回来时没有问过任何人。阿洛从口袋里掏出旧剪影本，解开蓝线。最上面那幅“两座屋顶”还在，他没有撕掉，只在旁边留下字母和声音的小记号，再把蓝线从整本外面绕到那一页做了书签。",
-    "explanation": "Orthographic mapping is the process by which a written word becomes stably linked in memory with its pronunciation and meaning. In alphabetic writing, readers use phonological awareness and letter-sound correspondences to decode words, and repeated accurate reading gradually supports automatic recognition. With practice, familiar words can then be recognized quickly. This differs from memorizing each whole word as one fixed visual picture.",
-    "explanationZh": "正字法映射是书面词形与词语的发音、意义在记忆中建立稳定联系的过程。在字母文字中，读者依靠语音意识和字母—声音对应完成解码，并在反复准确识读后逐渐自动化，熟练后才能快速认词。它不同于把每个整词当成一幅固定图画死记。"
+    "storyBody": "Anna held her card up to the reader. The cashier pointed back towards the door.\n\n“Cash only.”\n\nShe understood the words as soon as she heard them. On the way in she’d caught the first two letters, ca, and assumed the sign said card.\n\nShe knew the word CASH from the screen at the cash machine. She could recognize those four block letters straight away. On the bakery sign the letters were small and handwritten, with the last two squeezed together. She’d glanced at the sign and joined the queue without sounding out the word.\n\nThe cash machine was two blocks away. By the time she’d paid for the bread and reached the bus stop, the six-thirty had gone. She opened the paper bag on the bench and tore off a piece while it was still warm.\n\nIn English class the next day, Anna asked why she could read a word one way but couldn’t recognize it when somebody wrote it differently. Her teacher wrote CASH and cash on a sheet of paper and asked her to say the word she already knew, slowly.\n\nAs Anna made the first sound, the teacher tapped the c. Anna stretched out the vowel she knew from the spoken word. The teacher moved her finger to the a. At the end, Anna let out a little breath, like she was asking someone to be quiet. The teacher drew one circle around sh.\n\nAnna tried the lowercase word. Her finger reached sh, and she joined the three sounds. That was the word the cashier had said.\n\nOver the next few days she came across cash in a café and a supermarket. She still stopped to sound it out. On Friday she saw a handwritten sign at the night market. It said “cash only.” Before she thought to point to the letters, the word was already on her lips.\n\nShe felt in her pocket, went past the queue and chose a stall with a card logo by the till. This time, dinner was in her hands as the six-thirty bus pulled in.",
+    "storyBodyZh": "安岚把银行卡伸到收银机前，店员却指了指门口的纸板。\n\n“Cash only.”\n\n她听得懂。只收现金。刚才进门时，她看见那一行开头的 ca，还以为写的是 card。\n\n她在取款机上认得大写的 CASH。那几个方方正正的字母一出现，她就知道是现金。面包店的牌子却是手写的小字，最后两个字母挤在一起。她扫了一眼就去排队，没把那个词念出来。\n\n取款机在两个街口外。等她买好面包走到车站，六点半那班车已经走了。她在长椅上拆开纸袋，趁面包还热，先掰了一块。\n\n第二天上英语课，安岚问老师，为什么一个词换了个写法，自己就认不出了。老师把 CASH 和 cash 写在纸上，请她慢慢说一遍自己早就会说的那个词。\n\n她刚发出开头的声音，老师就点了点 c。安岚把熟词中间的元音拖长了些，老师的手指移到 a。最后安岚把气轻轻送出去，像是叫屋里的人小声点。老师把 sh 圈在一起。\n\n安岚照着小写的那一行再来一遍。手指走到 sh，她把三个声音接起来。是收银员昨天说的那个词。\n\n接下来几天，她在咖啡店和超市里碰到 cash，还是会停下来慢慢念。到周五，她在夜市看见摊主写的小牌子，上面也是“cash only”。等她想起该用手指点字母时，那个词已经在嘴边了。\n\n她摸摸口袋，从排队的人身后走过去，挑了一家收银台旁亮着刷卡标志的摊子。这回，拿到晚饭时，六点半那班车刚进站。",
+    "explanation": "Anna already knew how cash sounded and what it meant. She learned to connect its three sounds to c, a and sh. Once a spelling becomes linked to its sounds and meaning in memory, a word she has practised can be quicker to recognize. Hard-to-read handwriting or a new word may still take time.",
+    "explanationZh": "对安岚来说，cash 的读音和意思早就是熟的。她学的是把听到的三个声音和纸上的 c、a、sh 对起来。拼写、声音和意义在记忆里连上以后，遇见练过的词就能认得更快。碰到难辨的笔迹或没见过的词，她仍然可能需要慢慢读。"
   },
   {
     "id": "0021-number-sense",
@@ -543,33 +519,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0021",
     "fieldTitle": "Literacy and numeracy",
     "fieldTitleZh": "读写与计算能力",
-    "title": "Twelve Black Squares",
-    "titleZh": "十二个黑格",
-    "summary": "As floodwater closes in on a granary, a porter first uses eighty and forty to define what is needed, then reorganizes loose sacks into checkable groups of five and ten so the boat can be loaded in time, with a final sack-by-sack count confirming the total.",
-    "summaryZh": "洪水逼近粮仓时，一名搬运工先用八十加四十确定目标，再把散袋重组为五与十的可复核单位，为及时装船提供判断，并由最终逐袋点数确认。",
+    "title": "Four More Rows",
+    "titleZh": "最后四排",
+    "summary": "The film has moved indoors, and 120 tickets are out. Dad loses count and Lena starts looking for strips of white tape.",
+    "summaryZh": "电影搬进室内，一百二十张票已经发了。爸爸数到一半被打断，小岚沿过道去数白胶带。",
     "storyParagraphs": [
-      "When the storm drove the river up to the threshold of the South Granary, only one grain boat could still leave before the bridge opening closed. Its licence allowed no more than one hundred and twenty standard sacks of wheat; even one extra sack was too much to risk. Another half hour and the rising water would trap the boat on this side of the bridge. In the main store were eight rows of sacks sealed that morning, ten sacks to a row, with every seal intact. In the side room, however, lay loose sacks returned the night before, their number not yet entered in the ledger. Clerk Qiu’s pages had been blurred by the rain, and he decided to count the loose sacks one by one. Lan, one of the porters, knew an exact count was the safest answer. She also knew that the sacks nearest the door were already beginning to take on water.",
-      "The eight complete rows were moved first to dry ground, and their quantity was not in dispute: eighty sacks. The real question became how many more the boat could take, and how to select exactly that number from the irregular piles in the side room. Lan glanced inside and thought the two piles near the door looked like “about forty,” enough to load at once. Qiu shook his head immediately. The loose piles rose to different heights, and a boat licence could not rest on “about.” He began again with the first sack. Lan did not argue. By the time he reached seventeen, water had crossed the first brick joint in the side room.",
-      "The boatman coiled the second mooring line and warned them there was time for only one loading attempt. Lan looked at the eighty sacks already confirmed, crossed out eight squares on the loading board, and left four empty squares after them: one hundred and twenty minus eighty meant forty more. She stopped estimating whole piles. Instead, she dragged the loose sacks beside the scale platform in groups of five; only when two “fives” made a “ten” did she blacken one of the empty squares. The third group looked complete, but when the top burlap sack was moved, there were only four beneath it—the empty sack had puffed up just enough to suggest the shape of a fifth. Lan drew a short stroke beside the board and filled the group properly.",
-      "The side room soon held eight groups of five, paired into four groups of ten. Lan told the porters to carry only those forty sacks onto the boat and keep them separate from the first eight rows. In the end, the deck held twelve rows of ten. Qiu did not treat the grouping as the final ledger count, but he checked the twelve squares on the board, the loose sacks left in the side room, and the twelve rows on the boat. The three views of the quantity agreed, so on the temporary slip he signed, “Ship now; recount on arrival.” As the boatman cast off, the last black square had just been filled, and the water had reached the lowest rope in the side room.",
-      "The boat passed under the bridge with only a hand’s breadth between its gunwale and the stone arch. Six loose sacks left in the side room could not be raised in time and were later all damaged by water; that was the real cost of the earlier wait for a sack-by-sack recount. On higher ground, Qiu still counted from the first sack to the one hundred and twentieth. None was missing, and the boat had not been overloaded. He then checked once more by twelve rows of ten before entering the official total in the ledger. The group Lan had first misjudged was not erased from the record: beside the third square on the board, the short stroke showing “four sacks, not five” was still there.",
-      "After the flood receded, the South Granary made a new emergency loading board. Twelve large squares still represented one hundred and twenty sacks, and beside them were movable pieces for groups of five. Ordinary records were still kept sack by sack. Lan hung the old board behind the door. The first time a new porter asked what the short stroke meant, she did not rub it out. She simply paired eight “five-sack” pieces into four tens, then lined those four groups of ten up with the four black squares."
+      "Dad had just counted thirty-seven when somebody knocked again.",
+      "“Is the film still on?”",
+      "“Yes. We need another minute.” Lena took the visitor’s dripping umbrella. She and Dad had just carried the screen in from the courtyard. They’d handed out 120 tickets for tonight’s film, and there still weren’t enough chairs in the hall.",
+      "Dad looked back at the chairs. “Where was I?”",
+      "Lena was about to say thirty-seven when she spotted a strip of white tape by his foot. She’d put it there herself. While Dad hooked up the power, she and the volunteers had set out chairs. Whenever they finished a row of ten, she put a strip of tape at the aisle end. She walked down the aisle. This time she counted the strips.",
+      "“Eight rows. Ten in each.” She pointed to the open space at the back. “Four more rows will do it.”",
+      "The folding chairs were stacked in fives in the storeroom. Dad came in with a cart and asked if they should just bring the lot. Lena pulled two stacks together. “These two make a row. Four trips.”",
+      "When they’d set out the chairs from the third trip, row eleven was a chair shorter than the one in front. Those two stacks had only held nine. On the last trip Dad wheeled in two stacks as before, and Lena carried one extra chair. Once they were done, they checked every row. Ten chairs in each.",
+      "They opened the doors. People came in, shaking off their umbrellas. Dad was still standing by the back row. “I’ll stand here,” he said. “In case someone needs a seat.”",
+      "Lena took his ticket out of her pocket.",
+      "“Sit down, Dad. You’re one of the 120.”"
     ],
     "storyParagraphsZh": [
-      "暴雨把河水推到南仓门槛时，只剩一条粮船还能在桥洞关闭前离开。船证最多允许一百二十袋标准麦子，超一袋都不能冒险；再晚半个时辰，涨水又会把船挡在桥这边。主仓有八排早晨刚封过的麦袋，每排十袋，封签未动；侧屋却堆着昨晚退回的散袋，多少没有来得及入账。账房老邱的册页被雨打花，他决定先把散袋逐袋数清。搬运工小岚知道精确数最可靠，也知道门边的麦袋已经开始吸水。",
-      "八个完整排先被抬到干处，数量没有争议：八十袋。真正的问题变成船上还可以装多少，以及怎样从侧屋乱堆里取出恰好的数量。小岚朝侧屋看了一眼，觉得靠门两堆“差不多四十”，想先搬上船。老邱立刻摇头；散堆有高有低，船证不能靠“差不多”。他从第一袋开始重新点。小岚没有反驳。数到十七时，河水已漫进侧屋第一道砖缝。",
-      "船老大收起第二根缆绳，提醒只剩一次装船机会。小岚看着已经确认的八十袋，在装货木板上划掉八格，又在后面留下四个空格：一百二十减八十，还差四十。她不再估整堆，而是把散袋按五只一组拖到秤台边；两个“五”并成一个“十”，才涂黑一个空格。第三组看上去已经齐了，搬开最上面的麻包却只有四袋——那只空麻包正好撑出了第五袋的形状。小岚在木板旁划了一道短横，重新补足这一组。",
-      "侧屋很快排出八个“五”，两两合成四个“十”。小岚让搬运工只把这四十袋送上船，与先前八排分开摆；船面最终形成十二排，每排十袋。老邱没有把分组当成最终账目，但他重新看了一遍木板的十二格、侧屋留下的余袋和船上的十二排，三处数量能对上，便在临时单上签了“先运、到岸复点”。船老大解缆时，最后一个黑格刚涂满，水已经浸到侧屋最下面的麻绳。",
-      "船过桥洞时，船沿离石拱只剩一掌。留在侧屋的六袋散粮没能及时抬高，后来全部受潮；这是前面等待逐袋重数留下的现实代价。到了高岸，老邱仍从第一袋数到第一百二十袋，一袋不少，也没有超载。他又按十二排每排十袋复核一次，才把正式数字写回账上。小岚第一次看走眼的那一组并没有被抹掉：木板第三格旁，那道表示“四袋不是五袋”的短横还在。",
-      "洪水退后，南仓重新做了应急装运板。十二个大格仍代表一百二十袋，旁边增加了可以移动的“五袋”小片，平时的正式账目仍逐袋登记。小岚把旧木板挂在门后。新来的搬运工第一次问那道短横是什么意思时，她没有擦掉它，只把八个“五袋”小片两两并起，再把四组“十”依次对齐四个黑格。"
+      "爸爸数到三十七，门又响了。",
+      "“电影还放吗？”",
+      "“放，您先在走廊等一下。”小岚接过客人滴水的伞。雨来得突然，她和爸爸刚把幕布从院子里抬进活动室。今晚的票发出去了一百二十张，屋里的椅子还没摆够。",
+      "爸爸回过头：“我刚才数到哪儿了？”",
+      "小岚正想说三十七，忽然看见了爸爸脚边的一条白胶带。那是她贴的。刚才爸爸去接电源，她和志愿者摆椅子。每摆满十把，她就在靠过道的那一头贴条白胶带。她沿过道往后走，这回只数胶带。",
+      "“八排。每排十把。”她指着后面空着的地方，“我们再摆四排就够了。”",
+      "储藏间里，折叠椅五把一摞。爸爸推来小车，问要不要干脆全搬过去。小岚把两摞并在一起：“这两摞摆一排。咱们搬四趟。”",
+      "第三趟的椅子摆完，第十一排却比前一排短了一把。刚才那两摞加起来只有九把。最后一趟，爸爸照样推两摞，小岚另外拎了一把。摆好后，两人从头对了一遍，每排确实都有十把。",
+      "门开了，大家收了伞往里走。爸爸还站在最后一排旁边。“我站这儿吧，”他说，“万一有谁没位子呢。”",
+      "小岚从口袋里摸出他的票。",
+      "“爸，你也坐呀。那一百二十张里有你一张。”"
     ],
     "conceptName": "Number sense",
     "conceptNameZh": "数感",
     "explanationParagraphs": [
-      "Number sense is a flexible understanding of quantity, magnitude, and numerical relationships. Benchmarks, grouping, decomposition, estimation, and multiple representations help a person judge what is plausible and choose an efficient calculation. Number sense does not replace exact counting when precision is required; it guides action and provides an independent way to check an answer. Estimation and exact calculation should verify one another."
+      "Eight rows of ten gave Lena eighty chairs. She needed forty more, so she planned for four more rows. The rows helped her decide how much to bring in and spot the missing chair. If a group might be short, check what’s actually in it."
     ],
     "explanationParagraphsZh": [
-      "数感是对数量、大小和数字关系的灵活理解。借助基准、分组、拆分、估计及不同表示方式，人能迅速判断结果是否合理，并选择有效算法。数感不替代需要时的精确计数；它为行动提供方向，也能用另一种方式核查答案，估计与精算应互相校验。"
+      "八排每排十把，已经有八十把。离一百二还差四十，所以再摆四排就够。小岚用整排来安排搬多少，也用整排检查哪里少了一把。遇到每组数量可能不同的情况，先核对那一组。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -580,58 +566,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Number sense helps a person first see the numerical relationships and plausible range, then choose efficient ways to group, decompose, and check; when precision is required, the process can still return to item-by-item confirmation.",
-      "diagramTitle": "From Judging Numerical Relationships to Exact Confirmation",
+      "intro": "Seeing how many are in each group helps you plan a quantity and spot a shortfall.",
+      "diagramTitle": "See 120 chairs as rows",
       "diagramSteps": [
-        "Identify the target quantity and a known benchmark",
-        "Break the problem into easier numerical relationships",
-        "Use grouping or estimation to form an actionable quantity",
-        "Cross-check with a different representation",
-        "Complete an exact count when needed"
+        "A knock interrupts counting by ones",
+        "Count the full groups",
+        "Use the difference to plan the trips",
+        "Spot the group that comes up short",
+        "Check the total row by row"
       ],
       "diagramStepNotes": [
-        "First clarify the limit, gap, or rough scale instead of immediately counting again from one.",
-        "Use the relationship between eighty and one hundred and twenty to turn the task into finding forty.",
-        "Familiar units such as five and ten reduce the cognitive load created by irregular piles.",
-        "The board squares, five-sack groups, and rows on the boat make the same quantity visible in different ways.",
-        "Exact counting provides the final confirmation; number sense does not remove the requirement for precision."
+        "Dad loses his place when someone knocks.",
+        "Tape marks eight completed rows of ten, so there are eighty chairs.",
+        "Forty more chairs make four rows. Two stacks of five normally fill a row.",
+        "The third trip brought nine chairs, so Lena carries one extra on the next trip.",
+        "They verify twelve full rows of ten against the 120 tickets."
       ],
       "mapping": [
-        "Eight sealed rows equal eighty sacks → Use a reliable benchmark instead of reconstructing the entire quantity from zero",
-        "One hundred and twenty minus eighty equals forty → Use the numerical relationship to narrow the real problem first",
-        "Loose sacks grouped by fives, with two groups joined into ten → Flexible regrouping is more checkable than judging a whole pile by sight",
-        "Twelve black squares compared with twelve rows on the boat → The same quantity is cross-checked through different representations",
-        "Every sack counted on arrival up to one hundred and twenty → Rapid judgment is still subject to exact verification"
+        "Count the full groups → Tape marks eight completed rows of ten, so there are eighty chairs.",
+        "Spot the group that comes up short → The third trip brought nine chairs, so Lena carries one extra on the next trip."
       ],
-      "boundary": "Number sense cannot replace procedures that require exact records, weighing, or auditing, nor can it turn a rough visual guess into a reliable answer. When items differ in size, the benchmark itself is unreliable, or the cost of error is extremely high, more direct measurement is needed. Its role is to help judge, organize, and check quantities, not to eliminate exact calculation.",
-      "reflection": "When Lan truly changed her method, did she simply count faster, or did she first represent “how many more are needed” in a different way?"
+      "boundary": "Groups can make a total easier to plan and check. Confirm each group has the expected size and check any partial group on its own.",
+      "reflection": "Each tray normally holds twelve cups, but one is two cups short. How would you use the full trays and the shortfall to find the total?"
     },
     "moduleZh": {
-      "intro": "数感让人先看清数量关系和合理范围，再选择高效的分组、拆分与校验方式；需要精确时，最终仍可回到逐项确认。",
-      "diagramTitle": "从数量关系判断到精确确认",
+      "intro": "看见一组有多少，就能用整组安排数量、找出短缺。",
+      "diagramTitle": "把一百二十把椅子看成一排排",
       "diagramSteps": [
-        "确定目标数量与已知基准",
-        "把问题拆成更容易处理的数量关系",
-        "用分组或估计形成可行动的数量",
-        "换一种表示方式交叉校验",
-        "需要时完成精确计数确认"
+        "中途打断逐把数",
+        "先数整组",
+        "用差额计划要搬多少",
+        "找出不满的一组",
+        "用整排复核总数"
       ],
       "diagramStepNotes": [
-        "先弄清上限、缺口或大致规模，而不是立刻从一开始数。",
-        "利用八十与一百二十的关系，把任务转成寻找四十。",
-        "五、十等熟悉单位可以降低乱堆带来的认知负担。",
-        "木板格、五袋组和船上排布让同一数量从不同角度可见。",
-        "精确计数负责最后确认，数感并不取消精度要求。"
+        "门口一响，爸爸忘了数到哪儿。",
+        "白胶带标出八排，每排十把，共八十把。",
+        "还差四十把，就是四排。两摞五把刚好供一排。",
+        "第三趟只有九把，小岚下一趟另外拎一把。",
+        "两人从头对一遍，十二排各十把，对上手里的一百二十张票。"
       ],
       "mapping": [
-        "八排封签麦袋等于八十 → 使用可靠基准而非从零重建全部数量",
-        "一百二十减八十得四十 → 先利用数量关系缩小真正问题",
-        "散袋按五分组、两组并十 → 灵活重组比整堆目测更可复核",
-        "十二黑格与船上十二排对照 → 同一数量用不同表示交叉检查",
-        "到岸逐袋数到一百二十 → 快速判断最终仍接受精确验证"
+        "先数整组 → 白胶带标出八排，每排十把，共八十把。",
+        "找出不满的一组 → 第三趟只有九把，小岚下一趟另外拎一把。"
       ],
-      "boundary": "数感不能替代必须精确记录、称量或审计的程序，也不能把粗略目测包装成可靠答案。当物品大小不一致、基准本身不可信或误差代价极高时，需要更直接的测量。它的作用是帮助判断、组织和校验数量，而不是取消精算。",
-      "reflection": "小岚真正改变方法的那一刻，是她更快地“数”了，还是先把“还差多少”重新表示了？"
+      "boundary": "分组能帮人安排数量和发现缺口。先确认哪些组确实满了，不齐的那一组需要单独核对。",
+      "reflection": "托盘每层十二个杯子，有一层少两个。总数该怎么用整层和缺口来算？"
     },
     "referencesZh": [
       {
@@ -674,10 +654,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "When the storm drove the river up to the threshold of the South Granary, only one grain boat could still leave before the bridge opening closed. Its licence allowed no more than one hundred and twenty standard sacks of wheat; even one extra sack was too much to risk. Another half hour and the rising water would trap the boat on this side of the bridge. In the main store were eight rows of sacks sealed that morning, ten sacks to a row, with every seal intact. In the side room, however, lay loose sacks returned the night before, their number not yet entered in the ledger. Clerk Qiu’s pages had been blurred by the rain, and he decided to count the loose sacks one by one. Lan, one of the porters, knew an exact count was the safest answer. She also knew that the sacks nearest the door were already beginning to take on water.\n\nThe eight complete rows were moved first to dry ground, and their quantity was not in dispute: eighty sacks. The real question became how many more the boat could take, and how to select exactly that number from the irregular piles in the side room. Lan glanced inside and thought the two piles near the door looked like “about forty,” enough to load at once. Qiu shook his head immediately. The loose piles rose to different heights, and a boat licence could not rest on “about.” He began again with the first sack. Lan did not argue. By the time he reached seventeen, water had crossed the first brick joint in the side room.\n\nThe boatman coiled the second mooring line and warned them there was time for only one loading attempt. Lan looked at the eighty sacks already confirmed, crossed out eight squares on the loading board, and left four empty squares after them: one hundred and twenty minus eighty meant forty more. She stopped estimating whole piles. Instead, she dragged the loose sacks beside the scale platform in groups of five; only when two “fives” made a “ten” did she blacken one of the empty squares. The third group looked complete, but when the top burlap sack was moved, there were only four beneath it—the empty sack had puffed up just enough to suggest the shape of a fifth. Lan drew a short stroke beside the board and filled the group properly.\n\nThe side room soon held eight groups of five, paired into four groups of ten. Lan told the porters to carry only those forty sacks onto the boat and keep them separate from the first eight rows. In the end, the deck held twelve rows of ten. Qiu did not treat the grouping as the final ledger count, but he checked the twelve squares on the board, the loose sacks left in the side room, and the twelve rows on the boat. The three views of the quantity agreed, so on the temporary slip he signed, “Ship now; recount on arrival.” As the boatman cast off, the last black square had just been filled, and the water had reached the lowest rope in the side room.\n\nThe boat passed under the bridge with only a hand’s breadth between its gunwale and the stone arch. Six loose sacks left in the side room could not be raised in time and were later all damaged by water; that was the real cost of the earlier wait for a sack-by-sack recount. On higher ground, Qiu still counted from the first sack to the one hundred and twentieth. None was missing, and the boat had not been overloaded. He then checked once more by twelve rows of ten before entering the official total in the ledger. The group Lan had first misjudged was not erased from the record: beside the third square on the board, the short stroke showing “four sacks, not five” was still there.\n\nAfter the flood receded, the South Granary made a new emergency loading board. Twelve large squares still represented one hundred and twenty sacks, and beside them were movable pieces for groups of five. Ordinary records were still kept sack by sack. Lan hung the old board behind the door. The first time a new porter asked what the short stroke meant, she did not rub it out. She simply paired eight “five-sack” pieces into four tens, then lined those four groups of ten up with the four black squares.",
-    "storyBodyZh": "暴雨把河水推到南仓门槛时，只剩一条粮船还能在桥洞关闭前离开。船证最多允许一百二十袋标准麦子，超一袋都不能冒险；再晚半个时辰，涨水又会把船挡在桥这边。主仓有八排早晨刚封过的麦袋，每排十袋，封签未动；侧屋却堆着昨晚退回的散袋，多少没有来得及入账。账房老邱的册页被雨打花，他决定先把散袋逐袋数清。搬运工小岚知道精确数最可靠，也知道门边的麦袋已经开始吸水。\n\n八个完整排先被抬到干处，数量没有争议：八十袋。真正的问题变成船上还可以装多少，以及怎样从侧屋乱堆里取出恰好的数量。小岚朝侧屋看了一眼，觉得靠门两堆“差不多四十”，想先搬上船。老邱立刻摇头；散堆有高有低，船证不能靠“差不多”。他从第一袋开始重新点。小岚没有反驳。数到十七时，河水已漫进侧屋第一道砖缝。\n\n船老大收起第二根缆绳，提醒只剩一次装船机会。小岚看着已经确认的八十袋，在装货木板上划掉八格，又在后面留下四个空格：一百二十减八十，还差四十。她不再估整堆，而是把散袋按五只一组拖到秤台边；两个“五”并成一个“十”，才涂黑一个空格。第三组看上去已经齐了，搬开最上面的麻包却只有四袋——那只空麻包正好撑出了第五袋的形状。小岚在木板旁划了一道短横，重新补足这一组。\n\n侧屋很快排出八个“五”，两两合成四个“十”。小岚让搬运工只把这四十袋送上船，与先前八排分开摆；船面最终形成十二排，每排十袋。老邱没有把分组当成最终账目，但他重新看了一遍木板的十二格、侧屋留下的余袋和船上的十二排，三处数量能对上，便在临时单上签了“先运、到岸复点”。船老大解缆时，最后一个黑格刚涂满，水已经浸到侧屋最下面的麻绳。\n\n船过桥洞时，船沿离石拱只剩一掌。留在侧屋的六袋散粮没能及时抬高，后来全部受潮；这是前面等待逐袋重数留下的现实代价。到了高岸，老邱仍从第一袋数到第一百二十袋，一袋不少，也没有超载。他又按十二排每排十袋复核一次，才把正式数字写回账上。小岚第一次看走眼的那一组并没有被抹掉：木板第三格旁，那道表示“四袋不是五袋”的短横还在。\n\n洪水退后，南仓重新做了应急装运板。十二个大格仍代表一百二十袋，旁边增加了可以移动的“五袋”小片，平时的正式账目仍逐袋登记。小岚把旧木板挂在门后。新来的搬运工第一次问那道短横是什么意思时，她没有擦掉它，只把八个“五袋”小片两两并起，再把四组“十”依次对齐四个黑格。",
-    "explanation": "Number sense is a flexible understanding of quantity, magnitude, and numerical relationships. Benchmarks, grouping, decomposition, estimation, and multiple representations help a person judge what is plausible and choose an efficient calculation. Number sense does not replace exact counting when precision is required; it guides action and provides an independent way to check an answer. Estimation and exact calculation should verify one another.",
-    "explanationZh": "数感是对数量、大小和数字关系的灵活理解。借助基准、分组、拆分、估计及不同表示方式，人能迅速判断结果是否合理，并选择有效算法。数感不替代需要时的精确计数；它为行动提供方向，也能用另一种方式核查答案，估计与精算应互相校验。"
+    "storyBody": "Dad had just counted thirty-seven when somebody knocked again.\n\n“Is the film still on?”\n\n“Yes. We need another minute.” Lena took the visitor’s dripping umbrella. She and Dad had just carried the screen in from the courtyard. They’d handed out 120 tickets for tonight’s film, and there still weren’t enough chairs in the hall.\n\nDad looked back at the chairs. “Where was I?”\n\nLena was about to say thirty-seven when she spotted a strip of white tape by his foot. She’d put it there herself. While Dad hooked up the power, she and the volunteers had set out chairs. Whenever they finished a row of ten, she put a strip of tape at the aisle end. She walked down the aisle. This time she counted the strips.\n\n“Eight rows. Ten in each.” She pointed to the open space at the back. “Four more rows will do it.”\n\nThe folding chairs were stacked in fives in the storeroom. Dad came in with a cart and asked if they should just bring the lot. Lena pulled two stacks together. “These two make a row. Four trips.”\n\nWhen they’d set out the chairs from the third trip, row eleven was a chair shorter than the one in front. Those two stacks had only held nine. On the last trip Dad wheeled in two stacks as before, and Lena carried one extra chair. Once they were done, they checked every row. Ten chairs in each.\n\nThey opened the doors. People came in, shaking off their umbrellas. Dad was still standing by the back row. “I’ll stand here,” he said. “In case someone needs a seat.”\n\nLena took his ticket out of her pocket.\n\n“Sit down, Dad. You’re one of the 120.”",
+    "storyBodyZh": "爸爸数到三十七，门又响了。\n\n“电影还放吗？”\n\n“放，您先在走廊等一下。”小岚接过客人滴水的伞。雨来得突然，她和爸爸刚把幕布从院子里抬进活动室。今晚的票发出去了一百二十张，屋里的椅子还没摆够。\n\n爸爸回过头：“我刚才数到哪儿了？”\n\n小岚正想说三十七，忽然看见了爸爸脚边的一条白胶带。那是她贴的。刚才爸爸去接电源，她和志愿者摆椅子。每摆满十把，她就在靠过道的那一头贴条白胶带。她沿过道往后走，这回只数胶带。\n\n“八排。每排十把。”她指着后面空着的地方，“我们再摆四排就够了。”\n\n储藏间里，折叠椅五把一摞。爸爸推来小车，问要不要干脆全搬过去。小岚把两摞并在一起：“这两摞摆一排。咱们搬四趟。”\n\n第三趟的椅子摆完，第十一排却比前一排短了一把。刚才那两摞加起来只有九把。最后一趟，爸爸照样推两摞，小岚另外拎了一把。摆好后，两人从头对了一遍，每排确实都有十把。\n\n门开了，大家收了伞往里走。爸爸还站在最后一排旁边。“我站这儿吧，”他说，“万一有谁没位子呢。”\n\n小岚从口袋里摸出他的票。\n\n“爸，你也坐呀。那一百二十张里有你一张。”",
+    "explanation": "Eight rows of ten gave Lena eighty chairs. She needed forty more, so she planned for four more rows. The rows helped her decide how much to bring in and spot the missing chair. If a group might be short, check what’s actually in it.",
+    "explanationZh": "八排每排十把，已经有八十把。离一百二还差四十，所以再摆四排就够。小岚用整排来安排搬多少，也用整排检查哪里少了一把。遇到每组数量可能不同的情况，先核对那一组。"
   },
   {
     "id": "0021-functional-literacy",
@@ -686,33 +666,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0021",
     "fieldTitle": "Literacy and numeracy",
     "fieldTitleZh": "读写与计算能力",
-    "title": "A Fold Showing Only Q7",
-    "titleZh": "只露出Q7的一折",
-    "summary": "A printer who can accurately proofread and read aloud an entire fuel notice still fails when he must actually collect supplies because he does not connect the district code, date, depot, time slot, and required documents into an action, until he changes the way he uses the document.",
-    "summaryZh": "一名能准确校读并朗读整张燃料告示的印刷工，在真正代领物资时却没有把街区代码、日期、仓库、时段与凭证连成行动，直到他改变使用文件的方式。",
+    "title": "The Book Was Right Inside",
+    "titleZh": "书就在里面",
+    "summary": "The library advertises after-hours pickup and a text says the atlas is ready. Daniel gets to the lockers and has no code.",
+    "summaryZh": "图书馆说闭馆后也能取书，短信说书已到了。陈峤站在门外，却找不到能输进柜子的码。",
     "storyParagraphs": [
-      "Before the cold wave arrived, the boiler room at Stonebridge Apartments had only one night of coal left. City Hall had just issued a temporary fuel-rationing table, and the building manager asked Luo Cheng, who worked at the print shop, to collect their allocation because he had proofread that very table the night before. District codes, dates, depots, time slots, required documents—he had checked every word and had even caught a missing digit. Luo Cheng normally read contracts and official notices without stumbling, and his handwriting was elegant. But this time reading the words correctly was not enough. Twenty-two households of elderly people and children would still need heat the following night; if the coal was not collected, the building would have to use its repair fund to buy expensive loose coal.",
-      "The official notice was a wide table. District codes ran down the left side, dates across the top, followed by the collection depot, time, required documents, and household quota. Luo Cheng read the whole table aloud again from beginning to end and knew every word. Stonebridge Apartments was in the north of the city. When he saw the prominent words “North Depot,” he circled them on his copy. The “Q7” printed in the corner of the building’s coal certificate was also easy for him to read, but he never used it to locate the corresponding row. While he waited, a building manager ahead of him checked the code on her certificate, ran one finger across the Q6 row, and quickly moved to another vehicle. Luo Cheng stayed at the end of the North Depot queue.",
-      "At the window, the clerk checked his coal certificate and turned the original notice toward him: for Q7 that day, the table specified West Depot, from fourteen hundred to fifteen hundred, together with the current month’s resident list and the apartment seal. Luo Cheng had brought last month’s list. He hurried back to exchange the document, then rode to West Depot, only to see the iron gate close in front of him. The depot had not cancelled Stonebridge’s allocation, and the staff had added no new condition. The day’s vehicles for each district had already been loaded according to the table, so they could not take coal from another district’s share for twenty-two households. The manager had to use the repair fund to buy two cartloads of loose coal to get through the next two nights. Every word Luo Cheng had proofread the night before was still printed on the page exactly as it had been.",
-      "On the third day, City Hall issued a make-up collection schedule in exactly the same format. Luo Cheng placed the coal certificate against the left side of the notice, aligned its Q7 with Q7 in the table, then traced across that single row through the date, West Depot, collection period, current month’s resident list, apartment seal, and twenty-two households. He did not copy the whole notice. Instead, he placed a small black dot beneath each item that had to be acted on. Then he folded the paper so that every other district disappeared behind it and only the Q7 row remained visible. When the manager took it, she needed only to check that one row against the documents on the table. The earlier copy, neatly filled from edge to edge, still lay beside it. This time it had nothing to do.",
-      "On the afternoon of the make-up collection, Luo Cheng arrived at West Depot early with the current month’s resident list and the apartment seal. The window checked the quota for twenty-two households, exchanged the coal voucher for a loading slip, and asked for nothing else. Back at the print shop, Luo Cheng still proofread complete texts. But when he handled a delivery note, he checked the order number, address, and deadline on the same line; when printing pharmacy pickup slips, he checked that the name, date, and dosage instructions had not been placed in the wrong fields. His reading fluency had not changed, nor had his neat handwriting. What changed was that the information on the page began to be connected around the task it was meant to support.",
-      "The night the new coal reached Stonebridge Apartments, the manager tipped the first shovelful into the boiler. Luo Cheng folded the make-up notice into a small square and slipped it into the boiler-room ledger folder with only the Q7 row showing. His first copy, with the entire notice written out neatly, remained behind it. The new crease ran through the middle of the page, exactly across the two words “North Depot” that he had circled the first time."
+      "At eight that evening, Daniel stood outside the library and texted his daughter.",
+      "“I’m here. Get your coloured pencils out.”",
+      "The doors were locked. Through the glass he could see a row of books. The street atlas he’d reserved had to be in there somewhere. The lockers by the entrance were lit, though. On the bus he’d looked at the library website and seen a big heading that said “Collect books after closing.”",
+      "The screen asked him for a collection code. He opened the text and read its first line twice: “Your atlas is ready for collection.” He couldn’t find a number to enter. His daughter sent him a photo. Her homework was spread across the table, with a green pencil and a blue one laid out neatly beside it.",
+      "Daniel went back to the library page and scrolled a little farther. Two lines sat beneath the big heading.",
+      "“If you received a code, collect your book from a locker outside.”",
+      "“If your text says ‘Collect at the desk,’ come during desk hours.”",
+      "He switched back to the text. Under the book title were the words “Collect at the desk.” The line below said they’d hold it until six on Friday. On the bus, he’d seen “ready for collection” and stopped reading.",
+      "His daughter rang. “Did you get it?”",
+      "“No. I’ll have to go to the desk tomorrow. Let’s draw something else tonight.”",
+      "By the time he got home, she’d drawn a little green square on the page. She handed him a pencil. “That’s the park. You draw the bus stop.”",
+      "At lunch the next day, Daniel took his phone to the library desk. The librarian read the text and turned to take the atlas from the shelf. That evening his daughter found her school and drew the route home, one street at a time. As she drew the last turn, the corner of the atlas curled up. Daniel held it flat for her."
     ],
     "storyParagraphsZh": [
-      "寒潮来临前，石桥公寓的锅炉房只剩一晚煤。市政厅刚发布临时燃料配给表，管理员请印刷铺的罗成代领，因为那张表的校样正是他昨晚检查过的：街区代码、日期、仓库、时段、凭证，他逐字看过，还改出一个漏印的数字。罗成平日读合同和公文从不卡顿，字也写得漂亮。可这次事情不能只读准——二十二户老人和孩子第二晚还要取暖，若领不到，公寓就得动用维修金买高价散煤。",
-      "正式告示是一张横向表格。左边列街区代码，上面分日期，后面依次是领取仓库、时间、所需清单和户数配额。罗成把整张表又从头到尾念了一遍，所有词都认识。石桥公寓在城北，他看到表中醒目的“北仓”，便在自己的抄本上把这两个字圈了起来；至于公寓煤证角落里的“Q7”，他也读得出，却没有拿它去找对应那一行。排队时，前面一位管理员先看煤证代码，再用手指横着扫过Q6那行，很快转去另一辆车。罗成仍留在北仓队尾。",
-      "轮到窗口，工作人员核对煤证后把原告示转向他：Q7当天对应的是西仓，十四时到十五时，并要求本月住户清单和公寓章。罗成带来的清单是上月的。他赶回去换文件，再坐车去西仓，铁门在他前面合上。仓库没有取消石桥公寓的配额，工作人员也没有额外加条件；当天各街区的车已经按表装完，不能从别人的份额里临时拆二十二户。管理员只得用维修金买两车散煤，先撑过两夜。罗成昨晚校过的每一个字，此刻仍原样印在纸上。",
-      "第三天，市政厅发布补领安排，格式和上一张完全一样。罗成把煤证压在告示左边，让Q7与表格中的Q7对齐，再沿这一行横着划过日期、西仓、领取时段、当月清单、公寓章和二十二户。他没有抄全文，只在每个要执行的项目下面点一个小黑点。随后把纸折起，其他街区全部藏到背面，只露出Q7这一条；管理员拿过来，只需核对这一行和桌上的材料。原来写满整页的抄本还在旁边，这次却没有派上用场。",
-      "补领日的下午，罗成提前到了西仓，带着本月清单和公寓章。窗口按二十二户核完配额，煤票换成装车单，没有补问任何材料。之后回到印刷铺，他仍负责校读整篇文字，但遇到送货单时会把订单号、地址和截止时间放在同一行核；替药店印取药凭条时，会确认姓名、日期和剂量说明有没有被分到错误栏位。朗读能力没有改变，漂亮字也没有变，变化只是纸上的信息开始按实际任务重新连在一起。",
-      "新煤送到石桥公寓那晚，管理员把第一铲倒进锅炉。罗成将补领告示折成一小块，夹进锅炉房账夹，只露出Q7那一行。最初那份抄得整整齐齐的全文仍留在后面。新的折痕从纸中央穿过，正好压住他第一次圈起来的“北仓”两个字。"
+      "晚上八点，陈峤站在图书馆门外，给女儿发消息。",
+      "“我到啦。你把彩笔找出来。”",
+      "门已经锁了。他看了看玻璃后面那排书，自己订的城区街道地图册应该就在里面。门边一排小柜子倒亮着灯。他在公交车上看过图书馆网页，记得有一行大字写着“闭馆后也能取书”。",
+      "屏幕让他输入取件码。他翻开短信，把最上面的“您的地图册已可领取”读了两遍，没找到一串能输进去的数字。女儿发来一张照片，餐桌上摊开了作业纸，绿色和蓝色的笔整整齐齐摆在旁边。",
+      "他又打开图书馆网页，往下滑了一点。大标题下面还有两条。",
+      "“收到取件码，请到门外书柜领取。”",
+      "“短信注明‘服务台领取’，请在服务台开放时到馆。”",
+      "陈峤切回短信，看到书名下面写着“服务台领取”。再往下还有一行，预订保留到周五下午六点。他在路上看见“已可领取”，以为这条消息就读完了。",
+      "女儿打来电话：“你拿到书了吗？”",
+      "“没有，得明天去柜台。今晚咱俩先画点别的。”",
+      "回家时，作业纸上已经画了一个绿色的小方块。女儿把笔递给他：“这个是公园。你画车站。”",
+      "第二天午休，陈峤带着手机走到服务台。工作人员看了短信，转身从书架上抽出地图册。晚上，女儿找到学校，把回家的路线一段段画出来。女儿画到最后一个路口，地图册的书角卷了起来。陈峤伸手替她按住。"
     ],
     "conceptName": "Functional literacy",
     "conceptNameZh": "功能性读写能力",
     "explanationParagraphs": [
-      "Functional literacy is the ability to understand and use written language, numbers, tables, and symbols to complete real tasks. It includes locating relevant information, recognizing a document’s purpose, combining conditions, and checking a decision, as well as adjusting the way one reads to the task. Fluent reading aloud or elegant handwriting alone does not ensure that a person can use a timetable, form, contract, or set of instructions."
+      "Daniel could read the words on the notice. To get his book, he had to match the notice to his own text and find where to go and when he could collect it. The same kind of reading helps when we use a form, a timetable or a set of instructions to get something done."
     ],
     "explanationParagraphsZh": [
-      "功能性读写能力是理解并使用文字、数字、表格和符号完成现实任务的能力，包括定位相关信息、识别文件用途、组合条件并核查决定，还需要依任务调整阅读方式。朗读流利或书写漂亮，并不保证一个人会使用时刻表、表单、合同或操作说明。"
+      "陈峤认识告示上的字。事情办成，靠的是把自己的短信和告示对在一起，找出该去哪儿、什么时候能领。日常读表格、通知和说明书时，也要带着自己要办的那件事去找相应的条件。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -723,58 +715,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Functional literacy is not only about whether someone can read the words; it also concerns whether they can find, combine, and use the information relevant to a real task.",
-      "diagramTitle": "From Reading the Words to Using Them to Complete a Task",
+      "intro": "Using a notice means finding the condition that applies to your particular task.",
+      "diagramTitle": "Read the notice for the task at hand",
       "diagramSteps": [
-        "Clarify the real task and the relevant object first",
-        "Locate the text or fields relevant to the task",
-        "Integrate dates, conditions, quantities, and the relevant object",
-        "Act on the integrated information",
-        "Check the interpretation again against the result and the document"
+        "The headline suggests one possibility",
+        "The next step does not work",
+        "Match the right condition to his message",
+        "Turn the time and place into an action",
+        "Check that the task is completed"
       ],
       "diagramStepNotes": [
-        "In the same document, only part of the content is usually directly relevant to the current task.",
-        "Tables, codes, symbols, and notes may all determine where to look.",
-        "Understanding is not recognizing each item separately, but connecting distributed fields into a set of conditions that can be acted on.",
-        "Functional literacy becomes visible in decisions such as where to go, when to go, what to bring, and how much to do.",
-        "If the action fails, return to the relationship between the information and the task rather than simply rereading the whole document."
+        "After-hours pickup is available, so Daniel tries the lockers.",
+        "The screen asks for a code. The text says his book is ready, but offers no code.",
+        "The notice distinguishes code pickup from desk pickup. His message specifies the desk.",
+        "He checks the deadline and takes the message to the desk the next day.",
+        "They get the atlas home and his daughter traces the route."
       ],
       "mapping": [
-        "Luo Cheng had already caught a missing printed digit → Basic word recognition and line-by-line accuracy are not the main gap",
-        "The Q7 on the coal certificate is not aligned with Q7 in the table → Information that was read is not located for the current case",
-        "Seeing “North Depot” and acting on geographic intuition → One prominent phrase replaces integration across fields",
-        "The folded notice shows only the Q7 row, with each required item dotted → The document is reorganized into executable conditions",
-        "The crease runs through “North Depot” → The same phrase changes from a dominant cue into information that must be understood within its row-and-column relationships"
+        "The next step does not work → The screen asks for a code. The text says his book is ready, but offers no code.",
+        "Turn the time and place into an action → He checks the deadline and takes the message to the desk the next day."
       ],
-      "boundary": "Functional literacy should not turn every failure into an individual deficit. If a document is badly designed, information is missing, the language is unsuitable, or rules change without warning, even a highly capable reader may fail. This story deliberately keeps the same table complete and the rules stable so that the focus remains on how readable information is turned into action.",
-      "reflection": "Luo Cheng had already “read” Q7, West Depot, and the collection time the first time. Why did those correct words still fail to form the correct action?"
+      "boundary": "Someone can understand the headline and still miss a condition that governs their task. Finishing this pickup tells us about this use of this notice.",
+      "reflection": "The venue advertises self-service entry, but your text says to collect the ticket at a staffed window. What else would you check?"
     },
     "moduleZh": {
-      "intro": "功能性读写关注的不只是“能不能读出字”，还包括能否从真实文件中找到、组合并使用与任务有关的信息。",
-      "diagramTitle": "从读到文字到用文字完成任务",
+      "intro": "用通知办事时，要读到那条真正适用于自己的条件。",
+      "diagramTitle": "读完通知，再办自己的事",
       "diagramSteps": [
-        "先明确现实任务和对象",
-        "定位与任务相关的文本或字段",
-        "把日期、条件、数量和对象整合起来",
-        "依据整合后的信息采取行动",
-        "用结果和文件再次核查理解"
+        "大标题给出一种可能",
+        "操作卡住",
+        "读到属于自己的条件",
+        "把地点和时间变成行动",
+        "实际办成才算过关"
       ],
       "diagramStepNotes": [
-        "同一份文件里通常只有一部分内容与当前任务直接相关。",
-        "表格、代码、符号和注释都可能决定该看哪里。",
-        "理解不是逐项认字，而是把分散字段连成一个可执行条件组合。",
-        "真正的读写能力会落到去哪、何时去、带什么、做多少等决定。",
-        "若行动失败，应回到信息与任务的对应关系检查，而不只是重读全文。"
+        "图书馆闭馆后也能取书，陈峤于是走向门外书柜。",
+        "屏幕要取件码，短信开头说可领取，却没有码。",
+        "通知分开写有取件码和服务台领取。短信注明他的书要去柜台。",
+        "他看见保留日期，次日午休带短信去服务台。",
+        "地图册拿回家，女儿添上回家的路线。"
       ],
       "mapping": [
-        "罗成曾校出漏印数字 → 基础识字和逐字准确性不是主要缺口",
-        "煤证Q7没有与表格Q7对齐 → 已读信息没有被定位到当前对象",
-        "看到“北仓”便据地理常识行动 → 单个醒目词取代了跨字段整合",
-        "折叠后只露Q7一行并逐项点记 → 文本被重新组织为可执行条件",
-        "折痕压过“北仓” → 同一个词从主导行动的线索变成必须置于行列关系中理解的信息"
+        "操作卡住 → 屏幕要取件码，短信开头说可领取，却没有码。",
+        "把地点和时间变成行动 → 他看见保留日期，次日午休带短信去服务台。"
       ],
-      "boundary": "功能性读写不能把所有失败都归给个人。若文件本身设计混乱、信息缺失、语言不适配或规则临时改变，即使能力很强也可能出错。本故事刻意让同一张表信息完整、规则稳定，讨论的是如何把可读信息转化为行动。",
-      "reflection": "罗成第一次其实已经“读过”Q7、西仓和领取时段，为什么这些正确的字仍没有组成正确的行动？"
+      "boundary": "一个人能读懂标题，也可能漏掉决定这次怎么办的条件。做对这一件事，只说明他在这份通知上的表现。",
+      "reflection": "场馆说“可自助入场”，短信却写“人工取票”。你会再查哪几项？"
     },
     "referencesZh": [
       {
@@ -817,10 +803,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "Before the cold wave arrived, the boiler room at Stonebridge Apartments had only one night of coal left. City Hall had just issued a temporary fuel-rationing table, and the building manager asked Luo Cheng, who worked at the print shop, to collect their allocation because he had proofread that very table the night before. District codes, dates, depots, time slots, required documents—he had checked every word and had even caught a missing digit. Luo Cheng normally read contracts and official notices without stumbling, and his handwriting was elegant. But this time reading the words correctly was not enough. Twenty-two households of elderly people and children would still need heat the following night; if the coal was not collected, the building would have to use its repair fund to buy expensive loose coal.\n\nThe official notice was a wide table. District codes ran down the left side, dates across the top, followed by the collection depot, time, required documents, and household quota. Luo Cheng read the whole table aloud again from beginning to end and knew every word. Stonebridge Apartments was in the north of the city. When he saw the prominent words “North Depot,” he circled them on his copy. The “Q7” printed in the corner of the building’s coal certificate was also easy for him to read, but he never used it to locate the corresponding row. While he waited, a building manager ahead of him checked the code on her certificate, ran one finger across the Q6 row, and quickly moved to another vehicle. Luo Cheng stayed at the end of the North Depot queue.\n\nAt the window, the clerk checked his coal certificate and turned the original notice toward him: for Q7 that day, the table specified West Depot, from fourteen hundred to fifteen hundred, together with the current month’s resident list and the apartment seal. Luo Cheng had brought last month’s list. He hurried back to exchange the document, then rode to West Depot, only to see the iron gate close in front of him. The depot had not cancelled Stonebridge’s allocation, and the staff had added no new condition. The day’s vehicles for each district had already been loaded according to the table, so they could not take coal from another district’s share for twenty-two households. The manager had to use the repair fund to buy two cartloads of loose coal to get through the next two nights. Every word Luo Cheng had proofread the night before was still printed on the page exactly as it had been.\n\nOn the third day, City Hall issued a make-up collection schedule in exactly the same format. Luo Cheng placed the coal certificate against the left side of the notice, aligned its Q7 with Q7 in the table, then traced across that single row through the date, West Depot, collection period, current month’s resident list, apartment seal, and twenty-two households. He did not copy the whole notice. Instead, he placed a small black dot beneath each item that had to be acted on. Then he folded the paper so that every other district disappeared behind it and only the Q7 row remained visible. When the manager took it, she needed only to check that one row against the documents on the table. The earlier copy, neatly filled from edge to edge, still lay beside it. This time it had nothing to do.\n\nOn the afternoon of the make-up collection, Luo Cheng arrived at West Depot early with the current month’s resident list and the apartment seal. The window checked the quota for twenty-two households, exchanged the coal voucher for a loading slip, and asked for nothing else. Back at the print shop, Luo Cheng still proofread complete texts. But when he handled a delivery note, he checked the order number, address, and deadline on the same line; when printing pharmacy pickup slips, he checked that the name, date, and dosage instructions had not been placed in the wrong fields. His reading fluency had not changed, nor had his neat handwriting. What changed was that the information on the page began to be connected around the task it was meant to support.\n\nThe night the new coal reached Stonebridge Apartments, the manager tipped the first shovelful into the boiler. Luo Cheng folded the make-up notice into a small square and slipped it into the boiler-room ledger folder with only the Q7 row showing. His first copy, with the entire notice written out neatly, remained behind it. The new crease ran through the middle of the page, exactly across the two words “North Depot” that he had circled the first time.",
-    "storyBodyZh": "寒潮来临前，石桥公寓的锅炉房只剩一晚煤。市政厅刚发布临时燃料配给表，管理员请印刷铺的罗成代领，因为那张表的校样正是他昨晚检查过的：街区代码、日期、仓库、时段、凭证，他逐字看过，还改出一个漏印的数字。罗成平日读合同和公文从不卡顿，字也写得漂亮。可这次事情不能只读准——二十二户老人和孩子第二晚还要取暖，若领不到，公寓就得动用维修金买高价散煤。\n\n正式告示是一张横向表格。左边列街区代码，上面分日期，后面依次是领取仓库、时间、所需清单和户数配额。罗成把整张表又从头到尾念了一遍，所有词都认识。石桥公寓在城北，他看到表中醒目的“北仓”，便在自己的抄本上把这两个字圈了起来；至于公寓煤证角落里的“Q7”，他也读得出，却没有拿它去找对应那一行。排队时，前面一位管理员先看煤证代码，再用手指横着扫过Q6那行，很快转去另一辆车。罗成仍留在北仓队尾。\n\n轮到窗口，工作人员核对煤证后把原告示转向他：Q7当天对应的是西仓，十四时到十五时，并要求本月住户清单和公寓章。罗成带来的清单是上月的。他赶回去换文件，再坐车去西仓，铁门在他前面合上。仓库没有取消石桥公寓的配额，工作人员也没有额外加条件；当天各街区的车已经按表装完，不能从别人的份额里临时拆二十二户。管理员只得用维修金买两车散煤，先撑过两夜。罗成昨晚校过的每一个字，此刻仍原样印在纸上。\n\n第三天，市政厅发布补领安排，格式和上一张完全一样。罗成把煤证压在告示左边，让Q7与表格中的Q7对齐，再沿这一行横着划过日期、西仓、领取时段、当月清单、公寓章和二十二户。他没有抄全文，只在每个要执行的项目下面点一个小黑点。随后把纸折起，其他街区全部藏到背面，只露出Q7这一条；管理员拿过来，只需核对这一行和桌上的材料。原来写满整页的抄本还在旁边，这次却没有派上用场。\n\n补领日的下午，罗成提前到了西仓，带着本月清单和公寓章。窗口按二十二户核完配额，煤票换成装车单，没有补问任何材料。之后回到印刷铺，他仍负责校读整篇文字，但遇到送货单时会把订单号、地址和截止时间放在同一行核；替药店印取药凭条时，会确认姓名、日期和剂量说明有没有被分到错误栏位。朗读能力没有改变，漂亮字也没有变，变化只是纸上的信息开始按实际任务重新连在一起。\n\n新煤送到石桥公寓那晚，管理员把第一铲倒进锅炉。罗成将补领告示折成一小块，夹进锅炉房账夹，只露出Q7那一行。最初那份抄得整整齐齐的全文仍留在后面。新的折痕从纸中央穿过，正好压住他第一次圈起来的“北仓”两个字。",
-    "explanation": "Functional literacy is the ability to understand and use written language, numbers, tables, and symbols to complete real tasks. It includes locating relevant information, recognizing a document’s purpose, combining conditions, and checking a decision, as well as adjusting the way one reads to the task. Fluent reading aloud or elegant handwriting alone does not ensure that a person can use a timetable, form, contract, or set of instructions.",
-    "explanationZh": "功能性读写能力是理解并使用文字、数字、表格和符号完成现实任务的能力，包括定位相关信息、识别文件用途、组合条件并核查决定，还需要依任务调整阅读方式。朗读流利或书写漂亮，并不保证一个人会使用时刻表、表单、合同或操作说明。"
+    "storyBody": "At eight that evening, Daniel stood outside the library and texted his daughter.\n\n“I’m here. Get your coloured pencils out.”\n\nThe doors were locked. Through the glass he could see a row of books. The street atlas he’d reserved had to be in there somewhere. The lockers by the entrance were lit, though. On the bus he’d looked at the library website and seen a big heading that said “Collect books after closing.”\n\nThe screen asked him for a collection code. He opened the text and read its first line twice: “Your atlas is ready for collection.” He couldn’t find a number to enter. His daughter sent him a photo. Her homework was spread across the table, with a green pencil and a blue one laid out neatly beside it.\n\nDaniel went back to the library page and scrolled a little farther. Two lines sat beneath the big heading.\n\n“If you received a code, collect your book from a locker outside.”\n\n“If your text says ‘Collect at the desk,’ come during desk hours.”\n\nHe switched back to the text. Under the book title were the words “Collect at the desk.” The line below said they’d hold it until six on Friday. On the bus, he’d seen “ready for collection” and stopped reading.\n\nHis daughter rang. “Did you get it?”\n\n“No. I’ll have to go to the desk tomorrow. Let’s draw something else tonight.”\n\nBy the time he got home, she’d drawn a little green square on the page. She handed him a pencil. “That’s the park. You draw the bus stop.”\n\nAt lunch the next day, Daniel took his phone to the library desk. The librarian read the text and turned to take the atlas from the shelf. That evening his daughter found her school and drew the route home, one street at a time. As she drew the last turn, the corner of the atlas curled up. Daniel held it flat for her.",
+    "storyBodyZh": "晚上八点，陈峤站在图书馆门外，给女儿发消息。\n\n“我到啦。你把彩笔找出来。”\n\n门已经锁了。他看了看玻璃后面那排书，自己订的城区街道地图册应该就在里面。门边一排小柜子倒亮着灯。他在公交车上看过图书馆网页，记得有一行大字写着“闭馆后也能取书”。\n\n屏幕让他输入取件码。他翻开短信，把最上面的“您的地图册已可领取”读了两遍，没找到一串能输进去的数字。女儿发来一张照片，餐桌上摊开了作业纸，绿色和蓝色的笔整整齐齐摆在旁边。\n\n他又打开图书馆网页，往下滑了一点。大标题下面还有两条。\n\n“收到取件码，请到门外书柜领取。”\n\n“短信注明‘服务台领取’，请在服务台开放时到馆。”\n\n陈峤切回短信，看到书名下面写着“服务台领取”。再往下还有一行，预订保留到周五下午六点。他在路上看见“已可领取”，以为这条消息就读完了。\n\n女儿打来电话：“你拿到书了吗？”\n\n“没有，得明天去柜台。今晚咱俩先画点别的。”\n\n回家时，作业纸上已经画了一个绿色的小方块。女儿把笔递给他：“这个是公园。你画车站。”\n\n第二天午休，陈峤带着手机走到服务台。工作人员看了短信，转身从书架上抽出地图册。晚上，女儿找到学校，把回家的路线一段段画出来。女儿画到最后一个路口，地图册的书角卷了起来。陈峤伸手替她按住。",
+    "explanation": "Daniel could read the words on the notice. To get his book, he had to match the notice to his own text and find where to go and when he could collect it. The same kind of reading helps when we use a form, a timetable or a set of instructions to get something done.",
+    "explanationZh": "陈峤认识告示上的字。事情办成，靠的是把自己的短信和告示对在一起，找出该去哪儿、什么时候能领。日常读表格、通知和说明书时，也要带着自己要办的那件事去找相应的条件。"
   },
   {
     "id": "0031-metacognitive-regulation",
@@ -829,33 +815,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0031",
     "fieldTitle": "Personal skills and development",
     "fieldTitleZh": "个人技能与发展",
-    "title": "Forty Minutes Behind the Badge",
-    "titleZh": "胸牌后的四十分钟",
-    "summary": "A trainee museum guide discovers that her repeated overruns are not caused by an overly long script, but by turning the feeling that “the visitors may not have understood” directly into more explanation—until predictions, evidence, and checkpoints begin to change what she does next.",
-    "summaryZh": "一名博物馆见习讲解员发现，反复超时并不是因为讲稿太长，而是她总把“观众可能没听懂”的感觉直接变成继续解释；直到她让预测、证据和检查点真正改变下一步动作。",
+    "title": "The Six Pairs of Gloves",
+    "titleZh": "那六双手套",
+    "summary": "Nora explains more whenever a visitor frowns. Before the next tour she decides to check a different way.",
+    "summaryZh": "游客一皱眉，宁岚就多讲一点。下一团出发前，她换了个办法判断什么时候该继续。",
     "storyParagraphs": [
-      "Ninglan had only two guided-tour evaluations left. If she passed, she would stay on the National Day holiday roster; if she failed once more, those holiday hours would go to someone else. The museum’s blue route card was always tucked behind her badge, with the latest departure time printed for each of the five galleries. On her first formal tour, she was only a minute or two late through the first two galleries, but at the cracked celadon bowl she spoke for seven minutes longer than planned. By the time the last six visitors reached the restoration workshop, the staff had already begun putting away the tools. Ninglan thought the problem was that she spoke too slowly when nervous, so she cut nearly a third of her script and practised each section until it flowed more smoothly.",
-      "The second rehearsal took place after closing, with no visitors to ask questions and only one colleague following with a stopwatch. Ninglan was even ahead of the blue card through the first two galleries, yet at the celadon bowl she was still six minutes late. She had no extra stories left to cut, but she fell behind again in the mural gallery. Back in the office, she stopped editing the script. Instead, she drew three columns on the back of the blue card: planned departure time, actual departure time, and how certain she had felt that “the listeners had understood.” During the next two empty-gallery rehearsals, she kept the same record and added a small dot whenever she inserted an unplanned sentence.",
-      "When she laid the cards side by side, the delays did not always occur in the same places, but the small dots consistently clustered beside moments of low certainty. If someone frowned, failed to nod, or if a causal link still felt incomplete to her, she would add another example; then she would worry that the transition no longer connected and add one more sentence. Each addition was reasonable on its own and took only tens of seconds, yet even after the time printed on the blue card had passed, she often told herself she could make it up in the next gallery. Ninglan crossed out “speak faster” and replaced it with two actions: when the time was up, first check understanding; if one question could verify it, do not add an explanation first. If the actual time was two minutes behind, keep only essential information in the next section.",
-      "Twelve visitors came for the final evaluation. A family of three fell behind in the first gallery, and at the celadon bowl the child asked a question that was not in Ninglan’s script. She touched the badge at her chest; the blue card showed that she was already two minutes late. Instead of telling both of the stories she had prepared, she asked the child why the crack had not been filled in. The child pointed to the restoration photograph beside the case and said it was a trace left later. Ninglan added one sentence and moved the group on. In the fourth gallery, she crossed out a section of collection history that was optional. By the next doorway, the second hand had moved back close to the time printed on the card.",
-      "In front of the final mural, a visitor suddenly asked what year the work had entered the collection. Ninglan remembered two similar dates but was not certain which one was correct. In the past, she would have started again from the earlier history, talking while she searched for the answer she trusted more. This time she simply placed a black dot in the corner of the blue card, noted that she would verify it after the tour, and continued with what she could confirm. The evaluator neither rescued her nor hurried her. When they reached the restoration workshop, the staff had just set out twelve pairs of gloves, and all three members of the family had made it inside.",
-      "Only after handing the visitors over did Ninglan turn over the blue card behind her badge: two minutes late leaving the third gallery, one minute and twenty seconds recovered in the fourth, final time thirty-nine minutes and forty-six seconds. Before the visitors dispersed, she went back to check the year and wrote the answer beside the black dot. The bottom of the card had been blank. She added one line: “What should I check first next time?” Then she tucked the card behind her badge again."
+      "“Do we get gloves too?” the boy in the red cap asked.",
+      "Nora stood in the workshop doorway with six visitors. Through the glass she could see people with their gloves on and their trays open. A staff member put six unused pairs of gloves back in the drawer.",
+      "“We’ve already shown everyone how to handle the pieces. Come a little earlier next time.”",
+      "It was Nora’s first tour on her own. At the bowl display, someone frowned and she stopped to explain things another way. Farther on, a visitor leaned towards the glass, and she added something else. Forty minutes were up and she was still at the second case.",
+      "A week later she had a different group. Before they set off, she turned her badge over and wrote “10:40” on the back. At the bowl, she was going to try asking one question before deciding how much more to say.",
+      "When they reached the case, she showed them a photo taken before the pieces were lifted, with a number next to each one. “In the workshop you’ll get copies of these pieces, with the same numbers. If the piece in your hand won’t fit, look back at the photo for a clue.”",
+      "A man frowned and leaned towards the glass. Nora nearly started over.",
+      "“Say you’ve got number three, and the other piece won’t fit. Which one would you try next?”",
+      "The girl with a yellow backpack found number three in the photo. Her finger moved a little to one side. “I’d try five first. It’s right next to it in the picture. They might fit.”",
+      "The man took half a step sideways. The glare slid off the photo. “Oh, there’s a five there.”",
+      "Nora asked the others to move a little to the side too. Once the people at the back could see, she led them on. At the little lacquered box she loved talking about, she turned over her badge and checked the wall clock. Five minutes left. She slowed for a step, then kept going towards the workshop.",
+      "Six pairs of gloves were waiting on the table. The girl tucked her yellow backpack under a stool, put on her gloves and picked out pieces three and five. She brought them gently together. The edges met."
     ],
     "storyParagraphsZh": [
-      "宁岚只剩两次带团考核。通过，她就能留在国庆排班里；再失败一次，假期那几天的工时便会给别人。馆方的蓝色路线卡一直夹在她胸牌后面，五个展厅各印着最晚离场时间。第一次正式带团，她在前两厅都只慢了一两分钟，却在那只裂纹青瓷碗前多讲了七分钟，最后六位游客赶到修复体验室时，工作人员已经开始收工具。宁岚以为问题是自己紧张时说得太慢，回去删掉近三分之一讲稿，又把每段练到更顺。",
-      "第二次彩排安排在闭馆后，没有游客提问，一名同事只拿秒表跟在后面。宁岚前两厅甚至比蓝卡快，到了青瓷碗前仍晚了六分钟。她已经没有多余故事可删，却又在壁画厅迟了一次。回办公室后，她没再改讲稿，而是在蓝卡背面画三栏：原定离场时间、实际离场时间、当时自己有多确定“听的人已经明白”。接下来的两次空馆练习，她照样记录，连自己临时补过的句子也在旁边点一个小圆点。",
-      "几张卡摊在一起后，迟到的位置并不完全相同，小圆点却总挤在低把握度那一栏旁边。有人皱眉、没有点头，或她自己觉得某个因果还没讲圆，她就会补一个例子；补完又担心前后没接上，再补一句。那些追加内容每次都合理，单独看也只占几十秒，可一旦蓝卡上的时间已经过去，她仍常告诉自己下一厅可以追回来。宁岚把“讲快一点”划掉，改写两条动作：到点先检查理解；能用一个问题验证的，不先追加解释。若实际时间落后两分钟，下一段只保留必讲信息。",
-      "最后一次考核来了十二位游客。一家三口在第一厅就落后，孩子到了青瓷碗前又问了一个讲稿里没有的问题。宁岚摸到胸牌，蓝卡显示已经晚两分钟。她没有把准备过的两个故事都拿出来，只问孩子为什么这道裂纹没有被补平。孩子指向旁边的修复照片，说那是后来留下的痕迹。宁岚补了一句便带队离开，在第四厅把一段可讲可不讲的收藏史划掉。走到下一个门口时，秒针重新落回蓝卡印着的时间附近。",
-      "最后一幅壁画前，一位游客忽然问到作品入藏的年份。宁岚记得两个相近数字，却没有足够把握。过去她会从前史重新讲起，边讲边寻找自己更相信的那个答案；这次她只在蓝卡角上点了一个黑点，记下展后核实，随后继续讲能够确认的部分。考核员没有替她解围，也没有催促。到修复室门口时，工作人员刚把十二副手套摆上桌，那一家三口也全都跟了进来。",
-      "把游客交过去后，宁岚才翻开胸牌后的蓝卡：第三厅晚两分钟，第四厅追回一分二十秒，最终用时三十九分四十六秒。游客散场前，她又回去查了那个年份，把答案写在黑点旁边。蓝卡最下方原本空着，她添了一行：“下次最先检查什么？”随后把卡片重新夹回胸牌后面。"
+      "“我们也要戴手套吗？”戴红帽的男孩问。",
+      "宁岚带着六名游客站在体验室门口。隔着玻璃，她看见里面的人已经戴上手套，桌上的托盘也打开了。工作人员把没发出去的六双手套收进抽屉。",
+      "“已经讲过怎么拿碎片了。下次早点来。”",
+      "这是宁岚第一次独立带团。她在瓷碗前碰见一个皱眉的游客，就停下来换个说法。再往前，有人靠近玻璃，她又多讲了一段。四十分钟到头，她还在第二个展柜前。",
+      "一周后，她带的是另一拨人。出发前，她把胸牌翻过来，在背面写下“10:40”。这次她想在瓷碗前试试，先问一句，再决定要不要接着讲。",
+      "走到展柜前，她指给大家看一张照片。那是碎片收起来以前拍的，每块旁边都放了一张编号牌。“等会儿你们会拿到仿做的碎片，编号跟照片里的一样。手上的这块要是接不上，先回照片上找线索。”",
+      "她刚说完，一个男人皱起眉，往玻璃前凑了凑。宁岚差点把刚才的话重说一遍。",
+      "“假如你拿着三号，另一块怎么也拼不上，你想先试哪一块？”",
+      "背黄书包的女孩顺着照片找到了三号。她把手指挪了一点：“我先试五号。照片上它俩挨着，说不定能拼上。”",
+      "男人侧开半步，玻璃上那块白晃晃的反光从照片上挪开了。“哦，原来这儿还有个五。”",
+      "宁岚招呼其他人也往旁边站站，等后面的人都看清了，就带大家往前走。路过那只她最爱讲的漆盒时，她翻过胸牌，又看了一眼墙上的钟，还有五分钟。她脚步慢了一下，还是领着大家朝体验室走去。",
+      "桌上已经摆好了六双手套。背黄书包的女孩把书包搁到凳子底下，戴好手套，从托盘里拨出三号和五号。她把两块轻轻靠在一起。边缘合上了。"
     ],
     "conceptName": "Metacognitive regulation",
     "conceptNameZh": "元认知调节",
     "explanationParagraphs": [
-      "Metacognitive regulation involves planning an approach, monitoring understanding or progress, evaluating evidence and results, and adjusting strategy accordingly. Confidence, confusion, predictions, and outcomes become useful only when they inform the next action. It is not endless self-analysis, but a timely check on whether the current method is working and a prior decision about how to change when it is not."
+      "Nora had been explaining more every time she saw someone frown. For the next tour she had a way to check how well her explanation was working. She asked a question, listened to what a visitor could work out and decided what to do next. Planning, checking and adjusting your approach is metacognitive regulation. One answer gives her evidence about one part of the explanation. She can check the rest as she goes."
     ],
     "explanationParagraphsZh": [
-      "元认知调节包括计划方法、监控理解或进展、评价证据与结果，并据此调整策略。信心、困惑、预测和结果只有进入下一步行动才有价值。它不是无休止地分析自己，而是在关键时刻检查当前方法是否有效，并预先决定无效时怎样改变。"
+      "宁岚原先一看到有人皱眉就加讲。后来她给自己准备了个检查办法，用一个问题听听游客懂到了哪一步，再决定怎么讲下去。这种先选办法、边做边检查、发现需要就调整的做法，叫元认知调节。一个人的回答能帮她判断这一点有没有讲清，余下的理解还得用别的表现去看。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -866,58 +864,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Effective self-monitoring is not thinking something through one more time; it is letting predictions, feedback, and deviations change the next strategy in time.",
-      "diagramTitle": "The regulation cycle from planning to adjustment",
+      "intro": "Decide how to check, then use what you see to adjust what you are doing.",
+      "diagramTitle": "Ask one question before explaining more",
       "diagramSteps": [
-        "Set the goal and approach",
-        "Predict and set checkpoints",
-        "Monitor real-world feedback",
-        "Compare results with expectations",
-        "Adjust the strategy and continue"
+        "A frown gets read as confusion",
+        "Plan a time and a check",
+        "Look at what the response reveals",
+        "Adjust to the evidence",
+        "Check what the visitor can do"
       ],
       "diagramStepNotes": [
-        "First clarify what needs to be completed and what approach will be used to move forward.",
-        "Turn progress into observable signals such as time, results, or signs of understanding.",
-        "Record both external outcomes and internal states such as confidence or confusion.",
-        "Identify where the deviation comes from instead of treating every failure as a lack of effort.",
-        "Use pre-set or newly formed rules to change the next action, then expose the new strategy to further feedback."
+        "Nora explains more whenever someone frowns. The group misses its activity.",
+        "Before the next tour she writes 10:40 on her badge and plans to ask visitors what they would try.",
+        "A girl chooses piece five from the photograph. A reflection was keeping another visitor from seeing the number.",
+        "Nora moves the group away from the glare and passes the lacquer box to get to the activity in time.",
+        "The girl puts on her gloves and fits pieces three and five together."
       ],
       "mapping": [
-        "The blue route card behind the badge originally showed only departure times → Having a plan does not mean the plan is being used to regulate action.",
-        "Even after shortening the script, the empty-gallery rehearsal still ran late in different places → Simply speaking faster or cutting content cannot explain the problem.",
-        "Actual time, confidence, and unplanned additions were recorded on the same card → Subjective judgment and objective progress became comparable.",
-        "Check understanding when time is up; if two minutes behind, remove nonessential content → Monitoring information began to trigger specific control actions.",
-        "The final time was thirty-nine minutes and forty-six seconds, followed by “What should I check first next time?” → One successful attempt still feeds into the next cycle of planning and monitoring."
+        "Plan a time and a check → Before the next tour she writes 10:40 on her badge and plans to ask visitors what they would try.",
+        "Adjust to the evidence → Nora moves the group away from the glare and passes the lacquer box to get to the activity in time."
       ],
-      "boundary": "Metacognitive regulation cannot replace professional knowledge, real skill, or reliable information. Poorly designed checkpoints or limited feedback can also mislead; in highly automated or extremely time-pressured tasks, excessive self-monitoring may consume attention.",
-      "reflection": "If Ninglan had noticed only that “I ran over time again,” without comparing her judgment at the time with the actual result, what would she most likely have kept changing?"
+      "boundary": "A frown tells you little by itself. A right answer covers only part of the task. Use observable work as you decide whether to adjust.",
+      "reflection": "A friend goes quiet in front of a parcel machine. What would you ask before deciding whether to help?"
     },
     "moduleZh": {
-      "intro": "真正有效的自我监控，不是多想一遍，而是让预测、反馈和偏差及时改变下一步策略。",
-      "diagramTitle": "从计划到调整的调节循环",
+      "intro": "先约定怎么检查，再根据眼前的表现调整自己正在做的事。",
+      "diagramTitle": "先问一句，再决定讲多久",
       "diagramSteps": [
-        "设定目标与方法",
-        "预测并设置检查点",
-        "监控现实反馈",
-        "比较结果与预期",
-        "调整策略并继续"
+        "皱眉被当成没听懂",
+        "先定一个时间点和检查办法",
+        "从回答里找线索",
+        "依线索调整",
+        "再看做出来没有"
       ],
       "diagramStepNotes": [
-        "先明确要完成什么，以及准备用什么方法推进。",
-        "把进度变成可观察的时间、结果或理解信号。",
-        "同时记录外部结果和自己的把握、困惑等状态。",
-        "发现偏差来自哪里，而不是只把失败归因于不够努力。",
-        "用预先设定或新形成的规则改变下一步行动，再接受新的反馈。"
+        "宁岚遇到有人皱眉就加讲，最后错过给游客准备的体验。",
+        "下一团出发前，她把 10:40 写到胸牌背面，决定听听游客怎么选。",
+        "女孩按照片选了五号，另一位游客只是被玻璃反光挡住。",
+        "宁岚请大家侧开一点，略过自己爱讲的漆盒，赶到体验室。",
+        "女孩戴上手套，把三号和五号合到一起。"
       ],
       "mapping": [
-        "胸牌后的蓝色路线卡原本只印离场时间 → 有计划并不等于会根据计划调节。",
-        "删短讲稿后空馆彩排仍在不同位置超时 → 单纯加快或删内容不能解释问题。",
-        "实际时间、把握度和临时补充被记录在同一张卡上 → 主观感觉与客观进展开始可以比较。",
-        "到点先验证理解、落后两分钟就删去非必讲内容 → 监控信息开始触发具体控制动作。",
-        "最终三十九分四十六秒并留下“下次最先检查什么” → 一次成功仍进入下一轮计划与监控。"
+        "先定一个时间点和检查办法 → 下一团出发前，她把 10:40 写到胸牌背面，决定听听游客怎么选。",
+        "依线索调整 → 宁岚请大家侧开一点，略过自己爱讲的漆盒，赶到体验室。"
       ],
-      "boundary": "元认知调节不能替代专业知识、真实技能或可靠信息。检查点设计错误、反馈过少时，监控也可能误导；在高度自动化或时间极紧的任务中，过度自我监控还可能占用注意力。",
-      "reflection": "如果宁岚只看见“这次又超时”，却不比较自己当时的判断与实际结果，她最可能继续改什么？"
+      "boundary": "一个表情不足以判断理解，一个正确回答也不覆盖整项任务。选一条能看见的表现，边做边调。",
+      "reflection": "朋友盯着自助寄件机不说话，你会先问什么，来决定要不要接手？"
     },
     "referencesZh": [
       {
@@ -960,10 +952,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "Ninglan had only two guided-tour evaluations left. If she passed, she would stay on the National Day holiday roster; if she failed once more, those holiday hours would go to someone else. The museum’s blue route card was always tucked behind her badge, with the latest departure time printed for each of the five galleries. On her first formal tour, she was only a minute or two late through the first two galleries, but at the cracked celadon bowl she spoke for seven minutes longer than planned. By the time the last six visitors reached the restoration workshop, the staff had already begun putting away the tools. Ninglan thought the problem was that she spoke too slowly when nervous, so she cut nearly a third of her script and practised each section until it flowed more smoothly.\n\nThe second rehearsal took place after closing, with no visitors to ask questions and only one colleague following with a stopwatch. Ninglan was even ahead of the blue card through the first two galleries, yet at the celadon bowl she was still six minutes late. She had no extra stories left to cut, but she fell behind again in the mural gallery. Back in the office, she stopped editing the script. Instead, she drew three columns on the back of the blue card: planned departure time, actual departure time, and how certain she had felt that “the listeners had understood.” During the next two empty-gallery rehearsals, she kept the same record and added a small dot whenever she inserted an unplanned sentence.\n\nWhen she laid the cards side by side, the delays did not always occur in the same places, but the small dots consistently clustered beside moments of low certainty. If someone frowned, failed to nod, or if a causal link still felt incomplete to her, she would add another example; then she would worry that the transition no longer connected and add one more sentence. Each addition was reasonable on its own and took only tens of seconds, yet even after the time printed on the blue card had passed, she often told herself she could make it up in the next gallery. Ninglan crossed out “speak faster” and replaced it with two actions: when the time was up, first check understanding; if one question could verify it, do not add an explanation first. If the actual time was two minutes behind, keep only essential information in the next section.\n\nTwelve visitors came for the final evaluation. A family of three fell behind in the first gallery, and at the celadon bowl the child asked a question that was not in Ninglan’s script. She touched the badge at her chest; the blue card showed that she was already two minutes late. Instead of telling both of the stories she had prepared, she asked the child why the crack had not been filled in. The child pointed to the restoration photograph beside the case and said it was a trace left later. Ninglan added one sentence and moved the group on. In the fourth gallery, she crossed out a section of collection history that was optional. By the next doorway, the second hand had moved back close to the time printed on the card.\n\nIn front of the final mural, a visitor suddenly asked what year the work had entered the collection. Ninglan remembered two similar dates but was not certain which one was correct. In the past, she would have started again from the earlier history, talking while she searched for the answer she trusted more. This time she simply placed a black dot in the corner of the blue card, noted that she would verify it after the tour, and continued with what she could confirm. The evaluator neither rescued her nor hurried her. When they reached the restoration workshop, the staff had just set out twelve pairs of gloves, and all three members of the family had made it inside.\n\nOnly after handing the visitors over did Ninglan turn over the blue card behind her badge: two minutes late leaving the third gallery, one minute and twenty seconds recovered in the fourth, final time thirty-nine minutes and forty-six seconds. Before the visitors dispersed, she went back to check the year and wrote the answer beside the black dot. The bottom of the card had been blank. She added one line: “What should I check first next time?” Then she tucked the card behind her badge again.",
-    "storyBodyZh": "宁岚只剩两次带团考核。通过，她就能留在国庆排班里；再失败一次，假期那几天的工时便会给别人。馆方的蓝色路线卡一直夹在她胸牌后面，五个展厅各印着最晚离场时间。第一次正式带团，她在前两厅都只慢了一两分钟，却在那只裂纹青瓷碗前多讲了七分钟，最后六位游客赶到修复体验室时，工作人员已经开始收工具。宁岚以为问题是自己紧张时说得太慢，回去删掉近三分之一讲稿，又把每段练到更顺。\n\n第二次彩排安排在闭馆后，没有游客提问，一名同事只拿秒表跟在后面。宁岚前两厅甚至比蓝卡快，到了青瓷碗前仍晚了六分钟。她已经没有多余故事可删，却又在壁画厅迟了一次。回办公室后，她没再改讲稿，而是在蓝卡背面画三栏：原定离场时间、实际离场时间、当时自己有多确定“听的人已经明白”。接下来的两次空馆练习，她照样记录，连自己临时补过的句子也在旁边点一个小圆点。\n\n几张卡摊在一起后，迟到的位置并不完全相同，小圆点却总挤在低把握度那一栏旁边。有人皱眉、没有点头，或她自己觉得某个因果还没讲圆，她就会补一个例子；补完又担心前后没接上，再补一句。那些追加内容每次都合理，单独看也只占几十秒，可一旦蓝卡上的时间已经过去，她仍常告诉自己下一厅可以追回来。宁岚把“讲快一点”划掉，改写两条动作：到点先检查理解；能用一个问题验证的，不先追加解释。若实际时间落后两分钟，下一段只保留必讲信息。\n\n最后一次考核来了十二位游客。一家三口在第一厅就落后，孩子到了青瓷碗前又问了一个讲稿里没有的问题。宁岚摸到胸牌，蓝卡显示已经晚两分钟。她没有把准备过的两个故事都拿出来，只问孩子为什么这道裂纹没有被补平。孩子指向旁边的修复照片，说那是后来留下的痕迹。宁岚补了一句便带队离开，在第四厅把一段可讲可不讲的收藏史划掉。走到下一个门口时，秒针重新落回蓝卡印着的时间附近。\n\n最后一幅壁画前，一位游客忽然问到作品入藏的年份。宁岚记得两个相近数字，却没有足够把握。过去她会从前史重新讲起，边讲边寻找自己更相信的那个答案；这次她只在蓝卡角上点了一个黑点，记下展后核实，随后继续讲能够确认的部分。考核员没有替她解围，也没有催促。到修复室门口时，工作人员刚把十二副手套摆上桌，那一家三口也全都跟了进来。\n\n把游客交过去后，宁岚才翻开胸牌后的蓝卡：第三厅晚两分钟，第四厅追回一分二十秒，最终用时三十九分四十六秒。游客散场前，她又回去查了那个年份，把答案写在黑点旁边。蓝卡最下方原本空着，她添了一行：“下次最先检查什么？”随后把卡片重新夹回胸牌后面。",
-    "explanation": "Metacognitive regulation involves planning an approach, monitoring understanding or progress, evaluating evidence and results, and adjusting strategy accordingly. Confidence, confusion, predictions, and outcomes become useful only when they inform the next action. It is not endless self-analysis, but a timely check on whether the current method is working and a prior decision about how to change when it is not.",
-    "explanationZh": "元认知调节包括计划方法、监控理解或进展、评价证据与结果，并据此调整策略。信心、困惑、预测和结果只有进入下一步行动才有价值。它不是无休止地分析自己，而是在关键时刻检查当前方法是否有效，并预先决定无效时怎样改变。"
+    "storyBody": "“Do we get gloves too?” the boy in the red cap asked.\n\nNora stood in the workshop doorway with six visitors. Through the glass she could see people with their gloves on and their trays open. A staff member put six unused pairs of gloves back in the drawer.\n\n“We’ve already shown everyone how to handle the pieces. Come a little earlier next time.”\n\nIt was Nora’s first tour on her own. At the bowl display, someone frowned and she stopped to explain things another way. Farther on, a visitor leaned towards the glass, and she added something else. Forty minutes were up and she was still at the second case.\n\nA week later she had a different group. Before they set off, she turned her badge over and wrote “10:40” on the back. At the bowl, she was going to try asking one question before deciding how much more to say.\n\nWhen they reached the case, she showed them a photo taken before the pieces were lifted, with a number next to each one. “In the workshop you’ll get copies of these pieces, with the same numbers. If the piece in your hand won’t fit, look back at the photo for a clue.”\n\nA man frowned and leaned towards the glass. Nora nearly started over.\n\n“Say you’ve got number three, and the other piece won’t fit. Which one would you try next?”\n\nThe girl with a yellow backpack found number three in the photo. Her finger moved a little to one side. “I’d try five first. It’s right next to it in the picture. They might fit.”\n\nThe man took half a step sideways. The glare slid off the photo. “Oh, there’s a five there.”\n\nNora asked the others to move a little to the side too. Once the people at the back could see, she led them on. At the little lacquered box she loved talking about, she turned over her badge and checked the wall clock. Five minutes left. She slowed for a step, then kept going towards the workshop.\n\nSix pairs of gloves were waiting on the table. The girl tucked her yellow backpack under a stool, put on her gloves and picked out pieces three and five. She brought them gently together. The edges met.",
+    "storyBodyZh": "“我们也要戴手套吗？”戴红帽的男孩问。\n\n宁岚带着六名游客站在体验室门口。隔着玻璃，她看见里面的人已经戴上手套，桌上的托盘也打开了。工作人员把没发出去的六双手套收进抽屉。\n\n“已经讲过怎么拿碎片了。下次早点来。”\n\n这是宁岚第一次独立带团。她在瓷碗前碰见一个皱眉的游客，就停下来换个说法。再往前，有人靠近玻璃，她又多讲了一段。四十分钟到头，她还在第二个展柜前。\n\n一周后，她带的是另一拨人。出发前，她把胸牌翻过来，在背面写下“10:40”。这次她想在瓷碗前试试，先问一句，再决定要不要接着讲。\n\n走到展柜前，她指给大家看一张照片。那是碎片收起来以前拍的，每块旁边都放了一张编号牌。“等会儿你们会拿到仿做的碎片，编号跟照片里的一样。手上的这块要是接不上，先回照片上找线索。”\n\n她刚说完，一个男人皱起眉，往玻璃前凑了凑。宁岚差点把刚才的话重说一遍。\n\n“假如你拿着三号，另一块怎么也拼不上，你想先试哪一块？”\n\n背黄书包的女孩顺着照片找到了三号。她把手指挪了一点：“我先试五号。照片上它俩挨着，说不定能拼上。”\n\n男人侧开半步，玻璃上那块白晃晃的反光从照片上挪开了。“哦，原来这儿还有个五。”\n\n宁岚招呼其他人也往旁边站站，等后面的人都看清了，就带大家往前走。路过那只她最爱讲的漆盒时，她翻过胸牌，又看了一眼墙上的钟，还有五分钟。她脚步慢了一下，还是领着大家朝体验室走去。\n\n桌上已经摆好了六双手套。背黄书包的女孩把书包搁到凳子底下，戴好手套，从托盘里拨出三号和五号。她把两块轻轻靠在一起。边缘合上了。",
+    "explanation": "Nora had been explaining more every time she saw someone frown. For the next tour she had a way to check how well her explanation was working. She asked a question, listened to what a visitor could work out and decided what to do next. Planning, checking and adjusting your approach is metacognitive regulation. One answer gives her evidence about one part of the explanation. She can check the rest as she goes.",
+    "explanationZh": "宁岚原先一看到有人皱眉就加讲。后来她给自己准备了个检查办法，用一个问题听听游客懂到了哪一步，再决定怎么讲下去。这种先选办法、边做边检查、发现需要就调整的做法，叫元认知调节。一个人的回答能帮她判断这一点有没有讲清，余下的理解还得用别的表现去看。"
   },
   {
     "id": "0031-self-efficacy",
@@ -972,33 +964,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0031",
     "fieldTitle": "Personal skills and development",
     "fieldTitleZh": "个人技能与发展",
-    "title": "Before the Green Light Comes On",
-    "titleZh": "绿灯亮起以前",
-    "summary": "A trainee station worker who already has the basic skills for announcements but keeps avoiding the real microphone gradually updates her judgment of “Can I finish this live?” through a series of verifiable on-the-job completions.",
-    "summaryZh": "一名已经具备播报基本技能、却总避开真实麦克风的见习站务员，通过一系列可核验的现场完成记录，逐步更新自己对“我能不能在现场把它做完”的判断。",
+    "title": "She Still Had the Microphone",
+    "titleZh": "话筒还在手里",
+    "summary": "Mia never struggles in practice, but a radio call breaks her first live announcement. The next time a sound interrupts her, she keeps hold of the microphone.",
+    "summaryZh": "余南在练习室总能播完，真开麦却被一声对讲机打断。再有声音打断她时，她还握着话筒。",
     "storyParagraphs": [
-      "Yunan’s temporary contract had only three weeks left. To become a permanent station worker, she had to complete two live announcements independently during her final assessment shift. Six months earlier, the first time she used the microphone, her mind had gone blank after the words “Platform Two.” She fell silent for several seconds until the shift supervisor took over. Since then, she had always volunteered for ticket checks and passenger questions, leaving shifts that required announcements to someone else. Yet she continued to pass every weekly studio assessment: the same two announcement formats, the same train and platform information, and even the restart phrasing under simulated crowd noise had never caused a problem. The difficulty appeared only when the green indicator light on the real control desk came on.",
-      "The shift supervisor stopped letting colleagues take turns telling her to “relax.” He clipped a small record card beside the control desk and first had Yunan make a cleaning announcement on an empty platform after closing. She completed it and wrote down the date herself. Two days later, during a quieter midday period, she made a routine platform-change announcement and completed that as well. On the third attempt, a new platform number came through her headset before it had been confirmed. She did not guess. She stopped and asked dispatch to verify it before she announced anything. The card did not say “failure.” It recorded only the task, whether it was completed, and whether any incorrect information had been broadcast.",
-      "The fourth task was still the platform-change announcement she had long known, except that it was moved to the evening; the fifth used the same wording, but with more waiting passengers and louder background noise. Before each live announcement, Yunan wrote at the edge of the card how likely she thought she was to complete it, then recorded the result afterward. On the first three she had written only four or five out of ten, yet she completed them in succession; even the deliberate stop had produced no incorrect announcement. After the fifth task, she looked at the row of “completed” entries and the single “information unconfirmed—stopped.” For the first time, she did not wait for the supervisor to assign her. She wrote her own name beside a short rush-hour announcement for the next day.",
-      "On the afternoon of the permanent-post assessment, a fault on a neighbouring line turned the two routine notices into an unexpected platform change. The concourse was noisy, and the queue stretched to the stairs. Under the rules, the shift supervisor could simply make the announcement himself, while Yunan would have to wait for the next assessment round. Her palm was still damp when she reached for the microphone, and her fingers paused at the edge of its base. The record card lay beneath them: five completed tasks, one deliberate stop because information was unconfirmed, zero incorrect announcements. She pushed the card aside and drew the microphone toward her.",
-      "When the green indicator light came on, the first sentence was smooth. Halfway through the second, just as she reached the destination, a passenger beside the booth tapped on the glass with a question. Yunan paused for two seconds, and the sentence she had been saying disappeared from her mind. She did not hand the microphone back. Instead, she used the restart phrasing she had already mastered in the studio and announced the train, destination, and new platform again. The crowd began to move. After she finished, dispatch added a door-opening direction. Yunan waited for it to appear on the screen, then opened the microphone a second time and gave the additional information separately. The shift supervisor only ticked two boxes on the assessment sheet.",
-      "Yunan received a permanent place on the roster. Before her first announcement the next morning, she still checked the script, and she did not claim that she would never feel nervous again. When the green light came on, she did not look toward the shift supervisor. Instead, she turned the record card over, ready to log the next task. The final line on the front read: six completed, one deliberate stop, zero incorrect announcements."
+      "“Attention, please—”",
+      "The radio on the desk crackled. Mia waited for it to go quiet, then looked back at the screen for the line she’d been reading. She couldn’t find it. Several people on the platform looked up. Nothing came from the speakers.",
+      "Her supervisor touched the back of her hand. Mia let go. He took the microphone and read the message dispatch had confirmed, all the way from the beginning. Now the people on the platform knew where to go.",
+      "In the practice room Mia could read a whole announcement without trouble. After that day, whenever there was one to make over the speakers, she always found something else to do. She checked a screen. She sorted the schedules. She’d rather sort them twice.",
+      "One night, just before the last train, only a few people were left in the station. Her supervisor was on the phone and pointed to the screen. Dispatch had just confirmed that the late train was still ten minutes away.",
+      "Mia checked the train number and picked up the microphone. Mia spoke slowly. When she got to the end, she waited a moment. Her supervisor was still on the phone. This time she’d done the whole announcement herself. Through the window, she saw someone with a travel bag sit back down. The green light went out. She set her hand on the desk and realised she’d been clenching it.",
+      "Later, in the practice room, she asked her supervisor to do one thing. “Halfway through, could you knock on the desk?”",
+      "He did. Mia looked up. She didn’t look for her place. She started from the top. She made it all the way to the platform number.",
+      "A few days later the station was packed with people heading home. Dispatch sent word of a platform change. Her supervisor reached for the microphone. Mia pulled the confirmed announcement towards her first.",
+      "“I’ll do this one.”",
+      "She checked the train number and the new platform, then switched on the microphone. She’d just said “Attention, please” when a cleaning cart rattled over the threshold outside. Mia paused. She still had the microphone in her hand.",
+      "“Attention, please. The train to River Bend will now leave from platform three. Please go to platform three to board.”",
+      "Through the window, a man looking at his phone raised his head. He checked the signs and walked away pulling a red suitcase. A little later Mia saw that suitcase again on the opposite platform. The train doors opened, and the man lifted it aboard."
     ],
     "storyParagraphsZh": [
-      "余南的临时合同只剩三周。想转成正式站务员，她必须在最后一次考核班次里独立完成两条现场播报。半年前第一次上麦时，她说到“二号站台”后突然脑中一片空白，沉默了几秒，最后由值班长接过话筒。从那以后，她总主动去做检票和问询，把需要上麦的班次让给别人。可每周的录音室考核她一直合格：同样的两套通知格式、同样的车次与站台信息，连模拟人群噪声下的重启句式也从未出错。问题只在控制台那盏绿色指示灯真正亮起时。",
-      "值班长不再让同事轮流劝她“放轻松”。他在控制台旁夹了一张小记录卡，先让余南在闭站后的空站台播一条清洁通知。她完成后，自己写下日期。两天后，她在午间客流较少时播普通换台通知，也完整说完。第三次耳机里临时传来一个尚未确认的新站台号，她没有猜，直接停下，请调度核实后再播。卡上没有写“失败”，只记了任务、是否完成，以及有没有播出错误信息。",
-      "第四次仍是她早已练熟的换台通知，只把时段移到傍晚；第五次也是同样的句式，只是候车的人更多、背景更吵。余南每次上麦前都在卡边写一个自己估计的完成把握，播完再记结果。前三次她都只写四成或五成，却连续完成；那次主动停止也没有造成错误广播。第五次结束后，她盯着一排“完成”和一个“信息未确认，停止”，第一次没有等值班长分配，主动把第二天晚高峰的一条短通知写到自己名字下面。",
-      "转正考核那天下午，邻线故障，原本两次例行通知变成临时换台。大厅里很吵，队伍排到楼梯口。按规定，值班长可以直接代播，余南则只能等下一轮考核。她伸手拿话筒时掌心仍发凉，手指在底座边停了一下。记录卡正压在那里：五次完成，一次因信息未确认主动停止，错误播出零次。她把卡往旁边推开，拉过话筒。",
-      "绿色指示灯亮起后，第一句很顺。第二句刚说到目的地，旁边一名乘客敲玻璃询问，余南停了两秒，原来的句子从脑中断掉。她没有把话筒递回去，而是用自己在录音室早已会的重启句式，重新报车次、目的地和新站台。人群开始移动。播完后，调度又追加一个车门方向，她先等屏幕确认，再第二次开麦，把补充内容单独说完。值班长只在考核表上勾了两个格。",
-      "余南拿到了正式排班。第二天清晨第一条播报前，她仍先核对稿子，也没有说自己以后不会紧张。绿灯亮起时，她没有去看值班长，而是把记录卡翻到背面，准备记下一次任务。正面最后一行是：完成六次，主动停止一次，错误播出零次。"
+      "“旅客请注意——”",
+      "桌边的对讲机响了。余南等它安静下来，再去找屏幕上刚才念到的那行字。怎么也找不着。站台上几个人抬着头，喇叭里什么也没有。",
+      "组长轻轻碰了碰她的手背。余南松了手。他接过话筒，把调度确认过的消息从头念了一遍。站台上的人这才知道该往哪儿走。",
+      "在练习室里，余南早就能把一整条通知念下来。可自那天以后，真到要开麦，她总有事可做。核对屏幕，整理时刻表，她宁可再整理一遍时刻表。",
+      "有一晚快到末班了，车站只剩几个人。组长在接电话，抬手指了指屏幕。调度刚确认过，晚点的列车还得再等十分钟。",
+      "余南核对车次，拿起话筒。她说得有点慢。最后一句说完，她等了一下，组长还在讲电话。这一回，那条通知是她自己念完的。窗外，一个提着旅行袋的人又坐了回去。绿灯灭了。她把手放到桌上，发现刚才一直攥着拳头。",
+      "后来在练习室里，她请组长做一件事。“你等我念到一半，敲一下桌子。”",
+      "组长照做。余南抬了抬头，没去找念到哪儿了。她从第一句重新念，一直念到站台号。",
+      "过了几天，傍晚的候车厅挤满了人。调度发来一条改站台的通知。组长伸手去拿话筒，余南先把确认过的播报稿拉到自己面前。",
+      "“这条我来。”",
+      "她核对车次和新站台，按下开关。刚说完“旅客请注意”，门外一辆清洁车轧过门槛，哐当一声。余南停了一下。她的手还握着话筒。",
+      "“旅客请注意。开往河湾的列车改到三号站台。请前往三号站台候车。”",
+      "窗外，一个低头看手机的男人抬起头。他看了看指示牌，拖着红箱子走了。过了一会儿，余南在对面站台又看见了那只红箱子。车门开了，男人提着它上了车。"
     ],
     "conceptName": "Self-efficacy",
     "conceptNameZh": "自我效能感",
     "explanationParagraphs": [
-      "Self-efficacy is a person’s belief that they can organise and carry out the actions required for a particular task. It influences choice, effort, persistence, and recovery after setbacks. It is not general confidence and cannot replace real competence. Gradually accumulated mastery experiences, suitable modelling, feedback, and interpretations of stress can provide evidence for that belief."
+      "Mia already had the skills to make an announcement. Completing one live and practising how to start over gave her reason to believe she could get through another. That judgement about whether you can do a particular thing in a particular situation is self-efficacy. It changes with experience. Mia still had to check the information, and she still felt nervous when she spoke."
     ],
     "explanationParagraphsZh": [
-      "自我效能感是人对自己能否组织并完成某项具体任务所需行动的信念，会影响选择、努力、坚持和受挫后的恢复。它不等于泛泛自信，也不能替代真实能力。逐步获得的成功经验、合适示范、反馈以及对紧张反应的解释，能为这种信念提供依据。"
+      "余南原本就有播报的本事。实播完成一次、打断后也练过怎么接，她开始相信自己能把这条通知播完。人对自己在这样的情境里能不能完成这件事的判断，叫自我效能感。它会跟着经验变化。余南上麦前照样要核对信息，开口时也还是会紧张。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -1009,58 +1015,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Whether a person starts, and whether they continue after difficulty, often depends on their judgment of whether they can complete this specific task.",
-      "diagramTitle": "Updating self-efficacy in a specific task",
+      "intro": "Finishing a task yourself can change what you expect to be able to do the next time.",
+      "diagramTitle": "From knowing the announcement to taking the microphone",
       "diagramSteps": [
-        "Face a specific task",
-        "Form a judgment about completion",
-        "Choose whether to engage and persist",
-        "Gain credible evidence from results",
-        "Update the judgment and take on the next step"
+        "Practice goes well, then a live interruption stops her",
+        "Finish a live announcement in a quieter slot",
+        "Rehearse recovering from an interruption",
+        "Choose to take the mic in a new situation",
+        "Let the outcome add to the evidence"
       ],
       "diagramStepNotes": [
-        "The judgment should concern a specific task, not a broad question of whether “I am capable.”",
-        "Past experience, feedback, and current state all influence the perceived likelihood of success.",
-        "That judgment affects whether a person starts, how much they invest, and whether they continue when they get stuck.",
-        "Real completion, appropriate withdrawal, and clear feedback all provide new evidence about capability.",
-        "Once the judgment is updated, a person may be willing to take on a more demanding but still feasible task."
+        "A radio call makes Mia lose her place and the supervisor takes over.",
+        "She checks the delay and reads the whole notice herself, even though she speaks slowly.",
+        "She asks the supervisor to knock mid-sentence and practises restarting from the top.",
+        "She checks the platform change, takes the mic and restarts after a noise outside.",
+        "The passenger with the red case boards from the new platform. Mia has handled a disruption live."
       ],
       "mapping": [
-        "She consistently passed studio assessments but kept giving real microphone shifts to others → Basic skill and belief about a specific task can be out of sync.",
-        "Live tasks began with simple announcements during low-traffic periods → Manageable but real tasks provided credible mastery experiences.",
-        "One deliberate stop because information was unconfirmed, with zero incorrect announcements → Self-efficacy is not bravado; a correct withdrawal can also calibrate judgment.",
-        "After five consecutive live results, she volunteered for a rush-hour announcement → New evidence changed her choice and level of engagement.",
-        "After a brief lapse during the assessment, she continued with a restart phrase she had already mastered → The change appeared in persistence and recovery, not merely in learning a new technique."
+        "Finish a live announcement in a quieter slot → She checks the delay and reads the whole notice herself, even though she speaks slowly.",
+        "Choose to take the mic in a new situation → She checks the platform change, takes the mic and restarts after a noise outside."
       ],
-      "boundary": "Self-efficacy cannot create skills that do not exist, nor can it remove equipment failures, incorrect information, or real danger. Excessive and poorly calibrated confidence can also lead to bad choices, so mastery evidence should be considered together with actual competence, feedback, and task difficulty.",
-      "reflection": "What truly changed for Yunan: whether she knew how to make the announcement, or how she judged her ability to carry out what she already knew in a real setting?"
+      "boundary": "Self-efficacy concerns what someone expects they can do in a particular situation. Experience can change that expectation, while checking and practising remain important.",
+      "reflection": "A colleague knows her demo but dreads being interrupted by questions. What small, real practice would you set up?"
     },
     "moduleZh": {
-      "intro": "人是否愿意开始、遇阻后是否继续，常取决于他对自己能否完成这项具体任务的判断。",
-      "diagramTitle": "具体任务中的自我效能更新",
+      "intro": "亲手做成一次，能改变人对自己下次能否应付这种情境的判断。",
+      "diagramTitle": "从知道怎么播到愿意自己接过话筒",
       "diagramSteps": [
-        "面对具体任务",
-        "形成完成判断",
-        "选择是否投入与坚持",
-        "从结果获得可信证据",
-        "更新判断并承担下一步"
+        "排练会，实播卡住",
+        "在较静时段自己播完一次",
+        "练习遇到打断怎么办",
+        "在新的现场主动开麦",
+        "用行动结果补上证据"
       ],
       "diagramStepNotes": [
-        "判断必须针对具体任务，而不是笼统的“我行不行”。",
-        "过去经历、反馈和当下状态都会影响对成功可能性的判断。",
-        "这种判断会影响是否开始、投入多少以及卡住后是否继续。",
-        "真实完成、合理退出和明确反馈都会提供新的能力证据。",
-        "判断被更新后，人可能愿意承担更高一级但仍可行的任务。"
+        "对讲机一响，余南找不到念到哪里，组长接手。",
+        "核对晚点消息后，她慢慢把整条通知念完。",
+        "她请组长半途敲桌，练一遍从头接回。",
+        "改站台时她先核对，再拿话筒。外面一响，她停一停又从头来。",
+        "提红箱子的旅客在新站台上了车，她已有一次应对干扰的实播经验。"
       ],
       "mapping": [
-        "录音室考核长期合格，却总把真实上麦班次让给别人 → 基本技能与具体任务信念可以不同步。",
-        "低客流现场从简单通知开始 → 可完成但真实的任务提供可信掌握经验。",
-        "一次因信息未确认主动停止且零错误 → 自我效能不是逞强，正确退出也能校准判断。",
-        "连续五次现场结果后主动认领晚高峰通知 → 新证据改变了她的选择与投入。",
-        "考核中短暂断句后继续使用早已掌握的重启句式 → 变化体现在受挫后的坚持与恢复，而不只是新学会技巧。"
+        "在较静时段自己播完一次 → 核对晚点消息后，她慢慢把整条通知念完。",
+        "在新的现场主动开麦 → 改站台时她先核对，再拿话筒。外面一响，她停一停又从头来。"
       ],
-      "boundary": "自我效能感不能创造不存在的技能，也不能消除设备故障、错误信息或真实危险。过高而失准的信心同样可能带来错误选择，因此可信经验应与实际能力、反馈和任务难度一起判断。",
-      "reflection": "余南真正改变的，是她会不会播，还是她如何判断自己在真实现场能不能把已经会的动作做完？"
+      "boundary": "自我效能感涉及对一项具体任务的判断。一次经验能改变把握，核对事实和应急练习仍然有用。",
+      "reflection": "同事会做演示，却害怕被提问打断。你会给她哪种小规模的真实练习？"
     },
     "referencesZh": [
       {
@@ -1103,10 +1103,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "Yunan’s temporary contract had only three weeks left. To become a permanent station worker, she had to complete two live announcements independently during her final assessment shift. Six months earlier, the first time she used the microphone, her mind had gone blank after the words “Platform Two.” She fell silent for several seconds until the shift supervisor took over. Since then, she had always volunteered for ticket checks and passenger questions, leaving shifts that required announcements to someone else. Yet she continued to pass every weekly studio assessment: the same two announcement formats, the same train and platform information, and even the restart phrasing under simulated crowd noise had never caused a problem. The difficulty appeared only when the green indicator light on the real control desk came on.\n\nThe shift supervisor stopped letting colleagues take turns telling her to “relax.” He clipped a small record card beside the control desk and first had Yunan make a cleaning announcement on an empty platform after closing. She completed it and wrote down the date herself. Two days later, during a quieter midday period, she made a routine platform-change announcement and completed that as well. On the third attempt, a new platform number came through her headset before it had been confirmed. She did not guess. She stopped and asked dispatch to verify it before she announced anything. The card did not say “failure.” It recorded only the task, whether it was completed, and whether any incorrect information had been broadcast.\n\nThe fourth task was still the platform-change announcement she had long known, except that it was moved to the evening; the fifth used the same wording, but with more waiting passengers and louder background noise. Before each live announcement, Yunan wrote at the edge of the card how likely she thought she was to complete it, then recorded the result afterward. On the first three she had written only four or five out of ten, yet she completed them in succession; even the deliberate stop had produced no incorrect announcement. After the fifth task, she looked at the row of “completed” entries and the single “information unconfirmed—stopped.” For the first time, she did not wait for the supervisor to assign her. She wrote her own name beside a short rush-hour announcement for the next day.\n\nOn the afternoon of the permanent-post assessment, a fault on a neighbouring line turned the two routine notices into an unexpected platform change. The concourse was noisy, and the queue stretched to the stairs. Under the rules, the shift supervisor could simply make the announcement himself, while Yunan would have to wait for the next assessment round. Her palm was still damp when she reached for the microphone, and her fingers paused at the edge of its base. The record card lay beneath them: five completed tasks, one deliberate stop because information was unconfirmed, zero incorrect announcements. She pushed the card aside and drew the microphone toward her.\n\nWhen the green indicator light came on, the first sentence was smooth. Halfway through the second, just as she reached the destination, a passenger beside the booth tapped on the glass with a question. Yunan paused for two seconds, and the sentence she had been saying disappeared from her mind. She did not hand the microphone back. Instead, she used the restart phrasing she had already mastered in the studio and announced the train, destination, and new platform again. The crowd began to move. After she finished, dispatch added a door-opening direction. Yunan waited for it to appear on the screen, then opened the microphone a second time and gave the additional information separately. The shift supervisor only ticked two boxes on the assessment sheet.\n\nYunan received a permanent place on the roster. Before her first announcement the next morning, she still checked the script, and she did not claim that she would never feel nervous again. When the green light came on, she did not look toward the shift supervisor. Instead, she turned the record card over, ready to log the next task. The final line on the front read: six completed, one deliberate stop, zero incorrect announcements.",
-    "storyBodyZh": "余南的临时合同只剩三周。想转成正式站务员，她必须在最后一次考核班次里独立完成两条现场播报。半年前第一次上麦时，她说到“二号站台”后突然脑中一片空白，沉默了几秒，最后由值班长接过话筒。从那以后，她总主动去做检票和问询，把需要上麦的班次让给别人。可每周的录音室考核她一直合格：同样的两套通知格式、同样的车次与站台信息，连模拟人群噪声下的重启句式也从未出错。问题只在控制台那盏绿色指示灯真正亮起时。\n\n值班长不再让同事轮流劝她“放轻松”。他在控制台旁夹了一张小记录卡，先让余南在闭站后的空站台播一条清洁通知。她完成后，自己写下日期。两天后，她在午间客流较少时播普通换台通知，也完整说完。第三次耳机里临时传来一个尚未确认的新站台号，她没有猜，直接停下，请调度核实后再播。卡上没有写“失败”，只记了任务、是否完成，以及有没有播出错误信息。\n\n第四次仍是她早已练熟的换台通知，只把时段移到傍晚；第五次也是同样的句式，只是候车的人更多、背景更吵。余南每次上麦前都在卡边写一个自己估计的完成把握，播完再记结果。前三次她都只写四成或五成，却连续完成；那次主动停止也没有造成错误广播。第五次结束后，她盯着一排“完成”和一个“信息未确认，停止”，第一次没有等值班长分配，主动把第二天晚高峰的一条短通知写到自己名字下面。\n\n转正考核那天下午，邻线故障，原本两次例行通知变成临时换台。大厅里很吵，队伍排到楼梯口。按规定，值班长可以直接代播，余南则只能等下一轮考核。她伸手拿话筒时掌心仍发凉，手指在底座边停了一下。记录卡正压在那里：五次完成，一次因信息未确认主动停止，错误播出零次。她把卡往旁边推开，拉过话筒。\n\n绿色指示灯亮起后，第一句很顺。第二句刚说到目的地，旁边一名乘客敲玻璃询问，余南停了两秒，原来的句子从脑中断掉。她没有把话筒递回去，而是用自己在录音室早已会的重启句式，重新报车次、目的地和新站台。人群开始移动。播完后，调度又追加一个车门方向，她先等屏幕确认，再第二次开麦，把补充内容单独说完。值班长只在考核表上勾了两个格。\n\n余南拿到了正式排班。第二天清晨第一条播报前，她仍先核对稿子，也没有说自己以后不会紧张。绿灯亮起时，她没有去看值班长，而是把记录卡翻到背面，准备记下一次任务。正面最后一行是：完成六次，主动停止一次，错误播出零次。",
-    "explanation": "Self-efficacy is a person’s belief that they can organise and carry out the actions required for a particular task. It influences choice, effort, persistence, and recovery after setbacks. It is not general confidence and cannot replace real competence. Gradually accumulated mastery experiences, suitable modelling, feedback, and interpretations of stress can provide evidence for that belief.",
-    "explanationZh": "自我效能感是人对自己能否组织并完成某项具体任务所需行动的信念，会影响选择、努力、坚持和受挫后的恢复。它不等于泛泛自信，也不能替代真实能力。逐步获得的成功经验、合适示范、反馈以及对紧张反应的解释，能为这种信念提供依据。"
+    "storyBody": "“Attention, please—”\n\nThe radio on the desk crackled. Mia waited for it to go quiet, then looked back at the screen for the line she’d been reading. She couldn’t find it. Several people on the platform looked up. Nothing came from the speakers.\n\nHer supervisor touched the back of her hand. Mia let go. He took the microphone and read the message dispatch had confirmed, all the way from the beginning. Now the people on the platform knew where to go.\n\nIn the practice room Mia could read a whole announcement without trouble. After that day, whenever there was one to make over the speakers, she always found something else to do. She checked a screen. She sorted the schedules. She’d rather sort them twice.\n\nOne night, just before the last train, only a few people were left in the station. Her supervisor was on the phone and pointed to the screen. Dispatch had just confirmed that the late train was still ten minutes away.\n\nMia checked the train number and picked up the microphone. Mia spoke slowly. When she got to the end, she waited a moment. Her supervisor was still on the phone. This time she’d done the whole announcement herself. Through the window, she saw someone with a travel bag sit back down. The green light went out. She set her hand on the desk and realised she’d been clenching it.\n\nLater, in the practice room, she asked her supervisor to do one thing. “Halfway through, could you knock on the desk?”\n\nHe did. Mia looked up. She didn’t look for her place. She started from the top. She made it all the way to the platform number.\n\nA few days later the station was packed with people heading home. Dispatch sent word of a platform change. Her supervisor reached for the microphone. Mia pulled the confirmed announcement towards her first.\n\n“I’ll do this one.”\n\nShe checked the train number and the new platform, then switched on the microphone. She’d just said “Attention, please” when a cleaning cart rattled over the threshold outside. Mia paused. She still had the microphone in her hand.\n\n“Attention, please. The train to River Bend will now leave from platform three. Please go to platform three to board.”\n\nThrough the window, a man looking at his phone raised his head. He checked the signs and walked away pulling a red suitcase. A little later Mia saw that suitcase again on the opposite platform. The train doors opened, and the man lifted it aboard.",
+    "storyBodyZh": "“旅客请注意——”\n\n桌边的对讲机响了。余南等它安静下来，再去找屏幕上刚才念到的那行字。怎么也找不着。站台上几个人抬着头，喇叭里什么也没有。\n\n组长轻轻碰了碰她的手背。余南松了手。他接过话筒，把调度确认过的消息从头念了一遍。站台上的人这才知道该往哪儿走。\n\n在练习室里，余南早就能把一整条通知念下来。可自那天以后，真到要开麦，她总有事可做。核对屏幕，整理时刻表，她宁可再整理一遍时刻表。\n\n有一晚快到末班了，车站只剩几个人。组长在接电话，抬手指了指屏幕。调度刚确认过，晚点的列车还得再等十分钟。\n\n余南核对车次，拿起话筒。她说得有点慢。最后一句说完，她等了一下，组长还在讲电话。这一回，那条通知是她自己念完的。窗外，一个提着旅行袋的人又坐了回去。绿灯灭了。她把手放到桌上，发现刚才一直攥着拳头。\n\n后来在练习室里，她请组长做一件事。“你等我念到一半，敲一下桌子。”\n\n组长照做。余南抬了抬头，没去找念到哪儿了。她从第一句重新念，一直念到站台号。\n\n过了几天，傍晚的候车厅挤满了人。调度发来一条改站台的通知。组长伸手去拿话筒，余南先把确认过的播报稿拉到自己面前。\n\n“这条我来。”\n\n她核对车次和新站台，按下开关。刚说完“旅客请注意”，门外一辆清洁车轧过门槛，哐当一声。余南停了一下。她的手还握着话筒。\n\n“旅客请注意。开往河湾的列车改到三号站台。请前往三号站台候车。”\n\n窗外，一个低头看手机的男人抬起头。他看了看指示牌，拖着红箱子走了。过了一会儿，余南在对面站台又看见了那只红箱子。车门开了，男人提着它上了车。",
+    "explanation": "Mia already had the skills to make an announcement. Completing one live and practising how to start over gave her reason to believe she could get through another. That judgement about whether you can do a particular thing in a particular situation is self-efficacy. It changes with experience. Mia still had to check the information, and she still felt nervous when she spoke.",
+    "explanationZh": "余南原本就有播报的本事。实播完成一次、打断后也练过怎么接，她开始相信自己能把这条通知播完。人对自己在这样的情境里能不能完成这件事的判断，叫自我效能感。它会跟着经验变化。余南上麦前照样要核对信息，开口时也还是会紧张。"
   },
   {
     "id": "0031-deliberate-practice",
@@ -1115,33 +1115,65 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0031",
     "fieldTitle": "Personal skills and development",
     "fieldTitleZh": "个人技能与发展",
-    "title": "The Last Eight Centimeters",
+    "title": "The Last Eight Centimetres",
     "titleZh": "最后八厘米",
-    "summary": "A tailoring apprentice finds that making whole skirts faster does not make the last eight centimeters of an invisible zipper lie flat, so she removes that weakest segment from the familiar routine and makes every piece of feedback change the next attempt directly.",
-    "summaryZh": "一名裁缝学徒发现，整件裙子做得越来越快，却没有让隐形拉链的最后八厘米变平；她于是把最弱的一小段从熟练流程中拆出来，让每次反馈都能直接改变下一次动作。",
+    "summary": "The fourteenth skirt puckers like the first. Nora asks how long she spends on the last eight centimetres of the zip.",
+    "summaryZh": "第十四条裙子的拉链和第一条一样鼓。舒兰让师傅单独计了最后八厘米的时间。",
     "storyParagraphs": [
-      "Shulan had eighteen days left before the workshop assignment test. If she earned a place on the advanced machine, she would receive a fixed monthly allowance; if she failed, she would remain a temporary fill-in. Her speed on a full skirt was already among the best. Her cutting, waistband work, and pressing were steady. Only the final eight centimeters of an invisible zipper tended to ripple slightly. During rush production, the faint waves were hard to see after pressing, but the assignment test would inspect the zipper seam before pressing. Shulan assumed she simply had not done enough repetitions, so every evening after work she made two additional skirts from start to finish.",
-      "A week later, she had completed fourteen extra skirts. Her average time for a whole garment had fallen from twenty-one minutes to nineteen, but the rework marks on the final eight centimeters had barely decreased. Shulan first suspected that the old machine was feeding unevenly and asked the master tailor to inspect it. He did not change machines. Using the same machine, the same roll of zipper, and Shulan’s leftover fabric, he stitched a section that lay flat on the table. Back at her own station, Shulan timed the full process for the first time. Of the nineteen minutes, she spent only seven seconds passing through those eight troublesome centimeters. Two extra skirts gave her almost forty more minutes of practice, but only fourteen additional seconds on the actual problem.",
-      "The next day, she stopped using full skirt panels. Instead, she cut a stack of twenty-centimeter scraps and drew a red line across the final eight centimeters of each piece. She lowered the machine speed at first. After each strip, she immediately laid it flat and placed a thin steel ruler beside it to see where the ripple began. The master tailor made only one mark on one sample: once she crossed the red line, her left hand began drawing the fabric edge outward too early. Shulan adjusted the movement and stitched six flat samples in a row at low speed. One speed setting higher, the fourth sample rippled again. That single correction had not solved the problem automatically. She put a red dot where the wave appeared, and on the next sample watched only the position of her hand and the feeding rhythm.",
-      "For the first two days, she tried to take advantage of the momentum and practised late into the night. In the later rounds the red dots multiplied, and her wrist began to ache. From the third day, she divided practice into twenty-five-minute rounds and left the machine between rounds to move her fingers. She increased the speed only after four flat samples in a row; if two samples rippled consecutively, she returned to the previous setting and checked where the first red dot appeared. At the end of each round, she clipped the flattest and most wrinkled samples side by side under the lamp. By the twelfth day, the stack of scrap fabric was thick. The red lines remained, but the red dots had gone from a string of marks to only a few scattered ones.",
-      "On the night before the test, the workshop received a rush order for formal dresses, and anyone who stayed late could earn double hourly pay. Shulan calculated the rent, but still finished only her normal shift and went home to sleep, giving up one night of overtime pay. The next day, the examiner first inspected an unpressed invisible-zipper sample and then allowed those who passed to begin the timed full garment. At the point corresponding to the red line, Shulan did not deliberately slow down; she fed the fabric at the speed she had already practised to stability. The sample lay flat and passed. She also completed the full skirt within the time limit, although she lost points for one corner of the waistband.",
-      "That afternoon, the assignment list was posted beside the door. Shulan had passed in fifth place. The first-place finisher had submitted nine minutes earlier, and two others had higher waistband scores. She did not take the entire stack of practice scraps with her. She pulled out the last piece and the first one, held them together for a few seconds, then cut off the section marked by the eight-centimeter red line and tucked it beneath the needle box on her new machine."
+      "Nora hung up the fourteenth dress and stepped back. The fabric puckered at the bottom of the zipper, just as it had on the first one.",
+      "She wanted a regular spot at the zipper machine. It would mean a little extra in her pay every month. The rest of the dress gave her no trouble, but the fabric bunched up in the last eight centimetres of the zipper. For seven evenings she’d stayed behind after her shift and made two extra dresses.",
+      "On the eighth evening she stopped Ben as he was packing up. “Can you listen to this machine? Does it sound wrong to you?”",
+      "Ben sat down and sewed a short section with some fabric she had left over. It came out flat.",
+      "Nora sighed. “Looks like I’m making another two tonight.”",
+      "“How long does one take?”",
+      "“Nineteen minutes, if I’m quick.”",
+      "“And the bit that keeps giving you trouble?”",
+      "That one she couldn’t answer. Ben asked her to make a dress at her usual pace. The whole thing took nineteen minutes. He timed the last eight centimetres separately.",
+      "Seven seconds.",
+      "Nora stared at the screen. “So I sat here for nearly forty minutes last night, and I only got to that bit for ten seconds or so?”",
+      "She rolled up the dress fabric she’d just laid out and pulled a bin of scraps from under the table.",
+      "She laid a few spare zipper ends against scraps of the same fabric. The first piece she sewed still had a bump. Ben watched the second one. Just before the end he said, “Look at your left hand.”",
+      "Nora looked down. As soon as she saw the bottom of the zipper coming, she tugged the fabric towards herself. She took a third scrap and eased off the pedal. This time she kept her left hand on the edge and waited for the needle to pass. The fabric came out flat. She got excited and sped up on the next one. The bump was back.",
+      "“Keep that one.” Nora marked the pucker with chalk. “I want to compare it with the next one and see what that tug does.”",
+      "She worked through the scraps. When her hand moved too soon, Ben showed her. Eventually she could sew several flat at her usual speed. Only then did she unroll the dress fabric.",
+      "She made the next dress at her usual pace. Near the end she kept the machine running and waited for the needle before moving her left hand. Just over nineteen minutes after she’d started, she handed the dress to Ben. He held it up by the waist. The fabric lay flat all the way down the zipper.",
+      "“I’ll give you a batch to try tomorrow,” Ben said.",
+      "“And the extra pay?”",
+      "“Let’s see how the batch goes.”",
+      "Her neighbour leaned over. “How many did you make tonight?”",
+      "“Two. Your scrap bin’s nearly empty, though.”"
     ],
     "storyParagraphsZh": [
-      "舒兰还有十八天参加车间定岗考核。拿到高级机台，她每月能多一笔固定津贴；没通过，就继续做临时补位。她做整条裙子的速度已经排在前面，裁片、腰头和熨烫都很稳，只有隐形拉链最后八厘米常会微微起浪。平时赶货时，轻微波纹经过熨烫不太显眼，但定岗考核会在熨烫前检查拉链缝。舒兰觉得自己只是做得还不够多，每天下班后再完整缝两条裙子。",
-      "一周后，她额外做完十四条，整件平均时间从二十一分钟降到十九分钟，最后八厘米的返工记号却几乎没少。舒兰先怀疑旧机台送料不匀，便请师傅替她看机器。师傅没有换机，只用同一台、同一卷拉链和她剩下的布料缝了一段，摊在桌上是平的。舒兰回到自己的机位，第一次拿秒表看完整流程：十九分钟里，她真正经过那八厘米只有七秒。两条额外裙子让她多练了近四十分钟，却只多遇到那个问题十四秒。",
-      "第二天，她没再拿整片裙料，而是剪出一叠二十厘米长的废布，在每块最后八厘米处划一道红线。她先把机速降下来，每缝完一条就立刻摊平，与薄钢尺并排看波纹从哪一针开始。师傅只在其中一块旁边做了一个记号：进入红线后，她左手会提前向外带布。舒兰照着改，慢速时连续缝平了六块；机速提高一档，第四块又起浪。那一个手势没有自动解决问题，她把红点标在起浪的位置，下一块只盯手的位置和送料节奏。",
-      "最初两天，她想趁热多练，做到后半夜时红点反而越来越密，手腕也开始发酸。第三天起，她把练习切成二十五分钟一轮，中间离开机台活动手指。连续四块平整才提高一档；若两块连续起浪，就退回上一档，检查红点第一次出现在哪里。每轮结束，她把最平和最皱的两块夹在灯下比较。到第十二天，那叠废布已经很厚，红线仍在，红点却从一串变成零星几个。",
-      "考核前夜，车间接到一批加急礼服，留下加班的人能拿双倍时薪。舒兰算了算房租，还是只做完正常班次就回去睡觉，少拿了一晚加班费。第二天考官先检查一段未熨烫的隐形拉链，再让合格者进入整件限时制作。舒兰在红线对应的位置没有刻意拖慢，只按自己已经稳定练到的速度送布；样片平整通过。整件裙子也按时完成，不过腰头一个转角被扣了分。",
-      "下午，定岗名单贴在门边。舒兰合格，排第五；第一名比她早交九分钟，另有两个人的腰头分数比她高。她没有把那叠练习布全带走，只抽出最后一块和第一块叠在一起看了几秒，然后剪下那段八厘米红线，压在新机台的针盒下面。"
+      "舒兰把第十四条裙子挂起来，退后看了一眼。拉链底下又鼓了个小包，跟第一条一模一样。",
+      "她想考个固定机位，每个月能多拿一笔津贴。别的活她都做得顺，偏偏裙子背后这条拉链，缝到最后八厘米，布就皱起来。她连着七天下班没走，每晚多做两条。",
+      "第八天，她叫住准备下班的陈师傅：“你帮我听听，这台机器是不是哪儿不对？”",
+      "陈师傅坐下来，拿她剩下的布缝了一小段。平平整整。",
+      "舒兰叹了口气：“看来今晚还得再做两条。”",
+      "“你做一条要多久？”",
+      "“快的话，十九分钟。”",
+      "“老出错的那一截呢？”",
+      "这她还真不知道。陈师傅让她照平常的速度做一条。整条用了十九分钟。他单独计了最后八厘米。",
+      "七秒。",
+      "舒兰盯着屏幕看了会儿。“照这么算，我昨晚在这儿坐了快四十分钟，这地方才碰了十来秒？”",
+      "她把刚摊开的裙料卷回去，从桌子底下拖出了装碎布的筐。",
+      "她找了几截不用的拉链尾，压在同样的碎布上。第一块摊开，还是有个小包。陈师傅站在旁边看第二块，快到末尾时说：“看看你左手。”",
+      "她低头，才发觉自己一看见拉链快到头，左手就先把布往身边拽了一下。她拿过第三块，踩慢一点。这回左手只扶着布边，等针过去。摊开一看，布是平的。她一高兴，下一块又踩快了，小包也回来了。",
+      "“这块先别扔。”舒兰拿粉笔在起皱的地方点了一下，“等会儿拿这块比，看看那一拽差在哪儿。”",
+      "她一块块缝。手快了，陈师傅就指给她看。到后来她用平时的速度，也能连着缝平几块。这时，舒兰才把那卷裙料重新摊开。",
+      "前面照旧缝。针走到最后，舒兰脚下没停，左手等它过去才跟上。十九分钟出头，她踩完最后一针，把裙子递给陈师傅。他拎起裙腰，背后的拉链从上到下都是平的。",
+      "“明天给你先试一批。”陈师傅说。",
+      "“津贴呢？”",
+      "“那批做完再说。”",
+      "同桌探过头来：“你今晚又做了几条？”",
+      "“两条。你那筐碎布倒是快见底了。”"
     ],
     "conceptName": "Deliberate practice",
     "conceptNameZh": "刻意练习",
     "explanationParagraphs": [
-      "Deliberate practice targets a clearly identified weak component with focused attention, usable feedback, error correction, and repeated attempts slightly beyond the current level of reliable performance. It differs from repeatedly performing an entire familiar routine, which may preserve fluency while continuing to hide errors. The exact form varies by domain, and rest, coaching, motivation, and opportunity also shape improvement."
+      "Nora picked out the part that kept going wrong, had Ben show her the moment her hand moved too soon, and tried again while the movement was still fresh. Then she tested it on a whole dress at her normal pace. That’s deliberate practice. One good dress earned her a trial batch. The next dresses would show whether she could keep it up."
     ],
     "explanationParagraphsZh": [
-      "刻意练习针对明确的薄弱成分，以集中注意、可用反馈、错误修正和略高于当前稳定水平的反复尝试促成改进。它不同于不断重复整套熟悉表现；后者可能维持流畅，却继续掩盖错误。具体做法因领域而异，休息、指导、动机和机会也会影响进步。"
+      "舒兰找出最容易出错的一小段，让师傅看清她哪一下手太快，趁手还记得就马上再试。她把练好的动作放回整条裙子，检查自己能不能照常做出来。这是刻意练习。一条缝平了可以接着试一批，能否稳定还得看后面的成品。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -1152,58 +1184,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Practising more does not necessarily mean practising what most needs improvement. Deliberate practice reduces a weakness to a unit that can be observed, corrected, and tested through feedback.",
-      "diagramTitle": "A practice cycle focused on a specific weakness",
+      "intro": "Isolate the weak point, use prompt feedback, then put the improved move back into the whole task.",
+      "diagramTitle": "The seven seconds inside nineteen minutes",
       "diagramSteps": [
-        "Identify the specific weak point",
-        "Break it into a practicable unit",
-        "Attempt it at the edge of current ability",
-        "Obtain immediate, accurate feedback",
-        "Correct, rest, and increase difficulty"
+        "Repeat the whole task and see the same fault",
+        "Isolate the weak point",
+        "Practise on similar materials",
+        "Apply feedback on the next attempt",
+        "Check it on a whole skirt"
       ],
       "diagramStepNotes": [
-        "First identify which component of performance is unstable instead of pursuing more repetitions in general.",
-        "Make the weak point recur often within a practice session, reducing time spent on already-mastered elements.",
-        "Set the difficulty slightly above the current stable level so errors can appear while still being correctable.",
-        "Feedback should be specific enough to change the next action, rather than merely judging the overall result as good or bad.",
-        "Adjust the action in response to errors, rest when attention declines, and increase speed or difficulty only after performance becomes stable."
+        "The fourteenth skirt puckers under the zip just like the first.",
+        "A whole skirt takes nineteen minutes. The last eight centimetres take seven seconds.",
+        "Nora uses matching scraps and spare zip ends. Ben sees that her left hand pulls too soon.",
+        "She repeats the move until it works at her usual speed and keeps a puckered sample for comparison.",
+        "The zip lies flat on the next skirt. Ben offers a trial batch before deciding on the allowance."
       ],
       "mapping": [
-        "Fourteen extra skirts improved overall speed but did not reduce rework at the end of the zipper → Repeating a familiar routine can increase fluency while preserving a weakness.",
-        "Only seven seconds of a nineteen-minute process were spent on the troublesome eight centimeters → Treating total practice time as effective practice can hide what is actually being practised.",
-        "Twenty-centimeter scraps and an eight-centimeter red line → The weak component was isolated into a unit that could be observed repeatedly.",
-        "The steel ruler, red dots, and ripples that returned at the next speed setting → Immediate feedback directly guided the next action and controlled difficulty.",
-        "Twenty-five-minute rounds, speed increases only after stable attempts, and a final rank of fifth → Rest and progressive challenge supported improvement, but practice on one component did not explain every difference in performance."
+        "Isolate the weak point → A whole skirt takes nineteen minutes. The last eight centimetres take seven seconds.",
+        "Apply feedback on the next attempt → She repeats the move until it works at her usual speed and keeps a puckered sample for comparison."
       ],
-      "boundary": "Deliberate practice is most suitable when a task can be decomposed into subskills and feedback can be obtained relatively quickly. It becomes harder when reliable standards, coaching, or opportunities for repetition are limited. Health, starting point, resources, and opportunity also constrain improvement, so neither practice quantity nor practice quality alone can explain all performance differences.",
-      "reflection": "If Shulan had kept making two extra full skirts every day, what would she most likely have improved first, and what would she most likely have continued to miss?"
+      "boundary": "A flat zip shows she could use the move in one complete piece. A batch or a change of conditions calls for another check.",
+      "reflection": "If a piece always breaks at one fingering change, what would you isolate and how would you test it in the whole piece?"
     },
     "moduleZh": {
-      "intro": "练得更多不一定练到最需要改的地方。刻意练习把薄弱点缩小到可以观察、反馈和修正的单位。",
-      "diagramTitle": "针对薄弱点的练习循环",
+      "intro": "找到最常出错的小段，用及时反馈把动作练好，再放回整件事。",
+      "diagramTitle": "十九分钟里最需要练的是七秒",
       "diagramSteps": [
-        "识别具体薄弱点",
-        "拆成可练习单元",
-        "在挑战边缘尝试",
-        "获得即时准确反馈",
-        "修正、休息并提高难度"
+        "重复整件作品，鼓包一直出现",
+        "把失误单独定位",
+        "用相近材料反复练",
+        "把反馈放进下一次动作",
+        "回到整条裙子复测"
       ],
       "diagramStepNotes": [
-        "先确定表现中究竟哪一个成分不稳定，而不是笼统追求更多次数。",
-        "让弱点在一次练习中反复出现，减少已熟练部分占用的时间。",
-        "难度略高于当前稳定水平，错误才既能出现又可被纠正。",
-        "反馈要具体到下一次动作能据此改变，而不是只给整体好坏。",
-        "根据错误调整动作，并在注意下降时休息；稳定后再逐步提速或加难。"
+        "第十四条裙子和第一条一样，拉链底下总鼓起来。",
+        "一条裙子十九分钟，末尾八厘米只走七秒。",
+        "舒兰用相同的碎布和废拉链尾，师傅指出她左手动早了。",
+        "她练到原速度也能把几块布缝平，起皱那块留着比较。",
+        "新裙子拉链缝平，师傅给她试一批，津贴待定。"
       ],
       "mapping": [
-        "额外做十四条裙子、整件速度提高而末段返工不减 → 重复熟悉流程可能增加流畅度却保留弱点。",
-        "十九分钟里真正经过问题八厘米只有七秒 → 把总时长等同于有效练习会掩盖练习对象。",
-        "二十厘米废布与八厘米红线 → 薄弱环节被拆成可高频观察的单元。",
-        "钢尺、红点和提高一档后重新出现的波纹 → 即时反馈直接指导下一次动作并控制难度。",
-        "二十五分钟分轮、稳定后再提速，最终只排第五 → 休息和渐进挑战支持改进，但特定练习不能解释全部表现差异。"
+        "把失误单独定位 → 一条裙子十九分钟，末尾八厘米只走七秒。",
+        "把反馈放进下一次动作 → 她练到原速度也能把几块布缝平，起皱那块留着比较。"
       ],
-      "boundary": "刻意练习最适合能够识别子技能并获得较快反馈的任务。若缺少可靠标准、教练或重复机会，做法会更困难；健康、起点、资源与机会也限制进步，因此练习量和练习质量都不能单独解释所有表现差异。",
-      "reflection": "如果舒兰继续每天多做两条完整裙子，她最可能先改善什么，又最可能继续漏掉什么？"
+      "boundary": "一次缝平证明她这次能把动作放回整件作品。要把它做稳，需要在后续成品和不同条件里再看。",
+      "reflection": "如果练琴时总在同一个换指处断开，你会怎样选练习单位和整首复测？"
     },
     "referencesZh": [
       {
@@ -1246,10 +1272,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "Shulan had eighteen days left before the workshop assignment test. If she earned a place on the advanced machine, she would receive a fixed monthly allowance; if she failed, she would remain a temporary fill-in. Her speed on a full skirt was already among the best. Her cutting, waistband work, and pressing were steady. Only the final eight centimeters of an invisible zipper tended to ripple slightly. During rush production, the faint waves were hard to see after pressing, but the assignment test would inspect the zipper seam before pressing. Shulan assumed she simply had not done enough repetitions, so every evening after work she made two additional skirts from start to finish.\n\nA week later, she had completed fourteen extra skirts. Her average time for a whole garment had fallen from twenty-one minutes to nineteen, but the rework marks on the final eight centimeters had barely decreased. Shulan first suspected that the old machine was feeding unevenly and asked the master tailor to inspect it. He did not change machines. Using the same machine, the same roll of zipper, and Shulan’s leftover fabric, he stitched a section that lay flat on the table. Back at her own station, Shulan timed the full process for the first time. Of the nineteen minutes, she spent only seven seconds passing through those eight troublesome centimeters. Two extra skirts gave her almost forty more minutes of practice, but only fourteen additional seconds on the actual problem.\n\nThe next day, she stopped using full skirt panels. Instead, she cut a stack of twenty-centimeter scraps and drew a red line across the final eight centimeters of each piece. She lowered the machine speed at first. After each strip, she immediately laid it flat and placed a thin steel ruler beside it to see where the ripple began. The master tailor made only one mark on one sample: once she crossed the red line, her left hand began drawing the fabric edge outward too early. Shulan adjusted the movement and stitched six flat samples in a row at low speed. One speed setting higher, the fourth sample rippled again. That single correction had not solved the problem automatically. She put a red dot where the wave appeared, and on the next sample watched only the position of her hand and the feeding rhythm.\n\nFor the first two days, she tried to take advantage of the momentum and practised late into the night. In the later rounds the red dots multiplied, and her wrist began to ache. From the third day, she divided practice into twenty-five-minute rounds and left the machine between rounds to move her fingers. She increased the speed only after four flat samples in a row; if two samples rippled consecutively, she returned to the previous setting and checked where the first red dot appeared. At the end of each round, she clipped the flattest and most wrinkled samples side by side under the lamp. By the twelfth day, the stack of scrap fabric was thick. The red lines remained, but the red dots had gone from a string of marks to only a few scattered ones.\n\nOn the night before the test, the workshop received a rush order for formal dresses, and anyone who stayed late could earn double hourly pay. Shulan calculated the rent, but still finished only her normal shift and went home to sleep, giving up one night of overtime pay. The next day, the examiner first inspected an unpressed invisible-zipper sample and then allowed those who passed to begin the timed full garment. At the point corresponding to the red line, Shulan did not deliberately slow down; she fed the fabric at the speed she had already practised to stability. The sample lay flat and passed. She also completed the full skirt within the time limit, although she lost points for one corner of the waistband.\n\nThat afternoon, the assignment list was posted beside the door. Shulan had passed in fifth place. The first-place finisher had submitted nine minutes earlier, and two others had higher waistband scores. She did not take the entire stack of practice scraps with her. She pulled out the last piece and the first one, held them together for a few seconds, then cut off the section marked by the eight-centimeter red line and tucked it beneath the needle box on her new machine.",
-    "storyBodyZh": "舒兰还有十八天参加车间定岗考核。拿到高级机台，她每月能多一笔固定津贴；没通过，就继续做临时补位。她做整条裙子的速度已经排在前面，裁片、腰头和熨烫都很稳，只有隐形拉链最后八厘米常会微微起浪。平时赶货时，轻微波纹经过熨烫不太显眼，但定岗考核会在熨烫前检查拉链缝。舒兰觉得自己只是做得还不够多，每天下班后再完整缝两条裙子。\n\n一周后，她额外做完十四条，整件平均时间从二十一分钟降到十九分钟，最后八厘米的返工记号却几乎没少。舒兰先怀疑旧机台送料不匀，便请师傅替她看机器。师傅没有换机，只用同一台、同一卷拉链和她剩下的布料缝了一段，摊在桌上是平的。舒兰回到自己的机位，第一次拿秒表看完整流程：十九分钟里，她真正经过那八厘米只有七秒。两条额外裙子让她多练了近四十分钟，却只多遇到那个问题十四秒。\n\n第二天，她没再拿整片裙料，而是剪出一叠二十厘米长的废布，在每块最后八厘米处划一道红线。她先把机速降下来，每缝完一条就立刻摊平，与薄钢尺并排看波纹从哪一针开始。师傅只在其中一块旁边做了一个记号：进入红线后，她左手会提前向外带布。舒兰照着改，慢速时连续缝平了六块；机速提高一档，第四块又起浪。那一个手势没有自动解决问题，她把红点标在起浪的位置，下一块只盯手的位置和送料节奏。\n\n最初两天，她想趁热多练，做到后半夜时红点反而越来越密，手腕也开始发酸。第三天起，她把练习切成二十五分钟一轮，中间离开机台活动手指。连续四块平整才提高一档；若两块连续起浪，就退回上一档，检查红点第一次出现在哪里。每轮结束，她把最平和最皱的两块夹在灯下比较。到第十二天，那叠废布已经很厚，红线仍在，红点却从一串变成零星几个。\n\n考核前夜，车间接到一批加急礼服，留下加班的人能拿双倍时薪。舒兰算了算房租，还是只做完正常班次就回去睡觉，少拿了一晚加班费。第二天考官先检查一段未熨烫的隐形拉链，再让合格者进入整件限时制作。舒兰在红线对应的位置没有刻意拖慢，只按自己已经稳定练到的速度送布；样片平整通过。整件裙子也按时完成，不过腰头一个转角被扣了分。\n\n下午，定岗名单贴在门边。舒兰合格，排第五；第一名比她早交九分钟，另有两个人的腰头分数比她高。她没有把那叠练习布全带走，只抽出最后一块和第一块叠在一起看了几秒，然后剪下那段八厘米红线，压在新机台的针盒下面。",
-    "explanation": "Deliberate practice targets a clearly identified weak component with focused attention, usable feedback, error correction, and repeated attempts slightly beyond the current level of reliable performance. It differs from repeatedly performing an entire familiar routine, which may preserve fluency while continuing to hide errors. The exact form varies by domain, and rest, coaching, motivation, and opportunity also shape improvement.",
-    "explanationZh": "刻意练习针对明确的薄弱成分，以集中注意、可用反馈、错误修正和略高于当前稳定水平的反复尝试促成改进。它不同于不断重复整套熟悉表现；后者可能维持流畅，却继续掩盖错误。具体做法因领域而异，休息、指导、动机和机会也会影响进步。"
+    "storyBody": "Nora hung up the fourteenth dress and stepped back. The fabric puckered at the bottom of the zipper, just as it had on the first one.\n\nShe wanted a regular spot at the zipper machine. It would mean a little extra in her pay every month. The rest of the dress gave her no trouble, but the fabric bunched up in the last eight centimetres of the zipper. For seven evenings she’d stayed behind after her shift and made two extra dresses.\n\nOn the eighth evening she stopped Ben as he was packing up. “Can you listen to this machine? Does it sound wrong to you?”\n\nBen sat down and sewed a short section with some fabric she had left over. It came out flat.\n\nNora sighed. “Looks like I’m making another two tonight.”\n\n“How long does one take?”\n\n“Nineteen minutes, if I’m quick.”\n\n“And the bit that keeps giving you trouble?”\n\nThat one she couldn’t answer. Ben asked her to make a dress at her usual pace. The whole thing took nineteen minutes. He timed the last eight centimetres separately.\n\nSeven seconds.\n\nNora stared at the screen. “So I sat here for nearly forty minutes last night, and I only got to that bit for ten seconds or so?”\n\nShe rolled up the dress fabric she’d just laid out and pulled a bin of scraps from under the table.\n\nShe laid a few spare zipper ends against scraps of the same fabric. The first piece she sewed still had a bump. Ben watched the second one. Just before the end he said, “Look at your left hand.”\n\nNora looked down. As soon as she saw the bottom of the zipper coming, she tugged the fabric towards herself. She took a third scrap and eased off the pedal. This time she kept her left hand on the edge and waited for the needle to pass. The fabric came out flat. She got excited and sped up on the next one. The bump was back.\n\n“Keep that one.” Nora marked the pucker with chalk. “I want to compare it with the next one and see what that tug does.”\n\nShe worked through the scraps. When her hand moved too soon, Ben showed her. Eventually she could sew several flat at her usual speed. Only then did she unroll the dress fabric.\n\nShe made the next dress at her usual pace. Near the end she kept the machine running and waited for the needle before moving her left hand. Just over nineteen minutes after she’d started, she handed the dress to Ben. He held it up by the waist. The fabric lay flat all the way down the zipper.\n\n“I’ll give you a batch to try tomorrow,” Ben said.\n\n“And the extra pay?”\n\n“Let’s see how the batch goes.”\n\nHer neighbour leaned over. “How many did you make tonight?”\n\n“Two. Your scrap bin’s nearly empty, though.”",
+    "storyBodyZh": "舒兰把第十四条裙子挂起来，退后看了一眼。拉链底下又鼓了个小包，跟第一条一模一样。\n\n她想考个固定机位，每个月能多拿一笔津贴。别的活她都做得顺，偏偏裙子背后这条拉链，缝到最后八厘米，布就皱起来。她连着七天下班没走，每晚多做两条。\n\n第八天，她叫住准备下班的陈师傅：“你帮我听听，这台机器是不是哪儿不对？”\n\n陈师傅坐下来，拿她剩下的布缝了一小段。平平整整。\n\n舒兰叹了口气：“看来今晚还得再做两条。”\n\n“你做一条要多久？”\n\n“快的话，十九分钟。”\n\n“老出错的那一截呢？”\n\n这她还真不知道。陈师傅让她照平常的速度做一条。整条用了十九分钟。他单独计了最后八厘米。\n\n七秒。\n\n舒兰盯着屏幕看了会儿。“照这么算，我昨晚在这儿坐了快四十分钟，这地方才碰了十来秒？”\n\n她把刚摊开的裙料卷回去，从桌子底下拖出了装碎布的筐。\n\n她找了几截不用的拉链尾，压在同样的碎布上。第一块摊开，还是有个小包。陈师傅站在旁边看第二块，快到末尾时说：“看看你左手。”\n\n她低头，才发觉自己一看见拉链快到头，左手就先把布往身边拽了一下。她拿过第三块，踩慢一点。这回左手只扶着布边，等针过去。摊开一看，布是平的。她一高兴，下一块又踩快了，小包也回来了。\n\n“这块先别扔。”舒兰拿粉笔在起皱的地方点了一下，“等会儿拿这块比，看看那一拽差在哪儿。”\n\n她一块块缝。手快了，陈师傅就指给她看。到后来她用平时的速度，也能连着缝平几块。这时，舒兰才把那卷裙料重新摊开。\n\n前面照旧缝。针走到最后，舒兰脚下没停，左手等它过去才跟上。十九分钟出头，她踩完最后一针，把裙子递给陈师傅。他拎起裙腰，背后的拉链从上到下都是平的。\n\n“明天给你先试一批。”陈师傅说。\n\n“津贴呢？”\n\n“那批做完再说。”\n\n同桌探过头来：“你今晚又做了几条？”\n\n“两条。你那筐碎布倒是快见底了。”",
+    "explanation": "Nora picked out the part that kept going wrong, had Ben show her the moment her hand moved too soon, and tried again while the movement was still fresh. Then she tested it on a whole dress at her normal pace. That’s deliberate practice. One good dress earned her a trial batch. The next dresses would show whether she could keep it up.",
+    "explanationZh": "舒兰找出最容易出错的一小段，让师傅看清她哪一下手太快，趁手还记得就马上再试。她把练好的动作放回整条裙子，检查自己能不能照常做出来。这是刻意练习。一条缝平了可以接着试一批，能否稳定还得看后面的成品。"
   },
   {
     "id": "0111-constructivist-learning",
@@ -1258,91 +1284,99 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0111",
     "fieldTitle": "Education science",
     "fieldTitleZh": "教育科学",
-    "title": "The Bookshelf That Wouldn't Make the Turn",
+    "title": "The Bookcase That Wouldn’t Turn",
     "titleZh": "转不过去的书架",
-    "summary": "The doorway is clearly wider than the bookshelf, yet Anning's conclusion fails at the corner. Instead of letting her keep trying at random, Teacher Zhou gives the group a way to make their movement visible and recordable, so that evidence can change what “it will fit” actually means.",
-    "summaryZh": "门洞明明比书架宽，安宁的判断却在转角处失效。周老师没有让她随便试，而是给出可观察、可记录的办法，让她用证据重画“能通过”到底意味着什么。",
+    "summary": "The bookcase is two centimetres narrower than the doorway and still will not turn. Anna traces its path on paper.",
+    "summaryZh": "书架比门窄两厘米，却过不了拐角。安宁在纸上重新走了一遍。",
     "storyParagraphs": [
-      "At four-thirty on Friday afternoon, the school’s evening book exchange was due to open at six, and the newly arrived picture books were still stacked in boxes in the corridor. The reading room needed one more bookshelf, but the main hall floor was being repaired, so the only route was through a side door. Anning measured twice with a tape: the doorway was eighty centimetres wide, while the widest part of the bookshelf was seventy-eight. Beside the scale drawing that had earned full marks the previous week, she wrote, “It will fit,” then called three classmates to help carry the shelf into the narrow corridor.",
-      "The front edge went through the doorway, but the rear corner struck the doorframe while the other side touched the corridor wall. They backed out and measured again; neither number had changed. Anning spread her scale drawing on the floor. It showed the doorway and the bookshelf standing in its final position, but not the positions the shelf would pass through as it turned in from the corridor. Someone wanted to tilt it again by feel. Teacher Zhou stopped them from moving it and had them rest the shelf securely against the wall.",
-      "Teacher Zhou cut a piece of stiff cardboard from one of the picture-book boxes and asked them to make a small bookshelf to scale. He then used tape on the floor to mark the corridor, doorway, and wall. He demonstrated one thing: move the cardboard a short distance, then make a pencil dot beneath one corner. After two dots, he handed the pencil to Anning. She and her classmates kept moving the model and recorded the positions of all four corners. In the space that had once been represented only by two lines for the doorframe, four curving dotted paths gradually appeared. One of them ran straight through the taped “wall.”",
-      "Anning erased the original straight arrow in and out and measured again how far the shelf could move back in front of the doorway. She began with the model close to the outer side of the corridor, let the front corner clear the frame first, then backed up while turning. This time, all four corner paths stayed inside the space marked by the tape. She asked her classmates to stand at the two ends of the real bookshelf and rehearse the dotted route without carrying anything, checking that at every step they had somewhere to place their feet and enough room to change their grip. Only then did they lift the shelf again.",
-      "At five forty-two, the bookshelf slowly turned into the reading room along the route marked on the floor. The front corner cleared the doorway, the rear corner drew inward, and the final side came square. Nothing touched the wall, and no one had to shout a last-minute change of direction. As soon as the shelf was steady, the classmates waiting outside opened the picture-book boxes and began filling it. Anning put the tape measure on the bottom shelf, then went back into the corridor to pick up the cardboard model from the floor.",
-      "After the event, she slipped the full-mark scale drawing, the cardboard model, and a short strip of tape covered with corner dots into the assembly pouch at the bottom of the bookshelf. The red check mark was still on the front, and “78 < 80, it will fit” had not been crossed out. On the back was a new curved line made from many small dots. The final fold ran directly through the words “will fit.”"
+      "“The door’s eighty centimetres. The bookcase is only seventy-eight.”",
+      "“Look behind you,” her classmate said.",
+      "Anna leaned out. The door to the hall was on their right. One end of the bookcase was already through at an angle, but the other was still in the narrow corridor. As they tried to turn it farther, its back corner nearly scraped the wall to their left.",
+      "The school book swap was that evening. The floor by the main entrance was being repaired, so everyone had to use this side door. A few children were waiting in the corridor with boxes of books. Mr. Reed asked the group to set the bookcase down and clear the way.",
+      "Anna pulled out her tape measure again. The door was still eighty. The bookcase was still seventy-eight.",
+      "Using her measurements, Mr. Reed drew a smaller version of the corridor, the door and the hall on a sheet of paper. He cut out a cardboard bookcase to the same scale. He marked the position of the back corner with a pencil dot. Then he moved the cardboard a little and marked the corner’s new position.",
+      "“Keep going. Do what you did when you carried it.”",
+      "Anna let the front end poke through the doorway, then turned the bookcase farther to the right, as they had before. She moved it a little and made a dot. By the third dot, her pencil was in the wall on the drawing.",
+      "She slid the cardboard back. This time she slid one end farther into the hall at an angle, then turned the bookcase a little at a time as she kept it moving. She watched the whole piece as it went through, then put a finger on the back corner that had cleared the wall.",
+      "“Now I see it. We still have those two centimetres at the door. We need room for this corner, too.”",
+      "Anna measured how much farther the front had gone into the model room and scaled the distance back up. She put a strip of blue tape on the hall floor. “Once the front reaches here, turn it a little farther.” They needed room to stand as well. They moved the boxes, and Mr. Reed checked where everyone was standing before they lifted again.",
+      "The bookcase went in a little at a time. When it reached the blue tape, they kept it moving inwards as they turned. From the doorway, Anna watched the back corner pass the wall. She could still see a gap.",
+      "They set the bookcase down. A child lifted two books out of a box. “Can I pick one now?”",
+      "“Sure,” Anna said. “Put the ones you brought on the shelf first.”"
     ],
     "storyParagraphsZh": [
-      "周五四点半，学校晚上的换书活动六点就要开门，新到的绘本还堆在走廊纸箱里。阅览室缺一只书架，大厅又在修地板，唯一能走的是侧门。安宁拿卷尺量了两遍：门洞八十厘米，书架最宽处七十八厘米。她在上周得满分的比例图旁写下“能过”，叫上三个同学把书架抬进窄走廊。",
-      "书架前沿进了门，后角却顶住门框，另一侧同时碰到走廊墙。大家退出来又量了一遍，两个数字都没变。安宁把比例图摊在地上：图里画着门洞，也画着摆正后的书架，却没有书架从走廊转进去时经过的位置。有人想凭感觉再斜一次，周老师拦住了搬动，把书架先靠墙放稳。",
-      "周老师从绘本纸箱上剪下一块硬纸板，让他们按比例做一个小书架，又用胶带在地面贴出走廊、门洞和墙的位置。他先示范了一件事：纸板每移动一小段，就在一个角下面点一个铅笔点；点完两次，他把铅笔交给安宁。安宁和同伴继续移动纸板，把四个角的落点都留下。原来只画着两条门框线的地方，渐渐出现四条弯曲的点线，其中一条正穿过“墙”。",
-      "安宁擦掉原先那条直进直出的箭头，重新量门前能退让的距离。她把小纸架贴近走廊外侧起步，先让前角越过门框，再边退边转；这一次，四条角点都留在胶带围出的空间里。她让同伴分别站到书架两端，先在空手状态下沿地上的点线走一遍，确认每一步都有落脚和换手的位置，才重新抬起书架。",
-      "五点四十二分，书架按着地上的路线慢慢转进阅览室。前角越门、后角回收、最后一侧摆正，整个过程没有再碰墙，也没有人临时喊着改方向。书架一落稳，等在外面的同学就拆开绘本纸箱往上摆书。安宁把卷尺放到最下层，又回走廊把地上的纸板模型捡了起来。",
-      "活动结束后，她把那张满分比例图、纸板模型和一小段写满角点的胶带一起塞进书架底层的装配袋。正面的红勾还在，“78＜80，能过”也没有被涂掉；背面多了一条由许多小点连成的弯线。最后一道折痕正好穿过“能过”两个字。"
+      "“门八十厘米，书架才七十八。”",
+      "“那你看看你后面。”同学说。",
+      "安宁探出头。活动厅的门在走廊右手边。书架一头已经斜着探进门里，另一头还在窄走廊里。刚要再往右转，后角就差一点蹭上走廊左边的墙。",
+      "今晚学校办换书会，大厅正门在修地板，只能从这扇侧门进。门外几个孩子抱着书箱，一直在等。周老师让大家先把书架放稳，让开路。",
+      "安宁把手里的卷尺又拉了一遍。门还是八十，书架还是七十八。",
+      "周老师照着她量的数，在纸上缩小画出了走廊、门和活动厅，又按同样的比例剪了一块纸板当书架。他在纸板的后角旁点了一下，挪动纸板，再点下这个角的新位置。",
+      "“接着走。就按刚才抬的那样。”",
+      "安宁捏住纸板一头，让它刚探进门，再像刚才那样往右转。她挪一点，点一下。点到第三下，铅笔已经落进了纸上的墙。",
+      "她把纸板推回去。这回，她让书架一头先斜着往厅里多进去一点，再一边往里推，一边慢慢转。她盯着整块纸板转过去，伸手按住没碰墙的那个后角。",
+      "“怪不得。两厘米还在，可我得给这个角留个地方。”",
+      "安宁量出模型里要往门内多送的那段，按比例换回实际距离。她在活动厅地板上贴了条蓝胶带。“书架前头到这儿，再多转一点。”摆好的路线还得给人留地方。他们把纸箱移开，周老师看过大家站的位置，才让他们重新抬起书架。",
+      "书架一点点往里送。到了蓝胶带边，大家边往里推边转。安宁站在门外看着后角从墙边过去，墙和书架之间还能看见一条缝。",
+      "书架落稳。一个孩子从纸箱里抱出两本书，抬头问安宁：“我能先挑一本吗？”",
+      "“行。你带来的先摆上去。”"
     ],
     "conceptName": "Constructivist learning",
     "conceptNameZh": "建构主义学习",
     "explanationParagraphs": [
-      "Constructivist learning emphasizes that learners enter new situations with existing knowledge and representations, and that when those ideas cannot explain the evidence, understanding can be reorganized through externalizing ideas, comparison, testing, and reflection. The change here is not from a “wrong number” to a “right number,” but from a static comparison of widths to an understanding of the space an object occupies while turning.",
-      "The teacher does not withdraw or leave students to experiment at random. Teacher Zhou first stops the blind attempts, then provides a scale model, clear spatial boundaries, and a method for recording corner positions so that the original idea can be observed and tested. The route and explanation are still revised by the students in response to evidence. Direct instruction, demonstration, and explicit scaffolding can all be part of a constructive learning process."
+      "Anna began with a rule based on two measurements. Her teacher gave her a model she could use to test the move. Trying it showed her the part her rule left out. Using what you already understand, then revising it with guidance and evidence, is central to constructivist learning."
     ],
     "explanationParagraphsZh": [
-      "建构主义学习强调，学习者会带着已有知识和表征进入新情境，并在原有理解不能解释证据时，通过外化、比较、试验和反思重组理解。这里的变化不是从“错误数字”换成“正确数字”，而是把静态的宽度比较扩展为对物体转动过程中所占空间的理解。",
-      "教师并没有退出或让学生随便试。周老师先停止盲目搬动，再提供比例模型、空间边界和记录角点的方法，使原有想法能够被观察和检验；路线和解释仍由学生依据证据修正。直接讲解、示范和明确支架都可以成为建构过程的一部分。"
+      "安宁原先用两项尺寸判断能不能过去。老师给了她一个能检查走法的小模型，她亲手让书架转了一次，才发现原来的判断漏掉了后角经过的地方。学习者用已有的理解去解释新情况，再在合适的引导和证据下修正它，是建构主义学习关注的过程。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "当已有知识在真实任务中解释不了结果时，教学可以先把学习者的想法变成可观察的东西，再用有结构的证据帮助其修正理解，而不是把“自己探索”误当成没有指导。",
-      "diagramTitle": "从静态宽度到转弯占用空间",
+      "intro": "能亲手检验原来的判断，才有机会看见判断里缺了什么。",
+      "diagramTitle": "书架进得了门，后角还要转过去",
       "diagramSteps": [
-        "带着已有表征进入任务",
-        "让现实暴露表征缺口",
-        "用支架把想法外化",
-        "依据证据重组理解",
-        "回到同一任务验证"
+        "原判断少算了一条路",
+        "用模型重放原走法",
+        "从越线发现漏掉的条件",
+        "把新理解变成实际记号",
+        "现场试第二条路线"
       ],
       "diagramStepNotes": [
-        "安宁用“78＜80”这个正确但不完整的宽度比较判断书架能够通过。",
-        "两个尺寸复核无误，书架仍在转角卡住，说明问题不在粗心测量。",
-        "周老师提供比例纸板、胶带边界并示范记录角点，让转弯过程可以被看见和比较。",
-        "安宁根据角点穿墙的证据改掉直线箭头，重新设计进入、退让和转动的位置。",
-        "实际搬运沿记录过的路线完成，验证的是修正后的空间理解，而不是一次幸运尝试。"
+        "门八十，书架七十八。转弯时后角却挨近走廊的墙。",
+        "老师按比例画地形，安宁每挪一点就在后角点一下。",
+        "第三个点落进墙里。她改成先多送一段，再边推边转。",
+        "她把比例换回真实距离，用蓝胶带标给大家看。",
+        "清开纸箱、站稳再抬，整个书架转过去了。"
       ],
       "mapping": [
-        "满分比例图与“78＜80” → 已有知识有用，但只回答了静态宽度问题。",
-        "书架在转角卡住 → 现实结果与原有表征发生冲突。",
-        "比例纸板、胶带和角点 → 教师提供的明确支架，使思路可检验而非随便试。",
-        "擦掉直箭头、重画弯线 → 学习者依据证据重组自己的理解。",
-        "按新路线一次完成搬运 → 修正后的理解回到原任务接受验证。"
+        "用模型重放原走法 → 老师按比例画地形，安宁每挪一点就在后角点一下。",
+        "把新理解变成实际记号 → 她把比例换回真实距离，用蓝胶带标给大家看。"
       ],
-      "boundary": "建构主义不等于发现学习的唯一形式，也不等于教师少讲、学生多试就一定更好。若任务需要先教授事实、程序或安全要求，直接讲解和示范完全可以使用。关键在于教学是否连接学习者已有理解，并让证据真正参与理解的修正。",
-      "reflection": "安宁真正需要改掉的，是“78＜80”这个计算，还是她原先用这两个数字回答的问题？"
+      "boundary": "模型可以揭示原判断漏掉什么，也能提出新走法。实物大小、人员站位和周围空间仍要在现场核对。",
+      "reflection": "一辆小推车能通过门，但带长纸箱转不过弯。你会请学习者先预测什么，再让他怎样试？"
     },
     "module": {
-      "intro": "When existing knowledge cannot explain what happens in a real task, teaching can first make the learner’s idea observable, then use structured evidence to help revise that understanding. “Exploring for yourself” should not be mistaken for learning without guidance.",
-      "diagramTitle": "From Static Width to the Space Used While Turning",
+      "intro": "Testing your initial judgment makes it possible to see what the judgment left out.",
+      "diagramTitle": "The bookcase fits the doorway, but its back corner still has to turn",
       "diagramSteps": [
-        "Enter the task with an existing representation",
-        "Let reality reveal the gap in that representation",
-        "Use scaffolding to externalize the idea",
-        "Reorganize understanding from the evidence",
-        "Return to the same task and verify it"
+        "The first judgment leaves out part of the route",
+        "Recreate the first route with a model",
+        "See what the old rule missed",
+        "Turn the insight into a visible marker",
+        "Test the second route on site"
       ],
       "diagramStepNotes": [
-        "Anning uses the correct but incomplete comparison “78 < 80” to conclude that the bookshelf can pass through.",
-        "Both measurements are confirmed, yet the bookshelf still jams at the corner, showing that the problem is not careless measurement.",
-        "Teacher Zhou provides a scale cardboard model and taped boundaries, and demonstrates how to record corner positions so the turning process can be seen and compared.",
-        "After the corner traces show one path crossing the wall, Anning removes the straight arrow and redesigns where the shelf should enter, retreat, and turn.",
-        "The real move is completed along the recorded route, testing the revised spatial understanding rather than relying on a lucky attempt."
+        "The doorway is eighty centimetres and the bookcase is seventy-eight. Its back corner still comes close to the wall.",
+        "The teacher draws the floor plan to scale and Anna marks the back corner as she moves the card.",
+        "The third mark lands inside the wall. She moves it farther into the room before turning as she pushes.",
+        "She scales the distance back up and marks it with blue tape.",
+        "They clear the boxes, check where to stand, then move the whole bookcase through."
       ],
       "mapping": [
-        "The full-mark scale drawing and “78 < 80” → Existing knowledge is useful, but answers only the question of static width.",
-        "The bookshelf jamming at the corner → The real outcome conflicts with the existing representation.",
-        "The scale cardboard, taped boundaries, and corner dots → Explicit teacher scaffolding makes the thinking testable instead of leaving students to try at random.",
-        "Erasing the straight arrow and drawing a curved path → The learner reorganizes understanding in response to evidence.",
-        "Completing the move along the new route in one attempt → The revised understanding returns to the original task for verification."
+        "Recreate the first route with a model → The teacher draws the floor plan to scale and Anna marks the back corner as she moves the card.",
+        "Turn the insight into a visible marker → She scales the distance back up and marks it with blue tape."
       ],
-      "boundary": "Constructivism does not mean discovery learning is the only valid form of teaching, nor does it mean that less teacher explanation and more student trial-and-error are automatically better. When a task requires facts, procedures, or safety requirements to be taught first, direct instruction and demonstration are entirely appropriate. The key question is whether teaching connects with learners’ existing understanding and allows evidence to genuinely participate in revising that understanding.",
-      "reflection": "What Anning really needed to change was not the calculation “78 < 80,” but the question she had been using those two numbers to answer. What was that question?"
+      "boundary": "A model can reveal a missing condition and suggest a new route. The real dimensions, people and clearances still need checking on site.",
+      "reflection": "A trolley fits the door but cannot turn with a long box on it. What would you ask a learner to predict and then test?"
     },
     "referencesZh": [
       {
@@ -1379,10 +1413,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At four-thirty on Friday afternoon, the school’s evening book exchange was due to open at six, and the newly arrived picture books were still stacked in boxes in the corridor. The reading room needed one more bookshelf, but the main hall floor was being repaired, so the only route was through a side door. Anning measured twice with a tape: the doorway was eighty centimetres wide, while the widest part of the bookshelf was seventy-eight. Beside the scale drawing that had earned full marks the previous week, she wrote, “It will fit,” then called three classmates to help carry the shelf into the narrow corridor.\n\nThe front edge went through the doorway, but the rear corner struck the doorframe while the other side touched the corridor wall. They backed out and measured again; neither number had changed. Anning spread her scale drawing on the floor. It showed the doorway and the bookshelf standing in its final position, but not the positions the shelf would pass through as it turned in from the corridor. Someone wanted to tilt it again by feel. Teacher Zhou stopped them from moving it and had them rest the shelf securely against the wall.\n\nTeacher Zhou cut a piece of stiff cardboard from one of the picture-book boxes and asked them to make a small bookshelf to scale. He then used tape on the floor to mark the corridor, doorway, and wall. He demonstrated one thing: move the cardboard a short distance, then make a pencil dot beneath one corner. After two dots, he handed the pencil to Anning. She and her classmates kept moving the model and recorded the positions of all four corners. In the space that had once been represented only by two lines for the doorframe, four curving dotted paths gradually appeared. One of them ran straight through the taped “wall.”\n\nAnning erased the original straight arrow in and out and measured again how far the shelf could move back in front of the doorway. She began with the model close to the outer side of the corridor, let the front corner clear the frame first, then backed up while turning. This time, all four corner paths stayed inside the space marked by the tape. She asked her classmates to stand at the two ends of the real bookshelf and rehearse the dotted route without carrying anything, checking that at every step they had somewhere to place their feet and enough room to change their grip. Only then did they lift the shelf again.\n\nAt five forty-two, the bookshelf slowly turned into the reading room along the route marked on the floor. The front corner cleared the doorway, the rear corner drew inward, and the final side came square. Nothing touched the wall, and no one had to shout a last-minute change of direction. As soon as the shelf was steady, the classmates waiting outside opened the picture-book boxes and began filling it. Anning put the tape measure on the bottom shelf, then went back into the corridor to pick up the cardboard model from the floor.\n\nAfter the event, she slipped the full-mark scale drawing, the cardboard model, and a short strip of tape covered with corner dots into the assembly pouch at the bottom of the bookshelf. The red check mark was still on the front, and “78 < 80, it will fit” had not been crossed out. On the back was a new curved line made from many small dots. The final fold ran directly through the words “will fit.”",
-    "storyBodyZh": "周五四点半，学校晚上的换书活动六点就要开门，新到的绘本还堆在走廊纸箱里。阅览室缺一只书架，大厅又在修地板，唯一能走的是侧门。安宁拿卷尺量了两遍：门洞八十厘米，书架最宽处七十八厘米。她在上周得满分的比例图旁写下“能过”，叫上三个同学把书架抬进窄走廊。\n\n书架前沿进了门，后角却顶住门框，另一侧同时碰到走廊墙。大家退出来又量了一遍，两个数字都没变。安宁把比例图摊在地上：图里画着门洞，也画着摆正后的书架，却没有书架从走廊转进去时经过的位置。有人想凭感觉再斜一次，周老师拦住了搬动，把书架先靠墙放稳。\n\n周老师从绘本纸箱上剪下一块硬纸板，让他们按比例做一个小书架，又用胶带在地面贴出走廊、门洞和墙的位置。他先示范了一件事：纸板每移动一小段，就在一个角下面点一个铅笔点；点完两次，他把铅笔交给安宁。安宁和同伴继续移动纸板，把四个角的落点都留下。原来只画着两条门框线的地方，渐渐出现四条弯曲的点线，其中一条正穿过“墙”。\n\n安宁擦掉原先那条直进直出的箭头，重新量门前能退让的距离。她把小纸架贴近走廊外侧起步，先让前角越过门框，再边退边转；这一次，四条角点都留在胶带围出的空间里。她让同伴分别站到书架两端，先在空手状态下沿地上的点线走一遍，确认每一步都有落脚和换手的位置，才重新抬起书架。\n\n五点四十二分，书架按着地上的路线慢慢转进阅览室。前角越门、后角回收、最后一侧摆正，整个过程没有再碰墙，也没有人临时喊着改方向。书架一落稳，等在外面的同学就拆开绘本纸箱往上摆书。安宁把卷尺放到最下层，又回走廊把地上的纸板模型捡了起来。\n\n活动结束后，她把那张满分比例图、纸板模型和一小段写满角点的胶带一起塞进书架底层的装配袋。正面的红勾还在，“78＜80，能过”也没有被涂掉；背面多了一条由许多小点连成的弯线。最后一道折痕正好穿过“能过”两个字。",
-    "explanation": "Constructivist learning emphasizes that learners enter new situations with existing knowledge and representations, and that when those ideas cannot explain the evidence, understanding can be reorganized through externalizing ideas, comparison, testing, and reflection. The change here is not from a “wrong number” to a “right number,” but from a static comparison of widths to an understanding of the space an object occupies while turning.\n\nThe teacher does not withdraw or leave students to experiment at random. Teacher Zhou first stops the blind attempts, then provides a scale model, clear spatial boundaries, and a method for recording corner positions so that the original idea can be observed and tested. The route and explanation are still revised by the students in response to evidence. Direct instruction, demonstration, and explicit scaffolding can all be part of a constructive learning process.",
-    "explanationZh": "建构主义学习强调，学习者会带着已有知识和表征进入新情境，并在原有理解不能解释证据时，通过外化、比较、试验和反思重组理解。这里的变化不是从“错误数字”换成“正确数字”，而是把静态的宽度比较扩展为对物体转动过程中所占空间的理解。\n\n教师并没有退出或让学生随便试。周老师先停止盲目搬动，再提供比例模型、空间边界和记录角点的方法，使原有想法能够被观察和检验；路线和解释仍由学生依据证据修正。直接讲解、示范和明确支架都可以成为建构过程的一部分。"
+    "storyBody": "“The door’s eighty centimetres. The bookcase is only seventy-eight.”\n\n“Look behind you,” her classmate said.\n\nAnna leaned out. The door to the hall was on their right. One end of the bookcase was already through at an angle, but the other was still in the narrow corridor. As they tried to turn it farther, its back corner nearly scraped the wall to their left.\n\nThe school book swap was that evening. The floor by the main entrance was being repaired, so everyone had to use this side door. A few children were waiting in the corridor with boxes of books. Mr. Reed asked the group to set the bookcase down and clear the way.\n\nAnna pulled out her tape measure again. The door was still eighty. The bookcase was still seventy-eight.\n\nUsing her measurements, Mr. Reed drew a smaller version of the corridor, the door and the hall on a sheet of paper. He cut out a cardboard bookcase to the same scale. He marked the position of the back corner with a pencil dot. Then he moved the cardboard a little and marked the corner’s new position.\n\n“Keep going. Do what you did when you carried it.”\n\nAnna let the front end poke through the doorway, then turned the bookcase farther to the right, as they had before. She moved it a little and made a dot. By the third dot, her pencil was in the wall on the drawing.\n\nShe slid the cardboard back. This time she slid one end farther into the hall at an angle, then turned the bookcase a little at a time as she kept it moving. She watched the whole piece as it went through, then put a finger on the back corner that had cleared the wall.\n\n“Now I see it. We still have those two centimetres at the door. We need room for this corner, too.”\n\nAnna measured how much farther the front had gone into the model room and scaled the distance back up. She put a strip of blue tape on the hall floor. “Once the front reaches here, turn it a little farther.” They needed room to stand as well. They moved the boxes, and Mr. Reed checked where everyone was standing before they lifted again.\n\nThe bookcase went in a little at a time. When it reached the blue tape, they kept it moving inwards as they turned. From the doorway, Anna watched the back corner pass the wall. She could still see a gap.\n\nThey set the bookcase down. A child lifted two books out of a box. “Can I pick one now?”\n\n“Sure,” Anna said. “Put the ones you brought on the shelf first.”",
+    "storyBodyZh": "“门八十厘米，书架才七十八。”\n\n“那你看看你后面。”同学说。\n\n安宁探出头。活动厅的门在走廊右手边。书架一头已经斜着探进门里，另一头还在窄走廊里。刚要再往右转，后角就差一点蹭上走廊左边的墙。\n\n今晚学校办换书会，大厅正门在修地板，只能从这扇侧门进。门外几个孩子抱着书箱，一直在等。周老师让大家先把书架放稳，让开路。\n\n安宁把手里的卷尺又拉了一遍。门还是八十，书架还是七十八。\n\n周老师照着她量的数，在纸上缩小画出了走廊、门和活动厅，又按同样的比例剪了一块纸板当书架。他在纸板的后角旁点了一下，挪动纸板，再点下这个角的新位置。\n\n“接着走。就按刚才抬的那样。”\n\n安宁捏住纸板一头，让它刚探进门，再像刚才那样往右转。她挪一点，点一下。点到第三下，铅笔已经落进了纸上的墙。\n\n她把纸板推回去。这回，她让书架一头先斜着往厅里多进去一点，再一边往里推，一边慢慢转。她盯着整块纸板转过去，伸手按住没碰墙的那个后角。\n\n“怪不得。两厘米还在，可我得给这个角留个地方。”\n\n安宁量出模型里要往门内多送的那段，按比例换回实际距离。她在活动厅地板上贴了条蓝胶带。“书架前头到这儿，再多转一点。”摆好的路线还得给人留地方。他们把纸箱移开，周老师看过大家站的位置，才让他们重新抬起书架。\n\n书架一点点往里送。到了蓝胶带边，大家边往里推边转。安宁站在门外看着后角从墙边过去，墙和书架之间还能看见一条缝。\n\n书架落稳。一个孩子从纸箱里抱出两本书，抬头问安宁：“我能先挑一本吗？”\n\n“行。你带来的先摆上去。”",
+    "explanation": "Anna began with a rule based on two measurements. Her teacher gave her a model she could use to test the move. Trying it showed her the part her rule left out. Using what you already understand, then revising it with guidance and evidence, is central to constructivist learning.",
+    "explanationZh": "安宁原先用两项尺寸判断能不能过去。老师给了她一个能检查走法的小模型，她亲手让书架转了一次，才发现原来的判断漏掉了后角经过的地方。学习者用已有的理解去解释新情况，再在合适的引导和证据下修正它，是建构主义学习关注的过程。"
   },
   {
     "id": "0111-formative-assessment",
@@ -1391,89 +1425,91 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0111",
     "fieldTitle": "Education science",
     "fieldTitleZh": "教育科学",
-    "title": "Before the Kiln Door Closes",
-    "titleZh": "关上窑门以前",
-    "summary": "Xiaohe’s finished cups are judged accurately, but too late for repairs. A test joint gives her evidence she can act on before submission, even though the fifth cup will miss the fair.",
-    "summaryZh": "小禾收到的成品判断一直准确，却总在杯子已经无法修改以后才到来。当可检查的接缝证据在统一交件截止前出现，她第一次能让证据改变下一步动作，即使第五只杯子因此赶不上集市。",
+    "title": "The Fifth Price Tag",
+    "titleZh": "第五张价签",
+    "summary": "The fifth cup already has a price tag. Then the teacher asks her to cut through two scraps of clay she has just joined.",
+    "summaryZh": "小禾给第五只杯子写好了价签，陈老师却借她一根切泥线，先让她看两块剩泥里面。",
     "storyParagraphs": [
-      "The campus fair at the end of the month was getting close. Xiaohe wanted five approved cups for a stall. She had already accumulated four, and clay, glaze, and firing fees had consumed more than half a month’s allowance. Yet her three most recent handled cups had all cracked at the base of the handle. Every finished piece in the pottery class was checked against the same standards, and a red string was tied to the handle of anything that failed. All three strings said the same thing: “Cracked at the base.”",
-      "She first made the handle thicker, then on the next cup pressed the joint for longer, but the result after firing did not change. The inspections were not wrong, and she had not ignored the instructions. The problem was that by the time she saw the red string, the cup was already hard-fired. She could only work backward from “it cracked” and guess what had happened during forming, without being able to see the contact surface as it had been then. After the third red string went onto her toolbox, she became even less willing to change more things on a guess.",
-      "The next time she worked, Teacher Chen did not touch her new cup first. He asked Xiaohe to use scrap clay from the same batch, at a similar firmness, to make a joint like the handle joint and cut it open immediately. The outside looked smooth, but inside was a long, narrow gap. Xiaohe made another test joint, treated the contact surface differently, and cut that one open too. The gap was much smaller. Only then did she return to the real cup, remove and reattach the handle, and write on a slip: “Make a same-clay test joint before submission.”",
-      "To be ready for the fair, work in this batch had to be handed in to the drying racks on Monday. After that, the pieces still needed enough time to dry completely, then be bisque fired, glazed, and fired again. Before Monday’s submission, Xiaohe cut open the same-clay test joint for her fifth cup and found that one side still contained a narrow gap. If she submitted the cup unchanged, it could stay with the batch. If she rejoined the handle, she would need to allow the piece to dry properly again, and the finished cup would certainly miss the fair. Xiaohe took the cup off the submission tray, reworked the contact surface, and added another line to her note: “Clay is dry; after rejoining, allow it to dry again.”",
-      "On the day of the fair, Xiaohe took only four cups to her stall. The cup stayed on the rack and dried slowly. With the next batch, it was bisque fired, glazed, and glaze fired; when it came out, the handle was intact. The teacher still checked the rim, wall, handle, and glaze against the original standards before recording a final pass. Xiaohe placed the three old red strings and the two test-joint notes in the same transparent bag and clipped it inside the lid of her toolbox. On the top slip, the words “dry again” had been slightly blurred by muddy water."
+      "Four cups had passed inspection and were ready to pack. Mia counted out the tags she’d made for Saturday’s fair. Five. She was counting on the cup still on her workbench. She’d just put the handle on, and the clay was still damp.",
+      "The cups that had cracked sat on a shelf beside her. Mia tied a red cord around the latest one, now that it had cooled. The slip of paper on the cord said “Crack at the handle.” The other two cups had the same note. She’d tried making the handles thicker and holding the joints together longer. The cracks kept appearing where the handle met the cup.",
+      "A notice on the wall said the cups for this batch had to be on the drying shelf by four on Monday. Miss that batch and the cup wouldn’t be fired in time for the fair. Mia glanced at the clock and reached over to smooth the seam again.",
+      "“Hold on.” Mr. Reed handed her two lumps of scrap clay. “Join these the way you just did the handle.”",
+      "They were from the same batch and felt about as firm as the clay in the cup. Mia pressed them together and smoothed the outside. Mr. Reed handed her a cutting wire. She pulled it through the middle. A moment ago the join had looked smooth. Inside, a fine gap ran along the cut.",
+      "“Do the cups on the shelf have that gap, too?”",
+      "“Hard to say. Look where these two pieces didn’t quite touch.” Mr. Reed scratched a few lines into another scrap from the same batch and brushed on a little clay mixed with water. He passed her the brush. Mia did the same to the other piece, pressed them together and drew the wire through again. This time the gap she could see was much shorter.",
+      "It was five minutes to four. Mia could put her cup on the rack as it was. “What if I take the handle off and do it again?” she asked. Mr. Reed said she’d have to cover the fresh joins so they dried slowly. They wouldn’t be dry all the way through in time for the firing before Saturday.",
+      "Mia ran a finger over the fifth price tag. Then she set it down, held the cup steady with one hand and gently took the handle off with the other. Once it was back on, she covered the cup loosely with plastic and left it for the next batch.",
+      "On Saturday, Mia pulled the stack of tags out of her change pouch and set one in front of each cup. The fifth cup was still drying back at school. It would be checked once it had been fired. She folded the spare tag and slid it under the cash box, then moved the four cups a little closer together."
     ],
     "storyParagraphsZh": [
-      "月底的校园集市越来越近。小禾想凑够五只合格的杯子摆摊，已经攒下四只，泥料、釉和烧制费也花掉了她大半个月的零用钱。偏偏最近连续三只带把杯都在把手根部开裂。陶艺班每件成品都会按同一标准检查，不合格的就在把手上系红绳；三根红绳写的都是“根部开裂”。",
-      "她先把把手做厚，下一只又把接口压得更久，烧成后的结果却没有变。检查并没有错，也不是她没有按要求做；问题在于看到红绳时，杯子早已烧硬。她只能从“裂了”反推成形时哪里出了问题，却看不到当时的接触面。第三根红绳挂上工具箱后，她反而不敢再凭猜测改更多地方。",
-      "下一次制作时，陈老师没有先碰她的新杯。他让小禾用同批、软硬相近的废泥做一个与杯把相同的试接，再当场切开。外面抹得很平，里面却留着一道细长空隙。小禾换了一块试泥，重新处理接触面后再切，空隙明显缩小。她这才回到真正的杯子，把把手拆下重接，并在纸条上写下：“交件前先做同泥试接。”",
-      "这批作品要赶上集市，必须在周一统一交到干燥架；之后还要留足时间完全干燥，再素烧、上釉和复烧。周一交件前，小禾切开第五只杯子的同泥试接，发现一侧仍有窄缝。若按原样交件，她还能跟上这一批；若重接，就得重新留出干燥时间，成品肯定赶不上集市。她把杯子从交件托盘上拿下来，重新处理接触面，又在纸条上补了一行：“泥偏干，重接后重新干燥。”",
-      "集市那天，小禾只带去了四只杯子。那只杯子留在架上慢慢干透，随后跟下一批完成素烧、上釉和复烧，出窑后把手完整。老师仍按原标准检查杯口、杯壁、把手和釉面，最后才记为合格。小禾把三根旧红绳和两张试接纸条放进同一个透明袋，夹在工具箱盖内侧；最上面那张纸上，“重新干燥”四个字被泥水晕开了一点。"
+      "四只合格的陶杯摆在小禾的布袋旁。她数了数给周六集市写好的价签，一共五张。她还指着工作台上那一只。杯把刚接好，泥还没干。",
+      "旁边的架子上放着前几次烧裂的杯子。小禾给已经凉透的那只系上红绳。红绳上的小纸条写着“杯把根部裂了”。另外两只也挂着这样的纸条。这几次她做厚过杯把，也多压过一会儿接口，裂纹还是出在杯把挨着杯身的地方。",
+      "墙上贴着一张纸，周一下午四点收这批杯子上架晾干。错过这趟，就赶不上集市前那窑。小禾看了眼钟，伸手又想把新杯的接缝抹一遍。",
+      "“先别抹。”陈老师递给她两小团剩泥，“用你刚才接杯把的办法，把它们接起来。”",
+      "泥是同一批剩下的，捏起来软硬差不多。小禾把两块泥压在一起，抹平外面。陈老师递来一根切泥线。她把线往接口里一拉，泥块分开了。刚才看上去严丝合缝，切面里却横着一道细缝。",
+      "“架上那几只也有这条缝吗？”",
+      "“说不准。你看这两块泥，是中间没贴实。”陈老师在另一块同批剩泥上划了几道浅纹，刷上一层薄薄的泥浆，把刷子递给她。小禾把另一块也照样处理，两块压紧，再从中间切开。这回切面上的缝只剩一小截。",
+      "还有五分钟就到四点。把杯子原样送过去，还来得及。“要是拆了重接呢？”小禾问。陈老师说，重接的地方要盖起来慢慢晾。这一批周六前就要烧，等不到它干透。",
+      "小禾摸了摸第五张价签，把它搁回桌上。她一手托住杯身，一手轻轻取下杯把。重接好以后，她给杯子罩上塑料布，留给下一批。",
+      "周六，小禾从收零钱的袋子里掏出一叠价签，一张张摆到杯子前。第五只杯子还在学校晾着，等烧完才能检查。她把剩下那张折好，压在零钱盒底下，又伸手把四只杯子往中间拢了拢。"
     ],
     "conceptName": "Formative assessment",
     "conceptNameZh": "形成性评价",
     "explanationParagraphs": [
-      "Formative assessment involves gathering evidence while learning or work can still be changed, interpreting that evidence, and using it to decide the next teaching or learning action. The core is not “grading earlier” or “assessing more often,” but whether the evidence actually changes what happens next.",
-      "Summative assessment still has its own role: it can determine whether a finished product meets the standard. The red strings in the story are not wrong; their limitation is that they can tell Xiaohe only where the finished cup failed. The cross-section of the same-clay test joint lets her see the state of the joint before submission, while the work can still be changed, and use that evidence to alter both her joining method and her schedule."
+      "Formative assessment uses evidence of what a learner can do to decide what to teach or practise next. Seeing the gap gave Mr. Reed something specific to show Mia. It also helped her decide how to practise the join and when to hand in the cup. The red tags on the fired cups were a reminder to look at the joints next time. The two cuts only gave her a clue for this attempt."
     ],
     "explanationParagraphsZh": [
-      "形成性评价是在学习或作品仍然可以改变时取得证据，解释这些证据，并据此决定下一步教学或学习行动。核心不是“提前打分”或“多评几次”，而是证据是否真正改变接下来的做法。",
-      "终结性评价仍然有自己的作用，可以在作品完成后判断是否达到标准。故事中的红绳并非错误；它的问题是只能告诉小禾最终哪里失败。同泥试接的剖面则让她在交件前、作品仍可修改时看见接缝状态，并据此改变接合方法和时间安排。"
+      "形成性评价是看学习者目前做到了哪一步，再用这些证据决定接下来怎么教、怎么练。切开试样后，陈老师示范了怎样让接合面贴实，小禾也有了改练习、晚交杯子的依据。旧杯上的红签可以提醒她下次留意接头。眼下切开的两处，只能为这一次调整提供线索。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "形成性评价的机制可以压缩成一条链：在还来得及改变时取得证据，解释证据，然后让它改变下一步行动。只有反馈而没有后续行动，并不足以构成完整的形成性过程。",
-      "diagramTitle": "证据在作品定型前改变下一步",
+      "intro": "看清学习者现在做到了哪一步，用这些证据决定下一步怎么教。",
+      "diagramTitle": "切开一块剩泥，决定下一步怎么练",
       "diagramSteps": [
-        "明确质量目标",
-        "在可修改阶段取得证据",
-        "解释证据所显示的差距",
-        "据此改变下一步行动",
-        "完成后再作最终判断"
+        "记下反复出现的问题",
+        "用短任务看当前做法",
+        "给出针对性的示范",
+        "让证据改变下一步",
+        "保留尚未验证的结果"
       ],
       "diagramStepNotes": [
-        "杯口、杯壁、把手和釉面的合格标准一直稳定，问题不是目标含糊。",
-        "同批、软硬相近的试泥被切开，使接缝内部的空隙在真正杯子交件前可见。",
-        "小禾比较两次试接，识别出内部空隙会随接触面处理而改变，而不只是再次收到“开裂”结果。",
-        "统一交件截止前，试接仍有窄缝，她因此退出这一批、重接并重新留足干燥时间；证据直接改变了行动。",
-        "作品后来完成干燥、素烧、上釉和复烧，仍按原标准进行最终检查，形成性证据没有取代终结性评价。"
+        "小禾的几只陶杯都在杯把根部裂开。",
+        "陈老师让她用同批剩泥照原方法接两块，切开后发现里面有缝。",
+        "划浅纹、刷薄泥浆，再压紧试样。第二次切面只剩短缝。",
+        "小禾重新接杯把。重接要慢晾，这只留到下一批。",
+        "集市上只标四只。第五只要等烧完再检查。"
       ],
       "mapping": [
-        "烧成后的红绳 → 准确的结果判断，但已无法改变那只杯子。",
-        "同批泥做的试接 → 在真实作品仍可修改时主动取得学习证据。",
-        "切开的接缝剖面 → 把原本看不见的差距变成可解释的证据。",
-        "退出本批交件并重新留足干燥时间 → 证据真正改变后续行动，而非只增加一句反馈。",
-        "完成烧制后的正式检查 → 形成性评价与终结性评价可以连续存在、功能不同。"
+        "用短任务看当前做法 → 陈老师让她用同批剩泥照原方法接两块，切开后发现里面有缝。",
+        "让证据改变下一步 → 小禾重新接杯把。重接要慢晾，这只留到下一批。"
       ],
-      "boundary": "形成性评价不是频繁测验、提前判分或教师不断提示的同义词。证据如果与目标无关、来得太晚、无法解释，或学习者没有机会据此行动，就很难产生形成性作用。需要认证、选拔或最终报告时，仍需合适的终结性评价。",
-      "reflection": "交件截止前，小禾为什么把第五只杯子退出这一批？如果她只有烧成后的红绳，还会有同样清楚的下一步行动吗？"
+      "boundary": "试样的切面能指明下一步练什么，无法倒推所有旧杯开裂的原因，也无法代替成品烧好后的检查。",
+      "reflection": "学生总在同一个折纸接口撑不开，你会做什么短检查来决定先教哪一步？"
     },
     "module": {
-      "intro": "The mechanism of formative assessment can be compressed into one chain: gather evidence while there is still time to change, interpret the evidence, and let it change the next action. Feedback without a subsequent action is not enough to complete the formative process.",
-      "diagramTitle": "Evidence Changes the Next Step Before the Work Is Fixed",
+      "intro": "See what the learner can do now and use that evidence to choose the next teaching step.",
+      "diagramTitle": "Cut open a piece of scrap clay to decide what to practise",
       "diagramSteps": [
-        "Clarify the quality goal",
-        "Gather evidence while the work can still be changed",
-        "Interpret the gap shown by the evidence",
-        "Change the next action in response",
-        "Make the final judgment after completion"
+        "Record the repeated difficulty",
+        "Use a short task to see the current method",
+        "Give specific guidance",
+        "Let the evidence change the next step",
+        "Keep the outcome open until it can be checked"
       ],
       "diagramStepNotes": [
-        "The standards for the rim, wall, handle, and glaze remain stable, so the problem is not an unclear target.",
-        "Test clay from the same batch and at a similar firmness is cut open, making the internal gap visible before the real cup is submitted.",
-        "Xiaohe compares two test joints and sees that the internal gap changes with the way the contact surface is prepared, rather than merely receiving another “cracked” result.",
-        "Before the common submission deadline, the test joint still shows a narrow gap, so she withdraws the cup from that batch, rejoins it, and allows enough drying time again; the evidence directly changes her action.",
-        "After the piece later dries fully, is bisque fired, glazed, and glaze fired, it is still judged against the original standards; formative evidence has not replaced summative assessment."
+        "Several cups cracked where the handle meets the body.",
+        "The teacher asks her to join two scraps from the same clay. Cutting them open reveals a gap.",
+        "She scores the clay, brushes on slip and presses it together. The second sample has a shorter gap.",
+        "The handle is reattached. The join needs slow drying, so this cup waits for the next firing.",
+        "Four cups go to market. The fifth still has to be checked after firing."
       ],
       "mapping": [
-        "The red string tied on after firing → An accurate judgment of the result, but too late to change that cup.",
-        "A test joint made from clay from the same batch → Evidence deliberately gathered while the real work can still be adjusted.",
-        "The cut-open joint cross-section → A previously invisible gap becomes evidence that can be interpreted.",
-        "Withdrawing the cup from the batch and allowing enough drying time again → The evidence changes subsequent action rather than merely adding another comment.",
-        "The formal inspection after firing is complete → Formative and summative assessment can occur in sequence while serving different functions."
+        "Use a short task to see the current method → The teacher asks her to join two scraps from the same clay. Cutting them open reveals a gap.",
+        "Let the evidence change the next step → The handle is reattached. The join needs slow drying, so this cup waits for the next firing."
       ],
-      "boundary": "Formative assessment is not synonymous with frequent testing, early grading, or constant teacher prompting. If evidence is unrelated to the goal, arrives too late, cannot be interpreted, or cannot be acted upon by the learner, it is unlikely to have a formative function. Certification, selection, and final reporting still require appropriate summative assessment.",
-      "reflection": "Why did Xiaohe withdraw the fifth cup from that batch before the submission deadline? If she had only the red strings from already-fired cups, would she have had an equally clear next action?"
+      "boundary": "The cut sample can guide the next practice step. It cannot establish why every earlier cup cracked or stand in for checking a fired piece.",
+      "reflection": "A student’s paper model keeps failing at one joint. What short check would help you decide what to teach next?"
     },
     "referencesZh": [
       {
@@ -1534,10 +1570,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The campus fair at the end of the month was getting close. Xiaohe wanted five approved cups for a stall. She had already accumulated four, and clay, glaze, and firing fees had consumed more than half a month’s allowance. Yet her three most recent handled cups had all cracked at the base of the handle. Every finished piece in the pottery class was checked against the same standards, and a red string was tied to the handle of anything that failed. All three strings said the same thing: “Cracked at the base.”\n\nShe first made the handle thicker, then on the next cup pressed the joint for longer, but the result after firing did not change. The inspections were not wrong, and she had not ignored the instructions. The problem was that by the time she saw the red string, the cup was already hard-fired. She could only work backward from “it cracked” and guess what had happened during forming, without being able to see the contact surface as it had been then. After the third red string went onto her toolbox, she became even less willing to change more things on a guess.\n\nThe next time she worked, Teacher Chen did not touch her new cup first. He asked Xiaohe to use scrap clay from the same batch, at a similar firmness, to make a joint like the handle joint and cut it open immediately. The outside looked smooth, but inside was a long, narrow gap. Xiaohe made another test joint, treated the contact surface differently, and cut that one open too. The gap was much smaller. Only then did she return to the real cup, remove and reattach the handle, and write on a slip: “Make a same-clay test joint before submission.”\n\nTo be ready for the fair, work in this batch had to be handed in to the drying racks on Monday. After that, the pieces still needed enough time to dry completely, then be bisque fired, glazed, and fired again. Before Monday’s submission, Xiaohe cut open the same-clay test joint for her fifth cup and found that one side still contained a narrow gap. If she submitted the cup unchanged, it could stay with the batch. If she rejoined the handle, she would need to allow the piece to dry properly again, and the finished cup would certainly miss the fair. Xiaohe took the cup off the submission tray, reworked the contact surface, and added another line to her note: “Clay is dry; after rejoining, allow it to dry again.”\n\nOn the day of the fair, Xiaohe took only four cups to her stall. The cup stayed on the rack and dried slowly. With the next batch, it was bisque fired, glazed, and glaze fired; when it came out, the handle was intact. The teacher still checked the rim, wall, handle, and glaze against the original standards before recording a final pass. Xiaohe placed the three old red strings and the two test-joint notes in the same transparent bag and clipped it inside the lid of her toolbox. On the top slip, the words “dry again” had been slightly blurred by muddy water.",
-    "storyBodyZh": "月底的校园集市越来越近。小禾想凑够五只合格的杯子摆摊，已经攒下四只，泥料、釉和烧制费也花掉了她大半个月的零用钱。偏偏最近连续三只带把杯都在把手根部开裂。陶艺班每件成品都会按同一标准检查，不合格的就在把手上系红绳；三根红绳写的都是“根部开裂”。\n\n她先把把手做厚，下一只又把接口压得更久，烧成后的结果却没有变。检查并没有错，也不是她没有按要求做；问题在于看到红绳时，杯子早已烧硬。她只能从“裂了”反推成形时哪里出了问题，却看不到当时的接触面。第三根红绳挂上工具箱后，她反而不敢再凭猜测改更多地方。\n\n下一次制作时，陈老师没有先碰她的新杯。他让小禾用同批、软硬相近的废泥做一个与杯把相同的试接，再当场切开。外面抹得很平，里面却留着一道细长空隙。小禾换了一块试泥，重新处理接触面后再切，空隙明显缩小。她这才回到真正的杯子，把把手拆下重接，并在纸条上写下：“交件前先做同泥试接。”\n\n这批作品要赶上集市，必须在周一统一交到干燥架；之后还要留足时间完全干燥，再素烧、上釉和复烧。周一交件前，小禾切开第五只杯子的同泥试接，发现一侧仍有窄缝。若按原样交件，她还能跟上这一批；若重接，就得重新留出干燥时间，成品肯定赶不上集市。她把杯子从交件托盘上拿下来，重新处理接触面，又在纸条上补了一行：“泥偏干，重接后重新干燥。”\n\n集市那天，小禾只带去了四只杯子。那只杯子留在架上慢慢干透，随后跟下一批完成素烧、上釉和复烧，出窑后把手完整。老师仍按原标准检查杯口、杯壁、把手和釉面，最后才记为合格。小禾把三根旧红绳和两张试接纸条放进同一个透明袋，夹在工具箱盖内侧；最上面那张纸上，“重新干燥”四个字被泥水晕开了一点。",
-    "explanation": "Formative assessment involves gathering evidence while learning or work can still be changed, interpreting that evidence, and using it to decide the next teaching or learning action. The core is not “grading earlier” or “assessing more often,” but whether the evidence actually changes what happens next.\n\nSummative assessment still has its own role: it can determine whether a finished product meets the standard. The red strings in the story are not wrong; their limitation is that they can tell Xiaohe only where the finished cup failed. The cross-section of the same-clay test joint lets her see the state of the joint before submission, while the work can still be changed, and use that evidence to alter both her joining method and her schedule.",
-    "explanationZh": "形成性评价是在学习或作品仍然可以改变时取得证据，解释这些证据，并据此决定下一步教学或学习行动。核心不是“提前打分”或“多评几次”，而是证据是否真正改变接下来的做法。\n\n终结性评价仍然有自己的作用，可以在作品完成后判断是否达到标准。故事中的红绳并非错误；它的问题是只能告诉小禾最终哪里失败。同泥试接的剖面则让她在交件前、作品仍可修改时看见接缝状态，并据此改变接合方法和时间安排。"
+    "storyBody": "Four cups had passed inspection and were ready to pack. Mia counted out the tags she’d made for Saturday’s fair. Five. She was counting on the cup still on her workbench. She’d just put the handle on, and the clay was still damp.\n\nThe cups that had cracked sat on a shelf beside her. Mia tied a red cord around the latest one, now that it had cooled. The slip of paper on the cord said “Crack at the handle.” The other two cups had the same note. She’d tried making the handles thicker and holding the joints together longer. The cracks kept appearing where the handle met the cup.\n\nA notice on the wall said the cups for this batch had to be on the drying shelf by four on Monday. Miss that batch and the cup wouldn’t be fired in time for the fair. Mia glanced at the clock and reached over to smooth the seam again.\n\n“Hold on.” Mr. Reed handed her two lumps of scrap clay. “Join these the way you just did the handle.”\n\nThey were from the same batch and felt about as firm as the clay in the cup. Mia pressed them together and smoothed the outside. Mr. Reed handed her a cutting wire. She pulled it through the middle. A moment ago the join had looked smooth. Inside, a fine gap ran along the cut.\n\n“Do the cups on the shelf have that gap, too?”\n\n“Hard to say. Look where these two pieces didn’t quite touch.” Mr. Reed scratched a few lines into another scrap from the same batch and brushed on a little clay mixed with water. He passed her the brush. Mia did the same to the other piece, pressed them together and drew the wire through again. This time the gap she could see was much shorter.\n\nIt was five minutes to four. Mia could put her cup on the rack as it was. “What if I take the handle off and do it again?” she asked. Mr. Reed said she’d have to cover the fresh joins so they dried slowly. They wouldn’t be dry all the way through in time for the firing before Saturday.\n\nMia ran a finger over the fifth price tag. Then she set it down, held the cup steady with one hand and gently took the handle off with the other. Once it was back on, she covered the cup loosely with plastic and left it for the next batch.\n\nOn Saturday, Mia pulled the stack of tags out of her change pouch and set one in front of each cup. The fifth cup was still drying back at school. It would be checked once it had been fired. She folded the spare tag and slid it under the cash box, then moved the four cups a little closer together.",
+    "storyBodyZh": "四只合格的陶杯摆在小禾的布袋旁。她数了数给周六集市写好的价签，一共五张。她还指着工作台上那一只。杯把刚接好，泥还没干。\n\n旁边的架子上放着前几次烧裂的杯子。小禾给已经凉透的那只系上红绳。红绳上的小纸条写着“杯把根部裂了”。另外两只也挂着这样的纸条。这几次她做厚过杯把，也多压过一会儿接口，裂纹还是出在杯把挨着杯身的地方。\n\n墙上贴着一张纸，周一下午四点收这批杯子上架晾干。错过这趟，就赶不上集市前那窑。小禾看了眼钟，伸手又想把新杯的接缝抹一遍。\n\n“先别抹。”陈老师递给她两小团剩泥，“用你刚才接杯把的办法，把它们接起来。”\n\n泥是同一批剩下的，捏起来软硬差不多。小禾把两块泥压在一起，抹平外面。陈老师递来一根切泥线。她把线往接口里一拉，泥块分开了。刚才看上去严丝合缝，切面里却横着一道细缝。\n\n“架上那几只也有这条缝吗？”\n\n“说不准。你看这两块泥，是中间没贴实。”陈老师在另一块同批剩泥上划了几道浅纹，刷上一层薄薄的泥浆，把刷子递给她。小禾把另一块也照样处理，两块压紧，再从中间切开。这回切面上的缝只剩一小截。\n\n还有五分钟就到四点。把杯子原样送过去，还来得及。“要是拆了重接呢？”小禾问。陈老师说，重接的地方要盖起来慢慢晾。这一批周六前就要烧，等不到它干透。\n\n小禾摸了摸第五张价签，把它搁回桌上。她一手托住杯身，一手轻轻取下杯把。重接好以后，她给杯子罩上塑料布，留给下一批。\n\n周六，小禾从收零钱的袋子里掏出一叠价签，一张张摆到杯子前。第五只杯子还在学校晾着，等烧完才能检查。她把剩下那张折好，压在零钱盒底下，又伸手把四只杯子往中间拢了拢。",
+    "explanation": "Formative assessment uses evidence of what a learner can do to decide what to teach or practise next. Seeing the gap gave Mr. Reed something specific to show Mia. It also helped her decide how to practise the join and when to hand in the cup. The red tags on the fired cups were a reminder to look at the joints next time. The two cuts only gave her a clue for this attempt.",
+    "explanationZh": "形成性评价是看学习者目前做到了哪一步，再用这些证据决定接下来怎么教、怎么练。切开试样后，陈老师示范了怎样让接合面贴实，小禾也有了改练习、晚交杯子的依据。旧杯上的红签可以提醒她下次留意接头。眼下切开的两处，只能为这一次调整提供线索。"
   },
   {
     "id": "0111-cognitive-load",
@@ -1546,89 +1582,97 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0111",
     "fieldTitle": "Education science",
     "fieldTitleZh": "教育科学",
-    "title": "Seven Things Before the Doors Open",
-    "titleZh": "开门前的七件事",
-    "summary": "The same seven opening-day tasks overwhelm Ajiu on the first day; on the second, none of the work disappears, but the unfinished information no longer has to stay in his head all at once.",
-    "summaryZh": "同样七件开放日前的差事，阿久第一天越背越乱；第二天任务一点没少，只是未完成的信息不再全部挤在脑子里。",
+    "title": "The Blue Pot or the White One?",
+    "titleZh": "蓝壶还是白壶",
+    "summary": "A question about a teapot makes Ben lose track of the projector. On his next opening shift, a card helps him get back to it.",
+    "summaryZh": "第一次值早班，茶壶的问题打断了阿久接投影。第二天，他用一张卡把动作接回来。",
     "storyParagraphs": [
-      "At 8:30, the first coach of visitors was due at the learning center. On the last day of his trial period, Ajiu was handling the morning shift alone for the first time. His supervisor walked down the corridor while giving him seven tasks: take the key to the third-floor lab; leave one pot of unsweetened tea in the break room; replace two direction signs at the east entrance; connect the projector in the north hall; open the side door; put the check-in QR code on the outdoor stand; and record attendance in groups of ten. Ajiu was carrying a box of name badges and did not dare ask her to stop. If he secured a regular shift, he would no longer need a second warehouse job at night. As soon as the elevator doors closed, he began repeating the list under his breath: “Key, tea, east entrance, projector, side door, QR code, headcount.”",
-      "After dropping the lab key into its box, he reached the break room, where a staff member asked whether the unsweetened tea belonged in the blue pot or the white one. Ajiu checked, then tried to pick up the sequence again. He stalled at “east entrance.” At the door, another colleague handed him two new signs with arrows pointing in opposite directions and asked which one should face the car park. He looked outside to check. When he looked back, all he could still hold onto was “side door, QR code, headcount,” and he could no longer remember whether the projector had already been done. The badge box felt heavier in his arms. He started the whole list again from “key.”",
-      "At 8:22, the driver called to say the coach had turned onto the street. Ajiu rushed into the north hall and found the projector cable still coiled under the table. As he crouched down, the front desk called out to ask where the check-in sign was. He suddenly remembered that the QR code was still under the badges. By the time he taped it to the stand, several parents were already waiting outside the glass doors. One pointed to the locked side entrance and asked whether they were supposed to come in there. Ajiu touched the key in his pocket and froze. If he opened the door first, he might forget the sign at the east entrance again. If he changed the sign first, the people outside would keep waiting. He was no longer sure whether six visitors had already arrived or eight.",
-      "When the coach stopped outside, yesterday’s arrow was still hanging at the east entrance and the side door was still locked. Visitors followed the old sign toward the far end of the car park, and the front-desk staff had to run outside and wave them back. Ajiu stopped trying to repair the morning from memory. He put the badge box on the floor and told the supervisor, item by item, which tasks he was certain were finished, leaving the uncertain ones blank. The opening was delayed by a few minutes, but the entrance was finally put back in order. Afterward, the supervisor gave him the same job again for an event of the same size the next morning: the same seven tasks, with the doors still opening at 8:30.",
-      "The next day, Ajiu did not try to memorize the seven sentences more thoroughly. He wrote them on a folded card: the lab, break room, and east entrance in route order; the north hall, side door, and check-in sign grouped together; and six empty boxes for the attendance count. He crossed out each item when it was done. If someone interrupted him, he first pressed a finger onto the current line before looking up. The break-room question about the tea pot came again, and the driver still called early. This time, when the interruption ended, Ajiu only had to return to the place under his finger instead of rebuilding the entire list in his head.",
-      "At 8:28, the side door was open, the east-entrance arrow pointed toward the door, and the north-hall screen showed the welcome page. When the first ten visitors came in, Ajiu drew one mark in the first empty box. None of the seven tasks had been removed, and the opening time had not changed. After the event, he pulled the folded card from beneath the clear lid of the badge box. It carried a pale tea stain, six counting marks, and seven crossed-out boxes. When the supervisor collected the badges, Ajiu folded the card and slipped it into his own pocket."
+      "“Blue pot or white for the unsweetened tea?”",
+      "Ben hadn’t plugged the cable in yet. The tea counter was just outside North Hall, and his colleague was holding up two empty pots, waiting for an answer.",
+      "“Blue.”",
+      "It was Ben’s first trial shift at the learning centre. The bus was due at half past eight. His supervisor had given him seven jobs, starting with the projector. The sign in the courtyard needed turning too. Its arrow was supposed to point to the glass doors. As for the tea, his supervisor had just told him to use the blue pot for the unsweetened kind.",
+      "His colleague pointed at the slip of paper on the blue pot. It still said “Sweet Tea” from yesterday. Ben set the cable on the cart and went back to change the label. When he turned, he spotted the box of handouts and took it over to reception. The receptionist asked him to lay out the name badges while he was there. By the time he’d lined them up, he’d forgotten the cable on the cart.",
+      "The bus pulled up at half past eight. The old arrow in the courtyard still pointed around the side of the building. A few families followed it. The receptionist put down the handouts and went outside to call them back. Ben led the families into North Hall. He looked up. The screen was still dark. The cable was coiled on the cart where he’d left it.",
+      "While they were clearing up, his supervisor walked past with the empty box. “There’s another bus tomorrow. Want to take the early shift again? Same time.”",
+      "The next morning, all seven jobs were on a card Ben could fold and slip into his pocket. He turned the sign towards the glass doors and crossed out one line. In North Hall he laid the card on the cart and picked up the cable.",
+      "“Still the blue pot for the unsweetened tea today?”",
+      "Ben put down the cable and pressed a finger to the line that said “North Hall projector”.",
+      "“Blue again.”",
+      "When he looked down, his finger was on the words “North Hall projector”, still uncrossed. He took his hand off the card, picked up the cable and plugged it in. WELCOME appeared on the screen. Only then did he pick up his pen and cross out the line.",
+      "At half past eight, the sign brought the families right to the glass doors. The first child spotted the word WELCOME on the screen and pulled a grown-up into North Hall."
     ],
     "storyParagraphsZh": [
-      "八点半，第一辆参访大巴就要到学习中心。试岗最后一天的阿久第一次独自值早班，主管在走廊里一边走一边交代七件事：三楼实验室送钥匙；茶水间留一壶无糖茶；东门换两张方向牌；北厅接好投影；打开侧门；把签到二维码贴到外架上；每十个人记一次到场数。阿久抱着一箱胸牌，没敢让主管停下来。他只要拿到正式排班，就不用晚上再去仓库补第二份零工。电梯门一合，他开始从头默念：“钥匙、茶、东门、投影、侧门、二维码、人数。”",
-      "实验室的钥匙送进信箱后，茶水间的阿姨问他无糖茶该用蓝壶还是白壶。阿久确认完颜色，重新接那串词，念到“东门”时卡了一下。到了东门，工作人员递来两张箭头相反的告示，让他确认哪张朝停车场。他低头对着门外看了几秒，再抬头时，只记得后面还有“侧门、二维码、人数”，却想不起投影是否已经做过。胸牌箱越抱越沉，他索性又从“钥匙”开始背一遍。",
-      "八点二十二分，司机来电说已经拐进街口。阿久冲进北厅，看见投影线还卷在桌下；刚蹲下，前台又问签到牌在哪里。他这才发现二维码还压在胸牌箱底。等他贴好纸，玻璃门外已有提前到的家长。有人指着锁着的侧门问是不是从这里进。阿久摸着口袋里的钥匙，忽然不敢动：如果先去开门，他可能又忘了东门的牌；如果先换牌，门外的人还在等。刚才进来的究竟是六个人还是八个人，他也没有把握。",
-      "大巴停下时，东门仍挂着昨天的箭头，侧门也没开。人群跟着旧牌走向停车区另一头，前台只能跑出去把人往回带。阿久没有再凭印象继续补做。他把胸牌箱放到地上，向赶来的主管逐项说出自己确定完成的事，把不确定的两项留空。开放日因此晚了几分钟，但入口终于被重新理顺。收场后，主管把第二天同样规模的一场活动交给他再做一次：仍是这七件事，仍在八点半开门。",
-      "第二天，阿久没有再试着把七句话背熟。他把七件事写进一张折卡：按路线排好实验室、茶水间和东门；把北厅、侧门、签到牌放在同一组；人数旁留六个空格。每做完一项就划掉，若有人中途叫住他，他先把手指压在当前那一格上再抬头。茶水间仍有人追问壶的颜色，司机仍提前来电；他回答完以后，只需回到手指压着的位置，不必重新把七件事从头捡回来。",
-      "八点二十八分，侧门已经敞开，东门箭头朝着入口，北厅屏幕亮着欢迎页。第一批十个人走进来时，阿久在第一个空格里画了一道短线。七件事一件也没有减少，开门时间也没有变。活动结束后，他从胸牌盒透明盖下抽出那张折卡：上面有茶水溅出的浅印、六道计数线和七个被划掉的格子。主管收走胸牌时，阿久把卡折好，放进了自己的口袋。"
+      "“无糖茶用蓝壶还是白壶？”",
+      "阿久手里的线还没插上。茶水台就在北厅门边，同事提着两把空壶等他回话。",
+      "“蓝壶。”",
+      "这是阿久在学习中心试岗的第一个早班。八点半参访车就到。主管交代了七件事，叫他先把北厅的投影接好。院里那块指路牌也得转一转，箭头得指向玻璃门。至于壶，今天蓝壶装无糖，是主管刚跟他说的。",
+      "同事指了指蓝壶上的纸条。上面还写着昨天的“甜茶”。阿久把线搁到推车上，回去给蓝壶换了张纸条。他一转身，看见要送去前台的资料盒，就顺手抱了过去。放下盒子，同事请他顺便把桌上的胸牌摆开。等他摆完，已经把推车上的线忘了。",
+      "八点半，参访车到了。院里的旧箭头还指着楼侧，几家人跟着牌子绕过去。前台同事放下手里的资料，出门把人叫回来。阿久把家长和孩子领进北厅，抬头一看，屏幕还是黑的。线还盘在推车上。",
+      "收拾桌子时，主管拿着空资料盒从他身边走过。“明早还有一车。你再带一回早班吧，还是八点半。”",
+      "第二天，七件事都写在一张折起来能放进口袋的卡上。阿久把指路牌转向玻璃门，划掉一行。在北厅，他把卡摊到推车上，拿起那根线。",
+      "“今天的无糖茶还用蓝壶吗？”",
+      "阿久把线往车上一搁，食指按住“北厅投影”那一行。",
+      "“用蓝壶。”",
+      "答完他一低头，指尖下是还没划掉的“北厅投影”。他松开手，捡起刚放下的线，插上。屏幕上亮出“欢迎”两个字。他这才拿笔划掉那一行。",
+      "八点半，那块牌子把家长和孩子领到玻璃门前。走在最前头的小孩看见屏幕上写着“欢迎”，拉着大人就进了北厅。"
     ],
     "conceptName": "Cognitive load",
     "conceptNameZh": "认知负荷",
     "explanationParagraphs": [
-      "Cognitive load theory begins from the limited capacity of working memory when people handle unfamiliar information. The inherent complexity of a task, confusing presentation, and the need to keep too many elements active at once can compete for the attention needed to perform. Sequencing steps, grouping related actions, using external records, and drawing on existing knowledge structures can reduce avoidable load, but they do not remove the task’s inherent difficulty."
+      "Working memory is what we use to hold and deal with information in the moment. There’s only so much new information it can handle at once. Ben had to remember what came next and where he’d stopped while answering a question. The card kept track of what he’d done. His finger gave him a place to return to. He still had to connect the projector, and knowing the routine a little better on the second day may have helped, too."
     ],
     "explanationParagraphsZh": [
-      "认知负荷理论以工作记忆处理陌生信息的容量有限为起点。任务本身的复杂度、混乱呈现和同时保留过多要素，会挤占完成任务所需的注意。分步、把相关动作组块化、使用外部记录及调用已有知识结构，可以减少可避免的负担，却不会消除任务本身固有的难度。"
+      "人能同时记着、处理的新信息有限，这部分临时的记忆叫工作记忆。回答插话时，还要记着下一件事和刚才做到哪儿，就容易丢掉其中一条。卡帮阿久记住哪件做完了，手指让他答完就能接回原来的事。投影还要自己动手接。第二天，他对早班也比第一天熟悉。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "两天面对的是同样七项任务、同样开门时间和相近的现场干扰。变化不在于任务本身变简单，而在于第二天不再要求阿久持续用工作记忆保存所有尚未完成的口头信息。分组、排序、外部记录和完成标记减少了可避免的保持与切换负担。",
-      "diagramTitle": "同一任务为何会因信息组织方式而变得更难或更可控",
+      "intro": "让没做完的一步留在眼前，被打断以后更容易接着做。",
+      "diagramTitle": "手指按住没做完的一行",
       "diagramSteps": [
-        "陌生任务包含多个必须完成且彼此有关的要素",
-        "口头一次性呈现迫使执行者同时保持未完成信息",
-        "现场追问和任务切换与这些信息竞争有限注意",
-        "遗漏、顺序混淆和完成状态不确定开始出现",
-        "外部记录与组块化保存非当前信息，使注意回到眼前步骤"
+        "七件事同时等着做",
+        "插话打断了当前动作",
+        "把要做的事放到卡上",
+        "用手指保住回到哪一步",
+        "看到结果再划掉"
       ],
       "diagramStepNotes": [
-        "七件事本身都仍然需要完成，因此故事没有把任务固有难度删除。",
-        "第一天额外增加的不是新任务，而是“必须一直记住全部未完成内容”的呈现与保持要求。",
-        "茶水间追问和司机来电两天都存在，说明现实环境的切换没有被人为清空。",
-        "失败不仅是忘掉某个词，还包括不知道某项是否已经完成、下一步该从哪里继续。",
-        "折卡没有替阿久判断壶色、箭头或人数；它只承担可以外部保存的状态信息，让有限资源用于当前判断。"
+        "阿久第一次值早班，指路牌、投影和茶水都需要记。",
+        "他放下投影线去换壶上的纸条，接着又送资料和摆胸牌。",
+        "第二天写下七件事，做完一件再划一行。",
+        "回答壶色以后，他看见手指下还是没有划掉的北厅投影。",
+        "屏上亮出“欢迎”后，他才把投影那项划掉。"
       ],
       "mapping": [
-        "同样七件开放日前任务 → 任务本身的必要复杂度并未改变。",
-        "第一天反复从头默念 → 口头一次性呈现让未完成内容持续占用工作记忆。",
-        "被追问后忘记做到哪里 → 新输入与原有保持任务竞争，造成状态和顺序混淆。",
-        "第二天按路线与入口动作分组 → 将相关要素组织成较少的处理单元。",
-        "逐项划掉并用手指保留当前位置 → 把完成状态交给外部记录，减少不必要的重新搜索和记忆负担。"
+        "插话打断了当前动作 → 他放下投影线去换壶上的纸条，接着又送资料和摆胸牌。",
+        "用手指保住回到哪一步 → 回答壶色以后，他看见手指下还是没有划掉的北厅投影。"
       ],
-      "boundary": "认知负荷理论并不是把一切失败都解释为“信息太多”，也不主张复杂任务越简单越好。教学或工作设计能减少的是可避免的呈现、搜索、切换和保持负担，而不能替代必要的理解、练习与决策。此外，故事中的第二次执行发生在第一次之后，阿久已经获得了一次任务经验，因此成功也可能包含练习或熟悉效应。",
-      "reflection": "第二天并没有少做任何一件事；真正被移出阿久脑中的，究竟是哪一部分工作？"
+      "boundary": "卡和手指帮阿久把任务留在外面。第二天熟悉度也比第一天高，单独这次对照不能量出每种帮助的效果。",
+      "reflection": "做饭时门铃打断了你，哪些事适合留在便条上，哪些要回来亲眼确认？"
     },
     "module": {
-      "intro": "Across the two days, Ajiu faces the same seven tasks, the same opening time, and similar interruptions. The difference is not that the task itself becomes easier. On the second day, he no longer has to keep every unfinished verbal instruction active in working memory. Grouping, sequencing, external records, and completion marks reduce avoidable maintenance and switching demands.",
-      "diagramTitle": "Why the same task can feel harder or more manageable depending on how information is organized",
+      "intro": "Keep a pending step visible so you can return to it after an interruption.",
+      "diagramTitle": "Keep a finger on the unfinished line",
       "diagramSteps": [
-        "An unfamiliar task contains several elements that must all be completed and coordinated",
-        "One-time verbal presentation forces the person to keep unfinished information active at once",
-        "Questions and task switching compete for the same limited attention",
-        "Omissions, sequence confusion, and uncertainty about completion begin to appear",
-        "External records and grouping preserve non-current information so attention can return to the immediate step"
+        "Hold several jobs in mind at once",
+        "An interruption breaks the current action",
+        "Put the tasks on a card",
+        "Mark the point to return to",
+        "Confirm the result before crossing it off"
       ],
       "diagramStepNotes": [
-        "All seven tasks still have to be completed, so the story does not remove the task’s inherent difficulty.",
-        "What the first day adds is an avoidable demand: Ajiu must continuously remember the full set of unfinished instructions.",
-        "The tea question and the driver’s early call occur on both days, so the real-world interruptions have not been artificially removed.",
-        "Failure is not only forgetting an item. It can also mean losing track of whether something has been completed or where to resume.",
-        "The folded card does not decide which pot to use, which arrow to hang, or how many people arrived. It only stores state information that does not need to occupy working memory."
+        "Ben is new on the opening shift and has to remember the sign, the projector and the tea.",
+        "He puts the cable down to relabel the pot, then delivers materials and lays out badges.",
+        "The next day he has a card with all seven tasks and crosses each off when it is done.",
+        "After answering the tea question, his finger still marks the unchecked projector item.",
+        "He crosses off the projector only after the welcome screen lights up."
       ],
       "mapping": [
-        "The same seven opening tasks → the necessary complexity of the task does not change.",
-        "Repeating the full list from the beginning → one-time verbal presentation keeps all unfinished items active in working memory.",
-        "Losing his place after interruptions → new input competes with information already being maintained, creating sequence and status confusion.",
-        "Grouping tasks by route and entrance activities → related elements are organized into fewer processing units.",
-        "Crossing off items and keeping a finger on the current line → completion state is externalized, reducing avoidable searching and memory demands."
+        "An interruption breaks the current action → He puts the cable down to relabel the pot, then delivers materials and lays out badges.",
+        "Mark the point to return to → After answering the tea question, his finger still marks the unchecked projector item."
       ],
-      "boundary": "Cognitive load theory does not explain every failure as simply “too much information,” nor does it imply that complex tasks should always be made simpler. Design can reduce avoidable presentation, search, switching, and maintenance demands, but it cannot replace necessary understanding, practice, or decision-making. In addition, Ajiu’s second attempt comes after his first, so his success may also include a practice or familiarity effect. The fable is a mechanism illustration of how external records and grouping may reduce avoidable load, not a controlled experiment.",
-      "reflection": "Nothing was removed from Ajiu’s workload on the second day. What, exactly, was moved out of his head?"
+      "boundary": "The card and his finger keep the pending task visible. Ben also knows the shift better on day two, so this comparison cannot isolate each contribution.",
+      "reflection": "The doorbell interrupts you while you cook. What would you put on a note and what would you verify when you return?"
     },
     "referencesZh": [
       {
@@ -1665,10 +1709,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 8:30, the first coach of visitors was due at the learning center. On the last day of his trial period, Ajiu was handling the morning shift alone for the first time. His supervisor walked down the corridor while giving him seven tasks: take the key to the third-floor lab; leave one pot of unsweetened tea in the break room; replace two direction signs at the east entrance; connect the projector in the north hall; open the side door; put the check-in QR code on the outdoor stand; and record attendance in groups of ten. Ajiu was carrying a box of name badges and did not dare ask her to stop. If he secured a regular shift, he would no longer need a second warehouse job at night. As soon as the elevator doors closed, he began repeating the list under his breath: “Key, tea, east entrance, projector, side door, QR code, headcount.”\n\nAfter dropping the lab key into its box, he reached the break room, where a staff member asked whether the unsweetened tea belonged in the blue pot or the white one. Ajiu checked, then tried to pick up the sequence again. He stalled at “east entrance.” At the door, another colleague handed him two new signs with arrows pointing in opposite directions and asked which one should face the car park. He looked outside to check. When he looked back, all he could still hold onto was “side door, QR code, headcount,” and he could no longer remember whether the projector had already been done. The badge box felt heavier in his arms. He started the whole list again from “key.”\n\nAt 8:22, the driver called to say the coach had turned onto the street. Ajiu rushed into the north hall and found the projector cable still coiled under the table. As he crouched down, the front desk called out to ask where the check-in sign was. He suddenly remembered that the QR code was still under the badges. By the time he taped it to the stand, several parents were already waiting outside the glass doors. One pointed to the locked side entrance and asked whether they were supposed to come in there. Ajiu touched the key in his pocket and froze. If he opened the door first, he might forget the sign at the east entrance again. If he changed the sign first, the people outside would keep waiting. He was no longer sure whether six visitors had already arrived or eight.\n\nWhen the coach stopped outside, yesterday’s arrow was still hanging at the east entrance and the side door was still locked. Visitors followed the old sign toward the far end of the car park, and the front-desk staff had to run outside and wave them back. Ajiu stopped trying to repair the morning from memory. He put the badge box on the floor and told the supervisor, item by item, which tasks he was certain were finished, leaving the uncertain ones blank. The opening was delayed by a few minutes, but the entrance was finally put back in order. Afterward, the supervisor gave him the same job again for an event of the same size the next morning: the same seven tasks, with the doors still opening at 8:30.\n\nThe next day, Ajiu did not try to memorize the seven sentences more thoroughly. He wrote them on a folded card: the lab, break room, and east entrance in route order; the north hall, side door, and check-in sign grouped together; and six empty boxes for the attendance count. He crossed out each item when it was done. If someone interrupted him, he first pressed a finger onto the current line before looking up. The break-room question about the tea pot came again, and the driver still called early. This time, when the interruption ended, Ajiu only had to return to the place under his finger instead of rebuilding the entire list in his head.\n\nAt 8:28, the side door was open, the east-entrance arrow pointed toward the door, and the north-hall screen showed the welcome page. When the first ten visitors came in, Ajiu drew one mark in the first empty box. None of the seven tasks had been removed, and the opening time had not changed. After the event, he pulled the folded card from beneath the clear lid of the badge box. It carried a pale tea stain, six counting marks, and seven crossed-out boxes. When the supervisor collected the badges, Ajiu folded the card and slipped it into his own pocket.",
-    "storyBodyZh": "八点半，第一辆参访大巴就要到学习中心。试岗最后一天的阿久第一次独自值早班，主管在走廊里一边走一边交代七件事：三楼实验室送钥匙；茶水间留一壶无糖茶；东门换两张方向牌；北厅接好投影；打开侧门；把签到二维码贴到外架上；每十个人记一次到场数。阿久抱着一箱胸牌，没敢让主管停下来。他只要拿到正式排班，就不用晚上再去仓库补第二份零工。电梯门一合，他开始从头默念：“钥匙、茶、东门、投影、侧门、二维码、人数。”\n\n实验室的钥匙送进信箱后，茶水间的阿姨问他无糖茶该用蓝壶还是白壶。阿久确认完颜色，重新接那串词，念到“东门”时卡了一下。到了东门，工作人员递来两张箭头相反的告示，让他确认哪张朝停车场。他低头对着门外看了几秒，再抬头时，只记得后面还有“侧门、二维码、人数”，却想不起投影是否已经做过。胸牌箱越抱越沉，他索性又从“钥匙”开始背一遍。\n\n八点二十二分，司机来电说已经拐进街口。阿久冲进北厅，看见投影线还卷在桌下；刚蹲下，前台又问签到牌在哪里。他这才发现二维码还压在胸牌箱底。等他贴好纸，玻璃门外已有提前到的家长。有人指着锁着的侧门问是不是从这里进。阿久摸着口袋里的钥匙，忽然不敢动：如果先去开门，他可能又忘了东门的牌；如果先换牌，门外的人还在等。刚才进来的究竟是六个人还是八个人，他也没有把握。\n\n大巴停下时，东门仍挂着昨天的箭头，侧门也没开。人群跟着旧牌走向停车区另一头，前台只能跑出去把人往回带。阿久没有再凭印象继续补做。他把胸牌箱放到地上，向赶来的主管逐项说出自己确定完成的事，把不确定的两项留空。开放日因此晚了几分钟，但入口终于被重新理顺。收场后，主管把第二天同样规模的一场活动交给他再做一次：仍是这七件事，仍在八点半开门。\n\n第二天，阿久没有再试着把七句话背熟。他把七件事写进一张折卡：按路线排好实验室、茶水间和东门；把北厅、侧门、签到牌放在同一组；人数旁留六个空格。每做完一项就划掉，若有人中途叫住他，他先把手指压在当前那一格上再抬头。茶水间仍有人追问壶的颜色，司机仍提前来电；他回答完以后，只需回到手指压着的位置，不必重新把七件事从头捡回来。\n\n八点二十八分，侧门已经敞开，东门箭头朝着入口，北厅屏幕亮着欢迎页。第一批十个人走进来时，阿久在第一个空格里画了一道短线。七件事一件也没有减少，开门时间也没有变。活动结束后，他从胸牌盒透明盖下抽出那张折卡：上面有茶水溅出的浅印、六道计数线和七个被划掉的格子。主管收走胸牌时，阿久把卡折好，放进了自己的口袋。",
-    "explanation": "Cognitive load theory begins from the limited capacity of working memory when people handle unfamiliar information. The inherent complexity of a task, confusing presentation, and the need to keep too many elements active at once can compete for the attention needed to perform. Sequencing steps, grouping related actions, using external records, and drawing on existing knowledge structures can reduce avoidable load, but they do not remove the task’s inherent difficulty.",
-    "explanationZh": "认知负荷理论以工作记忆处理陌生信息的容量有限为起点。任务本身的复杂度、混乱呈现和同时保留过多要素，会挤占完成任务所需的注意。分步、把相关动作组块化、使用外部记录及调用已有知识结构，可以减少可避免的负担，却不会消除任务本身固有的难度。"
+    "storyBody": "“Blue pot or white for the unsweetened tea?”\n\nBen hadn’t plugged the cable in yet. The tea counter was just outside North Hall, and his colleague was holding up two empty pots, waiting for an answer.\n\n“Blue.”\n\nIt was Ben’s first trial shift at the learning centre. The bus was due at half past eight. His supervisor had given him seven jobs, starting with the projector. The sign in the courtyard needed turning too. Its arrow was supposed to point to the glass doors. As for the tea, his supervisor had just told him to use the blue pot for the unsweetened kind.\n\nHis colleague pointed at the slip of paper on the blue pot. It still said “Sweet Tea” from yesterday. Ben set the cable on the cart and went back to change the label. When he turned, he spotted the box of handouts and took it over to reception. The receptionist asked him to lay out the name badges while he was there. By the time he’d lined them up, he’d forgotten the cable on the cart.\n\nThe bus pulled up at half past eight. The old arrow in the courtyard still pointed around the side of the building. A few families followed it. The receptionist put down the handouts and went outside to call them back. Ben led the families into North Hall. He looked up. The screen was still dark. The cable was coiled on the cart where he’d left it.\n\nWhile they were clearing up, his supervisor walked past with the empty box. “There’s another bus tomorrow. Want to take the early shift again? Same time.”\n\nThe next morning, all seven jobs were on a card Ben could fold and slip into his pocket. He turned the sign towards the glass doors and crossed out one line. In North Hall he laid the card on the cart and picked up the cable.\n\n“Still the blue pot for the unsweetened tea today?”\n\nBen put down the cable and pressed a finger to the line that said “North Hall projector”.\n\n“Blue again.”\n\nWhen he looked down, his finger was on the words “North Hall projector”, still uncrossed. He took his hand off the card, picked up the cable and plugged it in. WELCOME appeared on the screen. Only then did he pick up his pen and cross out the line.\n\nAt half past eight, the sign brought the families right to the glass doors. The first child spotted the word WELCOME on the screen and pulled a grown-up into North Hall.",
+    "storyBodyZh": "“无糖茶用蓝壶还是白壶？”\n\n阿久手里的线还没插上。茶水台就在北厅门边，同事提着两把空壶等他回话。\n\n“蓝壶。”\n\n这是阿久在学习中心试岗的第一个早班。八点半参访车就到。主管交代了七件事，叫他先把北厅的投影接好。院里那块指路牌也得转一转，箭头得指向玻璃门。至于壶，今天蓝壶装无糖，是主管刚跟他说的。\n\n同事指了指蓝壶上的纸条。上面还写着昨天的“甜茶”。阿久把线搁到推车上，回去给蓝壶换了张纸条。他一转身，看见要送去前台的资料盒，就顺手抱了过去。放下盒子，同事请他顺便把桌上的胸牌摆开。等他摆完，已经把推车上的线忘了。\n\n八点半，参访车到了。院里的旧箭头还指着楼侧，几家人跟着牌子绕过去。前台同事放下手里的资料，出门把人叫回来。阿久把家长和孩子领进北厅，抬头一看，屏幕还是黑的。线还盘在推车上。\n\n收拾桌子时，主管拿着空资料盒从他身边走过。“明早还有一车。你再带一回早班吧，还是八点半。”\n\n第二天，七件事都写在一张折起来能放进口袋的卡上。阿久把指路牌转向玻璃门，划掉一行。在北厅，他把卡摊到推车上，拿起那根线。\n\n“今天的无糖茶还用蓝壶吗？”\n\n阿久把线往车上一搁，食指按住“北厅投影”那一行。\n\n“用蓝壶。”\n\n答完他一低头，指尖下是还没划掉的“北厅投影”。他松开手，捡起刚放下的线，插上。屏幕上亮出“欢迎”两个字。他这才拿笔划掉那一行。\n\n八点半，那块牌子把家长和孩子领到玻璃门前。走在最前头的小孩看见屏幕上写着“欢迎”，拉着大人就进了北厅。",
+    "explanation": "Working memory is what we use to hold and deal with information in the moment. There’s only so much new information it can handle at once. Ben had to remember what came next and where he’d stopped while answering a question. The card kept track of what he’d done. His finger gave him a place to return to. He still had to connect the projector, and knowing the routine a little better on the second day may have helped, too.",
+    "explanationZh": "人能同时记着、处理的新信息有限，这部分临时的记忆叫工作记忆。回答插话时，还要记着下一件事和刚才做到哪儿，就容易丢掉其中一条。卡帮阿久记住哪件做完了，手指让他答完就能接回原来的事。投影还要自己动手接。第二天，他对早班也比第一天熟悉。"
   },
   {
     "id": "0112-play-based-learning",
@@ -1677,91 +1721,95 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0112",
     "fieldTitle": "Training for pre-school teachers",
     "fieldTitleZh": "学前教师培养",
-    "title": "The Cardboard Bus Stop",
-    "titleZh": "纸箱公交站",
-    "summary": "To prepare for an open day, Teacher Lin turns the children’s bus game into a fixed route with exercises. The room becomes orderly, but the game stops. She then keeps the children’s own destinations and choices, using only the environment and questions to support them in carrying the game forward.",
-    "summaryZh": "林老师为了开放日把孩子的公交游戏整理成固定路线和练习，秩序有了，游戏却停了。她随后保留孩子自己的目的地和选择，只用环境与问题支持他们把游戏继续下去。",
+    "title": "I’m Going to the Clinic!",
+    "titleZh": "我去诊所！",
+    "summary": "Both pretend buses have blank tickets. Lily is going to the clinic and hears the driver announce the park.",
+    "summaryZh": "两辆椅子车发的是一样的白票。朵朵想去诊所，却听见前头喊公园到了。",
     "storyParagraphs": [
-      "Before lunch each day, six small chairs in a corner of the kindergarten became a “bus.” Recently, Mumu always wanted to take a birthday cake made of blocks to the “park,” Azhe insisted on going to the “clinic” first to pick up a patient, and two other children had placed the “bakery” at the far end. They often could not agree on where to go or who should drive, and after a few stops the bus game would break apart. The following Thursday was the parent open day. Teacher Lin had promised to show how the children used numbers and written words in everyday activity, and she worried that all the visitors would see was a fight over the steering wheel.",
-      "She spent an evening organizing the activity. There were badges for driver, conductor, and passengers; the order of the three stops was fixed; every ticket cost five bottle caps; and ten problems about “how many people got on” and “how many seats are left” sat beside the chairs. The next day there was no argument about the route, and the children could ring the bell, hand over tickets, and count the seats. But Mumu’s “birthday cake” had nowhere to go, and Azhe no longer had to decide whom to pick up first. After the third round, the driver simply waited for Teacher Lin to call the next stop, and children who had finished the problems began leaving their chairs.",
-      "The following day, Teacher Lin removed the fixed route and the answer sheet, but she did not take away all the materials. She wrote the three destinations the children themselves had named the day before on small cards and returned them to the corner with a simple neighborhood map, blank tickets, several pens, and bottle caps. The children were still free to arrange the six chairs themselves. Mumu put the “park” card on one side of the map, while Azhe put the “clinic” on the other. They soon realized that one bus had to deliver the cake and pick up the patient, and neither child wanted to give up the trip. So they split the six chairs into two buses.",
-      "Once the two buses set off, the new problems came from the children’s own arrangement. Both routes needed to stop at the “bakery,” but there was only one stop sign. One child boarded the wrong bus with a ticket and reached the park before realizing the destination was the clinic. Teacher Lin did not rearrange the routes for them. She simply placed the two tickets side by side under the stop sign and asked how someone waiting there could tell the buses apart. The children turned over yesterday’s role badges, wrote “1” and “2” on the backs, and added the same numbers to the tickets. After that, they decided for themselves that Route 1 would go to the park first and Route 2 to the clinic first.",
-      "On the open day, the children continued the same bus game instead of starting a new set of exercises. After Mumu’s cake reached the park, two “passengers” said they also wanted to visit the patient at the clinic, so Route 1 suddenly gained another leg. Azhe saw that the existing sequence of stop signs was no longer enough and, with a classmate, turned a blank card into a “Transfer Stop.” At one point both buses crowded beside the same cardboard-box stop. Teacher Lin pushed a second empty box to the edge of the materials area without saying where it should go. After discussing it, the children moved it to the place where the two routes crossed and used it as a place to wait and change buses.",
-      "When the session ended, the ten exercises were still tucked inside the teacher’s folder and had not been brought out again. As Teacher Lin put the materials away, she removed only the three signs the children had made—“1,” “2,” and “Transfer Stop”—from the cardboard boxes and placed them in the next day’s materials basket with the blank tickets and bottle caps. The earliest “driver” badge lay on top, turned over. The crooked “2” on its back had not been erased."
+      "“I’m going to the clinic! How come we’re at the park?”",
+      "Lily stood up from her little chair. Nora, at the front, had just called, “Park!” Lily looked at the blank slip of paper in her hand, then at the other row of chairs. Neither bus had a word or a picture on the front.",
+      "A few minutes earlier, before the parents came in, all six chairs had been one bus. Ms Grant had planned the route herself because the children kept arguing over the stops. On the first run, Nora stood up at the park with her cake made of blocks. Ms Grant glanced at the clock and was already calling the next stop. Back went the cake into Nora’s lap. She waited like everyone else.",
+      "Ms Grant put the route card face down on the table. “Let’s go again. Where do you want to go this time?”",
+      "“My cake needs to go to the park.” Nora set out three chairs and sat in front. Leo made another bus with the other three. His doll was waiting for him at the pretend clinic. Both buses stood by the cardboard box. As soon as a driver made an engine noise, their bus was off.",
+      "Lily had missed the part where they chose their routes. She wanted the clinic, so she took a ticket. She saw an empty seat behind Nora and sat there.",
+      "Now Lily laid her ticket on the box. Ms Grant picked up the other blank ticket and placed it beside Lily’s. “If I’ve never been here and you give me a ticket, how will I know which one to get on?”",
+      "Nora flipped an old name badge over. “Let’s give them numbers. Mine can be one.” She wrote 1, hung the badge on the back of her driver’s chair and wrote 1 on a ticket as well. Leo turned over another badge and wrote a crooked 2. He hung it at the front of his bus and put the same number on the other ticket.",
+      "Leo slid the ticket with the 2 towards Lily. “That’s the clinic ticket. See if you can find the bus.” Lily checked the two rows of chairs and sat behind Leo this time. When she got off at the clinic, she put the ticket back on the box.",
+      "When the parents came in, one dad asked to go to the clinic. Lily handed him the ticket marked 2. He looked at his ticket, looked at the chair backs and sat in Leo’s row.",
+      "Ms Grant reached for the route card, then took her hand away.",
+      "“Number two to the clinic!” Leo called over his shoulder. “Hold tight!”"
     ],
     "storyParagraphsZh": [
-      "幼儿园角落里的六把小椅子每天午饭前都会变成一辆“公交车”。最近，沐沐总想把积木做的生日蛋糕送到“公园”，阿哲坚持先去“诊所”接病人，另外两个孩子又把“面包店”设在另一头。大家对去哪儿、谁开车常常谈不拢，车开几站就散了。下周四是家长开放日，林老师答应展示孩子怎样在日常活动里使用数字和文字，她担心到时只剩抢方向盘。",
-      "她花了一晚把活动整理好：司机、售票员、乘客都有胸牌，三站顺序固定，每张票五颗瓶盖，旁边还放了十道“上来几个人、还剩几个座位”的题。第二天确实没有争路线，孩子也能按铃、交票、算座位。可沐沐的“生日蛋糕”没有地方去，阿哲也不用再决定先接谁；第三轮以后，司机只等林老师喊下一站，做完题的孩子开始离开椅子。",
-      "第二天，林老师把固定路线和答案纸收走，却没有把材料全撤掉。她把孩子前一天自己说过的三个目的地写在小卡片上，和附近街区的简图、空白车票、几支笔、瓶盖一起放回角落；六把椅子仍由孩子自己决定怎么摆。沐沐先把“公园”卡放到地图一边，阿哲把“诊所”放到另一边，两个孩子很快发现一辆车既要送蛋糕又要接病人，谁都不愿放弃，于是把六把椅子拆成两辆车。",
-      "两辆车第一次出发后，新的麻烦来自他们自己的安排：两路都要停“面包店”，可那里只有一块站牌；一个孩子拿着票坐错车，到了公园才发现自己要去诊所。林老师没有替他们重排路线，只把两张车票并排放到站牌下，问站着等车的人能从哪里看出差别。孩子翻过昨天的胸牌，在背面写上“1”和“2”，又把同样的数字补到车票上。之后他们自己决定1路先去公园，2路先去诊所。",
-      "开放日那天，孩子继续的是同一场公交游戏，不是重新做一套题。沐沐的蛋糕送到公园后，两个“乘客”又说要去诊所看病人，1路因此临时多了一段行程；阿哲发现原先的站牌顺序不够用，和同伴把一张空白卡改成“换车站”。两辆车一度都挤到同一个纸箱站旁，林老师把第二个空纸箱推到材料边，没有指定放哪儿。孩子商量后把它搬到两条路线交叉处，作为等候和换车的位置。",
-      "散场时，那十道练习仍夹在教师文件夹里，没有重新拿出来。林老师收材料，只把孩子写过的“1”“2”和“换车站”三块小牌从纸箱上揭下，连同空白车票、瓶盖一起放进第二天的材料篮。最早那张“司机”胸牌翻在最上面，背面歪歪的“2”还没擦。"
+      "“我去诊所！怎么到公园了？”",
+      "朵朵从小椅子上站起来。前头的沐沐刚喊完“公园到了”。朵朵看看手里的白纸票，又看看旁边那排小椅子。两个车头上都没有字，也没有画。",
+      "几分钟前，家长还没进门，六把椅子原是一辆车。林老师怕孩子争着报站，自己排好了路线。练到公园站，沐沐抱着积木蛋糕站起来。林老师看了眼钟，已经在喊下一站了。沐沐把蛋糕放回膝盖上，和别的孩子一起等。",
+      "林老师把路线单扣在桌上。“再来一趟。这回你们想去哪儿？”",
+      "“我的蛋糕要去公园。”沐沐搬来三把椅子，坐在最前头。阿哲用剩下的三把开另一辆，他的布娃娃还在诊所等他。两辆车都靠着纸箱站。司机坐在椅子上“呜”一声，车就算开了。",
+      "朵朵没赶上分车。她想去诊所，拿了张票，见沐沐身后有空位就坐了过去。",
+      "这会儿，朵朵把手里的票摊到纸箱上。林老师拿起箱子上另一张白票，放在旁边。“要是我头一次来，就给我一张票，我怎么认车？”",
+      "沐沐翻过一张旧胸牌。“给车写个号吧。我的写一。”她写了个“1”，把胸牌挂到第一把椅子的椅背上，伸手拿了张票，也写了个“1”。阿哲反过来一张胸牌，写了个歪歪的“2”。他把牌挂在自己车头，另一张票也写上“2”。",
+      "阿哲把“2”号票推到朵朵面前。“诊所的。你拿这个找找。”朵朵拿票在两排椅子中间比了比，这回坐到了阿哲身后。下车时，她把票放回纸箱上。",
+      "家长们进来时，有位爸爸说想去诊所。朵朵从纸箱上拿起“2”号票递给他。他看看票，再看看椅背，坐到了阿哲那一排。",
+      "林老师伸手碰到桌边的路线单，又把手收了回来。",
+      "“二号车，去诊所啦！”阿哲扭过头，“坐稳喽。”"
     ],
     "conceptName": "Play-based learning",
     "conceptNameZh": "游戏本位学习",
     "explanationParagraphs": [
-      "Play-based learning uses active, meaningful, socially interactive, repeatable, and often imaginative activity as a context for learning. The key is not to add roles and props to an exercise, but to preserve genuine child goals, choices, and consequences, so that numbers, written words, or other learning content become tools for solving problems inside the play.",
-      "Adults do not withdraw. Teachers can prepare materials, organize space, protect opportunities to participate, and provide scaffolding through questions, prompts, or new materials when children get stuck. Adult support and child agency can coexist. The distinction is whether that support helps children advance their own play or prewrites the route, roles, and answers for them."
+      "Ms Grant wanted the children to use signs to tell other people something. She left the tickets and badges out, then asked a question when Lily got on the wrong bus. The children chose where to go, how to set up the buses and what numbers to use. This is guided play, a form of play-based learning. Here, 1 and 2 tell you which bus to get on. They don’t tell you how many people are on it."
     ],
     "explanationParagraphsZh": [
-      "游戏本位学习把儿童主动、有意义、社会互动、可反复尝试且常带有想象的活动作为学习情境。关键不是给练习加上角色和道具，而是儿童仍拥有真实目标、选择和行动后果，数字、文字或其他学习内容因而成为他们解决游戏内问题的工具。",
-      "成人并没有退出。教师可以根据观察准备材料、组织空间、保护参与机会，并在儿童卡住时用问题、提示或新材料提供支架。成人支持与儿童能动性可以同时存在；区别在于支持是否帮助儿童推进自己的游戏，而不是替他们预先写好路线、角色和答案。"
+      "林老师想让孩子试着用标记给别人传信息。她留下纸票和胸牌，等到朵朵坐错车才问一句。去哪儿、怎么分车、用什么号，孩子自己商量，这就是游戏本位学习中的引导性游戏。这里的 1 和 2 是认车用的，跟车上坐了几个人没有关系。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "游戏本位学习的核心不是“看起来像游戏”，而是儿童仍在追求自己的游戏目标、作出有后果的选择；成人则通过环境和适度支架帮助游戏继续发展。",
-      "diagramTitle": "保留儿童目标，用成人支持推动游戏",
+      "intro": "成人给一个需要解决的问题，孩子在游戏里把答案试出来。",
+      "diagramTitle": "孩子自己给两辆车找记号",
       "diagramSteps": [
-        "识别儿童正在追求的游戏目标",
-        "保留选择并准备可用材料",
-        "让选择在游戏中产生后果",
-        "卡住时提供适度支架",
-        "由儿童修改规则并继续游戏"
+        "改成由孩子安排路线",
+        "白票使两辆车难以区分",
+        "老师提出一个真实问题",
+        "孩子让票和车头配对",
+        "让没参与商量的人试"
       ],
       "diagramStepNotes": [
-        "公园生日、诊所接人和面包店都是孩子已有游戏中的目的地，而非开放日当天临时布置的习题。",
-        "林老师保留这些目的地，只提供地图、空白票、笔和瓶盖，没有规定唯一线路或角色。",
-        "孩子自行分成两辆车后，坐错车和共用站牌成为他们必须处理的真实后果。",
-        "教师用并排车票的问题、额外纸箱等有限支持帮助他们继续，而没有给出1路、2路或换车站的答案。",
-        "路线号码、换车站和新的行程都由孩子在游戏中产生，并继续影响后面的玩法。"
+        "林老师放下原路线单，孩子决定去公园和诊所。",
+        "想去诊所的朵朵坐上了去公园的车。",
+        "她用一张白票问第一次来的人怎么认车。",
+        "两辆车和两种票分别用 1、2 做记号。",
+        "来访家长看票和椅背，找到了诊所车。"
       ],
       "mapping": [
-        "固定胸牌、固定路线与十道题 → 游戏包装保留了，但儿童自己的目标和关键选择被拿走。",
-        "孩子原有的三个目的地 → 游戏有属于儿童自己的行动目标。",
-        "地图、空白票与纸箱 → 成人有意准备环境和材料，而非完全放任。",
-        "坐错车与共用站牌 → 儿童选择产生后果，数字和文字因此获得功能。",
-        "1路、2路与换车站 → 儿童借助成人支架自行修改规则并继续同一场游戏。"
+        "白票使两辆车难以区分 → 想去诊所的朵朵坐上了去公园的车。",
+        "孩子让票和车头配对 → 两辆车和两种票分别用 1、2 做记号。"
       ],
-      "boundary": "游戏本位学习不等于完全自由游戏，也不等于用积分、角色或故事包装教师预设的练习。成人仍需承担安全、材料、参与机会和学习目标方面的责任。不同类型的自由游戏、引导性游戏和教师主导活动适合的目标不同，不能把“有游戏”本身当作学习效果的保证。",
-      "reflection": "为什么固定路线时孩子能算对座位却很快离开，而写下“1路”“2路”以后，同样的数字反而能让他们把公交游戏继续下去？"
+      "boundary": "这里数字是辨认两辆车的标记。成人安排材料和提问，角色、目的地和办法仍由孩子决定。",
+      "reflection": "假装开店的孩子给错了顾客的包。你会给什么材料，又把哪些决定留给他们？"
     },
     "module": {
-      "intro": "The core of play-based learning is not that an activity “looks like play,” but that children continue to pursue their own play goals and make choices with consequences, while adults help the play develop through the environment and appropriately limited scaffolding.",
-      "diagramTitle": "Keep the Children’s Goals, Use Adult Support to Move the Play Forward",
+      "intro": "An adult can pose a problem and leave the children to work out an answer through play.",
+      "diagramTitle": "The children find their own way to mark two buses",
       "diagramSteps": [
-        "Identify the goals children are pursuing in the play",
-        "Preserve choice and prepare usable materials",
-        "Let choices produce consequences inside the play",
-        "Provide appropriate scaffolding when the play gets stuck",
-        "Let children revise the rules and continue playing"
+        "Let the children choose the destinations",
+        "A blank ticket makes two buses hard to tell apart",
+        "The teacher asks a question with a purpose",
+        "The children match tickets to bus labels",
+        "Try it with someone who was not there"
       ],
       "diagramStepNotes": [
-        "The park birthday, the clinic pickup, and the bakery are destinations from the children’s existing play, not exercises created for the open day.",
-        "Teacher Lin keeps those destinations and provides only a map, blank tickets, pens, and bottle caps, without prescribing a single route or assigning fixed roles.",
-        "After the children divide themselves into two buses, boarding the wrong bus and sharing one stop sign become real consequences that they have to handle.",
-        "The teacher helps them continue with limited support—such as the question prompted by the two tickets and the extra cardboard box—without supplying the answers “Route 1,” “Route 2,” or “Transfer Stop.”",
-        "Route numbers, a transfer stop, and new journeys emerge from the children’s play and continue to shape what happens next."
+        "The teacher puts her route sheet aside. The children choose the park and clinic.",
+        "The child heading for the clinic gets on the bus to the park.",
+        "Holding a blank ticket, she asks how a newcomer would know which bus to take.",
+        "They mark the two buses and their tickets with 1 and 2.",
+        "A visiting parent uses the ticket and the seat label to find the clinic bus."
       ],
       "mapping": [
-        "Fixed badges, a fixed route, and ten exercises → The play-like packaging remains, but the children’s own goals and key choices have been removed.",
-        "The children’s three original destinations → The play contains goals that belong to the children themselves.",
-        "The map, blank tickets, and cardboard boxes → The adult deliberately prepares the environment and materials rather than withdrawing completely.",
-        "Boarding the wrong bus and sharing one stop sign → Children’s choices have consequences, giving numbers and written words a practical function.",
-        "Route 1, Route 2, and the Transfer Stop → With adult scaffolding, the children revise the rules themselves and continue the same play."
+        "A blank ticket makes two buses hard to tell apart → The child heading for the clinic gets on the bus to the park.",
+        "The children match tickets to bus labels → They mark the two buses and their tickets with 1 and 2."
       ],
-      "boundary": "Play-based learning is not the same as completely free play, nor is it simply teacher-designed practice wrapped in points, roles, or a story. Adults remain responsible for safety, materials, opportunities to participate, and learning goals. Different forms of free play, guided play, and teacher-led activity suit different aims, so the mere presence of “play” does not guarantee learning outcomes.",
-      "reflection": "Why could the children calculate the number of seats correctly on the fixed route yet quickly leave, while the same numbers helped them keep the bus game going once they wrote “1” and “2” themselves?"
+      "boundary": "Here the numbers identify buses. The adult provides materials and a question, while the children choose the roles, destinations and solution.",
+      "reflection": "Children playing shop give a customer the wrong bag. What materials would you offer, and what would you leave for them to decide?"
     },
     "referencesZh": [
       {
@@ -1810,10 +1858,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "Before lunch each day, six small chairs in a corner of the kindergarten became a “bus.” Recently, Mumu always wanted to take a birthday cake made of blocks to the “park,” Azhe insisted on going to the “clinic” first to pick up a patient, and two other children had placed the “bakery” at the far end. They often could not agree on where to go or who should drive, and after a few stops the bus game would break apart. The following Thursday was the parent open day. Teacher Lin had promised to show how the children used numbers and written words in everyday activity, and she worried that all the visitors would see was a fight over the steering wheel.\n\nShe spent an evening organizing the activity. There were badges for driver, conductor, and passengers; the order of the three stops was fixed; every ticket cost five bottle caps; and ten problems about “how many people got on” and “how many seats are left” sat beside the chairs. The next day there was no argument about the route, and the children could ring the bell, hand over tickets, and count the seats. But Mumu’s “birthday cake” had nowhere to go, and Azhe no longer had to decide whom to pick up first. After the third round, the driver simply waited for Teacher Lin to call the next stop, and children who had finished the problems began leaving their chairs.\n\nThe following day, Teacher Lin removed the fixed route and the answer sheet, but she did not take away all the materials. She wrote the three destinations the children themselves had named the day before on small cards and returned them to the corner with a simple neighborhood map, blank tickets, several pens, and bottle caps. The children were still free to arrange the six chairs themselves. Mumu put the “park” card on one side of the map, while Azhe put the “clinic” on the other. They soon realized that one bus had to deliver the cake and pick up the patient, and neither child wanted to give up the trip. So they split the six chairs into two buses.\n\nOnce the two buses set off, the new problems came from the children’s own arrangement. Both routes needed to stop at the “bakery,” but there was only one stop sign. One child boarded the wrong bus with a ticket and reached the park before realizing the destination was the clinic. Teacher Lin did not rearrange the routes for them. She simply placed the two tickets side by side under the stop sign and asked how someone waiting there could tell the buses apart. The children turned over yesterday’s role badges, wrote “1” and “2” on the backs, and added the same numbers to the tickets. After that, they decided for themselves that Route 1 would go to the park first and Route 2 to the clinic first.\n\nOn the open day, the children continued the same bus game instead of starting a new set of exercises. After Mumu’s cake reached the park, two “passengers” said they also wanted to visit the patient at the clinic, so Route 1 suddenly gained another leg. Azhe saw that the existing sequence of stop signs was no longer enough and, with a classmate, turned a blank card into a “Transfer Stop.” At one point both buses crowded beside the same cardboard-box stop. Teacher Lin pushed a second empty box to the edge of the materials area without saying where it should go. After discussing it, the children moved it to the place where the two routes crossed and used it as a place to wait and change buses.\n\nWhen the session ended, the ten exercises were still tucked inside the teacher’s folder and had not been brought out again. As Teacher Lin put the materials away, she removed only the three signs the children had made—“1,” “2,” and “Transfer Stop”—from the cardboard boxes and placed them in the next day’s materials basket with the blank tickets and bottle caps. The earliest “driver” badge lay on top, turned over. The crooked “2” on its back had not been erased.",
-    "storyBodyZh": "幼儿园角落里的六把小椅子每天午饭前都会变成一辆“公交车”。最近，沐沐总想把积木做的生日蛋糕送到“公园”，阿哲坚持先去“诊所”接病人，另外两个孩子又把“面包店”设在另一头。大家对去哪儿、谁开车常常谈不拢，车开几站就散了。下周四是家长开放日，林老师答应展示孩子怎样在日常活动里使用数字和文字，她担心到时只剩抢方向盘。\n\n她花了一晚把活动整理好：司机、售票员、乘客都有胸牌，三站顺序固定，每张票五颗瓶盖，旁边还放了十道“上来几个人、还剩几个座位”的题。第二天确实没有争路线，孩子也能按铃、交票、算座位。可沐沐的“生日蛋糕”没有地方去，阿哲也不用再决定先接谁；第三轮以后，司机只等林老师喊下一站，做完题的孩子开始离开椅子。\n\n第二天，林老师把固定路线和答案纸收走，却没有把材料全撤掉。她把孩子前一天自己说过的三个目的地写在小卡片上，和附近街区的简图、空白车票、几支笔、瓶盖一起放回角落；六把椅子仍由孩子自己决定怎么摆。沐沐先把“公园”卡放到地图一边，阿哲把“诊所”放到另一边，两个孩子很快发现一辆车既要送蛋糕又要接病人，谁都不愿放弃，于是把六把椅子拆成两辆车。\n\n两辆车第一次出发后，新的麻烦来自他们自己的安排：两路都要停“面包店”，可那里只有一块站牌；一个孩子拿着票坐错车，到了公园才发现自己要去诊所。林老师没有替他们重排路线，只把两张车票并排放到站牌下，问站着等车的人能从哪里看出差别。孩子翻过昨天的胸牌，在背面写上“1”和“2”，又把同样的数字补到车票上。之后他们自己决定1路先去公园，2路先去诊所。\n\n开放日那天，孩子继续的是同一场公交游戏，不是重新做一套题。沐沐的蛋糕送到公园后，两个“乘客”又说要去诊所看病人，1路因此临时多了一段行程；阿哲发现原先的站牌顺序不够用，和同伴把一张空白卡改成“换车站”。两辆车一度都挤到同一个纸箱站旁，林老师把第二个空纸箱推到材料边，没有指定放哪儿。孩子商量后把它搬到两条路线交叉处，作为等候和换车的位置。\n\n散场时，那十道练习仍夹在教师文件夹里，没有重新拿出来。林老师收材料，只把孩子写过的“1”“2”和“换车站”三块小牌从纸箱上揭下，连同空白车票、瓶盖一起放进第二天的材料篮。最早那张“司机”胸牌翻在最上面，背面歪歪的“2”还没擦。",
-    "explanation": "Play-based learning uses active, meaningful, socially interactive, repeatable, and often imaginative activity as a context for learning. The key is not to add roles and props to an exercise, but to preserve genuine child goals, choices, and consequences, so that numbers, written words, or other learning content become tools for solving problems inside the play.\n\nAdults do not withdraw. Teachers can prepare materials, organize space, protect opportunities to participate, and provide scaffolding through questions, prompts, or new materials when children get stuck. Adult support and child agency can coexist. The distinction is whether that support helps children advance their own play or prewrites the route, roles, and answers for them.",
-    "explanationZh": "游戏本位学习把儿童主动、有意义、社会互动、可反复尝试且常带有想象的活动作为学习情境。关键不是给练习加上角色和道具，而是儿童仍拥有真实目标、选择和行动后果，数字、文字或其他学习内容因而成为他们解决游戏内问题的工具。\n\n成人并没有退出。教师可以根据观察准备材料、组织空间、保护参与机会，并在儿童卡住时用问题、提示或新材料提供支架。成人支持与儿童能动性可以同时存在；区别在于支持是否帮助儿童推进自己的游戏，而不是替他们预先写好路线、角色和答案。"
+    "storyBody": "“I’m going to the clinic! How come we’re at the park?”\n\nLily stood up from her little chair. Nora, at the front, had just called, “Park!” Lily looked at the blank slip of paper in her hand, then at the other row of chairs. Neither bus had a word or a picture on the front.\n\nA few minutes earlier, before the parents came in, all six chairs had been one bus. Ms Grant had planned the route herself because the children kept arguing over the stops. On the first run, Nora stood up at the park with her cake made of blocks. Ms Grant glanced at the clock and was already calling the next stop. Back went the cake into Nora’s lap. She waited like everyone else.\n\nMs Grant put the route card face down on the table. “Let’s go again. Where do you want to go this time?”\n\n“My cake needs to go to the park.” Nora set out three chairs and sat in front. Leo made another bus with the other three. His doll was waiting for him at the pretend clinic. Both buses stood by the cardboard box. As soon as a driver made an engine noise, their bus was off.\n\nLily had missed the part where they chose their routes. She wanted the clinic, so she took a ticket. She saw an empty seat behind Nora and sat there.\n\nNow Lily laid her ticket on the box. Ms Grant picked up the other blank ticket and placed it beside Lily’s. “If I’ve never been here and you give me a ticket, how will I know which one to get on?”\n\nNora flipped an old name badge over. “Let’s give them numbers. Mine can be one.” She wrote 1, hung the badge on the back of her driver’s chair and wrote 1 on a ticket as well. Leo turned over another badge and wrote a crooked 2. He hung it at the front of his bus and put the same number on the other ticket.\n\nLeo slid the ticket with the 2 towards Lily. “That’s the clinic ticket. See if you can find the bus.” Lily checked the two rows of chairs and sat behind Leo this time. When she got off at the clinic, she put the ticket back on the box.\n\nWhen the parents came in, one dad asked to go to the clinic. Lily handed him the ticket marked 2. He looked at his ticket, looked at the chair backs and sat in Leo’s row.\n\nMs Grant reached for the route card, then took her hand away.\n\n“Number two to the clinic!” Leo called over his shoulder. “Hold tight!”",
+    "storyBodyZh": "“我去诊所！怎么到公园了？”\n\n朵朵从小椅子上站起来。前头的沐沐刚喊完“公园到了”。朵朵看看手里的白纸票，又看看旁边那排小椅子。两个车头上都没有字，也没有画。\n\n几分钟前，家长还没进门，六把椅子原是一辆车。林老师怕孩子争着报站，自己排好了路线。练到公园站，沐沐抱着积木蛋糕站起来。林老师看了眼钟，已经在喊下一站了。沐沐把蛋糕放回膝盖上，和别的孩子一起等。\n\n林老师把路线单扣在桌上。“再来一趟。这回你们想去哪儿？”\n\n“我的蛋糕要去公园。”沐沐搬来三把椅子，坐在最前头。阿哲用剩下的三把开另一辆，他的布娃娃还在诊所等他。两辆车都靠着纸箱站。司机坐在椅子上“呜”一声，车就算开了。\n\n朵朵没赶上分车。她想去诊所，拿了张票，见沐沐身后有空位就坐了过去。\n\n这会儿，朵朵把手里的票摊到纸箱上。林老师拿起箱子上另一张白票，放在旁边。“要是我头一次来，就给我一张票，我怎么认车？”\n\n沐沐翻过一张旧胸牌。“给车写个号吧。我的写一。”她写了个“1”，把胸牌挂到第一把椅子的椅背上，伸手拿了张票，也写了个“1”。阿哲反过来一张胸牌，写了个歪歪的“2”。他把牌挂在自己车头，另一张票也写上“2”。\n\n阿哲把“2”号票推到朵朵面前。“诊所的。你拿这个找找。”朵朵拿票在两排椅子中间比了比，这回坐到了阿哲身后。下车时，她把票放回纸箱上。\n\n家长们进来时，有位爸爸说想去诊所。朵朵从纸箱上拿起“2”号票递给他。他看看票，再看看椅背，坐到了阿哲那一排。\n\n林老师伸手碰到桌边的路线单，又把手收了回来。\n\n“二号车，去诊所啦！”阿哲扭过头，“坐稳喽。”",
+    "explanation": "Ms Grant wanted the children to use signs to tell other people something. She left the tickets and badges out, then asked a question when Lily got on the wrong bus. The children chose where to go, how to set up the buses and what numbers to use. This is guided play, a form of play-based learning. Here, 1 and 2 tell you which bus to get on. They don’t tell you how many people are on it.",
+    "explanationZh": "林老师想让孩子试着用标记给别人传信息。她留下纸票和胸牌，等到朵朵坐错车才问一句。去哪儿、怎么分车、用什么号，孩子自己商量，这就是游戏本位学习中的引导性游戏。这里的 1 和 2 是认车用的，跟车上坐了几个人没有关系。"
   },
   {
     "id": "0112-joint-attention",
@@ -1822,91 +1870,99 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0112",
     "fieldTitle": "Training for pre-school teachers",
     "fieldTitleZh": "学前教师培养",
-    "title": "The Thin Line Outside the Window",
-    "titleZh": "窗外那根细线",
-    "summary": "Before Friday’s observation, Teacher Xu finds that the harder she tries to pull Xiaomo back to the picture cards, the less interaction there is. Only when she begins to follow his pointing—and lets him follow hers—do they start coordinating attention around the same unfolding event.",
-    "summaryZh": "周五观课前，许老师越想把小默拉回图卡，互动越少；直到她开始跟随他的指向，也让他跟随自己的指向，两人才真正把注意协调到同一件正在发生的事上。",
+    "title": "The Red Yarn Outside",
+    "titleZh": "窗外的红线",
+    "summary": "Eli keeps pointing outside, while Ms Miller is asking about the picture card. When she follows his point, she catches sight of a piece of red yarn.",
+    "summaryZh": "小默指了三次窗外，许老师却一直在问图卡。直到她站到窗边，才看见那一小截红毛线。",
     "storyParagraphs": [
-      "On Monday morning, Teacher Xu’s mentor told her that she would observe Xu’s language activity on Friday. Xu had already practiced with twenty animal picture cards; what remained was getting Xiaomo to say a few words during the session. Yet whenever she reached the bird card, Xiaomo looked past it toward the window and pointed at the eaves. Xu moved the card back into his line of sight and reminded him, “Look here first.” He would glance at it, then quickly raise his hand again. With four days left before the observation, her biggest worry was not that he would answer incorrectly, but that the activity would never really get going.",
-      "The first trial recording on Tuesday went worse. Xu held up the bird card and asked three times, but Xiaomo did not repeat the word; he only pointed through the glass. She turned his chair ninety degrees so the window was behind him. The room did become quieter: Xiaomo stopped turning and pointing, but he also almost stopped initiating any speech. In the final two minutes, he turned the bird card face down on the table. The recording looked more orderly than the previous attempt, but when Xu watched it back, she noticed that almost nothing happened apart from her own questions.",
-      "That afternoon, while she was putting the materials away, a faint scraping sound came from outside. Xiaomo immediately ran to the window, pointed at a thin red line moving beneath the eaves, and brushed the back of his hand against Xu’s sleeve. This time she did not call him back to the table. She walked over and followed his pointing. A sparrow was tugging a strand of yarn, loose from the craft basket in the yard, toward a nest of grass. Xu pointed toward the same strand and said, “The bird is pulling the string.” Xiaomo lowered his hand only after her finger had reached the same spot. Then he found the bird card on the windowsill and pressed it against the glass. The red strand soon disappeared under the eaves. He softly said “string” and kept looking for the bird.",
-      "On Wednesday, Xu put the picture cards on the windowsill instead of holding them between the two of them. When the sparrow returned, Xiaomo touched her sleeve first and pointed toward the nest; she followed and moved the bird card closer to the window. A little later, Xu noticed a piece of the red yarn hanging beside the drainpipe and pointed to it first. Xiaomo followed her gesture, found the yarn, and placed the string card below the place she was pointing. Later, Xiaomo tapped the windowsill with the bird card to draw Xu’s attention to the sparrow that had just landed. They took turns initiating and following, and only through those exchanges did the cards and words become part of the activity.",
-      "During Friday’s observation, Xu did not move the table back to the center of the room. Two small chairs faced the window side by side, with the cards spread across the sill. No sparrow appeared during the first minute, so Xiaomo picked up the string card and pointed to the red yarn still hanging beside the drainpipe; Xu followed and found it. Later, when a sparrow landed beside the nest, Xu pointed first. Xiaomo followed her gesture, located the bird, and then moved the bird card beside the nest card. Only three of the five planned target words appeared. When the mentor asked why she had not continued prompting, Xu did not claim that the original plan had been achieved. She handed over the two earlier recordings and her notes from the week, and asked to assess the remaining words separately next time.",
-      "The following Monday, while preparing a new language activity, Xu selected only three cards from the box—bird, nest, and string—put them in a transparent pouch, and left it on the windowsill. On her observation sheet, she split the old column that had simply counted “words spoken” into two: one for whether she followed when Xiaomo initiated, and one for whether he followed when she initiated. When Xiaomo entered, he took out the bird card first and walked toward the window. Xu did not call him back to the table. She simply pulled the second small chair over to the window."
+      "Eli turned the bird picture face down and pointed out of the window.",
+      "Ms Miller glanced out and saw the roof and part of a grey drainpipe. She turned the picture over. “What’s this called?”",
+      "It was Thursday. Her mentor was coming to watch the next day. She’d picked three picture cards and hoped Eli would say one word for each. After a few seconds she said “bird” herself.",
+      "She watched the recording that afternoon. The camera showed the edge of the window. It didn’t show what Eli was pointing at. She could hear herself plainly enough. His hand was still up when she asked for the third time.",
+      "She was about to put the cards back in the box when Eli touched her sleeve and pointed outside again. This time she went and stood beside him. She followed his hand. A strand of red yarn lay across the drainpipe with one end dangling. She’d just spotted it when the loose end pulled straight.",
+      "There was a gap under the roof. A sparrow had the yarn in its beak and was ducking into the gap, drawing the loose end up past the pipe. A little red tail was still showing.",
+      "“There’s still a bit of red.” Ms Miller raised her hand to the glass and pointed at the gap.",
+      "Eli put his finger beside hers and tapped the glass twice.",
+      "The next day, her mentor sat at the back of the classroom. Ms Miller saw a sparrow land at the other end of the roof and pointed.",
+      "“Eli, look.”",
+      "Eli followed her hand. At first he looked at the edge of the roof. When the bird hopped, his finger moved with it. He went back to the table for the picture he’d turned over the day before and set it on the sill between them.",
+      "“Bird,” he said.",
+      "At the end of the lesson, two cards were still on the table. Ms Miller hadn’t heard those words today. She put the cards away and agreed with her mentor to try again another time.",
+      "A bit of red still showed outside the gap. The wind lifted it. Eli and Ms Miller watched the gap and waited a little longer."
     ],
     "storyParagraphsZh": [
-      "星期一上午，带教老师通知许老师：周五要来看她的语言活动。许老师已经把二十张动物图卡练得很熟，只差小默愿意在活动里说出几个词。可每次翻到“鸟”，小默都会越过卡片看向窗外，手指伸向屋檐。许老师把卡片移回他面前，提醒“先看这里”。他会看一眼，很快又把手举起来。离观课还有四天，她最担心的不是他答错，而是整节活动根本进行不下去。",
-      "星期二第一次试录，情况更糟。许老师举着鸟卡问了三遍，小默没有跟读，只朝玻璃外指。她把椅子转了九十度，让窗户落在他身后。屋里果然安静下来：小默不再转头，也不再指，却几乎不再主动发声。最后两分钟，他把鸟卡翻扣在桌面上。录像比前一次整齐，许老师回看时却发现，除了自己的提问，几乎没有别的东西发生。",
-      "午后收材料时，窗外传来细细的刮擦声。小默马上跑到窗边，指着檐下一根晃动的红线，又用手背碰了碰许老师的袖口。她这次没有把他叫回桌边，而是走过去顺着手指看。原来一只麻雀正叼着从院子手工篮里散出的毛线，往草窝里拖。许老师也朝那根线伸出手，说：“鸟在拉线。”小默等她的手指落到同一处后才放下自己的手，随后从窗台上的卡片里翻出“鸟”，贴到玻璃边。红线很快缩进屋檐，他轻声说了一个“线”，又继续找那只鸟。",
-      "星期三，许老师把图卡放在窗台，而不是举在两人中间。麻雀飞回来时，小默先碰她的袖口，再指向草窝；她跟着看，把“鸟”卡移到窗边。过了一会儿，许老师先发现红线的一截挂在排水管旁，便伸手指过去。小默沿着她的手势找到红线，拿起“线”卡放到她指着的位置下面。后来小默又用“鸟”卡轻敲窗台，把许老师带到刚落下来的麻雀那里。两个人轮流发起、轮流跟随，卡片和词语才在这些来回里进入活动。",
-      "星期五观课时，许老师没有把桌子搬回中央。两把小椅子并排朝着窗，图卡摊在窗台上。开始的一分钟麻雀没有出现，小默先拿起“线”卡，指向仍挂在排水管旁的红线；许老师跟着找到它。后来麻雀落到草窝边，许老师先指过去，小默顺着她的手势找到了鸟，再把“鸟”卡挪到“巢”卡旁边。原定五个目标词只出现了三个。带教老师问她为什么没有继续提示，她没有把这节课说成已经达到原计划，只把前两次录像和这几天的记录一起交给对方，申请下一次再单独检查其余词语。",
-      "下一个星期一，许老师准备新的语言活动时，只从卡盒里挑出“鸟”“巢”“线”三张，装进透明袋放到窗台。记录表上，她把原来只有“说出几个词”的一栏拆成两格：一格记小默发起后她有没有跟上，另一格记她发起后小默有没有跟上。小默进门后先拿出“鸟”卡，朝窗边走。许老师没有把他叫回桌旁，只把另一把小椅子拉到窗前。"
+      "小默把画着小鸟的卡片翻过来，指向窗外。",
+      "许老师扫了一眼窗外，只瞧见屋檐和一截灰水管。她把卡片翻回来。“这个叫什么？”",
+      "那天是周四。明天带教老师就要来听课。她备了三张图卡，指望小默每张都说一个词。等了几秒，她自己把“鸟”说了出来。",
+      "午后她回看试讲的录像。镜头只拍到窗沿，看不见小默在指什么。倒是她自己的声音听得清清楚楚。他的手还举着，她已经问了第三遍。",
+      "她正要把图卡装回盒子，小默碰了碰她的袖口，又朝窗外指。这回她走到小默身边，顺着他的手看。红毛线搭在水管上，有一头垂在外面。她刚看清那点红，线就绷直了。",
+      "屋檐下有道缝。一只麻雀叼着线往里钻，垂在水管外的那一头也被拖了上去。最后只剩一小截红线露在缝口。",
+      "“还剩一点红。”许老师把手举到窗玻璃前，指着檐下那道缝。",
+      "小默的手指贴到她的手指旁边，在玻璃上轻轻点了两下。",
+      "第二天，带教老师坐在教室后面。许老师看见一只麻雀落在屋檐另一头，便朝那边指了指。",
+      "“小默，你看。”",
+      "小默顺着她的手望过去。一开始他望着屋檐，等麻雀又跳了一步，他的手指也跟着挪了过去。他回桌边翻出昨天那张卡，放在两人之间的窗台上。",
+      "“鸟。”他说。",
+      "下课时，桌上还剩两张图卡。那两个词今天没听见，许老师收起卡，跟带教老师约了下次再试。",
+      "檐缝外还露着一点红。风一吹，那点红动了动。小默和许老师望着那道缝，又等了一会儿。"
     ],
     "conceptName": "Joint attention",
     "conceptNameZh": "共同注意",
     "explanationParagraphs": [
-      "Joint attention occurs when two people intentionally coordinate their attention toward the same object or event and, through interaction, show awareness that the focus is shared. It can involve following another person’s pointing or gaze, actively using gesture or body orientation to invite the other person to attend, and checking back and forth between the person and the object. The key is not forced eye contact, nor simply that two people happen to be looking at the same place.",
-      "Joint attention often creates favorable conditions for language and social communication, but its relationship with vocabulary development is not a simple one-to-one causal link. Research also cautions that typical gaze behavior is only one observable cue and should not be treated as the sole proof of shared attention. Teachers therefore need to attend to how attention is coordinated in interaction rather than pursuing one fixed outward behavior."
+      "Eli drew Ms Miller’s attention to something outside. She found the bit of yarn and pointed it out. He tapped the glass where she pointed. They used words and gestures to pay attention to the same thing together. That’s joint attention. Eye contact and speech can be clues. A gesture can do the job, too. Eli said “bird” this time. Whether he’ll think of the word on his own next time is still an open question."
     ],
     "explanationParagraphsZh": [
-      "共同注意是两个人有目的地把注意协调到同一对象或事件，并在互动中体现出对“这个焦点正在被共享”的意识。它可以表现为跟随他人的指向或目光、主动用手势或身体朝向邀请对方关注，以及在人与对象之间来回核对。关键并不是强迫对视，也不是两个人恰好同时看着同一处。",
-      "共同注意常为语言和社会沟通创造有利的学习情境，但它与词汇发展不是简单的一一因果关系。研究也提醒我们，典型眼神行为只是可观察线索之一，不应被当成共享注意的唯一证明。因此，教师更需要看互动如何协调起来，而不是追求某一种固定外在表现。"
+      "小默让许老师看窗外，她找到线头，指给他看，小默点了点那块玻璃。两人用动作和话把注意力放到了同一件事上，这叫共同注意。对视或说话都是可能的线索，手势也能让人接上。小默这回说了“鸟”，下次能不能自己想到这个词，还要再看。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "故事的关键变化不是小默终于遇到喜欢的小鸟，而是双方开始用指向、触碰、移动卡片等方式把对方带到同一个焦点，并且能够互相发起、互相跟随。共同注意由这种协调关系构成，而不是由某个对象本身的吸引力或一次新词出现来证明。",
-      "diagramTitle": "共同注意如何从单向关注变成共享焦点",
+      "intro": "顺着对方的指向看，再让他知道你也看见了。",
+      "diagramTitle": "从窗里的图卡到窗外同一截红线",
       "diagramSteps": [
-        "一方注意到一个对象或事件并发出可观察的邀请",
-        "另一方跟随邀请进入同一焦点",
-        "发起者通过后续动作确认对方已经加入",
-        "双方都能再次发起或跟随新的注意转换",
-        "共享焦点为沟通和学习创造机会"
+        "两个人在看不同的东西",
+        "顺着手势换位置",
+        "让对方知道自己看见了",
+        "从跟随到再次引导",
+        "看见本次表现，留待后续观察"
       ],
       "diagramStepNotes": [
-        "对象可以是鸟、红线、卡片或其他事件；故事机制不依赖对象本身是否特别有趣。",
-        "邀请可以通过指向、触碰、移动物件或声音完成，不要求固定形式，也不要求必须眼神接触。",
-        "关键不是两个人恰好同时看见，而是一个人的动作能够改变另一个人的注意，并得到可观察回应。",
-        "星期三和星期五都出现教师发起、儿童跟随，也出现儿童发起、教师跟随，因此不是单向迁就儿童兴趣。",
-        "词语出现在共享互动中只是可能的学习机会；三个目标词出现并不能单独证明共同注意已经带来语言学习效果。"
+        "小默指窗外，许老师转回图卡问鸟叫什么。",
+        "她后来站到小默身边，顺着他的手看见水管上的红毛线。",
+        "麻雀把线拖走。许老师指向缝口，小默在同一处玻璃上点了两下。",
+        "第二天教师指麻雀，小默跟着看，还把图卡放到两人之间。",
+        "他这次说了“鸟”，另外两张卡留给以后。"
       ],
       "mapping": [
-        "小默碰袖口并指向红线 → 他主动邀请许老师进入自己的注意焦点。",
-        "许老师顺着指向找到红线并把手指落到同一处 → 她的回应让共享焦点变得可观察。",
-        "许老师后来先指向红线或麻雀，小默沿手势寻找 → 教师也能发起，儿童能够跟随。",
-        "小默把“线”卡放到教师所指位置下方、再用“鸟”卡把她带回麻雀 → 物件参与了双方对焦点的继续协调。",
-        "观课中原定词语没有全部出现 → 共同注意与词汇达标保持区分，不用单次语言结果替代机制本身。"
+        "顺着手势换位置 → 她后来站到小默身边，顺着他的手看见水管上的红毛线。",
+        "从跟随到再次引导 → 第二天教师指麻雀，小默跟着看，还把图卡放到两人之间。"
       ],
-      "boundary": "共同注意不等于强迫眼神接触，也不等于两个人偶然看着同一物体。不同儿童会用不同动作、声音或物件协调注意。它可以支持语言和社会沟通，但故事不能据此证明某个词已经学会，也不能把对某一对象的兴趣本身当成共同注意。",
-      "reflection": "如果许老师只是允许小默继续看鸟，却从不让双方互相发起和跟随，故事里还缺少共同注意的哪一部分？"
+      "boundary": "共同注意可用手势、动作和语言建立。一次看向同一处和说出一个词，不能说明形成了稳定的词汇能力。",
+      "reflection": "孩子指着鱼缸一角，大人看不出他在指什么。怎样给他信号，让他知道你找到了？"
     },
     "module": {
-      "intro": "The key change in the story is not that Xiaomo finally encounters a bird he likes. It is that both participants begin using pointing, touch, and picture cards to bring the other person to the same focus, and both can initiate and follow. Joint attention lies in this coordination, not in the attractiveness of a particular object or the appearance of a new word.",
-      "diagramTitle": "How joint attention moves from one-sided attention to a shared focus",
+      "intro": "Follow someone’s point and let them know what you are looking at together.",
+      "diagramTitle": "From a picture card to the same piece of red yarn",
       "diagramSteps": [
-        "One person notices an object or event and sends an observable invitation to attend",
-        "The other person follows the invitation into the same focus",
-        "The initiator uses a further action to confirm that the other person has joined",
-        "Both participants can initiate or follow later shifts of attention",
-        "The shared focus creates opportunities for communication and learning"
+        "Their attention goes to different things",
+        "Move to follow the gesture",
+        "Signal that you are looking at the same thing",
+        "Follow a bid to share attention in the other direction",
+        "Notice this response and keep observing"
       ],
       "diagramStepNotes": [
-        "The object may be a bird, a red strand, a picture card, or another event; the mechanism does not depend on the object itself being especially interesting.",
-        "An invitation can be made through pointing, touch, moving an object, or sound. It does not require one fixed form, and eye contact is not necessary.",
-        "The important point is not that two people happen to see the same thing, but that one person’s action changes the other person’s attention and receives an observable response.",
-        "On both Wednesday and Friday, the teacher initiates and the child follows, and the child also initiates and the teacher follows. The interaction is therefore not simply the teacher accommodating the child’s interest.",
-        "Words appearing within a shared interaction are only a possible learning opportunity. The appearance of three target words does not by itself prove that joint attention has produced vocabulary learning."
+        "Eli points out the window while the teacher returns to the bird card.",
+        "Later she stands beside him and follows his point to the yarn on the pipe.",
+        "As the sparrow pulls the yarn away, she points to the gap and Eli taps the glass beside her finger.",
+        "The next day she points out the bird, and Eli looks and sets the card between them.",
+        "He says “bird” this time. The other cards are put away for later."
       ],
       "mapping": [
-        "Xiaomo touches Xu’s sleeve and points to the red strand → he actively invites her into his focus of attention.",
-        "Xu follows his pointing, finds the red strand, and points to the same place → her response makes the shared focus observable.",
-        "Xu later points first to the red strand or the sparrow, and Xiaomo follows her gesture → the teacher can initiate and the child can follow.",
-        "Xiaomo places the string card below where Xu is pointing and later uses the bird card to bring her back to the sparrow → objects help the two of them continue coordinating the shared focus.",
-        "Not all planned words appear during the observation → joint attention remains distinct from vocabulary attainment, and a single language outcome does not replace the mechanism itself."
+        "Move to follow the gesture → Later she stands beside him and follows his point to the yarn on the pipe.",
+        "Follow a bid to share attention in the other direction → The next day she points out the bird, and Eli looks and sets the card between them."
       ],
-      "boundary": "Joint attention is not forced eye contact, and it is not simply two people looking at the same object by chance. Different children may coordinate attention through different actions, sounds, or objects. Joint attention can support language and social communication, but the story cannot prove that a particular word has been learned, and interest in one object should not itself be treated as evidence of joint attention.",
-      "reflection": "If Xu had simply allowed Xiaomo to keep watching the birds, without either of them initiating and following the other, what part of joint attention would still be missing?"
+      "boundary": "Gesture, action and language can help establish joint attention. One shared moment and one word do not show stable vocabulary learning.",
+      "reflection": "A child points at one corner of a fish tank. How could you let them know what you found without guessing at their intention?"
     },
     "referencesZh": [
       {
@@ -1943,10 +1999,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Monday morning, Teacher Xu’s mentor told her that she would observe Xu’s language activity on Friday. Xu had already practiced with twenty animal picture cards; what remained was getting Xiaomo to say a few words during the session. Yet whenever she reached the bird card, Xiaomo looked past it toward the window and pointed at the eaves. Xu moved the card back into his line of sight and reminded him, “Look here first.” He would glance at it, then quickly raise his hand again. With four days left before the observation, her biggest worry was not that he would answer incorrectly, but that the activity would never really get going.\n\nThe first trial recording on Tuesday went worse. Xu held up the bird card and asked three times, but Xiaomo did not repeat the word; he only pointed through the glass. She turned his chair ninety degrees so the window was behind him. The room did become quieter: Xiaomo stopped turning and pointing, but he also almost stopped initiating any speech. In the final two minutes, he turned the bird card face down on the table. The recording looked more orderly than the previous attempt, but when Xu watched it back, she noticed that almost nothing happened apart from her own questions.\n\nThat afternoon, while she was putting the materials away, a faint scraping sound came from outside. Xiaomo immediately ran to the window, pointed at a thin red line moving beneath the eaves, and brushed the back of his hand against Xu’s sleeve. This time she did not call him back to the table. She walked over and followed his pointing. A sparrow was tugging a strand of yarn, loose from the craft basket in the yard, toward a nest of grass. Xu pointed toward the same strand and said, “The bird is pulling the string.” Xiaomo lowered his hand only after her finger had reached the same spot. Then he found the bird card on the windowsill and pressed it against the glass. The red strand soon disappeared under the eaves. He softly said “string” and kept looking for the bird.\n\nOn Wednesday, Xu put the picture cards on the windowsill instead of holding them between the two of them. When the sparrow returned, Xiaomo touched her sleeve first and pointed toward the nest; she followed and moved the bird card closer to the window. A little later, Xu noticed a piece of the red yarn hanging beside the drainpipe and pointed to it first. Xiaomo followed her gesture, found the yarn, and placed the string card below the place she was pointing. Later, Xiaomo tapped the windowsill with the bird card to draw Xu’s attention to the sparrow that had just landed. They took turns initiating and following, and only through those exchanges did the cards and words become part of the activity.\n\nDuring Friday’s observation, Xu did not move the table back to the center of the room. Two small chairs faced the window side by side, with the cards spread across the sill. No sparrow appeared during the first minute, so Xiaomo picked up the string card and pointed to the red yarn still hanging beside the drainpipe; Xu followed and found it. Later, when a sparrow landed beside the nest, Xu pointed first. Xiaomo followed her gesture, located the bird, and then moved the bird card beside the nest card. Only three of the five planned target words appeared. When the mentor asked why she had not continued prompting, Xu did not claim that the original plan had been achieved. She handed over the two earlier recordings and her notes from the week, and asked to assess the remaining words separately next time.\n\nThe following Monday, while preparing a new language activity, Xu selected only three cards from the box—bird, nest, and string—put them in a transparent pouch, and left it on the windowsill. On her observation sheet, she split the old column that had simply counted “words spoken” into two: one for whether she followed when Xiaomo initiated, and one for whether he followed when she initiated. When Xiaomo entered, he took out the bird card first and walked toward the window. Xu did not call him back to the table. She simply pulled the second small chair over to the window.",
-    "storyBodyZh": "星期一上午，带教老师通知许老师：周五要来看她的语言活动。许老师已经把二十张动物图卡练得很熟，只差小默愿意在活动里说出几个词。可每次翻到“鸟”，小默都会越过卡片看向窗外，手指伸向屋檐。许老师把卡片移回他面前，提醒“先看这里”。他会看一眼，很快又把手举起来。离观课还有四天，她最担心的不是他答错，而是整节活动根本进行不下去。\n\n星期二第一次试录，情况更糟。许老师举着鸟卡问了三遍，小默没有跟读，只朝玻璃外指。她把椅子转了九十度，让窗户落在他身后。屋里果然安静下来：小默不再转头，也不再指，却几乎不再主动发声。最后两分钟，他把鸟卡翻扣在桌面上。录像比前一次整齐，许老师回看时却发现，除了自己的提问，几乎没有别的东西发生。\n\n午后收材料时，窗外传来细细的刮擦声。小默马上跑到窗边，指着檐下一根晃动的红线，又用手背碰了碰许老师的袖口。她这次没有把他叫回桌边，而是走过去顺着手指看。原来一只麻雀正叼着从院子手工篮里散出的毛线，往草窝里拖。许老师也朝那根线伸出手，说：“鸟在拉线。”小默等她的手指落到同一处后才放下自己的手，随后从窗台上的卡片里翻出“鸟”，贴到玻璃边。红线很快缩进屋檐，他轻声说了一个“线”，又继续找那只鸟。\n\n星期三，许老师把图卡放在窗台，而不是举在两人中间。麻雀飞回来时，小默先碰她的袖口，再指向草窝；她跟着看，把“鸟”卡移到窗边。过了一会儿，许老师先发现红线的一截挂在排水管旁，便伸手指过去。小默沿着她的手势找到红线，拿起“线”卡放到她指着的位置下面。后来小默又用“鸟”卡轻敲窗台，把许老师带到刚落下来的麻雀那里。两个人轮流发起、轮流跟随，卡片和词语才在这些来回里进入活动。\n\n星期五观课时，许老师没有把桌子搬回中央。两把小椅子并排朝着窗，图卡摊在窗台上。开始的一分钟麻雀没有出现，小默先拿起“线”卡，指向仍挂在排水管旁的红线；许老师跟着找到它。后来麻雀落到草窝边，许老师先指过去，小默顺着她的手势找到了鸟，再把“鸟”卡挪到“巢”卡旁边。原定五个目标词只出现了三个。带教老师问她为什么没有继续提示，她没有把这节课说成已经达到原计划，只把前两次录像和这几天的记录一起交给对方，申请下一次再单独检查其余词语。\n\n下一个星期一，许老师准备新的语言活动时，只从卡盒里挑出“鸟”“巢”“线”三张，装进透明袋放到窗台。记录表上，她把原来只有“说出几个词”的一栏拆成两格：一格记小默发起后她有没有跟上，另一格记她发起后小默有没有跟上。小默进门后先拿出“鸟”卡，朝窗边走。许老师没有把他叫回桌旁，只把另一把小椅子拉到窗前。",
-    "explanation": "Joint attention occurs when two people intentionally coordinate their attention toward the same object or event and, through interaction, show awareness that the focus is shared. It can involve following another person’s pointing or gaze, actively using gesture or body orientation to invite the other person to attend, and checking back and forth between the person and the object. The key is not forced eye contact, nor simply that two people happen to be looking at the same place.\n\nJoint attention often creates favorable conditions for language and social communication, but its relationship with vocabulary development is not a simple one-to-one causal link. Research also cautions that typical gaze behavior is only one observable cue and should not be treated as the sole proof of shared attention. Teachers therefore need to attend to how attention is coordinated in interaction rather than pursuing one fixed outward behavior.",
-    "explanationZh": "共同注意是两个人有目的地把注意协调到同一对象或事件，并在互动中体现出对“这个焦点正在被共享”的意识。它可以表现为跟随他人的指向或目光、主动用手势或身体朝向邀请对方关注，以及在人与对象之间来回核对。关键并不是强迫对视，也不是两个人恰好同时看着同一处。\n\n共同注意常为语言和社会沟通创造有利的学习情境，但它与词汇发展不是简单的一一因果关系。研究也提醒我们，典型眼神行为只是可观察线索之一，不应被当成共享注意的唯一证明。因此，教师更需要看互动如何协调起来，而不是追求某一种固定外在表现。"
+    "storyBody": "Eli turned the bird picture face down and pointed out of the window.\n\nMs Miller glanced out and saw the roof and part of a grey drainpipe. She turned the picture over. “What’s this called?”\n\nIt was Thursday. Her mentor was coming to watch the next day. She’d picked three picture cards and hoped Eli would say one word for each. After a few seconds she said “bird” herself.\n\nShe watched the recording that afternoon. The camera showed the edge of the window. It didn’t show what Eli was pointing at. She could hear herself plainly enough. His hand was still up when she asked for the third time.\n\nShe was about to put the cards back in the box when Eli touched her sleeve and pointed outside again. This time she went and stood beside him. She followed his hand. A strand of red yarn lay across the drainpipe with one end dangling. She’d just spotted it when the loose end pulled straight.\n\nThere was a gap under the roof. A sparrow had the yarn in its beak and was ducking into the gap, drawing the loose end up past the pipe. A little red tail was still showing.\n\n“There’s still a bit of red.” Ms Miller raised her hand to the glass and pointed at the gap.\n\nEli put his finger beside hers and tapped the glass twice.\n\nThe next day, her mentor sat at the back of the classroom. Ms Miller saw a sparrow land at the other end of the roof and pointed.\n\n“Eli, look.”\n\nEli followed her hand. At first he looked at the edge of the roof. When the bird hopped, his finger moved with it. He went back to the table for the picture he’d turned over the day before and set it on the sill between them.\n\n“Bird,” he said.\n\nAt the end of the lesson, two cards were still on the table. Ms Miller hadn’t heard those words today. She put the cards away and agreed with her mentor to try again another time.\n\nA bit of red still showed outside the gap. The wind lifted it. Eli and Ms Miller watched the gap and waited a little longer.",
+    "storyBodyZh": "小默把画着小鸟的卡片翻过来，指向窗外。\n\n许老师扫了一眼窗外，只瞧见屋檐和一截灰水管。她把卡片翻回来。“这个叫什么？”\n\n那天是周四。明天带教老师就要来听课。她备了三张图卡，指望小默每张都说一个词。等了几秒，她自己把“鸟”说了出来。\n\n午后她回看试讲的录像。镜头只拍到窗沿，看不见小默在指什么。倒是她自己的声音听得清清楚楚。他的手还举着，她已经问了第三遍。\n\n她正要把图卡装回盒子，小默碰了碰她的袖口，又朝窗外指。这回她走到小默身边，顺着他的手看。红毛线搭在水管上，有一头垂在外面。她刚看清那点红，线就绷直了。\n\n屋檐下有道缝。一只麻雀叼着线往里钻，垂在水管外的那一头也被拖了上去。最后只剩一小截红线露在缝口。\n\n“还剩一点红。”许老师把手举到窗玻璃前，指着檐下那道缝。\n\n小默的手指贴到她的手指旁边，在玻璃上轻轻点了两下。\n\n第二天，带教老师坐在教室后面。许老师看见一只麻雀落在屋檐另一头，便朝那边指了指。\n\n“小默，你看。”\n\n小默顺着她的手望过去。一开始他望着屋檐，等麻雀又跳了一步，他的手指也跟着挪了过去。他回桌边翻出昨天那张卡，放在两人之间的窗台上。\n\n“鸟。”他说。\n\n下课时，桌上还剩两张图卡。那两个词今天没听见，许老师收起卡，跟带教老师约了下次再试。\n\n檐缝外还露着一点红。风一吹，那点红动了动。小默和许老师望着那道缝，又等了一会儿。",
+    "explanation": "Eli drew Ms Miller’s attention to something outside. She found the bit of yarn and pointed it out. He tapped the glass where she pointed. They used words and gestures to pay attention to the same thing together. That’s joint attention. Eye contact and speech can be clues. A gesture can do the job, too. Eli said “bird” this time. Whether he’ll think of the word on his own next time is still an open question.",
+    "explanationZh": "小默让许老师看窗外，她找到线头，指给他看，小默点了点那块玻璃。两人用动作和话把注意力放到了同一件事上，这叫共同注意。对视或说话都是可能的线索，手势也能让人接上。小默这回说了“鸟”，下次能不能自己想到这个词，还要再看。"
   },
   {
     "id": "0112-emergent-curriculum",
@@ -1957,89 +2013,97 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "学前教师培养",
     "title": "The Chalk River After the Rain",
     "titleZh": "雨后那条粉笔河",
-    "summary": "The rain is only the starting point. What truly changes Shape Week is that the children’s questions about drainage continue across several days, and each new finding directly shapes what Teacher Zhou prepares, constrains, and assesses next.",
-    "summaryZh": "一场雨只是起点；真正改变“形状周”的，是孩子们关于排水的问题跨天持续，并且每一次新的发现都具体改变了周老师下一步准备的材料、规则和评价。",
+    "summary": "A paper boat goes down the drain. The next day the children come back to the muddy line with a question about a leaf.",
+    "summaryZh": "纸船被雨水推下排水口。孩子第二天又回到泥印旁，想知道叶子把洞盖住以后会怎样。",
     "storyParagraphs": [
-      "Teacher Zhou had spent a full month preparing Shape Week. The circles, squares, and triangles were already sorted into boxes, and there was a public classroom observation on Friday. Then heavy rain arrived on Monday morning. As the children entered the yard, a folded paper boat was carried around the flowerbed by the water and finally disappeared against the drain grating by the wall. More than a dozen children crouched around it, asking one question after another: “Where did the boat go?” “Why does all the water run here?” “Won’t the leaves block the holes?” Zhou looked at the lesson plan in her hand and at the time, and still brought the class back indoors first.",
-      "When the planned sorting activity began, the children arranged circular pieces as “drain covers,” laid rectangular strips into waterways, and drew the missing boat beside a triangle. Zhou did not cancel the whole week because of one rainy morning. After the rain stopped that afternoon, she returned to the drain with a notebook. By Tuesday morning the ground was dry, but several children were crouching there again, drawing in chalk from the muddy trace of yesterday’s puddle all the way to the grating. They called it a “river” and were still arguing about whether “a bigger hole must always drain faster.” Zhou wrote that question, along with “Will leaves block it?”, into Tuesday’s notes and moved the planned second round of shape sorting to a later time.",
-      "On Tuesday afternoon, she did not design an entirely new thematic unit. She prepared only what could help address the questions in front of them: a transparent water trough, measuring cups for equal amounts of water, boards with holes of different sizes, and several leaves. The children connected the trough to the chalk river. Each group made a prediction before pouring the same amount of water. A large hole drained quickly at first but was easily covered by one broad leaf; several smaller holes drained more slowly, but they were not all blocked at once. Someone immediately asked, “What if the holes are the same size, but there are just more of them?” Zhou wrote the question beside the trough and did not add new materials that day.",
-      "On Wednesday, the boards she brought changed only the number of holes while keeping the water amount and hole diameter the same. After comparing them, the children noticed another issue: how a leaf lay against the opening seemed to affect what happened. Only on Thursday did Zhou add frames of different shapes and a cross-section diagram of a drainpipe, so they could keep pursuing the question, “Why does the leaf get caught here?” One group changed two conditions at once and could not agree on which change had made the difference. Zhou therefore changed the next round so that only one condition could be altered at a time, with pouring, recording, and drawing assigned separately. The original shape objectives remained posted on the other side of the whiteboard.",
-      "During Friday’s observation, the boxed shape cards were no longer the center of the planned lesson. The children presented the third version of their drainage model and four days of records: why the number of holes had to be compared separately, why the way a leaf contacted an opening was worth investigating, and which shape words had appeared repeatedly in the model work. The observer asked, “How will you assess the shape learning?” Zhou showed the evidence that had appeared in the records and also identified what was still not visible—for example, whether some children could reliably identify and name a triangle without the model as a prompt. She left that objective for a brief separate activity the following week rather than treating the project as if it had already covered everything.",
-      "After school, the cleaner retrieved the paper boat from the maintenance basket beyond the grating. On Monday morning the first children to arrive followed the chalk river, now faint from being rubbed by shoes, back to the trough. One held a broad leaf and asked, “What if we stop the leaf from lying over the holes?” Zhou took two kinds of mesh and a measuring cup from the cupboard and placed them beside the third version of the model. On another table, the shape cards needed for the separate check were already laid out. Once the paper boat had dried, the children placed it back at the starting point of the chalk river."
+      "“My boat went down the drain!”",
+      "Sam crouched down. The rainwater turned the paper boat halfway round. The sodden paper slid between the bars. Ms Carter called him back. The children stood on dry ground and watched a leaf settle against the drain cover.",
+      "“Can the water get through with the leaf there?” Sam asked.",
+      "They were learning shapes that week. Someone was coming to watch on Friday, and Ms Carter had planned to ask the children to pick the triangles out of a pile of cards. Back inside, Ms Carter asked the children to sort the shapes. Sam picked out a round piece of plastic and put it over a hole he’d drawn on a sheet of paper. “Pretend it’s a leaf.” That afternoon the caretaker fished out the soggy boat. Ms Carter left it to dry by the window.",
+      "The next day, there was only a line of mud. Some of the children drew a chalk river along it. Sam set his dry boat beside the river and covered the hole he’d drawn at the end with the round piece.",
+      "“It’s covered. If it rains again, can the water get through?”",
+      "Ms Carter went inside and moved the next sorting session down on the timetable. On a scrap of paper she wrote, “Can the water get through with the hole covered?”",
+      "That afternoon, Ms Carter set a shallow tray with a hole in the bottom above a cup. “Where’s the leaf you used yesterday?” Sam laid the round piece over the edge of the hole, leaving a gap. He poured in a cup of water. Another child started the timer as soon as the water went in. There was still water in the tray when the timer rang. Ms Carter set the cup aside to compare later. She emptied the tray, put a second matching cup underneath and let them try again with the hole uncovered. They used the same amount of water and the same timer setting.",
+      "The two matching cups stood next to each other. Sam pointed to the first cup. “With the cover on, only this much came out.” He picked up the round piece and looked at the hole.",
+      "“What if we had another hole this big?”",
+      "Ms Carter wrote that underneath the first question. The next day, there was a new tray on the table. It had two holes the same size. Ms Carter asked them to leave the round piece to one side so they could see what the extra hole did. She plugged one hole for the first pour, then pulled the plug out for the second. They poured the same amount each time and checked the cup as soon as the timer rang. With both holes open, there was more water in the cup.",
+      "On Friday, when the visitor came over, Sam held up the tray. “These holes are both round.” While they were putting things away, Ms Carter pulled out some triangle cards. She turned one point down and mixed them with some circles and squares. Next time, she’d ask Sam which ones were triangles.",
+      "Sam laid the round piece over one of the holes. The other one stayed open.",
+      "“We haven’t tried this yet.”"
     ],
     "storyParagraphsZh": [
-      "周老师为“形状周”准备了整整一个月，圆形、方形和三角形卡片已经分盒装好，周五还有一次公开观摩。星期一清晨却下起大雨。孩子们刚到院子，一只折纸船被水推着绕过花坛，最后贴着墙边格栅消失了。十几个孩子蹲在排水口旁问个不停：“船去哪儿了？”“为什么水都往这里跑？”“叶子不会把洞堵住吗？”周老师看了看手里的教案和时间，还是先把全班带回教室。",
-      "预定的分类游戏开始后，孩子们把圆片排成“井盖”，把长方形纸条铺成水路，还有人在三角形旁画那只不见的船。周老师没有因为一场雨就取消整周计划。午后雨停，她带着本子回到排水口；第二天早上地面已经干了，几个孩子又蹲在那里，用粉笔从昨天水洼留下的泥印一路画到格栅，叫它“河”，还争论“大洞是不是一定排得更快”。周老师把这句话和“叶子会不会堵住”写进星期二的记录，原定下午继续做的第二轮形状分类被她挪到了后面。",
-      "星期二下午，她没有重新设计一套完整主题课，只准备了能回答眼前问题的东西：透明水槽、等量量杯、大小不同的孔板和几片叶子。孩子们把水槽接在那条粉笔河旁，每组先预测，再倒同样多的水。大孔起初排得快，却很容易被一片宽叶盖住；几个小孔慢一些，却没有同时被遮住。有人马上问：“那如果洞一样大，只多几个呢？”周老师把这个问题写在水槽边，没有当天再加新材料。",
-      "星期三，她带来的孔板只改变了孔的数量，水量和孔径保持一样。孩子们比较后又发现，叶子怎样贴住孔口会影响结果。到星期四，周老师才加入不同形状的框和一张排水管剖面图，让他们继续追“叶子为什么卡在这里”。有一组一次改了两个条件，自己先争不清是哪一个起作用。周老师于是把下一轮改成一次只动一个条件，并把倒水、记录和画结果分开。原来的形状目标仍贴在白板另一侧。",
-      "星期五观摩时，成套形状卡没有按原计划成为主角。孩子们展示的是第三版排水模型和四天的记录：为什么孔数要单独比较，为什么叶子与孔口的接触方式值得继续看，哪些形状词已经在模型中反复使用。观摩老师问：“那形状学习怎么判断？”周老师拿出记录里已经出现的证据，也指出仍看不出来的地方，例如有些孩子是否能在没有模型提示时稳定辨认并命名三角形。她把这个目标留给下周一个很短的单独活动，没有把项目当成所有目标都已完成。",
-      "放学后，保洁员从格栅后的清理篮里捞出了那只纸船。下周一早上，最先到的几个孩子又沿着已经被鞋底擦淡的粉笔河走到水槽边，一个人拿着宽叶问：“如果先挡住叶子，不让它贴到洞上呢？”周老师从柜子里取出两种网片和量杯，放到第三版模型旁。另一张桌上，那组需要单独检查的形状卡也已经摆好。纸船晾干后，被孩子放回粉笔河的起点。"
+      "“我的船掉进去了！”",
+      "小满蹲下来。雨水把纸船推着转了半圈，湿透的船身贴着铁条滑了下去。周老师叫他退开。孩子们站在干地上，看着一片叶子贴到排水口上。",
+      "“叶子挡着，水还下得去吗？”小满问。",
+      "那周本来要学形状，周五有人来看课。周老师原打算到时请孩子从一堆卡片里找出三角形。回了教室，周老师让大家把形状卡分一分。小满从一堆形状片里拿了一块塑料圆片，盖在纸上画的洞上。“当叶子。”午后，管院子的师傅夹出了湿皱的纸船，周老师把船放在窗边晾。",
+      "第二天，地上只剩一条泥印。几个孩子沿着它画了条粉笔河。小满把晾干的船放在河边，又把那张圆片盖在画出来的洞上。",
+      "“盖着呢。要是再下雨，水下得去吗？”",
+      "周老师回屋，把课表上接下来的分类活动往后挪了一格。她在纸上记了几个字：“盖着洞，水下得去吗？”",
+      "下午，周老师把一个底上有孔的浅盘架在杯子上方。“你们昨天说的叶子呢？”小满把圆片斜搭在孔边，留出一条缝。他倒进一杯水，另一个孩子一看见水进盘就按下计时器。铃响时盘里还有水。周老师把接水杯放到一边留着比，把盘里剩下的水倒净。她换上另一只一样的空杯，再请他们来一回。这回没搭圆片。倒的水一样多，计时器也调到同样的时间。",
+      "两只一样的杯子并排放在桌上。小满指着第一只杯子：“有圆片的时候，这里就接到这么一点。”小满把圆片揭开，看看底下的孔。",
+      "“再多一个这么大的洞呢？”",
+      "周老师把这句写在下面。第二天桌上换了个盘，底下有两个同样大的孔。周老师让他们把圆片先放一边，只看孔数。她用塞子堵住一个孔，倒一次。拔掉塞子，再倒一次。每回倒一样多的水，计时器一响，就把当时接到的水留下来比。两个孔都开着时，杯里接到了更多水。",
+      "周五，来看课的人刚到桌边，小满就把盘举给她看。“这两个洞都是圆的。”收拾时，周老师抽了几张三角形卡，把其中一张尖朝下，再混进几张圆的、方的。她留着下次问小满，哪些是三角形。",
+      "小满把那块圆片搭到其中一个孔上。另一个还露着。",
+      "“我们还没试过这个。”"
     ],
     "conceptName": "Emergent curriculum",
     "conceptNameZh": "生成课程",
     "explanationParagraphs": [
-      "Emergent curriculum develops from children’s sustained interests, questions, relationships, and working theories, but it does not mean abandoning teacher planning. Teachers first observe and document, then judge which cues have learning potential and intentionally add materials, knowledge, questions, participation structures, and safety boundaries so that inquiry can deepen.",
-      "Emergent curriculum is therefore better understood as a continually revised curriculum cycle: children’s actions influence what happens next, while teachers’ professional goals continue to shape decisions. Documentation and assessment are especially important because they help teachers distinguish between “the children are excited right now” and “a worthwhile learning question is developing here,” while also revealing which objectives still lack evidence."
+      "An emergent curriculum grows from questions children keep coming back to. When the children returned to the muddy line and asked about the drain again, Ms Carter made time for the question. When they asked about a second hole, she prepared a tray so they could try it. The cups show what happened over the same short time in this model. Recognising round holes gave her one clue about Sam’s learning. Spotting a triangle turned a different way was still to check."
     ],
     "explanationParagraphsZh": [
-      "生成课程从儿童持续表现出的兴趣、问题、关系和工作理论中发展，但它并不是取消教师计划。教师要先观察和记录，再判断哪些线索具有学习潜力，并有意识地加入材料、知识、提问、参与结构和安全边界，使探究能够继续深入。",
-      "因此，生成课程更像一个不断修订的课程循环：儿童的行动影响下一步，教师的专业目标也持续参与决定。教学记录和评价尤其重要，因为它们帮助教师区分“孩子此刻很兴奋”和“这里已经形成值得延伸的学习问题”，也帮助识别仍未出现证据的目标。"
+      "生成课程从孩子持续想弄明白的事出发。孩子回到泥印旁再问排水，周老师据此挪出时间。孩子问多一个孔怎样，她才准备双孔盘。这些发现来自同一小段时间里的模型试验。她仍在看小满怎么认识形状，模型上的“圆”是一条线索，换过方向的三角形要另看。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "生成课程在故事中不是一次临时换课，而是一串连续决策：教师先确认儿童的问题跨时间持续，再根据他们留下的新问题决定第二天加入什么材料、怎样限制变量、补充什么知识，并同时保留尚未得到证据的原有课程目标。",
-      "diagramTitle": "儿童持续问题如何改变教师后续课程决策",
+      "intro": "孩子一直追问的事，可以变成教师下一次要准备的活动。",
+      "diagramTitle": "让一个反复出现的问题长成下一堂课",
       "diagramSteps": [
-        "偶发事件引出儿童的问题和初步解释",
-        "教师跨时间确认问题仍在持续",
-        "把持续问题转成下一步可探究的课程决定",
-        "根据新发现继续调整材料、规则与知识资源",
-        "用学习证据决定继续、转向或另行评价"
+        "院子里的问题先出现",
+        "再问一次，教师才改活动安排",
+        "把现场问题带到可比较的模型",
+        "接住孩子的新问题",
+        "原有学习目标还有后续"
       ],
       "diagramStepNotes": [
-        "星期一的雨只是起点；周老师没有因为现场热闹就立即取消原计划。",
-        "星期二儿童仍重画粉笔河并重复讨论排水问题，才使教师真正调整下午安排。",
-        "每一天新增的孔板、框、剖面图和控制规则都对应前一天留下的具体问题，而不是预先写好的完整项目。",
-        "教师并非被动跟随兴趣：她限制一次只改一个条件，也主动补充材料和知识结构。",
-        "原来的形状目标继续被检查；项目没有提供证据的部分被另行安排评价。"
+        "纸船落进排水口，孩子问叶子挡在上面水还下不下得去。",
+        "孩子回到泥印旁用粉笔和圆片重现问题。老师挪开一格课表。",
+        "用有孔浅盘比较有圆片和没圆片，在同一时间收水。",
+        "小满想再多一个孔。下次先在不搭圆片的条件下试一个与两个孔。",
+        "孩子认出了圆孔，老师留下转过方向的三角形卡等下次检查。"
       ],
       "mapping": [
-        "纸船进入排水口 → 偶发事件引出可能发展的儿童问题。",
-        "第二天重画粉笔河并继续争论孔大小 → 持续性促使教师改变原定课程安排。",
-        "“洞一样大，只多几个呢？” → 儿童新问题直接决定星期三只改变孔数量的材料设计。",
-        "叶子卡住后的新问题 → 星期四才加入形状框和排水剖面图，课程沿已有探究继续生长。",
-        "项目证据与单独形状检查同时保留 → 响应儿童探究并不等于放弃教师的课程责任。"
+        "再问一次，教师才改活动安排 → 孩子回到泥印旁用粉笔和圆片重现问题。老师挪开一格课表。",
+        "接住孩子的新问题 → 小满想再多一个孔。下次先在不搭圆片的条件下试一个与两个孔。"
       ],
-      "boundary": "生成课程不等于儿童想做什么就做什么，也不等于任何突发事件都应取代原计划。教师仍需判断兴趣是否持续、是否有学习潜力，并负责安全、知识资源、活动结构和评价。故事展示的是课程如何被持续问题逐步改写，不代表所有目标都必须在同一项目中完成。",
-      "reflection": "如果星期二孩子们已经不再回到排水口，周老师后面的课程还有理由继续沿着这条粉笔河发展吗？"
+      "boundary": "模型只比较这段时间收到的水量，不能替现场排水下结论。教师仍需选材料、照顾安全和检查可以独立理解的概念。",
+      "reflection": "孩子几次回到操场同一个影子旁问它为什么移了。你会怎样记录兴趣，再设计一次可比较的观察？"
     },
     "module": {
-      "intro": "In the story, emergent curriculum is not a one-time change of lesson. It is a chain of decisions: Zhou first confirms that the children’s questions continue across time, then uses the questions they leave behind to decide what materials to add the next day, what variables to constrain, what knowledge to introduce, and which original curriculum objectives still need separate evidence.",
-      "diagramTitle": "How children’s sustained questions reshape later curriculum decisions",
+      "intro": "A question that children keep returning to can shape what the teacher sets up next.",
+      "diagramTitle": "Let a recurring question shape the next lesson",
       "diagramSteps": [
-        "An unexpected event prompts children’s questions and tentative explanations",
-        "The teacher checks whether the questions persist across time",
-        "The sustained questions are turned into a next curriculum decision that can be explored",
-        "New findings continue to reshape materials, rules, and knowledge resources",
-        "Learning evidence is used to decide whether to continue, redirect, or assess separately"
+        "A question begins in the yard",
+        "A second visit leads the teacher to change the plan",
+        "Bring the question into a testable model",
+        "Follow the next question",
+        "Keep checking the original learning goals"
       ],
       "diagramStepNotes": [
-        "Monday’s rain is only the starting point; Zhou does not cancel the original plan simply because the moment is lively.",
-        "Only when the children redraw the chalk river and continue discussing drainage on Tuesday does she make a real change to the afternoon plan.",
-        "Each new board, frame, cross-section diagram, and comparison rule responds to a concrete question left from the previous day rather than to a complete project designed in advance.",
-        "The teacher is not passively following interest: she limits the class to changing one condition at a time and actively adds materials and conceptual structure.",
-        "The original shape objectives continue to be assessed; goals for which the project provides no evidence are checked separately."
+        "The paper boat falls into the drain. A child asks whether water can get past a leaf.",
+        "The children recreate the scene by the mud mark. The teacher makes time in the schedule.",
+        "They compare collection with and without a disc, using a perforated tray and the same interval.",
+        "A child asks about an extra hole. The next test compares one and two open holes without the disc.",
+        "They recognise circular holes. The teacher saves a turned triangle for a separate check."
       ],
       "mapping": [
-        "The paper boat enters the drain → an unexpected event creates a possible starting point for children’s questions.",
-        "The children redraw the chalk river and continue debating hole size the next day → persistence leads the teacher to change the planned curriculum.",
-        "“What if the holes are the same size, but there are more of them?” → the children’s new question directly determines Wednesday’s material design, in which only the number of holes changes.",
-        "A new question about leaves getting caught → shape frames and the drain cross-section are added only on Thursday, so the curriculum continues to grow from the existing inquiry.",
-        "Project evidence and a separate shape check are both retained → responding to children’s inquiry does not mean abandoning the teacher’s curriculum responsibilities."
+        "A second visit leads the teacher to change the plan → The children recreate the scene by the mud mark. The teacher makes time in the schedule.",
+        "Follow the next question → A child asks about an extra hole. The next test compares one and two open holes without the disc."
       ],
-      "boundary": "Emergent curriculum does not mean that children simply do whatever they want, nor that every unexpected event should replace the original plan. Teachers still judge whether interest is sustained and educationally productive, and they remain responsible for safety, knowledge resources, activity structure, and assessment. The story shows a curriculum being gradually revised by sustained questions; it does not imply that every objective must be completed within the same project.",
-      "reflection": "If the children had stopped returning to the drain by Tuesday, would Zhou still have had a reason to keep developing the curriculum along the chalk river?"
+      "boundary": "The model compares the amount collected over a set time. It does not settle how the real drain works. The teacher still sets up a safe, useful inquiry and checks each idea.",
+      "reflection": "Children keep returning to a moving shadow on the playground. How would you document the interest and design a comparison?"
     },
     "referencesZh": [
       {
@@ -2088,10 +2152,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "Teacher Zhou had spent a full month preparing Shape Week. The circles, squares, and triangles were already sorted into boxes, and there was a public classroom observation on Friday. Then heavy rain arrived on Monday morning. As the children entered the yard, a folded paper boat was carried around the flowerbed by the water and finally disappeared against the drain grating by the wall. More than a dozen children crouched around it, asking one question after another: “Where did the boat go?” “Why does all the water run here?” “Won’t the leaves block the holes?” Zhou looked at the lesson plan in her hand and at the time, and still brought the class back indoors first.\n\nWhen the planned sorting activity began, the children arranged circular pieces as “drain covers,” laid rectangular strips into waterways, and drew the missing boat beside a triangle. Zhou did not cancel the whole week because of one rainy morning. After the rain stopped that afternoon, she returned to the drain with a notebook. By Tuesday morning the ground was dry, but several children were crouching there again, drawing in chalk from the muddy trace of yesterday’s puddle all the way to the grating. They called it a “river” and were still arguing about whether “a bigger hole must always drain faster.” Zhou wrote that question, along with “Will leaves block it?”, into Tuesday’s notes and moved the planned second round of shape sorting to a later time.\n\nOn Tuesday afternoon, she did not design an entirely new thematic unit. She prepared only what could help address the questions in front of them: a transparent water trough, measuring cups for equal amounts of water, boards with holes of different sizes, and several leaves. The children connected the trough to the chalk river. Each group made a prediction before pouring the same amount of water. A large hole drained quickly at first but was easily covered by one broad leaf; several smaller holes drained more slowly, but they were not all blocked at once. Someone immediately asked, “What if the holes are the same size, but there are just more of them?” Zhou wrote the question beside the trough and did not add new materials that day.\n\nOn Wednesday, the boards she brought changed only the number of holes while keeping the water amount and hole diameter the same. After comparing them, the children noticed another issue: how a leaf lay against the opening seemed to affect what happened. Only on Thursday did Zhou add frames of different shapes and a cross-section diagram of a drainpipe, so they could keep pursuing the question, “Why does the leaf get caught here?” One group changed two conditions at once and could not agree on which change had made the difference. Zhou therefore changed the next round so that only one condition could be altered at a time, with pouring, recording, and drawing assigned separately. The original shape objectives remained posted on the other side of the whiteboard.\n\nDuring Friday’s observation, the boxed shape cards were no longer the center of the planned lesson. The children presented the third version of their drainage model and four days of records: why the number of holes had to be compared separately, why the way a leaf contacted an opening was worth investigating, and which shape words had appeared repeatedly in the model work. The observer asked, “How will you assess the shape learning?” Zhou showed the evidence that had appeared in the records and also identified what was still not visible—for example, whether some children could reliably identify and name a triangle without the model as a prompt. She left that objective for a brief separate activity the following week rather than treating the project as if it had already covered everything.\n\nAfter school, the cleaner retrieved the paper boat from the maintenance basket beyond the grating. On Monday morning the first children to arrive followed the chalk river, now faint from being rubbed by shoes, back to the trough. One held a broad leaf and asked, “What if we stop the leaf from lying over the holes?” Zhou took two kinds of mesh and a measuring cup from the cupboard and placed them beside the third version of the model. On another table, the shape cards needed for the separate check were already laid out. Once the paper boat had dried, the children placed it back at the starting point of the chalk river.",
-    "storyBodyZh": "周老师为“形状周”准备了整整一个月，圆形、方形和三角形卡片已经分盒装好，周五还有一次公开观摩。星期一清晨却下起大雨。孩子们刚到院子，一只折纸船被水推着绕过花坛，最后贴着墙边格栅消失了。十几个孩子蹲在排水口旁问个不停：“船去哪儿了？”“为什么水都往这里跑？”“叶子不会把洞堵住吗？”周老师看了看手里的教案和时间，还是先把全班带回教室。\n\n预定的分类游戏开始后，孩子们把圆片排成“井盖”，把长方形纸条铺成水路，还有人在三角形旁画那只不见的船。周老师没有因为一场雨就取消整周计划。午后雨停，她带着本子回到排水口；第二天早上地面已经干了，几个孩子又蹲在那里，用粉笔从昨天水洼留下的泥印一路画到格栅，叫它“河”，还争论“大洞是不是一定排得更快”。周老师把这句话和“叶子会不会堵住”写进星期二的记录，原定下午继续做的第二轮形状分类被她挪到了后面。\n\n星期二下午，她没有重新设计一套完整主题课，只准备了能回答眼前问题的东西：透明水槽、等量量杯、大小不同的孔板和几片叶子。孩子们把水槽接在那条粉笔河旁，每组先预测，再倒同样多的水。大孔起初排得快，却很容易被一片宽叶盖住；几个小孔慢一些，却没有同时被遮住。有人马上问：“那如果洞一样大，只多几个呢？”周老师把这个问题写在水槽边，没有当天再加新材料。\n\n星期三，她带来的孔板只改变了孔的数量，水量和孔径保持一样。孩子们比较后又发现，叶子怎样贴住孔口会影响结果。到星期四，周老师才加入不同形状的框和一张排水管剖面图，让他们继续追“叶子为什么卡在这里”。有一组一次改了两个条件，自己先争不清是哪一个起作用。周老师于是把下一轮改成一次只动一个条件，并把倒水、记录和画结果分开。原来的形状目标仍贴在白板另一侧。\n\n星期五观摩时，成套形状卡没有按原计划成为主角。孩子们展示的是第三版排水模型和四天的记录：为什么孔数要单独比较，为什么叶子与孔口的接触方式值得继续看，哪些形状词已经在模型中反复使用。观摩老师问：“那形状学习怎么判断？”周老师拿出记录里已经出现的证据，也指出仍看不出来的地方，例如有些孩子是否能在没有模型提示时稳定辨认并命名三角形。她把这个目标留给下周一个很短的单独活动，没有把项目当成所有目标都已完成。\n\n放学后，保洁员从格栅后的清理篮里捞出了那只纸船。下周一早上，最先到的几个孩子又沿着已经被鞋底擦淡的粉笔河走到水槽边，一个人拿着宽叶问：“如果先挡住叶子，不让它贴到洞上呢？”周老师从柜子里取出两种网片和量杯，放到第三版模型旁。另一张桌上，那组需要单独检查的形状卡也已经摆好。纸船晾干后，被孩子放回粉笔河的起点。",
-    "explanation": "Emergent curriculum develops from children’s sustained interests, questions, relationships, and working theories, but it does not mean abandoning teacher planning. Teachers first observe and document, then judge which cues have learning potential and intentionally add materials, knowledge, questions, participation structures, and safety boundaries so that inquiry can deepen.\n\nEmergent curriculum is therefore better understood as a continually revised curriculum cycle: children’s actions influence what happens next, while teachers’ professional goals continue to shape decisions. Documentation and assessment are especially important because they help teachers distinguish between “the children are excited right now” and “a worthwhile learning question is developing here,” while also revealing which objectives still lack evidence.",
-    "explanationZh": "生成课程从儿童持续表现出的兴趣、问题、关系和工作理论中发展，但它并不是取消教师计划。教师要先观察和记录，再判断哪些线索具有学习潜力，并有意识地加入材料、知识、提问、参与结构和安全边界，使探究能够继续深入。\n\n因此，生成课程更像一个不断修订的课程循环：儿童的行动影响下一步，教师的专业目标也持续参与决定。教学记录和评价尤其重要，因为它们帮助教师区分“孩子此刻很兴奋”和“这里已经形成值得延伸的学习问题”，也帮助识别仍未出现证据的目标。"
+    "storyBody": "“My boat went down the drain!”\n\nSam crouched down. The rainwater turned the paper boat halfway round. The sodden paper slid between the bars. Ms Carter called him back. The children stood on dry ground and watched a leaf settle against the drain cover.\n\n“Can the water get through with the leaf there?” Sam asked.\n\nThey were learning shapes that week. Someone was coming to watch on Friday, and Ms Carter had planned to ask the children to pick the triangles out of a pile of cards. Back inside, Ms Carter asked the children to sort the shapes. Sam picked out a round piece of plastic and put it over a hole he’d drawn on a sheet of paper. “Pretend it’s a leaf.” That afternoon the caretaker fished out the soggy boat. Ms Carter left it to dry by the window.\n\nThe next day, there was only a line of mud. Some of the children drew a chalk river along it. Sam set his dry boat beside the river and covered the hole he’d drawn at the end with the round piece.\n\n“It’s covered. If it rains again, can the water get through?”\n\nMs Carter went inside and moved the next sorting session down on the timetable. On a scrap of paper she wrote, “Can the water get through with the hole covered?”\n\nThat afternoon, Ms Carter set a shallow tray with a hole in the bottom above a cup. “Where’s the leaf you used yesterday?” Sam laid the round piece over the edge of the hole, leaving a gap. He poured in a cup of water. Another child started the timer as soon as the water went in. There was still water in the tray when the timer rang. Ms Carter set the cup aside to compare later. She emptied the tray, put a second matching cup underneath and let them try again with the hole uncovered. They used the same amount of water and the same timer setting.\n\nThe two matching cups stood next to each other. Sam pointed to the first cup. “With the cover on, only this much came out.” He picked up the round piece and looked at the hole.\n\n“What if we had another hole this big?”\n\nMs Carter wrote that underneath the first question. The next day, there was a new tray on the table. It had two holes the same size. Ms Carter asked them to leave the round piece to one side so they could see what the extra hole did. She plugged one hole for the first pour, then pulled the plug out for the second. They poured the same amount each time and checked the cup as soon as the timer rang. With both holes open, there was more water in the cup.\n\nOn Friday, when the visitor came over, Sam held up the tray. “These holes are both round.” While they were putting things away, Ms Carter pulled out some triangle cards. She turned one point down and mixed them with some circles and squares. Next time, she’d ask Sam which ones were triangles.\n\nSam laid the round piece over one of the holes. The other one stayed open.\n\n“We haven’t tried this yet.”",
+    "storyBodyZh": "“我的船掉进去了！”\n\n小满蹲下来。雨水把纸船推着转了半圈，湿透的船身贴着铁条滑了下去。周老师叫他退开。孩子们站在干地上，看着一片叶子贴到排水口上。\n\n“叶子挡着，水还下得去吗？”小满问。\n\n那周本来要学形状，周五有人来看课。周老师原打算到时请孩子从一堆卡片里找出三角形。回了教室，周老师让大家把形状卡分一分。小满从一堆形状片里拿了一块塑料圆片，盖在纸上画的洞上。“当叶子。”午后，管院子的师傅夹出了湿皱的纸船，周老师把船放在窗边晾。\n\n第二天，地上只剩一条泥印。几个孩子沿着它画了条粉笔河。小满把晾干的船放在河边，又把那张圆片盖在画出来的洞上。\n\n“盖着呢。要是再下雨，水下得去吗？”\n\n周老师回屋，把课表上接下来的分类活动往后挪了一格。她在纸上记了几个字：“盖着洞，水下得去吗？”\n\n下午，周老师把一个底上有孔的浅盘架在杯子上方。“你们昨天说的叶子呢？”小满把圆片斜搭在孔边，留出一条缝。他倒进一杯水，另一个孩子一看见水进盘就按下计时器。铃响时盘里还有水。周老师把接水杯放到一边留着比，把盘里剩下的水倒净。她换上另一只一样的空杯，再请他们来一回。这回没搭圆片。倒的水一样多，计时器也调到同样的时间。\n\n两只一样的杯子并排放在桌上。小满指着第一只杯子：“有圆片的时候，这里就接到这么一点。”小满把圆片揭开，看看底下的孔。\n\n“再多一个这么大的洞呢？”\n\n周老师把这句写在下面。第二天桌上换了个盘，底下有两个同样大的孔。周老师让他们把圆片先放一边，只看孔数。她用塞子堵住一个孔，倒一次。拔掉塞子，再倒一次。每回倒一样多的水，计时器一响，就把当时接到的水留下来比。两个孔都开着时，杯里接到了更多水。\n\n周五，来看课的人刚到桌边，小满就把盘举给她看。“这两个洞都是圆的。”收拾时，周老师抽了几张三角形卡，把其中一张尖朝下，再混进几张圆的、方的。她留着下次问小满，哪些是三角形。\n\n小满把那块圆片搭到其中一个孔上。另一个还露着。\n\n“我们还没试过这个。”",
+    "explanation": "An emergent curriculum grows from questions children keep coming back to. When the children returned to the muddy line and asked about the drain again, Ms Carter made time for the question. When they asked about a second hole, she prepared a tray so they could try it. The cups show what happened over the same short time in this model. Recognising round holes gave her one clue about Sam’s learning. Spotting a triangle turned a different way was still to check.",
+    "explanationZh": "生成课程从孩子持续想弄明白的事出发。孩子回到泥印旁再问排水，周老师据此挪出时间。孩子问多一个孔怎样，她才准备双孔盘。这些发现来自同一小段时间里的模型试验。她仍在看小满怎么认识形状，模型上的“圆”是一条线索，换过方向的三角形要另看。"
   },
   {
     "id": "0113-teacher-noticing",
@@ -2100,89 +2164,111 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0113",
     "fieldTitle": "Teacher training without subject specialisation",
     "fieldTitleZh": "非学科专项教师培养",
-    "title": "The Little Ladder in the Margin",
-    "titleZh": "页边那架小梯子",
-    "summary": "Before an inspection, Teacher Lin nearly trims away a small repeated drawing in Rui’an’s workbook as untidy clutter. A ribbon-measuring moment turns those lines into a clue that needs further checking rather than an immediate conclusion.",
-    "summaryZh": "检查前，林老师差点把瑞安页边的小图当成杂乱裁掉；一次量丝带的现场，让那几道线从背景变成需要继续观察、而不是立刻下结论的线索。",
+    "title": "Don’t Cut Off the Little Ladder",
+    "titleZh": "别剪那架梯子",
+    "summary": "Ryan asks his teacher not to cut off a little ladder he drew. Listening to two answers reveals how he actually measures.",
+    "summaryZh": "瑞安请老师别剪页边那架小梯子。她听过两道题的理由，才知道他每次是怎么数长度的。",
     "storyParagraphs": [
-      "The district was coming on Friday to inspect students’ work, and Teacher Lin still had thirty-two exercise books on her desk. The display board along the wall was only half finished. After school, Rui’an stayed as usual to pass her tape and flatten labels. He always lined up the corners carefully, and he rarely left an exercise blank. Only the margins bothered her: there was often a tiny “ladder” drawn there, a few short lines with narrow spaces between them. Lin had already written “Keep the page tidy” twice. That afternoon, she set a paper knife against the edge of one of Rui’an’s pages while trimming samples for the display. The bell rang, and she slid the workbook back under the pile.",
-      "The next day, while they were setting up the display, Lin asked Rui’an to measure a strip of blue ribbon. “How long is it from here to here?” He aligned one end with zero, then touched the ruler marks one by one. “One, two, three, four, five. Five spaces.” Lin could see that the ribbon crossed only four intervals. She asked him to measure a shorter strip. This time he wrote “four,” which was correct, but on the corner of a scrap sheet he drew the same little ladder. Lin had already raised her red pen when she stopped. She remembered a number-line problem from two days earlier: Rui’an had given the correct answer there too, but she had noticed him quietly tapping each marked line.",
-      "At lunch, Rui’an came back to help with the display. Lin did not open his workbook. She left the two ribbons, a ruler, and several magnetic counters on the table. “Show me how you counted just now.” Rui’an began at the first ruler mark and tapped all the way to the end—five touches. Lin placed five counters on the marks, then moved them into the four spaces between them. She did not tell him which arrangement represented length. Rui’an looked back and forth several times, then said, “I know there are five marks here. I just don’t know why you say there are four spaces.”",
-      "Near the end of the afternoon math lesson, Lin drew five parallel chalk lines on the floor. She asked the class to walk from the first line to the last, then write down separately how many lines they could see and how many times they crossed a gap. Different combinations soon appeared. On his first try, Rui’an wrote “5, 5.” On the second, he bent down one finger each time he stepped across a gap. When he reached the final line, only four fingers were down. He did not correct his paper immediately. He simply walked it again. A student beside him wrote “5, 4” but still made frequent mistakes on ruler problems. Lin collected both slips and did not write a single class-wide “error cause” on the board.",
-      "Those ten minutes cost the display one finished panel. When the curriculum coordinator came to hurry her along, Lin only said she wanted to preserve some of the students’ original work. After school, she reopened several assignments on length and number lines, looking at margin marks, spoken counting, and answers together. Rui’an’s little ladder kept appearing alongside his habit of counting the ruler marks, but the other students did not show the same pattern in the same way. On a sticky note, Lin wrote three names. Beside them she wrote two questions rather than a conclusion: “When do they count lines? When do they count intervals?” and “Does it happen with a different representation?”",
-      "On Friday morning, Lin finished the display and mounted Rui’an’s original page without trimming the margin. Beside the little ladder, she added only a small date—the day they first walked the chalk lines. Before the district visitors arrived, she tucked two number lines and a short ruler behind Rui’an’s worksheet for the next math lesson. On the sticky note she added one more question: “If the representation changes, does he still count the lines?”"
+      "“Ms Reed, don’t cut off the ladder. I count with it.”",
+      "After school on Wednesday, Ryan was helping Ms Reed get the display board ready for Friday’s open day. She wanted the photocopies to line up neatly. Her scissors had just touched the edge of Ryan’s page when he pointed to the little ladder in the margin.",
+      "“Count what?” Ms Reed set the scissors down.",
+      "Ryan pointed to the picture of a blue ribbon stretching from 0 to 4 on a ruler. He tapped the mark at 0 and went on tapping until he reached 4.",
+      "“Five marks. Five centimetres.”",
+      "In the next picture, a shorter ribbon ran from 0 to 3. He’d written three centimetres. There was a tick beside it.",
+      "“What about this one? How did you know it was three centimetres?”",
+      "“Look, it says three at this end.” He tapped the end of the ribbon.",
+      "Ms Reed picked up her pen to circle the five. The tip came to rest next to the tick below.",
+      "“And the ladder?”",
+      "Ryan tapped the rungs from the bottom up. “That’s the five marks on the ruler. I didn’t want to miss one.”",
+      "While Ryan clipped up another piece of work, Ms Reed wrote down his words in her lesson notes. “Five marks.” “It says three at this end.” The next day’s worksheets were already printed, with more ruler pictures and boxes for the answers. She put the stack in the cupboard and found a roll of blue tape.",
+      "On Thursday, five strips of blue tape were spaced evenly across the classroom floor. They were labelled 0, 1, 2, 3 and 4. Ms Reed asked Ryan to walk from 0 to 4, moving one line at a time.",
+      "Ryan stood on 0 and stretched one foot forward. “I’ll count every step.”",
+      "He stepped to 1. “One.” Then to 2. “Two.” When he reached 4, he stopped.",
+      "“Four?” He looked back and counted the blue lines. There were five, including the one under his feet.",
+      "He walked back to the start and pointed to the space between 0 and 1. “I only said ‘one’ after I’d crossed that bit. When I stood on zero, I hadn’t gone anywhere yet.”",
+      "Back at his desk, Ms Reed handed him yesterday’s photocopy. Ryan drew four little arcs under the ruler, each joining two marks next to each other, and changed five centimetres to four.",
+      "Ms Reed drew another question card. The ruler began at 0. The ends of the ribbon lined up with 2 and 6. She slipped it into her notebook to ask Ryan to talk through his measuring next time.",
+      "At Friday’s open day, the photocopy was up on the board. Ms Reed had covered his name with a strip of paper. The sheet stuck out a little past the others. Ryan moved the clip up until he could see the last rung."
     ],
     "storyParagraphsZh": [
-      "周五区里要来看学生作业，林老师的桌上还摞着三十二本练习册，墙边的展板只铺了一半。放学后，瑞安照例留下来帮她递胶带、压直标签。他每次贴东西都要把边角对齐，练习册里的题也很少空着。只有页边总有一架小小的“梯子”：几道短线，中间夹着窄格。林老师以前写过两次“保持整洁”。那天她拿裁纸刀修展板样页，刀锋刚贴上瑞安那一页的边，铃声响了，她顺手把本子压回书堆。",
-      "第二天布展，林老师让瑞安量一条蓝丝带。“从这里到这里，多长？”瑞安把零刻度贴住一端，指尖沿尺子点过去：“一、二、三、四、五，五格。”林老师看见丝带其实只跨四个间隔，便让他再量一条短的。瑞安这次写下“四”，答案对了，却仍在废纸角画出同样的小梯子。林老师本来已经举起红笔，忽然停住。她想起前天一题数轴题也是正确答案，瑞安做题时却曾轻轻点过每一道刻线。",
-      "午休时，瑞安又来帮她整理展板。林老师没有把练习册摊在他面前，只把两条丝带、尺子和几枚磁扣留在桌上：“刚才你是怎么数的？再做一次给我看。”瑞安从起点那一道线开始，一路点到终点，正好五下。林老师把五枚磁扣先摆在刻度线上，又挪进四个间隔，没有告诉他哪一种才算“长度”。瑞安来回看了几次，最后说：“我知道这边有五个记号，可我不知道为什么你说是四格。”",
-      "下午数学课快结束时，林老师在地上画了五道平行粉笔线，请全班从第一道走到最后一道，并分别写下“看见几条线”和“跨了几次”。教室里很快出现不同的组合。瑞安第一遍写“5、5”；第二遍，他每跨一次就弯下一根手指，到最后一道只弯了四根。他没有立刻改纸，只又走了一遍。旁边一名学生写的是“5、4”，却在尺子题上仍常出错。林老师把两张纸都收了起来，没有在黑板上写一个统一的“错误原因”。",
-      "这十分钟让展板少完成了一块。教务主任来催时，林老师只说需要保留一些学生原来的痕迹。放学后，她重新翻了几本量长度和数轴的作业，把页边标记、口头数法和答案放在一起看。她发现瑞安的那架小梯子与他的点数动作反复一起出现，但其他孩子并不完全相同。她在便利贴上写了三个名字，旁边不是结论，而是两个问题：“什么时候数线？什么时候数间隔？”“换一种表示还会这样吗？”",
-      "周五早晨，林老师最后整理展板，把瑞安最初那一页完整贴了上去，没有裁掉页边。那架小梯子旁只多了一行很小的日期，是他们第一次在地上走粉笔线的那天。区里的老师进门前，她把下一次数学课要用的两张数轴和一把短尺夹在瑞安的作业后面，在便签上补了一句：“换一种表示，他还数线吗？”"
+      "“老师，别剪那架梯子。我数数要用它。”",
+      "周三放学后，瑞安帮林老师布置周五开放日的展板。林老师想把几张作业复印件裁得一样宽，剪刀刚碰到瑞安那张的页边，他就指了指上面的小梯子。",
+      "“数什么？”林老师把剪刀搁在桌上。",
+      "瑞安指着图里的蓝丝带。它从尺上的 0 拉到 4。他从 0 那道线点起，一直点到 4。",
+      "“五道。五厘米。”",
+      "下一道画的是一段从 0 到 3 的短丝带。他写了三厘米，旁边有个对勾。",
+      "“这一题呢？你是怎么知道是三厘米的？”",
+      "“你看，右边就是三。”他点了一下丝带末端。",
+      "林老师拿起笔，原本想圈出那个“五”。笔尖在下面的对勾旁停住了。",
+      "“那这架梯子呢？”",
+      "瑞安从梯子最下面的一横点到最上面。“就是尺上那五道线。我怕少数一条。”",
+      "瑞安去夹别的作业。林老师在备课纸上记了两句：“五道线。” “右边就是三。”第二天的练习单已经印好，还是看着一把尺填数字。她把那叠纸收进柜子，找出一卷蓝胶带。",
+      "周四上课，教室地上贴了五道等距的蓝线，标着 0、1、2、3、4。林老师请瑞安从 0 走到 4，每回只走到下一道线。",
+      "瑞安站在 0 上，往前探了探脚。“我每走一步数一下。”",
+      "他跨到 1，数“一”。到 2，数“二”。走到 4 时，他停了下来。",
+      "“四？”他回头数了数，连脚下的蓝线一起，一共五道。",
+      "他走回起点，指着 0 和 1 之间那一段空地。“我走过这里才数一。站在零上那会儿，我还没走呢。”",
+      "回到桌边，林老师递给他昨天那张复印件。瑞安在尺下画了四个小弧，一个弧连着相邻的两道线，又把“五厘米”改成“四厘米”。",
+      "林老师另画了一张题卡。卡上的尺从 0 起，丝带的两头对着 2 和 6。她把卡夹进备课本，打算下回让瑞安边量边说。",
+      "周五开放日，那张复印件夹在展板上。林老师用纸条盖住了名字。那张纸比旁边几张宽出一截。瑞安把夹子往上挪了一点，露出了梯子的最后一横。"
     ],
     "conceptName": "Teacher noticing",
     "conceptNameZh": "教师察觉",
     "explanationParagraphs": [
-      "Teacher noticing means selectively attending to classroom evidence, interpreting it through knowledge of the subject and learning, and deciding how to respond. It is more than general attentiveness, and it does not mean immediately correcting every error. The important task is to identify which details may reveal how a learner is approaching a problem, then use further interaction to test and refine that interpretation."
+      "Ryan counted the marks on the first question and read the number at the end on the second. Ms Reed had to hear how he got each answer. Professional noticing means paying attention to how a student works, using what you see and hear to make sense of their thinking, and deciding what to do next. Walking the floor ruler and correcting the first answer gave Ms Reed something new to go on. She saved the question from 2 to 6 to see how Ryan would measure it on his own."
     ],
     "explanationParagraphsZh": [
-      "教师察觉是有选择地关注课堂线索，结合学科与学习知识解释其意义，再决定合适回应。它不等于一般细心，也不是发现任何错误就立即全班纠正。关键在于辨认哪些细节揭示了学习者正在使用的思路，并用回应继续检验这一判断。"
+      "同一个孩子，第一题数刻线，第二题读末端，两次都得听他怎么想。教师察觉指教师留意学生的做法，用听见和看见的细节解释他的想法，再据此决定怎么教。走过地上的尺和改对原题，给了林老师一条新线索。她留下从 2 量到 6 的题，下次再看瑞安自己会怎么量。"
     ],
     "mode": "lens-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "教师察觉不是从一个细节直接跳到“学生真正怎么想”的结论。林老师先注意到页边图与答案之间反复出现的不一致，再通过学生现场的点数动作、不同表征和后续任务形成并修正暂时解释。她最后留下的是下一步要观察的问题，而不是一个全知式标签。",
-      "diagramTitle": "从课堂线索到可继续检验的专业判断",
+      "intro": "听学生解释自己怎么做，才能决定下一步要帮在哪里。",
+      "diagramTitle": "从梯子的五根横档看出孩子怎样量",
       "diagramSteps": [
-        "从大量课堂信息中注意到反复或不一致的细节",
-        "把该细节与具体任务和学生行动联系起来",
-        "形成暂时解释，但保留其他可能性",
-        "设计新的互动或情境收集更多证据",
-        "据新增证据调整注意方向与教学回应"
+        "停下来问这架梯子的用处",
+        "把两个答案和理由一起听",
+        "用地上的尺检验理解",
+        "回到原题说清怎么数",
+        "留下一个不同起点的新题"
       ],
       "diagramStepNotes": [
-        "页边小图原本只是众多背景信息之一，重复出现才使它获得进一步观察价值。",
-        "关键证据不是教师的直觉，而是瑞安实际怎样点尺子、怎样走粉笔线以及答案如何变化。",
-        "同一个错误答案可能由不同原因产生，同一个正确答案也可能掩盖不同思路，因此解释只能暂时成立。",
-        "后续任务既可能支持原判断，也可能暴露新的差异；教师不应只寻找证明自己猜测的证据。",
-        "察觉最终要影响回应：决定继续问什么、保留什么痕迹、下一次把注意放在哪里。"
+        "瑞安请老师别剪梯子，说他数数要用。",
+        "他一次数五道刻线，一次直接读末端的三。",
+        "走五道线之间的四段，每走到下一道才数一下。",
+        "瑞安画出四个小弧，改成四厘米。",
+        "下一张从 2 量到 6，看看他能否自己说明。"
       ],
       "mapping": [
-        "反复出现的小梯子 → 一个从背景中被选出来继续关注的线索。",
-        "正确答案也伴随同样画法 → 使“只要看对错就够了”变得不充分。",
-        "让瑞安现场点尺子 → 用学生行动检验页边图是否与其处理任务的方式有关。",
-        "不同学生在粉笔线任务中出现不同组合 → 提醒教师不要把一个观察扩展成全班统一诊断。",
-        "把数轴和短尺夹在瑞安作业后面，并留下“换一种表示，他还数线吗？” → 把暂时解释转化为下一次可以继续核查的具体观察任务。"
+        "把两个答案和理由一起听 → 他一次数五道刻线，一次直接读末端的三。",
+        "回到原题说清怎么数 → 瑞安画出四个小弧，改成四厘米。"
       ],
-      "boundary": "教师察觉受教师知识、经验和注意选择影响，不是对学生思维的直接读取。同一行为可能来自语言、任务理解、表征习惯或其他因素。高质量察觉需要把判断建立在可观察证据上，并允许后续证据推翻或修正先前解释。",
-      "reflection": "如果林老师已经把“数线”当成最终结论，而不是准备换一种表示继续核查，她最可能错过什么？"
+      "boundary": "一次改对给了老师线索，换起点能检验这个判断。原来答对的那道，也不一定用的是老师以为的办法。",
+      "reflection": "学生总能读出从零起的长度。从 3 到 8 时，你会问什么来听出他的办法？"
     },
     "module": {
-      "intro": "Teacher noticing does not mean moving directly from one detail to a claim about what a student “really thinks.” Lin first notices a recurring inconsistency between the margin drawing and Rui’an’s answers, then uses his counting actions, different representations, and follow-up tasks to form and revise a tentative interpretation. She ends with a concrete next check rather than an all-knowing label.",
-      "diagramTitle": "From a classroom clue to a professional judgment that can still be tested",
+      "intro": "Hearing a student explain their method can show where to help next.",
+      "diagramTitle": "Five rungs reveal how a child measures",
       "diagramSteps": [
-        "Notice a recurring or inconsistent detail among many classroom events",
-        "Connect the detail to a specific task and the learner’s observable actions",
-        "Form a tentative interpretation while keeping other possibilities open",
-        "Use a new interaction or representation to gather more evidence",
-        "Adjust attention and teaching response in light of the new evidence"
+        "Ask what the ladder is for",
+        "Listen to the reasons behind two answers",
+        "Try the idea on a floor number line",
+        "Return to the task and show what is counted",
+        "Save a task with a different starting point"
       ],
       "diagramStepNotes": [
-        "The margin drawing begins as one small piece of background information. Its repetition is what makes it worth following.",
-        "The critical evidence is not the teacher’s intuition, but what Rui’an actually does with the ruler, the chalk lines, and his answers.",
-        "The same wrong answer can arise from different causes, and the same correct answer can hide different reasoning, so any interpretation must remain provisional.",
-        "Follow-up tasks can support an initial interpretation or reveal important differences. The teacher should not design them only to confirm a first guess.",
-        "Noticing matters because it changes what the teacher does next: what to ask, what traces to preserve, and what to look for in the next task."
+        "Ryan asks the teacher to leave the drawing because he counts with it.",
+        "He counts five marks in one task and reads the endpoint in the other.",
+        "He takes four steps between five marks and counts only when he reaches the next one.",
+        "Ryan draws four arcs and changes the answer to four centimetres.",
+        "The next ribbon runs from 2 to 6. The teacher will ask him to explain his way of measuring."
       ],
       "mapping": [
-        "The repeated little ladder in the margin → a detail selected from the background for further attention.",
-        "The same drawing beside both correct and incorrect answers → evidence that simple right/wrong marking is not enough.",
-        "Asking Rui’an to show how he counts on the ruler → using observable action to test whether the drawing is related to how he handles the task.",
-        "Different answer patterns in the chalk-line activity → a reminder not to turn one observation into a single diagnosis for the whole class.",
-        "Tucking a number line and ruler behind Rui’an’s work and writing “If the representation changes, does he still count the lines?” → turning a tentative interpretation into a concrete next observation."
+        "Listen to the reasons behind two answers → He counts five marks in one task and reads the endpoint in the other.",
+        "Return to the task and show what is counted → Ryan draws four arcs and changes the answer to four centimetres."
       ],
-      "boundary": "Teacher noticing is shaped by teachers’ knowledge, experience, and attention; it is not direct access to a student’s mind. The same behavior can reflect language, task interpretation, representational habits, or other factors. High-quality noticing therefore rests on observable evidence and remains open to revision when later evidence points elsewhere.",
-      "reflection": "If Lin had already treated “counting the lines” as the final diagnosis, what might she miss by not testing the same idea with a different representation?"
+      "boundary": "A corrected answer gives the teacher a clue. A shifted starting point can test it. An earlier correct answer may have come from a different method.",
+      "reflection": "A student measures correctly when a ribbon starts at zero. What would you ask when it runs from 3 to 8?"
     },
     "referencesZh": [
       {
@@ -2219,10 +2305,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The district was coming on Friday to inspect students’ work, and Teacher Lin still had thirty-two exercise books on her desk. The display board along the wall was only half finished. After school, Rui’an stayed as usual to pass her tape and flatten labels. He always lined up the corners carefully, and he rarely left an exercise blank. Only the margins bothered her: there was often a tiny “ladder” drawn there, a few short lines with narrow spaces between them. Lin had already written “Keep the page tidy” twice. That afternoon, she set a paper knife against the edge of one of Rui’an’s pages while trimming samples for the display. The bell rang, and she slid the workbook back under the pile.\n\nThe next day, while they were setting up the display, Lin asked Rui’an to measure a strip of blue ribbon. “How long is it from here to here?” He aligned one end with zero, then touched the ruler marks one by one. “One, two, three, four, five. Five spaces.” Lin could see that the ribbon crossed only four intervals. She asked him to measure a shorter strip. This time he wrote “four,” which was correct, but on the corner of a scrap sheet he drew the same little ladder. Lin had already raised her red pen when she stopped. She remembered a number-line problem from two days earlier: Rui’an had given the correct answer there too, but she had noticed him quietly tapping each marked line.\n\nAt lunch, Rui’an came back to help with the display. Lin did not open his workbook. She left the two ribbons, a ruler, and several magnetic counters on the table. “Show me how you counted just now.” Rui’an began at the first ruler mark and tapped all the way to the end—five touches. Lin placed five counters on the marks, then moved them into the four spaces between them. She did not tell him which arrangement represented length. Rui’an looked back and forth several times, then said, “I know there are five marks here. I just don’t know why you say there are four spaces.”\n\nNear the end of the afternoon math lesson, Lin drew five parallel chalk lines on the floor. She asked the class to walk from the first line to the last, then write down separately how many lines they could see and how many times they crossed a gap. Different combinations soon appeared. On his first try, Rui’an wrote “5, 5.” On the second, he bent down one finger each time he stepped across a gap. When he reached the final line, only four fingers were down. He did not correct his paper immediately. He simply walked it again. A student beside him wrote “5, 4” but still made frequent mistakes on ruler problems. Lin collected both slips and did not write a single class-wide “error cause” on the board.\n\nThose ten minutes cost the display one finished panel. When the curriculum coordinator came to hurry her along, Lin only said she wanted to preserve some of the students’ original work. After school, she reopened several assignments on length and number lines, looking at margin marks, spoken counting, and answers together. Rui’an’s little ladder kept appearing alongside his habit of counting the ruler marks, but the other students did not show the same pattern in the same way. On a sticky note, Lin wrote three names. Beside them she wrote two questions rather than a conclusion: “When do they count lines? When do they count intervals?” and “Does it happen with a different representation?”\n\nOn Friday morning, Lin finished the display and mounted Rui’an’s original page without trimming the margin. Beside the little ladder, she added only a small date—the day they first walked the chalk lines. Before the district visitors arrived, she tucked two number lines and a short ruler behind Rui’an’s worksheet for the next math lesson. On the sticky note she added one more question: “If the representation changes, does he still count the lines?”",
-    "storyBodyZh": "周五区里要来看学生作业，林老师的桌上还摞着三十二本练习册，墙边的展板只铺了一半。放学后，瑞安照例留下来帮她递胶带、压直标签。他每次贴东西都要把边角对齐，练习册里的题也很少空着。只有页边总有一架小小的“梯子”：几道短线，中间夹着窄格。林老师以前写过两次“保持整洁”。那天她拿裁纸刀修展板样页，刀锋刚贴上瑞安那一页的边，铃声响了，她顺手把本子压回书堆。\n\n第二天布展，林老师让瑞安量一条蓝丝带。“从这里到这里，多长？”瑞安把零刻度贴住一端，指尖沿尺子点过去：“一、二、三、四、五，五格。”林老师看见丝带其实只跨四个间隔，便让他再量一条短的。瑞安这次写下“四”，答案对了，却仍在废纸角画出同样的小梯子。林老师本来已经举起红笔，忽然停住。她想起前天一题数轴题也是正确答案，瑞安做题时却曾轻轻点过每一道刻线。\n\n午休时，瑞安又来帮她整理展板。林老师没有把练习册摊在他面前，只把两条丝带、尺子和几枚磁扣留在桌上：“刚才你是怎么数的？再做一次给我看。”瑞安从起点那一道线开始，一路点到终点，正好五下。林老师把五枚磁扣先摆在刻度线上，又挪进四个间隔，没有告诉他哪一种才算“长度”。瑞安来回看了几次，最后说：“我知道这边有五个记号，可我不知道为什么你说是四格。”\n\n下午数学课快结束时，林老师在地上画了五道平行粉笔线，请全班从第一道走到最后一道，并分别写下“看见几条线”和“跨了几次”。教室里很快出现不同的组合。瑞安第一遍写“5、5”；第二遍，他每跨一次就弯下一根手指，到最后一道只弯了四根。他没有立刻改纸，只又走了一遍。旁边一名学生写的是“5、4”，却在尺子题上仍常出错。林老师把两张纸都收了起来，没有在黑板上写一个统一的“错误原因”。\n\n这十分钟让展板少完成了一块。教务主任来催时，林老师只说需要保留一些学生原来的痕迹。放学后，她重新翻了几本量长度和数轴的作业，把页边标记、口头数法和答案放在一起看。她发现瑞安的那架小梯子与他的点数动作反复一起出现，但其他孩子并不完全相同。她在便利贴上写了三个名字，旁边不是结论，而是两个问题：“什么时候数线？什么时候数间隔？”“换一种表示还会这样吗？”\n\n周五早晨，林老师最后整理展板，把瑞安最初那一页完整贴了上去，没有裁掉页边。那架小梯子旁只多了一行很小的日期，是他们第一次在地上走粉笔线的那天。区里的老师进门前，她把下一次数学课要用的两张数轴和一把短尺夹在瑞安的作业后面，在便签上补了一句：“换一种表示，他还数线吗？”",
-    "explanation": "Teacher noticing means selectively attending to classroom evidence, interpreting it through knowledge of the subject and learning, and deciding how to respond. It is more than general attentiveness, and it does not mean immediately correcting every error. The important task is to identify which details may reveal how a learner is approaching a problem, then use further interaction to test and refine that interpretation.",
-    "explanationZh": "教师察觉是有选择地关注课堂线索，结合学科与学习知识解释其意义，再决定合适回应。它不等于一般细心，也不是发现任何错误就立即全班纠正。关键在于辨认哪些细节揭示了学习者正在使用的思路，并用回应继续检验这一判断。"
+    "storyBody": "“Ms Reed, don’t cut off the ladder. I count with it.”\n\nAfter school on Wednesday, Ryan was helping Ms Reed get the display board ready for Friday’s open day. She wanted the photocopies to line up neatly. Her scissors had just touched the edge of Ryan’s page when he pointed to the little ladder in the margin.\n\n“Count what?” Ms Reed set the scissors down.\n\nRyan pointed to the picture of a blue ribbon stretching from 0 to 4 on a ruler. He tapped the mark at 0 and went on tapping until he reached 4.\n\n“Five marks. Five centimetres.”\n\nIn the next picture, a shorter ribbon ran from 0 to 3. He’d written three centimetres. There was a tick beside it.\n\n“What about this one? How did you know it was three centimetres?”\n\n“Look, it says three at this end.” He tapped the end of the ribbon.\n\nMs Reed picked up her pen to circle the five. The tip came to rest next to the tick below.\n\n“And the ladder?”\n\nRyan tapped the rungs from the bottom up. “That’s the five marks on the ruler. I didn’t want to miss one.”\n\nWhile Ryan clipped up another piece of work, Ms Reed wrote down his words in her lesson notes. “Five marks.” “It says three at this end.” The next day’s worksheets were already printed, with more ruler pictures and boxes for the answers. She put the stack in the cupboard and found a roll of blue tape.\n\nOn Thursday, five strips of blue tape were spaced evenly across the classroom floor. They were labelled 0, 1, 2, 3 and 4. Ms Reed asked Ryan to walk from 0 to 4, moving one line at a time.\n\nRyan stood on 0 and stretched one foot forward. “I’ll count every step.”\n\nHe stepped to 1. “One.” Then to 2. “Two.” When he reached 4, he stopped.\n\n“Four?” He looked back and counted the blue lines. There were five, including the one under his feet.\n\nHe walked back to the start and pointed to the space between 0 and 1. “I only said ‘one’ after I’d crossed that bit. When I stood on zero, I hadn’t gone anywhere yet.”\n\nBack at his desk, Ms Reed handed him yesterday’s photocopy. Ryan drew four little arcs under the ruler, each joining two marks next to each other, and changed five centimetres to four.\n\nMs Reed drew another question card. The ruler began at 0. The ends of the ribbon lined up with 2 and 6. She slipped it into her notebook to ask Ryan to talk through his measuring next time.\n\nAt Friday’s open day, the photocopy was up on the board. Ms Reed had covered his name with a strip of paper. The sheet stuck out a little past the others. Ryan moved the clip up until he could see the last rung.",
+    "storyBodyZh": "“老师，别剪那架梯子。我数数要用它。”\n\n周三放学后，瑞安帮林老师布置周五开放日的展板。林老师想把几张作业复印件裁得一样宽，剪刀刚碰到瑞安那张的页边，他就指了指上面的小梯子。\n\n“数什么？”林老师把剪刀搁在桌上。\n\n瑞安指着图里的蓝丝带。它从尺上的 0 拉到 4。他从 0 那道线点起，一直点到 4。\n\n“五道。五厘米。”\n\n下一道画的是一段从 0 到 3 的短丝带。他写了三厘米，旁边有个对勾。\n\n“这一题呢？你是怎么知道是三厘米的？”\n\n“你看，右边就是三。”他点了一下丝带末端。\n\n林老师拿起笔，原本想圈出那个“五”。笔尖在下面的对勾旁停住了。\n\n“那这架梯子呢？”\n\n瑞安从梯子最下面的一横点到最上面。“就是尺上那五道线。我怕少数一条。”\n\n瑞安去夹别的作业。林老师在备课纸上记了两句：“五道线。” “右边就是三。”第二天的练习单已经印好，还是看着一把尺填数字。她把那叠纸收进柜子，找出一卷蓝胶带。\n\n周四上课，教室地上贴了五道等距的蓝线，标着 0、1、2、3、4。林老师请瑞安从 0 走到 4，每回只走到下一道线。\n\n瑞安站在 0 上，往前探了探脚。“我每走一步数一下。”\n\n他跨到 1，数“一”。到 2，数“二”。走到 4 时，他停了下来。\n\n“四？”他回头数了数，连脚下的蓝线一起，一共五道。\n\n他走回起点，指着 0 和 1 之间那一段空地。“我走过这里才数一。站在零上那会儿，我还没走呢。”\n\n回到桌边，林老师递给他昨天那张复印件。瑞安在尺下画了四个小弧，一个弧连着相邻的两道线，又把“五厘米”改成“四厘米”。\n\n林老师另画了一张题卡。卡上的尺从 0 起，丝带的两头对着 2 和 6。她把卡夹进备课本，打算下回让瑞安边量边说。\n\n周五开放日，那张复印件夹在展板上。林老师用纸条盖住了名字。那张纸比旁边几张宽出一截。瑞安把夹子往上挪了一点，露出了梯子的最后一横。",
+    "explanation": "Ryan counted the marks on the first question and read the number at the end on the second. Ms Reed had to hear how he got each answer. Professional noticing means paying attention to how a student works, using what you see and hear to make sense of their thinking, and deciding what to do next. Walking the floor ruler and correcting the first answer gave Ms Reed something new to go on. She saved the question from 2 to 6 to see how Ryan would measure it on his own.",
+    "explanationZh": "同一个孩子，第一题数刻线，第二题读末端，两次都得听他怎么想。教师察觉指教师留意学生的做法，用听见和看见的细节解释他的想法，再据此决定怎么教。走过地上的尺和改对原题，给了林老师一条新线索。她留下从 2 量到 6 的题，下次再看瑞安自己会怎么量。"
   },
   {
     "id": "0113-inclusive-pedagogy",
@@ -2233,89 +2319,115 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "非学科专项教师培养",
     "title": "After the Map Came Down from the Wall",
     "titleZh": "地图从墙上下来以后",
-    "summary": "Teacher Gu has thoughtfully provided three separate support tables, but the students’ judgments rarely enter the class’s shared route-planning task. The real change comes not from adding more tools, but from redesigning the common task so they can participate, influence the outcome, and still receive the individual support they need.",
-    "summaryZh": "顾老师原本用三张小桌认真提供帮助，却让三名学生的判断很少进入全班路线任务；真正的变化不是多添了几种工具，而是共同任务被重新设计后，他们能够参与、影响结果，同时继续获得需要的个别支持。",
+    "summary": "Two children have maps and still cannot plan a step-free route together. Then the big map comes down from the wall.",
+    "summaryZh": "两个孩子手里都有校园图，却没法一起选一条无台阶路线。直到那张大图从墙上下来。",
     "storyParagraphs": [
-      "At the school open day the following Wednesday, the whole class would take turns guiding younger pupils along a “new student campus route.” Teacher Gu hung the most detailed map on the front wall and practiced the route around it every day. A-Ting liked finding routes with fewer detours, but he could not read the small print on the wall map, so a raised-line map sat on a table by the window. Mia learned place names quickly but was still learning the local language, so a set of audio labels with icons was kept by the door. Zhou Ke liked rearranging routes, but his hands tired after writing for long periods, so movable arrows were placed at the back. The main lesson moved along smoothly, and the three students went to their separate tables when they needed them.",
-      "After several days, each of the three tables had accumulated information that the main lesson did not contain. A-Ting had traced two flights of steps and one ramp that were not clearly marked on the wall map. Mia could distinguish “East Gate” from “East Entrance” using the icons and recordings. Zhou Ke had arranged a sequence of arrows for several turns that were easy to confuse. During the first full-class rehearsal, the main group chose the shortest-looking route, but it included two flights of steps and treated a similar-looking sign as the library entrance. Gu checked the three separate tables and then corrected the wall map herself. The route was fixed, but the three students still had not taken part in the class discussion.",
-      "Two days before the open day, the school confirmed that every pair of students would need to guide a small group of younger pupils through the whole route. Gu did not give the three students easier roles. Instead, she took the wall map down and spread it across three low tables pushed together. Raised routes, text and icons, audio labels, and movable arrows all became part of the same task. The first trial quickly exposed new problems: an audio button covered a turn, dense raised lines made the text hard to find, the arrows covered icons when moved, and Zhou Ke still could not reach the far corner.",
-      "The children revised the map twice in response to what happened during the trial. They divided the large map into four panels that could be rotated, moved the audio buttons to the edges, used one consistent set of symbols for steps and ramps, and placed frequently used arrows where they could be reached from every side. During the second trial, A-Ting found an unmarked flight of steps, and his partner abandoned the previously preferred shortest route because of it. After Mia confirmed two easily confused entrances, another group rerecorded its guiding prompt. Zhou Ke’s reordered turn sequence was then used directly by the next group. The three students’ judgments were beginning to change other people’s choices.",
-      "On the open day, every group faced the same route-guiding task. No one created an “easy route” for A-Ting, Mia, or Zhou Ke. The ways of entering and expressing the task, however, did not have to be identical. Some students read the text, some checked icons first, some traced the raised lines to confirm a turn, and some moved arrows before explaining the next stop. A-Ting still needed a reminder to stand nearer the map when the room was crowded. Mia still took out her personal word cards when she met an unfamiliar word. Zhou Ke wrote less during his turn and explained orally instead. Individual support remained, but it no longer removed them from the common task.",
-      "The next morning, Gu did not return the three low tables to their old positions. She placed the raised-line tape, shared audio buttons, and arrow box on the class materials cart. Mia’s personal word cards went back into her own folder, and the reduced-writing option Zhou Ke used remained available. Several children fitted the four map panels together again to plan a new route to the gym. A-Ting rotated one panel and asked his partner, “This time, do we want the shortest route, or the one with fewer steps?” The student beside him set out both kinds of arrows and compared the options with him."
+      "“This way. It’s the quickest.”",
+      "Sophie stuck a few red arrows on the school map on the wall. Alex stopped his wheelchair beside her and looked up.",
+      "“Which way?”",
+      "“Through the courtyard. Straight across.”",
+      "Alex found the school gate on the little raised-line map on his lap and traced the path towards the courtyard. His fingers came to a few short ridges. “I’ve got steps here. Is that where you’re pointing?”",
+      "For Friday’s open day, the pair had to take a younger child from the gate to the library without using any steps. Sophie came over to see where Alex was pointing, then went back to the wall to find the same spot.",
+      "“Can you show me your route?” Alex asked. He couldn’t reach the arrows, so Sophie turned back to the wall and pointed to the same spot again.",
+      "Ms Green took down the large map and spread it out on a low table. Alex pulled up to the edge of the table and Sophie slid the map closer. Another pair pulled up a chair to try their route next.",
+      "Thin cord marked the paths on the large map. The class had added other markers the week before, after walking the grounds. A few raised bars meant steps. A piece of foam with diagonal ridges meant a ramp. Alex put his own map down beside it and traced the path from the school gate to the courtyard. Both maps showed steps at the same corner.",
+      "Sophie set out a few blue arrows along the other route to show the way round the flowerbed. Alex ran his hand along the large map and stopped at one of the arrows.",
+      "“Where’s the ramp?”",
+      "Sophie lifted the arrow. A piece of ridged foam lay underneath.",
+      "“Can we put it a bit to the side?” Alex asked. “I want to follow the route all the way to the door.”",
+      "Sophie moved the arrow and shifted the others aside too. Alex started at the gate again. He found the steps in the courtyard, then followed the other path round the flowerbed to the ramp. Sophie bent over to see where he was pointing.",
+      "“The courtyard’s easy to remember, but we’d have to come back once we hit the steps.” Sophie drew both routes on a small card. She tapped the turn by the flowerbed. “Shall we go this way? One extra turn. We can show him where it is.”",
+      "Alex nodded. He found the side door at the top of the ramp on his own map. Sophie drew the door on the card. They left both sets of arrows on the table for the next pair.",
+      "On Thursday, they took a few minutes to try the route. Alex went up the ramp and through the side door. Sophie asked the librarian whether that door would be open when they came with their visitor the next morning. When the librarian said yes, Sophie put a tick beside the door on the card.",
+      "On Friday, the younger child spotted the library across the courtyard. “We can already see it. Why are we turning?”",
+      "“Look, there are steps if we go straight.” Sophie showed him both routes on the card. “We’re going in through another door.”",
+      "“It’s behind the flowerbed.” Alex pointed to the fork ahead. “Come on, I’ll show you.”",
+      "Sophie put the card away and followed them. At the top of the ramp, the side door was open.",
+      "“Is that the one on the card?” the child asked.",
+      "“That’s it.” Alex made room for him to go in first."
     ],
     "storyParagraphsZh": [
-      "下周三学校开放日，全班要轮流带低年级孩子走一遍“新生校园路线”。顾老师把最完整的地图挂在前墙，每天围着它练路线。阿庭喜欢找少绕弯的路，可墙图小字看不清，于是窗边放了一张凸线地图；米娅记地点名称很快，但还在学本地语言，门旁有带图标的语音标签；周可爱重新排列路线，写久了手容易累，后排便放着可移动的箭头。主课推进得很顺，三个人需要时去各自的小桌。",
-      "练了几天，三张小桌上各自积出了主课没有的东西。阿庭摸出了墙图上没标清的两段台阶和一条斜坡；米娅能靠图标和录音分清“东门”和“东侧入口”；周可把几个易弄反的转弯排成一串箭头。第一次全班彩排时，主桌选的最短路线经过两段台阶，还把相似门牌当成图书馆入口。顾老师去三张小桌核对，再回来替墙图改正。路线修好了，可三个人仍没参加全班讨论。",
-      "开放日前两天，学校确认每两名学生都要能带一小组低年级孩子走完全程。顾老师没有给三个人另派简单岗位，而是把墙图取下来，铺到三张低桌拼成的大桌上，把凸起路线、文字和图标、语音标签、可移动箭头都放进同一个任务。第一轮试走很快暴露问题：按钮压住转弯，凸线太密时文字难找，箭头又盖住图标，最远一角周可仍够不到。",
-      "孩子们按试走中遇到的问题改了两轮。大图拆成四块可转动的板，语音按钮移到边缘，台阶和斜坡改用同一套符号，常用箭头放到各侧都够得到的位置。第二次试走时，阿庭查出一处漏标台阶，同组同学据此放弃原本最短的路线；米娅确认两个易混入口后，另一组重录了带路提示；周可排好的转弯顺序，被下一组直接拿去试。三个人的判断开始改变别人的选择。",
-      "开放日当天，所有小组面对同一个带路任务，没有人为三个人另做“简单路线”。进入和表达的方法却不必相同：有人读文字，有人看图标，有人沿凸线确认转弯，也有人移动箭头再解释下一站。阿庭在人多时仍需要老师提醒站到地图近侧；米娅遇到生词仍拿出个人词卡；周可那一轮少写记录，改用口头说明。个别支持继续存在，但不再把他们移出共同任务。",
-      "第二天早晨，顾老师没有把三张低桌搬回原处。她把凸线贴带、公共语音按钮和箭头盒放进全班材料车；米娅的个人词卡仍回到自己的文件夹，周可少写时用的记录方式也继续保留。几个孩子把四块地图重新拼起来，准备画一条去体育馆的新路线。阿庭把其中一块转了个方向，问同组的人：“这次要最短的，还是少台阶的？”旁边的同学把两种箭头都摆出来，和他一起比较。"
+      "“从这儿走，最近。”",
+      "小禾把几枚红箭头贴到墙上的校园图上。阿庭把轮椅停在她身旁，抬起头。",
+      "“你说的这儿，是哪儿？”",
+      "“中院。就从院子里穿过去。”",
+      "阿庭低头，在膝上的凸线小图上摸到校门，再往中院摸。那里有几道短短的凸条。“我这儿摸到台阶。你指的也是这儿吗？”",
+      "周五开放日，他们俩要带一个低年级孩子从校门到图书馆，全程不走台阶。小禾凑到阿庭膝上的小图前看了一眼，又转回墙边找那一段。",
+      "“你指给我看你那条。”阿庭说。他够不到墙上的箭头，小禾只好转身，再指了一遍墙上的同一处。",
+      "顾老师把大图取下来，铺到一张矮桌上。阿庭把轮椅靠到桌沿，小禾把地图往他们这头拉了拉。后面一对同学也搬了把凳子来，等着用这张图。",
+      "大图上的路也用细绳贴了出来。上周全班练着认路，回来在图上做过记号。几根凸条是台阶，一块带斜纹的泡棉是坡道。阿庭把小图放到大图旁，从校门一路摸到中院。两张图的台阶都在同一个转角。",
+      "小禾沿着另一条路摆了几枚蓝箭头，标出绕花圃的方向。阿庭的手顺着大图摸过去，停在一枚箭头上。",
+      "“坡道呢？”",
+      "小禾掀起箭头，底下露出带斜纹的泡棉。",
+      "“放旁边一点行吗？”阿庭说，“我想从头摸到门口。”",
+      "小禾把那枚箭头挪开，又照样挪了其他几枚。阿庭从校门重新摸过去，摸到中院的台阶，再顺着花圃外的路摸到坡道。小禾俯下身，跟着他的手看。",
+      "“中院好记，可走到台阶还得回来。”小禾在一张小卡上画了两条路。她拿笔点点花圃旁的转弯处：“走这边？多一个弯，就在这儿给他指一下。”",
+      "阿庭点点头，沿着小图找到坡道通往的侧门。小禾把那扇门也画进卡里。两色箭头留在桌上，下一对同学接着用。",
+      "周四，两人抽空到现场走了一遍。阿庭沿着坡道到了侧门，过了门槛。小禾问图书管理员，明早带人来时这扇门开不开。听到说开，她才在卡上画的门边打了个勾。",
+      "周五，低年级孩子一眼看见中院对面的图书馆。“已经看见了，怎么还要拐弯？”",
+      "“你看，直走会碰见台阶。”小禾给他看小卡上的两条路，“我们要从另一扇门进去。”",
+      "“那扇门在花圃后面。”阿庭指着前面的岔口，“走，我带你找。”",
+      "小禾把卡收起来，跟上他们。到了坡道顶上，侧门开着。",
+      "“就是卡上画的那扇？”孩子问。",
+      "“对。”阿庭往旁边让了让，让孩子先进去。"
     ],
     "conceptName": "Inclusive pedagogy",
     "conceptNameZh": "全纳教学法",
     "explanationParagraphs": [
-      "Inclusive pedagogy treats learner difference as an ordinary reality that classrooms should anticipate. A central principle is not to create a lighter or separate version of learning for a small number of students by default, but to extend the learning opportunities ordinarily available to everyone so that more learners can access information, participate in shared activity, and express understanding while meaningful challenge is retained.",
-      "This does not deny the value of individual support. One-to-one assistance, assistive technology, or specialist support should still be provided when genuinely needed. The difference is that teachers continually examine whether the classroom itself is creating unnecessary barriers and, where possible, bring support into the common design rather than allowing “receiving support” to automatically mean “leaving shared learning.”"
+      "Both children had maps, yet at first they couldn’t choose a route together. Once the map came down and the arrows stopped covering the ramp marker, they could compare the same routes. Inclusive pedagogy builds more ways to take part into the work the whole class already does, so students can help make and explain decisions. A personal map or other individual support can stay available when it helps."
     ],
     "explanationParagraphsZh": [
-      "全纳教学法把学习者差异视为普通课堂需要预期的现实。其重要原则不是先为少数学生另做一套较轻或分离的学习，而是扩展通常向所有人提供的学习机会，让更多学习者能够进入信息、参与共同活动并表达理解，同时保留有意义的学习挑战。",
-      "这并不否认个别支持的价值。真正需要一对一帮助、辅助技术或专门支持时仍应提供。区别在于，教师会持续检查课堂本身是否制造了不必要的障碍，并尽量让支持进入共同设计，而不是让“获得支持”自动等于“离开共同学习”。"
+      "两个人手里都有图，起初却没法一起选路。地图到了桌上，箭头从坡道记号上挪开，两个人才能拿同一条路一起商量。全纳教学法把更多参与方式放进全班平时做的任务里，让学生都能参与判断和解释。个人的小图或其他有用的帮助仍可按需保留。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "故事中的转折不是老师突然更善良，也不是把更多辅助工具堆到一张桌上。关键是共同任务的设计发生变化：原本在旁边接受帮助的学生开始留在同一个高要求任务中，他们获得的信息和判断能够直接改变同伴的路线选择，同时需要的个别支持仍被保留。",
-      "diagramTitle": "全纳教学如何改变共同任务中的参与与贡献",
+      "intro": "改共用材料的摆放和标记，可以让更多人参与同一个判断。",
+      "diagramTitle": "把路线选择变成两个人都能做的事",
       "diagramSteps": [
-        "识别谁虽然得到帮助，却仍难以进入共同任务",
-        "检查共同课堂默认的信息、操作和表达方式",
-        "把更多进入与表达路径纳入共同任务设计",
-        "让学习者的参与能够真实影响共同成果",
-        "保留仍然必要的个别支持并继续调整"
+        "同一任务出现参与阻碍",
+        "把全班共用的材料摆到够得到的位置",
+        "让标记别盖住别人的线索",
+        "一起选路再走一遍",
+        "两人都能解释实际选择"
       ],
       "diagramStepNotes": [
-        "最初三张小桌确实提供了有用支持，问题不是“帮助本身不好”，而是支持长期与共同任务分离。",
-        "把工具集中到一起只是开始；第一轮共同地图仍然难用，说明设备数量本身不是核心机制。",
-        "地图经过实际参与者两轮修改后，更多学生能够处理同一个路线判断，而不是领取简化任务。",
-        "阿庭、米娅和周可的判断开始改变其他组的路线、提示和顺序，参与因此具有实际后果。",
-        "个人词卡、位置提醒和减少书写继续存在，全纳设计并不要求取消个别支持。"
+        "阿庭够不到墙上的地图，小禾指的地方也无法直接对应到膝上的小图。",
+        "顾老师把大图放到矮桌上，两人可以一起指和摸。",
+        "蓝箭头移到路旁，下面的斜纹坡道可以连续摸到。",
+        "他们绕花圃走坡道，试过门槛，并确认侧门会开。",
+        "开放日，小禾给来访孩子看两条路，阿庭带他到侧门。"
       ],
       "mapping": [
-        "三张分开的帮助桌 → 支持存在，但信息和参与被部分留在共同任务之外。",
-        "把材料放到共同地图后的第一次失败 → 说明增加设备并不会自动产生全纳参与。",
-        "孩子们依据试走问题共同重做地图 → 课堂设计根据真实参与障碍发生改变。",
-        "三人的判断直接改变其他组路线 → 贡献进入共同成果，而不只是被允许在场。",
-        "个人词卡、位置提醒和少写记录继续保留 → 共同设计与个别支持可以同时存在。"
+        "把全班共用的材料摆到够得到的位置 → 顾老师把大图放到矮桌上，两人可以一起指和摸。",
+        "一起选路再走一遍 → 他们绕花圃走坡道，试过门槛，并确认侧门会开。"
       ],
-      "boundary": "全纳教学不要求所有学习者使用完全相同的材料、节奏或支持，也不意味着任何个别教学都应取消。有些需要仍可能依赖专门技术、专业人员或一对一支持。核心是避免把分离当成默认答案，并在共同课堂中尽可能扩大有意义的参与、贡献和表达机会。",
-      "reflection": "为什么把三张小桌的工具搬到一起还不够，而三名学生的判断开始改变其他组的路线之后，故事才真正发生转折？"
+      "boundary": "共用地图增加一起参与的机会，个人小图仍可保留。一次试走只说明这条路当时可用，换时间或需要不同辅助时还要核验。",
+      "reflection": "小组要比较一张大家都用的图。有人够不着，另一人看不清标记，你会先动哪部分材料？"
     },
     "module": {
-      "intro": "The turning point in the story is not that the teacher suddenly becomes kinder, nor that more assistive tools are placed on one table. The design of the common task changes: students who had previously received support at the side remain within the same demanding task, and the information and judgments they contribute directly change their classmates’ route decisions, while the individual support they still need remains available.",
-      "diagramTitle": "How inclusive pedagogy changes participation and contribution within a common task",
+      "intro": "Changing the placement and markings of shared materials can help more people take part in the same decision.",
+      "diagramTitle": "Make route planning a task both students can share",
       "diagramSteps": [
-        "Identify who receives support but still struggles to enter the common task",
-        "Examine the information, actions, and forms of expression assumed by the shared classroom task",
-        "Build more ways of accessing and expressing the task into the common design",
-        "Ensure that learners’ participation can genuinely influence the shared outcome",
-        "Retain necessary individual support and continue adjusting"
+        "Spot who cannot use the shared materials",
+        "Move the shared resource within reach",
+        "Keep one kind of marker from hiding another",
+        "Choose a route together and walk it",
+        "Let both students explain the route"
       ],
       "diagramStepNotes": [
-        "The three original support tables do provide useful help. The problem is not that “support is bad,” but that the support remains separated from the common task.",
-        "Bringing the tools together is only a first step; the first version of the shared map still does not work well, showing that the number of devices is not the core mechanism.",
-        "After the map is revised twice by the people actually using it, more students can work on the same route judgment instead of receiving a simplified task.",
-        "A-Ting’s, Mia’s, and Zhou Ke’s judgments begin to change other groups’ routes, prompts, and sequencing, so their participation has real consequences.",
-        "Personal word cards, positioning reminders, and reduced writing remain in place; inclusive design does not require individual support to disappear."
+        "The wall map is out of reach, and the place marked there is hard to match to the small tactile map.",
+        "The teacher puts the big map on a low table so both students can point and trace.",
+        "Moving an arrow beside the route leaves the textured ramp clear.",
+        "They test the ramp and threshold and check that the side entrance will be open.",
+        "One student shows the two routes on the card and the other leads the visitor to the side door."
       ],
       "mapping": [
-        "Three separate support tables → support exists, but information and participation remain partly outside the common task.",
-        "The first shared map still fails after all the materials are brought together → adding more tools does not automatically create inclusive participation.",
-        "The children redesign the map in response to problems during trial use → the classroom design changes in response to real participation barriers.",
-        "The three students’ judgments directly change other groups’ routes → contribution enters the shared outcome rather than merely allowing the students to be present.",
-        "Personal word cards, positioning reminders, and reduced writing remain → common design and individual support can coexist."
+        "Move the shared resource within reach → The teacher puts the big map on a low table so both students can point and trace.",
+        "Choose a route together and walk it → They test the ramp and threshold and check that the side entrance will be open."
       ],
-      "boundary": "Inclusive pedagogy does not require every learner to use identical materials, pace, or support, and it does not mean that all individual teaching should be removed. Some needs may still require specialist technology, professional support, or one-to-one assistance. The central issue is to avoid treating separation as the default response and to expand meaningful opportunities for participation, contribution, and expression within the common classroom wherever possible.",
-      "reflection": "Why was it not enough simply to bring the tools from the three support tables together, while the story truly changed only when the three students’ judgments began to alter other groups’ routes?"
+      "boundary": "A shared map makes joint participation easier, and a personal map can still help. One walk-through checks those conditions, and access needs may differ.",
+      "reflection": "A group is comparing a shared chart. One person cannot reach it and another cannot make out the labels. Which part of the setup would you change first?"
     },
     "referencesZh": [
       {
@@ -2352,10 +2464,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At the school open day the following Wednesday, the whole class would take turns guiding younger pupils along a “new student campus route.” Teacher Gu hung the most detailed map on the front wall and practiced the route around it every day. A-Ting liked finding routes with fewer detours, but he could not read the small print on the wall map, so a raised-line map sat on a table by the window. Mia learned place names quickly but was still learning the local language, so a set of audio labels with icons was kept by the door. Zhou Ke liked rearranging routes, but his hands tired after writing for long periods, so movable arrows were placed at the back. The main lesson moved along smoothly, and the three students went to their separate tables when they needed them.\n\nAfter several days, each of the three tables had accumulated information that the main lesson did not contain. A-Ting had traced two flights of steps and one ramp that were not clearly marked on the wall map. Mia could distinguish “East Gate” from “East Entrance” using the icons and recordings. Zhou Ke had arranged a sequence of arrows for several turns that were easy to confuse. During the first full-class rehearsal, the main group chose the shortest-looking route, but it included two flights of steps and treated a similar-looking sign as the library entrance. Gu checked the three separate tables and then corrected the wall map herself. The route was fixed, but the three students still had not taken part in the class discussion.\n\nTwo days before the open day, the school confirmed that every pair of students would need to guide a small group of younger pupils through the whole route. Gu did not give the three students easier roles. Instead, she took the wall map down and spread it across three low tables pushed together. Raised routes, text and icons, audio labels, and movable arrows all became part of the same task. The first trial quickly exposed new problems: an audio button covered a turn, dense raised lines made the text hard to find, the arrows covered icons when moved, and Zhou Ke still could not reach the far corner.\n\nThe children revised the map twice in response to what happened during the trial. They divided the large map into four panels that could be rotated, moved the audio buttons to the edges, used one consistent set of symbols for steps and ramps, and placed frequently used arrows where they could be reached from every side. During the second trial, A-Ting found an unmarked flight of steps, and his partner abandoned the previously preferred shortest route because of it. After Mia confirmed two easily confused entrances, another group rerecorded its guiding prompt. Zhou Ke’s reordered turn sequence was then used directly by the next group. The three students’ judgments were beginning to change other people’s choices.\n\nOn the open day, every group faced the same route-guiding task. No one created an “easy route” for A-Ting, Mia, or Zhou Ke. The ways of entering and expressing the task, however, did not have to be identical. Some students read the text, some checked icons first, some traced the raised lines to confirm a turn, and some moved arrows before explaining the next stop. A-Ting still needed a reminder to stand nearer the map when the room was crowded. Mia still took out her personal word cards when she met an unfamiliar word. Zhou Ke wrote less during his turn and explained orally instead. Individual support remained, but it no longer removed them from the common task.\n\nThe next morning, Gu did not return the three low tables to their old positions. She placed the raised-line tape, shared audio buttons, and arrow box on the class materials cart. Mia’s personal word cards went back into her own folder, and the reduced-writing option Zhou Ke used remained available. Several children fitted the four map panels together again to plan a new route to the gym. A-Ting rotated one panel and asked his partner, “This time, do we want the shortest route, or the one with fewer steps?” The student beside him set out both kinds of arrows and compared the options with him.",
-    "storyBodyZh": "下周三学校开放日，全班要轮流带低年级孩子走一遍“新生校园路线”。顾老师把最完整的地图挂在前墙，每天围着它练路线。阿庭喜欢找少绕弯的路，可墙图小字看不清，于是窗边放了一张凸线地图；米娅记地点名称很快，但还在学本地语言，门旁有带图标的语音标签；周可爱重新排列路线，写久了手容易累，后排便放着可移动的箭头。主课推进得很顺，三个人需要时去各自的小桌。\n\n练了几天，三张小桌上各自积出了主课没有的东西。阿庭摸出了墙图上没标清的两段台阶和一条斜坡；米娅能靠图标和录音分清“东门”和“东侧入口”；周可把几个易弄反的转弯排成一串箭头。第一次全班彩排时，主桌选的最短路线经过两段台阶，还把相似门牌当成图书馆入口。顾老师去三张小桌核对，再回来替墙图改正。路线修好了，可三个人仍没参加全班讨论。\n\n开放日前两天，学校确认每两名学生都要能带一小组低年级孩子走完全程。顾老师没有给三个人另派简单岗位，而是把墙图取下来，铺到三张低桌拼成的大桌上，把凸起路线、文字和图标、语音标签、可移动箭头都放进同一个任务。第一轮试走很快暴露问题：按钮压住转弯，凸线太密时文字难找，箭头又盖住图标，最远一角周可仍够不到。\n\n孩子们按试走中遇到的问题改了两轮。大图拆成四块可转动的板，语音按钮移到边缘，台阶和斜坡改用同一套符号，常用箭头放到各侧都够得到的位置。第二次试走时，阿庭查出一处漏标台阶，同组同学据此放弃原本最短的路线；米娅确认两个易混入口后，另一组重录了带路提示；周可排好的转弯顺序，被下一组直接拿去试。三个人的判断开始改变别人的选择。\n\n开放日当天，所有小组面对同一个带路任务，没有人为三个人另做“简单路线”。进入和表达的方法却不必相同：有人读文字，有人看图标，有人沿凸线确认转弯，也有人移动箭头再解释下一站。阿庭在人多时仍需要老师提醒站到地图近侧；米娅遇到生词仍拿出个人词卡；周可那一轮少写记录，改用口头说明。个别支持继续存在，但不再把他们移出共同任务。\n\n第二天早晨，顾老师没有把三张低桌搬回原处。她把凸线贴带、公共语音按钮和箭头盒放进全班材料车；米娅的个人词卡仍回到自己的文件夹，周可少写时用的记录方式也继续保留。几个孩子把四块地图重新拼起来，准备画一条去体育馆的新路线。阿庭把其中一块转了个方向，问同组的人：“这次要最短的，还是少台阶的？”旁边的同学把两种箭头都摆出来，和他一起比较。",
-    "explanation": "Inclusive pedagogy treats learner difference as an ordinary reality that classrooms should anticipate. A central principle is not to create a lighter or separate version of learning for a small number of students by default, but to extend the learning opportunities ordinarily available to everyone so that more learners can access information, participate in shared activity, and express understanding while meaningful challenge is retained.\n\nThis does not deny the value of individual support. One-to-one assistance, assistive technology, or specialist support should still be provided when genuinely needed. The difference is that teachers continually examine whether the classroom itself is creating unnecessary barriers and, where possible, bring support into the common design rather than allowing “receiving support” to automatically mean “leaving shared learning.”",
-    "explanationZh": "全纳教学法把学习者差异视为普通课堂需要预期的现实。其重要原则不是先为少数学生另做一套较轻或分离的学习，而是扩展通常向所有人提供的学习机会，让更多学习者能够进入信息、参与共同活动并表达理解，同时保留有意义的学习挑战。\n\n这并不否认个别支持的价值。真正需要一对一帮助、辅助技术或专门支持时仍应提供。区别在于，教师会持续检查课堂本身是否制造了不必要的障碍，并尽量让支持进入共同设计，而不是让“获得支持”自动等于“离开共同学习”。"
+    "storyBody": "“This way. It’s the quickest.”\n\nSophie stuck a few red arrows on the school map on the wall. Alex stopped his wheelchair beside her and looked up.\n\n“Which way?”\n\n“Through the courtyard. Straight across.”\n\nAlex found the school gate on the little raised-line map on his lap and traced the path towards the courtyard. His fingers came to a few short ridges. “I’ve got steps here. Is that where you’re pointing?”\n\nFor Friday’s open day, the pair had to take a younger child from the gate to the library without using any steps. Sophie came over to see where Alex was pointing, then went back to the wall to find the same spot.\n\n“Can you show me your route?” Alex asked. He couldn’t reach the arrows, so Sophie turned back to the wall and pointed to the same spot again.\n\nMs Green took down the large map and spread it out on a low table. Alex pulled up to the edge of the table and Sophie slid the map closer. Another pair pulled up a chair to try their route next.\n\nThin cord marked the paths on the large map. The class had added other markers the week before, after walking the grounds. A few raised bars meant steps. A piece of foam with diagonal ridges meant a ramp. Alex put his own map down beside it and traced the path from the school gate to the courtyard. Both maps showed steps at the same corner.\n\nSophie set out a few blue arrows along the other route to show the way round the flowerbed. Alex ran his hand along the large map and stopped at one of the arrows.\n\n“Where’s the ramp?”\n\nSophie lifted the arrow. A piece of ridged foam lay underneath.\n\n“Can we put it a bit to the side?” Alex asked. “I want to follow the route all the way to the door.”\n\nSophie moved the arrow and shifted the others aside too. Alex started at the gate again. He found the steps in the courtyard, then followed the other path round the flowerbed to the ramp. Sophie bent over to see where he was pointing.\n\n“The courtyard’s easy to remember, but we’d have to come back once we hit the steps.” Sophie drew both routes on a small card. She tapped the turn by the flowerbed. “Shall we go this way? One extra turn. We can show him where it is.”\n\nAlex nodded. He found the side door at the top of the ramp on his own map. Sophie drew the door on the card. They left both sets of arrows on the table for the next pair.\n\nOn Thursday, they took a few minutes to try the route. Alex went up the ramp and through the side door. Sophie asked the librarian whether that door would be open when they came with their visitor the next morning. When the librarian said yes, Sophie put a tick beside the door on the card.\n\nOn Friday, the younger child spotted the library across the courtyard. “We can already see it. Why are we turning?”\n\n“Look, there are steps if we go straight.” Sophie showed him both routes on the card. “We’re going in through another door.”\n\n“It’s behind the flowerbed.” Alex pointed to the fork ahead. “Come on, I’ll show you.”\n\nSophie put the card away and followed them. At the top of the ramp, the side door was open.\n\n“Is that the one on the card?” the child asked.\n\n“That’s it.” Alex made room for him to go in first.",
+    "storyBodyZh": "“从这儿走，最近。”\n\n小禾把几枚红箭头贴到墙上的校园图上。阿庭把轮椅停在她身旁，抬起头。\n\n“你说的这儿，是哪儿？”\n\n“中院。就从院子里穿过去。”\n\n阿庭低头，在膝上的凸线小图上摸到校门，再往中院摸。那里有几道短短的凸条。“我这儿摸到台阶。你指的也是这儿吗？”\n\n周五开放日，他们俩要带一个低年级孩子从校门到图书馆，全程不走台阶。小禾凑到阿庭膝上的小图前看了一眼，又转回墙边找那一段。\n\n“你指给我看你那条。”阿庭说。他够不到墙上的箭头，小禾只好转身，再指了一遍墙上的同一处。\n\n顾老师把大图取下来，铺到一张矮桌上。阿庭把轮椅靠到桌沿，小禾把地图往他们这头拉了拉。后面一对同学也搬了把凳子来，等着用这张图。\n\n大图上的路也用细绳贴了出来。上周全班练着认路，回来在图上做过记号。几根凸条是台阶，一块带斜纹的泡棉是坡道。阿庭把小图放到大图旁，从校门一路摸到中院。两张图的台阶都在同一个转角。\n\n小禾沿着另一条路摆了几枚蓝箭头，标出绕花圃的方向。阿庭的手顺着大图摸过去，停在一枚箭头上。\n\n“坡道呢？”\n\n小禾掀起箭头，底下露出带斜纹的泡棉。\n\n“放旁边一点行吗？”阿庭说，“我想从头摸到门口。”\n\n小禾把那枚箭头挪开，又照样挪了其他几枚。阿庭从校门重新摸过去，摸到中院的台阶，再顺着花圃外的路摸到坡道。小禾俯下身，跟着他的手看。\n\n“中院好记，可走到台阶还得回来。”小禾在一张小卡上画了两条路。她拿笔点点花圃旁的转弯处：“走这边？多一个弯，就在这儿给他指一下。”\n\n阿庭点点头，沿着小图找到坡道通往的侧门。小禾把那扇门也画进卡里。两色箭头留在桌上，下一对同学接着用。\n\n周四，两人抽空到现场走了一遍。阿庭沿着坡道到了侧门，过了门槛。小禾问图书管理员，明早带人来时这扇门开不开。听到说开，她才在卡上画的门边打了个勾。\n\n周五，低年级孩子一眼看见中院对面的图书馆。“已经看见了，怎么还要拐弯？”\n\n“你看，直走会碰见台阶。”小禾给他看小卡上的两条路，“我们要从另一扇门进去。”\n\n“那扇门在花圃后面。”阿庭指着前面的岔口，“走，我带你找。”\n\n小禾把卡收起来，跟上他们。到了坡道顶上，侧门开着。\n\n“就是卡上画的那扇？”孩子问。\n\n“对。”阿庭往旁边让了让，让孩子先进去。",
+    "explanation": "Both children had maps, yet at first they couldn’t choose a route together. Once the map came down and the arrows stopped covering the ramp marker, they could compare the same routes. Inclusive pedagogy builds more ways to take part into the work the whole class already does, so students can help make and explain decisions. A personal map or other individual support can stay available when it helps.",
+    "explanationZh": "两个人手里都有图，起初却没法一起选路。地图到了桌上，箭头从坡道记号上挪开，两个人才能拿同一条路一起商量。全纳教学法把更多参与方式放进全班平时做的任务里，让学生都能参与判断和解释。个人的小图或其他有用的帮助仍可按需保留。"
   },
   {
     "id": "0113-classroom-routines",
@@ -2364,89 +2476,105 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0113",
     "fieldTitle": "Teacher training without subject specialisation",
     "fieldTitleZh": "非学科专项教师培养",
-    "title": "Who Moves First After the Bell",
+    "title": "Who Moves First After the Bell?",
     "titleZh": "铃响以后，谁先动",
-    "summary": "The children can do every task on its own, yet every lesson change turns into a tangle. Before an observed lesson, Teacher Cheng finally stops pushing for speed and helps the class build a transition routine that anyone can follow.",
-    "summaryZh": "孩子们每件事都会做，换课时却总挤成一团；公开课前，程老师终于不再催速度，而是让全班练出一套谁都能接上的转换常规。",
+    "summary": "As art ends, children carrying cups and paintings meet in a narrow aisle. When they replay it, they find something that needs to move.",
+    "summaryZh": "美术课一结束，端杯子的和送画的孩子就堵在过道上。再练一次，他们发现得先挪东西。",
     "storyParagraphs": [
-      "On Thursday morning, the bell ending art class had barely rung when a cup of blue brush water spilled into the aisle. Teacher Cheng bent down to wipe it up. When she looked up again, wet paintings were blocking the doorway, three children were crowding around the same cupboard looking for number boards, and one child was already seated but had realised that his partner's painting had not been handed in. Only eight minutes remained before mathematics, and the observed lesson was the next day. The odd thing was that, when any one child was asked to do any one of these jobs alone, it was done quickly. Once the bell rang and everything happened together, the classroom seemed to lose its pathways.",
-      "That afternoon, Teacher Cheng tested the four tasks separately: wash the brushes, hand in the paintings, collect the number boards, change seats. Each took less than a minute. So she appointed the two quickest children as coordinators and posted the four steps in large print on the wall. The first transition saved two minutes. The second time, even with both coordinators present, one was surrounded by children handing in paintings while the other kept reaching into the deep cupboard for classmates. The queues returned.",
-      "In the final rehearsal before the observed lesson, both coordinators were present, there was no water on the floor, and the transition still took nine minutes. Teacher Cheng did not add more helpers or shout 'Faster.' She erased the mathematics practice she had planned for the afternoon and put the class back in their art seats. They walked through the transition again from the moment the bell rang, this time without a timer. In the first run, the children carrying paintings and the children washing brushes met in the narrow doorway. The children collecting number boards reached the cupboard but all waited for a coordinator to pass out the boxes from the back. No one had forgotten how to do a task. Each person was waiting for someone else to clear the next step.",
-      "They rearranged the route and the order. The wet-work rack moved beside the window, and the number boards were sorted by table into shallow boxes. Each table rotated two responsibilities instead of assigning them permanently to the fastest children. Three small pictures were placed on the cupboard door: paintings to the rack, brushes away, then the board box to the centre of the table. The first practice still took seven minutes because the child carrying wet paintings had no free hand to open the rack, so they tied a cloth loop to the latch. In the second run, someone noticed there was nowhere for damaged items, so they put an empty shoebox beside the teacher's desk. On the third run, a child put a chipped number board in the box, picked up a replacement, and returned to his seat.",
-      "On the day of the observed lesson, when the art bell rang, Teacher Cheng said only, 'Change over.' The children rose by table. Some carried paintings, some put away brushes, and others pushed the number-board boxes to the middle of the tables. A child who had only recently joined the class stopped in front of the cupboard. The pupil beside him did not do the task for him, but simply pointed to the three pictures on the door. A little over four minutes later, the last chair was straightened. No one had run, and no one was clustered around the two most capable children. The teachers observing from the back were still turning the page on their previous notes when the first mathematics problem appeared on the board.",
-      "After class, the headteacher asked Teacher Cheng why she had dropped a mathematics practice lesson the day before. She pointed toward the cupboard door and said little more. The corner of the 'paintings to the rack' picture had curled away from the wall in the draught. A child passing by pressed it down, noticed that the tape had loosened, then fetched a short new piece from the drawer and fixed it."
+      "On Wednesday, just as the bell rang for the end of art, blue water from the paint cup spilled onto the floor.",
+      "Ben stood in the narrow aisle with the cup in his hand. Lucy had just put the wet paintings on the rack by the sink. She was on her way back and edged towards the wall to let him by.",
+      "“You go first.”",
+      "“No, you go.”",
+      "Ms Collins fetched a cloth and asked them to step back. As Ben moved, he heard someone else call, “Hang on.” This time it came from the maths cupboard, where several children were reaching for the boxes at the back.",
+      "Teachers were coming to watch maths on Friday. On Wednesday afternoon, Ms Collins picked two children who knew where everything went and had the class practise with empty cups. Ms Collins said, “Time for maths.” Lucy took the paintings to the rack, and Jack handed the first maths box to the table in front of him. By the time Jack looked up, several children were crowding around the cupboard. He was holding so many boxes he couldn’t shut the door. At the other end of the aisle, Lucy met another child with a cup on her way back.",
+      "On Thursday, Ms Collins asked everyone to close their maths books. The last two problems could wait. She asked Ben to take an empty cup and Lucy to take a painting and walk the way they had when the water spilled. The two of them stopped in the aisle again.",
+      "Ben looked past Lucy to the rack by the sink. “What if we put it under the window by our table? You wouldn’t have to come through here.”",
+      "They moved the rack from the sink to the window by their table. Ms Collins took the maths supplies out of the cupboard and divided them into shallow boxes, one for each table. Each held number tiles and small boards to put them on. She left a few extra boards in an open box on a low shelf. Every table got a card with pictures of a painting, a cup and a maths box. There was a picture of the spare box in the corner.",
+      "“Which table gets to empty its cup first?” Lucy asked.",
+      "They settled on starting with the table nearest the sink. Each table had its own cup. The next table would wait until the child from the previous table came back with theirs. Ben asked, “How do I know when you’ve dropped off the paintings?”",
+      "“Wait till I’ve come back and cleared the loose sheets. Then you can take the cup,” Lucy said.",
+      "The class tried again. Lucy put the paintings away, came back and cleared the loose sheets. Ben reached for the cup and glanced at the sink. The child from the previous table was still there. Ben put his cup down. When the other child came back with an empty cup and sat down, Ben got up. Another table got as far as opening the maths box and found they were a board short. Ms Collins pointed to the corner of the card. The child went to the low shelf and took a board.",
+      "On Friday, the bell rang for the end of art. The visiting teachers sat at the back. Ms Collins stood to one side, still holding a cloth.",
+      "Lucy took the paintings to the rack. By the time she came back, the child at the table before theirs had put the empty cup down. Ben emptied their cup, came back and opened the maths box with Lucy.",
+      "“We’re one board short,” he said.",
+      "Lucy tapped the corner of the card and opened the maths book. By the time she found the first problem, Ben was back from the low shelf with a board. He took a number tile from the box and set it on the board."
     ],
     "storyParagraphsZh": [
-      "星期四上午，美术课下课铃一响，一杯蓝色洗笔水就在过道里翻了。程老师低头擦水，再抬头时，湿画堵着门口，三个孩子挤在同一个柜子前找数板，还有人已经坐好，却发现同桌的画没交。离数学课只剩八分钟，第二天又是公开课。奇怪的是，这些事单独叫一个孩子去做时都很快；一到铃响后一起发生，教室就像突然没有了路。",
-      "午后，程老师先把四件事分开试：洗笔、交画、取数板、换座，每一项都不到一分钟。她于是挑了两个动作最快的孩子做负责人，又把四步写成大字贴上墙。第一次换课少用了两分钟；第二次两名负责人明明都在，一个被交画的人围住，另一个来回替同学开深柜，队伍又排了起来。",
-      "公开课前的最后一次排练，两名负责人都到齐，地上也没有水，换课仍用了九分钟。程老师没有再加人，也没有再喊“快”。她把下午原定的数学练习擦掉，让全班回到美术课结束的座位，从铃响那一刻重新走一遍，但这次不计时。第一轮刚开始，送画和洗笔的人就在窄门相遇；取数板的人到了柜前，却都在等负责人把最里面的盒子递出来。没有谁不会做自己的那件事，问题出在每个人都在等别人先让出下一步。",
-      "他们把路线和顺序重新排了一遍：湿画架移到窗边，数板按桌号分进浅盒；每桌轮换两项职责，不再固定给最快的孩子。柜门贴上三张小图，表示先放画、再归笔、最后把数板盒推到桌中央。第一次练习用了七分钟，因为抱画的人腾不出手开架门；大家给门闩系上布环。第二次有人发现“待修”没有去处，便找来一个空鞋盒放在讲台边。第三次，一个孩子把缺了一角的数板放进盒里，换好一块，再回到自己的位置。",
-      "公开课当天，美术铃响后，程老师只说了一句：“换课。”孩子们按桌次起身，有人送画，有人归笔，有人把数板盒推到桌中央。一个刚转来的孩子站在柜前没动，旁边同学没有替他做，只指了指柜门上的三张图。四分多钟后，最后一张椅子转正，教室里没有奔跑，也没有谁围着那两个最能干的孩子。后排听课老师还在翻上一页记录，数学题已经写上了黑板。",
-      "下课后，校长问程老师为什么前一天临时少练了一节数学。她指了指柜门，没有多解释。那张“画上架”的小图被风吹得卷起一个角，一个孩子路过时顺手按了按，发现胶带松了，又从抽屉拿来一小截重新贴好。"
+      "周三，美术课下课铃刚响，蓝色的洗笔水就泼到了地上。",
+      "小诚端着杯子堵在窄过道里。小悠刚把湿画送到水池边的架子上，正从对面往回走。她贴着墙让了让。",
+      "“你先。”",
+      "“还是你先。”",
+      "程老师拿来抹布，请他们退开。小诚往后退时又听见有人喊“等一下”。这回是数学柜前，几个人都伸手够里面的盒子。",
+      "周五有老师来听数学课。周三下午，程老师找了两个手脚熟的孩子，带全班用空杯练了一次。她说一声“换课”，小悠就去送画，阿杰把第一个数学盒递给了前桌。可等阿杰再回头，几个孩子已经围在柜前。他抱着盒子，连柜门都合不上。过道那头，小悠回来的时候又遇上一个端杯的。",
+      "周四，程老师叫大家先合上数学书，最后两道题下次再做。她请小诚拿空杯、小悠拿张画，照第一次挤在过道里的样子再走。两个人在过道里又停住了。",
+      "小诚越过小悠，看见水池边的画架。“放到我们桌边那扇窗下呢？你就不用走这儿了。”",
+      "他们把画架从水池边搬到桌边的窗下。程老师也从柜里取出数学材料，分到各桌的浅盒里。盒里有数字片和摆数字片用的小板。低架上有个敞着的备用盒，里面还有几块板。她拿出画着画、杯子和数学盒的图卡，每桌都放了一张，卡片一角还有备用盒的图。",
+      "“哪张桌子先去倒水？”小悠问。",
+      "大家商量好，从离水池最近的一桌开始。轮到下一桌时，要等前一桌把空杯带回来。小诚问：“那我怎么知道你送完画了？”",
+      "“等我回来把画纸收好，你再端杯走。”小悠说。",
+      "全班又试了一回。小悠送完画，回来收好桌上的画纸。小诚伸手拿杯子，朝水池看了一眼。前一桌的孩子还在那儿，他又把杯子放回去。等那个孩子端着空杯坐下，他才起身。另一桌练到打开数学盒，发现少了一块板。程老师把手指停在图卡角上，让那个孩子自己去低架取了一块。",
+      "周五，美术课下课铃响了。来听课的老师坐在后面，程老师站在边上，手里还拿着抹布。",
+      "小悠把画送到新架子上。等她回来，前一桌的孩子也把空杯放回了桌上。小诚去水池倒了水，回来和小悠打开数学盒。",
+      "“少一块板。”他说。",
+      "小悠在图卡角上点了一下，翻开了数学书。等她找到第一题，小诚已经从低架取了块板回来。他从盒里拿出一枚数字片，摆到板上。"
     ],
     "conceptName": "Classroom routines",
     "conceptNameZh": "课堂常规",
     "explanationParagraphs": [
-      "Classroom routines establish clear, predictable, explicitly taught and practised ways of handling activities that recur in class, such as collecting and returning materials, changing tasks, moving into group work, or reporting a problem. Their value is not simply to make a classroom 'quieter' or 'faster'. They reduce uncertainty, waiting and repeated coordination in familiar activities, leaving more time and attention for learning.",
-      "An effective routine is not the same as a fixed command. Teachers need to make the sequence, cues and responsibilities clear, practise them in real situations, and ensure that students know how to continue when something is damaged, someone is absent, or a new student joins. Once a routine is stable, the teacher can reduce step-by-step direction. When the space, materials, people or learning needs change, the routine should also be reviewed and revised."
+      "The bell told everyone it was time to switch lessons. Ben still had to see whether Lucy was back and whether the previous table’s cup had come back. A classroom routine gives students a shared way to do something they do often. The class learns it by seeing it demonstrated and trying it out. Everyone can see when it’s their turn, what to do next and where to look if something is missing. When the room, equipment or students’ needs change, the routine can change too."
     ],
     "explanationParagraphsZh": [
-      "课堂常规是对反复发生的课堂活动建立清晰、可预测、经过明确教授与练习的行动方式，例如取放材料、转换任务、进入小组活动或报告异常。它的价值不只是让课堂“更安静”或“更快”，而是减少重复活动中的不确定性、等待和即时协调，让教师与学生把更多时间与注意力留给学习。",
-      "有效常规并不等于固定命令。教师需要把步骤、线索和责任设计清楚，在真实情境中练习，并让学生知道遇到损坏、缺席或新成员时怎样继续。常规稳定后，教师可以减少逐项指挥；当空间、材料、人员或学习需要变化时，常规也应被重新检查和修订。"
+      "铃一响，大家知道换课开始。小诚还要看小悠回来没有，前一桌把杯子带回来没有。课堂常规把反复要做的事讲清楚、示范给大家看，再一起练。这样每个人都知道该看什么、轮到自己该做什么，碰到缺件也知道去哪里找。换了场地、材料或遇到新困难，可以再调整和练习。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "孩子们明明每件事都会做，为什么铃声一响，几分钟就会消失在等待、碰撞和重复提醒里？这个故事把问题放在一次公开课前的换课上：真正需要改变的，不是孩子的速度，而是大家共同依靠的行动方式。",
-      "diagramTitle": "把重复协调变成可依靠的课堂常规",
+      "intro": "好的换课常规给每个人看得见的下一步，也交代出了小问题怎么办。",
+      "diagramTitle": "换课时，下一步要等什么线索",
       "diagramSteps": [
-        "确认反复发生的卡点",
-        "明确共同的步骤、线索与责任",
-        "在真实情境中完整练习",
-        "为损坏等异常保留处理步骤",
-        "减少教师指挥并持续修订"
+        "铃响后两条路撞在一起",
+        "先空手演一回，找出卡住的地方",
+        "把用得到的东西靠近各桌",
+        "一起练何时轮到自己",
+        "用图卡独立解决缺件"
       ],
       "diagramStepNotes": [
-        "先确认学生是否会做单个动作，再观察问题是否出在多人同时行动时的等待与冲突。",
-        "把高频活动的先后顺序、材料位置、角色和视觉提示变得可预测，而不是依赖临时口令或少数能干学生。",
-        "纸面规则只有放回真实课堂反复走过，才会暴露门闩、交叉路线和交接点等摩擦。",
-        "“待修”盒让孩子知道损坏材料该放在哪里，也能接着完成换课。",
-        "当学生能依据共同线索独立完成活动，教师可以退出即时指挥；环境变化后仍需重新调整。"
+        "送画和倒洗笔水的孩子堵在水池边，数学柜也挤满人。",
+        "空杯练习仍挡路。孩子重走一次，看见画架的位置有问题。",
+        "画架挪到窗下，数学材料分桌，备用板放到低架。",
+        "看送画的人回来，等前一桌把空杯带回，再轮到下一桌。",
+        "周五数学盒少板，小诚按提示去低架取，换课继续。"
       ],
       "mapping": [
-        "四项任务分开做都很快，一合在换课里就堵住 → 问题不是学生不会做，而是重复活动缺少共同、可预测的协调方式。",
-        "两名最快的负责人都在，队伍仍围着他们形成瓶颈 → 依赖个别能干者不能替代所有人都知道的常规。",
-        "全班实际走路线后调整顺序、材料位置、轮换职责和“待修”盒 → 常规需要被明确教授、练习，并能处理真实情境中的例外。",
-        "公开课时老师只说“换课”，新来的孩子也能借图示接上 → 稳定线索降低了对教师即时提醒和少数学生的依赖。"
+        "先空手演一回，找出卡住的地方 → 空杯练习仍挡路。孩子重走一次，看见画架的位置有问题。",
+        "一起练何时轮到自己 → 看送画的人回来，等前一桌把空杯带回，再轮到下一桌。"
       ],
-      "boundary": "课堂常规适合高频、可预期的活动，不意味着所有课堂行为都应程序化。探究、讨论和突发情况仍需要判断与弹性；高效也不等于越快越好。如果程序让学生不敢报告损坏、疑问或异常，它就需要被重新设计。",
-      "reflection": "你所在的课堂或培训中，有哪件“大家都会做却总要反复催”的事，真正缺少的是一套所有人都能接上的常规？"
+      "boundary": "常规可以靠安排场地、材料和先后线索来教。教过一次仍要看实际使用，换了场地也可以重新设计。",
+      "reflection": "美术课换到一间只有一个水池的新教室时，你会怎样复练原来的换课常规？"
     },
     "module": {
-      "intro": "If children already know how to do every individual task, why do several minutes disappear after the bell into waiting, collisions and repeated reminders? This story places that problem inside a lesson transition before an observed class. What needs to change is not the children's speed, but the shared way they coordinate their actions.",
-      "diagramTitle": "Turning repeated coordination into a dependable classroom routine",
+      "intro": "A classroom routine gives each person a visible next step and a way to handle small disruptions.",
+      "diagramTitle": "What tells each person it is time to move?",
       "diagramSteps": [
-        "Identify the recurring point of friction",
-        "Clarify the shared sequence, cues and responsibilities",
-        "Practise the whole routine in the real setting",
-        "Include a way to handle damage and other exceptions",
-        "Reduce teacher direction and keep revising the routine"
+        "When the bell goes, two routes collide",
+        "Rehearse without risk to see the bottleneck",
+        "Put what people need within reach",
+        "Practise what signals the next turn",
+        "Use the picture card to deal with a missing item"
       ],
       "diagramStepNotes": [
-        "First check whether students can perform the individual actions, then observe whether the difficulty appears when several people act at the same time and begin waiting or blocking one another.",
-        "Make the order of high-frequency actions, the location of materials, the roles and the visual cues predictable instead of relying on improvised instructions or a few highly capable students.",
-        "A rule on paper only reveals its weaknesses when the class actually walks through it and encounters the latch, crossing routes and hand-off points.",
-        "The repair box gives children a place for damaged materials so they can continue the transition.",
-        "When students can act independently from shared cues, the teacher can step back from immediate direction. If the environment changes, the routine still needs adjustment."
+        "The painting and rinse-water routes meet by the sink, and children crowd the maths cupboard.",
+        "Even with empty cups, the route jams. Replaying it makes the rack’s position stand out.",
+        "The rack goes by the window. Maths kits move to the tables, with spare boards on a low shelf.",
+        "Wait for the painting to be put away and for the previous table’s cup to return.",
+        "On Friday a board is missing. The child checks the card and fetches a spare."
       ],
       "mapping": [
-        "Each of the four tasks was quick on its own, but the class jammed when they were combined in the transition → The problem was not that students could not perform the tasks, but that the recurring activity lacked a shared and predictable way of coordinating them.",
-        "Both of the fastest coordinators were present, yet queues still formed around them → Dependence on a few capable individuals cannot replace a routine that everyone understands.",
-        "After walking the route, the class changed the sequence, material locations, rotating responsibilities and the repair box → Routines need to be taught explicitly, practised, and able to handle exceptions that arise in real use.",
-        "During the observed lesson Teacher Cheng said only 'Change over,' and a new student could join by using the visual cues → Stable cues reduced dependence on the teacher's immediate reminders and on a few experienced students."
+        "Rehearse without risk to see the bottleneck → Even with empty cups, the route jams. Replaying it makes the rack’s position stand out.",
+        "Practise what signals the next turn → Wait for the painting to be put away and for the previous table’s cup to return."
       ],
-      "boundary": "Classroom routines are useful for frequent, predictable activities; they do not mean that all classroom behaviour should be proceduralised. Inquiry, discussion and unexpected situations still require judgement and flexibility. Efficiency also does not mean that faster is always better. If a routine makes students reluctant to report damage, questions or unusual situations, it needs to be redesigned.",
-      "reflection": "In your classroom or training setting, what is one task that 'everyone knows how to do' but still requires constant prompting because there is no routine that everyone can reliably join?"
+      "boundary": "Routines can be taught through layout, materials and signals about what comes next. Check how they work in use and change them when the setting changes.",
+      "reflection": "Art moves to a room with just one sink. How would you rehearse and adapt the old transition?"
     },
     "referencesZh": [
       {
@@ -2495,10 +2623,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Thursday morning, the bell ending art class had barely rung when a cup of blue brush water spilled into the aisle. Teacher Cheng bent down to wipe it up. When she looked up again, wet paintings were blocking the doorway, three children were crowding around the same cupboard looking for number boards, and one child was already seated but had realised that his partner's painting had not been handed in. Only eight minutes remained before mathematics, and the observed lesson was the next day. The odd thing was that, when any one child was asked to do any one of these jobs alone, it was done quickly. Once the bell rang and everything happened together, the classroom seemed to lose its pathways.\n\nThat afternoon, Teacher Cheng tested the four tasks separately: wash the brushes, hand in the paintings, collect the number boards, change seats. Each took less than a minute. So she appointed the two quickest children as coordinators and posted the four steps in large print on the wall. The first transition saved two minutes. The second time, even with both coordinators present, one was surrounded by children handing in paintings while the other kept reaching into the deep cupboard for classmates. The queues returned.\n\nIn the final rehearsal before the observed lesson, both coordinators were present, there was no water on the floor, and the transition still took nine minutes. Teacher Cheng did not add more helpers or shout 'Faster.' She erased the mathematics practice she had planned for the afternoon and put the class back in their art seats. They walked through the transition again from the moment the bell rang, this time without a timer. In the first run, the children carrying paintings and the children washing brushes met in the narrow doorway. The children collecting number boards reached the cupboard but all waited for a coordinator to pass out the boxes from the back. No one had forgotten how to do a task. Each person was waiting for someone else to clear the next step.\n\nThey rearranged the route and the order. The wet-work rack moved beside the window, and the number boards were sorted by table into shallow boxes. Each table rotated two responsibilities instead of assigning them permanently to the fastest children. Three small pictures were placed on the cupboard door: paintings to the rack, brushes away, then the board box to the centre of the table. The first practice still took seven minutes because the child carrying wet paintings had no free hand to open the rack, so they tied a cloth loop to the latch. In the second run, someone noticed there was nowhere for damaged items, so they put an empty shoebox beside the teacher's desk. On the third run, a child put a chipped number board in the box, picked up a replacement, and returned to his seat.\n\nOn the day of the observed lesson, when the art bell rang, Teacher Cheng said only, 'Change over.' The children rose by table. Some carried paintings, some put away brushes, and others pushed the number-board boxes to the middle of the tables. A child who had only recently joined the class stopped in front of the cupboard. The pupil beside him did not do the task for him, but simply pointed to the three pictures on the door. A little over four minutes later, the last chair was straightened. No one had run, and no one was clustered around the two most capable children. The teachers observing from the back were still turning the page on their previous notes when the first mathematics problem appeared on the board.\n\nAfter class, the headteacher asked Teacher Cheng why she had dropped a mathematics practice lesson the day before. She pointed toward the cupboard door and said little more. The corner of the 'paintings to the rack' picture had curled away from the wall in the draught. A child passing by pressed it down, noticed that the tape had loosened, then fetched a short new piece from the drawer and fixed it.",
-    "storyBodyZh": "星期四上午，美术课下课铃一响，一杯蓝色洗笔水就在过道里翻了。程老师低头擦水，再抬头时，湿画堵着门口，三个孩子挤在同一个柜子前找数板，还有人已经坐好，却发现同桌的画没交。离数学课只剩八分钟，第二天又是公开课。奇怪的是，这些事单独叫一个孩子去做时都很快；一到铃响后一起发生，教室就像突然没有了路。\n\n午后，程老师先把四件事分开试：洗笔、交画、取数板、换座，每一项都不到一分钟。她于是挑了两个动作最快的孩子做负责人，又把四步写成大字贴上墙。第一次换课少用了两分钟；第二次两名负责人明明都在，一个被交画的人围住，另一个来回替同学开深柜，队伍又排了起来。\n\n公开课前的最后一次排练，两名负责人都到齐，地上也没有水，换课仍用了九分钟。程老师没有再加人，也没有再喊“快”。她把下午原定的数学练习擦掉，让全班回到美术课结束的座位，从铃响那一刻重新走一遍，但这次不计时。第一轮刚开始，送画和洗笔的人就在窄门相遇；取数板的人到了柜前，却都在等负责人把最里面的盒子递出来。没有谁不会做自己的那件事，问题出在每个人都在等别人先让出下一步。\n\n他们把路线和顺序重新排了一遍：湿画架移到窗边，数板按桌号分进浅盒；每桌轮换两项职责，不再固定给最快的孩子。柜门贴上三张小图，表示先放画、再归笔、最后把数板盒推到桌中央。第一次练习用了七分钟，因为抱画的人腾不出手开架门；大家给门闩系上布环。第二次有人发现“待修”没有去处，便找来一个空鞋盒放在讲台边。第三次，一个孩子把缺了一角的数板放进盒里，换好一块，再回到自己的位置。\n\n公开课当天，美术铃响后，程老师只说了一句：“换课。”孩子们按桌次起身，有人送画，有人归笔，有人把数板盒推到桌中央。一个刚转来的孩子站在柜前没动，旁边同学没有替他做，只指了指柜门上的三张图。四分多钟后，最后一张椅子转正，教室里没有奔跑，也没有谁围着那两个最能干的孩子。后排听课老师还在翻上一页记录，数学题已经写上了黑板。\n\n下课后，校长问程老师为什么前一天临时少练了一节数学。她指了指柜门，没有多解释。那张“画上架”的小图被风吹得卷起一个角，一个孩子路过时顺手按了按，发现胶带松了，又从抽屉拿来一小截重新贴好。",
-    "explanation": "Classroom routines establish clear, predictable, explicitly taught and practised ways of handling activities that recur in class, such as collecting and returning materials, changing tasks, moving into group work, or reporting a problem. Their value is not simply to make a classroom 'quieter' or 'faster'. They reduce uncertainty, waiting and repeated coordination in familiar activities, leaving more time and attention for learning.\n\nAn effective routine is not the same as a fixed command. Teachers need to make the sequence, cues and responsibilities clear, practise them in real situations, and ensure that students know how to continue when something is damaged, someone is absent, or a new student joins. Once a routine is stable, the teacher can reduce step-by-step direction. When the space, materials, people or learning needs change, the routine should also be reviewed and revised.",
-    "explanationZh": "课堂常规是对反复发生的课堂活动建立清晰、可预测、经过明确教授与练习的行动方式，例如取放材料、转换任务、进入小组活动或报告异常。它的价值不只是让课堂“更安静”或“更快”，而是减少重复活动中的不确定性、等待和即时协调，让教师与学生把更多时间与注意力留给学习。\n\n有效常规并不等于固定命令。教师需要把步骤、线索和责任设计清楚，在真实情境中练习，并让学生知道遇到损坏、缺席或新成员时怎样继续。常规稳定后，教师可以减少逐项指挥；当空间、材料、人员或学习需要变化时，常规也应被重新检查和修订。"
+    "storyBody": "On Wednesday, just as the bell rang for the end of art, blue water from the paint cup spilled onto the floor.\n\nBen stood in the narrow aisle with the cup in his hand. Lucy had just put the wet paintings on the rack by the sink. She was on her way back and edged towards the wall to let him by.\n\n“You go first.”\n\n“No, you go.”\n\nMs Collins fetched a cloth and asked them to step back. As Ben moved, he heard someone else call, “Hang on.” This time it came from the maths cupboard, where several children were reaching for the boxes at the back.\n\nTeachers were coming to watch maths on Friday. On Wednesday afternoon, Ms Collins picked two children who knew where everything went and had the class practise with empty cups. Ms Collins said, “Time for maths.” Lucy took the paintings to the rack, and Jack handed the first maths box to the table in front of him. By the time Jack looked up, several children were crowding around the cupboard. He was holding so many boxes he couldn’t shut the door. At the other end of the aisle, Lucy met another child with a cup on her way back.\n\nOn Thursday, Ms Collins asked everyone to close their maths books. The last two problems could wait. She asked Ben to take an empty cup and Lucy to take a painting and walk the way they had when the water spilled. The two of them stopped in the aisle again.\n\nBen looked past Lucy to the rack by the sink. “What if we put it under the window by our table? You wouldn’t have to come through here.”\n\nThey moved the rack from the sink to the window by their table. Ms Collins took the maths supplies out of the cupboard and divided them into shallow boxes, one for each table. Each held number tiles and small boards to put them on. She left a few extra boards in an open box on a low shelf. Every table got a card with pictures of a painting, a cup and a maths box. There was a picture of the spare box in the corner.\n\n“Which table gets to empty its cup first?” Lucy asked.\n\nThey settled on starting with the table nearest the sink. Each table had its own cup. The next table would wait until the child from the previous table came back with theirs. Ben asked, “How do I know when you’ve dropped off the paintings?”\n\n“Wait till I’ve come back and cleared the loose sheets. Then you can take the cup,” Lucy said.\n\nThe class tried again. Lucy put the paintings away, came back and cleared the loose sheets. Ben reached for the cup and glanced at the sink. The child from the previous table was still there. Ben put his cup down. When the other child came back with an empty cup and sat down, Ben got up. Another table got as far as opening the maths box and found they were a board short. Ms Collins pointed to the corner of the card. The child went to the low shelf and took a board.\n\nOn Friday, the bell rang for the end of art. The visiting teachers sat at the back. Ms Collins stood to one side, still holding a cloth.\n\nLucy took the paintings to the rack. By the time she came back, the child at the table before theirs had put the empty cup down. Ben emptied their cup, came back and opened the maths box with Lucy.\n\n“We’re one board short,” he said.\n\nLucy tapped the corner of the card and opened the maths book. By the time she found the first problem, Ben was back from the low shelf with a board. He took a number tile from the box and set it on the board.",
+    "storyBodyZh": "周三，美术课下课铃刚响，蓝色的洗笔水就泼到了地上。\n\n小诚端着杯子堵在窄过道里。小悠刚把湿画送到水池边的架子上，正从对面往回走。她贴着墙让了让。\n\n“你先。”\n\n“还是你先。”\n\n程老师拿来抹布，请他们退开。小诚往后退时又听见有人喊“等一下”。这回是数学柜前，几个人都伸手够里面的盒子。\n\n周五有老师来听数学课。周三下午，程老师找了两个手脚熟的孩子，带全班用空杯练了一次。她说一声“换课”，小悠就去送画，阿杰把第一个数学盒递给了前桌。可等阿杰再回头，几个孩子已经围在柜前。他抱着盒子，连柜门都合不上。过道那头，小悠回来的时候又遇上一个端杯的。\n\n周四，程老师叫大家先合上数学书，最后两道题下次再做。她请小诚拿空杯、小悠拿张画，照第一次挤在过道里的样子再走。两个人在过道里又停住了。\n\n小诚越过小悠，看见水池边的画架。“放到我们桌边那扇窗下呢？你就不用走这儿了。”\n\n他们把画架从水池边搬到桌边的窗下。程老师也从柜里取出数学材料，分到各桌的浅盒里。盒里有数字片和摆数字片用的小板。低架上有个敞着的备用盒，里面还有几块板。她拿出画着画、杯子和数学盒的图卡，每桌都放了一张，卡片一角还有备用盒的图。\n\n“哪张桌子先去倒水？”小悠问。\n\n大家商量好，从离水池最近的一桌开始。轮到下一桌时，要等前一桌把空杯带回来。小诚问：“那我怎么知道你送完画了？”\n\n“等我回来把画纸收好，你再端杯走。”小悠说。\n\n全班又试了一回。小悠送完画，回来收好桌上的画纸。小诚伸手拿杯子，朝水池看了一眼。前一桌的孩子还在那儿，他又把杯子放回去。等那个孩子端着空杯坐下，他才起身。另一桌练到打开数学盒，发现少了一块板。程老师把手指停在图卡角上，让那个孩子自己去低架取了一块。\n\n周五，美术课下课铃响了。来听课的老师坐在后面，程老师站在边上，手里还拿着抹布。\n\n小悠把画送到新架子上。等她回来，前一桌的孩子也把空杯放回了桌上。小诚去水池倒了水，回来和小悠打开数学盒。\n\n“少一块板。”他说。\n\n小悠在图卡角上点了一下，翻开了数学书。等她找到第一题，小诚已经从低架取了块板回来。他从盒里拿出一枚数字片，摆到板上。",
+    "explanation": "The bell told everyone it was time to switch lessons. Ben still had to see whether Lucy was back and whether the previous table’s cup had come back. A classroom routine gives students a shared way to do something they do often. The class learns it by seeing it demonstrated and trying it out. Everyone can see when it’s their turn, what to do next and where to look if something is missing. When the room, equipment or students’ needs change, the routine can change too.",
+    "explanationZh": "铃一响，大家知道换课开始。小诚还要看小悠回来没有，前一桌把杯子带回来没有。课堂常规把反复要做的事讲清楚、示范给大家看，再一起练。这样每个人都知道该看什么、轮到自己该做什么，碰到缺件也知道去哪里找。换了场地、材料或遇到新困难，可以再调整和练习。"
   },
   {
     "id": "0114-pedagogical-content-knowledge",
@@ -2509,89 +2637,99 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "学科专项教师培养",
     "title": "The Sun at the End of the Shadow",
     "titleZh": "影子末端的太阳",
-    "summary": "Students can recite the rule correctly and arrange the model when shown how, yet when they build a sundial independently they put the sun back at the end of the shadow. Teacher Yan has to uncover the specific misconception behind being able to answer without understanding.",
-    "summaryZh": "学生能背对规则、也能照着模型摆对，独立做日晷时却把太阳放回影子末端；严老师必须找到那个“会答却没懂”的具体误解。",
+    "summary": "Noah places the sun correctly when he copies his teacher, then puts it back at the shadow’s tip. She gives him a blank sheet with no shadow yet.",
+    "summaryZh": "小舟照老师的样子能放对太阳，自己摆又放到影子尾巴。严老师改用一张还没有影子的白纸。",
     "storyParagraphs": [
-      "Science Week was only three days away, and just two of the twelve fifth-grade sundials could tell time even roughly. Teacher Yan moved the projects to the window and checked them one by one. The mistakes looked almost identical: many children had drawn the sun at the far end of the shadow, and their cardboard dials had been turned the same wrong way. Parents would visit on Friday, and every group was expected to explain its project on the spot. Yan had taught astronomy for years. There was nothing wrong with the solar heights, directions or seasonal paths on his blackboard, and the children's notebooks were copied neatly. For the first time, he thought three days might not be enough.",
-      "The next day, he drew the path of light in finer detail, added more arrows, and turned the brass sun-path model more slowly. The children could say together that 'light travels in straight lines.' They could move the sun to the correct side on a worksheet, and they could arrange the model correctly by following Yan's gestures. Then he took away the example, handed out a blank sheet, and asked them to position the lamp on their own. Within minutes, several children who had just answered correctly placed the lamp back on the shadow side. One boy even corrected his partner before reaching for the wrong side of his own board.",
-      "Yan had prepared ten more precise slides. Before lunch, instead of correcting the boy again, he stood a wooden figure on the table and asked him not to switch on the lamp yet, but to place a small card where he thought the shadow would appear. The card went between the lamp and the figure. Yan asked several other children to do the same. Soon cards lay on both sides of the figure. Children who could already recite the definition correctly were still making opposite predictions about the same relationship. Yan put the slides back in the drawer and left the figure, the lamp and a stack of small cards on the table.",
-      "That afternoon, everyone had to commit to a prediction before the lamp was switched on, without watching anyone else's result first. The lamp lit, and the dark shape stretched across the table. Yan moved the lamp from left to right and then slowly raised it, asking the children only to place their cards again before the next switch-on. By the third round, they were beginning to compare the position of the lamp, the object and the direction of the shadow as one relationship. The boy stared at his first drawing for a long time, then erased the sun from the end of the shadow. The paper grew rough under the eraser. He did not copy a new circle from the board. Instead, he moved the lamp to the other side and made another prediction first.",
-      "The next day, they took the same question outside. Each group first drew where the flagpole's shadow would be twenty minutes later, then traced the real shadow when the time came. Only after returning to the sundial tables did Yan write the relationships for solar altitude and the dial markings again. The children matched the formulas against the directions they had just drawn. During Friday's presentation, one group's sundial was still showing an incorrect time. The children did not turn to Yan for the answer. They checked whether the base was level, then moved the board to test the direction of the shadow. The final adjustment was to the scale markings, not to the side on which the sun belonged.",
-      "After the parents had left, Yan found the first day's worksheet beside the rubbish bin. Every red correction on it was right, but at the bottom was a grey circle where a sun had been erased. He pinned the sheet beside his most accurate chart of the sun's path. One page was almost free of mistakes; the other was full of rubbed-out marks."
+      "Noah pressed a yellow paper sun onto the tip of the shadow. “It goes right here. The shadow’s like a string that reaches all the way to the sun.”",
+      "He was making a cardboard sundial to show at Friday’s science fair. A short wooden peg stood in the centre. The shadow he’d drawn stretched to the right. Ms Hart set a little battery lamp to the left of the peg, leaving it switched off. “This is our sun. With the shadow pointing right, the lamp goes here.” Noah moved his paper sun to match. Then she took the paper sun off again and handed him the lamp. He put the lamp on the right again.",
+      "Ms Hart had planned to run through the opening of the display one more time. She glanced at the clock. “Let’s leave the opening for now.” She took a sheet of white paper from the cupboard.",
+      "“There’s no shadow on this sheet yet. Pick a spot where you think it’ll fall.”",
+      "She took the peg out of the cardboard and stood it upright in the middle of the sheet. Ms Hart set the lamp to its left, facing the peg. Noah slid a slip of paper between the lamp and the peg and took his hand away.",
+      "The lamp came on. The spot Noah had picked stayed bright. A shadow stretched from the foot of the peg in the other direction.",
+      "Noah leaned over the desk and looked from one side to the other. “The spot I picked is still bright.”",
+      "“What does the light hit first?” Ms Hart asked.",
+      "Noah traced a line with his finger from the lamp until he reached the peg. “This bit of wood is in the way.”",
+      "Ms Hart turned the lamp off and moved it to the right. It still faced the peg from about the same distance. Noah held the slip in the air for a moment, then reached past the peg to set it down on the left. When the light came on, the shadow covered one corner of the slip.",
+      "With the peg back in the sundial, Noah picked up the paper sun again. He traced the drawn shadow back to the peg and carried on past it. That was where he stuck the sun.",
+      "A parent came by on Friday. Noah handed him the lamp. “Don’t switch it on yet. You pick a side.”",
+      "The parent put the lamp to the front right of the peg and aimed it at the wood. Noah traced a line from the lamp to the peg, then kept going in the same direction. He set down the slip. “Right here. The peg’s in the way of the light.”",
+      "The lamp went on. The shadow covered a corner of the slip. A child stood watching beside them. Noah switched off the lamp and slid a blank slip of paper over to the child.",
+      "“Pick a spot first.”"
     ],
     "storyParagraphsZh": [
-      "科学周只剩三天，五年级十二组日晷里只有两组勉强能报时。严老师把作品搬到窗边逐个看，错误却几乎长得一样：不少孩子把太阳画在影子伸出去的那一端，纸板也跟着转反了。周五家长会来参观，每组都要现场解释自己的作品。严老师教天文学多年，黑板上的太阳高度、方位和季节轨迹没有一处错，孩子们的笔记也抄得整整齐齐。他第一次觉得，三天可能不够。",
-      "第二天，他把光线路径画得更细，箭头加得更多，黄铜日轨模型也转得很慢。孩子们能齐声说出“光沿直线传播”，能在练习纸上把太阳改到正确一侧，也能照着严老师的手势把模型摆对。严老师抽走范例，换一张空白纸，再让他们自己放灯。几分钟后，几个刚答对的孩子又把灯放回影子那边。一个男孩甚至先替同桌指出了正确答案，轮到自己的纸板时，手却仍伸向了错误的一侧。",
-      "严老师原本还准备了十张更精密的投影片。午休前，他没有再纠正那个男孩，而是把木偶立在桌上，让他先别开灯，只放一张纸片表示“影子会出现在哪里”。纸片落在灯和木偶之间。严老师又让另外几个孩子各自放一张，桌面很快分成两边。那些已经能说对定义的孩子，对同一个具体关系仍作出了相反预测。严老师把投影片收回抽屉，留下木偶、台灯和一叠小纸片。",
-      "下午，每个人开灯前都必须先压下自己的预测，不能看别人结果后再改。灯一亮，黑影越过桌面。严老师把灯从左移到右，又慢慢抬高，只让大家在下一次开灯前重新放纸片。第三轮时，孩子们开始自己把“灯在哪里、物体在哪里、影子往哪边”放在一起比较。那个男孩盯着第一张图很久，最后用橡皮擦掉影子末端的太阳；纸被磨得发毛，他没有照着黑板补圆，而是先把灯换到另一边，又重新预测了一次。",
-      "第二天，他们把同样的问题带到操场。每组先画出旗杆影子二十分钟后会在哪里，再沿真实影子描线。回到日晷桌前，严老师才重新写出太阳高度角和刻度关系。孩子们把公式同自己刚画过的影子方向一一对上。周五展示时，有一组日晷仍有偏差，孩子没有回头问答案，而是先检查底座是否水平，再移动纸板验证影子方向。最后调的是刻度，不是太阳所在的一侧。",
-      "家长散去后，严老师在垃圾桶旁捡到第一天那张练习纸。纸上所有红笔答案都是对的，最下面却留着一个被擦得发灰的太阳圆圈。他把它钉在自己那张最准确的太阳轨迹图旁边。两张纸一张几乎没有错误，一张满是擦痕。"
+      "小舟把一枚黄纸太阳按在影子尾巴上。“就该在这儿。影子像一根线，拉到太阳那里。”",
+      "他画的是周五科学周要摆出来的纸板日晷。纸板中间立着一根短木杆，画上那道影子向右伸。严老师拿来一盏没开的小电池灯，放到木杆左边。“这盏灯当太阳。影子往右，灯就该在这儿。”小舟跟着把黄纸太阳挪到左边。等严老师把贴纸揭下来，将灯递给他，他又把灯放到了木杆右边。",
+      "严老师原本要再带大家排练一遍开场。她看了眼钟。“开场词先放一放。”她从柜里抽出一张白纸。",
+      "“这回纸上还没有影子。你来选，等会儿它会落在哪儿。”",
+      "她把木杆从纸板上取下来，直直立在白纸中间。严老师把灯放到左边，对着木杆。小舟把一张小纸片放到灯和木杆之间，收回手。",
+      "灯亮了。他选的地方还亮着，影子从木杆底下伸向另一边。",
+      "小舟凑过去，来回看了两眼。“我选的那块还亮着。”",
+      "严老师问：“灯照过来，先碰上什么？”",
+      "小舟沿着灯照的方向一指，指尖在木杆前停住。“这根木头挡着呢。”",
+      "严老师关了灯，把它挪到木杆右边，还是从原来那么远的地方往木杆照。小舟拿着纸片，手在空中停了一会儿，越过木杆，把纸片搁到左边。灯再亮，影子盖住纸片一角。",
+      "把木杆装回纸板后，小舟重新拿起黄纸太阳。他用指头沿着画里的影子往回走，过了木杆，才把贴纸按下去。",
+      "周五来了一位家长。小舟把灯交给他：“先别开。你随便挑一边。”",
+      "家长把灯摆在木杆右前方，朝木杆照。小舟从灯那边比到木杆，再沿同一条线往前，放下纸片。“就这儿。木杆挡住了灯照过来的光。”",
+      "灯一亮，影子盖住纸片一角。旁边还有个孩子在看。小舟关掉灯，把空白纸片推给他。",
+      "“先选地方。”"
     ],
     "conceptName": "Pedagogical content knowledge",
     "conceptNameZh": "学科教学知识",
     "explanationParagraphs": [
-      "Pedagogical Content Knowledge (PCK) is the specialised knowledge teachers use to transform particular subject matter into representations, examples, tasks, questions and explanations that particular learners can understand. It requires more than knowing the correct answer. Teachers also need to know what understandings and misconceptions learners commonly form about the specific content, and which representations can make those ideas visible.",
-      "For this reason, deep subject knowledge, additional explanation, or general 'hands-on activity' does not automatically create understanding. What matters is whether the teaching approach fits both the structure of the content and the learners' actual ideas: first diagnose how they understand it, then choose a targeted representation or task, allow new evidence to change the prior model, and finally reconnect the new understanding to formal terminology, formulas and disciplinary expression."
+      "Noah could copy Ms Hart’s arrangement. Left to choose on his own, he still thought the shadow stretched towards the sun. She gave him a blank sheet and let him mark his guess. When the lamp went on, the peg blocked the light and the spot he’d picked stayed bright. Pedagogical content knowledge includes knowing where learners get stuck on a particular idea and choosing an example that helps them see what’s happening. Noah’s demonstration checked the direction of a shadow. Using the sundial to tell the time would also require checking its position and markings."
     ],
     "explanationParagraphsZh": [
-      "学科教学知识（Pedagogical Content Knowledge, PCK）指教师把特定学科内容转化为特定学习者能够理解的表示、例子、任务、问题与解释的专门知识。它不仅要求教师知道“正确答案是什么”，还要知道学习者对这个具体内容容易形成哪些理解、误解，以及什么样的表示能把这些想法显现出来。",
-      "因此，深厚的学科知识、更多讲解或一般性的“动手活动”都不会自动产生理解。关键在于教学方式是否与该内容的结构和学习者的实际想法相匹配：先诊断他们怎样理解，再选择有针对性的表示或任务，让新证据能够改变原有模型，最后再连接回正式术语、公式与规范表达。"
+      "严老师发现小舟照着摆就能摆对，自己摆时仍以为影子朝太阳伸。她换上空白纸，请他先留下自己的猜测。灯一开，木杆挡住了光，原先猜的地方却还亮着。学科教学知识是懂得怎样把一条具体知识教给眼前的学生，其中包括知道他们容易在哪里想岔，以及用什么例子帮他们看出来。这次展出验证了小舟对影子方向的判断。日晷能否读时，还要另行检查摆放和刻度。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "一个学生可以背出规则、改对练习，甚至照着教师把模型摆对，却在独立任务中重复同一个错误。这个故事关注的正是学科教学知识的核心：教师怎样把“自己知道的内容”转化成“这个学习者真正能理解的经验”。",
-      "diagramTitle": "从知道内容到针对学习者转化内容",
+      "intro": "一盏灯和一张白纸也能教得很具体，前提是知道学生会在哪里想岔。",
+      "diagramTitle": "把学生原来猜的地方留在白纸上",
       "diagramSteps": [
-        "明确具体概念中真正关键的关系",
-        "让学习者自己的理解显现出来",
-        "针对这个误解选择学科表示或任务",
-        "让预测在证据中被检验和重组",
-        "把新的理解连接回正式学科表达"
+        "照着摆对了，自己摆又变回去",
+        "先让学生留下自己的猜测",
+        "用能看见的现象核对",
+        "换一边再看",
+        "让学生带别人做一次"
       ],
       "diagramStepNotes": [
-        "先抓住学习目标中需要形成的关系，而不是单纯增加事实、术语或讲解精度。",
-        "用画图、预测、解释或独立操作区分“会复述”与“实际怎样理解”。",
-        "任务要针对这个具体内容中的困难；换成一般性的活动或更漂亮的模型未必有效。",
-        "让学习者先作出可见预测，再与现象比较，才有机会修改原有关系模型。",
-        "直观经验最终仍要回到公式、术语和规范表示，形成可以在新情境中使用的理解。"
+        "小舟能够模仿老师放灯，独自做时仍把太阳放在影子方向。",
+        "白纸还没有影子，小舟用纸片选一个位置。",
+        "灯从左照，木杆挡住光。猜的地方还亮，影子去了另一边。",
+        "灯挪到右边，小舟把纸片越过木杆放到左边。",
+        "家长随意选个方位，小舟先预测影子，再开灯验证。"
       ],
       "mapping": [
-        "孩子能背规则、改对题、照着教师把日轨模型摆对 → 学科知识被正确呈现，并不代表学习者已经形成相同的概念关系。",
-        "抽走范例后，孩子又把灯放到影子一侧 → 独立任务暴露了被正确答案掩盖的原有理解。",
-        "开灯前先用纸片预测影子位置 → 教师针对“光源—物体—影子”的具体误解设计表示，让学习者的模型可见、可检验。",
-        "反复改变灯的位置和高度，再要求重新预测 → 针对性的证据促使学生重组具体学科关系，而不只是重复规则。",
-        "操场影子与日晷任务之后才重新连接太阳高度角和刻度 → PCK把学习经验重新接回正式学科知识，并检验能否迁移到新任务。"
+        "先让学生留下自己的猜测 → 白纸还没有影子，小舟用纸片选一个位置。",
+        "换一边再看 → 灯挪到右边，小舟把纸片越过木杆放到左边。"
       ],
-      "boundary": "学科教学知识不等于“实验越多越好”或“把内容讲得更简单”。不同概念可能需要实物、图像、文本、数学推导或其他专业表示。关键是教师既理解学科内容，也理解特定学习者怎样理解它，并据此选择能真正改变理解的教学方式。",
-      "reflection": "在你熟悉的学科里，哪一个概念学生常常能答对标准题，却会在新情境中重新出错？什么任务能让那个原有理解先显现出来？"
+      "boundary": "这个演示用来检验影子的方向。要把日晷拿来读时，还要核对摆放、方位和刻度。",
+      "reflection": "孩子说影子总在右边。你会怎么摆一个能让他先猜、再看清光从哪来的一次演示？"
     },
     "module": {
-      "intro": "A student can recite a rule, correct a worksheet and even arrange a model by following the teacher, yet repeat the same mistake in an independent task. This story focuses on the core of pedagogical content knowledge: how a teacher turns 'content I understand' into 'an experience this particular learner can genuinely understand.'",
-      "diagramTitle": "From knowing the content to transforming it for particular learners",
+      "intro": "A lamp and a sheet of paper can teach a precise idea when the teacher knows where the learner is likely to get stuck.",
+      "diagramTitle": "Mark the learner’s own prediction on blank paper",
       "diagramSteps": [
-        "Identify the relationship that is genuinely central to the concept",
-        "Make the learner's own understanding visible",
-        "Choose a disciplinary representation or task that targets the misconception",
-        "Let predictions be tested and reorganised through evidence",
-        "Reconnect the new understanding to formal disciplinary expression"
+        "Copying the setup hides the learner’s own idea",
+        "Ask the learner to commit to a prediction",
+        "Let the visible result answer the prediction",
+        "Switch sides and check again",
+        "Have the learner guide another person through it"
       ],
       "diagramStepNotes": [
-        "Begin with the relationship the learning goal actually requires, rather than simply adding more facts, terminology or explanatory precision.",
-        "Use drawing, prediction, explanation or independent action to distinguish being able to repeat an answer from how the learner actually understands the idea.",
-        "The task must target the difficulty in this specific content. A generic activity or a more attractive model may not help.",
-        "When learners make a visible prediction before comparing it with what happens, they have an opportunity to revise their existing relational model.",
-        "Concrete experience still needs to reconnect to formulas, terminology and standard representations so that the understanding can be used in new situations."
+        "He can copy the teacher’s lamp placement. Alone, he still puts the sun on the shadow side.",
+        "There is no shadow on the blank paper yet. He puts a slip where he expects it.",
+        "With the lamp on the left, the rod blocks the light. The marked spot stays bright.",
+        "The lamp moves right and he puts his slip down on the left, beyond the rod.",
+        "A parent picks a position. The learner predicts the shadow before switching the lamp on."
       ],
       "mapping": [
-        "The children could recite the rule, correct the worksheet and arrange the sun-path model by following the teacher → Correct presentation of subject knowledge does not mean that learners have formed the same conceptual relationships.",
-        "Once the example was removed, the children placed the lamp back on the shadow side → An independent task exposed the prior understanding that correct answers had been hiding.",
-        "Before switching on the lamp, the children used cards to predict where the shadow would fall → The teacher designed a representation specifically for the 'light source–object–shadow' misconception so that the learners' model became visible and testable.",
-        "The lamp's position and height were changed repeatedly, with a new prediction required each time → Targeted evidence encouraged students to reorganise a specific disciplinary relationship rather than merely repeat the rule.",
-        "Only after the outdoor shadow task and sundial work did the class reconnect the experience to solar altitude and scale markings → PCK reconnects learning experiences to formal subject knowledge and tests whether the understanding can transfer to a new task."
+        "Ask the learner to commit to a prediction → There is no shadow on the blank paper yet. He puts a slip where he expects it.",
+        "Switch sides and check again → The lamp moves right and he puts his slip down on the left, beyond the rod."
       ],
-      "boundary": "Pedagogical content knowledge does not mean that 'more experiments are always better' or that content should simply be made easier. Different concepts may require physical objects, diagrams, texts, mathematical derivations or other disciplinary representations. The key is that teachers understand both the subject matter and how particular learners are interpreting it, then choose a teaching approach that can genuinely change that understanding.",
-      "reflection": "In a subject you know well, which concept do students often answer correctly on standard questions but get wrong again in a new situation? What task could first make that prior understanding visible?"
+      "boundary": "This demonstration checks shadow direction. Using the sundial to tell time also requires checking its placement, orientation and markings.",
+      "reflection": "A child says every shadow goes to the right. How would you arrange a demonstration so they can predict first and then trace where the light comes from?"
     },
     "referencesZh": [
       {
@@ -2628,10 +2766,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "Science Week was only three days away, and just two of the twelve fifth-grade sundials could tell time even roughly. Teacher Yan moved the projects to the window and checked them one by one. The mistakes looked almost identical: many children had drawn the sun at the far end of the shadow, and their cardboard dials had been turned the same wrong way. Parents would visit on Friday, and every group was expected to explain its project on the spot. Yan had taught astronomy for years. There was nothing wrong with the solar heights, directions or seasonal paths on his blackboard, and the children's notebooks were copied neatly. For the first time, he thought three days might not be enough.\n\nThe next day, he drew the path of light in finer detail, added more arrows, and turned the brass sun-path model more slowly. The children could say together that 'light travels in straight lines.' They could move the sun to the correct side on a worksheet, and they could arrange the model correctly by following Yan's gestures. Then he took away the example, handed out a blank sheet, and asked them to position the lamp on their own. Within minutes, several children who had just answered correctly placed the lamp back on the shadow side. One boy even corrected his partner before reaching for the wrong side of his own board.\n\nYan had prepared ten more precise slides. Before lunch, instead of correcting the boy again, he stood a wooden figure on the table and asked him not to switch on the lamp yet, but to place a small card where he thought the shadow would appear. The card went between the lamp and the figure. Yan asked several other children to do the same. Soon cards lay on both sides of the figure. Children who could already recite the definition correctly were still making opposite predictions about the same relationship. Yan put the slides back in the drawer and left the figure, the lamp and a stack of small cards on the table.\n\nThat afternoon, everyone had to commit to a prediction before the lamp was switched on, without watching anyone else's result first. The lamp lit, and the dark shape stretched across the table. Yan moved the lamp from left to right and then slowly raised it, asking the children only to place their cards again before the next switch-on. By the third round, they were beginning to compare the position of the lamp, the object and the direction of the shadow as one relationship. The boy stared at his first drawing for a long time, then erased the sun from the end of the shadow. The paper grew rough under the eraser. He did not copy a new circle from the board. Instead, he moved the lamp to the other side and made another prediction first.\n\nThe next day, they took the same question outside. Each group first drew where the flagpole's shadow would be twenty minutes later, then traced the real shadow when the time came. Only after returning to the sundial tables did Yan write the relationships for solar altitude and the dial markings again. The children matched the formulas against the directions they had just drawn. During Friday's presentation, one group's sundial was still showing an incorrect time. The children did not turn to Yan for the answer. They checked whether the base was level, then moved the board to test the direction of the shadow. The final adjustment was to the scale markings, not to the side on which the sun belonged.\n\nAfter the parents had left, Yan found the first day's worksheet beside the rubbish bin. Every red correction on it was right, but at the bottom was a grey circle where a sun had been erased. He pinned the sheet beside his most accurate chart of the sun's path. One page was almost free of mistakes; the other was full of rubbed-out marks.",
-    "storyBodyZh": "科学周只剩三天，五年级十二组日晷里只有两组勉强能报时。严老师把作品搬到窗边逐个看，错误却几乎长得一样：不少孩子把太阳画在影子伸出去的那一端，纸板也跟着转反了。周五家长会来参观，每组都要现场解释自己的作品。严老师教天文学多年，黑板上的太阳高度、方位和季节轨迹没有一处错，孩子们的笔记也抄得整整齐齐。他第一次觉得，三天可能不够。\n\n第二天，他把光线路径画得更细，箭头加得更多，黄铜日轨模型也转得很慢。孩子们能齐声说出“光沿直线传播”，能在练习纸上把太阳改到正确一侧，也能照着严老师的手势把模型摆对。严老师抽走范例，换一张空白纸，再让他们自己放灯。几分钟后，几个刚答对的孩子又把灯放回影子那边。一个男孩甚至先替同桌指出了正确答案，轮到自己的纸板时，手却仍伸向了错误的一侧。\n\n严老师原本还准备了十张更精密的投影片。午休前，他没有再纠正那个男孩，而是把木偶立在桌上，让他先别开灯，只放一张纸片表示“影子会出现在哪里”。纸片落在灯和木偶之间。严老师又让另外几个孩子各自放一张，桌面很快分成两边。那些已经能说对定义的孩子，对同一个具体关系仍作出了相反预测。严老师把投影片收回抽屉，留下木偶、台灯和一叠小纸片。\n\n下午，每个人开灯前都必须先压下自己的预测，不能看别人结果后再改。灯一亮，黑影越过桌面。严老师把灯从左移到右，又慢慢抬高，只让大家在下一次开灯前重新放纸片。第三轮时，孩子们开始自己把“灯在哪里、物体在哪里、影子往哪边”放在一起比较。那个男孩盯着第一张图很久，最后用橡皮擦掉影子末端的太阳；纸被磨得发毛，他没有照着黑板补圆，而是先把灯换到另一边，又重新预测了一次。\n\n第二天，他们把同样的问题带到操场。每组先画出旗杆影子二十分钟后会在哪里，再沿真实影子描线。回到日晷桌前，严老师才重新写出太阳高度角和刻度关系。孩子们把公式同自己刚画过的影子方向一一对上。周五展示时，有一组日晷仍有偏差，孩子没有回头问答案，而是先检查底座是否水平，再移动纸板验证影子方向。最后调的是刻度，不是太阳所在的一侧。\n\n家长散去后，严老师在垃圾桶旁捡到第一天那张练习纸。纸上所有红笔答案都是对的，最下面却留着一个被擦得发灰的太阳圆圈。他把它钉在自己那张最准确的太阳轨迹图旁边。两张纸一张几乎没有错误，一张满是擦痕。",
-    "explanation": "Pedagogical Content Knowledge (PCK) is the specialised knowledge teachers use to transform particular subject matter into representations, examples, tasks, questions and explanations that particular learners can understand. It requires more than knowing the correct answer. Teachers also need to know what understandings and misconceptions learners commonly form about the specific content, and which representations can make those ideas visible.\n\nFor this reason, deep subject knowledge, additional explanation, or general 'hands-on activity' does not automatically create understanding. What matters is whether the teaching approach fits both the structure of the content and the learners' actual ideas: first diagnose how they understand it, then choose a targeted representation or task, allow new evidence to change the prior model, and finally reconnect the new understanding to formal terminology, formulas and disciplinary expression.",
-    "explanationZh": "学科教学知识（Pedagogical Content Knowledge, PCK）指教师把特定学科内容转化为特定学习者能够理解的表示、例子、任务、问题与解释的专门知识。它不仅要求教师知道“正确答案是什么”，还要知道学习者对这个具体内容容易形成哪些理解、误解，以及什么样的表示能把这些想法显现出来。\n\n因此，深厚的学科知识、更多讲解或一般性的“动手活动”都不会自动产生理解。关键在于教学方式是否与该内容的结构和学习者的实际想法相匹配：先诊断他们怎样理解，再选择有针对性的表示或任务，让新证据能够改变原有模型，最后再连接回正式术语、公式与规范表达。"
+    "storyBody": "Noah pressed a yellow paper sun onto the tip of the shadow. “It goes right here. The shadow’s like a string that reaches all the way to the sun.”\n\nHe was making a cardboard sundial to show at Friday’s science fair. A short wooden peg stood in the centre. The shadow he’d drawn stretched to the right. Ms Hart set a little battery lamp to the left of the peg, leaving it switched off. “This is our sun. With the shadow pointing right, the lamp goes here.” Noah moved his paper sun to match. Then she took the paper sun off again and handed him the lamp. He put the lamp on the right again.\n\nMs Hart had planned to run through the opening of the display one more time. She glanced at the clock. “Let’s leave the opening for now.” She took a sheet of white paper from the cupboard.\n\n“There’s no shadow on this sheet yet. Pick a spot where you think it’ll fall.”\n\nShe took the peg out of the cardboard and stood it upright in the middle of the sheet. Ms Hart set the lamp to its left, facing the peg. Noah slid a slip of paper between the lamp and the peg and took his hand away.\n\nThe lamp came on. The spot Noah had picked stayed bright. A shadow stretched from the foot of the peg in the other direction.\n\nNoah leaned over the desk and looked from one side to the other. “The spot I picked is still bright.”\n\n“What does the light hit first?” Ms Hart asked.\n\nNoah traced a line with his finger from the lamp until he reached the peg. “This bit of wood is in the way.”\n\nMs Hart turned the lamp off and moved it to the right. It still faced the peg from about the same distance. Noah held the slip in the air for a moment, then reached past the peg to set it down on the left. When the light came on, the shadow covered one corner of the slip.\n\nWith the peg back in the sundial, Noah picked up the paper sun again. He traced the drawn shadow back to the peg and carried on past it. That was where he stuck the sun.\n\nA parent came by on Friday. Noah handed him the lamp. “Don’t switch it on yet. You pick a side.”\n\nThe parent put the lamp to the front right of the peg and aimed it at the wood. Noah traced a line from the lamp to the peg, then kept going in the same direction. He set down the slip. “Right here. The peg’s in the way of the light.”\n\nThe lamp went on. The shadow covered a corner of the slip. A child stood watching beside them. Noah switched off the lamp and slid a blank slip of paper over to the child.\n\n“Pick a spot first.”",
+    "storyBodyZh": "小舟把一枚黄纸太阳按在影子尾巴上。“就该在这儿。影子像一根线，拉到太阳那里。”\n\n他画的是周五科学周要摆出来的纸板日晷。纸板中间立着一根短木杆，画上那道影子向右伸。严老师拿来一盏没开的小电池灯，放到木杆左边。“这盏灯当太阳。影子往右，灯就该在这儿。”小舟跟着把黄纸太阳挪到左边。等严老师把贴纸揭下来，将灯递给他，他又把灯放到了木杆右边。\n\n严老师原本要再带大家排练一遍开场。她看了眼钟。“开场词先放一放。”她从柜里抽出一张白纸。\n\n“这回纸上还没有影子。你来选，等会儿它会落在哪儿。”\n\n她把木杆从纸板上取下来，直直立在白纸中间。严老师把灯放到左边，对着木杆。小舟把一张小纸片放到灯和木杆之间，收回手。\n\n灯亮了。他选的地方还亮着，影子从木杆底下伸向另一边。\n\n小舟凑过去，来回看了两眼。“我选的那块还亮着。”\n\n严老师问：“灯照过来，先碰上什么？”\n\n小舟沿着灯照的方向一指，指尖在木杆前停住。“这根木头挡着呢。”\n\n严老师关了灯，把它挪到木杆右边，还是从原来那么远的地方往木杆照。小舟拿着纸片，手在空中停了一会儿，越过木杆，把纸片搁到左边。灯再亮，影子盖住纸片一角。\n\n把木杆装回纸板后，小舟重新拿起黄纸太阳。他用指头沿着画里的影子往回走，过了木杆，才把贴纸按下去。\n\n周五来了一位家长。小舟把灯交给他：“先别开。你随便挑一边。”\n\n家长把灯摆在木杆右前方，朝木杆照。小舟从灯那边比到木杆，再沿同一条线往前，放下纸片。“就这儿。木杆挡住了灯照过来的光。”\n\n灯一亮，影子盖住纸片一角。旁边还有个孩子在看。小舟关掉灯，把空白纸片推给他。\n\n“先选地方。”",
+    "explanation": "Noah could copy Ms Hart’s arrangement. Left to choose on his own, he still thought the shadow stretched towards the sun. She gave him a blank sheet and let him mark his guess. When the lamp went on, the peg blocked the light and the spot he’d picked stayed bright. Pedagogical content knowledge includes knowing where learners get stuck on a particular idea and choosing an example that helps them see what’s happening. Noah’s demonstration checked the direction of a shadow. Using the sundial to tell the time would also require checking its position and markings.",
+    "explanationZh": "严老师发现小舟照着摆就能摆对，自己摆时仍以为影子朝太阳伸。她换上空白纸，请他先留下自己的猜测。灯一开，木杆挡住了光，原先猜的地方却还亮着。学科教学知识是懂得怎样把一条具体知识教给眼前的学生，其中包括知道他们容易在哪里想岔，以及用什么例子帮他们看出来。这次展出验证了小舟对影子方向的判断。日晷能否读时，还要另行检查摆放和刻度。"
   },
   {
     "id": "0114-misconception-diagnosis",
@@ -2640,89 +2778,103 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0114",
     "fieldTitle": "Teacher training with subject specialisation",
     "fieldTitleZh": "学科专项教师培养",
-    "title": "The Apple Beside the Heavy Ball",
+    "title": "The Apple Beside the Heavier Ball",
     "titleZh": "苹果押在重球旁",
-    "summary": "The class can all write the accepted statement about equal acceleration, yet A-Luo still bets his lunch apple on the heavier ball. Teacher Su does not treat one wager as a diagnosis; she lets predictions and reasons become visible across a sequence of classroom comparisons.",
-    "summaryZh": "全班都会写对“同加速度”，阿洛却把午饭的苹果押在较重的球上。苏老师不把一次下注当作诊断，而是让预测和理由在一组对照中逐渐显形。",
+    "summary": "Owen bets an apple on the heavier ball. When two impacts are too close to tell apart, the teacher drops the same piece of paper two ways.",
+    "summaryZh": "阿洛拿苹果押重球先落。两声闷响太近，老师换成了同一张纸的两种落法。",
     "storyParagraphs": [
-      "The physics test was scheduled for Monday, and Teacher Su still had one final chapter to finish. At lunch on Friday, she was carrying the review sheets past the small platform outside the lab when she found A-Luo and several classmates arguing over two identical plastic shells. One had metal washers inside; the other was almost empty. A-Luo placed the apple from his lunch beside the heavier one. “Drop them from the same height—the heavy one gets there first.” That morning, the same students had written the sentence “Ignoring air resistance, objects fall with the same acceleration” perfectly on a quiz.",
-      "Su did not tell them who was right. She asked everyone to write a prediction and a reason before deciding whether to join the bet. A-Luo wrote, “Earth pulls harder on the heavy one, so it will keep getting farther ahead.” Jianing first copied the textbook statement, paused, and still put a check under “heavy ball first.” Two others wrote “same time,” but their only reason was “the teacher said so.” Su collected the papers without circling any of them.",
-      "They released the two balls together from the same height onto a cardboard box covered with thin paper. To their ears, the two impacts nearly merged, and the surface of the box showed no clear order. Su had them write only, “We could not distinguish the order in this trial,” not “They landed exactly together.” A-Luo looked at the short drop and said any difference might simply be too small to hear. Some agreed; others changed “heavy ball first” to “about the same.” Su did not use the result to announce a law. Instead, she took one sheet of scrap paper and marked a release height on the wall. She asked everyone to predict how the same sheet would fall first when released flat, and then after it was crumpled into a tight ball and released from the same marked height.",
-      "This time the predictions spread out. A-Luo still thought lighter objects should be slower, though he added, “Crumpling it might make a difference.” Su first kept the sheet flat and released it by itself from the marked height; the class watched it sway as it fell through the air. She picked up the same sheet, crumpled it tightly, asked everyone to keep or revise the second prediction, and released it by itself from the same marked height. This time the paper ball did not show the same obvious fluttering. She unfolded the paper again so A-Luo could see it had not been replaced, then asked what kind of next comparison would keep “mass” and “shape” from changing at the same time. Several students proposed repeating the test with objects of the same shape but different masses. Someone else pointed out that air was always present in the classroom, so they would also need a way to reduce its influence if they wanted to separate the question more cleanly.",
-      "The bell had already rung, and the review sheets were still stacked untouched on the desk. Su asked the students to return to their original prediction sheets and change only what they were now willing to change. Some crossed out “the heavy one definitely arrives first.” Some crossed out only “definitely.” A-Luo struck through half of “heavier means faster” and wrote, “If the shape is the same, I want to look again.” Su collected the different revisions as they were. She did not sort them into one finished conclusion. The final chapter remained unfinished that day.",
-      "On Monday, the test was moved back by one lesson. Su returned the prediction sheets without scores and left one line at the bottom of each: “Next time, what evidence would make you change your judgment?” A-Luo did not erase his original wager. Under it, he added two conditional predictions, one beginning “if the shape is the same,” the other “if the effect of air is smaller.” After class, he picked up the apple from the edge of the lab bench and put it back in his bag. The half-crossed-out reason was still on the page."
+      "“Write it down first. Keep it to yourself.” Ms Patel handed out slips of paper. “If I drop both balls from the same height, which one hits the mat first? Write down why.”",
+      "The plastic balls were the same size. The one with the black dot was heavier. It had metal washers fixed inside. Owen finished writing and turned his slip face down. Once the last pupil had put down their pen, he nudged his lunch apple beside the ball with the dot.",
+      "“My bet’s on this one.”",
+      "Ms Patel waited for everyone to finish, then asked to hear their reasons.",
+      "Owen turned over his slip. “Earth pulls harder on the heavier ball, so it’ll definitely land first.”",
+      "Ella had written “Together.” She gave the rule they’d learnt that morning. “If you ignore air resistance, they fall with the same acceleration.”",
+      "Ms Patel collected the slips. There were two problems left on the revision sheet. They could wait. She held the balls still over a soft mat, their bottoms roughly level, and tried to let both go at once. There was a short, muffled thud.",
+      "“I couldn’t hear which hit first,” Owen said, still looking at the balls. “I couldn’t see if you let go at the same time either.”",
+      "“Neither could I.” Ms Patel put a short strip of tape on the wall beside the mat and picked up a sheet of scrap paper. “I’ll drop it flat once, then scrunch it up and drop it from here again. Will it take the same time?”",
+      "“The same sheet?” Owen looked down and wrote, “Yes. It’ll weigh the same.”",
+      "Ms Patel held the sheet flat by its edges and gently took her hands away. The paper flipped over and drifted down. Ms Patel picked it up, scrunched it into a ball and dropped it from the same height. It hit the mat much sooner.",
+      "“But it’s still the same paper.” Owen was looking at the mat. He spoke more slowly this time.",
+      "Ms Patel handed back their first slips. On Ella’s she’d written, “Imagine there’s no air resistance. Gravity pulls harder on the heavier ball. Why do the two still have the same acceleration?” On Owen’s it said, “What would you record next time to see which landed first?”",
+      "“You can keep the bit about Earth pulling harder on the heavier ball,” she said.",
+      "Owen crossed out “definitely”. He looked at his sentence, then drew a line through “so it’ll land first” as well. Underneath he wrote: Film it in slow motion. See when each ball leaves her hand. Then see when it touches the mat.",
+      "The bell rang. Ms Patel put the balls away and Owen tucked the apple back into his lunchbox."
     ],
     "storyParagraphsZh": [
-      "星期一就要考物理，苏老师还差最后一章没有讲完。周五午休，她抱着复习卷经过实验室外的小平台，看见阿洛和几个同学围着两只外形相同的塑料球壳争论：一只里面装了金属垫片，另一只几乎是空的。阿洛把午饭里的苹果放到较重那只旁边：“同一高度松手，重的一定先到。”上午的小测里，这几个人刚刚把“不计空气阻力时，下落加速度相同”写得一个字都不错。",
-      "苏老师没有先说谁对。她让每个人在纸上写下预测和理由，再决定要不要下注。阿洛写：“地球拉重的更用力，所以它会越来越领先。”佳宁先写了黑板上的标准句子，停了一会儿，却仍在“重球先到”下面画了勾。还有两个人写“应该同时”，理由却只是“老师说过”。纸收上来后，苏老师没有给任何一张画圈。",
-      "他们把两只球从同一高度同时松开，落在铺着薄纸的纸箱上。两声在教室里听起来几乎叠在一起，箱面也看不出明确先后。苏老师让大家在记录栏只写“这次没有分清先后”，没有写“完全同时”。阿洛看了看高度，说也许差别太小，耳朵听不出来。有人同意，也有人把“重球先到”改成了“差不多同时”。苏老师没有用这一下宣布定律，而是拿出一张打印废纸，在墙边标出一个释放高度。她让大家先写下预测：同一张纸先平展释放，再揉成紧团从同一标记高度释放时，各自会怎样下落。",
-      "这一次，预测分得更开。阿洛仍认为轻的东西应该慢，只是在理由后面加了“揉成团可能会不一样”。苏老师先让纸保持平展，从标记高度单独放手；大家看到它在空气里摆动着落下。她捡回同一张纸，揉成紧团，让大家保留或修改第二次预测，再从同一标记高度单独放手。这一次，纸团没有出现前一次那样明显的飘摆。她又把纸展开，让阿洛确认纸没有换过，只问下一组该怎样比，才能让“重量”和“形状”不要同时改变。几个学生开始提议用外形相同但重量不同的球重新测；也有人说，在教室里空气一直存在，还得想办法让它的影响更小，才能把问题分得更清楚。",
-      "上课铃已经响了，复习卷仍整叠放在讲台上。苏老师让学生回到最初那张预测纸，只改自己现在愿意改的部分。有人把“重的一定先到”整个划掉；有人只划掉“一定”；阿洛把“更重所以更快”划掉一半，改成“如果形状一样，我还想再看一次”。苏老师把这些不同的改法按原样收走，没有把它们归成一个已经完成的结论。最后一章当天没有讲完。",
-      "星期一，测验往后挪了一节课。苏老师把预测纸发回，没有打分，只在每张纸下留了一行：“下一次，什么证据会让你改判断？”阿洛没有擦掉最初的赌注。他在下面添了两个带条件的预测，一个写“形状相同”，另一个写“空气影响更小”。下课后，他把苹果从实验台边拿起来，塞回书包；那句被划掉一半的理由仍留在纸上。"
+      "“先写，别说出来。”苏老师把小纸片发下去。“这两只球从一样高的地方松手，哪只先到垫子？写一个理由。”",
+      "两只塑料球一样大。带黑点的那只沉一些，里面固定着金属垫片。阿洛写完，把纸翻扣在桌上。等最后一个同学也搁下笔，他才把午饭里的苹果往黑点球旁一推。",
+      "“我押这只。”",
+      "苏老师等大家都写完，才请他们念出理由。",
+      "阿洛念出自己写的话：“地球拉重球更用力，所以它一定先落。”",
+      "文文写的是“一起到”。她给出的理由，是上午刚背过的那句：“不计空气阻力时，下落的加速度一样。”",
+      "苏老师收起写着理由的纸片。复习单还有两道题，她留到下次。她把两只球停在软垫上方，让球底大致齐平，尽量一起松手。下面传来一阵短短的闷响。",
+      "“我听不出谁先碰垫子。”阿洛还盯着两只球，“也没看出是不是一起松手的。”",
+      "“我也没看清。”苏老师在软垫旁的墙上贴了一小截胶带，从讲台上拿了张废纸。“先平着放一回，再揉成团从这儿放。会一样快吗？”",
+      "“就这一张纸？”阿洛低头写：会，重量又没变。",
+      "苏老师托着纸的两边，把手轻轻移开。纸在空中翻了一下，慢悠悠落下去。苏老师捡起来，揉成团，从同一高度再放一次。纸团很快碰到垫子。",
+      "“可它还是那张纸。”阿洛看着垫子，说得比刚才慢了些。",
+      "苏老师把最初两张小纸还给他们。文文的纸上多了一问：“不算空气阻力，重球受的力更大。为什么加速度还是一样？”阿洛的纸上写着：“要看清先后，下回你想记下什么？”",
+      "“地球拉重球更用力，这句可以留。”她说。",
+      "阿洛划掉“一定”，看了一会儿，又把后半句划掉。他在下头写：下次拍慢动作，先看两只手是不是一起放，再看哪只先碰到垫子。",
+      "铃响了。苏老师收起两只球，阿洛把苹果装回饭盒。"
     ],
     "conceptName": "Misconception diagnosis",
     "conceptNameZh": "错误概念诊断",
     "explanationParagraphs": [
-      "Misconception diagnosis looks for explanations that repeatedly shape judgments across situations rather than merely marking answers right or wrong. Predictions, reasons, confidence, and carefully chosen contrasts can help distinguish a more stable alternative idea from an accidental error, but any diagnosis remains revisable. The falling-object comparisons in the story provide diagnostic evidence only under classroom conditions with a short drop, limited observational resolution, and air resistance. They cannot by themselves prove a strict physical law under ideal conditions, nor can one counterexample automatically complete conceptual change."
+      "Owen was right about one thing. Earth does pull harder on the heavier ball. He also thought that fact settled which ball would land first. Ella knew the rule and its condition, and Ms Patel still wanted to hear her explanation. Diagnosing a misconception means finding out how a student made a judgement and choosing a new case that tests that reasoning. The same sheet fell differently when crumpled, so weight alone couldn’t explain both drops. The class couldn’t tell which ball landed first, and the slow-motion check is still to come. When air resistance is negligible, gravity pulls in proportion to mass, so both balls fall with the same acceleration at the same location."
     ],
     "explanationParagraphsZh": [
-      "错误概念诊断寻找的是在不同情境中反复产生判断的解释，而非只标记对错。预测、理由、信心和经过选择的对照情境，可以帮助区分较稳定的误解与偶然失误，但诊断本身始终是可修正的。故事中的落体比较只是在有限高度、有限观察分辨率且存在空气阻力的课堂条件下提供诊断证据，不能单独证明理想条件下的严格物理定律，也不能让一次反例自动完成概念改变。"
+      "阿洛说对了一半，重球受到的重力确实更大。他还以为靠这一点就能断定重球先落。文文写出了带条件的规则，苏老师还想听她自己的解释。错误概念诊断要问学生怎么得出判断，再换个能分辨几种解释的例子。同一张纸的落法变了，说明重量解释不了全部。两球那一下看不出先后，慢动作还待验证。在同一地点忽略空气阻力时，质量越大，重力也按同样比例增大，所以两球的下落加速度相同。"
     ],
     "mode": "lens-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "错误概念诊断的对象不是单个错答案，而是学习者在不同情境中反复调用的解释。苏老师先让预测与理由外显，再用条件逐步不同的课堂对照观察学生如何保留、修正或重新表述原有解释。这些落体观察受空气阻力和现场分辨率限制，它们用于诊断学生怎样解释证据，而不是单独证明理想条件下的严格定律。",
-      "diagramTitle": "从答案分歧追踪到可检验的解释模型",
+      "intro": "先听学生为什么这么猜，再拿能区分几种解释的证据来检验。",
+      "diagramTitle": "听出学生用什么理由猜哪只球先落",
       "diagramSteps": [
-        "发现标准答案与新情境预测出现不一致",
-        "要求学生先外显预测、理由与条件",
-        "用对照任务区分可能的解释",
-        "观察解释在新证据下如何坚持、修正或转移",
-        "形成暂时诊断并据此设计下一轮证据"
+        "先各自写判断和理由",
+        "把对的部分和过度推论分开",
+        "承认当前演示分辨不出来",
+        "改变一个能区分解释的条件",
+        "把后续验证交回学生"
       ],
       "diagramStepNotes": [
-        "会复述正确句子不等于在新问题中会调用同一解释；一次答错也不等于已经存在稳定误解。",
-        "预测和理由比单独的对错更能显示当前正在起作用的推理。",
-        "对照应尽量只改变关键条件。故事中的简易落体观察分辨率有限、空气阻力也没有被消除；同一张纸的两次释放虽然采用同一标记高度，但仍是手工先后释放且没有精确计时，因此只能比较课堂中观察到的下落过程，不能写成严格的速度测量或物理定律证明。",
-        "反常结果不会自动替换原有解释。学生可能削弱、限定或重新解释原来的主张，因此需要跟踪变化过程。",
-        "诊断是下一步教学设计的依据，不是标签；教师还需要通过更多情境检查新解释是否稳定。"
+        "阿洛猜重球先落。文文写出忽略空气阻力时的规则。",
+        "重球所受重力确实更大，单凭这一点还不能推出谁先落。",
+        "两球落垫的声音太近，也看不清是不是一起松手。",
+        "同一张纸展开和揉成团，从同一高度落下的表现不一样。",
+        "阿洛想拍慢动作看松手和碰垫先后，文文再解释质量和加速度。"
       ],
       "mapping": [
-        "小测全对却下注重球 → 规范答案与实际预测所依赖的解释发生分离。",
-        "先写预测与理由 → 把原本隐藏的因果想法转为可比较证据。",
-        "两只同形状不同重量的球 → 在这次课堂观察的分辨率内没有看出明确先后，使“重的一定先到”受到质疑，但并不单独证明严格同时。",
-        "同一张纸先平展、再揉团，并从同一标记高度先后释放 → 在质量不变而形状改变时比较两次可见的下落过程，让空气阻力成为不能忽略的解释条件；但手工释放、肉眼观察和无精确计时限制了结论。",
-        "学生只修改理由的一部分 → 诊断关注解释怎样改变，而不是把一次实验当作理解已经完成。"
+        "把对的部分和过度推论分开 → 重球所受重力确实更大，单凭这一点还不能推出谁先落。",
+        "改变一个能区分解释的条件 → 同一张纸展开和揉成团，从同一高度落下的表现不一样。"
       ],
-      "boundary": "错误概念并不一定是完整、稳定且跨情境一致的“错误理论”。学生可能同时拥有多个片段化解释，并随任务调用不同知识。此外，故事中的短距离落体只是一种课堂近似观察：肉眼和听觉的时间分辨率有限，空气阻力也始终存在，所以“没有分清先后”不等于严格同时，纸张对照也不能单独证明真空中的运动规律。一次演示、一次预测或一次改口都不足以确认概念已经改变；诊断仍需跨情境继续比较预测、理由与证据。",
-      "reflection": "如果苏老师只看上午小测，或只看第一次两球几乎同时落下，她分别会把哪些仍在变化的解释当成已经解决？"
+      "boundary": "平纸和纸团说明质量不能解释全部。课堂两球演示没有确认谁先到。在同一地点且忽略空气阻力时，两球加速度相同。",
+      "reflection": "学生说大磁铁一定比小磁铁吸得远。你会如何先问理由，再找一个能区分说法的观察？"
     },
     "module": {
-      "intro": "The target of misconception diagnosis is not a single wrong answer, but the explanation a learner repeatedly calls on across situations. Su first makes predictions and reasons visible, then uses classroom comparisons with gradually separated conditions to see how students preserve, revise, or restate their explanations. These falling-object observations are limited by air resistance and by what can be distinguished in the classroom; they are used to diagnose how students interpret evidence, not to prove an idealized law by themselves.",
-      "diagramTitle": "From conflicting answers to an explanation that can be tested",
+      "intro": "Hear the reason for a prediction first, then look for evidence that can distinguish explanations.",
+      "diagramTitle": "Find the reasoning behind a prediction about two falling balls",
       "diagramSteps": [
-        "Notice a mismatch between a standard answer and a prediction in a new situation",
-        "Ask students to make their prediction, reason, and conditions explicit",
-        "Use contrasting tasks to separate possible explanations",
-        "Observe how explanations persist, shift, or become qualified in response to new evidence",
-        "Form a tentative diagnosis and use it to design the next evidence"
+        "Ask each student for an answer and a reason",
+        "Separate the valid claim from the extra inference",
+        "Acknowledge what the demonstration cannot resolve",
+        "Change a condition that can separate explanations",
+        "Let students plan what evidence to collect next"
       ],
       "diagramStepNotes": [
-        "Being able to repeat a correct statement does not guarantee that the same explanation will be used in a new problem; one wrong answer also does not prove a stable misconception.",
-        "Predictions and reasons reveal more about the explanation currently in use than right/wrong scoring alone.",
-        "Contrasts should change key conditions as cleanly as possible. The simple falling observations in the story have limited resolution and do not remove air resistance. Although the same sheet is released twice from the same marked height, the releases are sequential, done by hand, and not precisely timed. They therefore support comparison of the observed falling processes, not a precise speed measurement or proof of a physical law.",
-        "An unexpected result does not automatically replace an existing explanation. Learners may weaken, qualify, or reinterpret a claim, so the change in reasoning needs to be tracked.",
-        "Diagnosis is a basis for the next teaching move, not a label. Further situations are still needed to see whether a revised explanation holds."
+        "One student predicts the heavier ball will land first. The other gives the rule that applies without air resistance.",
+        "The heavier ball is pulled by a larger gravitational force. That alone does not settle which lands first.",
+        "The impacts are hard to distinguish, and it is unclear whether both balls were released together.",
+        "The same paper behaves differently flat and crumpled when dropped from the same height.",
+        "One wants slow motion for release and impact. The other is asked to explain mass and acceleration."
       ],
       "mapping": [
-        "A perfect quiz answer followed by a bet on the heavy ball → the accepted statement and the explanation used for prediction have come apart.",
-        "Writing predictions and reasons before the drop → hidden causal thinking becomes evidence that can be compared.",
-        "Two same-shaped balls with different masses → within the resolution of this classroom observation, no clear order is seen; this challenges “the heavier one must arrive first” without proving exact simultaneity.",
-        "The same sheet released flat and then crumpled, sequentially from the same marked height → with mass unchanged and shape altered, the class can compare the visible falling processes and recognize air resistance as a relevant condition; hand release, visual observation, and the lack of precise timing limit the conclusion.",
-        "Students revise only parts of their reasons → diagnosis follows how explanations change instead of treating one demonstration as completed understanding."
+        "Separate the valid claim from the extra inference → The heavier ball is pulled by a larger gravitational force. That alone does not settle which lands first.",
+        "Change a condition that can separate explanations → The same paper behaves differently flat and crumpled when dropped from the same height."
       ],
-      "boundary": "A misconception is not necessarily a complete, stable, and context-independent “wrong theory.” Students may hold several partial explanations and call on different knowledge in different tasks. The short classroom drops in this story are also only approximate observations: human hearing and vision have limited temporal resolution, and air resistance is always present. “We could not distinguish the order” therefore does not mean “they were exactly simultaneous,” and the paper comparison does not by itself prove motion in a vacuum. One demonstration, one prediction, or one change of wording is not enough to confirm conceptual change; diagnosis requires continued comparison of predictions, reasons, and evidence across situations.",
-      "reflection": "If Su looked only at the morning quiz, or only at the first ball-drop trial, which ideas still in flux might she mistake for settled understanding?"
+      "boundary": "Flat and crumpled paper show that mass is not the whole explanation. The ball trial did not settle the order. Without air resistance at the same location, their accelerations are equal.",
+      "reflection": "A student says a large magnet must pull from farther away than a small one. How would you ask for the reason and look for a comparison?"
     },
     "referencesZh": [
       {
@@ -2771,10 +2923,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The physics test was scheduled for Monday, and Teacher Su still had one final chapter to finish. At lunch on Friday, she was carrying the review sheets past the small platform outside the lab when she found A-Luo and several classmates arguing over two identical plastic shells. One had metal washers inside; the other was almost empty. A-Luo placed the apple from his lunch beside the heavier one. “Drop them from the same height—the heavy one gets there first.” That morning, the same students had written the sentence “Ignoring air resistance, objects fall with the same acceleration” perfectly on a quiz.\n\nSu did not tell them who was right. She asked everyone to write a prediction and a reason before deciding whether to join the bet. A-Luo wrote, “Earth pulls harder on the heavy one, so it will keep getting farther ahead.” Jianing first copied the textbook statement, paused, and still put a check under “heavy ball first.” Two others wrote “same time,” but their only reason was “the teacher said so.” Su collected the papers without circling any of them.\n\nThey released the two balls together from the same height onto a cardboard box covered with thin paper. To their ears, the two impacts nearly merged, and the surface of the box showed no clear order. Su had them write only, “We could not distinguish the order in this trial,” not “They landed exactly together.” A-Luo looked at the short drop and said any difference might simply be too small to hear. Some agreed; others changed “heavy ball first” to “about the same.” Su did not use the result to announce a law. Instead, she took one sheet of scrap paper and marked a release height on the wall. She asked everyone to predict how the same sheet would fall first when released flat, and then after it was crumpled into a tight ball and released from the same marked height.\n\nThis time the predictions spread out. A-Luo still thought lighter objects should be slower, though he added, “Crumpling it might make a difference.” Su first kept the sheet flat and released it by itself from the marked height; the class watched it sway as it fell through the air. She picked up the same sheet, crumpled it tightly, asked everyone to keep or revise the second prediction, and released it by itself from the same marked height. This time the paper ball did not show the same obvious fluttering. She unfolded the paper again so A-Luo could see it had not been replaced, then asked what kind of next comparison would keep “mass” and “shape” from changing at the same time. Several students proposed repeating the test with objects of the same shape but different masses. Someone else pointed out that air was always present in the classroom, so they would also need a way to reduce its influence if they wanted to separate the question more cleanly.\n\nThe bell had already rung, and the review sheets were still stacked untouched on the desk. Su asked the students to return to their original prediction sheets and change only what they were now willing to change. Some crossed out “the heavy one definitely arrives first.” Some crossed out only “definitely.” A-Luo struck through half of “heavier means faster” and wrote, “If the shape is the same, I want to look again.” Su collected the different revisions as they were. She did not sort them into one finished conclusion. The final chapter remained unfinished that day.\n\nOn Monday, the test was moved back by one lesson. Su returned the prediction sheets without scores and left one line at the bottom of each: “Next time, what evidence would make you change your judgment?” A-Luo did not erase his original wager. Under it, he added two conditional predictions, one beginning “if the shape is the same,” the other “if the effect of air is smaller.” After class, he picked up the apple from the edge of the lab bench and put it back in his bag. The half-crossed-out reason was still on the page.",
-    "storyBodyZh": "星期一就要考物理，苏老师还差最后一章没有讲完。周五午休，她抱着复习卷经过实验室外的小平台，看见阿洛和几个同学围着两只外形相同的塑料球壳争论：一只里面装了金属垫片，另一只几乎是空的。阿洛把午饭里的苹果放到较重那只旁边：“同一高度松手，重的一定先到。”上午的小测里，这几个人刚刚把“不计空气阻力时，下落加速度相同”写得一个字都不错。\n\n苏老师没有先说谁对。她让每个人在纸上写下预测和理由，再决定要不要下注。阿洛写：“地球拉重的更用力，所以它会越来越领先。”佳宁先写了黑板上的标准句子，停了一会儿，却仍在“重球先到”下面画了勾。还有两个人写“应该同时”，理由却只是“老师说过”。纸收上来后，苏老师没有给任何一张画圈。\n\n他们把两只球从同一高度同时松开，落在铺着薄纸的纸箱上。两声在教室里听起来几乎叠在一起，箱面也看不出明确先后。苏老师让大家在记录栏只写“这次没有分清先后”，没有写“完全同时”。阿洛看了看高度，说也许差别太小，耳朵听不出来。有人同意，也有人把“重球先到”改成了“差不多同时”。苏老师没有用这一下宣布定律，而是拿出一张打印废纸，在墙边标出一个释放高度。她让大家先写下预测：同一张纸先平展释放，再揉成紧团从同一标记高度释放时，各自会怎样下落。\n\n这一次，预测分得更开。阿洛仍认为轻的东西应该慢，只是在理由后面加了“揉成团可能会不一样”。苏老师先让纸保持平展，从标记高度单独放手；大家看到它在空气里摆动着落下。她捡回同一张纸，揉成紧团，让大家保留或修改第二次预测，再从同一标记高度单独放手。这一次，纸团没有出现前一次那样明显的飘摆。她又把纸展开，让阿洛确认纸没有换过，只问下一组该怎样比，才能让“重量”和“形状”不要同时改变。几个学生开始提议用外形相同但重量不同的球重新测；也有人说，在教室里空气一直存在，还得想办法让它的影响更小，才能把问题分得更清楚。\n\n上课铃已经响了，复习卷仍整叠放在讲台上。苏老师让学生回到最初那张预测纸，只改自己现在愿意改的部分。有人把“重的一定先到”整个划掉；有人只划掉“一定”；阿洛把“更重所以更快”划掉一半，改成“如果形状一样，我还想再看一次”。苏老师把这些不同的改法按原样收走，没有把它们归成一个已经完成的结论。最后一章当天没有讲完。\n\n星期一，测验往后挪了一节课。苏老师把预测纸发回，没有打分，只在每张纸下留了一行：“下一次，什么证据会让你改判断？”阿洛没有擦掉最初的赌注。他在下面添了两个带条件的预测，一个写“形状相同”，另一个写“空气影响更小”。下课后，他把苹果从实验台边拿起来，塞回书包；那句被划掉一半的理由仍留在纸上。",
-    "explanation": "Misconception diagnosis looks for explanations that repeatedly shape judgments across situations rather than merely marking answers right or wrong. Predictions, reasons, confidence, and carefully chosen contrasts can help distinguish a more stable alternative idea from an accidental error, but any diagnosis remains revisable. The falling-object comparisons in the story provide diagnostic evidence only under classroom conditions with a short drop, limited observational resolution, and air resistance. They cannot by themselves prove a strict physical law under ideal conditions, nor can one counterexample automatically complete conceptual change.",
-    "explanationZh": "错误概念诊断寻找的是在不同情境中反复产生判断的解释，而非只标记对错。预测、理由、信心和经过选择的对照情境，可以帮助区分较稳定的误解与偶然失误，但诊断本身始终是可修正的。故事中的落体比较只是在有限高度、有限观察分辨率且存在空气阻力的课堂条件下提供诊断证据，不能单独证明理想条件下的严格物理定律，也不能让一次反例自动完成概念改变。"
+    "storyBody": "“Write it down first. Keep it to yourself.” Ms Patel handed out slips of paper. “If I drop both balls from the same height, which one hits the mat first? Write down why.”\n\nThe plastic balls were the same size. The one with the black dot was heavier. It had metal washers fixed inside. Owen finished writing and turned his slip face down. Once the last pupil had put down their pen, he nudged his lunch apple beside the ball with the dot.\n\n“My bet’s on this one.”\n\nMs Patel waited for everyone to finish, then asked to hear their reasons.\n\nOwen turned over his slip. “Earth pulls harder on the heavier ball, so it’ll definitely land first.”\n\nElla had written “Together.” She gave the rule they’d learnt that morning. “If you ignore air resistance, they fall with the same acceleration.”\n\nMs Patel collected the slips. There were two problems left on the revision sheet. They could wait. She held the balls still over a soft mat, their bottoms roughly level, and tried to let both go at once. There was a short, muffled thud.\n\n“I couldn’t hear which hit first,” Owen said, still looking at the balls. “I couldn’t see if you let go at the same time either.”\n\n“Neither could I.” Ms Patel put a short strip of tape on the wall beside the mat and picked up a sheet of scrap paper. “I’ll drop it flat once, then scrunch it up and drop it from here again. Will it take the same time?”\n\n“The same sheet?” Owen looked down and wrote, “Yes. It’ll weigh the same.”\n\nMs Patel held the sheet flat by its edges and gently took her hands away. The paper flipped over and drifted down. Ms Patel picked it up, scrunched it into a ball and dropped it from the same height. It hit the mat much sooner.\n\n“But it’s still the same paper.” Owen was looking at the mat. He spoke more slowly this time.\n\nMs Patel handed back their first slips. On Ella’s she’d written, “Imagine there’s no air resistance. Gravity pulls harder on the heavier ball. Why do the two still have the same acceleration?” On Owen’s it said, “What would you record next time to see which landed first?”\n\n“You can keep the bit about Earth pulling harder on the heavier ball,” she said.\n\nOwen crossed out “definitely”. He looked at his sentence, then drew a line through “so it’ll land first” as well. Underneath he wrote: Film it in slow motion. See when each ball leaves her hand. Then see when it touches the mat.\n\nThe bell rang. Ms Patel put the balls away and Owen tucked the apple back into his lunchbox.",
+    "storyBodyZh": "“先写，别说出来。”苏老师把小纸片发下去。“这两只球从一样高的地方松手，哪只先到垫子？写一个理由。”\n\n两只塑料球一样大。带黑点的那只沉一些，里面固定着金属垫片。阿洛写完，把纸翻扣在桌上。等最后一个同学也搁下笔，他才把午饭里的苹果往黑点球旁一推。\n\n“我押这只。”\n\n苏老师等大家都写完，才请他们念出理由。\n\n阿洛念出自己写的话：“地球拉重球更用力，所以它一定先落。”\n\n文文写的是“一起到”。她给出的理由，是上午刚背过的那句：“不计空气阻力时，下落的加速度一样。”\n\n苏老师收起写着理由的纸片。复习单还有两道题，她留到下次。她把两只球停在软垫上方，让球底大致齐平，尽量一起松手。下面传来一阵短短的闷响。\n\n“我听不出谁先碰垫子。”阿洛还盯着两只球，“也没看出是不是一起松手的。”\n\n“我也没看清。”苏老师在软垫旁的墙上贴了一小截胶带，从讲台上拿了张废纸。“先平着放一回，再揉成团从这儿放。会一样快吗？”\n\n“就这一张纸？”阿洛低头写：会，重量又没变。\n\n苏老师托着纸的两边，把手轻轻移开。纸在空中翻了一下，慢悠悠落下去。苏老师捡起来，揉成团，从同一高度再放一次。纸团很快碰到垫子。\n\n“可它还是那张纸。”阿洛看着垫子，说得比刚才慢了些。\n\n苏老师把最初两张小纸还给他们。文文的纸上多了一问：“不算空气阻力，重球受的力更大。为什么加速度还是一样？”阿洛的纸上写着：“要看清先后，下回你想记下什么？”\n\n“地球拉重球更用力，这句可以留。”她说。\n\n阿洛划掉“一定”，看了一会儿，又把后半句划掉。他在下头写：下次拍慢动作，先看两只手是不是一起放，再看哪只先碰到垫子。\n\n铃响了。苏老师收起两只球，阿洛把苹果装回饭盒。",
+    "explanation": "Owen was right about one thing. Earth does pull harder on the heavier ball. He also thought that fact settled which ball would land first. Ella knew the rule and its condition, and Ms Patel still wanted to hear her explanation. Diagnosing a misconception means finding out how a student made a judgement and choosing a new case that tests that reasoning. The same sheet fell differently when crumpled, so weight alone couldn’t explain both drops. The class couldn’t tell which ball landed first, and the slow-motion check is still to come. When air resistance is negligible, gravity pulls in proportion to mass, so both balls fall with the same acceleration at the same location.",
+    "explanationZh": "阿洛说对了一半，重球受到的重力确实更大。他还以为靠这一点就能断定重球先落。文文写出了带条件的规则，苏老师还想听她自己的解释。错误概念诊断要问学生怎么得出判断，再换个能分辨几种解释的例子。同一张纸的落法变了，说明重量解释不了全部。两球那一下看不出先后，慢动作还待验证。在同一地点忽略空气阻力时，质量越大，重力也按同样比例增大，所以两球的下落加速度相同。"
   },
   {
     "id": "0114-disciplinary-literacy",
@@ -2783,91 +2935,115 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0114",
     "fieldTitle": "Teacher training with subject specialisation",
     "fieldTitleZh": "学科专项教师培养",
-    "title": "The Headline That Was Too Neat",
+    "title": "The Headline That Came Too Easily",
     "titleZh": "那条太顺的标题",
-    "summary": "Three trainee teachers can summarise the old materials in almost exactly the same way, yet none will sign off on the smooth conclusion. The issue is not whether they understood the documents, but how different disciplines decide what counts as evidence.",
-    "summaryZh": "三名实习教师都能把旧材料概括得一模一样，却没人肯替那个顺滑的结论签字；问题不在有没有读懂，而在不同学科怎样判断“这算不算证据”。",
+    "summary": "Eighteen minutes before deadline, the headline blames a factory. The editor cannot find a record that supports the claim.",
+    "summaryZh": "十八分钟后就要交头版。新标题指着一家工厂，编辑却找不到哪张纸能证明那个“把”字。",
     "storyParagraphs": [
-      "The school newspaper was going to print at five, and the cover story still needed final confirmation. Wen Cen projected the headline onto the screen: 'One Old Record Proves Who Polluted the River.' Only three documents lay on the table: a newspaper clipping from twenty years earlier, a page of water-quality test results, and a municipal penalty notice. They lined up neatly: residents saw the river change colour, the test found an abnormal result, and the upstream factory was later fined. The same factory was still operating in town. The headteacher had given Wen Cen only one reminder: do not write as proven what the materials had not actually proved. Four hours remained before layout closed.",
-      "Wen Cen first asked the three trainee teachers to write a thirty-character summary each without looking anything else up. The three summaries were almost identical: the river changed colour, the test was abnormal, the factory was fined. No one missed a date, a value or the amount of the penalty, and even the sequence of events was correct. Wen Cen printed the headline and asked all three to sign underneath it. Anlan, who taught history, did not pick up her pen. She turned back to the date on the newspaper. Taoyu, who taught chemistry, rotated the test sheet ninety degrees and looked again at the sampling point and units. Miko, who taught civics and law, found the line stating the legal basis of the penalty. Their summaries had just been the same. From this point onward, their reading split apart.",
-      "Anlan's check showed that the newspaper report had been published before the test result was released, and its phrase 'residents said' did not identify a source. Taoyu recalculated the units and found no copying error, but confirmed that the abnormal value came from only one downstream sample taken after heavy rain, which could not by itself identify a discharge source. Miko also verified the amount of the fine. The number was completely correct, but the penalty concerned late reporting, not a legal finding of responsibility for pollution. None of them had found a fake document or a numerical mistake, yet none would sign the same headline. Wen Cen looked at the clock and gave them ten minutes: each had to write one sentence stating the strongest claim the material could support in their own field. Not one sentence could carry the claim 'who polluted the river.'",
-      "With two hours left before print, Wen Cen did not drop the story. He spread the three documents across the long table and handed out three colours of pen. Anlan marked authorship, timing and sources. Taoyu marked measurement conditions and limits of inference. Miko marked the authority and legal effect of the documents. Sometimes the same line carried all three colours, but the questions beside it were different. The straight line Wen Cen had drawn on his draft—'discolouration → test → penalty → responsibility'—was broken at several points. The print room called to chase the page. He paid the rush fee and searched the municipal archive's public database for meeting minutes and a second round of testing.",
-      "The new materials still did not produce a culprit. Later indicators had returned to normal, the meeting minutes listed several possible sources, and the nature of the factory's penalty had not changed. The additional documents filled in the background, but they did not merge the three standards of evidence into one simple conclusion. Wen Cen removed the original headline and replaced it with 'How Evidence Holds Up a Claim About a River.' The article separated what the newspaper report, the measurements and the administrative document could each establish, and it left the unresolved parts unresolved on the page. The story went to print twenty minutes late, and it no longer had the striking answer it had begun with.",
-      "The next day, Wen Cen printed the first headline and pinned it to the office noticeboard. Beneath it he placed three narrow strips of paper: 'Who said this, and when?' 'How was this number produced?' 'What does this document have the authority to establish?' No one labelled the original headline 'misread.' At lunch, a student reporter came to borrow the old materials. After reading the first three documents, he said, 'So it was that factory.' Wen Cen did not answer. He simply pulled the three strips from under the drawing pin and handed them over. The student paused, then tucked all three into the file."
+      "At 4:42, Nora pulled the front-page proof out of the printer. She’d written the big headline at the top.",
+      "An upstream factory turned the river red",
+      "This was for the school paper’s column on old records. There were eighteen minutes left to send the page. Lucy drew a red line under “turned”.",
+      "“Which one says the factory made the water turn red?”",
+      "Nora, who was laying out the front page, pushed the three old records towards her. “Someone said they saw red water. One of the test readings went up. That factory got fined later.”",
+      "Lucy pulled the letter closer. It was twenty years old and unsigned. The writer said, “After the storm, I saw red water downstream.” The next sentence read: “I suspect it came from that factory upstream.”",
+      "“The red water is what they say they saw.” Nora put her finger on the word “suspect”. “The factory is their guess.”",
+      "The letter was dated before the test results were made public. Nora had assumed the writer had got the idea from the published results. She read to the end of the letter. It gave no reason for suspecting that factory.",
+      "Lucy laid the test results beside the letter and found the date and sampling site. “The dates fit the storm in the letter. The report lists one sample after it, from a spot downstream.”",
+      "Nora followed the row across the page. The table listed earlier readings from the same spot. This time the reading for colour was higher. “So it was redder?” Nora asked. Lucy turned the sheet towards her.",
+      "“It measures the strength of the colour. It doesn’t tell us which colour it was. Did they take a sample upstream after the storm?”",
+      "Nora read to the bottom of the table. There was only one sampling site after that storm.",
+      "She picked up the penalty notice. “We’ve still got this. It’s dated after the letter.”",
+      "“That’s the date they issued the notice.” Lucy slid the paper closer to Nora. “Look at what they fined the factory for.”",
+      "Failure to file the required report on time.",
+      "Nora selected “fined for pollution” in the draft and hit delete. Then she cleared the headline. It had run across three columns. The photograph and the text would have to move.",
+      "The clock read 4:52. Lucy looked at the letter. “What if we start with this?”",
+      "Nora typed a line.",
+      "The old letter that said the river was red",
+      "“It doesn’t hit as hard,” she said. She took out the sentence that pointed to the factory.",
+      "In an unsigned letter from twenty years ago, the writer said they had seen red water downstream after a storm. The report lists a higher colour reading at one downstream spot than in earlier tests at that same spot. The records don’t tell us what caused the colour the writer described.",
+      "Nora set the new headline in a narrower space. In the half column it freed up, she put a line from the letter, introduced by “the writer said”. “After the storm, I saw red water downstream.” At 4:58, she sent the new page to the print room."
     ],
     "storyParagraphsZh": [
-      "校报下午五点送印，封面故事还差最后确认。温岑把标题投到屏幕上：《一张旧表证明了谁污染河流》。桌上只有三份材料：二十年前的一张报纸剪页、一页水质检测表和一份市政处罚通知。它们排得很顺——居民发现河水变色，检测出现异常，上游工厂随后被罚。那家工厂如今仍在镇上营业，校长只提醒他一句：别把材料没有证明的事写成已经证明。版面还剩四小时。",
-      "温岑先让三名实习教师各写三十字摘要，不准查别的资料。三张纸几乎一样：河水变色，检测异常，工厂受罚。没有人漏掉日期、数值或处罚金额，连事件顺序也写对了。温岑把标题打印出来，请三个人在下面签名确认。学历史的安岚没有落笔，翻回报纸日期；学化学的陶宇把检测表转了九十度，重新看采样点和单位；学公民与法律的米珂则找到处罚依据那一行。刚才相同的摘要，从这里开始分开。",
-      "安岚核对后发现，报道刊出时检测结果尚未公布，“居民称”也没有指明来源；陶宇重算单位，没有发现抄错，却确认异常值只来自暴雨后的一个下游样本，不能据此定位排放源；米珂也核对了罚款金额，数字完全正确，但处罚针对逾期申报，并不是污染责任认定。三个人都没有找到“假材料”或计算错误，却仍不肯签同一个标题。温岑看着墙上的钟，只给他们十分钟：各写一句这份材料在自己领域里最多能支持到哪里。三句话没有一句能托住“谁污染了河流”。",
-      "离送印还有两小时，温岑没有删掉故事。他把三份材料铺满长桌，给三人三种颜色的笔。安岚标作者、时间与来源；陶宇标测量条件和推断范围；米珂标文件权限与法律效力。同一行文字有时叠着三种颜色，但旁边的问题并不相同。温岑原来画在稿纸上的那条直线——“变色→检测→处罚→责任”——被一处处截断。打印室打来电话催版，他付了加急费，又去市档案馆公开库找会议纪要和第二次检测。",
-      "新材料仍没有送来一个“元凶”：后续指标恢复正常，会议纪要列过几种可能来源，工厂处罚的性质也没有改变。更多材料补全了背景，却没有把三种证据标准合成一条简单结论。温岑撤下原题，改成《一条河水结论是怎样被证据撑住的》。正文分开写报道、测量和行政文件各自能说明什么，也把不能确定的地方留在纸上。文章晚了二十分钟送印，还少了一个原本很醒目的答案。",
-      "第二天，温岑把第一版标题打印出来，钉在办公室软木板上。标题下面压着三条窄纸：‘谁在什么时候说？’‘这个数字怎样得到？’‘这份文件有权证明什么？’没有人把标题标成“读错了”。午休时，一个学生记者来借旧材料，读完前三份就说：“所以就是那家工厂。”温岑没有回答，只把三条纸从图钉下抽出来递给他。学生停了一会儿，最后把三条全夹进了档案。"
+      "四点四十二分，温岑把头版校样从打印机里抽出来。最上面一行大字是她写的：",
+      "上游工厂把河染红了",
+      "这是校报的旧档案专栏。还差十八分钟交版。林乔拿红笔在“把”字下面划了一道。",
+      "“哪张纸上说，是工厂让水变红的？”",
+      "负责排头版的温岑把三张旧材料推过去。“有人说看见红水。检测也有一项高了。那家厂后来还挨了罚。”",
+      "林乔把来信拉到面前。信是二十年前写的，没有署名。写信人说：“暴雨过后，我看见下游的河水发红。”下一句才是：“我怀疑是上游那家工厂排的。”",
+      "“看见的是红水。”温岑说。她用手指压住“怀疑”两个字，“猜的是这家厂。”",
+      "来信日期比检测表的公开日期早。温岑本来以为写信人是看了公开的结果才起疑。她回到信末尾，那里没说他凭什么怀疑这家厂。",
+      "林乔把检测表放到信旁，找到了采样日期和地点。“日期和信上说的那场雨对得上。这张表在雨后只记了下游一个点。”",
+      "温岑顺着那一行看。表里还有几次更早在同一地点测得的读数。这一次色度高些。“颜色更红了？”温岑问。林乔把表转向她。",
+      "“这一栏只写颜色的深浅，没写是什么颜色。你看，雨后有上游的样本吗？”",
+      "温岑把整张表翻了一遍。那次雨后，表上就这一个采样点。",
+      "她最后拿起处罚单。“总还有这张。日期在来信之后。”",
+      "“那个日子是开单的日子。”林乔把单子往温岑面前推了推，“你看，罚的是这个。”",
+      "未按期提交申报材料。",
+      "温岑把屏幕上的“因污染被罚”选中，按了删除。标题也空下来。原先那行字撑足三栏，图和正文的位置都得重排。",
+      "墙上的钟走到了四点五十二分。林乔望着那封信，说：“要不就从这儿写起。”",
+      "温岑打下一行字。",
+      "那封说河水发红的旧信",
+      "“没刚才那么响。”她说着，删掉了导语里指向工厂的那一句。",
+      "二十年前的一封匿名信称，写信人在暴雨后看到下游河水发红。那场雨后的检测记录里，下游一处的色度高过同一地点往次的读数，现有材料说不清信里写的红水是怎么回事。",
+      "换窄的标题腾出半栏。温岑把“暴雨过后，我看见下游的河水发红”放进去，前面加了“写信人说”。四点五十八分，她把新版发给印刷室。"
     ],
     "conceptName": "Disciplinary literacy",
     "conceptNameZh": "学科读写能力",
     "explanationParagraphs": [
-      "Disciplinary literacy refers to the specialised practices different fields use when reading, writing, interpreting materials and testing claims. History, science, mathematics and other disciplines do not differ only in terminology. They also direct attention to different features, ask different questions, and apply different standards when deciding whether sources, data, symbols or texts are sufficient to support a conclusion.",
-      "General reading comprehension remains important, but being able to summarise the main idea and identify all the facts does not replace disciplinary judgement. As learners move into more specialised fields of knowledge, they also need to understand how that field produces and validates knowledge: what counts as evidence, how far the evidence can support a claim, and which uncertainties must remain visible. Disciplinary literacy does not require students to become miniature experts; it introduces them to the authentic ways a field judges knowledge."
+      "Different disciplines give us different questions to ask of the same headline. A historian checks who wrote the letter, when they wrote it and what they could have seen. A scientist asks where the sample came from and what other measurements make a fair comparison. A reader of an official notice looks for what the authority actually decided. Disciplinary literacy also shapes what we write. The headline and opening should reflect what the evidence can support."
     ],
     "explanationParagraphsZh": [
-      "学科读写能力（Disciplinary Literacy）指不同学科在阅读、写作、解释资料与检验主张时形成的专门实践。历史、科学、数学等领域不只是拥有不同术语，也会把注意力放在不同线索上，提出不同问题，并用不同标准判断来源、数据、符号或文本是否足以支持某个结论。",
-      "一般阅读理解仍然重要，但“能概括主旨、找全事实”并不能替代学科化判断。进入较专业的知识领域后，学习者还需要理解该领域怎样生产和验证知识：什么算证据、证据最多能支持到哪里、哪些不确定性必须保留。学科读写也不是要求学生成为缩小版专家，而是让他们开始使用该领域真实的知识判断方式。"
+      "同一条标题，可以用几种学科的读法来核对。历史阅读会问旧信是谁写的、何时写的，写信人亲眼看见了什么。科学阅读会问样本在哪里取、读数怎么和别处或往次比较。读公共文书时，要找到它究竟认定了什么。学科读写能力也包括把这些判断写进自己的句子，让标题和导语说到证据能支持的地方。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "三个人可以把同一批材料概括得几乎一样，却对“这能证明什么”给出不同答案。这个故事把一般阅读和学科读写区分开：真正专业的阅读，不只问材料说了什么，还要问这个领域凭什么相信它。",
-      "diagramTitle": "从读懂材料到按学科规则判断主张",
+      "intro": "信件、检测表和处罚单回答的问题不同，写标题时每样都要按各自的读法查。",
+      "diagramTitle": "让三种材料各说自己知道的那一点",
       "diagramSteps": [
-        "先准确理解材料表面的事实与主张",
-        "用本学科的问题重新分配注意力",
-        "按领域标准检查证据的来源与条件",
-        "限定证据能够支持的推断范围",
-        "用与证据强度相称的方式重新表达结论"
+        "先圈出标题说得过头的地方",
+        "读来信时分清目击和怀疑",
+        "读测量时看指标和取样位置",
+        "读处罚单时找到实际认定",
+        "按证据改标题和导语"
       ],
       "diagramStepNotes": [
-        "一般理解是起点：先读对日期、数字、事件和字面意思。",
-        "不同学科随后会关注来源与时序、测量条件、符号关系、文件权限等不同特征。",
-        "学科读写不是多找细节，而是知道本领域为什么把某些细节当作可信度和相关性的关键。",
-        "即使所有事实都真实，证据也可能不足以支持更强的因果、责任或解释性结论。",
-        "最终写作要随证据改变断言强度，并明确未知部分和还需要什么材料。"
+        "温岑写“上游工厂把河染红了”，林乔问哪份材料证明那个“把”。",
+        "匿名信说看见红水，对工厂的说法只是怀疑。",
+        "色度读数没有记是什么颜色。雨后只测了下游一个点。",
+        "处罚针对逾期申报，不能把开单日当成污染被坐实的日子。",
+        "新标题说这是封写红水的旧信，正文交代读数和现有材料的限制。"
       ],
       "mapping": [
-        "三名实习教师写出的三十字摘要几乎一样，日期和数值也都正确 → 一般阅读能力可以准确理解材料，但还没有进入各学科的证据判断。",
-        "安岚检查报道日期、来源和说法出现的时间 → 历史性阅读关注来源、时序和情境，以判断一项说法如何产生。",
-        "陶宇确认数值无误后仍检查采样点、天气和推断范围 → 科学阅读不仅看数字对不对，还看测量条件决定数据能说明什么。",
-        "米珂确认罚款真实，却区分申报违规与污染责任认定 → 法律与公民领域要判断文件权限、规则性质和证明效力。",
-        "增加会议纪要和第二次检测后仍不能写出“元凶” → 学科化判断不是普通事实核查或简单增加材料，而是按领域标准限制主张。"
+        "读来信时分清目击和怀疑 → 匿名信说看见红水，对工厂的说法只是怀疑。",
+        "读处罚单时找到实际认定 → 处罚针对逾期申报，不能把开单日当成污染被坐实的日子。"
       ],
-      "boundary": "学科读写能力并不否定通用阅读策略，也不是说每个学科只有一种固定读法。不同任务、子领域和文本类型会有差异。它强调的是：当结论依赖专业知识实践时，仅会概括、找主旨、核对事实或记术语通常不够，还要理解该领域怎样判断证据与主张。",
-      "reflection": "下一次你读一份专业材料时，除了问“它主要说什么”，还能不能再问：在这个学科里，这种证据最多有资格把结论推到哪里？"
+      "boundary": "材料互相接近并不能自动支持因果。每种读法都要弄清出处、测量方式或文书的实际含义。",
+      "reflection": "要报道一次道路积水，手上有居民消息、雨量表和施工罚单。你会分别核对什么？"
     },
     "module": {
-      "intro": "Three people can summarise the same documents almost identically yet give different answers to the question 'What does this prove?' This story separates general reading from disciplinary literacy: professional reading asks not only what a text says, but why a particular field would accept it as evidence.",
-      "diagramTitle": "From understanding a document to judging a claim by disciplinary rules",
+      "intro": "A letter, a measurement table and a penalty notice answer different questions. A headline has to respect what each can support.",
+      "diagramTitle": "Let each of three records say what it can support",
       "diagramSteps": [
-        "First understand the document's surface facts and claims accurately",
-        "Redistribute attention using the questions of the discipline",
-        "Check the source and conditions of the evidence against disciplinary standards",
-        "Limit the range of inference the evidence can support",
-        "Restate the conclusion in language proportionate to the strength of the evidence"
+        "Mark the leap in the headline",
+        "Distinguish eyewitness description from suspicion",
+        "Check what was measured and where",
+        "Check what the notice actually found",
+        "Rewrite the headline and introduction to fit the records"
       ],
       "diagramStepNotes": [
-        "General comprehension is the starting point: first read the dates, numbers, events and literal meaning correctly.",
-        "Different disciplines then attend to different features, such as source and chronology, measurement conditions, symbolic relationships, or the authority of a document.",
-        "Disciplinary literacy is not simply noticing more details. It means understanding why a field treats certain details as central to credibility and relevance.",
-        "Even when every stated fact is true, the evidence may still be insufficient for a stronger causal, responsibility-based or explanatory conclusion.",
-        "The final writing should adjust the strength of its claims to match the evidence, while making clear what remains unknown and what additional material would be needed."
+        "The draft blames the factory. The editor asks where the evidence for that causal claim is.",
+        "The anonymous letter reports red water but only suspects the factory.",
+        "The colour reading does not specify a hue. Just one downstream site was sampled after the rain.",
+        "The penalty concerns late filing. Its date does not establish that pollution was proven.",
+        "The new headline names the old letter. The copy reports the reading and explains what remains unknown."
       ],
       "mapping": [
-        "The three trainee teachers produced almost identical thirty-character summaries, with all dates and figures correct → General reading ability can produce an accurate understanding of the material without yet engaging in disciplinary judgement of the evidence.",
-        "Anlan checked the date, source and timing of statements in the newspaper report → Historical reading attends to sourcing, chronology and context to judge how a claim was produced.",
-        "Taoyu confirmed the number was correct but still examined the sampling point, weather and limits of inference → Scientific reading asks not only whether a number is correct, but what the conditions of measurement allow the data to establish.",
-        "Miko confirmed that the fine was real but distinguished a reporting violation from a finding of responsibility for pollution → Reading in legal and civic domains requires attention to a document's authority, the nature of the rule, and its evidentiary effect.",
-        "Even after adding meeting minutes and a second round of testing, the article still could not name a 'culprit' → Disciplinary judgement is not ordinary fact-checking or simply adding more information; it limits claims according to the evidentiary standards of the field."
+        "Distinguish eyewitness description from suspicion → The anonymous letter reports red water but only suspects the factory.",
+        "Check what the notice actually found → The penalty concerns late filing. Its date does not establish that pollution was proven."
       ],
-      "boundary": "Disciplinary literacy does not reject general reading strategies, nor does it assume that every discipline has only one fixed way of reading. Different tasks, subfields and text types vary. The central point is that when a conclusion depends on specialised knowledge practices, summarising, finding the main idea, checking facts or memorising terminology is usually not enough. Readers also need to understand how that field judges evidence and claims.",
-      "reflection": "The next time you read a professional document, besides asking 'What is the main point?', can you also ask: in this discipline, how far is this kind of evidence actually entitled to carry the conclusion?"
+      "boundary": "Records that sit close together do not establish cause. Each type of evidence has its own questions about provenance, measurement or what was formally decided.",
+      "reflection": "You have a resident’s message, a rainfall table and a construction penalty notice for a flooded street. What would you check in each?"
     },
     "referencesZh": [
       {
@@ -2916,10 +3092,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The school newspaper was going to print at five, and the cover story still needed final confirmation. Wen Cen projected the headline onto the screen: 'One Old Record Proves Who Polluted the River.' Only three documents lay on the table: a newspaper clipping from twenty years earlier, a page of water-quality test results, and a municipal penalty notice. They lined up neatly: residents saw the river change colour, the test found an abnormal result, and the upstream factory was later fined. The same factory was still operating in town. The headteacher had given Wen Cen only one reminder: do not write as proven what the materials had not actually proved. Four hours remained before layout closed.\n\nWen Cen first asked the three trainee teachers to write a thirty-character summary each without looking anything else up. The three summaries were almost identical: the river changed colour, the test was abnormal, the factory was fined. No one missed a date, a value or the amount of the penalty, and even the sequence of events was correct. Wen Cen printed the headline and asked all three to sign underneath it. Anlan, who taught history, did not pick up her pen. She turned back to the date on the newspaper. Taoyu, who taught chemistry, rotated the test sheet ninety degrees and looked again at the sampling point and units. Miko, who taught civics and law, found the line stating the legal basis of the penalty. Their summaries had just been the same. From this point onward, their reading split apart.\n\nAnlan's check showed that the newspaper report had been published before the test result was released, and its phrase 'residents said' did not identify a source. Taoyu recalculated the units and found no copying error, but confirmed that the abnormal value came from only one downstream sample taken after heavy rain, which could not by itself identify a discharge source. Miko also verified the amount of the fine. The number was completely correct, but the penalty concerned late reporting, not a legal finding of responsibility for pollution. None of them had found a fake document or a numerical mistake, yet none would sign the same headline. Wen Cen looked at the clock and gave them ten minutes: each had to write one sentence stating the strongest claim the material could support in their own field. Not one sentence could carry the claim 'who polluted the river.'\n\nWith two hours left before print, Wen Cen did not drop the story. He spread the three documents across the long table and handed out three colours of pen. Anlan marked authorship, timing and sources. Taoyu marked measurement conditions and limits of inference. Miko marked the authority and legal effect of the documents. Sometimes the same line carried all three colours, but the questions beside it were different. The straight line Wen Cen had drawn on his draft—'discolouration → test → penalty → responsibility'—was broken at several points. The print room called to chase the page. He paid the rush fee and searched the municipal archive's public database for meeting minutes and a second round of testing.\n\nThe new materials still did not produce a culprit. Later indicators had returned to normal, the meeting minutes listed several possible sources, and the nature of the factory's penalty had not changed. The additional documents filled in the background, but they did not merge the three standards of evidence into one simple conclusion. Wen Cen removed the original headline and replaced it with 'How Evidence Holds Up a Claim About a River.' The article separated what the newspaper report, the measurements and the administrative document could each establish, and it left the unresolved parts unresolved on the page. The story went to print twenty minutes late, and it no longer had the striking answer it had begun with.\n\nThe next day, Wen Cen printed the first headline and pinned it to the office noticeboard. Beneath it he placed three narrow strips of paper: 'Who said this, and when?' 'How was this number produced?' 'What does this document have the authority to establish?' No one labelled the original headline 'misread.' At lunch, a student reporter came to borrow the old materials. After reading the first three documents, he said, 'So it was that factory.' Wen Cen did not answer. He simply pulled the three strips from under the drawing pin and handed them over. The student paused, then tucked all three into the file.",
-    "storyBodyZh": "校报下午五点送印，封面故事还差最后确认。温岑把标题投到屏幕上：《一张旧表证明了谁污染河流》。桌上只有三份材料：二十年前的一张报纸剪页、一页水质检测表和一份市政处罚通知。它们排得很顺——居民发现河水变色，检测出现异常，上游工厂随后被罚。那家工厂如今仍在镇上营业，校长只提醒他一句：别把材料没有证明的事写成已经证明。版面还剩四小时。\n\n温岑先让三名实习教师各写三十字摘要，不准查别的资料。三张纸几乎一样：河水变色，检测异常，工厂受罚。没有人漏掉日期、数值或处罚金额，连事件顺序也写对了。温岑把标题打印出来，请三个人在下面签名确认。学历史的安岚没有落笔，翻回报纸日期；学化学的陶宇把检测表转了九十度，重新看采样点和单位；学公民与法律的米珂则找到处罚依据那一行。刚才相同的摘要，从这里开始分开。\n\n安岚核对后发现，报道刊出时检测结果尚未公布，“居民称”也没有指明来源；陶宇重算单位，没有发现抄错，却确认异常值只来自暴雨后的一个下游样本，不能据此定位排放源；米珂也核对了罚款金额，数字完全正确，但处罚针对逾期申报，并不是污染责任认定。三个人都没有找到“假材料”或计算错误，却仍不肯签同一个标题。温岑看着墙上的钟，只给他们十分钟：各写一句这份材料在自己领域里最多能支持到哪里。三句话没有一句能托住“谁污染了河流”。\n\n离送印还有两小时，温岑没有删掉故事。他把三份材料铺满长桌，给三人三种颜色的笔。安岚标作者、时间与来源；陶宇标测量条件和推断范围；米珂标文件权限与法律效力。同一行文字有时叠着三种颜色，但旁边的问题并不相同。温岑原来画在稿纸上的那条直线——“变色→检测→处罚→责任”——被一处处截断。打印室打来电话催版，他付了加急费，又去市档案馆公开库找会议纪要和第二次检测。\n\n新材料仍没有送来一个“元凶”：后续指标恢复正常，会议纪要列过几种可能来源，工厂处罚的性质也没有改变。更多材料补全了背景，却没有把三种证据标准合成一条简单结论。温岑撤下原题，改成《一条河水结论是怎样被证据撑住的》。正文分开写报道、测量和行政文件各自能说明什么，也把不能确定的地方留在纸上。文章晚了二十分钟送印，还少了一个原本很醒目的答案。\n\n第二天，温岑把第一版标题打印出来，钉在办公室软木板上。标题下面压着三条窄纸：‘谁在什么时候说？’‘这个数字怎样得到？’‘这份文件有权证明什么？’没有人把标题标成“读错了”。午休时，一个学生记者来借旧材料，读完前三份就说：“所以就是那家工厂。”温岑没有回答，只把三条纸从图钉下抽出来递给他。学生停了一会儿，最后把三条全夹进了档案。",
-    "explanation": "Disciplinary literacy refers to the specialised practices different fields use when reading, writing, interpreting materials and testing claims. History, science, mathematics and other disciplines do not differ only in terminology. They also direct attention to different features, ask different questions, and apply different standards when deciding whether sources, data, symbols or texts are sufficient to support a conclusion.\n\nGeneral reading comprehension remains important, but being able to summarise the main idea and identify all the facts does not replace disciplinary judgement. As learners move into more specialised fields of knowledge, they also need to understand how that field produces and validates knowledge: what counts as evidence, how far the evidence can support a claim, and which uncertainties must remain visible. Disciplinary literacy does not require students to become miniature experts; it introduces them to the authentic ways a field judges knowledge.",
-    "explanationZh": "学科读写能力（Disciplinary Literacy）指不同学科在阅读、写作、解释资料与检验主张时形成的专门实践。历史、科学、数学等领域不只是拥有不同术语，也会把注意力放在不同线索上，提出不同问题，并用不同标准判断来源、数据、符号或文本是否足以支持某个结论。\n\n一般阅读理解仍然重要，但“能概括主旨、找全事实”并不能替代学科化判断。进入较专业的知识领域后，学习者还需要理解该领域怎样生产和验证知识：什么算证据、证据最多能支持到哪里、哪些不确定性必须保留。学科读写也不是要求学生成为缩小版专家，而是让他们开始使用该领域真实的知识判断方式。"
+    "storyBody": "At 4:42, Nora pulled the front-page proof out of the printer. She’d written the big headline at the top.\n\nAn upstream factory turned the river red\n\nThis was for the school paper’s column on old records. There were eighteen minutes left to send the page. Lucy drew a red line under “turned”.\n\n“Which one says the factory made the water turn red?”\n\nNora, who was laying out the front page, pushed the three old records towards her. “Someone said they saw red water. One of the test readings went up. That factory got fined later.”\n\nLucy pulled the letter closer. It was twenty years old and unsigned. The writer said, “After the storm, I saw red water downstream.” The next sentence read: “I suspect it came from that factory upstream.”\n\n“The red water is what they say they saw.” Nora put her finger on the word “suspect”. “The factory is their guess.”\n\nThe letter was dated before the test results were made public. Nora had assumed the writer had got the idea from the published results. She read to the end of the letter. It gave no reason for suspecting that factory.\n\nLucy laid the test results beside the letter and found the date and sampling site. “The dates fit the storm in the letter. The report lists one sample after it, from a spot downstream.”\n\nNora followed the row across the page. The table listed earlier readings from the same spot. This time the reading for colour was higher. “So it was redder?” Nora asked. Lucy turned the sheet towards her.\n\n“It measures the strength of the colour. It doesn’t tell us which colour it was. Did they take a sample upstream after the storm?”\n\nNora read to the bottom of the table. There was only one sampling site after that storm.\n\nShe picked up the penalty notice. “We’ve still got this. It’s dated after the letter.”\n\n“That’s the date they issued the notice.” Lucy slid the paper closer to Nora. “Look at what they fined the factory for.”\n\nFailure to file the required report on time.\n\nNora selected “fined for pollution” in the draft and hit delete. Then she cleared the headline. It had run across three columns. The photograph and the text would have to move.\n\nThe clock read 4:52. Lucy looked at the letter. “What if we start with this?”\n\nNora typed a line.\n\nThe old letter that said the river was red\n\n“It doesn’t hit as hard,” she said. She took out the sentence that pointed to the factory.\n\nIn an unsigned letter from twenty years ago, the writer said they had seen red water downstream after a storm. The report lists a higher colour reading at one downstream spot than in earlier tests at that same spot. The records don’t tell us what caused the colour the writer described.\n\nNora set the new headline in a narrower space. In the half column it freed up, she put a line from the letter, introduced by “the writer said”. “After the storm, I saw red water downstream.” At 4:58, she sent the new page to the print room.",
+    "storyBodyZh": "四点四十二分，温岑把头版校样从打印机里抽出来。最上面一行大字是她写的：\n\n上游工厂把河染红了\n\n这是校报的旧档案专栏。还差十八分钟交版。林乔拿红笔在“把”字下面划了一道。\n\n“哪张纸上说，是工厂让水变红的？”\n\n负责排头版的温岑把三张旧材料推过去。“有人说看见红水。检测也有一项高了。那家厂后来还挨了罚。”\n\n林乔把来信拉到面前。信是二十年前写的，没有署名。写信人说：“暴雨过后，我看见下游的河水发红。”下一句才是：“我怀疑是上游那家工厂排的。”\n\n“看见的是红水。”温岑说。她用手指压住“怀疑”两个字，“猜的是这家厂。”\n\n来信日期比检测表的公开日期早。温岑本来以为写信人是看了公开的结果才起疑。她回到信末尾，那里没说他凭什么怀疑这家厂。\n\n林乔把检测表放到信旁，找到了采样日期和地点。“日期和信上说的那场雨对得上。这张表在雨后只记了下游一个点。”\n\n温岑顺着那一行看。表里还有几次更早在同一地点测得的读数。这一次色度高些。“颜色更红了？”温岑问。林乔把表转向她。\n\n“这一栏只写颜色的深浅，没写是什么颜色。你看，雨后有上游的样本吗？”\n\n温岑把整张表翻了一遍。那次雨后，表上就这一个采样点。\n\n她最后拿起处罚单。“总还有这张。日期在来信之后。”\n\n“那个日子是开单的日子。”林乔把单子往温岑面前推了推，“你看，罚的是这个。”\n\n未按期提交申报材料。\n\n温岑把屏幕上的“因污染被罚”选中，按了删除。标题也空下来。原先那行字撑足三栏，图和正文的位置都得重排。\n\n墙上的钟走到了四点五十二分。林乔望着那封信，说：“要不就从这儿写起。”\n\n温岑打下一行字。\n\n那封说河水发红的旧信\n\n“没刚才那么响。”她说着，删掉了导语里指向工厂的那一句。\n\n二十年前的一封匿名信称，写信人在暴雨后看到下游河水发红。那场雨后的检测记录里，下游一处的色度高过同一地点往次的读数，现有材料说不清信里写的红水是怎么回事。\n\n换窄的标题腾出半栏。温岑把“暴雨过后，我看见下游的河水发红”放进去，前面加了“写信人说”。四点五十八分，她把新版发给印刷室。",
+    "explanation": "Different disciplines give us different questions to ask of the same headline. A historian checks who wrote the letter, when they wrote it and what they could have seen. A scientist asks where the sample came from and what other measurements make a fair comparison. A reader of an official notice looks for what the authority actually decided. Disciplinary literacy also shapes what we write. The headline and opening should reflect what the evidence can support.",
+    "explanationZh": "同一条标题，可以用几种学科的读法来核对。历史阅读会问旧信是谁写的、何时写的，写信人亲眼看见了什么。科学阅读会问样本在哪里取、读数怎么和别处或往次比较。读公共文书时，要找到它究竟认定了什么。学科读写能力也包括把这些判断写进自己的句子，让标题和导语说到证据能支持的地方。"
   },
   {
     "id": "0211-montage",
@@ -2928,91 +3104,99 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0211",
     "fieldTitle": "Audio-visual techniques and media production",
     "fieldTitleZh": "视听技术与媒体制作",
-    "title": "Bag No. 27",
+    "title": "Bag Twenty-Seven",
     "titleZh": "二十七号袋",
-    "summary": "Before the submission deadline, A-Che has to make a dialogue-free closing scene readable: why does the clerk unlock the door after the shop is already closed? The expression never changes; instead, the visibility, order, and duration of the order-number shots make it easier for viewers to connect the courier with Bag No. 27, while still leaving room for different readings of the clerk’s mood.",
-    "summaryZh": "交片前，阿澈必须把一场无对白的关店戏剪明白：店员为什么已经锁门，却又把门打开。同样的素材没有换表情，只通过订单号镜头的可见性、顺序和时长，就让观众更容易建立“骑手来取27号袋”的关系，同时仍保留对人物情绪的不同理解。",
+    "summary": "The shop is already locked, then the clerk opens it again. Alex has to let viewers see two matching numbers sooner.",
+    "summaryZh": "门已经打烊落锁，短片里的店员却又去开门。阿澈得让观众早一点看清两个二十七。",
     "storyParagraphs": [
-      "On Wednesday afternoon, the film club’s short had to be submitted by six, and A-Che was still stuck on the final forty seconds. In the scene, the bakery has already closed. The clerk, Xiao Lan, locks the door, then turns back to unlock it and hands a paper bag from the counter to a courier outside. There is no dialogue and no chance to reshoot. The available footage includes a wall clock, a takeaway bag marked “27,” a shot of the courier holding a phone up to the glass with “27” clearly visible on the pickup screen, one neutral close-up of Xiao Lan, and shots of her touching the lock and handing over the bag.",
-      "A-Che’s first cut was: wall clock — Xiao Lan — courier outside — unlocking the door. The paper bag did not appear until after the door had already been opened. Two classmates watched it. One thought she had decided to accept one more order; the other thought she had only just noticed someone outside. A-Che did not look for a more “obvious” facial expression. He moved the shot of Bag No. 27 to before the unlocking and placed the courier’s phone shot immediately after it.",
-      "In the second cut, the “27” on the bag appeared first, but the “27” on the phone flashed by too quickly. In the screening, one person caught the match and another did not read the phone at all. A-Che held the phone shot a little longer, then cut to Xiao Lan’s close-up and her turn back toward the lock. On the next viewing, everyone could say that the person outside had come to collect the bag on the counter. But they still read Xiao Lan differently: one thought she was checking the number; another thought she already looked slightly impatient.",
-      "With forty minutes left, A-Che noticed another problem. The wall clock was held so long that it pulled attention toward the question of whether she was willing to keep the shop open. He shortened it to a quick glance—just enough to establish that closing time had passed—and placed Bag No. 27 and Phone 27 closer together. Two new classmates who had not seen the earlier versions both first said, “The courier is here for Bag No. 27.” One still read Xiao Lan as impatient; the other simply thought she was checking.",
-      "A-Che did not keep cutting until everyone agreed on her mood. He only checked three things: why the bag was still on the counter, why the person outside was waiting, and why the unlocking happened. Before six, he kept that version and moved the other timelines into a folder called “test cuts.” Before the final export, he trimmed two frames from the left side of the Bag No. 27 shot and watched the transition from the number, to the close-up, to the unlocking one more time.",
-      "A few minutes before six, A-Che finished the export and uploaded the film to the club’s submission folder. When the progress bar reached the end, he closed the older versions in “test cuts” and left only the final timeline open."
+      "“She just locked it. Why’s she opening it again?”",
+      "The film club had just finished watching the short. It had no dialogue. Alex turned his chair. “The bag’s for the courier. You see her hand it over later.”",
+      "“I got it when I saw the bag. The door was already open by then.”",
+      "Alex dragged the video back and watched it again. On screen, Maya flipped the sign to CLOSED and locked the door. The second hand of the wall clock ticked on. Maya glanced outside, turned back and unlocked the door. Only then did the bag marked 27 appear on the counter.",
+      "The film was due at six. There was no time to shoot anything else. Alex scrolled through the footage and found the courier’s phone among the thumbnails. The camera was inside the shop. Outside the glass door, the courier held up his phone. It read “Pickup 27”. Alex had left that shot out of the first cut.",
+      "He moved the shot of the bag ahead of the unlocking and cut straight to the phone. Then came the same close-up he’d used before. Maya looked outside, her mouth still.",
+      "Alex asked a student who’d just walked in to watch. He said nothing about the plot. “I got twenty-seven from the bag,” the student said. “The phone was gone before I could read it.”",
+      "Alex went back to the original phone footage. The courier had held the phone still long enough for the number to sit on screen. But the film was already at the time limit. If this shot stayed longer, something else had to go.",
+      "His cursor hovered over the clock. It was his favourite shot in the film. The second hand moved in little jerks. It made the shop feel as if it had finally gone quiet. He cut the clock shot shorter. Now “Pickup 27” could stay on screen long enough to read.",
+      "Another student arrived who hadn’t seen the film. Alex handed her the headphones without telling her the plot. This time, “Pickup 27” came right after the 27 on the bag. There was that same look from Maya. Then she turned and unlocked the door. As the screen went dark, she took the headphones off.",
+      "“The bag and the phone both said twenty-seven. She opened the door to give him that bag.”",
+      "“She looks a bit fed up,” the student added. “Maybe she wants to go home.”",
+      "Someone beside her leaned in to study the frozen close-up. “I thought she was checking the number.”",
+      "Alex looked at the corner of his screen. It was 5:58. He clicked submit. Behind him, the others were still talking about the look on Maya’s face."
     ],
     "storyParagraphsZh": [
-      "周三下午，电影社的短片六点必须交片，阿澈却卡在最后四十秒。戏里，面包店已经打烊，店员小岚把门锁好，转身时又回去开门，把柜台上的一个纸袋交给门外的骑手。没有对白，也不能补拍。素材里有墙钟、写着“27”的外卖袋、骑手把手机举向玻璃的一镜——取餐页上的“27”能看清——以及小岚一张平静的近景、她摸门锁和递袋的动作。",
-      "阿澈的第一版是：墙钟——小岚——门外骑手——开锁，纸袋直到开门以后才出现。两个同学看完，一个以为她临时决定再接一单，另一个以为她只是刚发现门外有人。阿澈没去找更“明确”的表情；他把柜台上的27号袋拖到开锁以前，又把骑手举手机的镜头跟在后面。",
-      "第二版里，纸袋上的27先出现，手机上的27却一闪而过。试看时，一个人看懂了号码对应，另一个根本没读到手机。阿澈把手机那一镜多留了一点，再接小岚近景和她回身开锁。下一次试看，几个人都能说出门外的人是来取柜台那一袋东西；但对小岚的脸，有人觉得她在确认号码，也有人觉得她已经有点不耐烦。",
-      "离交片只剩四十分钟，阿澈又发现墙钟停得太久，会把注意力推向“她还要不要继续营业”。他把墙钟缩到只够交代已经关店的一眼，让27号袋和手机27靠得更近。找来的两名新同学没看过前几个版本，都先说出“骑手来取27号袋”；其中一人仍把小岚的表情读成不耐烦，另一人只觉得她在核对。",
-      "阿澈没有继续剪到所有人对人物心情达成一致。他只确认了三件事：袋子为什么还在柜台上，门外的人为什么等，开锁为什么发生。六点前，他保留这一版，把其余时间线移进“试剪”文件夹。最后导出前，他把27号袋那一镜向左收了两帧，重新看了一遍号码出现、近景、开锁之间的接续。",
-      "六点前几分钟，阿澈完成导出，把成片上传到电影社的交片文件夹。上传进度走完后，他关闭了“试剪”里的几个旧版本，只留下最终时间线。"
+      "“都锁了，怎么又开？”",
+      "电影社里，那段没对白的短片刚放完。阿澈转过椅子：“那个袋子是给骑手的。后面有拍到。”",
+      "“看见袋子就懂了。可那会儿门早开了。”",
+      "阿澈拖回去看了一遍。画面里，小岚翻过“打烊”的牌子，落了锁。墙上的秒针走了一格又一格。小岚朝门外看一眼，回头开锁。到了这儿，柜台上那个写着 27 的袋子才第一次出现。",
+      "离六点交片只剩一会儿，来不及再拍。阿澈翻了几页素材，在一排缩略图里找到骑手的手机。镜头从店里拍出去，骑手把手机举在玻璃门外。亮起的屏上写着“取餐 27”。这段他拍了，第一版却没放进去。",
+      "他把柜台上的袋子剪到开锁前，紧接上手机。小岚的脸还是原来那一段。她往外看，嘴角没动。",
+      "阿澈请刚进门的同学看了一遍，没提剧情。那人说：“我看清袋子是二十七号。手机上写的什么，一闪就没了。”",
+      "阿澈把手机那段原片往后拖。骑手举着手机没动，数字能稳稳地留在屏上。可片子已经到了限长，再留这一段，就得从别处减。",
+      "他的鼠标停在墙钟那一格。整部片子他最喜欢这一处，秒针一顿一顿的，像店里终于静下来。他把片中那段钟剪短，留出的时间刚好够看清手机上的字。",
+      "又来了一位没看过片子的同学，阿澈把耳机递给她，一句没介绍。这次，袋上的 27 刚过去，手机上的“取餐 27”就出现了。还是那一眼。小岚回身拧开锁。片尾画面一暗，她就把耳机摘下来。",
+      "“袋子和手机都是二十七。她回去开门，是给人拿那袋东西。”",
+      "“我觉得她挺烦的，想下班了。”她又说。",
+      "旁边的同学凑过去看那张定格的脸：“我倒觉得她是在看号码。”",
+      "阿澈看了眼电脑右上角，五点五十八分。他点了提交。身后两个人还在聊小岚那一眼。"
     ],
     "conceptName": "Montage",
     "conceptNameZh": "蒙太奇",
     "explanationParagraphs": [
-      "Montage organizes cinematic meaning through the selection, order, duration, rhythm, and juxtaposition of shots. Adjacent shots encourage viewers to build temporal, spatial, causal, emotional, or conceptual relationships, so the same character close-up may be understood as attending to different things or acting for different reasons depending on what surrounds it.",
-      "This does not guarantee that all viewers will produce exactly the same interpretation. Later research on the Kuleshov effect suggests that context can influence judgments of neutral or ambiguous facial expressions, but results vary across experiments, materials, and viewing conditions. Montage can make a particular relationship easier to infer; it cannot force every viewer into an identical psychological reading."
+      "Alex put the bag number and the pickup screen next to each other before the door opened. When Maya reached for the lock, viewers could already connect the courier with the bag. In the broad sense, montage uses the choice, order and length of shots to build meaning between images. The same close-up can still leave viewers with different ideas about how Maya feels."
     ],
     "explanationParagraphsZh": [
-      "蒙太奇通过镜头的选择、顺序、时长、节奏和并置来组织电影意义。相邻镜头会促使观众建立时间、空间、因果、情绪或观点上的关系，因此同一个人物近景放在不同信息之后，可能被理解为不同的注意对象或行动动机。",
-      "这种作用并不保证所有观众产生完全相同的解释。关于库里肖夫效应的后续研究表明，语境可以影响对中性或含混表情的判断，但不同实验、材料与观众条件下结果并不一致。蒙太奇可以提高某种关系推断的可读性，却不能强迫所有观众得到完全相同的心理解释。"
+      "阿澈把袋号和取餐号并排剪进开锁之前。观众看到同一个数字，就能在小岚打开门时把骑手和那只袋子联系起来。广义的蒙太奇指通过镜头的组合、顺序和时长，让观众从不同画面之间读出关系。同一张脸仍容得下不同的心情猜测。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "剪辑会决定观众先知道什么、哪些画面彼此靠近、某个信息停留多久。意义因此不只来自单个镜头，也来自镜头之间被建立起来的关系。",
-      "diagramTitle": "从可见信息到跨镜头关系",
+      "intro": "观众在什么时候看清两样东西的关系，会影响他怎样理解接下来的动作。",
+      "diagramTitle": "开门之前，先让观众看到两个二十七",
       "diagramSteps": [
-        "明确需要看懂的行动",
-        "确认关键镜头信息确实可见",
-        "安排顺序与相邻关系",
-        "调整时长改变信息权重",
-        "用试看检验关系而非强求唯一心理解释"
+        "动作已经发生，观众才看到袋子",
+        "找一段拍过却没剪进去的画面",
+        "把袋号和取餐号放在行动之前",
+        "让画面停到有人读得清",
+        "用另一位观众核对剪辑效果"
       ],
       "diagramStepNotes": [
-        "阿澈要解决的是“为什么锁门后又开门”，不是给小岚补一个新的性格背景。",
-        "纸袋上的27与骑手取餐页上的27都在已有素材中能够被读到，因此号码对应有画面依据。",
-        "把两个27放到开锁以前并彼此靠近，观众才有机会在动作发生前建立订单与骑手的关系。",
-        "手机太短会读不到号码，墙钟太长又会把注意力推向营业时间，因此时长会改变信息强调。",
-        "新观众能读出取单关系，但仍对小岚的情绪有不同判断，符合蒙太奇影响而不决定所有解释的边界。"
+        "看初剪的人懂了袋子给谁，却来不及用它解释为什么开门。",
+        "阿澈在素材里找到玻璃门外的手机屏幕。",
+        "观众在同一段里看见袋子上的 27 和手机上的取餐 27。",
+        "第二次试看片只看清袋号，阿澈剪短喜欢的墙钟，让出手机读数时间。",
+        "她把两个号码连在一起，认出开门的原因；脸上的心情仍有两种读法。"
       ],
       "mapping": [
-        "27号外卖袋 → 画面中可见的具体订单线索。",
-        "骑手取餐页上的27 → 与纸袋建立跨镜头对应，使来意可以被推断。",
-        "同一张平静近景 → 相邻信息能影响解释，但不规定唯一情绪。",
-        "缩短墙钟、延长手机号码 → 镜头时长改变哪些信息进入观众判断。",
-        "新观众对来意一致、对情绪不一致 → 剪辑可以提高关系可读性，却不保证心理解读完全相同。"
+        "找一段拍过却没剪进去的画面 → 阿澈在素材里找到玻璃门外的手机屏幕。",
+        "让画面停到有人读得清 → 第二次试看片只看清袋号，阿澈剪短喜欢的墙钟，让出手机读数时间。"
       ],
-      "boundary": "蒙太奇不等于把任意两个镜头接起来就必然产生固定新意义，也不能把经典库里肖夫效应写成所有观众都会作出同一判断的定律。表演、构图、声音、既有剧情、文化经验与观看目的都会参与解释。蒙太奇也不仅用于误导，它同样用于建立空间、时间、动作连续性、情绪和观念关系。",
-      "reflection": "为什么两个27都必须先真正被观众看见，顺序和时长的调整才有可能让“骑手来取这袋东西”成为更自然的推断？"
+      "boundary": "组合、顺序和时长能让观众看见事情之间的关系。同一面部表情经剪接重新读懂，仍不能证明人物的内心。",
+      "reflection": "观众晚一步才看清角色手里的钥匙。改剪时你会核对放在哪里、放多久？"
     },
     "module": {
-      "intro": "Editing determines what viewers know first, which images sit next to each other, and how long particular information remains on screen. Meaning therefore comes not only from individual shots, but also from the relationships created between them.",
-      "diagramTitle": "From Visible Information to Cross-Shot Inference",
+      "intro": "When viewers recognise the connection between two shots affects how they understand the action that follows.",
+      "diagramTitle": "Show both twenty-sevens before the door opens",
       "diagramSteps": [
-        "Clarify the action viewers need to understand",
-        "Confirm that the key information is actually visible",
-        "Arrange order and adjacency",
-        "Adjust duration to change informational weight",
-        "Use test screenings to check the relationship rather than force one psychological reading"
+        "The bag appears after the action it explains",
+        "Find an existing piece of footage",
+        "Put the matching numbers before the action",
+        "Hold the shot long enough to read",
+        "Check the effect with a fresh viewer"
       ],
       "diagramStepNotes": [
-        "A-Che needs viewers to understand why the clerk unlocks the door after closing, not to invent a new personality or backstory for her.",
-        "The “27” on the takeaway bag and the “27” on the courier’s pickup screen are both legible in the existing footage, so the number match is visually grounded.",
-        "Placing the two 27s close together and before the unlocking gives viewers a chance to connect the courier with the order before the action occurs.",
-        "If the phone shot is too short, the number is missed; if the clock is too long, closing time becomes overemphasized. Duration therefore changes what enters the viewer’s judgment.",
-        "New viewers can read the pickup relationship while still disagreeing about Xiao Lan’s mood, which fits the boundary that montage can influence interpretation without determining every response."
+        "The first viewer knows who the bag is for only after the door has opened.",
+        "Alex finds the rider’s phone outside the glass door in footage that hasn’t been used.",
+        "The viewer can see 27 on the bag and order 27 on the phone.",
+        "A test viewer misses the number on the phone. Alex trims the clock shot to give the phone more time.",
+        "She connects the two numbers and understands the reopening. Viewers still disagree about the character’s expression."
       ],
       "mapping": [
-        "Bag No. 27 → A concrete, visible order cue within the footage.",
-        "The courier’s pickup screen showing 27 → A cross-shot match that makes his purpose inferable.",
-        "The same neutral close-up → Adjacent information can shape interpretation without fixing one emotion.",
-        "Shortening the clock and lengthening the phone shot → Shot duration changes which information receives emphasis.",
-        "Agreement about the pickup but disagreement about mood → Editing can make a relationship clearer without making psychological readings identical."
+        "Find an existing piece of footage → Alex finds the rider’s phone outside the glass door in footage that hasn’t been used.",
+        "Hold the shot long enough to read → A test viewer misses the number on the phone. Alex trims the clock shot to give the phone more time."
       ],
-      "boundary": "Montage does not mean that any two adjacent shots automatically produce one fixed new meaning, and the classic Kuleshov effect should not be treated as a law that makes every viewer respond identically. Performance, composition, sound, prior narrative information, cultural experience, and viewing purpose all contribute to interpretation. Montage is also not limited to deception; it can establish space, time, action continuity, emotion, and conceptual relationships.",
-      "reflection": "Why do both 27s need to be genuinely visible before changes in order and duration can make “the courier is here for this bag” a more natural inference?"
+      "boundary": "Shot combination, order and duration can make a relationship legible. Reading a face in a new context still does not establish what someone was thinking.",
+      "reflection": "Viewers see a character’s key too late. What would you check about where the shot goes and how long it stays?"
     },
     "referencesZh": [
       {
@@ -3049,10 +3233,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Wednesday afternoon, the film club’s short had to be submitted by six, and A-Che was still stuck on the final forty seconds. In the scene, the bakery has already closed. The clerk, Xiao Lan, locks the door, then turns back to unlock it and hands a paper bag from the counter to a courier outside. There is no dialogue and no chance to reshoot. The available footage includes a wall clock, a takeaway bag marked “27,” a shot of the courier holding a phone up to the glass with “27” clearly visible on the pickup screen, one neutral close-up of Xiao Lan, and shots of her touching the lock and handing over the bag.\n\nA-Che’s first cut was: wall clock — Xiao Lan — courier outside — unlocking the door. The paper bag did not appear until after the door had already been opened. Two classmates watched it. One thought she had decided to accept one more order; the other thought she had only just noticed someone outside. A-Che did not look for a more “obvious” facial expression. He moved the shot of Bag No. 27 to before the unlocking and placed the courier’s phone shot immediately after it.\n\nIn the second cut, the “27” on the bag appeared first, but the “27” on the phone flashed by too quickly. In the screening, one person caught the match and another did not read the phone at all. A-Che held the phone shot a little longer, then cut to Xiao Lan’s close-up and her turn back toward the lock. On the next viewing, everyone could say that the person outside had come to collect the bag on the counter. But they still read Xiao Lan differently: one thought she was checking the number; another thought she already looked slightly impatient.\n\nWith forty minutes left, A-Che noticed another problem. The wall clock was held so long that it pulled attention toward the question of whether she was willing to keep the shop open. He shortened it to a quick glance—just enough to establish that closing time had passed—and placed Bag No. 27 and Phone 27 closer together. Two new classmates who had not seen the earlier versions both first said, “The courier is here for Bag No. 27.” One still read Xiao Lan as impatient; the other simply thought she was checking.\n\nA-Che did not keep cutting until everyone agreed on her mood. He only checked three things: why the bag was still on the counter, why the person outside was waiting, and why the unlocking happened. Before six, he kept that version and moved the other timelines into a folder called “test cuts.” Before the final export, he trimmed two frames from the left side of the Bag No. 27 shot and watched the transition from the number, to the close-up, to the unlocking one more time.\n\nA few minutes before six, A-Che finished the export and uploaded the film to the club’s submission folder. When the progress bar reached the end, he closed the older versions in “test cuts” and left only the final timeline open.",
-    "storyBodyZh": "周三下午，电影社的短片六点必须交片，阿澈却卡在最后四十秒。戏里，面包店已经打烊，店员小岚把门锁好，转身时又回去开门，把柜台上的一个纸袋交给门外的骑手。没有对白，也不能补拍。素材里有墙钟、写着“27”的外卖袋、骑手把手机举向玻璃的一镜——取餐页上的“27”能看清——以及小岚一张平静的近景、她摸门锁和递袋的动作。\n\n阿澈的第一版是：墙钟——小岚——门外骑手——开锁，纸袋直到开门以后才出现。两个同学看完，一个以为她临时决定再接一单，另一个以为她只是刚发现门外有人。阿澈没去找更“明确”的表情；他把柜台上的27号袋拖到开锁以前，又把骑手举手机的镜头跟在后面。\n\n第二版里，纸袋上的27先出现，手机上的27却一闪而过。试看时，一个人看懂了号码对应，另一个根本没读到手机。阿澈把手机那一镜多留了一点，再接小岚近景和她回身开锁。下一次试看，几个人都能说出门外的人是来取柜台那一袋东西；但对小岚的脸，有人觉得她在确认号码，也有人觉得她已经有点不耐烦。\n\n离交片只剩四十分钟，阿澈又发现墙钟停得太久，会把注意力推向“她还要不要继续营业”。他把墙钟缩到只够交代已经关店的一眼，让27号袋和手机27靠得更近。找来的两名新同学没看过前几个版本，都先说出“骑手来取27号袋”；其中一人仍把小岚的表情读成不耐烦，另一人只觉得她在核对。\n\n阿澈没有继续剪到所有人对人物心情达成一致。他只确认了三件事：袋子为什么还在柜台上，门外的人为什么等，开锁为什么发生。六点前，他保留这一版，把其余时间线移进“试剪”文件夹。最后导出前，他把27号袋那一镜向左收了两帧，重新看了一遍号码出现、近景、开锁之间的接续。\n\n六点前几分钟，阿澈完成导出，把成片上传到电影社的交片文件夹。上传进度走完后，他关闭了“试剪”里的几个旧版本，只留下最终时间线。",
-    "explanation": "Montage organizes cinematic meaning through the selection, order, duration, rhythm, and juxtaposition of shots. Adjacent shots encourage viewers to build temporal, spatial, causal, emotional, or conceptual relationships, so the same character close-up may be understood as attending to different things or acting for different reasons depending on what surrounds it.\n\nThis does not guarantee that all viewers will produce exactly the same interpretation. Later research on the Kuleshov effect suggests that context can influence judgments of neutral or ambiguous facial expressions, but results vary across experiments, materials, and viewing conditions. Montage can make a particular relationship easier to infer; it cannot force every viewer into an identical psychological reading.",
-    "explanationZh": "蒙太奇通过镜头的选择、顺序、时长、节奏和并置来组织电影意义。相邻镜头会促使观众建立时间、空间、因果、情绪或观点上的关系，因此同一个人物近景放在不同信息之后，可能被理解为不同的注意对象或行动动机。\n\n这种作用并不保证所有观众产生完全相同的解释。关于库里肖夫效应的后续研究表明，语境可以影响对中性或含混表情的判断，但不同实验、材料与观众条件下结果并不一致。蒙太奇可以提高某种关系推断的可读性，却不能强迫所有观众得到完全相同的心理解释。"
+    "storyBody": "“She just locked it. Why’s she opening it again?”\n\nThe film club had just finished watching the short. It had no dialogue. Alex turned his chair. “The bag’s for the courier. You see her hand it over later.”\n\n“I got it when I saw the bag. The door was already open by then.”\n\nAlex dragged the video back and watched it again. On screen, Maya flipped the sign to CLOSED and locked the door. The second hand of the wall clock ticked on. Maya glanced outside, turned back and unlocked the door. Only then did the bag marked 27 appear on the counter.\n\nThe film was due at six. There was no time to shoot anything else. Alex scrolled through the footage and found the courier’s phone among the thumbnails. The camera was inside the shop. Outside the glass door, the courier held up his phone. It read “Pickup 27”. Alex had left that shot out of the first cut.\n\nHe moved the shot of the bag ahead of the unlocking and cut straight to the phone. Then came the same close-up he’d used before. Maya looked outside, her mouth still.\n\nAlex asked a student who’d just walked in to watch. He said nothing about the plot. “I got twenty-seven from the bag,” the student said. “The phone was gone before I could read it.”\n\nAlex went back to the original phone footage. The courier had held the phone still long enough for the number to sit on screen. But the film was already at the time limit. If this shot stayed longer, something else had to go.\n\nHis cursor hovered over the clock. It was his favourite shot in the film. The second hand moved in little jerks. It made the shop feel as if it had finally gone quiet. He cut the clock shot shorter. Now “Pickup 27” could stay on screen long enough to read.\n\nAnother student arrived who hadn’t seen the film. Alex handed her the headphones without telling her the plot. This time, “Pickup 27” came right after the 27 on the bag. There was that same look from Maya. Then she turned and unlocked the door. As the screen went dark, she took the headphones off.\n\n“The bag and the phone both said twenty-seven. She opened the door to give him that bag.”\n\n“She looks a bit fed up,” the student added. “Maybe she wants to go home.”\n\nSomeone beside her leaned in to study the frozen close-up. “I thought she was checking the number.”\n\nAlex looked at the corner of his screen. It was 5:58. He clicked submit. Behind him, the others were still talking about the look on Maya’s face.",
+    "storyBodyZh": "“都锁了，怎么又开？”\n\n电影社里，那段没对白的短片刚放完。阿澈转过椅子：“那个袋子是给骑手的。后面有拍到。”\n\n“看见袋子就懂了。可那会儿门早开了。”\n\n阿澈拖回去看了一遍。画面里，小岚翻过“打烊”的牌子，落了锁。墙上的秒针走了一格又一格。小岚朝门外看一眼，回头开锁。到了这儿，柜台上那个写着 27 的袋子才第一次出现。\n\n离六点交片只剩一会儿，来不及再拍。阿澈翻了几页素材，在一排缩略图里找到骑手的手机。镜头从店里拍出去，骑手把手机举在玻璃门外。亮起的屏上写着“取餐 27”。这段他拍了，第一版却没放进去。\n\n他把柜台上的袋子剪到开锁前，紧接上手机。小岚的脸还是原来那一段。她往外看，嘴角没动。\n\n阿澈请刚进门的同学看了一遍，没提剧情。那人说：“我看清袋子是二十七号。手机上写的什么，一闪就没了。”\n\n阿澈把手机那段原片往后拖。骑手举着手机没动，数字能稳稳地留在屏上。可片子已经到了限长，再留这一段，就得从别处减。\n\n他的鼠标停在墙钟那一格。整部片子他最喜欢这一处，秒针一顿一顿的，像店里终于静下来。他把片中那段钟剪短，留出的时间刚好够看清手机上的字。\n\n又来了一位没看过片子的同学，阿澈把耳机递给她，一句没介绍。这次，袋上的 27 刚过去，手机上的“取餐 27”就出现了。还是那一眼。小岚回身拧开锁。片尾画面一暗，她就把耳机摘下来。\n\n“袋子和手机都是二十七。她回去开门，是给人拿那袋东西。”\n\n“我觉得她挺烦的，想下班了。”她又说。\n\n旁边的同学凑过去看那张定格的脸：“我倒觉得她是在看号码。”\n\n阿澈看了眼电脑右上角，五点五十八分。他点了提交。身后两个人还在聊小岚那一眼。",
+    "explanation": "Alex put the bag number and the pickup screen next to each other before the door opened. When Maya reached for the lock, viewers could already connect the courier with the bag. In the broad sense, montage uses the choice, order and length of shots to build meaning between images. The same close-up can still leave viewers with different ideas about how Maya feels.",
+    "explanationZh": "阿澈把袋号和取餐号并排剪进开锁之前。观众看到同一个数字，就能在小岚打开门时把骑手和那只袋子联系起来。广义的蒙太奇指通过镜头的组合、顺序和时长，让观众从不同画面之间读出关系。同一张脸仍容得下不同的心情猜测。"
   },
   {
     "id": "0211-diegetic-sound",
@@ -3061,89 +3245,101 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0211",
     "fieldTitle": "Audio-visual techniques and media production",
     "fieldTitleZh": "视听技术与媒体制作",
-    "title": "The Four Notes After the Street Corner",
+    "title": "Four Notes Around the Corner",
     "titleZh": "街角之后的四个音",
-    "summary": "Ning Jia needs the audience to hear the rehearsal behind a closed door without making the same piano phrase seem physically attached to the character after she leaves the theatre. A test listener’s “Is she wearing headphones?” forces her to rebuild the spatial continuity from rehearsal room to corridor, lobby, and street, then create a clear break before the four notes return at the end.",
-    "summaryZh": "宁佳要让观众先听见门后的排练，又不让同一段钢琴在人物走出剧场后像贴在她身上一样继续。一次“她是不是戴着耳机”的试听误解，迫使她重新处理从排练室、走廊、大厅到街道的空间连续性，并为片尾重新出现的四个音留出清楚的断点。",
+    "summary": "The character is already outside, but the piano still sounds close. Sophie gives the same four notes two different roles.",
+    "summaryZh": "人走到了街上，琴声还像在她耳边。宁佳把同一段四音录音放进了两个不同的位置。",
     "storyParagraphs": [
-      "Only one afternoon remained to mix the graduation short, and Ning Jia was stuck on a fifty-second corridor scene. The protagonist, Xiao Yu, arrives at an old theatre after work, pauses outside a closed rehearsal-room door, then decides not to go in and turns away. The final shot of the previous scene is inside that rehearsal room: someone is visibly playing a repeated four-note piano figure. The next shot cuts to Xiao Yu entering the theatre corridor. The director wants the sound to continue beyond the cut; otherwise, her pause at the door seems unmotivated.",
-      "Ning Jia first carried the clear four-note phrase across the cut, then made it quieter and duller in the corridor; as Xiao Yu approached the rehearsal-room door, it became slightly clearer. The problem came in the second half. Xiao Yu left the door, crossed the lobby, and pushed open the street entrance, yet the piano remained almost equally clear. After the first screening, someone immediately asked, “Is she wearing headphones? Why does it still sound so close when she’s outside?”",
-      "Ning Jia rebuilt the second half. The farther Xiao Yu moved from the rehearsal room, the more the four notes were covered by footsteps in the lobby, sounds from the ticket counter being closed down, and traffic near the street door. When the street door opened, outside sound flooded in; after the door shut behind her, the piano disappeared completely. Ning Jia kept several seconds of street image with only cars and wind. Xiao Yu continued walking, and the film did not cut back to the theatre.",
-      "The director still wanted the four notes at the end because they had recurred in several earlier scenes. Ning Jia did not simply stretch the rehearsal-room track all the way into the street. She duplicated the same recording onto a separate track. Only after Xiao Yu crossed an intersection and the shot widened did the four notes return. This time, they no longer changed with her distance from the theatre, and the image did not establish any nearby on-screen source for them.",
-      "At the second screening, nobody mentioned headphones. One person said that when the street door closed, the earlier piano seemed to have genuinely stayed inside the building; when it returned at the end, it felt more like the familiar music of the film coming back. Ning Jia labeled the upper track “rehearsal room” and the lower one “ending,” checked that they did not overlap by accident, then listened once more from the previous scene. When the few seconds after the street door contained only cars and wind, she pressed stop."
+      "“Is she wearing headphones?”",
+      "Sophie paused the video. Nora was frozen at the edge of the pavement, her ears uncovered.",
+      "“We didn’t shoot her with headphones.”",
+      "“But she’s already out on the street and the piano’s still right beside her.”",
+      "Sophie had until seven to send the mix to the editor. She went back to the rehearsal-room shot in their graduation film.",
+      "The shot showed the piano keys as someone played four notes in the rehearsal room. The film cut to the corridor, with Nora walking towards the closed rehearsal-room door. She stopped at the door. This close, she could make out the four notes a little better, though they were still muffled behind the door. She didn’t knock. She turned and walked towards the lobby.",
+      "Sophie let the film run. Nora stepped outside the theatre and the four notes were still clear. A few steps later, the theatre sign was out of view.",
+      "Daniel, the director, tapped four times on the desk. “I want to keep those notes. We just heard them in the rehearsal room. People will recognise them in the credits.”",
+      "“We can bring them back.” Sophie stopped the video just before the theatre’s street door swung shut. “Let’s hear the door first.”",
+      "She went back to the corridor. As Nora walked away from the closed rehearsal-room door, her footsteps covered the piano. She pushed open the street door and traffic rushed in. The street door clicked shut behind her. In this mix, the piano had faded out. A car went by and its sound faded. For the next few seconds, there was only street noise. Daniel rested his fingers on the desk. He didn’t tap.",
+      "Nora rounded the corner and the shot widened. Sophie put the same recording here. The street was still audible. Four clear notes carried into the credits. Nora was farther away now, and this time the piano stayed just as clear.",
+      "At 6:50, they asked someone who hadn’t seen the earlier cut to listen. When the credits ended, Sophie asked, “What did you hear in that bit?”",
+      "“At first it was behind the door. Those four notes after she turns the corner sound like the music for the ending.”",
+      "Daniel tapped four times on the desk. “Let the car go by first. That works.”",
+      "At 6:57, Sophie sent the sound file to the editor."
     ],
     "storyParagraphsZh": [
-      "毕业短片混音只剩一个下午，宁佳却卡在一段五十秒的走廊戏。女主角小榆下班后来到旧剧场，走到一扇关着的排练室门前停了一下，最后没有进去，转身离开。影片上一场的最后一镜就在排练室内：能看见有人弹琴，四个音反复出现；下一镜才切到小榆进入剧场走廊。导演希望这段声音继续到门外，否则她在门口停下会显得没来由。",
-      "宁佳先让上一场清楚的四个音跨过切点，到了走廊便压低、变闷；小榆走近那扇排练室门时，声音稍微清楚一点。问题出在后半段：她离开门口，穿过大厅，再推开通向街道的大门，钢琴却仍保持着差不多的清晰度。第一次试听后，有人直接问：“她是不是戴着耳机？为什么走到街上还跟得这么近？”",
-      "宁佳把后半段重新拉开。小榆离排练室越远，四个音越被大厅脚步、售票台的收拾声和街门附近的车声盖住；街门打开时，外面的声音涌进来，门在她身后合上后，钢琴彻底退掉。她保留了几秒只有车声和风的街景，小榆继续往前走，画面没有再切回剧场。",
-      "导演仍想在片尾保留这四个音，因为它在前面的几场戏里已经反复出现。宁佳没有把排练室那条轨一直拖到街上，而是复制同一段录音，另开一条轨。小榆走过一个路口，镜头变成较远的街景以后，四个音才重新进入；这一遍不再随着她与剧场的距离变化，也没有和某个画内声源做空间上的呼应。",
-      "第二次试听时，没人再提耳机。有人说街门一关，前面的钢琴像真的留在了楼里；片尾再出现时，则更像整部片子熟悉的那段音乐又回来了。宁佳把上面一条轨标成“排练室”，下面一条标成“片尾”，确认两者没有意外重叠。交片前，她从上一场开始最后听了一遍，等街门后的几秒只剩车声和风时，按下停止键。"
+      "“她戴耳机了吗？”",
+      "宁佳按下暂停。屏幕上的小榆停在人行道边，耳朵露在外面。",
+      "“这场没拍耳机。”",
+      "“可她都走到街上了，琴还跟在旁边。”",
+      "七点前，宁佳得把混好的声音交给剪辑同学。她把毕业短片拖回排练室那一镜。",
+      "排练室里，镜头拍着琴键，有人弹了四个音。镜头切出去，小榆正沿走廊走过来。排练室的门关着。她走到门前停住，四个音比刚才容易听清一点，隔着门还是闷闷的。她没敲门，转身向大厅走去。",
+      "宁佳让画面继续。小榆走出剧场，四个音还是那么清楚。再走几步，连剧场的招牌都看不见了。",
+      "导演周澈在桌上跟着敲了四下。“我想留住这四个音。刚才在琴房听过，片尾一响还能认出来。”",
+      "“可以让它回来。”宁佳把画面停在剧场外门快要合上的地方，“先给这扇门留点声音。”",
+      "她重做走廊那一段。小榆从排练室门前走开，脚步盖过了琴。她推开外门，车声涌进来。外门在她身后扣上，这一版已经听不见楼里的琴。一辆车驶过，声音渐渐远了。剩下的几秒只有街声。周澈把手指搁在桌上，没再敲。",
+      "小榆拐过街角，镜头拉远。宁佳把原来那段录音放在这里。车声还在。四个音清清楚楚地落下来，一直接到片尾的字。小榆已经走远了，这一回琴声没跟着退下去。",
+      "六点五十分，他们叫一位没看过旧版的朋友来听。片尾过后，宁佳先问：“刚才那段听见什么了？”",
+      "“前头那段在门里面。后来拐过去了，那四个音又回来，像片尾的音乐。”",
+      "周澈在桌上轻敲四下。“让车先过去，这样行。”",
+      "六点五十七分，宁佳把声音文件交了出去。"
     ],
     "conceptName": "Diegetic and nondiegetic sound",
     "conceptNameZh": "叙事内声与叙事外声",
     "explanationParagraphs": [
-      "Diegetic sound belongs to the story world of the film, such as character speech, environmental sound, or music with a source established within that world. Nondiegetic sound comes from outside that story-world level, such as some forms of music presented only for the audience. The key question is how the sound has been established and presented across the narrative, not what instrument produces it.",
-      "Whether a sound belongs to the story world is separate from whether its source is visible on screen. Off-screen piano, footsteps, or radio can still be diegetic; whether a character can hear them also depends on distance, obstruction, scene conditions, and subjective hearing. Conversely, a lack of character reaction, unusual clarity, or an invisible source is not enough by itself to prove that a sound is nondiegetic. Earlier source establishment, spatial continuity, and the way the sound is reintroduced across the film also matter."
+      "At the start of the short, the piano is playing in a rehearsal room that exists in the story. It is diegetic sound even when the piano is offscreen. Over the credits, the same recording serves as music for the audience. In this short, two doors, receding footsteps and a stretch of street sound help the audience hear the returning notes as part of the closing music. Other films can use different cues or leave room for both readings."
     ],
     "explanationParagraphsZh": [
-      "叙事内声（diegetic sound）属于影片的故事世界，例如角色说话、环境声，或故事中确有声源的音乐；叙事外声（nondiegetic sound）来自故事世界之外的叙述层，例如只为观众配置的部分配乐。判断关键是声音在整段叙事中被如何建立和呈现，而不是使用了什么乐器。",
-      "声音是否属于故事世界，与声源是否出现在画面里是两个维度。画外的钢琴、脚步或广播仍可以是叙事内声；角色能否听见，还取决于距离、遮挡、场景和主观听觉。反过来，不能只因为人物没有反应、声音清晰或声源不可见，就单独断定它必然是叙事外声；还要结合先前是否建立过声源、空间连续性以及影片如何重新引入这段声音。"
+      "短片开头，琴声来自剧情里那间排练室。就算镜头不带到钢琴，只要琴声仍来自故事世界，它就属于叙事内声。到了片尾，同一段录音成了放给观众听的配乐。在这部短片里，两扇门、越来越远的脚步和一段只有街声的时间，让人听出这一次的琴声是片尾配乐。其他影片也可以用不同的线索，或有意把两种听法都留下来。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "分析电影声音时，可以先问“它是否被影片建立为故事世界的一部分”，再问“声源此刻是否在画面里”。角色反应、距离处理和前后剪辑都是线索，但任何单一线索都不够。",
-      "diagramTitle": "同一段声音怎样跨越不同叙事位置",
+      "intro": "同一次录音，能在故事世界里有来处，也能在片尾作为配乐出现。",
+      "diagramTitle": "把楼里的琴留在楼里，再让同一段录音回来",
       "diagramSteps": [
-        "先建立故事中的声音来源",
-        "让声音服从连续的空间变化",
-        "检查混音是否制造错误的听觉关系",
-        "用清楚断点结束原有现场连续性",
-        "结合整段叙事重新引入声音"
+        "先交代琴声从哪里来",
+        "旧混音让声音像跟着人物",
+        "在两扇门之间听见声音变远",
+        "同一段录音回来时换了作用",
+        "问第一次看片的人听见了什么"
       ],
       "diagramStepNotes": [
-        "上一场在排练室内直接看见有人弹琴，为走廊中的四音旋律建立了明确的故事内来源。",
-        "切到走廊后变闷，离开排练室后逐渐被大厅和街道声音覆盖，使声源与人物位置保持连续关系。",
-        "第一版在走到街上后仍过于清楚，试听者因此误读成耳机，暴露的不是术语问题，而是空间混音不可信。",
-        "街门合上后保留几秒只有街声，使排练室那条声音链真正结束，而不是无缝跟到街角。",
-        "片尾四音在现场声已经结束后，从另一条轨道重新出现，并与影片前面反复出现的音乐动机相连；它的功能由整段叙事与混音安排共同支持，而不是仅凭角色没反应来判定。"
+        "琴键出现在排练室。小榆靠近关上的室门时，琴声较清楚但仍闷。",
+        "她已经到了街上，琴还那么近，朋友以为她戴耳机。",
+        "脚步盖过了琴，剧场外门扣上。车驶过后只剩几秒街声。",
+        "她过街角后，四个音清楚地接到片尾，也没有随距离退远。",
+        "朋友听出前段琴在门里，后面听起来像片尾音乐。"
       ],
       "mapping": [
-        "上一场可见的琴键与弹奏者 → 为后续画外钢琴建立故事世界来源。",
-        "走廊、大厅、街门的连续空间变化 → 声音远近与遮挡需要随位置改变。",
-        "“她是不是戴耳机？” → 过于贴身的混音制造了不符合画面空间的关系。",
-        "街门后的几秒纯街声 → 明确结束原有现场声的连续性。",
-        "现场声结束后由另一轨重新进入的四音 → 同一素材可以在不同叙事安排中承担不同功能，但判断依赖整段呈现而非单一声音特征。"
+        "旧混音让声音像跟着人物 → 她已经到了街上，琴还那么近，朋友以为她戴耳机。",
+        "同一段录音回来时换了作用 → 她过街角后，四个音清楚地接到片尾，也没有随距离退远。"
       ],
-      "boundary": "叙事内／叙事外不由钢琴、弦乐或电子音等乐器类型决定，也不等同于画内／画外。主观声、记忆声、声音桥和音乐跨界都可能让分类暂时模糊。角色没有反应、声音很清晰或声源不在画面里都只是线索，不能单独证明某段声音必然属于叙事外。 故事里的短暂间隔是这部短片的一种处理办法；电影也可以让音乐连续地跨越两种叙事位置，并不一定需要先切断声音。",
-      "reflection": "在这部短片里，街门后只留下车声和风的几秒，怎样改变了你对随后四个音的理解？"
+      "boundary": "声源可以在画外仍属于故事世界。隔门、距离和街声留白只是此片给出的线索，其他影片也可故意保留两种听法。",
+      "reflection": "窗外游行和字幕里都想用同一段鼓点，你会怎么帮助观众听出两次的关系？"
     },
     "module": {
-      "intro": "When analyzing film sound, first ask whether it has been established as part of the story world, then ask whether its source is currently visible. Character reaction, distance treatment, and surrounding edits are all clues, but no single clue is sufficient on its own.",
-      "diagramTitle": "How the Same Sound Can Cross Narrative Positions",
+      "intro": "The same recording can have a source inside the story, then serve as music for the audience.",
+      "diagramTitle": "Let the rehearsal-room piano fall away, then bring back the same recording",
       "diagramSteps": [
-        "Establish the sound source inside the story",
-        "Make the sound follow continuous spatial change",
-        "Check whether the mix creates a false listening relationship",
-        "Use a clear break to end the original on-site continuity",
-        "Reintroduce the sound in relation to the whole narrative"
+        "Establish where the piano is playing",
+        "The first mix makes the sound seem to follow her",
+        "Let the sound recede between two doors",
+        "Bring back the same recording in a new role",
+        "Ask a fresh viewer what they heard"
       ],
       "diagramStepNotes": [
-        "The previous scene visibly shows someone playing the piano in the rehearsal room, giving the four-note phrase a clear source within the story world.",
-        "After the cut to the corridor, the sound becomes muffled, then gradually recedes through the lobby and toward the street, maintaining a continuous relation to the character’s position.",
-        "In the first mix, the piano remains too close once she reaches the street, so a listener interprets it as headphones; the problem revealed is spatial credibility, not terminology.",
-        "Keeping several seconds of street sound after the door closes clearly ends the rehearsal-room sound chain instead of letting it follow seamlessly to the corner.",
-        "The ending phrase returns on another track after the on-site sound has already ended and connects with a musical motif repeated earlier in the film; its function is supported by the whole narrative and mixing arrangement, not simply by the character’s lack of reaction."
+        "We see the keys in the rehearsal room. As Nora nears the closed door, the mix lets the viewer hear the notes more clearly, though still muffled.",
+        "She is already outside, but the piano still sounds close. A friend thinks she has headphones.",
+        "Footsteps cover the piano. The street door clicks shut, and after a car passes there is only street sound.",
+        "After the corner the four notes stay clear across the transition into the credits.",
+        "The viewer hears the first piano behind the door and the later notes as closing music."
       ],
       "mapping": [
-        "Visible piano keys and player in the previous scene → Establish a story-world source for the later off-screen piano.",
-        "The continuous path through corridor, lobby, and street door → Sound distance and obstruction should change with spatial position.",
-        "“Is she wearing headphones?” → An overly close mix creates a relationship that conflicts with the pictured space.",
-        "Several seconds of street sound after the door closes → Clearly end the continuity of the original on-site sound.",
-        "The four notes returning on another track after the on-site sound has ended → The same material can take on a different narrative function, but the classification depends on the full presentation rather than one sonic feature."
+        "The first mix makes the sound seem to follow her → She is already outside, but the piano still sounds close. A friend thinks she has headphones.",
+        "Bring back the same recording in a new role → After the corner the four notes stay clear across the transition into the credits."
       ],
-      "boundary": "Diegetic versus nondiegetic sound is not determined by instrument type, and it is not the same distinction as on-screen versus off-screen sound. Subjective sound, memory sound, sound bridges, and music that crosses narrative boundaries can make categories temporarily ambiguous. A character’s lack of reaction, high clarity, or an unseen source are only clues; none of them alone proves that a sound is nondiegetic. The brief gap is one solution for this short film; music can also cross between these narrative positions continuously, without first being cut off.",
-      "reflection": "In this short film, how do the few seconds of cars and wind after the street door change your understanding of the four notes when they return?"
+      "boundary": "An offscreen source can still belong to the story world. Doors, distance and a beat of street sound are clues in this film. Another film can leave both readings open.",
+      "reflection": "The same drums are heard at an unseen parade and again under the titles. How would you help the audience hear how the two uses differ?"
     },
     "referencesZh": [
       {
@@ -3192,10 +3388,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "Only one afternoon remained to mix the graduation short, and Ning Jia was stuck on a fifty-second corridor scene. The protagonist, Xiao Yu, arrives at an old theatre after work, pauses outside a closed rehearsal-room door, then decides not to go in and turns away. The final shot of the previous scene is inside that rehearsal room: someone is visibly playing a repeated four-note piano figure. The next shot cuts to Xiao Yu entering the theatre corridor. The director wants the sound to continue beyond the cut; otherwise, her pause at the door seems unmotivated.\n\nNing Jia first carried the clear four-note phrase across the cut, then made it quieter and duller in the corridor; as Xiao Yu approached the rehearsal-room door, it became slightly clearer. The problem came in the second half. Xiao Yu left the door, crossed the lobby, and pushed open the street entrance, yet the piano remained almost equally clear. After the first screening, someone immediately asked, “Is she wearing headphones? Why does it still sound so close when she’s outside?”\n\nNing Jia rebuilt the second half. The farther Xiao Yu moved from the rehearsal room, the more the four notes were covered by footsteps in the lobby, sounds from the ticket counter being closed down, and traffic near the street door. When the street door opened, outside sound flooded in; after the door shut behind her, the piano disappeared completely. Ning Jia kept several seconds of street image with only cars and wind. Xiao Yu continued walking, and the film did not cut back to the theatre.\n\nThe director still wanted the four notes at the end because they had recurred in several earlier scenes. Ning Jia did not simply stretch the rehearsal-room track all the way into the street. She duplicated the same recording onto a separate track. Only after Xiao Yu crossed an intersection and the shot widened did the four notes return. This time, they no longer changed with her distance from the theatre, and the image did not establish any nearby on-screen source for them.\n\nAt the second screening, nobody mentioned headphones. One person said that when the street door closed, the earlier piano seemed to have genuinely stayed inside the building; when it returned at the end, it felt more like the familiar music of the film coming back. Ning Jia labeled the upper track “rehearsal room” and the lower one “ending,” checked that they did not overlap by accident, then listened once more from the previous scene. When the few seconds after the street door contained only cars and wind, she pressed stop.",
-    "storyBodyZh": "毕业短片混音只剩一个下午，宁佳却卡在一段五十秒的走廊戏。女主角小榆下班后来到旧剧场，走到一扇关着的排练室门前停了一下，最后没有进去，转身离开。影片上一场的最后一镜就在排练室内：能看见有人弹琴，四个音反复出现；下一镜才切到小榆进入剧场走廊。导演希望这段声音继续到门外，否则她在门口停下会显得没来由。\n\n宁佳先让上一场清楚的四个音跨过切点，到了走廊便压低、变闷；小榆走近那扇排练室门时，声音稍微清楚一点。问题出在后半段：她离开门口，穿过大厅，再推开通向街道的大门，钢琴却仍保持着差不多的清晰度。第一次试听后，有人直接问：“她是不是戴着耳机？为什么走到街上还跟得这么近？”\n\n宁佳把后半段重新拉开。小榆离排练室越远，四个音越被大厅脚步、售票台的收拾声和街门附近的车声盖住；街门打开时，外面的声音涌进来，门在她身后合上后，钢琴彻底退掉。她保留了几秒只有车声和风的街景，小榆继续往前走，画面没有再切回剧场。\n\n导演仍想在片尾保留这四个音，因为它在前面的几场戏里已经反复出现。宁佳没有把排练室那条轨一直拖到街上，而是复制同一段录音，另开一条轨。小榆走过一个路口，镜头变成较远的街景以后，四个音才重新进入；这一遍不再随着她与剧场的距离变化，也没有和某个画内声源做空间上的呼应。\n\n第二次试听时，没人再提耳机。有人说街门一关，前面的钢琴像真的留在了楼里；片尾再出现时，则更像整部片子熟悉的那段音乐又回来了。宁佳把上面一条轨标成“排练室”，下面一条标成“片尾”，确认两者没有意外重叠。交片前，她从上一场开始最后听了一遍，等街门后的几秒只剩车声和风时，按下停止键。",
-    "explanation": "Diegetic sound belongs to the story world of the film, such as character speech, environmental sound, or music with a source established within that world. Nondiegetic sound comes from outside that story-world level, such as some forms of music presented only for the audience. The key question is how the sound has been established and presented across the narrative, not what instrument produces it.\n\nWhether a sound belongs to the story world is separate from whether its source is visible on screen. Off-screen piano, footsteps, or radio can still be diegetic; whether a character can hear them also depends on distance, obstruction, scene conditions, and subjective hearing. Conversely, a lack of character reaction, unusual clarity, or an invisible source is not enough by itself to prove that a sound is nondiegetic. Earlier source establishment, spatial continuity, and the way the sound is reintroduced across the film also matter.",
-    "explanationZh": "叙事内声（diegetic sound）属于影片的故事世界，例如角色说话、环境声，或故事中确有声源的音乐；叙事外声（nondiegetic sound）来自故事世界之外的叙述层，例如只为观众配置的部分配乐。判断关键是声音在整段叙事中被如何建立和呈现，而不是使用了什么乐器。\n\n声音是否属于故事世界，与声源是否出现在画面里是两个维度。画外的钢琴、脚步或广播仍可以是叙事内声；角色能否听见，还取决于距离、遮挡、场景和主观听觉。反过来，不能只因为人物没有反应、声音清晰或声源不可见，就单独断定它必然是叙事外声；还要结合先前是否建立过声源、空间连续性以及影片如何重新引入这段声音。"
+    "storyBody": "“Is she wearing headphones?”\n\nSophie paused the video. Nora was frozen at the edge of the pavement, her ears uncovered.\n\n“We didn’t shoot her with headphones.”\n\n“But she’s already out on the street and the piano’s still right beside her.”\n\nSophie had until seven to send the mix to the editor. She went back to the rehearsal-room shot in their graduation film.\n\nThe shot showed the piano keys as someone played four notes in the rehearsal room. The film cut to the corridor, with Nora walking towards the closed rehearsal-room door. She stopped at the door. This close, she could make out the four notes a little better, though they were still muffled behind the door. She didn’t knock. She turned and walked towards the lobby.\n\nSophie let the film run. Nora stepped outside the theatre and the four notes were still clear. A few steps later, the theatre sign was out of view.\n\nDaniel, the director, tapped four times on the desk. “I want to keep those notes. We just heard them in the rehearsal room. People will recognise them in the credits.”\n\n“We can bring them back.” Sophie stopped the video just before the theatre’s street door swung shut. “Let’s hear the door first.”\n\nShe went back to the corridor. As Nora walked away from the closed rehearsal-room door, her footsteps covered the piano. She pushed open the street door and traffic rushed in. The street door clicked shut behind her. In this mix, the piano had faded out. A car went by and its sound faded. For the next few seconds, there was only street noise. Daniel rested his fingers on the desk. He didn’t tap.\n\nNora rounded the corner and the shot widened. Sophie put the same recording here. The street was still audible. Four clear notes carried into the credits. Nora was farther away now, and this time the piano stayed just as clear.\n\nAt 6:50, they asked someone who hadn’t seen the earlier cut to listen. When the credits ended, Sophie asked, “What did you hear in that bit?”\n\n“At first it was behind the door. Those four notes after she turns the corner sound like the music for the ending.”\n\nDaniel tapped four times on the desk. “Let the car go by first. That works.”\n\nAt 6:57, Sophie sent the sound file to the editor.",
+    "storyBodyZh": "“她戴耳机了吗？”\n\n宁佳按下暂停。屏幕上的小榆停在人行道边，耳朵露在外面。\n\n“这场没拍耳机。”\n\n“可她都走到街上了，琴还跟在旁边。”\n\n七点前，宁佳得把混好的声音交给剪辑同学。她把毕业短片拖回排练室那一镜。\n\n排练室里，镜头拍着琴键，有人弹了四个音。镜头切出去，小榆正沿走廊走过来。排练室的门关着。她走到门前停住，四个音比刚才容易听清一点，隔着门还是闷闷的。她没敲门，转身向大厅走去。\n\n宁佳让画面继续。小榆走出剧场，四个音还是那么清楚。再走几步，连剧场的招牌都看不见了。\n\n导演周澈在桌上跟着敲了四下。“我想留住这四个音。刚才在琴房听过，片尾一响还能认出来。”\n\n“可以让它回来。”宁佳把画面停在剧场外门快要合上的地方，“先给这扇门留点声音。”\n\n她重做走廊那一段。小榆从排练室门前走开，脚步盖过了琴。她推开外门，车声涌进来。外门在她身后扣上，这一版已经听不见楼里的琴。一辆车驶过，声音渐渐远了。剩下的几秒只有街声。周澈把手指搁在桌上，没再敲。\n\n小榆拐过街角，镜头拉远。宁佳把原来那段录音放在这里。车声还在。四个音清清楚楚地落下来，一直接到片尾的字。小榆已经走远了，这一回琴声没跟着退下去。\n\n六点五十分，他们叫一位没看过旧版的朋友来听。片尾过后，宁佳先问：“刚才那段听见什么了？”\n\n“前头那段在门里面。后来拐过去了，那四个音又回来，像片尾的音乐。”\n\n周澈在桌上轻敲四下。“让车先过去，这样行。”\n\n六点五十七分，宁佳把声音文件交了出去。",
+    "explanation": "At the start of the short, the piano is playing in a rehearsal room that exists in the story. It is diegetic sound even when the piano is offscreen. Over the credits, the same recording serves as music for the audience. In this short, two doors, receding footsteps and a stretch of street sound help the audience hear the returning notes as part of the closing music. Other films can use different cues or leave room for both readings.",
+    "explanationZh": "短片开头，琴声来自剧情里那间排练室。就算镜头不带到钢琴，只要琴声仍来自故事世界，它就属于叙事内声。到了片尾，同一段录音成了放给观众听的配乐。在这部短片里，两扇门、越来越远的脚步和一段只有街声的时间，让人听出这一次的琴声是片尾配乐。其他影片也可以用不同的线索，或有意把两种听法都留下来。"
   },
   {
     "id": "0211-framing",
@@ -7184,93 +7380,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0311",
     "fieldTitle": "Economics",
     "fieldTitleZh": "经济学",
-    "title": "The Laser Cutter’s Last Ninety Minutes",
-    "titleZh": "最后九十分钟的切割机",
-    "summary": "On Friday afternoon, Chen Wei leans two acrylic sheets beside the makerspace laser cutter. Only ninety minutes remain: the left sheet is for twenty-four tactile signs needed on Saturday, and the right for six connectors a client expects to test on Monday.",
-    "summaryZh": "周五下午，陈未把两块透明板靠在创客室的切割机旁。机器只剩九十分钟：左边是周六要装的二十四块触觉标牌，右边是周一客户要试的六个连接件。",
+    "title": "On Monday, the Client Gave It a Shake",
+    "titleZh": "星期一，客户伸手晃了晃展架",
+    "summary": "Ninety minutes remain on Friday. Emma can cut signs for Saturday or the real joints her client wants to try on Monday.",
+    "summaryZh": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。",
     "storyParagraphs": [
-      "At 3:00 on Friday afternoon, Chen Wei leaned two acrylic sheets beside the laser cutter at the community makerspace. The machine would shut down for maintenance at 4:30 and stay closed over the weekend. The sheet on the left was to become twenty-four tactile room signs for installation in the community reading corner on Saturday morning; the one on the right was to become six folding display-frame connectors that the client had originally planned to handle and test during Monday’s presentation. Both design files were finished, and all the materials were ready.",
-      "She ran both layouts through the time-estimation software. The connectors would take sixty-five minutes and the signs seventy-two, so either job could be completed before 4:30, but there was no way to finish both. The reading-corner team had already prepared temporary printed labels, so it could still open on Saturday without the acrylic signs. The client had also confirmed that Monday’s meeting could proceed with the cardboard model, but without the connectors they could not test on the spot whether the joints would wobble. Both paths remained workable; they simply postponed different things.",
-      "Chen Wei left the connector file on the screen, her finger already touching “Start.” Then the reading-corner coordinator called: the handrail installer and several volunteers were already booked for 9:00 on Saturday, and missing that window would mean rescheduling everyone. She ended the call, looked once more at the client’s email, moved the acrylic sheet for the connectors over to the wall, and loaded the sheet for the signs instead. At 4:22, the last sign dropped into the collection tray.",
-      "On Saturday morning, all twenty-four signs were mounted on doorframes and the ends of bookcases, and the prepared paper labels stayed unopened. After the last sign was fixed in place, a regular visitor traced the raised dots and found the direction to the restroom. As Chen Wei packed away the empty wrapping, her phone showed a reminder for Monday’s meeting; back at the makerspace, the acrylic sheet that could have been cut into connectors in sixty-five minutes was still standing untouched against the wall.",
-      "At Monday’s meeting, the cardboard model could fold and stand, but it could not answer whether the real connectors would wobble under load. The client did not reject the proposal; they simply moved “confirm connection method” from Monday’s agenda to Wednesday, when they could see the physical parts before deciding whether to change the frame width. The rest of the discussion continued as planned, and Chen Wei received the next set of revision notes. By the time she left the meeting room, she had already booked another laser-cutter slot for Wednesday afternoon.",
-      "On Tuesday evening, she returned to the makerspace and set the uncut acrylic sheet on the rack beside the machine. She stuck on a label: “Connectors — Wednesday.” Behind it, the empty wrapping from the twenty-four tactile signs was still folded on top of the recycling bin."
+      "At three on Friday, Emma stood two sheets of clear acrylic beside the laser cutter. She’d promised the neighborhood reading room a set of signs with raised markings, and on Monday a client wanted to try the joints that held the sides of a folding display stand together. The cutter was due to shut down for the weekend at four thirty. One job showed sixty-five minutes on the screen, the other seventy-two.",
+      "She had the drawing for the joints open when a photo arrived from the reading room. Volunteers had taped paper arrows to the walls. One of them called. “We’ll all be there at nine tomorrow. We can put your signs up then if they’re ready. If they aren’t, the arrows will do for now.”",
+      "Emma looked at the photo again. How would you feel which way a printed arrow pointed? “Save me a screwdriver for the morning,” she said. She closed the drawing and slid the sheet for the signs into the cutter.",
+      "On Saturday morning, an older regular ran his fingers over one of the new signs and found his way to the restroom. Emma crouched down and pressed a loose corner of the sign flat.",
+      "On Monday the client set a bag of sample books on the table, opened her cardboard stand and gave it a shake. The whole thing flopped sideways. They both laughed.",
+      "“It’s this bit I want to try.” He pinched the joint. “Will it wobble here with books on the stand?”",
+      "Emma put her finger next to his. If she’d fed the other sheet into the cutter on Friday, they could have tried it right there. She checked the calendar. The next free slot was Wednesday. The client zipped up his bag of sample books. “I’ll bring these back on Wednesday.”"
     ],
     "storyParagraphsZh": [
-      "周五下午三点，陈未把两块透明板靠到社区创客室的激光切割机旁。四点半机器停机维护，周末不开。左边那块要切成二十四块触觉房间标牌，周六上午装进社区阅读角；右边那块要切六个折叠展架连接件，周一客户来时原本要亲手试折。两套文件都已完成，材料也在手边。",
-      "她先后把两份排版送进估时软件。连接件六十五分钟，标牌七十二分钟，任何一套都能在四点半前完整切完，但两套放在一起肯定来不及。阅读角负责人已经准备了临时打印纸，若今天不切标牌，周六仍能开门；客户也确认纸板模型足以继续周一会议，但没有连接件就无法现场确认卡合是否会晃。两个方案都能继续，只是会把不同事情推后。",
-      "陈未先让连接件文件停在屏幕上，手指已经碰到“开始”。这时阅读角负责人打来电话：周六九点的扶手安装和几名志愿者都已约好，错过这次要重新排人。她挂掉电话，又看了一眼客户邮件，然后把右边那块连接件透明板挪到墙边，换上标牌板。四点二十二分，最后一块标牌落进接料盘。",
-      "周六上午，二十四块标牌被装到门框和书架端头，准备好的打印纸没有拆封。最后一块固定好后，一位常客沿着凸点摸到洗手间方向。陈未收起空包装时，手机跳出周一会议提醒；工作室里，那块能在六十五分钟内切完的透明板仍完整靠在墙边。",
-      "周一会议上，纸板模型能折、能站，却回答不了真实连接件受力后会不会晃。客户没有否掉方案，只把“连接方式确认”从当天议程挪到周三，等实物出来再决定是否改结构宽度。其余讨论照常结束，陈未也拿到了下一步修改意见。她离开会议室时，周三下午的切割机时段已经重新约好。",
-      "周二晚上，她回到创客室，把那块未切的透明板放上机台旁的架子，贴上“连接件—周三”。透明板背后，二十四块标牌留下的空包装纸还折在回收箱最上面。"
+      "周五下午三点，陈未把两张透明板靠在切割机旁边。她答应给社区阅览室做一套摸得到凸点的指路牌，也答应周一让客户试一试新展架上连接两块侧板的接头。四点半机器要停下来检修，周末不开。屏幕上，一个文件要六十五分钟，另一个要七十二分钟。",
+      "她已经调出了接头的图纸。阅览室发来一张照片，几个志愿者把纸箭头贴上了墙。电话里有人问：“明早九点我们都在。牌子要是来得及，咱们就一起装。来不及也没事，纸的先用。”",
+      "陈未看了看那张照片。要靠手摸的人，怎么知道纸箭头朝哪儿？“明早给我留把螺丝刀。”她说。她关掉接头图纸，推入做指路牌的板。",
+      "周六早上，一个常来借书的老人摸着墙上的新牌子，找到了洗手间。陈未蹲下来，把翘起的一角又按紧了一点。",
+      "周一，客户把一袋样书搁在桌角，撑开她带来的纸板展架，伸手晃了晃。整个架子都跟着软软地歪过去。两个人笑了。",
+      "“我想试的是这儿。”客户捏住接头，“要是架上摆了书，这里还晃不晃？”",
+      "陈未碰了碰他捏住的地方。要是周五推进去的是另一张板，现在就能试了。她翻开日历，切割机下一个空档在周三。客户合上装样书的袋子：“那我周三再带这几本过来。”"
     ],
     "conceptName": "Opportunity cost",
     "conceptNameZh": "机会成本",
     "explanationParagraphs": [
-      "Opportunity cost is the value of the best feasible alternative forgone when a scarce resource is used one way. It is not the cash price and not the sum of every option that was not chosen.",
-      "It arises when the choice is made. Later regret, accidents, or sunk costs are different; later outcomes can only make the value of the forgone alternative easier to see."
+      "Cutting the signs meant giving up the best other use Emma had for that time. The value of testing the real joints with her client on Monday was the opportunity cost of her choice. It would still count even if the machine were free to use and she would happily choose the signs again."
     ],
     "explanationParagraphsZh": [
-      "机会成本是选择一种稀缺资源用途时，被放弃的最佳可行替代方案的价值。它不等于现金支出，也不等于所有没选方案相加。",
-      "它在选择发生时就产生。后来出现的遗憾、意外或沉没成本不是同一概念；后续结果只能让原先放弃的替代价值更容易看见。"
+      "周五那九十分钟，陈未还可以用来做接头，让客户在周一就试出展架稳不稳。做指路牌让她放弃了这个机会。这个好处对她的价值，就是这次选择的机会成本。即使使用机器免费、她也愿意再选一次，代价仍然存在。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The ninety-minute Friday slot was long enough to finish either the signs or the connectors, so the connectors were a real and valuable alternative rather than a task that was never feasible. Choosing the signs was not a mistake, but it also meant giving up the chance to test physical connectors on Monday. Monday merely made visible an opportunity cost that had already arisen with Friday’s choice.",
-    "overallZh": "周五九十分钟能完整切标牌，也能完整切连接件，因此连接件是真实而有价值的替代，而不是本来就做不完的次要任务。陈未选择标牌并非错误决定，但这一选择同时放弃了周一可进行的实物卡合确认；周一只是让周五已经产生的机会成本具体显现。",
+    "overall": "Ninety minutes remain on Friday. Emma can cut signs for Saturday or the real joints her client wants to try on Monday.",
+    "overallZh": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。",
     "module": {
-      "intro": "Ninety minutes is enough to cut either the signs or the connectors, but not both. Each use is feasible and has near-term value, so committing the same slot to one necessarily postpones the other.",
-      "diagramTitle": "How one choice over a scarce resource creates opportunity cost",
+      "intro": "Using time for one job means considering the value of the best other use you give up.",
+      "diagramTitle": "Ninety minutes can serve only one purpose",
       "diagramSteps": [
-        "Identify the genuinely scarce resource and how much of it is available",
-        "Confirm that several uses are actually feasible at the moment of choice",
-        "Commit the resource to one of those uses",
-        "Identify the best feasible alternative displaced by that choice",
-        "Separate the value of that forgone alternative from later accidental losses"
+        "List what is feasible",
+        "Ask what each use would deliver",
+        "Commit the time to one use",
+        "See what the other choice would have made possible",
+        "Identify the best alternative forgone"
       ],
       "diagramStepNotes": [
-        "The scarce resource is the final ninety minutes on Friday; the fact that the machine is free does not create more time.",
-        "The signs require 72 minutes and the connectors 65 minutes, with both files and materials ready, so the connectors were not a job that was impossible to finish.",
-        "When Chen Wei moves the connector sheet to the wall and starts the sign file, the resource allocation has been made.",
-        "The connectors have clear value for Monday’s physical fit test, making them the best feasible alternative rather than an unimportant backup task.",
-        "The delayed Monday confirmation only makes that value visible; the opportunity cost already arose on Friday when the choice was made."
+        "The cutter has ninety minutes left. Either the sixty-five- or seventy-two-minute job fits on its own, but not both.",
+        "The signs can go up on Saturday. The joints make a Monday test with the client possible.",
+        "Emma chooses to make the raised signs.",
+        "The client brings books. The paper stand cannot show how the real joint will hold under their weight.",
+        "The joints have to wait until Wednesday. The opportunity given up is the real test on Monday."
       ],
       "mapping": [
-        "The last ninety minutes → scarce machine capacity with no cash price.",
-        "Twenty-four tactile room signs → the chosen use of the resource.",
-        "Six display-frame connectors → a feasible and genuinely valuable best alternative.",
-        "No physical fit test on Monday → a later manifestation of the value of the forgone alternative.",
-        "The acrylic sheet labeled “Connectors — Wednesday” → the alternative can still be completed later, but Friday’s opportunity has passed."
+        "Ask what each use would deliver → The signs can go up on Saturday. The joints make a Monday test with the client possible.",
+        "See what the other choice would have made possible → The client brings books. The paper stand cannot show how the real joint will hold under their weight."
       ],
-      "boundary": "Opportunity cost is not simply another name for deadline prioritization, nor is it the sum of every unfinished project. Even a reasonable choice can have an opportunity cost; what matters is whether a genuinely feasible and valuable best alternative existed at the moment of choice. The makerspace, characters, and projects in this story are fictional.",
-      "reflection": "Why can making the signs first be a reasonable decision while still meaning that Chen Wei gave up the opportunity value of having the physical connectors available on Monday?"
+      "boundary": "The cost can exist even if no money is paid and the decision still feels right. If rescheduling retains the original benefit, the lost value can change.",
+      "reflection": "You have a free studio for one hour and can either record a speech or run a band sound check. What is the opportunity cost of your choice?"
     },
     "moduleZh": {
-      "intro": "九十分钟足以切完标牌，也足以切完连接件，却不足以完成两者。两项用途都真实可行，也都有近期价值；无论选哪一个，同一时段都会把另一个用途推迟。",
-      "diagramTitle": "稀缺资源的一次选择怎样形成机会成本",
+      "intro": "把时间给一件事，要看原本最值得用这段时间做的另一件事。",
+      "diagramTitle": "九十分钟只能换来一个用途",
       "diagramSteps": [
-        "确认真正稀缺的资源和可用数量",
-        "确认多个用途在选择当下都实际可行",
-        "把资源投入其中一个用途",
-        "识别因此被放弃的最佳可行替代",
-        "把该替代的价值与后来的偶发损失区分开"
+        "先看清有哪些事能做",
+        "问每个用途能换来什么",
+        "把有限时间用到一件事",
+        "从后果认出没得到的好处",
+        "确定被放弃的最佳用途"
       ],
       "diagramStepNotes": [
-        "周五最后九十分钟是稀缺资源；机器免费并不增加可用时间。",
-        "标牌需72分钟、连接件需65分钟，文件与材料都齐全，所以不存在“连接件本来做不完”的问题。",
-        "陈未将连接件板移到墙边并启动标牌文件时，资源用途已经确定。",
-        "连接件对周一实物卡合确认有明确价值，因此是被放弃的最佳可行替代，而不是无关紧要的备用项目。",
-        "周一确认推迟只是把这项价值显出来；机会成本在周五选择时已经产生。"
+        "周五切割机还有九十分钟。六十五和七十二分钟的两个文件各能切完，合起来来不及。",
+        "指路牌周六能装，接头周一能让客户带着书来试。",
+        "陈未选了凸点指路牌。",
+        "客户周一带了样书，纸板架无法让他试出真接头稳不稳。",
+        "周三才能再切接头，失去的是周一真实试架的机会。"
       ],
       "mapping": [
-        "最后九十分钟 → 稀缺但没有现金价格的设备容量。",
-        "二十四块触觉标牌 → 被选择的资源用途。",
-        "六个展架连接件 → 同时可行且有真实价值的最佳替代。",
-        "周一缺少实物卡合确认 → 被放弃替代价值的后续表现。",
-        "“连接件—周三”透明板 → 替代用途后来仍可完成，但周五那次机会已过去。"
+        "问每个用途能换来什么 → 指路牌周六能装，接头周一能让客户带着书来试。",
+        "从后果认出没得到的好处 → 客户周一带了样书，纸板架无法让他试出真接头稳不稳。"
       ],
-      "boundary": "机会成本不是按截止日期排序的同义词，也不是所有未完成项目的总和。即使所选方案合理，仍可能有机会成本；关键是选择当时是否存在一个真实可行且有价值的最佳替代。本故事中的创客室、人物和项目均为虚构。",
-      "reflection": "为什么陈未先做标牌可以是一个合理决定，同时仍意味着她放弃了周一实物连接件所具有的机会价值？"
+      "boundary": "是否花钱、是否后悔，不决定机会成本存不存在。若能改期而不损失原好处，放弃的价值也会不同。",
+      "reflection": "免费的录音棚只能借到一小时，录致辞和给乐队试音冲突。你会怎样描述机会成本？"
     },
     "references": [
       {
@@ -7307,10 +7497,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 3:00 on Friday afternoon, Chen Wei leaned two acrylic sheets beside the laser cutter at the community makerspace. The machine would shut down for maintenance at 4:30 and stay closed over the weekend. The sheet on the left was to become twenty-four tactile room signs for installation in the community reading corner on Saturday morning; the one on the right was to become six folding display-frame connectors that the client had originally planned to handle and test during Monday’s presentation. Both design files were finished, and all the materials were ready.\n\nShe ran both layouts through the time-estimation software. The connectors would take sixty-five minutes and the signs seventy-two, so either job could be completed before 4:30, but there was no way to finish both. The reading-corner team had already prepared temporary printed labels, so it could still open on Saturday without the acrylic signs. The client had also confirmed that Monday’s meeting could proceed with the cardboard model, but without the connectors they could not test on the spot whether the joints would wobble. Both paths remained workable; they simply postponed different things.\n\nChen Wei left the connector file on the screen, her finger already touching “Start.” Then the reading-corner coordinator called: the handrail installer and several volunteers were already booked for 9:00 on Saturday, and missing that window would mean rescheduling everyone. She ended the call, looked once more at the client’s email, moved the acrylic sheet for the connectors over to the wall, and loaded the sheet for the signs instead. At 4:22, the last sign dropped into the collection tray.\n\nOn Saturday morning, all twenty-four signs were mounted on doorframes and the ends of bookcases, and the prepared paper labels stayed unopened. After the last sign was fixed in place, a regular visitor traced the raised dots and found the direction to the restroom. As Chen Wei packed away the empty wrapping, her phone showed a reminder for Monday’s meeting; back at the makerspace, the acrylic sheet that could have been cut into connectors in sixty-five minutes was still standing untouched against the wall.\n\nAt Monday’s meeting, the cardboard model could fold and stand, but it could not answer whether the real connectors would wobble under load. The client did not reject the proposal; they simply moved “confirm connection method” from Monday’s agenda to Wednesday, when they could see the physical parts before deciding whether to change the frame width. The rest of the discussion continued as planned, and Chen Wei received the next set of revision notes. By the time she left the meeting room, she had already booked another laser-cutter slot for Wednesday afternoon.\n\nOn Tuesday evening, she returned to the makerspace and set the uncut acrylic sheet on the rack beside the machine. She stuck on a label: “Connectors — Wednesday.” Behind it, the empty wrapping from the twenty-four tactile signs was still folded on top of the recycling bin.",
-    "storyBodyZh": "周五下午三点，陈未把两块透明板靠到社区创客室的激光切割机旁。四点半机器停机维护，周末不开。左边那块要切成二十四块触觉房间标牌，周六上午装进社区阅读角；右边那块要切六个折叠展架连接件，周一客户来时原本要亲手试折。两套文件都已完成，材料也在手边。\n\n她先后把两份排版送进估时软件。连接件六十五分钟，标牌七十二分钟，任何一套都能在四点半前完整切完，但两套放在一起肯定来不及。阅读角负责人已经准备了临时打印纸，若今天不切标牌，周六仍能开门；客户也确认纸板模型足以继续周一会议，但没有连接件就无法现场确认卡合是否会晃。两个方案都能继续，只是会把不同事情推后。\n\n陈未先让连接件文件停在屏幕上，手指已经碰到“开始”。这时阅读角负责人打来电话：周六九点的扶手安装和几名志愿者都已约好，错过这次要重新排人。她挂掉电话，又看了一眼客户邮件，然后把右边那块连接件透明板挪到墙边，换上标牌板。四点二十二分，最后一块标牌落进接料盘。\n\n周六上午，二十四块标牌被装到门框和书架端头，准备好的打印纸没有拆封。最后一块固定好后，一位常客沿着凸点摸到洗手间方向。陈未收起空包装时，手机跳出周一会议提醒；工作室里，那块能在六十五分钟内切完的透明板仍完整靠在墙边。\n\n周一会议上，纸板模型能折、能站，却回答不了真实连接件受力后会不会晃。客户没有否掉方案，只把“连接方式确认”从当天议程挪到周三，等实物出来再决定是否改结构宽度。其余讨论照常结束，陈未也拿到了下一步修改意见。她离开会议室时，周三下午的切割机时段已经重新约好。\n\n周二晚上，她回到创客室，把那块未切的透明板放上机台旁的架子，贴上“连接件—周三”。透明板背后，二十四块标牌留下的空包装纸还折在回收箱最上面。",
-    "explanation": "Opportunity cost is the value of the best feasible alternative forgone when a scarce resource is used one way. It is not the cash price and not the sum of every option that was not chosen.\n\nIt arises when the choice is made. Later regret, accidents, or sunk costs are different; later outcomes can only make the value of the forgone alternative easier to see.",
-    "explanationZh": "机会成本是选择一种稀缺资源用途时，被放弃的最佳可行替代方案的价值。它不等于现金支出，也不等于所有没选方案相加。\n\n它在选择发生时就产生。后来出现的遗憾、意外或沉没成本不是同一概念；后续结果只能让原先放弃的替代价值更容易看见。"
+    "storyBody": "At three on Friday, Emma stood two sheets of clear acrylic beside the laser cutter. She’d promised the neighborhood reading room a set of signs with raised markings, and on Monday a client wanted to try the joints that held the sides of a folding display stand together. The cutter was due to shut down for the weekend at four thirty. One job showed sixty-five minutes on the screen, the other seventy-two.\n\nShe had the drawing for the joints open when a photo arrived from the reading room. Volunteers had taped paper arrows to the walls. One of them called. “We’ll all be there at nine tomorrow. We can put your signs up then if they’re ready. If they aren’t, the arrows will do for now.”\n\nEmma looked at the photo again. How would you feel which way a printed arrow pointed? “Save me a screwdriver for the morning,” she said. She closed the drawing and slid the sheet for the signs into the cutter.\n\nOn Saturday morning, an older regular ran his fingers over one of the new signs and found his way to the restroom. Emma crouched down and pressed a loose corner of the sign flat.\n\nOn Monday the client set a bag of sample books on the table, opened her cardboard stand and gave it a shake. The whole thing flopped sideways. They both laughed.\n\n“It’s this bit I want to try.” He pinched the joint. “Will it wobble here with books on the stand?”\n\nEmma put her finger next to his. If she’d fed the other sheet into the cutter on Friday, they could have tried it right there. She checked the calendar. The next free slot was Wednesday. The client zipped up his bag of sample books. “I’ll bring these back on Wednesday.”",
+    "storyBodyZh": "周五下午三点，陈未把两张透明板靠在切割机旁边。她答应给社区阅览室做一套摸得到凸点的指路牌，也答应周一让客户试一试新展架上连接两块侧板的接头。四点半机器要停下来检修，周末不开。屏幕上，一个文件要六十五分钟，另一个要七十二分钟。\n\n她已经调出了接头的图纸。阅览室发来一张照片，几个志愿者把纸箭头贴上了墙。电话里有人问：“明早九点我们都在。牌子要是来得及，咱们就一起装。来不及也没事，纸的先用。”\n\n陈未看了看那张照片。要靠手摸的人，怎么知道纸箭头朝哪儿？“明早给我留把螺丝刀。”她说。她关掉接头图纸，推入做指路牌的板。\n\n周六早上，一个常来借书的老人摸着墙上的新牌子，找到了洗手间。陈未蹲下来，把翘起的一角又按紧了一点。\n\n周一，客户把一袋样书搁在桌角，撑开她带来的纸板展架，伸手晃了晃。整个架子都跟着软软地歪过去。两个人笑了。\n\n“我想试的是这儿。”客户捏住接头，“要是架上摆了书，这里还晃不晃？”\n\n陈未碰了碰他捏住的地方。要是周五推进去的是另一张板，现在就能试了。她翻开日历，切割机下一个空档在周三。客户合上装样书的袋子：“那我周三再带这几本过来。”",
+    "explanation": "Cutting the signs meant giving up the best other use Emma had for that time. The value of testing the real joints with her client on Monday was the opportunity cost of her choice. It would still count even if the machine were free to use and she would happily choose the signs again.",
+    "explanationZh": "周五那九十分钟，陈未还可以用来做接头，让客户在周一就试出展架稳不稳。做指路牌让她放弃了这个机会。这个好处对她的价值，就是这次选择的机会成本。即使使用机器免费、她也愿意再选一次，代价仍然存在。"
   },
   {
     "id": "0311-marginal-analysis",
@@ -7320,47 +7510,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Economics",
     "fieldTitleZh": "经济学",
     "mode": "mechanism-explainer",
-    "title": "The Last Oven Slot Before Noon",
-    "summary": "Before noon, Xu Yan receives two requests for ten extra lunches: one needs them on time, the other can collect forty minutes later. One empty oven slot and an unconfirmed café order remain.",
+    "title": "Ten More Lunches, Same Price. Why Turn Them Down?",
+    "summary": "Both orders are for ten lunches at one hundred euros. Nora takes the first and asks if the next customer can wait until tomorrow.",
     "storyParagraphs": [
-      "At 11:20, Xu Yan has already divided fifty lunch boxes into five stacks and finished the labels. The kitchen rent for the day, €120, was paid that morning, and the original orders are priced at €12 per meal. Only one oven slot remains before noon. The café next door had asked earlier about adding a tray of brownies; if Xu Yan confirms by 11:30, the order will go ahead and leave a €20 net contribution. She has not committed to it yet.",
-      "The design company upstairs messages: could it add ten lunches at €10 each for collection at noon? The refrigerator still holds unopened ingredients reserved for later orders, and a pack of boxes remains. Using them today would require replacing €45 of ingredients and €10 of packaging at normal purchase prices. The meals would also take the last oven slot before noon. Xu Yan puts the café’s note beside the new order.",
-      "On the slip, she writes the resources this batch would use: €45 of food, €10 of packaging, and €20 for another half hour of help. Accepting the lunches would also forgo the still-available brownie add-on’s €20 net contribution. The ten meals bring in €100: 100 − (45 + 10 + 20 + 20) = +5. Before 11:30, she clips the design company’s slip onto the order board and tells the café she has no spare oven slot today.",
-      "Twelve minutes later, a nearby studio asks for another ten lunches at the same €10 each, but says it can collect them at 12:40. Once the noon batch leaves, the oven will have another free slot, so equipment time is available. The problem is different now: the regular food stock is exhausted. A nearby supplier can rush over another batch, but charges €30 for the delivery, and the helper would need to stay for a second extra half hour.",
-      "Xu Yan writes a fresh note: €45 for food, €10 for packaging, €20 for the second extra half hour of help, and €30 for urgent delivery—€105 in all, against €100 in revenue. Her helper has set the next pack of boxes on the counter and is waiting for an answer. Xu Yan slides the note beside her phone and replies, “I can’t do it at that price today. Confirm the numbers tomorrow, and I’ll quote again with normal preparation.” The studio says it will send the headcount that afternoon.",
-      "By noon, the original fifty meals have been sent out and the design company has collected its ten additional boxes. The helper washes the newly emptied tray and stands it on the drying rack; the café’s brownie note goes into the folder for unconfirmed add-ons. Xu Yan returns her phone to its charging stand. Beside it, the note still reads “100 − 105 = −5,” and the next pack of boxes remains unopened."
+      "It was nearly eleven thirty when the office upstairs called. “Any chance of ten more lunches? We can give you a hundred euros and pick them up at noon.”",
+      "Nora opened the fridge and counted. Just enough for ten. Ben could stay another half hour for €20. She pencilled “55” on the order slip for the food and boxes she’d have to replace. That left €25.",
+      "“What about the brownies?” Ben handed her the note from the café. The café next door would take a tray if she let them know by eleven thirty. Before noon she could bake the lunches or the brownies. The brownies would leave her €20 after expenses.",
+      "“The lunches, then. Five euros more.” She took the order and let the café know. Ben slid the tray into the oven.",
+      "A little later a studio down the street called. Ten lunches, a hundred euros. They could wait until twelve forty, so there would be room in the oven. Ben had peeled the wrapping halfway off the next stack of boxes. He looked up.",
+      "Nora opened the fridge again. The shelf that had held ten lunches’ worth of food was empty. Her supplier could deliver now for a €30 rush fee. The same €55 for food and boxes, another €20 for Ben, and now the extra €30. That came to €105.",
+      "“Would tomorrow work?” she asked the studio. “The regular delivery comes in the morning.”",
+      "Ben put the half-open pack back on the shelf."
     ],
-    "overall": "Marginal analysis compares the added benefit and cost of the next step from the current position. Already-paid costs stay fixed; a still-available benefit forgone because of the decision counts as opportunity cost. Changed conditions require a fresh comparison.",
+    "overall": "Both orders are for ten lunches at one hundred euros. Nora takes the first and asks if the next customer can wait until tomorrow.",
     "conceptName": "Marginal analysis",
     "explanationParagraphs": [
-      "The first batch earns €100, consumes ingredients and packaging worth €45 and €10 to replace for later orders, adds €20 of labor, and forgoes the available €20 brownie contribution: a net gain of €5. The stock retains usable value; the calculation concerns extra consumption and replacement, not charging its past purchase twice.",
-      "The second offer allows collection at 12:40. Accepting it would use a new oven slot but add €45+€10+€20+€30=€105 in costs against €100 revenue, a net reduction of €5, so Xu Yan declines. Paid rent and the already-lost brownie opportunity stay unchanged."
+      "For each extra batch, Nora compares what she would gain with what she would give up. The first order leaves her €5 ahead of baking the brownies. By the time the second call comes, she can take the order or leave the oven idle. Taking it would leave her €5 worse off. The kitchen rent stays the same whichever orders she takes."
     ],
     "module": {
-      "intro": "The same request for “ten more” can produce a different decision once current capacity, pickup time, and still-available alternatives have changed.",
-      "diagramTitle": "Why the Two Ten-Meal Add-ons Lead to Different Decisions",
+      "intro": "Two batches at the same price can differ in the extra costs and alternatives they bring.",
+      "diagramTitle": "Recalculate for one more batch",
       "diagramSteps": [
-        "Hold the confirmed fifty meals and already-paid costs fixed",
-        "Identify the oven slot and feasible add-on displaced by the first batch",
-        "Calculate the first batch’s extra benefit and extra cost",
-        "After accepting the first batch, update committed resources and the next available slot",
-        "Calculate the second batch using only the new conditions"
+        "Work out what the first batch brings in",
+        "Compare with the best available option at that point",
+        "Notice what has changed for the second batch",
+        "Count what changes if this order is accepted",
+        "Reconsider under different conditions"
       ],
       "diagramStepNotes": [
-        "The €120 kitchen rent has already been paid and does not change with either add-on.",
-        "The first batch uses the last oven slot before noon and gives up a still-confirmable €20 brownie net contribution.",
-        "Food/packaging could serve later orders and would cost €45/€10 to replace; 100 − (45 + 10 + 20 + 20) = +5.",
-        "At the second inquiry, a post-noon slot would be available for a later pickup; the accepted first batch has committed the remaining regular food stock.",
-        "100 − (45 + 10 + 20 + 30) = −5."
+        "€100 in sales less €55 for ingredients and boxes and €20 in extra labour leaves €25.",
+        "Brownies in the same slot would leave €20. The lunches leave €5 more.",
+        "The first order uses up the stock. A delivery for the second order would add a €30 rush fee.",
+        "The second batch costs €105. Accepting leaves €5 less than doing nothing in that slot.",
+        "Nora asks about tomorrow because there is already a delivery coming in the morning."
       ],
       "mapping": [
-        "Unconfirmed café brownie note → a real alternative still available when the first decision is made.",
-        "Design company slip clipped to the order board → the first marginal comparison changes behavior.",
-        "12:40 pickup → the second batch has a new oven slot.",
-        "€30 urgent delivery fee → a new cost that exists only for the second batch."
+        "Compare with the best available option at that point → Brownies in the same slot would leave €20. The lunches leave €5 more.",
+        "Count what changes if this order is accepted → The second batch costs €105. Accepting leaves €5 less than doing nothing in that slot."
       ],
-      "boundary": "Opportunity cost must be a genuine alternative available at the moment of decision; the same lost or already-realized item cannot be counted again later. Marginal analysis compares the current next step. If pickup time, capacity, price, or alternatives change, the relevant conditions must be updated and recalculated.",
-      "reflection": "When the first add-on has already changed the available oven time and alternatives, which conditions would you update first when a second add-on arrives so that old and new costs are not mixed together?"
+      "boundary": "Compare the additional benefit, costs and best option displaced by this decision. The daily rent is unchanged here. Recalculate if rent or resources change.",
+      "reflection": "A repair shop can fit in one more car, but the following one needs rush parts. What would you check for each decision?"
     },
     "references": [
       {
@@ -7376,47 +7565,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the distinction between fixed short-run inputs and additional inputs and output; the story setting and numbers are original assumptions."
       }
     ],
-    "titleZh": "十二点前的最后一个烤盘",
-    "summaryZh": "十二点前，许妍收到两个追加十份的询价：一个要准时取，一个能晚四十分钟。台面上只剩一个空烤盘和咖啡店等待确认的便签。",
+    "titleZh": "同样十份午饭，怎么这单就不接了？",
+    "summaryZh": "两批午饭都是十份，也都出一百欧。许妍收下第一单，第二单却问能不能改到明天。",
     "storyParagraphsZh": [
-      "十一点二十，许妍已经把五十份午餐盒分成五摞，标签也贴完了。当天厨房租金120欧元早上已经刷卡，原订单每份12欧元。烤架上只剩十二点前最后一个空档。隔壁咖啡店上午问过一盘布朗尼，若她十一点半前确认就能成交，做完可留下20欧元净贡献；现在还没承诺。",
-      "这时楼上设计公司发来消息：能不能临时加十份午餐，每份10欧元，十二点取走。冷藏柜里还有留给后续订单的未开封食材，纸盒也剩一包；若今天用掉，就要按正常进货价补回食材45欧元、包装10欧元。十份午餐还会占掉十二点前最后一个烤盘时段。许妍把咖啡店的便签和新订单并排放在台面上。",
-      "她在订单背面写下这批会多用的资源：食材45欧元、包装10欧元，帮工多留半小时20欧元。若接午餐，布朗尼这个仍可确认的加单就得放弃，再计20欧元净贡献。十份午餐收入100欧元，100－(45＋10＋20＋20)＝＋5。十一点半前，她把设计公司的纸签夹进订单板，回复咖啡店今天没有多余烤盘时段。",
-      "十二分钟后，附近工作室又问能否加十份，仍是每份10欧元，但可以十二点四十分再来取。十二点那批出完后，烤箱会重新空出一个时段，所以设备时间够用；问题变成常规食材已经用完。附近供应商可以加急补一批，送货费30欧元，帮工还要再多留半小时。",
-      "许妍重新写一张便签：食材45、包装10、第二段额外人工20、加急补货30，共105欧元；这批收入还是100欧元。帮工已经把下一包纸盒放到台面，等她回复。许妍将便签推到手机旁，给工作室回了一句：“今天这个价格做不了，明天先确认人数，再按正常备料重新报价。”对方回说，下午把人数发来。",
-      "到十二点，原来的五十份午餐陆续送出，设计公司也取走了追加的十份。帮工洗净刚腾空的烤盘，立在沥水架上；咖啡店的布朗尼便签被收进未确认加单夹。许妍把手机放回充电座，旁边那张便签上留着“100－105＝－5”，新的一包纸盒还没拆开。"
+      "快十一点半了，楼上打电话来问：“还能加十份午饭吗？十二点我们下来拿。一百欧。”",
+      "许妍掀开冰箱门，数了数，正好够十份。小何肯多留半小时，工钱二十欧。她在手边的订单上写了个“55”，那是补回这批食材和餐盒的钱。两笔一扣，还剩二十五欧。",
+      "“那隔壁的布朗尼呢？”小何把咖啡店的便签递给她。隔壁咖啡店说过，十一点半之前给个准信，他们就要一盘。中午前，盒饭和布朗尼只能烤一样。烤布朗尼，扣掉该花的钱能剩二十欧。",
+      "“盒饭吧，比布朗尼多五欧。”她接下楼上的单，回了隔壁的消息。小何把烤盘推进去。",
+      "过了一会儿，街口的工作室来电话，也想要十份，也出一百欧。这回客人不赶时间，十二点四十来取就行。小何把下一摞盒子拆开了一半，等着她点头。",
+      "许妍又开了一次冰箱。刚才还能再做十份的那一层已经空了。供货商说，现在送也行，要加三十欧快送费。还是五十五欧的食材和餐盒，还是二十欧的额外人工，再加这三十，一共一百零五。",
+      "“明天中午行吗？”她问工作室，“明早进货的车本来就来。”",
+      "小何把拆了一半的餐盒放回架子上。"
     ],
-    "overallZh": "边际分析比较当前选择下一小步的新增收益与新增成本。已经付出的费用保持不变，仍可选择却因本次决定被放弃的收益计入机会成本；条件变了，计算也要重做。",
+    "overallZh": "两批午饭都是十份，也都出一百欧。许妍收下第一单，第二单却问能不能改到明天。",
     "conceptNameZh": "边际分析",
     "explanationParagraphsZh": [
-      "第一批收入100欧元，消耗可留作后续订单、补回价值45与10欧元的食材和包装，另加人工20，并放弃尚可确认的布朗尼净贡献20，净增5。存货有继续使用价值，计的是新增消耗及补货，不是重复计已付货款。",
-      "第二个询价允许十二点四十分取货：若接下，可用新烤箱时段，但会新增45＋10＋20＋30＝105欧元成本，对100欧元收入净减5欧元，因此被拒。已付租金和已失去的布朗尼机会保持不变。"
+      "每次接单，许妍都问“多做这一批，我手里会多出多少，又会失去什么？”第一单比烤布朗尼多留五欧。轮到第二单，可选的是接单或让烤箱空着，接了反而少五欧。当天厨房租金无论接不接都一样，两次比较都用不着再扣它。"
     ],
     "moduleZh": {
-      "intro": "同样是“再加十份”，只要当前容量、取货时间和仍可选择的机会变了，增量比较就要重新做。",
-      "diagramTitle": "两个追加单为何得到不同决定",
+      "intro": "两批价格一样，新增成本和可替代的用途却可能已经变了。",
+      "diagramTitle": "再多做一批，就把账重新算一次",
       "diagramSteps": [
-        "固定已确认五十份与已支付费用",
-        "识别第一批会占用的时段与可行加单",
-        "计算第一批新增收益和新增代价",
-        "接受第一批后，更新已用资源与下一个可用时段",
-        "只按新条件计算第二批十份"
+        "先算第一批做了会留下多少",
+        "跟当时最好的可用选项比",
+        "第二批的条件变了",
+        "只算随这单改变的项目",
+        "换到新的条件再决定"
       ],
       "diagramStepNotes": [
-        "120欧元厨房租金已经支付，不随追加单改变。",
-        "第一批占用十二点前最后烤盘，放弃尚可确认的20欧元布朗尼净贡献。",
-        "食材/包装原可供后续订单，用掉需补回45/10；100－(45＋10＋20＋20)＝＋5。",
-        "在第二次询价时，十二点后的新空档可供晚取订单使用；已接的第一批占去常规食材余量。",
-        "100－(45＋10＋20＋30)＝－5。"
+        "收一百欧，食材餐盒五十五欧，额外人工二十欧，留下二十五欧。",
+        "同一时段还能烤净留二十欧的布朗尼，做盒饭多留五欧。",
+        "第一批已经用掉库存。第二次接单，进货要加三十欧快送。",
+        "第二单成本一百零五欧，接会比暂时不做少五欧。",
+        "许妍问能否改明天，明早送货车本来就来。"
       ],
       "mapping": [
-        "咖啡店未确认的布朗尼便签 → 第一批决策时仍可选择的机会。",
-        "设计公司纸签进入订单板 → 第一次比较后实际接单。",
-        "十二点四十分取货 → 第二批拥有新的烤箱时段。",
-        "30欧元加急补货费 → 第二批才出现的新增成本。"
+        "跟当时最好的可用选项比 → 同一时段还能烤净留二十欧的布朗尼，做盒饭多留五欧。",
+        "只算随这单改变的项目 → 第二单成本一百零五欧，接会比暂时不做少五欧。"
       ],
-      "boundary": "机会成本必须是决策当时真实可行的替代机会，不能把已经失去或已经发生的同一项再次计算。边际分析比较当前一步的变化；若取货时间、容量、价格或替代机会改变，就需要更新条件重新计算。",
-      "reflection": "当第一笔追加已经改变了可用时段和替代机会，第二笔追加到来时，你会先更新哪些条件，才能避免把旧成本和新成本混在一起？"
+      "boundary": "需要比较的是这一步实际增加的收益、成本和被挤掉的机会。当天固定租金不随接单变化，若租金或资源以后会变，就得重新比较。",
+      "reflection": "修理店还能接一辆车，但再下一辆需要加急零件，你会分别核对什么？"
     },
     "referencesZh": [
       {
@@ -7443,10 +7631,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/social-business-mixed-10-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "At 11:20, Xu Yan has already divided fifty lunch boxes into five stacks and finished the labels. The kitchen rent for the day, €120, was paid that morning, and the original orders are priced at €12 per meal. Only one oven slot remains before noon. The café next door had asked earlier about adding a tray of brownies; if Xu Yan confirms by 11:30, the order will go ahead and leave a €20 net contribution. She has not committed to it yet.\n\nThe design company upstairs messages: could it add ten lunches at €10 each for collection at noon? The refrigerator still holds unopened ingredients reserved for later orders, and a pack of boxes remains. Using them today would require replacing €45 of ingredients and €10 of packaging at normal purchase prices. The meals would also take the last oven slot before noon. Xu Yan puts the café’s note beside the new order.\n\nOn the slip, she writes the resources this batch would use: €45 of food, €10 of packaging, and €20 for another half hour of help. Accepting the lunches would also forgo the still-available brownie add-on’s €20 net contribution. The ten meals bring in €100: 100 − (45 + 10 + 20 + 20) = +5. Before 11:30, she clips the design company’s slip onto the order board and tells the café she has no spare oven slot today.\n\nTwelve minutes later, a nearby studio asks for another ten lunches at the same €10 each, but says it can collect them at 12:40. Once the noon batch leaves, the oven will have another free slot, so equipment time is available. The problem is different now: the regular food stock is exhausted. A nearby supplier can rush over another batch, but charges €30 for the delivery, and the helper would need to stay for a second extra half hour.\n\nXu Yan writes a fresh note: €45 for food, €10 for packaging, €20 for the second extra half hour of help, and €30 for urgent delivery—€105 in all, against €100 in revenue. Her helper has set the next pack of boxes on the counter and is waiting for an answer. Xu Yan slides the note beside her phone and replies, “I can’t do it at that price today. Confirm the numbers tomorrow, and I’ll quote again with normal preparation.” The studio says it will send the headcount that afternoon.\n\nBy noon, the original fifty meals have been sent out and the design company has collected its ten additional boxes. The helper washes the newly emptied tray and stands it on the drying rack; the café’s brownie note goes into the folder for unconfirmed add-ons. Xu Yan returns her phone to its charging stand. Beside it, the note still reads “100 − 105 = −5,” and the next pack of boxes remains unopened.",
-    "storyBodyZh": "十一点二十，许妍已经把五十份午餐盒分成五摞，标签也贴完了。当天厨房租金120欧元早上已经刷卡，原订单每份12欧元。烤架上只剩十二点前最后一个空档。隔壁咖啡店上午问过一盘布朗尼，若她十一点半前确认就能成交，做完可留下20欧元净贡献；现在还没承诺。\n\n这时楼上设计公司发来消息：能不能临时加十份午餐，每份10欧元，十二点取走。冷藏柜里还有留给后续订单的未开封食材，纸盒也剩一包；若今天用掉，就要按正常进货价补回食材45欧元、包装10欧元。十份午餐还会占掉十二点前最后一个烤盘时段。许妍把咖啡店的便签和新订单并排放在台面上。\n\n她在订单背面写下这批会多用的资源：食材45欧元、包装10欧元，帮工多留半小时20欧元。若接午餐，布朗尼这个仍可确认的加单就得放弃，再计20欧元净贡献。十份午餐收入100欧元，100－(45＋10＋20＋20)＝＋5。十一点半前，她把设计公司的纸签夹进订单板，回复咖啡店今天没有多余烤盘时段。\n\n十二分钟后，附近工作室又问能否加十份，仍是每份10欧元，但可以十二点四十分再来取。十二点那批出完后，烤箱会重新空出一个时段，所以设备时间够用；问题变成常规食材已经用完。附近供应商可以加急补一批，送货费30欧元，帮工还要再多留半小时。\n\n许妍重新写一张便签：食材45、包装10、第二段额外人工20、加急补货30，共105欧元；这批收入还是100欧元。帮工已经把下一包纸盒放到台面，等她回复。许妍将便签推到手机旁，给工作室回了一句：“今天这个价格做不了，明天先确认人数，再按正常备料重新报价。”对方回说，下午把人数发来。\n\n到十二点，原来的五十份午餐陆续送出，设计公司也取走了追加的十份。帮工洗净刚腾空的烤盘，立在沥水架上；咖啡店的布朗尼便签被收进未确认加单夹。许妍把手机放回充电座，旁边那张便签上留着“100－105＝－5”，新的一包纸盒还没拆开。",
-    "explanation": "The first batch earns €100, consumes ingredients and packaging worth €45 and €10 to replace for later orders, adds €20 of labor, and forgoes the available €20 brownie contribution: a net gain of €5. The stock retains usable value; the calculation concerns extra consumption and replacement, not charging its past purchase twice.\n\nThe second offer allows collection at 12:40. Accepting it would use a new oven slot but add €45+€10+€20+€30=€105 in costs against €100 revenue, a net reduction of €5, so Xu Yan declines. Paid rent and the already-lost brownie opportunity stay unchanged.",
-    "explanationZh": "第一批收入100欧元，消耗可留作后续订单、补回价值45与10欧元的食材和包装，另加人工20，并放弃尚可确认的布朗尼净贡献20，净增5。存货有继续使用价值，计的是新增消耗及补货，不是重复计已付货款。\n\n第二个询价允许十二点四十分取货：若接下，可用新烤箱时段，但会新增45＋10＋20＋30＝105欧元成本，对100欧元收入净减5欧元，因此被拒。已付租金和已失去的布朗尼机会保持不变。"
+    "storyBody": "It was nearly eleven thirty when the office upstairs called. “Any chance of ten more lunches? We can give you a hundred euros and pick them up at noon.”\n\nNora opened the fridge and counted. Just enough for ten. Ben could stay another half hour for €20. She pencilled “55” on the order slip for the food and boxes she’d have to replace. That left €25.\n\n“What about the brownies?” Ben handed her the note from the café. The café next door would take a tray if she let them know by eleven thirty. Before noon she could bake the lunches or the brownies. The brownies would leave her €20 after expenses.\n\n“The lunches, then. Five euros more.” She took the order and let the café know. Ben slid the tray into the oven.\n\nA little later a studio down the street called. Ten lunches, a hundred euros. They could wait until twelve forty, so there would be room in the oven. Ben had peeled the wrapping halfway off the next stack of boxes. He looked up.\n\nNora opened the fridge again. The shelf that had held ten lunches’ worth of food was empty. Her supplier could deliver now for a €30 rush fee. The same €55 for food and boxes, another €20 for Ben, and now the extra €30. That came to €105.\n\n“Would tomorrow work?” she asked the studio. “The regular delivery comes in the morning.”\n\nBen put the half-open pack back on the shelf.",
+    "storyBodyZh": "快十一点半了，楼上打电话来问：“还能加十份午饭吗？十二点我们下来拿。一百欧。”\n\n许妍掀开冰箱门，数了数，正好够十份。小何肯多留半小时，工钱二十欧。她在手边的订单上写了个“55”，那是补回这批食材和餐盒的钱。两笔一扣，还剩二十五欧。\n\n“那隔壁的布朗尼呢？”小何把咖啡店的便签递给她。隔壁咖啡店说过，十一点半之前给个准信，他们就要一盘。中午前，盒饭和布朗尼只能烤一样。烤布朗尼，扣掉该花的钱能剩二十欧。\n\n“盒饭吧，比布朗尼多五欧。”她接下楼上的单，回了隔壁的消息。小何把烤盘推进去。\n\n过了一会儿，街口的工作室来电话，也想要十份，也出一百欧。这回客人不赶时间，十二点四十来取就行。小何把下一摞盒子拆开了一半，等着她点头。\n\n许妍又开了一次冰箱。刚才还能再做十份的那一层已经空了。供货商说，现在送也行，要加三十欧快送费。还是五十五欧的食材和餐盒，还是二十欧的额外人工，再加这三十，一共一百零五。\n\n“明天中午行吗？”她问工作室，“明早进货的车本来就来。”\n\n小何把拆了一半的餐盒放回架子上。",
+    "explanation": "For each extra batch, Nora compares what she would gain with what she would give up. The first order leaves her €5 ahead of baking the brownies. By the time the second call comes, she can take the order or leave the oven idle. Taking it would leave her €5 worse off. The kitchen rent stays the same whichever orders she takes.",
+    "explanationZh": "每次接单，许妍都问“多做这一批，我手里会多出多少，又会失去什么？”第一单比烤布朗尼多留五欧。轮到第二单，可选的是接单或让烤箱空着，接了反而少五欧。当天厨房租金无论接不接都一样，两次比较都用不着再扣它。"
   },
   {
     "id": "0311-negative-externality",
@@ -7455,93 +7643,85 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0311",
     "fieldTitle": "Economics",
     "fieldTitleZh": "经济学",
-    "title": "The Third Morning in the Courtyard",
-    "titleZh": "院子里多出来的第三个早晨",
-    "summary": "Tang Jing moves her morning movement class into a free courtyard approved for community use. She halves the price, fills two sessions, and adds Friday—just as a night-shift interpreter upstairs begins changing his own schedule.",
-    "summaryZh": "唐静把晨间律动课搬进获准使用的免费院子，价格减半，两场很快满员。她加开周五时，三楼一名从未报名的夜班口译员也开始改自己的时间表。",
+    "title": "The Price of Six Dance Classes",
+    "titleZh": "六堂课的钱",
+    "summary": "Anna moves the dance class outside and halves the price. At the end of the month, a receipt looks like payment for six lessons.",
+    "summaryZh": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。",
     "storyParagraphs": [
-      "At 8:00 on Monday morning, Tang Jing taught her first morning movement class in the courtyard shared by the residential building and community center. The property manager had already allowed residents and community programs to book the courtyard during the day. Tang Jing had previously rented a small indoor room by the hour; now she reduced the price per class from €12 to €6. The Monday and Wednesday sessions filled quickly, the waiting list kept growing, and she agreed to add a Friday morning class the following week.",
-      "On the third floor, Zhou Ning worked remote overnight shifts as a medical interpreter, starting before dawn and finishing at 9:00, often with one final call at 8:30. He had not enrolled in the class and did not know most of the participants. During the first two mornings, he could finish his shift by closing the windows and wearing noise-cancelling headphones. When the Friday session was added, the drums and the footsteps of more than twenty people again fell into the same working hour. At 8:10, he closed his laptop, packed his bag, and went to a coworking space around the corner.",
-      "A sound-insulated booth there cost €12. The following Wednesday and Friday, he did not wait for the noise to start; he booked the same booth in advance, left home at 7:50, and moved the final hour of his existing night shift there. Tang Jing, meanwhile, still had a waiting list for all three classes. The €6 price covered the costs she could see—her time and speaker batteries—and the courtyard carried no rent. She even began asking whether a Thursday session could be added.",
-      "At the end of the month, the coworking space combined Zhou Ning’s three bookings into one €36 bill. He did not ask for the classes to stop. He sent the bill, his night-shift schedule, and a note asking whether they could find a way to coexist to the property manager. The manager forwarded the email to Tang Jing. When she opened the attachment, her own course sheet still said “courtyard rent: €0,” beside three full class lists. The €36 was not a total of every neighbor’s loss, but it was one third-party expense that had been completely absent from her accounts.",
-      "They first tried the option that changed the class schedule least. The next Monday, every participant wore headphones, Tang Jing stopped broadcasting spoken instructions, and the stepping area was moved toward the center of the courtyard. Zhou Ning stayed home and continued his normal night shift. The sound was much lower, but the dull thud of more than twenty people landing at once still reached his 8:30 call. That afternoon, Tang Jing booked the Wednesday and Friday classes back into the small indoor room and left Monday in the courtyard.",
-      "When the new schedule went up, Monday still read “Courtyard 08:00,” while Wednesday and Friday now said “Small room.” The two indoor sessions were raised to €9, and the waiting list became shorter. Zhou Ning cancelled two coworking bookings for the following week. Tang Jing added a new line to her fee sheet—“indoor room rent”—with a printed copy of the €36 bill clipped beside it."
+      "When Anna moved her dance class to the courtyard, the price dropped from twelve euros to six. The building let her use the space during the day, rent-free. Monday and Wednesday filled up. Someone asked about Fridays. She said yes.",
+      "At ten past eight that first Friday, Daniel heard Anna counting out the beat three floors below. He worked nights as an interpreter and still had a call at eight thirty. On Monday and Wednesday, even with the windows shut and his headset on, he’d had to keep asking callers to repeat themselves. This time he packed his laptop and hurried to the coworking space on the corner, where a quiet booth with a door cost twelve euros. The next week he booked the booth again for Wednesday and Friday.",
+      "At the end of the month, the building manager forwarded Anna an email with a receipt for €36. At first she thought someone had paid for six classes. Then she saw the words “soundproof booth” and looked back at the sender’s name. He’d never taken a class.",
+      "“The person on my eight-thirty call is pretty soft-spoken,” Daniel told her. “Could you turn the music down a little?”",
+      "On Monday everyone danced in headphones. Daniel took his eight-thirty call. He could hear the caller clearly. He was about to write down a street name when three thumps from downstairs drowned out the last couple of words. “Could you say those last two words again?”",
+      "Anna moved Wednesday and Friday back indoors. She had a room to pay for again, so those two classes went up to nine euros. One dancer asked, “Is there any room on Mondays? I’d like to switch to the six-euro class.” Daniel opened his booking app and cancelled the booths he’d reserved for the following Wednesday and Friday."
     ],
     "storyParagraphsZh": [
-      "周一早上八点，唐静在住宅与社区中心共用的内院上第一节晨间律动课。物业已经允许住户和社区项目在白天预约院子；她原来租室内小厅，每小时要付场地费，现在把单次价格从十二欧降到六欧。周一、周三两场很快满员，候补名单还在增长，她答应下周再加一个周五早晨。",
-      "三楼的周宁做远程夜班医疗口译，凌晨开始，早上九点结束，八点半往往还有最后一段连线。他没有报名课程，也不认识大多数学生。头两个早晨，他关窗、戴降噪耳机还能把班上完；周五第三场第一次出现时，鼓点和二十多人的踏步又落在同一工作时段，他在八点十分合上电脑，背包去了街角的共享办公室。",
-      "那天的隔音工位十二欧。下一周三、周五，他不再等声音起来才决定，而是提前订了同一个位置，七点五十分出门，把本来就存在的夜班最后一小时搬到那里。唐静这边，三场都有人候补，六欧仍能覆盖她看得见的时间和音响电池成本；院子没有租金，她甚至开始询问周四是否还能增加一场。",
-      "月底，共享办公室把三次预约合成一张36欧账单。周宁没有要求停课，只把账单、自己的夜班排班和一句“能不能找个共存办法”一起发给物业。管理员随后把邮件转给唐静。她打开附件时，自己的课程表正写着“院子租金：0”，旁边是三场满员名单。36欧不是所有邻居损失的总数，却是她此前账目里完全看不到的一笔第三方支出。",
-      "他们先试了最少改变课程的办法。下一周周一，学员全部改戴耳机，唐静不再外放口令，踏步区也缩到院子中间。周宁留在家里继续原来的夜班；声音少了许多，可二十多个人同时落脚的闷响仍会进入八点半的通话。当天午后，唐静把周三、周五两场订回室内小厅，周一继续留在院子。",
-      "新课表贴出时，周一仍写“院子 08:00”，周三、周五后面改成“小厅”，室内两场价格调到九欧，候补名单短了一截。周宁取消下一周两次共享办公室预约。唐静在收费表上新增“室内厅租金”一行，旁边夹着那张36欧账单打印件。"
+      "唐静把舞蹈课搬到楼下院子以后，一堂课从十二欧降到了六欧。物业允许白天用院子，免租。周一、周三两班很快满了。有人问周五能不能再开一班，她答应了。",
+      "第一个周五早上八点十分，三楼的周宁听见楼下开始数拍子。他做夜班口译，八点半还有一通电话。周一、周三上课时，他关窗戴上耳机，还是请对方重复了好几次。这回他把电脑塞进包里，赶到街角租了一间能关门的安静工位。十二欧。接下来一周，他把周三和周五的工位也订了。",
+      "月底，物业给唐静转来一封邮件。附件是一张三十六欧的收据。她先以为是哪个学员交了六次课的钱。收据上写着“隔音工位”，她又去看寄件人的名字。这个人一堂课都没上过。",
+      "“我八点半那通电话，客人声音本来就轻。”周宁跟她说，“你们能不能把音乐调小一点？”",
+      "周一，全班戴上耳机。八点半，周宁接通电话。听筒里的声音清清楚楚，他刚要记下对方说的街名，楼下齐齐跺了三下脚，把最后两个字盖了过去。“刚才最后两个字，麻烦您再说一次？”",
+      "周三和周五的课搬回了室内。唐静得重新付租金，这两堂改收九欧。有个学员问：“周一还有空位吗？我想换回六欧那班。”周宁打开预约页面，取消了下周三和周五的工位。"
     ],
     "conceptName": "Negative externality",
     "conceptNameZh": "负外部性",
     "explanationParagraphs": [
-      "A negative externality occurs when part of the cost of an activity falls on a third party outside the transaction and is not fully included in the private price facing the decision-maker. Lower private cost can support a lower price or a higher level of activity.",
-      "Harm alone does not automatically make something an externality. The key is that the affected third party did not take part in the transaction; one bill can also show only part of a visible burden, not precisely measure the full social cost."
+      "When Anna and her students agreed on another class at six euros, nobody in that deal had to pay for Daniel’s booth. Part of the cost fell on someone outside the transaction and never entered the price they faced. Economists call that a negative externality. The receipt puts a figure on one expense. The Monday footsteps are still there."
     ],
     "explanationParagraphsZh": [
-      "负外部性指一项活动把部分成本落在交易之外的第三方身上，而这部分成本没有充分进入决策者面对的私人价格。较低的私人成本可能支持更低价格或更多活动。",
-      "有损害并不自动构成外部性。关键是第三方未参与相关交易；某张账单也只能显示一部分可见成本，不等于精确计算全部社会成本。"
+      "六欧的舞蹈课一开就满，唐静乐意再开一班。决定加开周五时，她和学员都不用付周宁的工位费。一项活动给没有参与交易的人添了负担，而这笔负担没有算进决定者面对的成本，经济学称之为负外部性。这张收据只记下他付过的三次工位费。周一的脚步声还在。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The courtyard class is permitted, popular, and not malicious. Zhou Ning can still work from home during the first two sessions, but once the third session is added, the repeated disturbance conflicts persistently with his existing night-shift schedule and he begins paying for sound-insulated booths on class days. Three €12 bookings produce a €36 bill that makes one third-party cost visible, not the full social cost. Once part of that cost enters Tang Jing’s decisions, the venue, price, and number of courtyard sessions change.",
-    "overallZh": "院子课得到允许、受欢迎且没有恶意。前两场时周宁尚能在家工作，第三场加入后，重复频率与既有夜班时段发生持续冲突，他才开始在课程日支付隔音工位费用。三次12欧形成的36欧账单只是一个可见的第三方成本，不是全部社会成本；当部分成本进入唐静的安排后，场地、价格和场次数量随之调整。",
+    "overall": "Anna moves the dance class outside and halves the price. At the end of the month, a receipt looks like payment for six lessons.",
+    "overallZh": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。",
     "module": {
-      "intro": "The courtyard is approved for use, and Zhou Ning can still finish his night shift during the first two classes. A third session spreads the same effect across three mornings, leading him to buy sound-insulated workspace for an existing job—a cost absent from the class price.",
-      "diagramTitle": "How a third-party cost can remain outside the private price",
+      "intro": "The price people see in a transaction may leave out what someone outside it has to bear.",
+      "diagramTitle": "Who paid the price of six classes and never attended?",
       "diagramSteps": [
-        "A permitted activity creates private benefits for the people in the transaction",
-        "As activity frequency rises, a third party outside the transaction bears a recurring cost",
-        "The third party pays for mitigation in order to maintain an existing activity",
-        "That expense was not originally included in the producer’s private price",
-        "Once part of the outside cost becomes visible, private arrangements and activity levels adjust"
+        "The free courtyard lowers the price",
+        "Notice someone outside the transaction",
+        "Make the third-party cost visible",
+        "Try one change and see what remains",
+        "Follow the trade-off as the arrangement changes"
       ],
       "diagramStepNotes": [
-        "The property manager allows use of the courtyard, so the story does not depend on an obvious rule violation.",
-        "Zhou Ning can work from home during the first two sessions and changes location only after the third morning is added, tying the problem to repeated activity level.",
-        "The coworking booth is a way to continue his existing night-shift interpreting work, not a complaint from someone who bought the class.",
-        "Three €12 bookings create a €36 bill that makes one external burden visible, but it cannot stand for every neighbor’s cost or the full social cost.",
-        "Headphones reduce only part of the impact; moving two sessions indoors is one adjustment in this story, not a universally necessary solution."
+        "Classes drop from €12 to €6, fill up and expand to another morning.",
+        "A neighbour’s calls are disrupted, so he rents a quiet booth.",
+        "Three bookings cost €36, the same as six classes. He never took one.",
+        "The class uses headphones, but the dancers’ footfalls still drown out words on the call.",
+        "Two classes move indoors at €9, and he cancels the corresponding booth bookings for the next week."
       ],
       "mapping": [
-        "Permitted free courtyard use and a €6 class price → lower private cost and price.",
-        "The third morning → greater activity frequency crosses what Zhou Ning can manage within his existing work arrangement.",
-        "Three sound-insulated booth bookings → mitigation costs borne by a third party outside the transaction.",
-        "The €36 bill beside “courtyard rent: €0” → the private account does not include every cost generated by the activity.",
-        "The headphone trial and two sessions moving indoors → different mitigation methods can change costs and activity arrangements without implying one inevitable solution."
+        "Notice someone outside the transaction → A neighbour’s calls are disrupted, so he rents a quiet booth.",
+        "Try one change and see what remains → The class uses headphones, but the dancers’ footfalls still drown out words on the call."
       ],
-      "boundary": "A negative externality does not require malicious or illegal behavior, and not every neighborhood inconvenience is a social cost. What matters is whether a cost falls on a third party outside the transaction and is not fully included in private decision-making. One person’s bill cannot fully measure an external cost; negotiation, technology, rules, charges, or venue changes may all be partial responses. The courtyard, characters, and classes in this story are fictional.",
-      "reflection": "Why are Zhou Ning’s three coworking expenses connected to the classes, while the €36 still cannot simply be treated as the entire social cost caused by the morning sessions?"
+      "boundary": "The receipts measure three booth bookings, not all the effects of the noise. Moving classes may reduce harm and change prices and attendance. Some disturbance remains.",
+      "reflection": "A free event blocks a neighbour’s driveway, and they pay fifteen to park elsewhere. What does the receipt tell you?"
     },
     "moduleZh": {
-      "intro": "院子获准使用，前两场课也尚未妨碍周宁完成夜班。第三场把同一种影响扩展到三个早晨，他为了保住原有工作时段开始购买隔音工位；这笔费用从未出现在课程票价里。",
-      "diagramTitle": "第三方成本怎样留在私人价格之外",
+      "intro": "参与交易的人看到的价格，可能没包括交易之外的人承担的费用。",
+      "diagramTitle": "谁付了六堂课的钱，却一次也没上",
       "diagramSteps": [
-        "合法活动为交易双方创造私人收益",
-        "活动频率增加后给交易外第三方带来持续成本",
-        "第三方为维持既有活动自行承担缓解支出",
-        "这些支出原先没有进入生产者面对的私人价格",
-        "部分成本被看见后，私人安排和活动水平发生调整"
+        "院子免费，课程价格下降",
+        "注意合同外的人",
+        "把转嫁出去的代价看见",
+        "试一种改法，再看剩下什么",
+        "实际算进变化后的取舍"
       ],
       "diagramStepNotes": [
-        "物业允许院子使用，因此故事不依赖明显违规这一解释。",
-        "周宁前两场能在家完成工作，第三场加入后才开始改变工作地点，显示问题与重复活动水平相关。",
-        "共享办公室是为了继续完成既有夜班口译，不是因为他购买课程后对服务不满意。",
-        "三次12欧形成36欧账单，使一项具体外部负担可见，但不能代表所有邻居成本或全部社会成本。",
-        "耳机只能减少一部分影响；两场搬回小厅是这个故事中的一种调整，而不是普遍唯一方案。"
+        "一堂从十二欧降到六欧，报名满了又加一班。",
+        "楼上的周宁工作通话受扰，去租安静工位。",
+        "三次工位共三十六欧，收据像六次课费，他却一次都没上过。",
+        "全班戴耳机，音乐小了，楼下齐齐跺脚仍盖住通话。",
+        "两班移回室内、收费九欧。他取消下周这两班对应的预约。"
       ],
       "mapping": [
-        "获准使用的免费院子与六欧票价 → 较低的私人成本和价格。",
-        "第三个早晨 → 活动频率提高并越过周宁原有工作的可承受安排。",
-        "三次隔音工位预约 → 交易外第三方为维持既有工作承担的缓解成本。",
-        "36欧账单与“院子租金：0”并置 → 私人账目没有包含全部由活动引出的成本。",
-        "耳机试课及两场回到小厅 → 不同缓解方式会改变成本与活动安排，但没有单一必然方案。"
+        "注意合同外的人 → 楼上的周宁工作通话受扰，去租安静工位。",
+        "试一种改法，再看剩下什么 → 全班戴耳机，音乐小了，楼下齐齐跺脚仍盖住通话。"
       ],
-      "boundary": "负外部性不等于生产者恶意、违规，也不等于任何邻里不便都是社会成本。关键是相关成本是否落在交易之外的第三方且未充分进入私人决策。外部成本难以由一张个人账单完整计量，协商、技术、规则、收费或场地调整都可能是部分回应。本故事中的院子、人物与课程均为虚构。",
-      "reflection": "为什么周宁三次共享办公室费用与课程有关，却不能简单说这36欧就等于晨课造成的全部社会成本？"
+      "boundary": "收据记录三次工位费，无法衡量全部噪声影响。调整可以减轻部分影响，也可能改变学费和报名，结果仍要继续看。",
+      "reflection": "免费活动堵了邻居的出入口，邻居另外花十五元停车，这张票据能说明什么？"
     },
     "references": [
       {
@@ -7578,10 +7758,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 8:00 on Monday morning, Tang Jing taught her first morning movement class in the courtyard shared by the residential building and community center. The property manager had already allowed residents and community programs to book the courtyard during the day. Tang Jing had previously rented a small indoor room by the hour; now she reduced the price per class from €12 to €6. The Monday and Wednesday sessions filled quickly, the waiting list kept growing, and she agreed to add a Friday morning class the following week.\n\nOn the third floor, Zhou Ning worked remote overnight shifts as a medical interpreter, starting before dawn and finishing at 9:00, often with one final call at 8:30. He had not enrolled in the class and did not know most of the participants. During the first two mornings, he could finish his shift by closing the windows and wearing noise-cancelling headphones. When the Friday session was added, the drums and the footsteps of more than twenty people again fell into the same working hour. At 8:10, he closed his laptop, packed his bag, and went to a coworking space around the corner.\n\nA sound-insulated booth there cost €12. The following Wednesday and Friday, he did not wait for the noise to start; he booked the same booth in advance, left home at 7:50, and moved the final hour of his existing night shift there. Tang Jing, meanwhile, still had a waiting list for all three classes. The €6 price covered the costs she could see—her time and speaker batteries—and the courtyard carried no rent. She even began asking whether a Thursday session could be added.\n\nAt the end of the month, the coworking space combined Zhou Ning’s three bookings into one €36 bill. He did not ask for the classes to stop. He sent the bill, his night-shift schedule, and a note asking whether they could find a way to coexist to the property manager. The manager forwarded the email to Tang Jing. When she opened the attachment, her own course sheet still said “courtyard rent: €0,” beside three full class lists. The €36 was not a total of every neighbor’s loss, but it was one third-party expense that had been completely absent from her accounts.\n\nThey first tried the option that changed the class schedule least. The next Monday, every participant wore headphones, Tang Jing stopped broadcasting spoken instructions, and the stepping area was moved toward the center of the courtyard. Zhou Ning stayed home and continued his normal night shift. The sound was much lower, but the dull thud of more than twenty people landing at once still reached his 8:30 call. That afternoon, Tang Jing booked the Wednesday and Friday classes back into the small indoor room and left Monday in the courtyard.\n\nWhen the new schedule went up, Monday still read “Courtyard 08:00,” while Wednesday and Friday now said “Small room.” The two indoor sessions were raised to €9, and the waiting list became shorter. Zhou Ning cancelled two coworking bookings for the following week. Tang Jing added a new line to her fee sheet—“indoor room rent”—with a printed copy of the €36 bill clipped beside it.",
-    "storyBodyZh": "周一早上八点，唐静在住宅与社区中心共用的内院上第一节晨间律动课。物业已经允许住户和社区项目在白天预约院子；她原来租室内小厅，每小时要付场地费，现在把单次价格从十二欧降到六欧。周一、周三两场很快满员，候补名单还在增长，她答应下周再加一个周五早晨。\n\n三楼的周宁做远程夜班医疗口译，凌晨开始，早上九点结束，八点半往往还有最后一段连线。他没有报名课程，也不认识大多数学生。头两个早晨，他关窗、戴降噪耳机还能把班上完；周五第三场第一次出现时，鼓点和二十多人的踏步又落在同一工作时段，他在八点十分合上电脑，背包去了街角的共享办公室。\n\n那天的隔音工位十二欧。下一周三、周五，他不再等声音起来才决定，而是提前订了同一个位置，七点五十分出门，把本来就存在的夜班最后一小时搬到那里。唐静这边，三场都有人候补，六欧仍能覆盖她看得见的时间和音响电池成本；院子没有租金，她甚至开始询问周四是否还能增加一场。\n\n月底，共享办公室把三次预约合成一张36欧账单。周宁没有要求停课，只把账单、自己的夜班排班和一句“能不能找个共存办法”一起发给物业。管理员随后把邮件转给唐静。她打开附件时，自己的课程表正写着“院子租金：0”，旁边是三场满员名单。36欧不是所有邻居损失的总数，却是她此前账目里完全看不到的一笔第三方支出。\n\n他们先试了最少改变课程的办法。下一周周一，学员全部改戴耳机，唐静不再外放口令，踏步区也缩到院子中间。周宁留在家里继续原来的夜班；声音少了许多，可二十多个人同时落脚的闷响仍会进入八点半的通话。当天午后，唐静把周三、周五两场订回室内小厅，周一继续留在院子。\n\n新课表贴出时，周一仍写“院子 08:00”，周三、周五后面改成“小厅”，室内两场价格调到九欧，候补名单短了一截。周宁取消下一周两次共享办公室预约。唐静在收费表上新增“室内厅租金”一行，旁边夹着那张36欧账单打印件。",
-    "explanation": "A negative externality occurs when part of the cost of an activity falls on a third party outside the transaction and is not fully included in the private price facing the decision-maker. Lower private cost can support a lower price or a higher level of activity.\n\nHarm alone does not automatically make something an externality. The key is that the affected third party did not take part in the transaction; one bill can also show only part of a visible burden, not precisely measure the full social cost.",
-    "explanationZh": "负外部性指一项活动把部分成本落在交易之外的第三方身上，而这部分成本没有充分进入决策者面对的私人价格。较低的私人成本可能支持更低价格或更多活动。\n\n有损害并不自动构成外部性。关键是第三方未参与相关交易；某张账单也只能显示一部分可见成本，不等于精确计算全部社会成本。"
+    "storyBody": "When Anna moved her dance class to the courtyard, the price dropped from twelve euros to six. The building let her use the space during the day, rent-free. Monday and Wednesday filled up. Someone asked about Fridays. She said yes.\n\nAt ten past eight that first Friday, Daniel heard Anna counting out the beat three floors below. He worked nights as an interpreter and still had a call at eight thirty. On Monday and Wednesday, even with the windows shut and his headset on, he’d had to keep asking callers to repeat themselves. This time he packed his laptop and hurried to the coworking space on the corner, where a quiet booth with a door cost twelve euros. The next week he booked the booth again for Wednesday and Friday.\n\nAt the end of the month, the building manager forwarded Anna an email with a receipt for €36. At first she thought someone had paid for six classes. Then she saw the words “soundproof booth” and looked back at the sender’s name. He’d never taken a class.\n\n“The person on my eight-thirty call is pretty soft-spoken,” Daniel told her. “Could you turn the music down a little?”\n\nOn Monday everyone danced in headphones. Daniel took his eight-thirty call. He could hear the caller clearly. He was about to write down a street name when three thumps from downstairs drowned out the last couple of words. “Could you say those last two words again?”\n\nAnna moved Wednesday and Friday back indoors. She had a room to pay for again, so those two classes went up to nine euros. One dancer asked, “Is there any room on Mondays? I’d like to switch to the six-euro class.” Daniel opened his booking app and cancelled the booths he’d reserved for the following Wednesday and Friday.",
+    "storyBodyZh": "唐静把舞蹈课搬到楼下院子以后，一堂课从十二欧降到了六欧。物业允许白天用院子，免租。周一、周三两班很快满了。有人问周五能不能再开一班，她答应了。\n\n第一个周五早上八点十分，三楼的周宁听见楼下开始数拍子。他做夜班口译，八点半还有一通电话。周一、周三上课时，他关窗戴上耳机，还是请对方重复了好几次。这回他把电脑塞进包里，赶到街角租了一间能关门的安静工位。十二欧。接下来一周，他把周三和周五的工位也订了。\n\n月底，物业给唐静转来一封邮件。附件是一张三十六欧的收据。她先以为是哪个学员交了六次课的钱。收据上写着“隔音工位”，她又去看寄件人的名字。这个人一堂课都没上过。\n\n“我八点半那通电话，客人声音本来就轻。”周宁跟她说，“你们能不能把音乐调小一点？”\n\n周一，全班戴上耳机。八点半，周宁接通电话。听筒里的声音清清楚楚，他刚要记下对方说的街名，楼下齐齐跺了三下脚，把最后两个字盖了过去。“刚才最后两个字，麻烦您再说一次？”\n\n周三和周五的课搬回了室内。唐静得重新付租金，这两堂改收九欧。有个学员问：“周一还有空位吗？我想换回六欧那班。”周宁打开预约页面，取消了下周三和周五的工位。",
+    "explanation": "When Anna and her students agreed on another class at six euros, nobody in that deal had to pay for Daniel’s booth. Part of the cost fell on someone outside the transaction and never entered the price they faced. Economists call that a negative externality. The receipt puts a figure on one expense. The Monday footsteps are still there.",
+    "explanationZh": "六欧的舞蹈课一开就满，唐静乐意再开一班。决定加开周五时，她和学员都不用付周宁的工位费。一项活动给没有参与交易的人添了负担，而这笔负担没有算进决定者面对的成本，经济学称之为负外部性。这张收据只记下他付过的三次工位费。周一的脚步声还在。"
   },
   {
     "id": "0312-collective-action-problem",

@@ -791,93 +791,87 @@
       "fieldCode": "0311",
       "fieldTitle": "Economics",
       "fieldTitleZh": "经济学",
-      "title": "The Laser Cutter’s Last Ninety Minutes",
-      "titleZh": "最后九十分钟的切割机",
-      "summary": "On Friday afternoon, Chen Wei leans two acrylic sheets beside the makerspace laser cutter. Only ninety minutes remain: the left sheet is for twenty-four tactile signs needed on Saturday, and the right for six connectors a client expects to test on Monday.",
-      "summaryZh": "周五下午，陈未把两块透明板靠在创客室的切割机旁。机器只剩九十分钟：左边是周六要装的二十四块触觉标牌，右边是周一客户要试的六个连接件。",
+      "title": "On Monday, the Client Gave It a Shake",
+      "titleZh": "星期一，客户伸手晃了晃展架",
+      "summary": "Ninety minutes remain on Friday. Emma can cut signs for Saturday or the real joints her client wants to try on Monday.",
+      "summaryZh": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。",
       "storyParagraphs": [
-        "At 3:00 on Friday afternoon, Chen Wei leaned two acrylic sheets beside the laser cutter at the community makerspace. The machine would shut down for maintenance at 4:30 and stay closed over the weekend. The sheet on the left was to become twenty-four tactile room signs for installation in the community reading corner on Saturday morning; the one on the right was to become six folding display-frame connectors that the client had originally planned to handle and test during Monday’s presentation. Both design files were finished, and all the materials were ready.",
-        "She ran both layouts through the time-estimation software. The connectors would take sixty-five minutes and the signs seventy-two, so either job could be completed before 4:30, but there was no way to finish both. The reading-corner team had already prepared temporary printed labels, so it could still open on Saturday without the acrylic signs. The client had also confirmed that Monday’s meeting could proceed with the cardboard model, but without the connectors they could not test on the spot whether the joints would wobble. Both paths remained workable; they simply postponed different things.",
-        "Chen Wei left the connector file on the screen, her finger already touching “Start.” Then the reading-corner coordinator called: the handrail installer and several volunteers were already booked for 9:00 on Saturday, and missing that window would mean rescheduling everyone. She ended the call, looked once more at the client’s email, moved the acrylic sheet for the connectors over to the wall, and loaded the sheet for the signs instead. At 4:22, the last sign dropped into the collection tray.",
-        "On Saturday morning, all twenty-four signs were mounted on doorframes and the ends of bookcases, and the prepared paper labels stayed unopened. After the last sign was fixed in place, a regular visitor traced the raised dots and found the direction to the restroom. As Chen Wei packed away the empty wrapping, her phone showed a reminder for Monday’s meeting; back at the makerspace, the acrylic sheet that could have been cut into connectors in sixty-five minutes was still standing untouched against the wall.",
-        "At Monday’s meeting, the cardboard model could fold and stand, but it could not answer whether the real connectors would wobble under load. The client did not reject the proposal; they simply moved “confirm connection method” from Monday’s agenda to Wednesday, when they could see the physical parts before deciding whether to change the frame width. The rest of the discussion continued as planned, and Chen Wei received the next set of revision notes. By the time she left the meeting room, she had already booked another laser-cutter slot for Wednesday afternoon.",
-        "On Tuesday evening, she returned to the makerspace and set the uncut acrylic sheet on the rack beside the machine. She stuck on a label: “Connectors — Wednesday.” Behind it, the empty wrapping from the twenty-four tactile signs was still folded on top of the recycling bin."
+        "At three on Friday, Emma stood two sheets of clear acrylic beside the laser cutter. She’d promised the neighborhood reading room a set of signs with raised markings, and on Monday a client wanted to try the joints that held the sides of a folding display stand together. The cutter was due to shut down for the weekend at four thirty. One job showed sixty-five minutes on the screen, the other seventy-two.",
+        "She had the drawing for the joints open when a photo arrived from the reading room. Volunteers had taped paper arrows to the walls. One of them called. “We’ll all be there at nine tomorrow. We can put your signs up then if they’re ready. If they aren’t, the arrows will do for now.”",
+        "Emma looked at the photo again. How would you feel which way a printed arrow pointed? “Save me a screwdriver for the morning,” she said. She closed the drawing and slid the sheet for the signs into the cutter.",
+        "On Saturday morning, an older regular ran his fingers over one of the new signs and found his way to the restroom. Emma crouched down and pressed a loose corner of the sign flat.",
+        "On Monday the client set a bag of sample books on the table, opened her cardboard stand and gave it a shake. The whole thing flopped sideways. They both laughed.",
+        "“It’s this bit I want to try.” He pinched the joint. “Will it wobble here with books on the stand?”",
+        "Emma put her finger next to his. If she’d fed the other sheet into the cutter on Friday, they could have tried it right there. She checked the calendar. The next free slot was Wednesday. The client zipped up his bag of sample books. “I’ll bring these back on Wednesday.”"
       ],
       "storyParagraphsZh": [
-        "周五下午三点，陈未把两块透明板靠到社区创客室的激光切割机旁。四点半机器停机维护，周末不开。左边那块要切成二十四块触觉房间标牌，周六上午装进社区阅读角；右边那块要切六个折叠展架连接件，周一客户来时原本要亲手试折。两套文件都已完成，材料也在手边。",
-        "她先后把两份排版送进估时软件。连接件六十五分钟，标牌七十二分钟，任何一套都能在四点半前完整切完，但两套放在一起肯定来不及。阅读角负责人已经准备了临时打印纸，若今天不切标牌，周六仍能开门；客户也确认纸板模型足以继续周一会议，但没有连接件就无法现场确认卡合是否会晃。两个方案都能继续，只是会把不同事情推后。",
-        "陈未先让连接件文件停在屏幕上，手指已经碰到“开始”。这时阅读角负责人打来电话：周六九点的扶手安装和几名志愿者都已约好，错过这次要重新排人。她挂掉电话，又看了一眼客户邮件，然后把右边那块连接件透明板挪到墙边，换上标牌板。四点二十二分，最后一块标牌落进接料盘。",
-        "周六上午，二十四块标牌被装到门框和书架端头，准备好的打印纸没有拆封。最后一块固定好后，一位常客沿着凸点摸到洗手间方向。陈未收起空包装时，手机跳出周一会议提醒；工作室里，那块能在六十五分钟内切完的透明板仍完整靠在墙边。",
-        "周一会议上，纸板模型能折、能站，却回答不了真实连接件受力后会不会晃。客户没有否掉方案，只把“连接方式确认”从当天议程挪到周三，等实物出来再决定是否改结构宽度。其余讨论照常结束，陈未也拿到了下一步修改意见。她离开会议室时，周三下午的切割机时段已经重新约好。",
-        "周二晚上，她回到创客室，把那块未切的透明板放上机台旁的架子，贴上“连接件—周三”。透明板背后，二十四块标牌留下的空包装纸还折在回收箱最上面。"
+        "周五下午三点，陈未把两张透明板靠在切割机旁边。她答应给社区阅览室做一套摸得到凸点的指路牌，也答应周一让客户试一试新展架上连接两块侧板的接头。四点半机器要停下来检修，周末不开。屏幕上，一个文件要六十五分钟，另一个要七十二分钟。",
+        "她已经调出了接头的图纸。阅览室发来一张照片，几个志愿者把纸箭头贴上了墙。电话里有人问：“明早九点我们都在。牌子要是来得及，咱们就一起装。来不及也没事，纸的先用。”",
+        "陈未看了看那张照片。要靠手摸的人，怎么知道纸箭头朝哪儿？“明早给我留把螺丝刀。”她说。她关掉接头图纸，推入做指路牌的板。",
+        "周六早上，一个常来借书的老人摸着墙上的新牌子，找到了洗手间。陈未蹲下来，把翘起的一角又按紧了一点。",
+        "周一，客户把一袋样书搁在桌角，撑开她带来的纸板展架，伸手晃了晃。整个架子都跟着软软地歪过去。两个人笑了。",
+        "“我想试的是这儿。”客户捏住接头，“要是架上摆了书，这里还晃不晃？”",
+        "陈未碰了碰他捏住的地方。要是周五推进去的是另一张板，现在就能试了。她翻开日历，切割机下一个空档在周三。客户合上装样书的袋子：“那我周三再带这几本过来。”"
       ],
       "conceptName": "Opportunity cost",
       "conceptNameZh": "机会成本",
       "explanationParagraphs": [
-        "Opportunity cost is the value of the best feasible alternative forgone when a scarce resource is used one way. It is not the cash price and not the sum of every option that was not chosen.",
-        "It arises when the choice is made. Later regret, accidents, or sunk costs are different; later outcomes can only make the value of the forgone alternative easier to see."
+        "Cutting the signs meant giving up the best other use Emma had for that time. The value of testing the real joints with her client on Monday was the opportunity cost of her choice. It would still count even if the machine were free to use and she would happily choose the signs again."
       ],
       "explanationParagraphsZh": [
-        "机会成本是选择一种稀缺资源用途时，被放弃的最佳可行替代方案的价值。它不等于现金支出，也不等于所有没选方案相加。",
-        "它在选择发生时就产生。后来出现的遗憾、意外或沉没成本不是同一概念；后续结果只能让原先放弃的替代价值更容易看见。"
+        "周五那九十分钟，陈未还可以用来做接头，让客户在周一就试出展架稳不稳。做指路牌让她放弃了这个机会。这个好处对她的价值，就是这次选择的机会成本。即使使用机器免费、她也愿意再选一次，代价仍然存在。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "The ninety-minute Friday slot was long enough to finish either the signs or the connectors, so the connectors were a real and valuable alternative rather than a task that was never feasible. Choosing the signs was not a mistake, but it also meant giving up the chance to test physical connectors on Monday. Monday merely made visible an opportunity cost that had already arisen with Friday’s choice.",
-      "overallZh": "周五九十分钟能完整切标牌，也能完整切连接件，因此连接件是真实而有价值的替代，而不是本来就做不完的次要任务。陈未选择标牌并非错误决定，但这一选择同时放弃了周一可进行的实物卡合确认；周一只是让周五已经产生的机会成本具体显现。",
+      "overall": "Ninety minutes remain on Friday. Emma can cut signs for Saturday or the real joints her client wants to try on Monday.",
+      "overallZh": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。",
       "module": {
-        "intro": "Ninety minutes is enough to cut either the signs or the connectors, but not both. Each use is feasible and has near-term value, so committing the same slot to one necessarily postpones the other.",
-        "diagramTitle": "How one choice over a scarce resource creates opportunity cost",
+        "intro": "Using time for one job means considering the value of the best other use you give up.",
+        "diagramTitle": "Ninety minutes can serve only one purpose",
         "diagramSteps": [
-          "Identify the genuinely scarce resource and how much of it is available",
-          "Confirm that several uses are actually feasible at the moment of choice",
-          "Commit the resource to one of those uses",
-          "Identify the best feasible alternative displaced by that choice",
-          "Separate the value of that forgone alternative from later accidental losses"
+          "List what is feasible",
+          "Ask what each use would deliver",
+          "Commit the time to one use",
+          "See what the other choice would have made possible",
+          "Identify the best alternative forgone"
         ],
         "diagramStepNotes": [
-          "The scarce resource is the final ninety minutes on Friday; the fact that the machine is free does not create more time.",
-          "The signs require 72 minutes and the connectors 65 minutes, with both files and materials ready, so the connectors were not a job that was impossible to finish.",
-          "When Chen Wei moves the connector sheet to the wall and starts the sign file, the resource allocation has been made.",
-          "The connectors have clear value for Monday’s physical fit test, making them the best feasible alternative rather than an unimportant backup task.",
-          "The delayed Monday confirmation only makes that value visible; the opportunity cost already arose on Friday when the choice was made."
+          "The cutter has ninety minutes left. Either the sixty-five- or seventy-two-minute job fits on its own, but not both.",
+          "The signs can go up on Saturday. The joints make a Monday test with the client possible.",
+          "Emma chooses to make the raised signs.",
+          "The client brings books. The paper stand cannot show how the real joint will hold under their weight.",
+          "The joints have to wait until Wednesday. The opportunity given up is the real test on Monday."
         ],
         "mapping": [
-          "The last ninety minutes → scarce machine capacity with no cash price.",
-          "Twenty-four tactile room signs → the chosen use of the resource.",
-          "Six display-frame connectors → a feasible and genuinely valuable best alternative.",
-          "No physical fit test on Monday → a later manifestation of the value of the forgone alternative.",
-          "The acrylic sheet labeled “Connectors — Wednesday” → the alternative can still be completed later, but Friday’s opportunity has passed."
+          "Ask what each use would deliver → The signs can go up on Saturday. The joints make a Monday test with the client possible.",
+          "See what the other choice would have made possible → The client brings books. The paper stand cannot show how the real joint will hold under their weight."
         ],
-        "boundary": "Opportunity cost is not simply another name for deadline prioritization, nor is it the sum of every unfinished project. Even a reasonable choice can have an opportunity cost; what matters is whether a genuinely feasible and valuable best alternative existed at the moment of choice. The makerspace, characters, and projects in this story are fictional.",
-        "reflection": "Why can making the signs first be a reasonable decision while still meaning that Chen Wei gave up the opportunity value of having the physical connectors available on Monday?"
+        "boundary": "The cost can exist even if no money is paid and the decision still feels right. If rescheduling retains the original benefit, the lost value can change.",
+        "reflection": "You have a free studio for one hour and can either record a speech or run a band sound check. What is the opportunity cost of your choice?"
       },
       "moduleZh": {
-        "intro": "九十分钟足以切完标牌，也足以切完连接件，却不足以完成两者。两项用途都真实可行，也都有近期价值；无论选哪一个，同一时段都会把另一个用途推迟。",
-        "diagramTitle": "稀缺资源的一次选择怎样形成机会成本",
+        "intro": "把时间给一件事，要看原本最值得用这段时间做的另一件事。",
+        "diagramTitle": "九十分钟只能换来一个用途",
         "diagramSteps": [
-          "确认真正稀缺的资源和可用数量",
-          "确认多个用途在选择当下都实际可行",
-          "把资源投入其中一个用途",
-          "识别因此被放弃的最佳可行替代",
-          "把该替代的价值与后来的偶发损失区分开"
+          "先看清有哪些事能做",
+          "问每个用途能换来什么",
+          "把有限时间用到一件事",
+          "从后果认出没得到的好处",
+          "确定被放弃的最佳用途"
         ],
         "diagramStepNotes": [
-          "周五最后九十分钟是稀缺资源；机器免费并不增加可用时间。",
-          "标牌需72分钟、连接件需65分钟，文件与材料都齐全，所以不存在“连接件本来做不完”的问题。",
-          "陈未将连接件板移到墙边并启动标牌文件时，资源用途已经确定。",
-          "连接件对周一实物卡合确认有明确价值，因此是被放弃的最佳可行替代，而不是无关紧要的备用项目。",
-          "周一确认推迟只是把这项价值显出来；机会成本在周五选择时已经产生。"
+          "周五切割机还有九十分钟。六十五和七十二分钟的两个文件各能切完，合起来来不及。",
+          "指路牌周六能装，接头周一能让客户带着书来试。",
+          "陈未选了凸点指路牌。",
+          "客户周一带了样书，纸板架无法让他试出真接头稳不稳。",
+          "周三才能再切接头，失去的是周一真实试架的机会。"
         ],
         "mapping": [
-          "最后九十分钟 → 稀缺但没有现金价格的设备容量。",
-          "二十四块触觉标牌 → 被选择的资源用途。",
-          "六个展架连接件 → 同时可行且有真实价值的最佳替代。",
-          "周一缺少实物卡合确认 → 被放弃替代价值的后续表现。",
-          "“连接件—周三”透明板 → 替代用途后来仍可完成，但周五那次机会已过去。"
+          "问每个用途能换来什么 → 指路牌周六能装，接头周一能让客户带着书来试。",
+          "从后果认出没得到的好处 → 客户周一带了样书，纸板架无法让他试出真接头稳不稳。"
         ],
-        "boundary": "机会成本不是按截止日期排序的同义词，也不是所有未完成项目的总和。即使所选方案合理，仍可能有机会成本；关键是选择当时是否存在一个真实可行且有价值的最佳替代。本故事中的创客室、人物和项目均为虚构。",
-        "reflection": "为什么陈未先做标牌可以是一个合理决定，同时仍意味着她放弃了周一实物连接件所具有的机会价值？"
+        "boundary": "是否花钱、是否后悔，不决定机会成本存不存在。若能改期而不损失原好处，放弃的价值也会不同。",
+        "reflection": "免费的录音棚只能借到一小时，录致辞和给乐队试音冲突。你会怎样描述机会成本？"
       },
       "references": [
         {
@@ -922,47 +916,46 @@
       "fieldTitle": "Economics",
       "fieldTitleZh": "经济学",
       "mode": "mechanism-explainer",
-      "title": "The Last Oven Slot Before Noon",
-      "summary": "Before noon, Xu Yan receives two requests for ten extra lunches: one needs them on time, the other can collect forty minutes later. One empty oven slot and an unconfirmed café order remain.",
+      "title": "Ten More Lunches, Same Price. Why Turn Them Down?",
+      "summary": "Both orders are for ten lunches at one hundred euros. Nora takes the first and asks if the next customer can wait until tomorrow.",
       "storyParagraphs": [
-        "At 11:20, Xu Yan has already divided fifty lunch boxes into five stacks and finished the labels. The kitchen rent for the day, €120, was paid that morning, and the original orders are priced at €12 per meal. Only one oven slot remains before noon. The café next door had asked earlier about adding a tray of brownies; if Xu Yan confirms by 11:30, the order will go ahead and leave a €20 net contribution. She has not committed to it yet.",
-        "The design company upstairs messages: could it add ten lunches at €10 each for collection at noon? The refrigerator still holds unopened ingredients reserved for later orders, and a pack of boxes remains. Using them today would require replacing €45 of ingredients and €10 of packaging at normal purchase prices. The meals would also take the last oven slot before noon. Xu Yan puts the café’s note beside the new order.",
-        "On the slip, she writes the resources this batch would use: €45 of food, €10 of packaging, and €20 for another half hour of help. Accepting the lunches would also forgo the still-available brownie add-on’s €20 net contribution. The ten meals bring in €100: 100 − (45 + 10 + 20 + 20) = +5. Before 11:30, she clips the design company’s slip onto the order board and tells the café she has no spare oven slot today.",
-        "Twelve minutes later, a nearby studio asks for another ten lunches at the same €10 each, but says it can collect them at 12:40. Once the noon batch leaves, the oven will have another free slot, so equipment time is available. The problem is different now: the regular food stock is exhausted. A nearby supplier can rush over another batch, but charges €30 for the delivery, and the helper would need to stay for a second extra half hour.",
-        "Xu Yan writes a fresh note: €45 for food, €10 for packaging, €20 for the second extra half hour of help, and €30 for urgent delivery—€105 in all, against €100 in revenue. Her helper has set the next pack of boxes on the counter and is waiting for an answer. Xu Yan slides the note beside her phone and replies, “I can’t do it at that price today. Confirm the numbers tomorrow, and I’ll quote again with normal preparation.” The studio says it will send the headcount that afternoon.",
-        "By noon, the original fifty meals have been sent out and the design company has collected its ten additional boxes. The helper washes the newly emptied tray and stands it on the drying rack; the café’s brownie note goes into the folder for unconfirmed add-ons. Xu Yan returns her phone to its charging stand. Beside it, the note still reads “100 − 105 = −5,” and the next pack of boxes remains unopened."
+        "It was nearly eleven thirty when the office upstairs called. “Any chance of ten more lunches? We can give you a hundred euros and pick them up at noon.”",
+        "Nora opened the fridge and counted. Just enough for ten. Ben could stay another half hour for €20. She pencilled “55” on the order slip for the food and boxes she’d have to replace. That left €25.",
+        "“What about the brownies?” Ben handed her the note from the café. The café next door would take a tray if she let them know by eleven thirty. Before noon she could bake the lunches or the brownies. The brownies would leave her €20 after expenses.",
+        "“The lunches, then. Five euros more.” She took the order and let the café know. Ben slid the tray into the oven.",
+        "A little later a studio down the street called. Ten lunches, a hundred euros. They could wait until twelve forty, so there would be room in the oven. Ben had peeled the wrapping halfway off the next stack of boxes. He looked up.",
+        "Nora opened the fridge again. The shelf that had held ten lunches’ worth of food was empty. Her supplier could deliver now for a €30 rush fee. The same €55 for food and boxes, another €20 for Ben, and now the extra €30. That came to €105.",
+        "“Would tomorrow work?” she asked the studio. “The regular delivery comes in the morning.”",
+        "Ben put the half-open pack back on the shelf."
       ],
-      "overall": "Marginal analysis compares the added benefit and cost of the next step from the current position. Already-paid costs stay fixed; a still-available benefit forgone because of the decision counts as opportunity cost. Changed conditions require a fresh comparison.",
+      "overall": "Both orders are for ten lunches at one hundred euros. Nora takes the first and asks if the next customer can wait until tomorrow.",
       "conceptName": "Marginal analysis",
       "explanationParagraphs": [
-        "The first batch earns €100, consumes ingredients and packaging worth €45 and €10 to replace for later orders, adds €20 of labor, and forgoes the available €20 brownie contribution: a net gain of €5. The stock retains usable value; the calculation concerns extra consumption and replacement, not charging its past purchase twice.",
-        "The second offer allows collection at 12:40. Accepting it would use a new oven slot but add €45+€10+€20+€30=€105 in costs against €100 revenue, a net reduction of €5, so Xu Yan declines. Paid rent and the already-lost brownie opportunity stay unchanged."
+        "For each extra batch, Nora compares what she would gain with what she would give up. The first order leaves her €5 ahead of baking the brownies. By the time the second call comes, she can take the order or leave the oven idle. Taking it would leave her €5 worse off. The kitchen rent stays the same whichever orders she takes."
       ],
       "module": {
-        "intro": "The same request for “ten more” can produce a different decision once current capacity, pickup time, and still-available alternatives have changed.",
-        "diagramTitle": "Why the Two Ten-Meal Add-ons Lead to Different Decisions",
+        "intro": "Two batches at the same price can differ in the extra costs and alternatives they bring.",
+        "diagramTitle": "Recalculate for one more batch",
         "diagramSteps": [
-          "Hold the confirmed fifty meals and already-paid costs fixed",
-          "Identify the oven slot and feasible add-on displaced by the first batch",
-          "Calculate the first batch’s extra benefit and extra cost",
-          "After accepting the first batch, update committed resources and the next available slot",
-          "Calculate the second batch using only the new conditions"
+          "Work out what the first batch brings in",
+          "Compare with the best available option at that point",
+          "Notice what has changed for the second batch",
+          "Count what changes if this order is accepted",
+          "Reconsider under different conditions"
         ],
         "diagramStepNotes": [
-          "The €120 kitchen rent has already been paid and does not change with either add-on.",
-          "The first batch uses the last oven slot before noon and gives up a still-confirmable €20 brownie net contribution.",
-          "Food/packaging could serve later orders and would cost €45/€10 to replace; 100 − (45 + 10 + 20 + 20) = +5.",
-          "At the second inquiry, a post-noon slot would be available for a later pickup; the accepted first batch has committed the remaining regular food stock.",
-          "100 − (45 + 10 + 20 + 30) = −5."
+          "€100 in sales less €55 for ingredients and boxes and €20 in extra labour leaves €25.",
+          "Brownies in the same slot would leave €20. The lunches leave €5 more.",
+          "The first order uses up the stock. A delivery for the second order would add a €30 rush fee.",
+          "The second batch costs €105. Accepting leaves €5 less than doing nothing in that slot.",
+          "Nora asks about tomorrow because there is already a delivery coming in the morning."
         ],
         "mapping": [
-          "Unconfirmed café brownie note → a real alternative still available when the first decision is made.",
-          "Design company slip clipped to the order board → the first marginal comparison changes behavior.",
-          "12:40 pickup → the second batch has a new oven slot.",
-          "€30 urgent delivery fee → a new cost that exists only for the second batch."
+          "Compare with the best available option at that point → Brownies in the same slot would leave €20. The lunches leave €5 more.",
+          "Count what changes if this order is accepted → The second batch costs €105. Accepting leaves €5 less than doing nothing in that slot."
         ],
-        "boundary": "Opportunity cost must be a genuine alternative available at the moment of decision; the same lost or already-realized item cannot be counted again later. Marginal analysis compares the current next step. If pickup time, capacity, price, or alternatives change, the relevant conditions must be updated and recalculated.",
-        "reflection": "When the first add-on has already changed the available oven time and alternatives, which conditions would you update first when a second add-on arrives so that old and new costs are not mixed together?"
+        "boundary": "Compare the additional benefit, costs and best option displaced by this decision. The daily rent is unchanged here. Recalculate if rent or resources change.",
+        "reflection": "A repair shop can fit in one more car, but the following one needs rush parts. What would you check for each decision?"
       },
       "references": [
         {
@@ -978,47 +971,46 @@
           "use": "Supports the distinction between fixed short-run inputs and additional inputs and output; the story setting and numbers are original assumptions."
         }
       ],
-      "titleZh": "十二点前的最后一个烤盘",
-      "summaryZh": "十二点前，许妍收到两个追加十份的询价：一个要准时取，一个能晚四十分钟。台面上只剩一个空烤盘和咖啡店等待确认的便签。",
+      "titleZh": "同样十份午饭，怎么这单就不接了？",
+      "summaryZh": "两批午饭都是十份，也都出一百欧。许妍收下第一单，第二单却问能不能改到明天。",
       "storyParagraphsZh": [
-        "十一点二十，许妍已经把五十份午餐盒分成五摞，标签也贴完了。当天厨房租金120欧元早上已经刷卡，原订单每份12欧元。烤架上只剩十二点前最后一个空档。隔壁咖啡店上午问过一盘布朗尼，若她十一点半前确认就能成交，做完可留下20欧元净贡献；现在还没承诺。",
-        "这时楼上设计公司发来消息：能不能临时加十份午餐，每份10欧元，十二点取走。冷藏柜里还有留给后续订单的未开封食材，纸盒也剩一包；若今天用掉，就要按正常进货价补回食材45欧元、包装10欧元。十份午餐还会占掉十二点前最后一个烤盘时段。许妍把咖啡店的便签和新订单并排放在台面上。",
-        "她在订单背面写下这批会多用的资源：食材45欧元、包装10欧元，帮工多留半小时20欧元。若接午餐，布朗尼这个仍可确认的加单就得放弃，再计20欧元净贡献。十份午餐收入100欧元，100－(45＋10＋20＋20)＝＋5。十一点半前，她把设计公司的纸签夹进订单板，回复咖啡店今天没有多余烤盘时段。",
-        "十二分钟后，附近工作室又问能否加十份，仍是每份10欧元，但可以十二点四十分再来取。十二点那批出完后，烤箱会重新空出一个时段，所以设备时间够用；问题变成常规食材已经用完。附近供应商可以加急补一批，送货费30欧元，帮工还要再多留半小时。",
-        "许妍重新写一张便签：食材45、包装10、第二段额外人工20、加急补货30，共105欧元；这批收入还是100欧元。帮工已经把下一包纸盒放到台面，等她回复。许妍将便签推到手机旁，给工作室回了一句：“今天这个价格做不了，明天先确认人数，再按正常备料重新报价。”对方回说，下午把人数发来。",
-        "到十二点，原来的五十份午餐陆续送出，设计公司也取走了追加的十份。帮工洗净刚腾空的烤盘，立在沥水架上；咖啡店的布朗尼便签被收进未确认加单夹。许妍把手机放回充电座，旁边那张便签上留着“100－105＝－5”，新的一包纸盒还没拆开。"
+        "快十一点半了，楼上打电话来问：“还能加十份午饭吗？十二点我们下来拿。一百欧。”",
+        "许妍掀开冰箱门，数了数，正好够十份。小何肯多留半小时，工钱二十欧。她在手边的订单上写了个“55”，那是补回这批食材和餐盒的钱。两笔一扣，还剩二十五欧。",
+        "“那隔壁的布朗尼呢？”小何把咖啡店的便签递给她。隔壁咖啡店说过，十一点半之前给个准信，他们就要一盘。中午前，盒饭和布朗尼只能烤一样。烤布朗尼，扣掉该花的钱能剩二十欧。",
+        "“盒饭吧，比布朗尼多五欧。”她接下楼上的单，回了隔壁的消息。小何把烤盘推进去。",
+        "过了一会儿，街口的工作室来电话，也想要十份，也出一百欧。这回客人不赶时间，十二点四十来取就行。小何把下一摞盒子拆开了一半，等着她点头。",
+        "许妍又开了一次冰箱。刚才还能再做十份的那一层已经空了。供货商说，现在送也行，要加三十欧快送费。还是五十五欧的食材和餐盒，还是二十欧的额外人工，再加这三十，一共一百零五。",
+        "“明天中午行吗？”她问工作室，“明早进货的车本来就来。”",
+        "小何把拆了一半的餐盒放回架子上。"
       ],
-      "overallZh": "边际分析比较当前选择下一小步的新增收益与新增成本。已经付出的费用保持不变，仍可选择却因本次决定被放弃的收益计入机会成本；条件变了，计算也要重做。",
+      "overallZh": "两批午饭都是十份，也都出一百欧。许妍收下第一单，第二单却问能不能改到明天。",
       "conceptNameZh": "边际分析",
       "explanationParagraphsZh": [
-        "第一批收入100欧元，消耗可留作后续订单、补回价值45与10欧元的食材和包装，另加人工20，并放弃尚可确认的布朗尼净贡献20，净增5。存货有继续使用价值，计的是新增消耗及补货，不是重复计已付货款。",
-        "第二个询价允许十二点四十分取货：若接下，可用新烤箱时段，但会新增45＋10＋20＋30＝105欧元成本，对100欧元收入净减5欧元，因此被拒。已付租金和已失去的布朗尼机会保持不变。"
+        "每次接单，许妍都问“多做这一批，我手里会多出多少，又会失去什么？”第一单比烤布朗尼多留五欧。轮到第二单，可选的是接单或让烤箱空着，接了反而少五欧。当天厨房租金无论接不接都一样，两次比较都用不着再扣它。"
       ],
       "moduleZh": {
-        "intro": "同样是“再加十份”，只要当前容量、取货时间和仍可选择的机会变了，增量比较就要重新做。",
-        "diagramTitle": "两个追加单为何得到不同决定",
+        "intro": "两批价格一样，新增成本和可替代的用途却可能已经变了。",
+        "diagramTitle": "再多做一批，就把账重新算一次",
         "diagramSteps": [
-          "固定已确认五十份与已支付费用",
-          "识别第一批会占用的时段与可行加单",
-          "计算第一批新增收益和新增代价",
-          "接受第一批后，更新已用资源与下一个可用时段",
-          "只按新条件计算第二批十份"
+          "先算第一批做了会留下多少",
+          "跟当时最好的可用选项比",
+          "第二批的条件变了",
+          "只算随这单改变的项目",
+          "换到新的条件再决定"
         ],
         "diagramStepNotes": [
-          "120欧元厨房租金已经支付，不随追加单改变。",
-          "第一批占用十二点前最后烤盘，放弃尚可确认的20欧元布朗尼净贡献。",
-          "食材/包装原可供后续订单，用掉需补回45/10；100－(45＋10＋20＋20)＝＋5。",
-          "在第二次询价时，十二点后的新空档可供晚取订单使用；已接的第一批占去常规食材余量。",
-          "100－(45＋10＋20＋30)＝－5。"
+          "收一百欧，食材餐盒五十五欧，额外人工二十欧，留下二十五欧。",
+          "同一时段还能烤净留二十欧的布朗尼，做盒饭多留五欧。",
+          "第一批已经用掉库存。第二次接单，进货要加三十欧快送。",
+          "第二单成本一百零五欧，接会比暂时不做少五欧。",
+          "许妍问能否改明天，明早送货车本来就来。"
         ],
         "mapping": [
-          "咖啡店未确认的布朗尼便签 → 第一批决策时仍可选择的机会。",
-          "设计公司纸签进入订单板 → 第一次比较后实际接单。",
-          "十二点四十分取货 → 第二批拥有新的烤箱时段。",
-          "30欧元加急补货费 → 第二批才出现的新增成本。"
+          "跟当时最好的可用选项比 → 同一时段还能烤净留二十欧的布朗尼，做盒饭多留五欧。",
+          "只算随这单改变的项目 → 第二单成本一百零五欧，接会比暂时不做少五欧。"
         ],
-        "boundary": "机会成本必须是决策当时真实可行的替代机会，不能把已经失去或已经发生的同一项再次计算。边际分析比较当前一步的变化；若取货时间、容量、价格或替代机会改变，就需要更新条件重新计算。",
-        "reflection": "当第一笔追加已经改变了可用时段和替代机会，第二笔追加到来时，你会先更新哪些条件，才能避免把旧成本和新成本混在一起？"
+        "boundary": "需要比较的是这一步实际增加的收益、成本和被挤掉的机会。当天固定租金不随接单变化，若租金或资源以后会变，就得重新比较。",
+        "reflection": "修理店还能接一辆车，但再下一辆需要加急零件，你会分别核对什么？"
       },
       "referencesZh": [
         {
@@ -1052,93 +1044,85 @@
       "fieldCode": "0311",
       "fieldTitle": "Economics",
       "fieldTitleZh": "经济学",
-      "title": "The Third Morning in the Courtyard",
-      "titleZh": "院子里多出来的第三个早晨",
-      "summary": "Tang Jing moves her morning movement class into a free courtyard approved for community use. She halves the price, fills two sessions, and adds Friday—just as a night-shift interpreter upstairs begins changing his own schedule.",
-      "summaryZh": "唐静把晨间律动课搬进获准使用的免费院子，价格减半，两场很快满员。她加开周五时，三楼一名从未报名的夜班口译员也开始改自己的时间表。",
+      "title": "The Price of Six Dance Classes",
+      "titleZh": "六堂课的钱",
+      "summary": "Anna moves the dance class outside and halves the price. At the end of the month, a receipt looks like payment for six lessons.",
+      "summaryZh": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。",
       "storyParagraphs": [
-        "At 8:00 on Monday morning, Tang Jing taught her first morning movement class in the courtyard shared by the residential building and community center. The property manager had already allowed residents and community programs to book the courtyard during the day. Tang Jing had previously rented a small indoor room by the hour; now she reduced the price per class from €12 to €6. The Monday and Wednesday sessions filled quickly, the waiting list kept growing, and she agreed to add a Friday morning class the following week.",
-        "On the third floor, Zhou Ning worked remote overnight shifts as a medical interpreter, starting before dawn and finishing at 9:00, often with one final call at 8:30. He had not enrolled in the class and did not know most of the participants. During the first two mornings, he could finish his shift by closing the windows and wearing noise-cancelling headphones. When the Friday session was added, the drums and the footsteps of more than twenty people again fell into the same working hour. At 8:10, he closed his laptop, packed his bag, and went to a coworking space around the corner.",
-        "A sound-insulated booth there cost €12. The following Wednesday and Friday, he did not wait for the noise to start; he booked the same booth in advance, left home at 7:50, and moved the final hour of his existing night shift there. Tang Jing, meanwhile, still had a waiting list for all three classes. The €6 price covered the costs she could see—her time and speaker batteries—and the courtyard carried no rent. She even began asking whether a Thursday session could be added.",
-        "At the end of the month, the coworking space combined Zhou Ning’s three bookings into one €36 bill. He did not ask for the classes to stop. He sent the bill, his night-shift schedule, and a note asking whether they could find a way to coexist to the property manager. The manager forwarded the email to Tang Jing. When she opened the attachment, her own course sheet still said “courtyard rent: €0,” beside three full class lists. The €36 was not a total of every neighbor’s loss, but it was one third-party expense that had been completely absent from her accounts.",
-        "They first tried the option that changed the class schedule least. The next Monday, every participant wore headphones, Tang Jing stopped broadcasting spoken instructions, and the stepping area was moved toward the center of the courtyard. Zhou Ning stayed home and continued his normal night shift. The sound was much lower, but the dull thud of more than twenty people landing at once still reached his 8:30 call. That afternoon, Tang Jing booked the Wednesday and Friday classes back into the small indoor room and left Monday in the courtyard.",
-        "When the new schedule went up, Monday still read “Courtyard 08:00,” while Wednesday and Friday now said “Small room.” The two indoor sessions were raised to €9, and the waiting list became shorter. Zhou Ning cancelled two coworking bookings for the following week. Tang Jing added a new line to her fee sheet—“indoor room rent”—with a printed copy of the €36 bill clipped beside it."
+        "When Anna moved her dance class to the courtyard, the price dropped from twelve euros to six. The building let her use the space during the day, rent-free. Monday and Wednesday filled up. Someone asked about Fridays. She said yes.",
+        "At ten past eight that first Friday, Daniel heard Anna counting out the beat three floors below. He worked nights as an interpreter and still had a call at eight thirty. On Monday and Wednesday, even with the windows shut and his headset on, he’d had to keep asking callers to repeat themselves. This time he packed his laptop and hurried to the coworking space on the corner, where a quiet booth with a door cost twelve euros. The next week he booked the booth again for Wednesday and Friday.",
+        "At the end of the month, the building manager forwarded Anna an email with a receipt for €36. At first she thought someone had paid for six classes. Then she saw the words “soundproof booth” and looked back at the sender’s name. He’d never taken a class.",
+        "“The person on my eight-thirty call is pretty soft-spoken,” Daniel told her. “Could you turn the music down a little?”",
+        "On Monday everyone danced in headphones. Daniel took his eight-thirty call. He could hear the caller clearly. He was about to write down a street name when three thumps from downstairs drowned out the last couple of words. “Could you say those last two words again?”",
+        "Anna moved Wednesday and Friday back indoors. She had a room to pay for again, so those two classes went up to nine euros. One dancer asked, “Is there any room on Mondays? I’d like to switch to the six-euro class.” Daniel opened his booking app and cancelled the booths he’d reserved for the following Wednesday and Friday."
       ],
       "storyParagraphsZh": [
-        "周一早上八点，唐静在住宅与社区中心共用的内院上第一节晨间律动课。物业已经允许住户和社区项目在白天预约院子；她原来租室内小厅，每小时要付场地费，现在把单次价格从十二欧降到六欧。周一、周三两场很快满员，候补名单还在增长，她答应下周再加一个周五早晨。",
-        "三楼的周宁做远程夜班医疗口译，凌晨开始，早上九点结束，八点半往往还有最后一段连线。他没有报名课程，也不认识大多数学生。头两个早晨，他关窗、戴降噪耳机还能把班上完；周五第三场第一次出现时，鼓点和二十多人的踏步又落在同一工作时段，他在八点十分合上电脑，背包去了街角的共享办公室。",
-        "那天的隔音工位十二欧。下一周三、周五，他不再等声音起来才决定，而是提前订了同一个位置，七点五十分出门，把本来就存在的夜班最后一小时搬到那里。唐静这边，三场都有人候补，六欧仍能覆盖她看得见的时间和音响电池成本；院子没有租金，她甚至开始询问周四是否还能增加一场。",
-        "月底，共享办公室把三次预约合成一张36欧账单。周宁没有要求停课，只把账单、自己的夜班排班和一句“能不能找个共存办法”一起发给物业。管理员随后把邮件转给唐静。她打开附件时，自己的课程表正写着“院子租金：0”，旁边是三场满员名单。36欧不是所有邻居损失的总数，却是她此前账目里完全看不到的一笔第三方支出。",
-        "他们先试了最少改变课程的办法。下一周周一，学员全部改戴耳机，唐静不再外放口令，踏步区也缩到院子中间。周宁留在家里继续原来的夜班；声音少了许多，可二十多个人同时落脚的闷响仍会进入八点半的通话。当天午后，唐静把周三、周五两场订回室内小厅，周一继续留在院子。",
-        "新课表贴出时，周一仍写“院子 08:00”，周三、周五后面改成“小厅”，室内两场价格调到九欧，候补名单短了一截。周宁取消下一周两次共享办公室预约。唐静在收费表上新增“室内厅租金”一行，旁边夹着那张36欧账单打印件。"
+        "唐静把舞蹈课搬到楼下院子以后，一堂课从十二欧降到了六欧。物业允许白天用院子，免租。周一、周三两班很快满了。有人问周五能不能再开一班，她答应了。",
+        "第一个周五早上八点十分，三楼的周宁听见楼下开始数拍子。他做夜班口译，八点半还有一通电话。周一、周三上课时，他关窗戴上耳机，还是请对方重复了好几次。这回他把电脑塞进包里，赶到街角租了一间能关门的安静工位。十二欧。接下来一周，他把周三和周五的工位也订了。",
+        "月底，物业给唐静转来一封邮件。附件是一张三十六欧的收据。她先以为是哪个学员交了六次课的钱。收据上写着“隔音工位”，她又去看寄件人的名字。这个人一堂课都没上过。",
+        "“我八点半那通电话，客人声音本来就轻。”周宁跟她说，“你们能不能把音乐调小一点？”",
+        "周一，全班戴上耳机。八点半，周宁接通电话。听筒里的声音清清楚楚，他刚要记下对方说的街名，楼下齐齐跺了三下脚，把最后两个字盖了过去。“刚才最后两个字，麻烦您再说一次？”",
+        "周三和周五的课搬回了室内。唐静得重新付租金，这两堂改收九欧。有个学员问：“周一还有空位吗？我想换回六欧那班。”周宁打开预约页面，取消了下周三和周五的工位。"
       ],
       "conceptName": "Negative externality",
       "conceptNameZh": "负外部性",
       "explanationParagraphs": [
-        "A negative externality occurs when part of the cost of an activity falls on a third party outside the transaction and is not fully included in the private price facing the decision-maker. Lower private cost can support a lower price or a higher level of activity.",
-        "Harm alone does not automatically make something an externality. The key is that the affected third party did not take part in the transaction; one bill can also show only part of a visible burden, not precisely measure the full social cost."
+        "When Anna and her students agreed on another class at six euros, nobody in that deal had to pay for Daniel’s booth. Part of the cost fell on someone outside the transaction and never entered the price they faced. Economists call that a negative externality. The receipt puts a figure on one expense. The Monday footsteps are still there."
       ],
       "explanationParagraphsZh": [
-        "负外部性指一项活动把部分成本落在交易之外的第三方身上，而这部分成本没有充分进入决策者面对的私人价格。较低的私人成本可能支持更低价格或更多活动。",
-        "有损害并不自动构成外部性。关键是第三方未参与相关交易；某张账单也只能显示一部分可见成本，不等于精确计算全部社会成本。"
+        "六欧的舞蹈课一开就满，唐静乐意再开一班。决定加开周五时，她和学员都不用付周宁的工位费。一项活动给没有参与交易的人添了负担，而这笔负担没有算进决定者面对的成本，经济学称之为负外部性。这张收据只记下他付过的三次工位费。周一的脚步声还在。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overall": "The courtyard class is permitted, popular, and not malicious. Zhou Ning can still work from home during the first two sessions, but once the third session is added, the repeated disturbance conflicts persistently with his existing night-shift schedule and he begins paying for sound-insulated booths on class days. Three €12 bookings produce a €36 bill that makes one third-party cost visible, not the full social cost. Once part of that cost enters Tang Jing’s decisions, the venue, price, and number of courtyard sessions change.",
-      "overallZh": "院子课得到允许、受欢迎且没有恶意。前两场时周宁尚能在家工作，第三场加入后，重复频率与既有夜班时段发生持续冲突，他才开始在课程日支付隔音工位费用。三次12欧形成的36欧账单只是一个可见的第三方成本，不是全部社会成本；当部分成本进入唐静的安排后，场地、价格和场次数量随之调整。",
+      "overall": "Anna moves the dance class outside and halves the price. At the end of the month, a receipt looks like payment for six lessons.",
+      "overallZh": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。",
       "module": {
-        "intro": "The courtyard is approved for use, and Zhou Ning can still finish his night shift during the first two classes. A third session spreads the same effect across three mornings, leading him to buy sound-insulated workspace for an existing job—a cost absent from the class price.",
-        "diagramTitle": "How a third-party cost can remain outside the private price",
+        "intro": "The price people see in a transaction may leave out what someone outside it has to bear.",
+        "diagramTitle": "Who paid the price of six classes and never attended?",
         "diagramSteps": [
-          "A permitted activity creates private benefits for the people in the transaction",
-          "As activity frequency rises, a third party outside the transaction bears a recurring cost",
-          "The third party pays for mitigation in order to maintain an existing activity",
-          "That expense was not originally included in the producer’s private price",
-          "Once part of the outside cost becomes visible, private arrangements and activity levels adjust"
+          "The free courtyard lowers the price",
+          "Notice someone outside the transaction",
+          "Make the third-party cost visible",
+          "Try one change and see what remains",
+          "Follow the trade-off as the arrangement changes"
         ],
         "diagramStepNotes": [
-          "The property manager allows use of the courtyard, so the story does not depend on an obvious rule violation.",
-          "Zhou Ning can work from home during the first two sessions and changes location only after the third morning is added, tying the problem to repeated activity level.",
-          "The coworking booth is a way to continue his existing night-shift interpreting work, not a complaint from someone who bought the class.",
-          "Three €12 bookings create a €36 bill that makes one external burden visible, but it cannot stand for every neighbor’s cost or the full social cost.",
-          "Headphones reduce only part of the impact; moving two sessions indoors is one adjustment in this story, not a universally necessary solution."
+          "Classes drop from €12 to €6, fill up and expand to another morning.",
+          "A neighbour’s calls are disrupted, so he rents a quiet booth.",
+          "Three bookings cost €36, the same as six classes. He never took one.",
+          "The class uses headphones, but the dancers’ footfalls still drown out words on the call.",
+          "Two classes move indoors at €9, and he cancels the corresponding booth bookings for the next week."
         ],
         "mapping": [
-          "Permitted free courtyard use and a €6 class price → lower private cost and price.",
-          "The third morning → greater activity frequency crosses what Zhou Ning can manage within his existing work arrangement.",
-          "Three sound-insulated booth bookings → mitigation costs borne by a third party outside the transaction.",
-          "The €36 bill beside “courtyard rent: €0” → the private account does not include every cost generated by the activity.",
-          "The headphone trial and two sessions moving indoors → different mitigation methods can change costs and activity arrangements without implying one inevitable solution."
+          "Notice someone outside the transaction → A neighbour’s calls are disrupted, so he rents a quiet booth.",
+          "Try one change and see what remains → The class uses headphones, but the dancers’ footfalls still drown out words on the call."
         ],
-        "boundary": "A negative externality does not require malicious or illegal behavior, and not every neighborhood inconvenience is a social cost. What matters is whether a cost falls on a third party outside the transaction and is not fully included in private decision-making. One person’s bill cannot fully measure an external cost; negotiation, technology, rules, charges, or venue changes may all be partial responses. The courtyard, characters, and classes in this story are fictional.",
-        "reflection": "Why are Zhou Ning’s three coworking expenses connected to the classes, while the €36 still cannot simply be treated as the entire social cost caused by the morning sessions?"
+        "boundary": "The receipts measure three booth bookings, not all the effects of the noise. Moving classes may reduce harm and change prices and attendance. Some disturbance remains.",
+        "reflection": "A free event blocks a neighbour’s driveway, and they pay fifteen to park elsewhere. What does the receipt tell you?"
       },
       "moduleZh": {
-        "intro": "院子获准使用，前两场课也尚未妨碍周宁完成夜班。第三场把同一种影响扩展到三个早晨，他为了保住原有工作时段开始购买隔音工位；这笔费用从未出现在课程票价里。",
-        "diagramTitle": "第三方成本怎样留在私人价格之外",
+        "intro": "参与交易的人看到的价格，可能没包括交易之外的人承担的费用。",
+        "diagramTitle": "谁付了六堂课的钱，却一次也没上",
         "diagramSteps": [
-          "合法活动为交易双方创造私人收益",
-          "活动频率增加后给交易外第三方带来持续成本",
-          "第三方为维持既有活动自行承担缓解支出",
-          "这些支出原先没有进入生产者面对的私人价格",
-          "部分成本被看见后，私人安排和活动水平发生调整"
+          "院子免费，课程价格下降",
+          "注意合同外的人",
+          "把转嫁出去的代价看见",
+          "试一种改法，再看剩下什么",
+          "实际算进变化后的取舍"
         ],
         "diagramStepNotes": [
-          "物业允许院子使用，因此故事不依赖明显违规这一解释。",
-          "周宁前两场能在家完成工作，第三场加入后才开始改变工作地点，显示问题与重复活动水平相关。",
-          "共享办公室是为了继续完成既有夜班口译，不是因为他购买课程后对服务不满意。",
-          "三次12欧形成36欧账单，使一项具体外部负担可见，但不能代表所有邻居成本或全部社会成本。",
-          "耳机只能减少一部分影响；两场搬回小厅是这个故事中的一种调整，而不是普遍唯一方案。"
+          "一堂从十二欧降到六欧，报名满了又加一班。",
+          "楼上的周宁工作通话受扰，去租安静工位。",
+          "三次工位共三十六欧，收据像六次课费，他却一次都没上过。",
+          "全班戴耳机，音乐小了，楼下齐齐跺脚仍盖住通话。",
+          "两班移回室内、收费九欧。他取消下周这两班对应的预约。"
         ],
         "mapping": [
-          "获准使用的免费院子与六欧票价 → 较低的私人成本和价格。",
-          "第三个早晨 → 活动频率提高并越过周宁原有工作的可承受安排。",
-          "三次隔音工位预约 → 交易外第三方为维持既有工作承担的缓解成本。",
-          "36欧账单与“院子租金：0”并置 → 私人账目没有包含全部由活动引出的成本。",
-          "耳机试课及两场回到小厅 → 不同缓解方式会改变成本与活动安排，但没有单一必然方案。"
+          "注意合同外的人 → 楼上的周宁工作通话受扰，去租安静工位。",
+          "试一种改法，再看剩下什么 → 全班戴耳机，音乐小了，楼下齐齐跺脚仍盖住通话。"
         ],
-        "boundary": "负外部性不等于生产者恶意、违规，也不等于任何邻里不便都是社会成本。关键是相关成本是否落在交易之外的第三方且未充分进入私人决策。外部成本难以由一张个人账单完整计量，协商、技术、规则、收费或场地调整都可能是部分回应。本故事中的院子、人物与课程均为虚构。",
-        "reflection": "为什么周宁三次共享办公室费用与课程有关，却不能简单说这36欧就等于晨课造成的全部社会成本？"
+        "boundary": "收据记录三次工位费，无法衡量全部噪声影响。调整可以减轻部分影响，也可能改变学费和报名，结果仍要继续看。",
+        "reflection": "免费活动堵了邻居的出入口，邻居另外花十五元停车，这张票据能说明什么？"
       },
       "references": [
         {
