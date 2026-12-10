@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.428";
+const appVersion = "0.1.429";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16066,9 +16066,30 @@ const storyMusicVideos = {
       en: "The reporter checks separately whether the heating main is working and whether residents’ homes have warmed up. The video applies the same method to a bus trip, distinguishing the wait at the stop from the time since leaving home.",
     },
   },
-  "0421-burden-of-proof": { id: "who-has-to-show", title: "Who Has to Show" },
-  "0542-sampling-bias": { id: "who-did-we-ask", title: "Who Did We Ask" },
-  "0111-formative-assessment": { id: "show-me-what-changed-draft-1", title: "Show Me What Changed (Draft 1)" },
+  "0421-burden-of-proof": {
+    id: "who-has-to-show",
+    title: "Who Has to Show",
+    context: {
+      zh: "故事里，店家要证明投影仪的裂口更可能是在借用期间出现的。MV 换成一只打碎的蓝碗。照片拍到了碎片，能说明是谁打碎的吗？",
+      en: "In the story, a rental shop has to show that a projector was more likely damaged during the rental. In the video, a broken blue bowl raises the same question about evidence. What can a photograph tell us about who caused the damage?",
+    },
+  },
+  "0542-sampling-bias": {
+    id: "who-did-we-ask",
+    title: "Who Did We Ask",
+    context: {
+      zh: "故事里，乐团补问了第一次投票没机会参加的晚排练组。MV 里的街坊想装长椅，发现群聊投票漏掉了一些住户。两个案例都在问，这些票能代表谁？",
+      en: "The orchestra’s initial vote missed the late rehearsal group. In the video, a neighborhood poll about a bench misses residents who aren’t in the group chat. Both cases ask whose views the results can represent.",
+    },
+  },
+  "0111-formative-assessment": {
+    id: "show-me-what-changed-draft-1",
+    title: "Show Me What Changed (Draft 1)",
+    context: {
+      zh: "故事里，小禾切开泥料试样，看清接缝哪里没贴实，再重接杯把。MV 里的学生用硬币测试纸桥，画出折痕、修改猜想再试。两次练习都用小测试的结果决定下一步。",
+      en: "In the story, cutting open a clay sample reveals a gap in the join and helps the learner reattach the cup handle. In the video, a student tests a paper bridge with coins, sketches what bends, and revises a prediction. In both cases, a small test guides the next attempt.",
+    },
+  },
 };
 
 function renderStoryMusicVideo(fable) {
@@ -25397,7 +25418,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.428").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.429").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

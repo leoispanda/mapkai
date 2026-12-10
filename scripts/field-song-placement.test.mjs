@@ -283,15 +283,16 @@ test('the four published music videos play on their exact story pages in both la
       assert.match(videos[0][0], /controls controlslist="nodownload" playsinline preload="none"/);
       assert.doesNotMatch(videos[0][0], /autoplay/);
       assert.ok(markup.includes(`href="/share/film/${filmId}?lang=${language}"`));
-      const sameStop = filmId === 'same-stop';
-      const label = language === 'zh'
-        ? (sameStop ? '同概念延伸' : '音乐影像')
-        : (sameStop ? 'The concept in another setting' : 'Music video');
+      const label = language === 'zh' ? '同概念延伸' : 'The concept in another setting';
       assert.ok(markup.includes(`${label} · ${video.title[language]}`));
-      if (sameStop) {
-        const context = markup.match(/<h2 id="storyMusicVideoTitle">[^<]+<\/h2>\s*<p>([^<]+)<\/p>/)?.[1];
-        assert.match(context ?? '', language === 'zh' ? /主管道.*站台等车.*从家出发/ : /heating main.*wait at the stop.*leaving home/);
-      }
+      const context = markup.match(/<h2 id="storyMusicVideoTitle">[^<]+<\/h2>\s*<p>([^<]+)<\/p>\s*<div class="mapkai-video-preview-player">/)?.[1];
+      const examples = {
+        'same-stop': [/主管道.*站台等车/, /heating main.*wait at the stop/],
+        'who-has-to-show': [/投影仪.*蓝碗.*照片/, /projector.*broken blue bowl.*photograph/],
+        'who-did-we-ask': [/晚排练组.*长椅.*群聊/, /late rehearsal group.*bench.*group chat/],
+        'show-me-what-changed-draft-1': [/泥料试样.*杯把.*纸桥/, /clay sample.*cup handle.*paper bridge/],
+      };
+      assert.match(context ?? '', examples[filmId][language === 'zh' ? 0 : 1], `${language}: ${story.id}`);
     }
   }
 });
