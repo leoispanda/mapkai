@@ -10,91 +10,91 @@
       "fieldTitleZh": "手工艺",
       "title": "The Third Pass at the Mixing Console",
       "titleZh": "推子旁的第三遍",
-      "summary": "Qiao is running a full spoken-word performance on her own for the first time. The channel sheet lets her connect the system correctly, hold baseline positions, and follow entry and exit cues, but she still compensates too late when the actor turns away from the microphone. Before hurrying to the main hall, He Wen uses demonstration, playback, changes of listening position, and another attempt to help her calibrate. During the full run, the actor changes speed and distance again, so she has to listen and judge afresh—and still leaves one half-beat-late moment marked with a triangle.",
-      "summaryZh": "小乔第一次独立守完整场朗读演出。通道表让她接对设备、守住基础位置和进出提示，但演员转离话筒时她总补得太晚；何闻在赶去主厅前用示范、回放、换位监听和再次操作帮她校准。正式联排里速度和距离又变了，她只能重新听和判断，仍留下一处晚半拍。",
+      "summary": "Jo has a mark for the fader position. When the actor speaks during a turn, she still has to hear when his voice actually begins to recede.",
+      "summaryZh": "小乔的表上写清了推子的位置。演员一边转身一边说话，她还是得听出声音什么时候真的退下去。",
       "storyParagraphs": [
-        "At 4:30 in the afternoon, soundchecks began at the same time in the theater's main hall and black-box space. The band in the main hall was waiting for senior sound engineer He Wen to run line checks, so the spoken-word performance in the black-box space had to be handled by assistant Qiao on her own. The full run was scheduled for 6:15, and it would be her first time managing an entire performance by herself. He Wen had printed the channel sheet, microphone numbers, baseline channel-fader positions, and all the entry and exit cues. Qiao could wire the system correctly and follow the sequence from the sheet, but whenever the lead actor moved while speaking and turned away from the microphone, she still tended to compensate only after the voice had already thinned out.",
-        "On the first pass, the actor said, “There is still wind outside the door,” while turning from front-facing toward stage left, and the first two words immediately lost body and level. In the next line, the actor moved closer to the microphone again and the voice suddenly became very close. Qiao watched the baseline mark beside channel 3, pushed the channel fader up, then had to pull it back quickly. He Wen checked his phone; the main hall was already calling for him. He only said, “Give me eight more minutes,” and sat down to Qiao’s right. The next time the actor began turning away, he raised channel 3 slightly within the available headroom, then brought it back down before the actor moved close again. In another section, when a sharp tone began to emerge from the stage monitor, he left the lead channel fader alone and instead turned the monitor speaker slightly off-axis.",
-        "Qiao operated the second pass. He Wen replayed the same sentence twice from the recording: once with Qiao waiting until the voice had already thinned before compensating, and once with his small adjustment beginning as the voice started to move off-axis. Qiao dragged the playback cursor back and pointed to the word “door.” “I’m always late here.” On the next pass, her hand was already resting on the channel fader as the actor inhaled, but she still waited until the head had turned before moving it. He Wen did not stop to turn the moment into a formula. He sent her to the middle of the audience to listen to the same section while he operated, and two minutes later they switched places again.",
-        "On the third pass, the actor delivered the line more slowly and turned through a smaller angle than in the previous two passes. Qiao saw the shoulder begin to move but did not raise the fader immediately. She waited until she actually heard the voice starting to recede behind the background music, then added a small amount; before the actor came close to the microphone again, she brought it back down. A little later, a slight sharpness returned from the stage monitor. After checking off that section’s cue on the channel sheet, she went to the stage edge and turned the monitor speaker a little farther away instead of trying to solve the problem with the lead channel fader. He Wen listened to the end of that section from the doorway, pointed at his watch, picked up his tool bag, and hurried to the main hall.",
-        "The full run began at 6:15. Qiao kept the printed channel sheet open on the left side of the console and continued checking off the remaining cues one by one. When the quiet turning line arrived, the actor first stepped back half a pace and then turned slowly to the side; the background music was also fuller than it had been in rehearsal. The shoulder had already begun to turn, but Qiao's hand remained at the baseline position. Only when she heard the voice genuinely beginning to fall behind the music did she add a modest amount, bringing it back down before the actor moved close again. Later, there was still one place where her judgment came half a beat late. She drew a small triangle beside it on the sheet to revisit the next day.",
-        "After the audience left, He Wen returned from the main hall. Qiao moved the recording to the corresponding moments from the third rehearsal pass and the full run, and first played him the place she had marked with the triangle. Together they added only one cue they could state clearly in words to the blank margin of the channel sheet; the rest they left for another attempt the next day. Qiao folded the sheet in half and put it in the console drawer. The two handwritten lines and the small triangle were still visible in the left margin; the channel faders on the right had been returned to zero."
+        "“There’s still wind outside.”",
+        "The first word went faint. Jo hurried to nudge the fader up. Before he finished the line, the actor turned back towards the microphone. “Outside” came through as though he’d said it right next to someone’s ear.",
+        "Her sheet told her which microphone to open for each scene. It even had a mark for the usual fader position. The full run was at six fifteen, and it would be her first time running the whole show alone at the desk. Frank was due to soundcheck a band next door. For now he was still sitting beside her.",
+        "Frank took the desk for the second pass and sent Jo to a seat halfway back. It was the same line and the same turn towards the wings. Jo heard the voice recede a little into the music and then hold steady. When the actor came back towards the microphone, the last word didn’t make her jump.",
+        "She went back to the desk. “Did you move the fader as soon as he turned?”",
+        "“You try it. I’ll listen from here.”",
+        "On the third pass the actor’s shoulder moved first. Jo already had her hand on the fader. This time the voice was still clear above the music, so she waited. As it began to recede she nudged it up. When the actor came nearer, she eased it back down.",
+        "Someone came from the other hall to get Frank. Jo said, “He turned that time too. I nearly copied what I did before.”",
+        "Frank pointed out the seat halfway back. “Next time we’ll listen to a different section from there.”",
+        "At six fifteen she opened the right microphone from the sheet. When the line came, the music was fuller than it had been in rehearsal. She heard the voice start to sink before the sentence was over and moved with it. In the next scene she was still half a beat late once. She drew a little triangle in the margin. When Frank got back, she wanted him to hear that bit first."
       ],
       "storyParagraphsZh": [
-        "下午四点半，剧场的主厅和黑匣子同时开始走台。主厅的乐队等着资深音响师何闻做线检，黑匣子里的朗读演出只能交给助理小乔独立值台。六点十五分就要联排，这是她第一次一个人守完整场。何闻把通道表、话筒编号、通道推子的基础位置和每段进出提示都打印好了，小乔照着表把设备接对，也能跟上段落，可主演一边走一边转离话筒时，她仍总在声音变薄之后才补推子。",
-        "第一遍里，主演说到“门外还有风”时从正面转向侧台，前两个字一下薄了；下一句又靠近话筒，声音立刻变得很近。小乔看着通道3旁的基础位置，先补高又急着收回。何闻看了眼手机，主厅已经催他过去。他只说“再给我八分钟”，坐到小乔右边；下一次演员开始转身时，他在还留有余量的范围内把通道3轻推一点，演员回近前又收回。另一段舞台返送刚冒出尖声，他没有动主演通道推子，只去把返送音箱的角度偏开一些。",
-        "第二遍由小乔操作。何闻把录音里两次同一句话来回放：一次是她等声音已经变薄才补，另一次是他在声音开始离开正面时提前补一点。小乔把播放头拉回去，指着“门”字说：“这里我总是补晚了。”下一遍演员一吸气，她的手已经放到通道推子上，却还是等头转开后才动。何闻没有再讲一套口诀，只让她去观众席中段听同一段，他自己操作；两分钟后两人换回位置。",
-        "第三遍里，主演把那句话说得更慢，而且转身幅度比前两遍小。小乔先看到肩膀动，却没有马上推；等她听见声音开始从背景音乐里退后，才轻补一点，演员回到近处时再收回。后一段返送又出现轻微尖声，她按通道表勾掉该段进出提示后，走到舞台边把返送音箱角度再偏开一点，没有用主演通道推子去压这个问题。何闻在门口听完这一段，指了指手表，拿起工具包赶去主厅。",
-        "六点十五分联排开始，小乔把通道表摊在控制台左侧，接下来的进出提示仍逐项勾掉。到那句低声转身时，主演这次先后退半步，再慢慢转向侧面，背景音乐也比排练时更满。肩膀已经开始转，小乔的手仍守在基础位置；直到声音真的开始被音乐吃掉，她才适度补上，演员重新靠近话筒前再收回。后面还有一处她判断晚了半拍，她在表边画了一个小三角，留给第二天重听。",
-        "散场后，何闻从主厅回来。小乔把录音拖到第三遍和正式联排的两个位置，先让他听自己标了三角的那一处。两人只把一条确实能说清的提示补到通道表空白处，其余留到第二天继续试。小乔把通道表对折放进控制台抽屉，手写的两行和那个小三角还留在左边；右侧几个通道推子已经归到零位。"
+        "“门外还有风。”",
+        "小乔一听见“门”字变轻，赶紧把声音推上去。台上的人说完半句，又转回话筒前。“风”字一下响得像是贴在观众耳边。",
+        "她的表上写着第几段开哪一支话筒，连推子平时停在哪儿都划了线。六点一刻联排，她第一次独自管全场。何闻本该去隔壁给乐队试音，这会儿还坐在她旁边听。",
+        "第二遍是何闻来推。他让小乔去坐观众席中间。还是“门外还有风”，还是那个人说着说着转向侧台。小乔听见声音从背景音乐里退了一点，就稳住了。演员走回来时，她也没被最后一个字吓到。",
+        "她回控制台问：“他刚转头你就推了吗？”",
+        "“你来一遍，我在这儿听。”",
+        "第三遍，演员先动了肩膀。小乔的手已经放在推子上。可这一回他话音还清清楚楚地盖在音乐上，她等了等。声音真的开始退下去，她才往上推一点。演员走近话筒，她又慢慢收了回来。",
+        "隔壁来人催何闻。他站起来，小乔说：“刚才他也转了。我差点照着上次动。”",
+        "何闻把观众席中间的椅子指给她看。“下回换一段，我们还去那儿听。”",
+        "六点一刻，她照表开对了话筒。到那句话时，背景音乐比练的时候更满。她没等句子说完就听见人声往后退，手也跟上了。下一段她还是晚了半拍，在表旁边画了个小三角。等何闻回来，她要先给他听这里。"
       ],
       "conceptName": "Tacit knowledge",
       "conceptNameZh": "默会知识",
       "explanationParagraphs": [
-        "Tacit knowledge refers to cases in which people can reliably recognize, judge, or do something without being able to express all the conditions supporting that performance as explicit rules. Polanyi summarized the problem with the idea that “we know more than we can tell.” Later work distinguishes different kinds of tacit knowledge and cautions against treating it as mysterious intuition or an unanalysable gift.",
-        "Tacit knowledge is not unteachable. Demonstration, joint activity, changes of listening position, immediate feedback, comparison of cases, and sustained participation can all help learners develop judgment over time. Explicit information remains important: in the story, the channel sheet continues to support wiring, baseline channel positions, and entry and exit cues, but it cannot by itself cover continuous changes in actor distance, turning speed, background music, and the live sound field."
+        "A sheet can tell you which microphone to use and where to start. Knowing when to nudge a fader means listening to the voice and the music as someone moves. Tacit knowledge is what you can recognise or do even when you can’t write down every condition behind your judgement. A demonstration, a change of seat and a chance to practise can help someone learn it."
       ],
       "explanationParagraphsZh": [
-        "默会知识指人能够稳定辨认、判断或完成某些事情，但并不能把支撑这些表现的全部条件完整说成规则。Polanyi 用“我们知道的多于我们能够说出的”概括这一问题；后来的研究进一步区分不同类型的默会知识，提醒我们不要把它理解成神秘直觉或不可分析的天赋。",
-        "默会知识也不是不可教。示范、共同操作、换位观察、即时反馈、比较案例和长期参与，都能帮助学习者逐渐形成判断。明文说明仍然重要：故事里的通道表从接线、基础通道位置到进出提示一直有用，只是它不能独自覆盖演员距离、转身速度、背景音乐和现场声场的连续变化。"
+        "表格能写下接哪支话筒、从哪里开始。什么时候该轻推一点，需要把演员的走动、人声和音乐放在一起听。默会知识指这种已经能辨认或做到、却难把全部判断写成规则的本领。示范、换位置听和当场练习，能帮人逐渐学会。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overallZh": "小乔并不是学会一条“看到肩膀就推”的新规则。何闻通过示范、回放、换位监听和再次操作，让她逐渐把动作趋势、实际声音和音乐关系放在一起判断；正式联排又改变速度与距离，迫使她重新使用这些线索。通道表始终有用，但一次联排仍没有让她完全掌握。",
-      "overall": "Qiao does not simply learn a new explicit rule—“when you see the shoulder turn, push the fader.” Through demonstration, playback, listening from another position, and another attempt, He Wen helps her begin combining movement trends, the sound she actually hears, and the relationship with the music. The full run changes speed and distance again, forcing her to judge anew. The channel sheet remains useful throughout, and one full run is not written as mastery.",
+      "overallZh": "知道推子从哪儿起步，和听懂这一次该什么时候动，是两种相互补充的本领。",
+      "overall": "Knowing where to start the fader and hearing when to move it are two skills that work together.",
       "moduleZh": {
-        "intro": "小乔缺的不是设备说明。通道表从接线到联排一直承担基础工作。真正的转折是她在何闻有限的八分钟里，通过示范、录音比较、观众席监听和再次操作，开始把演员动作趋势与实际听到的声音变化放在一起。正式联排又改变后退距离、转身速度和音乐关系，因此她不能靠“看到肩膀就推”这一条新规则完成任务。",
-        "diagramTitle": "难以完全写成规则的判断如何在参与中形成",
+        "intro": "小乔的表上写清了推子的位置。演员一边转身一边说话，她还是得听出声音什么时候真的退下去。",
+        "diagramTitle": "从按表操作到听得出什么时候该推",
         "diagramSteps": [
-          "明文表格先承担接线、基础位置与进出提示",
-          "真实表演暴露固定数字无法覆盖的连续变化",
-          "资深者用少量示范、回放和换位让关键差别可被跟随",
-          "学习者在变化后的同一段落中重新组合动作与声音线索",
-          "独立联排仍保留失误，判断在后续参与中继续形成"
+          "表上写得出起点",
+          "同一个句子，音量随走动变化",
+          "换到观众席听师傅做一遍",
+          "回到推子前按听到的变化判断",
+          "在新的条件下继续练"
         ],
         "diagramStepNotes": [
-          "通道表没有被淘汰：小乔始终依靠它完成接线、守住基础通道位置并逐项处理进出提示。",
-          "演员转离话筒时声音变薄，何闻的示范统一为适度补偿；演员回近前再收回，避免前后动作与声音结果矛盾。",
-          "返送出现尖声时处理的是舞台返送音箱角度，而不是随意压低主演通道推子，保持现场术语与问题来源一致。",
-          "正式联排里主演先后退、再慢转，音乐也更满；小乔必须听实际声压与音乐关系，不能只背住一个肩膀动作。",
-          "后面仍有一处晚半拍并被画上小三角，说明一次联排只是能力形成中的一个阶段。"
+          "小乔能照表开对话筒，也知道推子平时停在哪儿。",
+          "小乔等到声音变轻才补。演员回来时，她又被突然变响的声音吓到。",
+          "何闻操作，小乔从观众席听演员转身和走回来时声音怎么变。",
+          "第三遍她看见肩膀动，却等到人声开始退进音乐才轻推。",
+          "联排的音乐更满，小乔跟上了这句，下一段仍有一处晚半拍。她标出来打算回听。"
         ],
         "mapping": [
-          "完整通道表贯穿接线、基础位置和进出提示 → 明文知识持续有效，但不能独自覆盖全部现场变化。",
-          "何闻在转离话筒时轻补、回近前收回 → 资深者通过现场动作展示可调整的判断，而不是传授固定数值。",
-          "录音回放让小乔指出“门”字总补晚 → 她开始辨认结果差异，但还不能稳定提前操作。",
-          "第三遍转身幅度变小、正式联排又加入后退和更满的音乐 → 同一句话在不同条件下迫使她重新综合线索，排除简单背熟一句或单一视觉规则。",
-          "正式联排留下一个小三角待重听 → 能力有所变化，却没有被写成一次排练就完整掌握。"
+          "通道表 → 写得下来的起始位置和操作顺序。",
+          "演员转身时人声和音乐的变化 → 要在当下辨认的线索。"
         ],
-        "boundary": "默会知识不是神秘天赋，也不意味着专业人员永远无法解释自己的工作。许多内容可以通过更好的语言、测量、图示和程序变得明确；还有些判断会依赖身体技能、社会惯例和长期参与。本故事只展示一名助理开始学习现场混音判断，不能说明一次联排已经完成默会知识传递，也不否定标准、参数和书面说明的价值。",
-        "reflection": "如果小乔只是记住“看见肩膀转就把通道推子推高”，为什么正式联排里主演先后退、慢转且音乐更满时，她仍必须重新听再决定什么时候补？"
+        "boundary": "表格、示范和练习可以一起用。一次做对只说明学到了一部分，换了声场、演员或音乐，还得重新听。",
+        "reflection": "师傅和计时器都说面团差不多了。你会跟师傅一起比较哪两种手感？"
       },
       "module": {
-        "intro": "Qiao’s problem is not a lack of documentation. The channel sheet continues to handle essential work from setup through the full run. The turning point comes during He Wen’s limited eight minutes with her, when demonstration, recorded comparison, audience-position listening, and another operating attempt help her begin combining the actor’s movement trend with the sound she actually hears. The full run then changes the step-back distance, turning speed, and music level, so she cannot complete the task by memorizing a new rule such as “see shoulder movement, then push the fader.”",
-        "diagramTitle": "How judgment that cannot be fully written as rules develops through participation",
+        "intro": "Jo has a mark for the fader position. When the actor speaks during a turn, she still has to hear when his voice actually begins to recede.",
+        "diagramTitle": "From following a sheet to hearing when to move the fader",
         "diagramSteps": [
-          "Explicit documentation first supports wiring, baseline positions, and performance cues",
-          "The live performance exposes continuous changes that fixed numbers cannot cover",
-          "An experienced practitioner uses limited demonstration, playback, and changes of listening position to make critical differences followable",
-          "The learner recombines movement and sound cues when the same passage changes",
-          "The independent full run still contains an error, so judgment continues to develop through later participation"
+          "The sheet gives Jo a starting point",
+          "A moving actor changes the sound during a line",
+          "Listen from the audience during a demonstration",
+          "Return to the desk and judge by ear",
+          "Keep learning when the conditions change"
         ],
         "diagramStepNotes": [
-          "The channel sheet is never discarded: Qiao uses it throughout for setup, baseline channel-fader positions, and entry and exit cues.",
-          "When the actor turns away and the voice thins, He Wen’s demonstration consistently uses a modest compensation; he brings the fader back down before the actor comes close again, keeping the control action aligned with the acoustic result.",
-          "When the stage monitor begins to ring, the response is to adjust the monitor speaker angle rather than arbitrarily lowering the lead channel fader, keeping the technical terms and problem source consistent.",
-          "During the full run, the actor first steps back, then turns more slowly, while the music is fuller; Qiao has to listen to the actual voice level relative to the music instead of relying on one visual cue.",
-          "One later decision still comes half a beat late and is marked with a triangle, showing that a single full run is only one stage in the development of judgment."
+          "She opens the right microphone and knows the usual fader position.",
+          "Jo boosts the voice after it goes faint. It comes back too loudly when the actor returns.",
+          "Frank takes the desk and Jo listens from halfway back as the actor turns away and returns.",
+          "On the third pass she sees the shoulder move, but waits until the voice starts to recede into the music before nudging it up.",
+          "The music is fuller in the run. Jo catches the line, marks a late move in the next scene and plans to listen again."
         ],
         "mapping": [
-          "The complete channel sheet remains in use for setup, baseline positions, and cues → explicit knowledge continues to matter, but does not cover every live variation by itself.",
-          "He Wen adds a small amount as the actor turns away, then brings it back down before the actor comes close → an experienced practitioner demonstrates an adjustable judgment rather than a fixed number.",
-          "Playback lets Qiao identify that she is always late on the word “door” → she is beginning to discriminate the outcome difference, but cannot yet act early and reliably every time.",
-          "The third pass uses a smaller turn, while the full run adds a half-step backward and fuller music → the same line must be judged again under changed conditions, ruling out simple memorization of one sentence or one visual cue.",
-          "A triangle remains beside one late decision after the full run → some ability has changed, but the story does not present one rehearsal as complete mastery."
+          "Channel sheet → A starting position and sequence that can be written down.",
+          "The voice and music as the actor turns → Cues Jo has to recognise in the moment."
         ],
-        "boundary": "Tacit knowledge is not a mysterious gift, nor does it mean professionals can never explain what they do. Many aspects of practice can be made more explicit through better language, measurement, diagrams, and procedures; other judgments may continue to depend on embodied skill, social convention, and long participation. This story only shows an assistant beginning to learn live-mixing judgment. It does not imply that one full run completes the transfer of tacit knowledge, and it does not diminish the value of standards, parameters, or written instructions.",
-        "reflection": "If Qiao had simply memorized “when you see the shoulder turn, raise the channel fader,” why would the full run—with the actor stepping back first, turning more slowly, and the music becoming fuller—still require her to listen again before deciding when to compensate?"
+        "boundary": "Use instructions and examples alongside practice. Getting it right once is part of learning; a different room, performer or mix calls for listening again.",
+        "reflection": "The timer and the mentor both say the dough is nearly ready. What would you handle and compare with the mentor?"
       },
       "referencesZh": [
         {
@@ -152,91 +152,85 @@
       "fieldTitleZh": "手工艺",
       "title": "Three Fastenings on the Lampshade",
       "titleZh": "灯罩上的三道卡口",
-      "summary": "Before the book fair opens, Wen Yu has to install twelve reading lampshades by four. The hexagonal folds work in the paper model, but the specified flame-retardant 0.8 mm translucent polypropylene springs back and turns white at sharp folds. When the same sheet is wrapped around the prewired suspension cables, its ability to curve and overlap makes three tab-and-slot fastenings a workable structure.",
-      "summaryZh": "书展开幕前，闻予必须在四点前装好十二只阅读灯罩。纸模型的六角折面本来成立，但场地方已确认使用的阻燃级0.8毫米半透明聚丙烯片在锐折后会回弹、发白；同一片材绕过已接吊线时形成的卷曲和重叠，又让三组插接卡口成为可行结构。",
+      "summary": "The paper lampshade holds six sharp corners. The translucent sheet springs open until Tom curves an offcut around the side of the light.",
+      "summaryZh": "纸灯罩能折出六个角，半透明片一松手就弹开。老周拿边料绕到灯旁，两条边在他手里搭了起来。",
       "storyParagraphs": [
-        "The independent book fair opened at six on Saturday, and exhibition designer Wen Yu had to install twelve pendant lampshades in the reading area by four. Her finalized paper model formed a long hexagonal tube from six crisp folds around a low-heat LED strip. The venue-approved material was flame-retardant 0.8 mm translucent polypropylene, already cut into twelve flat patterns. She pressed the first sheet along the paper-model folds. When the clamps came off, several corners slowly opened; the shade distorted before it was hung.",
-        "She deepened the folds with a narrower straightedge. The second shade held briefly, but pale stress marks appeared. Installer Lao Zhou held it under a lit strip: the folds and four clear clips broke up the glowing surface. More urgently, all twelve suspension cables were wired and tested. A shell that could not open sideways would require disconnecting them. Wen Yu set the sample by the ladder, and neither added more clips.",
-        "Lao Zhou then tried fitting an offcut from the same batch around a cable. To bring it in from the side, he rolled the flat sheet loosely so its edges overlapped. The curve had no pale folds. The sheet sprang outward when released, but the overlap provided a joining point. Binder clips still made dark spots, so at the table Wen Yu cut three short tabs along one edge and matching slots along the other, allowing each tab to pass through and catch against the surface.",
-        "The first full-size shade closed its overlap with three fastenings: top, middle, and bottom. It could open, wrap around the prewired cable and LED strip, then fasten without disconnecting anything. The top tab sat too near the edge, however, so the rim flared; the doubled seam also looked darker. Wen Yu moved the tab down one centimeter and reduced the overlap. Lao Zhou turned the seam toward the wall, then released and refastened it from below to confirm that later LED replacement would need no tools.",
-        "At 1:30 they began the remaining eleven. Wen Yu cut the tab-and-slot sets and checked the edges; Lao Zhou wrapped, fastened, aligned, and turned each darker seam toward the wall. They kept the same material and abandoned the six sharp folds. The three connections controlled the overlap and curve, though every shade still needed aligning on site. Unfastened, a sheet lay flat again; closed, it held its curve.",
-        "At 3:48, the final shade closed with its third fastening. Lao Zhou removed the ladder. Wen Yu put the first white-marked hexagonal sample in the toolbox and stacked an unfastened sheet from the same batch with the leftovers. When the work lights went off, all twelve curved shades came on; from the aisle, each kept its slightly darker overlap on the wall side."
+        "The paper lampshade stood up on the table with six crisp corners. When June tried the translucent sheet they’d be using for the finished shades, the first corner began to spring open as soon as she let go.",
+        "She pressed the folds deeper on the second one. Tom held it up under a light in the book fair’s reading area. Six chalk-white creases appeared across the glowing surface. The clips holding the shade together cast dark spots.",
+        "“Hold off on making twelve of these,” Tom said. He took the shade over to a light. “How am I supposed to get this round from the side?”",
+        "The shade had to close around a light that was already hanging. June had always lifted the paper model straight off the table. She’d never tried putting it round a light in place.",
+        "Tom picked up an offcut from the same sheet stock. He curved it into a loose tube and held it up at the side of the light. The edges overlapped in his hands. June looked along the curve. There wasn’t a white crease on it. Tom let go and the sheet opened out again.",
+        "June cut three small tabs along one edge and three slots along the other. The tabs slipped into the slots where the edges overlapped, so the sheet could wrap around the light from the side and close there. On the first full-size shade, a corner flared at the top and the overlap showed up as a darker strip. She moved the top fastening a little farther from the edge. Tom turned the seam towards the wall. They opened the shade and put it back again to make sure they could still reach the fastenings when it had to come off.",
+        "With all twelve shades in place, June went to the aisle to see what readers would see as they came in. The one at the end still showed a dark edge. While the lights were off, she asked Tom to turn it a little farther towards the wall. When the lights came on, the first reader took the seat at the end."
       ],
       "storyParagraphsZh": [
-        "星期六傍晚六点，独立书展就要开幕，展陈设计师闻予必须在四点前装好阅读区的十二只吊灯罩。纸模型已经定稿：六道利落折线围成细长六角筒，套在低热LED灯条外面。正式材料是场地方已确认可用于这组灯具的阻燃级0.8毫米半透明聚丙烯片，十二张已经按展开尺寸裁好。闻予照纸样压出第一只，夹具一松，几个折角便慢慢张开；灯罩还没挂上，轮廓已经歪了。",
-        "她把折线压深，又换窄尺逐段压折。第二只暂时立住，折角却出现发白的压痕。安装师傅老周把它举到亮着的灯条下面，发白的折线和四枚临时透明夹都在亮起的罩面上形成明显的深浅痕迹。他更在意另一件事：十二根吊线已经接好，灯条也完成测试，硬壳如果不能从侧面打开，就得拆掉接线再套进去。闻予把这只样品放到梯子边，两人没有继续往折角上加夹子。",
-        "老周拆下样品后，拿一块同批边料比着吊线试装。为了从侧面绕过去，他先把平片卷成松筒，两边在手里自然重叠。闻予接过来，发现弧面没有白色折痕，松手时虽会回弹，重叠的两层却给出了可以连接的位置。她先用长尾夹固定重叠边试挂，夹子仍留下深色点；回到桌面后，她把重叠边做成三组短舌与对应横槽，让一侧短舌穿过另一侧槽口后回扣在片面上。",
-        "第一只全尺寸弧形灯罩用上中下三组卡口合住重叠边。它可以先张开，从侧面绕过吊线和灯条，再逐个插合；老周不用拆接线。但最上方卡口离边缘太近，上口会外翻，双层重叠处在灯下也明显更深。闻予把上卡口下移一厘米，并稍微放宽重叠量；老周把整条接缝转到靠墙一侧，再从下方徒手解开、重新扣合一次，确认日后更换灯条时不需要工具。",
-        "下午一点半，两人开始做余下十一只。闻予用同一模板开三组舌槽并检查片材边缘，老周逐只从侧面绕过已接好的吊线、插合、挂正，再把深色重叠边转到靠墙方向。两人没有再压六道锐折，也没有换材料。三组卡口同时控制重叠位置和弧面开口，但每只仍需现场转正；聚丙烯片拆开后可以重新摊平，插合后则保持成弧。",
-        "三点四十八分，最后一只灯罩扣上第三道卡口。老周收走梯子，闻予把最初那只带白色折痕的六角样放进工具箱，又把一片尚未插合的同批平片叠回余料。工作灯关掉后，十二只弧形灯罩同时亮起；从走道看过去，靠墙的一侧都藏着一条颜色稍深的重叠边。"
+        "纸做的灯罩放在桌上，六个角都站得住。换成正式的半透明片，闻予刚松手，第一个角就慢慢弹开了。",
+        "她把第二只压得更深。老周拎起来，在书展阅读区的灯下照了照。罩面亮起来，六道折痕白得像拿粉笔划过。他手里的夹子还投下几个暗点。",
+        "“先别给我做十二个。”老周举着它绕到灯旁，“这一整圈，要怎么从侧面装上去？”",
+        "罩子得在现成的灯外面合拢。灯具和吊线都已经装好了。闻予那只纸模型是从桌上往上提的，她从没拿它绕过一盏已经挂起来的灯。",
+        "老周拿了块同批边料，双手弯出个松筒，比了比灯旁的开口。两边在他手里搭上一截。闻予低头看那片弯出来的面，一道白痕都没有。老周一松手，它又摊开了。",
+        "闻予在一边剪出三个小舌片，另一边留三道槽。两边一搭，三个舌片就能扣进去。罩子可以从侧面围上再合拢。第一只挂起来时，上口翘出一小角，靠近卡口的那条重叠边也暗一点。她把上面那道卡口挪开一些，老周把接缝转向墙面。两人再解开、装回，看看日后拆罩时手够不够得着。",
+        "十二只罩子都挂起来了。开灯前，闻予站到走道上，从读者进来的方向看了一眼。最靠外那只还露着一道深边。她请老周趁灯还关着，把它再往墙那边转一点。灯亮起来，第一位读者挑了最外面的椅子坐下。"
       ],
       "conceptName": "Material affordance",
       "conceptNameZh": "材料可供性",
       "explanationParagraphs": [
-        "Material affordance can be understood as the way a material, in relation to a particular purpose, tool, technique, loading condition, environment, and user, makes some actions possible while resisting others. Gibson’s concept of affordance emphasizes that action possibilities arise in the relation between an actor and an environment; when applied to design and making, a material is not a fixed list of functions detached from context.",
-        "This story focuses on one relationship: the same batch of flame-retardant 0.8 mm translucent polypropylene springs back and develops white stress marks when used in a sharply folded hexagonal structure, yet can form a removable curved surface when used with side installation, continuous bending, overlap, and three tab-and-slot connections. Wen Yu and Lao Zhou still actively decide fastening positions, overlap, seam direction, and how the shade should be removed; the material does not decide the final form for them."
+        "The venue had approved this sheet material for these lights. Sharp folds sprang back and turned white, while a broad bend gave June a smooth curve. The curve and a seam that could open worked for a shade that had to go on from the side. What you can do with a material depends on how you handle it, what you use to shape it and what you need it to do. June and Tom still had to decide where the seam should go and check whether they could reach it."
       ],
       "explanationParagraphsZh": [
-        "材料可供性可以理解为：某种材料在特定目的、工具、技法、受力方式、环境和使用者关系中，为行动提供一些可能，同时对另一些做法形成阻力。Gibson 的 affordance 概念强调行动可能性与行动者—环境关系有关；应用到设计与制作时，材料也不是一张脱离情境的固定功能清单。",
-        "这篇故事只聚焦一条关系：同一批阻燃级0.8毫米半透明聚丙烯片，在锐折六角结构中会出现回弹和白痕；在侧向安装、连续弯曲、重叠和三组舌槽插接的条件下，则能形成可拆卸弧面。闻予和老周仍主动决定卡口位置、重叠量、接缝方向和拆装方式，材料没有替他们决定最终形式。"
+        "同一批经场地方确认可用于这组灯具的片材，压成尖角会回弹、发白，缓缓弯起来却能形成光滑的弧面。想做可侧装的灯罩，弧面和能打开的接缝正好有用。材料能支持什么做法，要连同受力方式、工具和用途一起看。接缝放哪里、能不能伸手拆开，还得由做的人试。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overallZh": "材料不是一张固定功能表，也不会主动告诉设计师该怎么做。同一批已确认用于展场的聚丙烯片，在锐折时暴露回弹和白痕，在卷曲、重叠、舌槽插接与侧向安装中又提供另一组可能。最终形式来自材料行为、安装条件和人的选择共同作用。",
-      "overall": "A material is not a fixed list of functions, and it does not tell a designer what to do. The same approved polypropylene sheet resists sharp folding through spring-back and white stress marks, yet offers different possibilities when it is curved, overlapped, slotted, and installed from the side. The final form emerges from material behavior, installation conditions, and human choices together.",
+      "overallZh": "尖角让片材弹开、发白。宽一点的弧面和可以解开的接缝，却适合从侧面围上那盏灯。",
+      "overall": "Sharp corners spring open and whiten. A broad curve and a seam that opens suit a shade fitted from the side.",
       "moduleZh": {
-        "intro": "纸模型在纸上成立，因此故事没有把问题写成“设计师根本不会做灯罩”；正式片材也并非简单选错，因为同一批材料最终仍用于十二只灯罩。变化来自同一0.8毫米聚丙烯在不同操作关系中的表现：锐折产生回弹和白痕，连续弯曲与重叠提供连接位置，三组舌槽卡口又把这种弧面变成可安装、可拆开的结构。",
-        "diagramTitle": "材料可供性如何在具体制作与安装关系中出现",
+        "intro": "纸灯罩能折出六个角，半透明片一松手就弹开。老周拿边料绕到灯旁，两条边在他手里搭了起来。",
+        "diagramTitle": "同一张片材怎样从锐角改成可拆的弧面",
         "diagramSteps": [
-          "既有纸样把锐折操作带入正式材料",
-          "指定片材在当前厚度与锐折受力下显出回弹和白痕",
-          "现场安装动作让连续弯曲与重叠成为新的可操作关系",
-          "制作者用三组插接卡口调节重叠、弧度和拆装",
-          "最终形式由材料行为、安装条件与人的选择共同稳定"
+          "纸样成立，换片材后尖角弹开",
+          "再压深，白痕在灯下显出来",
+          "试着弯成松筒，找到重叠边",
+          "靠三组舌片和槽扣住弧面",
+          "检查接缝和日后拆装"
         ],
         "diagramStepNotes": [
-          "纸模型的六角折面本身可以成立，说明最初形式不是无意义错误；问题只在换成正式0.8毫米聚丙烯并采用同样锐折操作后显现。",
-          "正式片材是场地方已确认用于低热LED装置的阻燃级材料，故事没有靠临时换料解决问题。",
-          "老周为了绕过已经接好的吊线和灯条而把同批边料卷起，连续弯曲和重叠由真实安装任务暴露，而不是作者凭空递出答案。",
-          "三组短舌—横槽卡口利用了片材可弯、可开槽和回弹后的重叠关系；卡口技巧本身只有与这张片材、厚度和安装方式结合才成为当前方案。",
-          "上卡口、重叠量和接缝方向仍需两人主动调整，说明材料提供可能与阻力，但不发号施令。"
+          "六角纸样能站住。用正式半透明片做，松手后折角慢慢张开。",
+          "临时夹子也投下暗点。原来的整圈结构还难以从侧面装上。",
+          "老周用同批边料试装。弧面没留下白痕，两边可以搭在一起。",
+          "闻予让片材先从侧面围上，再把三个舌片分别扣进槽里。",
+          "上口翘就挪开上卡口，暗边转向墙。两人解开再装一次，确认手够得着。"
         ],
         "mapping": [
-          "纸模型六道锐折能保持形状 → 同一几何在另一材料中原本是可行的制作关系。",
-          "0.8毫米聚丙烯锐折后回弹并发白 → 正式材料、厚度与锐折操作之间出现具体阻力。",
-          "同批边料为绕过吊线而卷曲重叠 → 安装条件暴露连续弯曲和重叠的另一种行动可能。",
-          "上中下三组短舌与横槽 → 普通连接技巧与该片材的弯曲、开槽和回弹特性结合，形成当前可拆结构。",
-          "深色重叠边统一转向墙侧 → 材料表现没有被消除，而是通过观看方向与安装选择被组织。"
+          "锐折后的弹开和白痕 → 这批片材的限制。",
+          "弧面、搭边和卡口 → 在侧向安装条件下能用的机会。"
         ],
-        "boundary": "材料可供性不等于材料具有意志，也不等于某种材料性质自动命令设计师采用唯一形式。行动可能性总与目的、工具、技能、尺度、受力、环境和使用者相关。同样的聚丙烯在不同厚度、温度、连接方式或任务中可能产生不同结果；故事只说明这一灯罩项目中，同一指定片材如何在锐折和弯曲插接两种关系里表现不同，不能据此给材料列出普遍功能清单。",
-        "reflection": "如果成功只来自一种普通卡扣技巧，为什么同样的卡口位置还必须随着这张0.8毫米片材的弧度、重叠量和上口回弹继续调整？"
+        "boundary": "可弯、可插接是这批片材在这个造型里的表现。片材、灯具和安装条件换了，都要重新核对匹配与拆装。",
+        "reflection": "同一种片材能弯成包身，提带的开孔却裂了。你会分开验证哪些受力情况？"
       },
       "module": {
-        "intro": "The paper model works as a paper model, so the story does not treat the initial design as meaningless. Nor is the material simply the wrong choice, because the same batch is ultimately used for all twelve shades. The change comes from how the same 0.8 mm polypropylene behaves in different working relationships: sharp folds create spring-back and whitening, continuous curvature and overlap create a place to connect, and three tab-and-slot fastenings turn that curved surface into a removable installation.",
-        "diagramTitle": "How material affordance emerges in a specific making and installation relationship",
+        "intro": "The paper lampshade holds six sharp corners. The translucent sheet springs open until Tom curves an offcut around the side of the light.",
+        "diagramTitle": "How the same sheet becomes a removable curve",
         "diagramSteps": [
-          "An existing paper pattern brings a sharp-folding method into the final material",
-          "The specified sheet shows spring-back and whitening under the current thickness and folding load",
-          "The installation task reveals continuous bending and overlap as a different workable relationship",
-          "The makers use three tab-and-slot fastenings to adjust overlap, curvature, and removal",
-          "The final form stabilizes through material behavior, installation conditions, and human choice"
+          "The paper model holds, but the sheet springs open",
+          "Deeper folds leave white marks under the light",
+          "Try a loose curve and notice the overlap",
+          "Hold the curve with three tabs and slots",
+          "Check the seam and future access"
         ],
         "diagramStepNotes": [
-          "The six-sided paper model holds its form, showing that the original geometry is not simply a pointless mistake; the problem appears only when the same sharp-folding method is transferred to the final 0.8 mm polypropylene.",
-          "The final sheet is flame-retardant material already approved by the venue for the low-heat LED installation, so the story does not solve the problem by changing materials at the last minute.",
-          "Lao Zhou rolls the offcut only because he needs to get it around the already wired suspension cable and LED strip; continuous curvature and overlap therefore emerge from the real installation task rather than from an authorial shortcut.",
-          "The three short tabs and matching slots use the sheet’s ability to bend, be slotted, and spring against an overlap. The fastening technique only works here in combination with this material, thickness, and installation arrangement.",
-          "The upper fastening, overlap amount, and seam direction still have to be adjusted by Wen Yu and Lao Zhou, showing that the material offers possibilities and resistance but does not issue commands."
+          "The six paper corners stand up. In the translucent stock, the folded corners begin to open when June lets go.",
+          "The clips cast dark spots too. A closed shell is also hard to put around the light from the side.",
+          "Tom tries an offcut from the same stock. The curve has no white creases, and the edges overlap.",
+          "The sheet wraps around the light from the side. Three tabs then hold the overlapping edges.",
+          "Moving the top fastening helps with the flare. Tom turns the darker seam towards the wall, and they make sure they can open it again."
         ],
         "mapping": [
-          "The six sharp folds hold in the paper model → the same geometry is workable in another material relationship.",
-          "The 0.8 mm polypropylene springs back and turns white at sharp folds → a concrete resistance appears between this final material, its thickness, and the folding operation.",
-          "The same-batch offcut is rolled and overlapped to get around a suspension cable → the installation condition reveals another action possibility through continuous curvature and overlap.",
-          "Three top-middle-bottom tab-and-slot fastenings → an ordinary joining technique combines with the sheet’s bending, slotting, and spring-back behavior to create the removable structure used here.",
-          "The darker overlap is consistently turned toward the wall → the material effect is not eliminated; it is organized through viewing direction and installation choice."
+          "Springback and whitening at sharp folds → Limits of this sheet stock.",
+          "Curve, overlap and tabs → A possibility made useful by the need for side access."
         ],
-        "boundary": "Material affordance does not mean that a material has intentions, or that one property automatically dictates one correct form. Action possibilities always depend on purpose, tools, skill, scale, loading, environment, and user. The same polypropylene could behave differently at another thickness, temperature, connection method, or task. This story only shows how one specified sheet behaves differently in sharp-folding and curved tab-and-slot relationships within this lampshade project; it does not provide a universal function list for the material.",
-        "reflection": "If the success came only from an ordinary fastening trick, why did the fastening positions still have to change with the curvature, overlap, and spring-back of this particular 0.8 mm sheet?"
+        "boundary": "The sheet could bend and close with tabs in this particular setup. A different sheet, fitting or way of mounting it needs a fresh check for fit and access.",
+        "reflection": "A sheet bends into a bag easily but cracks at the strap hole. What would you test separately about the forces on it?"
       },
       "referencesZh": [
         {
@@ -294,91 +288,89 @@
       "fieldTitleZh": "手工艺",
       "title": "The Book That Would Not Stay Open",
       "titleZh": "摊开以后还会合上的书",
-      "summary": "A weekend urban-sketching class is full, and Ye Xin has to deliver eighteen sketchbooks by six on Friday. The first blue-cover prototype genuinely meets the usual flat-opening requirement on a table, but new issues emerge in sequence through lap drawing, wet media, repeated front-and-back page turning, and a full class. The first gray-cover production book counts as one of the eighteen; feedback from weekend use becomes evidence only for the next batch.",
-      "summaryZh": "周末写生课已经满员，叶欣周五六点前必须交出十八本速写本。第一本蓝封样书在常规桌面检查里确实能平摊，却在膝上绘画、湿画和反复翻页中依次暴露新的使用问题；第一本正式灰封书验证结构后计入十八本，周末回流的使用痕迹只成为下一批继续观察的依据。",
+      "summary": "A blue sample book lies flat on the workbench. On Ruth’s lap it needs her thumb to hold it down, leaving a grey smear.",
+      "summaryZh": "蓝封样书在桌上摊得开，到了长椅上却咬住了林栎的拇指，右下角还留下一块铅笔灰。",
       "storyParagraphs": [
-        "By six on Friday, bookbinder Ye Xin had to deliver eighteen A5 sketchbooks for a full weekend urban-sketching class. Materials for eighteen books and two prototypes had been cut, folded, and collated on Wednesday, and her assistant had punched the sewing holes. Instructor Lin Li wanted students on benches to draw without holding a page down. On Thursday morning, Ye Xin made a blue prototype: four sections sewn into a cloth spine, with working joints beside the hard covers. On the bench it opened flat to 180 degrees, with no step at the center fold.",
-        "That morning Lin Li sketched with it at a street corner for forty minutes. The drawing crossed both pages, but a graphite smudge at lower left showed where her thumb had held the right page down on her lap. By the window she repeated the posture; the rigid covers soon pulled the text block inward. Ye Xin paused casing-in the eighteen production books.",
-        "The adjustable prototype's cover liners were only spot-adhered. Thursday afternoon, Ye Xin lifted them, widened the working gap beside the spine, narrowed the glued strip, and pressed the book again. Lin Li used it outside for an hour and washed watercolor across the center spread. It stayed open on her lap. Once dry, however, the first two leaves curled outward after repeated turns toward the covers. Ye Xin clipped a paper marker to each curling edge.",
-        "Friday morning, guided by those creases, Ye Xin moved the sewing positions of the first and last sections inward and added a thin paper guard inside each cover. She made the first gray production book, which counted among the eighteen. Lin Li turned it front, middle, and back and drew on her lap for ten minutes; the curling did not immediately return. At noon, Ye Xin and her assistant began the remaining seventeen, dividing sewing, casing-in, pressing, and checks among three batches.",
-        "At 5:20, the last batch came from the press boards. All eighteen books stayed flat in their boxes, with a night to dry before class. After the weekend, Lin Li returned one used copy. It bore graphite and café-table rings and still opened flat, but one sewing area near the middle was slightly looser than on a new book. Ye Xin did not rework the whole batch. She circled that thread specification on the next materials sheet and wrote, ‘Check again after three more classes.’",
-        "Before closing Monday, Ye Xin pressed the used gray book flat and boxed it with the original blue prototype that had closed on the lap. Three labels marked the lid: Thursday, Friday, weekend. On the counter, pencil dots already marked the sewing positions to move on an unbound section for the next batch."
+        "“What made this grey patch?”",
+        "Eva opened the blue sample book. Ruth’s pencil sketch ran across both pages. It showed the shoe shop on the corner, except for a dark smudge on the bottom right that looked as though someone had spent ages trying to rub it out.",
+        "“That’s where I had to hold it down.” Ruth put the book on her knees and lifted her thumb. The hard covers pulled the pages in towards the middle. “It’s fine on a table. Put it on your lap on a bench and it does this.”",
+        "Eighteen people had signed up for the weekend sketching class. The paper for eighteen books was folded and punched, ready to go into the covers. Eva felt the stack with one hand and stopped the binding there.",
+        "She peeled back the lining she’d only tacked down on the sample and left more room for the boards to move where they met the cloth spine. That afternoon Ruth went back to draw the same shoe shop. This time she could hold her pencil in one hand and the paint box in the other. When she came back and turned to the front of the book, two page corners curled out.",
+        "“My thumb got the afternoon off,” she said. “Only now these keep catching.”",
+        "Eva left the blue book open beside her and used the production materials for the first grey one. Where the pages had curled, she moved the stitching on the first and last groups of pages and added a narrow strip of protective paper. Ruth put the book on her knees by the window. She flipped to the front, then opened it in the middle and drew a few lines. The book stayed open and the two edges stayed down. Only then did Eva bind the other seventeen.",
+        "On Monday Ruth brought back a grey book that had been through the class. A cup had left a ring on its cover. The book still lay open. Eva turned to the middle and spotted one stitch that had more play in it than a new one.",
+        "She found the blue book under the counter and set it down beside the grey one. Two page corners still stuck up in the blue book. The grey one had a loose stitch. She slipped a piece of paper in at the loose spot so she could find it again after the next class."
       ],
       "storyParagraphsZh": [
-        "周五傍晚六点前，装订师叶欣得交出十八本A5速写本，周末城市写生课已经满员。纸帖、封板和布脊材料早在周三就按十八本正式册和两本样作裁好、折配完毕，助手也已经打好缝孔。老师林栎最担心的是学生坐在长椅上画时还得腾一只手压书。周四上午，叶欣先做了一本蓝封样书：四帖纸缝进布脊，硬封面留出活动关节。放在工作台上，它能平平摊开，铅笔横过中缝也没有明显台阶。",
-        "周四上午，林栎把蓝封样书带到街角画了四十分钟。回来时，门面速写跨过两页，左下角却多了一块拇指蹭出的铅笔灰——她在膝上画时一直按着右页。叶欣让她坐到窗边照原来的姿势再摊一次，硬封面很快把两边纸帖往中间带。叶欣把十八本正式册的合壳步骤先停住。",
-        "蓝封样书本来就是可调整样作，封面内衬只做了临时点粘。周四下午，叶欣把内衬掀开，放宽封板与布脊之间的活动缝，收窄脊边胶带的粘接宽度，再重新压合样书。林栎带它出去一小时，特意把一层淡水彩铺过中缝。这次书在膝上能保持展开；水彩干后，她们又发现最前两页在反复翻到封面附近时开始向外翘。叶欣在外翘的两页边缘各夹了一张纸签。",
-        "周五上午，叶欣根据蓝封书前页的折痕，把正式结构的前后两帖缝线稍向内移，并在封面内侧加一条薄纸护片。她先用已经准备好的正式材料装出第一本灰封书；这一本就计入十八本。林栎在工作室连续翻到最前、摊到中间、再翻到最后，又在窗边膝上画了十分钟，没有马上出现蓝封书的外翘。中午，两人才开始其余十七本：助手负责穿线和递料，叶欣负责合壳、压书和抽查，成册分三批进入压板。",
-        "下午五点二十分，最后一批从压板下取出，十八本灰封书全部完成，随后继续平放在盒中，到第二天课程开始前还有一夜干燥时间。周末课程结束后，林栎带回课堂里实际使用的一本：封面有铅笔灰，几页带着咖啡馆桌面的圆印，书脊仍能摊开；但靠近中间一处缝线比新书松了一点。叶欣没有据此返工已经交付的整批，只在下一批材料单上圈出那段线的规格，并写下“再看三次课程后”。",
-        "星期一关店前，叶欣把周末用过的灰封书压平，和最初会在膝上合回去的蓝封样书放进同一个纸盒。盒盖上贴着三张日期标签：周四、周五、周末。柜台上剩下一本未装订的纸帖，最外层已经用铅笔点出下一批准备移动的缝线位置。"
+        "“这儿怎么灰了一块？”",
+        "叶欣翻开蓝色样书。林栎的铅笔画跨了两页，是街角一家鞋店。只有右页下角黑乎乎的，像有谁擦了半天没擦干净。",
+        "“我按着它画的。”林栎把本子放到膝上，拇指一抬，两边的硬封面就把纸往中间带。“桌上好好的，坐到长椅上就这样。”",
+        "周末的写生课有十八个人。十八本书的纸都折好、打了孔，就等装进封面。叶欣摸了摸那摞纸，先把合封面的活停下来。",
+        "她掀开样书里临时粘住的衬纸，给硬封面和布脊之间多留一点活动的地方。林栎下午特意去画同一家鞋店。这回她能一手拿笔、一手拿水彩盒，中间没再按过书页。回来翻到最前面时，两张纸角却往外翘了起来。",
+        "“这回拇指闲着了。”她指着翘起来的地方，“就是这儿老勾住。”",
+        "叶欣把蓝封书摊在旁边，用正式材料做了第一本灰封书。她在容易翻翘的位置改了前后纸帖的缝线，加了一条薄护纸。林栎坐到窗边，把书搁在膝上，翻最前面，再翻到中间画了几笔。书摊得住，那两处纸边也没立起来。叶欣这才接着装剩下十七本。",
+        "周一，林栎带回来一本上过课的灰封书。封面有杯底压出来的圆印。掀开来，书还是能摊平。叶欣翻到中间，看见有一处线比新书松了一点。",
+        "她从柜台底下找出那本蓝封书，跟灰封书并排放下。蓝封书的两张纸角还翘着，灰封书已经翻松了一根线。她把松的地方夹了张纸，留着下次上课后再看。"
       ],
       "conceptName": "Iterative craftsmanship",
       "conceptNameZh": "迭代式工艺",
       "explanationParagraphs": [
-        "Iterative craftsmanship treats making not as a one-time execution of a complete idea, but as a traceable cycle among making, real testing, observation, and revision. Schön’s idea of reflection-in-action concerns how professionals reinterpret a problem and adjust their work in response to feedback during action; the Design Council’s innovation framework likewise emphasizes repeated testing, learning, and refinement.",
-        "Iteration is not blind trial and error or simply “keep trying until it works.” Each revision should be connected to specific information from previous use, and longer-term use can still reinterpret a short-term success. Changing one factor at a time can sometimes help diagnosis, but it is not an absolute rule for all crafts; in practice, binding structures may involve interacting choices in joints, adhesive area, sewing position, materials, and production rhythm."
+        "The table test showed the book could lie flat. Drawing with it on a lap exposed a pull from the hard covers. A second sketch revealed the curling pages. Each revision answers something that happened in the previous use. A short test can tell you enough to carry on. Several classes will tell you more about what lasts."
       ],
       "explanationParagraphsZh": [
-        "迭代式工艺强调制作不是一次把想法完整执行出来，而是在制作、真实测试、观察和修订之间形成可追踪的循环。Schön 的 reflection-in-action 关注专业人员如何在行动中回应情境反馈；Design Council 的创新框架也强调通过反复测试、学习与改进推进方案。",
-        "这种迭代不等于盲目试错或单纯“坚持就会成功”。每轮修改需要与前一轮使用中出现的具体信息有关，而且阶段性成功仍可能被更长时间的使用重新解释。一次只改一个因素有时有助于判断，但不是所有工艺都必须遵守的绝对法则；实际制作还会受到工序耦合、批量节奏和材料条件影响。"
+        "桌面试出了书能平放，膝上画画又试出了硬封面的拉扯。改过后再画一次，才看见纸角翘起来。每轮都看上一次具体发生了什么，再决定改哪里。短时间摊得住，可以支持往下做。用过几堂课还会怎样，需要继续观察。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overallZh": "叶欣一开始的手艺并没有“明显失败”——蓝封样书通过了常规桌面平摊。新的问题只在膝上绘画、湿画、反复翻页和完整课程中逐步出现，每次观察都改变下一版的结构或材料选择。周末的一处松线只打开下一批观察，不被夸大成普遍结论。",
-      "overall": "Ye Xin’s first work is not obviously poor craftsmanship—the blue prototype genuinely passes the ordinary tabletop flat-opening check. New problems emerge only as the book enters lap drawing, wet media, repeated page turning, and a full class. Each observation changes a specific structural or material choice, while the one loose sewing area seen after the weekend becomes a reason to keep watching the next batch rather than a universal conclusion.",
+      "overallZh": "膝上的拇指灰让叶欣改了样书，翘起的页角和课后松掉的一针又给了她新的检验。",
+      "overall": "A thumb smudge tells Eva what to change first. Curling corners and a loose stitch give her the next things to check.",
       "moduleZh": {
-        "intro": "故事的核心不是出厂质检，也不是最初做工差。蓝封样书已经达到常规桌面平摊要求，但林栎把它带进膝上写生、湿画和前后页反复翻动后，新的使用条件逐步改变下一步选择。灰封正式样书验证后才进入批量；周末整场课程的反馈又只修改下一批判断，不倒推整批失败。",
-        "diagramTitle": "制作—真实使用—观察—修订如何形成可追踪循环",
+        "intro": "蓝封样书在桌上摊得开，到了长椅上却咬住了林栎的拇指，右下角还留下一块铅笔灰。",
+        "diagramTitle": "从膝上的拇指印改到下一批",
         "diagramSteps": [
-          "先做出在常规条件下可工作的版本",
-          "把同一工作物带入更真实的使用场景",
-          "将具体痕迹和使用困难转成下一版结构修改",
-          "用正式样书再验证后进入小批量制作",
-          "让更长期使用只在有证据处重新打开下一批判断"
+          "在桌上好用的书到了膝上会合回去",
+          "改封面活动空间，再去画一次",
+          "针对翘页改缝线并加护纸",
+          "短试通过后再做余下十七本",
+          "经过课堂使用，再记一处新变化"
         ],
         "diagramStepNotes": [
-          "蓝封样书在工作台上确实能平摊，说明叶欣不是因为基本装订失误才开始修改。",
-          "膝上合回、湿画后前页外翘和完整课程后的线位松动，是逐步进入的真实使用条件，而不是重复同一种测试。",
-          "活动缝、粘接宽度、缝线位置、护片和下一批线材选择，都分别对应前一轮留下的具体痕迹。",
-          "周三已完成裁料、折配和打孔准备；周五第一本灰封书计入正式十八本，中午后两人完成其余十七本并分批压书，交付后还有一夜干燥，时间与数量保持一致。",
-          "周末只观察到一本使用册的一处线位变松，因此故事只把它记入下一批继续观察，不把单个样本扩大成普遍结论。"
+          "蓝封样书留下拇指蹭出的灰，暴露了课堂的用法。",
+          "硬封面不再把书页带回中间，翻到前面时却有两个纸角翘起。",
+          "叶欣用正式材料做第一本灰封书，林栎搁在膝上实际翻、实际画。",
+          "第一册计入十八本，叶欣随后装订另外十七本。",
+          "灰封书仍摊得开，有一处缝线松了。叶欣夹纸记下这处，等下一次课后再看。"
         ],
         "mapping": [
-          "工作台上完全平摊的蓝封样书 → 常规检查已经通过，后续问题来自新的真实使用条件而非明显粗制滥造。",
-          "膝上拇指灰和样书回合 → 街头姿势把封面关节问题带回下一轮制作。",
-          "湿画后前两页外翘 → 第一轮修改解决一个问题，同时让新的受力位置成为下一步依据。",
-          "第一本灰封正式册通过翻、摊和膝上短画后计入十八本 → 观察直接改变是否进入小批量制作的选择。",
-          "周末一册出现轻微松线 → 长期使用能够改写短期成功，但证据只用于下一批继续观察。"
+          "膝上的拇指灰 → 把测试从桌面转向课堂用法。",
+          "课后松掉的一针 → 下一轮要继续看的一条线索。"
         ],
-        "boundary": "迭代式工艺不等于盲目试错、机械重复或“只要坚持就会成功”。有效迭代需要让真实使用中的信息具体改变下一轮制作判断。故事也没有把“一次只改一个变量”写成普遍法则：装订结构中的关节、胶宽、线位和护片可能彼此关联。周末一册的松线只是一条后续证据，不能据此断言整批结构存在普遍问题。",
-        "reflection": "蓝封样书已经通过桌面平摊检查，为什么林栎在膝上留下的那块拇指灰会比再做一次工作台测试更能改变叶欣的下一步？"
+        "boundary": "膝上短试能检查是否合回或挂页，反复翻用才能看磨损。一册的松线值得记录，整批表现还要继续观察。",
+        "reflection": "一只新杯在空托盘上很稳。装满了放进拥挤的托盘，你会试哪些动作？"
       },
       "module": {
-        "intro": "The core of the story is not factory quality control and not an initial lack of skill. The blue-cover prototype already meets the ordinary tabletop requirement, but new use conditions—lap drawing, wet media, and repeated turning near the covers—progressively change what Ye Xin can do next. The first gray production book is validated before the small batch proceeds; feedback from the full weekend class then modifies only the next round of judgment rather than retroactively declaring the entire batch a failure.",
-        "diagramTitle": "How making, real use, observation, and revision form a traceable loop",
+        "intro": "A blue sample book lies flat on the workbench. On Ruth’s lap it needs her thumb to hold it down, leaving a grey smear.",
+        "diagramTitle": "From a thumb smudge to what to watch in the next batch",
         "diagramSteps": [
-          "Build a version that works under ordinary conditions",
-          "Take the same working object into a more realistic use setting",
-          "Turn specific traces and difficulties into structural changes for the next version",
-          "Validate a production version before moving into a small batch",
-          "Use longer-term evidence only where it justifies reopening the next batch decision"
+          "The book that works on a table wants to close on a lap",
+          "Give the covers room to move and try again",
+          "Change the stitching and add a paper guard",
+          "Make the remaining books after the short test",
+          "Check again after classroom use"
         ],
         "diagramStepNotes": [
-          "The blue prototype genuinely opens flat on the workbench, showing that Ye Xin is not revising because of an obvious basic binding error.",
-          "Closing on the lap, front-page curling after wet media and repeated turning, and later loosening after a full class are progressively introduced real-use conditions rather than repeats of the same test.",
-          "Changes to the working joint, glued width, sewing positions, paper guard, and later thread choice each respond to a concrete trace left by the previous round of use.",
-          "Preparation had already been completed on Wednesday; on Friday, the first gray-cover production book counts toward the eighteen, the remaining seventeen are completed by the two-person team from noon onward, and the finished books still have an overnight drying period before class. The quantities and schedule therefore remain consistent.",
-          "Only one used book shows one slightly looser sewing area after the weekend, so the story records it as evidence to monitor in the next batch rather than generalizing it into a universal defect."
+          "The blue sample comes back with a thumb smudge from having to hold it open.",
+          "The book stays open on Ruth’s lap. Two page corners curl when she turns to the front.",
+          "Eva makes the first grey book with the production materials. Ruth turns pages and draws with it on her lap.",
+          "That first grey book counts towards the eighteen. Eva binds seventeen more.",
+          "The grey book still opens flat, but a stitch has loosened. Eva marks it to look at again after the next class."
         ],
         "mapping": [
-          "The blue prototype opens fully flat on the workbench → ordinary checking has already passed, so later problems arise from new real-use conditions rather than obvious poor workmanship.",
-          "The graphite thumb smudge and the book closing on the lap → street use brings the cover-joint problem back into the next making decision.",
-          "The front leaves curl after wet media and repeated turning → one improvement solves one problem while exposing a new stress location that informs the next version.",
-          "The first gray production book passes repeated turning, flat opening, and a short lap-drawing check before counting toward the eighteen → observation directly changes whether the work proceeds into small-batch production.",
-          "One weekend-used book shows slight sewing looseness → longer-term use can revise a short-term success, but the evidence is used only to keep observing the next batch."
+          "Thumb smudge from lap use → Moves the test from tabletop to classroom conditions.",
+          "One loose stitch after class → A specific clue for the next round."
         ],
-        "boundary": "Iterative craftsmanship is not blind trial and error, mechanical repetition, or the claim that “persistence guarantees success.” Effective iteration requires information from real use to change the next making decision in a specific way. The story also does not turn “change one variable at a time” into a universal law: joints, adhesive width, sewing position, guards, and materials can interact in bookbinding. The slightly loose sewing seen in one weekend-used book is only one piece of follow-up evidence and does not justify claiming that the whole batch has a general structural problem.",
-        "reflection": "The blue prototype had already passed the tabletop flat-opening check. Why did the graphite thumb mark left during lap drawing change Ye Xin’s next decision more than another workbench test would have?"
+        "boundary": "A short lap test can reveal closing or catching pages. Repeated use reveals wear. A single loose stitch is worth recording and needs more checks before drawing conclusions about the batch.",
+        "reflection": "A new cup sits steadily on an empty tray. What would you test with the cup full and the tray crowded?"
       },
       "referencesZh": [
         {
@@ -438,93 +430,91 @@
       "conceptNameZh": "节律同步",
       "title": "After the Turn, Back to the First Beat",
       "titleZh": "转身之后还要接回第一拍",
-      "summary": "There are eight beats after the turn in the ninety-second duet. Ruoning’s steps keep falling behind the drum, and the two performers have to get through that passage.",
-      "summaryZh": "九十秒双人节目里，转身后还有八拍。若宁的脚步越跳越落在鼓声后面，两人得把这一段接过去。",
+      "summary": "The drummer and dancer both feel steady alone. Together the drum and heel drift apart, and they have to find each other again after a turn.",
+      "summaryZh": "两个人单练都稳，合起来鼓声和鞋跟却越隔越开。转身后，他们想在不停下来的情况下重新对齐。",
       "storyParagraphs": [
-        "Lin Che and Ruoning are rehearsing a ninety-second duet. The drum pattern has four beats, with a low stroke on the first and a high stroke on the last. Ruoning alternates feet on every beat, accenting the right foot every two beats. Both perform comfortably alone, but together they drift. At first every other right-foot accent meets the drum’s first beat; after a few cycles it trails the low note. Eight ensemble beats follow the turn. Two strips of tape mark the floor positions, and they need to carry on without stopping.",
-        "They continue from their existing rhythms. The four-beat drum pattern and alternating feet keep going. Ruoning listens for the low note; Lin Che can hear the heel lagging behind. She shortens the interval between landings, stepping again with a little less waiting, while he slightly slows his fast drum beat. At first the drum and heel are two separate sounds. The gap then narrows until every other right-foot accent begins to overlap the low note.",
-        "Once the relationship stabilizes, Ruoning’s right-foot accents alternate near the first and third beats of the drum pattern. The right foot appears every two beats, while the drum pattern completes one cycle every four beats, so two foot cycles correspond to one drum cycle. Not every right-foot accent lands on the first beat; only every other right-foot accent meets the first beat of the next drum cycle.",
-        "In the turn section, Ruoning uses an extra half beat on her third step to complete the angle of the turn. After the fourth step lands, the next right-foot accent is therefore about half a beat late as well. Lin Che does not suddenly speed up to chase that one landing, and Ruoning does not stop to wait for a cue. They keep hearing each other’s periodic signals and make small adjustments over the next few cycles until the first beat and every other right-foot accent gradually come close again.",
-        "They prop the phone against a chair back and replay the passage around the turn. On screen, a heel lands; sometimes the low note follows closely, and sometimes the two sounds are almost heard as one. Ruoning drags the progress bar back to the third step while Lin Che taps out the following eight beats on his leg. They circle that passage on the rehearsal sheet, put the phone back, and resume four beats before the turn.",
-        "On the final run, the eight beats after the turn continue to the end. On beat eight, Ruoning’s left foot lands beside the tape, and Lin Che finishes the last high stroke. She replays those eight beats on the phone. Listening to the drum and heels, they add two pencil ticks to the rehearsal sheet. The small half-beat mark beside the third step has not been erased."
+        "The drum came first, then the heel. The sounds were close enough together, but Nora could still hear that she was late again.",
+        "“Shall we go from before the turn?” asked Eli.",
+        "“Keep going for a bit.”",
+        "They were rehearsing a ninety-second duet. Eli played a pattern four beats long, low on the first beat and high on the last. Nora took one step on each beat and put a little more weight on her right foot. When it went well, every other right step landed on that low drum. On their own they both felt they had the right speed. Together, after a few rounds, the low drum and the heel hit were getting farther apart.",
+        "Nora listened for the low drum and made the next few steps a little closer together. Eli could hear her heel coming in behind him too. He eased the pace a little on the next round. At first there were still two sounds, drum and heel. The next pair was closer. By the time the low drum came round again, the drum and the heel almost sounded like one hit.",
+        "The turn was coming. To get all the way round, Nora took a little longer to land the third step. When her foot came down, the beat had already gone by. For a moment she wanted to stop and wait for the next low note. That would break the eight beats they had to dance through after the turn. She kept an ear on the drum and kept moving.",
+        "Eli heard that late step and held the next few beats steady. Nora made up a little time across several steps. They went through one round. The next time around, the low drum and the right heel landed together again.",
+        "“Once more,” Nora said. “Four steps in before the turn. We don’t need the whole thing.”",
+        "She left her phone recording on a chair. Afterwards they leaned in to listen. Two sounds came through after the turn. The drum kept going and the heels drew closer. By the last low drum, there was almost just one sound."
       ],
       "storyParagraphsZh": [
-        "林澈和若宁在排一个九十秒双人节目。鼓型四拍一组，第一拍是低音，最后一拍是高音；若宁每拍落一只脚，左右交替，右脚每两拍重踩一次。各自单练都顺，合起来却慢慢漂开：起初隔一次的右脚能碰上鼓组第一拍，几轮后就拖在低音后面。转身后还有八拍合奏，地上两条胶带标好了走位，两人得不停步接过去。",
-        "两人继续从原来的节律往下排。四拍鼓型没有停，左右脚也还交替；若宁听着低音的位置，林澈能听见鞋跟拖在后面。她缩短两次落脚的间隔，少等一点就踏出下一步；他也稍放慢偏快的鼓拍。起先是“鼓、脚”分开的两声，接下来间隔越来越短，隔一次的右脚渐渐和低音叠在一起。",
-        "稳定下来后，若宁的右脚重踩交替落在鼓组第一拍和第三拍附近：右脚每两拍出现一次，鼓型每四拍完成一轮，所以两个脚周期对应一个鼓周期。她的每一次右脚并不都落在第一拍；只有隔一次的右脚重踩重新遇到下一轮第一拍。",
-        "转身段里，若宁第三步为了转够角度多占了半拍，第四步落地后，下一次右脚重踩也随之晚了约半拍。林澈没有追着那一下突然改速，若宁也没有停住等口令；两人继续听见彼此的周期信号，在后面几轮里各自做小幅调整，第一拍和隔一次的右脚重踩逐渐又接近。",
-        "他们把手机架在椅背上，重放转身前后那一段。屏幕里鞋跟落下时，低音有时紧跟着响，有时几乎听成一声。若宁把进度条拖回第三步，林澈用手指在腿上数完接下来的八拍。两人把这一段圈在排练单上，又把手机放回原位，从转身前四拍重新接着练。",
-        "最后一遍，转身后的八拍连着走完。第八拍若宁的左脚落在胶带旁，林澈收住最后一下高音。她在手机上重放这八拍，两人听着鼓声和鞋跟声，给排练单添了两道铅笔勾。第三步旁的小小半拍记号，还没有擦掉。"
+        "先是鼓响，再是鞋跟。两声隔得不远，若宁却听得出来，自己又落在后面了。",
+        "“从转身前接？”林澈问。",
+        "“先别停。”",
+        "他们排的是个九十秒的双人节目。林澈四拍敲一轮，第一下低，最后一下高。若宁一拍走一步，每次右脚下去会多踩一点力。顺的时候，她隔一次右脚就能和那声低鼓碰在一起。分开练，两个人都觉得自己的速度正好。合起来走了几轮，低鼓和鞋跟却越隔越开。",
+        "若宁听着低鼓，把接下来的两步收紧一点。林澈也听见了落在后头的鞋跟。下一轮，他让鼓点略松一点。头一次还是“咚、嗒”两声，第二次近了些。再到那声低鼓，鼓和鞋跟几乎叠成了一声。",
+        "前面是转身的地方。若宁想转够一整圈，第三步落得比平时晚。等她踩下去，鼓已经响过。她有一瞬想站住，等下一声低鼓重新进，可那样一来，转身后要走的八拍就断了。她把耳朵留给鼓，脚继续走。",
+        "林澈听见她落下的那一步，稳住接下来的拍子。若宁在几步里一点点把晚掉的时间找回来。他们接过了一轮，第二轮的低鼓又和右脚叠在一起。",
+        "“再来一次，”若宁说，“这次别从头。就从转身前走四步。”",
+        "她把手机留在椅上录音。排完，两人凑过去听。转身后是分开的两声，鼓继续响，鞋跟慢慢贴回来，最后低鼓那一下几乎只剩一声。"
       ],
-      "overall": "Entrainment occurs when processes with existing cycles adjust their period or phase through continuing perceptible signals, establishing a stable timing relationship. Their actions need not match, and cycles can stand in a 2:1 relationship; disruption calls for further adjustment.",
-      "overallZh": "节律同步是已有周期的过程，通过持续可感知的信号调整周期或相位，形成稳定时间关系。动作不必相同，周期也可以是2:1等关系；受到扰动后，还需要继续协调。",
+      "overall": "The steps and drum can each feel steady and still drift apart together. Keeping going after the turn makes their recovery audible.",
+      "overallZh": "鼓和脚步可以各自顺畅，合起来却逐渐错开。转身以后继续走，能听见它们怎样重新对齐。",
       "explanationParagraphs": [
-        "Entrainment concerns coupling and adjustment between independent periodic processes under continuing signals. Here the right-foot accent forms a two-beat foot cycle, while the drum pattern runs in four-beat cycles, so two foot cycles correspond to one drum cycle.",
-        "Coordination can involve one-way or mutual adjustment without identical actions. One simultaneous landing or a cue is insufficient to identify entrainment; phone playback offers only a rough observation. Coordinated timing proves neither solidarity nor emotional agreement and does not guarantee stability on the next run."
+        "Two repeating rhythms can settle into a steady relationship when performers hear each other and adjust the timing of what comes next. Nora stresses her right foot every two beats and Eli’s drum pattern lasts four, so every other right step meets the low drum. One chance match tells you very little. Hearing them recover the pattern after the turn gives you a better sense of the coordination."
       ],
       "explanationParagraphsZh": [
-        "entrainment关注独立周期过程在持续信号下的耦合与校正。这里脚步每两拍形成一个右脚重踩周期，鼓型每四拍一轮，因此两个脚周期对应一个鼓周期。",
-        "同步可单向或相互调整，也不要求动作相同。一次齐落点或口令不足以判定同步；手机回放只是粗略观察。时间协调不能证明团结或情感一致，也不保证下一遍仍稳定。"
+        "两套反复的节律可以通过听见彼此、调整下一步的时间，逐渐维持稳定关系。右脚每两拍重踩一次，鼓型每四拍一轮，所以隔一次重踩遇上低鼓。一次碰巧齐落说明不了持续同步。转身打乱了配合，两人在不停下来的情况下重新对齐，更能让人听懂发生了什么。"
       ],
       "module": {
-        "intro": "To identify entrainment, look for independent cycles, continuing signals, gradual adjustment, and recovery after disruption.",
-        "diagramTitle": "How a Two-Beat Foot Cycle Forms a 2:1 Relationship with a Four-Beat Drum Cycle",
+        "intro": "The drummer and dancer both feel steady alone. Together the drum and heel drift apart, and they have to find each other again after a turn.",
+        "diagramTitle": "How the rhythms find each other again after the turn",
         "diagramSteps": [
-          "Begin with each performer’s existing cycle",
-          "Keep hearing the other performer’s periodic signal",
-          "Make small mutual adjustments to timing and speed",
-          "Establish two foot cycles for one drum cycle",
-          "Continue adjusting after a half-beat disturbance"
+          "Each rhythm has its own cycle",
+          "Listen to the two sounds drift apart",
+          "Make small adjustments to what you hear",
+          "Every other right step meets the low drum",
+          "Keep going and recover after the late landing"
         ],
         "diagramStepNotes": [
-          "A foot lands on every beat, the right foot accents every two beats, and the drum pattern runs in four-beat cycles.",
-          "The drum and heel sounds continue without stopping for a restart.",
-          "Ruoning shortens the interval between landings while Lin Che slightly slows his previously fast drum beat.",
-          "Right-foot accents fall near beats one and three, returning to beat one every other accent.",
-          "The third step of the turn takes an extra half beat, after which several cycles gradually move back toward the earlier relationship."
+          "Eli’s pattern lasts four beats and starts with a low hit. Nora steps on each beat and stresses her right foot every two.",
+          "Both parts are comfortable alone. When they play together, the gap between the low drum and the heel grows.",
+          "Nora brings her steps closer together and Eli eases the pace. The two sounds start to converge.",
+          "Two right-foot cycles fit into one drum cycle. Only every other stressed step meets the low hit.",
+          "Eli holds his pace after the turn, and Nora makes up the lost time across several steps. Hearing the sounds converge on the recording makes the recovery audible."
         ],
         "mapping": [
-          "Right-foot accent every two beats → one two-beat cycle.",
-          "Four-beat cajón pattern → one four-beat cycle.",
-          "Continuously audible drum and heel sounds → coupling signals.",
-          "Third step taking an extra half beat → visible source of phase disturbance.",
-          "Small adjustments while continuing to play → re-coordination after disturbance."
+          "Low drum and right heel → Repeated events whose timing can be compared.",
+          "Keep going after the turn → See whether the timing can recover after a disturbance."
         ],
-        "boundary": "Entrainment requires repeating cycles and continuously perceptible signals; one simultaneous action, a prearranged command, or a single gesture is not sufficient evidence. Synchronization may fail or last only briefly, and temporal coordination does not justify conclusions about group relationships, identity, or emotional agreement.",
-        "reflection": "If the right foot accents every two beats while the drum pattern runs every four, which consecutive landings would you watch to determine whether the 2:1 relationship emerged through gradual adjustment rather than a one-time cue?"
+        "boundary": "Look at several landings and what happens after a disturbance. Timing alone tells you little about how the performers feel about each other.",
+        "reflection": "Two rowers drift apart after a turn. What would you listen for over the next few strokes to hear whether they are converging?"
       },
       "moduleZh": {
-        "intro": "要判断节律同步，需要看到独立周期、持续信号、逐步校正和扰动后的恢复过程。",
-        "diagramTitle": "两拍脚周期怎样与四拍鼓周期形成2:1关系",
+        "intro": "两个人单练都稳，合起来鼓声和鞋跟却越隔越开。转身后，他们想在不停下来的情况下重新对齐。",
+        "diagramTitle": "转身打乱节律以后怎样接回来",
         "diagramSteps": [
-          "各自按原有周期开始",
-          "持续听见对方周期信号",
-          "双方小幅调整落点与速度",
-          "形成两个脚周期对一个鼓周期",
-          "半拍扰动后继续校正"
+          "两套节律各有自己的周期",
+          "合在一起听见逐渐错开",
+          "两人按听到的差距小幅调整",
+          "隔一次右脚与低鼓叠上",
+          "转身晚了一步，继续走再对齐"
         ],
         "diagramStepNotes": [
-          "脚每拍落一次，右脚每两拍重踩；鼓型四拍一轮。",
-          "鼓声和鞋跟声持续存在，没有停下来重启。",
-          "若宁缩短落脚间隔，林澈略放慢偏快的鼓拍。",
-          "右脚重踩落在鼓组第一、第三拍附近，隔一次再回第一拍。",
-          "转身第三步多占半拍，随后几轮逐渐重新接近。"
+          "鼓型四拍一轮，第一拍是低音。若宁一拍一步，每两拍右脚重踩一次。",
+          "单练都顺，合起来几轮后，低鼓和右脚间隔却越来越长。",
+          "若宁把步子收近，林澈把鼓稍稍放慢。两声渐渐靠在一起。",
+          "每一轮四拍的鼓型里有两次右脚重踩，只有第一拍的那次与低鼓相叠。",
+          "林澈先稳住鼓拍，若宁分几步追回时间。回放能听见转身后两声逐渐靠近。"
         ],
         "mapping": [
-          "右脚每两拍重踩 → 一个两拍周期。",
-          "cajón四拍一组 → 一个四拍周期。",
-          "持续可听的鼓声与鞋跟声 → 耦合信号。",
-          "第三步多占半拍 → 可见的相位扰动来源。",
-          "继续演奏中的小幅调整 → 扰动后的再协调。"
+          "低鼓和右脚声 → 可比较的重复落点。",
+          "转身之后继续走 → 看配合能否在受扰后恢复。"
         ],
-        "boundary": "entrainment需要重复周期和持续可感知的信号；一次齐动作、预编口令或单个手势不足以构成证据。同步可能失败或只短暂成立，也不能从时间协调推断群体关系、认同或情感一致。",
-        "reflection": "如果右脚每两拍重踩、鼓型每四拍一轮，你会观察哪些连续落点，才能判断2:1关系是逐步校正形成，而不是一次口令碰巧对上？"
+        "boundary": "持续同步要看不止一次落点以及被打乱后怎样变化。时间对齐也不足以判断表演者的关系或感情。",
+        "reflection": "两个人划船过弯之后错了拍，你会听哪几下判断他们正在重新靠拢？"
       },
       "references": [
         {
           "id": "clayton-2012",
           "citation": "Clayton, M. (2012). What is entrainment? Definition and applications in musical research. Empirical Musicology Review, 7(1–2), 49–56.",
-          "url": "https://durham-repository.worktribe.com/output/1494840/what-is-entrainment-definition-and-applications-in-musical-research",
+          "url": "https://durham-repository.worktribe.com/output/1494840/",
           "use": "Supports the definitional framework of interacting independent rhythmic processes, coupling, and musical coordination."
         },
         {
@@ -538,7 +528,7 @@
         {
           "id": "clayton-2012",
           "citation": "Clayton, M. (2012). What is entrainment? Definition and applications in musical research. Empirical Musicology Review, 7(1–2), 49–56.",
-          "url": "https://durham-repository.worktribe.com/output/1494840/what-is-entrainment-definition-and-applications-in-musical-research",
+          "url": "https://durham-repository.worktribe.com/output/1494840/",
           "use": "支持独立节律过程相互作用、耦合与音乐协调的定义框架。"
         },
         {
@@ -569,91 +559,95 @@
       "fieldTitleZh": "音乐与表演艺术",
       "title": "The Eighth Beat Does Not Land",
       "titleZh": "第八拍没有落下",
-      "summary": "Before the open preview, An Yu has just changed the fourth crossing of a duet into a suspension that carries past the eighth beat, while the old music still places the same woodblock note where it landed in the first three crossings. Thinning the electronic roll does not remove the premature sense of closure; removing the fourth woodblock entirely removes the familiar completion point. Lu Sen therefore keeps the first three references and delays only the fourth hit until the wrist catch actually happens.",
-      "summaryZh": "开放预演前，安愉刚把双人段落第四次穿越改成跨过第八拍的悬停，旧配乐却仍在前三次相同的位置落下木块声。删滚奏没有解决提前收束，彻底拿掉木块又失去熟悉关系的完成点；最后陆森保留前三次参照，只把第四次那一声延到真实接腕。",
+      "summary": "The woodblock sounds on beat eight with a foot still in the air. Sam tries leaving out the strike and then simply moving it to a new count.",
+      "summaryZh": "木块在第八拍响了，脚却还在半空。陆森试过删掉那一声，也试过只换一个拍子。",
       "storyParagraphs": [
-        "An open preview began at eight, leaving choreographer An Yu and percussionist Lu Sen one afternoon to repair a duet. Two dancers crossed three lighting zones four times. The first three crossings ended with a footfall on beat eight. That morning An Yu had changed the fourth: one dancer lifted a foot before beat eight, suspended beyond the old landing, and waited for the other to catch the wrist before settling. The music still followed the old version, thickening with percussion and electronic noise. It sounded full, yet the fourth crossing closed too soon.",
-        "They ran it. In the first three crossings, Lu Sen's dry woodblock note met the eighth-beat footfall. After several days, the dancers also used it to confirm each crossing's end. On the fourth, the foot no longer landed at beat eight, but the note still did. An Yu first thinned the following electronic roll. The texture lightened, yet the old note still recalled the earlier landings just as the suspension began.",
-        "Next they removed the woodblock from the fourth crossing, leaving low frequency and footsteps. The dancer now suspended beyond beat eight and the partner arrived, but after the wrist catch the sound that ended the first three crossings never returned; when both settled, the phrase still hung. From stage left Lu Sen could see their upper bodies and the catch. An Yu asked him to keep the instrument and carry its note toward the contact.",
-        "The next run kept the first three eighth-beat landings and notes. On the fourth, beat eight passed in silence. Lu Sen first struck on his own count of ten, while the hands were still apart. They tried again. This time he watched from stage left and struck when the partner's hand closed around the wrist. The note was no louder, and the low-frequency layer merely stopped rising before contact. Only then did both dancers settle their weight.",
-        "At the 7:30 technical run, the dancers were half a step slower and caught wrists later than the written mark. Lu Sen kept the first three eighth-beat notes and placed the fourth on the visible catch. The lighting operator could not see that fine contact from the control position and already used the woodblock as the cue for the next light, so the light still followed the sound. An Yu changed one cue-sheet line from ‘woodblock on beat 10’ to ‘woodblock on wrist catch.’",
-        "The preview began at eight. In the first three crossings, the dry woodblock note met the eighth-beat footfall. On the fourth, beat eight passed in silence; the lifted foot stayed suspended. The other dancer approached and closed a hand around the wrist. Only then did Lu Sen's mallet strike the woodblock. Both dancers settled their weight, and the next light came on. Lu Sen moved the mallet back to the instrument's edge and waited for the next section."
+        "On beat eight the woodblock sounded. Up onstage, the dancer’s foot was still in the air.",
+        "“You’re early,” Annie called from the front row.",
+        "Sam tapped the tip of his shoe with his mallet. “That’s where it went the first three times.”",
+        "“Exactly. I heard it and thought she was down already.”",
+        "They were opening the doors at eight for a public preview. In this part of the dance, the pair crossed the same strip of light four times. On the first three crossings, a foot came down on beat eight and the woodblock answered with a dry crack. On the fourth, the dancer’s foot passed its usual landing spot. She waited for her partner to catch her wrist before they both lowered their weight. Sam’s score was still from yesterday, with all four woodblock strikes on beat eight.",
+        "First they stripped out the busy roll underneath the drums. When the fourth crossing came round, Sam hit the woodblock and Annie still felt herself relax in her seat. Up onstage the two hands were nowhere near each other yet.",
+        "“Again. Leave it out this time.”",
+        "Beat eight went by empty. The partner reached out, their hands met and both dancers sank. Annie stayed quite still. She was waiting for the sound she’d heard the first three times.",
+        "Sam stood up in the wings to check his view. He could see both hands. On the next pass he counted to ten and struck. The partner’s hand hadn’t quite reached the wrist. They went again. This time Sam looked up from the score. When hand met wrist, he hit the same block. It was about as loud as the first three strikes. Annie felt her shoulders drop.",
+        "At the lighting run at seven thirty, the dancers took a little longer. Sam waited for the catch. The lighting operator heard the woodblock and brought up the next light. Annie crossed out “beat ten” on the cue sheet.",
+        "At eight the front row was full. Three times a foot came down and the woodblock sounded. The fourth time, beat eight passed with the foot still in the air. Someone in front of Annie had been tapping a shoe to the beat. It stopped for a moment.",
+        "The partner reached out and caught the wrist. The woodblock sounded. The two dancers sank together and the shoe tapped the floor again."
       ],
       "storyParagraphsZh": [
-        "晚上八点有一场小规模开放预演，编舞安愉和现场打击乐手陆森只剩一个下午修双人段落。两名舞者要连续四次穿过三块灯区；前三次都在八拍末落脚，第四次是安愉上午刚改过的动作——舞者在第八拍前抬脚，跨过原来的落点悬住，等另一人从侧面接住手腕后再把重心放下。音乐还沿用旧版，从第三次开始不断加厚鼓点和电子噪声。排练录像听起来很满，第四次却像刚悬住就被提前收住。",
-        "他们先从头跑。前三次穿过灯区时，陆森都在第八拍末敲一下干燥的木块，正好跟脚落地；排了几天后，舞者也习惯用这一下确认每次穿越结束。到了第四次，舞者的脚已经不再在第八拍落下，木块却仍照旧出现。安愉先让陆森把后面铺满的电子滚奏删掉一层，再走一次；声音变薄了，可第八拍那一下木块仍在悬停刚开始时把前面三次熟悉的“落下”带了回来。",
-        "下一遍，他们把第四次木块完全拿掉，只保留低频和脚步。舞者终于能跨过第八拍继续悬着，搭档也走到了身边；可手腕接住以后，前面三次都会回来的那一下再也没有出现，两个身体把重心放下时，乐句像还挂在半空。陆森侧台的位置能清楚看到两人的上身和接腕，安愉便让他保留那件木块，不再把它当固定第八拍，只试着往接触方向带。",
-        "下一遍，前三次仍按原来的八拍落脚和木块声走。第四次第八拍没有木块；舞者悬住，搭档靠近。陆森先试着在自己数到第十拍时敲，声音出来时两只手还差一点。再走一次，他不再守那个数字，而是看着侧台视线里手掌真正扣上手腕时落下同一声木块；它没有更响，低频也只在相接前停止上升。两名舞者随后才一起把重心放下。",
-        "七点半技术连排时，两名舞者比下午慢了半步，实际接腕比纸面原记号更晚。陆森保留前三轮的八拍木块不动，第四轮仍沿着能看清的接腕动作落下那一声。灯光师所在控台看不清侧台手腕细节，本来就借木块声作为下一盏灯的现场提示；这次他仍按声音切灯。安愉只把提示单里的“第10拍木块”改成“接腕时木块”。",
-        "八点开放预演开始。前三次穿过三块灯区，木块的干响都跟着第八拍落脚。第四次，第八拍过去，没有那一声；抬起的脚仍停在半空。侧面的舞者靠近，手掌扣上手腕，陆森的槌头这才落到木块上。两个人一起沉下重心，下一盏灯亮起。陆森把槌子移回木块边缘，等下一段。"
+        "第八拍，木块响了。台上的脚还悬着。",
+        "“你敲早了。”安愉从第一排叫道。",
+        "陆森拿槌子敲了敲自己的鞋尖。“前面三遍都是这时候。”",
+        "“所以我听见那一下，还以为她已经落地了。”",
+        "晚上八点就要开门让人进来看预演。这段舞里，两个人要穿过同一条灯带四次。前三次，每到第八拍，脚落地，木块给一声干响。第四次，舞者的脚要越过原来的落点，等搭档接到手腕，两个人才一起把重心放下。陆森的谱还停在昨天，第四声木块也写在第八拍上。",
+        "他们先把鼓声底下那层密密的滚奏撤掉。舞又跳到第四次，木块一响，安愉还是在座位上松了口气。台上的两只手离得还有一截。",
+        "“再走。这次你先别敲。”",
+        "第八拍空过去。搭档伸手，两人接上了，也一同落了下来。安愉却坐着没动。她还在等前面三次都有的那一声。",
+        "陆森从侧台站起来试了试视线。他看得见两只手。下一遍他先数到第十拍，槌子落下时，两人的手还差一点。再来，他把眼睛从谱上移开。两人真正接到时，他敲了同一块木头。跟前三下差不多响。安愉的肩膀这才松了下来。",
+        "七点半连灯一起走，舞者比先前慢了半步。陆森等到了接腕才敲，灯光师听见那一下，再亮起下一盏灯。安愉把提示单上的“第十拍”划掉。",
+        "八点，第一排坐满了。前三次，脚一落，木块就响。第四次，第八拍过去了，抬起的脚还在半空。安愉听见前面有人跟着节拍点地的鞋尖停了一下。",
+        "搭档伸手，接住手腕。那一声木块响了，两个人一起落下去。鞋尖在地上又点了一下。"
       ],
       "conceptName": "Tension and resolution",
       "conceptNameZh": "张力与解决",
       "explanationParagraphs": [
-        "Tension in music and performance often arises when an established pattern, tendency, or expectation is delayed, redirected, interrupted, or reinterpreted; resolution occurs when that expectation is completed, redirected, or given a new point of reference. Meyer and Huron both emphasize that expectation depends on learned patterns and context rather than emerging automatically from simply becoming louder, faster, or denser.",
-        "Resolution also does not have to mean a traditional Western tonic chord, nor does it have to mean complete calm. A rhythmic arrival, completion of a movement, return of a timbre, or structural closure can all serve a resolving function within a particular style and context. Lerdahl and Jackendoff’s analysis of tonal musical structure has been historically influential, but their model is primarily based on Western tonal music and should not be treated as a universal rule for all musical cultures."
+        "The first three landings give the audience a reason to expect the woodblock on the fourth. An early strike made Annie feel the action was already over. Leaving it out altogether kept her waiting. Waiting until the catch gives the same sound a new place to land. The effect comes from the pattern this particular dance set up. In a different piece, the same sound could do something else."
       ],
       "explanationParagraphsZh": [
-        "音乐与表演中的张力常来自已经建立的模式、倾向或期待被延迟、偏转、阻断或重新解释；解决则是这些期待得到完成、转向或形成新的参照。Meyer 与 Huron 都强调，期待需要来自学习到的模式与上下文，而不是单靠“更响、更快、更密”自动产生。",
-        "解决也不必等于传统西方调性里的主和弦，更不必意味着彻底平静。节奏落点、动作完成、音色回归、结构闭合等都可能在具体风格和场景中承担解决作用。Lerdahl 与 Jackendoff 对调性音乐结构的分析具有重要历史影响，但其模型主要以西方调性音乐为对象，不应被当作所有音乐文化的普遍规则。"
+        "前三次把脚落地和木块声连在一起，观众就有理由等第四次。早响让安愉以为动作已经结束。整声删掉，她又一直在等。等接腕再敲，同一种声音给了观众一个新的落点。这样的效果来自这段舞先建立的规律。换一段舞、换一种听法，同一声未必有同样的作用。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overallZh": "第四次悬停是新改动作，旧木块声却仍在前三次相同的第八拍收束。删掉滚奏不够，完全删掉木块又失去前面反复建立的完成点。保留前三次参照、只延后第四次同一声音，才让“还没落下”的方向和接腕后的完成同时成立；灯光只是沿用这个可听节点。",
-      "overall": "The fourth suspension is a newly changed movement, while the old woodblock still closes on the same eighth beat used in the first three crossings. Thinning the electronic texture does not solve the mismatch, and removing the woodblock entirely removes the familiar point of completion. Keeping the first three references and delaying only the fourth return allows the sense of “not yet landed” and the eventual wrist catch to work together; the lighting simply reuses that audible cue.",
+      "overallZh": "前三次那一下让人等第四次。把同一个声音留到接腕时，观众会在新的地方听见段落的结束。",
+      "overall": "The first three strikes teach you when to expect the fourth. Move that same sound to the catch, and the phrase comes to rest in a new place.",
       "moduleZh": {
-        "intro": "故事的核心不是修灯光cue，而是一个已经形成的声音—动作模式与新改悬停发生错位。前三次第八拍都有落脚和同一木块声；第四次动作改为跨过第八拍继续悬住，旧木块却仍提前带回“落下”的参照。删滚奏不能改变这个关系，完全删掉木块又让熟悉模式失去完成点，于是陆森保留参照，只改写第四次的回归时刻。",
-        "diagramTitle": "张力与解决如何由参照、延迟和回归形成",
+        "intro": "木块在第八拍响了，脚却还在半空。陆森试过删掉那一声，也试过只换一个拍子。",
+        "diagramTitle": "第八拍留空以后，声音怎样等到动作",
         "diagramSteps": [
-          "前三次重复建立可听见的声音—动作参照",
-          "第四次新动作跨过原落点，使旧声音与动作发生错位",
-          "降低响度或删伴奏不能改变参照本身",
-          "完全拿掉预期声音虽解除提前收束，却失去完成点",
-          "保留前三次模式，并让第四次同一声音在接腕时回归"
+          "前三次建立同样的落点",
+          "第四次悬住，旧声音却照常来",
+          "拿掉滚奏也没改变木块的时机",
+          "整声拿掉，熟悉的落点迟迟不来",
+          "让同一声落在接腕的时刻"
         ],
         "diagramStepNotes": [
-          "前三次穿越都以第八拍落脚和同一木块声结束，舞者、乐手和之后的听者都有机会从重复中形成具体参照。",
-          "第四次悬停是当天新调整的动作，因此问题不是乐手随机错拍，而是旧配乐落点继续沿用后与新动作关系失配。",
-          "删掉电子滚奏后木块仍在第八拍出现，说明“声音太满”不是唯一问题；持续更弱或更响本身都不能代替模式关系。",
-          "完全拿掉第四次木块让悬停不再被截断，却也让前三次反复出现的声音没有回归，动作完成后缺少与既有模式相连的落点。",
-          "技术连排里接腕时间变晚，陆森仍能从侧台清楚看到接触并跟随真实动作；灯光借用该可听cue，但音乐关系在灯光进入之前已经成立。"
+          "第八拍脚落地，木块跟着响，熟悉的声音开始让人期待动作完成。",
+          "木块还是在第八拍响，安愉听着以为舞者已经落地。",
+          "伴奏变薄，木块一响还是早早收住了那段动作。",
+          "舞者能越过第八拍悬住。两人接上以后，安愉还在等那一声。",
+          "陆森抬头看两只手，等接上才敲。连排实际慢了半步，他也能跟着动作走。"
         ],
         "mapping": [
-          "前三次第八拍落脚都伴随同一木块声 → 重复建立可听见的参照与完成点。",
-          "第四次动作改为跨过第八拍悬停、木块仍原位出现 → 新动作与旧参照错位，提前带回完成感。",
-          "删滚奏后问题仍在 → 张力不等于简单增加或减少响度与密度。",
-          "完全删掉第四次木块 → 提前收束消失，但预期声音没有回归，原有模式缺少新的完成位置。",
-          "同一木块改到真实接腕时出现 → 期待被延迟后在新动作节点完成；灯光可沿用该cue，但不是机制成立的唯一证据。"
+          "前三次的木块声 → 建立何时落地的期待。",
+          "第四次手腕接住才敲 → 把熟悉的声音接到新的完成点。"
         ],
-        "boundary": "张力与解决不等于“越响、越快、越悬越紧张”，也不要求传统西方和声终止式。它依赖听者在具体作品、风格和表演中能够形成某种参照、方向和期待。不同文化和个人经验会产生不同期待；本故事只用这一当代舞蹈里的八拍穿越、木块音色和接腕关系说明机制，不能把固定八拍、木块声、接腕或西方调性解决方式当成普遍公式。",
-        "reflection": "如果故事只是把一个技术cue从第八拍挪到接腕，为什么前三次仍必须保留同一个木块落点，第四次完全删掉那一声又会留下另一个问题？"
+        "boundary": "这一声的作用来自前三次建立的期待，以及第四次观众看见什么。另一个节奏、视角或文化里的听众可能在等其他线索。",
+        "reflection": "一出戏里计时器已经响过三次，最后一次延后的声音想跟哪个看得见的动作接在一起？"
       },
       "module": {
-        "intro": "The core problem is not the lighting cue. It is a mismatch between an already established sound–movement pattern and a newly changed suspension. In the first three crossings, the eighth beat carries both a foot landing and the same woodblock note. In the fourth, the movement now continues beyond the eighth beat, but the old woodblock still brings back the familiar point of completion too early. Thinning the electronic roll does not alter that relationship, while removing the woodblock entirely removes the familiar completion point. Lu Sen therefore keeps the reference in the first three crossings and rewrites only the return point in the fourth.",
-        "diagramTitle": "How tension and resolution emerge through reference, delay, and return",
+        "intro": "The woodblock sounds on beat eight with a foot still in the air. Sam tries leaving out the strike and then simply moving it to a new count.",
+        "diagramTitle": "How the sound finds the action after an empty eighth beat",
         "diagramSteps": [
-          "The first three repetitions establish an audible sound–movement reference",
-          "A new fourth movement passes beyond the old landing point, putting the old sound out of alignment",
-          "Reducing volume or density does not change the underlying reference",
-          "Removing the expected sound entirely removes the premature closure but also removes the completion point",
-          "The first three repetitions remain stable while the same sound returns at the wrist catch in the fourth"
+          "The first three crossings establish a landing",
+          "The fourth movement hangs, while the old cue arrives on time",
+          "Removing the roll leaves the timing in place",
+          "Leave out the whole strike and the familiar landing never comes",
+          "Let the same strike land when the wrist is caught"
         ],
         "diagramStepNotes": [
-          "The first three crossings all end with an eighth-beat foot landing and the same woodblock note, giving dancers, musicians, and later listeners repeated exposure to a concrete reference.",
-          "The fourth suspension was changed that morning, so the problem is not a random missed cue: the old musical landing continues after the movement relationship has changed.",
-          "Thinning the electronic roll leaves the eighth-beat woodblock in place, showing that simply making the texture less dense does not change the expectation created by the repeated landing sound.",
-          "Removing the fourth woodblock lets the suspension continue but leaves the sound established in the first three crossings without a return, so the completed movement lacks a new point of connection to the existing pattern.",
-          "At the technical run, the wrist catch happens later, yet Lu Sen can still see the contact clearly from stage left and place the hit on the actual event. The lighting uses the audible cue, but the musical pattern is already complete before the light changes."
+          "On beat eight the foot comes down and the woodblock sounds. The sound starts to signal the end of each crossing.",
+          "Annie hears the woodblock on beat eight and thinks the dancer has already landed.",
+          "The texture is lighter, but the woodblock still makes the movement feel finished too soon.",
+          "The dancer can stay suspended past beat eight. Even after the catch, Annie is still waiting for that sound.",
+          "Sam watches the hands and strikes when they meet. Even when the dancers take longer in the lighting run, he can follow the action."
         ],
         "mapping": [
-          "The first three eighth-beat foot landings all carry the same woodblock note → repetition establishes an audible reference and completion point.",
-          "The fourth movement now suspends beyond beat eight while the woodblock remains in its old position → the new movement conflicts with the old reference and produces premature closure.",
-          "Thinning the electronic roll does not solve the problem → tension is not simply a matter of increasing or decreasing loudness and density.",
-          "Removing the fourth woodblock entirely → the premature closure disappears, but the expected sound never returns, leaving the established pattern without a new completion point.",
-          "The same woodblock returns at the actual wrist catch → the expectation is delayed and then completed at a new movement point; the lighting may reuse the cue, but it is not the sole evidence that the mechanism works."
+          "Woodblock on the first three landings → Establishes when the audience expects a phrase to end.",
+          "Hold the fourth strike for the catch → Brings the familiar sound back at a new point of resolution."
         ],
-        "boundary": "Tension and resolution do not mean that “louder, faster, or more suspended automatically means more tension,” and they do not require a traditional Western harmonic cadence. They depend on listeners being able to form some reference, direction, and expectation within a particular work, style, and performance. Different cultural and individual experience can produce different expectations. This story uses one contemporary dance relationship among an eight-beat crossing, a woodblock timbre, and a wrist catch; it does not make fixed eight-beat phrasing, woodblock sound, wrist contact, or Western tonal resolution into universal rules.",
-        "reflection": "If this were only a technical cue moved from beat eight to the wrist catch, why would the first three woodblock landings still need to remain unchanged, and why would removing the fourth hit entirely create a different problem?"
+        "boundary": "The strike works because of the expectation set by the first three crossings and what viewers see on the fourth. Other rhythms, sightlines and audiences can carry different cues.",
+        "reflection": "A timer has already sounded three times in a play. What visible action might give the delayed final ring a place to land?"
       },
       "referencesZh": [
         {

@@ -3208,85 +3208,89 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "conceptNameZh": "取景与框架",
     "title": "The Toolbox in Fifteen Seconds",
     "titleZh": "十五秒里的工具箱",
-    "summary": "The fifteen-second clip is already cut to the music when the coordinator asks, “Why does this look like they’re fighting over the toolbox?” Lin Lan has to deliver it tonight.",
-    "summaryZh": "十五秒短片已经剪到音乐点上，负责人却问：“这里怎么像在抢箱子？”林岚今晚就得交片。",
+    "summary": "A hand goes out of frame in a fifteen-second recap. It looks like a fight over a toolbox until Mia sees what the second hand was stopping.",
+    "summaryZh": "十五秒的回顾片里，一只手伸出画框，看着像在抢箱子。林岚找到另一机位，才看清那只手挡住了什么。",
     "storyParagraphs": [
-      "As the repair day winds down, Lin Lan has to finish a fifteen-second recap for the volunteers’ dinner that evening. Her favorite shot is a tight telephoto close-up: a middle-aged man presses both hands down on a toolbox lid while a younger volunteer reaches over and holds one corner. The frame is tight and the hand movements are clear, landing exactly on the musical accent she chose. The end logo and captions are already arranged around this cut.",
-      "She sends the rough cut to the event coordinator, who replies with a single question: “Why does this look like they’re fighting over the toolbox?” The coordinator was not at that table and can only judge from the image. Lin Lan watches the close-up again. It shows the two people only from the chest down to the top edge of the toolbox; the latch on the side of the lid and the edge of the table are outside the frame. The synchronized sound, however, catches a plastic latch snapping open, immediately followed by the sound of metal tools striking the tabletop.",
-      "She finds the fixed camera in the corner and aligns it to the same timecode. In the wide shot, the man is setting the toolbox down at an angle. The side latch pops open, the lid lifts, and two screwdrivers slide from the tray toward the table edge. He quickly presses the lid down while the volunteer holds the other corner, keeping the box from tipping farther. Lin Lan returns to the frontal medium shot. People block its beginning but walk out of frame just before the latch opens. In that brief interval, the tools, box corner, and reaching hands are all still clear.",
-      "Lin Lan gives up the smoother continuous close-up she originally preferred. She shifts the telephoto shot later so that less than a second of the medium shot appears first, then cuts back to the hands pressing the lid. Moving the shot puts the caption over the man’s shoulder, so she has to rearrange two lines of text. To make the latch audible, she also lowers the music that had originally covered the whole clip. The video is still fifteen seconds long, but the edit has to be rebuilt.",
-      "The whole table in the fixed-camera view occupies less than half the screen; the screwdrivers are barely recognizable. Lin Lan leaves that view on a reference track and moves only the short medium-shot fragment into the finished cut. With the other two views switched off, she plays it from the start: the latch snaps, the tools slide outward, and two hands press the box down. The half-second gap originally left for the music now has room for the plastic latch sound.",
-      "Before the dinner, Lin Lan saves both the new version and the original project. On the timeline, the fixed-camera footage remains on a reference track, the medium and telephoto shots sit on the main track, and the original continuous close-up is still preserved underneath rather than deleted. The exported clip ends on the closed toolbox being pushed back beside a numbered basket."
+      "“Why does this look like they’re fighting over the toolbox?”",
+      "Mia paused the video. One hand was pressing down on the lid. Another reached towards the box and went out of frame just as it got there. It was the recap of the community repair day, due before dinner so they could show it while everyone ate.",
+      "“I was greeting people at the door. I didn’t see what happened at that table.” The coordinator picked up her coat. “I’m getting the food. I’ll be back before six. Can you take another look?”",
+      "Mia rewound. A drum hit and both hands entered the frame at once. She’d nudged the cut back and forth the night before to get that right. She watched the second hand vanish and turned off the music.",
+      "The camera in the corner had caught the whole table. Mia zoomed in. One end of the toolbox touched the table first. The volunteer was still holding up the other end. The box hit the table and the lid, which hadn’t latched properly, sprang open. With the box still tilted, two screwdrivers slid out of the low end and across the table towards the edge.",
+      "The volunteer pressed down on the lid to steady the box. The person beside them laid a hand across the edge of the table. Both screwdrivers bumped against the back of that hand and stopped. The original close-up had cut off the spot where the hand stopped the tools.",
+      "When Mia zoomed back out, the screwdrivers shrank to two thin lines again. She found the footage from the side and matched it to the original close-up footage using the knock of the toolbox hitting the table. From the side you could see the edge of the table, one hand coming down onto the lid and the other getting in front of the tools.",
+      "She held the side shot until the screwdrivers stopped, then cut back to the close-up of the hand on the lid. The video was a few seconds too long. Mia had to lose the opening shot that swept over a neat row of tools. She kept “Saturday Community Repair Day” at the start. The clip was back to fifteen seconds. Her favourite close-up was still there, but it had missed its beat. She turned down the music so you could hear the box hit the table.",
+      "The coordinator came back with the hot food and Mia turned the laptop towards her. As the screwdrivers slid towards the edge, the coordinator set the food down.",
+      "“Oh, that’s what the other hand was reaching for.”",
+      "Mia sent her the new cut."
     ],
     "storyParagraphsZh": [
-      "修理日快结束时，林岚要赶一段十五秒回顾片，晚上的志愿者聚餐就要播放。她最喜欢的一条长焦近景里，一位中年男子双手压住工具箱盖，旁边的年轻志愿者也伸手按住箱角。画面紧，手部动作清楚，正好卡在她选好的音乐重拍上；片尾标志和字幕也已经按这个切法排好。",
-      "粗剪发给活动负责人看，对方只回了一句：“这里怎么像在抢箱子？”负责人当时不在那张桌旁，只能按画面判断。林岚重新看近景：画面只到两个人的胸口和箱盖上沿，看不见箱盖侧面的卡扣，也看不见桌面边缘。同期声却录到塑料扣弹响，紧接着是金属工具碰到桌面的声音。",
-      "她先找墙角固定机位，对到同一时间码。宽画面里，男子正把工具箱斜着放上桌，侧面的卡扣突然弹开，盖子翘起，两把螺丝刀从托盘滑向桌边。他赶紧压下箱盖，志愿者按住另一角，才没让箱子继续倾斜。林岚再拖回正面中景：来往的人挡住了开头，却在卡扣弹开前走出了画面。那不到一秒里，工具、箱角和伸来的手都还看得清。",
-      "林岚因此舍掉原先最顺的连续近景。她把长焦镜头往后挪，让不到一秒的中景先出现，再切回压盖的手部。镜头一动，字幕压到人物肩上，她又重排两行文字；为了让卡扣声听清，她把原先铺满全段的音乐压低了一点。十五秒没变长，剪辑却重新做了一遍。",
-      "固定机位里的整张桌子占不到半个屏幕，螺丝刀几乎认不出来。林岚把它留在参考轨，只把中景的那一小段拖进成片。她关掉另外两路画面，从头播放：先是卡扣一响，工具往外滑，接着两只手压住箱子。原本为音乐留出的半秒空隙，现在刚好容下那声塑料扣响。",
-      "聚餐前，林岚保存了新版本和原版工程。时间线上，固定机位停在参考轨，中景和长焦排在主轨，原来的连续近景仍留在下方没有删除。导出片最后一帧，是扣好的工具箱被推回写着编号的篮子旁。"
+      "“这里怎么像在抢箱子？”",
+      "林岚按下暂停。一只手压着箱盖，另一只手伸过来，刚伸到箱边就出了画。那是社区维修日的回顾片，饭前要交，聚餐时就放。",
+      "“我当时在门口接人，没看见这桌。”负责人拿起外套，“我去取菜，六点前回来。你再看看？”",
+      "林岚把片子往回拖。鼓点一落，两只手同时伸进画面。为了卡上这一下，她昨晚挪了好几次。她盯着那只出了画的手，把音乐关了。",
+      "墙角的相机拍到了整张桌子。林岚放大一看，才看清箱子一头先挨了桌面，提箱子的人还攥着另一头。箱子磕到桌面，没扣牢的盖子弹开了。箱子还斜着，两把螺丝刀从低的那头滑到桌上，直往桌沿去。",
+      "提箱子的人压住盖子，稳住箱身。旁边那个人把手横在桌边，两把螺丝刀撞在手背上，停了。原来的近景把这只手拦住工具的地方裁掉了。",
+      "可墙角那条画面一恢复原样，螺丝刀又只剩两道细线。林岚找出侧面拍的那条。她用箱子磕到桌面那一声，把侧面画面和近景的原素材对齐。侧面看得见桌沿，也看得清两只手一只落在箱盖，一只挡在工具前面。",
+      "她把侧面那段留到螺丝刀停住，再接回压着箱盖的近景。全片多出了几秒。她只好删掉开头扫过一排工具的漂亮镜头，片头留下“周六社区维修日”。片子又回到十五秒。她喜欢的近景还在，已经落不到原来那个鼓点上了。她把音乐放低，让箱子落桌的声音露出来。",
+      "负责人提着热菜回来，林岚把电脑转向她。螺丝刀滑到桌边时，她把菜放下。",
+      "“哦，另一只手是伸过去挡这个的。”",
+      "林岚把新版发给了负责人。"
     ],
-    "overall": "Framing affects which parts of an event are visible and which stand out. Even authentic shots can lead to different interpretations when simultaneous context is omitted; other views and sound can help identify that difference.",
-    "overallZh": "取景与框架影响一件事中哪些信息被看见、哪些信息更突出。即使镜头都真实，省去的同时语境也可能改变观众的理解；核对其他机位和声音，可以帮助判断这种差别。",
+    "overall": "Two truthful views of the same instant can lead to different interpretations of a reaching hand.",
+    "overallZh": "同一时刻，两段画面可以都真实，却让观众对那只手形成不同理解。",
     "explanationParagraphs": [
-      "Visual framing uses boundaries, camera position, distance, and composition to shape what is visible and what becomes salient. An action in a close-up can be completely real yet be interpreted as a different relationship when crucial simultaneous context falls outside the frame.",
-      "Cropping is unavoidable, and a wider shot is not omniscient. Matching footage by timecode and synchronized sound helps distinguish information omitted at the same moment from a situation that actually changed later."
+      "That’s what framing does. The close-up showed one hand pressing on the lid, but left out what the other hand was stopping. The side view captured the missing action at the same moment and gave the viewer a reason to rethink the scene. Even a wider shot won’t help if the tools are too small to make out. When you watch a clip, ask what happened just before the action and where the hand landed. Seeing how it happened still leaves room for uncertainty about someone’s motive."
     ],
     "explanationParagraphsZh": [
-      "影像框架通过边界、机位、距离和构图决定可见信息与显著性。近景中的动作可以完全真实，却因关键同时语境落在画外而被理解成另一种关系。",
-      "裁剪不可避免，宽镜头也不是全知。用同时间码画面和同期声核对，可区分“同一时刻被省略的信息”与“事情后来发生了变化”。"
+      "这就是取景。近景拍到一只手压着箱盖，第二只手要挡的东西却在画外。侧面镜头补上了同一时刻的动作，观众才有理由改口。画面再宽，工具小得看不清也没用。看片时，可以问自己两件事：动作之前发生了什么？手最后落在哪里？看清动作经过以后，仍不能单凭这几秒断定一个人的动机。"
     ],
     "module": {
-      "intro": "Different shots of the same event can all be truthful while leading viewers toward different first interpretations because their visible ranges differ.",
-      "diagramTitle": "From a Misread Close-Up to Same-Timecode Verification",
+      "intro": "A hand goes out of frame in a fifteen-second recap. It looks like a fight over a toolbox until Mia sees what the second hand was stopping.",
+      "diagramTitle": "From a misleading close-up to a fuller view of the same moment",
       "diagramSteps": [
-        "Receive a different interpretation of the close-up",
-        "List what the close-up shows and what remains outside the frame",
-        "Align the fixed camera, medium shot, and synchronized sound",
-        "Reorder shot scale and sound layers",
-        "Preserve the reference track and original project"
+        "The close-up raises a question",
+        "Check the wide view",
+        "Match the sound of the box landing",
+        "Show where both hands land",
+        "Make the action readable in fifteen seconds"
       ],
       "diagramStepNotes": [
-        "The coordinator reads the lid-pressing action as a struggle based only on the close-up.",
-        "The close-up shows the hand movements and lid, but not the latch, sliding tools, or table edge.",
-        "Matching timecode shows the latch popping first, the tools sliding, and the two people then pressing the lid shut.",
-        "The brief medium shot restores context, the telephoto shot keeps detail, and the music gives way to the latch sound.",
-        "The wide shot is retained as verification material rather than treated as the one correct image."
+        "The coordinator sees what looks like a fight over the box. The second hand disappears out of frame.",
+        "The corner camera shows the tilted box hitting the table, the lid opening and two screwdrivers sliding towards the edge.",
+        "The side view and the original close-up recording both captured the same knock.",
+        "The side view shows one hand steadying the lid and the other stopping the screwdrivers. Mia holds it until the tools stop, then returns to the close-up.",
+        "Mia loses the opening sweep and gives up her cut on the drumbeat to make room."
       ],
       "mapping": [
-        "Telephoto close-up → highly salient hand movement with narrower context.",
-        "Fixed camera → verifies the overall sequence of actions at the same moment.",
-        "Usable medium shot → restores the key context that changes interpretation in the finished clip.",
-        "Caption and music rework → a concrete production cost of revising the framing."
+        "Crop out where the second hand lands → The same action becomes easier to misread.",
+        "Use the matching side view → Restore the link between the sliding tools and the reaching hand."
       ],
-      "boundary": "Every shot excludes information; a wider shot does not automatically contain all relevant context. Framing analysis explains how selection and salience affect interpretation, but a single crop is not enough to infer deliberate deception by the producer.",
-      "reflection": "When an authentic close-up is interpreted as a different relationship, what synchronized evidence would you use to decide whether the problem comes from the frame boundary rather than from something that happened at another moment?"
+      "boundary": "Seeing where a hand lands and what happens next can change how a shot reads. A wider angle helps only if the relevant detail is legible.",
+      "reflection": "If you saw a short clip of someone suddenly grabbing a teammate’s wrist, how would you describe what you saw and what footage would you look for?"
     },
     "moduleZh": {
-      "intro": "同一事件的不同镜头可以都真实，却因可见范围不同而改变观众最先形成的解释。",
-      "diagramTitle": "从近景误读到同时间码核对",
+      "intro": "十五秒的回顾片里，一只手伸出画框，看着像在抢箱子。林岚找到另一机位，才看清那只手挡住了什么。",
+      "diagramTitle": "从近景误读到看见同一刻",
       "diagramSteps": [
-        "收到对近景的不同理解",
-        "列出近景实际可见与画外信息",
-        "对齐固定机位、中景和同期声",
-        "重排镜头尺度与声音层次",
-        "保存参考轨与原版工程"
+        "近景留下疑问",
+        "用宽画面核实经过",
+        "用落桌声对齐画面",
+        "补上手的实际落点",
+        "在十五秒内让动作读得清"
       ],
       "diagramStepNotes": [
-        "负责人只据近景把动作理解成争抢。",
-        "近景看得见手部动作和箱盖，却看不见卡扣、滑动工具和桌面边缘。",
-        "同时间码显示卡扣先弹、工具滑动，随后两人压住箱盖。",
-        "短中景补语境，长焦保留细节，音乐让位给卡扣声。",
-        "宽画面作为核对材料保留，并未被当成唯一正确画面。"
+        "负责人以为两人在抢箱子，第二只手伸到哪里却不在画里。",
+        "墙角相机拍到箱子斜着落桌，盖子弹开，两把螺丝刀滑向桌沿。",
+        "侧面和近景的原素材都录到箱子磕桌的那一声。",
+        "侧面能看清一只手稳住箱盖，另一只手拦住螺丝刀。等工具停稳再切回近景。",
+        "林岚剪掉片头的扫拍，为侧面镜头留时间，也舍掉原来卡好的鼓点。"
       ],
       "mapping": [
-        "长焦近景 → 高显著性的手部动作，语境较窄。",
-        "固定机位 → 核对同一时刻的整体动作顺序。",
-        "可用中景 → 在成片中补足改变理解的关键语境。",
-        "字幕与音乐返工 → 取景修订产生的具体制作代价。"
+        "裁去第二只手的落点 → 同一个动作变得容易误读。",
+        "同步侧面镜头 → 补上工具滑动和伸手的关系。"
       ],
-      "boundary": "任何镜头都会排除信息；更宽的镜头也不会自动包含全部相关语境。框架分析说明选择与显著性如何影响理解，不能仅凭一次裁剪推断制作方故意欺骗。",
-      "reflection": "当一个真实近景被理解成另一种关系时，你会用哪些同期证据判断问题来自画面边界，而不是事情在另一个时刻发生了变化？"
+      "boundary": "看见手伸到哪里和动作的结果，可以改变对画面的解释。若远景小到看不清工具，仍要找能辨认的同期画面。",
+      "reflection": "只看一段有人突然拉住队友手腕的短视频，你会怎么描述画面，又要找什么同期证据？"
     },
     "references": [
       {
@@ -3328,10 +3332,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/arts-02-mixed-09-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "As the repair day winds down, Lin Lan has to finish a fifteen-second recap for the volunteers’ dinner that evening. Her favorite shot is a tight telephoto close-up: a middle-aged man presses both hands down on a toolbox lid while a younger volunteer reaches over and holds one corner. The frame is tight and the hand movements are clear, landing exactly on the musical accent she chose. The end logo and captions are already arranged around this cut.\n\nShe sends the rough cut to the event coordinator, who replies with a single question: “Why does this look like they’re fighting over the toolbox?” The coordinator was not at that table and can only judge from the image. Lin Lan watches the close-up again. It shows the two people only from the chest down to the top edge of the toolbox; the latch on the side of the lid and the edge of the table are outside the frame. The synchronized sound, however, catches a plastic latch snapping open, immediately followed by the sound of metal tools striking the tabletop.\n\nShe finds the fixed camera in the corner and aligns it to the same timecode. In the wide shot, the man is setting the toolbox down at an angle. The side latch pops open, the lid lifts, and two screwdrivers slide from the tray toward the table edge. He quickly presses the lid down while the volunteer holds the other corner, keeping the box from tipping farther. Lin Lan returns to the frontal medium shot. People block its beginning but walk out of frame just before the latch opens. In that brief interval, the tools, box corner, and reaching hands are all still clear.\n\nLin Lan gives up the smoother continuous close-up she originally preferred. She shifts the telephoto shot later so that less than a second of the medium shot appears first, then cuts back to the hands pressing the lid. Moving the shot puts the caption over the man’s shoulder, so she has to rearrange two lines of text. To make the latch audible, she also lowers the music that had originally covered the whole clip. The video is still fifteen seconds long, but the edit has to be rebuilt.\n\nThe whole table in the fixed-camera view occupies less than half the screen; the screwdrivers are barely recognizable. Lin Lan leaves that view on a reference track and moves only the short medium-shot fragment into the finished cut. With the other two views switched off, she plays it from the start: the latch snaps, the tools slide outward, and two hands press the box down. The half-second gap originally left for the music now has room for the plastic latch sound.\n\nBefore the dinner, Lin Lan saves both the new version and the original project. On the timeline, the fixed-camera footage remains on a reference track, the medium and telephoto shots sit on the main track, and the original continuous close-up is still preserved underneath rather than deleted. The exported clip ends on the closed toolbox being pushed back beside a numbered basket.",
-    "storyBodyZh": "修理日快结束时，林岚要赶一段十五秒回顾片，晚上的志愿者聚餐就要播放。她最喜欢的一条长焦近景里，一位中年男子双手压住工具箱盖，旁边的年轻志愿者也伸手按住箱角。画面紧，手部动作清楚，正好卡在她选好的音乐重拍上；片尾标志和字幕也已经按这个切法排好。\n\n粗剪发给活动负责人看，对方只回了一句：“这里怎么像在抢箱子？”负责人当时不在那张桌旁，只能按画面判断。林岚重新看近景：画面只到两个人的胸口和箱盖上沿，看不见箱盖侧面的卡扣，也看不见桌面边缘。同期声却录到塑料扣弹响，紧接着是金属工具碰到桌面的声音。\n\n她先找墙角固定机位，对到同一时间码。宽画面里，男子正把工具箱斜着放上桌，侧面的卡扣突然弹开，盖子翘起，两把螺丝刀从托盘滑向桌边。他赶紧压下箱盖，志愿者按住另一角，才没让箱子继续倾斜。林岚再拖回正面中景：来往的人挡住了开头，却在卡扣弹开前走出了画面。那不到一秒里，工具、箱角和伸来的手都还看得清。\n\n林岚因此舍掉原先最顺的连续近景。她把长焦镜头往后挪，让不到一秒的中景先出现，再切回压盖的手部。镜头一动，字幕压到人物肩上，她又重排两行文字；为了让卡扣声听清，她把原先铺满全段的音乐压低了一点。十五秒没变长，剪辑却重新做了一遍。\n\n固定机位里的整张桌子占不到半个屏幕，螺丝刀几乎认不出来。林岚把它留在参考轨，只把中景的那一小段拖进成片。她关掉另外两路画面，从头播放：先是卡扣一响，工具往外滑，接着两只手压住箱子。原本为音乐留出的半秒空隙，现在刚好容下那声塑料扣响。\n\n聚餐前，林岚保存了新版本和原版工程。时间线上，固定机位停在参考轨，中景和长焦排在主轨，原来的连续近景仍留在下方没有删除。导出片最后一帧，是扣好的工具箱被推回写着编号的篮子旁。",
-    "explanation": "Visual framing uses boundaries, camera position, distance, and composition to shape what is visible and what becomes salient. An action in a close-up can be completely real yet be interpreted as a different relationship when crucial simultaneous context falls outside the frame.\n\nCropping is unavoidable, and a wider shot is not omniscient. Matching footage by timecode and synchronized sound helps distinguish information omitted at the same moment from a situation that actually changed later.",
-    "explanationZh": "影像框架通过边界、机位、距离和构图决定可见信息与显著性。近景中的动作可以完全真实，却因关键同时语境落在画外而被理解成另一种关系。\n\n裁剪不可避免，宽镜头也不是全知。用同时间码画面和同期声核对，可区分“同一时刻被省略的信息”与“事情后来发生了变化”。"
+    "storyBody": "“Why does this look like they’re fighting over the toolbox?”\n\nMia paused the video. One hand was pressing down on the lid. Another reached towards the box and went out of frame just as it got there. It was the recap of the community repair day, due before dinner so they could show it while everyone ate.\n\n“I was greeting people at the door. I didn’t see what happened at that table.” The coordinator picked up her coat. “I’m getting the food. I’ll be back before six. Can you take another look?”\n\nMia rewound. A drum hit and both hands entered the frame at once. She’d nudged the cut back and forth the night before to get that right. She watched the second hand vanish and turned off the music.\n\nThe camera in the corner had caught the whole table. Mia zoomed in. One end of the toolbox touched the table first. The volunteer was still holding up the other end. The box hit the table and the lid, which hadn’t latched properly, sprang open. With the box still tilted, two screwdrivers slid out of the low end and across the table towards the edge.\n\nThe volunteer pressed down on the lid to steady the box. The person beside them laid a hand across the edge of the table. Both screwdrivers bumped against the back of that hand and stopped. The original close-up had cut off the spot where the hand stopped the tools.\n\nWhen Mia zoomed back out, the screwdrivers shrank to two thin lines again. She found the footage from the side and matched it to the original close-up footage using the knock of the toolbox hitting the table. From the side you could see the edge of the table, one hand coming down onto the lid and the other getting in front of the tools.\n\nShe held the side shot until the screwdrivers stopped, then cut back to the close-up of the hand on the lid. The video was a few seconds too long. Mia had to lose the opening shot that swept over a neat row of tools. She kept “Saturday Community Repair Day” at the start. The clip was back to fifteen seconds. Her favourite close-up was still there, but it had missed its beat. She turned down the music so you could hear the box hit the table.\n\nThe coordinator came back with the hot food and Mia turned the laptop towards her. As the screwdrivers slid towards the edge, the coordinator set the food down.\n\n“Oh, that’s what the other hand was reaching for.”\n\nMia sent her the new cut.",
+    "storyBodyZh": "“这里怎么像在抢箱子？”\n\n林岚按下暂停。一只手压着箱盖，另一只手伸过来，刚伸到箱边就出了画。那是社区维修日的回顾片，饭前要交，聚餐时就放。\n\n“我当时在门口接人，没看见这桌。”负责人拿起外套，“我去取菜，六点前回来。你再看看？”\n\n林岚把片子往回拖。鼓点一落，两只手同时伸进画面。为了卡上这一下，她昨晚挪了好几次。她盯着那只出了画的手，把音乐关了。\n\n墙角的相机拍到了整张桌子。林岚放大一看，才看清箱子一头先挨了桌面，提箱子的人还攥着另一头。箱子磕到桌面，没扣牢的盖子弹开了。箱子还斜着，两把螺丝刀从低的那头滑到桌上，直往桌沿去。\n\n提箱子的人压住盖子，稳住箱身。旁边那个人把手横在桌边，两把螺丝刀撞在手背上，停了。原来的近景把这只手拦住工具的地方裁掉了。\n\n可墙角那条画面一恢复原样，螺丝刀又只剩两道细线。林岚找出侧面拍的那条。她用箱子磕到桌面那一声，把侧面画面和近景的原素材对齐。侧面看得见桌沿，也看得清两只手一只落在箱盖，一只挡在工具前面。\n\n她把侧面那段留到螺丝刀停住，再接回压着箱盖的近景。全片多出了几秒。她只好删掉开头扫过一排工具的漂亮镜头，片头留下“周六社区维修日”。片子又回到十五秒。她喜欢的近景还在，已经落不到原来那个鼓点上了。她把音乐放低，让箱子落桌的声音露出来。\n\n负责人提着热菜回来，林岚把电脑转向她。螺丝刀滑到桌边时，她把菜放下。\n\n“哦，另一只手是伸过去挡这个的。”\n\n林岚把新版发给了负责人。",
+    "explanation": "That’s what framing does. The close-up showed one hand pressing on the lid, but left out what the other hand was stopping. The side view captured the missing action at the same moment and gave the viewer a reason to rethink the scene. Even a wider shot won’t help if the tools are too small to make out. When you watch a clip, ask what happened just before the action and where the hand landed. Seeing how it happened still leaves room for uncertainty about someone’s motive.",
+    "explanationZh": "这就是取景。近景拍到一只手压着箱盖，第二只手要挡的东西却在画外。侧面镜头补上了同一时刻的动作，观众才有理由改口。画面再宽，工具小得看不清也没用。看片时，可以问自己两件事：动作之前发生了什么？手最后落在哪里？看清动作经过以后，仍不能单凭这几秒断定一个人的动机。"
   },
   {
     "id": "0212-affordance",
@@ -3342,87 +3346,93 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "时尚、室内与工业设计",
     "title": "The Green Pull Loop",
     "titleZh": "那只绿色拉环",
-    "summary": "Before opening time, Xiaoran has to unfold the last display cart so her group can hang its prints. A green arrow tells her where and in which direction to act, but it does not solve the problem of a thin handle that is hard to grip. Only when the gripping method and preload are changed within the adjustable latch’s reliable locking range can she actually perform the action.",
-    "summaryZh": "开放前，小然必须展开最后一辆展车才能挂上自己组的版画。绿色箭头让她知道从哪里、往哪边操作，却没有解决薄手柄难抓的问题；只有在可调搭扣保持可靠锁闭的前提下改变抓握方式和预紧，她才真正能完成这个动作。",
+    "summary": "Nora follows the green arrow and still can’t open the display panel. Then Ben sees how she lifts her bag of prints.",
+    "summaryZh": "小然明明照着绿箭头拉，展板还是打不开。陆遥看她拎起装画的布袋，发现了另一种抓法。",
     "storyParagraphs": [
-      "The community arts centre’s children’s print exhibition opened at ten, and at nine-twenty one folding display cart was still closed. Xiaoran was responsible for hanging her group’s six prints on that panel, and the works were already laid out in order on the floor. The side of the cart used an adjustable toggle latch with a threaded hook to hold the panel closed. The installer normally lifted the flat handle, which sat close to the cart body, and pulled it outward. Lu Yao had tried it himself the day before and found it easy, so he had not listed it as a setup problem.",
-      "Xiaoran copied the motion she had seen the day before, but her fingertips kept slipping off the thin handle. She asked Aunt Zhou, who was steadying the cart nearby, to help. Aunt Zhou understood that the handle had to be pulled outward, but her finger joints were not well suited to pinching it from the narrow gap. Neither of them forced the panel. With less than forty minutes before opening, what worried Xiaoran most was that her six prints still had nowhere to hang.",
-      "Lu Yao first made an arrow from green tape, placed it beside the handle, and wrote “pull outward.” Xiaoran immediately found the starting point and stopped trying the wrong direction, but she still could not get a secure grip. Aunt Zhou followed the arrow and still struggled to generate the initial pull. Another volunteer passing by opened it easily. Lu Yao left the arrow in place and inspected the latch itself. Its threaded hook was designed to adjust the amount of tension, and it had been tightened more than usual before transport so the panel would not rattle on the cart.",
-      "He threaded a piece of wide webbing through the existing hole at the end of the handle and tied a short loop large enough for several fingers. Then he backed off the threaded hook only until the handle could still close fully and the two panels remained firmly drawn together. After every adjustment, he latched it again and shook the panel lightly to check that nothing was loose. Xiaoran could now hook her fingers through the webbing loop and pull the latch open; Aunt Zhou could also move the handle with four fingers. Lu Yao did not loosen the hook any further.",
-      "At nine forty-seven, Xiaoran unfolded the panel and, with a classmate, clipped the six prints into place. The green arrow was moved to the base of the webbing loop so a first-time user could still see where to begin; the loop stayed on the latch. When they packed up after closing, Xiaoran removed the last print, folded the panel back into its transport position with her classmate, and then fastened the toggle latch shut. She pushed the panel to check that it did not move, pressed the webbing loop into the small clip on the side of the cart so it would not catch on a frame during transport, and left the green arrow in place. A little ink from the afternoon remained on one corner of the tape."
+      "“Pull it outwards.” Ben pointed to the arrow he’d just stuck on.",
+      "“I am.” Nora tried again. Her fingertips slipped off the flat latch handle. The display panel stayed folded against the cart.",
+      "The print exhibition opened at ten. Nora had six prints to hang. The panel next to hers already had four up, and all six of hers were still at her feet. Ben had tried the latch yesterday and flipped it open easily. After watching Nora fumble with it today, he figured she hadn’t found the right spot, so he’d cut an arrow out of green tape.",
+      "May came to steady the cart. Nora stepped aside and pointed at the arrow. May tried to get her thumb under the handle, with her forefinger on top. She switched hands and managed to pinch the very edge.",
+      "“I know which way to pull. I can barely get hold of it.”",
+      "Someone came past with a cart full of frames. Nora crouched and slipped the six prints into a cloth bag to keep them out from under the wheels. She hooked three fingers through a strap and hung the bag from the cart handle.",
+      "Ben watched the bag swing once or twice, then looked down at the latch handle.",
+      "He found a length of green webbing in the toolbox, slipped it through the hole at the end of the latch handle and made a loop.",
+      "Nora put three fingers through it and pulled. The latch released.",
+      "“You try, May.” Nora snapped the latch shut and held the cart. May hooked a few fingers through the loop and gave it a tug. The latch opened.",
+      "They unfolded the panel. Nora lifted down her bag and hung the prints one by one. The first was crooked. May stood a little way back and showed her which corner to lift.",
+      "They took the prints down that evening. Nora folded the panel against the cart, secured the latch and gave the panel a push. It held firm. The green loop was still sticking out. She tucked it into a clip on the side so it wouldn’t snag on a frame along the way."
     ],
     "storyParagraphsZh": [
-      "社区艺术中心十点开儿童版画展，九点二十还剩最后一辆折叠展车没展开。小然负责把自己组的六张版画挂到那块立板上，作品已经按顺序排在地上。展车侧面用一只带螺纹挂钩的可调拉紧搭扣锁住立板；安装师傅平时掀起贴近车身的扁平手柄，再向外扳开。陆遥前一天自己试过，很顺，没把它列进布展问题。",
-      "小然照着昨天见过的动作去掀，指尖却总从薄手柄上滑开。她叫正在旁边扶车的周阿姨帮忙；周阿姨知道该往外扳，手指关节却不太适合从那条窄缝里夹住手柄。两个人都停在搭扣前，没有硬掰立板。离开门不到四十分钟，小然最急的是自己的六张画还没有墙可挂。",
-      "陆遥先拿绿色胶带做了一个箭头，贴在手柄旁边，又写上“向外拉”。小然马上找到起手位置，也不再试错方向，可手指依旧抓不牢；周阿姨照着箭头做，仍很难起力。路过的另一名志愿者却顺手打开了。陆遥于是留下箭头，转而检查这个搭扣本身：它的螺纹挂钩本来就用于调节拉紧程度，前一天运输前被调得偏紧，以免立板在车上晃动。",
-      "他把一条宽织带穿过手柄末端原有的小孔，打成能伸进几根手指的短环；随后只回调螺纹挂钩到手柄仍能完全扣到底、两块板仍被拉紧的位置。每调一次，他都重新扣合，再抓住立板轻晃确认没有松动。小然用手指勾住织带环后能把搭扣拉开；周阿姨也能用四指带动手柄。陆遥没有再继续放松挂钩。",
-      "九点四十七，小然把立板展开，和同伴把六张版画依次夹上去。绿色箭头被移到织带根部，第一次来的人仍能看出从哪里开始；织带留在搭扣上。闭馆收车时，小然先摘下最后一张版画，和同伴把立板折回运输位置，再把拉紧搭扣扣紧。她推了推板面，确认没有晃动，把织带环压进车侧的小夹片里，免得运输时勾住画框。绿色箭头还贴在拉环根部，边角沾着一点下午留下的油墨。"
+      "“往外拉。”陆遥指了指他刚贴的箭头。",
+      "“我就是往外呀。”小然又试了一次。指尖从扁扁的扣柄上滑开，展板还扣在车上。",
+      "十点开版画展，小然负责挂六张画。隔壁的展板已经挂到第四张，她的六张还排在脚边。陆遥昨天试过这个扣子，伸手一扳就开了。刚刚看小然摸了半天，他以为她没找对地方，剪了个绿箭头贴在旁边。",
+      "周姨过来扶车。小然让出位置，指了指箭头。周姨把拇指往扣柄底下探，食指压在上面。她换了只手，才捏住一点边。",
+      "“我知道该往哪儿拉。就这么一点，捏不牢。”",
+      "有人推着一车画框经过。小然蹲下，把六张画收进布袋，免得被轮子轧着。她用三根手指勾起提带，把袋子挂到车把上。",
+      "陆遥看着布袋晃了两下，低头又看了看扣柄。",
+      "他从工具盒里找出一截绿色织带，从扣柄末端的小孔穿过去，做成一个拉环。",
+      "小然把三根手指伸进去，往外一拉。展板上的扣子松开了。",
+      "“周姨，你试试。”小然把扣子重新扣上，这回轮到她扶车。周姨把几根手指勾进环里，一拉，扣子开了。",
+      "两人把展板展开。小然取下布袋，一张张往上挂。第一张有点歪，周姨隔着半步给她比了比。",
+      "傍晚两人收画。小然把展板折回车上，扣好扣子，推了推板子。没晃。绿环还翘在外面，她把它塞进车侧的小夹子，免得路上挂住画框。"
     ],
     "conceptName": "Affordance",
     "conceptNameZh": "可供性（Affordance）",
     "explanationParagraphs": [
-      "In J. J. Gibson’s ecological theory of perception, an affordance is an action possibility offered by the environment relative to the capabilities of a particular actor. It is not a fixed list of functions possessed by an object in isolation, but a relation between actor and environment. The same latch can therefore offer different degrees of graspability, pullability, or operability to people with different grips, hand abilities, or bodily conditions.",
-      "Don Norman later emphasized the distinction between affordances and signifiers. Arrows, labels, shapes, and other perceptible cues can indicate where to start or how to act, but the cue itself does not necessarily create a new action possibility. In the story, the green arrow improves discovery and directional understanding; the webbing loop changes the grasping condition, while the threaded hook changes the required force only within a range that still allows reliable closure. These changes expand the action for some users, but they do not imply universal suitability for every body."
+      "The green arrow tells you which way to pull. The green loop gives your fingers something to hook onto. In design, an affordance is something a person can actually do with an object. Ben could open the latch with a pinch. Nora and May could pull it open once they had a loop to hook their fingers through."
     ],
     "explanationParagraphsZh": [
-      "在 J. J. Gibson 的生态知觉理论中，可供性（affordance）指环境相对于某个行动者能力所提供的行动可能。它不是物体孤立拥有的一张固定功能清单，而是行动者与环境之间的关系。因此，同一个搭扣对抓握方式、手部能力或身体条件不同的人，可能提供不同程度的可抓、可拉和可操作机会。",
-      "Don Norman 后来强调要区分 affordance 与 signifier（行动提示／意符）。箭头、标签、形状等线索可以告诉人“从哪里开始、往哪里操作”，但提示本身不一定创造新的行动可能。故事里，绿色箭头改善了发现和方向判断；织带拉环改变了抓握条件，而可调螺纹挂钩只在仍能可靠扣合的范围内改变所需操作力。这样的修改扩大了部分使用者能完成的动作，并不意味着对所有身体条件都普遍有效。"
+      "绿箭头告诉人往哪儿拉，绿环让手指有地方勾住。设计里的可供性，讲的是一件东西对眼前这个人来说，实际能怎么用。同一只扣子，陆遥两指一捏就能扳开，小然和周姨用几根手指勾住环才拉得动。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "设计使用问题时，可以分开问两件事：使用者是否知道该从哪里开始，以及在自己的能力与当前结构关系下是否真的能完成动作。提示可以改善前者，却不自动解决后者。",
-      "diagramTitle": "从看见提示到获得可行动的条件",
+      "intro": "小然明明照着绿箭头拉，展板还是打不开。陆遥看她拎起装画的布袋，发现了另一种抓法。",
+      "diagramTitle": "从看见箭头到真正拉得动",
       "diagramSteps": [
-        "确定谁要完成什么具体任务",
-        "观察提示前后的实际失败点",
-        "区分行动提示与行动可能",
-        "只修改真实可调的结构条件",
-        "在可靠性边界内由具体使用者验证"
+        "同一个扣子，有人扳得开",
+        "箭头把方向说清",
+        "从布袋发现另一种抓法",
+        "让几根手指能勾住",
+        "检查收车时还能扣牢"
       ],
       "diagramStepNotes": [
-        "小然需要在开门前展开最后一辆展车，才能挂上自己组的六张版画。",
-        "箭头加入后，她已经知道起手位置和方向，却仍因薄手柄难抓而打不开，说明失败不只来自看不懂。",
-        "绿色箭头是 signifier；真正的操作困难来自手与扁平手柄、所需起始力之间的关系。",
-        "搭扣原有的螺纹挂钩可以调节拉紧程度；陆遥回调预紧，并用织带环改善抓握，随后逐次检查扣合。",
-        "小然能用修改后的结构完成展开，闭馆时也能把立板折回并可靠扣紧；这只说明对这些具体使用者和任务有效，并不等于对所有身体条件普遍适用。"
+        "陆遥昨天一扳就开。小然和周姨用指尖却捏不牢扁扣柄。",
+        "两人知道该往外拉，手还是抓不牢。",
+        "小然用三根手指勾住提带，就能把布袋拎起来。",
+        "陆遥在扣柄原有的小孔穿上织带，做成拉环。小然和周姨分别试开。",
+        "小然折回展板，扣上后推一推，再把拉环夹好，免得它挂住画框。"
       ],
       "mapping": [
-        "贴近车身的扁平手柄 → 实际抓握条件会与不同使用者能力形成不同关系。",
-        "绿色箭头与“向外拉” → signifier，改善位置和方向的可发现性，但不自动改变抓握能力。",
-        "宽织带拉环 → 改变手与手柄的接触方式，使部分使用者获得更可行的拉动方式。",
-        "可调螺纹挂钩的小幅回调 → 在原结构允许的范围内降低不必要的预紧，同时以扣合和晃动检查守住可靠性。",
-        "展开时可操作、收拢后仍能可靠扣紧 → 修改必须同时满足可行动性与原本的固定功能。"
+        "绿箭头 → 提示往外拉。",
+        "织带环 → 多了用几根手指勾拉的办法。"
       ],
-      "boundary": "可供性不是“看起来像能按、能拉”的同义词，也不是所有视觉提示的总称。signifier 负责提示可能的行动；尺寸、力量、身体能力、经验、约束与环境共同影响行动是否实际可行。一次结构修改也不会自动适合所有人，设计仍需针对具体任务、使用者范围与安全可靠性验证。",
-      "reflection": "为什么加上绿色箭头后小然仍打不开搭扣，而织带环与有限度的预紧调整却改变了她能够采取的动作？"
+      "boundary": "拉环让小然和周姨能换一种抓法，也多了一个可能挂住画框的地方。其他人能不能用、运输时能不能扣牢，都得按实际条件检查。",
+      "reflection": "旋钮上的箭头已经很清楚，戴厚手套的人还是转不动。你准备先看他操作的哪一步？"
     },
     "module": {
-      "intro": "When analyzing a use problem, separate two questions: does the person know where to begin, and can that person actually perform the action given their capabilities and the current structure? A signifier can improve the first without automatically solving the second.",
-      "diagramTitle": "From Seeing the Cue to Having a Real Action Possibility",
+      "intro": "Nora follows the green arrow and still can’t open the display panel. Then Ben sees how she lifts her bag of prints.",
+      "diagramTitle": "From seeing the arrow to being able to pull",
       "diagramSteps": [
-        "Identify who needs to perform which specific task",
-        "Observe where action still fails before and after adding a cue",
-        "Distinguish an action cue from an action possibility",
-        "Modify only structural conditions that are genuinely adjustable",
-        "Validate with specific users while preserving reliable function"
+        "Same latch, different hands",
+        "The arrow clarifies the direction",
+        "The cloth bag suggests a different grip",
+        "Give several fingers something to hook",
+        "Check the latch still holds for transport"
       ],
       "diagramStepNotes": [
-        "Xiaoran’s immediate task is concrete: unfold the final display cart before opening so her group’s six prints can be hung.",
-        "After the arrow is added, she knows the starting point and direction, yet still cannot open the latch because the thin handle is difficult to grip; the failure is not only a comprehension problem.",
-        "The green arrow is a signifier; the practical difficulty comes from the relation between the hand, the flat handle, and the initial force required.",
-        "The latch’s threaded hook already allows its tension to be adjusted. Lu Yao reduces preload and adds a webbing grip, checking closure after each adjustment.",
-        "Xiaoran can use the modified structure to open the cart and later fold it back and latch it securely. That supports these specific users and this task, not a universal claim about every body."
+        "Ben opened it easily the day before. Nora and May can barely pinch the flat handle.",
+        "Nora and May know which way to pull, but still struggle to get a grip.",
+        "Nora can lift the bag by hooking three fingers through the strap.",
+        "Ben threads webbing through the hole already in the handle. Nora and May both try the new loop.",
+        "Nora folds the panel, closes the latch and gives the panel a push. She clips the loop away so it won’t snag on a frame."
       ],
       "mapping": [
-        "The flat handle close to the cart body → The actual grasping condition relates differently to different users’ capabilities.",
-        "The green arrow and “pull outward” → A signifier that improves discoverability of location and direction but does not automatically improve grasping ability.",
-        "The wide webbing loop → Changes the hand-handle contact relation and gives some users a more workable pulling action.",
-        "A small adjustment to the threaded hook → Reduces unnecessary preload within the latch’s existing adjustment range while retaining reliable closure through repeated checks.",
-        "Operable when unfolding and still secure when folded for transport → A modification must improve action possibility without removing the latch’s original holding function."
+        "Green arrow → A cue to pull outwards.",
+        "Webbing loop → A grip that lets several fingers share the pull."
       ],
-      "boundary": "Affordance is not simply another word for “looks pressable” or “looks pullable,” and it is not a general name for all visual cues. Signifiers indicate possible actions; dimensions, strength, bodily capabilities, experience, constraints, and environment all affect whether an action is actually feasible. A modification that works for one set of users does not automatically work for everyone, so design still requires validation against specific tasks, user ranges, and safety or reliability requirements.",
-      "reflection": "Why could Xiaoran still not open the latch after the green arrow showed her what to do, while the webbing loop and limited preload adjustment changed what action she could actually perform?"
+      "boundary": "The loop gives Nora and May another way to grip, and it can catch on a frame. Check that the latch holds in transport and that the loop works for the people who will use it.",
+      "reflection": "The arrow on a knob is clear, but someone wearing thick gloves still can’t turn it. What part of their attempt would you watch first?"
     },
     "referencesZh": [
       {
@@ -3436,6 +3446,12 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "citation": "Norman, D. A. (2008). Signifiers, not affordances. interactions, 15(6), 18–19.",
         "url": "https://jnd.org/signifiers-not-affordances/",
         "use": "用于区分 affordance 与 signifier：可感知线索可以指示行动位置或方式，但不应与实际行动可能本身混为一谈；链接为作者可直接阅读版本。"
+      },
+      {
+        "id": "mit-learnability-affordances",
+        "citation": "MIT, Design for the Web. Lecture 3: Learnability.",
+        "url": "https://designftw.mit.edu/lectures/learnability/",
+        "use": "区分实际能做的动作和指示动作的线索。"
       }
     ],
     "references": [
@@ -3450,6 +3466,12 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "citation": "Norman, D. A. (2008). Signifiers, not affordances. interactions, 15(6), 18–19.",
         "url": "https://jnd.org/signifiers-not-affordances/",
         "use": "Used to distinguish affordances from signifiers: perceptible cues can indicate where or how to act, but should not be conflated with the action possibility itself. The link is the author-readable version."
+      },
+      {
+        "id": "mit-learnability-affordances",
+        "citation": "MIT, Design for the Web. Lecture 3: Learnability.",
+        "url": "https://designftw.mit.edu/lectures/learnability/",
+        "use": "Distinguishes what people can actually do from the cues that indicate a possible action."
       }
     ],
     "qualityGate": {
@@ -3459,10 +3481,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The community arts centre’s children’s print exhibition opened at ten, and at nine-twenty one folding display cart was still closed. Xiaoran was responsible for hanging her group’s six prints on that panel, and the works were already laid out in order on the floor. The side of the cart used an adjustable toggle latch with a threaded hook to hold the panel closed. The installer normally lifted the flat handle, which sat close to the cart body, and pulled it outward. Lu Yao had tried it himself the day before and found it easy, so he had not listed it as a setup problem.\n\nXiaoran copied the motion she had seen the day before, but her fingertips kept slipping off the thin handle. She asked Aunt Zhou, who was steadying the cart nearby, to help. Aunt Zhou understood that the handle had to be pulled outward, but her finger joints were not well suited to pinching it from the narrow gap. Neither of them forced the panel. With less than forty minutes before opening, what worried Xiaoran most was that her six prints still had nowhere to hang.\n\nLu Yao first made an arrow from green tape, placed it beside the handle, and wrote “pull outward.” Xiaoran immediately found the starting point and stopped trying the wrong direction, but she still could not get a secure grip. Aunt Zhou followed the arrow and still struggled to generate the initial pull. Another volunteer passing by opened it easily. Lu Yao left the arrow in place and inspected the latch itself. Its threaded hook was designed to adjust the amount of tension, and it had been tightened more than usual before transport so the panel would not rattle on the cart.\n\nHe threaded a piece of wide webbing through the existing hole at the end of the handle and tied a short loop large enough for several fingers. Then he backed off the threaded hook only until the handle could still close fully and the two panels remained firmly drawn together. After every adjustment, he latched it again and shook the panel lightly to check that nothing was loose. Xiaoran could now hook her fingers through the webbing loop and pull the latch open; Aunt Zhou could also move the handle with four fingers. Lu Yao did not loosen the hook any further.\n\nAt nine forty-seven, Xiaoran unfolded the panel and, with a classmate, clipped the six prints into place. The green arrow was moved to the base of the webbing loop so a first-time user could still see where to begin; the loop stayed on the latch. When they packed up after closing, Xiaoran removed the last print, folded the panel back into its transport position with her classmate, and then fastened the toggle latch shut. She pushed the panel to check that it did not move, pressed the webbing loop into the small clip on the side of the cart so it would not catch on a frame during transport, and left the green arrow in place. A little ink from the afternoon remained on one corner of the tape.",
-    "storyBodyZh": "社区艺术中心十点开儿童版画展，九点二十还剩最后一辆折叠展车没展开。小然负责把自己组的六张版画挂到那块立板上，作品已经按顺序排在地上。展车侧面用一只带螺纹挂钩的可调拉紧搭扣锁住立板；安装师傅平时掀起贴近车身的扁平手柄，再向外扳开。陆遥前一天自己试过，很顺，没把它列进布展问题。\n\n小然照着昨天见过的动作去掀，指尖却总从薄手柄上滑开。她叫正在旁边扶车的周阿姨帮忙；周阿姨知道该往外扳，手指关节却不太适合从那条窄缝里夹住手柄。两个人都停在搭扣前，没有硬掰立板。离开门不到四十分钟，小然最急的是自己的六张画还没有墙可挂。\n\n陆遥先拿绿色胶带做了一个箭头，贴在手柄旁边，又写上“向外拉”。小然马上找到起手位置，也不再试错方向，可手指依旧抓不牢；周阿姨照着箭头做，仍很难起力。路过的另一名志愿者却顺手打开了。陆遥于是留下箭头，转而检查这个搭扣本身：它的螺纹挂钩本来就用于调节拉紧程度，前一天运输前被调得偏紧，以免立板在车上晃动。\n\n他把一条宽织带穿过手柄末端原有的小孔，打成能伸进几根手指的短环；随后只回调螺纹挂钩到手柄仍能完全扣到底、两块板仍被拉紧的位置。每调一次，他都重新扣合，再抓住立板轻晃确认没有松动。小然用手指勾住织带环后能把搭扣拉开；周阿姨也能用四指带动手柄。陆遥没有再继续放松挂钩。\n\n九点四十七，小然把立板展开，和同伴把六张版画依次夹上去。绿色箭头被移到织带根部，第一次来的人仍能看出从哪里开始；织带留在搭扣上。闭馆收车时，小然先摘下最后一张版画，和同伴把立板折回运输位置，再把拉紧搭扣扣紧。她推了推板面，确认没有晃动，把织带环压进车侧的小夹片里，免得运输时勾住画框。绿色箭头还贴在拉环根部，边角沾着一点下午留下的油墨。",
-    "explanation": "In J. J. Gibson’s ecological theory of perception, an affordance is an action possibility offered by the environment relative to the capabilities of a particular actor. It is not a fixed list of functions possessed by an object in isolation, but a relation between actor and environment. The same latch can therefore offer different degrees of graspability, pullability, or operability to people with different grips, hand abilities, or bodily conditions.\n\nDon Norman later emphasized the distinction between affordances and signifiers. Arrows, labels, shapes, and other perceptible cues can indicate where to start or how to act, but the cue itself does not necessarily create a new action possibility. In the story, the green arrow improves discovery and directional understanding; the webbing loop changes the grasping condition, while the threaded hook changes the required force only within a range that still allows reliable closure. These changes expand the action for some users, but they do not imply universal suitability for every body.",
-    "explanationZh": "在 J. J. Gibson 的生态知觉理论中，可供性（affordance）指环境相对于某个行动者能力所提供的行动可能。它不是物体孤立拥有的一张固定功能清单，而是行动者与环境之间的关系。因此，同一个搭扣对抓握方式、手部能力或身体条件不同的人，可能提供不同程度的可抓、可拉和可操作机会。\n\nDon Norman 后来强调要区分 affordance 与 signifier（行动提示／意符）。箭头、标签、形状等线索可以告诉人“从哪里开始、往哪里操作”，但提示本身不一定创造新的行动可能。故事里，绿色箭头改善了发现和方向判断；织带拉环改变了抓握条件，而可调螺纹挂钩只在仍能可靠扣合的范围内改变所需操作力。这样的修改扩大了部分使用者能完成的动作，并不意味着对所有身体条件都普遍有效。"
+    "storyBody": "“Pull it outwards.” Ben pointed to the arrow he’d just stuck on.\n\n“I am.” Nora tried again. Her fingertips slipped off the flat latch handle. The display panel stayed folded against the cart.\n\nThe print exhibition opened at ten. Nora had six prints to hang. The panel next to hers already had four up, and all six of hers were still at her feet. Ben had tried the latch yesterday and flipped it open easily. After watching Nora fumble with it today, he figured she hadn’t found the right spot, so he’d cut an arrow out of green tape.\n\nMay came to steady the cart. Nora stepped aside and pointed at the arrow. May tried to get her thumb under the handle, with her forefinger on top. She switched hands and managed to pinch the very edge.\n\n“I know which way to pull. I can barely get hold of it.”\n\nSomeone came past with a cart full of frames. Nora crouched and slipped the six prints into a cloth bag to keep them out from under the wheels. She hooked three fingers through a strap and hung the bag from the cart handle.\n\nBen watched the bag swing once or twice, then looked down at the latch handle.\n\nHe found a length of green webbing in the toolbox, slipped it through the hole at the end of the latch handle and made a loop.\n\nNora put three fingers through it and pulled. The latch released.\n\n“You try, May.” Nora snapped the latch shut and held the cart. May hooked a few fingers through the loop and gave it a tug. The latch opened.\n\nThey unfolded the panel. Nora lifted down her bag and hung the prints one by one. The first was crooked. May stood a little way back and showed her which corner to lift.\n\nThey took the prints down that evening. Nora folded the panel against the cart, secured the latch and gave the panel a push. It held firm. The green loop was still sticking out. She tucked it into a clip on the side so it wouldn’t snag on a frame along the way.",
+    "storyBodyZh": "“往外拉。”陆遥指了指他刚贴的箭头。\n\n“我就是往外呀。”小然又试了一次。指尖从扁扁的扣柄上滑开，展板还扣在车上。\n\n十点开版画展，小然负责挂六张画。隔壁的展板已经挂到第四张，她的六张还排在脚边。陆遥昨天试过这个扣子，伸手一扳就开了。刚刚看小然摸了半天，他以为她没找对地方，剪了个绿箭头贴在旁边。\n\n周姨过来扶车。小然让出位置，指了指箭头。周姨把拇指往扣柄底下探，食指压在上面。她换了只手，才捏住一点边。\n\n“我知道该往哪儿拉。就这么一点，捏不牢。”\n\n有人推着一车画框经过。小然蹲下，把六张画收进布袋，免得被轮子轧着。她用三根手指勾起提带，把袋子挂到车把上。\n\n陆遥看着布袋晃了两下，低头又看了看扣柄。\n\n他从工具盒里找出一截绿色织带，从扣柄末端的小孔穿过去，做成一个拉环。\n\n小然把三根手指伸进去，往外一拉。展板上的扣子松开了。\n\n“周姨，你试试。”小然把扣子重新扣上，这回轮到她扶车。周姨把几根手指勾进环里，一拉，扣子开了。\n\n两人把展板展开。小然取下布袋，一张张往上挂。第一张有点歪，周姨隔着半步给她比了比。\n\n傍晚两人收画。小然把展板折回车上，扣好扣子，推了推板子。没晃。绿环还翘在外面，她把它塞进车侧的小夹子，免得路上挂住画框。",
+    "explanation": "The green arrow tells you which way to pull. The green loop gives your fingers something to hook onto. In design, an affordance is something a person can actually do with an object. Ben could open the latch with a pinch. Nora and May could pull it open once they had a loop to hook their fingers through.",
+    "explanationZh": "绿箭头告诉人往哪儿拉，绿环让手指有地方勾住。设计里的可供性，讲的是一件东西对眼前这个人来说，实际能怎么用。同一只扣子，陆遥两指一捏就能扳开，小然和周姨用几根手指勾住环才拉得动。"
   },
   {
     "id": "0212-ergonomics",
@@ -3473,91 +3495,89 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "时尚、室内与工业设计",
     "title": "The Snaps Before Four",
     "titleZh": "四点前的按扣",
-    "summary": "Twenty-four stage jackets have to be loaded by four. After a short break, the experienced Qiao Lan does recover for a while, but the same batch of snaps soon becomes difficult again; she then fits a bench press with dies made for the same batch and finishes the remaining work. The story places the change in the interaction with the tool while still leaving room for rest, familiarity, pace, and other influences.",
-    "summaryZh": "二十四件舞台夹克等着四点装车。熟练的乔岚短暂休息后确实恢复了一阵，但同一批按扣继续做下去又开始费力；她给台式压机装上适配同批按扣的模具后完成余量。故事把变化落在工具交互上，同时保留休息、熟悉和节奏等其他可能影响。",
+    "summary": "Hand pliers are handy for a repair. With twenty-four jackets due by four, Claire needs both hands to close them and has none left to steady the cloth.",
+    "summaryZh": "手钳补一颗扣子很顺手。四点前要压完二十四件夹克，乔岚却开始用两只手捏钳柄，布也跟着跑了。",
     "storyParagraphs": [
-      "By four in the afternoon, the costume workshop had to load twenty-four stage jackets for delivery to the theater. The final operation fell to Qiao Lan: eight snaps on each jacket, with the two halves pressed together using hand pliers. She had done this work for years. The first few jackets were fast and clean, and by 10:30 she had already crossed out a full row on the checklist. More unfinished jackets still hung beside the table, and the truck was not going to arrive later because the last operation had slowed down.",
-      "By the ninth jacket, closing the pliers had started to require more effort. Qiao Lan first checked whether the snap die in the jaws had come loose, then tried several fresh snaps from the same batch; they fastened normally. She wiped the handles and repositioned the fabric. The next two snaps were still neat, but after more repetitions the base of her right thumb began to feel hot again. Two snaps on the twelfth jacket were off-center. She removed them, installed new ones, and dropped the discarded snaps into the small metal tray beside the table.",
-      "Before lunch, she put the pliers down and left the station for a few minutes. The first jacket after the break was almost back to her earlier pace, but halfway through the next one she again needed her other hand to help squeeze the short handles fully closed, and another snap landed outside its positioning mark. She removed that one too, adding another discarded snap to the tray. Qiao Lan checked the clock, looked at the remaining hangers, and did not immediately pick up the next jacket.",
-      "The bench press in the corner, normally used for eyelets, was free, and its head accepted interchangeable dies. Qiao Lan fitted the press with dies made for the same batch of snaps and first tested six snaps on scrap fabric, fastening and pulling each one to confirm that the two halves locked properly. Then she laid an actual jacket on the base plate and positioned each snap using the same marks as before. With the long lever, her hand only had to steady the fabric and guide the handle instead of repeatedly squeezing two short grips together. After finishing the first jacket, she still checked every snap from collar to hem, then added a thin strip of tape to the base plate so the following pieces could be aligned to the same reference.",
-      "After two o’clock, the hangers moved one by one from the left side to the right. Qiao Lan did not deliberately speed up. Every snap still had to be positioned, pressed, and checked, and the press did not decide for her which one needed to be redone. In the second half of the batch, an occasional snap still needed repositioning, but she no longer had runs of two or three that had to be removed in succession. At 3:42, she fastened the twenty-fourth jacket from collar to hem and slipped it into a garment bag just as the beeping of the reversing truck sounded from downstairs.",
-      "When the driver came upstairs to collect the rack, Qiao Lan put the hand pliers into the repair case that would travel with the show—they would still be useful for replacing a single snap on site. She left the snap die mounted on the press, with the positioning tape still on the base plate. She emptied the day’s last discarded snap into the metal recycling box and set the now-empty tray beside the press."
+      "The snap clicked. Claire opened the pliers and found she’d set it beside the chalk mark.",
+      "She pried it off and dropped it into the metal tray. It was the third one in there. That morning the jackets had gone so quickly she hadn’t even bothered to move the tray within reach.",
+      "Twenty-four stage jackets had to go on the truck at four, eight snaps to a jacket. The dies in the pliers were tight. Snaps from the same box closed perfectly on scrap cloth. But after several jackets in a row the base of her right thumb grew hot. She needed her left hand for the last squeeze. With both hands on the pliers, the cloth she’d been steadying could shift.",
+      "She stepped outside for a few minutes before lunch. The first snaps after the break landed right on their marks. Halfway down the next jacket she caught her left hand creeping back onto the handle.",
+      "Claire laid the jacket flat. In the corner stood the bench press they used for eyelets. She opened the drawer under the press and found the pair of dies for these snaps. It cost her ten minutes or so to fit them and run a test. She set a few snaps in scrap, did them up and gave them a tug. The caps sat straight and the cloth was intact.",
+      "The press had a long lever. Claire lined up the chalk mark, moved her fingers clear and brought the lever down. After each press she could steady the cloth again and go straight to the next chalk mark.",
+      "When the truck started beeping downstairs, she was fastening the last jacket. She worked her way from collar to hem and found a loose snap halfway down. She replaced it before sliding the jacket into its bag.",
+      "The driver wheeled away the rack and asked if the press was coming too. Claire picked up the pliers and put them in the touring repair kit.",
+      "“If one comes off backstage, these are just right.”"
     ],
     "storyParagraphsZh": [
-      "下午四点前，服装工作室得把二十四件舞台夹克装车送去剧院。最后一道工序落在乔岚手上：每件八颗按扣，要用手钳把上下两片压紧。她做这活很多年，前几件又快又准，十点半时已经在清单上划掉一整行。桌边还堆着没完成的夹克，货车不会因为最后一道工序慢下来而晚来。",
-      "做到第九件时，手钳每次合拢都开始更费劲。乔岚先检查钳口里的按扣模具有没有松，又拿同批新按扣试了几颗，咬合都正常。她擦净手柄，重新摆好布料，前两颗仍旧干净利落；再连续做下去，右手虎口又开始发热。第十二件上有两颗圆心偏了，她拆掉重装，把废按扣丢进桌边的小金属盘。",
-      "午饭前，她把手钳放下，离开工位歇了几分钟。回来后的第一件又接近上午最初的速度，可做到下一件后半段，短钳柄又得靠另一只手帮忙压到底，随后一颗按扣再次偏出定位点。她把这颗也拆下来，金属盘里多了一只废扣。乔岚看了眼时钟，又看了看剩下的衣架，没有马上拿下一件。",
-      "角落那台平时装鸡眼扣的台式压机正空着，机头可以换模具。乔岚给压机装上适配同一批按扣的模具，先用边角布试了六颗，逐颗扣合、拉扯，确认上下扣能正常咬合。她再把一件正式夹克铺上底板，按原来的标记一颗颗定位；长杆压下时，手只扶住布片和拉杆，不再反复挤合两根短钳柄。第一件做完，她仍从领口到下摆逐颗扣合检查，又在底板贴了一条细胶带帮助后面的衣片对到同一位置。",
-      "下午两点以后，衣架从左边一件件移到右边。乔岚没有刻意加快，每颗仍要对位、压合、检查，压机也没有替她判断哪颗需要重做。后半程偶尔仍有一颗位置需要重调，但没有再连续拆下两三颗。三点四十二分，她把第二十四件夹克从领口扣到下摆，装进防尘袋，楼下同时传来货车倒车的蜂鸣声。",
-      "司机上楼推衣架时，乔岚把手钳放进随演出走的修补箱——临时补一颗按扣还会用到它。压机上的按扣模具没有拆，定位胶带也留在底板上。她把当天最后一只废按扣倒进金属回收盒，把空下来的小盘放回压机旁边。"
+      "那颗扣子响了一声。乔岚松开钳子，才发现它压在粉笔点旁边。",
+      "她顺手把拆下来的扣子扔进铁盘。盘里已经响过两回了。早上她一件接一件做，连盘子都没挪到手边。",
+      "二十四件舞台夹克，四点要装车。每件八颗。乔岚把粉笔点重新找出来。钳口没松，拿同一盒扣子在碎布上试，扣好后合得严实。可一口气连做几件，她右手虎口一热，最后那一下就得用左手也帮着捏。两只手都上了钳柄，原本扶着的布也容易跑。",
+      "吃饭前她出去站了几分钟。回来，头几颗又落得很准。下一件做到一半，她发现左手又在往钳柄上搭。",
+      "乔岚把夹克放平，抬头看见角落里那台平时打鸡眼扣的台式压机。她翻开机台下的抽屉，找出配这款按扣的一对模具。她花了十来分钟换模，在碎布上压了几颗，扣起来，再扯一扯。扣面没歪，布也没被咬破。",
+      "压机的手柄长。乔岚先摆好粉笔点，把手指挪开，再压下去。压完一颗，她的手还能接着扶布，去找下一个粉笔点。",
+      "到楼下响起倒车声时，她正在扣最后一件夹克。她从领口查到下摆。中间有一颗松，她换掉才把衣服装袋。",
+      "司机推走衣架，问要不要把压机也带去。乔岚拿起桌上那把手钳，塞进随车的补衣箱。",
+      "“后台要是掉一颗，用这个正好。”"
     ],
     "conceptName": "Ergonomics",
     "conceptNameZh": "人体工学",
     "explanationParagraphs": [
-      "The International Ergonomics Association defines human factors/ergonomics as the discipline concerned with understanding interactions among people and other elements of a system, and with applying theory, principles, data, and methods to design in order to optimize human well-being and overall system performance. It is not limited to deciding whether a posture is “correct”; tools, tasks, workflows, organization, and the work environment may all matter.",
-      "This story focuses on one narrow mechanism: when a relatively high hand force is repeated many times, local fatigue can begin to affect sustained performance and quality. Moving the batch task to a long-lever press does not remove the work or establish one universally correct posture. It changes how the required pressing force is transmitted between the person and the tool."
+      "Pliers are handy for a single repair. Almost two hundred snaps make a different job. Repeated squeezing, lining up the pieces and holding the cloth all affect how the work feels and how it turns out. Ergonomics looks at how people, tools and tasks fit together. A long lever changed how Claire applied force. She still needed to test the setup and check the finished snaps."
     ],
     "explanationParagraphsZh": [
-      "国际人体工学协会将人体工学（Human Factors/Ergonomics）定义为研究人与系统其他要素之间互动，并把理论、原则、数据与方法用于设计，以优化人的福祉和整体系统表现。它关注的不只是“姿势对不对”，也可能涉及工具、任务、工作流程、组织方式与环境。",
-      "这篇故事只选取其中一个很窄的机制：需要较大手部用力的动作被高频重复后，局部疲劳开始影响持续操作与质量。把批量任务转到长杆压机，并没有消除工作本身，也没有提供一个人人通用的姿势，而是改变了完成同一压合动作所需的力与工具交互。"
+      "手钳适合随车修一颗扣子。这一批要压近两百颗，反复捏紧、定位和扶布会一起影响体力和成品。人体工学看人、工具和工作怎样配合，也看同一种工具放到不同工作量里会怎样。台式压机把反复捏紧改成长杆下压，装模试压和逐颗检查仍有用。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "熟练并不保证同一种较高用力动作在批量重复中始终保持相同负担。故事用“短休息后恢复、继续重复后又费力、再换工具”这一条线说明人与工具的互动可能改变工作负担与返工表现；但它不是医学结论，也不是控制实验。",
-    "overall": "experience does not guarantee that the same forceful action will carry the same burden when it is repeated throughout a batch. The story follows one sequence—brief recovery after a break, renewed difficulty during continued repetition, then a change of tool—to show how person–tool interaction may affect workload and rework. It is neither a medical conclusion nor a controlled experiment.",
+    "overallZh": "一件夹克做得顺手，二十四件连着做却会改变用力、扶布和定位之间的关系。",
+    "overall": "A tool that feels right for one jacket can change how someone grips, steadies and aligns the cloth over twenty-four.",
     "moduleZh": {
-      "intro": "乔岚前几件做得又快又准，短休息也让她暂时恢复；但回到同一批量任务后，手钳再次需要双手压柄并出现返工。她给长杆压机装上适配同批按扣的模具。数量、定位、扣合检查和期限都没变，改变的是每次压合时人与工具之间的力传递。",
-      "diagramTitle": "重复高用力任务如何被工具交互改变",
+      "intro": "手钳补一颗扣子很顺手。四点前要压完二十四件夹克，乔岚却开始用两只手捏钳柄，布也跟着跑了。",
+      "diagramTitle": "换一种使力方式，完成同一批按扣",
       "diagramSteps": [
-        "熟练者在期限内反复完成同一种较高用力动作",
-        "持续重复后，局部费力与操作偏差开始出现",
-        "短暂恢复能改善一阵，但原任务条件继续存在",
-        "同一压合任务换用不同的力传递方式完成",
-        "后续负担与工作表现可能随工具交互一起改变"
+        "同一个动作重复近两百次",
+        "累到要用第二只手",
+        "短休后又出现同样的困难",
+        "用长杆下压替代反复捏紧",
+        "检查批量成品，也保留随身手钳"
       ],
       "diagramStepNotes": [
-        "故事的核心不是单次按压有多危险，而是同一种较高用力动作在批量任务中持续重复。",
-        "短休息后的暂时恢复保留了恢复效应这一现实因素，也避免把工具写成唯一可能解释。",
-        "继续使用手钳后再次需要双手压柄并出现返工，才推动乔岚改变工具，而不是作者直接宣布某种姿势错误。",
-        "压机使用适配同一批按扣的模具，夹克仍需逐颗定位、压合和扣合检查，因此任务没有被换成另一种更简单的工作。",
-        "后半程改善只能作为故事中的机制示例；午休、熟悉度、节奏和更谨慎操作也可能共同影响结果。"
+        "二十四件夹克，每件八颗按扣。",
+        "乔岚得两手捏钳柄，原本扶住的布就容易偏。",
+        "刚回来几颗压得准，继续做，左手又搭上钳柄。",
+        "她换模并试压，正式做时仍逐颗定位、压合。",
+        "最后一件仍查出一颗松扣。台式压机留在工作室，手钳随车补单颗。"
       ],
       "mapping": [
-        "每件八颗、共二十四件按扣 → 同一种较高用力手部动作在交付期限内持续重复。",
-        "短休息后先恢复、继续做后又需要双手压钳柄 → 恢复会影响状态，但没有改变后续仍需重复夹合的任务。",
-        "废料盘里连续出现拆下的偏位按扣 → 局部费力开始与返工和进度发生关系。",
-        "适配同一批按扣的模具装到台式压机 → 按扣规格和质量要求不变，改变的是人—工具之间的力传递。",
-        "手钳进入随行修补箱、压机保留批量模具 → 两种工具各自保留适合的使用情境，而不是宣布某件工具普遍更好。"
+        "短钳柄和连续压扣 → 同样的用力在批量工作里积累。",
+        "台式压机的长杆 → 换一种使力方式，仍然留出定位和检查。"
       ],
-      "boundary": "人体工学不等于寻找一个适合所有人的“正确姿势”，也不限于桌椅高度。身体差异、可达范围、用力、重复、持续时间、恢复、工具和工作组织都可能重要。本故事只聚焦重复高用力与工具交互。它不是控制实验：午休、熟悉、操作节奏和更谨慎的定位都可能参与后半程表现，因此不能凭一个下午断言压机单独造成了改善，更不能据此诊断伤病、证明伤害风险已消除或估计干预效果大小。",
-      "reflection": "休息后的第一件已经重新做顺，为什么接下来再次出现费力和返工，仍会让乔岚考虑换掉批量工序所用的工具？"
+      "boundary": "这次换工具改变了重复用力，也改变了定位和扶布的方式。休息、速度和检查都可能影响结果，短短半天不能估计长期效果。",
+      "reflection": "贴一个瓶子和贴一百个瓶子，什么时候值得花时间做一个定位夹具？"
     },
     "module": {
-      "intro": "Qiao Lan completes the first jackets quickly and accurately, and a short break restores her for a while. Once she returns to the same batch task, however, the hand pliers again require two-handed force and rework appears. She fits the long-lever press with dies made for the same batch of snaps. Quantity, positioning, fastening checks, and the deadline stay the same; the way force passes between person and tool changes.",
-      "diagramTitle": "How tool interaction can change a repetitive high-force task",
+      "intro": "Hand pliers are handy for a repair. With twenty-four jackets due by four, Claire needs both hands to close them and has none left to steady the cloth.",
+      "diagramTitle": "Change how force is applied across the same batch",
       "diagramSteps": [
-        "An experienced worker repeatedly performs the same relatively high-force action under a deadline",
-        "With continued repetition, local effort and operating errors begin to appear",
-        "A short recovery period helps temporarily, while the original task conditions remain",
-        "The same pressing task is carried out through a different force-transmission mechanism",
-        "Workload and task performance may change together with the person–tool interaction"
+        "Repeat the same action nearly two hundred times",
+        "Fatigue draws in a second hand",
+        "The difficulty returns after a short break",
+        "Use a long lever instead of repeated squeezing",
+        "Check the batch and keep the pliers for repairs"
       ],
       "diagramStepNotes": [
-        "The core of the story is not that one press is dangerous, but that the same relatively forceful action is repeated throughout a batch task.",
-        "The temporary improvement after the break preserves recovery as a real factor and avoids presenting the tool as the only possible explanation.",
-        "Only after the pliers again require two-handed force and rework appears does Qiao Lan change tools; the story does not rely on an authorial claim that her posture was wrong.",
-        "The press uses dies made for the same batch of snaps, and each jacket still requires individual positioning, pressing, and fastening checks, so the work has not been replaced by a simpler task.",
-        "The later improvement is only a mechanism illustration within the story. Lunch, familiarity, pace, and more careful handling may also have influenced the outcome."
+        "Twenty-four jackets each need eight snaps.",
+        "Claire needs both hands to squeeze the pliers, so the cloth is easier to shift.",
+        "The first snaps go in straight. Partway through the next jacket, her left hand goes back onto the handle.",
+        "She fits and tests the dies, then still lines up and presses each snap.",
+        "The last jacket still has one loose snap. The press stays in the workshop and the pliers go in the touring kit for individual repairs."
       ],
       "mapping": [
-        "Eight snaps per jacket across twenty-four jackets → the same relatively forceful hand action is repeated continuously under a delivery deadline.",
-        "Temporary recovery after the break, followed by renewed two-handed squeezing → recovery changes the worker’s state, but not the repeated gripping requirement of the task.",
-        "Several off-center snaps accumulate in the discard tray → local effort begins to matter for rework and progress.",
-        "Dies made for the same batch of snaps are fitted to the bench press → snap specification and quality requirements stay the same, while force transmission between person and tool changes.",
-        "The pliers go into the touring repair case while the press keeps the batch die → the two tools remain assigned to different use situations rather than one being declared universally better."
+        "Short plier handles and a long batch → The same gripping effort accumulates.",
+        "The long lever on a bench press → A different way to apply force while keeping alignment and checks."
       ],
-      "boundary": "Ergonomics is not about finding one “correct posture” that suits everyone, and it is not limited to desk or chair height. Body differences, reach, force, repetition, task duration, recovery, tools, and work organization may all matter. This story focuses only on repetitive high force and tool interaction. It is not a controlled experiment: lunch, familiarity, work pace, and more careful positioning may also have contributed to later performance. One afternoon cannot establish that the press alone caused the improvement, diagnose injury, prove that injury risk was eliminated, or estimate the size of an intervention effect.",
-      "reflection": "The first jacket after the break went smoothly again. Why would renewed effort and rework later in the batch still give Qiao Lan a reason to reconsider the tool used for the batch operation?"
+      "boundary": "The press changed repeated force and the way Claire positioned and held the cloth. Rest, pace and inspection may also have contributed. A single afternoon says little about long-term outcomes.",
+      "reflection": "When would it be worth taking time to make a jig for putting labels on one hundred bottles?"
     },
     "referencesZh": [
       {
@@ -3606,10 +3626,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "By four in the afternoon, the costume workshop had to load twenty-four stage jackets for delivery to the theater. The final operation fell to Qiao Lan: eight snaps on each jacket, with the two halves pressed together using hand pliers. She had done this work for years. The first few jackets were fast and clean, and by 10:30 she had already crossed out a full row on the checklist. More unfinished jackets still hung beside the table, and the truck was not going to arrive later because the last operation had slowed down.\n\nBy the ninth jacket, closing the pliers had started to require more effort. Qiao Lan first checked whether the snap die in the jaws had come loose, then tried several fresh snaps from the same batch; they fastened normally. She wiped the handles and repositioned the fabric. The next two snaps were still neat, but after more repetitions the base of her right thumb began to feel hot again. Two snaps on the twelfth jacket were off-center. She removed them, installed new ones, and dropped the discarded snaps into the small metal tray beside the table.\n\nBefore lunch, she put the pliers down and left the station for a few minutes. The first jacket after the break was almost back to her earlier pace, but halfway through the next one she again needed her other hand to help squeeze the short handles fully closed, and another snap landed outside its positioning mark. She removed that one too, adding another discarded snap to the tray. Qiao Lan checked the clock, looked at the remaining hangers, and did not immediately pick up the next jacket.\n\nThe bench press in the corner, normally used for eyelets, was free, and its head accepted interchangeable dies. Qiao Lan fitted the press with dies made for the same batch of snaps and first tested six snaps on scrap fabric, fastening and pulling each one to confirm that the two halves locked properly. Then she laid an actual jacket on the base plate and positioned each snap using the same marks as before. With the long lever, her hand only had to steady the fabric and guide the handle instead of repeatedly squeezing two short grips together. After finishing the first jacket, she still checked every snap from collar to hem, then added a thin strip of tape to the base plate so the following pieces could be aligned to the same reference.\n\nAfter two o’clock, the hangers moved one by one from the left side to the right. Qiao Lan did not deliberately speed up. Every snap still had to be positioned, pressed, and checked, and the press did not decide for her which one needed to be redone. In the second half of the batch, an occasional snap still needed repositioning, but she no longer had runs of two or three that had to be removed in succession. At 3:42, she fastened the twenty-fourth jacket from collar to hem and slipped it into a garment bag just as the beeping of the reversing truck sounded from downstairs.\n\nWhen the driver came upstairs to collect the rack, Qiao Lan put the hand pliers into the repair case that would travel with the show—they would still be useful for replacing a single snap on site. She left the snap die mounted on the press, with the positioning tape still on the base plate. She emptied the day’s last discarded snap into the metal recycling box and set the now-empty tray beside the press.",
-    "storyBodyZh": "下午四点前，服装工作室得把二十四件舞台夹克装车送去剧院。最后一道工序落在乔岚手上：每件八颗按扣，要用手钳把上下两片压紧。她做这活很多年，前几件又快又准，十点半时已经在清单上划掉一整行。桌边还堆着没完成的夹克，货车不会因为最后一道工序慢下来而晚来。\n\n做到第九件时，手钳每次合拢都开始更费劲。乔岚先检查钳口里的按扣模具有没有松，又拿同批新按扣试了几颗，咬合都正常。她擦净手柄，重新摆好布料，前两颗仍旧干净利落；再连续做下去，右手虎口又开始发热。第十二件上有两颗圆心偏了，她拆掉重装，把废按扣丢进桌边的小金属盘。\n\n午饭前，她把手钳放下，离开工位歇了几分钟。回来后的第一件又接近上午最初的速度，可做到下一件后半段，短钳柄又得靠另一只手帮忙压到底，随后一颗按扣再次偏出定位点。她把这颗也拆下来，金属盘里多了一只废扣。乔岚看了眼时钟，又看了看剩下的衣架，没有马上拿下一件。\n\n角落那台平时装鸡眼扣的台式压机正空着，机头可以换模具。乔岚给压机装上适配同一批按扣的模具，先用边角布试了六颗，逐颗扣合、拉扯，确认上下扣能正常咬合。她再把一件正式夹克铺上底板，按原来的标记一颗颗定位；长杆压下时，手只扶住布片和拉杆，不再反复挤合两根短钳柄。第一件做完，她仍从领口到下摆逐颗扣合检查，又在底板贴了一条细胶带帮助后面的衣片对到同一位置。\n\n下午两点以后，衣架从左边一件件移到右边。乔岚没有刻意加快，每颗仍要对位、压合、检查，压机也没有替她判断哪颗需要重做。后半程偶尔仍有一颗位置需要重调，但没有再连续拆下两三颗。三点四十二分，她把第二十四件夹克从领口扣到下摆，装进防尘袋，楼下同时传来货车倒车的蜂鸣声。\n\n司机上楼推衣架时，乔岚把手钳放进随演出走的修补箱——临时补一颗按扣还会用到它。压机上的按扣模具没有拆，定位胶带也留在底板上。她把当天最后一只废按扣倒进金属回收盒，把空下来的小盘放回压机旁边。",
-    "explanation": "The International Ergonomics Association defines human factors/ergonomics as the discipline concerned with understanding interactions among people and other elements of a system, and with applying theory, principles, data, and methods to design in order to optimize human well-being and overall system performance. It is not limited to deciding whether a posture is “correct”; tools, tasks, workflows, organization, and the work environment may all matter.\n\nThis story focuses on one narrow mechanism: when a relatively high hand force is repeated many times, local fatigue can begin to affect sustained performance and quality. Moving the batch task to a long-lever press does not remove the work or establish one universally correct posture. It changes how the required pressing force is transmitted between the person and the tool.",
-    "explanationZh": "国际人体工学协会将人体工学（Human Factors/Ergonomics）定义为研究人与系统其他要素之间互动，并把理论、原则、数据与方法用于设计，以优化人的福祉和整体系统表现。它关注的不只是“姿势对不对”，也可能涉及工具、任务、工作流程、组织方式与环境。\n\n这篇故事只选取其中一个很窄的机制：需要较大手部用力的动作被高频重复后，局部疲劳开始影响持续操作与质量。把批量任务转到长杆压机，并没有消除工作本身，也没有提供一个人人通用的姿势，而是改变了完成同一压合动作所需的力与工具交互。"
+    "storyBody": "The snap clicked. Claire opened the pliers and found she’d set it beside the chalk mark.\n\nShe pried it off and dropped it into the metal tray. It was the third one in there. That morning the jackets had gone so quickly she hadn’t even bothered to move the tray within reach.\n\nTwenty-four stage jackets had to go on the truck at four, eight snaps to a jacket. The dies in the pliers were tight. Snaps from the same box closed perfectly on scrap cloth. But after several jackets in a row the base of her right thumb grew hot. She needed her left hand for the last squeeze. With both hands on the pliers, the cloth she’d been steadying could shift.\n\nShe stepped outside for a few minutes before lunch. The first snaps after the break landed right on their marks. Halfway down the next jacket she caught her left hand creeping back onto the handle.\n\nClaire laid the jacket flat. In the corner stood the bench press they used for eyelets. She opened the drawer under the press and found the pair of dies for these snaps. It cost her ten minutes or so to fit them and run a test. She set a few snaps in scrap, did them up and gave them a tug. The caps sat straight and the cloth was intact.\n\nThe press had a long lever. Claire lined up the chalk mark, moved her fingers clear and brought the lever down. After each press she could steady the cloth again and go straight to the next chalk mark.\n\nWhen the truck started beeping downstairs, she was fastening the last jacket. She worked her way from collar to hem and found a loose snap halfway down. She replaced it before sliding the jacket into its bag.\n\nThe driver wheeled away the rack and asked if the press was coming too. Claire picked up the pliers and put them in the touring repair kit.\n\n“If one comes off backstage, these are just right.”",
+    "storyBodyZh": "那颗扣子响了一声。乔岚松开钳子，才发现它压在粉笔点旁边。\n\n她顺手把拆下来的扣子扔进铁盘。盘里已经响过两回了。早上她一件接一件做，连盘子都没挪到手边。\n\n二十四件舞台夹克，四点要装车。每件八颗。乔岚把粉笔点重新找出来。钳口没松，拿同一盒扣子在碎布上试，扣好后合得严实。可一口气连做几件，她右手虎口一热，最后那一下就得用左手也帮着捏。两只手都上了钳柄，原本扶着的布也容易跑。\n\n吃饭前她出去站了几分钟。回来，头几颗又落得很准。下一件做到一半，她发现左手又在往钳柄上搭。\n\n乔岚把夹克放平，抬头看见角落里那台平时打鸡眼扣的台式压机。她翻开机台下的抽屉，找出配这款按扣的一对模具。她花了十来分钟换模，在碎布上压了几颗，扣起来，再扯一扯。扣面没歪，布也没被咬破。\n\n压机的手柄长。乔岚先摆好粉笔点，把手指挪开，再压下去。压完一颗，她的手还能接着扶布，去找下一个粉笔点。\n\n到楼下响起倒车声时，她正在扣最后一件夹克。她从领口查到下摆。中间有一颗松，她换掉才把衣服装袋。\n\n司机推走衣架，问要不要把压机也带去。乔岚拿起桌上那把手钳，塞进随车的补衣箱。\n\n“后台要是掉一颗，用这个正好。”",
+    "explanation": "Pliers are handy for a single repair. Almost two hundred snaps make a different job. Repeated squeezing, lining up the pieces and holding the cloth all affect how the work feels and how it turns out. Ergonomics looks at how people, tools and tasks fit together. A long lever changed how Claire applied force. She still needed to test the setup and check the finished snaps.",
+    "explanationZh": "手钳适合随车修一颗扣子。这一批要压近两百颗，反复捏紧、定位和扶布会一起影响体力和成品。人体工学看人、工具和工作怎样配合，也看同一种工具放到不同工作量里会怎样。台式压机把反复捏紧改成长杆下压，装模试压和逐颗检查仍有用。"
   },
   {
     "id": "0212-design-constraints",
@@ -3620,91 +3640,91 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "时尚、室内与工业设计",
     "title": "The Arch Before Loading",
     "titleZh": "装车前的拱门",
-    "summary": "The touring puppet company’s arch has to fit through the van door, be assembled by two people within fifteen minutes, and still look continuous from the audience. Cen Ning remeasures the vehicle, traces where each requirement came from, builds a paper mock-up, and tests assembly. The result is five transportable rigid pieces, and the second assembly and teardown directly change the loading order.",
-    "summaryZh": "巡演木偶剧团的拱门既要装进车、两人十五分钟搭完，又要让观众看到连续的正面。岑宁重新量车门、追查要求来源、做纸样并试搭，最后留下五件可运输硬构件；第二次搭建和拆台还直接改变了装车次序。",
+    "summary": "The arch won’t go into the van, and making it narrower makes the puppets bump ears. Nina traces the instruction to make it in one piece.",
+    "summaryZh": "拱门装不进面包车，缩窄又让两个木偶撞了耳朵。岑宁找到了写下“整块”那句话的人。",
     "storyParagraphs": [
-      "By five on Friday afternoon, the touring puppet company had to load its new set into a van and leave early the next morning for another city. Set designer Cen Ning was responsible for a 2.4-meter-wide arched façade that also had to be assembled by two performers within fifteen minutes. The drawing had already been revised three times, but the carpenter still had not started cutting: at the current dimensions, the largest curved frame would not even pass through the rear door of the van.",
-      "Cen Ning first narrowed the top of the arch. The paper mock-up could then pass through the van door, but the stage opening became so narrow that the puppets entering from both sides would hit the edges. She then drew a hinge through the middle of the curved frame and made a small folding model. When it opened, the hinge and reinforcement created a raised line across the front. The director looked at the model in front of the stage mock-up for a few seconds and said only, “The first row will see that.” With one day left before loading, the carpenter asked which version he was actually supposed to build.",
-      "Early the next morning, Cen Ning took a tape measure to the parking area and remeasured the narrowest clear width of the rear door: 118 centimeters. She also measured the depth of the cargo space and confirmed that the two long, narrow side columns could be fed in lengthwise. Back in the workshop, she opened the previous night’s email and found the tour manager’s note: “two people, fifteen-minute changeover.” She then called the next venue and confirmed that the base could not extend beyond the marked passage line on the stage floor. She searched for the source of “the top of the arch must be one piece” and eventually found it only as a pencil note beside one of her own earlier sketches—there was no email and no one had signed off on it.",
-      "She cut a front-view paper mock-up with two seams and checked it from both the back and front rows of the rehearsal room. When a seam crossed a plain-color area it was obvious; when the seams were shifted into printed border lines, the director accepted that the front could contain joints as long as the pattern still read as one continuous arch. Cen Ning returned to the workshop and changed the rigid structure into five pieces: two side columns, each 205 centimeters long and 14 centimeters wide, to be fed lengthwise into the van at an angle; and three curved beams with maximum transport widths of 92, 96, and 92 centimeters, all below the clear door width. The continuous graphic moved onto a rollable fabric sleeve that would be fitted over the rigid structure after assembly.",
-      "That afternoon, two performers began a full assembly from the packed configuration. It took nineteen minutes. The slow part was not lifting the beams, but repeatedly flipping the three curved sections on the floor to work out their order. Cen Ning removed them, cut one, two, and three short grooves into their backs, and had the performers start again. The second assembly took thirteen minutes, and the base stayed within the passage line. During teardown, the performers naturally placed the beams beside the van in the order three, two, one. Cen Ning immediately revised the loading sheet: number three deepest in the van, number two in the middle, number one nearest the door, with the two side columns loaded last at the doorway. At the next stop, the columns could then come out first, followed by beams one, two, and three.",
-      "At 4:40, all five rigid pieces went into the van in the new order, with the rolled fabric sleeve on top. Cen Ning folded the original one-piece arch mock-up and slipped it into the back pocket of the drawing folder. The note showing 118 centimeters and the thirteen-minute assembly record were clipped to the loading sheet. Before closing the door, the carpenter pressed his palm against beam number one near the opening; nothing touched the door frame."
+      "The carpenter held the paper template up to the back of the van while Nina reached for it from inside. As soon as one side went in, the other caught on the door frame. They tried a different angle. Wooden strips braced the paper so it would hold the shape of the arch, and it wouldn’t bend.",
+      "“We start loading a little after four,” he said. “Give me a drawing I can build.”",
+      "Nina had already tried narrowing the arch. At rehearsal the night before, two puppets had poked their heads out from either side and knocked long ears in the new opening. She’d put the width back. The rear doors had just 118 centimetres of clearance at their narrowest point. The arch had to span 2.4 metres onstage.",
+      "She went back to the rehearsal room. “When did we decide the top had to be one piece?”",
+      "“I remember saying I didn’t want people to see the seams,” the director said. “Why?”",
+      "Nina looked down at the drawing. The pencilled words *one piece* were in her own handwriting. She cut the small paper mock-up on her desk into three and taped it together from behind. A join cut right across the pattern. She found a piece of cloth, drew the pattern on it in one sweep and draped it over the paper. The director let go of the cloth and took two steps back towards the front row.",
+      "“This rolls up, right?”",
+      "By afternoon the posts had gone into the van lengthways and all three curved pieces had been through the door separately. Nina was about to put away her tape measure when the performers came to try the setup. They kept turning the curved pieces over to work out what went where. Nineteen minutes. At the next venue they had fifteen between acts.",
+      "Nina crouched and stuck big numbers to the backs of the three pieces. She asked them to roll the fabric back up and try the full setup again from the way everything would come out of the van. This time it took thirteen minutes, with the feet of the set inside the marked aisle line. She noted which parts they’d need first at the next stop and asked the crew to load those last.",
+      "The carpenter pushed the roll of cloth a little farther in. The doors latched. On the drawing in Nina’s hands, the arch was as wide as ever."
     ],
     "storyParagraphsZh": [
-      "周五下午五点前，巡演木偶剧团必须把新舞台装进面包车，第二天一早去另一座城市演出。舞美设计师岑宁要做一道两米四宽的拱形门面，演员还得在十五分钟内搭好。图纸已经改了三版，木工师傅仍没开料：照现在的画法，最大那块弧形框连车尾门都进不去。",
-      "岑宁先把拱顶缩窄。纸样能穿过车门后，舞台开口却小到两侧木偶出场时会碰边。她又在弧形框中间画铰链，做出一块可折的小模型；模型一展开，正面多出一道凸起折线。导演把纸样放到舞台模型前看了几秒，只说：“第一排会看见。”离装车只剩一天，木工问她到底按哪一版下料。",
-      "第二天一早，岑宁拿卷尺去停车位，把车尾门最窄的净宽重新量成一百一十八厘米，又量过车厢纵深，确认两根细长侧柱能沿长边送入。她回工坊翻昨晚的邮件，找到巡演经理写的“两人换场，十五分钟”；再打电话给下一站场馆，确认底座不能越过地胶上的通道线。她找了半天“拱顶必须整块”的出处，最后只在自己上一版草图旁看到一句铅笔字，没有邮件，也没有人签过。",
-      "她裁了一张带两道接缝的正面纸样，拿到排练厅前后排各看了一次。接缝切过纯色区域时很显眼；移到印花边线后，导演接受正面可以有接缝，只要图案读起来仍是一整道拱。岑宁回工坊，把硬结构改成五件：两根侧柱各二百零五厘米长、十四厘米宽，沿长边斜送进车厢；三段弧梁的运输外廓最宽分别九十二、九十六、九十二厘米，都小于车门净宽。连续图案改印在可卷起的布套上，搭好硬结构后再套上去。",
-      "下午第一次由两名演员从装车状态开始搭，十九分钟才立好。慢处不在抬梁，而在三段弧梁落地后总要翻面找顺序。岑宁把它们拆下，在背面刻一个、两个、三个短槽，再让两人重来。第二次十三分钟完成，底座也没有越过通道线。拆台时，两人自然按三、二、一把弧梁放到车边；岑宁立刻改了装车单：三号最深、二号居中、一号靠门，两根侧柱最后放在门边，这样下一站卸车时先拿侧柱，再依次拿一、二、三号。",
-      "四点四十分，五件硬构件按新顺序进车，卷好的布套压在最上层。岑宁把最早那张整块弧形板纸样折起来塞进图纸本后袋；写着一百一十八厘米的卷尺纸条和十三分钟的试搭记录夹在装车单上。木工关门前用手掌拍了拍靠门的一号弧梁，门框没有碰到任何构件。"
+      "木工把纸样举到面包车尾门前。岑宁在车里接，左边进来一点，右边就顶住了。他们又转了一次。为了保住拱的形状，纸样背后钉着木条，没法弯。",
+      "“四点多就得往里装。”木工说，“你给我一张能做的图。”",
+      "岑宁试过把拱门缩窄。昨晚排练，木偶从两边探出头，长耳朵在新门框里撞了个正着。她只好把开口改回来。车门最窄的地方只有一米一八，舞台上那道拱却要横跨两米四。",
+      "她回排练厅问导演：“咱们什么时候定的，拱顶非得用一整块板？”",
+      "“我只记得说别让人看见接缝。怎么了？”",
+      "岑宁低头看图。铅笔写的“整块”是她自己的字。她拿起剪刀，把桌上那份小纸样剪成三段，用胶带从背后接起来。正面一道缝横在花纹中间，很显眼。她又找了张布，把连续的图案画在布上，罩住纸样。导演松开布角，往第一排退了两步。",
+      "“这个能卷起来吧？”",
+      "到下午，两根侧柱能顺着车厢送进去，三段拱梁也分别试过了车门。岑宁刚想收卷尺，两名演员就来试搭。他们把几块弧梁翻来覆去，找了半天才接对。十九分钟。下一站只给十五分钟换场。",
+      "岑宁蹲下，在三段梁的背面贴上大号数字。她请两人把布套也卷回去，照下一站卸出来的样子，从头再搭一遍。这回十三分钟，底座也在通道线里。她在装车单上写下卸车先用的几件，叫他们最后再塞进去。",
+      "关门前，木工把卷好的布往里推了一截。车门扣上。岑宁手里的图上，那道拱还是原来那么宽。"
     ],
     "conceptName": "Design constraints",
     "conceptNameZh": "设计约束",
     "explanationParagraphs": [
-      "Design constraints define which solutions are feasible. They may come from safety, physical dimensions, manufacturing, environment, maintenance, schedule, cost, or other system conditions. Engineering design does not search for answers in a completely unconstrained space; it compares alternatives within a solution space shaped by requirements, objectives, and constraints.",
-      "However, not every statement written in a brief or inherited from an earlier drawing automatically becomes an unchangeable constraint. Real projects require tracing where requirements came from and why they exist, distinguishing conditions that must be satisfied from negotiable preferences and untested assumptions. Constraints can help focus design, but that does not mean more constraints always produce more creativity. Incorrect or excessive constraints can unnecessarily shrink the feasible solution space."
+      "Door clearance, the marked aisle and a two-person, fifteen-minute changeover all need to be checked on the actual set. A continuous-looking arch was a design requirement. A single piece of board was Nina’s first way of meeting it. Tracing each requirement back to its source showed where she had room to work. Thirteen minutes was one repeat trial. A new crew or venue would merit another check."
     ],
     "explanationParagraphsZh": [
-      "设计约束会界定哪些方案可行，来源可以是安全、物理尺寸、制造、环境、维修、进度、成本或其他系统条件。工程设计并不是在完全自由的空间里找答案，而是在要求、目标与约束共同形成的解空间中比较方案。",
-      "但所有写进简报或旧图纸的句子并不自动等同于不可改变的约束。真实项目需要追溯要求的来源和理由，区分必须满足的条件、可协商的偏好，以及尚未验证的假设。约束有时会帮助聚焦设计，但这不意味着限制越多越好，错误或过度的约束反而会不必要地缩小解空间。"
+      "车门的净宽、通道线和两人十五分钟的换场时间，都要在实物上核对。观众要看到连贯的拱门，这是一项设计要求。用整块板做拱顶，是岑宁先想到的实现办法。把要求追到它的来源，才看得出哪里有余地。十三分钟是一次复测结果，换团队或场地还要重新检查。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "设计卡住时，问题可能不是“限制太多”，而是实测边界、运行要求、客户偏好和旧做法被混在一起。故事让岑宁通过量车门、查邮件、问场地、看纸样和实际试搭，逐步决定哪些必须守、哪些可以谈、哪些只是过去留下的假设。",
-    "overall": "when a design gets stuck, the problem may not be that there are simply “too many limits.” Measured boundaries, operating requirements, client preferences, and inherited ways of doing things can become mixed together. By remeasuring the van, checking emails, calling the venue, reviewing the mock-up, and testing assembly, Cen Ning works out what must be respected, what can be negotiated, and what was only an old assumption.",
+    "overallZh": "一整块板是岑宁原来选的做法。能装车、搭得快、从台下看连贯，才是方案得经得住的检验。",
+    "overall": "A one-piece top was Nina’s first design. The set still had to fit the van, go up in time and read as one arch from the audience.",
     "moduleZh": {
-      "intro": "岑宁没有把所有旧要求都丢掉。车门净宽、两人十五分钟和场地通道线一直保留；导演的视觉目标也继续存在，只是实现方式经过纸样协商。真正失去权威的是找不到外部来源的“整块木板”。随后两次实际搭建又继续改变装配标记和装车顺序。",
-      "diagramTitle": "设计约束如何界定可行解空间",
+      "intro": "拱门装不进面包车，缩窄又让两个木偶撞了耳朵。岑宁找到了写下“整块”那句话的人。",
+      "diagramTitle": "把真实约束和旧做法分开",
       "diagramSteps": [
-        "把实际影响方案的尺寸、运行要求、偏好和既有做法找出来",
-        "追查每一条从哪里来、为什么存在",
-        "保留不可绕开的条件，并重新谈清可协商要求",
-        "在剩余边界内形成可运输、可搭建的具体方案",
-        "用试搭和拆装结果继续修改实施细节"
+        "量出车门和舞台的条件",
+        "追问为什么要一整块",
+        "分开承重构件和连续图案",
+        "用试搭找出真正费时的地方",
+        "标顺序并按现场条件复试"
       ],
       "diagramStepNotes": [
-        "车门净宽、两人十五分钟和通道线来自实测、班组运行与场地方确认，故事中始终没有被删除。",
-        "“整块木板”只存在于岑宁自己的旧草图，没有其他来源，因此不再继续支配新方案。",
-        "导演仍要求正面看起来连续；可协商的是接缝放在哪里、连续效果怎样实现，而不是把客户要求全部视为无用。",
-        "五件硬构件的运输外廓与装入方式都对应一百一十八厘米车门条件，分段不是抽象创意，而是可装车的具体结构。",
-        "第一次十九分钟的试搭促成槽数标记；第二次拆台形成三、二、一的自然摆放顺序，又直接改变最终装车单。"
+        "车门净宽一米一八。拱门缩窄后，两个木偶在开口碰了耳朵。",
+        "导演要观众看不见接缝。写下“整块”的人是岑宁。",
+        "两根侧柱沿车厢送入，三段拱梁分别过门。连贯的图案放在可卷的布套上。",
+        "两人第一次花了十九分钟，慢在翻找构件顺序。",
+        "贴上大号数字后，两人十三分钟搭好，底座留在通道线内。先用的构件最后装车。"
       ],
       "mapping": [
-        "车尾门净宽一百一十八厘米、侧柱沿长边送入车厢 → 不可绕开的运输接口实际限制构件外廓与装入方式。",
-        "两人十五分钟、底座不越通道线 → 方案必须满足的运行与场地条件。",
-        "导演接受接缝藏在印花边线里 → 视觉目标保留，但具体实现方式可以协商。",
-        "“整块木板”只留在旧草图里 → 未经验证的旧做法不再被当成必须条件。",
-        "五件硬构件、槽数标记和新的装车顺序 → 方案在真实条件内形成，并被两次搭拆继续修正。"
+        "车门净宽和换场时间 → 可测试的硬条件。",
+        "连续图案 → 舞台效果，可以有不同做法。"
       ],
-      "boundary": "设计约束并不是越多越能激发创造力，也不是所有旧要求都应该被推翻。安全、物理接口、法规或已确认的运行条件可能必须满足；外观偏好、成本、时间和既有做法则可能有不同弹性。关键是追溯来源、验证必要性并记录假设。故事中的新方案来自澄清边界和试搭，不说明“限制越多，设计一定越好”。",
-      "reflection": "如果岑宁把车门净宽、导演的连续视觉要求和自己草图里的“整块木板”都当成同一种不能碰的条件，哪一步会最先把方案再次堵死？"
+      "boundary": "实测尺寸和场地要求要核对。设计要求也应问清来源和理由。一次十三分钟试搭只能说明这两人在这次条件下做到了。",
+      "reflection": "摊位货架要穿过窄门，同时保留陈列宽度。你打算量哪些尺寸、试哪些动作？"
     },
     "module": {
-      "intro": "Cen Ning does not discard all the old requirements. The clear door width, the two-person fifteen-minute assembly target, and the venue passage line remain in force; the director’s visual objective also remains, although its implementation is renegotiated through the paper mock-up. What loses authority is the unsupported “one-piece wooden arch.” The two assembly trials then continue to change the identification marks and the loading order.",
-      "diagramTitle": "How design constraints define the feasible solution space",
+      "intro": "The arch won’t go into the van, and making it narrower makes the puppets bump ears. Nina traces the instruction to make it in one piece.",
+      "diagramTitle": "Separate fixed constraints from an earlier design choice",
       "diagramSteps": [
-        "Identify the dimensions, operating requirements, preferences, and inherited practices affecting the design",
-        "Trace where each condition came from and why it exists",
-        "Keep unavoidable conditions and clarify which requirements can be negotiated",
-        "Develop a concrete solution that can be transported and assembled within the remaining boundaries",
-        "Use assembly and teardown results to keep refining implementation details"
+        "Check the van and stage dimensions",
+        "Ask why the top had to be one piece",
+        "Separate the frame from the continuous pattern",
+        "See what actually slows the setup",
+        "Label the pieces and run the test again"
       ],
       "diagramStepNotes": [
-        "The clear van-door width, the two-person fifteen-minute target, and the passage line come from measurement, operating reality, and venue confirmation; none is removed from the story.",
-        "The “one-piece wooden arch” appears only in Cen Ning’s own earlier sketch and has no other source, so it no longer controls the new solution.",
-        "The director still requires the façade to read as visually continuous. What changes is where the seams sit and how continuity is achieved, not whether the client requirement matters.",
-        "The transport dimensions and loading method of all five rigid pieces correspond to the 118-centimeter door condition. Segmentation is therefore a concrete transportable structure, not an abstract creative gesture.",
-        "The first nineteen-minute assembly leads to the groove markings; the second teardown produces a natural three-two-one placement order that directly changes the final loading sheet."
+        "The van door is 118 centimetres wide at its narrowest. When the arch is narrowed, the puppets’ ears collide.",
+        "The director wants an uninterrupted view from the audience. “One piece” came from Nina’s own drawing.",
+        "Two posts travel lengthways and three sections fit through the door separately. The continuous pattern goes on a rollable fabric cover.",
+        "The first two-person trial takes nineteen minutes because the performers keep turning the sections over to find their order.",
+        "With big numbers the pair finish in thirteen minutes and stay within the aisle line. The first parts needed are loaded last."
       ],
       "mapping": [
-        "A 118-centimeter clear rear-door width, with the side columns fed lengthwise into the cargo space → an unavoidable transport interface that constrains component envelope and loading method.",
-        "Two people in fifteen minutes, with the base staying inside the passage line → operating and venue conditions the solution must satisfy.",
-        "The director accepts seams hidden in printed border lines → the visual objective remains, while the implementation can be negotiated.",
-        "“The arch must be one piece” appears only in an old sketch → an unverified inherited practice stops being treated as mandatory.",
-        "Five rigid pieces, groove markings, and a revised loading order → the solution is formed within real boundaries and then refined through two rounds of assembly and teardown."
+        "Door clearance and changeover time → Constraints that can be tested.",
+        "Continuous pattern → A stage effect that can be achieved in different ways."
       ],
-      "boundary": "Design constraints are not valuable simply because there are more of them, and not every old requirement should be discarded. Safety, physical interfaces, regulations, or confirmed operating conditions may have to be met, while appearance preferences, cost, time, or inherited practices may have different degrees of flexibility. The important work is to trace sources, test necessity, and record assumptions. The story’s solution comes from clarifying boundaries and testing assembly; it does not imply that “more limits always produce better design.”",
-      "reflection": "If Cen Ning had treated the 118-centimeter door width, the director’s requirement for a continuous appearance, and her own old note saying “one-piece wooden arch” as the same kind of fixed condition, which step would have blocked the design first?"
+      "boundary": "Confirm measured clearances and venue requirements, and trace design requirements to their purpose. One thirteen-minute trial tells you what this pair achieved under those conditions.",
+      "reflection": "A market shelf has to go through a narrow door and retain its display width. What would you measure and what would you test?"
     },
     "referencesZh": [
       {
@@ -3753,10 +3773,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "By five on Friday afternoon, the touring puppet company had to load its new set into a van and leave early the next morning for another city. Set designer Cen Ning was responsible for a 2.4-meter-wide arched façade that also had to be assembled by two performers within fifteen minutes. The drawing had already been revised three times, but the carpenter still had not started cutting: at the current dimensions, the largest curved frame would not even pass through the rear door of the van.\n\nCen Ning first narrowed the top of the arch. The paper mock-up could then pass through the van door, but the stage opening became so narrow that the puppets entering from both sides would hit the edges. She then drew a hinge through the middle of the curved frame and made a small folding model. When it opened, the hinge and reinforcement created a raised line across the front. The director looked at the model in front of the stage mock-up for a few seconds and said only, “The first row will see that.” With one day left before loading, the carpenter asked which version he was actually supposed to build.\n\nEarly the next morning, Cen Ning took a tape measure to the parking area and remeasured the narrowest clear width of the rear door: 118 centimeters. She also measured the depth of the cargo space and confirmed that the two long, narrow side columns could be fed in lengthwise. Back in the workshop, she opened the previous night’s email and found the tour manager’s note: “two people, fifteen-minute changeover.” She then called the next venue and confirmed that the base could not extend beyond the marked passage line on the stage floor. She searched for the source of “the top of the arch must be one piece” and eventually found it only as a pencil note beside one of her own earlier sketches—there was no email and no one had signed off on it.\n\nShe cut a front-view paper mock-up with two seams and checked it from both the back and front rows of the rehearsal room. When a seam crossed a plain-color area it was obvious; when the seams were shifted into printed border lines, the director accepted that the front could contain joints as long as the pattern still read as one continuous arch. Cen Ning returned to the workshop and changed the rigid structure into five pieces: two side columns, each 205 centimeters long and 14 centimeters wide, to be fed lengthwise into the van at an angle; and three curved beams with maximum transport widths of 92, 96, and 92 centimeters, all below the clear door width. The continuous graphic moved onto a rollable fabric sleeve that would be fitted over the rigid structure after assembly.\n\nThat afternoon, two performers began a full assembly from the packed configuration. It took nineteen minutes. The slow part was not lifting the beams, but repeatedly flipping the three curved sections on the floor to work out their order. Cen Ning removed them, cut one, two, and three short grooves into their backs, and had the performers start again. The second assembly took thirteen minutes, and the base stayed within the passage line. During teardown, the performers naturally placed the beams beside the van in the order three, two, one. Cen Ning immediately revised the loading sheet: number three deepest in the van, number two in the middle, number one nearest the door, with the two side columns loaded last at the doorway. At the next stop, the columns could then come out first, followed by beams one, two, and three.\n\nAt 4:40, all five rigid pieces went into the van in the new order, with the rolled fabric sleeve on top. Cen Ning folded the original one-piece arch mock-up and slipped it into the back pocket of the drawing folder. The note showing 118 centimeters and the thirteen-minute assembly record were clipped to the loading sheet. Before closing the door, the carpenter pressed his palm against beam number one near the opening; nothing touched the door frame.",
-    "storyBodyZh": "周五下午五点前，巡演木偶剧团必须把新舞台装进面包车，第二天一早去另一座城市演出。舞美设计师岑宁要做一道两米四宽的拱形门面，演员还得在十五分钟内搭好。图纸已经改了三版，木工师傅仍没开料：照现在的画法，最大那块弧形框连车尾门都进不去。\n\n岑宁先把拱顶缩窄。纸样能穿过车门后，舞台开口却小到两侧木偶出场时会碰边。她又在弧形框中间画铰链，做出一块可折的小模型；模型一展开，正面多出一道凸起折线。导演把纸样放到舞台模型前看了几秒，只说：“第一排会看见。”离装车只剩一天，木工问她到底按哪一版下料。\n\n第二天一早，岑宁拿卷尺去停车位，把车尾门最窄的净宽重新量成一百一十八厘米，又量过车厢纵深，确认两根细长侧柱能沿长边送入。她回工坊翻昨晚的邮件，找到巡演经理写的“两人换场，十五分钟”；再打电话给下一站场馆，确认底座不能越过地胶上的通道线。她找了半天“拱顶必须整块”的出处，最后只在自己上一版草图旁看到一句铅笔字，没有邮件，也没有人签过。\n\n她裁了一张带两道接缝的正面纸样，拿到排练厅前后排各看了一次。接缝切过纯色区域时很显眼；移到印花边线后，导演接受正面可以有接缝，只要图案读起来仍是一整道拱。岑宁回工坊，把硬结构改成五件：两根侧柱各二百零五厘米长、十四厘米宽，沿长边斜送进车厢；三段弧梁的运输外廓最宽分别九十二、九十六、九十二厘米，都小于车门净宽。连续图案改印在可卷起的布套上，搭好硬结构后再套上去。\n\n下午第一次由两名演员从装车状态开始搭，十九分钟才立好。慢处不在抬梁，而在三段弧梁落地后总要翻面找顺序。岑宁把它们拆下，在背面刻一个、两个、三个短槽，再让两人重来。第二次十三分钟完成，底座也没有越过通道线。拆台时，两人自然按三、二、一把弧梁放到车边；岑宁立刻改了装车单：三号最深、二号居中、一号靠门，两根侧柱最后放在门边，这样下一站卸车时先拿侧柱，再依次拿一、二、三号。\n\n四点四十分，五件硬构件按新顺序进车，卷好的布套压在最上层。岑宁把最早那张整块弧形板纸样折起来塞进图纸本后袋；写着一百一十八厘米的卷尺纸条和十三分钟的试搭记录夹在装车单上。木工关门前用手掌拍了拍靠门的一号弧梁，门框没有碰到任何构件。",
-    "explanation": "Design constraints define which solutions are feasible. They may come from safety, physical dimensions, manufacturing, environment, maintenance, schedule, cost, or other system conditions. Engineering design does not search for answers in a completely unconstrained space; it compares alternatives within a solution space shaped by requirements, objectives, and constraints.\n\nHowever, not every statement written in a brief or inherited from an earlier drawing automatically becomes an unchangeable constraint. Real projects require tracing where requirements came from and why they exist, distinguishing conditions that must be satisfied from negotiable preferences and untested assumptions. Constraints can help focus design, but that does not mean more constraints always produce more creativity. Incorrect or excessive constraints can unnecessarily shrink the feasible solution space.",
-    "explanationZh": "设计约束会界定哪些方案可行，来源可以是安全、物理尺寸、制造、环境、维修、进度、成本或其他系统条件。工程设计并不是在完全自由的空间里找答案，而是在要求、目标与约束共同形成的解空间中比较方案。\n\n但所有写进简报或旧图纸的句子并不自动等同于不可改变的约束。真实项目需要追溯要求的来源和理由，区分必须满足的条件、可协商的偏好，以及尚未验证的假设。约束有时会帮助聚焦设计，但这不意味着限制越多越好，错误或过度的约束反而会不必要地缩小解空间。"
+    "storyBody": "The carpenter held the paper template up to the back of the van while Nina reached for it from inside. As soon as one side went in, the other caught on the door frame. They tried a different angle. Wooden strips braced the paper so it would hold the shape of the arch, and it wouldn’t bend.\n\n“We start loading a little after four,” he said. “Give me a drawing I can build.”\n\nNina had already tried narrowing the arch. At rehearsal the night before, two puppets had poked their heads out from either side and knocked long ears in the new opening. She’d put the width back. The rear doors had just 118 centimetres of clearance at their narrowest point. The arch had to span 2.4 metres onstage.\n\nShe went back to the rehearsal room. “When did we decide the top had to be one piece?”\n\n“I remember saying I didn’t want people to see the seams,” the director said. “Why?”\n\nNina looked down at the drawing. The pencilled words *one piece* were in her own handwriting. She cut the small paper mock-up on her desk into three and taped it together from behind. A join cut right across the pattern. She found a piece of cloth, drew the pattern on it in one sweep and draped it over the paper. The director let go of the cloth and took two steps back towards the front row.\n\n“This rolls up, right?”\n\nBy afternoon the posts had gone into the van lengthways and all three curved pieces had been through the door separately. Nina was about to put away her tape measure when the performers came to try the setup. They kept turning the curved pieces over to work out what went where. Nineteen minutes. At the next venue they had fifteen between acts.\n\nNina crouched and stuck big numbers to the backs of the three pieces. She asked them to roll the fabric back up and try the full setup again from the way everything would come out of the van. This time it took thirteen minutes, with the feet of the set inside the marked aisle line. She noted which parts they’d need first at the next stop and asked the crew to load those last.\n\nThe carpenter pushed the roll of cloth a little farther in. The doors latched. On the drawing in Nina’s hands, the arch was as wide as ever.",
+    "storyBodyZh": "木工把纸样举到面包车尾门前。岑宁在车里接，左边进来一点，右边就顶住了。他们又转了一次。为了保住拱的形状，纸样背后钉着木条，没法弯。\n\n“四点多就得往里装。”木工说，“你给我一张能做的图。”\n\n岑宁试过把拱门缩窄。昨晚排练，木偶从两边探出头，长耳朵在新门框里撞了个正着。她只好把开口改回来。车门最窄的地方只有一米一八，舞台上那道拱却要横跨两米四。\n\n她回排练厅问导演：“咱们什么时候定的，拱顶非得用一整块板？”\n\n“我只记得说别让人看见接缝。怎么了？”\n\n岑宁低头看图。铅笔写的“整块”是她自己的字。她拿起剪刀，把桌上那份小纸样剪成三段，用胶带从背后接起来。正面一道缝横在花纹中间，很显眼。她又找了张布，把连续的图案画在布上，罩住纸样。导演松开布角，往第一排退了两步。\n\n“这个能卷起来吧？”\n\n到下午，两根侧柱能顺着车厢送进去，三段拱梁也分别试过了车门。岑宁刚想收卷尺，两名演员就来试搭。他们把几块弧梁翻来覆去，找了半天才接对。十九分钟。下一站只给十五分钟换场。\n\n岑宁蹲下，在三段梁的背面贴上大号数字。她请两人把布套也卷回去，照下一站卸出来的样子，从头再搭一遍。这回十三分钟，底座也在通道线里。她在装车单上写下卸车先用的几件，叫他们最后再塞进去。\n\n关门前，木工把卷好的布往里推了一截。车门扣上。岑宁手里的图上，那道拱还是原来那么宽。",
+    "explanation": "Door clearance, the marked aisle and a two-person, fifteen-minute changeover all need to be checked on the actual set. A continuous-looking arch was a design requirement. A single piece of board was Nina’s first way of meeting it. Tracing each requirement back to its source showed where she had room to work. Thirteen minutes was one repeat trial. A new crew or venue would merit another check.",
+    "explanationZh": "车门的净宽、通道线和两人十五分钟的换场时间，都要在实物上核对。观众要看到连贯的拱门，这是一项设计要求。用整块板做拱顶，是岑宁先想到的实现办法。把要求追到它的来源，才看得出哪里有余地。十三分钟是一次复测结果，换团队或场地还要重新检查。"
   },
   {
     "id": "0213-visual-hierarchy",
@@ -3767,91 +3787,89 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "美术",
     "title": "The Entrance Board for Museum Night",
     "titleZh": "入口那块夜场板",
-    "summary": "Before the evening opening, entrance volunteer Xiao Tao keeps having to search the same board for “what time, which floor, and the last shuttle.” Luo Qing does not remove the original activity content. Instead, she reorganizes the positions and visual emphasis of times, activity names, floors, and transport information. After the doors open, visitors who did not take part in testing also find information through different entry points.",
-    "summaryZh": "夜场开门前，入口志愿者小陶总要从同一块板上找“几点、几楼、末班车”。罗青没有删掉原有活动内容，而是重新安排时间、活动名、楼层和交通的位置与显著程度；开门后，未参与测试的访客也从不同入口完成了查找。",
+    "summary": "Bea spots seven-thirty at once and still reads the floor from the next listing. The entrance board needs to help her find the next piece of information.",
+    "summaryZh": "小陶一眼看见了七点半，却念成隔壁那场的楼层。入口板需要帮她把目光带到同一场的下一条信息。",
     "storyParagraphs": [
-      "At five on Saturday afternoon, the museum’s “Night Opening” would begin, and designer Luo Qing had to send the final entrance-board file to print by four. Entrance volunteer Xiao Tao would be scanning tickets while answering the three questions visitors asked most often: what time a short talk started, which floor it was on, and when the last shuttle left. The board already contained everything—six short talks, four galleries, an artist photo and description for each talk, the cloakroom, café area, and shuttle times—but every time Xiao Tao looked up, she had to search again across twelve separate blocks.",
-      "The first version divided everything into twelve same-sized colored blocks. Six activity blocks each contained a title, artist photo, time, floor, and one-line description; the remaining blocks held gallery, service, and shuttle information. Luo Qing did not remove any content. She first made all six times bold and enlarged “Last shuttle 22:40” by one size, then printed a new copy for Xiao Tao to test. When Luo Qing asked, “Which floor is the 19:30 talk on?”, Xiao Tao found 19:30 quickly but then scanned across several other bold times before locating the floor. When asked for the last shuttle, her finger still slid down to the group of text at the bottom right. Not a single item had been removed, yet the search had not become much shorter.",
-      "Luo Qing moved the test board to its actual entrance position and had Xiao Tao stand behind the ticket-scanning desk again. They repeated the same task: Luo Qing called out a time, Xiao Tao found the corresponding activity and floor without leaving the desk, and at the end she found 22:40. Sometimes her attention was pulled to a photo first. Sometimes she found the time but then had to cross the whole block to locate the floor. Luo Qing drew directly on the printout, tracing where Xiao Tao’s finger first landed and where it moved next.",
-      "The next version kept all six activities, photos, descriptions, four galleries, cloakroom, café area, and shuttle information; only the organization changed. The activities were grouped into three time sections with larger gaps between them. Each time sat in a fixed position on the left, followed immediately by the activity name, with the floor shown on a replaceable small label card beside it. The photos became lower-contrast thumbnails, while the description stayed on the next line. The cloakroom and café remained in the service area at the bottom, and the last shuttle received the strongest emphasis within that same bottom strip. When Xiao Tao searched for 19:30 again, her finger moved from the time on the left along the same line to the activity name and floor.",
-      "When the doors opened at five, the real visitors had not taken part in the earlier test. One person entered asking, “Where is the 19:30 talk?” Before Xiao Tao finished answering, the visitor had already followed the times down the left side and found the matching “3F.” Another visitor only wanted to know what was on the third floor and worked backward from a floor label to the activity name. Later, someone asked about the last shuttle and found 22:40 directly in the bottom strip. The three visitors did not enter the board in the same way, but none required Xiao Tao to scan the entire board for them from the beginning.",
-      "A little after seven, one talk was moved from the second floor to the third. A staff member brought over a new “3F” label card. Xiao Tao pulled the old “2F” card from the small slot beside the activity name and inserted the new one; the time, photo, and description did not move. In the next group, a late visitor stopped at the board and asked, “Has the 19:30 talk moved to the third floor?” Xiao Tao was still scanning someone else’s ticket and only pointed toward the 19:30 row. The visitor followed the row, saw the new “3F,” and turned toward the stairs. Xiao Tao dropped the old label into the small paper box beside the scanner."
+      "“What floor is the seven-thirty talk on?”",
+      "Bea looked up. Six faces stared out from the museum’s entrance board. She recognised the artist with the cropped hair and read out “third floor” from the box beside her.",
+      "“Wait, the third floor is for the next talk.” She moved a finger back across the printout. “This one’s on the second floor.”",
+      "“Where did you see third floor?” asked Dana.",
+      "Bea showed her. The time was under the photo and the floor number was tucked into a corner. From the ticket desk, the floor numbers in two boxes almost touched. Dana had already put all six times in bold. Bea could spot seven-thirty, but the moment her eyes left the number she had to hunt again.",
+      "Dana borrowed the board. She put the six times down the left in a column, with each talk and its floor beside the time and the description underneath. The photos stayed, small enough to give the line some room. The café and cloakroom were still at the bottom. The last shuttle, 22:40, got its own spot in the bottom strip.",
+      "Bea went back behind the desk and set her phone where she normally scanned tickets. Dana called out another time. Bea went straight across the line and read out the floor without looking for the photo.",
+      "A little after seven, a staff member brought over a card that said *Third floor*. The seven-thirty talk had moved. Bea slid the old card out from beside the talk title and slipped the new one into its place.",
+      "A few minutes later someone hurried in with a ticket and asked if there was still time to catch the seven-thirty. Bea was scanning tickets for the people ahead of him. She freed a hand and pointed to the board. His eyes ran along the seven-thirty row. He stuffed the ticket back in his pocket and headed upstairs."
     ],
     "storyParagraphsZh": [
-      "周六下午五点，美术馆“夜间开放”就要开门，设计师罗青必须在四点前把入口信息板送去打印。入口志愿者小陶要一边扫码验票，一边回答访客最常问的三件事：某场短讲几点、在哪一层、末班接驳车几点。板上其实全有——六场短讲、四个展厅、每场的艺术家照片和简介、寄存处、咖啡区以及车次——可小陶每次抬头，都得从十二个方格重新找。",
-      "第一版把全部信息分进十二个一样大的色块。六个活动格各有标题、艺术家照片、时间、楼层和一句介绍，其余格子放展厅、服务与班车。罗青没有删内容，只先把六个时间全都加粗，又把“末班车22:40”放大一号，打印一张新的给小陶试。她问“七点半那场在哪层”时，小陶很快找到19:30，却又顺着旁边几个粗体时间扫了一圈才找到楼层；再问末班车，她的手指还是滑到右下角那组文字里。信息一项没少，查找也没有少几步。",
-      "罗青把测试板搬到入口真实位置，让小陶站回扫码台后面。两人反复做同一件事：罗青报一个时间，小陶在不离开扫码台的情况下找到对应活动和楼层，最后再找22:40。小陶有时先被照片带走，有时找到时间却要横跨整格找楼层。罗青直接在打印稿上画线，记下她的手指从哪里落下、又转到哪里。",
-      "下一版仍保留六场活动、照片、简介、四个展厅、寄存处、咖啡区和班车信息，只换了组织方式。活动按时间分成三段，段间留出更大空白；时间固定在左侧，活动名紧跟在后，楼层做成可替换的小标签卡插在活动名旁。照片缩成低对比缩略图，简介留在下一行。寄存处和咖啡区仍在底部服务区，末班车则放在同一底栏最醒目的位置。小陶再找19:30时，手指从左侧时间沿同一行就到活动名和楼层。",
-      "五点开门后，真正的访客并没有参加刚才的测试。一位进门就问“19:30那场在哪儿”，还没等小陶答完，自己已经沿左侧时间找到对应的“3F”；另一位只想知道三楼有什么，从楼层标签反向找到活动名。后来有人问末班车，也直接在底栏找到22:40。三个人进入版面的路径并不一样，但都没有要求小陶从头替他们扫完整块板。",
-      "七点多，一场短讲临时从二楼换到三楼。工作人员递来新的“3F”标签卡，小陶把原来的“2F”从活动名旁的小卡槽抽出，换上新标签；时间、照片和简介都没有挪。下一批里一位迟到访客停在板前问：“七点半是不是改到三楼了？”小陶还在扫码，只抬手指向19:30那一行。访客顺着那一行看到新的“3F”，转身往楼梯走。旧标签被放进扫码台边的小纸盒。"
+      "“七点半那场在哪层？”",
+      "小陶抬头找。六张脸排在美术馆的入口板上。她认出了那位短发艺术家的照片，却把隔壁那格的“三楼”念了出来。",
+      "“等等，刚才那个三楼是下一场。”她用手指在纸上划回去，“这场在二楼。”",
+      "“你是从哪儿看到三楼的？”罗青问。",
+      "小陶指给她看。时间在照片下，楼层在格子角上，从验票台望过去，两个格子的楼层刚好挨在一起。罗青上一次把六场时间都加了粗。小陶确实先找到了七点半，可目光一离开那个数字，又得找一遍。",
+      "罗青借走了入口板。她把六个时间排成左边一列，活动名和楼层挨着时间放，简介在下面。照片还在，缩到不抢那一行的位置。咖啡区和寄存留在下边，末班车 22:40 单占底栏一块。",
+      "小陶回到验票台，把手机放到平时扫票的地方。罗青又报了一个时间。这回小陶没去找照片，沿着那一行就念出了楼层。",
+      "七点刚过，馆员拿来一张写着“三楼”的卡片。七点半那场临时换厅了。小陶从活动名旁抽出旧卡，把新卡塞进原来的位置。",
+      "过一会儿有人捏着票跑进来，问七点半那场还能不能赶上。小陶正给前面两人扫票，腾出手往板上一指。那人沿着七点半那一行扫过去，一边摸索着把票塞回口袋，一边转身上了楼。"
     ],
     "conceptName": "Visual hierarchy",
     "conceptNameZh": "视觉层级",
     "explanationParagraphs": [
-      "Visual hierarchy uses cues such as scale, contrast, position, spacing, color, direction, detail, and grouping to make some information easier to notice first and then easier to follow into later reading. Research on visual attention shows that people do not process every element on a page at the same time or with equal weight; salient features and spatial organization both influence where attention is directed.",
-      "Visual hierarchy is therefore not simply a matter of “making the most important headline bigger.” It organizes a reading path around the user’s task. Nor does it mean that visually prominent elements have greater moral or social value, and it cannot guarantee that every viewer will read in exactly the same order. Language, visual ability, familiarity, goals, and environment can all change what is actually noticed and understood."
+      "Size and contrast affect what catches the eye first. Alignment, spacing and grouping help determine where it goes next. Bea found the time and still read across into the wrong box because the floor number was too far away. The new board kept the time, title and floor of each talk together. Someone looking for the last shuttle could start at the bottom."
     ],
     "explanationParagraphsZh": [
-      "视觉层级通过尺度、对比、位置、间距、颜色、方向、细节和分组等线索，让某些信息更容易先被注意、再进入后续阅读。视觉注意研究说明，人并不会同时、等量地处理页面所有元素；显著特征和空间组织都会影响注意被引向哪里。",
-      "因此，视觉层级不是简单“把最重要的标题做大”，而是依据使用任务组织阅读路径。它也不代表元素具有更高的道德或社会价值，更不能保证所有观看者以完全相同顺序阅读。语言、视觉能力、熟悉度、目标和环境都会改变实际的注意与理解。"
+      "字号和对比影响人先看见什么。对齐、间距和分组影响人接下来往哪儿看。小陶找到了时间，仍会读串，因为楼层离它太远。这块板把同一场的时间、名字和楼层放在一起。专找末班车的人，也可以直接从底栏看起。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "信息齐全不等于人能迅速找到它。故事保持内容基本不变、任务相同，让同一志愿者前后测试，再让未参与练习的真实访客使用新版。变化来自位置、间距、对比和分组对注意与查找路径的引导，而不是删掉信息或保证所有人按同一顺序阅读。",
-    "overall": "having all the information on the page does not mean people can find it quickly. The story keeps the content broadly the same and the task stable, compares Xiao Tao before and after the redesign, then shows real visitors who had no practice using the new board. The change comes from how position, spacing, contrast, and grouping guide attention and search, not from deleting information or forcing everyone into one reading order.",
+    "overallZh": "看见七点半只是第一步。让眼睛沿着同一行找到楼层，才完成这次查找。",
+    "overall": "Spotting seven-thirty is only the first step. Finding the floor on that same row completes the search.",
     "moduleZh": {
-      "intro": "第一轮只把时间做得更醒目，小陶仍要在多个强信号之间跳转。第二轮没有删掉活动照片、简介、服务或班车信息，而是重新组织它们的位置、间距和对比。开门后未参与前测的访客也能从时间或楼层等不同入口完成查找，所以故事把重点放在信息组织对注意与查找的影响，而不是志愿者单纯练熟。",
-      "diagramTitle": "视觉层级如何引导真实查找任务",
+      "intro": "小陶一眼看见了七点半，却念成隔壁那场的楼层。入口板需要帮她把目光带到同一场的下一条信息。",
+      "diagramTitle": "让眼睛从时间顺着找到楼层",
       "diagramSteps": [
-        "保持核心信息任务稳定，观察用户实际从哪里开始找",
-        "识别哪些视觉线索正在争夺注意或打断查找",
-        "用位置、间距、对比和分组重新组织相同内容",
-        "让不同查找入口都能较快连接到所需信息",
-        "在真实使用中确认它只是引导，而不是固定阅读顺序"
+        "找到了时间，仍读错楼层",
+        "看出加粗只帮到哪一步",
+        "把同一场的资料放在一行",
+        "让不同查找任务有入口",
+        "在现场用同一行传达变更"
       ],
       "diagramStepNotes": [
-        "前后测试都围绕找活动时间、楼层和末班车，核心任务保持可比。",
-        "第一轮没有删内容，只把时间加粗；小陶仍需继续搜索，说明显著性增强本身不足。",
-        "第二轮仍保留活动、照片、简介、展厅和服务信息，主要变化是空间组织与视觉强弱关系，而不是信息减少。",
-        "未参加前测的真实访客也能从时间或楼层等不同入口完成查找，减弱了“只是小陶练熟”的替代解释。",
-        "不同访客并不以完全相同顺序阅读；故事只说明此入口情境下，版面提供了更清楚的查找路径。"
+        "小陶认出照片，却念了隔壁一格的三楼。",
+        "七点半先被看到，可对应的楼层还挤在格角，需要再找。",
+        "时间放左边，活动名和楼层挨着，照片和简介保留在次要位置。",
+        "找短讲可以从左列看起，找末班车可以直接看底栏的 22:40。",
+        "七点半那场从二楼移到三楼，小陶换掉楼层卡，迟到的人沿一行看到新楼层。"
       ],
       "mapping": [
-        "十二个同样大的方格 → 信息齐全，却要求小陶每次重新扫过多个可能入口。",
-        "六个时间一起加粗 → 显著性增加，但多个强信号仍彼此竞争。",
-        "相同内容按时间分段、时间固定左侧、楼层贴近活动名 → 位置、间距和邻近关系改变查找路径。",
-        "未参与测试的访客分别从时间和楼层进入 → 新版并不要求唯一阅读顺序，也不只是志愿者练习结果。",
-        "临时把“2F”替换为同一位置的“3F” → 真实使用中的信息变化沿原有查找关系被读取；这一动作只是结尾情境，不是第二个设计机制。"
+        "左列的时间 → 扫读的起点。",
+        "相邻的活动名和楼层 → 找到时间之后的阅读路径。"
       ],
-      "boundary": "视觉层级会影响注意和查找，但不是保证所有观看者按同一顺序阅读的公式。尺度、颜色、对比、位置、间距和分组会与任务、视觉能力、语言、熟悉度和环境共同作用。故事只是在一个美术馆入口、几类具体查找任务中的说明，不能据此断言新版对所有人或所有信息任务都更好；视觉显著性也不代表元素具有更高的社会或道德价值。",
-      "reflection": "新版没有删掉艺术家照片、简介和服务信息，为什么未参加前测的访客仍能更快把19:30和3F连在一起？"
+      "boundary": "好找的内容取决于观看的人要办什么事。字号、对比和分组能引导目光，不同任务可能需要不同的入口。",
+      "reflection": "如果两场短讲都在七点半，你会怎么排，让访客一眼分清自己要找的那场？"
     },
     "module": {
-      "intro": "In the first revision, making the times more prominent still leaves Xiao Tao jumping between competing signals. The second revision does not remove activity photos, descriptions, services, or shuttle information; it reorganizes their position, spacing, and contrast. After opening, visitors who did not participate in the test also complete the search from different entry points such as time or floor. The story therefore focuses on how information organization shapes attention and search rather than on Xiao Tao simply becoming more practiced.",
-      "diagramTitle": "How visual hierarchy guides a real search task",
+      "intro": "Bea spots seven-thirty at once and still reads the floor from the next listing. The entrance board needs to help her find the next piece of information.",
+      "diagramTitle": "Let the eye travel from the time to the right floor",
       "diagramSteps": [
-        "Keep the core information task stable and observe where users actually begin searching",
-        "Identify which visual cues are competing for attention or interrupting the search",
-        "Reorganize the same content through position, spacing, contrast, and grouping",
-        "Allow different search entry points to connect more directly to the needed information",
-        "Use real-world observation to confirm that the design guides rather than fixes a single reading order"
+        "The right time leads to the wrong floor",
+        "See what bold type solves",
+        "Keep one talk’s details on one line",
+        "Give different questions a place to start",
+        "Use the same line when a room changes"
       ],
       "diagramStepNotes": [
-        "Before and after the redesign, the core task remains finding activity time, floor, and the last shuttle, so the task is comparable.",
-        "The first revision removes no content and only makes the times bolder; Xiao Tao still has to keep searching, showing that stronger salience alone is not enough.",
-        "The second revision still includes activities, photos, descriptions, galleries, services, and shuttle information. The main change is spatial organization and visual emphasis rather than information reduction.",
-        "Real visitors who did not take part in the earlier test also complete searches from different entry points such as time or floor, weakening the alternative explanation that Xiao Tao simply became practiced.",
-        "Different visitors do not read in exactly the same order. The story only shows that, in this entrance setting, the board provides clearer search paths."
+        "Bea recognises the photo but reads out “third floor” from the next box.",
+        "Seven-thirty is easy to spot, but Bea has to start searching again for the floor tucked into the corner.",
+        "The time goes on the left, right beside the title and floor. Photos and descriptions stay in lower-priority positions.",
+        "Look down the left column for a talk or go straight to 22:40 in the bottom strip for the last shuttle.",
+        "Bea swaps one floor card when the seven-thirty moves upstairs. The late visitor can read the new floor along the same row."
       ],
       "mapping": [
-        "Twelve same-sized blocks → all the information is present, but Xiao Tao has to rescan multiple possible entry points each time.",
-        "All six times made bold → salience increases, but several strong signals still compete with one another.",
-        "The same content regrouped by time, with times fixed on the left and floor labels placed beside activity names → position, spacing, and proximity change the search path.",
-        "Visitors who did not take part in testing enter through either time or floor → the redesign does not require one reading order, and its effect is not limited to Xiao Tao’s practice.",
-        "A temporary “2F” label is replaced by “3F” in the same position → a real information change is read through the existing search relationship; this closing action is part of the use context, not a second design mechanism."
+        "Times in the left column → A place to start scanning.",
+        "The title and floor beside the time → The next step in the same search."
       ],
-      "boundary": "Visual hierarchy can influence attention and search, but it is not a formula that guarantees every viewer will read in the same order. Scale, color, contrast, position, spacing, and grouping interact with the task, visual ability, language, familiarity, and environment. The story is only an illustration from one museum entrance and a few specific search tasks; it cannot establish that the new board is better for every person or every information need. Visual salience also does not imply greater social or moral value.",
-      "reflection": "The redesigned board still contains the artist photos, descriptions, and service information. Why can visitors who did not take part in testing nevertheless connect 19:30 with 3F more quickly?"
+      "boundary": "What is easy to find depends on the viewer’s task. Size, contrast and grouping guide attention, and different tasks may need different starting points.",
+      "reflection": "Two talks now start at seven-thirty. How would you lay out the board so visitors can quickly identify the right one?"
     },
     "referencesZh": [
       {
@@ -3871,6 +3889,12 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "citation": "Holsanova, J., Holmberg, N., & Holmqvist, K. (2009). Reading Information Graphics: The Role of Spatial Contiguity and Dual Attentional Guidance. Applied Cognitive Psychology, 23(9), 1215–1226. https://doi.org/10.1002/acp.1525",
         "url": "https://doi.org/10.1002/acp.1525",
         "use": "用于支持不同空间布局会显著影响信息图阅读中的眼动行为，说明位置、邻近和版面组织会改变实际阅读路径。"
+      },
+      {
+        "id": "nng-visual-hierarchy",
+        "citation": "Nielsen Norman Group. Visual Hierarchy in UX: Definition.",
+        "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+        "use": "说明位置、字号、对比和分组怎样引导目光。"
       }
     ],
     "references": [
@@ -3891,6 +3915,12 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "citation": "Holsanova, J., Holmberg, N., & Holmqvist, K. (2009). Reading Information Graphics: The Role of Spatial Contiguity and Dual Attentional Guidance. Applied Cognitive Psychology, 23(9), 1215–1226. https://doi.org/10.1002/acp.1525",
         "url": "https://doi.org/10.1002/acp.1525",
         "use": "Used to support the finding that different spatial layouts can significantly affect eye-movement behavior when reading information graphics, showing that position, proximity, and layout can change actual reading paths."
+      },
+      {
+        "id": "nng-visual-hierarchy",
+        "citation": "Nielsen Norman Group. Visual Hierarchy in UX: Definition.",
+        "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+        "use": "Explains how placement, size, contrast and grouping guide attention."
       }
     ],
     "qualityGate": {
@@ -3900,10 +3930,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At five on Saturday afternoon, the museum’s “Night Opening” would begin, and designer Luo Qing had to send the final entrance-board file to print by four. Entrance volunteer Xiao Tao would be scanning tickets while answering the three questions visitors asked most often: what time a short talk started, which floor it was on, and when the last shuttle left. The board already contained everything—six short talks, four galleries, an artist photo and description for each talk, the cloakroom, café area, and shuttle times—but every time Xiao Tao looked up, she had to search again across twelve separate blocks.\n\nThe first version divided everything into twelve same-sized colored blocks. Six activity blocks each contained a title, artist photo, time, floor, and one-line description; the remaining blocks held gallery, service, and shuttle information. Luo Qing did not remove any content. She first made all six times bold and enlarged “Last shuttle 22:40” by one size, then printed a new copy for Xiao Tao to test. When Luo Qing asked, “Which floor is the 19:30 talk on?”, Xiao Tao found 19:30 quickly but then scanned across several other bold times before locating the floor. When asked for the last shuttle, her finger still slid down to the group of text at the bottom right. Not a single item had been removed, yet the search had not become much shorter.\n\nLuo Qing moved the test board to its actual entrance position and had Xiao Tao stand behind the ticket-scanning desk again. They repeated the same task: Luo Qing called out a time, Xiao Tao found the corresponding activity and floor without leaving the desk, and at the end she found 22:40. Sometimes her attention was pulled to a photo first. Sometimes she found the time but then had to cross the whole block to locate the floor. Luo Qing drew directly on the printout, tracing where Xiao Tao’s finger first landed and where it moved next.\n\nThe next version kept all six activities, photos, descriptions, four galleries, cloakroom, café area, and shuttle information; only the organization changed. The activities were grouped into three time sections with larger gaps between them. Each time sat in a fixed position on the left, followed immediately by the activity name, with the floor shown on a replaceable small label card beside it. The photos became lower-contrast thumbnails, while the description stayed on the next line. The cloakroom and café remained in the service area at the bottom, and the last shuttle received the strongest emphasis within that same bottom strip. When Xiao Tao searched for 19:30 again, her finger moved from the time on the left along the same line to the activity name and floor.\n\nWhen the doors opened at five, the real visitors had not taken part in the earlier test. One person entered asking, “Where is the 19:30 talk?” Before Xiao Tao finished answering, the visitor had already followed the times down the left side and found the matching “3F.” Another visitor only wanted to know what was on the third floor and worked backward from a floor label to the activity name. Later, someone asked about the last shuttle and found 22:40 directly in the bottom strip. The three visitors did not enter the board in the same way, but none required Xiao Tao to scan the entire board for them from the beginning.\n\nA little after seven, one talk was moved from the second floor to the third. A staff member brought over a new “3F” label card. Xiao Tao pulled the old “2F” card from the small slot beside the activity name and inserted the new one; the time, photo, and description did not move. In the next group, a late visitor stopped at the board and asked, “Has the 19:30 talk moved to the third floor?” Xiao Tao was still scanning someone else’s ticket and only pointed toward the 19:30 row. The visitor followed the row, saw the new “3F,” and turned toward the stairs. Xiao Tao dropped the old label into the small paper box beside the scanner.",
-    "storyBodyZh": "周六下午五点，美术馆“夜间开放”就要开门，设计师罗青必须在四点前把入口信息板送去打印。入口志愿者小陶要一边扫码验票，一边回答访客最常问的三件事：某场短讲几点、在哪一层、末班接驳车几点。板上其实全有——六场短讲、四个展厅、每场的艺术家照片和简介、寄存处、咖啡区以及车次——可小陶每次抬头，都得从十二个方格重新找。\n\n第一版把全部信息分进十二个一样大的色块。六个活动格各有标题、艺术家照片、时间、楼层和一句介绍，其余格子放展厅、服务与班车。罗青没有删内容，只先把六个时间全都加粗，又把“末班车22:40”放大一号，打印一张新的给小陶试。她问“七点半那场在哪层”时，小陶很快找到19:30，却又顺着旁边几个粗体时间扫了一圈才找到楼层；再问末班车，她的手指还是滑到右下角那组文字里。信息一项没少，查找也没有少几步。\n\n罗青把测试板搬到入口真实位置，让小陶站回扫码台后面。两人反复做同一件事：罗青报一个时间，小陶在不离开扫码台的情况下找到对应活动和楼层，最后再找22:40。小陶有时先被照片带走，有时找到时间却要横跨整格找楼层。罗青直接在打印稿上画线，记下她的手指从哪里落下、又转到哪里。\n\n下一版仍保留六场活动、照片、简介、四个展厅、寄存处、咖啡区和班车信息，只换了组织方式。活动按时间分成三段，段间留出更大空白；时间固定在左侧，活动名紧跟在后，楼层做成可替换的小标签卡插在活动名旁。照片缩成低对比缩略图，简介留在下一行。寄存处和咖啡区仍在底部服务区，末班车则放在同一底栏最醒目的位置。小陶再找19:30时，手指从左侧时间沿同一行就到活动名和楼层。\n\n五点开门后，真正的访客并没有参加刚才的测试。一位进门就问“19:30那场在哪儿”，还没等小陶答完，自己已经沿左侧时间找到对应的“3F”；另一位只想知道三楼有什么，从楼层标签反向找到活动名。后来有人问末班车，也直接在底栏找到22:40。三个人进入版面的路径并不一样，但都没有要求小陶从头替他们扫完整块板。\n\n七点多，一场短讲临时从二楼换到三楼。工作人员递来新的“3F”标签卡，小陶把原来的“2F”从活动名旁的小卡槽抽出，换上新标签；时间、照片和简介都没有挪。下一批里一位迟到访客停在板前问：“七点半是不是改到三楼了？”小陶还在扫码，只抬手指向19:30那一行。访客顺着那一行看到新的“3F”，转身往楼梯走。旧标签被放进扫码台边的小纸盒。",
-    "explanation": "Visual hierarchy uses cues such as scale, contrast, position, spacing, color, direction, detail, and grouping to make some information easier to notice first and then easier to follow into later reading. Research on visual attention shows that people do not process every element on a page at the same time or with equal weight; salient features and spatial organization both influence where attention is directed.\n\nVisual hierarchy is therefore not simply a matter of “making the most important headline bigger.” It organizes a reading path around the user’s task. Nor does it mean that visually prominent elements have greater moral or social value, and it cannot guarantee that every viewer will read in exactly the same order. Language, visual ability, familiarity, goals, and environment can all change what is actually noticed and understood.",
-    "explanationZh": "视觉层级通过尺度、对比、位置、间距、颜色、方向、细节和分组等线索，让某些信息更容易先被注意、再进入后续阅读。视觉注意研究说明，人并不会同时、等量地处理页面所有元素；显著特征和空间组织都会影响注意被引向哪里。\n\n因此，视觉层级不是简单“把最重要的标题做大”，而是依据使用任务组织阅读路径。它也不代表元素具有更高的道德或社会价值，更不能保证所有观看者以完全相同顺序阅读。语言、视觉能力、熟悉度、目标和环境都会改变实际的注意与理解。"
+    "storyBody": "“What floor is the seven-thirty talk on?”\n\nBea looked up. Six faces stared out from the museum’s entrance board. She recognised the artist with the cropped hair and read out “third floor” from the box beside her.\n\n“Wait, the third floor is for the next talk.” She moved a finger back across the printout. “This one’s on the second floor.”\n\n“Where did you see third floor?” asked Dana.\n\nBea showed her. The time was under the photo and the floor number was tucked into a corner. From the ticket desk, the floor numbers in two boxes almost touched. Dana had already put all six times in bold. Bea could spot seven-thirty, but the moment her eyes left the number she had to hunt again.\n\nDana borrowed the board. She put the six times down the left in a column, with each talk and its floor beside the time and the description underneath. The photos stayed, small enough to give the line some room. The café and cloakroom were still at the bottom. The last shuttle, 22:40, got its own spot in the bottom strip.\n\nBea went back behind the desk and set her phone where she normally scanned tickets. Dana called out another time. Bea went straight across the line and read out the floor without looking for the photo.\n\nA little after seven, a staff member brought over a card that said *Third floor*. The seven-thirty talk had moved. Bea slid the old card out from beside the talk title and slipped the new one into its place.\n\nA few minutes later someone hurried in with a ticket and asked if there was still time to catch the seven-thirty. Bea was scanning tickets for the people ahead of him. She freed a hand and pointed to the board. His eyes ran along the seven-thirty row. He stuffed the ticket back in his pocket and headed upstairs.",
+    "storyBodyZh": "“七点半那场在哪层？”\n\n小陶抬头找。六张脸排在美术馆的入口板上。她认出了那位短发艺术家的照片，却把隔壁那格的“三楼”念了出来。\n\n“等等，刚才那个三楼是下一场。”她用手指在纸上划回去，“这场在二楼。”\n\n“你是从哪儿看到三楼的？”罗青问。\n\n小陶指给她看。时间在照片下，楼层在格子角上，从验票台望过去，两个格子的楼层刚好挨在一起。罗青上一次把六场时间都加了粗。小陶确实先找到了七点半，可目光一离开那个数字，又得找一遍。\n\n罗青借走了入口板。她把六个时间排成左边一列，活动名和楼层挨着时间放，简介在下面。照片还在，缩到不抢那一行的位置。咖啡区和寄存留在下边，末班车 22:40 单占底栏一块。\n\n小陶回到验票台，把手机放到平时扫票的地方。罗青又报了一个时间。这回小陶没去找照片，沿着那一行就念出了楼层。\n\n七点刚过，馆员拿来一张写着“三楼”的卡片。七点半那场临时换厅了。小陶从活动名旁抽出旧卡，把新卡塞进原来的位置。\n\n过一会儿有人捏着票跑进来，问七点半那场还能不能赶上。小陶正给前面两人扫票，腾出手往板上一指。那人沿着七点半那一行扫过去，一边摸索着把票塞回口袋，一边转身上了楼。",
+    "explanation": "Size and contrast affect what catches the eye first. Alignment, spacing and grouping help determine where it goes next. Bea found the time and still read across into the wrong box because the floor number was too far away. The new board kept the time, title and floor of each talk together. Someone looking for the last shuttle could start at the bottom.",
+    "explanationZh": "字号和对比影响人先看见什么。对齐、间距和分组影响人接下来往哪儿看。小陶找到了时间，仍会读串，因为楼层离它太远。这块板把同一场的时间、名字和楼层放在一起。专找末班车的人，也可以直接从底栏看起。"
   },
   {
     "id": "0213-negative-space",
@@ -3914,91 +3944,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "美术",
     "title": "The Off-White Shape Beside the Chair Back",
     "titleZh": "椅背旁那块米白",
-    "summary": "A-Lan has to finish eighty dance-festival program covers by three. The more clearly she refines the figure and chair, the more the movement seems to merge together. Before cutting the woodblock again, she uses opaque white gouache on duplicate proofs to compare several negative shapes reversibly, discovers that making the inner-arm gap too wide breaks the waist, and only then transfers the chosen shapes back to the block.",
-    "summaryZh": "阿岚要在三点前印完八十张舞蹈节封面。人物细节越补越清楚，动作却仍粘成一团；她先在重复试印上用白色遮盖可逆地比较几块负形，发现手臂内侧挖得过宽会破坏腰线，再把确认后的形状转回木版正式落刀。",
+    "summary": "The dancer’s leg and the chair leg print as one shape. Anna tries two different shapes of white on spare proofs of the same block.",
+    "summaryZh": "舞者的后腿和椅脚印成了一团，鞋带刻深也没用。阿岚在两张试印上从白的地方找办法。",
     "storyParagraphs": [
-      "By three in the afternoon, printmaker A-Lan had to finish eighty program covers for a dance festival, with the binding team already waiting next door. The cover used only black ink: a dancer stepping sideways over a wooden chair, one hand on the chair back, the hem of the coat swinging behind. She had spent two days carving the block, and the face, cuffs, shoelaces, and wood grain of the chair were all there. But when she lifted the first proof, those details were not what she noticed first—the arm had merged into the body, and the back leg looked as if it grew out of the chair leg.",
-      "A-Lan cut the cuff and shoelace lines deeper and added several folds to the coat. The second proof was more detailed than the first, yet when she pinned it to the drying line and stepped back, the movement looked even more confused. She printed two more identical proofs from that same second state and pinned all four sheets to the corkboard in front of the workbench. When she traced only the off-white areas with pencil, the gap between arm and waist formed a narrow wedge, the space between the back leg and chair leg should have formed a crescent, and the strip between the chair back and coat was long and thin. In the second proof, the last two had almost disappeared into black ink.",
-      "She did not return to the woodblock immediately. On the two duplicate proofs, she used opaque white gouache to cover the areas she was considering carving away. On the first paper simulation, she enlarged the crescent beside the back leg, the long strip beside the chair back, and the gap inside the arm. From a distance, the leg separated from the chair, but the white inside the arm became so broad that the waist looked partly cut away. On the other proof, she kept the crescent and long strip but narrowed the inner-arm area back to a slim wedge. Seen side by side, the second version held the movement together better.",
-      "Only then did A-Lan use the second paper simulation as a reference beside the block. With a small gouge, she formally carved out the crescent between the back leg and chair leg, cleared the long channel beside the chair back, and cut only a narrow wedge inside the arm. She did not alter the face, shoelaces, coat folds, or outer contour of the figure. When she lifted the next proof, the leg had separated from the chair, the arm still connected to the waist, and a long off-white strip remained beside the chair back. A-Lan drew a small circle in the lower-right corner of the proof.",
-      "At 1:10 in the afternoon, the final print run began. The assistant inked the block and passed the paper; A-Lan handled registration, printing, and spot checks. They continued with the same block and the same figure details. Every ten prints, she pulled one aside and hung it at a distance near the door to make sure the crescent beside the back leg had not filled with ink and the long strip beside the chair back was still clear. In the second half of the run, the assistant kept using the established ink amount. Neither the block nor the figure outline was changed again.",
-      "At 2:52, the eightieth cover came off the block. A-Lan clipped it onto the drying line, directly below the first proof that had looked like a black tangle. When the binding team came to collect the prints, she placed the first proof, the two white-painted paper simulations, and the final proof together in the sample folder. The woodblock stayed on the table, with no ink in the long narrow groove beside the chair back."
+      "“Is she about to sit down?” the binder asked as he passed the worktable.",
+      "“She’s stepping over the chair.” Anna looked down at her proof. The laces were there, the cuff was there, even the grain of the chair back. From a step away the dancer’s back leg and the chair leg made one black shape.",
+      "She’d spent two days carving the block. The binder was waiting for eighty covers. She cut a few lines for the laces to show where the foot was. The new proof had two more fine lines in the middle of the black patch.",
+      "Anna pulled out two identical proofs. On one, she covered a sliver of black ink with opaque white paint. She made a crescent between the two legs and a narrow strip between the chair back and the coat. Then she painted a broad white patch under the arm. Held at a distance, the two legs finally came apart. The waist looked as if something had taken a bite out of it.",
+      "On the other proof she kept the crescent and the strip but left just a pointed wedge under the arm. She put both sheets by the door and backed into the hall. On the second one, the dancer still had a hand on the chair back, and her back leg was already lifting over the seat.",
+      "Only then did Anna pick up the gouge. The roller would leave the recessed parts of the block untouched. When she peeled back the next print, the off-white paper showed through beside the chair back.",
+      "After the eighty covers were printed, the binder came back. The first proof was still clipped to the drying line. Anna hung one of the new covers beside it. He looked up at the two sheets.",
+      "“There’s her back foot.”"
     ],
     "storyParagraphsZh": [
-      "下午三点前，版画师阿岚得把八十张舞蹈节节目封面印完，装订组已经在隔壁等。封面只用黑色油墨：一名舞者侧身跨过木椅，右手扶着椅背，外套下摆向后甩。木版刻了两天，脸、袖口、鞋带和椅子纹路都在。第一张试印揭下来时，她最先看见的却不是这些细节——手臂和身体粘在一起，后腿也像长在椅脚上。",
-      "阿岚把袖口和鞋带重新刻深，又在外套上补了几道折线。第二张比第一张更精细，挂到晾线上退几步看，动作反而更乱。她多印了两张完全相同的第二版试样，和前两张一起钉到工作台前的软木板上。用铅笔沿米白区域描轮廓时，手臂和腰之间是一条尖窄的楔形，后腿与椅脚之间本该露出一块弯月，椅背和外套之间则是一条长缝；后两处在印面上几乎被黑墨挤没了。",
-      "她没有立刻回木版落刀，而是在两张重复试样上用不透明的白色水粉颜料盖住准备挖去的位置。第一张纸样把后腿旁的弯月、椅背旁的长缝和手臂内侧都放大；退远看，腿和椅子分开了，手臂内侧却白得太宽，腰像缺了一截。另一张纸样只保留弯月和长缝，把手臂内侧收成窄楔形。两张放在一起，第二张的动作更完整。",
-      "阿岚这才把第二张纸样压在木版旁作参照。她用小圆刀正式挖开后腿与椅脚之间的弯月，清出椅背旁的长槽，只在手臂内侧落下一道较窄的楔形。脸、鞋带、外套折线和人物外轮廓都没有再改。新的试印揭下来时，腿和椅子分开，手臂仍连着腰，椅背旁则留出一条细长米白。阿岚在试印右下角画了一个小圈。",
-      "下午一点十分，正式印刷开始。助手负责滚墨和递纸，阿岚负责套位、压印和抽查；两人保持同一块版、同一套人物细节继续印。她每十张抽一张挂到门口较远的位置，确认后腿旁的弯月没有被墨堵住，椅背旁的长缝也还清楚。到后半批，助手只按前面的上墨量继续工作，没有再改木版或人物轮廓。",
-      "两点五十二分，第八十张封面被揭下。阿岚把它夹到晾线上，下面正好是最初那张糊成一团的试印。装订组来搬纸时，她把第一张、两张白色纸样和最后那张试印一起夹进样稿袋。木版留在台面上，椅背旁那条细长的凹槽里没有油墨。"
+      "“她是要坐下吗？”路过工作台的装订师问。",
+      "“跨过去。”阿岚说。她低头看自己的试印。有鞋带，有袖口，椅背上连木纹都数得出来。可退一步看，舞者的后腿和椅脚连成了一根。",
+      "她花了两天刻这块木版。装订师还在等八十张封面，她补了几道鞋带，想让人看清那只脚在哪儿。再印一次，黑团里不过多了两根细线。",
+      "阿岚拿了两张同版试印，在其中一张上用白颜料盖住一点黑墨。先在椅脚和后腿之间画出一弯月牙，再从椅背和外套之间挤出一条细缝。她连手臂下面也抹白了一大块。把纸举远，腿倒是分出来了，腰却像被咬掉一口。",
+      "第二张她也留了月牙和细缝，胳膊底下只点出一小块尖尖的白。两张并排放在门边，她退到走廊。第二张上的舞者手还搭着椅背，后腿已经抬过去了。",
+      "阿岚这才去拿刻刀。从木版上挖掉的地方滚不到墨。下张揭起来时，椅背旁真的露出了那条米白的纸色。",
+      "八十张印完，装订师过来取纸。第一张试印还夹在晾绳上，阿岚把新封面挂在旁边。装订师朝两版印样看了一眼。",
+      "“这回看见她的后脚了。”"
     ],
     "conceptName": "Negative space",
     "conceptNameZh": "负空间",
     "explanationParagraphs": [
-      "Negative space is the unoccupied area around, between, or inside forms. Getty’s design-principles materials explicitly note that negative space itself has shape, while MoMA’s vocabulary likewise emphasizes that negative space helps define the boundaries of forms. It therefore participates in figure-ground relationships, proportion, balance, and emphasis rather than being merely “empty space left over.”",
-      "This story focuses on one mechanism: in a single-color print, the shapes of several uninked areas between the dancer and the chair directly affect whether boundaries remain legible. A-Lan does not simply add more empty space, nor does she treat emptiness as an automatic source of mood. She adjusts the size and shape of specific gaps so that positive and negative forms work together."
+      "The off-white crescent helps you see where the chair leg ends and the dancer’s leg begins. Negative space is the area around, between or within the forms you’re looking at. Its shape matters. The crescent separates two legs, while making the gap under the arm too wide changes the shape of the waist."
     ],
     "explanationParagraphsZh": [
-      "负空间是形体周围、之间或内部未被主体形体占据的区域。Getty 的设计原则材料明确指出，物体周围的负空间本身也有形状；MoMA 的术语表同样强调，负空间会帮助界定形体的边界。它因此会参与图底关系、比例、平衡与强调，而不是单纯“剩下来的空白”。",
-      "这篇故事只抓住一个机制：在单色版画里，人物和椅子之间几块未着墨区域的形状会直接影响边界能否被读清。阿岚既没有无限增加空白，也没有把“空”当成自动产生情绪的装饰；她需要控制这些间隙的大小和形状，让正形与负形共同成立。"
+      "椅脚和后腿之间的米白不是一道新画的腿线，它有自己的月牙形，帮人看清两样东西在哪儿分开。负空间是形体周围、之间或内部没被主体占据的地方。留多少、留成什么形，都要跟旁边的形体一起看。胳膊下那块留得太大，腰的形状也跟着变了。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "负空间不是把细节删少一点，也不是“空得越多越好”。阿岚保持同一人物与椅子细节，先在纸上可逆地比较弯月、楔形和长缝的形状，发现过宽的负形会制造新的断裂，再把较合适的关系转回木版。",
-    "overall": "Negative space is not simply the result of removing detail, and “more empty space” is not automatically better. A-Lan keeps the same figure and chair details, compares the crescent, wedge, and long strip reversibly on paper, sees that an overly wide negative shape creates a new break, and only then transfers the more workable relationship back to the block.",
+    "overallZh": "看清腿和椅子，有时只需要看清它们之间那一小块纸是什么形。",
+    "overall": "Seeing where the leg ends and the chair begins can depend on the shape of one small patch of paper.",
     "moduleZh": {
-      "intro": "阿岚最初增加细节并没有解决动作粘连。逻辑转折来自同一版面的可逆比较：她在两张重复试样上只改变关键米白形状，看到过宽的手臂内侧会破坏腰线，才把较窄的楔形、弯月和长缝转回木版。正式木版之后不再靠删细节、粗化轮廓或换上墨方式来改变构图。",
-      "diagramTitle": "负空间形状如何改变同一主体的可读性",
+      "intro": "舞者的后腿和椅脚印成了一团，鞋带刻深也没用。阿岚在两张试印上从白的地方找办法。",
+      "diagramTitle": "一弯没印上墨的纸怎样分开两条腿",
       "diagramSteps": [
-        "同一主体细节在印面上出现形体粘连",
-        "从试印中辨认相邻形体之间具体的负形",
-        "用可逆纸上模拟比较不同负形大小",
-        "过宽负形造成新断裂后，选择更合适的形状正式落刀",
-        "保持主体细节不变，检查正形与负形是否共同稳定"
+        "补了鞋带，腿还是粘着",
+        "找出两样东西之间的形状",
+        "在纸上先试不同的白",
+        "留下月牙、细缝和窄楔形",
+        "回到同一个画面复核"
       ],
       "diagramStepNotes": [
-        "前两张试印的主要人物细节不断增加，却没有解决手臂、后腿和椅子的粘连，因此改善不能简单归因于“减少细节”。",
-        "弯月、楔形和长缝都是有边界的具体区域，不是笼统地在画面上多留一点白。",
-        "不透明的白色水粉颜料只用于重复试印上的可逆模拟，避免木版已经挖去的材料在后文被不可能地“长回来”。",
-        "过宽的手臂内侧负形让腰线断裂，直接改变正式落刀方案，排除了“空白越多越好”的解释。",
-        "正式印刷保持同一块版和同一套人物细节；助手维持既定上墨方式，使故事的主要构图变化落在关键负形的形状上。"
+        "新刻的细线留在黑团里，舞者后腿和椅脚仍连成一根。",
+        "阿岚看见椅脚旁能留月牙，椅背旁能留细缝。",
+        "她在同版试印上盖白颜料。胳膊下抹太大，连腰也像缺了一块。",
+        "第二张纸样从走廊看得清，阿岚才照着它在木版上挖白。",
+        "装订师再看试印和成品，认出舞者抬起的后脚。"
       ],
       "mapping": [
-        "后腿与椅脚之间的弯月 → 负空间自身有轮廓，并帮助分开相邻形体。",
-        "手臂与腰之间的楔形 → 同一处负形的宽窄会改变身体边界是否连续。",
-        "第一张白色纸样中被放大的楔形 → 过宽负形会制造新的比例和连接问题。",
-        "第二张纸样保留长缝、弯月并收窄楔形 → 关键不是减少细节，而是具体负形之间的关系。",
-        "正式木版只按确认后的负形落刀 → 最终变化被限制在负空间形状，而不是靠后续粗化轮廓或改变人物内容。"
+        "月牙形的纸色 → 让后腿和椅脚分出边界。",
+        "胳膊下的窄楔形 → 留出空隙，同时保住腰的轮廓。"
       ],
-      "boundary": "负空间不等于“留白越多越高级”，也不是单独放一块空白就会自动产生某种情绪。它的作用取决于正形、边界、比例、构图、媒介和观看情境。本故事只说明同一单色版画中几块具体负形如何影响人物与椅子的可读性；正式印刷的稳定结果也不能证明所有版画都应扩大类似空白。",
-      "reflection": "如果改善只是因为阿岚把人物细节删少了，为什么她在正式落刀后仍保留脸、鞋带、外套折线和原来的外轮廓？"
+      "boundary": "分开轮廓需要合适的空隙。白得太多也可能切断一个本来连着的形体。把版画缩到实际观看大小再比，更容易看出差别。",
+      "reflection": "两辆自行车的深色轮廓挤在一起，你会先在画上试哪一块空隙？"
     },
     "module": {
-      "intro": "Adding more figure detail does not solve the merging in A-Lan’s early proofs. The logical turning point comes from a reversible comparison on the same composition: she changes only the key off-white shapes on duplicate proofs, sees that an overly wide inner-arm gap breaks the waist, and only then transfers the narrower wedge, crescent, and long strip to the woodblock. After that, the composition is not altered by deleting figure detail, thickening the contour, or changing the inking method.",
-      "diagramTitle": "How the shape of negative space changes the legibility of the same subject",
+      "intro": "The dancer’s leg and the chair leg print as one shape. Anna tries two different shapes of white on spare proofs of the same block.",
+      "diagramTitle": "How an unprinted crescent separates two legs",
       "diagramSteps": [
-        "The same subject details produce visual merging in the printed image",
-        "Specific negative shapes between adjacent forms are identified from the proofs",
-        "Different sizes of those negative shapes are compared reversibly on paper",
-        "An overly wide negative shape creates a new break, leading to a more suitable shape before carving",
-        "With the subject details held constant, positive and negative forms are checked together"
+        "More laces still leave the legs joined",
+        "Look for the shapes between the forms",
+        "Try different amounts of white on paper",
+        "Keep the crescent, strip and narrow wedge",
+        "Check the new print against the old one"
       ],
       "diagramStepNotes": [
-        "The main figure details increase across the first two proofs, yet the arm, back leg, and chair still merge, so the later improvement cannot be reduced to simply “removing detail.”",
-        "The crescent, wedge, and long strip are concrete bounded areas, not a vague decision to leave more white space.",
-        "Opaque white paint is used only for reversible simulation on duplicate proofs before the final carving, avoiding any impossible suggestion that carved-away wood later grows back.",
-        "The overly wide inner-arm gap in the first paper simulation breaks the waist, directly changing the final carving choice and ruling out the idea that more empty space is always better.",
-        "The final print run uses the same block and the same figure details, with the established inking method maintained, so the main compositional change remains the shape of the key negative spaces."
+        "The extra lines sit inside the black shape. The dancer’s back leg and the chair leg still read as one.",
+        "Anna finds room for a crescent beside the chair leg and a sliver beside the chair back.",
+        "She paints over two identical proofs. A patch that is too broad under the arm makes the waist look bitten away.",
+        "The second proof reads clearly from the hall, so Anna carves the block to match it.",
+        "Looking at both, the binder can now see the dancer’s raised back foot."
       ],
       "mapping": [
-        "The crescent between the back leg and chair leg → negative space has its own contour and helps separate adjacent forms.",
-        "The wedge between the arm and waist → the width of one negative shape changes whether the body boundary remains continuous.",
-        "The enlarged wedge on the first white-painted proof → an overly strong negative shape creates new problems of proportion and connection.",
-        "The second paper simulation keeps the long strip and crescent while narrowing the wedge → the key issue is the relationship among specific negative shapes, not simply reducing detail.",
-        "The final woodblock is carved only after those negative shapes are confirmed → the final change is confined to negative-space shape rather than later thickening of contours or alteration of the figure content."
+        "Crescent of unprinted paper → Separates the outline of the back leg from the chair leg.",
+        "Narrow wedge under the arm → Opens a gap while preserving the waistline."
       ],
-      "boundary": "Negative space does not mean that “more white space is more sophisticated,” nor does a single empty area automatically create calmness, loneliness, or another emotion. Its effect depends on positive forms, boundaries, proportion, composition, medium, and viewing context. This story only shows how several specific negative shapes affect the legibility of a dancer and chair in the same monochrome print; stable results in the final run do not imply that all prints should enlarge similar spaces.",
-      "reflection": "If the improvement came only from simplifying the figure, why did A-Lan leave the face, shoelaces, coat folds, and original outer contour unchanged when she made the final carving?"
+      "boundary": "A gap helps separate outlines when it has the right shape and scale. Too much white can break a form you meant to keep continuous. Compare at the intended viewing size.",
+      "reflection": "Two dark bicycles merge in an illustration. Where would you try a small gap first?"
     },
     "referencesZh": [
       {
@@ -4047,10 +4073,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "By three in the afternoon, printmaker A-Lan had to finish eighty program covers for a dance festival, with the binding team already waiting next door. The cover used only black ink: a dancer stepping sideways over a wooden chair, one hand on the chair back, the hem of the coat swinging behind. She had spent two days carving the block, and the face, cuffs, shoelaces, and wood grain of the chair were all there. But when she lifted the first proof, those details were not what she noticed first—the arm had merged into the body, and the back leg looked as if it grew out of the chair leg.\n\nA-Lan cut the cuff and shoelace lines deeper and added several folds to the coat. The second proof was more detailed than the first, yet when she pinned it to the drying line and stepped back, the movement looked even more confused. She printed two more identical proofs from that same second state and pinned all four sheets to the corkboard in front of the workbench. When she traced only the off-white areas with pencil, the gap between arm and waist formed a narrow wedge, the space between the back leg and chair leg should have formed a crescent, and the strip between the chair back and coat was long and thin. In the second proof, the last two had almost disappeared into black ink.\n\nShe did not return to the woodblock immediately. On the two duplicate proofs, she used opaque white gouache to cover the areas she was considering carving away. On the first paper simulation, she enlarged the crescent beside the back leg, the long strip beside the chair back, and the gap inside the arm. From a distance, the leg separated from the chair, but the white inside the arm became so broad that the waist looked partly cut away. On the other proof, she kept the crescent and long strip but narrowed the inner-arm area back to a slim wedge. Seen side by side, the second version held the movement together better.\n\nOnly then did A-Lan use the second paper simulation as a reference beside the block. With a small gouge, she formally carved out the crescent between the back leg and chair leg, cleared the long channel beside the chair back, and cut only a narrow wedge inside the arm. She did not alter the face, shoelaces, coat folds, or outer contour of the figure. When she lifted the next proof, the leg had separated from the chair, the arm still connected to the waist, and a long off-white strip remained beside the chair back. A-Lan drew a small circle in the lower-right corner of the proof.\n\nAt 1:10 in the afternoon, the final print run began. The assistant inked the block and passed the paper; A-Lan handled registration, printing, and spot checks. They continued with the same block and the same figure details. Every ten prints, she pulled one aside and hung it at a distance near the door to make sure the crescent beside the back leg had not filled with ink and the long strip beside the chair back was still clear. In the second half of the run, the assistant kept using the established ink amount. Neither the block nor the figure outline was changed again.\n\nAt 2:52, the eightieth cover came off the block. A-Lan clipped it onto the drying line, directly below the first proof that had looked like a black tangle. When the binding team came to collect the prints, she placed the first proof, the two white-painted paper simulations, and the final proof together in the sample folder. The woodblock stayed on the table, with no ink in the long narrow groove beside the chair back.",
-    "storyBodyZh": "下午三点前，版画师阿岚得把八十张舞蹈节节目封面印完，装订组已经在隔壁等。封面只用黑色油墨：一名舞者侧身跨过木椅，右手扶着椅背，外套下摆向后甩。木版刻了两天，脸、袖口、鞋带和椅子纹路都在。第一张试印揭下来时，她最先看见的却不是这些细节——手臂和身体粘在一起，后腿也像长在椅脚上。\n\n阿岚把袖口和鞋带重新刻深，又在外套上补了几道折线。第二张比第一张更精细，挂到晾线上退几步看，动作反而更乱。她多印了两张完全相同的第二版试样，和前两张一起钉到工作台前的软木板上。用铅笔沿米白区域描轮廓时，手臂和腰之间是一条尖窄的楔形，后腿与椅脚之间本该露出一块弯月，椅背和外套之间则是一条长缝；后两处在印面上几乎被黑墨挤没了。\n\n她没有立刻回木版落刀，而是在两张重复试样上用不透明的白色水粉颜料盖住准备挖去的位置。第一张纸样把后腿旁的弯月、椅背旁的长缝和手臂内侧都放大；退远看，腿和椅子分开了，手臂内侧却白得太宽，腰像缺了一截。另一张纸样只保留弯月和长缝，把手臂内侧收成窄楔形。两张放在一起，第二张的动作更完整。\n\n阿岚这才把第二张纸样压在木版旁作参照。她用小圆刀正式挖开后腿与椅脚之间的弯月，清出椅背旁的长槽，只在手臂内侧落下一道较窄的楔形。脸、鞋带、外套折线和人物外轮廓都没有再改。新的试印揭下来时，腿和椅子分开，手臂仍连着腰，椅背旁则留出一条细长米白。阿岚在试印右下角画了一个小圈。\n\n下午一点十分，正式印刷开始。助手负责滚墨和递纸，阿岚负责套位、压印和抽查；两人保持同一块版、同一套人物细节继续印。她每十张抽一张挂到门口较远的位置，确认后腿旁的弯月没有被墨堵住，椅背旁的长缝也还清楚。到后半批，助手只按前面的上墨量继续工作，没有再改木版或人物轮廓。\n\n两点五十二分，第八十张封面被揭下。阿岚把它夹到晾线上，下面正好是最初那张糊成一团的试印。装订组来搬纸时，她把第一张、两张白色纸样和最后那张试印一起夹进样稿袋。木版留在台面上，椅背旁那条细长的凹槽里没有油墨。",
-    "explanation": "Negative space is the unoccupied area around, between, or inside forms. Getty’s design-principles materials explicitly note that negative space itself has shape, while MoMA’s vocabulary likewise emphasizes that negative space helps define the boundaries of forms. It therefore participates in figure-ground relationships, proportion, balance, and emphasis rather than being merely “empty space left over.”\n\nThis story focuses on one mechanism: in a single-color print, the shapes of several uninked areas between the dancer and the chair directly affect whether boundaries remain legible. A-Lan does not simply add more empty space, nor does she treat emptiness as an automatic source of mood. She adjusts the size and shape of specific gaps so that positive and negative forms work together.",
-    "explanationZh": "负空间是形体周围、之间或内部未被主体形体占据的区域。Getty 的设计原则材料明确指出，物体周围的负空间本身也有形状；MoMA 的术语表同样强调，负空间会帮助界定形体的边界。它因此会参与图底关系、比例、平衡与强调，而不是单纯“剩下来的空白”。\n\n这篇故事只抓住一个机制：在单色版画里，人物和椅子之间几块未着墨区域的形状会直接影响边界能否被读清。阿岚既没有无限增加空白，也没有把“空”当成自动产生情绪的装饰；她需要控制这些间隙的大小和形状，让正形与负形共同成立。"
+    "storyBody": "“Is she about to sit down?” the binder asked as he passed the worktable.\n\n“She’s stepping over the chair.” Anna looked down at her proof. The laces were there, the cuff was there, even the grain of the chair back. From a step away the dancer’s back leg and the chair leg made one black shape.\n\nShe’d spent two days carving the block. The binder was waiting for eighty covers. She cut a few lines for the laces to show where the foot was. The new proof had two more fine lines in the middle of the black patch.\n\nAnna pulled out two identical proofs. On one, she covered a sliver of black ink with opaque white paint. She made a crescent between the two legs and a narrow strip between the chair back and the coat. Then she painted a broad white patch under the arm. Held at a distance, the two legs finally came apart. The waist looked as if something had taken a bite out of it.\n\nOn the other proof she kept the crescent and the strip but left just a pointed wedge under the arm. She put both sheets by the door and backed into the hall. On the second one, the dancer still had a hand on the chair back, and her back leg was already lifting over the seat.\n\nOnly then did Anna pick up the gouge. The roller would leave the recessed parts of the block untouched. When she peeled back the next print, the off-white paper showed through beside the chair back.\n\nAfter the eighty covers were printed, the binder came back. The first proof was still clipped to the drying line. Anna hung one of the new covers beside it. He looked up at the two sheets.\n\n“There’s her back foot.”",
+    "storyBodyZh": "“她是要坐下吗？”路过工作台的装订师问。\n\n“跨过去。”阿岚说。她低头看自己的试印。有鞋带，有袖口，椅背上连木纹都数得出来。可退一步看，舞者的后腿和椅脚连成了一根。\n\n她花了两天刻这块木版。装订师还在等八十张封面，她补了几道鞋带，想让人看清那只脚在哪儿。再印一次，黑团里不过多了两根细线。\n\n阿岚拿了两张同版试印，在其中一张上用白颜料盖住一点黑墨。先在椅脚和后腿之间画出一弯月牙，再从椅背和外套之间挤出一条细缝。她连手臂下面也抹白了一大块。把纸举远，腿倒是分出来了，腰却像被咬掉一口。\n\n第二张她也留了月牙和细缝，胳膊底下只点出一小块尖尖的白。两张并排放在门边，她退到走廊。第二张上的舞者手还搭着椅背，后腿已经抬过去了。\n\n阿岚这才去拿刻刀。从木版上挖掉的地方滚不到墨。下张揭起来时，椅背旁真的露出了那条米白的纸色。\n\n八十张印完，装订师过来取纸。第一张试印还夹在晾绳上，阿岚把新封面挂在旁边。装订师朝两版印样看了一眼。\n\n“这回看见她的后脚了。”",
+    "explanation": "The off-white crescent helps you see where the chair leg ends and the dancer’s leg begins. Negative space is the area around, between or within the forms you’re looking at. Its shape matters. The crescent separates two legs, while making the gap under the arm too wide changes the shape of the waist.",
+    "explanationZh": "椅脚和后腿之间的米白不是一道新画的腿线，它有自己的月牙形，帮人看清两样东西在哪儿分开。负空间是形体周围、之间或内部没被主体占据的地方。留多少、留成什么形，都要跟旁边的形体一起看。胳膊下那块留得太大，腰的形状也跟着变了。"
   },
   {
     "id": "0213-medium-specificity",
@@ -4061,91 +4087,85 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "美术",
     "title": "The Platform Screen Has No First Page",
     "titleZh": "站台屏没有第一页",
-    "summary": "Qi Yu has to adapt a fourteen-page accordion book into a twenty-four-second work for a subway platform screen. From zero seconds in the studio, the page-by-page version still feels like a complete book. At the station, however, she finds that even when there is no text on screen, passengers who join midway encounter a broken blue line and isolated scenes. A second station test then changes the treatment of distant detail and the timing of text.",
-    "summaryZh": "齐羽要把十四页折页书转成二十四秒地铁长屏作品。工作室里从零秒看，逐页版本仍像一本完整的书；第一次到站台，她发现即使没有文字，乘客从中途加入时也只会撞上被截开的蓝线和某一页场景。第二次现场测试又继续改变远距离细节与文字时机。",
+    "summary": "The blue line runs through the whole accordion book. On the platform screen, a boy has barely seen it when the whole page cuts away.",
+    "summaryZh": "折页书里的蓝线一路连着。搬到站台屏，男孩才刚看见它，整页就换掉了。",
     "storyParagraphs": [
-      "By three on Friday afternoon, illustrator Qi Yu had to deliver the final file to the subway station’s media system. The original work was a fourteen-page accordion book: readers began on the first page and followed a blue line through a kitchen, a staircase, a rooftop, and finally back to the sea. The station gave her a twenty-meter-long silent horizontal screen that played for twenty-four seconds and looped automatically. On Thursday afternoon, she photographed all fourteen pages one by one and placed them in their original order on a timeline. Watching from zero seconds at her studio computer, the page sequence, images, and text all remained intact.",
-      "During the first on-screen test on Thursday evening, Qi Yu stood on the opposite platform and realized that the problem was not only the text. One passenger came up the escalator at the ninth second, when the screen had reached a rooftop page with no text: the blue line appeared abruptly from one side of the image and then disappeared again with the next page change, leaving only several disconnected scenes. Another passenger passed by just as a block of small text appeared and had not finished reading before the page changed. In the paper book, readers could always find the first page and wait before turning to the next one; on the platform, people could enter at any second.",
-      "Back in the studio, Qi Yu kept the first version and spread all fourteen pages of the paper book out in a long strip. She reorganized the second version around the blue line that ran through the original work: instead of stopping with every page, the line entered from the left edge of the screen, crossed several original scenes, and exited at the right. At the end of the twenty-four seconds, the position of the line’s tail could connect to the line reappearing from the left at the start of the next loop. The original long sentences were temporarily reduced to three short phrases, each still placed near the relevant image.",
-      "During the second station test on Friday morning, she let the file run for ten loops and joined the viewing from the escalator entrance, the middle of the platform, and the far end. This time, no matter where she entered the loop, she could first catch the moving blue line. But new mismatches became clearer: the dense watercolor texture of the kitchen scene collapsed into a visual mass at a distance, and one short phrase appeared only after the blue line had already left the scene it referred to. Qi Yu noted those two problems at the platform and returned to the studio to change only the distant detail that failed to read and the timing of the text.",
-      "In the final version before noon, the kitchen kept only the large shapes of the kettle and window frame, while the rooftop still retained a scan of the original paper grain. The three short phrases were moved to the moments when the blue line passed the corresponding scenes. Watercolor, pencil marks, and paper scans all remained, and the original fourteen-page sequence stayed intact in the paper book. The platform version had no label for “first page” or “end”: when the line left the right side, the next loop brought it back from the left. Qi Yu uploaded the final file at 2:40.",
-      "On Friday evening, she returned to confirm playback. A passenger with a backpack came up the escalator when the image had already reached the rooftop; he first caught the moving blue line and then noticed the rooftop. At the start of the next loop, another passenger encountered the kitchen first. Qi Yu closed the paper accordion book and put it back in her bag. In the control room, the technician checked “loop” in the playlist, and the blue line entered again from the far left of the screen."
+      "“Where did that line go?”",
+      "The boy with the backpack was asking his dad. Iris was watching the long screen across the tracks too. The boy had only just come up the escalator. The picture was already on the rooftop. A blue line appeared at the edge of a wall. A second later the page changed and the line was gone.",
+      "In Iris’s accordion book the line ran all the way through. You could follow it with a finger from the first page, through a kitchen, up the stairs and across a roof, all the way back to the sea. For the station she’d put the fourteen pages on screen just as they were. The night before, she’d hit play at her desk and watched it three times from the beginning. Every page was in order.",
+      "She waited through another loop. The next train hadn’t come yet when someone else stepped off the escalator. There was a block of small print on the screen. Iris tried reading it from the top. Halfway through, she lost the words and the kitchen in the same cut.",
+      "Back in the studio, Iris unfolded the book across her whole desk. She took out the page cuts. The scenes now moved across the screen along one blue line. After twenty-four seconds the loop began again. She gave up some details she’d loved painting. From across the tracks the flowers on the kettle were a grey smudge. She kept the kettle and the window frame big and left the flowers in the book. A whole sentence about the kitchen came down to a few words that appeared as the line passed the kettle.",
+      "At the next test she kept her eyes down until she stepped off the escalator. When she looked up, she’d already missed the kitchen. The blue line was coming down from the roof. She could follow it all the way to the sea without waiting for the loop to start over.",
+      "Iris took the book out of her bag and turned back to the kettle. Its three little flowers were still there. She stood looking at them for a while. Across the tracks the line went round again."
     ],
     "storyParagraphsZh": [
-      "周五下午三点前，插画师齐羽得把最终文件交给地铁站的媒体系统。原作是一本十四页手风琴折页书：读者从第一页开始，沿着一条蓝线看它穿过厨房、楼梯、屋顶，最后回到海边。车站给她的是一块二十米长的无声横屏，每次播放二十四秒，自动循环。星期四下午，她先把十四页逐张拍下来，按原顺序排进时间轴；坐在工作室电脑前从零秒看完时，页序、图像和文字都没有丢。",
-      "星期四晚上第一次上屏测试，齐羽站到对面站台才发现问题不只在文字。一个乘客在第九秒走上扶梯，当时屏幕正切到没有文字的屋顶页：蓝线从画面一侧突然出现，下一秒又随整页切换消失，他只看见几个彼此断开的场景。另一人经过时才碰上一段小字，没读完就换页。纸书里总能找到第一页，也能等自己翻页；站台上的人却会在任何一秒加入。",
-      "回到工作室后，齐羽保留第一版文件，把十四页纸书全部摊成长条。她沿着原作里贯穿各页的蓝线重新组织第二版：蓝线不再随页切断，而是从屏幕左端进入，穿过几个原画场景，再从右端离开；二十四秒结束时，线尾的位置能接到下一轮从左端出现的线头。原来的长句暂时缩成三处短词组，仍靠近相关图像。",
-      "星期五上午第二次站台测试，她让文件连续跑十轮，自己分别从扶梯口、站台中段和远端加入观看。这次无论从哪一轮中途抬头，都能先找到正在移动的蓝线，但新的错位也更明显：厨房页的细密水彩在远处挤成一团，其中一个短词组出现时，蓝线已经离开对应场景。齐羽在站台边记下这两处，回工作室只改远距离读不出的细节和文字出现时机。",
-      "中午前的最后版本里，厨房只保留水壶和窗框的大轮廓，屋顶仍留着原纸张的颗粒扫描；三个短词组改到蓝线经过相应场景的时刻。水彩、铅笔痕和纸张扫描都还在，原来的十四页顺序也完整保存在纸书里。站台版没有标“第一页”或“结束”，蓝线穿出右边后，下一轮从左边回来。齐羽在两点四十分上传最终文件。",
-      "星期五傍晚，她去现场确认播放。一个背包客从扶梯上来时，画面已经播到屋顶，他先碰到正在移动的蓝线，再看见屋顶；下一轮开始时，另一名乘客先遇到厨房。齐羽把纸质折页书合上放回包里。控制室技术员在播放列表里勾选“循环”，屏幕上的蓝线再次从最左端进入。"
+      "“刚才那根线去哪儿了？”",
+      "背书包的男孩问他爸爸。齐羽也在看站台对面的长屏。男孩刚从扶梯上来，画面已经到了屋顶。蓝线从墙边冒出来，下一秒整页换掉，蓝线也没了。",
+      "那根线在齐羽的折页书里是连着的。手指从第一页划过去，会经过厨房、楼梯和屋顶，最后回到海边。她给车站做的第一版，把十四页照原样搬上屏幕。昨晚她在电脑前按了播放，从头看了三遍，页码一个都没错。",
+      "她在站台上等了一轮。下一班车还没到，又有人从扶梯口上来。屏上刚好有一段小字。齐羽试着从头读，读到一半，厨房连同这句话一起消失了。",
+      "回工作室后，齐羽把书摊满了桌子。她拿掉翻页的剪切，让各处场景沿着一道蓝线从屏上经过。二十四秒播完，下一轮接着走。她还得舍掉几处很喜欢的小东西。站到对面看，水壶上画了半天的小花只剩一团灰。她把壶和窗框留大，把花留在书里。原来那段话只剩几个字，在蓝线经过水壶时出现。",
+      "第二天试播，她故意等到屏幕上已经是屋顶了，才从扶梯口抬头。蓝线正在往下走。她不用等下一次开场，就能跟着它找到海。",
+      "她从包里拿出折页书，翻回有水壶的那一页。壶上的三朵小花还在。她站在那儿看了很久，屏幕上的蓝线又走过了一轮。"
     ],
     "conceptName": "Medium specificity",
     "conceptNameZh": "媒介特性",
     "explanationParagraphs": [
-      "An artistic medium can refer not only to the material from which a work is made, but also to the techniques, processes, conventions, and ways the work organizes viewers’ experience across time and space. Different media therefore offer different possibilities and constraints; when a work moves from one medium to another, copying the old effects item by item may not preserve the original mode of viewing.",
-      "Medium specificity should not be understood to mean that every art form has one eternal, pure, non-mixable essence. Modernist theories historically emphasized art’s exploration of its own medium, while later scholars criticized turning medium specificity into a rigid prescription. A more cautious view is that artists discover and use the capacities, limits, and viewing conditions of a medium in a particular project, and mixed-media work can still be entirely valid."
+      "In a book you can start at the beginning and spend as long as you like on a small detail. A platform screen loops on its own, and people can look up at any point. When you move a work to a new medium, look at how people encounter it and what they can control. That helps you decide which parts to keep and which to remake. The little flowers and the travelling blue line each work in their own setting."
     ],
     "explanationParagraphsZh": [
-      "艺术媒介不仅可以指作品由什么材料制成，也可以指材料、技术、过程、惯例以及作品如何在时间和空间中组织观众经验。不同媒介因此会提供不同的可能与限制；当作品转换媒介时，逐项复制旧效果未必能保留原来的观看方式。",
-      "媒介特性也不应被理解成每种艺术都有一个永恒、纯粹且不可混合的本质。现代主义曾强调艺术探索自身媒介条件，后来学者也批评过把媒介特性变成僵硬规范的做法。更谨慎的理解是：艺术家在具体项目中发现并利用某种媒介当下的能力、限制和观看条件，混合媒介同样可以成立。"
+      "书可以从头翻，可以在一个细节前停住。站台上的屏幕按自己的速度循环，路人会从任何一秒抬头。换媒介时，可以先问观众在新地方怎么看、控制得了什么，再决定作品里哪些东西适合保留、哪些要重做。纸里的细花和屏幕上的蓝线，各有自己能做的事。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "第一版的问题不只是“字太多、图太细”。即使碰到没有文字的画面，站台乘客从中途加入时仍会遇到被页序切断的观看经验。齐羽先用连续蓝线回应不固定进入点，再根据第二次现场测试调整远距离细节与文字时机。",
-    "overall": "The first version does not fail only because the text is too long or the images are too detailed. Even on a rooftop image with no text, a passenger entering midway encounters a viewing experience broken by page-by-page sequencing. Qi Yu first uses a continuous blue line to respond to unpredictable entry points, then uses the second station test to adjust distant detail and text timing.",
+    "overallZh": "书让读者挑选翻页的时间，站台屏让观众随时加入。一条蓝线在两处要承担不同的任务。",
+    "overall": "A book lets you decide when to turn the page. A platform screen lets you join at any point. The blue line has a different job in each.",
     "moduleZh": {
-      "intro": "第一版在工作室从零秒观看时仍完整，真正的问题进入站台后才暴露：乘客会在任何一秒加入。一个乘客甚至在无文字的屋顶页中途进入，仍只看到被逐页切断的蓝线和场景，因此不能把问题简化成“文字太长”。第一次现场观察推动连续蓝线，第二次测试再处理远距离细节和文字时机。",
-      "diagramTitle": "媒介转换如何改变同一作品的观看条件",
+      "intro": "折页书里的蓝线一路连着。搬到站台屏，男孩才刚看见它，整页就换掉了。",
+      "diagramTitle": "折页书换到循环屏，观看从哪里开始",
       "diagramSteps": [
-        "原作依赖页序、近距离与读者自主翻阅",
-        "逐页复制在工作室从头观看时仍显得合理",
-        "真实站台暴露不固定进入点和自动播放的冲突",
-        "连续运动先回应时间入口，再依据第二次测试调整远距离细节",
-        "最终版本保留原作材料，同时接受新的时间与观看关系"
+        "折页有开头，读者自己翻",
+        "逐页搬上站台屏，蓝线中途断掉",
+        "让蓝线贯穿二十四秒循环",
+        "按从对面看到的效果取舍",
+        "从屋顶的中段进入试看片"
       ],
       "diagramStepNotes": [
-        "十四页、二十四秒和自动循环从开头到结尾保持不变，时间顺序也明确为星期四工作室版本、当晚第一次站台测试、星期五上午第二次测试、下午三点前交付。",
-        "第一位乘客在没有文字的屋顶页中途加入，仍遇到蓝线随页切断的问题，因此核心冲突不只是文字简化或广告式删减。",
-        "连续蓝线只是在这一项目中利用此屏幕循环和横向长度的方式，并不意味着所有数字屏幕作品都应该循环。",
-        "第二次测试没有重复证明循环，而是暴露远距离纹理与文字时机仍和站台观看不匹配，直接改变最后一轮修改。",
-        "水彩、铅笔和纸张颗粒继续进入屏幕版，纸书也完整保留，故事没有把一种媒介写成比另一种更高级或更纯粹。"
+        "十四页里的蓝线连着，读者可以停在水壶的小花前。",
+        "男孩上来时已播到屋顶。他刚看见线，画面就换了。",
+        "齐羽去掉翻页的剪切，把几处场景沿一条线连起来。",
+        "小花变成灰团，就留在书里。屏幕留下大水壶，短字在蓝线经过时出现。",
+        "齐羽刻意迟一点抬头，跟着蓝线看到海。"
       ],
       "mapping": [
-        "十四页手风琴折页书 → 原作依赖第一页、页序与读者自主翻页。",
-        "工作室从零秒看逐页版本仍完整 → 直接复制旧结构的问题只有进入新观看场景才显现。",
-        "无文字屋顶页中途加入仍看见断开的蓝线 → 不固定进入点本身已经改变作品关系，而非只有文字长度造成困难。",
-        "蓝线改为二十四秒内连续穿行并接到下一轮 → 针对此长屏的自动循环重新组织时间关系。",
-        "第二次测试后缩减远距离纹理并调整词组时机 → 新媒介的空间距离与固定播放节奏继续影响最后选择。"
+        "翻页 → 读者掌握入口和停留时长。",
+        "连续蓝线 → 随时抬头的人也能接上运动。"
       ],
-      "boundary": "媒介特性不等于“每种艺术只能做一种事”，也不要求艺术家拒绝混合媒介。材料、技术、惯例与观看条件会随历史和使用场景变化。故事只说明这一本折页书转到这一块二十米自动循环长屏时，齐羽选择利用连续运动和循环；不能由此推导所有屏幕作品都应循环，也不能说屏幕或纸书哪一种更高级。",
-      "reflection": "如果第一版的问题只是字太长或图太细，为什么那位在无文字屋顶页中途加入的乘客仍会遇到被切断的观看经验？"
+      "boundary": "循环和大轮廓适合这块远看、随时入场的长屏。需要按顺序看的作品或允许观众自己控制的屏幕，会有另一组条件。",
+      "reflection": "要把一本摄影集放到扶梯上的滚动投影，你想保留什么？你会站在哪里检查？"
     },
     "module": {
-      "intro": "The first version still feels complete when watched from zero seconds in the studio. The real problem appears only on the platform, where passengers can enter at any second. One passenger joins midway on a text-free rooftop page and still encounters a blue line broken by page changes, so the issue cannot be reduced to “too much text.” The first station observation leads to the continuous blue line; the second test then addresses distant detail and text timing.",
-      "diagramTitle": "How a change of medium changes the viewing conditions of the same work",
+      "intro": "The blue line runs through the whole accordion book. On the platform screen, a boy has barely seen it when the whole page cuts away.",
+      "diagramTitle": "Where a viewer begins when a book becomes a screen loop",
       "diagramSteps": [
-        "The original work depends on page order, close viewing, and reader-controlled page turning",
-        "A page-by-page copy still appears coherent when watched from the beginning in the studio",
-        "The real platform exposes a conflict with unpredictable entry points and automatic playback",
-        "Continuous movement first addresses temporal entry, then the second test adjusts distant detail",
-        "The final version retains original materials while accepting a new temporal and viewing relationship"
+        "The book lets its reader turn the pages",
+        "The page cuts interrupt the line on the platform",
+        "Carry the blue line through the twenty-four-second loop",
+        "Make choices from across the tracks",
+        "Test by joining at the roof"
       ],
       "diagramStepNotes": [
-        "The fourteen pages, twenty-four seconds, and automatic loop remain constant throughout, with the sequence clearly running from the Thursday studio version to the first Thursday-evening station test, the second Friday-morning test, and delivery before three on Friday afternoon.",
-        "The first passenger enters midway on a rooftop page with no text and still encounters the broken blue line, so the central conflict is not merely text simplification or generic advertising reduction.",
-        "The continuous blue line is simply how this particular project uses this screen’s loop and horizontal length; it does not imply that all digital screen works should loop.",
-        "The second test does not merely confirm that looping works. It reveals that dense texture and text timing are still mismatched with platform viewing, directly shaping the final revision.",
-        "Watercolor, pencil, and paper grain remain in the screen version, while the paper book stays intact, so the story treats neither medium as more advanced, purer, or superior."
+        "A line runs across fourteen pages. Readers can stop at the little flowers on the kettle.",
+        "A boy arrives halfway through. He sees the line on the roof just before it disappears.",
+        "Iris removes the page cuts and connects the scenes along the moving line.",
+        "The kettle’s flowers blur at that distance, so they stay in the book. The screen keeps the large kettle and shows a few words as the line goes past.",
+        "Iris looks up deliberately late and follows the line all the way to the sea."
       ],
       "mapping": [
-        "The fourteen-page accordion book → the original work depends on a first page, page order, and reader-controlled turning.",
-        "The page-by-page studio version still works when watched from zero seconds → the problem with direct transfer only becomes visible in the new viewing context.",
-        "Entering midway on a text-free rooftop page still produces a broken blue line → the unpredictable entry point itself changes the relation to the work, not only the length of the text.",
-        "The blue line is reorganized into continuous movement across twenty-four seconds and into the next loop → time is restructured specifically for this automatically looping long screen.",
-        "The second test leads to reduced distant texture and retimed phrases → the new medium’s viewing distance and fixed playback continue to shape the final decisions."
+        "Turning the pages → The reader controls where to start and how long to look.",
+        "Continuous blue line → Someone who looks up midway can follow the movement."
       ],
-      "boundary": "Medium specificity does not mean that “each art form can do only one thing,” nor does it require artists to reject mixed media. Materials, techniques, conventions, and viewing conditions change historically and across contexts. This story only shows how this accordion book was adapted to this twenty-meter automatically looping screen, where Qi Yu chose to use continuous movement and looping. It does not follow that every screen work should loop, or that either the screen or the paper book is the superior medium.",
-      "reflection": "If the first version’s only problems were long text or overly fine imagery, why did the passenger who entered midway on the text-free rooftop page still encounter a broken viewing experience?"
+      "boundary": "A continuous loop and bold shapes suit this screen, which people see from a distance and join midway. A work that needs a fixed sequence or a screen people control presents different conditions.",
+      "reflection": "If you moved a photobook to a projection beside an escalator, what would you keep and where would you stand to test it?"
     },
     "referencesZh": [
       {
@@ -4194,10 +4214,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "By three on Friday afternoon, illustrator Qi Yu had to deliver the final file to the subway station’s media system. The original work was a fourteen-page accordion book: readers began on the first page and followed a blue line through a kitchen, a staircase, a rooftop, and finally back to the sea. The station gave her a twenty-meter-long silent horizontal screen that played for twenty-four seconds and looped automatically. On Thursday afternoon, she photographed all fourteen pages one by one and placed them in their original order on a timeline. Watching from zero seconds at her studio computer, the page sequence, images, and text all remained intact.\n\nDuring the first on-screen test on Thursday evening, Qi Yu stood on the opposite platform and realized that the problem was not only the text. One passenger came up the escalator at the ninth second, when the screen had reached a rooftop page with no text: the blue line appeared abruptly from one side of the image and then disappeared again with the next page change, leaving only several disconnected scenes. Another passenger passed by just as a block of small text appeared and had not finished reading before the page changed. In the paper book, readers could always find the first page and wait before turning to the next one; on the platform, people could enter at any second.\n\nBack in the studio, Qi Yu kept the first version and spread all fourteen pages of the paper book out in a long strip. She reorganized the second version around the blue line that ran through the original work: instead of stopping with every page, the line entered from the left edge of the screen, crossed several original scenes, and exited at the right. At the end of the twenty-four seconds, the position of the line’s tail could connect to the line reappearing from the left at the start of the next loop. The original long sentences were temporarily reduced to three short phrases, each still placed near the relevant image.\n\nDuring the second station test on Friday morning, she let the file run for ten loops and joined the viewing from the escalator entrance, the middle of the platform, and the far end. This time, no matter where she entered the loop, she could first catch the moving blue line. But new mismatches became clearer: the dense watercolor texture of the kitchen scene collapsed into a visual mass at a distance, and one short phrase appeared only after the blue line had already left the scene it referred to. Qi Yu noted those two problems at the platform and returned to the studio to change only the distant detail that failed to read and the timing of the text.\n\nIn the final version before noon, the kitchen kept only the large shapes of the kettle and window frame, while the rooftop still retained a scan of the original paper grain. The three short phrases were moved to the moments when the blue line passed the corresponding scenes. Watercolor, pencil marks, and paper scans all remained, and the original fourteen-page sequence stayed intact in the paper book. The platform version had no label for “first page” or “end”: when the line left the right side, the next loop brought it back from the left. Qi Yu uploaded the final file at 2:40.\n\nOn Friday evening, she returned to confirm playback. A passenger with a backpack came up the escalator when the image had already reached the rooftop; he first caught the moving blue line and then noticed the rooftop. At the start of the next loop, another passenger encountered the kitchen first. Qi Yu closed the paper accordion book and put it back in her bag. In the control room, the technician checked “loop” in the playlist, and the blue line entered again from the far left of the screen.",
-    "storyBodyZh": "周五下午三点前，插画师齐羽得把最终文件交给地铁站的媒体系统。原作是一本十四页手风琴折页书：读者从第一页开始，沿着一条蓝线看它穿过厨房、楼梯、屋顶，最后回到海边。车站给她的是一块二十米长的无声横屏，每次播放二十四秒，自动循环。星期四下午，她先把十四页逐张拍下来，按原顺序排进时间轴；坐在工作室电脑前从零秒看完时，页序、图像和文字都没有丢。\n\n星期四晚上第一次上屏测试，齐羽站到对面站台才发现问题不只在文字。一个乘客在第九秒走上扶梯，当时屏幕正切到没有文字的屋顶页：蓝线从画面一侧突然出现，下一秒又随整页切换消失，他只看见几个彼此断开的场景。另一人经过时才碰上一段小字，没读完就换页。纸书里总能找到第一页，也能等自己翻页；站台上的人却会在任何一秒加入。\n\n回到工作室后，齐羽保留第一版文件，把十四页纸书全部摊成长条。她沿着原作里贯穿各页的蓝线重新组织第二版：蓝线不再随页切断，而是从屏幕左端进入，穿过几个原画场景，再从右端离开；二十四秒结束时，线尾的位置能接到下一轮从左端出现的线头。原来的长句暂时缩成三处短词组，仍靠近相关图像。\n\n星期五上午第二次站台测试，她让文件连续跑十轮，自己分别从扶梯口、站台中段和远端加入观看。这次无论从哪一轮中途抬头，都能先找到正在移动的蓝线，但新的错位也更明显：厨房页的细密水彩在远处挤成一团，其中一个短词组出现时，蓝线已经离开对应场景。齐羽在站台边记下这两处，回工作室只改远距离读不出的细节和文字出现时机。\n\n中午前的最后版本里，厨房只保留水壶和窗框的大轮廓，屋顶仍留着原纸张的颗粒扫描；三个短词组改到蓝线经过相应场景的时刻。水彩、铅笔痕和纸张扫描都还在，原来的十四页顺序也完整保存在纸书里。站台版没有标“第一页”或“结束”，蓝线穿出右边后，下一轮从左边回来。齐羽在两点四十分上传最终文件。\n\n星期五傍晚，她去现场确认播放。一个背包客从扶梯上来时，画面已经播到屋顶，他先碰到正在移动的蓝线，再看见屋顶；下一轮开始时，另一名乘客先遇到厨房。齐羽把纸质折页书合上放回包里。控制室技术员在播放列表里勾选“循环”，屏幕上的蓝线再次从最左端进入。",
-    "explanation": "An artistic medium can refer not only to the material from which a work is made, but also to the techniques, processes, conventions, and ways the work organizes viewers’ experience across time and space. Different media therefore offer different possibilities and constraints; when a work moves from one medium to another, copying the old effects item by item may not preserve the original mode of viewing.\n\nMedium specificity should not be understood to mean that every art form has one eternal, pure, non-mixable essence. Modernist theories historically emphasized art’s exploration of its own medium, while later scholars criticized turning medium specificity into a rigid prescription. A more cautious view is that artists discover and use the capacities, limits, and viewing conditions of a medium in a particular project, and mixed-media work can still be entirely valid.",
-    "explanationZh": "艺术媒介不仅可以指作品由什么材料制成，也可以指材料、技术、过程、惯例以及作品如何在时间和空间中组织观众经验。不同媒介因此会提供不同的可能与限制；当作品转换媒介时，逐项复制旧效果未必能保留原来的观看方式。\n\n媒介特性也不应被理解成每种艺术都有一个永恒、纯粹且不可混合的本质。现代主义曾强调艺术探索自身媒介条件，后来学者也批评过把媒介特性变成僵硬规范的做法。更谨慎的理解是：艺术家在具体项目中发现并利用某种媒介当下的能力、限制和观看条件，混合媒介同样可以成立。"
+    "storyBody": "“Where did that line go?”\n\nThe boy with the backpack was asking his dad. Iris was watching the long screen across the tracks too. The boy had only just come up the escalator. The picture was already on the rooftop. A blue line appeared at the edge of a wall. A second later the page changed and the line was gone.\n\nIn Iris’s accordion book the line ran all the way through. You could follow it with a finger from the first page, through a kitchen, up the stairs and across a roof, all the way back to the sea. For the station she’d put the fourteen pages on screen just as they were. The night before, she’d hit play at her desk and watched it three times from the beginning. Every page was in order.\n\nShe waited through another loop. The next train hadn’t come yet when someone else stepped off the escalator. There was a block of small print on the screen. Iris tried reading it from the top. Halfway through, she lost the words and the kitchen in the same cut.\n\nBack in the studio, Iris unfolded the book across her whole desk. She took out the page cuts. The scenes now moved across the screen along one blue line. After twenty-four seconds the loop began again. She gave up some details she’d loved painting. From across the tracks the flowers on the kettle were a grey smudge. She kept the kettle and the window frame big and left the flowers in the book. A whole sentence about the kitchen came down to a few words that appeared as the line passed the kettle.\n\nAt the next test she kept her eyes down until she stepped off the escalator. When she looked up, she’d already missed the kitchen. The blue line was coming down from the roof. She could follow it all the way to the sea without waiting for the loop to start over.\n\nIris took the book out of her bag and turned back to the kettle. Its three little flowers were still there. She stood looking at them for a while. Across the tracks the line went round again.",
+    "storyBodyZh": "“刚才那根线去哪儿了？”\n\n背书包的男孩问他爸爸。齐羽也在看站台对面的长屏。男孩刚从扶梯上来，画面已经到了屋顶。蓝线从墙边冒出来，下一秒整页换掉，蓝线也没了。\n\n那根线在齐羽的折页书里是连着的。手指从第一页划过去，会经过厨房、楼梯和屋顶，最后回到海边。她给车站做的第一版，把十四页照原样搬上屏幕。昨晚她在电脑前按了播放，从头看了三遍，页码一个都没错。\n\n她在站台上等了一轮。下一班车还没到，又有人从扶梯口上来。屏上刚好有一段小字。齐羽试着从头读，读到一半，厨房连同这句话一起消失了。\n\n回工作室后，齐羽把书摊满了桌子。她拿掉翻页的剪切，让各处场景沿着一道蓝线从屏上经过。二十四秒播完，下一轮接着走。她还得舍掉几处很喜欢的小东西。站到对面看，水壶上画了半天的小花只剩一团灰。她把壶和窗框留大，把花留在书里。原来那段话只剩几个字，在蓝线经过水壶时出现。\n\n第二天试播，她故意等到屏幕上已经是屋顶了，才从扶梯口抬头。蓝线正在往下走。她不用等下一次开场，就能跟着它找到海。\n\n她从包里拿出折页书，翻回有水壶的那一页。壶上的三朵小花还在。她站在那儿看了很久，屏幕上的蓝线又走过了一轮。",
+    "explanation": "In a book you can start at the beginning and spend as long as you like on a small detail. A platform screen loops on its own, and people can look up at any point. When you move a work to a new medium, look at how people encounter it and what they can control. That helps you decide which parts to keep and which to remake. The little flowers and the travelling blue line each work in their own setting.",
+    "explanationZh": "书可以从头翻，可以在一个细节前停住。站台上的屏幕按自己的速度循环，路人会从任何一秒抬头。换媒介时，可以先问观众在新地方怎么看、控制得了什么，再决定作品里哪些东西适合保留、哪些要重做。纸里的细花和屏幕上的蓝线，各有自己能做的事。"
   },
   {
     "id": "0214-tacit-knowledge",
@@ -4208,91 +4228,91 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "手工艺",
     "title": "The Third Pass at the Mixing Console",
     "titleZh": "推子旁的第三遍",
-    "summary": "Qiao is running a full spoken-word performance on her own for the first time. The channel sheet lets her connect the system correctly, hold baseline positions, and follow entry and exit cues, but she still compensates too late when the actor turns away from the microphone. Before hurrying to the main hall, He Wen uses demonstration, playback, changes of listening position, and another attempt to help her calibrate. During the full run, the actor changes speed and distance again, so she has to listen and judge afresh—and still leaves one half-beat-late moment marked with a triangle.",
-    "summaryZh": "小乔第一次独立守完整场朗读演出。通道表让她接对设备、守住基础位置和进出提示，但演员转离话筒时她总补得太晚；何闻在赶去主厅前用示范、回放、换位监听和再次操作帮她校准。正式联排里速度和距离又变了，她只能重新听和判断，仍留下一处晚半拍。",
+    "summary": "Jo has a mark for the fader position. When the actor speaks during a turn, she still has to hear when his voice actually begins to recede.",
+    "summaryZh": "小乔的表上写清了推子的位置。演员一边转身一边说话，她还是得听出声音什么时候真的退下去。",
     "storyParagraphs": [
-      "At 4:30 in the afternoon, soundchecks began at the same time in the theater's main hall and black-box space. The band in the main hall was waiting for senior sound engineer He Wen to run line checks, so the spoken-word performance in the black-box space had to be handled by assistant Qiao on her own. The full run was scheduled for 6:15, and it would be her first time managing an entire performance by herself. He Wen had printed the channel sheet, microphone numbers, baseline channel-fader positions, and all the entry and exit cues. Qiao could wire the system correctly and follow the sequence from the sheet, but whenever the lead actor moved while speaking and turned away from the microphone, she still tended to compensate only after the voice had already thinned out.",
-      "On the first pass, the actor said, “There is still wind outside the door,” while turning from front-facing toward stage left, and the first two words immediately lost body and level. In the next line, the actor moved closer to the microphone again and the voice suddenly became very close. Qiao watched the baseline mark beside channel 3, pushed the channel fader up, then had to pull it back quickly. He Wen checked his phone; the main hall was already calling for him. He only said, “Give me eight more minutes,” and sat down to Qiao’s right. The next time the actor began turning away, he raised channel 3 slightly within the available headroom, then brought it back down before the actor moved close again. In another section, when a sharp tone began to emerge from the stage monitor, he left the lead channel fader alone and instead turned the monitor speaker slightly off-axis.",
-      "Qiao operated the second pass. He Wen replayed the same sentence twice from the recording: once with Qiao waiting until the voice had already thinned before compensating, and once with his small adjustment beginning as the voice started to move off-axis. Qiao dragged the playback cursor back and pointed to the word “door.” “I’m always late here.” On the next pass, her hand was already resting on the channel fader as the actor inhaled, but she still waited until the head had turned before moving it. He Wen did not stop to turn the moment into a formula. He sent her to the middle of the audience to listen to the same section while he operated, and two minutes later they switched places again.",
-      "On the third pass, the actor delivered the line more slowly and turned through a smaller angle than in the previous two passes. Qiao saw the shoulder begin to move but did not raise the fader immediately. She waited until she actually heard the voice starting to recede behind the background music, then added a small amount; before the actor came close to the microphone again, she brought it back down. A little later, a slight sharpness returned from the stage monitor. After checking off that section’s cue on the channel sheet, she went to the stage edge and turned the monitor speaker a little farther away instead of trying to solve the problem with the lead channel fader. He Wen listened to the end of that section from the doorway, pointed at his watch, picked up his tool bag, and hurried to the main hall.",
-      "The full run began at 6:15. Qiao kept the printed channel sheet open on the left side of the console and continued checking off the remaining cues one by one. When the quiet turning line arrived, the actor first stepped back half a pace and then turned slowly to the side; the background music was also fuller than it had been in rehearsal. The shoulder had already begun to turn, but Qiao's hand remained at the baseline position. Only when she heard the voice genuinely beginning to fall behind the music did she add a modest amount, bringing it back down before the actor moved close again. Later, there was still one place where her judgment came half a beat late. She drew a small triangle beside it on the sheet to revisit the next day.",
-      "After the audience left, He Wen returned from the main hall. Qiao moved the recording to the corresponding moments from the third rehearsal pass and the full run, and first played him the place she had marked with the triangle. Together they added only one cue they could state clearly in words to the blank margin of the channel sheet; the rest they left for another attempt the next day. Qiao folded the sheet in half and put it in the console drawer. The two handwritten lines and the small triangle were still visible in the left margin; the channel faders on the right had been returned to zero."
+      "“There’s still wind outside.”",
+      "The first word went faint. Jo hurried to nudge the fader up. Before he finished the line, the actor turned back towards the microphone. “Outside” came through as though he’d said it right next to someone’s ear.",
+      "Her sheet told her which microphone to open for each scene. It even had a mark for the usual fader position. The full run was at six fifteen, and it would be her first time running the whole show alone at the desk. Frank was due to soundcheck a band next door. For now he was still sitting beside her.",
+      "Frank took the desk for the second pass and sent Jo to a seat halfway back. It was the same line and the same turn towards the wings. Jo heard the voice recede a little into the music and then hold steady. When the actor came back towards the microphone, the last word didn’t make her jump.",
+      "She went back to the desk. “Did you move the fader as soon as he turned?”",
+      "“You try it. I’ll listen from here.”",
+      "On the third pass the actor’s shoulder moved first. Jo already had her hand on the fader. This time the voice was still clear above the music, so she waited. As it began to recede she nudged it up. When the actor came nearer, she eased it back down.",
+      "Someone came from the other hall to get Frank. Jo said, “He turned that time too. I nearly copied what I did before.”",
+      "Frank pointed out the seat halfway back. “Next time we’ll listen to a different section from there.”",
+      "At six fifteen she opened the right microphone from the sheet. When the line came, the music was fuller than it had been in rehearsal. She heard the voice start to sink before the sentence was over and moved with it. In the next scene she was still half a beat late once. She drew a little triangle in the margin. When Frank got back, she wanted him to hear that bit first."
     ],
     "storyParagraphsZh": [
-      "下午四点半，剧场的主厅和黑匣子同时开始走台。主厅的乐队等着资深音响师何闻做线检，黑匣子里的朗读演出只能交给助理小乔独立值台。六点十五分就要联排，这是她第一次一个人守完整场。何闻把通道表、话筒编号、通道推子的基础位置和每段进出提示都打印好了，小乔照着表把设备接对，也能跟上段落，可主演一边走一边转离话筒时，她仍总在声音变薄之后才补推子。",
-      "第一遍里，主演说到“门外还有风”时从正面转向侧台，前两个字一下薄了；下一句又靠近话筒，声音立刻变得很近。小乔看着通道3旁的基础位置，先补高又急着收回。何闻看了眼手机，主厅已经催他过去。他只说“再给我八分钟”，坐到小乔右边；下一次演员开始转身时，他在还留有余量的范围内把通道3轻推一点，演员回近前又收回。另一段舞台返送刚冒出尖声，他没有动主演通道推子，只去把返送音箱的角度偏开一些。",
-      "第二遍由小乔操作。何闻把录音里两次同一句话来回放：一次是她等声音已经变薄才补，另一次是他在声音开始离开正面时提前补一点。小乔把播放头拉回去，指着“门”字说：“这里我总是补晚了。”下一遍演员一吸气，她的手已经放到通道推子上，却还是等头转开后才动。何闻没有再讲一套口诀，只让她去观众席中段听同一段，他自己操作；两分钟后两人换回位置。",
-      "第三遍里，主演把那句话说得更慢，而且转身幅度比前两遍小。小乔先看到肩膀动，却没有马上推；等她听见声音开始从背景音乐里退后，才轻补一点，演员回到近处时再收回。后一段返送又出现轻微尖声，她按通道表勾掉该段进出提示后，走到舞台边把返送音箱角度再偏开一点，没有用主演通道推子去压这个问题。何闻在门口听完这一段，指了指手表，拿起工具包赶去主厅。",
-      "六点十五分联排开始，小乔把通道表摊在控制台左侧，接下来的进出提示仍逐项勾掉。到那句低声转身时，主演这次先后退半步，再慢慢转向侧面，背景音乐也比排练时更满。肩膀已经开始转，小乔的手仍守在基础位置；直到声音真的开始被音乐吃掉，她才适度补上，演员重新靠近话筒前再收回。后面还有一处她判断晚了半拍，她在表边画了一个小三角，留给第二天重听。",
-      "散场后，何闻从主厅回来。小乔把录音拖到第三遍和正式联排的两个位置，先让他听自己标了三角的那一处。两人只把一条确实能说清的提示补到通道表空白处，其余留到第二天继续试。小乔把通道表对折放进控制台抽屉，手写的两行和那个小三角还留在左边；右侧几个通道推子已经归到零位。"
+      "“门外还有风。”",
+      "小乔一听见“门”字变轻，赶紧把声音推上去。台上的人说完半句，又转回话筒前。“风”字一下响得像是贴在观众耳边。",
+      "她的表上写着第几段开哪一支话筒，连推子平时停在哪儿都划了线。六点一刻联排，她第一次独自管全场。何闻本该去隔壁给乐队试音，这会儿还坐在她旁边听。",
+      "第二遍是何闻来推。他让小乔去坐观众席中间。还是“门外还有风”，还是那个人说着说着转向侧台。小乔听见声音从背景音乐里退了一点，就稳住了。演员走回来时，她也没被最后一个字吓到。",
+      "她回控制台问：“他刚转头你就推了吗？”",
+      "“你来一遍，我在这儿听。”",
+      "第三遍，演员先动了肩膀。小乔的手已经放在推子上。可这一回他话音还清清楚楚地盖在音乐上，她等了等。声音真的开始退下去，她才往上推一点。演员走近话筒，她又慢慢收了回来。",
+      "隔壁来人催何闻。他站起来，小乔说：“刚才他也转了。我差点照着上次动。”",
+      "何闻把观众席中间的椅子指给她看。“下回换一段，我们还去那儿听。”",
+      "六点一刻，她照表开对了话筒。到那句话时，背景音乐比练的时候更满。她没等句子说完就听见人声往后退，手也跟上了。下一段她还是晚了半拍，在表旁边画了个小三角。等何闻回来，她要先给他听这里。"
     ],
     "conceptName": "Tacit knowledge",
     "conceptNameZh": "默会知识",
     "explanationParagraphs": [
-      "Tacit knowledge refers to cases in which people can reliably recognize, judge, or do something without being able to express all the conditions supporting that performance as explicit rules. Polanyi summarized the problem with the idea that “we know more than we can tell.” Later work distinguishes different kinds of tacit knowledge and cautions against treating it as mysterious intuition or an unanalysable gift.",
-      "Tacit knowledge is not unteachable. Demonstration, joint activity, changes of listening position, immediate feedback, comparison of cases, and sustained participation can all help learners develop judgment over time. Explicit information remains important: in the story, the channel sheet continues to support wiring, baseline channel positions, and entry and exit cues, but it cannot by itself cover continuous changes in actor distance, turning speed, background music, and the live sound field."
+      "A sheet can tell you which microphone to use and where to start. Knowing when to nudge a fader means listening to the voice and the music as someone moves. Tacit knowledge is what you can recognise or do even when you can’t write down every condition behind your judgement. A demonstration, a change of seat and a chance to practise can help someone learn it."
     ],
     "explanationParagraphsZh": [
-      "默会知识指人能够稳定辨认、判断或完成某些事情，但并不能把支撑这些表现的全部条件完整说成规则。Polanyi 用“我们知道的多于我们能够说出的”概括这一问题；后来的研究进一步区分不同类型的默会知识，提醒我们不要把它理解成神秘直觉或不可分析的天赋。",
-      "默会知识也不是不可教。示范、共同操作、换位观察、即时反馈、比较案例和长期参与，都能帮助学习者逐渐形成判断。明文说明仍然重要：故事里的通道表从接线、基础通道位置到进出提示一直有用，只是它不能独自覆盖演员距离、转身速度、背景音乐和现场声场的连续变化。"
+      "表格能写下接哪支话筒、从哪里开始。什么时候该轻推一点，需要把演员的走动、人声和音乐放在一起听。默会知识指这种已经能辨认或做到、却难把全部判断写成规则的本领。示范、换位置听和当场练习，能帮人逐渐学会。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "小乔并不是学会一条“看到肩膀就推”的新规则。何闻通过示范、回放、换位监听和再次操作，让她逐渐把动作趋势、实际声音和音乐关系放在一起判断；正式联排又改变速度与距离，迫使她重新使用这些线索。通道表始终有用，但一次联排仍没有让她完全掌握。",
-    "overall": "Qiao does not simply learn a new explicit rule—“when you see the shoulder turn, push the fader.” Through demonstration, playback, listening from another position, and another attempt, He Wen helps her begin combining movement trends, the sound she actually hears, and the relationship with the music. The full run changes speed and distance again, forcing her to judge anew. The channel sheet remains useful throughout, and one full run is not written as mastery.",
+    "overallZh": "知道推子从哪儿起步，和听懂这一次该什么时候动，是两种相互补充的本领。",
+    "overall": "Knowing where to start the fader and hearing when to move it are two skills that work together.",
     "moduleZh": {
-      "intro": "小乔缺的不是设备说明。通道表从接线到联排一直承担基础工作。真正的转折是她在何闻有限的八分钟里，通过示范、录音比较、观众席监听和再次操作，开始把演员动作趋势与实际听到的声音变化放在一起。正式联排又改变后退距离、转身速度和音乐关系，因此她不能靠“看到肩膀就推”这一条新规则完成任务。",
-      "diagramTitle": "难以完全写成规则的判断如何在参与中形成",
+      "intro": "小乔的表上写清了推子的位置。演员一边转身一边说话，她还是得听出声音什么时候真的退下去。",
+      "diagramTitle": "从按表操作到听得出什么时候该推",
       "diagramSteps": [
-        "明文表格先承担接线、基础位置与进出提示",
-        "真实表演暴露固定数字无法覆盖的连续变化",
-        "资深者用少量示范、回放和换位让关键差别可被跟随",
-        "学习者在变化后的同一段落中重新组合动作与声音线索",
-        "独立联排仍保留失误，判断在后续参与中继续形成"
+        "表上写得出起点",
+        "同一个句子，音量随走动变化",
+        "换到观众席听师傅做一遍",
+        "回到推子前按听到的变化判断",
+        "在新的条件下继续练"
       ],
       "diagramStepNotes": [
-        "通道表没有被淘汰：小乔始终依靠它完成接线、守住基础通道位置并逐项处理进出提示。",
-        "演员转离话筒时声音变薄，何闻的示范统一为适度补偿；演员回近前再收回，避免前后动作与声音结果矛盾。",
-        "返送出现尖声时处理的是舞台返送音箱角度，而不是随意压低主演通道推子，保持现场术语与问题来源一致。",
-        "正式联排里主演先后退、再慢转，音乐也更满；小乔必须听实际声压与音乐关系，不能只背住一个肩膀动作。",
-        "后面仍有一处晚半拍并被画上小三角，说明一次联排只是能力形成中的一个阶段。"
+        "小乔能照表开对话筒，也知道推子平时停在哪儿。",
+        "小乔等到声音变轻才补。演员回来时，她又被突然变响的声音吓到。",
+        "何闻操作，小乔从观众席听演员转身和走回来时声音怎么变。",
+        "第三遍她看见肩膀动，却等到人声开始退进音乐才轻推。",
+        "联排的音乐更满，小乔跟上了这句，下一段仍有一处晚半拍。她标出来打算回听。"
       ],
       "mapping": [
-        "完整通道表贯穿接线、基础位置和进出提示 → 明文知识持续有效，但不能独自覆盖全部现场变化。",
-        "何闻在转离话筒时轻补、回近前收回 → 资深者通过现场动作展示可调整的判断，而不是传授固定数值。",
-        "录音回放让小乔指出“门”字总补晚 → 她开始辨认结果差异，但还不能稳定提前操作。",
-        "第三遍转身幅度变小、正式联排又加入后退和更满的音乐 → 同一句话在不同条件下迫使她重新综合线索，排除简单背熟一句或单一视觉规则。",
-        "正式联排留下一个小三角待重听 → 能力有所变化，却没有被写成一次排练就完整掌握。"
+        "通道表 → 写得下来的起始位置和操作顺序。",
+        "演员转身时人声和音乐的变化 → 要在当下辨认的线索。"
       ],
-      "boundary": "默会知识不是神秘天赋，也不意味着专业人员永远无法解释自己的工作。许多内容可以通过更好的语言、测量、图示和程序变得明确；还有些判断会依赖身体技能、社会惯例和长期参与。本故事只展示一名助理开始学习现场混音判断，不能说明一次联排已经完成默会知识传递，也不否定标准、参数和书面说明的价值。",
-      "reflection": "如果小乔只是记住“看见肩膀转就把通道推子推高”，为什么正式联排里主演先后退、慢转且音乐更满时，她仍必须重新听再决定什么时候补？"
+      "boundary": "表格、示范和练习可以一起用。一次做对只说明学到了一部分，换了声场、演员或音乐，还得重新听。",
+      "reflection": "师傅和计时器都说面团差不多了。你会跟师傅一起比较哪两种手感？"
     },
     "module": {
-      "intro": "Qiao’s problem is not a lack of documentation. The channel sheet continues to handle essential work from setup through the full run. The turning point comes during He Wen’s limited eight minutes with her, when demonstration, recorded comparison, audience-position listening, and another operating attempt help her begin combining the actor’s movement trend with the sound she actually hears. The full run then changes the step-back distance, turning speed, and music level, so she cannot complete the task by memorizing a new rule such as “see shoulder movement, then push the fader.”",
-      "diagramTitle": "How judgment that cannot be fully written as rules develops through participation",
+      "intro": "Jo has a mark for the fader position. When the actor speaks during a turn, she still has to hear when his voice actually begins to recede.",
+      "diagramTitle": "From following a sheet to hearing when to move the fader",
       "diagramSteps": [
-        "Explicit documentation first supports wiring, baseline positions, and performance cues",
-        "The live performance exposes continuous changes that fixed numbers cannot cover",
-        "An experienced practitioner uses limited demonstration, playback, and changes of listening position to make critical differences followable",
-        "The learner recombines movement and sound cues when the same passage changes",
-        "The independent full run still contains an error, so judgment continues to develop through later participation"
+        "The sheet gives Jo a starting point",
+        "A moving actor changes the sound during a line",
+        "Listen from the audience during a demonstration",
+        "Return to the desk and judge by ear",
+        "Keep learning when the conditions change"
       ],
       "diagramStepNotes": [
-        "The channel sheet is never discarded: Qiao uses it throughout for setup, baseline channel-fader positions, and entry and exit cues.",
-        "When the actor turns away and the voice thins, He Wen’s demonstration consistently uses a modest compensation; he brings the fader back down before the actor comes close again, keeping the control action aligned with the acoustic result.",
-        "When the stage monitor begins to ring, the response is to adjust the monitor speaker angle rather than arbitrarily lowering the lead channel fader, keeping the technical terms and problem source consistent.",
-        "During the full run, the actor first steps back, then turns more slowly, while the music is fuller; Qiao has to listen to the actual voice level relative to the music instead of relying on one visual cue.",
-        "One later decision still comes half a beat late and is marked with a triangle, showing that a single full run is only one stage in the development of judgment."
+        "She opens the right microphone and knows the usual fader position.",
+        "Jo boosts the voice after it goes faint. It comes back too loudly when the actor returns.",
+        "Frank takes the desk and Jo listens from halfway back as the actor turns away and returns.",
+        "On the third pass she sees the shoulder move, but waits until the voice starts to recede into the music before nudging it up.",
+        "The music is fuller in the run. Jo catches the line, marks a late move in the next scene and plans to listen again."
       ],
       "mapping": [
-        "The complete channel sheet remains in use for setup, baseline positions, and cues → explicit knowledge continues to matter, but does not cover every live variation by itself.",
-        "He Wen adds a small amount as the actor turns away, then brings it back down before the actor comes close → an experienced practitioner demonstrates an adjustable judgment rather than a fixed number.",
-        "Playback lets Qiao identify that she is always late on the word “door” → she is beginning to discriminate the outcome difference, but cannot yet act early and reliably every time.",
-        "The third pass uses a smaller turn, while the full run adds a half-step backward and fuller music → the same line must be judged again under changed conditions, ruling out simple memorization of one sentence or one visual cue.",
-        "A triangle remains beside one late decision after the full run → some ability has changed, but the story does not present one rehearsal as complete mastery."
+        "Channel sheet → A starting position and sequence that can be written down.",
+        "The voice and music as the actor turns → Cues Jo has to recognise in the moment."
       ],
-      "boundary": "Tacit knowledge is not a mysterious gift, nor does it mean professionals can never explain what they do. Many aspects of practice can be made more explicit through better language, measurement, diagrams, and procedures; other judgments may continue to depend on embodied skill, social convention, and long participation. This story only shows an assistant beginning to learn live-mixing judgment. It does not imply that one full run completes the transfer of tacit knowledge, and it does not diminish the value of standards, parameters, or written instructions.",
-      "reflection": "If Qiao had simply memorized “when you see the shoulder turn, raise the channel fader,” why would the full run—with the actor stepping back first, turning more slowly, and the music becoming fuller—still require her to listen again before deciding when to compensate?"
+      "boundary": "Use instructions and examples alongside practice. Getting it right once is part of learning; a different room, performer or mix calls for listening again.",
+      "reflection": "The timer and the mentor both say the dough is nearly ready. What would you handle and compare with the mentor?"
     },
     "referencesZh": [
       {
@@ -4341,10 +4361,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 4:30 in the afternoon, soundchecks began at the same time in the theater's main hall and black-box space. The band in the main hall was waiting for senior sound engineer He Wen to run line checks, so the spoken-word performance in the black-box space had to be handled by assistant Qiao on her own. The full run was scheduled for 6:15, and it would be her first time managing an entire performance by herself. He Wen had printed the channel sheet, microphone numbers, baseline channel-fader positions, and all the entry and exit cues. Qiao could wire the system correctly and follow the sequence from the sheet, but whenever the lead actor moved while speaking and turned away from the microphone, she still tended to compensate only after the voice had already thinned out.\n\nOn the first pass, the actor said, “There is still wind outside the door,” while turning from front-facing toward stage left, and the first two words immediately lost body and level. In the next line, the actor moved closer to the microphone again and the voice suddenly became very close. Qiao watched the baseline mark beside channel 3, pushed the channel fader up, then had to pull it back quickly. He Wen checked his phone; the main hall was already calling for him. He only said, “Give me eight more minutes,” and sat down to Qiao’s right. The next time the actor began turning away, he raised channel 3 slightly within the available headroom, then brought it back down before the actor moved close again. In another section, when a sharp tone began to emerge from the stage monitor, he left the lead channel fader alone and instead turned the monitor speaker slightly off-axis.\n\nQiao operated the second pass. He Wen replayed the same sentence twice from the recording: once with Qiao waiting until the voice had already thinned before compensating, and once with his small adjustment beginning as the voice started to move off-axis. Qiao dragged the playback cursor back and pointed to the word “door.” “I’m always late here.” On the next pass, her hand was already resting on the channel fader as the actor inhaled, but she still waited until the head had turned before moving it. He Wen did not stop to turn the moment into a formula. He sent her to the middle of the audience to listen to the same section while he operated, and two minutes later they switched places again.\n\nOn the third pass, the actor delivered the line more slowly and turned through a smaller angle than in the previous two passes. Qiao saw the shoulder begin to move but did not raise the fader immediately. She waited until she actually heard the voice starting to recede behind the background music, then added a small amount; before the actor came close to the microphone again, she brought it back down. A little later, a slight sharpness returned from the stage monitor. After checking off that section’s cue on the channel sheet, she went to the stage edge and turned the monitor speaker a little farther away instead of trying to solve the problem with the lead channel fader. He Wen listened to the end of that section from the doorway, pointed at his watch, picked up his tool bag, and hurried to the main hall.\n\nThe full run began at 6:15. Qiao kept the printed channel sheet open on the left side of the console and continued checking off the remaining cues one by one. When the quiet turning line arrived, the actor first stepped back half a pace and then turned slowly to the side; the background music was also fuller than it had been in rehearsal. The shoulder had already begun to turn, but Qiao's hand remained at the baseline position. Only when she heard the voice genuinely beginning to fall behind the music did she add a modest amount, bringing it back down before the actor moved close again. Later, there was still one place where her judgment came half a beat late. She drew a small triangle beside it on the sheet to revisit the next day.\n\nAfter the audience left, He Wen returned from the main hall. Qiao moved the recording to the corresponding moments from the third rehearsal pass and the full run, and first played him the place she had marked with the triangle. Together they added only one cue they could state clearly in words to the blank margin of the channel sheet; the rest they left for another attempt the next day. Qiao folded the sheet in half and put it in the console drawer. The two handwritten lines and the small triangle were still visible in the left margin; the channel faders on the right had been returned to zero.",
-    "storyBodyZh": "下午四点半，剧场的主厅和黑匣子同时开始走台。主厅的乐队等着资深音响师何闻做线检，黑匣子里的朗读演出只能交给助理小乔独立值台。六点十五分就要联排，这是她第一次一个人守完整场。何闻把通道表、话筒编号、通道推子的基础位置和每段进出提示都打印好了，小乔照着表把设备接对，也能跟上段落，可主演一边走一边转离话筒时，她仍总在声音变薄之后才补推子。\n\n第一遍里，主演说到“门外还有风”时从正面转向侧台，前两个字一下薄了；下一句又靠近话筒，声音立刻变得很近。小乔看着通道3旁的基础位置，先补高又急着收回。何闻看了眼手机，主厅已经催他过去。他只说“再给我八分钟”，坐到小乔右边；下一次演员开始转身时，他在还留有余量的范围内把通道3轻推一点，演员回近前又收回。另一段舞台返送刚冒出尖声，他没有动主演通道推子，只去把返送音箱的角度偏开一些。\n\n第二遍由小乔操作。何闻把录音里两次同一句话来回放：一次是她等声音已经变薄才补，另一次是他在声音开始离开正面时提前补一点。小乔把播放头拉回去，指着“门”字说：“这里我总是补晚了。”下一遍演员一吸气，她的手已经放到通道推子上，却还是等头转开后才动。何闻没有再讲一套口诀，只让她去观众席中段听同一段，他自己操作；两分钟后两人换回位置。\n\n第三遍里，主演把那句话说得更慢，而且转身幅度比前两遍小。小乔先看到肩膀动，却没有马上推；等她听见声音开始从背景音乐里退后，才轻补一点，演员回到近处时再收回。后一段返送又出现轻微尖声，她按通道表勾掉该段进出提示后，走到舞台边把返送音箱角度再偏开一点，没有用主演通道推子去压这个问题。何闻在门口听完这一段，指了指手表，拿起工具包赶去主厅。\n\n六点十五分联排开始，小乔把通道表摊在控制台左侧，接下来的进出提示仍逐项勾掉。到那句低声转身时，主演这次先后退半步，再慢慢转向侧面，背景音乐也比排练时更满。肩膀已经开始转，小乔的手仍守在基础位置；直到声音真的开始被音乐吃掉，她才适度补上，演员重新靠近话筒前再收回。后面还有一处她判断晚了半拍，她在表边画了一个小三角，留给第二天重听。\n\n散场后，何闻从主厅回来。小乔把录音拖到第三遍和正式联排的两个位置，先让他听自己标了三角的那一处。两人只把一条确实能说清的提示补到通道表空白处，其余留到第二天继续试。小乔把通道表对折放进控制台抽屉，手写的两行和那个小三角还留在左边；右侧几个通道推子已经归到零位。",
-    "explanation": "Tacit knowledge refers to cases in which people can reliably recognize, judge, or do something without being able to express all the conditions supporting that performance as explicit rules. Polanyi summarized the problem with the idea that “we know more than we can tell.” Later work distinguishes different kinds of tacit knowledge and cautions against treating it as mysterious intuition or an unanalysable gift.\n\nTacit knowledge is not unteachable. Demonstration, joint activity, changes of listening position, immediate feedback, comparison of cases, and sustained participation can all help learners develop judgment over time. Explicit information remains important: in the story, the channel sheet continues to support wiring, baseline channel positions, and entry and exit cues, but it cannot by itself cover continuous changes in actor distance, turning speed, background music, and the live sound field.",
-    "explanationZh": "默会知识指人能够稳定辨认、判断或完成某些事情，但并不能把支撑这些表现的全部条件完整说成规则。Polanyi 用“我们知道的多于我们能够说出的”概括这一问题；后来的研究进一步区分不同类型的默会知识，提醒我们不要把它理解成神秘直觉或不可分析的天赋。\n\n默会知识也不是不可教。示范、共同操作、换位观察、即时反馈、比较案例和长期参与，都能帮助学习者逐渐形成判断。明文说明仍然重要：故事里的通道表从接线、基础通道位置到进出提示一直有用，只是它不能独自覆盖演员距离、转身速度、背景音乐和现场声场的连续变化。"
+    "storyBody": "“There’s still wind outside.”\n\nThe first word went faint. Jo hurried to nudge the fader up. Before he finished the line, the actor turned back towards the microphone. “Outside” came through as though he’d said it right next to someone’s ear.\n\nHer sheet told her which microphone to open for each scene. It even had a mark for the usual fader position. The full run was at six fifteen, and it would be her first time running the whole show alone at the desk. Frank was due to soundcheck a band next door. For now he was still sitting beside her.\n\nFrank took the desk for the second pass and sent Jo to a seat halfway back. It was the same line and the same turn towards the wings. Jo heard the voice recede a little into the music and then hold steady. When the actor came back towards the microphone, the last word didn’t make her jump.\n\nShe went back to the desk. “Did you move the fader as soon as he turned?”\n\n“You try it. I’ll listen from here.”\n\nOn the third pass the actor’s shoulder moved first. Jo already had her hand on the fader. This time the voice was still clear above the music, so she waited. As it began to recede she nudged it up. When the actor came nearer, she eased it back down.\n\nSomeone came from the other hall to get Frank. Jo said, “He turned that time too. I nearly copied what I did before.”\n\nFrank pointed out the seat halfway back. “Next time we’ll listen to a different section from there.”\n\nAt six fifteen she opened the right microphone from the sheet. When the line came, the music was fuller than it had been in rehearsal. She heard the voice start to sink before the sentence was over and moved with it. In the next scene she was still half a beat late once. She drew a little triangle in the margin. When Frank got back, she wanted him to hear that bit first.",
+    "storyBodyZh": "“门外还有风。”\n\n小乔一听见“门”字变轻，赶紧把声音推上去。台上的人说完半句，又转回话筒前。“风”字一下响得像是贴在观众耳边。\n\n她的表上写着第几段开哪一支话筒，连推子平时停在哪儿都划了线。六点一刻联排，她第一次独自管全场。何闻本该去隔壁给乐队试音，这会儿还坐在她旁边听。\n\n第二遍是何闻来推。他让小乔去坐观众席中间。还是“门外还有风”，还是那个人说着说着转向侧台。小乔听见声音从背景音乐里退了一点，就稳住了。演员走回来时，她也没被最后一个字吓到。\n\n她回控制台问：“他刚转头你就推了吗？”\n\n“你来一遍，我在这儿听。”\n\n第三遍，演员先动了肩膀。小乔的手已经放在推子上。可这一回他话音还清清楚楚地盖在音乐上，她等了等。声音真的开始退下去，她才往上推一点。演员走近话筒，她又慢慢收了回来。\n\n隔壁来人催何闻。他站起来，小乔说：“刚才他也转了。我差点照着上次动。”\n\n何闻把观众席中间的椅子指给她看。“下回换一段，我们还去那儿听。”\n\n六点一刻，她照表开对了话筒。到那句话时，背景音乐比练的时候更满。她没等句子说完就听见人声往后退，手也跟上了。下一段她还是晚了半拍，在表旁边画了个小三角。等何闻回来，她要先给他听这里。",
+    "explanation": "A sheet can tell you which microphone to use and where to start. Knowing when to nudge a fader means listening to the voice and the music as someone moves. Tacit knowledge is what you can recognise or do even when you can’t write down every condition behind your judgement. A demonstration, a change of seat and a chance to practise can help someone learn it.",
+    "explanationZh": "表格能写下接哪支话筒、从哪里开始。什么时候该轻推一点，需要把演员的走动、人声和音乐放在一起听。默会知识指这种已经能辨认或做到、却难把全部判断写成规则的本领。示范、换位置听和当场练习，能帮人逐渐学会。"
   },
   {
     "id": "0214-material-affordance",
@@ -4355,91 +4375,85 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "手工艺",
     "title": "Three Fastenings on the Lampshade",
     "titleZh": "灯罩上的三道卡口",
-    "summary": "Before the book fair opens, Wen Yu has to install twelve reading lampshades by four. The hexagonal folds work in the paper model, but the specified flame-retardant 0.8 mm translucent polypropylene springs back and turns white at sharp folds. When the same sheet is wrapped around the prewired suspension cables, its ability to curve and overlap makes three tab-and-slot fastenings a workable structure.",
-    "summaryZh": "书展开幕前，闻予必须在四点前装好十二只阅读灯罩。纸模型的六角折面本来成立，但场地方已确认使用的阻燃级0.8毫米半透明聚丙烯片在锐折后会回弹、发白；同一片材绕过已接吊线时形成的卷曲和重叠，又让三组插接卡口成为可行结构。",
+    "summary": "The paper lampshade holds six sharp corners. The translucent sheet springs open until Tom curves an offcut around the side of the light.",
+    "summaryZh": "纸灯罩能折出六个角，半透明片一松手就弹开。老周拿边料绕到灯旁，两条边在他手里搭了起来。",
     "storyParagraphs": [
-      "The independent book fair opened at six on Saturday, and exhibition designer Wen Yu had to install twelve pendant lampshades in the reading area by four. Her finalized paper model formed a long hexagonal tube from six crisp folds around a low-heat LED strip. The venue-approved material was flame-retardant 0.8 mm translucent polypropylene, already cut into twelve flat patterns. She pressed the first sheet along the paper-model folds. When the clamps came off, several corners slowly opened; the shade distorted before it was hung.",
-      "She deepened the folds with a narrower straightedge. The second shade held briefly, but pale stress marks appeared. Installer Lao Zhou held it under a lit strip: the folds and four clear clips broke up the glowing surface. More urgently, all twelve suspension cables were wired and tested. A shell that could not open sideways would require disconnecting them. Wen Yu set the sample by the ladder, and neither added more clips.",
-      "Lao Zhou then tried fitting an offcut from the same batch around a cable. To bring it in from the side, he rolled the flat sheet loosely so its edges overlapped. The curve had no pale folds. The sheet sprang outward when released, but the overlap provided a joining point. Binder clips still made dark spots, so at the table Wen Yu cut three short tabs along one edge and matching slots along the other, allowing each tab to pass through and catch against the surface.",
-      "The first full-size shade closed its overlap with three fastenings: top, middle, and bottom. It could open, wrap around the prewired cable and LED strip, then fasten without disconnecting anything. The top tab sat too near the edge, however, so the rim flared; the doubled seam also looked darker. Wen Yu moved the tab down one centimeter and reduced the overlap. Lao Zhou turned the seam toward the wall, then released and refastened it from below to confirm that later LED replacement would need no tools.",
-      "At 1:30 they began the remaining eleven. Wen Yu cut the tab-and-slot sets and checked the edges; Lao Zhou wrapped, fastened, aligned, and turned each darker seam toward the wall. They kept the same material and abandoned the six sharp folds. The three connections controlled the overlap and curve, though every shade still needed aligning on site. Unfastened, a sheet lay flat again; closed, it held its curve.",
-      "At 3:48, the final shade closed with its third fastening. Lao Zhou removed the ladder. Wen Yu put the first white-marked hexagonal sample in the toolbox and stacked an unfastened sheet from the same batch with the leftovers. When the work lights went off, all twelve curved shades came on; from the aisle, each kept its slightly darker overlap on the wall side."
+      "The paper lampshade stood up on the table with six crisp corners. When June tried the translucent sheet they’d be using for the finished shades, the first corner began to spring open as soon as she let go.",
+      "She pressed the folds deeper on the second one. Tom held it up under a light in the book fair’s reading area. Six chalk-white creases appeared across the glowing surface. The clips holding the shade together cast dark spots.",
+      "“Hold off on making twelve of these,” Tom said. He took the shade over to a light. “How am I supposed to get this round from the side?”",
+      "The shade had to close around a light that was already hanging. June had always lifted the paper model straight off the table. She’d never tried putting it round a light in place.",
+      "Tom picked up an offcut from the same sheet stock. He curved it into a loose tube and held it up at the side of the light. The edges overlapped in his hands. June looked along the curve. There wasn’t a white crease on it. Tom let go and the sheet opened out again.",
+      "June cut three small tabs along one edge and three slots along the other. The tabs slipped into the slots where the edges overlapped, so the sheet could wrap around the light from the side and close there. On the first full-size shade, a corner flared at the top and the overlap showed up as a darker strip. She moved the top fastening a little farther from the edge. Tom turned the seam towards the wall. They opened the shade and put it back again to make sure they could still reach the fastenings when it had to come off.",
+      "With all twelve shades in place, June went to the aisle to see what readers would see as they came in. The one at the end still showed a dark edge. While the lights were off, she asked Tom to turn it a little farther towards the wall. When the lights came on, the first reader took the seat at the end."
     ],
     "storyParagraphsZh": [
-      "星期六傍晚六点，独立书展就要开幕，展陈设计师闻予必须在四点前装好阅读区的十二只吊灯罩。纸模型已经定稿：六道利落折线围成细长六角筒，套在低热LED灯条外面。正式材料是场地方已确认可用于这组灯具的阻燃级0.8毫米半透明聚丙烯片，十二张已经按展开尺寸裁好。闻予照纸样压出第一只，夹具一松，几个折角便慢慢张开；灯罩还没挂上，轮廓已经歪了。",
-      "她把折线压深，又换窄尺逐段压折。第二只暂时立住，折角却出现发白的压痕。安装师傅老周把它举到亮着的灯条下面，发白的折线和四枚临时透明夹都在亮起的罩面上形成明显的深浅痕迹。他更在意另一件事：十二根吊线已经接好，灯条也完成测试，硬壳如果不能从侧面打开，就得拆掉接线再套进去。闻予把这只样品放到梯子边，两人没有继续往折角上加夹子。",
-      "老周拆下样品后，拿一块同批边料比着吊线试装。为了从侧面绕过去，他先把平片卷成松筒，两边在手里自然重叠。闻予接过来，发现弧面没有白色折痕，松手时虽会回弹，重叠的两层却给出了可以连接的位置。她先用长尾夹固定重叠边试挂，夹子仍留下深色点；回到桌面后，她把重叠边做成三组短舌与对应横槽，让一侧短舌穿过另一侧槽口后回扣在片面上。",
-      "第一只全尺寸弧形灯罩用上中下三组卡口合住重叠边。它可以先张开，从侧面绕过吊线和灯条，再逐个插合；老周不用拆接线。但最上方卡口离边缘太近，上口会外翻，双层重叠处在灯下也明显更深。闻予把上卡口下移一厘米，并稍微放宽重叠量；老周把整条接缝转到靠墙一侧，再从下方徒手解开、重新扣合一次，确认日后更换灯条时不需要工具。",
-      "下午一点半，两人开始做余下十一只。闻予用同一模板开三组舌槽并检查片材边缘，老周逐只从侧面绕过已接好的吊线、插合、挂正，再把深色重叠边转到靠墙方向。两人没有再压六道锐折，也没有换材料。三组卡口同时控制重叠位置和弧面开口，但每只仍需现场转正；聚丙烯片拆开后可以重新摊平，插合后则保持成弧。",
-      "三点四十八分，最后一只灯罩扣上第三道卡口。老周收走梯子，闻予把最初那只带白色折痕的六角样放进工具箱，又把一片尚未插合的同批平片叠回余料。工作灯关掉后，十二只弧形灯罩同时亮起；从走道看过去，靠墙的一侧都藏着一条颜色稍深的重叠边。"
+      "纸做的灯罩放在桌上，六个角都站得住。换成正式的半透明片，闻予刚松手，第一个角就慢慢弹开了。",
+      "她把第二只压得更深。老周拎起来，在书展阅读区的灯下照了照。罩面亮起来，六道折痕白得像拿粉笔划过。他手里的夹子还投下几个暗点。",
+      "“先别给我做十二个。”老周举着它绕到灯旁，“这一整圈，要怎么从侧面装上去？”",
+      "罩子得在现成的灯外面合拢。灯具和吊线都已经装好了。闻予那只纸模型是从桌上往上提的，她从没拿它绕过一盏已经挂起来的灯。",
+      "老周拿了块同批边料，双手弯出个松筒，比了比灯旁的开口。两边在他手里搭上一截。闻予低头看那片弯出来的面，一道白痕都没有。老周一松手，它又摊开了。",
+      "闻予在一边剪出三个小舌片，另一边留三道槽。两边一搭，三个舌片就能扣进去。罩子可以从侧面围上再合拢。第一只挂起来时，上口翘出一小角，靠近卡口的那条重叠边也暗一点。她把上面那道卡口挪开一些，老周把接缝转向墙面。两人再解开、装回，看看日后拆罩时手够不够得着。",
+      "十二只罩子都挂起来了。开灯前，闻予站到走道上，从读者进来的方向看了一眼。最靠外那只还露着一道深边。她请老周趁灯还关着，把它再往墙那边转一点。灯亮起来，第一位读者挑了最外面的椅子坐下。"
     ],
     "conceptName": "Material affordance",
     "conceptNameZh": "材料可供性",
     "explanationParagraphs": [
-      "Material affordance can be understood as the way a material, in relation to a particular purpose, tool, technique, loading condition, environment, and user, makes some actions possible while resisting others. Gibson’s concept of affordance emphasizes that action possibilities arise in the relation between an actor and an environment; when applied to design and making, a material is not a fixed list of functions detached from context.",
-      "This story focuses on one relationship: the same batch of flame-retardant 0.8 mm translucent polypropylene springs back and develops white stress marks when used in a sharply folded hexagonal structure, yet can form a removable curved surface when used with side installation, continuous bending, overlap, and three tab-and-slot connections. Wen Yu and Lao Zhou still actively decide fastening positions, overlap, seam direction, and how the shade should be removed; the material does not decide the final form for them."
+      "The venue had approved this sheet material for these lights. Sharp folds sprang back and turned white, while a broad bend gave June a smooth curve. The curve and a seam that could open worked for a shade that had to go on from the side. What you can do with a material depends on how you handle it, what you use to shape it and what you need it to do. June and Tom still had to decide where the seam should go and check whether they could reach it."
     ],
     "explanationParagraphsZh": [
-      "材料可供性可以理解为：某种材料在特定目的、工具、技法、受力方式、环境和使用者关系中，为行动提供一些可能，同时对另一些做法形成阻力。Gibson 的 affordance 概念强调行动可能性与行动者—环境关系有关；应用到设计与制作时，材料也不是一张脱离情境的固定功能清单。",
-      "这篇故事只聚焦一条关系：同一批阻燃级0.8毫米半透明聚丙烯片，在锐折六角结构中会出现回弹和白痕；在侧向安装、连续弯曲、重叠和三组舌槽插接的条件下，则能形成可拆卸弧面。闻予和老周仍主动决定卡口位置、重叠量、接缝方向和拆装方式，材料没有替他们决定最终形式。"
+      "同一批经场地方确认可用于这组灯具的片材，压成尖角会回弹、发白，缓缓弯起来却能形成光滑的弧面。想做可侧装的灯罩，弧面和能打开的接缝正好有用。材料能支持什么做法，要连同受力方式、工具和用途一起看。接缝放哪里、能不能伸手拆开，还得由做的人试。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "材料不是一张固定功能表，也不会主动告诉设计师该怎么做。同一批已确认用于展场的聚丙烯片，在锐折时暴露回弹和白痕，在卷曲、重叠、舌槽插接与侧向安装中又提供另一组可能。最终形式来自材料行为、安装条件和人的选择共同作用。",
-    "overall": "A material is not a fixed list of functions, and it does not tell a designer what to do. The same approved polypropylene sheet resists sharp folding through spring-back and white stress marks, yet offers different possibilities when it is curved, overlapped, slotted, and installed from the side. The final form emerges from material behavior, installation conditions, and human choices together.",
+    "overallZh": "尖角让片材弹开、发白。宽一点的弧面和可以解开的接缝，却适合从侧面围上那盏灯。",
+    "overall": "Sharp corners spring open and whiten. A broad curve and a seam that opens suit a shade fitted from the side.",
     "moduleZh": {
-      "intro": "纸模型在纸上成立，因此故事没有把问题写成“设计师根本不会做灯罩”；正式片材也并非简单选错，因为同一批材料最终仍用于十二只灯罩。变化来自同一0.8毫米聚丙烯在不同操作关系中的表现：锐折产生回弹和白痕，连续弯曲与重叠提供连接位置，三组舌槽卡口又把这种弧面变成可安装、可拆开的结构。",
-      "diagramTitle": "材料可供性如何在具体制作与安装关系中出现",
+      "intro": "纸灯罩能折出六个角，半透明片一松手就弹开。老周拿边料绕到灯旁，两条边在他手里搭了起来。",
+      "diagramTitle": "同一张片材怎样从锐角改成可拆的弧面",
       "diagramSteps": [
-        "既有纸样把锐折操作带入正式材料",
-        "指定片材在当前厚度与锐折受力下显出回弹和白痕",
-        "现场安装动作让连续弯曲与重叠成为新的可操作关系",
-        "制作者用三组插接卡口调节重叠、弧度和拆装",
-        "最终形式由材料行为、安装条件与人的选择共同稳定"
+        "纸样成立，换片材后尖角弹开",
+        "再压深，白痕在灯下显出来",
+        "试着弯成松筒，找到重叠边",
+        "靠三组舌片和槽扣住弧面",
+        "检查接缝和日后拆装"
       ],
       "diagramStepNotes": [
-        "纸模型的六角折面本身可以成立，说明最初形式不是无意义错误；问题只在换成正式0.8毫米聚丙烯并采用同样锐折操作后显现。",
-        "正式片材是场地方已确认用于低热LED装置的阻燃级材料，故事没有靠临时换料解决问题。",
-        "老周为了绕过已经接好的吊线和灯条而把同批边料卷起，连续弯曲和重叠由真实安装任务暴露，而不是作者凭空递出答案。",
-        "三组短舌—横槽卡口利用了片材可弯、可开槽和回弹后的重叠关系；卡口技巧本身只有与这张片材、厚度和安装方式结合才成为当前方案。",
-        "上卡口、重叠量和接缝方向仍需两人主动调整，说明材料提供可能与阻力，但不发号施令。"
+        "六角纸样能站住。用正式半透明片做，松手后折角慢慢张开。",
+        "临时夹子也投下暗点。原来的整圈结构还难以从侧面装上。",
+        "老周用同批边料试装。弧面没留下白痕，两边可以搭在一起。",
+        "闻予让片材先从侧面围上，再把三个舌片分别扣进槽里。",
+        "上口翘就挪开上卡口，暗边转向墙。两人解开再装一次，确认手够得着。"
       ],
       "mapping": [
-        "纸模型六道锐折能保持形状 → 同一几何在另一材料中原本是可行的制作关系。",
-        "0.8毫米聚丙烯锐折后回弹并发白 → 正式材料、厚度与锐折操作之间出现具体阻力。",
-        "同批边料为绕过吊线而卷曲重叠 → 安装条件暴露连续弯曲和重叠的另一种行动可能。",
-        "上中下三组短舌与横槽 → 普通连接技巧与该片材的弯曲、开槽和回弹特性结合，形成当前可拆结构。",
-        "深色重叠边统一转向墙侧 → 材料表现没有被消除，而是通过观看方向与安装选择被组织。"
+        "锐折后的弹开和白痕 → 这批片材的限制。",
+        "弧面、搭边和卡口 → 在侧向安装条件下能用的机会。"
       ],
-      "boundary": "材料可供性不等于材料具有意志，也不等于某种材料性质自动命令设计师采用唯一形式。行动可能性总与目的、工具、技能、尺度、受力、环境和使用者相关。同样的聚丙烯在不同厚度、温度、连接方式或任务中可能产生不同结果；故事只说明这一灯罩项目中，同一指定片材如何在锐折和弯曲插接两种关系里表现不同，不能据此给材料列出普遍功能清单。",
-      "reflection": "如果成功只来自一种普通卡扣技巧，为什么同样的卡口位置还必须随着这张0.8毫米片材的弧度、重叠量和上口回弹继续调整？"
+      "boundary": "可弯、可插接是这批片材在这个造型里的表现。片材、灯具和安装条件换了，都要重新核对匹配与拆装。",
+      "reflection": "同一种片材能弯成包身，提带的开孔却裂了。你会分开验证哪些受力情况？"
     },
     "module": {
-      "intro": "The paper model works as a paper model, so the story does not treat the initial design as meaningless. Nor is the material simply the wrong choice, because the same batch is ultimately used for all twelve shades. The change comes from how the same 0.8 mm polypropylene behaves in different working relationships: sharp folds create spring-back and whitening, continuous curvature and overlap create a place to connect, and three tab-and-slot fastenings turn that curved surface into a removable installation.",
-      "diagramTitle": "How material affordance emerges in a specific making and installation relationship",
+      "intro": "The paper lampshade holds six sharp corners. The translucent sheet springs open until Tom curves an offcut around the side of the light.",
+      "diagramTitle": "How the same sheet becomes a removable curve",
       "diagramSteps": [
-        "An existing paper pattern brings a sharp-folding method into the final material",
-        "The specified sheet shows spring-back and whitening under the current thickness and folding load",
-        "The installation task reveals continuous bending and overlap as a different workable relationship",
-        "The makers use three tab-and-slot fastenings to adjust overlap, curvature, and removal",
-        "The final form stabilizes through material behavior, installation conditions, and human choice"
+        "The paper model holds, but the sheet springs open",
+        "Deeper folds leave white marks under the light",
+        "Try a loose curve and notice the overlap",
+        "Hold the curve with three tabs and slots",
+        "Check the seam and future access"
       ],
       "diagramStepNotes": [
-        "The six-sided paper model holds its form, showing that the original geometry is not simply a pointless mistake; the problem appears only when the same sharp-folding method is transferred to the final 0.8 mm polypropylene.",
-        "The final sheet is flame-retardant material already approved by the venue for the low-heat LED installation, so the story does not solve the problem by changing materials at the last minute.",
-        "Lao Zhou rolls the offcut only because he needs to get it around the already wired suspension cable and LED strip; continuous curvature and overlap therefore emerge from the real installation task rather than from an authorial shortcut.",
-        "The three short tabs and matching slots use the sheet’s ability to bend, be slotted, and spring against an overlap. The fastening technique only works here in combination with this material, thickness, and installation arrangement.",
-        "The upper fastening, overlap amount, and seam direction still have to be adjusted by Wen Yu and Lao Zhou, showing that the material offers possibilities and resistance but does not issue commands."
+        "The six paper corners stand up. In the translucent stock, the folded corners begin to open when June lets go.",
+        "The clips cast dark spots too. A closed shell is also hard to put around the light from the side.",
+        "Tom tries an offcut from the same stock. The curve has no white creases, and the edges overlap.",
+        "The sheet wraps around the light from the side. Three tabs then hold the overlapping edges.",
+        "Moving the top fastening helps with the flare. Tom turns the darker seam towards the wall, and they make sure they can open it again."
       ],
       "mapping": [
-        "The six sharp folds hold in the paper model → the same geometry is workable in another material relationship.",
-        "The 0.8 mm polypropylene springs back and turns white at sharp folds → a concrete resistance appears between this final material, its thickness, and the folding operation.",
-        "The same-batch offcut is rolled and overlapped to get around a suspension cable → the installation condition reveals another action possibility through continuous curvature and overlap.",
-        "Three top-middle-bottom tab-and-slot fastenings → an ordinary joining technique combines with the sheet’s bending, slotting, and spring-back behavior to create the removable structure used here.",
-        "The darker overlap is consistently turned toward the wall → the material effect is not eliminated; it is organized through viewing direction and installation choice."
+        "Springback and whitening at sharp folds → Limits of this sheet stock.",
+        "Curve, overlap and tabs → A possibility made useful by the need for side access."
       ],
-      "boundary": "Material affordance does not mean that a material has intentions, or that one property automatically dictates one correct form. Action possibilities always depend on purpose, tools, skill, scale, loading, environment, and user. The same polypropylene could behave differently at another thickness, temperature, connection method, or task. This story only shows how one specified sheet behaves differently in sharp-folding and curved tab-and-slot relationships within this lampshade project; it does not provide a universal function list for the material.",
-      "reflection": "If the success came only from an ordinary fastening trick, why did the fastening positions still have to change with the curvature, overlap, and spring-back of this particular 0.8 mm sheet?"
+      "boundary": "The sheet could bend and close with tabs in this particular setup. A different sheet, fitting or way of mounting it needs a fresh check for fit and access.",
+      "reflection": "A sheet bends into a bag easily but cracks at the strap hole. What would you test separately about the forces on it?"
     },
     "referencesZh": [
       {
@@ -4488,10 +4502,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The independent book fair opened at six on Saturday, and exhibition designer Wen Yu had to install twelve pendant lampshades in the reading area by four. Her finalized paper model formed a long hexagonal tube from six crisp folds around a low-heat LED strip. The venue-approved material was flame-retardant 0.8 mm translucent polypropylene, already cut into twelve flat patterns. She pressed the first sheet along the paper-model folds. When the clamps came off, several corners slowly opened; the shade distorted before it was hung.\n\nShe deepened the folds with a narrower straightedge. The second shade held briefly, but pale stress marks appeared. Installer Lao Zhou held it under a lit strip: the folds and four clear clips broke up the glowing surface. More urgently, all twelve suspension cables were wired and tested. A shell that could not open sideways would require disconnecting them. Wen Yu set the sample by the ladder, and neither added more clips.\n\nLao Zhou then tried fitting an offcut from the same batch around a cable. To bring it in from the side, he rolled the flat sheet loosely so its edges overlapped. The curve had no pale folds. The sheet sprang outward when released, but the overlap provided a joining point. Binder clips still made dark spots, so at the table Wen Yu cut three short tabs along one edge and matching slots along the other, allowing each tab to pass through and catch against the surface.\n\nThe first full-size shade closed its overlap with three fastenings: top, middle, and bottom. It could open, wrap around the prewired cable and LED strip, then fasten without disconnecting anything. The top tab sat too near the edge, however, so the rim flared; the doubled seam also looked darker. Wen Yu moved the tab down one centimeter and reduced the overlap. Lao Zhou turned the seam toward the wall, then released and refastened it from below to confirm that later LED replacement would need no tools.\n\nAt 1:30 they began the remaining eleven. Wen Yu cut the tab-and-slot sets and checked the edges; Lao Zhou wrapped, fastened, aligned, and turned each darker seam toward the wall. They kept the same material and abandoned the six sharp folds. The three connections controlled the overlap and curve, though every shade still needed aligning on site. Unfastened, a sheet lay flat again; closed, it held its curve.\n\nAt 3:48, the final shade closed with its third fastening. Lao Zhou removed the ladder. Wen Yu put the first white-marked hexagonal sample in the toolbox and stacked an unfastened sheet from the same batch with the leftovers. When the work lights went off, all twelve curved shades came on; from the aisle, each kept its slightly darker overlap on the wall side.",
-    "storyBodyZh": "星期六傍晚六点，独立书展就要开幕，展陈设计师闻予必须在四点前装好阅读区的十二只吊灯罩。纸模型已经定稿：六道利落折线围成细长六角筒，套在低热LED灯条外面。正式材料是场地方已确认可用于这组灯具的阻燃级0.8毫米半透明聚丙烯片，十二张已经按展开尺寸裁好。闻予照纸样压出第一只，夹具一松，几个折角便慢慢张开；灯罩还没挂上，轮廓已经歪了。\n\n她把折线压深，又换窄尺逐段压折。第二只暂时立住，折角却出现发白的压痕。安装师傅老周把它举到亮着的灯条下面，发白的折线和四枚临时透明夹都在亮起的罩面上形成明显的深浅痕迹。他更在意另一件事：十二根吊线已经接好，灯条也完成测试，硬壳如果不能从侧面打开，就得拆掉接线再套进去。闻予把这只样品放到梯子边，两人没有继续往折角上加夹子。\n\n老周拆下样品后，拿一块同批边料比着吊线试装。为了从侧面绕过去，他先把平片卷成松筒，两边在手里自然重叠。闻予接过来，发现弧面没有白色折痕，松手时虽会回弹，重叠的两层却给出了可以连接的位置。她先用长尾夹固定重叠边试挂，夹子仍留下深色点；回到桌面后，她把重叠边做成三组短舌与对应横槽，让一侧短舌穿过另一侧槽口后回扣在片面上。\n\n第一只全尺寸弧形灯罩用上中下三组卡口合住重叠边。它可以先张开，从侧面绕过吊线和灯条，再逐个插合；老周不用拆接线。但最上方卡口离边缘太近，上口会外翻，双层重叠处在灯下也明显更深。闻予把上卡口下移一厘米，并稍微放宽重叠量；老周把整条接缝转到靠墙一侧，再从下方徒手解开、重新扣合一次，确认日后更换灯条时不需要工具。\n\n下午一点半，两人开始做余下十一只。闻予用同一模板开三组舌槽并检查片材边缘，老周逐只从侧面绕过已接好的吊线、插合、挂正，再把深色重叠边转到靠墙方向。两人没有再压六道锐折，也没有换材料。三组卡口同时控制重叠位置和弧面开口，但每只仍需现场转正；聚丙烯片拆开后可以重新摊平，插合后则保持成弧。\n\n三点四十八分，最后一只灯罩扣上第三道卡口。老周收走梯子，闻予把最初那只带白色折痕的六角样放进工具箱，又把一片尚未插合的同批平片叠回余料。工作灯关掉后，十二只弧形灯罩同时亮起；从走道看过去，靠墙的一侧都藏着一条颜色稍深的重叠边。",
-    "explanation": "Material affordance can be understood as the way a material, in relation to a particular purpose, tool, technique, loading condition, environment, and user, makes some actions possible while resisting others. Gibson’s concept of affordance emphasizes that action possibilities arise in the relation between an actor and an environment; when applied to design and making, a material is not a fixed list of functions detached from context.\n\nThis story focuses on one relationship: the same batch of flame-retardant 0.8 mm translucent polypropylene springs back and develops white stress marks when used in a sharply folded hexagonal structure, yet can form a removable curved surface when used with side installation, continuous bending, overlap, and three tab-and-slot connections. Wen Yu and Lao Zhou still actively decide fastening positions, overlap, seam direction, and how the shade should be removed; the material does not decide the final form for them.",
-    "explanationZh": "材料可供性可以理解为：某种材料在特定目的、工具、技法、受力方式、环境和使用者关系中，为行动提供一些可能，同时对另一些做法形成阻力。Gibson 的 affordance 概念强调行动可能性与行动者—环境关系有关；应用到设计与制作时，材料也不是一张脱离情境的固定功能清单。\n\n这篇故事只聚焦一条关系：同一批阻燃级0.8毫米半透明聚丙烯片，在锐折六角结构中会出现回弹和白痕；在侧向安装、连续弯曲、重叠和三组舌槽插接的条件下，则能形成可拆卸弧面。闻予和老周仍主动决定卡口位置、重叠量、接缝方向和拆装方式，材料没有替他们决定最终形式。"
+    "storyBody": "The paper lampshade stood up on the table with six crisp corners. When June tried the translucent sheet they’d be using for the finished shades, the first corner began to spring open as soon as she let go.\n\nShe pressed the folds deeper on the second one. Tom held it up under a light in the book fair’s reading area. Six chalk-white creases appeared across the glowing surface. The clips holding the shade together cast dark spots.\n\n“Hold off on making twelve of these,” Tom said. He took the shade over to a light. “How am I supposed to get this round from the side?”\n\nThe shade had to close around a light that was already hanging. June had always lifted the paper model straight off the table. She’d never tried putting it round a light in place.\n\nTom picked up an offcut from the same sheet stock. He curved it into a loose tube and held it up at the side of the light. The edges overlapped in his hands. June looked along the curve. There wasn’t a white crease on it. Tom let go and the sheet opened out again.\n\nJune cut three small tabs along one edge and three slots along the other. The tabs slipped into the slots where the edges overlapped, so the sheet could wrap around the light from the side and close there. On the first full-size shade, a corner flared at the top and the overlap showed up as a darker strip. She moved the top fastening a little farther from the edge. Tom turned the seam towards the wall. They opened the shade and put it back again to make sure they could still reach the fastenings when it had to come off.\n\nWith all twelve shades in place, June went to the aisle to see what readers would see as they came in. The one at the end still showed a dark edge. While the lights were off, she asked Tom to turn it a little farther towards the wall. When the lights came on, the first reader took the seat at the end.",
+    "storyBodyZh": "纸做的灯罩放在桌上，六个角都站得住。换成正式的半透明片，闻予刚松手，第一个角就慢慢弹开了。\n\n她把第二只压得更深。老周拎起来，在书展阅读区的灯下照了照。罩面亮起来，六道折痕白得像拿粉笔划过。他手里的夹子还投下几个暗点。\n\n“先别给我做十二个。”老周举着它绕到灯旁，“这一整圈，要怎么从侧面装上去？”\n\n罩子得在现成的灯外面合拢。灯具和吊线都已经装好了。闻予那只纸模型是从桌上往上提的，她从没拿它绕过一盏已经挂起来的灯。\n\n老周拿了块同批边料，双手弯出个松筒，比了比灯旁的开口。两边在他手里搭上一截。闻予低头看那片弯出来的面，一道白痕都没有。老周一松手，它又摊开了。\n\n闻予在一边剪出三个小舌片，另一边留三道槽。两边一搭，三个舌片就能扣进去。罩子可以从侧面围上再合拢。第一只挂起来时，上口翘出一小角，靠近卡口的那条重叠边也暗一点。她把上面那道卡口挪开一些，老周把接缝转向墙面。两人再解开、装回，看看日后拆罩时手够不够得着。\n\n十二只罩子都挂起来了。开灯前，闻予站到走道上，从读者进来的方向看了一眼。最靠外那只还露着一道深边。她请老周趁灯还关着，把它再往墙那边转一点。灯亮起来，第一位读者挑了最外面的椅子坐下。",
+    "explanation": "The venue had approved this sheet material for these lights. Sharp folds sprang back and turned white, while a broad bend gave June a smooth curve. The curve and a seam that could open worked for a shade that had to go on from the side. What you can do with a material depends on how you handle it, what you use to shape it and what you need it to do. June and Tom still had to decide where the seam should go and check whether they could reach it.",
+    "explanationZh": "同一批经场地方确认可用于这组灯具的片材，压成尖角会回弹、发白，缓缓弯起来却能形成光滑的弧面。想做可侧装的灯罩，弧面和能打开的接缝正好有用。材料能支持什么做法，要连同受力方式、工具和用途一起看。接缝放哪里、能不能伸手拆开，还得由做的人试。"
   },
   {
     "id": "0214-iterative-craftsmanship",
@@ -4502,91 +4516,89 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "手工艺",
     "title": "The Book That Would Not Stay Open",
     "titleZh": "摊开以后还会合上的书",
-    "summary": "A weekend urban-sketching class is full, and Ye Xin has to deliver eighteen sketchbooks by six on Friday. The first blue-cover prototype genuinely meets the usual flat-opening requirement on a table, but new issues emerge in sequence through lap drawing, wet media, repeated front-and-back page turning, and a full class. The first gray-cover production book counts as one of the eighteen; feedback from weekend use becomes evidence only for the next batch.",
-    "summaryZh": "周末写生课已经满员，叶欣周五六点前必须交出十八本速写本。第一本蓝封样书在常规桌面检查里确实能平摊，却在膝上绘画、湿画和反复翻页中依次暴露新的使用问题；第一本正式灰封书验证结构后计入十八本，周末回流的使用痕迹只成为下一批继续观察的依据。",
+    "summary": "A blue sample book lies flat on the workbench. On Ruth’s lap it needs her thumb to hold it down, leaving a grey smear.",
+    "summaryZh": "蓝封样书在桌上摊得开，到了长椅上却咬住了林栎的拇指，右下角还留下一块铅笔灰。",
     "storyParagraphs": [
-      "By six on Friday, bookbinder Ye Xin had to deliver eighteen A5 sketchbooks for a full weekend urban-sketching class. Materials for eighteen books and two prototypes had been cut, folded, and collated on Wednesday, and her assistant had punched the sewing holes. Instructor Lin Li wanted students on benches to draw without holding a page down. On Thursday morning, Ye Xin made a blue prototype: four sections sewn into a cloth spine, with working joints beside the hard covers. On the bench it opened flat to 180 degrees, with no step at the center fold.",
-      "That morning Lin Li sketched with it at a street corner for forty minutes. The drawing crossed both pages, but a graphite smudge at lower left showed where her thumb had held the right page down on her lap. By the window she repeated the posture; the rigid covers soon pulled the text block inward. Ye Xin paused casing-in the eighteen production books.",
-      "The adjustable prototype's cover liners were only spot-adhered. Thursday afternoon, Ye Xin lifted them, widened the working gap beside the spine, narrowed the glued strip, and pressed the book again. Lin Li used it outside for an hour and washed watercolor across the center spread. It stayed open on her lap. Once dry, however, the first two leaves curled outward after repeated turns toward the covers. Ye Xin clipped a paper marker to each curling edge.",
-      "Friday morning, guided by those creases, Ye Xin moved the sewing positions of the first and last sections inward and added a thin paper guard inside each cover. She made the first gray production book, which counted among the eighteen. Lin Li turned it front, middle, and back and drew on her lap for ten minutes; the curling did not immediately return. At noon, Ye Xin and her assistant began the remaining seventeen, dividing sewing, casing-in, pressing, and checks among three batches.",
-      "At 5:20, the last batch came from the press boards. All eighteen books stayed flat in their boxes, with a night to dry before class. After the weekend, Lin Li returned one used copy. It bore graphite and café-table rings and still opened flat, but one sewing area near the middle was slightly looser than on a new book. Ye Xin did not rework the whole batch. She circled that thread specification on the next materials sheet and wrote, ‘Check again after three more classes.’",
-      "Before closing Monday, Ye Xin pressed the used gray book flat and boxed it with the original blue prototype that had closed on the lap. Three labels marked the lid: Thursday, Friday, weekend. On the counter, pencil dots already marked the sewing positions to move on an unbound section for the next batch."
+      "“What made this grey patch?”",
+      "Eva opened the blue sample book. Ruth’s pencil sketch ran across both pages. It showed the shoe shop on the corner, except for a dark smudge on the bottom right that looked as though someone had spent ages trying to rub it out.",
+      "“That’s where I had to hold it down.” Ruth put the book on her knees and lifted her thumb. The hard covers pulled the pages in towards the middle. “It’s fine on a table. Put it on your lap on a bench and it does this.”",
+      "Eighteen people had signed up for the weekend sketching class. The paper for eighteen books was folded and punched, ready to go into the covers. Eva felt the stack with one hand and stopped the binding there.",
+      "She peeled back the lining she’d only tacked down on the sample and left more room for the boards to move where they met the cloth spine. That afternoon Ruth went back to draw the same shoe shop. This time she could hold her pencil in one hand and the paint box in the other. When she came back and turned to the front of the book, two page corners curled out.",
+      "“My thumb got the afternoon off,” she said. “Only now these keep catching.”",
+      "Eva left the blue book open beside her and used the production materials for the first grey one. Where the pages had curled, she moved the stitching on the first and last groups of pages and added a narrow strip of protective paper. Ruth put the book on her knees by the window. She flipped to the front, then opened it in the middle and drew a few lines. The book stayed open and the two edges stayed down. Only then did Eva bind the other seventeen.",
+      "On Monday Ruth brought back a grey book that had been through the class. A cup had left a ring on its cover. The book still lay open. Eva turned to the middle and spotted one stitch that had more play in it than a new one.",
+      "She found the blue book under the counter and set it down beside the grey one. Two page corners still stuck up in the blue book. The grey one had a loose stitch. She slipped a piece of paper in at the loose spot so she could find it again after the next class."
     ],
     "storyParagraphsZh": [
-      "周五傍晚六点前，装订师叶欣得交出十八本A5速写本，周末城市写生课已经满员。纸帖、封板和布脊材料早在周三就按十八本正式册和两本样作裁好、折配完毕，助手也已经打好缝孔。老师林栎最担心的是学生坐在长椅上画时还得腾一只手压书。周四上午，叶欣先做了一本蓝封样书：四帖纸缝进布脊，硬封面留出活动关节。放在工作台上，它能平平摊开，铅笔横过中缝也没有明显台阶。",
-      "周四上午，林栎把蓝封样书带到街角画了四十分钟。回来时，门面速写跨过两页，左下角却多了一块拇指蹭出的铅笔灰——她在膝上画时一直按着右页。叶欣让她坐到窗边照原来的姿势再摊一次，硬封面很快把两边纸帖往中间带。叶欣把十八本正式册的合壳步骤先停住。",
-      "蓝封样书本来就是可调整样作，封面内衬只做了临时点粘。周四下午，叶欣把内衬掀开，放宽封板与布脊之间的活动缝，收窄脊边胶带的粘接宽度，再重新压合样书。林栎带它出去一小时，特意把一层淡水彩铺过中缝。这次书在膝上能保持展开；水彩干后，她们又发现最前两页在反复翻到封面附近时开始向外翘。叶欣在外翘的两页边缘各夹了一张纸签。",
-      "周五上午，叶欣根据蓝封书前页的折痕，把正式结构的前后两帖缝线稍向内移，并在封面内侧加一条薄纸护片。她先用已经准备好的正式材料装出第一本灰封书；这一本就计入十八本。林栎在工作室连续翻到最前、摊到中间、再翻到最后，又在窗边膝上画了十分钟，没有马上出现蓝封书的外翘。中午，两人才开始其余十七本：助手负责穿线和递料，叶欣负责合壳、压书和抽查，成册分三批进入压板。",
-      "下午五点二十分，最后一批从压板下取出，十八本灰封书全部完成，随后继续平放在盒中，到第二天课程开始前还有一夜干燥时间。周末课程结束后，林栎带回课堂里实际使用的一本：封面有铅笔灰，几页带着咖啡馆桌面的圆印，书脊仍能摊开；但靠近中间一处缝线比新书松了一点。叶欣没有据此返工已经交付的整批，只在下一批材料单上圈出那段线的规格，并写下“再看三次课程后”。",
-      "星期一关店前，叶欣把周末用过的灰封书压平，和最初会在膝上合回去的蓝封样书放进同一个纸盒。盒盖上贴着三张日期标签：周四、周五、周末。柜台上剩下一本未装订的纸帖，最外层已经用铅笔点出下一批准备移动的缝线位置。"
+      "“这儿怎么灰了一块？”",
+      "叶欣翻开蓝色样书。林栎的铅笔画跨了两页，是街角一家鞋店。只有右页下角黑乎乎的，像有谁擦了半天没擦干净。",
+      "“我按着它画的。”林栎把本子放到膝上，拇指一抬，两边的硬封面就把纸往中间带。“桌上好好的，坐到长椅上就这样。”",
+      "周末的写生课有十八个人。十八本书的纸都折好、打了孔，就等装进封面。叶欣摸了摸那摞纸，先把合封面的活停下来。",
+      "她掀开样书里临时粘住的衬纸，给硬封面和布脊之间多留一点活动的地方。林栎下午特意去画同一家鞋店。这回她能一手拿笔、一手拿水彩盒，中间没再按过书页。回来翻到最前面时，两张纸角却往外翘了起来。",
+      "“这回拇指闲着了。”她指着翘起来的地方，“就是这儿老勾住。”",
+      "叶欣把蓝封书摊在旁边，用正式材料做了第一本灰封书。她在容易翻翘的位置改了前后纸帖的缝线，加了一条薄护纸。林栎坐到窗边，把书搁在膝上，翻最前面，再翻到中间画了几笔。书摊得住，那两处纸边也没立起来。叶欣这才接着装剩下十七本。",
+      "周一，林栎带回来一本上过课的灰封书。封面有杯底压出来的圆印。掀开来，书还是能摊平。叶欣翻到中间，看见有一处线比新书松了一点。",
+      "她从柜台底下找出那本蓝封书，跟灰封书并排放下。蓝封书的两张纸角还翘着，灰封书已经翻松了一根线。她把松的地方夹了张纸，留着下次上课后再看。"
     ],
     "conceptName": "Iterative craftsmanship",
     "conceptNameZh": "迭代式工艺",
     "explanationParagraphs": [
-      "Iterative craftsmanship treats making not as a one-time execution of a complete idea, but as a traceable cycle among making, real testing, observation, and revision. Schön’s idea of reflection-in-action concerns how professionals reinterpret a problem and adjust their work in response to feedback during action; the Design Council’s innovation framework likewise emphasizes repeated testing, learning, and refinement.",
-      "Iteration is not blind trial and error or simply “keep trying until it works.” Each revision should be connected to specific information from previous use, and longer-term use can still reinterpret a short-term success. Changing one factor at a time can sometimes help diagnosis, but it is not an absolute rule for all crafts; in practice, binding structures may involve interacting choices in joints, adhesive area, sewing position, materials, and production rhythm."
+      "The table test showed the book could lie flat. Drawing with it on a lap exposed a pull from the hard covers. A second sketch revealed the curling pages. Each revision answers something that happened in the previous use. A short test can tell you enough to carry on. Several classes will tell you more about what lasts."
     ],
     "explanationParagraphsZh": [
-      "迭代式工艺强调制作不是一次把想法完整执行出来，而是在制作、真实测试、观察和修订之间形成可追踪的循环。Schön 的 reflection-in-action 关注专业人员如何在行动中回应情境反馈；Design Council 的创新框架也强调通过反复测试、学习与改进推进方案。",
-      "这种迭代不等于盲目试错或单纯“坚持就会成功”。每轮修改需要与前一轮使用中出现的具体信息有关，而且阶段性成功仍可能被更长时间的使用重新解释。一次只改一个因素有时有助于判断，但不是所有工艺都必须遵守的绝对法则；实际制作还会受到工序耦合、批量节奏和材料条件影响。"
+      "桌面试出了书能平放，膝上画画又试出了硬封面的拉扯。改过后再画一次，才看见纸角翘起来。每轮都看上一次具体发生了什么，再决定改哪里。短时间摊得住，可以支持往下做。用过几堂课还会怎样，需要继续观察。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "叶欣一开始的手艺并没有“明显失败”——蓝封样书通过了常规桌面平摊。新的问题只在膝上绘画、湿画、反复翻页和完整课程中逐步出现，每次观察都改变下一版的结构或材料选择。周末的一处松线只打开下一批观察，不被夸大成普遍结论。",
-    "overall": "Ye Xin’s first work is not obviously poor craftsmanship—the blue prototype genuinely passes the ordinary tabletop flat-opening check. New problems emerge only as the book enters lap drawing, wet media, repeated page turning, and a full class. Each observation changes a specific structural or material choice, while the one loose sewing area seen after the weekend becomes a reason to keep watching the next batch rather than a universal conclusion.",
+    "overallZh": "膝上的拇指灰让叶欣改了样书，翘起的页角和课后松掉的一针又给了她新的检验。",
+    "overall": "A thumb smudge tells Eva what to change first. Curling corners and a loose stitch give her the next things to check.",
     "moduleZh": {
-      "intro": "故事的核心不是出厂质检，也不是最初做工差。蓝封样书已经达到常规桌面平摊要求，但林栎把它带进膝上写生、湿画和前后页反复翻动后，新的使用条件逐步改变下一步选择。灰封正式样书验证后才进入批量；周末整场课程的反馈又只修改下一批判断，不倒推整批失败。",
-      "diagramTitle": "制作—真实使用—观察—修订如何形成可追踪循环",
+      "intro": "蓝封样书在桌上摊得开，到了长椅上却咬住了林栎的拇指，右下角还留下一块铅笔灰。",
+      "diagramTitle": "从膝上的拇指印改到下一批",
       "diagramSteps": [
-        "先做出在常规条件下可工作的版本",
-        "把同一工作物带入更真实的使用场景",
-        "将具体痕迹和使用困难转成下一版结构修改",
-        "用正式样书再验证后进入小批量制作",
-        "让更长期使用只在有证据处重新打开下一批判断"
+        "在桌上好用的书到了膝上会合回去",
+        "改封面活动空间，再去画一次",
+        "针对翘页改缝线并加护纸",
+        "短试通过后再做余下十七本",
+        "经过课堂使用，再记一处新变化"
       ],
       "diagramStepNotes": [
-        "蓝封样书在工作台上确实能平摊，说明叶欣不是因为基本装订失误才开始修改。",
-        "膝上合回、湿画后前页外翘和完整课程后的线位松动，是逐步进入的真实使用条件，而不是重复同一种测试。",
-        "活动缝、粘接宽度、缝线位置、护片和下一批线材选择，都分别对应前一轮留下的具体痕迹。",
-        "周三已完成裁料、折配和打孔准备；周五第一本灰封书计入正式十八本，中午后两人完成其余十七本并分批压书，交付后还有一夜干燥，时间与数量保持一致。",
-        "周末只观察到一本使用册的一处线位变松，因此故事只把它记入下一批继续观察，不把单个样本扩大成普遍结论。"
+        "蓝封样书留下拇指蹭出的灰，暴露了课堂的用法。",
+        "硬封面不再把书页带回中间，翻到前面时却有两个纸角翘起。",
+        "叶欣用正式材料做第一本灰封书，林栎搁在膝上实际翻、实际画。",
+        "第一册计入十八本，叶欣随后装订另外十七本。",
+        "灰封书仍摊得开，有一处缝线松了。叶欣夹纸记下这处，等下一次课后再看。"
       ],
       "mapping": [
-        "工作台上完全平摊的蓝封样书 → 常规检查已经通过，后续问题来自新的真实使用条件而非明显粗制滥造。",
-        "膝上拇指灰和样书回合 → 街头姿势把封面关节问题带回下一轮制作。",
-        "湿画后前两页外翘 → 第一轮修改解决一个问题，同时让新的受力位置成为下一步依据。",
-        "第一本灰封正式册通过翻、摊和膝上短画后计入十八本 → 观察直接改变是否进入小批量制作的选择。",
-        "周末一册出现轻微松线 → 长期使用能够改写短期成功，但证据只用于下一批继续观察。"
+        "膝上的拇指灰 → 把测试从桌面转向课堂用法。",
+        "课后松掉的一针 → 下一轮要继续看的一条线索。"
       ],
-      "boundary": "迭代式工艺不等于盲目试错、机械重复或“只要坚持就会成功”。有效迭代需要让真实使用中的信息具体改变下一轮制作判断。故事也没有把“一次只改一个变量”写成普遍法则：装订结构中的关节、胶宽、线位和护片可能彼此关联。周末一册的松线只是一条后续证据，不能据此断言整批结构存在普遍问题。",
-      "reflection": "蓝封样书已经通过桌面平摊检查，为什么林栎在膝上留下的那块拇指灰会比再做一次工作台测试更能改变叶欣的下一步？"
+      "boundary": "膝上短试能检查是否合回或挂页，反复翻用才能看磨损。一册的松线值得记录，整批表现还要继续观察。",
+      "reflection": "一只新杯在空托盘上很稳。装满了放进拥挤的托盘，你会试哪些动作？"
     },
     "module": {
-      "intro": "The core of the story is not factory quality control and not an initial lack of skill. The blue-cover prototype already meets the ordinary tabletop requirement, but new use conditions—lap drawing, wet media, and repeated turning near the covers—progressively change what Ye Xin can do next. The first gray production book is validated before the small batch proceeds; feedback from the full weekend class then modifies only the next round of judgment rather than retroactively declaring the entire batch a failure.",
-      "diagramTitle": "How making, real use, observation, and revision form a traceable loop",
+      "intro": "A blue sample book lies flat on the workbench. On Ruth’s lap it needs her thumb to hold it down, leaving a grey smear.",
+      "diagramTitle": "From a thumb smudge to what to watch in the next batch",
       "diagramSteps": [
-        "Build a version that works under ordinary conditions",
-        "Take the same working object into a more realistic use setting",
-        "Turn specific traces and difficulties into structural changes for the next version",
-        "Validate a production version before moving into a small batch",
-        "Use longer-term evidence only where it justifies reopening the next batch decision"
+        "The book that works on a table wants to close on a lap",
+        "Give the covers room to move and try again",
+        "Change the stitching and add a paper guard",
+        "Make the remaining books after the short test",
+        "Check again after classroom use"
       ],
       "diagramStepNotes": [
-        "The blue prototype genuinely opens flat on the workbench, showing that Ye Xin is not revising because of an obvious basic binding error.",
-        "Closing on the lap, front-page curling after wet media and repeated turning, and later loosening after a full class are progressively introduced real-use conditions rather than repeats of the same test.",
-        "Changes to the working joint, glued width, sewing positions, paper guard, and later thread choice each respond to a concrete trace left by the previous round of use.",
-        "Preparation had already been completed on Wednesday; on Friday, the first gray-cover production book counts toward the eighteen, the remaining seventeen are completed by the two-person team from noon onward, and the finished books still have an overnight drying period before class. The quantities and schedule therefore remain consistent.",
-        "Only one used book shows one slightly looser sewing area after the weekend, so the story records it as evidence to monitor in the next batch rather than generalizing it into a universal defect."
+        "The blue sample comes back with a thumb smudge from having to hold it open.",
+        "The book stays open on Ruth’s lap. Two page corners curl when she turns to the front.",
+        "Eva makes the first grey book with the production materials. Ruth turns pages and draws with it on her lap.",
+        "That first grey book counts towards the eighteen. Eva binds seventeen more.",
+        "The grey book still opens flat, but a stitch has loosened. Eva marks it to look at again after the next class."
       ],
       "mapping": [
-        "The blue prototype opens fully flat on the workbench → ordinary checking has already passed, so later problems arise from new real-use conditions rather than obvious poor workmanship.",
-        "The graphite thumb smudge and the book closing on the lap → street use brings the cover-joint problem back into the next making decision.",
-        "The front leaves curl after wet media and repeated turning → one improvement solves one problem while exposing a new stress location that informs the next version.",
-        "The first gray production book passes repeated turning, flat opening, and a short lap-drawing check before counting toward the eighteen → observation directly changes whether the work proceeds into small-batch production.",
-        "One weekend-used book shows slight sewing looseness → longer-term use can revise a short-term success, but the evidence is used only to keep observing the next batch."
+        "Thumb smudge from lap use → Moves the test from tabletop to classroom conditions.",
+        "One loose stitch after class → A specific clue for the next round."
       ],
-      "boundary": "Iterative craftsmanship is not blind trial and error, mechanical repetition, or the claim that “persistence guarantees success.” Effective iteration requires information from real use to change the next making decision in a specific way. The story also does not turn “change one variable at a time” into a universal law: joints, adhesive width, sewing position, guards, and materials can interact in bookbinding. The slightly loose sewing seen in one weekend-used book is only one piece of follow-up evidence and does not justify claiming that the whole batch has a general structural problem.",
-      "reflection": "The blue prototype had already passed the tabletop flat-opening check. Why did the graphite thumb mark left during lap drawing change Ye Xin’s next decision more than another workbench test would have?"
+      "boundary": "A short lap test can reveal closing or catching pages. Repeated use reveals wear. A single loose stitch is worth recording and needs more checks before drawing conclusions about the batch.",
+      "reflection": "A new cup sits steadily on an empty tray. What would you test with the cup full and the tray crowded?"
     },
     "referencesZh": [
       {
@@ -4635,10 +4647,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "By six on Friday, bookbinder Ye Xin had to deliver eighteen A5 sketchbooks for a full weekend urban-sketching class. Materials for eighteen books and two prototypes had been cut, folded, and collated on Wednesday, and her assistant had punched the sewing holes. Instructor Lin Li wanted students on benches to draw without holding a page down. On Thursday morning, Ye Xin made a blue prototype: four sections sewn into a cloth spine, with working joints beside the hard covers. On the bench it opened flat to 180 degrees, with no step at the center fold.\n\nThat morning Lin Li sketched with it at a street corner for forty minutes. The drawing crossed both pages, but a graphite smudge at lower left showed where her thumb had held the right page down on her lap. By the window she repeated the posture; the rigid covers soon pulled the text block inward. Ye Xin paused casing-in the eighteen production books.\n\nThe adjustable prototype's cover liners were only spot-adhered. Thursday afternoon, Ye Xin lifted them, widened the working gap beside the spine, narrowed the glued strip, and pressed the book again. Lin Li used it outside for an hour and washed watercolor across the center spread. It stayed open on her lap. Once dry, however, the first two leaves curled outward after repeated turns toward the covers. Ye Xin clipped a paper marker to each curling edge.\n\nFriday morning, guided by those creases, Ye Xin moved the sewing positions of the first and last sections inward and added a thin paper guard inside each cover. She made the first gray production book, which counted among the eighteen. Lin Li turned it front, middle, and back and drew on her lap for ten minutes; the curling did not immediately return. At noon, Ye Xin and her assistant began the remaining seventeen, dividing sewing, casing-in, pressing, and checks among three batches.\n\nAt 5:20, the last batch came from the press boards. All eighteen books stayed flat in their boxes, with a night to dry before class. After the weekend, Lin Li returned one used copy. It bore graphite and café-table rings and still opened flat, but one sewing area near the middle was slightly looser than on a new book. Ye Xin did not rework the whole batch. She circled that thread specification on the next materials sheet and wrote, ‘Check again after three more classes.’\n\nBefore closing Monday, Ye Xin pressed the used gray book flat and boxed it with the original blue prototype that had closed on the lap. Three labels marked the lid: Thursday, Friday, weekend. On the counter, pencil dots already marked the sewing positions to move on an unbound section for the next batch.",
-    "storyBodyZh": "周五傍晚六点前，装订师叶欣得交出十八本A5速写本，周末城市写生课已经满员。纸帖、封板和布脊材料早在周三就按十八本正式册和两本样作裁好、折配完毕，助手也已经打好缝孔。老师林栎最担心的是学生坐在长椅上画时还得腾一只手压书。周四上午，叶欣先做了一本蓝封样书：四帖纸缝进布脊，硬封面留出活动关节。放在工作台上，它能平平摊开，铅笔横过中缝也没有明显台阶。\n\n周四上午，林栎把蓝封样书带到街角画了四十分钟。回来时，门面速写跨过两页，左下角却多了一块拇指蹭出的铅笔灰——她在膝上画时一直按着右页。叶欣让她坐到窗边照原来的姿势再摊一次，硬封面很快把两边纸帖往中间带。叶欣把十八本正式册的合壳步骤先停住。\n\n蓝封样书本来就是可调整样作，封面内衬只做了临时点粘。周四下午，叶欣把内衬掀开，放宽封板与布脊之间的活动缝，收窄脊边胶带的粘接宽度，再重新压合样书。林栎带它出去一小时，特意把一层淡水彩铺过中缝。这次书在膝上能保持展开；水彩干后，她们又发现最前两页在反复翻到封面附近时开始向外翘。叶欣在外翘的两页边缘各夹了一张纸签。\n\n周五上午，叶欣根据蓝封书前页的折痕，把正式结构的前后两帖缝线稍向内移，并在封面内侧加一条薄纸护片。她先用已经准备好的正式材料装出第一本灰封书；这一本就计入十八本。林栎在工作室连续翻到最前、摊到中间、再翻到最后，又在窗边膝上画了十分钟，没有马上出现蓝封书的外翘。中午，两人才开始其余十七本：助手负责穿线和递料，叶欣负责合壳、压书和抽查，成册分三批进入压板。\n\n下午五点二十分，最后一批从压板下取出，十八本灰封书全部完成，随后继续平放在盒中，到第二天课程开始前还有一夜干燥时间。周末课程结束后，林栎带回课堂里实际使用的一本：封面有铅笔灰，几页带着咖啡馆桌面的圆印，书脊仍能摊开；但靠近中间一处缝线比新书松了一点。叶欣没有据此返工已经交付的整批，只在下一批材料单上圈出那段线的规格，并写下“再看三次课程后”。\n\n星期一关店前，叶欣把周末用过的灰封书压平，和最初会在膝上合回去的蓝封样书放进同一个纸盒。盒盖上贴着三张日期标签：周四、周五、周末。柜台上剩下一本未装订的纸帖，最外层已经用铅笔点出下一批准备移动的缝线位置。",
-    "explanation": "Iterative craftsmanship treats making not as a one-time execution of a complete idea, but as a traceable cycle among making, real testing, observation, and revision. Schön’s idea of reflection-in-action concerns how professionals reinterpret a problem and adjust their work in response to feedback during action; the Design Council’s innovation framework likewise emphasizes repeated testing, learning, and refinement.\n\nIteration is not blind trial and error or simply “keep trying until it works.” Each revision should be connected to specific information from previous use, and longer-term use can still reinterpret a short-term success. Changing one factor at a time can sometimes help diagnosis, but it is not an absolute rule for all crafts; in practice, binding structures may involve interacting choices in joints, adhesive area, sewing position, materials, and production rhythm.",
-    "explanationZh": "迭代式工艺强调制作不是一次把想法完整执行出来，而是在制作、真实测试、观察和修订之间形成可追踪的循环。Schön 的 reflection-in-action 关注专业人员如何在行动中回应情境反馈；Design Council 的创新框架也强调通过反复测试、学习与改进推进方案。\n\n这种迭代不等于盲目试错或单纯“坚持就会成功”。每轮修改需要与前一轮使用中出现的具体信息有关，而且阶段性成功仍可能被更长时间的使用重新解释。一次只改一个因素有时有助于判断，但不是所有工艺都必须遵守的绝对法则；实际制作还会受到工序耦合、批量节奏和材料条件影响。"
+    "storyBody": "“What made this grey patch?”\n\nEva opened the blue sample book. Ruth’s pencil sketch ran across both pages. It showed the shoe shop on the corner, except for a dark smudge on the bottom right that looked as though someone had spent ages trying to rub it out.\n\n“That’s where I had to hold it down.” Ruth put the book on her knees and lifted her thumb. The hard covers pulled the pages in towards the middle. “It’s fine on a table. Put it on your lap on a bench and it does this.”\n\nEighteen people had signed up for the weekend sketching class. The paper for eighteen books was folded and punched, ready to go into the covers. Eva felt the stack with one hand and stopped the binding there.\n\nShe peeled back the lining she’d only tacked down on the sample and left more room for the boards to move where they met the cloth spine. That afternoon Ruth went back to draw the same shoe shop. This time she could hold her pencil in one hand and the paint box in the other. When she came back and turned to the front of the book, two page corners curled out.\n\n“My thumb got the afternoon off,” she said. “Only now these keep catching.”\n\nEva left the blue book open beside her and used the production materials for the first grey one. Where the pages had curled, she moved the stitching on the first and last groups of pages and added a narrow strip of protective paper. Ruth put the book on her knees by the window. She flipped to the front, then opened it in the middle and drew a few lines. The book stayed open and the two edges stayed down. Only then did Eva bind the other seventeen.\n\nOn Monday Ruth brought back a grey book that had been through the class. A cup had left a ring on its cover. The book still lay open. Eva turned to the middle and spotted one stitch that had more play in it than a new one.\n\nShe found the blue book under the counter and set it down beside the grey one. Two page corners still stuck up in the blue book. The grey one had a loose stitch. She slipped a piece of paper in at the loose spot so she could find it again after the next class.",
+    "storyBodyZh": "“这儿怎么灰了一块？”\n\n叶欣翻开蓝色样书。林栎的铅笔画跨了两页，是街角一家鞋店。只有右页下角黑乎乎的，像有谁擦了半天没擦干净。\n\n“我按着它画的。”林栎把本子放到膝上，拇指一抬，两边的硬封面就把纸往中间带。“桌上好好的，坐到长椅上就这样。”\n\n周末的写生课有十八个人。十八本书的纸都折好、打了孔，就等装进封面。叶欣摸了摸那摞纸，先把合封面的活停下来。\n\n她掀开样书里临时粘住的衬纸，给硬封面和布脊之间多留一点活动的地方。林栎下午特意去画同一家鞋店。这回她能一手拿笔、一手拿水彩盒，中间没再按过书页。回来翻到最前面时，两张纸角却往外翘了起来。\n\n“这回拇指闲着了。”她指着翘起来的地方，“就是这儿老勾住。”\n\n叶欣把蓝封书摊在旁边，用正式材料做了第一本灰封书。她在容易翻翘的位置改了前后纸帖的缝线，加了一条薄护纸。林栎坐到窗边，把书搁在膝上，翻最前面，再翻到中间画了几笔。书摊得住，那两处纸边也没立起来。叶欣这才接着装剩下十七本。\n\n周一，林栎带回来一本上过课的灰封书。封面有杯底压出来的圆印。掀开来，书还是能摊平。叶欣翻到中间，看见有一处线比新书松了一点。\n\n她从柜台底下找出那本蓝封书，跟灰封书并排放下。蓝封书的两张纸角还翘着，灰封书已经翻松了一根线。她把松的地方夹了张纸，留着下次上课后再看。",
+    "explanation": "The table test showed the book could lie flat. Drawing with it on a lap exposed a pull from the hard covers. A second sketch revealed the curling pages. Each revision answers something that happened in the previous use. A short test can tell you enough to carry on. Several classes will tell you more about what lasts.",
+    "explanationZh": "桌面试出了书能平放，膝上画画又试出了硬封面的拉扯。改过后再画一次，才看见纸角翘起来。每轮都看上一次具体发生了什么，再决定改哪里。短时间摊得住，可以支持往下做。用过几堂课还会怎样，需要继续观察。"
   },
   {
     "id": "0215-entrainment",
@@ -4651,93 +4663,91 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "conceptNameZh": "节律同步",
     "title": "After the Turn, Back to the First Beat",
     "titleZh": "转身之后还要接回第一拍",
-    "summary": "There are eight beats after the turn in the ninety-second duet. Ruoning’s steps keep falling behind the drum, and the two performers have to get through that passage.",
-    "summaryZh": "九十秒双人节目里，转身后还有八拍。若宁的脚步越跳越落在鼓声后面，两人得把这一段接过去。",
+    "summary": "The drummer and dancer both feel steady alone. Together the drum and heel drift apart, and they have to find each other again after a turn.",
+    "summaryZh": "两个人单练都稳，合起来鼓声和鞋跟却越隔越开。转身后，他们想在不停下来的情况下重新对齐。",
     "storyParagraphs": [
-      "Lin Che and Ruoning are rehearsing a ninety-second duet. The drum pattern has four beats, with a low stroke on the first and a high stroke on the last. Ruoning alternates feet on every beat, accenting the right foot every two beats. Both perform comfortably alone, but together they drift. At first every other right-foot accent meets the drum’s first beat; after a few cycles it trails the low note. Eight ensemble beats follow the turn. Two strips of tape mark the floor positions, and they need to carry on without stopping.",
-      "They continue from their existing rhythms. The four-beat drum pattern and alternating feet keep going. Ruoning listens for the low note; Lin Che can hear the heel lagging behind. She shortens the interval between landings, stepping again with a little less waiting, while he slightly slows his fast drum beat. At first the drum and heel are two separate sounds. The gap then narrows until every other right-foot accent begins to overlap the low note.",
-      "Once the relationship stabilizes, Ruoning’s right-foot accents alternate near the first and third beats of the drum pattern. The right foot appears every two beats, while the drum pattern completes one cycle every four beats, so two foot cycles correspond to one drum cycle. Not every right-foot accent lands on the first beat; only every other right-foot accent meets the first beat of the next drum cycle.",
-      "In the turn section, Ruoning uses an extra half beat on her third step to complete the angle of the turn. After the fourth step lands, the next right-foot accent is therefore about half a beat late as well. Lin Che does not suddenly speed up to chase that one landing, and Ruoning does not stop to wait for a cue. They keep hearing each other’s periodic signals and make small adjustments over the next few cycles until the first beat and every other right-foot accent gradually come close again.",
-      "They prop the phone against a chair back and replay the passage around the turn. On screen, a heel lands; sometimes the low note follows closely, and sometimes the two sounds are almost heard as one. Ruoning drags the progress bar back to the third step while Lin Che taps out the following eight beats on his leg. They circle that passage on the rehearsal sheet, put the phone back, and resume four beats before the turn.",
-      "On the final run, the eight beats after the turn continue to the end. On beat eight, Ruoning’s left foot lands beside the tape, and Lin Che finishes the last high stroke. She replays those eight beats on the phone. Listening to the drum and heels, they add two pencil ticks to the rehearsal sheet. The small half-beat mark beside the third step has not been erased."
+      "The drum came first, then the heel. The sounds were close enough together, but Nora could still hear that she was late again.",
+      "“Shall we go from before the turn?” asked Eli.",
+      "“Keep going for a bit.”",
+      "They were rehearsing a ninety-second duet. Eli played a pattern four beats long, low on the first beat and high on the last. Nora took one step on each beat and put a little more weight on her right foot. When it went well, every other right step landed on that low drum. On their own they both felt they had the right speed. Together, after a few rounds, the low drum and the heel hit were getting farther apart.",
+      "Nora listened for the low drum and made the next few steps a little closer together. Eli could hear her heel coming in behind him too. He eased the pace a little on the next round. At first there were still two sounds, drum and heel. The next pair was closer. By the time the low drum came round again, the drum and the heel almost sounded like one hit.",
+      "The turn was coming. To get all the way round, Nora took a little longer to land the third step. When her foot came down, the beat had already gone by. For a moment she wanted to stop and wait for the next low note. That would break the eight beats they had to dance through after the turn. She kept an ear on the drum and kept moving.",
+      "Eli heard that late step and held the next few beats steady. Nora made up a little time across several steps. They went through one round. The next time around, the low drum and the right heel landed together again.",
+      "“Once more,” Nora said. “Four steps in before the turn. We don’t need the whole thing.”",
+      "She left her phone recording on a chair. Afterwards they leaned in to listen. Two sounds came through after the turn. The drum kept going and the heels drew closer. By the last low drum, there was almost just one sound."
     ],
     "storyParagraphsZh": [
-      "林澈和若宁在排一个九十秒双人节目。鼓型四拍一组，第一拍是低音，最后一拍是高音；若宁每拍落一只脚，左右交替，右脚每两拍重踩一次。各自单练都顺，合起来却慢慢漂开：起初隔一次的右脚能碰上鼓组第一拍，几轮后就拖在低音后面。转身后还有八拍合奏，地上两条胶带标好了走位，两人得不停步接过去。",
-      "两人继续从原来的节律往下排。四拍鼓型没有停，左右脚也还交替；若宁听着低音的位置，林澈能听见鞋跟拖在后面。她缩短两次落脚的间隔，少等一点就踏出下一步；他也稍放慢偏快的鼓拍。起先是“鼓、脚”分开的两声，接下来间隔越来越短，隔一次的右脚渐渐和低音叠在一起。",
-      "稳定下来后，若宁的右脚重踩交替落在鼓组第一拍和第三拍附近：右脚每两拍出现一次，鼓型每四拍完成一轮，所以两个脚周期对应一个鼓周期。她的每一次右脚并不都落在第一拍；只有隔一次的右脚重踩重新遇到下一轮第一拍。",
-      "转身段里，若宁第三步为了转够角度多占了半拍，第四步落地后，下一次右脚重踩也随之晚了约半拍。林澈没有追着那一下突然改速，若宁也没有停住等口令；两人继续听见彼此的周期信号，在后面几轮里各自做小幅调整，第一拍和隔一次的右脚重踩逐渐又接近。",
-      "他们把手机架在椅背上，重放转身前后那一段。屏幕里鞋跟落下时，低音有时紧跟着响，有时几乎听成一声。若宁把进度条拖回第三步，林澈用手指在腿上数完接下来的八拍。两人把这一段圈在排练单上，又把手机放回原位，从转身前四拍重新接着练。",
-      "最后一遍，转身后的八拍连着走完。第八拍若宁的左脚落在胶带旁，林澈收住最后一下高音。她在手机上重放这八拍，两人听着鼓声和鞋跟声，给排练单添了两道铅笔勾。第三步旁的小小半拍记号，还没有擦掉。"
+      "先是鼓响，再是鞋跟。两声隔得不远，若宁却听得出来，自己又落在后面了。",
+      "“从转身前接？”林澈问。",
+      "“先别停。”",
+      "他们排的是个九十秒的双人节目。林澈四拍敲一轮，第一下低，最后一下高。若宁一拍走一步，每次右脚下去会多踩一点力。顺的时候，她隔一次右脚就能和那声低鼓碰在一起。分开练，两个人都觉得自己的速度正好。合起来走了几轮，低鼓和鞋跟却越隔越开。",
+      "若宁听着低鼓，把接下来的两步收紧一点。林澈也听见了落在后头的鞋跟。下一轮，他让鼓点略松一点。头一次还是“咚、嗒”两声，第二次近了些。再到那声低鼓，鼓和鞋跟几乎叠成了一声。",
+      "前面是转身的地方。若宁想转够一整圈，第三步落得比平时晚。等她踩下去，鼓已经响过。她有一瞬想站住，等下一声低鼓重新进，可那样一来，转身后要走的八拍就断了。她把耳朵留给鼓，脚继续走。",
+      "林澈听见她落下的那一步，稳住接下来的拍子。若宁在几步里一点点把晚掉的时间找回来。他们接过了一轮，第二轮的低鼓又和右脚叠在一起。",
+      "“再来一次，”若宁说，“这次别从头。就从转身前走四步。”",
+      "她把手机留在椅上录音。排完，两人凑过去听。转身后是分开的两声，鼓继续响，鞋跟慢慢贴回来，最后低鼓那一下几乎只剩一声。"
     ],
-    "overall": "Entrainment occurs when processes with existing cycles adjust their period or phase through continuing perceptible signals, establishing a stable timing relationship. Their actions need not match, and cycles can stand in a 2:1 relationship; disruption calls for further adjustment.",
-    "overallZh": "节律同步是已有周期的过程，通过持续可感知的信号调整周期或相位，形成稳定时间关系。动作不必相同，周期也可以是2:1等关系；受到扰动后，还需要继续协调。",
+    "overall": "The steps and drum can each feel steady and still drift apart together. Keeping going after the turn makes their recovery audible.",
+    "overallZh": "鼓和脚步可以各自顺畅，合起来却逐渐错开。转身以后继续走，能听见它们怎样重新对齐。",
     "explanationParagraphs": [
-      "Entrainment concerns coupling and adjustment between independent periodic processes under continuing signals. Here the right-foot accent forms a two-beat foot cycle, while the drum pattern runs in four-beat cycles, so two foot cycles correspond to one drum cycle.",
-      "Coordination can involve one-way or mutual adjustment without identical actions. One simultaneous landing or a cue is insufficient to identify entrainment; phone playback offers only a rough observation. Coordinated timing proves neither solidarity nor emotional agreement and does not guarantee stability on the next run."
+      "Two repeating rhythms can settle into a steady relationship when performers hear each other and adjust the timing of what comes next. Nora stresses her right foot every two beats and Eli’s drum pattern lasts four, so every other right step meets the low drum. One chance match tells you very little. Hearing them recover the pattern after the turn gives you a better sense of the coordination."
     ],
     "explanationParagraphsZh": [
-      "entrainment关注独立周期过程在持续信号下的耦合与校正。这里脚步每两拍形成一个右脚重踩周期，鼓型每四拍一轮，因此两个脚周期对应一个鼓周期。",
-      "同步可单向或相互调整，也不要求动作相同。一次齐落点或口令不足以判定同步；手机回放只是粗略观察。时间协调不能证明团结或情感一致，也不保证下一遍仍稳定。"
+      "两套反复的节律可以通过听见彼此、调整下一步的时间，逐渐维持稳定关系。右脚每两拍重踩一次，鼓型每四拍一轮，所以隔一次重踩遇上低鼓。一次碰巧齐落说明不了持续同步。转身打乱了配合，两人在不停下来的情况下重新对齐，更能让人听懂发生了什么。"
     ],
     "module": {
-      "intro": "To identify entrainment, look for independent cycles, continuing signals, gradual adjustment, and recovery after disruption.",
-      "diagramTitle": "How a Two-Beat Foot Cycle Forms a 2:1 Relationship with a Four-Beat Drum Cycle",
+      "intro": "The drummer and dancer both feel steady alone. Together the drum and heel drift apart, and they have to find each other again after a turn.",
+      "diagramTitle": "How the rhythms find each other again after the turn",
       "diagramSteps": [
-        "Begin with each performer’s existing cycle",
-        "Keep hearing the other performer’s periodic signal",
-        "Make small mutual adjustments to timing and speed",
-        "Establish two foot cycles for one drum cycle",
-        "Continue adjusting after a half-beat disturbance"
+        "Each rhythm has its own cycle",
+        "Listen to the two sounds drift apart",
+        "Make small adjustments to what you hear",
+        "Every other right step meets the low drum",
+        "Keep going and recover after the late landing"
       ],
       "diagramStepNotes": [
-        "A foot lands on every beat, the right foot accents every two beats, and the drum pattern runs in four-beat cycles.",
-        "The drum and heel sounds continue without stopping for a restart.",
-        "Ruoning shortens the interval between landings while Lin Che slightly slows his previously fast drum beat.",
-        "Right-foot accents fall near beats one and three, returning to beat one every other accent.",
-        "The third step of the turn takes an extra half beat, after which several cycles gradually move back toward the earlier relationship."
+        "Eli’s pattern lasts four beats and starts with a low hit. Nora steps on each beat and stresses her right foot every two.",
+        "Both parts are comfortable alone. When they play together, the gap between the low drum and the heel grows.",
+        "Nora brings her steps closer together and Eli eases the pace. The two sounds start to converge.",
+        "Two right-foot cycles fit into one drum cycle. Only every other stressed step meets the low hit.",
+        "Eli holds his pace after the turn, and Nora makes up the lost time across several steps. Hearing the sounds converge on the recording makes the recovery audible."
       ],
       "mapping": [
-        "Right-foot accent every two beats → one two-beat cycle.",
-        "Four-beat cajón pattern → one four-beat cycle.",
-        "Continuously audible drum and heel sounds → coupling signals.",
-        "Third step taking an extra half beat → visible source of phase disturbance.",
-        "Small adjustments while continuing to play → re-coordination after disturbance."
+        "Low drum and right heel → Repeated events whose timing can be compared.",
+        "Keep going after the turn → See whether the timing can recover after a disturbance."
       ],
-      "boundary": "Entrainment requires repeating cycles and continuously perceptible signals; one simultaneous action, a prearranged command, or a single gesture is not sufficient evidence. Synchronization may fail or last only briefly, and temporal coordination does not justify conclusions about group relationships, identity, or emotional agreement.",
-      "reflection": "If the right foot accents every two beats while the drum pattern runs every four, which consecutive landings would you watch to determine whether the 2:1 relationship emerged through gradual adjustment rather than a one-time cue?"
+      "boundary": "Look at several landings and what happens after a disturbance. Timing alone tells you little about how the performers feel about each other.",
+      "reflection": "Two rowers drift apart after a turn. What would you listen for over the next few strokes to hear whether they are converging?"
     },
     "moduleZh": {
-      "intro": "要判断节律同步，需要看到独立周期、持续信号、逐步校正和扰动后的恢复过程。",
-      "diagramTitle": "两拍脚周期怎样与四拍鼓周期形成2:1关系",
+      "intro": "两个人单练都稳，合起来鼓声和鞋跟却越隔越开。转身后，他们想在不停下来的情况下重新对齐。",
+      "diagramTitle": "转身打乱节律以后怎样接回来",
       "diagramSteps": [
-        "各自按原有周期开始",
-        "持续听见对方周期信号",
-        "双方小幅调整落点与速度",
-        "形成两个脚周期对一个鼓周期",
-        "半拍扰动后继续校正"
+        "两套节律各有自己的周期",
+        "合在一起听见逐渐错开",
+        "两人按听到的差距小幅调整",
+        "隔一次右脚与低鼓叠上",
+        "转身晚了一步，继续走再对齐"
       ],
       "diagramStepNotes": [
-        "脚每拍落一次，右脚每两拍重踩；鼓型四拍一轮。",
-        "鼓声和鞋跟声持续存在，没有停下来重启。",
-        "若宁缩短落脚间隔，林澈略放慢偏快的鼓拍。",
-        "右脚重踩落在鼓组第一、第三拍附近，隔一次再回第一拍。",
-        "转身第三步多占半拍，随后几轮逐渐重新接近。"
+        "鼓型四拍一轮，第一拍是低音。若宁一拍一步，每两拍右脚重踩一次。",
+        "单练都顺，合起来几轮后，低鼓和右脚间隔却越来越长。",
+        "若宁把步子收近，林澈把鼓稍稍放慢。两声渐渐靠在一起。",
+        "每一轮四拍的鼓型里有两次右脚重踩，只有第一拍的那次与低鼓相叠。",
+        "林澈先稳住鼓拍，若宁分几步追回时间。回放能听见转身后两声逐渐靠近。"
       ],
       "mapping": [
-        "右脚每两拍重踩 → 一个两拍周期。",
-        "cajón四拍一组 → 一个四拍周期。",
-        "持续可听的鼓声与鞋跟声 → 耦合信号。",
-        "第三步多占半拍 → 可见的相位扰动来源。",
-        "继续演奏中的小幅调整 → 扰动后的再协调。"
+        "低鼓和右脚声 → 可比较的重复落点。",
+        "转身之后继续走 → 看配合能否在受扰后恢复。"
       ],
-      "boundary": "entrainment需要重复周期和持续可感知的信号；一次齐动作、预编口令或单个手势不足以构成证据。同步可能失败或只短暂成立，也不能从时间协调推断群体关系、认同或情感一致。",
-      "reflection": "如果右脚每两拍重踩、鼓型每四拍一轮，你会观察哪些连续落点，才能判断2:1关系是逐步校正形成，而不是一次口令碰巧对上？"
+      "boundary": "持续同步要看不止一次落点以及被打乱后怎样变化。时间对齐也不足以判断表演者的关系或感情。",
+      "reflection": "两个人划船过弯之后错了拍，你会听哪几下判断他们正在重新靠拢？"
     },
     "references": [
       {
         "id": "clayton-2012",
         "citation": "Clayton, M. (2012). What is entrainment? Definition and applications in musical research. Empirical Musicology Review, 7(1–2), 49–56.",
-        "url": "https://durham-repository.worktribe.com/output/1494840/what-is-entrainment-definition-and-applications-in-musical-research",
+        "url": "https://durham-repository.worktribe.com/output/1494840/",
         "use": "Supports the definitional framework of interacting independent rhythmic processes, coupling, and musical coordination."
       },
       {
@@ -4751,7 +4761,7 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       {
         "id": "clayton-2012",
         "citation": "Clayton, M. (2012). What is entrainment? Definition and applications in musical research. Empirical Musicology Review, 7(1–2), 49–56.",
-        "url": "https://durham-repository.worktribe.com/output/1494840/what-is-entrainment-definition-and-applications-in-musical-research",
+        "url": "https://durham-repository.worktribe.com/output/1494840/",
         "use": "支持独立节律过程相互作用、耦合与音乐协调的定义框架。"
       },
       {
@@ -4773,10 +4783,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/arts-02-mixed-09-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "Lin Che and Ruoning are rehearsing a ninety-second duet. The drum pattern has four beats, with a low stroke on the first and a high stroke on the last. Ruoning alternates feet on every beat, accenting the right foot every two beats. Both perform comfortably alone, but together they drift. At first every other right-foot accent meets the drum’s first beat; after a few cycles it trails the low note. Eight ensemble beats follow the turn. Two strips of tape mark the floor positions, and they need to carry on without stopping.\n\nThey continue from their existing rhythms. The four-beat drum pattern and alternating feet keep going. Ruoning listens for the low note; Lin Che can hear the heel lagging behind. She shortens the interval between landings, stepping again with a little less waiting, while he slightly slows his fast drum beat. At first the drum and heel are two separate sounds. The gap then narrows until every other right-foot accent begins to overlap the low note.\n\nOnce the relationship stabilizes, Ruoning’s right-foot accents alternate near the first and third beats of the drum pattern. The right foot appears every two beats, while the drum pattern completes one cycle every four beats, so two foot cycles correspond to one drum cycle. Not every right-foot accent lands on the first beat; only every other right-foot accent meets the first beat of the next drum cycle.\n\nIn the turn section, Ruoning uses an extra half beat on her third step to complete the angle of the turn. After the fourth step lands, the next right-foot accent is therefore about half a beat late as well. Lin Che does not suddenly speed up to chase that one landing, and Ruoning does not stop to wait for a cue. They keep hearing each other’s periodic signals and make small adjustments over the next few cycles until the first beat and every other right-foot accent gradually come close again.\n\nThey prop the phone against a chair back and replay the passage around the turn. On screen, a heel lands; sometimes the low note follows closely, and sometimes the two sounds are almost heard as one. Ruoning drags the progress bar back to the third step while Lin Che taps out the following eight beats on his leg. They circle that passage on the rehearsal sheet, put the phone back, and resume four beats before the turn.\n\nOn the final run, the eight beats after the turn continue to the end. On beat eight, Ruoning’s left foot lands beside the tape, and Lin Che finishes the last high stroke. She replays those eight beats on the phone. Listening to the drum and heels, they add two pencil ticks to the rehearsal sheet. The small half-beat mark beside the third step has not been erased.",
-    "storyBodyZh": "林澈和若宁在排一个九十秒双人节目。鼓型四拍一组，第一拍是低音，最后一拍是高音；若宁每拍落一只脚，左右交替，右脚每两拍重踩一次。各自单练都顺，合起来却慢慢漂开：起初隔一次的右脚能碰上鼓组第一拍，几轮后就拖在低音后面。转身后还有八拍合奏，地上两条胶带标好了走位，两人得不停步接过去。\n\n两人继续从原来的节律往下排。四拍鼓型没有停，左右脚也还交替；若宁听着低音的位置，林澈能听见鞋跟拖在后面。她缩短两次落脚的间隔，少等一点就踏出下一步；他也稍放慢偏快的鼓拍。起先是“鼓、脚”分开的两声，接下来间隔越来越短，隔一次的右脚渐渐和低音叠在一起。\n\n稳定下来后，若宁的右脚重踩交替落在鼓组第一拍和第三拍附近：右脚每两拍出现一次，鼓型每四拍完成一轮，所以两个脚周期对应一个鼓周期。她的每一次右脚并不都落在第一拍；只有隔一次的右脚重踩重新遇到下一轮第一拍。\n\n转身段里，若宁第三步为了转够角度多占了半拍，第四步落地后，下一次右脚重踩也随之晚了约半拍。林澈没有追着那一下突然改速，若宁也没有停住等口令；两人继续听见彼此的周期信号，在后面几轮里各自做小幅调整，第一拍和隔一次的右脚重踩逐渐又接近。\n\n他们把手机架在椅背上，重放转身前后那一段。屏幕里鞋跟落下时，低音有时紧跟着响，有时几乎听成一声。若宁把进度条拖回第三步，林澈用手指在腿上数完接下来的八拍。两人把这一段圈在排练单上，又把手机放回原位，从转身前四拍重新接着练。\n\n最后一遍，转身后的八拍连着走完。第八拍若宁的左脚落在胶带旁，林澈收住最后一下高音。她在手机上重放这八拍，两人听着鼓声和鞋跟声，给排练单添了两道铅笔勾。第三步旁的小小半拍记号，还没有擦掉。",
-    "explanation": "Entrainment concerns coupling and adjustment between independent periodic processes under continuing signals. Here the right-foot accent forms a two-beat foot cycle, while the drum pattern runs in four-beat cycles, so two foot cycles correspond to one drum cycle.\n\nCoordination can involve one-way or mutual adjustment without identical actions. One simultaneous landing or a cue is insufficient to identify entrainment; phone playback offers only a rough observation. Coordinated timing proves neither solidarity nor emotional agreement and does not guarantee stability on the next run.",
-    "explanationZh": "entrainment关注独立周期过程在持续信号下的耦合与校正。这里脚步每两拍形成一个右脚重踩周期，鼓型每四拍一轮，因此两个脚周期对应一个鼓周期。\n\n同步可单向或相互调整，也不要求动作相同。一次齐落点或口令不足以判定同步；手机回放只是粗略观察。时间协调不能证明团结或情感一致，也不保证下一遍仍稳定。"
+    "storyBody": "The drum came first, then the heel. The sounds were close enough together, but Nora could still hear that she was late again.\n\n“Shall we go from before the turn?” asked Eli.\n\n“Keep going for a bit.”\n\nThey were rehearsing a ninety-second duet. Eli played a pattern four beats long, low on the first beat and high on the last. Nora took one step on each beat and put a little more weight on her right foot. When it went well, every other right step landed on that low drum. On their own they both felt they had the right speed. Together, after a few rounds, the low drum and the heel hit were getting farther apart.\n\nNora listened for the low drum and made the next few steps a little closer together. Eli could hear her heel coming in behind him too. He eased the pace a little on the next round. At first there were still two sounds, drum and heel. The next pair was closer. By the time the low drum came round again, the drum and the heel almost sounded like one hit.\n\nThe turn was coming. To get all the way round, Nora took a little longer to land the third step. When her foot came down, the beat had already gone by. For a moment she wanted to stop and wait for the next low note. That would break the eight beats they had to dance through after the turn. She kept an ear on the drum and kept moving.\n\nEli heard that late step and held the next few beats steady. Nora made up a little time across several steps. They went through one round. The next time around, the low drum and the right heel landed together again.\n\n“Once more,” Nora said. “Four steps in before the turn. We don’t need the whole thing.”\n\nShe left her phone recording on a chair. Afterwards they leaned in to listen. Two sounds came through after the turn. The drum kept going and the heels drew closer. By the last low drum, there was almost just one sound.",
+    "storyBodyZh": "先是鼓响，再是鞋跟。两声隔得不远，若宁却听得出来，自己又落在后面了。\n\n“从转身前接？”林澈问。\n\n“先别停。”\n\n他们排的是个九十秒的双人节目。林澈四拍敲一轮，第一下低，最后一下高。若宁一拍走一步，每次右脚下去会多踩一点力。顺的时候，她隔一次右脚就能和那声低鼓碰在一起。分开练，两个人都觉得自己的速度正好。合起来走了几轮，低鼓和鞋跟却越隔越开。\n\n若宁听着低鼓，把接下来的两步收紧一点。林澈也听见了落在后头的鞋跟。下一轮，他让鼓点略松一点。头一次还是“咚、嗒”两声，第二次近了些。再到那声低鼓，鼓和鞋跟几乎叠成了一声。\n\n前面是转身的地方。若宁想转够一整圈，第三步落得比平时晚。等她踩下去，鼓已经响过。她有一瞬想站住，等下一声低鼓重新进，可那样一来，转身后要走的八拍就断了。她把耳朵留给鼓，脚继续走。\n\n林澈听见她落下的那一步，稳住接下来的拍子。若宁在几步里一点点把晚掉的时间找回来。他们接过了一轮，第二轮的低鼓又和右脚叠在一起。\n\n“再来一次，”若宁说，“这次别从头。就从转身前走四步。”\n\n她把手机留在椅上录音。排完，两人凑过去听。转身后是分开的两声，鼓继续响，鞋跟慢慢贴回来，最后低鼓那一下几乎只剩一声。",
+    "explanation": "Two repeating rhythms can settle into a steady relationship when performers hear each other and adjust the timing of what comes next. Nora stresses her right foot every two beats and Eli’s drum pattern lasts four, so every other right step meets the low drum. One chance match tells you very little. Hearing them recover the pattern after the turn gives you a better sense of the coordination.",
+    "explanationZh": "两套反复的节律可以通过听见彼此、调整下一步的时间，逐渐维持稳定关系。右脚每两拍重踩一次，鼓型每四拍一轮，所以隔一次重踩遇上低鼓。一次碰巧齐落说明不了持续同步。转身打乱了配合，两人在不停下来的情况下重新对齐，更能让人听懂发生了什么。"
   },
   {
     "id": "0215-tension-and-resolution",
@@ -4787,91 +4797,95 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "音乐与表演艺术",
     "title": "The Eighth Beat Does Not Land",
     "titleZh": "第八拍没有落下",
-    "summary": "Before the open preview, An Yu has just changed the fourth crossing of a duet into a suspension that carries past the eighth beat, while the old music still places the same woodblock note where it landed in the first three crossings. Thinning the electronic roll does not remove the premature sense of closure; removing the fourth woodblock entirely removes the familiar completion point. Lu Sen therefore keeps the first three references and delays only the fourth hit until the wrist catch actually happens.",
-    "summaryZh": "开放预演前，安愉刚把双人段落第四次穿越改成跨过第八拍的悬停，旧配乐却仍在前三次相同的位置落下木块声。删滚奏没有解决提前收束，彻底拿掉木块又失去熟悉关系的完成点；最后陆森保留前三次参照，只把第四次那一声延到真实接腕。",
+    "summary": "The woodblock sounds on beat eight with a foot still in the air. Sam tries leaving out the strike and then simply moving it to a new count.",
+    "summaryZh": "木块在第八拍响了，脚却还在半空。陆森试过删掉那一声，也试过只换一个拍子。",
     "storyParagraphs": [
-      "An open preview began at eight, leaving choreographer An Yu and percussionist Lu Sen one afternoon to repair a duet. Two dancers crossed three lighting zones four times. The first three crossings ended with a footfall on beat eight. That morning An Yu had changed the fourth: one dancer lifted a foot before beat eight, suspended beyond the old landing, and waited for the other to catch the wrist before settling. The music still followed the old version, thickening with percussion and electronic noise. It sounded full, yet the fourth crossing closed too soon.",
-      "They ran it. In the first three crossings, Lu Sen's dry woodblock note met the eighth-beat footfall. After several days, the dancers also used it to confirm each crossing's end. On the fourth, the foot no longer landed at beat eight, but the note still did. An Yu first thinned the following electronic roll. The texture lightened, yet the old note still recalled the earlier landings just as the suspension began.",
-      "Next they removed the woodblock from the fourth crossing, leaving low frequency and footsteps. The dancer now suspended beyond beat eight and the partner arrived, but after the wrist catch the sound that ended the first three crossings never returned; when both settled, the phrase still hung. From stage left Lu Sen could see their upper bodies and the catch. An Yu asked him to keep the instrument and carry its note toward the contact.",
-      "The next run kept the first three eighth-beat landings and notes. On the fourth, beat eight passed in silence. Lu Sen first struck on his own count of ten, while the hands were still apart. They tried again. This time he watched from stage left and struck when the partner's hand closed around the wrist. The note was no louder, and the low-frequency layer merely stopped rising before contact. Only then did both dancers settle their weight.",
-      "At the 7:30 technical run, the dancers were half a step slower and caught wrists later than the written mark. Lu Sen kept the first three eighth-beat notes and placed the fourth on the visible catch. The lighting operator could not see that fine contact from the control position and already used the woodblock as the cue for the next light, so the light still followed the sound. An Yu changed one cue-sheet line from ‘woodblock on beat 10’ to ‘woodblock on wrist catch.’",
-      "The preview began at eight. In the first three crossings, the dry woodblock note met the eighth-beat footfall. On the fourth, beat eight passed in silence; the lifted foot stayed suspended. The other dancer approached and closed a hand around the wrist. Only then did Lu Sen's mallet strike the woodblock. Both dancers settled their weight, and the next light came on. Lu Sen moved the mallet back to the instrument's edge and waited for the next section."
+      "On beat eight the woodblock sounded. Up onstage, the dancer’s foot was still in the air.",
+      "“You’re early,” Annie called from the front row.",
+      "Sam tapped the tip of his shoe with his mallet. “That’s where it went the first three times.”",
+      "“Exactly. I heard it and thought she was down already.”",
+      "They were opening the doors at eight for a public preview. In this part of the dance, the pair crossed the same strip of light four times. On the first three crossings, a foot came down on beat eight and the woodblock answered with a dry crack. On the fourth, the dancer’s foot passed its usual landing spot. She waited for her partner to catch her wrist before they both lowered their weight. Sam’s score was still from yesterday, with all four woodblock strikes on beat eight.",
+      "First they stripped out the busy roll underneath the drums. When the fourth crossing came round, Sam hit the woodblock and Annie still felt herself relax in her seat. Up onstage the two hands were nowhere near each other yet.",
+      "“Again. Leave it out this time.”",
+      "Beat eight went by empty. The partner reached out, their hands met and both dancers sank. Annie stayed quite still. She was waiting for the sound she’d heard the first three times.",
+      "Sam stood up in the wings to check his view. He could see both hands. On the next pass he counted to ten and struck. The partner’s hand hadn’t quite reached the wrist. They went again. This time Sam looked up from the score. When hand met wrist, he hit the same block. It was about as loud as the first three strikes. Annie felt her shoulders drop.",
+      "At the lighting run at seven thirty, the dancers took a little longer. Sam waited for the catch. The lighting operator heard the woodblock and brought up the next light. Annie crossed out “beat ten” on the cue sheet.",
+      "At eight the front row was full. Three times a foot came down and the woodblock sounded. The fourth time, beat eight passed with the foot still in the air. Someone in front of Annie had been tapping a shoe to the beat. It stopped for a moment.",
+      "The partner reached out and caught the wrist. The woodblock sounded. The two dancers sank together and the shoe tapped the floor again."
     ],
     "storyParagraphsZh": [
-      "晚上八点有一场小规模开放预演，编舞安愉和现场打击乐手陆森只剩一个下午修双人段落。两名舞者要连续四次穿过三块灯区；前三次都在八拍末落脚，第四次是安愉上午刚改过的动作——舞者在第八拍前抬脚，跨过原来的落点悬住，等另一人从侧面接住手腕后再把重心放下。音乐还沿用旧版，从第三次开始不断加厚鼓点和电子噪声。排练录像听起来很满，第四次却像刚悬住就被提前收住。",
-      "他们先从头跑。前三次穿过灯区时，陆森都在第八拍末敲一下干燥的木块，正好跟脚落地；排了几天后，舞者也习惯用这一下确认每次穿越结束。到了第四次，舞者的脚已经不再在第八拍落下，木块却仍照旧出现。安愉先让陆森把后面铺满的电子滚奏删掉一层，再走一次；声音变薄了，可第八拍那一下木块仍在悬停刚开始时把前面三次熟悉的“落下”带了回来。",
-      "下一遍，他们把第四次木块完全拿掉，只保留低频和脚步。舞者终于能跨过第八拍继续悬着，搭档也走到了身边；可手腕接住以后，前面三次都会回来的那一下再也没有出现，两个身体把重心放下时，乐句像还挂在半空。陆森侧台的位置能清楚看到两人的上身和接腕，安愉便让他保留那件木块，不再把它当固定第八拍，只试着往接触方向带。",
-      "下一遍，前三次仍按原来的八拍落脚和木块声走。第四次第八拍没有木块；舞者悬住，搭档靠近。陆森先试着在自己数到第十拍时敲，声音出来时两只手还差一点。再走一次，他不再守那个数字，而是看着侧台视线里手掌真正扣上手腕时落下同一声木块；它没有更响，低频也只在相接前停止上升。两名舞者随后才一起把重心放下。",
-      "七点半技术连排时，两名舞者比下午慢了半步，实际接腕比纸面原记号更晚。陆森保留前三轮的八拍木块不动，第四轮仍沿着能看清的接腕动作落下那一声。灯光师所在控台看不清侧台手腕细节，本来就借木块声作为下一盏灯的现场提示；这次他仍按声音切灯。安愉只把提示单里的“第10拍木块”改成“接腕时木块”。",
-      "八点开放预演开始。前三次穿过三块灯区，木块的干响都跟着第八拍落脚。第四次，第八拍过去，没有那一声；抬起的脚仍停在半空。侧面的舞者靠近，手掌扣上手腕，陆森的槌头这才落到木块上。两个人一起沉下重心，下一盏灯亮起。陆森把槌子移回木块边缘，等下一段。"
+      "第八拍，木块响了。台上的脚还悬着。",
+      "“你敲早了。”安愉从第一排叫道。",
+      "陆森拿槌子敲了敲自己的鞋尖。“前面三遍都是这时候。”",
+      "“所以我听见那一下，还以为她已经落地了。”",
+      "晚上八点就要开门让人进来看预演。这段舞里，两个人要穿过同一条灯带四次。前三次，每到第八拍，脚落地，木块给一声干响。第四次，舞者的脚要越过原来的落点，等搭档接到手腕，两个人才一起把重心放下。陆森的谱还停在昨天，第四声木块也写在第八拍上。",
+      "他们先把鼓声底下那层密密的滚奏撤掉。舞又跳到第四次，木块一响，安愉还是在座位上松了口气。台上的两只手离得还有一截。",
+      "“再走。这次你先别敲。”",
+      "第八拍空过去。搭档伸手，两人接上了，也一同落了下来。安愉却坐着没动。她还在等前面三次都有的那一声。",
+      "陆森从侧台站起来试了试视线。他看得见两只手。下一遍他先数到第十拍，槌子落下时，两人的手还差一点。再来，他把眼睛从谱上移开。两人真正接到时，他敲了同一块木头。跟前三下差不多响。安愉的肩膀这才松了下来。",
+      "七点半连灯一起走，舞者比先前慢了半步。陆森等到了接腕才敲，灯光师听见那一下，再亮起下一盏灯。安愉把提示单上的“第十拍”划掉。",
+      "八点，第一排坐满了。前三次，脚一落，木块就响。第四次，第八拍过去了，抬起的脚还在半空。安愉听见前面有人跟着节拍点地的鞋尖停了一下。",
+      "搭档伸手，接住手腕。那一声木块响了，两个人一起落下去。鞋尖在地上又点了一下。"
     ],
     "conceptName": "Tension and resolution",
     "conceptNameZh": "张力与解决",
     "explanationParagraphs": [
-      "Tension in music and performance often arises when an established pattern, tendency, or expectation is delayed, redirected, interrupted, or reinterpreted; resolution occurs when that expectation is completed, redirected, or given a new point of reference. Meyer and Huron both emphasize that expectation depends on learned patterns and context rather than emerging automatically from simply becoming louder, faster, or denser.",
-      "Resolution also does not have to mean a traditional Western tonic chord, nor does it have to mean complete calm. A rhythmic arrival, completion of a movement, return of a timbre, or structural closure can all serve a resolving function within a particular style and context. Lerdahl and Jackendoff’s analysis of tonal musical structure has been historically influential, but their model is primarily based on Western tonal music and should not be treated as a universal rule for all musical cultures."
+      "The first three landings give the audience a reason to expect the woodblock on the fourth. An early strike made Annie feel the action was already over. Leaving it out altogether kept her waiting. Waiting until the catch gives the same sound a new place to land. The effect comes from the pattern this particular dance set up. In a different piece, the same sound could do something else."
     ],
     "explanationParagraphsZh": [
-      "音乐与表演中的张力常来自已经建立的模式、倾向或期待被延迟、偏转、阻断或重新解释；解决则是这些期待得到完成、转向或形成新的参照。Meyer 与 Huron 都强调，期待需要来自学习到的模式与上下文，而不是单靠“更响、更快、更密”自动产生。",
-      "解决也不必等于传统西方调性里的主和弦，更不必意味着彻底平静。节奏落点、动作完成、音色回归、结构闭合等都可能在具体风格和场景中承担解决作用。Lerdahl 与 Jackendoff 对调性音乐结构的分析具有重要历史影响，但其模型主要以西方调性音乐为对象，不应被当作所有音乐文化的普遍规则。"
+      "前三次把脚落地和木块声连在一起，观众就有理由等第四次。早响让安愉以为动作已经结束。整声删掉，她又一直在等。等接腕再敲，同一种声音给了观众一个新的落点。这样的效果来自这段舞先建立的规律。换一段舞、换一种听法，同一声未必有同样的作用。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overallZh": "第四次悬停是新改动作，旧木块声却仍在前三次相同的第八拍收束。删掉滚奏不够，完全删掉木块又失去前面反复建立的完成点。保留前三次参照、只延后第四次同一声音，才让“还没落下”的方向和接腕后的完成同时成立；灯光只是沿用这个可听节点。",
-    "overall": "The fourth suspension is a newly changed movement, while the old woodblock still closes on the same eighth beat used in the first three crossings. Thinning the electronic texture does not solve the mismatch, and removing the woodblock entirely removes the familiar point of completion. Keeping the first three references and delaying only the fourth return allows the sense of “not yet landed” and the eventual wrist catch to work together; the lighting simply reuses that audible cue.",
+    "overallZh": "前三次那一下让人等第四次。把同一个声音留到接腕时，观众会在新的地方听见段落的结束。",
+    "overall": "The first three strikes teach you when to expect the fourth. Move that same sound to the catch, and the phrase comes to rest in a new place.",
     "moduleZh": {
-      "intro": "故事的核心不是修灯光cue，而是一个已经形成的声音—动作模式与新改悬停发生错位。前三次第八拍都有落脚和同一木块声；第四次动作改为跨过第八拍继续悬住，旧木块却仍提前带回“落下”的参照。删滚奏不能改变这个关系，完全删掉木块又让熟悉模式失去完成点，于是陆森保留参照，只改写第四次的回归时刻。",
-      "diagramTitle": "张力与解决如何由参照、延迟和回归形成",
+      "intro": "木块在第八拍响了，脚却还在半空。陆森试过删掉那一声，也试过只换一个拍子。",
+      "diagramTitle": "第八拍留空以后，声音怎样等到动作",
       "diagramSteps": [
-        "前三次重复建立可听见的声音—动作参照",
-        "第四次新动作跨过原落点，使旧声音与动作发生错位",
-        "降低响度或删伴奏不能改变参照本身",
-        "完全拿掉预期声音虽解除提前收束，却失去完成点",
-        "保留前三次模式，并让第四次同一声音在接腕时回归"
+        "前三次建立同样的落点",
+        "第四次悬住，旧声音却照常来",
+        "拿掉滚奏也没改变木块的时机",
+        "整声拿掉，熟悉的落点迟迟不来",
+        "让同一声落在接腕的时刻"
       ],
       "diagramStepNotes": [
-        "前三次穿越都以第八拍落脚和同一木块声结束，舞者、乐手和之后的听者都有机会从重复中形成具体参照。",
-        "第四次悬停是当天新调整的动作，因此问题不是乐手随机错拍，而是旧配乐落点继续沿用后与新动作关系失配。",
-        "删掉电子滚奏后木块仍在第八拍出现，说明“声音太满”不是唯一问题；持续更弱或更响本身都不能代替模式关系。",
-        "完全拿掉第四次木块让悬停不再被截断，却也让前三次反复出现的声音没有回归，动作完成后缺少与既有模式相连的落点。",
-        "技术连排里接腕时间变晚，陆森仍能从侧台清楚看到接触并跟随真实动作；灯光借用该可听cue，但音乐关系在灯光进入之前已经成立。"
+        "第八拍脚落地，木块跟着响，熟悉的声音开始让人期待动作完成。",
+        "木块还是在第八拍响，安愉听着以为舞者已经落地。",
+        "伴奏变薄，木块一响还是早早收住了那段动作。",
+        "舞者能越过第八拍悬住。两人接上以后，安愉还在等那一声。",
+        "陆森抬头看两只手，等接上才敲。连排实际慢了半步，他也能跟着动作走。"
       ],
       "mapping": [
-        "前三次第八拍落脚都伴随同一木块声 → 重复建立可听见的参照与完成点。",
-        "第四次动作改为跨过第八拍悬停、木块仍原位出现 → 新动作与旧参照错位，提前带回完成感。",
-        "删滚奏后问题仍在 → 张力不等于简单增加或减少响度与密度。",
-        "完全删掉第四次木块 → 提前收束消失，但预期声音没有回归，原有模式缺少新的完成位置。",
-        "同一木块改到真实接腕时出现 → 期待被延迟后在新动作节点完成；灯光可沿用该cue，但不是机制成立的唯一证据。"
+        "前三次的木块声 → 建立何时落地的期待。",
+        "第四次手腕接住才敲 → 把熟悉的声音接到新的完成点。"
       ],
-      "boundary": "张力与解决不等于“越响、越快、越悬越紧张”，也不要求传统西方和声终止式。它依赖听者在具体作品、风格和表演中能够形成某种参照、方向和期待。不同文化和个人经验会产生不同期待；本故事只用这一当代舞蹈里的八拍穿越、木块音色和接腕关系说明机制，不能把固定八拍、木块声、接腕或西方调性解决方式当成普遍公式。",
-      "reflection": "如果故事只是把一个技术cue从第八拍挪到接腕，为什么前三次仍必须保留同一个木块落点，第四次完全删掉那一声又会留下另一个问题？"
+      "boundary": "这一声的作用来自前三次建立的期待，以及第四次观众看见什么。另一个节奏、视角或文化里的听众可能在等其他线索。",
+      "reflection": "一出戏里计时器已经响过三次，最后一次延后的声音想跟哪个看得见的动作接在一起？"
     },
     "module": {
-      "intro": "The core problem is not the lighting cue. It is a mismatch between an already established sound–movement pattern and a newly changed suspension. In the first three crossings, the eighth beat carries both a foot landing and the same woodblock note. In the fourth, the movement now continues beyond the eighth beat, but the old woodblock still brings back the familiar point of completion too early. Thinning the electronic roll does not alter that relationship, while removing the woodblock entirely removes the familiar completion point. Lu Sen therefore keeps the reference in the first three crossings and rewrites only the return point in the fourth.",
-      "diagramTitle": "How tension and resolution emerge through reference, delay, and return",
+      "intro": "The woodblock sounds on beat eight with a foot still in the air. Sam tries leaving out the strike and then simply moving it to a new count.",
+      "diagramTitle": "How the sound finds the action after an empty eighth beat",
       "diagramSteps": [
-        "The first three repetitions establish an audible sound–movement reference",
-        "A new fourth movement passes beyond the old landing point, putting the old sound out of alignment",
-        "Reducing volume or density does not change the underlying reference",
-        "Removing the expected sound entirely removes the premature closure but also removes the completion point",
-        "The first three repetitions remain stable while the same sound returns at the wrist catch in the fourth"
+        "The first three crossings establish a landing",
+        "The fourth movement hangs, while the old cue arrives on time",
+        "Removing the roll leaves the timing in place",
+        "Leave out the whole strike and the familiar landing never comes",
+        "Let the same strike land when the wrist is caught"
       ],
       "diagramStepNotes": [
-        "The first three crossings all end with an eighth-beat foot landing and the same woodblock note, giving dancers, musicians, and later listeners repeated exposure to a concrete reference.",
-        "The fourth suspension was changed that morning, so the problem is not a random missed cue: the old musical landing continues after the movement relationship has changed.",
-        "Thinning the electronic roll leaves the eighth-beat woodblock in place, showing that simply making the texture less dense does not change the expectation created by the repeated landing sound.",
-        "Removing the fourth woodblock lets the suspension continue but leaves the sound established in the first three crossings without a return, so the completed movement lacks a new point of connection to the existing pattern.",
-        "At the technical run, the wrist catch happens later, yet Lu Sen can still see the contact clearly from stage left and place the hit on the actual event. The lighting uses the audible cue, but the musical pattern is already complete before the light changes."
+        "On beat eight the foot comes down and the woodblock sounds. The sound starts to signal the end of each crossing.",
+        "Annie hears the woodblock on beat eight and thinks the dancer has already landed.",
+        "The texture is lighter, but the woodblock still makes the movement feel finished too soon.",
+        "The dancer can stay suspended past beat eight. Even after the catch, Annie is still waiting for that sound.",
+        "Sam watches the hands and strikes when they meet. Even when the dancers take longer in the lighting run, he can follow the action."
       ],
       "mapping": [
-        "The first three eighth-beat foot landings all carry the same woodblock note → repetition establishes an audible reference and completion point.",
-        "The fourth movement now suspends beyond beat eight while the woodblock remains in its old position → the new movement conflicts with the old reference and produces premature closure.",
-        "Thinning the electronic roll does not solve the problem → tension is not simply a matter of increasing or decreasing loudness and density.",
-        "Removing the fourth woodblock entirely → the premature closure disappears, but the expected sound never returns, leaving the established pattern without a new completion point.",
-        "The same woodblock returns at the actual wrist catch → the expectation is delayed and then completed at a new movement point; the lighting may reuse the cue, but it is not the sole evidence that the mechanism works."
+        "Woodblock on the first three landings → Establishes when the audience expects a phrase to end.",
+        "Hold the fourth strike for the catch → Brings the familiar sound back at a new point of resolution."
       ],
-      "boundary": "Tension and resolution do not mean that “louder, faster, or more suspended automatically means more tension,” and they do not require a traditional Western harmonic cadence. They depend on listeners being able to form some reference, direction, and expectation within a particular work, style, and performance. Different cultural and individual experience can produce different expectations. This story uses one contemporary dance relationship among an eight-beat crossing, a woodblock timbre, and a wrist catch; it does not make fixed eight-beat phrasing, woodblock sound, wrist contact, or Western tonal resolution into universal rules.",
-      "reflection": "If this were only a technical cue moved from beat eight to the wrist catch, why would the first three woodblock landings still need to remain unchanged, and why would removing the fourth hit entirely create a different problem?"
+      "boundary": "The strike works because of the expectation set by the first three crossings and what viewers see on the fourth. Other rhythms, sightlines and audiences can carry different cues.",
+      "reflection": "A timer has already sounded three times in a play. What visible action might give the delayed final ring a place to land?"
     },
     "referencesZh": [
       {
@@ -4920,10 +4934,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "An open preview began at eight, leaving choreographer An Yu and percussionist Lu Sen one afternoon to repair a duet. Two dancers crossed three lighting zones four times. The first three crossings ended with a footfall on beat eight. That morning An Yu had changed the fourth: one dancer lifted a foot before beat eight, suspended beyond the old landing, and waited for the other to catch the wrist before settling. The music still followed the old version, thickening with percussion and electronic noise. It sounded full, yet the fourth crossing closed too soon.\n\nThey ran it. In the first three crossings, Lu Sen's dry woodblock note met the eighth-beat footfall. After several days, the dancers also used it to confirm each crossing's end. On the fourth, the foot no longer landed at beat eight, but the note still did. An Yu first thinned the following electronic roll. The texture lightened, yet the old note still recalled the earlier landings just as the suspension began.\n\nNext they removed the woodblock from the fourth crossing, leaving low frequency and footsteps. The dancer now suspended beyond beat eight and the partner arrived, but after the wrist catch the sound that ended the first three crossings never returned; when both settled, the phrase still hung. From stage left Lu Sen could see their upper bodies and the catch. An Yu asked him to keep the instrument and carry its note toward the contact.\n\nThe next run kept the first three eighth-beat landings and notes. On the fourth, beat eight passed in silence. Lu Sen first struck on his own count of ten, while the hands were still apart. They tried again. This time he watched from stage left and struck when the partner's hand closed around the wrist. The note was no louder, and the low-frequency layer merely stopped rising before contact. Only then did both dancers settle their weight.\n\nAt the 7:30 technical run, the dancers were half a step slower and caught wrists later than the written mark. Lu Sen kept the first three eighth-beat notes and placed the fourth on the visible catch. The lighting operator could not see that fine contact from the control position and already used the woodblock as the cue for the next light, so the light still followed the sound. An Yu changed one cue-sheet line from ‘woodblock on beat 10’ to ‘woodblock on wrist catch.’\n\nThe preview began at eight. In the first three crossings, the dry woodblock note met the eighth-beat footfall. On the fourth, beat eight passed in silence; the lifted foot stayed suspended. The other dancer approached and closed a hand around the wrist. Only then did Lu Sen's mallet strike the woodblock. Both dancers settled their weight, and the next light came on. Lu Sen moved the mallet back to the instrument's edge and waited for the next section.",
-    "storyBodyZh": "晚上八点有一场小规模开放预演，编舞安愉和现场打击乐手陆森只剩一个下午修双人段落。两名舞者要连续四次穿过三块灯区；前三次都在八拍末落脚，第四次是安愉上午刚改过的动作——舞者在第八拍前抬脚，跨过原来的落点悬住，等另一人从侧面接住手腕后再把重心放下。音乐还沿用旧版，从第三次开始不断加厚鼓点和电子噪声。排练录像听起来很满，第四次却像刚悬住就被提前收住。\n\n他们先从头跑。前三次穿过灯区时，陆森都在第八拍末敲一下干燥的木块，正好跟脚落地；排了几天后，舞者也习惯用这一下确认每次穿越结束。到了第四次，舞者的脚已经不再在第八拍落下，木块却仍照旧出现。安愉先让陆森把后面铺满的电子滚奏删掉一层，再走一次；声音变薄了，可第八拍那一下木块仍在悬停刚开始时把前面三次熟悉的“落下”带了回来。\n\n下一遍，他们把第四次木块完全拿掉，只保留低频和脚步。舞者终于能跨过第八拍继续悬着，搭档也走到了身边；可手腕接住以后，前面三次都会回来的那一下再也没有出现，两个身体把重心放下时，乐句像还挂在半空。陆森侧台的位置能清楚看到两人的上身和接腕，安愉便让他保留那件木块，不再把它当固定第八拍，只试着往接触方向带。\n\n下一遍，前三次仍按原来的八拍落脚和木块声走。第四次第八拍没有木块；舞者悬住，搭档靠近。陆森先试着在自己数到第十拍时敲，声音出来时两只手还差一点。再走一次，他不再守那个数字，而是看着侧台视线里手掌真正扣上手腕时落下同一声木块；它没有更响，低频也只在相接前停止上升。两名舞者随后才一起把重心放下。\n\n七点半技术连排时，两名舞者比下午慢了半步，实际接腕比纸面原记号更晚。陆森保留前三轮的八拍木块不动，第四轮仍沿着能看清的接腕动作落下那一声。灯光师所在控台看不清侧台手腕细节，本来就借木块声作为下一盏灯的现场提示；这次他仍按声音切灯。安愉只把提示单里的“第10拍木块”改成“接腕时木块”。\n\n八点开放预演开始。前三次穿过三块灯区，木块的干响都跟着第八拍落脚。第四次，第八拍过去，没有那一声；抬起的脚仍停在半空。侧面的舞者靠近，手掌扣上手腕，陆森的槌头这才落到木块上。两个人一起沉下重心，下一盏灯亮起。陆森把槌子移回木块边缘，等下一段。",
-    "explanation": "Tension in music and performance often arises when an established pattern, tendency, or expectation is delayed, redirected, interrupted, or reinterpreted; resolution occurs when that expectation is completed, redirected, or given a new point of reference. Meyer and Huron both emphasize that expectation depends on learned patterns and context rather than emerging automatically from simply becoming louder, faster, or denser.\n\nResolution also does not have to mean a traditional Western tonic chord, nor does it have to mean complete calm. A rhythmic arrival, completion of a movement, return of a timbre, or structural closure can all serve a resolving function within a particular style and context. Lerdahl and Jackendoff’s analysis of tonal musical structure has been historically influential, but their model is primarily based on Western tonal music and should not be treated as a universal rule for all musical cultures.",
-    "explanationZh": "音乐与表演中的张力常来自已经建立的模式、倾向或期待被延迟、偏转、阻断或重新解释；解决则是这些期待得到完成、转向或形成新的参照。Meyer 与 Huron 都强调，期待需要来自学习到的模式与上下文，而不是单靠“更响、更快、更密”自动产生。\n\n解决也不必等于传统西方调性里的主和弦，更不必意味着彻底平静。节奏落点、动作完成、音色回归、结构闭合等都可能在具体风格和场景中承担解决作用。Lerdahl 与 Jackendoff 对调性音乐结构的分析具有重要历史影响，但其模型主要以西方调性音乐为对象，不应被当作所有音乐文化的普遍规则。"
+    "storyBody": "On beat eight the woodblock sounded. Up onstage, the dancer’s foot was still in the air.\n\n“You’re early,” Annie called from the front row.\n\nSam tapped the tip of his shoe with his mallet. “That’s where it went the first three times.”\n\n“Exactly. I heard it and thought she was down already.”\n\nThey were opening the doors at eight for a public preview. In this part of the dance, the pair crossed the same strip of light four times. On the first three crossings, a foot came down on beat eight and the woodblock answered with a dry crack. On the fourth, the dancer’s foot passed its usual landing spot. She waited for her partner to catch her wrist before they both lowered their weight. Sam’s score was still from yesterday, with all four woodblock strikes on beat eight.\n\nFirst they stripped out the busy roll underneath the drums. When the fourth crossing came round, Sam hit the woodblock and Annie still felt herself relax in her seat. Up onstage the two hands were nowhere near each other yet.\n\n“Again. Leave it out this time.”\n\nBeat eight went by empty. The partner reached out, their hands met and both dancers sank. Annie stayed quite still. She was waiting for the sound she’d heard the first three times.\n\nSam stood up in the wings to check his view. He could see both hands. On the next pass he counted to ten and struck. The partner’s hand hadn’t quite reached the wrist. They went again. This time Sam looked up from the score. When hand met wrist, he hit the same block. It was about as loud as the first three strikes. Annie felt her shoulders drop.\n\nAt the lighting run at seven thirty, the dancers took a little longer. Sam waited for the catch. The lighting operator heard the woodblock and brought up the next light. Annie crossed out “beat ten” on the cue sheet.\n\nAt eight the front row was full. Three times a foot came down and the woodblock sounded. The fourth time, beat eight passed with the foot still in the air. Someone in front of Annie had been tapping a shoe to the beat. It stopped for a moment.\n\nThe partner reached out and caught the wrist. The woodblock sounded. The two dancers sank together and the shoe tapped the floor again.",
+    "storyBodyZh": "第八拍，木块响了。台上的脚还悬着。\n\n“你敲早了。”安愉从第一排叫道。\n\n陆森拿槌子敲了敲自己的鞋尖。“前面三遍都是这时候。”\n\n“所以我听见那一下，还以为她已经落地了。”\n\n晚上八点就要开门让人进来看预演。这段舞里，两个人要穿过同一条灯带四次。前三次，每到第八拍，脚落地，木块给一声干响。第四次，舞者的脚要越过原来的落点，等搭档接到手腕，两个人才一起把重心放下。陆森的谱还停在昨天，第四声木块也写在第八拍上。\n\n他们先把鼓声底下那层密密的滚奏撤掉。舞又跳到第四次，木块一响，安愉还是在座位上松了口气。台上的两只手离得还有一截。\n\n“再走。这次你先别敲。”\n\n第八拍空过去。搭档伸手，两人接上了，也一同落了下来。安愉却坐着没动。她还在等前面三次都有的那一声。\n\n陆森从侧台站起来试了试视线。他看得见两只手。下一遍他先数到第十拍，槌子落下时，两人的手还差一点。再来，他把眼睛从谱上移开。两人真正接到时，他敲了同一块木头。跟前三下差不多响。安愉的肩膀这才松了下来。\n\n七点半连灯一起走，舞者比先前慢了半步。陆森等到了接腕才敲，灯光师听见那一下，再亮起下一盏灯。安愉把提示单上的“第十拍”划掉。\n\n八点，第一排坐满了。前三次，脚一落，木块就响。第四次，第八拍过去了，抬起的脚还在半空。安愉听见前面有人跟着节拍点地的鞋尖停了一下。\n\n搭档伸手，接住手腕。那一声木块响了，两个人一起落下去。鞋尖在地上又点了一下。",
+    "explanation": "The first three landings give the audience a reason to expect the woodblock on the fourth. An early strike made Annie feel the action was already over. Leaving it out altogether kept her waiting. Waiting until the catch gives the same sound a new place to land. The effect comes from the pattern this particular dance set up. In a different piece, the same sound could do something else.",
+    "explanationZh": "前三次把脚落地和木块声连在一起，观众就有理由等第四次。早响让安愉以为动作已经结束。整声删掉，她又一直在等。等接腕再敲，同一种声音给了观众一个新的落点。这样的效果来自这段舞先建立的规律。换一段舞、换一种听法，同一声未必有同样的作用。"
   },
   {
     "id": "0215-ensemble-coordination",
