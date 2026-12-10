@@ -17484,35 +17484,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0711",
     "fieldTitle": "Chemical engineering and processes",
     "fieldTitleZh": "化学工程与工艺",
-    "title": "The Tanker Waits for a Release Stamp",
-    "titleZh": "罐车等着一枚放行章",
-    "summary": "After the cleaning-agent trial, 550 kg of liquid has crossed the process boundary into a tanker that is still awaiting release, while 30 kg of wet filter cake left the boundary after being weighed at 11:50. Han Ning places the 600 kg input from 8:00–12:00 and the system inventory change from 200 to 220 kg on the same wet-mass basis, giving 600 − 580 = 20 kg, exactly matching the 20 kg inventory increase. The product still awaits an independent quality test.",
-    "summaryZh": "清洗剂试产结束后，550 kg液体已离开过程边界进入待放行罐车，30 kg湿滤饼也在11:50称重后离开边界。韩宁把8:00–12:00内600 kg输入和系统库存200→220 kg放在同一湿质量基准核算，得到600 − 580 = 20 kg，正好对应库存增加20 kg；产品仍等待独立质量检验。",
+    "title": "Who Hasn’t Signed?",
+    "titleZh": "还有哪一桌没签",
+    "summary": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap.",
+    "summaryZh": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。",
     "storyParagraphs": [
-      "At 12:00, the cleaning-agent trial has just ended. The tanker at the loading bay has already received 550 kg of liquid product but does not yet have permission to leave the site. The shift supervisor checks the feed record: from 8:00 to 12:00, 500 kg of water and 100 kg of concentrate entered, for a total input of 600 kg. If he compares only that number with the 550 kg in the tanker, 50 kg appears to be missing, so the handover sheet stays on the desk.",
-      "Han Ning defines the accounting boundary as the reactor plus the filtration unit and fixes the period at 8:00–12:00. At the start, 200 kg of wet material is inside that boundary; after feed stops, the inventory is checked on the same wet-mass basis at 220 kg. The filtration step produced wet filter cake that was already weighed at 11:50 at a net 30 kg and moved to a holding area outside the boundary. The 550 kg of liquid has likewise crossed the filtration outlet into the tanker outside the defined process boundary, even though the vehicle remains inside the plant awaiting quality release.",
-      "The total input over the four hours is therefore 600 kg, not 600 kg/h. Material leaving the defined boundary is 550 kg of liquid plus 30 kg of wet filter cake, or 580 kg. Thus 600 − 580 = 20 kg, while the inventory inside the boundary changes by 220 − 200 =  + 20 kg. The two sides agree. Of the original apparent 50 kg difference, 30 kg left through the filter-cake outlet and another 20 kg remains inside the system.",
-      "The laboratory also brings a report on reactant A. Han Ning puts it on a separate component sheet, where A’s beginning and ending inventory and its inputs and outputs need checking, along with reaction generation and consumption. In this ordinary non-nuclear process, A changing into other substances does not make total mass disappear. The total-mass account and A’s own account need separate calculations.",
-      "At 12:15, the supervisor replaces “50 kg unexplained” with “30 kg filter cake + 20 kg inventory increase,” signs the balance field, and sends the sheet back to the laboratory. The concentration and product-quality results are still unsigned, so the driver cannot yet get the departure stamp. The two sides agree on Han Ning’s sheet; the laboratory report is still waiting for its results.",
-      "The driver moves the tanker back to the waiting line. Han Ning staples the 11:50 filter-cake weighing sheet together with the 8:00 200 kg and 12:00 220 kg inventory records behind the same batch page. The mass-balance field is signed; the product-release field beside it remains blank."
+      "“Which table hasn’t signed?” Clara stopped the drinks trolley and tapped the 21 kilos on the sheet. She had been looking after the lemonade at the neighbourhood fundraiser. There had been six kilos in the dispenser that morning and she'd poured in twenty more. She’d weighed the drink on the same scale each time, leaving out the weight of the containers. The deliveries left five kilos she couldn’t account for.",
+      "Noah spread out the slips, some sticky with lemonade. All five tables had signed. Next door, people were already clearing away the tablecloths. He turned to the last slip and showed Clara the signature blurred by a splash in the corner.",
+      "Clara reached for the tap and heard a drop land in the little bucket below it. She’d put it there empty that morning and hadn’t emptied it since. It was heavier than she'd expected. Looking down into the dispenser, she could see there was still a little lemonade at the bottom.",
+      "She poured the lemonade from the two containers into the same jug one at a time and put it on the scale. A kilo had dripped into the little bucket and four were still in the dispenser. She was trying to find where the lemonade in the dispenser had gone, so the drips had to count as well. The 21 kilos delivered, the one that had leaked out and the four still inside added up to 26.",
+      "Noah still had his hands on the trolley, waiting for the sheet. Clara crossed out the query and fetched a clean jug for the four kilos left in the dispenser. “The people clearing up still have cups, right? One last stop.”"
     ],
     "storyParagraphsZh": [
-      "12:00，清洗剂试产刚结束，装卸位上的罐车已经接收550 kg液体产品，但还没拿到离厂放行章。班长翻投料单：8:00到12:00共加入500 kg水和100 kg浓缩原料，总输入600 kg；若只盯进料和罐车数字，账面像少了50 kg，于是交接单先压在桌上。",
-      "韩宁把核算边界画成反应罐加过滤单元，期间固定8:00–12:00。开工前边界内有200 kg湿物料；停料后按同一湿质量基准核到220 kg。过滤产生的湿滤饼已在11:50称得净重30 kg，并移到边界外的暂存区；550 kg液体也已经从过滤出口转入边界外的罐车，只是车辆仍在厂内等待质量放行。",
-      "这样，4小时内输入总量是600 kg，不是600 kg/h；离开所画边界的是550 kg液体和30 kg湿滤饼，共580 kg。600 − 580 = 20 kg，而边界内库存变化是220 − 200 =  + 20 kg，两边对应。原先的50 kg差额里，30 kg已经从滤饼出口离开，另外20 kg仍留在系统中。",
-      "实验员另送来反应物A的组分报告。韩宁把它放到另一张组分表里，那张表要核对A的期初、期末库存与进出量，再另列反应生成和消耗。对这个普通非核化工过程，A变成其他物质并不让总质量凭空消失；总质量账和A自己的账要分别计算。",
-      "12:15，班长把交接单上的“50 kg未解释”改成“滤饼30 kg＋库存增加20 kg”，签完衡算栏，再把单子递回实验室。浓度和产品质量结果还没签回，司机要的离厂章仍盖不了。韩宁的纸上两边已经对齐，实验室那张报告却还在等结果。",
-      "司机把车停在等待线。韩宁把11:50的滤饼称量单、8:00的200 kg和12:00的220 kg库存记录订在同一批次页后；质量衡算栏已经签完，旁边的产品放行栏仍空着。"
+      "“还有哪一桌没签？”李青挡住送餐车，指着单子上的 21 公斤。她守着社区义卖的柠檬水桶。早上里头有 6 公斤，她后来又倒进 20 公斤。她记的一直是饮料的重量。每回用同一把秤，把桶和壶的分量扣掉。可送到各桌的量加起来，还有 5 公斤说不清。",
+      "周越把沾着柠檬汁的几张回单摊开。他送的五桌都签了。隔壁已经有人收桌布，他翻到最后一张，给李青看角上那个被水洇开的签名。",
+      "李青伸手关龙头，听见下面的小桶里滴答一声。上午摆摊时，她刚把空桶放在那儿接漏，一直没倒过。她掂起来，比想的沉。再低头看大桶，桶底还有一层柠檬水。",
+      "她把两处的饮料分别倒进刚用过的壶，放到秤上称。小桶里接了 1 公斤，大桶里还有 4 公斤。既然要查大桶里的水都去哪儿了，滴进小桶的也算出了大桶。送出去的 21 公斤，加上滴漏的 1 公斤，再加桶里剩的 4 公斤，正好 26 公斤。",
+      "周越还扶着送餐车，等她把单子还回来。李青把那行“待核”划掉，拿了一个干净壶来装大桶里剩下的四公斤。“收桌子那边还有杯子吧？最后一趟。”"
     ],
     "conceptName": "Mass balance",
     "conceptNameZh": "物料衡算",
     "explanationParagraphs": [
-      "A mass balance over a fixed boundary and time period can be written as input − output + generation − consumption = accumulation. For total mass in an ordinary non-nuclear process, the net reaction generation/consumption term is zero.",
-      "Here the 8:00–12:00 input is 600 kg, output is 550 + 30 = 580 kg, and inventory changes from 200 to 220 kg, so 600 − 580 = 20 = 220 − 200. Component A requires a separate check of inventory, streams, and reaction terms."
+      "A material balance starts by choosing what to count as inside and setting a start and end time. The dispenser started with 6 kilos and took in 20 more. Those 26 kilos show up as 21 delivered, 1 leaked and 4 still inside. The same check works on the change in contents. With 20 kilos added and 22 leaving, the contents fall by 2 kilos, from 6 to 4."
     ],
     "explanationParagraphsZh": [
-      "物料衡算在固定边界和期间内写作输入 − 输出＋生成 − 消耗 = 积累；对普通非核过程的总质量，反应的净生成/消耗项为零。",
-      "本例8:00–12:00输入600 kg，输出550 + 30 = 580 kg，库存200→220 kg，故600 − 580 = 20 = 220 − 200。组分A须另核对库存、进出量和反应项。"
+      "物料衡算先选定要查的容器和起止时间，再核对进入、流出和存量。对大桶来说，期初 6 公斤加补进的 20 公斤，应等于送出 21 公斤、滴出 1 公斤和期末还剩 4 公斤。换一种写法，进出的净差是 20 − 22 = −2 公斤，与桶内的存量变化 4 − 6 = −2 公斤一致。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
@@ -17531,32 +17527,30 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "minorFixes": "ict-engineering-mechanism-19-round3-minor-edit.json",
       "execution": "One local editor applying13perspectives; four genuine ordinaryChatGPTExtraHighwritingstagesareseparateevidence."
     },
-    "overallZh": "本篇用虚构试产数据说明物料衡算：在同一系统边界和期间内，总质量输入减总质量输出等于系统总质量积累变化。普通非核化学反应不产生总质量净生成或消耗，但具体组分可因反应生成或消耗，因此组分衡算要另列反应项。",
+    "overallZh": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。",
     "moduleZh": {
-      "intro": "统一边界、时间段和湿质量基准，把已经离开过程边界的液体、滤饼与期初期末库存放在同一张账里。",
-      "diagramTitle": "600公斤输入怎样对应580公斤输出和20公斤库存增加",
+      "intro": "从大桶开始，看看水在这段时间经过了哪些出口。",
+      "diagramTitle": "柠檬水的 26 公斤怎么对上",
       "diagramSteps": [
-        "固定8:00–12:00边界为反应罐加过滤单元",
-        "记录总输入500 kg水 + 100 kg浓缩原料 = 600 kg",
-        "记录11:50已离界的30 kg湿滤饼和进入罐车的550 kg液体",
-        "核对边界内库存从200 kg增到220 kg",
-        "另开组分衡算处理反应生成/消耗，并让产品质量独立放行"
+        "圈出大桶",
+        "记下期初和加入量",
+        "核对每个出口",
+        "称期末剩余",
+        "重算同一段时间的账"
       ],
       "diagramStepNotes": [
-        "四小时累计量单位都是kg，不是kg/h。",
-        "所有库存和流物流采用同一湿质量基准。",
-        "罐车虽未离厂，但550 kg已离开所定义的过程边界。",
-        "600 − 580 = 20与220 − 200 = 20闭合。",
-        "总质量闭合不证明没有泄漏、称量误差或产品质量问题。"
+        "从记下早上的 6 公斤算到查账时，只算大桶里的饮料。",
+        "期初 6 公斤，又添进 20 公斤。",
+        "送到各桌的有 21 公斤，滴进小桶的有 1 公斤。两部分都已经离开大桶。",
+        "大桶仍有 4 公斤，称之前扣掉壶的重量。",
+        "可核对 6 + 20 = 21 + 1 + 4。"
       ],
       "mapping": [
-        "等待放行的罐车 → 已离过程边界但尚未完成商业放行的550 kg产品。",
-        "11:50滤饼称量单 → 已确认的30 kg第二出口。",
-        "200/220 kg库存记录 → 系统内部质量积累变化。",
-        "空白产品放行栏 → 衡算闭合与质量合格是不同判断。"
+        "龙头和滴漏 → 两条离开所选容器边界的路径。",
+        "开始的 6 公斤和最后的 4 公斤 → 两个时点的容器内存量。"
       ],
-      "boundary": "衡算结果依赖边界、期间、单位、湿/干基准和测量一致。账面闭合不能单独证明没有泄漏、偷料或测量误差，因为误差可能相互抵消；也不能替代浓度等质量检验。涉及化学反应时，总质量守恒与单个组分的生成/消耗必须分开。",
-      "reflection": "为什么550 kg已经进了罐车却仍可算作过程边界的输出，而总质量闭合以后，罐车还不能据此直接离厂？"
+      "boundary": "换一个边界就要重新归类。若把小桶也算在里面，滴进去的量只是内部转移，最终存量要把两个桶加起来。总质量对上，也不能从中推知糖或其他单一成分各有多少。",
+      "reflection": "花园水箱原有 12 公斤水，后来加了 8 公斤，送去花坛 15 公斤，现在还剩 3 公斤。能断定是加水量记错了吗？你会怎么查余下的水？"
     },
     "referencesZh": [
       {
@@ -17572,32 +17566,30 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持非稳态衡算中的输入、输出、生成、消耗和积累项，以及期初期末储量变化与单位一致性。"
       }
     ],
-    "overall": "Mass balance is illustrated here with fictional trial data: over the same system boundary and time period, total mass input minus total mass output equals the change in total mass accumulated inside the system. In ordinary non-nuclear chemical reactions, reaction does not create a net generation or consumption of total mass, while individual components can be generated or consumed and therefore require separate component balances.",
+    "overall": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap.",
     "module": {
-      "intro": "Use one consistent boundary, time period, and wet-mass basis, then place the liquid product, filter cake, and beginning/ending inventory in the same account.",
-      "diagramTitle": "How 600 kg of Input Corresponds to 580 kg of Output and a 20 kg Inventory Increase",
+      "intro": "Start with the dispenser and follow each way the drink can leave it.",
+      "diagramTitle": "Where all 26 kilos of lemonade went",
       "diagramSteps": [
-        "Fix the 8:00–12:00 boundary as the reactor plus filtration unit",
-        "Record total input as 500 kg water + 100 kg concentrate = 600 kg",
-        "Record the 30 kg wet filter cake that left at 11:50 and the 550 kg liquid transferred to the tanker",
-        "Check that inventory inside the boundary increases from 200 kg to 220 kg",
-        "Handle reaction generation/consumption in a separate component balance and keep product-quality release independent"
+        "Set the boundary at the dispenser",
+        "Count what was there and what went in",
+        "Check every way out",
+        "Weigh what is left",
+        "Balance the amounts for the same period"
       ],
       "diagramStepNotes": [
-        "All four-hour accumulated quantities are in kg, not kg/h.",
-        "All inventory and material streams use the same wet-mass basis.",
-        "Although the tanker has not left the plant, its 550 kg has crossed the defined process boundary.",
-        "600 − 580 = 20 matches 220 − 200 = 20.",
-        "Total-mass closure does not prove there is no leak, weighing error, or product-quality problem."
+        "Start with the six kilos that were weighed in the morning and stop when Clara checks the totals. Count the lemonade inside the dispenser.",
+        "It starts with 6 kilos. Clara adds another 20.",
+        "The tables got 21 kilos, and the little bucket caught 1. Both amounts are outside the dispenser.",
+        "The dispenser still holds 4 kilos. Clara leaves the jug’s weight out of the reading.",
+        "The check is 6 + 20 = 21 + 1 + 4."
       ],
       "mapping": [
-        "Tanker awaiting release → 550 kg of product already outside the process boundary but not yet commercially released.",
-        "11:50 filter-cake weighing sheet → the confirmed 30 kg second outlet.",
-        "200/220 kg inventory records → the change in mass accumulated inside the system.",
-        "Blank product-release field → mass-balance closure and product acceptance are separate decisions."
+        "The tap and the drips → Two ways across the dispenser’s boundary.",
+        "The initial 6 kilos and final 4 kilos → What the dispenser holds at two points in time."
       ],
-      "boundary": "The balance depends on consistent boundaries, periods, units, wet/dry basis, and measurements. Apparent closure alone cannot prove that there is no leak, theft, or measurement error because errors can offset one another, and it cannot replace concentration or other product-quality tests. When chemical reaction is involved, total-mass conservation must be kept distinct from generation and consumption of individual components.",
-      "reflection": "Why can the 550 kg in the tanker already count as output from the process boundary while the tanker still cannot leave the plant merely because the mass balance closes?"
+      "boundary": "A different boundary changes what goes in each column. Include the drip bucket and the drips become an internal transfer. What is left is then the sum in both containers. A balance on the whole drink does not tell you how much sugar it contains.",
+      "reflection": "A garden tank starts with 12 kilos of water. Someone adds 8 kilos and delivers 15 to the flower beds. There are 3 kilos left in the tank. Is that enough to decide that the amount added was written down wrong? How would you account for the difference?"
     },
     "references": [
       {
@@ -17614,10 +17606,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "At 12:00, the cleaning-agent trial has just ended. The tanker at the loading bay has already received 550 kg of liquid product but does not yet have permission to leave the site. The shift supervisor checks the feed record: from 8:00 to 12:00, 500 kg of water and 100 kg of concentrate entered, for a total input of 600 kg. If he compares only that number with the 550 kg in the tanker, 50 kg appears to be missing, so the handover sheet stays on the desk.\n\nHan Ning defines the accounting boundary as the reactor plus the filtration unit and fixes the period at 8:00–12:00. At the start, 200 kg of wet material is inside that boundary; after feed stops, the inventory is checked on the same wet-mass basis at 220 kg. The filtration step produced wet filter cake that was already weighed at 11:50 at a net 30 kg and moved to a holding area outside the boundary. The 550 kg of liquid has likewise crossed the filtration outlet into the tanker outside the defined process boundary, even though the vehicle remains inside the plant awaiting quality release.\n\nThe total input over the four hours is therefore 600 kg, not 600 kg/h. Material leaving the defined boundary is 550 kg of liquid plus 30 kg of wet filter cake, or 580 kg. Thus 600 − 580 = 20 kg, while the inventory inside the boundary changes by 220 − 200 =  + 20 kg. The two sides agree. Of the original apparent 50 kg difference, 30 kg left through the filter-cake outlet and another 20 kg remains inside the system.\n\nThe laboratory also brings a report on reactant A. Han Ning puts it on a separate component sheet, where A’s beginning and ending inventory and its inputs and outputs need checking, along with reaction generation and consumption. In this ordinary non-nuclear process, A changing into other substances does not make total mass disappear. The total-mass account and A’s own account need separate calculations.\n\nAt 12:15, the supervisor replaces “50 kg unexplained” with “30 kg filter cake + 20 kg inventory increase,” signs the balance field, and sends the sheet back to the laboratory. The concentration and product-quality results are still unsigned, so the driver cannot yet get the departure stamp. The two sides agree on Han Ning’s sheet; the laboratory report is still waiting for its results.\n\nThe driver moves the tanker back to the waiting line. Han Ning staples the 11:50 filter-cake weighing sheet together with the 8:00 200 kg and 12:00 220 kg inventory records behind the same batch page. The mass-balance field is signed; the product-release field beside it remains blank.",
-    "storyBodyZh": "12:00，清洗剂试产刚结束，装卸位上的罐车已经接收550 kg液体产品，但还没拿到离厂放行章。班长翻投料单：8:00到12:00共加入500 kg水和100 kg浓缩原料，总输入600 kg；若只盯进料和罐车数字，账面像少了50 kg，于是交接单先压在桌上。\n\n韩宁把核算边界画成反应罐加过滤单元，期间固定8:00–12:00。开工前边界内有200 kg湿物料；停料后按同一湿质量基准核到220 kg。过滤产生的湿滤饼已在11:50称得净重30 kg，并移到边界外的暂存区；550 kg液体也已经从过滤出口转入边界外的罐车，只是车辆仍在厂内等待质量放行。\n\n这样，4小时内输入总量是600 kg，不是600 kg/h；离开所画边界的是550 kg液体和30 kg湿滤饼，共580 kg。600 − 580 = 20 kg，而边界内库存变化是220 − 200 =  + 20 kg，两边对应。原先的50 kg差额里，30 kg已经从滤饼出口离开，另外20 kg仍留在系统中。\n\n实验员另送来反应物A的组分报告。韩宁把它放到另一张组分表里，那张表要核对A的期初、期末库存与进出量，再另列反应生成和消耗。对这个普通非核化工过程，A变成其他物质并不让总质量凭空消失；总质量账和A自己的账要分别计算。\n\n12:15，班长把交接单上的“50 kg未解释”改成“滤饼30 kg＋库存增加20 kg”，签完衡算栏，再把单子递回实验室。浓度和产品质量结果还没签回，司机要的离厂章仍盖不了。韩宁的纸上两边已经对齐，实验室那张报告却还在等结果。\n\n司机把车停在等待线。韩宁把11:50的滤饼称量单、8:00的200 kg和12:00的220 kg库存记录订在同一批次页后；质量衡算栏已经签完，旁边的产品放行栏仍空着。",
-    "explanation": "A mass balance over a fixed boundary and time period can be written as input − output + generation − consumption = accumulation. For total mass in an ordinary non-nuclear process, the net reaction generation/consumption term is zero.\n\nHere the 8:00–12:00 input is 600 kg, output is 550 + 30 = 580 kg, and inventory changes from 200 to 220 kg, so 600 − 580 = 20 = 220 − 200. Component A requires a separate check of inventory, streams, and reaction terms.",
-    "explanationZh": "物料衡算在固定边界和期间内写作输入 − 输出＋生成 − 消耗 = 积累；对普通非核过程的总质量，反应的净生成/消耗项为零。\n\n本例8:00–12:00输入600 kg，输出550 + 30 = 580 kg，库存200→220 kg，故600 − 580 = 20 = 220 − 200。组分A须另核对库存、进出量和反应项。"
+    "storyBody": "“Which table hasn’t signed?” Clara stopped the drinks trolley and tapped the 21 kilos on the sheet. She had been looking after the lemonade at the neighbourhood fundraiser. There had been six kilos in the dispenser that morning and she'd poured in twenty more. She’d weighed the drink on the same scale each time, leaving out the weight of the containers. The deliveries left five kilos she couldn’t account for.\n\nNoah spread out the slips, some sticky with lemonade. All five tables had signed. Next door, people were already clearing away the tablecloths. He turned to the last slip and showed Clara the signature blurred by a splash in the corner.\n\nClara reached for the tap and heard a drop land in the little bucket below it. She’d put it there empty that morning and hadn’t emptied it since. It was heavier than she'd expected. Looking down into the dispenser, she could see there was still a little lemonade at the bottom.\n\nShe poured the lemonade from the two containers into the same jug one at a time and put it on the scale. A kilo had dripped into the little bucket and four were still in the dispenser. She was trying to find where the lemonade in the dispenser had gone, so the drips had to count as well. The 21 kilos delivered, the one that had leaked out and the four still inside added up to 26.\n\nNoah still had his hands on the trolley, waiting for the sheet. Clara crossed out the query and fetched a clean jug for the four kilos left in the dispenser. “The people clearing up still have cups, right? One last stop.”",
+    "storyBodyZh": "“还有哪一桌没签？”李青挡住送餐车，指着单子上的 21 公斤。她守着社区义卖的柠檬水桶。早上里头有 6 公斤，她后来又倒进 20 公斤。她记的一直是饮料的重量。每回用同一把秤，把桶和壶的分量扣掉。可送到各桌的量加起来，还有 5 公斤说不清。\n\n周越把沾着柠檬汁的几张回单摊开。他送的五桌都签了。隔壁已经有人收桌布，他翻到最后一张，给李青看角上那个被水洇开的签名。\n\n李青伸手关龙头，听见下面的小桶里滴答一声。上午摆摊时，她刚把空桶放在那儿接漏，一直没倒过。她掂起来，比想的沉。再低头看大桶，桶底还有一层柠檬水。\n\n她把两处的饮料分别倒进刚用过的壶，放到秤上称。小桶里接了 1 公斤，大桶里还有 4 公斤。既然要查大桶里的水都去哪儿了，滴进小桶的也算出了大桶。送出去的 21 公斤，加上滴漏的 1 公斤，再加桶里剩的 4 公斤，正好 26 公斤。\n\n周越还扶着送餐车，等她把单子还回来。李青把那行“待核”划掉，拿了一个干净壶来装大桶里剩下的四公斤。“收桌子那边还有杯子吧？最后一趟。”",
+    "explanation": "A material balance starts by choosing what to count as inside and setting a start and end time. The dispenser started with 6 kilos and took in 20 more. Those 26 kilos show up as 21 delivered, 1 leaked and 4 still inside. The same check works on the change in contents. With 20 kilos added and 22 leaving, the contents fall by 2 kilos, from 6 to 4.",
+    "explanationZh": "物料衡算先选定要查的容器和起止时间，再核对进入、流出和存量。对大桶来说，期初 6 公斤加补进的 20 公斤，应等于送出 21 公斤、滴出 1 公斤和期末还剩 4 公斤。换一种写法，进出的净差是 20 − 22 = −2 公斤，与桶内的存量变化 4 − 6 = −2 公斤一致。"
   },
   {
     "id": "0711-residence-time",
@@ -17626,35 +17618,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0711",
     "fieldTitle": "Chemical engineering and processes",
     "fieldTitleZh": "化学工程与工艺",
-    "title": "The Calculator Says 6 Minutes, but the Collection Bottles Continue to 20",
-    "titleZh": "计算器写着6分钟，收集瓶一直排到20分钟",
-    "summary": "For a 1200 L conditioning tank under once-through water flow at 200 L/min, the nominal space time V/Q is 6 min. Mao Ning injects a 100 g inert tracer pulse, divides the 0–20 min outlet continuously into five collection intervals, and after 20 min continues sampling until the signal returns to the instrument’s background range. The five simplified teaching recoveries give an approximate mass-weighted time of 5.95 min using representative interval times, but that does not mean every fluid element remains for 6 min.",
-    "summaryZh": "1200 L调节罐在200 L/min一次通过清水条件下，名义空间时间V/Q为6 min。毛宁瞬时加入100 g惰性示踪物，把0–20 min出口连续分成五段收集，并在20 min后确认信号回到仪器背景范围。五段教学回收量用代表时刻近似加权得5.95 min，但并不表示每份流体都停6分钟。",
+    "title": "Six Minutes Aren’t Up Yet",
+    "titleZh": "六分钟还没到",
+    "summary": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel.",
+    "summaryZh": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。",
     "storyParagraphs": [
-      "Next week the coating line will switch from its old cleaning liquid to a new one. The operating card says, “Switch the receiving vessel 6 minutes after the feed change.” Mao Ning checks the arithmetic: effective tank volume is 1200 L and steady flow is 200 L/min, so V/Q = 6 min. He enters that time on the changeover sheet. With maintenance scheduled before the change, the team arranges an outlet check.",
-      "On maintenance day, the team configures the tank for a once-through water test. Fresh water enters continuously at 200 L/min and all outlet water goes to the collection system rather than returning to the tank. They inject 100 g of a selected inert tracer salt instantaneously at the inlet. The test assumes the tracer follows the water, does not react, and does not adsorb. They measure the outlet background before injection, then collect continuously and continue sampling after 20 min until the signal returns to the instrument’s background range.",
-      "The outlet is collected continuously over five non-overlapping intervals: 0–2, 2–4, 4–8, 8–10, and 10–20 min. The sample sheet records their recovered tracer masses as 10, 25, 35, 25, and 5 g, totaling 100 g. This simplified record is used to estimate the time distribution. Beside the bottle numbers, Mao Ning writes 1, 3, 6, 9, and 15 min as the representative times for the intervals.",
-      "Mao Ning calculates the approximate mass-weighted time: (10 × 1 + 25 × 3 + 35 × 6 + 25 × 9 + 5 × 15)/100 = 5.95 min, close to V/Q = 6 min. He records the approximation and checks the bottles in turn: the 0–2 min interval already contains tracer, and the 10–20 min interval contains 5 g too. The five entries do not converge on minute 6. One average does not contain the information in the interval table.",
-      "He does not label the early and late recoveries “bypass” or “dead zone”; ideal mixing can also produce a broad distribution. Next week’s old-to-new feed change will be a step, unlike this 100 g pulse. The team writes separate collection of transitional liquid into the plan, with the vessel switched only after the actual outlet meets the defined detection criterion. The five bottles’ percentages are not entered as new-liquid fractions.",
-      "At the end of the test, the five continuous-interval collection bottles are lined up on the bench, with the post-20-min background-confirmation sample beside them. The old “6 min” line remains on the control card. Mao Ning adds only one new field to the next actual changeover sheet: “Switch vessel after outlet detection criterion is met.”"
+      "Eli stood by the window with a stopwatch, ready to signal to his colleague. The museum’s new exhibit had a clear water channel. He wanted the first group of children to come in just as blue water reached the outlet. The tank held six litres all the time, with one litre flowing in and out each minute. He planned to open the door six minutes after adding the colour.",
+      "There was time for one rehearsal before opening. His colleague poured a small cup of blue water into the inlet and went straight back to feeding it clear water. A minute and a bit later, a streak of pale blue flashed down the clear channel. Eli forgot to signal. He caught a little water in a white cup, and there it was.",
+      "The stopwatch went past six minutes. The next cup still had a blue tint. Eli set the two cups side by side on the windowsill. The colour had gone in together and come out at different times. At that flow, six minutes was enough to let six litres out. Looking at the cups, he could no longer treat six minutes as the time that little cup of blue water would take to arrive.",
+      "At opening time, the children pressed their faces against the glass. Once the outlet ran clear again, Eli asked his colleague to pour in one more cup of blue water. He crouched by the outlet himself. At the first streak of blue, he raised his hand. His colleague opened the door, and the first child through pointed at the channel. “Look, it’s still coming!”"
     ],
     "storyParagraphsZh": [
-      "涂布线下周要从旧清洗液切到新清洗液，旧操作卡写着“换料6分钟后切接收桶”。毛宁先算了一遍：调节罐有效容积1200 L，稳定流量200 L/min，所以V/Q = 6 min。他照着旧卡在切料单上填好时间；维护日就在换料前，团队安排了一次出口检查。",
-      "维护日，他们把罐接成一次通过清水试验：新鲜清水持续从入口以200 L/min进入，出口全部排向收集系统，不回流。入口瞬时加入100 g选定的惰性示踪盐；测试假定它随水流动、不反应、不吸附。加入前先测出口背景，随后连续收集并在20 min以后继续取样，直到信号回到仪器背景范围内。",
-      "0–20 min出口连续分成0–2、2–4、4–8、8–10、10–20 min五个不重叠时间段收集。采样表把五段回收量记作10、25、35、25、5 g，合计100 g。这组简化记录用来估算时间分布；毛宁在瓶号旁分别标上1、3、6、9、15 min，作为各段的代表时刻。",
-      "毛宁据此算出近似质量加权时间：(10 × 1 + 25 × 3 + 35 × 6 + 25 × 9 + 5 × 15)/100 = 5.95 min，接近V/Q的6 min。他把近似值记在表上，又逐瓶核对：0–2 min段已经收到示踪物，10–20 min段也有5 g。五只瓶子的记录没有集中在第6分钟；一个平均值装不下这张分段表。",
-      "他没有因为早段和晚段都有回收就直接写“旁路”或“死区”；理想混合也可能产生宽分布。下周切料是旧液到新液的入口阶跃变化，与这次100 g脉冲不同。团队把过渡液单独收集写进计划，等实际出口特征达到既定检测标准再换桶；这五瓶的百分比不拿来直接填写新液比例。",
-      "试验收尾时，五只连续收集瓶按时间段排在台面上，旁边还有20 min后的背景确认样。旧操作卡上的“6 min”没有被撕掉，毛宁只在下一次实际切料单上新增了“按出口检测标准确认后换桶”一栏。"
+      "周文拿着秒表站在窗边，等着给同事一个手势。博物馆新展品有一条透明的水道，他想让第一批孩子进来时，正好看见蓝色从出口流出来。展品的水箱里一直有六升水，流进和流出的水每分钟都是一升。他原本打算在加颜色六分钟后让人开门。",
+      "离开门还有一场彩排。同事从入口加了一小杯蓝色的水，紧接着进来的又是清水。周文的秒表刚走过一分多钟，透明水道就闪过一道很淡的蓝。他没来得及招手，先拿起白杯接了一点水，蓝色一下就看清了。",
+      "秒表过了六分钟，后面接的一杯依然泛蓝。周文把两只杯子并排摆在窗边。进来的是同一小杯颜色，出来却有早有晚。按水箱的大小和流量算，六分钟能流出六升水。两只杯子摆在眼前，他没法再把六分钟当成那杯蓝水的到站时间。",
+      "开门的时间到了，孩子们在门外把脸贴到玻璃上。等出口恢复清亮，周文请同事再加一小杯蓝水。他自己蹲到出口旁。水刚透出一线蓝，他就举起手。同事一推门，走在最前头的小孩指着水道喊：“它还在往这儿流！”"
     ],
     "conceptName": "Residence time",
     "conceptNameZh": "停留时间",
     "explanationParagraphs": [
-      "Residence time describes how long fluid elements take to travel from system entry to exit. Continuous-flow systems often use V/Q as a nominal space time, while real systems generally have a distribution of residence times.",
-      "Here V = 1200 L and Q = 200 L/min give 6 min. Using five teaching recovery intervals and their representative times for the 100 g tracer gives an approximate weighted time of 5.95 min; that value is not a measured centroid for each interval or a guarantee that every portion of water remains equally long."
+      "Residence time is how long a portion of the material that flows in stays in the system. The tank holds six litres and puts out one litre a minute. Dividing volume by flow gives six minutes, the time it takes for one tank volume to flow out at that rate. The two blue cups show that material from the same brief addition comes out at different times. Measuring how much came out in each period would take measurements of colour concentration and flow over time."
     ],
     "explanationParagraphsZh": [
-      "停留时间描述流体元素从进入到离开系统所经历的时间；连续流系统常用V/Q表示名义空间时间，实际系统则通常具有一组停留时间分布。",
-      "本例V = 1200 L、Q = 200 L/min得6 min。100 g示踪按五段教学回收量和代表时刻近似加权得5.95 min；该值不代表每段真实质心或每份水都停同久。"
+      "停留时间是随水进入的一小部分物料在系统里待的时间。水箱稳定保有 6 升、每分钟流出 1 升，容积除以流量得到 6 分钟。这是在当时条件下的容积周转时间。早晚两杯都有颜色，表明同一小杯加入的颜色分散在不同时间通过出口。要量出各时间段出来多少，还需要分时测量颜色浓度和流量。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
@@ -17673,32 +17659,30 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "minorFixes": "ict-engineering-mechanism-19-round3-minor-edit.json",
       "execution": "One local editor applying13perspectives; four genuine ordinaryChatGPTExtraHighwritingstagesareseparateevidence."
     },
-    "overallZh": "本篇用虚构一次通过示踪试验说明停留时间：V/Q给出名义空间时间，在稳态、有效容积与所选边界合适等条件下可作为平均尺度；实际流体离开时间形成分布。惰性示踪出口响应可描述该分布，但分段加权均值只是近似。",
+    "overallZh": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。",
     "moduleZh": {
-      "intro": "先算V/Q，再在一次通过、恒流的脉冲示踪试验中连续收集出口，区分平均尺度、离散近似和完整分布。",
-      "diagramTitle": "V/Q是6分钟，为什么0到20分钟都要连续收集",
+      "intro": "把能看见的颜色短暂加进水里，再观察出口什么时候能看见它。",
+      "diagramTitle": "一小杯蓝水什么时候出来",
       "diagramSteps": [
-        "以有效容积1200 L和恒定流量200 L/min计算V/Q = 6 min",
-        "一次通过清水中瞬时加入100 g惰性、不反应、不吸附示踪物",
-        "连续收集0–2/2–4/4–8/8–10/10–20 min五段，并继续确认背景",
-        "用10/25/35/25/5 g与代表时刻1/3/6/9/15 min近似计算5.95 min",
-        "实际阶跃切料改用独立出口检测标准决定换桶"
+        "记下容积与流量",
+        "算容积周转时间",
+        "加一小杯蓝水",
+        "比较早晚两杯",
+        "按实际出口变化行动"
       ],
       "diagramStepNotes": [
-        "清水由入口进入并从出口排出，不构成闭环回流。",
-        "示踪解释要求稳定流量、合理有效容积和示踪物随流体。",
-        "五段连续且不重叠；“恢复背景”指仪器检出范围内，不是数学上严格有限截止。",
-        "5.95 min依赖分段代表时刻和教学回收量，实际测量存在采样与回收误差。",
-        "脉冲RTD与入口阶跃切料是不同实验，脉冲质量百分比不直接等于新液比例。"
+        "水箱存水保持 6 升，每分钟进出各 1 升。",
+        "按当时的流量，要 6 分钟才会流出相当于一个水箱容积的水。",
+        "让颜色随水走，随后继续流入清水。",
+        "一分多钟后能看到蓝色，超过 6 分钟仍能看到淡蓝。",
+        "用出口第一次可见的蓝色作为开门信号。"
       ],
       "mapping": [
-        "旧操作卡6 min → 名义V/Q被简化成固定切换时点。",
-        "五只时间段收集瓶 → 出口经历分布的离散记录。",
-        "20 min后背景样 → 检查示踪信号回到仪器背景范围。",
-        "实际切料检测栏 → 与脉冲示踪分开的操作判据。"
+        "6 升除以每分钟 1 升 → 一个容积的周转尺度。",
+        "早晚都带颜色的两只杯子 → 离开时间有分布。"
       ],
-      "boundary": "V/Q与平均停留尺度的对应依赖稳态流量、合适的系统边界、有效容积参与流动及守恒示踪等条件。示踪回收会有测量误差，分段代表时刻只给近似均值；背景恢复是检出限意义上的观察。早出和长尾并不能唯一证明旁路或死区，理想混合也可产生宽分布；脉冲RTD不可直接替代阶跃切料浓度。",
-      "reflection": "为什么5.95 min几乎等于V/Q的6 min，仍不足以把实际换料规则写成“第6分钟所有旧液都已经离开”？"
+      "boundary": "两杯只说明颜色在不同时间出现，不能据此判定箱内哪处流得快，也不能确认何时全部流完。再做一次演示前看到出水恢复清亮，只能说肉眼已看不见蓝色。",
+      "reflection": "另一个水箱是 12 升，进出每分钟各 2 升。入口只短暂加一次颜色，出口第 2 分钟和第 8 分钟均能看到。算出的 6 分钟代表什么？如果要求出口达到一种特定颜色才换桶，你会看什么？"
     },
     "referencesZh": [
       {
@@ -17714,32 +17698,30 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持用出口示踪响应描述停留时间分布，并理解平均值、早期流出、长尾和非理想流动诊断的边界。"
       }
     ],
-    "overall": "Residence time is illustrated here through a fictional once-through tracer experiment: V/Q provides a nominal space time and, under conditions such as steady flow, an appropriate effective volume, and suitable system boundaries, can serve as an average timescale, while actual fluid exit times form a distribution. An inert-tracer outlet response can describe that distribution, but a binned weighted mean is only an approximation.",
+    "overall": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel.",
     "module": {
-      "intro": "Calculate V/Q first, then use continuous outlet collection in a once-through, constant-flow pulse-tracer experiment to separate the nominal average scale, a discrete approximation, and the full distribution.",
-      "diagramTitle": "If V/Q Is 6 Minutes, Why Collect Continuously from 0 to 20 Minutes?",
+      "intro": "Add a short burst of visible colour and watch the outlet to see when it shows up.",
+      "diagramTitle": "When does one cup of blue water come out?",
       "diagramSteps": [
-        "Use effective volume 1200 L and constant flow 200 L/min to calculate V/Q = 6 min",
-        "Inject 100 g of inert, nonreactive, nonadsorbing tracer into once-through water flow",
-        "Collect the outlet continuously over 0–2/2–4/4–8/8–10/10–20 min and continue confirming background afterward",
-        "Use 10/25/35/25/5 g with representative times 1/3/6/9/15 min to approximate 5.95 min",
-        "Use a separate outlet-detection criterion for the real step changeover"
+        "Note the working volume and flow",
+        "Work out a volume turnover time",
+        "Add one small cup of blue water",
+        "Compare an early and a late cup",
+        "Use the change you see at the outlet"
       ],
       "diagramStepNotes": [
-        "Water enters once and exits to collection; there is no closed-loop recirculation.",
-        "Tracer interpretation assumes stable flow, a suitable effective volume, and a tracer that follows the fluid.",
-        "The five intervals are continuous and non-overlapping; “return to background” means within the instrument’s detection range, not a mathematically exact finite cutoff.",
-        "The 5.95 min value depends on interval representative times and simplified teaching recovery masses; real measurements include sampling and recovery error.",
-        "Pulse RTD and an inlet step change are different experiments, so pulse mass fractions do not directly equal the new-liquid fraction during changeover."
+        "The tank stays at 6 litres, with 1 litre flowing in and out each minute.",
+        "At that rate it takes 6 minutes for a volume equal to the contents of the tank to flow out.",
+        "Send the colour in with the water and then keep the clear water flowing.",
+        "There is blue after a minute and a bit, and still a tint after 6 minutes.",
+        "Open the door when blue can first be seen at the outlet."
       ],
       "mapping": [
-        "Old 6 min operating card → nominal V/Q simplified into a fixed switching time.",
-        "Five time-interval collection bottles → a discrete record of the outlet residence-time distribution.",
-        "Post-20-min background sample → evidence that the tracer signal returned within the instrument’s background range.",
-        "Actual changeover detection field → an operating criterion kept separate from the pulse-tracer experiment."
+        "Six litres divided by one litre per minute → A tank-volume turnover time.",
+        "Colour in both the early and late cups → Material can spend different amounts of time in the system."
       ],
-      "boundary": "Relating V/Q to a mean residence timescale depends on conditions including steady flow, an appropriate system boundary, effective volume participating in the flow, and a suitably conserved tracer. Tracer recovery has measurement error, and representative interval times provide only an approximate mean; returning to background is an observation relative to a detection limit. Early exit and long tails do not uniquely prove bypass or dead zones, because ideal mixing can also produce a broad distribution. A pulse RTD cannot be directly substituted for the concentration profile of a step changeover.",
-      "reflection": "Why does an approximate 5.95 min mean that is very close to V/Q = 6 min still fail to justify an operating rule that says all of the old liquid has left at exactly minute 6?"
+      "boundary": "The cups show that colour appeared at different times. They cannot tell Eli which route it took or when the last of it came out. Once it looks clear, there may still be colour below what the eye can see.",
+      "reflection": "Another tank holds 12 litres, with 2 litres flowing in and out each minute. One brief addition of colour is visible at the outlet after 2 minutes and after 8. What does the calculated 6 minutes mean? If you need a specific shade at the outlet before switching containers, what would you check?"
     },
     "references": [
       {
@@ -17756,10 +17738,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "Next week the coating line will switch from its old cleaning liquid to a new one. The operating card says, “Switch the receiving vessel 6 minutes after the feed change.” Mao Ning checks the arithmetic: effective tank volume is 1200 L and steady flow is 200 L/min, so V/Q = 6 min. He enters that time on the changeover sheet. With maintenance scheduled before the change, the team arranges an outlet check.\n\nOn maintenance day, the team configures the tank for a once-through water test. Fresh water enters continuously at 200 L/min and all outlet water goes to the collection system rather than returning to the tank. They inject 100 g of a selected inert tracer salt instantaneously at the inlet. The test assumes the tracer follows the water, does not react, and does not adsorb. They measure the outlet background before injection, then collect continuously and continue sampling after 20 min until the signal returns to the instrument’s background range.\n\nThe outlet is collected continuously over five non-overlapping intervals: 0–2, 2–4, 4–8, 8–10, and 10–20 min. The sample sheet records their recovered tracer masses as 10, 25, 35, 25, and 5 g, totaling 100 g. This simplified record is used to estimate the time distribution. Beside the bottle numbers, Mao Ning writes 1, 3, 6, 9, and 15 min as the representative times for the intervals.\n\nMao Ning calculates the approximate mass-weighted time: (10 × 1 + 25 × 3 + 35 × 6 + 25 × 9 + 5 × 15)/100 = 5.95 min, close to V/Q = 6 min. He records the approximation and checks the bottles in turn: the 0–2 min interval already contains tracer, and the 10–20 min interval contains 5 g too. The five entries do not converge on minute 6. One average does not contain the information in the interval table.\n\nHe does not label the early and late recoveries “bypass” or “dead zone”; ideal mixing can also produce a broad distribution. Next week’s old-to-new feed change will be a step, unlike this 100 g pulse. The team writes separate collection of transitional liquid into the plan, with the vessel switched only after the actual outlet meets the defined detection criterion. The five bottles’ percentages are not entered as new-liquid fractions.\n\nAt the end of the test, the five continuous-interval collection bottles are lined up on the bench, with the post-20-min background-confirmation sample beside them. The old “6 min” line remains on the control card. Mao Ning adds only one new field to the next actual changeover sheet: “Switch vessel after outlet detection criterion is met.”",
-    "storyBodyZh": "涂布线下周要从旧清洗液切到新清洗液，旧操作卡写着“换料6分钟后切接收桶”。毛宁先算了一遍：调节罐有效容积1200 L，稳定流量200 L/min，所以V/Q = 6 min。他照着旧卡在切料单上填好时间；维护日就在换料前，团队安排了一次出口检查。\n\n维护日，他们把罐接成一次通过清水试验：新鲜清水持续从入口以200 L/min进入，出口全部排向收集系统，不回流。入口瞬时加入100 g选定的惰性示踪盐；测试假定它随水流动、不反应、不吸附。加入前先测出口背景，随后连续收集并在20 min以后继续取样，直到信号回到仪器背景范围内。\n\n0–20 min出口连续分成0–2、2–4、4–8、8–10、10–20 min五个不重叠时间段收集。采样表把五段回收量记作10、25、35、25、5 g，合计100 g。这组简化记录用来估算时间分布；毛宁在瓶号旁分别标上1、3、6、9、15 min，作为各段的代表时刻。\n\n毛宁据此算出近似质量加权时间：(10 × 1 + 25 × 3 + 35 × 6 + 25 × 9 + 5 × 15)/100 = 5.95 min，接近V/Q的6 min。他把近似值记在表上，又逐瓶核对：0–2 min段已经收到示踪物，10–20 min段也有5 g。五只瓶子的记录没有集中在第6分钟；一个平均值装不下这张分段表。\n\n他没有因为早段和晚段都有回收就直接写“旁路”或“死区”；理想混合也可能产生宽分布。下周切料是旧液到新液的入口阶跃变化，与这次100 g脉冲不同。团队把过渡液单独收集写进计划，等实际出口特征达到既定检测标准再换桶；这五瓶的百分比不拿来直接填写新液比例。\n\n试验收尾时，五只连续收集瓶按时间段排在台面上，旁边还有20 min后的背景确认样。旧操作卡上的“6 min”没有被撕掉，毛宁只在下一次实际切料单上新增了“按出口检测标准确认后换桶”一栏。",
-    "explanation": "Residence time describes how long fluid elements take to travel from system entry to exit. Continuous-flow systems often use V/Q as a nominal space time, while real systems generally have a distribution of residence times.\n\nHere V = 1200 L and Q = 200 L/min give 6 min. Using five teaching recovery intervals and their representative times for the 100 g tracer gives an approximate weighted time of 5.95 min; that value is not a measured centroid for each interval or a guarantee that every portion of water remains equally long.",
-    "explanationZh": "停留时间描述流体元素从进入到离开系统所经历的时间；连续流系统常用V/Q表示名义空间时间，实际系统则通常具有一组停留时间分布。\n\n本例V = 1200 L、Q = 200 L/min得6 min。100 g示踪按五段教学回收量和代表时刻近似加权得5.95 min；该值不代表每段真实质心或每份水都停同久。"
+    "storyBody": "Eli stood by the window with a stopwatch, ready to signal to his colleague. The museum’s new exhibit had a clear water channel. He wanted the first group of children to come in just as blue water reached the outlet. The tank held six litres all the time, with one litre flowing in and out each minute. He planned to open the door six minutes after adding the colour.\n\nThere was time for one rehearsal before opening. His colleague poured a small cup of blue water into the inlet and went straight back to feeding it clear water. A minute and a bit later, a streak of pale blue flashed down the clear channel. Eli forgot to signal. He caught a little water in a white cup, and there it was.\n\nThe stopwatch went past six minutes. The next cup still had a blue tint. Eli set the two cups side by side on the windowsill. The colour had gone in together and come out at different times. At that flow, six minutes was enough to let six litres out. Looking at the cups, he could no longer treat six minutes as the time that little cup of blue water would take to arrive.\n\nAt opening time, the children pressed their faces against the glass. Once the outlet ran clear again, Eli asked his colleague to pour in one more cup of blue water. He crouched by the outlet himself. At the first streak of blue, he raised his hand. His colleague opened the door, and the first child through pointed at the channel. “Look, it’s still coming!”",
+    "storyBodyZh": "周文拿着秒表站在窗边，等着给同事一个手势。博物馆新展品有一条透明的水道，他想让第一批孩子进来时，正好看见蓝色从出口流出来。展品的水箱里一直有六升水，流进和流出的水每分钟都是一升。他原本打算在加颜色六分钟后让人开门。\n\n离开门还有一场彩排。同事从入口加了一小杯蓝色的水，紧接着进来的又是清水。周文的秒表刚走过一分多钟，透明水道就闪过一道很淡的蓝。他没来得及招手，先拿起白杯接了一点水，蓝色一下就看清了。\n\n秒表过了六分钟，后面接的一杯依然泛蓝。周文把两只杯子并排摆在窗边。进来的是同一小杯颜色，出来却有早有晚。按水箱的大小和流量算，六分钟能流出六升水。两只杯子摆在眼前，他没法再把六分钟当成那杯蓝水的到站时间。\n\n开门的时间到了，孩子们在门外把脸贴到玻璃上。等出口恢复清亮，周文请同事再加一小杯蓝水。他自己蹲到出口旁。水刚透出一线蓝，他就举起手。同事一推门，走在最前头的小孩指着水道喊：“它还在往这儿流！”",
+    "explanation": "Residence time is how long a portion of the material that flows in stays in the system. The tank holds six litres and puts out one litre a minute. Dividing volume by flow gives six minutes, the time it takes for one tank volume to flow out at that rate. The two blue cups show that material from the same brief addition comes out at different times. Measuring how much came out in each period would take measurements of colour concentration and flow over time.",
+    "explanationZh": "停留时间是随水进入的一小部分物料在系统里待的时间。水箱稳定保有 6 升、每分钟流出 1 升，容积除以流量得到 6 分钟。这是在当时条件下的容积周转时间。早晚两杯都有颜色，表明同一小杯加入的颜色分散在不同时间通过出口。要量出各时间段出来多少，还需要分时测量颜色浓度和流量。"
   },
   {
     "id": "0711-process-control",
@@ -17768,89 +17750,81 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0711",
     "fieldTitle": "Chemical engineering and processes",
     "fieldTitleZh": "化学工程与工艺",
-    "title": "The Empty Bottles Before Lunch",
-    "titleZh": "午饭前的那排空瓶",
-    "summary": "A jam workshop had been able to keep filling stable with a fixed steam setting. When chilled raw material entered, the outlet working temperature fell, so Lin Cheng increased heating in response to the measurement. As the material gradually warmed, the same heating became excessive and she had to reduce the steam again. The story uses one simple loop: measure the result, compare it with the target, then change a controllable input.",
-    "summaryZh": "果酱工坊过去用固定蒸汽位置就能稳定灌装。冷库原料进入后，出口工作温度下降，林澄根据测量结果加热；等原料逐渐回温，同样的加热又开始过多，她只好再收回蒸汽。故事入口是一个简单闭环：测结果、和目标比较、再改变可控输入。",
+    "title": "Who’s Still Wearing a Coat?",
+    "titleZh": "排练室里谁还穿着外套",
+    "summary": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today.",
+    "summaryZh": "合唱团提着谱子来了，外套却没人脱。昨天好用的暖气旋钮位置，今天只把屋子暖到 18 度。",
     "storyParagraphs": [
-      "On Monday morning, Lin Cheng needs to fill a batch of raspberry sauce before lunch for an afternoon pickup. Just after a container from cold storage is connected, the nozzle starts pulling the sauce into strands, leaving the bottle rims less clean than before. More empty bottles are still coming toward her. The process card calls for an outlet temperature around 60 °C for consistent filling of this batch. For the previous two weeks, similar incoming conditions had let her leave the steam valve in one position, glance at the display, and go help with packing.",
-      "She checks the display: the temperature has fallen from near 60 °C to around 57 °C. Material is still feeding gradually from the container into the heated vessel, while the valve remains at its usual position. Lin Cheng holds the next row of empty bottles outside the conveyor and lets the filled ones move on. She increases steam, wipes sauce from the nozzle, and waits for the temperature to respond before restarting.",
-      "Empty bottles pile up behind her while the temperature slowly begins to recover. As it approaches 60 °C, she restarts filling. But after a while, the material still waiting in the container gradually warms in the workshop, and the outlet temperature starts to move above the target. The extra heating that had rescued production a short time earlier is now too much. Lin Cheng turns the steam back down slightly and waits for the next reading instead of leaving it at the setting that worked a moment ago.",
-      "The remaining containers arrive at different temperatures. Lin Cheng watches the outlet before deciding how to adjust. A packing colleague calls over, “We could use another pair of hands.” She has already turned toward the boxes when she notices that the temperature is still rising. She asks the colleague to fold the empty cartons first and stays beside the valve. She stops making large adjustments at every small display movement; the previous action needs time to show its effect. Only when the reading stops drifting away does she go to move boxes. Two jobs she once combined with an occasional glance now have to take turns.",
-      "Near noon, the last row of bottles passes through the filler and the truck schedule is not missed. Lin Cheng wipes away yesterday's fixed valve mark from the control board, leaving only the 60 °C working target and that day's temperature record. The batch-quality inspection sheet beside it still waits for its own signature; the temperature record is complete, while the batch-release field is still blank."
+      "Grace set the heater where she usually left it and hurried out to meet the choir. Ten minutes later, singers were still in their coats, leafing through their music. The wall thermometer showed 18 degrees. By now the room would normally be at 21. People were carrying chairs through the back door, and cold air was coming in along the corridor into the rehearsal room.",
+      "The singer at the end of the front row held down his music with both hands. Could he keep his coat on to sing? Grace turned the heater up a little and asked the person by the piano to hand out the music for her. The thermometer stayed at 18. She put her hand back on the dial, then let go and gave the first adjustment time to change the reading. After a while it ticked up to 19.",
+      "The people next door finished with the chairs. The back door finally stayed shut. The conductor turned to page one as the reading reached 20. It was still climbing. Less cold air was coming in and the heater was still turned up. When the reading reached 21, Grace turned the heat down a little and stayed to check it. It briefly reached 22 before settling back around 21.",
+      "After the second run-through the singer’s coat was hanging over the back of his chair. Grace took her copy of the music and found a seat. From there she could see the thermometer on the wall."
     ],
     "storyParagraphsZh": [
-      "周一上午，林澄要在午餐前灌完一批覆盆子淋酱，下午的货车已排好取货时间。第二桶原料刚从冷库接上，灌装嘴就开始把酱拖成细线，瓶口不再像刚才那样干净。她身后的空瓶还在往前送。工艺卡要求出口保持在60℃附近，便于这批酱稳定灌装；过去两周原料条件相近，蒸汽阀停在同一位置就够了，她偶尔看表，还能去另一头帮忙装箱。",
-      "她看温度表，读数已经从接近60℃掉到57℃附近。原料桶还在慢慢往加热罐里供料，阀门却仍是平常的位置。林澄把下一排空瓶挡在输送带外，让已经装好的先走。她把蒸汽开大一些，没有马上重新开线，而是擦掉瓶嘴上的酱，等温度真正有反应。",
-      "空瓶在她身后越堆越高，温度终于慢慢往回升。接近60℃时，她重新启动灌装。可又过了一阵，桶里还没送入罐的原料在车间里逐渐回温，出口温度开始越过目标继续上走。刚才把生产救回来的加热量，这时反而显得太多。林澄把蒸汽收回一点，继续看下一次读数，而不是守着刚才那个位置不动。",
-      "上午剩下的原料温度各不相同，林澄先看出口的变化，再决定怎么调。装箱的同事过来喊她：“这边也缺双手。”她本来已经转身，温度表却还在往上走，于是请同事先把空箱折好，自己留在阀门旁。她不再追着每一次小跳动大幅拧阀；前一次动作得有时间显现。等读数不再往外偏，她才腾出手搬箱子。原来偶尔看一眼就能兼顾的两件工作，现在只好轮着做。",
-      "临近中午，最后一排瓶子通过灌装机，货车时间没有被错过。林澄擦掉操作板上昨天留下的固定阀位记号，只留下60℃工作目标和当天的温度记录。旁边那张批次质量检验单仍照常等人签字；温度记录已写齐，批次放行处还空着。"
+      "陆敏把暖气开到平常的位置，赶去门口接合唱团。十分钟后她回到排练室，歌手们还裹着外套翻谱子。墙上温度计显示 18 度。平时屋里这时该有 21 度，今天搬椅子的人不停开后门，门外的冷风顺着走廊吹进了排练室。",
+      "坐在最外排的人把谱子按在膝盖上，抬头问能不能把外套穿着唱。陆敏把暖气调大了一点，请钢琴旁的人先帮她发谱子。她站在温度计旁看了几眼，数字还停在 18。她手都搭回旋钮上了，又松开，等前一次调节慢慢起作用。过了一会儿，数字跳到了 19。",
+      "隔壁收完椅子，后门终于关住了。指挥翻到第一页时，陆敏见数字走到了 20，还在升。冷风进得少了，暖气却还开在刚才的位置。她等到 21 度就把暖气收小一些，留下来又看了几次。温度计短暂到了 22，后来才回到 21 附近。",
+      "第二遍唱完，最外排那人的外套已经搁到了椅背上。陆敏接过自己的谱子，找了个位子坐下来。从那儿正好能看见墙上的温度计。"
     ],
     "conceptName": "Process control",
     "conceptNameZh": "过程控制",
     "explanationParagraphs": [
-      "Process control can be understood through a simple closed loop: measure the controlled result, compare it with a target, and then change a manipulated input so the process moves back toward the target after a disturbance.",
-      "Here the outlet drops from 60 °C to 57 °C, a deviation of 3 °C, so Lin Cheng increases steam. As the incoming material warms, she reduces it again. The 3 °C difference tells her the size of the temperature error; it does not by itself calculate how far to open the valve. The response takes time, and large, repeated corrections made too quickly can cause fluctuations."
+      "Process control can use the difference between a measured value and its target to decide what to do next. Grace wants 21 degrees, sees 18 and adds a little heat, then waits for the temperature to respond. The closed door lets less heat escape. As the reading climbs, she turns the heat down. Measure, adjust and check the response again. That is feedback control. Room temperature takes time to respond, and it can keep rising briefly after she turns the heater down."
     ],
     "explanationParagraphsZh": [
-      "过程控制可用一个简单闭环理解：测量被控制的结果，与目标比较，再改变可操纵输入，使扰动发生后过程重新靠近目标。",
-      "本例出口温度从60℃降到57℃，偏差为3℃，林澄因而增加蒸汽；原料随后回温，她又减少蒸汽。3℃只告诉她温度偏了多少，不能单靠这个数字推算阀门该开多少。动作存在响应延迟，过快、过大的反复修正也可能造成波动。"
+      "过程控制可用实测值与目标值的差来决定下一次操作。陆敏把 21 度当成目标，读到 18 度就多加一点热，再等温度回应。后门关上后，屋子散热变少，她看读数回升后把热量收小。量一次、调一次、再看实际变化，这就是反馈控制。房间的温度有滞后，即使已经收小暖气，短时间内还可能继续升。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "本篇讲过程控制中最基本的反馈入口：进料等外部条件变化会使固定操作量不再维持目标，因此需要测量过程结果，与目标比较，再调整可控输入。故事中的60℃只是虚构淋酱灌装工作温度，不代表灭菌、食安或完整质量保证。",
-    "overall": "This article introduces a basic feedback loop in process control: when feed or other external conditions change, a fixed operating input may no longer hold the process at its target, so the measured result is compared with the target and a controllable input is adjusted. The 60 °C value in this fictional example is only a filling working temperature for the sauce; it is not a sterilization, food-safety, or complete quality guarantee.",
+    "overallZh": "合唱团提着谱子来了，外套却没人脱。昨天好用的暖气旋钮位置，今天只把屋子暖到 18 度。",
+    "overall": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today.",
     "moduleZh": {
-      "intro": "看同一名操作员怎样根据出口温度改变下一次蒸汽操作，区分工作目标、被测结果与可调输入。",
-      "diagramTitle": "进料变冷以后，为什么固定蒸汽位置不再够用",
+      "intro": "把设定目标、实际读数和调整动作分开看。",
+      "diagramTitle": "排练室温度怎样回到 21 度附近",
       "diagramSteps": [
-        "原料条件稳定时，固定蒸汽位置能让出口温度维持在目标附近",
-        "较冷原料进入后，测得出口温度从目标附近下降到约57℃",
-        "林澄增加蒸汽，并等待过程经过响应时间后再判断结果",
-        "原料逐渐回温后，温度开始超过目标，她再把蒸汽收回",
-        "后续每批根据测量结果继续修正，而不把某个阀位当成永久答案"
+        "定下目标",
+        "看实际温度",
+        "加一点热",
+        "等读数变化",
+        "收小并复查"
       ],
       "diagramStepNotes": [
-        "旧方法曾有效，因为此前进料条件变化较小。",
-        "57℃是触发人物改变动作的虚构可见偏差。",
-        "控制动作到温度变化之间存在延迟，不能假设立即生效。",
-        "同一加热量在扰动变化后可能从不足变成过量。",
-        "故事只展示基本反馈，不展开PID、控制器整定或完整工程设计。"
+        "排练时希望屋里在 21°C 附近。",
+        "后门频繁开启，原来的旋钮位置只让温度计显示 18°C。",
+        "陆敏把暖气稍微开大。",
+        "暖气刚调过时读数还没变。后来门关住，温度继续升。",
+        "读数到 21°C 时收小暖气，继续观察短暂升到 22°C 后怎样变化。"
       ],
       "mapping": [
-        "出口温度表 → 被持续观察的过程结果。",
-        "60℃工作线 → 本故事设定的灌装目标。",
-        "蒸汽阀 → 可由操作员改变的输入。",
-        "堆起的空瓶 → 为等待过程响应付出的生产代价。"
+        "墙上温度计 → 实际测量。",
+        "21 度的目标和暖气旋钮 → 对照的目标与能调的输入。"
       ],
-      "boundary": "60℃仅是本虚构场景的灌装工作温度，不代表灭菌、安全或全部产品质量。真实过程还可能受浓度、流量、环境等变量影响；单一温度测量只能支持这个缩小后的反馈例子。响应延迟意味着过度频繁修正可能带来振荡或不稳定。",
-      "reflection": "如果明天原料反而比平时更暖，沿用今天最后的蒸汽位置为什么仍可能把出口温度推离目标？"
+      "boundary": "控制能通过反复测量和调整改善温度。门若一直开着而暖气已到最大，房间仍可能达不到目标。只有一支温度计时，也只能直接知道它所在位置的读数。",
+      "reflection": "社区活动室的空调目标是 24°C。室外很热，开窗后屋里升到 27°C。空调调强后一时还是偏高，后来窗关上。值班人下一步看什么、何时再调，为什么？"
     },
     "module": {
-      "intro": "Follow how the same operator changes her next steam adjustment from the outlet reading, keeping the target, measured result, and controllable input distinct.",
-      "diagramTitle": "Why a Fixed Steam Setting Stops Working When the Feed Arrives Colder",
+      "intro": "Keep the target, the reading and the adjustment distinct.",
+      "diagramTitle": "How the rehearsal room gets back near 21 degrees",
       "diagramSteps": [
-        "When feed conditions are stable, a fixed steam position keeps the outlet temperature near the target",
-        "After colder material enters, the measured outlet temperature falls from near the target to about 57 °C",
-        "Lin Cheng increases steam and waits through the process response time before judging the result",
-        "As the material gradually warms, temperature starts to exceed the target and she reduces steam again",
-        "For later batches, she continues correcting from measured results rather than treating one valve position as permanent"
+        "Set a target",
+        "Read the actual temperature",
+        "Add a little heat",
+        "Give the room time to respond",
+        "Turn the heat down and check again"
       ],
       "diagramStepNotes": [
-        "The old method had worked because previous feed conditions varied relatively little.",
-        "About 57 °C is the fictional visible deviation that changes the character's action.",
-        "There is a delay between changing the steam and seeing the temperature response.",
-        "The same heating input can shift from insufficient to excessive as the disturbance changes.",
-        "The story shows only basic feedback and does not teach PID control, controller tuning, or complete engineering design."
+        "The choir wants the room around 21°C.",
+        "With the back door opening repeatedly, the usual heater setting leaves the reading at 18°C.",
+        "Grace turns the heater up a little.",
+        "The reading barely moves at first. Later the door stays shut and the temperature climbs.",
+        "At 21°C she turns the heat down and checks what happens after it briefly reaches 22°C."
       ],
       "mapping": [
-        "Outlet temperature display → the process result being observed.",
-        "60 °C working line → the filling target defined for this fictional story.",
-        "Steam valve → the input the operator can manipulate.",
-        "Piled-up empty bottles → the production cost of waiting for the process to respond."
+        "The wall thermometer → The measured value.",
+        "The goal of 21 degrees and the heater dial → The target and the input Grace can adjust."
       ],
-      "boundary": "The 60 °C value is only the working filling temperature in this fictional scenario; it does not represent sterilization, safety, or total product quality. A real process may also depend on concentration, flow, ambient conditions, and other variables. This simplified example supports only the feedback idea based on one measured temperature. Response delay also means overly frequent correction can cause oscillation or instability.",
-      "reflection": "If tomorrow's raw material arrives warmer than usual, why could copying today's final steam position still push the outlet temperature away from the target?"
+      "boundary": "Repeated checks and adjustments can help. If the door stays open and the heater is already at full power, the room may stay below target. One thermometer directly measures the temperature only where it sits.",
+      "reflection": "A community room’s air conditioning is set for 24°C. It is hot outside, and with an open window the room reaches 27°C. The reading stays high for a while after the cooling is turned up. Then the window is closed. What would you check now, when would you adjust again, and why?"
     },
     "referencesZh": [
       {
@@ -17883,10 +17857,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor using13perspectives; four separate actual ordinary ChatGPT Extra High stages per article."
     },
     "collection": "field-core-fables",
-    "storyBody": "On Monday morning, Lin Cheng needs to fill a batch of raspberry sauce before lunch for an afternoon pickup. Just after a container from cold storage is connected, the nozzle starts pulling the sauce into strands, leaving the bottle rims less clean than before. More empty bottles are still coming toward her. The process card calls for an outlet temperature around 60 °C for consistent filling of this batch. For the previous two weeks, similar incoming conditions had let her leave the steam valve in one position, glance at the display, and go help with packing.\n\nShe checks the display: the temperature has fallen from near 60 °C to around 57 °C. Material is still feeding gradually from the container into the heated vessel, while the valve remains at its usual position. Lin Cheng holds the next row of empty bottles outside the conveyor and lets the filled ones move on. She increases steam, wipes sauce from the nozzle, and waits for the temperature to respond before restarting.\n\nEmpty bottles pile up behind her while the temperature slowly begins to recover. As it approaches 60 °C, she restarts filling. But after a while, the material still waiting in the container gradually warms in the workshop, and the outlet temperature starts to move above the target. The extra heating that had rescued production a short time earlier is now too much. Lin Cheng turns the steam back down slightly and waits for the next reading instead of leaving it at the setting that worked a moment ago.\n\nThe remaining containers arrive at different temperatures. Lin Cheng watches the outlet before deciding how to adjust. A packing colleague calls over, “We could use another pair of hands.” She has already turned toward the boxes when she notices that the temperature is still rising. She asks the colleague to fold the empty cartons first and stays beside the valve. She stops making large adjustments at every small display movement; the previous action needs time to show its effect. Only when the reading stops drifting away does she go to move boxes. Two jobs she once combined with an occasional glance now have to take turns.\n\nNear noon, the last row of bottles passes through the filler and the truck schedule is not missed. Lin Cheng wipes away yesterday's fixed valve mark from the control board, leaving only the 60 °C working target and that day's temperature record. The batch-quality inspection sheet beside it still waits for its own signature; the temperature record is complete, while the batch-release field is still blank.",
-    "storyBodyZh": "周一上午，林澄要在午餐前灌完一批覆盆子淋酱，下午的货车已排好取货时间。第二桶原料刚从冷库接上，灌装嘴就开始把酱拖成细线，瓶口不再像刚才那样干净。她身后的空瓶还在往前送。工艺卡要求出口保持在60℃附近，便于这批酱稳定灌装；过去两周原料条件相近，蒸汽阀停在同一位置就够了，她偶尔看表，还能去另一头帮忙装箱。\n\n她看温度表，读数已经从接近60℃掉到57℃附近。原料桶还在慢慢往加热罐里供料，阀门却仍是平常的位置。林澄把下一排空瓶挡在输送带外，让已经装好的先走。她把蒸汽开大一些，没有马上重新开线，而是擦掉瓶嘴上的酱，等温度真正有反应。\n\n空瓶在她身后越堆越高，温度终于慢慢往回升。接近60℃时，她重新启动灌装。可又过了一阵，桶里还没送入罐的原料在车间里逐渐回温，出口温度开始越过目标继续上走。刚才把生产救回来的加热量，这时反而显得太多。林澄把蒸汽收回一点，继续看下一次读数，而不是守着刚才那个位置不动。\n\n上午剩下的原料温度各不相同，林澄先看出口的变化，再决定怎么调。装箱的同事过来喊她：“这边也缺双手。”她本来已经转身，温度表却还在往上走，于是请同事先把空箱折好，自己留在阀门旁。她不再追着每一次小跳动大幅拧阀；前一次动作得有时间显现。等读数不再往外偏，她才腾出手搬箱子。原来偶尔看一眼就能兼顾的两件工作，现在只好轮着做。\n\n临近中午，最后一排瓶子通过灌装机，货车时间没有被错过。林澄擦掉操作板上昨天留下的固定阀位记号，只留下60℃工作目标和当天的温度记录。旁边那张批次质量检验单仍照常等人签字；温度记录已写齐，批次放行处还空着。",
-    "explanation": "Process control can be understood through a simple closed loop: measure the controlled result, compare it with a target, and then change a manipulated input so the process moves back toward the target after a disturbance.\n\nHere the outlet drops from 60 °C to 57 °C, a deviation of 3 °C, so Lin Cheng increases steam. As the incoming material warms, she reduces it again. The 3 °C difference tells her the size of the temperature error; it does not by itself calculate how far to open the valve. The response takes time, and large, repeated corrections made too quickly can cause fluctuations.",
-    "explanationZh": "过程控制可用一个简单闭环理解：测量被控制的结果，与目标比较，再改变可操纵输入，使扰动发生后过程重新靠近目标。\n\n本例出口温度从60℃降到57℃，偏差为3℃，林澄因而增加蒸汽；原料随后回温，她又减少蒸汽。3℃只告诉她温度偏了多少，不能单靠这个数字推算阀门该开多少。动作存在响应延迟，过快、过大的反复修正也可能造成波动。"
+    "storyBody": "Grace set the heater where she usually left it and hurried out to meet the choir. Ten minutes later, singers were still in their coats, leafing through their music. The wall thermometer showed 18 degrees. By now the room would normally be at 21. People were carrying chairs through the back door, and cold air was coming in along the corridor into the rehearsal room.\n\nThe singer at the end of the front row held down his music with both hands. Could he keep his coat on to sing? Grace turned the heater up a little and asked the person by the piano to hand out the music for her. The thermometer stayed at 18. She put her hand back on the dial, then let go and gave the first adjustment time to change the reading. After a while it ticked up to 19.\n\nThe people next door finished with the chairs. The back door finally stayed shut. The conductor turned to page one as the reading reached 20. It was still climbing. Less cold air was coming in and the heater was still turned up. When the reading reached 21, Grace turned the heat down a little and stayed to check it. It briefly reached 22 before settling back around 21.\n\nAfter the second run-through the singer’s coat was hanging over the back of his chair. Grace took her copy of the music and found a seat. From there she could see the thermometer on the wall.",
+    "storyBodyZh": "陆敏把暖气开到平常的位置，赶去门口接合唱团。十分钟后她回到排练室，歌手们还裹着外套翻谱子。墙上温度计显示 18 度。平时屋里这时该有 21 度，今天搬椅子的人不停开后门，门外的冷风顺着走廊吹进了排练室。\n\n坐在最外排的人把谱子按在膝盖上，抬头问能不能把外套穿着唱。陆敏把暖气调大了一点，请钢琴旁的人先帮她发谱子。她站在温度计旁看了几眼，数字还停在 18。她手都搭回旋钮上了，又松开，等前一次调节慢慢起作用。过了一会儿，数字跳到了 19。\n\n隔壁收完椅子，后门终于关住了。指挥翻到第一页时，陆敏见数字走到了 20，还在升。冷风进得少了，暖气却还开在刚才的位置。她等到 21 度就把暖气收小一些，留下来又看了几次。温度计短暂到了 22，后来才回到 21 附近。\n\n第二遍唱完，最外排那人的外套已经搁到了椅背上。陆敏接过自己的谱子，找了个位子坐下来。从那儿正好能看见墙上的温度计。",
+    "explanation": "Process control can use the difference between a measured value and its target to decide what to do next. Grace wants 21 degrees, sees 18 and adds a little heat, then waits for the temperature to respond. The closed door lets less heat escape. As the reading climbs, she turns the heat down. Measure, adjust and check the response again. That is feedback control. Room temperature takes time to respond, and it can keep rising briefly after she turns the heater down.",
+    "explanationZh": "过程控制可用实测值与目标值的差来决定下一次操作。陆敏把 21 度当成目标，读到 18 度就多加一点热，再等温度回应。后门关上后，屋子散热变少，她看读数回升后把热量收小。量一次、调一次、再看实际变化，这就是反馈控制。房间的温度有滞后，即使已经收小暖气，短时间内还可能继续升。"
   },
   {
     "id": "0712-treatment-train",
@@ -17895,89 +17869,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0712",
     "fieldTitle": "Environmental protection technology",
     "fieldTitleZh": "环境保护技术",
-    "title": "The Second Spare Filter",
-    "titleZh": "没拆开的第二支滤芯",
-    "summary": "After rain, a community repair station needs to wash more than twenty bicycles covered in grit. The fine filter that had normally been sufficient clogs quickly. Ji Lan routes this wash water—after visible chain oil has already been wiped off and without emulsifying degreaser—through grit settling, free-oil separation, and then fine filtration. The upstream stages remove coarse solids and floating free oil before they reach the new downstream filter, at the cost of more space, sludge removal, oil collection, and maintenance.",
-    "summaryZh": "社区维修站雨后要洗二十多辆满是砂泥的单车，原本够用的细滤芯很快堵住。季岚把这批预先干擦过明显链条油、且未使用乳化型除油剂的清洗回水，依次经过沉砂、自由油分离和细滤；前段先拿走粗砂与浮油，让新的后段滤芯承受更小负荷，但增加了清泥、收油和占地。",
+    "title": "The Bell Rang Twice",
+    "titleZh": "铃只响了两下",
+    "summary": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel.",
+    "summaryZh": "外公做的磨坊只响了两下。陈遥换了粗网，铃有望响起来，砂子却一路滑到了水车边。",
     "storyParagraphs": [
-      "After a night of rain, more than twenty shared bicycles are lined up outside the community repair station. Ji Lan has promised to have them washed, checked, and returned to their racks before evening, but a little over an hour into cleaning, the spray gun begins to lose flow. The filter fitted fresh that morning is already struggling. The gauge by the pump shows a growing pressure difference across the filter—the water is finding it harder to pass through, which usually means the filter is becoming clogged. Only two spare filters remain in storage.",
-      "As usual, the mechanics first wipe thick oil from chains and sprockets with cloths and collect water containing degreaser separately. This return stream comes only from the plain-water pre-rinse. Ji Lan opens the clogged filter: its folds contain grit and a little sticky oil. She leaves a clear bucket of return water by the door. By the time two more bicycles have passed, coarse sand has settled and scattered oil droplets float on top. A mechanic points at the spare filters. “The afternoon bikes aren’t here yet.”",
-      "She pauses the cleaning line for about ten minutes and first puts the spare filter back on the shelf. The station already has a grit-settling tank and a small oil/water separator, although they are not usually connected to this line for small washing jobs. Ji Lan routes the water through the settling tank first, then through the separator, and only then installs a new fine filter of the same type downstream. When the pump restarts, spray flow returns and the row of bicycles outside begins moving again. Someone asks where the parts boxes will go. She points to an empty shelf: making room for the two treatment units also means rearranging everyday storage.",
-      "Several mountain bikes arriving in the afternoon bring in more fine mud and a small amount of residual free oil. Mud slowly collects in the first tank, while an oil layer appears on the separator surface. Ji Lan removes the accumulated upstream material according to the maintenance routine so that the next load does not continue passing downstream. The removed old filter stays in the used-parts box. The new fine filter remains in service, and its pressure difference rises much more slowly than it did in the morning.",
-      "The new arrangement takes up space along the wall, and someone must shovel out grit, collect free oil, and handle the wastes after closing. By the time the last bicycle returns to its rack that evening, only one of the two spare filters has been used. Ji Lan tightens the reuse-water container lid. Its label still reads “maintenance pre-rinse water.” She adds a line to the filtration record beside it; the label stays the same."
+      "The bell rang twice and stopped. Nora could see wet paper leaves plastered against the filter cloth. Water was backing up, with only a trickle reaching the mill. The craft fair was opening in ten minutes. Nora had saved Grandad a seat next to the children so they could hear the wooden mill he’d made. Every time the wheel went around, a wooden tab on its axle struck the bell.",
+      "She took out the cloth filter and put in a coarse screen borrowed from the kitchen. She’d put paper leaves and clean, fine sand into the model to show the children what a stream can carry. The screen caught the leaves and water began to run freely again. She was about to call Grandad over when a little sand slid down the chute all the way to the wheel. The cloth had been enough when there was only a little sand. A fresh piece would soon have leaves stuck to it too.",
+      "Grandad tried out a chair in the front row. Nora took two jugs filled to the same level, with the same amount of paper leaves and sand in each. She poured the first jug through a clean filter cloth on its own. As soon as a few leaves stuck, the water beneath it slowed to a trickle. For the second jug she put the coarse screen first and used another clean piece of the same cloth behind it. The leaves stayed in the screen, only sand reached the cloth, and the water ran freely down the chute. Now she had one more thing to clean at the end of the fair. She found a saucer for the wet leaves.",
+      "When the doors opened, a child leaned in close. “One, two, three…” He got to six, then Grandad raised a finger for him to listen for the next ring."
     ],
     "storyParagraphsZh": [
-      "一场夜雨后，社区维修站门口排了二十多辆共享单车。季岚答应傍晚前把它们洗净、检查后送回车架，可清洗才过一个多小时，洗车枪的水流就开始变弱。早上刚换上的滤芯这么快就不够用了。泵旁的表显示滤芯前后的压力差越来越大——水越来越难穿过去，通常意味着滤芯正被堵住。仓库里只剩两支备用滤芯。",
-      "师傅们照旧先用布擦掉链条和飞轮上的厚油，带除油剂的水另外收集。这条回水只来自用清水预冲的步骤。季岚拆开堵住的滤芯，褶皱里塞着砂泥，还黏着少量油。她舀一桶回水放在门边，等同事推过两辆车再看，粗砂已经沉到底部，水面上还浮着零散油滴。师傅指了指架上的备用件：“下午的车还没来呢。”",
-      "她让清洗队伍停了十来分钟，先把备用滤芯放回架上。站里原本就有沉砂槽和小型油水分离器，只是平时少量洗车时没有串到这条线上。季岚把回水先送进沉砂槽，再经过分离器，最后才换上一支同款的新细滤芯。重新开泵后，洗车枪恢复了流量，门外的车队继续往前挪。有人问墙边的零件箱放哪儿，她指了指架子的空层；腾出这两个处理位置，连日常收纳也得跟着挪。",
-      "下午几辆山地车带进更多细泥和少量残余自由油。沉砂槽底慢慢堆起泥层，分离器表面也收集到一层油。季岚按维护要求把前段积存物清走，目的是别让接下来的负荷继续压到后段；拆下的旧滤芯留在废件箱里。新的细滤芯一直留在系统里，压力差上升得比上午慢得多。",
-      "新流程也带来麻烦：墙边少了一块放零件箱的位置，收工后还得有人铲泥、收自由油并处理这些废物。傍晚最后一辆车推回车架时，两支备用滤芯只用掉一支。季岚把回用水桶盖拧紧，标签仍写着“维修预冲洗用水”；桶边的过滤记录添了一行，标签没有换。"
+      "铃响了两下，停了。陈遥看见几片湿纸叶紧贴在滤布上，水在布前越积越高，只有一小股流向磨坊。离手作展开门还有十分钟。她特意请外公坐在孩子们旁边，想让大家听听他做的木头磨坊。水车每转一圈，轴上的一小片木头就会碰一下铃。",
+      "她把滤布拿下来，换上厨房借来的粗网。她想给孩子们看小河会带来什么，刚才在模型的水里放了纸叶和干净的细砂。粗网兜住了纸叶，水又跑起来。她弯下腰刚要叫外公来看，一小撮砂子已经顺着斜槽滑到了轮叶边上。平时只有一点细砂，一块布就够了。今天再换一块新布，纸叶还会贴上去。",
+      "外公在第一排试了试椅子。陈遥拿来两壶水，装得一样满，每壶都放同样多的纸叶和细砂。第一壶只过一块干净的滤布。头几片叶子一贴上去，布底下的水就细了。她把粗网放在滤布前面，给第二壶也换上一块同样干净的布。叶子全留在网里，布上只落了砂，这一壶的水顺顺当当地过了斜槽。收摊前得多清一样东西，她找了个碟子，专门放清出来的湿叶子。",
+      "门开以后，一个小孩趴近了数：“一、二、三……”他数到六，外公竖起一根手指，示意他听下一声。"
     ],
     "conceptName": "Treatment train",
     "conceptNameZh": "处理工艺链",
     "explanationParagraphs": [
-      "A treatment train links units with different functions according to water characteristics and the treatment goal. Contaminants removed in an upstream stage reduce the load on later stages, so both unit selection and sequence depend on the incoming water.",
-      "Here grit settles first, gravity-separable free oil is removed next, and remaining particles are fine-filtered last. If oil is emulsified, a simple oil/water separator has limited effectiveness; clear appearance also does not prove that the water is potable or suitable for discharge."
+      "A treatment train links stages that do different jobs. In the model, the coarse screen catches paper leaves first, and the cloth catches fine sand the screen lets through. The first stage changes what reaches the second, so leaves don’t cover the cloth as quickly."
     ],
     "explanationParagraphsZh": [
-      "处理工艺链把不同作用的处理单元按水质和目标衔接起来；前段去除的污染物会降低后段负荷，因此单元选择和顺序都与原水特征有关。",
-      "本例先沉砂，再分离可重力分开的自由油，最后细滤颗粒。若油已被乳化，简单油水分离器效果有限；清澈外观也不能证明水可饮用或符合排放要求。"
+      "把几种各有所长的处理单元接在一起，就是处理工艺链。在这个模型里，粗网先拦大纸叶，后面的滤布再拦下它能留住的细砂。粗网改变了到达滤布的东西，叶片就不会那么快糊在细布上。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "本篇讲处理工艺链的一个入口：不同单元针对不同污染物或负荷，前一段先去除一部分物质，会改变后一段需要承担的工作。虚构场景只处理预先干擦后、以砂泥和少量自由油为主的维修清洗回水，并不把简单重力分油用于乳化油或溶解污染物。",
-    "overall": "This article introduces one idea behind a treatment train: different units address different contaminants or loads, and material removed upstream changes the burden carried by downstream treatment. The fictional scenario is limited to maintenance wash water that has already had obvious oil wiped off and is dominated by grit plus a small amount of separable free oil; it does not treat simple gravity separation as a solution for emulsified oil or dissolved contaminants.",
+    "overallZh": "外公做的磨坊只响了两下。陈遥换了粗网，铃有望响起来，砂子却一路滑到了水车边。",
+    "overall": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel.",
     "moduleZh": {
-      "intro": "只追踪三类可见负荷：会沉的砂泥、可漂浮分离的自由油，以及最后仍需细滤的颗粒。",
-      "diagramTitle": "为什么先拿走砂泥和自由油，会让后段滤芯更耐用",
+      "intro": "先弄清楚水里有什么，以及各段能留下什么。",
+      "diagramTitle": "粗网怎样帮后面的滤布",
       "diagramSteps": [
-        "先辨认来水中的可沉砂泥、可浮自由油与较细悬浮颗粒",
-        "用沉砂槽先拿走较重砂泥，降低后续固体负荷",
-        "让可分离自由油在油水分离器中聚集并被收走",
-        "同款细滤芯再承担前段留下的较细颗粒",
-        "按积泥、收油和压差记录维护各单元，保持整串处理可用"
+        "看水里带来什么",
+        "只过细布",
+        "让水先过粗网",
+        "让滤布接着处理",
+        "照看两处留下来的东西"
       ],
       "diagramStepNotes": [
-        "本例是清水预冲回水，明显油污先干擦，除油剂水另收；不是把所有油都当成自由油。",
-        "被先拿走的砂泥留在槽底，不会再全部进入最后的滤芯。",
-        "油已乳化或溶解时，简单重力分离不能替代所需的其他处理。",
-        "旧滤芯和替换滤芯同款；恢复流量靠换新，减慢后续积污还依赖前段减负。",
-        "增加设备也增加占地、清理和废物处理，不能只看末端水色。"
+        "两壶水带来同样多的纸叶和细砂。",
+        "细布能留住细砂，纸叶贴上去却很快拖慢水流。",
+        "粗网拦住纸叶，细砂随水进入下一段。",
+        "细布主要接到砂子，示范中的水还能顺畅流向磨坊。",
+        "多了一层，就多一个要检查和清理的地方。"
       ],
       "mapping": [
-        "堵泥的旧滤芯 → 单一后段承担过多负荷的结果。",
-        "沉砂槽底的泥 → 前段去除的较重固体。",
-        "油水分离器表面的油 → 可由重力分离的自由油。",
-        "只用掉一支备用滤芯 → 前段减负后后段负荷变化的可见结果。"
+        "粗网 → 前段先去除会堵住细布的大碎片。",
+        "滤布 → 后段处理粗网会放过去的细砂。",
+        "两壶水 → 在这个模型里，对照同样的来水如何影响滤布和水流。"
       ],
-      "boundary": "处理单元必须按实际污染物和回用/排放目标选择。本例的简单油水分离只针对可分离自由油，不适用于已被乳化的油，也不能去除所有溶解物。水更清或滤芯更耐用都不能证明达到饮用水或排放标准；本故事的目标仅是维修站规定的预冲洗回用。",
-      "reflection": "如果下一批回水几乎没有油、主要是大量砂泥，你会优先加强哪一段，为什么不能仅因为这篇故事出现过油水分离器就把它当成固定答案？"
+      "boundary": "先粗后细适合故事里大小不同的固体。真实系统要按来水、流量和出水用途选工序。这个小模型只展示拦住部分固体，水流顺畅也只说明它还能推水车。",
+      "reflection": "艺术教室准备回用冲洗水来洗工具。粗网挡住了纸片，水里仍有很轻的细屑。你会先问清哪些情况，再判断粗网后面该接什么？"
     },
     "module": {
-      "intro": "Track only three visible loads: grit that can settle, free oil that can be separated at the surface, and remaining particles that still reach the fine filter.",
-      "diagramTitle": "Why Removing Grit and Free Oil Upstream Helps the Downstream Filter Last Longer",
+      "intro": "Start by asking what the water carries and what each stage can catch.",
+      "diagramTitle": "How the coarse screen helps the cloth filter",
       "diagramSteps": [
-        "Identify settleable grit, separable free oil, and finer suspended particles in the incoming water",
-        "Remove heavier grit first to reduce the solids load on later units",
-        "Collect and remove separable free oil in the oil/water separator",
-        "Let the same type of fine filter handle the finer particles left after pretreatment",
-        "Maintain the units using collected grit, oil, and pressure-difference records"
+        "Check what comes in",
+        "Try the cloth alone",
+        "Send the water through the screen first",
+        "Let the cloth take the next stage",
+        "Clear away what each stage collects"
       ],
       "diagramStepNotes": [
-        "This stream is a plain-water pre-rinse; visible oil is wiped first and degreaser water is collected separately. Not every oil is separable free oil.",
-        "Grit retained in the settling tank no longer all reaches the last filter.",
-        "Simple gravity separation cannot replace other treatment needed for emulsified or dissolved oil.",
-        "The removed and replacement filters are the same type. Replacement restores flow; pretreatment reduces later loading.",
-        "More units also require space, cleaning, and waste handling; appearance alone is not the goal."
+        "Both jugs contain the same amounts of paper leaves and fine sand.",
+        "It can catch sand, but paper leaves stick to it and slow the flow.",
+        "The screen holds the leaves and lets the fine sand pass.",
+        "Mostly sand reaches the cloth. Water can still flow freely towards the model mill.",
+        "An extra stage adds another place to inspect and clean."
       ],
       "mapping": [
-        "Grit-filled old filter → the result of one downstream unit carrying too much load.",
-        "Mud at the bottom of the settling tank → heavier solids removed upstream.",
-        "Oil on the separator surface → free oil that can be separated by gravity.",
-        "Only one spare filter used → a visible result of reduced downstream loading."
+        "Coarse screen → The first stage takes out the larger pieces that can block the cloth.",
+        "Filter cloth → The next stage catches fine sand that passes the screen.",
+        "Two jugs → A comparison of how the same incoming mixture affects the cloth and water flow in this model."
       ],
-      "boundary": "Treatment units must be chosen according to the actual contaminants and the intended reuse or discharge goal. The simple oil/water separation in this example applies only to separable free oil, not emulsified oil, and it does not remove all dissolved substances. Clearer water or longer filter life does not demonstrate drinking-water or discharge compliance; the goal in this story is only the repair station's defined pre-rinse reuse.",
-      "reflection": "If the next batch of wash water contains almost no oil and is dominated by large amounts of grit, which stage would you prioritize, and why should the presence of an oil/water separator in this story not make it a fixed answer?"
+      "boundary": "Coarse before fine fits the mix of solid particles here. Real systems need stages suited to the incoming water, flow and intended use. The model shows how some solids are caught and whether enough water gets through to turn a wheel.",
+      "reflection": "An art room plans to reuse rinse water for washing tools. A screen has caught the paper scraps, but the water still carries lightweight flecks. What would you want to know before deciding what should come after the screen?"
     },
     "referencesZh": [
       {
@@ -18022,10 +17990,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor using13perspectives; four separate actual ordinary ChatGPT Extra High stages per article."
     },
     "collection": "field-core-fables",
-    "storyBody": "After a night of rain, more than twenty shared bicycles are lined up outside the community repair station. Ji Lan has promised to have them washed, checked, and returned to their racks before evening, but a little over an hour into cleaning, the spray gun begins to lose flow. The filter fitted fresh that morning is already struggling. The gauge by the pump shows a growing pressure difference across the filter—the water is finding it harder to pass through, which usually means the filter is becoming clogged. Only two spare filters remain in storage.\n\nAs usual, the mechanics first wipe thick oil from chains and sprockets with cloths and collect water containing degreaser separately. This return stream comes only from the plain-water pre-rinse. Ji Lan opens the clogged filter: its folds contain grit and a little sticky oil. She leaves a clear bucket of return water by the door. By the time two more bicycles have passed, coarse sand has settled and scattered oil droplets float on top. A mechanic points at the spare filters. “The afternoon bikes aren’t here yet.”\n\nShe pauses the cleaning line for about ten minutes and first puts the spare filter back on the shelf. The station already has a grit-settling tank and a small oil/water separator, although they are not usually connected to this line for small washing jobs. Ji Lan routes the water through the settling tank first, then through the separator, and only then installs a new fine filter of the same type downstream. When the pump restarts, spray flow returns and the row of bicycles outside begins moving again. Someone asks where the parts boxes will go. She points to an empty shelf: making room for the two treatment units also means rearranging everyday storage.\n\nSeveral mountain bikes arriving in the afternoon bring in more fine mud and a small amount of residual free oil. Mud slowly collects in the first tank, while an oil layer appears on the separator surface. Ji Lan removes the accumulated upstream material according to the maintenance routine so that the next load does not continue passing downstream. The removed old filter stays in the used-parts box. The new fine filter remains in service, and its pressure difference rises much more slowly than it did in the morning.\n\nThe new arrangement takes up space along the wall, and someone must shovel out grit, collect free oil, and handle the wastes after closing. By the time the last bicycle returns to its rack that evening, only one of the two spare filters has been used. Ji Lan tightens the reuse-water container lid. Its label still reads “maintenance pre-rinse water.” She adds a line to the filtration record beside it; the label stays the same.",
-    "storyBodyZh": "一场夜雨后，社区维修站门口排了二十多辆共享单车。季岚答应傍晚前把它们洗净、检查后送回车架，可清洗才过一个多小时，洗车枪的水流就开始变弱。早上刚换上的滤芯这么快就不够用了。泵旁的表显示滤芯前后的压力差越来越大——水越来越难穿过去，通常意味着滤芯正被堵住。仓库里只剩两支备用滤芯。\n\n师傅们照旧先用布擦掉链条和飞轮上的厚油，带除油剂的水另外收集。这条回水只来自用清水预冲的步骤。季岚拆开堵住的滤芯，褶皱里塞着砂泥，还黏着少量油。她舀一桶回水放在门边，等同事推过两辆车再看，粗砂已经沉到底部，水面上还浮着零散油滴。师傅指了指架上的备用件：“下午的车还没来呢。”\n\n她让清洗队伍停了十来分钟，先把备用滤芯放回架上。站里原本就有沉砂槽和小型油水分离器，只是平时少量洗车时没有串到这条线上。季岚把回水先送进沉砂槽，再经过分离器，最后才换上一支同款的新细滤芯。重新开泵后，洗车枪恢复了流量，门外的车队继续往前挪。有人问墙边的零件箱放哪儿，她指了指架子的空层；腾出这两个处理位置，连日常收纳也得跟着挪。\n\n下午几辆山地车带进更多细泥和少量残余自由油。沉砂槽底慢慢堆起泥层，分离器表面也收集到一层油。季岚按维护要求把前段积存物清走，目的是别让接下来的负荷继续压到后段；拆下的旧滤芯留在废件箱里。新的细滤芯一直留在系统里，压力差上升得比上午慢得多。\n\n新流程也带来麻烦：墙边少了一块放零件箱的位置，收工后还得有人铲泥、收自由油并处理这些废物。傍晚最后一辆车推回车架时，两支备用滤芯只用掉一支。季岚把回用水桶盖拧紧，标签仍写着“维修预冲洗用水”；桶边的过滤记录添了一行，标签没有换。",
-    "explanation": "A treatment train links units with different functions according to water characteristics and the treatment goal. Contaminants removed in an upstream stage reduce the load on later stages, so both unit selection and sequence depend on the incoming water.\n\nHere grit settles first, gravity-separable free oil is removed next, and remaining particles are fine-filtered last. If oil is emulsified, a simple oil/water separator has limited effectiveness; clear appearance also does not prove that the water is potable or suitable for discharge.",
-    "explanationZh": "处理工艺链把不同作用的处理单元按水质和目标衔接起来；前段去除的污染物会降低后段负荷，因此单元选择和顺序都与原水特征有关。\n\n本例先沉砂，再分离可重力分开的自由油，最后细滤颗粒。若油已被乳化，简单油水分离器效果有限；清澈外观也不能证明水可饮用或符合排放要求。"
+    "storyBody": "The bell rang twice and stopped. Nora could see wet paper leaves plastered against the filter cloth. Water was backing up, with only a trickle reaching the mill. The craft fair was opening in ten minutes. Nora had saved Grandad a seat next to the children so they could hear the wooden mill he’d made. Every time the wheel went around, a wooden tab on its axle struck the bell.\n\nShe took out the cloth filter and put in a coarse screen borrowed from the kitchen. She’d put paper leaves and clean, fine sand into the model to show the children what a stream can carry. The screen caught the leaves and water began to run freely again. She was about to call Grandad over when a little sand slid down the chute all the way to the wheel. The cloth had been enough when there was only a little sand. A fresh piece would soon have leaves stuck to it too.\n\nGrandad tried out a chair in the front row. Nora took two jugs filled to the same level, with the same amount of paper leaves and sand in each. She poured the first jug through a clean filter cloth on its own. As soon as a few leaves stuck, the water beneath it slowed to a trickle. For the second jug she put the coarse screen first and used another clean piece of the same cloth behind it. The leaves stayed in the screen, only sand reached the cloth, and the water ran freely down the chute. Now she had one more thing to clean at the end of the fair. She found a saucer for the wet leaves.\n\nWhen the doors opened, a child leaned in close. “One, two, three…” He got to six, then Grandad raised a finger for him to listen for the next ring.",
+    "storyBodyZh": "铃响了两下，停了。陈遥看见几片湿纸叶紧贴在滤布上，水在布前越积越高，只有一小股流向磨坊。离手作展开门还有十分钟。她特意请外公坐在孩子们旁边，想让大家听听他做的木头磨坊。水车每转一圈，轴上的一小片木头就会碰一下铃。\n\n她把滤布拿下来，换上厨房借来的粗网。她想给孩子们看小河会带来什么，刚才在模型的水里放了纸叶和干净的细砂。粗网兜住了纸叶，水又跑起来。她弯下腰刚要叫外公来看，一小撮砂子已经顺着斜槽滑到了轮叶边上。平时只有一点细砂，一块布就够了。今天再换一块新布，纸叶还会贴上去。\n\n外公在第一排试了试椅子。陈遥拿来两壶水，装得一样满，每壶都放同样多的纸叶和细砂。第一壶只过一块干净的滤布。头几片叶子一贴上去，布底下的水就细了。她把粗网放在滤布前面，给第二壶也换上一块同样干净的布。叶子全留在网里，布上只落了砂，这一壶的水顺顺当当地过了斜槽。收摊前得多清一样东西，她找了个碟子，专门放清出来的湿叶子。\n\n门开以后，一个小孩趴近了数：“一、二、三……”他数到六，外公竖起一根手指，示意他听下一声。",
+    "explanation": "A treatment train links stages that do different jobs. In the model, the coarse screen catches paper leaves first, and the cloth catches fine sand the screen lets through. The first stage changes what reaches the second, so leaves don’t cover the cloth as quickly.",
+    "explanationZh": "把几种各有所长的处理单元接在一起，就是处理工艺链。在这个模型里，粗网先拦大纸叶，后面的滤布再拦下它能留住的细砂。粗网改变了到达滤布的东西，叶片就不会那么快糊在细布上。"
   },
   {
     "id": "0712-source-control",
@@ -18035,46 +18003,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Environmental protection technology",
     "fieldTitleZh": "环境保护技术",
     "mode": "mechanism-explainer",
-    "titleZh": "印刷机旁的空架子",
-    "summaryZh": "周静每周都要交付一百张活动标签，印刷机旁的废纸箱却总是装得很快。她原本打算扩大回收区，开机前的一次调整让她重新安排了时间。",
+    "titleZh": "第十三面旗还在布上",
+    "summaryZh": "舞厅里要十二面旗。小姑娘问门外能不能也挂一面，可十二张纸样从桌头排到桌尾，布已经快用完了。",
     "storyParagraphsZh": [
-      "社区印刷室每周都要给活动中心交100张整版活动标签，每张合格标签用一张同规格纸印制，不拼版。周静最近最常搬的却是机器旁的废纸箱。旧工艺每批领130张纸，100张印成合格标签，另外30张成为废纸，包括试印错位、套印调整和收尾清理用掉的纸。",
-      "多领一些纸并不是谁做错了。机器状态每天都会有小变化，过去边走纸边调整很直接，前面即使废掉几张，后面还有足够纸把100张合格标签做出来。周静原本想把外部回收区再腾大一点，直到有一次开机前，她先多花了一段准备时间，把两组印版的位置校到更接近目标，再开始正式走纸。",
-      "这一轮仍要交同样100张合格标签。结束时，记录上领用115张纸：100张各印成一张合格标签，另外15张是试印和收尾清理产生的废纸。操作员把最后一张废纸放进箱里，顺手掂了掂：“这次确实轻多了。”",
-      "周静没有撤掉废纸箱。那15张废纸照旧送去外部回收。她改了下周的开机安排：先给校准留出时间，再开始印那100张标签。准备会慢一些，操作员要更仔细；机器状态每天不同，下周领纸仍得看实际记录。",
-      "下午，活动中心的人把装着100张标签的纸盒抱走。清洁人员随后拎走废纸箱，原本准备扩回收区用的空架子则被周静推回机器旁，放上了校准工具。她在下周的排班表上，给开机前的准备多留了一格。"
+      "「旗子挂在里面，外头的人怎么知道是这扇门？」赵悦的小女儿隔着玻璃指了指舞厅。沈宜手边摆着十二张一样的三角纸样，今晚乐队头顶正好挂十二面旗。她答应看看布尾还能不能留下一块，给门口也做个记号。",
+      "沈宜照去年做法先把十二个尖对着窗。这样从桌头一路往下剪，剪完一面就能顺手叠上去。摆到第十二张，布尺正好指着三米。剩下的布可以留着下次用，可做一面门旗嫌短。赵悦去找装碎布的筐，说还是请收布的人多带一个袋子吧。",
+      "沈宜把布边卷回来时，一张纸样从桌上转了半圈。尖头刚好进了旁边两个纸样中间的空当。这匹素蓝布顺着两个方向摸起来都一样。她把隔一个的纸样转过去，一个一个挪，给缝边留出位置。布宽没变，纸样还是那十二张。这回布尺只走到两米四。省下来的六十厘米还是全幅的，够做一面门旗。",
+      "重新排纸样多花了一会儿。两人剪完，先把十二面一样大的旗送进舞厅。赵悦把留下的碎布放进原来的筐，等人来收。沈宜另从桌边那整段布上剪了一面大的，让小姑娘自己拿去挑地方。晚上，乐队还在试音，玻璃门上已经有一面蓝旗在往来的人头顶飘。"
     ],
-    "overallZh": "本篇用相同合格产出下的纸张平衡说明源头控制的一个入口：通过改变材料、设备或生产步骤，在废物进入废物流之前减少其产生，与对已经产生的残余物进行回收或末端处理是不同阶段的动作。两者可以同时存在。",
+    "overallZh": "舞厅里要十二面旗。小姑娘问门外能不能也挂一面，可十二张纸样从桌头排到桌尾，布已经快用完了。",
     "conceptNameZh": "源头控制",
     "explanationParagraphsZh": [
-      "比较是否真正减少废物，需要保持产出和统计边界可比。本例每张整版合格标签用一张同规格纸印制，两次都交付100张，并把试印、调整和清理纸计入同一口径。旧工艺130张纸=100张合格成品纸+30张废纸；新工艺115=100+15。教学设定中没有其他纸张进出或库存变化。",
-      "因此在这个边界内，每100张合格标签对应的纸张废物由30张降到15张，减少(30-15)/30=50%。这个50%只描述本例纸张废物，不表示化学污染、毒性、生命周期影响或工人暴露也下降50%；剩余15张仍需适当管理。"
+      "源头控制要在废物产生之前改变做法。沈宜在同样宽的布上重排十二张纸样，给同样的十二面旗少划出六十厘米。六十厘米留成整幅布，能做另一面旗。把已经剪下的碎料送去回收，是后面另一件有用的事。"
     ],
     "moduleZh": {
-      "intro": "先固定相同合格产出和纸张统计口径，再区分‘少产生废纸’与‘已经产生后怎么处理’。",
-      "diagramTitle": "同样交付100张标签，为什么先校准能把废纸从30张降到15张",
+      "intro": "先固定要做成的东西，再看哪里本来会成为碎料。",
+      "diagramTitle": "一截整布怎样省下来",
       "diagramSteps": [
-        "旧工艺每批领用130张同规格纸，交付100张合格标签；每张合格纸对应一张标签",
-        "其余30张全部进入废纸口径，其中已经包括试印、套印调整和收尾清理用纸",
-        "新工艺先增加一次印版校准，再开始正式走纸",
-        "新工艺领用115张：100张各印一张合格标签，15张进入同一废纸口径",
-        "残余15张继续外送回收，同时下一轮排班保留前置校准时间"
+        "固定十二面旗的要求",
+        "看原来怎么排",
+        "先重排，再动剪刀",
+        "把整幅布留给下一件事",
+        "剩下的碎料照旧处理"
       ],
       "diagramStepNotes": [
-        "两次都交付100张合格标签；每张合格纸是一张整版标签，避免把不同单位直接相加。",
-        "30张已经完整包含本批所有计入范围的试印和清理纸，不能再额外加一遍。",
-        "前置校准会增加准备时间和操作要求，因此源头减量并非没有成本。",
-        "115张纸=100张合格成品纸+15张废纸；本批假定没有其他纸张进出或库存变化。",
-        "这里明确讨论的是产生后的外部回收；其他工艺内循环是否计入源头预防需按具体定义和边界判断，不能一概而论。"
+        "用同一匹布、同样的纸样和缝边。",
+        "旗尖朝同一方向，裁十二面要用三米。",
+        "纸样转半圈，旗尖能伸进相邻纸样之间，用布缩到两米四。",
+        "在这十二面旗的用料之外，多留出全幅的六十厘米。",
+        "筐里还有碎布，仍交给原来收布的人。"
       ],
       "mapping": [
-        "130张与115张领用量 → 同样100张整版合格标签所需的两种纸张投入，每张成品纸印一张标签。",
-        "30张与15张废纸 → 同一统计边界中的纸张废物流。",
-        "开机前校准 → 废物产生之前改变生产步骤的动作。",
-        "保留的回收箱 → 已产生残余废纸仍需要后续管理。"
+        "把旗尖错开 → 在剪裁前改变用料方式。",
+        "同样的十二面旗 → 判断用料是否真的减少的共同结果。",
+        "收碎布的人 → 处理已经产生的废料。"
       ],
-      "boundary": "本篇只证明虚构印刷边界内的纸张废物在一次可比教学对照中减少。源头减量不能用减产、漏记、稀释、转移废物或只改变排放位置来冒充。更少纸张废物也不能自动证明其他污染物、危害、生命周期影响或工人暴露下降。EPA提出的预防层级还受法律、技术可行性、风险和成本等条件影响，并非任何情况下的绝对排序。",
-      "reflection": "如果下一次仍只产生15张废纸，但原因是只交付了50张合格标签，为什么不能直接说过程相对于本篇又实现了同样的源头减量？"
+      "boundary": "这个比较限于用料和布料边角。换成有绒向、正反图案或异向强度不同的布，先检查倒过来的旗是否仍满足要求。实际改进还要留意排版时间和其他用料。",
+      "reflection": "食品店每周包同样数量的点心，发现有些盒子大到必须填一圈纸。换合身的盒子和给顾客多设一个废纸箱分别改变了哪件事？比较时还要核对什么？"
     },
     "referencesZh": [
       {
@@ -18090,46 +18055,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持使用按单位产品调整的指标区分工艺改进与产量变化，并强调测量假设和边界。本篇因此固定100张合格标签作为共同产出；示例数字为虚构教学值，不来自该EPA文件。"
       }
     ],
-    "title": "The Empty Rack Beside the Press",
-    "summary": "Zhou Jing must deliver one hundred event labels each week, but the waste-paper bin beside the press fills quickly. She plans to expand the recycling area until an adjustment before printing changes how she schedules the work.",
+    "title": "The Thirteenth Pennant",
+    "summary": "The band needs twelve pennants. A girl asks for another flag to mark the entrance, just as the twelve patterns reach almost to the end of the cloth.",
     "storyParagraphs": [
-      "Every week, the community print room must deliver 100 full-sheet event labels to the activity centre. Each acceptable label is printed on one whole sheet of the same paper, with no multiple labels on a sheet. Lately Zhou Jing moves the waste-paper bin beside the press more often than the finished box. The old process issues 130 sheets per batch: 100 become acceptable labels and 30 become waste, including misregistered test prints, registration adjustment and cleanup sheets.",
-      "Taking extra paper was not evidence that someone had done something wrong. The machine changes slightly from day to day, and adjusting while feeding sheets through was direct and convenient. Even if several early sheets were lost, enough remained to complete the 100 acceptable labels. Zhou Jing had originally planned to free up more space in the external recycling area, until one startup when she spent extra preparation time aligning the two printing plates closer to their target positions before feeding the production sheets.",
-      "This run must still deliver 100 acceptable labels. The record shows 115 sheets issued: 100 each become one acceptable label, and the other 15 are waste from test printing and final cleanup. The operator drops the last waste sheet into the bin and lifts it slightly. “This one really is lighter today.”",
-      "Zhou Jing keeps the waste bin, and the 15 discarded sheets still go to external recycling. She changes next week’s startup schedule instead: allow time for calibration first, then print the 100 labels. Preparation will be slower and the operator must check more carefully. The machine changes from day to day, so next week’s paper needs still have to be recorded.",
-      "That afternoon, the activity centre collects the box of 100 labels, and the cleaner carries away the waste-paper bin. Zhou Jing pushes the empty rack she had planned to use for the recycling area back beside the press and puts the calibration tools on it. On next week’s schedule, she gives startup preparation an extra slot."
+      "“If the flags are inside, how will people know to use this door?” Ruth’s daughter pointed through the glass at the hall. On Lena’s table lay twelve identical paper triangles. The band needed twelve flags overhead that evening. Lena promised to see whether there’d be enough fabric left for a sign by the door.",
+      "She set all twelve points facing the window, as she had the previous year. Then she could cut her way down the table and stack each flag as it came free. At number twelve, the tape measure reached three metres. The cloth at the end could go back on the shelf, but there wasn’t enough for a flag above the door. Ruth went to fetch the offcuts basket. Maybe the volunteer who collected them should bring another bag.",
+      "As Lena rolled the edge of the cloth back, one paper pattern turned halfway around. Its point settled in the gap between two others. The plain blue cloth felt the same whichever way she ran her hand along it. She turned every other pattern and nudged them into place, leaving room for the seams. Same width of cloth, same twelve patterns. This time the tape stopped at two metres forty. The extra sixty centimetres ran the full width of the cloth. That was enough for a flag over the door.",
+      "It took longer to lay out the patterns. When the cutting was done, they sent twelve matching pennants into the hall. Ruth put the offcuts in the usual basket for collection. Lena cut a separate flag from the unbroken length of cloth and let the girl find a spot for it. The band was still tuning up when the blue flag went up over the glass door."
     ],
-    "overall": "This article uses a paper balance at the same acceptable output to introduce one aspect of source control: changing materials, equipment, or production steps to reduce waste before it enters the waste stream is a different stage of action from recycling or treating residual material after it has already been generated. Both can still be necessary at the same time.",
+    "overall": "The band needs twelve pennants. A girl asks for another flag to mark the entrance, just as the twelve patterns reach almost to the end of the cloth.",
     "conceptName": "Source control",
     "explanationParagraphs": [
-      "To compare waste fairly, keep output and the accounting boundary comparable. Here each full-sheet acceptable label uses one sheet of the same paper, and both runs deliver 100. Test-print, adjustment and cleanup sheets are counted in the same boundary. The old process balances 130 sheets = 100 acceptable finished sheets + 30 waste sheets; the new one balances 115=100+15. The teaching example assumes no other paper flows or inventory changes.",
-      "Within this boundary, paper waste per 100 acceptable labels falls from 30 sheets to 15 sheets, a reduction of (30-15)/30=50%. That 50% describes only paper waste in this example; it does not mean chemical pollution, toxicity, life-cycle impacts, or worker exposure also fell by 50%. The remaining 15 waste sheets still require appropriate management."
+      "Source control changes how work is done before waste is made. Lena rearranges the same twelve patterns across the same width of cloth. The twelve pennants need sixty centimetres less, leaving that length intact for another flag. Sending scraps to a collector is still useful once they’ve been cut."
     ],
     "module": {
-      "intro": "Hold acceptable output and the paper-accounting boundary constant, then distinguish between generating less waste and managing waste after it has already been created.",
-      "diagramTitle": "With the Same 100 Acceptable Labels, Why Can Pre-Calibration Reduce Waste Paper from 30 Sheets to 15?",
+      "intro": "Keep the finished work the same and look for the material that would become scrap.",
+      "diagramTitle": "How to leave a usable length of cloth",
       "diagramSteps": [
-        "Issue 130 sheets under the old process and deliver 100 acceptable labels, with one label per acceptable sheet",
-        "The remaining 30 sheets all enter the waste-paper boundary, already including test prints, registration adjustment, and final cleanup paper",
-        "Under the new process, add a printing-plate calibration step before feeding production sheets",
-        "Issue 115 sheets: 100 each make an acceptable label and 15 enter the same waste-paper boundary",
-        "Continue external recycling for the residual 15 sheets while reserving calibration time in the next production schedule"
+        "Keep the finished pennants the same",
+        "Lay the patterns out the old way",
+        "Rearrange them before cutting",
+        "Save the uncut piece",
+        "Collect the remaining offcuts"
       ],
       "diagramStepNotes": [
-        "Both runs deliver 100 acceptable labels, with one full-sheet label per acceptable sheet, so the paper balance uses consistent units.",
-        "The 30 sheets already include every setup and cleanup sheet counted within this batch boundary and must not be added again.",
-        "Pre-calibration requires additional preparation time and operator attention, so source reduction is not cost-free.",
-        "115 sheets = 100 acceptable finished sheets + 15 waste sheets; the batch assumes no other paper flows or inventory changes.",
-        "This story explicitly describes external recycling after waste generation. Whether an internal process loop counts as prevention depends on the specific definition and boundary and cannot be generalized from this example."
+        "Use the same fabric, patterns and seam allowances for all twelve.",
+        "With every point facing the same way, the twelve take up three metres.",
+        "Turning every other pattern brings the points into neighbouring gaps. The layout now takes up 2.4 metres.",
+        "The new layout leaves sixty extra centimetres at the full width of the cloth, outside the fabric used for the twelve.",
+        "The scraps that remain still go to the usual collector."
       ],
       "mapping": [
-        "130 and 115 input sheets → two paper inputs for the same 100 full-sheet acceptable labels, one per finished sheet.",
-        "30-sheet and 15-sheet waste amounts → paper waste streams measured within the same accounting boundary.",
-        "Pre-start calibration → a production-step change made before waste is generated.",
-        "Retained recycling bin → residual waste that has already been generated still requires downstream management."
+        "Nesting the points → Changing how much material is needed before cutting.",
+        "The same twelve pennants → A common output for comparing fabric use.",
+        "The scrap collector → Handling waste after it has been produced."
       ],
-      "boundary": "This article demonstrates only that paper waste falls within one fictional print-process boundary in one comparable teaching example. Source reduction cannot be established merely by reducing output, omitting records, diluting or transferring waste, or moving the discharge point. Less paper waste also does not automatically prove lower levels of other pollutants, hazards, life-cycle impacts, or worker exposure. EPA's prevention hierarchy is also conditioned by law, technical feasibility, risk, and cost rather than being an absolute ranking in every circumstance.",
-      "reflection": "If a later run also produces only 15 waste sheets but delivers only 50 acceptable labels, why can that result not be used directly to claim the same source reduction achieved in this article?"
+      "boundary": "This comparison follows fabric use and fabric scraps. For cloth with a directional pile, print or strength, check that rotated pieces still meet the requirements. A real decision also has to account for layout time and other materials.",
+      "reflection": "A bakery packs the same number of pastries each week and finds its boxes need a ring of paper to fill the extra space. What changes if it uses boxes that fit? What changes if it gives customers another paper recycling bin? What else should it check when making the comparison?"
     },
     "references": [
       {
@@ -18161,10 +18123,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor applied 13 perspectives, with two additional read-only reviewer agents for the initial bilingual audit; four real ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "Every week, the community print room must deliver 100 full-sheet event labels to the activity centre. Each acceptable label is printed on one whole sheet of the same paper, with no multiple labels on a sheet. Lately Zhou Jing moves the waste-paper bin beside the press more often than the finished box. The old process issues 130 sheets per batch: 100 become acceptable labels and 30 become waste, including misregistered test prints, registration adjustment and cleanup sheets.\n\nTaking extra paper was not evidence that someone had done something wrong. The machine changes slightly from day to day, and adjusting while feeding sheets through was direct and convenient. Even if several early sheets were lost, enough remained to complete the 100 acceptable labels. Zhou Jing had originally planned to free up more space in the external recycling area, until one startup when she spent extra preparation time aligning the two printing plates closer to their target positions before feeding the production sheets.\n\nThis run must still deliver 100 acceptable labels. The record shows 115 sheets issued: 100 each become one acceptable label, and the other 15 are waste from test printing and final cleanup. The operator drops the last waste sheet into the bin and lifts it slightly. “This one really is lighter today.”\n\nZhou Jing keeps the waste bin, and the 15 discarded sheets still go to external recycling. She changes next week’s startup schedule instead: allow time for calibration first, then print the 100 labels. Preparation will be slower and the operator must check more carefully. The machine changes from day to day, so next week’s paper needs still have to be recorded.\n\nThat afternoon, the activity centre collects the box of 100 labels, and the cleaner carries away the waste-paper bin. Zhou Jing pushes the empty rack she had planned to use for the recycling area back beside the press and puts the calibration tools on it. On next week’s schedule, she gives startup preparation an extra slot.",
-    "storyBodyZh": "社区印刷室每周都要给活动中心交100张整版活动标签，每张合格标签用一张同规格纸印制，不拼版。周静最近最常搬的却是机器旁的废纸箱。旧工艺每批领130张纸，100张印成合格标签，另外30张成为废纸，包括试印错位、套印调整和收尾清理用掉的纸。\n\n多领一些纸并不是谁做错了。机器状态每天都会有小变化，过去边走纸边调整很直接，前面即使废掉几张，后面还有足够纸把100张合格标签做出来。周静原本想把外部回收区再腾大一点，直到有一次开机前，她先多花了一段准备时间，把两组印版的位置校到更接近目标，再开始正式走纸。\n\n这一轮仍要交同样100张合格标签。结束时，记录上领用115张纸：100张各印成一张合格标签，另外15张是试印和收尾清理产生的废纸。操作员把最后一张废纸放进箱里，顺手掂了掂：“这次确实轻多了。”\n\n周静没有撤掉废纸箱。那15张废纸照旧送去外部回收。她改了下周的开机安排：先给校准留出时间，再开始印那100张标签。准备会慢一些，操作员要更仔细；机器状态每天不同，下周领纸仍得看实际记录。\n\n下午，活动中心的人把装着100张标签的纸盒抱走。清洁人员随后拎走废纸箱，原本准备扩回收区用的空架子则被周静推回机器旁，放上了校准工具。她在下周的排班表上，给开机前的准备多留了一格。",
-    "explanation": "To compare waste fairly, keep output and the accounting boundary comparable. Here each full-sheet acceptable label uses one sheet of the same paper, and both runs deliver 100. Test-print, adjustment and cleanup sheets are counted in the same boundary. The old process balances 130 sheets = 100 acceptable finished sheets + 30 waste sheets; the new one balances 115=100+15. The teaching example assumes no other paper flows or inventory changes.\n\nWithin this boundary, paper waste per 100 acceptable labels falls from 30 sheets to 15 sheets, a reduction of (30-15)/30=50%. That 50% describes only paper waste in this example; it does not mean chemical pollution, toxicity, life-cycle impacts, or worker exposure also fell by 50%. The remaining 15 waste sheets still require appropriate management.",
-    "explanationZh": "比较是否真正减少废物，需要保持产出和统计边界可比。本例每张整版合格标签用一张同规格纸印制，两次都交付100张，并把试印、调整和清理纸计入同一口径。旧工艺130张纸=100张合格成品纸+30张废纸；新工艺115=100+15。教学设定中没有其他纸张进出或库存变化。\n\n因此在这个边界内，每100张合格标签对应的纸张废物由30张降到15张，减少(30-15)/30=50%。这个50%只描述本例纸张废物，不表示化学污染、毒性、生命周期影响或工人暴露也下降50%；剩余15张仍需适当管理。"
+    "storyBody": "“If the flags are inside, how will people know to use this door?” Ruth’s daughter pointed through the glass at the hall. On Lena’s table lay twelve identical paper triangles. The band needed twelve flags overhead that evening. Lena promised to see whether there’d be enough fabric left for a sign by the door.\n\nShe set all twelve points facing the window, as she had the previous year. Then she could cut her way down the table and stack each flag as it came free. At number twelve, the tape measure reached three metres. The cloth at the end could go back on the shelf, but there wasn’t enough for a flag above the door. Ruth went to fetch the offcuts basket. Maybe the volunteer who collected them should bring another bag.\n\nAs Lena rolled the edge of the cloth back, one paper pattern turned halfway around. Its point settled in the gap between two others. The plain blue cloth felt the same whichever way she ran her hand along it. She turned every other pattern and nudged them into place, leaving room for the seams. Same width of cloth, same twelve patterns. This time the tape stopped at two metres forty. The extra sixty centimetres ran the full width of the cloth. That was enough for a flag over the door.\n\nIt took longer to lay out the patterns. When the cutting was done, they sent twelve matching pennants into the hall. Ruth put the offcuts in the usual basket for collection. Lena cut a separate flag from the unbroken length of cloth and let the girl find a spot for it. The band was still tuning up when the blue flag went up over the glass door.",
+    "storyBodyZh": "「旗子挂在里面，外头的人怎么知道是这扇门？」赵悦的小女儿隔着玻璃指了指舞厅。沈宜手边摆着十二张一样的三角纸样，今晚乐队头顶正好挂十二面旗。她答应看看布尾还能不能留下一块，给门口也做个记号。\n\n沈宜照去年做法先把十二个尖对着窗。这样从桌头一路往下剪，剪完一面就能顺手叠上去。摆到第十二张，布尺正好指着三米。剩下的布可以留着下次用，可做一面门旗嫌短。赵悦去找装碎布的筐，说还是请收布的人多带一个袋子吧。\n\n沈宜把布边卷回来时，一张纸样从桌上转了半圈。尖头刚好进了旁边两个纸样中间的空当。这匹素蓝布顺着两个方向摸起来都一样。她把隔一个的纸样转过去，一个一个挪，给缝边留出位置。布宽没变，纸样还是那十二张。这回布尺只走到两米四。省下来的六十厘米还是全幅的，够做一面门旗。\n\n重新排纸样多花了一会儿。两人剪完，先把十二面一样大的旗送进舞厅。赵悦把留下的碎布放进原来的筐，等人来收。沈宜另从桌边那整段布上剪了一面大的，让小姑娘自己拿去挑地方。晚上，乐队还在试音，玻璃门上已经有一面蓝旗在往来的人头顶飘。",
+    "explanation": "Source control changes how work is done before waste is made. Lena rearranges the same twelve patterns across the same width of cloth. The twelve pennants need sixty centimetres less, leaving that length intact for another flag. Sending scraps to a collector is still useful once they’ve been cut.",
+    "explanationZh": "源头控制要在废物产生之前改变做法。沈宜在同样宽的布上重排十二张纸样，给同样的十二面旗少划出六十厘米。六十厘米留成整幅布，能做另一面旗。把已经剪下的碎料送去回收，是后面另一件有用的事。"
   },
   {
     "id": "0712-life-cycle-assessment",
@@ -18174,47 +18136,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Environmental protection technology",
     "fieldTitleZh": "环境保护技术",
     "mode": "mechanism-explainer",
-    "titleZh": "两盏灯的账",
-    "summaryZh": "阅读室要为新桌位选灯。程澜看到一款灯制造和运输阶段的气候影响较低，还要确认它亮满同样时长后，两款灯的比较会不会改变。",
+    "titleZh": "雪街从哪扇门走",
+    "summaryZh": "同一条雪街要在四个礼堂上台。杜佳已经有了两个数，走到装货口，又发现一个能改变结果的空位。",
     "storyParagraphsZh": [
-      "共享阅读室要给新桌位选一款灯，程澜负责在两只样灯里定下当前采购方案。两款灯在约定安装条件下核过，都能提供同样的桌面照明；比较假定两者都能用满1000小时而无需更换。表中把温室气体影响统一折算成二氧化碳当量（CO2e）：原料、制造和运输合计，A为1 kg CO2e，B为5 kg CO2e。采购同事指着表问：“那不是A吗？”",
-      "程澜没有马上把A移到采购区。比较表里，A功率20 W，亮1000小时需要20 kWh电；B功率5 W，需要5 kWh。她还把任务结束后每盏灯的处置影响估算为0.2 kg CO2e，写在表格最右边。",
-      "场地方当时还在确认本项目使用阶段应采用哪一组电力全生命周期排放因子。程澜先按候选条件0.5 kg CO2e/kWh计算：A的使用阶段是20×0.5=10，加上前端1和末端0.2，总计11.2 kg CO2e；B的使用阶段是5×0.5=2.5，加上前端5和末端0.2，总计7.7。只看前端时领先的A，在这一组条件下反而排到B后面。",
-      "她又把表里的前端数字1、5和两边的处置估计0.2暂时保持不动，只把使用阶段的电力排放因子换成0.1。A变为3.2，B为5.7 kg CO2e，排序又翻回A。“供电数据还没确认，”程澜说，“这张表现在还不能替我们决定。”",
-      "第二天，场地方确认本项目的气候影响比较采用0.5 kg CO2e/kWh。程澜把B放进当前采购方案，A留在样品架供其他使用观察。B的前端影响比A高，但在约定的1000小时和这一项气候指标下，总结果7.7低于11.2。采购同事把B样灯拿到第一张阅读桌上，按下了开关。"
+      "排练散场，演员刚走，杜佳就得决定台上的雪街跟不跟他们走。剧团下个月要去四个礼堂演这出戏。到一个地方印一张纸景，只需在当地等它送来，拆下来就进回收。做一挂能跟车走的布景，也能在四个台上遮住同样大的一面墙，观众看见的是同一条雪街。",
+      "剧团想知道，把这条街摆上四次台，哪种办法造成的气候影响更小。杜佳把各种温室气体的影响折成同一个数，用公斤二氧化碳当量来算。纸景算上用料、制作、送到礼堂和回收处置，估计每场是 3 公斤，四场就是 12。布景只做一挂，用料、制作和最后的处置估计是 6 公斤，每一场另算运送。单独叫车的话，每场估计要再添 2 公斤，四场合起来是 14。",
+      "杜佳把后台的样布卷起来，走到装货口。剧团的道具车还没开。用哪种布景，这辆车都要跑这四趟。司机看了一眼卷起来的布，说最里边还空着一条，得把两箱道具换个位置。他们对了四个地址，确定不用绕路。杜佳重新估计了道具车多载一挂布景增加的排放，每场约半公斤。四场的运送加起来是 2 公斤，再加布景那 6 公斤，总数是 8。她给布景留了那个位置。",
+      "第一场结束以后，最后一个走的演员还在门口抖鞋，司机已经来找那条雪街了。"
     ],
-    "overallZh": "本篇用两款虚构灯具说明生命周期评价的一个入口：环境比较先要定义相同功能单位和系统边界，再建立各阶段清单，并将清单数据转入明确的影响类别后解释结果。示例只计算气候变化这一项指标，不代表完整多指标生命周期评价或总体“最环保”结论。",
+    "overallZh": "同一条雪街要在四个礼堂上台。杜佳已经有了两个数，走到装货口，又发现一个能改变结果的空位。",
     "conceptNameZh": "生命周期评价",
     "explanationParagraphsZh": [
-      "功能单位是“提供1000小时同等桌面照明”；本例假设两款灯都能完成这一服务且无需更换。生命周期清单通常记录材料、能源和各类排放等原始流量；本例给出使用阶段的电量活动数据：20 W×1000 h=20 kWh，5 W×1000 h=5 kWh。前端的1、5以及末端的0.2 kg CO2e则是事先折算好的阶段气候影响，不是原始清单；这里没有重建缺失的上游排放明细。各阶段采用相同功能单位、气候指标和时间尺度，范围互不重叠。",
-      "随后对气候变化指标应用电力全生命周期排放因子。0.5 kg CO2e/kWh时，A=1+20×0.5+0.2=11.2，B=5+5×0.5+0.2=7.7 kg CO2e/功能单位。若仅做敏感度演示并暂时固定前端与处置数值，把因子改为0.1，则A=3.2、B=5.7，排序反转。现实能源系统变化也可能影响上游制造数据，因此这种单变量敏感度不等于完整现实情景重算。"
+      "生命周期评价先说明要比较的服务，再追踪为提供这项服务而发生的生产、运输、使用和最终处置等过程。剧团只估了一项气候影响。纸景四场合计 12 公斤二氧化碳当量。布景固定部分是 6 公斤，专车方案加 8 公斤，共 14；随原有道具车运送加 2 公斤，共 8。选择随实际运输条件而变。"
     ],
     "moduleZh": {
-      "intro": "先给两个方案同一个照明任务，再把各阶段数据放进同一边界，最后只对明确的气候变化指标进行比较。",
-      "diagramTitle": "制造阶段A更低，为什么1000小时照明后B反而可能更低",
+      "intro": "先确认两个方案在做同一件事，再比较为了做成这件事各用了什么。",
+      "diagramTitle": "同一条雪街上四次台的账",
       "diagramSteps": [
-        "固定功能单位：两款灯都提供同等桌面照明1000小时",
-        "采用预先折算的阶段气候影响：A前端1、B前端5，任务结束处置两者各0.2 kg CO2e",
-        "计算使用清单：A 20 W对应20 kWh，B 5 W对应5 kWh",
-        "采用项目确认的0.5 kg CO2e/kWh因子，得到A=11.2、B=7.7 kg CO2e/功能单位",
-        "将0.1因子作为固定其他教学数据的敏感度对照，得到A=3.2、B=5.7，并说明结果依赖假设"
+        "把比较单位定下来",
+        "沿两种布景的路往前后查",
+        "先算专车方案",
+        "把新的运输条件算进去",
+        "按眼下的条件作选择"
       ],
       "diagramStepNotes": [
-        "功能单位先保持相同，否则功率或排放数字不能公平代表同一种服务。",
-        "1、5和0.2 kg CO2e已是折算后的气候影响，非原始排放清单；末端值是任务结束时的假定分摊。",
-        "功率与用电量属于清单信息；电力排放因子用于把用电转成这里讨论的气候变化影响。",
-        "0.5是本故事项目最终采用的教学情景，因此当前采购方案选择B。",
-        "0.1敏感度演示有意固定前端和处置数值；现实电网或供应链改变时，上游阶段也可能改变，不能把该简化对照当完整预测。"
+        "在四场戏中遮住同样大的墙，让观众看到同样的雪街。",
+        "纸景四张，每张包括用料、印刷、运送和回收处置。布景一挂，包括用料、制作、运送和最终处置。",
+        "纸景四场 4 × 3 = 12，布景 6 + 4 × 2 = 14，单位都是公斤二氧化碳当量。",
+        "道具车本来就跑四趟，不用绕路，额外载重估成每场 0.5，布景变成 6 + 4 × 0.5 = 8。",
+        "这四场能共用道具车，按这组气候估算选布景。车程或使用次数变了，就重新算。"
       ],
       "mapping": [
-        "1000小时同等桌面照明 → 两款灯共同的功能单位。",
-        "1与5 kg CO2e → 预先折算的原料、制造和运输阶段气候影响，不是原始清单流。",
-        "20 kWh与5 kWh → 两款灯完成同一任务的使用阶段电量。",
-        "11.2与7.7 kg CO2e → 在0.5因子和约定边界下的单一气候变化指标结果。",
-        "0.1因子下排序反转 → 检查结论对关键假设敏感性的对照。"
+        "四场戏里同样的雪街 → 比较两种方案的功能单位。",
+        "从原料算到最后处置 → 划定要追踪哪些环节。",
+        "两种运法 → 检查同一个假设的变化能否改变结果。"
       ],
-      "boundary": "本篇只展示生命周期思维中的目标与范围、功能单位、清单、影响评价和解释的入门关系，并只计算气候变化这一项指标。它不是完整ISO符合性声明，也没有计算生态毒性、水压力等其他影响。所有灯具数据均为教学虚构。系统边界、寿命、损耗、分配、电力系统和数据代表性改变时，结果可能变化；单一碳指标不能自动转化为总体环境优劣。",
-      "reflection": "若其他阶段数据和1000小时服务假设不变，只把用电排放因子设为0.2 kg CO2e/kWh，A和B的气候影响各是多少？这个结果能证明所有环境影响都更低吗？"
+      "boundary": "数字是故事里的估算，只比较一种气候影响。实际结论取决于运输路线、布景能用多久、回收去向以及采用的数据。其他环境影响要另行衡量。",
+      "reflection": "学校要让同一群学生借用三天运动服，考虑借洗后重复使用或为每个人新买一套。怎样让两个方案的任务一样？哪项有关清洗或回收的变化可能扭转比较？"
     },
     "referencesZh": [
       {
@@ -18236,47 +18194,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持区分可涵盖多个环境影响类别的LCA与只关注温室气体的碳足迹范围，并支持在目标与范围阶段确定功能单位和系统边界；本篇只借用这些一般概念，不套用氢专题方法或数据。"
       }
     ],
-    "title": "The Ledger for Two Lamps",
-    "summary": "A reading room needs lamps for its new desks. One option has a lower climate impact from manufacturing and transport; Cheng Lan still has to check whether the comparison changes after both provide the same hours of light.",
+    "title": "How the Snowy Street Got to the Show",
+    "summary": "A snowy street has to appear in four halls. Tess has two estimates until she spots a space at the loading door that could change the result.",
     "storyParagraphs": [
-      "A shared reading room needs a lamp for its new desks, and Cheng Lan must choose the current procurement option from two samples. Under the agreed installation conditions, both have been checked to provide the same desk lighting; the comparison assumes each lasts 1000 hours without replacement. The table expresses greenhouse-gas impacts as carbon dioxide equivalent (CO2e): raw materials, manufacturing and transport together account for 1 kg CO2e for A and 5 kg for B. “Then isn’t it A?” the procurement colleague asks.",
-      "Cheng Lan does not immediately move A into the procurement area. On the comparison sheet, A is rated at 20 W and needs 20 kWh of electricity over 1000 hours; B is rated at 5 W and needs 5 kWh. She writes an estimated disposal impact of 0.2 kg CO2e for each lamp at the end of the task in the rightmost column.",
-      "The venue is still confirming which life-cycle electricity emission factor should be used for the use phase in this project. Cheng Lan first calculates the candidate condition of 0.5 kg CO2e/kWh. A's use phase contributes 20×0.5=10, giving a total of 1+10+0.2=11.2 kg CO2e. B's use phase contributes 5×0.5=2.5, giving 5+2.5+0.2=7.7. A, which had looked better from the front-end figures alone, now ranks behind B under this set of conditions.",
-      "She holds the table’s front-end figures of 1 and 5 and both disposal estimates of 0.2 fixed for a moment, changing only the use-phase electricity emission factor to 0.1. A becomes 3.2 and B 5.7 kg CO2e, reversing the ranking again. “The electricity data aren’t confirmed yet,” Cheng Lan says. “This table can’t decide for us today.”",
-      "The next day, the venue confirms an electricity factor of 0.5 kg CO2e/kWh for the project’s climate comparison. Cheng Lan puts B into the current procurement plan and leaves A on the sample shelf for other use observations. B’s front-end impact is higher, but over the agreed 1000 hours its total for this climate indicator, 7.7, is lower than 11.2. The procurement colleague takes sample B to the first reading desk and switches it on."
+      "The cast went home after rehearsal. Tess still had to decide whether the snowy street onstage would travel with them. The company was playing four halls the following month. They could have a paper backdrop printed locally for each show and send it for recycling when it came down. Or they could take a cloth backdrop that would cover the same amount of wall in each hall. The audience would see the same snowy street either way.",
+      "The company wanted to know which plan would have a smaller effect on the climate over the four shows. Tess used kilograms of carbon dioxide equivalent so she could count the effects of different greenhouse gases together. The paper came to an estimated three kilograms per show for materials, printing, delivery and recycling. That was twelve for four shows. The cloth would be made once. Its materials, production and disposal came to an estimated six kilograms, with transport extra for each show. A separate vehicle would add an estimated two kilograms each time. That brought the cloth total to fourteen.",
+      "Tess rolled up the sample from backstage and walked to the loading door. The company van was still there. It would make all four trips whichever backdrop they chose. The driver took one look at the roll. There was a strip of space at the back if he moved two boxes. They checked the four addresses. There’d be no need for a detour. Tess estimated how much carrying the extra load would add to the van’s emissions, about half a kilogram per show. Transport for four shows came to two kilograms. With the other six, that made eight. She reserved the space in the van.",
+      "At the end of the first show the last actor was still shaking out a shoe by the door when the driver came looking for the snowy street."
     ],
-    "overall": "This article uses two fictional lamps to introduce one aspect of life-cycle assessment: environmental comparisons first require the same functional unit and a defined system boundary, then an inventory of the relevant stages, followed by assessment and interpretation within a clearly specified impact category. The example calculates only one climate-change indicator and does not represent a complete multi-impact LCA or an overall claim that one product is universally “greener.”",
+    "overall": "A snowy street has to appear in four halls. Tess has two estimates until she spots a space at the loading door that could change the result.",
     "conceptName": "Life-cycle assessment",
     "explanationParagraphs": [
-      "The functional unit is “providing the same desk lighting for 1000 hours”; the example assumes both lamps complete that service without replacement. A life-cycle inventory normally records original flows of materials, energy and individual emissions. This example supplies electricity-use activity data: 20 W×1000 h=20 kWh and 5 W×1000 h=5 kWh. The front-end 1 and 5, and disposal 0.2 kg CO2e, are pre-characterized stage climate impacts, not raw inventory flows; the missing upstream emissions inventory has not been reconstructed here. The stage results use the same functional unit, climate indicator and time horizon, with non-overlapping boundaries.",
-      "The electricity life-cycle emission factor is then applied for the climate-change indicator. At 0.5 kg CO2e/kWh, A=1+20×0.5+0.2=11.2 and B=5+5×0.5+0.2=7.7 kg CO2e per functional unit. In a sensitivity demonstration that temporarily holds the front-end and disposal values fixed while changing only the factor to 0.1, A=3.2 and B=5.7, reversing the ranking. In reality, a change in the energy system can also affect upstream manufacturing data, so this single-variable sensitivity exercise is not a complete recalculation of a real-world scenario."
+      "Life-cycle assessment starts by defining the service being compared, then follows the activities needed to provide it, including production, transport, use and what happens at the end. The theatre estimates one climate impact. Paper comes to 12 kilograms of carbon dioxide equivalent. Cloth has a fixed estimate of 6 and adds 8 for separate transport, making 14. Travel with the existing props adds just 2, making 8. The comparison changes with the transport plan."
     ],
     "module": {
-      "intro": "Give both options the same lighting task first, place stage-specific data inside the same system boundary, and then compare only the clearly defined climate-change indicator.",
-      "diagramTitle": "If A Is Lower at the Manufacturing Stage, Why Can B Be Lower After 1000 Hours of Lighting?",
+      "intro": "Agree on what both options must deliver, then follow everything each needs to deliver it.",
+      "diagramTitle": "The climate estimate for four snowy streets onstage",
       "diagramSteps": [
-        "Fix the functional unit: both lamps provide the same desk lighting for 1000 hours",
-        "Use pre-characterized stage climate impacts: front-end 1 for A and 5 for B, plus 0.2 kg CO2e each for end-of-task disposal",
-        "Calculate the use-phase energy inventory: A at 20 W uses 20 kWh and B at 5 W uses 5 kWh",
-        "Apply the project-confirmed factor of 0.5 kg CO2e/kWh to obtain A=11.2 and B=7.7 kg CO2e per functional unit",
-        "Use 0.1 as a sensitivity comparison while holding the other teaching values fixed, obtaining A=3.2 and B=5.7, and note that the result depends on assumptions"
+        "Define the service for comparison",
+        "Follow both backdrops through their lives",
+        "Start with a separate vehicle",
+        "Account for a change in transport",
+        "Choose for the conditions at hand"
       ],
       "diagramStepNotes": [
-        "The functional unit is kept the same first; otherwise power or emissions figures would not represent an equal service comparison.",
-        "The 1, 5 and 0.2 kg CO2e figures are characterized climate impacts, not raw emission inventories; the end value is an assumed allocation at the end of the task.",
-        "Power and electricity use are inventory information; the electricity emission factor is used to convert use-phase electricity into the climate-change impact discussed here.",
-        "The 0.5 factor is the teaching scenario ultimately adopted for this story's project, so B is selected for the current procurement plan.",
-        "The 0.1 sensitivity demonstration deliberately keeps front-end and disposal values fixed; in reality, changes in the grid or supply chain can also alter upstream stages, so the simplified comparison is not a complete forecast."
+        "Cover the same amount of wall and show the audience the same snowy street at all four performances.",
+        "Make, ship and recycle four paper backdrops. Make one cloth backdrop, move it between shows and deal with it at the end.",
+        "Paper totals 4 × 3 = 12 and cloth totals 6 + 4 × 2 = 14, in kilograms of carbon dioxide equivalent.",
+        "The props van already makes the four trips without a detour. The extra load adds an estimated 0.5 per show, so cloth totals 6 + 4 × 0.5 = 8.",
+        "With space in the van, the cloth has the smaller estimated climate impact for this run. Recalculate if the trips or number of uses change."
       ],
       "mapping": [
-        "1000 hours of equal desk lighting → the common functional unit for the two lamps.",
-        "1 and 5 kg CO2e → pre-characterized raw-material, manufacturing and transport climate impacts, not raw inventory flows.",
-        "20 kWh and 5 kWh → the use-phase electricity required by the two lamps for the same task.",
-        "11.2 and 7.7 kg CO2e → the single climate-change-indicator results under the 0.5 factor and the agreed boundary.",
-        "Ranking reversal under the 0.1 factor → a sensitivity check showing dependence on a key assumption."
+        "The same snowy street onstage four times → The functional unit shared by the two options.",
+        "From materials through disposal → The stages included in the comparison.",
+        "Two transport plans → A check of whether changing one assumption changes the result."
       ],
-      "boundary": "This article only introduces the relationship among goal and scope, functional unit, inventory, impact assessment, and interpretation in life-cycle thinking, and it calculates only one climate-change indicator. It is not a complete ISO conformity claim and does not calculate other impacts such as ecotoxicity or water stress. All lamp values are fictional teaching data. Results can change if the system boundary, lifetime, losses, allocation, electricity system, or data representativeness changes. A single carbon indicator cannot automatically be converted into a conclusion about overall environmental superiority.",
-      "reflection": "Keep the other stage values and the 1000-hour service assumption fixed, but set the electricity emission factor to 0.2 kg CO2e/kWh. What is each lamp’s climate impact? Does that establish that every environmental impact is lower?"
+      "boundary": "The figures are fictional estimates for one climate measure. Real comparisons depend on actual routes, the backdrop’s lifetime, what happens to it at the end and the data used. Other environmental impacts need their own assessment.",
+      "reflection": "A school needs to provide sports kit for the same group of students for three days. It can borrow and launder used kits or buy each student a new one. How could it make the service comparable? What change in washing or end-of-life handling might change the result?"
     },
     "references": [
       {
@@ -18314,10 +18268,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor applied 13 perspectives, with two additional read-only reviewer agents for the initial bilingual audit; four real ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "A shared reading room needs a lamp for its new desks, and Cheng Lan must choose the current procurement option from two samples. Under the agreed installation conditions, both have been checked to provide the same desk lighting; the comparison assumes each lasts 1000 hours without replacement. The table expresses greenhouse-gas impacts as carbon dioxide equivalent (CO2e): raw materials, manufacturing and transport together account for 1 kg CO2e for A and 5 kg for B. “Then isn’t it A?” the procurement colleague asks.\n\nCheng Lan does not immediately move A into the procurement area. On the comparison sheet, A is rated at 20 W and needs 20 kWh of electricity over 1000 hours; B is rated at 5 W and needs 5 kWh. She writes an estimated disposal impact of 0.2 kg CO2e for each lamp at the end of the task in the rightmost column.\n\nThe venue is still confirming which life-cycle electricity emission factor should be used for the use phase in this project. Cheng Lan first calculates the candidate condition of 0.5 kg CO2e/kWh. A's use phase contributes 20×0.5=10, giving a total of 1+10+0.2=11.2 kg CO2e. B's use phase contributes 5×0.5=2.5, giving 5+2.5+0.2=7.7. A, which had looked better from the front-end figures alone, now ranks behind B under this set of conditions.\n\nShe holds the table’s front-end figures of 1 and 5 and both disposal estimates of 0.2 fixed for a moment, changing only the use-phase electricity emission factor to 0.1. A becomes 3.2 and B 5.7 kg CO2e, reversing the ranking again. “The electricity data aren’t confirmed yet,” Cheng Lan says. “This table can’t decide for us today.”\n\nThe next day, the venue confirms an electricity factor of 0.5 kg CO2e/kWh for the project’s climate comparison. Cheng Lan puts B into the current procurement plan and leaves A on the sample shelf for other use observations. B’s front-end impact is higher, but over the agreed 1000 hours its total for this climate indicator, 7.7, is lower than 11.2. The procurement colleague takes sample B to the first reading desk and switches it on.",
-    "storyBodyZh": "共享阅读室要给新桌位选一款灯，程澜负责在两只样灯里定下当前采购方案。两款灯在约定安装条件下核过，都能提供同样的桌面照明；比较假定两者都能用满1000小时而无需更换。表中把温室气体影响统一折算成二氧化碳当量（CO2e）：原料、制造和运输合计，A为1 kg CO2e，B为5 kg CO2e。采购同事指着表问：“那不是A吗？”\n\n程澜没有马上把A移到采购区。比较表里，A功率20 W，亮1000小时需要20 kWh电；B功率5 W，需要5 kWh。她还把任务结束后每盏灯的处置影响估算为0.2 kg CO2e，写在表格最右边。\n\n场地方当时还在确认本项目使用阶段应采用哪一组电力全生命周期排放因子。程澜先按候选条件0.5 kg CO2e/kWh计算：A的使用阶段是20×0.5=10，加上前端1和末端0.2，总计11.2 kg CO2e；B的使用阶段是5×0.5=2.5，加上前端5和末端0.2，总计7.7。只看前端时领先的A，在这一组条件下反而排到B后面。\n\n她又把表里的前端数字1、5和两边的处置估计0.2暂时保持不动，只把使用阶段的电力排放因子换成0.1。A变为3.2，B为5.7 kg CO2e，排序又翻回A。“供电数据还没确认，”程澜说，“这张表现在还不能替我们决定。”\n\n第二天，场地方确认本项目的气候影响比较采用0.5 kg CO2e/kWh。程澜把B放进当前采购方案，A留在样品架供其他使用观察。B的前端影响比A高，但在约定的1000小时和这一项气候指标下，总结果7.7低于11.2。采购同事把B样灯拿到第一张阅读桌上，按下了开关。",
-    "explanation": "The functional unit is “providing the same desk lighting for 1000 hours”; the example assumes both lamps complete that service without replacement. A life-cycle inventory normally records original flows of materials, energy and individual emissions. This example supplies electricity-use activity data: 20 W×1000 h=20 kWh and 5 W×1000 h=5 kWh. The front-end 1 and 5, and disposal 0.2 kg CO2e, are pre-characterized stage climate impacts, not raw inventory flows; the missing upstream emissions inventory has not been reconstructed here. The stage results use the same functional unit, climate indicator and time horizon, with non-overlapping boundaries.\n\nThe electricity life-cycle emission factor is then applied for the climate-change indicator. At 0.5 kg CO2e/kWh, A=1+20×0.5+0.2=11.2 and B=5+5×0.5+0.2=7.7 kg CO2e per functional unit. In a sensitivity demonstration that temporarily holds the front-end and disposal values fixed while changing only the factor to 0.1, A=3.2 and B=5.7, reversing the ranking. In reality, a change in the energy system can also affect upstream manufacturing data, so this single-variable sensitivity exercise is not a complete recalculation of a real-world scenario.",
-    "explanationZh": "功能单位是“提供1000小时同等桌面照明”；本例假设两款灯都能完成这一服务且无需更换。生命周期清单通常记录材料、能源和各类排放等原始流量；本例给出使用阶段的电量活动数据：20 W×1000 h=20 kWh，5 W×1000 h=5 kWh。前端的1、5以及末端的0.2 kg CO2e则是事先折算好的阶段气候影响，不是原始清单；这里没有重建缺失的上游排放明细。各阶段采用相同功能单位、气候指标和时间尺度，范围互不重叠。\n\n随后对气候变化指标应用电力全生命周期排放因子。0.5 kg CO2e/kWh时，A=1+20×0.5+0.2=11.2，B=5+5×0.5+0.2=7.7 kg CO2e/功能单位。若仅做敏感度演示并暂时固定前端与处置数值，把因子改为0.1，则A=3.2、B=5.7，排序反转。现实能源系统变化也可能影响上游制造数据，因此这种单变量敏感度不等于完整现实情景重算。"
+    "storyBody": "The cast went home after rehearsal. Tess still had to decide whether the snowy street onstage would travel with them. The company was playing four halls the following month. They could have a paper backdrop printed locally for each show and send it for recycling when it came down. Or they could take a cloth backdrop that would cover the same amount of wall in each hall. The audience would see the same snowy street either way.\n\nThe company wanted to know which plan would have a smaller effect on the climate over the four shows. Tess used kilograms of carbon dioxide equivalent so she could count the effects of different greenhouse gases together. The paper came to an estimated three kilograms per show for materials, printing, delivery and recycling. That was twelve for four shows. The cloth would be made once. Its materials, production and disposal came to an estimated six kilograms, with transport extra for each show. A separate vehicle would add an estimated two kilograms each time. That brought the cloth total to fourteen.\n\nTess rolled up the sample from backstage and walked to the loading door. The company van was still there. It would make all four trips whichever backdrop they chose. The driver took one look at the roll. There was a strip of space at the back if he moved two boxes. They checked the four addresses. There’d be no need for a detour. Tess estimated how much carrying the extra load would add to the van’s emissions, about half a kilogram per show. Transport for four shows came to two kilograms. With the other six, that made eight. She reserved the space in the van.\n\nAt the end of the first show the last actor was still shaking out a shoe by the door when the driver came looking for the snowy street.",
+    "storyBodyZh": "排练散场，演员刚走，杜佳就得决定台上的雪街跟不跟他们走。剧团下个月要去四个礼堂演这出戏。到一个地方印一张纸景，只需在当地等它送来，拆下来就进回收。做一挂能跟车走的布景，也能在四个台上遮住同样大的一面墙，观众看见的是同一条雪街。\n\n剧团想知道，把这条街摆上四次台，哪种办法造成的气候影响更小。杜佳把各种温室气体的影响折成同一个数，用公斤二氧化碳当量来算。纸景算上用料、制作、送到礼堂和回收处置，估计每场是 3 公斤，四场就是 12。布景只做一挂，用料、制作和最后的处置估计是 6 公斤，每一场另算运送。单独叫车的话，每场估计要再添 2 公斤，四场合起来是 14。\n\n杜佳把后台的样布卷起来，走到装货口。剧团的道具车还没开。用哪种布景，这辆车都要跑这四趟。司机看了一眼卷起来的布，说最里边还空着一条，得把两箱道具换个位置。他们对了四个地址，确定不用绕路。杜佳重新估计了道具车多载一挂布景增加的排放，每场约半公斤。四场的运送加起来是 2 公斤，再加布景那 6 公斤，总数是 8。她给布景留了那个位置。\n\n第一场结束以后，最后一个走的演员还在门口抖鞋，司机已经来找那条雪街了。",
+    "explanation": "Life-cycle assessment starts by defining the service being compared, then follows the activities needed to provide it, including production, transport, use and what happens at the end. The theatre estimates one climate impact. Paper comes to 12 kilograms of carbon dioxide equivalent. Cloth has a fixed estimate of 6 and adds 8 for separate transport, making 14. Travel with the existing props adds just 2, making 8. The comparison changes with the transport plan.",
+    "explanationZh": "生命周期评价先说明要比较的服务，再追踪为提供这项服务而发生的生产、运输、使用和最终处置等过程。剧团只估了一项气候影响。纸景四场合计 12 公斤二氧化碳当量。布景固定部分是 6 公斤，专车方案加 8 公斤，共 14；随原有道具车运送加 2 公斤，共 8。选择随实际运输条件而变。"
   },
   {
     "id": "0713-grid-balancing",
@@ -18326,89 +18280,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0713",
     "fieldTitle": "Electricity and energy",
     "fieldTitleZh": "电力与能源",
-    "title": "Enough Energy, but Rising Grid Imports",
-    "titleZh": "电量够用，怎么又买起了电",
-    "summary": "The university open-day plan still has enough energy over the whole day, but thick cloud arrives early just as the arena starts equipment tests, leaving local instantaneous power insufficient. The public grid immediately supplies the net difference and the battery control system rapidly increases discharge. Mia then delays one flexible load to avoid the extra imports its scheduled start would require and preserve battery energy for later in the evening.",
-    "summaryZh": "大学开放日原计划的全天电量仍有余量，但厚云提前到来、体育馆又提前启动设备，使某一时刻的本地功率不足。公共电网立即承担净差额，电池控制系统自动快速放电；米娅随后延后一组可调负荷，避免原计划启动造成的额外外购并保留电池余量。",
+    "title": "The Arrow Turned Around",
+    "titleZh": "箭头掉了个头",
+    "summary": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
+    "summaryZh": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。",
     "storyParagraphs": [
-      "On the evening of the university open day, Mia is in the campus energy room. The arena lights come on early and cloud arrives ahead of the forecast; a new rise appears in grid imports on her screen. The dining hall and exhibition spaces will also get busy at 18:00. She checks the daily plan again: local generation and the stored energy scheduled for use had been enough in total. Volunteers are already handing out visitor badges outside. There is no time to rearrange the whole event.",
-      "At 17:50, the arena begins its lighting and sound tests as thick cloud rapidly reduces solar output. The campus remains connected to the public grid, which supplies power that local sources cannot provide; the enabled battery controls also increase discharge within seconds. The lights stay on, but power she had planned to buy less of is now arriving from outside.",
-      "A colleague asks, “Isn’t there still energy in the battery?” Mia opens its status panel. About 240 kWh of usable energy is available at that moment, but the battery's maximum discharge power is 120 kW. The first number says how much usable energy remains; the second says how much power the battery can deliver at one instant. The automatic controls have already raised battery output within its permitted range, yet the campus still needs the public grid for the remaining power. She tries raising the requested output, but the interface keeps it within the equipment limit. Having more energy left cannot raise that instantaneous limit. If high discharge continues, less battery energy will remain for later changes in the evening.",
-      "Mia leaves the arena alone. A 40 kW cold-store compressor group is waiting for its next timed start. The person responsible confirms that this cycle can be deferred within the permitted temperature range, so she changes its start time. At the originally scheduled moment, the campus does not add that 40 kW load and avoids the corresponding extra grid import it would have needed. The cold store still has to complete the cooling cycle later; she moves the work to a period when solar output is expected to recover.",
-      "As the cloud thins, solar output gradually recovers. Mia lets the compressor group start in its revised time window, while the battery control system reduces discharge. At 18:00 the arena opens on schedule and the entrance lightbox has stayed on throughout. Before handover, she writes the two units separately in the log: the day's plan and remaining battery energy are recorded in kWh, while load, generation, and battery output at a given instant are recorded in kW."
+      "“Why’s that arrow pointing in?” Grace still had a strip of tape stuck to her thumb. She’d come to put up a sign for university open day. The sign said tonight’s stage lights were running on power from the roof. On the hall’s energy display, an arrow pointed from the public grid into the university.",
+      "At lunchtime, Grace had brought a group of visitors past this screen. The rooftop panels were making more power than the buildings needed. The extra went out onto the grid, and the arrow had pointed out. The forecast for the whole day showed enough solar energy to cover the university’s use. “I made the sign after that tour,” Grace said.",
+      "The dress rehearsal started. Through the glass she saw the stage light up as a cloud passed over the roof. Mia, the campus energy manager, called up the readings. The buildings needed 70 kilowatts at that moment, and output from the roof had fallen to 40. The arrow into the university showed the other 30 kilowatts coming in from the grid. The stage stayed lit. Grace put the sign down.",
+      "A radio crackled. The grounds team wanted to test the fountain pumps before the show. Mia checked that the test could wait. The pumps would have added 10 kilowatts at the same time as the stage lights, and the grid would have had to supply those too at the current solar output. The team tested the fountain once rehearsal ended and the stage lights went off.",
+      "Grace turned her sign over and wrote on the blank side. “Which way is the arrow pointing now?” A boy waiting for the doors to open stood on tiptoe to check."
     ],
     "storyParagraphsZh": [
-      "大学开放日傍晚，米娅守在校园能源值班室。体育馆比计划早开了灯，窗外的云又比预报早到，她的屏幕上忽然多出一截外购电。18:00食堂和展厅还要同时忙起来。她翻回日计划：本地发电加上当天安排使用的储能，累计电量本来足够。门外志愿者正在发参观牌，已经没有时间重排整场活动。",
-      "17:50，体育馆开始灯光和音响测试时，厚云让太阳能输出迅速下降。校园仍与公共电网相连，外部电网补上本地不足的功率；已经启用的电池控制也在几秒内增加放电。灯没有灭，但她原来准备少买的电，现在正从外面送进来。",
-      "同事看着外购曲线问：“电池里不是还有电吗？”米娅打开电池状态：此刻可用能量约240 kWh，但设备最大放电功率是120 kW。前一个数字说的是还存有多少电，后一个数字说的是这一刻最多能送出多大功率。自动控制已经把电池提高到允许范围，校园仍需要从外部电网取得剩余功率。她试着提高设定，界面仍把输出限制在设备允许范围内；再多的剩余电量也不能把这一刻的上限推高。若一直保持高输出，电池留给晚间后续变化的余量也会越来越少。",
-      "米娅没有去动体育馆。冷库那组40 kW压缩机正等着下一次定时启动，负责人确认可以在允许温度范围内把这一轮推迟。她改了启动时间。原定时刻到了，校园没有再增加这40 kW负荷，也就少了原本需要外部电网补上的这一截。冷库后来仍得做完这轮制冷；她只是把工作移到太阳能有望恢复的时段。",
-      "云层变薄后，太阳能逐渐恢复。米娅让那组压缩机按新的时段启动，电池控制系统也降低输出。18:00体育馆照常开门，入口灯箱一直亮着。交班前，她在记录上把两种单位分开写：日计划和电池剩余量用kWh，某一时刻的负荷、发电和电池输出用kW。"
+      "“这箭头怎么朝里了？”周怡拇指上还粘着一截胶带。她准备给大学开放日的晚场演出贴张牌子，上面写着今晚照亮舞台的是屋顶发的电。大厅那块看用电的屏上，一个箭头正从公共电网指向学校。",
+      "中午，周怡刚带一队参观的人看过这块屏。屋顶太阳能板发的电超过了当时校园用的，多出来的电送进公共电网，箭头是朝外的。按预测，屋顶发的电加起来也够学校一天的用量。“我就是带完那一队才做的牌子。”她说。",
+      "彩排开始了。隔着玻璃，她看见舞台灯一起亮起来，屋顶上却飘过一朵云。负责校园用电的沈青调出读数。校园这会儿要用 70 千瓦，太阳能板的输出降到了 40 千瓦，差的 30 千瓦正从公共电网送进来。舞台上的灯一直亮着。周怡放下了牌子。",
+      "对讲机响了，园林组问能不能试一下院里的喷泉泵。沈青确认晚点试也行。泵要是这时候开，会在舞台灯亮着时再添 10 千瓦。照眼下屋顶的出力，这 10 千瓦也得从电网取。等彩排结束，舞台灯熄了，园林组才开喷泉。",
+      "周怡把牌子翻了个面，在空白处写了一句：“现在箭头朝哪儿？”门口等开场的小男孩踮起脚，往屏上看。"
     ],
     "conceptName": "Grid balancing",
     "conceptNameZh": "电网平衡",
     "explanationParagraphs": [
-      "Grid balancing requires electricity supply and demand to remain matched during real-time operation. kW describes power at a particular moment, while kWh describes accumulated energy over time; a sufficient daily energy budget does not guarantee sufficient power at every instant.",
-      "The battery has about 240 kWh of usable energy and a maximum output of 120 kW. In an idealized constant-output model, 240 ÷ 120 = 2 hours at that power; remaining energy still cannot overcome the power limit. Deferring the inactive 40 kW device avoids demand that would otherwise be added then."
+      "Grid balancing means keeping power supply and demand close at each moment. A kilowatt (kW) measures the rate of supply or use. A kilowatt-hour (kWh) measures how much energy is supplied or used over time. During rehearsal the university draws 70 kW, the rooftop panels supply 40 kW, and the connected public grid supplies the remaining 30 kW. The midday export and the rehearsal import happen at different times.",
+      "Changing how much power is supplied or shifting when people use it can help match supply and demand. Moving the fountain test takes a 10 kW load out of rehearsal. The pumps still need electricity later. Across the wider grid, supply and demand change as well and the system continually works to keep them in balance."
     ],
     "explanationParagraphsZh": [
-      "电网平衡要求发电与用电在实时运行中持续匹配。kW描述某一时刻的功率，kWh描述一段时间累计的电量；全天能量预算充足不能保证任一时刻功率充足。",
-      "本例电池可用能量约240 kWh，最大输出120 kW。在理想简化模型中，持续以120 kW输出约能用240÷120＝2小时；有电可用却仍不能突破功率上限。延后未启动的40 kW设备，则避免了当时本来会增加的需求。"
+      "电网平衡关心的是每一刻供电功率和用电功率能否相配。千瓦（kW）说的是这一刻供电或用电有多快，千瓦时（kWh）把一段时间的用电量加起来。彩排那一刻学校要用 70 kW，屋顶供出 40 kW，接通的公共电网就供了余下的 30 kW。中午送出的电和这时取进的电发生在不同时段。",
+      "调整供给和调整用电时间都能帮助匹配。推迟喷泉试水移开了彩排时的一项 10 kW 负荷，泵稍后仍会用电。公共电网范围更大，系统还要随时平衡整个相连区域的供需。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "本篇用虚构并网校园说明电网平衡的一个入门区别：累计电量够用，并不代表每个时刻的功率都匹配。短时变化必须由电网、快速储能或其他可行调节立即承接；人工随后可以重新安排持续供给与可调负荷。本篇不是完整电网频率控制案例。",
-    "overall": "This fictional grid-connected campus illustrates one introductory distinction in grid balancing: having enough accumulated energy over a day does not mean power is matched at every instant. Short-term changes must be met immediately by the wider grid, fast storage, or other feasible responses; human operators can then rearrange sustained supply and flexible demand. This is not a complete example of grid-frequency control.",
+    "overallZh": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。",
+    "overall": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
     "moduleZh": {
-      "intro": "用校园并网这一缩小场景区分“今天总共有多少电”和“这一刻需要多少功率”。",
-      "diagramTitle": "全天电量有余量，为什么傍晚仍会突然增加外购功率",
+      "intro": "先看一天的总电量，再把目光移到彩排那一刻。",
+      "diagramTitle": "电力流向的箭头为什么转了",
       "diagramSteps": [
-        "日计划中累计可用电量足够，但每个时段仍需安排相应功率",
-        "厚云降低本地太阳能，同时体育馆提前启动使瞬时负荷升高",
-        "公共电网立即承担净差额，电池自动控制在几秒内提高放电功率",
-        "电池仍受120 kW最大输出约束，240 kWh可用能量不能解除功率限制",
-        "米娅延后尚未启动的40 kW负荷，避免这一时刻继续增加需求；太阳能恢复后再安排启动"
+        "中午屋顶发的电多",
+        "彩排时用电升、光伏降",
+        "电网补进差额",
+        "喷泉改在彩排后测试"
       ],
       "diagramStepNotes": [
-        "日累计电量预算不能代替实时功率平衡。",
-        "条件变化来自天气和活动时序，而不是人物忘记基本常识。",
-        "物理平衡由并网系统和自动响应即时维持，人工不让明显缺口悬空等待。",
-        "240 kWh÷120 kW＝2小时是理想持续输出尺度，不是实际续航承诺；能量够也不能超过120 kW上限。",
-        "延后未启动设备是避免未来增量，不是从已测负荷中减去40 kW；冷库后来仍需完成制冷。"
+        "学校用不完的电送进公共电网，箭头朝外。",
+        "学校这时用 70 kW，屋顶只能供出 40 kW。",
+        "差的 30 kW 由公共电网供应，箭头朝里。",
+        "避开灯亮着的时段少叠加 10 kW，试水之后照常进行。"
       ],
       "mapping": [
-        "开放日18:00开门 → 人物必须维持的真实校园任务。",
-        "抬高的外购功率曲线 → 本地供需瞬时变化的可见结果。",
-        "240 kWh与120 kW → 储能能量容量和功率能力的区别。",
-        "延后的40 kW压缩机 → 避免计划启动时再增加需求，而非取消后续制冷。"
+        "全天的发电和用电预测 → 一段时间的总电量。",
+        "彩排时屏幕上的数 → 同一时刻各自的功率。",
+        "改试水的时间 → 挪开一项刚好会叠加的需求。"
       ],
-      "boundary": "本例假定并网线路能承接差额，设备与冷库仍在允许运行范围内。校园安排展示功率与累计电量的区别，并不代替系统级频率、线路和备用管理。可用能量与最大输出各有限制，2小时只是假定恒定输出的简化计算；推迟制冷也不是免去制冷。",
-      "reflection": "如果一块电池还有300 kWh可用能量，但最大只能输出50 kW，它为什么不能单独立刻承担新增100 kW负荷？"
+      "boundary": "这里的流向看的是校园与公共电网之间的交换。公共电网能承担这次差额，要有可用的供电和输送能力。移开用电高峰可以让某时刻少取电，全天用电量是否减少要另算。",
+      "reflection": "一座有屋顶太阳能的展馆在午间用电 45 kW、发电 60 kW。入场时用电仍是 45 kW，发电降到 25 kW。两次箭头各朝哪儿、功率是多少？"
     },
     "module": {
-      "intro": "Use a small grid-connected campus example to separate “how much energy is available today” from “how much power is needed right now.”",
-      "diagramTitle": "If the Daily Energy Budget Has Headroom, Why Can Grid Imports Still Jump in the Evening?",
+      "intro": "Start with the total energy for the day, then look at what happens during rehearsal.",
+      "diagramTitle": "Why the arrow turns",
       "diagramSteps": [
-        "Daily available energy is sufficient, but power still has to be scheduled for each period",
-        "Thick cloud reduces local solar output while the arena starts early and raises instantaneous demand",
-        "The public grid immediately supplies the net difference while battery controls increase discharge within seconds",
-        "The battery remains limited to 120 kW maximum output even with about 240 kWh of usable energy available",
-        "Mia defers the not-yet-started 40 kW load, avoiding an additional demand increase, and starts it later after solar output recovers"
+        "Export solar power at noon",
+        "Demand rises as solar output falls",
+        "Import the difference",
+        "Move the fountain test"
       ],
       "diagramStepNotes": [
-        "A daily accumulated energy budget cannot replace real-time power balance.",
-        "The change comes from weather and activity timing, not from a character failing to understand basic arithmetic.",
-        "Physical balance is maintained immediately by the grid connection and automatic response rather than leaving an obvious deficit waiting for manual action.",
-        "240 kWh ÷ 120 kW = 2 hours is an idealized constant-output timescale, not a runtime promise. Available energy cannot overcome the 120 kW limit.",
-        "Deferring an inactive device avoids a future increase; it does not subtract 40 kW from measured demand. Cooling is still completed later."
+        "The rooftop system supplies more power than the buildings need. The extra flows out to the public grid.",
+        "During rehearsal the buildings draw 70 kW and the panels supply 40 kW.",
+        "The grid supplies 30 kW. The arrow now points in.",
+        "Moving the test removes a 10 kW load from rehearsal. The fountains can still be tested later."
       ],
       "mapping": [
-        "18:00 open-day opening → the campus task Mia must keep on schedule.",
-        "Raised import-power curve → the visible result of an instantaneous local supply-demand change.",
-        "240 kWh and 120 kW → the distinction between battery energy capacity and power capability.",
-        "Deferred 40 kW compressor group → an avoided scheduled demand increase, with cooling still required later."
+        "Forecast for the whole day → Total energy over a period.",
+        "Readings during rehearsal → Power at that moment.",
+        "Moving the fountain test → Shifting demand to another time."
       ],
-      "boundary": "This example assumes that the grid connection can supply the difference and equipment and cold storage stay within operating limits. Campus scheduling illustrates power versus accumulated energy, not full frequency, network, or reserve management. Usable energy and maximum power impose separate limits; two hours is a simplified constant-output calculation, and deferred cooling is not canceled cooling.",
-      "reflection": "If a battery still has 300 kWh of usable energy but can output only 50 kW, why can it not by itself immediately cover a new 100 kW load?"
+      "boundary": "The arrow shows the power exchanged between the university and the public grid. Imports at the time of rehearsal depend on available supply and room on the network. A shift in the timing of demand can reduce imports at one moment. The effect on total energy use depends on what happens over the day.",
+      "reflection": "At noon an exhibition hall draws 45 kW and the roof produces 60 kW. At opening time demand is still 45 kW, and rooftop output has dropped to 25 kW. Which way does power flow at each time, and how much?"
     },
     "referencesZh": [
       {
@@ -18453,10 +18401,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor using13perspectives; four separate actual ordinary ChatGPT Extra High stages per article."
     },
     "collection": "field-core-fables",
-    "storyBody": "On the evening of the university open day, Mia is in the campus energy room. The arena lights come on early and cloud arrives ahead of the forecast; a new rise appears in grid imports on her screen. The dining hall and exhibition spaces will also get busy at 18:00. She checks the daily plan again: local generation and the stored energy scheduled for use had been enough in total. Volunteers are already handing out visitor badges outside. There is no time to rearrange the whole event.\n\nAt 17:50, the arena begins its lighting and sound tests as thick cloud rapidly reduces solar output. The campus remains connected to the public grid, which supplies power that local sources cannot provide; the enabled battery controls also increase discharge within seconds. The lights stay on, but power she had planned to buy less of is now arriving from outside.\n\nA colleague asks, “Isn’t there still energy in the battery?” Mia opens its status panel. About 240 kWh of usable energy is available at that moment, but the battery's maximum discharge power is 120 kW. The first number says how much usable energy remains; the second says how much power the battery can deliver at one instant. The automatic controls have already raised battery output within its permitted range, yet the campus still needs the public grid for the remaining power. She tries raising the requested output, but the interface keeps it within the equipment limit. Having more energy left cannot raise that instantaneous limit. If high discharge continues, less battery energy will remain for later changes in the evening.\n\nMia leaves the arena alone. A 40 kW cold-store compressor group is waiting for its next timed start. The person responsible confirms that this cycle can be deferred within the permitted temperature range, so she changes its start time. At the originally scheduled moment, the campus does not add that 40 kW load and avoids the corresponding extra grid import it would have needed. The cold store still has to complete the cooling cycle later; she moves the work to a period when solar output is expected to recover.\n\nAs the cloud thins, solar output gradually recovers. Mia lets the compressor group start in its revised time window, while the battery control system reduces discharge. At 18:00 the arena opens on schedule and the entrance lightbox has stayed on throughout. Before handover, she writes the two units separately in the log: the day's plan and remaining battery energy are recorded in kWh, while load, generation, and battery output at a given instant are recorded in kW.",
-    "storyBodyZh": "大学开放日傍晚，米娅守在校园能源值班室。体育馆比计划早开了灯，窗外的云又比预报早到，她的屏幕上忽然多出一截外购电。18:00食堂和展厅还要同时忙起来。她翻回日计划：本地发电加上当天安排使用的储能，累计电量本来足够。门外志愿者正在发参观牌，已经没有时间重排整场活动。\n\n17:50，体育馆开始灯光和音响测试时，厚云让太阳能输出迅速下降。校园仍与公共电网相连，外部电网补上本地不足的功率；已经启用的电池控制也在几秒内增加放电。灯没有灭，但她原来准备少买的电，现在正从外面送进来。\n\n同事看着外购曲线问：“电池里不是还有电吗？”米娅打开电池状态：此刻可用能量约240 kWh，但设备最大放电功率是120 kW。前一个数字说的是还存有多少电，后一个数字说的是这一刻最多能送出多大功率。自动控制已经把电池提高到允许范围，校园仍需要从外部电网取得剩余功率。她试着提高设定，界面仍把输出限制在设备允许范围内；再多的剩余电量也不能把这一刻的上限推高。若一直保持高输出，电池留给晚间后续变化的余量也会越来越少。\n\n米娅没有去动体育馆。冷库那组40 kW压缩机正等着下一次定时启动，负责人确认可以在允许温度范围内把这一轮推迟。她改了启动时间。原定时刻到了，校园没有再增加这40 kW负荷，也就少了原本需要外部电网补上的这一截。冷库后来仍得做完这轮制冷；她只是把工作移到太阳能有望恢复的时段。\n\n云层变薄后，太阳能逐渐恢复。米娅让那组压缩机按新的时段启动，电池控制系统也降低输出。18:00体育馆照常开门，入口灯箱一直亮着。交班前，她在记录上把两种单位分开写：日计划和电池剩余量用kWh，某一时刻的负荷、发电和电池输出用kW。",
-    "explanation": "Grid balancing requires electricity supply and demand to remain matched during real-time operation. kW describes power at a particular moment, while kWh describes accumulated energy over time; a sufficient daily energy budget does not guarantee sufficient power at every instant.\n\nThe battery has about 240 kWh of usable energy and a maximum output of 120 kW. In an idealized constant-output model, 240 ÷ 120 = 2 hours at that power; remaining energy still cannot overcome the power limit. Deferring the inactive 40 kW device avoids demand that would otherwise be added then.",
-    "explanationZh": "电网平衡要求发电与用电在实时运行中持续匹配。kW描述某一时刻的功率，kWh描述一段时间累计的电量；全天能量预算充足不能保证任一时刻功率充足。\n\n本例电池可用能量约240 kWh，最大输出120 kW。在理想简化模型中，持续以120 kW输出约能用240÷120＝2小时；有电可用却仍不能突破功率上限。延后未启动的40 kW设备，则避免了当时本来会增加的需求。"
+    "storyBody": "“Why’s that arrow pointing in?” Grace still had a strip of tape stuck to her thumb. She’d come to put up a sign for university open day. The sign said tonight’s stage lights were running on power from the roof. On the hall’s energy display, an arrow pointed from the public grid into the university.\n\nAt lunchtime, Grace had brought a group of visitors past this screen. The rooftop panels were making more power than the buildings needed. The extra went out onto the grid, and the arrow had pointed out. The forecast for the whole day showed enough solar energy to cover the university’s use. “I made the sign after that tour,” Grace said.\n\nThe dress rehearsal started. Through the glass she saw the stage light up as a cloud passed over the roof. Mia, the campus energy manager, called up the readings. The buildings needed 70 kilowatts at that moment, and output from the roof had fallen to 40. The arrow into the university showed the other 30 kilowatts coming in from the grid. The stage stayed lit. Grace put the sign down.\n\nA radio crackled. The grounds team wanted to test the fountain pumps before the show. Mia checked that the test could wait. The pumps would have added 10 kilowatts at the same time as the stage lights, and the grid would have had to supply those too at the current solar output. The team tested the fountain once rehearsal ended and the stage lights went off.\n\nGrace turned her sign over and wrote on the blank side. “Which way is the arrow pointing now?” A boy waiting for the doors to open stood on tiptoe to check.",
+    "storyBodyZh": "“这箭头怎么朝里了？”周怡拇指上还粘着一截胶带。她准备给大学开放日的晚场演出贴张牌子，上面写着今晚照亮舞台的是屋顶发的电。大厅那块看用电的屏上，一个箭头正从公共电网指向学校。\n\n中午，周怡刚带一队参观的人看过这块屏。屋顶太阳能板发的电超过了当时校园用的，多出来的电送进公共电网，箭头是朝外的。按预测，屋顶发的电加起来也够学校一天的用量。“我就是带完那一队才做的牌子。”她说。\n\n彩排开始了。隔着玻璃，她看见舞台灯一起亮起来，屋顶上却飘过一朵云。负责校园用电的沈青调出读数。校园这会儿要用 70 千瓦，太阳能板的输出降到了 40 千瓦，差的 30 千瓦正从公共电网送进来。舞台上的灯一直亮着。周怡放下了牌子。\n\n对讲机响了，园林组问能不能试一下院里的喷泉泵。沈青确认晚点试也行。泵要是这时候开，会在舞台灯亮着时再添 10 千瓦。照眼下屋顶的出力，这 10 千瓦也得从电网取。等彩排结束，舞台灯熄了，园林组才开喷泉。\n\n周怡把牌子翻了个面，在空白处写了一句：“现在箭头朝哪儿？”门口等开场的小男孩踮起脚，往屏上看。",
+    "explanation": "Grid balancing means keeping power supply and demand close at each moment. A kilowatt (kW) measures the rate of supply or use. A kilowatt-hour (kWh) measures how much energy is supplied or used over time. During rehearsal the university draws 70 kW, the rooftop panels supply 40 kW, and the connected public grid supplies the remaining 30 kW. The midday export and the rehearsal import happen at different times.\n\nChanging how much power is supplied or shifting when people use it can help match supply and demand. Moving the fountain test takes a 10 kW load out of rehearsal. The pumps still need electricity later. Across the wider grid, supply and demand change as well and the system continually works to keep them in balance.",
+    "explanationZh": "电网平衡关心的是每一刻供电功率和用电功率能否相配。千瓦（kW）说的是这一刻供电或用电有多快，千瓦时（kWh）把一段时间的用电量加起来。彩排那一刻学校要用 70 kW，屋顶供出 40 kW，接通的公共电网就供了余下的 30 kW。中午送出的电和这时取进的电发生在不同时段。\n\n调整供给和调整用电时间都能帮助匹配。推迟喷泉试水移开了彩排时的一项 10 kW 负荷，泵稍后仍会用电。公共电网范围更大，系统还要随时平衡整个相连区域的供需。"
   },
   {
     "id": "0713-energy-efficiency",
@@ -18465,62 +18413,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0713",
     "fieldTitle": "Electricity and energy",
     "fieldTitleZh": "电力与能源",
-    "title": "The Towel That Could Not Go Upstairs",
+    "title": "The Towel That Couldn't Go Upstairs",
     "titleZh": "那条不能上楼的毛巾",
-    "summary": "The hotel must decide whether to replace two more dryers. The new machine uses only 4.8 kWh in its first run, but the towels are still damp, so that result cannot be used to compare efficiency. Su Rui then repeats the test with 12 kg dry weight of the same towels, similar post-spin moisture conditions, and the same final dryness requirement: the old dryer uses about 9 kWh and the new one about 6 kWh, but the new machine takes longer per load.",
-    "summaryZh": "酒店要决定是否再换两台烘干机。新机器第一次只用了4.8 kWh，但毛巾仍有潮气，这次结果不能用来比较效率。苏芮随后用干重相同的12 kg毛巾、相近脱水后含水状态和同一最终干燥要求重新测试：旧机约9 kWh，新机约6 kWh，但新机每批更慢。",
+    "summary": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
+    "summaryZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
     "storyParagraphs": [
-      "Housekeeping will collect the white towels at three. The new dryer Su Rui is testing has stopped, but the towels still feel damp; two empty carts wait at the laundry room door. The owner bought one machine for a trial, hoping to replace the other two before winter. With the job still unfinished, she has a more urgent question than the electricity bill: can these towels go upstairs?",
-      "The meter has risen by only 4.8 kWh. Su Rui has just photographed the number when her colleague pulls out a towel. “This load can’t go upstairs yet.” It is not dripping, but it is still noticeably damp. Su Rui deletes the good-news message she has started and turns the cart back toward the dryer. The floors are waiting for dry towels; that low meter reading cannot finish the job for her.",
-      "The next day, Su Rui repeats the comparison. She prepares 12 kg dry weight of the same type of towels for each machine, runs both batches through the same washing and spin cycle, checks that their wet weights before entering the drums are similar, and requires both machines to reach the same dryness accepted by housekeeping before the test ends. The old machine finishes first and uses about 9 kWh. The new one runs for more than ten minutes longer and uses about 6 kWh when it reaches the same dryness requirement.",
-      "This time both carts go to the same folding table for the same colleague to check. Su Rui records energy use beside finishing time. When the owner comes for the purchasing sheet, she is less eager to report good news than she was yesterday. He points to “new machine slower.” “Will it keep up with those carts of sheets at the weekend?” She opens the weekend schedule and puts the purchasing sheet underneath it.",
-      "Before three, both trial loads are back on the guest floors. Su Rui keeps the first “4.8 kWh” note in the folder, now marked “not dry yet.” On the purchasing sheet, 9 kWh and 6 kWh sit side by side. Beneath “same load, same dryness” is another line: the extra time taken by the new machine."
+      "Ruth had just photographed the meter when Jo dropped a towel across her wrist. “Feel the hem.” Ruth pinched it between two fingers. The new dryer had stopped after using 4.8 kilowatt-hours, and there was still a damp strip along the edge.",
+      "Upstairs they were waiting for the three o’clock laundry cart. The owner was waiting for word on the trial dryer before he ordered two more. Ruth had a message open with the meter photo attached. She set the phone down, sent the dry towels upstairs and took the damp ones back to finish.",
+      "The next morning Ruth made up two twelve-kilo loads from the same kind of dry towels. She washed and spun them on the same settings, then weighed them damp. They came out close. She started the dryers together and asked Jo to check each batch the way she did before sending towels upstairs.",
+      "The old dryer finished first. Its meter showed about 9 kilowatt-hours. Ruth watched Jo fold most of its towels before the new dryer was done. Jo checked the hems again and passed that load too. The new dryer had used about 6 kilowatt-hours, and it had taken fifteen minutes longer to finish.",
+      "The owner came downstairs with the order form. “Two more?” Ruth showed him both readings, then pulled the weekend laundry schedule out from under a basket. “Let’s see what happens when the sheets come down.” They left the order form on the folding table and counted the Saturday loads."
     ],
     "storyParagraphsZh": [
-      "下午三点，客房部就要来收白毛巾。苏芮试用的新烘干机已经停了，毛巾摸着却还有潮气，两辆空推车仍等在洗衣房门口。老板先买一台让她试，原本想在冬天前把另外两台也换掉；这批活还没交出去，她就得回答一个比电费更急的问题：毛巾能不能上楼？",
-      "电表只增加了4.8 kWh。苏芮刚把数字拍下来，折毛巾的同事就抽出一条递回来：“这批还不能上架。”毛巾没有滴水，却仍带着明显潮气。苏芮把刚写好的报喜消息删掉，推车掉头，回到烘干机旁。楼层等的是干毛巾，电表上的这个低数字暂时交不了差。",
-      "第二天，苏芮重新做比较。她给两台机器各准备干重12 kg的同款毛巾，让它们经过同一洗涤和脱水程序，确认进滚筒前的湿重相近，再要求两边都达到客房部接受的同一干燥程度才结束。旧机器先完成，用电约9 kWh；新机器多转了十几分钟，达到同样干燥要求时用了约6 kWh。",
-      "这次两车毛巾都推到同一个折叠台，由同一位同事检查。苏芮把耗电和完成时间写在一起，老板来拿采购表时，她没有像昨天那样急着报好消息。他指着“新机较慢”问：“周末那几车床单，能赶上吗？”苏芮翻开周末的排班页，先把采购表压在下面。",
-      "下午三点前，两批测试毛巾都回到楼层。苏芮把第一张“4.8 kWh”记录留在夹子里，旁边注明“还没烘干”。采购表上，9 kWh和6 kWh并排写着；“同样一批、同样干燥”下面，还有一行新机多用的时间。"
+      "苏芮刚拍下电表，阿乔就把一条毛巾搭到她手腕上。“摸摸边上。”她伸出两根手指捏了一下。新烘干机用到 4.8 度就停了，毛巾边上还潮着。",
+      "客房部的人三点来收毛巾。老板也等着试机的消息，好决定要不要再订两台。苏芮的消息框里已经贴好了电表照片。她把手机一搁，请客房部的人先拿走干透的毛巾，把潮的推回去继续烘。",
+      "第二天早上，苏芮挑了两批同款干毛巾，各称出十二公斤。洗涤、脱水用的都是同一套程序。她把两批湿毛巾也称了一遍，重量相近，才往两台烘干机里装。机器同时开，请阿乔照平常送毛巾上楼的标准验收。",
+      "旧机先烘完，电表显示用了约 9 度。苏芮看着阿乔把那车毛巾叠了大半，新机才停。阿乔又摸了一遍毛巾边，这批也收了。新机用了约 6 度，多花了十五分钟。",
+      "老板拿着订货单下来：“再买两台？”苏芮把两个读数给他看，又从筐底抽出周末的洗衣排班表。“得看看床单送下来以后怎么排。”两人把订货单留在折叠台上，先数起周六要烘的批次。"
     ],
     "conceptName": "Energy efficiency",
     "conceptNameZh": "能源效率",
     "explanationParagraphs": [
-      "Energy efficiency concerns providing the same or a comparable service with less energy, rather than simply reducing output. Here the dry towel mass, initial moisture condition, and final dryness requirement are held comparable before energy use is compared.",
-      "In this comparable trial, the old dryer uses about 9 kWh and the new one about 6 kWh. The saving is (9 − 6) ÷ 9 ≈ 33%, or roughly one-third. The new machine is still slower. The first 4.8 kWh run did not complete the same task and cannot enter this comparison; other loads and environments may give different results."
+      "Energy efficiency asks how much energy we need to get the same job done. The first run used 4.8 kWh and left the towels damp. In the second comparison, both dryers started with matching loads at similar moisture levels and both met housekeeping’s dryness standard. The new dryer used about 6 kWh, compared with about 9 kWh for the old machine. That is about a third less electricity for a finished load.",
+      "The new dryer took fifteen minutes longer to finish the load. When several loads have to be ready by a deadline, the number of machines and the time each load takes matter too."
     ],
     "explanationParagraphsZh": [
-      "能源效率关注用更少能源提供相同或可比服务，而不是单纯减少输出。本例先固定干毛巾重量、初始含水状态和最终干燥要求，再比较能耗。",
-      "本次可比试验里，旧机约9 kWh、新机约6 kWh，节省比例为（9－6）÷9＝约33%，也就是约三分之一。新机仍更慢；第一批的4.8 kWh并未完成相同任务，不能算入这个比较，其他负载和环境也可能得到不同结果。"
+      "能源效率可以用一个问题来判断：完成同样的事，要用多少能量？第一次新机停在 4.8 度时，毛巾还潮，活还没做完。第二次，两台机器各烘一批同样的毛巾，开烘前的含水量相近，最后都达到客房部收货的标准。旧机用了约 9 度，新机用了约 6 度。同样一批干毛巾，新机大约少用三分之一的电。",
+      "一次烘多久也影响酒店的排班。新机完成这一批多花了十五分钟。若整天要处理好几批，按时交活还取决于机器台数和每批所需的时间。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "本篇讲能源效率的一个基本判断：只有在提供同等服务、比较条件可比时，较少能源输入才支持效率提高。本次虚构试验中，新机把同样12 kg干毛巾烘到同一要求时由约9 kWh降到约6 kWh，但耗时更长；这不能自动推广成整个品牌或所有使用条件的结论。",
+    "overallZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
     "moduleZh": {
-      "intro": "先确认两台机器完成的是同一个烘干任务，再比较为这项服务各自用了多少电。",
-      "diagramTitle": "先把毛巾烘到同样干，再比较电量",
+      "intro": "先说清怎么算烘完，再比较电表。",
+      "diagramTitle": "比较两台机器烘好一批毛巾的用电量",
       "diagramSteps": [
-        "第一次新机只用4.8 kWh，但毛巾未达到客房部的同一干燥要求",
-        "第二次各取干重12 kg同款毛巾，并采用相同洗涤和脱水流程",
-        "确认进入滚筒前含水状态相近，并以同一最终干燥要求为终点",
-        "旧机完成任务约用9 kWh，新机完成同一任务约用6 kWh",
-        "同时记录新机多用的十几分钟，作为采购决定中的另一项代价"
+        "摸到潮湿的边",
+        "称两批干毛巾",
+        "核对开烘前的重量",
+        "按同一标准验收",
+        "比较整批用电和时间"
       ],
       "diagramStepNotes": [
-        "第一批服务量不同，因此4.8 kWh不是可比效率证据。",
-        "12 kg指毛巾干重，不是吸水后的滚筒总重量。",
-        "比较条件无需绝对完全相同，但关键服务和主要初始条件应尽量可比。",
-        "6相对9约减少三分之一，只适用于这次相同服务试验。",
-        "单批效率改善不等于所有工况、全年总能耗或整个品牌都得到同样结果。"
+        "4.8 度只烘到还有一点潮的程度。",
+        "两批同款毛巾的干重各十二公斤。",
+        "两批经相同程序洗涤、脱水，湿重也相近。",
+        "两车都达到客房部接受的干燥程度。",
+        "旧机约 9 度，新机约 6 度。新机慢十五分钟。"
       ],
       "mapping": [
-        "退回的潮毛巾 → 较低能耗背后服务没有完成。",
-        "干重12 kg → 两次可比任务的共同服务量。",
-        "9 kWh与6 kWh → 同一服务下的能源输入差异。",
-        "多出的十几分钟 → 省电之外需要承担的设备占用代价。"
+        "同款同重的毛巾、相近含水量 → 两台机器从相近的工作量开始。",
+        "同一干燥标准下的用电 → 烘成可交付的一批毛巾需要多少能量。",
+        "晚十五分钟完成 → 批次时间会影响排班。"
       ],
-      "boundary": "效率比较必须基于可比服务和条件。减少产量、亮度、温度控制或干燥程度而少用电，不能自动叫效率提高。本篇只有一次虚构设备比较，不能据此推广到不同负载、环境、维护状态或整个品牌；绝对总用能还会受到实际使用量影响。",
-      "reflection": "如果另一台烘干机只用了5 kWh，但最后毛巾比客房要求更潮，为什么这个5 kWh不能直接拿来和本篇的6 kWh比较效率？"
+      "boundary": "这次读数适用于试过的毛巾和程序。床单、不同装量、起始含水量和烘干要求可能改变结果，采购还要看酒店平时处理的衣物。",
+      "reflection": "两台咖啡机都要给早餐厅准备同样多的热水。一台用电少，出水却比要求的温度低。怎样重做测试才能比较效率？"
     },
     "referencesZh": [
       {
@@ -18530,32 +18477,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持以较少能源输入提供相同服务属于效率改善，并提醒结构、行为和服务量变化会使总体能耗指标不再是直接的设备效率比较。"
       }
     ],
-    "overall": "This article introduces a basic test of energy efficiency: lower energy input supports an efficiency improvement only when the service provided and the comparison conditions are comparable. In this fictional trial, the new dryer reduces energy use from about 9 kWh to about 6 kWh while drying the same 12 kg dry weight of towels to the same requirement, but it takes longer. That result cannot automatically be generalized to an entire brand or every operating condition.",
+    "overall": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
     "module": {
-      "intro": "First establish that both dryers complete the same drying task, then compare how much electricity each uses to provide that service.",
-      "diagramTitle": "Dry the Towels Equally Before Comparing Energy",
+      "intro": "Decide what counts as finished before comparing the meters.",
+      "diagramTitle": "Comparing electricity for one finished load",
       "diagramSteps": [
-        "The first new-dryer run uses only 4.8 kWh, but the towels do not reach the same housekeeping dryness requirement",
-        "For the second test, prepare 12 kg dry weight of the same towels and use the same washing and spin process",
-        "Confirm similar moisture conditions before drying and use the same final dryness requirement as the endpoint",
-        "The old dryer completes the task using about 9 kWh; the new dryer completes the same task using about 6 kWh",
-        "Record the extra ten-plus minutes taken by the new dryer as another cost in the purchasing decision"
+        "Check the damp hem",
+        "Weigh two dry loads",
+        "Check the weights after spinning",
+        "Apply the same dryness standard",
+        "Compare electricity and time"
       ],
       "diagramStepNotes": [
-        "The first load provides a different level of service, so 4.8 kWh is not comparable efficiency evidence.",
-        "The 12 kg refers to dry towel mass, not the total wet mass entering the drum.",
-        "Comparison conditions do not need to be perfectly identical, but the key service and major starting conditions should be sufficiently comparable.",
-        "The reduction from 9 to 6 is about one-third and applies only to this same-service trial.",
-        "A single-load efficiency improvement does not imply the same result for every operating condition, annual energy use, or the entire brand."
+        "The towels were still damp when the first run stopped at 4.8 kWh.",
+        "Use twelve kilos of the same kind of towels for each load.",
+        "After the same wash and spin settings, the damp loads weigh almost the same.",
+        "Housekeeping accepts both finished loads.",
+        "The old dryer uses about 9 kWh and the new one about 6 kWh. The new one takes fifteen minutes longer."
       ],
       "mapping": [
-        "Returned damp towel → lower energy use accompanied by an unfinished service.",
-        "12 kg dry weight → the common service quantity in the comparable trial.",
-        "9 kWh and 6 kWh → different energy inputs for the same service.",
-        "Extra ten-plus minutes → the equipment-time cost that accompanies the energy saving."
+        "Matching towels at similar moisture levels → Similar work to do at the start.",
+        "Electricity at the same dryness standard → Energy needed for a load that housekeeping can take.",
+        "Fifteen extra minutes → A possible effect on the laundry schedule."
       ],
-      "boundary": "Efficiency comparisons require comparable service and conditions. Using less electricity by reducing output, brightness, temperature control, or dryness does not automatically mean higher efficiency. This article contains only one fictional equipment comparison and cannot be generalized to different loads, environments, maintenance states, or an entire brand. Absolute total energy use also depends on how much the equipment is actually used.",
-      "reflection": "If another dryer uses only 5 kWh but leaves the towels wetter than housekeeping requires, why can that 5 kWh not be compared directly with the 6 kWh result in this article?"
+      "boundary": "The readings apply to the towels and programmes in this trial. Sheets, different load sizes, starting moisture or different requirements can change the result. A purchase decision can use tests on the kinds of loads the hotel normally handles.",
+      "reflection": "Two coffee machines are tested for making the same amount of hot water. One uses less electricity, and its water is cooler than the breakfast service requires. How would you repeat the test to compare efficiency?"
     },
     "references": [
       {
@@ -18580,10 +18526,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor using13perspectives; four separate actual ordinary ChatGPT Extra High stages per article."
     },
     "collection": "field-core-fables",
-    "storyBody": "Housekeeping will collect the white towels at three. The new dryer Su Rui is testing has stopped, but the towels still feel damp; two empty carts wait at the laundry room door. The owner bought one machine for a trial, hoping to replace the other two before winter. With the job still unfinished, she has a more urgent question than the electricity bill: can these towels go upstairs?\n\nThe meter has risen by only 4.8 kWh. Su Rui has just photographed the number when her colleague pulls out a towel. “This load can’t go upstairs yet.” It is not dripping, but it is still noticeably damp. Su Rui deletes the good-news message she has started and turns the cart back toward the dryer. The floors are waiting for dry towels; that low meter reading cannot finish the job for her.\n\nThe next day, Su Rui repeats the comparison. She prepares 12 kg dry weight of the same type of towels for each machine, runs both batches through the same washing and spin cycle, checks that their wet weights before entering the drums are similar, and requires both machines to reach the same dryness accepted by housekeeping before the test ends. The old machine finishes first and uses about 9 kWh. The new one runs for more than ten minutes longer and uses about 6 kWh when it reaches the same dryness requirement.\n\nThis time both carts go to the same folding table for the same colleague to check. Su Rui records energy use beside finishing time. When the owner comes for the purchasing sheet, she is less eager to report good news than she was yesterday. He points to “new machine slower.” “Will it keep up with those carts of sheets at the weekend?” She opens the weekend schedule and puts the purchasing sheet underneath it.\n\nBefore three, both trial loads are back on the guest floors. Su Rui keeps the first “4.8 kWh” note in the folder, now marked “not dry yet.” On the purchasing sheet, 9 kWh and 6 kWh sit side by side. Beneath “same load, same dryness” is another line: the extra time taken by the new machine.",
-    "storyBodyZh": "下午三点，客房部就要来收白毛巾。苏芮试用的新烘干机已经停了，毛巾摸着却还有潮气，两辆空推车仍等在洗衣房门口。老板先买一台让她试，原本想在冬天前把另外两台也换掉；这批活还没交出去，她就得回答一个比电费更急的问题：毛巾能不能上楼？\n\n电表只增加了4.8 kWh。苏芮刚把数字拍下来，折毛巾的同事就抽出一条递回来：“这批还不能上架。”毛巾没有滴水，却仍带着明显潮气。苏芮把刚写好的报喜消息删掉，推车掉头，回到烘干机旁。楼层等的是干毛巾，电表上的这个低数字暂时交不了差。\n\n第二天，苏芮重新做比较。她给两台机器各准备干重12 kg的同款毛巾，让它们经过同一洗涤和脱水程序，确认进滚筒前的湿重相近，再要求两边都达到客房部接受的同一干燥程度才结束。旧机器先完成，用电约9 kWh；新机器多转了十几分钟，达到同样干燥要求时用了约6 kWh。\n\n这次两车毛巾都推到同一个折叠台，由同一位同事检查。苏芮把耗电和完成时间写在一起，老板来拿采购表时，她没有像昨天那样急着报好消息。他指着“新机较慢”问：“周末那几车床单，能赶上吗？”苏芮翻开周末的排班页，先把采购表压在下面。\n\n下午三点前，两批测试毛巾都回到楼层。苏芮把第一张“4.8 kWh”记录留在夹子里，旁边注明“还没烘干”。采购表上，9 kWh和6 kWh并排写着；“同样一批、同样干燥”下面，还有一行新机多用的时间。",
-    "explanation": "Energy efficiency concerns providing the same or a comparable service with less energy, rather than simply reducing output. Here the dry towel mass, initial moisture condition, and final dryness requirement are held comparable before energy use is compared.\n\nIn this comparable trial, the old dryer uses about 9 kWh and the new one about 6 kWh. The saving is (9 − 6) ÷ 9 ≈ 33%, or roughly one-third. The new machine is still slower. The first 4.8 kWh run did not complete the same task and cannot enter this comparison; other loads and environments may give different results.",
-    "explanationZh": "能源效率关注用更少能源提供相同或可比服务，而不是单纯减少输出。本例先固定干毛巾重量、初始含水状态和最终干燥要求，再比较能耗。\n\n本次可比试验里，旧机约9 kWh、新机约6 kWh，节省比例为（9－6）÷9＝约33%，也就是约三分之一。新机仍更慢；第一批的4.8 kWh并未完成相同任务，不能算入这个比较，其他负载和环境也可能得到不同结果。"
+    "storyBody": "Ruth had just photographed the meter when Jo dropped a towel across her wrist. “Feel the hem.” Ruth pinched it between two fingers. The new dryer had stopped after using 4.8 kilowatt-hours, and there was still a damp strip along the edge.\n\nUpstairs they were waiting for the three o’clock laundry cart. The owner was waiting for word on the trial dryer before he ordered two more. Ruth had a message open with the meter photo attached. She set the phone down, sent the dry towels upstairs and took the damp ones back to finish.\n\nThe next morning Ruth made up two twelve-kilo loads from the same kind of dry towels. She washed and spun them on the same settings, then weighed them damp. They came out close. She started the dryers together and asked Jo to check each batch the way she did before sending towels upstairs.\n\nThe old dryer finished first. Its meter showed about 9 kilowatt-hours. Ruth watched Jo fold most of its towels before the new dryer was done. Jo checked the hems again and passed that load too. The new dryer had used about 6 kilowatt-hours, and it had taken fifteen minutes longer to finish.\n\nThe owner came downstairs with the order form. “Two more?” Ruth showed him both readings, then pulled the weekend laundry schedule out from under a basket. “Let’s see what happens when the sheets come down.” They left the order form on the folding table and counted the Saturday loads.",
+    "storyBodyZh": "苏芮刚拍下电表，阿乔就把一条毛巾搭到她手腕上。“摸摸边上。”她伸出两根手指捏了一下。新烘干机用到 4.8 度就停了，毛巾边上还潮着。\n\n客房部的人三点来收毛巾。老板也等着试机的消息，好决定要不要再订两台。苏芮的消息框里已经贴好了电表照片。她把手机一搁，请客房部的人先拿走干透的毛巾，把潮的推回去继续烘。\n\n第二天早上，苏芮挑了两批同款干毛巾，各称出十二公斤。洗涤、脱水用的都是同一套程序。她把两批湿毛巾也称了一遍，重量相近，才往两台烘干机里装。机器同时开，请阿乔照平常送毛巾上楼的标准验收。\n\n旧机先烘完，电表显示用了约 9 度。苏芮看着阿乔把那车毛巾叠了大半，新机才停。阿乔又摸了一遍毛巾边，这批也收了。新机用了约 6 度，多花了十五分钟。\n\n老板拿着订货单下来：“再买两台？”苏芮把两个读数给他看，又从筐底抽出周末的洗衣排班表。“得看看床单送下来以后怎么排。”两人把订货单留在折叠台上，先数起周六要烘的批次。",
+    "explanation": "Energy efficiency asks how much energy we need to get the same job done. The first run used 4.8 kWh and left the towels damp. In the second comparison, both dryers started with matching loads at similar moisture levels and both met housekeeping’s dryness standard. The new dryer used about 6 kWh, compared with about 9 kWh for the old machine. That is about a third less electricity for a finished load.\n\nThe new dryer took fifteen minutes longer to finish the load. When several loads have to be ready by a deadline, the number of machines and the time each load takes matter too.",
+    "explanationZh": "能源效率可以用一个问题来判断：完成同样的事，要用多少能量？第一次新机停在 4.8 度时，毛巾还潮，活还没做完。第二次，两台机器各烘一批同样的毛巾，开烘前的含水量相近，最后都达到客房部收货的标准。旧机用了约 9 度，新机用了约 6 度。同样一批干毛巾，新机大约少用三分之一的电。\n\n一次烘多久也影响酒店的排班。新机完成这一批多花了十五分钟。若整天要处理好几批，按时交活还取决于机器台数和每批所需的时间。"
   },
   {
     "id": "0713-energy-storage",
@@ -18593,46 +18539,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Electricity and energy",
     "fieldTitleZh": "电力与能源",
     "mode": "mechanism-explainer",
-    "titleZh": "明早还要再来吗",
-    "summaryZh": "许清想用白天存下来的太阳能，撑过学习室的晚间活动。开始前，清洁人员推来一台设备，也想趁这段时间一起用电。",
+    "titleZh": "露天电影的茶",
+    "summaryZh": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。",
     "storyParagraphsZh": [
-      "社区学习室晚上有一场两小时的语言交换活动。许清准备让具备独立供电能力的储能系统承担这两个小时的灯光和屏幕：太阳已经落下，晚上也没有其他并供电源。活动开始前，清洁人员推来一台功率为1千瓦（kW）、需要连续运行一小时的设备：“能不能顺便开着？这样明早不用再跑一趟。”",
-      "白天，屋顶太阳能满足当时用电后，在同一交流侧计量点还有6千瓦时（kWh）的可利用电量。储能的可用电量当时已到允许下限，充电时间和功率都足够。许清把其中5 kWh交流电充入储能；按这次设定的80%往返效率，之后整次放电可向交流负载交付4 kWh。另有1 kWh白天富余电没有充进储能。",
-      "许清再看逆变器参数：持续额定输出是2 kW。灯光和屏幕本身就持续需要2 kW；清洁设备若同时运行，持续需求会变成3 kW，超过这次已知的持续额定能力。她不能按这套额定能力把两项任务同时安排进去，便把清洁设备的插头卷回机器旁：“今晚先不接它。”",
-      "活动开始后，储能稳定承担2 kW基本负载。许清这次把全部4 kWh可交付电量都安排给活动，没有另留备用量。一小时后用掉2 kWh，还剩2 kWh；第二小时再用掉余下的电，散场时这次可交付电量刚好用完。",
-      "活动散场后，屏幕熄灭，清洁设备仍停在墙边。许清给第二天的清洁重新排了时段，锁上学习室的门。次日早晨，场地方确认正常电网供电已经恢复，清洁人员回来，用这段供电时间完成了工作；为了这一小时，他们多跑了一趟。"
+      "唐杰把纸杯在院墙上摆成一排：“烧水桶插哪儿？”插座在楼里。许清刚把投影和音响用的电池推到院里。唐杰拍了拍它的把手：“这里面还够烧一桶水吗？”",
+      "下午，许清看着太阳能的电表，电池充进了 4 度电。算上储存和放电的损耗，晚上能用到其中的八成，也就是 3.2 度。试映时，投影和音响一直用着 1.5 千瓦。电影放两小时，要用掉 3 度电。",
+      "许清看一眼烧水桶，要 1 千瓦。跟电影一块儿开就要 2.5 千瓦，这台设备只能持续供出 2 千瓦。唐杰看看已经在门边等的几个人：“那我现在先烧呢？”",
+      "“这一桶要多久？”许清问。唐杰比了比水位。“得半小时。”许清在票背面算了一下，要用半度电。给电影留足 3 度以后，能用来烧水的只有 0.2 度。她让唐杰先看着门，自己去厨房借了两壶热水。",
+      "最先进来的人端着茶走到折叠椅边。安静的片头字幕一出来，唐杰停了停手，也转过去看。"
     ],
-    "overallZh": "储能可以把白天富余电移到夜晚，但可交付能量和持续输出功率是不同约束。本例的4 kWh刚好供2 kW基本负载运行两小时；若另加1 kW清洁设备运行一小时，即使持续输出能力足够，所需总电量也会增至5 kWh。",
+    "overallZh": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。",
     "conceptNameZh": "储能与间歇性",
     "explanationParagraphsZh": [
-      "本例的6 kWh富余量和5 kWh充电量都在交流侧计量。储能从允许的可用下限开始充电，输入5 kWh；假定交流输入到交流输出的往返效率为80%，之后整次可交付5×0.80=4 kWh。白天另有1 kWh富余电未充入；从5变4所损失的1 kWh是另一笔能量，不能混为一谈。4 kWh已计入该往返损失，放电时不再重复乘80%。",
-      "4 kWh是可交付的能量总量，2 kW是本例给出的持续额定输出能力。假定这次充电后的4 kWh全部可交付、额定工况稳定输出且不另留余量，2 kW运行两小时用去4 kWh；再让1 kW设备运行一小时，合计需5 kWh。若同时运行，连续需求3 kW也超过2 kW的持续额定能力。短时过载能力要另查设备规格，不能仅由持续额定值推断。"
+      "储能可以把白天太阳能发出的电留到晚上用，储存和放电会有损耗。这个例子从同一用电侧口径看，白天充进去 4 度电（kWh），按 80% 的往返效率，晚间能供出 3.2 度。电影放两小时，按 1.5 kW 的功率用去 3 度，余下 0.2 度连一桶需要 0.5 度的热水也烧不了。",
+      "还要另看设备一刻能供多大功率。电影和烧水桶同时开要 2.5 kW，超过 2 kW 的持续输出上限。把两项工作错开能避开同时用电，完成两项工作仍需要合计 3.5 度。"
     ],
     "moduleZh": {
-      "intro": "先区分白天充入与夜间可交付的交流电量，再分别核对持续输出能力和整段任务需要的能量。",
-      "diagramTitle": "为什么电量刚够基本活动，额外的清洁任务仍不能一起安排",
+      "intro": "天黑后有多少电可用？两件事挤在一起又要多大的功率？",
+      "diagramTitle": "一块电池要过的两关",
       "diagramSteps": [
-        "白天交流侧有6 kWh富余，储能从允许下限开始充入其中5 kWh",
-        "按80%往返效率，整次放电可向交流负载交付4 kWh",
-        "晚间基本负载需2 kW持续两小时；清洁设备另需1 kW运行一小时",
-        "若同时运行，持续需求3 kW超过逆变器2 kW持续额定能力",
-        "推迟清洁后，基本任务用完4 kWh；清洁改在次日可用电网时完成"
+        "白天充进去 4 度电",
+        "晚上能供出 3.2 度",
+        "两小时电影要 3 度",
+        "烧水另需半度",
+        "同时开会超过输出上限"
       ],
       "diagramStepNotes": [
-        "这6和5 kWh都在交流侧；另外1 kWh富余电没有进入储能，后续用途不在本例中假定。",
-        "5 kWh输入和4 kWh可交付的差额是1 kWh往返损耗，与未充入的那1 kWh不同；4无需再乘效率。",
-        "kW描述功率；kWh是功率随时间累计的能量。清洁的一小时是本教学例的任务条件。",
-        "这里比较持续额定能力，不根据它推断短时过载能力；该能力须另查实际设备规格。",
-        "基本任务2×2=4 kWh；若额外清洁1×1=1 kWh，合计5 kWh。4÷2=2小时还假设这次充电后的4 kWh全部可交付、稳定输出且无额外备用余量。"
+        "这笔电来自有阳光时的太阳能输出。",
+        "按这次 80% 的往返效率，4 × 0.8 = 3.2 kWh。",
+        "投影和音响合计 1.5 kW，运行两小时。",
+        "烧水桶 1 kW，运行半小时。和电影的用电错开也要用 0.5 kWh。",
+        "同时要供 2.5 kW，这套设备能持续供出 2 kW。"
       ],
       "mapping": [
-        "白天6 kWh交流侧富余光伏 → 与夜间负荷时间错开的可利用发电。",
-        "5 kWh充入、4 kWh可交付 → 计入往返损耗后的跨时间能量转移。",
-        "逆变器2 kW持续额定输出 → 持续运行负载的功率能力约束。",
-        "推迟1 kW、持续一小时的清洁 → 为持续功率和总电量约束改变任务时间。"
+        "白天充、天黑后用 → 把能量移到任务需要的时间。",
+        "充 4 度、供出 3.2 度 → 往返损耗。",
+        "能用几度和同时要多少千瓦 → 分别判断能用多久和能同时做什么。"
       ],
-      "boundary": "这是统一到交流侧的简化教学模型，不提供真实离网系统设计、布线、安全操作或设备选型。实际可用容量、充放电效率、逆变器功率、温度、寿命、剩余荷电状态和保护策略都会影响结果。若夜间存在可用电网或其他允许并供的电源，3 kW总负载可以有不同的供能组合；本故事特意选择储能独立承担基本负载，以突出能量容量与功率容量的区别。",
-      "reflection": "如果把逆变器持续额定输出提高到3 kW，但仍只有4 kWh可交付电量，能否同时完成2 kW基本负载两小时和1 kW清洁任务一小时？为什么？"
+      "boundary": "这里采用恒定用电功率和给定的可交付电量。实际可用电量要看当时的存电量和使用条件，持续输出也按实际设备标明的额定值判断。",
+      "reflection": "如果电影缩成一小时，电池还有没有足够电量在开场前烧一桶水？电影和烧水能不能同时进行？"
     },
     "referencesZh": [
       {
@@ -18654,46 +18599,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持将往返效率理解为储能输出电量与充入电量的比值以及充放电存在能量损失；本故事采用的80%只是虚构教学假设，并不代表所有现实储能设备。"
       }
     ],
-    "title": "Another Trip Tomorrow?",
-    "summary": "Xu Qing wants stored daytime solar energy to power an evening event at the study room. Just before it starts, the cleaning staff wheel in a machine they hope to run at the same time.",
+    "title": "Tea at the Film Night",
+    "summary": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea.",
     "storyParagraphs": [
-      "The community study room has a two-hour language-exchange event that evening. Xu Qing plans to use a storage system capable of standalone operation for the lights and screens: the sun has set and no other power source is available in parallel. Just before the event, the cleaning staff wheel over a 1-kilowatt (kW) machine that needs to run continuously for an hour. “Can we run it at the same time? Then we won’t have to come back tomorrow morning.”",
-      "During the day, after meeting the current load, rooftop solar has 6 kilowatt-hours (kWh) of usable surplus measured at the same AC-side point. The storage system has reached its permitted usable lower limit, and charging time and power are sufficient. Xu Qing sends 5 kWh of AC electricity into storage. At the assumed 80% round-trip efficiency, the complete later discharge can deliver 4 kWh to AC loads. Another 1 kWh of daytime surplus does not enter storage.",
-      "Xu Qing checks the inverter rating: its continuous rated output is 2 kW. The lights and screens already need a continuous 2 kW; running the cleaner alongside them would require a continuous 3 kW, beyond the specified continuous rating. She cannot schedule both tasks together on that rated capability, so she coils the cleaner’s plug beside the machine. “Not tonight.”",
-      "The event begins with storage steadily supplying the 2 kW basic load. Xu Qing allocates the full 4 kWh deliverable amount to the event, with no separate reserve. After one hour it has delivered 2 kWh and has 2 kWh left; the second hour uses the remainder, exhausting this deliverable amount as the event ends.",
-      "After the event, the screen goes dark and the cleaning machine remains by the wall. Xu Qing schedules the work for the following day and locks the study room. The next morning, the venue confirms that normal grid power is available again, and the cleaners return to finish the job during that supply period. The one-hour task has cost them an extra trip."
+      "Tom set a row of paper cups on the courtyard wall. “Where can I plug the tea urn in?” The nearest sockets were inside the building. Ava had just brought out the battery pack for the projector and speakers. Tom tapped its handle. “Is there enough in there for a round of tea?”",
+      "Ava had watched the solar meter that afternoon. The pack had taken in 4 kilowatt-hours. Taking storage losses into account, the pack could deliver 80 percent of that after dark, or 3.2 kilowatt-hours. At the test screening, the projector and speakers had drawn a steady 1.5 kilowatts. For a two-hour film, that would take 3 kilowatt-hours.",
+      "Ava looked at Tom’s urn. It drew 1 kilowatt, which would take them to 2.5 kilowatts if everything ran together. The power unit could provide up to 2 continuously. Tom looked at the people already waiting by the gate. “What if I put the water on now?”",
+      "“How long does it need?” Ava asked. “Half an hour for this much water,” said Tom. Ava worked it out on the back of a ticket. It would use half a kilowatt-hour, and she had just 0.2 to spare once she set aside enough for the film. She asked Tom to hold the gate while she borrowed two flasks of hot water from the kitchen.",
+      "The first people through the gate carried their cups over to the folding chairs. When the quiet opening credits came up, Tom stopped pouring for a moment and turned to watch."
     ],
-    "overall": "Storage can shift surplus electricity from day to evening, but deliverable energy and continuous output power are separate constraints. Here 4 kWh is just enough for the 2 kW basic load for two hours. Adding a 1 kW cleaner for one hour would raise total energy demand to 5 kWh even if sufficient continuous output power were available.",
+    "overall": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea.",
     "conceptName": "Energy storage and intermittency",
     "explanationParagraphs": [
-      "The 6 kWh surplus and 5 kWh charging input are measured on the AC side. Storage starts charging from its permitted usable lower limit. At an assumed 80% round-trip efficiency from AC input to AC output, the 5 kWh input yields 5×0.80=4 kWh for the complete later discharge. Another 1 kWh of daytime surplus was not charged; the 1 kWh lost between the 5 kWh input and 4 kWh output is a different quantity. The deliverable 4 kWh already includes this loss and is not multiplied by 80% again during discharge.",
-      "The 4 kWh is total deliverable energy; 2 kW is the continuous rated output specified here. Assuming the 4 kWh from this charge is fully deliverable, steady rated output and no separate reserve, 2 kW for two hours uses 4 kWh. A 1 kW machine for another hour raises total demand to 5 kWh. If run alongside the basic load, the continuous demand of 3 kW also exceeds the 2 kW continuous rating. Short-duration overload capability requires separate specifications and cannot be inferred from that rating alone."
+      "Storage moves some of the daytime solar energy to after sunset. Some energy is lost in storage and discharge. In this example, 4 kWh goes into the storage system. At 80 percent round-trip efficiency it can deliver 3.2 kWh to the evening equipment. The film draws 1.5 kW for two hours and uses 3 kWh. That leaves 0.2 kWh for an urn that needs 0.5 kWh.",
+      "There is a separate limit on how much power the pack can deliver at a time. Running the film equipment and urn together would draw 2.5 kW, above the 2 kW continuous rating. Running them at different times lowers the combined power needed at any one moment. The two jobs still require 3.5 kWh in total."
     ],
     "module": {
-      "intro": "Distinguish AC energy charged in the daytime from deliverable energy at night, then check continuous rated output and total task energy separately.",
-      "diagramTitle": "Why Is Energy Just Sufficient for the Basic Event but Not for an Additional Cleaning Task?",
+      "intro": "Check how much energy is available after dark and how much power the tasks draw together.",
+      "diagramTitle": "Two checks for one battery",
       "diagramSteps": [
-        "From 6 kWh AC-side daytime surplus, charge 5 kWh into storage starting at its permitted lower limit",
-        "At 80% round-trip efficiency, the complete discharge can deliver 4 kWh to AC loads",
-        "The evening basic load requires 2 kW for two hours; the cleaner would need another 1 kW for one hour",
-        "Running them together would require a continuous 3 kW, above the inverter’s 2 kW continuous rating",
-        "Defer cleaning: the basic task uses the 4 kWh, and the cleaner returns when grid power is available next morning"
+        "Charge with 4 kWh in daylight",
+        "Deliver 3.2 kWh after dark",
+        "Allow 3 kWh for the film",
+        "Allow 0.5 kWh for the urn",
+        "Check the loads running together"
       ],
       "diagramStepNotes": [
-        "The 6 and 5 kWh are both AC-side quantities. The other 1 kWh surplus was not charged; its later use is not assumed.",
-        "The difference between 5 kWh input and 4 kWh deliverable is 1 kWh of round-trip loss, distinct from the uncharged 1 kWh; do not multiply the 4 by efficiency again.",
-        "kW describes power, while kWh is energy accumulated over time. The one-hour cleaning duration is an assumption in this teaching case.",
-        "This compares continuous ratings; short-duration overload capability is not inferred and requires actual equipment specifications.",
-        "The basic task uses 2×2=4 kWh. Adding cleaning uses 1×1=1 kWh, totaling 5 kWh. The 4÷2=2 h duration also assumes the 4 kWh from this charge is fully deliverable, steady output and no separate reserve."
+        "The solar panels produce the electricity while the sun is up.",
+        "The example uses 80 percent round-trip efficiency. 4 × 0.8 = 3.2 kWh.",
+        "The projector and speakers draw 1.5 kW for two hours.",
+        "The urn draws 1 kW for half an hour. It still uses 0.5 kWh if it runs before the film.",
+        "The two loads draw 2.5 kW together. The power unit can supply 2 kW continuously."
       ],
       "mapping": [
-        "6 kWh of AC-side daytime surplus solar → usable generation occurring at a different time from the evening load.",
-        "5 kWh charged and 4 kWh deliverable → energy shifted across time after round-trip loss.",
-        "2 kW continuous inverter rating → a power constraint on loads running continuously.",
-        "Deferring the 1 kW, one-hour cleaning task → changing timing in response to both continuous power and total energy constraints."
+        "Charge in daylight and use after sunset → Move energy to when it is needed.",
+        "4 kWh in and 3.2 kWh available out → Round-trip loss.",
+        "Usable energy and continuous power → How long the jobs can run and which ones can run together."
       ],
-      "boundary": "This is a simplified teaching model using an AC-side accounting basis. It is not a guide to real standalone-system design, wiring, safety operation, or equipment selection. Actual usable capacity, charging and discharging efficiency, inverter power, temperature, ageing, remaining state of charge, and protection strategies can all change real performance. If a usable grid connection or another permitted parallel source were available at night, the 3 kW total load could be supplied in a different combination. This story deliberately has storage independently support the basic load in order to isolate the distinction between energy capacity and power capacity.",
-      "reflection": "If the inverter’s continuous rating rose to 3 kW but only 4 kWh remained deliverable, could it power the 2 kW basic task for two hours and a 1 kW cleaner for one hour? Why or why not?"
+      "boundary": "The example uses steady loads and a given amount of deliverable energy. In practice, available energy depends on the state of charge and conditions, and continuous output depends on the equipment rating.",
+      "reflection": "If the film lasts one hour instead of two, is there enough energy to heat the water beforehand? Can the film equipment and the urn run together?"
     },
     "references": [
       {
@@ -18731,10 +18675,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor applied 13 perspectives, with two additional read-only reviewer agents for the initial bilingual audit; four real ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The community study room has a two-hour language-exchange event that evening. Xu Qing plans to use a storage system capable of standalone operation for the lights and screens: the sun has set and no other power source is available in parallel. Just before the event, the cleaning staff wheel over a 1-kilowatt (kW) machine that needs to run continuously for an hour. “Can we run it at the same time? Then we won’t have to come back tomorrow morning.”\n\nDuring the day, after meeting the current load, rooftop solar has 6 kilowatt-hours (kWh) of usable surplus measured at the same AC-side point. The storage system has reached its permitted usable lower limit, and charging time and power are sufficient. Xu Qing sends 5 kWh of AC electricity into storage. At the assumed 80% round-trip efficiency, the complete later discharge can deliver 4 kWh to AC loads. Another 1 kWh of daytime surplus does not enter storage.\n\nXu Qing checks the inverter rating: its continuous rated output is 2 kW. The lights and screens already need a continuous 2 kW; running the cleaner alongside them would require a continuous 3 kW, beyond the specified continuous rating. She cannot schedule both tasks together on that rated capability, so she coils the cleaner’s plug beside the machine. “Not tonight.”\n\nThe event begins with storage steadily supplying the 2 kW basic load. Xu Qing allocates the full 4 kWh deliverable amount to the event, with no separate reserve. After one hour it has delivered 2 kWh and has 2 kWh left; the second hour uses the remainder, exhausting this deliverable amount as the event ends.\n\nAfter the event, the screen goes dark and the cleaning machine remains by the wall. Xu Qing schedules the work for the following day and locks the study room. The next morning, the venue confirms that normal grid power is available again, and the cleaners return to finish the job during that supply period. The one-hour task has cost them an extra trip.",
-    "storyBodyZh": "社区学习室晚上有一场两小时的语言交换活动。许清准备让具备独立供电能力的储能系统承担这两个小时的灯光和屏幕：太阳已经落下，晚上也没有其他并供电源。活动开始前，清洁人员推来一台功率为1千瓦（kW）、需要连续运行一小时的设备：“能不能顺便开着？这样明早不用再跑一趟。”\n\n白天，屋顶太阳能满足当时用电后，在同一交流侧计量点还有6千瓦时（kWh）的可利用电量。储能的可用电量当时已到允许下限，充电时间和功率都足够。许清把其中5 kWh交流电充入储能；按这次设定的80%往返效率，之后整次放电可向交流负载交付4 kWh。另有1 kWh白天富余电没有充进储能。\n\n许清再看逆变器参数：持续额定输出是2 kW。灯光和屏幕本身就持续需要2 kW；清洁设备若同时运行，持续需求会变成3 kW，超过这次已知的持续额定能力。她不能按这套额定能力把两项任务同时安排进去，便把清洁设备的插头卷回机器旁：“今晚先不接它。”\n\n活动开始后，储能稳定承担2 kW基本负载。许清这次把全部4 kWh可交付电量都安排给活动，没有另留备用量。一小时后用掉2 kWh，还剩2 kWh；第二小时再用掉余下的电，散场时这次可交付电量刚好用完。\n\n活动散场后，屏幕熄灭，清洁设备仍停在墙边。许清给第二天的清洁重新排了时段，锁上学习室的门。次日早晨，场地方确认正常电网供电已经恢复，清洁人员回来，用这段供电时间完成了工作；为了这一小时，他们多跑了一趟。",
-    "explanation": "The 6 kWh surplus and 5 kWh charging input are measured on the AC side. Storage starts charging from its permitted usable lower limit. At an assumed 80% round-trip efficiency from AC input to AC output, the 5 kWh input yields 5×0.80=4 kWh for the complete later discharge. Another 1 kWh of daytime surplus was not charged; the 1 kWh lost between the 5 kWh input and 4 kWh output is a different quantity. The deliverable 4 kWh already includes this loss and is not multiplied by 80% again during discharge.\n\nThe 4 kWh is total deliverable energy; 2 kW is the continuous rated output specified here. Assuming the 4 kWh from this charge is fully deliverable, steady rated output and no separate reserve, 2 kW for two hours uses 4 kWh. A 1 kW machine for another hour raises total demand to 5 kWh. If run alongside the basic load, the continuous demand of 3 kW also exceeds the 2 kW continuous rating. Short-duration overload capability requires separate specifications and cannot be inferred from that rating alone.",
-    "explanationZh": "本例的6 kWh富余量和5 kWh充电量都在交流侧计量。储能从允许的可用下限开始充电，输入5 kWh；假定交流输入到交流输出的往返效率为80%，之后整次可交付5×0.80=4 kWh。白天另有1 kWh富余电未充入；从5变4所损失的1 kWh是另一笔能量，不能混为一谈。4 kWh已计入该往返损失，放电时不再重复乘80%。\n\n4 kWh是可交付的能量总量，2 kW是本例给出的持续额定输出能力。假定这次充电后的4 kWh全部可交付、额定工况稳定输出且不另留余量，2 kW运行两小时用去4 kWh；再让1 kW设备运行一小时，合计需5 kWh。若同时运行，连续需求3 kW也超过2 kW的持续额定能力。短时过载能力要另查设备规格，不能仅由持续额定值推断。"
+    "storyBody": "Tom set a row of paper cups on the courtyard wall. “Where can I plug the tea urn in?” The nearest sockets were inside the building. Ava had just brought out the battery pack for the projector and speakers. Tom tapped its handle. “Is there enough in there for a round of tea?”\n\nAva had watched the solar meter that afternoon. The pack had taken in 4 kilowatt-hours. Taking storage losses into account, the pack could deliver 80 percent of that after dark, or 3.2 kilowatt-hours. At the test screening, the projector and speakers had drawn a steady 1.5 kilowatts. For a two-hour film, that would take 3 kilowatt-hours.\n\nAva looked at Tom’s urn. It drew 1 kilowatt, which would take them to 2.5 kilowatts if everything ran together. The power unit could provide up to 2 continuously. Tom looked at the people already waiting by the gate. “What if I put the water on now?”\n\n“How long does it need?” Ava asked. “Half an hour for this much water,” said Tom. Ava worked it out on the back of a ticket. It would use half a kilowatt-hour, and she had just 0.2 to spare once she set aside enough for the film. She asked Tom to hold the gate while she borrowed two flasks of hot water from the kitchen.\n\nThe first people through the gate carried their cups over to the folding chairs. When the quiet opening credits came up, Tom stopped pouring for a moment and turned to watch.",
+    "storyBodyZh": "唐杰把纸杯在院墙上摆成一排：“烧水桶插哪儿？”插座在楼里。许清刚把投影和音响用的电池推到院里。唐杰拍了拍它的把手：“这里面还够烧一桶水吗？”\n\n下午，许清看着太阳能的电表，电池充进了 4 度电。算上储存和放电的损耗，晚上能用到其中的八成，也就是 3.2 度。试映时，投影和音响一直用着 1.5 千瓦。电影放两小时，要用掉 3 度电。\n\n许清看一眼烧水桶，要 1 千瓦。跟电影一块儿开就要 2.5 千瓦，这台设备只能持续供出 2 千瓦。唐杰看看已经在门边等的几个人：“那我现在先烧呢？”\n\n“这一桶要多久？”许清问。唐杰比了比水位。“得半小时。”许清在票背面算了一下，要用半度电。给电影留足 3 度以后，能用来烧水的只有 0.2 度。她让唐杰先看着门，自己去厨房借了两壶热水。\n\n最先进来的人端着茶走到折叠椅边。安静的片头字幕一出来，唐杰停了停手，也转过去看。",
+    "explanation": "Storage moves some of the daytime solar energy to after sunset. Some energy is lost in storage and discharge. In this example, 4 kWh goes into the storage system. At 80 percent round-trip efficiency it can deliver 3.2 kWh to the evening equipment. The film draws 1.5 kW for two hours and uses 3 kWh. That leaves 0.2 kWh for an urn that needs 0.5 kWh.\n\nThere is a separate limit on how much power the pack can deliver at a time. Running the film equipment and urn together would draw 2.5 kW, above the 2 kW continuous rating. Running them at different times lowers the combined power needed at any one moment. The two jobs still require 3.5 kWh in total.",
+    "explanationZh": "储能可以把白天太阳能发出的电留到晚上用，储存和放电会有损耗。这个例子从同一用电侧口径看，白天充进去 4 度电（kWh），按 80% 的往返效率，晚间能供出 3.2 度。电影放两小时，按 1.5 kW 的功率用去 3 度，余下 0.2 度连一桶需要 0.5 度的热水也烧不了。\n\n还要另看设备一刻能供多大功率。电影和烧水桶同时开要 2.5 kW，超过 2 kW 的持续输出上限。把两项工作错开能避开同时用电，完成两项工作仍需要合计 3.5 度。"
   },
   {
     "id": "0714-feedback-control",

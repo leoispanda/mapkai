@@ -8,89 +8,83 @@
       "fieldCode": "0713",
       "fieldTitle": "Electricity and energy",
       "fieldTitleZh": "电力与能源",
-      "title": "Enough Energy, but Rising Grid Imports",
-      "titleZh": "电量够用，怎么又买起了电",
-      "summary": "The university open-day plan still has enough energy over the whole day, but thick cloud arrives early just as the arena starts equipment tests, leaving local instantaneous power insufficient. The public grid immediately supplies the net difference and the battery control system rapidly increases discharge. Mia then delays one flexible load to avoid the extra imports its scheduled start would require and preserve battery energy for later in the evening.",
-      "summaryZh": "大学开放日原计划的全天电量仍有余量，但厚云提前到来、体育馆又提前启动设备，使某一时刻的本地功率不足。公共电网立即承担净差额，电池控制系统自动快速放电；米娅随后延后一组可调负荷，避免原计划启动造成的额外外购并保留电池余量。",
+      "title": "The Arrow Turned Around",
+      "titleZh": "箭头掉了个头",
+      "summary": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
+      "summaryZh": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。",
       "storyParagraphs": [
-        "On the evening of the university open day, Mia is in the campus energy room. The arena lights come on early and cloud arrives ahead of the forecast; a new rise appears in grid imports on her screen. The dining hall and exhibition spaces will also get busy at 18:00. She checks the daily plan again: local generation and the stored energy scheduled for use had been enough in total. Volunteers are already handing out visitor badges outside. There is no time to rearrange the whole event.",
-        "At 17:50, the arena begins its lighting and sound tests as thick cloud rapidly reduces solar output. The campus remains connected to the public grid, which supplies power that local sources cannot provide; the enabled battery controls also increase discharge within seconds. The lights stay on, but power she had planned to buy less of is now arriving from outside.",
-        "A colleague asks, “Isn’t there still energy in the battery?” Mia opens its status panel. About 240 kWh of usable energy is available at that moment, but the battery's maximum discharge power is 120 kW. The first number says how much usable energy remains; the second says how much power the battery can deliver at one instant. The automatic controls have already raised battery output within its permitted range, yet the campus still needs the public grid for the remaining power. She tries raising the requested output, but the interface keeps it within the equipment limit. Having more energy left cannot raise that instantaneous limit. If high discharge continues, less battery energy will remain for later changes in the evening.",
-        "Mia leaves the arena alone. A 40 kW cold-store compressor group is waiting for its next timed start. The person responsible confirms that this cycle can be deferred within the permitted temperature range, so she changes its start time. At the originally scheduled moment, the campus does not add that 40 kW load and avoids the corresponding extra grid import it would have needed. The cold store still has to complete the cooling cycle later; she moves the work to a period when solar output is expected to recover.",
-        "As the cloud thins, solar output gradually recovers. Mia lets the compressor group start in its revised time window, while the battery control system reduces discharge. At 18:00 the arena opens on schedule and the entrance lightbox has stayed on throughout. Before handover, she writes the two units separately in the log: the day's plan and remaining battery energy are recorded in kWh, while load, generation, and battery output at a given instant are recorded in kW."
+        "“Why’s that arrow pointing in?” Grace still had a strip of tape stuck to her thumb. She’d come to put up a sign for university open day. The sign said tonight’s stage lights were running on power from the roof. On the hall’s energy display, an arrow pointed from the public grid into the university.",
+        "At lunchtime, Grace had brought a group of visitors past this screen. The rooftop panels were making more power than the buildings needed. The extra went out onto the grid, and the arrow had pointed out. The forecast for the whole day showed enough solar energy to cover the university’s use. “I made the sign after that tour,” Grace said.",
+        "The dress rehearsal started. Through the glass she saw the stage light up as a cloud passed over the roof. Mia, the campus energy manager, called up the readings. The buildings needed 70 kilowatts at that moment, and output from the roof had fallen to 40. The arrow into the university showed the other 30 kilowatts coming in from the grid. The stage stayed lit. Grace put the sign down.",
+        "A radio crackled. The grounds team wanted to test the fountain pumps before the show. Mia checked that the test could wait. The pumps would have added 10 kilowatts at the same time as the stage lights, and the grid would have had to supply those too at the current solar output. The team tested the fountain once rehearsal ended and the stage lights went off.",
+        "Grace turned her sign over and wrote on the blank side. “Which way is the arrow pointing now?” A boy waiting for the doors to open stood on tiptoe to check."
       ],
       "storyParagraphsZh": [
-        "大学开放日傍晚，米娅守在校园能源值班室。体育馆比计划早开了灯，窗外的云又比预报早到，她的屏幕上忽然多出一截外购电。18:00食堂和展厅还要同时忙起来。她翻回日计划：本地发电加上当天安排使用的储能，累计电量本来足够。门外志愿者正在发参观牌，已经没有时间重排整场活动。",
-        "17:50，体育馆开始灯光和音响测试时，厚云让太阳能输出迅速下降。校园仍与公共电网相连，外部电网补上本地不足的功率；已经启用的电池控制也在几秒内增加放电。灯没有灭，但她原来准备少买的电，现在正从外面送进来。",
-        "同事看着外购曲线问：“电池里不是还有电吗？”米娅打开电池状态：此刻可用能量约240 kWh，但设备最大放电功率是120 kW。前一个数字说的是还存有多少电，后一个数字说的是这一刻最多能送出多大功率。自动控制已经把电池提高到允许范围，校园仍需要从外部电网取得剩余功率。她试着提高设定，界面仍把输出限制在设备允许范围内；再多的剩余电量也不能把这一刻的上限推高。若一直保持高输出，电池留给晚间后续变化的余量也会越来越少。",
-        "米娅没有去动体育馆。冷库那组40 kW压缩机正等着下一次定时启动，负责人确认可以在允许温度范围内把这一轮推迟。她改了启动时间。原定时刻到了，校园没有再增加这40 kW负荷，也就少了原本需要外部电网补上的这一截。冷库后来仍得做完这轮制冷；她只是把工作移到太阳能有望恢复的时段。",
-        "云层变薄后，太阳能逐渐恢复。米娅让那组压缩机按新的时段启动，电池控制系统也降低输出。18:00体育馆照常开门，入口灯箱一直亮着。交班前，她在记录上把两种单位分开写：日计划和电池剩余量用kWh，某一时刻的负荷、发电和电池输出用kW。"
+        "“这箭头怎么朝里了？”周怡拇指上还粘着一截胶带。她准备给大学开放日的晚场演出贴张牌子，上面写着今晚照亮舞台的是屋顶发的电。大厅那块看用电的屏上，一个箭头正从公共电网指向学校。",
+        "中午，周怡刚带一队参观的人看过这块屏。屋顶太阳能板发的电超过了当时校园用的，多出来的电送进公共电网，箭头是朝外的。按预测，屋顶发的电加起来也够学校一天的用量。“我就是带完那一队才做的牌子。”她说。",
+        "彩排开始了。隔着玻璃，她看见舞台灯一起亮起来，屋顶上却飘过一朵云。负责校园用电的沈青调出读数。校园这会儿要用 70 千瓦，太阳能板的输出降到了 40 千瓦，差的 30 千瓦正从公共电网送进来。舞台上的灯一直亮着。周怡放下了牌子。",
+        "对讲机响了，园林组问能不能试一下院里的喷泉泵。沈青确认晚点试也行。泵要是这时候开，会在舞台灯亮着时再添 10 千瓦。照眼下屋顶的出力，这 10 千瓦也得从电网取。等彩排结束，舞台灯熄了，园林组才开喷泉。",
+        "周怡把牌子翻了个面，在空白处写了一句：“现在箭头朝哪儿？”门口等开场的小男孩踮起脚，往屏上看。"
       ],
       "conceptName": "Grid balancing",
       "conceptNameZh": "电网平衡",
       "explanationParagraphs": [
-        "Grid balancing requires electricity supply and demand to remain matched during real-time operation. kW describes power at a particular moment, while kWh describes accumulated energy over time; a sufficient daily energy budget does not guarantee sufficient power at every instant.",
-        "The battery has about 240 kWh of usable energy and a maximum output of 120 kW. In an idealized constant-output model, 240 ÷ 120 = 2 hours at that power; remaining energy still cannot overcome the power limit. Deferring the inactive 40 kW device avoids demand that would otherwise be added then."
+        "Grid balancing means keeping power supply and demand close at each moment. A kilowatt (kW) measures the rate of supply or use. A kilowatt-hour (kWh) measures how much energy is supplied or used over time. During rehearsal the university draws 70 kW, the rooftop panels supply 40 kW, and the connected public grid supplies the remaining 30 kW. The midday export and the rehearsal import happen at different times.",
+        "Changing how much power is supplied or shifting when people use it can help match supply and demand. Moving the fountain test takes a 10 kW load out of rehearsal. The pumps still need electricity later. Across the wider grid, supply and demand change as well and the system continually works to keep them in balance."
       ],
       "explanationParagraphsZh": [
-        "电网平衡要求发电与用电在实时运行中持续匹配。kW描述某一时刻的功率，kWh描述一段时间累计的电量；全天能量预算充足不能保证任一时刻功率充足。",
-        "本例电池可用能量约240 kWh，最大输出120 kW。在理想简化模型中，持续以120 kW输出约能用240÷120＝2小时；有电可用却仍不能突破功率上限。延后未启动的40 kW设备，则避免了当时本来会增加的需求。"
+        "电网平衡关心的是每一刻供电功率和用电功率能否相配。千瓦（kW）说的是这一刻供电或用电有多快，千瓦时（kWh）把一段时间的用电量加起来。彩排那一刻学校要用 70 kW，屋顶供出 40 kW，接通的公共电网就供了余下的 30 kW。中午送出的电和这时取进的电发生在不同时段。",
+        "调整供给和调整用电时间都能帮助匹配。推迟喷泉试水移开了彩排时的一项 10 kW 负荷，泵稍后仍会用电。公共电网范围更大，系统还要随时平衡整个相连区域的供需。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
-      "overallZh": "本篇用虚构并网校园说明电网平衡的一个入门区别：累计电量够用，并不代表每个时刻的功率都匹配。短时变化必须由电网、快速储能或其他可行调节立即承接；人工随后可以重新安排持续供给与可调负荷。本篇不是完整电网频率控制案例。",
-      "overall": "This fictional grid-connected campus illustrates one introductory distinction in grid balancing: having enough accumulated energy over a day does not mean power is matched at every instant. Short-term changes must be met immediately by the wider grid, fast storage, or other feasible responses; human operators can then rearrange sustained supply and flexible demand. This is not a complete example of grid-frequency control.",
+      "overallZh": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。",
+      "overall": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
       "moduleZh": {
-        "intro": "用校园并网这一缩小场景区分“今天总共有多少电”和“这一刻需要多少功率”。",
-        "diagramTitle": "全天电量有余量，为什么傍晚仍会突然增加外购功率",
+        "intro": "先看一天的总电量，再把目光移到彩排那一刻。",
+        "diagramTitle": "电力流向的箭头为什么转了",
         "diagramSteps": [
-          "日计划中累计可用电量足够，但每个时段仍需安排相应功率",
-          "厚云降低本地太阳能，同时体育馆提前启动使瞬时负荷升高",
-          "公共电网立即承担净差额，电池自动控制在几秒内提高放电功率",
-          "电池仍受120 kW最大输出约束，240 kWh可用能量不能解除功率限制",
-          "米娅延后尚未启动的40 kW负荷，避免这一时刻继续增加需求；太阳能恢复后再安排启动"
+          "中午屋顶发的电多",
+          "彩排时用电升、光伏降",
+          "电网补进差额",
+          "喷泉改在彩排后测试"
         ],
         "diagramStepNotes": [
-          "日累计电量预算不能代替实时功率平衡。",
-          "条件变化来自天气和活动时序，而不是人物忘记基本常识。",
-          "物理平衡由并网系统和自动响应即时维持，人工不让明显缺口悬空等待。",
-          "240 kWh÷120 kW＝2小时是理想持续输出尺度，不是实际续航承诺；能量够也不能超过120 kW上限。",
-          "延后未启动设备是避免未来增量，不是从已测负荷中减去40 kW；冷库后来仍需完成制冷。"
+          "学校用不完的电送进公共电网，箭头朝外。",
+          "学校这时用 70 kW，屋顶只能供出 40 kW。",
+          "差的 30 kW 由公共电网供应，箭头朝里。",
+          "避开灯亮着的时段少叠加 10 kW，试水之后照常进行。"
         ],
         "mapping": [
-          "开放日18:00开门 → 人物必须维持的真实校园任务。",
-          "抬高的外购功率曲线 → 本地供需瞬时变化的可见结果。",
-          "240 kWh与120 kW → 储能能量容量和功率能力的区别。",
-          "延后的40 kW压缩机 → 避免计划启动时再增加需求，而非取消后续制冷。"
+          "全天的发电和用电预测 → 一段时间的总电量。",
+          "彩排时屏幕上的数 → 同一时刻各自的功率。",
+          "改试水的时间 → 挪开一项刚好会叠加的需求。"
         ],
-        "boundary": "本例假定并网线路能承接差额，设备与冷库仍在允许运行范围内。校园安排展示功率与累计电量的区别，并不代替系统级频率、线路和备用管理。可用能量与最大输出各有限制，2小时只是假定恒定输出的简化计算；推迟制冷也不是免去制冷。",
-        "reflection": "如果一块电池还有300 kWh可用能量，但最大只能输出50 kW，它为什么不能单独立刻承担新增100 kW负荷？"
+        "boundary": "这里的流向看的是校园与公共电网之间的交换。公共电网能承担这次差额，要有可用的供电和输送能力。移开用电高峰可以让某时刻少取电，全天用电量是否减少要另算。",
+        "reflection": "一座有屋顶太阳能的展馆在午间用电 45 kW、发电 60 kW。入场时用电仍是 45 kW，发电降到 25 kW。两次箭头各朝哪儿、功率是多少？"
       },
       "module": {
-        "intro": "Use a small grid-connected campus example to separate “how much energy is available today” from “how much power is needed right now.”",
-        "diagramTitle": "If the Daily Energy Budget Has Headroom, Why Can Grid Imports Still Jump in the Evening?",
+        "intro": "Start with the total energy for the day, then look at what happens during rehearsal.",
+        "diagramTitle": "Why the arrow turns",
         "diagramSteps": [
-          "Daily available energy is sufficient, but power still has to be scheduled for each period",
-          "Thick cloud reduces local solar output while the arena starts early and raises instantaneous demand",
-          "The public grid immediately supplies the net difference while battery controls increase discharge within seconds",
-          "The battery remains limited to 120 kW maximum output even with about 240 kWh of usable energy available",
-          "Mia defers the not-yet-started 40 kW load, avoiding an additional demand increase, and starts it later after solar output recovers"
+          "Export solar power at noon",
+          "Demand rises as solar output falls",
+          "Import the difference",
+          "Move the fountain test"
         ],
         "diagramStepNotes": [
-          "A daily accumulated energy budget cannot replace real-time power balance.",
-          "The change comes from weather and activity timing, not from a character failing to understand basic arithmetic.",
-          "Physical balance is maintained immediately by the grid connection and automatic response rather than leaving an obvious deficit waiting for manual action.",
-          "240 kWh ÷ 120 kW = 2 hours is an idealized constant-output timescale, not a runtime promise. Available energy cannot overcome the 120 kW limit.",
-          "Deferring an inactive device avoids a future increase; it does not subtract 40 kW from measured demand. Cooling is still completed later."
+          "The rooftop system supplies more power than the buildings need. The extra flows out to the public grid.",
+          "During rehearsal the buildings draw 70 kW and the panels supply 40 kW.",
+          "The grid supplies 30 kW. The arrow now points in.",
+          "Moving the test removes a 10 kW load from rehearsal. The fountains can still be tested later."
         ],
         "mapping": [
-          "18:00 open-day opening → the campus task Mia must keep on schedule.",
-          "Raised import-power curve → the visible result of an instantaneous local supply-demand change.",
-          "240 kWh and 120 kW → the distinction between battery energy capacity and power capability.",
-          "Deferred 40 kW compressor group → an avoided scheduled demand increase, with cooling still required later."
+          "Forecast for the whole day → Total energy over a period.",
+          "Readings during rehearsal → Power at that moment.",
+          "Moving the fountain test → Shifting demand to another time."
         ],
-        "boundary": "This example assumes that the grid connection can supply the difference and equipment and cold storage stay within operating limits. Campus scheduling illustrates power versus accumulated energy, not full frequency, network, or reserve management. Usable energy and maximum power impose separate limits; two hours is a simplified constant-output calculation, and deferred cooling is not canceled cooling.",
-        "reflection": "If a battery still has 300 kWh of usable energy but can output only 50 kW, why can it not by itself immediately cover a new 100 kW load?"
+        "boundary": "The arrow shows the power exchanged between the university and the public grid. Imports at the time of rehearsal depend on available supply and room on the network. A shift in the timing of demand can reduce imports at one moment. The effect on total energy use depends on what happens over the day.",
+        "reflection": "At noon an exhibition hall draws 45 kW and the roof produces 60 kW. At opening time demand is still 45 kW, and rooftop output has dropped to 25 kW. Which way does power flow at each time, and how much?"
       },
       "referencesZh": [
         {
@@ -142,62 +136,61 @@
       "fieldCode": "0713",
       "fieldTitle": "Electricity and energy",
       "fieldTitleZh": "电力与能源",
-      "title": "The Towel That Could Not Go Upstairs",
+      "title": "The Towel That Couldn't Go Upstairs",
       "titleZh": "那条不能上楼的毛巾",
-      "summary": "The hotel must decide whether to replace two more dryers. The new machine uses only 4.8 kWh in its first run, but the towels are still damp, so that result cannot be used to compare efficiency. Su Rui then repeats the test with 12 kg dry weight of the same towels, similar post-spin moisture conditions, and the same final dryness requirement: the old dryer uses about 9 kWh and the new one about 6 kWh, but the new machine takes longer per load.",
-      "summaryZh": "酒店要决定是否再换两台烘干机。新机器第一次只用了4.8 kWh，但毛巾仍有潮气，这次结果不能用来比较效率。苏芮随后用干重相同的12 kg毛巾、相近脱水后含水状态和同一最终干燥要求重新测试：旧机约9 kWh，新机约6 kWh，但新机每批更慢。",
+      "summary": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
+      "summaryZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
       "storyParagraphs": [
-        "Housekeeping will collect the white towels at three. The new dryer Su Rui is testing has stopped, but the towels still feel damp; two empty carts wait at the laundry room door. The owner bought one machine for a trial, hoping to replace the other two before winter. With the job still unfinished, she has a more urgent question than the electricity bill: can these towels go upstairs?",
-        "The meter has risen by only 4.8 kWh. Su Rui has just photographed the number when her colleague pulls out a towel. “This load can’t go upstairs yet.” It is not dripping, but it is still noticeably damp. Su Rui deletes the good-news message she has started and turns the cart back toward the dryer. The floors are waiting for dry towels; that low meter reading cannot finish the job for her.",
-        "The next day, Su Rui repeats the comparison. She prepares 12 kg dry weight of the same type of towels for each machine, runs both batches through the same washing and spin cycle, checks that their wet weights before entering the drums are similar, and requires both machines to reach the same dryness accepted by housekeeping before the test ends. The old machine finishes first and uses about 9 kWh. The new one runs for more than ten minutes longer and uses about 6 kWh when it reaches the same dryness requirement.",
-        "This time both carts go to the same folding table for the same colleague to check. Su Rui records energy use beside finishing time. When the owner comes for the purchasing sheet, she is less eager to report good news than she was yesterday. He points to “new machine slower.” “Will it keep up with those carts of sheets at the weekend?” She opens the weekend schedule and puts the purchasing sheet underneath it.",
-        "Before three, both trial loads are back on the guest floors. Su Rui keeps the first “4.8 kWh” note in the folder, now marked “not dry yet.” On the purchasing sheet, 9 kWh and 6 kWh sit side by side. Beneath “same load, same dryness” is another line: the extra time taken by the new machine."
+        "Ruth had just photographed the meter when Jo dropped a towel across her wrist. “Feel the hem.” Ruth pinched it between two fingers. The new dryer had stopped after using 4.8 kilowatt-hours, and there was still a damp strip along the edge.",
+        "Upstairs they were waiting for the three o’clock laundry cart. The owner was waiting for word on the trial dryer before he ordered two more. Ruth had a message open with the meter photo attached. She set the phone down, sent the dry towels upstairs and took the damp ones back to finish.",
+        "The next morning Ruth made up two twelve-kilo loads from the same kind of dry towels. She washed and spun them on the same settings, then weighed them damp. They came out close. She started the dryers together and asked Jo to check each batch the way she did before sending towels upstairs.",
+        "The old dryer finished first. Its meter showed about 9 kilowatt-hours. Ruth watched Jo fold most of its towels before the new dryer was done. Jo checked the hems again and passed that load too. The new dryer had used about 6 kilowatt-hours, and it had taken fifteen minutes longer to finish.",
+        "The owner came downstairs with the order form. “Two more?” Ruth showed him both readings, then pulled the weekend laundry schedule out from under a basket. “Let’s see what happens when the sheets come down.” They left the order form on the folding table and counted the Saturday loads."
       ],
       "storyParagraphsZh": [
-        "下午三点，客房部就要来收白毛巾。苏芮试用的新烘干机已经停了，毛巾摸着却还有潮气，两辆空推车仍等在洗衣房门口。老板先买一台让她试，原本想在冬天前把另外两台也换掉；这批活还没交出去，她就得回答一个比电费更急的问题：毛巾能不能上楼？",
-        "电表只增加了4.8 kWh。苏芮刚把数字拍下来，折毛巾的同事就抽出一条递回来：“这批还不能上架。”毛巾没有滴水，却仍带着明显潮气。苏芮把刚写好的报喜消息删掉，推车掉头，回到烘干机旁。楼层等的是干毛巾，电表上的这个低数字暂时交不了差。",
-        "第二天，苏芮重新做比较。她给两台机器各准备干重12 kg的同款毛巾，让它们经过同一洗涤和脱水程序，确认进滚筒前的湿重相近，再要求两边都达到客房部接受的同一干燥程度才结束。旧机器先完成，用电约9 kWh；新机器多转了十几分钟，达到同样干燥要求时用了约6 kWh。",
-        "这次两车毛巾都推到同一个折叠台，由同一位同事检查。苏芮把耗电和完成时间写在一起，老板来拿采购表时，她没有像昨天那样急着报好消息。他指着“新机较慢”问：“周末那几车床单，能赶上吗？”苏芮翻开周末的排班页，先把采购表压在下面。",
-        "下午三点前，两批测试毛巾都回到楼层。苏芮把第一张“4.8 kWh”记录留在夹子里，旁边注明“还没烘干”。采购表上，9 kWh和6 kWh并排写着；“同样一批、同样干燥”下面，还有一行新机多用的时间。"
+        "苏芮刚拍下电表，阿乔就把一条毛巾搭到她手腕上。“摸摸边上。”她伸出两根手指捏了一下。新烘干机用到 4.8 度就停了，毛巾边上还潮着。",
+        "客房部的人三点来收毛巾。老板也等着试机的消息，好决定要不要再订两台。苏芮的消息框里已经贴好了电表照片。她把手机一搁，请客房部的人先拿走干透的毛巾，把潮的推回去继续烘。",
+        "第二天早上，苏芮挑了两批同款干毛巾，各称出十二公斤。洗涤、脱水用的都是同一套程序。她把两批湿毛巾也称了一遍，重量相近，才往两台烘干机里装。机器同时开，请阿乔照平常送毛巾上楼的标准验收。",
+        "旧机先烘完，电表显示用了约 9 度。苏芮看着阿乔把那车毛巾叠了大半，新机才停。阿乔又摸了一遍毛巾边，这批也收了。新机用了约 6 度，多花了十五分钟。",
+        "老板拿着订货单下来：“再买两台？”苏芮把两个读数给他看，又从筐底抽出周末的洗衣排班表。“得看看床单送下来以后怎么排。”两人把订货单留在折叠台上，先数起周六要烘的批次。"
       ],
       "conceptName": "Energy efficiency",
       "conceptNameZh": "能源效率",
       "explanationParagraphs": [
-        "Energy efficiency concerns providing the same or a comparable service with less energy, rather than simply reducing output. Here the dry towel mass, initial moisture condition, and final dryness requirement are held comparable before energy use is compared.",
-        "In this comparable trial, the old dryer uses about 9 kWh and the new one about 6 kWh. The saving is (9 − 6) ÷ 9 ≈ 33%, or roughly one-third. The new machine is still slower. The first 4.8 kWh run did not complete the same task and cannot enter this comparison; other loads and environments may give different results."
+        "Energy efficiency asks how much energy we need to get the same job done. The first run used 4.8 kWh and left the towels damp. In the second comparison, both dryers started with matching loads at similar moisture levels and both met housekeeping’s dryness standard. The new dryer used about 6 kWh, compared with about 9 kWh for the old machine. That is about a third less electricity for a finished load.",
+        "The new dryer took fifteen minutes longer to finish the load. When several loads have to be ready by a deadline, the number of machines and the time each load takes matter too."
       ],
       "explanationParagraphsZh": [
-        "能源效率关注用更少能源提供相同或可比服务，而不是单纯减少输出。本例先固定干毛巾重量、初始含水状态和最终干燥要求，再比较能耗。",
-        "本次可比试验里，旧机约9 kWh、新机约6 kWh，节省比例为（9－6）÷9＝约33%，也就是约三分之一。新机仍更慢；第一批的4.8 kWh并未完成相同任务，不能算入这个比较，其他负载和环境也可能得到不同结果。"
+        "能源效率可以用一个问题来判断：完成同样的事，要用多少能量？第一次新机停在 4.8 度时，毛巾还潮，活还没做完。第二次，两台机器各烘一批同样的毛巾，开烘前的含水量相近，最后都达到客房部收货的标准。旧机用了约 9 度，新机用了约 6 度。同样一批干毛巾，新机大约少用三分之一的电。",
+        "一次烘多久也影响酒店的排班。新机完成这一批多花了十五分钟。若整天要处理好几批，按时交活还取决于机器台数和每批所需的时间。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
-      "overallZh": "本篇讲能源效率的一个基本判断：只有在提供同等服务、比较条件可比时，较少能源输入才支持效率提高。本次虚构试验中，新机把同样12 kg干毛巾烘到同一要求时由约9 kWh降到约6 kWh，但耗时更长；这不能自动推广成整个品牌或所有使用条件的结论。",
+      "overallZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
       "moduleZh": {
-        "intro": "先确认两台机器完成的是同一个烘干任务，再比较为这项服务各自用了多少电。",
-        "diagramTitle": "先把毛巾烘到同样干，再比较电量",
+        "intro": "先说清怎么算烘完，再比较电表。",
+        "diagramTitle": "比较两台机器烘好一批毛巾的用电量",
         "diagramSteps": [
-          "第一次新机只用4.8 kWh，但毛巾未达到客房部的同一干燥要求",
-          "第二次各取干重12 kg同款毛巾，并采用相同洗涤和脱水流程",
-          "确认进入滚筒前含水状态相近，并以同一最终干燥要求为终点",
-          "旧机完成任务约用9 kWh，新机完成同一任务约用6 kWh",
-          "同时记录新机多用的十几分钟，作为采购决定中的另一项代价"
+          "摸到潮湿的边",
+          "称两批干毛巾",
+          "核对开烘前的重量",
+          "按同一标准验收",
+          "比较整批用电和时间"
         ],
         "diagramStepNotes": [
-          "第一批服务量不同，因此4.8 kWh不是可比效率证据。",
-          "12 kg指毛巾干重，不是吸水后的滚筒总重量。",
-          "比较条件无需绝对完全相同，但关键服务和主要初始条件应尽量可比。",
-          "6相对9约减少三分之一，只适用于这次相同服务试验。",
-          "单批效率改善不等于所有工况、全年总能耗或整个品牌都得到同样结果。"
+          "4.8 度只烘到还有一点潮的程度。",
+          "两批同款毛巾的干重各十二公斤。",
+          "两批经相同程序洗涤、脱水，湿重也相近。",
+          "两车都达到客房部接受的干燥程度。",
+          "旧机约 9 度，新机约 6 度。新机慢十五分钟。"
         ],
         "mapping": [
-          "退回的潮毛巾 → 较低能耗背后服务没有完成。",
-          "干重12 kg → 两次可比任务的共同服务量。",
-          "9 kWh与6 kWh → 同一服务下的能源输入差异。",
-          "多出的十几分钟 → 省电之外需要承担的设备占用代价。"
+          "同款同重的毛巾、相近含水量 → 两台机器从相近的工作量开始。",
+          "同一干燥标准下的用电 → 烘成可交付的一批毛巾需要多少能量。",
+          "晚十五分钟完成 → 批次时间会影响排班。"
         ],
-        "boundary": "效率比较必须基于可比服务和条件。减少产量、亮度、温度控制或干燥程度而少用电，不能自动叫效率提高。本篇只有一次虚构设备比较，不能据此推广到不同负载、环境、维护状态或整个品牌；绝对总用能还会受到实际使用量影响。",
-        "reflection": "如果另一台烘干机只用了5 kWh，但最后毛巾比客房要求更潮，为什么这个5 kWh不能直接拿来和本篇的6 kWh比较效率？"
+        "boundary": "这次读数适用于试过的毛巾和程序。床单、不同装量、起始含水量和烘干要求可能改变结果，采购还要看酒店平时处理的衣物。",
+        "reflection": "两台咖啡机都要给早餐厅准备同样多的热水。一台用电少，出水却比要求的温度低。怎样重做测试才能比较效率？"
       },
       "referencesZh": [
         {
@@ -207,32 +200,31 @@
           "use": "支持以较少能源输入提供相同服务属于效率改善，并提醒结构、行为和服务量变化会使总体能耗指标不再是直接的设备效率比较。"
         }
       ],
-      "overall": "This article introduces a basic test of energy efficiency: lower energy input supports an efficiency improvement only when the service provided and the comparison conditions are comparable. In this fictional trial, the new dryer reduces energy use from about 9 kWh to about 6 kWh while drying the same 12 kg dry weight of towels to the same requirement, but it takes longer. That result cannot automatically be generalized to an entire brand or every operating condition.",
+      "overall": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
       "module": {
-        "intro": "First establish that both dryers complete the same drying task, then compare how much electricity each uses to provide that service.",
-        "diagramTitle": "Dry the Towels Equally Before Comparing Energy",
+        "intro": "Decide what counts as finished before comparing the meters.",
+        "diagramTitle": "Comparing electricity for one finished load",
         "diagramSteps": [
-          "The first new-dryer run uses only 4.8 kWh, but the towels do not reach the same housekeeping dryness requirement",
-          "For the second test, prepare 12 kg dry weight of the same towels and use the same washing and spin process",
-          "Confirm similar moisture conditions before drying and use the same final dryness requirement as the endpoint",
-          "The old dryer completes the task using about 9 kWh; the new dryer completes the same task using about 6 kWh",
-          "Record the extra ten-plus minutes taken by the new dryer as another cost in the purchasing decision"
+          "Check the damp hem",
+          "Weigh two dry loads",
+          "Check the weights after spinning",
+          "Apply the same dryness standard",
+          "Compare electricity and time"
         ],
         "diagramStepNotes": [
-          "The first load provides a different level of service, so 4.8 kWh is not comparable efficiency evidence.",
-          "The 12 kg refers to dry towel mass, not the total wet mass entering the drum.",
-          "Comparison conditions do not need to be perfectly identical, but the key service and major starting conditions should be sufficiently comparable.",
-          "The reduction from 9 to 6 is about one-third and applies only to this same-service trial.",
-          "A single-load efficiency improvement does not imply the same result for every operating condition, annual energy use, or the entire brand."
+          "The towels were still damp when the first run stopped at 4.8 kWh.",
+          "Use twelve kilos of the same kind of towels for each load.",
+          "After the same wash and spin settings, the damp loads weigh almost the same.",
+          "Housekeeping accepts both finished loads.",
+          "The old dryer uses about 9 kWh and the new one about 6 kWh. The new one takes fifteen minutes longer."
         ],
         "mapping": [
-          "Returned damp towel → lower energy use accompanied by an unfinished service.",
-          "12 kg dry weight → the common service quantity in the comparable trial.",
-          "9 kWh and 6 kWh → different energy inputs for the same service.",
-          "Extra ten-plus minutes → the equipment-time cost that accompanies the energy saving."
+          "Matching towels at similar moisture levels → Similar work to do at the start.",
+          "Electricity at the same dryness standard → Energy needed for a load that housekeeping can take.",
+          "Fifteen extra minutes → A possible effect on the laundry schedule."
         ],
-        "boundary": "Efficiency comparisons require comparable service and conditions. Using less electricity by reducing output, brightness, temperature control, or dryness does not automatically mean higher efficiency. This article contains only one fictional equipment comparison and cannot be generalized to different loads, environments, maintenance states, or an entire brand. Absolute total energy use also depends on how much the equipment is actually used.",
-        "reflection": "If another dryer uses only 5 kWh but leaves the towels wetter than housekeeping requires, why can that 5 kWh not be compared directly with the 6 kWh result in this article?"
+        "boundary": "The readings apply to the towels and programmes in this trial. Sheets, different load sizes, starting moisture or different requirements can change the result. A purchase decision can use tests on the kinds of loads the hotel normally handles.",
+        "reflection": "Two coffee machines are tested for making the same amount of hot water. One uses less electricity, and its water is cooler than the breakfast service requires. How would you repeat the test to compare efficiency?"
       },
       "references": [
         {
@@ -265,46 +257,45 @@
       "fieldTitle": "Electricity and energy",
       "fieldTitleZh": "电力与能源",
       "mode": "mechanism-explainer",
-      "titleZh": "明早还要再来吗",
-      "summaryZh": "许清想用白天存下来的太阳能，撑过学习室的晚间活动。开始前，清洁人员推来一台设备，也想趁这段时间一起用电。",
+      "titleZh": "露天电影的茶",
+      "summaryZh": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。",
       "storyParagraphsZh": [
-        "社区学习室晚上有一场两小时的语言交换活动。许清准备让具备独立供电能力的储能系统承担这两个小时的灯光和屏幕：太阳已经落下，晚上也没有其他并供电源。活动开始前，清洁人员推来一台功率为1千瓦（kW）、需要连续运行一小时的设备：“能不能顺便开着？这样明早不用再跑一趟。”",
-        "白天，屋顶太阳能满足当时用电后，在同一交流侧计量点还有6千瓦时（kWh）的可利用电量。储能的可用电量当时已到允许下限，充电时间和功率都足够。许清把其中5 kWh交流电充入储能；按这次设定的80%往返效率，之后整次放电可向交流负载交付4 kWh。另有1 kWh白天富余电没有充进储能。",
-        "许清再看逆变器参数：持续额定输出是2 kW。灯光和屏幕本身就持续需要2 kW；清洁设备若同时运行，持续需求会变成3 kW，超过这次已知的持续额定能力。她不能按这套额定能力把两项任务同时安排进去，便把清洁设备的插头卷回机器旁：“今晚先不接它。”",
-        "活动开始后，储能稳定承担2 kW基本负载。许清这次把全部4 kWh可交付电量都安排给活动，没有另留备用量。一小时后用掉2 kWh，还剩2 kWh；第二小时再用掉余下的电，散场时这次可交付电量刚好用完。",
-        "活动散场后，屏幕熄灭，清洁设备仍停在墙边。许清给第二天的清洁重新排了时段，锁上学习室的门。次日早晨，场地方确认正常电网供电已经恢复，清洁人员回来，用这段供电时间完成了工作；为了这一小时，他们多跑了一趟。"
+        "唐杰把纸杯在院墙上摆成一排：“烧水桶插哪儿？”插座在楼里。许清刚把投影和音响用的电池推到院里。唐杰拍了拍它的把手：“这里面还够烧一桶水吗？”",
+        "下午，许清看着太阳能的电表，电池充进了 4 度电。算上储存和放电的损耗，晚上能用到其中的八成，也就是 3.2 度。试映时，投影和音响一直用着 1.5 千瓦。电影放两小时，要用掉 3 度电。",
+        "许清看一眼烧水桶，要 1 千瓦。跟电影一块儿开就要 2.5 千瓦，这台设备只能持续供出 2 千瓦。唐杰看看已经在门边等的几个人：“那我现在先烧呢？”",
+        "“这一桶要多久？”许清问。唐杰比了比水位。“得半小时。”许清在票背面算了一下，要用半度电。给电影留足 3 度以后，能用来烧水的只有 0.2 度。她让唐杰先看着门，自己去厨房借了两壶热水。",
+        "最先进来的人端着茶走到折叠椅边。安静的片头字幕一出来，唐杰停了停手，也转过去看。"
       ],
-      "overallZh": "储能可以把白天富余电移到夜晚，但可交付能量和持续输出功率是不同约束。本例的4 kWh刚好供2 kW基本负载运行两小时；若另加1 kW清洁设备运行一小时，即使持续输出能力足够，所需总电量也会增至5 kWh。",
+      "overallZh": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。",
       "conceptNameZh": "储能与间歇性",
       "explanationParagraphsZh": [
-        "本例的6 kWh富余量和5 kWh充电量都在交流侧计量。储能从允许的可用下限开始充电，输入5 kWh；假定交流输入到交流输出的往返效率为80%，之后整次可交付5×0.80=4 kWh。白天另有1 kWh富余电未充入；从5变4所损失的1 kWh是另一笔能量，不能混为一谈。4 kWh已计入该往返损失，放电时不再重复乘80%。",
-        "4 kWh是可交付的能量总量，2 kW是本例给出的持续额定输出能力。假定这次充电后的4 kWh全部可交付、额定工况稳定输出且不另留余量，2 kW运行两小时用去4 kWh；再让1 kW设备运行一小时，合计需5 kWh。若同时运行，连续需求3 kW也超过2 kW的持续额定能力。短时过载能力要另查设备规格，不能仅由持续额定值推断。"
+        "储能可以把白天太阳能发出的电留到晚上用，储存和放电会有损耗。这个例子从同一用电侧口径看，白天充进去 4 度电（kWh），按 80% 的往返效率，晚间能供出 3.2 度。电影放两小时，按 1.5 kW 的功率用去 3 度，余下 0.2 度连一桶需要 0.5 度的热水也烧不了。",
+        "还要另看设备一刻能供多大功率。电影和烧水桶同时开要 2.5 kW，超过 2 kW 的持续输出上限。把两项工作错开能避开同时用电，完成两项工作仍需要合计 3.5 度。"
       ],
       "moduleZh": {
-        "intro": "先区分白天充入与夜间可交付的交流电量，再分别核对持续输出能力和整段任务需要的能量。",
-        "diagramTitle": "为什么电量刚够基本活动，额外的清洁任务仍不能一起安排",
+        "intro": "天黑后有多少电可用？两件事挤在一起又要多大的功率？",
+        "diagramTitle": "一块电池要过的两关",
         "diagramSteps": [
-          "白天交流侧有6 kWh富余，储能从允许下限开始充入其中5 kWh",
-          "按80%往返效率，整次放电可向交流负载交付4 kWh",
-          "晚间基本负载需2 kW持续两小时；清洁设备另需1 kW运行一小时",
-          "若同时运行，持续需求3 kW超过逆变器2 kW持续额定能力",
-          "推迟清洁后，基本任务用完4 kWh；清洁改在次日可用电网时完成"
+          "白天充进去 4 度电",
+          "晚上能供出 3.2 度",
+          "两小时电影要 3 度",
+          "烧水另需半度",
+          "同时开会超过输出上限"
         ],
         "diagramStepNotes": [
-          "这6和5 kWh都在交流侧；另外1 kWh富余电没有进入储能，后续用途不在本例中假定。",
-          "5 kWh输入和4 kWh可交付的差额是1 kWh往返损耗，与未充入的那1 kWh不同；4无需再乘效率。",
-          "kW描述功率；kWh是功率随时间累计的能量。清洁的一小时是本教学例的任务条件。",
-          "这里比较持续额定能力，不根据它推断短时过载能力；该能力须另查实际设备规格。",
-          "基本任务2×2=4 kWh；若额外清洁1×1=1 kWh，合计5 kWh。4÷2=2小时还假设这次充电后的4 kWh全部可交付、稳定输出且无额外备用余量。"
+          "这笔电来自有阳光时的太阳能输出。",
+          "按这次 80% 的往返效率，4 × 0.8 = 3.2 kWh。",
+          "投影和音响合计 1.5 kW，运行两小时。",
+          "烧水桶 1 kW，运行半小时。和电影的用电错开也要用 0.5 kWh。",
+          "同时要供 2.5 kW，这套设备能持续供出 2 kW。"
         ],
         "mapping": [
-          "白天6 kWh交流侧富余光伏 → 与夜间负荷时间错开的可利用发电。",
-          "5 kWh充入、4 kWh可交付 → 计入往返损耗后的跨时间能量转移。",
-          "逆变器2 kW持续额定输出 → 持续运行负载的功率能力约束。",
-          "推迟1 kW、持续一小时的清洁 → 为持续功率和总电量约束改变任务时间。"
+          "白天充、天黑后用 → 把能量移到任务需要的时间。",
+          "充 4 度、供出 3.2 度 → 往返损耗。",
+          "能用几度和同时要多少千瓦 → 分别判断能用多久和能同时做什么。"
         ],
-        "boundary": "这是统一到交流侧的简化教学模型，不提供真实离网系统设计、布线、安全操作或设备选型。实际可用容量、充放电效率、逆变器功率、温度、寿命、剩余荷电状态和保护策略都会影响结果。若夜间存在可用电网或其他允许并供的电源，3 kW总负载可以有不同的供能组合；本故事特意选择储能独立承担基本负载，以突出能量容量与功率容量的区别。",
-        "reflection": "如果把逆变器持续额定输出提高到3 kW，但仍只有4 kWh可交付电量，能否同时完成2 kW基本负载两小时和1 kW清洁任务一小时？为什么？"
+        "boundary": "这里采用恒定用电功率和给定的可交付电量。实际可用电量要看当时的存电量和使用条件，持续输出也按实际设备标明的额定值判断。",
+        "reflection": "如果电影缩成一小时，电池还有没有足够电量在开场前烧一桶水？电影和烧水能不能同时进行？"
       },
       "referencesZh": [
         {
@@ -326,46 +317,45 @@
           "use": "支持将往返效率理解为储能输出电量与充入电量的比值以及充放电存在能量损失；本故事采用的80%只是虚构教学假设，并不代表所有现实储能设备。"
         }
       ],
-      "title": "Another Trip Tomorrow?",
-      "summary": "Xu Qing wants stored daytime solar energy to power an evening event at the study room. Just before it starts, the cleaning staff wheel in a machine they hope to run at the same time.",
+      "title": "Tea at the Film Night",
+      "summary": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea.",
       "storyParagraphs": [
-        "The community study room has a two-hour language-exchange event that evening. Xu Qing plans to use a storage system capable of standalone operation for the lights and screens: the sun has set and no other power source is available in parallel. Just before the event, the cleaning staff wheel over a 1-kilowatt (kW) machine that needs to run continuously for an hour. “Can we run it at the same time? Then we won’t have to come back tomorrow morning.”",
-        "During the day, after meeting the current load, rooftop solar has 6 kilowatt-hours (kWh) of usable surplus measured at the same AC-side point. The storage system has reached its permitted usable lower limit, and charging time and power are sufficient. Xu Qing sends 5 kWh of AC electricity into storage. At the assumed 80% round-trip efficiency, the complete later discharge can deliver 4 kWh to AC loads. Another 1 kWh of daytime surplus does not enter storage.",
-        "Xu Qing checks the inverter rating: its continuous rated output is 2 kW. The lights and screens already need a continuous 2 kW; running the cleaner alongside them would require a continuous 3 kW, beyond the specified continuous rating. She cannot schedule both tasks together on that rated capability, so she coils the cleaner’s plug beside the machine. “Not tonight.”",
-        "The event begins with storage steadily supplying the 2 kW basic load. Xu Qing allocates the full 4 kWh deliverable amount to the event, with no separate reserve. After one hour it has delivered 2 kWh and has 2 kWh left; the second hour uses the remainder, exhausting this deliverable amount as the event ends.",
-        "After the event, the screen goes dark and the cleaning machine remains by the wall. Xu Qing schedules the work for the following day and locks the study room. The next morning, the venue confirms that normal grid power is available again, and the cleaners return to finish the job during that supply period. The one-hour task has cost them an extra trip."
+        "Tom set a row of paper cups on the courtyard wall. “Where can I plug the tea urn in?” The nearest sockets were inside the building. Ava had just brought out the battery pack for the projector and speakers. Tom tapped its handle. “Is there enough in there for a round of tea?”",
+        "Ava had watched the solar meter that afternoon. The pack had taken in 4 kilowatt-hours. Taking storage losses into account, the pack could deliver 80 percent of that after dark, or 3.2 kilowatt-hours. At the test screening, the projector and speakers had drawn a steady 1.5 kilowatts. For a two-hour film, that would take 3 kilowatt-hours.",
+        "Ava looked at Tom’s urn. It drew 1 kilowatt, which would take them to 2.5 kilowatts if everything ran together. The power unit could provide up to 2 continuously. Tom looked at the people already waiting by the gate. “What if I put the water on now?”",
+        "“How long does it need?” Ava asked. “Half an hour for this much water,” said Tom. Ava worked it out on the back of a ticket. It would use half a kilowatt-hour, and she had just 0.2 to spare once she set aside enough for the film. She asked Tom to hold the gate while she borrowed two flasks of hot water from the kitchen.",
+        "The first people through the gate carried their cups over to the folding chairs. When the quiet opening credits came up, Tom stopped pouring for a moment and turned to watch."
       ],
-      "overall": "Storage can shift surplus electricity from day to evening, but deliverable energy and continuous output power are separate constraints. Here 4 kWh is just enough for the 2 kW basic load for two hours. Adding a 1 kW cleaner for one hour would raise total energy demand to 5 kWh even if sufficient continuous output power were available.",
+      "overall": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea.",
       "conceptName": "Energy storage and intermittency",
       "explanationParagraphs": [
-        "The 6 kWh surplus and 5 kWh charging input are measured on the AC side. Storage starts charging from its permitted usable lower limit. At an assumed 80% round-trip efficiency from AC input to AC output, the 5 kWh input yields 5×0.80=4 kWh for the complete later discharge. Another 1 kWh of daytime surplus was not charged; the 1 kWh lost between the 5 kWh input and 4 kWh output is a different quantity. The deliverable 4 kWh already includes this loss and is not multiplied by 80% again during discharge.",
-        "The 4 kWh is total deliverable energy; 2 kW is the continuous rated output specified here. Assuming the 4 kWh from this charge is fully deliverable, steady rated output and no separate reserve, 2 kW for two hours uses 4 kWh. A 1 kW machine for another hour raises total demand to 5 kWh. If run alongside the basic load, the continuous demand of 3 kW also exceeds the 2 kW continuous rating. Short-duration overload capability requires separate specifications and cannot be inferred from that rating alone."
+        "Storage moves some of the daytime solar energy to after sunset. Some energy is lost in storage and discharge. In this example, 4 kWh goes into the storage system. At 80 percent round-trip efficiency it can deliver 3.2 kWh to the evening equipment. The film draws 1.5 kW for two hours and uses 3 kWh. That leaves 0.2 kWh for an urn that needs 0.5 kWh.",
+        "There is a separate limit on how much power the pack can deliver at a time. Running the film equipment and urn together would draw 2.5 kW, above the 2 kW continuous rating. Running them at different times lowers the combined power needed at any one moment. The two jobs still require 3.5 kWh in total."
       ],
       "module": {
-        "intro": "Distinguish AC energy charged in the daytime from deliverable energy at night, then check continuous rated output and total task energy separately.",
-        "diagramTitle": "Why Is Energy Just Sufficient for the Basic Event but Not for an Additional Cleaning Task?",
+        "intro": "Check how much energy is available after dark and how much power the tasks draw together.",
+        "diagramTitle": "Two checks for one battery",
         "diagramSteps": [
-          "From 6 kWh AC-side daytime surplus, charge 5 kWh into storage starting at its permitted lower limit",
-          "At 80% round-trip efficiency, the complete discharge can deliver 4 kWh to AC loads",
-          "The evening basic load requires 2 kW for two hours; the cleaner would need another 1 kW for one hour",
-          "Running them together would require a continuous 3 kW, above the inverter’s 2 kW continuous rating",
-          "Defer cleaning: the basic task uses the 4 kWh, and the cleaner returns when grid power is available next morning"
+          "Charge with 4 kWh in daylight",
+          "Deliver 3.2 kWh after dark",
+          "Allow 3 kWh for the film",
+          "Allow 0.5 kWh for the urn",
+          "Check the loads running together"
         ],
         "diagramStepNotes": [
-          "The 6 and 5 kWh are both AC-side quantities. The other 1 kWh surplus was not charged; its later use is not assumed.",
-          "The difference between 5 kWh input and 4 kWh deliverable is 1 kWh of round-trip loss, distinct from the uncharged 1 kWh; do not multiply the 4 by efficiency again.",
-          "kW describes power, while kWh is energy accumulated over time. The one-hour cleaning duration is an assumption in this teaching case.",
-          "This compares continuous ratings; short-duration overload capability is not inferred and requires actual equipment specifications.",
-          "The basic task uses 2×2=4 kWh. Adding cleaning uses 1×1=1 kWh, totaling 5 kWh. The 4÷2=2 h duration also assumes the 4 kWh from this charge is fully deliverable, steady output and no separate reserve."
+          "The solar panels produce the electricity while the sun is up.",
+          "The example uses 80 percent round-trip efficiency. 4 × 0.8 = 3.2 kWh.",
+          "The projector and speakers draw 1.5 kW for two hours.",
+          "The urn draws 1 kW for half an hour. It still uses 0.5 kWh if it runs before the film.",
+          "The two loads draw 2.5 kW together. The power unit can supply 2 kW continuously."
         ],
         "mapping": [
-          "6 kWh of AC-side daytime surplus solar → usable generation occurring at a different time from the evening load.",
-          "5 kWh charged and 4 kWh deliverable → energy shifted across time after round-trip loss.",
-          "2 kW continuous inverter rating → a power constraint on loads running continuously.",
-          "Deferring the 1 kW, one-hour cleaning task → changing timing in response to both continuous power and total energy constraints."
+          "Charge in daylight and use after sunset → Move energy to when it is needed.",
+          "4 kWh in and 3.2 kWh available out → Round-trip loss.",
+          "Usable energy and continuous power → How long the jobs can run and which ones can run together."
         ],
-        "boundary": "This is a simplified teaching model using an AC-side accounting basis. It is not a guide to real standalone-system design, wiring, safety operation, or equipment selection. Actual usable capacity, charging and discharging efficiency, inverter power, temperature, ageing, remaining state of charge, and protection strategies can all change real performance. If a usable grid connection or another permitted parallel source were available at night, the 3 kW total load could be supplied in a different combination. This story deliberately has storage independently support the basic load in order to isolate the distinction between energy capacity and power capacity.",
-        "reflection": "If the inverter’s continuous rating rose to 3 kW but only 4 kWh remained deliverable, could it power the 2 kW basic task for two hours and a 1 kW cleaner for one hour? Why or why not?"
+        "boundary": "The example uses steady loads and a given amount of deliverable energy. In practice, available energy depends on the state of charge and conditions, and continuous output depends on the equipment rating.",
+        "reflection": "If the film lasts one hour instead of two, is there enough energy to heat the water beforehand? Can the film equipment and the urn run together?"
       },
       "references": [
         {
