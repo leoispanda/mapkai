@@ -741,46 +741,42 @@
       "fieldTitle": "Mining and extraction",
       "fieldTitleZh": "采矿与开采",
       "mode": "mechanism-explainer",
-      "titleZh": "进料仓前的一次改道",
-      "summaryZh": "化验单还是0.8%，铲车也已等在进料仓前。沈舟本想让这批料直接上皮带，下午送来的回收测试却让他重新拿起计算器。",
+      "titleZh": "两张卡都写着 0.8%",
+      "summaryZh": "两张卡正面都写着含铜 0.8%。翻到背面，弟弟才发现只有一张能赚到代币。",
       "storyParagraphsZh": [
-        "夜班交接时，处理厂还有一段空余能力。沈舟要决定一批已经从矿下运到厂里的含铜物料今晚要不要直接上皮带；铲车停在进料仓前，司机等他一个手势。化验单仍是0.8%，和最近几批顺利处理的物料差不多，本来这应该是个很快的决定。",
-        "此前相似物料的回收率估计约为80%，下午这次测试却只有约50%。品位没变，每吨里原本含有的铜量仍一样，估计能回收到的铜却少了。材料已经采出，今晚处理线又有闲置能力。沈舟拿出计算器，要先看这一吨进流程所增加的净回收价值，能不能抵上相关处理费用。",
-        "一吨是1000 kg，0.8%含铜就是8 kg。沈舟先按80%回收，在纸上写下6.4 kg；再按每公斤10个账面单位的净回收价值，得到64。与处理这一吨直接相关的增量费用是50，64减50，还剩14。按此前这组条件，0.8%在账面上还能越过处理门槛。",
-        "沈舟把回收率换成刚拿到的约50%。同样8 kg含铜，现在估计只能回收4 kg，净回收价值变成40；再减去50的相关增量费用，就是负10。司机从驾驶室探出头：“进仓吗？”沈舟摇手：“先去待处理区。等这批的回收情况再确认。”化验单上的0.8%没变，车头却换了方向。",
-        "铲车沿黄线绕过进料仓，把物料卸到旁边的指定区域。沈舟转身去看下一批夜班调度。处理线那段空余能力暂时还空着，这一车物料也仍留在厂里；等新的回收信息出来，它还可以重新进入判断。"
+        "弟弟把两张灰卡一块儿推到小窗口，说反正是一模一样的。矿物馆的游戏台把卡片当作已经运来的石料，每张算一吨。两张卡的右上角都印着“含铜 0.8%”。姐弟俩各有五十个启动代币，够付一张卡的处理费。他们想给小账本多挣几枚铜色代币。",
+        "志愿者翻开第一张，说这一吨的铜约能回收八成。第二张翻过来，写的只有一半。弟弟问他是不是把卡片拿错了。志愿者把两张卡并在一起推回来。“石头里有多少铜，你们看正面。能拿回来多少，再看背面。”",
+        "一吨是一千公斤，0.8% 就是八公斤铜。按第一张的八成回收，能留住 6.4 公斤。回收一公斤换 10 个代币，进账 64，扣掉处理费 50，还多 14。弟弟把第二张翻过来，八公斤只能留下四公斤，换 40。手里那五十倒是够交费，可交了就会亏十个代币。卡上的铜没有变，能拿去换代币的量变了。",
+        "游戏台这一轮有空位，两张都收得下。程茵从口袋里数了五十个代币，给第一张交费。弟弟把自己的卡插进“以后再算”的盒子。弟弟又摸到一张新卡。这一次，他先把卡翻过来。"
       ],
-      "overallZh": "边界品位是在给定条件下用来作取舍判断的品位门槛。本例只问：已经采出的物料，在处理线有闲置能力时，含铜量至少多少，才能让净回收价值抵上本次相关增量费用？回收率、净价值或费用改变，这个处理门槛也会改变。",
+      "overallZh": "两张卡正面都写着含铜 0.8%。翻到背面，弟弟才发现只有一张能赚到代币。",
       "conceptNameZh": "边界品位",
       "explanationParagraphsZh": [
-        "本模型的处理阈值，是每吨物料的净回收价值刚好抵上相关增量费用时的含铜品位。计算时，品位用小数表示：0.8%代入0.008。每吨含铜量为品位×1000 kg/t，再乘回收率和每公斤的净回收价值，最后减去每吨相关增量费用。物料已采出，模型不重计已经发生的采矿成本；处理能力闲置，也不计挤走其他物料的产能机会成本。",
-        "固定每公斤净回收价值为10个账面单位、每吨相关增量费用为50个单位。80%回收时，阈值为50÷(1000×0.80×10)=0.00625，即0.625%；50%回收时为50÷(1000×0.50×10)=0.01，即1.0%。0.8%因而在前者之上、后者之下。两种费用口径不得重复：50是尚未计入每公斤净价值的本次相关增量处理费用。这些数字均为教学虚构。"
+        "边界品位是在一组条件下用于区分处理与暂缓的含量门槛。游戏里每吨含八公斤铜，能回收 80% 时可换 64 个代币，覆盖本次处理的 50；能回收 50% 时只换 40。用这些简化条件算收支打平的门槛，回收率八成时约需含铜 0.625%，只有五成时则需 1%。卡上的含量不变，门槛变了。"
       ],
       "moduleZh": {
-        "intro": "先把化验品位换成每吨含有的金属量，再乘回收率得到可回收量，最后与本次决策相关的增量价值和费用比较。",
-        "diagramTitle": "同样0.8%的物料，为什么回收率改变后会跨过处理门槛",
+        "intro": "看矿石含多少，再看其中有多少能变成实际收入。",
+        "diagramTitle": "一样的含量为什么一张能过线",
         "diagramSteps": [
-          "已采物料1 t=1000 kg，0.8%品位对应8 kg含铜量",
-          "按80%回收，6.4 kg×10个账面单位/kg=64个单位净回收价值",
-          "扣除50个单位/t的相关增量处理费用，边际结果为+14",
-          "若当前回收估计降到50%，4 kg×10=40，扣50后变为-10",
-          "在同一固定假设下反推，80%回收时阈值为0.625%，50%回收时阈值为1.0%"
+          "先读每吨含量",
+          "按回收率算回得来多少",
+          "算卖出能换多少",
+          "减去处理这吨的费用",
+          "按本轮结果把卡分开"
         ],
         "diagramStepNotes": [
-          "0.8%先写成0.008；0.008×1000 kg得到每吨物料含铜8 kg。本例物料已采出。",
-          "8 kg×80%=6.4 kg，再乘净价值10个单位/kg。10是教学假设，不是真实铜价。",
-          "每吨只比较尚未计入净价值的相关增量处理费用50；闲置产能下，本模型未加挤走其他物料的机会成本。",
-          "新回收估计令可回收量降到4 kg，40-50=-10；测试代表性仍需确认，50%不是永久性质。",
-          "用费用除以每单位小数品位对应的回收价值；0.00625=0.625%，0.01=1.0%。"
+          "一吨石料的 0.8% 是 8 公斤铜。",
+          "回收八成是 6.4 公斤，回收五成是 4 公斤。",
+          "每公斤换 10 个代币，分别是 64 和 40。",
+          "每吨处理花 50，两张的净差分别为 14 和 −10。",
+          "先处理前一张，后一张留到这一条件改变时再评估。"
         ],
         "mapping": [
-          "0.8%化验品位 → 每吨原始物料中约8 kg含铜量。",
-          "80%与50%回收率 → 把相同含铜量转换成不同可回收量。",
-          "+14与-10 → 在同一净价值和相关增量费用假设下的不同边际处理结果。",
-          "铲车转向待处理区 → 当前条件下暂不处理，而非对物料永久分类。"
+          "卡面 0.8% → 每吨石料的品位。",
+          "回收价值减处理费用 → 在当前条件下跨没跨过处理门槛。"
         ],
-        "boundary": "这是已采材料、存在闲置处理能力、单金属、固定净回收价值和固定相关增量费用下的简化边际处理模型。若存在处理能力瓶颈、其他物料的机会成本、额外运输或重新开采费用、多个有价元素、价格变化或其他约束，阈值会不同。这里的边际处理结果不是全矿利润、项目估值、储量认证或投资建议，所有数字均为教学虚构。",
-        "reflection": "仍按回收率50%、每公斤净价值10个账面单位、每吨相关增量费用50计算，若品位为1.2%，每吨边际余量是多少？这个结果为什么仍不能当作全矿利润？"
+        "boundary": "故事把过去的开采成本留在账外，因为货已经运到，且本轮有空余能力。若参考价、回收、费用或可用产能不同，门槛也可能变。这笔账不能用于判断整个项目。",
+        "reflection": "两份已入库矿样各代表一吨，铜品位同为 1%，回收率分别是 75% 和 40%。每回收一公斤换 8 代币，处理每吨费用 50，桌面游戏尚有空位。哪份过线？哪种条件变化可能改判断？"
       },
       "referencesZh": [
         {
@@ -790,46 +786,42 @@
           "use": "支持边界品位需要在明确条件和时间下定义，并区分盈亏平衡、弃置及运营/边际阈值；也支持把成本、回收率和价格等作为阈值输入。本篇只采用已采物料、闲置产能和相关增量费用的简化处理决策，不把它扩展为完整项目盈利或储量认证。"
         }
       ],
-      "title": "A Different Turn at the Feed Bin",
-      "summary": "The assay still reads 0.8%, and the loader is waiting at the feed bin. Shen Zhou is about to send the batch onto the conveyor when an afternoon recovery test makes him reach for the calculator again.",
+      "title": "Both Cards Say 0.8%",
+      "summary": "Both cards say 0.8% copper on the front. It takes turning them over to see that only one earns tokens.",
       "storyParagraphs": [
-        "At the night-shift handover, the processing plant still has some spare capacity. Shen Zhou must decide whether a batch of copper-bearing material that has already been mined and delivered to the plant should go directly onto the conveyor tonight. The loader is waiting in front of the feed bin for his signal. The assay still reads 0.8%, similar to several recent batches that were processed without hesitation, so this would normally be a quick decision.",
-        "Similar material had previously been estimated at about 80% recovery, but the afternoon test gives only about 50%. The grade is unchanged, so each tonne still contains the same amount of copper; less of it is now expected to be recovered. The material is already mined, and the processing line has spare capacity tonight. Shen Zhou takes out his calculator to see whether the net recoverable value added by processing this tonne will cover the relevant cost.",
-        "One tonne is 1000 kg, so 0.8% means 8 kg of contained copper. Shen Zhou first uses 80% recovery and writes down 6.4 kg. At a net recoverable value of 10 accounting units per kilogram, that gives 64. The incremental cost directly associated with processing this tonne is 50, leaving 14. Under those earlier conditions, 0.8% still sits above the processing threshold.",
-        "Shen Zhou replaces the recovery estimate with the new figure of about 50%. The same 8 kg of contained copper would now yield an estimated 4 kg recovered, giving 40 accounting units of net value. Subtract the 50 units of relevant incremental cost and the result is -10. The driver leans out of the cab. “Into the bin?” Shen Zhou waves him off. “Take it to the holding area for now. We’ll wait until the recovery picture for this batch is clearer.” The assay still says 0.8%, but the loader turns the other way.",
-        "The loader follows the yellow line around the feed bin and unloads the material in the designated area nearby. Shen Zhou turns to the next item on the night-shift schedule. That section of processing capacity remains unused for the moment, and the material is still at the plant; when new recovery information arrives, it can be evaluated again."
+        "Ivy’s brother pushed both grey cards up to the little window. “They’re the same, anyway.” Every card at the mineral museum’s game table stood for a tonne of rock already delivered. Both said “0.8% copper” in the top corner. The two children each had fifty tokens to start, just enough to pay for one card. They wanted to earn some copper-coloured tokens for their book.",
+        "The volunteer turned over the first card. About eighty percent of the copper could be recovered. The second card said only half. Ivy’s brother asked whether the cards had got mixed up. The volunteer set them side by side and slid them back. “How much copper is in the rock? That’s the front. How much can you get back? That’s on the back.”",
+        "A tonne was a thousand kilos, so 0.8 percent meant eight kilos of copper. At eighty percent recovery they’d get 6.4 kilos. Each recovered kilo was worth ten tokens. They’d get 64 and pay 50, leaving 14. Ivy’s brother turned his card over. Half of eight was four kilos. The 40 tokens he’d get back wouldn’t cover what he paid. He’d lose ten. The amount of copper in the rock was the same. The amount he could turn into tokens was different.",
+        "There was room at the game table to take both cards that round. Ivy counted out fifty tokens and paid for the first one. Her brother put his card in a box marked “Work it out another day.” He picked up a new card. This time he turned it over first."
       ],
-      "overall": "Cut-off grade is a grade threshold used to make a decision under specified conditions. This example asks only how much copper already mined material must contain for its net recoverable value to cover the relevant incremental cost when the processing plant has spare capacity. Change recovery, net value or cost, and that processing threshold changes too.",
+      "overall": "Both cards say 0.8% copper on the front. It takes turning them over to see that only one earns tokens.",
       "conceptName": "Cut-off grade",
       "explanationParagraphs": [
-        "In this model, the processing threshold is the copper grade at which net recoverable value per tonne just covers the relevant incremental cost. Enter grade as a decimal: 0.8% becomes 0.008. Multiply grade by 1000 kg/t to obtain contained copper per tonne, then by recovery and net value per kilogram. Subtract the relevant incremental cost per tonne. The material is already mined, so mining costs already incurred are not counted again. Spare capacity also means the model includes no capacity opportunity cost for displacing other material.",
-        "Fix net recoverable value at 10 accounting units per kilogram and relevant incremental cost at 50 units per tonne. At 80% recovery, the threshold is 50÷(1000×0.80×10)=0.00625, or 0.625%. At 50% recovery it is 50÷(1000×0.50×10)=0.01, or 1.0%. The grade of 0.8% therefore lies above the first threshold and below the second. The cost categories must not overlap: the 50 units are relevant incremental processing costs not already included in the net value per kilogram. All values are fictional teaching assumptions."
+        "A cut-off grade is a grade threshold used for a decision under stated conditions. Each tonne in the game contains eight kilos of copper. At 80% recovery it earns 64 tokens, enough to cover the 50-token processing cost. At 50% it earns only 40. In this simple example the break-even grade is 0.625% at 80% recovery and 1% at 50%. The copper content stayed the same while the threshold changed."
       ],
       "module": {
-        "intro": "Convert assay grade into contained metal per tonne, apply recovery to obtain recoverable metal, and then compare the resulting incremental value with the incremental cost relevant to this processing decision.",
-        "diagramTitle": "Why Can the Same 0.8% Material Cross the Processing Threshold When Recovery Changes?",
+        "intro": "Start with how much copper is there, then work out how much can be recovered and sold.",
+        "diagramTitle": "Why the same grade can sit on either side of the cut-off",
         "diagramSteps": [
-          "For already mined material, 1 t=1000 kg and a grade of 0.8% corresponds to 8 kg of contained copper",
-          "At 80% recovery, 6.4 kg×10 accounting units/kg=64 units of net recoverable value",
-          "Subtract 50 units/t of relevant incremental processing cost to obtain a marginal result of +14",
-          "If the current recovery estimate falls to 50%, 4 kg×10=40 and subtracting 50 gives -10",
-          "Under the same fixed assumptions, the threshold is 0.625% at 80% recovery and 1.0% at 50% recovery"
+          "Read the contained amount",
+          "Use the recovery rate",
+          "Work out the return",
+          "Subtract the cost for that tonne",
+          "Decide what to do this round"
         ],
         "diagramStepNotes": [
-          "Write 0.8% as 0.008: 0.008×1000 kg gives 8 kg of contained copper per tonne. This material is already mined.",
-          "8 kg×80%=6.4 kg, then multiply by 10 units/kg of net value. The 10 is a teaching assumption, not a real copper price.",
-          "Compare the 50 units/t of relevant incremental processing cost not already included in net value. With spare capacity, this model adds no opportunity cost for displacing other material.",
-          "The new recovery estimate gives 4 kg recovered and 40-50=-10. Test representativeness still matters; 50% is not a permanent property.",
-          "Divide cost by the recoverable value per unit of decimal grade: 0.00625=0.625% and 0.01=1.0%."
+          "One tonne at 0.8% contains 8 kilos of copper.",
+          "Recovering eighty percent gives 6.4 kilos, while half gives 4.",
+          "At ten tokens per recovered kilo, the return is 64 or 40.",
+          "Processing costs 50, leaving a gain of 14 or a loss of 10.",
+          "The first card is worth sending in. The other can wait for different conditions."
         ],
         "mapping": [
-          "0.8% assay grade → about 8 kg of contained copper per tonne of original material.",
-          "80% versus 50% recovery → conversion of the same contained metal into different recoverable amounts.",
-          "+14 versus -10 → different marginal processing results under the same net-value and incremental-cost assumptions.",
-          "Loader sent to the holding area → a decision not to process under current conditions, not a permanent classification of the material."
+          "0.8% on the card → Grade, or the share of the rock that is copper.",
+          "Recovered value minus processing cost → Whether it clears this cut-off."
         ],
-        "boundary": "This is a simplified marginal processing model for already mined material, spare processing capacity, a single metal, fixed net recoverable value, and fixed relevant incremental cost. If processing capacity is constrained, other material has an opportunity cost, extra transport or remine costs arise, multiple valuable elements are present, prices change, or other constraints apply, the threshold will change. The marginal processing result here is not whole-mine profit, project valuation, reserve certification, or investment advice. All numerical values are fictional teaching assumptions.",
-        "reflection": "Keeping 50% recovery, 10 accounting units/kg of net value and 50 units/t of relevant incremental cost, what is the marginal result per tonne at a grade of 1.2%? Why is that result still not whole-mine profit?"
+        "boundary": "The rock has already been mined and delivered, and there is room to process it. A different price, cost, recovery rate or capacity can change the decision. This example does not calculate the economics of the whole project.",
+        "reflection": "Two already delivered cards stand for one tonne each. Both have a copper grade of 1%, with recovery of 75% and 40%. Each recovered kilo is worth 8 tokens and processing costs 50 per tonne. With spare capacity, which clears the cut-off? What could change that decision?"
       },
       "references": [
         {
@@ -863,46 +855,42 @@
       "fieldTitle": "Mining and extraction",
       "fieldTitleZh": "采矿与开采",
       "mode": "mechanism-explainer",
-      "titleZh": "谁付了那四十？",
-      "summaryZh": "林珂准备提交矿料采购意见，一份合作社已经支付的清理费用记录送进了会议室。原来的采购表上没有这一行。",
+      "titleZh": "菜地里的那张账单",
+      "summaryZh": "陶艺教室准备订黏土。菜园的人来借桶，带来一笔报价上从来没有的清理费。",
       "storyParagraphsZh": [
-        "材料工作室要为下一季样品订矿物原料，林珂负责交采购意见。这批材料对工作室最多值100个计价单位，供应方报价也正好是100；生产者已为它耗用了70单位的劳动、设备和其他资源。会议开始时，大家准备继续谈合同条件。",
-        "林珂正要合上采购表，一份新记录被送进会议室。附近用水合作社已经为清理受影响的取水设施付了40单位。报告把这项损害与同一次开采联系起来，费用没有得到补偿，也不在生产者那70单位资源成本里。",
-        "她把两项成本分开写在纸上。70是生产者自己为了取得这批材料耗用的资源；40却由没有参加这笔矿料买卖的合作社承担。如果只盯着100的报价，这40根本不会自动出现在买卖双方的账上。林珂于是把原先准备直接进入议价的下一步停下来，让团队先把第三方损害也放进同一张比较表。",
-        "采购讨论没有按原计划结束。林珂先注明：这批矿料已经生产，清理费也已经付出，现在不买并不能让那70和40消失。这一页记录要补齐的是该批开采影响的回顾性账目；若继续订下一批，团队还得另查未来会增加或可以避免的成本。她把这两项待核查内容留在采购表旁，交期因此往后推。",
-        "散会后，林珂把原来的采购表从打印机旁拿回来，在70下面另加一行“第三方未补偿清理损害：40”。100的报价仍写在最上面。她没有在表角写“必须买”或“必须停”，只是把更新后的版本夹回文件夹，让下一轮讨论从一张更完整的账开始。"
+        "谢师傅来陶艺教室还小车，绕进来问有没有几个空水桶。他和孩子们种的豌豆刚搭了架，菜园平时用来浇水的那只大桶却灌进了泥沙。周林刚把附近采土场送来的黏土样品放到小车上，又把它们抱了下来，好腾地方装桶。",
+        "她推着小车跟谢师傅去了菜园。清理的人刚把桶底的泥铲出来，水管还摆在墙边。谢师傅递给她一张四十元的清理单。负责核查的人从桶口一路看过相连的排水沟，确认这次堵塞的泥来自上游的采土场。账是菜园付的，费用没人补给他们。",
+        "回教室后，周林把清理单摊在黏土报价旁。她打电话问过，报价没有算进这笔钱。陶艺教室觉得买土划算，采土场也报得出那个价，但两边的账上都找不到谢师傅已经付掉的四十。她把清理单拍给采土场，希望下次谈供货时请菜园也来。",
+        "那天周林从存货架拿出上回剩的黏土，教孩子们捏碗。桶已经清过，账也已经付掉。临下课，她在订货夹里另开一页，先查以后供货还会带来多少清理开支、能不能少些或由谁承担。外头传来小车轮子的声音。谢师傅用它送回两只借来的桶，里头各装着一小把刚摘的豌豆。"
       ],
-      "overallZh": "本篇用一笔简化矿物交易说明开采外部性的一个入口：开采活动可能给未直接参与相关交易的第三方带来影响，而这些影响没有充分进入买卖双方承担的成本或收益时，就会形成交易价格之外的重要成本。负外部性只是外部性的一种，个案是否存在以及大小仍需要证据支持。",
+      "overallZh": "陶艺教室准备订黏土。菜园的人来借桶，带来一笔报价上从来没有的清理费。",
       "conceptNameZh": "开采外部性",
       "explanationParagraphsZh": [
-        "对这批已生产矿料设一个完整情景：假设最终完成交换，并实现买方支付意愿所代表的100单位价值，成交价也恰为100。已发生的生产资源成本70不含第三方清理损害40，且假定没有其他效应。价值减生产资源耗用为100−70=30；计入不重合的损害后为100−(70+40)=−10。这是该假设完成情景的净额，不是尚未成交时已经实现的历史收益，也不是说现在不买就能收回已发生的70和40。",
-        "如果按100成交，这笔支付是在买卖双方之间转移，不应再加成另一项社会资源成本。社会账比较的是假设实现的价值、真实资源耗用与第三方损害；未来订单则需另评估可避免的增量影响。100、70、40及损害归因都是教学设定，不是现实矿址数据，也不代表40已经包括全部生态价值。"
+        "开采外部性是一项开采活动影响了交易外的人，影响却没有体现在参与者的价格和成本里。陶艺课买土，采土场卖土，而这次可归因的清理费由菜园承担，也没有得到补偿。菜园签过的清理单补上了这部分成本。已经花掉的费用要如实记下，下一批是否会增加或避免同样的影响则需要另外核查。"
       ],
       "moduleZh": {
-        "intro": "先把交易参与方自己承担的资源成本与交易外第三方承担的损害分开，再看后者是否已经进入原来的交易判断。",
-        "diagramTitle": "为什么报价仍是100，第三方的40单位损害却会改变整体比较",
+        "intro": "在买方和卖方的账之外，找一找同一活动给谁增加了代价。",
+        "diagramTitle": "黏土报价之外的四十元",
         "diagramSteps": [
-          "假设已产出矿料最终成交，并实现买方100单位价值，成交价也为100",
-          "记录生产者实际耗用资源成本70，并明确其中不含第三方损害",
-          "识别案例中已建立因果关联、由交易外用水合作社承担且未获补偿的40单位清理损害",
-          "把生产资源成本与第三方损害合计为70+40=110，而不是把价格100再作为额外资源成本加入",
-          "在这一假设完成情景中计算100−110=−10；当前或未来决策另查可避免的增量影响"
+          "先看供货关系",
+          "核对影响从哪儿来",
+          "找出实际付款人",
+          "核对报价是否覆盖",
+          "把已发生和未来分开"
         ],
         "diagramStepNotes": [
-          "100是本例假设完成交易并实现的买方价值，不是尚未成交时已实现的收益，也不是任何价格都等于社会价值。",
-          "70包括生产者耗用的劳动、设备等资源，但明确排除同一项40单位第三方损害。",
-          "40只有在案例证据已支持与该开采活动存在因果关联的前提下才能这样计入；现实个案不能仅凭空间邻近归因。",
-          "价格100是买方支付给卖方的转移，不应在社会资源成本中与70和40重复相加。",
-          "−10以实现100价值且没有其他效应为条件；已发生的成本与未来可避免成本须分开，不据此决定关矿或最优政策。"
+          "陶艺课想买黏土，采土场报出价格。",
+          "这次泥沙经排水沟进入菜园，核查确定来自同一采土场。",
+          "菜园已经付了清理费，没有补偿。",
+          "黏土报价没有这四十元。",
+          "补记已发生的开支，再查下一批可能增加哪些负担以及能否减少。"
         ],
         "mapping": [
-          "买方价值100 → 假设交易最终完成并实现的价值，不是已成交事实。",
-          "生产资源成本70 → 生产者为取得该批材料实际耗用的资源，不含第三方40。",
-          "合作社清理损害40 → 未参与交易的第三方承担且未获补偿的外部成本。",
-          "采购表新增一行 → 将原先遗漏在交易双方账外的已识别成本带回决策比较。"
+          "黏土报价 → 交易里可见的价格。",
+          "菜园的未补偿清理费 → 由交易外的人承担的成本。"
         ],
-        "boundary": "现实中的水质或设施损害可能来自自然背景、历史遗留污染、其他设施或时间变化，因此必须有合适的源头、时间、对照和其他证据才能进行个案归因。矿山酸性排水等机制也依矿物、氧气、水和场址条件而异，并非所有矿山必然发生。本篇的100、70和40及其因果关系均为虚构已知条件；不能据此判断任何真实矿址的责任、赔偿、最优税率、关闭决策或全部生态价值。某项影响暂时无法可靠货币化，也不意味着它的价值必然为零。",
-        "reflection": "假如只新增一笔生产者给合作社的20单位补偿，其他真实资源耗用和损害均不变，社会账中70+40的合计会因此减少20吗？为什么？"
+        "boundary": "认定外部影响需要有可靠的成因证据，并核实负担怎么分。历史清理费只是已知的一项，不能直接当成下一次的费用。",
+        "reflection": "学校买一批砂，报价不含下游社区为同一批来料付的可归因清理费。谁的支出没进报价？费用已经付过，现在谈下批还要查什么？"
       },
       "referencesZh": [
         {
@@ -918,46 +906,42 @@
           "use": "支持矿山酸性排水和污染物释放与矿物、氧气、水及具体场址条件相关，并可能影响地表水和地下水；本篇仅用作机制背景，不把该1997框架当作任何真实场址污染归因、现行法规或必然因果证明。"
         }
       ],
-      "title": "Who Paid the Forty?",
-      "summary": "Lin Ke is about to submit a mineral-procurement recommendation when a record of a water cooperative’s already-paid cleanup bill reaches the meeting. Her procurement sheet has no line for it.",
+      "title": "The Bill in the Garden",
+      "summary": "The pottery class is about to order clay. The gardener comes looking for buckets and brings a bill the quote left out.",
       "storyParagraphs": [
-        "A materials studio needs mineral inputs for next season’s samples, and Lin Ke has to submit a procurement recommendation. The batch is worth at most 100 accounting units to the studio, matching the supplier’s quote. The producer has already used 70 units of labour, equipment and other resources to obtain it. The meeting is ready to move on to contract terms.",
-        "Lin Ke is about to close the procurement sheet when a new record arrives. A nearby water cooperative has already spent 40 units cleaning an affected intake facility. The report links that damage to the same extraction activity. The bill has not been compensated and is not part of the producer’s 70 units of resource cost.",
-        "She writes the two costs separately on the page. The 70 is the resource use borne by the producer in obtaining the batch; the 40 falls on a cooperative that did not participate in the mineral transaction. If the team looks only at the quoted price of 100, the 40 will never automatically appear in the buyer's or seller's accounts. Lin Ke therefore pauses the planned move directly into price negotiation and asks the team to place the third-party damage into the same comparison.",
-        "The procurement discussion does not end on schedule. Lin Ke first notes that this batch has already been produced and the cleanup bill paid: declining to buy now would not make the 70 or 40 disappear. This page completes a retrospective account of the batch’s extraction impacts. For another order, the team would need separate evidence about future additional or avoidable costs. She leaves both questions beside the procurement sheet, delaying the timetable.",
-        "After the meeting, Lin Ke picks up the original procurement sheet from beside the printer and adds a separate line beneath the 70: “Uncompensated third-party cleanup damage: 40.” The quoted price of 100 remains at the top. She does not write “must buy” or “must stop” in the corner; she simply returns the updated version to the folder so that the next discussion begins from a more complete account."
+        "Paul brought the trolley back to the pottery classroom and asked whether they had any empty buckets. He and the children had just put up a frame for the peas, but the garden barrel used for watering had filled with silt. Maya lifted the samples from the nearby clay pit off the trolley again to make room for the buckets.",
+        "She pushed the trolley to the garden with him. The crew had just scooped the mud out of the barrel. The hose was lying beside the wall. Paul handed her an invoice for forty euros. The people who investigated had checked the drainage channel that fed into the barrel and traced this blockage to silt from the clay pit upstream. The gardeners had paid the bill. Nobody had paid them back.",
+        "Back in the classroom, Maya laid the invoice beside the clay quote. She called to check. The quoted price didn’t cover the clean-up. The class could be happy with the price and the pit could be happy to sell, yet neither set of accounts showed the forty Paul had paid. Maya sent the pit a picture of the bill and asked to include the gardeners the next time they discussed an order.",
+        "Maya got the last of the old clay off the shelf and showed the children how to make bowls. The barrel had already been cleaned and the bill was paid. Before class ended she opened a fresh page in the order folder. For future deliveries she wanted to know what they might cost the gardeners, whether that cost could be reduced and who would have to pay. She heard the trolley wheels outside. Paul had brought back two borrowed buckets, each with a small handful of freshly picked peas."
       ],
-      "overall": "This article uses a simplified mineral transaction to introduce one aspect of extraction externalities: extraction activity may impose effects on third parties who do not directly participate in the transaction, and when those effects are not adequately reflected in the costs or benefits considered by the buyer and seller, they become important costs outside the transaction price. Negative externalities are only one form of externality, and whether a particular case exists and how large it is still requires evidence.",
+      "overall": "The pottery class is about to order clay. The gardener comes looking for buckets and brings a bill the quote left out.",
       "conceptName": "Extraction externalities",
       "explanationParagraphs": [
-        "Consider a complete scenario for the already-produced batch: suppose exchange is eventually completed and the value represented by willingness to pay is realized at 100 units, with a transaction price also of 100. Incurred production resource cost is 70, excluding the third-party cleanup damage of 40, and no other effects are assumed. Value less production resources is 100−70=30; including the non-overlapping damage gives 100−(70+40)=−10. This is the net amount in that hypothetical completed scenario, not historical benefit already realized before sale, nor an amount of incurred cost recoverable by refusing to buy now.",
-        "If the batch sells for 100, that payment transfers between buyer and seller; it is not another social resource cost. The social account compares assumed realized value, real resource use and third-party damage. Future orders require a separate assessment of avoidable incremental impacts. The figures 100, 70 and 40 and causal attribution are teaching assumptions, not real mine data, and 40 does not represent every ecological value."
+        "An extraction externality is an effect on others outside the transaction that the people making the deal do not account for. The clay pit sells clay to the class, but the gardeners paid to clear silt traced to the pit and weren’t reimbursed. Their invoice makes a cost visible that went elsewhere. The previous clean-up has already happened. A new deal calls for checking what its additional effects would be and whether they can be avoided."
       ],
       "module": {
-        "intro": "Separate the resource costs borne by the trading parties from damage borne by third parties outside the transaction, then check whether that outside cost was already included in the original decision.",
-        "diagramTitle": "Why Can the Quoted Price Stay at 100 While 40 Units of Third-Party Damage Still Change the Overall Comparison?",
+        "intro": "Look beyond the buyer and seller for others who bear a cost from the same activity.",
+        "diagramTitle": "The forty euros outside the clay quote",
         "diagramSteps": [
-          "Assume the already-produced batch is eventually exchanged, realizing buyer value of 100 units at a price also of 100",
-          "Record the producer's actual resource cost of 70 and state explicitly that it excludes the third-party damage",
-          "Identify the 40 units of uncompensated cleanup damage that the case links causally to the extraction activity and that are borne by a water cooperative outside the transaction",
-          "Add production resource cost and third-party damage as 70+40=110, without adding the transaction price of 100 again as another resource cost",
-          "For that hypothetical completed scenario, calculate 100−110=−10; current or future decisions need separate avoidable incremental impacts"
+          "Identify the parties to the deal",
+          "Trace the effect",
+          "Find who actually paid",
+          "Check what the quote covers",
+          "Separate what already happened from what may follow"
         ],
         "diagramStepNotes": [
-          "The 100 is buyer value assumed realized in a completed transaction, not benefit already realized before sale or a claim that all prices equal social value.",
-          "The 70 includes labour, equipment, and other resources used by the producer but explicitly excludes the same 40 units of third-party damage.",
-          "The 40 can be included this way only because the case assumes evidence has established a causal relationship with the extraction activity; real cases cannot be attributed solely from geographic proximity.",
-          "The price of 100 is a transfer from buyer to seller and should not be double-counted as a social resource cost alongside 70 and 40.",
-          "The −10 is conditional on realizing 100 in value with no other effects. Incurred costs and future avoidable costs must be separated; this does not determine closure or optimal policy."
+          "The class wants clay and the pit quotes a price.",
+          "Mud came by the connected drainage channel; this blockage was traced back to the pit.",
+          "The gardeners paid for the clean-up without reimbursement.",
+          "The quoted clay price excludes the forty euros.",
+          "Record the cost already incurred, then ask what the next order would add and whether it could add less."
         ],
         "mapping": [
-          "Buyer value 100 → value assumed realized if exchange is completed, not a claim that sale has already occurred.",
-          "Producer resource cost of 70 → the resources actually used by the producer to obtain the batch, excluding the third-party 40.",
-          "Water cooperative cleanup damage of 40 → an uncompensated external cost borne by a third party outside the transaction.",
-          "New line on the procurement sheet → bringing an identified cost that had been outside the buyer-seller accounts back into the decision comparison."
+          "Clay quote → The price the buyer and seller see.",
+          "The gardeners’ unreimbursed bill → A cost to a third party."
         ],
-        "boundary": "In real cases, water-quality or infrastructure damage may result from natural background conditions, legacy pollution, other facilities, or changes over time, so appropriate source, timing, comparison, and other evidence are needed for case-specific attribution. Mechanisms such as acid mine drainage also depend on minerals, oxygen, water, and site conditions and do not occur at every mine. The values 100, 70, and 40 and their causal relationship are fictional known conditions in this article. They cannot be used to determine responsibility, compensation, optimal tax rates, closure decisions, or the full ecological value of any real mine. An effect that cannot yet be reliably monetized does not therefore have a value of zero.",
-        "reflection": "Suppose the producer pays the cooperative 20 units in compensation, with real resource use and damage otherwise unchanged. Does the 70+40 total in the social account fall by 20? Why?"
+        "boundary": "The link to the activity and who actually bears the cost both need evidence. The old invoice records one past expense and does not establish the cost of the next shipment.",
+        "reflection": "A school buys sand at a price that leaves out a downstream community’s bill for cleaning up an effect traced to that batch. Whose cost is missing? The bill is already paid. What would you check before agreeing to another batch?"
       },
       "references": [
         {
@@ -997,47 +981,42 @@
       "fieldTitle": "Mining and extraction",
       "fieldTitleZh": "采矿与开采",
       "mode": "mechanism-explainer",
-      "titleZh": "夜班单上的空格",
-      "summaryZh": "扫描车的夜班任务原本已经排好，顾川准备签字时，新地质记录送到了桌上。挪一个停放符号很快，重新核清位置却没那么快。",
+      "titleZh": "把那根红线先擦掉",
+      "summaryZh": "旧导览是一条红线，新坡面记录是一片阴影。林静把它们叠在一起，发现有人可能在边上停下来拍照。",
       "storyParagraphsZh": [
-        "夜班开始前，规划室只差把一台无人扫描车的任务表发出去。原计划是让它完成一段数据采集后，停在离第二天第二段扫描最近的位置，这样早班接手时不用多绕路，完整数据包也能赶在上午交给建模同事。顾川正准备签下任务表，地质组在交班前送来一页刚整理完成的新记录。",
-        "新记录在原计划区域附近标出一条弱带，具体位置和巷道结构之间的关系还没有核清。顾川把透明图层压上任务图：如果局部岩体脱落影响到车的路线或停放处，设备可能受损，采集工作也可能中断。但这条记录尚不能说明会发生何种失稳、可能性多大。原来安排扫描和停放的区域，正是需要重新核查的地方。",
-        "负责排程的同事指着另一个候选停放点：“要不要先挪到这里，今晚照跑？”顾川没有批准。那个候选位置和改后的路线也还没有经过这次新增信息下的专业核查，把图上的设备符号挪过去并不能证明实物已经处在更低风险的位置。他把受影响的夜间扫描段从任务单上暂时划掉，让设备继续留在原有已安排的等待位置，等地质和岩土专业人员先核对位置、结构和作业条件。",
-        "受影响任务一划掉，早班就拿不到那段原定数据，建模同事只能先处理已经完成的资料。顾川取消上午交齐完整数据包的安排，等核查结果出来再排新的交付时间。他把候选路线和停放点保留在图上，只标待核查，没有让无人车当晚沿它们去试。",
-        "夜班单重新打印时，受影响的扫描段已经移到待办栏。顾川把新地质记录钉在任务图右上角，给建模同事发去数据延期消息。候选路线仍留在待核查栏，这一段没有出现在今晚发出的任务单上。"
+        "县馆要挂一幅老采石场图。林静的父亲小时候常在旧办公楼门口等爷爷下班。图上原先画了一条参观路线，从办公楼到一座旧看台。他已经提起笔，要给外孙圈出自己等过的那扇门。",
+        "有人刚送来一张新的坡面记录。图上有块阴影挨着老看台。记录说那一带可能落石，边界还有一段拿不准，也不知道什么时候会发生。林静把透明纸往旧图上一压，红线从阴影边上擦了过去。过去看台空着；要是把这页印出去，来看展的人就可能在红线尽头停下来，等着互相拍照。",
+        "同事指着另一边说，换画过这边不就行了？林静看了看新页。它没把那段记进去，白着的地方只是没有调查记录。她把印着红线的导览抽了出来，请负责研究旧场地的人一起看新旧两张图。展览照开，去看台的路线先不放进参观册。她腾出一面墙挂办公楼全景，父亲只好改在照片上指给外孙看。",
+        "父亲在照片边站了一会儿，拿铅笔指着远处小小的一扇门。“那就是我等他的地方。”外孙从桌上取了一个空标签，自己写下门的位置，贴在照片架上。"
       ],
-      "overallZh": "本篇用地下矿山的纸面任务规划说明岩土工程风险的一个入口：地层或岩体危险信息本身不等于风险结论，风险还与人员、设备或设施是否暴露在所考虑位置，以及潜在后果有关。新的地质证据可以改变原有认识；在信息不足时暂停受影响任务，是对不确定性的管理，并不是宣布危险必然发生或某个替代位置已经安全。",
+      "overallZh": "旧导览是一条红线，新坡面记录是一片阴影。林静把它们叠在一起，发现有人可能在边上停下来拍照。",
       "conceptNameZh": "岩土工程风险",
       "explanationParagraphsZh": [
-        "本例中的新弱带记录属于危险信息：它提示原计划区域的地层或结构认识需要更新，但单独一条记录不能证明一定会发生局部地层坠落。原计划若执行，会把无人设备带入正在重新评价的位置，因此设备的计划暴露与潜在后果需要和危险信息一起考虑。",
-        "本轮实际决策不是把设备从一个已证实危险点移动到一个已证实安全点，而是暂缓受影响任务，让设备不进入尚待核查的计划区域，同时把候选位置和路线保留给专业人员进一步评价。纸上移动符号、没有发生事故或等待一晚，都不能证明危险已经消失。"
+        "岩土风险既取决于岩土变化发生的可能性和强度，也取决于谁或什么会受到影响、后果如何。新记录提示老看台附近有落石的可能，未给出概率或精确范围。公开一条到看台的路线可能让人在那里停留，改变暴露。另一段白着只说明资料未覆盖，无法判断是不是更安全。"
       ],
       "moduleZh": {
-        "intro": "当新地质证据改变对计划位置的认识时，先分开看潜在危险、计划暴露对象和可能后果，再决定是否需要暂缓任务等待专业核查。",
-        "diagramTitle": "为什么一条弱带新记录不足以预言坠落，却仍可能让夜班任务暂缓",
+        "intro": "看到新的地质线索后，分清它写了什么，再找谁会和它碰上。",
+        "diagramTitle": "用两张图看一条导览路线",
         "diagramSteps": [
-          "原计划让无人扫描车完成夜间扫描并进入靠近下一任务的停放区域",
-          "交班前新增地质记录提示原计划区域附近存在需要进一步核查的弱带信息",
-          "确认新记录尚不能单独证明具体失稳，也不能直接证明另一个候选位置更安全",
-          "暂缓受影响扫描任务，让设备不进入尚待核查的计划区域，并把候选路线和位置交专业人员继续评价",
-          "记录由此造成的数据与排程延迟，等待位置、结构和工况证据更新后再决定任务"
+          "读新记录",
+          "与原路线对照",
+          "看人会在哪儿停",
+          "标出资料缺口",
+          "等待核查期间改展览"
         ],
         "diagramStepNotes": [
-          "原位置之所以重要，是因为任务若执行，无人设备会实际进入这次需要重新评价的区域。",
-          "弱带线索可能与失稳机制有关，但记录完整性、具体位置关系和现场结构仍需专业评价。",
-          "不确定不是‘安全’判定，也不是‘必然失稳’判定；两个相反结论都不能由一条线索直接推出。",
-          "本例没有让设备沿未经核查的新路线或候选位置运行，因此不会把纸面方案变化误写成已经改变实际现场暴露。",
-          "延期和待核查是管理新证据下不确定性的选择，不是现场进入许可、稳定性计算或专业安全结论。"
+          "坡面记录提示可能落石，边界还有一段拿不准。",
+          "红路线擦过阴影边，终点在你可能停留的地方。",
+          "摆在册里的路线会让参观者在老看台聚集或停留。",
+          "地图白着的备选段没有调查资料。",
+          "展览改用馆内照片，新旧两图留给专业团队核查。"
         ],
         "mapping": [
-          "新增弱带记录 → 改变原有地质认识、需要进一步评价的危险线索。",
-          "原夜班扫描和停放计划 → 若执行会使无人设备进入所讨论区域的计划暴露。",
-          "暂缓受影响任务 → 在新证据未核清前避免执行该计划暴露，而不是宣称危险消失。",
-          "完整数据包延期 → 因改变任务安排而产生的具体运营后果。",
-          "候选位置标为待核查 → 替代方案仍需证据，不能由纸面移动直接获得安全结论。"
+          "新资料的阴影与边界 → 危险线索及未知范围。",
+          "路线使人停留 → 暴露变化与可能的后果。"
         ],
-        "boundary": "地下巷道与露天坡体的失稳机制、调查和监测方法并不相同，本篇不把露天坡体方法移植到地下场景，也不给出任何现场阈值、稳定性计算、支护设计或进入许可。弱带、地质结构和其他信息需要由专业人员结合具体位置、工况和更多证据评价。本故事没有人员进入示例危险区，也没有给出真实失稳概率。风险还可能涉及多种事件、暴露和后果；暂停一段任务不表示整个矿山风险为零。",
-        "reflection": "假如这一晚没有收到地层坠落报告，能否在新记录与路线关系仍未核清时，直接恢复原扫描段？还缺少什么证据？"
+        "boundary": "一张带阴影的记录不能估算失稳概率，也无法作为路线安全证明。展馆的决定是如何在不确定时提供说明，场地情况须专业评估。",
+        "reflection": "旧采石场图上一处附近有风险迹象，记录范围不清。新导览会让人留在那里拍照。备选路线在这张图上白着。能据此判断概率或安全排序吗？这些资料实际能支持怎样的展览决定？"
       },
       "referencesZh": [
         {
@@ -1053,47 +1032,42 @@
           "use": "支持一般风险概念中需要把危险可能性与潜在损失、社会经济后果区分考虑；该来源针对滑坡，本篇只借用危险与后果区分这一一般概念，不将其用于地下巷道的具体参数、监测方法或概率判断。"
         }
       ],
-      "title": "The Gap on the Night-Shift Sheet",
-      "summary": "The scanner’s night task is already scheduled when a new geological record reaches Gu Chuan’s desk before he signs. Moving a parking symbol is quick; checking what that new position means will take longer.",
+      "title": "Rub Out the Red Line",
+      "summary": "The old guide has a red route. The new note has a shaded patch. Eva lays one over the other and sees where people might stop to take pictures.",
       "storyParagraphs": [
-        "Before the night shift begins, the planning office has only one task sheet left to release for an unmanned scanning unit. The original plan is for it to complete one section of data collection and then park close to the second scanning segment scheduled for the next day. That would let the early shift continue without an extra detour and allow the full data package to reach the modelling team in the morning. Gu Chuan is about to sign the task sheet when the geology team delivers a newly compiled record just before handover.",
-        "The new record marks a weak zone near the planned area, but its precise relationship to the underground structure has not been clarified. Gu Chuan overlays the transparent layer on the task map. If a local ground fall reached the vehicle’s route or parking place, the equipment could be damaged and data collection interrupted. The record does not yet establish a failure mechanism or its likelihood. The planned scanning and parking area is exactly where renewed review is needed.",
-        "The scheduling colleague points to another candidate parking location. “Why don't we move it here and keep tonight's run?” Gu Chuan does not approve it. That candidate location and the revised route have not yet been professionally reviewed under the newly added information either. Moving the equipment symbol on the map would not prove that the real equipment had been placed in a lower-risk position. He removes the affected night scan segment from the task sheet for the time being, keeps the equipment at its already assigned waiting location, and waits for geological and geotechnical specialists to review the location, structure, and operating conditions first.",
-        "With that task removed, the early shift will not receive the planned scan segment, and the modelling team can begin only with data already completed. Gu Chuan cancels the morning commitment for the full package and leaves a new delivery time to be set after review. Candidate routes and parking points stay on the map as pending review; the unit will not be sent along them that night as a test.",
-        "When the night-shift sheet is reprinted, the affected scan segment is on the pending list. Gu Chuan pins the new geological record to the upper-right corner of the task map and sends the modelling team a data-delay notice. Candidate routes remain marked for review; this segment is absent from tonight’s issued task sheet."
+        "The town museum was putting up a map of the old quarry. Eva’s father used to wait outside the old office for his dad after work. A red route ran from the office to an old viewing platform. He had already picked up a pencil to show his grandson the door where he used to wait.",
+        "Someone brought in a new note about the slope. A shaded patch on the map came close to the platform. Rock might fall in that area. The edge of the patch was uncertain, and the note didn’t say when anything might happen. Eva placed the sheet over the old map. The red line brushed the edge of the shading. The platform usually stood empty. If she printed this page, people following the line might stop at its end to take pictures.",
+        "A colleague pointed to the other side. Why not draw the line there instead? The new sheet did not cover that part. It was blank because nobody had put any findings on that part of the map. Eva pulled the guides with the red route from the print stack and asked the team studying the site to look at the two maps together. The show would open without the route in the guide. She cleared a wall for a full photograph of the old office. Her father would have to show his grandson the door in the picture.",
+        "Her father stood in front of the picture for a while, his pencil pointing to a tiny door. “That’s where I waited.” His grandson took a blank caption card from the table and made a label for the door."
       ],
-      "overall": "This article uses an underground-mine planning exercise to introduce one aspect of geotechnical risk: information about a ground or rock-mass hazard is not itself a complete risk conclusion. Risk also depends on whether people, equipment, or facilities would be exposed at the location under consideration and what the potential consequences could be. New geological evidence can change previous understanding; deferring an affected task when information is incomplete is a way of managing uncertainty, not a declaration that failure is inevitable or that an alternative location is already safe.",
+      "overall": "The old guide has a red route. The new note has a shaded patch. Eva lays one over the other and sees where people might stop to take pictures.",
       "conceptName": "Geotechnical risk",
       "explanationParagraphs": [
-        "The new weak-zone record in this example is hazard information: it indicates that understanding of the geology or structure around the originally planned area needs to be updated, but one record alone does not prove that a local ground fall will definitely occur. If the original plan were executed, the unmanned equipment would enter a location now under renewed evaluation, so the planned exposure of the equipment and the possible consequences have to be considered alongside the hazard information.",
-        "The actual decision in this round is not to move the equipment from a proven dangerous location to a proven safe one. It is to defer the affected task so that the equipment does not enter the still-unreviewed planned area, while leaving candidate locations and routes for professional assessment. Moving a symbol on paper, having no accident, or waiting overnight cannot prove that the hazard has disappeared."
+        "Geotechnical risk depends on how likely and severe a ground event may be, who or what it could affect, and the consequences. The note points to possible rockfall near the viewing platform but supplies neither odds nor an exact extent. Sending visitors to the platform would change their exposure. The blank route is outside the information on the new map, so it cannot be assumed safer."
       ],
       "module": {
-        "intro": "When new geological evidence changes understanding of a planned location, separate the potential hazard, the planned exposed object, and the possible consequence before deciding whether to defer the task pending professional review.",
-        "diagramTitle": "Why Can a New Weak-Zone Record Be Insufficient to Predict a Ground Fall Yet Still Be Enough to Pause the Night Task?",
+        "intro": "Separate what the ground record says from who or what the proposed plan would put there.",
+        "diagramTitle": "Read the marked route against the new information",
         "diagramSteps": [
-          "The original plan sends the unmanned scanner through the night scan and into a parking area close to the next task",
-          "Just before handover, a new geological record identifies weak-zone information near the planned area that requires further review",
-          "Confirm that the new record alone does not prove a specific failure and does not directly prove that another candidate location is safer",
-          "Defer the affected scan task so that the equipment does not enter the unreviewed planned area, and leave candidate routes and locations for professional evaluation",
-          "Record the resulting data and scheduling delay, then wait for updated evidence on location, structure, and operating conditions before deciding the task"
+          "Read the new note",
+          "Lay it over the old route",
+          "See where people would stop",
+          "Mark what still lacks evidence",
+          "Change the exhibit while the site is reviewed"
         ],
         "diagramStepNotes": [
-          "The original location matters because, if the plan were executed, the unmanned equipment would physically enter the area now requiring renewed evaluation.",
-          "Weak-zone information may relate to an instability mechanism, but record completeness, precise positional relationships, and underground structure still require professional assessment.",
-          "Uncertainty is neither a finding of 'safe' nor a finding of 'failure is inevitable'; neither opposite conclusion can be drawn directly from one clue.",
-          "This example does not send the equipment along an unreviewed new route or into an unreviewed candidate location, so a paper-plan change is not misrepresented as an actual change in field exposure.",
-          "Delay and pending review are choices for managing uncertainty under new evidence, not entry authorization, stability calculation, or a professional safety conclusion."
+          "The note points to possible rockfall, with part of its reach uncertain.",
+          "The red line passes the edge of the shading.",
+          "A printed route could bring people to the old platform and have them stop there.",
+          "There are no recorded findings for the area of the alternative route.",
+          "Use the photograph indoors and give the site team both maps to review."
         ],
         "mapping": [
-          "New weak-zone record → hazard information that changes prior geological understanding and requires further evaluation.",
-          "Original night scanning and parking plan → planned exposure that would place the unmanned equipment in the area under discussion if executed.",
-          "Deferring the affected task → avoiding execution of the planned exposure while the new evidence remains unresolved, not declaring that the hazard has disappeared.",
-          "Delayed full data package → the concrete operational consequence of changing the task plan.",
-          "Candidate location marked pending review → an alternative still requiring evidence rather than becoming safe merely because it was moved on paper."
+          "Shaded patch and uncertain edge → A possible hazard and a knowledge gap.",
+          "Visitors stopping by the platform → Exposure and the possibility of consequences."
         ],
-        "boundary": "Underground workings and open-pit slopes have different failure mechanisms, investigation methods, and monitoring approaches. This article does not transfer open-slope monitoring methods into an underground setting and does not provide field thresholds, stability calculations, support design, construction guidance, or entry authorization. Weak zones, geological structures, and other evidence require professional evaluation together with the specific location, operating conditions, and additional information. No personnel enter the example hazard area, and no real failure probability is provided. Risk can also involve multiple events, exposures, and consequences; deferring one task does not mean overall mine risk is zero.",
-        "reflection": "Suppose no ground fall is reported that night. Can the original scan segment simply resume while the new record’s relationship to the route remains unresolved? What evidence is still missing?"
+        "boundary": "A shaded patch alone cannot give a probability or establish that a route is safe. The museum’s decision is about the exhibit plan while the site itself awaits professional evaluation.",
+        "reflection": "An old quarry map marks a possible ground problem near a point where a new guide would have visitors stop for photos. The reach is uncertain, and an alternative route is blank on that map. Can you estimate the odds or choose a safer route from that alone? What exhibit decision could the maps support?"
       },
       "references": [
         {
@@ -1133,47 +1107,43 @@
       "fieldTitle": "Architecture and town planning",
       "fieldTitleZh": "建筑学与城市规划",
       "mode": "concept-fable",
-      "titleZh": "入口前的两只花箱",
-      "summaryZh": "阅读节明天开场，花箱和桌椅都已摆好。周宁准备签字收工时，却在入口前遇见一辆过不去的婴儿车。",
+      "titleZh": "柜台上露出两只眼睛",
+      "summaryZh": "小满带了零花钱来买第一张电影票，踮起脚也看不见今天放什么。周佳坐下来，才知道他眼前隔着什么。",
       "storyParagraphsZh": [
-        "周末阅读节第二天就要开场，周宁负责图书馆外那段小街的最后布置。花箱、展板、阅读桌和咖啡摊都已经照图摆好，工作人员正等她签字收工。她从公交站方向走过来，却在离入口不远的地方停了下来：一辆双人婴儿车和拖着书箱的工作人员刚好迎面相遇，两边都停了下来，工作人员得先把书箱拉回一点，婴儿车才能通过。",
-        "周宁没有只站在原地看，而是自己继续往入口走。前面有人站着等朋友，后面的人便从花箱旁绕过；长椅上的老人想看入口，视线却被一块展板挡住；工作人员推着装书的小车转弯时，又得先等咖啡桌边的人让开。每一处单独看都还能使用，可这些动作连续发生时，这段本来不长的路不断要求人停、绕、让。",
-        "入口两边那两只大花箱是周宁最不想动的。它们在布置图上正好把门框住，咖啡摊主也已经按旁边的空位准备多展开一张桌子。周宁在长椅上坐了一会儿，看见另一个推婴儿车的人走近入口，又在等候的人身后拐了一次。她站起来，让布置组移开一只花箱，把高展板贴近墙边，再把等候的位置从主要通路上让开。",
-        "咖啡摊主问备用桌怎么办。周宁看了看刚腾出的路线，最后还是摇头：“这张先别开。”少一张桌，意味着少一个售卖位置；另一只花箱也被移到较远的墙边，原来入口两侧完全对称的布置没有了。可工作人员再推书箱经过时，不必先等入口的人全部散开，长椅前也留出了完整的停留空间。",
-        "第二天开场，一个孩子从公交站方向跑到入口前，又停下来等身后的家长。家长推着车走到他旁边时，另一位抱着书的人仍能从旁边通过。周宁站在长椅边，看见等人的、坐着的和继续往前走的人同时留在这一小段街上。那只花箱靠墙摆着。推车的人经过时，不再需要往它旁边绕。"
+        "柜台上只露出两只眼睛。周佳往前探了探，才看见那是小满。他带了零花钱来社区影院，想自己看今天放哪场、买第一张票。志愿者把节目牌在木台上朝他转了转。小满踮了脚。“我还是看不到。”",
+        "这张高台离票房那只旧抽屉近，站着的人一伸手能递票，票房也能放进好几沓节目单。周佳原来就站在里面试过。下午来帮忙试流程的孟叔把轮椅停到柜台前，拿手比了比自己眼前这块木板。周佳从旁边拉过一把椅子，在他身侧坐下来。刚才看得清的节目牌，这会儿只露出一条上沿。",
+        "周佳从工作间推来一张矮桌，把同一块节目牌和一盘票放到桌前。孟叔让她把堆在桌下的两箱节目单也搬开，好把轮椅停到自己伸手能取票的地方。这回他读出了开场时间。小满没踮脚，一场一场念下来。另一位站着买票的人还是用了高台。两张桌同时开，需要地方排队，周佳把一面海报架退到墙根。有人买票时，后面的人仍能沿空出的地方走到入口。",
+        "开门时，小满对着节目牌选了一场，把硬币一枚一枚数给对面的人。周佳从原来的高台望过去，这一次他没有抬手过头。"
       ],
-      "overallZh": "本篇用一段从公交站到图书馆入口的具体使用经历说明人性尺度的一个入口：空间是否好用，不只看平面是否整齐或设施是否靠得近，还要看人在地面如何看见、通过、等待、休息和与他人错身。尺度和细节需要回应不同身体、速度和公共空间活动。",
+      "overallZh": "小满带了零花钱来买第一张电影票，踮起脚也看不见今天放什么。周佳坐下来，才知道他眼前隔着什么。",
       "conceptNameZh": "人性尺度",
       "explanationParagraphsZh": [
-        "本例中，花箱、展板、座椅和售卖桌本身都不是问题；问题出现在它们与真实身体移动、视线、停留和等待叠加之后。周宁沿明确的公交站—入口路线观察这些动作，再调整设施位置，说明人性尺度关注的是人与空间之间的实际关系，而不是单纯把建筑或设施做得更小。",
-        "结尾只展示开场时几种具体使用动作能够同时发生，并不能证明所有年龄、身体条件、时段或活动都已经得到验证。真实可用性还需要在不同时间、不同使用者和具体当地标准下继续观察和判断；本故事不提供通用尺寸、无障碍合规结论或现场设计标准。"
+        "人性尺度把人的眼睛、手和身体能到哪里带回空间设计。站在高柜台之后能方便地递票，从较低位置过来却可能看不见节目牌。降低桌面、把票放在够得着的地方，还要让人能靠近、让排队的人留出通路，才把看、伸手和通过一起照顾到。"
       ],
       "moduleZh": {
-        "intro": "从一条明确的步行路线出发，观察人在地面如何通过、停留、看见和彼此避让，再判断设施位置是否支持这些真实动作。",
-        "diagramTitle": "为什么看起来整齐的入口，在地面上仍可能不断让人停、绕、让",
+        "intro": "同一张桌在里头用和从外头靠近，可能是两种体验。",
+        "diagramTitle": "看见节目到拿到电影票",
         "diagramSteps": [
-          "从公交站方向沿实际路线走向图书馆入口，而不是只看布置图",
-          "观察婴儿车、运书小车、等候者和坐下者如何共享同一段空间",
-          "发现花箱、展板和售卖桌在连续动作中造成绕行、视线遮挡和相互等待",
-          "先后移开入口两只花箱，调整展板和等候位置，并不再展开备用售卖桌",
-          "在开场后的具体场景中观察通过、停留和等待是否能够同时发生"
+          "看旧柜台怎么用",
+          "从使用者的位置观察",
+          "让节目牌和票够得着",
+          "留出通过的路线",
+          "按实际动作复核"
         ],
         "diagramStepNotes": [
-          "明确起点和终点能让判断落在实际使用任务上，而不是抽象评价空间是否漂亮。",
-          "不同身体、速度和活动方式会占用空间、改变视线和停留方式，不能只按一个平均使用者判断。",
-          "设施更近或数量更多并不自动改善体验，位置不当反而可能增加绕行和冲突。",
-          "调整空间会有代价，本例中少一个售卖位置并失去原来的对称入口构图。",
-          "一次观察只能说明当时这些具体动作的表现，不能推出所有人和所有时段都同样可用。"
+          "工作人员站着能拿票，从较低的位置只能看见节目牌上沿。",
+          "小满踮脚仍看不清，周佳坐到孟叔身侧，亲眼看见遮挡。",
+          "矮桌前面放原来的牌和票，桌底搬空，让轮椅能靠近。",
+          "海报架退到墙根，让售票、等候和进场同时进行。",
+          "孟叔读到时间，小满自己选票、数硬币，站着的人还有高台可用。"
         ],
         "mapping": [
-          "公交站到图书馆入口 → 明确的实际使用路线。",
-          "婴儿车、书箱小车和等候者 → 不同身体占用、移动速度和停留需求。",
-          "被挪开的花箱与备用桌 → 为连续通过和停留让出的空间与经营代价。",
-          "长椅前恢复的视线和空间 → 人的感知、停留与街道边缘关系。",
-          "开场时同时发生的走、等、坐 → 地面使用体验的具体观察，而非全面可用性证明。"
+          "原柜台的高度和前板 → 从不同高度看过去的遮挡。",
+          "桌下空间 → 身体能靠近到什么位置。",
+          "海报架退到墙边 → 给通行与排队分出位置。"
         ],
-        "boundary": "人性尺度不是“小建筑”的同义词，也不是只缩短距离或按单一平均身体设计。空间还要面对不同年龄、行动能力、视觉感知、移动速度和公共活动。整齐、美观、设施更近或行人变多，都不能单独证明空间对所有人可用。本例只说明一个虚构阅读节入口在特定时段的具体观察，不提供通用尺寸、现实合规判断或完整专业设计。",
-        "reflection": "假如入口变宽了，一位看不清展板的读者仍找不到门，你还会观察哪些具体使用动作，才知道这次布置照顾到了谁、遗漏了谁？"
+        "boundary": "样例只复核了售票的几个动作。其他使用者可能还有不同的视觉、听觉、手部动作和通行需要；实际项目要让更多使用者参与，并按适用要求检查。",
+        "reflection": "图书馆门厅的借还书机配了高桌，读者常请人帮忙扫码。如果先在现地做一个低台样件，你会看哪些读者怎样接近、阅读和操作？"
       },
       "referencesZh": [
         {
@@ -1189,47 +1159,43 @@
           "use": "支持连续无阻的步行路线、停留和休息，并强调考虑不同年龄、感知和行动能力；本篇不采用来源中的速度或尺寸作为通用阈值，也不由一次观察推出所有使用者都已得到满足。"
         }
       ],
-      "title": "The Two Planters by the Entrance",
-      "summary": "The reading festival opens tomorrow, and the planters and tables are already in place. Zhou Ning is about to sign off on the setup when a stroller gets stuck near the entrance.",
+      "title": "Two Eyes Above the Counter",
+      "summary": "Tom brings his pocket money to buy the first cinema ticket. Even on tiptoe he can’t read what’s showing. Grace sits down and sees what’s in the way.",
       "storyParagraphs": [
-        "The weekend reading festival opens the next day, and Zhou Ning is responsible for the final setup of the small street outside the library. The planters, display boards, reading tables, and coffee stall have all been placed according to the plan, and the staff are waiting for her sign-off before leaving. As she walks in from the bus-stop direction, she stops not far from the entrance: a double stroller and a staff member pulling a box of books meet head-on. Both stop. The staff member has to pull the box back a little before the stroller can pass.",
-        "Zhou Ning does not simply stand there and look. She continues walking toward the entrance herself. Someone ahead is waiting for a friend, so people behind detour around a planter; an older person sitting on the bench wants to see the entrance, but a display board blocks the view; when a staff member turns with a cart of books, they have to wait for people beside the coffee table to move. Each spot can still be used on its own, but when these actions occur one after another, this short stretch keeps making people stop, detour, and give way.",
-        "The two large planters on either side of the entrance are the elements Zhou Ning least wants to move. On the setup drawing, they frame the doorway perfectly, and the coffee vendor has already prepared to open an extra table in the space beside them. Zhou Ning sits on the bench for a while and sees another person pushing a stroller approach the entrance, then make another turn behind the people waiting there. She stands up and asks the setup team to move one planter, place the tall display board closer to the wall, and shift the waiting area out of the main path.",
-        "The coffee vendor asks what to do with the spare table. Zhou Ning looks at the route they have just opened up and finally shakes her head. “Don't set this one up.” One fewer table means one fewer sales position. The other planter is also moved farther toward the wall, and the entrance is no longer perfectly symmetrical. But when staff push the book cart through again, they no longer have to wait for everyone near the entrance to clear, and the space in front of the bench remains open for stopping.",
-        "When the event opens the next day, a child runs from the bus-stop direction to the entrance and then stops to wait for the parent behind. As the parent reaches the child with a stroller, another person carrying books can still pass beside them. Zhou Ning stands near the bench and sees people waiting, sitting, and continuing forward at the same time on this small stretch of street. The planter stands against the wall. People pushing strollers no longer have to detour around it."
+        "Grace could see two eyes just above the counter. She leaned over and found Tom. He’d brought his pocket money to the neighbourhood cinema so he could read the listings himself and buy the first ticket. The volunteer turned the sign on the wooden counter towards him. Tom went up on his toes. “I still can’t see it.”",
+        "The high counter was close to the old cash drawer. Someone standing behind it could hand out tickets easily and keep several piles of programmes within reach. Grace had tried it from that side. Mo, who’d come in to test the setup that afternoon, pulled up to the counter in his wheelchair. He indicated the wooden panel just in front of his face. Grace drew up a chair next to him. From there she could see only the top edge of the sign she’d just read with no trouble.",
+        "Grace wheeled a low table out of the workroom and put the same sign and a tray of tickets near the front. Mo asked her to move the two boxes of programmes stored underneath, so he could come close enough to reach the tickets. This time he read the showtime out loud. Tom read through the listings without going up on his toes. Someone who wanted to buy a ticket standing up still used the high counter. Using both desks meant leaving room for queues, so Grace moved a poster stand back against the wall. People could now walk past the queues to the entrance.",
+        "When the doors opened, Tom picked a show from the list and counted his coins into the volunteer’s hand. From the old counter Grace could see that he didn’t have to reach over his head."
       ],
-      "overall": "This article uses a specific journey from a bus stop to a library entrance to introduce one aspect of human scale: whether a space works well depends not only on whether its plan looks orderly or whether facilities are close together, but also on how people at ground level see, pass, wait, rest, and move around one another. Scale and detail need to respond to different bodies, speeds, and public-space activities.",
+      "overall": "Tom brings his pocket money to buy the first cinema ticket. Even on tiptoe he can’t read what’s showing. Grace sits down and sees what’s in the way.",
       "conceptName": "Human scale",
       "explanationParagraphs": [
-        "In this example, the planters, display boards, seating, and sales table are not problems by themselves. The problem emerges when their positions interact with real bodily movement, sightlines, stopping, and waiting. Zhou Ning observes these activities along a defined bus-stop-to-entrance route and then changes the placement of facilities, showing that human scale concerns the actual relationship between people and space rather than simply making buildings or facilities smaller.",
-        "The ending shows only that several specific activities can occur together during the opening period. It does not prove that every age group, physical condition, time period, or activity has been fully accommodated. Real usability still requires observation and assessment across different users, times, and applicable local standards. This story provides no universal dimensions, accessibility-compliance conclusion, or site-design standard."
+        "Design at a human scale asks what people can see, reach and move past from where they actually are. A high counter works well for a standing attendant but can hide the sign from a lower position. A lower table helps when people can get close enough to reach it, and when the queue leaves a path for people coming in."
       ],
       "module": {
-        "intro": "Start with a defined walking route, observe how people at ground level pass, stop, see, and move around one another, and then judge whether the placement of facilities supports those real activities.",
-        "diagramTitle": "Why Can an Entrance That Looks Orderly Still Keep Making People Stop, Detour, and Give Way at Ground Level?",
+        "intro": "A counter can be easy to use from behind and hard to approach from the other side.",
+        "diagramTitle": "From reading the listings to taking a ticket",
         "diagramSteps": [
-          "Walk from the bus-stop direction toward the library entrance along the actual route rather than judging only from the layout drawing",
-          "Observe how a stroller, a book cart, people waiting, and people sitting share the same stretch of space",
-          "Notice that planters, a display board, and a sales table create detours, blocked sightlines, and mutual waiting when activities occur in sequence",
-          "Move both entrance planters in turn, adjust the display board and waiting area, and leave the spare sales table folded",
-          "During the opening period, observe whether passing, stopping, and waiting can occur at the same time in the specific scene"
+          "Watch how the existing counter works",
+          "Look from the visitor’s position",
+          "Put the sign and tickets within reach",
+          "Leave a way through",
+          "Try the whole task"
         ],
         "diagramStepNotes": [
-          "A clear origin and destination keep the judgment tied to an actual use task rather than an abstract opinion about whether the space looks attractive.",
-          "Different bodies, movement speeds, and activities occupy space and change sightlines and stopping patterns, so one average user cannot represent everyone.",
-          "Closer facilities or more facilities do not automatically improve experience; poor placement can instead increase detours and conflicts.",
-          "Changing the space has a cost: this example loses one sales position and the original symmetrical entrance composition.",
-          "One observation can show only how these specific activities perform at that time; it cannot establish equal usability for everyone or at all times."
+          "Standing attendants can reach the tickets, but from a lower position the counter hides most of the sign.",
+          "Tom still can’t read it on tiptoe. Grace sits next to Mo and sees what the counter blocks.",
+          "Set the same sign and tickets near the front of a lower table. Clear the space underneath so Mo can come close.",
+          "Move the poster stand against the wall so people can pass the queues.",
+          "Mo reads the time, Tom chooses his ticket and counts out his coins, and the high counter remains available."
         ],
         "mapping": [
-          "Bus stop to library entrance → the defined real-use route.",
-          "Stroller, book cart, and people waiting → different bodily footprints, movement speeds, and stopping needs.",
-          "Moved planter and spare table → space and commercial capacity given up to support continuous passage and stopping.",
-          "Restored sightline and space in front of the bench → the relationship between human perception, staying, and the street edge.",
-          "Walking, waiting, and sitting happening together during opening → a concrete observation of ground-level use rather than proof of universal usability."
+          "High counter and front panel → A sightline that works differently at different heights.",
+          "Space under the table → How close a person can come to the things they need to reach.",
+          "Moving the poster stand → Making space for both waiting and walking."
         ],
-        "boundary": "Human scale is not a synonym for 'small buildings,' nor does it mean simply shortening distances or designing for one average body. Space must also respond to different ages, mobility abilities, visual perception, movement speeds, and public activities. Orderliness, visual appeal, closer facilities, or more pedestrians cannot by themselves prove that a space works for everyone. This example describes only a fictional reading-festival entrance during a particular period and does not provide universal dimensions, real-world compliance judgments, or a complete professional design.",
-        "reflection": "Suppose the entrance is wider, but a reader who cannot see the display board still cannot find the door. What would you observe to learn whom the layout serves and whom it misses?"
+        "boundary": "This trial covers a few actions at one ticket desk. Other visitors may have different visual, hearing, reach and mobility needs. Real projects should involve a wider group and check the requirements that apply.",
+        "reflection": "A library’s self-service checkout sits on a high table, and visitors often ask for help scanning books. If you could try a lower setup on site, whom would you ask to try it, and what would you watch them do?"
       },
       "references": [
         {
@@ -1269,47 +1235,43 @@
       "fieldTitle": "Architecture and town planning",
       "fieldTitleZh": "建筑学与城市规划",
       "mode": "concept-fable",
-      "titleZh": "回家前的三件事",
-      "summaryZh": "托育点、眼镜店和面包店都在家门口，陈禾却接连两天没能办完下班后的几件事。他带去观察会的，是一条绕了又绕的路线。",
+      "titleZh": "星期天还得坐几站",
+      "summaryZh": "胡敏推的是被罩，孙师傅量的是快递柜。两个人在楼下说起，原来还有件事得搭公交才能办。",
       "storyParagraphsZh": [
-        "陈禾下班后通常只有四十来分钟处理家里的杂事。那天他要从街区里的托育点接女儿、取已经修好的眼镜，再买第二天早餐。搬来这里时，他最看中的就是住宅楼下和内街周边已经有这些日常用途，不必为了三件小事分别去三个相距很远的地方。可第一次真把它们串在一起，他还是没能一次办完。",
-        "托育点就在住宅内街一侧，接到女儿后几步就能看到面包店的窗户，眼镜店也在同一街区。可眼镜店面向内街的侧门一直锁着，顾客只能绕到外侧入口。那天陈禾抱着女儿绕过去时，眼镜店已经关门；再回到面包店，卷帘门也落下了。第二天他接到女儿后先买了面包，才去绕那段路，仍然错过了眼镜店的取件时段。修好的眼镜一直留在店里。",
-        "开业后的使用观察会上，陈禾把自己的路线画在纸上。他从托育点出发，先指了指能直接看到的面包店，再把笔绕到眼镜店外侧入口，最后才回到住宅门厅：“这几件事我都要办，可这一圈还是被门和时间拆开了。”运营人员跟着他把这趟路重新走了一遍，没有再讨论要不要新增第四家店，而是开始看现有几个地方之间到底哪里接不上。",
-        "后来眼镜店开放了面向内街的侧门，面包店把部分晚间营业时间向后挪，托育点到住宅内街的步行通道保持开放。为了不让新的步行高峰和送货撞在一起，物业又调整了部分货运安排。商户要重新排班，物业也得把新的送货时段逐一通知商家。陈禾来接女儿的那段时间，内街入口留给步行的人。",
-        "几天后，陈禾接到女儿后没有再走出街区。他们沿内街先取了眼镜，又在面包店关门前买到早餐，最后直接走回住宅门厅。女儿一手拿着眼镜盒，一手抱着纸袋，问他：“今天还要去哪儿？”陈禾按下电梯键：“没有了，今天这三件事就在回家的路上。”"
+        "“这次得坐几站？”儿子看胡敏把一团被罩按进小车，已经在心里数要坐几站。家里洗衣机装不下那床大被罩。上次他们跑去洗，又回来排队买菜，小车的轮子磨出一道白印。瞧见母子俩下楼，管楼的孙师傅正拿着卷尺往底层空铺走。“一会儿回来要不要帮我搭把手？我想量一量这儿还能放几列快递柜。”",
+        "胡敏推了推小车。“我天天能走下来取快递。这个，大概每月要带出去两回。”孙师傅放下卷尺，问她愿不愿说一下从家出发这一圈怎么走。他沿底楼去看，快递点、菜摊都挨着过院的路。回办公室再看那几张住户意见单，抱怨最多的就是大件洗衣。原有快递点晚些时候的确会排队，可之前讨论加柜时，没人把这些要离开小区办的事算进去。",
+        "孙师傅找愿意开自助洗衣店的人来看两间空铺。靠院子深处的一间楼上就是卧室，设备往里送也得过院子。临街的一间，水管经人查看后可以接入，送货也能从临街一侧进，靠院子另有门。店主最后选了临街这间。改排水和给机器做减振都得多花钱，双方还约定了关门时间。楼上仍住人，院里的步道从住宅门洞通到菜摊、取件点和洗衣店。",
+        "店开起来以后，胡敏把被罩装回小车，沿原路往家推。儿子在两家门中间问：“公交卡还拿着吗？”胡敏把刚拿到的菜往车上一放。“放在家呢。”"
       ],
-      "overallZh": "本篇用一位家长的一趟下班行程说明混合功能开发的一个入口：当住宅、照护、零售和生活服务等相容用途位于同一街区并且实际连通时，原本分散的日常任务可能被组合成一趟更直接的行程。但用途邻近只是基础，入口、开放时间、通道和运营协调仍会决定实际可达性。",
+      "overallZh": "胡敏推的是被罩，孙师傅量的是快递柜。两个人在楼下说起，原来还有件事得搭公交才能办。",
       "conceptNameZh": "混合功能开发",
       "explanationParagraphsZh": [
-        "故事中的便利变化不是单靠延长面包店营业时间产生的。住宅、托育、眼镜服务和零售原本已经在同一生活圈内，这使陈禾有可能在一次下班步行中串联多种日常任务；侧门开放、通道保持可用和时间协调则让这些已经相邻的用途真正连接起来。",
-        "混合功能不等于把所有用途都挤在一起，也不保证任何街区天然便利。货运、噪声、排放、营业时间、住宅负担和不同使用者需求都可能产生冲突。本例只说明陈禾这一趟具体行程如何变化，不能据此推出整个街区租金更低、更公平、通勤更短或交通效果都由用途混合单独造成。"
+        "混合功能开发是在同一个街区或建筑里布置不同的用途，让居住和日常服务有机会接在一起。家门口已有买菜和取件，新添的洗衣店解决了原来要离开街区办的一件事。走得到、进得去、时段合适，几处空间才真的能连成一趟。排水、送货及附近休息的人也要一并考虑。"
       ],
       "moduleZh": {
-        "intro": "先看一趟真实生活行程需要哪些日常用途，再检查这些用途是否既相邻又在时间和入口上真正连得起来。",
-        "diagramTitle": "为什么几个地方都在同一个街区，陈禾第一次仍然办不完三件事",
+        "intro": "从住户真的走的路看，街区里有哪些用途，又缺了哪一种。",
+        "diagramTitle": "把一趟公交换成楼下几步",
         "diagramSteps": [
-          "陈禾下班后需要接孩子、取眼镜并购买第二天早餐",
-          "住宅、托育点、眼镜店和面包店已经位于同一个街区，为一趟步行行程提供多个相邻节点",
-          "眼镜店侧门关闭、营业时间不匹配，使这些近距离用途仍被实际路线拆开",
-          "运营方调整侧门、部分营业时段和步行通道，同时重新协调货运",
-          "调整后陈禾能在同一趟回家步行中完成三件事，但商户和物业承担新的运营协调成本"
+          "看现有服务分布",
+          "找出需要另跑的日常事",
+          "把新用途放进同一片街区",
+          "照顾两种动线",
+          "沿真实行程看结果"
         ],
         "diagramStepNotes": [
-          "故事的起点是一个具体生活任务，而不是抽象评价街区功能数量。",
-          "不同用途的相容邻近提供了组合行程的基础；如果这些功能原本相距很远，单独调整一扇门不会产生相同结果。",
-          "直线距离近不代表实际可达，入口方向、开门时间和通道状态都可能改变真实行程。",
-          "货运与居民步行可能冲突，因此混合功能仍需要运营和空间协调。",
-          "这一趟行程改善不能外推为所有居民、所有时段或所有城市交通结果都相同。"
+          "家门到院内步道，已经连起买菜和取件。",
+          "被罩要搭公交去洗，其他住户也提到大件洗烘。",
+          "在两间空铺中比较楼上卧室、排水、送货和人走的路。",
+          "临街接送货，从院里进店，机器做减振并约定营业时间。",
+          "胡敏洗完被罩顺手买菜，再从同一条步道回住宅。"
         ],
         "mapping": [
-          "托育点 → 日常照护用途。",
-          "眼镜店 → 生活服务用途。",
-          "面包店 → 日常零售用途。",
-          "住宅门厅 → 行程结束的居住用途。",
-          "侧门、通道和营业时间 → 把用途邻近转化为实际可达性的连接条件。"
+          "住宅、菜摊、取件点和洗衣店 → 同一区域内不同的日常用途。",
+          "院内步道和向院里开的门 → 实际把这些用途接起来。",
+          "街侧送货与关门时间 → 协调不同用途之间的冲突。"
         ],
-        "boundary": "混合功能开发强调在一栋楼、街区或邻近区域组合相容的住宅、工作、商业和公共服务等用途，但不是用途越多越好，也不是把冲突用途全部挤在一起。实际效果还受入口、营业时间、步行网络、交通方式、货运、噪声、排放和运营安排影响。用途混合本身不保证低租金、公平、短通勤或便利，也不能把一次具体行程改善全部归因于单一规划因素。",
-        "reflection": "假如托育点搬到必须乘车才能到的另一个街区，只延长面包店营业时间，还能让这三件事成为同一趟步行吗？为什么？"
+        "boundary": "哪些功能搭配有用，取决于居民的需要、运营者能否持续营业，以及路、价格和时间是否合适。一次买菜洗衣的往返无法代表每位住户或推断交通总量。",
+        "reflection": "镇中心一条街上有住宅和诊所，最近的食杂店还要绕过两条大路。准备出租一间底层空铺时，你会怎样核实住户要办的事、步行路径和送货安排？"
       },
       "referencesZh": [
         {
@@ -1319,47 +1281,43 @@
           "use": "支持相容用途混合、步行街坊、住房选择和多种交通方式作为综合智慧增长策略，并支持紧凑混合用途与交通选择结合时有助于日常出行便利；本篇只借用这一概念关系，不把一次虚构行程改善视为用途混合单独造成的普遍效果，也不推导租金、噪声或通勤必然下降。"
         }
       ],
-      "title": "Three Errands on the Way Home",
-      "summary": "The childcare centre, optical shop and bakery are all close to home, yet Chen He fails to finish his errands two evenings in a row. He brings the neighbourhood meeting a route full of detours.",
+      "title": "How Many Stops This Sunday?",
+      "summary": "Nell is heading for the bus with a duvet cover. Dan is measuring up another parcel point. Their conversation brings a different need into view.",
       "storyParagraphs": [
-        "After work, Chen He usually has only around forty minutes to deal with household errands. That day he needs to pick up his daughter from the childcare centre in the neighbourhood, collect his repaired glasses, and buy breakfast for the next morning. When he moved there, one of the things he valued most was that these daily uses were already around the residential building and the internal street, so he would not have to travel to three far-apart places for three small tasks. But the first time he actually tries to combine them, he still cannot finish everything in one trip.",
-        "The childcare centre is on one side of the residential internal street. After collecting his daughter, he can see the bakery window just a few steps away, and the optical shop is in the same neighbourhood. But the shop's side door facing the internal street stays locked, so customers must go around to the outer entrance. By the time Chen He carries his daughter around that day, the optical shop is closed; when they return to the bakery, its shutter is down too. The next day, he collects his daughter and buys bread first, then takes the detour, but still misses the optical shop's collection window. The repaired glasses remain in the shop.",
-        "At a post-opening use-observation meeting, Chen He draws his route on paper. Starting from the childcare centre, he points first to the bakery that is directly visible, then traces the pen around to the optical shop's outer entrance, and only after that returns to the residential lobby. “These are all errands I need to finish, but this one trip still gets broken apart by doors and timing.” The operators walk the route with him. Instead of discussing whether to add a fourth shop, they start looking at where the existing places fail to connect.",
-        "Later, the optical shop opens its side door onto the internal street, the bakery shifts part of its evening opening period later, and the walking connection from the childcare centre to the residential internal street remains open. To avoid a new pedestrian peak colliding with deliveries, the property manager also adjusts part of the delivery schedule. Shops have to rearrange staffing, and the property manager must notify each business of the new delivery times. During the period when Chen He picks up his daughter, the internal-street entrance is kept clear for people on foot.",
-        "A few days later, Chen He picks up his daughter and does not leave the neighbourhood again. They walk along the internal street, collect the glasses first, buy breakfast before the bakery closes, and then go straight back to the residential lobby. His daughter holds the glasses case in one hand and the paper bag in the other. “Do we still have to go anywhere?” she asks. Chen He presses the lift button. “No. Today those three things were all on the way home.”"
+        "“How many stops this time?” Sam watched Nell stuff the duvet cover into the trolley. He was already counting the stops in his head. The washer at home was too small for it. Last time they’d gone to the launderette, come back and queued for vegetables. The trolley wheel had a pale scrape on it. Dan, the building manager, was on his way to an empty ground-floor shop with a tape measure. “Could you give me a hand when you get back? I want to see how many parcel lockers would fit in here.”",
+        "Nell nudged the trolley. “I can already come down to collect a parcel. I’ve got to take this out twice a month, though.” Dan put his tape measure down and asked about the route from her front door. The parcel point and the greengrocer were both on the path through the courtyard. Back in the office, he looked through the forms residents had filled in. Getting big items washed and dried was the complaint he saw most often. There really was a queue at the parcel point later in the day. The discussion about more lockers hadn’t covered the things people had to leave the block to do.",
+        "Dan asked a launderette operator to look at two empty shops. The one deep in the courtyard had bedrooms directly overhead. Any equipment delivered there would also have to cross the courtyard. An inspection confirmed the street-side unit could connect to the drains. It could take deliveries from the street and had another door facing the courtyard. The operator chose that shop. Drainage work and reducing vibration from the machines would cost extra, and they agreed on closing hours. People still lived upstairs. The path from their front door led past the greengrocer, the parcel point and the new laundry.",
+        "Once the laundry opened, Nell packed the clean duvet cover into the trolley and headed home along the path. Between the shops Sam asked, “Have you still got the bus card?” Nell put the vegetables on top of the trolley. “It’s at home.”"
       ],
-      "overall": "This article uses one parent's after-work trip to introduce one aspect of mixed-use development: when compatible uses such as housing, childcare, retail, and daily services are located in the same neighbourhood and are effectively connected, tasks that would otherwise be dispersed may be combined into a more direct trip. But proximity is only the foundation; entrances, opening hours, routes, and operating coordination still determine actual accessibility.",
+      "overall": "Nell is heading for the bus with a duvet cover. Dan is measuring up another parcel point. Their conversation brings a different need into view.",
       "conceptName": "Mixed-use development",
       "explanationParagraphs": [
-        "The improvement in this story is not produced simply by extending the bakery's opening hours. Housing, childcare, optical services, and retail were already located within the same everyday activity area, making it possible for Chen He to combine several daily tasks into one after-work walking trip. Opening the side door, keeping the route available, and coordinating operating times then allow those already-nearby uses to function as an actual connected journey.",
-        "Mixed use does not mean placing every possible use together, nor does it guarantee that any neighbourhood will automatically be convenient. Freight activity, noise, emissions, opening hours, residential burdens, and the needs of different users can all create conflicts. This example only shows how Chen He's particular trip changes; it cannot establish that the whole neighbourhood has lower rents, greater fairness, shorter commutes, or transport effects caused by mixed use alone."
+        "Mixed-use development puts different activities in the same neighbourhood or building so that homes and everyday services can work together. Residents could already buy vegetables and collect parcels downstairs. A laundry adds a service they had been leaving the block for. Combining errands works when the doors, routes and hours make the services usable, and when servicing shops can coexist with people living nearby."
       ],
       "module": {
-        "intro": "Start with the daily uses required by one real-life trip, then check whether those uses are both nearby and genuinely connected through time and entrances.",
-        "diagramTitle": "Why Couldn't Chen He Finish Three Tasks the First Time Even Though All the Places Were in the Same Neighbourhood?",
+        "intro": "Follow a resident’s actual trip to see what the block already provides and what it’s missing.",
+        "diagramTitle": "Turning a bus trip into a walk downstairs",
         "diagramSteps": [
-          "After work, Chen He needs to pick up his child, collect his glasses, and buy breakfast for the next day",
-          "Housing, the childcare centre, the optical shop, and the bakery are already located within the same neighbourhood, providing several nearby nodes for one walking trip",
-          "A closed optical-shop side door and mismatched opening times break those nearby uses apart in the actual route",
-          "The operator adjusts the side door, part of the opening schedule, and the walking connection while also coordinating deliveries differently",
-          "After the changes, Chen He can complete all three tasks on one walk home, while shops and property management absorb new operating-coordination costs"
+          "Locate the services already there",
+          "Find an errand that takes people out of the block",
+          "Find a suitable place for the new use",
+          "Make the different routes work together",
+          "Follow the new trip"
         ],
         "diagramStepNotes": [
-          "The starting point is one specific daily-life task rather than an abstract count of how many uses the neighbourhood contains.",
-          "Compatible proximity among different uses provides the basis for combining trips; if those functions were originally far apart, changing one door would not create the same result.",
-          "Short straight-line distance does not guarantee actual accessibility; entrance direction, opening hours, and route availability can all change the real trip.",
-          "Freight and pedestrian movement can conflict, so mixed-use environments still require operational and spatial coordination.",
-          "Improvement in this one trip cannot be generalized to all residents, all times, or all citywide transport outcomes."
+          "The path from the flats already connects the parcel point and the greengrocer.",
+          "Nell takes the bus to wash her duvet cover. Other residents need somewhere to wash large items too.",
+          "Compare both units for nearby bedrooms, drains, deliveries and the way people would approach.",
+          "Keep deliveries on the street side, use the courtyard door for customers and account for vibration and opening hours.",
+          "Nell picks up her washing and vegetables, then takes the same path home."
         ],
         "mapping": [
-          "Childcare centre → a daily care use.",
-          "Optical shop → a daily service use.",
-          "Bakery → a daily retail use.",
-          "Residential lobby → the residential use at the end of the trip.",
-          "Side door, route, and opening hours → connection conditions that turn nearby uses into actual accessibility."
+          "Flats, greengrocer, parcel point and laundry → Different daily uses in the same block.",
+          "Courtyard path and customer door → The real connections between the uses.",
+          "Street-side deliveries and closing hours → Ways of managing conflicts between adjoining uses."
         ],
-        "boundary": "Mixed-use development combines compatible residential, employment, commercial, and public-service uses within a building, neighbourhood, or nearby area, but it does not mean that more uses are always better or that conflicting activities should simply be packed together. Actual outcomes also depend on entrances, opening hours, walking networks, transport options, freight activity, noise, emissions, and operating arrangements. Mixed use by itself does not guarantee lower rents, greater fairness, shorter commutes, or convenience, and the improvement in one specific trip cannot be attributed entirely to a single planning factor.",
-        "reflection": "If the childcare centre moved to another neighbourhood that required a vehicle trip, would extending the bakery’s hours still make all three errands one walk? Why?"
+        "boundary": "Which mix works depends on what residents need, affordable access, practical opening hours and whether businesses can keep operating. One family’s shorter trip cannot predict travel for all residents or the area as a whole.",
+        "reflection": "A town-centre street has flats and a clinic, but the nearest grocery shop is across two busy roads. A ground-floor unit is coming up for lease. How would you check what people need, how they would get there and where deliveries could go?"
       },
       "references": [
         {
@@ -1393,47 +1351,43 @@
       "fieldTitle": "Architecture and town planning",
       "fieldTitleZh": "建筑学与城市规划",
       "mode": "concept-fable",
-      "titleZh": "旧厂房的新课表",
-      "summaryZh": "合作社想在旧印刷厂开学习厨房和手作课。许棠舍不得那排旧长桌，可把新课表放进旧房间，并不像换块招牌那么简单。",
+      "titleZh": "那个等车的座位",
+      "summaryZh": "在旧候车室里，鼓手只敲了一下，余声却把报拍拉远了。程音想留下曾经等车的座位，也要让人真正来这里排练。",
       "storyParagraphsZh": [
-        "街区合作社租下了一座停用多年的小印刷厂，准备把它变成长期开放的社区学习厨房和手作教室。许棠第一次进去，就喜欢上中央的大开间、高窗和一排结实的旧长桌；那些桌子很适合画图、装配和手作课程。真正让方案卡住的是后部：旧的小房间和内部隔墙把未来需要的厨房工作区、清洗、储物和通行路线切得七零八落。",
-        "有人主张尽量一处都别动，也有人觉得既然要改用途，不如把内部全部清空。合作社没有靠肉眼决定哪些能留，而是先请专业团队针对新用途完成调查。调查结论认为中央开间、高窗和部分旧构件可以继续利用；同时确认几处非承重内部隔墙可以按新用途调整，厨房服务、清洗和其他技术设施则需要重新布置和接入。",
-        "方案讨论时，团队用平面模型和流程卡做了一次施工前演练。许棠把标着手作课的卡片放到旧长桌对应的位置，把厨房课程卡片放到计划新增的独立食物处理区；旧长桌只安排手作，不作食物接触台面。她沿图上的路线移动两组流程卡，卡片走到后部时，取物、清洗和返回的路线都挤在原有小房间的转折处。",
-        "许棠把模型里那一段经专业调查确认可以调整的非承重内部隔墙拿掉，重新留出服务和通行位置。这个选择让项目不再是‘刷墙、搬机器、换招牌’那么简单：改造预算增加，开放日期后移，旧长桌还要修整，新的厨房工作区、清洗、储物和设备服务也要按方案施工。但她没有因此放弃那些真正帮助新用途的旧空间。",
-        "改造完成并投入使用后，手作课仍围着修整后的旧长桌开始，厨房课程则在独立的新工作区准备食材。下课后，两组学员从重新组织过的后部空间分别去收工具和清洗，没有再堵在原来的转折处。许棠最后关灯时，高窗和旧厂编号还在，原来那段非承重内部隔墙的位置已经改变。她收好第二天的课表，放在一张旧长桌上。"
+        "等了好一会儿，没人敲第二下。程音只叫鼓手在老车站候车室里打一下，鼓声却顺着空房拖了老长。社区乐团想搬来排练，要是报的拍子听不清，大家就不知道什么时候进。门边那一排木长椅倒还认得出来，程音小时候在那上面等过车，坐得最久的一次把半盒饼干都吃光了。",
+        "门外等她的是以前的站务员刘阿姨。“那排椅子不用全出去吧？”她说。候车室空了几年，厅里没有太多隔断，摆乐谱架倒合适。程音请项目的建筑和工程团队来查，也请刘阿姨指一指原来从街边进来的门。勘查后，团队确认大房间的主体能留，靠墙的一部分长椅也能修。按新用途，要处理大房间的回声，还要更新线路和重新安排观众进出。以前还有一扇门通到月台，现在要使用的是和街道连通、按新方案核过的出入口。",
+        "他们给大房间加了吸声，修了留下的长椅，也按新方案改好进出和用电。原定第一次开放排练的海报已经印了，工程还没做完。程音把日期改到下个月。检查过以后，他们把谱架搬进大厅。像上次一样，乐团先做了一次短试音。鼓手只打一下，这回坐得最远的人也能听清指挥接下来报的拍子。",
+        "第一次开放排练，刘阿姨从街上进来，拐到靠墙那张椅子。前面一列是谱架。她把布包放在腿上，乐团已经把第一段奏完了。"
       ],
-      "overallZh": "本篇用旧印刷厂改为社区学习厨房和手作教室的故事说明适应性再利用的一个入口：旧建筑中的有用实体和重要特征可以继续发挥价值，但新的长期用途往往也需要真实改变内部安排、技术服务和运行方式。关键不是一律保留或一律拆除，而是依据调查选择哪些值得保留、哪些必须改变。",
+      "overallZh": "在旧候车室里，鼓手只敲了一下，余声却把报拍拉远了。程音想留下曾经等车的座位，也要让人真正来这里排练。",
       "conceptNameZh": "适应性再利用",
       "explanationParagraphsZh": [
-        "本例把技术可行性作为虚构专业调查结论，而不是由许棠凭肉眼判断。调查确认中央开间、高窗和部分旧构件可以继续使用，也确认几处非承重内部隔墙能够按新用途调整；施工前的模型与流程演练只用于检查新用途的空间关系，并不等于未经改造的旧厂已经可以开展厨房活动。",
-        "适应性再利用不仅是换招牌、保留外皮或临时借用旧空间，也不要求所有旧部分原样留下。新用途还需要满足安全、可达性、技术服务和持续经营等实际条件。保留旧建筑也不自动意味着项目一定更便宜或全生命周期影响更低，这些结果需要另外调查和比较。"
+        "适应性再利用是让既有建筑承担新的用途。要看原有的哪些空间和构件还能为新活动服务，也要查新活动带来的使用要求。旧候车室的开间适合乐团，长椅能修成听众座位。声音、进出和用电则要按新用途处理，改完仍要检验。"
       ],
       "moduleZh": {
-        "intro": "先确认旧建筑哪些实体和特征对新用途仍有价值，再依据专业调查识别必须改变的内部安排和服务条件。",
-        "diagramTitle": "为什么旧印刷厂既保留长桌和高窗，又必须改变部分内部隔墙",
+        "intro": "先想新用途需要什么，再看旧建筑能交给它什么。",
+        "diagramTitle": "车站候车室怎样成了排练室",
         "diagramSteps": [
-          "确定新用途是长期运行的社区学习厨房和手作教室，而不是一次临时活动",
-          "由专业调查确认中央开间、高窗和部分旧构件可以继续利用",
-          "同一调查确认几处非承重内部隔墙可调整，新厨房、清洗、储物和技术服务需要重新安排",
-          "在施工前用模型和流程卡检查两类课程的取物、清洗和通行关系，并据此调整方案",
-          "施工完成后让保留空间和新增设施共同支持新的长期日常使用"
+          "在旧房子里试一下新用途",
+          "请团队勘查可保留的部分",
+          "把新用途的缺口单独处理",
+          "为施工和复核留出时间",
+          "让新用途真实发生"
         ],
         "diagramStepNotes": [
-          "长期用途转换要求考虑持续运行，而不仅是一次活动能否临时塞进旧空间。",
-          "可保留部分来自专业调查的虚构结论，不代表所有旧建筑中的类似构件都适合继续使用。",
-          "只有经专业调查确认的非承重内部隔墙才进入本故事的调整范围，不涉及现实结构许可判断。",
-          "模型演练发生在施工前，厨房食物处理只存在于计划中的独立新工作区，不在旧长桌上实际进行。",
-          "改造完成后是否长期可行还涉及运营、维护和其他条件，本故事只展示一个有限入口。"
+          "只敲一下鼓，报拍声就难听清。",
+          "大开间能容纳乐团，部分木长椅还能修。",
+          "处理回声、更新线路、调整通街的出入空间。",
+          "推迟开放排练，改完检查，再从远处听报拍。",
+          "乐团能合奏，过去在这儿等车的人坐原来的椅子听。"
         ],
         "mapping": [
-          "中央大开间与高窗 → 旧建筑中继续帮助新用途的空间特征。",
-          "旧长桌 → 经修整后继续服务非食物接触手作活动的旧构件。",
-          "非承重内部隔墙调整 → 为新用途真实改变旧安排的一处具体改造。",
-          "独立新厨房工作区 → 新用途需要新增而不能由旧设施直接替代的功能。",
-          "预算增加和延期 → 选择性保留与真实改造带来的项目代价。"
+          "大开间和旧长椅 → 能为新用途继续服务的既有部分。",
+          "声学、进出和线路 → 旧用途转变后要重新达到的条件。",
+          "开放排练 → 改完后的实际新用途。"
         ],
-        "boundary": "适应性再利用不是只换招牌、只保留外皮、完全不动或一律拆除。具体旧建筑是否适合新用途，需要专业调查其结构、可达性、机电服务、技术条件和长期管理。本篇只把若干非承重内部隔墙可调整作为虚构专业结论，不提供现实拆改许可、结构安全判断或施工指导。保留建筑也不自动证明项目比新建更便宜、更低碳或更适合，环境与经济结果需要单独比较。",
-        "reflection": "假如旧厂房只借给手作班办一天活动，结束后仍恢复空置，这与故事中的长期改用有什么不同？你还需要知道哪些条件？"
+        "boundary": "哪些结构和部件能留、怎样改动，取决于现状和新的使用要求，由项目专业团队核查。排练顺利只能说明这回的使用有了着落，不能证明总成本或环境影响一定降低。",
+        "reflection": "一间旧校舍想改成面向居民的修理教室。哪些空间和设施值得先看，有哪些条件因新来的人和新活动而必须重新核查？"
       },
       "referencesZh": [
         {
@@ -1449,47 +1403,43 @@
           "use": "支持由技术团队综合考虑新用途需要的改变、机电服务和既有建筑价值，并提醒隐含与运行影响需要一起考虑；本篇不把英国历史建筑指导当作其他地区法规，也不据此声称保留建筑必然比新建更便宜或更低碳。"
         }
       ],
-      "title": "A New Timetable for the Old Printing Works",
-      "summary": "A cooperative wants to open a teaching kitchen and craft classroom in an old printing works. Xu Tang wants to keep the old worktables, but fitting the new timetable into the old rooms takes more than a new sign.",
+      "title": "The Seat Where She Used to Wait",
+      "summary": "The drummer strikes once in the old waiting room. The sound lingers so long that the count is hard to hear. Eva wants a rehearsal room that can keep something of the old station.",
       "storyParagraphs": [
-        "A neighbourhood cooperative rents a small printing works that has been unused for years and plans to turn it into a community teaching kitchen and craft classroom for long-term use. On her first visit, Xu Tang immediately likes the large central room, the high windows, and a row of sturdy old worktables; those tables would suit drawing, assembly, and craft classes. What stalls the plan is the rear of the building: the old small rooms and interior partitions break up the future kitchen work area, washing, storage, and circulation routes.",
-        "Some people argue that almost nothing should be changed, while others say that if the use is changing anyway, the entire interior should simply be cleared out. The cooperative does not decide by eye what can stay. It first commissions a professional team to investigate the building for the proposed new use. The survey concludes that the central room, high windows, and some existing components can continue to be used. It also confirms that several non-load-bearing interior partitions can be adjusted for the new use, while kitchen services, washing facilities, and other technical systems need to be rearranged and newly connected.",
-        "During design discussions, the team runs a pre-construction exercise with a floor-plan model and process cards. Xu Tang places the craft-class cards at the positions of the old worktables and the kitchen-class cards in the planned separate new food-preparation area. The old tables are assigned only to crafts, not food contact. She moves the two sets of cards along the routes on the plan. At the rear rooms, the routes for collecting items, washing, and returning all converge at the turns between the old small rooms.",
-        "Xu Tang removes from the model the section of non-load-bearing interior partition that the professional survey has confirmed can be altered and redraws the service and circulation space. The choice means the project is no longer as simple as 'paint the walls, move the machines, and change the sign.' The renovation budget rises, the opening date moves back, the old worktables still need refurbishment, and the new kitchen work area, washing, storage, and equipment services all have to be built according to the plan. But she does not give up the old spaces that genuinely help the new use.",
-        "After the renovation is completed and the building enters use, craft classes still begin around the refurbished old worktables, while kitchen classes prepare food in the separate new work area. After class, the two groups move through the reorganized rear space to put away tools and use the washing facilities without bunching up at the old turn. When Xu Tang switches off the lights at the end of the day, the high windows and old factory number are still there, while the position of the former non-load-bearing interior partition has changed. She puts away the next day's timetable on one of the old worktables."
+        "Quite a while went by and nobody struck the drum a second time. Eva had asked for just one beat in the old station waiting room. The sound had gone on and on. The band wanted to rehearse here, but the players couldn’t come in together if they couldn’t hear the count. Eva recognised the long wooden benches by the door. She’d waited there for trains as a child. Once the wait had lasted half a packet of biscuits.",
+        "Joan, who used to work at the station, was waiting outside for her. “You don’t have to take those benches out, do you?” The waiting room had been empty for a few years. It had few partitions, which made it easy to lay out the music stands. Eva asked an architect and engineers to look at the place and had Joan show them the old entrance from the street. After inspecting it, the team said they could keep the large room and repair some of the benches. Hosting a band and an audience would take a way to control the echo, new wiring and changes to how people came and went. One old door had led out to the platform. For the new use, the team checked the entrances and exits that connected to the street.",
+        "They added sound treatment, repaired the benches they were keeping and made the planned changes to access and wiring. The posters for the first open rehearsal were already printed, and work still wasn’t complete. Eva moved the date to the following month. After the work was checked, they brought the stands inside. They tried the drum again as they had before. Even the person farthest away could hear the conductor count in after the beat.",
+        "At the first open rehearsal, Joan came in from the street and turned towards her old bench. A line of music stands stood in front of her. She put her bag on her lap. The band had already played its first passage."
       ],
-      "overall": "This article uses the conversion of an old printing works into a community teaching kitchen and craft classroom to introduce one aspect of adaptive reuse: useful physical fabric and important features of an existing building can continue to provide value, while a new long-term use may still require real changes to internal arrangements, technical services, and operating patterns. The key is not to preserve everything or remove everything, but to investigate which parts are worth retaining and which need to change.",
+      "overall": "The drummer strikes once in the old waiting room. The sound lingers so long that the count is hard to hear. Eva wants a rehearsal room that can keep something of the old station.",
       "conceptName": "Adaptive reuse",
       "explanationParagraphs": [
-        "This example treats technical feasibility as the conclusion of a fictional professional survey rather than something Xu Tang determines by visual inspection. The survey confirms that the central room, high windows, and some existing components can continue in use, and that several non-load-bearing interior partitions can be adjusted for the new use. The pre-construction model and process exercise is used only to test spatial relationships for the proposed functions; it does not mean that kitchen activities can already take place in the unmodified old building.",
-        "Adaptive reuse is more than changing a sign, retaining only a façade, or temporarily borrowing an old space, and it does not require every old element to remain untouched. The new use still has to meet real conditions for safety, accessibility, technical services, and continuing operation. Retaining an existing building also does not automatically mean that a project will be cheaper or have lower whole-life impacts; those outcomes require separate investigation and comparison."
+        "Adaptive reuse gives an existing building a new purpose. Start with what the new activity needs, then find out which parts of the old building can help. The open room works for the band and the benches can be repaired for the audience. Sound, access and wiring need attention for the new use, and the finished room needs to be checked."
       ],
       "module": {
-        "intro": "First identify which physical elements and features of the existing building still provide value for the new use, then use professional investigation to identify which internal arrangements and service conditions must change.",
-        "diagramTitle": "Why Can the Old Printing Works Keep Its Long Tables and High Windows Yet Still Need Some Interior Partitions to Change?",
+        "intro": "Decide what the new use needs, then ask what the existing building can provide.",
+        "diagramTitle": "How a station waiting room became a rehearsal room",
         "diagramSteps": [
-          "Define the new use as a long-term community teaching kitchen and craft classroom rather than a one-off temporary activity",
-          "Use professional investigation to confirm that the central open room, high windows, and some existing components can continue to be used",
-          "Use the same investigation to confirm that several non-load-bearing interior partitions can be adjusted and that new kitchen, washing, storage, and technical services need to be reorganized",
-          "Before construction, use a floor-plan model and process cards to examine how the two types of classes would collect items, wash, and circulate, and revise the design accordingly",
-          "After construction, let the retained spaces and new facilities work together to support the building's new long-term daily use"
+          "Try something from the new use",
+          "Find out what can stay",
+          "Find what the new use demands",
+          "Make time for the work and checks",
+          "Use the room for its new purpose"
         ],
         "diagramStepNotes": [
-          "Long-term change of use requires consideration of continued operation rather than only whether one temporary event can fit inside the old space.",
-          "The elements identified for retention come from the fictional professional survey and do not imply that similar elements in every old building are suitable for continued use.",
-          "Only the non-load-bearing interior partitions confirmed by the professional survey are within the alteration scope of this story; it makes no real-world structural-permission judgment.",
-          "The model exercise takes place before construction. Food preparation exists only in the planned separate new kitchen area and is not actually performed on the old worktables.",
-          "Long-term viability after renovation also depends on operation, maintenance, and other conditions; this story shows only one limited entry point."
+          "A single drum beat hangs in the room and makes the count hard to hear.",
+          "The inspected room has space for the band and some wooden benches can be repaired.",
+          "Address echo, wiring and the routes connecting the building to the street.",
+          "Move the open rehearsal back, check the alterations and try the sound again from the far end.",
+          "The band plays together while someone who once waited here listens from her old bench."
         ],
         "mapping": [
-          "Large central room and high windows → existing spatial features that continue to help the new use.",
-          "Old worktables → existing components refurbished for non-food-contact craft activities.",
-          "Adjustment of non-load-bearing interior partitions → one specific physical alteration required by the new use.",
-          "Separate new kitchen work area → a new function that cannot simply be substituted by the old facilities.",
-          "Higher budget and delayed opening → the project cost of selective retention combined with real alteration."
+          "Open room and old benches → Features that can serve the new purpose.",
+          "Acoustics, access and wiring → Requirements to check again when the use changes.",
+          "Open rehearsal → The new activity actually taking place."
         ],
-        "boundary": "Adaptive reuse is not merely changing a sign, retaining only the exterior, leaving everything untouched, or demolishing everything. Whether a specific old building is suitable for a new use requires professional investigation of structure, accessibility, mechanical and electrical services, technical conditions, and long-term management. This article treats the adjustability of several non-load-bearing interior partitions only as a fictional professional conclusion and provides no real demolition permission, structural-safety judgment, or construction guidance. Retaining a building also does not automatically prove that the project is cheaper, lower-carbon, or more suitable than new construction; environmental and economic outcomes require separate comparison.",
-        "reflection": "If the old printing works hosted a craft class for one day and then stood empty again, how would that differ from the lasting change of use in the story? What else would you need to know?"
+        "boundary": "What can stay and what needs to change depend on the condition of the building and the new use, and need professional assessment. One rehearsal can show that the room supports the new activity. It cannot settle the full cost or environmental comparison.",
+        "reflection": "An old school building is proposed as a public repair workshop. Which spaces and fixtures would you look at first? What would need checking again because the people and activities have changed?"
       },
       "references": [
         {
@@ -1529,46 +1479,42 @@
       "fieldTitle": "Building and civil engineering",
       "fieldTitleZh": "建筑与土木工程",
       "mode": "mechanism-explainer",
-      "titleZh": "粗柱旁的那条空隙",
-      "summaryZh": "三枚硬币一放，平台模型的一角就沉了下去。顾言望着旁边那根粗柱，不明白它为什么一点也没帮上忙。",
+      "titleZh": "粗柱旁边",
+      "summaryZh": "硬币又从黄点滑到了桌沿。平台下离它最近的，偏偏是整座模型最粗的柱子。",
       "storyParagraphsZh": [
-        "社区建筑展要摆一座巴掌大的平台模型，参观者可以把三枚硬币叠在平台角上的黄色圆点处，看模型怎样把重量传到底下。顾言第一次按这个摆法试演时，平台一角往下沉，三枚硬币随着斜面滑到桌上。最奇怪的是，下沉位置旁边明明立着一根比其他柱子还粗的小柱。",
-        "顾言把模型举起来看底面。横梁托着面板，端部却只从粗柱柱顶旁边经过，并没有真正落上去。两个部件靠得很近，中间仍有一条空隙。他没有换一根更粗的柱子，而是去找能放进这个位置的小托座。",
-        "那块透明说明牌恰好挡着梁端与柱顶之间的位置，顾言先把它移到模型外侧，才放进小托座。原来的面板、横梁、柱子、底座和其他支承都保留。他把同样三枚硬币按原叠法放回黄色圆点，平台这次保持住了。他顺着新增支路看过去：面板压着横梁，横梁经过托座压到立柱，立柱再把一部分重量传到底座和桌面。",
-        "顾言取走硬币，拆下托座，再按相同位置和叠法放回三枚，平台角又往下沉。他再次取走硬币，把托座装回。移到外面的说明牌让展示台显得零碎了些，他仍把它留在那里，让托座完整地露出来。",
-        "展览开始后，一位参观者拿起那三枚演示硬币，照黄色圆点重新叠好。平台没有再往下歪。她弯腰看见横梁下面露出的托座，先指了指它，又指向底座：“这里真的接上以后，才有路走下去？”顾言把模型轻轻转向她：“对，这一条现在接上了。”三枚硬币还停在圆点上。"
+        "第三枚硬币从模型上滑下来，一直滚到桌沿。小艾伸手接住。“怎么又是粗柱子旁边？”她看着歪下去的那个黄点。学校开放日过几分钟就要开门，她想赶在第一批参观的人来之前，让三枚硬币能稳稳叠在黄点上。",
+        "顾言蹲下来，下巴和桌面差不多齐平。他看见梁底和粗柱顶上之间透着一道光。他顺手把说明牌的一角插进去，纸片从另一边露了出来。小艾把盒里的模型零件倒在桌上，里头还有一块小垫片。",
+        "顾言把垫片放在粗柱顶上，让它顶到上面的梁。小艾把刚才那三枚硬币叠回黄点，这次角上托住了。他们收起硬币，拿掉垫片，又在原位置叠了一次。那一角沉下去，硬币又滑了。顾言把垫片放了回去。",
+        "小艾把说明牌挪到模型旁边，梁和柱子都露了出来。第一位参观的人把硬币叠上去，小艾就陪她蹲下来，指给她看那块垫片。她伸手从梁指到垫片，又顺着柱子一直指向桌面。"
       ],
-      "overallZh": "本篇用低风险桌面重力模型说明荷载路径的一个入口：荷载需要通过实际构件以及方向合适的接触或连接，连续传到支承和最终基础。附近存在强构件并不足够，如果中间缺少真实传力环节，那根构件就不会自动加入所讨论的荷载路径。",
+      "overallZh": "硬币又从黄点滑到了桌沿。平台下离它最近的，偏偏是整座模型最粗的柱子。",
       "conceptNameZh": "荷载路径",
       "explanationParagraphsZh": [
-        "向下的重力荷载可以沿面板、横梁、实际承压支承、立柱和底座逐步传递。判断路径时要逐段问：这个构件的作用怎样真正交给下一个构件，而不能因为两个部件在图上或空间上靠得很近，就假定力可以跨过空隙。",
-        "本模型只追踪新增托座形成的一条支路，并不假设三枚硬币的全部重量都只经过这一根柱。没有托座时，模型仍通过其他接触、支承和变形重新分配作用；装上托座后，只是多了一条实际连续的向下传递路线。"
+        "荷载路径是力借着实际接触或连接，从一个部件传到另一个部件的路线。硬币压在面板上，面板压住梁。粗柱和梁之间有缝时，这一处无法直接承压。垫片把两处接起来以后，梁可以经垫片把一部分力交给粗柱，再传到模型底座和桌面。",
+        "原位置放同样三枚硬币，装上垫片时角上能托住，去掉垫片时角上又往下沉。其他支承也参与承重，模型展示的是垫片让一条支路开始起作用。"
       ],
       "moduleZh": {
-        "intro": "固定硬币位置、模型主体和其他支承，只拆装一个托座，观察附近的粗柱何时真正加入向下传力路线。",
-        "diagramTitle": "粗柱一直都在，为什么只有加上托座后它才真正参与传力",
+        "intro": "从黄点向下看，找出每一处实际接触。",
+        "diagramTitle": "从一叠硬币传到桌面",
         "diagramSteps": [
-          "三枚硬币按固定叠法放在角落黄色圆点上，平台角下沉",
-          "检查底面：横梁端部没有落到旁边的粗柱上",
-          "先移开挡位说明牌，再装托座；面板、梁、柱、底座和其他支承不换",
-          "同样硬币、位置和叠法下，装上托座平台保持，拆掉后下沉复现",
-          "取走硬币，重新装回托座，保留移开的说明牌，再用于展示"
+          "硬币压住面板和梁",
+          "梁下留下空隙",
+          "垫片让梁与柱接上",
+          "沿着新支路追到桌面"
         ],
         "diagramStepNotes": [
-          "固定数量、位置和叠法，避免把荷载摆法变化当成托座效果。",
-          "梁和柱靠得近不等于已接通；没有托座时，重量仍经其余接触、支承和变形重新分配。",
-          "说明牌先腾位置，托座才真正承在梁端和柱顶之间；这只是桌面模型构造。",
-          "拆装支承前先取走硬币，再复放比较；新增托座只是一条支路，不独自承担全部重量。",
-          "承压接触与抗上拔连接不同。保留展示空间代价，不把本模型当成真实结构验收。"
+          "三枚硬币在黄点处给平台施加向下的力。",
+          "一张说明牌的边能从梁下穿过。隔着空隙，两件东西无法直接彼此承压。",
+          "垫片同时碰到梁底和柱顶，原位置叠硬币时角上托得住。",
+          "梁经垫片把一部分力传给柱子，再经模型底座传到桌面。"
         ],
         "mapping": [
-          "三枚硬币 → 固定位置上的教学重力荷载。",
-          "未接上的粗柱 → 附近很强但尚未进入该传力路线的构件。",
-          "小托座 → 让横梁向下作用真实进入立柱的承压支承。",
-          "移开的透明说明牌 → 为连续实际支承让出空间所付出的展示代价。"
+          "彼此靠近的梁和柱 → 先看接触关系。",
+          "加上垫片后接触的部件 → 一条连续的荷载支路。",
+          "移掉垫片再叠同样的硬币 → 对照这条支路是否起作用。"
         ],
-        "boundary": "这是只处理向下重力的桌面模型，不提供真实建筑承载、抗风抗震、改造或安全验收依据。承压接触能在压缩方向传力，并不自动意味着在上拔、侧向或反向作用下仍具有所需连接能力。真实结构还需检查各构件、连接和基础在具体方向上的能力以及完整连续路径。",
-        "reflection": "如果作用方向改成向上拉，这只靠承压接触放置的托座能自动沿用吗？应怎样检查各环节在新方向上是否真的能传力？"
+        "boundary": "这里只看向下的力和模型中的接触。其他支承也承重，具体分多少力取决于它们的位置、接触和变形。",
+        "reflection": "一张托着模型小车的硬纸桥旁边摆着一根短柱，柱顶与桥面之间有空隙。怎样用同一个位置的轻载对比，查明短柱什么时候开始帮忙承重？"
       },
       "referencesZh": [
         {
@@ -1578,46 +1524,42 @@
           "use": "支持连续荷载路径需要通过真实结构构件和连接把作用传至基础与地面，以及缺失连接会中断预期传力；也支持连接能力与受力方向有关。本篇只借用该连接原则解释低风险桌面重力模型，不作为真实建筑规范合规或改造依据。"
         }
       ],
-      "title": "The Gap Beside the Thick Column",
-      "summary": "Three coins make one corner of the platform model drop. Gu Yan looks at the thick column beside it and wonders why it has done nothing to help.",
+      "title": "Beside the Thick Post",
+      "summary": "Another coin rolls right to the edge of the table. The thickest post stands right by the corner that keeps dipping.",
       "storyParagraphs": [
-        "A community building exhibition is preparing a palm-sized platform model. Visitors will be able to stack three coins on a yellow dot at one corner and watch how the model carries the weight downward. When Gu Yan rehearses the demonstration, the platform corner drops and the three coins slide down the tilted surface onto the table. The strange part is that a small column thicker than the others is standing right beside the spot that moves.",
-        "Gu Yan lifts the model and looks underneath. The beam supports the deck, but its end passes beside the thick column’s top instead of actually bearing on it. The two parts are close, yet a gap remains. He leaves the column in place and looks for a small bracket that will fit between them.",
-        "A transparent information card blocks the space between the beam end and the column top. Gu Yan moves it outside the model before fitting the small bracket. He keeps the original deck, beam, column, base and other supports. He returns the same three coins to the yellow dot in the same arrangement, and this time the platform stays up. He traces the new branch: deck to beam, through the bracket to the column, then part of the weight through the base to the table.",
-        "Gu Yan removes the coins, takes out the bracket, then returns the three coins in the same position and arrangement. The corner drops again. He removes the coins once more and reinstalls the bracket. The relocated information card makes the display look more cluttered, but he leaves it outside the model so the bracket remains fully visible.",
-        "Once the exhibition opens, a visitor picks up the three demonstration coins and stacks them again on the yellow dot. The platform no longer tilts down. She bends to look underneath, sees the bracket exposed below the beam, points first to it and then to the base, and asks, “So only after this is really connected is there a route downward?” Gu Yan turns the model slightly toward her. “Yes. This branch is connected now.” The three coins remain on the yellow dot."
+        "The third coin slid off the model and rolled straight to the edge of the table. Ellie caught it in her palm. The little corner with the yellow dot was sloping again. “Right by the fat post,” she said. The campus open day would start in a few minutes. Ellie was supposed to make the three coins stay on the yellow dot, so the first visitors could try it too.",
+        "Alex knelt until his chin was level with the tabletop. He could see a stripe of light between the end of the beam and the thick post. He slid a corner of the display card between them. The card came straight out the other side. Ellie turned the spare pieces out of a box. A little spacer sat among them.",
+        "Alex put the spacer on top of the thick post, where it touched the beam above. Ellie put the same three coins back in a stack on the yellow dot. This time the corner held. They cleared the coins off, took the spacer out and tried again in the same spot. The corner sank and the coins slid off. Alex put the spacer back.",
+        "Ellie moved the display card beside the model, where it left the beam and post in view. When the first visitor put the coins on the dot, Ellie got down beside her and pointed to the spacer. The visitor traced a line with her finger from the beam, across the spacer and down the post to the tabletop."
       ],
-      "overall": "This article uses a low-risk tabletop gravity model to introduce one aspect of a load path: a load must pass continuously through actual structural members and direction-appropriate contacts or connections to supports and ultimately to the foundation or ground. The mere presence of a strong member nearby is not enough; if a real transfer step is missing, that member does not automatically join the load path being considered.",
+      "overall": "Another coin rolls right to the edge of the table. The thickest post stands right by the corner that keeps dipping.",
       "conceptName": "Load path",
       "explanationParagraphs": [
-        "A downward gravity load can pass through a deck, beam, actual bearing support, column, and base in sequence. To trace the path, ask at every step how one member actually transfers its action to the next; two components being close together in a drawing or in space does not allow force to jump across a gap.",
-        "This model follows only the additional branch created by the new bracket and does not assume that all the weight of the three coins passes exclusively through this one column. Without the bracket, the model still redistributes action through its other contacts, supports, and deformation. Adding the bracket simply creates another physically continuous downward transfer route."
+        "A load path is the route a force takes through actual contact or connections between parts. The coins press down on the platform, and the platform presses on the beam. At the gap, the beam cannot bear directly on the thick post. Adding the spacer makes contact between them so the beam can transfer part of the load through the post to the model base and tabletop.",
+        "The same coins in the same spot stay put with the spacer in. The corner sags when the spacer comes out. The model still has other supports, and the test shows what changes when this branch can carry load."
       ],
       "module": {
-        "intro": "Keep the coin location, main model components, and other supports fixed, change only whether one bracket is present, and observe when the nearby thick column actually joins the downward load-transfer route.",
-        "diagramTitle": "The Thick Column Was Always There—Why Does It Participate Only After the Bracket Is Added?",
+        "intro": "Start at the yellow dot and look for each point of contact on the way down.",
+        "diagramTitle": "From a stack of coins to the table",
         "diagramSteps": [
-          "Stack three coins in the fixed arrangement on the yellow corner dot; the corner drops",
-          "Inspect underneath: the beam end does not bear on the nearby thick column",
-          "Move the obstructing card before fitting the bracket; keep the deck, beam, column, base and other supports",
-          "With the same coins, location and arrangement, the platform stays up with the bracket and drops again without it",
-          "Remove the coins, reinstall the bracket, leave the card relocated and return the model to the exhibition"
+          "Coins press on the platform and beam",
+          "Find the gap beneath the beam",
+          "Seat the spacer against the beam and post",
+          "Follow the new route to the table"
         ],
         "diagramStepNotes": [
-          "Fix quantity, position and stacking arrangement so a changed load placement is not mistaken for a bracket effect.",
-          "Closeness is not a connection. Without the bracket, weight is still redistributed through other contacts, supports and deformation.",
-          "Clear the card first so the bracket can actually bear between beam end and column top. This is only a tabletop-model detail.",
-          "Remove coins before changing support, then replace them for comparison. The new bracket is one branch, not the sole carrier of all weight.",
-          "Bearing contact differs from an uplift connection. Keep the display-space trade-off without treating the model as real structural approval."
+          "Three coins apply a small downward load at the yellow dot.",
+          "The card slides through the gap. There is no direct bearing between the beam and the post there.",
+          "With contact at both sides of the spacer, the corner holds under the same set of coins.",
+          "Part of the load can pass from the beam through the spacer and post and into the tabletop through the base."
         ],
         "mapping": [
-          "Three coins → the teaching gravity load at a fixed position.",
-          "Thick but unconnected column → a nearby strong member that has not yet entered the intended load-transfer route.",
-          "Small bracket → the bearing support that allows downward action from the beam to enter the column.",
-          "Relocated transparent information card → the display-space cost of making room for a real continuous support."
+          "Beam and post close together → Check what is actually touching.",
+          "Contact through the spacer → A continuous branch of the load path.",
+          "Repeat with the spacer out → Check what that branch changes."
         ],
-        "boundary": "This is a tabletop model dealing only with downward gravity. It provides no basis for real-building capacity, wind or earthquake design, retrofit work, or safety approval. Bearing contact can transfer compression in the direction for which it is engaged, but it does not automatically provide the connection required for uplift, lateral action, or reversed loading. Real structures require checking the capacity of every member, connection, and foundation in the relevant direction and verifying the complete continuous load path.",
-        "reflection": "If the applied load pulls upward instead, can this bracket, engaged only through bearing contact, automatically be used in the same way? What must be checked at each transfer step in the new direction?"
+        "boundary": "The demonstration follows downward force through the contacts in this model. Other supports also carry load, and the share at each depends on their positions, contacts and deformation.",
+        "reflection": "A short post sits below a cardboard bridge for a toy car with a gap above it. How could a comparison using the same light load in the same spot show when the post begins to carry some of the load?"
       },
       "references": [
         {
@@ -1651,46 +1593,42 @@
       "fieldTitle": "Building and civil engineering",
       "fieldTitleZh": "建筑与土木工程",
       "mode": "mechanism-explainer",
-      "titleZh": "那份暂未发出的图纸",
-      "summaryZh": "展陈团队准备把一套支臂方案交给制作方。主体计算已告一段落，林澈点开发送窗口时，却发现还有一处连接需要再看一眼。",
+      "titleZh": "纸做的月亮",
+      "summaryZh": "纸月亮相当于六枚小垫圈。支臂试到十二枚才起折痕，罗莎却在挂月亮前又停了一下。",
       "storyParagraphsZh": [
-        "展陈团队下午要把一套不载人的展示支臂方案发给制作方，决定下一轮样机长什么样。细支臂已经改了几轮，屏幕上的这一版最利落，负责外观的同事正等林澈点发送。支臂本体那页也不再让人皱眉：在这套纸面荷载案例中，所选屈服判据的预测极限力是120牛顿（N），对应工作需求是60 N。",
-        "前几轮大家一直围着这根支臂加厚、改形。120除以60得到2，会议气氛松了下来。外观同事准备收起样机盒，林澈点开发送窗口，又扫了一眼剩下的接口计算。",
-        "鼠标停在底部夹具那一行。这里问的不是支臂会不会达到所选屈服判据，而是连接会不会先发生滑移。工程师对同一荷载案例，按夹具尚未滑移的假定构型估算，滑移方向的工作需求碰巧也是60 N，预测滑移极限却只有45 N。林澈按了计算器：45÷60=0.75。支臂那一项的2仍然成立，却不能替夹具回答这一项。",
-        "她把发送窗口关掉。团队原本还在讨论要不要继续给支臂加材料，现在决定先保持支臂不动，把底部连接交回接口设计去修改，再用修订后的方案重新检查各自对应的判据。这样会推迟下一轮样机制作，原本藏得很干净的接口也可能需要更多空间，但继续强化已经有余量的支臂，并不能解决眼前暴露出来的连接问题。",
-        "散会前，林澈把细支臂留在样机上，只卸下底部夹具交给负责接口的人。外观同事把刚准备收走的样机盒又放回桌边：“那这一版先不发？”林澈点头：“等接口回来，再一起看。”制作文件仍停在草稿状态。"
+        "“能不能把月亮挂起来拍一张？”李安把两朵纸云拨到一边。这是他和罗莎给校园展会做的小舞台。小支臂上有一道铅笔线，纸月亮原本要挂在那里。它的重量相当于试模型时用的六枚小垫圈。",
+        "罗莎指着昨天试验留下的记录。她把一根同样的备用支臂牢牢固定在试验架上，想看看它会怎么弯。铅笔线的位置加到十二枚小垫圈，支臂才出现第一道折痕。十二枚是纸月亮重量的两倍。李安指了指模型上支臂底下的夹子。刚才转动舞台的时候，他看见支臂在夹子里滑了一下。",
+        "他们先把月亮留在盒里，在模型支臂的同一个记号处挂上试验用的垫圈。挂到第五枚时，支臂在夹子里往下滑了。罗莎看得见它在夹口边上错开了一点，支臂上还没有折痕。她卸下垫圈，把月亮放到台面上。“照片还能拍，这两朵云也先放在下面吧。”",
+        "参观的人进来后，李安拿出拍好的照片。月亮落在两朵低低的云中间。支臂和夹子还放在桌上，等着下一轮试验。"
       ],
-      "overallZh": "本篇用虚构纸面设计比较说明安全系数的一个入口：对明确对象、工况、方向和失效模式，可以把预测极限抗力与相应工作需求这两个同类物理量相除，得到无量纲比值。这个比值只回答所定义的那一项裕度，不能自动覆盖另一种失效模式，也不是事故概率、普适安全门槛或整套构造的安全证明。",
+      "overallZh": "纸月亮相当于六枚小垫圈。支臂试到十二枚才起折痕，罗莎却在挂月亮前又停了一下。",
       "conceptNameZh": "安全系数",
       "explanationParagraphsZh": [
-        "本篇采用一种“计算得到的比值”用法：安全系数=某一明确失效模式下的预测极限抗力÷同一工况下、同一对象口径和相同物理量的工作需求。分子和分母必须能够直接比较；不同方向、不同判据或不同物理量不能随意相除。",
-        "最小例子：支臂屈服判据下预测极限力120 N、对应工作需求60 N，则120/60=2。另对同一荷载案例，按夹具滑移前的假定构型估算滑移方向需求为60 N，预测滑移极限45 N，则45/60=0.75：纸面需求高于这一预测极限。这提示该模式需重新核查，不代表实物已按纸面数值验证失效；一旦发生滑移，受力也可能重新分配。"
+        "安全系数的一种算法是把出现某种指定失效的荷载与工作荷载相比。两数要用相同的量、在可比的条件下看。纸月亮的工作荷载相当于六枚垫圈。在同一个挂点，备用支臂加到十二枚才起折痕，按这个观察约是 12÷6=2。模型夹子加到第五枚就滑，按试验记录约是 5÷6=0.83。",
+        "折痕和滑移是两个不同的失效现象。支臂在折痕这项上的余量，无法让夹子抓得更稳。罗莎要等夹子重新检查，先让月亮留在台面。"
       ],
       "moduleZh": {
-        "intro": "先把一个比值绑定到明确对象和失效模式，再检查系统中是否还有另一个比值正在回答不同的问题。",
-        "diagramTitle": "为什么支臂的比值是2，仍不能替夹具的滑移判据作结论",
+        "intro": "用同一个挂点，分别看哪种变化先发生。",
+        "diagramTitle": "纸月亮有两个地方要检查",
         "diagramSteps": [
-          "在固定展示工况和方向下，计算支臂屈服判据对应的工作需求60 N",
-          "用该判据的预测极限力120 N除以60 N，得到无量纲比值2",
-          "继续检查底部夹具滑移判据：同一荷载案例下，按滑移前假定构型估算其滑移方向需求为60 N",
-          "用预测滑移极限45 N除以该需求60 N，得到0.75",
-          "暂缓这一版制作，先修改连接，再重新核查相关失效模式"
+          "定下工作荷载",
+          "看备用支臂何时起折痕",
+          "看模型夹子何时滑移",
+          "在重新验证前换一种呈现方式"
         ],
         "diagramStepNotes": [
-          "第一个60 N只属于支臂屈服判据在该工况下的匹配需求，不是所有构件天然都承受同一力。",
-          "120 N是虚构纸面预测极限值，不是实测额定值；屈服判据也不等同于必然断裂。",
-          "第二个60 N是针对夹具滑移方向、按滑移前构型另行估算的需求；相同数值只是本教学例设定，不是实测“未滑移”状态。",
-          "0.75暴露的是这一局部滑移判据需要重新检查，不能据此断言真实装置已经发生失效。",
-          "不同失效模式需要分别检查，一个局部高比值不能覆盖稳定、连接、疲劳、材料或整体其他模式。"
+          "纸月亮在划记号处带来的重量，相当于六枚小垫圈。",
+          "备用支臂固定试验时，同一挂点的第十二枚垫圈让它出现折痕。12÷6=2。",
+          "装在模型里的夹子，在同一荷载位置挂到第五枚垫圈时就滑。5÷6≈0.83。",
+          "把月亮降到台面拍照，夹子与支臂留待另一次测试。"
         ],
         "mapping": [
-          "120 N与60 N → 支臂屈服判据下可比较的预测极限力与工作需求。",
-          "45 N与60 N → 夹具滑移判据下另一组可比较的预测极限力与工作需求。",
-          "关闭发送窗口 → 一个局部指标不足以支持整套方案继续深化后的实际选择变化。",
-          "拆下夹具 → 把下一步工作转到当前暴露出的连接模式。"
+          "六枚垫圈的重量 → 同一处的工作需求。",
+          "十二枚时出现折痕、五枚时观察到滑移 → 两种失效各自的试验现象。",
+          "夹子呈现较小的比值 → 这个模型要先检查的薄弱处。"
         ],
-        "boundary": "本篇只演示一种“预测极限抗力÷相应工作需求”的计算比值。工程文献中“factor of safety”也可能指设计方法中预先规定的乘数，不能与本例计算比值混为一谈；许用应力设计中的允许值也不能直接当作实际工作应力。现代规范还可能使用分项荷载和抗力系数。所有120 N、60 N、45 N均为虚构纸面教学值，不是建筑设计参数、规范要求、施工指引或普适门槛。",
-        "reflection": "另一个构件在指定屈服判据下，预测极限为80 N、对应需求为50 N，比值是多少？它能直接说明该构件连接的滑移判据也有足够裕度吗？"
+        "boundary": "这些比值来自逐枚加垫圈的模型试验，表示观察到现象的荷载与工作荷载的近似比。实际构件的验算要针对适用工况、可能的失效模式和经确认的合格依据。",
+        "reflection": "一只桌面纸架托四个橡皮。备用臂加到八个才起折，原装的夹扣三个时滑开。哪一项先不满足摆放要求？背面的臂再贴一层纸会解决这项问题吗？"
       },
       "referencesZh": [
         {
@@ -1706,46 +1644,42 @@
           "use": "支持理解许用应力设计中的安全系数概念以及现代LRFD使用不同荷载与抗力分项系数的区别；该技术资料不是标准、规范或法规，本篇不把其中的许用应力概念等同于实际工作应力或现实设计值。"
         }
       ],
-      "title": "The Drawing That Stayed Unsent",
-      "summary": "An exhibition team is ready to send its display-arm design to the fabricator. The main arm calculation looks reassuring, but as Lin Che opens the send window, one connection still needs a closer look.",
+      "title": "The Paper Moon",
+      "summary": "The paper moon weighs as much as six small washers. A spare arm first creased at twelve, and Rosa pauses before hanging the moon.",
       "storyParagraphs": [
-        "That afternoon, the exhibition team is about to send a display-arm design not intended to support people to the fabricator and decide what the next prototype will look like. The slender arm has gone through several revisions, and the version on screen is the cleanest yet. The colleague responsible for appearance waits for Lin Che to click Send. The arm calculation page is reassuring too: in this paper load case, the selected yield criterion has a predicted limiting force of 120 newtons (N) and a corresponding demand of 60 N.",
-        "For the past several rounds, everyone has been thickening and reshaping the arm. Dividing 120 by 60 gives 2, and the mood in the meeting relaxes. The appearance colleague starts to pack away the prototype box. Lin Che opens the send window and gives the remaining interface calculations one last look.",
-        "Her cursor stops on the base-clamp line. The question is no longer whether the arm reaches the selected yield criterion, but whether the connection might slip first. For the same load case, engineers estimate the demand in the slip direction using an assumed configuration before the clamp slips. It happens to be 60 N, while the predicted slip limit is only 45 N. Lin Che taps the calculator: 45÷60=0.75. The arm’s ratio of 2 still stands, but it cannot answer the clamp’s question.",
-        "She closes the send window. The team had still been discussing whether to add more material to the arm, but now they decide to leave the arm unchanged, send the base connection back for revision, and then recheck the corresponding criteria using the revised scheme. This will delay the next prototype, and an interface that had been neatly hidden may need more space, but adding more material to an arm that already has margin does not solve the connection issue that has now appeared.",
-        "Before the meeting ends, Lin Che leaves the slender arm on the prototype and removes only the base clamp, handing it to the person responsible for the interface. The appearance colleague puts the prototype box, which had just been about to be packed away, back beside the table. “So this version doesn't go out yet?” Lin Che nods. “Wait until the interface comes back, then we'll look at it together.” The fabrication file remains in draft."
+        "“Could we take a photo with the moon up?” Liam moved the paper clouds aside. On the table was a model stage he and Rosa had made for the campus fair. A pencil mark by the arm showed where the moon was supposed to hang. It weighed as much as six of the little washers they used in the model tests.",
+        "Rosa pointed to yesterday’s test. She'd held a spare arm of the same kind firmly in a stand so she could see how it bent. The first crease had appeared with twelve washers at the pencil mark. Twelve was twice what the moon weighed. Liam pointed to the clip at the bottom of the arm in the model. He had seen the arm slide a little in it when he turned the stage.",
+        "They left the moon in its box and hung the test washers at that same mark on the model arm. With five on, the arm slid down inside the clip. Rosa could see where it had moved against the lip of the clip. The arm still had no crease. She took off the washers and put the moon on the stage. “We can still take the picture. Leave the clouds down here with it.”",
+        "When the visitors came, Liam showed them the photo. The moon rested between two low clouds. The arm and the clip were on the table waiting for another test."
       ],
-      "overall": "This article uses a fictional paper design comparison to introduce one meaning of factor of safety: for a clearly defined object, operating condition, direction, and failure mode, a dimensionless ratio can be calculated by dividing predicted limiting resistance by the corresponding working demand when the numerator and denominator are directly comparable physical quantities. That ratio answers only the margin defined for that case. It does not automatically cover another failure mode, and it is not an accident probability, a universal safety threshold, or proof that an entire assembly is safe.",
+      "overall": "The paper moon weighs as much as six small washers. A spare arm first creased at twelve, and Rosa pauses before hanging the moon.",
       "conceptName": "Factor of safety",
       "explanationParagraphs": [
-        "This article uses the calculated-ratio meaning: factor of safety = predicted limiting resistance for a clearly defined failure mode ÷ the corresponding working demand for the same operating condition, object definition, and physical quantity. The numerator and denominator must be directly comparable; quantities from different directions, criteria, or physical measures cannot simply be divided.",
-        "Minimal example: for the arm yield criterion, a predicted limiting force of 120 N and corresponding demand of 60 N give 120/60=2. For the same load case, estimate the clamp’s demand in the slip direction using an assumed pre-slip configuration: 60 N against a predicted slip limit of 45 N gives 45/60=0.75. The paper demand exceeds that predicted limit, so this mode needs rechecking. It does not establish that a real prototype has failed as the figures suggest; if slip occurs, forces may redistribute."
+        "One way to calculate a factor of safety is to divide the load at a particular kind of failure by the working load, using comparable quantities and conditions. The paper moon weighs the same as six washers. A spare arm first creases at twelve washers at the marked position, giving a rough ratio of 12 ÷ 6 = 2 for that check. The model clip first slips at five washers at the same marked position, giving about 5 ÷ 6 = 0.83.",
+        "Creasing and slipping are different ways the model can stop doing its job. A margin against creasing gives no extra grip to the clip. Rosa leaves the moon on the stage while the clip awaits another test."
       ],
       "module": {
-        "intro": "First bind each ratio to a specific object and failure mode, then check whether another part of the system has a different ratio answering a different question.",
-        "diagramTitle": "Why a Ratio of 2 for the Arm Cannot Answer the Clamp's Slip Criterion",
+        "intro": "Use the same load position and compare when each kind of failure first appears.",
+        "diagramTitle": "Two checks for a paper moon",
         "diagramSteps": [
-          "Under a fixed display operating condition and direction, calculate a 60 N working demand corresponding to the arm yield criterion",
-          "Divide the predicted limiting force of 120 N for that criterion by 60 N to obtain the dimensionless ratio 2",
-          "For the same load case, estimate the clamp’s demand in the slip direction as 60 N using an assumed pre-slip configuration",
-          "Divide the predicted slip limit of 45 N by that 60 N demand to obtain 0.75",
-          "Pause fabrication of this version, revise the connection first, and then recheck the relevant failure modes"
+          "Set the working load",
+          "Look for a crease in the spare arm",
+          "Look for slip at the model clip",
+          "Change the display while the model awaits a new check"
         ],
         "diagramStepNotes": [
-          "The first 60 N belongs specifically to the arm yield criterion under this operating condition; it does not mean every component naturally carries the same force.",
-          "The 120 N value is a fictional predicted paper limit, not a tested rated value, and a yield criterion is not the same as inevitable fracture.",
-          "The second 60 N is separately estimated in the clamp’s slip direction using a pre-slip configuration. Its equal value is a teaching assumption, not an observed no-slip state.",
-          "The 0.75 result identifies a local slip criterion that requires further checking; it does not prove that the real device has already failed.",
-          "Different failure modes require separate checks. A high local ratio cannot cover stability, connections, fatigue, material behavior, or other system-level modes."
+          "The moon would hang at the marked spot, weighing the same as six washers.",
+          "The fixed spare arm first creases with twelve washers hung at that spot. The ratio is 12 ÷ 6 = 2.",
+          "In the model, with the test weights at the same spot, the clip slips when the fifth washer goes on. The ratio is about 5 ÷ 6 = 0.83.",
+          "For the photo the moon rests on the model stage. The arm and clip stay on the table for another test."
         ],
         "mapping": [
-          "120 N and 60 N → the predicted limiting force and working demand that are directly comparable for the arm yield criterion.",
-          "45 N and 60 N → a separate pair of directly comparable predicted limiting force and working demand for the clamp slip criterion.",
-          "Closing the send window → the practical decision change after one local metric proves insufficient to support the whole scheme.",
-          "Removing the clamp → shifting the next design effort toward the currently exposed connection mode."
+          "Weight of six washers → Working load at the marked position.",
+          "Crease observed at twelve and slip at five → Separate observations for two failure modes.",
+          "Smaller ratio at the clip → The part that needs attention first in this model."
         ],
-        "boundary": "This article demonstrates only one calculated form of factor of safety: predicted limiting resistance divided by corresponding working demand. In engineering literature, “factor of safety” can also refer in other contexts to a prescribed multiplier used within a design method; that use must not be confused with the calculated ratio shown here. Allowable values in allowable-stress design also must not be treated as actual working stress. Modern codes may instead use separate load and resistance factors. All values of 120 N, 60 N, and 45 N are fictional teaching values, not building-design parameters, code requirements, construction guidance, or universal thresholds.",
-        "reflection": "For another component, a specified yield criterion has a predicted limit of 80 N and a corresponding demand of 50 N. What is the ratio? Does it establish that the connection also has sufficient margin against slip?"
+        "boundary": "These approximate ratios compare the first signs of failure seen in a stepped model test with its working load. Checks on real structures depend on the loading, the relevant failure modes and the applicable acceptance criteria.",
+        "reflection": "A paper stand on a desk would carry four erasers. A spare arm first creases at eight, and the clip used in the stand slips at three. Which part falls short of its job? What does adding paper to the arm tell you about the clip?"
       },
       "references": [
         {
@@ -1785,47 +1719,42 @@
       "fieldTitle": "Building and civil engineering",
       "fieldTitleZh": "建筑与土木工程",
       "mode": "mechanism-explainer",
-      "titleZh": "预算表右边的六列",
-      "summaryZh": "林澈今天要提交公共通道更新方案。较贵的方案会挤压今年的照明预算，维护负责人却让她再看一张表。",
+      "titleZh": "多出来的六栏",
+      "summaryZh": "姑娘手里攥着四十二枚筹码，正好够换一条步道、装一盏灯。等她把步道卡翻过来，背面还有六年的费用。",
       "storyParagraphsZh": [
-        "社区中心旁的公共步行通道准备更新，林澈要在当天把方案送进预算会。A方案今年需要30个计价单位，B方案需要42；如果选B，多出的12个单位就得从今年另一项入口照明更新里腾出来。她已经把A放到推荐栏里，因为眼前的预算缺口是真实存在的。",
-        "维护负责人来找她时，没有要求她把A划掉，只问了一句：“这条通道六年里谁来养？”他把两套维护安排放到桌上：A以后每年需要5个计价单位的维护支出，B每年需要2个。林澈原本只留了一栏给建设费用，现在不得不把表格往右拉长。",
-        "她把六个年份依次写进去。A后面连续出现六个“5”，B后面是六个“2”。最开始那两个醒目的数字30和42都没有消失；只是A今年少付12个单位的优势旁边，第一次出现了未来几年反复承担的支出。林澈把手从“提交”键上移开，重新打开了今年和后续年度的预算说明。",
-        "这并没有让选择突然变得轻松。B会让今年的入口照明更新推迟，A则把更多已设定的维护支出留到以后。林澈没有把任何一边直接圈成赢家，而是让两套方案都按同样的六年服务任务进入会议材料，并把今年要让出的照明项目单独列在旁边。",
-        "预算会开始前，她把新表放到每个座位上。第一页仍然能看见30和42，后面多了六列。负责今年预算的人先指向那12个单位，维护负责人则指向后面的年份。林澈翻开旁边的照明项目说明，等两人看完，再把通道的维护安排摊在中间。"
+        "“灯能放在大门正上面吗？”一个穿校服的小姑娘指着模型镇。倪娅在校园开放日带大家玩规划游戏。她递过去一盏小灯，又数给姑娘开局能花的四十二枚筹码。灯要十二枚，换公园那条步道可以只花三十枚。刚好两样都能做。",
+        "倪娅的同伴把另一种步道方案放在旁边。光是开头就要用掉四十二枚。姑娘伸手去拿便宜的那张卡，又翻开了背面。上面还写着六年的维护费用。两个方案都能让同一条步道开放六年。先花三十枚的那种每年要花五枚维护。先花四十二枚的那种，每年花两枚。维护费到每年年底才付。",
+        "他们给两张卡各写了六栏，一张连着填六个五，另一张连着填六个二。倪娅加了一遍，三十枚的那条六年一共要花六十枚，四十二枚的那条一共五十四枚。姑娘把筹码朝总数小的那张推过去。开局的筹码全用在了步道上。灯还在她手里。",
+        "“那这个放哪儿？”倪娅拿张空卡出来。选三十枚的步道，可以把灯放进今年的计划。选另一张，就得等来年再商量。姑娘把灯立在两张步道卡中间，请一桌的人也看看这盏灯。"
       ],
-      "overallZh": "本篇用一项六年公共通道服务比较说明基础设施全生命周期管理的一个入口：决策不能只停在初始建设价格，还要把同一服务和时间范围内的运行维护、更新等后续责任一起考虑。全生命周期视角的目标是持续提供服务，而不是简单寻找开场最便宜或维护支出最低的方案。",
+      "overallZh": "姑娘手里攥着四十二枚筹码，正好够换一条步道、装一盏灯。等她把步道卡翻过来，背面还有六年的费用。",
       "conceptNameZh": "基础设施全生命周期管理",
       "explanationParagraphsZh": [
-        "为把数字放在同一口径下，本教学算例明确假设A、B提供相同的六年服务，六年末均无残值，所有费用使用同一实价口径，贴现率假设为0，并排除其他服务差异。在这些条件下，A的六年支出为30+5×6=60个计价单位；B为42+2×6=54个计价单位。因此本例中B虽然初建多12个单位，按这组设定计算的六年总支出却少6个单位。",
-        "这个结果只是一个决策入口，不表示更贵的初装方案通常更便宜，也不表示维护支出越低、越早或越多就一定更好。真实基础设施管理还要结合资产状态、服务水平、风险、不确定性、资金时点、长期需求、残值和适当的时间价值处理；未经核实的远期费用也不能与当期支出随意相加。这60与54只计算通道本身的设定支出，没有把照明更新延期造成的收益变化或其他后果计价，不能替两个项目作整体排序。"
+        "基础设施全生命周期管理要看它从建设、使用、维护到更新或退役会发生什么。拿两种方案比支出时，可以先对齐服务任务和比较期，再把发生在各年的钱列出来。模型镇里两个方案都服务六年，筹码按同样的价值算，六年末假设都无剩余价值。A 的步道支出是 30＋6×5＝60，B 是 42＋6×2＝54。",
+        "B 开头多用 12 枚，六年里步道自己的总支出却少 6 枚。开局的 42 枚是另一条预算约束。若今年就要装灯，只有 A 给它留下 12 枚。灯能较早用上的价值需要另算。"
       ],
       "moduleZh": {
-        "intro": "先固定相同的服务任务和时间范围，再把初始建设与后续维护支出放到同一口径比较，同时保留当期资金约束。",
-        "diagramTitle": "为什么A今年少付12个单位，仍不足以回答哪套六年方案支出更低",
+        "intro": "把铺好那天的支出和以后维持使用的支出都放到桌上。",
+        "diagramTitle": "先花多少钱，六年各花多少",
         "diagramSteps": [
-          "把A和B放在相同的六年公共通道服务范围内比较",
-          "记录初建支出：A为30个计价单位，B为42个",
-          "记录六年维护支出：A每年5个单位，B每年2个",
-          "在零残值、同一实价和贴现率0等教学条件下计算A为60、B为54",
-          "把六年比较结果与B今年额外占用12个单位、导致照明更新延期的现实预算取舍同时带进决策"
+          "给两个方案对齐服务期限",
+          "看要先付的筹码",
+          "给六年维护费逐年记账",
+          "加总步道支出，再把灯放回桌边"
         ],
         "diagramStepNotes": [
-          "若服务范围或比较期限不同，单纯比较总额就失去共同基础。",
-          "42比30多12个单位，这个当期资金差额不会因为采用全生命周期视角而消失。",
-          "这里比较的是每年的维护支出金额，不是维护次数，也不推断哪一方案实际故障更少。",
-          "60与54只在本例明确的六年、零残值、同实价、0贴现率和排除其他差异条件下成立。",
-          "全生命周期管理需要同时看长期服务责任与资金时点，而不是用长期总额自动覆盖今年的预算约束。"
+          "双方都让同一条步道开放六年。",
+          "A 先付 30，B 先付 42。开局筹码只有 42 枚。",
+          "每年年底，A 付 5，B 付 2。",
+          "按游戏口径，六年共 60 和 54 枚。若用完开局预算，今年就要暂缓那盏 12 枚的灯。"
         ],
         "mapping": [
-          "A初建30 → 当期较低的建设支出。",
-          "B初建42 → 当期多占用12个单位并挤压另一项项目的建设支出。",
-          "A每年维护5、B每年维护2 → 六年服务期内持续发生的设定维护支出。",
-          "A总60、B总54 → 在统一教学假设下得到的六年支出比较。",
-          "入口照明延期 → 长期方案选择对当前资金配置造成的具体代价。"
+          "付在开头的筹码 → 初期投资，受当期预算约束。",
+          "逐年付的筹码 → 使用期间的维护支出。",
+          "今年的灯卡 → 一笔初期预算的另一种用途。"
         ],
-        "boundary": "本例中的30、42、5、2、60和54均为虚构教学数字，不是现实工程报价。全生命周期管理不等于永远选择初建更贵或年度维护支出更低的方案，也不意味着维护越早越多越好。真实决策需要结合资产状态、风险、服务需求、不确定性、资金约束、残值和适当的贴现处理。本故事不提供现实基础设施设计、维护周期、故障概率或采购结论。",
-        "reflection": "如果两套方案只需服务三年，而不是六年，你会重新核对哪些费用和期末价值？原来的60与54为什么不能直接沿用？"
+        "boundary": "游戏把各年的筹码等价相加，两条步道也假设提供相同服务、比较期末无剩余价值。真实比较要看费用发生时间、资产剩余价值、服务差异与未来费用的不确定性。",
+        "reflection": "一间社区展室要用同一种指路牌四年。一个方案要先花 24，每年维护 6。另一个先花 34，每年维护 2。假设牌子的作用相同，四年末都无剩余价值，把筹码按同样价值算。哪个总支出低？如果开局只有 30，你还要问什么？"
       },
       "referencesZh": [
         {
@@ -1841,47 +1770,42 @@
           "use": "支持把初始建设、维护、保存、修复和重建等放进全寿命规划，并考虑不确定性、故障和技术过时；该来源属于ITS语境，本篇不把其中任何特定资产寿命外推到全部基础设施。"
         }
       ],
-      "title": "Six More Columns in the Budget",
-      "summary": "Lin Che must submit a walkway upgrade plan today. The dearer option would squeeze this year’s lighting budget, but the maintenance manager asks her to look at another table.",
+      "title": "Six More Columns",
+      "summary": "The girl has forty-two tokens, just enough for the path and the lamp. The back of the path card carries six more years of costs.",
       "storyParagraphs": [
-        "The public walkway beside the community centre is due for an upgrade, and Lin Che has to submit a plan to the budget meeting that day. Option A requires 30 accounting units this year, while option B requires 42. If they choose B, the extra 12 units will have to come out of another entrance-lighting upgrade scheduled for this year. She has already placed A in the recommendation column because the immediate budget gap is real.",
-        "When the maintenance manager comes to see her, he does not ask her to cross out A. He asks only one question: “Who is going to look after this walkway over the next six years?” He places two maintenance schedules on the table: A requires 5 accounting units of maintenance expenditure each year, while B requires 2 each year. Lin Che had originally left only one column for construction cost; now she has to extend the table to the right.",
-        "She writes in the six years one by one. Six consecutive 5s appear after A, and six 2s after B. The two prominent opening figures, 30 and 42, have not disappeared. But beside A's 12-unit advantage this year, the expenditure that will recur in later years appears for the first time. Lin Che moves her hand away from the “submit” button and reopens the budget notes for this year and the following years.",
-        "That does not suddenly make the choice easy. B would delay this year's entrance-lighting upgrade, while A would leave more of the specified maintenance expenditure for later years. Lin Che does not circle either side as the winner. Instead, she puts both options into the meeting papers under the same six-year service task and lists the lighting project that would have to give way this year separately beside them.",
-        "Before the budget meeting begins, she places the new table at every seat. The first page still shows 30 and 42, followed by six more columns. The person responsible for this year’s budget points first to the 12 units; the maintenance manager points to the later years. Lin Che opens the lighting project notes beside them. When both have finished reading, she lays the walkway maintenance schedules between them."
+        "“Can we put the light right over the gate?” A girl in a school jumper pointed at the model town. Nia was running a planning game at the campus open day. She passed the girl the tiny lamp and counted forty-two tokens into her hand from the opening budget. The lamp would cost twelve. Replacing the path to the park could cost thirty. She had just enough to do both.",
+        "Nia's partner laid the other path card beside the first. Its starting price took all forty-two tokens. The girl reached for the first card again. Then she unfolded it and saw six years of maintenance on the back. Both cards kept the same path open for the same six years. With the path that cost thirty to put in, the town would spend five tokens on upkeep each year. With the other, it would spend two. Those bills came at the end of each year.",
+        "They pencilled in six fives for the first path and six twos for the second. Nia added the costs. The thirty-token path came to sixty, and the forty-two-token path came to fifty-four. The girl moved her pile towards the lower total. All her opening tokens went into that path. The lamp was still in her hand.",
+        "“Where do I put this now?” Nia set down a spare card. They could add the lamp to this year's plan with the thirty-token path, or put it up for discussion next year. The girl stood it beside the two paths so the other players could see what they were deciding on."
       ],
-      "overall": "This article uses a six-year public-walkway service comparison to introduce one aspect of infrastructure life-cycle management: a decision should not stop at the initial construction price but should also consider subsequent responsibilities such as operation, maintenance, and renewal over the same service scope and time period. A life-cycle perspective aims to sustain service rather than simply identify the cheapest opening price or the lowest maintenance expenditure.",
+      "overall": "The girl has forty-two tokens, just enough for the path and the lamp. The back of the path card carries six more years of costs.",
       "conceptName": "Infrastructure life-cycle management",
       "explanationParagraphs": [
-        "To place the figures on a common basis, this teaching example explicitly assumes that A and B provide the same six-year service, both have zero residual value at the end of year six, all costs are expressed on the same real-price basis, the discount rate is assumed to be 0, and other service differences are excluded. Under those conditions, A's six-year expenditure is 30+5×6=60 accounting units, while B's is 42+2×6=54. In this example, B therefore costs 12 units more initially but 6 units less over the six years under the stated assumptions.",
-        "This result is only an entry point for decision-making. It does not mean that more expensive initial installation is generally cheaper over the life cycle, nor that lower, earlier, or greater maintenance expenditure is always better. Real infrastructure management also has to consider asset condition, service level, risk, uncertainty, timing of funds, long-term demand, residual value, and appropriate treatment of the time value of money. Unverified future costs also cannot simply be added to current expenditure without a sound common basis. The totals of 60 and 54 cover only the specified walkway expenditure. They do not price the benefits or other consequences of postponing the lighting upgrade and cannot rank the two projects as a whole."
+        "Infrastructure life-cycle management follows a facility from the need for it through construction, use, maintenance, renewal or eventual retirement. To compare costs, start with the same service over the same period and list the costs in the years they fall. In this game both paths serve for six years. Tokens have the same value throughout, and the paths have no value left at the end of the comparison. Path A costs 30 + 6 × 5 = 60 tokens. Path B costs 42 + 6 × 2 = 54.",
+        "Path B calls for twelve extra tokens up front and costs six fewer tokens over six years. The opening budget of 42 is a separate constraint. Path A leaves twelve tokens for the lamp this year. Any benefit from having the lamp sooner has to be considered separately."
       ],
       "module": {
-        "intro": "First fix the same service task and time period, then compare initial construction and later maintenance expenditure on the same basis while keeping current funding constraints visible.",
-        "diagramTitle": "Why Is A's 12-Unit Saving This Year Still Not Enough to Answer Which Six-Year Option Costs Less?",
+        "intro": "Put the cost of opening the path on the table with the costs of keeping it usable.",
+        "diagramTitle": "What the path costs now and over six years",
         "diagramSteps": [
-          "Compare A and B over the same six-year public-walkway service scope",
-          "Record initial expenditure: A is 30 accounting units and B is 42",
-          "Record six years of maintenance expenditure: A is 5 units per year and B is 2",
-          "Under the teaching assumptions of zero residual value, the same real-price basis, and a 0 discount rate, calculate A as 60 and B as 54",
-          "Bring the six-year comparison into the decision together with the fact that B uses an extra 12 units this year and delays the lighting upgrade"
+          "Set the same service period",
+          "Check the opening cost",
+          "Record upkeep in each of the six years",
+          "Add the path costs and consider the lamp"
         ],
         "diagramStepNotes": [
-          "If the service scope or comparison period differs, comparing totals no longer has a common basis.",
-          "42 is 12 units more than 30, and that current funding difference does not disappear simply because a life-cycle perspective is used.",
-          "The comparison here concerns annual maintenance expenditure amounts, not maintenance frequency, and it does not infer which option experiences fewer failures.",
-          "The totals of 60 and 54 hold only under the explicitly stated six-year, zero-residual-value, same-real-price, 0-discount-rate assumptions with other differences excluded.",
-          "Life-cycle management has to consider both long-term service responsibilities and the timing of funds rather than allowing a long-term total automatically to override this year's budget constraint."
+          "Both options keep the same path open for six years.",
+          "A costs 30 tokens up front, and B costs 42. The opening budget holds 42 tokens.",
+          "A needs 5 at the end of each year, and B needs 2.",
+          "The game adds up to 60 for A and 54 for B. Spending the full opening budget leaves the twelve-token lamp for later discussion."
         ],
         "mapping": [
-          "A initial cost 30 → the lower current construction expenditure.",
-          "B initial cost 42 → construction expenditure that uses 12 more units this year and squeezes another project.",
-          "A maintenance 5 per year and B maintenance 2 per year → the specified continuing maintenance expenditure over the six-year service period.",
-          "A total 60 and B total 54 → the six-year expenditure comparison under the unified teaching assumptions.",
-          "Delayed entrance-lighting upgrade → the concrete current-budget trade-off created by the long-term option choice."
+          "Opening tokens → Initial investment within this year’s available budget.",
+          "Tokens paid each year → Maintenance costs during use.",
+          "The lamp card → Another claim on the same opening budget."
         ],
-        "boundary": "The figures 30, 42, 5, 2, 60, and 54 in this example are fictional teaching values, not real engineering quotations. Infrastructure life-cycle management does not mean always choosing the option with the higher initial cost or the lower annual maintenance expenditure, and it does not mean that maintenance is always better when it happens earlier or more often. Real decisions need to consider asset condition, risk, service demand, uncertainty, funding constraints, residual value, and appropriate discounting. This story provides no real infrastructure design, maintenance interval, failure probability, or procurement conclusion.",
-        "reflection": "If the options need to provide only three years of service instead of six, which costs and end-of-period values would you check again? Why can you not simply reuse the totals of 60 and 54?"
+        "boundary": "The game treats tokens as equivalent across years, compares the same service and assumes no remaining value at the end. In practice, the timing of costs, remaining asset value, differences in service and uncertain future costs can affect the decision.",
+        "reflection": "A community exhibit needs equivalent signs for four years. One option costs 24 up front and 6 per year to maintain. The other costs 34 up front and 2 per year to maintain. Treat the tokens as equal across years and the signs as having no value left at the end. Which costs less overall? What else matters if the opening budget has only 30?"
       },
       "references": [
         {
