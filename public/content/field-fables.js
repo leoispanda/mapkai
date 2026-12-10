@@ -15092,47 +15092,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Physics",
     "fieldTitleZh": "物理学",
     "mode": "mechanism-explainer",
-    "titleZh": "电池少了12焦耳，为什么只抬高了8焦耳",
-    "summaryZh": "虚拟升降模型里，电池化学账户下降12 J，负载—地球重力势能只增加8 J。沈禾通过扩大与缩小系统边界发现：完整系统还给定了电机/其他部件内能增加4 J，而电池自身的非化学内能在模型中设为不变。",
+    "titleZh": "月亮怎么变重了",
+    "summaryZh": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。",
     "storyParagraphsZh": [
-      "沈禾在检查一个虚拟小升降装置。提升前后负载都静止，电池化学账户从60 J降到48 J，负载—地球重力势能增加8 J。界面最初只显示这两项，于是她第一眼看到的是“少了12，只抬高8，另外4去哪了”。",
-      "她点开完整系统边界。教学系统定义为电池、电机、负载、地球和其他装置部件，并设定这段时间不与外界交换物质、热、功或辐射；两个端点K都为0。这里把地球纳入的是负载—地球重力势能关系，不是把地球当实体装进装置。",
-      "完整账户写成E_total = E_battery_chemical + U_battery_other + U_gravity + K + U_device_other。模型进一步给定：电池除化学账户外的其他内能在这段时间变化为0；电机和其他装置部件的内能合计增加4 J。其他内能和重力势能选起点为零参考值，并非部件绝对内能为零。起点相对账户为60+0+0+0+0=60 J，终点48+0+8+0+4=60 J。",
-      "沈禾把变化量逐项写开：电池化学能−12 J，电池其他内能0，重力势能+8 J，动能0，电机/其他部件内能+4 J，合计0。这里+4 J是模型预先给定项，不是把未闭合差额猜成“发热”；热Q若存在，应表示跨边界传递，而不是系统里再存一份“热账户”。",
-      "接着她把边界缩到只圈电池。此时电池化学账户仍是60→48 J，而模型又规定电池其他内能变化为0，所以这个电池子系统的总储存能变化就是−12 J；界面相应显示该时段12 J能量净传出电池边界，进入外部装置。若没有“电池其他内能不变”这条给定，就不能只凭化学账户下降推出电池总储存能也恰好下降12 J。",
-      "最后沈禾把两个窗口并排：完整系统显示总相对账户60 J→60 J，电池子系统显示ΔE=−12 J和同期净传出12 J。她在结果栏选择“有用提升比例”，填入8/12=2/3≈66.7%；随后依次点回完整系统和电池窗口，核对60→60与−12 J分别对应哪条边界。屏幕保留了比例与两本账各自的标签。"
+      "“月亮卡住了吗？”弟弟从幕布下面探头。夏宁停下手摇柄，纸月亮刚好升到后台那道红线。下午同一个月亮，她一只手就能摇上去。现在手腕发酸，离晚上开场只剩一轮排练。弟弟已经把照月亮的灯架搬来了。",
+      "她把月亮降到原来的木箱上，请弟弟照刚才的节奏再从木箱摇到红线。她蹲在下面，一听见绳子在转角发出细细的嘶声，就用手电照了过去。小片毡布是下午试演后才塞进去的，为的是免得绳子直接擦木边。现在绳子被它挤得紧紧的。",
+      "弟弟摇到红线，夏宁等绳子停稳才去摸。就在绳子擦过的地方，毡布温温的，别处的摸起来凉些。弟弟说：“刚才得使好大劲，月亮也没升高一点。”夏宁把毡布移到旁边，给绳子留出空隙。再试一遍，还是那个月亮，从木箱起，到红线停，弟弟用一只手就摇完了。",
+      "弟弟收起手电，摸了摸刚才那片温过的毡布。他这边多花出去的力气，没有让月亮比平时升得更高。他沿着绳子的弯处看去。多给出去的那些能量，有一部分让绳子和毡布暖了起来。",
+      "晚上灯灭到第二幕，夏宁在最后一圈放慢了一点。纸月亮的边沿刚过红线，弟弟的灯就亮了。"
     ],
-    "overallZh": "能量守恒要求明确系统边界、时间窗口和互不重叠的储存账户。完整且与外界无能量或物质交换的教学系统中，总储存能变化为0；子系统则可因跨边界传递而增减。热和功是传递量。化学能属于内能；单列化学账户后，其他内能账户必须排除这部分。",
+    "overallZh": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。",
     "conceptNameZh": "能量守恒",
     "explanationParagraphsZh": [
-      "模型明确给定电池其他内能Δ=0、电机/其他部件内能+4 J，所以完整账为60→48+0+8+0+4=60 J；+4 J不是由差额猜成热。",
-      "只圈电池时，总储存能变化可写成−12 J，是因为模型另给电池非化学内能不变。8/12≈66.7%只是有用提升比例，不是总能量剩余比例。"
+      "月亮和地球组成的系统，重力势能的增加只取决于月亮的质量和升高的距离。两次提升相同，绳子却与毡布摩擦得更多时，手柄需要更多做功。部分能量增加了绳子和毡布的内能，随后也会以热传给周围。把操作者、装置、地球和周围一起计入，总能量守恒。摸到一处升温能追查一条能量去路，还量不出全部能量的分配。"
     ],
     "moduleZh": {
-      "intro": "从4 J表面缺口出发，先补齐完整系统储存账户，再缩到电池子系统检查跨边界传递。",
-      "diagramTitle": "同一次提升，完整系统与电池子系统为什么出现不同ΔE",
+      "intro": "追查同样的提升为什么需要不同的输入。",
+      "diagramTitle": "纸月亮和发温的毡布",
       "diagramSteps": [
-        "观察电池化学−12 J与重力势能+8 J形成的表面缺口",
-        "扩大边界并写出不重叠的完整储存账户",
-        "写入给定变化：ΔU_battery_other=0、ΔU_device_other=+4 J",
-        "缩小到电池并用给定条件确定ΔE_battery=−12 J",
-        "把净传出12 J、有用提升8 J和66.7%比例分开"
+        "固定提升条件",
+        "找到多余阻力",
+        "查找另一条能量去路",
+        "改变接触再试",
+        "扩大能量账的范围"
       ],
       "diagramStepNotes": [
-        "提升前后K=0，最初只看两项时留下4 J未解释。",
-        "完整系统含电池、电机、负载、地球及其他部件，外界热/功/辐射/物质交换均设0。",
-        "0指电池其他内能的变化，不是其储存值；装置其他内能变化为+4 J。终点48+0+8+0+4=60 J，化学能不重复计入其他内能。",
-        "电池其他内能Δ=0是模型给定，因此电池子系统总储存能下降12 J。",
-        "同一时段净传出电池12 J；其中8 J进入重力势能，4 J进入装置其他内能；8/12≈66.7%是定义的有用提升比例。"
+        "同一个月亮，都从木箱升到红线。",
+        "拉绳被新塞的毡布挤住，经过转角时发出细响。",
+        "贴绳子的位置发温，绳和毡布的内能增加。",
+        "移开毡布后，弟弟单手也能把月亮摇到原高。",
+        "提升、部件升温和后来传到环境的能量都可入账。"
       ],
       "mapping": [
-        "最初的4 J缺口 → 未显示完整账户造成的疑问。",
-        "完整系统边界 → 决定哪些储存账户属于同一总账。",
-        "电池其他内能Δ=0与装置内能+4 J → 使电池子系统和完整系统两本账都闭合的给定条件。",
-        "并排两个窗口 → 系统边界改变后ΔE与跨边界传递的不同表述。"
+        "同一质量和高度差 → 两次重力势能增量相同。",
+        "额外的摩擦和局部升温 → 一部分输入转化为部件内能。"
       ],
-      "boundary": "模型使用相同时间窗口和J单位，完整系统明确与外界无热、功、辐射和物质交换。化学能与其他内能账户不得重复。热Q和功W是跨边界传递，不是储存在物体里的形式。真实账面不闭合时不能把差额强行命名为热；守恒也不保证高效率或有用能量不下降。",
-      "reflection": "为什么只有在模型明确给出“电池其他内能不变”后，才可以从化学账户60→48进一步说电池子系统总储存能下降12 J？"
+      "boundary": "若只圈住月亮，能量能通过拉绳从外部传入。若要定量归因，还需量输入和热量的去向，单凭发温不能结清整本能量账。",
+      "reflection": "两个搅拌器转了同样多圈，其中一个发热更多。看见相同的转数，能判断这两次用了相同的能量吗？还要测什么？"
     },
     "referencesZh": [
       {
@@ -15148,47 +15144,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持热与功作为跨边界能量传递，以及内能变化与能量传递之间的关系；不把热量Q写成系统储存的一种能量。"
       }
     ],
-    "title": "The Battery Loses 12 Joules—So Why Does the Load Gain Only 8?",
-    "summary": "In a virtual lifting model, the battery’s chemical-energy account falls by 12 J while the load–Earth gravitational potential energy rises by only 8 J. By expanding and shrinking the system boundary, Shen He finds that the full model also assigns a 4 J increase to the motor/other components’ internal energy, while the battery’s own nonchemical internal energy is defined as unchanged.",
+    "title": "Has the Moon Got Heavier?",
+    "summary": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt.",
     "storyParagraphs": [
-      "Shen He is checking a virtual lifting device. The load is at rest both before and after the lift. The battery’s chemical-energy account falls from 60 J to 48 J, while the load–Earth gravitational potential energy increases by 8 J. At first, the interface shows only those two entries, so her immediate question is, “Twelve are gone, only eight raised the load—where did the other four go?”",
-      "She opens the full-system boundary. The teaching system is defined to include the battery, motor, load, Earth, and other device components, and during this interval it exchanges no matter, heat, work, or radiation with the surroundings. K is 0 at both endpoints. Earth is included because gravitational potential energy belongs to the load–Earth relationship, not because Earth is physically placed inside the device.",
-      "The complete account is E_total = E_battery_chemical + U_battery_other + U_gravity + K + U_device_other. The model further specifies that the battery’s internal energy other than the separately listed chemical account changes by 0 during the interval, while the motor and other device components gain 4 J of internal energy in total. Other internal energy and gravitational potential energy use their initial values as zero references; this does not mean the components have zero absolute internal energy. Relative accounts are 60+0+0+0+0=60 J initially and 48+0+8+0+4=60 J finally.",
-      "Shen He then writes the changes term by term: battery chemical energy −12 J, battery other internal energy 0, gravitational potential energy +8 J, kinetic energy 0, and motor/other-device internal energy +4 J, totaling 0. The +4 J is given by the model in advance; it is not an unclosed difference relabeled as “heat.” If heat Q existed, it would represent energy transferred across a boundary, not another stored “heat account.”",
-      "Next she shrinks the boundary to the battery alone. Its chemical account is still 60→48 J, and the model also states that the battery’s other internal-energy change is 0, so the battery subsystem’s total stored-energy change is −12 J. The interface therefore shows a net outward transfer of 12 J across the battery boundary into the external device during that interval. Without the given condition that the battery’s other internal energy is unchanged, the chemical-account drop alone would not establish an exactly 12 J drop in total stored battery energy.",
-      "Finally, Shen He puts the two windows side by side: the full system shows total relative accounts 60 J→60 J, while the battery subsystem shows ΔE=−12 J and a net outward transfer of 12 J during the same interval. She selects “useful-lift fraction” in the results field and enters 8/12=2/3≈66.7%. Then she clicks back through the full-system and battery windows, checking which boundary gives 60→60 and which gives −12 J. The screen retains separate labels for the fraction and both accounts."
+      "“Is the moon stuck?” her brother asked, poking his head under the curtain. Nina stopped turning the handle. The paper moon had just reached the red mark backstage. She’d raised the same moon one-handed that afternoon. Now her wrist ached, with one run-through left before the show. Her brother had already brought over the light that would shine on it.",
+      "She lowered the moon onto its crate and asked him to crank it back to the mark at the same pace she had. From below she heard a faint hiss where the cord turned a corner and shone her torch there. Someone had wedged in a felt pad after the afternoon rehearsal to keep the cord from rubbing directly against the wooden edge. Now the pad was pressing hard against the cord.",
+      "Once her brother reached the red mark and the cord stopped, Nina touched the felt. It was warm just where the cord passed over it and cooler everywhere else. “I had to push much harder,” he said. “It didn’t go any higher.” Nina moved the felt aside to give the cord room. They tried again with the same moon, starting on the crate and stopping at the red mark. He turned the handle with one hand.",
+      "Her brother put away the torch and touched the patch of felt that had warmed up. The extra effort hadn’t raised the moon any higher. Some of the energy from his hand had gone into warming the cord and felt where they rubbed.",
+      "When the stage went dark for the second scene that night, Nina slowed the last turn. Just as the edge of the paper moon passed the red mark, her brother’s light came on."
     ],
-    "overall": "Conservation of energy requires an explicit system boundary, time interval, and non-overlapping stored-energy accounts. In a complete teaching system with no exchange of energy or matter with the surroundings, the total stored-energy change is zero; a subsystem can gain or lose energy through boundary transfers. Heat and work are transfer quantities. Chemical energy is part of internal energy; when listed separately, it must be excluded from the other internal-energy accounts.",
+    "overall": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt.",
     "conceptName": "Conservation of energy",
     "explanationParagraphs": [
-      "The model explicitly gives battery-other internal-energy change Δ=0 and motor/other-component internal-energy change +4 J, so the full account is 60→48+0+8+0+4=60 J. The +4 J is not inferred from a residual and renamed as heat.",
-      "For the battery-only boundary, total stored-energy change can be written as −12 J only because the model separately states that nonchemical battery internal energy is unchanged. 8/12≈66.7% is only the defined useful-lift fraction, not the fraction of total energy remaining."
+      "The gain in gravitational potential energy of the moon and Earth depends on the moon’s mass and rise in height. Those stayed the same. With more friction between the cord and felt, the hand did more work, and some energy increased their internal energy before transferring as heat to the surroundings. Total energy is conserved when the operator, equipment, Earth and surroundings are all included. Feeling one warm patch identifies a possible destination for some of the energy, without measuring the entire energy balance."
     ],
     "module": {
-      "intro": "Start from the apparent 4 J gap, complete the full-system storage accounts, then shrink to the battery subsystem and inspect boundary transfer.",
-      "diagramTitle": "Why the Same Lift Gives Different ΔE for the Full System and the Battery Subsystem",
+      "intro": "Follow the extra input when two lifts produce the same rise in height.",
+      "diagramTitle": "The paper moon and the warm felt",
       "diagramSteps": [
-        "Observe the apparent gap between battery chemical −12 J and gravitational potential +8 J",
-        "Expand the boundary and write non-overlapping full-system storage accounts",
-        "Enter the given changes: ΔU_battery_other=0 and ΔU_device_other=+4 J",
-        "Shrink to the battery and use the given conditions to determine ΔE_battery=−12 J",
-        "Keep the net outward transfer of 12 J, the 8 J useful lift, and the 66.7% fraction separate"
+        "Keep the lift comparable",
+        "Find the extra resistance",
+        "Follow another energy transfer",
+        "Change the contact and repeat",
+        "Widen the energy balance"
       ],
       "diagramStepNotes": [
-        "K=0 before and after the lift; looking at only two entries initially leaves 4 J unexplained.",
-        "The full system includes battery, motor, load, Earth, and other components; external heat/work/radiation/matter exchange is set to 0.",
-        "The 0 is the change in battery-other internal energy, not its stored value; device-other internal energy changes by +4 J. The final account is 48+0+8+0+4=60 J, with chemical energy excluded from other internal-energy accounts.",
-        "Battery-other internal-energy change Δ=0 is a model-given condition, so total stored energy in the battery subsystem falls by 12 J.",
-        "The net outward transfer from the battery during the same interval is 12 J; 8 J enter gravitational potential energy and 4 J enter other device internal energy; 8/12≈66.7% is the defined useful-lift fraction."
+        "The same moon starts at the crate and stops at the red mark both times.",
+        "The new felt squeezes against the cord and the contact makes a faint hiss.",
+        "The spot next to the cord warms. The cord and felt gain internal energy.",
+        "With the felt moved aside, her brother reaches the same mark with one hand.",
+        "Track the rise, the warming of parts and the energy that later reaches the surroundings."
       ],
       "mapping": [
-        "Initial 4 J gap → the question created by an incomplete displayed account.",
-        "Full-system boundary → the choice that determines which storage accounts belong to one total.",
-        "Battery-other Δ=0 and device internal +4 J → the given conditions that close both the battery-subsystem and full-system accounts.",
-        "Two side-by-side windows → different descriptions of ΔE and boundary transfer after the system boundary changes."
+        "Same mass and rise → The same gain in gravitational potential energy.",
+        "More friction and local warming → Some input increases the internal energy of the parts."
       ],
-      "boundary": "The model uses the same time interval and joule units throughout, and the full system is explicitly isolated from external heat, work, radiation, and matter exchange. Chemical energy and other internal-energy accounts must not overlap. Heat Q and work W are transfers across boundaries, not forms stored in an object. A real unclosed energy account must not have its residual forced into the label “heat,” and energy conservation does not guarantee high efficiency or prevent useful energy from decreasing.",
-      "reflection": "Why can you infer that total stored energy in the battery subsystem falls by 12 J only after the model explicitly states that the battery’s other internal energy is unchanged?"
+      "boundary": "If the moon is the entire system you choose, energy can enter across the boundary through the pull of the cord. Quantifying every destination takes more than noticing that one part warms up.",
+      "reflection": "Two mixers make the same number of turns, and one warms up more. Can the turn count tell you whether the energy input was equal? What else would you measure?"
     },
     "references": [
       {
@@ -15220,10 +15212,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Shen He is checking a virtual lifting device. The load is at rest both before and after the lift. The battery’s chemical-energy account falls from 60 J to 48 J, while the load–Earth gravitational potential energy increases by 8 J. At first, the interface shows only those two entries, so her immediate question is, “Twelve are gone, only eight raised the load—where did the other four go?”\n\nShe opens the full-system boundary. The teaching system is defined to include the battery, motor, load, Earth, and other device components, and during this interval it exchanges no matter, heat, work, or radiation with the surroundings. K is 0 at both endpoints. Earth is included because gravitational potential energy belongs to the load–Earth relationship, not because Earth is physically placed inside the device.\n\nThe complete account is E_total = E_battery_chemical + U_battery_other + U_gravity + K + U_device_other. The model further specifies that the battery’s internal energy other than the separately listed chemical account changes by 0 during the interval, while the motor and other device components gain 4 J of internal energy in total. Other internal energy and gravitational potential energy use their initial values as zero references; this does not mean the components have zero absolute internal energy. Relative accounts are 60+0+0+0+0=60 J initially and 48+0+8+0+4=60 J finally.\n\nShen He then writes the changes term by term: battery chemical energy −12 J, battery other internal energy 0, gravitational potential energy +8 J, kinetic energy 0, and motor/other-device internal energy +4 J, totaling 0. The +4 J is given by the model in advance; it is not an unclosed difference relabeled as “heat.” If heat Q existed, it would represent energy transferred across a boundary, not another stored “heat account.”\n\nNext she shrinks the boundary to the battery alone. Its chemical account is still 60→48 J, and the model also states that the battery’s other internal-energy change is 0, so the battery subsystem’s total stored-energy change is −12 J. The interface therefore shows a net outward transfer of 12 J across the battery boundary into the external device during that interval. Without the given condition that the battery’s other internal energy is unchanged, the chemical-account drop alone would not establish an exactly 12 J drop in total stored battery energy.\n\nFinally, Shen He puts the two windows side by side: the full system shows total relative accounts 60 J→60 J, while the battery subsystem shows ΔE=−12 J and a net outward transfer of 12 J during the same interval. She selects “useful-lift fraction” in the results field and enters 8/12=2/3≈66.7%. Then she clicks back through the full-system and battery windows, checking which boundary gives 60→60 and which gives −12 J. The screen retains separate labels for the fraction and both accounts.",
-    "storyBodyZh": "沈禾在检查一个虚拟小升降装置。提升前后负载都静止，电池化学账户从60 J降到48 J，负载—地球重力势能增加8 J。界面最初只显示这两项，于是她第一眼看到的是“少了12，只抬高8，另外4去哪了”。\n\n她点开完整系统边界。教学系统定义为电池、电机、负载、地球和其他装置部件，并设定这段时间不与外界交换物质、热、功或辐射；两个端点K都为0。这里把地球纳入的是负载—地球重力势能关系，不是把地球当实体装进装置。\n\n完整账户写成E_total = E_battery_chemical + U_battery_other + U_gravity + K + U_device_other。模型进一步给定：电池除化学账户外的其他内能在这段时间变化为0；电机和其他装置部件的内能合计增加4 J。其他内能和重力势能选起点为零参考值，并非部件绝对内能为零。起点相对账户为60+0+0+0+0=60 J，终点48+0+8+0+4=60 J。\n\n沈禾把变化量逐项写开：电池化学能−12 J，电池其他内能0，重力势能+8 J，动能0，电机/其他部件内能+4 J，合计0。这里+4 J是模型预先给定项，不是把未闭合差额猜成“发热”；热Q若存在，应表示跨边界传递，而不是系统里再存一份“热账户”。\n\n接着她把边界缩到只圈电池。此时电池化学账户仍是60→48 J，而模型又规定电池其他内能变化为0，所以这个电池子系统的总储存能变化就是−12 J；界面相应显示该时段12 J能量净传出电池边界，进入外部装置。若没有“电池其他内能不变”这条给定，就不能只凭化学账户下降推出电池总储存能也恰好下降12 J。\n\n最后沈禾把两个窗口并排：完整系统显示总相对账户60 J→60 J，电池子系统显示ΔE=−12 J和同期净传出12 J。她在结果栏选择“有用提升比例”，填入8/12=2/3≈66.7%；随后依次点回完整系统和电池窗口，核对60→60与−12 J分别对应哪条边界。屏幕保留了比例与两本账各自的标签。",
-    "explanation": "The model explicitly gives battery-other internal-energy change Δ=0 and motor/other-component internal-energy change +4 J, so the full account is 60→48+0+8+0+4=60 J. The +4 J is not inferred from a residual and renamed as heat.\n\nFor the battery-only boundary, total stored-energy change can be written as −12 J only because the model separately states that nonchemical battery internal energy is unchanged. 8/12≈66.7% is only the defined useful-lift fraction, not the fraction of total energy remaining.",
-    "explanationZh": "模型明确给定电池其他内能Δ=0、电机/其他部件内能+4 J，所以完整账为60→48+0+8+0+4=60 J；+4 J不是由差额猜成热。\n\n只圈电池时，总储存能变化可写成−12 J，是因为模型另给电池非化学内能不变。8/12≈66.7%只是有用提升比例，不是总能量剩余比例。"
+    "storyBody": "“Is the moon stuck?” her brother asked, poking his head under the curtain. Nina stopped turning the handle. The paper moon had just reached the red mark backstage. She’d raised the same moon one-handed that afternoon. Now her wrist ached, with one run-through left before the show. Her brother had already brought over the light that would shine on it.\n\nShe lowered the moon onto its crate and asked him to crank it back to the mark at the same pace she had. From below she heard a faint hiss where the cord turned a corner and shone her torch there. Someone had wedged in a felt pad after the afternoon rehearsal to keep the cord from rubbing directly against the wooden edge. Now the pad was pressing hard against the cord.\n\nOnce her brother reached the red mark and the cord stopped, Nina touched the felt. It was warm just where the cord passed over it and cooler everywhere else. “I had to push much harder,” he said. “It didn’t go any higher.” Nina moved the felt aside to give the cord room. They tried again with the same moon, starting on the crate and stopping at the red mark. He turned the handle with one hand.\n\nHer brother put away the torch and touched the patch of felt that had warmed up. The extra effort hadn’t raised the moon any higher. Some of the energy from his hand had gone into warming the cord and felt where they rubbed.\n\nWhen the stage went dark for the second scene that night, Nina slowed the last turn. Just as the edge of the paper moon passed the red mark, her brother’s light came on.",
+    "storyBodyZh": "“月亮卡住了吗？”弟弟从幕布下面探头。夏宁停下手摇柄，纸月亮刚好升到后台那道红线。下午同一个月亮，她一只手就能摇上去。现在手腕发酸，离晚上开场只剩一轮排练。弟弟已经把照月亮的灯架搬来了。\n\n她把月亮降到原来的木箱上，请弟弟照刚才的节奏再从木箱摇到红线。她蹲在下面，一听见绳子在转角发出细细的嘶声，就用手电照了过去。小片毡布是下午试演后才塞进去的，为的是免得绳子直接擦木边。现在绳子被它挤得紧紧的。\n\n弟弟摇到红线，夏宁等绳子停稳才去摸。就在绳子擦过的地方，毡布温温的，别处的摸起来凉些。弟弟说：“刚才得使好大劲，月亮也没升高一点。”夏宁把毡布移到旁边，给绳子留出空隙。再试一遍，还是那个月亮，从木箱起，到红线停，弟弟用一只手就摇完了。\n\n弟弟收起手电，摸了摸刚才那片温过的毡布。他这边多花出去的力气，没有让月亮比平时升得更高。他沿着绳子的弯处看去。多给出去的那些能量，有一部分让绳子和毡布暖了起来。\n\n晚上灯灭到第二幕，夏宁在最后一圈放慢了一点。纸月亮的边沿刚过红线，弟弟的灯就亮了。",
+    "explanation": "The gain in gravitational potential energy of the moon and Earth depends on the moon’s mass and rise in height. Those stayed the same. With more friction between the cord and felt, the hand did more work, and some energy increased their internal energy before transferring as heat to the surroundings. Total energy is conserved when the operator, equipment, Earth and surroundings are all included. Feeling one warm patch identifies a possible destination for some of the energy, without measuring the entire energy balance.",
+    "explanationZh": "月亮和地球组成的系统，重力势能的增加只取决于月亮的质量和升高的距离。两次提升相同，绳子却与毡布摩擦得更多时，手柄需要更多做功。部分能量增加了绳子和毡布的内能，随后也会以热传给周围。把操作者、装置、地球和周围一起计入，总能量守恒。摸到一处升温能追查一条能量去路，还量不出全部能量的分配。"
   },
   {
     "id": "0533-entropy",
@@ -15233,47 +15225,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Physics",
     "fieldTitleZh": "物理学",
     "mode": "mechanism-explainer",
-    "titleZh": "余热管只画了一个方向",
-    "summaryZh": "面包房评估一段被动余热连接，分析把400 K与300 K两块巨大热体近似为理想热库，120 J相对其热容量很小。能量一出一入仍对称，但两端状态量变化相加为+0.10 J/K；反向若靠装置实现，必须扩大系统边界。",
+    "titleZh": "冰箱背后的热风",
+    "summaryZh": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。",
     "storyParagraphsZh": [
-      "面包房收工后，老周准备把烤炉附近的余热送到另一侧预热用的大型热体。他在管线草图上先画了两个方向，只写下“一端少120 J，另一端多120 J”，还没填两端温度。岑夏拿来温度记录，他请她确认这段不带机器的连接，在眼前的温度条件下究竟能按哪个箭头使用。",
-      "岑夏把这一步先理想化成两个很大的热库：一端约400 K，另一端约300 K；假设这120 J交换造成的温度变化足够小，这一步可忽略温变，并把这两个热库作为分析边界，暂不与外界交换热或功。规定Q流入某热库为正。",
-      "120 J从400 K端流向300 K端时，热端的状态量变化可按ΔS=Q/T写成−120/400=−0.30 J/K；冷端是+120/300=+0.40 J/K。能量账确实是一出一入，但两端这项状态量相加为+0.10 J/K。岑夏在总和下划线：孤立整体的这项状态量不能自发减少。老周把原来双向的被动箭头先擦掉了一边。",
-      "他接着核算纯粹反向的假设：若只让这两个孤立热库把120 J从300 K端送回400 K端，热端变为+0.30 J/K，冷端−0.40 J/K，两者合计−0.10 J/K。于是问题不在能量有没有守恒，而在这两个热库组成的孤立整体是否允许这样的自发方向。",
-      "老周把第二天可能需要反向搬热的要求另写在工单上。岑夏给它留出“外部装置+环境”的栏位，机器尚未选型，参数还空着。要从300 K端把热搬回400 K端，装置做功及它与环境的交换都得进入这份更大的总账；那张只算两热库的−0.10纸条被夹在旁边，标作“不能直接照用”。",
-      "在这组温度下，老周最后在余热管图上只保留400 K→300 K的被动箭头。工作台上，−0.30、+0.40和总和+0.10三张纸条压在图纸角落；反向那一栏仍空着，等设备确定后再填。"
+      "“下一首唱完就来喝，先别放冰。”合唱团的林姐把空杯放在叶岚的桌角。叶岚刚冲好一壶薄荷茶，茶还温着。她想了想，把不锈钢茶壶放进一盆凉水，让水贴到壶身一大半，茶一滴也不会洒出来。",
+      "弟弟怕茶凉得太快，把手背贴到盆沿。过了一会儿，茶壶比先前凉，盆里的水也没刚倒的时候凉了。叶岚捞起壶，给他一支厨房温度计。“水这边暖了一点，茶这边冷了一点。”弟弟看着盆问：“那盆里的这点热，还能自己回到茶里吗？”",
+      "她把壶放回盆里，两人从温过的水开始再等一会儿。盆里的水还是比茶凉。温度计在盆里往上走了一小格，在茶里往下走了一小格。弟弟把空杯往旁边挪了挪。他听见合唱的人已经在唱最后一遍副歌，茶却还没有凉透。",
+      "叶岚把小壶拿进后台的冰箱。弟弟跟进去，还没替她扶门，就听见冰箱嗡嗡响。机器背后有一股暖风，吹到他刚伸出去的胳膊上。叶岚把门关紧。“茶会再凉一点。机器用着电，把热往这间暖屋里送。”弟弟去拿托盘，绕开了暖风口。",
+      "林姐来拿杯子时，叶岚提起冰箱里的茶壶。她倒了半杯。林姐抿了一口，把副歌哼完的那一拍留在嘴边，然后才说：“这样正好。”"
     ],
-    "overallZh": "熵是热力学状态量。对孤立整体，自发过程的总熵不下降；判断热交换方向时必须把系统各部分的熵变化一起核算。能量守恒只约束能量收支，不能单独给出热流的自发方向。",
+    "overallZh": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。",
     "conceptNameZh": "熵",
     "explanationParagraphsZh": [
-      "熵是状态量；对孤立系统，自发过程总熵不减少。本例把两块巨大热体近似为定温热库，正向120 J交换给出−0.30与+0.40 J/K，总和+0.10。",
-      "对热库可用ΔS=Q/T求状态变化，可理解为沿可逆路径计算；这不是任意不可逆实际路径的通用Q/T公式。反向装置需把装置和环境一起核算。"
+      "热量从较热的茶自发流向较凉的水。两边交换同一份能量，冷的一边熵增加的幅度大于热的一边熵减少的幅度。若茶、水和容器合在一起可近似看作孤立整体，这个过程的总熵会增加。冰箱靠外部做功，把热带到比内部暖的房间。考察冰箱这种过程时，机器、用电和房间也要进入分析。"
     ],
     "moduleZh": {
-      "intro": "把能量账和状态量账分开，在明确两大热库近似与分析边界后判断被动热流方向。",
-      "diagramTitle": "120焦耳能量对称，为什么总状态量变化不对称",
+      "intro": "借茶壶看热的自发流向，再用冰箱验证反方向需要什么条件。",
+      "diagramTitle": "茶壶向水盆放热，冰箱向房间放热",
       "diagramSteps": [
-        "近似两大热库为400 K与300 K且忽略120 J造成的温变",
-        "规定Q流入热库为正并计算正向两端变化",
-        "得到−0.30、+0.40及总+0.10 J/K",
-        "反向只算两热库会得到总−0.10 J/K",
-        "需要反向时把外部装置和环境纳入更大系统"
+        "先辨两边温度",
+        "跟踪同一份热",
+        "比较冷热两边的熵变",
+        "再看相反方向",
+        "把冰箱和房间算进去"
       ],
       "diagramStepNotes": [
-        "此步骤不依赖主动恒温设备来维持两热库温度。",
-        "热端失热Q<0，冷端吸热Q>0。",
-        "能量守恒与总熵方向是两种不同约束。",
-        "反向的负总和只针对孤立两热库假设。",
-        "未给机器参数，因此不编造完整反向总熵。"
+        "温茶壶接触较凉的盆水。",
+        "一边降温，另一边升温。",
+        "对同一小份热量，绝对温度较低的一边熵变幅度较大。",
+        "若两边都不与外界交换能量，热不会从较凉的水自发回到较热的茶。",
+        "冰箱用电，把热从较冷内部送到较暖房间。"
       ],
       "mapping": [
-        "余热管双向箭头 → 需要判断的被动设计选择。",
-        "400 K/300 K两大热体 → 理想热库近似。",
-        "三张数值纸条 → 两端与整体的状态量账。",
-        "空白“装置+环境”栏 → 反向方案尚缺的系统边界数据。"
+        "温茶与盆水 → 热能够从较热一侧自发传向较冷一侧。",
+        "冰箱背后的暖风 → 得把做功和向环境放热一起考虑。"
       ],
-      "boundary": "120 J、400 K和300 K都是虚构分析参数。热库近似要求这一步的温度变化可忽略，且本步骤分析边界没有外部热功交换。实际有限物体会变温，实际不可逆过程也不能把Q/T当作沿真实路径的普遍公式。 若两端温度高低反转，被动热流方向也可反转；本例不是把普通管道当作只能单向导热的器件。",
-      "reflection": "当两端仍约为400 K和300 K时，为什么对称的120 J能量账不足以让两个被动热流方向都成立？"
+      "boundary": "只有温度近似不变时，才可直接用 ΔS = Q/T 估计这一边的熵变，其中 T 是开尔文温度。现实茶壶也和空气交换能量，几次读数不能量出整体熵变化。",
+      "reflection": "凉汤放进运转的冰箱会继续降温。一块更凉的瓷垫也能让它变凉。两种情况下，热分别去哪里？哪一种需要外部做功？"
     },
     "referencesZh": [
       {
@@ -15289,47 +15277,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持熵的统计解释与第二定律方向；不把日常整洁程度直接当作热力学熵。"
       }
     ],
-    "title": "The Waste-Heat Pipe Gets Only One Arrow",
-    "summary": "A bakery evaluates a passive waste-heat connection by approximating large bodies at 400 K and 300 K as ideal reservoirs, with 120 J small relative to their heat capacities. The energy outflow and inflow remain symmetric, but the two state changes sum to +0.10 J/K. If reverse transfer is accomplished with a device, the system boundary must be expanded.",
+    "title": "The Warm Air Behind the Fridge",
+    "summary": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again.",
     "storyParagraphs": [
-      "After the bakery closes, Lao Zhou plans to send residual heat near the oven to a large body used for preheating on the other side. He first draws two directions on the pipe sketch, noting only “one side loses 120 J, the other gains 120 J,” with neither temperature entered yet. Cen Xia brings the temperature record. He asks her to check which arrow this connection, with no machine in it, can follow under the current temperatures.",
-      "Cen Xia first idealizes this step as two very large thermal reservoirs: one near 400 K and the other near 300 K. The temperature changes caused by this 120 J exchange are assumed small enough to be neglected for this step. The two reservoirs are taken as the analysis boundary for this step, with no heat or work exchange with the outside. Q is defined as positive when it enters a reservoir.",
-      "When 120 J moves from the 400 K side to the 300 K side, the hot reservoir’s state change can be written as ΔS=Q/T=−120/400=−0.30 J/K, while the cold reservoir’s is +120/300=+0.40 J/K. The energy account is indeed one amount out and the same amount in, but these state changes sum to +0.10 J/K. Cen Xia underlines the sum: this state variable cannot spontaneously decrease for an isolated whole. Lao Zhou erases one direction from the original two-way passive arrow.",
-      "He then checks the purely reversed hypothetical case. If only these two isolated reservoirs were to move 120 J from the 300 K side back to the 400 K side, the hot reservoir would have +0.30 J/K, the cold reservoir −0.40 J/K, for a total of −0.10 J/K. The issue is therefore not whether energy is conserved, but whether that spontaneous direction is allowed for the isolated whole made of the two reservoirs.",
-      "Lao Zhou puts the possible need for reverse heat transfer the next day on a separate work order. Cen Xia leaves sections for “external device + environment”; no machine has been selected and its parameters remain blank. To move heat from the 300 K side back to the 400 K side, the device’s work and its exchanges with the environment must enter the larger account. The −0.10 slip for the two reservoirs alone is clipped beside it, marked “cannot be used directly.”",
-      "Lao Zhou ultimately keeps only the passive 400 K→300 K arrow for these temperatures on the waste-heat-pipe drawing. On the workbench, three slips marked −0.30, +0.40, and total +0.10 remain under the corner of the drawing. The reverse section is still blank, waiting until an actual device is chosen."
+      "“I’ll be back after the next song. No ice, please.” One of the singers left her empty cup at the corner of Ellen’s table. Ellen had just made a jug of mint tea. It was still warm. She set the stainless steel jug in a basin of cool water that reached halfway up its sides. None of the water would spill in.",
+      "Her brother thought the tea might cool too much and checked the basin with the back of his hand. A little later, the jug was cooler and the water in the basin was less cool than when Ellen poured it. She lifted the jug and gave him a kitchen thermometer. “The water’s warmed up a little, and the tea’s cooled a little.” He looked down at the basin. “Could the warmth go back to the tea by itself?”",
+      "She set the jug back in the basin and they waited a little longer, starting with water that had already warmed. It was still cooler than the tea. The thermometer climbed a notch in the basin and fell a notch in the tea. Her brother moved the empty cup aside. The choir had reached the last chorus, and the tea still felt lukewarm.",
+      "Ellen took the small jug to the backstage fridge. As her brother reached to hold the door, he heard the motor humming. Warm air from behind the fridge brushed his arm. Ellen closed the door. “The tea will cool a bit more. The fridge uses electricity to move heat out into this warmer room.” He went for a tray, keeping his arm out of the stream of warm air.",
+      "When the singer came for her cup, Ellen took out the jug and poured her half a cup. The singer took a sip, hummed the last beat of the chorus, then said, “That’s just right.”"
     ],
-    "overall": "Entropy is a thermodynamic state variable. For an isolated whole, total entropy does not decrease in a spontaneous process; judging heat-transfer direction therefore requires accounting for the entropy changes of all parts of the system. Energy conservation constrains only the energy balance and cannot by itself determine the spontaneous direction of heat flow.",
+    "overall": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again.",
     "conceptName": "Entropy",
     "explanationParagraphs": [
-      "Entropy is a state variable, and the total entropy of an isolated system does not decrease in a spontaneous process. Here, two large bodies are approximated as constant-temperature reservoirs: a 120 J forward transfer gives −0.30 and +0.40 J/K, totaling +0.10 J/K.",
-      "For a reservoir, ΔS=Q/T can be used to calculate the state change, equivalently via a reversible path; it is not a universal Q/T expression for the actual path of every irreversible process. A reverse-transfer device requires the device and environment to be included in the accounting."
+      "Heat flows spontaneously from the warmer tea to the cooler water. For the same energy transferred, the cooler side gains more entropy than the warmer side loses. When the tea, water and containers can be treated together as isolated, their total entropy rises. A refrigerator takes work from outside to move heat into a room warmer than its interior. The refrigerator, its energy input and the room all belong in the wider account."
     ],
     "module": {
-      "intro": "Separate the energy account from the state-variable account, then judge passive heat-flow direction only after stating the two-reservoir approximation and analysis boundary.",
-      "diagramTitle": "If 120 J Is Symmetric in Energy, Why Is the Total State Change Not Symmetric?",
+      "intro": "Follow the spontaneous transfer from the tea first, then ask what the fridge needs to move heat the other way.",
+      "diagramTitle": "Heat from the tea to the basin, and from the fridge to the room",
       "diagramSteps": [
-        "Approximate the large bodies as 400 K and 300 K reservoirs and neglect the temperature change caused by 120 J",
-        "Define Q into a reservoir as positive and calculate both forward changes",
-        "Obtain −0.30, +0.40, and total +0.10 J/K",
-        "Calculate that the reverse case for the two reservoirs alone would total −0.10 J/K",
-        "Include an external device and environment in a larger system when reverse transfer is required"
+        "Compare the temperatures",
+        "Follow the energy transferred",
+        "Compare the two entropy changes",
+        "Consider the reverse transfer",
+        "Include the fridge and room"
       ],
       "diagramStepNotes": [
-        "This step does not rely on active temperature-control equipment to maintain the two reservoir temperatures.",
-        "The hot reservoir loses heat, so Q<0; the cold reservoir gains heat, so Q>0.",
-        "Energy conservation and total-entropy direction are different constraints.",
-        "The negative reverse total applies only to the hypothesis of the two isolated reservoirs.",
-        "No machine parameters are given, so the complete reverse total entropy is not invented."
+        "The warm jug touches the cooler basin water.",
+        "One side cools as the other warms.",
+        "For the same small transfer, the side at lower absolute temperature has a larger change in entropy.",
+        "If the two sides are otherwise isolated, the heat cannot flow spontaneously back to the warmer tea.",
+        "The fridge uses electricity to move heat from its cooler interior to the warmer room."
       ],
       "mapping": [
-        "Two-way waste-heat-pipe arrow → the passive design choice being evaluated.",
-        "400 K/300 K large bodies → the ideal-reservoir approximation.",
-        "Three numerical slips → the local and combined state-variable accounts.",
-        "Blank “device + environment” section → missing system-boundary data for a reverse scheme."
+        "Warm tea and cooler water → Spontaneous heat transfer from warmer to cooler.",
+        "Warm air behind the fridge → Include the work input and heat released to the room."
       ],
-      "boundary": "The 120 J, 400 K, and 300 K values are fictional analysis parameters. The reservoir approximation requires negligible temperature changes during this step, and the analysis step assumes no external heat or work exchange. Real finite bodies change temperature, and Q/T is not a universal formula to apply along the actual path of every irreversible process. Reversing which side is hotter can reverse passive heat flow. This example does not treat an ordinary pipe as a device that conducts heat only one way.",
-      "reflection": "While the two sides remain near 400 K and 300 K, why is a symmetric 120 J energy account insufficient to allow both passive heat-flow directions?"
+      "boundary": "Use ΔS = Q/T for a side that stays at approximately the same absolute temperature T in kelvins. A real jug also exchanges energy with the room. A few temperature readings cannot quantify the overall entropy change.",
+      "reflection": "A bowl of soup cools further in a running fridge. A cooler ceramic tray can also cool it. Where does heat go in each case, and which one needs work from outside?"
     },
     "references": [
       {
@@ -15362,10 +15346,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "After the bakery closes, Lao Zhou plans to send residual heat near the oven to a large body used for preheating on the other side. He first draws two directions on the pipe sketch, noting only “one side loses 120 J, the other gains 120 J,” with neither temperature entered yet. Cen Xia brings the temperature record. He asks her to check which arrow this connection, with no machine in it, can follow under the current temperatures.\n\nCen Xia first idealizes this step as two very large thermal reservoirs: one near 400 K and the other near 300 K. The temperature changes caused by this 120 J exchange are assumed small enough to be neglected for this step. The two reservoirs are taken as the analysis boundary for this step, with no heat or work exchange with the outside. Q is defined as positive when it enters a reservoir.\n\nWhen 120 J moves from the 400 K side to the 300 K side, the hot reservoir’s state change can be written as ΔS=Q/T=−120/400=−0.30 J/K, while the cold reservoir’s is +120/300=+0.40 J/K. The energy account is indeed one amount out and the same amount in, but these state changes sum to +0.10 J/K. Cen Xia underlines the sum: this state variable cannot spontaneously decrease for an isolated whole. Lao Zhou erases one direction from the original two-way passive arrow.\n\nHe then checks the purely reversed hypothetical case. If only these two isolated reservoirs were to move 120 J from the 300 K side back to the 400 K side, the hot reservoir would have +0.30 J/K, the cold reservoir −0.40 J/K, for a total of −0.10 J/K. The issue is therefore not whether energy is conserved, but whether that spontaneous direction is allowed for the isolated whole made of the two reservoirs.\n\nLao Zhou puts the possible need for reverse heat transfer the next day on a separate work order. Cen Xia leaves sections for “external device + environment”; no machine has been selected and its parameters remain blank. To move heat from the 300 K side back to the 400 K side, the device’s work and its exchanges with the environment must enter the larger account. The −0.10 slip for the two reservoirs alone is clipped beside it, marked “cannot be used directly.”\n\nLao Zhou ultimately keeps only the passive 400 K→300 K arrow for these temperatures on the waste-heat-pipe drawing. On the workbench, three slips marked −0.30, +0.40, and total +0.10 remain under the corner of the drawing. The reverse section is still blank, waiting until an actual device is chosen.",
-    "storyBodyZh": "面包房收工后，老周准备把烤炉附近的余热送到另一侧预热用的大型热体。他在管线草图上先画了两个方向，只写下“一端少120 J，另一端多120 J”，还没填两端温度。岑夏拿来温度记录，他请她确认这段不带机器的连接，在眼前的温度条件下究竟能按哪个箭头使用。\n\n岑夏把这一步先理想化成两个很大的热库：一端约400 K，另一端约300 K；假设这120 J交换造成的温度变化足够小，这一步可忽略温变，并把这两个热库作为分析边界，暂不与外界交换热或功。规定Q流入某热库为正。\n\n120 J从400 K端流向300 K端时，热端的状态量变化可按ΔS=Q/T写成−120/400=−0.30 J/K；冷端是+120/300=+0.40 J/K。能量账确实是一出一入，但两端这项状态量相加为+0.10 J/K。岑夏在总和下划线：孤立整体的这项状态量不能自发减少。老周把原来双向的被动箭头先擦掉了一边。\n\n他接着核算纯粹反向的假设：若只让这两个孤立热库把120 J从300 K端送回400 K端，热端变为+0.30 J/K，冷端−0.40 J/K，两者合计−0.10 J/K。于是问题不在能量有没有守恒，而在这两个热库组成的孤立整体是否允许这样的自发方向。\n\n老周把第二天可能需要反向搬热的要求另写在工单上。岑夏给它留出“外部装置+环境”的栏位，机器尚未选型，参数还空着。要从300 K端把热搬回400 K端，装置做功及它与环境的交换都得进入这份更大的总账；那张只算两热库的−0.10纸条被夹在旁边，标作“不能直接照用”。\n\n在这组温度下，老周最后在余热管图上只保留400 K→300 K的被动箭头。工作台上，−0.30、+0.40和总和+0.10三张纸条压在图纸角落；反向那一栏仍空着，等设备确定后再填。",
-    "explanation": "Entropy is a state variable, and the total entropy of an isolated system does not decrease in a spontaneous process. Here, two large bodies are approximated as constant-temperature reservoirs: a 120 J forward transfer gives −0.30 and +0.40 J/K, totaling +0.10 J/K.\n\nFor a reservoir, ΔS=Q/T can be used to calculate the state change, equivalently via a reversible path; it is not a universal Q/T expression for the actual path of every irreversible process. A reverse-transfer device requires the device and environment to be included in the accounting.",
-    "explanationZh": "熵是状态量；对孤立系统，自发过程总熵不减少。本例把两块巨大热体近似为定温热库，正向120 J交换给出−0.30与+0.40 J/K，总和+0.10。\n\n对热库可用ΔS=Q/T求状态变化，可理解为沿可逆路径计算；这不是任意不可逆实际路径的通用Q/T公式。反向装置需把装置和环境一起核算。"
+    "storyBody": "“I’ll be back after the next song. No ice, please.” One of the singers left her empty cup at the corner of Ellen’s table. Ellen had just made a jug of mint tea. It was still warm. She set the stainless steel jug in a basin of cool water that reached halfway up its sides. None of the water would spill in.\n\nHer brother thought the tea might cool too much and checked the basin with the back of his hand. A little later, the jug was cooler and the water in the basin was less cool than when Ellen poured it. She lifted the jug and gave him a kitchen thermometer. “The water’s warmed up a little, and the tea’s cooled a little.” He looked down at the basin. “Could the warmth go back to the tea by itself?”\n\nShe set the jug back in the basin and they waited a little longer, starting with water that had already warmed. It was still cooler than the tea. The thermometer climbed a notch in the basin and fell a notch in the tea. Her brother moved the empty cup aside. The choir had reached the last chorus, and the tea still felt lukewarm.\n\nEllen took the small jug to the backstage fridge. As her brother reached to hold the door, he heard the motor humming. Warm air from behind the fridge brushed his arm. Ellen closed the door. “The tea will cool a bit more. The fridge uses electricity to move heat out into this warmer room.” He went for a tray, keeping his arm out of the stream of warm air.\n\nWhen the singer came for her cup, Ellen took out the jug and poured her half a cup. The singer took a sip, hummed the last beat of the chorus, then said, “That’s just right.”",
+    "storyBodyZh": "“下一首唱完就来喝，先别放冰。”合唱团的林姐把空杯放在叶岚的桌角。叶岚刚冲好一壶薄荷茶，茶还温着。她想了想，把不锈钢茶壶放进一盆凉水，让水贴到壶身一大半，茶一滴也不会洒出来。\n\n弟弟怕茶凉得太快，把手背贴到盆沿。过了一会儿，茶壶比先前凉，盆里的水也没刚倒的时候凉了。叶岚捞起壶，给他一支厨房温度计。“水这边暖了一点，茶这边冷了一点。”弟弟看着盆问：“那盆里的这点热，还能自己回到茶里吗？”\n\n她把壶放回盆里，两人从温过的水开始再等一会儿。盆里的水还是比茶凉。温度计在盆里往上走了一小格，在茶里往下走了一小格。弟弟把空杯往旁边挪了挪。他听见合唱的人已经在唱最后一遍副歌，茶却还没有凉透。\n\n叶岚把小壶拿进后台的冰箱。弟弟跟进去，还没替她扶门，就听见冰箱嗡嗡响。机器背后有一股暖风，吹到他刚伸出去的胳膊上。叶岚把门关紧。“茶会再凉一点。机器用着电，把热往这间暖屋里送。”弟弟去拿托盘，绕开了暖风口。\n\n林姐来拿杯子时，叶岚提起冰箱里的茶壶。她倒了半杯。林姐抿了一口，把副歌哼完的那一拍留在嘴边，然后才说：“这样正好。”",
+    "explanation": "Heat flows spontaneously from the warmer tea to the cooler water. For the same energy transferred, the cooler side gains more entropy than the warmer side loses. When the tea, water and containers can be treated together as isolated, their total entropy rises. A refrigerator takes work from outside to move heat into a room warmer than its interior. The refrigerator, its energy input and the room all belong in the wider account.",
+    "explanationZh": "热量从较热的茶自发流向较凉的水。两边交换同一份能量，冷的一边熵增加的幅度大于热的一边熵减少的幅度。若茶、水和容器合在一起可近似看作孤立整体，这个过程的总熵会增加。冰箱靠外部做功，把热带到比内部暖的房间。考察冰箱这种过程时，机器、用电和房间也要进入分析。"
   },
   {
     "id": "0533-field-concept",
@@ -15375,47 +15359,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Physics",
     "fieldTitleZh": "物理学",
     "mode": "mechanism-explainer",
-    "titleZh": "三颗测试小球让顾言先去查批次标签",
-    "summaryZh": "静电偏转装置在P点的参考记录是向右约200 N/C。顾言保持源设置和P位置不变，用三个已知小电荷得到独立测力记录；三次F/q都约为+200 N/C，因此她先查探针批次，而没有把力变化直接解释成P点背景量变化。",
+    "titleZh": "贴纸朝哪边",
+    "summaryZh": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？",
     "storyParagraphsZh": [
-      "包装线上的静电偏转装置换了三批测试小球后，同一标记点P的测力读数不再相同。维修员顾言手里有上次校准留下的参考记录：P点外部电场约为向右200 N/C。她没有先拆源电极，而是锁住当前源设置和P点位置，拿三颗已知电荷的小球逐一复测。",
-      "工单中的F专指小球受到的外部电力，规定右向为正、左向为负，1 μC=10⁻⁶ C。第一颗q=+1 μC，测得F=+0.0002 N；反算E=F/q=+200 N/C。第二颗q=+2 μC，F=+0.0004 N，算出的E仍是+200 N/C。力变大了，但与电荷一起成比例变化。",
-      "第三颗q=−1 μC时，测力方向翻到左侧，F=−0.0002 N。负力除以负电荷，E仍为+200 N/C，方向向右。顾言把三次E结果写在参考值旁边：它们都与P点原有的约200 N/C记录一致，至少没有出现“只因换探针就需要把P点箭头翻转”的迹象。",
-      "顾言把三颗小球的q添在力值旁，另开一列写F/q，三行都是+200 N/C，再把旧校准记录压在这一列旁边。工单里的力箭头有长有短、朝向不同，除以各自电荷后却落在同一个P点参考值上。她合上准备拆源的工具盒，先取出三批小球的标签；今天这一步，她还不用动那枚电极。",
-      "她还在工单上注明小试探电荷的近似条件：探针本身也会产生电场，但这里假定足够小，对源分布的扰动可忽略；F=qE里的E指源产生的外部场，不能把探针自己的场算成推动自身的同种自力。",
-      "午后，顾言把三颗小球分别装回标记盒，扳手仍留在工具车里。P点胶带旁保留一支向右约200 N/C的参考箭头，下面是三行+0.0002、+0.0004、−0.0002 N测力记录。她先去核对新换三批小球的标签与证书，再决定是否需要继续拆检源电极。"
+      "顾言按下演示键，屏幕上的蓝球旁立刻冒出一支向左的箭头。她握着才裁好的白色箭头贴纸。刚才她按黄色的小球，箭头还指右。五分钟后这台模拟器要给开放日的参观者用，她只剩一张贴纸标白圈的电场方向。",
+      "屏幕上，造成电场的几颗电荷固定在原来的位置。白圈里只放进一颗测试球，一次换一种。顾言把黄色的拖回来。它的电荷是正一微库仑，力表显示向右两格。另一颗标正二，还是向右，变成四格。蓝球标负一，力表变回两格，指向左。白圈和周围那几颗固定的电荷始终没挪过。",
+      "顾言拿起贴纸，想起背面还有同事帮她写的一行小字：“取这个位置上正电球受力的方向。”她终于把贴纸贴成向右。蓝球留在白圈里，屏幕上的力箭头仍然向左。两支箭头同时在，她把手从重置键旁拿开了。",
+      "第一位来的孩子把手指移到屏幕另一头的小白圈。“这里也朝右？”顾言把正一那颗让给她。小球放进新位置时，力表朝斜上方亮了两格。孩子瞧一眼右箭头的贴纸，说：“那张只管刚才那个圈。”"
     ],
-    "overallZh": "场概念是在空间和时间的每一点赋予某种物理量的描述；本篇用电场向量说明源在P点建立的外部场与试探电荷的受力响应应分开。固定源和位置时，F=qE会随q改变，而E可保持一致。",
+    "overallZh": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？",
     "conceptNameZh": "场概念",
     "explanationParagraphsZh": [
-      "场概念把物理量赋给空间/时间点；电场是向量，可用小正试探电荷单位电荷所受外力定义。本例三组F/q都约为向右200 N/C。",
-      "右为正、左为负，μC=10⁻⁶ C。探针须足够小以近似不扰动源；三次一致只支持P点当前静态排查，不能证明整套装置无其他故障。"
+      "电场描述某个位置上每单位正电荷会受到怎样的电力。白圈处的电场向右。两颗正电球受力向右，电荷加倍时力也加倍。负电球受力向左。以右为正，力读数除以测试电荷，三次得到同样的向右结果。换到另一个位置，电场的大小和方向需要重新判断。"
     ],
     "moduleZh": {
-      "intro": "从独立测力记录反算P点外部场，再与参考值比较，而不是用预设场生成力后自我验证。",
-      "diagramTitle": "三种q和三种F怎样都回到约+200 N/C",
+      "intro": "把一个位置的电场，与不同测试球受到的力分开看。",
+      "diagramTitle": "同一个白圈，两支相反的箭头",
       "diagramSteps": [
-        "固定源设置与P点，并读取历史参考场约+200 N/C",
-        "用+1 μC和+0.0002 N反算E",
-        "用+2 μC和+0.0004 N反算E",
-        "用−1 μC和−0.0002 N反算E",
-        "三次结果一致后先查探针批次而非立即拆源"
+        "固定电荷源和测试位置",
+        "用正电荷读方向",
+        "用两倍正电荷比较",
+        "换负电球核对",
+        "到另一个位置重新读"
       ],
       "diagramStepNotes": [
-        "符号约定右正左负，1 μC=10⁻⁶ C。",
-        "E=F/q=+200 N/C。",
-        "电荷翻倍时力也翻倍。",
-        "负探针受力反向，但F/q仍为正向外场。",
-        "结论只限固定P点当前静态排查。"
+        "周围的电荷和白圈的位置都没动。",
+        "正一微库仑的测试球受力向右两格。",
+        "正二仍向右，读数变成四格。",
+        "负一受力向左两格，把带符号的力读数除以带符号的电荷，得到同一个向右的场。",
+        "同一颗正电球在另一个白圈受力向斜上方，原贴纸仍只标原位。"
       ],
       "mapping": [
-        "P点胶带 → 固定空间位置。",
-        "历史参考箭头 → 独立于本次三次测力的比较基准。",
-        "三颗已知q小球 → 改变的探针属性。",
-        "扳手留在工具车 → 有限证据改变了排查顺序，而非宣布源绝对正常。"
+        "白色贴纸 → 某个位置上的电场方向。",
+        "跟着测试球变化的箭头 → 这颗球受到的外部电力。"
       ],
-      "boundary": "测力和参考值均为虚构静电记录，小球近似为点电荷，F为外部电力。F=qE描述电力；小探针条件使源分布的扰动可忽略，才能近似读取未受扰动的源场。探针若显著改变源，背景E也可能变化；本例不测传播速度，也不排除装置其他位置或其他类型故障。",
-      "reflection": "为什么三颗小球的力大小和方向不同，仍可能与同一个P点外部电场相容？"
+      "boundary": "用 E = F/q 推断外部电场时，测试电荷 q 不为零，而且小到基本不改变产生电场的电荷分布。力表的格数只是这台演示的相对量，贴纸也不预测球的运动轨迹。",
+      "reflection": "某位置上，正一测试电荷受力向上三格。同一场里换成负二的测试球，力指哪边、有几格？原地电场箭头怎么办？"
     },
     "referencesZh": [
       {
@@ -15431,47 +15410,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持场线作为电场的绘图表示而非物质线或粒子轨迹；静态图本身不测传播速度。"
       }
     ],
-    "title": "Three Test Spheres Send Gu Yan to Check the Batch Labels First",
-    "summary": "The reference record for point P in the electrostatic deflection device is about 200 N/C to the right. Gu Yan keeps the source setting and point P fixed and obtains independent force measurements using three small known charges. All three F/q values are about +200 N/C, so she checks probe batches first rather than interpreting the force changes directly as changes in the background quantity at P.",
+    "title": "Which Way Should the Sticker Point?",
+    "summary": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?",
     "storyParagraphs": [
-      "After three new batches of test spheres are introduced on the packaging line’s electrostatic deflection device, force readings at the same marked point P are no longer the same. Maintenance technician Gu Yan has a reference from the previous calibration: the external electric field at P was about 200 N/C to the right. Rather than dismantling the source electrode first, she locks the current source setting and the position of P and retests with three spheres of known charge.",
-      "F on the work order denotes the external electric force on a sphere, with rightward force positive and leftward force negative; 1 μC=10⁻⁶ C. For the first sphere, q=+1 μC and the measured force is F=+0.0002 N; calculating E=F/q gives +200 N/C. For the second sphere, q=+2 μC and F=+0.0004 N, again giving E=+200 N/C. The force is larger, but it increases in proportion with the charge.",
-      "For the third sphere, q=−1 μC and the measured force reverses to the left, F=−0.0002 N. A negative force divided by a negative charge still gives E=+200 N/C, directed to the right. Gu Yan writes all three E results beside the reference value: they agree with the earlier value of about 200 N/C at P, so there is at least no sign that merely changing the probe requires reversing the field arrow at P.",
-      "Gu Yan adds each sphere’s q beside its force reading and opens a column for F/q. All three rows say +200 N/C. She places the old calibration record beside that column. The force arrows have different lengths and directions, yet dividing by their respective charges returns the same reference value at P. She closes the tool case laid out for dismantling the source and picks up the three batch labels first. At this stage of today’s check, she does not yet need to move the electrode.",
-      "She also notes the small-test-charge approximation on the work order. The probe itself also produces an electric field, but here it is assumed small enough that its disturbance of the source distribution is negligible. In F=qE, E refers to the external field produced by the source; the probe’s own field is not counted as a same-type self-force pushing the probe itself.",
-      "In the afternoon, Gu Yan returns the three spheres to their labeled boxes, while the wrench stays on the tool cart. Beside the tape mark at P, the reference arrow remains pointed right at about 200 N/C. Under it are the three force records: +0.0002, +0.0004, and −0.0002 N. She goes first to verify the labels and certificates for the three new sphere batches, then decides whether the source electrode needs further disassembly."
+      "Ava tapped the demo button and an arrow pointing left appeared on the blue ball. She was holding the white arrow sticker she’d just cut out. When she’d tested the yellow ball, the arrow had pointed right. In five minutes the open day visitors would have this simulator to themselves. She had one sticker to mark the electric field at the white circle.",
+      "On the screen, the charges creating the field stayed in place. Only one test ball went into the white circle at a time. Ava dragged the yellow one back in. It carried a charge of plus one microcoulomb, and the force gauge showed two marks to the right. With plus two, the gauge still pointed right but showed four marks. The blue ball was minus one. The gauge was back to two marks, pointing left. Neither the circle nor the charges around it had moved.",
+      "Ava picked up the sticker. On the back her colleague had printed one short line: “Use the force direction for a positive charge here.” Ava stuck the arrow down pointing right. The blue ball was still in the circle and the force arrow on the screen still pointed left. She left both arrows where they were and took her finger off Reset.",
+      "The first visitor pointed to a smaller white circle across the screen. “Is it right over here too?” Ava gave her the plus-one ball. At the new spot the gauge lit up two marks pointing diagonally upward. The girl looked at the sticker. “That one only goes with the other circle.”"
     ],
-    "overall": "A field concept assigns a physical quantity to each point in space and time. This article uses the electric-field vector to separate the external field established by the source at P from the force response of a test charge. With source and position fixed, F=qE changes with q while E can remain consistent.",
+    "overall": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?",
     "conceptName": "Field concept",
     "explanationParagraphs": [
-      "A field concept assigns a physical quantity to points in space/time; the electric field is a vector and can be defined through the external force per unit small positive test charge. Here, all three F/q values are about 200 N/C to the right.",
-      "Right is positive and left is negative, with μC=10⁻⁶ C. The probe must be small enough to avoid appreciably disturbing the source. Agreement across the three readings supports only the current static check at P and does not prove that the whole device has no other fault."
+      "The electric field at a point gives the electric force per unit positive charge. At the first circle it points right. The positive balls feel a rightward force, and doubling the charge doubles the force. The negative ball feels a leftward force. With right taken as positive, dividing the signed force reading by the signed charge gives the same rightward field in all three trials. At a different spot, the field’s strength and direction need to be checked again."
     ],
     "module": {
-      "intro": "Infer the external field at P from independent force measurements and compare it with a reference, rather than generating forces from an assumed field and then using them to verify that same assumption.",
-      "diagramTitle": "How Three q Values and Three F Values All Return to About +200 N/C",
+      "intro": "Separate the field at a location from the forces on different test balls.",
+      "diagramTitle": "One circle, two opposite arrows",
       "diagramSteps": [
-        "Fix the source setting and point P, and read the historical reference field of about +200 N/C",
-        "Use +1 μC and +0.0002 N to infer E",
-        "Use +2 μC and +0.0004 N to infer E",
-        "Use −1 μC and −0.0002 N to infer E",
-        "After all three agree, check probe batches first rather than immediately dismantling the source"
+        "Keep sources and test location fixed",
+        "Read direction with a positive charge",
+        "Try twice the positive charge",
+        "Check with a negative charge",
+        "Test again at a different point"
       ],
       "diagramStepNotes": [
-        "Sign convention: right is positive and left is negative; 1 μC=10⁻⁶ C.",
-        "E=F/q=+200 N/C.",
-        "When charge doubles, force doubles.",
-        "A negative probe feels force in the opposite direction, but F/q still gives the same rightward external field.",
-        "The conclusion is limited to the current static check at fixed point P."
+        "The surrounding charges stay put, as does the white circle.",
+        "Plus one microcoulomb gives two marks of force to the right.",
+        "Plus two still points right and gives four marks.",
+        "Minus one gives two marks left. Dividing the signed force reading by the signed charge gives the same rightward field.",
+        "The same positive ball shows diagonally upward force at a different circle. The sticker still applies only at the first one."
       ],
       "mapping": [
-        "Tape mark at P → fixed spatial position.",
-        "Historical reference arrow → a comparison baseline independent of the current three force measurements.",
-        "Three spheres with known q → changing probe properties.",
-        "Wrench left on the tool cart → limited evidence changes the troubleshooting order rather than declaring the source absolutely normal."
+        "White sticker → The field direction at a particular point.",
+        "Arrow that changes with the ball → The external electric force on that ball."
       ],
-      "boundary": "The force and reference values are fictional electrostatic records. Spheres are approximated as point charges, and F is external electric force. F=qE describes electric force; the small-probe condition makes source disturbance negligible so the approximately unperturbed source field can be read. A probe that appreciably rearranges source charges may change the background E. This example neither measures propagation speed nor excludes faults elsewhere or of other kinds.",
-      "reflection": "Why can three spheres experience different force magnitudes and directions while still being consistent with the same external electric field at point P?"
+      "boundary": "When using E = F/q to infer the external field, the test charge q must be nonzero and small enough to leave the source distribution essentially unchanged. The gauge marks are relative units in this exhibit. The sticker does not predict the ball’s path.",
+      "reflection": "At one point, a plus-one test charge feels three marks of force upward. With the field unchanged, what force would a minus-two ball feel, and what happens to the field arrow at the point?"
     },
     "references": [
       {
@@ -15504,10 +15478,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "After three new batches of test spheres are introduced on the packaging line’s electrostatic deflection device, force readings at the same marked point P are no longer the same. Maintenance technician Gu Yan has a reference from the previous calibration: the external electric field at P was about 200 N/C to the right. Rather than dismantling the source electrode first, she locks the current source setting and the position of P and retests with three spheres of known charge.\n\nF on the work order denotes the external electric force on a sphere, with rightward force positive and leftward force negative; 1 μC=10⁻⁶ C. For the first sphere, q=+1 μC and the measured force is F=+0.0002 N; calculating E=F/q gives +200 N/C. For the second sphere, q=+2 μC and F=+0.0004 N, again giving E=+200 N/C. The force is larger, but it increases in proportion with the charge.\n\nFor the third sphere, q=−1 μC and the measured force reverses to the left, F=−0.0002 N. A negative force divided by a negative charge still gives E=+200 N/C, directed to the right. Gu Yan writes all three E results beside the reference value: they agree with the earlier value of about 200 N/C at P, so there is at least no sign that merely changing the probe requires reversing the field arrow at P.\n\nGu Yan adds each sphere’s q beside its force reading and opens a column for F/q. All three rows say +200 N/C. She places the old calibration record beside that column. The force arrows have different lengths and directions, yet dividing by their respective charges returns the same reference value at P. She closes the tool case laid out for dismantling the source and picks up the three batch labels first. At this stage of today’s check, she does not yet need to move the electrode.\n\nShe also notes the small-test-charge approximation on the work order. The probe itself also produces an electric field, but here it is assumed small enough that its disturbance of the source distribution is negligible. In F=qE, E refers to the external field produced by the source; the probe’s own field is not counted as a same-type self-force pushing the probe itself.\n\nIn the afternoon, Gu Yan returns the three spheres to their labeled boxes, while the wrench stays on the tool cart. Beside the tape mark at P, the reference arrow remains pointed right at about 200 N/C. Under it are the three force records: +0.0002, +0.0004, and −0.0002 N. She goes first to verify the labels and certificates for the three new sphere batches, then decides whether the source electrode needs further disassembly.",
-    "storyBodyZh": "包装线上的静电偏转装置换了三批测试小球后，同一标记点P的测力读数不再相同。维修员顾言手里有上次校准留下的参考记录：P点外部电场约为向右200 N/C。她没有先拆源电极，而是锁住当前源设置和P点位置，拿三颗已知电荷的小球逐一复测。\n\n工单中的F专指小球受到的外部电力，规定右向为正、左向为负，1 μC=10⁻⁶ C。第一颗q=+1 μC，测得F=+0.0002 N；反算E=F/q=+200 N/C。第二颗q=+2 μC，F=+0.0004 N，算出的E仍是+200 N/C。力变大了，但与电荷一起成比例变化。\n\n第三颗q=−1 μC时，测力方向翻到左侧，F=−0.0002 N。负力除以负电荷，E仍为+200 N/C，方向向右。顾言把三次E结果写在参考值旁边：它们都与P点原有的约200 N/C记录一致，至少没有出现“只因换探针就需要把P点箭头翻转”的迹象。\n\n顾言把三颗小球的q添在力值旁，另开一列写F/q，三行都是+200 N/C，再把旧校准记录压在这一列旁边。工单里的力箭头有长有短、朝向不同，除以各自电荷后却落在同一个P点参考值上。她合上准备拆源的工具盒，先取出三批小球的标签；今天这一步，她还不用动那枚电极。\n\n她还在工单上注明小试探电荷的近似条件：探针本身也会产生电场，但这里假定足够小，对源分布的扰动可忽略；F=qE里的E指源产生的外部场，不能把探针自己的场算成推动自身的同种自力。\n\n午后，顾言把三颗小球分别装回标记盒，扳手仍留在工具车里。P点胶带旁保留一支向右约200 N/C的参考箭头，下面是三行+0.0002、+0.0004、−0.0002 N测力记录。她先去核对新换三批小球的标签与证书，再决定是否需要继续拆检源电极。",
-    "explanation": "A field concept assigns a physical quantity to points in space/time; the electric field is a vector and can be defined through the external force per unit small positive test charge. Here, all three F/q values are about 200 N/C to the right.\n\nRight is positive and left is negative, with μC=10⁻⁶ C. The probe must be small enough to avoid appreciably disturbing the source. Agreement across the three readings supports only the current static check at P and does not prove that the whole device has no other fault.",
-    "explanationZh": "场概念把物理量赋给空间/时间点；电场是向量，可用小正试探电荷单位电荷所受外力定义。本例三组F/q都约为向右200 N/C。\n\n右为正、左为负，μC=10⁻⁶ C。探针须足够小以近似不扰动源；三次一致只支持P点当前静态排查，不能证明整套装置无其他故障。"
+    "storyBody": "Ava tapped the demo button and an arrow pointing left appeared on the blue ball. She was holding the white arrow sticker she’d just cut out. When she’d tested the yellow ball, the arrow had pointed right. In five minutes the open day visitors would have this simulator to themselves. She had one sticker to mark the electric field at the white circle.\n\nOn the screen, the charges creating the field stayed in place. Only one test ball went into the white circle at a time. Ava dragged the yellow one back in. It carried a charge of plus one microcoulomb, and the force gauge showed two marks to the right. With plus two, the gauge still pointed right but showed four marks. The blue ball was minus one. The gauge was back to two marks, pointing left. Neither the circle nor the charges around it had moved.\n\nAva picked up the sticker. On the back her colleague had printed one short line: “Use the force direction for a positive charge here.” Ava stuck the arrow down pointing right. The blue ball was still in the circle and the force arrow on the screen still pointed left. She left both arrows where they were and took her finger off Reset.\n\nThe first visitor pointed to a smaller white circle across the screen. “Is it right over here too?” Ava gave her the plus-one ball. At the new spot the gauge lit up two marks pointing diagonally upward. The girl looked at the sticker. “That one only goes with the other circle.”",
+    "storyBodyZh": "顾言按下演示键，屏幕上的蓝球旁立刻冒出一支向左的箭头。她握着才裁好的白色箭头贴纸。刚才她按黄色的小球，箭头还指右。五分钟后这台模拟器要给开放日的参观者用，她只剩一张贴纸标白圈的电场方向。\n\n屏幕上，造成电场的几颗电荷固定在原来的位置。白圈里只放进一颗测试球，一次换一种。顾言把黄色的拖回来。它的电荷是正一微库仑，力表显示向右两格。另一颗标正二，还是向右，变成四格。蓝球标负一，力表变回两格，指向左。白圈和周围那几颗固定的电荷始终没挪过。\n\n顾言拿起贴纸，想起背面还有同事帮她写的一行小字：“取这个位置上正电球受力的方向。”她终于把贴纸贴成向右。蓝球留在白圈里，屏幕上的力箭头仍然向左。两支箭头同时在，她把手从重置键旁拿开了。\n\n第一位来的孩子把手指移到屏幕另一头的小白圈。“这里也朝右？”顾言把正一那颗让给她。小球放进新位置时，力表朝斜上方亮了两格。孩子瞧一眼右箭头的贴纸，说：“那张只管刚才那个圈。”",
+    "explanation": "The electric field at a point gives the electric force per unit positive charge. At the first circle it points right. The positive balls feel a rightward force, and doubling the charge doubles the force. The negative ball feels a leftward force. With right taken as positive, dividing the signed force reading by the signed charge gives the same rightward field in all three trials. At a different spot, the field’s strength and direction need to be checked again.",
+    "explanationZh": "电场描述某个位置上每单位正电荷会受到怎样的电力。白圈处的电场向右。两颗正电球受力向右，电荷加倍时力也加倍。负电球受力向左。以右为正，力读数除以测试电荷，三次得到同样的向右结果。换到另一个位置，电场的大小和方向需要重新判断。"
   },
   {
     "id": "0541-invariance",
@@ -15517,47 +15491,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mathematics",
     "fieldTitleZh": "数学",
     "mode": "mechanism-explainer",
-    "titleZh": "按多少步也到不了(2,2)，三个按钮哪里限制了路线",
-    "summaryZh": "关卡从(1,2)出发，只允许左边+2、右边+2或交换两项。测试失败本身不是证明；乔宁改为对任意状态(x,y)逐一检查三种合法操作，得到能覆盖任意有限按钮序列的奇偶限制。",
+    "titleZh": "只留一颗红星",
+    "summaryZh": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。",
     "storyParagraphsZh": [
-      "乔宁在调一个双计数器关卡。状态是非负整数对(x,y)，初态(1,2)，按钮只有“左+2”“右+2”“交换”。她把(2,2)设成目标，因为看起来只差一点；测试员试过几条路线都到不了，但这还可能只是没搜够。",
-      "她不再记录某几次具体按键，而是从任意状态(x,y)写三条合法规则：(x,y)→(x+2,y)、(x,y)→(x,y+2)、(x,y)→(y,x)。前两种让总和x+y恰好增加2，交换让总和保持不变，因此三种情况都保持(x+y)的奇偶性。",
-      "初态(1,2)的总和是3，为奇数。第0步先满足这一性质；若某一步后的状态总和是奇数，那么下一次无论按哪一个合法按钮，奇偶仍保持。因此按归纳思路，任何有限长度的合法按钮序列到达的状态，总和都仍是奇数，而不是只在已经试过的路线中如此。",
-      "(2,2)的总和是4，为偶数，所以被直接排除。乔宁再看候选(0,1)：它的总和1同样是奇数，因此不被奇偶条件排除；但三个按钮中，两个加法只增总和，交换不改总和，总和从初态3永远不会降到1，所以它仍不可达。",
-      "她最后选了一个确实能到的目标(2,3)。这次不是因为它总和为5就宣布可达，而是实际找到路线：(1,2)先按左+2到(3,2)，再交换到(2,3)。相同奇偶只去掉一道障碍，真正的可达仍需额外条件或具体路线。乔宁把这条路线保存成关卡的自动测试。",
-      "关卡保存时，目标框已经从(2,2)换成(2,3)，三个按钮仍原样保留。记录旁边同时放着两个标签：“(2,2)：奇偶冲突”“(0,1)：奇偶相同但总和降不下去”。她重新运行自动测试，两步后目标框亮起，两个不可达示例仍留在说明区。"
+      "“开场只留一颗红星。”许曼的声音从观众席传过来。叶秋松开右手。六块星牌就在幕前，她刚又换了个顺序拉绳，红的还是有两颗。",
+      "每块星牌一面红一面白，两颗共用一根绳。拉一下，那一对就同时翻面。木工问要不要把一块拆开。梯子还在门边，观众已经坐满，叶秋得当着大家的面把梯子搬上台。",
+      "她把三对都翻回白面，仰头盯住最外头那一对。一拉，两颗一起红。再拉，两颗又一起白。她再看另外两根绳，各自管着一对，也都是这么装的。开场原本是零颗红星。无论怎么换着拉，每一下都只会多两颗或少两颗。",
+      "“那就两颗吧。”许曼拿起节目单，又指了指舞台左边。“能不能挨在一起？”叶秋顺着第一根绳看到幕边。它管的两颗分在两头。第二根管的也隔着几块牌。三对的两颗都没有挨在一起。",
+      "“左右各一颗，能做到。”她拉了第一根绳，把左右两边的星都翻成红色。许曼把节目单搁回膝盖，没有再叫木工。幕往上升，站在幕后的孩子刚好从两颗红星中间跑出来。"
     ],
-    "overallZh": "不变量方法先固定状态集和全部合法操作，再证明某个量或关系被每一步保持。由初态和逐步保持性可推广到任意有限合法序列；目标若取不同值即可排除可达，取相同值则只表示没有被这一条件排除。",
+    "overallZh": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。",
     "conceptNameZh": "不变量",
     "explanationParagraphsZh": [
-      "对任意(x,y)，三种规则使x+y分别变为x+y+2、x+y+2、x+y，因此I=(x+y) mod2每一步保持。初态I=1，所以(2,2)的I=0不可达。",
-      "(0,1)也有I=1却仍不可达，因为总和不能下降；而(2,3)有具体两步路线。相同I不是可达性的充分条件。"
+      "不变量是执行允许的动作时始终保留的性质。六颗星从全白开始，每次翻转都会让红星多两颗或少两颗，所以红星数一直是偶数。一颗红星不可能出现。两颗通过了奇偶这道检查，但如果每根绳负责的两颗都不相邻，光知道有两颗还不能保证它们挨在一起。"
     ],
     "moduleZh": {
-      "intro": "把三种按钮写成对任意(x,y)都成立的规则，再用初态与逐步保持性覆盖任意有限序列。",
-      "diagramTitle": "从任意一步保持奇偶到排除(2,2)",
+      "intro": "先看每一种允许的动作，找出它们都改变不了的性质。",
+      "diagramTitle": "每次拉绳会留下什么",
       "diagramSteps": [
-        "固定非负整数状态集和全部三个合法操作",
-        "对任意(x,y)证明三种操作都保持总和奇偶",
-        "用初态I=1和逐步保持性推广到任意有限序列",
-        "以(2,2)和(0,1)分别展示不同I与相同I的后果",
-        "用具体两步路线确认(2,3)确实可达"
+        "先看开场",
+        "核对每根绳",
+        "找出不变的性质",
+        "排除一颗红星",
+        "试出可达的安排"
       ],
       "diagramStepNotes": [
-        "按钮只有左+2、右+2、交换，没有−2、+1、重置或自由改值。",
-        "总和变化分别为+2、+2、0，所以I=(x+y) mod2均不变。",
-        "初态(1,2)在第0步有I=1；若某一步I=1，三条规则使下一步仍有I=1，所以每个有限步数都保持这一性质。",
-        "(2,2)因I=0被排除；(0,1)虽I=1，但受总和不减限制仍不可达。",
-        "(1,2)→(3,2)→(2,3)给出实际可达路线并被保存为自动测试。"
+        "星牌全白，红星数为零。",
+        "每根绳都只让自己那一对同时翻面。",
+        "红色的总数可以变，奇偶性始终不变。",
+        "一颗是奇数，任何拉绳顺序都到不了。",
+        "两颗通过奇偶检查。第一根绳实测能让左右各出现一颗。"
       ],
       "mapping": [
-        "三个按钮 → 证明必须覆盖的全部合法操作。",
-        "目标(2,2) → 因不变量值不同被整体排除。",
-        "候选(0,1) → 相同不变量值仍不保证可达。",
-        "保存后的目标(2,3) → 由具体合法路线确认的可达状态。"
+        "全白开场 → 起始状态。",
+        "每次增减两个 → 红星数的奇偶性保持。"
       ],
-      "boundary": "不变量依赖当前状态集和全部允许操作。不同不变量值足以排除可达，相同值并不充分。若按钮集合改变，必须重新检查保持性；但增加某个新按钮并不自动意味着当前奇偶一定被破坏。这里的证明针对任意有限合法序列。",
-      "reflection": "另开两份规则副本，分别新增“左+1”与“左+4”，原三按钮仍保留。先算新操作使x+y改变多少：哪份仍可沿用原奇偶证明，哪份必须停止沿用？即使奇偶保持，为什么(0,1)仍提醒你不能仅凭相同I宣布可达？"
+      "boundary": "不变量给出必要条件。满足它之后，具体位置仍可能受配对方式限制。解开一颗、让它能单独翻面，就改变了允许的动作。",
+      "reflection": "四盏灯两两绑在一起，每次只能翻一对。如果初始只有一盏亮，能否只靠这些动作让灯全灭？"
     },
     "referencesZh": [
       {
@@ -15573,47 +15543,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持通过归纳说明性质在所有可达状态保持；该性质不必是可达状态集合的完整刻画。"
       }
     ],
-    "title": "Why Can No Number of Legal Moves Reach (2,2)?",
-    "summary": "The level starts at (1,2) and permits only “left +2,” “right +2,” or swapping the two entries. Failed testing is not a proof. Qiao Ning instead checks all three legal operations for an arbitrary state (x,y), obtaining a parity restriction that covers every finite button sequence.",
+    "title": "Just One Red Star",
+    "summary": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one.",
     "storyParagraphs": [
-      "Qiao Ning is tuning a two-counter level. A state is a pair of nonnegative integers (x,y), the starting state is (1,2), and the only buttons are “left +2,” “right +2,” and “swap.” She sets (2,2) as the target because it looks close. The tester tries several routes and never reaches it, but that could still mean the search is incomplete.",
-      "Instead of recording a few specific button presses, she writes all three legal rules from an arbitrary state (x,y): (x,y)→(x+2,y), (x,y)→(x,y+2), and (x,y)→(y,x). The first two increase x+y by exactly 2, while the swap leaves the sum unchanged. Therefore all three preserve the parity of x+y.",
-      "The starting state (1,2) has sum 3, which is odd. The property holds at step 0. If the sum is odd after any step, then no matter which legal button is pressed next, parity remains unchanged. By this inductive reasoning, every state reached by any finite legal button sequence still has an odd sum, not merely the states on routes already tested.",
-      "The target (2,2) has sum 4, which is even, so it is excluded immediately. Qiao Ning then checks candidate (0,1): its sum 1 is also odd, so parity does not exclude it. But among the three buttons, the two additions only increase the sum and the swap leaves it unchanged. The sum can never fall from the starting value 3 to 1, so (0,1) is still unreachable.",
-      "She finally chooses a target that really is reachable: (2,3). This time she does not declare success merely because its sum 5 is odd. She finds an actual route: from (1,2), press left +2 to get (3,2), then swap to get (2,3). Matching parity removes only one obstacle; actual reachability still needs other conditions or a concrete route. Qiao Ning saves this route as an automated test for the level.",
-      "When the level is saved, the target box has changed from (2,2) to (2,3), while the three buttons remain unchanged. Two labels sit beside the record: “(2,2): parity conflict” and “(0,1): matching parity, but sum cannot decrease.” She reruns the automated test; after two steps, the target box lights up, while both unreachable examples remain in the explanation panel."
+      "“Just one red star for the opening,” the director called from the seats. Tess let go of the cord. The six stars hung in front of the curtain. She had tried the pulls in yet another order and still had two red ones showing.",
+      "Each star was red on one side and white on the other. Two stars shared a cord, and one pull flipped both together. The carpenter asked if he should untie one. The ladder was still by the door, and Tess would have to carry it onto the stage with the audience already watching.",
+      "She turned all three pairs back to white and looked up at the outside pair. One pull and both went red. Another and both went white. The other two cords each worked a pair the same way. They were starting with zero red stars. No matter which cord she pulled next, the number could only go up or down by two.",
+      "“Make it two, then.” The director picked up her programme and pointed to the left of the stage. “Could they be side by side?” Tess traced the first cord to the edge of the curtain. Its stars were at opposite ends. There were other stars between the ones on the second cord, too. None of the three cords worked a pair of neighbouring stars.",
+      "“One on each side I can do.” Tess pulled the first cord and the two outside stars went red. The director put the programme back on her lap and didn't call the carpenter. The curtain rose, and the children ran out between the two red stars."
     ],
-    "overall": "Invariance methods begin by fixing the state space and all legal operations, then proving that a quantity or relation is preserved at every step. The initial state plus stepwise preservation extends to every finite legal sequence. A target with a different invariant value can be ruled out; a target with the same value is merely not excluded by that condition.",
+    "overall": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one.",
     "conceptName": "Invariance",
     "explanationParagraphs": [
-      "For arbitrary (x,y), the three rules change x+y to x+y+2, x+y+2, and x+y, so I=(x+y) mod 2 is preserved at every step. The initial state has I=1, so target (2,2) with I=0 is unreachable.",
-      "(0,1) also has I=1 but is still unreachable because the sum cannot decrease, while (2,3) has a concrete two-step route. Matching I is not sufficient for reachability."
+      "An invariant is a property preserved by every allowed move. The stars start out all white, and each pull adds two red stars or takes two away, so the count stays even. A single red star is impossible. A count of two passes this check, but whether those two stars can be side by side still depends on which stars share a cord."
     ],
     "module": {
-      "intro": "Write the three buttons as rules valid for arbitrary (x,y), then use the initial state and stepwise preservation to cover every finite sequence.",
-      "diagramTitle": "From Parity Preservation at Every Step to Excluding (2,2)",
+      "intro": "Check every allowed move for a property they all leave unchanged.",
+      "diagramTitle": "What every pull leaves unchanged",
       "diagramSteps": [
-        "Fix the nonnegative-integer state space and all three legal operations",
-        "Prove for arbitrary (x,y) that every operation preserves sum parity",
-        "Use initial I=1 and stepwise preservation to extend to every finite legal sequence",
-        "Use (2,2) and (0,1) to show the consequences of different and matching I values",
-        "Confirm that (2,3) is actually reachable with a concrete two-step route"
+        "Check the starting arrangement",
+        "Check every cord",
+        "Find what stays the same",
+        "Rule out one red star",
+        "Show a reachable arrangement"
       ],
       "diagramStepNotes": [
-        "The only buttons are left +2, right +2, and swap; there is no −2, +1, reset, or free reassignment.",
-        "The sum changes by +2, +2, and 0, so I=(x+y) mod 2 is unchanged in all cases.",
-        "The start (1,2) has I=1 at step 0. If I=1 at any step, all three rules keep I=1 at the next step, so the property holds after every finite number of moves.",
-        "(2,2) is excluded because I=0; (0,1) has I=1 but remains unreachable because the sum cannot decrease.",
-        "(1,2)→(3,2)→(2,3) is a real reachable route and is saved as an automated test."
+        "All six stars are white, so there are zero red ones.",
+        "Each cord flips just its own two stars together.",
+        "The number of red stars can change, but it always stays even.",
+        "One is odd, so no sequence of pulls can get there.",
+        "Two passes the even-count check. Pulling the first cord turns one star on each side red."
       ],
       "mapping": [
-        "Three buttons → the complete set of legal operations the proof must cover.",
-        "Target (2,2) → a state excluded because its invariant value differs.",
-        "Candidate (0,1) → a state showing that matching the invariant still does not guarantee reachability.",
-        "Saved target (2,3) → a reachable state confirmed by a concrete legal route."
+        "All stars showing white → The starting state.",
+        "Add or subtract two → The count keeps its parity."
       ],
-      "boundary": "The invariant depends on the current state space and the full set of allowed operations. Different invariant values are sufficient to rule out reachability; matching values are not sufficient. If the button set changes, preservation must be checked again, but adding a new button does not automatically mean the current parity property is broken. This proof concerns arbitrary finite legal sequences.",
-      "reflection": "Make two separate copies of the rules, adding “left +1” to one and “left +4” to the other while keeping the original three buttons. Calculate each new operation’s change to x+y. Which copy can retain the parity proof, and which cannot? Even when parity is preserved, why does (0,1) still warn against declaring reachability from matching I alone?"
+      "boundary": "An invariant is a necessary condition. Even when it holds, the way the stars are paired can limit their positions. Untying a star so it can flip on its own would change the allowed moves.",
+      "reflection": "Four lights are tied in pairs. A move flips both lights in one pair. If just one is on to begin with, can you turn them all off using those moves?"
     },
     "references": [
       {
@@ -15644,10 +15610,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Qiao Ning is tuning a two-counter level. A state is a pair of nonnegative integers (x,y), the starting state is (1,2), and the only buttons are “left +2,” “right +2,” and “swap.” She sets (2,2) as the target because it looks close. The tester tries several routes and never reaches it, but that could still mean the search is incomplete.\n\nInstead of recording a few specific button presses, she writes all three legal rules from an arbitrary state (x,y): (x,y)→(x+2,y), (x,y)→(x,y+2), and (x,y)→(y,x). The first two increase x+y by exactly 2, while the swap leaves the sum unchanged. Therefore all three preserve the parity of x+y.\n\nThe starting state (1,2) has sum 3, which is odd. The property holds at step 0. If the sum is odd after any step, then no matter which legal button is pressed next, parity remains unchanged. By this inductive reasoning, every state reached by any finite legal button sequence still has an odd sum, not merely the states on routes already tested.\n\nThe target (2,2) has sum 4, which is even, so it is excluded immediately. Qiao Ning then checks candidate (0,1): its sum 1 is also odd, so parity does not exclude it. But among the three buttons, the two additions only increase the sum and the swap leaves it unchanged. The sum can never fall from the starting value 3 to 1, so (0,1) is still unreachable.\n\nShe finally chooses a target that really is reachable: (2,3). This time she does not declare success merely because its sum 5 is odd. She finds an actual route: from (1,2), press left +2 to get (3,2), then swap to get (2,3). Matching parity removes only one obstacle; actual reachability still needs other conditions or a concrete route. Qiao Ning saves this route as an automated test for the level.\n\nWhen the level is saved, the target box has changed from (2,2) to (2,3), while the three buttons remain unchanged. Two labels sit beside the record: “(2,2): parity conflict” and “(0,1): matching parity, but sum cannot decrease.” She reruns the automated test; after two steps, the target box lights up, while both unreachable examples remain in the explanation panel.",
-    "storyBodyZh": "乔宁在调一个双计数器关卡。状态是非负整数对(x,y)，初态(1,2)，按钮只有“左+2”“右+2”“交换”。她把(2,2)设成目标，因为看起来只差一点；测试员试过几条路线都到不了，但这还可能只是没搜够。\n\n她不再记录某几次具体按键，而是从任意状态(x,y)写三条合法规则：(x,y)→(x+2,y)、(x,y)→(x,y+2)、(x,y)→(y,x)。前两种让总和x+y恰好增加2，交换让总和保持不变，因此三种情况都保持(x+y)的奇偶性。\n\n初态(1,2)的总和是3，为奇数。第0步先满足这一性质；若某一步后的状态总和是奇数，那么下一次无论按哪一个合法按钮，奇偶仍保持。因此按归纳思路，任何有限长度的合法按钮序列到达的状态，总和都仍是奇数，而不是只在已经试过的路线中如此。\n\n(2,2)的总和是4，为偶数，所以被直接排除。乔宁再看候选(0,1)：它的总和1同样是奇数，因此不被奇偶条件排除；但三个按钮中，两个加法只增总和，交换不改总和，总和从初态3永远不会降到1，所以它仍不可达。\n\n她最后选了一个确实能到的目标(2,3)。这次不是因为它总和为5就宣布可达，而是实际找到路线：(1,2)先按左+2到(3,2)，再交换到(2,3)。相同奇偶只去掉一道障碍，真正的可达仍需额外条件或具体路线。乔宁把这条路线保存成关卡的自动测试。\n\n关卡保存时，目标框已经从(2,2)换成(2,3)，三个按钮仍原样保留。记录旁边同时放着两个标签：“(2,2)：奇偶冲突”“(0,1)：奇偶相同但总和降不下去”。她重新运行自动测试，两步后目标框亮起，两个不可达示例仍留在说明区。",
-    "explanation": "For arbitrary (x,y), the three rules change x+y to x+y+2, x+y+2, and x+y, so I=(x+y) mod 2 is preserved at every step. The initial state has I=1, so target (2,2) with I=0 is unreachable.\n\n(0,1) also has I=1 but is still unreachable because the sum cannot decrease, while (2,3) has a concrete two-step route. Matching I is not sufficient for reachability.",
-    "explanationZh": "对任意(x,y)，三种规则使x+y分别变为x+y+2、x+y+2、x+y，因此I=(x+y) mod2每一步保持。初态I=1，所以(2,2)的I=0不可达。\n\n(0,1)也有I=1却仍不可达，因为总和不能下降；而(2,3)有具体两步路线。相同I不是可达性的充分条件。"
+    "storyBody": "“Just one red star for the opening,” the director called from the seats. Tess let go of the cord. The six stars hung in front of the curtain. She had tried the pulls in yet another order and still had two red ones showing.\n\nEach star was red on one side and white on the other. Two stars shared a cord, and one pull flipped both together. The carpenter asked if he should untie one. The ladder was still by the door, and Tess would have to carry it onto the stage with the audience already watching.\n\nShe turned all three pairs back to white and looked up at the outside pair. One pull and both went red. Another and both went white. The other two cords each worked a pair the same way. They were starting with zero red stars. No matter which cord she pulled next, the number could only go up or down by two.\n\n“Make it two, then.” The director picked up her programme and pointed to the left of the stage. “Could they be side by side?” Tess traced the first cord to the edge of the curtain. Its stars were at opposite ends. There were other stars between the ones on the second cord, too. None of the three cords worked a pair of neighbouring stars.\n\n“One on each side I can do.” Tess pulled the first cord and the two outside stars went red. The director put the programme back on her lap and didn't call the carpenter. The curtain rose, and the children ran out between the two red stars.",
+    "storyBodyZh": "“开场只留一颗红星。”许曼的声音从观众席传过来。叶秋松开右手。六块星牌就在幕前，她刚又换了个顺序拉绳，红的还是有两颗。\n\n每块星牌一面红一面白，两颗共用一根绳。拉一下，那一对就同时翻面。木工问要不要把一块拆开。梯子还在门边，观众已经坐满，叶秋得当着大家的面把梯子搬上台。\n\n她把三对都翻回白面，仰头盯住最外头那一对。一拉，两颗一起红。再拉，两颗又一起白。她再看另外两根绳，各自管着一对，也都是这么装的。开场原本是零颗红星。无论怎么换着拉，每一下都只会多两颗或少两颗。\n\n“那就两颗吧。”许曼拿起节目单，又指了指舞台左边。“能不能挨在一起？”叶秋顺着第一根绳看到幕边。它管的两颗分在两头。第二根管的也隔着几块牌。三对的两颗都没有挨在一起。\n\n“左右各一颗，能做到。”她拉了第一根绳，把左右两边的星都翻成红色。许曼把节目单搁回膝盖，没有再叫木工。幕往上升，站在幕后的孩子刚好从两颗红星中间跑出来。",
+    "explanation": "An invariant is a property preserved by every allowed move. The stars start out all white, and each pull adds two red stars or takes two away, so the count stays even. A single red star is impossible. A count of two passes this check, but whether those two stars can be side by side still depends on which stars share a cord.",
+    "explanationZh": "不变量是执行允许的动作时始终保留的性质。六颗星从全白开始，每次翻转都会让红星多两颗或少两颗，所以红星数一直是偶数。一颗红星不可能出现。两颗通过了奇偶这道检查，但如果每根绳负责的两颗都不相邻，光知道有两颗还不能保证它们挨在一起。"
   },
   {
     "id": "0541-proof-by-contradiction",
@@ -15657,47 +15623,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mathematics",
     "fieldTitleZh": "数学",
     "mode": "mechanism-explainer",
-    "titleZh": "数轴上能不能放一个“最小正刻度”",
-    "summaryZh": "陆弦要判断全部正有理数中是否存在最小元素。候选1/10、1/20、1/40不断向0靠近，却不能处理全体；她转而准确假设“存在一个最小正有理数r”，再从同一论域构造r/2。",
+    "titleZh": "零右边的那个空位",
+    "summaryZh": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？",
     "storyParagraphsZh": [
-      "陆弦在做一条抽象有理数数轴。界面需要一个开关：“显示最小正刻度”。同事先把标记放在1/10，很快有人指出1/20更小；再试1/40也一样。候选不断向0靠近，却始终找不到一个可以保证停下的位置。更多候选只会继续搜索，不会自动变成一般证明。",
-      "她先固定论域Q+={a/b:a,b为正整数}，采用通常大小关系，不限制分母、显示精度或格点数量。要判断的命题是“Q+没有最小元素”；它的准确否定是：存在r∈Q+，使得对所有s∈Q+都有r≤s。陆弦暂时接受这个否定，准备只用它和有理数定义继续推。",
-      "因为r∈Q+，可以写成r=a/b，其中a、b都是正整数。她构造s=a/(2b)=r/2。由于b是正整数，2b仍是正整数，a也仍为正整数，所以s仍属于同一个Q+；这一步没有换论域，也没有预先使用“没有最小元素”这一目标结论。",
-      "接下来比较大小：r>0，所以s=r/2>0，并且s<r。于是同一个Q+里出现了一个合法s，却比假定的最小元素r更小；这直接冲突于“对所有s∈Q+都有r≤s”。冲突来自最小性假设和已接受定义，因此该存在假设不能保留。所以Q+没有最小元素；这里撤销的是“存在最小者”的假设，不只是排除某个具体候选。",
-      "陆弦再切到独立对照集合T={n/100:n为正整数}。对任意n≥1，都有n/100≥1/100，所以1/100确实是T的最小元素；1/200不属于T，因为它不能写成正整数n除以100。原来的r/2构造在这个论域里不保证仍是合法对象。",
-      "页面保存时，Q+模式下“最小正刻度”开关保持关闭；T模式下则显示1/100。旁边仍留着1/10、1/20、1/40三个旧候选，只作为有限搜索为何不足的记录。数轴上的0仍标成边界点，没有被写成正有理数，也没有暗示不断减半能在有限步到达0。"
+      "顾宁刚把写着“最小的正分数”的贴纸按上墙，女儿就把它揭了下来。“百分之一的左边还能放一个。”学校数学角快开门了，纸尺已经贴好，墙上只剩这么一点空位。",
+      "女儿在一张废纸上写了二百分之一。顾宁挪了挪剩下的纸，打算再画一把放大尺。女儿问：“我再找一个更小的，是不是还得贴一把？”走廊里有人已经在问什么时候可以进来。",
+      "顾宁把贴纸递回去。“先不管尺印到哪里。假设真有一张最小的，所有比零大的分数都至少和它一样大。那张上面写什么，我们先不用知道。”她从桌上捡起刚才的废纸，“把那张上的数减半呢？”",
+      "女儿低头看着自己刚写过的两个数。“分母乘二，上面的数不动。它还是比零大。”她把废纸翻过来，写上“它的一半”，贴到原标签的左边。“还是正分数，却比它小。这样它怎么会是最小的？”顾宁把空着的放大尺放回桌上。",
+      "门开了。纸尺还是从零起，第一个印出的刻度是百分之一。女儿把那张贴纸翻了个面，在背后写了句“这把尺上第一个正刻度”，正对着墙上原来那个空位贴了回去。"
     ],
-    "overallZh": "反证法先准确写出目标命题的否定，暂时接受它，并只使用该假设与已接受前提进行有效推理。若由此得到真正的逻辑冲突，就撤销该假设。矛盾不能来自偷换论域、错误代数、测量误差或循环使用目标结论。",
+    "overallZh": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？",
     "conceptNameZh": "反证法",
     "explanationParagraphsZh": [
-      "假设存在最小正有理数r=a/b，则a,b为正整数，s=a/(2b)=r/2仍属于Q+，且0<s<r，与“对所有s都有r≤s”直接冲突。",
-      "在T={n/100:n为正整数}中，n≥1推出n/100≥1/100，所以1/100确为最小；1/200不属于T。论域一变，原构造可能不再合法。"
+      "反证法先假设要证明的结论不成立，再从这个假设和已知条件推出矛盾。假设有一个最小的正分数。它的一半还是正分数，却比它小，和原先的最小性冲突。因为任何正分数取一半都成立，排除的是存在最小者这个假设。"
     ],
     "moduleZh": {
-      "intro": "先写命题与准确否定，再检查构造对象始终留在同一论域，并确认矛盾确实依赖所作假设。",
-      "diagramTitle": "假设最小r存在，为什么r/2会直接冲突",
+      "intro": "准确说出你要暂时接受的假设，再看它会推出什么。",
+      "diagramTitle": "把「最小」这句话用到底",
       "diagramSteps": [
-        "固定Q+并写出“没有最小元素”的准确否定",
-        "暂时假设存在r∈Q+且对所有s都有r≤s",
-        "写r=a/b并构造s=a/(2b)",
-        "验证s∈Q+且0<s<r形成直接矛盾",
-        "用T={n/100:n为正整数}检查新论域为何可以有最小元素"
+        "说清要问的范围",
+        "暂时假设存在最小者",
+        "用这个数做一个新数",
+        "指出直接矛盾",
+        "撤回假设"
       ],
       "diagramStepNotes": [
-        "Q+由a,b为正整数的a/b组成；0不属于Q+。",
-        "假设内容必须包括r∈Q+以及对所有合法s的最小性条件。",
-        "a,b为正整数，所以2b仍为正整数，s=a/(2b)仍合法。",
-        "r>0推出0<r/2<r，与“对所有s有r≤s”冲突。",
-        "T限定n为正整数，所以n≥1且n/100≥1/100；1/100在T中最小，1/200对应n=1/2而不属于T。"
+        "比较的是所有大于零的有理数。",
+        "所有正分数至少都和它一样大。",
+        "取它的一半，分母乘二，仍得正分数。",
+        "同一范围里已有一个更小的数。",
+        "纸尺可以有第一道正刻度，所有正分数没有最小者。"
       ],
       "mapping": [
-        "向0靠近的1/10、1/20、1/40 → 有限候选搜索无法证明全体命题。",
-        "假定的r=a/b → 从任意最小候选出发，而非特例。",
-        "s=r/2 → 在同一Q+内构造的冲突对象。",
-        "T={n/100:n为正整数} → 指定新论域后最小元素存在的独立对照。"
+        "先接受“有最小者” → 反证中的暂时假设。",
+        "取半以后仍合法、而且更小 → 与最小性冲突。"
       ],
-      "boundary": "0是Q+的下确界但不属于Q+，因此不是最小正有理数；不断减半也不表示有限步到达0。固定分母、有限精度或其他离散集合可能有最小元素。反证中的冲突必须来自目标假设和一致前提，而非错误代数、循环论证或换论域。",
-      "reflection": "有人也把T={n/100:n为正整数}中的1/100减半，得到更小的1/200。为什么这不能推翻T的最小值？请指出与Q+的r/2推导相比，哪一项对象合法性检查没有通过。"
+      "boundary": "取半要得到同一范围里的数。如果尺上只允许百分之一的正整数倍，百分之一就是最小值，二百分之一不能作为反例。",
+      "reflection": "有人说有一个最大的正整数。暂时接受这句话，你能怎样构造一个仍在原范围里的数，指出矛盾？"
     },
     "referencesZh": [
       {
@@ -15713,47 +15675,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持反证结构及对推理有效性的检查；正有理数最小值算例由有理数定义和次序关系独立演算，不归为教材中的历史案例。"
       }
     ],
-    "title": "Can a Number Line Display a “Smallest Positive Tick”?",
-    "summary": "Lu Xian needs to decide whether the positive rational numbers contain a smallest element. Candidates 1/10, 1/20, and 1/40 move closer and closer to 0 but cannot settle the entire set. She instead assumes precisely that a smallest positive rational r exists and constructs r/2 within the same domain.",
+    "title": "The Space Next to Zero",
+    "summary": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?",
     "storyParagraphs": [
-      "Lu Xian is building an abstract rational-number line. The interface needs a switch labeled “show smallest positive tick.” A colleague first places the marker at 1/10, and someone quickly points out that 1/20 is smaller; 1/40 fails in the same way. The candidates keep moving toward 0, but there is never a point where she can guarantee that the search should stop. More candidates only continue the search; they do not automatically become a general proof.",
-      "She first fixes the domain Q+={a/b : a,b are positive integers}, with the usual ordering and no restriction on denominators, display precision, or grid size. The claim to decide is “Q+ has no smallest element.” Its exact negation is: there exists r∈Q+ such that for every s∈Q+, r≤s. Lu Xian temporarily accepts this negation and proceeds using only it and the definition of rational numbers.",
-      "Because r∈Q+, it can be written as r=a/b, where a and b are positive integers. She constructs s=a/(2b)=r/2. Since b is a positive integer, 2b is also a positive integer, and a remains positive, so s still belongs to the same Q+. This step does not change domains and does not assume in advance the target conclusion that there is no smallest element.",
-      "Now she compares sizes. Since r>0, s=r/2>0, and s<r. Thus the same Q+ contains a valid s that is smaller than the supposedly smallest element r. This directly conflicts with “for every s∈Q+, r≤s.” The conflict follows from the minimality assumption together with the accepted definition, so the existence assumption cannot be retained. Therefore Q+ has no smallest element: what has been rejected is the existence of a minimum, not merely one specific candidate.",
-      "Lu Xian then switches to an independent comparison set T={n/100 : n is a positive integer}. For every n≥1, n/100≥1/100, so 1/100 really is the smallest element of T. The number 1/200 is not in T because it cannot be written as a positive integer n divided by 100. The earlier r/2 construction is not guaranteed to stay legal in this new domain.",
-      "When the page is saved, the “smallest positive tick” switch remains off in Q+ mode, while T mode displays 1/100. The old candidates 1/10, 1/20, and 1/40 remain beside the line only as a record of why finite search is insufficient. The point 0 remains marked as a boundary point, not as a positive rational, and repeated halving is not presented as reaching 0 in finitely many steps."
+      "Nora had just stuck the label “Smallest Positive Fraction” on the wall when her daughter peeled it off. “There's room for another number to the left of one hundredth.” The school maths corner was about to open. The paper ruler was up, and there was barely any space left beside it.",
+      "Her daughter wrote one two-hundredth on a scrap. Nora shifted the leftover paper around and started to lay out an enlarged ruler. “If I find a smaller one again,” her daughter asked, “do we need another ruler?” Someone in the corridor was already asking when the doors would open.",
+      "Nora handed back the label. “Forget how far we can print the marks for a minute. Suppose there really is a smallest positive fraction, and every fraction greater than zero is at least as big. We don't need to know what number is on that label yet.” She picked up the scrap. “What if you take half of whatever it says?”",
+      "Her daughter looked down at the numbers she'd just written. “Double the bottom number and leave the top one alone. It's still bigger than zero.” She turned the scrap over, wrote “Half of This Fraction” and put it to the left of the label. “It's still positive, but it's smaller. So how could this one be the smallest?” Nora set the unused sheet back on the table.",
+      "The doors opened. The ruler still started at zero, with its first printed mark at one hundredth. Her daughter turned the label over, wrote “First Positive Mark on This Ruler” on the back and pressed it into the space on the wall."
     ],
-    "overall": "Proof by contradiction begins by writing the exact negation of the target claim, temporarily accepting it, and reasoning only from that assumption together with accepted premises. If valid reasoning produces a genuine logical conflict, the assumption is rejected. The conflict must not come from changing domains, algebraic error, measurement error, or circular use of the desired conclusion.",
+    "overall": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?",
     "conceptName": "Proof by contradiction",
     "explanationParagraphs": [
-      "Assume that a smallest positive rational r=a/b exists, where a and b are positive integers. Then s=a/(2b)=r/2 is still in Q+ and satisfies 0<s<r, directly contradicting “r≤s for every s.”",
-      "In T={n/100 : n is a positive integer}, n≥1 implies n/100≥1/100, so 1/100 really is the minimum, while 1/200 is not in T. Changing the domain can make the earlier construction invalid."
+      "A proof by contradiction starts by assuming the claim you want to prove is false, then derives a contradiction using that assumption and facts already known. Suppose there is a smallest positive fraction. Halving it gives another positive fraction, and the half is smaller. This contradicts the assumption for any proposed smallest fraction."
     ],
     "module": {
-      "intro": "Write the claim and its exact negation first, then check that every constructed object remains in the same domain and that the contradiction genuinely depends on the assumption.",
-      "diagramTitle": "Assume a Smallest r Exists—Why Does r/2 Create a Direct Conflict?",
+      "intro": "Make the temporary assumption precise and see what it implies.",
+      "diagramTitle": "Follow through on the claim that it is smallest",
       "diagramSteps": [
-        "Fix Q+ and write the exact negation of “there is no smallest element”",
-        "Temporarily assume r∈Q+ and r≤s for every s∈Q+",
-        "Write r=a/b and construct s=a/(2b)",
-        "Verify s∈Q+ and 0<s<r, producing a direct contradiction",
-        "Use T={n/100 : n is a positive integer} to check why the new domain can have a minimum"
+        "Set the range",
+        "Assume that a smallest one exists",
+        "Build another number from it",
+        "Find the contradiction",
+        "Withdraw the assumption"
       ],
       "diagramStepNotes": [
-        "Q+ consists of a/b with a and b positive integers; 0 is not in Q+.",
-        "The assumption must include both r∈Q+ and its minimality relative to every legal s.",
-        "Because a and b are positive integers, 2b is a positive integer and s=a/(2b) remains legal.",
-        "r>0 implies 0<r/2<r, contradicting “r≤s for every s.”",
-        "T restricts n to positive integers, so n≥1 and n/100≥1/100. Its minimum is 1/100; 1/200 would require n=1/2 and is not in T."
+        "The question covers all rational numbers greater than zero.",
+        "Every positive fraction would have to be at least as large.",
+        "Halve it by doubling the denominator. The result is still a positive fraction.",
+        "A smaller number exists in the same range.",
+        "A paper ruler can have a first positive mark. The positive fractions have no smallest member."
       ],
       "mapping": [
-        "1/10, 1/20, 1/40 moving toward 0 → finite candidate search cannot prove the universal claim.",
-        "Assumed r=a/b → an arbitrary supposed minimum rather than a special case.",
-        "s=r/2 → a conflicting object constructed within the same Q+.",
-        "T={n/100 : n is a positive integer} → an independent comparison showing that this specified new domain has a minimum."
+        "Accept “there is a smallest one” temporarily → The assumption in the contradiction proof.",
+        "Its half is allowed and smaller → This conflicts with being smallest."
       ],
-      "boundary": "0 is the infimum of Q+ but is not in Q+, so it is not the smallest positive rational. Repeated halving also does not mean reaching 0 in finitely many steps. Sets with fixed denominators, finite precision, or other discrete domains can have a smallest element. A contradiction must arise from the target assumption and consistent premises, not from algebraic error, circular reasoning, or switching domains.",
-      "reflection": "Someone also halves 1/100 in T={n/100 : n is a positive integer}, obtaining the smaller 1/200. Why does this fail to refute T’s minimum? Compared with the r/2 argument in Q+, identify the domain-membership check that fails."
+      "boundary": "The half must belong to the same set. If the marks have to be positive whole multiples of one hundredth, one hundredth is the minimum and one two-hundredth is outside the set.",
+      "reflection": "Suppose someone claims there is a largest positive integer. What could you make from that supposed largest integer to expose a contradiction within the same set?"
     },
     "references": [
       {
@@ -15784,10 +15742,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Lu Xian is building an abstract rational-number line. The interface needs a switch labeled “show smallest positive tick.” A colleague first places the marker at 1/10, and someone quickly points out that 1/20 is smaller; 1/40 fails in the same way. The candidates keep moving toward 0, but there is never a point where she can guarantee that the search should stop. More candidates only continue the search; they do not automatically become a general proof.\n\nShe first fixes the domain Q+={a/b : a,b are positive integers}, with the usual ordering and no restriction on denominators, display precision, or grid size. The claim to decide is “Q+ has no smallest element.” Its exact negation is: there exists r∈Q+ such that for every s∈Q+, r≤s. Lu Xian temporarily accepts this negation and proceeds using only it and the definition of rational numbers.\n\nBecause r∈Q+, it can be written as r=a/b, where a and b are positive integers. She constructs s=a/(2b)=r/2. Since b is a positive integer, 2b is also a positive integer, and a remains positive, so s still belongs to the same Q+. This step does not change domains and does not assume in advance the target conclusion that there is no smallest element.\n\nNow she compares sizes. Since r>0, s=r/2>0, and s<r. Thus the same Q+ contains a valid s that is smaller than the supposedly smallest element r. This directly conflicts with “for every s∈Q+, r≤s.” The conflict follows from the minimality assumption together with the accepted definition, so the existence assumption cannot be retained. Therefore Q+ has no smallest element: what has been rejected is the existence of a minimum, not merely one specific candidate.\n\nLu Xian then switches to an independent comparison set T={n/100 : n is a positive integer}. For every n≥1, n/100≥1/100, so 1/100 really is the smallest element of T. The number 1/200 is not in T because it cannot be written as a positive integer n divided by 100. The earlier r/2 construction is not guaranteed to stay legal in this new domain.\n\nWhen the page is saved, the “smallest positive tick” switch remains off in Q+ mode, while T mode displays 1/100. The old candidates 1/10, 1/20, and 1/40 remain beside the line only as a record of why finite search is insufficient. The point 0 remains marked as a boundary point, not as a positive rational, and repeated halving is not presented as reaching 0 in finitely many steps.",
-    "storyBodyZh": "陆弦在做一条抽象有理数数轴。界面需要一个开关：“显示最小正刻度”。同事先把标记放在1/10，很快有人指出1/20更小；再试1/40也一样。候选不断向0靠近，却始终找不到一个可以保证停下的位置。更多候选只会继续搜索，不会自动变成一般证明。\n\n她先固定论域Q+={a/b:a,b为正整数}，采用通常大小关系，不限制分母、显示精度或格点数量。要判断的命题是“Q+没有最小元素”；它的准确否定是：存在r∈Q+，使得对所有s∈Q+都有r≤s。陆弦暂时接受这个否定，准备只用它和有理数定义继续推。\n\n因为r∈Q+，可以写成r=a/b，其中a、b都是正整数。她构造s=a/(2b)=r/2。由于b是正整数，2b仍是正整数，a也仍为正整数，所以s仍属于同一个Q+；这一步没有换论域，也没有预先使用“没有最小元素”这一目标结论。\n\n接下来比较大小：r>0，所以s=r/2>0，并且s<r。于是同一个Q+里出现了一个合法s，却比假定的最小元素r更小；这直接冲突于“对所有s∈Q+都有r≤s”。冲突来自最小性假设和已接受定义，因此该存在假设不能保留。所以Q+没有最小元素；这里撤销的是“存在最小者”的假设，不只是排除某个具体候选。\n\n陆弦再切到独立对照集合T={n/100:n为正整数}。对任意n≥1，都有n/100≥1/100，所以1/100确实是T的最小元素；1/200不属于T，因为它不能写成正整数n除以100。原来的r/2构造在这个论域里不保证仍是合法对象。\n\n页面保存时，Q+模式下“最小正刻度”开关保持关闭；T模式下则显示1/100。旁边仍留着1/10、1/20、1/40三个旧候选，只作为有限搜索为何不足的记录。数轴上的0仍标成边界点，没有被写成正有理数，也没有暗示不断减半能在有限步到达0。",
-    "explanation": "Assume that a smallest positive rational r=a/b exists, where a and b are positive integers. Then s=a/(2b)=r/2 is still in Q+ and satisfies 0<s<r, directly contradicting “r≤s for every s.”\n\nIn T={n/100 : n is a positive integer}, n≥1 implies n/100≥1/100, so 1/100 really is the minimum, while 1/200 is not in T. Changing the domain can make the earlier construction invalid.",
-    "explanationZh": "假设存在最小正有理数r=a/b，则a,b为正整数，s=a/(2b)=r/2仍属于Q+，且0<s<r，与“对所有s都有r≤s”直接冲突。\n\n在T={n/100:n为正整数}中，n≥1推出n/100≥1/100，所以1/100确为最小；1/200不属于T。论域一变，原构造可能不再合法。"
+    "storyBody": "Nora had just stuck the label “Smallest Positive Fraction” on the wall when her daughter peeled it off. “There's room for another number to the left of one hundredth.” The school maths corner was about to open. The paper ruler was up, and there was barely any space left beside it.\n\nHer daughter wrote one two-hundredth on a scrap. Nora shifted the leftover paper around and started to lay out an enlarged ruler. “If I find a smaller one again,” her daughter asked, “do we need another ruler?” Someone in the corridor was already asking when the doors would open.\n\nNora handed back the label. “Forget how far we can print the marks for a minute. Suppose there really is a smallest positive fraction, and every fraction greater than zero is at least as big. We don't need to know what number is on that label yet.” She picked up the scrap. “What if you take half of whatever it says?”\n\nHer daughter looked down at the numbers she'd just written. “Double the bottom number and leave the top one alone. It's still bigger than zero.” She turned the scrap over, wrote “Half of This Fraction” and put it to the left of the label. “It's still positive, but it's smaller. So how could this one be the smallest?” Nora set the unused sheet back on the table.\n\nThe doors opened. The ruler still started at zero, with its first printed mark at one hundredth. Her daughter turned the label over, wrote “First Positive Mark on This Ruler” on the back and pressed it into the space on the wall.",
+    "storyBodyZh": "顾宁刚把写着“最小的正分数”的贴纸按上墙，女儿就把它揭了下来。“百分之一的左边还能放一个。”学校数学角快开门了，纸尺已经贴好，墙上只剩这么一点空位。\n\n女儿在一张废纸上写了二百分之一。顾宁挪了挪剩下的纸，打算再画一把放大尺。女儿问：“我再找一个更小的，是不是还得贴一把？”走廊里有人已经在问什么时候可以进来。\n\n顾宁把贴纸递回去。“先不管尺印到哪里。假设真有一张最小的，所有比零大的分数都至少和它一样大。那张上面写什么，我们先不用知道。”她从桌上捡起刚才的废纸，“把那张上的数减半呢？”\n\n女儿低头看着自己刚写过的两个数。“分母乘二，上面的数不动。它还是比零大。”她把废纸翻过来，写上“它的一半”，贴到原标签的左边。“还是正分数，却比它小。这样它怎么会是最小的？”顾宁把空着的放大尺放回桌上。\n\n门开了。纸尺还是从零起，第一个印出的刻度是百分之一。女儿把那张贴纸翻了个面，在背后写了句“这把尺上第一个正刻度”，正对着墙上原来那个空位贴了回去。",
+    "explanation": "A proof by contradiction starts by assuming the claim you want to prove is false, then derives a contradiction using that assumption and facts already known. Suppose there is a smallest positive fraction. Halving it gives another positive fraction, and the half is smaller. This contradicts the assumption for any proposed smallest fraction.",
+    "explanationZh": "反证法先假设要证明的结论不成立，再从这个假设和已知条件推出矛盾。假设有一个最小的正分数。它的一半还是正分数，却比它小，和原先的最小性冲突。因为任何正分数取一半都成立，排除的是存在最小者这个假设。"
   },
   {
     "id": "0541-mathematical-induction",
@@ -15797,47 +15755,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mathematics",
     "fieldTitleZh": "数学",
     "mode": "mechanism-explainer",
-    "titleZh": "第五张截图",
-    "summaryZh": "许澄要给自动连点功能写一条对任意规模成立的规则保证。截图只能检验有限规模的实现；她把抽象规则单独拿出来，从n=1起证明任意k的正确结构都能在不改删旧点线的情况下推进到k+1。",
+    "titleZh": "还差一只扣子吗",
+    "summaryZh": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。",
     "storyParagraphsZh": [
-      "许澄要给自动连点功能写规格：从1个点开始，每次只加入一个全新点，并只新增1条边把新点接到已有连通结构；已有点和边都不改不删，也不允许成环。她画到5个点，边数是0、1、2、3、4。产品经理问：“一百个点呢？”五张截图答不了这个问题。",
-      "她又让测试环境生成20个点，得到19条边，但马上把这张图也归到测试附件。更多样例只能说明这些规模没有暴露实现问题；规格真正要保证的是：如果程序始终遵守刚才那条抽象生长规则，那么对任意正整数n，结构都有n−1条边。她把这句话单独写到规格页上，和“当前测试通过”分开。",
-      "许澄在规格页左边写下P(n)：按这条规则得到n个点时，有n−1条边，n是大于等于1的整数。右边还摆着五张截图。她先画一颗孤零零的点，旁边填0=1−1，在左栏第一格写“P(1)成立”。下一格的k先留空；它要接住的不能只是第五张图，还得是任何一个已经按规则长出的结构。",
-      "接着她取任意k≥1，只暂时假设P(k)：k个点时有k−1条边。下一步加入的是一个此前不存在的新点，只新增一条连接到旧结构的边，其他点和边保持不动，因此边数变成(k−1)+1=k，而k=(k+1)−1。这个推导没有用到k是5、20还是500。",
-      "评审时，工程师问：“如果代码偶尔把新点连出两条边呢？”许澄把左栏的P(1)和任意k→k+1递过去：它们保证按规则长出的结构都有正确边数。右栏的1、5、20点回归测试也递过去：这些还要检查程序有没有真的遵守每步一点一边的限制。工程师的问题没有被左栏消掉，它仍在右栏等待实现检查。",
-      "提交时，她把五点图和20点图装进测试附件，规格正文保留基础情形和任意k的推导。页脚的两个方框没有一起勾上：“规则结论已证明”旁边有一个勾，“软件实现已验证”旁边还是空的。那张第五个点的截图也夹在后面，连线画得很齐。"
+      "秦宁趴在地上摸第五只扣子，妹妹把空碗朝她一推。“第四只刚接上。你还要扣哪儿？”五只旧篮子已经连成一排。它们是给社区衣物交换用的，不扣住的话，人一弯腰翻衣服，篮子就滑出去。",
+      "负责人推门进来说，后院还有三十五只。门口只排一条直线，边上的通道得空着。他从库房带来一只样扣，放到她手边。“库房要锁门了，一共要几只？”秦宁看了看纸上的“五个，四只”，又看了看门外刚推出来的一车篮子。",
+      "她记起最先搬进来的那只篮子。那时压根没地方接扣子。直到第二只来，她才用第一只扣子把两只扣在一起。她把手放到眼前这排的最后一只上，叫妹妹从车上拿一只添进来。",
+      "妹妹把新篮子推到队尾。秦宁扣上旧篮子和新篮子之间的那一处，别的扣子一只也没动。“刚才排里有五个，接第六个只用一只。再往后加，还是只接队尾这一处。”她说着把拇指伸到新篮子的外侧。那里现在没有邻居。",
+      "第一只摆下时还没有连接。此后每摆下一个，就和队尾多接一只扣子。秦宁朝还站在门口的负责人喊：“总共三十九只。已经用了五只，再拿三十四只。”他在关门前跑回库房。等衣物送进来，最后一只篮子刚好靠窗。妹妹把一件蓝外套展开，两只袖子一起落了进去。"
     ],
-    "overallZh": "数学归纳法通过基础情形和对任意k的归纳步，把自然数命题推广到全部合法n。本篇证明的是明确抽象生长规则下的边数结论；有限测试不能替代证明，证明也不能保证软件实现规则无误。",
+    "overallZh": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。",
     "conceptNameZh": "数学归纳法",
     "explanationParagraphsZh": [
-      "基础情形n=1给0=n−1。若任意k≥1时有k−1条边，加入全新点并只加1条连接旧结构的边，且不改删其他点线，就得到k=(k+1)−1。",
-      "归纳假设只是假设P(k)，不是先假设所有n成立。截图检查实现；抽象证明只覆盖题目给定的生长规则。"
+      "数学归纳法先验证最初一项，再证明任意一项若成立，下一项也成立。第一只篮子不用扣，篮子比扣子多一个。如果一排仍有这个关系，把新篮子添到队尾只需再加一只扣，两者各加一，差还是一。两步合起来覆盖任意正整数个篮子。"
     ],
     "moduleZh": {
-      "intro": "把抽象规则正确与软件实现正确拆开：前者用基础情形和任意k推进证明，后者继续靠测试检查。",
-      "diagramTitle": "从一个点的起点到任意n的规则保证",
+      "intro": "验证起点，再证明增加一个篮子的动作保留同一个关系。",
+      "diagramTitle": "从第一只算起",
       "diagramSteps": [
-        "固定n≥1及每步只添全新点和一条边的规则",
-        "验证P(1)：1点0边",
-        "对任意k≥1只假设P(k)",
-        "加入新点且不改删旧结构，推出P(k+1)",
-        "把全称证明与有限软件测试分栏保留"
+        "验证起点",
+        "从任意一排出发",
+        "只加一只篮子",
+        "用同一关系接住下一排",
+        "应用到四十只"
       ],
       "diagramStepNotes": [
-        "规则还要求新边接入已有连通结构且不成环。",
-        "基础情形0=1−1，不能省略。",
-        "归纳假设只针对当前任意k。",
-        "边数(k−1)+1=k=(k+1)−1。",
-        "1、5、20点截图只能测试实现，不构成全称证明。"
+        "一只篮子，零只扣子。",
+        "暂时假设这一排的篮子数比扣子数多一。",
+        "把它放在队尾，只增加一处相邻接缝。",
+        "篮子和扣子各加一，差仍然是一。",
+        "总共三十九只扣。已经用了五只，还须取三十四只。"
       ],
       "mapping": [
-        "五点与20点截图 → 有限软件测试样例。",
-        "P(1) → 全称证明的起点。",
-        "“全新点+一条新边”规则 → k到k+1的实际结构变化。",
-        "规格页左右两栏 → 数学保证与实现验收的边界。"
+        "第一只不用扣 → 基础情形。",
+        "从任意一排只接队尾 → 归纳步骤。"
       ],
-      "boundary": "结论只适用于给定生长规则，不适用于任意图。不能跳过基础情形、不能假设所有n已成立，也不能在归纳步偷偷修改或删除旧点线。数学证明不验证具体代码是否正确实现这些规则。",
-      "reflection": "如果20个点的测试也通过，为什么仍需要任意k→k+1的推导？反过来，这个推导为什么也抓不到代码偶尔多加一条边的bug？"
+      "boundary": "这个证明要求从一只开始，每次只加一只篮子和一只扣。如果把两头也扣成圈，或每处要两只扣，必须重新判断。",
+      "reflection": "从一张桌子开始，每往长桌的末端添一张，就只增加一个接缝。怎样证明任意张数时，接缝数都比桌子数少一？"
     },
     "referencesZh": [
       {
@@ -15853,47 +15807,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持基础情形、归纳假设、归纳步和论域覆盖；该教学资料不作为这种证明方法的历史发明来源。"
       }
     ],
-    "title": "The Fifth Screenshot",
-    "summary": "Xu Cheng needs to write a rule guarantee for an automatic point-connection feature that holds at any scale. Screenshots can test only finitely many sizes of the implementation; she separates out the abstract rule and proves from n=1 that any correct structure at an arbitrary k can advance to k+1 without changing or deleting existing points or edges.",
+    "title": "Are We One Clip Short?",
+    "summary": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes.",
     "storyParagraphs": [
-      "Xu Cheng needs to write the specification for an automatic point-connection feature: start with one point; each step adds exactly one new point and exactly one new edge connecting that point to the existing connected structure; existing points and edges are neither changed nor deleted, and cycles are not allowed. She draws up to five points and gets 0, 1, 2, 3, and 4 edges. The product manager asks, “What about one hundred points?” Five screenshots cannot answer that question.",
-      "She has the test environment generate 20 points and gets 19 edges, but immediately moves that image into the test appendix as well. More examples only show that those tested sizes have not exposed an implementation problem. What the specification really needs to guarantee is this: if the program always follows the abstract growth rule just stated, then for every positive integer n, the structure has n−1 edges. She writes that sentence separately on the specification page, apart from “current tests pass.”",
-      "On the left of the specification page, Xu Cheng writes P(n): a structure grown by this rule has n−1 edges when it has n points, where n is an integer at least 1. The five screenshots sit on the right. She draws a single point, writes 0=1−1 beside it, and fills the first left-hand box with “P(1) holds.” She leaves k blank in the next box: it must stand for any structure already grown by the rule, rather than only the fifth picture.",
-      "Next she takes an arbitrary k≥1 and assumes only P(k): with k points there are k−1 edges. The next step adds a point that did not previously exist and exactly one edge connecting it to the old structure, while all other points and edges remain unchanged. The edge count therefore becomes (k−1)+1=k, and k=(k+1)−1. The derivation does not depend on whether k is 5, 20, or 500.",
-      "During review, an engineer asks, “What if the code occasionally connects the new point with two edges?” Xu Cheng hands over the left column with P(1) and the arbitrary k→k+1 step: they guarantee the correct edge count for structures grown by the rule. She also hands over the right column with the 1-, 5-, and 20-point regression tests, which still need to check whether the program follows the one-point, one-edge limit. The left column does not dispose of the engineer’s question; it remains in the right column for implementation checks.",
-      "When she submits the specification, she places the five-point and 20-point images in the test appendix and keeps the base case and arbitrary-k derivation in the main text. The two boxes at the foot of the page are not checked together: “rule result proved” has a tick, while “software implementation verified” is still empty. The fifth-point screenshot sits behind the page, its lines neatly drawn."
+      "Nina got down on the floor to look for a fifth clip. Her sister pushed the empty bowl towards her. “You put the fourth one on just now. What else do you need to clip?” Five old baskets were joined in a row for the community clothes swap. Without the clips, the baskets slid away when people bent to sort through the clothes.",
+      "The organiser came in to say there were thirty-five more in the yard. They had room for one straight row and had to keep the passage beside it clear. He set a sample clip beside her. “The storeroom's about to close. How many clips will we need altogether?” Nina looked at the note that said “five baskets, four clips” and at the cart coming in with more baskets.",
+      "She remembered the first basket they'd carried in. There had been nowhere to put a clip then. She had used the first clip only when the second basket came. Nina put a hand on the last basket in line and asked her sister to bring another from the cart.",
+      "Her sister pushed the new basket up to the end of the row. Nina clipped its side to its new neighbour and left every old clip in place. “We had five, then used one clip to add the sixth. As the row gets longer, this is still the only new join.” She put her thumb on the outside of the new basket. There was still no neighbour on that side.",
+      "When the first basket went down, there was nothing to connect it to. Each of the next thirty-nine would add one clip between the new basket and the end of the row. Nina called to the organiser at the door. “Thirty-nine altogether. We've used five, so bring thirty-four more.” He ran to the storeroom before it closed. By the time the clothes came in, the last basket was under the window. Nina's sister shook out a blue coat, and both sleeves fell into it."
     ],
-    "overall": "Mathematical induction extends a statement over the natural numbers by combining a base case with an induction step for an arbitrary k. This article proves the edge-count result for a specific abstract growth rule; finite tests cannot replace that proof, and the proof does not guarantee that software implements the rule correctly.",
+    "overall": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes.",
     "conceptName": "Mathematical induction",
     "explanationParagraphs": [
-      "The base case n=1 gives 0=n−1. If an arbitrary k≥1 has k−1 edges, then adding one new point and exactly one edge to the old structure, without changing or deleting any existing points or edges, gives k=(k+1)−1.",
-      "The induction hypothesis assumes only P(k), not that all n are already true. Screenshots test the implementation; the abstract proof covers only the stated growth rule."
+      "Mathematical induction verifies a starting case and proves that if an arbitrary case holds, the next one holds too. One basket takes zero clips, so there is one more basket than clip. If that difference holds for any given row, joining a new basket to the end adds one basket and one clip, keeping the difference at one. Those two steps cover every positive whole number of baskets."
     ],
     "module": {
-      "intro": "Separate correctness of the abstract rule from correctness of the software implementation: prove the former with a base case and an arbitrary-k step, and keep testing the latter.",
-      "diagramTitle": "From the One-Point Start to a Rule Guarantee for Any n",
+      "intro": "Check the start, then show that adding a basket preserves the same relationship.",
+      "diagramTitle": "Start counting from the first basket",
       "diagramSteps": [
-        "Fix n≥1 and the rule that each step adds one new point and one edge",
-        "Verify P(1): one point and zero edges",
-        "For an arbitrary k≥1, assume only P(k)",
-        "Add the new point without changing or deleting the old structure and derive P(k+1)",
-        "Keep the universal proof and finite software tests in separate columns"
+        "Verify the starting case",
+        "Take any row built this way",
+        "Add a single basket",
+        "Carry the relationship to the next row",
+        "Apply the rule to forty baskets"
       ],
       "diagramStepNotes": [
-        "The rule also requires the new edge to connect into the existing connected structure without creating a cycle.",
-        "The base case is 0=1−1 and cannot be omitted.",
-        "The induction hypothesis applies only to the current arbitrary k.",
-        "The edge count becomes (k−1)+1=k=(k+1)−1.",
-        "Screenshots at 1, 5, and 20 points test the implementation; they do not constitute a universal proof."
+        "One basket needs zero clips.",
+        "Suppose it has one more basket than clip.",
+        "Putting it at the end creates just one new join.",
+        "There is one more of each, so their difference is still one.",
+        "The whole row needs thirty-nine clips. Five have been used and thirty-four more are needed."
       ],
       "mapping": [
-        "Five-point and 20-point screenshots → finite software test cases.",
-        "P(1) → the starting point of the universal proof.",
-        "“One new point + one new edge” rule → the actual structural change from k to k+1.",
-        "Two columns on the specification page → the boundary between mathematical guarantee and implementation validation."
+        "One basket needs no clip → The base case.",
+        "Extend any row at the end → The induction step."
       ],
-      "boundary": "The conclusion applies only to the stated growth rule, not to arbitrary graphs. The base case cannot be skipped, one cannot assume that all n are already true, and the induction step cannot secretly alter or delete existing points or edges. The mathematical proof does not verify that a particular implementation follows the rules correctly.",
-      "reflection": "If the 20-point test also passes, why is the arbitrary k→k+1 derivation still needed? Conversely, why can that derivation fail to catch a bug that occasionally adds an extra edge?"
+      "boundary": "The proof assumes one initial basket and that each addition requires exactly one new clip. Joining both ends into a loop or using two clips per join changes the problem.",
+      "reflection": "Start with one table. Each table added to the end of the row creates one new seam. How would you prove that the number of seams is always one less than the number of tables?"
     },
     "references": [
       {
@@ -15924,10 +15874,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Xu Cheng needs to write the specification for an automatic point-connection feature: start with one point; each step adds exactly one new point and exactly one new edge connecting that point to the existing connected structure; existing points and edges are neither changed nor deleted, and cycles are not allowed. She draws up to five points and gets 0, 1, 2, 3, and 4 edges. The product manager asks, “What about one hundred points?” Five screenshots cannot answer that question.\n\nShe has the test environment generate 20 points and gets 19 edges, but immediately moves that image into the test appendix as well. More examples only show that those tested sizes have not exposed an implementation problem. What the specification really needs to guarantee is this: if the program always follows the abstract growth rule just stated, then for every positive integer n, the structure has n−1 edges. She writes that sentence separately on the specification page, apart from “current tests pass.”\n\nOn the left of the specification page, Xu Cheng writes P(n): a structure grown by this rule has n−1 edges when it has n points, where n is an integer at least 1. The five screenshots sit on the right. She draws a single point, writes 0=1−1 beside it, and fills the first left-hand box with “P(1) holds.” She leaves k blank in the next box: it must stand for any structure already grown by the rule, rather than only the fifth picture.\n\nNext she takes an arbitrary k≥1 and assumes only P(k): with k points there are k−1 edges. The next step adds a point that did not previously exist and exactly one edge connecting it to the old structure, while all other points and edges remain unchanged. The edge count therefore becomes (k−1)+1=k, and k=(k+1)−1. The derivation does not depend on whether k is 5, 20, or 500.\n\nDuring review, an engineer asks, “What if the code occasionally connects the new point with two edges?” Xu Cheng hands over the left column with P(1) and the arbitrary k→k+1 step: they guarantee the correct edge count for structures grown by the rule. She also hands over the right column with the 1-, 5-, and 20-point regression tests, which still need to check whether the program follows the one-point, one-edge limit. The left column does not dispose of the engineer’s question; it remains in the right column for implementation checks.\n\nWhen she submits the specification, she places the five-point and 20-point images in the test appendix and keeps the base case and arbitrary-k derivation in the main text. The two boxes at the foot of the page are not checked together: “rule result proved” has a tick, while “software implementation verified” is still empty. The fifth-point screenshot sits behind the page, its lines neatly drawn.",
-    "storyBodyZh": "许澄要给自动连点功能写规格：从1个点开始，每次只加入一个全新点，并只新增1条边把新点接到已有连通结构；已有点和边都不改不删，也不允许成环。她画到5个点，边数是0、1、2、3、4。产品经理问：“一百个点呢？”五张截图答不了这个问题。\n\n她又让测试环境生成20个点，得到19条边，但马上把这张图也归到测试附件。更多样例只能说明这些规模没有暴露实现问题；规格真正要保证的是：如果程序始终遵守刚才那条抽象生长规则，那么对任意正整数n，结构都有n−1条边。她把这句话单独写到规格页上，和“当前测试通过”分开。\n\n许澄在规格页左边写下P(n)：按这条规则得到n个点时，有n−1条边，n是大于等于1的整数。右边还摆着五张截图。她先画一颗孤零零的点，旁边填0=1−1，在左栏第一格写“P(1)成立”。下一格的k先留空；它要接住的不能只是第五张图，还得是任何一个已经按规则长出的结构。\n\n接着她取任意k≥1，只暂时假设P(k)：k个点时有k−1条边。下一步加入的是一个此前不存在的新点，只新增一条连接到旧结构的边，其他点和边保持不动，因此边数变成(k−1)+1=k，而k=(k+1)−1。这个推导没有用到k是5、20还是500。\n\n评审时，工程师问：“如果代码偶尔把新点连出两条边呢？”许澄把左栏的P(1)和任意k→k+1递过去：它们保证按规则长出的结构都有正确边数。右栏的1、5、20点回归测试也递过去：这些还要检查程序有没有真的遵守每步一点一边的限制。工程师的问题没有被左栏消掉，它仍在右栏等待实现检查。\n\n提交时，她把五点图和20点图装进测试附件，规格正文保留基础情形和任意k的推导。页脚的两个方框没有一起勾上：“规则结论已证明”旁边有一个勾，“软件实现已验证”旁边还是空的。那张第五个点的截图也夹在后面，连线画得很齐。",
-    "explanation": "The base case n=1 gives 0=n−1. If an arbitrary k≥1 has k−1 edges, then adding one new point and exactly one edge to the old structure, without changing or deleting any existing points or edges, gives k=(k+1)−1.\n\nThe induction hypothesis assumes only P(k), not that all n are already true. Screenshots test the implementation; the abstract proof covers only the stated growth rule.",
-    "explanationZh": "基础情形n=1给0=n−1。若任意k≥1时有k−1条边，加入全新点并只加1条连接旧结构的边，且不改删其他点线，就得到k=(k+1)−1。\n\n归纳假设只是假设P(k)，不是先假设所有n成立。截图检查实现；抽象证明只覆盖题目给定的生长规则。"
+    "storyBody": "Nina got down on the floor to look for a fifth clip. Her sister pushed the empty bowl towards her. “You put the fourth one on just now. What else do you need to clip?” Five old baskets were joined in a row for the community clothes swap. Without the clips, the baskets slid away when people bent to sort through the clothes.\n\nThe organiser came in to say there were thirty-five more in the yard. They had room for one straight row and had to keep the passage beside it clear. He set a sample clip beside her. “The storeroom's about to close. How many clips will we need altogether?” Nina looked at the note that said “five baskets, four clips” and at the cart coming in with more baskets.\n\nShe remembered the first basket they'd carried in. There had been nowhere to put a clip then. She had used the first clip only when the second basket came. Nina put a hand on the last basket in line and asked her sister to bring another from the cart.\n\nHer sister pushed the new basket up to the end of the row. Nina clipped its side to its new neighbour and left every old clip in place. “We had five, then used one clip to add the sixth. As the row gets longer, this is still the only new join.” She put her thumb on the outside of the new basket. There was still no neighbour on that side.\n\nWhen the first basket went down, there was nothing to connect it to. Each of the next thirty-nine would add one clip between the new basket and the end of the row. Nina called to the organiser at the door. “Thirty-nine altogether. We've used five, so bring thirty-four more.” He ran to the storeroom before it closed. By the time the clothes came in, the last basket was under the window. Nina's sister shook out a blue coat, and both sleeves fell into it.",
+    "storyBodyZh": "秦宁趴在地上摸第五只扣子，妹妹把空碗朝她一推。“第四只刚接上。你还要扣哪儿？”五只旧篮子已经连成一排。它们是给社区衣物交换用的，不扣住的话，人一弯腰翻衣服，篮子就滑出去。\n\n负责人推门进来说，后院还有三十五只。门口只排一条直线，边上的通道得空着。他从库房带来一只样扣，放到她手边。“库房要锁门了，一共要几只？”秦宁看了看纸上的“五个，四只”，又看了看门外刚推出来的一车篮子。\n\n她记起最先搬进来的那只篮子。那时压根没地方接扣子。直到第二只来，她才用第一只扣子把两只扣在一起。她把手放到眼前这排的最后一只上，叫妹妹从车上拿一只添进来。\n\n妹妹把新篮子推到队尾。秦宁扣上旧篮子和新篮子之间的那一处，别的扣子一只也没动。“刚才排里有五个，接第六个只用一只。再往后加，还是只接队尾这一处。”她说着把拇指伸到新篮子的外侧。那里现在没有邻居。\n\n第一只摆下时还没有连接。此后每摆下一个，就和队尾多接一只扣子。秦宁朝还站在门口的负责人喊：“总共三十九只。已经用了五只，再拿三十四只。”他在关门前跑回库房。等衣物送进来，最后一只篮子刚好靠窗。妹妹把一件蓝外套展开，两只袖子一起落了进去。",
+    "explanation": "Mathematical induction verifies a starting case and proves that if an arbitrary case holds, the next one holds too. One basket takes zero clips, so there is one more basket than clip. If that difference holds for any given row, joining a new basket to the end adds one basket and one clip, keeping the difference at one. Those two steps cover every positive whole number of baskets.",
+    "explanationZh": "数学归纳法先验证最初一项，再证明任意一项若成立，下一项也成立。第一只篮子不用扣，篮子比扣子多一个。如果一排仍有这个关系，把新篮子添到队尾只需再加一只扣，两者各加一，差还是一。两步合起来覆盖任意正整数个篮子。"
   },
   {
     "id": "0542-sampling-bias",
@@ -15937,47 +15887,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Statistics",
     "fieldTitleZh": "统计学",
     "mode": "mechanism-explainer",
-    "titleZh": "80%的便签被翻到了背面",
-    "summaryZh": "健身房经理用App问卷决定是否提前晚课，100名App会员全部回答且80%支持。她随后发现另100名前台/电话会员从未见到问卷，并通过补访得到其中20人支持；完整200人支持率因此是50%，原便利渠道系统性偏向了更支持调整的一组。",
+    "titleZh": "大提琴赶不上提前的车",
+    "summaryZh": "八成同意提前发车。等杜枚背着大提琴来问票箱在哪儿，陈澜才发现那二十张票都来自同一场排练。",
     "storyParagraphsZh": [
-      "健身房经理乔安想把晚间团课提前一小时，先在App里发了快捷问卷。100名经常用App预约的活跃会员都回答了，其中80人支持。她把“80%支持”写在便签上，已经准备通知教练下月改时间。",
-      "前台主管拿来完整活跃会员名单时，乔安才发现目标总体其实有200人：另外100人主要靠前台或电话预约，从未看到App入口。她这一周发过五轮提醒，系统显示500次弹窗，但那只是对同一批可见会员的重复触达，不是500名不同受访者。",
-      "乔安先停住改课通知，没有拿“B组也有100人”去猜他们会怎么答。为了弄清覆盖缺口，她让前台用同一句问题补访那100名从未入样的会员；前台逐人核对名字，100人全部回应，其中20人支持、80人不支持。B组的20%是补访得到的，不是从A组推出来的。",
-      "两组放在一起后，A组支持80/100，B组20/100，全体支持人数是100/200=50%。这并不意味着50%自动告诉她课表该怎么改；它真正推翻的是另一件事：只看App渠道的80%，不能代表原本定义的200名活跃会员。",
-      "乔安把教练通知暂时留在草稿箱，打开下一次调查的收件名单，把默认的App名单换成完整会员表。前台和电话预约者的名字也列在上面，旁边留出“已回应”“未回应”两栏。她在发送前还要核对选人办法；这次先把名单里看不见的一半找回来，通知的时间暂不填。",
-      "办公室门旁那张80%便签没有被扔掉。乔安把它翻到背面，补写“100名App会员”；旁边的新表格写着(80+20)/200=50%。五轮500次弹窗记录也还在，只是不再被当成500个独立人。教练的改课通知仍停在草稿箱，等乔安把调查对象和决策标准重新说清楚。"
+      "“周五晚上六点半？”杜枚停在排练厅门口，琴盒蹭了一下门框。“我那时候还在药店交班。”门上的纸是陈澜刚贴的，写着大巴提前半小时，下面用红笔补了“八成同意”。",
+      "六点半那班包车比原先七点的便宜。陈澜要问的是出车名单上的四十个人。昨晚六点，第一组刚练完，她收上来二十张票，十六张画着勾。司机说七点的车可以先留到今天晚上。陈澜以为提前发车有了着落，就把票箱锁回了柜子。",
+      "“我没见过这箱子。”杜枚把琴盒立在墙边。陈澜翻开出车名单，一面核对签过名领票的人，一面看旁边的排练时间。前二十人六点散场，后二十人七点才来。一张晚组的签名也没有。她原本准备把问卷再往群里发一遍，低头看见那封提醒还只选了早组的名单。",
+      "这晚，等晚组二十人都到了，她照着原来的票念了同一个问题。二十张都收回，四张同意提前。杜枚把两摞票并在一起，帮她数出二十张勾。陈澜算了算，四十人里正好一半愿意改车。她给司机回了电话，请他把七点那班留定，随后到门口揭下那张纸。",
+      "周五差几分钟到七点，陈澜正把谱架往车底的行李舱里送，杜枚抱着琴盒从街角赶过来。她还戴着药店的胸牌。陈澜把谱架往里推了推，给琴盒腾出一个长位置。"
     ],
-    "overallZh": "抽样偏差是选择、覆盖或未回应机制与所测结果相关，使样本统计量系统性偏离目标总体的现象；不等于所有不等概率选择都有偏差。本篇的App渠道完全漏掉偏好不同的B组，因此80%不能代表全部200人。",
+    "overallZh": "八成同意提前发车。等杜枚背着大提琴来问票箱在哪儿，陈澜才发现那二十张票都来自同一场排练。",
     "conceptNameZh": "抽样偏差",
     "explanationParagraphsZh": [
-      "抽样偏差来自入样机会与结果相关造成的系统偏离。补访后A=80/100、B=20/100，全体100/200=50%，说明App便利样本只准确描述A组。",
-      "500次弹窗只是重复邀请，不是500个独立会员。若B完全缺失且偏好未知，仅知道B有100人也不能靠权重恢复其均值；不等概率本身并不必然有偏。"
+      "抽样偏差会在某些人比较容易被纳入、而他们的回答又与遗漏者有系统差别时出现。十六张同意票来自早组的二十人，八成只描述早组。晚组有四人同意。两组都答过同一个问题后，四十人中有二十人同意。把提醒反复发给早组，不会让晚组进入这次调查。"
     ],
     "moduleZh": {
-      "intro": "先让便利渠道给出可行动的80%，再通过完整名单和补访揭示谁从未有机会进入样本。",
-      "diagramTitle": "100份完整App答卷怎样被另外100名未覆盖会员改写",
+      "intro": "先把准备作决定的人和实际有机会回答的人对上。",
+      "diagramTitle": "八成同意的是哪一组",
       "diagramSteps": [
-        "定义目标总体为200名活跃会员",
-        "识别App只覆盖A组100人且80人支持",
-        "确认五轮500次只是重复邀请同一覆盖群体",
-        "补访此前未入样的B组100人并得到20人支持",
-        "合并为100/200=50%并暂停外推80%的决定"
+        "先确定决定涉及谁",
+        "查第一批票从哪儿来",
+        "把没机会答的人找出来",
+        "用同一句话问晚组",
+        "按人数汇总再决定"
       ],
       "diagramStepNotes": [
-        "目标总体先于便利渠道定义。",
-        "A组100%回应并不能补进B组。",
-        "重复触达次数不能当独立样本人数。",
-        "B组20%来自本故事的完整补访设定，不由A推算。",
-        "50%描述完整虚构总体，但不唯一决定课表行动。"
+        "出车名单上的四十人都要赶大巴。",
+        "二十张票里十六张同意，领票的人都参加六点结束的排练。",
+        "七点到的二十人没见过票箱。原来的提醒也联系不到他们。",
+        "晚组二十个人都交回了票，四人同意提前。",
+        "总共二十张同意票，占四十人的一半。陈澜保留七点的包车。"
       ],
       "mapping": [
-        "80%便签 → 对A组准确却被错误外推的结果。",
-        "完整会员名单 → 暴露100名未覆盖成员。",
-        "前台补访表 → 让B组结果真正进入数据。",
-        "翻到背面的便签 → 角色行为从立即改课转为先修正调查依据。"
+        "收票时段 → 决定目标人群里的谁有机会回答。",
+        "早组八成 → 有范围的结果，扩大到全体前须看遗漏人群。"
       ],
-      "boundary": "这是虚构有限总体和完全补访，用来展示覆盖机制。现实调查还会有抽样误差、未回应和测量误差。若某组完全未入样且结果未知，仅知道组规模不能恢复其均值；权重需要已知选择机制或其他可辩护信息。",
-      "reflection": "如果补访B组时仍有20人没有回应，你还有什么依据把50%写成全体会员的答案？"
+      "boundary": "覆盖到位以后，仍要留意联系上但没有回应的人。这次人人作答，因此合计是这份名单的直接统计，不能替下一场活动估计意见。",
+      "reflection": "一栋楼要决定是否把洗衣房改为下午开放，第一批问卷只在工作日上午发。怎样知道哪些住户漏了，怎样把缺失的人纳入？"
     },
     "referencesZh": [
       {
@@ -15993,47 +15939,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持明确目标总体、抽样框、概率选取与未回应风险；入样概率不必相等，但必须被设计和理解。"
       }
     ],
-    "title": "The 80% Note Gets Turned Over",
-    "summary": "A gym manager uses an app survey to decide whether to move an evening class earlier. All 100 app members respond and 80% support the change. She then discovers another 100 front-desk/phone members who never saw the survey and follows up with them, finding 20 supporters. The full 200-member support rate is therefore 50%, showing that the convenience channel systematically overrepresented the more supportive group.",
+    "title": "The Cello Would Miss the Early Coach",
+    "summary": "Eight in ten agreed to leave earlier. When Mae arrives with her cello and asks where the ballot box was, Anna checks whose votes she actually counted.",
     "storyParagraphs": [
-      "Gym manager Qiao An wants to move an evening group class one hour earlier, so she starts with a quick survey in the app. All 100 active members who regularly book through the app respond, and 80 support the change. She writes “80% support” on a sticky note and is already preparing to notify the instructor about next month’s schedule.",
-      "When the front-desk supervisor brings the complete active-member list, Qiao An realizes that the target population actually contains 200 people. Another 100 mainly book at the front desk or by phone and never saw the app entry point. During the week she sent five rounds of reminders and the system shows 500 pop-up displays, but those are repeated contacts with the same visible group, not 500 different respondents.",
-      "Qiao An pauses the schedule-change notice and does not use “group B also has 100 people” to guess how they would answer. To investigate the coverage gap, she asks the front desk to follow up with those 100 members who were never sampled, using the same question. The front desk checks the names one by one. All 100 respond: 20 support the change and 80 do not. Group B’s 20% comes from the follow-up, not from extrapolating group A.",
-      "Putting the two groups together, group A has 80/100 supporters and group B 20/100, for 100/200=50% support overall. That does not mean 50% automatically tells her how the class schedule should be changed. What it overturns is a different claim: the 80% from the app channel cannot represent the originally defined population of 200 active members.",
-      "Qiao An leaves the instructor notice in drafts and opens the recipient list for the next survey, replacing the default app list with the complete membership table. Front-desk and phone bookers are listed too, beside columns for “responded” and “not responded.” She still needs to check how people will be selected before sending. For now, she restores the half previously absent from the list and leaves the notification time blank.",
-      "The 80% sticky note beside the office door is not thrown away. Qiao An flips it over and adds “100 app members.” Beside it, a new sheet reads (80+20)/200=50%. The records of five rounds and 500 pop-up displays remain as well, but no one treats them as 500 independent people. The instructor notification is still in drafts while Qiao An clarifies the survey population and the decision criteria."
+      "“Half past six on Friday?” Mae stopped in the rehearsal room doorway and her cello case knocked the frame. “I'll still be handing over at the pharmacy.” Anna had just put up the notice. It said the coach would leave half an hour earlier. Underneath, in red, she'd added “80% in favour.”",
+      "Hiring the half-past-six coach cost less than the original seven o'clock booking. Anna meant to ask all forty people on the passenger list. At six last night the first group finished rehearsing, and she got twenty ballots back, sixteen of them ticked yes. The driver had said he could hold the seven o'clock coach until this evening. Anna thought she had enough support to change the booking, so she locked the box away.",
+      "“I never saw that box.” Mae stood her case against the wall. Anna opened the passenger list and checked the names that had signed for a ballot against their rehearsal times. The first twenty had finished at six. The other twenty hadn't arrived until seven. There wasn't a single signature from that group. She'd been about to send another reminder, then saw that it was still addressed only to the early group.",
+      "That evening, when all twenty from the later rehearsal had arrived, she read them the same question from the original ballot. All twenty slips came back, four in favour of leaving earlier. Mae helped her put the two piles together and count twenty yeses. That was half the forty passengers. Anna called the driver to confirm the seven o'clock booking, then went back to the door and peeled off the notice.",
+      "On Friday, a few minutes before seven, Anna was loading the music stands into the luggage hold when Mae hurried round the corner with her cello case. She was still wearing her pharmacy name badge. Anna pushed the stands in a little farther to make a long space for the case."
     ],
-    "overall": "Sampling bias occurs when selection, coverage, or nonresponse mechanisms are related to the outcome being measured, causing sample statistics to differ systematically from the target population. It does not mean that every unequal-probability selection is biased. Here, the app channel completely misses group B, whose preferences differ, so 80% cannot represent all 200 members.",
+    "overall": "Eight in ten agreed to leave earlier. When Mae arrives with her cello and asks where the ballot box was, Anna checks whose votes she actually counted.",
     "conceptName": "Sampling bias",
     "explanationParagraphs": [
-      "Sampling bias is systematic deviation caused by the relationship between inclusion opportunity and the outcome. After follow-up, A=80/100 and B=20/100, giving 100/200=50% overall, showing that the app convenience sample accurately described only group A.",
-      "The 500 pop-ups are repeated invitations, not 500 independent members. If group B is completely missing and its preferences are unknown, knowing only that it contains 100 people is insufficient to recover its mean through weighting; unequal probabilities alone do not necessarily imply bias."
+      "Sampling bias can arise when some people are more likely to be included and their answers differ systematically from those left out. Sixteen of the twenty early rehearsers supported the change, so 80% describes that group. Four of the later twenty supported it. After both groups answered the same question, the full count was twenty out of forty. More reminders sent only to the early group would leave the later group out."
     ],
     "module": {
-      "intro": "Let a convenient channel first produce an actionable 80%, then use the complete list and follow-up to reveal who never had a chance to enter the sample.",
-      "diagramTitle": "How 100 Complete App Responses Are Rewritten by 100 Previously Uncovered Members",
+      "intro": "Check who had a chance to answer before treating their replies as the whole group's decision.",
+      "diagramTitle": "Which group had eighty per cent in favour?",
       "diagramSteps": [
-        "Define the target population as 200 active members",
-        "Identify that the app covers only group A of 100, with 80 supporters",
-        "Recognize that five rounds and 500 displays are repeated invitations to the same covered group",
-        "Follow up with the previously uncovered 100 members in group B and obtain 20 supporters",
-        "Combine to 100/200=50% and pause the decision that extrapolated 80%"
+        "Define the group affected",
+        "Check who returned the first ballots",
+        "Find who had no chance to answer",
+        "Ask the later group the same question",
+        "Combine the counts and decide"
       ],
       "diagramStepNotes": [
-        "The target population is defined before choosing the convenience channel.",
-        "A 100% response rate in group A does not bring group B into the sample.",
-        "Repeated contact counts are not independent sample sizes.",
-        "Group B’s 20% comes from the complete follow-up in this story, not from inference from A.",
-        "50% describes the complete fictional population but does not uniquely determine the schedule decision."
+        "The forty people on the passenger list all need to catch the coach.",
+        "All twenty replies came from the rehearsal that ended at six. Sixteen said yes.",
+        "The twenty who came at seven never saw the ballot box. The original reminder would still pass them by.",
+        "All twenty replied. Four were in favour of leaving earlier.",
+        "Twenty of the forty passengers said yes. Anna keeps the seven o'clock coach."
       ],
       "mapping": [
-        "80% sticky note → a result accurate for group A but incorrectly extrapolated.",
-        "Complete member list → reveals 100 uncovered members.",
-        "Front-desk follow-up sheet → actually brings group B’s outcomes into the data.",
-        "Flipped sticky note → the character changes behavior from immediate schedule change to repairing the survey basis first."
+        "The ballot box's hours → Who in the target group can actually respond.",
+        "Eighty per cent of the early group → A result with a defined scope. Check the missing group before extending it."
       ],
-      "boundary": "This is a fictional finite population with complete follow-up, used to illustrate a coverage mechanism. Real surveys also involve sampling error, nonresponse, and measurement error. If a group is entirely unsampled and its outcomes are unknown, its mean cannot be recovered from group size alone; weighting requires a known selection mechanism or other defensible information.",
-      "reflection": "If 20 members of group B still did not respond to the follow-up, what evidence would you need before writing 50% as the result for all members?"
+      "boundary": "Reaching everyone still leaves the question of who actually responds. Everyone on this list replied, so the count describes these passengers directly and does not estimate what people would want at another event.",
+      "reflection": "A building wants to know whether residents would prefer afternoon laundry hours. The first survey goes out only on weekday mornings. Who might be missed, and how would you reach them?"
     },
     "references": [
       {
@@ -16066,10 +16008,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "Gym manager Qiao An wants to move an evening group class one hour earlier, so she starts with a quick survey in the app. All 100 active members who regularly book through the app respond, and 80 support the change. She writes “80% support” on a sticky note and is already preparing to notify the instructor about next month’s schedule.\n\nWhen the front-desk supervisor brings the complete active-member list, Qiao An realizes that the target population actually contains 200 people. Another 100 mainly book at the front desk or by phone and never saw the app entry point. During the week she sent five rounds of reminders and the system shows 500 pop-up displays, but those are repeated contacts with the same visible group, not 500 different respondents.\n\nQiao An pauses the schedule-change notice and does not use “group B also has 100 people” to guess how they would answer. To investigate the coverage gap, she asks the front desk to follow up with those 100 members who were never sampled, using the same question. The front desk checks the names one by one. All 100 respond: 20 support the change and 80 do not. Group B’s 20% comes from the follow-up, not from extrapolating group A.\n\nPutting the two groups together, group A has 80/100 supporters and group B 20/100, for 100/200=50% support overall. That does not mean 50% automatically tells her how the class schedule should be changed. What it overturns is a different claim: the 80% from the app channel cannot represent the originally defined population of 200 active members.\n\nQiao An leaves the instructor notice in drafts and opens the recipient list for the next survey, replacing the default app list with the complete membership table. Front-desk and phone bookers are listed too, beside columns for “responded” and “not responded.” She still needs to check how people will be selected before sending. For now, she restores the half previously absent from the list and leaves the notification time blank.\n\nThe 80% sticky note beside the office door is not thrown away. Qiao An flips it over and adds “100 app members.” Beside it, a new sheet reads (80+20)/200=50%. The records of five rounds and 500 pop-up displays remain as well, but no one treats them as 500 independent people. The instructor notification is still in drafts while Qiao An clarifies the survey population and the decision criteria.",
-    "storyBodyZh": "健身房经理乔安想把晚间团课提前一小时，先在App里发了快捷问卷。100名经常用App预约的活跃会员都回答了，其中80人支持。她把“80%支持”写在便签上，已经准备通知教练下月改时间。\n\n前台主管拿来完整活跃会员名单时，乔安才发现目标总体其实有200人：另外100人主要靠前台或电话预约，从未看到App入口。她这一周发过五轮提醒，系统显示500次弹窗，但那只是对同一批可见会员的重复触达，不是500名不同受访者。\n\n乔安先停住改课通知，没有拿“B组也有100人”去猜他们会怎么答。为了弄清覆盖缺口，她让前台用同一句问题补访那100名从未入样的会员；前台逐人核对名字，100人全部回应，其中20人支持、80人不支持。B组的20%是补访得到的，不是从A组推出来的。\n\n两组放在一起后，A组支持80/100，B组20/100，全体支持人数是100/200=50%。这并不意味着50%自动告诉她课表该怎么改；它真正推翻的是另一件事：只看App渠道的80%，不能代表原本定义的200名活跃会员。\n\n乔安把教练通知暂时留在草稿箱，打开下一次调查的收件名单，把默认的App名单换成完整会员表。前台和电话预约者的名字也列在上面，旁边留出“已回应”“未回应”两栏。她在发送前还要核对选人办法；这次先把名单里看不见的一半找回来，通知的时间暂不填。\n\n办公室门旁那张80%便签没有被扔掉。乔安把它翻到背面，补写“100名App会员”；旁边的新表格写着(80+20)/200=50%。五轮500次弹窗记录也还在，只是不再被当成500个独立人。教练的改课通知仍停在草稿箱，等乔安把调查对象和决策标准重新说清楚。",
-    "explanation": "Sampling bias is systematic deviation caused by the relationship between inclusion opportunity and the outcome. After follow-up, A=80/100 and B=20/100, giving 100/200=50% overall, showing that the app convenience sample accurately described only group A.\n\nThe 500 pop-ups are repeated invitations, not 500 independent members. If group B is completely missing and its preferences are unknown, knowing only that it contains 100 people is insufficient to recover its mean through weighting; unequal probabilities alone do not necessarily imply bias.",
-    "explanationZh": "抽样偏差来自入样机会与结果相关造成的系统偏离。补访后A=80/100、B=20/100，全体100/200=50%，说明App便利样本只准确描述A组。\n\n500次弹窗只是重复邀请，不是500个独立会员。若B完全缺失且偏好未知，仅知道B有100人也不能靠权重恢复其均值；不等概率本身并不必然有偏。"
+    "storyBody": "“Half past six on Friday?” Mae stopped in the rehearsal room doorway and her cello case knocked the frame. “I'll still be handing over at the pharmacy.” Anna had just put up the notice. It said the coach would leave half an hour earlier. Underneath, in red, she'd added “80% in favour.”\n\nHiring the half-past-six coach cost less than the original seven o'clock booking. Anna meant to ask all forty people on the passenger list. At six last night the first group finished rehearsing, and she got twenty ballots back, sixteen of them ticked yes. The driver had said he could hold the seven o'clock coach until this evening. Anna thought she had enough support to change the booking, so she locked the box away.\n\n“I never saw that box.” Mae stood her case against the wall. Anna opened the passenger list and checked the names that had signed for a ballot against their rehearsal times. The first twenty had finished at six. The other twenty hadn't arrived until seven. There wasn't a single signature from that group. She'd been about to send another reminder, then saw that it was still addressed only to the early group.\n\nThat evening, when all twenty from the later rehearsal had arrived, she read them the same question from the original ballot. All twenty slips came back, four in favour of leaving earlier. Mae helped her put the two piles together and count twenty yeses. That was half the forty passengers. Anna called the driver to confirm the seven o'clock booking, then went back to the door and peeled off the notice.\n\nOn Friday, a few minutes before seven, Anna was loading the music stands into the luggage hold when Mae hurried round the corner with her cello case. She was still wearing her pharmacy name badge. Anna pushed the stands in a little farther to make a long space for the case.",
+    "storyBodyZh": "“周五晚上六点半？”杜枚停在排练厅门口，琴盒蹭了一下门框。“我那时候还在药店交班。”门上的纸是陈澜刚贴的，写着大巴提前半小时，下面用红笔补了“八成同意”。\n\n六点半那班包车比原先七点的便宜。陈澜要问的是出车名单上的四十个人。昨晚六点，第一组刚练完，她收上来二十张票，十六张画着勾。司机说七点的车可以先留到今天晚上。陈澜以为提前发车有了着落，就把票箱锁回了柜子。\n\n“我没见过这箱子。”杜枚把琴盒立在墙边。陈澜翻开出车名单，一面核对签过名领票的人，一面看旁边的排练时间。前二十人六点散场，后二十人七点才来。一张晚组的签名也没有。她原本准备把问卷再往群里发一遍，低头看见那封提醒还只选了早组的名单。\n\n这晚，等晚组二十人都到了，她照着原来的票念了同一个问题。二十张都收回，四张同意提前。杜枚把两摞票并在一起，帮她数出二十张勾。陈澜算了算，四十人里正好一半愿意改车。她给司机回了电话，请他把七点那班留定，随后到门口揭下那张纸。\n\n周五差几分钟到七点，陈澜正把谱架往车底的行李舱里送，杜枚抱着琴盒从街角赶过来。她还戴着药店的胸牌。陈澜把谱架往里推了推，给琴盒腾出一个长位置。",
+    "explanation": "Sampling bias can arise when some people are more likely to be included and their answers differ systematically from those left out. Sixteen of the twenty early rehearsers supported the change, so 80% describes that group. Four of the later twenty supported it. After both groups answered the same question, the full count was twenty out of forty. More reminders sent only to the early group would leave the later group out.",
+    "explanationZh": "抽样偏差会在某些人比较容易被纳入、而他们的回答又与遗漏者有系统差别时出现。十六张同意票来自早组的二十人，八成只描述早组。晚组有四人同意。两组都答过同一个问题后，四十人中有二十人同意。把提醒反复发给早组，不会让晚组进入这次调查。"
   },
   {
     "id": "0542-regression-to-the-mean",
@@ -16078,64 +16020,58 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0542",
     "fieldTitle": "Statistics",
     "fieldTitleZh": "统计学",
-    "title": "The Second Row beneath the Red Tags",
-    "titleZh": "红签下的第二行数字",
-    "summary": "Three weighing sensors all read 96 g on the first check and are red-tagged under the inspection rule. An unadjusted retest gives 100, 104, and 100 g, with an actual mean of about 101.33 g. Lin Qi then checks a finite model with a stable value of 100 g and independent, equally likely −4/0/+4 g fluctuations, confirming that selection by an extreme first value can itself create average movement back toward the center and that the retest improvement cannot be treated as a repair effect.",
-    "summaryZh": "三只称重传感器第一次都读到96 g，被按规则贴红签。无调整复测得到100、104、100 g，实际均值约101.33 g；林琪再用稳定值100 g加独立等概率−4/0/+4 g波动的有限模型核对，确认极端值筛选本身就会造成平均回摆，不能把这次复测改善当成维修效果。",
+    "title": "The Blue Beanbags in the Drawer",
+    "titleZh": "抽屉里的蓝沙包",
+    "summary": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
+    "summaryZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
     "storyParagraphs": [
-      "A pickup vehicle for external calibration is due at the equipment factory at 15:00. During the morning check with a 100 g standard weight, three weighing sensors all read 96 g, so the inspection rule gives them red tags and moves them to the isolation rack. If Lin Qi signs the service form now, they will leave the factory that day. She first requests one retest using the same procedure, without adjusting parameters or replacing parts.",
-      "The second check uses the same standard weight, fixture, and procedure. The sensors read 100, 104, and 100 g, averaging 304/3≈101.33 g. Lin Qi clips the readings beneath the red tags; the service form remains unsigned. All three figures exceed 96, yet no repair record corresponds to the change. Clearance still requires the original inspection standard. She fills in the retest record and leaves the pass-decision field open.",
-      "She uses a finite model to check something else. Suppose a device has a stable reading of 100 g, while each measurement adds an independent, equally likely fluctuation of −4, 0, or +4 g. Only a first fluctuation of −4 would make the device read 96 g and therefore be selected into this group. The model is not being used to decide whether the three real sensors are good or bad; it calculates the background change created by selecting low readings.",
-      "In the model, the second fluctuation is independent of the first, with each possibility still having probability 1/3. Lin Qi sets out the possible next readings 96, 100, and 104 g on the model page and calculates (96+100+104)/3=100 g. Beside it she writes the observed retest mean, 101.33 g. The two lines remain side by side: the conditional expectation under repeated selection and this particular three-device average, without changing either into the other.",
-      "Before 15:00, Lin Qi neither sends the three sensors with the pickup vehicle nor returns them to production. She chooses to keep them isolated overnight and add records under the formal inspection procedure. If a later calibration treatment is evaluated, she will also retain an untreated baseline selected and measured by a comparable process, rather than assigning every natural rebound after a low value to the calibration.",
-      "After the pickup vehicle leaves, the three red tags are still hanging on the isolation rack. Beneath them is a small slip: first reading 96/96/96; second reading 100/104/100. A third-reading column is blank, with tomorrow morning’s date already written beside it."
+      "The last beanbag bounced off the rim. Amy fished the only one she'd got in out of the bucket. “Can I have another go?” The school fair opened in half an hour. Ten children helping on the stall had just thrown eight bags each, averaging four hits. Jo had circled the three names with just one hit apiece.",
+      "She took a blue beanbag from the drawer. One of the volunteers had sewn a cloth loop onto the side to make it easier to hold. Jo meant to give the new bags to the three she'd circled. The teacher beside her had tipped the old ones back into their basket. “Before we see if the loops help,” she said, “let's see how they throw with the same bags again.”",
+      "Jo put the blue bag back. The three children stood behind the same tape line and each threw eight more times. Amy got four in. The other two got three and two. Jo added a column to the sheet. The three had averaged one on their first go and three on their second, a little closer to the original average of four for all ten children.",
+      "Jo rested her hand on the drawer handle. If she'd put the blue bags out, that second column might have looked like a case for the loops. But she'd picked the children who'd got the fewest in on that one round, when several throws had clipped the rim and bounced out. Next time they tested the loops, she said, they could draw lots among children with similar starting scores and let one group throw again with the plain bags.",
+      "Someone outside asked what a turn cost. Amy spread the old beanbags out across the table and counted eight from left to right. She nudged the last one farther in so it wouldn't fall."
     ],
     "storyParagraphsZh": [
-      "设备厂下午15:00有一班外部校准取件车。早班用100 g标准块检查时，三只称重传感器都读到96 g，按质检规则被贴上红签并移到隔离架。林琪若现在签送修单，它们当天就会离厂；她先申请在不调参数、不换零件的情况下做一次同流程复测。",
-      "第二次仍用同一标准块、夹具和步骤，三只分别读到100、104、100 g，平均是304/3≈101.33 g。林琪把这组读数夹到红签下面，送修单还没有签。纸上的三个数字都比96大，却没有哪张维修记录能与这次变化对应；要解除隔离，仍得满足原来的质检标准，她把“复测完成”填在记录栏，留下“合格判定”那一格。",
-      "她用一个有限模型检查另一件事：若某设备的稳定读数是100 g，每次测量额外叠加独立、等概率的−4、0或+4 g波动，那么只有第一次波动为−4时才会因96 g被选进这组。这个模型不是拿来判断眼前三只设备好坏，而是计算“按低值挑选”会自带什么背景变化。",
-      "在模型里，第二次波动与第一次独立，三种情况仍各占1/3。林琪把下一次可能的96、100、104 g排在模型那页，算得(96+100+104)/3=100 g；再把现实复测的101.33 g写在旁边。两行并排留着：一行是重复这种选择时的条件期望，一行是眼前三只的这次平均，谁也没有改成另一个数。",
-      "15:00前，林琪没有把三只送上取件车，也没有让它们回到生产位。她选择让它们继续隔离一晚，按正式质检流程追加记录；若之后要评估某种校准处理，还会按相同入选和测量流程保留未调整基线，并与经过处理的记录比较，而不是把一次低值后的自然回摆全算给校准。",
-      "取件车开走后，隔离架上仍挂着三张红签。下面夹着一张小纸条：第一次96/96/96；第二次100/104/100；右侧空着第三次记录栏，日期已经写成明早。"
+      "最后一个沙包弹到桶外。乐乐从纸桶里捞出自己唯一投中的那只。“还能再来一次吗？”离学校义卖开场还有半小时。十个来帮忙的孩子刚各投了八次，平均进四个。阿青在三个都只进了一个的名字旁画了圈。",
+      "她从抽屉里摸出一只蓝沙包。志愿者在边上缝了个布耳，想让孩子好拿，她本想给圈里的三个人换上。旁边的老师已经把桶里的沙包倒回筐里。“要看布耳有没有用，”老师说，“先看看他们不换袋子会投成什么样。”",
+      "阿青把蓝沙包放回抽屉。三个孩子还是站在原来的胶带线后，各投八次。乐乐进了四个，另外两个分别进了三个和两个。阿青在纸上添了一列。三个孩子头一轮平均进一个，第二轮平均进三个，离原来十个人的四个近了一些。",
+      "她的手放在抽屉把上。要是刚才把蓝沙包装进筐，纸上的第二列也许会让人觉得是布耳帮的忙。可当初挑的正是那一轮投得最少的三个，头一轮有几次擦着桶沿弹出去，偏到另一边就可能进。阿青说，下次真要试布耳，就把首轮成绩类似的人抽签分到两组，留一组再用原样的袋子。",
+      "门外有人来问几块钱投一轮。乐乐把旧沙包在桌上排成一行，从左到右数了八个。她把第八个往里拨了一点，免得它掉下去。"
     ],
     "conceptName": "Regression to the mean",
     "conceptNameZh": "均值回归",
     "explanationParagraphs": [
-      "Regression to the mean is the tendency for the conditional average of repeat observations to be less extreme after cases are selected by one extreme result. Readings combine a stable component with random variation; the unusually large fluctuation involved in selection need not recur. An individual is not guaranteed to move in the opposite direction.",
-      "In this model, the stable value is 100 g and the independent, equally likely fluctuations are −4/0/+4 g. After selection at an initial 96 g, the next conditional expectation is 100 g. The actual retest mean of the three sensors is about 101.33 g, not the model expectation itself."
+      "With comparable measurements that vary from one occasion to the next, a group selected for extreme results on the first attempt often averages a less extreme result next time. This is regression to the mean. Jo selected the three lowest first scores, and their average rose from one to three with the same bags. Other influences, such as getting used to the throw, could also contribute. To test the loops, randomly divide children with comparable first scores into two groups and let both throw again, with one group still using the plain bags."
     ],
     "explanationParagraphsZh": [
-      "均值回归是按一次极端观测筛选对象后，重复观测的条件平均趋于较不极端的现象。稳定部分与随机波动共同产生读数；被选中的异常波动不必在下一次重复，个体也不保证反向变化。",
-      "本例模型的稳定值为100 g，独立等概率波动为−4/0/+4 g；首次96 g入选后，下一次条件期望为100 g。现实三只复测均值约101.33 g，并非模型期望本身。"
+      "当同类测量含有会变动的成分，而且前后两次的结果并不完全对应时，按第一次的极端值选出来的人，下一次的平均成绩往往没那么极端。这叫均值回归。阿青只选了首轮最低的三个。他们重投时没换沙包，平均也从一个到了三个。熟悉投法等因素也可能影响第二轮。要检验布耳有没有帮助，可以把首轮成绩类似的人随机分组，一组试新袋，一组也重投但仍用旧袋。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "这组虚构设备和有限模型说明均值回归：因一次极端低值入选，后续无干预读数也可能回摆。模型条件期望100 g与三只复测均值约101.33 g是两回事。现实处理效果仍须用合适基线和对照识别，设备是否合格另按正式标准判断。",
+    "overallZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
     "moduleZh": {
-      "intro": "把现实设备判定与有限统计模型分开：模型只计算极端筛选造成的背景回摆，正式质检仍按现实标准进行。",
-      "diagramTitle": "第一次96 g才入选，第二次条件期望怎样回到100 g",
+      "intro": "特别低的一轮里，可能既有能力差异，也有这一次才碰上的不顺。",
+      "diagramTitle": "蓝沙包还没上桌，成绩怎么变了",
       "diagramSteps": [
-        "现实三只因首次96 g被贴红签并隔离",
-        "无调整复测得到100/104/100，实际均值约101.33 g",
-        "设玩具模型稳定值100 g与独立等概率−4/0/+4 g",
-        "按首次96入选后计算第二次96/100/104与条件期望100 g",
-        "设备继续隔离，以正式流程和可比基线判断是否需要校准"
+        "记下完整的首轮情况",
+        "按极端初值选人",
+        "原样再量一次",
+        "对照首轮与第二轮",
+        "给新办法留一个公平比较"
       ],
       "diagramStepNotes": [
-        "15:00送修截止形成真实选择，但复测不等于解除隔离。",
-        "304/3≈101.33 g是这三只的实际复测均值。",
-        "模型要求跨次独立且三种波动各1/3。",
-        "条件期望100 g不意味着每个个体或每次小样本都到100。",
-        "若评估处理效果，对照需有可比的入选与测量流程；一个随意对照并不能自动解决所有因果问题。"
+        "十个孩子各投八次。第一轮平均进四个。",
+        "阿青圈出的三个都只进了一个。他们是这一轮最低的。",
+        "还是原线、原来的沙包，每人再投八次。",
+        "4、3、2 平均为 3，比首轮的 1 更靠近全班首轮的 4。",
+        "同样按首轮条件选人，两组都再投，一组继续用旧袋。"
       ],
       "mapping": [
-        "100 g标准块 → 现实复测与模型的共同参照。",
-        "红签隔离架 → 因第一次极端低值触发的选择。",
-        "15:00取件车 → 必须作出的现实维修决定。",
-        "留空的第三次记录栏 → 结果尚未被一次回升定案。"
+        "圈出的三个名字 → 选择带极端波动的初测结果。",
+        "关着的抽屉 → 平均成绩变动时，新沙包还没有用上。"
       ],
-      "boundary": "玩具模型不代表真实传感器噪声一定离散、等概率、独立或稳定无趋势。现实变化还可能来自故障、环境、校准和时间趋势；均值回归只解释极端筛选后的一类背景变化，不能替代设备安全标准或因果设计。",
-      "reflection": "为什么三只设备第二次平均升到约101.33 g，既不等于模型的100 g条件期望，也不能据此说设备已经恢复正常？"
+      "boundary": "这是群体期望的倾向，个体后来仍可能更差。一次原样复测只能展示不换袋也会变，区分练熟、状态和偶然波动要靠更多可比证据。",
+      "reflection": "一项骑行技巧课只收第一趟最慢的人。课后大多变快了。你会怎样判断多少变化来自课程，怎样设计一个公平比较？"
     },
     "referencesZh": [
       {
@@ -16151,32 +16087,30 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "作为回归现象的早期历史来源；其亲子身高群体关系不意味着每个个体都必然回摆，本篇数值也不取自该研究。"
       }
     ],
-    "overall": "This fictional equipment example and finite model illustrate regression to the mean: readings selected for an extreme low result can rebound without intervention. The model’s conditional expectation of 100 g differs from the three-sensor retest mean of about 101.33 g. Real treatment effects still need suitable baselines and controls, while equipment clearance follows formal standards.",
+    "overall": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
     "module": {
-      "intro": "Keep the real device decision separate from the finite statistical model: the model calculates background movement caused by extreme-value selection, while formal inspection still governs the actual equipment.",
-      "diagramTitle": "After Selection at 96 g, How Does the Next Conditional Expectation Return to 100 g?",
+      "intro": "An unusually low round can reflect both differences in skill and a run of bad luck that needn't repeat.",
+      "diagramTitle": "What changed while the blue bags were still in the drawer?",
       "diagramSteps": [
-        "The three real sensors are red-tagged and isolated after an initial 96 g reading",
-        "An unadjusted retest gives 100/104/100, with an actual mean of about 101.33 g",
-        "Define a toy model with stable value 100 g and independent, equally likely −4/0/+4 g fluctuations",
-        "After selection at 96, calculate second readings 96/100/104 and conditional expectation 100 g",
-        "Keep the devices isolated and use formal procedures and comparable baselines to decide whether calibration is needed"
+        "Record the whole first round",
+        "Select the extreme starting scores",
+        "Measure again with the same setup",
+        "Compare the first and second rounds",
+        "Give the new idea a fair comparison"
       ],
       "diagramStepNotes": [
-        "The 15:00 service deadline creates a real decision, but a retest does not release the sensors from isolation.",
-        "304/3≈101.33 g is the actual retest mean of these three sensors.",
-        "The model assumes independence across measurements and a one-third probability for each fluctuation.",
-        "A conditional expectation of 100 g does not mean every individual or every small sample reaches 100.",
-        "To evaluate a treatment, a control needs comparable selection and measurement procedures; adding an arbitrary control does not automatically solve every causal problem."
+        "Each of ten children throws eight times. The average is four hits.",
+        "Each of the three children Jo circles has one hit, the lowest result that round.",
+        "Each child takes eight more throws from the same line with plain bags.",
+        "Scores of four, three and two average three. That's closer to the first-round overall average of four than the group's original one was.",
+        "Choose groups by the same first-round rule. Both throw again, with one group keeping the old bags."
       ],
       "mapping": [
-        "100 g standard weight → the common reference for the real retest and the model.",
-        "Red-tag isolation rack → selection triggered by the first extreme low reading.",
-        "15:00 pickup vehicle → the real maintenance decision that has to be made.",
-        "Blank third-reading column → the result is not settled by one rebound."
+        "The three circled names → Selection based on extreme starting measurements.",
+        "The shut drawer → The average changed before the new bags were used."
       ],
-      "boundary": "The toy model does not imply that real sensor noise is discrete, equally likely, independent, or free of trends. Real changes may come from faults, environment, calibration, or time trends. Regression to the mean explains one kind of background movement after extreme-value selection; it cannot replace equipment safety standards or causal study design.",
-      "reflection": "Why does the second mean of about 101.33 g neither equal the model’s 100 g conditional expectation nor prove that the three devices have returned to normal?"
+      "boundary": "This is a tendency in the average, and an individual may do worse next time. One repeat shows scores can change with the same bags. It takes more comparable evidence to separate practice, day-to-day conditions and chance variation.",
+      "reflection": "A cycling skills class only admits the riders with the slowest first runs. Most ride faster afterward. How would you judge the effect of the class, and what would make a fair comparison?"
     },
     "references": [
       {
@@ -16208,10 +16142,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor applying13perspectives; four actual ordinaryChatGPT writer stages are separately evidenced."
     },
     "collection": "field-core-fables",
-    "storyBody": "A pickup vehicle for external calibration is due at the equipment factory at 15:00. During the morning check with a 100 g standard weight, three weighing sensors all read 96 g, so the inspection rule gives them red tags and moves them to the isolation rack. If Lin Qi signs the service form now, they will leave the factory that day. She first requests one retest using the same procedure, without adjusting parameters or replacing parts.\n\nThe second check uses the same standard weight, fixture, and procedure. The sensors read 100, 104, and 100 g, averaging 304/3≈101.33 g. Lin Qi clips the readings beneath the red tags; the service form remains unsigned. All three figures exceed 96, yet no repair record corresponds to the change. Clearance still requires the original inspection standard. She fills in the retest record and leaves the pass-decision field open.\n\nShe uses a finite model to check something else. Suppose a device has a stable reading of 100 g, while each measurement adds an independent, equally likely fluctuation of −4, 0, or +4 g. Only a first fluctuation of −4 would make the device read 96 g and therefore be selected into this group. The model is not being used to decide whether the three real sensors are good or bad; it calculates the background change created by selecting low readings.\n\nIn the model, the second fluctuation is independent of the first, with each possibility still having probability 1/3. Lin Qi sets out the possible next readings 96, 100, and 104 g on the model page and calculates (96+100+104)/3=100 g. Beside it she writes the observed retest mean, 101.33 g. The two lines remain side by side: the conditional expectation under repeated selection and this particular three-device average, without changing either into the other.\n\nBefore 15:00, Lin Qi neither sends the three sensors with the pickup vehicle nor returns them to production. She chooses to keep them isolated overnight and add records under the formal inspection procedure. If a later calibration treatment is evaluated, she will also retain an untreated baseline selected and measured by a comparable process, rather than assigning every natural rebound after a low value to the calibration.\n\nAfter the pickup vehicle leaves, the three red tags are still hanging on the isolation rack. Beneath them is a small slip: first reading 96/96/96; second reading 100/104/100. A third-reading column is blank, with tomorrow morning’s date already written beside it.",
-    "storyBodyZh": "设备厂下午15:00有一班外部校准取件车。早班用100 g标准块检查时，三只称重传感器都读到96 g，按质检规则被贴上红签并移到隔离架。林琪若现在签送修单，它们当天就会离厂；她先申请在不调参数、不换零件的情况下做一次同流程复测。\n\n第二次仍用同一标准块、夹具和步骤，三只分别读到100、104、100 g，平均是304/3≈101.33 g。林琪把这组读数夹到红签下面，送修单还没有签。纸上的三个数字都比96大，却没有哪张维修记录能与这次变化对应；要解除隔离，仍得满足原来的质检标准，她把“复测完成”填在记录栏，留下“合格判定”那一格。\n\n她用一个有限模型检查另一件事：若某设备的稳定读数是100 g，每次测量额外叠加独立、等概率的−4、0或+4 g波动，那么只有第一次波动为−4时才会因96 g被选进这组。这个模型不是拿来判断眼前三只设备好坏，而是计算“按低值挑选”会自带什么背景变化。\n\n在模型里，第二次波动与第一次独立，三种情况仍各占1/3。林琪把下一次可能的96、100、104 g排在模型那页，算得(96+100+104)/3=100 g；再把现实复测的101.33 g写在旁边。两行并排留着：一行是重复这种选择时的条件期望，一行是眼前三只的这次平均，谁也没有改成另一个数。\n\n15:00前，林琪没有把三只送上取件车，也没有让它们回到生产位。她选择让它们继续隔离一晚，按正式质检流程追加记录；若之后要评估某种校准处理，还会按相同入选和测量流程保留未调整基线，并与经过处理的记录比较，而不是把一次低值后的自然回摆全算给校准。\n\n取件车开走后，隔离架上仍挂着三张红签。下面夹着一张小纸条：第一次96/96/96；第二次100/104/100；右侧空着第三次记录栏，日期已经写成明早。",
-    "explanation": "Regression to the mean is the tendency for the conditional average of repeat observations to be less extreme after cases are selected by one extreme result. Readings combine a stable component with random variation; the unusually large fluctuation involved in selection need not recur. An individual is not guaranteed to move in the opposite direction.\n\nIn this model, the stable value is 100 g and the independent, equally likely fluctuations are −4/0/+4 g. After selection at an initial 96 g, the next conditional expectation is 100 g. The actual retest mean of the three sensors is about 101.33 g, not the model expectation itself.",
-    "explanationZh": "均值回归是按一次极端观测筛选对象后，重复观测的条件平均趋于较不极端的现象。稳定部分与随机波动共同产生读数；被选中的异常波动不必在下一次重复，个体也不保证反向变化。\n\n本例模型的稳定值为100 g，独立等概率波动为−4/0/+4 g；首次96 g入选后，下一次条件期望为100 g。现实三只复测均值约101.33 g，并非模型期望本身。"
+    "storyBody": "The last beanbag bounced off the rim. Amy fished the only one she'd got in out of the bucket. “Can I have another go?” The school fair opened in half an hour. Ten children helping on the stall had just thrown eight bags each, averaging four hits. Jo had circled the three names with just one hit apiece.\n\nShe took a blue beanbag from the drawer. One of the volunteers had sewn a cloth loop onto the side to make it easier to hold. Jo meant to give the new bags to the three she'd circled. The teacher beside her had tipped the old ones back into their basket. “Before we see if the loops help,” she said, “let's see how they throw with the same bags again.”\n\nJo put the blue bag back. The three children stood behind the same tape line and each threw eight more times. Amy got four in. The other two got three and two. Jo added a column to the sheet. The three had averaged one on their first go and three on their second, a little closer to the original average of four for all ten children.\n\nJo rested her hand on the drawer handle. If she'd put the blue bags out, that second column might have looked like a case for the loops. But she'd picked the children who'd got the fewest in on that one round, when several throws had clipped the rim and bounced out. Next time they tested the loops, she said, they could draw lots among children with similar starting scores and let one group throw again with the plain bags.\n\nSomeone outside asked what a turn cost. Amy spread the old beanbags out across the table and counted eight from left to right. She nudged the last one farther in so it wouldn't fall.",
+    "storyBodyZh": "最后一个沙包弹到桶外。乐乐从纸桶里捞出自己唯一投中的那只。“还能再来一次吗？”离学校义卖开场还有半小时。十个来帮忙的孩子刚各投了八次，平均进四个。阿青在三个都只进了一个的名字旁画了圈。\n\n她从抽屉里摸出一只蓝沙包。志愿者在边上缝了个布耳，想让孩子好拿，她本想给圈里的三个人换上。旁边的老师已经把桶里的沙包倒回筐里。“要看布耳有没有用，”老师说，“先看看他们不换袋子会投成什么样。”\n\n阿青把蓝沙包放回抽屉。三个孩子还是站在原来的胶带线后，各投八次。乐乐进了四个，另外两个分别进了三个和两个。阿青在纸上添了一列。三个孩子头一轮平均进一个，第二轮平均进三个，离原来十个人的四个近了一些。\n\n她的手放在抽屉把上。要是刚才把蓝沙包装进筐，纸上的第二列也许会让人觉得是布耳帮的忙。可当初挑的正是那一轮投得最少的三个，头一轮有几次擦着桶沿弹出去，偏到另一边就可能进。阿青说，下次真要试布耳，就把首轮成绩类似的人抽签分到两组，留一组再用原样的袋子。\n\n门外有人来问几块钱投一轮。乐乐把旧沙包在桌上排成一行，从左到右数了八个。她把第八个往里拨了一点，免得它掉下去。",
+    "explanation": "With comparable measurements that vary from one occasion to the next, a group selected for extreme results on the first attempt often averages a less extreme result next time. This is regression to the mean. Jo selected the three lowest first scores, and their average rose from one to three with the same bags. Other influences, such as getting used to the throw, could also contribute. To test the loops, randomly divide children with comparable first scores into two groups and let both throw again, with one group still using the plain bags.",
+    "explanationZh": "当同类测量含有会变动的成分，而且前后两次的结果并不完全对应时，按第一次的极端值选出来的人，下一次的平均成绩往往没那么极端。这叫均值回归。阿青只选了首轮最低的三个。他们重投时没换沙包，平均也从一个到了三个。熟悉投法等因素也可能影响第二轮。要检验布耳有没有帮助，可以把首轮成绩类似的人随机分组，一组试新袋，一组也重投但仍用旧袋。"
   },
   {
     "id": "0542-bayesian-updating",
@@ -16221,47 +16155,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Statistics",
     "fieldTitleZh": "统计学",
     "mode": "mechanism-explainer",
-    "titleZh": "蓝贴旁的两本记录",
-    "summaryZh": "无编号模块只可能来自A或B两批；对眼前同型号返修件，当天记录给A/B先验1/4与3/4。蓝贴在A/B中的条件概率为1/2与1/6，更新后两边各1/2，于是林珂改变查找策略，但并未确认来源。",
+    "titleZh": "椅脚上的蓝胶带",
+    "summaryZh": "四十把椅子里，有三十把来自楼下。最后这把椅脚上露出一圈蓝胶带，孟楠得重新想想该先问谁。",
     "storyParagraphsZh": [
-      "维修台上有一只掉了编号的同型号充电模块，林珂得在A、B两本厚检修记录里找它。任务记录明确这类当天返修件只来自A、B两批；其中A约占1/4，B约占3/4。这些比例只是眼前这批同型号返修件的估计。两本记录各有几十页，她原本把B本先抽出来，准备优先查B。",
-      "翻模块时，她看见背面还粘着一角蓝色质检贴。当天批次记录另给出：若来自A，出现这种蓝贴的概率估为1/2；若来自B，约为1/6。蓝贴在A中更常见，但林珂没有把这个1/2直接当成“来源A的概率”，她把它记在便签上，给另一个来源也留了位置。",
-      "她把来源写成互斥且穷尽的H_A、H_B，把蓝贴记为E。A的未归一化权重是1/4×1/2=1/8；B的是3/4×1/6=1/8。总权重1/4，所以P(H_A|E)=1/2，P(H_B|E)=1/2。这里P(E|H_A)和P(H_A|E)数值碰巧都为1/2，却是不同条件量。",
-      "林珂把A记录本也抽到桌上。原来“先翻B，没找到再查A”的计划停了下来。两本索引都能先按日期查接口批次码，她把当天那一栏各夹一张纸，准备从这里往下找。A原本只有四分之一的把握，现在已经和B一样；几十页的B记录不再独占她的第一轮查找。便签上的数字还不足以填来源栏，却足以让A本从书架挪到手边。",
-      "接口码还没查到，蓝贴已经用过一次。林珂把它的两项权重留在便签上，没有又乘一遍；那不会给来源增加一条新线索。她准备接着查两批的接口码记录，但便签暂时只算到各1/2。若下一条信息和蓝贴有关，它就得连同已知蓝贴一起处理，而不能再被当成一枚无关的贴纸。",
-      "模块放在两本记录之间，背面的蓝贴还剩一角。便签上的两个1/8各引出一个1/2，A、B的索引页各夹着一张纸。她先沿当天的接口码栏找下去，两本书都没有收回。维修单上的来源栏依然空着。"
+      "把折叠椅拖出门缝时，孟楠听见椅脚在地板上刮了一下。她弯下腰。一圈蓝胶带正翘着边。小乔从楼梯口探头：“我只再跑一趟。楼上还是楼下？”",
+      "下午做旧书义卖，楼上的活动室借出十把折叠椅，楼下的阅览室借出三十把。椅子一模一样，进门后都混着摆。开场前有人面朝门口，请她从混好的椅堆里随手抽一把垫门。她当时没看椅脚，也没按房间挑。她原本想让小乔先去楼下问。四十把有三十把是楼下的，问那边更可能有收获。",
+      "她把椅子翻过来，看着那圈蓝胶带。前台登记时特意数过带蓝胶带的椅脚，免得回头以为蹭掉一圈。楼上十把里有五把缠了蓝带，楼下三十把里也有五把。小乔瞥了一眼登记纸：“楼上一半都缠过。那就楼上？”",
+      "孟楠用笔盖按住两个写着“五”的格子。有蓝带的一共十把。蓝带在楼上的椅子里更常见，楼下借出的椅子却多得多，两边实际缠蓝带的数一样。她指了指电话：“先别扛。你问楼上，我问楼下。”",
+      "小乔放下推车，把楼上的号码按了出来。孟楠把椅子靠在门旁，用脚轻轻压住翘着的那截胶带，等电话里有人来接。"
     ],
-    "overallZh": "贝叶斯更新在互斥且穷尽的假设下，用先验概率乘各假设下当前证据的条件概率，再归一化得到后验。本篇后验从1/4对3/4变为1/2对1/2，足以改变人物的查找计划，但不等于来源已确认。",
+    "overallZh": "四十把椅子里，有三十把来自楼下。最后这把椅脚上露出一圈蓝胶带，孟楠得重新想想该先问谁。",
     "conceptNameZh": "贝叶斯更新",
     "explanationParagraphsZh": [
-      "A权重1/4×1/2=1/8，B权重3/4×1/6=1/8；总权重1/4，因此后验各为1/2。P(E|H_A)与P(H_A|E)在本题数值恰相同，但定义不同。",
-      "后续证据可以与蓝贴相关，更新时须使用正确的条件关系；后验概率本身也不唯一决定最优查找动作。"
+      "贝叶斯更新是根据新证据调整原来的概率。在把这把椅子看作从混合的四十把中随手抽出、标记仍与登记相符的条件下，没看到蓝带前，楼上占四分之一，楼下占四分之三。看到蓝带后，只在十把符合线索的椅子里比较，两边各占五把。楼上椅子较容易有蓝带，和一把有蓝带的椅子较容易来自哪边，是两个方向的问题。"
     ],
     "moduleZh": {
-      "intro": "让先验先影响原查找顺序，再用蓝贴重新分配来源权重，并把概率更新与行动选择分开。",
-      "diagramTitle": "A/B怎样从1/4对3/4更新成1/2对1/2",
+      "intro": "一条线索有多大分量，既看它在哪种来源中常见，也看每种来源原本有多常见。",
+      "diagramTitle": "一把有蓝带的椅子该去哪找",
       "diagramSteps": [
-        "限定A/B为眼前同型返修件的互斥穷尽来源",
-        "写先验1/4、3/4及蓝贴似然1/2、1/6",
-        "算两个未归一化权重都为1/8",
-        "用总权重1/4归一化得到各1/2",
-        "改变查找策略但不把后验当来源确认或唯一决策"
+        "先看整个混合的借用范围",
+        "检查一条新线索",
+        "分别数符合线索的椅子",
+        "只比较符合线索的范围",
+        "改下一步，继续找新证据"
       ],
       "diagramStepNotes": [
-        "先验只适用于本题当天同型号返修件。",
-        "P(E|H_A)=1/2，P(E|H_B)=1/6。",
-        "A和B权重恰好相同。",
-        "P(H_A|E)=P(H_B|E)=1/2。",
-        "后续相关证据需按条件关系建模，不能机械重复乘同一证据。"
+        "楼上十把，楼下三十把，两边覆盖全部借出的四十把。",
+        "椅脚上还缠着一圈蓝带。",
+        "楼上十把中五把有蓝带。楼下三十把中也有五把。",
+        "十把有蓝带的椅子，两边各占一半。",
+        "两边都打电话确认，暂不把椅子搬去某一层。"
       ],
       "mapping": [
-        "最先抽出的B记录本 → 先验影响的初始行动。",
-        "蓝贴 → 当前证据E。",
-        "两个1/8便签 → 更新前的未归一化权重。",
-        "并排的A/B索引页 → 后验改变计划但未确认来源。"
+        "两边借出的椅子数 → 看到线索前的来源概率。",
+        "分别数蓝带椅 → 把原有来源比例和线索的相合程度一起算进去。"
       ],
-      "boundary": "A/B互斥穷尽和数值均为本题给定估计，不是普遍频率。P(E|H)与P(H|E)不能混淆，即便本题某两个数值碰巧相同。后续证据无需普遍独立，但必须正确建模条件关系；概率更新也不自动给出唯一最优行动。",
-      "reflection": "为什么蓝贴足以让林珂放弃“先只查B”，却还不足以让她把来源栏填成A？"
+      "boundary": "若有人特意挑了缠胶带的椅脚、两边还椅的次序有别，或登记后换掉了胶带，当前比例未必成立。拿同一圈蓝带再看一次，不会多出一条独立证据。",
+      "reflection": "学校临时把十顶红帽和二十顶白帽放到一起。红帽有三顶缝了星星，白帽也有三顶。随手抽出一顶，发现有星星。两个颜色的可能性怎样变？"
     },
     "referencesZh": [
       {
@@ -16277,47 +16207,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持条件概率、全概率与归一化计算，即用先验乘条件证据概率形成权重，再除以所有假设权重之和。"
       }
     ],
-    "title": "Two Logs Beside a Blue Sticker",
-    "summary": "An unnumbered module can come only from batches A or B. For the same-model returns in question, the day’s records assign priors of 1/4 and 3/4. The blue sticker has conditional probabilities 1/2 and 1/6 under A and B, so the updated probabilities become 1/2 each. Lin Ke changes her search strategy without confirming the source.",
+    "title": "The Blue Tape on the Chair Leg",
+    "summary": "Thirty of the forty borrowed chairs came from downstairs. A ring of blue tape on the last chair changes where Lucy looks first.",
     "storyParagraphs": [
-      "An unnumbered charging module sits on the repair bench, and Lin Ke needs to locate it in two thick service logs for batches A and B. The task record states that same-model returns that day come only from those two batches: about 1/4 from A and 3/4 from B. Those proportions are estimates only for the same-model returns in this task. Each log has dozens of pages, so she initially pulls out the B log and plans to search B first.",
-      "When she turns the module over, she notices the corner of a blue quality-control sticker still attached to the back. The day’s batch record also states that if a module comes from A, the estimated probability of this blue sticker is 1/2; if it comes from B, the estimate is about 1/6. The sticker is more common under A, but Lin Ke does not treat that 1/2 directly as “the probability that the source is A.” She writes it on a note and leaves space for the other source.",
-      "She writes the mutually exclusive and exhaustive sources as H_A and H_B and labels the sticker evidence E. A’s unnormalized weight is 1/4×1/2=1/8. B’s is 3/4×1/6=1/8. The total weight is 1/4, so P(H_A|E)=1/2 and P(H_B|E)=1/2. In this problem, P(E|H_A) and P(H_A|E) happen to have the same numerical value, 1/2, but they are different conditional quantities.",
-      "Lin Ke pulls the A log onto the desk too. She pauses her original plan of searching B first and A only if needed. Both indexes let her look up interface batch codes by date, so she clips the relevant column in each and starts there. A had only a one-in-four chance; now it stands level with B. The dozens of pages in the B log no longer occupy her entire first search. The numbers on the note cannot fill the source field, but they are enough to bring the A book down from the shelf.",
-      "The interface code has not been checked yet; the blue sticker has already been used once. Lin Ke leaves its two weights on the note rather than multiplying them again, which would add no new clue about the source. She prepares to check the code records for both batches, but for now the note ends at 1/2 each. If the next information is related to the sticker, it must be handled together with what is already known about the sticker, rather than treated as unrelated evidence.",
-      "The module sits between the two logs, a corner of the blue sticker still on its back. Each 1/8 on the note leads to a 1/2, and one slip marks the index in each book. She starts down the interface-code column for the date, keeping both books open. The source field on the repair form remains blank."
+      "As Lucy pulled the folding chair out of the doorway, one foot scraped the floor. She bent down. A ring of blue tape was curling away at the edge. Jo looked round from the stairs. “I've got one more trip in me. Upstairs or down?”",
+      "For the afternoon book fair, they'd borrowed ten folding chairs from the activity room upstairs and thirty from the reading room downstairs. The chairs looked identical and had all been set out together. Before the fair opened, someone at the door had asked her to grab a chair from the mixed stack to wedge it open. She took one without looking at the legs or choosing a room. She'd planned to have Jo ask downstairs first. Thirty of the forty chairs had come from there, so it seemed the better place to try.",
+      "Lucy turned the chair over and looked at the tape. The front desk had counted the marked legs at sign-out so they'd know if a ring went missing. Five of the ten upstairs chairs had blue tape. So did five of the thirty from downstairs. Jo glanced at the sheet. “Half the ones upstairs had it. Upstairs, then?”",
+      "Lucy put the cap of her pen over both fives. There were ten taped chairs altogether. Tape was more common among the upstairs chairs, but there were far more chairs from downstairs, and each room had lent exactly five with tape. She pointed at the phone. “Don't carry it yet. You ask upstairs. I'll ask down here.”",
+      "Jo let go of the trolley and dialled the upstairs number. Lucy leaned the chair against the wall and gently held the curling end of the tape down with her shoe while she waited for someone to pick up."
     ],
-    "overall": "Bayesian updating combines prior probabilities with the conditional probability of the observed evidence under each mutually exclusive and exhaustive hypothesis, then normalizes to obtain posterior probabilities. Here the posterior moves from 1/4 versus 3/4 to 1/2 versus 1/2, enough to change the character’s search plan without confirming the source.",
+    "overall": "Thirty of the forty borrowed chairs came from downstairs. A ring of blue tape on the last chair changes where Lucy looks first.",
     "conceptName": "Bayesian updating",
     "explanationParagraphs": [
-      "A’s weight is 1/4×1/2=1/8 and B’s is 3/4×1/6=1/8. The total weight is 1/4, so both posteriors are 1/2. P(E|H_A) and P(H_A|E) happen to be numerically equal here, but they have different definitions.",
-      "Later evidence may be related to the blue sticker; any further update must use the correct conditional relationship. Posterior probabilities also do not uniquely determine the best search action."
+      "Bayesian updating revises an initial probability in the light of new evidence. If the chair can be treated as an unselective pick from the forty mixed chairs and the tags still match the register, the initial chances are one in four for upstairs and three in four for downstairs. Once the blue tape is visible, compare only the ten chairs that fit the clue. Five came from each room. How often upstairs chairs have tape and how often a taped chair comes from upstairs answer different questions."
     ],
     "module": {
-      "intro": "Let the prior affect the original search order, then use the blue-sticker evidence to redistribute source weights while keeping probability updating separate from action choice.",
-      "diagramTitle": "How A/B Moves from 1/4 vs 3/4 to 1/2 vs 1/2",
+      "intro": "How much a clue matters depends on how common it is in each possible source and how common those sources were to start with.",
+      "diagramTitle": "Where should you look for a chair with blue tape?",
       "diagramSteps": [
-        "Restrict A/B to the mutually exclusive and exhaustive sources for these same-model returns",
-        "Write priors 1/4 and 3/4 and blue-sticker likelihoods 1/2 and 1/6",
-        "Compute both unnormalized weights as 1/8",
-        "Normalize by total weight 1/4 to obtain 1/2 each",
-        "Change the search strategy without treating the posterior as source confirmation or a unique decision rule"
+        "Start with the whole set",
+        "Find the new clue",
+        "Count the matching chairs from each room",
+        "Compare within the matching set",
+        "Change what you do next"
       ],
       "diagramStepNotes": [
-        "The priors apply only to the same-model returns in this task and on that day.",
-        "P(E|H_A)=1/2 and P(E|H_B)=1/6.",
-        "The A and B weights are exactly equal.",
-        "P(H_A|E)=P(H_B|E)=1/2.",
-        "Later related evidence must be modeled through the correct conditional relationship; the same evidence is not mechanically multiplied again."
+        "Ten chairs came from upstairs and thirty from downstairs. That accounts for all forty.",
+        "The chair still has a ring of blue tape around one foot.",
+        "Five of the ten upstairs chairs have blue tape. Five of the thirty downstairs chairs do too.",
+        "Five of the ten taped chairs came from each room.",
+        "Lucy and Jo call both rooms. They leave the chair where it is for now."
       ],
       "mapping": [
-        "B log pulled first → the action initially influenced by the prior.",
-        "Blue sticker → the current evidence E.",
-        "Two 1/8 notes → the unnormalized weights after incorporating the evidence.",
-        "A/B index pages side by side → the posterior changes the plan without confirming the source."
+        "All the chairs lent by each room → The chances before Lucy notices the tape.",
+        "Counting taped chairs from each room → Combine the initial source proportions with how common the clue is in each source."
       ],
-      "boundary": "A/B being mutually exclusive and exhaustive, and all numerical values, are assumptions for this task rather than universal frequencies. P(E|H) and P(H|E) must not be confused even when two numerical values happen to match here. Later evidence need not generally be independent, but its conditional relationship must be modeled correctly; probability updating also does not automatically specify a unique optimal action.",
-      "reflection": "Why is the blue sticker enough for Lin Ke to abandon “search only B first,” but still not enough for her to fill the source field with A?"
+      "boundary": "If someone chose a chair by its tape, the rooms' chairs were returned in a different order, or the tape was changed after sign-out, these probabilities may no longer fit. Looking at the same ring again adds no independent evidence.",
+      "reflection": "A school mixes ten red hats with twenty white ones. Three hats of each colour have a star sewn on. You pick one without looking and find a star. How do the chances for its colour change?"
     },
     "references": [
       {
@@ -16348,10 +16274,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "An unnumbered charging module sits on the repair bench, and Lin Ke needs to locate it in two thick service logs for batches A and B. The task record states that same-model returns that day come only from those two batches: about 1/4 from A and 3/4 from B. Those proportions are estimates only for the same-model returns in this task. Each log has dozens of pages, so she initially pulls out the B log and plans to search B first.\n\nWhen she turns the module over, she notices the corner of a blue quality-control sticker still attached to the back. The day’s batch record also states that if a module comes from A, the estimated probability of this blue sticker is 1/2; if it comes from B, the estimate is about 1/6. The sticker is more common under A, but Lin Ke does not treat that 1/2 directly as “the probability that the source is A.” She writes it on a note and leaves space for the other source.\n\nShe writes the mutually exclusive and exhaustive sources as H_A and H_B and labels the sticker evidence E. A’s unnormalized weight is 1/4×1/2=1/8. B’s is 3/4×1/6=1/8. The total weight is 1/4, so P(H_A|E)=1/2 and P(H_B|E)=1/2. In this problem, P(E|H_A) and P(H_A|E) happen to have the same numerical value, 1/2, but they are different conditional quantities.\n\nLin Ke pulls the A log onto the desk too. She pauses her original plan of searching B first and A only if needed. Both indexes let her look up interface batch codes by date, so she clips the relevant column in each and starts there. A had only a one-in-four chance; now it stands level with B. The dozens of pages in the B log no longer occupy her entire first search. The numbers on the note cannot fill the source field, but they are enough to bring the A book down from the shelf.\n\nThe interface code has not been checked yet; the blue sticker has already been used once. Lin Ke leaves its two weights on the note rather than multiplying them again, which would add no new clue about the source. She prepares to check the code records for both batches, but for now the note ends at 1/2 each. If the next information is related to the sticker, it must be handled together with what is already known about the sticker, rather than treated as unrelated evidence.\n\nThe module sits between the two logs, a corner of the blue sticker still on its back. Each 1/8 on the note leads to a 1/2, and one slip marks the index in each book. She starts down the interface-code column for the date, keeping both books open. The source field on the repair form remains blank.",
-    "storyBodyZh": "维修台上有一只掉了编号的同型号充电模块，林珂得在A、B两本厚检修记录里找它。任务记录明确这类当天返修件只来自A、B两批；其中A约占1/4，B约占3/4。这些比例只是眼前这批同型号返修件的估计。两本记录各有几十页，她原本把B本先抽出来，准备优先查B。\n\n翻模块时，她看见背面还粘着一角蓝色质检贴。当天批次记录另给出：若来自A，出现这种蓝贴的概率估为1/2；若来自B，约为1/6。蓝贴在A中更常见，但林珂没有把这个1/2直接当成“来源A的概率”，她把它记在便签上，给另一个来源也留了位置。\n\n她把来源写成互斥且穷尽的H_A、H_B，把蓝贴记为E。A的未归一化权重是1/4×1/2=1/8；B的是3/4×1/6=1/8。总权重1/4，所以P(H_A|E)=1/2，P(H_B|E)=1/2。这里P(E|H_A)和P(H_A|E)数值碰巧都为1/2，却是不同条件量。\n\n林珂把A记录本也抽到桌上。原来“先翻B，没找到再查A”的计划停了下来。两本索引都能先按日期查接口批次码，她把当天那一栏各夹一张纸，准备从这里往下找。A原本只有四分之一的把握，现在已经和B一样；几十页的B记录不再独占她的第一轮查找。便签上的数字还不足以填来源栏，却足以让A本从书架挪到手边。\n\n接口码还没查到，蓝贴已经用过一次。林珂把它的两项权重留在便签上，没有又乘一遍；那不会给来源增加一条新线索。她准备接着查两批的接口码记录，但便签暂时只算到各1/2。若下一条信息和蓝贴有关，它就得连同已知蓝贴一起处理，而不能再被当成一枚无关的贴纸。\n\n模块放在两本记录之间，背面的蓝贴还剩一角。便签上的两个1/8各引出一个1/2，A、B的索引页各夹着一张纸。她先沿当天的接口码栏找下去，两本书都没有收回。维修单上的来源栏依然空着。",
-    "explanation": "A’s weight is 1/4×1/2=1/8 and B’s is 3/4×1/6=1/8. The total weight is 1/4, so both posteriors are 1/2. P(E|H_A) and P(H_A|E) happen to be numerically equal here, but they have different definitions.\n\nLater evidence may be related to the blue sticker; any further update must use the correct conditional relationship. Posterior probabilities also do not uniquely determine the best search action.",
-    "explanationZh": "A权重1/4×1/2=1/8，B权重3/4×1/6=1/8；总权重1/4，因此后验各为1/2。P(E|H_A)与P(H_A|E)在本题数值恰相同，但定义不同。\n\n后续证据可以与蓝贴相关，更新时须使用正确的条件关系；后验概率本身也不唯一决定最优查找动作。"
+    "storyBody": "As Lucy pulled the folding chair out of the doorway, one foot scraped the floor. She bent down. A ring of blue tape was curling away at the edge. Jo looked round from the stairs. “I've got one more trip in me. Upstairs or down?”\n\nFor the afternoon book fair, they'd borrowed ten folding chairs from the activity room upstairs and thirty from the reading room downstairs. The chairs looked identical and had all been set out together. Before the fair opened, someone at the door had asked her to grab a chair from the mixed stack to wedge it open. She took one without looking at the legs or choosing a room. She'd planned to have Jo ask downstairs first. Thirty of the forty chairs had come from there, so it seemed the better place to try.\n\nLucy turned the chair over and looked at the tape. The front desk had counted the marked legs at sign-out so they'd know if a ring went missing. Five of the ten upstairs chairs had blue tape. So did five of the thirty from downstairs. Jo glanced at the sheet. “Half the ones upstairs had it. Upstairs, then?”\n\nLucy put the cap of her pen over both fives. There were ten taped chairs altogether. Tape was more common among the upstairs chairs, but there were far more chairs from downstairs, and each room had lent exactly five with tape. She pointed at the phone. “Don't carry it yet. You ask upstairs. I'll ask down here.”\n\nJo let go of the trolley and dialled the upstairs number. Lucy leaned the chair against the wall and gently held the curling end of the tape down with her shoe while she waited for someone to pick up.",
+    "storyBodyZh": "把折叠椅拖出门缝时，孟楠听见椅脚在地板上刮了一下。她弯下腰。一圈蓝胶带正翘着边。小乔从楼梯口探头：“我只再跑一趟。楼上还是楼下？”\n\n下午做旧书义卖，楼上的活动室借出十把折叠椅，楼下的阅览室借出三十把。椅子一模一样，进门后都混着摆。开场前有人面朝门口，请她从混好的椅堆里随手抽一把垫门。她当时没看椅脚，也没按房间挑。她原本想让小乔先去楼下问。四十把有三十把是楼下的，问那边更可能有收获。\n\n她把椅子翻过来，看着那圈蓝胶带。前台登记时特意数过带蓝胶带的椅脚，免得回头以为蹭掉一圈。楼上十把里有五把缠了蓝带，楼下三十把里也有五把。小乔瞥了一眼登记纸：“楼上一半都缠过。那就楼上？”\n\n孟楠用笔盖按住两个写着“五”的格子。有蓝带的一共十把。蓝带在楼上的椅子里更常见，楼下借出的椅子却多得多，两边实际缠蓝带的数一样。她指了指电话：“先别扛。你问楼上，我问楼下。”\n\n小乔放下推车，把楼上的号码按了出来。孟楠把椅子靠在门旁，用脚轻轻压住翘着的那截胶带，等电话里有人来接。",
+    "explanation": "Bayesian updating revises an initial probability in the light of new evidence. If the chair can be treated as an unselective pick from the forty mixed chairs and the tags still match the register, the initial chances are one in four for upstairs and three in four for downstairs. Once the blue tape is visible, compare only the ten chairs that fit the clue. Five came from each room. How often upstairs chairs have tape and how often a taped chair comes from upstairs answer different questions.",
+    "explanationZh": "贝叶斯更新是根据新证据调整原来的概率。在把这把椅子看作从混合的四十把中随手抽出、标记仍与登记相符的条件下，没看到蓝带前，楼上占四分之一，楼下占四分之三。看到蓝带后，只在十把符合线索的椅子里比较，两边各占五把。楼上椅子较容易有蓝带，和一把有蓝带的椅子较容易来自哪边，是两个方向的问题。"
   },
   {
     "id": "0611-mental-models",
