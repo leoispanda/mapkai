@@ -28537,35 +28537,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1022",
     "fieldTitle": "Occupational health and safety",
     "fieldTitleZh": "职业健康与安全",
-    "title": "A New Mask for Every Worker",
-    "titleZh": "发给每个人的一副新口罩",
-    "summary": "A furniture factory responds to stronger solvent fumes with better masks but never asks whether the fumes can be kept out of the workshop.",
-    "summaryZh": "家具厂每逢溶剂气味加重就换更好的口罩，却一直没有问，能否不让那股气味进入车间。",
+    "title": "The Streamer Beside the Worktable",
+    "titleZh": "工作台旁边的飘带",
+    "summary": "A book trolley catches the welcome streamer before the story festival opens. Before the next trip, Ada needs room for the trolley and a place for the sign.",
+    "summaryZh": "故事节还没开，送书车就勾歪了欢迎纸带。再过一趟前，许琴得给推车和招牌都找到地方。",
     "storyParagraphs": [
-      "A furniture factory cleaned coating equipment with an irritating solvent. When workers complained of headaches and odour, manager Luo bought new respirators, posted instructions, and required signatures. The export order was due in three weeks; changing equipment would stop production. The boxes of protective gear arrived overnight, making it appear that protection had been delivered to every face.",
-      "For several hot days the decision seemed enough. Supervisors photographed correct wear at shift start. Then work accelerated and vapour accumulated in the enclosed room. One worker's fit shifted while he moved material, and another cartridge stayed in service beyond its managed interval. Both felt unwell. Luo blamed personal carelessness and scheduled a longer class without reducing the source.",
-      "A temporary fan then failed during an evening cleaning task. Four workers left the room, production stopped, and the customer threatened to cancel. An occupational safety team found that the step might be removed from part of the process; a less hazardous suitable product could be assessed; remaining release could be enclosed and captured closer to its source. The factory had begun with the controls that depended most on continuous individual performance.",
-      "The buyer's cancellation notice arrived while Luo's restart key was already in the panel. He removed the key, stopped the process, paid the penalty, and involved operators in trials while the export order went elsewhere. One substitute damaged seals and was rejected rather than declared safe by wish. A second met the technical need under assessed conditions. Covers and source capture were installed for remaining release, with maintenance and exposure checks. The rejected substitute left a row of swollen seals on the trial bench. Operators photographed them and signed the selection record, so the export deadline could not turn a failed trial into an approved change.",
-      "Work layout, scheduling, procedures, and training supported the physical changes. Appropriate personal equipment remained for residual risk and specified tasks, selected and managed under competent practice. Temporary measures stayed during installation. The team checked whether each measure actually worked and whether workers could use and maintain it; no higher-level change became an excuse to abandon the rest.",
-      "The first redesigned shift produced fewer pieces, and Luo's quarterly bonus vanished. Yet the room no longer depended on every strap staying perfect for every minute. Workers reported one awkward cover, the engineer changed its hinge, and the report remained open until the next check confirmed the correction.",
-      "An unopened respirator carton still sat in the warehouse. Luo did not discard it. He moved it from the main room to a cabinet labelled MAINTENANCE AND RESIDUAL TASKS, then placed the failed fan belt on top of the old instruction poster."
+      "The trolley pulled the welcome sign crooked. The story festival opened in the morning. One streamer bearing the lettering hung among a row of paper strips. The corner of the trolley had put a sharp crease in it. Ada crouched to unhook it. She had wanted first-time volunteers to spot this table right from the entrance.",
+      "“Go a little slower on the next trip,” she told the teenager delivering the booklets. He was soon back with two boxes. He slowed down and kept an eye on the box sliding forward. The corner of the trolley still brushed the next streamer. Ada asked him to wait before making a third trip.",
+      "The decorator was reluctant to lose the whole row of colored paper. Ada stood at the entrance with him. From there they could see the entire panel behind the table. They took down the streamers that hung into the aisle, cut them into blocks of color, and fixed them flat to the panel with the letters. The assembled lettering would have to be laid out again. The decorator took off the scarf he had already put on.",
+      "They put the same two boxes on the same trolley and took it past the worktable along the same route. Ada could read “Welcome” from the entrance. As the boy went by, there was just a strip of empty space between the trolley corner and the table. In the morning, a volunteer who had never been there before walked straight to the table and helped the teenager with a box."
     ],
     "storyParagraphsZh": [
-      "家具厂用刺激性溶剂清洗喷涂设备。工人抱怨头痛和气味后，罗经理买来新口罩、贴说明、要求签字。出口订单三周后到期，改设备会停产；防护箱一夜送到，看起来保护已经交到每张脸上。",
-      "连续几个热日里，这个决定似乎够用。主管在开班时拍下正确佩戴照片，随后生产加速，蒸气在封闭房内累积。一名工人搬料时贴合移位，另一只滤盒又超过受控使用周期，两人都感到不适。罗经理把原因归为个人粗心，安排更长培训，却没有减少源头。",
-      "接着，临时风机在晚间清洗时停转，四名工人离开房间，生产中断，客户威胁取消。职业安全团队先删去部分流程中不必要的步骤，再为其他流程试验危害较低且适用的替代品；余下释放则在更靠近源头处封闭抽排。工厂原先先选了最依赖个人持续完美执行的办法。",
-      "客户取消通知送到时，罗经理的复工钥匙已经插进面板。他拔下钥匙，停住流程，支付违约金，让订单转走，并请操作员参与试用。一种替代品损坏密封，被拒绝，没有因愿望而宣布安全；第二种在评估条件下满足技术要求。余下释放加装盖罩与源头抽排，并安排维护与暴露检查。被拒替代品在试验台留下一排鼓起密封。操作员拍照并签进选择记录，出口期限不能把失败试用改写成获准变更。",
-      "工作布局、排班、程序和培训支持物理改造。合适个人防护仍用于残余风险和特定任务，由胜任人员选择管理；安装期间临时措施继续。团队检查每项是否有效、工人能否使用维护，没有因做了靠前措施就抛弃其他保护。",
-      "改造后第一班产量较少，罗经理季度奖金归零，房间却不再依赖每根带子每分钟都完美。工人报告一只盖罩妨碍操作，工程师调整铰链；报告保持开启，直到复查确认改变有效。",
-      "仓库仍有一箱未拆口罩。罗经理没有丢掉，只把它从主车间移到“检修与残余任务”柜，再将坏掉的风机皮带压在旧说明海报上。"
+      "手推车把“欢迎”拖歪了。故事节明早开门，那条印着欢迎词的长纸带从桌边垂下来，给车角勾出一道尖尖的折痕。许琴蹲下来，把纸带从车角摘掉。她原本就想让第一次来的志愿者从门口认出这张桌子。",
+      "“下一趟慢一点。”她对送册子的少年说。不一会儿他又推着两箱书回来了。他放慢了，眼睛盯着正往前滑的纸盒。车角还是擦到了旁边另一条纸带。许琴把第三趟先拦了下来。",
+      "布置员舍不得整排色纸。许琴跟他站到门边，从那里能看见工作台后的整块背板。两人把垂进过道的纸带一条条拆下，剪成色块，和字一起贴平在背板上。拼好的字要重排一遍，布置员把已经戴上的围巾取了下来。",
+      "他们用同一辆车装上刚才那两箱书，照原路推过工作台。许琴站在门边看得见“欢迎”。少年从她面前经过时，车角和工作台之间只剩一条空缝。第二天，一个从没来过的志愿者进门就找到了桌子，还帮少年接过了一箱书。"
     ],
     "conceptName": "Hierarchy of controls",
     "conceptNameZh": "控制层级",
     "explanationParagraphs": [
-      "The hierarchy of controls prioritizes elimination, substitution, engineering controls, administrative controls, and personal protective equipment when managing occupational hazards. Source and engineering measures usually depend less on constant perfect behaviour but require validation, maintenance, and monitoring. Lower levels still address residual risk or provide temporary protection. Practice often needs multiple controls, worker participation, and review rather than placing responsibility only on individuals."
+      "The hierarchy of controls ranks measures by how directly they generally reduce exposure. First consider removing the hazard, then replacing it with a less hazardous material or process, or using engineering controls to put a barrier between people and the hazard. Administrative controls change how people work through things like procedures, reminders or training. Personal protective equipment protects workers who are still exposed. The trolley could still catch paper after slowing down. Taking down the streamers that hung into the aisle removed that particular snag along the route."
     ],
     "explanationParagraphsZh": [
-      "控制层级管理职业危险时，依次优先考虑消除、替代、工程控制、行政控制和个人防护装备。靠近源头的措施通常较少依赖每个人持续完美执行，但需验证、维护和监测；较低层措施仍可处理残余风险或作为临时保护。实践常需多重控制、工人参与和定期复核，而非把责任只放在个人。"
+      "控制层级按措施通常能多直接地减少暴露来排序。优先考虑消除危险源，其次用危害较小的东西或做法替代，再考虑用工程措施把人与危险隔开。管理措施靠流程、提醒和培训改变做法，个人防护用品保护仍然暴露的人。许琴发现，放慢车速仍可能擦到纸带。把飘到过道里的纸带拆掉，就消除了这一路段上车角勾住纸带的机会。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28575,11 +28569,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先说清要控制哪一种接触，再看哪种措施能直接改变它。",
+      "diagramTitle": "看见纸带怎样被勾住，再改布置",
+      "diagramSteps": [
+        "认清接触在哪里发生",
+        "看提醒能改变什么",
+        "把危险源和原本的用途分开",
+        "移走会被勾住的纸带",
+        "在原来的用法下核对"
+      ],
+      "diagramStepNotes": [
+        "纸带垂进过道，车角勾住长条，欢迎词歪了。",
+        "少年减了速，纸带仍在车角经过的地方。",
+        "志愿者要一眼认出桌子，字和颜色可以贴到背板。",
+        "拆下悬垂的长条，把剪好的色纸贴平。",
+        "同一辆车、两箱书和同一条路，车边空出来，门口仍读得到字。"
+      ],
+      "mapping": [
+        "提醒减速 → 管理措施，效果取决于个人怎样推车。",
+        "拆掉过道里的垂带 → 消除这一路段上能被车勾住的纸带。",
+        "照原路线推车 → 核对接触机会和原来的用途。"
+      ],
+      "boundary": "控制层级表达一般的优先顺序。现场可同时采用多种措施，并核查改动后的新风险。移走纸带只解决这一处勾挂，仍需照看推车经过时的其他接触。",
+      "reflection": "办公室发材料时，排队的人老是碰到放在通道里的宣传架。团队可以在地上加一条提醒线，也可以把资料平铺到壁龛里的台面上。哪一个方案直接改变了接触机会？你会怎样确认来人仍能找到资料？"
+    },
+    "module": {
+      "intro": "Identify the contact that creates the risk and ask which measure can change it directly.",
+      "diagramTitle": "See how the streamer gets caught and change the layout",
+      "diagramSteps": [
+        "Find where the contact happens",
+        "See what a reminder changes",
+        "Keep the purpose in view",
+        "Remove the part that can catch",
+        "Check it under the original conditions"
+      ],
+      "diagramStepNotes": [
+        "The streamer hangs into the aisle. The trolley catches it and pulls the letters crooked.",
+        "The boy slows down. The streamer still hangs where the trolley passes.",
+        "Volunteers need to spot the table. The colors and letters can go on the panel.",
+        "Take down the streamers in the aisle and put the paper flat on the panel.",
+        "The same trolley and two boxes pass along the same route. The gap is clear and the sign is visible."
+      ],
+      "mapping": [
+        "A reminder to slow down → An administrative control that depends on how the person pushes the trolley.",
+        "Taking the hanging streamers out of the aisle → Eliminating the source of that snag.",
+        "Repeating the original delivery → Checking both contact and the original purpose."
+      ],
+      "boundary": "The hierarchy gives a general order of preference. A workplace can combine controls and check whether a change brings new risks. Removing the streamers solves this particular snag, and people still need to account for other contacts along the route.",
+      "reflection": "People joining a queue for office handouts keep bumping a brochure stand in the aisle. Staff could mark a caution line or put the handouts on a counter in an alcove. Which change directly alters the chance of contact, and how would you check whether visitors can still find the handouts?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "A furniture factory cleaned coating equipment with an irritating solvent. When workers complained of headaches and odour, manager Luo bought new respirators, posted instructions, and required signatures. The export order was due in three weeks; changing equipment would stop production. The boxes of protective gear arrived overnight, making it appear that protection had been delivered to every face.\n\nFor several hot days the decision seemed enough. Supervisors photographed correct wear at shift start. Then work accelerated and vapour accumulated in the enclosed room. One worker's fit shifted while he moved material, and another cartridge stayed in service beyond its managed interval. Both felt unwell. Luo blamed personal carelessness and scheduled a longer class without reducing the source.\n\nA temporary fan then failed during an evening cleaning task. Four workers left the room, production stopped, and the customer threatened to cancel. An occupational safety team found that the step might be removed from part of the process; a less hazardous suitable product could be assessed; remaining release could be enclosed and captured closer to its source. The factory had begun with the controls that depended most on continuous individual performance.\n\nThe buyer's cancellation notice arrived while Luo's restart key was already in the panel. He removed the key, stopped the process, paid the penalty, and involved operators in trials while the export order went elsewhere. One substitute damaged seals and was rejected rather than declared safe by wish. A second met the technical need under assessed conditions. Covers and source capture were installed for remaining release, with maintenance and exposure checks. The rejected substitute left a row of swollen seals on the trial bench. Operators photographed them and signed the selection record, so the export deadline could not turn a failed trial into an approved change.\n\nWork layout, scheduling, procedures, and training supported the physical changes. Appropriate personal equipment remained for residual risk and specified tasks, selected and managed under competent practice. Temporary measures stayed during installation. The team checked whether each measure actually worked and whether workers could use and maintain it; no higher-level change became an excuse to abandon the rest.\n\nThe first redesigned shift produced fewer pieces, and Luo's quarterly bonus vanished. Yet the room no longer depended on every strap staying perfect for every minute. Workers reported one awkward cover, the engineer changed its hinge, and the report remained open until the next check confirmed the correction.\n\nAn unopened respirator carton still sat in the warehouse. Luo did not discard it. He moved it from the main room to a cabinet labelled MAINTENANCE AND RESIDUAL TASKS, then placed the failed fan belt on top of the old instruction poster.",
-    "storyBodyZh": "家具厂用刺激性溶剂清洗喷涂设备。工人抱怨头痛和气味后，罗经理买来新口罩、贴说明、要求签字。出口订单三周后到期，改设备会停产；防护箱一夜送到，看起来保护已经交到每张脸上。\n\n连续几个热日里，这个决定似乎够用。主管在开班时拍下正确佩戴照片，随后生产加速，蒸气在封闭房内累积。一名工人搬料时贴合移位，另一只滤盒又超过受控使用周期，两人都感到不适。罗经理把原因归为个人粗心，安排更长培训，却没有减少源头。\n\n接着，临时风机在晚间清洗时停转，四名工人离开房间，生产中断，客户威胁取消。职业安全团队先删去部分流程中不必要的步骤，再为其他流程试验危害较低且适用的替代品；余下释放则在更靠近源头处封闭抽排。工厂原先先选了最依赖个人持续完美执行的办法。\n\n客户取消通知送到时，罗经理的复工钥匙已经插进面板。他拔下钥匙，停住流程，支付违约金，让订单转走，并请操作员参与试用。一种替代品损坏密封，被拒绝，没有因愿望而宣布安全；第二种在评估条件下满足技术要求。余下释放加装盖罩与源头抽排，并安排维护与暴露检查。被拒替代品在试验台留下一排鼓起密封。操作员拍照并签进选择记录，出口期限不能把失败试用改写成获准变更。\n\n工作布局、排班、程序和培训支持物理改造。合适个人防护仍用于残余风险和特定任务，由胜任人员选择管理；安装期间临时措施继续。团队检查每项是否有效、工人能否使用维护，没有因做了靠前措施就抛弃其他保护。\n\n改造后第一班产量较少，罗经理季度奖金归零，房间却不再依赖每根带子每分钟都完美。工人报告一只盖罩妨碍操作，工程师调整铰链；报告保持开启，直到复查确认改变有效。\n\n仓库仍有一箱未拆口罩。罗经理没有丢掉，只把它从主车间移到“检修与残余任务”柜，再将坏掉的风机皮带压在旧说明海报上。",
-    "explanation": "The hierarchy of controls prioritizes elimination, substitution, engineering controls, administrative controls, and personal protective equipment when managing occupational hazards. Source and engineering measures usually depend less on constant perfect behaviour but require validation, maintenance, and monitoring. Lower levels still address residual risk or provide temporary protection. Practice often needs multiple controls, worker participation, and review rather than placing responsibility only on individuals.",
-    "explanationZh": "控制层级管理职业危险时，依次优先考虑消除、替代、工程控制、行政控制和个人防护装备。靠近源头的措施通常较少依赖每个人持续完美执行，但需验证、维护和监测；较低层措施仍可处理残余风险或作为临时保护。实践常需多重控制、工人参与和定期复核，而非把责任只放在个人。"
+    "storyBody": "The trolley pulled the welcome sign crooked. The story festival opened in the morning. One streamer bearing the lettering hung among a row of paper strips. The corner of the trolley had put a sharp crease in it. Ada crouched to unhook it. She had wanted first-time volunteers to spot this table right from the entrance.\n\n“Go a little slower on the next trip,” she told the teenager delivering the booklets. He was soon back with two boxes. He slowed down and kept an eye on the box sliding forward. The corner of the trolley still brushed the next streamer. Ada asked him to wait before making a third trip.\n\nThe decorator was reluctant to lose the whole row of colored paper. Ada stood at the entrance with him. From there they could see the entire panel behind the table. They took down the streamers that hung into the aisle, cut them into blocks of color, and fixed them flat to the panel with the letters. The assembled lettering would have to be laid out again. The decorator took off the scarf he had already put on.\n\nThey put the same two boxes on the same trolley and took it past the worktable along the same route. Ada could read “Welcome” from the entrance. As the boy went by, there was just a strip of empty space between the trolley corner and the table. In the morning, a volunteer who had never been there before walked straight to the table and helped the teenager with a box.",
+    "storyBodyZh": "手推车把“欢迎”拖歪了。故事节明早开门，那条印着欢迎词的长纸带从桌边垂下来，给车角勾出一道尖尖的折痕。许琴蹲下来，把纸带从车角摘掉。她原本就想让第一次来的志愿者从门口认出这张桌子。\n\n“下一趟慢一点。”她对送册子的少年说。不一会儿他又推着两箱书回来了。他放慢了，眼睛盯着正往前滑的纸盒。车角还是擦到了旁边另一条纸带。许琴把第三趟先拦了下来。\n\n布置员舍不得整排色纸。许琴跟他站到门边，从那里能看见工作台后的整块背板。两人把垂进过道的纸带一条条拆下，剪成色块，和字一起贴平在背板上。拼好的字要重排一遍，布置员把已经戴上的围巾取了下来。\n\n他们用同一辆车装上刚才那两箱书，照原路推过工作台。许琴站在门边看得见“欢迎”。少年从她面前经过时，车角和工作台之间只剩一条空缝。第二天，一个从没来过的志愿者进门就找到了桌子，还帮少年接过了一箱书。",
+    "explanation": "The hierarchy of controls ranks measures by how directly they generally reduce exposure. First consider removing the hazard, then replacing it with a less hazardous material or process, or using engineering controls to put a barrier between people and the hazard. Administrative controls change how people work through things like procedures, reminders or training. Personal protective equipment protects workers who are still exposed. The trolley could still catch paper after slowing down. Taking down the streamers that hung into the aisle removed that particular snag along the route.",
+    "explanationZh": "控制层级按措施通常能多直接地减少暴露来排序。优先考虑消除危险源，其次用危害较小的东西或做法替代，再考虑用工程措施把人与危险隔开。管理措施靠流程、提醒和培训改变做法，个人防护用品保护仍然暴露的人。许琴发现，放慢车速仍可能擦到纸带。把飘到过道里的纸带拆掉，就消除了这一路段上车角勾住纸带的机会。"
   },
   {
     "id": "1022-swiss-cheese-model",
@@ -28588,33 +28632,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1022",
     "fieldTitle": "Occupational health and safety",
     "fieldTitleZh": "职业健康与安全",
-    "title": "The Night Shift When Five Defences Were Open",
-    "titleZh": "五道防线同时开着的夜班",
-    "summary": "After a packaging-machine injury, the manager blames the worker who pressed the final button; the investigation finds aligned gaps in five earlier defences.",
-    "summaryZh": "包装机伤人后，厂长只责怪最后按下按钮的工人，调查却在更早的五个环节里找到彼此对齐的缺口。",
+    "title": "The Puddle Around the Corner",
+    "titleZh": "拐角那块水",
+    "summary": "Two books slide to the end of a box on the turn. Grace finds the warning sign after she walks around the open door.",
+    "summaryZh": "拐角前，书在箱里滑了一下。徐晶绕到敞开的门后，才看见那张该在转弯前看见的牌。",
     "storyParagraphs": [
-      "During a night-shift blockage, an operator restarted a packaging machine while a mechanic's hand remained inside the guarded area. The mechanic injured two fingers. Plant director Han announced the cause before sunrise: the operator had failed to look. A retraining notice and penalty could reopen the line by noon, protecting the month's production bonus. The injured mechanic left for treatment while co-workers cleaned blood from the guard edge. Han's production board continued counting cartons, and the customer called every hour for a restart time.",
-      "Investigator Mei followed the path backward. A guard door had been tied open because it caused nuisance stops; a position sensor had awaited parts for weeks; a busy supervisor pre-signed work permits; one lamp was broken; and the output reward favoured rapid clearing. None of those conditions alone guaranteed injury, and the operator's action still mattered. That night their openings aligned long enough for the restart to reach the mechanic.",
-      "Han removed the cord from the door and declared the problem fixed. During a trial, the unrepaired sensor accepted another false state. Mei stopped the line again. The customer imposed a late fee, workers lost a shift, and Han could no longer reduce the incident to the last hand on the button. Five red defect tags appeared on the machine and its surrounding system. Han offered to pay the mechanic privately if the line reopened before the inspector returned. Mei wrote the offer into the incident record and placed the first red tag over the production clock.",
-      "The factory repaired and tested the interlock, addressed the nuisance-stop cause, changed permit timing, restored lighting, and gave workers credible stop authority. It reviewed whether apparently separate barriers shared power, information, maintenance, or incentives that could defeat them together. Adding another form was rejected when a floor trial showed supervisors would pre-sign it like the first.",
-      "Near misses and small deviations entered weekly review. Accountability distinguished deliberate misconduct, understandable error, and pressure created by the system without erasing individual duty. Response and recovery were also tested. Each measure had an owner and a check date; a layer remained on the chart only if people could show that it still interrupted the path. A later near miss involved no injury but exposed another weak handover. Because the weekly meeting examined it, a repair happened before the next night shift. The report carried no employee's name on its cover, only the path that had remained open.",
-      "Before restart, Mei hung the five red tags on the door, sensor, permit board, lamp, and bonus notice. One was removed after each verified repair. Han reached for all five at once, then lowered his hand. The final tag came down three days later, leaving five separate red strings."
+      "The trolley was already moving slowly. Two books still slid to one end of the box. A wheel slipped as Grace turned. She steadied the trolley and looked down at the little puddle. She walked around the open door and saw the “Wet floor ahead” sign. All she'd seen on the way in was the other side of the door.",
+      "Her coworker brought a cloth, hoping to dry the floor before the next load arrived. Grace wheeled the trolley back a little. That morning the umbrella stand had been moved to the top of a short set of steps down the hall to make room for a library-card sign-up. She watched a visitor carry a dripping umbrella toward it, leaving wet spots from the entrance to the turn. The mat that used to catch drips at the entrance was now propping up a wobbly leg of the sign-up table.",
+      "They couldn't take down the table. The line already reached the entrance. The two of them cleared a spot for umbrellas by the door, returned the mat to the entrance to the hall, and took the sign off the door to hang it where people could see it before the turn. They wiped up the wet spots that were already there. The books would be a few minutes late. Grace asked a coworker to tell the people waiting for them.",
+      "The door was still open. The next visitor put away their umbrella just inside and left dark shoe prints on the mat. As Grace walked on, she saw a single drop fall from someone's sleeve. She wiped it up, then followed the usual route with the person bringing the next load of books. This time they both saw the sign before they reached the turn."
     ],
     "storyParagraphsZh": [
-      "夜班包装机堵料时，操作员重新启动，维修工的手仍在防护区内，两根手指受伤。厂长韩立天亮前便宣布原因：操作员没有看见同事。只要再培训并处罚最后按按钮的人，中午就能复产，保住本月产量奖金。维修工离厂接受处理，同事擦去护门边的血迹。韩立的产量板仍在计算纸箱，客户每小时来电追问复工时间。",
-      "调查员梅琳沿危险路径向前追溯。护门因频繁误停被绳子绑开，位置传感器等配件数周，忙碌主管预签工作许可，一盏灯坏着，产量奖励又鼓励快速清堵。任何一项都不必然造成伤害，操作员动作也仍重要；那一夜，它们的开口对齐得足够久。",
-      "韩立解下护门绳，宣布问题已解决。试车时，没修好的传感器又接受错误状态，梅琳再次停线。客户收取延误费，工人损失一个班次，韩立也无法再把事故缩成按钮上的最后一只手。机器与周围系统出现五张红色缺陷标签。韩立提出私下赔偿，只求检查员回来前复线。梅琳把提议写进事故记录，把第一张红牌贴在生产时钟上。",
-      "工厂修复并测试联锁，处理误停原因，改变许可时间，恢复照明，也给员工可信停机权限；同时检查看似不同的阻挡是否共用电源、信息、维护或奖励，以免一起失效。有人提议再加表格，现场试填却发现主管仍会预签，于是作罢。",
-      "险情与小偏离进入每周复核。问责区分故意行为、可理解失误和系统压力，不取消个人责任；响应与恢复也接受试验。每项措施有负责人和复查日期，只有能展示它仍会截断路径，才继续留在图上。后来一次险情无人受伤，却暴露另一处交接薄弱。周会因此在下个夜班前完成修理。报告封面没有员工姓名，只画着仍未截断的路径。",
-      "复工前，梅琳把五张红牌分别挂在护门、传感器、许可板、灯架和奖金公告上。每验证修好一处才取下一张。韩立曾伸手想全部扯掉，又放下；最后一张三天后才取下，留下五根分开的红绳。"
+      "推车已经慢了，两本书还是在盒子里滑到了同一头。徐晶在拐角扶稳车，一低头才看见那一小摊水。她绕到敞开的门后，才看见那张“前方地湿”的纸牌。推车过来时，她只能看见门板的另一面。",
+      "馆里的同事拿来擦地布，想赶在下一车书来前把地擦好。徐晶把车往回推了一点。早上为了给来办读书证的人腾地方，门口的伞架搬到了走廊里，一段台阶上面。她看着一个来办证的人提着滴水的伞往那边走，从入口到拐角留了几点湿印。走廊入口原来有块吸水垫，早上被人拿去垫登记桌晃动的桌脚了。",
+      "那天不能把登记桌撤掉，队伍已经排到了门口。两个人在门边腾出一块放伞的位置，把吸水垫放回走廊入口，又把提醒牌从门上取下来，挂到还没拐弯就能看到的地方。地上已经有的几处水也得擦掉。搬书得迟几分钟，徐晶托同事去跟等书的人说一声。",
+      "门仍然开着。下一个来办证的人进门就收了伞，鞋底的水在垫子上留了几个黑印。再往里走时，徐晶看见又有人从袖口落了一滴水。她把水擦了，再和推书的人一起沿原路走。这次两个人还没到拐角，就都看见了那张提醒牌。"
     ],
     "conceptName": "Swiss cheese model",
     "conceptNameZh": "瑞士奶酪模型",
     "explanationParagraphs": [
-      "The Swiss cheese model represents safety as several defensive layers, each with weaknesses that vary over time. When gaps align, a hazard can pass through and cause harm. It connects front-line errors with latent design, maintenance, organizational, and management conditions. Effective use goes beyond adding layers or blaming the last person by examining independence, common causes, maintenance, near-miss learning, fair accountability, and recovery."
+      "The Swiss cheese model pictures each layer of protection as a slice with holes. Any layer can miss some cases, and its gaps can change with the conditions. Storing umbrellas near the entrance limits where wet ones drip. The mat catches water carried in, and the sign gives people an earlier warning. The library had several gaps on the same rainy day, and the trolley met a puddle at the turn. After the layers were restored, someone still needed to notice and wipe up the next drop."
     ],
     "explanationParagraphsZh": [
-      "瑞士奶酪模型把安全理解为多道防御层，每层都有随时间变化的弱点；当缺口对齐，危险可穿过并造成事故。它把前线失误同潜伏的设计、维护、组织和管理条件连接起来。有效应用不是只增加层数或责怪最后一人，还要检查独立性、共因、维护、险情学习、公平问责与恢复。"
+      "瑞士奶酪模型把每一层防护比作一片有孔的奶酪。某一层只能挡住部分情形，现场的变化还会让缺口出现、移位或暂时消失。放伞处原本能缩短湿伞经过的路，垫子接鞋底或伞尖带进来的水，提醒牌让人及早留意。馆里在同一个雨天遇到几处缺口，书车到了拐角才碰见水。恢复不同层的作用之后，新的水滴仍需有人发现和处理。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28624,11 +28664,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "沿着一次事件的路径，找哪些防护原本应该在哪一步起作用。",
+      "diagramTitle": "那摊水怎样到了拐角",
+      "diagramSteps": [
+        "从险些出事的地方往回找",
+        "看水怎样进来",
+        "找这条路上失去作用的防护",
+        "恢复各层的作用",
+        "在相同条件下看哪些地方还会漏"
+      ],
+      "diagramStepNotes": [
+        "书滑向箱的一头，徐晶稳住车才看见水。",
+        "伞架搬远了，湿伞在走廊留下水点。",
+        "垫子移作别用，敞开的门把提醒牌藏在了另一面。",
+        "入口腾出放伞处，垫子归位，提示放到转弯前，积水擦掉。",
+        "下雨时有人收伞、垫子接住鞋底的水，提醒牌看得见，仍有一滴袖口的水要擦。"
+      ],
+      "mapping": [
+        "放伞处、吸水垫和提醒牌 → 承担不同作用的防护。",
+        "借走垫子、迁走伞架、牌子藏到门后 → 同一时段露出的缺口。",
+        "书车滑动 → 几处缺口凑到一起后显现的后果。"
+      ],
+      "boundary": "同一场布置改变了多个防护条件，不能把各层当成一定互不影响。模型帮助查找脱漏可能怎样叠加，事故成因和各层的实际作用还要靠现场证据核对。",
+      "reflection": "手工展把几张外观相似的作品运到两层展厅。一张作品错放时，你会去看哪些原本能在不同环节发现错误的办法？两张都从同一份旧名单抄来的核对表有什么共同缺口？"
+    },
+    "module": {
+      "intro": "Follow an event back through the places where something could have stopped it.",
+      "diagramTitle": "How the puddle reached the turn",
+      "diagramSteps": [
+        "Start with what nearly happened",
+        "Follow the water back",
+        "Find the protections that missed it",
+        "Restore the roles of the different layers",
+        "Check under the same conditions"
+      ],
+      "diagramStepNotes": [
+        "The books slide. Grace steadies the trolley and sees the puddle.",
+        "The umbrella stand has moved and a wet umbrella leaves a trail along the hall.",
+        "The mat is being used elsewhere. The open door hides the sign.",
+        "Put umbrella storage and the mat at the entrance. Make the sign visible before the turn and wipe up existing water.",
+        "It is still raining. The mat catches water, the sign is visible, and a drop from a sleeve still needs to be wiped up."
+      ],
+      "mapping": [
+        "Umbrella storage, mat and sign → Protections that each do different work.",
+        "Mat borrowed, umbrella stand moved and sign hidden → Gaps present at the same time.",
+        "Trolley sliding at the turn → The visible effect when the gaps line up."
+      ],
+      "boundary": "One change to the layout affected several protections, so do not assume the layers are independent. The model helps find how gaps may combine. Evidence from the event is needed to establish what actually happened and how each layer performed.",
+      "reflection": "A makers’ exhibition sends several similar-looking pieces to two floors. When a piece goes to the wrong display, what checks could have caught the error at different points? What weakness do two checklists share if both were copied from the same outdated list?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "During a night-shift blockage, an operator restarted a packaging machine while a mechanic's hand remained inside the guarded area. The mechanic injured two fingers. Plant director Han announced the cause before sunrise: the operator had failed to look. A retraining notice and penalty could reopen the line by noon, protecting the month's production bonus. The injured mechanic left for treatment while co-workers cleaned blood from the guard edge. Han's production board continued counting cartons, and the customer called every hour for a restart time.\n\nInvestigator Mei followed the path backward. A guard door had been tied open because it caused nuisance stops; a position sensor had awaited parts for weeks; a busy supervisor pre-signed work permits; one lamp was broken; and the output reward favoured rapid clearing. None of those conditions alone guaranteed injury, and the operator's action still mattered. That night their openings aligned long enough for the restart to reach the mechanic.\n\nHan removed the cord from the door and declared the problem fixed. During a trial, the unrepaired sensor accepted another false state. Mei stopped the line again. The customer imposed a late fee, workers lost a shift, and Han could no longer reduce the incident to the last hand on the button. Five red defect tags appeared on the machine and its surrounding system. Han offered to pay the mechanic privately if the line reopened before the inspector returned. Mei wrote the offer into the incident record and placed the first red tag over the production clock.\n\nThe factory repaired and tested the interlock, addressed the nuisance-stop cause, changed permit timing, restored lighting, and gave workers credible stop authority. It reviewed whether apparently separate barriers shared power, information, maintenance, or incentives that could defeat them together. Adding another form was rejected when a floor trial showed supervisors would pre-sign it like the first.\n\nNear misses and small deviations entered weekly review. Accountability distinguished deliberate misconduct, understandable error, and pressure created by the system without erasing individual duty. Response and recovery were also tested. Each measure had an owner and a check date; a layer remained on the chart only if people could show that it still interrupted the path. A later near miss involved no injury but exposed another weak handover. Because the weekly meeting examined it, a repair happened before the next night shift. The report carried no employee's name on its cover, only the path that had remained open.\n\nBefore restart, Mei hung the five red tags on the door, sensor, permit board, lamp, and bonus notice. One was removed after each verified repair. Han reached for all five at once, then lowered his hand. The final tag came down three days later, leaving five separate red strings.",
-    "storyBodyZh": "夜班包装机堵料时，操作员重新启动，维修工的手仍在防护区内，两根手指受伤。厂长韩立天亮前便宣布原因：操作员没有看见同事。只要再培训并处罚最后按按钮的人，中午就能复产，保住本月产量奖金。维修工离厂接受处理，同事擦去护门边的血迹。韩立的产量板仍在计算纸箱，客户每小时来电追问复工时间。\n\n调查员梅琳沿危险路径向前追溯。护门因频繁误停被绳子绑开，位置传感器等配件数周，忙碌主管预签工作许可，一盏灯坏着，产量奖励又鼓励快速清堵。任何一项都不必然造成伤害，操作员动作也仍重要；那一夜，它们的开口对齐得足够久。\n\n韩立解下护门绳，宣布问题已解决。试车时，没修好的传感器又接受错误状态，梅琳再次停线。客户收取延误费，工人损失一个班次，韩立也无法再把事故缩成按钮上的最后一只手。机器与周围系统出现五张红色缺陷标签。韩立提出私下赔偿，只求检查员回来前复线。梅琳把提议写进事故记录，把第一张红牌贴在生产时钟上。\n\n工厂修复并测试联锁，处理误停原因，改变许可时间，恢复照明，也给员工可信停机权限；同时检查看似不同的阻挡是否共用电源、信息、维护或奖励，以免一起失效。有人提议再加表格，现场试填却发现主管仍会预签，于是作罢。\n\n险情与小偏离进入每周复核。问责区分故意行为、可理解失误和系统压力，不取消个人责任；响应与恢复也接受试验。每项措施有负责人和复查日期，只有能展示它仍会截断路径，才继续留在图上。后来一次险情无人受伤，却暴露另一处交接薄弱。周会因此在下个夜班前完成修理。报告封面没有员工姓名，只画着仍未截断的路径。\n\n复工前，梅琳把五张红牌分别挂在护门、传感器、许可板、灯架和奖金公告上。每验证修好一处才取下一张。韩立曾伸手想全部扯掉，又放下；最后一张三天后才取下，留下五根分开的红绳。",
-    "explanation": "The Swiss cheese model represents safety as several defensive layers, each with weaknesses that vary over time. When gaps align, a hazard can pass through and cause harm. It connects front-line errors with latent design, maintenance, organizational, and management conditions. Effective use goes beyond adding layers or blaming the last person by examining independence, common causes, maintenance, near-miss learning, fair accountability, and recovery.",
-    "explanationZh": "瑞士奶酪模型把安全理解为多道防御层，每层都有随时间变化的弱点；当缺口对齐，危险可穿过并造成事故。它把前线失误同潜伏的设计、维护、组织和管理条件连接起来。有效应用不是只增加层数或责怪最后一人，还要检查独立性、共因、维护、险情学习、公平问责与恢复。"
+    "storyBody": "The trolley was already moving slowly. Two books still slid to one end of the box. A wheel slipped as Grace turned. She steadied the trolley and looked down at the little puddle. She walked around the open door and saw the “Wet floor ahead” sign. All she'd seen on the way in was the other side of the door.\n\nHer coworker brought a cloth, hoping to dry the floor before the next load arrived. Grace wheeled the trolley back a little. That morning the umbrella stand had been moved to the top of a short set of steps down the hall to make room for a library-card sign-up. She watched a visitor carry a dripping umbrella toward it, leaving wet spots from the entrance to the turn. The mat that used to catch drips at the entrance was now propping up a wobbly leg of the sign-up table.\n\nThey couldn't take down the table. The line already reached the entrance. The two of them cleared a spot for umbrellas by the door, returned the mat to the entrance to the hall, and took the sign off the door to hang it where people could see it before the turn. They wiped up the wet spots that were already there. The books would be a few minutes late. Grace asked a coworker to tell the people waiting for them.\n\nThe door was still open. The next visitor put away their umbrella just inside and left dark shoe prints on the mat. As Grace walked on, she saw a single drop fall from someone's sleeve. She wiped it up, then followed the usual route with the person bringing the next load of books. This time they both saw the sign before they reached the turn.",
+    "storyBodyZh": "推车已经慢了，两本书还是在盒子里滑到了同一头。徐晶在拐角扶稳车，一低头才看见那一小摊水。她绕到敞开的门后，才看见那张“前方地湿”的纸牌。推车过来时，她只能看见门板的另一面。\n\n馆里的同事拿来擦地布，想赶在下一车书来前把地擦好。徐晶把车往回推了一点。早上为了给来办读书证的人腾地方，门口的伞架搬到了走廊里，一段台阶上面。她看着一个来办证的人提着滴水的伞往那边走，从入口到拐角留了几点湿印。走廊入口原来有块吸水垫，早上被人拿去垫登记桌晃动的桌脚了。\n\n那天不能把登记桌撤掉，队伍已经排到了门口。两个人在门边腾出一块放伞的位置，把吸水垫放回走廊入口，又把提醒牌从门上取下来，挂到还没拐弯就能看到的地方。地上已经有的几处水也得擦掉。搬书得迟几分钟，徐晶托同事去跟等书的人说一声。\n\n门仍然开着。下一个来办证的人进门就收了伞，鞋底的水在垫子上留了几个黑印。再往里走时，徐晶看见又有人从袖口落了一滴水。她把水擦了，再和推书的人一起沿原路走。这次两个人还没到拐角，就都看见了那张提醒牌。",
+    "explanation": "The Swiss cheese model pictures each layer of protection as a slice with holes. Any layer can miss some cases, and its gaps can change with the conditions. Storing umbrellas near the entrance limits where wet ones drip. The mat catches water carried in, and the sign gives people an earlier warning. The library had several gaps on the same rainy day, and the trolley met a puddle at the turn. After the layers were restored, someone still needed to notice and wipe up the next drop.",
+    "explanationZh": "瑞士奶酪模型把每一层防护比作一片有孔的奶酪。某一层只能挡住部分情形，现场的变化还会让缺口出现、移位或暂时消失。放伞处原本能缩短湿伞经过的路，垫子接鞋底或伞尖带进来的水，提醒牌让人及早留意。馆里在同一个雨天遇到几处缺口，书车到了拐角才碰见水。恢复不同层的作用之后，新的水滴仍需有人发现和处理。"
   },
   {
     "id": "1022-normalisation-of-deviance",
@@ -28637,33 +28727,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1022",
     "fieldTitle": "Occupational health and safety",
     "fieldTitleZh": "职业健康与安全",
-    "title": "The Lifeboat That Had Never Been Needed",
-    "titleZh": "从未用过的救生艇",
-    "summary": "A ferry gradually skips lifeboat checks to depart on time; years without an emergency become the strongest reason to keep skipping them.",
-    "summaryZh": "渡船为了准点开航，逐渐省掉救生艇检查；多年没有事故，反而成了继续省略的最好理由。",
+    "title": "The Box Without a Tag",
+    "titleZh": "没标的那个箱子",
+    "summary": "Nina was told a box without a tag by the back door was empty. She tugs. The rim crumples, and the box stays where it is.",
+    "summaryZh": "后门的箱子没挂标牌，带她的人说这就是空箱。梁可拉了一下，纸边皱了，箱子还在原地。",
     "storyParagraphs": [
-      "Every morning the strait ferry was supposed to test its lifeboat release. In summer the check delayed the first sailing by ten minutes, and Captain Ahn's bonus depended on punctual departures. One crowded morning he allowed the crew to sail first and test after lunch. The sea stayed calm, no one needed the boat, and the passenger company praised the recovered time.",
-      "Rain, staff shortage, and full bookings produced more exceptions. Each began as 'today only'. Soon a new deckhand who insisted on the test was mocked for not understanding real operations. Checklists were signed before the vessel left, but the mechanism seldom moved. Years without an emergency were read as evidence that skipping was harmless rather than evidence that the reserve had never been called. One apprentice quietly tried the mechanism in port and could not complete the check. A supervisor told him to stop creating delay and replaced his note with a tick. He kept the crumpled note in his locker.",
-      "Small warnings appeared. A crew member reported stiffness, another found corrosion, and one unsigned maintenance request remained in a tray. Because every sailing still ended safely, the reports waited. The company added an on-time prize while the ten-minute task disappeared from the actual timetable. The written rule stayed unchanged, making the gap easy to hide.",
-      "Then the ferry struck the quay during a minor docking accident. The main vessel remained afloat, but smoke in one area required passengers to be moved temporarily. One lifeboat release pin would not move. Everyone left by the quay, yet the equipment displayed for years as emergency protection could not perform even in a low-consequence event. The pre-signed checklist lay dry beneath the rust. Passengers waited in the rain while crew pulled at the frozen fitting. A child asked why the emergency boat would not move. Ahn saw the apprentice unfold the old crumpled note beside the clean checklist.",
-      "Holiday passengers were already lining up when management opened the locker containing the apprentice's crumpled note. It cancelled service, exposed the accumulated practice, refunded two days of tickets, restored witnessed functional checks, and gave crews credible authority to delay departure without losing pay. Scheduling and maintenance were changed so the approved standard could actually be met. If a standard proved unreasonable, it had to be formally reassessed rather than quietly bypassed. The cancellation cost Ahn the punctuality bonus he had protected for years. Company directors read each old delay report aloud before the first refund was issued.",
-      "The next first sailing departed nine minutes late. Passengers complained while Ahn watched the boat travel along its guide and return under the qualified procedure. He recorded the real time instead of filling the box early. The old punctuality medal remained clipped to the rust-stained checklist."
+      "Nina did what she'd been shown yesterday. She got her fingers under the rim of the box and tugged. The box stayed put. The cardboard under her fingers crumpled. Through the gap she could see a neat bundle of new booklets. But the box by the back door had no tag, and the person who'd shown her around had said those boxes were empty.",
+      "He heard the noise and came over to steady the lid. He remembered the first box that had gone without a tag. It was a Friday, and everyone was hurrying to close up. Two people had looked inside, seen that the box was empty, and left it by the back door. The next day it went out with the other empty cartons. Over the next few Fridays, the untagged boxes went out just as smoothly. Later, someone pointed to a box at the door and asked if anyone had looked. Someone else pocketed their keys. “They've been empty every time.” Neither lifted the lid. After that, new volunteers got the same line Nina had heard yesterday.",
+      "The person coming for the print order had changed the pickup time last night. Someone moved the full box over to the door first and left the tag at the binding table. Nina was supposed to open the community room. She handed her keys to a coworker and stayed to check the boxes by the door one by one. The one with the crumpled rim would have to be replaced.",
+      "They made one spot for empties and another for orders awaiting pickup. Both kinds of tags went on the shelf at the back door. At handover Nina walked through with the person taking over and said to pause over any box without a tag until someone had checked where it belonged. The following week Nina showed a new volunteer around for the first time. They came across a box without a tag. Nina already had her hand out when the volunteer asked, “Has anybody looked inside?” She drew her hand back."
     ],
     "storyParagraphsZh": [
-      "海峡渡船每天清晨应检查救生艇释放装置。旺季里，这会让首班晚十分钟，安船长的奖金却取决于准点。一次客满早晨，他允许先开船、午后再查。海面平静，无人用艇，公司还表扬他追回时间。",
-      "雨天、人手不足和满舱带来更多例外，每次都叫“只此一天”。很快，新水手若坚持检查，反而被笑不懂实际。清单在离港前照样签好，装置却很少真正动作。多年没有事故，被当成省略也安全的证据，而不是备用设备从未被调用。一名学徒曾在港内试动装置，却没能完成检查。主管让他别再制造延误，把报告换成勾号。学徒只好把揉皱的纸留在柜里。",
-      "微弱警讯陆续出现：有人报告动作发涩，有人看见锈迹，一张未签维修单还躺在托盘。每趟仍平安回来，报告便继续等。公司又增加准点奖励，那十分钟从实际时刻表消失，正式规定却原封不动，让差距更容易藏。",
-      "一次轻微靠岸碰撞后，主船没有进水，但局部烟气要求暂时转移乘客。一只救生艇释放销纹丝不动。所有人最终从码头离开，展示多年的应急设备却连低后果事件也无法工作。锈迹下面，预签清单仍很干净。乘客在雨里等待，船员不断拉动锈死部件。一个孩子问，应急艇为什么不动。安船长看见学徒把旧皱纸摊在干净清单旁。",
-      "假日乘客已经排起长队，管理层才打开储物柜，取出学徒揉皱的记录。他们取消航班，让多年做法暴露出来，退还两天船票，恢复见证下的实际检查，并让船员有权延误且不扣薪；排班与维护也重做，让规定能执行。若标准确实不合理，必须正式评估修改，不能靠暗中跳过。停航让安船长失去守护多年的准点奖金。第一笔退款发出前，公司董事逐张念完旧延误报告。",
-      "下一班首航晚了九分钟。乘客抱怨时，安船长按合格程序看着救生艇沿导轨移动并收回，如实记下时间，没有提前填框。旧准点奖章仍夹在锈斑清单上。"
+      "梁可照着昨天学的，抓住箱口往后一带。箱子没起来，手下那条纸边倒皱了。她隔着缝看见，里面是扎得整整齐齐的一摞新册子。可是后门边的箱子没挂牌，昨天带她来的人说，这种算空箱。",
+      "那人听到声音，过来帮她按住箱盖。他记得第一次少挂牌，那是一个赶着收工的周五。两个人当面看过箱子是空的，就把它留在后门，第二天照样被收走了。接着几个周五，没挂牌的也都顺利收走了。后来有人指着门边的箱子问看过没有，另一个把钥匙往口袋里一揣，说：“前几回都空的。”两个人谁也没去掀盖子。再有人来帮忙，听到的就是梁可昨天听到的那一句。",
+      "昨晚来拿印件的人改了时间，有人先把装满册子的箱子挪到门边，牌还留在装订台上。梁可原本赶着去开社区活动室。她把钥匙交给同事，跟着留下来把门边的箱子挨个查了，皱了边的那个得另换一个。",
+      "他们给空箱和待领箱各腾出一块地方，把两种牌都放到后门的架上。交班时，梁可带着替班的人走了一趟，说门边碰上没挂牌的先停下来，等看过再放到该去的地方。下一周，梁可第一次带新人。两人见到一个没挂标牌的箱子，她已经伸出手，听见对方问：“有人看过里面吗？”她把手收了回来。"
     ],
     "conceptName": "Normalization of deviance",
     "conceptNameZh": "偏差正常化",
     "explanationParagraphs": [
-      "Normalization of deviance occurs when departure from approved or safe standards is gradually accepted because repeated exposure brings no immediate harm, eventually becoming the practical norm. Production pressure, group culture, workarounds, incentives, and weak feedback move the boundary. Prevention needs credible reporting and stop authority, attention to near misses and weak signals, and formal revision of impractical standards and system pressures."
+      "Normalization of deviance is the gradual acceptance of a departure that the group once treated as an exception. The first untagged box had been checked and went out as usual. After a few uneventful Fridays, earlier outcomes gave people a reason to skip the next check. That became the practice they taught newcomers. When the pickup time changed, a full box looked just like the untagged empties. A new volunteer’s question brought attention back to the contents of the box in front of them."
     ],
     "explanationParagraphsZh": [
-      "偏差正常化是偏离批准或安全标准的行为因反复没有立即造成伤害而逐渐被接受，最终成为实际规范。生产压力、群体文化、临时变通、奖励和薄弱反馈会推动边界移动。预防需要可信报告与停止权限、关注险情和微弱信号，并正式修订不可行标准及造成偏离的系统压力。"
+      "偏差正常化指一项原先被视为例外的偏离被群体逐步当成常规。印刷室第一次漏挂牌时，有人确认是空箱，东西也顺利收走了。几次过后，上回顺利成了这回也可以省掉核对的理由，甚至传给新人。取件时间改变后，一个装满的箱子碰巧看起来和那些空箱一样。后来有人问“看过里面吗”，把大家的注意力重新拉回眼前的箱子。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28673,11 +28759,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "从新手学到的那条规矩，往回看它怎样成了大家的默认做法。",
+      "diagramTitle": "空箱的临时省略怎样变成习惯",
+      "diagramSteps": [
+        "找当初省略的那一次",
+        "看什么让例外一再沿用",
+        "听代班和新人学的是哪一条",
+        "找外部条件改变后出现的结果",
+        "让正确的判断有地方落脚"
+      ],
+      "diagramStepNotes": [
+        "收工前确认过箱子是空的，但没挂牌。",
+        "几次没贴牌的箱子都收走了，没人再去开盖。",
+        "口头交代变成无牌等于空箱。",
+        "取件改时，满箱先到了后门，梁可一拉就捏皱箱边。",
+        "空箱和待领箱分开，牌在手边；新人开口问是否已查。"
+      ],
+      "mapping": [
+        "确认过的空箱少一块牌 → 一次可见的例外。",
+        "前几次都空的 → 用过去的结果代替当下核对的理由。",
+        "无牌先问是否检查 → 交接中的纠偏信号。"
+      ],
+      "boundary": "一次偏离只说明发生过例外。判断是否常规化，还要看一段时间里大家怎样处理、解释和交接。经过检查后正式修改规则，可以留下改动理由、适用条件和复查依据。",
+      "reflection": "合唱团本来要跟每位新人确认周末的排练室。几次教室没变，老成员渐渐直接说“照旧”；这周学校临时借走了那个房间。你会问什么来判断这是一次漏通知还是一项被逐步省掉的核对？"
+    },
+    "module": {
+      "intro": "Start with the practice a newcomer learns and trace how the group came to expect it.",
+      "diagramTitle": "How leaving off a tag became routine",
+      "diagramSteps": [
+        "Find the first time someone skipped the step",
+        "See why it happened again",
+        "Listen to what new people are taught",
+        "Notice what changes the outcome",
+        "Make the intended check easier to do"
+      ],
+      "diagramStepNotes": [
+        "The box was checked at closing but left without an empty tag.",
+        "Untagged boxes went out without incident. Eventually nobody checked the lid.",
+        "The instruction becomes “a box without a tag is empty.”",
+        "The pickup time changes and a full box reaches the door first. Nina crumples its rim when she tugs.",
+        "Give the boxes separate spots and keep tags nearby. A newcomer asks whether anyone has looked."
+      ],
+      "mapping": [
+        "A verified empty left without a tag → The visible first exception.",
+        "“They’ve been empty every time” → Past outcomes taking the place of a new check.",
+        "Ask whether the box has been checked → A way to interrupt the routine at handover."
+      ],
+      "boundary": "One departure tells you that an exception occurred. To establish a pattern, look at how people act, explain the change and pass it on over time. A formal revision after review can record why a rule changed, when the new rule applies, and how to check it.",
+      "reflection": "Choir members used to confirm the weekend rehearsal room with every newcomer. After several weeks in the same room, they just say “the usual place.” This week the school needs that room. What would you ask to find out whether there was a one-off missed message or a check the choir gradually stopped doing?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Every morning the strait ferry was supposed to test its lifeboat release. In summer the check delayed the first sailing by ten minutes, and Captain Ahn's bonus depended on punctual departures. One crowded morning he allowed the crew to sail first and test after lunch. The sea stayed calm, no one needed the boat, and the passenger company praised the recovered time.\n\nRain, staff shortage, and full bookings produced more exceptions. Each began as 'today only'. Soon a new deckhand who insisted on the test was mocked for not understanding real operations. Checklists were signed before the vessel left, but the mechanism seldom moved. Years without an emergency were read as evidence that skipping was harmless rather than evidence that the reserve had never been called. One apprentice quietly tried the mechanism in port and could not complete the check. A supervisor told him to stop creating delay and replaced his note with a tick. He kept the crumpled note in his locker.\n\nSmall warnings appeared. A crew member reported stiffness, another found corrosion, and one unsigned maintenance request remained in a tray. Because every sailing still ended safely, the reports waited. The company added an on-time prize while the ten-minute task disappeared from the actual timetable. The written rule stayed unchanged, making the gap easy to hide.\n\nThen the ferry struck the quay during a minor docking accident. The main vessel remained afloat, but smoke in one area required passengers to be moved temporarily. One lifeboat release pin would not move. Everyone left by the quay, yet the equipment displayed for years as emergency protection could not perform even in a low-consequence event. The pre-signed checklist lay dry beneath the rust. Passengers waited in the rain while crew pulled at the frozen fitting. A child asked why the emergency boat would not move. Ahn saw the apprentice unfold the old crumpled note beside the clean checklist.\n\nHoliday passengers were already lining up when management opened the locker containing the apprentice's crumpled note. It cancelled service, exposed the accumulated practice, refunded two days of tickets, restored witnessed functional checks, and gave crews credible authority to delay departure without losing pay. Scheduling and maintenance were changed so the approved standard could actually be met. If a standard proved unreasonable, it had to be formally reassessed rather than quietly bypassed. The cancellation cost Ahn the punctuality bonus he had protected for years. Company directors read each old delay report aloud before the first refund was issued.\n\nThe next first sailing departed nine minutes late. Passengers complained while Ahn watched the boat travel along its guide and return under the qualified procedure. He recorded the real time instead of filling the box early. The old punctuality medal remained clipped to the rust-stained checklist.",
-    "storyBodyZh": "海峡渡船每天清晨应检查救生艇释放装置。旺季里，这会让首班晚十分钟，安船长的奖金却取决于准点。一次客满早晨，他允许先开船、午后再查。海面平静，无人用艇，公司还表扬他追回时间。\n\n雨天、人手不足和满舱带来更多例外，每次都叫“只此一天”。很快，新水手若坚持检查，反而被笑不懂实际。清单在离港前照样签好，装置却很少真正动作。多年没有事故，被当成省略也安全的证据，而不是备用设备从未被调用。一名学徒曾在港内试动装置，却没能完成检查。主管让他别再制造延误，把报告换成勾号。学徒只好把揉皱的纸留在柜里。\n\n微弱警讯陆续出现：有人报告动作发涩，有人看见锈迹，一张未签维修单还躺在托盘。每趟仍平安回来，报告便继续等。公司又增加准点奖励，那十分钟从实际时刻表消失，正式规定却原封不动，让差距更容易藏。\n\n一次轻微靠岸碰撞后，主船没有进水，但局部烟气要求暂时转移乘客。一只救生艇释放销纹丝不动。所有人最终从码头离开，展示多年的应急设备却连低后果事件也无法工作。锈迹下面，预签清单仍很干净。乘客在雨里等待，船员不断拉动锈死部件。一个孩子问，应急艇为什么不动。安船长看见学徒把旧皱纸摊在干净清单旁。\n\n假日乘客已经排起长队，管理层才打开储物柜，取出学徒揉皱的记录。他们取消航班，让多年做法暴露出来，退还两天船票，恢复见证下的实际检查，并让船员有权延误且不扣薪；排班与维护也重做，让规定能执行。若标准确实不合理，必须正式评估修改，不能靠暗中跳过。停航让安船长失去守护多年的准点奖金。第一笔退款发出前，公司董事逐张念完旧延误报告。\n\n下一班首航晚了九分钟。乘客抱怨时，安船长按合格程序看着救生艇沿导轨移动并收回，如实记下时间，没有提前填框。旧准点奖章仍夹在锈斑清单上。",
-    "explanation": "Normalization of deviance occurs when departure from approved or safe standards is gradually accepted because repeated exposure brings no immediate harm, eventually becoming the practical norm. Production pressure, group culture, workarounds, incentives, and weak feedback move the boundary. Prevention needs credible reporting and stop authority, attention to near misses and weak signals, and formal revision of impractical standards and system pressures.",
-    "explanationZh": "偏差正常化是偏离批准或安全标准的行为因反复没有立即造成伤害而逐渐被接受，最终成为实际规范。生产压力、群体文化、临时变通、奖励和薄弱反馈会推动边界移动。预防需要可信报告与停止权限、关注险情和微弱信号，并正式修订不可行标准及造成偏离的系统压力。"
+    "storyBody": "Nina did what she'd been shown yesterday. She got her fingers under the rim of the box and tugged. The box stayed put. The cardboard under her fingers crumpled. Through the gap she could see a neat bundle of new booklets. But the box by the back door had no tag, and the person who'd shown her around had said those boxes were empty.\n\nHe heard the noise and came over to steady the lid. He remembered the first box that had gone without a tag. It was a Friday, and everyone was hurrying to close up. Two people had looked inside, seen that the box was empty, and left it by the back door. The next day it went out with the other empty cartons. Over the next few Fridays, the untagged boxes went out just as smoothly. Later, someone pointed to a box at the door and asked if anyone had looked. Someone else pocketed their keys. “They've been empty every time.” Neither lifted the lid. After that, new volunteers got the same line Nina had heard yesterday.\n\nThe person coming for the print order had changed the pickup time last night. Someone moved the full box over to the door first and left the tag at the binding table. Nina was supposed to open the community room. She handed her keys to a coworker and stayed to check the boxes by the door one by one. The one with the crumpled rim would have to be replaced.\n\nThey made one spot for empties and another for orders awaiting pickup. Both kinds of tags went on the shelf at the back door. At handover Nina walked through with the person taking over and said to pause over any box without a tag until someone had checked where it belonged. The following week Nina showed a new volunteer around for the first time. They came across a box without a tag. Nina already had her hand out when the volunteer asked, “Has anybody looked inside?” She drew her hand back.",
+    "storyBodyZh": "梁可照着昨天学的，抓住箱口往后一带。箱子没起来，手下那条纸边倒皱了。她隔着缝看见，里面是扎得整整齐齐的一摞新册子。可是后门边的箱子没挂牌，昨天带她来的人说，这种算空箱。\n\n那人听到声音，过来帮她按住箱盖。他记得第一次少挂牌，那是一个赶着收工的周五。两个人当面看过箱子是空的，就把它留在后门，第二天照样被收走了。接着几个周五，没挂牌的也都顺利收走了。后来有人指着门边的箱子问看过没有，另一个把钥匙往口袋里一揣，说：“前几回都空的。”两个人谁也没去掀盖子。再有人来帮忙，听到的就是梁可昨天听到的那一句。\n\n昨晚来拿印件的人改了时间，有人先把装满册子的箱子挪到门边，牌还留在装订台上。梁可原本赶着去开社区活动室。她把钥匙交给同事，跟着留下来把门边的箱子挨个查了，皱了边的那个得另换一个。\n\n他们给空箱和待领箱各腾出一块地方，把两种牌都放到后门的架上。交班时，梁可带着替班的人走了一趟，说门边碰上没挂牌的先停下来，等看过再放到该去的地方。下一周，梁可第一次带新人。两人见到一个没挂标牌的箱子，她已经伸出手，听见对方问：“有人看过里面吗？”她把手收了回来。",
+    "explanation": "Normalization of deviance is the gradual acceptance of a departure that the group once treated as an exception. The first untagged box had been checked and went out as usual. After a few uneventful Fridays, earlier outcomes gave people a reason to skip the next check. That became the practice they taught newcomers. When the pickup time changed, a full box looked just like the untagged empties. A new volunteer’s question brought attention back to the contents of the box in front of them.",
+    "explanationZh": "偏差正常化指一项原先被视为例外的偏离被群体逐步当成常规。印刷室第一次漏挂牌时，有人确认是空箱，东西也顺利收走了。几次过后，上回顺利成了这回也可以省掉核对的理由，甚至传给新人。取件时间改变后，一个装满的箱子碰巧看起来和那些空箱一样。后来有人问“看过里面吗”，把大家的注意力重新拉回眼前的箱子。"
   },
   {
     "id": "1031-deterrence",
@@ -28686,35 +28822,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1031",
     "fieldTitle": "Military and defence",
     "fieldTitleZh": "军事与国防",
-    "title": "The Wall No One Could See",
-    "titleZh": "没有人看见的城墙",
-    "summary": "A border state hides its strongest defences behind the mountains and speaks in vague warnings; its opponent sees neither capability nor resolve and mistakes silence for absence.",
-    "summaryZh": "边城把最强防线藏在山后，又把警告说得含糊；对手看不见能力，也不相信决心，最终把沉默误认为空缺。",
+    "title": "The Star That Stayed Where It Was",
+    "titleZh": "留在原处的星星",
+    "summary": "The yellow star is within easy reach. Theo puts out two fingers at the library tile table.",
+    "summaryZh": "黄星星就在小陶够得着的地方。图书馆拼片桌上，他伸出了两个手指。",
     "storyParagraphs": [
-      "The northern kingdom built a strong defensive line behind the mountains after a costly war. King Yao kept its existence vague, fearing that any disclosure would show weakness. He also issued no clear statement of which boundary mattered or who could authorize a response. At court he pointed to the hidden works and said possession alone would prevent another challenge.",
-      "For several quiet years the policy appeared successful. Merchants crossed normally, rumours contradicted one another, and the king called silence strategic. Across the border, leaders could not tell whether the works existed, whether the kingdom would act, or whether a minor incident would be tolerated. Some concluded that the stories were exaggerated for domestic audiences.",
-      "During a tense season, a neighbouring patrol crossed a disputed marker to test the ambiguity. The northern court answered with an unexpectedly severe public warning. Because no prior boundary or proportionate response had been communicated, the neighbour interpreted it as preparation for wider conflict. Both capitals raised readiness, traders fled the crossings, and one frightened local commander sent an inaccurate report that worsened the alarm. Border families closed their shops and slept in school halls farther inland. Neither court had intended that movement, but each new signal was interpreted through the fear created by the previous one.",
-      "Minister Lin asked the council to view the choice from the other side. The kingdom wanted the neighbour to expect that aggression would fail or impose unacceptable costs, but invisible capability and unreadable intent could not shape that expectation reliably. Empty boasting would be equally fragile. The message also needed a credible assurance that restraint and withdrawal would not be punished.",
-      "A diplomatic courier waited beside Yao's sealed secrecy order while scouts reported another step toward the boundary. Yao broke the seal, wrote the uncertainty into a new instruction, and created an exit from the crisis. Through lawful civilian authority and diplomatic channels, the kingdom clarified the protected boundary, demonstrated limited defensive readiness at an announced level, and stated that forces returning behind the marker would not be pursued. Independent observers confirmed the withdrawal area.",
-      "The crisis eased, but the market remained closed for a month and Yao paid compensation to border towns. Future warnings used authorized channels and were paired with dialogue, assurance, and review of escalation risk. Defensive preparation continued; it no longer depended on the opponent guessing correctly from rumours. The compensation emptied the palace festival fund, and the cancelled lanterns stayed in their crates. Yao signed the border-town payments with the same seal used on the warning.",
-      "At the next tension, an envoy carried two sealed letters. One described the consequence of crossing; the other confirmed the route back to ordinary relations if the line was respected. The neighbouring minister opened the second seal first, and the market bell rang the following morning."
+      "Theo could just reach the yellow star with two fingers. It was the only one that would fit at the top of his picture. The players at the library tile table took turns picking a shape from the shared tray. Theo’s turn was next. The star was already in Asha’s picture, close to the edge.",
+      "He’d seen what happened a few minutes before, when a visitor picked up a square that was already in a picture. At the start Bea had read the rule out to everyone. A piece moved from somebody else’s picture would go straight back, and the move would use up a turn. Bea put the square back and moved the turn marker on, just as she’d said.",
+      "“Couldn’t you just move it first?” the boy on Theo’s other side asked. Theo could see the star was loose. “She’d put it back,” he said. “Then I’d have used my turn.” He pulled his hand in and fished a yellow triangle out of the tray.",
+      "Asha bent over to see what he’d done. Where he’d meant to put a star was the sail of a little boat. At the end of the game he had room to show her the rest."
     ],
     "storyParagraphsZh": [
-      "北境王国经历昂贵战争后，在山后修筑坚固防线。尧王担心透露任何信息都会示弱，便让工程若隐若现，也不清楚说明哪条边界重要、谁有权回应。他在宫廷指着隐藏工事说，拥有力量本身便能阻止下一次挑战。",
-      "几年平静像在证明政策正确。商旅照常通行，传言互相矛盾，尧王称沉默为谋略。边境另一侧却无法判断工程是否存在、王国是否会行动、轻微事件会否被容忍；有人因此认定那些故事只是对内夸张。",
-      "紧张季节里，邻国巡逻越过一处有争议标记，试探模糊边界。北境突然发出严厉公开警告。由于此前没有沟通边界和相称回应，对方把警告理解成更广冲突的准备。两座都城同时提高戒备，商人逃离关口，一名惊慌地方官还送出错误报告，让警报更高。边民关掉商店，转去内地学校过夜。两国宫廷都没计划这场迁移，每个新信号却都在上一个信号制造的恐惧中被解读。",
-      "林大臣请议会从对方眼中看选择。北境希望对方预期进犯会失败或付出不可接受代价，但看不见的能力与读不懂的意图很难稳定影响这种预期；空洞夸张同样脆弱。信息还需给出可信保证：克制和撤回不会再受惩罚。",
-      "外交信使站在密封命令旁等待，斥候又报对方朝边界迈近一步。尧王拆开封印，把不确定写进新指令，为危机留出出口。王国经合法文官权力与外交渠道说明受保护边界，在事先宣布范围内展示有限防御准备，并声明退回标记后不会追赶；独立观察者确认撤回区域。",
-      "危机缓和，市场却仍关闭一个月，尧王向边镇支付补偿。此后警告通过获授权渠道发出，并同时保留对话、保证和升级风险复核。防御准备没有取消，只是不再要求对手从传言里猜对。补偿耗空宫廷庆典款，灯笼留在木箱。尧王用发警告的同一枚印，签下边镇赔款。",
-      "下一次紧张时，使者带去两封信。一封说明越线后果，另一封确认尊重边界后怎样恢复日常关系。邻国大臣先拆第二枚封印，次日清晨，市场钟重新响起。"
+      "小陶伸两根手指就能捏到那颗黄星星。刚好该放在他的图最上面。图书馆的拼片桌上，大家轮流从共用的托盘里选一块。下一轮就是他。那颗星已经摆在阿莎的图上，离边上很近。",
+      "刚才有个参观的人拿了别人图上的方块。开局时贝拉给大家读过规则，从别人图上拿下来的拼片马上归位，动手的人这一轮就用完了。贝拉照她说的把方块放回去，又把轮到谁的牌子挪给下一个人。",
+      "“你不能先挪过来吗？”坐在小陶另一边的男孩问。小陶看得见，那颗星没粘住。“她会放回去。”他说，“那我这一轮就用完了。”他收回手，从盘里翻出一块黄三角。",
+      "阿莎凑过来看他摆了什么。原本想放星星的地方，现在是小船的帆。游戏结束时，他腾出一块空地方，把整张图转给她看。"
     ],
     "conceptName": "Deterrence",
     "conceptNameZh": "威慑",
     "explanationParagraphs": [
-      "Deterrence shapes an opponent's expectations so it refrains from an action because expected gains will be denied or costs will be unacceptable. It depends on perceived capability, credibility, resolve, communication, and context rather than arising automatically from possession of force. Misperception and escalation remain risks, so clear boundaries, lawful authority, assurance, diplomacy, and off-ramps matter alongside defence."
+      "Deterrence describes how the expectation of a consequence can lead someone to forgo an action they might otherwise take. Theo can reach the star and sees it is loose. Hearing the rule and watching the square go back give him a reason to expect that taking the star would use up his turn. He picks a piece from the tray instead.",
+      "The fact that the star stays put leaves several explanations open. Theo reaches for it and says out loud what he expects to happen. Those details show the consequence entering his decision."
     ],
     "explanationParagraphsZh": [
-      "威慑通过塑造对手预期，使其相信行动收益会被拒止或将承担不可接受代价，从而选择不行动。效果取决于对方感知到的能力、可信度、决心、沟通和具体情境，而非己方拥有力量便自动成立。误判和升级始终存在，因此清楚边界、合法权威、保证、外交与退出路径同防御能力一样重要。"
+      "威慑描述对后果的预期如何使人放弃原本可能做的事。小陶够得着星星，也看见星星是松动的。开局时的规则和方块刚被放回的经过，都让他相信挪走星星会白费这一轮。于是他在托盘里另找了一块。",
+      "只看见星星留在原处，可以有很多解释。小陶自己说出了会发生什么，也伸手够过星星。这两处线索让我们知道规则的后果进入了他的考虑。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28724,11 +28856,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "沿着小陶手指的动作，看看他怎么作出这次选择。",
+      "diagramTitle": "星星为什么留在原处",
+      "diagramSteps": [
+        "想把星星放进自己的图",
+        "听过规则，也见过它执行",
+        "预料星星会回去，还会用完一轮",
+        "从公用盘里另选一块"
+      ],
+      "diagramStepNotes": [
+        "他已经够到了阿莎图边上的星星。",
+        "贝拉把另一人取走的方块放了回去，把轮次移交给下一人。",
+        "小陶向旁边的人说出了他预期的两个结果。",
+        "他用黄三角拼出了小船的帆。"
+      ],
+      "mapping": [
+        "伸手够得到 → 他有这个选项。",
+        "公布的规则及实际执行 → 他对后果的判断有依据。",
+        "把手收回来去找三角形 → 他改变的选择。"
+      ],
+      "boundary": "图书馆的拼片例子只说明一种可能的选择原因。人也会因兴趣、习惯和对他人的考虑放弃某个选项，单凭某事没发生很难确定原因。",
+      "reflection": "棋盘活动里，有位孩子看过主持人按规则处理越格摆放。同伴后来没有越格，你还需要听到或看见什么，才知道规则的后果和他的选择有关？"
+    },
+    "module": {
+      "intro": "Follow Theo’s hand and see how he comes to make his choice.",
+      "diagramTitle": "Why the star stays put",
+      "diagramSteps": [
+        "Want the star for his picture",
+        "Hear the rule and see it applied",
+        "Expect the star to go back and lose the turn",
+        "Choose a shape from the shared tray"
+      ],
+      "diagramStepNotes": [
+        "The star is within reach at the edge of Asha’s picture.",
+        "Bea returns a square another player picked up and passes the turn marker.",
+        "Theo tells the boy beside him what he thinks would happen.",
+        "The yellow triangle becomes a little boat’s sail."
+      ],
+      "mapping": [
+        "A loose star within reach → An available action.",
+        "A stated rule applied in front of him → A reason to expect the consequence.",
+        "Withdrawing his hand and taking a triangle → A change in choice."
+      ],
+      "boundary": "The tile game shows one possible reason for a choice. Interest, habit and concern for others can also lead someone to leave an option alone. An event failing to happen by itself gives little evidence of the cause.",
+      "reflection": "At a board game table a child has seen the host apply a rule about moving out of a marked space. A player later stays within their space. What else could you hear or observe to tell whether the rule’s consequence entered their choice?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The northern kingdom built a strong defensive line behind the mountains after a costly war. King Yao kept its existence vague, fearing that any disclosure would show weakness. He also issued no clear statement of which boundary mattered or who could authorize a response. At court he pointed to the hidden works and said possession alone would prevent another challenge.\n\nFor several quiet years the policy appeared successful. Merchants crossed normally, rumours contradicted one another, and the king called silence strategic. Across the border, leaders could not tell whether the works existed, whether the kingdom would act, or whether a minor incident would be tolerated. Some concluded that the stories were exaggerated for domestic audiences.\n\nDuring a tense season, a neighbouring patrol crossed a disputed marker to test the ambiguity. The northern court answered with an unexpectedly severe public warning. Because no prior boundary or proportionate response had been communicated, the neighbour interpreted it as preparation for wider conflict. Both capitals raised readiness, traders fled the crossings, and one frightened local commander sent an inaccurate report that worsened the alarm. Border families closed their shops and slept in school halls farther inland. Neither court had intended that movement, but each new signal was interpreted through the fear created by the previous one.\n\nMinister Lin asked the council to view the choice from the other side. The kingdom wanted the neighbour to expect that aggression would fail or impose unacceptable costs, but invisible capability and unreadable intent could not shape that expectation reliably. Empty boasting would be equally fragile. The message also needed a credible assurance that restraint and withdrawal would not be punished.\n\nA diplomatic courier waited beside Yao's sealed secrecy order while scouts reported another step toward the boundary. Yao broke the seal, wrote the uncertainty into a new instruction, and created an exit from the crisis. Through lawful civilian authority and diplomatic channels, the kingdom clarified the protected boundary, demonstrated limited defensive readiness at an announced level, and stated that forces returning behind the marker would not be pursued. Independent observers confirmed the withdrawal area.\n\nThe crisis eased, but the market remained closed for a month and Yao paid compensation to border towns. Future warnings used authorized channels and were paired with dialogue, assurance, and review of escalation risk. Defensive preparation continued; it no longer depended on the opponent guessing correctly from rumours. The compensation emptied the palace festival fund, and the cancelled lanterns stayed in their crates. Yao signed the border-town payments with the same seal used on the warning.\n\nAt the next tension, an envoy carried two sealed letters. One described the consequence of crossing; the other confirmed the route back to ordinary relations if the line was respected. The neighbouring minister opened the second seal first, and the market bell rang the following morning.",
-    "storyBodyZh": "北境王国经历昂贵战争后，在山后修筑坚固防线。尧王担心透露任何信息都会示弱，便让工程若隐若现，也不清楚说明哪条边界重要、谁有权回应。他在宫廷指着隐藏工事说，拥有力量本身便能阻止下一次挑战。\n\n几年平静像在证明政策正确。商旅照常通行，传言互相矛盾，尧王称沉默为谋略。边境另一侧却无法判断工程是否存在、王国是否会行动、轻微事件会否被容忍；有人因此认定那些故事只是对内夸张。\n\n紧张季节里，邻国巡逻越过一处有争议标记，试探模糊边界。北境突然发出严厉公开警告。由于此前没有沟通边界和相称回应，对方把警告理解成更广冲突的准备。两座都城同时提高戒备，商人逃离关口，一名惊慌地方官还送出错误报告，让警报更高。边民关掉商店，转去内地学校过夜。两国宫廷都没计划这场迁移，每个新信号却都在上一个信号制造的恐惧中被解读。\n\n林大臣请议会从对方眼中看选择。北境希望对方预期进犯会失败或付出不可接受代价，但看不见的能力与读不懂的意图很难稳定影响这种预期；空洞夸张同样脆弱。信息还需给出可信保证：克制和撤回不会再受惩罚。\n\n外交信使站在密封命令旁等待，斥候又报对方朝边界迈近一步。尧王拆开封印，把不确定写进新指令，为危机留出出口。王国经合法文官权力与外交渠道说明受保护边界，在事先宣布范围内展示有限防御准备，并声明退回标记后不会追赶；独立观察者确认撤回区域。\n\n危机缓和，市场却仍关闭一个月，尧王向边镇支付补偿。此后警告通过获授权渠道发出，并同时保留对话、保证和升级风险复核。防御准备没有取消，只是不再要求对手从传言里猜对。补偿耗空宫廷庆典款，灯笼留在木箱。尧王用发警告的同一枚印，签下边镇赔款。\n\n下一次紧张时，使者带去两封信。一封说明越线后果，另一封确认尊重边界后怎样恢复日常关系。邻国大臣先拆第二枚封印，次日清晨，市场钟重新响起。",
-    "explanation": "Deterrence shapes an opponent's expectations so it refrains from an action because expected gains will be denied or costs will be unacceptable. It depends on perceived capability, credibility, resolve, communication, and context rather than arising automatically from possession of force. Misperception and escalation remain risks, so clear boundaries, lawful authority, assurance, diplomacy, and off-ramps matter alongside defence.",
-    "explanationZh": "威慑通过塑造对手预期，使其相信行动收益会被拒止或将承担不可接受代价，从而选择不行动。效果取决于对方感知到的能力、可信度、决心、沟通和具体情境，而非己方拥有力量便自动成立。误判和升级始终存在，因此清楚边界、合法权威、保证、外交与退出路径同防御能力一样重要。"
+    "storyBody": "Theo could just reach the yellow star with two fingers. It was the only one that would fit at the top of his picture. The players at the library tile table took turns picking a shape from the shared tray. Theo’s turn was next. The star was already in Asha’s picture, close to the edge.\n\nHe’d seen what happened a few minutes before, when a visitor picked up a square that was already in a picture. At the start Bea had read the rule out to everyone. A piece moved from somebody else’s picture would go straight back, and the move would use up a turn. Bea put the square back and moved the turn marker on, just as she’d said.\n\n“Couldn’t you just move it first?” the boy on Theo’s other side asked. Theo could see the star was loose. “She’d put it back,” he said. “Then I’d have used my turn.” He pulled his hand in and fished a yellow triangle out of the tray.\n\nAsha bent over to see what he’d done. Where he’d meant to put a star was the sail of a little boat. At the end of the game he had room to show her the rest.",
+    "storyBodyZh": "小陶伸两根手指就能捏到那颗黄星星。刚好该放在他的图最上面。图书馆的拼片桌上，大家轮流从共用的托盘里选一块。下一轮就是他。那颗星已经摆在阿莎的图上，离边上很近。\n\n刚才有个参观的人拿了别人图上的方块。开局时贝拉给大家读过规则，从别人图上拿下来的拼片马上归位，动手的人这一轮就用完了。贝拉照她说的把方块放回去，又把轮到谁的牌子挪给下一个人。\n\n“你不能先挪过来吗？”坐在小陶另一边的男孩问。小陶看得见，那颗星没粘住。“她会放回去。”他说，“那我这一轮就用完了。”他收回手，从盘里翻出一块黄三角。\n\n阿莎凑过来看他摆了什么。原本想放星星的地方，现在是小船的帆。游戏结束时，他腾出一块空地方，把整张图转给她看。",
+    "explanation": "Deterrence describes how the expectation of a consequence can lead someone to forgo an action they might otherwise take. Theo can reach the star and sees it is loose. Hearing the rule and watching the square go back give him a reason to expect that taking the star would use up his turn. He picks a piece from the tray instead.\n\nThe fact that the star stays put leaves several explanations open. Theo reaches for it and says out loud what he expects to happen. Those details show the consequence entering his decision.",
+    "explanationZh": "威慑描述对后果的预期如何使人放弃原本可能做的事。小陶够得着星星，也看见星星是松动的。开局时的规则和方块刚被放回的经过，都让他相信挪走星星会白费这一轮。于是他在托盘里另找了一块。\n\n只看见星星留在原处，可以有很多解释。小陶自己说出了会发生什么，也伸手够过星星。这两处线索让我们知道规则的后果进入了他的考虑。"
   },
   {
     "id": "1031-ooda-loop",
@@ -28737,33 +28915,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1031",
     "fieldTitle": "Military and defence",
     "fieldTitleZh": "军事与国防",
-    "title": "The Commander Who Issued Orders Fastest",
-    "titleZh": "最快下令的指挥官",
-    "summary": "An exercise commander prides himself on four-minute decisions, yet forces every new report into an old map and repeats the same error faster than anyone else.",
-    "summaryZh": "演习中的指挥官以四分钟完成一次决策为荣，却把每条新情报都塞进旧地图，因而比任何人更快地重复同一个错误。",
+    "title": "The Line That Wasn’t for Tickets",
+    "titleZh": "那不是买票的队",
+    "summary": "A second check-in desk opens, and the museum line barely moves. Mona walks up to the front to find out what people are waiting for.",
+    "summaryZh": "第二个验票台已经开了，博物馆门口的队伍却几乎没动。莫娜绕到队伍前面才知道大家在等什么。",
     "storyParagraphs": [
-      "During a coastal command exercise, Commander Qin demanded a decision within four minutes of every report. A stopwatch hung beside the map, and his promotion review praised speed. When a reconnaissance report showed the simulated opposing fleet leaving the expected route, Qin treated it as deception without revisiting the assumption. He reinforced the eastern entrance before the hand completed its fourth circuit. Officers learned to prepare an order before a report arrived, then press the stopwatch as if rapid handwriting proved rapid understanding. Qin's wall displayed average seconds but no record of changed assumptions.",
-      "A second report showed support vessels changing direction and weather altering access to the western bay. Qin moved one marker but kept his old story about purpose, terrain, and timing. Another rapid order sent more resources east. The exercise opponent completed its objective elsewhere. Qin's decisions were punctual and coherent with a picture that no longer existed. A logistics team warned that its simulated support window had also shifted. Qin dismissed the note as irrelevant because it did not fit the timed board. At review, unused resource markers remained stacked beside the western edge.",
-      "At review, analyst Mira laid four cards on the table: observe relevant change; interpret it through experience, models, culture, and goals; select within lawful authority; act and receive new consequences. She placed Qin's reports under the first card and his unchanged assumptions under the second. The watch had measured only elapsed time, not whether feedback altered orientation.",
-      "Qin's promotion sheet lay over the exercise record. He folded the sheet backward, reopened the record, and watched the promotion score disappear. In the next round, teams marked confidence, proposed an alternative interpretation, and identified what new observation would distinguish between them before major irreversible choices. Routine reversible decisions still moved quickly; decisions with larger consequences retained authorization and review. In one comparison, a team spent two extra minutes checking the meaning of an unusual report and then avoided a much longer wrong commitment. The record displayed both times rather than rewarding only the first.",
-      "One team then noticed a report that contradicted its preferred picture. Instead of hiding it to protect the clock, the team changed its map and action. The new action changed the exercise environment, producing another observation. Learning entered the next cycle. Speed became useful after relevant information could reach the people able to revise the decision, not as permission to skip judgement or legal limits.",
-      "Qin lost the promotion point for fastest average order. He removed the stopwatch from the wall but did not throw it away. He used it to hold down the curled corner of the old map and wrote beside the western bay: what new fact would make this map change?"
+      "The second check-in desk was open. No one had moved three steps. Mona looked across the museum entrance and saw the line reach the carpet where the next tour group usually gathered. On Saturday mornings a queue like this normally meant visitors were waiting for someone to check their tickets. Mona had already called a colleague to the other desk.",
+      "She walked around the people instead of waving again. The woman at the front held a ticket away from the scanner. “I’ve already checked in. I’m just waiting for a map.” The woman behind her wanted a map too. Mona stood where they’d joined the line. From there the ticket stand hid the little label above the stack of maps. People had been queuing at the desk for two different things.",
+      "Mona took the stack to the coat rack and wrote “Take a Map” on a sheet of card. Then she went back to the entrance to see where the next group went. They found the maps and left the check-in queue. A man coming out with his coat had to stop and wait for someone reading one.",
+      "Mona moved the card and the maps to the wide side of the entrance. The man with the coat went straight out while the next group found the maps farther from the rack. Mona stayed at the entrance for one more group, to see what they did."
     ],
     "storyParagraphsZh": [
-      "海岸指挥演习中，秦指挥官要求每份报告到达后四分钟内必须下令。秒表挂在地图旁，晋升评审也奖励速度。侦察报告显示模拟对手偏离预期路线时，秦没有重查假设，直接认定那是假动作，在指针转满第四圈前加强东侧入口。军官渐渐在报告到达前先写好命令，再按秒表，仿佛落笔快就等于理解快。秦的墙只展示平均秒数，没有记录哪项假设曾被改变。",
-      "第二份报告显示支援船改变方向，天气又改变西湾通行条件。秦只挪动一枚标记，仍保留原先关于目的、地形和时间的故事，再次迅速把资源送往东边。演习对手在别处完成目标。秦每道命令都准时，也都服务于一幅已经不存在的图。后勤组还警告模拟支援窗口已经改变。秦因纸条不合计时板而略过。复盘时，未用资源标记仍堆在西侧边缘。",
-      "复盘时，分析员米拉摆出四张卡：观察相关变化；通过经验、模型、文化与目标赋予意义；在合法权力内选择；行动并接收新后果。她把秦的报告放在第一张下，把未改假设放在第二张下。秒表只测经过多久，没有测反馈是否进入判断方向。",
-      "秦的晋升表压在演习记录上。他把晋升表向后折，重新打开记录，眼看晋升分数消失。下一轮里，各队标记置信程度，提出一种相反解释，并在重大且难逆选择前说明什么新观察能区分两者。日常可逆决定仍快速执行，后果较大的决定则保留授权与复核。一次对照中，小组多用两分钟核对异常报告含义，避开之后更久的错误投入。记录把两段时间都列出，不再只奖励第一段。",
-      "一个小组随后发现报告同偏爱图景相矛盾，没有为了保钟而藏起它。他们修改地图和行动，行动又改变演习环境，带来下一份观察；学习于是进入下一轮。只有相关信息能抵达愿意改图的人，速度才有用，不能拿来跳过判断或法律边界。",
-      "秦失去“平均下令最快”的晋升分。他取下秒表，没有丢掉，只用它压住旧地图卷角，并在西湾旁写下：什么新事实会让我改图？"
+      "第二个验票台已经开了。队伍几乎没往前走。莫娜从博物馆入口望过去，队尾已经到了下一组参观的人集合的地毯上。平常周六早上排成这样，是因为游客等着验票。她已经叫了一位同事去另一个台子。",
+      "她没再招手，绕到队伍前面去看。前面那位女士把票从机器边上拿开：“我验过票了，现在就等张地图。”后面那位也想拿地图。莫娜走到她们排进队伍的位置。从那里看过去，验票的架子把地图上方的小标签挡住了。原来大家在同一队里等的是两件事。",
+      "莫娜把地图搬到挂衣架旁，找张卡片写了“自取地图”。她又站回门口，看看下一组人往哪边走。大家找到了地图，离开了验票的队。一个拿了大衣往外走的人却得停下来，等看地图的人让出个位置。",
+      "莫娜把地图和牌子再挪到大厅较宽的一侧。下一批人找得着地图，刚才那人也能拿着大衣顺着路走出去。她在入口又等一组，想看看他们会怎么走。"
     ],
     "conceptName": "OODA loop",
     "conceptNameZh": "观察、判断、决策与行动循环",
     "explanationParagraphs": [
-      "The OODA loop is an iterative process of observing, orienting through experience, culture, models, and goals, deciding, and acting, after which the changed environment becomes new observation. Advantage comes from relevant learning, model revision, and adaptation, not speed alone. Information confidence, alternative interpretations, lawful authority, accountability, and irreversible consequences remain part of the cycle."
+      "OODA stands for observe, orient, decide and act. In the orientation step, new information can change how someone understands the situation. Mona first takes the line to mean that people are waiting for their tickets to be checked. She hears from the visitors at the front and tries their sightline, putting together another reason for the queue.",
+      "She decides to make the maps self-serve and puts them by the coat rack. What happens after the move gives her something new to observe. Visitors find the maps and then someone gets held up at the coat rack. That leads to another decision and another check."
     ],
     "explanationParagraphsZh": [
-      "观察、判断、决策与行动循环是持续迭代的过程：收集信息，依据经验、文化、模型和目标形成定向理解，选择并行动，再把行动改变后的环境作为新观察。优势来自相关学习、修正模型和适应，不只是速度。信息置信度、替代解释、合法授权、问责和不可逆后果仍需进入循环。"
+      "OODA 是观察、判断情势、决定、行动的循环。观察给人新的线索。判断情势时，人会根据线索调整对眼前情况的理解。莫娜起初以为队伍只是在等验票。听了队首游客的话，再站到排队的位置，她发现了另一个原因。",
+      "她决定让地图自取，把地图和牌子放到挂衣区。行动后的情况又成了下一次观察的材料。人们找得到地图，但有人被挡在挂衣架旁。这个发现引出另一次调整和查看。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -28773,11 +28949,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "看看莫娜每次行动前知道什么，行动后又去看了什么。",
+      "diagramTitle": "两次调整中，行动怎样引出下一次观察",
+      "diagramSteps": [
+        "看到队伍仍然很长",
+        "发现不少人还在等地图",
+        "决定让地图自取并挪到挂衣区",
+        "观察挂衣区的拥挤，再试较宽处"
+      ],
+      "diagramStepNotes": [
+        "多开一个验票台，队伍还是伸到了集合地毯。",
+        "莫娜听见两位游客的需求，也从排队处看见牌子被挡。",
+        "下一批人找到了地图，离开验票的队。",
+        "看地图的人堵在挂衣架边，下一次调整后，莫娜留下来继续观察。"
+      ],
+      "mapping": [
+        "队伍、游客的话和看不见的标签 → 可以观察的线索。",
+        "验票和领地图原来共用一个队伍 → 根据线索改变对现场的认识。",
+        "先搬到挂衣区，后换到较宽处 → 决定、行动，再从结果得到线索。"
+      ],
+      "boundary": "这个循环能帮助人根据新情况调整判断。一次观察有遗漏，改动也可能造成新问题，所以每次结果只支持接下来的判断。",
+      "reflection": "社团活动开始前，材料桌常排长队。多摆几盒纸后队伍依旧很长。你会先找什么线索？试着改一处安排后，你怎样知道发生了什么变化？"
+    },
+    "module": {
+      "intro": "Track what Mona knows before each move and what she goes back to see.",
+      "diagramTitle": "How one action leads to the next observation",
+      "diagramSteps": [
+        "Notice the line is still long",
+        "Realise some people are waiting for maps",
+        "Decide to put self-serve maps by the coats",
+        "See the crowding and try the wider side"
+      ],
+      "diagramStepNotes": [
+        "The second check-in desk is open and the line still reaches the tour carpet.",
+        "Two visitors explain what they want, and Mona sees the label is obscured from their place in line.",
+        "The next group finds the maps and leaves the check-in line.",
+        "Someone reading a map blocks the coat area. After the second move, Mona stays to observe again."
+      ],
+      "mapping": [
+        "The line, the visitors’ replies and the hidden label → Information she can observe.",
+        "Two needs served by one queue → A changed understanding of the entrance.",
+        "Moving the maps and checking what follows → A decision and action that supply feedback."
+      ],
+      "boundary": "The loop helps someone revise a judgment as conditions change. An observation can miss important information, and an action can cause another problem. Each result informs the next judgment.",
+      "reflection": "The supplies table at a community craft session has a long line. Putting out more boxes of paper has made little difference. What would help you work out why? What would you check after trying a change?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "During a coastal command exercise, Commander Qin demanded a decision within four minutes of every report. A stopwatch hung beside the map, and his promotion review praised speed. When a reconnaissance report showed the simulated opposing fleet leaving the expected route, Qin treated it as deception without revisiting the assumption. He reinforced the eastern entrance before the hand completed its fourth circuit. Officers learned to prepare an order before a report arrived, then press the stopwatch as if rapid handwriting proved rapid understanding. Qin's wall displayed average seconds but no record of changed assumptions.\n\nA second report showed support vessels changing direction and weather altering access to the western bay. Qin moved one marker but kept his old story about purpose, terrain, and timing. Another rapid order sent more resources east. The exercise opponent completed its objective elsewhere. Qin's decisions were punctual and coherent with a picture that no longer existed. A logistics team warned that its simulated support window had also shifted. Qin dismissed the note as irrelevant because it did not fit the timed board. At review, unused resource markers remained stacked beside the western edge.\n\nAt review, analyst Mira laid four cards on the table: observe relevant change; interpret it through experience, models, culture, and goals; select within lawful authority; act and receive new consequences. She placed Qin's reports under the first card and his unchanged assumptions under the second. The watch had measured only elapsed time, not whether feedback altered orientation.\n\nQin's promotion sheet lay over the exercise record. He folded the sheet backward, reopened the record, and watched the promotion score disappear. In the next round, teams marked confidence, proposed an alternative interpretation, and identified what new observation would distinguish between them before major irreversible choices. Routine reversible decisions still moved quickly; decisions with larger consequences retained authorization and review. In one comparison, a team spent two extra minutes checking the meaning of an unusual report and then avoided a much longer wrong commitment. The record displayed both times rather than rewarding only the first.\n\nOne team then noticed a report that contradicted its preferred picture. Instead of hiding it to protect the clock, the team changed its map and action. The new action changed the exercise environment, producing another observation. Learning entered the next cycle. Speed became useful after relevant information could reach the people able to revise the decision, not as permission to skip judgement or legal limits.\n\nQin lost the promotion point for fastest average order. He removed the stopwatch from the wall but did not throw it away. He used it to hold down the curled corner of the old map and wrote beside the western bay: what new fact would make this map change?",
-    "storyBodyZh": "海岸指挥演习中，秦指挥官要求每份报告到达后四分钟内必须下令。秒表挂在地图旁，晋升评审也奖励速度。侦察报告显示模拟对手偏离预期路线时，秦没有重查假设，直接认定那是假动作，在指针转满第四圈前加强东侧入口。军官渐渐在报告到达前先写好命令，再按秒表，仿佛落笔快就等于理解快。秦的墙只展示平均秒数，没有记录哪项假设曾被改变。\n\n第二份报告显示支援船改变方向，天气又改变西湾通行条件。秦只挪动一枚标记，仍保留原先关于目的、地形和时间的故事，再次迅速把资源送往东边。演习对手在别处完成目标。秦每道命令都准时，也都服务于一幅已经不存在的图。后勤组还警告模拟支援窗口已经改变。秦因纸条不合计时板而略过。复盘时，未用资源标记仍堆在西侧边缘。\n\n复盘时，分析员米拉摆出四张卡：观察相关变化；通过经验、模型、文化与目标赋予意义；在合法权力内选择；行动并接收新后果。她把秦的报告放在第一张下，把未改假设放在第二张下。秒表只测经过多久，没有测反馈是否进入判断方向。\n\n秦的晋升表压在演习记录上。他把晋升表向后折，重新打开记录，眼看晋升分数消失。下一轮里，各队标记置信程度，提出一种相反解释，并在重大且难逆选择前说明什么新观察能区分两者。日常可逆决定仍快速执行，后果较大的决定则保留授权与复核。一次对照中，小组多用两分钟核对异常报告含义，避开之后更久的错误投入。记录把两段时间都列出，不再只奖励第一段。\n\n一个小组随后发现报告同偏爱图景相矛盾，没有为了保钟而藏起它。他们修改地图和行动，行动又改变演习环境，带来下一份观察；学习于是进入下一轮。只有相关信息能抵达愿意改图的人，速度才有用，不能拿来跳过判断或法律边界。\n\n秦失去“平均下令最快”的晋升分。他取下秒表，没有丢掉，只用它压住旧地图卷角，并在西湾旁写下：什么新事实会让我改图？",
-    "explanation": "The OODA loop is an iterative process of observing, orienting through experience, culture, models, and goals, deciding, and acting, after which the changed environment becomes new observation. Advantage comes from relevant learning, model revision, and adaptation, not speed alone. Information confidence, alternative interpretations, lawful authority, accountability, and irreversible consequences remain part of the cycle.",
-    "explanationZh": "观察、判断、决策与行动循环是持续迭代的过程：收集信息，依据经验、文化、模型和目标形成定向理解，选择并行动，再把行动改变后的环境作为新观察。优势来自相关学习、修正模型和适应，不只是速度。信息置信度、替代解释、合法授权、问责和不可逆后果仍需进入循环。"
+    "storyBody": "The second check-in desk was open. No one had moved three steps. Mona looked across the museum entrance and saw the line reach the carpet where the next tour group usually gathered. On Saturday mornings a queue like this normally meant visitors were waiting for someone to check their tickets. Mona had already called a colleague to the other desk.\n\nShe walked around the people instead of waving again. The woman at the front held a ticket away from the scanner. “I’ve already checked in. I’m just waiting for a map.” The woman behind her wanted a map too. Mona stood where they’d joined the line. From there the ticket stand hid the little label above the stack of maps. People had been queuing at the desk for two different things.\n\nMona took the stack to the coat rack and wrote “Take a Map” on a sheet of card. Then she went back to the entrance to see where the next group went. They found the maps and left the check-in queue. A man coming out with his coat had to stop and wait for someone reading one.\n\nMona moved the card and the maps to the wide side of the entrance. The man with the coat went straight out while the next group found the maps farther from the rack. Mona stayed at the entrance for one more group, to see what they did.",
+    "storyBodyZh": "第二个验票台已经开了。队伍几乎没往前走。莫娜从博物馆入口望过去，队尾已经到了下一组参观的人集合的地毯上。平常周六早上排成这样，是因为游客等着验票。她已经叫了一位同事去另一个台子。\n\n她没再招手，绕到队伍前面去看。前面那位女士把票从机器边上拿开：“我验过票了，现在就等张地图。”后面那位也想拿地图。莫娜走到她们排进队伍的位置。从那里看过去，验票的架子把地图上方的小标签挡住了。原来大家在同一队里等的是两件事。\n\n莫娜把地图搬到挂衣架旁，找张卡片写了“自取地图”。她又站回门口，看看下一组人往哪边走。大家找到了地图，离开了验票的队。一个拿了大衣往外走的人却得停下来，等看地图的人让出个位置。\n\n莫娜把地图和牌子再挪到大厅较宽的一侧。下一批人找得着地图，刚才那人也能拿着大衣顺着路走出去。她在入口又等一组，想看看他们会怎么走。",
+    "explanation": "OODA stands for observe, orient, decide and act. In the orientation step, new information can change how someone understands the situation. Mona first takes the line to mean that people are waiting for their tickets to be checked. She hears from the visitors at the front and tries their sightline, putting together another reason for the queue.\n\nShe decides to make the maps self-serve and puts them by the coat rack. What happens after the move gives her something new to observe. Visitors find the maps and then someone gets held up at the coat rack. That leads to another decision and another check.",
+    "explanationZh": "OODA 是观察、判断情势、决定、行动的循环。观察给人新的线索。判断情势时，人会根据线索调整对眼前情况的理解。莫娜起初以为队伍只是在等验票。听了队首游客的话，再站到排队的位置，她发现了另一个原因。\n\n她决定让地图自取，把地图和牌子放到挂衣区。行动后的情况又成了下一次观察的材料。人们找得到地图，但有人被挡在挂衣架旁。这个发现引出另一次调整和查看。"
   },
   {
     "id": "1031-civilian-control",
@@ -28786,31 +29008,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1031",
     "fieldTitle": "Military and defence",
     "fieldTitleZh": "军事与国防",
-    "title": "The Second Seal on the General's Desk",
-    "titleZh": "将军桌上的第二枚印章",
-    "summary": "After a border victory, a general uses his military seal for tax and diplomatic orders, believing that knowing how to win a battle means knowing what the state should seek.",
-    "summaryZh": "边境胜利后，将军开始用军事印章发布税收与外交命令，因为他相信懂得怎样赢下一场战斗，也就懂得国家该追求什么。",
+    "title": "Two Boxes on the Route Form",
+    "titleZh": "路线表上的两格签名",
+    "summary": "The fair has saved a space for the library van. Alex has the key in her hand, and there is a route form to sign.",
+    "summaryZh": "集市已经给借书车留了位置。顾言手里拿着钥匙，路线表却还有一格等人签名。",
     "storyParagraphs": [
-      "After the republic repelled a border attack, General Han became its most admired public figure. A new threat report arrived while parliament was in recess. Without waiting for cabinet authorization, he imposed taxes in border towns, closed trade crossings, and sent a political ultimatum abroad. He argued that front-line urgency and expertise entitled the person who understood danger to decide the nation's objective. The decree reached the towns before elected ministers even received the report. Customs officers sealed grain stalls at noon, and local officials used military letterhead because no civilian order existed.",
-      "The orders worked quickly. Troops received resources, but families lost market income and diplomacy stopped. A trader's warehouse filled with unsold grain while Han's emergency tax paid for measures parliament had never approved. When legislators summoned him, crowds gathered outside carrying his portrait. Han left the summons unopened beside the national seal, listening to supporters demand that he keep it. By the third week, grain spoiled against warehouse doors and town clinics lacked tax revenue that had been redirected. Han's popularity rose in the capital while border mayors sent unanswered petitions.",
-      "At the hearing he gave frank professional advice: the defensive, pursuit, and negotiated options carried different military risks. Ministers questioned his assumptions and accepted responsibility for the political consequences. The constitutional decision about national objectives, public resources, war and peace, and oversight belonged to authorized civilian institutions. Expertise entitled Han to be heard fully, not to produce its own governing mandate. Han brought maps and risk estimates, not commands, to the second hearing. One minister chose a policy he considered dangerously cautious and signed her own name beneath the expected consequences.",
-      "The cabinet strengthened the border but rejected pursuit and reopened limited trade. Han recorded his disagreement and obeyed the lawful policy, losing support among officers who wanted him to rule. Civilians, in turn, stopped selecting individual patrol routes from the capital. They set goals, limits, resources, reporting, and review, leaving professional methods within those boundaries. A defined process also addressed illegal orders rather than confusing obedience with lawlessness. The first week under the new arrangement was slower. A report moved through the authorized emergency process while traders waited. Han argued hard in the secure chamber, then walked outside and issued the lawful implementation order without rewriting the political objective.",
-      "Months later, Han returned the national seal he had borrowed for his emergency decrees. The clerk counted the cancelled tax sheets and locked that seal in the parliamentary case. Han carried away only the smaller stamp bearing his military office; the grain warehouse doors opened behind him."
+      "Alex had the library van key in her hand when the message from the fair came through. They’d saved her a place beside the main tent. There was money for one extra Saturday that month. She could already picture opening the side door and putting a rack of books on the grass.",
+      "On the route form, the money was marked for people who had trouble getting to the main library. The town council had given its library committee responsibility for approving the service and its budget. Alex drew up two options for that Saturday: one stop at the fair, or two smaller neighbourhood stops where residents had asked for the van. At the committee’s public meeting she explained why parking beside one street would take longer and which stop could serve the people who’d asked. She said the fair would be easier for the crew.",
+      "The committee heard from residents and voted to use the extra Saturday for the neighbourhood stops. It entered the purpose and the budget into the meeting record. Alex suggested a better order for the stops so there’d be time to bring the book rack out at each. She asked a colleague to check the opening times of the rooms across from them before she confirmed the route.",
+      "On Saturday a reader brought a borrowed book straight to the van. Later Alex put the stops and the return count into the sheet for the next committee meeting. The approved purpose went in the first box on the form, with the committee’s signature. She wrote the timings in the second box and signed there herself."
     ],
     "storyParagraphsZh": [
-      "共和国击退边境袭击后，韩将军成为最受敬仰的人物。议会休会时又来一份威胁报告，他没有等内阁授权，便向边镇征税、关闭贸易口岸，还向邻国发出政治最后通牒。他认为前线时间紧，最懂危险的人理应决定国家目标。命令比报告送达民选部长还快。中午，关口人员封住粮摊，地方官因没有文官文件，只能使用军事信笺。",
-      "命令执行很快。部队得到资源，家庭却失去市场收入，外交也中断。商人的仓库堆满卖不出的粮，韩将军的紧急税则支付着从未经议会批准的措施。议员传召他时，门外人群举着他的画像。韩将军把传票原封不动地放在国家大印旁，听着支持者高喊让他留下印章。第三周，粮食贴着仓门腐坏，边镇诊所也失去被转走的税收。韩将军在首都声望上升，边镇市长请愿却无人答复。",
-      "听证会上，他坦诚说明防御、追击与谈判各有军事风险。部长质询其假设，并承担政治后果。国家目标、公共资源、战争和平与监督，应由获授权文官机构依宪制决定。专业能力让韩将军有权被完整听取，却不会自行产生统治授权。第二次听证，韩将军带来地图和风险估计，没有带命令。一名部长选择他认为过于谨慎的政策，并亲自在预期后果下签名。",
-      "内阁加强边防，却拒绝追击，并恢复有限贸易。韩将军保留书面异议，随后执行合法政策，因此失去一批希望他掌权的军官支持。文官也停止从首都指定每条巡逻路线，只设目标、限制、资源、报告与复核，让专业方法在边界内决定；违法命令另有明确程序处理，不把服从同违法混在一起。新安排第一周较慢。一份报告经过获授权紧急程序，商人只能等待。韩将军在闭门会议里强烈反对，走出后仍发布合法执行命令，没有改写政治目标。",
-      "数月后，韩将军归还为紧急命令借来的国家大印。书记清点已取消税单，把印章锁进议会匣。他只带走刻着军事职务的小印；身后，粮仓大门重新打开。"
+      "顾言拿起流动借书车的钥匙，正好收到集市那边的消息。主帐篷旁给她留了个停车位。本月的经费还能多跑一个星期六。她已经能想出打开侧门、把书架摆到草地上的样子。",
+      "路线表上写着，这笔钱是给不方便到总馆的人增加服务的。镇议会把批准服务项目和预算的责任交给了图书馆委员会。顾言把集市的停靠点和另外两个居民提议的小站都画了出来。委员会开公开会议时，她说清哪条街停车要准备得久一些，哪些居民可以就近来借。她也说过，集市那处对同事更方便。",
+      "委员会听了居民意见，投票决定把增加的那个周六留给两处居民点。用途和预算都写进了会议纪要。顾言改了两站的先后，让车在每处都有时间把书架推出来。她先让同事核对街对面可以借来等候的房间几点开门，再把路线定下来。",
+      "周六，有位读者直接把书还到车上。后来顾言把停靠地点和还书数写进交给下次会议的表格。批准的用途和委员会的签字在第一格。她把自己排的时刻填进第二格，在那里签了名。"
     ],
     "conceptName": "Civilian control of the military",
     "conceptNameZh": "文官统制",
     "explanationParagraphs": [
-      "Civilian control of the military places political objectives, military authorization, resources, oversight, and accountability under lawful constitutional civilian institutions. Military professionals provide candid expertise and implement lawful policy. It is neither partisanship, suppression of professional dissent, or arbitrary tactical micromanagement, nor does it permit a military veto over lawful policy or obedience to illegal orders. Institutions, law, transparent procedure, and clear authority sustain the relationship."
+      "In a democracy, lawful civilian authorities direct and oversee the armed forces. Officials and bodies with legal authority are responsible for public objectives, authorisations and resources. Military professionals offer advice, carry out lawful decisions within their authority and answer for their work through oversight.",
+      "The library service illustrates the division of responsibilities. Alex explains the constraints of the stops and the appeal of the fair for the crew. The committee, acting under authority delegated by the council, approves the use of the extra day and its budget at a public meeting. Alex works out the order and times within that approval and reports what the service did."
     ],
     "explanationParagraphsZh": [
-      "文官统制把政治目标、军事授权、资源、监督与问责置于合法宪制文官机构之下，军事专业人员负责坦诚提供专长并执行合法政策。它不等于党派化、压制专业异议或对战术进行随意微观管理，也不允许军队自主否决合法政策或服从非法命令。制度、法律、透明程序和清楚权责共同维持这一关系。"
+      "在民主制度里，军队依法受文职权力机构领导和监督。有关公共目标、授权和资源的决定，要由有法定权力的文职机构负责。军队专业人员提供意见，在授权范围内落实合法决定，并就执行情况向监督机构负责。",
+      "故事用图书馆服务演示职责的划分。顾言先说明各站的现实条件，也说出集市对车组的便利。镇议会授权的委员会在公开会议上批准增开的用途和预算。顾言在批准范围内决定先后、时刻，把实际服务结果交回委员会。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28820,11 +29042,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "路线表上的两格签名各管一件事。看看谁为哪件事负责。",
+      "diagramTitle": "谁定公共用途，谁负责落实",
+      "diagramSteps": [
+        "工作人员提出方案与可行性",
+        "有授权的委员会听取意见并批准用途",
+        "负责人在授权内排出时刻和顺序",
+        "把服务结果交回委员会"
+      ],
+      "diagramStepNotes": [
+        "顾言带来集市和两个居民点的方案，说明停车条件和服务对象。",
+        "委员会听居民的意见，批准这笔经费用于两个居民点，并留下会议纪要。",
+        "顾言调整停靠先后，核对两站等候场地的开门时间。",
+        "她记录停靠地点和还书数，交给下次会议。"
+      ],
+      "mapping": [
+        "经授权的图书馆委员会 → 批准公共用途与预算，并监督结果。",
+        "借书车负责人 → 提供专业意见，按批准用途落实具体安排。",
+        "公开会议纪要与服务记录 → 供事后核对决定和结果。"
+      ],
+      "boundary": "借书车的审批只是职责关系的类比。各地的具体法定授权和监督途径由其制度决定。",
+      "reflection": "公共博物馆只够多开一个周日。主管机构授权理事会决定经费用途。在设立无障碍参观时段和扩大普通预约量之间，理事会与熟悉展厅的工作人员各负责哪些决定和记录？"
+    },
+    "module": {
+      "intro": "Look at the two boxes on the form and what each person answers for.",
+      "diagramTitle": "Who approves the public purpose and who carries it out?",
+      "diagramSteps": [
+        "Staff put forward options and explain what is feasible",
+        "The authorised committee listens and approves the purpose",
+        "The service lead sets times and the order within that approval",
+        "The committee receives a record of what happened"
+      ],
+      "diagramStepNotes": [
+        "Alex offers the fair and both neighbourhood stops, along with parking and service considerations.",
+        "The committee hears residents, approves the two stops for the extra day and records its decision.",
+        "Alex sets the route order and checks when the waiting rooms open.",
+        "She supplies the stops and return count for the next meeting."
+      ],
+      "mapping": [
+        "Authorised library committee → Responsibility for public purpose, budget and oversight.",
+        "The van’s service lead → Practical advice and choices within the approved purpose.",
+        "Meeting minutes and service records → Information that makes the decision and results traceable."
+      ],
+      "boundary": "The library van illustrates a division of decision-making responsibilities. The legal authority and oversight processes in any country depend on its institutions.",
+      "reflection": "A public museum can afford to open one extra Sunday. The museum’s governing body has authorised its board to decide how to use the money. If the options are an accessible visit slot and more general bookings, which decisions and records belong to the board and which to the staff who know the galleries?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "After the republic repelled a border attack, General Han became its most admired public figure. A new threat report arrived while parliament was in recess. Without waiting for cabinet authorization, he imposed taxes in border towns, closed trade crossings, and sent a political ultimatum abroad. He argued that front-line urgency and expertise entitled the person who understood danger to decide the nation's objective. The decree reached the towns before elected ministers even received the report. Customs officers sealed grain stalls at noon, and local officials used military letterhead because no civilian order existed.\n\nThe orders worked quickly. Troops received resources, but families lost market income and diplomacy stopped. A trader's warehouse filled with unsold grain while Han's emergency tax paid for measures parliament had never approved. When legislators summoned him, crowds gathered outside carrying his portrait. Han left the summons unopened beside the national seal, listening to supporters demand that he keep it. By the third week, grain spoiled against warehouse doors and town clinics lacked tax revenue that had been redirected. Han's popularity rose in the capital while border mayors sent unanswered petitions.\n\nAt the hearing he gave frank professional advice: the defensive, pursuit, and negotiated options carried different military risks. Ministers questioned his assumptions and accepted responsibility for the political consequences. The constitutional decision about national objectives, public resources, war and peace, and oversight belonged to authorized civilian institutions. Expertise entitled Han to be heard fully, not to produce its own governing mandate. Han brought maps and risk estimates, not commands, to the second hearing. One minister chose a policy he considered dangerously cautious and signed her own name beneath the expected consequences.\n\nThe cabinet strengthened the border but rejected pursuit and reopened limited trade. Han recorded his disagreement and obeyed the lawful policy, losing support among officers who wanted him to rule. Civilians, in turn, stopped selecting individual patrol routes from the capital. They set goals, limits, resources, reporting, and review, leaving professional methods within those boundaries. A defined process also addressed illegal orders rather than confusing obedience with lawlessness. The first week under the new arrangement was slower. A report moved through the authorized emergency process while traders waited. Han argued hard in the secure chamber, then walked outside and issued the lawful implementation order without rewriting the political objective.\n\nMonths later, Han returned the national seal he had borrowed for his emergency decrees. The clerk counted the cancelled tax sheets and locked that seal in the parliamentary case. Han carried away only the smaller stamp bearing his military office; the grain warehouse doors opened behind him.",
-    "storyBodyZh": "共和国击退边境袭击后，韩将军成为最受敬仰的人物。议会休会时又来一份威胁报告，他没有等内阁授权，便向边镇征税、关闭贸易口岸，还向邻国发出政治最后通牒。他认为前线时间紧，最懂危险的人理应决定国家目标。命令比报告送达民选部长还快。中午，关口人员封住粮摊，地方官因没有文官文件，只能使用军事信笺。\n\n命令执行很快。部队得到资源，家庭却失去市场收入，外交也中断。商人的仓库堆满卖不出的粮，韩将军的紧急税则支付着从未经议会批准的措施。议员传召他时，门外人群举着他的画像。韩将军把传票原封不动地放在国家大印旁，听着支持者高喊让他留下印章。第三周，粮食贴着仓门腐坏，边镇诊所也失去被转走的税收。韩将军在首都声望上升，边镇市长请愿却无人答复。\n\n听证会上，他坦诚说明防御、追击与谈判各有军事风险。部长质询其假设，并承担政治后果。国家目标、公共资源、战争和平与监督，应由获授权文官机构依宪制决定。专业能力让韩将军有权被完整听取，却不会自行产生统治授权。第二次听证，韩将军带来地图和风险估计，没有带命令。一名部长选择他认为过于谨慎的政策，并亲自在预期后果下签名。\n\n内阁加强边防，却拒绝追击，并恢复有限贸易。韩将军保留书面异议，随后执行合法政策，因此失去一批希望他掌权的军官支持。文官也停止从首都指定每条巡逻路线，只设目标、限制、资源、报告与复核，让专业方法在边界内决定；违法命令另有明确程序处理，不把服从同违法混在一起。新安排第一周较慢。一份报告经过获授权紧急程序，商人只能等待。韩将军在闭门会议里强烈反对，走出后仍发布合法执行命令，没有改写政治目标。\n\n数月后，韩将军归还为紧急命令借来的国家大印。书记清点已取消税单，把印章锁进议会匣。他只带走刻着军事职务的小印；身后，粮仓大门重新打开。",
-    "explanation": "Civilian control of the military places political objectives, military authorization, resources, oversight, and accountability under lawful constitutional civilian institutions. Military professionals provide candid expertise and implement lawful policy. It is neither partisanship, suppression of professional dissent, or arbitrary tactical micromanagement, nor does it permit a military veto over lawful policy or obedience to illegal orders. Institutions, law, transparent procedure, and clear authority sustain the relationship.",
-    "explanationZh": "文官统制把政治目标、军事授权、资源、监督与问责置于合法宪制文官机构之下，军事专业人员负责坦诚提供专长并执行合法政策。它不等于党派化、压制专业异议或对战术进行随意微观管理，也不允许军队自主否决合法政策或服从非法命令。制度、法律、透明程序和清楚权责共同维持这一关系。"
+    "storyBody": "Alex had the library van key in her hand when the message from the fair came through. They’d saved her a place beside the main tent. There was money for one extra Saturday that month. She could already picture opening the side door and putting a rack of books on the grass.\n\nOn the route form, the money was marked for people who had trouble getting to the main library. The town council had given its library committee responsibility for approving the service and its budget. Alex drew up two options for that Saturday: one stop at the fair, or two smaller neighbourhood stops where residents had asked for the van. At the committee’s public meeting she explained why parking beside one street would take longer and which stop could serve the people who’d asked. She said the fair would be easier for the crew.\n\nThe committee heard from residents and voted to use the extra Saturday for the neighbourhood stops. It entered the purpose and the budget into the meeting record. Alex suggested a better order for the stops so there’d be time to bring the book rack out at each. She asked a colleague to check the opening times of the rooms across from them before she confirmed the route.\n\nOn Saturday a reader brought a borrowed book straight to the van. Later Alex put the stops and the return count into the sheet for the next committee meeting. The approved purpose went in the first box on the form, with the committee’s signature. She wrote the timings in the second box and signed there herself.",
+    "storyBodyZh": "顾言拿起流动借书车的钥匙，正好收到集市那边的消息。主帐篷旁给她留了个停车位。本月的经费还能多跑一个星期六。她已经能想出打开侧门、把书架摆到草地上的样子。\n\n路线表上写着，这笔钱是给不方便到总馆的人增加服务的。镇议会把批准服务项目和预算的责任交给了图书馆委员会。顾言把集市的停靠点和另外两个居民提议的小站都画了出来。委员会开公开会议时，她说清哪条街停车要准备得久一些，哪些居民可以就近来借。她也说过，集市那处对同事更方便。\n\n委员会听了居民意见，投票决定把增加的那个周六留给两处居民点。用途和预算都写进了会议纪要。顾言改了两站的先后，让车在每处都有时间把书架推出来。她先让同事核对街对面可以借来等候的房间几点开门，再把路线定下来。\n\n周六，有位读者直接把书还到车上。后来顾言把停靠地点和还书数写进交给下次会议的表格。批准的用途和委员会的签字在第一格。她把自己排的时刻填进第二格，在那里签了名。",
+    "explanation": "In a democracy, lawful civilian authorities direct and oversee the armed forces. Officials and bodies with legal authority are responsible for public objectives, authorisations and resources. Military professionals offer advice, carry out lawful decisions within their authority and answer for their work through oversight.\n\nThe library service illustrates the division of responsibilities. Alex explains the constraints of the stops and the appeal of the fair for the crew. The committee, acting under authority delegated by the council, approves the use of the extra day and its budget at a public meeting. Alex works out the order and times within that approval and reports what the service did.",
+    "explanationZh": "在民主制度里，军队依法受文职权力机构领导和监督。有关公共目标、授权和资源的决定，要由有法定权力的文职机构负责。军队专业人员提供意见，在授权范围内落实合法决定，并就执行情况向监督机构负责。\n\n故事用图书馆服务演示职责的划分。顾言先说明各站的现实条件，也说出集市对车组的便利。镇议会授权的委员会在公开会议上批准增开的用途和预算。顾言在批准范围内决定先后、时刻，把实际服务结果交回委员会。"
   },
   {
     "id": "1032-situational-crime-prevention",
@@ -28833,35 +29101,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1032",
     "fieldTitle": "Protection of persons and property",
     "fieldTitleZh": "人身与财产保护",
-    "title": "The Bicycles That Vanished from Row Three",
-    "titleZh": "总在第三排消失的自行车",
-    "summary": "Bicycles disappear from a station every week, almost always from row three behind an advertising board beside the rear-alley exit.",
-    "summaryZh": "车站每周都有自行车被盗，失窃却几乎总发生在被广告牌遮住、靠近后巷出口的第三排。",
+    "title": "The Third One Is Mine",
+    "titleZh": "第三把才是我的",
+    "summary": "The black umbrellas all look alike. The sign asks people to take their own, but the owner has to open one to look for her mark.",
+    "summaryZh": "黑伞看着都一样。戏院门上写着要拿自己的那把，就连伞主人也得撑开才找得到标记。",
     "storyParagraphs": [
-      "Central Station lost several bicycles each week. The manager answered with morality posters and broader patrols while recording every case as the same event. Junior administrator Leila wanted the monthly theft number down before her probation review. She mapped reports by time and place and found a repeated cluster in the third row after the evening peak, where design and management produced less natural observation and weaker secure parking.",
-      "The easy choice was to flood the whole station with barriers and searches. Leila instead defined the specific problem and asked riders, staff, police, and nearby businesses how ordinary use worked. The station improved rack quality, sightlines, lighting, legitimate activity, registration support, and management at relevant times. Changes were designed to raise effort and detection risk and reduce resale benefit without turning every traveller into a suspect.",
-      "For six weeks, reports in the third row fell. The director prepared a victory announcement. Then a nearby stop recorded an increase, and one vendor complained that a new layout blocked accessible passage. Leila stopped the announcement. Her probation panel met that afternoon. She placed both stations and the blocked passage on one sheet, turned it toward the panel, and watched her promised performance bonus disappear from the score.",
-      "She restored the accessible route, compared nearby places and other theft patterns, and reviewed privacy, fairness, and the possibility of disproportionate questioning. Some measures remained; others changed. Data were reported with limits instead of implying that an unreported loss had vanished. The police continued lawful investigation, while community partners addressed resale channels and wider social causes.",
-      "An expensive surveillance proposal promised a single universal solution. A trial showed that staff could not review its alerts consistently and that it added little to the redesigned area. Leila declined it, losing a supplier-sponsored award. Money instead funded maintained racks, clear ownership of reports, and periodic evaluation of whether harm moved or declined. The supplier removed its logo from the station event. Leila kept the trial report, including the staff hours that alerts had consumed, beside the less impressive rack-maintenance invoice.",
-      "The next rainy month, the third row stayed busy rather than hidden. Riders passed through, a repair kiosk remained open later, and accessible space stayed clear. Reports fell across the connected stations, though Leila kept the map on the wall because the pattern could change.",
-      "One night she locked her old bicycle in the third row and left it until morning. Rain beaded on its saddle, and the probation letter waited unopened in the basket. The bicycle and letter were both still there."
+      "It was still raining when the film let out. Rose saw someone open a black umbrella and turn right back around. “Mine has a star sticker.” The two other black umbrellas looked just the same. The door already said to take your own. The people behind her couldn’t tell which one was theirs either.",
+      "Someone had reported an umbrella missing the week before. This time one person opened theirs at home and found they’d taken another one. That umbrella came back. A different one was still missing, and nobody knew where it had gone. Rose tried putting out two-part tags at the cinema. Anyone who wanted could put half on a handle and keep the other half, then match the numbers on the way out. She asked a few people to walk through. Stopping close to read the numbers blocked the way, so she made them bigger and kept the pickup to the wider part by the wall.",
+      "After the next rainy screening, the cinema had heard of no new mix-ups. The reading room nearby had a report of a missing umbrella, though. Rose recorded the observations separately. She would ask both places to record what happened on comparable rainy days and look at the older notes each had, to see whether the difference lasted. Reports told them what someone had brought to their attention, and Rose still didn’t know what had happened to the umbrella that hadn’t come back.",
+      "Next time the visitor with the star sticker held up her half of the tag for a friend. “It’s the third one again, but I know which one’s mine this time.” Rose watched her take it, with room for the others to pass along the wall."
     ],
     "storyParagraphsZh": [
-      "中央车站每周都有自行车失窃。经理张贴道德海报、扩大巡逻，却把每件事都记成相同事件。年轻管理员莱拉想在试用期评审前压低月度数字。她按时间地点画图，发现晚高峰后第三排反复聚集事件，那里的设计与管理让自然观察较少，安全停车也较弱。",
-      "最省事的办法，是把全站塞满围栏和盘查。莱拉先定义具体问题，再问骑车者、员工、警方和附近商家日常怎样使用空间。车站改善车架、视线、照明、正常活动、登记支持与相关时段管理，目的是增加困难和被发现可能、降低转卖收益，同时不把每名旅客都当嫌疑人。",
-      "六周里，第三排报告下降，主任准备发布胜利消息。邻站随后却出现增加，一名摊主还投诉新布局挡住无障碍通道。莱拉叫停发布，当天下午就是试用评审。她把两站数据和受阻通道放在同一张纸上，转向评审席，眼看原本可得的表现奖金从评分里消失。",
-      "她恢复无障碍路线，比较附近地点与其他失窃模式，并复核隐私、公平及不成比例盘问风险。部分措施保留，部分修改；报告附上数据限制，不把没有上报的损失说成已经消失。警方继续合法调查，社区伙伴则处理转卖渠道与更广社会原因。",
-      "一套昂贵监控方案承诺万能解决。试验显示员工无法持续处理它的警报，对改造区域也没有增加多少作用。莱拉拒绝采购，失去供应商赞助的奖项。资金改用于维护车架、明确报告责任，并定期评估伤害是转移还是下降。供应商撤下车站活动标志。莱拉保留试验报告，把警报耗费工时同不起眼的车架维护发票放在一起。",
-      "下一个雨月，第三排保持繁忙，不再藏在角落。骑车者不断经过，维修摊延长营业，无障碍空间也畅通。相邻车站报告一起下降，莱拉仍把地图留在墙上，因为分布可能再变。",
-      "一晚，她把旧自行车锁在第三排，直到清晨。雨珠停在车座，试用期信封还未拆，躺在车篮里。车和信都在原处。"
+      "散场时雨还在下，何悦看见一名观众撑开黑伞又折回来。“我这把贴着星星。”屋里另外两把黑伞也长得一样。门上的纸已经写了拿自己的那把，等在她身后的人也认不出该拿哪一把。",
+      "上星期有人报丢过一把，至今没找到。这回是另一把，有人在家打开才发现带错，又送了回来。何悦先在影院试了两联号码牌，愿意用的人给伞柄挂一联，另一联揣走，散场时对上号码再拿。她请人从门里往外试着走，发现凑近数字的人会挡住过道，就把数字写大，把领伞的地方留在宽一些的墙边。",
+      "下一次雨天散场后，影院那场没听说有人拿错。隔壁读书屋却也接到一件伞丢了的回报。何悦先把两件事分开记，打算请两边以后都在相近的雨天活动记一记，再看各自原来存下的记录，看看差异是否持续。记录的是有人报来的情况，不给还没找回的伞添一个猜来的去向。",
+      "贴着星星的观众下次来时，把号牌的另一联举给朋友看。“这回还是第三把，但我自己认得出来了。”何悦看她拿了伞，后面的人也能从墙边走过去。"
     ],
     "conceptName": "Situational crime prevention",
     "conceptNameZh": "情境犯罪预防",
     "explanationParagraphs": [
-      "Situational crime prevention analyses immediate opportunities for a specific offence and changes environment or management to increase effort and detection risk or reduce reward, provocation, or excuses. Measures should match place, time, and mechanism and assess displacement, diffusion of benefit, fairness, privacy, and exclusion. It complements rather than replaces lawful investigation, social prevention, and attention to broader causes."
+      "Situational crime prevention looks at how a problem is linked to a setting and what changes might reduce opportunities for it. In this example the cinema simply makes similar belongings easier to tell apart and keeps pickup accessible. A report of something lost or taken by mistake does not establish a theft. Comparing reports under similar conditions and at nearby places helps check whether a change lasts."
     ],
     "explanationParagraphsZh": [
-      "情境犯罪预防通过分析特定违法行为发生的即时机会，改变环境或管理以增加难度和被发现风险、减少收益、诱发因素或借口。措施需精确对应地点、时间和机制，并评估犯罪转移、扩散获益、公平、隐私与排斥。它补充而非替代合法调查、社会预防和对更广原因的处理。"
+      "情境犯罪预防先看某项问题与日常环境和使用安排怎样相连，再改变条件来减少发生机会。影院故事只观察易混淆的随身物品，并以号牌和可通行的领取区支持物归原主。报丢或拿错的记录不等同于证实盗窃。之后还要对照附近地点、相近时间和使用条件，才能判断是否持续改善。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28871,11 +29133,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先把报来的具体情况看清，再让正常使用的人更容易做对。",
+      "diagramTitle": "散场以后怎样更容易认出自己的伞",
+      "diagramSteps": [
+        "发现反复混淆的物品",
+        "区分已知和未知",
+        "设计简单的取回核对",
+        "试用时兼顾过道",
+        "和其它场次地点一起观察"
+      ],
+      "diagramStepNotes": [
+        "三把黑伞放在一起，门上的字没有让它们更好辨认。",
+        "一把已知误取又送回，另一把还没查到去向。",
+        "可以在伞柄上挂一联号码，自己留同号的一联。",
+        "把字写大，把领取点留在宽一些的墙边。",
+        "分别记两处的雨天回报，继续看相似场次。"
+      ],
+      "mapping": [
+        "重复的伞架情况 → 适合从环境和日常流程核查的具体问题。",
+        "号牌和留出的过道 → 让正常取回清晰、通行容易。"
+      ],
+      "boundary": "已收到的回报不是所有事件，也不能单凭少报推断防护效果或邻处发生了转移。小小变化也要听使用者是否觉得容易可用。",
+      "reflection": "活动室同色雨衣常拿错。怎样让人容易核对自己的衣服，不挡过道也不需要盘问？怎样比较之后的相近场次和旁边地点？少报能否单独证明总问题下降？"
+    },
+    "module": {
+      "intro": "Start with what people reported and make it easier for ordinary users to do the right thing.",
+      "diagramTitle": "Helping people recognise their umbrella after the film",
+      "diagramSteps": [
+        "Identify what gets confused",
+        "Separate what is known from what is missing",
+        "Give people a way to match belongings",
+        "Try it with the path in use",
+        "Check other days and places too"
+      ],
+      "diagramStepNotes": [
+        "Three black umbrellas look the same, even with a notice on the door.",
+        "One mistake was corrected. A different umbrella’s whereabouts are unknown.",
+        "People can keep half a numbered tag and put the matching half on their umbrella.",
+        "Larger numbers and a wider pickup spot keep people moving.",
+        "Record comparable rainy sessions and reports at the reading room as well."
+      ],
+      "mapping": [
+        "What happens regularly at the rack → A specific setting to examine.",
+        "A visible matching tag and room to pass → Easier pickup for ordinary users."
+      ],
+      "boundary": "Reports capture only what people mention. Fewer reports alone do not establish that the overall problem declined or moved. Observe how the arrangement works for the people using it.",
+      "reflection": "People often take the wrong raincoat in a shared activity room because they look alike. How could you make pickup easier without questioning people or blocking passage? How would you compare similar sessions and a nearby location? Do fewer reports alone show that the total problem declined?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Central Station lost several bicycles each week. The manager answered with morality posters and broader patrols while recording every case as the same event. Junior administrator Leila wanted the monthly theft number down before her probation review. She mapped reports by time and place and found a repeated cluster in the third row after the evening peak, where design and management produced less natural observation and weaker secure parking.\n\nThe easy choice was to flood the whole station with barriers and searches. Leila instead defined the specific problem and asked riders, staff, police, and nearby businesses how ordinary use worked. The station improved rack quality, sightlines, lighting, legitimate activity, registration support, and management at relevant times. Changes were designed to raise effort and detection risk and reduce resale benefit without turning every traveller into a suspect.\n\nFor six weeks, reports in the third row fell. The director prepared a victory announcement. Then a nearby stop recorded an increase, and one vendor complained that a new layout blocked accessible passage. Leila stopped the announcement. Her probation panel met that afternoon. She placed both stations and the blocked passage on one sheet, turned it toward the panel, and watched her promised performance bonus disappear from the score.\n\nShe restored the accessible route, compared nearby places and other theft patterns, and reviewed privacy, fairness, and the possibility of disproportionate questioning. Some measures remained; others changed. Data were reported with limits instead of implying that an unreported loss had vanished. The police continued lawful investigation, while community partners addressed resale channels and wider social causes.\n\nAn expensive surveillance proposal promised a single universal solution. A trial showed that staff could not review its alerts consistently and that it added little to the redesigned area. Leila declined it, losing a supplier-sponsored award. Money instead funded maintained racks, clear ownership of reports, and periodic evaluation of whether harm moved or declined. The supplier removed its logo from the station event. Leila kept the trial report, including the staff hours that alerts had consumed, beside the less impressive rack-maintenance invoice.\n\nThe next rainy month, the third row stayed busy rather than hidden. Riders passed through, a repair kiosk remained open later, and accessible space stayed clear. Reports fell across the connected stations, though Leila kept the map on the wall because the pattern could change.\n\nOne night she locked her old bicycle in the third row and left it until morning. Rain beaded on its saddle, and the probation letter waited unopened in the basket. The bicycle and letter were both still there.",
-    "storyBodyZh": "中央车站每周都有自行车失窃。经理张贴道德海报、扩大巡逻，却把每件事都记成相同事件。年轻管理员莱拉想在试用期评审前压低月度数字。她按时间地点画图，发现晚高峰后第三排反复聚集事件，那里的设计与管理让自然观察较少，安全停车也较弱。\n\n最省事的办法，是把全站塞满围栏和盘查。莱拉先定义具体问题，再问骑车者、员工、警方和附近商家日常怎样使用空间。车站改善车架、视线、照明、正常活动、登记支持与相关时段管理，目的是增加困难和被发现可能、降低转卖收益，同时不把每名旅客都当嫌疑人。\n\n六周里，第三排报告下降，主任准备发布胜利消息。邻站随后却出现增加，一名摊主还投诉新布局挡住无障碍通道。莱拉叫停发布，当天下午就是试用评审。她把两站数据和受阻通道放在同一张纸上，转向评审席，眼看原本可得的表现奖金从评分里消失。\n\n她恢复无障碍路线，比较附近地点与其他失窃模式，并复核隐私、公平及不成比例盘问风险。部分措施保留，部分修改；报告附上数据限制，不把没有上报的损失说成已经消失。警方继续合法调查，社区伙伴则处理转卖渠道与更广社会原因。\n\n一套昂贵监控方案承诺万能解决。试验显示员工无法持续处理它的警报，对改造区域也没有增加多少作用。莱拉拒绝采购，失去供应商赞助的奖项。资金改用于维护车架、明确报告责任，并定期评估伤害是转移还是下降。供应商撤下车站活动标志。莱拉保留试验报告，把警报耗费工时同不起眼的车架维护发票放在一起。\n\n下一个雨月，第三排保持繁忙，不再藏在角落。骑车者不断经过，维修摊延长营业，无障碍空间也畅通。相邻车站报告一起下降，莱拉仍把地图留在墙上，因为分布可能再变。\n\n一晚，她把旧自行车锁在第三排，直到清晨。雨珠停在车座，试用期信封还未拆，躺在车篮里。车和信都在原处。",
-    "explanation": "Situational crime prevention analyses immediate opportunities for a specific offence and changes environment or management to increase effort and detection risk or reduce reward, provocation, or excuses. Measures should match place, time, and mechanism and assess displacement, diffusion of benefit, fairness, privacy, and exclusion. It complements rather than replaces lawful investigation, social prevention, and attention to broader causes.",
-    "explanationZh": "情境犯罪预防通过分析特定违法行为发生的即时机会，改变环境或管理以增加难度和被发现风险、减少收益、诱发因素或借口。措施需精确对应地点、时间和机制，并评估犯罪转移、扩散获益、公平、隐私与排斥。它补充而非替代合法调查、社会预防和对更广原因的处理。"
+    "storyBody": "It was still raining when the film let out. Rose saw someone open a black umbrella and turn right back around. “Mine has a star sticker.” The two other black umbrellas looked just the same. The door already said to take your own. The people behind her couldn’t tell which one was theirs either.\n\nSomeone had reported an umbrella missing the week before. This time one person opened theirs at home and found they’d taken another one. That umbrella came back. A different one was still missing, and nobody knew where it had gone. Rose tried putting out two-part tags at the cinema. Anyone who wanted could put half on a handle and keep the other half, then match the numbers on the way out. She asked a few people to walk through. Stopping close to read the numbers blocked the way, so she made them bigger and kept the pickup to the wider part by the wall.\n\nAfter the next rainy screening, the cinema had heard of no new mix-ups. The reading room nearby had a report of a missing umbrella, though. Rose recorded the observations separately. She would ask both places to record what happened on comparable rainy days and look at the older notes each had, to see whether the difference lasted. Reports told them what someone had brought to their attention, and Rose still didn’t know what had happened to the umbrella that hadn’t come back.\n\nNext time the visitor with the star sticker held up her half of the tag for a friend. “It’s the third one again, but I know which one’s mine this time.” Rose watched her take it, with room for the others to pass along the wall.",
+    "storyBodyZh": "散场时雨还在下，何悦看见一名观众撑开黑伞又折回来。“我这把贴着星星。”屋里另外两把黑伞也长得一样。门上的纸已经写了拿自己的那把，等在她身后的人也认不出该拿哪一把。\n\n上星期有人报丢过一把，至今没找到。这回是另一把，有人在家打开才发现带错，又送了回来。何悦先在影院试了两联号码牌，愿意用的人给伞柄挂一联，另一联揣走，散场时对上号码再拿。她请人从门里往外试着走，发现凑近数字的人会挡住过道，就把数字写大，把领伞的地方留在宽一些的墙边。\n\n下一次雨天散场后，影院那场没听说有人拿错。隔壁读书屋却也接到一件伞丢了的回报。何悦先把两件事分开记，打算请两边以后都在相近的雨天活动记一记，再看各自原来存下的记录，看看差异是否持续。记录的是有人报来的情况，不给还没找回的伞添一个猜来的去向。\n\n贴着星星的观众下次来时，把号牌的另一联举给朋友看。“这回还是第三把，但我自己认得出来了。”何悦看她拿了伞，后面的人也能从墙边走过去。",
+    "explanation": "Situational crime prevention looks at how a problem is linked to a setting and what changes might reduce opportunities for it. In this example the cinema simply makes similar belongings easier to tell apart and keeps pickup accessible. A report of something lost or taken by mistake does not establish a theft. Comparing reports under similar conditions and at nearby places helps check whether a change lasts.",
+    "explanationZh": "情境犯罪预防先看某项问题与日常环境和使用安排怎样相连，再改变条件来减少发生机会。影院故事只观察易混淆的随身物品，并以号牌和可通行的领取区支持物归原主。报丢或拿错的记录不等同于证实盗窃。之后还要对照附近地点、相近时间和使用条件，才能判断是否持续改善。"
   },
   {
     "id": "1032-layered-security",
@@ -28884,35 +29194,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1032",
     "fieldTitle": "Protection of persons and property",
     "fieldTitleZh": "人身与财产保护",
-    "title": "The Museum Where Every Lock Worked Alone",
-    "titleZh": "每道锁都各自有效的博物馆",
-    "summary": "A museum has access control, cameras, case alarms, and guards; every item passes its own test, yet a stolen badge walks through the gaps between them.",
-    "summaryZh": "博物馆有门禁、摄像、展柜警报和守卫，每一项测试都合格，一枚被盗证件却从它们彼此的空隙间走了进去。",
+    "title": "Which Table Gets the Paper Boat?",
+    "titleZh": "纸船停在第几张桌",
+    "summary": "The boat’s box and tray did their jobs. The register has a tick. The display table is still empty.",
+    "summaryZh": "盒子没压坏，托盘也没滑。清点表已经打过钩，小纸船却还没到展桌。",
     "storyParagraphs": [
-      "The Royal Museum protected an ancient crown with badges, monitored spaces, an alarmed case, night guards, and response procedures. Director Bo received separate green reports from every department and promised the insurer that any single failure would be caught by the rest. A gala loan depended on that promise. Coordination exercises cost visitor hours, so he approved only tests of each device alone.",
-      "For months, each result looked excellent. The door accepted valid staff, cameras recorded clear images, the case signalled when tested, and guards met their individual targets. No report asked whether one layer handed useful information to the next, whether several depended on the same administration, or whether a human team could distinguish urgent alerts from routine noise.",
-      "In an authorized night exercise, a tester presented credentials that should already have been withdrawn. Access records showed entry; video recorded movement, but no one was assigned to confirm it in real time. The case alert reached a console crowded by unresolved maintenance signals, and the guard acknowledged it without a verified response. Five minutes later, a replica crown sat in the test bag while every device log still claimed success.",
-      "Bo blamed the guard and ordered another lock. Exercise leader Sana put the four green reports beside the empty case. The controls had operated separately but had not delayed, detected, confirmed, communicated, and produced a timely response as one system. Shared administration and alert handling had allowed several gaps to travel together. Another lock would add expense without repairing the handover.",
-      "The gala loan agreement lay beneath the failed exercise log. Bo signed the report first, knowing the lender would see it before the agreement. Credentials received accountable life-cycle management, alerts were prioritised and confirmed, zones and case delay were matched to response, and staff practised handovers and recovery. Dependencies on shared power, administration, and staffing were reviewed at a high level. The museum retained fire egress, accessibility, privacy, and proportionate visitor treatment.",
-      "The lender cancelled the gala for that season, and the empty pedestal cost the museum a sponsorship. Monthly exercises then tested complete scenarios under authorized governance rather than publishing exploitable details. A new layer remained only if it added a distinct function and could be maintained; the crown inventory and recovery plan mattered alongside prevention.",
-      "During the next authorized exercise, withdrawn credentials produced a red light and a verification call before the tester entered a public corridor. Bo watched from the control room. The four old green reports were bound beneath the cancelled gala invitation, while the crown stayed on its pedestal."
+      "The museum’s little paper boat was going upstairs. Three exhibition volunteers said their parts were ready. Dot had a box around it, Rob had a tray with sides and Lee was waiting near the door with an inventory sheet. They agreed to make one trip with a folded practice boat first.",
+      "Upstairs, the practice boat was still sitting snugly in its box and the box was still on the tray. Lee saw the tray arrive but didn’t know which table the boat was meant to go to. Both crews used one sheet with a box marked “Delivered.” Rob thought that meant it had got upstairs. The people waiting at the display thought it meant they’d received it at the table. The boat was still waiting, but the sheet already had a tick.",
+      "Dot called them over to the empty display table. The box had kept the boat from getting crushed and the tray had kept the box from sliding off. Both had done their job. The people had given one tick two meanings. Another lid wasn’t going to fix that. She asked them to mark “Received” only when the person at the table had matched the practice boat there with the entry on the sheet. They walked it through again. This time the last person matched the boat at the table to its entry.",
+      "Before opening, the exhibit boat came up and the person at the table checked its name. Dot brought the practice boat up too, so children could draw around it at another table."
     ],
     "storyParagraphsZh": [
-      "王城博物馆用证件、受监控空间、报警展柜、夜间守卫和响应程序保护古王冠。馆长博森每月收到各部门的绿色报告，向保险方承诺任何一处失效都会被其余部分接住。一次重要外借展览依赖这句保证；联动演练会占参观时间，他只批准逐件测试。",
-      "几个月里，每项结果都很好。门禁接受有效员工，摄像留下清楚画面，展柜测试时报警，守卫也达到个人指标。没有报告追问一层是否把有用信息交给下一层，几层是否依赖同一套管理，以及人员能否从日常噪声里辨出紧急提示。",
-      "一次获授权夜间演练中，测试员出示本应撤销的凭证。记录显示进入，画面也拍到移动，却无人负责实时确认；展柜提示送到堆满维护信息的终端，守卫按下确认，没有形成经核实响应。五分钟后，仿制王冠已在测试袋里，每份设备日志仍写着成功。",
-      "博森责怪守卫，要求再加一把锁。演练负责人萨娜把四份绿色报告放到空柜旁。各项控制分开工作，却没有作为整体完成拖延、发现、确认、传递和及时响应；共同管理与警报处理让多个缺口一起通过。再加锁只会增加费用，修不好交接。",
-      "外借展协议压在失败演练记录下面。博森先在记录上签名，知道出借方会在协议前看见它。证件接受有责任人的全周期管理，提示得到分级确认，区域与展柜延迟配合响应，员工演练交接与恢复；团队还从制度层复核共同电源、管理和人力依赖。消防疏散、无障碍、隐私与相称对待继续保留。",
-      "出借方取消当季展览，空展台让博物馆失去赞助。此后月度演练在授权治理下测试完整情境，不公布可被滥用的细节；一项新措施只有承担不同作用且能维护才保留，王冠清点和恢复方案也同预防并列。",
-      "下一次获授权演练里，已撤销凭证先亮红灯，测试员进入公共走廊前便接到核实电话。博森站在控制室，四份旧绿色报告压在取消的展览请柬下，王冠仍在展台。"
+      "布展的小纸船要到楼上，展馆三位志愿者都说自己那一项好了。小琴已经给船准备了合适的盒，黄华推着有边的托盘，石民去门边等清点表。他们约好先拿纸片折的一只样船走一遍。",
+      "到楼上时，样船稳稳地在盒里，盒子还在托盘上。石民在门边看到托盘过来，却不知道这只船应该到哪张桌。两个组同用一张写着“已送到”的单。黄华以为到了楼上就能记上去，楼上的人以为那一栏是收到了桌上才填。样船于是还在等，石民的登记表上却已经有了一个钩。",
+      "小琴叫大家走到空着的新展桌前。盒子让纸船没有压到，托盘让盒子没有滑掉，两样都做好了。登记那一步还有两个不同的意思，给盒子再加一个盖也对不上。她请他们只在台边接到样船、对上标记之后才填“已接”。她请负责运送和收件的两个人再走一轮。收件的人在展桌边拿到船，对上了单上的名字。",
+      "开放前他们再把要展出的那只送来，接到的人在桌边确认了名字。小琴把船头朝上的样船也带了上来，给参观的孩子在另一张桌上画它的轮廓。"
     ],
     "conceptName": "Layered security",
     "conceptNameZh": "分层防护",
     "explanationParagraphs": [
-      "Layered security coordinates people, processes, physical measures, and technology so one failure does not directly expose assets, people, or operations. Layers need clear functions, sufficiently independent failure modes, tested handoffs, and executable response and recovery; more layers do not automatically mean stronger protection. Design must also preserve proportionality, maintenance, accessibility, privacy, and life safety and avoid common dependencies that defeat several layers together."
+      "Layered protection gives different safeguards different jobs. The box keeps the thin paper from being crushed. The tray keeps the box steady. The handover check confirms that the intended person gets the right object. In the trial, one tick meant two different things. Another lid could not fix that. Using a practice boat lets the volunteers check how the safeguards work together."
     ],
     "explanationParagraphsZh": [
-      "分层防护协调人员、流程、物理和技术控制，让一次失效不会直接暴露资产、人员或运行。各层需有明确功能、足够独立的失效方式、经过测试的交接，以及可执行的响应与恢复；层数多不等于保护强。设计还要兼顾相称性、维护、可及性、隐私与生命安全，避免共同依赖同时击败多层。"
+      "分层防护用不同措施处理同一件事的不同风险。盒子保护薄纸，托盘稳住盒子，交接记录确认正确的物件到达该到的人手里。纸船的试运说明，分开完成这些事还要确认它们能连起来。打钩的意思大家不一样，空展桌是发现问题的线索。加一层同样的包装，不能解决这里的交接。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28922,11 +29226,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "说清每一层的作用，也看后一层什么时候接手。",
+      "diagramTitle": "纸船从准备桌到展桌的防护",
+      "diagramSteps": [
+        "确定物件要到哪里",
+        "核对包装与托盘的工作",
+        "用样船走一次完整路线",
+        "找出交接记录的不一致",
+        "到达后由接手人对照"
+      ],
+      "diagramStepNotes": [
+        "样船只是用来试。要到楼上的指定桌。",
+        "盒子护薄纸不受压，托盘稳住盒子。",
+        "样船到楼上，桌上却没有收到。",
+        "“已送到”被两组当成不同的事。",
+        "让在展桌接到正确物件的人在单上确认。"
+      ],
+      "mapping": [
+        "盒子与托盘 → 不同的物理防护。",
+        "清点和接收确认 → 把物件送到正确地点、同时核对的后续环节。"
+      ],
+      "boundary": "一次样船演示验证的是当时的工作流程。须重新核对改变的场地和物件；几层相互依赖的地方会使单项完成不等于整体完成。",
+      "reflection": "社区图书搬展，展示卡有硬托和封套，但新位置的负责人没确认收到。不同层各做什么，怎样在普通空白样卡上核对完整交接？增加同类盒子能解决吗？"
+    },
+    "module": {
+      "intro": "Name what each measure does, then see how one person’s job hands over to the next.",
+      "diagramTitle": "Protecting the boat on the way to its display",
+      "diagramSteps": [
+        "Name the destination",
+        "Check the box and tray",
+        "Try the whole handover with a practice boat",
+        "Find the mismatch in the record",
+        "Have the receiver match it at the table"
+      ],
+      "diagramStepNotes": [
+        "The practice boat has a particular table upstairs.",
+        "The box protects the paper. The tray keeps the box steady.",
+        "The boat gets upstairs without arriving at the table.",
+        "Two teams mean different things by “delivered.”",
+        "The person at the table checks the boat against the entry and records receipt."
+      ],
+      "mapping": [
+        "Box and tray → Different kinds of physical protection.",
+        "Inventory and a checked handover → Keeping track of the object through to receipt."
+      ],
+      "boundary": "One practice run checks the arrangement at that time. A change to the place or object may need another check. Having every part report success does not prove they worked together.",
+      "reflection": "A community book exhibition has a sleeve and a rigid tray for a display card, but the person at the new table has not confirmed that it arrived. What does each layer do? How could you check the full handover with a blank sample card? Would another similar box be enough?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The Royal Museum protected an ancient crown with badges, monitored spaces, an alarmed case, night guards, and response procedures. Director Bo received separate green reports from every department and promised the insurer that any single failure would be caught by the rest. A gala loan depended on that promise. Coordination exercises cost visitor hours, so he approved only tests of each device alone.\n\nFor months, each result looked excellent. The door accepted valid staff, cameras recorded clear images, the case signalled when tested, and guards met their individual targets. No report asked whether one layer handed useful information to the next, whether several depended on the same administration, or whether a human team could distinguish urgent alerts from routine noise.\n\nIn an authorized night exercise, a tester presented credentials that should already have been withdrawn. Access records showed entry; video recorded movement, but no one was assigned to confirm it in real time. The case alert reached a console crowded by unresolved maintenance signals, and the guard acknowledged it without a verified response. Five minutes later, a replica crown sat in the test bag while every device log still claimed success.\n\nBo blamed the guard and ordered another lock. Exercise leader Sana put the four green reports beside the empty case. The controls had operated separately but had not delayed, detected, confirmed, communicated, and produced a timely response as one system. Shared administration and alert handling had allowed several gaps to travel together. Another lock would add expense without repairing the handover.\n\nThe gala loan agreement lay beneath the failed exercise log. Bo signed the report first, knowing the lender would see it before the agreement. Credentials received accountable life-cycle management, alerts were prioritised and confirmed, zones and case delay were matched to response, and staff practised handovers and recovery. Dependencies on shared power, administration, and staffing were reviewed at a high level. The museum retained fire egress, accessibility, privacy, and proportionate visitor treatment.\n\nThe lender cancelled the gala for that season, and the empty pedestal cost the museum a sponsorship. Monthly exercises then tested complete scenarios under authorized governance rather than publishing exploitable details. A new layer remained only if it added a distinct function and could be maintained; the crown inventory and recovery plan mattered alongside prevention.\n\nDuring the next authorized exercise, withdrawn credentials produced a red light and a verification call before the tester entered a public corridor. Bo watched from the control room. The four old green reports were bound beneath the cancelled gala invitation, while the crown stayed on its pedestal.",
-    "storyBodyZh": "王城博物馆用证件、受监控空间、报警展柜、夜间守卫和响应程序保护古王冠。馆长博森每月收到各部门的绿色报告，向保险方承诺任何一处失效都会被其余部分接住。一次重要外借展览依赖这句保证；联动演练会占参观时间，他只批准逐件测试。\n\n几个月里，每项结果都很好。门禁接受有效员工，摄像留下清楚画面，展柜测试时报警，守卫也达到个人指标。没有报告追问一层是否把有用信息交给下一层，几层是否依赖同一套管理，以及人员能否从日常噪声里辨出紧急提示。\n\n一次获授权夜间演练中，测试员出示本应撤销的凭证。记录显示进入，画面也拍到移动，却无人负责实时确认；展柜提示送到堆满维护信息的终端，守卫按下确认，没有形成经核实响应。五分钟后，仿制王冠已在测试袋里，每份设备日志仍写着成功。\n\n博森责怪守卫，要求再加一把锁。演练负责人萨娜把四份绿色报告放到空柜旁。各项控制分开工作，却没有作为整体完成拖延、发现、确认、传递和及时响应；共同管理与警报处理让多个缺口一起通过。再加锁只会增加费用，修不好交接。\n\n外借展协议压在失败演练记录下面。博森先在记录上签名，知道出借方会在协议前看见它。证件接受有责任人的全周期管理，提示得到分级确认，区域与展柜延迟配合响应，员工演练交接与恢复；团队还从制度层复核共同电源、管理和人力依赖。消防疏散、无障碍、隐私与相称对待继续保留。\n\n出借方取消当季展览，空展台让博物馆失去赞助。此后月度演练在授权治理下测试完整情境，不公布可被滥用的细节；一项新措施只有承担不同作用且能维护才保留，王冠清点和恢复方案也同预防并列。\n\n下一次获授权演练里，已撤销凭证先亮红灯，测试员进入公共走廊前便接到核实电话。博森站在控制室，四份旧绿色报告压在取消的展览请柬下，王冠仍在展台。",
-    "explanation": "Layered security coordinates people, processes, physical measures, and technology so one failure does not directly expose assets, people, or operations. Layers need clear functions, sufficiently independent failure modes, tested handoffs, and executable response and recovery; more layers do not automatically mean stronger protection. Design must also preserve proportionality, maintenance, accessibility, privacy, and life safety and avoid common dependencies that defeat several layers together.",
-    "explanationZh": "分层防护协调人员、流程、物理和技术控制，让一次失效不会直接暴露资产、人员或运行。各层需有明确功能、足够独立的失效方式、经过测试的交接，以及可执行的响应与恢复；层数多不等于保护强。设计还要兼顾相称性、维护、可及性、隐私与生命安全，避免共同依赖同时击败多层。"
+    "storyBody": "The museum’s little paper boat was going upstairs. Three exhibition volunteers said their parts were ready. Dot had a box around it, Rob had a tray with sides and Lee was waiting near the door with an inventory sheet. They agreed to make one trip with a folded practice boat first.\n\nUpstairs, the practice boat was still sitting snugly in its box and the box was still on the tray. Lee saw the tray arrive but didn’t know which table the boat was meant to go to. Both crews used one sheet with a box marked “Delivered.” Rob thought that meant it had got upstairs. The people waiting at the display thought it meant they’d received it at the table. The boat was still waiting, but the sheet already had a tick.\n\nDot called them over to the empty display table. The box had kept the boat from getting crushed and the tray had kept the box from sliding off. Both had done their job. The people had given one tick two meanings. Another lid wasn’t going to fix that. She asked them to mark “Received” only when the person at the table had matched the practice boat there with the entry on the sheet. They walked it through again. This time the last person matched the boat at the table to its entry.\n\nBefore opening, the exhibit boat came up and the person at the table checked its name. Dot brought the practice boat up too, so children could draw around it at another table.",
+    "storyBodyZh": "布展的小纸船要到楼上，展馆三位志愿者都说自己那一项好了。小琴已经给船准备了合适的盒，黄华推着有边的托盘，石民去门边等清点表。他们约好先拿纸片折的一只样船走一遍。\n\n到楼上时，样船稳稳地在盒里，盒子还在托盘上。石民在门边看到托盘过来，却不知道这只船应该到哪张桌。两个组同用一张写着“已送到”的单。黄华以为到了楼上就能记上去，楼上的人以为那一栏是收到了桌上才填。样船于是还在等，石民的登记表上却已经有了一个钩。\n\n小琴叫大家走到空着的新展桌前。盒子让纸船没有压到，托盘让盒子没有滑掉，两样都做好了。登记那一步还有两个不同的意思，给盒子再加一个盖也对不上。她请他们只在台边接到样船、对上标记之后才填“已接”。她请负责运送和收件的两个人再走一轮。收件的人在展桌边拿到船，对上了单上的名字。\n\n开放前他们再把要展出的那只送来，接到的人在桌边确认了名字。小琴把船头朝上的样船也带了上来，给参观的孩子在另一张桌上画它的轮廓。",
+    "explanation": "Layered protection gives different safeguards different jobs. The box keeps the thin paper from being crushed. The tray keeps the box steady. The handover check confirms that the intended person gets the right object. In the trial, one tick meant two different things. Another lid could not fix that. Using a practice boat lets the volunteers check how the safeguards work together.",
+    "explanationZh": "分层防护用不同措施处理同一件事的不同风险。盒子保护薄纸，托盘稳住盒子，交接记录确认正确的物件到达该到的人手里。纸船的试运说明，分开完成这些事还要确认它们能连起来。打钩的意思大家不一样，空展桌是发现问题的线索。加一层同样的包装，不能解决这里的交接。"
   },
   {
     "id": "1032-de-escalation",
@@ -28935,31 +29287,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1032",
     "fieldTitle": "Protection of persons and property",
     "fieldTitleZh": "人身与财产保护",
-    "title": "The Louder the Voices, the Smaller the Lobby",
-    "titleZh": "声音越大，门厅越小",
-    "summary": "A father cannot find his hospitalized son; every time a guard raises his voice, the crowd grows and the available exits shrink.",
-    "summaryZh": "父亲在医院门厅找不到住院的儿子，守卫每提高一次声音，围观者和退路便同时少一点。",
+    "title": "Which Room Was on the Booking?",
+    "titleZh": "预约条上是哪间房",
+    "summary": "Two booking slips say seven and both people think they have the same table. Lena starts by asking what each needs to do.",
+    "summaryZh": "两张预约都是七点，两个人都以为是眼前这张桌。梁音先听他们急着做什么。",
     "storyParagraphs": [
-      "Mr Chen reached a hospital after hearing that his son had been admitted for observation. The desk could not find the room because one letter in the name was wrong. Told to wait without an update, Chen struck the counter with his palm. A guard stepped close and shouted for him to move back. Chen shouted louder, bystanders gathered, and a second guard blocked the doorway. An information problem became a contest over who would retreat. Chen had driven ninety minutes after a neighbour called him. His phone battery was nearly empty, and nobody could confirm whether his son had been moved. Each new instruction to wait sounded like another refusal to look.",
-      "The shift supervisor arrived while administrators urged her to remove Chen quickly so the lobby could reopen. She first cleared uninvolved people from the immediate area, preserved space and exits, and spoke in a steady voice. She stated that threats and damage were not acceptable while acknowledging the fear of not knowing where a child was. She offered limited feasible choices: wait in a quieter visible area while she contacted the ward, or have one relative remain for updates. The supervisor asked the second guard to reopen the doorway and moved a metal sign that narrowed the route. Chen still clenched his fist, but the crowd no longer pressed against his back. A chair appeared in the quieter area; he did not sit yet.",
-      "Chen refused at first. A new alarm sounded behind the desk, and the first guard reached for Chen's arm. The supervisor stopped the contact, repeated the boundary, and gave the nurse time to check alternate spellings. She continued assessing the people, environment, and new information rather than treating one calmer sentence as a guarantee. Staff retained lawful emergency options if serious immediate danger emerged; conversation was not a demand to endure unsafe conditions. When the nurse called from the ward, the supervisor repeated the name slowly and discovered the spelling mismatch. Chen lowered his hand enough to show the registration card. The first guard stepped away from the counter and wrote the corrected letters down.",
-      "The nurse found the record and took Chen to his son. Administrators drafted praise for the supervisor, but the next shift found the registration desk closed for a one-hour review instead. The hospital accepted longer queues, corrected registration and update procedures, moved the painted standing line to preserve room, and provided staff practice, reporting, and support after incidents. The closure delayed several routine registrations, and the hospital paid overtime to clear them. Review also found that the standing line and blocked doorway had repeatedly reduced space before arguments began.",
-      "That night the guard scrubbed away the old yellow line that had pressed visitors against the entrance. He repainted it farther back, leaving a clear path to the ward. Chen's palm print remained on the counter until morning cleaning, beside the corrected name card."
+      "“I booked this table.” One of the players held his booking slip up high. The other person held up a slip too. Their voices were loud enough that someone returning a box of games stopped in the doorway. Lena caught half a sentence and realised they were both talking about seven o’clock.",
+      "Lena moved the returns box to another table and pointed people towards it. She came back and lowered her voice. “I’ll look at both slips. Could we take one at a time while I check?” The chess player had to leave at half past seven and hadn’t set up his game yet. The other kept saying he’d booked the big table. Lena asked if he needed seats for six or if it was something else. He said he just needed to unfold his map.",
+      "Lena looked up the bookings by their names and found two different rooms. Both slips said seven, with no room printed on either. The small room was booked for the map group. Before asking anyone to move, she went to see whether its counter would fit the map. Then she showed them the room plan and asked if they’d like to try. The chess player nodded. The other man lowered his slip once he knew he could open the map in the small room.",
+      "After closing, Lena asked the person who made the forms to put the room on each booking slip. She pinned the two slips they’d been arguing over beside the forms. “Same time slot. Next time let’s make it clear where to go.”"
     ],
     "storyParagraphsZh": [
-      "陈先生听说儿子在医院留观，赶到后却因姓名错一字查不到病房。前台只让他等，没有更新；他一掌拍在台面。守卫贴近，高声命令后退，陈先生喊得更响，旁人聚拢，第二名守卫又堵住门口。关于信息的问题变成谁都不肯退的一场较量。陈先生接到邻居电话后开车九十分钟赶来，手机也快没电，却无人确认儿子是否转科。每一句“再等”听起来都像再次拒绝查找。",
-      "值班主管赶到时，管理人员催她尽快把陈先生移走，好让大厅恢复。她先请无关人员离开近处，保留空间和出口，再用稳定声音说明不允许威胁与破坏，同时承认父亲不知道孩子在哪的恐惧。她给出有限可行选择：到安静且看得见的区域，由她联系病区；或留一名家属等更新。主管让第二名守卫重新打开门口，又移走缩窄通道的金属牌。陈先生仍攥拳，人群却不再挤着他的后背。安静区域多了一把椅子，他暂时没有坐。",
-      "陈先生起初拒绝。前台后方又响起提示音，第一名守卫伸手要碰他。主管制止接触，重申边界，并给护士时间核对不同写法。她持续观察人员、环境和新信息，没有把一句平静回应当成保证。若出现严重即时危险，员工仍保留依法采取紧急保护的选择；沟通不要求人在不安全里无限忍耐。病区护士来电时，主管慢慢重复姓名，发现拼写不一致。陈先生放低手，出示登记卡；第一名守卫离开台边，把正确字写下。",
-      "护士找到记录，带陈先生见到儿子。管理层拟好表扬主管的通告，下一班到来时却看见登记台关闭一小时接受复核。医院承受队伍延长，修正登记与更新流程，移动地面等候线以留出空间，并给员工练习、报告和事后支持。停台延迟多项普通登记，医院加付工时才清完。复核还发现，旧等候线与堵住的门口总在争执开始前先缩小空间。",
-      "当晚，守卫擦去把访客挤向门口的旧黄线，在更远处重新画出，留下一条通往病区的清楚路径。陈先生的掌印一直留到晨间清洁，旁边放着改正后的姓名卡。"
+      "“我订的就是这张桌。”一位棋友把预约条抬得很高。旁边的人也举起一张，声音大到归还棋盒的人停在了门口。梁音听完半句才知道，他们说的都是七点。",
+      "梁音把归还盒移到另一张桌，指给后来的人看。她回到这两位旁边，声音低下来。“我会把两张都看一下。能不能先一位讲，另一位等我核完再说？”有个人说他七点半得走，棋还没摆。另一个还在说他订的是大桌。梁音问他，大桌是为了坐六个人还是什么。他说只是得铺开那张地图。",
+      "梁音问过两个人的预约名字，找到了两个房间的记录。两张纸都印着七点，却没印房间名。小教室已经留给地图那组。梁音还没开口让人移过去，先去看小教室的长桌能不能摊下对方带来的地图。回来后她把两间房的平面图摊开，问愿不愿试。棋友点了头，另一人听到地图也能铺开，才把自己的预约条放低。",
+      "关门以后，梁音让印预约条的同事在上面都写明房间。她把刚才挤在一块的两张贴在旁边。“同一个时间，下一回请先让大家看见去哪儿。”"
     ],
     "conceptName": "De-escalation",
     "conceptNameZh": "降级冲突",
     "explanationParagraphs": [
-      "De-escalation deliberately uses communication, time, distance, environmental change, clear boundaries, and choice where feasible to reduce conflict intensity and create safer conditions while risk is continually reassessed. Success is not guaranteed and the approach is not suitable for every situation; immediate severe threats may require emergency action. Lawful policy, worker safety, dignity, support, reporting, and system causes of conflict still require attention."
+      "De-escalation lowers the pressures that are making a disagreement grow so people can express needs, check facts and decide what to do next. Lena opens a way through the doorway and takes the bookings one at a time. She discovers that one player needs to start soon and the other only needs somewhere to spread a map. After she checks the spaces and the records, both can agree to an arrangement."
     ],
     "explanationParagraphsZh": [
-      "降级冲突是在可行时通过沟通、时间、距离、环境调整、清楚边界和选择，降低冲突强度并创造更安全条件，同时持续评估风险。它没有成功保证，也并非任何情况都适合；即时严重威胁可能需要紧急行动。合法政策、员工安全、尊严、支持、记录和引发冲突的系统原因仍需共同处理。"
+      "降级冲突是减少争执继续升高的条件，使当事人有空间表达需求、核对信息和选择下一步。梁音让还游戏的人另走一边，让两位先轮流讲，才发现一方赶时间，另一方需要摊地图。她核对具体预约和场地后，两边自己同意各自安排。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28969,11 +29319,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先让人能说清楚着急什么，再拿到两边都能实际用的选项。",
+      "diagramTitle": "七点的两张预约怎么分开",
+      "diagramSteps": [
+        "留出安静的谈话位置",
+        "请双方依次说",
+        "问真正要用桌做什么",
+        "核对记录和可用空间",
+        "把容易弄错的一栏补上"
+      ],
+      "diagramStepNotes": [
+        "归还棋盒的人可以到别处，把门口留给进出。",
+        "梁音不抢着解释，两张都看。",
+        "一个要赶时间下棋，另一个得摊开地图。",
+        "找出对应两个房间，确认地图有地方打开再提出。",
+        "预约条以后印上房间，而不仅是时刻。"
+      ],
+      "mapping": [
+        "降低声音、依次听 → 给双方一个能说清楚的机会。",
+        "能放地图的空间和及时开始的桌 → 用真正的需求提出可选安排。"
+      ],
+      "boundary": "这是普通的预约分歧。相同沟通不能保证每个争执都按同一方式解决。在别的场合要依实际条件和角色来决定责任。",
+      "reflection": "两组都拿到六点预约，来到同一张工作台。一组急着填一份登记就走，另一组需要能铺开资料。怎样先了解各自要什么、核对两个可行地点，再改善哪张表？"
+    },
+    "module": {
+      "intro": "Make it easier for people to say what they need, then check which choices are actually available.",
+      "diagramTitle": "How the seven o’clock bookings got sorted out",
+      "diagramSteps": [
+        "Leave room for people to pass and speak",
+        "Hear both sides in turn",
+        "Ask what the space is needed for",
+        "Check the records and the rooms",
+        "Fix what caused the confusion"
+      ],
+      "diagramStepNotes": [
+        "Game returns move to another table, away from the discussion.",
+        "Lena lowers her voice and looks at both slips.",
+        "One player is on a tight schedule. The other needs space for a map.",
+        "Two rooms are booked. Lena makes sure the map will fit before suggesting a move.",
+        "Add the room to the time on the booking slip."
+      ],
+      "mapping": [
+        "Lower voice and turn-taking → An opening for people to be heard.",
+        "Spaces that fit the actual requests → Practical choices the people can agree to."
+      ],
+      "boundary": "This is an ordinary scheduling dispute. One successful conversation does not tell us how a different conflict will unfold, or which response is appropriate there.",
+      "reflection": "Two groups arrive at one worktable with bookings that say six. One needs to complete a form and leave; the other needs room to spread out some papers. How would you learn what they need, check two workable places and improve the form for next time?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Mr Chen reached a hospital after hearing that his son had been admitted for observation. The desk could not find the room because one letter in the name was wrong. Told to wait without an update, Chen struck the counter with his palm. A guard stepped close and shouted for him to move back. Chen shouted louder, bystanders gathered, and a second guard blocked the doorway. An information problem became a contest over who would retreat. Chen had driven ninety minutes after a neighbour called him. His phone battery was nearly empty, and nobody could confirm whether his son had been moved. Each new instruction to wait sounded like another refusal to look.\n\nThe shift supervisor arrived while administrators urged her to remove Chen quickly so the lobby could reopen. She first cleared uninvolved people from the immediate area, preserved space and exits, and spoke in a steady voice. She stated that threats and damage were not acceptable while acknowledging the fear of not knowing where a child was. She offered limited feasible choices: wait in a quieter visible area while she contacted the ward, or have one relative remain for updates. The supervisor asked the second guard to reopen the doorway and moved a metal sign that narrowed the route. Chen still clenched his fist, but the crowd no longer pressed against his back. A chair appeared in the quieter area; he did not sit yet.\n\nChen refused at first. A new alarm sounded behind the desk, and the first guard reached for Chen's arm. The supervisor stopped the contact, repeated the boundary, and gave the nurse time to check alternate spellings. She continued assessing the people, environment, and new information rather than treating one calmer sentence as a guarantee. Staff retained lawful emergency options if serious immediate danger emerged; conversation was not a demand to endure unsafe conditions. When the nurse called from the ward, the supervisor repeated the name slowly and discovered the spelling mismatch. Chen lowered his hand enough to show the registration card. The first guard stepped away from the counter and wrote the corrected letters down.\n\nThe nurse found the record and took Chen to his son. Administrators drafted praise for the supervisor, but the next shift found the registration desk closed for a one-hour review instead. The hospital accepted longer queues, corrected registration and update procedures, moved the painted standing line to preserve room, and provided staff practice, reporting, and support after incidents. The closure delayed several routine registrations, and the hospital paid overtime to clear them. Review also found that the standing line and blocked doorway had repeatedly reduced space before arguments began.\n\nThat night the guard scrubbed away the old yellow line that had pressed visitors against the entrance. He repainted it farther back, leaving a clear path to the ward. Chen's palm print remained on the counter until morning cleaning, beside the corrected name card.",
-    "storyBodyZh": "陈先生听说儿子在医院留观，赶到后却因姓名错一字查不到病房。前台只让他等，没有更新；他一掌拍在台面。守卫贴近，高声命令后退，陈先生喊得更响，旁人聚拢，第二名守卫又堵住门口。关于信息的问题变成谁都不肯退的一场较量。陈先生接到邻居电话后开车九十分钟赶来，手机也快没电，却无人确认儿子是否转科。每一句“再等”听起来都像再次拒绝查找。\n\n值班主管赶到时，管理人员催她尽快把陈先生移走，好让大厅恢复。她先请无关人员离开近处，保留空间和出口，再用稳定声音说明不允许威胁与破坏，同时承认父亲不知道孩子在哪的恐惧。她给出有限可行选择：到安静且看得见的区域，由她联系病区；或留一名家属等更新。主管让第二名守卫重新打开门口，又移走缩窄通道的金属牌。陈先生仍攥拳，人群却不再挤着他的后背。安静区域多了一把椅子，他暂时没有坐。\n\n陈先生起初拒绝。前台后方又响起提示音，第一名守卫伸手要碰他。主管制止接触，重申边界，并给护士时间核对不同写法。她持续观察人员、环境和新信息，没有把一句平静回应当成保证。若出现严重即时危险，员工仍保留依法采取紧急保护的选择；沟通不要求人在不安全里无限忍耐。病区护士来电时，主管慢慢重复姓名，发现拼写不一致。陈先生放低手，出示登记卡；第一名守卫离开台边，把正确字写下。\n\n护士找到记录，带陈先生见到儿子。管理层拟好表扬主管的通告，下一班到来时却看见登记台关闭一小时接受复核。医院承受队伍延长，修正登记与更新流程，移动地面等候线以留出空间，并给员工练习、报告和事后支持。停台延迟多项普通登记，医院加付工时才清完。复核还发现，旧等候线与堵住的门口总在争执开始前先缩小空间。\n\n当晚，守卫擦去把访客挤向门口的旧黄线，在更远处重新画出，留下一条通往病区的清楚路径。陈先生的掌印一直留到晨间清洁，旁边放着改正后的姓名卡。",
-    "explanation": "De-escalation deliberately uses communication, time, distance, environmental change, clear boundaries, and choice where feasible to reduce conflict intensity and create safer conditions while risk is continually reassessed. Success is not guaranteed and the approach is not suitable for every situation; immediate severe threats may require emergency action. Lawful policy, worker safety, dignity, support, reporting, and system causes of conflict still require attention.",
-    "explanationZh": "降级冲突是在可行时通过沟通、时间、距离、环境调整、清楚边界和选择，降低冲突强度并创造更安全条件，同时持续评估风险。它没有成功保证，也并非任何情况都适合；即时严重威胁可能需要紧急行动。合法政策、员工安全、尊严、支持、记录和引发冲突的系统原因仍需共同处理。"
+    "storyBody": "“I booked this table.” One of the players held his booking slip up high. The other person held up a slip too. Their voices were loud enough that someone returning a box of games stopped in the doorway. Lena caught half a sentence and realised they were both talking about seven o’clock.\n\nLena moved the returns box to another table and pointed people towards it. She came back and lowered her voice. “I’ll look at both slips. Could we take one at a time while I check?” The chess player had to leave at half past seven and hadn’t set up his game yet. The other kept saying he’d booked the big table. Lena asked if he needed seats for six or if it was something else. He said he just needed to unfold his map.\n\nLena looked up the bookings by their names and found two different rooms. Both slips said seven, with no room printed on either. The small room was booked for the map group. Before asking anyone to move, she went to see whether its counter would fit the map. Then she showed them the room plan and asked if they’d like to try. The chess player nodded. The other man lowered his slip once he knew he could open the map in the small room.\n\nAfter closing, Lena asked the person who made the forms to put the room on each booking slip. She pinned the two slips they’d been arguing over beside the forms. “Same time slot. Next time let’s make it clear where to go.”",
+    "storyBodyZh": "“我订的就是这张桌。”一位棋友把预约条抬得很高。旁边的人也举起一张，声音大到归还棋盒的人停在了门口。梁音听完半句才知道，他们说的都是七点。\n\n梁音把归还盒移到另一张桌，指给后来的人看。她回到这两位旁边，声音低下来。“我会把两张都看一下。能不能先一位讲，另一位等我核完再说？”有个人说他七点半得走，棋还没摆。另一个还在说他订的是大桌。梁音问他，大桌是为了坐六个人还是什么。他说只是得铺开那张地图。\n\n梁音问过两个人的预约名字，找到了两个房间的记录。两张纸都印着七点，却没印房间名。小教室已经留给地图那组。梁音还没开口让人移过去，先去看小教室的长桌能不能摊下对方带来的地图。回来后她把两间房的平面图摊开，问愿不愿试。棋友点了头，另一人听到地图也能铺开，才把自己的预约条放低。\n\n关门以后，梁音让印预约条的同事在上面都写明房间。她把刚才挤在一块的两张贴在旁边。“同一个时间，下一回请先让大家看见去哪儿。”",
+    "explanation": "De-escalation lowers the pressures that are making a disagreement grow so people can express needs, check facts and decide what to do next. Lena opens a way through the doorway and takes the bookings one at a time. She discovers that one player needs to start soon and the other only needs somewhere to spread a map. After she checks the spaces and the records, both can agree to an arrangement.",
+    "explanationZh": "降级冲突是减少争执继续升高的条件，使当事人有空间表达需求、核对信息和选择下一步。梁音让还游戏的人另走一边，让两位先轮流讲，才发现一方赶时间，另一方需要摊地图。她核对具体预约和场地后，两边自己同意各自安排。"
   },
   {
     "id": "1041-induced-demand",
