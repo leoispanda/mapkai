@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.424";
+const appVersion = "0.1.425";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16000,7 +16000,17 @@ const storyThemeSongIds = {
   "0031-metacognitive-regulation": "9b324a9e-7938-40cd-afd2-28b44809ec0a",
   "0031-self-efficacy": "0e5f3be7-cb24-4e46-8b6f-a3016c800116",
   "0111-constructivist-learning": "936fbf0b-1406-4108-a5c6-d4c756f3b818",
-  "0112-emergent-curriculum": "aedc8eb6-39d3-4b4f-80dd-005af0e76331"
+  "0112-emergent-curriculum": "aedc8eb6-39d3-4b4f-80dd-005af0e76331",
+  "0113-inclusive-pedagogy": "34d77b35-f6c2-4976-9701-eefa978403b9",
+  "0113-teacher-noticing": "e9cff3eb-9137-4e63-87fa-fa4cdff9a14d",
+  "0114-disciplinary-literacy": "9f397d0d-ebea-4aec-947a-8554749cb8bf",
+  "0114-misconception-diagnosis": "b1a0ed2b-210b-4d38-b7e4-da3e7a1299a4",
+  "0114-pedagogical-content-knowledge": "571c76f2-0183-43f7-8152-e45fec365016",
+  "0213-visual-hierarchy": "8eddba8a-e4ed-48b1-9233-2831aab1e917",
+  "0214-material-affordance": "5ba3006d-4946-4ea2-b3cd-5fb9b57a0584",
+  "0221-sacred-and-profane": "956e0049-7790-4493-8664-c0ec594c1bf5",
+  "0221-theodicy": "1afbe6fd-0ff5-4db1-8685-cd6d78709b9c",
+  "0223-reflective-equilibrium": "0c5d2db0-e9cc-4d74-8fa9-b77479f49696"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -19349,6 +19359,111 @@ const categoryGroupSongEditions = {
         "zh": "学前教师培养",
         "en": "Training for pre-school teachers"
       }
+    },
+    {
+      "id": "34d77b35-f6c2-4976-9701-eefa978403b9",
+      "title": "204 Bring the Map Down - MapKAI - Teacher training without subject specialisation - Inclusive pedagogy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《地图从墙上下来以后》创作。",
+        "en": "A story-theme song for After the Map Came Down from the Wall."
+      },
+      "style": {
+        "zh": "民谣流行 · 室内流行大提琴 · 原始歌词",
+        "en": "Folk-pop with chamber-pop cello · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "非学科专项教师培养",
+        "en": "Teacher training without subject specialisation"
+      }
+    },
+    {
+      "id": "e9cff3eb-9137-4e63-87fa-fa4cdff9a14d",
+      "title": "205 Leave the Ladder on the Page - MapKAI - Teacher training without subject specialisation - Teacher noticing",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《别剪那架梯子》创作。",
+        "en": "A story-theme song for Don’t Cut Off the Little Ladder."
+      },
+      "style": {
+        "zh": "室内流行 · 爵士鼓刷 · 原始歌词",
+        "en": "Chamber pop with jazz brushes · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "非学科专项教师培养",
+        "en": "Teacher training without subject specialisation"
+      }
+    },
+    {
+      "id": "9f397d0d-ebea-4aec-947a-8554749cb8bf",
+      "title": "206 Room in the Headline - MapKAI - Teacher training with subject specialisation - Disciplinary literacy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那条太顺的标题》创作。",
+        "en": "A story-theme song for The Headline That Came Too Easily."
+      },
+      "style": {
+        "zh": "独立摇滚 · 克制的后朋克贝斯 · 原始歌词",
+        "en": "Indie rock with restrained post-punk bass · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "学科专项教师培养",
+        "en": "Teacher training with subject specialisation"
+      }
+    },
+    {
+      "id": "b1a0ed2b-210b-4d38-b7e4-da3e7a1299a4",
+      "title": "207 Same Sheet, Different Fall - MapKAI - Teacher training with subject specialisation - Misconception diagnosis",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《苹果押在重球旁》创作。",
+        "en": "A story-theme song for The Apple Beside the Heavier Ball."
+      },
+      "style": {
+        "zh": "原声蓝调 · 民谣摇滚 · 原始歌词",
+        "en": "Acoustic blues with restrained folk rock · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "学科专项教师培养",
+        "en": "Teacher training with subject specialisation"
+      }
+    },
+    {
+      "id": "571c76f2-0183-43f7-8152-e45fec365016",
+      "title": "208 Before the Light Comes On - MapKAI - Teacher training with subject specialisation - Pedagogical content knowledge",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《影子末端的太阳》创作。",
+        "en": "A story-theme song for The Sun at the End of the Shadow."
+      },
+      "style": {
+        "zh": "原声流行 · 鼓刷室内爵士 · 原始歌词",
+        "en": "Acoustic pop with brushed chamber jazz · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "学科专项教师培养",
+        "en": "Teacher training with subject specialisation"
+      }
     }
   ],
   "021": [
@@ -19598,6 +19713,48 @@ const categoryGroupSongEditions = {
       "style": {
         "zh": "独立流行 · 一句戏剧式高音 · 原始歌词",
         "en": "Indie Pop with a brief theatrical high note · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "手工艺",
+        "en": "Handicrafts"
+      }
+    },
+    {
+      "id": "8eddba8a-e4ed-48b1-9233-2831aab1e917",
+      "title": "209 Follow the Line - MapKAI - Fine arts - Visual hierarchy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《入口那块夜场板》创作。",
+        "en": "A story-theme song for The Entrance Board for Museum Night."
+      },
+      "style": {
+        "zh": "迪斯科流行 · 放克贝斯 · 原始歌词",
+        "en": "Disco-pop with funk bass · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "美术",
+        "en": "Fine arts"
+      }
+    },
+    {
+      "id": "5ba3006d-4946-4ea2-b3cd-5fb9b57a0584",
+      "title": "210 Bend It Round - MapKAI - Handicrafts - Material affordance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《灯罩上的三道卡口》创作。",
+        "en": "A story-theme song for Three Fastenings on the Lampshade."
+      },
+      "style": {
+        "zh": "原声灵魂乐 · 放克吉他 · 原始歌词",
+        "en": "Acoustic soul with Rhodes and funk guitar · Original lyrics"
       },
       "subjectLabel": {
         "zh": "手工艺",
@@ -20767,6 +20924,69 @@ const categoryGroupSongEditions = {
         "zh": "宗教与神学",
         "en": "Religion and theology"
       }
+    },
+    {
+      "id": "956e0049-7790-4493-8664-c0ec594c1bf5",
+      "title": "211 The End of the Table - MapKAI - Religion and theology - Sacred and profane",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《空着的桌角》创作。",
+        "en": "A story-theme song for The Empty End of the Table."
+      },
+      "style": {
+        "zh": "当代民谣抒情 · 稀疏弦乐 · 原始歌词",
+        "en": "Contemporary folk ballad with sparse strings · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "宗教与神学",
+        "en": "Religion and theology"
+      }
+    },
+    {
+      "id": "1afbe6fd-0ff5-4db1-8685-cd6d78709b9c",
+      "title": "212 The Water Left a Line - MapKAI - Religion and theology - Theodicy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《水退以后》创作。",
+        "en": "A story-theme song for After the Water Went Down."
+      },
+      "style": {
+        "zh": "灵魂抒情 · 稀疏钢琴 · 原始歌词",
+        "en": "Soul ballad with sparse piano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "宗教与神学",
+        "en": "Religion and theology"
+      }
+    },
+    {
+      "id": "0c5d2db0-e9cc-4d74-8fa9-b77479f49696",
+      "title": "213 Who’s the Jacket Waiting For? - MapKAI - Philosophy and ethics - Reflective equilibrium",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第一排的三件外套》创作。",
+        "en": "A story-theme song for Three Jackets in the Front Row."
+      },
+      "style": {
+        "zh": "当代民谣 · 原声蓝调吉他 · 原始歌词",
+        "en": "Contemporary folk with acoustic blues guitar · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "哲学与伦理",
+        "en": "Philosophy and ethics"
+      }
     }
   ],
   "104": [
@@ -21514,7 +21734,17 @@ const categorySongTopicLabelsZh = {
   "Metacognitive regulation": "元认知调节",
   "Self-efficacy": "自我效能感",
   "Constructivist learning": "建构主义学习",
-  "Emergent curriculum": "生成课程"
+  "Emergent curriculum": "生成课程",
+  "Inclusive pedagogy": "全纳教学法",
+  "Teacher noticing": "教师察觉",
+  "Disciplinary literacy": "学科读写能力",
+  "Misconception diagnosis": "错误概念诊断",
+  "Pedagogical content knowledge": "学科教学知识",
+  "Visual hierarchy": "视觉层级",
+  "Material affordance": "材料可供性",
+  "Sacred and profane": "神圣与世俗",
+  "Theodicy": "神义论",
+  "Reflective equilibrium": "反思平衡"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21841,6 +22071,36 @@ const categorySongEditionFieldCodes = {
   ],
   "aedc8eb6-39d3-4b4f-80dd-005af0e76331": [
     "0112"
+  ],
+  "34d77b35-f6c2-4976-9701-eefa978403b9": [
+    "0113"
+  ],
+  "e9cff3eb-9137-4e63-87fa-fa4cdff9a14d": [
+    "0113"
+  ],
+  "9f397d0d-ebea-4aec-947a-8554749cb8bf": [
+    "0114"
+  ],
+  "b1a0ed2b-210b-4d38-b7e4-da3e7a1299a4": [
+    "0114"
+  ],
+  "571c76f2-0183-43f7-8152-e45fec365016": [
+    "0114"
+  ],
+  "8eddba8a-e4ed-48b1-9233-2831aab1e917": [
+    "0213"
+  ],
+  "5ba3006d-4946-4ea2-b3cd-5fb9b57a0584": [
+    "0214"
+  ],
+  "956e0049-7790-4493-8664-c0ec594c1bf5": [
+    "0221"
+  ],
+  "1afbe6fd-0ff5-4db1-8685-cd6d78709b9c": [
+    "0221"
+  ],
+  "0c5d2db0-e9cc-4d74-8fa9-b77479f49696": [
+    "0223"
   ]
 };
 
@@ -25098,7 +25358,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.424").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.425").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
