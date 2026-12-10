@@ -410,46 +410,42 @@
       "mode": "mechanism-explainer",
       "conceptName": "Natural selection",
       "conceptNameZh": "自然选择",
-      "titleZh": "下一代为什么不再各占一半",
-      "summaryZh": "一个确定性的虚构教学模型从两种可遗传植物类型各40株开始。模型直接给定较干环境下两型的繁殖贡献不同，再让全部可育种子成株，用来追踪自然选择如何跨代改变频率。",
+      "titleZh": "十二粒那条线",
+      "summaryZh": "八株纸植物全活到结籽。顾乐给两只纸盒画下同一条线，下一代的种子却没平着落到线边。",
       "storyParagraphsZh": [
-        "生物课上，学生翻开一个确定性的虚构年度植物模型。起始种群80株，甲型和乙型各40株；甲型叶面蜡质较多，乙型较少。说明卡规定，这种差异在模型中可遗传，后代保持亲本类型；不是给真实物种下结论。模型没有迁入、迁出、新突变或随机抽样，起始植株都活到繁殖期。学生先在甲、乙两栏各写下40，要看下一代是否还各占一半。",
-        "情境调到“较干”后，模型给出本轮繁殖规则：每株甲型留下4粒成熟可育种子，每株乙型留下2粒。这些数值是教学设定，没有经过真实植物实验。学生把4和2填在两栏的株数下面，再检查成活一栏：两型40株都活到了繁殖期，没有一型先死得更多。即使只数成活植株仍是40比40，两栏也未必能向下一代交出同样多的种子。",
-        "按这个确定性规则，40株甲型共留下160粒可育种子，40株乙型共留下80粒。两型起始成株数相同，个体也没有因为环境变干而从乙型变成甲型；差别发生在已有遗传类型对下一代的繁殖贡献。",
-        "接着，学生把结果页翻到下一代。说明卡还有一项严格设定：这240粒可育种子全部萌发，全部成为下一代计数的成株，没有后续随机死亡或抽样。于是甲型一栏写160株，乙型一栏写80株。有人问这是不是只代表平均预期，老师指回“全部成株”四个字；这里没有只给相同萌发概率，两个株数才可以确定写下。",
-        "学生把两代比例排在同一页：上一代40:40，即50%和50%；下一代160:80，即约67%和33%。他们先看株数，再除以这一代的总数240，甲型占160/240，乙型占80/240。模型没有把总数压回80株；一栏增加得更多，改变的是两栏在后代中各占多少。这里沿用明确给定的遗传和繁殖规则，没有再加入漂变、迁入或随机萌发。",
-        "下一轮环境一栏仍留空，甲型也没有被设成永远增加。学生把“全部成株”的说明卡夹回结果页，在第二代旁边留出一栏空位。本节的数值停在160与80，下一轮要填什么，得等下一组环境和繁殖规则。"
+        "顾乐在纸盒上画了两条线，每只盒子一条，都在第十二粒木珠的高度。学校开放日还有一刻钟，她和堂弟要给来的人演一轮纸上花园。桌上有二十四粒木珠。八株纸植物已经排好，一边四株叶上画了厚厚的蜡层，另一边四株的蜡层薄。",
+        "堂弟翻到“干春天”。卡片第一行说，八株都能活到结籽。顾乐看了看她画的线。“那下一排也还是一半一半。”说着她就把两只盒子挪到一块儿。",
+        "堂弟念卡片的下一行：“厚蜡叶每株结四粒。薄蜡叶每株结两粒。”木珠就是模型里的种子。顾乐沿着桌边一株一株地分，在每株厚蜡叶下面摆四粒，在每株薄蜡叶下面摆两粒。等她伸手去取两只盒子，两堆已经看得出不一样大了。",
+        "规则很简单。每粒木珠都能长成一株，叶子跟自己的亲本同型。顾乐把厚蜡叶的十六粒倒进盒子，珠子越过了线。另一盒是八粒。堂弟用纸苗替下木珠，原先一样长的两排，现在一排顶两排长。",
+        "第一家来参观的人走到桌边时，顾乐还没来得及换盒子。她把规则卡往前推了推。一个女孩摸着纸盒上那道线问：“只有这边结得多？”顾乐把第一排的八株植物重新推对齐，把“干春天”那张卡留在她手边。“翻这一张试试。”"
       ],
-      "overallZh": "自然选择要求种群中已有可遗传差异，并在特定环境下产生差异繁殖成功；这些差异跨世代改变相关遗传型或特征的频率。本教学模型把随机过程移出模型，以便单独展示“遗传差异→差异繁殖→跨代频率变化”。",
+      "overallZh": "八株纸植物全活到结籽。顾乐给两只纸盒画下同一条线，下一代的种子却没平着落到线边。",
       "explanationParagraphsZh": [
-        "本模型设甲型叶面蜡质较多、乙型较少，且类型稳定遗传；这不是实际植物的遗传规律。两型各40株，较干情境下每株分别留下4粒与2粒可育种子，全部240粒成株，所以第二代严格为160:80。",
-        "这些给定数值不能证明真实缺水导致差异。真实种群还可能有漂变、迁移、突变和随机成活，环境因果需额外对照与统计证据。"
+        "自然选择使某些可遗传的特征在特定环境的种群中越来越常见。干春天的模型里，两类亲本全活到繁殖，可厚蜡叶每株留下四粒种子，薄蜡叶每株留下两粒。每粒都长成和亲本同型的新株，厚蜡叶便从原来的四株占八株，变成十六株占二十四株。成年植株没有改变叶型，变的是下一代里两种叶型的比例。"
       ],
       "moduleZh": {
-        "intro": "明确哪些是模型给定、哪些是计算结果，再把可遗传差异、繁殖贡献和下一代频率依次连接。",
-        "diagramTitle": "确定性模型中40:40怎样变成160:80",
+        "intro": "看哪一类给下一代留下更多可遗传的后代。",
+        "diagramTitle": "从同样多的亲本到不一样的下一排",
         "diagramSteps": [
-          "从两种各40株且可遗传的类型开始",
-          "在较干情境中给定两型不同的繁殖规则",
-          "计算160与80粒可育种子",
-          "设定全部240粒种子确定性萌发并成株",
-          "比较两代频率并把真实环境因果留在模型之外"
+          "两类叶型本来都有",
+          "按这一轮的环境看结果",
+          "数两边的繁殖贡献",
+          "让每粒种子接到下一代",
+          "比较两代的比例"
         ],
         "diagramStepNotes": [
-          "甲型叶面蜡质较多、乙型较少；模型规定类型稳定遗传、无迁移/新突变/随机抽样，两型都活到繁殖期。",
-          "甲型固定4粒/株、乙型2粒/株，这是教学设定而非实验估计。",
-          "40×4＝160，40×2＝80，差异来自繁殖贡献。",
-          "模型规定240粒全部成株，所以第二代确定为160株与80株。",
-          "频率由50/50变约67/33，但这不证明现实中的缺水因果。"
+          "厚蜡叶和薄蜡叶起初各四株。",
+          "干春天的卡片规定八株都活到结籽。",
+          "四株厚蜡叶留下十六粒，四株薄蜡叶留下八粒。",
+          "模型里每粒都长成和亲本同型的新株。",
+          "厚蜡叶从二分之一变成二十四株里的十六株。"
         ],
         "mapping": [
-          "甲/乙叶面蜡质差异 → 模型假定可以遗传的个体差异，不是学生贴上标签就产生的差异。",
-          "160与80的种子数 → 系统给定繁殖规则产生的不同后代贡献。",
-          "第二代160株/80株 → 确定性模型中的跨代频率结果。",
-          "空白的下一轮环境 → 模型没有预设选择方向永远持续。"
+          "八株都活着 → 成活相同也会有不同的繁殖贡献。",
+          "十二粒那条线 → 看出一半一半的预期和实际种子数不同。"
         ],
-        "boundary": "这是有限、确定性的虚构教学模型。叶面性状的遗传与每株种子数均为给定设定，并非真实物种的遗传或缺水效应研究。模型移除漂变、迁移、突变和萌发随机性以展示选择机制；真实环境因果仍需独立对照、重复和统计证据。",
-        "reflection": "两型都活到繁殖期，却留下不同数量的可育后代，为什么下一代不再各占一半？如果真实种群也记录到160:80，仅凭这组比例为什么还不能区分自然选择、随机漂变或迁入？"
+        "boundary": "卡片里的数是虚构模型的规则。物种、环境和后代存活情况改变时，比例也可能有不同走向。",
+        "reflection": "如果雨季卡写两种叶型每株各留下三粒种子，从四株对四株开局，下一排会怎样？"
       },
       "referencesZh": [
         {
@@ -465,46 +461,42 @@
           "use": "提供环境相关差异捕食的真实研究及谨慎观察的例子；不验证本篇新场景的数量、遗传假定或结局。"
         }
       ],
-      "title": "Why the Next Generation Is No Longer Half and Half",
-      "summary": "A deterministic fictional teaching model begins with 40 plants of each of two heritable types. The model directly assigns different reproductive contributions to the two types under a drier environment, then makes every viable seed become an adult, so that students can trace how natural selection changes frequencies across generations.",
+      "title": "The Twelve-Bead Line",
+      "summary": "All eight paper plants survive to make seeds. Lucy marks the same line on both boxes, but the next generation doesn’t come out even.",
       "storyParagraphs": [
-        "In biology class, students open a deterministic fictional model of annual plants. It starts with 80 adults, 40 of Type A and 40 of Type B. Type A has more leaf-surface wax; Type B has less. The model card stipulates that this difference is heritable and offspring retain their parental type; it makes no claim about a real species. There is no immigration, emigration, new mutation, or random sampling, and all starting plants survive to reproduction. The students write 40 in each column, wondering whether the next generation will still be half and half.",
-        "When the scenario changes to “drier,” the model assigns the reproductive rule for this round: each Type A plant leaves four mature viable seeds; each Type B plant leaves two. These are teaching assumptions, not results from a real plant experiment. The students enter four and two beneath the adult counts, then check the survival column. All 40 plants of each type have survived to reproduction; neither group has lost more adults. Counting survivors would still give 40:40, but the two columns may contribute different numbers of seeds to the next generation.",
-        "Under that deterministic rule, 40 Type A plants leave 160 viable seeds and 40 Type B plants leave 80. The two types began with equal numbers of adults, and individual plants do not turn from Type B into Type A because the environment becomes drier. The difference lies in how much the already-existing heritable types contribute to the next generation.",
-        "Next, the students turn the results page to the next generation. The card has one more strict assumption: all 240 viable seeds germinate and all become adults counted in that generation, with no later random death or sampling. They enter 160 adults under Type A and 80 under Type B. Someone asks whether these are only expected averages. The instructor points back to “all become adults”: the model does not merely give equal germination probabilities, so these adult counts are exact.",
-        "The students place both generations on one page: 40:40, or 50% and 50%, for the parents; 160:80, or about 67% and 33%, for the offspring. They check the counts, then divide by the new total of 240: Type A occupies 160/240 and Type B 80/240. The model does not force the total back down to 80. One column has grown more, changing each type’s share of the offspring. The calculation follows the stated inheritance and reproduction rules without adding drift, immigration, or random germination.",
-        "The next-round environment is still blank, and Type A has not been set to increase forever. The students tuck the “all become adults” card back into the results page and leave a column empty beside the second generation. This lesson stops at 160 and 80; filling the next column requires the next environmental and reproductive rules."
+        "Lucy drew a line on each box at the height of twelve wooden beads. School open day started in fifteen minutes, and she and her cousin were going to show visitors one round of their paper garden. Twenty-four beads lay beside eight paper plants. Four had a thick coat of wax drawn on their leaves. The other four had a thinner coat.",
+        "Her cousin turned over “Dry Spring.” The first line said all eight plants survived long enough to make seeds. Lucy looked at the lines she’d drawn. “Then the next row’ll be half and half too.” She moved the boxes together.",
+        "Her cousin read the next line. “Four seeds from each plant with thick wax. Two from each plant with thin wax.” The beads were seeds in the model. Lucy went along the table one plant at a time, leaving a little square of beads by each thick-wax plant and just a pair by each thin-wax plant. By the time she reached for the boxes, she could see the piles were different sizes.",
+        "The rules were simple. Every bead grew into a plant with leaves of its parent’s type. Lucy tipped the sixteen thick-wax beads into one box and watched them rise past the line. The other box got eight. Her cousin laid out paper seedlings for the beads. The rows that had been the same length now looked like one short row and another twice as long.",
+        "The first family came over before Lucy had time to change the boxes. She nudged the rule card towards them. A girl put a finger on the line. “This side makes more seeds?” Lucy squared up the first eight plants and left the Dry Spring card beside the girl’s hand. “Try that one.”"
       ],
-      "overall": "Natural selection requires pre-existing heritable variation in a population and differential reproductive success under a particular environment; across generations, those differences change the frequency of the relevant heritable type or trait. This teaching model deliberately removes random processes so that the chain “heritable variation → differential reproduction → intergenerational frequency change” can be isolated.",
+      "overall": "All eight paper plants survive to make seeds. Lucy marks the same line on both boxes, but the next generation doesn’t come out even.",
       "explanationParagraphs": [
-        "The model assigns more leaf-surface wax to Type A and less to Type B, with types inherited consistently; this is not a claim about real plant genetics. Starting with 40 of each, it assigns four and two viable seeds per plant under the drier scenario. All 240 become adults, making the second generation exactly 160:80.",
-        "Those assigned values do not prove that real drought causes the difference. Real populations may also involve drift, migration, mutation, and random survival, and environmental causation would require additional controls and statistical evidence."
+        "In a given environment, natural selection can make inherited traits more common in a population. All eight parents in the Dry Spring model survive to reproduce, but each thick-wax plant leaves four seeds and each thin-wax plant leaves two. Every seed becomes a plant of its parent’s type, taking the thick-wax type from four out of eight plants to sixteen out of twenty-four. The mature plants keep their leaf types. What changes is the mix in the following generation."
       ],
       "module": {
-        "intro": "Make clear which elements are model assumptions and which are calculated results, then connect heritable variation, reproductive contribution, and next-generation frequency in order.",
-        "diagramTitle": "How 40:40 Becomes 160:80 in a Deterministic Model",
+        "intro": "Look at how much each inherited type contributes to the next generation.",
+        "diagramTitle": "From equal numbers of parents to uneven rows",
         "diagramSteps": [
-          "Start with two heritable types, 40 adults of each",
-          "Assign different reproductive rules under the drier scenario",
-          "Calculate 160 and 80 viable seeds",
-          "Specify that all 240 seeds deterministically germinate and become adults",
-          "Compare frequencies across generations while leaving real environmental causation outside the model"
+          "Start with two existing types",
+          "Check the conditions for this round",
+          "Count the seeds from each group",
+          "Follow the seeds into the next generation",
+          "Compare the two generations"
         ],
         "diagramStepNotes": [
-          "Type A has more leaf-surface wax and Type B less. The model stipulates consistent inheritance, no migration, new mutation, or random sampling, and survival of both types to reproduction.",
-          "Type A is assigned four viable seeds per plant and Type B two; this is a teaching assumption, not an experimental estimate.",
-          "40×4 = 160 and 40×2 = 80; the difference comes from reproductive contribution.",
-          "The model states that all 240 seeds become adults, so the second generation is deterministically 160 and 80.",
-          "Frequencies change from 50/50 to about 67/33, but that does not prove real-world drought causation."
+          "There are four thick-wax and four thin-wax plants.",
+          "Under the Dry Spring rule, all eight live long enough to make seeds.",
+          "Four thick-wax plants leave sixteen seeds, and four thin-wax plants leave eight.",
+          "Each seed becomes a new plant of its parent’s type.",
+          "Thick-wax plants go from one-half of the parents to sixteen out of twenty-four of their offspring."
         ],
         "mapping": [
-          "Different amounts of leaf-surface wax in Types A/B → an individual difference assumed to be heritable in the model, rather than one created by labeling the plants.",
-          "160 and 80 seed counts → different offspring contributions generated by the assigned reproductive rule.",
-          "160 / 80 adults in generation two → intergenerational frequency outcome in the deterministic model.",
-          "Blank next-round environment → the model does not assume that the direction of selection continues forever."
+          "All eight survive → Equal survival can go with unequal reproductive success.",
+          "The twelve-bead line → The expectation of an even split can be checked against the seed count."
         ],
-        "boundary": "This is a limited deterministic fictional teaching model. Inheritance of the leaf trait and the seed yield per plant are stipulated, not findings about a real species’ genetics or drought response. Drift, migration, mutation, and random germination are omitted to illustrate selection; real environmental causation still needs independent controls, replication, and statistical evidence.",
-        "reflection": "If both types survive to reproduction but leave different numbers of viable offspring, why is the next generation no longer half and half? If a real population also records 160:80, why would that proportion alone fail to distinguish natural selection, random drift, or immigration?"
+        "boundary": "The numbers come from a fictional model. A different species, environment or pattern of offspring survival could produce a different outcome.",
+        "reflection": "If a rainy-season card gives every plant three seeds, what would the next row look like starting with four plants of each type?"
       },
       "references": [
         {
@@ -547,46 +539,42 @@
       "mode": "mechanism-explainer",
       "conceptName": "Homeostasis",
       "conceptNameZh": "稳态",
-      "titleZh": "外界还冷，为什么响应已经减弱",
-      "summaryZh": "简化哺乳动物模型里，外界低温保持不变，核心体温偏差却从－1.2缩到－0.1。骨骼肌产热和皮肤小血管减少散热的响应从峰值下降，但仍高于扰动前基线。",
+      "titleZh": "蓝灯还亮着",
+      "summaryZh": "透明人形抖得比刚才轻了，代表冷风的蓝灯却一直没灭。",
       "storyParagraphsZh": [
-        "生理学课打开一个简化的哺乳动物核心体温调节模型，顾原先盯着外界那条曲线。屏幕不用摄氏度，而把平常调节范围中心记为0偏差；两个效应器响应指数在扰动前都记为1.0。外界冷刺激固定不变后，核心体温偏差从0降到－1.2，两个响应随即升高。他想看看，只要外界一直冷，这两条响应是否就会一直留在高处。",
-        "模型把核心体温作为被调节变量。温度感受信息持续进入控制环节，与平常调节范围比较；控制环节再改变两个简化效应器——骨骼肌和皮肤小血管。前者增强产热活动，后者收缩以减少散热。顾原在图上分清了身体部位和它们所做的动作：两个动作都抵消核心体温下降，却不是身体有意识地读取数字。",
-        "偏差－1.2时，产热响应指数显示为2.4，减少散热响应为2.1。几分钟后外界仍冷，核心偏差回到－0.5，两条响应降到1.7和1.5，仍高于原基线1.0。顾原转向模型的连线图：当前内部温度送入比较与控制，再改变响应。这条已知连线才说明模型怎样更新；只看两根条同时下降，还不能认定真实动物用了哪条控制通路。",
-        "观察继续到核心偏差接近－0.1，两个响应进一步降到1.2和1.1。模型没有显示“完全回到原来状态”：外界仍冷，内部还有小的负偏差，效应器也仍比扰动前活跃。有限观察只说明反馈正在缩小偏差，不代表已经达到长期平衡。",
-        "顾原把光标放在－1.2的截图上，再沿图中的箭头追过去：内部变量偏低，感受与控制改变效应器；骨骼肌产热和皮肤减少散热，又使核心体温回升。他把－0.5和－0.1的截图接在后面，新温度又进入下一次比较，响应随之更新。若内部偏差再次扩大，模型的响应还会增强，回路没有停在最初那次冷刺激上。",
-        "下课时，外界刺激曲线仍是一条低位水平线。屏幕停在－0.1、1.2和1.1这组教学值上，顾原保存完整轨迹；模型没有继续推演下一次扰动或长期结局。"
+        "小岑刚按下科技馆的“冷风”键，透明人形的肩膀就抖了起来。妹妹扔下一句“我叫爸爸也来看”，跑到隔壁展台。她回来时，肩膀只剩一点颤动了。",
+        "“你关了冷风？”她问。小岑抬头看。那盏代表外面持续有冷风的蓝灯还亮着。他伸手要按“重来”，手停在空中。展台侧边有一张小图，两条线分别标着屋里的空气和模型体内的温度。刚才他只顾看肩膀，没留意体内那条线先掉下去，现在已经往回爬了一截。",
+        "小岑把刚才的一段调出来，和妹妹一起看。体温掉得最多的时候，模型里的肌肉抖得最厉害。在放大的皮肤图上，小血管也收得更细，靠近皮肤的血流少了。肌肉多产些热，皮肤散出去的热少一点。里头的温度开始回升。",
+        "他们把画面切回现在。空气温度那条线一直没变，里头的温度已经快回到平常范围。小血管松开了一些，肩膀还在轻颤。屏幕上的产热和保温响应都比刚才低，仍比按键前高一点。",
+        "爸爸终于走了过来。妹妹把原先让给他的那个按钮指了指：“先别按。我想再看看它能回去多远。”"
       ],
-      "overallZh": "稳态是生物内部变量在扰动下通过调节维持相对稳定范围的动态过程。负反馈中，当前变量值被感受，并在控制环节与调节范围比较；效应器响应抵消偏移。本模型里，核心体温回近范围时响应从峰值减弱，但持续寒冷下仍高于扰动前基线。",
+      "overallZh": "透明人形抖得比刚才轻了，代表冷风的蓝灯却一直没灭。",
       "explanationParagraphsZh": [
-        "本篇所有数字都是归一化教学值，不是临床阈值。外界冷刺激保持不变，核心体温偏差－1.2→－0.5→－0.1；两个效应器响应从峰值下降但仍高于1.0基线。",
-        "模型明定核心体温→感受/比较/控制→骨骼肌与皮肤小血管活动→新的核心体温这一闭环。它用已知结构展示反馈，不从几条曲线证明真实生理因果；有限观察也不等于长期平衡。"
+        "稳态是身体把重要的内部条件维持在一定范围。在展台的体温模型中，温度下降引起更强的肌肉颤动和皮肤血管收缩。前者增加产热，后者减少散热，内部温度回升。回升后的温度又会影响身体接下来怎么响应。离平常范围越近，这次调节的幅度越小。这是负反馈。"
       ],
       "moduleZh": {
-        "intro": "区分外界扰动、被调节内部变量、感受/控制和效应器，再追踪新测量如何反过来改变响应。",
-        "diagramTitle": "持续寒冷下核心体温偏差怎样缩小",
+        "intro": "外界条件持续，身体的响应仍会随内部状态改变。",
+        "diagramTitle": "为什么蓝灯还亮，肩膀已经不太抖",
         "diagramSteps": [
-          "固定外界冷刺激并观察核心体温偏离",
-          "感受当前核心体温，并在控制环节与调节范围比较",
-          "控制环节增强骨骼肌产热并减少皮肤散热",
-          "效应器作用使核心体温偏差缩小",
-          "新的内部测量使响应从峰值下降但仍高于基线"
+          "冷风使内部温度下降",
+          "温度变化带来更强响应",
+          "身体少丢热，也多造些热",
+          "内部温度往回走",
+          "响应随新温度更新"
         ],
         "diagramStepNotes": [
-          "扰动前响应指数均为1.0，核心偏差从0降到－1.2。",
-          "感受的是核心体温；屏幕偏差值表示它相对范围中心的差异，外界温度是扰动。",
-          "－1.2时产热/减少散热响应分别为2.4/2.1。",
-          "偏差回到－0.5再接近－0.1，外界冷刺激始终不变。",
-          "－0.1时响应仍为1.2/1.1，高于基线；有限观察未宣称长期平衡。"
+          "模型里先后出现蓝灯和向下走的温度线。",
+          "肌肉更用力地抖，皮肤小血管收得更细。",
+          "肌肉有更多产热活动，靠近皮肤的血流减少。",
+          "展台回放能看见温度从低点开始回升。",
+          "外面还冷，调节的程度已降低，仍比按键前高。"
         ],
         "mapping": [
-          "核心体温 → 被调节的内部变量；屏幕偏差值是它相对平常范围中心的表示。",
-          "骨骼肌与皮肤小血管 → 模型中的物理效应器；产热增强与血管收缩是它们的动作。",
-          "低位不变的外界刺激曲线 → 持续扰动而非受控变量。",
-          "三个时点轨迹与已知连线图 → 展示模型如何更新反馈，轨迹自身不识别真实生理因果。"
+          "内部温度线 → 身体要调节的量。",
+          "肩膀颤动和皮肤小血管 → 改变产热与散热的两种反应。"
         ],
-        "boundary": "这是简化生理教学模型，归一化数值不是临床温度、阈值或治疗建议。回路结构是模型给定，几条同变曲线不能独自排除时变前馈或其他调节。真实体温稳态有多条反馈/前馈回路；这里的有限观察既不识别全部生理通路，也不证明长期稳态。",
-        "reflection": "在已知连线的模型里，你能沿哪些箭头解释“外界仍冷，内部偏差缩小，响应减弱但高于基线”？若只有真实动物的三条曲线，还缺什么信息才能识别这条反馈通路？"
+        "boundary": "展台简化了真实的调节过程。有限时段的回升没有显示长期结果，调节能力也有范围。",
+        "reflection": "烤箱门留了一条小缝，温控系统启动加热。只要缝没合上，加热就一定保持最强吗？你会再看哪条数据？"
       },
       "referencesZh": [
         {
@@ -602,46 +590,42 @@
           "use": "支持动态内部稳定、相互作用的回路及反馈/前馈区别；不提供本篇虚构情境的临床阈值或治疗建议。"
         }
       ],
-      "title": "Why Has the Response Weakened While It Is Still Cold Outside?",
-      "summary": "In a simplified mammalian model, the cold external disturbance stays unchanged while the core-temperature deviation shrinks from −1.2 to −0.1. Skeletal-muscle heat production and the skin-vessel response that reduces heat loss fall from their peaks but remain above the pre-disturbance baseline.",
+      "title": "The Blue Light Was Still On",
+      "summary": "The clear plastic figure has nearly stopped shaking, but the light for the cold air hasn’t gone out.",
       "storyParagraphs": [
-        "A physiology class opens a simplified model of mammalian core-temperature regulation. Gu Yuan first watches the external-condition curve. Instead of degrees Celsius, the screen defines the center of the normal regulatory range as a deviation of 0; both effector-response indices are 1.0 before the disturbance. With the external cold stimulus fixed, core-temperature deviation falls from 0 to −1.2 and both responses rise. He wonders whether continuing cold will keep both responses at that high level.",
-        "The model treats core temperature as the regulated variable. Temperature-sensing information continually enters the control process for comparison with the normal regulatory range. The controller then alters two simplified effectors: skeletal muscles and small skin blood vessels. The muscles increase heat production; the vessels constrict to reduce heat loss. On the diagram, Gu Yuan distinguishes the body structures from their actions. Both actions oppose the fall in core temperature; the body is not consciously reading the numbers.",
-        "At a deviation of −1.2, the heat-production response index is 2.4 and the heat-loss-reduction response is 2.1. A few minutes later, it is still cold outside, but core deviation is −0.5 and the responses fall to 1.7 and 1.5, still above the original 1.0 baseline. Gu Yuan turns to the model’s wiring diagram: current internal temperature enters comparison and control, which then alter the response. That specified connection explains how this model updates; two bars falling together cannot identify the control pathway in a real animal.",
-        "Observation continues until core deviation approaches −0.1, at which point the responses fall further to 1.2 and 1.1. The model does not show a complete return to the original state: the environment is still cold, a small negative internal deviation remains, and the effectors are still more active than before the disturbance. This limited observation shows the feedback reducing the deviation; it does not establish long-term equilibrium.",
-        "Gu Yuan places the cursor on the −1.2 snapshot and follows the arrows. A low internal value leads sensing and control to alter the effectors; muscle heat production and reduced skin heat loss then raise core temperature. He adds the −0.5 and −0.1 snapshots. Each new temperature enters the next comparison, updating the response. If the internal deviation widens again, the model’s response strengthens; the loop does not stop with the initial cold stimulus.",
-        "At the end of class, the external-stimulus curve is still a flat line at the low level. The screen stops at the teaching values −0.1, 1.2, and 1.1, and Gu Yuan saves the full trajectory. The model does not continue to the next disturbance or to a long-term outcome."
+        "Max pressed “Cold Air” at the science museum, and the clear plastic figure’s shoulders began to shake. “I’ll get Dad,” his sister said, and ran to the next exhibit. By the time she came back, the shoulders were barely trembling.",
+        "“Did you turn the cold off?” she asked. Max looked up. The blue light still showed a steady stream of cold air outside. He reached for Reset and stopped. The little graph beside the figure showed two temperatures, the surrounding air and the inside of the model. He’d been looking at the shoulders and had missed the line for the inside dipping. It had already climbed partway back up.",
+        "Max pulled up a replay to watch with his sister. When the temperature had dropped furthest, the model’s muscles had been shaking hardest. In the blown-up picture of the skin, the tiny blood vessels had narrowed, and less blood went near the surface. The muscles made more heat, and less escaped through the skin. The temperature inside started to rise again.",
+        "They switched back to the live display. The air temperature hadn’t changed. The temperature inside was nearly back in its usual range. The vessels had opened up a little, and the shoulders still trembled. Both responses were weaker than before, though a little stronger than they had been before Max touched the button.",
+        "Dad finally came over. Max’s sister pointed to the button she’d been saving for him. “Wait a second before you press it. I want to see how far back it goes.”"
       ],
-      "overall": "Homeostasis is the dynamic regulation of internal biological variables within a relatively stable range despite disturbances. In negative feedback, the current variable value is sensed and compared with its regulatory range in the control process; effector responses oppose the deviation. In this model, responses weaken from their peaks as core temperature returns toward its range, but remain above the pre-disturbance baseline during continuing cold.",
+      "overall": "The clear plastic figure has nearly stopped shaking, but the light for the cold air hasn’t gone out.",
       "explanationParagraphs": [
-        "All numbers in this article are normalized teaching values, not clinical thresholds. The external cold stimulus remains unchanged while core-temperature deviation moves −1.2 → −0.5 → −0.1; both effector responses fall from their peaks but remain above the 1.0 baseline.",
-        "The model specifies the loop: core temperature → sensing/comparison/control → skeletal-muscle and small-skin-vessel activity → new core temperature. It illustrates feedback through a known structure rather than proving real physiological causation from a few curves. The limited observation also does not establish long-term equilibrium."
+        "Homeostasis keeps important internal conditions within a range. In the museum’s model, a drop in internal temperature triggers stronger shivering and narrows blood vessels near the skin. Shivering produces more heat, and less heat escapes at the skin. As the temperature rises, its new value affects the next response. The model reduces its response as the temperature approaches its usual range. This is negative feedback."
       ],
       "module": {
-        "intro": "Separate the external disturbance, regulated internal variable, sensing/control, and effectors, then trace how a new measurement feeds back to change the response.",
-        "diagramTitle": "How Core-Temperature Deviation Shrinks During Continuing Cold",
+        "intro": "As internal conditions change, the response can change while the disturbance continues.",
+        "diagramTitle": "Why the shoulders shake less while the blue light stays on",
         "diagramSteps": [
-          "Hold the external cold stimulus fixed and observe core-temperature deviation",
-          "Sense current core temperature and compare it with the regulatory range in the control process",
-          "Increase skeletal-muscle heat production and reduce skin heat loss",
-          "Let effector action shrink the core-temperature deviation",
-          "Use the new internal measurement to reduce the response from its peak while remaining above baseline"
+          "Cold air lowers the internal temperature",
+          "The lower temperature triggers a stronger response",
+          "Make more heat and lose less",
+          "The temperature inside rises again",
+          "The response updates"
         ],
         "diagramStepNotes": [
-          "Before the disturbance, both response indices are 1.0; core deviation falls from 0 to −1.2.",
-          "Core temperature is sensed; the displayed deviation represents its difference from the range center, while external temperature is the disturbance.",
-          "At −1.2, heat-production and heat-loss-reduction responses are 2.4 and 2.1.",
-          "The deviation then returns to −0.5 and approaches −0.1 while the external cold stimulus remains unchanged.",
-          "At −0.1, the responses are still 1.2 and 1.1, above baseline; the limited observation does not claim long-term equilibrium."
+          "The blue light comes on, and the temperature line dips.",
+          "Muscles shake more, and vessels near the skin narrow.",
+          "The muscles produce more heat and less blood flows near the skin.",
+          "The replay shows the line climbing from its low point.",
+          "It stays cold outside, and both responses are weaker than at the low point but still stronger than before the button press."
         ],
         "mapping": [
-          "Core temperature → the regulated internal variable; the screen’s deviation value represents it relative to the center of the normal range.",
-          "Skeletal muscles and small skin blood vessels → the model’s physical effectors; increased heat production and vasoconstriction are their actions.",
-          "Flat low external-stimulus curve → a continuing disturbance rather than the regulated variable.",
-          "Three-point trajectory and specified wiring diagram → show how the model updates feedback; the trajectory alone does not identify real physiological causation."
+          "The inside temperature line → The variable being regulated.",
+          "Shivering and vessels near the skin → Two ways to change heat production and heat loss."
         ],
-        "boundary": "This is a simplified physiology teaching model; its normalized values are not clinical temperatures, thresholds, or treatment guidance. The loop structure is stipulated. Co-varying curves alone cannot exclude time-dependent feedforward or other regulation. Real thermoregulation has multiple feedback/feedforward loops; this limited observation neither identifies all physiological pathways nor proves a long-term homeostatic state.",
-        "reflection": "In the model with specified wiring, which arrows explain continuing cold, a smaller internal deviation, and responses that weaken while staying above baseline? If you had only three curves from a real animal, what information would still be needed to identify this feedback pathway?"
+        "boundary": "The display simplifies real regulation. A brief recovery does not establish a long-term outcome, and regulatory responses have limits.",
+        "reflection": "An oven door is left ajar and the temperature controller turns on the heat. As long as the door is ajar, must heating stay at full power? What other reading would you check?"
       },
       "references": [
         {
@@ -682,47 +666,43 @@
       "fieldTitle": "Biology",
       "fieldTitleZh": "生物学",
       "mode": "mechanism-explainer",
-      "titleZh": "抽屉里的“+4厘米”",
-      "summaryZh": "孟乔原想把四个教学组合等权概括成“较暖平均+4 cm”。每格同样6盆重复，A从10到16、B从8到10；拆开后分别是+6和+2，说明统一平均会隐藏两种基因型不同的环境响应。",
+      "titleZh": "那支箭头指哪一排",
+      "summaryZh": "门上的箭头说暖一点能多长四厘米。孟乔的弟弟刚好想挪一盆浅绿叶的苗。",
       "storyParagraphsZh": [
-        "孟乔要在温室开放日前做好一块两因素展示牌。她准备A、B两种基因型，每个“基因型×环境”组合各放6盆重复；同一基因型的材料内部一致，盆栽在各自指定温区内随机轮换位置，浇水和光照时长匹配。四格都记录14天的茎长增量。她原想把它们等权概括成一句：“较暖平均让植株多长4 cm。”",
-        "四张虚构教学均值卡分别是：A常温10 cm、A较暖16 cm；B常温8 cm、B较暖10 cm。因为每格重复数相同，若只做等权的两基因型平均，较暖相对常温的平均差确实是[(16+10)/2]−[(10+8)/2]=4 cm。那块“+4”牌子并非算错。",
-        "问题出在她把平均概括当成了两种基因型都共享的固定响应。孟乔先在A组前算16−10=+6 cm，再走到B组算10−8=+2 cm。她把“+4”纸牌夹在中间，又把+6、+2贴到两侧；三个数字同时出现后，统一箭头明显会遮掉两组不同的环境响应。",
-        "她改成两条响应线：A从10连到16，B从8连到10。A的茎长增量在两个环境中始终大于B，没有排名反转；但两条线斜率不同。反向看也一致：常温A−B=2 cm，较暖A−B=6 cm，基因型之间的差值随环境改变。",
-        "孟乔把24盆的标签重新按组合核过一遍，确认四格各6盆，随机轮换记录也完整。这样能减少某一排长期更亮、照料不一致或等权汇总权重不同的解释；但这些仍是教学设定的均值，没有做抽样误差或统计显著性检验，也没有定位任何具体分子通路。",
-        "开放日前，孟乔把统一“+4 cm”牌收回抽屉。墙上留下四格均值、每格6盆的标记和两条不同斜率的线；线下写着“14天茎长增量”。参观者先看四组盆栽，再沿两条线找差值。旁边的下一块板还是空的，留给别的环境或结果尺度。抽屉没关严，+4纸牌露出一角。"
+        "孟乔刚把一支写着“暖一点，多长四厘米”的纸箭头贴到花房门上，弟弟就举着竹签问：“是这排，还是那排？”门里有深绿叶和浅绿叶的苗，月底要给学校开放日看。孟乔忙着用手压平胶带：“两排都是。”",
+        "弟弟蹲在暖台边，用竹签比了比一盆浅绿叶的苗。他想把自己的那盆挪到暖窗台上，看看会不会长到窗横档。他又问了一遍：“浅的也多四厘米？”孟乔把记录本拿过来。这回她没先翻到最后算平均数的一页。",
+        "深色苗是从同一株植株上剪枝长出来的，浅色苗则都剪自另一品种的同一株。每种苗里面，遗传背景相同。她给每种都放了两组，每组六盆，一组在常温，另一组在稍暖的台面。各组用同样的灯和浇水安排。她量的是两个星期里新长出的高度。深绿叶的在常温平均长了十厘米，暖处十六厘米。浅绿叶的常温是八厘米，暖处是十厘米。",
+        "把两种混在一起，常温平均九厘米，暖一点是十三厘米。门上写的四厘米算得没错。孟乔把记录本移到两排苗中间，用手指给弟弟看深色苗那一栏，多长了六厘米。再看浅色苗那一栏，只多长了两厘米。",
+        "有人推门进来。弟弟从孟乔手里拿过笔，在浅苗那一排旁边写了个“+2”。他把竹签架在手背上，沿着记号量了量：“我那盆现在还差好几厘米。先挪过去，两周后我自己量一次。”"
       ],
-      "overallZh": "基因与环境交互关注一个因素的效应是否随另一个因素改变。本篇在加法尺度、四格等权的教学设定下，A的环境差值为+6 cm、B为+2 cm；总体+4 cm平均虽然算术正确，却会隐藏这种差异模式。",
+      "overallZh": "门上的箭头说暖一点能多长四厘米。孟乔的弟弟刚好想挪一盆浅绿叶的苗。",
       "conceptNameZh": "基因与环境交互",
       "explanationParagraphsZh": [
-        "每格同为6盆，所以等权总体环境差为4 cm；拆开后A是+6、B是+2，常温A−B=2而较暖A−B=6，不需要排名反转。",
-        "这只描述虚构教学均值中的交互模式，没有做显著性检验，也不能由此推出具体基因分子机制。"
+        "基因与环境交互指同一种环境变化对不同基因型的影响不一样。在这个虚构教学例子中，深绿叶两组平均长十和十六厘米，差六厘米。浅绿叶两组是八和十厘米，差两厘米。四厘米是两种苗等量合并后的平均变化。两种苗的高低排序没有反过来，反应幅度却明显不同。"
       ],
       "moduleZh": {
-        "intro": "先确认等权总体+4 cm没有算错，再拆开四格看这个平均是否掩盖不同基因型的响应。",
-        "diagramTitle": "同样得到总体+4，为什么A的+6和B的+2仍重要",
+        "intro": "分开比较每一种苗在两个环境里的表现。",
+        "diagramTitle": "把一支大箭头拆成两条",
         "diagramSteps": [
-          "设置A/B×常温/较暖四格且每格6盆",
-          "按等权平均核对总体环境差为+4 cm",
-          "分别计算A的+6与B的+2",
-          "反向比较基因型差值2与6",
-          "用两条响应线替换统一固定效应表达"
+          "先看门上的平均值",
+          "把同种苗放回同一行",
+          "算深绿叶暖处多长多少",
+          "算浅绿叶暖处多长多少",
+          "把两个变化摆在一起"
         ],
         "diagramStepNotes": [
-          "四格均为14天茎长增量；同一基因型材料一致，盆栽在指定温区内随机轮换，照料匹配。",
-          "[(16+10)/2]−[(10+8)/2]=4 cm。",
-          "A：16−10=6 cm；B：10−8=2 cm。",
-          "常温A−B=2 cm；较暖A−B=6 cm。",
-          "排名不需反转；这里只描述教学均值模式。"
+          "等量合并时，平均生长量从九厘米到十三厘米。",
+          "每种都包括一组常温和一组暖处，比较两周的增量。",
+          "十六减十，所得是六厘米。",
+          "十减八，所得是两厘米。",
+          "两条变化线倾斜程度不一样。"
         ],
         "mapping": [
-          "四格各6盆 → 等权总体平均的前提。",
-          "被收回的+4 cm牌 → 算术正确但信息不足的概括。",
-          "+6/+2标签 → 同一加法尺度上的不同环境响应。",
-          "两条不同斜率的线 → 不依赖排名反转的交互模式。"
+          "深绿叶和浅绿叶两行 → 两种遗传背景各自对应的观察。",
+          "同一行的两列 → 一种苗在两个环境中的平均生长差。"
         ],
-        "boundary": "数据是虚构教学均值，不是真实实验结果。交互判断依赖结果尺度；本篇只讨论加法尺度。随机、重复和相同格数可减少位置、照料及权重混杂，但没有统计显著性检验，也不能定位具体分子机制或支持基因决定论。",
-        "reflection": "为什么“总体平均+4 cm”可以算得完全正确，却仍不足以描述A和B分别怎样响应较暖环境？"
+        "boundary": "这是虚构的教学均值。真实比较要看结果变异和其他环境差异，单盆的未来高度仍需要观察。",
+        "reflection": "如果两种苗分别从十长到十四、八长到十二，它们有不同的平均高度。这组数还显示了环境响应不同吗？"
       },
       "referencesZh": [
         {
@@ -738,47 +718,43 @@
           "use": "支持统计交互依赖所选测量尺度，并提醒统计交互不能直接等同于已证实的具体分子机制。"
         }
       ],
-      "title": "The “+4 cm” Sign in the Drawer",
-      "summary": "Meng Qiao initially wants to summarize the four teaching combinations as “warmer conditions add an average of 4 cm.” Each cell has the same six replicate pots. A rises from 10 to 16 and B from 8 to 10; separating them gives +6 and +2, showing that the single average hides different environmental responses by the two genotypes.",
+      "title": "Which Row Does the Arrow Point To?",
+      "summary": "The arrow on the greenhouse door promises four more centimetres of growth. June’s brother is about to move his own pale-leaved plant to a warmer spot.",
       "storyParagraphs": [
-        "Meng Qiao needs to finish a two-factor display before the greenhouse open day. She prepares genotypes A and B, with six replicate pots in each genotype×environment combination. Material is internally consistent within each genotype; pots rotate through randomized positions within their assigned temperature zone, with watering and light duration matched. Every cell records the increase in stem length over 14 days. She plans to summarize them with equal weights: “Warmer conditions add 4 cm on average.”",
-        "The four fictional teaching mean cards read: A at normal temperature 10 cm, A warmer 16 cm; B at normal temperature 8 cm, B warmer 10 cm. Because every cell has the same number of replicates, the equal-weight average environmental difference across the two genotypes really is [(16+10)/2]−[(10+8)/2]=4 cm. The “+4” sign is not an arithmetic mistake.",
-        "The problem appears when she treats that average summary as a fixed response shared by both genotypes. In front of A she calculates 16−10=+6 cm, then walks to B and calculates 10−8=+2 cm. She clips the “+4” sign in the middle and places +6 and +2 beside the two groups. Once all three numbers are visible together, the single arrow clearly hides different environmental responses.",
-        "She replaces it with two response lines: A connects 10 to 16, while B connects 8 to 10. A’s stem-length increment remains larger than B’s in both environments, so there is no ranking reversal, but the slopes differ. The reverse comparison tells the same story: A−B=2 cm at normal temperature and A−B=6 cm under the warmer condition, so the genotype difference itself changes with environment.",
-        "Meng Qiao checks the labels on all 24 pots by combination and confirms that each cell contains six pots and that the random-rotation record is complete. That reduces explanations based on one row being brighter for longer, inconsistent care, or unequal weighting in the aggregate. But these remain teaching means; there is no sampling-error or statistical-significance analysis, and no specific molecular pathway has been identified.",
-        "Before the open day, Meng Qiao returns the single “+4 cm” sign to the drawer. The wall keeps the four means, six-pots-per-cell labels and two differently sloped lines, with “14-day increase in stem length” written below. Visitors look at the four groups of plants before following the lines to their differences. The next board remains blank for a different environment or response scale. The drawer is not quite shut; one corner of the +4 sign shows."
+        "June had just stuck a paper arrow marked “A little warmer, four centimetres more” to the greenhouse door when her brother held up a bamboo marker. “This row or that one?” There were dark- and pale-leaved seedlings inside, ready for the school open day at the end of the month. June was still smoothing the tape down. “Both rows.”",
+        "Her brother crouched beside the warm bench and held his marker against a pale-leaved plant. He wanted to move his own pot to the warm windowsill and see if it would reach the crossbar. “The pale ones grow four more too?” he asked. June brought over her notebook. This time she didn’t turn straight to the averages at the back.",
+        "She’d grown all the dark-leaved plants from cuttings of one plant, and all the pale-leaved plants from cuttings of another variety. The plants within each group shared the same genetic background. June had put each variety in two groups of six pots, one at room temperature and one on a slightly warmer bench. They had the same lighting and watering schedule. She’d measured the height they added over two weeks. The dark-leaved plants added ten centimetres on average at room temperature and sixteen on the warm bench. The pale ones added eight and ten.",
+        "Put both varieties together and the average went from nine to thirteen centimetres. The four on the door was right. June moved her notebook between the rows and ran a finger across the first line for her brother. The dark plants had added six more centimetres in the warmer spot. She moved her hand down a line. The pale ones had added only two more.",
+        "Someone pushed the door open. June’s brother took the pen from her and wrote “+2” beside the pale row. He rested the bamboo marker against his hand and measured from the mark he’d made. “Mine still has a few centimetres to go. I’ll move it and measure again in two weeks.”"
       ],
-      "overall": "Gene-environment interaction asks whether the effect of one factor changes across levels of another. In this teaching setup, on an additive scale with equally weighted cells, A shows an environmental difference of +6 cm and B +2 cm. The overall +4 cm average is arithmetically correct but hides that interaction pattern.",
+      "overall": "The arrow on the greenhouse door promises four more centimetres of growth. June’s brother is about to move his own pale-leaved plant to a warmer spot.",
       "conceptName": "Gene-environment interaction",
       "explanationParagraphs": [
-        "Each cell has six pots, so the equal-weight overall environmental difference is 4 cm. Separately, A is +6 and B is +2; A−B is 2 at normal temperature and 6 under warmer conditions, without any need for a ranking reversal.",
-        "This describes an interaction pattern in fictional teaching means only. No significance test has been performed, and no specific molecular genetic mechanism can be inferred from it."
+        "A gene–environment interaction occurs when genotypes respond differently to the same change in environment. In this fictional example the dark-leaved variety adds ten and sixteen centimetres on average, a difference of six. The pale-leaved variety adds eight and ten, a difference of two. Pooling equal groups gives an average change of four centimetres. The varieties stay in the same order, but the size of their response differs."
       ],
       "module": {
-        "intro": "First confirm that the equal-weight overall +4 cm is not mathematically wrong, then open the four cells to see whether that average hides different genotype responses.",
-        "diagramTitle": "If the Overall Average Is +4, Why Do A’s +6 and B’s +2 Still Matter?",
+        "intro": "Compare how each variety grows in both environments.",
+        "diagramTitle": "Unpack the single arrow",
         "diagramSteps": [
-          "Set up A/B × normal/warmer cells with six pots in every cell",
-          "Check the equal-weight overall environmental difference of +4 cm",
-          "Calculate A’s +6 and B’s +2 separately",
-          "Compare genotype differences of 2 and 6 in the opposite direction",
-          "Replace one fixed-effect arrow with two response lines"
+          "Start with the pooled average",
+          "Put each variety on its own row",
+          "Check the dark-leaved variety",
+          "Check the pale-leaved variety",
+          "Compare the two responses"
         ],
         "diagramStepNotes": [
-          "Every cell measures the 14-day increase in stem length; material within a genotype is consistent, pots rotate within their assigned temperature zone, and care is matched.",
-          "[(16+10)/2]−[(10+8)/2]=4 cm.",
-          "A: 16−10=6 cm; B: 10−8=2 cm.",
-          "At normal temperature A−B=2 cm; under warmer conditions A−B=6 cm.",
-          "No ranking reversal is required; this describes a pattern in the teaching means."
+          "With equal groups, average growth rises from nine to thirteen centimetres.",
+          "Each has a room-temperature group and a warmer group measured over two weeks.",
+          "Sixteen minus ten gives six centimetres.",
+          "Ten minus eight gives two centimetres.",
+          "Lines connecting the results for each variety would have different slopes."
         ],
         "mapping": [
-          "Six pots in each of four cells → the condition supporting the equal-weight grand average.",
-          "Removed +4 cm sign → an arithmetically correct but incomplete summary.",
-          "+6/+2 labels → different environmental responses on the same additive scale.",
-          "Two response lines with different slopes → an interaction pattern without a rank reversal."
+          "The dark and pale rows → Observations grouped by genetic background.",
+          "Two columns in one row → Average growth for that variety in the two environments."
         ],
-        "boundary": "The data are fictional teaching means, not real experimental results. Interaction depends on the response scale; this article discusses only the additive scale. Randomization, replication, and equal cell sizes reduce position, care, and weighting confounds, but no statistical-significance test has been conducted, and no specific molecular mechanism or genetic determinism follows from the four means.",
-        "reflection": "Why can the overall average of +4 cm be completely correct and still fail to describe how A and B separately respond to the warmer environment?"
+        "boundary": "These are invented teaching averages. With real plants, check variation and other differences between settings. A single plant’s future height is still something to observe.",
+        "reflection": "If one variety goes from ten to fourteen and the other from eight to twelve, they finish at different average heights. Do the figures also show different responses to the environment?"
       },
       "references": [
         {
@@ -817,47 +793,43 @@
       "fieldTitle": "Biochemistry",
       "fieldTitleZh": "生物化学",
       "mode": "mechanism-explainer",
-      "titleZh": "能结合底物，为什么还是几乎不出产物",
-      "summaryZh": "相同条件和等量酶下，E与E*都能结合底物，产物量却不同。技术员先检查这些读数能说明什么，再用独立教学模型追踪催化循环、活性位点和自由能门槛，避免把“可结合”直接当成机制定位。",
+      "titleZh": "糖勺还在盘里",
+      "summaryZh": "可可比昨天甜了一点，糖勺却还干干净净。许苒翻过奶盒，发现发生变化的是牛奶原有的糖。",
       "storyParagraphsZh": [
-        "小型生物工艺团队在评估一个虚构单底物反应。技术员林知手里有有效酶E和变体E*。两组使用相同底物浓度、温度、pH和相同酶量；另设不加酶空白，只保持底物和环境条件一致。眼前的问题是：E*明明还能结合底物，为什么产物仍很少。",
-        "同一时间窗里，E组产物明显增加、底物相应减少；E*组产物少、底物下降也较少，空白变化最慢。另一项教学性读数显示两者都可结合，却没比较结合占比或有效酶比例。林知核对等量加样后，把“已定位到催化步骤”划掉：结合强弱、有效酶比例、后续转化或产物释放，都还需要分开检查。",
-        "她打开原创循环模型。模型设有10个有效E和足量S，每个E依次完成3次一对一S→P循环：E先与S形成E·S，再完成催化转化并释放P，E回到可参与下一轮的状态。三轮一共是30个S被转成30个P，10个E在模型循环末仍可再用，并不是10个E变成了30个P。",
-        "她另开一页教学模型，把活性位点画成具有特定空间排列和局部化学环境的催化基团，而不只是夹住底物的卡槽。这里独立设定E*仍能形成E*·S，却缺少同样有效的化学催化安排。这解释模型为何周转慢；前面的粗略结合读数并没有测出这项安排。",
-        "林知在能量图上对齐两条路径的起终点：S为0，P为−8。纵轴是相对自由能（无量纲示意），横轴是反应进程，不是时间。她从起点指向峰顶：未催化门槛48−0=48，催化门槛18−0=18；跨越门槛后都到−8。图中变的是门槛，不是始末差；这些示意数也不能给出速率倍率或平衡比例。",
-        "评估结束时，她把建议改成“先比较结合占比与有效酶比例，再查转化和释放”。本轮也没测试增加底物，不能替那项比较下结论。屏幕停在E+S⇌ES→E+P与E*·S示意旁；循环末的E再次空出位置，备注写着“理想循环中再生，真实酶仍可能失活”。"
+        "放映厅还没开门，小鱼已经喝了一口可可。“今天多放了糖？”许苒尝了尝，确实甜一点。可这锅里只有牛奶和纯可可粉，糖勺还干干净净地搁在小碟上。",
+        "她把奶盒从纸堆里捡出来。正面写着“无乳糖”。叔叔拿来昨晚用过的那个空盒。两盒都是原味，许苒翻到背面，新盒上还写着“未添加糖”。",
+        "“那我尝到的是什么？”她问。叔叔指着配料旁那行小字，说这盒奶用乳糖酶处理过。乳糖本来就在奶里。加工时，乳糖酶让乳糖更快地分解成葡萄糖和半乳糖。拆出来的葡萄糖和半乳糖，尝起来比原先的乳糖甜。",
+        "小鱼从桌边拿起两张连着的电影票，沿齿孔撕开，手又伸向下一对。“就像叔叔能在检票口一直撕？”叔叔点了点头。“乳糖酶帮一颗乳糖拆开，两颗小糖离开，它就能接下一颗。”",
+        "门外有人来问可可好了吗。许苒舀了半杯，让小鱼再尝一次。她这回连看都没看糖罐，说：“就这样。”许苒把那摞杯子拉到锅边，先盛了两杯出去。"
       ],
-      "overallZh": "酶催化通过活性位点的空间与化学环境稳定较低活化自由能的反应路径，使反应更快进行。底物被转化、产物释放后，酶可再次进入循环；这不表示酶永不失活。催化改变速率，不改变同一总体反应的始末自由能差或平衡位置。",
+      "overallZh": "可可比昨天甜了一点，糖勺却还干干净净。许苒翻过奶盒，发现发生变化的是牛奶原有的糖。",
       "conceptNameZh": "酶催化",
       "explanationParagraphsZh": [
-        "同条件下两者可结合但产物不同，只说明“能结合”不等于周转相同；结合占比、有效酶比例、转化及释放仍待检查。E*化学催化安排较差是独立模型设定，不是读数定位的结果。",
-        "10E完成3轮意味着30S→30P且E可再用。能量图横轴是反应进程，门槛是峰顶减起点48→18，始末差仍−8；示意数不给真实速率倍率或平衡常数。"
+        "酶催化提供能量门槛更低的反应路径，使反应更快。乳糖酶和乳糖短暂结合，帮助乳糖与水反应，形成葡萄糖和半乳糖。产物离开后，仍然有效的乳糖酶可以再参加下一轮。两种产物合在一起，比原来的乳糖尝着更甜。牛奶可以因此变甜，即使配方没有另加糖。"
       ],
       "moduleZh": {
-        "intro": "先分清读数能说明什么，再用独立模型追踪结合、转化、释放和酶再用。",
-        "diagramTitle": "E和E*都能结合，差别为什么出现在周转",
+        "intro": "乳糖酶帮乳糖更快分解，反应后还能接着处理下一颗。",
+        "diagramTitle": "从一颗乳糖到两种糖",
         "diagramSteps": [
-          "保持E与E*组底物、温度、pH和酶量一致",
-          "观察两者可结合，保留结合占比等未测问题",
-          "用10E三轮模型追踪30S→30P与酶再生",
-          "独立设定活性位点化学安排，示意它怎样影响周转",
-          "对齐路径起终点，比较起点到峰顶的活化门槛"
+          "先看用的是什么奶",
+          "乳糖在酶上短暂停留",
+          "分解更快",
+          "产物离开",
+          "接着处理下一颗"
         ],
         "diagramStepNotes": [
-          "无酶空白不含酶，仅其他条件保持一致；E与E*两组酶量相同。",
-          "粗略读数显示两者可形成结合状态，未比较结合强度、占比或有效酶比例。",
-          "10个E各完成3轮，共把30个S转成30个P，10个E在循环末仍可再用。",
-          "化学催化安排是独立教学设定，不能由前面的结合读数定位。",
-          "横轴反应进程而非时间，纵轴无量纲相对自由能。S=0、P=−8；门槛48−0和18−0，不由此计算速率倍率或平衡常数。"
+          "牛奶原来就有乳糖。故事里的奶盒标明经过乳糖酶处理。",
+          "酶的活性部位暂时接住乳糖。",
+          "乳糖与水反应的能量门槛降低，更快形成两种小糖。",
+          "葡萄糖和半乳糖从酶上离开，舌头尝到的甜味也可能变了。",
+          "只要乳糖酶仍有效、还有乳糖，一颗酶可以反复参加反应。"
         ],
         "mapping": [
-          "E/E*/空白三组曲线 → 条件可比下的产物与底物变化。",
-          "E·S和E*·S → 可结合不保证相同周转，也不定位差异所在步骤。",
-          "10E、30S、30P循环 → 催化剂再生与底物转化角色不同。",
-          "相对自由能两路径 → 降低活化门槛而不改始末自由能差。"
+          "连在一起的戏票 → 一颗乳糖分解后产生两种糖。",
+          "可以继续撕票的手 → 仍有效的酶可以参加下一轮反应。"
         ],
-        "boundary": "这是虚构评估和原创教学模型，不是特定酶的kcat、分子计数或真实自由能值。酶在催化循环中可再生，但真实酶仍可能失活；不同酶的催化机制也不必相同。本轮没有测试增加底物，因此不能据此判断额外底物的效果。粗略结合与产物读数不能区分结合占比、有效酶比例、化学转化或释放的差异。",
-        "reflection": "两条能量路径起终点相同而峰顶不同，你能判断哪些变化？为什么这仍不能替E/E*定位产物差异所在的步骤？"
+        "boundary": "撕票只帮助想象反复做同一件事。乳糖分解需要水，是化学反应。酶改变反应速度，平衡位置仍由反应本身和条件决定。判断不同奶盒有无加糖，要看各自的配料或标示，不能单靠甜味。",
+        "reflection": "同一份奶，有人说“尝着更甜，所以一定加了糖”。你会怎样用包装信息和乳糖分解后的两种产物来核对？"
       },
       "referencesZh": [
         {
@@ -873,47 +845,43 @@
           "use": "支持活性位点并非被动容器，催化基团的空间安排与局部化学环境参与反应；某些失去催化能力的突变体仍能结合底物，不能把结合等同催化。"
         }
       ],
-      "title": "It Can Bind the Substrate—So Why Does It Still Produce Almost No Product?",
-      "summary": "Under matched conditions and equal enzyme amounts, both E and E* can bind substrate, yet their product amounts differ. The technician first checks what these readouts establish, then uses a separate teaching model to trace the catalytic cycle, active site, and free-energy barrier without treating detectable binding as a diagnosis of the mechanism.",
+      "title": "The Spoon Was Still Clean",
+      "summary": "The cocoa tastes sweeter than yesterday, but the sugar spoon is still clean. Eve turns over the carton and finds a clue in the sugar that was already in the milk.",
       "storyParagraphs": [
-        "A small bioprocess team is evaluating a fictional single-substrate reaction. Technician Lin Zhi has an active enzyme E and a variant E*. The two enzyme groups use the same substrate concentration, temperature, pH, and enzyme amount. A no-enzyme blank is also included, keeping only the substrate and environmental conditions the same. The immediate question is: if E* can still bind the substrate, why does it produce so little product?",
-        "Over the same time window, product increases and substrate falls clearly in the E group; both changes are smaller with E*, and the blank changes least. A separate teaching readout shows detectable binding by both versions, but does not compare bound fractions or active-enzyme fractions. After checking equal dosing, Lin Zhi crosses out “the catalytic step has been identified.” Binding strength, active fraction, subsequent conversion, and product release still need to be examined separately.",
-        "She opens an original cycle model. The model contains 10 active E molecules and ample S. Each E completes three one-to-one S→P cycles: E first forms E·S with S, then catalyzes conversion, releases P, and returns to a state that can enter another cycle. After three rounds, 30 S have been converted into 30 P, while the same 10 E remain available for reuse at the end of the modeled cycle. The 10 E have not somehow turned into 30 P.",
-        "She opens a separate teaching-model panel showing the active site as catalytic groups with a specific spatial arrangement and local chemical environment, rather than simply a slot holding substrate. Here, E* is independently defined as forming E*·S while lacking an equally effective chemical catalytic arrangement. That explains its slow turnover in the model; the preceding coarse binding readout did not measure that arrangement.",
-        "Lin Zhi aligns the start and end points of both energy pathways: S at 0 and P at −8. The vertical axis is relative free energy in a dimensionless schematic; the horizontal axis is reaction progress, not time. She points from the start to each peak: the uncatalyzed barrier is 48−0=48 and the catalyzed barrier 18−0=18. Both paths end at −8 after crossing their barriers. The barrier changes, not the overall difference; these schematic numbers provide neither a rate multiplier nor an equilibrium ratio.",
-        "At the end of the review, she changes the recommendation to “compare bound and active-enzyme fractions first, then examine conversion and release.” Added substrate was not tested either, so this round cannot settle that comparison. The screen remains on E+S⇌ES→E+P beside E*·S. At the cycle’s end, E is free again, with a note: “regenerated in the ideal cycle; real enzymes can still lose activity.”"
+        "The cinema doors weren’t open yet, but Nell had already taken a sip of cocoa. “Did you put more sugar in today?” Eve tried it. It did taste a little sweeter. She’d put only milk and unsweetened cocoa in the pot, and the sugar spoon was still clean in its saucer.",
+        "She pulled the milk carton out of the recycling. The front said lactose-free. Her uncle brought out the empty carton from the night before. Both were plain. On the back of the new one, Eve found the words “no added sugar.”",
+        "“Then what am I tasting?” she asked. Her uncle pointed to the small print beside the ingredients. This milk had been treated with lactase. Before treatment, the milk contained a sugar called lactose. During processing, lactase sped up the breakdown of lactose into glucose and galactose. Together those smaller sugars tasted sweeter than the lactose they came from.",
+        "Nell picked up two cinema tickets still joined at the edge, tore them apart and reached for the next pair. “Like you can keep tearing tickets at the door?” Her uncle nodded. “Lactase helps split one lactose molecule. The two sugars leave and it’s free to take another.”",
+        "Someone outside asked if the cocoa was ready. Eve poured half a cup and let Nell taste it again. This time Nell didn’t even look at the sugar jar. “It’s good like this.” Eve pulled the stack of cups over to the pot and filled the first two."
       ],
-      "overall": "Enzyme catalysis uses the spatial and chemical environment of the active site to support a reaction pathway with a lower activation free-energy barrier, allowing the reaction to proceed faster. After substrate conversion and product release, the enzyme can enter another cycle; this does not mean that enzymes never lose activity. Catalysis changes rate, not the overall free-energy difference or equilibrium position of the same net reaction.",
+      "overall": "The cocoa tastes sweeter than yesterday, but the sugar spoon is still clean. Eve turns over the carton and finds a clue in the sugar that was already in the milk.",
       "conceptName": "Enzyme catalysis",
       "explanationParagraphs": [
-        "Detectable binding with different product amounts under matched conditions shows that binding does not guarantee equal turnover. Bound fraction, active-enzyme fraction, conversion, and release still need checking. E* having a less effective chemical catalytic arrangement is a separate model assumption, not a mechanism localized by the readout.",
-        "Three cycles with 10 E mean 30S→30P and reusable E. The energy diagram’s horizontal axis is reaction progress; the barrier is peak minus start, changing from 48 to 18 while the overall difference remains −8. Its schematic numbers provide no real rate multiplier or equilibrium constant."
+        "An enzyme provides a reaction pathway with a lower energy barrier, making the reaction faster. Lactase briefly binds lactose and helps it react with water to form glucose and galactose. After the products leave, the active enzyme can take part in another round. Together, the two products taste sweeter than the lactose they came from, so milk can taste sweeter without added sugar."
       ],
       "module": {
-        "intro": "First separate what the readouts establish, then use an independent model to trace binding, conversion, release, and enzyme reuse.",
-        "diagramTitle": "E and E* Both Bind—So Why Does Turnover Differ?",
+        "intro": "Lactase speeds up the breakdown of lactose and can take another molecule after releasing the products.",
+        "diagramTitle": "From lactose to two smaller sugars",
         "diagramSteps": [
-          "Keep substrate, temperature, pH, and enzyme amount identical for the E and E* groups",
-          "Observe detectable binding while leaving bound fraction and other unmeasured questions open",
-          "Use the three-round 10E model to track 30S→30P and enzyme regeneration",
-          "Independently define the active-site chemical arrangement and illustrate its effect on turnover",
-          "Align pathway endpoints and compare the activation barriers from start to peak"
+          "Check the milk carton",
+          "Lactose binds briefly",
+          "The reaction runs faster",
+          "The products leave",
+          "Another molecule can bind"
         ],
         "diagramStepNotes": [
-          "The no-enzyme blank contains no enzyme; only the other conditions are matched. The E and E* groups contain equal enzyme amounts.",
-          "The coarse readout shows that both can form bound states; it does not compare binding strength, bound fraction, or active-enzyme fraction.",
-          "Ten E each complete three rounds, converting 30 S into 30 P; the 10 E remain reusable at the end of the modeled cycle.",
-          "The chemical catalytic arrangement is a separate teaching assumption, not something localized by the preceding binding readout.",
-          "The horizontal axis is reaction progress, not time; the vertical axis is dimensionless relative free energy. S=0 and P=−8, with barriers 48−0 and 18−0; no rate multiplier or equilibrium constant is calculated from these."
+          "Milk contains lactose to start with. The carton in the story says it was treated with lactase.",
+          "Lactose binds at the enzyme’s active site.",
+          "The enzyme lowers the barrier to lactose reacting with water, so the two smaller sugars form faster.",
+          "Glucose and galactose leave the enzyme. The resulting milk may taste sweeter.",
+          "The enzyme can work again while it remains active and lactose is available."
         ],
         "mapping": [
-          "E/E*/blank curves → differences in product formation and substrate consumption under comparable conditions.",
-          "E·S and E*·S → detectable binding neither guarantees equal turnover nor identifies the differing step.",
-          "10E, 30S, 30P cycle → different roles of catalyst regeneration and substrate conversion.",
-          "Two relative-free-energy pathways → lower activation barrier without changing the overall start-to-end free-energy difference."
+          "A joined pair of tickets → One lactose molecule yields two different sugars.",
+          "Hands ready for the next pair → An active enzyme can take part in another cycle."
         ],
-        "boundary": "This is a fictional assessment and an original teaching model, not real kcat data, molecular counts, or free-energy values for a particular enzyme. Enzymes can be regenerated in catalytic cycles but real enzymes can still lose activity, and different enzymes need not use the same catalytic mechanism. This round does not test added substrate, so it cannot determine the effect of supplying more substrate. Coarse binding and product readouts do not distinguish differences in bound fraction, active-enzyme fraction, chemical conversion, or release.",
-        "reflection": "If two energy pathways have the same endpoints but different peaks, what changes can you identify? Why does that still not locate the step responsible for the product difference between E and E*?"
+        "boundary": "Ticket tearing illustrates repeated action. Lactose reacts with water, and enzymes change how fast a reaction approaches equilibrium. Sweetness alone cannot tell you whether another carton contains added sugar.",
+        "reflection": "Someone says a sweeter milk must contain added sugar. How could the label and the two products of lactose breakdown help you check the claim?"
       },
       "references": [
         {
@@ -952,47 +920,43 @@
       "fieldTitle": "Biochemistry",
       "fieldTitleZh": "生物化学",
       "mode": "mechanism-explainer",
-      "titleZh": "12号和47号为什么会一起碰到配体",
-      "summaryZh": "两个原创蛋白模型长度、数量和整体轮廓近似，却不能据此标成“功能相同”。编辑沿链图追踪12号和47号到三维口袋，并把它们与同一个指定配体的两个互补化学位置对上。",
+      "titleZh": "一道尖，一圈水",
+      "summaryZh": "同一盒蛋白打出来的两盆泡沫，一盆还立着小尖，另一盆已经是一圈水。",
       "storyParagraphsZh": [
-        "科学可视化编辑周遥第二天要交一个蛋白质结构展项。原创模型A和B长度相同、蛋白量设定相同，整体轮廓也很接近，草稿却写着“因此功能相同”。她决定先不下结论，而是沿模型中的12号、47号和指定配体L逐一追踪局部接触。",
-        "链图里，12号与47号相隔35个编号，中间有34个位置，一级序列上并不相邻。切到三维视图后，三级结构把两处带到同一结合口袋。教学配体L在该口袋中有两个相邻互补位置：一个带负电、一个带正电。",
-        "周遥点亮两条接触线：模型A的12号正电侧链靠近L的负电位置，47号负电侧链靠近L的正电位置。链上相隔很远的两处，折叠后竟同时面对一个配体。她把标注写成“口袋中的两处接触”，没有把两残基说成整个口袋，也没有画成12与47彼此相连。",
-        "她切到模型B，保持蛋白量、配体浓度、pH和大致轮廓，只把47号设为中性。L的正电位置不再面对模型A中的负电侧链，12号那处互补接触则保留。程序据此示意较低的L结合读数，变化沿着那一处接触可追踪。周遥把读数标为“模型响应”，让观众把局部接触变化与真实结构测定分开。",
-        "周遥按下“层级”按钮，先显示氨基酸顺序，再放大主链的局部螺旋与折叠片层：这是一级和二级。她缩回整条单链，显示三级的整体空间安排；只有出现多链组装，界面才标四级。环境说明也留下来：同一序列在不同环境下，结构与相互作用可能变化；有些区域本来动态或无固定折叠。",
-        "发布前，她删掉“相同外形=相同功能”。最终页面让观众从链图点击12和47，再切到L所在的三维口袋；A/B按钮只改变47号的教学侧链性质。最后画面停在同一配体口袋，读者能看到变化发生在局部接触条件，而不是被迫接受“整个蛋白变形”的结论。"
+        "唐雪把勺子伸进盆里，舀到的蛋白像一团湿纸屑。盆边还围着一圈水。刚才她和姐姐范珂把同一盒蛋白分在两只盆里，都打出了光滑的小尖。她看了眼姐姐那盆，觉得小尖还能打得再挺一点，想再多打几下，好在柠檬派上挤出一圈有棱的花。",
+        "范珂从厨房那头过来，用勺背在唐雪的盆里抹了一下。白块散开，底下露出水。她拿起自己那盆的勺子给唐雪看。勺尖上的白泡沫还站着，细细的一撮。",
+        "“明明是一盒倒出来的。”唐雪说。范珂把盆转了一点，让她看空气泡留下的小孔。“原来蛋白里的许多蛋白质是折起来的。我们一边往里打空气，它们一边舒展开些，贴在气泡外面。打到刚才就够了。再往下打，它们会抱成团，原来留在泡沫里的水也就漏出来了。”",
+        "两只派皮都烤好了，馅也填了。唐雪看了一眼墙上的钟，没去开新的蛋白。范珂那盆刚好够铺两只派，可挤不了原先想的两圈花。她从纸盒里抽出两把干净的勺子，问姐姐：“要不你左边，我右边？”",
+        "派上桌时，她们没挤那两圈花，只用勺子各抹出一道浅痕。表弟伸手想给自己切一块，停下来问她们：“从哪边切才不把这条弄断？”唐雪把刀递过去，让他就从中间切。"
       ],
-      "overallZh": "蛋白质功能与氨基酸序列、侧链性质、空间结构和环境共同相关。序列远隔的位置可在折叠后形成同一功能表面，并与配体或伙伴形成特定局部接触；粗略外形、蛋白数量或单个功能读数都不足以独立决定结构与功能关系。",
+      "overallZh": "同一盒蛋白打出来的两盆泡沫，一盆还立着小尖，另一盆已经是一圈水。",
       "conceptNameZh": "蛋白质结构与功能",
       "explanationParagraphsZh": [
-        "A的12号正电侧链面对L的负电位置，47号负电侧链面对L的正电位置。B只把47号设为中性，减去模型中的一处带电互补贡献；12号接触和其他条件保留。",
-        "较低结合读数是程序按设定给出的响应，用来追踪局部接触对这项任务的影响；两残基并不组成整个口袋，模型也不证明真实蛋白已变形或丧失全部功能。"
+        "蛋白质的形状会影响它与周围物质怎样接触，从而影响它能做什么。打进空气时，蛋白中的一些蛋白质部分展开，聚在气泡表面，帮助气泡留在泡沫里。打得过久，蛋白质会过度聚集，泡沫容易变粗，液体也会析出来。这里改变的是蛋白质的折叠与聚集状态，氨基酸的排列顺序可以保持原样。"
       ],
       "moduleZh": {
-        "intro": "从序列编号追到三维口袋，再把具体侧链性质与指定配体的局部接触条件连接起来。",
-        "diagramTitle": "12号和47号怎样在同一口袋中接触配体L",
+        "intro": "打蛋时，蛋白质的结构和它们彼此的排列会变，泡沫也会随之变化。",
+        "diagramTitle": "同样的蛋白，气泡留得住吗",
         "diagramSteps": [
-          "在一级序列定位12号与47号",
-          "观察三级结构把远隔位置带进同一口袋",
-          "把A中两侧链分别对应到配体L的互补位置",
-          "保持环境和蛋白量一致只改变B的47号侧链性质",
-          "用图层区分局部主链结构、整条单链与多链组装"
+          "空气被打进蛋白",
+          "部分蛋白质舒展开",
+          "泡沫结构能托住空气",
+          "继续打，蛋白质聚成块",
+          "可用的泡沫决定怎么上桌"
         ],
         "diagramStepNotes": [
-          "12与47相隔35个编号，中间有34个位置。",
-          "折叠后两处进入同一L结合口袋。",
-          "A中12正电靠近L负电位置，47负电靠近L正电位置。",
-          "B把47设为中性，减去该处带电互补贡献；12号接触、配体浓度、pH和蛋白量保留。",
-          "二级如局部螺旋和折叠片层；三级看整条单链，四级只谈多链组装。局部结合读数不证明整链解折叠。"
+          "刚开始能看到大气泡，液体也开始起沫。",
+          "搅打使部分蛋白质改变形状。",
+          "蛋白质在气泡表面排开，舀起来能立住小尖。",
+          "白块与液体分开，起初光滑的泡沫失去状态。",
+          "姐姐那盆还够把馅盖住，两人改用勺背铺开。"
         ],
         "mapping": [
-          "链图编号与层级按钮 → 序列位置、局部主链形状和整链空间安排可分别观察。",
-          "L结合口袋三维视图 → 序列位置形成的局部功能表面。",
-          "L的正/负位置与两条接触线 → 同一口袋内的两处局部互补贡献。",
-          "A/B切换及模型响应 → 隔离47号局部教学变化，不作为真实测量。"
+          "能立住的白尖 → 还留得住气泡的蛋白泡沫。",
+          "粗白块和一圈液体 → 过度聚集之后的泡沫状态变了。"
         ],
-        "boundary": "这是原创简化结构模型，不是真实残基编号、结构测定或结合实验。蛋白结构受环境与动态性影响，并非一蛋白一固定刚性形状；单个侧链变化不必改变功能，也不必导致整链失折叠。常见变性也不等于必然切断一级肽链。两残基只是选出的局部接触，不是整个口袋；较低读数由教学程序设定。",
-        "reflection": "如果模型只改变一个口袋侧链，而整体轮廓几乎不变，你还需要哪些结构和功能证据，才能把“局部接触可能改变”推进到真实蛋白的因果结论？"
+        "boundary": "泡沫只是蛋白质用途的一个例子。蛋白质之间的差别、空气和配方都会影响表现，不能只凭外观确认某一个蛋白质的细部结构。",
+        "reflection": "透明蛋清受热后变白，并能成块。假定其中蛋白质的氨基酸顺序没有改变，还能用什么变化解释眼前的差别？"
       },
       "referencesZh": [
         {
@@ -1008,47 +972,43 @@
           "use": "支持结构层级、功能接触面及多链组装；明确指出某些蛋白区域本来无固定折叠，因此不能把所有功能蛋白画成僵硬单一形状。"
         }
       ],
-      "title": "Why Do Positions 12 and 47 Both Contact the Ligand?",
-      "summary": "Two original protein models have similar lengths, quantities, and overall outlines, but that is not enough to label their functions as identical. The editor traces positions 12 and 47 from the sequence into a three-dimensional pocket and aligns them with two complementary chemical positions on the same specified ligand.",
+      "title": "A Peak and a Ring of Water",
+      "summary": "Two bowls started with the same carton of egg whites. One still holds a peak. The other has a ring of liquid around the edge.",
       "storyParagraphs": [
-        "Science-visualization editor Zhou Yao has to deliver a protein-structure exhibit the next day. Original models A and B have the same length, the same modeled protein amount, and very similar overall outlines, yet the draft text says, “therefore their functions are the same.” She postpones that conclusion and instead traces positions 12 and 47, together with the specified ligand L, one step at a time.",
-        "In the sequence view, positions 12 and 47 differ by 35 in numbering, with 34 positions between them, so they are far apart in the primary sequence. Switching to the three-dimensional view shows that the tertiary structure brings both positions into the same binding pocket. The teaching ligand L has two neighboring complementary sites in that pocket: one negatively charged and one positively charged.",
-        "Zhou Yao highlights two contact lines: model A’s positive side chain at position 12 lies near L’s negative site, and the negative side chain at position 47 lies near L’s positive site. Two distant positions in the chain now face the same ligand after folding. She labels them “two contacts within the pocket,” without presenting them as the entire pocket or drawing a contact between 12 and 47 themselves.",
-        "She switches to model B, keeping protein amount, ligand concentration, pH, and approximate outline unchanged while making only position 47 neutral. L’s positive site no longer faces the negative side chain shown in A, while the complementary contact at position 12 remains. The program illustrates a lower L-binding readout from that setting, allowing the change to be traced through one contact. Zhou Yao labels it “model response” so viewers can distinguish the local teaching change from a real structural measurement.",
-        "Zhou Yao presses the “levels” button, first showing amino-acid order, then zooming into local backbone helices and folded sheets: primary and secondary structure. Zooming back out shows the whole single chain’s spatial organization, its tertiary structure; the interface labels quaternary structure only for multichain assembly. She keeps the environmental note too: the same sequence can have different structures and interactions in different environments, and some regions are naturally dynamic or lack a fixed fold.",
-        "Before publication, she deletes “same shape = same function.” The final page lets viewers click positions 12 and 47 in the sequence and then switch to the three-dimensional pocket containing L. The A/B control changes only the teaching side-chain property at position 47. The last view remains on the same ligand pocket, making the local contact change visible without forcing the conclusion that the entire protein has changed shape."
+        "Daisy dipped her spoon in and came up with something like a wad of wet paper. A ring of liquid had gathered at the edge of the bowl. A moment earlier she and her sister Fran had split one carton of egg whites between two bowls and whipped both to smooth peaks. Daisy had looked over at Fran’s bowl and thought the little peaks could stand a bit taller. She’d kept beating her own so she could pipe sharper petals around the lemon pies.",
+        "Fran came over and dragged the back of a spoon through Daisy’s bowl. The white clumps parted and a little liquid showed through. Then she lifted a spoon from her own bowl. A fine point of white foam was still sitting on its tip.",
+        "“But it all came out of one carton,” Daisy said. Fran turned the bowl so Daisy could see the little holes the air bubbles had left. “A lot of the proteins in the whites start out folded up. When we whip air in, those proteins open up a bit and gather around the bubbles. We'd done enough. Keep beating and they bunch up, so the liquid that was trapped in the foam starts to drain out.”",
+        "Both pie shells were baked and filled. Daisy checked the clock and left the new carton closed. Fran’s foam would cover two pies, though there wasn’t enough to pipe a border round each one. Daisy pulled two clean spoons from the box. “Want to take the left one? I’ll do the right.”",
+        "By the time the pies reached the table, instead of flowers the pies had two shallow arcs from the spoons. Their cousin reached to cut himself a slice, then stopped. “Which side can I cut without spoiling that line?” Daisy handed him the knife. “Right through the middle.”"
       ],
-      "overall": "Protein function depends on amino-acid sequence, side-chain properties, spatial structure, and environment. Positions far apart in sequence can come together after folding to form one functional surface and make specific local contacts with a ligand or partner. Rough overall shape, protein amount, or a single functional readout is not sufficient by itself to establish a structure–function relationship.",
+      "overall": "Two bowls started with the same carton of egg whites. One still holds a peak. The other has a ring of liquid around the edge.",
       "conceptName": "Protein structure and function",
       "explanationParagraphs": [
-        "In A, the positive side chain at 12 faces L’s negative site and the negative side chain at 47 faces L’s positive site. Making only 47 neutral in B removes one modeled complementary electrostatic contribution; the contact at 12 and other conditions remain.",
-        "The lower binding readout is the program’s response to its assumptions, used to trace a local contact’s effect on this task. The two residues do not constitute the entire pocket, and the model does not prove real deformation or loss of all function."
+        "A protein’s shape affects how it interacts with its surroundings and what it can do. Whipping introduces air. Some egg-white proteins partly unfold and gather at bubble surfaces, helping the foam hold those bubbles. When beating goes too far, the proteins can clump excessively and liquid can seep out. The protein folding and interactions change while the amino acid sequence can stay the same."
       ],
       "module": {
-        "intro": "Trace sequence positions into a three-dimensional pocket, then connect specific side-chain properties to the local contact conditions for a defined ligand.",
-        "diagramTitle": "How Positions 12 and 47 Contact Ligand L Within the Same Pocket",
+        "intro": "Whipping changes the shapes and interactions of proteins, which changes how well the foam holds together.",
+        "diagramTitle": "Same egg whites, different foam",
         "diagramSteps": [
-          "Locate positions 12 and 47 in the primary sequence",
-          "Observe how tertiary structure brings the distant positions into the same pocket",
-          "Map the two side chains in model A to complementary sites on ligand L",
-          "Keep environment and protein amount fixed while changing only position 47 in model B",
-          "Use layers to distinguish local backbone structure, the whole single chain, and multichain assembly"
+          "Air enters the whites",
+          "Some proteins partly unfold",
+          "The foam holds air",
+          "More beating can cause clumping",
+          "The remaining foam changes the plan"
         ],
         "diagramStepNotes": [
-          "Positions 12 and 47 differ by 35 in numbering, with 34 positions between them.",
-          "After folding, both positions enter the same L-binding pocket.",
-          "In A, positive position 12 lies near a negative site on L, while negative position 47 lies near a positive site on L.",
-          "B makes 47 neutral, removing its modeled electrostatic contribution; the contact at 12, ligand concentration, pH, and protein amount remain.",
-          "Secondary structure includes local helices and folded sheets; tertiary structure concerns the whole single chain, and quaternary structure concerns multichain assembly. A local binding readout does not prove global unfolding."
+          "Large bubbles appear and the liquid starts to foam.",
+          "Whipping changes the shapes of some proteins in the whites.",
+          "Proteins gather around the bubbles. A spoonful can keep its peak.",
+          "The smooth foam grows grainy and starts to let liquid seep out.",
+          "Fran’s foam covers the pies. The sisters spread it with spoons."
         ],
         "mapping": [
-          "Sequence numbering and level controls → separate views of sequence positions, local backbone forms, and whole-chain organization.",
-          "Three-dimensional L-binding pocket → a local functional surface created by folding.",
-          "L’s positive/negative sites and two contact lines → two local complementary contributions within one pocket.",
-          "A/B switching and model response → isolation of the local teaching change at 47, not a real measurement."
+          "A peak that stands → A protein foam still able to hold its bubbles.",
+          "Clumps and a ring of liquid → The foam has changed after excessive aggregation."
         ],
-        "boundary": "This is an original simplified structural model, not a real residue numbering scheme, structural measurement, or binding experiment. Protein structure depends on environment and dynamics and is not one rigid fixed shape per protein. A single side-chain change need not alter function or cause global unfolding, and common denaturation does not necessarily mean cleavage of the primary peptide chain. The two residues are selected local contacts, not the entire pocket; the lower readout is assigned by the teaching program.",
-        "reflection": "If a model changes only one side chain in a binding pocket while the overall outline looks almost unchanged, what additional structural and functional evidence would be needed to move from “the local contact may change” to a causal conclusion about a real protein?"
+        "boundary": "Foam is one example of a protein function. The proteins involved, the amount of air and the recipe all affect the result. Appearance cannot identify the detailed structure of an individual protein.",
+        "reflection": "Clear egg white turns white and sets when heated. If the amino acid sequence has stayed the same, what sort of change could still explain what you see?"
       },
       "references": [
         {
@@ -1087,47 +1047,43 @@
       "fieldTitle": "Biochemistry",
       "fieldTitleZh": "生物化学",
       "mode": "mechanism-explainer",
-      "titleZh": "同一批酶，为什么P多时反而慢",
-      "summaryZh": "虚构小试的排查演练中，P积累伴随入口E1变慢。周宁在模型里保持其他条件，只改变P水平，追踪同一批酶设定下的部分恢复，再把可逆影响、调节位点假设和库存变化分开，列出下一轮待验证比较。",
+      "titleZh": "谁让第一只轮子慢下来",
+      "summaryZh": "出票机的送纸轮越来越慢，电池还没换，程棠拿掉几张成品票，轮子却又转起来了。",
       "storyParagraphsZh": [
-        "生物工艺团队正在演练一份虚构小试的排查方案。屏幕上的A→B→C→P记录显示，P增多时入口E1步骤变慢。有人在方案里写下“连续运行使酶失活，补加新酶”。技术员周宁先翻开条件栏：A仍充足，pH、温度、E1总量和检测设置未变，单凭变慢还不能选定原因。",
-        "周宁把代表同一批E1的两个模型样本并排打开，用相同时长内A→B的转化量比较入口活性。A、E1量、pH、温度、体积和检测条件固定，只把P参数设为高或低，高P面板的转化较少。她锁住体积栏：只改P参数的演练，不是稀释样本，也不是实测选择性移除P。",
-        "她把高P参数降回原低P水平，其他设定保留，活性也回到原低P读数。低P仍非零，模型还保留部分抑制，故活性仍低于模型另列的无P参考。这是相对无P参考的部分恢复，不能用来断言剩余损伤。周宁把真实样本能否恢复、是否伴随失活列为待检验项。",
-        "团队再查看教学机制图。A进入E1活性位点，P则被设定为结合另一个调节位点；这种结合使E1构象分布偏向较低催化活性的状态，从而降低A→B通量。P下降时占据调节位点的程度可降低，抑制随之减弱。这个位点和构象变化属于模型机制设定，不是前面活性比较直接测出来的。",
-        "周宁再切到库存页。两个等时长区间用同一种示意数量单位：期初20，生成6、使用2，期末20+6−2=24；下一段从24开始，生成2、使用5，得24+2−5=21。生成与使用量是独立输入，并非从P库存算出的E1活性。入口降速不让已有P瞬间消失，还要追踪使用或移除。",
-        "讨论结束时，团队把“直接补新酶”改成“先验证高P／低P匹配比较”。周宁保存固定条件清单，供下一轮设计检验；机制图上的P→调节位点箭头仍标为教学假设。最后一栏留着两项待查：真实活性是否恢复，位点是否有独立证据，模型没有替它们打勾。"
+        "小禾刚拿来备用电池，程棠就朝她伸手：“先等一下。”游园会的出票机又慢了。四个孩子排在桌前，程棠按着开关，第一只送纸轮还是隔一会儿才动一下。",
+        "她们做的是一台木头模型。白纸进机，先盖一颗蓝星，再裁下来，落到另一头的托盘里。小禾搬机器过来前，试出了十几张票，走得太急，全留在盘里。她伸手取了几张，发给队首的孩子。送纸轮比刚才连着多转了几下。",
+        "程棠没碰开关，也没动纸盒，只把最后几张蓝票从托盘提出来。这回白纸送得顺了。她抓起一叠试印过的蓝票，再放回托盘。盘子往下一沉，底下一根细杆翘起来，推着小挡片贴上第一只轮子。轮子还能动，只是慢了。",
+        "“你爸昨天装的这个？”小禾问。程棠点头。她爸加这根杆，就是想让盘里还有一堆票的时候，机器慢点吐新票。票被领走，盘子变轻，挡片就往回退，白纸又进得快一些。盘里已经印好的票不会因为轮子停顿就少掉一张，还得有人来领。",
+        "排在最前面的孩子问能不能替妹妹多领一张。小禾把手里的电池搁回桌角，又从托盘里抽了一张。印蓝星的纸还有点卷，孩子用两个大拇指把它按平了。"
       ],
-      "overallZh": "反馈抑制是代谢终产物通过调节较早关键酶的活性，降低进一步合成通量的机制。终产物下降后抑制可以减弱。它不同于底物耗尽、酶不可逆损坏，也不能仅凭活性变化就证明具体调节位点或构象机制。",
+      "overallZh": "出票机的送纸轮越来越慢，电池还没换，程棠拿掉几张成品票，轮子却又转起来了。",
       "conceptNameZh": "反馈抑制",
       "explanationParagraphsZh": [
-        "模型以相同时长A→B转化量比较E1活性，只改P并保留其他条件。低P仍非零：读数恢复到原低P水平，却低于无P参考，表示模型尚有抑制，不证明剩余损伤。",
-        "位点和构象是模型假设，真实恢复仍需匹配检验。等时库存20→24→21用独立给定的生成、使用量，不由库存反推出E1活性。"
+        "反馈抑制是末端产物对上游步骤的抑制。细胞中，一条代谢途径的末端产物积累时，可能结合并抑制上游某个酶，减少继续生成产物的速度。产物被使用、浓度下降后，抑制可能解除或减弱。出票机用托盘的重量和送纸轮演示这层因果关系，细胞里的调节靠分子间的相互作用。"
       ],
       "moduleZh": {
-        "intro": "在明确的排查演练模型中固定其他条件，只改P，再区分模型响应与实际检验。",
-        "diagramTitle": "高P时E1变慢，低P后部分恢复意味着什么",
+        "intro": "成品已经够多时，它能让开始那一步放慢。这就是反馈抑制的一种思路。",
+        "diagramTitle": "出口怎么影响入口",
         "diagramSteps": [
-          "固定模型中的A、E1量、pH、温度、体积和检测条件",
-          "只改变P，用相同时长A→B转化量比较入口活性",
-          "降低模型P参数，观察同批E1设定下的部分恢复",
-          "用P结合调节位点改变E1活性的模型解释方向",
-          "把P库存变化与E1活性变化分开"
+          "纸进入出票机",
+          "成品留在托盘",
+          "上游步骤变慢",
+          "成品被领走",
+          "抑制减弱"
         ],
         "diagramStepNotes": [
-          "入口变慢时A仍充足，E1总量及检测条件未变。",
-          "固定体积等条件；相同时长的转化量用于比较模型活性，不通过稀释改P。",
-          "恢复到原低P读数；低P非零，模型抑制尚未全解除，读数仍低于无P参考。真实恢复及伴随失活待实测。",
-          "调节位点/构象变化是教学机制设定，不是活性比较直接定位的证据。",
-          "两个等时长区间：20+6−2=24，24+2−5=21。量用同一示意单位，生成/使用量为独立输入，不能据库存推出E1活性。"
+          "第一只轮子负责送纸，后面才盖章裁开。",
+          "试印过的蓝票还在末端，托盘渐重。",
+          "托盘下沉，杆子带着挡片压住第一只轮子。",
+          "拿走蓝票，托盘的负担变轻。",
+          "挡片退开，送纸轮又快一些，可以继续补票。"
         ],
         "mapping": [
-          "同批E1设定的高P/低P面板 → 仅改变P的模型比较，不是假称已完成实验。",
-          "A进入活性位点 → 底物催化路径。",
-          "P→调节位点箭头 → 终产物反馈的模型机制。",
-          "等时库存20→24→21 → 生成与使用量共同决定期末数量，不等同入口活性。"
+          "托盘里的成品票 → 途径最后生成、又能影响上游的产物。",
+          "挡片压住第一只轮子 → 某个上游酶受到抑制，随后产物做得更慢。"
         ],
-        "boundary": "这是虚构小试的排查演练与原创教学模型；参数变化和模型恢复不是实际样本操作或实验结果。它不提供大肠杆菌阈值、动力学或位点测量。反馈抑制不是所有负反馈，也不表示通路永久关闭；真实通路还可能有酶失活、基因调控与多分支。低P非零及无P参考也是教学设定，不是实测恢复比例。",
-        "reflection": "模型只改P时活性可逆变化，哪些结论仍停留在模型内？你会怎样设计真实匹配比较，再核验具体调节位点？"
+        "boundary": "积累的产物不会因入口变慢而立刻消失，产物还得被使用、移走或进一步转化。机器让人看得见因果，不能由此推定某种真实的酶必然调节自己或具有特定结合位点。",
+        "reflection": "一个模型显示末端产物增多时，入口反应逐渐变慢。如果想判断机器般的“刹车”而不是酶逐渐失效，你会寻找哪种可逆变化？"
       },
       "referencesZh": [
         {
@@ -1143,47 +1099,43 @@
           "use": "原始研究摘要支持大肠杆菌苏氨酸脱氨酶受终产物L-异亮氨酸抑制，且突变体的反馈敏感性可不同；本次读到摘要，未读全文，不作数值或位点结构断言。"
         }
       ],
-      "title": "Why Does the Same Batch of Enzyme Slow Down When P Is High?",
-      "summary": "In a troubleshooting rehearsal for a fictional trial, P accumulation accompanies a slowdown at E1. Zhou Ning changes only P in a model with otherwise matched conditions, traces partial recovery for the same modeled enzyme batch, and separates a reversible effect, a regulatory-site hypothesis, and inventory changes before listing comparisons to verify next.",
+      "title": "What Slowed the First Roller?",
+      "summary": "The ticket machine’s feeder slows. Tess takes a few finished tickets out, and it picks up before anyone changes the battery.",
       "storyParagraphs": [
-        "A bioprocess team is rehearsing a troubleshooting plan for a fictional trial. On screen, the A→B→C→P record shows the entry step at E1 slowing as P increases. Someone writes, “continuous operation inactivates the enzyme; add fresh enzyme.” Technician Zhou Ning first opens the conditions panel: A remains abundant, while pH, temperature, total E1, and detection settings are unchanged. Slowing alone cannot identify the cause.",
-        "Zhou Ning opens two model samples representing the same E1 batch side by side, comparing entry activity by the amount converted from A to B over equal durations. A, E1 amount, pH, temperature, volume, and detection conditions remain fixed; only P is set high or low, with less conversion at high P. She locks the volume field: changing P in a rehearsal is neither sample dilution nor measured selective removal of P.",
-        "She lowers P back to its original low level, retaining other settings; activity returns to the original low-P readout too. Low P is still nonzero, so the model retains some inhibition and activity stays below its separately displayed no-P reference. Recovery is partial relative to that reference, which does not establish residual damage. Zhou Ning lists real-sample recovery and possible accompanying inactivation as questions to test.",
-        "The team then examines the teaching mechanism diagram. A enters the active site of E1, while P is defined in the model as binding a separate regulatory site. That binding shifts the distribution of E1 conformations toward states with lower catalytic activity, reducing A→B flux. When P falls, occupancy of the regulatory site can fall and inhibition can weaken. The regulatory site and conformational change are model assumptions, not molecular features measured directly by the preceding activity comparison.",
-        "Zhou Ning switches to the inventory panel. Two equal-duration intervals use the same schematic quantity unit: starting at 20, producing 6 and using 2 gives 20+6−2=24; the next starts at 24, produces 2 and uses 5, giving 24+2−5=21. Production and use are supplied inputs, not E1 activity calculated from P inventory. Slower entry conversion does not erase existing P instantly; use or removal must also be tracked.",
-        "At the end, the team replaces “add fresh enzyme directly” with “first verify a matched high-P/low-P comparison.” Zhou Ning saves the fixed-conditions checklist for the next test design; the P→regulatory-site arrow remains labeled as a teaching hypothesis. The final panel leaves two questions open: does real activity recover, and is there independent evidence for the site? The model has not checked either box."
+        "Liv had just brought a spare battery when Tess put out her hand. “Hang on.” The school fair’s ticket machine had slowed again. Four children were in front of the table. Tess held the switch down, but the first feed roller still turned only in short bursts.",
+        "It was a little wooden model they’d made. A strip of white paper went in, picked up a blue star from the stamp, and was cut into tickets that fell into a tray at the other end. Liv had printed a dozen or so while testing it. In her rush to bring the machine over, she’d left them all in the tray. She lifted out a few and handed them to the children at the front. The roller ran a little longer this time.",
+        "Tess left the switch and the paper alone. She lifted the last few blue tickets out of the tray, and the paper fed through smoothly. She picked up a stack of test tickets and set it back in the tray. The tray sank. A slender rod underneath tipped up and pressed a little flap against the first roller. The roller could still turn, but it turned more slowly.",
+        "“Is that what your dad fitted yesterday?” Liv asked. Tess nodded. He’d put it in so the machine would make new tickets more slowly while there were plenty in the tray. As people took tickets, the tray got lighter, the flap drew back and the paper fed in faster again. The tickets already in the tray stayed there until somebody took them.",
+        "The boy at the front asked if he could have one for his sister. Liv put the spare battery back on the corner of the table and pulled another ticket from the tray. The paper around the blue star was still curling. He pressed it flat with both thumbs."
       ],
-      "overall": "Feedback inhibition is a mechanism in which a metabolic end product regulates the activity of an earlier key enzyme, reducing further pathway flux. As end-product level falls, the inhibition can weaken. It is different from substrate depletion or irreversible enzyme damage, and a change in activity alone does not establish the specific regulatory site or conformational mechanism.",
+      "overall": "The ticket machine’s feeder slows. Tess takes a few finished tickets out, and it picks up before anyone changes the battery.",
       "conceptName": "Feedback inhibition",
       "explanationParagraphs": [
-        "The model compares E1 activity by A→B conversion over equal durations, changing only P. Low P remains nonzero: activity returns to the original low-P level but stays below the no-P reference because modeled inhibition remains, without establishing residual damage.",
-        "The site and conformation are model assumptions; real recovery still requires matched tests. Equal-duration inventory changes of 20→24→21 use independently supplied production and use, not E1 activity inferred from inventory."
+        "In feedback inhibition, an end product inhibits an earlier step in the pathway that produced it. As the product accumulates, it can bind to an upstream enzyme and slow further production. As the product is used and its concentration falls, the inhibition can ease. The tray and the roller make that relationship visible in the ticket machine. In cells it depends on interactions between molecules."
       ],
       "module": {
-        "intro": "Keep other conditions fixed in an explicit troubleshooting model, change only P, and distinguish the model response from actual tests.",
-        "diagramTitle": "E1 Slows at High P and Partly Recovers at Low P—What Does That Mean?",
+        "intro": "When a pathway has plenty of its end product, the product can slow an earlier step. That is the idea behind feedback inhibition.",
+        "diagramTitle": "How the output affects the input",
         "diagramSteps": [
-          "Fix modeled A, E1 amount, pH, temperature, volume, and detection conditions",
-          "Change only P and compare entry activity through A→B conversion over equal durations",
-          "Lower the modeled P parameter and observe partial recovery with the same E1-batch setting",
-          "Use the model of P binding a regulatory site to explain the direction of the effect",
-          "Keep P inventory changes separate from E1 activity changes"
+          "Paper enters the machine",
+          "Finished tickets collect",
+          "An earlier step slows",
+          "People take finished tickets",
+          "The brake eases"
         ],
         "diagramStepNotes": [
-          "A remains abundant while total E1 amount and detection conditions are unchanged.",
-          "Volume and other conditions stay fixed; conversion over equal durations compares model activity without changing P through dilution.",
-          "Activity returns to the original low-P readout. Low P is nonzero, so modeled inhibition remains and the readout stays below the no-P reference. Real recovery and accompanying inactivation require tests.",
-          "The regulatory-site/conformational mechanism is a teaching assumption, not a site directly localized by the activity comparison.",
-          "Two equal-duration intervals: 20+6−2=24 and 24+2−5=21. Quantities share one schematic unit; production/use are supplied inputs, and inventory does not determine E1 activity."
+          "The first roller feeds the paper. Stamping and cutting come later.",
+          "The test tickets stay in the output tray, making it heavier.",
+          "The tray sinks and a rod presses a flap against the first roller.",
+          "With fewer tickets in it, the tray gets lighter.",
+          "The flap comes away and the roller can feed paper faster again."
         ],
         "mapping": [
-          "High-P/low-P panels with the same E1-batch setting → a model changing only P, not a claim of completed experiments.",
-          "A entering the active site → the substrate catalytic path.",
-          "P→regulatory-site arrow → the model mechanism for end-product feedback.",
-          "Equal-duration inventory changes 20→24→21 → production and use jointly determine ending amount, distinct from entry activity."
+          "Tickets in the tray → The end product that can affect an earlier step.",
+          "The flap pressing on the first roller → An earlier enzyme is inhibited, slowing the formation of more product."
         ],
-        "boundary": "This is a troubleshooting rehearsal for a fictional trial and an original teaching model; parameter changes and model recovery are not actual sample manipulations or experimental results. It provides no E. coli thresholds, kinetics, or site measurements. Feedback inhibition is not every form of negative feedback or permanent pathway shutdown; real pathways may also involve enzyme inactivation, gene regulation, and multiple branches. Nonzero low P and the no-P reference are also teaching assumptions, not measured recovery fractions.",
-        "reflection": "When changing only P produces reversible activity changes in the model, which conclusions remain inside the model? How would you design real matched comparisons and then check the specific regulatory site?"
+        "boundary": "Slowing production does not remove existing product. The product still has to be used, removed or transformed. The machine illustrates the loop without specifying how any particular enzyme is regulated.",
+        "reflection": "A model’s first reaction slows as its end product accumulates. What reversible change would help distinguish feedback inhibition from an enzyme gradually losing activity?"
       },
       "references": [
         {
@@ -1222,47 +1174,43 @@
       "fieldTitle": "Environmental sciences",
       "fieldTitleZh": "环境科学",
       "mode": "lens-fable",
-      "titleZh": "花篱只开了两米",
-      "summaryZh": "苏岚原计划整条清掉花篱来扩大拖车转弯空间。她把清理推迟到果实初期可比较结果之后，并用同样开袋、触碰和时长的两种网袋处理，只让一组真正转移花粉；结果改变了她清多少，而不是让她宣称花篱贡献已经被测出。",
+      "titleZh": "雨水到了门口",
+      "summaryZh": "一场雨让林芸看见了那块要填平的花地正在做什么。",
       "storyParagraphsZh": [
-        "苏岚拿着卷尺站在果园北侧花篱前。粉笔画出的拖车转弯弧线只切进花篱中间约两米，但她原本打算干脆整条清掉，省得以后再修剪。正赶上果树开花，她发现花篱和树行之间有访花昆虫来回，于是把整条清理计划推迟到果实初期的比较完成后再决定。",
-        "她在多棵树的相近枝位随机分配三种处理。开放花保持原状；另外两组在开花初期套同样透气网袋。每天同一时间，两种网袋组都打开相同时长，用各自的小刷以相同次数触碰柱头——花朵接收花粉的部位。假处理用未沾花粉的干净刷；另一组的刷先取兼容花粉，再以相同动作触碰，然后同时重新套袋。苏岚把处理位置画在小地图上，花篱近处、远处都留有比较枝。",
-        "各处理分散在多棵树上，日常浇水和照料一致。苏岚每天只检查网袋是否完整、记录处理编号，没有因为某组看起来弱就临时补操作。这样仍不能保证袋内温湿度与开放花完全相同，但至少两种网袋处理的开袋、触碰和时长是匹配的。",
-        "到果实初期，虚构记录显示：网袋假处理组结果表现较弱，而同样网袋、同样触碰但真正转移花粉的一组有所恢复。这个差异支持“授粉不足参与了网袋组的较弱表现”，却没有追踪开放花上的访花昆虫来自哪里，更不能分解这条花篱到底贡献了多少。她把开放花的记录放在旁边只作背景参照，没有用它单独估算花篱贡献。",
-        "苏岚回到最初的粉笔弧线。拖车真正需要的只是中间约两米，她便把整条红线擦掉，只留弧线重叠的一段。清掉这一段能换来什么空间，卷尺已经量过；保留其余花篱能提供多少授粉帮助，小比较还答不了。她先做移除较少、拖车照样能过的选择，在地块图上给剩余花篱添了一个待观察记号。",
-        "清理日，工人只移走粉笔弧线压到的那两米。拖车顺利转过新开的缺口，剩余花篱还在树行旁。苏岚把卷尺收起，在地块图上把整条删除线改成一个短缺口。粉笔弧线仍留在地面上，缺口刚好覆盖拖车实际需要的转弯范围。"
+        "“等一下，纸箱提起来。”林芸接住车上最后一箱绘本。图书馆门前有一道水，正从卸货车开过的那片砖上往下跑。林芸以为它会漫到门边，就把箱子抬高了些。水快到门前时，却顺着一道缺口拐进了花地。",
+        "这就是下周要填平的花地。每逢捐书日，推车都要从外面绕过去，两箱书叠高了，转弯还得有人扶一下。铺平了就能直着走。林芸已经在图纸上签过字。",
+        "她把绘本送进去，又回来看。细草之间积了一洼水，没再往门口走。等她拆完三箱书出来，土边的水印还在，水已经退到草根下面。她想起去年铺过砖的另一个入口。那边的雨水一直跨过台阶下的便道，没地方拐。管理员一会儿要去拖那道脚印，又叫她留几张擦鞋的纸。",
+        "第二天施工的人来量地方，林芸请他推一次满车。他沿墙推车试了试。墙边够宽，推车到了门前只得慢一点转弯。他俩让图纸上的新路贴着墙走，在门前接上原来的砖路。低处的花地和进水的缺口都能留着。下次捐书依然得多拐一回，林芸答应去外面接车。",
+        "再遇到下雨，林芸扶着纸箱陪车拐进来。一名来还书的孩子撑着伞从旁边过，停在门前把伞收拢。一缕水从他的鞋尖前跑过，又栽进了草里。"
       ],
-      "overallZh": "生态系统服务把生态过程与人的具体受益连接起来。本篇只识别一条授粉服务路径：生态空间可能支持访花活动，授粉又可能改善果树繁殖结果，从而影响果园经营；故事没有量化这条花篱本身的具体贡献。",
+      "overallZh": "一场雨让林芸看见了那块要填平的花地正在做什么。",
       "conceptNameZh": "生态系统服务",
       "explanationParagraphsZh": [
-        "两种网袋处理具有相同开袋、触碰和时长，关键差别是是否真正转移花粉，因此人工授粉后的恢复支持授粉不足参与结果差异。",
-        "开放花上的昆虫来源未被追踪，所以不能把授粉差异直接归因于花篱。金额也不是识别生态受益的唯一方式。"
+        "生态系统服务是人从自然过程获得的好处。故事里，车道来水能通过缺口流入低处。花地先让一部分水停下来，土壤再让水慢慢下渗，门前少了一股横过便道的水。林芸看见的不只是草和花，也有一项让来还书的人受益的雨水调节服务。"
       ],
       "moduleZh": {
-        "intro": "先锁定实际只需清理约两米的空间任务，再用匹配处理判断授粉这条受益路径是否值得纳入决定。",
-        "diagramTitle": "从整条清除到只开两米缺口，证据怎样改变土地选择",
+        "intro": "从一缕雨水走的路，看一块花地怎样帮到进出图书馆的人。",
+        "diagramTitle": "顺着门前的水往下看",
         "diagramSteps": [
-          "用转弯弧线确定真正需要的空间范围",
-          "把整条清理推迟到果实初期比较完成",
-          "设置开放、网袋假处理、网袋人工授粉三类处理",
-          "用匹配操作识别授粉不足可能参与结果差异",
-          "只清弧线重叠段并保留其余花篱继续观察"
+          "看雨从哪里来",
+          "看水在哪儿转弯",
+          "看花地让水停了多久",
+          "问谁从中受益",
+          "把作用和代价一起考虑"
         ],
         "diagramStepNotes": [
-          "粉笔弧线只压到花篱中间约两米。",
-          "时间上先完成比较，再决定整条是否清除。",
-          "两种网袋组开袋、触碰、时长相同，仅花粉转移不同。",
-          "结果支持授粉不足，但不识别昆虫来源或花篱贡献份额。",
-          "最终实际只移除两米，拖车已能通过。"
+          "水沿着车停过的铺面流向图书馆门口。",
+          "来水经过缺口流进下凹的花地。",
+          "水暂时积在草茎间，随后渗入土里。",
+          "还书的人经过的门前少了一股横过通道的水。",
+          "保留低处和进水口，搬书小车仍要绕一次。"
         ],
         "mapping": [
-          "卷尺与粉笔弧线 → 可直接验证的空间需求。",
-          "两组匹配网袋 → 区分花粉转移与操作本身。",
-          "人工授粉恢复 → 授粉过程可能影响果树结果的证据。",
-          "两米缺口 → 有限证据下实际改变的土地决定。"
+          "水印低下去 → 花地临时留水、土壤允许下渗。",
+          "孩子在门前收伞 → 这项调节有具体使用者。"
         ],
-        "boundary": "网袋处理不能保证与开放花的微环境完全相同，但网袋两组的操作被匹配。虚构比较不能证明访花者来自花篱，也不能量化该花篱的具体授粉贡献。生态系统服务强调生态过程到人的受益联系，不要求把所有自然价值换算成货币。",
-        "reflection": "这个比较支持授粉会影响果树结果，却还不能确定花篱贡献。若要判断清掉其余花篱会不会减少受益，下一步需要补什么证据？"
+        "boundary": "一次下雨只能看清部分水走了哪条路。蓄水多少、强降雨会不会溢出来，还要看斜度、入流、地面和土壤状况。生态系统服务也无需都换算成钱。",
+        "reflection": "车站要把一排树换成更多单车位。你会去哪儿、在什么时候观察，才能说明哪些人会失去什么？"
       },
       "referencesZh": [
         {
@@ -1278,47 +1226,43 @@
           "use": "支持通过授粉实验、距离和收益估算来研究森林与作物授粉服务的比较思路；原研究咖啡中的具体数值不移植到本篇虚构果园。"
         }
       ],
-      "title": "A Two-Meter Gap in the Hedge",
-      "summary": "Su Lan originally plans to clear the entire hedgerow to widen a trailer turning area. She postpones the decision until comparable early-fruit results are available and uses two bagged-flower treatments with the same opening, touching, and timing, with actual pollen transfer added only to one group. The result changes how much she clears without letting her claim that the hedgerow’s contribution has been measured.",
+      "title": "The Rain at the Library Door",
+      "summary": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing.",
       "storyParagraphs": [
-        "Su Lan stands beside the hedgerow on the north side of the orchard with a measuring tape. The chalked trailer-turning arc cuts into only about two meters of the middle of the hedge, but she had planned to clear the whole strip to avoid future pruning. The fruit trees are flowering, and she notices flower-visiting insects moving between the hedge and the tree rows. She postpones the full clearing decision until the early-fruit comparison is complete.",
-        "She randomly assigns three treatments to comparable branch positions across several trees. Open flowers remain untouched; the other two groups receive identical breathable bags at the start of flowering. At the same time each day, both bagged groups open for the same duration, and separate brushes touch the stigmas—the pollen-receiving parts—the same number of times. The sham group uses a clean brush without pollen; the other brush picks up compatible pollen before making the same contact. Both groups are rebagged together. Su Lan maps the treatments, leaving comparison branches both near and farther from the hedge.",
-        "The treatments are spread across multiple trees, with routine watering and care kept the same. Each day Su Lan only checks that the bags are intact and records the treatment labels; she does not add extra handling because one group appears weaker. This still does not guarantee that the bagged flowers have exactly the same temperature and humidity as open flowers, but the two bagged treatments do match opening time, touching, and duration.",
-        "By early fruit development, the fictional record shows weaker fruiting performance in the bagged sham-treatment group, while the similarly bagged and similarly handled group receiving actual pollen transfer shows some recovery. That difference supports the idea that insufficient pollination contributes to the weaker bagged result. It does not trace where the insects on the open flowers came from, and it cannot separate out how much of the effect belongs specifically to this hedgerow. She keeps the open-flower records alongside as background, without using them alone to estimate the hedge’s contribution.",
-        "Su Lan returns to the original chalk arc. The trailer needs only about two meters in the middle, so she erases the full removal line and keeps just the overlapping section. The tape has already measured the space gained by clearing it; the small comparison cannot yet say how much pollination help the rest of the hedge provides. She chooses the option that removes less while still letting the trailer pass and adds an observation mark beside the remaining hedge on the field map.",
-        "On clearing day, the workers remove only the two meters crossed by the chalked turning arc. The trailer passes through the new opening successfully, while the remaining hedge stays beside the tree row. Su Lan puts away the measuring tape and changes the full deletion line on the field map to one short gap. The chalk arc remains on the ground, and the gap covers just the turning space required."
+        "“Wait. Lift the box.” Gail caught the last carton of picture books as it came off the van. A ribbon of water was running down the paving where the van had pulled in. She raised the box a little higher, expecting the water to spread across the entrance. Just before the door, it turned through a gap and into the flower bed.",
+        "This was the bed due to be filled in next week. On book donation days, the cart had to go around it. Stack two cartons high and somebody had to steady the load at the bend. Paving the bed would give them a straight run. Gail had already signed the plan.",
+        "She brought the books inside and went back to look. A shallow pool had gathered among the grass stems, short of the door. By the time she’d unpacked three boxes, the water had sunk below the grass, leaving a mark along the edge of the soil. She thought of the other entrance, paved the year before. There, rainwater ran right across the path at the foot of the steps. The caretaker was due to mop away the wet footprints and asked her to leave out a few more paper towels.",
+        "The next morning the contractor came to measure up. Gail asked him to try a full cart. There was enough room along the wall, though he had to slow down at the turn. They redrew the new path along the wall to join the existing paving at the door. The low bed and the gap where the water came in could stay. Gail offered to meet the van next time and help with the turn.",
+        "The next time it rained, Gail steadied the cartons as the cart came round. A child returning books walked by under an umbrella and paused at the door to fold it. In front of his shoes, a thin stream ran past and dipped into the grass."
       ],
-      "overall": "Ecosystem services connect ecological processes to concrete benefits received by people. This article identifies only one pollination-service pathway: ecological space may support flower-visiting activity, pollination may improve fruit-tree reproductive outcomes, and the orchard operation may benefit. The story does not quantify the hedgerow’s specific contribution.",
+      "overall": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing.",
       "conceptName": "Ecosystem services",
       "explanationParagraphs": [
-        "The two bagged treatments have the same opening time, touching, and duration; the key difference is whether pollen is actually transferred. Recovery after hand pollination therefore supports insufficient pollination as part of the result difference.",
-        "The source of insects visiting the open flowers is not tracked, so the pollination difference cannot be assigned directly to the hedgerow. Money is also not the only way to recognize an ecological benefit."
+        "Ecosystem services are benefits people receive from ecological processes. In the story, runoff can reach the low bed through an opening. The bed holds some of it long enough to soak into the soil, so less of that flow crosses the path to the door. People returning books benefit from the way the soil and plants help manage stormwater."
       ],
       "module": {
-        "intro": "First define the real spatial task as clearing only about two meters, then use matched treatments to decide whether the pollination-benefit pathway deserves a place in the decision.",
-        "diagramTitle": "From Clearing the Entire Hedge to Opening Only a Two-Meter Gap—How the Evidence Changes the Land Choice",
+        "intro": "Follow a ribbon of rainwater to see how a planted hollow helps people use the library entrance.",
+        "diagramTitle": "Follow the water to the door",
         "diagramSteps": [
-          "Use the turning arc to determine the actual space required",
-          "Postpone full clearing until the early-fruit comparison is complete",
-          "Set up open, bagged-sham, and bagged-hand-pollinated treatments",
-          "Use matched handling to test whether insufficient pollination may contribute to the difference",
-          "Clear only the overlapping section and keep the rest of the hedge for further observation"
+          "Find where the flow starts",
+          "Watch where it turns",
+          "See what happens in the bed",
+          "Identify who benefits",
+          "Weigh the benefit and the trade-off"
         ],
         "diagramStepNotes": [
-          "The chalk turning arc intersects only about two meters of the hedge.",
-          "The timing is explicit: the comparison is completed before the final full-clearing decision.",
-          "The two bagged groups share opening, touching, and duration; only pollen transfer differs.",
-          "The result supports a role for insufficient pollination but does not identify insect origin or the hedgerow’s share of the contribution.",
-          "Only two meters are actually removed, and the trailer can pass through."
+          "Water runs down the hard paving where the van pulled in.",
+          "The water reaches the planted hollow through an opening.",
+          "Water collects among the stems and gradually soaks into the soil.",
+          "A flow that might cross the path is diverted before people reach the door.",
+          "Keeping the hollow and its inlet means the book cart still has to turn."
         ],
         "mapping": [
-          "Measuring tape and chalk turning arc → the directly verifiable space requirement.",
-          "Two matched bagged treatments → separation of pollen transfer from the handling itself.",
-          "Recovery with hand pollination → evidence that the pollination process may affect fruiting performance.",
-          "Two-meter opening → the land-use decision actually changed by limited evidence."
+          "The falling water mark gives a clue that the bed holds water temporarily and lets it infiltrate.",
+          "The child folding an umbrella at the door makes the beneficiary visible."
         ],
-        "boundary": "Bagging cannot guarantee a microenvironment identical to open flowers, although the two bagged treatments are matched in handling. The fictional comparison cannot show that the visitors came from the hedgerow or quantify the hedgerow’s specific pollination contribution. Ecosystem services emphasize the link from ecological process to human benefit; they do not require all natural value to be converted into money.",
-        "reflection": "The comparison supports a pollination effect on fruiting but does not establish the hedge’s contribution. What further evidence would help assess whether clearing the rest would reduce that benefit?"
+        "boundary": "One rainstorm shows where part of the runoff went. The slope, inlet, surface and soil condition affect how much a bed can hold and when it overflows. A benefit can matter without being given a price.",
+        "reflection": "A station wants to replace a row of trees with more bike parking. Where and when would you observe the site to find out who might lose a benefit, and what benefit it is?"
       },
       "references": [
         {
@@ -1357,47 +1301,43 @@
       "fieldTitle": "Environmental sciences",
       "fieldTitleZh": "环境科学",
       "mode": "concept-fable",
-      "titleZh": "补水栏每天都是60升",
-      "summaryZh": "300 L共享水箱每天固定补60 L。以每天20:00为统一结算时点，六户连续三天实际各取12 L，总取72 L，账面水量240→228→216→204 L；随后六户遵守9 L试行额度七天，实际记录54 L/天，水量回到246 L。",
+      "titleZh": "最后一桶还差一截",
+      "summaryZh": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？",
       "storyParagraphsZh": [
-        "社区花园六户共用一个300 L水箱。透明侧壁每10 L一条粗刻度，阀门上的计量器按1 L记录每户取水；每天20:00统一结算当天固定60 L补水和全部取水。周日20:00账面水量是240 L。十天记录期内没有漏水、溢出或其他取用。",
-        "番茄开始结果后，陈默周一取12 L，比平时8 L多了4 L，想给自家新长的果子多留一点水。邻居照顾刚栽的苗，另一户担心下午回来晚；每家多取都说得过去，水箱也没有单户限额。到周一20:00，六行计量记录都是12 L，总取72 L。账面净变化60−72=−12 L，240变成228 L，粗刻度落在220和230之间。",
-        "周二实际总取仍是72 L，20:00账面变216 L；周三又是72 L，变204 L。三天的计量记录没有异常大户，补水也一直是60 L。大家把三张白板并排放在水箱旁，第一次清楚看到：每家多出的4 L都进入自家菜畦，但六个“多一点”合成了每天12 L的共享亏空。",
-        "他们只试一项简单调整：接下来七天每户每天9 L，临时需要更多先在白板上写。这个安排不会自动生效；六户都同意试一周，并继续用原来的1 L计量器记录。若有人不遵守，水位账不会按计划变化。",
-        "接下来的七天，实际记录每天六户合计都是54 L。固定补水仍是60 L，因此每天净增加6 L；从周三20:00的204 L起，七天累计+42 L，最后结算为246 L，没有超过300 L容量。透明粗刻度也回到240和250之间。",
-        "第七天20:00，陈默把自己的9 L记录划上完成记号，软管挂回原来的钩子。他没有擦掉前三天的账，而是把后七天54 L的记录贴在旁边。补水栏从头到尾都是60 L，一边的取用总数是72 L，另一边是54 L。透明侧壁的水位停在240和250之间，白板最后一格写着246。"
+        "秦姨把桶往龙头底下送，里面只响了一声。她又拧了两圈，什么也没有。陈默刚浇完正结瓜的那一畦，壶里还剩一点。他把壶递过去。秦姨掂了掂：“我新栽的那排还得再找点水。”",
+        "菜园六户共用一个雨水箱。连着几天没下雨，约好的送水车每天往箱里补六十升。以前一户八升就够。热起来以后，陈默每次都多打四升。他到得早，水箱开盖时总还有水，便以为其他人够用。秦姨今天出门晚，到了才知道一点也没留住。",
+        "第二天吃午饭，有人在水箱旁把大家这几天写的数念出来。水箱见底前的几天，六户每天各取十二升，一天就是七十二。送进来的只有六十。陈默想起前几天水箱上那条湿印，难怪每天都低一点。他那几棵最怕晒的菜喝到了水，晚上有没有水留给秦姨，却得看大家一共取走了多少。",
+        "他们约好试一周。一户一天先取九升，需要多拿的提前跟其他人说，谁用完都在白板上记一笔。陈默还想浇匀两畦，水壶提到走道上才决定把剩下的一点留给刚结瓜的几棵。每天送来六十，六户照约定总共取五十四。白板上的余水开始往回涨。",
+        "星期五，秦姨下班来得还是最晚。陈默正收软管，从边上听见水敲着她的空桶，声音一点点往上走。"
       ],
-      "overallZh": "公地悲剧描述个人额外取用收益集中、共享资源耗损成本分散时可能出现的过量使用。本篇用同一计量时点和实际取水记录展示这一机制，并显示共同约束在参与者遵守的有限期间内可以改变总量。",
+      "overallZh": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？",
       "conceptNameZh": "公地悲剧",
       "explanationParagraphsZh": [
-        "三天实际总取72 L、补60 L，所以账面240→228→216→204 L。粗刻度每10 L，只作目视检查；精确数来自1 L计量记录与统一20:00结算。",
-        "随后七天实际总取54 L/天，净增6 L/天，共+42到246 L。这只说明本次试行在六户遵守条件下有效，不代表任何白板规则都必成功。"
+        "公地悲剧描述一种风险：一个人的额外取用给自己带来直接好处，但资源减少的代价由大家承担。水箱每天补六十升，六户各取十二升便会取走七十二升，旧存量每天少十二升。后来大家照约定各用九升，一天总共五十四升，才留下六升。公开记录和为例外留出口能帮助共享者把规则用起来。"
       ],
       "moduleZh": {
-        "intro": "用统一结算时点、精确取水记录和实际七天试行，把个人额外收益与共享余量变化放进同一条账。",
-        "diagramTitle": "240升怎样三天降到204升，再七天回到246升",
+        "intro": "每户多拿的一点合起来，比共享水箱一天补进来的还多。",
+        "diagramTitle": "一桶水是怎么见底的",
         "diagramSteps": [
-          "固定300 L容量、60 L/天补水和20:00结算规则",
-          "记录前三天六户实际12 L/户",
-          "计算每天净−12 L并得到240→228→216→204",
-          "试行9 L/户且继续1 L精度记录",
-          "确认七天实际54 L/天使204→246"
+          "看补进来的量",
+          "把个人用量加起来",
+          "看谁承受亏空",
+          "约定可观察的做法",
+          "用实际结果再算"
         ],
         "diagramStepNotes": [
-          "记录期无漏水、溢出或其他取用；粗刻度每10 L。",
-          "72 L/天来自六户计量器实际记录。",
-          "补水60 L不变，因此连续三天各降12 L。",
-          "规则只有在六户实际遵守时才改变总量。",
-          "七天每天净+6 L，共+42 L，终点246 L低于300 L容量。"
+          "菜园每天收到六十升补水。",
+          "六户各拿十二升，共七十二升。",
+          "存水每天少十二升，来得晚的人可能接不到。",
+          "每户先用九升，额外取用先问，实用量写在白板。",
+          "照约定总共取五十四升，每天能留下六升。"
         ],
         "mapping": [
-          "阀门1 L计量器 → 精确取用数据。",
-          "透明10 L粗刻度 → 对账面水位的目视核对。",
-          "三张72 L白板 → 各自小幅加取汇成共享亏空。",
-          "后七天54 L记录 → 本次共同约束被实际遵守后的有限结果。"
+          "多出的四升 → 先得到好处的是自己的菜。",
+          "余水每天少十二升 → 晚来者先看到大家要承担的后果。"
         ],
-        "boundary": "故事假定补水稳定、计量准确且记录期无其他水量变化。水位下降不是旱灾或恶意大户造成。共同资源并不必然失败；9 L安排只是本例参与者共同遵守后奏效的一次有限试行，不代表唯一或普遍最佳治理方式。",
-        "reflection": "为什么要把六户各自“多4 L”的理由，与统一20:00总量账放在一起，才能看见个人合理选择怎样变成系统性亏空？"
+        "boundary": "水源会变化，不同菜地也可能需要不同用量。固定上限能不能用，取决于实际补水、取用和参与者愿不愿继续遵守。共同使用有多种可行的治理方式。",
+        "reflection": "几户人共用一个水池，冬天水位上涨，夏天总有人回家前把自己的桶装满。怎样看它是否正在见底，什么约定适合先试？"
       },
       "referencesZh": [
         {
@@ -1413,47 +1353,43 @@
           "use": "支持公共池资源存在成功与失败的多种治理方式，因此共用不等于无规则开放取用，过度使用也并非不可避免。"
         }
       ],
-      "title": "The Refill Column Always Says 60 Liters",
-      "summary": "A shared 300 L tank receives a fixed 60 L replenishment each day. Using 20:00 as the common accounting time, all six households actually take 12 L each for three consecutive days, for 72 L total, and the ledger falls 240→228→216→204 L. The six then comply with a 9 L trial allowance for seven days, recording 54 L/day and bringing the account back to 246 L.",
+      "title": "The Last Bucket Comes Up Short",
+      "summary": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?",
       "storyParagraphs": [
-        "Six households in a community garden share a 300 L irrigation tank. The transparent side wall has coarse marks every 10 L, while a meter on the valve records each household’s withdrawal to the nearest 1 L. Every day at 20:00, the day’s fixed 60 L replenishment and all withdrawals are settled on the ledger. At 20:00 on Sunday, the ledger reads 240 L. During the ten-day record period there is no leakage, overflow, or other withdrawal.",
-        "After the tomatoes begin fruiting, Chen Mo takes 12 L on Monday rather than his usual 8 L, wanting extra water for the new fruit on his plot. One neighbor is caring for newly planted seedlings; another worries about returning late in the afternoon. Each extra withdrawal has a reasonable purpose, and the tank has no household allowance. By 20:00 Monday, all six meter entries read 12 L, totaling 72 L. The ledger changes by 60−72=−12 L, from 240 to 228 L, while the coarse level sits between 220 and 230.",
-        "Tuesday’s actual total withdrawal is again 72 L, bringing the 20:00 ledger to 216 L. Wednesday is also 72 L, bringing it to 204 L. The three days of meter records show no unusually large household, while replenishment stays at 60 L. When the group places the three whiteboard records side by side, they can finally see that every household’s extra 4 L goes to its own plot, but the six small increases combine into a shared 12 L daily deficit.",
-        "They try only one simple adjustment: for the next seven days, each household uses 9 L per day, and anyone needing more writes it on the whiteboard first. The arrangement does not enforce itself. All six agree to try it for one week and keep using the same 1 L meters. If someone does not comply, the tank account will not follow the planned path.",
-        "For the next seven days, the actual records show a combined 54 L each day. Replenishment remains 60 L, so the tank gains 6 L per day. Starting from 204 L at 20:00 Wednesday, seven days add 42 L, producing a final ledger value of 246 L, still below the 300 L capacity. The coarse level also returns to somewhere between the 240 and 250 marks.",
-        "At 20:00 on the seventh day, Chen Mo marks his 9 L entry complete and hangs the hose on its old hook. He keeps the first three days’ accounts and posts the later 54 L records beside them. The refill column says 60 L throughout; one set of withdrawal totals says 72 L, the other 54 L. The level on the transparent wall stands between 240 and 250, and the final whiteboard box reads 246."
+        "Nora pushed her bucket under the tap. Something dripped once. She turned it twice more and nothing came out. Matt had just watered the plants that were setting fruit and had a little left in his can. He handed it to her. Nora lifted it to feel the weight. “I’ll still need to find more for that new row.”",
+        "Six plots shared a rainwater tank. It hadn’t rained for days, and they’d arranged for a delivery to top up the tank by sixty litres a day. Eight litres per plot used to be enough. In the heat Matt had been taking an extra four each time. He came early and there was always water when he opened the lid. He’d assumed there was enough for everyone else. Nora came late today and found there was none to draw.",
+        "At lunchtime the next day, someone read out the numbers people had written by the tank. In the days before Nora found the tank empty, all six plots had taken twelve litres apiece: seventy-two a day, with only sixty coming in. Matt remembered the damp mark on the side of the tank, lower each day. The extra water had reached his sunniest plants. What was left by evening for Nora depended on what everyone had taken from the tank by then.",
+        "They agreed to try a week at nine litres a plot, to ask before taking extra and to write down what they actually used. Matt wanted to water both beds evenly. He stopped on the path and saved the last bit for the plants just setting fruit. The delivery brought sixty each day and the six plots stuck to fifty-four altogether. The amount left on the board started to climb again.",
+        "On Friday Nora still came last, after work. Matt was coiling the hose nearby. He heard water hitting her empty bucket, the sound rising as it filled."
       ],
-      "overall": "Tragedy of the commons describes a situation in which the direct benefit of extra individual use is concentrated on the user while the depletion cost of a shared resource is dispersed across all users. This article shows the mechanism with a common accounting time and actual withdrawal records, and it shows that a shared constraint can change the total during a limited period when participants comply.",
+      "overall": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?",
       "conceptName": "Tragedy of the commons",
       "explanationParagraphs": [
-        "Actual withdrawal is 72 L while replenishment is 60 L for three days, so the ledger moves 240→228→216→204 L. The wall marks are spaced every 10 L and serve only as a visual check; precise values come from the 1 L meters and the common 20:00 accounting.",
-        "For the following seven days, actual withdrawal is 54 L/day, giving a net +6 L/day and +42 L total, ending at 246 L. This shows only that the trial works under compliance in this case, not that any whiteboard rule must succeed."
+        "The tragedy of the commons is a risk when each person gets the immediate benefit of taking more and the loss of the shared stock is spread across users. The garden receives 60 litres a day. Six plots taking 12 each draw 72, depleting stored water by 12 a day. When the gardeners actually follow the nine-litre agreement, they take 54 and leave six litres to carry over. A shared record and a way to ask for exceptions help put the agreement into practice."
       ],
       "module": {
-        "intro": "Use one accounting time, precise withdrawal records, and an actual seven-day trial to place individual benefits and shared-resource changes on the same ledger.",
-        "diagramTitle": "How 240 L Falls to 204 L in Three Days, Then Returns to 246 L in Seven",
+        "intro": "Six small increases in use add up to more than the shared tank receives each day.",
+        "diagramTitle": "How the shared tank ran low",
         "diagramSteps": [
-          "Fix the 300 L capacity, 60 L/day replenishment, and 20:00 accounting rule",
-          "Record actual use of 12 L per household for the first three days",
-          "Calculate a net −12 L/day and 240→228→216→204",
-          "Trial 9 L per household while continuing 1 L-resolution recording",
-          "Confirm that seven actual days at 54 L/day move 204→246"
+          "Check what comes in",
+          "Add up individual use",
+          "See who bears the depletion",
+          "Agree on a checkable rule",
+          "Recalculate from actual use"
         ],
         "diagramStepNotes": [
-          "There is no leakage, overflow, or other withdrawal during the record period; the wall scale is coarse at 10 L intervals.",
-          "The 72 L/day totals come from the six households’ actual meter records.",
-          "Replenishment remains 60 L, so the tank falls by 12 L on each of three consecutive days.",
-          "The rule changes the total only if the six households actually follow it.",
-          "Seven days at net +6 L/day add 42 L, ending at 246 L below the 300 L capacity."
+          "The tank receives sixty litres a day.",
+          "Six plots taking twelve litres each draw seventy-two.",
+          "The tank loses twelve litres a day. Later users may get nothing.",
+          "Each plot takes nine litres, asks about extra use and records what it took.",
+          "While the gardeners stick to fifty-four litres, six litres carry over each day."
         ],
         "mapping": [
-          "1 L valve meters → precise withdrawal data.",
-          "Transparent 10 L scale → visual check on the ledgered water level.",
-          "Three 72 L whiteboards → individually small increases combining into a shared deficit.",
-          "Seven later 54 L records → the limited result after the shared constraint is actually followed."
+          "The extra four litres immediately benefit the person who takes them.",
+          "Losing twelve litres of stock a day first becomes obvious to the people arriving late."
         ],
-        "boundary": "The story assumes stable replenishment, accurate meters, and no other water changes during the record period. The decline is not caused by drought or one malicious heavy user. Shared resources do not inevitably fail; the 9 L arrangement is only one trial that works here when participants comply, not a uniquely correct or universally best governance system.",
-        "reflection": "Why do the six households’ individually reasonable “extra 4 L” choices become visible as a systemic deficit only when they are placed on the common 20:00 total ledger?"
+        "boundary": "Supplies can change and plots can have different needs. Whether a fixed limit works depends on actual inflow, use and continued participation. Groups can govern shared resources in several ways.",
+        "reflection": "Several households share a pool of rainwater. The level rises in winter, but through summer people fill their containers before leaving. How would you see whether supplies are dwindling, and what agreement would you try first?"
       },
       "references": [
         {
@@ -1492,47 +1428,43 @@
       "fieldTitle": "Environmental sciences",
       "fieldTitleZh": "环境科学",
       "mode": "mechanism-explainer",
-      "titleZh": "关掉压力以后",
-      "summaryZh": "岑雨要给一个定性草地教学模型设置默认恢复按钮。模型不计算真实百分比，而用明确状态转移规则表示覆盖、表土/水分保持和新生草本之间的反馈；同样把外部压力设为0，不同内部状态会得到不同的可能推演。",
+      "titleZh": "绳子两边的草地",
+      "summaryZh": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？",
       "storyParagraphsZh": [
-        "岑雨要给一个草地教学模型设置默认恢复按钮。她面前是一张定性状态转移表：覆盖分“较多、受扰但尚有植被、稀疏”，表土与水分保持分“较好、退化”，外部压力分“有、无”。表只演示给定规则下的变化，不预测真实草地。她原打算让用户关掉压力后，直接按“等待”；现在得先试这个按钮在什么状态下能用。",
-        "第一行的起点是“覆盖受扰但尚有植被、保持条件较好”。模型假定压力关掉后，剩余植被足以保护表土，这一步保持条件仍为较好；在下一步，较好的水土条件和已有更新来源让覆盖转为较多。岑雨沿两条箭头推进，把“受扰”卡换成“较多”卡。状态改变了，支持更新的条件也保住了，随后便能继续维持这个组合。",
-        "她再切到“覆盖稀疏、保持条件退化”，同样关掉压力。这一行假定裸地侵蚀使保持条件继续退化，而这种水土条件不足以支持草本更新；下一步的覆盖仍是稀疏。岑雨照表把两张状态卡传到下一列，卡上的字一个也不用改。再推进一次还是同一个组合，循环的原因写在两条箭头上。",
-        "两个画面的外部压力都已经归零。第一行换过一张卡，第二行的两张卡却沿箭头回到了原位。岑雨把默认“等待”按钮放到第二行旁边，再按一次，仍找不到一条会改变那两张卡的规则。她把按钮从默认区拖走，改成先让用户选内部状态；“已关压力”不再是跳过这一步的理由。",
-        "她给稀疏状态另加一个模型选项：“修复反馈条件”。这项干预按表先改善表土和水分保持，并提供更新来源；下一步在无外压且这些条件得到维持的假设下，覆盖才转为较多。她把干预箭头画在循环外侧，和“直接等待”分开。仅靠两条正向关系画不出这个结果，改变条件是表里明写的一步。",
-        "最终界面保留“直接等待”和“先修复反馈条件”两个选择，并要求用户先选当前内部状态。岑雨把“临界值”输入框删掉，状态转移表留在两个按钮旁边。"
+        "“这边也能踩了吗？”女孩抱着排球问。秦蓉刚把靠墙那块草地上的绳子收好。隔着石板路，另一条绳子还挂着，底下却露着土。女孩看了看日程表：“我们等了一个冬天了。”",
+        "去年秋天，两个班取球都抄近路。靠墙这块被踩薄了，还能看见一片压倒的草。另一块常有人站着等，后来只剩几簇。学校让两边同时歇着，取球改走石板路。停用后，秦蓉在两处最薄的地方都补过草种。她原以为春天就能一起拉下绳子。",
+        "星期二下午，她在门廊等雨小一些。靠墙那边，大部分雨水顺着草根渗进土里，流到石板边的只有几滴。另一边，水提着泥顺两道浅沟往下跑。天晴后，秦蓉在石阶边扫起一小堆泥，里面还有没扎根的草苗。每次雨过去，白绳里面最秃的地方又多露出一点。",
+        "管理员没让她整块再撒一次。他们先在一角补回流失的表土，用能透水的垫子护住松土，再补草。整个春季训练只有靠墙的一块能用，两个班得轮着上。几场雨后，垫子边已经钻了一圈草，旁边没护住的一片还留着两道细沟。管理员叫秦蓉等新草再长一阵，先别把试的那一角算进场地。",
+        "又到取球的时候，女孩沿石板路跑过去。她路过白绳，瞥见里面一点绿，把已经抬起来要跨绳的脚收了回去。"
       ],
-      "overallZh": "生态韧性是系统在扰动中吸收变化、重组并保持核心功能、结构、身份和反馈的能力。临界点涉及越过状态转换的边界。本篇用假设的内部反馈说明停压后的路径可能不同，没有从定性表推出现实的临界点或不可逆性。",
+      "overallZh": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？",
       "conceptNameZh": "生态韧性与临界点",
       "explanationParagraphsZh": [
-        "定性规则规定：较多覆盖有利于保持表土/水分，较好条件又支持新生草本；低覆盖与退化条件则可相互维持。停掉外部压力因此不必产生同一路径。",
-        "“修复反馈条件”只是模型中的状态转移设定。慢恢复、低位停留和真实不可逆阈值是不同问题，不能由本篇推演混为一谈。"
+        "生态韧性关心一个生态系统受扰动后能保住多少维持自身的结构、功能和关系。踩踏停止后，仍有草根和表土的一块可以补上缺口。更秃的一块下雨就丢泥，草苗难留下，下一场雨又更容易冲走裸露的土。这种相互加强的过程可以让系统难以回到原状。故事中的小试验只显示局部开始改变，还不足以辨认一个精确临界点。"
       ],
       "moduleZh": {
-        "intro": "不用虚假精确曲线，而是把内部状态和每一步转移规则写清，再比较同样停压动作在两种状态下会发生什么。",
-        "diagramTitle": "同样压力=无，为什么两种内部状态会走向不同下一步",
+        "intro": "草地能不能再长满，要看停用以后还有哪些条件能让新草留下来。",
+        "diagramTitle": "停踩之后的两块草地",
         "diagramSteps": [
-          "定义覆盖、表土/水分和外部压力的定性状态",
-          "给出较多覆盖—较好保持—更新的转移规则",
-          "给出稀疏覆盖—退化保持互相维持的规则",
-          "在两种内部状态下都把外部压力设为无并逐步推演",
-          "加入修复反馈条件选项但不声明真实阈值"
+          "撤掉同一个外部压力",
+          "看一开始还保留什么",
+          "跟着一场雨看两边",
+          "先改变反馈的一环",
+          "分清早期变化和恢复"
         ],
         "diagramStepNotes": [
-          "模型是定性教学状态表，不是现实数值预测软件。",
-          "受扰但保有植被、保持条件较好时，停压先保住水土条件，下一步在有更新来源的假设下恢复较多覆盖。",
-          "退化保持条件限制更新，低覆盖又维持侵蚀条件。",
-          "两种路径差异来自内部状态与给定规则，而非等待时间长短。",
-          "修复选项先改善保持条件并补充更新来源，只是模型条件。"
+          "学校让两边同时休息，取球改走石板路。",
+          "一处草变薄但根还在，另一处大半是裸土。",
+          "一块能护土，另一块露土让雨水带走泥和草苗。",
+          "小角补表土并护住松土，再给草一个扎根机会。",
+          "几场雨后小角出现新草，别处的沟还在。"
         ],
         "mapping": [
-          "状态转移表 → 所有推演必须遵守的给定规则。",
-          "两个“压力=无”画面 → 排除外部压力仍不同这一点。",
-          "被删除的唯一“等待”按钮 → 行为选择被内部反馈状态改变。",
-          "两个恢复按钮 → 模型中不同条件对应的可选路径。"
+          "草根和表土仍在 → 停踩以后可继续支持新草。",
+          "冲走的泥和苗 → 少草使下一次更容易流失。"
         ],
-        "boundary": "这是定性教学模型，不是某片真实草地的测量或阈值估计。慢恢复、长期低位和跨越不可逆临界点不是同义词；真实反馈强度、阈值范围和恢复措施需要多条件、长期证据。韧性也不要求数量恒定或回到原状最快。",
-        "reflection": "如果两种状态都已经没有外部压力，为什么还必须看内部覆盖与表土/水分反馈，才能判断“等待”是否可能让模型回到较高覆盖？"
+        "boundary": "真实地点的反应还受土质、坡度、天气和更新来源影响。两块地的一次比较不能独自证明一定跨过了临界点、不能复原或已全部恢复。",
+        "reflection": "海滨步道改线后，两处沙丘都不用再承受踩踏，只有一处很快长回了草。接下来会看什么，怎样小范围验证？"
       },
       "referencesZh": [
         {
@@ -1548,47 +1480,43 @@
           "use": "支持扰动中维持核心功能、结构、身份和反馈，以及多状态、吸引域与阈值等概念；同时支持不能仅凭短期未恢复认定精确不可逆临界点。"
         }
       ],
-      "title": "After the Pressure Is Turned Off",
-      "summary": "Cen Yu needs to set the default recovery control for a qualitative grassland teaching model. The model does not calculate real percentages; instead, explicit state-transition rules represent feedback among vegetation cover, soil/water retention, and new plant establishment. Setting external pressure to 0 can produce different possible trajectories from different internal states.",
+      "title": "The Lawn on Either Side of the Rope",
+      "summary": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?",
       "storyParagraphs": [
-        "Cen Yu needs to set a default recovery button for a grassland teaching model. In front of her is a qualitative transition table: cover is “higher,” “disturbed but with vegetation remaining,” or “sparse”; soil and water retention is “better” or “degraded”; external pressure is “present” or “absent.” The table demonstrates changes under assumed rules rather than forecasting a real grassland. She plans to let users turn off pressure and press “wait,” but first needs to test which states that button works for.",
-        "The first row starts at “disturbed cover with vegetation remaining, retention better.” The model assumes that after pressure is removed, the remaining vegetation protects the soil, keeping retention better in the first step. In the next step, those conditions and an existing source of new growth move cover to higher. Cen Yu follows the two arrows and exchanges the “disturbed” card for “higher.” The state changes while retaining the conditions for renewal, so the combination can then maintain itself.",
-        "She then switches to “cover sparse, retention degraded” and removes the pressure again. This row assumes that bare-ground erosion keeps retention degraded, and that these soil and water conditions cannot support enough new growth; cover remains sparse at the next step. Cen Yu moves both state cards into the next column without changing either label. Another step leaves the same combination. The reasons for the loop are written on its two arrows.",
-        "External pressure is 0 in both screens. One card changed in the first row, while both cards in the second followed the arrows back to their old positions. Cen Yu places the default “wait” button beside the second row and presses it again; there is still no rule that changes either card. She drags the button out of the default area and makes users select the internal state first. “Pressure off” no longer lets them skip that step.",
-        "She adds a separate model option for the sparse state: “repair feedback conditions.” The intervention first improves soil and water retention and supplies a source of new growth; at the next step, with no external pressure and those conditions assumed to persist, cover changes to higher. She draws the intervention arrow outside the loop, separate from “wait directly.” Two positive relationships alone would not give this result; changing the conditions is an explicit step in the table.",
-        "The final interface keeps two recovery choices: “wait directly” and “repair feedback conditions first,” and requires the user to select the current internal state before choosing. Cen Yu removes the “critical value” input box and leaves the state-transition table beside the two buttons."
+        "“Can we step on this side too?” a girl asked, hugging a volleyball. Ruth had just taken up the rope around the lawn by the wall. Across the paved path the other rope was still up, with bare soil showing beneath it. The girl looked at the practice schedule. “We waited all winter.”",
+        "Last autumn both classes had cut across the lawns to fetch balls. The patch by the wall had thinned, but there was still a mat of flattened grass. Pupils often stood waiting on the other patch, until it had only a few tufts left. The school rested both at the same time and sent everyone along the paved path. After closing them, Ruth added seed to the thinnest areas on both sides. She’d expected to take down both ropes in spring.",
+        "On Tuesday afternoon she waited on the porch for the rain to ease. On the wall side the water soaked in around the grass roots. Only a few drops reached the paving. Across the path, two shallow channels carried muddy water downhill. Later Ruth swept up a little heap of mud by the steps and found tiny grass seedlings in it, without a foothold. After every rain, the barest bit inside the white rope seemed a little bigger.",
+        "The caretaker asked her to hold off on reseeding the whole patch. In one corner they replaced the lost topsoil, covered the loose ground with a mat that let water through and sowed more grass. Only the lawn by the wall was open for spring practice, so the classes had to take turns. After a few rains, a fringe of grass had come up by the mat. Two little channels still marked the untreated ground beside it. The caretaker wanted to give the new grass time before adding the trial corner to the playing area.",
+        "When it was time to fetch the balls again, the girl ran down the paved path. As she passed the white rope she caught sight of a little green inside. She drew back the foot she’d raised to step over."
       ],
-      "overall": "Ecological resilience is the capacity to absorb disturbance and reorganize while retaining core function, structure, identity and feedback. Tipping points concern crossing boundaries between states. The assumed internal feedbacks here show why paths after pressure removal may differ; this qualitative table establishes no real tipping point or irreversibility.",
+      "overall": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?",
       "conceptName": "Ecological resilience and tipping points",
       "explanationParagraphs": [
-        "The qualitative rules state that greater vegetation cover supports soil/water retention, and better retention supports new establishment; sparse cover and degraded conditions can instead reinforce one another. Removing external pressure therefore need not produce the same pathway from every state.",
-        "“Repair feedback conditions” is only a state-transition assumption within the model. Slow recovery, remaining in a low state, and crossing a real irreversible threshold are different claims and should not be merged by this exercise."
+        "Ecological resilience concerns how much disturbance a system can absorb while keeping the structures, functions and relationships that sustain it. Once trampling stops, the patch with grass roots and topsoil can fill in. On the barer patch, rain carries away soil and seedlings, leaving more exposed ground for the next storm to erode. This feedback can make a return to the former state harder. The corner trial shows an early local change. It cannot locate a precise tipping point."
       ],
       "module": {
-        "intro": "Avoid false precision: state the internal states and each transition rule explicitly, then compare what the same pressure-removal action does from two different starting states.",
-        "diagramTitle": "With Pressure Absent in Both Cases, Why Can Two Internal States Move Differently?",
+        "intro": "Whether the grass can fill in again depends on which conditions for regrowth remain after the trampling stops.",
+        "diagramTitle": "Two lawns after the foot traffic stops",
         "diagramSteps": [
-          "Define qualitative states for cover, soil/water retention, and external pressure",
-          "State the transition rule linking higher cover, better retention, and establishment",
-          "State the mutually reinforcing rule for sparse cover and degraded retention",
-          "Set external pressure to absent in both internal states and advance the rules",
-          "Add the feedback-repair option without claiming a real threshold"
+          "Remove the same pressure",
+          "Compare what each patch retains",
+          "Follow a rainstorm on both sides",
+          "Change one part of the feedback",
+          "Distinguish an early response from recovery"
         ],
         "diagramStepNotes": [
-          "The model is a qualitative teaching state table, not a numerical forecasting model of a real ecosystem.",
-          "With disturbed but retained vegetation and better retention, pressure removal first preserves soil/water conditions, then renews higher cover under the assumed supply of new growth.",
-          "Degraded retention limits establishment, while sparse cover maintains erosion conditions.",
-          "The pathway difference comes from internal state and the stated rules, not simply from different waiting times.",
-          "The repair option first improves retention conditions and supplies an establishment source; it remains only a model condition."
+          "The school rests both lawns and sends pupils along the paving.",
+          "Roots remain on one patch, while the other is mostly bare.",
+          "One patch holds soil in place. The other loses soil and seedlings in runoff.",
+          "They replace and protect the topsoil in one corner before sowing again.",
+          "New grass appears by the mat while channels remain on the untreated ground."
         ],
         "mapping": [
-          "State-transition table → the explicit rules every model trajectory must follow.",
-          "Two screens with pressure absent → the fact that external pressure is removed in both cases.",
-          "Deleted single “wait” button → the action choice changed by internal feedback state.",
-          "Two recovery buttons → different model pathways corresponding to different conditions."
+          "Remaining roots and topsoil can support regrowth once trampling stops.",
+          "Washed-off soil and seedlings show how sparse cover can leave the patch more exposed next time."
         ],
-        "boundary": "This is a qualitative teaching model, not measurements from a real grassland or an estimate of a threshold. Slow recovery, persistent low state, and crossing an irreversible tipping point are not synonyms. Real feedback strength, threshold ranges, and recovery interventions require long-term evidence across multiple conditions. Resilience also does not require constant abundance or the fastest return to an earlier state.",
-        "reflection": "If external pressure is absent in both cases, why must you still inspect the internal cover and soil/water feedback before deciding whether “wait” can move the model back toward higher cover?"
+        "boundary": "Responses also depend on soil, slope, weather and sources of regrowth. A comparison of two patches cannot by itself prove a threshold was crossed, recovery impossible or recovery complete.",
+        "reflection": "Foot traffic is diverted away from two dunes, but grass returns quickly to only one. What would you look for next, and what small comparison could help test your explanation?"
       },
       "references": [
         {
