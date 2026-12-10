@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.418";
+const appVersion = "0.1.419";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15995,7 +15995,8 @@ const storyThemeSongIds = {
   "0312-collective-action-problem": "a06bf8c3-7933-4ec1-9d93-3e83e90196db",
   "0921-universal-design": "5ecb7028-f17e-4a2d-b53f-30fb23037055",
   "0214-tacit-knowledge": "3a520734-bb86-4b44-bcd3-32da6f7f695f",
-  "0713-grid-balancing": "5bd90955-11a1-46a3-a260-1c049c051491"
+  "0713-grid-balancing": "5bd90955-11a1-46a3-a260-1c049c051491",
+  "0021-orthographic-mapping": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -19065,6 +19066,27 @@ const categoryGroupSongEditions = {
         "zh": "读写与计算能力",
         "en": "Literacy and numeracy"
       }
+    },
+    {
+      "id": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9",
+      "title": "199 By Ear, By Sight - MapKAI - Literacy and numeracy - Orthographic mapping",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《面包店门口那块纸板》创作。",
+        "en": "A story-theme song for The Sign Outside the Bakery."
+      },
+      "style": {
+        "zh": "原声流行 · 当代民谣唱法 · 原始歌词",
+        "en": "Acoustic pop with contemporary folk phrasing · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "读写与计算能力",
+        "en": "Literacy and numeracy"
+      }
     }
   ],
   "003": [
@@ -21399,7 +21421,8 @@ const categorySongTopicLabelsZh = {
   "Collective action problem": "集体行动困境",
   "Universal design": "通用设计",
   "Tacit knowledge": "默会知识",
-  "Grid balancing": "电网平衡"
+  "Grid balancing": "电网平衡",
+  "Orthographic mapping": "正字法映射"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21711,6 +21734,9 @@ const categorySongEditionFieldCodes = {
   ],
   "5bd90955-11a1-46a3-a260-1c049c051491": [
     "0713"
+  ],
+  "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9": [
+    "0021"
   ]
 };
 
@@ -24968,7 +24994,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.418").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.419").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

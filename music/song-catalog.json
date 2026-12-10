@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 199,
+  "nextNumber": 200,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2526,6 +2526,19 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "198 Keep That Light On - MapKAI - Electricity and energy - Grid balancing"
+    },
+    {
+      "id": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9",
+      "number": 199,
+      "numberLabel": "199",
+      "songName": "By Ear, By Sight",
+      "subjectName": "Literacy and numeracy",
+      "canonicalSubjectName": "Literacy and numeracy",
+      "conceptName": "Orthographic mapping",
+      "createdAt": "2026-12-10T19:18:44.985Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "199 By Ear, By Sight - MapKAI - Literacy and numeracy - Orthographic mapping"
     }
   ]
 }
