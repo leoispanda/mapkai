@@ -11546,91 +11546,81 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0416",
     "fieldTitle": "Wholesale and retail sales",
     "fieldTitleZh": "批发与零售销售",
-    "title": "The Brake Rotors on the Shelf",
-    "titleZh": "架子上的刹车碟",
-    "summary": "After switching to deliveries every two weeks, Mira hears that three repair shops are waiting for stock. The next purchase order is still unsent.",
-    "summaryZh": "补货单改成两周一批后，米拉收到了三家维修店等货的消息，下一张采购单还没发出。",
+    "title": "A Bike Waiting on the Stand",
+    "titleZh": "车在修理架上等",
+    "summary": "There are plenty of boxes on the shelf, but the mechanic can’t find the one he needs. Mira has to rethink how she keeps less money tied up in stock.",
+    "summaryZh": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。",
     "storyParagraphs": [
-      "In the first week of April, Mira spread the replenishment order for the current quarter for the e-bike brake-rotor category across the warehouse desk. For that same category and using the same cost basis, first-quarter opening inventory was €15,000, closing inventory was €9,000, and cost of goods sold for the quarter was €48,000. She wanted to reduce the amount of cash tied up in stock, so she used a simple opening-and-closing average as an approximation: average inventory €12,000, giving first-quarter inventory turnover of €48,000 ÷ €12,000 = 4 times.",
-      "Mira wrote 90 ÷ 4 ≈ 22.5 days in the corner of the first-quarter report, using 90 days for this calculation. She placed the supplier’s normal lead time and everyday demand for the common sizes beside the replenishment order, selecting this category for a limited trial. The large monthly batch on the original order became a delivery every two weeks; slow-moving sizes were reduced first, and fast-moving sizes were also trimmed by one layer. She sent out the April trial order and left the first-quarter turnover of 4 on the old report.",
-      "After two weeks of the trial, warehouse occupancy was indeed lower, but the two most common sizes each went out of stock for two days. An urgent order from the repair shop North Bridge Cycles had to wait that day, and two other repair shops also faced delays. One of them bought elsewhere rather than risk postponing a customer handover. Mira had been about to cut the next order again, but stopped her pen when she saw the lost purchase and the three waiting orders.",
-      "She kept the two-week cycle but raised the minimum stock level for the two fast-moving sizes, while leaving the slower sizes at the lower quantities. Using the same cost basis, she re-totaled the revised purchase order and estimated that the inventory investment would still be lower than under the old monthly-batch plan, but she no longer reduced every size by the same proportion. Supplier lead time stayed as written on the order, but she added stock back for the two fast-moving sizes.",
-      "At month-end review, Mira still kept the Q1 turnover of 4 and the 22.5-day figure on the first page. Beside them she recorded that each of the two sizes had been out of stock for two days, three repair shops had waited, one had bought elsewhere, along with margins by size and supplier lead time. She also reviewed several in-week inventory snapshots because the €12,000 average based only on €15,000 opening and €9,000 closing inventory could not show the movement in between. The write-off field was still blank; she left it to be completed after the stock check.",
-      "Before placing the next order, Mira rewrote the minimum stock levels for the two fast-moving brake rotors on their shelf cards. The purchase order still said “every two weeks,” but one fast-moving quantity she had previously cut was added back by one layer."
+      "Dan pushed the box back. “That one won’t fit. The bike’s still on the stand, and she needs to ride it home after work.” Mira crouched down and felt all the way to the back of the shelf. Her fingers found a wad of packing paper. There was a whole row of the size next to it. Dan called another supplier from the counter. They had the one he needed. He put his phone away and left.",
+      "Mira sold bike parts to repair shops. The warehouse used to take one delivery of brake discs a month. She’d switched to deliveries every two weeks and cut back on every size. Carrying less stock left more cash in the business. Two weeks in, the two sizes mechanics asked for most had sold out. A few boxes next to them hadn’t moved.",
+      "She spread last quarter’s report on the counter. The discs she’d sold had cost the warehouse €48,000. On the shelf, she’d held about €12,000 worth on average, at cost. So she’d sold four times what she kept in stock on average. She started to put that figure next to this month’s, then pushed the report away. The trial was only two weeks old. Dan’s order wasn’t in the sales figures either.",
+      "Mira called the supplier and confirmed they could still deliver every two weeks. She added a few discs of each popular size to the order and kept the quantities down for the boxes gathering dust. Her boss looked at the new order. “That leaves us a little less cash.” Mira nodded and asked for half an hour on each delivery day to count what was left from the previous shipment, especially the popular sizes.",
+      "The next shipment arrived and Dan came in for the same size. Mira handed him a box and asked if he had another bike on the stand. He checked the number. “Haven’t put it up yet. I wanted to see if you had one first.”"
     ],
     "storyParagraphsZh": [
-      "四月第一周，米拉把电助力车刹车碟这一品类的这一季度补货单摊在仓库桌上。第一季度同一品类、同一成本口径下，期初库存15,000欧元、期末9,000欧元，同期销售成本48,000欧元。她想少压一些库存资金，于是先用期初期末简单平均作近似：平均12,000，第一季度周转48,000÷12,000=4次。",
-      "米拉在第一季度报表页角写下90÷4≈22.5天，暂按90天作这次换算。她又把供应商正常交期和常用规格的日常需求放到补货单旁，选出这一品类作小范围试行。原单上每月一次的大批量被改成两周一批，慢动规格先减量，快销规格也暂时压低一层。她发出了这张四月试行单，把第一季度的4次周转留在旧报表上。",
-      "试行两周后，仓库占用确实下降，但两个最常用规格分别各断货两天。维修店“北桥车房”的急单当天只能等，另外两家维修店也遇到延迟，其中一家为了不耽误交车，临时转去别家采购。米拉原本正准备继续减少下一批数量，看到转购记录和三个等待订单后，把笔停在采购单上。",
-      "她保留两周一批，却把两个快销规格的最低库存线往上调，慢动规格仍维持较低数量。她按同一成本口径重新汇总新版采购单，预计占用库存资金仍低于原来的月批量方案，但不再让所有规格按同一幅度下降。供应商交期仍照旧写在单上，两个快销规格的数量却被她加了回来。",
-      "月底复盘时，米拉仍把第一季度4次周转和22.5天留在首页，同时并列记录两个规格各两天缺货、三家维修店等待、一家转购、各规格毛利和供应交期。她又补看了几次周内库存快照，因为只用期初15,000和期末9,000得到的12,000平均数看不到中间波动。报废一栏还空着，她留待清点确认后再填。",
-      "下一次下单前，米拉把两个快销刹车碟的最低库存线重新写到货架卡上。采购单仍标着“两周一批”，其中一个原本被删减的快销数量被加回一层。"
+      "老何把纸盒推回来。「这个装不上。客人的车还在架上，她下班得骑回去。」米拉蹲下去，把那格掏到底，只摸到一小团包装纸。旁边那种刹车碟倒有一排。老何当着她的面给另一家供货商打电话。听见有货，他收起手机就走了。",
+      "米拉做自行车配件批发。以前仓库一个月进一批碟片，她刚换成每两周进一批，还把每种都减了一层。架上少压一点货，手头就多留一点现金。试了两星期，修理店最常要的两种先卖光了，旁边几盒却没挪过地方。",
+      "她把上季的报表摊到柜台。上季卖出去的碟片，进货成本合计四万八千欧元。架上平均存着约一万二千欧元的货。四万八对一万二，等于一季卖掉了四份这样的库存。她刚想拿这个数跟本月比，又把报表推开了。现在才试了两个星期。老何那一单也没进销售记录。",
+      "米拉给供货商打电话，确认还是两个星期一送。她把常用的两种每种加回几只，边上落灰的那几种照旧少订。老板看了看新单。「那手头得少留点钱了。」米拉点头，先问他每隔两周收货时能不能腾半小时清点，看看常用的两种到下一批来之前还剩多少。",
+      "下一批到了，老何又来问同一种。米拉抽出一只盒子递给他，问是不是又有车在架上。老何低头看了一眼编号。「还没推上去。我得先看看你这儿有没有。」"
     ],
     "conceptName": "Inventory turnover",
     "conceptNameZh": "库存周转",
     "explanationParagraphs": [
-      "Inventory turnover is commonly calculated as cost of goods sold for a period divided by average inventory measured at cost for the same period. Here, only the Q1 e-bike brake-rotor category is used: €48,000 ÷ [(€15,000 + €9,000)/2] = 4 times. Using 90 days for the calculation, inventory days are about 90 ÷ 4 = 22.5 days.",
-      "An opening-and-closing average is only an approximation. It does not prove actual turnover after the April trial and cannot determine replenishment frequency on its own. Turnover changes must be viewed alongside stockouts, lead time, margin, write-offs, and service levels."
+      "Inventory turnover usually divides the cost of goods sold by average inventory at cost over the same period. Last quarter the brake discs sold cost €48,000, against average inventory of about €12,000, or four turns. A two-week trial cannot be compared directly with a full quarter. When shelves run empty, sales can miss some demand, so a restocking decision also needs lead times, stockouts and demand for each size."
     ],
     "explanationParagraphsZh": [
-      "库存周转通常用同期间销售成本÷成本计价平均库存。本例只看Q1电助力车刹车碟品类：48,000÷[(15,000＋9,000)/2]＝4次；按演算90天计算，库存天数约90÷4＝22.5天。",
-      "期初期末平均只是近似，不能证明四月试行后的真实周转，也不能单独决定补货频率。周转变化必须和缺货、交期、毛利、报废及服务水平一起观察。"
+      "库存周转率通常用同一期间的销售成本除以按成本计价的平均库存。上季卖出的碟片进货成本是 48,000 欧元，平均库存约 12,000 欧元，周转约四次。试行两周不能直接跟一个季度相比。货架空了会使销售记录漏掉一部分需求，补货还要看交期、缺货和各规格的实际需求。"
     ],
-    "overall": "Inventory turnover relates cost of goods sold to average inventory over the same period. It helps assess cash tied up, while replenishment decisions also depend on size-level demand, lead time, and stockouts: one less layer of stock may mean another day of waiting for a customer.",
-    "overallZh": "库存周转把同期间销售成本与平均库存放在一起。它能帮助检查资金占用，补货决定还要结合规格需求、交期和缺货：少留一层货，可能也意味着让客户多等一天。",
+    "overall": "There are plenty of boxes on the shelf, but the mechanic can’t find the one he needs. Mira has to rethink how she keeps less money tied up in stock.",
+    "overallZh": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。",
     "module": {
-      "intro": "Inventory turnover should be calculated with data from the same period, category, and cost basis. A historical ratio can help motivate a replenishment trial, but it cannot by itself prove that a new plan is faster or better.",
-      "diagramTitle": "How Q1 turnover feeds into a limited replenishment trial",
+      "intro": "Compare the cost of what sold with the inventory usually on hand, then check for business the sales figures missed.",
+      "diagramTitle": "Why is that shelf empty?",
       "diagramSteps": [
-        "Fix the same category, period, and cost basis",
-        "Approximate average inventory from opening and closing inventory",
-        "Calculate Q1 turnover and approximate inventory days",
-        "Use cash tied up, lead time, and demand to run a limited trial",
-        "Use stockouts and service outcomes to revise the next purchase order"
+        "Look for a sale that didn’t happen",
+        "Find a complete comparison period",
+        "Use the same cost basis",
+        "Check what the figure leaves out",
+        "Restock according to demand"
       ],
       "diagramStepNotes": [
-        "Q1 covers only the e-bike brake-rotor category: cost of goods sold €48,000, opening inventory €15,000, and closing inventory €9,000, all measured at cost.",
-        "Average inventory ≈ (€15,000 + €9,000)/2 = €12,000; the two-point average is only a simplified approximation.",
-        "€48,000/€12,000 = 4 times; using 90 days, 90/4 = 22.5 days. This describes Q1 only.",
-        "Mira combines that figure with cash tied up, normal lead time, and size-level demand to trial two-week replenishment rather than translating turnover of 4 directly into an “optimal two weeks.”",
-        "After the two fast-moving sizes are each out of stock for two days, she raises their minimum levels and continues tracking stockouts, lead time, margins, write-offs, and inventory snapshots."
+        "Dan needs a common size, but there are only boxes of a slower-selling size.",
+        "Last quarter’s discs sold cost €48,000, with about €12,000 in stock on average.",
+        "€48,000 divided by €12,000 gives about four turns for the quarter.",
+        "The trial is only two weeks old, and the lost sale never appears in the figures.",
+        "Two-week deliveries continue. Mira raises stock of the popular sizes and keeps less of the slow ones."
       ],
       "mapping": [
-        "€48,000 cost of goods sold → Q1 turnover numerator for the brake-rotor category.",
-        "€15,000 and €9,000 → opening and closing inventory for the same category at cost.",
-        "4 times and 22.5 days → approximate Q1 historical turnover and inventory days, not April trial results.",
-        "Each of two sizes out of stock for two days → visible service cost of the small-batch trial.",
-        "Higher minimum level for fast movers → restored buffer while keeping the two-week cycle."
+        "Cost of discs sold ÷ average inventory at cost → Turns for the same period.",
+        "The order that went elsewhere → Demand missing from the sales records."
       ],
-      "boundary": "Inventory turnover should not substitute sales revenue for cost of goods sold, and a low inventory figure on one day should not stand for an entire period. Opening-and-closing average inventory is only an approximation; when inventory fluctuates materially, more observation points are needed. Higher turnover can coincide with stockouts, expediting costs, or margin changes. Write-offs should also be tracked, but when no actual write-off result exists it should not be assumed to be zero or treated as evidence of improvement.",
-      "reflection": "If next quarter’s turnover rises but stockouts of fast-moving sizes and customer purchases elsewhere also increase, which inventory buffers would you keep?"
+      "boundary": "Average inventory is an estimate. Opening and closing balances can miss changes within the period. A faster turnover figure alone does not establish that service or profit improved.",
+      "reflection": "A bakery sold flour that cost it €900 in January and kept €300 worth on average. The February sales cost is the same, but average stock fell and the shop ran out twice. What would you calculate, then check?"
     },
     "moduleZh": {
-      "intro": "库存周转要用同一期间、同一品类、同一成本口径的数据计算；得到的历史比率可以帮助提出补货试验，但不能直接证明新方案更快或更优。",
-      "diagramTitle": "Q1周转率怎样进入一次小范围补货试行",
+      "intro": "用已卖的货和平均存货比较，再看看账上漏掉了哪些没能做成的生意。",
+      "diagramTitle": "那一格为什么空了",
       "diagramSteps": [
-        "锁定同一品类、期间和成本口径",
-        "用期初期末库存近似平均库存",
-        "计算Q1周转率和演算库存天数",
-        "结合资金占用、交期与需求做小范围试行",
-        "用缺货与服务结果修正下一张采购单"
+        "先找没卖成的单",
+        "查一个完整期间",
+        "按同一成本口径算",
+        "看数字没说什么",
+        "按实际需求补货"
       ],
       "diagramStepNotes": [
-        "Q1仅看电助力车刹车碟：销售成本48,000，期初15,000、期末9,000，均按成本计价。",
-        "平均库存≈(15,000＋9,000)/2＝12,000；两端平均只是简化近似。",
-        "48,000/12,000＝4次；按90天演算，90/4＝22.5天，这只描述Q1。",
-        "米拉据此结合资金占用、正常交期与规格需求，试行两周一批，而非把4次直接转换成“最优两周”。",
-        "两个快销规格分别各断货两天后，她提高最低库存线，并继续跟踪缺货、交期、毛利、报废和库存快照。"
+        "老何需要常用规格，货架上只剩卖得慢的。",
+        "上季已售碟片成本 48,000 欧元，平均库存约 12,000 欧元。",
+        "48,000 ÷ 12,000 约等于一季四次。",
+        "试行只过了两周，丢掉的订单没有计入销量。",
+        "两周一批照旧，常用碟加回几只，慢动的继续少订。"
       ],
       "mapping": [
-        "48,000欧元销售成本 → Q1该刹车碟品类的周转分子。",
-        "15,000与9,000欧元 → 同品类期初期末成本库存。",
-        "4次与22.5天 → Q1历史周转近似，不是四月试行结果。",
-        "两个规格各断货两天 → 小批量试行的可见服务代价。",
-        "提高快销最低线 → 在保留两周补货的同时恢复缓冲。"
+        "卖出碟片的进货成本 ÷ 平均库存成本 → 同一期间的周转次数。",
+        "没货后去了别家的一单 → 销售账看不到的需求。"
       ],
-      "boundary": "库存周转不能用销售收入替代销售成本，也不能用某一日低库存代表整个期间。期初期末平均只是近似，波动明显时需要更多观察点。更高周转可能伴随缺货、加急成本或毛利变化；报废也应跟踪，但没有实绩时不能假定为零或当作改善证据。",
-      "reflection": "如果下一季度周转率升高，但快销规格的缺货和客户转购也增加，你会保留哪些库存缓冲？"
+      "boundary": "平均库存是估算。用期初期末两点会漏掉中间变化。较快的周转并不能单凭一个数字证明交货更可靠或者整体赚得更多。",
+      "reflection": "面包店一月卖出面粉的成本是 900 欧元，月均存货 300 欧元。二月数字相同，库存却更低，还发生过断货。看这两月该算什么、再查什么？"
     },
     "mode": "mechanism-explainer",
     "status": "approved",
@@ -11657,10 +11647,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "In the first week of April, Mira spread the replenishment order for the current quarter for the e-bike brake-rotor category across the warehouse desk. For that same category and using the same cost basis, first-quarter opening inventory was €15,000, closing inventory was €9,000, and cost of goods sold for the quarter was €48,000. She wanted to reduce the amount of cash tied up in stock, so she used a simple opening-and-closing average as an approximation: average inventory €12,000, giving first-quarter inventory turnover of €48,000 ÷ €12,000 = 4 times.\n\nMira wrote 90 ÷ 4 ≈ 22.5 days in the corner of the first-quarter report, using 90 days for this calculation. She placed the supplier’s normal lead time and everyday demand for the common sizes beside the replenishment order, selecting this category for a limited trial. The large monthly batch on the original order became a delivery every two weeks; slow-moving sizes were reduced first, and fast-moving sizes were also trimmed by one layer. She sent out the April trial order and left the first-quarter turnover of 4 on the old report.\n\nAfter two weeks of the trial, warehouse occupancy was indeed lower, but the two most common sizes each went out of stock for two days. An urgent order from the repair shop North Bridge Cycles had to wait that day, and two other repair shops also faced delays. One of them bought elsewhere rather than risk postponing a customer handover. Mira had been about to cut the next order again, but stopped her pen when she saw the lost purchase and the three waiting orders.\n\nShe kept the two-week cycle but raised the minimum stock level for the two fast-moving sizes, while leaving the slower sizes at the lower quantities. Using the same cost basis, she re-totaled the revised purchase order and estimated that the inventory investment would still be lower than under the old monthly-batch plan, but she no longer reduced every size by the same proportion. Supplier lead time stayed as written on the order, but she added stock back for the two fast-moving sizes.\n\nAt month-end review, Mira still kept the Q1 turnover of 4 and the 22.5-day figure on the first page. Beside them she recorded that each of the two sizes had been out of stock for two days, three repair shops had waited, one had bought elsewhere, along with margins by size and supplier lead time. She also reviewed several in-week inventory snapshots because the €12,000 average based only on €15,000 opening and €9,000 closing inventory could not show the movement in between. The write-off field was still blank; she left it to be completed after the stock check.\n\nBefore placing the next order, Mira rewrote the minimum stock levels for the two fast-moving brake rotors on their shelf cards. The purchase order still said “every two weeks,” but one fast-moving quantity she had previously cut was added back by one layer.",
-    "storyBodyZh": "四月第一周，米拉把电助力车刹车碟这一品类的这一季度补货单摊在仓库桌上。第一季度同一品类、同一成本口径下，期初库存15,000欧元、期末9,000欧元，同期销售成本48,000欧元。她想少压一些库存资金，于是先用期初期末简单平均作近似：平均12,000，第一季度周转48,000÷12,000=4次。\n\n米拉在第一季度报表页角写下90÷4≈22.5天，暂按90天作这次换算。她又把供应商正常交期和常用规格的日常需求放到补货单旁，选出这一品类作小范围试行。原单上每月一次的大批量被改成两周一批，慢动规格先减量，快销规格也暂时压低一层。她发出了这张四月试行单，把第一季度的4次周转留在旧报表上。\n\n试行两周后，仓库占用确实下降，但两个最常用规格分别各断货两天。维修店“北桥车房”的急单当天只能等，另外两家维修店也遇到延迟，其中一家为了不耽误交车，临时转去别家采购。米拉原本正准备继续减少下一批数量，看到转购记录和三个等待订单后，把笔停在采购单上。\n\n她保留两周一批，却把两个快销规格的最低库存线往上调，慢动规格仍维持较低数量。她按同一成本口径重新汇总新版采购单，预计占用库存资金仍低于原来的月批量方案，但不再让所有规格按同一幅度下降。供应商交期仍照旧写在单上，两个快销规格的数量却被她加了回来。\n\n月底复盘时，米拉仍把第一季度4次周转和22.5天留在首页，同时并列记录两个规格各两天缺货、三家维修店等待、一家转购、各规格毛利和供应交期。她又补看了几次周内库存快照，因为只用期初15,000和期末9,000得到的12,000平均数看不到中间波动。报废一栏还空着，她留待清点确认后再填。\n\n下一次下单前，米拉把两个快销刹车碟的最低库存线重新写到货架卡上。采购单仍标着“两周一批”，其中一个原本被删减的快销数量被加回一层。",
-    "explanation": "Inventory turnover is commonly calculated as cost of goods sold for a period divided by average inventory measured at cost for the same period. Here, only the Q1 e-bike brake-rotor category is used: €48,000 ÷ [(€15,000 + €9,000)/2] = 4 times. Using 90 days for the calculation, inventory days are about 90 ÷ 4 = 22.5 days.\n\nAn opening-and-closing average is only an approximation. It does not prove actual turnover after the April trial and cannot determine replenishment frequency on its own. Turnover changes must be viewed alongside stockouts, lead time, margin, write-offs, and service levels.",
-    "explanationZh": "库存周转通常用同期间销售成本÷成本计价平均库存。本例只看Q1电助力车刹车碟品类：48,000÷[(15,000＋9,000)/2]＝4次；按演算90天计算，库存天数约90÷4＝22.5天。\n\n期初期末平均只是近似，不能证明四月试行后的真实周转，也不能单独决定补货频率。周转变化必须和缺货、交期、毛利、报废及服务水平一起观察。"
+    "storyBody": "Dan pushed the box back. “That one won’t fit. The bike’s still on the stand, and she needs to ride it home after work.” Mira crouched down and felt all the way to the back of the shelf. Her fingers found a wad of packing paper. There was a whole row of the size next to it. Dan called another supplier from the counter. They had the one he needed. He put his phone away and left.\n\nMira sold bike parts to repair shops. The warehouse used to take one delivery of brake discs a month. She’d switched to deliveries every two weeks and cut back on every size. Carrying less stock left more cash in the business. Two weeks in, the two sizes mechanics asked for most had sold out. A few boxes next to them hadn’t moved.\n\nShe spread last quarter’s report on the counter. The discs she’d sold had cost the warehouse €48,000. On the shelf, she’d held about €12,000 worth on average, at cost. So she’d sold four times what she kept in stock on average. She started to put that figure next to this month’s, then pushed the report away. The trial was only two weeks old. Dan’s order wasn’t in the sales figures either.\n\nMira called the supplier and confirmed they could still deliver every two weeks. She added a few discs of each popular size to the order and kept the quantities down for the boxes gathering dust. Her boss looked at the new order. “That leaves us a little less cash.” Mira nodded and asked for half an hour on each delivery day to count what was left from the previous shipment, especially the popular sizes.\n\nThe next shipment arrived and Dan came in for the same size. Mira handed him a box and asked if he had another bike on the stand. He checked the number. “Haven’t put it up yet. I wanted to see if you had one first.”",
+    "storyBodyZh": "老何把纸盒推回来。「这个装不上。客人的车还在架上，她下班得骑回去。」米拉蹲下去，把那格掏到底，只摸到一小团包装纸。旁边那种刹车碟倒有一排。老何当着她的面给另一家供货商打电话。听见有货，他收起手机就走了。\n\n米拉做自行车配件批发。以前仓库一个月进一批碟片，她刚换成每两周进一批，还把每种都减了一层。架上少压一点货，手头就多留一点现金。试了两星期，修理店最常要的两种先卖光了，旁边几盒却没挪过地方。\n\n她把上季的报表摊到柜台。上季卖出去的碟片，进货成本合计四万八千欧元。架上平均存着约一万二千欧元的货。四万八对一万二，等于一季卖掉了四份这样的库存。她刚想拿这个数跟本月比，又把报表推开了。现在才试了两个星期。老何那一单也没进销售记录。\n\n米拉给供货商打电话，确认还是两个星期一送。她把常用的两种每种加回几只，边上落灰的那几种照旧少订。老板看了看新单。「那手头得少留点钱了。」米拉点头，先问他每隔两周收货时能不能腾半小时清点，看看常用的两种到下一批来之前还剩多少。\n\n下一批到了，老何又来问同一种。米拉抽出一只盒子递给他，问是不是又有车在架上。老何低头看了一眼编号。「还没推上去。我得先看看你这儿有没有。」",
+    "explanation": "Inventory turnover usually divides the cost of goods sold by average inventory at cost over the same period. Last quarter the brake discs sold cost €48,000, against average inventory of about €12,000, or four turns. A two-week trial cannot be compared directly with a full quarter. When shelves run empty, sales can miss some demand, so a restocking decision also needs lead times, stockouts and demand for each size.",
+    "explanationZh": "库存周转率通常用同一期间的销售成本除以按成本计价的平均库存。上季卖出的碟片进货成本是 48,000 欧元，平均库存约 12,000 欧元，周转约四次。试行两周不能直接跟一个季度相比。货架空了会使销售记录漏掉一部分需求，补货还要看交期、缺货和各规格的实际需求。"
   },
   {
     "id": "0416-bullwhip-effect",
@@ -11670,48 +11660,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Wholesale and retail sales",
     "fieldTitleZh": "批发与零售销售",
     "mode": "mechanism-explainer",
-    "title": "Four Filter Cartridges Spill onto the Overflow Rack",
-    "summary": "Sales of Type A water-filter cartridges rise by only four units for one week, yet the next delivery contains twenty-eight. Xu Cen puts four on the temporary overflow rack and traces the replenishment rule that produced the order.",
+    "title": "Four Filters That Didn’t Fit",
+    "summary": "Customers bought twenty-four filters last week, but twenty-eight arrive. The warehouse wants to know whether it should put more cartons aside for the next order.",
     "storyParagraphs": [
-      "Before opening on Monday of Week 3, the upstream warehouse delivers 28 Type A water-filter cartridges. The store’s main shelf can hold at most 40 units, and 16 are still on hand before the delivery. Once all 28 arrive, on-hand inventory becomes 44, so four have to go onto the overflow rack beside it. Customers bought only 24 the previous week. Xu Cen worries that the replenishment sheet may be wrong and brings the delivery note and the previous weeks’ records to the store manager.",
-      "The store has been using the same simplified policy throughout. Lead time is fixed at one week, and each week begins with the full arrival of the previous week’s order. There are no backorders. At the end of each week, the store forecasts the next week using the average of the two most recent actual sales figures and replenishes inventory position to twice that forecast. Inventory position equals on-hand inventory plus outstanding orders not yet received minus backorders. Before Week 1, on-hand inventory is 40, pipeline inventory is 0, backorders are 0, and the two earlier weeks both had sales of 20.",
-      "After selling 20 in Week 1, on-hand inventory falls to 20. The forecast remains 20 and the target inventory position is 40, so the store orders 20 at the end of the week. Those 20 arrive at the start of Week 2, restoring on-hand inventory to 40. Week 2 sales are 24, leaving 16. The average of the two most recent weeks, 20 and 24, becomes 22, so the target inventory position rises from 40 to 44.",
-      "Before the Week 2 order is placed, pipeline inventory and backorders are both zero, so target 44 minus on-hand 16 gives an order of 28. Xu Cen separates it into two parts: 24 replace what was sold that week, while another four reflect the target inventory position rising from 40 to 44. Once the order is placed, inventory position returns to 44. At the start of Week 3, all 28 arrive: 16 + 28 = 44, with 40 on the main shelf and four on the overflow rack in front of her.",
-      "In Week 3, customers buy 20, leaving 24 on hand. The average of sales 24 and 20 is still 22, so the target remains 44 and the store orders 20. The main shelf can now hold all remaining stock, and Xu Cen moves the four cartridges off the overflow rack. The manager begins sending upstream two separate columns—final customer sales and store orders—while leaving the replenishment formula unchanged for now.",
-      "In Week 4, the 20 ordered units arrive at the start of the week, bringing on-hand inventory to 44. Customers buy 24, leaving 20. The forecast remains 22, so the store orders 24. Across the four weeks, customer sales are 20, 24, 20, 24, while store orders are 20, 28, 20, 24. Xu Cen copies the two columns onto the replenishment sheet, with the delivery note for 28 still clipped behind the records."
+      "Nina stood in front of the shelf with four water filters in her arms. All forty spaces were taken. The van had brought twenty-eight, and she’d signed for them, but customers had bought only twenty-four the week before. She set the four down on a trolley. Now the warehouse wanted a call back. Should they put a few more cartons aside for the shop’s next order?",
+      "Nina found the weekend order on her manager’s desk. Each weekend, the shop averaged the last two weeks’ sales. The whole order came on Monday. They aimed to have two weeks’ worth in stock after delivery in case more customers came in before the next van. When sales held at twenty filters a week, forty filled the shelf nicely.",
+      "Last week customers had bought four extra, taking sales to twenty-four. Her manager wrote down twenty and twenty-four. The average was now twenty-two a week. Under the same rule, the shop wanted forty-four after delivery. Nina pulled the delivery slip closer. They’d had sixteen left when they ordered. It took twenty-eight to get to forty-four. Twenty-four replaced what had gone out. The other four came from the shop raising the stock it wanted to keep.",
+      "This week customers bought twenty again. At the weekend, the two most recent weeks were still twenty-four and twenty, so the target stayed the same. Nina ordered just twenty. The warehouse had seen orders jump to twenty-eight and drop back to twenty. Customers had only ever bought four extra that one week.",
+      "By the weekend she had room on the shelf for the spare four. She put them away and sent the warehouse one column for actual sales and another for orders. The reply came back. “I thought you’d sold twenty-eight last week.”"
     ],
-    "overall": "The bullwhip effect refers to upstream order variability exceeding final-demand variability for the same product over the same periods. This example uses only demand-signal processing and forecast updating: the store updates its forecast from sales, and its order both replaces units sold and adds stock to meet the higher target, amplifying the order.",
+    "overall": "Customers bought twenty-four filters last week, but twenty-eight arrive. The warehouse wants to know whether it should put more cartons aside for the next order.",
     "conceptName": "Bullwhip effect",
     "explanationParagraphs": [
-      "Week 2 sales of 24 raise the forecast from 20 to 22 and the target inventory position from 40 to 44. Before ordering, on-hand inventory is 16, pipeline and backorders are zero, and inventory position is 16. The order is 44 − 16 = 28: 24 replaces sales and four raises the target.",
-      "For the same four weeks, sales variance is 4 and order variance is 11, a ratio of 11 / 4 = 2.75. The fifth diagram note shows the calculation. This ratio describes only these four weeks and cannot establish a long-run pattern.",
-      "Sharing final sales helps the warehouse distinguish customer demand from store orders, but the store still orders under its original forecast rule; amplification does not automatically disappear."
+      "The bullwhip effect occurs when orders sent upstream vary more than customer demand. Weekly sales at Nina’s shop normally run at 20 filters. Last week’s 24 sales lift the two-week average from 20 to 22 and its target stock from 40 to 44. The order of 28 replaces the 24 sold and adds another four to reach the new target. Four additional sales have produced eight additional orders relative to the usual 20."
     ],
     "module": {
-      "intro": "Hold the product and weekly periods fixed, and track on-hand inventory, pipeline inventory, sales, forecast, target inventory position, and orders separately.",
-      "diagramTitle": "How 20, 24, 20, 24 Produces Orders of 20, 28, 20, 24",
+      "intro": "Separate what people bought from what the shop ordered to see how four filters ended up off the shelf.",
+      "diagramTitle": "Where did the other four come from?",
       "diagramSteps": [
-        "Start with on-hand 40, pipeline 0, and backorders 0",
-        "Sell 20 in Week 1 and order 20",
-        "Receive 20 in Week 2, sell 24, and raise the forecast to 22",
-        "Subtract on-hand 16 from target 44 to get an order of 28",
-        "Continue for two more weeks and compare variability over the same four periods"
+        "Start at twenty sales a week",
+        "Add four actual sales",
+        "Raise the stock target",
+        "Send eight additional orders",
+        "Send both sets of figures"
       ],
       "diagramStepNotes": [
-        "Before Week 1, the two previous sales figures are both 20, so forecast = 20 and target inventory position = 40.",
-        "At the end of Week 1, on-hand inventory is 20 and pipeline is 0, so the store orders 20.",
-        "At the start of Week 2, on-hand is 40; after selling 24, 16 remain; forecast = (20 + 24) / 2 = 22.",
-        "Before ordering, pipeline and backorders are zero, so inventory position is 16. Then 44 − 16 = 28: 24 replaces sales and four raises the target; next week 16 + 28 = 44.",
-        "Across four weeks, mean sales = 22 and variance = (4 + 4 + 4 + 4) / 4 = 4; mean orders = 23 and variance = (9 + 25 + 9 + 1) / 4 = 11. The ratio is 11 / 4 = 2.75. Variance averages squared differences from each series mean; ranges 4 and 8 are visual aids only."
+        "Two weeks of stock means forty filters, just enough to fill the shelf.",
+        "The average of twenty and twenty-four is twenty-two.",
+        "The target reaches forty-four, and sixteen are on hand before the order.",
+        "The order of twenty-eight replaces twenty-four sales and adds four for the higher target.",
+        "Sales move back to twenty. With the average and stock target unchanged, the shop orders twenty."
       ],
       "mapping": [
-        "Four cartridges on the overflow rack → space occupied by stock above the earlier 40-unit target after the target rises.",
-        "Two-week moving average → the only demand-signal-processing mechanism used here.",
-        "Order of 28 → the combined result of replacing sales and raising the target.",
-        "Separate sales/order columns → allows the upstream warehouse to distinguish final demand from store ordering."
+        "Weekly sales → Filters customers actually bought.",
+        "Weekly orders → Replacements for sales plus any change to the stock target."
       ],
-      "boundary": "This original simplified policy shows forecast updating over only four weeks. It includes no promotions, minimum batch orders, rationing games, or stockouts. Variance compares variability over the same four periods; range is only a visual aid. These numbers do not establish a long-run pattern. Sharing sales can reduce information distortion, but amplification may remain if the store’s rule is unchanged.",
-      "reflection": "When an order of 28 appears while sales were only 24, how would you separate the “replace 24” component from the “extra 4” caused by the higher target so that an order jump is not mistaken for a demand jump?"
+      "boundary": "The example assumes no backorders and a full delivery every Monday. It illustrates one possible cause of amplification. Other forecasts, deliveries or sales can give different results. Sharing actual sales helps the warehouse interpret orders. It does not by itself change the shop’s ordering rule.",
+      "reflection": "A florist normally sells ten bunches a week, then sells fourteen. It stocks twice its average sales for the last two weeks, and six of the original twenty are still on hand. What does it order now, and what might the wholesaler infer from that order alone?"
     },
     "references": [
       {
@@ -11727,48 +11712,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the research framework on how forecasting, lead times, and demand information affect order variability, and how sharing demand information may reduce but not necessarily eliminate amplification; the story numbers are original simplified conditions."
       }
     ],
-    "titleZh": "四个滤芯挤上周转架",
-    "summaryZh": "A型滤芯一周只多卖了四个，下一周却送来二十八个。许岑把四个放上临时周转架，随后沿着补货规则追出这张订单是怎么来的。",
+    "titleZh": "四只滤芯上不了架",
+    "summaryZh": "最近一周只卖了二十四只滤芯，车却拉来了二十八只。仓库还想给下一单再留几个箱子。",
     "storyParagraphsZh": [
-      "第三周周一开店前，上游仓库送来28个A型净水滤芯。门店主货位最多放40个，送货前店里还剩16个，因此28个全到后在手变成44，四个只能先放到旁边的周转架。上一周顾客只买了24个，许岑担心补货表算错，把送货单和前几周记录拿到店长桌上。",
-      "门店一直使用同一套简化政策：供货期固定一周，每周周初上周订单全数到店；没有欠交。周末用最近两周实际销量的平均数预测下一周，并把库存位置补到预测的两倍。库存位置等于在手库存加已下单未到货，再减欠交。第一周开始前，在手40、在途0、欠交0；此前两周销量都为20。",
-      "第一周卖20后在手20，预测仍为20，目标库存位置40，所以周末订20。第二周周初这20个全到，在手回到40；当周卖24后剩16。最近两周销量20和24的平均变成22，目标库存位置从40提高到44。",
-      "第二周末下单前，在途和欠交都为0，所以用目标44减在手16，得到订单28。许岑把它拆开：24个补回当周卖掉的数量，另外4个来自目标库存位置从40升到44。订单下出后库存位置回到44；第三周周初28个全到，16＋28＝44，也就是她眼前40个进主货位、4个上周转架的状态。",
-      "第三周顾客买走20个，在手降到24；最近两周24和20的平均仍为22，目标44，因此订20。主货位已经能容下余货，许岑把周转架上的四个移回去。店长把终端销量和门店订单分成两列同步给上游，补货公式暂时没改。",
-      "到了第四周，周初这20个到货后在手44，顾客买24后剩20，预测仍为22，于是订24。四周顾客销量是20、24、20、24，门店订单则是20、28、20、24。许岑把这两列抄到补货表上，那张28个的送货单继续夹在记录后面。"
+      "许岑抱着四只净水滤芯，在架子前找空位。架上四十个位置全满了。送货车拉来二十八只，她签过字了，可上周明明只卖了二十四只。她把四只先搁到周转车上。仓库正等她回电话，想问下周要不要给门店多留几个箱子。",
+      "她在店长桌上翻到了周末的订货单。店里每周末看最近两周卖了多少，取个平均。下一趟是周一，照例一次送齐。为了应付中途来买的人，他们一直按两个星期的量备货。过去每周卖二十只，架上装满四十只就够了。",
+      "上周顾客多买了四只，卖到二十四只。店长在纸上并排写出二十和二十四，每周平均就成了二十二。照老办法，下一趟送完要有四十四只。许岑把送货单拖近了看。下单时柜里剩十六只，补进二十八只才够四十四。二十四只是把上周走掉的货补回来，另外四只，是他们自己把要留的货加多了。",
+      "这周顾客又只买了二十只。周末一算，最新两周还是二十四和二十，平均没变。于是她这次只订了二十只。仓库一周收到二十八只的单，下一周又变成二十。店里的顾客一共只多买过四只。",
+      "到了这个周末，架上也腾出了位置。许岑把多出来的四只放回去，再把实卖和订货分成两列发给仓库。仓库的人说：「我还以为你们上周卖了二十八只呢。」"
     ],
-    "overallZh": "牛鞭效应指同一商品、同一期间口径下，上游订单波动大于终端需求波动。本篇只采用需求信号处理与预测更新：门店把销量变化用于更新预测，订货既补回卖掉的数量，也补足上调的库存目标，放大了订单。",
+    "overallZh": "最近一周只卖了二十四只滤芯，车却拉来了二十八只。仓库还想给下一单再留几个箱子。",
     "conceptNameZh": "牛鞭效应",
     "explanationParagraphsZh": [
-      "第二周销量24使两周均值预测由20升至22，目标库存位置由40升至44。下单前在手16、在途0、欠交0，库存位置也是16，所以订单为44－16＝28：24补销售，4补目标上调。",
-      "同四周销量总体方差为4，订单为11，方差比11÷4＝2.75；第五步图注可复算。这个比值只描述本例四周，不能推成长期规律。",
-      "共享终端销量帮助上游区分顾客需求与门店订货，但门店仍按原预测规则下单，放大不会因此自动消失。"
+      "牛鞭效应指向上游传出的订单波动比顾客需求更大。门店原本每周卖 20 只。上周卖 24，只多 4 只，但最近两周的平均销量从 20 升到 22，备货目标也从 40 升到 44。门店订 28 只，其中 24 只补回已售，另外 4 只来自抬高的备货目标。因此门店的订货量比常态多了 8 只。"
     ],
     "moduleZh": {
-      "intro": "固定同一商品和周次，逐周分开在手、在途、销量、预测、目标库存位置与订单。",
-      "diagramTitle": "20、24、20、24怎样产生20、28、20、24",
+      "intro": "把实卖和门店采购分开看，四只挤出货架的滤芯就能找到来处。",
+      "diagramTitle": "谁多要了四只",
       "diagramSteps": [
-        "从在手40、在途0、欠交0开始",
-        "第一周卖20并订20",
-        "第二周收20、卖24并把预测升到22",
-        "用目标44减在手16得到订单28",
-        "继续两周并比较同四周的波动"
+        "原来每周卖二十",
+        "实卖多了四只",
+        "备货目标一起上升",
+        "下单多出八只",
+        "把两种数字发出去"
       ],
       "diagramStepNotes": [
-        "第一周前两周销量均20，预测20，目标位置40。",
-        "第一周末在手20、在途0，因此订20。",
-        "第二周周初在手40，卖24后剩16；预测(20＋24)/2＝22。",
-        "下单前在途0、欠交0，库存位置16；44－16＝28，其中24补销售、4补目标上调；下周16＋28＝44。",
-        "四周销量均值22，方差(4＋4＋4＋4)÷4＝4；订单均值23，方差(9＋25＋9＋1)÷4＝11；比值11÷4＝2.75。方差是每个数与本列均值的差先平方再平均；范围4和8仅供直观看。"
+        "两周的货是四十只，正好放满架子。",
+        "二十和二十四的平均数是二十二。",
+        "目标变成四十四，下单时只剩十六。",
+        "订二十八，二十四补实卖，四只填高出来的目标。",
+        "实卖回二十时，平均和目标未变，门店也只订二十。"
       ],
       "mapping": [
-        "周转架上的4个滤芯 → 相较原40个目标，上调库存目标后暂时多占的货位。",
-        "两周移动平均 → 本篇唯一需求信号处理机制。",
-        "28个订单 → 补销售与提高目标同时作用的结果。",
-        "销量/订单两列 → 让上游区分终端需求与门店订货。"
+        "周销量 → 顾客实际买走的数量。",
+        "周订单 → 补回卖掉的量，再加库存目标变化。"
       ],
-      "boundary": "本例采用原创简化政策，只展示有限四周内的预测更新，不含促销、批量起订、配给博弈或缺货。方差比较同四周的波动，范围仅作直观辅助；这些数值不能推出长期规律。共享销量可减少信息失真，但门店规则不变时，放大仍可能存在。",
-      "reflection": "当订单28出现时，你会怎样从库存位置和预测目标中分别找出“补回24”和“额外4”，避免把订单跳升误读成顾客需求跳升？"
+      "boundary": "这里假设没有欠货、周一一次到齐。这几周的演算展示一种放大机制，换预测规则、到货节奏或销售情况会得到不同结果。共享销量能帮助上游辨认来源，门店的订货规则仍要另看。",
+      "reflection": "一家花店平时每周卖十束。一周卖到十四束后，店主按最近两周平均的两倍备货。原来有二十束，到下单只剩六束，会订多少？批发商只看到订单会怎样想？"
     },
     "referencesZh": [
       {
@@ -11800,10 +11780,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Before opening on Monday of Week 3, the upstream warehouse delivers 28 Type A water-filter cartridges. The store’s main shelf can hold at most 40 units, and 16 are still on hand before the delivery. Once all 28 arrive, on-hand inventory becomes 44, so four have to go onto the overflow rack beside it. Customers bought only 24 the previous week. Xu Cen worries that the replenishment sheet may be wrong and brings the delivery note and the previous weeks’ records to the store manager.\n\nThe store has been using the same simplified policy throughout. Lead time is fixed at one week, and each week begins with the full arrival of the previous week’s order. There are no backorders. At the end of each week, the store forecasts the next week using the average of the two most recent actual sales figures and replenishes inventory position to twice that forecast. Inventory position equals on-hand inventory plus outstanding orders not yet received minus backorders. Before Week 1, on-hand inventory is 40, pipeline inventory is 0, backorders are 0, and the two earlier weeks both had sales of 20.\n\nAfter selling 20 in Week 1, on-hand inventory falls to 20. The forecast remains 20 and the target inventory position is 40, so the store orders 20 at the end of the week. Those 20 arrive at the start of Week 2, restoring on-hand inventory to 40. Week 2 sales are 24, leaving 16. The average of the two most recent weeks, 20 and 24, becomes 22, so the target inventory position rises from 40 to 44.\n\nBefore the Week 2 order is placed, pipeline inventory and backorders are both zero, so target 44 minus on-hand 16 gives an order of 28. Xu Cen separates it into two parts: 24 replace what was sold that week, while another four reflect the target inventory position rising from 40 to 44. Once the order is placed, inventory position returns to 44. At the start of Week 3, all 28 arrive: 16 + 28 = 44, with 40 on the main shelf and four on the overflow rack in front of her.\n\nIn Week 3, customers buy 20, leaving 24 on hand. The average of sales 24 and 20 is still 22, so the target remains 44 and the store orders 20. The main shelf can now hold all remaining stock, and Xu Cen moves the four cartridges off the overflow rack. The manager begins sending upstream two separate columns—final customer sales and store orders—while leaving the replenishment formula unchanged for now.\n\nIn Week 4, the 20 ordered units arrive at the start of the week, bringing on-hand inventory to 44. Customers buy 24, leaving 20. The forecast remains 22, so the store orders 24. Across the four weeks, customer sales are 20, 24, 20, 24, while store orders are 20, 28, 20, 24. Xu Cen copies the two columns onto the replenishment sheet, with the delivery note for 28 still clipped behind the records.",
-    "storyBodyZh": "第三周周一开店前，上游仓库送来28个A型净水滤芯。门店主货位最多放40个，送货前店里还剩16个，因此28个全到后在手变成44，四个只能先放到旁边的周转架。上一周顾客只买了24个，许岑担心补货表算错，把送货单和前几周记录拿到店长桌上。\n\n门店一直使用同一套简化政策：供货期固定一周，每周周初上周订单全数到店；没有欠交。周末用最近两周实际销量的平均数预测下一周，并把库存位置补到预测的两倍。库存位置等于在手库存加已下单未到货，再减欠交。第一周开始前，在手40、在途0、欠交0；此前两周销量都为20。\n\n第一周卖20后在手20，预测仍为20，目标库存位置40，所以周末订20。第二周周初这20个全到，在手回到40；当周卖24后剩16。最近两周销量20和24的平均变成22，目标库存位置从40提高到44。\n\n第二周末下单前，在途和欠交都为0，所以用目标44减在手16，得到订单28。许岑把它拆开：24个补回当周卖掉的数量，另外4个来自目标库存位置从40升到44。订单下出后库存位置回到44；第三周周初28个全到，16＋28＝44，也就是她眼前40个进主货位、4个上周转架的状态。\n\n第三周顾客买走20个，在手降到24；最近两周24和20的平均仍为22，目标44，因此订20。主货位已经能容下余货，许岑把周转架上的四个移回去。店长把终端销量和门店订单分成两列同步给上游，补货公式暂时没改。\n\n到了第四周，周初这20个到货后在手44，顾客买24后剩20，预测仍为22，于是订24。四周顾客销量是20、24、20、24，门店订单则是20、28、20、24。许岑把这两列抄到补货表上，那张28个的送货单继续夹在记录后面。",
-    "explanation": "Week 2 sales of 24 raise the forecast from 20 to 22 and the target inventory position from 40 to 44. Before ordering, on-hand inventory is 16, pipeline and backorders are zero, and inventory position is 16. The order is 44 − 16 = 28: 24 replaces sales and four raises the target.\n\nFor the same four weeks, sales variance is 4 and order variance is 11, a ratio of 11 / 4 = 2.75. The fifth diagram note shows the calculation. This ratio describes only these four weeks and cannot establish a long-run pattern.\n\nSharing final sales helps the warehouse distinguish customer demand from store orders, but the store still orders under its original forecast rule; amplification does not automatically disappear.",
-    "explanationZh": "第二周销量24使两周均值预测由20升至22，目标库存位置由40升至44。下单前在手16、在途0、欠交0，库存位置也是16，所以订单为44－16＝28：24补销售，4补目标上调。\n\n同四周销量总体方差为4，订单为11，方差比11÷4＝2.75；第五步图注可复算。这个比值只描述本例四周，不能推成长期规律。\n\n共享终端销量帮助上游区分顾客需求与门店订货，但门店仍按原预测规则下单，放大不会因此自动消失。"
+    "storyBody": "Nina stood in front of the shelf with four water filters in her arms. All forty spaces were taken. The van had brought twenty-eight, and she’d signed for them, but customers had bought only twenty-four the week before. She set the four down on a trolley. Now the warehouse wanted a call back. Should they put a few more cartons aside for the shop’s next order?\n\nNina found the weekend order on her manager’s desk. Each weekend, the shop averaged the last two weeks’ sales. The whole order came on Monday. They aimed to have two weeks’ worth in stock after delivery in case more customers came in before the next van. When sales held at twenty filters a week, forty filled the shelf nicely.\n\nLast week customers had bought four extra, taking sales to twenty-four. Her manager wrote down twenty and twenty-four. The average was now twenty-two a week. Under the same rule, the shop wanted forty-four after delivery. Nina pulled the delivery slip closer. They’d had sixteen left when they ordered. It took twenty-eight to get to forty-four. Twenty-four replaced what had gone out. The other four came from the shop raising the stock it wanted to keep.\n\nThis week customers bought twenty again. At the weekend, the two most recent weeks were still twenty-four and twenty, so the target stayed the same. Nina ordered just twenty. The warehouse had seen orders jump to twenty-eight and drop back to twenty. Customers had only ever bought four extra that one week.\n\nBy the weekend she had room on the shelf for the spare four. She put them away and sent the warehouse one column for actual sales and another for orders. The reply came back. “I thought you’d sold twenty-eight last week.”",
+    "storyBodyZh": "许岑抱着四只净水滤芯，在架子前找空位。架上四十个位置全满了。送货车拉来二十八只，她签过字了，可上周明明只卖了二十四只。她把四只先搁到周转车上。仓库正等她回电话，想问下周要不要给门店多留几个箱子。\n\n她在店长桌上翻到了周末的订货单。店里每周末看最近两周卖了多少，取个平均。下一趟是周一，照例一次送齐。为了应付中途来买的人，他们一直按两个星期的量备货。过去每周卖二十只，架上装满四十只就够了。\n\n上周顾客多买了四只，卖到二十四只。店长在纸上并排写出二十和二十四，每周平均就成了二十二。照老办法，下一趟送完要有四十四只。许岑把送货单拖近了看。下单时柜里剩十六只，补进二十八只才够四十四。二十四只是把上周走掉的货补回来，另外四只，是他们自己把要留的货加多了。\n\n这周顾客又只买了二十只。周末一算，最新两周还是二十四和二十，平均没变。于是她这次只订了二十只。仓库一周收到二十八只的单，下一周又变成二十。店里的顾客一共只多买过四只。\n\n到了这个周末，架上也腾出了位置。许岑把多出来的四只放回去，再把实卖和订货分成两列发给仓库。仓库的人说：「我还以为你们上周卖了二十八只呢。」",
+    "explanation": "The bullwhip effect occurs when orders sent upstream vary more than customer demand. Weekly sales at Nina’s shop normally run at 20 filters. Last week’s 24 sales lift the two-week average from 20 to 22 and its target stock from 40 to 44. The order of 28 replaces the 24 sold and adds another four to reach the new target. Four additional sales have produced eight additional orders relative to the usual 20.",
+    "explanationZh": "牛鞭效应指向上游传出的订单波动比顾客需求更大。门店原本每周卖 20 只。上周卖 24，只多 4 只，但最近两周的平均销量从 20 升到 22，备货目标也从 40 升到 44。门店订 28 只，其中 24 只补回已售，另外 4 只来自抬高的备货目标。因此门店的订货量比常态多了 8 只。"
   },
   {
     "id": "0416-price-discrimination",
@@ -11814,89 +11794,77 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitleZh": "批发与零售销售",
     "title": "The Same Saturday Pass",
     "titleZh": "同一张周六通行证",
-    "summary": "The front desk is waiting to print the sign: should the same Saturday pass stay at €10 for everyone, or become €12 standard and €7 for students?",
-    "summaryZh": "前台等着印价牌：同一张周六通行证，要继续统一10欧元，还是改成标准12、学生7欧元？",
+    "summary": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve.",
+    "summaryZh": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。",
     "storyParagraphs": [
-      "On Wednesday afternoon, Irene had to send the day-pass page for the next two Saturdays live by Thursday, while the front desk was also waiting to print the new price sign. The space had 90 places, and every day pass included the same opening hours, workbench, and basic tools. Nearby substitutes were limited, giving the space some pricing discretion. Everyone had previously paid a uniform €10, and she did not want to lower the price for everyone simply to fill empty places when some visitors were already willing to pay €10.",
-      "She and a colleague used the same scenario demand relationship to forecast both pricing options. If the uniform €10 price stayed, they predicted 45 regular visitors and 25 students, for 70 passes and €700 of revenue. The listed variable cost was €2 per entrant for both groups, so forecast contribution was €700 - 70 × €2 = €560. The 70 passes and €560 were forecast baseline figures, not sales that had already occurred.",
-      "The second page showed a standard price of €12 and a student price of €7. Under the same demand relationship, changing prices was forecast to reduce regular visitors to 40 and raise students to 35, for 75 passes in total. Revenue would be 40 × €12 + 35 × €7 = €725; subtracting the listed €150 of variable cost, 75 × €2, gave forecast contribution of €575. Irene circled the €15 difference and noted beside it that both columns deducted only €2 per person; fixed facility costs and any additional verification time had not been included.",
-      "Irene selected the segmented-price option and entered a trial period of just two Saturdays. The existing ticketing process already had named QR codes and student-status checks; after checking it, she kept transfer disabled so lower-priced passes could not simply be resold to someone else. She stated on the page that both passes included the same workbench, tools, and opening hours, then handed the €12 standard / €7 student sign to the front desk. The old €10 sign was set aside.",
-      "On the first Saturday morning, a regular visitor who had always bought the €10 pass chose not to enter after seeing €12. He asked at the desk, “If the workbench and tools are the same, why am I paying 12 while students pay 7?” At the same time, student-pass sales were higher than before. Irene recorded his decision not to buy, the fairness concern, and actual ticket sales in the day’s operating record instead of substituting the forecast €575 for the real outcome.",
-      "After closing, Irene did not permanently laminate the new price sign. She slipped it back into the front-desk folder and wrote “test one more Saturday” in the upper-right corner. The old uniform €10 sign was still lying on the desk, and the transfer button on the named-ticket page remained disabled."
+      "“Mine was only seven euros.” Lucy held out her phone. Liv hadn’t bought her ticket yet. Her screen said twelve. They’d brought two broken lamps to the makerspace and planned to fix them at the same row of benches. Liv pointed to the screen. “Does hers only get her in for half the day?”",
+      "Erin turned the new price sign around. Both tickets were for the whole day, and everyone picked up tools at the same counter. It used to be ten euros for everyone, with empty spots among the ninety workstations most Saturdays. Last week a few students had asked at the door whether they could come in for seven. Any more and they’d go back to campus and borrow a soldering station. Erin had looked at the empty stools and decided to try two prices for two Saturdays. She asked a few regulars too. Some would still pay twelve. Others said they’d work at home instead.",
+      "Liv looked at her watch. “Can Lucy buy me one at seven, then?” Erin said the name was on the pass, and anyone using a student ticket had to show student ID. Liv worked nearby and didn’t have one. She looked at the bottom of her lamp and put it back in the bag. “I’ll see if I can find a plug that fits. Don’t wait for me.”",
+      "That afternoon Lucy shared a row with three students who’d never been in before. One stool near the door stayed empty. Lucy put her toolbox there, plugged in the lamp she’d just fixed and took a picture for Liv. The shade lit up. Lucy sent the photo, and Liv replied right away. “I borrowed a soldering iron. Bring your lamp next week and I’ll check the wires are in properly.”"
     ],
     "storyParagraphsZh": [
-      "周三下午，艾琳要在周四前把接下来两个周六的创客空间日票页面送去上线，前台也等着打印新价牌。空间有90个位置，所有日票使用相同开放时间、工作台和基础工具；附近替代选择有限，因此空间有一定定价余地。过去所有人统一10欧元，她不想为了填空位就把原本愿意付10欧元的人全部一起降价。",
-      "她和同事用同一套场景需求关系分别预测两个价格方案。若仍统一10欧元，预计普通访客45人、学生25人，共70张，收入700欧元；每位入场列出的可变成本都是2欧元，因此演算贡献为700－70×2＝560欧元。这些70张和560欧元都是预测基准，不是已经发生的售票结果。",
-      "另一版页面写成标准12欧元、学生7欧元。价格改变后，同一需求关系预测普通访客降到40人、学生升到35人，共75张；收入40×12＋35×7＝725欧元，扣列出的75×2＝150欧元可变成本后，演算贡献575欧元。艾琳圈出15欧元差额，又在旁边注明：两栏都只扣每人2欧元，场地固定费用和可能增加的核验工时尚未计入。",
-      "艾琳选了分组方案，试行期限只填两个周六。原有票务流程已有实名二维码和学生资格核对，她核查过后保留了关闭的转让按钮，低价票不能直接转给别人。她在页面上写明两种票使用相同工作台、工具和开放时间，将标准12欧元、学生7欧元的价牌交给前台，旧的10欧元牌子被放到一旁。",
-      "第一个周六上午，一位过去一直买10欧元日票的普通访客看到12欧元后没有进场。他问前台：“工位和工具都一样，为什么我现在12，学生是7？”与此同时，学生票销量比过去高。艾琳把他的放弃购买、这条价格公平质疑和当天实际售票一起记下，没有拿预测的575欧元替代真实结果。",
-      "关门后，艾琳没有把新价牌永久塑封，只把它夹回前台文件夹，右上角写着“再测一个周六”。旧的统一10欧元价牌仍放在桌上，实名票页面的转让按钮继续保持关闭。"
+      "「我的才七欧元。」路璐把手机递过去。陈夏的票还没买，屏幕上是十二。她们带了两盏坏台灯，打算在创客空间借同一排的工具修。陈夏指着手机问前台：「她这张是只让待半天吗？」",
+      "前台的艾琳把新价牌转过来。两种票都是全天，进门也在一处领工具。以前一律十欧元，九十个工位常有空的。上个周六有几个学生站在门口，问七欧元能不能进。门票再贵一点，她们说就回学校借焊台。艾琳看着那几把空椅子，打算试两个周六。她另外问了些常来的人，十二欧元还有人愿意买，也有人说要改在家里做。",
+      "陈夏看了看表。「那路璐能帮我买一张七欧元的吗？」艾琳说，刷进去的是名字，学生票还得出示学生证。陈夏在附近上班，手里没这种证件。她又看一眼灯底，把它放回袋子里。「我先去找个合适的插头。你别等我了。」",
+      "午后，路璐和三个第一次来的学生挤在一排。门边有一把椅子一直空着。她往那里放下工具盒，插上自己刚接好的灯给陈夏拍照。灯罩亮了。她把照片发过去，陈夏很快回了消息：「我借到烙铁了。下周把你的灯带来，我给你看看线接得牢不牢。」"
     ],
     "conceptName": "Price discrimination",
     "conceptNameZh": "价格歧视",
     "explanationParagraphs": [
-      "Price discrimination means charging different prices for comparable products or services when the difference cannot be fully explained by cost differences. It usually requires some pricing power and limits on resale between the differently priced groups.",
-      "In this example, the uniform €10 option has forecast contribution of €560, while the €12/€7 segmented option has forecast contribution of €575. Both subtract only the listed €2 variable cost per entrant, so neither is complete profit; the demand numbers are scenario forecasts rather than observed results."
+      "In economics, price discrimination means charging different prices for identical or comparable goods or services when the price difference is not fully explained by differences in cost. Here the hours, benches and tools are the same for both passes. The makerspace has room to set its own prices, uses student status to distinguish groups and checks tickets to restrict resale across them. Some students can now come in, while some people facing the higher price walk away."
     ],
     "explanationParagraphsZh": [
-      "价格歧视指对可比产品或服务收取不同价格，而价格差不能由成本差充分解释。它通常需要一定定价空间，并要求不同价格之间的转售受到限制。",
-      "本例统一10欧元方案预测贡献560；12/7欧元分组方案预测贡献575。两者只扣列出的每人2欧元可变成本，并非完整利润；需求数字也只是场景演算，不是实测。"
+      "经济学中的价格歧视，是卖家对相同或可比的商品和服务收取不同价格，差价不能由成本差充分解释。这里两类购票者用同样时段、工位和工具。创客空间能试自己的价，学生身份用来区分两类顾客，验票限制低价票给另一类人使用。较低的票价能让一些学生进门，较高的普通票也会让一些人离开。"
     ],
-    "overall": "When identifiable groups pay different prices for the same service, examine whether costs explain the difference and whether lower-priced access can be resold. Forecast sales and contribution for two options are only estimates; the decision also needs additional costs, customer feedback, and accessibility.",
-    "overallZh": "同一服务按可识别群体收取不同价格时，需要看价格差是否由成本解释，以及低价能否转售。两种方案的销量和贡献只是预测，实际决定还要查看额外费用、顾客反馈和可及性。",
+    "overall": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve.",
+    "overallZh": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。",
     "module": {
-      "intro": "Segmented pricing requires comparable service, a price difference not fully explained by cost, some pricing discretion, and a way to limit simple resale from the lower-priced group to the higher-priced group. Actual demand still has to validate the business result.",
-      "diagramTitle": "How uniform and segmented prices are compared under the same demand relationship",
+      "intro": "Watch who comes in and who walks away when the same service has two prices.",
+      "diagramTitle": "Same workbench, two prices",
       "diagramSteps": [
-        "Confirm that both groups receive the same comparable service",
-        "Hold the listed unit variable cost equal across groups",
-        "Forecast group volumes and contribution under the uniform price",
-        "Forecast new volumes and contribution under segmented prices",
-        "Run the two-Saturday test and observe actual sales, resale limits, and fairness feedback"
+        "Check what each pass buys",
+        "Start with the uniform price",
+        "Watch how each group responds",
+        "Check who can use the lower fare",
+        "Count both kinds of change"
       ],
       "diagramStepNotes": [
-        "Every pass includes the same opening hours, workbench, and basic tools, with 90 places available.",
-        "The listed variable cost is €2 per entrant for both groups, so that cost does not explain the €12 versus €7 price difference.",
-        "At a uniform €10, the forecast is 45 regular visitors and 25 students, 70 passes total; revenue €700 and contribution €700 - €140 = €560.",
-        "At €12/€7, the forecast is 40 regular visitors and 35 students, 75 passes total; revenue €725 and contribution €725 - €150 = €575. Fixed costs and any extra verification labor are excluded.",
-        "Named QR codes and status checks limit resale; on the first Saturday a regular visitor declines to buy and raises a fairness concern, so the second Saturday still has to be tested."
+        "Both allow a full day and give access to the same tools and benches.",
+        "At ten euros for everyone, the workshop usually had some empty places.",
+        "Some students will pay seven. At twelve some regulars will come, and some may work at home.",
+        "The student pass bears the buyer’s name and requires student ID.",
+        "Several students come for the first time, and Liv leaves."
       ],
       "mapping": [
-        "Old uniform €10 sign → forecast baseline pricing option.",
-        "€12 standard / €7 student page → segmented prices for the same service.",
-        "€2 variable cost per entrant → same listed variable cost for both groups.",
-        "€560 and €575 → forecast contribution under the two scenarios, not full profit or observed results.",
-        "New sign left unlaminated → the two-Saturday test is still incomplete."
+        "The same benches and tools → The higher fare buys no extra service.",
+        "A named ticket and student ID → People outside the eligible group cannot easily use the lower fare."
       ],
-      "boundary": "Student status is only an identifiable grouping variable; it does not prove identical willingness to pay within the group. The demand figures are scenario assumptions, and actual sales may differ. The €560 and €575 figures subtract only the listed unit variable cost, so fixed costs and any incremental verification cost require separate consideration. Real-world use also depends on actual market power, resale conditions, fairness and accessibility, and applicable rules; this story does not claim that a particular practice is necessarily legal or illegal. Only two options are compared here; no optimal price has been established.",
-      "reflection": "If actual contribution on the second Saturday still falls short of the forecast €575 but seat utilization rises, which additional costs and customer reactions would you examine before keeping the segmented prices?"
+      "boundary": "Student status distinguishes groups without revealing what every individual is willing to pay. One visit cannot tell which scheme earns more. Ticket counts, costs, verification time and lost customers all matter.",
+      "reflection": "A cinema offers student tickets for the same film with the same seating. What happens to the price difference if the cheap tickets can be resold freely? What would you first check if the cheaper tickets were for folding chairs instead?"
     },
     "moduleZh": {
-      "intro": "分组定价需要同时满足可比服务、价格差不能由成本充分解释、存在一定定价空间，并能限制低价票向高价群体简单转售；经营结果仍要用实际需求验证。",
-      "diagramTitle": "统一价格与分组价格怎样在同一需求关系下比较",
+      "intro": "看同样服务的两种票怎样改变谁进门，也看谁为什么走开。",
+      "diagramTitle": "同样的工位，两种票价",
       "diagramSteps": [
-        "确认两组购买的是同一可比服务",
-        "锁定两组相同的列出单位可变成本",
-        "预测统一价格下的分组销量与贡献",
-        "预测分组价格下的新销量与贡献",
-        "上线两周测试并观察真实销量、转售与公平反馈"
+        "确认买到的是同一项服务",
+        "从统一的旧价格出发",
+        "看两类顾客怎么选",
+        "区分两种票的使用人",
+        "两种变化都看"
       ],
       "diagramStepNotes": [
-        "所有人使用相同开放时间、工作台和基础工具，共90个位置。",
-        "两组列出的每位可变成本都是2欧元，因此12与7欧元差异不能由该成本解释。",
-        "统一10欧元预测普通45、学生25，共70张；收入700，贡献700－140＝560。",
-        "分组12／7欧元预测普通40、学生35，共75张；收入725，贡献725－150＝575；固定费用及可能新增核验工时未计入。",
-        "实名二维码和资格核验限制转售；首日普通访客放弃并提出公平质疑，第二个周六仍需继续测试。"
+        "两种票均可来一整天，工具和工位一样。",
+        "原来每人十欧元，空间还有空的工位。",
+        "有学生愿出七欧元；普通票到十二，有人愿意来，也有人考虑在家做。",
+        "学生票记名，还要出示学生证。",
+        "几名学生第一次来，陈夏则走了。"
       ],
       "mapping": [
-        "统一10欧元旧价牌 → 预测基准方案。",
-        "标准12欧元／学生7欧元 → 同一服务的分组价格。",
-        "每人2欧元可变成本 → 两组相同、仅用于列出贡献计算。",
-        "560与575欧元 → 两种预测方案的贡献，不是完整利润或实测结果。",
-        "未永久塑封的新价牌 → 两周测试尚未完成。"
+        "相同工位和工具 → 价差并没有买到额外服务。",
+        "记名票和学生证 → 低价票不容易转到普通购票人手里。"
       ],
-      "boundary": "学生身份只是可识别分组变量，不能证明组内每个人的支付意愿。演算需求只是场景假设，实际销量可能不同；560和575只扣列出的单位可变成本，固定费用和任何额外核验成本需另看。现实采用前还要结合市场力量、转售条件、公平与可及性以及适用规则，本故事不宣称某种做法当然合法或非法。这里只比较两个方案，并未求出最优价格。",
-      "reflection": "如果第二个周六的实际贡献没有达到预测575，但席位利用率提高，你还需要看哪些成本与顾客反应再决定是否保留分组价？"
+      "boundary": "学生身份只是区分需求的一种方式，无法判断每个人愿付多少。一次观察不能证明哪个方案利润更高。还要看票量、成本、核验用时和普通访客的流失。",
+      "reflection": "电影院给一场同样座位的电影提供学生票。如果低价票能转手，价格差会遇到什么问题？若学生票只能坐折叠椅，哪件事要先比较？"
     },
     "mode": "mechanism-explainer",
     "status": "approved",
@@ -11923,10 +11891,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Wednesday afternoon, Irene had to send the day-pass page for the next two Saturdays live by Thursday, while the front desk was also waiting to print the new price sign. The space had 90 places, and every day pass included the same opening hours, workbench, and basic tools. Nearby substitutes were limited, giving the space some pricing discretion. Everyone had previously paid a uniform €10, and she did not want to lower the price for everyone simply to fill empty places when some visitors were already willing to pay €10.\n\nShe and a colleague used the same scenario demand relationship to forecast both pricing options. If the uniform €10 price stayed, they predicted 45 regular visitors and 25 students, for 70 passes and €700 of revenue. The listed variable cost was €2 per entrant for both groups, so forecast contribution was €700 - 70 × €2 = €560. The 70 passes and €560 were forecast baseline figures, not sales that had already occurred.\n\nThe second page showed a standard price of €12 and a student price of €7. Under the same demand relationship, changing prices was forecast to reduce regular visitors to 40 and raise students to 35, for 75 passes in total. Revenue would be 40 × €12 + 35 × €7 = €725; subtracting the listed €150 of variable cost, 75 × €2, gave forecast contribution of €575. Irene circled the €15 difference and noted beside it that both columns deducted only €2 per person; fixed facility costs and any additional verification time had not been included.\n\nIrene selected the segmented-price option and entered a trial period of just two Saturdays. The existing ticketing process already had named QR codes and student-status checks; after checking it, she kept transfer disabled so lower-priced passes could not simply be resold to someone else. She stated on the page that both passes included the same workbench, tools, and opening hours, then handed the €12 standard / €7 student sign to the front desk. The old €10 sign was set aside.\n\nOn the first Saturday morning, a regular visitor who had always bought the €10 pass chose not to enter after seeing €12. He asked at the desk, “If the workbench and tools are the same, why am I paying 12 while students pay 7?” At the same time, student-pass sales were higher than before. Irene recorded his decision not to buy, the fairness concern, and actual ticket sales in the day’s operating record instead of substituting the forecast €575 for the real outcome.\n\nAfter closing, Irene did not permanently laminate the new price sign. She slipped it back into the front-desk folder and wrote “test one more Saturday” in the upper-right corner. The old uniform €10 sign was still lying on the desk, and the transfer button on the named-ticket page remained disabled.",
-    "storyBodyZh": "周三下午，艾琳要在周四前把接下来两个周六的创客空间日票页面送去上线，前台也等着打印新价牌。空间有90个位置，所有日票使用相同开放时间、工作台和基础工具；附近替代选择有限，因此空间有一定定价余地。过去所有人统一10欧元，她不想为了填空位就把原本愿意付10欧元的人全部一起降价。\n\n她和同事用同一套场景需求关系分别预测两个价格方案。若仍统一10欧元，预计普通访客45人、学生25人，共70张，收入700欧元；每位入场列出的可变成本都是2欧元，因此演算贡献为700－70×2＝560欧元。这些70张和560欧元都是预测基准，不是已经发生的售票结果。\n\n另一版页面写成标准12欧元、学生7欧元。价格改变后，同一需求关系预测普通访客降到40人、学生升到35人，共75张；收入40×12＋35×7＝725欧元，扣列出的75×2＝150欧元可变成本后，演算贡献575欧元。艾琳圈出15欧元差额，又在旁边注明：两栏都只扣每人2欧元，场地固定费用和可能增加的核验工时尚未计入。\n\n艾琳选了分组方案，试行期限只填两个周六。原有票务流程已有实名二维码和学生资格核对，她核查过后保留了关闭的转让按钮，低价票不能直接转给别人。她在页面上写明两种票使用相同工作台、工具和开放时间，将标准12欧元、学生7欧元的价牌交给前台，旧的10欧元牌子被放到一旁。\n\n第一个周六上午，一位过去一直买10欧元日票的普通访客看到12欧元后没有进场。他问前台：“工位和工具都一样，为什么我现在12，学生是7？”与此同时，学生票销量比过去高。艾琳把他的放弃购买、这条价格公平质疑和当天实际售票一起记下，没有拿预测的575欧元替代真实结果。\n\n关门后，艾琳没有把新价牌永久塑封，只把它夹回前台文件夹，右上角写着“再测一个周六”。旧的统一10欧元价牌仍放在桌上，实名票页面的转让按钮继续保持关闭。",
-    "explanation": "Price discrimination means charging different prices for comparable products or services when the difference cannot be fully explained by cost differences. It usually requires some pricing power and limits on resale between the differently priced groups.\n\nIn this example, the uniform €10 option has forecast contribution of €560, while the €12/€7 segmented option has forecast contribution of €575. Both subtract only the listed €2 variable cost per entrant, so neither is complete profit; the demand numbers are scenario forecasts rather than observed results.",
-    "explanationZh": "价格歧视指对可比产品或服务收取不同价格，而价格差不能由成本差充分解释。它通常需要一定定价空间，并要求不同价格之间的转售受到限制。\n\n本例统一10欧元方案预测贡献560；12/7欧元分组方案预测贡献575。两者只扣列出的每人2欧元可变成本，并非完整利润；需求数字也只是场景演算，不是实测。"
+    "storyBody": "“Mine was only seven euros.” Lucy held out her phone. Liv hadn’t bought her ticket yet. Her screen said twelve. They’d brought two broken lamps to the makerspace and planned to fix them at the same row of benches. Liv pointed to the screen. “Does hers only get her in for half the day?”\n\nErin turned the new price sign around. Both tickets were for the whole day, and everyone picked up tools at the same counter. It used to be ten euros for everyone, with empty spots among the ninety workstations most Saturdays. Last week a few students had asked at the door whether they could come in for seven. Any more and they’d go back to campus and borrow a soldering station. Erin had looked at the empty stools and decided to try two prices for two Saturdays. She asked a few regulars too. Some would still pay twelve. Others said they’d work at home instead.\n\nLiv looked at her watch. “Can Lucy buy me one at seven, then?” Erin said the name was on the pass, and anyone using a student ticket had to show student ID. Liv worked nearby and didn’t have one. She looked at the bottom of her lamp and put it back in the bag. “I’ll see if I can find a plug that fits. Don’t wait for me.”\n\nThat afternoon Lucy shared a row with three students who’d never been in before. One stool near the door stayed empty. Lucy put her toolbox there, plugged in the lamp she’d just fixed and took a picture for Liv. The shade lit up. Lucy sent the photo, and Liv replied right away. “I borrowed a soldering iron. Bring your lamp next week and I’ll check the wires are in properly.”",
+    "storyBodyZh": "「我的才七欧元。」路璐把手机递过去。陈夏的票还没买，屏幕上是十二。她们带了两盏坏台灯，打算在创客空间借同一排的工具修。陈夏指着手机问前台：「她这张是只让待半天吗？」\n\n前台的艾琳把新价牌转过来。两种票都是全天，进门也在一处领工具。以前一律十欧元，九十个工位常有空的。上个周六有几个学生站在门口，问七欧元能不能进。门票再贵一点，她们说就回学校借焊台。艾琳看着那几把空椅子，打算试两个周六。她另外问了些常来的人，十二欧元还有人愿意买，也有人说要改在家里做。\n\n陈夏看了看表。「那路璐能帮我买一张七欧元的吗？」艾琳说，刷进去的是名字，学生票还得出示学生证。陈夏在附近上班，手里没这种证件。她又看一眼灯底，把它放回袋子里。「我先去找个合适的插头。你别等我了。」\n\n午后，路璐和三个第一次来的学生挤在一排。门边有一把椅子一直空着。她往那里放下工具盒，插上自己刚接好的灯给陈夏拍照。灯罩亮了。她把照片发过去，陈夏很快回了消息：「我借到烙铁了。下周把你的灯带来，我给你看看线接得牢不牢。」",
+    "explanation": "In economics, price discrimination means charging different prices for identical or comparable goods or services when the price difference is not fully explained by differences in cost. Here the hours, benches and tools are the same for both passes. The makerspace has room to set its own prices, uses student status to distinguish groups and checks tickets to restrict resale across them. Some students can now come in, while some people facing the higher price walk away.",
+    "explanationZh": "经济学中的价格歧视，是卖家对相同或可比的商品和服务收取不同价格，差价不能由成本差充分解释。这里两类购票者用同样时段、工位和工具。创客空间能试自己的价，学生身份用来区分两类顾客，验票限制低价票给另一类人使用。较低的票价能让一些学生进门，较高的普通票也会让一些人离开。"
   },
   {
     "id": "0417-community-of-practice",
@@ -11936,47 +11904,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Work skills",
     "fieldTitleZh": "工作技能",
     "mode": "concept-fable",
-    "title": "The Clarinet That Sometimes Lost Its Low Note",
-    "summary": "A student clarinet returns to the repair room for a second time: the static check looks almost normal, but a low note still sometimes fails. Holding the leak light, Mia joins a senior technician in trying to reproduce this particular problem for the first time.",
+    "title": "On the Fifth Try",
+    "summary": "The clarinet sounds fine when Mia listens. The boy insists his low note sometimes comes out as air.",
     "storyParagraphs": [
-      "In her third week, a student clarinet comes back into Mia’s hands for the second time. Its tag reads, “Low note sometimes does not sound.” The newcomer uses a leak light to check the pad contact, but the static check shows no obvious continuous leak. She writes the positions checked on the repair sheet; that sheet alone cannot tell the school why the note sometimes fails.",
-      "For years, the district repair room has handled schools’ woodwind instruments together every Tuesday. Beside the long table, a shared log holds three technicians’ notes on return symptoms, interventions, and follow-up checks. Mia’s first-week assignment covered only leak checks. The senior technician responsible for the mechanism takes this clarinet’s repair sheet and asks her to repeat the key sequence described by the student. He watches the linkage from the other side while another technician records when anything unusual appears.",
-      "On the fifth repetition, one connecting key returns more slowly than on earlier attempts, and the leak light shows a thin line only at that moment. Based on this observation, the technician cleans and adjusts the linkage on this instrument. The three then repeat the movement and static check. The repair sheet says, “Observed this time: a thin line on the fifth repetition.” They copy the same entry into the shared log and ask the school to continue observing the instrument in use.",
-      "Over the next several weeks, Mia still begins with leak-light checks, but the shared repair log lets her see how existing staff have recorded cases that appear continuously versus only under particular movements. She combines the new entry for this clarinet with several older entries into a draft card: first try to reproduce the reported action, then record when the observation appears, and then hand the case to the relevant technician to decide the next step. The last section is left for the actual intervention and follow-up result.",
-      "The senior technician tries the draft card at the workbench and adds one exception: “If the static check already shows a clear continuous problem, hand it directly to the relevant technician; do not force a repetition of the reported movement.” Another technician later uses the card to mark the timing of a different intermittent problem and writes the treatment result on the back. Mia revises the card into a second version based on both technicians’ notes.",
-      "By the end of the term, Mia rotates through first-pass inspection, while complex mechanical adjustments are still reviewed by senior technicians. She writes that day’s observation for one instrument into the shared repair log and places the second-version card back beside the leak light. A new line on the back now carries another technician’s date and follow-up result."
+      "“That’s the note. Sometimes all I get there is air.” The boy folded his sheet music back to bar eight and played it for Mia. The low note came out cleanly. He looked worried. His school had rehearsal that afternoon, and he would have to leave the clarinet with her first.",
+      "Mia was new to the school district’s instrument repair room. On Tuesdays the woodwind repairers worked around one long bench. Mia put an inspection light inside the clarinet and tried the key on its own. No light escaped when it shut. Bill opened the shared repair book to a page from last year. “Try the change between notes as well. Last time we pressed one key by itself and saw nothing.”",
+      "Mia played the two bars over and over. On the fifth try the low note came out as air. She tried the same movement a few more times, and Bill watched from the other side. Bill saw another key, linked to the one they’d checked, that was sometimes slow to spring back. After Bill worked on it, they played the little phrase several times and got the note every time. By pickup the boy had missed half his rehearsal. He played it once more by the door, then ran for school.",
+      "Mia wrote down bar eight and the moment the key stuck. The following week Sam came to look at the page. He had a clarinet that sometimes went quiet too, and all its repair slip said was “low note.” He and Mia made a small card asking students to write down which notes they’d played in order and which keys they’d pressed. On the next repair Sam wrote the results on the back and asked Mia to leave space for the school to tell them how it played after a few days.",
+      "Another Tuesday, a new trainee set up a music stand at the far end of the bench. Mia picked up a card a student had filled in beside the light and went to look at it with him. “Start with these two notes before it,” she said. “Let’s hear what happens.”"
     ],
-    "overall": "A community of practice involves sustained participation in a shared domain, mutual learning, and experience becoming part of reusable, revisable shared practice. A newcomer begins with real but limited participation and can gradually contribute observations back into shared tools.",
+    "overall": "The clarinet sounds fine when Mia listens. The boy insists his low note sometimes comes out as air.",
     "conceptName": "Community of practice",
     "explanationParagraphs": [
-      "Woodwind repair is their shared domain, weekly return cases keep them interacting, and the common log preserves ways of working that they continue to use. Mia takes part in observation and recording; several technicians then use, annotate, and revise her draft card. Her participation grows from completing a small task to helping improve the tools used by the group.",
-      "This is not a universal diagnostic method acquired from one lesson. The card records locally reviewable experience, complex judgments still go to qualified technicians, and the specific instrument still requires follow-up observation."
+      "A community of practice grows when people with a shared craft learn together over time. The repairers and Mia draw on a past case to reproduce the student's problem. Mia and a colleague later improve a repair card and invite students and schools to send observations back. The card matters because the group uses it, adds to it and shows newcomers what to do with it."
     ],
     "module": {
-      "intro": "Look at how people in the same domain keep working through problems together, and how a newcomer’s observations enter tools that others use and revise.",
-      "diagramTitle": "How One Intermittent Problem Enters the Repair Room’s Shared Practice",
+      "intro": "People who work on similar problems learn from one another over time and leave something useful for the next person.",
+      "diagramTitle": "How one repair becomes something the group can use",
       "diagramSteps": [
-        "Let the newcomer take on a limited but real leak-check task",
-        "Try the reported action together with experienced members",
-        "Write the observation back into the existing shared repair log",
-        "Combine the new case with older records into a reusable draft card",
-        "Have multiple members use it, add exceptions, and continue review"
+        "Bring a real problem",
+        "Use an earlier case",
+        "Observe together and recheck",
+        "Put the lesson back into use",
+        "Let newcomers take part"
       ],
       "diagramStepNotes": [
-        "The repair room had maintained a shared repair log for years before Mia joined.",
-        "The static check shows no obvious continuous leak; a thin line is observed once on the fifth repetition.",
-        "The same observation is written on the repair sheet and copied into the shared log; the school is asked to keep observing.",
-        "Mia combines the new record with older cases into a draft card for reproduction, timing, and handoff.",
-        "Two senior technicians actually use and annotate it, and Mia revises it into a second version."
+        "The student points out bar eight, but the note sounds fine that time.",
+        "The repair book reminds them to play the notes in sequence.",
+        "Mia plays while Bill watches the keys. They play again after the adjustment.",
+        "Sam writes the next result on the card and adds space for feedback from the school.",
+        "Mia and a new trainee use a filled-in card to decide what to listen for."
       ],
       "mapping": [
-        "Shared repair log → shared practice that existed before Mia arrived.",
-        "Leak light → a real tool through which a newcomer participates.",
-        "This returning clarinet → the concrete event through which new experience enters existing practice.",
-        "Second-version card with multiple annotations → a newcomer’s contribution being adopted and revised by others."
+        "The shared bench and repair book → People doing the work can draw on earlier cases.",
+        "From bar eight to a card people update → A single experience becomes part of the shared practice."
       ],
-      "boundary": "This fictional repair scene illustrates shared participation, recording, and feedback. Actual instruments still require technical standards, professional qualifications, and case-specific review; one observation cannot become a universal diagnostic rule. A community’s experience can also be wrong and needs continued checking and correction from external evidence.",
-      "reflection": "When a newcomer’s observation is actually used, modified, and written back into a shared tool by experienced members, how is that different from simply receiving one lesson from a mentor?"
+      "boundary": "A single exchange or a notebook on a shelf does not establish a community of practice. Shared methods still need to change when new cases call for it.",
+      "reflection": "Several school newspaper editors have run into misquoted remarks. What would be different about sending one reminder versus regularly comparing real cases and updating shared examples?"
     },
     "references": [
       {
@@ -11992,47 +11956,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the authors’ explanation of the combination of domain, community, and shared practice, and of sustained interaction creating experience, tools, and ways of handling problems."
       }
     ],
-    "titleZh": "那支偶尔失声的单簧管",
-    "summaryZh": "一支学生单簧管第二次送回维修室：静态检查几乎正常，低音却偶尔发不出。米娅拿着漏气灯，第一次跟着老技师尝试重现这个具体问题。",
+    "titleZh": "吹到第五遍",
+    "summaryZh": "单簧管当着米娅的面吹得好好的。男孩偏说谱上那个地方有时只听得见气。",
     "storyParagraphsZh": [
-      "第三周，一支学生单簧管第二次送到米娅手里，标签写“低音偶尔发不出”。新来的米娅用漏气灯检查垫片接触，静态检查时却没有明显持续漏光。她把检查位置写在对应维修单上，没法只凭这张单告诉学校，那个偶尔发不出的音到底怎么了。",
-      "学区维修室多年来每周二一起处理各校木管乐器，长桌旁的共同维修簿记着三名技师的返修现象、处理动作和复查结果。米娅第一周只负责漏气检查这一小段。负责机械的老技师接过这支乐器的维修单，请她照学生描述重复同一组按键动作；他在另一侧观察联动，另一名技师记录异常出现的时点。",
-      "第五遍操作时，一个连接键有一次回位比前几次慢，漏气灯只在那一瞬出现细线。技师根据本次观察清洁并调整这支乐器的联动部位，随后三人再次重复同样动作和静态检查。维修单写下“本次观察：第五遍动作时出现细线”，同样记录被抄进共同维修簿；他们也请学校继续观察使用情况。",
-      "之后几周，米娅仍从漏气灯检查做起，但共同维修簿让她能看到老成员过去如何记录“持续出现”和“只有特定动作出现”的不同个案。她把这支单簧管的新记录和几条旧记录整理成一张草卡：先尝试重现报修动作，再记录观察时点，之后交给对应技师判断下一步；末尾留实际处理和复查栏。",
-      "老技师把草卡拿到长桌边试用，并补了一条：“若静态检查已经持续出现明显异常，直接按现象交对应技师，不必强行重复报修动作。”另一名技师随后在一件间歇问题上用这张卡记录时点，并把自己的处理结果写回背面。米娅根据两人的回写改了第二版。",
-      "学期末，米娅已经轮值第一轮检查，复杂机械调整仍由资深技师复核。她把当天一支乐器的观察写进共同维修簿，再把第二版小卡放回漏气灯旁；卡背面新添的一栏刚写上另一位技师的日期和复查结果。"
+      "“就是这个音。吹到这儿，有时候只剩一口气。”男孩把谱折到第八小节，吹给米娅听。低音稳稳地出来了。他有点急，学校下午还要排练，他得先把这支单簧管留下来。",
+      "米娅是学区乐器维修室的新手。星期二，几位修木管的同事在公用长桌边做检查。米娅在管里放了检查灯，单按那个键，合上时也没漏光。陈师傅把公用维修簿翻到去年的一页：“这回也试试他怎么换音。上回我们单按一个键，什么也没看见。”",
+      "米娅照着那两小节反复吹。第五遍，低音果然成了一口气。她再按原来的动作试了几次，陈师傅趴在管身另一侧，看见旁边跟那个键一起动的另一个键，偶尔回来得慢。处理完以后，那一小段连吹几遍都出了声。男孩来取乐器时，已经错过半场排练。他在门边又吹一次，这才往学校跑。",
+      "米娅把第八小节和那一下慢动作写在维修簿里。隔周，同事郭宁来翻这页，他手上也有一支有时没声的管，送来的人只留了“低音”两个字。他和米娅做了一张报修小卡，请学生写下哪两个音连着吹、当时按了哪些键。下一支送来时，郭宁在卡背写上试吹结果，又请米娅加一格，留给学校用上几天后回话。",
+      "又是星期二，有个第一次来的实习生在长桌那头支起谱架。米娅从灯旁抽出一张学生填过的小卡，和他并排看。“前面这两个音也带上，”她说，“咱们听一遍。”"
     ],
-    "overallZh": "实践共同体是在共同领域中持续参与、相互学习，并让经验进入可复用、可修订的共享实践。新人从真实但有限的参与开始，也能逐步把自己的观察回馈给共同工具。",
+    "overallZh": "单簧管当着米娅的面吹得好好的。男孩偏说谱上那个地方有时只听得见气。",
     "conceptNameZh": "实践共同体",
     "explanationParagraphsZh": [
-      "木管维修是这组人的共同领域，每周一起处理返修维持了交流，共同维修簿保存他们会继续使用的做法。米娅参加观察和记录，草卡又被几名技师实际采用、回写和修订；这让她的参与从完成小任务，延伸到改进大家的工具。",
-      "这不是一次师傅指导就获得通用诊断法。卡片只记录本室可复查经验，复杂问题仍交专业技师，具体乐器结果也需后续观察。"
+      "实践共同体由对一类实践有持续兴趣、经常一起学习的人形成。修理室的人用共同手册里的旧例，和米娅把学生的问题重现出来。后来新手也和同事改出报修卡，再让学生和学校带回信息。这张卡有用，是因为大家会实际使用、补充和教给别人。"
     ],
     "moduleZh": {
-      "intro": "留意同一领域的人怎样持续一起处理问题，以及新人的观察怎样进入大家会使用和修改的共同工具。",
-      "diagramTitle": "一次间歇问题怎样进入维修室的共同实践",
+      "intro": "修同类乐器的人反复交换真实问题和做法，也让新人参与并留下下一次能用的东西。",
+      "diagramTitle": "一支单簧管怎样留下办法",
       "diagramSteps": [
-        "新人先承担有限但真实的漏气检查",
-        "与老成员尝试重现同一返修现象",
-        "把本次观察写回已有共同维修簿",
-        "结合旧记录整理可复用草卡",
-        "由多人试用、补例外并继续复核"
+        "带来具体问题",
+        "从过去的案例找线索",
+        "分工观察并复查",
+        "让新经验回到大家手里",
+        "让新人边做边学"
       ],
       "diagramStepNotes": [
-        "维修室在米娅加入前已有多年共同维修簿。",
-        "本次静态无明显持续漏光，第五遍动作时观察到一次细线。",
-        "同一观察写在维修单并抄进共同维修簿，请学校继续观察。",
-        "米娅用新记录和旧个案整理重现、记录、转交的草卡。",
-        "两名资深技师实际使用并回写，米娅据此改成第二版。"
+        "学生指出第八小节，现场暂时听不出故障。",
+        "公用簿里有过单按键查不到的情况，于是改试连着的音。",
+        "米娅反复试吹，陈师傅看见键回位慢。处理后再吹。",
+        "下一次报修用小卡，郭宁写下结果，加上学校回话的位置。",
+        "米娅和实习生一起看实际填过的小卡，听报修处前后的音。"
       ],
       "mapping": [
-        "共同维修簿 → 米娅加入前就存在的共享实践。",
-        "漏气灯 → 新成员承担真实任务的工具。",
-        "这支返修单簧管 → 新经验进入既有实践的具体事件。",
-        "多人回写的第二版小卡 → 新人贡献被共同采用并修订。"
+        "长桌和维修簿 → 让正在修的人能碰到有用的旧经验。",
+        "从第八小节到可补充的小卡 → 一次经验变成别人也用得上的做法。"
       ],
-      "boundary": "这段虚构维修场景只说明共同参与、记录和回写。具体乐器仍需按技术标准、专业资格和个案复核来处理；一次观察不能成为通用诊断规则。实践共同体的经验也可能出错，需要继续检查并接受外部证据纠正。",
-      "reflection": "当一个新成员的观察被老成员实际采用、修改并写回共同工具时，这与“只是被师傅教了一次”有什么不同？"
+      "boundary": "一次互相帮忙，或放一本笔记在那里，不能说明已经形成共同体。留存的办法也要随新问题修正。",
+      "reflection": "几位校报编辑都碰到过误引发言。仅发一封注意事项，和用真实稿子定期复盘、更新例句，会有什么不同？"
     },
     "referencesZh": [
       {
@@ -12063,10 +12023,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "In her third week, a student clarinet comes back into Mia’s hands for the second time. Its tag reads, “Low note sometimes does not sound.” The newcomer uses a leak light to check the pad contact, but the static check shows no obvious continuous leak. She writes the positions checked on the repair sheet; that sheet alone cannot tell the school why the note sometimes fails.\n\nFor years, the district repair room has handled schools’ woodwind instruments together every Tuesday. Beside the long table, a shared log holds three technicians’ notes on return symptoms, interventions, and follow-up checks. Mia’s first-week assignment covered only leak checks. The senior technician responsible for the mechanism takes this clarinet’s repair sheet and asks her to repeat the key sequence described by the student. He watches the linkage from the other side while another technician records when anything unusual appears.\n\nOn the fifth repetition, one connecting key returns more slowly than on earlier attempts, and the leak light shows a thin line only at that moment. Based on this observation, the technician cleans and adjusts the linkage on this instrument. The three then repeat the movement and static check. The repair sheet says, “Observed this time: a thin line on the fifth repetition.” They copy the same entry into the shared log and ask the school to continue observing the instrument in use.\n\nOver the next several weeks, Mia still begins with leak-light checks, but the shared repair log lets her see how existing staff have recorded cases that appear continuously versus only under particular movements. She combines the new entry for this clarinet with several older entries into a draft card: first try to reproduce the reported action, then record when the observation appears, and then hand the case to the relevant technician to decide the next step. The last section is left for the actual intervention and follow-up result.\n\nThe senior technician tries the draft card at the workbench and adds one exception: “If the static check already shows a clear continuous problem, hand it directly to the relevant technician; do not force a repetition of the reported movement.” Another technician later uses the card to mark the timing of a different intermittent problem and writes the treatment result on the back. Mia revises the card into a second version based on both technicians’ notes.\n\nBy the end of the term, Mia rotates through first-pass inspection, while complex mechanical adjustments are still reviewed by senior technicians. She writes that day’s observation for one instrument into the shared repair log and places the second-version card back beside the leak light. A new line on the back now carries another technician’s date and follow-up result.",
-    "storyBodyZh": "第三周，一支学生单簧管第二次送到米娅手里，标签写“低音偶尔发不出”。新来的米娅用漏气灯检查垫片接触，静态检查时却没有明显持续漏光。她把检查位置写在对应维修单上，没法只凭这张单告诉学校，那个偶尔发不出的音到底怎么了。\n\n学区维修室多年来每周二一起处理各校木管乐器，长桌旁的共同维修簿记着三名技师的返修现象、处理动作和复查结果。米娅第一周只负责漏气检查这一小段。负责机械的老技师接过这支乐器的维修单，请她照学生描述重复同一组按键动作；他在另一侧观察联动，另一名技师记录异常出现的时点。\n\n第五遍操作时，一个连接键有一次回位比前几次慢，漏气灯只在那一瞬出现细线。技师根据本次观察清洁并调整这支乐器的联动部位，随后三人再次重复同样动作和静态检查。维修单写下“本次观察：第五遍动作时出现细线”，同样记录被抄进共同维修簿；他们也请学校继续观察使用情况。\n\n之后几周，米娅仍从漏气灯检查做起，但共同维修簿让她能看到老成员过去如何记录“持续出现”和“只有特定动作出现”的不同个案。她把这支单簧管的新记录和几条旧记录整理成一张草卡：先尝试重现报修动作，再记录观察时点，之后交给对应技师判断下一步；末尾留实际处理和复查栏。\n\n老技师把草卡拿到长桌边试用，并补了一条：“若静态检查已经持续出现明显异常，直接按现象交对应技师，不必强行重复报修动作。”另一名技师随后在一件间歇问题上用这张卡记录时点，并把自己的处理结果写回背面。米娅根据两人的回写改了第二版。\n\n学期末，米娅已经轮值第一轮检查，复杂机械调整仍由资深技师复核。她把当天一支乐器的观察写进共同维修簿，再把第二版小卡放回漏气灯旁；卡背面新添的一栏刚写上另一位技师的日期和复查结果。",
-    "explanation": "Woodwind repair is their shared domain, weekly return cases keep them interacting, and the common log preserves ways of working that they continue to use. Mia takes part in observation and recording; several technicians then use, annotate, and revise her draft card. Her participation grows from completing a small task to helping improve the tools used by the group.\n\nThis is not a universal diagnostic method acquired from one lesson. The card records locally reviewable experience, complex judgments still go to qualified technicians, and the specific instrument still requires follow-up observation.",
-    "explanationZh": "木管维修是这组人的共同领域，每周一起处理返修维持了交流，共同维修簿保存他们会继续使用的做法。米娅参加观察和记录，草卡又被几名技师实际采用、回写和修订；这让她的参与从完成小任务，延伸到改进大家的工具。\n\n这不是一次师傅指导就获得通用诊断法。卡片只记录本室可复查经验，复杂问题仍交专业技师，具体乐器结果也需后续观察。"
+    "storyBody": "“That’s the note. Sometimes all I get there is air.” The boy folded his sheet music back to bar eight and played it for Mia. The low note came out cleanly. He looked worried. His school had rehearsal that afternoon, and he would have to leave the clarinet with her first.\n\nMia was new to the school district’s instrument repair room. On Tuesdays the woodwind repairers worked around one long bench. Mia put an inspection light inside the clarinet and tried the key on its own. No light escaped when it shut. Bill opened the shared repair book to a page from last year. “Try the change between notes as well. Last time we pressed one key by itself and saw nothing.”\n\nMia played the two bars over and over. On the fifth try the low note came out as air. She tried the same movement a few more times, and Bill watched from the other side. Bill saw another key, linked to the one they’d checked, that was sometimes slow to spring back. After Bill worked on it, they played the little phrase several times and got the note every time. By pickup the boy had missed half his rehearsal. He played it once more by the door, then ran for school.\n\nMia wrote down bar eight and the moment the key stuck. The following week Sam came to look at the page. He had a clarinet that sometimes went quiet too, and all its repair slip said was “low note.” He and Mia made a small card asking students to write down which notes they’d played in order and which keys they’d pressed. On the next repair Sam wrote the results on the back and asked Mia to leave space for the school to tell them how it played after a few days.\n\nAnother Tuesday, a new trainee set up a music stand at the far end of the bench. Mia picked up a card a student had filled in beside the light and went to look at it with him. “Start with these two notes before it,” she said. “Let’s hear what happens.”",
+    "storyBodyZh": "“就是这个音。吹到这儿，有时候只剩一口气。”男孩把谱折到第八小节，吹给米娅听。低音稳稳地出来了。他有点急，学校下午还要排练，他得先把这支单簧管留下来。\n\n米娅是学区乐器维修室的新手。星期二，几位修木管的同事在公用长桌边做检查。米娅在管里放了检查灯，单按那个键，合上时也没漏光。陈师傅把公用维修簿翻到去年的一页：“这回也试试他怎么换音。上回我们单按一个键，什么也没看见。”\n\n米娅照着那两小节反复吹。第五遍，低音果然成了一口气。她再按原来的动作试了几次，陈师傅趴在管身另一侧，看见旁边跟那个键一起动的另一个键，偶尔回来得慢。处理完以后，那一小段连吹几遍都出了声。男孩来取乐器时，已经错过半场排练。他在门边又吹一次，这才往学校跑。\n\n米娅把第八小节和那一下慢动作写在维修簿里。隔周，同事郭宁来翻这页，他手上也有一支有时没声的管，送来的人只留了“低音”两个字。他和米娅做了一张报修小卡，请学生写下哪两个音连着吹、当时按了哪些键。下一支送来时，郭宁在卡背写上试吹结果，又请米娅加一格，留给学校用上几天后回话。\n\n又是星期二，有个第一次来的实习生在长桌那头支起谱架。米娅从灯旁抽出一张学生填过的小卡，和他并排看。“前面这两个音也带上，”她说，“咱们听一遍。”",
+    "explanation": "A community of practice grows when people with a shared craft learn together over time. The repairers and Mia draw on a past case to reproduce the student's problem. Mia and a colleague later improve a repair card and invite students and schools to send observations back. The card matters because the group uses it, adds to it and shows newcomers what to do with it.",
+    "explanationZh": "实践共同体由对一类实践有持续兴趣、经常一起学习的人形成。修理室的人用共同手册里的旧例，和米娅把学生的问题重现出来。后来新手也和同事改出报修卡，再让学生和学校带回信息。这张卡有用，是因为大家会实际使用、补充和教给别人。"
   },
   {
     "id": "0417-role-clarity",
@@ -12076,47 +12036,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Work skills",
     "fieldTitleZh": "工作技能",
     "mode": "concept-fable",
-    "title": "The €49 Item in the Yellow Returns Tray",
-    "summary": "The returns batch must go to finance before 15:00. Qi An has already checked a €49 bedding return but gets stuck on one question: who clicks “approve” first, and who receives the item first?",
+    "title": "The Yellow Tray Came Back Again",
+    "summary": "A €49 bedding set keeps coming back to Alex’s desk. Both sides know their own jobs and each is waiting for the other to go first.",
     "storyParagraphs": [
-      "At 13:40, Qi An receives an unopened €49 bedding return. Finance will lock the day’s standard refund batch at 15:00. The order, seal, and customer request are all complete. He knows how to check orders and use the refund system. His onboarding role sheet says, “Standard returns with complete evidence up to €50 are approved by the returns coordinator,” but the handover never explained whether approval or warehouse receipt comes first, or what counts as complete for the day.",
-      "Qi An takes the required photos, puts the bedding into the yellow tray, and first asks the warehouse whether it can receive the item. The warehouse colleague says that goods fit for resale cannot enter the resale area until the system status reads “approved.” Qi An, however, worries that he is supposed to wait for the warehouse to verify the seal first, so he pushes the tray over. The warehouse sends it back to returns with a sticky note reading “awaiting approval.”",
-      "At 14:45, the supervisor notices that the tray is still there. She pulls out the old role sheet and points to Qi An’s existing approval authority for returns up to €50. She then explains the store’s daily sequence: Qi An verifies the evidence and approves first, hands the item to the warehouse by 14:30 for receipt, and only after warehouse receipt can it enter the 15:00 finance refund queue. The 14:30 cutoff applies only to the day’s refund batch; the warehouse continues its other work afterward.",
-      "The bedding has already missed that day’s batch and is placed on the overnight returns rack. The next morning, Qi An checks the order and seal again, clicks “approve” in the system, and hands the item to the warehouse. Once received, it moves into the resale area, and the finance system shows “entered today’s refund queue.” The customer then receives a notice that processing has entered the refund workflow, not a notification that money has already arrived.",
-      "At 14:10 that afternoon, a €65 vase arrives with a damaged edge. Qi An checks the order and photographs the damage. The amount exceeds his standard approval range, and the damage needs examination, so he routes approval to the supervisor and has warehouse quality control sign the vase into the “pending determination” rack. Only the photo folder and handoff number remain in the yellow tray, ready for the supervisor to continue the case.",
-      "At 15:00, finance locks the day’s standard refund batch. The €49 bedding is already in the resale area, with its queue number visible in the system. The €65 vase remains on quality control’s “pending determination” rack, and the yellow-tray label reads “supervisor approval in progress.” Qi An clips the old “awaiting approval” note into the handover book and writes 14:30 and 15:00 beside it."
+      "The yellow tray landed beside Alex’s desk with a thump. The stockroom had brought back the €49 bedding set. The seal was intact. A note on the box said “Not approved.” Alex had sent it over so they could check the item before he pressed the approval button.",
+      "The customer had been hurrying to pick up her child. “Will you be able to tell me today?” she’d asked. Alex looked up the order and took a photo of the seal. The staff handbook said he could approve sealed returns up to fifty euros when the paperwork was complete. A notice on the stockroom door said that their staff had to log goods before putting them away. Alex didn’t know which step came first. The tray had already been back and forth twice.",
+      "At two forty-five, the manager asked Bea from the stockroom to come and look at the parcel. She opened the handbook. “For this refund, you check the paperwork and approve it first. Bea logs the parcel once she sees your approval. If she’s logged it by half past two, accounts can add it to the three o’clock batch.” Bea slid the tray a little closer. “I’ll leave anything that’s waiting for approval with you. If it’s damaged or over fifty, I can put it on the shelf for the manager to look at.”",
+      "Alex messaged the customer that it would have to wait until the next day. In the morning he checked the paperwork, approved the return and handed it to Bea. Before lunch the screen said “Queued for today’s refund batch.” That was the message he sent the customer.",
+      "That afternoon a vase came in with a chip on the rim. It had cost sixty-five euros. Alex sent the order and photographs to the manager and asked Bea to put the vase on the shelf for items awaiting a decision. The yellow tray was empty. Across the counter he heard Bea call to the manager from the shelf. “Those photos go with this one. Come take a look.”"
     ],
-    "overall": "Role clarity means knowing the scope of an existing role, what counts as completion, the handoff sequence, and the escalation path for exceptions. Even when authority already exists, unclear expectations can still produce reasonable mutual waiting.",
+    "overall": "A €49 bedding set keeps coming back to Alex’s desk. Both sides know their own jobs and each is waiting for the other to go first.",
     "conceptName": "Role clarity",
     "explanationParagraphs": [
-      "Authority to approve standard returns up to €50 was already written in the role sheet. What was unclear was the sequence among approval, warehouse receipt, and the 15:00 finance batch. Once clarified, the same €49 item is completed under the existing authority.",
-      "The damaged €65 vase moves to the supervisor and quality control, showing that clarity changes the decision path rather than creating new authority, removing review, or forcing every case through the same route."
+      "Role clarity means knowing what you and the other people involved are expected to do and when responsibility passes between you. Alex already knows how to check the order and has authority to approve this return. The missing detail is who acts first. Once the manager and the stockroom agree on the order, deadline and route for exceptions, Alex can tell the customer which batch the refund is in and send a damaged vase to the right decision-maker."
     ],
     "module": {
-      "intro": "Compare the existing authority, completion standard, handoff times, and exception path for a task to see what each person is waiting for before taking it over.",
-      "diagramTitle": "How the €49 Bedding Moves from Mutual Waiting into the Refund Queue",
+      "intro": "People can pick up the next step when they know who decides, what happens first, when it is due and where exceptions go.",
+      "diagramTitle": "Why the yellow tray keeps coming back",
       "diagramSteps": [
-        "Receive a standard return under existing responsibility",
-        "Create back-and-forth because approval and warehouse-receipt order are unclear",
-        "Use the old role sheet to clarify authority and add a completion standard",
-        "Complete the same item the next day through approval → receipt → finance queue",
-        "Route the damaged €65 item to supervisor and quality control as an exception"
+        "Find what each side is waiting for",
+        "Name the decision-maker for a standard return",
+        "Agree when it changes hands",
+        "Report where it actually stands",
+        "Route exceptions separately"
       ],
       "diagramStepNotes": [
-        "The original sheet already assigns complete-evidence standard returns ≤€50 to the returns coordinator.",
-        "Qi An waits for warehouse verification first, while the warehouse waits for system approval.",
-        "14:30 is the receipt cutoff for that day’s refund batch, and finance locks the batch at 15:00; it is not the end of warehouse operations.",
-        "The customer receives notice that the item entered the refund process, not confirmation that funds have arrived.",
-        "The €65 vase arriving at 14:10 is signed into the pending-determination rack by quality control while supervisor approval continues."
+        "Alex waits for an inspection and the stockroom waits for approval.",
+        "Alex checks the paperwork and approves a sealed return up to fifty euros.",
+        "The stockroom logs it after approval, in time for the same-day batch if it meets the cutoff.",
+        "The customer hears that the refund is queued for today.",
+        "The manager decides on damaged or higher-value items, which can wait on a separate shelf."
       ],
       "mapping": [
-        "Old role sheet → evidence that the authority already existed.",
-        "Yellow tray moving back and forth → mutual waiting caused by an unclear completion boundary.",
-        "14:30 / 15:00 → this store’s fictional handoff and finance-batch times.",
-        "Pending-determination rack + handoff number → the exception follows a different path while responsibility remains continuous."
+        "The “Not approved” note → The stockroom needs to see Alex’s decision before it can log the parcel.",
+        "Manager approval and the holding shelf → Physical custody and authority to decide can belong to different people."
       ],
-      "boundary": "Role clarity cannot solve insufficient skill, inadequate resources, or an unreasonable underlying system, and it does not permanently freeze responsibilities. When amounts, evidence, or tasks change, role boundaries and escalation paths may also need revision.",
-      "reflection": "If authority is already written in the role description but two sides still wait for each other, what receiving conditions and cutoffs would you check, and how would you confirm that both sides agree on what counts as complete?"
+      "boundary": "The amount, cutoff and stockroom process belong to the shop in this story. Clear responsibilities still need usable information, access and somewhere to take exceptions.",
+      "reflection": "Costumes need to be returned after a show, and the crew and laundry are each waiting for the other to log them. What would you agree about their tasks, the handoff and missing items?"
     },
     "references": [
       {
@@ -12132,47 +12088,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports practical guidance on clarifying work requirements, responsibilities, and routes for responding to uncertainty; it is not treated as a legal requirement for all organizations worldwide."
       }
     ],
-    "titleZh": "黄色托盘里的四十九欧元",
-    "summaryZh": "下午三点前，退货批次要交财务。齐安已经把一件49欧元床品核完，却卡在“谁先点批准、谁先收货”这一步。",
+    "titleZh": "黄色托盘又回来了",
+    "summaryZh": "四十九欧元的床品又被送回齐安桌边。两边都知道各自能做什么，却都等对方先动。",
     "storyParagraphsZh": [
-      "下午一点四十，齐安收到一件49欧元未拆封床品退货，财务三点就要锁定当日标准退款批次。订单、封条和顾客申请都齐全，他会查订单，也熟悉退款系统。入职资料里的职责清单其实写着“证据齐全的标准退货≤50欧元由退货协调员审批”，但交接时没人说明审批与仓库接收谁先、什么时候才算当天完成。",
-      "齐安拍完照片，把床品放进黄色托盘，先问仓库能否点收。仓库同事说，可再售商品要等系统状态变成“已批准”才能入格；齐安却担心自己应先等仓库确认封条，于是把托盘推过去。仓库又把托盘送回退货区，附上“待审批”便签。",
-      "两点四十五，主管看到托盘还在，翻出那张旧职责清单，指给齐安看≤50欧元的审批范围。她再把本店当天批次顺序说清：齐安先核证据并批准，14:30前交仓库点收，仓库接收后才能进入15:00财务退款队列。14:30只是当天退款批次的退货接收截点，仓库其他工作仍继续。",
-      "这件床品已经错过当天批次，被放进退货区的隔夜架。第二天上午，齐安按清单重新核订单和封条，系统点“批准”，仓库接收后把商品移到可再售格；财务系统显示“已进入今日退款队列”。顾客随后收到的是处理已进入退款流程的通知，而不是到账通知。",
-      "下午两点十分，又来一只65欧元、边缘破损的花瓶。齐安先核订单并拍照，看到金额高于自己的标准审批范围，破损情况也需要核查，便把审批转给主管，同时让仓库质检签收实物到“待判定”架。黄色托盘里只留下照片夹和转交编号，主管可以接着处理。",
-      "下午三点，财务锁定当天标准退款批次。49欧元床品已在可再售格，系统里显示队列编号；65欧元花瓶仍在质检的“待判定”架，黄色托盘标签写着“主管审批中”。齐安把那张旧“待审批”便签夹回交接本，旁边补写14:30和15:00两个时点。"
+      "黄色托盘咚的一声落到齐安桌边。四十九欧元的床品又被仓库送了回来，封条好好的，盒上贴着一张纸：“未批准。”齐安本来把它推过去，就是想请他们先验货，好让自己按下批准键。",
+      "来退货的人赶着去接孩子，临走问齐安：“今天能给我个准话吗？”他照交接时听过的流程，查到订单，拍了封条。值班手册写着，五十欧元以内、未拆封、凭证齐全的退货由他批准。仓库门旁的纸也还贴着，说商品入库要经过他们点收。齐安没弄清哪件在前，托盘已经来回两趟。",
+      "两点四十五，主管让仓库的阿月一起来看这盒货。她把手册翻到那一行：“退这盒钱，你核凭证、先批准。阿月收到批准记录才接货。两点半以前接下的，能进财务三点那一批。”阿月把托盘往自己这边拉了一下：“普通退货还没批准，就先放在你桌边。你批准了再叫我。破了或者超过五十的，我可以收去待判架，等主管决定。”",
+      "齐安给顾客发消息，说这笔要等下一天才能排上。第二天一早，他重新拿起这盒，查完凭证就批准，把它交给了阿月。午饭前系统已经显示“进入今天的退款队列”，齐安把这句话发给顾客。",
+      "下午来了个六十五欧元的花瓶，瓶口缺了一角。齐安把照片和订单发给主管，让阿月先收进待判架。黄色托盘空了。隔着柜台，齐安能听见阿月在架边对主管说：“照片是这单的，你过来能直接看。”"
     ],
-    "overallZh": "角色清晰度让成员知道已有职责范围、完成标准、交接顺序和例外升级路径。即使权限已经存在，若这些预期没有说清，也可能出现合理的相互等待。",
+    "overallZh": "四十九欧元的床品又被送回齐安桌边。两边都知道各自能做什么，却都等对方先动。",
     "conceptNameZh": "角色清晰度",
     "explanationParagraphsZh": [
-      "≤50欧元标准退货审批权原本就在职责清单中；真正模糊的是批准、仓库接收和15:00财务批次的顺序。澄清后，同一49欧元床品按既有权限完成。",
-      "65欧元破损花瓶转主管和质检，说明清晰度改变的是选择路径，不是新增权限、取消复核或让所有案件走同一流程。"
+      "角色清晰度是当事人了解自己和相关岗位分别负责什么、什么时候互相接手。齐安会查凭证也有权批准这笔退货，原来缺的是谁先做哪步。主管和仓库把顺序、当日截止时间与异常件的分流一起说清后，齐安能告诉顾客已进入哪一批，也知道破损花瓶该交谁决定。"
     ],
     "moduleZh": {
-      "intro": "对照一项工作的已有权限、完成标准、交接时间和例外路径，查清每个人接手前在等什么。",
-      "diagramTitle": "49欧元床品怎样从相互等待进入退款队列",
+      "intro": "把决定权、交接顺序、完成时间和例外去向说清，别人才能接着做。",
+      "diagramTitle": "黄色托盘为什么来回走",
       "diagramSteps": [
-        "按已有职责收到标准退货",
-        "因审批与仓库接收顺序不清形成往返",
-        "用旧职责清单澄清权限并补充完成标准",
-        "次日按批准→接收→财务队列完成同一件床品",
-        "65欧元破损件按例外路径转主管与质检"
+        "找到双方等的那一步",
+        "确定标准件由谁决定",
+        "约定接手条件",
+        "把结果说到实际完成处",
+        "约定例外走哪里"
       ],
       "diagramStepNotes": [
-        "原清单已写≤50欧元、证据齐全的标准退货由协调员审批。",
-        "齐安等仓库先验，仓库等系统先批准。",
-        "14:30是当天退款批次接收截点，15:00财务锁批，并非仓库停止工作。",
-        "顾客收到的是“进入退款流程”通知，不是到账确认。",
-        "14:10到达的65欧元花瓶由质检签收到待判定架，主管继续审批。"
+        "齐安等验货，仓库等批准。",
+        "齐安核齐凭证，批准五十欧元以内的未拆封件。",
+        "仓库看到批准记录后才点收，赶上截止的才进当日批。",
+        "顾客收到的是今天已入队的信息。",
+        "破损或超额件由主管决定，实物可先交待判架。"
       ],
       "mapping": [
-        "旧职责清单 → 证明权限早已存在。",
-        "黄色托盘往返 → 完成边界不清造成的相互等待。",
-        "14:30/15:00 → 本店虚构的当天交接与财务批次时点。",
-        "待判定架＋转交编号 → 例外件改变路径但保持责任连续。"
+        "盒上“未批准”的纸条 → 仓库需要先看到另一岗位的动作。",
+        "主管审批与待判实物 → 实物保管和决定权可以分开交接。"
       ],
-      "boundary": "角色清晰并不能解决能力不足、资源短缺或制度本身不合理的问题，也不等于把责任永久固定。金额、证据或任务变化时，角色边界和升级路径仍可能需要更新。",
-      "reflection": "如果权限早已写在职责里，但两边仍互相等待，你会查看各自的接收条件和时间截点，并怎样确认双方对“完成”理解一致？"
+      "boundary": "金额、截止与仓库流程是故事中这家店的约定。分工说清后仍要提供足够信息、系统权限和应付异常的渠道。",
+      "reflection": "演出结束后服装必须归还，剧组和洗衣房都在等对方登记。怎么定各自的动作、交接条件和丢失件的去处？"
     },
     "referencesZh": [
       {
@@ -12203,10 +12155,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "At 13:40, Qi An receives an unopened €49 bedding return. Finance will lock the day’s standard refund batch at 15:00. The order, seal, and customer request are all complete. He knows how to check orders and use the refund system. His onboarding role sheet says, “Standard returns with complete evidence up to €50 are approved by the returns coordinator,” but the handover never explained whether approval or warehouse receipt comes first, or what counts as complete for the day.\n\nQi An takes the required photos, puts the bedding into the yellow tray, and first asks the warehouse whether it can receive the item. The warehouse colleague says that goods fit for resale cannot enter the resale area until the system status reads “approved.” Qi An, however, worries that he is supposed to wait for the warehouse to verify the seal first, so he pushes the tray over. The warehouse sends it back to returns with a sticky note reading “awaiting approval.”\n\nAt 14:45, the supervisor notices that the tray is still there. She pulls out the old role sheet and points to Qi An’s existing approval authority for returns up to €50. She then explains the store’s daily sequence: Qi An verifies the evidence and approves first, hands the item to the warehouse by 14:30 for receipt, and only after warehouse receipt can it enter the 15:00 finance refund queue. The 14:30 cutoff applies only to the day’s refund batch; the warehouse continues its other work afterward.\n\nThe bedding has already missed that day’s batch and is placed on the overnight returns rack. The next morning, Qi An checks the order and seal again, clicks “approve” in the system, and hands the item to the warehouse. Once received, it moves into the resale area, and the finance system shows “entered today’s refund queue.” The customer then receives a notice that processing has entered the refund workflow, not a notification that money has already arrived.\n\nAt 14:10 that afternoon, a €65 vase arrives with a damaged edge. Qi An checks the order and photographs the damage. The amount exceeds his standard approval range, and the damage needs examination, so he routes approval to the supervisor and has warehouse quality control sign the vase into the “pending determination” rack. Only the photo folder and handoff number remain in the yellow tray, ready for the supervisor to continue the case.\n\nAt 15:00, finance locks the day’s standard refund batch. The €49 bedding is already in the resale area, with its queue number visible in the system. The €65 vase remains on quality control’s “pending determination” rack, and the yellow-tray label reads “supervisor approval in progress.” Qi An clips the old “awaiting approval” note into the handover book and writes 14:30 and 15:00 beside it.",
-    "storyBodyZh": "下午一点四十，齐安收到一件49欧元未拆封床品退货，财务三点就要锁定当日标准退款批次。订单、封条和顾客申请都齐全，他会查订单，也熟悉退款系统。入职资料里的职责清单其实写着“证据齐全的标准退货≤50欧元由退货协调员审批”，但交接时没人说明审批与仓库接收谁先、什么时候才算当天完成。\n\n齐安拍完照片，把床品放进黄色托盘，先问仓库能否点收。仓库同事说，可再售商品要等系统状态变成“已批准”才能入格；齐安却担心自己应先等仓库确认封条，于是把托盘推过去。仓库又把托盘送回退货区，附上“待审批”便签。\n\n两点四十五，主管看到托盘还在，翻出那张旧职责清单，指给齐安看≤50欧元的审批范围。她再把本店当天批次顺序说清：齐安先核证据并批准，14:30前交仓库点收，仓库接收后才能进入15:00财务退款队列。14:30只是当天退款批次的退货接收截点，仓库其他工作仍继续。\n\n这件床品已经错过当天批次，被放进退货区的隔夜架。第二天上午，齐安按清单重新核订单和封条，系统点“批准”，仓库接收后把商品移到可再售格；财务系统显示“已进入今日退款队列”。顾客随后收到的是处理已进入退款流程的通知，而不是到账通知。\n\n下午两点十分，又来一只65欧元、边缘破损的花瓶。齐安先核订单并拍照，看到金额高于自己的标准审批范围，破损情况也需要核查，便把审批转给主管，同时让仓库质检签收实物到“待判定”架。黄色托盘里只留下照片夹和转交编号，主管可以接着处理。\n\n下午三点，财务锁定当天标准退款批次。49欧元床品已在可再售格，系统里显示队列编号；65欧元花瓶仍在质检的“待判定”架，黄色托盘标签写着“主管审批中”。齐安把那张旧“待审批”便签夹回交接本，旁边补写14:30和15:00两个时点。",
-    "explanation": "Authority to approve standard returns up to €50 was already written in the role sheet. What was unclear was the sequence among approval, warehouse receipt, and the 15:00 finance batch. Once clarified, the same €49 item is completed under the existing authority.\n\nThe damaged €65 vase moves to the supervisor and quality control, showing that clarity changes the decision path rather than creating new authority, removing review, or forcing every case through the same route.",
-    "explanationZh": "≤50欧元标准退货审批权原本就在职责清单中；真正模糊的是批准、仓库接收和15:00财务批次的顺序。澄清后，同一49欧元床品按既有权限完成。\n\n65欧元破损花瓶转主管和质检，说明清晰度改变的是选择路径，不是新增权限、取消复核或让所有案件走同一流程。"
+    "storyBody": "The yellow tray landed beside Alex’s desk with a thump. The stockroom had brought back the €49 bedding set. The seal was intact. A note on the box said “Not approved.” Alex had sent it over so they could check the item before he pressed the approval button.\n\nThe customer had been hurrying to pick up her child. “Will you be able to tell me today?” she’d asked. Alex looked up the order and took a photo of the seal. The staff handbook said he could approve sealed returns up to fifty euros when the paperwork was complete. A notice on the stockroom door said that their staff had to log goods before putting them away. Alex didn’t know which step came first. The tray had already been back and forth twice.\n\nAt two forty-five, the manager asked Bea from the stockroom to come and look at the parcel. She opened the handbook. “For this refund, you check the paperwork and approve it first. Bea logs the parcel once she sees your approval. If she’s logged it by half past two, accounts can add it to the three o’clock batch.” Bea slid the tray a little closer. “I’ll leave anything that’s waiting for approval with you. If it’s damaged or over fifty, I can put it on the shelf for the manager to look at.”\n\nAlex messaged the customer that it would have to wait until the next day. In the morning he checked the paperwork, approved the return and handed it to Bea. Before lunch the screen said “Queued for today’s refund batch.” That was the message he sent the customer.\n\nThat afternoon a vase came in with a chip on the rim. It had cost sixty-five euros. Alex sent the order and photographs to the manager and asked Bea to put the vase on the shelf for items awaiting a decision. The yellow tray was empty. Across the counter he heard Bea call to the manager from the shelf. “Those photos go with this one. Come take a look.”",
+    "storyBodyZh": "黄色托盘咚的一声落到齐安桌边。四十九欧元的床品又被仓库送了回来，封条好好的，盒上贴着一张纸：“未批准。”齐安本来把它推过去，就是想请他们先验货，好让自己按下批准键。\n\n来退货的人赶着去接孩子，临走问齐安：“今天能给我个准话吗？”他照交接时听过的流程，查到订单，拍了封条。值班手册写着，五十欧元以内、未拆封、凭证齐全的退货由他批准。仓库门旁的纸也还贴着，说商品入库要经过他们点收。齐安没弄清哪件在前，托盘已经来回两趟。\n\n两点四十五，主管让仓库的阿月一起来看这盒货。她把手册翻到那一行：“退这盒钱，你核凭证、先批准。阿月收到批准记录才接货。两点半以前接下的，能进财务三点那一批。”阿月把托盘往自己这边拉了一下：“普通退货还没批准，就先放在你桌边。你批准了再叫我。破了或者超过五十的，我可以收去待判架，等主管决定。”\n\n齐安给顾客发消息，说这笔要等下一天才能排上。第二天一早，他重新拿起这盒，查完凭证就批准，把它交给了阿月。午饭前系统已经显示“进入今天的退款队列”，齐安把这句话发给顾客。\n\n下午来了个六十五欧元的花瓶，瓶口缺了一角。齐安把照片和订单发给主管，让阿月先收进待判架。黄色托盘空了。隔着柜台，齐安能听见阿月在架边对主管说：“照片是这单的，你过来能直接看。”",
+    "explanation": "Role clarity means knowing what you and the other people involved are expected to do and when responsibility passes between you. Alex already knows how to check the order and has authority to approve this return. The missing detail is who acts first. Once the manager and the stockroom agree on the order, deadline and route for exceptions, Alex can tell the customer which batch the refund is in and send a damaged vase to the right decision-maker.",
+    "explanationZh": "角色清晰度是当事人了解自己和相关岗位分别负责什么、什么时候互相接手。齐安会查凭证也有权批准这笔退货，原来缺的是谁先做哪步。主管和仓库把顺序、当日截止时间与异常件的分流一起说清后，齐安能告诉顾客已进入哪一批，也知道破损花瓶该交谁决定。"
   },
   {
     "id": "0417-adaptive-expertise",
@@ -12216,47 +12168,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Work skills",
     "fieldTitleZh": "工作技能",
     "mode": "concept-fable",
-    "title": "The Square Would Not Drop Free",
-    "summary": "Forty display panels are due on Monday. The new boards are as thick as the old ones, but the first square Cen Yue cuts with the old settings stays attached to the test strip, its edge darker than before.",
+    "title": "The White Line on the Place Card",
+    "summary": "The new card feels much like the old stock. Then the first fold turns white, with forty place cards due that evening.",
     "storyParagraphs": [
-      "A woodworking studio must deliver forty custom display panels on Monday. For the previous two years, it has used 3 mm birch plywood, and Cen Yue’s standard settings card has been stable on the same machine. On Friday, the new material arrives: 40 production boards, 1 separate first-article board, and 3 test strips from the same batch. The supplier identifies the material as a 3 mm bamboo-veneer composite and notes that its surface and core construction differ from the old birch board.",
-      "Cen Yue starts with test strip A, cutting a small square in the machine’s test mode with the old birch settings. Fibers remain connected at two places on the back, and the edge is darker than on the old board. He writes the batch number and both observations on the back, then puts the supplier’s description beside the old card and compares it with the words “birch plywood.” All 40 production boards stay on the rack.",
-      "The machine manual lists speed and air assist as separately testable controls. Cen Yue knows that, at unchanged power, slower movement means longer exposure along each part of the cut. But A’s edge is already dark, so full separation is not the only result he must watch. For strip B, he keeps power and air assist unchanged and lowers speed to the adjacent test setting. B drops free, but its edge is darker. He places it beside A and records both the gain and the cost of that change.",
-      "For strip C, he keeps B’s power and speed and changes only air assist to the adjacent setting allowed by the machine. C also drops free, with a lighter edge than B. Cen Yue lays the three strips out in order and labels each with its machine settings and observed results. More than twenty minutes have passed, and all three test strips are used. He clips the record beside the first-article board before picking up the customer drawing.",
-      "Cen Yue then uses the one separate first-article board under condition C to cut the complete customer shape. He checks full separation, edge condition, hole positions, dimensions, and fit with the stand. He signs the first-article record before starting the 40 delivery boards. During production, each piece is checked after removal for complete separation and edge condition; dimensions are spot-checked at the studio’s existing batch checkpoints. Any abnormality stops the run and sends him back to the record.",
-      "Before shipment on Monday, all 40 finished panels are boxed. The new settings card reads “3 mm bamboo-veneer composite / first article confirmed for this batch,” while the old birch card remains intact. Test strips A, B, and C and the first-article record are stapled together and returned to the process binder beside the machine; the batch-inspection sheet is filed behind them."
+      "Tess stood up the first place card. It slowly tipped forward. She caught one edge and saw a thin white crack in the dark blue fold. The community theatre had already sent her forty names. The cards had to be on the tables that night.",
+      "With the usual stock, she used the old layout, pressed a crease on the back and the card stood up. That stock was out, and the substitute felt about as thick. Her coworker handed her the creasing tool. “Try going over it again?” She did, on a spare edge. The fold still sprang back, with the same white mark along it.",
+      "Tess took a sheet of the old card out of the cupboard. Held up to the light, it showed the direction of the fibres, the one she knew it would fold along more easily. She marked two lines on the same sheet of new stock, one parallel to its long edge and one parallel to its short edge. Then she cut out the two pieces and folded each along its marked line. One turned white when she folded it. The other bent easily and hardly sprang back.",
+      "She rotated each card in the print layout so the fold ran in the direction that had worked on the second strip. A sheet now held one fewer name. She counted out more sheets and set one aside for more tests and another for a full sample. The first complete sample had the name and the blue background where she wanted them. She folded it and it stood.",
+      "Tess asked the theatre to collect the cards fifteen minutes later. She left the failed card beside the creasing tool and saved the layout for the new stock as a separate file. The woman collecting the order took out her mother’s card, set it on the counter and bent to take a picture. The card stayed put."
     ],
-    "overall": "Adaptive expertise combines efficient, skilled performance with understanding why a method works. When conditions change, people can use prior knowledge and resources for further learning to make informed adjustments, rather than merely repeating old steps or trying changes at random.",
+    "overall": "The new card feels much like the old stock. Then the first fold turns white, with forty place cards due that evening.",
     "conceptName": "Adaptive expertise",
     "explanationParagraphs": [
-      "The old settings had been reliable for birch plywood. Comparing the new material description, Cen Yue knows that equal thickness alone does not justify copying the old card. He uses his understanding of speed and exposure time to choose the first adjustment, checking both separation and edge darkening.",
-      "Changing one control at a time is the method used to distinguish results in this small test, not the definition of adaptive expertise. A/B/C, the first article, and the batch checks support a processing choice only for this machine and material batch; they do not establish settings that work under every condition."
+      "Adaptive expertise includes skill at familiar tasks and the ability to draw on what you know when conditions change. Tess knows that paper has a grain. She tests folds in two directions on the same sheet and checks the revised layout on a full sample. The new arrangement takes more paper and some extra time. Her original layout still works on the original stock."
     ],
     "module": {
-      "intro": "Identify why the old method worked and which conditions have changed, then use prior knowledge and resources for learning to adjust it. In this example, small tests and a first-article check connect the adjustment back to the real order.",
-      "diagramTitle": "How A, B, and C Support This Batch of Bamboo-Veneer Composite",
+      "intro": "Knowing why a familiar method works helps you decide what to test when conditions change.",
+      "diagramTitle": "When the old layout meets new stock",
       "diagramSteps": [
-        "Use the old birch settings on A to establish a baseline",
-        "Use the material change and machine test controls to let B change speed only",
-        "Keep B’s conditions for C and change air assist only",
-        "Use a separate first article to check the full delivery standard",
-        "Produce under the new card while keeping the existing batch-quality checks"
+        "Spot what changed",
+        "Recall what made the routine work",
+        "Compare on scraps",
+        "Check a whole sample",
+        "Account for the cost and keep both methods"
       ],
       "diagramStepNotes": [
-        "A does not fully separate and has a darker edge; the 40 production boards remain untouched.",
-        "B keeps power and air assist unchanged and lowers speed to the adjacent test setting; exposure lasts longer, the square separates, but the edge becomes darker.",
-        "C keeps B’s power and speed and changes only the machine-permitted air-assist test setting.",
-        "The first article checks full separation, edge, holes, dimensions, and fit before sign-off.",
-        "During production, separation and edge condition are checked piece by piece and dimensions are spot-checked at existing batch points; abnormalities stop the run."
+        "The old layout leaves a white mark and the card springs back.",
+        "The usual stock folds readily along its grain. The replacement only feels similar.",
+        "Tess tries folds in two directions on the same sheet.",
+        "Rotating the layout only counts if the finished card looks right and stands up.",
+        "The rotated layout fits one fewer name per sheet and takes longer. Tess saves it separately."
       ],
       "mapping": [
-        "Supplier material description → evidence that the material condition covered by the old settings has changed.",
-        "A/B/C test strips → the evidence chain from changing one control at a time in this test.",
-        "Separate first-article board → connects the small test back to the customer’s full delivery standard.",
-        "Old card alongside the new batch card → preserves established expertise while limiting the new method’s scope."
+        "Two folds on one sheet → A comparison with fewer other differences.",
+        "Two saved layouts → The next choice can depend on the stock in hand."
       ],
-      "boundary": "Adaptive expertise does not require reinventing the process every time; well-practiced methods can remain useful where they still fit. This is a fictional machine-and-material scenario and does not provide real laser-processing parameters or safety guidance. One A/B/C test sequence cannot establish universal causation; the new card applies only within the range supported by this batch’s first article and production checks.",
-      "reflection": "When a familiar method meets new conditions, can you explain why it originally worked? What knowledge or learning resources would help you decide which steps to keep, which to adjust, and what evidence to use to check the result?"
+      "boundary": "The test supports this stock and this design for the job at hand. A new material or process may need a fresh check. A familiar method still saves time when its conditions hold.",
+      "reflection": "A new bread turns soft after half a day in your usual sandwich wrapping. How could you test a change without risking the whole week's orders?"
     },
     "references": [
       {
@@ -12272,47 +12220,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the transfer framework in which efficiency and innovation develop together and adaptation uses prior knowledge and available learning resources."
       }
     ],
-    "titleZh": "方框没掉下来",
-    "summaryZh": "四十块展示牌周一要交。新板和旧板一样厚，岑越按旧卡切的第一个方框却还连在测试片上，边缘也深了一圈。",
+    "titleZh": "桌牌背后的白线",
+    "summaryZh": "新卡纸看起来和旧纸差不多，折一下却冒出白纹。四十张桌牌今天就要交。",
     "storyParagraphsZh": [
-      "木作工作室周一要交四十块定制展示牌。过去两年一直用3毫米桦木夹板，岑越的标准参数卡在同一台设备上很稳定。周五新材料到货：40块交付板、1块首件样板和3条同批测试片。供应商把材料标为3毫米竹皮复合板，并注明表层和芯材组合与旧桦木板不同。",
-      "岑越先拿测试片A，用旧桦木参数在设备的测试模式切一个小方框。A背面有两处纤维仍连着，边缘也比旧板深。他在背面写下批次号和这两个现象，把供应商说明放到旧卡旁边，对照卡上的“桦木夹板”。料架上的40块正式板没有动。",
-      "设备手册把速度和空气辅助列为可单独测试的控制项。岑越知道，功率不变时，走得慢些会让切缝每段受作用的时间更长；但A的边缘已经偏深，切透之外还得留意焦色。他拿测试片B，保持功率和空气辅助不变，只把速度调慢到相邻测试档。B完整脱落，边缘却更深。他把B排在A旁，记下这次换来的好处和代价。",
-      "测试片C保持B的功率和速度，只把空气辅助改到设备允许的相邻测试档。C同样完整脱落，边缘比B浅。岑越把三条测试片按A、B、C排开，逐一补上机器档位和观察结果。二十多分钟已经过去，三条测试材料也都用了；他先把记录夹到首件样板旁，再拿起客户图纸。",
-      "岑越随后用那1块独立首件样板按C条件切完整客户图形，核对切透、边缘、孔位、尺寸和与支架的装配。他在首件记录上签字，才开始动40块交付板。批量生产时，每块取下后都检查是否完整分离和边缘状态，并按工作室原有批次节点做尺寸抽查；异常就停机回到记录。",
-      "周一出货前，40块成品全部装箱。新参数卡写着“3毫米竹皮复合板／本批首件确认”，旧桦木卡没有被覆盖。A、B、C三条测试片和首件记录订在一起，放回设备旁的工艺夹；批次检查页也夹在同一份记录后面。"
+      "岑越刚把第一张桌牌立起来，它就慢慢往前趴。她扶住一边，深蓝色折线上有一条发白的细纹。社区剧场的四十个名字已经排进文件里。今晚这批牌就得上桌。",
+      "她平常用旧版的位置印，翻过来压一道，牌就站住了。这次常用的卡纸没货，新送来的纸摸着差不多厚。搭档给她递来压折的工具：“要不再压一遍？”她在一张废边上试过，折口还是往回弹，白纹也还在。",
+      "岑越从柜子里摸出一张旧纸。以前对着灯看，纤维在纸里有个方向，顺着那一方向折就省力。她先在一张新纸的两处做记号，一道跟长边平行，一道跟短边平行。她剪下这两块，照各自的记号折了一下。第一条折过去就冒白，第二条弯得顺，放开也没弹回多少。",
+      "她把每个桌牌的印刷位置转了九十度，让折线顺着第二条纸的方向。转过去之后，纸上少排了一个名字。她重新算了张数，另外拿出两张纸，一张接着试，一张做完整样张。第一张完整的新样里，名字和蓝底都在该在的位置。这回折好，牌站住了。",
+      "岑越把取货往后挪了一刻钟。她把第一张失败的样子留在压折台边，又把新纸的版面另存起来。来取货的女士抽出自己妈妈那张，往柜台上一放，弯着身子拍了一张照。桌牌这回没倒。"
     ],
-    "overallZh": "适应性专长把熟练有效的操作与对做法为何有效的理解结合起来。条件变化时，人能利用已有知识和可供学习的资源作出有依据的调整，而不只是重复旧步骤或随意尝试。",
+    "overallZh": "新卡纸看起来和旧纸差不多，折一下却冒出白纹。四十张桌牌今天就要交。",
     "conceptNameZh": "适应性专长",
     "explanationParagraphsZh": [
-      "旧参数在桦木板上长期有效。岑越对照新材料说明，知道不能仅凭厚度相同就照搬旧卡；他再用速度与作用时间的关系选择第一步试验，并同时检查切透和焦边。",
-      "一次只改变一个控制项，是这次小试用来分辨结果的办法，不是适应性专长的定义。A/B/C、首件和批次检查只支持这台设备与这一批材料的处理选择，不能保证参数对其他条件普遍有效。"
+      "适应性专长包括熟练完成常见任务，也包括在条件变化时借助已有原理调整做法。岑越知道纸有纤维方向，以同一张纸的两个方向做小试验，比过折口，再用完整样张确认新版面。新排法一张纸少印一个名字，也用了额外时间。原版面依然适合原来的卡纸。"
     ],
     "moduleZh": {
-      "intro": "辨认旧做法为何有效、哪些条件已变，再利用已有知识和学习资源作出调整。本例用小试与首件核对，把调整接回真实订单。",
-      "diagramTitle": "A、B、C测试片怎样支持这一批竹皮复合板",
+      "intro": "熟悉一种做法，也知道它在什么条件下有效，遇到变化时就能有根据地试另一种办法。",
+      "diagramTitle": "旧版面遇上新纸",
       "diagramSteps": [
-        "用旧桦木参数在A上建立基线",
-        "依据材料变化和设备测试项选择B只改速度",
-        "C保持B条件并只改空气辅助",
-        "用独立首件核对完整交付标准",
-        "按新卡生产并执行原有批次质量检查"
+        "看见变化",
+        "找原办法依赖的条件",
+        "在小样上比较",
+        "用完整样张验证",
+        "付出代价，保留经验"
       ],
       "diagramStepNotes": [
-        "A未完全切透且边缘偏深，40块正式板未动。",
-        "B保持功率和空气辅助，只调慢到相邻速度测试档；作用时间更长，切透了，但边缘更深。",
-        "C保持B功率和速度，只改设备允许的空气辅助测试档。",
-        "首件核对切透、边缘、孔位、尺寸和装配后才签字。",
-        "批量时逐件看分离/边缘，并按原节点抽查尺寸；异常即停。"
+        "新纸按旧版面折，发白又往回弹。",
+        "原来的纸沿纤维方向好折，新纸看起来同样厚。",
+        "同一张新纸取两个方向，分别试折。",
+        "转过版面，检查折线、名字、颜色和能否立住。",
+        "新排版少印一个名字，多用纸、晚交一刻钟，旧版面仍保存。"
       ],
       "mapping": [
-        "供应商材料说明 → 证明旧参数的材料条件已变化。",
-        "A/B/C测试片 → 一次只改变一个控制项的本次证据链。",
-        "独立首件样板 → 把小试接回客户交付标准。",
-        "旧卡与本批新卡并存 → 保留熟练经验并限定新方法范围。"
+        "同一张纸的两道折痕 → 比较尽可能少改变的条件。",
+        "两个各自保存的版面 → 让下一次按实际材料选方法。"
       ],
-      "boundary": "适应性专长不要求每次重造流程，仍适用的熟练做法可以保留。这是虚构设备和材料情境，不提供真实激光加工参数或安全建议。一次A/B/C小试不能证明普遍因果，新卡只适用于经本批首件和生产检查支持的范围。",
-      "reflection": "当熟悉做法遇到新条件时，你能说明它原本为何有效吗？你会借助哪些知识或学习资源，判断哪些步骤可保留、哪些需要调整，并用什么证据检验？"
+      "boundary": "当事人只验证了这批纸、这个图样和交付所需的条件，换材料或流程还要复查。熟悉的条件仍在时，沿用成熟办法可省时间。",
+      "reflection": "你做的三明治换了面包，照旧包好放半天却发软。怎样先试出问题，又保住本周的订单？"
     },
     "referencesZh": [
       {
@@ -12343,10 +12287,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "A woodworking studio must deliver forty custom display panels on Monday. For the previous two years, it has used 3 mm birch plywood, and Cen Yue’s standard settings card has been stable on the same machine. On Friday, the new material arrives: 40 production boards, 1 separate first-article board, and 3 test strips from the same batch. The supplier identifies the material as a 3 mm bamboo-veneer composite and notes that its surface and core construction differ from the old birch board.\n\nCen Yue starts with test strip A, cutting a small square in the machine’s test mode with the old birch settings. Fibers remain connected at two places on the back, and the edge is darker than on the old board. He writes the batch number and both observations on the back, then puts the supplier’s description beside the old card and compares it with the words “birch plywood.” All 40 production boards stay on the rack.\n\nThe machine manual lists speed and air assist as separately testable controls. Cen Yue knows that, at unchanged power, slower movement means longer exposure along each part of the cut. But A’s edge is already dark, so full separation is not the only result he must watch. For strip B, he keeps power and air assist unchanged and lowers speed to the adjacent test setting. B drops free, but its edge is darker. He places it beside A and records both the gain and the cost of that change.\n\nFor strip C, he keeps B’s power and speed and changes only air assist to the adjacent setting allowed by the machine. C also drops free, with a lighter edge than B. Cen Yue lays the three strips out in order and labels each with its machine settings and observed results. More than twenty minutes have passed, and all three test strips are used. He clips the record beside the first-article board before picking up the customer drawing.\n\nCen Yue then uses the one separate first-article board under condition C to cut the complete customer shape. He checks full separation, edge condition, hole positions, dimensions, and fit with the stand. He signs the first-article record before starting the 40 delivery boards. During production, each piece is checked after removal for complete separation and edge condition; dimensions are spot-checked at the studio’s existing batch checkpoints. Any abnormality stops the run and sends him back to the record.\n\nBefore shipment on Monday, all 40 finished panels are boxed. The new settings card reads “3 mm bamboo-veneer composite / first article confirmed for this batch,” while the old birch card remains intact. Test strips A, B, and C and the first-article record are stapled together and returned to the process binder beside the machine; the batch-inspection sheet is filed behind them.",
-    "storyBodyZh": "木作工作室周一要交四十块定制展示牌。过去两年一直用3毫米桦木夹板，岑越的标准参数卡在同一台设备上很稳定。周五新材料到货：40块交付板、1块首件样板和3条同批测试片。供应商把材料标为3毫米竹皮复合板，并注明表层和芯材组合与旧桦木板不同。\n\n岑越先拿测试片A，用旧桦木参数在设备的测试模式切一个小方框。A背面有两处纤维仍连着，边缘也比旧板深。他在背面写下批次号和这两个现象，把供应商说明放到旧卡旁边，对照卡上的“桦木夹板”。料架上的40块正式板没有动。\n\n设备手册把速度和空气辅助列为可单独测试的控制项。岑越知道，功率不变时，走得慢些会让切缝每段受作用的时间更长；但A的边缘已经偏深，切透之外还得留意焦色。他拿测试片B，保持功率和空气辅助不变，只把速度调慢到相邻测试档。B完整脱落，边缘却更深。他把B排在A旁，记下这次换来的好处和代价。\n\n测试片C保持B的功率和速度，只把空气辅助改到设备允许的相邻测试档。C同样完整脱落，边缘比B浅。岑越把三条测试片按A、B、C排开，逐一补上机器档位和观察结果。二十多分钟已经过去，三条测试材料也都用了；他先把记录夹到首件样板旁，再拿起客户图纸。\n\n岑越随后用那1块独立首件样板按C条件切完整客户图形，核对切透、边缘、孔位、尺寸和与支架的装配。他在首件记录上签字，才开始动40块交付板。批量生产时，每块取下后都检查是否完整分离和边缘状态，并按工作室原有批次节点做尺寸抽查；异常就停机回到记录。\n\n周一出货前，40块成品全部装箱。新参数卡写着“3毫米竹皮复合板／本批首件确认”，旧桦木卡没有被覆盖。A、B、C三条测试片和首件记录订在一起，放回设备旁的工艺夹；批次检查页也夹在同一份记录后面。",
-    "explanation": "The old settings had been reliable for birch plywood. Comparing the new material description, Cen Yue knows that equal thickness alone does not justify copying the old card. He uses his understanding of speed and exposure time to choose the first adjustment, checking both separation and edge darkening.\n\nChanging one control at a time is the method used to distinguish results in this small test, not the definition of adaptive expertise. A/B/C, the first article, and the batch checks support a processing choice only for this machine and material batch; they do not establish settings that work under every condition.",
-    "explanationZh": "旧参数在桦木板上长期有效。岑越对照新材料说明，知道不能仅凭厚度相同就照搬旧卡；他再用速度与作用时间的关系选择第一步试验，并同时检查切透和焦边。\n\n一次只改变一个控制项，是这次小试用来分辨结果的办法，不是适应性专长的定义。A/B/C、首件和批次检查只支持这台设备与这一批材料的处理选择，不能保证参数对其他条件普遍有效。"
+    "storyBody": "Tess stood up the first place card. It slowly tipped forward. She caught one edge and saw a thin white crack in the dark blue fold. The community theatre had already sent her forty names. The cards had to be on the tables that night.\n\nWith the usual stock, she used the old layout, pressed a crease on the back and the card stood up. That stock was out, and the substitute felt about as thick. Her coworker handed her the creasing tool. “Try going over it again?” She did, on a spare edge. The fold still sprang back, with the same white mark along it.\n\nTess took a sheet of the old card out of the cupboard. Held up to the light, it showed the direction of the fibres, the one she knew it would fold along more easily. She marked two lines on the same sheet of new stock, one parallel to its long edge and one parallel to its short edge. Then she cut out the two pieces and folded each along its marked line. One turned white when she folded it. The other bent easily and hardly sprang back.\n\nShe rotated each card in the print layout so the fold ran in the direction that had worked on the second strip. A sheet now held one fewer name. She counted out more sheets and set one aside for more tests and another for a full sample. The first complete sample had the name and the blue background where she wanted them. She folded it and it stood.\n\nTess asked the theatre to collect the cards fifteen minutes later. She left the failed card beside the creasing tool and saved the layout for the new stock as a separate file. The woman collecting the order took out her mother’s card, set it on the counter and bent to take a picture. The card stayed put.",
+    "storyBodyZh": "岑越刚把第一张桌牌立起来，它就慢慢往前趴。她扶住一边，深蓝色折线上有一条发白的细纹。社区剧场的四十个名字已经排进文件里。今晚这批牌就得上桌。\n\n她平常用旧版的位置印，翻过来压一道，牌就站住了。这次常用的卡纸没货，新送来的纸摸着差不多厚。搭档给她递来压折的工具：“要不再压一遍？”她在一张废边上试过，折口还是往回弹，白纹也还在。\n\n岑越从柜子里摸出一张旧纸。以前对着灯看，纤维在纸里有个方向，顺着那一方向折就省力。她先在一张新纸的两处做记号，一道跟长边平行，一道跟短边平行。她剪下这两块，照各自的记号折了一下。第一条折过去就冒白，第二条弯得顺，放开也没弹回多少。\n\n她把每个桌牌的印刷位置转了九十度，让折线顺着第二条纸的方向。转过去之后，纸上少排了一个名字。她重新算了张数，另外拿出两张纸，一张接着试，一张做完整样张。第一张完整的新样里，名字和蓝底都在该在的位置。这回折好，牌站住了。\n\n岑越把取货往后挪了一刻钟。她把第一张失败的样子留在压折台边，又把新纸的版面另存起来。来取货的女士抽出自己妈妈那张，往柜台上一放，弯着身子拍了一张照。桌牌这回没倒。",
+    "explanation": "Adaptive expertise includes skill at familiar tasks and the ability to draw on what you know when conditions change. Tess knows that paper has a grain. She tests folds in two directions on the same sheet and checks the revised layout on a full sample. The new arrangement takes more paper and some extra time. Her original layout still works on the original stock.",
+    "explanationZh": "适应性专长包括熟练完成常见任务，也包括在条件变化时借助已有原理调整做法。岑越知道纸有纤维方向，以同一张纸的两个方向做小试验，比过折口，再用完整样张确认新版面。新排法一张纸少印一个名字，也用了额外时间。原版面依然适合原来的卡纸。"
   },
   {
     "id": "0421-rule-of-law",
@@ -12356,47 +12300,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Law",
     "fieldTitleZh": "法律",
     "mode": "concept-fable",
-    "title": "Four Tables and a 1.8-Meter Passage",
-    "summary": "Saturday’s used-book fundraiser still needs a permit. Lin Cheng’s four-table plan leaves a 1.8-meter passage, but the permit officer asks her to redraw it for the department’s recent 2.2-meter practice.",
+    "title": "A Table Leg on the Line",
+    "summary": "Claire is told to redraw her book stall. The town’s published rule says 1.8 metres of clear passage, but the permit office asks for 2.2.",
     "storyParagraphs": [
-      "Saturday’s community used-book fundraiser still lacks its site permit. In the fictional town of Riverbend, Lin Cheng measures the site at the edge of the square: the sidewalk is 3.6 m wide, with 8 m available along the square. The permit page links to the effective Temporary Use of Public Space Rules, which require at least 1.8 m of clear passage for this kind of small event. Each of the four folding tables is 1.8 m long and 0.7 m deep.",
-      "She puts the four tables—children’s books, adult books, registration, and payments—in one row along the square, using 7.2 m of frontage. Donors approach the table fronts from the square. Volunteers work behind them, on the sidewalk side, in a 1.1 m strip for sorting book boxes, registration, and payments. The 0.7 m table depth plus that working strip takes 1.8 m, leaving a further 1.8 m clear outside it. She marks the standing positions and book boxes on the dimensioned plan.",
-      "On Tuesday, permit officer Cheng Ze calls to say weekend foot traffic has been heavy and the department has recently preferred a 2.2 m passage. He suggests combining the service into two tables with fewer staff and a narrower rear work strip: 0.7 m of table depth plus 0.7 m for working takes 1.4 m, leaving 2.2 m clear. This is his proposed smaller-service arrangement; the four jobs would rotate through two tables. A formal notice then requires the plan to be redrawn for 2.2 m, but cites no published rule or temporary restriction in force that week.",
-      "On Tuesday evening, Lin Cheng measures the site again and draws both the four-table and two-table layouts. The permit page still shows the 1.8 m rule as effective and states that a wider passage required because of construction, an approved large event, or an immediate safety measure must be supported by a corresponding written decision. She files under the town’s expedited review process for small-event permits. The case goes to an administrative reviewer independent of the permit counter, with authority to uphold, modify, or overturn the notice.",
-      "On Wednesday, the reviewer checks the effective rule, that week’s public notices, and the site arrangements. There is no construction, road closure, or published temporary decision increasing the passage standard. The reviewer overturns the 2.2 m modification requirement and sends the matter back to the permit counter for a new decision. Cheng Ze then approves the four-table plan with site conditions: table legs, boxes, and volunteers must remain inside the 1.8 m activity strip, and any queue must be directed toward the square rather than into the outside clear passage.",
-      "On Saturday morning, Lin Cheng and the volunteers set the four tables in one row along the square and draw a chalk line at the outer edge of the rear working strip. She measures from the line to the curb: 1.8 m. She pushes the last book box inside the working strip. As the first donor approaches the “Adult Books” table from the square, a volunteer behind it unties the stack of books. The outside passage stays clear."
+      "“The children’s table has to go.” Claire hung up and reached for the box of picture books. Her daughter held on. “Where do these go, then?” The book sale was three days away. The permit office had just sent a notice telling them to redraw the layout. The notice called for 2.2 metres of clear passage. To leave that much, they’d have to use two tables and take turns sorting books and signing donors in from the front.",
+      "Her daughter tapped the line on the pavement with her toe. She’d helped Claire measure the site. From the line to the kerb was 1.8 metres, the width in the town’s published rule. Claire pulled up the page and called the officer back. “Where does it say 2.2?” He remembered a crowd last month so thick that people couldn’t get through with pushchairs. The office had been asking for 2.2 metres ever since. “Everyone has to change it. The next stall, too.”",
+      "Claire left the books tied up. She sent the published rule, the office’s notice and her drawing to the town’s review office. It was separate from the permit office and could set its decisions aside. The reviewer called the permit officer, too. The published rule allowed extra space for building work or a big event, provided there was a written decision that covered the day. The officer could show a record of last month’s crowd, but there was no decision changing the width for this Saturday. The reviewer cancelled the instruction to redraw the plan and sent it back for a fresh decision under the rule in force.",
+      "The office approved four tables on Friday. On Saturday morning the same officer came to measure the passage. He followed the chalk line for a few steps and pointed at a table leg sticking out. Claire’s daughter gripped the corner and they shifted the table together. While they bent to untie the box, a pushchair went by behind them."
     ],
-    "overall": "This article focuses the rule of law on effective publicly accessible rules constraining public power, administrative decisions stating their basis, and independent, timely review reducing arbitrariness. More broadly, the rule of law also includes accountability, equality, fairness, rights protection, and independent adjudication.",
+    "overall": "Claire is told to redraw her book stall. The town’s published rule says 1.8 metres of clear passage, but the permit office asks for 2.2.",
     "conceptName": "Rule of law",
     "explanationParagraphs": [
-      "The permit officer’s crowd-safety concern is reasonable, and stricter requirements can be imposed when there is a lawful basis. The problem is that 2.2 m is only an internal practice here, with no corresponding effective rule or valid temporary decision for that week. The two-table option gains 0.4 m of passage by reducing the rear working strip from 1.1 m to 0.7 m while combining jobs and rotating services.",
-      "Independent administrative review can alter or overturn the notice and finishes before the event, but it does not exhaust the idea of independent judicial protection. Procedural legality also does not automatically make every rule substantively just; the setting is fictional."
+      "Under the rule of law, public authorities are accountable under laws people can find and apply, and people affected can seek independent review. The officer has a real reason to worry about the path, but must be able to point to a rule or temporary decision that authorises a wider passage that day. Review sets aside the unsupported requirement. The office makes a fresh decision and still checks the clear space on site."
     ],
     "module": {
-      "intro": "Distinguish effective public rules, administrative discretion, lawful temporary exceptions, and independent review to assess whether a public decision is reasoned and reviewable.",
-      "diagramTitle": "Four Tables and Two Tables on a 3.6-Meter Sidewalk",
+      "intro": "Find out what authorises the requirement and who can check it.",
+      "diagramTitle": "What sets the width of the clear passage?",
       "diagramSteps": [
-        "Submit the four-table layout under the effective 1.8 m rule",
-        "Receive a modification requirement based on the department’s 2.2 m internal practice",
-        "Submit both dimensioned layouts for independent expedited review",
-        "Have the reviewer check the rule and lawful exceptions for that week",
-        "Return the case for a new permit decision with enforceable site conditions"
+        "Read the instruction",
+        "Check the published rule",
+        "Look for the basis of an exception",
+        "Review and decide again",
+        "Check the actual site"
       ],
       "diagramStepNotes": [
-        "Four tables form a 7.2 m row along the square; 0.7 m table depth + 1.1 m rear working strip = 1.8 m, leaving another 1.8 m of clear passage.",
-        "The proposed two-table option combines four jobs and reduces the rear working strip to 0.7 m: 0.7 + 0.7 = 1.4 m, leaving 2.2 m of passage.",
-        "The formal modification notice cites no effective 2.2 m rule or temporary decision for that week.",
-        "The independent administrative reviewer can uphold, modify, or overturn the notice and overturns the modification requirement on Wednesday.",
-        "The single-row four-table plan is approved; donors approach from the square, volunteers and boxes stay in the rear working strip, and the passage stays clear."
+        "The permit office asks for 2.2 metres of clear space and a new layout.",
+        "Claire can find the 1.8-metre rule and design around it in advance.",
+        "Last month’s crowd is documented. The extra space needs a written decision in force that day.",
+        "A separate office checks both sides, sets the notice aside and sends the application back.",
+        "Four tables are approved. A leg over the line still has to be moved."
       ],
       "mapping": [
-        "Two dimensioned layouts → an extra 0.4 m of passage comes at the cost of a narrower working strip and combined service jobs.",
-        "Formal modification notice → a public-power decision that needs a legal basis.",
-        "Independent administrative reviewer → a remedy outside the original permit counter with authority to change the decision.",
-        "Tuesday-evening remeasurement and redrawing → actual time cost incurred while the permit remained unresolved."
+        "Published 1.8-metre rule → Applicants and officials can look up the same standard.",
+        "Review separate from the permit office → The office’s decision can be tested and set aside."
       ],
-      "boundary": "The rule of law does not mean that old rules can never change, nor does it exclude lawfully established safety exceptions, emergency measures, or reasonable discretion. Independent administrative review is not the whole of judicial protection, and transparent procedure alone does not prove that the substance of every rule is just. The town, passage standards, and expedited review procedure in this example are fictional.",
-      "reflection": "When an official has a genuine safety concern but only an internal practice rather than an effective public legal basis, what kind of temporary decision and independent review process can preserve necessary discretion while limiting arbitrariness?"
+      "boundary": "The fictional review process illustrates one check on public power. A duly authorised exception can change a requirement, and review alone does not make every rule fair. Powers and procedures vary across legal systems.",
+      "reflection": "A library allows street music outside. The permit desk starts telling everyone to finish an hour earlier than the published rules say. How would a valid, published temporary decision covering that evening change your judgment?"
     },
     "references": [
       {
@@ -12412,47 +12351,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports contemporary rule-of-law elements including accountability, just laws, open government, and accessible and impartial justice; the rule of law is not reduced to obeying any rule whatsoever."
       }
     ],
-    "titleZh": "四张桌子和一条1.8米通道",
-    "summaryZh": "周六的旧书募捐还差一张许可。林澄提交的四桌方案留下1.8米通道，许可员却要求按部门近期惯用的2.2米标准重画。",
+    "titleZh": "桌脚踩在线上",
+    "summaryZh": "书摊的四张桌子得重画。镇上公布的通道宽是一米八，许可窗口却要她留两米二。",
     "storyParagraphsZh": [
-      "周六的社区旧书募捐还没拿到场地许可。在虚构的河湾镇，林澄到广场边量了现场：人行道宽3.6米，沿广场边缘有8米可用长度。许可页面链接着已生效的《公共空间临时使用规则》，要求这类小型活动保留至少1.8米净通道；四张折叠桌每张长1.8米、深0.7米。",
-      "她把“童书／成人书／登记／收款”四张桌沿广场边缘排成一列，共长7.2米。捐书者从广场一侧来到桌前；志愿者在桌后靠人行道一侧的1.1米工作带内整理书箱、登记和收款。桌深0.7米加工作带1.1米，共占1.8米，外侧还留1.8米净通道。她把站位和书箱位置一起标进尺寸图。",
-      "周二，许可员程则来电说最近周末人流偏大，部门这阵子通常希望留2.2米。他建议合并成两桌，压缩人员和桌后工作区：0.7米桌深加0.7米工作带，共占1.4米，便能留下2.2米。这是他提出的简化服务方案，四个岗位要在两桌轮换。正式修改通知随后要求按2.2米重画，却没有列明公开规则或当周临时限制决定。",
-      "林澄周二晚重新量了一次现场，又画出四桌和两桌两张图。许可页面显示1.8米规则仍有效，同时写明如施工、已批准大型活动或即时安全措施需要更宽通道，应有相应书面决定。她按本镇小型活动许可的快速复核程序提交材料；案件由独立于许可窗口的行政复核员决定，复核员有权维持、修改或撤销该通知。",
-      "周三，复核员核对已生效规则、当周公告和现场安排，没有发现施工、封路或已发布的临时提高通道标准决定，于是撤销2.2米修改要求，并把案件发回许可窗口重新决定。程则随后批准四桌方案，但附加现场条件：桌脚、纸箱和志愿者都须留在1.8米活动带内，排队要引导到广场内侧，不能占用外侧净通道。",
-      "周六早上，林澄和志愿者把四桌沿广场边缘排成一列，在桌后工作带的外沿画下粉笔线。她从线量到路缘，卷尺读数1.8米，把最后一只纸箱推进工作带内。第一位捐书者从广场一侧来到“成人书”桌前时，桌后的志愿者正拆开书绳，外侧通道仍空着。"
+      "“童书那张桌子得撤了。”林澄挂了电话，伸手去接那箱绘本。女儿抱着箱子没松手。“那这箱放哪儿？”离旧书义卖还有三天，许可窗口刚发来通知，四张桌子的摆法要重画。通知说要给行人留两米二。照这个宽度，她们只能用两张桌子，把整理和登记挪到桌前轮着做。",
+      "女儿用鞋尖点了点地上那道线。她跟着林澄来量场地，知道从线到路缘是一米八。镇上公布的规则也是这么写的。林澄打开网页，给许可员回了电话。“两米二写在哪儿？”对方说，上个月散场时路上挤得婴儿车都过不去，窗口后来都按两米二办。“大家都得改，隔壁摊位也是。”",
+      "林澄没拆书箱。她把公开规则、窗口的通知和尺寸图交给镇里受理复核的办公室。那里不归许可窗口管，可以撤销窗口的决定。复核员还打电话问了许可员。公告里写着遇到施工或大型活动可以临时加宽，但得有当天适用的书面决定。许可员能找出上次拥堵的记录，这个周六却没有加宽的决定。复核员撤掉了重画的通知，请窗口按现行规则重新审。",
+      "窗口在周五批了四张桌子。周六一早，还是那位许可员来量通道。他沿着粉笔线走了几步，指着偏出来的一条桌腿。林澄的女儿扶住桌角，和妈妈一起往里挪。两个人正弯腰解书箱的绳子，一辆婴儿车从她们身后推了过去。"
     ],
-    "overallZh": "本篇把法治聚焦在已公开生效的规则约束公权力、行政决定说明依据，以及独立且及时的复核减少任意性。更广义的法治还包括问责、平等、公正、权利保障和独立裁断。",
+    "overallZh": "书摊的四张桌子得重画。镇上公布的通道宽是一米八，许可窗口却要她留两米二。",
     "conceptNameZh": "法治",
     "explanationParagraphsZh": [
-      "许可员对拥挤的安全担忧合理，也可在有合法依据时提高要求；问题在于2.2米只是内部惯例，没有对应已生效规则或当周有效临时决定。两桌方案多出的0.4米净宽，来自桌后工作带由1.1米缩至0.7米，同时要合并岗位和轮换服务。",
-      "独立行政复核有撤改权且在活动前完成，但并不穷尽独立司法。程序合法也不自动保证所有规则实质公正；本故事不对应真实司法辖区。"
+      "法治要求作决定的公权力也受公开、适用的法律约束，受影响的人应能请独立机构审查。担心行人过不去有实际依据，窗口仍需指出哪项规则或临时决定授权这次加宽。复核撤回缺少依据的要求，窗口重新决定，也继续核实义卖现场留够了通道。"
     ],
     "moduleZh": {
-      "intro": "区分已生效公开规则、行政裁量、合法临时例外和独立复核，检查公权力决定是否可说明且可审查。",
-      "diagramTitle": "3.6米人行道上的四桌与两桌",
+      "intro": "问清这项要求的依据，也问清谁能检验这个依据。",
+      "diagramTitle": "通道该留多宽，由什么决定？",
       "diagramSteps": [
-        "按已生效1.8米规则提交四桌布局",
-        "许可员以2.2米内部惯例要求修改",
-        "申请人提交两张尺寸图启动独立快速复核",
-        "复核员核对规则和当周合法例外",
-        "许可窗口重新决定并附可执行现场条件"
+        "看见当日要求",
+        "核对公开规则",
+        "问清例外依据",
+        "独立复核并重办",
+        "看规则怎样落地"
       ],
       "diagramStepNotes": [
-        "四桌沿广场一侧排成7.2米长的一列；0.7米桌深＋1.1米桌后工作带＝1.8米，另留1.8米净通道。",
-        "建议的两桌方案合并四个岗位，并把桌后工作带压到0.7米：0.7＋0.7＝1.4米，另留2.2米通道。",
-        "正式修改通知未列已生效2.2米规则或当周临时决定。",
-        "独立行政复核员有维持、修改或撤销权，周三撤销修改要求。",
-        "四桌单排获批；捐书者从广场一侧接近，志愿者和纸箱留在桌后工作带，净通道保持畅通。"
+        "窗口要求两米二，四张桌的方案要重画。",
+        "申请人能事先查到一米八，按这一宽度安排桌子和站位。",
+        "上次拥堵有记录，临时加宽还要有适用于当天的书面决定。",
+        "另一个办公室核对双方材料，撤掉通知，窗口重新审。",
+        "四张桌获准，桌腿越线仍须挪回去。"
       ],
       "mapping": [
-        "两张尺寸图 → 净通道增加0.4米对应工作带缩窄、岗位合并的代价。",
-        "正式修改通知 → 公权力决定需要法律依据。",
-        "独立行政复核员 → 不由原许可窗口控制且有撤改权的救济。",
-        "周二晚重新测量和重画 → 未获许可期间已发生的实际时间成本。"
+        "一米八的公开规则 → 申请人和许可窗口可以查到同一个标准。",
+        "与窗口分开的复核 → 让窗口的判断接受有权限的审查。"
       ],
-      "boundary": "法治不意味着旧规则永远不能改变，也不排除依法设立的安全例外、紧急措施和合理裁量。独立行政复核也不等同于全部司法保障；公开程序本身更不能证明规则内容必然公正。本例的市镇、通道标准与快速复核程序均为虚构。",
-      "reflection": "当行政人员有真实安全担忧，却只有内部惯例而没有已生效公开依据时，怎样的临时决定与独立复核程序才能既保留裁量又限制任意性？"
+      "boundary": "虚构小镇里的行政复核只展示约束公权力的一环。合法的例外可以改变要求，程序可复核也不代表每一项规则都公正。不同地方的权限和程序各有其规定。",
+      "reflection": "图书馆门口的街乐活动都照常发许可，窗口最近开始口头要求比公告早一小时收场。一个已公布且适用于当晚的临时决定，会怎样改变你的判断？"
     },
     "referencesZh": [
       {
@@ -12483,10 +12417,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Saturday’s community used-book fundraiser still lacks its site permit. In the fictional town of Riverbend, Lin Cheng measures the site at the edge of the square: the sidewalk is 3.6 m wide, with 8 m available along the square. The permit page links to the effective Temporary Use of Public Space Rules, which require at least 1.8 m of clear passage for this kind of small event. Each of the four folding tables is 1.8 m long and 0.7 m deep.\n\nShe puts the four tables—children’s books, adult books, registration, and payments—in one row along the square, using 7.2 m of frontage. Donors approach the table fronts from the square. Volunteers work behind them, on the sidewalk side, in a 1.1 m strip for sorting book boxes, registration, and payments. The 0.7 m table depth plus that working strip takes 1.8 m, leaving a further 1.8 m clear outside it. She marks the standing positions and book boxes on the dimensioned plan.\n\nOn Tuesday, permit officer Cheng Ze calls to say weekend foot traffic has been heavy and the department has recently preferred a 2.2 m passage. He suggests combining the service into two tables with fewer staff and a narrower rear work strip: 0.7 m of table depth plus 0.7 m for working takes 1.4 m, leaving 2.2 m clear. This is his proposed smaller-service arrangement; the four jobs would rotate through two tables. A formal notice then requires the plan to be redrawn for 2.2 m, but cites no published rule or temporary restriction in force that week.\n\nOn Tuesday evening, Lin Cheng measures the site again and draws both the four-table and two-table layouts. The permit page still shows the 1.8 m rule as effective and states that a wider passage required because of construction, an approved large event, or an immediate safety measure must be supported by a corresponding written decision. She files under the town’s expedited review process for small-event permits. The case goes to an administrative reviewer independent of the permit counter, with authority to uphold, modify, or overturn the notice.\n\nOn Wednesday, the reviewer checks the effective rule, that week’s public notices, and the site arrangements. There is no construction, road closure, or published temporary decision increasing the passage standard. The reviewer overturns the 2.2 m modification requirement and sends the matter back to the permit counter for a new decision. Cheng Ze then approves the four-table plan with site conditions: table legs, boxes, and volunteers must remain inside the 1.8 m activity strip, and any queue must be directed toward the square rather than into the outside clear passage.\n\nOn Saturday morning, Lin Cheng and the volunteers set the four tables in one row along the square and draw a chalk line at the outer edge of the rear working strip. She measures from the line to the curb: 1.8 m. She pushes the last book box inside the working strip. As the first donor approaches the “Adult Books” table from the square, a volunteer behind it unties the stack of books. The outside passage stays clear.",
-    "storyBodyZh": "周六的社区旧书募捐还没拿到场地许可。在虚构的河湾镇，林澄到广场边量了现场：人行道宽3.6米，沿广场边缘有8米可用长度。许可页面链接着已生效的《公共空间临时使用规则》，要求这类小型活动保留至少1.8米净通道；四张折叠桌每张长1.8米、深0.7米。\n\n她把“童书／成人书／登记／收款”四张桌沿广场边缘排成一列，共长7.2米。捐书者从广场一侧来到桌前；志愿者在桌后靠人行道一侧的1.1米工作带内整理书箱、登记和收款。桌深0.7米加工作带1.1米，共占1.8米，外侧还留1.8米净通道。她把站位和书箱位置一起标进尺寸图。\n\n周二，许可员程则来电说最近周末人流偏大，部门这阵子通常希望留2.2米。他建议合并成两桌，压缩人员和桌后工作区：0.7米桌深加0.7米工作带，共占1.4米，便能留下2.2米。这是他提出的简化服务方案，四个岗位要在两桌轮换。正式修改通知随后要求按2.2米重画，却没有列明公开规则或当周临时限制决定。\n\n林澄周二晚重新量了一次现场，又画出四桌和两桌两张图。许可页面显示1.8米规则仍有效，同时写明如施工、已批准大型活动或即时安全措施需要更宽通道，应有相应书面决定。她按本镇小型活动许可的快速复核程序提交材料；案件由独立于许可窗口的行政复核员决定，复核员有权维持、修改或撤销该通知。\n\n周三，复核员核对已生效规则、当周公告和现场安排，没有发现施工、封路或已发布的临时提高通道标准决定，于是撤销2.2米修改要求，并把案件发回许可窗口重新决定。程则随后批准四桌方案，但附加现场条件：桌脚、纸箱和志愿者都须留在1.8米活动带内，排队要引导到广场内侧，不能占用外侧净通道。\n\n周六早上，林澄和志愿者把四桌沿广场边缘排成一列，在桌后工作带的外沿画下粉笔线。她从线量到路缘，卷尺读数1.8米，把最后一只纸箱推进工作带内。第一位捐书者从广场一侧来到“成人书”桌前时，桌后的志愿者正拆开书绳，外侧通道仍空着。",
-    "explanation": "The permit officer’s crowd-safety concern is reasonable, and stricter requirements can be imposed when there is a lawful basis. The problem is that 2.2 m is only an internal practice here, with no corresponding effective rule or valid temporary decision for that week. The two-table option gains 0.4 m of passage by reducing the rear working strip from 1.1 m to 0.7 m while combining jobs and rotating services.\n\nIndependent administrative review can alter or overturn the notice and finishes before the event, but it does not exhaust the idea of independent judicial protection. Procedural legality also does not automatically make every rule substantively just; the setting is fictional.",
-    "explanationZh": "许可员对拥挤的安全担忧合理，也可在有合法依据时提高要求；问题在于2.2米只是内部惯例，没有对应已生效规则或当周有效临时决定。两桌方案多出的0.4米净宽，来自桌后工作带由1.1米缩至0.7米，同时要合并岗位和轮换服务。\n\n独立行政复核有撤改权且在活动前完成，但并不穷尽独立司法。程序合法也不自动保证所有规则实质公正；本故事不对应真实司法辖区。"
+    "storyBody": "“The children’s table has to go.” Claire hung up and reached for the box of picture books. Her daughter held on. “Where do these go, then?” The book sale was three days away. The permit office had just sent a notice telling them to redraw the layout. The notice called for 2.2 metres of clear passage. To leave that much, they’d have to use two tables and take turns sorting books and signing donors in from the front.\n\nHer daughter tapped the line on the pavement with her toe. She’d helped Claire measure the site. From the line to the kerb was 1.8 metres, the width in the town’s published rule. Claire pulled up the page and called the officer back. “Where does it say 2.2?” He remembered a crowd last month so thick that people couldn’t get through with pushchairs. The office had been asking for 2.2 metres ever since. “Everyone has to change it. The next stall, too.”\n\nClaire left the books tied up. She sent the published rule, the office’s notice and her drawing to the town’s review office. It was separate from the permit office and could set its decisions aside. The reviewer called the permit officer, too. The published rule allowed extra space for building work or a big event, provided there was a written decision that covered the day. The officer could show a record of last month’s crowd, but there was no decision changing the width for this Saturday. The reviewer cancelled the instruction to redraw the plan and sent it back for a fresh decision under the rule in force.\n\nThe office approved four tables on Friday. On Saturday morning the same officer came to measure the passage. He followed the chalk line for a few steps and pointed at a table leg sticking out. Claire’s daughter gripped the corner and they shifted the table together. While they bent to untie the box, a pushchair went by behind them.",
+    "storyBodyZh": "“童书那张桌子得撤了。”林澄挂了电话，伸手去接那箱绘本。女儿抱着箱子没松手。“那这箱放哪儿？”离旧书义卖还有三天，许可窗口刚发来通知，四张桌子的摆法要重画。通知说要给行人留两米二。照这个宽度，她们只能用两张桌子，把整理和登记挪到桌前轮着做。\n\n女儿用鞋尖点了点地上那道线。她跟着林澄来量场地，知道从线到路缘是一米八。镇上公布的规则也是这么写的。林澄打开网页，给许可员回了电话。“两米二写在哪儿？”对方说，上个月散场时路上挤得婴儿车都过不去，窗口后来都按两米二办。“大家都得改，隔壁摊位也是。”\n\n林澄没拆书箱。她把公开规则、窗口的通知和尺寸图交给镇里受理复核的办公室。那里不归许可窗口管，可以撤销窗口的决定。复核员还打电话问了许可员。公告里写着遇到施工或大型活动可以临时加宽，但得有当天适用的书面决定。许可员能找出上次拥堵的记录，这个周六却没有加宽的决定。复核员撤掉了重画的通知，请窗口按现行规则重新审。\n\n窗口在周五批了四张桌子。周六一早，还是那位许可员来量通道。他沿着粉笔线走了几步，指着偏出来的一条桌腿。林澄的女儿扶住桌角，和妈妈一起往里挪。两个人正弯腰解书箱的绳子，一辆婴儿车从她们身后推了过去。",
+    "explanation": "Under the rule of law, public authorities are accountable under laws people can find and apply, and people affected can seek independent review. The officer has a real reason to worry about the path, but must be able to point to a rule or temporary decision that authorises a wider passage that day. Review sets aside the unsupported requirement. The office makes a fresh decision and still checks the clear space on site.",
+    "explanationZh": "法治要求作决定的公权力也受公开、适用的法律约束，受影响的人应能请独立机构审查。担心行人过不去有实际依据，窗口仍需指出哪项规则或临时决定授权这次加宽。复核撤回缺少依据的要求，窗口重新决定，也继续核实义卖现场留够了通道。"
   },
   {
     "id": "0421-precedent",
@@ -12498,46 +12432,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "conceptName": "Precedent",
     "conceptNameZh": "判例原则",
-    "titleZh": "维修单背面的二十五欧元",
-    "summaryZh": "洗衣机已经修好，赵岚却拒付一根18欧元的泵口连接软管。她拿来上级法院旧判决，维修店则指出：她签过的授权不仅有金额上限，也写明了什么情况下这种耗材可直接更换。",
+    "titleZh": "把单子翻过来",
+    "summaryZh": "两次维修都没打电话确认额外零件。周岚带来了旧判决，店主却让她把自己的单子翻过来。",
     "storyParagraphsZh": [
-      "赵岚的洗衣机已经恢复正常，原报价的排水泵费用也已付清，只剩18欧元还在争议。维修店结账时列出一根泵口连接软管，她说自己从没接到第二次报价。虚构的海岬区小额法庭开庭时，店主把拆下来的旧软管、维修单和照片一起放到桌上。",
-      "赵岚把打印的海岬地区上诉法院旧判决推到桌上。法官先确认，在这个虚构制度中，小额法庭受该法院同类法律问题的已公布判决约束，再读出旧案：顾客只同意原报价，维修店又装了额外零件；合同要求另行授权时，不能因为零件已装好就要求顾客付款。",
-      "赵岚指着旧案问：“我也没接到第二次报价，为什么不一样？”法官先让双方找旧案真正决定结果的事实。旧案里既没有事先授权，额外零件也不属于合同预先允许的耗材范围。赵岚的维修单背面却有她的签名，授权“完成已批准排水泵更换时，若与泵直接连接的软管或卡箍无法安全复装，可直接更换，费用另计，单项不超过25欧元”。",
-      "于是争议转到这根18欧元软管是否落入那一栏。店主提交拆机照片：旧软管在泵接口处已有裂口，拆下后重新套回会在接口处张开；维修记录也写着“无法密封复装”。赵岚不争议照片和签名，只追问：旧案也是原报价之外的收费，为什么签过这一栏就能不再询价。",
-      "法官把旧判决的授权要求、维修单背面和裂口照片放在一起。旧案缺的是合同要求的授权，本案则在泵直连软管无法复装时允许另行收费；照片和“无法密封复装”的记录对应的正是这一情形。法官据此判赵岚支付18欧元，并在判决中保留旧案的原则：不能仅凭零件已装好就要求付款。",
-      "走出法庭后，赵岚在手机上把18欧元转给维修店。店主把这笔争议从未结清账目里划掉；赵岚则把付款确认、维修单和那份上诉法院旧判决一起收进文件夹，背面的25欧元授权栏仍露在最上面。"
+      "“就这根？”周岚用一根手指挑起桌上的旧软管。洗衣机换泵的钱她已经付了，账单上剩这十八欧元。她把软管放下，展开自己打印的判决。“这一家也是修完才加钱。顾客明明不用付。”",
+      "小额法庭的法官接过纸。那是本地上诉法院的判决，这个小法庭遇到同一个法律问题得照它定的规则处理。旧案的维修单写着，加零件要先得到顾客同意。店里既没先问，顾客也没提前同意过。旧案法官说，装都装上了，不能替代那份同意。",
+      "“我那天也没接到电话。”周岚说。店主把她面前的维修单翻了过来。周岚认得右下角的签名，挨着它有一行小字：换泵时，要是接在泵上的软管不能安全装回去，可以直接换，费用不超过二十五欧元。她把单子往自己这边拉了拉。“这根就装不回去吗？”",
+      "店主递过拆机时拍的照片。照片上能看到裂口就在软管接上泵的地方。旧软管也在桌上，店主按住两边给她看，那道口子一往外撑就张开。维修记录写着没法重新接严。法官把旧判决和周岚的维修单放在一起。“要有同意，这条照用。上次没有，你这一张提前同意了这种情况。”她判周岚付十八欧元。",
+      "走出法庭时，周岚给店里转了钱。回到家，妹妹已经把洗好的床单搭上晾衣架，只剩床单的一角还拖在洗衣篮里。周岚弯腰把那一角搭了上去。"
     ],
-    "overallZh": "判例原则要求先确认既有裁判在法院层级中的权威，再识别其裁判理由和具有法律后果的关键事实。下级法院不能借“区分”任意摆脱有约束力的上级规则，但可在真正改变旧案理由适用性的事实不同处说明为什么结果不同。",
+    "overallZh": "两次维修都没打电话确认额外零件。周岚带来了旧判决，店主却让她把自己的单子翻过来。",
     "explanationParagraphsZh": [
-      "旧上诉法院规则是：合同要求的授权不能被“已经安装”替代。新案不仅有≤25欧元金额上限，还把授权限定到已批准排水泵维修中无法复装的直连软管/卡箍。",
-      "照片和维修记录使本次18欧元软管与该授权条件对应，因此结果不同但上级规则不变。法院层级与约束力均为虚构设定。"
+      "判例原则要求有约束力的旧判决所确立的规则继续适用。旧案说，合同要求的顾客同意不能靠已经装好零件替代。新案也按这条规则判断，不过顾客提前同意在特定条件下换泵口软管。这些条件在本案都满足，同一条规则于是产生不同结果。"
     ],
     "moduleZh": {
-      "intro": "先确认上级裁判的约束地位，再把旧案裁判理由所需事实与新案逐项比较。",
-      "diagramTitle": "同样没有第二次报价，为什么18欧元仍可能应付",
+      "intro": "判断旧案能不能决定新案，要看判决用的规则，以及新案中哪些事实会改变规则的适用。",
+      "diagramTitle": "同一条规则，两份维修单",
       "diagramSteps": [
-        "确认上诉法院旧案对小额法庭具有约束力",
-        "提取旧案的授权规则与关键事实",
-        "检查新维修单的授权范围而非只看金额",
-        "用照片和记录核对本次软管是否进入授权条件",
-        "沿用上级规则并据实质差异作出本案裁判"
+        "找出争议相似处",
+        "读出决定旧案的规则",
+        "对照新案的签名条款",
+        "让物证对应条件",
+        "用同一规则作新判断"
       ],
       "diagramStepNotes": [
-        "虚构制度明确小额法庭受地区上诉法院同类已公布判决约束。",
-        "旧案缺少合同要求的授权，安装完成不能替代授权。",
-        "新条款限于已批准排水泵维修中无法复装的直连软管/卡箍，并授权费用另计，单项≤25欧元。",
-        "照片显示泵接口处裂口，维修记录写“无法密封复装”。",
-        "赵岚支付18欧元，但判决继续保留旧案的授权原则。"
+        "两单都在修完后出现了原报价之外的收费。",
+        "合同要求同意，装好零件不能代替同意。",
+        "可在换泵时更换无法安全装回的直连软管，上限二十五欧元。",
+        "裂口在泵口，维修记录也写着接不严，收费十八欧元。",
+        "旧案没有同意，新案有事先同意，收费结果不同。"
       ],
       "mapping": [
-        "上诉法院旧判决 → 有约束力的既有规则来源。",
-        "维修单背面授权栏 → 新案是否可区分的关键书面事实。",
-        "裂口软管照片与维修记录 → 授权适用范围是否被满足的具体证据。",
-        "18欧元付款确认 → 区分后的实际裁判结果。"
+        "旧案的授权规则 → 来自对小额法庭有约束力的上诉法院。",
+        "签名、裂口和价格一起看 → 找到足以改变适用结果的事实。"
       ],
-      "boundary": "先例的约束力取决于具体法域和法院层级；并非所有旧裁判同等权威。区分必须基于与旧案裁判理由有法律后果的事实差异，不能用无关差异绕开规则。本故事不提供现实法律意见。本案以双方不争议授权条款有效为前提，不讨论条款提示、同意效力或其他消费者保护争议。",
-      "reflection": "如果新案与旧案表面都属于“未再次报价的追加维修”，你会怎样判断某个事实差异是真正改变旧规则的适用条件，还是只是在替不同结果找理由？"
+      "boundary": "虚构法院的上下级关系已在故事里设定。现实中，旧判决是约束、参考还是不适用，要看法院层级、管辖范围、法律问题和关键事实。有效签名也不能自动使任何实际收费成立。",
+      "reflection": "旧判决认为，租店需在顾客此前同意时才可收清洁费。新案的收据只有租金，背面签过一栏，同意弄洒饮料时付清洁费。裁判者应比较什么？"
     },
     "referencesZh": [
       {
@@ -12553,46 +12483,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持依据有法律后果的相关事实区分新旧案件，以及裁判所需原则与非必要讨论的区别；不把区分等同推翻先例。"
       }
     ],
-    "title": "The Twenty-Five-Euro Clause on the Back of the Repair Form",
-    "summary": "The washing machine has been repaired, but Zhao Lan refuses to pay €18 for a pump-connection hose. She brings an earlier appellate-court judgment, while the repair shop points out that her signed authorization sets not only a price limit but also the conditions under which this kind of consumable may be replaced without a second quote.",
+    "title": "Turn the Slip Over",
+    "summary": "Neither repair shop called about an extra part. Rosa brings an earlier judgment, and the repairer asks her to turn over her own slip.",
     "storyParagraphs": [
-      "Zhao Lan’s washing machine is working normally again, and she has already paid the quoted cost for replacing the drain pump. Only €18 remains in dispute. The repair shop added a pump-connection hose to the final bill, and Zhao Lan says she never received a second quote. When the fictional Cape District small-claims court opens the hearing, the shop owner places the removed hose, the repair form, and photographs on the table.",
-      "Zhao Lan pushes her printed judgment from the Cape Regional Court of Appeal across the table. The judge first confirms that, in this fictional system, its published decisions on the same legal issue bind the small-claims court, then reads the earlier case: a customer had accepted only the original quote, yet the shop installed an additional part. Where the contract required separate authorization, completed installation alone could not justify charging the customer.",
-      "Pointing to the earlier case, Zhao Lan asks, “I didn’t get a second quote either. Why should this be different?” The judge first asks both sides to identify the facts that actually drove the earlier result. In that case there had been no advance authorization, and the extra part was outside the category of consumables the contract had already permitted. On the back of Zhao Lan’s form, however, her signature appears under a clause authorizing this: “When completing an approved drain-pump replacement, if a hose or clamp directly connected to the pump cannot be safely refitted, it may be replaced and charged separately without further approval, up to €25 per item.”",
-      "The dispute therefore turns to whether this €18 hose falls within that clause. The shop owner submits a disassembly photograph showing a crack at the old hose’s pump connection; after removal, refitting it would cause the opening at the connection to spread. The repair record also states, “cannot be refitted to form a seal.” Zhao Lan does not dispute the photograph or her signature. She asks why signing this clause can remove the need for another quote when the earlier case also concerned a charge beyond the original price.",
-      "The judge places the earlier judgment’s authorization requirement, the back of the repair form, and the photograph of the crack side by side. The earlier case lacked the required authorization. This form permits a separate charge when a directly connected pump hose cannot be refitted; the photograph and the record of failure to form a seal concern that very condition. The judge orders Zhao Lan to pay €18, retaining the earlier principle in the judgment: completed installation alone cannot justify demanding payment.",
-      "After leaving court, Zhao Lan transfers €18 to the repair shop on her phone. The owner removes the dispute from the list of unpaid accounts. Zhao Lan puts the payment confirmation, repair form, and appellate judgment together in her folder, with the €25 authorization clause on the back still visible at the top."
+      "“This one?” Rosa lifted the old hose with one finger. She’d paid for the washing machine’s new pump. The remaining €18 on the bill was for this. She put the hose down and unfolded the judgment she’d printed. “That shop added a charge after doing the work, too. The customer didn’t have to pay.”",
+      "The small-claims judge took the pages. The ruling came from the local appeals court, whose rule she had to follow when the same legal question came up. The repair agreement in the earlier case required the customer’s permission for extra parts. The shop hadn’t asked, and the customer hadn’t agreed in advance. The higher court said fitting the part couldn’t stand in for permission.",
+      "“No one called me that day either,” Rosa said. The repairer turned her work slip over. Rosa knew the signature in the bottom corner. Next to it, in small print, the slip said the shop could replace a hose attached to the pump for up to €25 if it couldn’t safely be put back during the pump job. She pulled the sheet closer. “Couldn’t you put this one back?”",
+      "The repairer passed her a picture he’d taken with the machine open. The split was right where the hose met the pump. He picked up the old hose and held the sides for her. The opening widened as he stretched it. His work record said he couldn’t get the joint to seal again. The judge laid the earlier ruling and Rosa’s repair slip side by side. “The rule still calls for permission. The shop in the first case didn’t have it. Your form gave it in advance for exactly this situation.” She ordered Rosa to pay the €18.",
+      "Rosa transferred the money as she left. At home her sister had hung a washed sheet over the drying rack, with one corner still trailing into the laundry basket. Rosa bent and lifted the corner onto the rack."
     ],
-    "overall": "Precedent requires first identifying the authority of an earlier decision within the court hierarchy, then identifying its reasoning and the legally consequential facts. A lower court cannot use “distinguishing” to escape a binding higher-court rule arbitrarily, but it may explain a different result when facts that genuinely affect the earlier rule’s application are different.",
+    "overall": "Neither repair shop called about an extra part. Rosa brings an earlier judgment, and the repairer asks her to turn over her own slip.",
     "explanationParagraphs": [
-      "The earlier appellate rule is that contractually required authorization cannot be replaced by the fact that a part has already been installed. The new case has not only a ≤€25 cap but also authorization limited to direct pump hoses or clamps that cannot be refitted during an approved drain-pump repair.",
-      "The photograph and repair record connect this €18 hose to that authorization condition, so the result differs while the higher-court rule remains unchanged. The court hierarchy and binding effect are fictional features of the story."
+      "A binding precedent supplies a rule a later court must still apply. In the first case, fitting an extra part could not substitute for the customer’s agreement required by the contract. The court applies that same rule here. Rosa agreed to a particular pump hose replacement in advance, and the evidence shows its conditions were met. The same rule leads to a different outcome."
     ],
     "module": {
-      "intro": "First confirm the binding status of the higher-court decision, then compare the facts required by its reasoning with the facts of the new case.",
-      "diagramTitle": "No Second Quote in Either Case—Why Might the €18 Still Be Payable?",
+      "intro": "To use an earlier ruling, look at its rule and the facts that determine how that rule applies now.",
+      "diagramTitle": "One rule, two repair slips",
       "diagramSteps": [
-        "Confirm that the appellate precedent binds the small-claims court",
-        "Extract the earlier case’s authorization rule and key facts",
-        "Examine the scope of the new repair authorization rather than only the price cap",
-        "Use the photograph and record to check whether this hose falls within the authorization condition",
-        "Apply the higher-court rule while deciding the new case on the material factual difference"
+        "Start with the similarity",
+        "Read the rule behind the ruling",
+        "Find the terms on the new slip",
+        "Match the evidence to the terms",
+        "Apply the same rule again"
       ],
       "diagramStepNotes": [
-        "The fictional system states that the small-claims court is bound by published decisions of the regional appellate court on the same legal issue.",
-        "The earlier case lacked the authorization required by the contract; completed installation could not replace authorization.",
-        "The clause authorizes separate charges, up to €25 per item, for direct pump hoses or clamps that cannot be refitted during the approved drain-pump replacement.",
-        "The photograph shows a crack at the pump connection, and the repair record states “cannot be refitted to form a seal.”",
-        "Zhao Lan pays €18, while the judgment preserves the earlier authorization principle."
+        "Each bill includes a charge beyond the original quote.",
+        "The agreement requires permission, which installing the part cannot supply.",
+        "During the pump job a directly attached hose that cannot safely go back may be replaced for up to €25.",
+        "The split is at the pump, the joint could not seal, and the charge is €18.",
+        "The first shop lacked permission. This one had it in advance, so the charge is due in this case."
       ],
       "mapping": [
-        "Earlier appellate judgment → the source of a binding existing rule.",
-        "Authorization clause on the back of the repair form → the key written fact for deciding whether the cases can be distinguished.",
-        "Photograph of the cracked hose + repair record → concrete evidence about whether the authorization condition was met.",
-        "€18 payment confirmation → the practical result of distinguishing the case."
+        "Earlier rule on permission → Its authority comes from the appeals court that binds this small-claims court.",
+        "Signature, split and price together → The facts that change how the rule applies."
       ],
-      "boundary": "The binding force of precedent depends on the jurisdiction and court hierarchy; not every earlier decision has the same authority. Distinguishing must rest on factual differences that are legally consequential to the earlier reasoning, not on irrelevant differences used to avoid the rule. This story is not real-world legal advice. Both parties accept that this authorization clause is valid; the story does not address disclosure, validity of consent, or other consumer-protection disputes.",
-      "reflection": "If both the new case and the earlier case can be described as “extra repair work without a second quote,” how would you decide whether a factual difference genuinely changes the conditions under which the earlier rule applies, rather than merely supplying a reason for a preferred result?"
+      "boundary": "The hierarchy is stipulated for this fictional court. In practice, the weight of an earlier decision depends on the court, jurisdiction, legal question and material facts. A signature alone does not establish that every actual charge is authorised.",
+      "reflection": "An earlier ruling says a hire shop may charge a cleaning fee only if the customer agreed first. The new receipt lists just the hire price. On the back is a signed term about a cleaning fee for spilled drinks. What would the court need to compare?"
     },
     "references": [
       {
@@ -12633,10 +12559,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "review": "law-business-science-mixed-13-pdc-a-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "Zhao Lan’s washing machine is working normally again, and she has already paid the quoted cost for replacing the drain pump. Only €18 remains in dispute. The repair shop added a pump-connection hose to the final bill, and Zhao Lan says she never received a second quote. When the fictional Cape District small-claims court opens the hearing, the shop owner places the removed hose, the repair form, and photographs on the table.\n\nZhao Lan pushes her printed judgment from the Cape Regional Court of Appeal across the table. The judge first confirms that, in this fictional system, its published decisions on the same legal issue bind the small-claims court, then reads the earlier case: a customer had accepted only the original quote, yet the shop installed an additional part. Where the contract required separate authorization, completed installation alone could not justify charging the customer.\n\nPointing to the earlier case, Zhao Lan asks, “I didn’t get a second quote either. Why should this be different?” The judge first asks both sides to identify the facts that actually drove the earlier result. In that case there had been no advance authorization, and the extra part was outside the category of consumables the contract had already permitted. On the back of Zhao Lan’s form, however, her signature appears under a clause authorizing this: “When completing an approved drain-pump replacement, if a hose or clamp directly connected to the pump cannot be safely refitted, it may be replaced and charged separately without further approval, up to €25 per item.”\n\nThe dispute therefore turns to whether this €18 hose falls within that clause. The shop owner submits a disassembly photograph showing a crack at the old hose’s pump connection; after removal, refitting it would cause the opening at the connection to spread. The repair record also states, “cannot be refitted to form a seal.” Zhao Lan does not dispute the photograph or her signature. She asks why signing this clause can remove the need for another quote when the earlier case also concerned a charge beyond the original price.\n\nThe judge places the earlier judgment’s authorization requirement, the back of the repair form, and the photograph of the crack side by side. The earlier case lacked the required authorization. This form permits a separate charge when a directly connected pump hose cannot be refitted; the photograph and the record of failure to form a seal concern that very condition. The judge orders Zhao Lan to pay €18, retaining the earlier principle in the judgment: completed installation alone cannot justify demanding payment.\n\nAfter leaving court, Zhao Lan transfers €18 to the repair shop on her phone. The owner removes the dispute from the list of unpaid accounts. Zhao Lan puts the payment confirmation, repair form, and appellate judgment together in her folder, with the €25 authorization clause on the back still visible at the top.",
-    "storyBodyZh": "赵岚的洗衣机已经恢复正常，原报价的排水泵费用也已付清，只剩18欧元还在争议。维修店结账时列出一根泵口连接软管，她说自己从没接到第二次报价。虚构的海岬区小额法庭开庭时，店主把拆下来的旧软管、维修单和照片一起放到桌上。\n\n赵岚把打印的海岬地区上诉法院旧判决推到桌上。法官先确认，在这个虚构制度中，小额法庭受该法院同类法律问题的已公布判决约束，再读出旧案：顾客只同意原报价，维修店又装了额外零件；合同要求另行授权时，不能因为零件已装好就要求顾客付款。\n\n赵岚指着旧案问：“我也没接到第二次报价，为什么不一样？”法官先让双方找旧案真正决定结果的事实。旧案里既没有事先授权，额外零件也不属于合同预先允许的耗材范围。赵岚的维修单背面却有她的签名，授权“完成已批准排水泵更换时，若与泵直接连接的软管或卡箍无法安全复装，可直接更换，费用另计，单项不超过25欧元”。\n\n于是争议转到这根18欧元软管是否落入那一栏。店主提交拆机照片：旧软管在泵接口处已有裂口，拆下后重新套回会在接口处张开；维修记录也写着“无法密封复装”。赵岚不争议照片和签名，只追问：旧案也是原报价之外的收费，为什么签过这一栏就能不再询价。\n\n法官把旧判决的授权要求、维修单背面和裂口照片放在一起。旧案缺的是合同要求的授权，本案则在泵直连软管无法复装时允许另行收费；照片和“无法密封复装”的记录对应的正是这一情形。法官据此判赵岚支付18欧元，并在判决中保留旧案的原则：不能仅凭零件已装好就要求付款。\n\n走出法庭后，赵岚在手机上把18欧元转给维修店。店主把这笔争议从未结清账目里划掉；赵岚则把付款确认、维修单和那份上诉法院旧判决一起收进文件夹，背面的25欧元授权栏仍露在最上面。",
-    "explanation": "The earlier appellate rule is that contractually required authorization cannot be replaced by the fact that a part has already been installed. The new case has not only a ≤€25 cap but also authorization limited to direct pump hoses or clamps that cannot be refitted during an approved drain-pump repair.\n\nThe photograph and repair record connect this €18 hose to that authorization condition, so the result differs while the higher-court rule remains unchanged. The court hierarchy and binding effect are fictional features of the story.",
-    "explanationZh": "旧上诉法院规则是：合同要求的授权不能被“已经安装”替代。新案不仅有≤25欧元金额上限，还把授权限定到已批准排水泵维修中无法复装的直连软管/卡箍。\n\n照片和维修记录使本次18欧元软管与该授权条件对应，因此结果不同但上级规则不变。法院层级与约束力均为虚构设定。"
+    "storyBody": "“This one?” Rosa lifted the old hose with one finger. She’d paid for the washing machine’s new pump. The remaining €18 on the bill was for this. She put the hose down and unfolded the judgment she’d printed. “That shop added a charge after doing the work, too. The customer didn’t have to pay.”\n\nThe small-claims judge took the pages. The ruling came from the local appeals court, whose rule she had to follow when the same legal question came up. The repair agreement in the earlier case required the customer’s permission for extra parts. The shop hadn’t asked, and the customer hadn’t agreed in advance. The higher court said fitting the part couldn’t stand in for permission.\n\n“No one called me that day either,” Rosa said. The repairer turned her work slip over. Rosa knew the signature in the bottom corner. Next to it, in small print, the slip said the shop could replace a hose attached to the pump for up to €25 if it couldn’t safely be put back during the pump job. She pulled the sheet closer. “Couldn’t you put this one back?”\n\nThe repairer passed her a picture he’d taken with the machine open. The split was right where the hose met the pump. He picked up the old hose and held the sides for her. The opening widened as he stretched it. His work record said he couldn’t get the joint to seal again. The judge laid the earlier ruling and Rosa’s repair slip side by side. “The rule still calls for permission. The shop in the first case didn’t have it. Your form gave it in advance for exactly this situation.” She ordered Rosa to pay the €18.\n\nRosa transferred the money as she left. At home her sister had hung a washed sheet over the drying rack, with one corner still trailing into the laundry basket. Rosa bent and lifted the corner onto the rack.",
+    "storyBodyZh": "“就这根？”周岚用一根手指挑起桌上的旧软管。洗衣机换泵的钱她已经付了，账单上剩这十八欧元。她把软管放下，展开自己打印的判决。“这一家也是修完才加钱。顾客明明不用付。”\n\n小额法庭的法官接过纸。那是本地上诉法院的判决，这个小法庭遇到同一个法律问题得照它定的规则处理。旧案的维修单写着，加零件要先得到顾客同意。店里既没先问，顾客也没提前同意过。旧案法官说，装都装上了，不能替代那份同意。\n\n“我那天也没接到电话。”周岚说。店主把她面前的维修单翻了过来。周岚认得右下角的签名，挨着它有一行小字：换泵时，要是接在泵上的软管不能安全装回去，可以直接换，费用不超过二十五欧元。她把单子往自己这边拉了拉。“这根就装不回去吗？”\n\n店主递过拆机时拍的照片。照片上能看到裂口就在软管接上泵的地方。旧软管也在桌上，店主按住两边给她看，那道口子一往外撑就张开。维修记录写着没法重新接严。法官把旧判决和周岚的维修单放在一起。“要有同意，这条照用。上次没有，你这一张提前同意了这种情况。”她判周岚付十八欧元。\n\n走出法庭时，周岚给店里转了钱。回到家，妹妹已经把洗好的床单搭上晾衣架，只剩床单的一角还拖在洗衣篮里。周岚弯腰把那一角搭了上去。",
+    "explanation": "A binding precedent supplies a rule a later court must still apply. In the first case, fitting an extra part could not substitute for the customer’s agreement required by the contract. The court applies that same rule here. Rosa agreed to a particular pump hose replacement in advance, and the evidence shows its conditions were met. The same rule leads to a different outcome.",
+    "explanationZh": "判例原则要求有约束力的旧判决所确立的规则继续适用。旧案说，合同要求的顾客同意不能靠已经装好零件替代。新案也按这条规则判断，不过顾客提前同意在特定条件下换泵口软管。这些条件在本案都满足，同一条规则于是产生不同结果。"
   },
   {
     "id": "0421-burden-of-proof",
@@ -12648,46 +12574,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "conceptName": "Burden of proof",
     "conceptNameZh": "举证责任",
-    "titleZh": "归还小票上的21:10",
-    "summaryZh": "陈禾因投影仪后侧支脚裂纹面临220欧元索赔。店方根据最后使用和次晨发现推断损坏发生在她租期内，但需要证明这一说法比租期外形成更可能，而非要求陈禾找出真相。",
+    "titleZh": "照片绕不到背面",
+    "summaryZh": "店主拿来两张照片和二百二十欧元的索赔。归还小票写着九点十分，出租前的照片却看不见裂开的后脚。",
     "storyParagraphsZh": [
-      "陈禾收到220欧元维修索赔时，先翻出周五晚21:10的归还小票。她租投影仪做社区放映，设备使用一直正常，归还后第二天店员才发现后侧支脚裂了一道。租赁店希望把维修费记入本周账目；陈禾则不愿为一个自己无法确认发生时间的裂纹付款。",
-      "听证那天，陈禾把小票放在通知旁。虚构的溪原镇简易民事程序已在通知中列明：争议是“裂纹是否在陈禾租期内形成”，租赁店须提出证据并说服裁判者达到“更可能如此”的标准。裁判者先确认双方都看过这一栏，没有把问题改成让陈禾证明裂纹在别的时段形成。",
-      "店主把出库照和次晨裂纹照并排放下。陈禾单独保管约三小时，裂纹又在归还后第一次完整检查时被发现，他认为这条顺序支持索赔。设备交付时功能正常，陈禾21:10归还时也未报告跌落；但能启动不代表后侧没有裂纹，未报告跌落也不证明发生过跌落。出库照只有前壳和镜头，后侧支脚没有入镜。",
-      "陈禾没有说这些证据“毫无用处”。她把店方自己的流转记录放到桌上：这台设备在她租用前两天也曾外租，之后只做了功能测试，没有后侧外观记录；21:10归还后，员工把硬壳箱放上推车，闭店前又移到储物架，次晨才第一次查看后侧支脚。三个时间段都缺少直接状态记录。",
-      "裁判者把出库照转向双方：前壳在画面里，后侧支脚不在。最后使用和次晨发现仍有分量，但功能正常不能补上那处外观，搬箱记录也不能证明磕碰。需要比较的是租期内与租期外形成哪边更可能，后者同时包括出租前和归还后。店方没有别的材料把形成时间更可靠地落到陈禾三小时内，裁判者因此认定未达事先固定的标准，没有要求陈禾找出真正的时间。",
-      "决定书驳回这次220欧元索赔。店主把估价单收回文件夹，投影仪继续留在店里处理；陈禾带走21:10小票。决定书没有写裂纹已证明发生在出租前或归还后，只写店方对“租期内形成”的主张未达到既定证明程度。"
+      "“这张能转过去看吗？”陈禾问完，自己也笑了一下。那是张照片，拍的是投影仪租给她之前的样子。照片是从投影仪正面拍的，只看得见镜头，看不见后脚。桌上另一张拍摄于第二天早上，这回能看见后脚裂了一道。店主要她出二百二十欧元修理。",
+      "周五晚上，她用投影仪在社区放了场电影。看完的人帮她卷了幕布，她提着硬箱回店，收到了九点十分的归还小票。店主说：“你用了三个钟头，是最后用的人。我们第二天一开箱就看见了这道裂口。”陈禾知道店主说的时间没错。她只记得机器一直能放，想不起出门前有没有看过后脚。",
+      "在这个虚构小镇，听证通知早就写明了谁要证明什么。店里要让听证员相信，裂口在陈禾那三个小时里形成，比在那段时间之外形成更可能。听证员把照片摊平，问店主借出去前有没有检查过后脚。店主翻了翻本子。上一位客人还来后只查过机器能不能开。陈禾还来那晚，店员把硬箱从推车搬到架上，也没在柜台打开。店里在这两个时候都没记过后脚的样子。",
+      "听证员问陈禾有没有别的材料。她把小票推了过去。“我只有回来的时间。”听证员把小票放在两张照片中间。陈禾是最后用的人，这点有分量。可是现有材料没让听证员觉得，那道裂口更可能出在那三个小时里。店里的索赔被驳回，决定书也没写裂口究竟是什么时候出现的。",
+      "散场后陈禾去社区拿上周忘在门口的延长线。看门人正把幕布往柜子里卷，见她进来就问：“下次还是星期五吗？”"
     ],
-    "overallZh": "举证责任要求区分谁必须提出证据、谁承担说服裁判者的负担，以及适用何种证明标准。间接证据可以达到标准，但若承担负担的一方在整体证据比较后仍未把争议事实证明到既定程度，请求失败不等于相反事实被证明。",
+    "overallZh": "店主拿来两张照片和二百二十欧元的索赔。归还小票写着九点十分，出租前的照片却看不见裂开的后脚。",
     "explanationParagraphsZh": [
-      "店方从最后使用和次晨发现作出合理推断。功能测试未检验后侧外观，归还后搬运也不是已发生磕碰的证明；这些记录仍不能定位裂纹形成时间。",
-      "虚构标准要求整体上“更可能如此”，不是排除所有替代。陈禾无需证明另一个时段为真；索赔失败只表示店方未把租期内形成证明到该程度。"
+      "举证责任关系到谁必须提供证据并说服裁判者。虚构听证把这件事交给店方，要求说明裂口更可能在借用的三个小时内出现。最后使用和次晨发现提供一些线索，但材料不足以把裂口更可能地定位到那段时间。店方承担没有达到标准的结果，听证员可以让真正时间保持未知。"
     ],
     "moduleZh": {
-      "intro": "先固定争议事实、证明负担和标准，再判断租期内形成是否比租期外形成更可能。",
-      "diagramTitle": "220欧元索赔如何停在“裂纹何时形成”",
+      "intro": "先问谁必须把哪件事证明到什么程度，再看现有材料能说明什么。",
+      "diagramTitle": "同一个裂口，有几个可能的时段？",
       "diagramSteps": [
-        "把争议事实限定为裂纹是否在租期内形成",
-        "在听证前把举证与说服负担分配给租赁店",
-        "审视最后使用与次晨发现的间接证据",
-        "把出租前与21:10归还后的证据空档一起纳入比较",
-        "按“更可能如此”标准决定索赔而不要求陈禾证明相反"
+        "明确谁要证明什么",
+        "看照片说明到哪儿",
+        "把时间记在一起",
+        "比较证据的分量",
+        "让未证明的时间保持未知"
       ],
       "diagramStepNotes": [
-        "听证通知事先固定争议事实和虚构民事标准。",
-        "陈禾无需排除所有可能或证明自己无责。",
-        "约三小时保管和次晨发现支持店方的推断；未报告跌落不是发生跌落的证据。",
-        "此前出租后无后侧外观记录；归还后搬运硬壳箱，但记录不证明发生过磕碰。",
-        "比较租期内与租期外形成，而非只选三个时段中最可能的一个；本案裁判者认定未达标，损伤时间仍未知。"
+        "店方需证明租期内形成更可能，标准在听证前已写明。",
+        "出库照没拍后脚，次晨照只显示那时已有裂口。",
+        "上一次归还后只查开机，九点十分归还后箱子移过，柜台没开箱。",
+        "最后使用能支持索赔，但不足以把形成时间落到那三个小时。",
+        "店方索赔被驳回，决定书没有给裂口定一个别的时间。"
       ],
       "mapping": [
-        "21:10归还小票 → 租期结束和店方重新接管的时间点。",
-        "出库与流转记录 → 既提供间接证据，也暴露争议位置的记录空档。",
-        "硬壳箱 → 归还后仍发生店方搬运的实际对象。",
-        "220欧元估价单 → 店方请求及证明负担的现实结果。"
+        "归还小票 → 能给出保管时段的分界，不能显示投影仪的状态。",
+        "索赔未达标准 → 承担举证的一方在这个主张上得不到支持。"
       ],
-      "boundary": "举证责任和证明标准随法域、制度和案件类型而变化。存在一个替代解释并不会自动击败“更可能如此”标准，间接证据也可能足够；本案失败来自这组具体证据的整体权重，而非要求完美照片或排除一切可能。",
-      "reflection": "面对这张21:10小票，你怎样区分“租期内形成有一定依据”与“店方已达到更可能如此标准”，同时避免要求陈禾查出真正的时间？"
+      "boundary": "虚构简易民事程序采用更可能如此这一门槛。实际法律会按司法辖区、案件性质和具体争点分配责任并规定标准。连续的间接证据也可能足以证明一个事实。",
+      "reflection": "仓库向借箱的社团索赔，说锁在借出后坏了。出库登记只写交付时间，三天后才拍到损坏。在同样的证明标准下，时间记录有什么用、还缺什么？"
     },
     "referencesZh": [
       {
@@ -12703,46 +12625,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持分开理解证明争议事实的责任与所需证明程度；其民事、刑事示例限于美国语境且有例外。"
       }
     ],
-    "title": "21:10 on the Return Receipt",
-    "summary": "Chen He faces a €220 claim for a crack in the projector’s rear foot. The shop infers damage during her rental from last use and next-morning discovery, but must establish that account as more likely than formation outside the rental, rather than requiring her to discover the truth.",
+    "title": "The Photo Doesn’t Go Round the Back",
+    "summary": "The shop brings two pictures and a €220 claim. Molly has a 9:10 return slip, but the checkout photo doesn’t show the cracked foot.",
     "storyParagraphs": [
-      "When Chen He receives a €220 repair claim, she first finds her return receipt from 21:10 on Friday evening. She rented the projector for a community screening, and it worked normally during use. The next morning, shop staff discovered a crack in the rear foot. The rental shop wants to book the repair cost into that week’s accounts; Chen He does not want to pay for damage whose time of occurrence she cannot verify.",
-      "On the hearing day, Chen He lays the receipt beside the notice. The fictional Xiyuan Town simplified civil procedure has already stated the disputed fact there: did the crack form during her rental? The shop must produce evidence and persuade the decision-maker under the “more likely than not” standard. The decision-maker first confirms that both parties have read that section, without changing the question to whether Chen He can prove formation during another period.",
-      "The owner lays the checkout photograph beside the next-morning photograph of the crack. Chen He had sole custody for about three hours, and the damage was discovered during the first full inspection after return. He argues that this sequence supports his claim. The projector was working when handed over, and Chen He reported no drop at 21:10. Yet working normally does not establish that the rear foot was intact, and no reported drop is not evidence that a drop occurred. The checkout photograph shows only the front housing and lens; the rear foot is outside the frame.",
-      "Chen He does not argue that the evidence is “worthless.” She places the shop’s own movement log on the table. The projector had also been rented two days before her rental, followed only by a function test with no rear-side condition record. After the 21:10 return, staff put the hard case on a cart and moved it again to a storage shelf before closing. The rear foot was first examined the next morning. All three time periods therefore lack a direct condition record for the disputed location.",
-      "The decision-maker turns the checkout photograph toward both parties: the front housing is visible; the rear foot is not. Last use and next-morning discovery still carry weight, but normal operation cannot establish that exterior condition, and the handling log does not establish an impact. The comparison is between formation during the rental and formation outside it, including both before handover and after return. The shop has no further material placing formation more reliably within Chen He’s three hours. The decision-maker therefore finds the pre-set standard unmet, without requiring Chen He to identify the actual time.",
-      "The decision dismisses the €220 claim. The owner puts the estimate back into the file, and the projector remains at the shop for further handling. Chen He takes the 21:10 receipt with her. The decision does not say that the crack has been proved to have formed before the rental or after return; it states only that the shop’s claim that it formed during the rental did not meet the pre-set standard of proof."
+      "“Can we turn it round?” Molly asked, then half laughed. It was a photograph of the projector before the shop hired it out to her. It had been taken from the front. The lens was visible and the back foot was hidden. The other picture, taken the next morning, did show the foot, with a crack running down it. The owner wanted €220 for the repair.",
+      "On Friday night she’d used the projector to show a film at the community hall. The audience helped roll up the screen. She took the hard case back to the shop and got a receipt stamped 9:10 p.m. “You had it for three hours, and you were the last person to use it,” the owner said. “We saw the crack as soon as we opened the case the next morning.” Molly knew his times were right. The projector had played the film without a hitch. She couldn’t remember looking at the back foot before she left the shop.",
+      "In this fictional town the hearing notice had already said who had to show what. The shop had to convince the hearing officer it was more likely the crack formed in Molly’s three hours than outside them. The officer spread the photographs flat and asked if anyone had checked the foot before handing it over. The owner looked in his book. After the previous customer returned it, they’d just checked it turned on. On the night Molly brought it back, a member of staff moved the case from a cart onto a shelf without opening it at the counter. Nobody at the shop had recorded what the foot looked like at either point.",
+      "The officer asked if Molly had anything else. Molly pushed the receipt over. “Just the time I brought it back.” The officer placed it between the pictures. Molly had used the projector last, and that counted for something. The evidence still didn’t make those three hours the likelier time for the crack to have formed. The officer dismissed the shop’s claim. The written decision left open when the crack had appeared.",
+      "Afterwards, Molly stopped at the community hall to collect the extension lead she’d left by the door the week before. The caretaker was rolling the screen up to put it in the cupboard. “Next Friday again?” he asked."
     ],
-    "overall": "Burden of proof requires separating who must produce evidence, who bears the burden of persuading the decision-maker, and what standard of proof applies. Circumstantial evidence can satisfy a standard, but if the party bearing the burden still fails, after considering the evidence as a whole, to prove the disputed fact to the required level, failure of the claim does not prove the opposite fact.",
+    "overall": "The shop brings two pictures and a €220 claim. Molly has a 9:10 return slip, but the checkout photo doesn’t show the cracked foot.",
     "explanationParagraphs": [
-      "The shop draws a reasonable inference from last use and next-morning discovery. The function test did not check the rear exterior, and handling after return does not establish an impact; these records still do not locate when the crack formed.",
-      "The fictional standard asks whether the claim is more likely than not, not whether every alternative is eliminated. Chen He need not prove another period to be true; the claim fails only because the shop does not prove formation during the rental to that level."
+      "The burden of proof governs who must bring evidence and persuade the decision-maker. At this fictional hearing the shop has to show the crack more likely formed during Molly’s three-hour rental. Her last use and the next-morning discovery carry some weight. The records still do not make those three hours the likelier time, so the shop loses the claim and the time of the damage remains open."
     ],
     "module": {
-      "intro": "Fix the disputed fact, burden and standard, then assess whether formation during the rental is more likely than formation outside it.",
-      "diagramTitle": "How the €220 Claim Stops at the Question of When the Crack Formed",
+      "intro": "Ask who has to show what and how convincing the evidence must be.",
+      "diagramTitle": "Which period best fits the evidence about the crack?",
       "diagramSteps": [
-        "Limit the disputed fact to whether the crack formed during the rental",
-        "Assign the production and persuasion burdens to the rental shop before the hearing",
-        "Assess the circumstantial inference from last use and next-morning discovery",
-        "Compare the evidentiary gaps before the rental and after the 21:10 return",
-        "Apply the “more likely than not” standard without requiring Chen He to prove the opposite"
+        "Identify the burden and standard",
+        "Read what the pictures show",
+        "Lay out the timeline",
+        "Weigh the evidence",
+        "Leave the unknown time open"
       ],
       "diagramStepNotes": [
-        "The hearing notice fixes the disputed fact and the fictional civil standard in advance.",
-        "Chen He does not have to eliminate every possibility or prove that she was not responsible.",
-        "About three hours of custody and next-morning discovery support the shop’s inference; no reported drop does not establish that a drop occurred.",
-        "There is no rear-side condition record after the earlier rental; the hard case is handled after return, but the log does not establish an impact.",
-        "Compare formation during the rental with formation outside it, not just choose the likeliest of three periods. Here the decision-maker finds the standard unmet; the damage time remains unknown."
+        "The shop must show that damage during the rental is more likely than damage outside it.",
+        "The checkout picture misses the foot, and the later picture shows the crack was there by morning.",
+        "After the previous rental the shop only tested power. Staff later moved the returned case without opening it at the counter.",
+        "Last use gives the shop some support but does not make the three-hour window more likely.",
+        "The shop loses the claim. The decision does not place the crack in another period."
       ],
       "mapping": [
-        "21:10 return receipt → the time the rental ended and the shop resumed custody.",
-        "Checkout photograph and movement log → evidence that both supports inferences and reveals gaps for the disputed location.",
-        "Hard case → the physical object that continued to be moved by the shop after return.",
-        "€220 estimate → the practical claim tied to the shop’s burden of proof."
+        "Return slip → It marks the end of custody, not the condition of the projector.",
+        "Claim falls below the standard → The party with the burden does not get the requested result."
       ],
-      "boundary": "Burden of proof and standards of proof vary by jurisdiction, system, and type of case. The existence of one alternative explanation does not automatically defeat a “more likely than not” standard, and circumstantial evidence can be sufficient. This claim fails because of the overall weight of this specific evidence, not because perfect photographs or elimination of every possibility are required.",
-      "reflection": "Looking at the 21:10 receipt, how would you distinguish some support for formation during the rental from the shop having met the “more likely than not” standard, without requiring Chen He to discover the actual time?"
+      "boundary": "This fictional civil hearing uses the more-likely-than-not standard. Real burdens and standards vary by jurisdiction, type of case and issue. Taken together, indirect evidence can be sufficient to establish a fact.",
+      "reflection": "A storehouse claims a club broke a borrowed case lock. The checkout record only shows when it was handed over, and the damage was photographed three days later. Under the same standard, what does the timeline help establish and what is missing?"
     },
     "references": [
       {
@@ -12783,10 +12701,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "review": "law-business-science-mixed-13-pdc-a-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "When Chen He receives a €220 repair claim, she first finds her return receipt from 21:10 on Friday evening. She rented the projector for a community screening, and it worked normally during use. The next morning, shop staff discovered a crack in the rear foot. The rental shop wants to book the repair cost into that week’s accounts; Chen He does not want to pay for damage whose time of occurrence she cannot verify.\n\nOn the hearing day, Chen He lays the receipt beside the notice. The fictional Xiyuan Town simplified civil procedure has already stated the disputed fact there: did the crack form during her rental? The shop must produce evidence and persuade the decision-maker under the “more likely than not” standard. The decision-maker first confirms that both parties have read that section, without changing the question to whether Chen He can prove formation during another period.\n\nThe owner lays the checkout photograph beside the next-morning photograph of the crack. Chen He had sole custody for about three hours, and the damage was discovered during the first full inspection after return. He argues that this sequence supports his claim. The projector was working when handed over, and Chen He reported no drop at 21:10. Yet working normally does not establish that the rear foot was intact, and no reported drop is not evidence that a drop occurred. The checkout photograph shows only the front housing and lens; the rear foot is outside the frame.\n\nChen He does not argue that the evidence is “worthless.” She places the shop’s own movement log on the table. The projector had also been rented two days before her rental, followed only by a function test with no rear-side condition record. After the 21:10 return, staff put the hard case on a cart and moved it again to a storage shelf before closing. The rear foot was first examined the next morning. All three time periods therefore lack a direct condition record for the disputed location.\n\nThe decision-maker turns the checkout photograph toward both parties: the front housing is visible; the rear foot is not. Last use and next-morning discovery still carry weight, but normal operation cannot establish that exterior condition, and the handling log does not establish an impact. The comparison is between formation during the rental and formation outside it, including both before handover and after return. The shop has no further material placing formation more reliably within Chen He’s three hours. The decision-maker therefore finds the pre-set standard unmet, without requiring Chen He to identify the actual time.\n\nThe decision dismisses the €220 claim. The owner puts the estimate back into the file, and the projector remains at the shop for further handling. Chen He takes the 21:10 receipt with her. The decision does not say that the crack has been proved to have formed before the rental or after return; it states only that the shop’s claim that it formed during the rental did not meet the pre-set standard of proof.",
-    "storyBodyZh": "陈禾收到220欧元维修索赔时，先翻出周五晚21:10的归还小票。她租投影仪做社区放映，设备使用一直正常，归还后第二天店员才发现后侧支脚裂了一道。租赁店希望把维修费记入本周账目；陈禾则不愿为一个自己无法确认发生时间的裂纹付款。\n\n听证那天，陈禾把小票放在通知旁。虚构的溪原镇简易民事程序已在通知中列明：争议是“裂纹是否在陈禾租期内形成”，租赁店须提出证据并说服裁判者达到“更可能如此”的标准。裁判者先确认双方都看过这一栏，没有把问题改成让陈禾证明裂纹在别的时段形成。\n\n店主把出库照和次晨裂纹照并排放下。陈禾单独保管约三小时，裂纹又在归还后第一次完整检查时被发现，他认为这条顺序支持索赔。设备交付时功能正常，陈禾21:10归还时也未报告跌落；但能启动不代表后侧没有裂纹，未报告跌落也不证明发生过跌落。出库照只有前壳和镜头，后侧支脚没有入镜。\n\n陈禾没有说这些证据“毫无用处”。她把店方自己的流转记录放到桌上：这台设备在她租用前两天也曾外租，之后只做了功能测试，没有后侧外观记录；21:10归还后，员工把硬壳箱放上推车，闭店前又移到储物架，次晨才第一次查看后侧支脚。三个时间段都缺少直接状态记录。\n\n裁判者把出库照转向双方：前壳在画面里，后侧支脚不在。最后使用和次晨发现仍有分量，但功能正常不能补上那处外观，搬箱记录也不能证明磕碰。需要比较的是租期内与租期外形成哪边更可能，后者同时包括出租前和归还后。店方没有别的材料把形成时间更可靠地落到陈禾三小时内，裁判者因此认定未达事先固定的标准，没有要求陈禾找出真正的时间。\n\n决定书驳回这次220欧元索赔。店主把估价单收回文件夹，投影仪继续留在店里处理；陈禾带走21:10小票。决定书没有写裂纹已证明发生在出租前或归还后，只写店方对“租期内形成”的主张未达到既定证明程度。",
-    "explanation": "The shop draws a reasonable inference from last use and next-morning discovery. The function test did not check the rear exterior, and handling after return does not establish an impact; these records still do not locate when the crack formed.\n\nThe fictional standard asks whether the claim is more likely than not, not whether every alternative is eliminated. Chen He need not prove another period to be true; the claim fails only because the shop does not prove formation during the rental to that level.",
-    "explanationZh": "店方从最后使用和次晨发现作出合理推断。功能测试未检验后侧外观，归还后搬运也不是已发生磕碰的证明；这些记录仍不能定位裂纹形成时间。\n\n虚构标准要求整体上“更可能如此”，不是排除所有替代。陈禾无需证明另一个时段为真；索赔失败只表示店方未把租期内形成证明到该程度。"
+    "storyBody": "“Can we turn it round?” Molly asked, then half laughed. It was a photograph of the projector before the shop hired it out to her. It had been taken from the front. The lens was visible and the back foot was hidden. The other picture, taken the next morning, did show the foot, with a crack running down it. The owner wanted €220 for the repair.\n\nOn Friday night she’d used the projector to show a film at the community hall. The audience helped roll up the screen. She took the hard case back to the shop and got a receipt stamped 9:10 p.m. “You had it for three hours, and you were the last person to use it,” the owner said. “We saw the crack as soon as we opened the case the next morning.” Molly knew his times were right. The projector had played the film without a hitch. She couldn’t remember looking at the back foot before she left the shop.\n\nIn this fictional town the hearing notice had already said who had to show what. The shop had to convince the hearing officer it was more likely the crack formed in Molly’s three hours than outside them. The officer spread the photographs flat and asked if anyone had checked the foot before handing it over. The owner looked in his book. After the previous customer returned it, they’d just checked it turned on. On the night Molly brought it back, a member of staff moved the case from a cart onto a shelf without opening it at the counter. Nobody at the shop had recorded what the foot looked like at either point.\n\nThe officer asked if Molly had anything else. Molly pushed the receipt over. “Just the time I brought it back.” The officer placed it between the pictures. Molly had used the projector last, and that counted for something. The evidence still didn’t make those three hours the likelier time for the crack to have formed. The officer dismissed the shop’s claim. The written decision left open when the crack had appeared.\n\nAfterwards, Molly stopped at the community hall to collect the extension lead she’d left by the door the week before. The caretaker was rolling the screen up to put it in the cupboard. “Next Friday again?” he asked.",
+    "storyBodyZh": "“这张能转过去看吗？”陈禾问完，自己也笑了一下。那是张照片，拍的是投影仪租给她之前的样子。照片是从投影仪正面拍的，只看得见镜头，看不见后脚。桌上另一张拍摄于第二天早上，这回能看见后脚裂了一道。店主要她出二百二十欧元修理。\n\n周五晚上，她用投影仪在社区放了场电影。看完的人帮她卷了幕布，她提着硬箱回店，收到了九点十分的归还小票。店主说：“你用了三个钟头，是最后用的人。我们第二天一开箱就看见了这道裂口。”陈禾知道店主说的时间没错。她只记得机器一直能放，想不起出门前有没有看过后脚。\n\n在这个虚构小镇，听证通知早就写明了谁要证明什么。店里要让听证员相信，裂口在陈禾那三个小时里形成，比在那段时间之外形成更可能。听证员把照片摊平，问店主借出去前有没有检查过后脚。店主翻了翻本子。上一位客人还来后只查过机器能不能开。陈禾还来那晚，店员把硬箱从推车搬到架上，也没在柜台打开。店里在这两个时候都没记过后脚的样子。\n\n听证员问陈禾有没有别的材料。她把小票推了过去。“我只有回来的时间。”听证员把小票放在两张照片中间。陈禾是最后用的人，这点有分量。可是现有材料没让听证员觉得，那道裂口更可能出在那三个小时里。店里的索赔被驳回，决定书也没写裂口究竟是什么时候出现的。\n\n散场后陈禾去社区拿上周忘在门口的延长线。看门人正把幕布往柜子里卷，见她进来就问：“下次还是星期五吗？”",
+    "explanation": "The burden of proof governs who must bring evidence and persuade the decision-maker. At this fictional hearing the shop has to show the crack more likely formed during Molly’s three-hour rental. Her last use and the next-morning discovery carry some weight. The records still do not make those three hours the likelier time, so the shop loses the claim and the time of the damage remains open.",
+    "explanationZh": "举证责任关系到谁必须提供证据并说服裁判者。虚构听证把这件事交给店方，要求说明裂口更可能在借用的三个小时内出现。最后使用和次晨发现提供一些线索，但材料不足以把裂口更可能地定位到那段时间。店方承担没有达到标准的结果，听证员可以让真正时间保持未知。"
   },
   {
     "id": "0511-natural-selection",
