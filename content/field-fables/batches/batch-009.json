@@ -8,64 +8,56 @@
       "fieldCode": "0611",
       "fieldTitle": "Computer use",
       "fieldTitleZh": "计算机使用",
-      "title": "6:30 Is Still on the Phone",
-      "titleZh": "6:30还在手机上",
-      "summary": "Ye Ning needs to catch an early train and drags the morning heating schedule from 7:00 to 6:30. The old interface immediately shows “Next: 6:30” for the draft state, so she plans her morning as if the change has already taken effect. The device still follows 7:00. Later, when the draft schedule, current home schedule, and deployment confirmation are shown separately, her prediction changes with the visible system feedback.",
-      "summaryZh": "叶宁要赶早班火车，把晨间供暖从7:00拖到6:30；旧界面立即用“下一次6:30”反馈草稿状态，使她按已生效来安排行程。实际设备仍执行7:00。她后来看到草稿计划、住宅当前计划与下发确认被分开呈现，预测才随界面反馈一起改变。",
+      "title": "Six Thirty on the Phone",
+      "titleZh": "手机上已经是六点半",
+      "summary": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times.",
+      "summaryZh": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。",
       "storyParagraphs": [
-        "On Sunday night, Ye Ning needs to catch an early train the next morning and wants the bedroom heating to start at 6:30 instead of 7:00. She drags the schedule block half an hour to the left on her phone, and the top card immediately changes to “Next: 6:30.” She sets her alarm for 6:20, puts her scarf and train ticket over the back of a chair, and goes to sleep with her morning arranged around the new time.",
-        "When the 6:20 alarm rings, the radiator is still cool. She does not immediately decide what is wrong and continues getting ready. At 6:35 she touches it again and it is still not warming; only at 7:00 does she hear the valve operate. Before leaving, she opens the app. The timeline still sits at 6:30 and the “Next: 6:30” card is still there. What the phone displays and what the home actually executes are clearly not the same thing.",
-        "After returning home that evening, she opens the device details and finally sees two entries at the same time: the schedule being edited is 6:30, while the home’s current schedule remains 7:00. “Apply to home” has not been executed. The old interface updated the draft when she dragged the block, but it also immediately changed the top card to “Next: 6:30,” so the night before she naturally treated it as an already deployed result. She puts a screenshot of this details page beside the previous night’s top card and can finally see that the two screens were describing different states.",
-        "The product team does not simply make the word “Apply” larger. The timeline still allows tentative changes, but the draft always carries a visible “Not applied” label, while the main device card continues to show the home’s current schedule. When Ye Ning drags it to 6:30 again, the main card stays at 7:00, so she keeps the phone open and completes the deployment. Only after “Applied 21:42” appears does the current home schedule change from 7:00 to 6:30.",
-        "The next morning the alarm still rings at 6:20, and the radiator is cool. Ye Ning gets up and washes as usual. At 6:35 she touches it again; the metal surface is warm. The phone’s main card reads “Current home schedule 6:30,” with the previous evening’s 21:42 application time below. She compares this page with yesterday’s screenshot: yesterday the top card said 6:30 while the details still showed 7:00; today the current schedule and application record agree, and the heating has started in the new period.",
-        "She puts the phone back beside the bed with the current-schedule page still lit. The previous evening’s “Not applied” label is gone, leaving 6:30 and the application time."
+        "Mom held her hand against the radiator, then pulled it back into her sleeve. “What time did you say it was coming on?” Nina showed her the heating app on her phone. It said six thirty. The clock on the wall said six forty. Mom slipped her coat on over her pajamas and ate her oatmeal standing up.",
+        "Mom had a seven o'clock train to catch both mornings that weekend. The night before, Nina had slid the living-room heating from seven to six thirty. When she changed an alarm on her phone, it was set as soon as she let go. The numbers in the heating app moved right along with her finger, too, so she'd put the phone down.",
+        "At seven on the dot, after Mom had left, the radiator clicked. Nina tapped the little arrow next to six thirty. Two lines appeared. The first read “Phone draft 6:30.” The second read “Current heating schedule 7:00.” Nina had changed the first line the night before. The heat had come on right when the second line said it would.",
+        "That evening Nina slid Sunday's time to six thirty and opened up both lines again. She tapped Apply and waited until the second line changed to six thirty before putting down her phone. At six forty the next morning, she touched the radiator again. Mom left her coat on the back of a chair and sat down to eat."
       ],
       "storyParagraphsZh": [
-        "周日晚，叶宁第二天要赶早班火车，想把卧室暖气从7:00提前到6:30。她在手机里把日程块往左拖半小时，顶部马上显示“下一次6:30”。她按这个时间把闹钟定到6:20，把围巾和车票放在椅背上，便去睡了。",
-        "6:20闹钟响时，暖气片还是凉的。她没有立刻判断出问题，只按原计划洗漱；6:35再摸，仍没有升温，直到7:00才听见阀门动作。出门前她打开应用，时间轴仍停在6:30，那张“下一次6:30”也还在，手机显示与屋里真正执行的计划明显不是同一回事。",
-        "晚上回家，她点进设备详情，才看见页面深处同时存在两项：正在编辑的草稿是6:30，住宅当前计划仍是7:00。旁边的“应用到住宅”尚未执行。旧界面拖动后更新的是草稿，却把顶部卡片也立即写成“下一次6:30”，于是她昨晚自然把它当成了已经下发的结果。她把这个详情页截下来，和前一晚的顶部卡片放在一起，才看见两个页面其实在说不同状态。",
-        "团队改版时没有只把“应用”按钮放大。他们让时间轴继续允许试改，但草稿旁始终显示“尚未应用”；设备主卡只显示住宅当前计划。叶宁再次拖到6:30时，主卡仍是7:00，她没有收起手机，而是继续完成下发。成功后出现“已应用 21:42”，住宅当前计划才从7:00切成6:30。",
-        "第二天闹钟仍在6:20响，暖气片还凉着。叶宁照常起床洗漱；到6:35，她再摸了一下，金属表面已经温热。床头的手机主卡显示“住宅当前计划6:30”，下面保留着昨晚21:42的应用时间。她把这个页面与前一天存下的截图对照：昨天顶部写着6:30，详情却还是7:00；今天当前计划和下发记录已经对上，暖气也在新的时段开始工作。",
-        "她把手机放回床头，当前计划页面还亮着。前一晚那条“尚未应用”提示已经消失，留下6:30和昨晚的下发时间。"
+        "妈妈把手贴到暖气片上，又缩回袖子里。「你说它几点开来着？」何岚给她看手机上的暖气 App，上面写着六点半。墙上的钟指着六点四十。妈妈把大衣披在睡衣外面，站着喝完了粥。",
+        "妈妈周末两天都要赶七点的火车。头天晚上，何岚特地把客厅供暖从七点拖到了六点半。平时她改手机闹钟，松开手，铃就会按新时间响。暖气 App 上的数字也跟着手指变了，她便把手机扣在床头。",
+        "七点整，妈妈已经出了门，客厅的暖气片响了一声。何岚点开六点半旁边的小箭头。她这才看见两行字。第一行写着「手机草稿 6:30」，第二行是「暖气当前计划 7:00」。她昨晚改了第一行，暖气一早照第二行开了。",
+        "当天晚上，何岚把周日的时间也拖到六点半，顺手展开那两行。她点下「应用」，等到第二行也变成了六点半才放下手机。第二天六点四十，她又去摸了摸暖气片。妈妈把大衣搁在椅背上，坐下来喝粥。"
       ],
       "conceptName": "Mental models in human-computer interaction",
       "conceptNameZh": "人机交互中的心智模型",
       "explanationParagraphs": [
-        "A mental model is a simplified explanation a user forms about a system’s structure and behavior in order to predict outcomes. It is usually incomplete, can change with experience and feedback, and may differ from the designer’s implementation model.",
-        "Here the old interface presents the 6:30 draft as “Next: 6:30” while the home still executes 7:00. The redesign separates the draft, current schedule, and applied confirmation so the user can revise her prediction from visible state."
+        "In software, a mental model is your idea of how the system works. Nina carried over what she knew about setting alarms and expected a change on the screen to change what the heater would do. The two status lines showed her that dragging only changed a draft. The current schedule updated once the heater received the new time."
       ],
       "explanationParagraphsZh": [
-        "心智模型是用户对系统结构和行为形成的简化解释，用于预测操作结果；它通常不完整，会随经验和反馈修改，也可能不同于设计者的实现模型。",
-        "本例旧界面把草稿6:30呈现成“下一次6:30”，而住宅仍执行7:00。改版把草稿、当前计划与已应用确认分开，使用户能据可见状态修正预测。"
+        "在使用软件时，心智模型是你对它怎么运作的理解。何岚把以前改闹钟的经验用在了暖气上，以为屏幕数字一动，设备的时间也跟着变。展开后的两行状态让她看见，拖动只改了草稿。设备接收计划后，「暖气当前计划」才会更新。"
       ],
       "mode": "lens-fable",
       "status": "approved",
-      "overallZh": "这段虚构的晨间供暖经历说明人机交互中的心智模型：用户根据经验和可见反馈解释系统，并据此安排下一步。设计者熟悉草稿与设备计划的区别，不等于用户已理解；把两种状态和下发确认显示清楚，才能帮助用户修正预测。",
+      "overallZh": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。",
       "moduleZh": {
-        "intro": "草稿、设备当前计划与下发确认是三种不同信息；如果界面把它们混成一张“下一次”卡片，用户会按错误预测安排早晨。",
-        "diagramTitle": "从拖动6:30到真正应用，哪几个可见状态必须分开",
+        "intro": "何岚先凭改闹钟的经验预测暖气会怎样运行，再用实际结果检查自己的想法。",
+        "diagramTitle": "从一个时间，到看清暖气在用哪个时间",
         "diagramSteps": [
-          "用户为赶火车把7:00拖到6:30并按此安排早晨",
-          "旧界面立即显示下一次6:30，但住宅仍执行7:00",
-          "设备详情揭示草稿6:30与当前计划7:00同时存在",
-          "改版把未应用草稿、住宅当前计划和下发确认分别显示",
-          "成功应用后当前计划变6:30，次日6:35观察到暖气已温热"
+          "沿用闹钟的经验",
+          "看到手机变成六点半",
+          "在六点四十摸到冷暖气片",
+          "打开草稿和当前计划",
+          "等当前计划更新，再摸暖气片"
         ],
         "diagramStepNotes": [
-          "6:20只是起床时刻，不被误写成6:30计划已经生效的证据。",
-          "旧系统按既有实现保存草稿，但反馈容易被解释成已部署状态。",
-          "用户在详情页看见两种状态，并用暖气的实际启动时间核对原来的预测。",
-          "“已应用 21:42”提供一次明确的下发确认。",
-          "最终观察与6:30计划时间一致，不提前于计划生效时点。"
+          "平时拖动闹钟时间，新的设定就生效。",
+          "她据此判断暖气的当前计划已经改好。",
+          "到了七点，暖气片才响。这个结果让她回去查计划。",
+          "六点半是草稿，七点才是暖气正在使用的时间。",
+          "点「应用」后等第二行变成六点半，第二天用实际供暖再次确认。"
         ],
         "mapping": [
-          "6:20闹钟与车票 → 用户真正依赖供暖计划的生活任务。",
-          "旧“下一次6:30”卡片 → 把草稿误呈现成完成状态的反馈。",
-          "住宅当前计划7:00 → 与用户预测冲突的真实状态。",
-          "“已应用21:42” → 草稿转为设备状态的明确确认。"
+          "从闹钟带来的经验 → 人会用过去熟悉的操作预测新软件。",
+          "两行时间和实际供暖 → 分别说明手机上改了什么、设备按什么运行。"
         ],
-        "boundary": "心智模型不是完整内部实现，也不意味着用户愚蠢。界面文案、故障和注意力都可能造成错误；本例只说明在系统按其既有实现运行时，持续可见反馈如何塑造错误预测。一次改版也不保证所有用户都形成相同理解。",
-        "reflection": "为什么旧界面的“下一次6:30”会让叶宁合理地提前安排早晨，而新的“尚未应用＋当前计划＋已应用时间”会改变她下一步操作？"
+        "boundary": "不同界面可能直接保存、等待确认或延迟同步。遇到设备是否已执行的问题，优先看能说明设备状态的反馈，再结合实际结果。",
+        "reflection": "教室日历里，你拖动预约后看到了新时间，同学却按原时间到了。你会先找哪个双方都能核对的状态，怎样判断预约究竟有没有改？"
       },
       "referencesZh": [
         {
@@ -81,32 +73,30 @@
           "use": "支持用户既有经验与界面反馈会影响其预测和行为，并提供面向交互设计实践的现代解释。"
         }
       ],
-      "overall": "This fictional morning-heating experience illustrates mental models in human-computer interaction. Users interpret a system through experience and visible feedback, then plan their next actions accordingly. A designer’s familiarity with drafts and device schedules does not ensure the user understands them. Showing those states and application confirmation distinctly helps users revise their predictions.",
+      "overall": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times.",
       "module": {
-        "intro": "The draft, current device schedule, and application confirmation provide different information. Combining them into one “Next” card can lead the user to plan the morning around an incorrect prediction.",
-        "diagramTitle": "From Dragging to 6:30 to Actually Applying It, Which Visible States Need to Stay Separate?",
+        "intro": "Nina predicts what the heater will do based on her experience with alarms, then checks that prediction against what actually happens.",
+        "diagramTitle": "Find out which time the heater is using",
         "diagramSteps": [
-          "To catch a train, the user drags 7:00 to 6:30 and plans the morning around it",
-          "The old interface immediately displays Next: 6:30, while the home still executes 7:00",
-          "Device details reveal that draft 6:30 and current schedule 7:00 coexist",
-          "The redesign separately displays the unapplied draft, current home schedule, and deployment confirmation",
-          "After successful application the current schedule becomes 6:30, and at 6:35 the next morning the radiator is observed to be warm"
+          "Rely on what you know about alarms",
+          "See six thirty on the phone",
+          "Feel a cold radiator at six forty",
+          "Find the draft and the current schedule",
+          "Wait for the current schedule, then check the heat"
         ],
         "diagramStepNotes": [
-          "6:20 is only the wake-up time and is not misused as evidence that a 6:30 schedule has already taken effect.",
-          "The old system saves the draft according to its implementation, but the feedback is easy to interpret as deployed state.",
-          "The details page exposes both states, and the user checks the earlier prediction against the radiator’s actual start time.",
-          "“Applied 21:42” supplies an explicit deployment confirmation.",
-          "The final observation occurs after the 6:30 scheduled start, not before it."
+          "Moving the time usually sets Nina’s alarm right away.",
+          "Nina takes that to mean the heater’s schedule has changed.",
+          "The radiator only clicks at seven. Nina goes back to check the settings.",
+          "Six thirty belongs to the draft. The heater is still using seven.",
+          "Nina taps Apply, waits for the second line to change and checks the radiator the next morning."
         ],
         "mapping": [
-          "6:20 alarm and train ticket → the real-life task that makes the 6:30 setting matter.",
-          "Old “Next: 6:30” card → visible feedback that presents a draft like a completed state.",
-          "Current home schedule 7:00 → the real system state that conflicts with the user’s prediction.",
-          "“Applied 21:42” → explicit confirmation that the draft became device state."
+          "Experience with the alarm → People predict what a new interface will do by drawing on familiar ones.",
+          "Two status lines and an actual heating cycle → Evidence of what changed on the phone and what the heater followed."
         ],
-        "boundary": "A mental model is not a complete internal copy of the system, and having an incorrect one does not mean the user is foolish. Wording, faults, and attention can also cause mistakes; this example focuses only on how persistent visible feedback can shape an incorrect prediction while the system operates according to its existing implementation. One redesign also does not guarantee that every user will form the same understanding.",
-        "reflection": "Why does the old “Next: 6:30” reasonably lead Ye Ning to plan her morning as if the change is active, while “Not applied + current schedule + application time” changes what she does next?"
+        "boundary": "Some interfaces save immediately. Others wait for confirmation or take time to sync. If you need to know whether a device acted, check feedback about the device and look at the result.",
+        "reflection": "You move a classroom booking on your calendar, and it shows the new time on your screen. A classmate arrives at the old time. What could you both check to see whether the shared booking actually changed?"
       },
       "references": [
         {
@@ -145,35 +135,29 @@
       "fieldCode": "0611",
       "fieldTitle": "Computer use",
       "fieldTitleZh": "计算机使用",
-      "title": "Friday’s Bookmark",
-      "titleZh": "周五的收藏",
-      "summary": "A design studio maintains two event projects, and both legitimately contain a file named final.pdf. Ye Tong uses the full parent-child path to complete the RiverFest print delivery. After the client confirms the project is finished, she manually moves the project directory from Active to Archive; the file remains, but the old path stops working. A business asset number helps the team update its location record, but it is not treated as a permanent file-system identity.",
-      "summaryZh": "设计工作室同时维护两个活动项目，两边都合法地有final.pdf。叶桐用完整父子路径完成河畔节印刷交付；客户确认项目完成后，她手动把项目目录从Active移入Archive，文件仍在但旧路径失效。业务资产号帮助团队更新位置记录，却不被当作文件系统永久身份。",
+      "title": "The Page That Said Sunday",
+      "titleZh": "那页上印着周日",
+      "summary": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday.",
+      "summaryZh": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。",
       "storyParagraphs": [
-        "On Friday morning, the studio needs to send the RiverFest poster to the printer. Searching the shared drive for “final.pdf” returns two results, one for RiverFest and one for NightMarket. Neither name is wrong. The printer will lock the layout in ten minutes. Ye Tong expands both search results to see their project directories; today’s delivery is the RiverFest file.",
-        "She walks down from the shared-drive project root one component at a time: Active → Clients → RiverFest → 2026 → Print → final.pdf. The NightMarket file is at Active → Clients → NightMarket → 2026 → Print → final.pdf. The full path carries the project, year, and purpose together. She also opens the RiverFest file to verify the event date and layout before sending that version to the printer. The printer returns a proof later that day, and production starts after the client approves it.",
-        "The following Tuesday, the finished materials have been delivered and the client has confirmed that the project is complete. The project manager asks Ye Tong to archive it. She manually moves the entire Active → Clients → RiverFest → 2026 directory to Archive → Clients → RiverFest → 2026. After the move, she clicks the path she bookmarked on Friday and the system reports that the location does not exist. Entering through the new Archive path still reaches final.pdf, and its contents have not changed merely because the directory moved.",
-        "In the project register, the poster has the business asset number RF-P-014. Ye Tong opens that row, changes its path field from Active to Archive, and follows the new location from the register. Neither the filename nor the asset number changes. Colleagues looking through the project record will find the updated path. The old bookmark stores the earlier address; editing the register does not update that bookmark too.",
-        "RiverFest and NightMarket also share one sponsor logo. Ye Tong opens it through the references in both project records, checks that they point to the same source file, and keeps each project’s tags. If the source file moves later, both links will need updating. The administrator separately checks permissions and retention against the system configuration. The directory tree still gives the files their respective locations.",
-        "A scan of the print proof that was already approved on Friday is placed in the archive as well. Ye Tong opens Archive → Clients → RiverFest → 2026 → Print one last time and sees both final.pdf and the proof there. The Active path she bookmarked on Friday still does not open."
+        "“One hundred copies. Shall I run them now?” the printer asked. Alex had his finger over Send. Jo, who'd come over to borrow scissors, glanced at the screen. “The River Festival's on Saturday.” Alex looked again. The big word at the bottom of the poster was SUNDAY.",
+        "He'd searched the shared drive for “Poster.pdf” and got two results with exactly the same name. He opened the file locations. The first was under Active › Night Market › Print, and the second was under Active › River Festival › Print. He opened the second poster and scrolled to the bottom. There it was: SATURDAY. He sent it to the printer and bookmarked that address in the shared drive.",
+        "A week after the festival, the library wanted a poster for its collection. The print shop asked Alex to send the file again. He clicked the bookmark. The drive couldn't find a file at that address. Jo leaned over from her desk. “I moved River Festival to Archive on Monday. The whole folder.”",
+        "Alex opened Archive at the top of the shared drive and went down through River Festival to Print. The poster was there, with SATURDAY still at the bottom. He sent the poster again and changed his bookmark to Archive › River Festival › Print › Poster.pdf. Moving the folder had changed the poster’s address. Its filename had stayed the same."
       ],
       "storyParagraphsZh": [
-        "周五上午，设计工作室要把河畔节海报送去印刷。共享盘里搜“final.pdf”正好出现两个：河畔节和夜市各有一份，两个名字都没写错。印刷店十分钟后锁版。叶桐把两条搜索结果展开，先看它们各在哪个项目目录；今天要交的是河畔节那份。",
-        "她从共享盘项目根目录逐段进入Active → Clients → RiverFest → 2026 → Print → final.pdf。夜市那份则在Active → Clients → NightMarket → 2026 → Print → final.pdf。完整路径把项目、年份和用途一起带出来；她再打开河畔节文件核对日期和版面，才把这一份交给印刷店。当天打印店回传样张，客户确认后进入生产。",
-        "下周二，成品已交付，客户也确认项目结束。项目经理让叶桐归档，她手动把整个Active → Clients → RiverFest → 2026目录移动到Archive → Clients → RiverFest → 2026。移动完成后，她点周五收藏的旧路径，系统提示位置不存在；沿Archive新路径进去，final.pdf仍在，内容没有因为目录搬动而改变。",
-        "项目表里，这张海报的业务资产号是RF-P-014。叶桐打开那一行，把路径栏从Active改成Archive，再从表里点进新位置。文件名和资产号都没改；同事以后按项目记录查找，会读到更新后的路径。旧收藏存的是原来的地址，不会因为她改了项目表就一起改变。",
-        "河畔节和夜市还共用同一份赞助商Logo。叶桐沿两个项目记录中的引用打开它，确认都指向同一份来源文件，再保留各自的标签。以后来源文件若移动，这两处链接也需要更新。管理员另外核对权限和保存期限，按系统实际配置处理，目录树仍只负责把文件放在各自位置。",
-        "周五已经批准的印刷样张扫描件也被一并放进归档目录。叶桐最后打开Archive → Clients → RiverFest → 2026 → Print，final.pdf和样张都在；周五收藏的Active路径仍然打不开。"
+        "「一百张，现在印？」印刷店老板在电话里问。李言手已经放在发送键上。来借剪刀的乔宁瞥了一眼屏幕：「河畔节是周六啊。」李言这才看见，海报最下面印着一个大大的「周日」。",
+        "他在共享盘里搜的「海报.pdf」有两条结果，名字一模一样。点开文件位置，第一条在「进行中 › 夜市 › 印刷」，第二条在「进行中 › 河畔节 › 印刷」。李言打开第二张，拉到最下面。「周六」这两个字终于对上了。他发给印刷店，又在共享盘里收藏了这个地址。",
+        "河畔节过了一周，社区图书馆想留一张海报，印刷店请李言再发一次。李言点开收藏，屏幕提示那个地址上找不到文件。乔宁从桌对面探过头来：「我周一把河畔节挪到了归档。整个文件夹。」",
+        "李言从共享盘根目录点进「归档」，往下找「河畔节 › 印刷」。海报还在，底下仍然写着「周六」。他重新发了海报，把收藏里的地址换成了「归档 › 河畔节 › 印刷 › 海报.pdf」。文件夹挪进归档，海报换了地址。文件名一字没改。"
       ],
       "conceptName": "Hierarchical information organization",
       "conceptNameZh": "层级化信息组织",
       "explanationParagraphs": [
-        "Hierarchical information organization places objects in nested directories through parent-child relationships. Paths are resolved component by component, so the same name can represent different locations under different parent directories.",
-        "A path is not a stable identity: moving a file or a parent directory changes the path and can break old references. Business IDs, tags, permissions, and retention rules are separate mechanisms and cannot be inferred automatically from directory hierarchy."
+        "Folders can contain other folders. A path tells you where to start, which folders to go through and which filename to look for at the end. Two projects can each have a Poster.pdf, so Alex checks the path and then the poster itself. When the River Festival folder moves to Archive, the poster stays the same and its path changes."
       ],
       "explanationParagraphsZh": [
-        "层级化信息组织通过父子关系把对象放入嵌套目录，路径按组件逐段解析，因此相同名称在不同父目录下可以表示不同位置。",
-        "路径不是稳定身份：移动文件或父目录会改变路径并使旧引用失效。业务编号、标签、权限和保存规则是其他机制，不能由目录层级自动推出。"
+        "文件夹一层套一层。路径说明从哪个位置出发、要进哪些文件夹，最后才是文件名。两个项目可以各有一份「海报.pdf」，所以李言要先看路径，再看海报内容。后来整个河畔节文件夹挪到归档，海报本身没改，经过的上级目录变了。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -192,32 +176,30 @@
         "minorFixes": "ict-engineering-mechanism-19-round3-minor-edit.json",
         "execution": "One local editor applying13perspectives; four genuine ordinaryChatGPTExtraHighwritingstagesareseparateevidence."
       },
-      "overallZh": "本篇用虚构设计工作流说明层级化信息组织：父子目录和逐段路径为对象位置提供上下文，使同名文件可以在不同分支中准确区分。路径会随人工移动或重命名而改变，因此适合表示位置而非永久身份；跨项目引用、权限和保存规则仍需其他机制维护。",
+      "overallZh": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。",
       "moduleZh": {
-        "intro": "用两个合法同名文件和一次明确的归档移动，检查完整路径怎样提供上下文，以及为什么旧路径会失效。",
-        "diagramTitle": "同名文件怎样靠路径区分，归档后又为什么换了位置",
+        "intro": "先沿目录区分两份同名海报，再找到原海报移动后的地址。",
+        "diagramTitle": "一份文件的地址包含上面各层文件夹",
         "diagramSteps": [
-          "在RiverFest和NightMarket项目中各保留final.pdf",
-          "沿Active → Clients → RiverFest → 2026 → Print逐段定位并完成印刷交付",
-          "客户确认项目结束后，人工把RiverFest/2026整体移到Archive",
-          "验证旧Active路径失效，而Archive新路径仍能找到原文件",
-          "更新业务记录中的路径，并分别维护跨项目引用、权限和保存规则"
+          "发现印错会印一百张",
+          "展开两个同名结果的位置",
+          "核对项目和海报日期",
+          "看到旧地址失效",
+          "沿新路径找到同一份海报"
         ],
         "diagramStepNotes": [
-          "同名并不等于命名错误，父目录提供上下文。",
-          "逐段解析要求每一级目录组件都匹配。",
-          "归档是项目结束后的人工操作，不是分类自动发生。",
-          "路径变化表示位置表达改变，不表示文件内容消失。",
-          "RF-P-014是工作室业务记录键，不是inode或全球永久文件身份。"
+          "夜市的海报写周日，印刷店等着河畔节的正确文件。",
+          "夜市和河畔节各有一个印刷文件夹，各放了一份「海报.pdf」。",
+          "进入河畔节的印刷文件夹，打开海报看见「周六」。",
+          "从「进行中」收藏的原地址还指向那里，河畔节已被整个移到「归档」。",
+          "从「归档」进入河畔节和印刷，确认正文未改，再换掉收藏里的地址。"
         ],
         "mapping": [
-          "两个final.pdf → 同名对象在不同项目分支中并存。",
-          "Active与Archive路径 → 同一业务文件在不同阶段的位置。",
-          "失效的旧收藏 → 父目录移动后原路径不再解析。",
-          "RF-P-014和Logo引用 → 路径之外仍需维护的业务引用关系。"
+          "夜市和河畔节各自的「海报.pdf」 → 文件名要和所在目录一起看。",
+          "进行中改成归档 → 移动上级文件夹会改变经过它的路径。"
         ],
-        "boundary": "层级主要组织位置，不能表达所有关系。路径可因移动或重命名改变；文件系统内部标识也有作用域和复用限制，不能简单当成全球永久ID。跨项目引用仍需维护，权限与保存期限是否继承则取决于具体系统配置。",
-        "reflection": "为什么两个final.pdf都可以是正确文件名，而同一文件从Active移到Archive后，内容仍在却会让旧收藏路径失效？"
+        "boundary": "这块共享盘的收藏保存路径。某些平台的链接会按文件自身的标识定位，移动后仍能打开。判断前先弄清手里的地址属于哪一种，再核对文件内容。",
+        "reflection": "合唱团把「秋演」整个从「筹备」移到「往期」。两个演出都有《节目单.pdf》，原来按地址保存的收藏已经打不开。你怎么找到并核对正确文件，再更新这条收藏？"
       },
       "referencesZh": [
         {
@@ -233,32 +215,30 @@
           "use": "支持区分文件系统对象属性、inode编号和路径/链接，说明路径不应被当作永久身份。"
         }
       ],
-      "overall": "Hierarchical information organization is illustrated here through a fictional design workflow: parent-child directories and component-by-component paths provide location context, allowing identically named files to be distinguished accurately across branches. Paths change when items are manually moved or renamed, so they represent location rather than permanent identity; cross-project references, permissions, and retention rules require other mechanisms.",
+      "overall": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday.",
       "module": {
-        "intro": "Use two legitimately identical filenames and one explicit archive move to check how a full path supplies context and why the old path fails afterward.",
-        "diagramTitle": "How Identical Filenames Are Distinguished by Paths, and Why Archiving Changes the Location",
+        "intro": "Follow the folders to tell apart two posters with the same name, then find the right poster after its project moves.",
+        "diagramTitle": "A file’s address includes the folders above it",
         "diagramSteps": [
-          "Keep a final.pdf in both the RiverFest and NightMarket projects",
-          "Follow Active → Clients → RiverFest → 2026 → Print component by component to locate and deliver the correct file",
-          "After the client confirms the project is complete, manually move RiverFest/2026 into Archive",
-          "Verify that the old Active path fails while the new Archive path still reaches the original file",
-          "Update the path in the business record and maintain cross-project references, permissions, and retention rules separately"
+          "Notice what a hundred copies would repeat",
+          "Open both file locations",
+          "Check the project and the date",
+          "See the old address fail",
+          "Find the same poster at its new address"
         ],
         "diagramStepNotes": [
-          "Identical names are not necessarily naming errors; parent directories provide context.",
-          "Component-by-component resolution succeeds only when each directory component matches.",
-          "Archiving is a deliberate action after project completion, not an automatic consequence of classification.",
-          "A changed path means the location expression changed, not that the file contents disappeared.",
-          "RF-P-014 is a studio business-record key, not an inode or a globally permanent file identity."
+          "The Night Market poster says Sunday. The printer needs the River Festival file.",
+          "Night Market and River Festival each have a Print folder with its own Poster.pdf.",
+          "The poster in River Festival › Print says SATURDAY at the bottom.",
+          "The bookmark still points into Active, but the River Festival folder has moved to Archive.",
+          "Go through Archive, River Festival and Print. Check the poster still says SATURDAY and update the bookmark."
         ],
         "mapping": [
-          "Two final.pdf files → identically named objects coexisting in different project branches.",
-          "Active and Archive paths → locations of the same business file at different project stages.",
-          "Broken old bookmark → the previous path no longer resolves after the parent directory moves.",
-          "RF-P-014 and logo references → business relationships that still need mechanisms beyond the path."
+          "One Poster.pdf in each project → The folders and the filename together show which file is which.",
+          "Active changes to Archive → Moving a folder changes the paths that go through it."
         ],
-        "boundary": "Hierarchy primarily organizes location and cannot express every relationship. Paths can change after moves or renames; internal file-system identifiers also have scope and reuse limits and should not simply be treated as globally permanent IDs. Cross-project references still require maintenance, while permission and retention inheritance depend on the specific system configuration.",
-        "reflection": "Why can both files legitimately be named final.pdf, while moving one from Active to Archive leaves its contents intact but makes the old bookmarked path fail?"
+        "boundary": "This shared drive’s bookmark stores a path. Some services use links tied to a file’s own identifier, so they can still work after a move. Check what your link points to, and open the file to confirm you have the right one.",
+        "reflection": "A choir moves its Fall Concert folder from Upcoming to Past. Two concerts each have a Program.pdf and a bookmark to the old path no longer works. How would you find the right program, check it and update the bookmark?"
       },
       "references": [
         {
@@ -282,64 +262,58 @@
       "fieldCode": "0611",
       "fieldTitle": "Computer use",
       "fieldTitleZh": "计算机使用",
-      "title": "The Last Photo Finishes Uploading at 17:54",
-      "titleZh": "最后一张照片在17:54传完",
-      "summary": "A weekend photographer needs to keep uploading and replacing his own event photos during a 48-hour window. The team first compares the server-side result of the same out-of-scope request under a site-wide administrator role and a narrow role in a test environment. The production account is then granted only read, upload, and own-file replacement access within the event upload area, and all access is revoked at 18:00 Sunday.",
-      "summaryZh": "周末摄影师需要在48小时内持续上传并替换自己提交的活动照片。团队先在测试环境比较同一越界请求在整站管理员与窄角色下的服务端结果，再正式只发放活动上传区的读取、上传和替换本人文件权限；周日18:00权限完全撤回。",
+      "title": "The Photo Drop Closes at Six",
+      "titleZh": "六点关门的相册",
+      "summary": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six.",
+      "summaryZh": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。",
       "storyParagraphs": [
-        "At 18:00 on Friday, the brand event has just started and photographer Shao Yuan has already filled his first memory card. The weekend editors are all on site, so he needs to keep sending photographs into the “Autumn Event” upload area himself and must also be able to replace a photo he has just uploaded incorrectly. To avoid approval delays, the team had planned to issue site-wide content-administrator access, but Lin Xi decides to walk through the boundary in the test environment first.",
-        "The test site contains dummy folders and dummy images. Using his own test identity, Shao Yuan completes the normal flow: read the Autumn Event upload area, upload a new image, and replace a test photo owned by his account with a new version. Lin Xi then uses the same authenticated identity and the same prepared request to attempt deletion of the parent “Past Events” directory. Under the broad administrator role, the server’s authorization precheck returns “deletion allowed.” The test stops at that precheck without deleting either dummy folders or production material.",
-        "The team then changes that same test identity to a narrow role. It can read the Autumn Event upload area, upload new files, and replace files uploaded by that identity that still belong to the same event. It cannot delete the parent directory, enter other events, manage users, or edit product pages. The exact same out-of-scope deletion request now receives a server-side denial at the authorization precheck. Lin Xi places the two server-precheck results beside the normal upload record: the same identity and directory request changed from allowed to denied.",
-        "Only after the normal workflow also succeeds again does Lin Xi create the production temporary account. Its permissions match the narrow role and run from Friday 18:00 to Sunday 18:00, exactly 48 hours. The test administrator account is disabled before the production account goes live. If the task temporarily expands beyond the defined scope, the extra action must go through a separate time-limited elevation request.",
-        "The network is slow on Saturday, but Shao Yuan can still upload continuously and replace his own incorrect files without waiting for an editor on every image. At 17:54 on Sunday, he completes the final event-photo upload. At 17:57 he reopens one of his own files and can still check it normally; the assignment itself is already complete.",
-        "At exactly 18:00, he refreshes the page and the event upload area returns no-access status. Read, upload, and replacement access are all revoked together, leaving no undefined read-only remainder. Shao Yuan hands the memory card back to Lin Xi. The final upload record on his phone remains at 17:54."
+        "“Wait. Grandpa's got his eyes closed.” Ben pulled up the next shot for Claire. She still had three pictures to check, and Ben had a train to catch. “Can I swap it in myself? Then I'll get out of your way.”",
+        "Claire opened the site's members page and paused over Site Editor. That was her role. It covered tomorrow's event page and everything in the queue to go live. Ben just needed to find the picture he'd submitted and swap in another one.",
+        "Claire gave him a link to his submission for that day's event. It would work until six. Ben saw the picture he'd just submitted with a Replace button next to it. He chose the second shot and waited until Grandpa was looking out of the thumbnail before shutting his laptop. The picture said “Awaiting review.” Ben grabbed his bag and headed for the train.",
+        "After six, Ben was on the platform and wanted to show Grandpa the picture. His link had expired. The replacement photo was still in Claire's review queue. She checked the full-size image and posted it on the event page.",
+        "Before he got on the train, Ben opened the event page and sent the picture to Grandpa. A voice message came back a moment later. “Hey, I've got my eyes open in that one.”"
       ],
       "storyParagraphsZh": [
-        "周五18:00，品牌活动刚开场，摄影师邵远已经拍满第一张相机卡。周末编辑都在现场，他需要自己把照片持续传进“秋季活动”上传区，也要能把自己刚传错的照片换掉。为了省审批，团队原本准备直接发整站内容管理员权限，但林溪决定先在测试环境把边界走一遍。",
-        "测试站点里有一套假目录和假图片。邵远以自己的测试身份完成正常流程：读取秋季活动上传区、上传新图、把自己名下的一张测试照片替换成新版本。随后林溪用同一个已认证身份、同一个预设请求去尝试删除上一级“往期活动”目录；服务端的权限预检在宽管理员角色下返回“允许删除”，但测试停在预检，没有删除假目录或正式资料。",
-        "团队随后给同一个测试身份换成窄角色：只能读取秋季活动上传区、上传新文件，并替换由该身份上传且仍属于该活动的文件；不能删除父目录、进入其他活动、管理用户或改产品页。再次用完全相同的越界删除请求做权限预检时，服务端返回拒绝。林溪把两次服务端预检结果与正常上传记录放在一起：同一身份、同一目录请求，结果从允许变成拒绝。",
-        "正常流程再跑一遍仍然成功，林溪才创建正式临时账号，权限与窄角色一致，有效期周五18:00至周日18:00，正好48小时。测试用管理员账号在正式账号启用前就已停用。若任务临时需要超出范围的动作，只能另走有期限的提升申请。",
-        "周六现场网速慢，邵远照样连续上传，也能替换自己名下的错误照片，没有每张都等编辑批准。周日17:54，他把最后一张活动图上传完成；17:57重新打开自己的文件还能正常检查，任务已经结束。",
-        "18:00一到，他刷新页面，活动上传区直接返回无访问权限，读取、上传和替换都一起撤回，没有留下只读尾巴。邵远把相机卡交给林溪，手机上最后一条上传记录停在17:54。"
+        "「等一下，爷爷闭着眼。」程野把另一张合照调出来给许晴看。许晴手边还有三张照片等着核对，程野得赶车。「能不能让我自己换？我传完就走。」",
+        "许晴打开网站的成员页，鼠标停在「网站编辑」上。她自己用的就是这个角色，明天的活动页和整列待发布内容都归它管。程野只需要找出自己交的那张照片，再换一张。",
+        "许晴给他开了今天这场活动的照片投递，到六点结束。程野打开页面，看到自己刚交的照片和旁边的「替换」。他选了第二张，等缩略图里爷爷睁开了眼，才把电脑合上。照片旁边挂着「待审核」，他背着包去赶车了。",
+        "六点后，程野在站台上想把照片给爷爷看看，点开原来的入口，显示投递已经关闭。许晴的待审列表里还在那张新照片。她打开大图确认过，才把它发到活动页。",
+        "程野上车前直接打开了活动页，把照片发给爷爷。没过一会儿，爷爷回了语音。「哎，这张我眼睛是睁着的。」"
       ],
       "conceptName": "Principle of least privilege",
       "conceptNameZh": "最小权限原则",
       "explanationParagraphs": [
-        "The principle of least privilege gives a user or process only the minimum sufficient permissions for legitimate work. Authorization can be limited by resource and action, with an expiry for temporary work. Authentication or hiding buttons alone cannot replace authorization.",
-        "Here the production role allows reading, uploading, and replacing the photographer’s own event files from Friday 18:00 through Sunday 18:00, exactly 48 hours. The same out-of-scope request is rejected server-side under the narrow role."
+        "The principle of least privilege gives people or programs the access they need to do their work. Ben needs to upload, view and replace his own photos for this event. Other event pages and publishing stay with the editor, and his access to the drop ends at the agreed time."
       ],
       "explanationParagraphsZh": [
-        "最小权限要求用户或进程只获得完成合法任务所需的最低充分权限。授权可按资源和动作收窄，并按临时任务设定期限；身份认证或隐藏按钮本身不能替代授权。",
-        "本例正式角色只允许活动区读取、上传和替换本人文件，期限周五18:00至周日18:00共48小时。同一越界请求由服务端在窄角色下拒绝。"
+        "最小权限原则要求给人或程序完成任务所需的访问范围。程野的任务是提交、查看和替换这场活动里自己的照片。其他活动和网站发布继续由编辑负责，投递权限也在约定时间结束。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
-      "overallZh": "这项虚构的周末摄影任务说明最小权限原则：用户或进程只获得完成合法工作所需的最低充分权限。活动区读取、上传和替换本人文件足以交付照片；临时任务另设48小时有效期。收窄无关能力，同时保留工作所需的完整路径。",
+      "overallZh": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。",
       "moduleZh": {
-        "intro": "先在安全测试环境用同一身份和同一越界请求比较授权范围，再把验证过的窄角色用于正式48小时任务。",
-        "diagramTitle": "从整站能力收窄到“活动区＋本人文件＋48小时”",
+        "intro": "从程野要办的事倒推他用得到哪些权限。",
+        "diagramTitle": "换一张合照，需要哪些权限？",
         "diagramSteps": [
-          "测试身份先用宽管理员完成合法上传/替换流程",
-          "同一身份对父目录删除请求做权限预检，宽角色返回允许",
-          "换窄角色后发送相同请求，服务端明确拒绝",
-          "重跑合法流程成功后创建周五18:00至周日18:00正式账号",
-          "周日17:54完成最后上传，18:00后读取/上传/替换全部撤回"
+          "确定摄影志愿者要做的事",
+          "看清网站编辑角色的范围",
+          "把投递限定到这场、本人和时限",
+          "到六点停掉投递权限",
+          "由网站编辑检查和发布"
         ],
         "diagramStepNotes": [
-          "预检使用假目录和假图片；两种角色都不执行删除，正式资料不受影响。",
-          "比较时保持身份和请求相同，只改变授权角色。",
-          "替换权限受文件归属和活动范围共同限制。",
-          "正式环境不保留临时宽管理员账号。",
-          "到期完全撤回访问，避免未定义的残余只读权限。"
+          "程野需要交这场活动的照片，能找到自己交过的那张并替换。",
+          "这个角色还负责别的活动页面及待发布内容。",
+          "许晴给这次活动开了投递。程野确认能找到自己的照片，并换成正确的那张。",
+          "原入口显示已关闭，第二张照片留在待审列表里。",
+          "许晴核对大图后发布。程野可以像其他读者一样打开活动页。"
         ],
         "mapping": [
-          "相机卡 → 摄影师必须在授权窗口内完成的实际交付。",
-          "同一预设删除请求 → 宽、窄授权的可比检查。",
-          "服务端拒绝 → 权限边界不是单纯隐藏按钮。",
-          "17:54最后上传记录 → 任务完成先于18:00权限到期。"
+          "志愿者的投递入口 → 只给一件工作所需的对象、操作和时间。",
+          "编辑待审列表 → 已交的照片可继续经过审核，投递权限已经结束。"
         ],
-        "boundary": "最小权限必须仍覆盖合法工作；限制过紧会促使绕行或共享账号。文件归属、服务端授权和期限执行都需要可靠实现。该原则降低可用能力和影响范围，但不能消除所有误操作、凭证盗用或系统缺陷。",
-        "reflection": "为什么同一个安全测试请求在宽角色可继续、窄角色被服务端拒绝，比单纯把“删除”按钮藏起来更能说明权限范围真的变了？"
+        "boundary": "先确认这个范围能让人正常完成工作。任务有变化时，重新核对所需访问和时限。短期限只是一个方面，活动范围和可做的操作也要分别限定。",
+        "reflection": "一名访客要翻译本周三条活动字幕，能查看并修订自己的译文。主编保留审核发布，站上另有捐款人名单。你会给访客哪个范围、哪些操作，何时结束，怎样确认他能正常交稿？"
       },
       "referencesZh": [
         {
@@ -355,32 +329,30 @@
           "use": "提供现代权威定义：用户或进程的权限应限制到完成其分配任务所需的最低必要范围。"
         }
       ],
-      "overall": "This fictional weekend photography assignment illustrates the principle of least privilege: a user or process receives only the minimum sufficient access for legitimate work. Reading the event area, uploading, and replacing the photographer’s own files are enough to deliver the photographs. The temporary assignment also has a 48-hour expiry, narrowing unrelated capability while preserving the complete work path.",
+      "overall": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six.",
       "module": {
-        "intro": "Use the same identity and the same out-of-scope request in a safe test environment to compare authorization scope, then use the validated narrow role for the real 48-hour task.",
-        "diagramTitle": "From Site-Wide Capability to “Event Area + Own Files + 48 Hours”",
+        "intro": "Start with what Ben needs to get done and work out what access comes with that job.",
+        "diagramTitle": "What does Ben need to swap one photo?",
         "diagramSteps": [
-          "The test identity first completes the legitimate upload/replacement flow under a broad administrator role",
-          "Under the same identity, the server authorizes the parent-directory deletion request in a precheck under the broad role",
-          "After switching to the narrow role, the identical request is explicitly rejected by the server",
-          "Once the legitimate workflow still succeeds, create the production account from Friday 18:00 to Sunday 18:00",
-          "Finish the final upload at 17:54 and revoke read/upload/replace access completely after 18:00"
+          "Identify the photographer’s task",
+          "See what the Site Editor role covers",
+          "Limit the drop to his work and the time he needs",
+          "End upload access at six",
+          "Leave review and publishing with the editor"
         ],
         "diagramStepNotes": [
-          "The prechecks use dummy folders and images. Neither role executes deletion, and production material is unaffected.",
-          "The comparison keeps identity and request constant and changes only the authorization role.",
-          "Replacement permission is constrained by both file ownership and event scope.",
-          "The production environment does not retain the temporary broad administrator account.",
-          "Access is fully revoked on expiry, avoiding an undefined residual read-only permission."
+          "Ben needs to submit his pictures from this event, find a picture he submitted and replace it.",
+          "The role also covers other event pages and items waiting to go live.",
+          "Claire opens a drop for this event. Ben can find his own picture and replace it with the right one.",
+          "The drop says it has closed. The replacement photo is still in the review queue.",
+          "Claire checks and posts the full-size photo. Ben can open the event page like any other reader."
         ],
         "mapping": [
-          "Memory card → the photographer’s real deliverable that must be completed within the authorization window.",
-          "Same prepared deletion request → the comparable check between broad and narrow authorization.",
-          "Server-side denial → evidence that the boundary is more than a hidden UI control.",
-          "17:54 final-upload record → the assignment finishes before the 18:00 expiration."
+          "The volunteer’s photo drop → Access limited to the work, actions and time the job calls for.",
+          "The editor’s queue → A picture can stay in review after the volunteer’s access has ended."
         ],
-        "boundary": "Least privilege must still support legitimate work; overly restrictive access can encourage workarounds or shared accounts. File ownership, server-side authorization, and expiration all require reliable implementation. The principle reduces available capability and impact scope but cannot eliminate every mistake, stolen credential, or system defect.",
-        "reflection": "Why does the same safe test request being allowed under the broad role and rejected server-side under the narrow role demonstrate a real permission boundary more clearly than simply hiding the Delete button?"
+        "boundary": "Confirm that the access is enough for ordinary work. When the task changes, revisit the scope and the deadline. The time limit is one part of the decision, alongside which resources and actions to allow.",
+        "reflection": "A guest needs to translate three event captions this week and see and revise their own translations. Your editor will review and publish them. The site also contains a donor list. What access would you give the guest, when would it end and how would you check they can submit their work?"
       },
       "references": [
         {
@@ -419,35 +391,29 @@
       "fieldCode": "0612",
       "fieldTitle": "Database and network design and administration",
       "fieldTitleZh": "数据库与网络设计及管理",
-      "title": "Today’s Delivery Goes to River Road; the Old Receipt Still Says Pine Street",
-      "titleZh": "今天送河路，旧签收单还写着松街",
-      "summary": "An equipment-rental shop needs to deliver a lighting rig to returning customer Zhou Yao. The old single table mixes the customer’s current contact information with the delivery address of each historical rental. Shen He checks the historical snapshot against the original signed receipt, then separates Customer and Rental facts and reconnects them with keys. Today’s order uses the current information, while the old order preserves its original address.",
-      "summaryZh": "器材租赁店要给老客户周遥送一套灯架。旧单表把客户当前联系方式和每笔历史租单的送达地址混在同一组字段里；沈禾用原始签收凭证核对历史快照，再把Customer与Rental按不同事实拆开并通过键关联。今天订单取当前资料，旧订单保持原地址。",
+      "title": "Pine Street Again?",
+      "titleZh": "还去松街吗",
+      "summary": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too.",
+      "summaryZh": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。",
       "storyParagraphs": [
-        "The equipment-rental shop is due to deliver a lighting rig to Zhou Yao that afternoon. In the morning she calls to say that her studio has moved from Pine Street to River Road and that her phone number has changed as well. Shen He opens the old system and sees Zhou Yao’s four previous rentals plus today’s fifth order, each repeating a name, phone number, and a field simply called “address.” Today’s R604 has not yet left the shop, and the driver is waiting for the latest delivery details.",
-        "Shen He first pulls out the signed receipt for R551 from three months earlier. The paper clearly says Pine Street and contains the original delivery acknowledgment, so the historical delivery address has an independent source; it does not need to be inferred backward from today’s River Road address. If all five rows were updated to River Road merely to make them consistent, the old transaction would be rewritten. But if only R604 were changed, the old table’s supposed “customer address” would contain multiple versions of a fact that is meant to be current.",
-        "They separate the two kinds of facts. In the Customer table, CustomerID C208 identifies Zhou Yao’s name, current phone number, and current contact address. In the Rental table, each RentalID identifies the rental period, amount, and the delivery-address snapshot stored when that particular order was confirmed. R604 records River Road when today’s delivery is confirmed, while R551 retains Pine Street from the original signed receipt.",
-        "After migration, Shen He updates C208’s current phone number and address only once in Customer. When R604 is opened, the system follows CustomerID to retrieve the current phone number while reading River Road from that order’s own delivery snapshot. When R551 is opened, the phone number is still the current new number, but the historical delivery address remains Pine Street. The two meanings are no longer forced into one ambiguous “address” field.",
-        "Before switching over, Shen He lays the four completed rentals beside their original documents, then joins the tables through CustomerID. Each order ID, amount, and delivery address matches. Each rental links to the single C208 customer record, with no missing rows or extra combinations. CustomerID remains unique, and Rental.CustomerID is a non-null foreign key that must refer to an existing customer. She saves these four checks with the migration record.",
-        "That afternoon, the driver takes R604 with the new phone number in the contact field and River Road in the delivery field. Shen He opens R551, where Pine Street still matches the original signed receipt. She closes the old order. The next change to Zhou Yao’s current contact details will still go into the C208 row in Customer."
+        "“Pine Street? Same green door as last time?” The driver had already loaded the two light stands. Helen leaned out of the window. “Hang on. She moved to River Road last night.” He passed his clipboard through. Today's slip still said Pine Street.",
+        "The old sheet copied Maya's contact address into every booking. Helen selected all four cells, ready to change them to River Road. Ben set a signed delivery slip on her desk. A corner still showed a grey blotch from the rain that day. “Keep this one. I took the stands through the green door. She signed right there.”",
+        "Helen closed the replacement box. Maya was customer C208, with one current contact address and one current phone number. Helen linked each booking to C208 so it could pull up that number. The delivery address had its own place on each booking. Today's stands hadn't gone out, so she entered the River Road address Maya had just confirmed. Last month's order kept Pine Street, as the signed slip showed. If the old sheet gave only a contact address, she looked for the signed delivery slip. If she couldn’t find it, she marked the delivery address as unverified.",
+        "The driver waited for the printer to go again. Helen handed him one sheet and slid the other back into the drawer. When he rang from River Road she thought something else had gone wrong. “The door isn't green,” he said. “Maya's just come out to meet me.”"
       ],
       "storyParagraphsZh": [
-        "器材租赁店下午要给周遥送一套灯架。上午她来电话，说工作室已经从松街搬到河路，手机号也换了。沈禾打开旧系统，发现周遥过去四笔租单和今天待送的第五笔都重复着姓名、电话和一个叫“地址”的字段；今天这张R604还没出车，司机正等最新地址。",
-        "沈禾先翻出三个月前R551的签收凭证。那张纸清楚写着松街，并有当时的签收记录，所以历史送达地址有独立来源，不需要从今天的河路反推。若把五行地址全部更新为河路，旧交易会被改写；若只改R604，所谓“客户当前地址”又会在旧表里出现多个版本。",
-        "他们把两类事实拆开：Customer表中，CustomerID C208对应周遥的姓名、当前电话和当前联系地址；Rental表中，每个RentalID对应租期、金额以及那笔订单确认时保存的送达地址快照。R604在今天确认配送时写入河路，R551则把原始凭证中的松街保留下来。",
-        "迁移后，沈禾只在Customer里把C208的当前电话和地址更新一次。打开R604时，系统通过CustomerID取到新的联系电话，同时读取这笔订单自己的河路送达快照；打开R551时，联系电话仍是当前新号码，但历史送达地址仍是松街。同一“地址”不再承担两种语义。",
-        "切换前，沈禾把四笔已完成租单和原始单据并排放好，再按CustomerID执行连接查询。四个订单号、金额和各自的送达地址逐项对上，每笔租单只连接到C208的一条客户记录，没有丢行或多出组合。CustomerID保持唯一，Rental里的CustomerID也设为非空外键，必须指向现有客户；这四笔的核对结果随迁移记录一起保存。",
-        "下午司机拿走R604，联系栏是新号码，送达栏是河路。沈禾随后打开R551，松街仍和原签收凭证一致。她关掉旧单；下次要改周遥的当前联系资料，仍到Customer的C208那一行。"
+        "“松街，还是原来那扇绿门？”司机已经把两支灯架搬上车。顾宁从窗口探出头：“等一下。她昨晚搬去河路了。”司机把夹板伸进来，今天这张出车单上写的还是松街。",
+        "旧表把周遥的联系地址抄进了每次订单。顾宁选中那四格，本想全换成河路。邻座的小冯把刚查到的签收单按在桌上，纸角还沾着上次那场雨留下的一团灰。“这个别改。我当时把灯架送进绿门，她就站在门里签的。”",
+        "顾宁关掉批量替换的窗口。顾客资料页上，周遥的编号是 C208。她在那里留下一条联系地址和一个当前号码。再打开订单时，她用 C208 带出这个号码。至于送达地址，今天这张还未送，她按刚确认的地址另外填上河路，上月那张则照签收单保留松街。遇到只剩旧联系地址的订单，她就去找签收凭证。凭证也找不到的，送达地址先标“待核”。",
+        "司机等到打印机又响了一次。顾宁把两张纸分开放，一张给他，一张收回抽屉。等他到河路打来电话，她还以为哪里又错了。“门不是绿的，”司机说，“不过周遥已经出来接了。”"
       ],
       "conceptName": "Database normalization",
       "conceptNameZh": "数据库规范化",
       "explanationParagraphs": [
-        "Database normalization uses functional dependencies to place different facts in appropriate relations and reconnect them with keys, reducing update, insertion, and deletion anomalies caused by redundancy.",
-        "Here C208 determines current customer information, while R551 and R604 each determine their own transaction facts and delivery snapshots. Historical addresses come from original records; after decomposition, foreign-key constraints and correct join results still need to be preserved."
+        "Database normalization begins by identifying what determines each field. If each customer has one current contact address, the customer ID determines that address. The order ID determines where a delivery took place, and the same customer can have deliveries at different places. Storing customer details and orders separately and linking them by customer ID reduces update anomalies caused by maintaining the same fact in several places. Each order still keeps its own delivery details."
       ],
       "explanationParagraphsZh": [
-        "数据库规范化依据属性间函数依赖把不同事实放入合适关系，并用键重新连接，以减少冗余引起的更新、插入和删除异常。",
-        "本例C208决定当前客户资料，R551、R604各自决定交易事实和送达快照。历史地址来自原始凭证；拆分后还需保持外键等约束并验证连接结果。"
+        "数据库规范化先分清每个字段由什么决定。若一位顾客有一个当前联系地址，那么顾客编号决定当前联系地址。实际送达地址则由订单编号决定，即使是同一个顾客，几次送货的地点也可以不同。把顾客资料和订单分别存放，以顾客编号关联，可减少反复维护同一事实导致的更新异常。订单仍保存自身的送货资料。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -466,32 +432,30 @@
         "minorFixes": "ict-engineering-mechanism-19-round3-minor-edit.json",
         "execution": "One local editor applying13perspectives; four genuine ordinaryChatGPTExtraHighwritingstagesareseparateevidence."
       },
-      "overallZh": "本篇用虚构租赁数据说明数据库规范化：依据函数依赖和事实语义拆分关系，再通过键重新关联，以减少同一事实重复维护造成的更新、插入和删除异常。当前客户资料与历史订单快照属于不同事实，拆分后仍需验证无损连接和必要约束。",
+      "overallZh": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。",
       "moduleZh": {
-        "intro": "先用原始凭证区分“客户现在在哪里”和“某笔订单当时送到哪里”，再按函数依赖拆分并重新关联。",
-        "diagramTitle": "当前地址只改一处，历史订单为什么仍保留旧门牌",
+        "intro": "顾客搬家时，维护顾客的当前联系地址。要改变这趟车去哪里，还得看这趟订单确认的地址。",
+        "diagramTitle": "从一张出车单分出两类事实",
         "diagramSteps": [
-          "识别旧单表把当前客户资料重复写进多笔租单",
-          "用原始R551签收凭证确认历史送达地址独立于当前地址",
-          "把Customer当前资料与Rental交易快照拆开，并用CustomerID关联",
-          "更新C208一次，同时让R551保留松街、R604保存河路",
-          "用原始单据、连接查询和外键检查本次迁移结果"
+          "认出谁搬家了",
+          "找出重复的联系资料",
+          "在顾客表维护当前资料",
+          "在订单表保留送货资料",
+          "按订单和凭证核对"
         ],
         "diagramStepNotes": [
-          "问题不是所有重复都错误，而是同一当前事实被多处独立维护。",
-          "历史快照必须来自当时记录，不能由现在的地址推算。",
-          "旧表有RentalID→CustomerID→当前客户资料的传递依赖；订单自己的历史送达快照仍由RentalID决定。",
-          "当前资料变化不应重写已经完成的交易快照。",
-          "四笔核对只验证这个教学迁移实例，不等于一般无损连接证明。"
+          "用编号 C208 找到周遥，避免仅凭姓名认人。",
+          "旧表把同一个当前联系地址抄进多条订单，还没来得及更新。",
+          "顾客编号是顾客表的主键，一个编号对应这位顾客的一行当前资料。",
+          "订单存顾客编号作为外键，也单独保存这趟确认或实际送达的地址。",
+          "今天去河路来自新确认。上次送到松街来自签收单。"
         ],
         "mapping": [
-          "C208 → 当前客户属性的识别键。",
-          "R551签收凭证 → 松街历史快照的独立证据来源。",
-          "R604 → 今天待送且保存河路快照的订单。",
-          "外键 → 防止租单关联到不存在客户的关系约束。"
+          "C208 在资料页与订单上出现 → 顾客主键让订单关联到同一个顾客。",
+          "今天的河路与旧单的松街 → 同一顾客的两次送货可以各有各的记录。"
         ],
-        "boundary": "规范化不要求消除所有重复，也不意味着表越多越好。历史快照、审计数据和受控冗余可能有独立业务意义；拆分后必须保持无损连接和必要约束。Codd 1970论文奠定关系模型并讨论当时的normal form，不应被说成已经包含后来全部2NF、3NF等理论。本例CustomerID在客户表唯一，租单的CustomerID是非空外键，每笔租单因而连接到一条现有客户记录；四笔实测核对仍不能替代一般设计的无损连接分析。",
-        "reflection": "为什么周遥搬家后，Customer里的当前地址应该改成河路，而R551里的松街却必须继续保留？"
+        "boundary": "只有当反复出现的是同一个当前事实，才适合合并存放。订单证据缺失时，改表无法找回历史地点。把表拆对之后，还要保证订单引用的顾客确实存在。",
+        "reflection": "一个剧团每次借音响，都把会员的当前电话和领设备的剧场写在同一行。有会员换了号码，也有一次真的换了剧场。两项分别该由哪个编号决定？之前的领用记录怎么处理？"
       },
       "referencesZh": [
         {
@@ -507,32 +471,30 @@
           "use": "提供实体、键、关系和常见规范化实践说明，用于理解如何减少更新异常并维持数据关系。"
         }
       ],
-      "overall": "Database normalization is illustrated here through fictional rental data: relations are decomposed according to functional dependencies and the meaning of facts, then reconnected through keys to reduce update, insertion, and deletion anomalies caused by maintaining the same fact in multiple places. Current customer data and historical order snapshots are different facts, and decomposition still requires lossless relationships and necessary constraints to be preserved.",
+      "overall": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too.",
       "module": {
-        "intro": "Use the original receipt to separate “where the customer is now” from “where this order was delivered then,” then decompose the data according to functional dependencies and reconnect it.",
-        "diagramTitle": "Why the Current Address Changes Once While the Historical Order Keeps Its Old Street",
+        "intro": "Update Maya’s current contact record when she moves. To change where the van goes, check the address agreed for that order.",
+        "diagramTitle": "Two kinds of facts on one slip",
         "diagramSteps": [
-          "Identify that the old single table repeats current customer information across multiple rentals",
-          "Use the original R551 signed receipt to confirm that the historical delivery address is independent of the current address",
-          "Separate current Customer facts from Rental transaction snapshots and reconnect them through CustomerID",
-          "Update C208 once while R551 retains Pine Street and R604 stores River Road",
-          "Check the migration against original documents, join queries, and foreign-key constraints"
+          "Identify the customer who moved",
+          "Find the repeated contact details",
+          "Keep current details on the customer record",
+          "Keep delivery details on each order",
+          "Check the booking and its evidence"
         ],
         "diagramStepNotes": [
-          "The problem is not that all repetition is wrong; it is that one current fact is independently maintained in multiple places.",
-          "A historical snapshot must come from a record made at the time, not be reconstructed from the current address.",
-          "The old table has the transitive dependency RentalID→CustomerID→current customer attributes; the historical delivery snapshot still depends on its own RentalID.",
-          "A change in current customer information should not rewrite completed transaction snapshots.",
-          "Checking four records validates this teaching migration instance only; it is not a general proof of lossless decomposition."
+          "C208 identifies Maya without relying on her name alone.",
+          "The old sheet copied the same current contact address into several orders, and those copies had gone stale.",
+          "The customer ID is the primary key. One customer ID identifies one current customer record.",
+          "The order uses customer ID as a foreign key and keeps its own confirmed or actual delivery address.",
+          "Maya confirmed River Road today. The signed slip shows that the previous delivery went to Pine Street."
         ],
         "mapping": [
-          "C208 → the identifying key for current customer attributes.",
-          "R551 signed receipt → independent evidence for the Pine Street historical snapshot.",
-          "R604 → today’s order storing the River Road snapshot.",
-          "Foreign key → a relational constraint preventing a rental from referencing a nonexistent customer."
+          "C208 on the customer record and the order → The order refers to the same customer through a stable key.",
+          "River Road today and Pine Street last month → Two deliveries for one customer can each have an address of their own."
         ],
-        "boundary": "Normalization does not require eliminating every repetition, nor does more tables automatically mean better design. Historical snapshots, audit records, and controlled redundancy can have independent business value; decomposition must preserve lossless joins and necessary constraints. Codd’s 1970 paper established the relational model and discussed the normal form of that period; it should not be described as already containing the complete later theory of 2NF, 3NF, and all subsequent normal forms. In this example, CustomerID is unique in Customer and is a non-null foreign key in Rental, so each rental joins to one existing customer record. Checking four records still does not replace lossless-join analysis for a general design.",
-        "reflection": "Why should Zhou Yao’s current address in Customer change to River Road, while Pine Street in R551 must remain unchanged?"
+        "boundary": "The design brings together repeated copies of one current fact. If a delivery slip is missing, reorganizing the records cannot recover the actual address. Each order still needs to refer to an existing customer record.",
+        "reflection": "A theatre group writes a member’s current phone number and the pickup venue on each equipment loan. A member changes numbers, and one loan genuinely moves to a different venue. Which ID determines each fact, and what should happen to the older loans?"
       },
       "references": [
         {
@@ -556,35 +518,31 @@
       "fieldCode": "0612",
       "fieldTitle": "Database and network design and administration",
       "fieldTitleZh": "数据库与网络设计及管理",
-      "title": "After the Page Times Out, Mei Checks the Booking Result",
-      "titleZh": "页面超时以后，梅先查预约结果",
-      "summary": "A fixed five-node, non-Byzantine booking service experiences a network partition. The term-8 leader persistently writes Mei’s 14:00 request to only A and B before losing contact. In term 9, new leader C commits another 14:00 booking command on a majority and applies it before returning success. Later, D wins term 10 with three votes because of its more up-to-date log; even after old-term entry 42 is replicated to a majority, it is not committed merely by counting copies, but becomes part of the committed prefix after current-term entry 43 is replicated to a majority.",
-      "summaryZh": "固定五节点、非拜占庭的预约服务发生网络分裂。任期8领导只把梅的14:00请求持久写到A、B两台便失联；任期9新领导C在多数节点提交另一条14:00预约命令并应用后才返回成功。后续D在任期10凭较新日志获三票，当旧任期42复制到多数时仍不直接提交，而由当前任期43多数提交后带动前缀提交。",
+      "title": "See You at Four?",
+      "titleZh": "四点见，约上了吗",
+      "summary": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot.",
+      "summaryZh": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。",
       "storyParagraphs": [
-        "Only one 14:00 slot remains at the shared photo studio. The booking service consists of a fixed set of five non-Byzantine nodes, A, B, C, D, and E, all replicating the same log. Mei submits a booking from her phone and the page keeps spinning. Term-8 leader A has already persistently written Reserve(梅,14:00) at log position 41 on itself and B, but before a third copy is persisted, A and B lose contact with C, D, and E. Mei sees only a timeout and does not click again.",
-        "C, D, and E remain connected, enter term 9, and elect C as leader; all three had previously committed only through position 40. C then receives Ren’s 14:00 request, writes Reserve(任,14:00) at position 41, and persistently replicates it to C, D, and E. After reaching 3/5, C advances the commit index and applies position 41 to the booking state machine in log order. The state machine checks that 14:00 is still free, records the slot for Ren, and only then does the service return success to Ren.",
-        "Mei uses the “Check booking” action shown on the timeout page to look up the final result. When communication recovers, A sees the higher term and steps down to follower. As the current leader sends its log, A and B discover a term conflict at position 41; the uncommitted term-8 entry is removed and replaced by the leader’s term-9 position 41. The query goes to term-9 leader C. After confirming its leadership with a majority and reading the state with entry 41 applied, C reports that Mei has no valid 14:00 booking. Her timeout is treated as neither proof of success nor proof of failure.",
-        "Later, C writes SetEquipment(16:00房间,投影仪) at position 42 in term 9 and persists it only to C and D before crashing, so entry 42 is still uncommitted. D has the last log entry (term 9, position 42) and starts a term-10 election. A and E have both caught up through last entry (term 9, position 41). Because the last-log terms are equal and D’s index is larger, they each vote for D; together with D’s own vote, D wins 3/5 and becomes leader.",
-        "As term-10 leader, D replicates old term-9 entry 42 to A, D, and E. Even though entry 42 now has copies on a majority, D does not advance its committed status merely from that count. In this teaching implementation, D next appends LeaderNoOp at position 43 in current term 10 and persistently replicates it to D, A, and E. Once current-term entry 43 reaches a majority, the commit index advances to 43, and the continuous prefix including entry 42 becomes committed as well.",
-        "After C restarts, D sends it the committed prefix as well, and the five nodes gradually align on the operations screen. The customer page shows Mei’s query result and Ren’s confirmed 14:00 booking, without term numbers. The operations log gives positions 41, 42, and 43 their own rows, recording replication and commitment separately. The timeout remains on the investigation list."
+        "“I'll meet you outside the studio at four.” Dad sent a voice message. Nora had just tapped Book. The circle kept spinning until the page said it hadn't received a result. She deleted the “Booked!” she'd started typing. The last time Dad had made the trip for a passport photo, he'd found the studio closed for the day.",
+        "Maggie answered at the desk. “Can you read me the request number?” Nora read it off the bottom of the page. Maggie found it on her screen. Of the three sites keeping the same booking record, only one had received Nora's request. It lost its connection before the service could agree with the others where the request belonged in the record. The request was still pending there.",
+        "The other two sites could still reach each other, and the service chose one of them to put new requests in order under its usual rules. Liam then asked for four. The site in charge added his request to the record and waited for the other site to save the same entry before it was confirmed. When the service applied that entry, four was still free, so Liam got a confirmation number. The isolated site still had Nora's request but couldn't confirm it.",
+        "After the connection came back, the isolated site caught up with the confirmed record. It forwarded Nora’s pending request to the site putting new requests in order. When that request came up, four was already taken. Nora checked the result using her original request number. She chose four twenty and waited for a confirmation number this time before texting Dad.",
+        "“Then I'll leave a bit later,” Dad wrote back. A few seconds later another message came in. “I can hang up my coat again.”"
       ],
       "storyParagraphsZh": [
-        "共享摄影棚的14:00档只剩一个。预约服务固定由A、B、C、D、E五台非拜占庭节点复制同一日志。梅在手机上提交预约后页面一直转圈：任期8领导A已经把“Reserve(梅,14:00)”持久写到自己和B的日志位置41，但第三份还没落盘，A、B就与C、D、E失联。梅只看到超时，没有再点一次。",
-        "C、D、E仍互通，进入任期9并选C为领导；它们此前都只提交到位置40。C随后收到任的14:00预约，把“Reserve(任,14:00)”写在位置41并持久复制到C、D、E。达到3/5后，C推进提交位置并按顺序把41应用到预约状态机；状态机检查14:00仍为空，才把档期记给任，随后服务向任返回成功。",
-        "梅按超时页面上的“查询预约”查看最终结果。网络恢复后，A看到更高任期便退回跟随者；新领导发送日志时，A、B在位置41发现任期冲突，未提交的任期8条目被删除并改成领导的任期9位置41。查询交给任期9的C：它先通过多数节点确认自己仍是领导，再读取已经应用位置41的状态，返回梅没有有效14:00预约。她的超时既没有被当作成功凭证，也没有被直接当作失败凭证。",
-        "稍后C在任期9把位置42写成“SetEquipment(16:00房间,投影仪)”，只持久到C、D两台便宕机，所以42尚未提交。D拥有最后日志(任期9,位置42)，它发起任期10选举。A和E都已追到最后日志(任期9,位置41)；比较最后日志任期相同而D索引更大后，它们各投一票，加上D自己一票，D以3/5当选。",
-        "D成为任期10领导后，把旧任期9的位置42复制到A、D、E三台。即使42此时已有多数副本，D也没有仅凭这个计数直接推进它的提交状态。这个教学实现随后在位置43追加任期10的LeaderNoOp，并持久复制到D、A、E；当前任期43达到多数后，提交位置推进到43，连续前缀中的42也随之成为已提交。",
-        "C重启后，D也把已提交前缀同步给它；值班屏幕上的五台节点逐步对齐。顾客页面只显示梅的查询结果和任的14:00预约确认，不展示任期号。运维日志里，41、42、43各占一行，复制和提交状态分别记录；那次超时仍留在待查列表上。"
+        "“那我四点在店门口等你。”爸爸发来语音。周宁刚按了预约，屏幕一直转，最后跳出“暂时没有收到结果”。她把打到一半的“约好了”删掉。爸爸上回跑去办证件照，到了才知道店休。",
+        "柜台的许姐接了电话。“你记得那串申请号吗？”周宁把页面底下的号码念给她。许姐在值班屏上找到了。那一刻，三个保存同一份预约记录的地点里，只有一个收到了周宁的申请。它还没同另外两个确认这一笔的顺序，连接就断了，申请还挂着。",
+        "另外两处仍能互通，预约服务按规则在那边选出了负责排单的一处。罗易提交四点预约后，负责的那一处把这一笔排进记录，等另一处也存下了同一笔才确认。轮到这条记录生效时，四点还空着，罗易收到确认号。孤立的一处还挂着周宁的申请，但给不了她确认。",
+        "连通恢复后，落单的那一处跟上已确认的记录，又把周宁待处理的申请转给现在负责排单的那一处。轮到她的申请时，四点已经有人了。周宁用原来的申请号查到了结果。她选了四点二十，这回等到页面给出确认号，才把时间发给爸爸。",
+        "“那我晚点出门。”爸爸隔了几秒又发一条，“我可以把外套先挂回去。”"
       ],
       "conceptName": "Distributed consensus",
       "conceptNameZh": "分布式共识",
       "explanationParagraphs": [
-        "Distributed consensus requires replicated nodes to agree on committed commands and their order even when delays or failures occur. Raft maintains this property through leader terms, log matching, election restrictions, and majority replication.",
-        "With five nodes, a current-term entry must be persistently replicated to at least three nodes before the leader can advance commitment under this rule. Old term-9 entry 42 cannot be committed merely because it later has majority copies; committing current-term entry 43 can carry the continuous prefix forward."
+        "Distributed consensus lets multiple replicas agree under a common protocol on which records take effect and in what order. The story follows a three-replica case like Raft. With one site disconnected, the two still in contact can form a majority and confirm new entries under the election and log rules. The booking service then applies requests in that order. Whoever gets four must find it available when their entry is applied. A page timeout tells the user a reply did not arrive in time. The request number lets the user ask the current service what actually happened."
       ],
       "explanationParagraphsZh": [
-        "分布式共识要求复制节点即使发生延迟或故障，也对已提交命令及顺序保持一致。Raft用领导任期、日志匹配、选举限制和多数复制维护这一性质。",
-        "五节点中，本任期条目持久复制到至少3节点后才可按规则推进提交。旧任期42即使后来已有多数副本，也不能仅据此直接提交；当前任期43多数提交后可带动连续前缀。"
+        "分布式共识让多个副本按共同规则确定可以生效的记录和顺序。故事采用类似 Raft 的三副本情形。一处掉线后，另外两处仍达到多数，可以在满足选举和日志规则时确认新请求。预约还要按这个顺序处理，四点仍然空着才会分给申请人。页面没及时收到回复只表示这次回应没有到达。按申请号查当时可信的服务结果，才能知道实际有没有约到。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -603,32 +561,30 @@
         "minorFixes": "ict-engineering-mechanism-19-round3-minor-edit.json",
         "execution": "One local editor applying13perspectives; four genuine ordinaryChatGPTExtraHighwritingstagesareseparateevidence."
       },
-      "overallZh": "本篇用虚构固定五节点、非拜占庭Raft式例子说明分布式共识：复制节点在延迟、失联和崩溃下仍需保持同一已提交命令及顺序。领导任期、日志匹配、选举限制和多数复制共同维护安全性；业务上的唯一预约还需由确定性的应用状态机按统一顺序检查空位。",
+      "overallZh": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。",
       "moduleZh": {
-        "intro": "把顾客看到的成功/超时与运维内部的写入、复制、提交、应用分开，沿两个任期切换检查Raft规则。",
-        "diagramTitle": "位置41、42、43怎样分别经历未提交、当前任期提交和前缀推进",
+        "intro": "三个地方可以各有一份预约记录，店里却只能把四点交给一位客人。",
+        "diagramTitle": "四点预约怎样才算确认",
         "diagramSteps": [
-          "任期8领导A把梅的位置41写到A/B两台后分裂，用户只收到超时",
-          "任期9领导C把任的位置41复制到C/D/E，提交并应用后才返回成功",
-          "恢复通信后由领导日志覆盖A/B上冲突且未提交的任期8位置41",
-          "D凭最后日志(9,42)在任期10获得D/A/E三票当选",
-          "D先复制旧任期42，再多数复制当前任期43，使提交位置推进并带动42"
+          "页面等待结果",
+          "一处只存了自己的请求",
+          "能互通的两处确定负责人",
+          "确认顺序，再处理预约",
+          "按申请号查实际结果"
         ],
         "diagramStepNotes": [
-          "2/5不是多数，少数分区不能确认新的已提交命令。",
-          "应用层按已提交日志顺序执行Reserve，并自行检查14:00是否空闲。",
-          "日志冲突修正服从当前领导，只覆盖冲突的未提交后缀。",
-          "选举先比较最后日志任期，再在任期相同时比较索引。",
-          "LeaderNoOp是本教学实现用来产生当前任期条目的选择，不宣称是唯一必须实现方式。"
+          "周宁有了申请号。页面没有及时收到预约结果。",
+          "收到周宁申请的地点还没和其他地方确认这一笔的顺序，连接就断了。",
+          "预约服务按选举规则指定其中一处排单，两处在三个副本中占多数。",
+          "两处按规则存下罗易同一笔记录，令这笔生效。当时四点仍空，系统发罗易一个确认号。",
+          "正常连接恢复后，落单副本跟上记录，周宁查到未约上四点，再确认四点二十。"
         ],
         "mapping": [
-          "梅的超时页面 → 客户端是否收到响应与命令是否提交不是同一状态。",
-          "14:00唯一档期 → 由应用状态机按统一命令顺序检查的业务约束。",
-          "位置42设备设置 → 旧任期未提交但与14:00预约不同的具体命令。",
-          "位置43 LeaderNoOp → 当前任期条目多数提交后推进连续已提交前缀。"
+          "三处保存预约记录 → 三个副本参与共有记录的决定与保存。",
+          "四点只发给一位客人 → 预约系统按确认的共同顺序处理业务。申请号供查询，确认号表示请求办成。"
         ],
-        "boundary": "这是固定五节点、非拜占庭的简化Raft教学情境，不覆盖恶意节点或完整实现。多数交集本身不足以推出全部安全性，还依赖任期、日志匹配和选举限制；共识只统一已提交命令顺序，不自动提供业务去重或唯一性。失去多数时系统可能停止推进，因此安全性也不等于永久可用。只读查询也需确认当前领导和已应用提交状态，不能任取失联节点上的旧读数。",
-        "reflection": "为什么任的预约要等位置41提交并应用后才返回成功，而旧任期42即使后来已经复制到三台，D仍不能只凭“多数副本”立即把它算成已提交？"
+        "boundary": "多数是这类协议的一部分。还需有选举、日志规则、正确的请求处理，以及能提供当前结果的读取方式。掉线一方暂时不能自行确认请求，等待或查询可能增加延迟。",
+        "reflection": "学校只剩一把琴能借。你收到申请号，页面却超时了。三个服务点有一个暂时联系不上，另外两个按共同规则继续记录出借。你知道了哪些事？还需要核实什么？"
       },
       "referencesZh": [
         {
@@ -644,32 +600,30 @@
           "use": "提供Raft复制状态机与一致日志的项目概述，用于理解节点对已提交命令及顺序保持一致的目标。"
         }
       ],
-      "overall": "Distributed consensus is illustrated here with a fictional fixed five-node, non-Byzantine Raft-style example: replicated nodes must preserve the same committed commands and order despite delays, disconnections, and crashes. Leader terms, log matching, election restrictions, and majority replication work together to preserve safety; the business rule that only one booking may occupy a slot is still enforced by the deterministic application state machine executing the agreed command order.",
+      "overall": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot.",
       "module": {
-        "intro": "Separate customer-visible success and timeout from the internal states of writing, replication, commitment, and application, then trace the rules across two term changes.",
-        "diagramTitle": "How Positions 41, 42, and 43 Move Through Uncommitted, Current-Term Commit, and Prefix Advancement",
+        "intro": "Three sites can each hold booking records. The studio still has only one appointment to give away at four.",
+        "diagramTitle": "How the four o’clock booking gets confirmed",
         "diagramSteps": [
-          "Term-8 leader A writes Mei’s position 41 to A/B and partitions; the user receives only a timeout",
-          "Term-9 leader C replicates Ren’s position 41 to C/D/E, commits and applies it, then returns success",
-          "After communication recovers, the leader’s log overwrites the conflicting uncommitted term-8 position 41 on A/B",
-          "With last log (9,42), D wins term 10 with votes from D/A/E",
-          "D first replicates old-term entry 42, then majority-replicates current-term entry 43 so the commit index advances and carries 42 with the prefix"
+          "The page waits for a result",
+          "One site has seen the request",
+          "The connected sites establish who is in charge",
+          "Confirm the order and process the request",
+          "Check what happened to the request"
         ],
         "diagramStepNotes": [
-          "2/5 is not a majority, so the minority partition cannot confirm a new committed command.",
-          "The application executes Reserve in committed-log order and independently checks whether the 14:00 slot is available.",
-          "Log conflict repair follows the current leader and overwrites only the conflicting uncommitted suffix.",
-          "Election log freshness compares the last-log term first and, when terms are equal, the index.",
-          "LeaderNoOp is the choice used in this teaching implementation to create a current-term entry; it is not claimed to be the only required implementation form."
+          "Nora has a request number. The page has not received a booking outcome in time.",
+          "The site with Nora’s request disconnects before the service agrees where it goes in the record.",
+          "The service follows its election rules. The two sites that can communicate form a majority of the three replicas.",
+          "Both sites save the same entry for Liam under the protocol. When the service applies it, four is still free, so Liam gets a confirmation number.",
+          "Once it reconnects, the isolated replica catches up. Nora checks her request, sees she missed four, and confirms four twenty."
         ],
         "mapping": [
-          "Mei’s timeout page → whether the client received a response is different from whether the command committed.",
-          "The unique 14:00 slot → a business constraint enforced by the application state machine over a shared command order.",
-          "Position 42 equipment setting → a concrete old-term uncommitted command that does not compete again for the 14:00 booking.",
-          "Position 43 LeaderNoOp → a current-term entry whose majority commitment advances the continuous committed prefix."
+          "Booking records held at three sites → Three replicas participate in agreeing on and preserving a common record.",
+          "One customer gets four → The booking service applies requests in the agreed order. A request number lets you check. A confirmation number tells you the booking succeeded."
         ],
-        "boundary": "This is a simplified fixed five-node, non-Byzantine Raft teaching scenario and does not cover malicious nodes or every implementation detail. Majority intersection alone is not sufficient to establish all safety properties; terms, log matching, and election restrictions also matter. Consensus orders committed commands but does not automatically provide business-level deduplication or uniqueness. If a majority is unavailable, progress may stop, so safety does not imply permanent availability. Read-only queries also need current-leader confirmation and applied committed state; an arbitrary disconnected node may return stale data.",
-        "reflection": "Why does Ren receive success only after position 41 is committed and applied, while D still cannot call old-term entry 42 committed merely because it later has copies on three nodes?"
+        "boundary": "A majority is one part of this kind of protocol. Correct election, log, and request handling rules also matter, as does a way to read a current result. The isolated site cannot confirm requests on its own, and waiting or checking can add delay.",
+        "reflection": "The school has one violin left to lend. You get a request number, then the page times out. One of three sites disconnects while the other two continue recording loans under a shared protocol. What do you know, and what still needs checking?"
       },
       "references": [
         {
@@ -693,64 +647,56 @@
       "fieldCode": "0612",
       "fieldTitle": "Database and network design and administration",
       "fieldTitleZh": "数据库与网络设计及管理",
-      "title": "Three Order IDs on the Recovery List",
-      "titleZh": "恢复名单上的三个订单号",
-      "summary": "In an isolated exercise environment, a delivery platform assumes that one customer-service session is already compromised. Network segmentation blocks the finance and backup networks, while the application role limits actions to a dedicated test queue. Three permitted test orders are still changed. Audit logs let monitoring identify that affected set, and recovery restores only those three while preserving the valid address B on the separate normal exercise order N-17.",
-      "summaryZh": "配送平台在隔离演练环境中预设一个客服会话已失守。网络分区阻断财务和备份网络，应用角色限制到指定测试队列；队列内仍有三笔测试订单被改，审计日志让监测锁定订单集合，恢复人员只还原这三笔，另一个正常演练订单保留有效修改。",
+      "title": "Just Those Three Lines",
+      "titleZh": "只找回这三行",
+      "summary": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place.",
+      "summaryZh": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。",
       "storyParagraphs": [
-        "A delivery platform is preparing a nighttime recovery exercise and does not want real evening-shift orders drawn into the test. The team builds an isolated exercise environment from a sanitized snapshot. It contains a dedicated test queue T and one order, N-17, representing normal customer-service work. Su Wei directly marks a red test session as “identity compromised,” while an operator uses a normal exercise account to change N-17’s address from A to B.",
-        "The red session follows the customer-service access path into the order area. It can reach the order service, but network segmentation blocks the finance and backup segments. Inside the application, it can open dedicated queue T; its application role refuses operations on the normal exercise queue containing N-17. That order still shows the newly entered address B, and the operator’s normal exercise account remains active. Su Wei lets the script continue.",
-        "The exercise script has the red session make a series of address changes within queue T, where it still has permission. Changes to T-31, T-32, and T-33 are actually written into the exercise order database, while a fourth out-of-scope object is rejected by the application role. For every write, the audit service records the session ID, order ID, and change time. A few minutes later, monitoring detects the burst of changes from the same session and raises an alert, so Su Wei suspends that session.",
-        "The incident sheet cites the three order IDs directly from the audit log instead of relying on memory. Before the exercise began, the recovery service had saved a snapshot of the test order database. Recovery staff retrieve the pre-exercise states of T-31 through T-33 from the snapshot and apply them only to those three IDs. N-17 was changed by a different normal session, is not part of the red-session log set, and never enters the recovery list, so its valid A→B change remains.",
-        "After recovery, the operator reopens all four orders. T-31, T-32, and T-33 are back at their pre-exercise addresses, while N-17 still shows B. The review then identifies another risk: if segmentation policy, monitoring configuration, and recovery credentials are all controlled through the same super-administrator identity, several layers could be affected together. The team separates recovery credentials from the daily management identity, but treats that only as reducing one common dependency; other shared infrastructure remains on the checklist for the next exercise.",
-        "At the end of the exercise, five cards remain on the board: Identity, Segmentation, Role, Monitoring, Backup. The red Identity card stays flipped over. Beside it, the incident sheet circles only T-31, T-32, and T-33. N-17’s address B remains written at the bottom and has not been erased by recovery."
+        "“Granddad's only just got here. Why does it say the violin's been collected?” The girl pushed her slip across the counter. Alice looked along the bottom shelf and found case 31, still zipped up. Two tables away, Dan turned over a few slips. “Wait. These are reservations. I put them down as pickups.”",
+        "Dan could edit the north hall's pickup list. He was signed in to do exactly that work and had made three mistakes within it. Someone else ran the list for the south hall, where they'd just added a note allowing one person to collect two violins for a neighbour. That person was already on their way. Alice asked the attendants to hold the three affected cases and keep the other pickups moving.",
+        "The supervisor opened the record of changes and matched Dan's last update against the three slips at the desk. Once they had all three numbers, Alice asked the person who kept the backups for the copy made before opening. It was kept under a separate account that Dan's desk login couldn't change. Someone asked if they should put the old list back. Alice pointed to the new pickup note. “We agreed that one just now. Keep it.”",
+        "After checking the slips against the backup, they put just those three cases back to Awaiting Pickup. Alice brought case 31 down, and Granddad could finally sign the back of the slip. As he reached for the case, the south hall clerk cleared a space for the person collecting for a neighbour. “You've got two. One big, one little.”"
       ],
       "storyParagraphsZh": [
-        "配送平台准备做夜间恢复演练，又不想把真实晚班订单卷进测试。团队用脱敏快照搭了隔离演练环境，里面有专用测试队列T和一笔代表正常客服工作的订单N-17。苏蔚把一条红色测试会话直接标成“身份已失守”，值班员则用正常演练账号把N-17的地址从A改成B。",
-        "红色会话沿客服访问路径进入订单区，订单服务仍可到达，财务网段和备份网段却被网络分区阻断。进入订单应用后，它能打开专用队列T，尝试操作N-17所在的正常演练队列时，应用角色返回拒绝。N-17仍显示刚改好的B地址，值班员的正常演练账号没有被一起停掉，苏蔚让脚本继续往下跑。",
-        "演练脚本让红色会话在自己仍被允许的T队列内连续改地址。T-31、T-32、T-33三笔修改真实写入演练订单库，第四个越界对象则被角色拒绝。每次写入都会由审计服务记录会话ID、订单ID和变更时间；几分钟后，监测因同一会话短时连续修改触发告警，苏蔚暂停该会话。",
-        "处置单直接引用审计日志里的三个订单ID，而不是靠人回忆。演练开始前，恢复服务已经为测试订单库保存快照；恢复人员从快照取回T-31至T-33的演练前状态，再逐笔应用到这三个ID。N-17由另一个正常会话修改，既不在红色会话日志集合里，也没有进入恢复清单，所以它的A→B有效修改被保留下来。",
-        "恢复后，值班员重新打开四笔订单：T-31、T-32、T-33回到演练前地址，N-17仍是B。复盘又发现，若分区策略、监测配置和恢复凭证都受同一超级管理员控制，几层可能一起受影响。团队把恢复凭证与日常管理身份分开，但只把这视为减少一个共同依赖，其他共享基础设施仍列在下一次检查单上。",
-        "演练结束，白板上排着五张卡：身份、分区、角色、监测、备份。红色身份卡依旧翻面，旁边处置单只圈着T-31、T-32、T-33；N-17的B地址写在最下面，没有被恢复动作擦掉。"
+        "“爷爷刚到。怎么写着琴已经取了？”女孩把领琴的小票推到柜台上。林真沿着架子找，看见 31 号琴袋垂在最下层，拉链还闭着。两张桌外，北厅登记员小杜把几张小票翻了一面。“等等。我把预约票当成签收票记了。”",
+        "小杜能改北厅的取件表。他自己登录，刚才也确实在他的工作范围内，只是这三笔改错了。南厅由别人登记，里面还有一条临时的代领安排。受托的人已经出门，按约可以替邻居一起带走两把琴。林真让同事暂缓发这三只袋，其他照旧。",
+        "值班员打开改动记录，把小杜刚才那次录入和柜台留存的三张小票对上。三个号码找齐，林真请专管副本的人查当天开门前那份。那份留存在单独的账户下，小杜平时登记用的账户改不了它。有人问要不要用旧表整个盖过去。林真指了指屏幕上刚添的代领。“那条是刚刚确认的，别跟着退回去。”",
+        "三行按小票和副本核对后改回“待领”。林真把 31 号琴袋拿下来，爷爷终于能在小票背面签字。他伸手提琴时，南厅同事正给那个代领的人腾开桌面，一边说：“你的是一大一小两把。”"
       ],
       "conceptName": "Defense in depth",
       "conceptNameZh": "纵深防御",
       "explanationParagraphs": [
-        "Defense in depth combines people, technical, and operational controls with different roles so that after one layer fails, other layers may still limit reachable scope, detect abnormal activity, or restore affected state.",
-        "Here network segmentation limits network paths, the application role limits order objects, monitoring uses audit logs to detect the anomaly, and backup restores only T-31 through T-33. Shared-administrator risk is reduced but not eliminated."
+        "Defense in depth combines safeguards with different jobs. The violin desk uses separate permissions to contain mistakes, a change record and paper slips to identify affected entries, and a separately held backup to support recovery. Separate permissions cannot prevent every mistake people make during authorized work. The other safeguards help locate and repair the damage. Knowing the exact scope lets the team keep newer, correct entries."
       ],
       "explanationParagraphsZh": [
-        "纵深防御通过不同作用的人员、技术和运营控制相互补充，使单层失效后，其他层仍可能限制可达范围、发现异常或恢复受损状态。",
-        "本例网络分区限制网络路径，应用角色限制订单对象，监测依审计日志发现异常，备份只恢复T-31至T-33。共同管理员风险仍未被完全消除。"
+        "纵深防御把有不同任务的保护措施放在一起。琴房用分开的登记权限限制错误波及范围，用改动记录和纸质小票查到受影响的记录，再用另一账户保管的副本作恢复依据。第一道权限限制不能阻止每次正常操作中的笔误，另外两道提供了定位和恢复的机会。恢复范围越清楚，就越能保住正确的新记录。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "overallZh": "这场虚构的隔离演练说明纵深防御：不同控制分别限制可达路径、限制操作对象、发现残余异常和恢复受损状态。T队列被改过，但N-17的正常修改仍保留；控制有共同依赖时仍可能同时失效，多层并不自动带来独立性或零风险。",
+      "overallZh": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。",
       "moduleZh": {
-        "intro": "在隔离演练中让一层明确失效，再用真实写入、日志和选择性恢复检查后续每层究竟改变了什么。",
-        "diagramTitle": "身份失守后，三笔异常修改为什么没有变成全库恢复",
+        "intro": "三行取件状态改错后，权限划分、改动记录和独立副本各做了一件事。",
+        "diagramTitle": "一张写错的表怎样恢复",
         "diagramSteps": [
-          "用脱敏快照建立隔离演练环境并预设红色客服会话失守",
-          "网络分区阻断财务/备份路径，应用角色限制到测试队列T",
-          "允许范围内T-31至T-33被改，审计日志记录会话与订单ID",
-          "监测告警后暂停会话，并按日志集合从快照选择性恢复三笔",
-          "复核N-17正常修改仍保留，并检查多层共同管理员依赖"
+          "先留住受影响的琴",
+          "确认错误能波及哪里",
+          "找齐具体记录",
+          "拿到独立保管的副本",
+          "修复并核对这三行"
         ],
         "diagramStepNotes": [
-          "真实线上晚班订单不参与模拟攻击路径。",
-          "网络与应用角色各在不同层面限制范围，不能互相冒充。",
-          "残余允许动作确实造成有限修改，演练不假设后层全能阻断。",
-          "恢复集合由审计日志确定，避免覆盖独立正常演练订单。",
-          "拆分恢复凭证只减少一个共同失效点，不证明其余层彼此独立。"
+          "让这三只袋暂缓放行。其余领琴保留正常安排。",
+          "小杜只负责北厅，南厅的代领安排由另一名登记员维护。",
+          "值班员把近期改动与柜台留存的三张小票对上。",
+          "副本保存在另一账户下，北厅登记员平常用的账户无法改动。",
+          "根据副本及小票恢复待领状态，刚录对的代领安排照常生效。"
         ],
         "mapping": [
-          "红色测试会话 → 明确设为已失守的身份层。",
-          "T测试队列与N-17 → 异常集合和正常业务样本被明确分开。",
-          "审计日志订单ID → 告警后确定受影响恢复范围的依据。",
-          "五张卡 → 身份、分区、角色、监测、备份五个作用位置。"
+          "北厅和南厅分开登记 → 权限能限制一次失误影响的范围。",
+          "改动记录与单独保管的副本 → 一个帮忙定位，一个给恢复提供旧状态。"
         ],
-        "boundary": "这是隔离环境中的高层次演练，不提供攻击操作。监测依赖日志完整性，恢复依赖快照覆盖和恢复过程正确；分区、角色、日志、备份也可能共享基础设施或管理身份。多层控制只能降低某些单点失效影响，不能推出独立概率相乘或零风险。本例受影响的T记录没有其他正常修改；若同一记录交错发生合法改动，不能只按会话圈出ID后直接回退旧快照，还需保留或协调这些改动。",
-        "reflection": "为什么T-31至T-33已经被真实修改并不说明前面的限制毫无价值，而N-17没有被恢复又说明恢复层必须知道影响集合？"
+        "boundary": "副本早于后来发生的正确改动，所以整表覆盖会丢记录。多层措施也可能共用同一个失效点，譬如一套日常账户可以改业务表和副本。要验证的是各层真的能完成范围限制、定位或恢复。",
+        "reflection": "义卖小组误把三笔已付款写成退款，随后又正确登记了一笔付款。分开权限、改动记录和独立副本各能帮上什么？你会核对哪些凭证，再修哪些记录？"
       },
       "referencesZh": [
         {
@@ -766,32 +712,30 @@
           "use": "支持评估不同防线的独立性、相互关系与共同漏洞，提醒多层架构不能简单假定失效概率彼此独立。"
         }
       ],
-      "overall": "This fictional isolated exercise illustrates defense in depth: different controls constrain reachable paths, restrict order objects, detect residual abnormal activity, and restore affected state. Queue T was changed, but N-17’s legitimate change remains. Shared dependencies can still cause correlated failures; multiple layers do not automatically imply independence or zero risk.",
+      "overall": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place.",
       "module": {
-        "intro": "Make one layer fail explicitly in an isolated exercise, then use actual writes, logs, and selective recovery to check what each later layer really changes.",
-        "diagramTitle": "After the Identity Layer Fails, Why Do Three Abnormal Changes Not Become a Whole-Database Restore?",
+        "intro": "When three pickup entries go wrong, permissions, change records and an independently kept copy each do a different job.",
+        "diagramTitle": "How the desk puts three entries right",
         "diagramSteps": [
-          "Build an isolated exercise environment from a sanitized snapshot and assume the red customer-service session is compromised",
-          "Use network segmentation to block finance/backup paths and an application role to restrict actions to test queue T",
-          "Allow T-31 through T-33 to be changed while audit logs record the session and order IDs",
-          "After monitoring alerts, suspend the session and selectively restore the three logged orders from the snapshot",
-          "Verify that N-17’s normal change remains and review shared super-administrator dependencies across layers"
+          "Hold the affected violins",
+          "Check the scope of the mistake",
+          "Identify the entries",
+          "Get the separately kept copy",
+          "Repair and check those three entries"
         ],
         "diagramStepNotes": [
-          "Real production evening-shift orders are not part of the simulated attack path.",
-          "Network controls and application roles restrict different dimensions and are not substitutes for one another.",
-          "Residual permitted actions cause real but limited changes; the exercise does not assume later layers block everything.",
-          "The recovery set is determined from audit logs, preventing an independent normal exercise order from being overwritten.",
-          "Separating recovery credentials reduces one common failure point but does not prove that all other layers are independent."
+          "Put the three cases on hold. Keep other pickups moving.",
+          "Dan can edit the north hall list. A different clerk manages the south hall’s pickup arrangement.",
+          "The supervisor matches the latest changes to the three paper slips.",
+          "The backup sits under another account. Dan’s day-to-day sign-in cannot change it.",
+          "The desk uses the copy and the slips to restore Awaiting Pickup. The newer collection arrangement stays in place."
         ],
         "mapping": [
-          "Red test session → the identity layer explicitly assumed to have failed.",
-          "Test queue T and N-17 → a clear separation between the abnormal set and a normal business example.",
-          "Order IDs in the audit log → the basis for defining the affected recovery set after the alert.",
-          "Five cards → the five functional positions of identity, segmentation, role, monitoring, and backup."
+          "Separate desks and lists → Permissions limit how far one mistake can spread.",
+          "The change record and the separately held copy → One locates the problem. The other provides earlier data for recovery."
         ],
-        "boundary": "This is a high-level exercise in an isolated environment and does not provide attack instructions. Monitoring depends on log completeness, while recovery depends on snapshot coverage and correct restoration. Segmentation, roles, logs, and backup may still share infrastructure or management identities. Multiple controls can reduce the impact of some single-layer failures but do not justify multiplying independent failure probabilities or claiming zero risk. In this example, the affected T records have no other legitimate updates. When legitimate writes overlap on the same record, identifying IDs by session is not enough to justify reverting old snapshots; those updates need preservation or reconciliation.",
-        "reflection": "Why do the real changes to T-31 through T-33 not show that the earlier restrictions were useless, and why does preserving N-17 show that the recovery layer must know the affected set?"
+        "boundary": "A backup may predate newer, correct entries, so restoring the whole copy can erase good work. Layers can also share a point of failure if a single everyday account can change both live records and backups. Check that the layers actually provide containment, traceability, or recovery.",
+        "reflection": "A charity sale mistakenly marks three paid orders as refunded and then correctly records a new payment. What would separate permissions, a record of changes, and an independently held copy each help you do? Which records would you verify and repair?"
       },
       "references": [
         {
@@ -830,64 +774,58 @@
       "fieldCode": "0613",
       "fieldTitle": "Software and applications development and analysis",
       "fieldTitleZh": "软件与应用开发及分析",
-      "title": "Where Did the Blue Dictionary’s Cover Go?",
-      "titleZh": "蓝字典的封面去了哪里",
-      "summary": "A secondhand-book platform initially lets the product page, chat preview, and export tool use storage-provider URLs directly. When the provider changes its link rules, all three callers for the blue dictionary must be changed. The team then stores mediaId consistently and obtains a currently usable URL through get(mediaId). During the second migration, only the media component needs to change because the mediaId mapping, object content, access semantics, and interface contract remain unchanged.",
-      "summaryZh": "二手书平台最初让商品页、聊天预览和导出工具直接使用供应商URL。供应商改变链接规则时，蓝字典的三个调用方都要修改；团队随后统一存mediaId，并通过get(mediaId)获取当前可用URL。第二次迁移在mediaId映射、对象内容、访问语义和接口契约保持不变时，只需改媒体组件内部。",
+      "title": "Play Her Laugh Again",
+      "titleZh": "请再笑一次",
+      "summary": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three.",
+      "summaryZh": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。",
       "storyParagraphs": [
-        "On Monday morning, a seller urgently wants the cover of an old blue dictionary restored. The product page shows a broken image, the buyer’s chat preview is blank, and a new product export due at noon cannot obtain a usable image address. All three places directly store or construct URLs from the same storage provider, which has just stopped supporting the old URL format.",
-        "Zhou Kai first restores the immediate delivery. He changes the product page, chat preview, and export tool to use the provider’s new URL rule. He opens the blue dictionary’s cover from the product page and checks the chat thumbnail and the address in the newly generated export. Its three paths work again, with changes in three places: one provider rule has entered the image-display, chat-preview, and export code.",
-        "He then defines a new boundary. After an image is stored, the media component returns a stable mediaId, and business data stores only that ID. When the product page or chat needs to display the image, it calls get(mediaId) for a currently usable URL. A newly generated export also calls that same interface at generation time for the URL usable then. Bucket names, object locations, and signing rules remain inside the component, but a returned URL may expire; the design does not promise that URLs embedded in old export files remain usable forever.",
-        "The first move to this boundary still requires each of the three callers to change once. They stop depending directly on provider URLs, store mediaId instead, and request a current URL when needed. Zhou Kai reuploads the blue dictionary cover and checks the product page, chat, and a newly generated export one by one. The new interface preserves the required read-access semantics and the image content itself. The adaptation, interface tests, and error handling are all recorded as part of the refactoring cost.",
-        "Two months later, the team moves the image objects to another storage region. The migration preserves the mapping from every mediaId to the same image object, while access semantics and the get(mediaId)→url contract also remain unchanged. Zhou Kai modifies only the media component’s location and URL-generation implementation. The three caller codebases do not change, and newly generated URLs now point to the new region.",
-        "After release, the seller opens the blue dictionary product page again. The chat thumbnail works, and a newly generated export also receives a currently usable image URL. Zhou Kai removes the three old provider-rule notes from the board and leaves only two lines: store(file)→mediaId and get(mediaId)→url."
+        "Grandad put on the headphones at the listening table. He said he couldn't hear Grandma laugh. Maya leaned over and pressed play. The little circle spun for a few seconds, then the play button came back.",
+        "It was one of the stories the neighbourhood had recorded the year before. Grandad was bringing his sister in to hear it that afternoon. Maya tried the touchscreen by the gallery door and then opened the exhibition website on her phone. The same recording failed in both places. The day before, the audio folder had been moved to a temporary drive. The people who built the listening table, the touchscreen and the website had each put the old address into their own program. Fixing one left the other two broken.",
+        "She called Ben, who looked after the screens and the website. He changed all three addresses so Grandad could listen. That afternoon the recordings were due to move again, into the exhibition's permanent library, and his sister was arriving at three. Maya copied number 17 from the recording list. “Next time, could all three just ask, ‘Where can I play recording 17?’”",
+        "Ben wrote one small program to look up playback addresses. He changed the table, the touchscreen and the website once so each would send the recording number there. A list kept by that program said where each recording lived. Ben tried number 17 in all three places before the move. Afterwards he updated the list and tried 17 again. This time he didn't change any of the three programs.",
+        "At three, Grandad's sister slid one earcup off and beckoned him closer. In the recording, Grandma was saying she'd never once haggled at the market. Halfway through, she started laughing."
       ],
       "storyParagraphsZh": [
-        "周一早上，一名卖家催着恢复一本蓝色旧字典的封面：商品页裂图，买家聊天里的缩略图也空了，中午要生成的新商品导出同样拿不到可用图片地址。三处都直接保存或拼接同一家存储供应商的旧URL，而供应商刚停止旧格式。",
-        "周恺先救当前交付。他分别修改商品页、聊天预览和导出工具，让它们适配新供应商URL规则；再从蓝字典的商品页打开封面，核对聊天里的缩略图和当次新导出的地址。这本书的三条路径接通了，他手里的改动也分落在三处。供应商的一条新规则，分别进了显示图片、聊天预览和导出清单的代码。",
-        "随后他定义新的边界：上传图片后媒体组件返回稳定的mediaId，业务数据只保存这个ID；商品页和聊天在需要显示时调用get(mediaId)取得“当前可用URL”。新生成的导出文件也在生成时调用同一接口取得当时可用URL。桶名、对象位置和签名生成方式留在组件内部，但URL可能有有效期，并不承诺旧导出文件中的地址永久可用。",
-        "第一次接入这个边界仍要改三个调用方一次：它们从直接依赖供应商URL改为保存mediaId、需要时请求当前URL。周恺用蓝字典逐一重跑商品页、聊天和新导出；新接口保持原本需要的读取权限语义，图片内容也不变。额外的适配、接口测试和错误处理都记进了这次重构成本。",
-        "两个月后，团队把图片对象迁到另一个存储区域。迁移脚本保留每个mediaId与同一图片对象的映射，访问权限语义和get(mediaId)→url契约也保持不变。周恺只改媒体组件里的位置和取址实现，三个调用方代码没有跟着改；新生成的URL指向新区域。",
-        "发布后，卖家再次打开蓝字典商品页，聊天缩略图正常，新导出的清单也拿到了当前可用图片URL。周恺把三张旧供应商规则便签撕掉，白板上只留两行：store(file)→mediaId，get(mediaId)→url。"
+        "爷爷在试听桌戴上耳机，说听不见奶奶笑。林蓉探身按了一次播放。屏幕上的圆圈转了几秒，又跳回了原位。",
+        "那是去年社区录下的街坊故事。今天下午，爷爷要带妹妹来听。林蓉先到展厅入口试了触屏，再用手机打开展览网页。两处都播不出同一段录音。前一天，录音文件夹临时移到了另一块盘上。做试听桌、入口触屏和网页的人，各自在程序里写了一遍旧地址。谁手快改好一个，另两个也不会跟着好。",
+        "她打电话给负责展厅设备和网页的罗健。他先把三处地址都改到新位置，让爷爷听上了。下午还要把这一批录音挪到正式展库，而妹妹三点就到。林蓉从录音名单里抄下编号 17，问他：“下次能不能让这三处都只问一句，‘17 号录音在哪儿播？’”",
+        "罗健加了一个专门查播放地址的程序。试听桌、触屏和网页各改一次，从此把录音编号交给它。每段录音放在哪儿，只有它管的表上写着。罗健用 17 号试了三处，才开始搬录音。搬完以后，他更新那张表，又把 17 号试了一遍。这次三处的程序都没动。",
+        "三点，妹妹把耳机挪开一边，叫爷爷也贴近些。录音里，奶奶说自己从没在菜市场跟人砍过价。说到一半，她先笑了。"
       ],
       "conceptName": "Modularity",
       "conceptNameZh": "模块化",
       "explanationParagraphs": [
-        "Modularity encapsulates related responsibilities behind boundaries so other parts use them through defined interfaces; information hiding specifically keeps likely-to-change design decisions inside the module, reducing change propagation.",
-        "The first move to the mediaId interface still changes three callers. When a later migration preserves ID mapping, content, access, and the get→url contract, code changes stay inside the media component. Moving objects and checking mappings still require work."
+        "One way to make software modular is to put a decision that may change in one part and give the other parts a stable way to ask for what they need. The three players all give one module the recording number and get a playback address back. When only the file location changes, Ben updates the address list that module keeps. Each player needs work to make the switch, and each still needs a playback check."
       ],
       "explanationParagraphsZh": [
-        "模块化把相关职责封装在边界内，其他部分通过明确接口使用功能；信息隐藏强调把可能变化的设计决策留在模块内部，以减少修改传播。",
-        "本例初次接入mediaId接口仍改三个调用方；后次迁移保留ID映射、内容、权限和get→url契约，代码改动才限于媒体组件。对象搬迁和映射核对仍须执行。"
+        "模块化的一种做法，是让一个模块管一类容易变的决定，再给其他部分一个稳定的用法。在故事里，三个播放入口都报同一个录音编号，由查找模块回答去哪里播放。以后只换文件位置时，只需更新查找模块管理的地址表。三个入口第一次接进来都要改，搬完也还要逐个试播。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
-      "overallZh": "这本蓝字典的虚构迁移经历说明模块化：职责边界和稳定接口可以减少内部变化向调用方传播。稳定的是mediaId与接口契约，返回URL仍可能变化或过期。初次改造、后续数据迁移与核对都有成本；模块化也不自动隔离运行故障。",
+      "overallZh": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。",
       "moduleZh": {
-        "intro": "用同一本蓝字典追踪两次迁移：第一次建立边界需要外部改造，第二次在契约不变时观察变化是否被留在内部。",
-        "diagramTitle": "从供应商URL散落三处，到mediaId稳定跨越第二次迁移",
+        "intro": "先找出哪些地方都在重复保存同一个容易变的信息。",
+        "diagramTitle": "三处怎么找到同一段录音",
         "diagramSteps": [
-          "三处调用方直接依赖旧供应商URL，第一次规则变化需分别修改",
-          "定义store(file)→mediaId和get(mediaId)→当前可用url",
-          "三个调用方一次性改为保存mediaId并按需取URL",
-          "第二次迁移保持mediaId映射、图片内容、访问语义和接口契约",
-          "只修改媒体组件内部位置/取址实现并重跑蓝字典三条路径"
+          "找出几个播放入口",
+          "用编号叫同一段录音",
+          "集中管理文件地址",
+          "搬移后更新地址",
+          "逐个试播"
         ],
         "diagramStepNotes": [
-          "第一次修复只核对蓝字典相关路径，不宣称全站对象均恢复。",
-          "返回URL可有有效期，稳定承诺落在mediaId与接口语义上。",
-          "旧导出文件里的URL不会因模块化自动刷新。",
-          "内部迁移只有在外部契约不变时才无需修改调用方。",
-          "模块边界降低变化传播，不等于运行时故障自动隔离。"
+          "试听桌、入口触屏和网页都记着旧地址。",
+          "录音从哪里播会变，名单上的 17 号仍指向同一段录音。",
+          "三个入口初次都要改为报录音号，再接收播放地址。",
+          "查找模块管的表改一次即可。",
+          "同一个 17 号搬前和搬后都在三处试播。"
         ],
         "mapping": [
-          "蓝字典封面 → 两次迁移都可核对的同一业务对象。",
-          "三张旧URL规则便签 → 易变供应商细节泄漏到调用方。",
-          "mediaId → 跨内部位置变化保持的业务标识。",
-          "当前可用URL → 由媒体组件按需返回、但不承诺永久有效的结果。"
+          "录音编号 → 入口和查找模块约定的输入。",
+          "播放地址 → 查找模块给入口的结果。"
         ],
-        "boundary": "模块化降低适当边界内的变化传播，不保证旧导出链接永久有效，也不自动隔离故障、增加容量或消除复杂度。若mediaId语义、访问权限、对象内容或接口输入输出发生变化，调用方仍可能需要协调修改。减少的是调用方代码变动，数据迁移、部署与一致性核对仍有成本。",
-        "reflection": "为什么第二次迁移能只改媒体组件，关键不在“有了模块”四个字，而在于哪些对外约定实际保持了不变？"
+        "boundary": "换位置只改地址表，前提是编号和播放方式仍相容。若新录音格式需要更换播放器，即使地址能查到，几个入口也可能得改。",
+        "reflection": "市图书馆的手机 App 和借书机都显示图书在哪个馆。图书经常调馆，两个入口应交给共用的部件什么信息？它应回什么？只改位置的办法在什么情况下才成立？"
       },
       "referencesZh": [
         {
@@ -903,32 +841,30 @@
           "use": "提供现代软件设计中模块化与关注点分离的应用概述，支持通过清晰结构降低变化和维护复杂度。"
         }
       ],
-      "overall": "The blue dictionary’s fictional migration illustrates modularity: responsibility boundaries and stable interfaces can reduce propagation of internal changes to callers. The stable commitment is the mediaId and interface contract; returned URLs may change or expire. Initial refactoring, later data migration, and verification still have costs, and modularity does not automatically isolate runtime failures.",
+      "overall": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three.",
       "module": {
-        "intro": "Use the same blue dictionary across two migrations: the first establishes the boundary and requires external adaptation; the second checks whether change stays internal when the contract remains stable.",
-        "diagramTitle": "From Provider URLs in Three Places to a mediaId That Survives the Second Migration",
+        "intro": "Look for places that each keep their own copy of information that can change.",
+        "diagramTitle": "How three players find one recording",
         "diagramSteps": [
-          "Three callers directly depend on the old provider URL rule, so the first rule change requires three separate modifications",
-          "Define store(file)→mediaId and get(mediaId)→currently usable url",
-          "Change all three callers once so they store mediaId and request URLs when needed",
-          "During the second migration, preserve mediaId mapping, image content, access semantics, and the interface contract",
-          "Modify only media-component location/URL logic and rerun the blue-dictionary paths"
+          "Find the players",
+          "Use the same recording number",
+          "Keep playback addresses together",
+          "Update the address after moving",
+          "Try all three players"
         ],
         "diagramStepNotes": [
-          "The first repair checks only the blue dictionary paths and does not claim every object on the site has been restored.",
-          "Returned URLs may expire; the stable commitment is placed on mediaId and interface semantics.",
-          "URLs embedded in old export files are not automatically refreshed by modularity.",
-          "The later migration avoids caller changes only because the external contract remains unchanged.",
-          "A module boundary reduces change propagation; it does not automatically isolate runtime failures."
+          "The listening table, touchscreen and website each have the old address.",
+          "The file can move, but number 17 still refers to the same recording.",
+          "Change each player once so it sends a recording number and gets a playback address back.",
+          "Update the list managed by the lookup module.",
+          "Play number 17 in all three places before and after the move."
         ],
         "mapping": [
-          "Blue dictionary cover → the same business object checked across both migrations.",
-          "Three old URL-rule notes → volatile provider details leaking into multiple callers.",
-          "mediaId → the business identifier retained across internal location changes.",
-          "Currently usable URL → a value returned on demand by the media component, without a promise of permanent validity."
+          "Recording number → What the players send to the lookup module.",
+          "Playback address → What the lookup module returns."
         ],
-        "boundary": "Modularity reduces propagation of changes that fit behind an appropriate boundary. It does not guarantee that old export links remain valid forever, automatically isolate failures, increase capacity, or remove complexity. If mediaId semantics, access permissions, object content, or interface inputs and outputs change, callers may still require coordinated modifications. What decreases is caller code change; data migration, deployment, and consistency checks still have costs.",
-        "reflection": "Why can the second migration change only the media component not merely because “there is a module,” but because specific external commitments actually remain unchanged?"
+        "boundary": "An address change is enough only while the recording number still means the same thing and the players can play the new file. A new format may require changes to the players as well.",
+        "reflection": "A library app and a self-service borrowing machine both show which branch holds a book. Books move between branches. What should the two screens send to a shared component, and what should it return? When would updating the location alone be enough?"
       },
       "references": [
         {
@@ -967,64 +903,58 @@
       "fieldCode": "0613",
       "fieldTitle": "Software and applications development and analysis",
       "fieldTitleZh": "软件与应用开发及分析",
-      "title": "The Discount Stays Closed Until the Total Reaches €21.60",
-      "titleZh": "优惠入口等到€21.60才打开",
-      "summary": "Before a coffee shop releases a 10%-off promotion, three €8 drinks should total €21.60 under a test rule with no tax, delivery charge, or other fee, but the page repeatedly shows €23.20. An Lan keeps two failed orders. Only afterward does the developer debug the implementation and locate a one-item-only discount. Once fixed, the original case passes, then the team checks the two-item boundary and previously correct one-item and no-discount paths.",
-      "summaryZh": "咖啡店上线九折优惠前，3杯×€8在无税、运费或其他附加费的测试规则下应为€21.60，页面却两次稳定显示€23.20。安澜保留两张失败订单，开发者随后调试出“只给一杯打折”的实现问题；修复后原用例确认通过，再检查同类边界与原本正确路径。",
+      "title": "The Missing €1.20",
+      "titleZh": "少减的 1.20 欧",
+      "summary": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40.",
+      "summaryZh": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。",
       "storyParagraphs": [
-        "The coffee shop plans to open a 10%-off preorder promotion on Saturday morning. Before closing on Friday, An Lan starts with an empty cart under a reusable test promotion code and adds three identical drinks at €8 each. The test rule explicitly excludes tax, delivery, and any other fee, and the discount applies to the entire line subtotal. €24.00 should therefore receive a €2.40 discount and produce a total of €21.60, but the checkout page shows €23.20.",
-        "The owner keeps the promotion entry closed. An Lan empties the cart completely, adds the same three drinks, and orders again with the same reusable test code. The server environment and account conditions remain unchanged, and the second order again shows €23.20. She attaches both failed order IDs to the test sheet, with the input conditions above them. The promotion remains closed. What the developer receives is no longer “checkout seems wrong,” but an order that can be rerun by following the sheet.",
-        "She writes the arithmetic out completely. An actual total of €23.20 means only €0.80 was discounted, which is €1.60 less than the expected €2.40 discount. At this point, the test establishes only that the actual result repeatedly disagrees with the rule under these conditions. The test sheet stops there, and only then does the developer inspect the implementation.",
-        "During debugging, the developer finds that the code applies the 10% discount to only one €8 drink, exactly accounting for the €0.80 reduction, and changes the implementation. After the new version reaches the test environment, An Lan does not inspect the code; she starts again from an empty cart and reruns the original three-drink case with the test code. The result is now €21.60, confirming the original failure condition no longer appears.",
-        "She then expands the same discount boundary. Two €8 drinks at 10% off should be €14.40, checking whether multiple quantities are all included. One €8 drink at 10% off should be €7.20; that path had already been correct under the old implementation. Three drinks without a promotion code should remain €24.00 and had also been correct before. Those latter two become regression checks, while the original three-drink failure is permanently added to the automated suite.",
-        "Before opening on Saturday, the owner sees the new €21.60 result on the test sheet and only then enables the promotion entry. An Lan clips the two €23.20 failure orders and the €21.60 confirmation order beneath the register in time order, with the automated-test ID label still visible at the top."
+        "Nina had offered to order lunch for two of her neighbours. The soup shop downstairs was about to open preorders. The owner asked Nina to try the page first. She picked three tomato soups at six euros each and entered the shop's ten-percent discount code. Then she stopped at the payment screen. It said €17.40. Ten percent off €18 should come to €16.20.",
+        "She took a screenshot. Her brother Sam had built the order page for the shop and asked if she'd added bread. Nina emptied the basket, put three tomato soups back in and left the sides alone. The total was €18 without the code and €17.40 with it. Sam followed the steps she'd sent, starting with an empty basket. He got the same numbers.",
+        "They tried one soup. It cost six euros, or €5.40 with the code. That one worked. Sam followed the clue into the code and found it was taking sixty cents off just one soup, even when the quantity was three. With a little over ten minutes before orders opened, he asked Nina to hold off sending the link while he fixed the discount calculation.",
+        "Nina tried both orders again after the fix. One soup with the code was still €5.40. Three came to €16.20 and went back to €18 when she removed the code. Sam saved the items, quantities and expected totals as tests. The next time he changed the order page, the program could run through those cases again.",
+        "Nina sent the link to her building’s group chat. A neighbour soon asked if she could order an extra soup and collect it at the same time. Nina said yes and posted the shop's pickup hours."
       ],
       "storyParagraphsZh": [
-        "咖啡店原定周六早上开放九折预订优惠。周五收店前，安澜用可重复使用的测试优惠码新建空购物车，加入三杯同款饮品，每杯€8。测试规则明确没有税、运费或其他附加费，九折作用于整行小计，因此€24.00应减€2.40，结账总额应是€21.60；页面却显示€23.20。",
-        "店主先不开放优惠入口。安澜把购物车完全清空，重新加入同样三杯商品，再用同一可重复测试码下单；服务器环境和账号条件保持不变，第二张订单仍是€23.20。她把两张失败订单号订在测试单上，输入条件写在上方。优惠入口还关着，开发者拿到的已不是一句“结账好像不对”，而是照着这张纸就能重新执行的一单。",
-        "她把账算完整：实际€23.20意味着只减了€0.80，比应减的€2.40少€1.60。测试到这里能确定的只是“这一明确条件下，实际结果与规则稳定不符”。测试单停在这里，开发者随后才去检查实现。",
-        "开发者调试后发现代码只对一件€8饮品应用了10%折扣，正好解释€0.80，并修改实现。新版本进入测试环境后，安澜再次从空购物车开始，用原来的三杯和测试码重跑；结果变为€21.60，原故障条件得到确认。",
-        "她随后扩展同一折扣边界：2杯×€8九折应为€14.40，用来检查多件数量是否都被计入；1杯×€8九折应为€7.20，这条路径在旧实现下本来就正确；三杯不用优惠码时应保持€24.00，也是原本正确的路径。后两项作为回归检查，原来的三杯失败条件被永久放进自动测试。",
-        "周六开店前，店主看到测试单上的新€21.60结果，才打开九折优惠入口。安澜把两张€23.20失败单和一张€21.60确认单按时间顺序夹在收银台下，最上面那张自动测试编号贴纸露在外面。"
+        "许宁答应帮两位邻居一起订午饭。楼下汤铺的预订页面还没公开，店主请她先试一次。她往购物车里放了三份番茄汤，每份六欧。她输了店里贴出的九折码，付款前停住了。手机上写着 17.40 欧。十八欧打九折，应该付 16.20 欧。",
+        "她截了图。弟弟许川帮店里做的下单页，看完问她是不是加了面包。许宁把购物车清空，没加任何配菜，重新放进三份番茄汤。没输码时是 18 欧，输码后还是 17.40 欧。许川照着她发来的步骤，从空购物车做了一遍，得到了同样的数。",
+        "两人又试了一份汤。原价六欧，输码后 5.40 欧，这一单算对了。许川顺着这条线索去看程序，发现它每次只给一份汤减六毛，数量填三也一样。离开放预订还有十几分钟。许川请她等等再发链接，自己去改折扣算法。",
+        "改完后，许宁重做刚才两单。一份汤用码仍是 5.40 欧。三份用码变成了 16.20 欧，去掉码又回到 18 欧。许川把这几笔的商品、数量和应该付的钱写进测试，以后再改下单页，也能让程序把这几种情况重跑一遍。",
+        "许宁这才把链接发进楼群。没多久，有邻居问，多订一份能不能一起拿。她回了句“可以”，把汤铺的取餐时间也贴了上去。"
       ],
       "conceptName": "Software testing and feedback",
       "conceptNameZh": "软件测试与反馈",
       "explanationParagraphs": [
-        "Software testing can use static or dynamic techniques to evaluate work products. This article uses dynamic testing: defined inputs produce actual results that are compared with expectations. Debugging locates causes and changes the implementation; confirmation and regression testing follow the fix.",
-        "Here 3×€8=€24, and 10% off gives €24×0.9=€21.60. Two runs instead produce €23.20, a €1.60 discrepancy. Debugging then identifies the one-item discount. After the fix, €14.40 checks the two-item boundary; €7.20 and no-discount €24.00 check previously correct paths."
+        "A software test spells out the conditions, what to do and what should happen, then checks what actually happens. Here, the offer told Nina what the total should be. Starting over let her see the same error, and comparing one soup with three narrowed it down to the quantity. The saved checks are regression tests. After future changes, they can catch the old mistake if it returns."
       ],
       "explanationParagraphsZh": [
-        "软件测试通过静态或动态方式评估工作产品；本篇属于动态测试，用明确输入比较预期与实际。调试负责定位原因和修改实现，修复后再做确认与回归检查。",
-        "本例3×€8=€24，九折为€24×0.9=€21.60，却两次得€23.20，差€1.60；调试才定位只折一杯。修复后2杯€14.40检查同类边界，1杯€7.20和无折€24.00检查原正确路径。"
+        "软件测试把条件、动作和预期结果写下来，再检查程序的实际表现。那天，折扣规则给出了预期值。许宁用同样的操作重复看到差错，用一份和三份的对照把问题缩小到数量。修完以后，几种订单被保存成回归测试，日后改动时还能检查已修过的问题是否又出现。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
-      "overallZh": "本篇用动态测试例说明软件测试与反馈：明确条件下比较预期与实际结果，复现差异后把证据交给调试；修复后再确认原故障，并用回归测试检查原本正确的其他路径。软件测试也包括无需执行代码的静态评审等方式，有限通过不能证明无缺陷。",
+      "overallZh": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。",
       "moduleZh": {
-        "intro": "让优惠是否上线依赖一组可复现账单，同时严格区分失败证据、调试原因、原故障确认和其他路径回归。",
-        "diagramTitle": "从两张€23.20失败单到可重复执行的回归条件",
+        "intro": "先从规则算出应该付多少钱，再看下单页给出什么。",
+        "diagramTitle": "从付款金额找到出错的条件",
         "diagramSteps": [
-          "在无附加费规则下设3×€8、九折、空购物车，预期€21.60",
-          "重置购物车和可重复测试码后，同条件第二次仍得€23.20",
-          "记录实际只减€0.80、与预期折扣差€1.60，再交给调试",
-          "修复后重跑原三杯条件确认€21.60，并检查2杯€14.40",
-          "用原本正确的1杯€7.20和三杯无折€24.00做回归并保留自动用例"
+          "写下应该付的金额",
+          "从空购物车重做",
+          "换一个数量作对照",
+          "修完重跑几笔订单",
+          "存成日后能重跑的测试"
         ],
         "diagramStepNotes": [
-          "测试规则明确排除税、运费和其他收费，避免金额歧义。",
-          "每次从空购物车开始，测试码设计为可重复使用，保证复现条件一致。",
-          "测试只证明差异存在，‘只折一杯’是调试阶段才定位的实现原因。",
-          "数量2属于同一缺陷边界的扩展确认，不冒充原本正确路径。",
-          "数量1折扣和无折订单原本正确，适合检查修复是否破坏既有行为。"
+          "三份共 18 欧，整笔打九折应付 16.20 欧。",
+          "三份汤、无配菜、同一个折扣码。再次显示 17.40 欧。",
+          "一份汤用码得到正确的 5.40 欧，三份时页面仍只减六毛。",
+          "核对一份用码、三份用码和三份不用码三种情况。",
+          "保存输入和预期金额，用来检查以后改动有无带回旧问题。"
         ],
         "mapping": [
-          "两张€23.20订单 → 首次发现与一次同条件复现。",
-          "€0.80与€2.40 → 实际折扣和规则预期之间的可核差异。",
-          "€21.60确认单 → 修复后原故障条件重新执行的结果。",
-          "自动测试编号 → 失败条件被留下供以后重复反馈。"
+          "购物车、数量和折扣码 → 一次测试的条件和动作。",
+          "应付金额与屏幕金额 → 预期结果和实际结果。"
         ],
-        "boundary": "应用、价格和故障均为虚构场景。本篇展示动态测试，但软件测试还包括静态评审和分析。有限测试不能证明不存在其他缺陷；不同配置、并发、网络或生产环境仍可能产生新问题。确认测试与回归测试目的不同。",
-        "reflection": "为什么两张同条件€23.20订单已经足以建立一个可复现失败，却仍必须等调试后才能说“原因是只给一杯打折”？"
+        "boundary": "通过这几笔只能说明这些条件下的价格符合规则。不同商品、折扣组合、税费或需要取整的价钱都有自己的条件。",
+        "reflection": "活动页写第二张起每张减 2 欧，原价每张 8 欧。列出能区分按额外张数减与整笔只减一次的订单和预期金额，再说一个这些订单没查过的条件。"
       },
       "referencesZh": [
         {
@@ -1040,32 +970,30 @@
           "use": "支持区分测试与调试，并支持修复后的确认测试、回归测试和有限测试边界等现代实践。"
         }
       ],
-      "overall": "Software testing and feedback use defined expectations and observed results to evaluate software and feed evidence into debugging and change. This article uses a dynamic test example: after reproducing the discrepancy, debugging identifies the cause, confirmation checks the original failure after the fix, and regression checks previously correct paths. Software testing also includes static reviews and analyses that do not execute code, and finite passing tests cannot prove the absence of defects.",
+      "overall": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40.",
       "module": {
-        "intro": "Make promotion release depend on a reproducible bill, while keeping failure evidence, debugging cause, original-failure confirmation, and regression of existing behavior distinct.",
-        "diagramTitle": "How Two €23.20 Failure Orders Become a Reusable Regression Condition",
+        "intro": "Work out what the order should cost from the offer before you look at what the page says.",
+        "diagramTitle": "How the total helps find when the order page goes wrong",
         "diagramSteps": [
-          "With no additional fees, define 3×€8, a 10%-off code, and an empty cart, expecting €21.60",
-          "Reset the cart and reusable test code, then reproduce €23.20 under the same conditions",
-          "Record that the actual discount is only €0.80, €1.60 below the expected discount, then hand the evidence to debugging",
-          "After the fix, rerun the original three-drink condition to confirm €21.60 and check two drinks at €14.40",
-          "Use the previously correct one-drink €7.20 and three-drink no-discount €24.00 paths for regression and retain the automated failure case"
+          "Work out the expected total",
+          "Start again with an empty basket",
+          "Try a different quantity",
+          "Rerun the orders after the fix",
+          "Keep checks you can run again"
         ],
         "diagramStepNotes": [
-          "The test rule explicitly excludes tax, delivery, and other charges so the amount is unambiguous.",
-          "Every run starts from an empty cart and uses a test code designed for reuse, preserving the reproduction conditions.",
-          "Testing establishes the discrepancy; the one-item-only discount is an implementation cause found later during debugging.",
-          "Quantity two extends confirmation across the same defect boundary rather than pretending it was a previously correct path.",
-          "The one-item discount and no-discount order were previously correct and therefore serve as regression checks."
+          "The three soups cost €18 before the code. Ten percent off brings that to €16.20.",
+          "Use three soups, no sides and the same code. The page shows €17.40 again.",
+          "One soup with the code correctly costs €5.40. With three, the page still takes off only sixty cents.",
+          "Check one soup with the code, three with it and three without it.",
+          "Save the inputs and expected totals to catch the same issue after future changes."
         ],
         "mapping": [
-          "Two €23.20 orders → the initial failure and one same-condition reproduction.",
-          "€0.80 versus €2.40 → the checkable gap between actual and expected discount.",
-          "€21.60 confirmation order → rerunning the original failure condition after the fix.",
-          "Automated-test ID → the failed condition retained for future repeated feedback."
+          "Basket, quantity and discount code → Test conditions and actions.",
+          "Expected price and displayed price → Expected and actual results."
         ],
-        "boundary": "The application, prices, and defect are fictional. This article illustrates dynamic testing, while software testing also includes static review and analysis. Finite testing cannot prove that no other defects exist, and different configurations, concurrency, networks, or production conditions can expose other problems. Confirmation testing and regression testing serve different purposes.",
-        "reflection": "Why are two same-condition €23.20 orders enough to establish a reproducible failure, yet still insufficient to say that the cause is “only one drink receives the discount” until debugging occurs?"
+        "boundary": "Passing these tests covers those particular orders. Other products, combined offers, taxes or totals that need rounding may require their own checks.",
+        "reflection": "A ticket page says every ticket after the first is €2 off. One ticket normally costs €8. Which orders and expected totals distinguish a discount per extra ticket from taking €2 off just once? Name one condition those orders leave untested."
       },
       "references": [
         {
@@ -1104,35 +1032,31 @@
       "fieldCode": "0613",
       "fieldTitle": "Software and applications development and analysis",
       "fieldTitleZh": "软件与应用开发及分析",
-      "title": "400 Expense Records before 17:00",
-      "titleZh": "17:00以前的400张报销单",
-      "summary": "The finance team needs invoice screening before 17:00. The pairwise method uses 4,950, 19,900, and 79,800 comparisons for 100, 200, and 400 records; faster hardware changes only per-step constants. A hash index processes records under bounded-key, fixed expected lookup, and fixed amortized insertion assumptions. Matching keys still go to human reviewers.",
-      "summaryZh": "财务团队17:00前要完成重复发票初筛。配对法对100、200、400条做4,950、19,900、79,800次比较，更快电脑只改单步常数。哈希索引在键长有界、查找期望成本固定、插入摊还成本固定的假设下按记录处理；同键记录仍交人工复核。",
+      "title": "Eighty Umbrellas and Two Number 24s",
+      "titleZh": "八十把伞，两张一样的号",
+      "summary": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats.",
+      "summaryZh": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。",
       "storyParagraphs": [
-        "The month-end payment file must reach the review team by 17:00, and Ji Heng receives 400 expense records that afternoon. The old program compares the normalized “supplier ID + invoice number” of every pair of records; matching keys are placed into a human-review candidate list. Last month, 100 records took about two minutes under that machine and dataset. That experience makes the team first think of switching to a computer that performs the basic comparisons faster.",
-        "Ji Heng does not use the old two-minute result to directly predict today’s runtime because the machine, data, and I/O conditions are different. Instead, he fixes a more comparable quantity: one comparison of a pair of normalized invoice keys counts as one basic operation. With n records and each distinct pair compared once, the old program requires exactly n(n−1)/2 comparisons.",
-        "For 100 records, that is 4,950 comparisons; for 200, 19,900; for 400, 79,800. Increasing the input from 100 to 400 is a factor of four, while the number of pairs grows by about a factor of sixteen. If the new computer makes the same comparison roughly twice as fast on average, it changes the constant time per step but does not change 79,800 into 19,900. Actual wall-clock time still depends on caching, disk access, and implementation details.",
-        "The team tests a hash-index screening version. Each record produces a normalized invoice key, performs a lookup, and inserts the key if it is new. The cost model treats key length as bounded and assumes hashing gives fixed expected lookup cost, while resizing costs spread over many insertions leave fixed amortized insertion cost. Each record needs at most one lookup and one insertion. Under these assumptions, processing grows approximately with n, while storing up to n keys consumes extra memory.",
-        "Matching keys enter the yellow candidate list. Reviewers use it to check suppliers, amounts, attachments, and business context; a yellow mark is not a finding of misconduct. On another page, Ji Heng places the pairwise comparison counts beside the index method’s processing units, with key-construction and storage costs listed too. Bounded key length and fixed average lookup cost remain conditions on that page. Different inputs or another index implementation would need a fresh check.",
-        "At 16:20, the index screening of 400 records finishes and the yellow list reaches the human review desk. Ji Heng clips the three counts—4,950, 19,900, 79,800—behind the batch sheet and enters 16:20 separately in the handover record. The 17:00 deadline is still printed at the top of the list."
+        "A queue had formed at the community hall. Emma called number 24. Two people held up their slips. There were two entries for 24 on the list, one for a green umbrella and one for a black one. She asked both people to step aside to identify their umbrellas and stopped calling numbers. She wanted to find any other repeats before the rain came down harder.",
+        "Her brother Jack pulled up the little program he'd written for her last week. There had been only ten entries then. The program compared each entry with every entry below it. The first took nine comparisons, the second eight, for forty-five altogether. With today's eighty entries, the first alone would take seventy-nine. The full run would take 3,160 comparisons. The list was eight times as long, but the program had over seventy times the comparisons to make.",
+        "Emma picked up a sheet of squared paper and numbered the first ten squares. The umbrella tags ran from 1 to 100. She filled in the rest of the numbers and started at the top of the list. The first 24 was on line seven, so she wrote 7 in square 24. When she got to the next 24, she could go straight to that square and find both entries without going back through the list.",
+        "Jack changed the program to work the same way, with one slot per tag for the line number where it first appeared. He ran it on the same eighty entries. It still had to read every entry, but it needed only one slot lookup per entry. A single pass flagged two sets of entries to check.",
+        "The queue began to move again. Emma asked the two people with number 24 to describe a mark on their umbrella. One remembered white tape on the curved handle. Emma pulled the cover off the green umbrella and saw a corner of the tape curling up. Then she handed it over."
       ],
       "storyParagraphsZh": [
-        "月底付款文件17:00要交给复核组，季衡下午拿到400条报销记录。旧程序会把每两条记录的“供应商编号+发票号”比较一次，相同就放进人工复核候选。上个月100条在当时那台机器和数据条件下跑过约2分钟，这个经验让大家先想到了换一台基本比较更快的电脑。",
-        "季衡没有拿那2分钟直接外推今天要跑多久，因为机器、数据和I/O条件已经不同。他先固定一个更可比的量：把“比较一对已规范化发票键”算作一次基本操作。n条记录每对只比一次，因此旧程序正好需要n(n−1)/2次比较。",
-        "100条需要4,950次，200条19,900次，400条79,800次。输入从100变400是4倍，配对数约变16倍。若新电脑让一次相同比较平均快约2倍，它只改变每一步的常数时间，不会把79,800这个算法步骤数改成19,900；实际钟表时间仍会受缓存、读盘和实现影响。",
-        "团队试了一个哈希索引初筛版本。每条记录先构造统一发票键，再查询索引；键没出现过时插入一次。这份成本模型把键长度视为有界，假定散列使查找具有期望固定成本，扩容的插入成本摊在多次操作上后也保持固定量级。每条至多一次查询和一次插入，处理单元随n近似线性增长，同时保存最多n个键。",
-        "索引里的同键记录进入黄色候选清单。复核组拿着清单继续看供应商、金额、附件和业务背景，没有把黄色标记当成违规结论。季衡在另一页并列记录配对法的比较次数和索引法的处理单元，并列出构键与存储成本。键长度有界、平均查找成本固定，都是这一页保留的条件，换一种输入或索引实现就要重新核对。",
-        "16:20，400条记录的索引初筛实际完成，黄色候选清单送到了人工复核桌。季衡把4,950、19,900、79,800三行计数夹在批次单后面，交付记录上另填了16:20；17:00的截止时间还写在清单页眉上。"
+        "社区礼堂门口排起了队。罗雯刚叫到 24，队伍里就有两个人举起了纸条。领伞单上有两条 24 号，一条写绿伞，一条写黑伞。她请两位先到旁边认伞，又把还没叫到的号码停下来。她想趁雨下大之前找出单子上还有哪些号码写重了。",
+        "弟弟罗畅拿出上周帮她写的小程序。上回只有十条记录，他让每条记录跟它后面的每条比一次。第一条要比九次，第二条八次，一共比四十五次。今天的八十条放进去，第一条就要比七十九次。全部比完是三千一百六十次，十条的八倍，比的次数却超过了七十倍。",
+        "罗雯拿起一张方格纸，顺手给前十格写上号码。伞牌印的是 1 到 100。她把格子补齐，从单子第一行往下看。第一个 24 是第七行，她就在 24 那格写了个 7。看到第二个 24，她不用回头翻前面的记录，只要再看一眼同一个格子，就能把两行一起找出来。",
+        "罗畅照这个办法改了程序，给每个号码留一个位置放首次出现的行号。他用同样的八十条跑了一遍。程序还是要看完每一条，可每条只用查自己的号码格，一次走下来就找出了两组需要核对的记录。",
+        "队伍又往前挪了。罗雯请拿着 24 的两位说说伞上有什么记号。一位说弯柄上贴了块白胶布。罗雯掀开绿伞的套子，看见胶布已经翘了个角，才把伞递过去。"
       ],
       "conceptName": "Computational complexity",
       "conceptNameZh": "计算复杂度",
       "explanationParagraphs": [
-        "Computational complexity studies how algorithmic resource requirements grow with input size, often using asymptotic notation to describe growth scale. Big O gives an upper-bound growth scale; it is not an exact runtime, a guaranteed tight bound, or automatically a lower bound for the problem.",
-        "The pairwise method has n(n−1)/2 comparisons. The hash-index example assumes bounded keys, fixed expected lookup cost, and fixed amortized insertion cost before concluding approximately linear processing; key construction, memory, and worst cases still need accounting."
+        "Computational complexity looks at how the work grows as a problem gets bigger. Comparing every pair takes n(n−1)/2 comparisons for n entries. On large lists, doubling the entries nearly quadruples the comparisons. The umbrella tags only go from 1 to 100. With a place set aside for each possible number, one lookup per entry is enough to flag repeats. That scan grows in step with the list, and setting up the slots takes time and space too."
       ],
       "explanationParagraphsZh": [
-        "计算复杂度研究算法资源需求怎样随输入规模增长，常用渐近记号描述增长尺度；大O给出上界尺度，不是精确秒数，也不必然表示紧界或问题下界。",
-        "配对法有n(n−1)/2次比较。哈希索引例假定键长有界、查找期望成本固定、插入摊还成本固定，处理才近似按n增长；构键、内存和最坏情况仍须核算。"
+        "计算复杂度看的是问题变大时，完成它所需的工作量如何增加。每对记录比一次，要做 n(n−1)/2 次比较，记录很多时数量翻倍，比较次数接近四倍。伞牌只用 1 到 100，可以提前留好 100 个位置，看到一条就直接查对应位置。这趟扫描的查找次数随记录数等比例增加，还要预留并清空这些位置。查出的重号要由人核对。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1151,32 +1075,30 @@
         "minorFixes": "ict-engineering-mechanism-19-round3-minor-edit.json",
         "execution": "One local editor applying13perspectives; four genuine ordinaryChatGPTExtraHighwritingstagesareseparateevidence."
       },
-      "overallZh": "本篇用虚构重复发票初筛说明计算复杂度：在明确基本操作和成本模型下，研究算法的时间步骤、存储等资源需求如何随输入规模增长。更快硬件可以改善常数因素，却不会自动改变增长阶；对具体算法的计数也不等于证明问题本身的最优下界。",
+      "overallZh": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。",
       "moduleZh": {
-        "intro": "固定基本操作和成本假设，用多规模精确步骤计数分析增长，再把理论计数与实际钟表时间分开。",
-        "diagramTitle": "从4,950到79,800，算法步骤怎样随记录数增长",
+        "intro": "数一数，名单拉长时，同一种动作会多做多少次。",
+        "diagramTitle": "八十条记录的两种查法",
         "diagramSteps": [
-          "定义一次基本操作为比较一对已规范化发票键",
-          "用n(n−1)/2计算100/200/400条的4,950/19,900/79,800次比较",
-          "区分输入4倍带来的约16倍配对增长与硬件约2倍单步加速",
-          "哈希索引每条至多一次查找、一次插入，固定期望查找和摊还插入成本作为假设",
-          "把构键、存储、最坏情况和实际16:20完成时间分别记录"
+          "先数短名单",
+          "算长名单的比较次数",
+          "给每个编号留槽",
+          "一行一行查",
+          "拿着重号核对物件"
         ],
         "diagramStepNotes": [
-          "100条约2分钟只是一次旧环境实测，不直接外推400条新环境时间。",
-          "精确配对数属于这个算法，而非所有算法的下界。",
-          "硬件变化通常影响常数，不改变配对公式的增长阶。",
-          "期望成本涉及散列假设；摊还插入成本把扩容等开销分摊到多次操作。两者都不是无条件单次最坏情况保证。",
-          "大O是增长上界尺度，不等于精确秒数或必然紧界。"
+          "十条记录中，第一条有九个比较对象，第二条八个，合计四十五次。",
+          "八十条要比 3,160 次。名单变为八倍，比较次数超过七十倍。",
+          "伞牌编号固定在 1 到 100，每格可记首次出现的行号。",
+          "一条记录只查一个槽。槽里已有行号就标记核对。",
+          "编号相同只说明记录重号，仍请领伞人描述记号。"
         ],
         "mapping": [
-          "17:00交付期限 → 团队实际关心的业务窗口。",
-          "4,950/19,900/79,800 → 配对算法的精确步骤计数。",
-          "更快电脑 → 单步常数改善。",
-          "黄色候选清单 → 同键只触发人工核对，不自动判违规。"
+          "所有记录两两比较 → 比较次数接近按输入规模的平方增长。",
+          "按编号查格子 → 固定编号范围内，一次扫描的查格次数等于记录条数。"
         ],
-        "boundary": "复杂度分析取决于基本操作、输入表示和成本模型。构造键、比较长键、内存和I/O都不是天然免费；哈希或索引的期望/均摊表现也不等于无条件最坏情况保证。大O描述上界增长尺度，本篇没有证明重复检测问题的理论下界或最优算法。",
-        "reflection": "为什么100条曾经约2分钟，既不能直接推出今天400条一定要多久，也不影响79,800次配对这一算法计数本身？"
+        "boundary": "直接编号的格子适合小而固定的编号范围。若编号跨度很大，格子也会占用更多空间，准备格子要花更多时间。",
+        "reflection": "饭票册从 30 条增到 60 条，两两比对时次数大约变多少倍？饭票编号固定在 1 到 100，怎样扫一遍找出重号？重号还不能说明什么？"
       },
       "referencesZh": [
         {
@@ -1192,32 +1114,30 @@
           "use": "支持从明确成本模型分析算法特性与资源增长，并区分算法分析、复杂度分类和实际性能。"
         }
       ],
-      "overall": "Computational complexity is illustrated here through fictional duplicate-invoice screening: under an explicit basic-operation definition and cost model, it studies how an algorithm’s time steps, storage, or other resource needs grow with input size. Faster hardware can improve constant factors but does not automatically change the growth order; counting steps for one algorithm also does not prove an optimal lower bound for the underlying problem.",
+      "overall": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats.",
       "module": {
-        "intro": "Fix the basic operation and cost assumptions, analyze growth with exact step counts across multiple input sizes, and keep theoretical counts separate from measured wall-clock time.",
-        "diagramTitle": "How Algorithm Steps Grow from 4,950 to 79,800 as the Record Count Increases",
+        "intro": "Count how many times the same action has to happen as the list gets longer.",
+        "diagramTitle": "Two ways to check eighty entries",
         "diagramSteps": [
-          "Define one basic operation as comparing a pair of normalized invoice keys",
-          "Use n(n−1)/2 to calculate 4,950/19,900/79,800 comparisons for 100/200/400 records",
-          "Separate the roughly 16-fold pair-growth from a roughly 2-fold hardware improvement in per-step speed",
-          "Use a hash index with at most one lookup and insertion per record, assuming fixed expected lookup and amortized insertion costs",
-          "Record key-construction cost, storage, worst cases, and the actual 16:20 completion time separately"
+          "Count comparisons on the short list",
+          "Count comparisons on the long list",
+          "Set aside a slot for each tag number",
+          "Check one entry at a time",
+          "Check the matching records against the umbrellas"
         ],
         "diagramStepNotes": [
-          "The earlier two-minute run on 100 records is one measurement in an old environment and is not directly extrapolated to 400 records in a new environment.",
-          "The exact pair counts belong to this specific algorithm, not to a lower bound for every algorithm.",
-          "Hardware changes usually affect constants, not the growth order of the pair-count formula.",
-          "Expected cost depends on hashing assumptions; amortized insertion spreads resizing costs across many operations. Neither guarantees unconditional worst-case cost for a single operation.",
-          "Big O is an upper-bound growth scale, not an exact runtime or necessarily a tight bound."
+          "With ten entries, the first has nine entries below it and the second has eight. There are forty-five pairs in all.",
+          "Eighty entries take 3,160 comparisons. The list is eight times as long, and there are more than seventy times as many pairs.",
+          "The tags go from 1 to 100. Use each slot to store the line where its number first appears.",
+          "Check one slot per entry. Flag the entries for review if that slot already has a line number.",
+          "Two entries sharing a number still need checking against the actual umbrellas."
         ],
         "mapping": [
-          "17:00 payment-file deadline → the business delivery window the team actually cares about.",
-          "4,950/19,900/79,800 → exact step counts for the pairwise algorithm.",
-          "Faster computer → improvement in a per-step constant.",
-          "Yellow candidate list → matching keys trigger human review rather than automatically proving misconduct."
+          "Compare every pair → The number of comparisons grows roughly with the square of the number of entries.",
+          "Look up a numbered slot → Within a fixed range of tag numbers, a scan uses one lookup per entry."
         ],
-        "boundary": "Complexity analysis depends on the basic operation, input representation, and cost model. Key construction, long-key comparison, memory, and I/O are not inherently free; expected or amortized index performance does not imply an unconditional worst-case guarantee. Big O describes upper-bound growth scale. This article does not prove a theoretical lower bound or an optimal algorithm for duplicate detection.",
-        "reflection": "Why does the earlier observation that 100 records took about two minutes fail to determine exactly how long today’s 400 records must take, even though the 79,800 pair count remains exact for the old algorithm?"
+        "boundary": "Numbered slots work well when the range is small and known. A much wider range takes more space and more time to set up.",
+        "reflection": "A meal ticket register grows from 30 entries to 60. About how many times as many comparisons does an all-pairs check need? If tickets are numbered from 1 to 100, how would you flag repeats in one pass? What does a repeated number still leave unresolved?"
       },
       "references": [
         {
