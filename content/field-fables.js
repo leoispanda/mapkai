@@ -9970,91 +9970,81 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0412",
     "fieldTitle": "Finance banking and insurance",
     "fieldTitleZh": "金融、银行与保险",
-    "title": "Two Dates on the Quote",
-    "titleZh": "报价单上的两个日期",
-    "summary": "The dough sheeter can be paid for at €9,600 today or €10,200 one year from now. Gu Ning has already drafted a reply choosing deferred payment, but has not yet pressed Send.",
-    "summaryZh": "压面机的报价可以今天付9,600欧元，也可以一年后付10,200；顾宁已经写好延期付款的回复，还没按下发送。",
+    "title": "A Screen for Next Year",
+    "titleZh": "明年的银幕",
+    "summary": "The film has started, and two steps are keeping Vivian outside. Iris wants the next screening to be in a hall Vivian can enter.",
+    "summaryZh": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。",
     "storyParagraphs": [
-      "On Monday morning, Gu Ning had to reply to the dough-sheeter supplier before noon or the production schedule for the week could not lock in the purchase status. Under the quote, the machine, delivery date, warranty, and delivery risk were the same under both options: pay €9,600 today or €10,200 in one lump sum twelve months later. The cash buffer for wages and rent had already been set aside. Even so, he first wrote “choose deferred payment” in the reply email, because keeping the €9,600 for another year had value in itself.",
-      "Tang Yue pulled the printed quote between them. €10,200 was obviously €600 higher in nominal terms than €9,600, but that alone did not answer whether paying later was worthwhile. They made only a simplified calculation: ignore inflation and credit differences, assume the €9,600 would earn 1% per quarter if temporarily retained, for four periods, and assume each period’s return could be reinvested at the same rate. The 1% was only a comparison assumption, not a return they were guaranteed to earn in reality.",
-      "Tang Yue first moved today’s €9,600 forward to month 12. On the calculator he entered €9,600 × 1.01^4, which displayed about €9,989.80. He wrote that number beside the “twelve months later” column on the quote and subtracted €10,200: under that assumption, keeping the money for a year would still leave it €210.20 short at the payment date. Gu Ning selected the words “deferred payment” in the email but did not delete them yet; he wanted to run the comparison once more from today’s value.",
-      "They then discounted the €10,200 back to today: €10,200 ÷ 1.01^4, about €9,802.00, which was about €202.00 higher than paying €9,600 immediately. Gu Ning wrote €210.20 and €202.00 beside the two columns, then checked the wage and rent buffer again. Both calculations ranked the options the same way, and immediate payment would not touch that buffer. Only then did he delete “deferred payment” from the draft email and reselect the quote attachment.",
-      "At 11:47, Gu Ning ticked “pay today” on the quote, signed it, and returned it to the supplier. The supplier then confirmed that the order would proceed under the original delivery schedule, and the production manager changed the purchase status to “confirmed,” allowing that week’s schedule to be locked. In the afternoon, the bakery paid €9,600 under the signed quote, and bank cash fell by the same amount.",
-      "When the payment receipt arrived, Gu Ning clipped it behind the original quote. The paper still showed “€9,600 today” and “€10,200 in 12 months” side by side. Beside the first option were his signature and the payment tick; the separate calculation notes were folded inside the quote."
+      "Iris held the classroom door, expecting Vivian to ask for a hand. Vivian’s wheelchair stopped below the two steps. She still had her ticket. “I’ll look at the posters out here for a bit.” Inside, someone had already turned the lights off.",
+      "For the next screening, Iris wanted to hire the small hall at the arts centre. The centre could hold the room for them. The €415 rent was due by noon a year from today. A sponsor offered the club €400 now or €410 on the morning the rent was due. Iris put a circle round the later one.",
+      "Jamie kept the club books. He asked whether they’d need to spend the money before then. Iris pointed to the rent date and said that was the only thing it was for. Jamie opened the bank’s quote for the club. The money would stay there for a year at a fixed four per cent, with no fees. It would be back in the club’s account first thing on the day the rent was due. He tapped a few numbers into his phone. Four hundred euros would grow to €416.",
+      "Iris wrote the rent date at the top of a sheet of paper. Underneath she put €416 if they saved the money and €410 if they waited for the sponsor. She crossed out the second number. “If we wait, we’ll still be five short of the rent.” She took the money now and booked the hall.",
+      "A year later the lights were about to go down and Iris made for the arts centre door to meet Vivian. The door swung open before she got there. Vivian was already coming in on her own. “I haven’t missed the start, have I?”"
     ],
     "storyParagraphsZh": [
-      "周一上午，顾宁要在中午前回复压面机供应商，否则本周生产排期无法锁定采购状态。两种方案的机器、交货日、保修和交付风险按报价条件相同：今天付9,600欧元，或十二个月后一次付10,200欧元。工资和房租缓冲已经另外留好，他还是先在回复邮件里写了“选择延期付款”，因为把9,600多留一年本身有使用价值。",
-      "唐越把打印报价单拉到两人中间。10,200名义上当然比9,600多600，但这还没有回答“晚付是否值得”。他们只做一个简化演算：忽略通胀和信用差异，假设这9,600若暂时不支付，每季度按1%计算，共四期，而且每期所得都能按同样利率继续再投资。这个1%只是一项比较假设，不代表现实中一定能获得。",
-      "唐越先把今天的9,600推到第12个月，在计算器上输入9,600×1.01^4，显示约9,989.80欧元。他把这个数写在报价单“十二个月后”的那一栏旁，又减去10,200：如果按这个假设保留资金一年，到付款日仍少210.20欧元。顾宁把邮件里“延期付款”四个字选中，但还没有删除，想再从今天的金额核算一遍。",
-      "他们再把10,200折回今天：10,200÷1.01^4，约9,802.00欧元，比今天直接支付9,600高约202.00欧元。顾宁在两栏旁分别记下210.20和202.00，又核对工资和房租缓冲。两种算法的顺序相同，立即支付也不会动用那部分资金，他才删掉预备邮件中的“延期付款”，把报价单附件重新选好。",
-      "11:47，顾宁在报价单上勾选“今日付款”，签名并回传供应商。供应商随后确认订单仍按原交货安排执行，生产负责人据此把采购状态改成“已确认”，本周排期得以锁定。下午，工作室按已签报价支付9,600欧元，银行现金真实减少同样金额。",
-      "付款回执到达后，顾宁把它夹在原报价单后面。纸上“今日9,600”和“12个月后10,200”仍并排印着，第一项旁边留下他的签名和付款勾；另一行计算草稿折在报价单里面。"
+      "林杏扶着教室门，以为周姨会叫她过去帮忙。周姨的轮椅停在两级台阶前，手里还捏着放映券。“我在外头看会儿海报吧。”里面已经有人把灯关了。",
+      "下回放映，林杏想租文化馆的小厅。厅可以先留，租金四百一十五欧元，明年同一天中午前付。赞助人也给了两个选项，今天给四百，或者在租厅那天上午给四百一十。林杏先在晚付那栏画了个圈。",
+      "负责小组账目的周齐问她，这笔钱拿到以后需不需要动。林杏把租金的日期指出来，说只用这一回。周齐打开银行给小组的定存报价。今天存，整一年，年利率百分之四，到期取出没有费用。报价上写着钱会在租厅那天一早转回。周齐在手机上按了几下。四百欧元能长到四百一十六。",
+      "林杏把租金的日期写在纸顶，下面并列两笔钱：存到那天有四百一十六，等到那天再领是四百一十。她拿笔划掉后一个数。“等到明年才拿，付租金还差五块。”她回信选了今天到账，把厅订了下来。",
+      "一年后，灯快灭了，林杏走到文化馆门口想去接周姨。门比她跑得快，周姨已经自己推开了，边往里走边小声问：“还没演吧？”"
     ],
     "conceptName": "Time value of money",
     "conceptNameZh": "货币时间价值",
     "explanationParagraphs": [
-      "The time value of money requires amounts from different dates to be moved to a common comparison date. If the rate per period is r and the number of periods is n, FV = PV × (1+r)^n and PV = FV ÷ (1+r)^n; PV is present value and FV is future value.",
-      "This example assumes only 1% per quarter for 4 periods, with returns reinvested at the same rate. The future value of €9,600 is about €9,989.80 and the present value of €10,200 is about €9,802.00; the differences are comparison results, not guaranteed real-world returns."
+      "The time value of money lets us compare amounts on the same date. In this example the club has a fixed one-year rate with no fees. At 4%, €400 today grows to 400 × 1.04 = €416 by rent day. Waiting for the sponsor gives the club €410 on that same day. The €415 rent is affordable under one set of terms and out of reach under the other."
     ],
     "explanationParagraphsZh": [
-      "货币时间价值要求把不同日期金额移到同一比较日。若每期利率为r、期数为n，则FV＝PV×(1+r)^n，PV＝FV÷(1+r)^n；PV为现值，FV为终值。",
-      "本例仅假设每季度1%、共4期且收益可同率再投资。9,600的终值约9,989.80，10,200的现值约9,802.00；差额是比较结果，不是现实保证收益。"
+      "货币时间价值让不同日期的钱可以放在同一天比较。小组在故事里有一个固定、无费用的一年期报价。今天的四百欧元按年利率 4% 存一年，到明年付租金时有 400 × 1.04 = 416 欧元。那天再领赞助只有 410 欧元。租金是 415 欧元，因此两种选项在同一个期限上会带来不同结果。"
     ],
-    "overall": "Holding cash has time value, while deferring payment also has a price. Moving both amounts to the same date allows them to be compared under an explicit interest-rate and reinvestment assumption; the lower equivalent value still has to be considered alongside actual cash needs.",
-    "overallZh": "保留现金有时间价值，延期付款也有价格。把两笔金额移到同一天，才能在明确的利率和再投资假设下比较；算得更低的等价值，还要与实际现金需要一起判断。",
+    "overall": "The film has started, and two steps are keeping Vivian outside. Iris wants the next screening to be in a hall Vivian can enter.",
+    "overallZh": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。",
     "module": {
-      "intro": "The time value of money moves cash flows from different dates to one common comparison date, so the value of keeping funds for another year can be compared on the same scale with the extra amount charged for deferred payment.",
-      "diagramTitle": "How €9,600 today and €10,200 in one year are compared on the same date",
+      "intro": "Use rent day as the common date and see how much each payment option gives the club.",
+      "diagramTitle": "What will each offer be worth on rent day?",
       "diagramSteps": [
-        "Confirm the amounts, dates, and other conditions of the two cash flows",
-        "Choose a common comparison date and set the rate per period and number of periods",
-        "Compound today’s amount forward to the future comparison date",
-        "Discount the future amount back to today as a reverse check",
-        "After the calculation, check real-world liquidity and applicability conditions"
+        "Set the common deadline",
+        "Read the two offers",
+        "Grow the early payment to that date",
+        "Compare the two amounts",
+        "Check the funds arrive in time"
       ],
       "diagramStepNotes": [
-        "The machine, delivery date, warranty, and delivery risk in the quote are the same; only €9,600 today versus €10,200 twelve months later differs.",
-        "Set r = 1% per quarter and n = 4, and assume each period’s return can be reinvested at the same rate; the rate is only an input to the calculation.",
-        "€9,600 × 1.01^4 = €9,989.798496, about €9,989.80; this is €210.20 below €10,200.",
-        "€10,200 ÷ 1.01^4 = €9,801.9995137, about €9,802.00; this is €202.00 above €9,600.",
-        "The wage and rent buffer is separately protected; in reality, the actually available rate, liquidity, risk, taxes, and contract conditions still matter."
+        "The film club needs €415 by noon a year from today.",
+        "It can take €400 now or €410 on the morning the rent is due.",
+        "With a fixed 4% rate and no fees, €400 earns €16 for a total of €416.",
+        "€416 covers the rent with €1 left. The €410 offer falls €5 short.",
+        "The savings return to the club’s account in the morning, before the noon deadline."
       ],
       "mapping": [
-        "€9,600 today → current payment cash flow.",
-        "€10,200 in twelve months → future payment cash flow.",
-        "1% quarterly rate, 4 periods, reinvestment → assumptions used only for the comparison.",
-        "€210.20 and €202.00 → equivalent-value differences obtained at different common dates that produce the same ranking.",
-        "Quote signed at 11:47 for payment today → the time-value comparison becomes a purchasing choice."
+        "Today’s €400 → Work out what it will be worth on the date the rent is due.",
+        "The later €410 → It arrives on the comparison date and can be compared directly with €416."
       ],
-      "boundary": "This example assumes the two options have the same machine, delivery, warranty, and risk conditions, ignores inflation and credit differences, and assumes a 1% quarterly opportunity return applies for all four periods and can be reinvested. That return may not be available in reality. The actual choice must also consider maturity matching, taxes, credit risk, liquidity, cash buffers, and contract terms.",
-      "reflection": "If this remains only a calculation exercise and the assumed quarterly rate changes to 2%, with all other conditions unchanged, how would the ranking of the two payment options change? What could that tell you, and what could it not guarantee?"
+      "boundary": "The rate and payment terms belong to this fictional example. The comparison depends on the rate actually received, fees, payment reliability and access to the money. If the club needs to spend some of it sooner, locking it away changes the decision.",
+      "reflection": "An exhibition needs €316 in a year. A sponsor offers €300 now or €312 then. If the money paid now can earn a fixed 5% net for a year, how much is each option worth on the due date? Does either cover the bill?"
     },
     "moduleZh": {
-      "intro": "货币时间价值把不同日期的现金流移到统一比较日，使“多留一年资金的价值”能够和延期付款多出的金额在同一尺度上比较。",
-      "diagramTitle": "今天9,600与一年后10,200怎样放到同一日期比较",
+      "intro": "以交租日作比较，看看哪一笔钱到那天能派上用场。",
+      "diagramTitle": "把两笔钱算到交租那天",
       "diagramSteps": [
-        "确认两笔现金流的金额、日期与其他条件",
-        "选定统一比较日并设定每期利率与期数",
-        "把今天金额复利推到未来比较日",
-        "把未来金额折现回今天作反向校验",
-        "在演算结果之外再检查现实流动性与适用条件"
+        "圈出同一截止时刻",
+        "读两种付款安排",
+        "把早到的钱算到期",
+        "同一天比较两笔",
+        "让到账赶上用钱"
       ],
       "diagramStepNotes": [
-        "机器、交货日、保修和报价中的交付风险相同，只剩9,600今天付与10,200十二个月后付。",
-        "设r＝1%每季度、n＝4，并假设每期所得继续按同率再投资；该利率只是演算输入。",
-        "9,600×1.01^4＝9,989.798496，约9,989.80；与10,200相比低210.20。",
-        "10,200÷1.01^4＝9,801.9995137，约9,802.00；与9,600相比高202.00。",
-        "工资房租缓冲已单独保留；现实还需考虑实际可得利率、流动性、风险、税费和合同条件。"
+        "明年同一天中午前，放映小组需要付 415 欧元。",
+        "现在给 400 欧元，或者到期日早上给 410 欧元。",
+        "一年固定 4%，到期无费用。400 加 16，成为 416 欧元。",
+        "416 够付租金，还剩 1 欧元。410 少 5 欧元。",
+        "定存到期的钱一早转回，能在中午之前付给场馆。"
       ],
       "mapping": [
-        "今日9,600欧元 → 当前付款现金流。",
-        "十二个月后10,200欧元 → 未来付款现金流。",
-        "1%季度利率、4期、再投资 → 仅用于比较的演算假设。",
-        "210.20与202.00 → 在不同共同日期上得到的一致等价值差。",
-        "11:47签回今日付款报价 → 时间价值比较转化成采购选择。"
+        "今天的 400 欧元 → 先计算到租金到期日的金额。",
+        "晚到的 410 欧元 → 已经在共同的比较日，直接和 416 欧元相比。"
       ],
-      "boundary": "本例假设两方案机器、交货、保修和风险条件相同，忽略通胀与信用差异，并假设1%季度机会收益四期内适用且可再投资。现实中该收益未必可得，实际选择还需考虑期限匹配、税费、信用风险、流动性、现金缓冲和合同条款。",
-      "reflection": "如果仍只作演算，把假设季度利率改为2%，其他条件不变，两种付款方案的排序会怎样？这能告诉你什么，又不能保证什么？"
+      "boundary": "利率和到账约定是本例设置。比较结果取决于实际到手利率、费用、支付可靠性和取用时间。若小组在一年内先要花这笔钱，锁定存款的办法就会改变。",
+      "reflection": "一项展览明年要付 316 欧元。资助可现在给 300，或到时给 312。如果现在到账的款可以按固定年净利率 5% 存一年，明年两笔各是多少？两种结果是否够付？"
     },
     "mode": "mechanism-explainer",
     "status": "approved",
@@ -10093,10 +10083,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Monday morning, Gu Ning had to reply to the dough-sheeter supplier before noon or the production schedule for the week could not lock in the purchase status. Under the quote, the machine, delivery date, warranty, and delivery risk were the same under both options: pay €9,600 today or €10,200 in one lump sum twelve months later. The cash buffer for wages and rent had already been set aside. Even so, he first wrote “choose deferred payment” in the reply email, because keeping the €9,600 for another year had value in itself.\n\nTang Yue pulled the printed quote between them. €10,200 was obviously €600 higher in nominal terms than €9,600, but that alone did not answer whether paying later was worthwhile. They made only a simplified calculation: ignore inflation and credit differences, assume the €9,600 would earn 1% per quarter if temporarily retained, for four periods, and assume each period’s return could be reinvested at the same rate. The 1% was only a comparison assumption, not a return they were guaranteed to earn in reality.\n\nTang Yue first moved today’s €9,600 forward to month 12. On the calculator he entered €9,600 × 1.01^4, which displayed about €9,989.80. He wrote that number beside the “twelve months later” column on the quote and subtracted €10,200: under that assumption, keeping the money for a year would still leave it €210.20 short at the payment date. Gu Ning selected the words “deferred payment” in the email but did not delete them yet; he wanted to run the comparison once more from today’s value.\n\nThey then discounted the €10,200 back to today: €10,200 ÷ 1.01^4, about €9,802.00, which was about €202.00 higher than paying €9,600 immediately. Gu Ning wrote €210.20 and €202.00 beside the two columns, then checked the wage and rent buffer again. Both calculations ranked the options the same way, and immediate payment would not touch that buffer. Only then did he delete “deferred payment” from the draft email and reselect the quote attachment.\n\nAt 11:47, Gu Ning ticked “pay today” on the quote, signed it, and returned it to the supplier. The supplier then confirmed that the order would proceed under the original delivery schedule, and the production manager changed the purchase status to “confirmed,” allowing that week’s schedule to be locked. In the afternoon, the bakery paid €9,600 under the signed quote, and bank cash fell by the same amount.\n\nWhen the payment receipt arrived, Gu Ning clipped it behind the original quote. The paper still showed “€9,600 today” and “€10,200 in 12 months” side by side. Beside the first option were his signature and the payment tick; the separate calculation notes were folded inside the quote.",
-    "storyBodyZh": "周一上午，顾宁要在中午前回复压面机供应商，否则本周生产排期无法锁定采购状态。两种方案的机器、交货日、保修和交付风险按报价条件相同：今天付9,600欧元，或十二个月后一次付10,200欧元。工资和房租缓冲已经另外留好，他还是先在回复邮件里写了“选择延期付款”，因为把9,600多留一年本身有使用价值。\n\n唐越把打印报价单拉到两人中间。10,200名义上当然比9,600多600，但这还没有回答“晚付是否值得”。他们只做一个简化演算：忽略通胀和信用差异，假设这9,600若暂时不支付，每季度按1%计算，共四期，而且每期所得都能按同样利率继续再投资。这个1%只是一项比较假设，不代表现实中一定能获得。\n\n唐越先把今天的9,600推到第12个月，在计算器上输入9,600×1.01^4，显示约9,989.80欧元。他把这个数写在报价单“十二个月后”的那一栏旁，又减去10,200：如果按这个假设保留资金一年，到付款日仍少210.20欧元。顾宁把邮件里“延期付款”四个字选中，但还没有删除，想再从今天的金额核算一遍。\n\n他们再把10,200折回今天：10,200÷1.01^4，约9,802.00欧元，比今天直接支付9,600高约202.00欧元。顾宁在两栏旁分别记下210.20和202.00，又核对工资和房租缓冲。两种算法的顺序相同，立即支付也不会动用那部分资金，他才删掉预备邮件中的“延期付款”，把报价单附件重新选好。\n\n11:47，顾宁在报价单上勾选“今日付款”，签名并回传供应商。供应商随后确认订单仍按原交货安排执行，生产负责人据此把采购状态改成“已确认”，本周排期得以锁定。下午，工作室按已签报价支付9,600欧元，银行现金真实减少同样金额。\n\n付款回执到达后，顾宁把它夹在原报价单后面。纸上“今日9,600”和“12个月后10,200”仍并排印着，第一项旁边留下他的签名和付款勾；另一行计算草稿折在报价单里面。",
-    "explanation": "The time value of money requires amounts from different dates to be moved to a common comparison date. If the rate per period is r and the number of periods is n, FV = PV × (1+r)^n and PV = FV ÷ (1+r)^n; PV is present value and FV is future value.\n\nThis example assumes only 1% per quarter for 4 periods, with returns reinvested at the same rate. The future value of €9,600 is about €9,989.80 and the present value of €10,200 is about €9,802.00; the differences are comparison results, not guaranteed real-world returns.",
-    "explanationZh": "货币时间价值要求把不同日期金额移到同一比较日。若每期利率为r、期数为n，则FV＝PV×(1+r)^n，PV＝FV÷(1+r)^n；PV为现值，FV为终值。\n\n本例仅假设每季度1%、共4期且收益可同率再投资。9,600的终值约9,989.80，10,200的现值约9,802.00；差额是比较结果，不是现实保证收益。"
+    "storyBody": "Iris held the classroom door, expecting Vivian to ask for a hand. Vivian’s wheelchair stopped below the two steps. She still had her ticket. “I’ll look at the posters out here for a bit.” Inside, someone had already turned the lights off.\n\nFor the next screening, Iris wanted to hire the small hall at the arts centre. The centre could hold the room for them. The €415 rent was due by noon a year from today. A sponsor offered the club €400 now or €410 on the morning the rent was due. Iris put a circle round the later one.\n\nJamie kept the club books. He asked whether they’d need to spend the money before then. Iris pointed to the rent date and said that was the only thing it was for. Jamie opened the bank’s quote for the club. The money would stay there for a year at a fixed four per cent, with no fees. It would be back in the club’s account first thing on the day the rent was due. He tapped a few numbers into his phone. Four hundred euros would grow to €416.\n\nIris wrote the rent date at the top of a sheet of paper. Underneath she put €416 if they saved the money and €410 if they waited for the sponsor. She crossed out the second number. “If we wait, we’ll still be five short of the rent.” She took the money now and booked the hall.\n\nA year later the lights were about to go down and Iris made for the arts centre door to meet Vivian. The door swung open before she got there. Vivian was already coming in on her own. “I haven’t missed the start, have I?”",
+    "storyBodyZh": "林杏扶着教室门，以为周姨会叫她过去帮忙。周姨的轮椅停在两级台阶前，手里还捏着放映券。“我在外头看会儿海报吧。”里面已经有人把灯关了。\n\n下回放映，林杏想租文化馆的小厅。厅可以先留，租金四百一十五欧元，明年同一天中午前付。赞助人也给了两个选项，今天给四百，或者在租厅那天上午给四百一十。林杏先在晚付那栏画了个圈。\n\n负责小组账目的周齐问她，这笔钱拿到以后需不需要动。林杏把租金的日期指出来，说只用这一回。周齐打开银行给小组的定存报价。今天存，整一年，年利率百分之四，到期取出没有费用。报价上写着钱会在租厅那天一早转回。周齐在手机上按了几下。四百欧元能长到四百一十六。\n\n林杏把租金的日期写在纸顶，下面并列两笔钱：存到那天有四百一十六，等到那天再领是四百一十。她拿笔划掉后一个数。“等到明年才拿，付租金还差五块。”她回信选了今天到账，把厅订了下来。\n\n一年后，灯快灭了，林杏走到文化馆门口想去接周姨。门比她跑得快，周姨已经自己推开了，边往里走边小声问：“还没演吧？”",
+    "explanation": "The time value of money lets us compare amounts on the same date. In this example the club has a fixed one-year rate with no fees. At 4%, €400 today grows to 400 × 1.04 = €416 by rent day. Waiting for the sponsor gives the club €410 on that same day. The €415 rent is affordable under one set of terms and out of reach under the other.",
+    "explanationZh": "货币时间价值让不同日期的钱可以放在同一天比较。小组在故事里有一个固定、无费用的一年期报价。今天的四百欧元按年利率 4% 存一年，到明年付租金时有 400 × 1.04 = 416 欧元。那天再领赞助只有 410 欧元。租金是 415 欧元，因此两种选项在同一个期限上会带来不同结果。"
   },
   {
     "id": "0412-diversification",
@@ -10106,47 +10096,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Finance banking and insurance",
     "fieldTitleZh": "金融、银行与保险",
     "mode": "mechanism-explainer",
-    "title": "Two Fund Pages with Different Names",
-    "summary": "With an evening committee meeting approaching, Li Wen prints documents from two fund companies. As the top-holdings pages emerge, her highlighter stops at the same name on both.",
+    "title": "Two Vests at the Beach",
+    "summary": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts.",
     "storyParagraphs": [
-      "A youth arts foundation has a €10,000 long-term reserve it plans to leave untouched for at least ten years to expand its future scholarship program. The committee meets that evening, and Li Wen needs printed material for the risk discussion. Her initial shortlist has one product from each of two different fund companies: A is a consumer-and-retail equity fund, B has a different name and manager, and C is a short-duration, high-quality bond fund. With the printer running low on paper, she queues the two equity-fund documents first.",
-      "This is only a first screen. When Li Wen prints the top ten holdings for A and B to prepare a possible 50/50 draft, she notices that most of the company names repeat across both pages, though at different weights. She uses a yellow highlighter to connect the overlapping holdings one by one, leaves “A/B 50/50” written in the margin as a draft, and turns to Fund C’s holdings description.",
-      "She prepares two worksheets for the committee, heading each “Hypothetical scenario” and starting both at €10,000. Portfolio 1 is 50% A and 50% B; Portfolio 2 is 50% A and 50% C. On the first, “weaker retail demand,” she enters simultaneous returns of A −10%, B −8%, and C +2%. With A’s and B’s holdings pages beside the keyboard, she checks both amount columns before pressing Print.",
-      "On the first sheet, A/B is 0.5 × (−10%)+0.5 × (−8%) = −9%, leaving €9,100 on paper; A/C is −4%, leaving €9,600. Li Wen keeps €10,000 in the header and writes the respective reductions—€900 and €400—below the balances. The holdings pages remain spread across the desk, the same company names highlighted twice. She circles the balances and puts the sheet in the folder.",
-      "The second sheet also starts at €10,000, headed “common interest-rate and financing pressure”: it assumes A −6%, B −5%, and C −4%. A/B is −5.5%, leaving €9,450; A/C is −5%, leaving €9,500. She adds reductions of €550 and €500, then checks the sheets side by side. The portfolios differ by €500 in the first scenario and only €50 in the second; both pages begin with the same opening amount.",
-      "At the meeting, Li Wen spreads the three fund documents and two worksheets on the long table. A committee member compares the yellow holdings on A’s and B’s pages, then turns to the sheet showing €9,450 and €9,500. He pulls the folder closer and writes “full holdings” in its list of material still needed, clipping both worksheets behind it. The two fund covers from different companies remain side by side on the table."
+      "Leah got to the beach and found the pedal boat shed shut. The owner stuck his head out to say it was too windy to send the boats out. She pulled off her staff vest. Underneath was another one, with the kayak shop’s name across it. She reached for her phone to ask if she could start her afternoon shift early. The message beat her to it. “Don’t come over. We’ve brought all the boats in.”",
+      "On Saturdays she worked at one stand in the morning and the other in the afternoon. They didn’t get quite the same customers. Last Saturday all the pedal boats had gone out by midmorning, while at the kayak shop she’d had time to sit and eat lunch. Today the waves washed right up the ramp both shops used. The owners locked up separately. A whole day’s pay was gone.",
+      "The indoor pool had asked if she could put away the floats on Saturdays. It meant twenty more minutes on the road, and the beach regulars tipped better. She’d said no. On her way home she called to ask if she could take one pool shift a week. Once both places confirmed the rota, she swapped her morning shift for the pool job and kept her afternoons at the kayak shop.",
+      "The following Saturday was windy again. Leah had just pulled a blue float out of the pool when the kayak shop sent a message: no boats that day. She’d still need a few more shifts for the bike light she’d been saving for. This time she’d lost the afternoon, and she’d still be paid for the morning. She slid the float into its rack and pushed open the changing-room door. Inside she could hear the kids blow-drying their hair."
     ],
-    "overall": "Diversification spreads capital across assets with different sources of risk; its effect depends on their weights and joint movements. Checking underlying holdings reveals risks shared by apparently different products. Common shocks can still cause several assets to fall together.",
+    "overall": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts.",
     "conceptName": "Diversification",
     "explanationParagraphs": [
-      "The two scenario sheets are independent and each starts from €10,000; they are limited stress checks rather than sequential compounding. Scenario 1 gives A/B −9% and A/C −4%; Scenario 2 gives −5.5% and −5%, respectively.",
-      "These hypothetical results do not prove a full reduction in variance or that one portfolio is certainly superior. Overlapping holdings are only a clue to concentration risk, common shocks can still push different assets down together, and C’s +2% in Scenario 1 is not a real-world guarantee."
+      "Diversification depends on how exposures behave together. The two shops attract different customers, but a rough sea can close both because they use the same ramp. An indoor pool and a kayak shop respond differently to that particular disruption, so holding both jobs reduces Leah’s exposure to it. Other scenarios can still affect both sources at once."
     ],
     "module": {
-      "intro": "Check underlying exposures and weights first, then use pre-specified limited scenarios to see how portfolio components may move together.",
-      "diagramTitle": "How Two Independent Scenario Sheets Compare Two 50/50 Portfolios",
+      "intro": "Ask what keeps each source of income going and what can stop them both at once.",
+      "diagramTitle": "What could stop both paychecks?",
       "diagramSteps": [
-        "Build an initial shortlist from different fund companies",
-        "Check the actual holdings overlap between A and B",
-        "Set the two 50/50 portfolios and independent Scenario 1",
-        "Restart from €10,000 for independent Scenario 2",
-        "Carry both overlap evidence and common-risk evidence into the discussion"
+        "Look at each shop’s customers",
+        "Find what the shops share",
+        "See a shared loss",
+        "Replace one source",
+        "Compare under the same disruption"
       ],
       "diagramStepNotes": [
-        "A and B come from different fund managers, but that is only the first screening step.",
-        "Their top ten holdings overlap heavily, showing that different names do not guarantee different exposures.",
-        "Scenario 1: A/B −9% → €9,100; A/C −4% → €9,600.",
-        "Scenario 2 restarts from €10,000: A/B −5.5% → €9,450; A/C −5% → €9,500.",
-        "Both sheets are conditional assumptions, not probabilities or complete proofs of portfolio risk."
+        "Pedal boats and kayaks aren’t always busy at the same time.",
+        "Both use the same ramp and need suitable conditions on the water.",
+        "The waves reach the ramp, both shifts are called off, and Leah loses a full day’s pay.",
+        "She trades the morning beach shift for one at the pool, accepting the longer trip and fewer tips.",
+        "When the wind returns, the kayak shift stops and the morning pool shift still pays."
       ],
       "mapping": [
-        "Yellow-highlighted overlapping holdings → apparently different funds may share similar underlying exposures.",
-        "Each sheet starting at €10,000 → the scenarios are not consecutive years of compounding.",
-        "€9,100/€9,600 and €9,450/€9,500 → visible paper outcomes under the stated hypothetical conditions.",
-        "All three funds negative in Scenario 2 → different assets can still be affected by a common factor."
+        "Two different staff vests and one ramp → Separate sources can depend on the same condition.",
+        "Pool and kayak shifts → They respond differently to this one type of disruption."
       ],
-      "boundary": "The two scenarios are limited stress checks, not a probability model, variance estimate, forecast, or specific investment recommendation. Real portfolio risk also depends on weights, volatility, correlation, changing holdings, and other common shocks. These tables cannot prove that one portfolio is definitively better, nor can diversification guarantee returns or prevent losses.",
-      "reflection": "When two products from different fund companies hold many of the same assets, how would you distinguish “more fund names” from “more genuinely distinct sources of risk,” and how would you avoid treating two hypothetical scenarios as forecasts?"
+      "boundary": "One weekend helps identify one shared risk. The pool can close too. In an investment portfolio, the weights of each holding, how returns move together, and shocks that reach the entire market all matter. A count of fund names or one day’s prices tells you little about overall risk.",
+      "reflection": "A group keeps backup files on two computers locked in the same office. A lock repair makes both copies unavailable. What new backup would address that problem, and what risk might both copies still share?"
     },
     "references": [
       {
@@ -10168,47 +10153,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports investor-education boundaries on diversification across and within asset classes, overlapping holdings, and the fact that diversification cannot guarantee elimination of risk; it is not a specific investment recommendation."
       }
     ],
-    "titleZh": "两张名字不同的基金页",
-    "summaryZh": "傍晚委员会要开会，李雯正在打印两家基金公司的资料。前十大持仓那两页刚出来，荧光笔先停在了同一个名字上。",
+    "titleZh": "海边的两件背心",
+    "summaryZh": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。",
     "storyParagraphsZh": [
-      "青年艺术基金会有一笔10,000欧元长期储备，计划至少十年不动，用于未来扩大奖学金项目。傍晚要开委员会，李雯得先打印风险讨论材料。她从两家不同基金公司各挑一只作初步备选：A是消费零售股票基金，B名称和管理公司都不同；另有C，是短久期高质量债券基金。打印机里的纸快用完，她先把两份股票基金资料排进队列。",
-      "这只是第一轮筛选。李雯把A和B的前十大持仓打印出来准备做50/50草案时，发现两页上大部分公司名字反复出现，只是权重不同。她用黄色荧光笔把重叠持仓一项项连起来，把原先“A/B各50%”的草案留在页边，转去再看C的持仓说明。",
-      "她给委员准备两张试算表，每张都在页首写“假设情境”，起始金额都是10,000欧元。方案一是A、B各50%；方案二是A、C各50%。第一张写“零售需求走弱”，填入A－10%、B－8%、C＋2%三个同时回报。她把A和B的持仓页铺在键盘旁，将两栏金额逐个核对，最后才按下打印。",
-      "第一张表里，A/B是0.5×(－10%)＋0.5×(－8%)＝－9%，纸上余额9,100欧元；A/C是－4%，余额9,600。李雯把原来的10,000留在表头，在两栏余额下面分别写少了900与400欧元。A和B的持仓页还铺在桌上，同样的公司名字被两次涂黄。她圈好余额，将这一页放进资料夹。",
-      "第二张表仍从10,000欧元起算，标题是“共同利率与融资压力”：假设A－6%、B－5%、C－4%。A/B为－5.5%，余额9,450；A/C为－5%，余额9,500。她在下面补写减少550与500欧元，再把两张表并排核对。第一张两个方案相差500欧元，第二张只差50；两张页首都写着同一个起始金额。",
-      "开会时，李雯把三份基金资料和两张试算表摊在长桌上。一位委员先对照A、B两页的黄色持仓，再翻到9,450和9,500那张表。他拉过资料夹，在待补材料一栏写下“完整持仓”，将两张试算表一起夹在后面。桌面上，两份不同公司的基金封面还并排放着。"
+      "韩青赶到海边，脚踏船棚子关着。老板从里头探出头，说风太大，今天不开船。韩青脱了工作背心。里面还有一件，印着另一头那家皮划艇店的名字。她拿起手机，想问下午那班能不能早点去。屏幕先亮了。“别过来了，今天的船全拖回来了。”",
+      "她星期六上午在这家，下午在那家。来划船的人不大一样。上周脚踏船一早就租完了，皮划艇那班却闲得能坐着吃完午饭。今天浪一直推到两家共用的下水坡上。两店各自上了锁，她少了整天的工钱。本来这天赚的还要留一部分买车灯。",
+      "上周室内游泳馆问她要不要星期六来收泳板。那里来回多走二十分钟，海边熟客给的小费也多，她原本回绝了。这天回家时她又给泳馆打电话，商量能否每周去一班。两边都确认了下周排班，她把上午那班换到泳馆，下午还去带皮划艇。",
+      "下个星期六又刮风。韩青刚从泳池里捞起一块蓝色泳板，皮划艇老板发来停航的消息。车灯还得再攒几班。这回没了下午，上午这半天还算数。她把泳板插进架子，推开更衣室的门，里头是孩子们吹头发的声音。"
     ],
-    "overallZh": "分散化把资金分配到风险来源不同的资产上，组合效果取决于权重与共同波动。核对底层持仓能发现表面不同的产品共享哪些风险；共同冲击仍可能让多种资产一起下跌。",
+    "overallZh": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。",
     "conceptNameZh": "分散化",
     "explanationParagraphsZh": [
-      "两张情境表彼此独立，都从10,000欧元起算，只做有限压力核对。情境一A/B为－9%、A/C为－4%；情境二分别为－5.5%和－5%。",
-      "这些假设结果不能证明完整方差下降或哪一方案确定优胜。重叠持仓只是集中风险线索；共同冲击仍可能让不同资产同时下跌，且情境中的＋2%不是现实保证。"
+      "分散化要看不同来源在同一种变化下会不会一起受影响。两家店的客人不完全一样，却都要用同一个下水坡。一场风就能让两份收入同时停掉。泳馆和皮划艇店受海况影响不同，放在一起能减轻这一种风险。比较多种情形，才知道还有哪些风险会同时发生。"
     ],
     "moduleZh": {
-      "intro": "先检查底层暴露和权重，再用事先设定的有限情境观察组合如何共同变化。",
-      "diagramTitle": "两张独立情境表怎样比较两组50/50方案",
+      "intro": "把注意力放在每份收入凭什么继续，以及它们在哪些条件下会一起消失。",
+      "diagramTitle": "两份收入有几个停工原因",
       "diagramSteps": [
-        "从不同基金公司建立初步备选",
-        "核对A与B的实际持仓重叠",
-        "设定两组50/50方案和独立情境一",
-        "从10,000重新计算独立情境二",
-        "把重叠线索与共同风险一起带入讨论"
+        "先看各自的客流",
+        "找到共同依赖",
+        "看一次同时减少",
+        "换掉一部分来源",
+        "到相同变化再比较"
       ],
       "diagramStepNotes": [
-        "A、B来自不同管理公司，但这只完成第一轮筛选。",
-        "前十大持仓大量重叠，说明名称不同不等于暴露不同。",
-        "情境一：A/B－9%→9,100；A/C－4%→9,600。",
-        "情境二重新从10,000起算：A/B－5.5%→9,450；A/C－5%→9,500。",
-        "两张表都只是条件假设，不构成概率或完整风险证明。"
+        "脚踏船和皮划艇不总在同一天忙，普通客流变化不一定同步。",
+        "两家都用同一个下水坡，两位老板也都得等海况合适。",
+        "风浪淹到下水坡，两班同时取消，少了整天的工钱。",
+        "上午改在泳馆工作，下午继续去皮划艇店，接受更远的路和少一些小费。",
+        "又起风时，下午的海上班取消，上午的泳馆工资仍然拿得到。"
       ],
       "mapping": [
-        "黄色重叠持仓 → 表面不同基金可能共享相似底层暴露。",
-        "每张表都从10,000开始 → 两情境不是连续年度复利。",
-        "9,100/9,600与9,450/9,500 → 假设条件下可见的纸上结果。",
-        "第二情境三项都为负 → 不同资产仍可能受共同因素影响。"
+        "两件不同的背心、同一个下水坡 → 名义上分开的来源仍可能暴露在同一风险下。",
+        "泳馆和皮划艇店 → 对这个冲击的反应有差别。"
       ],
-      "boundary": "两个情境只是有限压力核对，不是概率模型、方差估计、未来预测或具体投资建议。真实组合风险还取决于权重、波动、相关性、持仓变化和其他共同冲击；这些表不能证明某方案确定更优，也不能保证收益或避免损失。",
-      "reflection": "当两只不同基金公司的产品持仓高度重叠时，你会怎样区分“名称变多”与“底层风险来源真的变多”，又会如何避免把两个假设情境当成预测？"
+      "boundary": "这个周末只帮助识别一种共同风险。泳馆也可能停业。股票组合还要看各自权重、收益的联动和可能共同受影响的市场变化。单看名字多少或一次涨跌不足以判断总体风险。",
+      "reflection": "小组把备用文件放在两台电脑上。两台电脑都锁在同一间办公室，门锁维修的时候都拿不到。再加什么备份能针对这个问题？它还可能有哪种共同风险？"
     },
     "referencesZh": [
       {
@@ -10241,10 +10221,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/social-business-mixed-10-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "A youth arts foundation has a €10,000 long-term reserve it plans to leave untouched for at least ten years to expand its future scholarship program. The committee meets that evening, and Li Wen needs printed material for the risk discussion. Her initial shortlist has one product from each of two different fund companies: A is a consumer-and-retail equity fund, B has a different name and manager, and C is a short-duration, high-quality bond fund. With the printer running low on paper, she queues the two equity-fund documents first.\n\nThis is only a first screen. When Li Wen prints the top ten holdings for A and B to prepare a possible 50/50 draft, she notices that most of the company names repeat across both pages, though at different weights. She uses a yellow highlighter to connect the overlapping holdings one by one, leaves “A/B 50/50” written in the margin as a draft, and turns to Fund C’s holdings description.\n\nShe prepares two worksheets for the committee, heading each “Hypothetical scenario” and starting both at €10,000. Portfolio 1 is 50% A and 50% B; Portfolio 2 is 50% A and 50% C. On the first, “weaker retail demand,” she enters simultaneous returns of A −10%, B −8%, and C +2%. With A’s and B’s holdings pages beside the keyboard, she checks both amount columns before pressing Print.\n\nOn the first sheet, A/B is 0.5 × (−10%)+0.5 × (−8%) = −9%, leaving €9,100 on paper; A/C is −4%, leaving €9,600. Li Wen keeps €10,000 in the header and writes the respective reductions—€900 and €400—below the balances. The holdings pages remain spread across the desk, the same company names highlighted twice. She circles the balances and puts the sheet in the folder.\n\nThe second sheet also starts at €10,000, headed “common interest-rate and financing pressure”: it assumes A −6%, B −5%, and C −4%. A/B is −5.5%, leaving €9,450; A/C is −5%, leaving €9,500. She adds reductions of €550 and €500, then checks the sheets side by side. The portfolios differ by €500 in the first scenario and only €50 in the second; both pages begin with the same opening amount.\n\nAt the meeting, Li Wen spreads the three fund documents and two worksheets on the long table. A committee member compares the yellow holdings on A’s and B’s pages, then turns to the sheet showing €9,450 and €9,500. He pulls the folder closer and writes “full holdings” in its list of material still needed, clipping both worksheets behind it. The two fund covers from different companies remain side by side on the table.",
-    "storyBodyZh": "青年艺术基金会有一笔10,000欧元长期储备，计划至少十年不动，用于未来扩大奖学金项目。傍晚要开委员会，李雯得先打印风险讨论材料。她从两家不同基金公司各挑一只作初步备选：A是消费零售股票基金，B名称和管理公司都不同；另有C，是短久期高质量债券基金。打印机里的纸快用完，她先把两份股票基金资料排进队列。\n\n这只是第一轮筛选。李雯把A和B的前十大持仓打印出来准备做50/50草案时，发现两页上大部分公司名字反复出现，只是权重不同。她用黄色荧光笔把重叠持仓一项项连起来，把原先“A/B各50%”的草案留在页边，转去再看C的持仓说明。\n\n她给委员准备两张试算表，每张都在页首写“假设情境”，起始金额都是10,000欧元。方案一是A、B各50%；方案二是A、C各50%。第一张写“零售需求走弱”，填入A－10%、B－8%、C＋2%三个同时回报。她把A和B的持仓页铺在键盘旁，将两栏金额逐个核对，最后才按下打印。\n\n第一张表里，A/B是0.5×(－10%)＋0.5×(－8%)＝－9%，纸上余额9,100欧元；A/C是－4%，余额9,600。李雯把原来的10,000留在表头，在两栏余额下面分别写少了900与400欧元。A和B的持仓页还铺在桌上，同样的公司名字被两次涂黄。她圈好余额，将这一页放进资料夹。\n\n第二张表仍从10,000欧元起算，标题是“共同利率与融资压力”：假设A－6%、B－5%、C－4%。A/B为－5.5%，余额9,450；A/C为－5%，余额9,500。她在下面补写减少550与500欧元，再把两张表并排核对。第一张两个方案相差500欧元，第二张只差50；两张页首都写着同一个起始金额。\n\n开会时，李雯把三份基金资料和两张试算表摊在长桌上。一位委员先对照A、B两页的黄色持仓，再翻到9,450和9,500那张表。他拉过资料夹，在待补材料一栏写下“完整持仓”，将两张试算表一起夹在后面。桌面上，两份不同公司的基金封面还并排放着。",
-    "explanation": "The two scenario sheets are independent and each starts from €10,000; they are limited stress checks rather than sequential compounding. Scenario 1 gives A/B −9% and A/C −4%; Scenario 2 gives −5.5% and −5%, respectively.\n\nThese hypothetical results do not prove a full reduction in variance or that one portfolio is certainly superior. Overlapping holdings are only a clue to concentration risk, common shocks can still push different assets down together, and C’s +2% in Scenario 1 is not a real-world guarantee.",
-    "explanationZh": "两张情境表彼此独立，都从10,000欧元起算，只做有限压力核对。情境一A/B为－9%、A/C为－4%；情境二分别为－5.5%和－5%。\n\n这些假设结果不能证明完整方差下降或哪一方案确定优胜。重叠持仓只是集中风险线索；共同冲击仍可能让不同资产同时下跌，且情境中的＋2%不是现实保证。"
+    "storyBody": "Leah got to the beach and found the pedal boat shed shut. The owner stuck his head out to say it was too windy to send the boats out. She pulled off her staff vest. Underneath was another one, with the kayak shop’s name across it. She reached for her phone to ask if she could start her afternoon shift early. The message beat her to it. “Don’t come over. We’ve brought all the boats in.”\n\nOn Saturdays she worked at one stand in the morning and the other in the afternoon. They didn’t get quite the same customers. Last Saturday all the pedal boats had gone out by midmorning, while at the kayak shop she’d had time to sit and eat lunch. Today the waves washed right up the ramp both shops used. The owners locked up separately. A whole day’s pay was gone.\n\nThe indoor pool had asked if she could put away the floats on Saturdays. It meant twenty more minutes on the road, and the beach regulars tipped better. She’d said no. On her way home she called to ask if she could take one pool shift a week. Once both places confirmed the rota, she swapped her morning shift for the pool job and kept her afternoons at the kayak shop.\n\nThe following Saturday was windy again. Leah had just pulled a blue float out of the pool when the kayak shop sent a message: no boats that day. She’d still need a few more shifts for the bike light she’d been saving for. This time she’d lost the afternoon, and she’d still be paid for the morning. She slid the float into its rack and pushed open the changing-room door. Inside she could hear the kids blow-drying their hair.",
+    "storyBodyZh": "韩青赶到海边，脚踏船棚子关着。老板从里头探出头，说风太大，今天不开船。韩青脱了工作背心。里面还有一件，印着另一头那家皮划艇店的名字。她拿起手机，想问下午那班能不能早点去。屏幕先亮了。“别过来了，今天的船全拖回来了。”\n\n她星期六上午在这家，下午在那家。来划船的人不大一样。上周脚踏船一早就租完了，皮划艇那班却闲得能坐着吃完午饭。今天浪一直推到两家共用的下水坡上。两店各自上了锁，她少了整天的工钱。本来这天赚的还要留一部分买车灯。\n\n上周室内游泳馆问她要不要星期六来收泳板。那里来回多走二十分钟，海边熟客给的小费也多，她原本回绝了。这天回家时她又给泳馆打电话，商量能否每周去一班。两边都确认了下周排班，她把上午那班换到泳馆，下午还去带皮划艇。\n\n下个星期六又刮风。韩青刚从泳池里捞起一块蓝色泳板，皮划艇老板发来停航的消息。车灯还得再攒几班。这回没了下午，上午这半天还算数。她把泳板插进架子，推开更衣室的门，里头是孩子们吹头发的声音。",
+    "explanation": "Diversification depends on how exposures behave together. The two shops attract different customers, but a rough sea can close both because they use the same ramp. An indoor pool and a kayak shop respond differently to that particular disruption, so holding both jobs reduces Leah’s exposure to it. Other scenarios can still affect both sources at once.",
+    "explanationZh": "分散化要看不同来源在同一种变化下会不会一起受影响。两家店的客人不完全一样，却都要用同一个下水坡。一场风就能让两份收入同时停掉。泳馆和皮划艇店受海况影响不同，放在一起能减轻这一种风险。比较多种情形，才知道还有哪些风险会同时发生。"
   },
   {
     "id": "0412-moral-hazard",
@@ -10254,47 +10234,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Finance banking and insurance",
     "fieldTitleZh": "金融、银行与保险",
     "mode": "concept-fable",
-    "title": "The Padded Case Is Still on the Second Shelf",
-    "summary": "As the café stacks its chairs, Zhou Yao needs to return the recorder. A padded case is in the cabinet next door, an empty tote is at hand, and he still has more than ten minutes.",
+    "title": "The Case Stayed Behind",
+    "summary": "The first girl in line asks for chocolate as the borrowed waffle iron’s handle twists in Ruby’s hand. Its hard case is still back in the kitchen.",
     "storyParagraphs": [
-      "As the café starts stacking chairs, Zhou Yao finishes his last interview. Two microphones and a coil of cable still cover the table, and he needs to bring the studio’s main recorder back. He has more than ten minutes before the agreed return time. The padded case is on the second shelf in the temporary workroom next door. Its zipper has been stiff for months; putting the machine inside, fastening it, and packing the cable takes four extra minutes. He used to spend those minutes getting it into the case.",
-      "The old checkout rule was simple: if a bump during transport caused damage that needed repair, the user paid the relevant repair cost. In October, the studio changed to an internal 80/20 arrangement: for accidental damage during normal work, the studio would cover 80% of the repair and the user 20%. The route, interview length, padded case, and stiff zipper did not change. The first time Zhou Yao signed the new form, he still packed the recorder in the case as before.",
-      "Two weeks later, another Wednesday interview ends early. Zhou Yao brings the recorder back to the workroom. The padded case is still on the second shelf, and he has enough time. Looking at the empty main compartment of his canvas tote, he thinks that if the recorder is knocked during transport, he now pays only part of the repair cost. He puts the recorder directly into the tote and the two microphones into separate outer pockets. The equipment returns undamaged, and the handover still consists only of checking the item numbers, visible condition, and return time.",
-      "The next week, after coiling the cable, he opens the tote, slides in the recorder, and separates the microphones into its outer pockets. His route and kit stay the same, but the padded case remains in the cabinet for several trips. At return, he sets the equipment on the counter and hangs the emptied bag by the door. The colleague checks the machines’ exterior and crosses off their numbers. Zhou Yao signs, and the log passes on. It does not ask whether padding protected them along the journey.",
-      "A month later, on Wednesday, the tote hits the corner of the handover counter. The recorder still works, but its battery latch is bent and the cover will not lock securely. Replacement of the latch and a small housing part costs €60; Zhou Yao pays €12. For a separate interview the next day, with the main recorder still being repaired, he takes backup recorder B. At the location, unfamiliar shortcuts mean resetting the input gain. The interviewee has arrived, so he offers them a seat and makes another test recording.",
-      "Before the next Wednesday trip, Zhou Yao puts the main recorder into the padded case and needs two tries to pull the old zipper fully closed. He folds the canvas tote and places it on the lower shelf of the cabinet. The checkout log still records only the equipment number, name, and time."
+      "“Chocolate, please?” the girl at the front asked. Ruby had just lifted the borrowed waffle iron onto the table when the handle twisted in her hand. She caught the iron by its base and put the plug back down on the table. “Have a look at the next stall first. I’ve got to get this one replaced.”",
+      "The hard case had been under the table when she left the community kitchen. When borrowers had to pay the whole cost of repairs, she’d always put the iron in it. The rule changed last month. The kitchen paid eighty per cent of any accidental damage and the borrower paid twenty. Ruby had used the case the first time anyway. Today she had time to spare. The case was heavy enough that she’d normally take it down first and come back up for the batter. If she did bump the iron, she thought, she’d pay only a fifth. She put it in her shopping bag, picked up the jug of batter with her other hand, and made it down in one trip.",
+      "The kitchen manager wrote down the number of the iron and when she’d bring it back. He didn’t ask how she was carrying it. On the turn of the staircase the bag swung out. She heard the iron’s handle knock against the railing. When she got to the stall, she still thought she could open as usual.",
+      "The manager cycled over with a spare. When the spare arrived, Ruby had been waiting twenty minutes. The girl from the front of the queue had gone to catch her bus, someone at the next stall told her. Ruby set out one fewer paper plate when she started ladling batter. The handle was fixed the next day for €50. The kitchen paid €40 and Ruby paid €10.",
+      "A few weeks later Ruby borrowed the iron again. The manager wrote down the number as usual. She fitted the iron into its hard case and carried it downstairs. When she came back for the batter, the manager was still sitting at the table doing his crossword."
     ],
-    "overall": "Moral hazard concerns how sharing the consequences of a loss may change preventive behavior that is difficult for the other party to observe. Here, under comparable route and time conditions, the same person uses an existing protective measure less often after the cost-sharing arrangement changes.",
+    "overall": "The first girl in line asks for chocolate as the borrowed waffle iron’s handle twists in Ruby’s hand. Its hard case is still back in the kitchen.",
     "conceptName": "Moral hazard",
     "explanationParagraphs": [
-      "Before the new arrangement, the user bore the repair cost for transport damage. After the 80/20 split, Zhou Yao still has the same four minutes, padded case, and route, yet he starts using the tote more often. The change occurs in transport protection that the handover staff cannot observe.",
-      "He still pays €12 of the €60 repair and spends extra time adapting to backup recorder B. One damaged latch cannot show that the accident probability has increased, and the new coverage is not the only possible influence on behavior."
+      "When a loss is shared, someone may take fewer precautions if they bear less of the cost and the other party cannot easily see what they do. Ruby once paid the full repair bill. After her share dropped to 20%, she left the hard case behind to save a trip. This is an example of moral hazard. It still cost her €10 and twenty minutes."
     ],
     "module": {
-      "intro": "Compare the same person before and after the protection arrangement under comparable conditions, focusing on whether hard-to-observe preventive behavior changes.",
-      "diagramTitle": "Choosing the Padded Case on the Same Wednesday Route",
+      "intro": "Follow the same borrower and the same iron as a change in who pays changes how Ruby carries it.",
+      "diagramTitle": "Why did the case stay upstairs?",
       "diagramSteps": [
-        "Establish the pre-coverage cost responsibility and protective habit",
-        "Change loss sharing while keeping the route, time, and protective equipment comparable",
-        "Observe a change in the person’s transport-protection choice",
-        "Record costs and time that the person still bears after damage",
-        "Keep a single damage event separate from long-run risk probability"
+        "Look at the old practice",
+        "Read the new split",
+        "See what the handover misses",
+        "Follow the choice and the result",
+        "See who bears each cost"
       ],
       "diagramStepNotes": [
-        "Under the old rule, the user paid for transport-related repairs, and Zhou Yao spent about four extra minutes using the padded case each time.",
-        "After the 80/20 split, the padded case, stiff zipper, interview route, and available time remain comparable.",
-        "He uses the canvas tote more often on similar Wednesday field trips, and the checkout log does not reveal that choice.",
-        "He pays €12 of the €60 repair; a separate next-day interview uses backup B and requires new setup and a test recording.",
-        "This damage event shows one consequence but is insufficient to infer a change in accident frequency."
+        "Ruby bore the entire repair cost and made an extra trip for the case.",
+        "Borrowers pay 20% and the kitchen pays 80% of qualifying repair costs.",
+        "The manager records the number and return time and does not see how the iron is carried.",
+        "Ruby takes a shopping bag to save a trip. The handle knocks against the rail and the stall loses twenty minutes.",
+        "The repair costs €50. Ruby pays €10 and the kitchen €40. Ruby also bears the delay and loses someone from the queue."
       ],
       "mapping": [
-        "Second-shelf padded case → an available preventive measure.",
-        "80/20 checkout arrangement → a change in how loss consequences are shared.",
-        "Checkout log → visible pickup and return, but not transport protection.",
-        "€12 out-of-pocket cost + backup-recorder setup → practical costs that remain with the user."
+        "Heavy hard case → A precaution that takes a little more effort.",
+        "The 80/20 split → The borrower faces only part of the repair cost and may act differently."
       ],
-      "boundary": "Moral hazard does not require malice or deliberate damage, and it differs from adverse selection based on hidden type before an agreement. Behavior after protection may still be influenced by other factors; one damage event alone cannot establish that accident probability or overall risk has increased.",
-      "reflection": "If the route, time, and protective equipment remain broadly unchanged, but the person reduces an unobservable precaution after loss sharing changes, what repeated behavioral evidence would you still want before concluding that the change persists?"
+      "boundary": "Moral hazard describes a possible change in behaviour when risk is shared. One damaged handle cannot establish a rise in accident rates, and some borrowers will keep the same precautions. Sharing costs can also make equipment easier to borrow.",
+      "reflection": "A club starts paying most of the cleaning bill for its loan tents but cannot see how borrowers dry them. Which precautions might change, and what evidence would help you assess whether the change in the rules contributed?"
     },
     "references": [
       {
@@ -10310,47 +10286,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the teaching distinction between behavior change after protection, loss sharing, preventive measures, moral hazard, and adverse selection; the story terms are original assumptions."
       }
     ],
-    "titleZh": "软包还在第二层",
-    "summaryZh": "咖啡馆开始收椅子，周遥要把录音机带回工作室。隔壁柜子里有软包，手边也有一只空托特，离归还时间还有十多分钟。",
+    "titleZh": "箱子没跟来",
+    "summaryZh": "排第一的女孩点了巧克力口味，宋圆一抬华夫饼炉，把手却歪了。出门前那只硬箱还留在楼上。",
     "storyParagraphsZh": [
-      "咖啡馆开始收椅子时，周遥的最后一段访谈刚录完。两支麦克风和一卷线还摊在桌上，他得把工作室的主录音机运回去。离约好的归还时间还有十多分钟，隔壁临时工作间的柜子里，软包放在第二层。那条拉链涩了好几个月，套好机器、扣紧、收线总要多花四分钟。以前他宁愿多摆弄一会儿，也会把机器装进去。",
-      "旧领用规则写得很简单：若搬运中的磕碰需要维修，使用人承担相应维修费。十月起，工作室改成内部80/20分担，正常工作中的意外损坏由工作室承担80%、使用人承担20%。路线、采访时长、软包和拉链都没换，周遥第一次签新单时仍照旧装进软包。",
-      "两周后，同样的周三采访提早结束。周遥把录音机带回工作间，软包就在第二层，时间也够。他看着帆布托特里空出的主袋，想到即使搬运中磕坏，自己现在只承担一部分费用，便把录音机直接放进托特，两支麦克风分开放进外袋。回到工作室时设备完好，交接仍只核编号、外观和归还时间。",
-      "下一周收完线，他把托特的主袋撑开，录音机放进去，麦克风照旧分在外袋。回工作室的路和带的器材没变，软包却接连几次留在柜里。归还时他把设备摆上台，空袋挂到门边。交接人只翻看机器外观，按编号勾掉一行。周遥签名，领用本便递给下一位同事；袋子里一路有没有垫护，没有地方要他填。",
-      "一个月后的周三，托特在搬上交接台时碰了一下台角。录音机还能录音，电池仓卡扣却变形了，盖子锁不稳。工作室换卡扣和外壳小件需60欧元，周遥付12欧元。第二天另有一场采访，主机还在维修，他领走备用机B。到现场才发现快捷键不同，得重新设输入增益。采访者已经来了，他请对方先坐，自己又试录一遍。",
-      "下一次周三出门前，周遥把主录音机放进软包，试了两次才把那条老拉链拉到底。帆布托特折好塞进柜子下层。领用本上仍只写设备编号、姓名和时间。"
+      "“巧克力的，行吗？”排第一的女孩问。宋圆刚把借来的华夫饼炉搬上桌，把手在她手里歪了一下。她托住炉底，把插头放回桌面。“你们先到隔壁摊位看看。我这个得先换掉。”",
+      "她从社区厨房出门时，硬箱就在桌下。以前借用人付全额维修钱，她每趟都把炉子放进去。上个月改了，摔坏后厨房出八成，借用人出两成。宋圆头一回照样套了箱。今天她照样有空。硬箱太沉，照老办法得先把箱子提到楼下，再上来拿面糊。她想，即便真碰坏了，自己也只出五分之一。她把炉子放进购物袋，另一只手拎上面糊，一趟走了。",
+      "管理员只记炉子的号码和约定还回来的时间，不问她怎么搬。在楼梯拐角，购物袋往外一晃，她听见炉子的把手碰了一下铁扶手。到了摊位，她还以为能照常开张。",
+      "管理员骑车从厨房送来备用炉。炉子送来时，宋圆已经等了二十分钟。排第一的女孩走了，隔壁的人说她赶公交去了。宋圆给剩下的人舀面糊时，少摆了一个纸盘。第二天把手修好，一共五十欧元。厨房付四十，她付十。",
+      "过了几周，宋圆又去借炉子。管理员把号码照旧抄到表上。她把炉子装进硬箱，先拎到楼下。再上来拿面糊时，管理员还坐在桌前做他的填字游戏。"
     ],
-    "overallZh": "道德风险关注保障建立后，损失后果的分担怎样可能改变外部难以观察的防范行为。这里同一人在可比路线和时间条件下，保障变化后减少了原本持续使用的软包防护。",
+    "overallZh": "排第一的女孩点了巧克力口味，宋圆一抬华夫饼炉，把手却歪了。出门前那只硬箱还留在楼上。",
     "conceptNameZh": "道德风险",
     "explanationParagraphsZh": [
-      "保障前，搬运磕碰维修由使用人承担；80/20分担后，周遥仍有四分钟、软包和相同路线，却开始更常使用托特。变化发生在交接人难以观察的运输防护。",
-      "60欧元维修中他仍承担12欧元，并付出适应备用机的时间。一次损伤不能证明事故概率已上升，保障也不是行为变化的唯一可能原因。"
+      "风险分担改变后，如果采取防护的人少承担一部分损失，而承担损失的另一方难以观察防护动作，选择可能随之变化。宋圆以前付全额维修费。改为只付两成后，她为了少跑一趟，把硬箱留在楼上。这是道德风险的一个例子。她依然付了十欧元，还失去了二十分钟。"
     ],
     "moduleZh": {
-      "intro": "比较保障前后同一人在可比条件下，是否主动改变了外部难以观察的防范动作。",
-      "diagramTitle": "同一条周三路线上的软包选择",
+      "intro": "同一个人、同一件炉子，看看损坏费用改由谁付以后，搬运的方法怎样变了。",
+      "diagramTitle": "硬箱为什么留在楼上",
       "diagramSteps": [
-        "确认保障前的费用承担与防护习惯",
-        "改变损失分担但保持路线、时间和软包条件",
-        "观察本人在同类运输中改变防护选择",
-        "记录损伤后仍由本人承担的费用与时间",
-        "把单次损伤与长期风险概率分开"
+        "看原来的做法",
+        "看费用怎样分",
+        "看交接时遗漏的动作",
+        "看具体选择与结果",
+        "算损失落在哪里"
       ],
       "diagramStepNotes": [
-        "原规则下搬运磕碰维修由使用人承担，周遥每次多花约四分钟套软包。",
-        "改为80/20后，软包、涩拉链、采访路线和可用时间都保持可比。",
-        "他在同类周三外场中更常直接使用帆布托特，领用本看不到运输防护。",
-        "维修60欧元中本人承担12欧元；次日另一场采访使用备用机B，还需重新设置和试录。",
-        "这次损伤只展示一次后果，不足以推出事故频率变化。"
+        "借用人承担全部维修费，宋圆愿意为硬箱多走一趟。",
+        "新规让借用人支付两成，厨房支付八成。",
+        "负责人核对炉号和归还时间，无从看到炉子在楼梯上怎么搬。",
+        "为了一趟走完，她改用购物袋，把手碰了扶手，摊位晚开了二十分钟。",
+        "五十欧元的维修费分成十与四十。她自己也承担耽误和食客离开的代价。"
       ],
       "mapping": [
-        "第二层软包 → 一直可用的防范措施。",
-        "80/20领用安排 → 损失后果的分担变化。",
-        "领用本 → 可见领还，不可见途中防护。",
-        "12欧元自担＋备用机设置 → 保障未覆盖的实际代价。"
+        "沉的硬箱 → 防护可以减少风险，也需要时间和体力。",
+        "八二分担 → 搬运者只承担一部分维修花费，做法可能随之改变。"
       ],
-      "boundary": "道德风险不要求恶意或故意制造损失，也不同于签约前隐藏类型的逆向选择。保障后的行为变化仍可能受其他因素影响；单次损伤不能单独证明事故概率或总体风险已经提高。",
-      "reflection": "如果路线、时间和防护工具基本不变，但损失分担改变后本人减少了外部看不到的防护，你还会想收集哪些重复行为信息来判断这种变化是否持续？"
+      "boundary": "道德风险讲的是责任分担与行为变化。一个把手损坏不足以证明事故率上升，保障也未必让每个人减少防护。分担也可能让更多人愿意借用。评估规则时还可以观察借用机会和服务损失。",
+      "reflection": "社团借出帐篷时开始代付大部分清洗费，但看不到借用人怎样晾干帐篷。哪些防护习惯可能改变？还需要比较什么，才知道新规则是否是原因？"
     },
     "referencesZh": [
       {
@@ -10381,10 +10353,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "As the café starts stacking chairs, Zhou Yao finishes his last interview. Two microphones and a coil of cable still cover the table, and he needs to bring the studio’s main recorder back. He has more than ten minutes before the agreed return time. The padded case is on the second shelf in the temporary workroom next door. Its zipper has been stiff for months; putting the machine inside, fastening it, and packing the cable takes four extra minutes. He used to spend those minutes getting it into the case.\n\nThe old checkout rule was simple: if a bump during transport caused damage that needed repair, the user paid the relevant repair cost. In October, the studio changed to an internal 80/20 arrangement: for accidental damage during normal work, the studio would cover 80% of the repair and the user 20%. The route, interview length, padded case, and stiff zipper did not change. The first time Zhou Yao signed the new form, he still packed the recorder in the case as before.\n\nTwo weeks later, another Wednesday interview ends early. Zhou Yao brings the recorder back to the workroom. The padded case is still on the second shelf, and he has enough time. Looking at the empty main compartment of his canvas tote, he thinks that if the recorder is knocked during transport, he now pays only part of the repair cost. He puts the recorder directly into the tote and the two microphones into separate outer pockets. The equipment returns undamaged, and the handover still consists only of checking the item numbers, visible condition, and return time.\n\nThe next week, after coiling the cable, he opens the tote, slides in the recorder, and separates the microphones into its outer pockets. His route and kit stay the same, but the padded case remains in the cabinet for several trips. At return, he sets the equipment on the counter and hangs the emptied bag by the door. The colleague checks the machines’ exterior and crosses off their numbers. Zhou Yao signs, and the log passes on. It does not ask whether padding protected them along the journey.\n\nA month later, on Wednesday, the tote hits the corner of the handover counter. The recorder still works, but its battery latch is bent and the cover will not lock securely. Replacement of the latch and a small housing part costs €60; Zhou Yao pays €12. For a separate interview the next day, with the main recorder still being repaired, he takes backup recorder B. At the location, unfamiliar shortcuts mean resetting the input gain. The interviewee has arrived, so he offers them a seat and makes another test recording.\n\nBefore the next Wednesday trip, Zhou Yao puts the main recorder into the padded case and needs two tries to pull the old zipper fully closed. He folds the canvas tote and places it on the lower shelf of the cabinet. The checkout log still records only the equipment number, name, and time.",
-    "storyBodyZh": "咖啡馆开始收椅子时，周遥的最后一段访谈刚录完。两支麦克风和一卷线还摊在桌上，他得把工作室的主录音机运回去。离约好的归还时间还有十多分钟，隔壁临时工作间的柜子里，软包放在第二层。那条拉链涩了好几个月，套好机器、扣紧、收线总要多花四分钟。以前他宁愿多摆弄一会儿，也会把机器装进去。\n\n旧领用规则写得很简单：若搬运中的磕碰需要维修，使用人承担相应维修费。十月起，工作室改成内部80/20分担，正常工作中的意外损坏由工作室承担80%、使用人承担20%。路线、采访时长、软包和拉链都没换，周遥第一次签新单时仍照旧装进软包。\n\n两周后，同样的周三采访提早结束。周遥把录音机带回工作间，软包就在第二层，时间也够。他看着帆布托特里空出的主袋，想到即使搬运中磕坏，自己现在只承担一部分费用，便把录音机直接放进托特，两支麦克风分开放进外袋。回到工作室时设备完好，交接仍只核编号、外观和归还时间。\n\n下一周收完线，他把托特的主袋撑开，录音机放进去，麦克风照旧分在外袋。回工作室的路和带的器材没变，软包却接连几次留在柜里。归还时他把设备摆上台，空袋挂到门边。交接人只翻看机器外观，按编号勾掉一行。周遥签名，领用本便递给下一位同事；袋子里一路有没有垫护，没有地方要他填。\n\n一个月后的周三，托特在搬上交接台时碰了一下台角。录音机还能录音，电池仓卡扣却变形了，盖子锁不稳。工作室换卡扣和外壳小件需60欧元，周遥付12欧元。第二天另有一场采访，主机还在维修，他领走备用机B。到现场才发现快捷键不同，得重新设输入增益。采访者已经来了，他请对方先坐，自己又试录一遍。\n\n下一次周三出门前，周遥把主录音机放进软包，试了两次才把那条老拉链拉到底。帆布托特折好塞进柜子下层。领用本上仍只写设备编号、姓名和时间。",
-    "explanation": "Before the new arrangement, the user bore the repair cost for transport damage. After the 80/20 split, Zhou Yao still has the same four minutes, padded case, and route, yet he starts using the tote more often. The change occurs in transport protection that the handover staff cannot observe.\n\nHe still pays €12 of the €60 repair and spends extra time adapting to backup recorder B. One damaged latch cannot show that the accident probability has increased, and the new coverage is not the only possible influence on behavior.",
-    "explanationZh": "保障前，搬运磕碰维修由使用人承担；80/20分担后，周遥仍有四分钟、软包和相同路线，却开始更常使用托特。变化发生在交接人难以观察的运输防护。\n\n60欧元维修中他仍承担12欧元，并付出适应备用机的时间。一次损伤不能证明事故概率已上升，保障也不是行为变化的唯一可能原因。"
+    "storyBody": "“Chocolate, please?” the girl at the front asked. Ruby had just lifted the borrowed waffle iron onto the table when the handle twisted in her hand. She caught the iron by its base and put the plug back down on the table. “Have a look at the next stall first. I’ve got to get this one replaced.”\n\nThe hard case had been under the table when she left the community kitchen. When borrowers had to pay the whole cost of repairs, she’d always put the iron in it. The rule changed last month. The kitchen paid eighty per cent of any accidental damage and the borrower paid twenty. Ruby had used the case the first time anyway. Today she had time to spare. The case was heavy enough that she’d normally take it down first and come back up for the batter. If she did bump the iron, she thought, she’d pay only a fifth. She put it in her shopping bag, picked up the jug of batter with her other hand, and made it down in one trip.\n\nThe kitchen manager wrote down the number of the iron and when she’d bring it back. He didn’t ask how she was carrying it. On the turn of the staircase the bag swung out. She heard the iron’s handle knock against the railing. When she got to the stall, she still thought she could open as usual.\n\nThe manager cycled over with a spare. When the spare arrived, Ruby had been waiting twenty minutes. The girl from the front of the queue had gone to catch her bus, someone at the next stall told her. Ruby set out one fewer paper plate when she started ladling batter. The handle was fixed the next day for €50. The kitchen paid €40 and Ruby paid €10.\n\nA few weeks later Ruby borrowed the iron again. The manager wrote down the number as usual. She fitted the iron into its hard case and carried it downstairs. When she came back for the batter, the manager was still sitting at the table doing his crossword.",
+    "storyBodyZh": "“巧克力的，行吗？”排第一的女孩问。宋圆刚把借来的华夫饼炉搬上桌，把手在她手里歪了一下。她托住炉底，把插头放回桌面。“你们先到隔壁摊位看看。我这个得先换掉。”\n\n她从社区厨房出门时，硬箱就在桌下。以前借用人付全额维修钱，她每趟都把炉子放进去。上个月改了，摔坏后厨房出八成，借用人出两成。宋圆头一回照样套了箱。今天她照样有空。硬箱太沉，照老办法得先把箱子提到楼下，再上来拿面糊。她想，即便真碰坏了，自己也只出五分之一。她把炉子放进购物袋，另一只手拎上面糊，一趟走了。\n\n管理员只记炉子的号码和约定还回来的时间，不问她怎么搬。在楼梯拐角，购物袋往外一晃，她听见炉子的把手碰了一下铁扶手。到了摊位，她还以为能照常开张。\n\n管理员骑车从厨房送来备用炉。炉子送来时，宋圆已经等了二十分钟。排第一的女孩走了，隔壁的人说她赶公交去了。宋圆给剩下的人舀面糊时，少摆了一个纸盘。第二天把手修好，一共五十欧元。厨房付四十，她付十。\n\n过了几周，宋圆又去借炉子。管理员把号码照旧抄到表上。她把炉子装进硬箱，先拎到楼下。再上来拿面糊时，管理员还坐在桌前做他的填字游戏。",
+    "explanation": "When a loss is shared, someone may take fewer precautions if they bear less of the cost and the other party cannot easily see what they do. Ruby once paid the full repair bill. After her share dropped to 20%, she left the hard case behind to save a trip. This is an example of moral hazard. It still cost her €10 and twenty minutes.",
+    "explanationZh": "风险分担改变后，如果采取防护的人少承担一部分损失，而承担损失的另一方难以观察防护动作，选择可能随之变化。宋圆以前付全额维修费。改为只付两成后，她为了少跑一趟，把硬箱留在楼上。这是道德风险的一个例子。她依然付了十欧元，还失去了二十分钟。"
   },
   {
     "id": "0413-principal-agent-problem",
@@ -10394,48 +10366,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Management and administration",
     "fieldTitleZh": "管理与行政",
     "mode": "concept-fable",
-    "title": "The Order Has to Be Locked by Friday",
-    "summary": "The anniversary market is two weeks away. The canvas sample on Lin Yu’s desk must return to the print room on Friday; a second cannot arrive before Saturday.",
+    "title": "The Bag That Came Back Smaller",
+    "summary": "The bags arrive in time for the bookshop fair. After one wash, a regular can no longer fit her art book inside.",
     "storyParagraphs": [
-      "An independent bookstore plans to hand out 500 washable canvas bags at its anniversary market in two weeks. Owner Qiao Ning delegates the purchase to outside coordinator Lin Yu. The task lists budget, delivery, artwork, and washing according to the care label. Qiao Ning says to call if testing cannot fit: existing paper bags could cover the market, with canvas bags distributed later. Lin Yu’s final payment is due on delivery acceptance. Her fixed quote includes routine follow-up until then; postponement adds no payment for that work. It also includes two hours of post-delivery coordination.",
-      "Samples from three suppliers arrive on Thursday afternoon. Lin Yu prefers one whose color and stitching look right. The supplier needs it returned unchanged to the print room on Friday morning, together with a signed color sheet, for production comparison. Its arrival has left no wash-and-dry window. A second blank sample from the same batch cannot arrive before Saturday. Waiting for the test would lose the print slot, extend her scheduling work, and postpone final payment until the later delivery.",
-      "She brings Qiao Ning’s contact onto the screen, then returns to the supplier’s confirmation box. The label says washable, the sample shows no obvious problem, and approving it now will let her close the project on schedule. She confirms the order and packs the sample with its signed color sheet for return. The purchasing table Qiao Ning receives lists material, price, and expected arrival date, all within the original requirements. It has no field asking whether a sample was washed.",
-      "All 500 bags arrive on time, and the quantity, printing, and color are accepted, so Lin Yu’s final project payment is settled. Three days after the market, a regular customer brings back a washed bag: the body has shrunk enough that a large-format art book no longer fits. Qiao Ning takes an unused bag from the same batch out of storage, washes it according to the care label, lets it dry, and measures it. It shows a similar amount of shrinkage, so she pauses further distribution.",
-      "The bookstore begins arranging replacement bags and temporary paper bags, while Qiao Ning handles customer explanations. Lin Yu uses the two hours of post-delivery coordination included in the project to organize supplier correspondence, replacement addresses, and quantities; any further assistance would require newly scheduled work. The next purchasing sheet is revised so that washable fabric products require paying for a second same-batch test sample and reserving at least two days for the specified wash, drying, and dimension check before the bulk order is locked.",
-      "A month later, the new supplier sends two samples from the same batch. Lin Yu keeps one for color approval and washes and dries the other, writing the before-and-after dimensions side by side in the record. Qiao Ning signs the next order only after reviewing that dimension sheet. In the stockroom, the box of first-batch bags remains in one bay with a label reading “First batch / distribution paused.”"
+      "The bookshop fair had only just ended when a regular came back with a canvas bag. She got one corner of an art book in, but the other caught on the opening. “I carried this book home in it that day. I’ve only washed the bag once.”",
+      "Joe, the shop owner, had hired Leah to order five hundred bags bearing the shop’s name. They still had to fit that art book after a wash. Leah had tried the first sample herself. It fit exactly. The supplier needed that sample back for Friday’s print run so the printer could match the colour. Leah asked for a second one to wash. It could arrive on Saturday, the supplier said, but someone else would get Friday’s slot. She brought up Joe’s number and let her finger hover. The balance of her fee was due on delivery, and any extra days of chasing the order were on her time. The little white tag said “Machine wash”. She sent the sample back.",
+      "The bags arrived on time. Joe counted the boxes, opened one, and tried the book in a bag. It fit, so he signed for the order and paid Leah. Now the customer left her washed bag on the counter, and Joe gave her a paper one. That afternoon he washed and dried a bag from the stock as directed. The same art book caught at the opening of this bag, too.",
+      "Leah came back to pack away the bags they hadn’t given out. Joe pointed at a stack of paper bags under the counter. “If you’d told me we hadn’t washed one, I’d have used these.” Leah flattened the top canvas bag. “I was worried we’d lose the print slot and I’d have to wait for the money. I thought the label would be enough.”",
+      "The replacements would take an extra week. Joe ordered another sample and paid Leah separately for washing it. She brought the washed and dried bag to the shop. Joe tried the large art book in it himself before confirming the order. When the new bags came in, the customer brought hers back to exchange. Joe reached for a copy of the book and handed it to her. This time it slid all the way to the bottom."
     ],
-    "overall": "The principal-agent problem arises after a task is delegated: the principal and agent may not bear the same benefits, costs, or risks, while actions that affect the outcome can be difficult for the principal to observe directly.",
+    "overall": "The bags arrive in time for the bookshop fair. After one wash, a regular can no longer fit her art book inside.",
     "conceptName": "Principal-agent problem",
     "explanationParagraphs": [
-      "Qiao Ning is willing to use paper bags while awaiting testing and values the canvas bags’ longer-term use. Original-date acceptance ends Lin Yu’s fixed-fee follow-up and releases her payment. She relies on the label without raising postponement with the owner; on-time delivery does not reveal that inspection choice.",
-      "Adding a second same-batch sample, a sample fee, and a two-day test window makes the check more verifiable, but it costs time and money and still cannot guarantee detection of every quality problem."
+      "A principal–agent problem can arise when one person makes decisions for another and they know different things, bear different costs or value different outcomes. Joe needed a bag that still fit the book after a wash. Waiting for the test would first cost Leah time and delay her final payment, while Joe had no way to tell at delivery whether a sample had been washed. Paying for the test and getting to see its result brought their arrangement closer to what the shop needed. It still took time and money."
     ],
     "module": {
-      "intro": "Identify the delegated goal, the agent’s actual rewards and work costs, and which key choices cannot easily be inferred from the final delivery.",
-      "diagramTitle": "From Friday Order Lock to Post-Wash Shrinkage",
+      "intro": "Joe handed Leah the order and with it some choices he wouldn’t be there to see.",
+      "diagramTitle": "Two Ways to Check a Bag Order",
       "diagramSteps": [
-        "Put washability, budget, and deadline into the delegated task",
-        "Let the agent choose between the print-lock deadline and a second test sample",
-        "Complete on-time acceptance while the inspection choice remains unobservable",
-        "Let the post-wash problem place different follow-up costs on the two sides",
-        "Turn the key test into a verifiable but costly step for the next order"
+        "Delegate the purchase",
+        "Send the sample back unwashed",
+        "Check what arrives",
+        "Find the hidden gap",
+        "Make the wash test part of the job"
       ],
       "diagramStepNotes": [
-        "The task sheet explicitly requires the bags to be suitable for washing according to the care label.",
-        "The owner permits temporary paper bags and later canvas-bag distribution; waiting for Saturday’s test sample delays the agent’s order lock, end of follow-up, and payment milestone.",
-        "Quantity, printing, color, and delivery all pass acceptance, so the final payment is settled as agreed.",
-        "The bookstore bears replacement and customer-communication costs; Lin Yu covers only the agreed post-delivery coordination before additional work must be rescheduled.",
-        "The next order pays for a separate test sample and reserves two days for washing, drying, and measurement."
+        "Joe leaves the sample choice and the order to Leah and agrees to pay the balance on delivery.",
+        "Waiting for another bag means losing the print slot, so Leah relies on the wash label.",
+        "The dry bag fits the book, but that tells Joe nothing about its size after washing.",
+        "A washed bag comes back too small, and a second wash test gives the shop a reason to pause distribution.",
+        "Joe pays for an extra sample and the testing time, then tries the book before confirming the replacement."
       ],
       "mapping": [
-        "Friday order lock → the schedule and workload pressure faced directly by the agent.",
-        "Second same-batch sample → an inspection choice allowed by the assignment but difficult to infer from the finished goods.",
-        "Acceptance-based final payment → the agent’s reward point.",
-        "Post-wash shrinkage and replacement bags → later operating costs borne mainly by the principal.",
-        "Before/after dimension sheet → a verifiable control with real time and sample costs."
+        "Delivery releases the final payment → the agent bears the immediate cost of delay and extra work.",
+        "Trying a washed sample at the shop → the principal can check the condition that matters to him."
       ],
-      "boundary": "The principal-agent problem does not require fraud or bad intent, and it does not imply that principals should make every decision themselves. The risk becomes more important when delegated goals or costs differ and key actions are hard to observe. More monitoring and contract detail can reduce the problem but also consume resources and cannot specify every possible quality outcome in advance.",
-      "reflection": "When an agent has discretion to protect a deadline while long-term use costs fall mainly on the principal, which checks are worth turning into verifiable conditions, and which decisions should remain flexible?"
+      "boundary": "A successful test on one sample can’t guarantee an entire batch or every wash setting. Checking, gathering evidence and allowing time all cost something.",
+      "reflection": "You ask someone to order reusable tablecloths for a family event, but you can only check the colour on delivery. What would you agree to check earlier, and how would you give them time to do it?"
     },
     "references": [
       {
@@ -10451,48 +10418,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the official scientific background on unobserved actions, differing interests, incentive design, and limits of risk sharing."
       }
     ],
-    "titleZh": "周五之前要锁单",
-    "summaryZh": "周年市集还剩两周。林屿桌上的帆布样要在周五送回印刷间，第二只样品却最快周六才能到。",
+    "titleZh": "洗小了一截的袋子",
+    "summaryZh": "布袋在市集前准时到货。客人洗过一回，才发现装不下那本画册了。",
     "storyParagraphsZh": [
-      "独立书店两周后办周年市集，要发五百只可重复清洗的帆布袋。店主乔宁把采购交给外包协调员林屿，任务单列了预算、交货日期、图案和按标签清洗的要求。她还说，测试赶不及就先打电话，市集可以暂用现有纸袋，布袋稍后补发。林屿的项目尾款按物料到货验收结清；验收前的常规跟进都含在固定报价里，延期不会增加这部分报酬，交货后另含两小时协调。",
-      "周四下午，三家供应商的样品到了。林屿选中的那只布色合适，车线也整齐。供应商要她周五早上把这只原样送回印刷间，连同签过的色样单留作生产比对；寄来的时候还没留出洗涤、晾干的时间。再要一只同批空白样，最快周六到。等测试就会错过印刷位，林屿得继续协调新的交期，尾款也要等新一批到货。",
-      "她把乔宁的联系方式翻到屏幕上，又回到供应商的确认框。标签写着可洗，手里这只也没有明显问题，按现有样锁单能让项目如期收尾。她发出确认，把样品和色样单装进回寄袋。乔宁收到的采购表列着材质、价格和预计到货日，三项都在原要求里；洗过没有，这张表没问。",
-      "五百只袋子准时到仓，数量、印刷和颜色都对，林屿的尾款随验收结清。市集后三天，一位常客带回洗过的袋子：袋身缩短，大开本画册塞不进去。乔宁从仓库另取一只未发出的同批袋，按标签程序洗涤、晾干并量尺寸，也出现相近缩幅，于是暂停继续发放。",
-      "书店开始安排替换袋和临时纸袋，乔宁处理顾客说明；林屿在约定的两小时内帮忙整理供应商往来、补发地址和数量，之后若继续协助需另排工作。下一批采购单被改成：可清洗布制品锁大货前另付一只同批测试样费用，并至少预留两天完成规定洗涤、晾干和尺寸记录。",
-      "一个月后，新供应商寄来两只同批样品。林屿把一只留作颜色确认，另一只洗完晾干，在记录上并排写下洗前、洗后尺寸。乔宁看完尺寸表才签下一批确认单；旧袋箱子仍留在仓库一格，贴着“首批／暂停发放”。"
+      "书店的市集刚过，江姐就提着布袋回来了。她把画册的一角往里塞，另一角顶在袋口。“那天就是用它装回家的。我只洗了一回。”",
+      "这批袋子是店主乔宁请林屿代订的。五百只，印书店的名字，还得洗过以后照样装下这本画册。第一只样袋送来的时候，林屿亲手试过，正合适。供应商要在星期五开印，把这只样袋收回去对颜色。林屿问能不能再发一只来洗。对方说周六才有，要等的话，星期五的位置就排给另一家。她翻出乔宁的电话，手指在号码上停了一下。她的尾款到货才结，前面多跑几天也还是原来的钱。袋子里那张小白签写着“可机洗”。她把样袋寄了回去。",
+      "货按期到了。乔宁点完送来的箱子，打开一箱，拿画册试了一个，大小合适。她签收，给林屿结了款。现在江姐把洗过的袋子留在柜台上，乔宁给她换了只纸袋。下午她挑了一只库存里的布袋，按标签洗完晾干。原来刚好能穿过袋口的那本画册，这次也卡住了。",
+      "林屿回来帮她收起没发完的袋子。乔宁指着柜台下一整捆纸袋：“你要是告诉我还没洗，我就先用这些。”林屿把最上面一只布袋压平。“那天我怕没赶上印刷，钱也得再等。我以为洗标够了。”",
+      "补发得晚一周。乔宁多买了一只样袋，也把洗样的工钱单独算给林屿。林屿把洗过、晾干的样袋带到店里，乔宁当面用那本大画册试了试，才确认补订。等新袋到了，江姐把洗小的那只带来换。乔宁抽出一本画册递给她。这回，书落到了袋底。"
     ],
-    "overallZh": "委托代理问题出现在任务被授权给代理人后：委托人和代理人承担的收益、成本或风险并不完全一致，而影响结果的关键行动又难以被委托人直接观察。",
+    "overallZh": "布袋在市集前准时到货。客人洗过一回，才发现装不下那本画册了。",
     "conceptNameZh": "委托代理问题",
     "explanationParagraphsZh": [
-      "乔宁愿先用纸袋等待测试，更看重可清洗布袋的长期使用；林屿按原期验收可结束固定报价内的跟进并拿尾款。她依标签判断、未向店主提出延期，而这一检查选择难从准时到货中看出。",
-      "增加第二只同批样品、样品费和两天测试窗口能使检查更可验证，但会牺牲时间与费用，也不能保证发现所有质量问题。"
+      "委托代理问题出现在一方替另一方做决定，而双方承担的成本、看重的结果或掌握的信息有差别的时候。乔宁要的是洗过还能装书的袋子。等测试的时间和尾款压力先落在林屿身上，乔宁验收时又看不出样袋洗过没有。下一批单独付测试费、让店主核对测试结果，减少了这处错位。多花的时间和费用仍要算进订单。"
     ],
     "moduleZh": {
-      "intro": "明确委托目标、代理人的实际收益与工作成本，以及哪些关键选择事后难从交付结果反推。",
-      "diagramTitle": "从周五锁单到洗后缩幅",
+      "intro": "乔宁把选袋交给林屿，也把一部分她看不见的决定交了出去。",
+      "diagramTitle": "一只布袋的两种验收",
       "diagramSteps": [
-        "把可清洗要求、预算与期限写进委托任务",
-        "代理人在锁单期限与第二只测试样之间选择",
-        "准时验收结清但检查选择仍不可见",
-        "洗后问题使双方承担不同后续代价",
-        "下一批把关键测试变成有成本的可验证步骤"
+        "把采购交给林屿",
+        "样袋没有洗",
+        "货到了，验不到那一步",
+        "旧袋发出去才暴露问题",
+        "把洗样算进工钱和交付"
       ],
       "diagramStepNotes": [
-        "任务单明确要求袋子适合按标签方法清洗。",
-        "店主允许市集先用纸袋、布袋稍后补发；等周六测试样会推迟代理人的锁单、跟进结束和尾款节点。",
-        "首批数量、印刷、颜色和交期都合格，因此尾款按约定结清。",
-        "书店承担替换与顾客说明；林屿只承担约定范围内的售后协调。",
-        "下一批另付测试样费用，并预留两天洗涤、晾干和量尺寸。"
+        "店主乔宁交出选样和下单的权力，约定到货付尾款。",
+        "等第二只样袋会错过印刷，林屿依据洗标直接寄回原样。",
+        "到货时干袋能装书，验收并未验证洗后尺寸。",
+        "客人洗后放不进书，店主拿库存袋复试并且暂停发袋。",
+        "书店多买样袋、另付测试工钱，乔宁亲手试过才签补订。"
       ],
       "mapping": [
-        "周五锁单 → 代理人直接面对的项目工期与工作量。",
-        "第二只同批样 → 授权中可选择但难由成品反推的检查行动。",
-        "验收后结清尾款 → 代理人的收益节点。",
-        "洗后缩幅与替换袋 → 主要落在委托人一侧的后续代价。",
-        "洗前/洗后尺寸表 → 可验证但有费用和时间成本的控制。"
+        "按期签收就结尾款 → 代理人先承担延时和额外跑动的代价。",
+        "现场试洗过的样袋 → 委托人终于能验收她真正关心的条件。"
       ],
-      "boundary": "委托代理问题不要求代理人造假或恶意，也不意味着店主应亲自做所有决定。关键是委托关系中的目标或代价差异与难观察行动；更多监督和合同细节能缓解问题，但本身有成本且无法预先覆盖所有质量结果。",
-      "reflection": "当代理人可以为了守住交期自行作取舍，而长期使用代价主要由委托人承担时，哪些检查值得提前写成可验证条件，哪些又应保留授权弹性？"
+      "boundary": "一次合格的样品测试不能保证整批和每种洗法都合格。核查、证据和工期都有成本。",
+      "reflection": "你请人买一批供亲子活动反复用的桌布，只能当场看到颜色。哪项验收应提前约定，怎么让负责人有时间去做？"
     },
     "referencesZh": [
       {
@@ -10523,10 +10485,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "An independent bookstore plans to hand out 500 washable canvas bags at its anniversary market in two weeks. Owner Qiao Ning delegates the purchase to outside coordinator Lin Yu. The task lists budget, delivery, artwork, and washing according to the care label. Qiao Ning says to call if testing cannot fit: existing paper bags could cover the market, with canvas bags distributed later. Lin Yu’s final payment is due on delivery acceptance. Her fixed quote includes routine follow-up until then; postponement adds no payment for that work. It also includes two hours of post-delivery coordination.\n\nSamples from three suppliers arrive on Thursday afternoon. Lin Yu prefers one whose color and stitching look right. The supplier needs it returned unchanged to the print room on Friday morning, together with a signed color sheet, for production comparison. Its arrival has left no wash-and-dry window. A second blank sample from the same batch cannot arrive before Saturday. Waiting for the test would lose the print slot, extend her scheduling work, and postpone final payment until the later delivery.\n\nShe brings Qiao Ning’s contact onto the screen, then returns to the supplier’s confirmation box. The label says washable, the sample shows no obvious problem, and approving it now will let her close the project on schedule. She confirms the order and packs the sample with its signed color sheet for return. The purchasing table Qiao Ning receives lists material, price, and expected arrival date, all within the original requirements. It has no field asking whether a sample was washed.\n\nAll 500 bags arrive on time, and the quantity, printing, and color are accepted, so Lin Yu’s final project payment is settled. Three days after the market, a regular customer brings back a washed bag: the body has shrunk enough that a large-format art book no longer fits. Qiao Ning takes an unused bag from the same batch out of storage, washes it according to the care label, lets it dry, and measures it. It shows a similar amount of shrinkage, so she pauses further distribution.\n\nThe bookstore begins arranging replacement bags and temporary paper bags, while Qiao Ning handles customer explanations. Lin Yu uses the two hours of post-delivery coordination included in the project to organize supplier correspondence, replacement addresses, and quantities; any further assistance would require newly scheduled work. The next purchasing sheet is revised so that washable fabric products require paying for a second same-batch test sample and reserving at least two days for the specified wash, drying, and dimension check before the bulk order is locked.\n\nA month later, the new supplier sends two samples from the same batch. Lin Yu keeps one for color approval and washes and dries the other, writing the before-and-after dimensions side by side in the record. Qiao Ning signs the next order only after reviewing that dimension sheet. In the stockroom, the box of first-batch bags remains in one bay with a label reading “First batch / distribution paused.”",
-    "storyBodyZh": "独立书店两周后办周年市集，要发五百只可重复清洗的帆布袋。店主乔宁把采购交给外包协调员林屿，任务单列了预算、交货日期、图案和按标签清洗的要求。她还说，测试赶不及就先打电话，市集可以暂用现有纸袋，布袋稍后补发。林屿的项目尾款按物料到货验收结清；验收前的常规跟进都含在固定报价里，延期不会增加这部分报酬，交货后另含两小时协调。\n\n周四下午，三家供应商的样品到了。林屿选中的那只布色合适，车线也整齐。供应商要她周五早上把这只原样送回印刷间，连同签过的色样单留作生产比对；寄来的时候还没留出洗涤、晾干的时间。再要一只同批空白样，最快周六到。等测试就会错过印刷位，林屿得继续协调新的交期，尾款也要等新一批到货。\n\n她把乔宁的联系方式翻到屏幕上，又回到供应商的确认框。标签写着可洗，手里这只也没有明显问题，按现有样锁单能让项目如期收尾。她发出确认，把样品和色样单装进回寄袋。乔宁收到的采购表列着材质、价格和预计到货日，三项都在原要求里；洗过没有，这张表没问。\n\n五百只袋子准时到仓，数量、印刷和颜色都对，林屿的尾款随验收结清。市集后三天，一位常客带回洗过的袋子：袋身缩短，大开本画册塞不进去。乔宁从仓库另取一只未发出的同批袋，按标签程序洗涤、晾干并量尺寸，也出现相近缩幅，于是暂停继续发放。\n\n书店开始安排替换袋和临时纸袋，乔宁处理顾客说明；林屿在约定的两小时内帮忙整理供应商往来、补发地址和数量，之后若继续协助需另排工作。下一批采购单被改成：可清洗布制品锁大货前另付一只同批测试样费用，并至少预留两天完成规定洗涤、晾干和尺寸记录。\n\n一个月后，新供应商寄来两只同批样品。林屿把一只留作颜色确认，另一只洗完晾干，在记录上并排写下洗前、洗后尺寸。乔宁看完尺寸表才签下一批确认单；旧袋箱子仍留在仓库一格，贴着“首批／暂停发放”。",
-    "explanation": "Qiao Ning is willing to use paper bags while awaiting testing and values the canvas bags’ longer-term use. Original-date acceptance ends Lin Yu’s fixed-fee follow-up and releases her payment. She relies on the label without raising postponement with the owner; on-time delivery does not reveal that inspection choice.\n\nAdding a second same-batch sample, a sample fee, and a two-day test window makes the check more verifiable, but it costs time and money and still cannot guarantee detection of every quality problem.",
-    "explanationZh": "乔宁愿先用纸袋等待测试，更看重可清洗布袋的长期使用；林屿按原期验收可结束固定报价内的跟进并拿尾款。她依标签判断、未向店主提出延期，而这一检查选择难从准时到货中看出。\n\n增加第二只同批样品、样品费和两天测试窗口能使检查更可验证，但会牺牲时间与费用，也不能保证发现所有质量问题。"
+    "storyBody": "The bookshop fair had only just ended when a regular came back with a canvas bag. She got one corner of an art book in, but the other caught on the opening. “I carried this book home in it that day. I’ve only washed the bag once.”\n\nJoe, the shop owner, had hired Leah to order five hundred bags bearing the shop’s name. They still had to fit that art book after a wash. Leah had tried the first sample herself. It fit exactly. The supplier needed that sample back for Friday’s print run so the printer could match the colour. Leah asked for a second one to wash. It could arrive on Saturday, the supplier said, but someone else would get Friday’s slot. She brought up Joe’s number and let her finger hover. The balance of her fee was due on delivery, and any extra days of chasing the order were on her time. The little white tag said “Machine wash”. She sent the sample back.\n\nThe bags arrived on time. Joe counted the boxes, opened one, and tried the book in a bag. It fit, so he signed for the order and paid Leah. Now the customer left her washed bag on the counter, and Joe gave her a paper one. That afternoon he washed and dried a bag from the stock as directed. The same art book caught at the opening of this bag, too.\n\nLeah came back to pack away the bags they hadn’t given out. Joe pointed at a stack of paper bags under the counter. “If you’d told me we hadn’t washed one, I’d have used these.” Leah flattened the top canvas bag. “I was worried we’d lose the print slot and I’d have to wait for the money. I thought the label would be enough.”\n\nThe replacements would take an extra week. Joe ordered another sample and paid Leah separately for washing it. She brought the washed and dried bag to the shop. Joe tried the large art book in it himself before confirming the order. When the new bags came in, the customer brought hers back to exchange. Joe reached for a copy of the book and handed it to her. This time it slid all the way to the bottom.",
+    "storyBodyZh": "书店的市集刚过，江姐就提着布袋回来了。她把画册的一角往里塞，另一角顶在袋口。“那天就是用它装回家的。我只洗了一回。”\n\n这批袋子是店主乔宁请林屿代订的。五百只，印书店的名字，还得洗过以后照样装下这本画册。第一只样袋送来的时候，林屿亲手试过，正合适。供应商要在星期五开印，把这只样袋收回去对颜色。林屿问能不能再发一只来洗。对方说周六才有，要等的话，星期五的位置就排给另一家。她翻出乔宁的电话，手指在号码上停了一下。她的尾款到货才结，前面多跑几天也还是原来的钱。袋子里那张小白签写着“可机洗”。她把样袋寄了回去。\n\n货按期到了。乔宁点完送来的箱子，打开一箱，拿画册试了一个，大小合适。她签收，给林屿结了款。现在江姐把洗过的袋子留在柜台上，乔宁给她换了只纸袋。下午她挑了一只库存里的布袋，按标签洗完晾干。原来刚好能穿过袋口的那本画册，这次也卡住了。\n\n林屿回来帮她收起没发完的袋子。乔宁指着柜台下一整捆纸袋：“你要是告诉我还没洗，我就先用这些。”林屿把最上面一只布袋压平。“那天我怕没赶上印刷，钱也得再等。我以为洗标够了。”\n\n补发得晚一周。乔宁多买了一只样袋，也把洗样的工钱单独算给林屿。林屿把洗过、晾干的样袋带到店里，乔宁当面用那本大画册试了试，才确认补订。等新袋到了，江姐把洗小的那只带来换。乔宁抽出一本画册递给她。这回，书落到了袋底。",
+    "explanation": "A principal–agent problem can arise when one person makes decisions for another and they know different things, bear different costs or value different outcomes. Joe needed a bag that still fit the book after a wash. Waiting for the test would first cost Leah time and delay her final payment, while Joe had no way to tell at delivery whether a sample had been washed. Paying for the test and getting to see its result brought their arrangement closer to what the shop needed. It still took time and money.",
+    "explanationZh": "委托代理问题出现在一方替另一方做决定，而双方承担的成本、看重的结果或掌握的信息有差别的时候。乔宁要的是洗过还能装书的袋子。等测试的时间和尾款压力先落在林屿身上，乔宁验收时又看不出样袋洗过没有。下一批单独付测试费、让店主核对测试结果，减少了这处错位。多花的时间和费用仍要算进订单。"
   },
   {
     "id": "0413-psychological-safety",
@@ -10536,47 +10498,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Management and administration",
     "fieldTitleZh": "管理与行政",
     "mode": "concept-fable",
-    "title": "Leave the Yellow Cell Until It Is Checked",
-    "summary": "The catalog locks on Friday, but the side-table carton has two heights: 78 and 82. A-Heng keeps both files in his notes while the designer continues using the earlier figure.",
+    "title": "The Third Caption",
+    "summary": "The kitchen door is still shut, but the caption already says “He’s back.” Ellie and Max both see it and exchange a look.",
     "storyParagraphs": [
-      "A home-goods company is updating its spring catalog, and five people need to hand dimensions, prices, and packaging information to the design team by Friday. Two weeks earlier, Xiao Cen said in a meeting that one lamp’s package height might still be old data. Manager Liang Xue was already leading the team through more than twenty fields, so everyone stopped to search the email trail. After more than ten minutes there was still no answer, and the designer was waiting to continue that page. As the meeting ended, a colleague said, “For something unverified like this, next time let’s check it first before bringing it in.” Liang Xue replied, “Right—let’s not take everyone’s time until we know.”",
-      "After that, uncertain items tended to stay on individual computers until someone had checked them. By version six, A-Heng sees two outer-carton heights for the same side table: an older PDF says 78 cm and a newer email attachment says 82 cm. Remembering the earlier meeting, he saves links to both files in his personal notes and plans to update the shared sheet only after purchasing responds. Xiao Cen later sees the same 82 cm attachment and privately messages him, “Did you confirm it?” She does not flag the shared sheet either.",
-      "The dimension directly affects the pallet diagram. Logistics has a net height allowance of 240 cm for the cartons themselves, with six units per layer. At 78 cm, three layers total 234 cm, so the catalog can show 18 units. At 82 cm, three layers total 246 cm, exceeding the net allowance, so only two layers and 12 units fit. Design continues using 18 units from the shared sheet, while logistics prepares a 12-unit shipping template. When the two files meet on Thursday afternoon, the pallet diagram, quantity, and related notes all need rework.",
-      "Liang Xue puts both dimension files on screen and asks when A-Heng saw the new attachment. Tuesday, he says; Xiao Cen says she saw it too. Liang Xue closes the rework list. “Last time I told you not to take everyone’s time. We’ve gone the long way around. Put both sources up, even before we have the answer.” A-Heng adds a yellow pending-verification cell beside 78, assigning Purchasing and 14:00. The designer moves to other pages rather than asking him to take the question away until it is resolved.",
-      "Xiao Cen adds the new email link to the yellow cell and asks Purchasing which packing sheet it needs. This time, her question remains where everyone can see it. At 13:30, Purchasing obtains the supplier’s formal document and confirms 82 cm. A-Heng updates the height. Another colleague checks the model and original document before clearing yellow. Design changes three layers and 18 units to two layers and 12; Logistics updates its template to match.",
-      "Before the catalog is locked on Friday, the source sheet contains only white, verified fields. When the printer produces the proof, the side-table entry reads “12 units per pallet.” The supplier packing-sheet link remains beside the 82 cm field, and the reviewer’s name appears in the final column."
+      "Ellie saw the third caption pop up. On screen, the kitchen door was still shut. “He’s back,” the caption already said. She tapped Max on the arm. He nodded. Neither put a hand up.",
+      "At the last preview at the community cinema, Ellie had said one caption came up early. Lou, who ran the screenings, asked someone to go back and find it. They went back twice and missed it both times. Everyone was waiting to lock up. “Could we pin it down before we bring it up next time?” someone asked. Lou glanced up at the clock. “Yes, let’s do that.”",
+      "After this preview Ellie asked Max why he hadn’t said anything. “I couldn’t say exactly when it was either,” he said. “Soon as I speak up, everyone has to stop and look for it.” By the time they left, that cut of the film was with the projection team. The following evening, a boy in the front row read the same caption and turned toward the door before it opened. After the film, his mum asked Ellie whether they’d shown the wrong version. Several other lines had come up too soon as well.",
+      "There was another screening on Saturday. Lou asked everyone to come in early and go through the same cut. “After a viewer asked about the captions last night, Ellie told me she and Max had both noticed it here. I was trying to save time and I ended up telling you to hold back.” She got a sheet of paper. People could call out the scene when they noticed something. Someone would write it down and they’d check together once the scene ended. When they got to the kitchen Ellie said, “The door’s still shut.” Max added, “It happens on the stairs too.” They went back and listened for when the actors spoke. The film had a replacement opening, but the captions were still timed to the old one. Lou sent the examples to the caption editor and checked the corrected version before the audience saw it.",
+      "A week later, a new volunteer sat beside Ellie. Two minutes in, he whispered that a caption seemed to be missing half a sentence. Ellie raised her hand to catch Lou’s eye. Lou noted the line and let the scene finish. When the lights came up, the volunteer went to the projection desk himself to say what he’d seen."
     ],
-    "overall": "Psychological safety is the shared expectation within a team about the interpersonal consequences of asking questions, admitting uncertainty, or raising disagreement. That expectation can affect whether concerns enter shared work early, while still coexisting with verification and high standards.",
+    "overall": "The kitchen door is still shut, but the caption already says “He’s back.” Ellie and Max both see it and exchange a look.",
     "conceptName": "Psychological safety",
     "explanationParagraphs": [
-      "No one is humiliated, but the accepted precedent that unverified questions consume everyone’s time makes the social cost visible. Both A-Heng and Xiao Cen later keep the same 78/82 discrepancy in private channels until rework appears.",
-      "The later response allows unresolved issues to be exposed early while preserving sources, ownership, deadlines, and a second-person check. Psychological safety changes expectations around speaking up; it does not turn unverified data into final answers."
+      "Team psychological safety is a shared expectation about how others will respond when you raise a question, admit uncertainty or flag a possible mistake. Ellie and Max both stay quiet when they feel they have to prove a problem before speaking. Lou later takes their concerns seriously and makes time to check them, and a new volunteer comes forward himself. The team still checks the captions just as carefully. What changes is the pressure people feel about speaking up."
     ],
     "module": {
-      "intro": "Observe the team’s shared expectation about what will happen when someone raises an early uncertainty, and whether that expectation changes when information enters shared work.",
-      "diagramTitle": "How 78/82 cm Moves from Private Notes into the Shared Sheet",
+      "intro": "Two volunteers spot the same problem. What happens when the cinema changes how it responds to a question?",
+      "diagramTitle": "From Staying Quiet to Speaking Up",
       "diagramSteps": [
-        "Create a speaking-up precedent that the team collectively notices",
-        "Have multiple members keep a new concern in private channels",
-        "Let different functions continue with different numbers and incur rework",
-        "Change the manager’s response to early uncertainty",
-        "Publish the same dimension conflict while still requiring source confirmation and review"
+        "Remember what happened last time",
+        "Spot a problem and leave it unsaid",
+        "See what the audience gets",
+        "Take the concern and check it",
+        "See who speaks the next time"
       ],
       "diagramStepNotes": [
-        "Liang Xue endorses “check it first,” creating a perceivable social cost for bringing unverified concerns.",
-        "A-Heng keeps the 78/82 cm conflict in personal notes, while Xiao Cen uses only a private message.",
-        "With 240 cm of net carton height, 78×3 = 234 allows 18 units; 82×3 = 246 exceeds the limit, so only two layers and 12 units fit.",
-        "The manager explicitly permits pending-verification flags while still requiring sources, an owner, and a deadline.",
-        "At 13:30, Purchasing confirms 82 cm from the formal packing sheet; another person checks the model and source before clearing yellow."
+        "The team had trouble finding one line before closing and agreed to ask for a precise report next time.",
+        "Two volunteers expect to hold everyone up if they speak before they can prove it.",
+        "The version goes out, and a boy reads the words before the actor says them.",
+        "Lou asks for the scene, takes notes and waits for a pause to check and correct the timing.",
+        "A new volunteer flags a possible problem and comes to the desk to describe it himself."
       ],
       "mapping": [
-        "Personal notes and private messages → key uncertainty remains outside shared visibility.",
-        "240 cm net carton height → directly checkable basis for the 18-versus-12-unit difference.",
-        "Yellow pending-verification cell → permission to expose information that is not yet final.",
-        "Packing sheet + reviewer → evidence and responsibility remain after speaking up."
+        "A shared glance and no raised hands → members expect speaking up to cause trouble for the group.",
+        "Note the scene and review it together → an unconfirmed concern can lead to a proper check."
       ],
-      "boundary": "Psychological safety is not the claim that every idea is correct, nor is it the same as general friendliness or a manager simply saying “please speak up.” The rework in this story establishes only this local behavior chain; professional standards, evidence, and task accountability remain separate requirements.",
-      "reflection": "If several team members keep the same kind of uncertainty in private channels, what response would help it enter shared work earlier without allowing unverified data to flow directly into final output?"
+      "boundary": "One person speaking candidly once can’t establish that the whole team feels safe. Watch what happens later when different people bring bad news or disagree.",
+      "reflection": "Two newcomers hear the backing track fall out of time with the singers, but only talk about it in private. How could the team’s response affect who speaks earlier at the next rehearsal?"
     },
     "references": [
       {
@@ -10592,47 +10550,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the researcher’s discussion of fear of speaking up, invitation and response, and the distinction between psychological safety and accountability."
       }
     ],
-    "titleZh": "黄色格先别清掉",
-    "summaryZh": "目录周五锁版，边桌的外箱高度却有78和82两个数。阿衡把两份文件留在便签里，设计师那页还按原来的数字往下做。",
+    "titleZh": "第三行字幕",
+    "summaryZh": "厨房的门还关着，字幕已经写出“他回来了”。小岑和阿衡都看见了，却只交换了一个眼神。",
     "storyParagraphsZh": [
-      "家居公司准备更新春季目录，五个人要在周五前把尺寸、价格和包装信息交给设计部。两周前，小岑在例会上说一款灯具的包装高度可能还是旧数据。经理梁雪正带大家核二十多个字段，便停下来找邮件；十几分钟后仍没答案，设计师也等着那页。散会时同事说“这种没证实的先查清再带来”，梁雪回了一句“对，先别占大家时间”。",
-      "那以后，未确定的问题通常先在个人电脑里查。到了第六版，阿衡在同一张边桌资料里看到两个外箱高度：旧PDF写78厘米，新邮件附件写82厘米。他想起上次会议，把两个文件都存到自己的便签链接里，准备等采购回复后再改共享表。小岑后来也看见82厘米附件，只私信阿衡“你查到了吗”，没有在公共表里加标记。",
-      "这张边桌每层在托盘上排6件，物流给箱体本身留的净高度是240厘米。按共享表78厘米算，三层是234厘米，可写18件；按82厘米算，三层是246厘米，超过净高度，只能排两层12件。设计部继续沿用18件做目录图，物流则按12件准备出货模板。周四下午两份文件对上时，托盘图、件数和相关说明都要返工。",
-      "梁雪把两份尺寸文件投到屏幕上，问阿衡何时见过新附件。他说周二，小岑也说自己看过。梁雪合上返工清单：“上次我让你们先别占大家时间，这回反倒绕远了。两份先一起贴上，没答案也标出来。”阿衡在78旁加了黄色待核格，填采购和14:00。设计师先挪去做别的页面，没有再让他把问题收回去查清。",
-      "小岑把新邮件链接贴进黄色格，问采购需要的是哪张装箱单。这一次，她的问题留在大家都看得见的表里。十三点三十分，采购拿到供应商正式文件，确认箱高82厘米。阿衡更新尺寸，另一位同事逐项核对型号和原文件，才清掉黄色。设计师把三层18件改成两层12件，物流也用同一数值更新模板。",
-      "周五锁版前，目录源表只剩白色已核字段。打印机吐出校样时，那张边桌旁写着“每托盘12件”；阿衡把供应商装箱单的链接留在82厘米字段旁，复核人姓名显示在最后一列。"
+      "小岑看见第三行字幕冒出来。画面里，厨房的门还关着。“他回来了”，屏幕上已经写好了。她拍了一下坐在旁边的阿衡，阿衡点点头。两个人都没举手。",
+      "上次在社区影院试片，小岑说有句字幕早了。管放映的梁雪让人倒回去，倒了两次没找着。同事们在等着关门，有人问：“下次能不能找准了再说？”梁雪看一眼墙上的钟：“好，下次就这么办。”",
+      "这回试完，小岑看阿衡收起手机，就问他怎么没说。“我也说不准是哪一秒，”他说，“一开口他们又得全停下来找。”两个人走出影院时，那版片子已经送到放映室。第二天晚上，前排一个男孩读着同一句字幕，提前扭头去看门。他妈妈看完电影来问小岑，后面有几句也走在画面前头，是不是放错了版本。",
+      "周六还有一场。梁雪叫大家早一点来，把这版再过一遍。“昨晚那位观众一问，小岑才跟我说，原来你们试片时就看见了。我上回怕耽误大家，结果叫你们先别说。”她拿了张纸，叫大家只管先报看到哪一幕，有人记一下，等这一段完了再一起找。刚放到厨房，小岑说“门还没开”，阿衡接了一句：“后面楼梯上也有。”放完一段，他们倒回去对着演员开口的地方看。给这版换过片头，字幕还按旧片头的时长往下走。梁雪把那几处一起发给做字幕的人，修好的版本过了一遍才放给观众看。",
+      "再下一周，新来的志愿者坐到小岑身边。才看了两分钟，他小声说有句字幕看着像缺了半句。小岑朝梁雪举了举手。梁雪记下是哪句，示意大家先看完这一段。灯一亮，那位志愿者自己走到放映台边去说他刚才看见了什么。"
     ],
-    "overallZh": "心理安全感指团队成员对提问、承认不确定或提出异议会带来什么人际后果的共同预期。共同预期会影响疑问能否尽早进入团队视野，同时可以与核验责任和高标准并存。",
+    "overallZh": "厨房的门还关着，字幕已经写出“他回来了”。小岑和阿衡都看见了，却只交换了一个眼神。",
     "conceptNameZh": "心理安全感",
     "explanationParagraphsZh": [
-      "经理和同事没有羞辱任何人，但“未证实问题会占用大家时间”的先例被共同接受，阿衡和小岑后来都把78/82差异留在私下渠道，直到返工出现。",
-      "后续回应允许先公开待核状态，同时保留来源、负责人、截止时间和第二人复核。心理安全改变发言预期，并不把未证实数据当成最终答案。"
+      "团队心理安全感来自成员对彼此反应的共同预期：我提出疑问、承认不确定或提醒可能有错，会受到怎样的对待？原先连不确定的问题都得先证明，小岑和阿衡便一起沉默。梁雪后来接住疑问、安排核实，新志愿者也有机会主动来讲。核对字幕的标准一直在，改变的是人们开口需要承担的压力。"
     ],
     "moduleZh": {
-      "intro": "观察成员对早期疑问的共同预期，以及这种预期是否改变了信息何时进入共享工作。",
-      "diagramTitle": "78/82厘米怎样从私下便签进入共享表",
+      "intro": "两个志愿者都发现同一个问题。看看影院的回应怎样改变了他们何时开口。",
+      "diagramTitle": "从没举手到主动走来",
       "diagramSteps": [
-        "形成一次团队共同接受的发言先例",
-        "多名成员把新疑问留在私下渠道",
-        "不同部门据不同数值继续工作并产生返工",
-        "经理改变对早期不确定的实际回应",
-        "同一尺寸冲突公开后仍完成来源确认与复核"
+        "记住上一次的回应",
+        "两个人看见，谁也没提",
+        "观众碰到同一问题",
+        "先接下疑问，再一起核对",
+        "看下一次谁会开口"
       ],
       "diagramStepNotes": [
-        "梁雪认可“未证实的先查清”，形成可感知的社会成本。",
-        "阿衡留个人便签，小岑只私信，没有在共享表标记。",
-        "净高度240厘米下，78×3＝234可放18件；82×3＝246超限，只能两层12件。",
-        "经理明确允许先标待核，并要求来源、负责人和截止时间。",
-        "13:30采购用正式装箱单确认82厘米；另一人核对型号和来源后才清除黄色状态。"
+        "上次找字幕耽误了关门，团队同意先查准才提。",
+        "两位志愿者怕打断全场，把问题留到试片后。",
+        "片子按计划放了，前排男孩先读到演员还没说的话。",
+        "梁雪让大家报场景，段落结束才回看并修正错开的时间。",
+        "新志愿者提出还没核实的问题，灯亮以后自己走来说明。"
       ],
       "mapping": [
-        "个人便签和私信 → 关键不确定没有进入共同视野。",
-        "240厘米净箱体高度 → 可直接核对18件与12件的差异。",
-        "黄色待核格 → 允许公开尚未确定的信息。",
-        "装箱单＋复核人 → 发言后仍保留证据与责任。"
+        "彼此点头却没举手 → 成员预期一开口就会给大家添麻烦。",
+        "先记场景再复看 → 未证实的提醒也能进入核实过程。"
       ],
-      "boundary": "心理安全不是“任何想法都正确”，也不等于单纯友好或一句邀请发言。故事中的返工只能说明这一情境下的行为链；团队标准、专业核验和任务问责仍需独立存在。",
-      "reflection": "如果多名成员都把同一类未确定信息留在私下渠道，哪些回应方式能让问题更早进入共享视野，同时避免把未经核验的数据直接用于最终输出？"
+      "boundary": "一次坦诚发言不能证明整个团队已经形成心理安全感。还要看不同的人日后提出坏消息或异议时，团队怎样回应。",
+      "reflection": "排练结束前，两个新人都听见伴奏和人声没对齐，却只私下互问。谁会在下一次更早说出来，取决于团队怎样回应？"
     },
     "referencesZh": [
       {
@@ -10663,10 +10617,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "A home-goods company is updating its spring catalog, and five people need to hand dimensions, prices, and packaging information to the design team by Friday. Two weeks earlier, Xiao Cen said in a meeting that one lamp’s package height might still be old data. Manager Liang Xue was already leading the team through more than twenty fields, so everyone stopped to search the email trail. After more than ten minutes there was still no answer, and the designer was waiting to continue that page. As the meeting ended, a colleague said, “For something unverified like this, next time let’s check it first before bringing it in.” Liang Xue replied, “Right—let’s not take everyone’s time until we know.”\n\nAfter that, uncertain items tended to stay on individual computers until someone had checked them. By version six, A-Heng sees two outer-carton heights for the same side table: an older PDF says 78 cm and a newer email attachment says 82 cm. Remembering the earlier meeting, he saves links to both files in his personal notes and plans to update the shared sheet only after purchasing responds. Xiao Cen later sees the same 82 cm attachment and privately messages him, “Did you confirm it?” She does not flag the shared sheet either.\n\nThe dimension directly affects the pallet diagram. Logistics has a net height allowance of 240 cm for the cartons themselves, with six units per layer. At 78 cm, three layers total 234 cm, so the catalog can show 18 units. At 82 cm, three layers total 246 cm, exceeding the net allowance, so only two layers and 12 units fit. Design continues using 18 units from the shared sheet, while logistics prepares a 12-unit shipping template. When the two files meet on Thursday afternoon, the pallet diagram, quantity, and related notes all need rework.\n\nLiang Xue puts both dimension files on screen and asks when A-Heng saw the new attachment. Tuesday, he says; Xiao Cen says she saw it too. Liang Xue closes the rework list. “Last time I told you not to take everyone’s time. We’ve gone the long way around. Put both sources up, even before we have the answer.” A-Heng adds a yellow pending-verification cell beside 78, assigning Purchasing and 14:00. The designer moves to other pages rather than asking him to take the question away until it is resolved.\n\nXiao Cen adds the new email link to the yellow cell and asks Purchasing which packing sheet it needs. This time, her question remains where everyone can see it. At 13:30, Purchasing obtains the supplier’s formal document and confirms 82 cm. A-Heng updates the height. Another colleague checks the model and original document before clearing yellow. Design changes three layers and 18 units to two layers and 12; Logistics updates its template to match.\n\nBefore the catalog is locked on Friday, the source sheet contains only white, verified fields. When the printer produces the proof, the side-table entry reads “12 units per pallet.” The supplier packing-sheet link remains beside the 82 cm field, and the reviewer’s name appears in the final column.",
-    "storyBodyZh": "家居公司准备更新春季目录，五个人要在周五前把尺寸、价格和包装信息交给设计部。两周前，小岑在例会上说一款灯具的包装高度可能还是旧数据。经理梁雪正带大家核二十多个字段，便停下来找邮件；十几分钟后仍没答案，设计师也等着那页。散会时同事说“这种没证实的先查清再带来”，梁雪回了一句“对，先别占大家时间”。\n\n那以后，未确定的问题通常先在个人电脑里查。到了第六版，阿衡在同一张边桌资料里看到两个外箱高度：旧PDF写78厘米，新邮件附件写82厘米。他想起上次会议，把两个文件都存到自己的便签链接里，准备等采购回复后再改共享表。小岑后来也看见82厘米附件，只私信阿衡“你查到了吗”，没有在公共表里加标记。\n\n这张边桌每层在托盘上排6件，物流给箱体本身留的净高度是240厘米。按共享表78厘米算，三层是234厘米，可写18件；按82厘米算，三层是246厘米，超过净高度，只能排两层12件。设计部继续沿用18件做目录图，物流则按12件准备出货模板。周四下午两份文件对上时，托盘图、件数和相关说明都要返工。\n\n梁雪把两份尺寸文件投到屏幕上，问阿衡何时见过新附件。他说周二，小岑也说自己看过。梁雪合上返工清单：“上次我让你们先别占大家时间，这回反倒绕远了。两份先一起贴上，没答案也标出来。”阿衡在78旁加了黄色待核格，填采购和14:00。设计师先挪去做别的页面，没有再让他把问题收回去查清。\n\n小岑把新邮件链接贴进黄色格，问采购需要的是哪张装箱单。这一次，她的问题留在大家都看得见的表里。十三点三十分，采购拿到供应商正式文件，确认箱高82厘米。阿衡更新尺寸，另一位同事逐项核对型号和原文件，才清掉黄色。设计师把三层18件改成两层12件，物流也用同一数值更新模板。\n\n周五锁版前，目录源表只剩白色已核字段。打印机吐出校样时，那张边桌旁写着“每托盘12件”；阿衡把供应商装箱单的链接留在82厘米字段旁，复核人姓名显示在最后一列。",
-    "explanation": "No one is humiliated, but the accepted precedent that unverified questions consume everyone’s time makes the social cost visible. Both A-Heng and Xiao Cen later keep the same 78/82 discrepancy in private channels until rework appears.\n\nThe later response allows unresolved issues to be exposed early while preserving sources, ownership, deadlines, and a second-person check. Psychological safety changes expectations around speaking up; it does not turn unverified data into final answers.",
-    "explanationZh": "经理和同事没有羞辱任何人，但“未证实问题会占用大家时间”的先例被共同接受，阿衡和小岑后来都把78/82差异留在私下渠道，直到返工出现。\n\n后续回应允许先公开待核状态，同时保留来源、负责人、截止时间和第二人复核。心理安全改变发言预期，并不把未证实数据当成最终答案。"
+    "storyBody": "Ellie saw the third caption pop up. On screen, the kitchen door was still shut. “He’s back,” the caption already said. She tapped Max on the arm. He nodded. Neither put a hand up.\n\nAt the last preview at the community cinema, Ellie had said one caption came up early. Lou, who ran the screenings, asked someone to go back and find it. They went back twice and missed it both times. Everyone was waiting to lock up. “Could we pin it down before we bring it up next time?” someone asked. Lou glanced up at the clock. “Yes, let’s do that.”\n\nAfter this preview Ellie asked Max why he hadn’t said anything. “I couldn’t say exactly when it was either,” he said. “Soon as I speak up, everyone has to stop and look for it.” By the time they left, that cut of the film was with the projection team. The following evening, a boy in the front row read the same caption and turned toward the door before it opened. After the film, his mum asked Ellie whether they’d shown the wrong version. Several other lines had come up too soon as well.\n\nThere was another screening on Saturday. Lou asked everyone to come in early and go through the same cut. “After a viewer asked about the captions last night, Ellie told me she and Max had both noticed it here. I was trying to save time and I ended up telling you to hold back.” She got a sheet of paper. People could call out the scene when they noticed something. Someone would write it down and they’d check together once the scene ended. When they got to the kitchen Ellie said, “The door’s still shut.” Max added, “It happens on the stairs too.” They went back and listened for when the actors spoke. The film had a replacement opening, but the captions were still timed to the old one. Lou sent the examples to the caption editor and checked the corrected version before the audience saw it.\n\nA week later, a new volunteer sat beside Ellie. Two minutes in, he whispered that a caption seemed to be missing half a sentence. Ellie raised her hand to catch Lou’s eye. Lou noted the line and let the scene finish. When the lights came up, the volunteer went to the projection desk himself to say what he’d seen.",
+    "storyBodyZh": "小岑看见第三行字幕冒出来。画面里，厨房的门还关着。“他回来了”，屏幕上已经写好了。她拍了一下坐在旁边的阿衡，阿衡点点头。两个人都没举手。\n\n上次在社区影院试片，小岑说有句字幕早了。管放映的梁雪让人倒回去，倒了两次没找着。同事们在等着关门，有人问：“下次能不能找准了再说？”梁雪看一眼墙上的钟：“好，下次就这么办。”\n\n这回试完，小岑看阿衡收起手机，就问他怎么没说。“我也说不准是哪一秒，”他说，“一开口他们又得全停下来找。”两个人走出影院时，那版片子已经送到放映室。第二天晚上，前排一个男孩读着同一句字幕，提前扭头去看门。他妈妈看完电影来问小岑，后面有几句也走在画面前头，是不是放错了版本。\n\n周六还有一场。梁雪叫大家早一点来，把这版再过一遍。“昨晚那位观众一问，小岑才跟我说，原来你们试片时就看见了。我上回怕耽误大家，结果叫你们先别说。”她拿了张纸，叫大家只管先报看到哪一幕，有人记一下，等这一段完了再一起找。刚放到厨房，小岑说“门还没开”，阿衡接了一句：“后面楼梯上也有。”放完一段，他们倒回去对着演员开口的地方看。给这版换过片头，字幕还按旧片头的时长往下走。梁雪把那几处一起发给做字幕的人，修好的版本过了一遍才放给观众看。\n\n再下一周，新来的志愿者坐到小岑身边。才看了两分钟，他小声说有句字幕看着像缺了半句。小岑朝梁雪举了举手。梁雪记下是哪句，示意大家先看完这一段。灯一亮，那位志愿者自己走到放映台边去说他刚才看见了什么。",
+    "explanation": "Team psychological safety is a shared expectation about how others will respond when you raise a question, admit uncertainty or flag a possible mistake. Ellie and Max both stay quiet when they feel they have to prove a problem before speaking. Lou later takes their concerns seriously and makes time to check them, and a new volunteer comes forward himself. The team still checks the captions just as carefully. What changes is the pressure people feel about speaking up.",
+    "explanationZh": "团队心理安全感来自成员对彼此反应的共同预期：我提出疑问、承认不确定或提醒可能有错，会受到怎样的对待？原先连不确定的问题都得先证明，小岑和阿衡便一起沉默。梁雪后来接住疑问、安排核实，新志愿者也有机会主动来讲。核对字幕的标准一直在，改变的是人们开口需要承担的压力。"
   },
   {
     "id": "0413-dynamic-capabilities",
@@ -10678,46 +10632,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "conceptName": "Dynamic capabilities",
     "conceptNameZh": "动态能力",
-    "titleZh": "十天里要跑三个城市",
-    "summaryZh": "展陈租赁公司用铝框和蓝箱完成三城快闪后，没有把模块菜单本身当成答案。真正留下来的，是一套反复看新询价、做小试、再决定是否调整模块资源的组织安排。",
+    "titleZh": "过不了门的戏台",
+    "summaryZh": "大戏台卡在图书馆门口。就算拆开了能进，演出前的四十分钟也来不及重新搭。",
     "storyParagraphsZh": [
-      "六月初，虚构的桥岸展陈租赁公司接到老客户来电：十天内要在三个城市各做两天快闪。公司平时擅长提前数周准备的大型展会，原流程每到一城都要重新配板、找连接件、装箱。销售负责人许衡没有当场承诺，而是把这单和最近六周的询价一起拿去找运营主管罗今。",
-      "十二份新询价里已有七份问过“更小、更快、同一套东西反复搬”。两人先用闲置铝框做两套有限样件，只留三种宽度、两种面板，把连接件装进蓝色周转箱。完整搭、拆、清点、装箱后，再由另一名搭建员只看编号复搭；第一次就发现两种相近连接件容易混放。",
-      "团队给蓝箱加分隔和形状标签，补足短缺连接件，再跑一次拆装。确认样件能在下一城前完成周转后，许衡只向客户承诺验证过的组合。三城订单随后按编号回库、再出库，没有把大型展会的定制流程一起改掉。",
-      "订单结束后，模块菜单、编号仓位和常用连接件补货照常运转。公司另定了一个双周碰头时间：销售带来新询价，运营摊开装拆反馈，仓库把缺件和周转时间记在旁边。三方逐项找出现有模块接不住、又反复被问到的需求，再决定哪项能拿到小样预算，哪项先放着。原本分散在三处的记录从此放到同一张桌上；没有另设大团队，下一次碰头也沿用这些记录。",
-      "第二次复核时，三份询价都要求比现有最窄模块再少占一些地面。团队没有直接把菜单永久扩成更多规格，而是先拿一套旧框做窄版小样，发现稳定底座需要另一种连接方式。由于这类需求仍只有三份，他们把样件记录留下，却暂时没有采购整批新底座，也没有改现有菜单。",
-      "月底盘点，蓝箱和编号铝框照常服务已经匹配的快闪单；旁边的“短周期询价复核”文件夹里夹着那份窄版试验记录，状态写着“继续观察”。许衡把下一轮询价日期写上去，没有提前把尚未确认的需求变成库存。"
+      "岑宁和唐可把木偶戏台抬到图书馆门口。一头进去了，另一头顶着门框，怎么斜都进不去。馆员告诉她，另外两个分馆的门只比这儿宽一点。演出前能用场地的时间，也只有四十分钟。岑宁望了望戏台上装好的一排挂钩。把它拆开再装，两个人要一个半小时。",
+      "他们回仓库卸车时，唐可问：“上个月问小场地的，是不是也有好几个？”岑宁把几封没排进去的邮件调出来。有人问活动室，有人问阅览角，开出的都是他们以前没接过的小场地。唐可提议先拿排练室闲下来的薄木板试个样。下周的排练少排一回，他们也先不答应图书馆。",
+      "第一回搭好，岑宁蹲到小观众的高度，从侧面看见一排演员的鞋。两个人又加了侧帘，给木板和帘子编了次序，喊从没装过的两位同事试。岑宁给仓库的门卡上两块木板，留出最窄的那个分馆门宽。两个人把箱子抬过来，从拆箱到台搭好，半个小时。她这才给图书馆回信，接下那三场。",
+      "演完，轻台分成两箱放在靠门的货架上，大木台照常去礼堂。岑宁每月留出半小时，让接演出的人带来新询问，让装台的人讲上回哪里费劲，再看看仓库哪些东西能拿来试。第二个月，会上摆了两封问露天演出的来信。几个人带轻台去院子试，一阵风把侧帘拍到人脸上。“这才两家问，别忙着买新架子。”他们把试搭和问题记下来，下个月再看看有没有人来问。",
+      "再接到一封分馆来信时，岑宁在回信里先问了门的宽度。演出那天，图书馆一开门，两名演员一人拎一只箱子走了进去。里面靠墙摆着两排小矮凳。等孩子们进来时，台已经搭起来了。"
     ],
-    "overallZh": "动态能力关注组织持续识别环境变化、选择是否投入并重构资源与能力组合的能力。已经形成的模块化执行流程属于新的运营能力；本篇所展示的更新能力，是组织还能反复审视变化、做有限试验并决定是否再次调整这些运营能力。",
+    "overallZh": "大戏台卡在图书馆门口。就算拆开了能进，演出前的四十分钟也来不及重新搭。",
     "explanationParagraphsZh": [
-      "首单促成模块菜单、编号仓位和补货方式，形成可重复的运营能力；随后双周复核把销售、运营、仓库的信息连起来，用小样决定是否进一步重构。",
-      "窄版需求没有自动触发采购，说明感知、把握和重构并非机械三步成功法。持续流程改进本身也不必然构成动态能力。"
+      "动态能力指组织能根据环境和需求的变化，发现值得回应的机会，投入资源试出可行做法，并调整已有的人、工具或工作方式。两箱轻台和搭台顺序，让剧团以后能做小场地的演出。定期对照新询问、搭台经验和库存的办法，则让剧团能继续判断下一种需求要不要试、该改哪一处。搭出一座台和不断判断何时要换一种做法，是两种不同的能力。"
     ],
     "moduleZh": {
-      "intro": "区分“已经形成的新运营流程”和“持续更新这些流程的组织能力”。",
-      "diagramTitle": "从三城订单到可反复更新的模块能力",
+      "intro": "一次进不去的演出，促使剧团想清楚以后怎样判断和准备不同场地。",
+      "diagramTitle": "从卡住的旧戏台到常用的新做法",
       "diagramSteps": [
-        "从重复询价和三城订单识别环境变化",
-        "用有限样件验证是否值得投入模块能力",
-        "保留编号仓位、补货和模块菜单作为日常运营能力",
-        "建立跨销售/运营/仓库的周期性询价复核与小试授权",
-        "面对窄版新需求时先试验并选择暂不重构库存"
+        "把堵在门口的事和新需求放在一起",
+        "拿现有资源做一回试样",
+        "查另一批人能否做成",
+        "把试成的做法留下来",
+        "持续找下一处要改的地方"
       ],
       "diagramStepNotes": [
-        "六周12份询价中7份出现小型、快速、重复搬运需求。",
-        "两套样件经历搭拆、清点、装箱和第二人复搭，连接件问题被修正。",
-        "首单后模块菜单、蓝箱、编号仓位与补货方式继续使用。",
-        "双周复核决定哪些重复需求值得有限小样和资源调整。",
-        "三份窄版需求只形成样件记录，尚不足以触发整批采购和菜单改版。"
+        "同类询问反复出现，大台在四十分钟内进不去、搭不好。",
+        "抽出一场排练和几片轻木板，先观察小观众会看到什么。",
+        "给部件编号，让没搭过的两人从进门开始计时，验证能在四十分钟内搭好。",
+        "小台有固定箱位，大台继续用于大场地，接单先问入口宽度。",
+        "每月看询问、现场反馈和库存。露天试搭失败，需求还少，暂时不买新架。"
       ],
       "mapping": [
-        "编号铝框与蓝箱 → 已经形成、可重复执行的模块运营能力。",
-        "双周询价复核 → 持续感知并判断是否更新能力的组织安排。",
-        "窄版小样 → 在承诺资源前限制风险的试验。",
-        "“继续观察”记录 → 组织可以选择暂不重构，而非变化必然成功。"
+        "把轻台变成谁来都能搭的两箱器材 → 形成小场地的日常演出能力。",
+        "新询问、搭台反馈和库存一起看 → 帮团队继续判断该不该改变原有能力。"
       ],
-      "boundary": "动态能力不是任何持久流程改进，也不等于一次成功订单或个人聪明应变。感知、抓住机会和重构彼此关联但不是固定程序；已经重构出的新流程可成为普通运营能力，而动态能力还涉及以后如何再次识别并调整能力基础。",
-      "reflection": "当一套新流程已经稳定运行后，什么证据能说明组织不仅“会做这件事”，还具备在下一轮环境变化时重新审视、试验并调整自身能力的机制？"
+      "boundary": "一次成功试演或例行开会不足以说明已有动态能力。还要看这种安排日后能否帮助组织识别新需求，作出投入和调整的选择。",
+      "reflection": "社区厨房以前只做堂食，几户人开始问能不能送餐。什么做法能让厨房判断是临时帮一把还是该长期改变？"
     },
     "referencesZh": [
       {
@@ -10733,46 +10683,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持企业层面的感知、抓住机会和重构及其组织基础；三者不是固定流程或成功保证。"
       }
     ],
-    "title": "Three Cities in Ten Days",
-    "summary": "After an exhibition-rental company completes a three-city pop-up using aluminum frames and blue bins, it does not treat the module menu itself as the answer. What remains is an organizational arrangement for repeatedly reviewing new inquiries, running small tests, and then deciding whether modular resources should be changed again.",
+    "title": "The Stage That Wouldn’t Fit",
+    "summary": "The big puppet stage gets stuck in the library doorway. Even in pieces, it would take longer to put up than the forty minutes they’ve been given.",
     "storyParagraphs": [
-      "In early June, an established client calls the fictional Bridgebank Exhibition Rentals with a request: three two-day pop-ups in three cities within ten days. The company specializes in large exhibitions prepared weeks in advance. Its existing process means matching panels, finding connectors, and packing anew for each city. Sales lead Xu Heng does not promise immediately. He takes the order and the previous six weeks of inquiries to operations manager Luo Jin.",
-      "Seven of twelve recent inquiries have already asked for something “smaller, faster, and movable repeatedly as one set.” The two managers first build two limited prototypes from idle aluminum frames, using only three widths and two panel types, with connectors stored in blue transit bins. They assemble, dismantle, count, and repack the sets, then have another installer rebuild them using only the labels. The first trial immediately reveals that two similar-looking connector types are easy to mix up.",
-      "The team adds dividers and shape labels to the blue bins, replenishes the missing connectors, and runs another dismantling-and-reassembly cycle. Once they confirm that the prototypes can be turned around before the next city, Xu Heng promises the client only the combinations that have actually been tested. The three-city order then moves through return and dispatch by module number, without changing the separate custom process used for large exhibitions.",
-      "After the order, the module menu, numbered storage, and replenishment of common connectors stay in use. The company also sets a meeting every two weeks. Sales brings new inquiries, operations lays out assembly feedback, and the warehouse adds shortages and turnaround times beside them. Together they identify recurring requests the current modules cannot meet, then decide which merit a prototype budget and which should wait. Records previously scattered across three departments now come to one table. No large new team is formed, and the same records will be used at the next meeting.",
-      "At the second review, three inquiries all ask for a footprint smaller than the narrowest existing module. The team does not permanently expand the menu immediately. Instead, it uses one old frame to build a narrow prototype and finds that a stable base would require a different connector arrangement. Because there are still only three such requests, the team keeps the test record but does not purchase a full batch of new bases or change the current menu.",
-      "At month-end inventory, the blue bins and numbered frames continue serving pop-up jobs that already fit the system. Beside them, the short-cycle inquiry-review folder contains the narrow-prototype test record marked “continue observing.” Xu Heng writes in the date of the next inquiry review rather than turning an unconfirmed need into inventory in advance."
+      "Nina and Tom carried the puppet stage up to the library door. One end went through. The other hit the frame, and no amount of turning would get it in. The librarian told Nina that the other two branches had doors only a little wider. The company would get forty minutes in the room before each show. Nina looked at the row of hooks already fitted along the top. It would take two people an hour and a half to take the stage apart and put it back together.",
+      "When they unloaded the van at the store, Tom asked, “Didn’t we get a few requests for smaller rooms last month?” Nina pulled up the emails they hadn’t found space for. There were requests for an activity room and a reading corner, the kinds of little venues they’d never agreed to play. Tom suggested trying the spare lightweight boards from the rehearsal room. They gave up one rehearsal slot and still made no promise to the library.",
+      "On the first try, Nina crouched to the height of a child in the audience. From the side she could see a row of shoes. They added a side curtain, numbered the boards and curtains, and asked two cast members who hadn’t seen the build to try. Nina used two boards to narrow the store door to the width of the narrowest branch entrance. The two cast members carried the boxes through. It took them half an hour from opening the boxes to having the stage ready. Only then did Nina write back and take the three bookings.",
+      "After the shows, the lighter stage stayed in two boxes on the shelf near the door. The big stage still went out to halls. Each month Nina set aside half an hour for the person taking bookings to bring in new enquiries and the setup crew to tell her what had been awkward last time. Then they’d see what they could try with what they already had. In the second month there were two requests for outdoor shows. They tried the lighter stage in the yard. A gust slapped the side curtain across an actor’s face. “We’ve only had two requests so far. Let’s hold off on a new frame.” They kept the notes to look at next month if more requests came in.",
+      "When another branch got in touch, the first thing Nina asked for was the door width. On the day of the show, the library opened its doors and two cast members walked in with a box each. Two rows of low stools waited against the wall. The stage was ready by the time the children came in."
     ],
-    "overall": "Dynamic capabilities concern an organization’s ability to keep identifying environmental change, choose whether to commit resources, and reconfigure combinations of resources and capabilities. The established modular process is a new operating capability. The updating capability illustrated here is the organization’s ability to revisit change, run limited tests, and decide whether those operating capabilities should be altered again.",
+    "overall": "The big puppet stage gets stuck in the library doorway. Even in pieces, it would take longer to put up than the forty minutes they’ve been given.",
     "explanationParagraphs": [
-      "The first order creates a module menu, numbered storage, and replenishment method as repeatable operating capabilities. The later biweekly review connects sales, operations, and warehouse information and uses prototypes to decide whether further reconfiguration is warranted.",
-      "The narrow-format requests do not automatically trigger purchasing, showing that sensing, seizing, and reconfiguring are not a mechanical three-step success formula. Persistent process improvement by itself is not necessarily a dynamic capability."
+      "Dynamic capabilities help an organisation notice changes worth responding to, invest in a workable response and rearrange its resources or routines as conditions change. Two boxes and a setup sequence give the company a way to play small venues from then on. Looking at requests, setup problems and spare materials together gives it a way to decide what to try next. Building a stage and being able to decide when and how to change the way you work are different abilities."
     ],
     "module": {
-      "intro": "Distinguish between a newly established operating process and the organizational capability to keep updating such processes.",
-      "diagramTitle": "From a Three-City Order to a Modular Capability That Can Be Updated Repeatedly",
+      "intro": "One stage that won’t fit makes the company rethink how it prepares for different venues.",
+      "diagramTitle": "From a Blocked Door to a New Way of Working",
       "diagramSteps": [
-        "Identify environmental change from repeated inquiries and the three-city order",
-        "Use limited prototypes to test whether modular capability is worth investing in",
-        "Retain numbered storage, replenishment, and the module menu as routine operating capability",
-        "Create a recurring cross-sales/operations/warehouse review with authority for small tests",
-        "Test a new narrow-format need and choose not to reconfigure inventory yet"
+        "Link the awkward job to a pattern",
+        "Test with what’s available",
+        "See if a different crew can do it",
+        "Keep what works in use",
+        "Decide what to try next"
       ],
       "diagramStepNotes": [
-        "Seven of 12 inquiries over six weeks involve smaller, faster, repeatedly movable setups.",
-        "Two prototypes go through assembly, dismantling, counting, packing, and a rebuild by a second installer; the connector problem is corrected.",
-        "After the first order, the module menu, blue bins, numbered storage, and replenishment method remain in use.",
-        "The biweekly review decides which recurring unmet needs justify a limited prototype and resource adjustment.",
-        "Three narrow-format requests produce a prototype record but are not yet enough to trigger bulk purchasing or a menu revision."
+        "Requests for small venues keep coming in, and the large stage can’t be brought in and set up in forty minutes.",
+        "The company gives up a rehearsal slot, uses spare boards and checks what a child can see from the side.",
+        "They number the parts and time two new hands from the doorway to the finished setup.",
+        "The boxes have a place on the shelf, the big stage still goes to halls, and bookings start with the door width.",
+        "The company reviews requests, setup feedback and stock each month. The outdoor test goes badly, and two requests don’t justify a new frame yet."
       ],
       "mapping": [
-        "Numbered aluminum frames and blue bins → modular operating capability that has already been created and can be executed repeatedly.",
-        "Biweekly inquiry review → organizational arrangement for continued sensing and deciding whether capabilities need updating.",
-        "Narrow-format prototype → a test that limits risk before committing resources.",
-        "“Continue observing” record → evidence that the organization can choose not to reconfigure, rather than treating every change as a guaranteed success."
+        "Two boxes any trained pair can set up → the company gains an everyday ability to play small venues.",
+        "Requests, crew experience and stock reviewed together → the company can decide whether to change how it works again."
       ],
-      "boundary": "Dynamic capabilities are not every durable process improvement, nor are they the same as one successful order or a smart individual improvisation. Sensing, seizing, and reconfiguring are interrelated but not a fixed procedure. A reconfigured process can become an ordinary operating capability; dynamic capability also concerns how the organization later recognizes and alters its capability base again.",
-      "reflection": "Once a new process is running reliably, what evidence would show that the organization not only “knows how to do this,” but also has a mechanism for re-examining, testing, and changing its own capabilities when the environment shifts again?"
+      "boundary": "One successful trial or a regular meeting is too little to show dynamic capabilities. Look for whether the arrangements help the organisation identify further changes and actually decide what to invest in and alter.",
+      "reflection": "A community kitchen has always served meals on site. A few households now ask about delivery. How might the kitchen work out whether to help on an ad hoc basis or make a lasting change?"
     },
     "references": [
       {
@@ -10805,10 +10751,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewModel": "One editor applied thirteen council perspectives; not thirteen independent reviewers."
     },
     "collection": "field-core-fables",
-    "storyBody": "In early June, an established client calls the fictional Bridgebank Exhibition Rentals with a request: three two-day pop-ups in three cities within ten days. The company specializes in large exhibitions prepared weeks in advance. Its existing process means matching panels, finding connectors, and packing anew for each city. Sales lead Xu Heng does not promise immediately. He takes the order and the previous six weeks of inquiries to operations manager Luo Jin.\n\nSeven of twelve recent inquiries have already asked for something “smaller, faster, and movable repeatedly as one set.” The two managers first build two limited prototypes from idle aluminum frames, using only three widths and two panel types, with connectors stored in blue transit bins. They assemble, dismantle, count, and repack the sets, then have another installer rebuild them using only the labels. The first trial immediately reveals that two similar-looking connector types are easy to mix up.\n\nThe team adds dividers and shape labels to the blue bins, replenishes the missing connectors, and runs another dismantling-and-reassembly cycle. Once they confirm that the prototypes can be turned around before the next city, Xu Heng promises the client only the combinations that have actually been tested. The three-city order then moves through return and dispatch by module number, without changing the separate custom process used for large exhibitions.\n\nAfter the order, the module menu, numbered storage, and replenishment of common connectors stay in use. The company also sets a meeting every two weeks. Sales brings new inquiries, operations lays out assembly feedback, and the warehouse adds shortages and turnaround times beside them. Together they identify recurring requests the current modules cannot meet, then decide which merit a prototype budget and which should wait. Records previously scattered across three departments now come to one table. No large new team is formed, and the same records will be used at the next meeting.\n\nAt the second review, three inquiries all ask for a footprint smaller than the narrowest existing module. The team does not permanently expand the menu immediately. Instead, it uses one old frame to build a narrow prototype and finds that a stable base would require a different connector arrangement. Because there are still only three such requests, the team keeps the test record but does not purchase a full batch of new bases or change the current menu.\n\nAt month-end inventory, the blue bins and numbered frames continue serving pop-up jobs that already fit the system. Beside them, the short-cycle inquiry-review folder contains the narrow-prototype test record marked “continue observing.” Xu Heng writes in the date of the next inquiry review rather than turning an unconfirmed need into inventory in advance.",
-    "storyBodyZh": "六月初，虚构的桥岸展陈租赁公司接到老客户来电：十天内要在三个城市各做两天快闪。公司平时擅长提前数周准备的大型展会，原流程每到一城都要重新配板、找连接件、装箱。销售负责人许衡没有当场承诺，而是把这单和最近六周的询价一起拿去找运营主管罗今。\n\n十二份新询价里已有七份问过“更小、更快、同一套东西反复搬”。两人先用闲置铝框做两套有限样件，只留三种宽度、两种面板，把连接件装进蓝色周转箱。完整搭、拆、清点、装箱后，再由另一名搭建员只看编号复搭；第一次就发现两种相近连接件容易混放。\n\n团队给蓝箱加分隔和形状标签，补足短缺连接件，再跑一次拆装。确认样件能在下一城前完成周转后，许衡只向客户承诺验证过的组合。三城订单随后按编号回库、再出库，没有把大型展会的定制流程一起改掉。\n\n订单结束后，模块菜单、编号仓位和常用连接件补货照常运转。公司另定了一个双周碰头时间：销售带来新询价，运营摊开装拆反馈，仓库把缺件和周转时间记在旁边。三方逐项找出现有模块接不住、又反复被问到的需求，再决定哪项能拿到小样预算，哪项先放着。原本分散在三处的记录从此放到同一张桌上；没有另设大团队，下一次碰头也沿用这些记录。\n\n第二次复核时，三份询价都要求比现有最窄模块再少占一些地面。团队没有直接把菜单永久扩成更多规格，而是先拿一套旧框做窄版小样，发现稳定底座需要另一种连接方式。由于这类需求仍只有三份，他们把样件记录留下，却暂时没有采购整批新底座，也没有改现有菜单。\n\n月底盘点，蓝箱和编号铝框照常服务已经匹配的快闪单；旁边的“短周期询价复核”文件夹里夹着那份窄版试验记录，状态写着“继续观察”。许衡把下一轮询价日期写上去，没有提前把尚未确认的需求变成库存。",
-    "explanation": "The first order creates a module menu, numbered storage, and replenishment method as repeatable operating capabilities. The later biweekly review connects sales, operations, and warehouse information and uses prototypes to decide whether further reconfiguration is warranted.\n\nThe narrow-format requests do not automatically trigger purchasing, showing that sensing, seizing, and reconfiguring are not a mechanical three-step success formula. Persistent process improvement by itself is not necessarily a dynamic capability.",
-    "explanationZh": "首单促成模块菜单、编号仓位和补货方式，形成可重复的运营能力；随后双周复核把销售、运营、仓库的信息连起来，用小样决定是否进一步重构。\n\n窄版需求没有自动触发采购，说明感知、把握和重构并非机械三步成功法。持续流程改进本身也不必然构成动态能力。"
+    "storyBody": "Nina and Tom carried the puppet stage up to the library door. One end went through. The other hit the frame, and no amount of turning would get it in. The librarian told Nina that the other two branches had doors only a little wider. The company would get forty minutes in the room before each show. Nina looked at the row of hooks already fitted along the top. It would take two people an hour and a half to take the stage apart and put it back together.\n\nWhen they unloaded the van at the store, Tom asked, “Didn’t we get a few requests for smaller rooms last month?” Nina pulled up the emails they hadn’t found space for. There were requests for an activity room and a reading corner, the kinds of little venues they’d never agreed to play. Tom suggested trying the spare lightweight boards from the rehearsal room. They gave up one rehearsal slot and still made no promise to the library.\n\nOn the first try, Nina crouched to the height of a child in the audience. From the side she could see a row of shoes. They added a side curtain, numbered the boards and curtains, and asked two cast members who hadn’t seen the build to try. Nina used two boards to narrow the store door to the width of the narrowest branch entrance. The two cast members carried the boxes through. It took them half an hour from opening the boxes to having the stage ready. Only then did Nina write back and take the three bookings.\n\nAfter the shows, the lighter stage stayed in two boxes on the shelf near the door. The big stage still went out to halls. Each month Nina set aside half an hour for the person taking bookings to bring in new enquiries and the setup crew to tell her what had been awkward last time. Then they’d see what they could try with what they already had. In the second month there were two requests for outdoor shows. They tried the lighter stage in the yard. A gust slapped the side curtain across an actor’s face. “We’ve only had two requests so far. Let’s hold off on a new frame.” They kept the notes to look at next month if more requests came in.\n\nWhen another branch got in touch, the first thing Nina asked for was the door width. On the day of the show, the library opened its doors and two cast members walked in with a box each. Two rows of low stools waited against the wall. The stage was ready by the time the children came in.",
+    "storyBodyZh": "岑宁和唐可把木偶戏台抬到图书馆门口。一头进去了，另一头顶着门框，怎么斜都进不去。馆员告诉她，另外两个分馆的门只比这儿宽一点。演出前能用场地的时间，也只有四十分钟。岑宁望了望戏台上装好的一排挂钩。把它拆开再装，两个人要一个半小时。\n\n他们回仓库卸车时，唐可问：“上个月问小场地的，是不是也有好几个？”岑宁把几封没排进去的邮件调出来。有人问活动室，有人问阅览角，开出的都是他们以前没接过的小场地。唐可提议先拿排练室闲下来的薄木板试个样。下周的排练少排一回，他们也先不答应图书馆。\n\n第一回搭好，岑宁蹲到小观众的高度，从侧面看见一排演员的鞋。两个人又加了侧帘，给木板和帘子编了次序，喊从没装过的两位同事试。岑宁给仓库的门卡上两块木板，留出最窄的那个分馆门宽。两个人把箱子抬过来，从拆箱到台搭好，半个小时。她这才给图书馆回信，接下那三场。\n\n演完，轻台分成两箱放在靠门的货架上，大木台照常去礼堂。岑宁每月留出半小时，让接演出的人带来新询问，让装台的人讲上回哪里费劲，再看看仓库哪些东西能拿来试。第二个月，会上摆了两封问露天演出的来信。几个人带轻台去院子试，一阵风把侧帘拍到人脸上。“这才两家问，别忙着买新架子。”他们把试搭和问题记下来，下个月再看看有没有人来问。\n\n再接到一封分馆来信时，岑宁在回信里先问了门的宽度。演出那天，图书馆一开门，两名演员一人拎一只箱子走了进去。里面靠墙摆着两排小矮凳。等孩子们进来时，台已经搭起来了。",
+    "explanation": "Dynamic capabilities help an organisation notice changes worth responding to, invest in a workable response and rearrange its resources or routines as conditions change. Two boxes and a setup sequence give the company a way to play small venues from then on. Looking at requests, setup problems and spare materials together gives it a way to decide what to try next. Building a stage and being able to decide when and how to change the way you work are different abilities.",
+    "explanationZh": "动态能力指组织能根据环境和需求的变化，发现值得回应的机会，投入资源试出可行做法，并调整已有的人、工具或工作方式。两箱轻台和搭台顺序，让剧团以后能做小场地的演出。定期对照新询问、搭台经验和库存的办法，则让剧团能继续判断下一种需求要不要试、该改哪一处。搭出一座台和不断判断何时要换一种做法，是两种不同的能力。"
   },
   {
     "id": "0414-segmentation-targeting-positioning",
@@ -10820,46 +10766,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "conceptName": "Segmentation, targeting, and positioning",
     "conceptNameZh": "细分、目标选择与定位",
-    "titleZh": "灰色背景布周二要去哪里",
-    "summaryZh": "肖像工作室周中只有一套便携灯和一个助理，却同时收到求职头像、创作棚拍和28人团队照三类询问。林乔必须决定有限的周中时间优先解决哪一种需要，并把承诺做成真能交付的服务。",
+    "titleZh": "别让十八个人出门",
+    "summaryZh": "办公室要更新十八张头像。林乔只有一个助理，周二早上还有人想租棚拍三套造型。",
     "storyParagraphsZh": [
-      "周一早上，林乔的肖像工作室连续收到三封询问：求职者想要便宜、当天可取的头像；内容创作者想用三小时换多套造型；一家28人的软件公司则问，能不能让员工少离开工位，在办公室为每人拍出风格一致的头像。三封邮件都希望本周得到答复。",
-      "她把近两个月的询问按顾客真正重视的东西重新看了一遍：有人优先速度和价格，有人要创作变化与控制，公司客户更常问一致性、少离岗和统一交付。林乔只有一套便携灯、一个助理，周中能处理的片量也有限，不能把同一资源同时承诺给三种需要。",
-      "她把周二预约栏留给12–40人的小型公司团队，周三安排初选处理。服务分两档：12–30人半天，31–40人整天，每人约6分钟；确认后的修图也得在三个工作日内有可用时间，才接受预约。求职头像留在其他短时段，创作棚拍主要安排周末。想订周二三小时的创作者只能改约周末。",
-      "她在企业页面写下“在客户办公室集中完成每人的头像拍摄”，把灰/白背景、统一布光和选片标准列进服务范围。拍完的次一工作日提供统一初选，客户确认后三个工作日内交付修图成片。她把页面上的交付日期与预约栏核对后，才确认公司的预订。",
-      "28人软件公司比较了员工继续使用旧照片、28个人分批去摄影棚、以及集中上门拍摄。最终选了上门方案。周二08:30开始搭灯和灰布，09:00开拍，每人约6分钟，28人共168分钟，11:48完成首轮；留出补拍和收设备时间后，12:30前离开会议室。",
-      "拍摄后的灰色背景布卷回长袋，标签写着“团队上门／12–40人”。周三，公司收到统一初选链接。林乔回到预约栏，创作者的周末档还在，下个周二的企业半天档则留着空白，等待下一份询问；门口的个人头像价目表也没有撤下。"
+      "照片上，办公室主任被裁掉了半边肩膀，旁边还留下孩子的一只手。林乔盯着那只手看了几秒，才打开配在照片下面的邮件。「我们周五换网站，有十八个人得重拍。能不能别让他们挨个请假去你那儿？」",
+      "这两个月来找林乔拍肖像的，有人第一句就问多久能拿到，有人想慢慢试几套衣服。公司客户常问的是能不能拍得齐整一点，少耽误上班。今天十一点有个姑娘来拍求职照，赶在下午面试前拿走就好。还有一位舞蹈老师想订周二上午，在棚里拍三套造型。林乔只有一个助理，周二早上她们俩只能去一处。",
+      "她把周二上午留给公司，试着给舞蹈老师改约周末。「周末我要上课，我再问问吧。」林乔听着电话那头挂了，才给办公室回邮件：「我把灯搬过来。每个人来会议室几分钟，拍完就回去。十八张照片用同一面背景，周四交齐。」",
+      "办公室主任有过另一份报价。那间棚便宜些，但十八个人都要过去。她问清楚会议室只占一上午，开始给同事排时间。周二轮到她自己，她把手里的电话递给门边的同事，走进去拍了照片。",
+      "周四，林乔把照片交齐。第二天办公室主任点开新网页，右下角没有了孩子那只手。她往下一滑，一眼就找到了周二替她接电话的小周。"
     ],
-    "overallZh": "细分、目标选择与定位把三件事连起来：识别需要或反应不同的群体，选择优先服务谁并承担资源取舍，再用可兑现的服务能力相对替代方案建立清晰价值位置。",
+    "overallZh": "办公室要更新十八张头像。林乔只有一个助理，周二早上还有人想租棚拍三套造型。",
     "explanationParagraphsZh": [
-      "三类询问按速度价格、创作自由、一致性和少离岗等需要区分。工作室把有限周中时段、便携灯和助理优先给12–40人公司团队，并让部分长时棚拍改到周末。",
-      "定位由真实容量和交付支持：28人按6分钟/人可在半天完成拍摄，次一工作日提供初选，客户确认后三个工作日内交付成片；一次成交不能证明市场成功。"
+      "细分是看顾客分别在意什么。林乔发现有的顾客赶时间，有的想多试几种造型，公司客户则想少耽误上班，又要照片放在一起协调。目标选择是把有限的时间先留给哪一类人。定位是让这类顾客知道为何要选你：跟让十八个人分头去棚里相比，林乔能上门拍出一整套风格一致的照片。"
     ],
     "moduleZh": {
-      "intro": "从需要差异开始，经过明确资源取舍，再检查目标服务是否真的能按承诺交付并相对替代方案形成价值。",
-      "diagramTitle": "同一套灯为什么周二优先去公司会议室",
+      "intro": "同样来拍肖像，顾客想解决的事可以很不一样。",
+      "diagramTitle": "同一个周二上午，先给谁",
       "diagramSteps": [
-        "按核心需要识别三类潜在顾客",
-        "核对灯、助理、拍摄与编辑容量",
-        "选择12–40人小型公司团队作为周中优先目标",
-        "把目标需要转成可执行的时段与交付设计",
-        "让顾客相对旧照片和分批去棚等替代方案理解价值"
+        "听顾客先问什么",
+        "找出不同需要",
+        "把时间给一类人",
+        "说清这对他们有什么用",
+        "在现场把话兑现"
       ],
       "diagramStepNotes": [
-        "求职者重速度价格，创作者重变化，公司重一致性与少离岗。",
-        "一套便携灯和一个助理共用；本次周二上门，周三处理初选，确认后的修图也须预留时间。",
-        "12–30人半天、31–40人整天；长时创作棚拍主要转到周末。",
-        "28人按约6分钟/人，09:00–11:48完成首轮；次一工作日提供初选，客户确认后三个工作日内交付成片。",
-        "软件公司比较旧照片、分批去棚和上门集中拍后选择上门。"
+        "求职者赶在面试前拿照片；舞蹈老师想换三套衣服；公司想少耽误同事上班。",
+        "快取、慢慢试造型、统一拍摄，分别对应不同的使用情境。",
+        "一个助理只能跟一场。周二上午给公司，舞蹈老师便去问了别家。",
+        "跟更便宜的棚拍相比，上门拍摄少了十八趟来回，网站照片也能用同一背景。",
+        "员工轮流进会议室，周四交齐，周五新网页就用上了照片。"
       ],
       "mapping": [
-        "三封询问 → 需要和利益不同的潜在细分。",
-        "周二/周三周中档 → 目标选择占用的稀缺资源。",
-        "灰色背景长袋与便携灯 → 支撑定位的真实服务能力。",
-        "初选链接与客户确认后三个工作日内交付 → 定位承诺的可兑现输出。"
+        "两个月的不同询问 → 按顾客在意的事细分。",
+        "周二的资源安排与上门承诺 → 选择目标，并让目标顾客知道为什么值得选。"
       ],
-      "boundary": "STP不是少接订单、改口号或一次成交成功。细分需要反映有意义的需求差异，目标选择伴随资源取舍，定位必须由实际容量与服务能力支撑，并在顾客可选替代方案中理解。小批反馈不能证明市场长期成功。",
-      "reflection": "如果三个群体都愿意买单，但争用同一套灯、助理和时间，你会怎样把“先服务谁”的取舍转成目标顾客能真实感知、且团队确实交付得出的价值？"
+      "boundary": "一单成交说明这次服务和这家公司的需要匹配。其他公司是否也看重上门、这类客户多不多、服务是否赚钱，要继续观察。",
+      "reflection": "周末做蛋糕的人收到三类询问，有人下午办生日急着取，有人要和孩子一起装饰，有人给办公室订二十份。她只有一台烤箱，周六上午先做哪种，怎样说明自己的做法？"
     },
     "referencesZh": [
       {
@@ -10875,46 +10817,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持细分、目标选择与定位之间的联系，以及面向目标顾客、相对替代方案建立可信价值位置；不证明虚构案例效果或理论首创。"
       }
     ],
-    "title": "Where Should the Gray Backdrop Go on Tuesday?",
-    "summary": "A portrait studio has only one portable lighting kit and one assistant during the week, yet receives three different inquiries: a job-seeker headshot, a creative studio shoot, and individual staff headshots for a 28-person team. Lin Qiao must decide which need gets priority for limited weekday capacity and turn that choice into a service the studio can actually deliver.",
+    "title": "Eighteen People, Still at Work",
+    "summary": "An office needs eighteen new portraits. Jo has one assistant, and a dance teacher wants the studio on Tuesday morning too.",
     "storyParagraphs": [
-      "On Monday morning, Lin Qiao’s portrait studio receives three inquiries in quick succession. A job seeker wants an inexpensive headshot available the same day; a content creator wants a three-hour studio session with several looks; and a 28-person software company asks whether employees can stay close to their desks and still get consistent individual staff headshots taken at the office. All three want an answer that week.",
-      "Lin Qiao reviews the last two months of inquiries according to what customers actually value. Some prioritize speed and price, some want creative variety and control, while company clients more often ask for consistency, less time away from work, and unified delivery. She has only one portable lighting kit, one assistant, and a limited weekday editing workload, so she cannot promise the same scarce resources to all three needs at once.",
-      "She reserves the Tuesday booking slot for small company teams of 12–40 people and Wednesday for preparing proofs. There are two tiers: a half day for 12–30 people and a full day for 31–40, at about six minutes each. She accepts a booking only if editing time is also available within three business days after confirmation. Job-seeker headshots stay in other short slots, while creative shoots mainly move to weekends. The creator seeking three hours on Tuesday has to move to the weekend.",
-      "On the company page, she writes that each employee’s headshot will be taken at the client’s office, listing gray or white backdrops, consistent lighting and a common selection standard. Proofs arrive the next business day after the shoot; retouched final images arrive within three business days after client confirmation. She checks those delivery dates against her booking calendar before confirming the company’s reservation.",
-      "The 28-person software company compares three alternatives: continuing to use employees’ old photos, sending 28 people to a studio in separate trips, or arranging one concentrated on-site session. It chooses the on-site option. On Tuesday, Lin Qiao begins setting up lights and the gray backdrop at 08:30 and starts shooting at 09:00. At about six minutes per person, 28 people take 168 minutes, so the first pass finishes at 11:48. After leaving time for retakes and packing equipment, the team clears the meeting room before 12:30.",
-      "After the shoot, the gray backdrop is rolled into its long bag, labeled “On-site teams / 12–40 people.” On Wednesday, the company receives the proofing link. Back at her calendar, Lin Qiao keeps the creator’s weekend appointment; the next Tuesday half-day corporate slot remains blank, awaiting another inquiry. The individual-headshot price list still hangs at the studio entrance."
+      "The office manager had lost half a shoulder in the crop, but a child’s hand was still there beside her. Jo stared at the hand for a few seconds before opening the email below the photo. “Our new site goes up on Friday. Eighteen people need new photos. Is there a way to do this without sending them all out to your studio?”",
+      "Over the past two months, some people had asked how soon they could get a portrait. Others wanted time to try on a few outfits. Offices usually asked for matching photos with as little time off the job as possible. A woman was coming in at eleven that morning for a headshot she could take to her afternoon interview. A dance teacher wanted the studio on Tuesday morning for three different looks. Jo had one assistant, and the two of them could spend Tuesday morning in only one place.",
+      "She saved Tuesday morning for the office and offered the dance teacher a weekend slot. “I teach at weekends. I’ll try somewhere else.” The call ended. Jo wrote back to the office. “I can bring the lights over. Each person comes into the meeting room for a few minutes, then goes straight back. Everyone gets the same background, and I’ll have all eighteen photos to you on Thursday.”",
+      "The manager had another offer from a cheaper studio, but all eighteen people would have to go there. Once she knew Jo needed the meeting room for only a morning, she started giving people times. When her own turn came on Tuesday, she handed the office phone to a colleague by the door and went in to have her picture taken.",
+      "Jo sent the full set on Thursday. The next day, the office manager opened the new site. The child’s hand was gone from the corner of her photo. She scrolled down and spotted Claire, who’d covered the phone for her."
     ],
-    "overall": "Segmentation, targeting, and positioning connect three decisions: identify groups with different needs or responses, choose whom to serve first while accepting real resource trade-offs, and use deliverable service capabilities to establish a clear value position relative to alternatives.",
+    "overall": "An office needs eighteen new portraits. Jo has one assistant, and a dance teacher wants the studio on Tuesday morning too.",
     "explanationParagraphs": [
-      "The three inquiry types differ in needs such as speed and price, creative freedom, consistency, and reduced time away from work. The studio prioritizes limited weekday time, the portable lights, and the assistant for 12–40-person company teams, moving some long creative sessions to weekends.",
-      "Positioning is supported by actual capacity and delivery: 28 people at six minutes each fit the half-day shoot, with proofs the next business day and retouched final images within three business days after client confirmation. One sale does not prove market success."
+      "Segmentation means looking for meaningful differences in what customers want. Some of Jo’s customers need a photo quickly, some want time to try different looks, and offices need a consistent set with as little time away from work as possible. Targeting means deciding which group to prioritize with limited resources. Positioning gives that group a reason to choose the offer: Jo can make a matching set on-site instead of sending eighteen people to a studio."
     ],
     "module": {
-      "intro": "Start with differences in customer needs, make an explicit resource trade-off, then check whether the target service can actually deliver its promise and create value relative to alternatives.",
-      "diagramTitle": "Why the Same Lighting Kit Goes to the Company Meeting Room on Tuesday",
+      "intro": "People can book a portrait for very different reasons.",
+      "diagramTitle": "Who Gets Tuesday Morning?",
       "diagramSteps": [
-        "Identify three potential customer groups by their core needs",
-        "Check the studio’s lighting, assistant, shooting, and editing capacity",
-        "Choose 12–40-person small company teams as the weekday priority",
-        "Turn the target need into executable scheduling and delivery design",
-        "Help customers understand the value relative to old photos and separate studio trips"
+        "Listen to what people ask first",
+        "Distinguish the different needs",
+        "Give the time to one group",
+        "State why the offer suits them",
+        "Deliver what was promised"
       ],
       "diagramStepNotes": [
-        "Job seekers emphasize speed and price, creators emphasize variety, and companies emphasize consistency and less time away from work.",
-        "One portable lighting kit and one assistant are shared resources; this booking uses Tuesday for the shoot, Wednesday for proofs, and reserved editing time after confirmation.",
-        "12–30 people fit a half day and 31–40 a full day; long creative studio sessions are mainly shifted to weekends.",
-        "For 28 people at about six minutes each, the first pass runs 09:00–11:48; proofs arrive the next business day and retouched final images within three business days after client confirmation.",
-        "The software company compares old photos, separate studio trips, and concentrated on-site photography before choosing the on-site option."
+        "The job seeker needs hers before an interview. The dance teacher wants three outfits. The office wants little time away from work.",
+        "Quick turnaround, room to experiment and consistency on-site matter in different situations.",
+        "Jo’s one assistant can cover one shoot. Tuesday morning goes to the office, and the teacher will look elsewhere.",
+        "The studio alternative is cheaper. An on-site shoot saves eighteen trips and gives the staff photos a matching backdrop.",
+        "Employees take turns in the meeting room. The whole set arrives on Thursday and goes on the site Friday."
       ],
       "mapping": [
-        "Three inquiries → potential segments with different needs and benefits sought.",
-        "Tuesday/Wednesday weekday slots → scarce resources consumed by the targeting decision.",
-        "Gray backdrop bag + portable lighting kit → real service capability supporting the position.",
-        "Proofing link and final delivery within three business days after client confirmation → deliverable outputs behind the positioning promise."
+        "Two months of differing requests → Group customers by what matters to them.",
+        "Tuesday’s schedule and the on-site offer → Choose a target and give that group a reason to choose you."
       ],
-      "boundary": "STP is not merely taking fewer orders, changing a slogan, or succeeding with one sale. Segmentation must reflect meaningful differences in needs or responses, targeting requires resource trade-offs, and positioning must be supported by real capacity and service capability and understood relative to customer alternatives. Small-scale feedback does not prove long-term market success.",
-      "reflection": "If three groups are all willing to buy but compete for the same lighting kit, assistant, and time, how would you turn the trade-off in “whom to serve first” into value that target customers can actually perceive and the team can genuinely deliver?"
+      "boundary": "This booking shows the offer suited one office. It leaves open how many other offices value on-site work and whether the service is profitable.",
+      "reflection": "A baker hears from people who need a cake this afternoon, parents who want to decorate one with their children and an office that wants twenty portions. With one oven, who could the baker serve on Saturday morning, and what would make the offer clear?"
     },
     "references": [
       {
@@ -10955,10 +10893,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "review": "law-business-science-mixed-13-pdc-a-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "On Monday morning, Lin Qiao’s portrait studio receives three inquiries in quick succession. A job seeker wants an inexpensive headshot available the same day; a content creator wants a three-hour studio session with several looks; and a 28-person software company asks whether employees can stay close to their desks and still get consistent individual staff headshots taken at the office. All three want an answer that week.\n\nLin Qiao reviews the last two months of inquiries according to what customers actually value. Some prioritize speed and price, some want creative variety and control, while company clients more often ask for consistency, less time away from work, and unified delivery. She has only one portable lighting kit, one assistant, and a limited weekday editing workload, so she cannot promise the same scarce resources to all three needs at once.\n\nShe reserves the Tuesday booking slot for small company teams of 12–40 people and Wednesday for preparing proofs. There are two tiers: a half day for 12–30 people and a full day for 31–40, at about six minutes each. She accepts a booking only if editing time is also available within three business days after confirmation. Job-seeker headshots stay in other short slots, while creative shoots mainly move to weekends. The creator seeking three hours on Tuesday has to move to the weekend.\n\nOn the company page, she writes that each employee’s headshot will be taken at the client’s office, listing gray or white backdrops, consistent lighting and a common selection standard. Proofs arrive the next business day after the shoot; retouched final images arrive within three business days after client confirmation. She checks those delivery dates against her booking calendar before confirming the company’s reservation.\n\nThe 28-person software company compares three alternatives: continuing to use employees’ old photos, sending 28 people to a studio in separate trips, or arranging one concentrated on-site session. It chooses the on-site option. On Tuesday, Lin Qiao begins setting up lights and the gray backdrop at 08:30 and starts shooting at 09:00. At about six minutes per person, 28 people take 168 minutes, so the first pass finishes at 11:48. After leaving time for retakes and packing equipment, the team clears the meeting room before 12:30.\n\nAfter the shoot, the gray backdrop is rolled into its long bag, labeled “On-site teams / 12–40 people.” On Wednesday, the company receives the proofing link. Back at her calendar, Lin Qiao keeps the creator’s weekend appointment; the next Tuesday half-day corporate slot remains blank, awaiting another inquiry. The individual-headshot price list still hangs at the studio entrance.",
-    "storyBodyZh": "周一早上，林乔的肖像工作室连续收到三封询问：求职者想要便宜、当天可取的头像；内容创作者想用三小时换多套造型；一家28人的软件公司则问，能不能让员工少离开工位，在办公室为每人拍出风格一致的头像。三封邮件都希望本周得到答复。\n\n她把近两个月的询问按顾客真正重视的东西重新看了一遍：有人优先速度和价格，有人要创作变化与控制，公司客户更常问一致性、少离岗和统一交付。林乔只有一套便携灯、一个助理，周中能处理的片量也有限，不能把同一资源同时承诺给三种需要。\n\n她把周二预约栏留给12–40人的小型公司团队，周三安排初选处理。服务分两档：12–30人半天，31–40人整天，每人约6分钟；确认后的修图也得在三个工作日内有可用时间，才接受预约。求职头像留在其他短时段，创作棚拍主要安排周末。想订周二三小时的创作者只能改约周末。\n\n她在企业页面写下“在客户办公室集中完成每人的头像拍摄”，把灰/白背景、统一布光和选片标准列进服务范围。拍完的次一工作日提供统一初选，客户确认后三个工作日内交付修图成片。她把页面上的交付日期与预约栏核对后，才确认公司的预订。\n\n28人软件公司比较了员工继续使用旧照片、28个人分批去摄影棚、以及集中上门拍摄。最终选了上门方案。周二08:30开始搭灯和灰布，09:00开拍，每人约6分钟，28人共168分钟，11:48完成首轮；留出补拍和收设备时间后，12:30前离开会议室。\n\n拍摄后的灰色背景布卷回长袋，标签写着“团队上门／12–40人”。周三，公司收到统一初选链接。林乔回到预约栏，创作者的周末档还在，下个周二的企业半天档则留着空白，等待下一份询问；门口的个人头像价目表也没有撤下。",
-    "explanation": "The three inquiry types differ in needs such as speed and price, creative freedom, consistency, and reduced time away from work. The studio prioritizes limited weekday time, the portable lights, and the assistant for 12–40-person company teams, moving some long creative sessions to weekends.\n\nPositioning is supported by actual capacity and delivery: 28 people at six minutes each fit the half-day shoot, with proofs the next business day and retouched final images within three business days after client confirmation. One sale does not prove market success.",
-    "explanationZh": "三类询问按速度价格、创作自由、一致性和少离岗等需要区分。工作室把有限周中时段、便携灯和助理优先给12–40人公司团队，并让部分长时棚拍改到周末。\n\n定位由真实容量和交付支持：28人按6分钟/人可在半天完成拍摄，次一工作日提供初选，客户确认后三个工作日内交付成片；一次成交不能证明市场成功。"
+    "storyBody": "The office manager had lost half a shoulder in the crop, but a child’s hand was still there beside her. Jo stared at the hand for a few seconds before opening the email below the photo. “Our new site goes up on Friday. Eighteen people need new photos. Is there a way to do this without sending them all out to your studio?”\n\nOver the past two months, some people had asked how soon they could get a portrait. Others wanted time to try on a few outfits. Offices usually asked for matching photos with as little time off the job as possible. A woman was coming in at eleven that morning for a headshot she could take to her afternoon interview. A dance teacher wanted the studio on Tuesday morning for three different looks. Jo had one assistant, and the two of them could spend Tuesday morning in only one place.\n\nShe saved Tuesday morning for the office and offered the dance teacher a weekend slot. “I teach at weekends. I’ll try somewhere else.” The call ended. Jo wrote back to the office. “I can bring the lights over. Each person comes into the meeting room for a few minutes, then goes straight back. Everyone gets the same background, and I’ll have all eighteen photos to you on Thursday.”\n\nThe manager had another offer from a cheaper studio, but all eighteen people would have to go there. Once she knew Jo needed the meeting room for only a morning, she started giving people times. When her own turn came on Tuesday, she handed the office phone to a colleague by the door and went in to have her picture taken.\n\nJo sent the full set on Thursday. The next day, the office manager opened the new site. The child’s hand was gone from the corner of her photo. She scrolled down and spotted Claire, who’d covered the phone for her.",
+    "storyBodyZh": "照片上，办公室主任被裁掉了半边肩膀，旁边还留下孩子的一只手。林乔盯着那只手看了几秒，才打开配在照片下面的邮件。「我们周五换网站，有十八个人得重拍。能不能别让他们挨个请假去你那儿？」\n\n这两个月来找林乔拍肖像的，有人第一句就问多久能拿到，有人想慢慢试几套衣服。公司客户常问的是能不能拍得齐整一点，少耽误上班。今天十一点有个姑娘来拍求职照，赶在下午面试前拿走就好。还有一位舞蹈老师想订周二上午，在棚里拍三套造型。林乔只有一个助理，周二早上她们俩只能去一处。\n\n她把周二上午留给公司，试着给舞蹈老师改约周末。「周末我要上课，我再问问吧。」林乔听着电话那头挂了，才给办公室回邮件：「我把灯搬过来。每个人来会议室几分钟，拍完就回去。十八张照片用同一面背景，周四交齐。」\n\n办公室主任有过另一份报价。那间棚便宜些，但十八个人都要过去。她问清楚会议室只占一上午，开始给同事排时间。周二轮到她自己，她把手里的电话递给门边的同事，走进去拍了照片。\n\n周四，林乔把照片交齐。第二天办公室主任点开新网页，右下角没有了孩子那只手。她往下一滑，一眼就找到了周二替她接电话的小周。",
+    "explanation": "Segmentation means looking for meaningful differences in what customers want. Some of Jo’s customers need a photo quickly, some want time to try different looks, and offices need a consistent set with as little time away from work as possible. Targeting means deciding which group to prioritize with limited resources. Positioning gives that group a reason to choose the offer: Jo can make a matching set on-site instead of sending eighteen people to a studio.",
+    "explanationZh": "细分是看顾客分别在意什么。林乔发现有的顾客赶时间，有的想多试几种造型，公司客户则想少耽误上班，又要照片放在一起协调。目标选择是把有限的时间先留给哪一类人。定位是让这类顾客知道为何要选你：跟让十八个人分头去棚里相比，林乔能上门拍出一整套风格一致的照片。"
   },
   {
     "id": "0414-signaling",
@@ -10968,47 +10906,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Marketing and advertising",
     "fieldTitleZh": "市场营销与广告",
     "mode": "concept-fable",
-    "title": "The Sixty-Day Card Behind the Invoice",
-    "summary": "Cheng Mo worries that a rebuilt wheel may send him back to the workshop a few weeks later. The quotes differ by €6, and one comes with a sixty-day service card.",
+    "title": "Half an Hour Next Wednesday",
+    "summary": "The wheels on both repair stands spin straight. Then Ben sees a rider book a half-hour with a card, taking a slot the shop could have charged for.",
     "storyParagraphs": [
-      "Cheng Mo’s commuter-bike rear wheel starts wobbling again. He pushes it to two neighboring workshops for rebuilding quotes: €78 at Shop A, €72 at Shop B. Either can finish before Monday’s commute. The freshly adjusted wheels on their stands look straight. What worries him is taking time off to return a few weeks later, and he cannot tell at purchase which wheel will stay steadier.",
-      "When writing the quote, Shop A’s technician takes a sixty-day service card from a drawer: one free re-truing if needed under normal commuting use. Cheng Mo asks whether it costs extra. It is included in the €78 and redeemed under those commuting terms. The technician fills in an order identifier, expiry date, and booking number, leaving the wheel number until collection. A duplicate stays at the shop, so a return visit will not require explaining the arrangement again to a different person.",
-      "After closing, Shop A’s owner circles a return slot in next week’s booking sheet. Its full rebuilding process allows an extra half-day for rechecking, and its internal schedule budgets one return per ten orders. Adjustment uses no replacement parts, and wages are already paid by the shift. With bookings currently full, a free half-hour displaces an €18 paid adjustment. The owner crosses out that saleable slot and clips ten service-card duplicates behind the sheet.",
-      "Next door, Shop B is considering the same promise. Its urgent rebuilding process leaves out one later recheck, and its internal scheduling budget allows five returns per ten orders. Both shops are busy; Shop B also uses no additional adjustment parts and pays wages by the shift. An extra €6 per order would require giving up five €18 slots. The owner keeps the €72 quote and attaches a booking sheet for separately paid aftercare.",
-      "Cheng Mo knows neither shop’s planning budget. Returning the next day, he asks Shop A whether it will still honor the card if the wheel needs adjustment within sixty days. The technician shows him the duplicate and confirms that the shop will arrange the slot. Cheng Mo initially treated it as a service extra. Now the willingness to carry return work on the shop’s own account seems a clue worth considering. He chooses Shop A and saves its number.",
-      "On Saturday, the technician adds the wheel number to the card and has Cheng Mo sign its duplicate, then staples his copy behind the €78 invoice. Cheng Mo saves the booking number, puts the invoice in his bike bag, and pushes the bike over the threshold. The technician files the matching duplicate in the clear pocket behind next week’s booking sheet. The return slot that could have been sold is still circled."
+      "Ben pushed his bike to the curb and spun the back wheel. Before it made a full turn, the rim brushed a brake pad. He needed the bike for work on Monday. Both shops on the corner could rebuild the wheel by Saturday. The wheels they’d just finished spun straight in both shops.",
+      "At €78, one shop charged six euros more. The mechanic showed Ben a blank service card. “Sixty days. If the wheel goes out of true on your usual commute, we’ll adjust it once for free. Ring this number to book.” Ben didn’t say yes. The last time he’d taken the bike back, he’d waited through his whole lunch break without getting it looked at.",
+      "A rider came in and handed over an identical card. The mechanic turned to next Wednesday and gave her half past four. Then someone phoned for a price on a wheel adjustment and asked for the same time. The mechanic glanced at his diary. “Eighteen euros. Half past four’s just gone. Can you do five?” He clipped the card beside the half-past-four entry.",
+      "That shop kept one slot open each week for riders coming back with a card. The mechanic gave wheels a final check before handing them over. Of the last ten rebuilds, one had come back for an adjustment. The shop next door did rush jobs and skipped that last check. Its owner looked through his diary. Four of his last ten rebuilds had come back. He’d thought about including an adjustment too. Four half-hours he could have sold would cost him more than charging six euros extra for each of the ten jobs. He kept his quote at €72, with any later adjustment charged separately.",
+      "Ben hadn’t seen those records. He’d seen the mechanic give the rider with the card the half-past-four slot and offer five to the caller willing to pay €18. He went back to the first shop and asked the mechanic to put the expiry date on his card.",
+      "When Ben picked up the bike on Saturday, the mechanic added the wheel number. Ben dialled the number on the card. The phone rang behind the counter. He hung up and slipped the card into his bike bag."
     ],
-    "overall": "Signaling occurs under information asymmetry when an informed party voluntarily chooses an observable, enforceable action that leads the other side to update a judgment about hidden quality. The action can be informative when its expected cost or net benefit differs across potential types.",
+    "overall": "The wheels on both repair stands spin straight. Then Ben sees a rider book a half-hour with a card, taking a slot the shop could have charged for.",
     "conceptName": "Signaling",
     "explanationParagraphs": [
-      "The scheduling figures are assumed: with the same extra €6 per order, one or five returns per ten orders displace €18 or €90 in paid slots. The two hidden processes therefore carry different expected slot costs for the same promise.",
-      "The buyer cannot see those budgets, but can observe a numbered commitment and how to redeem it, using them to make a limited update about expected return work. The promise also has service value and can be imitated; buying is not proof of quality. This is not a complete profit or equilibrium model."
+      "Before paying, Ben cannot see how a wheel will hold up after weeks of commuting. One free adjustment within sixty days has practical value and may also signal quality. A shop that sees frequent returns gives up more work to honour it. Using the last ten rebuilds as a rough guide, and assuming each free visit displaces an €18 job, one return would cost €18 in forgone sales. Four would cost €72, more than the €60 extra from adding €6 to ten quotes."
     ],
     "module": {
-      "intro": "A credible signal must be observable and enforceable, and its expected cost or net benefit must differ across possible hidden types.",
-      "diagramTitle": "How a €6 Service Difference Can Carry a Future Workshop-Slot Commitment",
+      "intro": "Ben can observe what a shop is willing to commit to, even though he cannot see how the wheel will hold up.",
+      "diagramTitle": "The Slot Behind the Card",
       "diagramSteps": [
-        "Start with wheel stability that the buyer cannot directly observe at purchase",
-        "Have the seller voluntarily add a sixty-day free-adjustment commitment",
-        "Map that commitment to a real paid workshop slot",
-        "Compare expected commitment cost under different return frequencies",
-        "Let the buyer update the decision while preserving other preferences and uncertainty"
+        "Notice what is hard to see",
+        "Put the promise in writing",
+        "Watch the shop honour it",
+        "Compare the cost of the same promise",
+        "Use the clue with care"
       ],
       "diagramStepNotes": [
-        "A newly rebuilt wheel does not reveal whether it will loosen again after several weeks.",
-        "Shop A writes one free adjustment within 60 days, plus the wheel number, expiry, and booking path, into the order.",
-        "The story assumes full bookings, no extra adjustment parts, and wages fixed by the shift; each free half-hour displaces an €18 paid adjustment.",
-        "For ten orders, the same €6 premium adds €60; one return displaces €18, five displace €90. This compares only the promise’s expected slot cost.",
-        "After checking the promise and duplicate, Cheng Mo treats the shop’s willingness to carry return work as a clue. It also has service value and is not proof of quality."
+        "Both newly rebuilt wheels look straight. Ben cares about what happens after weeks of commuting.",
+        "The card offers one free adjustment within sixty days and gives a number to book it.",
+        "A card holder gets half past four, a slot the shop could have sold for €18.",
+        "With one return or four among ten rebuilds, the shops would give up €18 or €72 in saleable time.",
+        "Ben sees a card honoured and checks his own expiry date and phone number. He has not seen the workshops’ records."
       ],
       "mapping": [
-        "Sixty-day service card → a voluntary observable commitment by the seller.",
-        "€18 adjustment slot → the real opportunity cost when the promise is redeemed.",
-        "€6 price difference → added revenue toward the promise, without calculating all rebuilding costs or total profit.",
-        "Different wheel-building processes → hidden differences related to expected short-term return work."
+        "A booking diary and working phone number → An observable commitment.",
+        "More wheels returning means more free slots → The cost of the same signal can differ across sellers."
       ],
-      "boundary": "Return budgets, full bookings, and fixed wages are story assumptions, not measured craft data. The figures compare only expected slot costs, not all costs or profits. Other types can imitate the card or offer it for reasons such as reputation; high-quality shops can decline it. Buyers must also consider whether it can be honored, and cannot infer certain quality or a market equilibrium from one card.",
-      "reflection": "If the same free commitment only occasionally consumes a slot for one process but frequently consumes a slot for another, why might it carry information? Under what conditions would that information be weak?"
+      "boundary": "Ten recent jobs are a small sample, and the time might not always have sold. A warranty can have value without proving quality. If it is easy to evade or just as cheap to offer at either shop, it tells the buyer less.",
+      "reflection": "Two shops can repair a backpack in a day. One will restitch it at no charge if the seam opens within a month. What could show that the promise carries weight, and which shop might find it harder to keep?"
     },
     "references": [
       {
@@ -11024,47 +10959,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the author’s retrospective discussion of unobservable traits, observable actions, type-related differences in cost or net benefit, and the limits of signaling."
       }
     ],
-    "titleZh": "发票后面的六十天卡",
-    "summaryZh": "程墨怕重编的车轮过几周又得返店。两份报价差6欧元，一张发票后面还订着六十天服务卡。",
+    "titleZh": "下周三那半小时",
+    "summaryZh": "两家店架上的车轮都转得很直。程墨看到有人递出一张卡，把原本能收费的半小时订走了。",
     "storyParagraphsZh": [
-      "程墨的通勤车后轮又开始轻轻摆动。他把车推到两家相邻的工作室，都问了重新编轮的价钱：甲店78欧元，乙店72欧元，两家都能赶上周一通勤。维修架上的轮子刚调完，看着都直。他担心的是骑几周后又得请假回来，偏偏下单时看不出哪只会更稳。",
-      "甲店技师开报价单时，从抽屉拿出六十天服务卡，写下正常通勤中需要重新校正可免费一次。程墨问是否要另外买卡，技师说已经在78欧元里，按正常通勤条款兑现。订单号、到期日和预约电话一起填上，轮组号留到交车时补，副联归店里；回来时不必换个人就重新讲一遍。",
-      "当天打烊后，甲店老板在下周预约表里圈了一个回调位置。店里做完整编轮时多留半天复查，内部排期按十单留一次回调估算。校正不用添零件，工资已按班付；最近预约满，一个免费半小时就会挤掉一笔18欧元的付费校正。老板划掉那个可售时段，把十张服务卡副联夹在表后。",
-      "隔壁乙店也在算能不能包这项服务。它给急修用的编轮流程少留一次后续复查，内部排期按十单可能回调五次来留位。两家都忙，乙店校正也不添零件，工资同样按班付。若每单只多收6欧元，却要让出五个18欧元时段，这笔服务不好承接。老板保留72欧元报价，另夹一张按次付费的售后预约单。",
-      "程墨不知道两家的排期预算。他第二天回来问甲店，六十天内需要再调，是不是仍认订单上的卡。技师把预约副联拿给他核对，回答还是自己安排工位。程墨原先只把它当赠送售后，此时才觉得：愿意先把回调时段算在自己账里，至少是一条值得考虑的线索。他选了甲店，也把电话存进手机。",
-      "周六取车，技师把轮组号补到服务卡上，让程墨在副联上签收，再把正联订在78欧元发票后。程墨存好预约电话，把发票塞进车包，推车越过门槛。技师收回同号副联，放进下周预约表后的透明夹袋；那一个原可收费的回调时段，还圈在表上。"
+      "程墨把车推到路边，转了转后轮。还没转满一圈，轮圈就蹭了一下刹车片。他周一还得骑它去上班。街口两家车店都能重新编好这个轮子，周六就取车。柜台旁刚修好的轮子转起来也都不晃。",
+      "报价七十八欧元的那家贵六块。技师给他看了张空白卡。「六十天里你照常通勤，车轮要是又偏了，我们免费校一次。按这个号码约。」程墨没急着答应。上次他把车推回店里，等到午休结束也没轮上。",
+      "一个骑车来的姑娘把同样的卡递到柜台。技师翻到下周三，说四点半就能来。紧接着有人打电话来问校轮多少钱，也想约四点半。技师看了眼预约簿：「十八欧。四点半刚约掉，你能五点来吗？」他把那张卡夹在四点半那一行。",
+      "那家店每周先留一格给持卡回来的人。技师交车前会再检查一遍，最近十只重新编过的轮子，有一只回来校过。隔壁店接的是急单，交得快，少一次复查。老板翻了翻自己的簿子，最近十只里有四只回来。他也考虑过包一次校轮。四个原本能收费的半小时，比十单各多收六欧元还贵。他还是把报价写成七十二欧元，回来再调另付。",
+      "程墨没看过两家这些记录。他只看见技师把下周三四点半留给持卡的姑娘，把愿意付十八欧元的人约在五点。他回到第一家，让技师把到期日写在卡上。",
+      "周六取车时，技师填上了轮组号。程墨照着卡上的电话回拨了一声，柜台那头响了起来。他挂了电话，把卡塞进车包。"
     ],
-    "overallZh": "信号传递发生在信息不对称下：知情一方主动选择可观察、可兑现的行动，使另一方更新对不可见品质的判断。行动是否有信息量取决于不同潜在类型承担它的预期成本或净收益是否不同。",
+    "overallZh": "两家店架上的车轮都转得很直。程墨看到有人递出一张卡，把原本能收费的半小时订走了。",
     "conceptNameZh": "信号传递",
     "explanationParagraphsZh": [
-      "这里的排期数字是假设：同样每单增加6欧元，十单回调一次或五次，分别占用18或90欧元付费时段。两种隐藏流程承担同一承诺的预计工位代价不同。",
-      "顾客看不到这些预算，但可观察编号承诺和兑现入口，并据此有限地更新对回调负担的判断。承诺也有服务价值，可被模仿，购买不是质量证明；这不是完整利润或均衡模型。"
+      "顾客下单前，看不出车轮几周后还稳不稳。六十天内免费校一次是一项实际服务，也可能传递质量信息。店里若经常得返工，同样的承诺就要占去更多工位。故事将十单当作粗略估算，假定每次免费回调原本都可收十八欧元。一家若回来一次，占去十八欧元。另一家若回来四次，占去七十二欧元，超过十单合计多收的六十欧元。"
     ],
     "moduleZh": {
-      "intro": "可信信号要是可观察、可兑现的行动，并因隐藏类型不同而具有不同的预期成本或净收益。",
-      "diagramTitle": "6欧元服务价差怎样对应未来回调工位",
+      "intro": "顾客看不到以后的车轮，可以观察店家愿意承担什么。",
+      "diagramTitle": "一张卡占掉哪个工位",
       "diagramSteps": [
-        "顾客面对短期内无法直接观察的轮组稳定度",
-        "卖方主动写入60天免费校正承诺",
-        "把承诺对应到真实可收费工位",
-        "比较不同回调频率下的预期承担成本",
-        "顾客据此更新判断但保留其他偏好与不确定性"
+        "当下看不出以后",
+        "把承诺写到卡上",
+        "看一次真实兑现",
+        "比较承担承诺的代价",
+        "带着有限线索做选择"
       ],
       "diagramStepNotes": [
-        "刚编好的轮子外观看不出几周后是否容易重新松动。",
-        "甲店把一次免费校正、编号、到期日和预约入口写进订单。",
-        "故事设定预约已满、校正无新增零件且工资按班固定；每次免费半小时挤掉一笔18欧元付费校正。",
-        "同样十单各增价6欧元共60；回调一次占18，回调五次占90，仅比较承诺的预计工位代价。",
-        "程墨核对承诺及副联后，把店家愿意承担回调作为线索；它仍有服务价值且不是质量证明。"
+        "两家刚修好的轮子都转得直。程墨在意的是通勤几周以后。",
+        "六十天内若再次偏轮，按卡预约免费校一次。",
+        "持卡顾客拿到四点半。同一个时段本可以接十八欧元的活。",
+        "按近期十单估一回和四回，回调占去的工位价值分别为十八和七十二欧元。",
+        "程墨没见过两家账，只见到一回承诺兑现，并核对了自己卡的日期和电话。"
       ],
       "mapping": [
-        "六十天服务卡 → 卖方主动选择的可观察承诺。",
-        "18欧元工位 → 承诺兑现时的现实机会成本。",
-        "6欧元价差 → 用于承担承诺的额外收入，未计算完整编轮成本或总利润。",
-        "不同编轮流程 → 与短期回调工作量相关的隐藏差异。"
+        "预约簿和可用电话 → 顾客可以核对的承诺。",
+        "回来的轮子越多，少收钱的半小时越多 → 同一信号由不同的店承担，代价可能不同。"
       ],
-      "boundary": "回调预算、满额预约和固定工资都是故事假设，不是实际工艺数据。数字只比较承诺的预计工位代价，未计算完整成本和利润。其他类型也可模仿或因声誉等原因提供，高品质店也可不提供；消费者只能结合兑现能力等信息更新判断，不能凭一张卡确定质量或市场均衡。",
-      "reflection": "如果同一份免费承诺对一种工艺只偶尔占用工位、对另一种工艺却经常占用工位，为什么它可能传递信息？在哪些情况下这种信息会很弱？"
+      "boundary": "旧记录样本小，工位也未必总能卖出去。售后利于买家，但买贵了或拿到一张卡，都无法保证质量。条款难兑现或两家成本相近时，卡传递的质量信息会变少。",
+      "reflection": "两家修书包的店都能当天交货，一家承诺缝线一个月内开裂就免费重缝。顾客怎样知道这项承诺有分量？对哪家店来说，这句话可能更难兑现？"
     },
     "referencesZh": [
       {
@@ -11095,10 +11027,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Cheng Mo’s commuter-bike rear wheel starts wobbling again. He pushes it to two neighboring workshops for rebuilding quotes: €78 at Shop A, €72 at Shop B. Either can finish before Monday’s commute. The freshly adjusted wheels on their stands look straight. What worries him is taking time off to return a few weeks later, and he cannot tell at purchase which wheel will stay steadier.\n\nWhen writing the quote, Shop A’s technician takes a sixty-day service card from a drawer: one free re-truing if needed under normal commuting use. Cheng Mo asks whether it costs extra. It is included in the €78 and redeemed under those commuting terms. The technician fills in an order identifier, expiry date, and booking number, leaving the wheel number until collection. A duplicate stays at the shop, so a return visit will not require explaining the arrangement again to a different person.\n\nAfter closing, Shop A’s owner circles a return slot in next week’s booking sheet. Its full rebuilding process allows an extra half-day for rechecking, and its internal schedule budgets one return per ten orders. Adjustment uses no replacement parts, and wages are already paid by the shift. With bookings currently full, a free half-hour displaces an €18 paid adjustment. The owner crosses out that saleable slot and clips ten service-card duplicates behind the sheet.\n\nNext door, Shop B is considering the same promise. Its urgent rebuilding process leaves out one later recheck, and its internal scheduling budget allows five returns per ten orders. Both shops are busy; Shop B also uses no additional adjustment parts and pays wages by the shift. An extra €6 per order would require giving up five €18 slots. The owner keeps the €72 quote and attaches a booking sheet for separately paid aftercare.\n\nCheng Mo knows neither shop’s planning budget. Returning the next day, he asks Shop A whether it will still honor the card if the wheel needs adjustment within sixty days. The technician shows him the duplicate and confirms that the shop will arrange the slot. Cheng Mo initially treated it as a service extra. Now the willingness to carry return work on the shop’s own account seems a clue worth considering. He chooses Shop A and saves its number.\n\nOn Saturday, the technician adds the wheel number to the card and has Cheng Mo sign its duplicate, then staples his copy behind the €78 invoice. Cheng Mo saves the booking number, puts the invoice in his bike bag, and pushes the bike over the threshold. The technician files the matching duplicate in the clear pocket behind next week’s booking sheet. The return slot that could have been sold is still circled.",
-    "storyBodyZh": "程墨的通勤车后轮又开始轻轻摆动。他把车推到两家相邻的工作室，都问了重新编轮的价钱：甲店78欧元，乙店72欧元，两家都能赶上周一通勤。维修架上的轮子刚调完，看着都直。他担心的是骑几周后又得请假回来，偏偏下单时看不出哪只会更稳。\n\n甲店技师开报价单时，从抽屉拿出六十天服务卡，写下正常通勤中需要重新校正可免费一次。程墨问是否要另外买卡，技师说已经在78欧元里，按正常通勤条款兑现。订单号、到期日和预约电话一起填上，轮组号留到交车时补，副联归店里；回来时不必换个人就重新讲一遍。\n\n当天打烊后，甲店老板在下周预约表里圈了一个回调位置。店里做完整编轮时多留半天复查，内部排期按十单留一次回调估算。校正不用添零件，工资已按班付；最近预约满，一个免费半小时就会挤掉一笔18欧元的付费校正。老板划掉那个可售时段，把十张服务卡副联夹在表后。\n\n隔壁乙店也在算能不能包这项服务。它给急修用的编轮流程少留一次后续复查，内部排期按十单可能回调五次来留位。两家都忙，乙店校正也不添零件，工资同样按班付。若每单只多收6欧元，却要让出五个18欧元时段，这笔服务不好承接。老板保留72欧元报价，另夹一张按次付费的售后预约单。\n\n程墨不知道两家的排期预算。他第二天回来问甲店，六十天内需要再调，是不是仍认订单上的卡。技师把预约副联拿给他核对，回答还是自己安排工位。程墨原先只把它当赠送售后，此时才觉得：愿意先把回调时段算在自己账里，至少是一条值得考虑的线索。他选了甲店，也把电话存进手机。\n\n周六取车，技师把轮组号补到服务卡上，让程墨在副联上签收，再把正联订在78欧元发票后。程墨存好预约电话，把发票塞进车包，推车越过门槛。技师收回同号副联，放进下周预约表后的透明夹袋；那一个原可收费的回调时段，还圈在表上。",
-    "explanation": "The scheduling figures are assumed: with the same extra €6 per order, one or five returns per ten orders displace €18 or €90 in paid slots. The two hidden processes therefore carry different expected slot costs for the same promise.\n\nThe buyer cannot see those budgets, but can observe a numbered commitment and how to redeem it, using them to make a limited update about expected return work. The promise also has service value and can be imitated; buying is not proof of quality. This is not a complete profit or equilibrium model.",
-    "explanationZh": "这里的排期数字是假设：同样每单增加6欧元，十单回调一次或五次，分别占用18或90欧元付费时段。两种隐藏流程承担同一承诺的预计工位代价不同。\n\n顾客看不到这些预算，但可观察编号承诺和兑现入口，并据此有限地更新对回调负担的判断。承诺也有服务价值，可被模仿，购买不是质量证明；这不是完整利润或均衡模型。"
+    "storyBody": "Ben pushed his bike to the curb and spun the back wheel. Before it made a full turn, the rim brushed a brake pad. He needed the bike for work on Monday. Both shops on the corner could rebuild the wheel by Saturday. The wheels they’d just finished spun straight in both shops.\n\nAt €78, one shop charged six euros more. The mechanic showed Ben a blank service card. “Sixty days. If the wheel goes out of true on your usual commute, we’ll adjust it once for free. Ring this number to book.” Ben didn’t say yes. The last time he’d taken the bike back, he’d waited through his whole lunch break without getting it looked at.\n\nA rider came in and handed over an identical card. The mechanic turned to next Wednesday and gave her half past four. Then someone phoned for a price on a wheel adjustment and asked for the same time. The mechanic glanced at his diary. “Eighteen euros. Half past four’s just gone. Can you do five?” He clipped the card beside the half-past-four entry.\n\nThat shop kept one slot open each week for riders coming back with a card. The mechanic gave wheels a final check before handing them over. Of the last ten rebuilds, one had come back for an adjustment. The shop next door did rush jobs and skipped that last check. Its owner looked through his diary. Four of his last ten rebuilds had come back. He’d thought about including an adjustment too. Four half-hours he could have sold would cost him more than charging six euros extra for each of the ten jobs. He kept his quote at €72, with any later adjustment charged separately.\n\nBen hadn’t seen those records. He’d seen the mechanic give the rider with the card the half-past-four slot and offer five to the caller willing to pay €18. He went back to the first shop and asked the mechanic to put the expiry date on his card.\n\nWhen Ben picked up the bike on Saturday, the mechanic added the wheel number. Ben dialled the number on the card. The phone rang behind the counter. He hung up and slipped the card into his bike bag.",
+    "storyBodyZh": "程墨把车推到路边，转了转后轮。还没转满一圈，轮圈就蹭了一下刹车片。他周一还得骑它去上班。街口两家车店都能重新编好这个轮子，周六就取车。柜台旁刚修好的轮子转起来也都不晃。\n\n报价七十八欧元的那家贵六块。技师给他看了张空白卡。「六十天里你照常通勤，车轮要是又偏了，我们免费校一次。按这个号码约。」程墨没急着答应。上次他把车推回店里，等到午休结束也没轮上。\n\n一个骑车来的姑娘把同样的卡递到柜台。技师翻到下周三，说四点半就能来。紧接着有人打电话来问校轮多少钱，也想约四点半。技师看了眼预约簿：「十八欧。四点半刚约掉，你能五点来吗？」他把那张卡夹在四点半那一行。\n\n那家店每周先留一格给持卡回来的人。技师交车前会再检查一遍，最近十只重新编过的轮子，有一只回来校过。隔壁店接的是急单，交得快，少一次复查。老板翻了翻自己的簿子，最近十只里有四只回来。他也考虑过包一次校轮。四个原本能收费的半小时，比十单各多收六欧元还贵。他还是把报价写成七十二欧元，回来再调另付。\n\n程墨没看过两家这些记录。他只看见技师把下周三四点半留给持卡的姑娘，把愿意付十八欧元的人约在五点。他回到第一家，让技师把到期日写在卡上。\n\n周六取车时，技师填上了轮组号。程墨照着卡上的电话回拨了一声，柜台那头响了起来。他挂了电话，把卡塞进车包。",
+    "explanation": "Before paying, Ben cannot see how a wheel will hold up after weeks of commuting. One free adjustment within sixty days has practical value and may also signal quality. A shop that sees frequent returns gives up more work to honour it. Using the last ten rebuilds as a rough guide, and assuming each free visit displaces an €18 job, one return would cost €18 in forgone sales. Four would cost €72, more than the €60 extra from adding €6 to ten quotes.",
+    "explanationZh": "顾客下单前，看不出车轮几周后还稳不稳。六十天内免费校一次是一项实际服务，也可能传递质量信息。店里若经常得返工，同样的承诺就要占去更多工位。故事将十单当作粗略估算，假定每次免费回调原本都可收十八欧元。一家若回来一次，占去十八欧元。另一家若回来四次，占去七十二欧元，超过十单合计多收的六十欧元。"
   },
   {
     "id": "0414-customer-lifetime-value",
@@ -11107,91 +11039,81 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0414",
     "fieldTitle": "Marketing and advertising",
     "fieldTitleZh": "市场营销与广告",
-    "title": "Whether to Spend Those Eighteen Euros",
-    "titleZh": "那十八欧元要不要花",
-    "summary": "Joanne has until the afternoon shipment to decide: should the two sample-roast bags go out with an extra gift box?",
-    "summaryZh": "乔安要在下午发车前决定：客户包裹里寄两包试烘豆，是否还要加上那个礼盒？",
+    "title": "The Last Bag of Sample Beans",
+    "titleZh": "最后一包试烘豆",
+    "summary": "Elm Café bought plenty of coffee last year. It is sampling another roaster’s beans, and the van is about to leave. Does the €18 tasting service go in?",
+    "summaryZh": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？",
     "storyParagraphs": [
-      "On Tuesday morning, Joanne, who runs a coffee-bean roasting supplier, had to decide before the afternoon shipment whether to approve a retention package for one partner café. Two bags of sample-roast beans were already on the warehouse table, the salesperson had reserved time for a follow-up call, and an application for an extra gift box was sitting beside them. The café had placed large orders the previous year, so the salesperson reasonably leaned toward doing a little more for it. Joanne did not dismiss that history, but limited the decision to the next two years and asked whether the €18 service package was worth ordering.",
-      "The customer card showed that, if the café was still buying in a given year, its expected net contribution at that year-end would be €100. That amount already excluded ordinary fulfillment and service costs. Under the baseline forecast, the probability of retention through year one was 80%; conditional on still being retained after year one, the probability of remaining through year two was 60%. The probability of actually reaching the second year was therefore 80% × 60% = 48%. Joanne turned the note about last year’s large purchases face down. The parcel remained unsealed.",
-      "At a 10% annual discount rate, the €80 expected contribution at the end of year one was worth about €72.73 today, and the €48 at the end of year two about €39.67. Together, the two-year baseline present value was about €112.40. The salesperson pulled the gift-box request away from the parcel and set it beside the customer card, then asked how much the €18 package was expected to increase the chances of continued purchasing over the next two years. Joanne asked the finance colleague to calculate again, this time using the post-service retention assumptions.",
-      "The team provisionally assumed 90% retention in year one and 70% conditional retention in year two, giving a year-two arrival probability of 90% × 70% = 63%. Using the same €100 net contribution at each year-end and 10% annual discount rate, expected future contribution had a present value of about €133.88. The €18 would be paid once today and was non-refundable, covering the call, the beans, and the menu-test arrangement; subtracting it left about €115.88. The finance colleague calculated the difference before rounding and wrote the roughly €3.49 increment beside the request. The form still had no estimate of any additional uplift from the gift box.",
-      "Joanne approved only the €18 service package and crossed the gift box off the form. The salesperson completed the follow-up call that day, and the warehouse packed the two sample-roast bags. The menu test had only been scheduled and still had to be carried out later, although its cost was already included in the €18 package paid today. Joanne did not write the €3.49 down as profit that would definitely occur, and she did not treat next year’s retention forecast as an accomplished result.",
-      "Before the afternoon truck left, the carton was sealed with tape. Inside were only the two sample-roast bags and the menu-test confirmation, with no extra gift box. The customer card was moved to the section marked “Investment made — observe,” while last year’s larger purchase figure remained on the back."
+      "The driver had lifted the van door. One box in the warehouse was still open. “Does the one for Elm go in?” asked Alice. The sample beans were packed. The service sheet beside them came to eighteen euros, including the beans and a visit to adjust the café’s machine.",
+      "Elm Café had been a big customer last year. That morning its owner had called to say the house beans tasted bitter in a latte and another roaster had already sent samples. Alice showed Joan last year’s order sheet. “Look how much they bought. What’s eighteen euros?”",
+      "Elm chose a supplier around this time each year. Joan worked out what renewing for the coming year would be worth. She took off roasting, delivery and the other costs of keeping Elm supplied, then put the money she’d expect to keep over the year into today’s terms. If Elm renewed, she reckoned it was worth about a hundred euros. She and Alice compared notes on a few recent customers and picked a rough starting figure: among ten cafés in Elm’s position that were already trying someone else’s beans, about five might stay with the usual service.",
+      "“How many extra renewals would we get if we sent samples and helped with the machine?” Joan asked. Alice thought perhaps two more, perhaps only one. Joan pulled the eighteen-euro sheet closer. Two extra renewals would bring in two hundred euros for ten kits, so twenty euros per kit, just above the cost of eighteen. One extra renewal would bring in only ten euros per kit. The kits would lose money at that rate.",
+      "She asked the driver to take Elm’s box. Before sending more, she wanted to compare renewals among similar cafés offered the samples and a machine setup visit and cafés on the usual service. Elm’s owner texted back that she could try the beans at three on Thursday. The space in the van where Elm’s usual weekly order went was still empty. The driver slid the little box in and shut the door."
     ],
     "storyParagraphsZh": [
-      "周二上午，咖啡豆烘焙供货商店主乔安要在下午发车前决定一家合作咖啡馆的留存方案。仓库桌上已经放好两包试烘豆，销售同事留出了回访时间，旁边还压着一个额外礼盒申请。那家店去年采购额很高，销售同事因此倾向多做一点；乔安没有否定这层经验，只把决定窗口限定为未来两年，先看这18欧元服务包是否值得下单。",
-      "客户卡上写着：若某一年仍继续合作，该年年末预计带来100欧元净贡献，这个数已扣除常规履约和服务成本。基准情况下，第一年留存概率80%；在第一年仍合作的前提下，第二年条件留存60%，所以第二年真正到达的概率是80%×60%=48%。乔安把去年采购额那张便签翻到背面，包裹仍没有封口。",
-      "按10%年折现率，第一年年末的期望贡献80欧元折回今天约72.73，第二年年末的48欧元折回今天约39.67，两年基准现值合计约112.40欧元。销售同事把礼盒申请从包裹旁抽出来，放到客户卡边，改问那项18欧元服务预计能把未来两年继续采购的机会提高多少。乔安请财务同事再算一遍，这次用做完服务后的留存假设。",
-      "团队暂按第一年留存90%、第二年条件留存70%演算，第二年到达概率便是90%×70%=63%。用同样的年末100欧元净贡献和10%年折现率，未来贡献现值约133.88欧元。18欧元今天一次性支付且不可撤回，覆盖电话、寄豆和菜单测试安排；扣除后约115.88欧元。财务同事先用未四舍五入的数求差，再把约3.49欧元的增量写到申请旁。额外礼盒能带来多少提升，单子上仍没有估计。",
-      "乔安只批准这项18欧元服务，把礼盒从单子上划掉。销售同事当天完成回访，仓库把两包试烘豆装箱；菜单测试只约好了日期，仍待以后履行，但其成本已经包含在今天支付的18欧元服务包里。乔安没有把3.49写成会实现的收益，也没有把明年的留存预测当成已经发生的事实。",
-      "下午装车前，纸箱被胶带封好，里面只有两包试烘豆和菜单测试确认单，没有额外礼盒。客户卡被移到“已投入、待观察”一栏，去年那串更大的采购数字仍留在卡片背面。"
+      "司机已经把后门抬了起来，仓库里还剩一只没封口的纸盒。小袁问乔安：「榆树那包放不放？」新烘的豆子装好了，旁边压着一张十八欧元的服务单，算上豆子和上门调咖啡机的时间。",
+      "榆树咖啡馆是去年的大客户。那天早上店主打电话来，说拿现在这款豆做奶咖总嫌苦，另一家供货商已经送了样品。小袁把去年的采购单拿给乔安：「去年他们买了这么多，十八块还舍不得？」",
+      "榆树每年这时候选一次供货商。乔安把这一轮续订能留下的钱算了算。卖豆的钱扣掉烘焙、送货这些开销，再把未来一年能留下的钱折成今天的数，榆树如果续订，估计能留一百欧元。两人对了一下最近遇到的几家店，先拿个大致的数来算：十家像榆树这样已经在试别家豆的老客户，如果照常服务，估计五家会续订。",
+      "「试豆加上调机器，你觉得能多留几家？」乔安问。小袁说兴许能多留两家，也可能就一家。乔安把十八欧元的单子拉近。如果能多留两家，十份试喝多带来的就是两百欧元，平均一份二十，刚比十八多一点。要是只能多留一家，平均一份就十欧元，十八块收不回来。",
+      "她让司机先带上榆树这一盒。其他几家先不送，等有了合适的对照，再看看收过试豆和调机服务的店，与照常服务的店，分别续了几家。榆树的店主只回了一条消息，说周四下午三点可以试豆。原来每周放榆树订单的那块地方还空着。司机把小纸盒往里推了推，关上车门。"
     ],
     "conceptName": "Customer lifetime value",
     "conceptNameZh": "客户终身价值",
     "explanationParagraphs": [
-      "Customer lifetime value focuses on the present value of expected future net contribution, not revenue, past loyalty, or a person’s worth. This example uses only a two-year window: if the customer is still active at a year-end, that year’s net contribution is €100, and the year-two arrival probability depends on year-one retention and year-two conditional retention.",
-      "The two-year baseline present value is about €112.40. With the program, future contribution is worth about €133.88; subtracting the one-time €18 paid today leaves about €115.88. Subtracting the complete expressions before rounding gives an increment of about €3.49. This is a finite-horizon CLV estimate and excludes contributions beyond the two-year window."
+      "Customer lifetime value estimates the future net contribution of a customer relationship in today’s money. This example looks at just the next year. A renewal worth €100 with a one-in-two chance gives an expected €50. If the tasting service raises that chance to seven in ten, the expected €70 less the €18 paid now gives €52, just €2 more than before. If the service adds only one renewal per ten offers, each offer adds only €10 before its cost."
     ],
     "explanationParagraphsZh": [
-      "客户终身价值关注未来预期净贡献的现值，不等于收入、过去忠诚或人的价值。本例只取两年窗口：每年年末若客户仍合作，该年净贡献100欧元；第二年概率由前一年留存与条件留存共同决定。",
-      "两年基准现值约112.40欧元；投入后的未来贡献现值约133.88，扣今天一次性的18欧元后约115.88。先用完整算式求差，再四舍五入，增量约3.49欧元。两年窗口只是有限期CLV估计，未涵盖窗口以后的贡献。"
+      "客户终身价值估算客户关系未来能带来的净贡献，并折成今天的金额。这次只看下一轮续订的一年。续订一家值一百欧元，按五成把握，现有服务对应的预期贡献是五十欧元。若试喝服务能把续订机会提高到七成，七十欧元减去今天的十八，还剩五十二，比原估计多两欧元。多留一家而非两家时，每份服务的预期增量只有十欧元。"
     ],
-    "overall": "A retention investment depends on future net contribution, the probability of continued business, and when costs are paid. Discounting those amounts to the same date and comparing the increment shows whether the €18 is worthwhile under these assumptions.",
-    "overallZh": "评估一次留存投入，要看客户未来可能带来的净贡献、继续合作的概率和成本发生的时间。把这些金额折到同一天，再比较投入前后的增量，才能判断18欧元在这组假设下是否值得花。",
+    "overall": "Elm Café bought plenty of coffee last year. It is sampling another roaster’s beans, and the van is about to leave. Does the €18 tasting service go in?",
+    "overallZh": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？",
     "module": {
-      "intro": "Here, CLV is a present-value estimate of future net contribution over a limited two-year window, used to compare the baseline path with the incremental effect of one new retention investment.",
-      "diagramTitle": "How to assess an €18 retention investment over a two-year window",
+      "intro": "Compare the extra future contribution a service might bring with what it costs today.",
+      "diagramTitle": "How Many Extra Renewals Would Cover €18?",
       "diagramSteps": [
-        "Set the two-year window and the conditional net contribution at each year-end",
-        "Set baseline year-one retention and year-two conditional retention",
-        "Calculate baseline arrival probabilities and discount the contributions",
-        "Estimate future contribution after the retention program using the same basis",
-        "Compare only the incremental expected present value with the new cost"
+        "Pick the year to assess",
+        "Work out what one renewal is worth",
+        "Estimate renewals with the usual service",
+        "Count the extra renewals the offer could bring",
+        "Subtract the cost and watch what happens"
       ],
       "diagramStepNotes": [
-        "If the customer is still active at a year-end, that year’s net contribution is €100 after ordinary fulfillment and service costs; the window covers only two years.",
-        "Baseline retention is 80% in year one and 60% conditionally in year two, so the year-two arrival probability is 0.8 × 0.6 = 48%.",
-        "€80/1.1 + €48/1.1² ≈ €112.40. Displayed values are rounded; use the complete expressions when calculating the increment.",
-        "The program assumes 90% retention in year one and 70% conditional retention in year two: €90/1.1 + €63/1.1² ≈ €133.88. The uplift is only a forecast assumption.",
-        "Deduct the additional €18 once today. Increment = (€90/1.1 + €63/1.1² − €18) − (€80/1.1 + €48/1.1²) ≈ €3.49. No incremental effect is assumed for the gift box, so it is left out."
+        "Elm chooses its supplier annually, so Joan looks at the next renewal year.",
+        "After regular costs and allowing for when the money comes in, a renewal is worth about €100 today.",
+        "The rough estimate is five renewals per ten comparable cafés, or €50 of expected contribution each.",
+        "Two extra renewals are worth €20 per kit on average. One extra renewal is worth €10 per kit.",
+        "Each kit costs €18 now. Two extra renewals leave a small surplus, and Elm has only agreed to taste the beans."
       ],
       "mapping": [
-        "€100 annual net contribution → conditional year-end contribution if the customer remains active.",
-        "80%/60% and 90%/70% → baseline and post-program retention-path assumptions.",
-        "€18 service package → one-time, non-refundable incremental cost paid today.",
-        "€3.49 → two-year incremental expected present value calculated from unrounded values.",
-        "Gift box left out of the parcel → an extra investment with no incremental basis is rejected."
+        "Future sales less the costs of serving the account, discounted to today → A comparable value for one renewal.",
+        "Change in expected renewals → The extra contribution a retention offer may bring."
       ],
-      "boundary": "The two-year window is not the customer’s complete lifetime. Retention probabilities, net contribution, and the 10% discount rate are model inputs. The assumed uplift from the service package is a forecast, not a causal effect already proved by the customer record, and the customer may still leave. Historical acquisition cost for an existing customer is a past item and is not deducted again for this incremental retention decision.",
-      "reflection": "If the same €18 program increased only year-one retention but did not change year-two conditional retention, how would you recalculate the incremental expected present value?"
+      "boundary": "This estimate covers one year and the costs and contributions in the example. Past purchases can help identify comparable customers. One tasting or renewal cannot tell the roaster how much the service changes renewal rates.",
+      "reflection": "A printer expects four of ten similar customers to renew. Each renewal would contribute €150 in today’s money next year. A €20 proofing service per customer might retain one extra customer. Would it pay on these assumptions, and what change would make you reconsider?"
     },
     "moduleZh": {
-      "intro": "CLV在这里是一个有限两年窗口的未来净贡献现值估计，用来比较基准路径与一次新增留存投入后的增量变化。",
-      "diagramTitle": "两年窗口下怎样判断一次18欧元留存投入",
+      "intro": "看这次服务能给未来多带来什么，再和今天要花的钱比。",
+      "diagramTitle": "十八欧元值不值，先算它多留几家",
       "diagramSteps": [
-        "限定两年窗口并确定每年年末条件净贡献",
-        "设定基准第一年留存与第二年条件留存",
-        "计算基准各年到达概率并折现",
-        "用同一口径估计投入后的未来贡献",
-        "只比较投入带来的增量期望现值与新增成本"
+        "先定计算的这一年",
+        "算续订一家能留下多少",
+        "估原本会留几家",
+        "只算服务多带来的续订",
+        "扣成本，再等真实结果"
       ],
       "diagramStepNotes": [
-        "每年年末若仍合作，该年净贡献为100欧元，已扣常规履约与服务成本；窗口仅两年。",
-        "基准第一年80%，第二年条件60%，所以第二年到达概率为0.8×0.6=48%。",
-        "80/1.1＋48/1.1²≈112.40欧元；展示值已四舍五入，求增量时继续使用完整算式。",
-        "投入后第一年90%、第二年条件70%，所以90/1.1＋63/1.1²≈133.88欧元；概率提升只是预测假设。",
-        "新增成本18欧元今天扣一次。增量＝(90/1.1＋63/1.1²－18)－(80/1.1＋48/1.1²)≈3.49欧元；额外礼盒没有增量依据，未被加入。"
+        "榆树正值每年的选供应商时间，先看下一轮续订。",
+        "扣掉给客户供货的日常成本，折成今天，若续订约值一百欧元。",
+        "相近的十家，按平常服务粗估五家续订，平均每家预期贡献五十。",
+        "如果增加两家，平均每盒多二十欧元。如果只增加一家，平均只多十欧元。",
+        "每盒现在花十八。多留两家才有小幅正值，榆树答应的是试豆，尚未下单。"
       ],
       "mapping": [
-        "每年100欧元净贡献 → 客户仍在时的年末条件贡献。",
-        "80%／60%与90%／70% → 基准与投入后的留存路径假设。",
-        "18欧元服务包 → 今天一次性、不可撤回的新增成本。",
-        "3.49欧元 → 依据未四舍五入值计算的两年增量期望现值。",
-        "未装入的礼盒 → 没有增量依据的额外投入被放弃。"
+        "未来毛收入减履约成本并折成现值 → 续订给生意带来的可比金额。",
+        "服务后与原本的续订差额 → 留客开支能增加的预期贡献。"
       ],
-      "boundary": "两年窗口不等于完整客户终身，留存概率、净贡献和10%折现率也都是模型输入。服务带来的概率提升只是演算预测，并非客户记录已经证明的因果效果；实际客户可能不留下。既有客户过去的获客成本属于历史事项，不应为了本次新增留存决定再重复扣除。",
-      "reflection": "如果同样18欧元投入只能把第一年留存提高、却不改变第二年条件留存，你会怎样重算增量期望现值？"
+      "boundary": "这是个一年期估算，只含题里的净贡献和花费。过去采购帮助挑选可比较的客户，无法直接算出这次服务的效果。一次试喝或续订也不足以验证续订概率变了多少。",
+      "reflection": "一家打印店估计相近的十位老客户平常有四位会续订。若续订，下一年折到今天的净贡献是一百五十欧元。每人送二十欧元的校样服务，估计能额外留一位。按这些假设值不值？什么时候会改变判断？"
     },
     "mode": "mechanism-explainer",
     "status": "approved",
@@ -11218,10 +11140,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Tuesday morning, Joanne, who runs a coffee-bean roasting supplier, had to decide before the afternoon shipment whether to approve a retention package for one partner café. Two bags of sample-roast beans were already on the warehouse table, the salesperson had reserved time for a follow-up call, and an application for an extra gift box was sitting beside them. The café had placed large orders the previous year, so the salesperson reasonably leaned toward doing a little more for it. Joanne did not dismiss that history, but limited the decision to the next two years and asked whether the €18 service package was worth ordering.\n\nThe customer card showed that, if the café was still buying in a given year, its expected net contribution at that year-end would be €100. That amount already excluded ordinary fulfillment and service costs. Under the baseline forecast, the probability of retention through year one was 80%; conditional on still being retained after year one, the probability of remaining through year two was 60%. The probability of actually reaching the second year was therefore 80% × 60% = 48%. Joanne turned the note about last year’s large purchases face down. The parcel remained unsealed.\n\nAt a 10% annual discount rate, the €80 expected contribution at the end of year one was worth about €72.73 today, and the €48 at the end of year two about €39.67. Together, the two-year baseline present value was about €112.40. The salesperson pulled the gift-box request away from the parcel and set it beside the customer card, then asked how much the €18 package was expected to increase the chances of continued purchasing over the next two years. Joanne asked the finance colleague to calculate again, this time using the post-service retention assumptions.\n\nThe team provisionally assumed 90% retention in year one and 70% conditional retention in year two, giving a year-two arrival probability of 90% × 70% = 63%. Using the same €100 net contribution at each year-end and 10% annual discount rate, expected future contribution had a present value of about €133.88. The €18 would be paid once today and was non-refundable, covering the call, the beans, and the menu-test arrangement; subtracting it left about €115.88. The finance colleague calculated the difference before rounding and wrote the roughly €3.49 increment beside the request. The form still had no estimate of any additional uplift from the gift box.\n\nJoanne approved only the €18 service package and crossed the gift box off the form. The salesperson completed the follow-up call that day, and the warehouse packed the two sample-roast bags. The menu test had only been scheduled and still had to be carried out later, although its cost was already included in the €18 package paid today. Joanne did not write the €3.49 down as profit that would definitely occur, and she did not treat next year’s retention forecast as an accomplished result.\n\nBefore the afternoon truck left, the carton was sealed with tape. Inside were only the two sample-roast bags and the menu-test confirmation, with no extra gift box. The customer card was moved to the section marked “Investment made — observe,” while last year’s larger purchase figure remained on the back.",
-    "storyBodyZh": "周二上午，咖啡豆烘焙供货商店主乔安要在下午发车前决定一家合作咖啡馆的留存方案。仓库桌上已经放好两包试烘豆，销售同事留出了回访时间，旁边还压着一个额外礼盒申请。那家店去年采购额很高，销售同事因此倾向多做一点；乔安没有否定这层经验，只把决定窗口限定为未来两年，先看这18欧元服务包是否值得下单。\n\n客户卡上写着：若某一年仍继续合作，该年年末预计带来100欧元净贡献，这个数已扣除常规履约和服务成本。基准情况下，第一年留存概率80%；在第一年仍合作的前提下，第二年条件留存60%，所以第二年真正到达的概率是80%×60%=48%。乔安把去年采购额那张便签翻到背面，包裹仍没有封口。\n\n按10%年折现率，第一年年末的期望贡献80欧元折回今天约72.73，第二年年末的48欧元折回今天约39.67，两年基准现值合计约112.40欧元。销售同事把礼盒申请从包裹旁抽出来，放到客户卡边，改问那项18欧元服务预计能把未来两年继续采购的机会提高多少。乔安请财务同事再算一遍，这次用做完服务后的留存假设。\n\n团队暂按第一年留存90%、第二年条件留存70%演算，第二年到达概率便是90%×70%=63%。用同样的年末100欧元净贡献和10%年折现率，未来贡献现值约133.88欧元。18欧元今天一次性支付且不可撤回，覆盖电话、寄豆和菜单测试安排；扣除后约115.88欧元。财务同事先用未四舍五入的数求差，再把约3.49欧元的增量写到申请旁。额外礼盒能带来多少提升，单子上仍没有估计。\n\n乔安只批准这项18欧元服务，把礼盒从单子上划掉。销售同事当天完成回访，仓库把两包试烘豆装箱；菜单测试只约好了日期，仍待以后履行，但其成本已经包含在今天支付的18欧元服务包里。乔安没有把3.49写成会实现的收益，也没有把明年的留存预测当成已经发生的事实。\n\n下午装车前，纸箱被胶带封好，里面只有两包试烘豆和菜单测试确认单，没有额外礼盒。客户卡被移到“已投入、待观察”一栏，去年那串更大的采购数字仍留在卡片背面。",
-    "explanation": "Customer lifetime value focuses on the present value of expected future net contribution, not revenue, past loyalty, or a person’s worth. This example uses only a two-year window: if the customer is still active at a year-end, that year’s net contribution is €100, and the year-two arrival probability depends on year-one retention and year-two conditional retention.\n\nThe two-year baseline present value is about €112.40. With the program, future contribution is worth about €133.88; subtracting the one-time €18 paid today leaves about €115.88. Subtracting the complete expressions before rounding gives an increment of about €3.49. This is a finite-horizon CLV estimate and excludes contributions beyond the two-year window.",
-    "explanationZh": "客户终身价值关注未来预期净贡献的现值，不等于收入、过去忠诚或人的价值。本例只取两年窗口：每年年末若客户仍合作，该年净贡献100欧元；第二年概率由前一年留存与条件留存共同决定。\n\n两年基准现值约112.40欧元；投入后的未来贡献现值约133.88，扣今天一次性的18欧元后约115.88。先用完整算式求差，再四舍五入，增量约3.49欧元。两年窗口只是有限期CLV估计，未涵盖窗口以后的贡献。"
+    "storyBody": "The driver had lifted the van door. One box in the warehouse was still open. “Does the one for Elm go in?” asked Alice. The sample beans were packed. The service sheet beside them came to eighteen euros, including the beans and a visit to adjust the café’s machine.\n\nElm Café had been a big customer last year. That morning its owner had called to say the house beans tasted bitter in a latte and another roaster had already sent samples. Alice showed Joan last year’s order sheet. “Look how much they bought. What’s eighteen euros?”\n\nElm chose a supplier around this time each year. Joan worked out what renewing for the coming year would be worth. She took off roasting, delivery and the other costs of keeping Elm supplied, then put the money she’d expect to keep over the year into today’s terms. If Elm renewed, she reckoned it was worth about a hundred euros. She and Alice compared notes on a few recent customers and picked a rough starting figure: among ten cafés in Elm’s position that were already trying someone else’s beans, about five might stay with the usual service.\n\n“How many extra renewals would we get if we sent samples and helped with the machine?” Joan asked. Alice thought perhaps two more, perhaps only one. Joan pulled the eighteen-euro sheet closer. Two extra renewals would bring in two hundred euros for ten kits, so twenty euros per kit, just above the cost of eighteen. One extra renewal would bring in only ten euros per kit. The kits would lose money at that rate.\n\nShe asked the driver to take Elm’s box. Before sending more, she wanted to compare renewals among similar cafés offered the samples and a machine setup visit and cafés on the usual service. Elm’s owner texted back that she could try the beans at three on Thursday. The space in the van where Elm’s usual weekly order went was still empty. The driver slid the little box in and shut the door.",
+    "storyBodyZh": "司机已经把后门抬了起来，仓库里还剩一只没封口的纸盒。小袁问乔安：「榆树那包放不放？」新烘的豆子装好了，旁边压着一张十八欧元的服务单，算上豆子和上门调咖啡机的时间。\n\n榆树咖啡馆是去年的大客户。那天早上店主打电话来，说拿现在这款豆做奶咖总嫌苦，另一家供货商已经送了样品。小袁把去年的采购单拿给乔安：「去年他们买了这么多，十八块还舍不得？」\n\n榆树每年这时候选一次供货商。乔安把这一轮续订能留下的钱算了算。卖豆的钱扣掉烘焙、送货这些开销，再把未来一年能留下的钱折成今天的数，榆树如果续订，估计能留一百欧元。两人对了一下最近遇到的几家店，先拿个大致的数来算：十家像榆树这样已经在试别家豆的老客户，如果照常服务，估计五家会续订。\n\n「试豆加上调机器，你觉得能多留几家？」乔安问。小袁说兴许能多留两家，也可能就一家。乔安把十八欧元的单子拉近。如果能多留两家，十份试喝多带来的就是两百欧元，平均一份二十，刚比十八多一点。要是只能多留一家，平均一份就十欧元，十八块收不回来。\n\n她让司机先带上榆树这一盒。其他几家先不送，等有了合适的对照，再看看收过试豆和调机服务的店，与照常服务的店，分别续了几家。榆树的店主只回了一条消息，说周四下午三点可以试豆。原来每周放榆树订单的那块地方还空着。司机把小纸盒往里推了推，关上车门。",
+    "explanation": "Customer lifetime value estimates the future net contribution of a customer relationship in today’s money. This example looks at just the next year. A renewal worth €100 with a one-in-two chance gives an expected €50. If the tasting service raises that chance to seven in ten, the expected €70 less the €18 paid now gives €52, just €2 more than before. If the service adds only one renewal per ten offers, each offer adds only €10 before its cost.",
+    "explanationZh": "客户终身价值估算客户关系未来能带来的净贡献，并折成今天的金额。这次只看下一轮续订的一年。续订一家值一百欧元，按五成把握，现有服务对应的预期贡献是五十欧元。若试喝服务能把续订机会提高到七成，七十欧元减去今天的十八，还剩五十二，比原估计多两欧元。多留一家而非两家时，每份服务的预期增量只有十欧元。"
   },
   {
     "id": "0415-information-triage",
@@ -11231,47 +11153,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Secretarial and office work",
     "fieldTitleZh": "秘书与办公室工作",
     "mode": "mechanism-explainer",
-    "title": "Four Messages Before the Doors Open at Nine",
-    "summary": "The workshop opens at 9:00 with two front-desk staff. Four messages concern the side door, registrations, a receipt, and a title. Chen Shan keeps a backup sign-in sheet under the desk.",
+    "title": "Which One First?",
+    "summary": "The step-free entrance won't open, someone can't see the sign-up list, and two more requests come in with twenty minutes to spare.",
     "storyParagraphs": [
-      "At 8:20, a public workshop at a coworking space is due to open at 9:00, and the front desk has only Chen Shan and part-time colleague A-Yuan. Four messages arrive in the shared inbox at once: a wheelchair user says the automatic side door did not open during a trial visit the night before; an unfamiliar address sends a screenshot claiming that “all registration records are gone”; another participant asks for a payment receipt needed for reimbursement in three days; and the speaker asks whether two words on the title slide can be changed.",
-      "Chen Shan logs all four messages. The side-door issue could affect arrival within forty minutes and can be tested immediately, so she sends A-Yuan with an access card and mechanical key while she stays at the front desk to prepare check-in. If the registration message really reflects a system-wide failure, its impact would be larger, but the screenshot’s scope is unknown. She forwards it in parallel to the remote system administrator for verification. A paper backup sign-in sheet stays under the desk rather than replacing the normal process immediately.",
-      "At 8:28, A-Yuan reports that the access card works, the automatic sensor does not, and mechanical opening works normally. Chen Shan calls the building facilities duty line and receives the temporary procedure for that location: while the fault remains, staff may open the door manually from inside when someone is present, and the call bell outside the side door rings at the front desk. A-Yuan will watch the side door from 8:50 to 9:05 and then return to the main entrance; late arrivals can ring the bell and one of the two staff members can go over to open it.",
-      "At 8:32, the system administrator sees 186 registrations still in the backend and successfully creates and reads one test record. There is currently no evidence that all registration data have disappeared. Chen Shan leaves the backup paper sheet under the desk and sends the screenshot sender an alternative login route. Two minutes later, that person replies that their registration is visible again. The status changes to “individual access restored / continue monitoring,” so A-Yuan no longer needs to prepare for a full manual check-in process.",
-      "The speaker confirms that the title change does not affect the opening and chooses to make it on their own laptop. The receipt needed in three days is queued for completion before 14:00 that afternoon, with a reminder set. At 9:00, the participant who had flagged the accessibility need arrives at the side door, and A-Yuan opens it from inside using the procedure confirmed by facilities. At 9:05 he returns to the main entrance to help with check-in, while the side-door call bell remains available.",
-      "At 13:40, Chen Shan sends the receipt and clears the 14:00 reminder. With no further registration reports by the afternoon, she records the scope of this check and ends that monitoring round. Facilities says the part will be replaced tomorrow; she leaves the side-door ticket open. As she prepares the handover, the side-door bell rings again. A-Yuan sets down the sign-in folder and goes to open it."
+      "At eight forty Mrs Green sent a photo of the side entrance. “Pressed it three times. It won’t open.” She used a wheelchair and the main entrance had steps. Lucy was zooming in on the door button when the phone rang.",
+      "“The booking list’s empty. There’s nothing there!” It was Helen, who’d signed up for the nine o’clock singing session. She’d followed the link in her confirmation email. Meanwhile someone asked again for a receipt they needed next week, and the host wanted to change “solo” to “lead vocal” on the opening slide.",
+      "Lucy covered the mouthpiece and called over to Jo, who was testing the microphone. The building manager confirmed the side door could be opened manually from inside. Jo took her radio and went over. Lucy forwarded the booking link to the colleague who managed the list and asked him to check the system. She took yesterday’s printout from the drawer and slipped it under her clipboard.",
+      "Her colleague sent a screenshot showing last night’s bookings and read out a name added that morning. Lucy sent Helen a different link. The phone went quiet for a moment. “There it is. I can see my name.” Lucy carried on checking people in against the live list her colleague had just checked, asked the host to change the two words on his own slide and set the receipt aside to send before lunch.",
+      "At two minutes to nine Jo called in. “Mrs Green’s through. I’ll stay by the side door a little longer.” Lucy set the song sheets on a low table by the aisle and left a sign pointing people to check-in. Mrs Green passed with a sheet already in her hand."
     ],
-    "overall": "Information triage temporarily routes inputs for checking, handoff, or queuing when capacity is limited, using time sensitivity, potential impact, verifiability, and responsible roles. New evidence then updates priority, staffing, and follow-up.",
+    "overall": "The step-free entrance won't open, someone can't see the sign-up list, and two more requests come in with twenty minutes to spare.",
     "conceptName": "Information triage",
     "explanationParagraphs": [
-      "The side-door issue directly affects arrival before 9:00 and can be checked quickly, so it receives immediate attention. The registration report has potentially wider impact and is verified in parallel. The 186 backend records, successful test write/read, and the original sender’s recovery support only the narrower conclusion that no system-wide failure is currently evident.",
-      "The receipt is queued against a clear 14:00 follow-up point, while the facilities ticket remains open. The story adapts incident-response triage ideas to office work; it does not claim a universal office standard."
+      "Information triage directs limited time and staff according to urgency, impact and what is verified. Lucy sends someone to help the person waiting outside, asks a colleague to check the booking system and gets a paper list ready. The receipt can wait until later. Checking the system and trying a different link show that the alleged loss of all bookings is a problem with one visitor’s access, so the desk can keep using its normal list."
     ],
     "module": {
-      "intro": "Triage decides what to check immediately, what to route in parallel, and what can wait, while allowing new evidence to release or reoccupy limited capacity.",
-      "diagramTitle": "How Four Inputs Are Reprioritized Before 9:00",
+      "intro": "Act on the immediate access problem while someone checks the claim that could affect many more people.",
+      "diagramTitle": "How to use the next twenty minutes",
       "diagramSteps": [
-        "Log every input and preserve its original content",
-        "Route each item by time sensitivity, potential impact, and verifiability",
-        "Send items needing specialist confirmation to the appropriate role",
-        "Use new evidence to update scope and release staff capacity",
-        "Follow up queued and still-open items against explicit deadlines"
+        "Identify the immediate impact",
+        "Send help to the door",
+        "Check the broader claim",
+        "Give the others an owner or a time",
+        "Update the response"
       ],
       "diagramStepNotes": [
-        "All four messages first enter the shared tracker.",
-        "A-Yuan checks the side door on site while the system administrator verifies the registration backend in parallel.",
-        "Facilities confirms the temporary manual-opening procedure for this site.",
-        "With 186 backend records, a successful test record, and the sender’s recovered access, the team no longer prepares for full manual registration.",
-        "The receipt is sent at 13:40. That afternoon’s registration monitoring ends with its verification scope recorded; the door ticket remains open and its bell remains in use."
+        "Mrs Green is already at the side door and cannot use the steps at the front.",
+        "The building manager confirms Jo can open it manually from inside.",
+        "A colleague finds existing and recent bookings while the paper backup stays at hand.",
+        "The host can edit the slide, and Lucy sets aside time before lunch for the receipt.",
+        "A different link works for Helen, while Jo waits for more arrivals at the side door."
       ],
       "mapping": [
-        "Side-door message → time-sensitive and quickly verifiable high-priority input.",
-        "Registration screenshot → potentially broad impact with unknown scope, requiring parallel verification.",
-        "14:00 receipt reminder → lower urgency but a defined follow-up point.",
-        "Side-door call bell + open facilities ticket → temporary workaround and unresolved repair coexist."
+        "Photo of the door → An immediate barrier a colleague can check in person.",
+        "Backup printout → A reversible precaution while the claim is still being checked."
       ],
-      "boundary": "Triage is temporary classification and routing, not a final truth judgment, and it does not require waiting for serious harm before acting. A currently healthy backend and one user’s restored access do not prove that all future access will be problem-free. NIST and FIRST sources come from cybersecurity incident response; this story uses them only as an office-work analogy.",
-      "reflection": "When one issue could have very broad impact but its scope is unknown, while another smaller issue will block someone within forty minutes, how can parallel verification avoid both shutting down the whole process unnecessarily and neglecting the immediate problem?"
+      "boundary": "The priority would change if checks also found records missing for many people. A loud or quiet message alone gives little evidence of its impact.",
+      "reflection": "Before opening you hear that the accessible lift is out and get a screenshot showing ten bookings missing. Who would handle each, and what would make either one more urgent?"
     },
     "references": [
       {
@@ -11287,47 +11205,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports professional incident-response practices involving initial classification, prioritization, supplementary information, verification, and handoff; it is not treated as the single historical origin of information triage."
       }
     ],
-    "titleZh": "九点开门前的四条消息",
-    "summaryZh": "工作坊九点开场，前台只有两个人。侧门、报名、收据和标题的四条消息同时进来，陈杉把备用签到表放在桌下。",
+    "titleZh": "先回哪一条",
+    "summaryZh": "侧门打不开，报名表有人看不见，另外还有两条消息。离合唱课开始只剩二十分钟。",
     "storyParagraphsZh": [
-      "八点二十分，联合办公空间的公开工作坊九点开场，前台只有陈杉和兼职同事阿沅。邮箱同时进来四条消息：一位使用轮椅的参与者说昨晚试走时侧门自动门打不开；陌生地址发来截图称“所有报名记录都没了”；另一位参与者催三天后报销要用的付款收据；主讲人问首页幻灯片标题能不能改两个字。",
-      "陈杉把四条都登记。侧门会在四十分钟内影响到场，又能马上现场试，她让阿沅带门卡和机械钥匙去看，自己留在前台准备签到。报名消息若属全体故障影响更大，但截图来源不明，她同时转给远程系统管理员核查；备用纸签到表先放在桌下，没有立即切换流程。",
-      "八点二十八分，阿沅回报门卡有效、自动感应不动作、机械开启正常。陈杉打给楼宇设施值班，得到这处场地故障期间的临时安排：工作人员在场时可从内侧手动开启，侧门外的呼叫铃会响到前台。阿沅八点五十分去侧门守到九点零五，之后回正门；迟到者可按铃，由两人中一人过去开门。",
-      "八点三十二分，系统管理员看到后台仍有186条报名，又用测试账号成功新建并读取一条记录；当前没有发现全体数据消失。陈杉把应急纸签到继续留作备用，并给截图发送者发另一个登录入口。对方两分钟后回复已能看到自己的报名。该项状态改成“个别访问已恢复／继续观察”，没有再占用阿沅去准备全体手工签到。",
-      "主讲人确认标题改动不影响开场，决定自己在本机处理。三天后才报销的收据被排到当天14:00前并设提醒。九点，那位提前说明无障碍需求的参与者从侧门到达，阿沅按设施值班确认的方式从内侧开门；九点零五后，他回到正门协助签到，侧门呼叫铃保持可用。",
-      "十三点四十分，陈杉发出收据，把14:00提醒划掉。报名项观察到午后，没有新增同类报告，她记下这次核验范围，结束本轮监测。设施值班回复零件明天换，陈杉把侧门工单留在开放栏。她准备交班时，侧门呼叫铃又响了一声，阿沅放下手里的签到夹过去开门。"
+      "八点四十，何姨发来一张侧门的照片。“按了三遍。门没开。”她坐轮椅，正门有台阶。林晓把那张照片放大，刚看清照片里的开门钮，一通电话进来了。",
+      "“报名表空了，一条都没有！”电话那头是来参加九点合唱体验课的韩姐。她用的是报名确认邮件里的链接。与此同时，还有人催下周报销要用的收据。主持人也发来消息，问开场投影片上能不能把“独唱”改成“领唱”。",
+      "林晓用手捂住话筒，叫正在试麦的小乔先去侧门。楼里的管理员确认那扇门可以从里面手动打开，小乔带着自己的对讲机跑过去。林晓把报名链接转给管名单的同事，请他先查后台。她把昨天导出的纸名单从抽屉里拿出来，先搁在夹板下面。",
+      "同事发来截图，昨晚的报名还在，又念出今早刚添的一条。林晓把另一个入口发给韩姐。电话里静了一会儿：“有了。我看见自己的名字了。”林晓继续用刚核过的在线名单签到，请主持人自己在投影片上改两个字，把收据留到午饭前发。",
+      "九点差两分，小乔的对讲机响了：“何姨进来了。我先在侧门再等一会儿。”林晓把歌纸摆到通道边上一张矮桌，只留了张纸写着“签到往里走”。何姨经过，手里已经多了一张。"
     ],
-    "overallZh": "信息分诊是在处理能力有限时，按时间敏感度、潜在影响、可核验性与负责角色，暂定先查、转交或排队的路径。新证据出现后，再调整优先级、人员和回访安排。",
+    "overallZh": "侧门打不开，报名表有人看不见，另外还有两条消息。离合唱课开始只剩二十分钟。",
     "conceptNameZh": "信息分诊",
     "explanationParagraphsZh": [
-      "侧门问题在九点前直接影响到场且可快速验证，因此优先现场处理；报名异常潜在影响大，则并行核验范围。186条记录、测试写入和原发件人恢复只支持当前未见全体故障。",
-      "收据按14:00截止点排队，设施工单继续跟踪。这里借用网络事件响应的分诊思想做办公室类比，不构成通用办公室标准。"
+      "信息分流是有限人手下按时限、实际影响和证据安排不同动作。林晓没有把先来的消息都依次做完。她让同事处理有照片、在门外等人的问题，请管理员检查报名后台并准备备用名单。收据的时限较远，能记下以后再做。核验后，全面丢失报名的说法变成一位参与者的访问问题，安排也随之调整。"
     ],
     "moduleZh": {
-      "intro": "分诊先决定什么要立刻核查、什么并行转交、什么可以排队，并让新证据释放或重新占用有限处理能力。",
-      "diagramTitle": "四条输入怎样在九点前重新排序",
+      "intro": "先把能现场确认的到场问题交给离门近的人，同时尽快验证影响可能更大的消息。",
+      "diagramTitle": "二十分钟内怎么分配人手",
       "diagramSteps": [
-        "登记全部输入并保留原始内容",
-        "按时间、潜在影响和可核验性决定并行路径",
-        "把需要专业确认的事项转给对应角色",
-        "用新证据更新范围判断并释放人员",
-        "按截止点回访排队项与仍开放事项"
+        "辨别即将受影响的人",
+        "派人现场处理",
+        "验证更大范围的说法",
+        "把暂缓的事项排上时间",
+        "按结果更新安排"
       ],
       "diagramStepNotes": [
-        "四条消息先全部进入共享表。",
-        "阿沅现场查侧门；系统管理员并行核验报名后台。",
-        "设施值班确认本场地的临时手动开门安排。",
-        "后台186条、测试记录成功和原发件人恢复后，不再准备全体手工签到。",
-        "收据13:40发出；午后结束本轮报名监测并保留核验范围，侧门工单仍开放、呼叫铃仍用于接待。"
+        "何姨已经在侧门等，正门的台阶拦住轮椅。",
+        "管理员确认可以从屋内开门，小乔过去。",
+        "同事从后台找到新旧名单，备用表暂留在夹板下。",
+        "主持人能自己改字，收据午饭前再发。",
+        "韩姐换入口就看到报名；小乔继续在侧门等后来者。"
       ],
       "mapping": [
-        "侧门消息 → 时间近且可现场核验的高优先输入。",
-        "报名截图 → 潜在影响大但范围未明，需要并行核查。",
-        "14:00收据提醒 → 可排队但有明确回访点。",
-        "侧门呼叫铃＋开放工单 → 临时绕行与未解决维修并存。"
+        "门口照片 → 可即时确认的到场障碍。",
+        "备用纸名单 → 报名系统仍待查时的可逆准备。"
       ],
-      "boundary": "分诊是暂时分类和路由，不是真伪终判，也不要求等待严重损失后才行动。后台当前正常和单个用户恢复不能证明所有未来访问都无问题；NIST与FIRST资料来自网络事件响应领域，本故事仅作日常办公室类比。",
-      "reflection": "当一个问题潜在影响很大但范围未明，另一个问题影响较小却将在四十分钟内阻碍到场时，怎样并行核查才能既不误停整个流程，也不耽误眼前可处理事项？"
+      "boundary": "别用这次结果忽视类似消息。如果核对也发现多人的记录缺失，优先顺序应随影响范围和剩余时间变化。",
+      "reflection": "开馆前有人报告无障碍电梯失灵，又收到一张显示十人预约消失的截图。分别交给谁，如何确定哪件事需要升级？"
     },
     "referencesZh": [
       {
@@ -11358,10 +11272,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "At 8:20, a public workshop at a coworking space is due to open at 9:00, and the front desk has only Chen Shan and part-time colleague A-Yuan. Four messages arrive in the shared inbox at once: a wheelchair user says the automatic side door did not open during a trial visit the night before; an unfamiliar address sends a screenshot claiming that “all registration records are gone”; another participant asks for a payment receipt needed for reimbursement in three days; and the speaker asks whether two words on the title slide can be changed.\n\nChen Shan logs all four messages. The side-door issue could affect arrival within forty minutes and can be tested immediately, so she sends A-Yuan with an access card and mechanical key while she stays at the front desk to prepare check-in. If the registration message really reflects a system-wide failure, its impact would be larger, but the screenshot’s scope is unknown. She forwards it in parallel to the remote system administrator for verification. A paper backup sign-in sheet stays under the desk rather than replacing the normal process immediately.\n\nAt 8:28, A-Yuan reports that the access card works, the automatic sensor does not, and mechanical opening works normally. Chen Shan calls the building facilities duty line and receives the temporary procedure for that location: while the fault remains, staff may open the door manually from inside when someone is present, and the call bell outside the side door rings at the front desk. A-Yuan will watch the side door from 8:50 to 9:05 and then return to the main entrance; late arrivals can ring the bell and one of the two staff members can go over to open it.\n\nAt 8:32, the system administrator sees 186 registrations still in the backend and successfully creates and reads one test record. There is currently no evidence that all registration data have disappeared. Chen Shan leaves the backup paper sheet under the desk and sends the screenshot sender an alternative login route. Two minutes later, that person replies that their registration is visible again. The status changes to “individual access restored / continue monitoring,” so A-Yuan no longer needs to prepare for a full manual check-in process.\n\nThe speaker confirms that the title change does not affect the opening and chooses to make it on their own laptop. The receipt needed in three days is queued for completion before 14:00 that afternoon, with a reminder set. At 9:00, the participant who had flagged the accessibility need arrives at the side door, and A-Yuan opens it from inside using the procedure confirmed by facilities. At 9:05 he returns to the main entrance to help with check-in, while the side-door call bell remains available.\n\nAt 13:40, Chen Shan sends the receipt and clears the 14:00 reminder. With no further registration reports by the afternoon, she records the scope of this check and ends that monitoring round. Facilities says the part will be replaced tomorrow; she leaves the side-door ticket open. As she prepares the handover, the side-door bell rings again. A-Yuan sets down the sign-in folder and goes to open it.",
-    "storyBodyZh": "八点二十分，联合办公空间的公开工作坊九点开场，前台只有陈杉和兼职同事阿沅。邮箱同时进来四条消息：一位使用轮椅的参与者说昨晚试走时侧门自动门打不开；陌生地址发来截图称“所有报名记录都没了”；另一位参与者催三天后报销要用的付款收据；主讲人问首页幻灯片标题能不能改两个字。\n\n陈杉把四条都登记。侧门会在四十分钟内影响到场，又能马上现场试，她让阿沅带门卡和机械钥匙去看，自己留在前台准备签到。报名消息若属全体故障影响更大，但截图来源不明，她同时转给远程系统管理员核查；备用纸签到表先放在桌下，没有立即切换流程。\n\n八点二十八分，阿沅回报门卡有效、自动感应不动作、机械开启正常。陈杉打给楼宇设施值班，得到这处场地故障期间的临时安排：工作人员在场时可从内侧手动开启，侧门外的呼叫铃会响到前台。阿沅八点五十分去侧门守到九点零五，之后回正门；迟到者可按铃，由两人中一人过去开门。\n\n八点三十二分，系统管理员看到后台仍有186条报名，又用测试账号成功新建并读取一条记录；当前没有发现全体数据消失。陈杉把应急纸签到继续留作备用，并给截图发送者发另一个登录入口。对方两分钟后回复已能看到自己的报名。该项状态改成“个别访问已恢复／继续观察”，没有再占用阿沅去准备全体手工签到。\n\n主讲人确认标题改动不影响开场，决定自己在本机处理。三天后才报销的收据被排到当天14:00前并设提醒。九点，那位提前说明无障碍需求的参与者从侧门到达，阿沅按设施值班确认的方式从内侧开门；九点零五后，他回到正门协助签到，侧门呼叫铃保持可用。\n\n十三点四十分，陈杉发出收据，把14:00提醒划掉。报名项观察到午后，没有新增同类报告，她记下这次核验范围，结束本轮监测。设施值班回复零件明天换，陈杉把侧门工单留在开放栏。她准备交班时，侧门呼叫铃又响了一声，阿沅放下手里的签到夹过去开门。",
-    "explanation": "The side-door issue directly affects arrival before 9:00 and can be checked quickly, so it receives immediate attention. The registration report has potentially wider impact and is verified in parallel. The 186 backend records, successful test write/read, and the original sender’s recovery support only the narrower conclusion that no system-wide failure is currently evident.\n\nThe receipt is queued against a clear 14:00 follow-up point, while the facilities ticket remains open. The story adapts incident-response triage ideas to office work; it does not claim a universal office standard.",
-    "explanationZh": "侧门问题在九点前直接影响到场且可快速验证，因此优先现场处理；报名异常潜在影响大，则并行核验范围。186条记录、测试写入和原发件人恢复只支持当前未见全体故障。\n\n收据按14:00截止点排队，设施工单继续跟踪。这里借用网络事件响应的分诊思想做办公室类比，不构成通用办公室标准。"
+    "storyBody": "At eight forty Mrs Green sent a photo of the side entrance. “Pressed it three times. It won’t open.” She used a wheelchair and the main entrance had steps. Lucy was zooming in on the door button when the phone rang.\n\n“The booking list’s empty. There’s nothing there!” It was Helen, who’d signed up for the nine o’clock singing session. She’d followed the link in her confirmation email. Meanwhile someone asked again for a receipt they needed next week, and the host wanted to change “solo” to “lead vocal” on the opening slide.\n\nLucy covered the mouthpiece and called over to Jo, who was testing the microphone. The building manager confirmed the side door could be opened manually from inside. Jo took her radio and went over. Lucy forwarded the booking link to the colleague who managed the list and asked him to check the system. She took yesterday’s printout from the drawer and slipped it under her clipboard.\n\nHer colleague sent a screenshot showing last night’s bookings and read out a name added that morning. Lucy sent Helen a different link. The phone went quiet for a moment. “There it is. I can see my name.” Lucy carried on checking people in against the live list her colleague had just checked, asked the host to change the two words on his own slide and set the receipt aside to send before lunch.\n\nAt two minutes to nine Jo called in. “Mrs Green’s through. I’ll stay by the side door a little longer.” Lucy set the song sheets on a low table by the aisle and left a sign pointing people to check-in. Mrs Green passed with a sheet already in her hand.",
+    "storyBodyZh": "八点四十，何姨发来一张侧门的照片。“按了三遍。门没开。”她坐轮椅，正门有台阶。林晓把那张照片放大，刚看清照片里的开门钮，一通电话进来了。\n\n“报名表空了，一条都没有！”电话那头是来参加九点合唱体验课的韩姐。她用的是报名确认邮件里的链接。与此同时，还有人催下周报销要用的收据。主持人也发来消息，问开场投影片上能不能把“独唱”改成“领唱”。\n\n林晓用手捂住话筒，叫正在试麦的小乔先去侧门。楼里的管理员确认那扇门可以从里面手动打开，小乔带着自己的对讲机跑过去。林晓把报名链接转给管名单的同事，请他先查后台。她把昨天导出的纸名单从抽屉里拿出来，先搁在夹板下面。\n\n同事发来截图，昨晚的报名还在，又念出今早刚添的一条。林晓把另一个入口发给韩姐。电话里静了一会儿：“有了。我看见自己的名字了。”林晓继续用刚核过的在线名单签到，请主持人自己在投影片上改两个字，把收据留到午饭前发。\n\n九点差两分，小乔的对讲机响了：“何姨进来了。我先在侧门再等一会儿。”林晓把歌纸摆到通道边上一张矮桌，只留了张纸写着“签到往里走”。何姨经过，手里已经多了一张。",
+    "explanation": "Information triage directs limited time and staff according to urgency, impact and what is verified. Lucy sends someone to help the person waiting outside, asks a colleague to check the booking system and gets a paper list ready. The receipt can wait until later. Checking the system and trying a different link show that the alleged loss of all bookings is a problem with one visitor’s access, so the desk can keep using its normal list.",
+    "explanationZh": "信息分流是有限人手下按时限、实际影响和证据安排不同动作。林晓没有把先来的消息都依次做完。她让同事处理有照片、在门外等人的问题，请管理员检查报名后台并准备备用名单。收据的时限较远，能记下以后再做。核验后，全面丢失报名的说法变成一位参与者的访问问题，安排也随之调整。"
   },
   {
     "id": "0415-record-version-control",
@@ -11371,47 +11285,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Secretarial and office work",
     "fieldTitleZh": "秘书与办公室工作",
     "mode": "mechanism-explainer",
-    "title": "Which Version Applies on Sunday?",
-    "summary": "The first three Sunday visitors complete their forms, but the QR code will not open. Xiao Luo returns to the shared drive and finds v2, v3, and the v4 she printed last night.",
+    "title": "A Day Too Early for the QR Code",
+    "summary": "A book group visitor can’t open the QR code Rosa printed. The newest draft, the approved replacement and the form in force today are three different sheets.",
     "storyParagraphs": [
-      "A coworking building is hosting a small reading group on Sunday. On Saturday evening, Xiao Luo searches the shared drive for “visitor registration.” The search mixes the controlled-release folder with collaboration drafts for which she has read-only access, then sorts everything by modification time. v4 appears first. It inherits the QR field from v3 and changes only a few instruction lines, so the first page looks complete; the word “Draft” sits in file properties and the footer on page two. Following her usual habit of opening the most recently modified file, she prints twenty copies.",
-      "On Sunday morning, the first three visitors complete v4 under identifiers A17, A18, and A19, but the QR code does not open. Xiao Luo goes into the controlled-release folder and sees the actual status: v2 is still marked “Current” and has no QR code; v3 was approved on Friday, but its header says “Effective Monday 09:00,” when the new QR registration page will also go live; v4 is only a draft based on v3 with revised instructions.",
-      "She removes v4 and sets the three completed sheets aside. Using the current v2 template, she transfers the necessary visit information for A17, A18, and A19 into valid records. A correction note links those identifiers, the wrong version, and the completed transfer to the day’s records. The original sheets are stored separately for this correction. Xiao Luo restores v2 to the clipboard; later visitors no longer have to try a QR code that is not yet usable.",
-      "At 08:45 on Monday, the operations lead sends controlled v3 to both front desks. Each prints a copy and puts it in a pending-release envelope marked “Use from 09:00,” separate from the live clipboard, then acknowledges receipt. At 09:00, the page goes live. Both desks take v3 from its envelope, remove v2 from their clipboards, and confirm “v3 now in use” after switching. The release directory also moves v2 to historical status while retaining its approval record.",
-      "The collaboration draft v4 remains in the editing area. After the administrator finishes revising the instructions, any future use will still require a new approval submission and a future effective point. To reduce the chance that front-desk staff retrieve forms from mixed search results again, both front-desk accounts receive a read-only “Current controlled forms” entry page that points directly to the release folder. Drafts remain searchable in the collaboration area, but no longer serve as the default front-desk path.",
-      "At 09:05 on Monday, the first visitor reaches the first-floor desk. Xiao Luo hands over the newly active v3; the QR page opens, and the visitor starts filling it in. She puts the removed v2 into its history envelope and notes the replacement time on it. The correction links and original sheets for A17, A18, and A19 remain in the locked Sunday error file."
+      "“I’ve filled it in. Do I have to scan this too?” the first book group visitor asked. She’d tried the QR code twice. Her phone only said that the page wasn’t open yet. Last night Rosa had searched the shared drive for “visitor form.” This sheet had come up first. She’d printed twenty copies and even enlarged the code a little.",
+      "Two more people had filled it in and were waiting by the desk. Rosa turned the sheet over. At the bottom of the second page it said “Draft 4.” She didn’t make the three write everything again. She opened the front desk’s “Use this form today” page. Version 2 was still current, and it was all on paper. Below it, version 3 was approved for nine on Monday, when the check-in page would go live. The draft she’d printed used the same code, but people were still revising its instructions.",
+      "Rosa put version 2 back on the clipboard. She set the three forms aside together, copied the visitor numbers, names and arrival times into the day’s register and noted which sheets they came from. The first visitor asked whether she should try her phone again. Someone upstairs was already getting the books out. Rosa put the cap back on her pen. “You can go up.”",
+      "At nine on Monday, when the check-in page went live, the desks on both floors put version 3 on their clipboards. Rosa pinned the “Use this form today” page in her browser. A visitor scanned the code and a box for his name appeared. A message pinged from upstairs. “We’ve switched over too.”"
     ],
-    "overall": "Record version control keeps version identity, draft or approved status, effective time, controlled distribution, on-site adoption, and superseded history traceably linked. The newest modification timestamp is not the same as the currently executable version.",
+    "overall": "A book group visitor can’t open the QR code Rosa printed. The newest draft, the approved replacement and the form in force today are three different sheets.",
     "conceptName": "Record version control",
     "explanationParagraphs": [
-      "On Sunday, the current version is v2 and it has no QR code. v3 is approved but does not become effective until Monday at 09:00, when the QR page also goes live. v4 inherits the QR field from v3 but remains only a later instruction draft.",
-      "On Monday, v3 is distributed and kept separately until 09:00; actual use is confirmed after switching the clipboards. v2 retains historical status, and mistaken v4 records are linked to necessary corrections. The controlled entry improves retrieval but cannot replace approval and effective-state checks."
+      "Version control lets people see which document is a draft, which has been approved and when the approved version comes into force. Rosa prints a draft whose QR code cannot work yet. The official page identifies the current paper form, and she keeps a trace of where the earlier entries came from. Both desks switch together when the approved replacement takes effect."
     ],
     "module": {
-      "intro": "Version control should make version identity, approval status, effective point, controlled distribution, on-site adoption, and historical status independently verifiable.",
-      "diagramTitle": "How v2, v3, and v4 Separate from Sunday to Monday 09:05",
+      "intro": "Approval and effective date tell the desk which form it can use now.",
+      "diagramTitle": "Which form is in force today?",
       "diagramSteps": [
-        "Identify current, approved, and draft versions from the controlled release source",
-        "Use current v2 to correct the necessary records created through mistaken v4 use",
-        "Distribute and prepare v3 paper copies before the effective time",
-        "Switch to v3 on site at 09:00 and confirm execution status",
-        "Move v2 and the necessary correction links into traceable history"
+        "Spot the wrong form",
+        "Check the official page",
+        "Reconcile existing entries",
+        "Switch at the effective time",
+        "Make the right form easy to find"
       ],
       "diagramStepNotes": [
-        "v2 is current on Sunday and has no QR code; v3 is approved pending 09:00; v4 inherits the QR field but remains a draft.",
-        "The necessary A17–A19 visit information is transferred into v2, while the mistaken version is retained only as a correction link.",
-        "At 08:45, both desks print v3 and place it in separate pending-release envelopes; the live clipboards still contain only current v2.",
-        "At 09:00, both desks switch clipboards and then reply “v3 now in use.”",
-        "v2 retains its approval and superseded history, while the correction record keeps only the necessary identifiers and version relationship."
+        "The first visitors cannot open the QR page and the footer says Draft 4.",
+        "Version 2 is current and the approved version 3 starts Monday at nine.",
+        "Rosa moves the necessary details into the valid register and records where they came from.",
+        "Both desks put out version 3 when its live sign-in page opens.",
+        "Rosa pins the official page and the upstairs desk confirms the switch."
       ],
       "mapping": [
-        "Mixed search results → a recently modified draft can appear ahead of the current release.",
-        "v3 approved Friday, effective Monday 09:00 → approval and effective use are checked separately; the QR page becomes usable at the effective time.",
-        "Front-desk “received” versus “now in use” confirmations → distribution status and execution status are separately traceable.",
-        "Read-only current-controlled-forms entry page → improves retrieval without replacing version-state control."
+        "Versions 3 and 4 share a code → The code itself cannot establish approval.",
+        "Source sheets and a correction trail → Later users can see how the entries got into the valid record."
       ],
-      "boundary": "Record version control is not accomplished simply by renaming files, sorting by time, or using a shared drive, nor does every office need to copy engineering configuration-management systems. The NASA source is an engineering configuration-management reference; the TNA 2007 document is historical conceptual material and is no longer current, so it is not treated as present-day regulation or certification guidance.",
-      "reflection": "If a draft inherits the next version’s appearance and QR field and also appears first in search results, which approval, effective, distribution, and on-site-use states would you rely on to determine what can actually be executed today?"
+      "boundary": "The institution’s rules and the sensitivity of the information determine what is retained and who can see it. A new version may also depend on a related process going live.",
+      "reflection": "A club has an approved lending form for next month and a newer draft with an extra field. Which form should it use tonight, and how should it deal with forms already signed in error?"
     },
     "references": [
       {
@@ -11427,47 +11336,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports conceptual reference on superseded status, version relationships, and historical traceability; the document is historical and no longer current, so it is not treated as present-day law or certification requirements."
       }
     ],
-    "titleZh": "周日该用哪一版",
-    "summaryZh": "周日读书会的前三位访客填完表，二维码却打不开。小罗回到共享盘，找到了v2、v3和昨晚打印的v4。",
+    "titleZh": "二维码还早了一天",
+    "summaryZh": "读书会来客扫不出罗茵刚印的码。共享盘里最新的版本、已批准的版本和今天能用的版本各是不同的一张。",
     "storyParagraphsZh": [
-      "共享办公楼周日要接待一场小型读书会。周六晚，小罗在共享盘搜索“访客登记”，搜索把受控发布目录和她有只读权限的协作草稿一起按修改时间列出。最上面是v4：它从v3继承了二维码栏，只改了几句填写说明，第一页看起来完整；“草稿”状态藏在文件属性和第二页页脚。她按修改时间打开v4，打印了二十份。",
-      "周日早上，前三位访客以A17、A18、A19编号填了v4，扫码却打不开。小罗进入受控发布目录后才看到：v2仍标“当前有效”，表上没有二维码；v3周五已经批准，但页眉写着“周一09:00生效”，新的二维码登记页面也在那个时间上线；v4只是基于v3继续改说明的草稿。",
-      "她撤下v4，把三张误用表单单独夹起，用当前v2模板把A17、A18、A19的必要到访信息转录到有效记录。更正单记下三个编号、误用版本和转录完成标记，与当天记录关联；原表按这次更正的需要单独收好。小罗把v2放回夹板，后面的访客不用再拿手机试那张尚未能用的二维码。",
-      "周一八点四十五，运营负责人把受控v3发给一楼、二楼前台。两处各打印好一份，装进标着“09:00起用”的待发布文件袋，放在夹板之外，并回复收到。九点整，页面上线，两处从袋中取出v3，撤下夹板上的v2，完成后各回“v3已换用”。执行目录的v2也转为历史状态，批准记录继续留着。",
-      "协作草稿v4继续留在编辑区，管理员改完说明后若要采用，还需重新提交批准并设置未来生效点。为避免前台再从混合搜索结果取表，两个前台账号的首页增加了只读“当前受控表单”入口，直接指向发布目录；草稿仍可在协作区查阅，但不再作为前台默认入口。",
-      "周一九点零五，第一位访客来到一楼前台。小罗递出刚换上的v3，对方扫二维码后页面正常出现，再开始填写。小罗把撤下的v2收进历史文件袋，在袋口写下换用时间。A17、A18、A19的更正关联和原表，仍收在锁柜里的周日差错夹中。"
+      "“我填完了。这个也要扫吗？”读书会的第一位来客问。她已经对着二维码试了两回。屏幕上只有一行小字，说页面还没开放。罗茵昨晚在共享盘搜“访客登记”，第一个结果就是这张。她印了二十张，还调整了一下扫码区的大小。",
+      "后面两位也填完了，正站在桌边等。罗茵把表翻过来，看见第二页下面印着“草稿四”。她没叫三个人先重写，打开主管给前台留的“现在用哪张”。那一栏仍放着第二版，只在纸上登记。下面列着第三版，标着“已批准，尚未生效”，周一九点随扫码页面一起启用。她印的第四版有同一个码，却还在请同事改说明。",
+      "罗茵先把第二版放回夹板。三张误用的表她一张张收好，把访客编号、姓名和到场时间转入当天的登记册，旁边记下原表的来处。第一位来客问她还要不要再试手机。楼上有人把书拿了出来，罗茵把笔帽扣上，说：“您上去吧。”",
+      "周一九点，系统的扫码页开放，两层前台才把夹板一起换成第三版。罗茵顺手把网页里那个“现在用哪张”的入口钉到浏览器顶端。一位来客刚扫完，屏幕上跳出名字一栏。她听见楼上传来同事的消息声：“这边也换好了。”"
     ],
-    "overallZh": "记录版本控制处理版本身份、草稿或批准状态、生效时间、受控分发、现场换用和被取代历史之间的可追溯关系。最新时间戳不等于当前有效版本。",
+    "overallZh": "读书会来客扫不出罗茵刚印的码。共享盘里最新的版本、已批准的版本和今天能用的版本各是不同的一张。",
     "conceptNameZh": "记录版本控制",
     "explanationParagraphsZh": [
-      "周日当前版是无二维码的v2；v3虽已批准，但要到周一09:00与二维码页面同时生效；v4继承v3二维码栏但仅是后续说明草稿。",
-      "周一先分发并另存待用v3，09:00现场换夹板后才确认换用。v2保留历史状态，误用v4记录与必要更正关联；受控入口改善取用路径，不能替代批准和生效判断。"
+      "版本控制记录文件状态、允许使用的时点和取用位置。罗茵印的是协作草稿，二维码本来还没启用。她从受控入口取回仍在用的纸表，把已经填写的记录关联回原表。下一版到生效点才同步启用，前台后来能从明确的入口取到正在使用的表。"
     ],
     "moduleZh": {
-      "intro": "版本控制要让人能核对版本身份、批准状态、生效点、受控分发、现场换用和历史状态。",
-      "diagramTitle": "v2、v3、v4从周日到周一09:05的状态变化",
+      "intro": "看批准状态和启用时间，才能决定现在该把哪张表给来客。",
+      "diagramTitle": "今天该用哪张",
       "diagramSteps": [
-        "从受控发布目录识别当前、已批准与草稿版本",
-        "用当前v2纠正周日误用v4的必要记录",
-        "在生效前分发并准备v3纸副本",
-        "09:00现场换用v3并确认执行状态",
-        "把v2与必要更正记录转入可追溯历史"
+        "发现用错的表",
+        "核对发布入口",
+        "修正已形成的记录",
+        "按时切换",
+        "让后来者拿对表"
       ],
       "diagramStepNotes": [
-        "v2周日当前有效且无二维码；v3已批准待09:00；v4继承二维码栏但仍是草稿。",
-        "A17–A19必要到访信息转录到v2，有误版本仅作更正关联。",
-        "08:45两处打印v3，放入独立待发布袋；夹板上仍只有当前v2。",
-        "09:00两处同时换夹板，并回复“v3已换用”。",
-        "v2保留批准与已取代状态，更正记录保留必要编号和版本关系。"
+        "首批来客扫不开码，表尾写着草稿四。",
+        "版本二当前生效，版本三已批准但周一九点才生效。",
+        "三张误用表转入有效登记并留下原件关联。",
+        "线上扫码页面开放时，两处一起把三版放上夹板。",
+        "固定住当前受控入口，楼上回复换用完成。"
       ],
       "mapping": [
-        "混合搜索结果 → 修改时间最新可能把草稿排在最前。",
-        "v3周五批准、周一09:00起用 → 批准与生效分开判断，二维码页面到生效时才可用。",
-        "两处前台的“已收到”与“已换用” → 分发状态和执行状态分开可追踪。",
-        "只读当前受控表单入口 → 改善取用路径但不替代状态控制。"
+        "版本三与版本四共用一个码 → 看二维码无法辨别批准状态。",
+        "原表和更正记录关联 → 以后看得出每条信息是如何进入有效记录的。"
       ],
-      "boundary": "版本控制不是改名、按时间排序或共享盘本身即可完成，也不要求所有办公室照搬工程配置管理制度。NASA资料是工程配置管理参照；TNA 2007材料仅作历史概念参考，已不现行，不能当作今日法规或认证要求。",
-      "reflection": "如果草稿继承了下一版的外观和二维码字段，又在搜索结果里排最前，你会怎样用批准、生效、分发和现场换用状态判断今天真正该执行哪一份？"
+      "boundary": "留存哪些资料、允许谁访问，应按机构规定和实际敏感程度处理。新版本还可能依赖其他流程同步就绪。",
+      "reflection": "社团的新版借用协议已批、下月启用，最新草稿多了一栏。今晚借出的设备该用哪张，已经签错的怎么留记录？"
     },
     "referencesZh": [
       {
@@ -11498,10 +11402,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "A coworking building is hosting a small reading group on Sunday. On Saturday evening, Xiao Luo searches the shared drive for “visitor registration.” The search mixes the controlled-release folder with collaboration drafts for which she has read-only access, then sorts everything by modification time. v4 appears first. It inherits the QR field from v3 and changes only a few instruction lines, so the first page looks complete; the word “Draft” sits in file properties and the footer on page two. Following her usual habit of opening the most recently modified file, she prints twenty copies.\n\nOn Sunday morning, the first three visitors complete v4 under identifiers A17, A18, and A19, but the QR code does not open. Xiao Luo goes into the controlled-release folder and sees the actual status: v2 is still marked “Current” and has no QR code; v3 was approved on Friday, but its header says “Effective Monday 09:00,” when the new QR registration page will also go live; v4 is only a draft based on v3 with revised instructions.\n\nShe removes v4 and sets the three completed sheets aside. Using the current v2 template, she transfers the necessary visit information for A17, A18, and A19 into valid records. A correction note links those identifiers, the wrong version, and the completed transfer to the day’s records. The original sheets are stored separately for this correction. Xiao Luo restores v2 to the clipboard; later visitors no longer have to try a QR code that is not yet usable.\n\nAt 08:45 on Monday, the operations lead sends controlled v3 to both front desks. Each prints a copy and puts it in a pending-release envelope marked “Use from 09:00,” separate from the live clipboard, then acknowledges receipt. At 09:00, the page goes live. Both desks take v3 from its envelope, remove v2 from their clipboards, and confirm “v3 now in use” after switching. The release directory also moves v2 to historical status while retaining its approval record.\n\nThe collaboration draft v4 remains in the editing area. After the administrator finishes revising the instructions, any future use will still require a new approval submission and a future effective point. To reduce the chance that front-desk staff retrieve forms from mixed search results again, both front-desk accounts receive a read-only “Current controlled forms” entry page that points directly to the release folder. Drafts remain searchable in the collaboration area, but no longer serve as the default front-desk path.\n\nAt 09:05 on Monday, the first visitor reaches the first-floor desk. Xiao Luo hands over the newly active v3; the QR page opens, and the visitor starts filling it in. She puts the removed v2 into its history envelope and notes the replacement time on it. The correction links and original sheets for A17, A18, and A19 remain in the locked Sunday error file.",
-    "storyBodyZh": "共享办公楼周日要接待一场小型读书会。周六晚，小罗在共享盘搜索“访客登记”，搜索把受控发布目录和她有只读权限的协作草稿一起按修改时间列出。最上面是v4：它从v3继承了二维码栏，只改了几句填写说明，第一页看起来完整；“草稿”状态藏在文件属性和第二页页脚。她按修改时间打开v4，打印了二十份。\n\n周日早上，前三位访客以A17、A18、A19编号填了v4，扫码却打不开。小罗进入受控发布目录后才看到：v2仍标“当前有效”，表上没有二维码；v3周五已经批准，但页眉写着“周一09:00生效”，新的二维码登记页面也在那个时间上线；v4只是基于v3继续改说明的草稿。\n\n她撤下v4，把三张误用表单单独夹起，用当前v2模板把A17、A18、A19的必要到访信息转录到有效记录。更正单记下三个编号、误用版本和转录完成标记，与当天记录关联；原表按这次更正的需要单独收好。小罗把v2放回夹板，后面的访客不用再拿手机试那张尚未能用的二维码。\n\n周一八点四十五，运营负责人把受控v3发给一楼、二楼前台。两处各打印好一份，装进标着“09:00起用”的待发布文件袋，放在夹板之外，并回复收到。九点整，页面上线，两处从袋中取出v3，撤下夹板上的v2，完成后各回“v3已换用”。执行目录的v2也转为历史状态，批准记录继续留着。\n\n协作草稿v4继续留在编辑区，管理员改完说明后若要采用，还需重新提交批准并设置未来生效点。为避免前台再从混合搜索结果取表，两个前台账号的首页增加了只读“当前受控表单”入口，直接指向发布目录；草稿仍可在协作区查阅，但不再作为前台默认入口。\n\n周一九点零五，第一位访客来到一楼前台。小罗递出刚换上的v3，对方扫二维码后页面正常出现，再开始填写。小罗把撤下的v2收进历史文件袋，在袋口写下换用时间。A17、A18、A19的更正关联和原表，仍收在锁柜里的周日差错夹中。",
-    "explanation": "On Sunday, the current version is v2 and it has no QR code. v3 is approved but does not become effective until Monday at 09:00, when the QR page also goes live. v4 inherits the QR field from v3 but remains only a later instruction draft.\n\nOn Monday, v3 is distributed and kept separately until 09:00; actual use is confirmed after switching the clipboards. v2 retains historical status, and mistaken v4 records are linked to necessary corrections. The controlled entry improves retrieval but cannot replace approval and effective-state checks.",
-    "explanationZh": "周日当前版是无二维码的v2；v3虽已批准，但要到周一09:00与二维码页面同时生效；v4继承v3二维码栏但仅是后续说明草稿。\n\n周一先分发并另存待用v3，09:00现场换夹板后才确认换用。v2保留历史状态，误用v4记录与必要更正关联；受控入口改善取用路径，不能替代批准和生效判断。"
+    "storyBody": "“I’ve filled it in. Do I have to scan this too?” the first book group visitor asked. She’d tried the QR code twice. Her phone only said that the page wasn’t open yet. Last night Rosa had searched the shared drive for “visitor form.” This sheet had come up first. She’d printed twenty copies and even enlarged the code a little.\n\nTwo more people had filled it in and were waiting by the desk. Rosa turned the sheet over. At the bottom of the second page it said “Draft 4.” She didn’t make the three write everything again. She opened the front desk’s “Use this form today” page. Version 2 was still current, and it was all on paper. Below it, version 3 was approved for nine on Monday, when the check-in page would go live. The draft she’d printed used the same code, but people were still revising its instructions.\n\nRosa put version 2 back on the clipboard. She set the three forms aside together, copied the visitor numbers, names and arrival times into the day’s register and noted which sheets they came from. The first visitor asked whether she should try her phone again. Someone upstairs was already getting the books out. Rosa put the cap back on her pen. “You can go up.”\n\nAt nine on Monday, when the check-in page went live, the desks on both floors put version 3 on their clipboards. Rosa pinned the “Use this form today” page in her browser. A visitor scanned the code and a box for his name appeared. A message pinged from upstairs. “We’ve switched over too.”",
+    "storyBodyZh": "“我填完了。这个也要扫吗？”读书会的第一位来客问。她已经对着二维码试了两回。屏幕上只有一行小字，说页面还没开放。罗茵昨晚在共享盘搜“访客登记”，第一个结果就是这张。她印了二十张，还调整了一下扫码区的大小。\n\n后面两位也填完了，正站在桌边等。罗茵把表翻过来，看见第二页下面印着“草稿四”。她没叫三个人先重写，打开主管给前台留的“现在用哪张”。那一栏仍放着第二版，只在纸上登记。下面列着第三版，标着“已批准，尚未生效”，周一九点随扫码页面一起启用。她印的第四版有同一个码，却还在请同事改说明。\n\n罗茵先把第二版放回夹板。三张误用的表她一张张收好，把访客编号、姓名和到场时间转入当天的登记册，旁边记下原表的来处。第一位来客问她还要不要再试手机。楼上有人把书拿了出来，罗茵把笔帽扣上，说：“您上去吧。”\n\n周一九点，系统的扫码页开放，两层前台才把夹板一起换成第三版。罗茵顺手把网页里那个“现在用哪张”的入口钉到浏览器顶端。一位来客刚扫完，屏幕上跳出名字一栏。她听见楼上传来同事的消息声：“这边也换好了。”",
+    "explanation": "Version control lets people see which document is a draft, which has been approved and when the approved version comes into force. Rosa prints a draft whose QR code cannot work yet. The official page identifies the current paper form, and she keeps a trace of where the earlier entries came from. Both desks switch together when the approved replacement takes effect.",
+    "explanationZh": "版本控制记录文件状态、允许使用的时点和取用位置。罗茵印的是协作草稿，二维码本来还没启用。她从受控入口取回仍在用的纸表，把已经填写的记录关联回原表。下一版到生效点才同步启用，前台后来能从明确的入口取到正在使用的表。"
   },
   {
     "id": "0415-coordination-cost",
@@ -11511,47 +11415,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Secretarial and office work",
     "fieldTitleZh": "秘书与办公室工作",
     "mode": "concept-fable",
-    "title": "It Has to Go Out Before Four",
-    "summary": "The training files must finish uploading and validation before 16:00, but the speaker’s job title changes at the last minute. Su Ning has updated all three files; she still needs all six signatures on the green change form before she can submit them.",
+    "title": "Two Boxes to Pick Up",
+    "summary": "Gail has fifty minutes to change a line about a speaker, get six signatures and make the printer’s delivery cutoff.",
     "storyParagraphs": [
-      "At 15:10 on Thursday, Su Ning has packaged the handbook, name badges, and sign-in sheet for the next day’s client training. The print shop requires the files to finish uploading and automated validation before 16:00, and the upload and validation together normally take eight to ten minutes. Just as she is about to submit it, the speaker emails to say that their job title has just changed. The agenda cover, name badge, and front-desk sign-in page all display that title.",
-      "The office uses a green change form under which every last-minute change must be confirmed in sequence by content, front desk, venue, catering, technical support, and finance. The rule originally dealt with changes such as time, headcount, or floor location, where one change can affect several areas at once. Su Ning updates the three files; the content owner checks the handbook and badge, and front desk checks the sign-in page. Venue and catering quickly write “no impact,” but the technical colleague is in the equipment room, so the paper form stops at the fifth line.",
-      "While waiting, Su Ning checks the full set of event outputs again. The room booking contains no job title, the catering list contains only headcount, the technical run sheet lists equipment and time slots, and the quotation contains no speaker name. She writes the three checked outputs—“handbook / badge / sign-in page”—on the back of the green form and keeps the four unaffected documents beside it on the desk, still waiting for technical support and finance to sign.",
-      "The technical colleague returns sometime after 15:40 and signs, and finance then confirms that the cost is unchanged. All six confirmations are not complete until 15:53. Even if Su Ning starts uploading immediately, there is not enough time to finish the eight-to-ten-minute upload and validation before 16:00. The print shop keeps the job for the next morning’s first print run but cancels delivery. Su Ning goes to the shop at 07:00 the next day to collect two boxes of materials before heading back to the training venue.",
-      "After the event, the supervisor and the six role owners spread the green form on the table and write “affected outputs” at the top. Whoever raises a change first marks the handbook, badge, sign-in page, or other output that may change, and the corresponding owner signs beside it. Uncertain effects are left for the event coordinator to add another owner. Changes to time, location, headcount, or other items that affect several functions still default to a multi-party route through venue, catering, front desk, technical support, and other relevant roles.",
-      "Before the next training submission, the client changes one letter in an attendee’s surname. Su Ning marks “name badge / sign-in sheet.” The content owner checks the displayed name, and front desk checks the sign-in page. She starts the upload at 15:22, and validation finishes at 15:31. She places the confirmed badge PDF into the print package and continues packing the next day’s sign-in materials."
+      "The printer’s van left at eight the next morning. If Gail uploaded the files by four, it would drop two boxes of programmes at the training room. At ten past three she’d just opened the upload page when the speaker sent a message. “I’ve moved departments. Could you change the line under my name?”",
+      "Gail changed it on the programme, the badges and the sign-in sheet. The green change form still had six blank boxes. The office always had six people sign it in order. Last time a room changed, one of those six had remembered that new direction signs were needed. Gail took the form to the content lead and the front desk, and they checked the files they used. The venue lead and caterer signed quickly. Next came the technician, who was doing a sound check in the hall and couldn’t reply.",
+      "Gail pulled the technician’s sheet out of the folder. It only said when to turn on each microphone. The speaker’s name wasn’t on it. The finance quote went by head count. She put both sheets back. When the technician returned, the first thing he asked was, “Has the stage time changed too?” Gail shook her head. The last box was signed at three fifty-three. She clicked Upload. Eight to ten minutes, the screen said. After four the printer phoned. “We can print it. You’ve missed the van, though.”",
+      "At seven the next morning Gail collected both boxes from the shop. The tram entrance was packed. She had to set one box down by her foot before pushing the other one inside.",
+      "Before the next session a participant corrected the name they’d signed up with. The new green form asked what else would change. Gail circled the badge and the sign-in sheet. One person checked the spelling, another checked the list, and the print files cleared by three thirty-one. She kept the old room-change form nearby. If they moved rooms again, they’d still need whoever made the signs."
     ],
-    "overall": "Coordination cost comes from the communication, waiting, confirmation, and integration required among interdependent tasks. Full-team confirmation can be reasonable for highly connected changes, but extra waiting appears when the coordination route includes roles with no actual dependency on a particular change.",
+    "overall": "Gail has fifty minutes to change a line about a speaker, get six signatures and make the printer’s delivery cutoff.",
     "conceptName": "Coordination cost",
     "explanationParagraphs": [
-      "The title change affected only the handbook, badge, and sign-in page, yet the old process waited for six roles. Confirmation finished at 15:53, leaving too little time for the required 8–10 minutes of upload and validation before 16:00, so delivery was lost.",
-      "The revised form asks the initiator to mark potential effects; content and front desk still check their own files, and the coordinator can add a missed owner. It reduces waiting at roles unaffected by that change, while retaining multi-party confirmation for changes to time, location, headcount, and other connected work."
+      "Coordination has costs in time, communication and rework. Moving a session can affect many people and materials, including the direction signs. Changing the speaker’s department affects only three documents, but waiting on six people makes Gail miss the van. Identifying the affected materials lets the team choose who needs to check each change and still involve more people when dependencies make that worthwhile."
     ],
     "module": {
-      "intro": "Start with the outputs that a change actually enters, then decide who must confirm and who can add missed dependencies.",
-      "diagramTitle": "How a Title Change Moves from Six-Station Waiting to Dependency-Based Routing",
+      "intro": "Let the effects of the change determine who needs to check it.",
+      "diagramTitle": "What else changes when one line changes?",
       "diagramSteps": [
-        "Receive the change and update the directly affected files",
-        "Run the old six-role sequential confirmation",
-        "Check whether the change actually enters each role’s output",
-        "Miss the workable upload-and-validation window because of waiting",
-        "Use the affected-output route on a later real task"
+        "Find every copy of the line",
+        "Remember why wider checks exist",
+        "Check what the other teams use",
+        "Track the cost of waiting",
+        "Match the next review to the impact"
       ],
       "diagramStepNotes": [
-        "The title appears in the handbook, badge, and sign-in page.",
-        "Venue and catering mark no impact, while the paper form waits at technical support.",
-        "Su Ning confirms that room, catering, technical, and pricing documents contain no title field.",
-        "Confirmation finishes at 15:53, leaving insufficient time for 8–10 minutes of upload and validation before 16:00.",
-        "A later surname change is confirmed only by content and front desk; upload starts at 15:22 and validation finishes at 15:31."
+        "Gail updates the programme, badges and sign-in list.",
+        "On a prior room change someone caught a need for new signs.",
+        "The sound sheet and quote do not use the speaker’s details.",
+        "Seven minutes remain but uploading takes at least eight.",
+        "The name correction goes to two people; a room change still includes the signage team."
       ],
       "mapping": [
-        "Green change form → the original coordination mechanism.",
-        "Three output names on the back → the concrete dependency relationship.",
-        "07:00 collection the next morning → the visible cost of mismatched waiting.",
-        "Affected-output field + coordinator’s add-on authority → reduced waiting while preserving dependency checks."
+        "Six sequential approvals → One unavailable reviewer can hold up the whole process.",
+        "Does a material use the changed field? → Evidence for choosing relevant reviewers."
       ],
-      "boundary": "Coordination cost does not mean that fewer confirmations are always better. Changes involving shared resources, time, location, or headcount still require multi-party coordination. The initiator can also miss an impact, so owner confirmation and coordinator add-on authority preserve necessary coordination cost.",
-      "reflection": "If the initiator can only identify what is “possibly affected,” how would you design owner confirmation and add-on rules to reduce irrelevant waiting without missing real dependencies?"
+      "boundary": "Required approvals and safety checks still apply. If the effects are uncertain, find the dependencies before narrowing the review.",
+      "reflection": "A film screening changes its subtitle and later moves its start time. What would each change affect, and who needs to know?"
     },
     "references": [
       {
@@ -11567,47 +11467,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports process-design reasoning that compares coordination mechanisms based on task and resource dependencies; a single case is not treated as a universal causal law."
       }
     ],
-    "titleZh": "四点前要发出去",
-    "summaryZh": "培训资料必须在16:00前完成上传和校验，主讲人的头衔却在最后一刻变了。三个文件已经改好，苏宁仍要等绿色变更单上的六处签字齐全，才能提交。",
+    "titleZh": "箱子要自己来取",
+    "summaryZh": "离送印还有五十分钟，李芸得改一行讲师信息。绿色单还要六人签完，印厂的车可不等人。",
     "storyParagraphsZh": [
-      "周四下午三点十分，苏宁把第二天客户培训的手册、胸牌和签到表打包好。印厂要求16:00前完成文件上传和自动校验，平时整包上传和校验要八到十分钟。就在她准备提交时，主讲人来信说职位头衔刚更新。议程封面、胸牌和前台签到页都显示这行字。",
-      "办公室沿用的绿色变更单要求所有临时修改都由内容、前台、场地、餐饮、技术和财务依次确认。这个规则原本常处理时间、人数、楼层等一改就牵动多处的事项。苏宁先改好三个文件，内容负责人核过手册和胸牌，前台核过签到页。场地和餐饮很快写“无影响”，技术同事却正在机房，纸单停在第五栏。",
-      "等候时，苏宁把整套活动输出重新对了一遍：房间预订不含头衔，餐饮名单只有人数，技术运行表只有设备和时段，报价也没有讲师姓名。她把已核过的“手册／胸牌／签到页”写在绿色单背面，连同那四份没有头衔字段的文件留在桌边，继续等技术和财务签字。",
-      "技术同事三点四十多回来签字，财务随后确认费用不变。绿色单到三点五十三才完成全部六处；即使立刻开始上传，也来不及在16:00前完成八到十分钟的上传和校验。印厂保留次日早班印刷，但不再安排配送，苏宁第二天七点去门店自取两箱资料，再赶回培训现场。",
-      "活动后，主管和六个负责人把绿色单摊在桌上，在表头写下“受影响输出”。发起人先勾出可能改动的手册、胸牌、签到页等输出，旁边由对应负责人签字；拿不准的地方留给活动协调人补加负责人。时间、地点、人数等会牵动多环节的变更，仍默认走场地、餐饮、前台、技术等多方确认路线。",
-      "下一场培训临近提交时，客户把一名参会者姓氏改了一个字母。苏宁勾选“胸牌／签到”，内容负责人核显示名，前台核签到页，三点二十二分她开始上传，三点三十一分校验完成。她把确认过的胸牌PDF放进打印包，继续装第二天的签到材料。"
+      "印厂的车明早八点发。如果四点前把文件传完，明早这两箱手册就能送到培训教室。三点十分，李芸刚把上传页面打开，讲师发来一句：“我换部门了，名字下面那一行麻烦改一下。”",
+      "李芸换掉手册、胸牌和签到页上的那一行。绿色变更单上却还有六个空格，办公室一直让六个岗位按顺序签。上回换教室，全靠六个人里有人记得提醒做指路牌。李芸拿着绿单去找内容和前台，两边分别核了自己用的文件。场地和餐饮很快签了，下一格要等技术。技术正在礼堂试音，回不了消息。",
+      "李芸把这次用的技术表从文件夹里抽出来。上头只写着几点开哪支麦克风，找不到讲师的名字。财务用的报价也是按人数算的。她把这两张放回去。技术同事回来一看，问的第一句是：“上台时间也改了？”李芸摇头。最后一格签齐时三点五十三。她点上传，页面显示还要八到十分钟。四点过后印厂打来电话：“能印。明早那个车，您赶不上了。”",
+      "第二天七点，李芸在店里抱起两个箱子。电车门口站满了人，她只好先把一个箱子放到脚边，再把另一个往里推。",
+      "下一场培训有位来听课的人说报名时写错了姓名。新绿单上有一栏问哪里会跟着变，李芸圈了胸牌和签到页。有人核拼写，有人核名单，打印包三点三十一就验完了。她把上次那张“换教室”的旧单留在一旁，下回若再搬教室，还得找做指路牌的人。"
     ],
-    "overallZh": "协调成本来自相互依赖任务之间所需的沟通、等待、确认与整合。旧的全员确认在高关联变更中合理，但当协调路径覆盖没有实际依赖的岗位时，会增加额外等待。",
+    "overallZh": "离送印还有五十分钟，李芸得改一行讲师信息。绿色单还要六人签完，印厂的车可不等人。",
     "conceptNameZh": "协调成本",
     "explanationParagraphsZh": [
-      "头衔变更只进入手册、胸牌和签到页，却按旧规则等待六岗位，15:53才完成确认，已不足以在16:00前完成8–10分钟上传校验，因此失去配送。",
-      "新表让发起人标潜在影响，内容和前台仍须核对各自文件，协调人也能补加遗漏的负责人。减少的是不涉及本次改动的等待；时间、地点、人数等高关联变更仍保留多方确认。"
+      "协调成本是把互相依赖的工作对齐时花掉的时间、沟通和返工。换教室会牵动指路牌等多处，要多人核对。改讲师部门只影响三份纸面材料，六人顺序签反而让送印错过配送。用实际受影响的材料决定谁核对，可以节省等待，同时保留大改动需要的协调。"
     ],
     "moduleZh": {
-      "intro": "从一项变更真正进入哪些输出开始，再决定谁必须确认以及谁有权补加依赖。",
-      "diagramTitle": "头衔变更怎样从六站等待变成按依赖路由",
+      "intro": "找出一项改动会影响哪些材料和人，据此安排复核。",
+      "diagramTitle": "一行字改完之后",
       "diagramSteps": [
-        "收到变更并修改直接受影响的文件",
-        "旧流程仍按六岗位顺序确认",
-        "核对变更是否实际进入各岗位输出",
-        "因等待错过可完成上传校验的时间窗",
-        "后续任务按受影响输出完成真实路由"
+        "找出同一行出现的地方",
+        "记录为什么曾让多人核对",
+        "对照真实依赖",
+        "看等待的实际代价",
+        "按影响安排下次确认"
       ],
       "diagramStepNotes": [
-        "头衔实际出现在手册、胸牌和签到页。",
-        "场地、餐饮签无影响，纸单在技术岗位等待。",
-        "苏宁核对房间、餐饮、技术和费用文件均无头衔字段。",
-        "15:53完成确认，已不足以在16:00前完成8–10分钟上传校验。",
-        "后续姓氏变更只经内容和前台确认，15:22上传、15:31校验完成。"
+        "手册、胸牌、签到页都得换。",
+        "上次搬教室时，及时发现要重做指路牌。",
+        "本次的设备表和报价中没有讲师名。",
+        "签齐已三点五十三，来不及做上传校验。",
+        "名字只需相关两方核对，换教室仍叫上路牌等相关方。"
       ],
       "mapping": [
-        "绿色变更单 → 原协调机制。",
-        "背面三份输出名称 → 具体依赖关系。",
-        "次日07:00自取 → 不匹配等待造成的可见代价。",
-        "受影响输出栏＋协调人补加权 → 缩减等待同时保留依赖确认。"
+        "六格依次签 → 一个无人响应的格会推迟后面的步骤。",
+        "材料是否引用改动字段 → 选择相关核对者的证据。"
       ],
-      "boundary": "协调成本不意味着确认越少越好。共享资源、时间、地点、人数等高关联变更仍需要多方协调；发起人也可能漏判影响，因此对应负责人确认和协调人补加仍保留必要成本。",
-      "reflection": "如果发起人只能先判断“可能受影响”，你会怎样设计负责人确认和补加机制，既减少无关等待又避免漏掉真实依赖？"
+      "boundary": "仍须执行组织要求的审批和安全核对。影响不明确时，应查清依赖并找有关的人，不能凭表面改动字数决定。",
+      "reflection": "展映活动改了副标题，后来又把开始时间推迟。两次各要核对什么，哪些人必须知道？"
     },
     "referencesZh": [
       {
@@ -11638,10 +11534,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "At 15:10 on Thursday, Su Ning has packaged the handbook, name badges, and sign-in sheet for the next day’s client training. The print shop requires the files to finish uploading and automated validation before 16:00, and the upload and validation together normally take eight to ten minutes. Just as she is about to submit it, the speaker emails to say that their job title has just changed. The agenda cover, name badge, and front-desk sign-in page all display that title.\n\nThe office uses a green change form under which every last-minute change must be confirmed in sequence by content, front desk, venue, catering, technical support, and finance. The rule originally dealt with changes such as time, headcount, or floor location, where one change can affect several areas at once. Su Ning updates the three files; the content owner checks the handbook and badge, and front desk checks the sign-in page. Venue and catering quickly write “no impact,” but the technical colleague is in the equipment room, so the paper form stops at the fifth line.\n\nWhile waiting, Su Ning checks the full set of event outputs again. The room booking contains no job title, the catering list contains only headcount, the technical run sheet lists equipment and time slots, and the quotation contains no speaker name. She writes the three checked outputs—“handbook / badge / sign-in page”—on the back of the green form and keeps the four unaffected documents beside it on the desk, still waiting for technical support and finance to sign.\n\nThe technical colleague returns sometime after 15:40 and signs, and finance then confirms that the cost is unchanged. All six confirmations are not complete until 15:53. Even if Su Ning starts uploading immediately, there is not enough time to finish the eight-to-ten-minute upload and validation before 16:00. The print shop keeps the job for the next morning’s first print run but cancels delivery. Su Ning goes to the shop at 07:00 the next day to collect two boxes of materials before heading back to the training venue.\n\nAfter the event, the supervisor and the six role owners spread the green form on the table and write “affected outputs” at the top. Whoever raises a change first marks the handbook, badge, sign-in page, or other output that may change, and the corresponding owner signs beside it. Uncertain effects are left for the event coordinator to add another owner. Changes to time, location, headcount, or other items that affect several functions still default to a multi-party route through venue, catering, front desk, technical support, and other relevant roles.\n\nBefore the next training submission, the client changes one letter in an attendee’s surname. Su Ning marks “name badge / sign-in sheet.” The content owner checks the displayed name, and front desk checks the sign-in page. She starts the upload at 15:22, and validation finishes at 15:31. She places the confirmed badge PDF into the print package and continues packing the next day’s sign-in materials.",
-    "storyBodyZh": "周四下午三点十分，苏宁把第二天客户培训的手册、胸牌和签到表打包好。印厂要求16:00前完成文件上传和自动校验，平时整包上传和校验要八到十分钟。就在她准备提交时，主讲人来信说职位头衔刚更新。议程封面、胸牌和前台签到页都显示这行字。\n\n办公室沿用的绿色变更单要求所有临时修改都由内容、前台、场地、餐饮、技术和财务依次确认。这个规则原本常处理时间、人数、楼层等一改就牵动多处的事项。苏宁先改好三个文件，内容负责人核过手册和胸牌，前台核过签到页。场地和餐饮很快写“无影响”，技术同事却正在机房，纸单停在第五栏。\n\n等候时，苏宁把整套活动输出重新对了一遍：房间预订不含头衔，餐饮名单只有人数，技术运行表只有设备和时段，报价也没有讲师姓名。她把已核过的“手册／胸牌／签到页”写在绿色单背面，连同那四份没有头衔字段的文件留在桌边，继续等技术和财务签字。\n\n技术同事三点四十多回来签字，财务随后确认费用不变。绿色单到三点五十三才完成全部六处；即使立刻开始上传，也来不及在16:00前完成八到十分钟的上传和校验。印厂保留次日早班印刷，但不再安排配送，苏宁第二天七点去门店自取两箱资料，再赶回培训现场。\n\n活动后，主管和六个负责人把绿色单摊在桌上，在表头写下“受影响输出”。发起人先勾出可能改动的手册、胸牌、签到页等输出，旁边由对应负责人签字；拿不准的地方留给活动协调人补加负责人。时间、地点、人数等会牵动多环节的变更，仍默认走场地、餐饮、前台、技术等多方确认路线。\n\n下一场培训临近提交时，客户把一名参会者姓氏改了一个字母。苏宁勾选“胸牌／签到”，内容负责人核显示名，前台核签到页，三点二十二分她开始上传，三点三十一分校验完成。她把确认过的胸牌PDF放进打印包，继续装第二天的签到材料。",
-    "explanation": "The title change affected only the handbook, badge, and sign-in page, yet the old process waited for six roles. Confirmation finished at 15:53, leaving too little time for the required 8–10 minutes of upload and validation before 16:00, so delivery was lost.\n\nThe revised form asks the initiator to mark potential effects; content and front desk still check their own files, and the coordinator can add a missed owner. It reduces waiting at roles unaffected by that change, while retaining multi-party confirmation for changes to time, location, headcount, and other connected work.",
-    "explanationZh": "头衔变更只进入手册、胸牌和签到页，却按旧规则等待六岗位，15:53才完成确认，已不足以在16:00前完成8–10分钟上传校验，因此失去配送。\n\n新表让发起人标潜在影响，内容和前台仍须核对各自文件，协调人也能补加遗漏的负责人。减少的是不涉及本次改动的等待；时间、地点、人数等高关联变更仍保留多方确认。"
+    "storyBody": "The printer’s van left at eight the next morning. If Gail uploaded the files by four, it would drop two boxes of programmes at the training room. At ten past three she’d just opened the upload page when the speaker sent a message. “I’ve moved departments. Could you change the line under my name?”\n\nGail changed it on the programme, the badges and the sign-in sheet. The green change form still had six blank boxes. The office always had six people sign it in order. Last time a room changed, one of those six had remembered that new direction signs were needed. Gail took the form to the content lead and the front desk, and they checked the files they used. The venue lead and caterer signed quickly. Next came the technician, who was doing a sound check in the hall and couldn’t reply.\n\nGail pulled the technician’s sheet out of the folder. It only said when to turn on each microphone. The speaker’s name wasn’t on it. The finance quote went by head count. She put both sheets back. When the technician returned, the first thing he asked was, “Has the stage time changed too?” Gail shook her head. The last box was signed at three fifty-three. She clicked Upload. Eight to ten minutes, the screen said. After four the printer phoned. “We can print it. You’ve missed the van, though.”\n\nAt seven the next morning Gail collected both boxes from the shop. The tram entrance was packed. She had to set one box down by her foot before pushing the other one inside.\n\nBefore the next session a participant corrected the name they’d signed up with. The new green form asked what else would change. Gail circled the badge and the sign-in sheet. One person checked the spelling, another checked the list, and the print files cleared by three thirty-one. She kept the old room-change form nearby. If they moved rooms again, they’d still need whoever made the signs.",
+    "storyBodyZh": "印厂的车明早八点发。如果四点前把文件传完，明早这两箱手册就能送到培训教室。三点十分，李芸刚把上传页面打开，讲师发来一句：“我换部门了，名字下面那一行麻烦改一下。”\n\n李芸换掉手册、胸牌和签到页上的那一行。绿色变更单上却还有六个空格，办公室一直让六个岗位按顺序签。上回换教室，全靠六个人里有人记得提醒做指路牌。李芸拿着绿单去找内容和前台，两边分别核了自己用的文件。场地和餐饮很快签了，下一格要等技术。技术正在礼堂试音，回不了消息。\n\n李芸把这次用的技术表从文件夹里抽出来。上头只写着几点开哪支麦克风，找不到讲师的名字。财务用的报价也是按人数算的。她把这两张放回去。技术同事回来一看，问的第一句是：“上台时间也改了？”李芸摇头。最后一格签齐时三点五十三。她点上传，页面显示还要八到十分钟。四点过后印厂打来电话：“能印。明早那个车，您赶不上了。”\n\n第二天七点，李芸在店里抱起两个箱子。电车门口站满了人，她只好先把一个箱子放到脚边，再把另一个往里推。\n\n下一场培训有位来听课的人说报名时写错了姓名。新绿单上有一栏问哪里会跟着变，李芸圈了胸牌和签到页。有人核拼写，有人核名单，打印包三点三十一就验完了。她把上次那张“换教室”的旧单留在一旁，下回若再搬教室，还得找做指路牌的人。",
+    "explanation": "Coordination has costs in time, communication and rework. Moving a session can affect many people and materials, including the direction signs. Changing the speaker’s department affects only three documents, but waiting on six people makes Gail miss the van. Identifying the affected materials lets the team choose who needs to check each change and still involve more people when dependencies make that worthwhile.",
+    "explanationZh": "协调成本是把互相依赖的工作对齐时花掉的时间、沟通和返工。换教室会牵动指路牌等多处，要多人核对。改讲师部门只影响三份纸面材料，六人顺序签反而让送印错过配送。用实际受影响的材料决定谁核对，可以节省等待，同时保留大改动需要的协调。"
   },
   {
     "id": "0416-inventory-turnover",

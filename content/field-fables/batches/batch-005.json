@@ -1460,91 +1460,81 @@
       "fieldCode": "0412",
       "fieldTitle": "Finance banking and insurance",
       "fieldTitleZh": "金融、银行与保险",
-      "title": "Two Dates on the Quote",
-      "titleZh": "报价单上的两个日期",
-      "summary": "The dough sheeter can be paid for at €9,600 today or €10,200 one year from now. Gu Ning has already drafted a reply choosing deferred payment, but has not yet pressed Send.",
-      "summaryZh": "压面机的报价可以今天付9,600欧元，也可以一年后付10,200；顾宁已经写好延期付款的回复，还没按下发送。",
+      "title": "A Screen for Next Year",
+      "titleZh": "明年的银幕",
+      "summary": "The film has started, and two steps are keeping Vivian outside. Iris wants the next screening to be in a hall Vivian can enter.",
+      "summaryZh": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。",
       "storyParagraphs": [
-        "On Monday morning, Gu Ning had to reply to the dough-sheeter supplier before noon or the production schedule for the week could not lock in the purchase status. Under the quote, the machine, delivery date, warranty, and delivery risk were the same under both options: pay €9,600 today or €10,200 in one lump sum twelve months later. The cash buffer for wages and rent had already been set aside. Even so, he first wrote “choose deferred payment” in the reply email, because keeping the €9,600 for another year had value in itself.",
-        "Tang Yue pulled the printed quote between them. €10,200 was obviously €600 higher in nominal terms than €9,600, but that alone did not answer whether paying later was worthwhile. They made only a simplified calculation: ignore inflation and credit differences, assume the €9,600 would earn 1% per quarter if temporarily retained, for four periods, and assume each period’s return could be reinvested at the same rate. The 1% was only a comparison assumption, not a return they were guaranteed to earn in reality.",
-        "Tang Yue first moved today’s €9,600 forward to month 12. On the calculator he entered €9,600 × 1.01^4, which displayed about €9,989.80. He wrote that number beside the “twelve months later” column on the quote and subtracted €10,200: under that assumption, keeping the money for a year would still leave it €210.20 short at the payment date. Gu Ning selected the words “deferred payment” in the email but did not delete them yet; he wanted to run the comparison once more from today’s value.",
-        "They then discounted the €10,200 back to today: €10,200 ÷ 1.01^4, about €9,802.00, which was about €202.00 higher than paying €9,600 immediately. Gu Ning wrote €210.20 and €202.00 beside the two columns, then checked the wage and rent buffer again. Both calculations ranked the options the same way, and immediate payment would not touch that buffer. Only then did he delete “deferred payment” from the draft email and reselect the quote attachment.",
-        "At 11:47, Gu Ning ticked “pay today” on the quote, signed it, and returned it to the supplier. The supplier then confirmed that the order would proceed under the original delivery schedule, and the production manager changed the purchase status to “confirmed,” allowing that week’s schedule to be locked. In the afternoon, the bakery paid €9,600 under the signed quote, and bank cash fell by the same amount.",
-        "When the payment receipt arrived, Gu Ning clipped it behind the original quote. The paper still showed “€9,600 today” and “€10,200 in 12 months” side by side. Beside the first option were his signature and the payment tick; the separate calculation notes were folded inside the quote."
+        "Iris held the classroom door, expecting Vivian to ask for a hand. Vivian’s wheelchair stopped below the two steps. She still had her ticket. “I’ll look at the posters out here for a bit.” Inside, someone had already turned the lights off.",
+        "For the next screening, Iris wanted to hire the small hall at the arts centre. The centre could hold the room for them. The €415 rent was due by noon a year from today. A sponsor offered the club €400 now or €410 on the morning the rent was due. Iris put a circle round the later one.",
+        "Jamie kept the club books. He asked whether they’d need to spend the money before then. Iris pointed to the rent date and said that was the only thing it was for. Jamie opened the bank’s quote for the club. The money would stay there for a year at a fixed four per cent, with no fees. It would be back in the club’s account first thing on the day the rent was due. He tapped a few numbers into his phone. Four hundred euros would grow to €416.",
+        "Iris wrote the rent date at the top of a sheet of paper. Underneath she put €416 if they saved the money and €410 if they waited for the sponsor. She crossed out the second number. “If we wait, we’ll still be five short of the rent.” She took the money now and booked the hall.",
+        "A year later the lights were about to go down and Iris made for the arts centre door to meet Vivian. The door swung open before she got there. Vivian was already coming in on her own. “I haven’t missed the start, have I?”"
       ],
       "storyParagraphsZh": [
-        "周一上午，顾宁要在中午前回复压面机供应商，否则本周生产排期无法锁定采购状态。两种方案的机器、交货日、保修和交付风险按报价条件相同：今天付9,600欧元，或十二个月后一次付10,200欧元。工资和房租缓冲已经另外留好，他还是先在回复邮件里写了“选择延期付款”，因为把9,600多留一年本身有使用价值。",
-        "唐越把打印报价单拉到两人中间。10,200名义上当然比9,600多600，但这还没有回答“晚付是否值得”。他们只做一个简化演算：忽略通胀和信用差异，假设这9,600若暂时不支付，每季度按1%计算，共四期，而且每期所得都能按同样利率继续再投资。这个1%只是一项比较假设，不代表现实中一定能获得。",
-        "唐越先把今天的9,600推到第12个月，在计算器上输入9,600×1.01^4，显示约9,989.80欧元。他把这个数写在报价单“十二个月后”的那一栏旁，又减去10,200：如果按这个假设保留资金一年，到付款日仍少210.20欧元。顾宁把邮件里“延期付款”四个字选中，但还没有删除，想再从今天的金额核算一遍。",
-        "他们再把10,200折回今天：10,200÷1.01^4，约9,802.00欧元，比今天直接支付9,600高约202.00欧元。顾宁在两栏旁分别记下210.20和202.00，又核对工资和房租缓冲。两种算法的顺序相同，立即支付也不会动用那部分资金，他才删掉预备邮件中的“延期付款”，把报价单附件重新选好。",
-        "11:47，顾宁在报价单上勾选“今日付款”，签名并回传供应商。供应商随后确认订单仍按原交货安排执行，生产负责人据此把采购状态改成“已确认”，本周排期得以锁定。下午，工作室按已签报价支付9,600欧元，银行现金真实减少同样金额。",
-        "付款回执到达后，顾宁把它夹在原报价单后面。纸上“今日9,600”和“12个月后10,200”仍并排印着，第一项旁边留下他的签名和付款勾；另一行计算草稿折在报价单里面。"
+        "林杏扶着教室门，以为周姨会叫她过去帮忙。周姨的轮椅停在两级台阶前，手里还捏着放映券。“我在外头看会儿海报吧。”里面已经有人把灯关了。",
+        "下回放映，林杏想租文化馆的小厅。厅可以先留，租金四百一十五欧元，明年同一天中午前付。赞助人也给了两个选项，今天给四百，或者在租厅那天上午给四百一十。林杏先在晚付那栏画了个圈。",
+        "负责小组账目的周齐问她，这笔钱拿到以后需不需要动。林杏把租金的日期指出来，说只用这一回。周齐打开银行给小组的定存报价。今天存，整一年，年利率百分之四，到期取出没有费用。报价上写着钱会在租厅那天一早转回。周齐在手机上按了几下。四百欧元能长到四百一十六。",
+        "林杏把租金的日期写在纸顶，下面并列两笔钱：存到那天有四百一十六，等到那天再领是四百一十。她拿笔划掉后一个数。“等到明年才拿，付租金还差五块。”她回信选了今天到账，把厅订了下来。",
+        "一年后，灯快灭了，林杏走到文化馆门口想去接周姨。门比她跑得快，周姨已经自己推开了，边往里走边小声问：“还没演吧？”"
       ],
       "conceptName": "Time value of money",
       "conceptNameZh": "货币时间价值",
       "explanationParagraphs": [
-        "The time value of money requires amounts from different dates to be moved to a common comparison date. If the rate per period is r and the number of periods is n, FV = PV × (1+r)^n and PV = FV ÷ (1+r)^n; PV is present value and FV is future value.",
-        "This example assumes only 1% per quarter for 4 periods, with returns reinvested at the same rate. The future value of €9,600 is about €9,989.80 and the present value of €10,200 is about €9,802.00; the differences are comparison results, not guaranteed real-world returns."
+        "The time value of money lets us compare amounts on the same date. In this example the club has a fixed one-year rate with no fees. At 4%, €400 today grows to 400 × 1.04 = €416 by rent day. Waiting for the sponsor gives the club €410 on that same day. The €415 rent is affordable under one set of terms and out of reach under the other."
       ],
       "explanationParagraphsZh": [
-        "货币时间价值要求把不同日期金额移到同一比较日。若每期利率为r、期数为n，则FV＝PV×(1+r)^n，PV＝FV÷(1+r)^n；PV为现值，FV为终值。",
-        "本例仅假设每季度1%、共4期且收益可同率再投资。9,600的终值约9,989.80，10,200的现值约9,802.00；差额是比较结果，不是现实保证收益。"
+        "货币时间价值让不同日期的钱可以放在同一天比较。小组在故事里有一个固定、无费用的一年期报价。今天的四百欧元按年利率 4% 存一年，到明年付租金时有 400 × 1.04 = 416 欧元。那天再领赞助只有 410 欧元。租金是 415 欧元，因此两种选项在同一个期限上会带来不同结果。"
       ],
-      "overall": "Holding cash has time value, while deferring payment also has a price. Moving both amounts to the same date allows them to be compared under an explicit interest-rate and reinvestment assumption; the lower equivalent value still has to be considered alongside actual cash needs.",
-      "overallZh": "保留现金有时间价值，延期付款也有价格。把两笔金额移到同一天，才能在明确的利率和再投资假设下比较；算得更低的等价值，还要与实际现金需要一起判断。",
+      "overall": "The film has started, and two steps are keeping Vivian outside. Iris wants the next screening to be in a hall Vivian can enter.",
+      "overallZh": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。",
       "module": {
-        "intro": "The time value of money moves cash flows from different dates to one common comparison date, so the value of keeping funds for another year can be compared on the same scale with the extra amount charged for deferred payment.",
-        "diagramTitle": "How €9,600 today and €10,200 in one year are compared on the same date",
+        "intro": "Use rent day as the common date and see how much each payment option gives the club.",
+        "diagramTitle": "What will each offer be worth on rent day?",
         "diagramSteps": [
-          "Confirm the amounts, dates, and other conditions of the two cash flows",
-          "Choose a common comparison date and set the rate per period and number of periods",
-          "Compound today’s amount forward to the future comparison date",
-          "Discount the future amount back to today as a reverse check",
-          "After the calculation, check real-world liquidity and applicability conditions"
+          "Set the common deadline",
+          "Read the two offers",
+          "Grow the early payment to that date",
+          "Compare the two amounts",
+          "Check the funds arrive in time"
         ],
         "diagramStepNotes": [
-          "The machine, delivery date, warranty, and delivery risk in the quote are the same; only €9,600 today versus €10,200 twelve months later differs.",
-          "Set r = 1% per quarter and n = 4, and assume each period’s return can be reinvested at the same rate; the rate is only an input to the calculation.",
-          "€9,600 × 1.01^4 = €9,989.798496, about €9,989.80; this is €210.20 below €10,200.",
-          "€10,200 ÷ 1.01^4 = €9,801.9995137, about €9,802.00; this is €202.00 above €9,600.",
-          "The wage and rent buffer is separately protected; in reality, the actually available rate, liquidity, risk, taxes, and contract conditions still matter."
+          "The film club needs €415 by noon a year from today.",
+          "It can take €400 now or €410 on the morning the rent is due.",
+          "With a fixed 4% rate and no fees, €400 earns €16 for a total of €416.",
+          "€416 covers the rent with €1 left. The €410 offer falls €5 short.",
+          "The savings return to the club’s account in the morning, before the noon deadline."
         ],
         "mapping": [
-          "€9,600 today → current payment cash flow.",
-          "€10,200 in twelve months → future payment cash flow.",
-          "1% quarterly rate, 4 periods, reinvestment → assumptions used only for the comparison.",
-          "€210.20 and €202.00 → equivalent-value differences obtained at different common dates that produce the same ranking.",
-          "Quote signed at 11:47 for payment today → the time-value comparison becomes a purchasing choice."
+          "Today’s €400 → Work out what it will be worth on the date the rent is due.",
+          "The later €410 → It arrives on the comparison date and can be compared directly with €416."
         ],
-        "boundary": "This example assumes the two options have the same machine, delivery, warranty, and risk conditions, ignores inflation and credit differences, and assumes a 1% quarterly opportunity return applies for all four periods and can be reinvested. That return may not be available in reality. The actual choice must also consider maturity matching, taxes, credit risk, liquidity, cash buffers, and contract terms.",
-        "reflection": "If this remains only a calculation exercise and the assumed quarterly rate changes to 2%, with all other conditions unchanged, how would the ranking of the two payment options change? What could that tell you, and what could it not guarantee?"
+        "boundary": "The rate and payment terms belong to this fictional example. The comparison depends on the rate actually received, fees, payment reliability and access to the money. If the club needs to spend some of it sooner, locking it away changes the decision.",
+        "reflection": "An exhibition needs €316 in a year. A sponsor offers €300 now or €312 then. If the money paid now can earn a fixed 5% net for a year, how much is each option worth on the due date? Does either cover the bill?"
       },
       "moduleZh": {
-        "intro": "货币时间价值把不同日期的现金流移到统一比较日，使“多留一年资金的价值”能够和延期付款多出的金额在同一尺度上比较。",
-        "diagramTitle": "今天9,600与一年后10,200怎样放到同一日期比较",
+        "intro": "以交租日作比较，看看哪一笔钱到那天能派上用场。",
+        "diagramTitle": "把两笔钱算到交租那天",
         "diagramSteps": [
-          "确认两笔现金流的金额、日期与其他条件",
-          "选定统一比较日并设定每期利率与期数",
-          "把今天金额复利推到未来比较日",
-          "把未来金额折现回今天作反向校验",
-          "在演算结果之外再检查现实流动性与适用条件"
+          "圈出同一截止时刻",
+          "读两种付款安排",
+          "把早到的钱算到期",
+          "同一天比较两笔",
+          "让到账赶上用钱"
         ],
         "diagramStepNotes": [
-          "机器、交货日、保修和报价中的交付风险相同，只剩9,600今天付与10,200十二个月后付。",
-          "设r＝1%每季度、n＝4，并假设每期所得继续按同率再投资；该利率只是演算输入。",
-          "9,600×1.01^4＝9,989.798496，约9,989.80；与10,200相比低210.20。",
-          "10,200÷1.01^4＝9,801.9995137，约9,802.00；与9,600相比高202.00。",
-          "工资房租缓冲已单独保留；现实还需考虑实际可得利率、流动性、风险、税费和合同条件。"
+          "明年同一天中午前，放映小组需要付 415 欧元。",
+          "现在给 400 欧元，或者到期日早上给 410 欧元。",
+          "一年固定 4%，到期无费用。400 加 16，成为 416 欧元。",
+          "416 够付租金，还剩 1 欧元。410 少 5 欧元。",
+          "定存到期的钱一早转回，能在中午之前付给场馆。"
         ],
         "mapping": [
-          "今日9,600欧元 → 当前付款现金流。",
-          "十二个月后10,200欧元 → 未来付款现金流。",
-          "1%季度利率、4期、再投资 → 仅用于比较的演算假设。",
-          "210.20与202.00 → 在不同共同日期上得到的一致等价值差。",
-          "11:47签回今日付款报价 → 时间价值比较转化成采购选择。"
+          "今天的 400 欧元 → 先计算到租金到期日的金额。",
+          "晚到的 410 欧元 → 已经在共同的比较日，直接和 416 欧元相比。"
         ],
-        "boundary": "本例假设两方案机器、交货、保修和风险条件相同，忽略通胀与信用差异，并假设1%季度机会收益四期内适用且可再投资。现实中该收益未必可得，实际选择还需考虑期限匹配、税费、信用风险、流动性、现金缓冲和合同条款。",
-        "reflection": "如果仍只作演算，把假设季度利率改为2%，其他条件不变，两种付款方案的排序会怎样？这能告诉你什么，又不能保证什么？"
+        "boundary": "利率和到账约定是本例设置。比较结果取决于实际到手利率、费用、支付可靠性和取用时间。若小组在一年内先要花这笔钱，锁定存款的办法就会改变。",
+        "reflection": "一项展览明年要付 316 欧元。资助可现在给 300，或到时给 312。如果现在到账的款可以按固定年净利率 5% 存一年，明年两笔各是多少？两种结果是否够付？"
       },
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1591,47 +1581,42 @@
       "fieldTitle": "Finance banking and insurance",
       "fieldTitleZh": "金融、银行与保险",
       "mode": "mechanism-explainer",
-      "title": "Two Fund Pages with Different Names",
-      "summary": "With an evening committee meeting approaching, Li Wen prints documents from two fund companies. As the top-holdings pages emerge, her highlighter stops at the same name on both.",
+      "title": "Two Vests at the Beach",
+      "summary": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts.",
       "storyParagraphs": [
-        "A youth arts foundation has a €10,000 long-term reserve it plans to leave untouched for at least ten years to expand its future scholarship program. The committee meets that evening, and Li Wen needs printed material for the risk discussion. Her initial shortlist has one product from each of two different fund companies: A is a consumer-and-retail equity fund, B has a different name and manager, and C is a short-duration, high-quality bond fund. With the printer running low on paper, she queues the two equity-fund documents first.",
-        "This is only a first screen. When Li Wen prints the top ten holdings for A and B to prepare a possible 50/50 draft, she notices that most of the company names repeat across both pages, though at different weights. She uses a yellow highlighter to connect the overlapping holdings one by one, leaves “A/B 50/50” written in the margin as a draft, and turns to Fund C’s holdings description.",
-        "She prepares two worksheets for the committee, heading each “Hypothetical scenario” and starting both at €10,000. Portfolio 1 is 50% A and 50% B; Portfolio 2 is 50% A and 50% C. On the first, “weaker retail demand,” she enters simultaneous returns of A −10%, B −8%, and C +2%. With A’s and B’s holdings pages beside the keyboard, she checks both amount columns before pressing Print.",
-        "On the first sheet, A/B is 0.5 × (−10%)+0.5 × (−8%) = −9%, leaving €9,100 on paper; A/C is −4%, leaving €9,600. Li Wen keeps €10,000 in the header and writes the respective reductions—€900 and €400—below the balances. The holdings pages remain spread across the desk, the same company names highlighted twice. She circles the balances and puts the sheet in the folder.",
-        "The second sheet also starts at €10,000, headed “common interest-rate and financing pressure”: it assumes A −6%, B −5%, and C −4%. A/B is −5.5%, leaving €9,450; A/C is −5%, leaving €9,500. She adds reductions of €550 and €500, then checks the sheets side by side. The portfolios differ by €500 in the first scenario and only €50 in the second; both pages begin with the same opening amount.",
-        "At the meeting, Li Wen spreads the three fund documents and two worksheets on the long table. A committee member compares the yellow holdings on A’s and B’s pages, then turns to the sheet showing €9,450 and €9,500. He pulls the folder closer and writes “full holdings” in its list of material still needed, clipping both worksheets behind it. The two fund covers from different companies remain side by side on the table."
+        "Leah got to the beach and found the pedal boat shed shut. The owner stuck his head out to say it was too windy to send the boats out. She pulled off her staff vest. Underneath was another one, with the kayak shop’s name across it. She reached for her phone to ask if she could start her afternoon shift early. The message beat her to it. “Don’t come over. We’ve brought all the boats in.”",
+        "On Saturdays she worked at one stand in the morning and the other in the afternoon. They didn’t get quite the same customers. Last Saturday all the pedal boats had gone out by midmorning, while at the kayak shop she’d had time to sit and eat lunch. Today the waves washed right up the ramp both shops used. The owners locked up separately. A whole day’s pay was gone.",
+        "The indoor pool had asked if she could put away the floats on Saturdays. It meant twenty more minutes on the road, and the beach regulars tipped better. She’d said no. On her way home she called to ask if she could take one pool shift a week. Once both places confirmed the rota, she swapped her morning shift for the pool job and kept her afternoons at the kayak shop.",
+        "The following Saturday was windy again. Leah had just pulled a blue float out of the pool when the kayak shop sent a message: no boats that day. She’d still need a few more shifts for the bike light she’d been saving for. This time she’d lost the afternoon, and she’d still be paid for the morning. She slid the float into its rack and pushed open the changing-room door. Inside she could hear the kids blow-drying their hair."
       ],
-      "overall": "Diversification spreads capital across assets with different sources of risk; its effect depends on their weights and joint movements. Checking underlying holdings reveals risks shared by apparently different products. Common shocks can still cause several assets to fall together.",
+      "overall": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts.",
       "conceptName": "Diversification",
       "explanationParagraphs": [
-        "The two scenario sheets are independent and each starts from €10,000; they are limited stress checks rather than sequential compounding. Scenario 1 gives A/B −9% and A/C −4%; Scenario 2 gives −5.5% and −5%, respectively.",
-        "These hypothetical results do not prove a full reduction in variance or that one portfolio is certainly superior. Overlapping holdings are only a clue to concentration risk, common shocks can still push different assets down together, and C’s +2% in Scenario 1 is not a real-world guarantee."
+        "Diversification depends on how exposures behave together. The two shops attract different customers, but a rough sea can close both because they use the same ramp. An indoor pool and a kayak shop respond differently to that particular disruption, so holding both jobs reduces Leah’s exposure to it. Other scenarios can still affect both sources at once."
       ],
       "module": {
-        "intro": "Check underlying exposures and weights first, then use pre-specified limited scenarios to see how portfolio components may move together.",
-        "diagramTitle": "How Two Independent Scenario Sheets Compare Two 50/50 Portfolios",
+        "intro": "Ask what keeps each source of income going and what can stop them both at once.",
+        "diagramTitle": "What could stop both paychecks?",
         "diagramSteps": [
-          "Build an initial shortlist from different fund companies",
-          "Check the actual holdings overlap between A and B",
-          "Set the two 50/50 portfolios and independent Scenario 1",
-          "Restart from €10,000 for independent Scenario 2",
-          "Carry both overlap evidence and common-risk evidence into the discussion"
+          "Look at each shop’s customers",
+          "Find what the shops share",
+          "See a shared loss",
+          "Replace one source",
+          "Compare under the same disruption"
         ],
         "diagramStepNotes": [
-          "A and B come from different fund managers, but that is only the first screening step.",
-          "Their top ten holdings overlap heavily, showing that different names do not guarantee different exposures.",
-          "Scenario 1: A/B −9% → €9,100; A/C −4% → €9,600.",
-          "Scenario 2 restarts from €10,000: A/B −5.5% → €9,450; A/C −5% → €9,500.",
-          "Both sheets are conditional assumptions, not probabilities or complete proofs of portfolio risk."
+          "Pedal boats and kayaks aren’t always busy at the same time.",
+          "Both use the same ramp and need suitable conditions on the water.",
+          "The waves reach the ramp, both shifts are called off, and Leah loses a full day’s pay.",
+          "She trades the morning beach shift for one at the pool, accepting the longer trip and fewer tips.",
+          "When the wind returns, the kayak shift stops and the morning pool shift still pays."
         ],
         "mapping": [
-          "Yellow-highlighted overlapping holdings → apparently different funds may share similar underlying exposures.",
-          "Each sheet starting at €10,000 → the scenarios are not consecutive years of compounding.",
-          "€9,100/€9,600 and €9,450/€9,500 → visible paper outcomes under the stated hypothetical conditions.",
-          "All three funds negative in Scenario 2 → different assets can still be affected by a common factor."
+          "Two different staff vests and one ramp → Separate sources can depend on the same condition.",
+          "Pool and kayak shifts → They respond differently to this one type of disruption."
         ],
-        "boundary": "The two scenarios are limited stress checks, not a probability model, variance estimate, forecast, or specific investment recommendation. Real portfolio risk also depends on weights, volatility, correlation, changing holdings, and other common shocks. These tables cannot prove that one portfolio is definitively better, nor can diversification guarantee returns or prevent losses.",
-        "reflection": "When two products from different fund companies hold many of the same assets, how would you distinguish “more fund names” from “more genuinely distinct sources of risk,” and how would you avoid treating two hypothetical scenarios as forecasts?"
+        "boundary": "One weekend helps identify one shared risk. The pool can close too. In an investment portfolio, the weights of each holding, how returns move together, and shocks that reach the entire market all matter. A count of fund names or one day’s prices tells you little about overall risk.",
+        "reflection": "A group keeps backup files on two computers locked in the same office. A lock repair makes both copies unavailable. What new backup would address that problem, and what risk might both copies still share?"
       },
       "references": [
         {
@@ -1653,47 +1638,42 @@
           "use": "Supports investor-education boundaries on diversification across and within asset classes, overlapping holdings, and the fact that diversification cannot guarantee elimination of risk; it is not a specific investment recommendation."
         }
       ],
-      "titleZh": "两张名字不同的基金页",
-      "summaryZh": "傍晚委员会要开会，李雯正在打印两家基金公司的资料。前十大持仓那两页刚出来，荧光笔先停在了同一个名字上。",
+      "titleZh": "海边的两件背心",
+      "summaryZh": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。",
       "storyParagraphsZh": [
-        "青年艺术基金会有一笔10,000欧元长期储备，计划至少十年不动，用于未来扩大奖学金项目。傍晚要开委员会，李雯得先打印风险讨论材料。她从两家不同基金公司各挑一只作初步备选：A是消费零售股票基金，B名称和管理公司都不同；另有C，是短久期高质量债券基金。打印机里的纸快用完，她先把两份股票基金资料排进队列。",
-        "这只是第一轮筛选。李雯把A和B的前十大持仓打印出来准备做50/50草案时，发现两页上大部分公司名字反复出现，只是权重不同。她用黄色荧光笔把重叠持仓一项项连起来，把原先“A/B各50%”的草案留在页边，转去再看C的持仓说明。",
-        "她给委员准备两张试算表，每张都在页首写“假设情境”，起始金额都是10,000欧元。方案一是A、B各50%；方案二是A、C各50%。第一张写“零售需求走弱”，填入A－10%、B－8%、C＋2%三个同时回报。她把A和B的持仓页铺在键盘旁，将两栏金额逐个核对，最后才按下打印。",
-        "第一张表里，A/B是0.5×(－10%)＋0.5×(－8%)＝－9%，纸上余额9,100欧元；A/C是－4%，余额9,600。李雯把原来的10,000留在表头，在两栏余额下面分别写少了900与400欧元。A和B的持仓页还铺在桌上，同样的公司名字被两次涂黄。她圈好余额，将这一页放进资料夹。",
-        "第二张表仍从10,000欧元起算，标题是“共同利率与融资压力”：假设A－6%、B－5%、C－4%。A/B为－5.5%，余额9,450；A/C为－5%，余额9,500。她在下面补写减少550与500欧元，再把两张表并排核对。第一张两个方案相差500欧元，第二张只差50；两张页首都写着同一个起始金额。",
-        "开会时，李雯把三份基金资料和两张试算表摊在长桌上。一位委员先对照A、B两页的黄色持仓，再翻到9,450和9,500那张表。他拉过资料夹，在待补材料一栏写下“完整持仓”，将两张试算表一起夹在后面。桌面上，两份不同公司的基金封面还并排放着。"
+        "韩青赶到海边，脚踏船棚子关着。老板从里头探出头，说风太大，今天不开船。韩青脱了工作背心。里面还有一件，印着另一头那家皮划艇店的名字。她拿起手机，想问下午那班能不能早点去。屏幕先亮了。“别过来了，今天的船全拖回来了。”",
+        "她星期六上午在这家，下午在那家。来划船的人不大一样。上周脚踏船一早就租完了，皮划艇那班却闲得能坐着吃完午饭。今天浪一直推到两家共用的下水坡上。两店各自上了锁，她少了整天的工钱。本来这天赚的还要留一部分买车灯。",
+        "上周室内游泳馆问她要不要星期六来收泳板。那里来回多走二十分钟，海边熟客给的小费也多，她原本回绝了。这天回家时她又给泳馆打电话，商量能否每周去一班。两边都确认了下周排班，她把上午那班换到泳馆，下午还去带皮划艇。",
+        "下个星期六又刮风。韩青刚从泳池里捞起一块蓝色泳板，皮划艇老板发来停航的消息。车灯还得再攒几班。这回没了下午，上午这半天还算数。她把泳板插进架子，推开更衣室的门，里头是孩子们吹头发的声音。"
       ],
-      "overallZh": "分散化把资金分配到风险来源不同的资产上，组合效果取决于权重与共同波动。核对底层持仓能发现表面不同的产品共享哪些风险；共同冲击仍可能让多种资产一起下跌。",
+      "overallZh": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。",
       "conceptNameZh": "分散化",
       "explanationParagraphsZh": [
-        "两张情境表彼此独立，都从10,000欧元起算，只做有限压力核对。情境一A/B为－9%、A/C为－4%；情境二分别为－5.5%和－5%。",
-        "这些假设结果不能证明完整方差下降或哪一方案确定优胜。重叠持仓只是集中风险线索；共同冲击仍可能让不同资产同时下跌，且情境中的＋2%不是现实保证。"
+        "分散化要看不同来源在同一种变化下会不会一起受影响。两家店的客人不完全一样，却都要用同一个下水坡。一场风就能让两份收入同时停掉。泳馆和皮划艇店受海况影响不同，放在一起能减轻这一种风险。比较多种情形，才知道还有哪些风险会同时发生。"
       ],
       "moduleZh": {
-        "intro": "先检查底层暴露和权重，再用事先设定的有限情境观察组合如何共同变化。",
-        "diagramTitle": "两张独立情境表怎样比较两组50/50方案",
+        "intro": "把注意力放在每份收入凭什么继续，以及它们在哪些条件下会一起消失。",
+        "diagramTitle": "两份收入有几个停工原因",
         "diagramSteps": [
-          "从不同基金公司建立初步备选",
-          "核对A与B的实际持仓重叠",
-          "设定两组50/50方案和独立情境一",
-          "从10,000重新计算独立情境二",
-          "把重叠线索与共同风险一起带入讨论"
+          "先看各自的客流",
+          "找到共同依赖",
+          "看一次同时减少",
+          "换掉一部分来源",
+          "到相同变化再比较"
         ],
         "diagramStepNotes": [
-          "A、B来自不同管理公司，但这只完成第一轮筛选。",
-          "前十大持仓大量重叠，说明名称不同不等于暴露不同。",
-          "情境一：A/B－9%→9,100；A/C－4%→9,600。",
-          "情境二重新从10,000起算：A/B－5.5%→9,450；A/C－5%→9,500。",
-          "两张表都只是条件假设，不构成概率或完整风险证明。"
+          "脚踏船和皮划艇不总在同一天忙，普通客流变化不一定同步。",
+          "两家都用同一个下水坡，两位老板也都得等海况合适。",
+          "风浪淹到下水坡，两班同时取消，少了整天的工钱。",
+          "上午改在泳馆工作，下午继续去皮划艇店，接受更远的路和少一些小费。",
+          "又起风时，下午的海上班取消，上午的泳馆工资仍然拿得到。"
         ],
         "mapping": [
-          "黄色重叠持仓 → 表面不同基金可能共享相似底层暴露。",
-          "每张表都从10,000开始 → 两情境不是连续年度复利。",
-          "9,100/9,600与9,450/9,500 → 假设条件下可见的纸上结果。",
-          "第二情境三项都为负 → 不同资产仍可能受共同因素影响。"
+          "两件不同的背心、同一个下水坡 → 名义上分开的来源仍可能暴露在同一风险下。",
+          "泳馆和皮划艇店 → 对这个冲击的反应有差别。"
         ],
-        "boundary": "两个情境只是有限压力核对，不是概率模型、方差估计、未来预测或具体投资建议。真实组合风险还取决于权重、波动、相关性、持仓变化和其他共同冲击；这些表不能证明某方案确定更优，也不能保证收益或避免损失。",
-        "reflection": "当两只不同基金公司的产品持仓高度重叠时，你会怎样区分“名称变多”与“底层风险来源真的变多”，又会如何避免把两个假设情境当成预测？"
+        "boundary": "这个周末只帮助识别一种共同风险。泳馆也可能停业。股票组合还要看各自权重、收益的联动和可能共同受影响的市场变化。单看名字多少或一次涨跌不足以判断总体风险。",
+        "reflection": "小组把备用文件放在两台电脑上。两台电脑都锁在同一间办公室，门锁维修的时候都拿不到。再加什么备份能针对这个问题？它还可能有哪种共同风险？"
       },
       "referencesZh": [
         {
@@ -1734,47 +1714,43 @@
       "fieldTitle": "Finance banking and insurance",
       "fieldTitleZh": "金融、银行与保险",
       "mode": "concept-fable",
-      "title": "The Padded Case Is Still on the Second Shelf",
-      "summary": "As the café stacks its chairs, Zhou Yao needs to return the recorder. A padded case is in the cabinet next door, an empty tote is at hand, and he still has more than ten minutes.",
+      "title": "The Case Stayed Behind",
+      "summary": "The first girl in line asks for chocolate as the borrowed waffle iron’s handle twists in Ruby’s hand. Its hard case is still back in the kitchen.",
       "storyParagraphs": [
-        "As the café starts stacking chairs, Zhou Yao finishes his last interview. Two microphones and a coil of cable still cover the table, and he needs to bring the studio’s main recorder back. He has more than ten minutes before the agreed return time. The padded case is on the second shelf in the temporary workroom next door. Its zipper has been stiff for months; putting the machine inside, fastening it, and packing the cable takes four extra minutes. He used to spend those minutes getting it into the case.",
-        "The old checkout rule was simple: if a bump during transport caused damage that needed repair, the user paid the relevant repair cost. In October, the studio changed to an internal 80/20 arrangement: for accidental damage during normal work, the studio would cover 80% of the repair and the user 20%. The route, interview length, padded case, and stiff zipper did not change. The first time Zhou Yao signed the new form, he still packed the recorder in the case as before.",
-        "Two weeks later, another Wednesday interview ends early. Zhou Yao brings the recorder back to the workroom. The padded case is still on the second shelf, and he has enough time. Looking at the empty main compartment of his canvas tote, he thinks that if the recorder is knocked during transport, he now pays only part of the repair cost. He puts the recorder directly into the tote and the two microphones into separate outer pockets. The equipment returns undamaged, and the handover still consists only of checking the item numbers, visible condition, and return time.",
-        "The next week, after coiling the cable, he opens the tote, slides in the recorder, and separates the microphones into its outer pockets. His route and kit stay the same, but the padded case remains in the cabinet for several trips. At return, he sets the equipment on the counter and hangs the emptied bag by the door. The colleague checks the machines’ exterior and crosses off their numbers. Zhou Yao signs, and the log passes on. It does not ask whether padding protected them along the journey.",
-        "A month later, on Wednesday, the tote hits the corner of the handover counter. The recorder still works, but its battery latch is bent and the cover will not lock securely. Replacement of the latch and a small housing part costs €60; Zhou Yao pays €12. For a separate interview the next day, with the main recorder still being repaired, he takes backup recorder B. At the location, unfamiliar shortcuts mean resetting the input gain. The interviewee has arrived, so he offers them a seat and makes another test recording.",
-        "Before the next Wednesday trip, Zhou Yao puts the main recorder into the padded case and needs two tries to pull the old zipper fully closed. He folds the canvas tote and places it on the lower shelf of the cabinet. The checkout log still records only the equipment number, name, and time."
+        "“Chocolate, please?” the girl at the front asked. Ruby had just lifted the borrowed waffle iron onto the table when the handle twisted in her hand. She caught the iron by its base and put the plug back down on the table. “Have a look at the next stall first. I’ve got to get this one replaced.”",
+        "The hard case had been under the table when she left the community kitchen. When borrowers had to pay the whole cost of repairs, she’d always put the iron in it. The rule changed last month. The kitchen paid eighty per cent of any accidental damage and the borrower paid twenty. Ruby had used the case the first time anyway. Today she had time to spare. The case was heavy enough that she’d normally take it down first and come back up for the batter. If she did bump the iron, she thought, she’d pay only a fifth. She put it in her shopping bag, picked up the jug of batter with her other hand, and made it down in one trip.",
+        "The kitchen manager wrote down the number of the iron and when she’d bring it back. He didn’t ask how she was carrying it. On the turn of the staircase the bag swung out. She heard the iron’s handle knock against the railing. When she got to the stall, she still thought she could open as usual.",
+        "The manager cycled over with a spare. When the spare arrived, Ruby had been waiting twenty minutes. The girl from the front of the queue had gone to catch her bus, someone at the next stall told her. Ruby set out one fewer paper plate when she started ladling batter. The handle was fixed the next day for €50. The kitchen paid €40 and Ruby paid €10.",
+        "A few weeks later Ruby borrowed the iron again. The manager wrote down the number as usual. She fitted the iron into its hard case and carried it downstairs. When she came back for the batter, the manager was still sitting at the table doing his crossword."
       ],
-      "overall": "Moral hazard concerns how sharing the consequences of a loss may change preventive behavior that is difficult for the other party to observe. Here, under comparable route and time conditions, the same person uses an existing protective measure less often after the cost-sharing arrangement changes.",
+      "overall": "The first girl in line asks for chocolate as the borrowed waffle iron’s handle twists in Ruby’s hand. Its hard case is still back in the kitchen.",
       "conceptName": "Moral hazard",
       "explanationParagraphs": [
-        "Before the new arrangement, the user bore the repair cost for transport damage. After the 80/20 split, Zhou Yao still has the same four minutes, padded case, and route, yet he starts using the tote more often. The change occurs in transport protection that the handover staff cannot observe.",
-        "He still pays €12 of the €60 repair and spends extra time adapting to backup recorder B. One damaged latch cannot show that the accident probability has increased, and the new coverage is not the only possible influence on behavior."
+        "When a loss is shared, someone may take fewer precautions if they bear less of the cost and the other party cannot easily see what they do. Ruby once paid the full repair bill. After her share dropped to 20%, she left the hard case behind to save a trip. This is an example of moral hazard. It still cost her €10 and twenty minutes."
       ],
       "module": {
-        "intro": "Compare the same person before and after the protection arrangement under comparable conditions, focusing on whether hard-to-observe preventive behavior changes.",
-        "diagramTitle": "Choosing the Padded Case on the Same Wednesday Route",
+        "intro": "Follow the same borrower and the same iron as a change in who pays changes how Ruby carries it.",
+        "diagramTitle": "Why did the case stay upstairs?",
         "diagramSteps": [
-          "Establish the pre-coverage cost responsibility and protective habit",
-          "Change loss sharing while keeping the route, time, and protective equipment comparable",
-          "Observe a change in the person’s transport-protection choice",
-          "Record costs and time that the person still bears after damage",
-          "Keep a single damage event separate from long-run risk probability"
+          "Look at the old practice",
+          "Read the new split",
+          "See what the handover misses",
+          "Follow the choice and the result",
+          "See who bears each cost"
         ],
         "diagramStepNotes": [
-          "Under the old rule, the user paid for transport-related repairs, and Zhou Yao spent about four extra minutes using the padded case each time.",
-          "After the 80/20 split, the padded case, stiff zipper, interview route, and available time remain comparable.",
-          "He uses the canvas tote more often on similar Wednesday field trips, and the checkout log does not reveal that choice.",
-          "He pays €12 of the €60 repair; a separate next-day interview uses backup B and requires new setup and a test recording.",
-          "This damage event shows one consequence but is insufficient to infer a change in accident frequency."
+          "Ruby bore the entire repair cost and made an extra trip for the case.",
+          "Borrowers pay 20% and the kitchen pays 80% of qualifying repair costs.",
+          "The manager records the number and return time and does not see how the iron is carried.",
+          "Ruby takes a shopping bag to save a trip. The handle knocks against the rail and the stall loses twenty minutes.",
+          "The repair costs €50. Ruby pays €10 and the kitchen €40. Ruby also bears the delay and loses someone from the queue."
         ],
         "mapping": [
-          "Second-shelf padded case → an available preventive measure.",
-          "80/20 checkout arrangement → a change in how loss consequences are shared.",
-          "Checkout log → visible pickup and return, but not transport protection.",
-          "€12 out-of-pocket cost + backup-recorder setup → practical costs that remain with the user."
+          "Heavy hard case → A precaution that takes a little more effort.",
+          "The 80/20 split → The borrower faces only part of the repair cost and may act differently."
         ],
-        "boundary": "Moral hazard does not require malice or deliberate damage, and it differs from adverse selection based on hidden type before an agreement. Behavior after protection may still be influenced by other factors; one damage event alone cannot establish that accident probability or overall risk has increased.",
-        "reflection": "If the route, time, and protective equipment remain broadly unchanged, but the person reduces an unobservable precaution after loss sharing changes, what repeated behavioral evidence would you still want before concluding that the change persists?"
+        "boundary": "Moral hazard describes a possible change in behaviour when risk is shared. One damaged handle cannot establish a rise in accident rates, and some borrowers will keep the same precautions. Sharing costs can also make equipment easier to borrow.",
+        "reflection": "A club starts paying most of the cleaning bill for its loan tents but cannot see how borrowers dry them. Which precautions might change, and what evidence would help you assess whether the change in the rules contributed?"
       },
       "references": [
         {
@@ -1790,47 +1766,43 @@
           "use": "Supports the teaching distinction between behavior change after protection, loss sharing, preventive measures, moral hazard, and adverse selection; the story terms are original assumptions."
         }
       ],
-      "titleZh": "软包还在第二层",
-      "summaryZh": "咖啡馆开始收椅子，周遥要把录音机带回工作室。隔壁柜子里有软包，手边也有一只空托特，离归还时间还有十多分钟。",
+      "titleZh": "箱子没跟来",
+      "summaryZh": "排第一的女孩点了巧克力口味，宋圆一抬华夫饼炉，把手却歪了。出门前那只硬箱还留在楼上。",
       "storyParagraphsZh": [
-        "咖啡馆开始收椅子时，周遥的最后一段访谈刚录完。两支麦克风和一卷线还摊在桌上，他得把工作室的主录音机运回去。离约好的归还时间还有十多分钟，隔壁临时工作间的柜子里，软包放在第二层。那条拉链涩了好几个月，套好机器、扣紧、收线总要多花四分钟。以前他宁愿多摆弄一会儿，也会把机器装进去。",
-        "旧领用规则写得很简单：若搬运中的磕碰需要维修，使用人承担相应维修费。十月起，工作室改成内部80/20分担，正常工作中的意外损坏由工作室承担80%、使用人承担20%。路线、采访时长、软包和拉链都没换，周遥第一次签新单时仍照旧装进软包。",
-        "两周后，同样的周三采访提早结束。周遥把录音机带回工作间，软包就在第二层，时间也够。他看着帆布托特里空出的主袋，想到即使搬运中磕坏，自己现在只承担一部分费用，便把录音机直接放进托特，两支麦克风分开放进外袋。回到工作室时设备完好，交接仍只核编号、外观和归还时间。",
-        "下一周收完线，他把托特的主袋撑开，录音机放进去，麦克风照旧分在外袋。回工作室的路和带的器材没变，软包却接连几次留在柜里。归还时他把设备摆上台，空袋挂到门边。交接人只翻看机器外观，按编号勾掉一行。周遥签名，领用本便递给下一位同事；袋子里一路有没有垫护，没有地方要他填。",
-        "一个月后的周三，托特在搬上交接台时碰了一下台角。录音机还能录音，电池仓卡扣却变形了，盖子锁不稳。工作室换卡扣和外壳小件需60欧元，周遥付12欧元。第二天另有一场采访，主机还在维修，他领走备用机B。到现场才发现快捷键不同，得重新设输入增益。采访者已经来了，他请对方先坐，自己又试录一遍。",
-        "下一次周三出门前，周遥把主录音机放进软包，试了两次才把那条老拉链拉到底。帆布托特折好塞进柜子下层。领用本上仍只写设备编号、姓名和时间。"
+        "“巧克力的，行吗？”排第一的女孩问。宋圆刚把借来的华夫饼炉搬上桌，把手在她手里歪了一下。她托住炉底，把插头放回桌面。“你们先到隔壁摊位看看。我这个得先换掉。”",
+        "她从社区厨房出门时，硬箱就在桌下。以前借用人付全额维修钱，她每趟都把炉子放进去。上个月改了，摔坏后厨房出八成，借用人出两成。宋圆头一回照样套了箱。今天她照样有空。硬箱太沉，照老办法得先把箱子提到楼下，再上来拿面糊。她想，即便真碰坏了，自己也只出五分之一。她把炉子放进购物袋，另一只手拎上面糊，一趟走了。",
+        "管理员只记炉子的号码和约定还回来的时间，不问她怎么搬。在楼梯拐角，购物袋往外一晃，她听见炉子的把手碰了一下铁扶手。到了摊位，她还以为能照常开张。",
+        "管理员骑车从厨房送来备用炉。炉子送来时，宋圆已经等了二十分钟。排第一的女孩走了，隔壁的人说她赶公交去了。宋圆给剩下的人舀面糊时，少摆了一个纸盘。第二天把手修好，一共五十欧元。厨房付四十，她付十。",
+        "过了几周，宋圆又去借炉子。管理员把号码照旧抄到表上。她把炉子装进硬箱，先拎到楼下。再上来拿面糊时，管理员还坐在桌前做他的填字游戏。"
       ],
-      "overallZh": "道德风险关注保障建立后，损失后果的分担怎样可能改变外部难以观察的防范行为。这里同一人在可比路线和时间条件下，保障变化后减少了原本持续使用的软包防护。",
+      "overallZh": "排第一的女孩点了巧克力口味，宋圆一抬华夫饼炉，把手却歪了。出门前那只硬箱还留在楼上。",
       "conceptNameZh": "道德风险",
       "explanationParagraphsZh": [
-        "保障前，搬运磕碰维修由使用人承担；80/20分担后，周遥仍有四分钟、软包和相同路线，却开始更常使用托特。变化发生在交接人难以观察的运输防护。",
-        "60欧元维修中他仍承担12欧元，并付出适应备用机的时间。一次损伤不能证明事故概率已上升，保障也不是行为变化的唯一可能原因。"
+        "风险分担改变后，如果采取防护的人少承担一部分损失，而承担损失的另一方难以观察防护动作，选择可能随之变化。宋圆以前付全额维修费。改为只付两成后，她为了少跑一趟，把硬箱留在楼上。这是道德风险的一个例子。她依然付了十欧元，还失去了二十分钟。"
       ],
       "moduleZh": {
-        "intro": "比较保障前后同一人在可比条件下，是否主动改变了外部难以观察的防范动作。",
-        "diagramTitle": "同一条周三路线上的软包选择",
+        "intro": "同一个人、同一件炉子，看看损坏费用改由谁付以后，搬运的方法怎样变了。",
+        "diagramTitle": "硬箱为什么留在楼上",
         "diagramSteps": [
-          "确认保障前的费用承担与防护习惯",
-          "改变损失分担但保持路线、时间和软包条件",
-          "观察本人在同类运输中改变防护选择",
-          "记录损伤后仍由本人承担的费用与时间",
-          "把单次损伤与长期风险概率分开"
+          "看原来的做法",
+          "看费用怎样分",
+          "看交接时遗漏的动作",
+          "看具体选择与结果",
+          "算损失落在哪里"
         ],
         "diagramStepNotes": [
-          "原规则下搬运磕碰维修由使用人承担，周遥每次多花约四分钟套软包。",
-          "改为80/20后，软包、涩拉链、采访路线和可用时间都保持可比。",
-          "他在同类周三外场中更常直接使用帆布托特，领用本看不到运输防护。",
-          "维修60欧元中本人承担12欧元；次日另一场采访使用备用机B，还需重新设置和试录。",
-          "这次损伤只展示一次后果，不足以推出事故频率变化。"
+          "借用人承担全部维修费，宋圆愿意为硬箱多走一趟。",
+          "新规让借用人支付两成，厨房支付八成。",
+          "负责人核对炉号和归还时间，无从看到炉子在楼梯上怎么搬。",
+          "为了一趟走完，她改用购物袋，把手碰了扶手，摊位晚开了二十分钟。",
+          "五十欧元的维修费分成十与四十。她自己也承担耽误和食客离开的代价。"
         ],
         "mapping": [
-          "第二层软包 → 一直可用的防范措施。",
-          "80/20领用安排 → 损失后果的分担变化。",
-          "领用本 → 可见领还，不可见途中防护。",
-          "12欧元自担＋备用机设置 → 保障未覆盖的实际代价。"
+          "沉的硬箱 → 防护可以减少风险，也需要时间和体力。",
+          "八二分担 → 搬运者只承担一部分维修花费，做法可能随之改变。"
         ],
-        "boundary": "道德风险不要求恶意或故意制造损失，也不同于签约前隐藏类型的逆向选择。保障后的行为变化仍可能受其他因素影响；单次损伤不能单独证明事故概率或总体风险已经提高。",
-        "reflection": "如果路线、时间和防护工具基本不变，但损失分担改变后本人减少了外部看不到的防护，你还会想收集哪些重复行为信息来判断这种变化是否持续？"
+        "boundary": "道德风险讲的是责任分担与行为变化。一个把手损坏不足以证明事故率上升，保障也未必让每个人减少防护。分担也可能让更多人愿意借用。评估规则时还可以观察借用机会和服务损失。",
+        "reflection": "社团借出帐篷时开始代付大部分清洗费，但看不到借用人怎样晾干帐篷。哪些防护习惯可能改变？还需要比较什么，才知道新规则是否是原因？"
       },
       "referencesZh": [
         {
