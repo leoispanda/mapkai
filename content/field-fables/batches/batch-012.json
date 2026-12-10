@@ -9,47 +9,43 @@
       "fieldTitle": "Crop and livestock production",
       "fieldTitleZh": "作物与畜牧生产",
       "mode": "mechanism-explainer",
-      "titleZh": "十二枚磁片和一封邮件",
-      "summaryZh": "唐悠想省下半天课程准备时间，凭堆肥报告取消一次核查。写讲义时，一个问题让她停在了发送键前。",
+      "titleZh": "那条线到门口就断了",
+      "summaryZh": "空菜筐会回到菜园，筐里的豆子却留在厨房。许莲重新画出离开、送入和留在园内的养分。",
       "storyParagraphsZh": [
-        "屋顶农园准备换上春季课程用的一批展示盆，唐悠负责把课程材料和日程一起定下来。堆肥供应资料上列着总氮信息，她原本想据此取消已经排好的养分状态核查，把那半天留给别的课程准备。可她在写讲义时卡住了：报告告诉她“总共有多少”，却没有直接告诉她这些氮此刻有多少处在植物能够利用的形态。",
-        "她把取消核查的邮件留在草稿箱里，转去整理周末的课堂示意。桌上的堆肥样品和供应资料被放到一边。唐悠另外拿出十二枚磁片，在白板上画了三个框，写下“课堂模型”，再把磁片摆进去。",
-        "模型开始时，十二个氮单位被分成三处：土壤有机氮8单位、土壤中当期可利用的无机氮3单位、植株氮1单位。唐悠把其中2个单位从有机氮移到可利用氮，三个框变成6、5、1；接着又把1个单位从可利用氮移进植株，变成6、4、2。她每移动一次都重新数一遍，十二枚磁片一枚也没有增加。",
-        "她看着那十二枚磁片，又回到电脑前，把取消核查的邮件删掉了。她在日程上保留了那半天，把堆肥资料夹在核查安排后面。原本想提前完成的课程材料，只好留到下午继续做。",
-        "周末上课时，他们重新按8、3、1摆好磁片，先从土壤有机氮移2枚到可利用框，再由一个学生把1枚从“可利用”框移进“植株”框。此时“植株”里有2枚，另外两个框合起来还有10枚；他从头数到尾，抬头说：“还是十二个。”唐悠点点头，把真实展示盆推到白板旁边，却没有给它贴上那组数字：“这十二个是我们用来想清楚过程的，不是这盆土的化验单。”"
+        "“这筐回不回来？”一个小孩在菜园门口，追着厨房的推车问。许莲点点头，每周三都是这个车把空筐推回来。小孩却把手往筐里一指。“我是说菜。”今天收完最后一筐豆，剪下来的豆藤也要另装一袋，送去绿废站。",
+        "许莲给校庆画的海报还没画完。她找出从土走到豆苗的那条线，再从豆苗画到收菜筐，可到了门口就断了。她原先画的是一个圈。菜摘走以后，会回到土里的还有什么？她拿去问卢叔。",
+        "菜园的卢叔指了指树下的一小块地。秋天的枯叶已经不大看得出样子，边上几个豆根也还留在土里。卢叔拾起一片碎叶。“叶子、老根留在这儿，慢慢烂掉，其中一部分养分才会再被根吸到。”冬天来过一辆装本地堆肥的推车，许莲也记得。厨房收走的豆子和绿废车运走的豆藤，手上可没有它们回来的记录。",
+        "许莲给两条出门的线画了箭头，又从老根和落叶画回土里。上一次外面送进来的那车堆肥，她另画了一条进门的线。校庆那天，那个小孩把空筐放回原来的位置，跑去看海报。他指着厨房那张照片。“这回你把菜和筐分开画啦。”"
       ],
-      "overallZh": "本篇用一次课程准备说明养分循环的一个小入口：元素可以在土壤有机物、植物可利用形态和生物体之间移动、转化和储存，因此土壤或堆肥中的总氮并不等于某一时刻植物可利用的氮。转化和吸收改变的是氮所在的形态和库，不会凭空创造新的氮。",
+      "overallZh": "空菜筐会回到菜园，筐里的豆子却留在厨房。许莲重新画出离开、送入和留在园内的养分。",
       "conceptNameZh": "养分循环",
       "explanationParagraphsZh": [
-        "12单位算例是一个与真实盆土分开的封闭教学时段模型，明确假设这一时段没有外部氮输入、输出或损失。三个账户互不重叠：土壤有机氮不计植株氮，土壤可利用库只计这里假设可被植物利用的无机氮，植株氮另计。开始分别为8、3、1，总量12；其中2单位由有机氮转到可利用氮后变为6、5、1，总量仍12；随后植物吸收1单位，可利用氮减少1、植株增加1，变成6、4、2，总量仍为12。这里的单位、转化量和顺序只是教学记账，不是实测值或真实矿化速率。",
-        "现实土壤中，有机氮能否以及多快转化为植物可利用形态，会受到材料性质、微生物活动和环境条件影响。开放农田还会有外部投入、收获带走、淋失和气态损失等路径。叶黄也可能与水分、温度、病害等因素有关，因此不能仅凭叶色或堆肥存在就判断植物当期缺氮或可利用氮充足；氮的这些过程也不能直接当作磷或所有元素完全相同的循环方式。"
+        "养分沿植物、土壤和残体移动。根从土里取得养分，一部分留在落叶和老根里，分解之后可能再供根吸收。采收的豆子和运走的豆藤则跨出了菜园的范围。补进新的材料和残体在园里循环，是两条不同的路。"
       ],
       "moduleZh": {
-        "intro": "先把“总共有多少氮”与“氮此时在哪个库、植物现在能利用多少”分开，再追踪一次转化和一次吸收。",
-        "diagramTitle": "为什么12单位氮移动了两次，总量仍然是12",
+        "intro": "菜筐出去，又空着回来",
+        "diagramTitle": "菜园的几条养分路径",
         "diagramSteps": [
-          "建立一个无外部输入、输出或损失的封闭教学时段，总氮设为12单位",
-          "把12单位分进互不重叠的三库：土壤有机氮8、土壤可利用无机氮3、植株氮1",
-          "让2单位由有机氮转到可利用氮，得到6、5、1",
-          "再让植物从可利用氮库吸收1单位，得到6、4、2",
-          "重新相加得到6+4+2=12，并把这个模型与真实展示盆的未知状态分开"
+          "根从土里吸收",
+          "随豆子送厨房",
+          "藤送去绿废站",
+          "老根落叶分解",
+          "堆肥另从门外进来"
         ],
         "diagramStepNotes": [
-          "封闭条件只是为了追踪元素守恒的教学简化，现实农田通常存在输入、输出和损失。",
-          "总氮12不等于可利用氮12；开始时本模型中可利用库只有3单位。",
-          "2单位发生的是库和形态变化，不是新增2单位氮，也不代表现实固定矿化比例。",
-          "植物吸收后植株库从1增到2，可利用库从5减到4，因此植株外其余两个库合计为10。",
-          "真实盆土的总量、形态和转化速率需要实际信息，本模型不能替代实测或农事判断。"
+          "菜在地里生长。",
+          "筐回来了，菜被带走。",
+          "暂时没有这批材料回到菜园的记录。",
+          "逐渐释放部分可用养分。",
+          "来自外部的输入另记。"
         ],
         "mapping": [
-          "土壤有机氮8→6 → 教学模型中一部分氮从有机库转出。",
-          "可利用氮3→5→4 → 先接受2单位转化，再被植物吸收1单位。",
-          "植株氮1→2 → 植物从可利用库获得1单位氮。",
-          "总量始终12 → 在封闭教学时段内，转化和吸收没有创造或消灭氮。",
-          "保留养分状态核查 → 不用总氮信息替代植物当期可利用状态的问题。"
+          "豆苗 → 吸收土中养分。",
+          "老根和落叶 → 在园里逐渐分解的残体。",
+          "送豆子和送藤 → 从选定地块输出。"
         ],
-        "boundary": "本篇只用氮展示养分循环中的一个小机制。总氮不等于植物当期可利用氮，有机氮转化需要合适的材料、环境和微生物条件。12单位模型明确假设一个封闭时段内无外部输入、输出或损失，不能当成真实盆土、农田数据、矿化速率或施肥依据。现实系统还会有收获带走、淋失、气态损失等路径，氮与磷等元素的循环机制也不能简单视为完全相同。",
-        "reflection": "如果有人在这个模型中从外部加入2个氮单位，总量还应固定为12吗？你会怎样记录外部输入，并继续区分总量与当期可利用量？"
+        "boundary": "这里只说明养分可能在哪里、沿哪条路移动。数量、可用形态与变成可吸收状态的时间各须另查。",
+        "reflection": "同一花圃的落叶被装走，后来送了一车其他地方的腐熟堆肥，你会给这两个动作各画什么方向？"
       },
       "referencesZh": [
         {
@@ -65,47 +61,43 @@
           "use": "支持氮在有机形态、无机可利用形态和植物之间发生转化与吸收，同时现实农业系统还存在收获带走、淋失和气态损失等路径；本篇不据此提供施肥剂量、真实田间数值或产量保证。"
         }
       ],
-      "title": "Twelve Tokens and an Email",
-      "summary": "Tang You hopes to save half a day of class preparation by using a compost report to cancel a check. While writing the handout, a question stops her before she sends the email.",
+      "title": "The Line Stopped at the Gate",
+      "summary": "The empty basket comes back, but the beans stay in the kitchen. Lena redrafts her poster to show where nutrients can enter, leave or cycle within the garden.",
       "storyParagraphs": [
-        "The rooftop garden is preparing a new set of display pots for its spring classes, and Tang You is responsible for finalizing both the teaching materials and the schedule. The compost supplier's documentation includes total-nitrogen information, and she originally plans to use that to cancel an already scheduled nutrient-status check and free up half a day for other course preparation. But while writing the handout, she stops: the report tells her 'how much there is in total,' not directly how much of that nitrogen is currently in forms the plants can use.",
-        "She leaves the cancellation email in her drafts and turns to preparing the weekend classroom demonstration. She sets the compost sample and supplier documentation to one side. Then she takes out twelve magnetic tokens, draws three boxes on the whiteboard, writes “classroom model” above them, and puts the tokens in place.",
-        "At the start of the model, the twelve nitrogen units are divided among three places: 8 units in soil organic nitrogen, 3 in currently plant-available mineral nitrogen in the soil, and 1 in the plant. Tang You moves 2 units from organic nitrogen to the available-nitrogen box, giving 6, 5, 1. Then she moves 1 unit from available nitrogen into the plant, giving 6, 4, 2. Each time she moves the tokens, she counts again; not one of the twelve tokens has been added.",
-        "She looks at the twelve tokens, returns to her computer, and deletes the cancellation email. She keeps the half-day appointment in the schedule and files the compost documentation behind the check arrangements. The teaching materials she had hoped to finish early will have to wait until the afternoon.",
-        "During the weekend class, they reset the tokens to 8, 3, 1. First they move 2 from soil organic nitrogen into the available box, then a student moves 1 from 'available' into 'plant'. There are now 2 tokens in 'plant' and 10 in the other two boxes combined. He counts from the beginning and looks up: “Still twelve.” Tang You nods and wheels the real display pot beside the whiteboard without attaching those numbers to it. “These twelve help us think through the process. They are not a laboratory report for this pot.”"
+        "“Is that coming back?” A child called after the kitchen cart at the gate. Lena nodded. Every Wednesday the cart brought the empty basket back to the garden. The boy pointed into it. “I mean the beans.” They’d picked the last basket that morning. The cut bean vines were going out in a separate bag to the green-waste centre.",
+        "Lena had an unfinished garden poster for the school fair. She followed the line from soil to bean plant, then drew one from the plant to the picking basket. At the gate her line stopped. She’d planned to draw a circle. With the beans leaving, what was left to go back to the soil? She took the poster over to Mr Lewis.",
+        "Mr Lewis pointed under a tree by the garden. Last autumn’s leaves had mostly lost their shape. A few old bean roots had stayed in the bed at the edge of the tree. Mr Lewis picked up part of a leaf. “When old leaves and roots break down here, some of the nutrients become available to roots again.” Lena also remembered a cart bringing in local compost in winter. She had no record of the kitchen beans or the vines from the green-waste truck coming back.",
+        "Lena put arrowheads on the two lines out of the gate. She drew another line from the roots and fallen leaves back to the soil, and one coming in through the gate for the winter compost. On the day of the fair, the boy set the empty basket back in its place and ran over to the poster. He pointed to the picture of the kitchen. “You drew the beans and the basket separately this time.”"
       ],
-      "overall": "This article uses one course-preparation decision to introduce a small entry point into nutrient cycling: an element can move, transform, and be stored among soil organic matter, plant-available forms, and living organisms, so total nitrogen in soil or compost is not the same as the amount of nitrogen available to plants at a particular moment. Transformation and uptake change the form and pool in which nitrogen resides; they do not create new nitrogen from nothing.",
+      "overall": "The empty basket comes back, but the beans stay in the kitchen. Lena redrafts her poster to show where nutrients can enter, leave or cycle within the garden.",
       "conceptName": "Nutrient cycling",
       "explanationParagraphs": [
-        "The 12-unit example is a closed teaching-period model kept separate from the real potting material. It explicitly assumes that during this period there are no external nitrogen inputs, outputs, or losses. The three accounts do not overlap: soil organic nitrogen excludes plant nitrogen, the soil available pool contains mineral nitrogen assumed available to the plant, and plant nitrogen is counted separately. They begin at 8, 3, and 1 units respectively, totaling 12. When 2 units move from organic nitrogen to available nitrogen, the state becomes 6, 5, 1 and still totals 12. The plant then takes up 1 unit, so available nitrogen decreases by 1 and plant nitrogen increases by 1, giving 6, 4, 2, again totaling 12. The units, conversion amount, and sequence are teaching bookkeeping, not measured values or a real mineralization rate.",
-        "In real soil, whether and how quickly organic nitrogen becomes plant-available depends on material properties, microbial activity, and environmental conditions. Open agricultural systems also include pathways such as external inputs, nitrogen removal through harvest, leaching, and gaseous losses. Yellow leaves may also result from water conditions, temperature, disease, or other factors, so leaf colour or the presence of compost alone cannot determine whether a plant is currently nitrogen-deficient or has sufficient available nitrogen. These nitrogen processes also should not be assumed to operate identically for phosphorus or every other element."
+        "Nutrients move among plants, soil and plant remains. Roots take up nutrients from the soil. Some stay in fallen leaves and old roots, which can later release nutrients that roots can use. The harvest and removed vines carry nutrients out of the garden. Material that comes in through the gate is an input to that plot."
       ],
       "module": {
-        "intro": "First separate 'how much nitrogen exists in total' from 'which pool it is in now and how much plants can currently use,' then trace one conversion and one uptake step.",
-        "diagramTitle": "Why Does the Total Stay at 12 Even After the 12 Nitrogen Units Move Twice?",
+        "intro": "The empty basket comes back",
+        "diagramTitle": "Where nutrients go",
         "diagramSteps": [
-          "Set up a closed teaching period with no external inputs, outputs, or losses and define total nitrogen as 12 units",
-          "Divide 12 units among three non-overlapping pools: soil organic nitrogen 8, soil available mineral nitrogen 3, and plant nitrogen 1",
-          "Move 2 units from organic nitrogen to available nitrogen, producing 6, 5, 1",
-          "Then let the plant take up 1 unit from the available pool, producing 6, 4, 2",
-          "Add the pools again to obtain 6+4+2=12 and keep this model separate from the unknown state of the real display pot"
+          "Roots take up nutrients",
+          "The beans go to the kitchen",
+          "The vines go to green waste",
+          "Old roots and leaves break down",
+          "Outside compost comes through the gate"
         ],
         "diagramStepNotes": [
-          "The closed condition is only a teaching simplification for tracking conservation of the element; real agricultural systems usually have inputs, outputs, and losses.",
-          "Total nitrogen of 12 does not mean 12 units are plant-available; at the beginning of this model, only 3 units are in the available pool.",
-          "The 2 units undergo a change of pool and form; they are not 2 newly created units of nitrogen and do not represent a universal real-world mineralization proportion.",
-          "After plant uptake, the plant pool rises from 1 to 2 while the available pool falls from 5 to 4, so the two pools outside the plant together contain 10.",
-          "The real pot's total amount, forms, and transformation rates require actual information; this model cannot substitute for measurement or agronomic judgment."
+          "The crop grows in the soil.",
+          "The container returns while the harvest leaves.",
+          "There is no record of that material returning.",
+          "Some nutrients become available again over time.",
+          "Record this as a separate input."
         ],
         "mapping": [
-          "Soil organic nitrogen 8→6 → part of the nitrogen moves out of the organic pool in the teaching model.",
-          "Available nitrogen 3→5→4 → the pool first receives 2 units from conversion and then loses 1 unit to plant uptake.",
-          "Plant nitrogen 1→2 → the plant receives 1 unit from the available pool.",
-          "Total always 12 → within the closed teaching period, conversion and uptake neither create nor destroy nitrogen.",
-          "Keeping the nutrient-status check → not using total-nitrogen information as a substitute for the question of current plant availability."
+          "Bean plants → Take up nutrients from the soil.",
+          "Old roots and leaves → Plant remains that break down in place.",
+          "The harvest and removed vines → Nutrients moving out of the chosen area."
         ],
-        "boundary": "This article uses nitrogen only to illustrate one small mechanism within nutrient cycling. Total nitrogen is not the same as nitrogen currently available to plants, and conversion of organic nitrogen requires suitable material, environmental, and microbial conditions. The 12-unit model explicitly assumes a closed period with no external inputs, outputs, or losses and cannot be treated as real potting-soil data, field data, a mineralization rate, or a fertilization basis. Real systems also include removal through harvest, leaching, gaseous losses, and other pathways, and the cycling mechanisms of nitrogen and phosphorus or other elements should not be treated as identical.",
-        "reflection": "If someone adds 2 nitrogen units from outside this model, should the total still stay at 12? How would you record that input while continuing to distinguish total nitrogen from nitrogen currently available to plants?"
+        "boundary": "This shows possible pathways. Amounts, available forms and timing each need additional evidence.",
+        "reflection": "If leaves are taken away from a flower bed and compost from elsewhere is added later, which way would you draw each arrow?"
       },
       "references": [
         {
@@ -145,48 +137,43 @@
       "fieldTitle": "Crop and livestock production",
       "fieldTitleZh": "作物与畜牧生产",
       "mode": "concept-fable",
-      "titleZh": "绕开的那一段",
-      "summaryZh": "周末采摘前，何淼在入口旁发现新叶孔。整片处理的单子已经准备好了，她却还需要弄清这些痕迹意味着什么。",
+      "titleZh": "有孔的那一排",
+      "summaryZh": "三排豆苗本来都要开放。朱玲看到叶洞后先比较旧照片和新叶，再决定观察哪一段、开放哪一段。",
       "storyParagraphsZh": [
-        "社区菜园周六要开放采摘，何淼周四巡园时发现入口旁一排叶菜上多了几处新叶孔。她负责决定要不要启动已经准备好的虫害处理安排。距离开放只剩两天，如果损伤正在继续，她不能装作没看见；可要是一看到叶孔就把整片都纳入处理，周末的采摘区也得跟着改。",
-        "她沿着菜畦逐株看过去，在出现新鲜缺口的位置夹上小标记。越往里走，很多叶孔的边缘已经干了，像是早些时候留下的；两片叶背还有她认不准的小虫。何淼没有把那些虫直接当成答案，而是记下位置和外形，让负责植保判断的同事继续识别，同时把当天的新鲜损伤集中在哪一段记录下来。",
-        "第二天早晨，标记先给了她一半答案：新的啃食仍集中在入口附近那一小段，其他区域没有出现同样的增加。补充检查随后在同一小段确认了仍在活动、且取食痕迹与这些新伤相符的害物；前一天拍到的两只小虫则不是这次处理判断的依据。何淼原本准备填写的整片处理单因此作废，改成只核对这一小段是否达到既定计划中的行动条件。",
-        "这一小段最终达到干预条件，植保同事先比较适用控制办法的有效性，以及对人员、周围植物和环境的风险，再按原先专业计划确定局部方案。何淼让选定的防治只在相应位置执行，并安排之后复查新损伤是否继续。入口旁堆着的旧周转箱也被移回正常存放处，日常整理照常进行。周六开放时，这一小段继续封闭，不进入当天采摘路线；其他区域则按原活动安排管理。",
-        "周六早晨，志愿者把采摘指示牌一路摆到入口，在那一小段前停了下来。何淼把最后一块箭头牌往旁边挪，让路线绕过仍挂着复查标记的菜畦。旧叶孔还留在几片叶子上，她没有去数它们，只蹲下来翻开前一天标记的那几株，看有没有新的啃食。"
+        "“你说能采的，是这一排吗？”小孩伸手要指豆荚，手指先穿过一个叶洞。朱玲把写着“从这里开始”的牌子拔起来。下午要带一群孩子采豆，她本来准备三排都开。那片洞是昨晚就有，还是今天还在长，她一下说不准。",
+        "马特昨天给每排拍过照，把手机递给她。照片里那排旧孔和今天差不多，可靠木箱边的两片叶子昨晚还是完整的。朱玲翻过一片新叶，在背面看见一条小虫。她拍了近照给义工看，又在两片新缺口旁发现同样的小虫。义工来之前，她带两个孩子把三排今天看得到的嫩叶拍下来，留到第二天对照。",
+        "她们又走了一圈。看到新缺口的只有靠木箱几株。再有一排新冒的叶子受损，她们就暂停那一排的采摘，请义工一起确认。眼下只把这几株围开，让义工把看见的小虫移走。孩子去摘别排时，多走一个转角。",
+        "隔天，朱玲拿昨天的照片一张张比。几片新叶上的洞没再扩大，隔排也没出现新的损伤。有人还问用不用把孔叶摘干净。朱玲把牌子移到隔排入口。小孩把手伸向第一只豆荚，这回指尖结结实实地碰上了它。"
       ],
-      "overallZh": "这篇在讲：虫害管理不是见到损伤就整片行动，而是让识别、监测、预防、行动界线、针对性控制和复查连续影响下一步判断。",
+      "overallZh": "三排豆苗本来都要开放。朱玲看到叶洞后先比较旧照片和新叶，再决定观察哪一段、开放哪一段。",
       "conceptNameZh": "综合虫害管理",
       "explanationParagraphsZh": [
-        "本例先区分旧伤和正在增加的新伤，再把害物识别与损伤位置对应起来。前一天看到的身份不明昆虫没有被直接当作处理依据；只有在同一局部确认仍有与新损伤相符的活动害物，并且达到既定情境计划中的行动条件后，人物才进入针对性控制。",
-        "达到行动条件之后，仍要比较适用控制办法的有效性和对人员、其他生物及环境的风险；“只处理一小段”本身还不足以说明选对了办法。",
-        "综合虫害管理不是单纯少处理、不处理或等待害物自行消失。行动界线会随作物、害物、生育阶段、健康与管理情境而变化；预防性环境整理也不能被误写成已经证明某个具体虫源。控制后还需要复查效果和新损伤。本例不提供通用阈值、药品、剂量、食品安全结论或现实操作方案。"
+        "综合虫害管理从识别新损伤和可能的原因开始，再看范围和变化是否到了需要行动的程度。朱玲判断目前只有木箱旁几株需要处理，对其他排继续观察。干预之后还要回来检查。"
       ],
       "moduleZh": {
-        "intro": "先弄清正在发生什么，再判断是否已经达到需要行动的程度；预防、控制与复查都由新的现场信息继续修正。",
-        "diagramTitle": "为什么发现叶孔后，何淼没有立刻处理整片菜畦",
+        "intro": "叶洞旁的新缺口",
+        "diagramTitle": "先对照，再行动",
         "diagramSteps": [
-          "区分旧叶孔与新鲜损伤，并记录新损伤集中在哪些位置",
-          "继续识别现场昆虫，确认哪些观察与当前新损伤真正相关",
-          "同时整理容易造成管理混乱的环境条件，但不把整理本身当成虫源证明",
-          "将已确认的局部害物活动和损伤变化与既定行动条件比较；达到条件后，再比较适用办法的有效性与风险，确定针对性控制",
-          "控制后继续复查是否还有新的损伤，并据此决定下一步是否维持、调整或结束干预"
+          "小孩发现叶洞",
+          "找昨天同位置的照片",
+          "沿三排看新叶",
+          "只处理受影响几株",
+          "次日再查变化"
         ],
         "diagramStepNotes": [
-          "一个叶孔不能说明整批植物正在遭遇同一种当前危害，旧伤与新伤需要分开。",
-          "看到昆虫不等于已经找到造成损伤的害物；识别必须与损伤类型、位置和持续活动相互对应。",
-          "预防和环境整理属于管理的一部分，但未经证据不能宣称某个箱子、角落或设施就是虫源。",
-          "行动界线依具体作物、害物、阶段和健康情境而定，本例没有提供可普遍照用的数字。",
-          "复查使管理形成循环；如果损伤继续、停止或出现新的信息，下一步行动都可能改变。"
+          "先前的损伤不会凭一眼消失。",
+          "两片新缺口不在旧照片里。",
+          "范围限制在靠木箱几株。",
+          "义工移走看见的虫，采摘绕开。",
+          "新缺口或扩大才提示要再调查。"
         ],
         "mapping": [
-          "干边旧叶孔 → 过去损伤，不自动代表当前问题仍在扩大。",
-          "入口附近持续出现的新啃食 → 需要继续调查和监测的当前变化。",
-          "确认与新伤相符的活动害物 → 把身份识别与当前损伤联系起来的关键信息。",
-          "局部达到既定行动条件 → 从观察进入针对性控制的决策点。",
-          "周六仍保留复查标记 → 控制之后继续检查效果，而不是把一次行动当作结束。"
+          "旧照片 → 观察的参照。",
+          "其他排出现新缺口 → 重新考虑是否行动的条件。",
+          "局部绕行和再查 → 干预与复核。"
         ],
-        "boundary": "综合虫害管理不是固定地少用药、从不用药或永远先等待。某些情境可能需要迅速行动，但是否行动以及采用什么控制方式，应依害物身份、作物和生育阶段、损伤发展、健康情境及既定专业计划判断。单个叶孔、身份未明昆虫或一次环境整理都不能替代这些信息。本故事不提供现实农药、剂量、安全间隔、采摘许可、食品安全认证或完整植保方案。",
-        "reflection": "如果下一次巡查发现同样数量的旧叶孔，但没有新的损伤，同时原先确认的害物活动也不再出现，你会期待管理者继续原来的控制，还是先改变下一步判断？为什么？"
+        "boundary": "叶片的洞可有不同来源，处理后没继续扩大也不是已证明是哪一项措施单独有效。不同作物或场所需要各自判断。",
+        "reflection": "看见一条菜床受损，而其他几条一周没变化时，什么证据会改变你下一步？"
       },
       "referencesZh": [
         {
@@ -196,48 +183,43 @@
           "use": "支持以行动界线、监测与识别、预防、多种控制方法和结果检查形成信息驱动的虫害管理循环，并支持在需要时合理采用控制措施；本篇只借用这一决策框架，不把任何虚构现场情节写成EPA案例，也不提供统一阈值、具体药品、剂量或全球通用操作规范。"
         }
       ],
-      "title": "The Section They Walked Around",
-      "summary": "Before the weekend harvest event, He Miao finds fresh holes in leaves near the entrance. The form for treating the whole area is ready, but she still needs to find out what the damage means.",
+      "title": "The Row with Holes",
+      "summary": "Jo plans to open three rows for picking. A hole in a leaf sends her to photos from the day before, then back through all three rows to decide where to act.",
       "storyParagraphs": [
-        "The community garden is due to open for harvesting on Saturday, and during her Thursday inspection He Miao notices several fresh holes on a row of leafy vegetables near the entrance. She is responsible for deciding whether to start the pest-control arrangement already prepared. Only two days remain before opening. If the damage is continuing, she cannot pretend not to see it; but if every visible hole causes the whole area to be included in treatment, the weekend harvesting area will have to change as well.",
-        "She works along the bed plant by plant, clipping small markers where she sees fresh missing edges. Farther along, many of the holes have already dried around the edges and look older; two leaves also carry small insects she cannot identify. He Miao does not treat those insects as the answer. She records their location and appearance, asks the colleague responsible for plant-protection assessment to continue the identification, and separately records the section in which that day's fresh damage is concentrated.",
-        "On Friday morning, the markers give her half the answer first: new feeding remains concentrated in that small section near the entrance, while the rest of the area shows no comparable increase. A follow-up inspection then confirms, in the same section, active pests whose feeding signs match the fresh damage; the two insects photographed the day before are not used as the basis for the treatment decision. The whole-area treatment form He Miao had been preparing is therefore discarded, and she instead checks only this small section against the action conditions in the pre-established plan.",
-        "That small section ultimately meets the intervention conditions, so the plant-protection colleague first compares suitable control methods for effectiveness and risks to people, nearby plants, and the environment, then selects a local approach under the existing professional plan. He Miao has the chosen control carried out only at the relevant locations, with a later check scheduled to see whether fresh damage continues. The old transport crates stacked near the entrance are returned to their usual storage place as routine housekeeping continues. When the garden opens on Saturday, this small section remains closed and is excluded from the day's harvesting route; the other areas continue under the original event arrangement.",
-        "On Saturday morning, volunteers place the harvesting signs along the entrance route and stop at the small closed section. He Miao shifts the last arrow sign to the side so the route goes around the bed that still carries the follow-up markers. Old holes remain on several leaves, but she does not count them. She crouches beside the plants marked the day before and checks whether there is any new feeding."
+        "“Is this the row we can pick from?” A child went to point at a pod and stuck his finger through a leaf. Jo pulled up the sign that said “Start here.” She’d planned to open all three rows for the children that afternoon. She couldn’t tell whether the damage had been there yesterday or was still spreading.",
+        "Matt had photographed each row the day before. He handed her his phone. The row had about the same holes as yesterday, but two leaves by a wooden planter had still been whole in the evening. Jo turned one of the fresh leaves over and saw a small caterpillar. She sent a close-up to the garden volunteers. She saw the same kind of caterpillar by two fresh holes. While she waited for a volunteer, she took the children along all three rows to photograph the new leaves for tomorrow’s comparison.",
+        "They walked around again. Only a few plants by the box showed fresh damage. If they saw fresh holes in another row, they’d stop picking there and check with a volunteer. For now they cordoned off the few plants and let the volunteer remove the caterpillars they could see. The children picking in the other rows had one more corner to go round.",
+        "The next day Jo went through the pictures again. The damage on the fresh leaves hadn't spread and they couldn't see any on the next row. Someone asked whether to take the old chewed leaves off, too. Jo moved the sign to the entrance of the next row. The child reached for the first pod. This time his finger touched it."
       ],
-      "overall": "This article explains that pest management is not simply a matter of seeing damage and acting across the whole area. Identification, monitoring, prevention, action thresholds, targeted control, and follow-up inspection should continuously shape the next decision.",
+      "overall": "Jo plans to open three rows for picking. A hole in a leaf sends her to photos from the day before, then back through all three rows to decide where to act.",
       "conceptName": "Integrated pest management",
       "explanationParagraphs": [
-        "This example first separates older damage from damage that is still increasing, then links pest identification to the location of the fresh damage. The unidentified insects seen on the first day are not used directly as a treatment basis. Targeted control begins only after the same local area is confirmed to contain active pests consistent with the new damage and the pre-established action conditions for that context are met.",
-        "Once action is warranted, suitable control methods still need to be compared for effectiveness and risks to people, other organisms, and the environment. Treating only a small area does not by itself establish that the method is appropriate.",
-        "Integrated pest management does not simply mean treating less, never treating, or waiting for pests to disappear on their own. Action thresholds vary with the crop, pest, growth stage, health context, and management situation. Preventive environmental housekeeping also cannot be rewritten as proof that a particular source of pests has been found. Control should be followed by checks on effectiveness and fresh damage. This example provides no universal threshold, pesticide, dose, food-safety conclusion, or real-world operating procedure."
+        "Integrated pest management starts by identifying likely causes, looking for new damage and judging whether the extent or change calls for action. Jo acts on the plants by one box and keeps checking the other rows. Checking after an intervention helps decide whether anything else is needed."
       ],
       "module": {
-        "intro": "First determine what is actually happening, then judge whether it has reached the point at which action is needed; prevention, control, and follow-up should continue to be revised by new field information.",
-        "diagramTitle": "Why Didn't He Miao Treat the Entire Bed as Soon as She Found Leaf Holes?",
+        "intro": "The new holes beside the planter",
+        "diagramTitle": "Compare, then decide where to act",
         "diagramSteps": [
-          "Separate old leaf holes from fresh damage and record where new damage is concentrated",
-          "Continue identifying the insects present and confirm which observations are genuinely related to the current fresh damage",
-          "At the same time, tidy environmental conditions that complicate management, without treating housekeeping itself as proof of a pest source",
-          "Compare confirmed local pest activity and damage with the established action conditions; when action is warranted, compare suitable methods for effectiveness and risk before choosing targeted control",
-          "After control, continue checking for fresh damage and use the result to decide whether to maintain, adjust, or end the intervention"
+          "Spot a hole in a leaf",
+          "Compare a photo of the same spot",
+          "Look at fresh leaves along all three rows",
+          "Deal with the affected plants",
+          "Check for change the next day"
         ],
         "diagramStepNotes": [
-          "A single leaf hole does not show that the entire crop is experiencing the same current pest problem; old and new damage need to be distinguished.",
-          "Seeing an insect does not mean the cause of the damage has been identified; identification needs to match the damage type, location, and continuing activity.",
-          "Prevention and environmental housekeeping are part of management, but without evidence a crate, corner, or facility should not be declared the pest source.",
-          "Action conditions depend on the specific crop, pest, stage, and health context; this example provides no universal number that can simply be reused.",
-          "Follow-up makes management a cycle: if damage continues, stops, or new information appears, the next action may change."
+          "Old damage can still be visible.",
+          "Two damaged leaves looked whole yesterday.",
+          "The fresh damage is limited to the plants by the box.",
+          "A volunteer takes away the visible caterpillars and visitors go round.",
+          "New or spreading damage would justify investigating again."
         ],
         "mapping": [
-          "Old holes with dried edges → past damage that does not automatically mean the current problem is still expanding.",
-          "Continuing fresh feeding near the entrance → a current change requiring further investigation and monitoring.",
-          "Active pests confirmed as consistent with the fresh damage → the key information linking identification to the current injury.",
-          "The local area meeting pre-established action conditions → the decision point at which observation moves into targeted control.",
-          "Follow-up markers still present on Saturday → checking results after control rather than treating one intervention as the end of the process."
+          "Yesterday’s photos → A baseline for what changed.",
+          "New damage elsewhere → A reason to decide again.",
+          "A local response and a second check → Act, then monitor the outcome."
         ],
-        "boundary": "Integrated pest management does not mean always using less pesticide, never using pesticide, or always waiting first. Some situations may require rapid action, but whether to act and what form of control to use should depend on pest identity, crop and growth stage, progression of damage, health context, and an established professional plan. A single leaf hole, an unidentified insect, or one act of environmental housekeeping cannot substitute for that information. This story provides no real pesticide, dose, safety interval, harvesting permission, food-safety certification, or complete crop-protection program.",
-        "reflection": "If the next inspection found the same number of old leaf holes but no fresh damage, while the previously confirmed pest activity had also disappeared, would you expect the manager to continue the same control or change the next decision first? Why?"
+        "boundary": "Holes can have several causes. Seeing no further damage does not establish what action caused it. Different plants and places can call for different judgment.",
+        "reflection": "What evidence would change your next decision if one bed had new damage and the others had looked the same all week?"
       },
       "references": [
         {
@@ -271,48 +253,43 @@
       "fieldTitle": "Crop and livestock production",
       "fieldTitleZh": "作物与畜牧生产",
       "mode": "mechanism-explainer",
-      "titleZh": "只剩一个评估名额",
-      "summaryZh": "奶牛育种组下一阶段只够评估一个候选。程知眼前，生产预测最高的一份资料，并没有在每一列都领先。",
+      "titleZh": "谁的番茄多留一年",
+      "summaryZh": "五篮比四篮多，但尝过番茄的人更愿意选四篮那排做冷菜。童芮得决定明年把正式试种的一排留给谁。",
       "storyParagraphsZh": [
-        "奶牛育种组的下一阶段预算被压缩，只够继续评估一个候选公牛资料。程知要在当天把名单交给负责人。候选A的生产性状遗传预测是+3，候选B只有+1；如果育种目标只看这一项，A显然更占优势。",
-        "可这轮筛选从一开始就不只关心生产。团队希望未来群体既保持生产改进，也不要把繁殖方向完全丢在一边，因此早在看到这两个候选前，就把本轮纸面目标写成“P+2F”。程知展开第二列：A的繁殖性状遗传预测是-1，B是+1。按同一个目标计算，A得到3+2×(-1)=1，B得到1+2×1=3。",
-        "这让名额真正变得难选。把资源给B，意味着暂时放弃继续追踪A更高的生产遗传预期；把资源给A，则意味着在唯一名额上牺牲团队事先给繁殖性状留下的权重。程知把两个候选的资料并排摊开，又看了一遍最初的目标页。",
-        "他最后把下一阶段评估名额留给B，同时把A完整保留在候选档案里。负责人来收名单，程知把写着“P+2F”的目标页也夹了进去，又在A的档案上记下暂缓评估的日期。",
-        "下午，资料管理员来收下一阶段文件。程知把B的资料装进唯一一个蓝色文件夹，把A夹回档案盒。关上盒盖前，他又看了一眼A那一列+3；那个单项优势仍然存在，只是没有拿到这一次唯一的评估名额。"
+        "最后一个学生投票时，把票折成小帐篷，立在只有四篮收成的番茄照片下。童芮已经把明年试种的卡片别在了五篮那张上。校花园只腾得出一整排，结果刚好和投票不一样。",
+        "两排一样长，同一周采熟果，能进厨房的左边四篮、右边五篮。叶阿姨从两边都挑了这天刚摘、成熟程度相近的果子，切进只写编号的小碟。十一人尝过之后，八人选了左边那排做冷菜，三人选右边。童芮等票投完才在照片上写票数。",
+        "“你给我炒菜，五篮当然都接。”叶阿姨把两张照片往冷盘边推。“不过这回我们给校庆选冷菜，只要三篮。”童芮又把那张种子卡摘了下来。她们先把一整排给左边的品种。靠围栏的两个空盆留给右边的品种，再摆两个对照盆种左边的品种。两种都只在今年这两排试过，她们明年还会再称一回、再尝一回。",
+        "有个孩子看见卡上的两个词，一个是“篮数”，一个是“味道”。他问能不能明年把两项都填得更好。童芮把卡后面的空白指给他看。她也想看看明年能不能找到一个。"
       ],
-      "overallZh": "这篇在讲：选择育种可以同时面对多个遗传目标，单项预测最高的候选不一定最符合预先定义的多性状目标；比较必须建立在可比的遗传评价和明确权重上。",
+      "overallZh": "五篮比四篮多，但尝过番茄的人更愿意选四篮那排做冷菜。童芮得决定明年把正式试种的一排留给谁。",
       "conceptNameZh": "选择育种的权衡",
       "explanationParagraphsZh": [
-        "本教学比较假设A和B属于同一品种、使用同一遗传评价基准，可靠性可比；生产P与繁殖F都已经标准化并统一成“越高越有利”的虚构遗传预测分。",
-        "教学目标P+2F在看到候选前已经确定，因此A=3+2×(-1)=1，B=1+2×1=3。这里不能把真实产奶公斤、繁殖天数等原始数值直接照加；真实多性状指数可通过合适系数处理单位和目标方向，还需考虑评价可靠性。",
-        "遗传评价描述的是对可遗传差异和未来群体表现方向的预测，不保证每个后代都实现同样结果。真实表型还受饲料、环境、年龄和管理等影响。两个候选在本例中出现的生产—繁殖权衡，也不能证明所有群体、所有性状之间都存在普遍负相关或必须互相牺牲。"
+        "选择育种要同时看生产、食用和其他性状。一批材料在产量上胜出，不保证在口味上也胜出。种植者要明确什么目标、哪项标准一定要过，并用更多季节和地块复核。童芮先做品种试种的选择，这还不是培育出一个新品种。"
       ],
       "moduleZh": {
-        "intro": "先明确育种目标，再只比较处于同一评价基准、尺度和可靠性条件下的多项遗传预测；单项最高分不能自动替代综合目标。",
-        "diagramTitle": "为什么生产预测最高的A，没有得到唯一的下一阶段评估名额",
+        "intro": "篮数和口味都要看",
+        "diagramTitle": "为什么换了试种名单",
         "diagramSteps": [
-          "固定本轮目标：同时考虑生产P与繁殖F，并在看到候选前确定教学权重P+2F",
-          "确认A、B来自同品种、同评价基准，P和F均已标准化为越高越有利且可靠性可比的预测分",
-          "记录候选A为P=+3、F=-1，候选B为P=+1、F=+1",
-          "按既定目标计算A=3+2×(-1)=1，B=1+2×1=3",
-          "把唯一下一阶段评估名额给综合目标得分更高的B，同时保留A较高生产预测这一机会成本"
+          "两排同时收果",
+          "记四篮和五篮",
+          "编号试吃",
+          "按校庆用途选择",
+          "另留对照下年再测"
         ],
         "diagramStepNotes": [
-          "权重代表预先定义的育种目标；若目标改变，排序也可能改变。",
-          "本例简化为同品种、同基准、可靠性可比且已统一方向与尺度的分数。真实指数需由系数处理不同单位与目标方向，并考虑评价可靠性，不能把原始数字照此直接相加。",
-          "这些数值是虚构标准化遗传预测，不是牛奶公斤、繁殖天数、货币收益或真实PTA。",
-          "A=1、B=3只说明在这个特定教学目标下的综合排序，不说明B在每一个性状上都优于A。",
-          "选择B意味着放弃本轮继续追踪A更高生产预测的机会；多性状选择本身就是在目标之间配置有限选择压力。"
+          "产量用同一周和相同排长作比。",
+          "可用的果按篮数记。",
+          "尝的人不知道小碟对应哪排。",
+          "试吃台的需求是三篮，也想挑口味。",
+          "第二年不把一个试验当作长期保证。"
         ],
         "mapping": [
-          "A的P=+3 → 较高的生产性状遗传预期。",
-          "A的F=-1 → 在本例统一方向下较不利的繁殖性状遗传预期。",
-          "B的P=+1、F=+1 → 单项生产不及A，但两项目标方向更均衡。",
-          "P+2F → 事先确定的教学育种目标，而不是看到候选后临时修改的公式。",
-          "唯一评估名额 → 让多性状取舍产生实际机会成本的有限资源。"
+          "两个番茄品种 → 可以比较的材料。",
+          "篮数与口味票 → 不同目标的实测结果。",
+          "下年多比较 → 检查结果在其他条件如何。"
         ],
-        "boundary": "本例中的+3、-1、+1和综合得分1、3均为虚构标准化遗传预测分，不是现实PTA、产奶量、繁殖天数或经济指数。只有在同品种、同评价基准、方向与尺度已统一且可靠性可比时，才有本例这种教学比较意义。选择育种改变的是未来群体的遗传预期，不保证每个后代的实际表现；环境、饲料、年龄与管理仍会影响表型。本例也不证明生产与繁殖性状在所有群体中普遍负相关，不提供现实配种或亲本选择处方。",
-        "reflection": "如果同样的两个候选被放进一个只重视生产、而不再给繁殖性状额外权重的育种目标中，你会预期排序可能怎样改变？这说明排序依赖什么？"
+        "boundary": "这次票数只反映当前小群体和两排。口味和产量都有环境影响，不能从中推断两项永远相抵。",
+        "reflection": "为社区烘焙挑一种面粉，如果一种更耐储存、另一种口感更好，会怎样把两个目标写在同一张比较表上？"
       },
       "referencesZh": [
         {
@@ -322,48 +299,43 @@
           "use": "支持奶牛遗传评价和PTA属于预测、应在适当品种与评价基准内比较并考虑可靠性，也支持用多性状指数按育种目标赋权而不是只凭一个性状选择亲本；本篇只借用这些一般遗传评价关系，所有候选与标准分均为虚构，不使用真实PTA，也不提供现实配种方案。"
         }
       ],
-      "title": "Only One Evaluation Slot Remained",
-      "summary": "The dairy breeding team can evaluate only one candidate in the next stage. The record with the highest production prediction does not lead in every column.",
+      "title": "Which Tomato Gets Another Year?",
+      "summary": "One row produced five baskets and another four. The smaller harvest wins the tasting vote. Nora has one full trial row for next year and has to pick what matters for the fair.",
       "storyParagraphs": [
-        "The dairy breeding team's budget for the next stage has been reduced, leaving enough resources to continue evaluating only one candidate bull record. Cheng Zhi has to submit the name that day. Candidate A has a production-trait genetic prediction of +3, while candidate B has only +1; if the breeding objective considered production alone, A would clearly have the advantage.",
-        "But this round of screening was never intended to focus on production alone. The team wants the future population to continue improving production without abandoning the fertility direction altogether, so before seeing these two candidates it had already defined the paper objective for this round as 'P+2F.' Cheng Zhi opens the second column: A's fertility-trait genetic prediction is -1, while B's is +1. Under the same objective, A scores 3+2×(-1)=1, while B scores 1+2×1=3.",
-        "That makes the single slot genuinely difficult. Giving the resources to B means temporarily giving up further evaluation of A's higher production genetic expectation; giving the resources to A means using the only slot while sacrificing the weight the team had deliberately assigned to fertility. Cheng Zhi lays the two candidate records side by side and looks again at the original objective sheet.",
-        "He gives the next-stage evaluation slot to B and keeps A's full record in the candidate archive. When the team leader comes for the list, Cheng Zhi includes the objective sheet marked “P+2F” and writes the date of the deferred evaluation on A's file.",
-        "That afternoon, the records administrator comes to collect the next-stage file. Cheng Zhi places B's material in the only blue folder and returns A's sheet to the archive box. Before closing the lid, he glances once more at A's +3 column. The single-trait advantage is still there; it simply did not receive the only evaluation slot available this time."
+        "The last pupil folded his vote into a tent and stood it below a photo of the tomatoes that had filled only four baskets. Nora had already clipped next year’s trial card to the five-basket photo. The school had room for one full row. The votes were going the other way.",
+        "The rows were the same length and the ripe fruit had been picked in the same week. Four usable baskets came from the left-hand row and five from the right. Mrs Lee picked similarly ripe tomatoes from both of that day’s baskets, cut them up and put them on saucers marked only with numbers. Eight of the eleven tasters chose the left-hand variety for a cold dish. Nora wrote the totals on the photos after the vote.",
+        "“I’d take all five baskets for cooking.” Mrs Lee pushed both photos toward the cold dishes. “But we’re choosing tomatoes for the fair’s tasting table. Three baskets is enough.” Nora took the trial card off the photo. They gave the four-basket variety the full trial row. In four spare pots by the fence, they would grow two plants of each kind for a side-by-side comparison. So far they’d tried the two varieties in just those two rows this year. They would weigh and taste them again the next.",
+        "A boy spotted the two headings on the card, “Baskets” and “Taste.” Could they get better at both next year? Nora pointed to the blank underneath. She wanted to see whether they could, too."
       ],
-      "overall": "This article explains that selective breeding can involve several genetic objectives at the same time. The candidate with the highest single-trait prediction is not necessarily the best fit for a pre-defined multi-trait objective, and the comparison requires genetic evaluations that are genuinely comparable and weights that are clearly specified.",
+      "overall": "One row produced five baskets and another four. The smaller harvest wins the tasting vote. Nora has one full trial row for next year and has to pick what matters for the fair.",
       "conceptName": "Selective breeding trade-offs",
       "explanationParagraphs": [
-        "This teaching comparison assumes that A and B belong to the same breed, use the same genetic-evaluation reference base, and have comparable reliability. Production P and fertility F have both been standardized and oriented so that higher values are favorable.",
-        "The teaching objective P+2F was fixed before the candidates were viewed, so A=3+2×(-1)=1 and B=1+2×1=3. Real milk kilograms, fertility days, or other raw trait values cannot simply be added as shown here. A real multi-trait index can use appropriate coefficients to account for units and goal directions, while evaluation reliability also needs consideration.",
-        "Genetic evaluation describes predictions about heritable differences and the expected direction of future population performance; it does not guarantee that every descendant will achieve the same result. Actual phenotype is also affected by feed, environment, age, management, and other factors. The production-fertility trade-off shown by these two candidates also does not prove that all populations or all traits have a universal negative genetic relationship or must always be sacrificed against one another."
+        "Selection in breeding weighs production, eating quality and other traits. A candidate that leads in yield need not lead in flavour. Set goals and minimum requirements and check the results in other plots or years. Nora is choosing which variety to examine next. She has not bred a new variety."
       ],
       "module": {
-        "intro": "Define the breeding objective first, then compare multiple genetic predictions only when they share an appropriate evaluation base, scale, direction, and reliability context; the highest single-trait score cannot automatically replace the overall objective.",
-        "diagramTitle": "Why Didn't A, with the Highest Production Prediction, Receive the Only Next-Stage Evaluation Slot?",
+        "intro": "Basket counts and tasting votes",
+        "diagramTitle": "Why the trial choice changes",
         "diagramSteps": [
-          "Fix the objective for this round: consider both production P and fertility F, with the teaching weight P+2F defined before viewing the candidates",
-          "Confirm that A and B are from the same breed and evaluation base, with P and F standardized so that higher is favorable and reliability is comparable",
-          "Record candidate A as P=+3 and F=-1, and candidate B as P=+1 and F=+1",
-          "Apply the pre-established objective to calculate A=3+2×(-1)=1 and B=1+2×1=3",
-          "Give the only next-stage evaluation slot to B, whose combined score better fits the objective, while retaining A's higher production prediction as the opportunity cost"
+          "Pick the two rows in the same week",
+          "Compare four and five baskets",
+          "Taste samples marked only with numbers",
+          "Choose for the fair’s tasting table",
+          "Keep a comparison for next year"
         ],
         "diagramStepNotes": [
-          "The weights represent the pre-defined breeding objective; if the objective changes, the ranking may also change.",
-          "This example simplifies the comparison to one breed and base, comparable reliability, and scores with a common scale and favorable direction. Real index coefficients must account for trait units and directions, and evaluation reliability needs consideration; raw values cannot simply be added as shown here.",
-          "These values are fictional standardized genetic predictions, not milk kilograms, fertility days, monetary returns, or real PTA values.",
-          "A=1 and B=3 describe only the ranking under this particular teaching objective; they do not mean B is superior to A in every trait.",
-          "Choosing B means giving up the opportunity to continue pursuing A's higher production prediction in this round; multi-trait selection allocates limited selection emphasis across objectives."
+          "The rows have the same length and picking week.",
+          "Only usable fruit counts toward the baskets.",
+          "Tasters do not know which row they are trying.",
+          "Three baskets will cover the tasting service.",
+          "Try both traits again under next year’s conditions."
         ],
         "mapping": [
-          "A's P=+3 → the higher genetic expectation for the production trait.",
-          "A's F=-1 → the less favorable fertility-trait genetic expectation under the common favorable direction used in this example.",
-          "B's P=+1 and F=+1 → lower production prediction than A but a more balanced direction across the two objectives.",
-          "P+2F → the pre-established teaching breeding objective, not a formula rewritten after the candidates were seen.",
-          "The single evaluation slot → the limited resource that turns the multi-trait comparison into a real opportunity-cost decision."
+          "Two tomato varieties → Two candidates to compare.",
+          "Basket counts and votes → Measured results on different goals.",
+          "A further trial → A check of how results hold elsewhere."
         ],
-        "boundary": "The values +3, -1, +1, and the combined scores 1 and 3 in this example are fictional standardized genetic prediction scores, not real PTA values, milk yield, fertility days, or an economic index. This kind of teaching comparison is meaningful only when candidates are from the same breed and evaluation base, trait directions and scales have been standardized, and reliability is comparable. Selective breeding changes expectations for the genetic direction of future populations; it does not guarantee the actual performance of every descendant, and environment, feed, age, and management still affect phenotype. This example also does not prove that production and fertility traits are universally negatively correlated and provides no real mating or parent-selection prescription.",
-        "reflection": "If the same two candidates were placed under a breeding objective that valued production alone and no longer gave extra weight to fertility, how might you expect the ranking to change? What does that reveal about what the ranking depends on?"
+        "boundary": "The votes describe these tasters and plots. Both traits can be affected by the environment, and these results do not imply that one always reduces the other.",
+        "reflection": "If choosing flour for a community bakery, how would you compare shelf life and how people like the bread when each option leads on a different goal?"
       },
       "references": [
         {
@@ -397,47 +369,42 @@
       "fieldTitle": "Horticulture",
       "fieldTitleZh": "园艺",
       "mode": "mechanism-explainer",
-      "titleZh": "照片里的最高枝",
-      "summaryZh": "繁殖展只差一张主照片就能送印。志愿者选中了最旺的新枝，顾遥却蹲下来寻找它的起点。",
+      "titleZh": "两棵树都叫红玉",
+      "summaryZh": "方瑶想找一棵表弟够得着的苹果树。果园里两棵高矮不同，挂牌却都写着红玉。",
       "storyParagraphsZh": [
-        "社区苗圃下周要布置繁殖展，顾遥只差一张主照片就能把展牌送去印刷。她特意选了一株教学样本：嫁接口还看得清，上面的枝条挂着一张来源标签，根系一侧也留着另一张。拍摄当天，两边都冒出了新枝，偏偏接口下方那一根长得最高、最抢镜。",
-        "志愿者已经蹲下来找角度，镜头里只剩那根旺枝和一片新叶。“用这一张吧，看起来最像成功。”顾遥没有回答，伸手顺着那根枝条一直找到它的起点。枝条从接口下方长出来，旁边正是根系一侧的标签；接口上方那枚刚展开的芽则靠近另一张来源标签。",
-        "她让志愿者先别按快门，把花盆转了半圈。新的构图里，嫁接口留在画面中央，两张标签分别出现在上、下两侧，那根最高的新枝也没有被裁掉。顾遥原来准备好的标题只有一句“新枝已经长出来了”，现在却显得太含糊：读者如果只看高度，根本不知道照片里最旺的枝条来自接口哪一边。",
-        "印刷因此推迟了一天。顾遥把新选的照片发给宣传同事，又在观察记录上写下上方萌芽的位置和日期。宣传同事把原来那张特写从版面里撤下，换上接口和两张标签都在画面中的照片，重新调整了标题的位置。",
-        "第二天下午，志愿者把新版展牌样张拿来。画面里最高的枝条仍然很显眼，但视线往下就能落到接口，再分别找到上下两张标签。顾遥把样张靠在花盆边比了一下。志愿者这次没有问哪根长得最快，只指着接口上方那枚芽说：“我们等的是这里，对吧？”顾遥把样张收进文件袋：“先把它从哪里长出来说清楚。”"
+        "果园开放前，方瑶替表弟试了一下。她踮脚去够高树上垂下来的果子，指头擦过最下面一片叶子。再往前几步，矮树上的苹果却刚到她的肩。她回到桌边拿起地图，发现两棵树都标着“红玉”。",
+        "她去问爷爷是不是把挂牌拿重了。爷爷从桌底找出苗圃留的两个吊牌。每个都印了两行字，上头写红玉，下头的名字却不相同。他指了指两棵树近地面的一条旧痕。那是不同来源的两段树当初接在一起的地方。",
+        "“所以这个矮的也是红玉？”方瑶指了指果子上方的枝梢。爷爷说，两棵能结果的上半部都来自红玉，那一段叫接穗。下半部带着根，叫砧木。两个吊牌的第二行写的就是两个不同的砧木。两株同岁，也种在同一排。爷爷指着矮树的吊牌说，苗圃选的是一种能让树长得较矮的砧木。",
+        "方瑶在两个“红玉”旁分别写上“高”和“矮”，又给矮的那棵补了一道从小门进来的路线。中午表弟跟地图走到树下。他把手往上一托，刚好接住最低的一只苹果。“这次不用抱我了。”"
       ],
-      "overallZh": "本篇用一株带清楚嫁接口和来源标签的教学样本说明嫁接与繁殖的一个入口：嫁接把接穗的芽或枝连接到相容砧木上，接穗形成上部生长部分，砧木提供根系；两部分通过愈合建立维管联系后成为一个可共同生长的植株系统，但仍保留各自来源的遗传身份。",
+      "overallZh": "方瑶想找一棵表弟够得着的苹果树。果园里两棵高矮不同，挂牌却都写着红玉。",
       "conceptNameZh": "嫁接与繁殖",
       "explanationParagraphsZh": [
-        "本例中，嫁接口上方带有接穗来源标签，接口下方和根系一侧带有砧木来源标签，因此可以根据可见新枝从接口哪一侧萌出，判断这根枝条属于接穗还是砧木。接穗来自目标来源植株，并保留其来源品种的遗传身份；砧木保留自己的遗传身份并提供根系，也可能影响树势等整株表现。嫁接把两个部分连接起来，并不是像种子杂交那样把它们混成一个新的杂交遗传身份。",
-        "嫁接要让相容、健康的两部分愈合，形成能输送水分和养分的组织连接，也就是维管联系。Texas A&M指出，接穗有时会在连接尚未建立时先萌芽。萌芽、愈伤组织和持续生长都可作为观察线索，但一张外观照片不足以确认内部连接及其长期稳定；砧木萌蘖也不能作为接穗生长的证据。本例只用接口位置和已知来源标签判断新枝来源，长期连接仍需后续观察。"
+        "嫁接果树的上部和带根的下部可以来自不同植株。接穗是主要长成上部和结该品种果实的部分，砧木提供根系，会影响长势和树体大小。两棵树的接穗同为红玉，砧木不同，因此都可以结红玉苹果，植株却有不同大小。"
       ],
       "moduleZh": {
-        "intro": "先用嫁接口位置和来源标签判断可见新枝来自接穗还是砧木，再把枝条来源与嫁接连接是否长期建立分开判断。",
-        "diagramTitle": "为什么最高的新枝不能自动代表上部接穗已经成功生长",
+        "intro": "看同一个果实名字时，别漏了苗圃标签上另一个名字。",
+        "diagramTitle": "两行字分别指果树的哪一部分",
         "diagramSteps": [
-          "确认教学样本具有清楚的嫁接口以及上部接穗、下部砧木两个来源标签",
-          "沿最高新枝回查其萌出位置，发现它来自嫁接口下方的砧木一侧",
-          "观察接口上方另有一枚来自接穗一侧的新芽，并在照片中同时保留接口和两张标签",
-          "用来源位置区分接穗上部与砧木根部的作用，同时说明两者保持各自遗传身份",
-          "把早期萌芽与长期嫁接成功分开，后续仍需观察愈合、维管连接和持续生长"
+          "对照两处牌子",
+          "看标签的第一行",
+          "辨认接穗和砧木",
+          "对比不同的第二行",
+          "用长势区别指路"
         ],
         "diagramStepNotes": [
-          "枝条高度、叶色或长势本身不能替代接口位置与来源记录。",
-          "接口下方的新枝属于砧木一侧，不能用作接穗已经旺盛生长的证据。",
-          "接口上方萌芽可以帮助判断可见枝条来源，但萌芽本身还不能证明内部连接已经长期建立。",
-          "接穗通常保留来源植株的遗传身份，砧木也保留自身身份；嫁接不是种子杂交。",
-          "有效长期连接涉及相容性、健康、愈合和维管连续，照片或外观不能单独完成这一判断。"
+          "一棵高一棵矮，都写红玉。",
+          "第一行写的是形成结果上部的品种。",
+          "旧痕上方主要是接穗，下方带根的是砧木。",
+          "标签的第二行是不同砧木，矮树的砧木会限制长势。",
+          "同一种苹果也可从较矮的树上够到，图上分别标高矮。"
         ],
         "mapping": [
-          "接口上方来源标签 → 接穗一侧及其来源身份。",
-          "接口下方根系标签 → 砧木一侧及其来源身份。",
-          "最高的新枝 → 从砧木一侧萌出的可见枝条，不代表接穗长势。",
-          "接口上方的新芽 → 来自接穗一侧的可见新生长，但不等于长期连接已确认。",
-          "主照片同时保留接口和两张标签 → 让观众先判断枝条来源，而不是只按外观猜测。"
+          "标签的上行 → 接穗的果实品种。",
+          "标签的下行 → 砧木来源及其长势影响。"
         ],
-        "boundary": "并非所有植物或所有接穗—砧木组合都能成功嫁接。长期成功需要相容性、健康材料、适当愈合并形成有效维管联系；早期萌芽、叶片展开、愈伤外观或照片都不能单独证明这一点。砧木可以影响树势等表现，因此也不能宣称嫁接后整株所有性状都只是接穗的简单复制，或果味、大小等一定不变。本篇不提供刀口尺寸、操作温湿度、时长、成活率、病害管理步骤或现实嫁接操作指导。",
-        "reflection": "如果新芽确定长在嫁接口上方，你已经能判断什么，又还不能据此判断什么？要讨论长期嫁接成功，还需要观察哪些变化？"
+        "boundary": "砧木是影响树体大小的因素之一。年龄、管理和环境也会改变树的高矮，单看高度无法确定上面是什么品种。",
+        "reflection": "同一个梨品种的两株树同龄同地但用的根不同。要问果实是哪种、长势可能有什么差别，分别核对标签哪一部分？能只凭高矮判断品种吗？"
       },
       "referencesZh": [
         {
@@ -453,47 +420,42 @@
           "use": "支持接穗作为来源植株的遗传复制部分、愈合组织进一步形成维管连接，以及接穗可能在嫁接连接尚未建立时先出现萌芽、砧木自身也可能萌蘖；本篇只借用这些形态、连接和判断边界，不采用来源中的刀口、温湿度、时间或成活率作为操作建议，也不凭照片确认内部维管连续。"
         }
       ],
-      "title": "The Tallest Shoot in the Photograph",
-      "summary": "The propagation exhibit needs one main photograph before it can go to print. A volunteer picks the most vigorous new shoot, while Gu Yao crouches down to trace its origin.",
+      "title": "Both Trees Say “Jonathan”",
+      "summary": "Bea wants to find an apple tree her cousin can reach. The orchard has two trees of different heights with the same name on the sign.",
       "storyParagraphs": [
-        "The community nursery is setting up a propagation exhibit the following week, and Gu Yao needs only one main photograph before the display panel can go to print. She deliberately chooses a teaching specimen on which the graft union is still clearly visible, with one source label attached to the upper shoot and another retained on the root side. On the day of the photo shoot, new growth has appeared on both sides, and the shoot below the union happens to be the tallest and most eye-catching.",
-        "The volunteer has already crouched down to find an angle, leaving only the vigorous shoot and one new leaf in the frame. “Let's use this one. It looks most like success.” Gu Yao does not answer. She follows the shoot all the way back to its point of origin. It emerges below the graft union, beside the label on the root side; the newly opening bud above the union sits near the other source label.",
-        "She asks the volunteer not to press the shutter yet and turns the pot halfway around. In the new composition, the graft union remains in the centre, the two labels appear above and below it, and the tallest new shoot is still visible rather than being cropped out. Gu Yao's original title had only said, “New growth has appeared.” Now it feels too vague: if readers look only at height, they have no way to know which side of the union produced the most vigorous shoot in the photograph.",
-        "Printing is delayed by one day. Gu Yao sends the new photograph to the communications colleague and adds the position and date of the upper bud to the observation record. The colleague removes the original close-up from the layout, replaces it with the image showing the union and both labels, and adjusts the title’s position.",
-        "The next afternoon, the volunteer brings over the revised display proof. The tallest shoot is still conspicuous in the image, but following it downward leads the eye to the union and then to the two labels above and below. Gu Yao holds the proof beside the pot. This time the volunteer does not ask which shoot is growing fastest. Instead, he points to the bud above the union. “This is the one we're waiting for, right?” Gu Yao slips the proof into the document pouch. “First make clear where it came from.”"
+        "Before the orchard opened, Bea tried something out for her cousin. She went up on her toes under the tall tree. Her fingers brushed the lowest leaf. A few steps away, there were apples on the short tree at shoulder height. Back at the table, she checked her map. Both trees were marked “Jonathan.”",
+        "She asked Grandad if he’d put out two of the same sign. He found the original nursery tags under the table. Both had “Jonathan” on the top line, but the names underneath differed. He pointed out an old seam near the ground on each tree. It was where two parts from different apple trees had been joined.",
+        "“So the short one really is Jonathan?” Bea pointed to the branches holding the fruit. Grandad said the upper part of both trees that made the apples came from Jonathan. That part was called the scion. The lower part with the roots was called the rootstock. The second lines on the tags named two different rootstocks. The trees were the same age and stood in the same row. Grandad pointed to the short tree’s tag. “The nursery chose a dwarfing rootstock for this one. It tends to keep the tree smaller.”",
+        "Bea wrote “tall” and “short” beside the two names, then added a path from the little gate to the short tree. At lunchtime her cousin followed the map and reached up. His hand came right up under the lowest apple. “You don’t have to lift me this time.”"
       ],
-      "overall": "This article uses a teaching specimen with a clearly visible graft union and source labels to introduce one aspect of grafting and propagation: grafting connects a bud or shoot from a scion to a compatible rootstock. The scion forms the upper growth, while the rootstock provides the root system. After healing establishes vascular continuity, the two parts function together as one growing plant system while retaining the genetic identity of their respective sources.",
+      "overall": "Bea wants to find an apple tree her cousin can reach. The orchard has two trees of different heights with the same name on the sign.",
       "conceptName": "Grafting and propagation",
       "explanationParagraphs": [
-        "In this example, the area above the graft union carries the scion-source label, while the area below the union and the root side carries the rootstock-source label. The visible point from which a shoot emerges can therefore be used to determine whether that shoot belongs to the scion or the rootstock. The scion comes from the target source plant and retains the genetic identity of that source variety. The rootstock retains its own genetic identity and provides the root system, while also potentially influencing traits such as plant vigour. Grafting connects the two parts; it does not combine them into a new hybrid genetic identity in the way seed hybridization can.",
-        "Grafting requires compatible, healthy parts to heal and form connected tissues that transport water and nutrients: a vascular connection. Texas A&M notes that a scion may sprout before a graft connection is established. Bud emergence, callus tissue and sustained growth can provide useful observations, but one outward photograph cannot establish the internal connection or its long-term stability. A rootstock shoot is also not evidence of scion growth. This example uses the union position and known source labels only to identify new-shoot origin; a lasting connection still requires further observation."
+        "A grafted fruit tree can have an upper part and a rooted lower part from different plants. The scion forms most of the upper part and carries the fruit variety. The rootstock provides the roots and can influence how big the tree grows. Both trees have Jonathan scions and can bear Jonathan apples, while their different rootstocks affect their size."
       ],
       "module": {
-        "intro": "First use the graft-union position and source labels to determine whether a visible shoot comes from the scion or the rootstock, then keep shoot origin separate from whether a durable graft connection has been established.",
-        "diagramTitle": "Why Doesn't the Tallest New Shoot Automatically Show That the Upper Scion Has Successfully Established?",
+        "intro": "The two lines on the nursery tag tell you about different parts of the tree.",
+        "diagramTitle": "What do the two lines on the tag name?",
         "diagramSteps": [
-          "Confirm that the teaching specimen has a clear graft union and separate source labels for the upper scion and lower rootstock",
-          "Trace the tallest new shoot back to its point of emergence and find that it comes from the rootstock side below the graft union",
-          "Observe a separate bud above the union on the scion side and keep the union and both labels visible in the photograph",
-          "Use the source positions to distinguish the roles of the upper scion and the rootstock while recognizing that each retains its own genetic identity",
-          "Keep early bud emergence separate from long-term graft success and continue observing healing, vascular connection, and sustained growth"
+          "Compare the trees and signs",
+          "Read the first line",
+          "Locate the scion and rootstock",
+          "Compare the second lines",
+          "Mark the difference on the map"
         ],
         "diagramStepNotes": [
-          "Shoot height, leaf colour, or apparent vigour cannot substitute for graft-union position and source records.",
-          "A new shoot below the union belongs to the rootstock side and cannot serve as evidence that the scion is growing strongly.",
-          "A bud above the union can help identify visible growth as coming from the scion side, but bud emergence alone does not prove that an internal connection has been durably established.",
-          "The scion normally retains the genetic identity of its source plant, and the rootstock retains its own identity; grafting is not seed hybridization.",
-          "A durable functional connection involves compatibility, health, healing, and vascular continuity, none of which can be fully established from a photograph or outward appearance alone."
+          "The tall and short trees both say Jonathan.",
+          "The first line names the variety that makes the fruit.",
+          "The old seam marks the join between the upper piece and the rooted lower piece.",
+          "The trees have different rootstocks. One keeps the tree smaller.",
+          "Visitors can reach apples of the same variety on the shorter tree."
         ],
         "mapping": [
-          "Source label above the union → the scion side and its source identity.",
-          "Root-side label below the union → the rootstock side and its source identity.",
-          "Tallest new shoot → a visible shoot emerging from the rootstock side, not evidence of scion growth.",
-          "New bud above the union → visible new growth from the scion side, but not confirmation of a durable connection.",
-          "Main photograph showing the union and both labels → lets viewers first determine shoot origin instead of guessing from appearance alone."
+          "Top line → Variety of the scion, which bears the fruit.",
+          "Bottom line → Rootstock, which can affect vigour and size."
         ],
-        "boundary": "Not all plants or all scion-rootstock combinations can be grafted successfully. Long-term success requires compatibility, healthy material, appropriate healing, and the formation of an effective vascular connection. Early bud emergence, leaf expansion, the appearance of callus, or a photograph cannot by themselves prove that this has occurred. Rootstocks can also influence characteristics such as vigour, so grafting does not mean that every whole-plant trait is simply copied from the scion or that fruit flavour, size, or other traits must remain unchanged. This article provides no cut dimensions, temperature or humidity settings, timing, success rates, disease-management steps, or real-world grafting instructions.",
-        "reflection": "If a new bud definitely emerges above the graft union, what can you now identify, and what can you still not conclude from that alone? What further changes would you observe before discussing long-term graft success?"
+        "boundary": "Rootstock is one influence on tree size. Age, care and growing conditions also matter, so the height alone cannot tell you the fruit variety.",
+        "reflection": "Two pear trees with the same fruit variety grow in the same place and are the same age, but have different roots. Which parts of the tags would you check for the fruit variety and for likely differences in vigour? Can you tell the variety from height alone?"
       },
       "references": [
         {
@@ -533,48 +495,42 @@
       "fieldTitle": "Horticulture",
       "fieldTitleZh": "园艺",
       "mode": "mechanism-explainer",
-      "titleZh": "院子两边",
-      "summaryZh": "植物展原本要在小院入口做对称陈列。第一次试摆到下午，林初发现相隔几步的两组盆栽并不一样。",
+      "titleZh": "左边还湿，右边干了",
+      "summaryZh": "两盆花摆在图书馆门的两边，看着对称。傍晚往土上一摸，一边湿，另一边干了。",
       "storyParagraphsZh": [
-        "周末植物展要占用一座不大的内院，林初想让入口两边各摆一组盆栽，进门就能看到整齐的对称效果。地区天气预报并没有显示什么异常，她以为两个位置相隔不过几步，差别不会太大。第一次试摆到下午，靠玻璃墙的一组却先显得疲软。",
-        "她没有马上给这个现象找一个单一原因。第二天，林初从同一批展示植物里挑出两组原本就使用相同规格容器、同批基质并有相近日常浇水记录的盆栽，再放回两个位置。她要看的不是哪一株为什么萎蔫，而是这两个位置在展览时段里会不会反复呈现不同条件。",
-        "接下来几个时段里，位置差异一次次出现。玻璃墙一侧下午受直射光更久，同时风感较弱；入口转角一侧较早进入建筑阴影，空气流动也更明显。两边盆面的干燥节奏也常常不同。林初没有把这些现象压成一个单独原因，只在平面图上分别记下阳光、阴影、风和盆面状态什么时候出现变化。",
-        "原来的对称方案因此被她拆开。主入口展示组被调整到下午较早进入阴影的那一侧，玻璃墙旁减少盆数，并留出工作人员查看的通道。入口失去了左右完全对称的效果，工作人员也多了一段巡查路线。林初把这段绕行画到展期值班表上，交给接班的同事。",
-        "开展第一天下午，玻璃墙的亮边慢慢爬过地砖，停在原先准备放第二排盆栽的位置。林初低头看了一眼记录板上的时间，在那一格画上短线，又把旁边一只备用展盆移到新布置图标出的空位。旧的对称布置图还压在板夹最下面。"
+        "图书馆门口的两盆花是照着大厅照片摆的，一边一盆，正好对称。傍晚，夏豆要把水壶带回值班室，听见姐姐杨玲叫他等一下。杨玲把手指探到两盆的土面。左边还湿，右边已经干得泛白。",
+        "夏豆说他从同一只壶里给两边都浇过。第二天读书会还要用这个门，杨玲想弄明白是不是摆法出了差别。她挑的是同一批、同样盆和土的两盆。隔天一早，两人给两盆各浇同样多的水，把各自从什么时候晒到太阳记下来。",
+        "午后两点，左边已经钻到屋檐的影子里。右边靠砖墙，太阳照到晚一些，手伸过去还能摸到墙是暖的。夏豆来拿水壶，两边的土又是一湿一干。次日杨玲把两盆换位，一早又各浇同样多。这一次，先干的还是砖墙边那盆。她在小本上只记了两件看得见的事，那侧日照久些，土面也早干些。砖墙和阳光各起多大作用，她还说不准。",
+        "下一场读书会前，杨玲把两盆花都挪到下午能遮阴的位置。门口不再对称，给看书的人倒多了一点站着等朋友的地方。夏豆蹲下来，把那只水壶沿墙往里推了推，让出一条路。"
       ],
-      "overallZh": "这篇在讲：同一个地区天气背景下，相隔很近的位置仍可能因为建筑、遮阴和气流等条件形成不同的局部环境，植物实际经历的光、水热和风并不一定相同。",
+      "overallZh": "两盆花摆在图书馆门的两边，看着对称。傍晚往土上一摸，一边湿，另一边干了。",
       "conceptNameZh": "微气候",
       "explanationParagraphsZh": [
-        "地区天气与院子里的局部差异可以同时正确。建筑墙面、遮阴时序、地面和周围植被会改变局部受光与热交换，墙角、开口和障碍物会改变气流；这些因素又会与盆体和水分交换一起影响植物实际经历的环境。因此相隔几步的位置也可能在同一时段出现不同条件。",
-        "例如，建筑遮阴会在遮挡时段减少到达盆栽的直射太阳辐射，从而改变热量输入；这能解释位置条件为何不同，却不能单凭这一点确定某株萎蔫的原因。",
-        "本故事的重复观察只支持‘这些展览时段里两个位置的环境条件反复不同’，不能证明某次萎蔫只有一个原因，也不能推出四季永久保持同样差异。光照更久和风更弱同时出现，也不能单独把任何一项宣布为全部变化的原因；盆栽初始状态、根部、水分历史等仍可能影响表现。"
+        "微气候是很小范围里的气候条件，哪怕在同一个院子，遮阴、围墙、通风、湿度和温度也可能不同。图书馆门口的两盆花换过位置，仍是砖墙旁先干。在这几天的观察中，砖墙一侧日照较久、土面变干较快。日照和墙面等条件一起变化，不能看一次对比就给它们分别定出作用。"
       ],
       "moduleZh": {
-        "intro": "把地区天气作为大背景，再观察建筑、遮阴和气流如何让相邻位置形成不同的局部条件；重复位置差异比一次植物反应更能支持摆位判断。",
-        "diagramTitle": "为什么同一个小院、同一天气下，两组相邻盆栽仍可能经历不同环境",
+        "intro": "同一院子里，记录两处在同一时段各会发生什么。",
+        "diagramTitle": "图书馆门边的两处小环境",
         "diagramSteps": [
-          "从同一批植物中选择原本就较可比的匹配盆栽，分别放到玻璃墙侧和入口转角侧",
-          "在多个展览时段重复记录两处何时受直射光、何时进入阴影以及空气流动是否明显",
-          "同时观察两处盆面状态的变化节奏，但不把它单独当成某种病因或水分诊断",
-          "发现玻璃墙侧在这些时段反复受光更久且风较弱，转角侧较早遮阴且空气流动更明显",
-          "据此调整展盆数量、主入口展示位置和巡查路线，同时继续把该安排视为特定展期条件下的选择"
+          "发现土的差别",
+          "让比较条件接近",
+          "记录两边的日照",
+          "让两盆交换位置",
+          "按观察结果重摆"
         ],
         "diagramStepNotes": [
-          "使用原本就较匹配的盆栽是为了减少明显初始差异，不等于排除了所有植物个体差异。",
-          "重复观察支持的是位置条件差异，不是用一次萎蔫确认单一因果。",
-          "盆面变化会受光、风、容器、基质、植株和水分历史等多项因素影响。",
-          "光照更久与风较弱在故事中同时出现，不能分别宣称任何一项单独造成全部植物反应。",
-          "展期摆位可以随季节、天气和现场变化重新评估，不是永久园区分区规则。"
+          "离得很近，同一时刻一盆土偏干，另一盆偏湿。",
+          "同批同盆同土，给相同的水量。",
+          "一边较早进影子，砖墙一侧继续受日照。",
+          "交换后继续同样浇水，仍是砖墙位置先干。",
+          "两盆放到下午能遮阴的位置，门口放弃对称。"
         ],
         "mapping": [
-          "玻璃墙一侧 → 在本次展览观察时段内受直射光较久、风感较弱的位置。",
-          "入口转角一侧 → 较早进入建筑阴影且空气流动更明显的位置。",
-          "地区天气预报 → 描述较大尺度天气背景，并不否定院内小尺度差异。",
-          "取消完全对称陈列 → 因局部条件不同而付出的空间与视觉代价。",
-          "记录板与巡查路线 → 用重复观察继续检查局部条件，而不是一次性永久定区。"
+          "屋檐、砖墙和日照 → 影响小范围环境的条件。",
+          "换盆不换位置差异 → 这几次观察中，差异更跟位置走。"
         ],
-        "boundary": "微气候描述的是比地区天气尺度更小的局部环境差异，不意味着附近天气站错误。建筑、地形、遮阴、地面、植被和气流都可能改变植物经历的光照、热交换和水分条件，但一次萎蔫、一次盆面干燥或单一位置观察都不能排除根部、浇水、基质或初始植株差异。地域朝向经验也不能无条件推广到全球。本篇不提供防霜、灌溉、病害诊断、永久分区或园艺工程参数。",
-        "reflection": "如果同一个展区换到另一个季节，太阳路径和盛行风方向都发生变化，你会继续沿用这次的摆位，还是重新观察两个位置？这说明微气候判断为什么需要时间和情境？"
+        "boundary": "测试只覆盖这几天和这两个位置。风、温度和水分也可能随季节变化。对照能说明位置差异，但未单独拆出每个因素。",
+        "reflection": "学校入口放着同批两盆花，一侧下午常干，另一侧慢。怎样判断是位置造成的差异，还是盆本身不同？两侧日照和风都不一样，能否仅凭这些观察认定唯一原因？"
       },
       "referencesZh": [
         {
@@ -590,48 +546,42 @@
           "use": "支持地区气候背景与园内小尺度差异并存，并支持通过建筑、遮阴、风口、地形和季节变化观察局部条件；本篇只借用位置评估逻辑，不提供现实防霜、灌溉参数、病害诊断或合规设计。"
         }
       ],
-      "title": "Two Sides of the Courtyard",
-      "summary": "The plant exhibition is meant to have a symmetrical courtyard entrance. By the afternoon of the first trial, Lin Chu notices a difference between two groups of pots just a few steps apart.",
+      "title": "Still Damp on the Left",
+      "summary": "There’s one pot on either side of the library door. By evening one still feels damp and the other is dry.",
       "storyParagraphs": [
-        "A weekend plant exhibition will occupy a small courtyard, and Lin Chu wants to place one group of potted plants on each side of the entrance for a clean symmetrical view. The regional weather forecast shows nothing unusual, and she assumes that two spots only a few steps apart will not differ much. By the afternoon of the first trial arrangement, however, the group beside the glass wall looks tired first.",
-        "She does not immediately assign a single cause to the observation. The next day, Lin Chu selects two groups from the same batch of display plants that already use containers of the same specification, the same batch of growing medium, and have similar routine watering records, and places them back in the two positions. What she wants to see is not why one particular plant wilted, but whether the two locations repeatedly present different conditions during the exhibition period.",
-        "Over the next several observation periods, the location differences recur. The glass-wall side receives direct afternoon sunlight for longer and at the same time feels less windy; the entrance-corner side enters building shade earlier and has more noticeable air movement. The drying pattern at the pot surface also often differs between the two sides. Lin Chu does not compress these observations into a single cause. On the floor plan, she separately records when sunlight and shade shift, when airflow is more noticeable, and when the pot surfaces change.",
-        "She breaks up the original symmetrical arrangement. The main entrance display group moves to the side that enters shade earlier in the afternoon. Beside the glass wall, she reduces the number of pots and leaves a passage for staff to inspect them. The entrance loses its perfect symmetry, and staff have a longer inspection route. Lin Chu marks the extra loop on the exhibition duty sheet and hands it to the colleague taking the next shift.",
-        "On the first afternoon of the exhibition, the edge of the sunlit patch beside the glass wall slowly moves across the paving and stops at the place where the second row of pots had originally been planned. Lin Chu glances at the time on her record board, marks that box with a short line, and moves a nearby spare display pot into the empty position shown on the revised layout. The old symmetrical plan remains underneath the clipboard."
+        "The pots outside the library had been set out to match the photo in the hall. One on each side, perfectly even. Towards evening Noah was about to take the watering can back to the desk when his sister Rosa called him over. She brushed her fingers over the two soil surfaces. The left one was still damp. The right was dry and pale.",
+        "Noah said he’d watered them both from the same can. The book group was due the next day, and Rosa wanted to know whether the position made a difference. She’d picked the pots from one delivery. They matched, right down to the pot and the soil. Next morning they gave each the same amount of water and noted when the two sides were in sun.",
+        "At two, the left pot was under the shadow of the eaves. Sun stayed longer on the brick side, and the wall still felt warm to the touch. When Noah came for the watering can, one pot felt damp and the other dry again. The next day Rosa swapped the pots and watered them equally again that morning. The pot by the bricks still dried out first. She wrote down two things she could see for herself: that side got sun for longer and the soil surface dried sooner. She couldn’t yet say how much the wall and the sun each contributed.",
+        "Before the next book group, Rosa moved both pots to where they’d be in the shade in the afternoon. The doorway wasn’t symmetrical any more, but there was a little more room for readers to wait for a friend. Noah crouched and slid the watering can in against the wall to leave a way through."
       ],
-      "overall": "This article explains that under the same regional weather background, nearby locations can still develop different local environmental conditions because of buildings, shade, and airflow, so plants may not experience the same light, heat-and-water conditions, or wind even when they are only a few steps apart.",
+      "overall": "There’s one pot on either side of the library door. By evening one still feels damp and the other is dry.",
       "conceptName": "Microclimate",
       "explanationParagraphs": [
-        "Regional weather and local differences within a courtyard can both be correct. Building surfaces, the timing of shade, the ground, and surrounding vegetation can alter local exposure to light and heat exchange, while corners, openings, and obstacles can alter airflow. These factors also interact with containers and water exchange to shape the environment plants actually experience. Locations only a few steps apart can therefore differ during the same period.",
-        "For example, building shade reduces the direct solar radiation reaching a pot while it is shaded, changing the heat input. That explains one way locations can differ, without establishing the cause of a particular plant's wilting.",
-        "The repeated observations in this story support only the conclusion that the two locations repeatedly differed during these exhibition periods. They do not prove that a particular episode of wilting had a single cause, nor do they show that the same differences will persist unchanged through every season. Longer sunlight exposure and weaker airflow also occurred together, so neither one can be declared by itself to explain all of the observed changes; initial plant condition, roots, watering history, and other factors may still affect plant response."
+        "A microclimate is the set of climate conditions in a small area. Shade, walls and moving air can make nearby spots differ in light, temperature or moisture. At the library, the pot by the bricks dries first even after they swap the pots. That spot gets longer sun and dries sooner on the observed days. Several things differ about the two spots, so the comparison doesn’t show how much each one contributes."
       ],
       "module": {
-        "intro": "Treat regional weather as the broader background, then observe how buildings, shade, and airflow create different local conditions at nearby positions; repeated location differences support placement decisions more strongly than a single plant response does.",
-        "diagramTitle": "Why Can Two Nearby Groups of Potted Plants Experience Different Conditions in the Same Courtyard and the Same Weather?",
+        "intro": "Look at both spots at the same time and see what each one does throughout the day.",
+        "diagramTitle": "Two small climates by the library door",
         "diagramSteps": [
-          "Select already comparable groups of potted plants from the same batch and place them at the glass-wall side and the entrance-corner side",
-          "Across several exhibition periods, repeatedly record when each location receives direct sunlight, when it enters shade, and whether airflow is noticeable",
-          "At the same time, observe the pattern of change at the pot surface without using it alone as a diagnosis of water status or disease",
-          "Observe that during these periods the glass-wall side repeatedly receives longer sunlight and weaker airflow, while the corner side enters shade earlier and has more noticeable air movement",
-          "Use those repeated location differences to adjust pot numbers, the main entrance display position, and the inspection route, while treating the arrangement as a choice for this particular exhibition period"
+          "Notice the contrast in the soil",
+          "Make the pots comparable",
+          "Watch the light on both sides",
+          "Swap the pots",
+          "Arrange them using what you saw"
         ],
         "diagramStepNotes": [
-          "Using plants that were already relatively well matched reduces obvious initial differences but does not eliminate all individual plant variation.",
-          "Repeated observation supports a difference between locations; it does not use one episode of wilting to prove a single cause.",
-          "Pot-surface change can be influenced by light, airflow, the container, growing medium, the plant, and watering history.",
-          "Longer sunlight and weaker airflow occur together in the story, so neither can be claimed separately to cause the entire plant response.",
-          "The exhibition layout can be reassessed as season, weather, and site conditions change; it is not a permanent zoning rule for the garden."
+          "The pots sit a few steps apart, but at the same time one feels damp and the other dry.",
+          "The plants, pots and soil match, and each gets the same amount of water.",
+          "One side goes into shade earlier. The sun stays longer by the bricks.",
+          "Water again after swapping. The pot by the brick wall dries first again.",
+          "Move both to afternoon shade, giving up the symmetrical display."
         ],
         "mapping": [
-          "Glass-wall side → a location that, during the observed exhibition periods, receives direct sunlight for longer and has weaker perceived airflow.",
-          "Entrance-corner side → a location that enters building shade earlier and has more noticeable air movement.",
-          "Regional weather forecast → the broader-scale weather background, which does not rule out small-scale differences within the courtyard.",
-          "Giving up perfect symmetry → the spatial and visual trade-off made because local conditions differ.",
-          "Record board and inspection route → continued repeated observation of local conditions rather than a one-time permanent classification."
+          "Eaves, bricks and sunlight → Features that shape a small local climate.",
+          "Same pattern after the swap → The difference follows the location over the days observed."
         ],
-        "boundary": "Microclimate describes local environmental differences at a smaller scale than regional weather and does not imply that a nearby weather station is wrong. Buildings, topography, shade, ground surfaces, vegetation, and airflow can all change the light, heat exchange, and water conditions experienced by plants, but one episode of wilting, one instance of a dry pot surface, or one location observation cannot exclude root conditions, watering, growing medium, or initial plant differences. Rules of thumb about orientation are also not universally transferable across regions. This article provides no frost-protection parameters, irrigation settings, disease diagnosis, permanent zoning rule, or horticultural engineering specification.",
-        "reflection": "If the same exhibition area were used in another season and both the sun path and prevailing wind direction had changed, would you keep the same placement or observe the two positions again? What does that suggest about why microclimate judgments depend on time and context?"
+        "boundary": "This compares two places on a few days. Wind, heat and moisture may change over the seasons. The trial shows a location difference without isolating the effect of every factor.",
+        "reflection": "Two plants from the same batch sit by a school entrance. The pot on one side often dries by afternoon; the other takes longer. How could you check that the difference follows the location? Sun and wind both differ. Can you tell from this alone which is the only cause?"
       },
       "references": [
         {
@@ -670,35 +620,29 @@
       "fieldCode": "0812",
       "fieldTitle": "Horticulture",
       "fieldTitleZh": "园艺",
-      "title": "The Calendar Was Not Late",
-      "titleZh": "日历没有迟到",
-      "summary": "The orchard receives its hives on the same date every year; when blossom opens early, the bees arrive exactly on time beneath falling petals.",
-      "summaryZh": "果园每年都在同一天迎接蜂箱，那年梨花提前开放，蜂车准时到达时，枝头已经落满白瓣。",
+      "title": "The Poster Beat the Blossom",
+      "titleZh": "花还没开，海报先到了",
+      "summary": "Last year the magnolia already had open flowers on this date. This year the poster arrives to a tree full of closed buds.",
+      "summaryZh": "去年的这一天已经有玉兰开了。今年海报到了，窗外还是合着花苞。",
       "storyParagraphs": [
-        "White Creek Orchard followed a calendar left by the owner's grandfather: hives arrived on 12 April, flowers were thinned on 20 April, and late-frost precautions began in early May. For decades the dates rarely failed. Owner He Jia printed them on the shed wall so no one needed to look up and guess the season. Fixed bookings reduced coordination cost and had worked long enough to become invisible infrastructure.",
-        "One winter was unusually warm, followed by clear heat at the end of February. Pear branches filled with blossom before March ended, but the beekeeper arrived on the contracted 12 April. The hive cart entered exactly on time as white petals covered the ground. A later frost then damaged the early fruit, and autumn yield was less than half the usual crop. The hive rental and lost crop consumed the reserve intended for irrigation repairs.",
-        "He let the old contract expire and paid to build field observations into the next decision.",
-        "The delay cost him an early-booking discount. He trained workers to record standard stages rather than impressions such as 'spring feels early.' Dates, temperature accumulation, variety, and observer were kept together. Workers compared first bloom, peak bloom, and fruit set across varieties; a single early flower no longer triggered the whole plan.",
-        "He blamed the beekeeper for arriving late; the beekeeper pointed to the date in the contract. A naturalist opened years of records. Pear bloom responded to winter chilling, later warmth, and variety. Wild bees and other insects could follow different cues, while frost did not necessarily move earlier with flowering. The calendar had not been late, but dependent living events had moved apart. Degree-day models were treated as aids and recalibrated with observations, while frost risk remained a separate forecast and contingency.",
-        "The orchard began weekly standardized records of bud swelling, first and peak bloom, insect appearance, and frost dates, preserving long comparisons. Hive movement followed buds and short-term forecasts rather than the month alone. Early and late flowering resources remained at the orchard edge, reducing reliance on one delivery. Records improved prediction without removing uncertainty among varieties, sites, and years. Historical records were not discarded; they became a baseline against which shifts and mismatches could be tested. The second hive delivery was split into two windows, costing more transport but reducing dependence on one predicted date.",
-        "When the first pear flower opened the following March, He took down the old calendar. He drew a thin line through 12 April and wrote the current date in the first box of the flowering record. The erased date stayed readable."
+        "The spring poster arrived at the reading room while the magnolia was still covered in swollen buds. Ella unfolded the poster on the steps. There was a blank frame for a photograph of the tree outside. She’d tagged the same tree last year, and on this date there were already open flowers when she came to photograph it.",
+        "“We could use last year’s picture,” said June, who was on the desk. Ella wanted the children coming to make bookmarks to match the photograph to what was outside the window. When she had time on her way home, she went to look at the same tagged tree. If the petals were apart and she could see the middle, she wrote “yes.” If she saw only closed buds, she wrote “no.”",
+        "Monday was no. Tuesday was no too. On Wednesday she left early without looking and kept that box blank. When she came out of the side door on Thursday, a single magnolia flower had opened wide enough to see the middle. She took the photograph and noted that she’d seen one on Thursday.",
+        "They hung the poster low enough for the children to find the same branch from the window. One asked when it had opened. Ella pointed to Tuesday and Thursday. “None on Tuesday. One when I looked on Thursday. I wasn’t here on Wednesday, so I can’t say there wasn’t one then.” She tucked the two dated notes into the calendar. Next year she knew which days were worth going out to look before getting the poster ready."
       ],
       "storyParagraphsZh": [
-        "白溪果园沿用祖父留下的日历：四月十二日运来蜂箱，四月二十日疏花，五月初防晚霜。几十年里，这套日期很少出错。园主何嘉把安排印在工棚墙上，谁也不必再抬头猜季节。固定日期降低协调成本，又连续多年有效，久而久之便像无需检查的基础设施。",
-        "一个冬天异常温暖，二月末又连续晴热。梨花在三月底便开满枝头，可蜂农仍按合同在四月十二日抵达。蜂车准时驶进果园时，地上已经铺着白瓣。随后一场晚霜又伤了过早萌出的幼果，秋天收成不到往年一半。蜂箱租金和歉收耗掉原本维修灌溉的储备。",
-        "何嘉眼看旧供货合同到期，付钱把田间观察写进下一轮决策。",
-        "这次拖延让他失去提前预订折扣。他训练工人记录统一阶段，不再写“春天似乎早”。日期、积温、品种与观察者一起保存。工人按品种比较初花、盛花与坐果，不再由一朵早花启动全部安排。",
-        "何嘉责怪蜂农来迟，蜂农指着合同上的日期。自然观察员却翻出多年记录：梨树开花受低温积累、后续热量和品种影响，野蜂与昆虫还可能依赖不同线索，霜冻也不会随花期一起前移。日历没有迟到，彼此依赖的生命事件却已经错开。积温模型只作辅助，并用实测校准；霜冻风险仍有独立预报与预案。",
-        "果园开始每周记录芽膨大、初花、盛花、昆虫出现和霜日，并使用统一标准，保留长期比较。蜂箱调运改看花芽与短期预报，不再只看月份；园边也保留早晚开花的资源，减少完全依赖一次到车。记录帮助预测，却不能消除品种、地点和年份的不确定。旧日历没有被丢弃，而成为检验变化与错配的基线。蜂箱分两批到场，多付运输费，却减少对一个预测日期的依赖。",
-        "第二年三月，第一朵梨花打开。何嘉取下墙上的旧日历，在四月十二日旁画了一条细线，又把当天日期写在花期记录的第一格。被划过的旧日期仍然可辨。"
+        "阅览室的春花海报送来时，白玉兰还是一树鼓起来的花苞。许葭在台阶上把海报展开。上头留了一个空框，等她把院子那棵树的照片贴进去。去年挂牌的就是这同一棵树，日历上同一天，她来拍时枝头已经有花开了。",
+        "值班的沈姨问：“那就贴去年那张？”许葭想让今年来做书签的孩子自己把窗外的树和照片配起来。她下班前有空就绕过去看，每次都找挂牌的这一棵。花瓣张开、看得见花心，就在小样上填「有」；只有合着的花苞，就填「没有」。",
+        "周一是「没有」，周二也是。周三她走得早，没看，留了一格空。周四她从侧门出来，树上多了一朵能看见花心的玉兰。她拿相机拍了，又在台阶上记下周四看到一朵。",
+        "海报挂到低一点的地方，让孩子贴着窗沿就能找到同一根枝条。他们问花是什么时候开的。许葭指了指周二和周四：“周二还没开，周四我才看到。周三我没来，不能说它那天没开。”她把今年的两张记录夹进小日历。明年备海报时，她知道哪几天值得先到窗外看一眼。"
       ],
       "conceptName": "Phenology",
       "conceptNameZh": "物候学",
       "explanationParagraphs": [
-        "Phenology studies the timing of recurring life events such as flowering, migration, breeding, and leaf fall and their relationship with seasonal and year-to-year environments. Different organisms may respond to chilling, accumulated warmth, day length, moisture, genetics, and other cues, so environmental change can create mismatches. Standardized long-term observations reveal trends, but prediction remains specific to organism, site, and context."
+        "Phenology studies recurring events such as flowering or leafing and how their timing varies with seasons, conditions and years. Ella follows the same tree with one definition of an open flower and records yes or no on actual visits. No open flowers on Tuesday and a flower on Thursday put the opening between those visits. Wednesday was a missed visit, so there is no observation for it."
       ],
       "explanationParagraphsZh": [
-        "物候学研究开花、迁徙、繁殖、落叶等反复生命事件的时间，以及它们同季节和年际环境的关系。不同生物可能分别响应低温积累、热量、日长、水分和遗传等线索，因此环境变化会造成相互作用错配。标准化长期观察能揭示趋势，但预测必须针对物种、地点和情境。"
+        "物候学关注开花、发叶等重复发生的生命事件怎样随季节、环境和年份变化。许葭用同一棵树和一个统一的“已开放”标准，在每一次实际去看的日子记录有或没有。周二没有、周四第一次见到，说明开放发生在这两次观察之间；周三没去观察，不能写成没有。"
       ],
       "mode": "lens-fable",
       "status": "approved",
@@ -707,6 +651,54 @@
         "rewriteRounds": 2,
         "openCritical": 0,
         "openMajor": 0
+      },
+      "moduleZh": {
+        "intro": "给一个会重复出现的变化下个看得见的定义，再记你何时真的看到它。",
+        "diagramTitle": "一朵花是什么时候开的",
+        "diagramSteps": [
+          "认准同一棵树",
+          "约定「已开」怎么看",
+          "记录每一次访问",
+          "把遗漏日期留空",
+          "用相邻记录夹定范围"
+        ],
+        "diagramStepNotes": [
+          "同一棵挂牌树，可与去年日历上的记录比较。",
+          "花瓣打开并能看到花心，才记有开放花朵。",
+          "周一和周二只见花苞，周四见到开放。",
+          "周三没有巡视，留格而不能填无。",
+          "开放发生在周二观察和周四观察之间，精确时点未知。"
+        ],
+        "mapping": [
+          "花瓣打开可见花心 → 可重复观察的物候阶段。",
+          "最后一次无与第一次有 → 开放时点的观察范围。"
+        ],
+        "boundary": "只有访问过才知道当时有没有花。单株的一年或两年不证明变化原因，也不能概括到其他株或其他地点。",
+        "reflection": "同一株挂牌灌木，周一检查时没有花，周二没去，周三看到一朵；去年同日也有花。应怎样记开放范围？知道精确哪天或为什么变化吗？"
+      },
+      "module": {
+        "intro": "Choose an event you can recognise and keep track of the times when you actually go to look.",
+        "diagramTitle": "When did one flower open?",
+        "diagramSteps": [
+          "Find the same tree",
+          "Agree what counts as open",
+          "Record what each visit shows",
+          "Leave missed visits blank",
+          "Use the last no and the first yes"
+        ],
+        "diagramStepNotes": [
+          "A tag identifies the tree so observations can be compared with the previous year.",
+          "If the petals are apart and the centre is visible, the flower counts as open.",
+          "There are only buds on Monday and Tuesday. Thursday brings the first flower Ella sees.",
+          "Nobody checked on Wednesday, so it remains unknown.",
+          "Opening falls between the Tuesday and Thursday visits. The exact time is not known."
+        ],
+        "mapping": [
+          "Petals open with the middle visible → A recognisable stage in the plant’s life cycle.",
+          "The last no and first yes → Bounds on when the first opening occurred."
+        ],
+        "boundary": "An observation tells you what was present at the time of the visit. One tree over one or two years does not explain the reason for a change or tell you what happened to other trees.",
+        "reflection": "A tagged shrub has no open flowers when you visit on Monday. You miss Tuesday and see one on Wednesday. Last year there was also a flower on that date. What interval should you record for opening? Can you infer the exact day or the reason for a change?"
       }
     },
     {
@@ -717,48 +709,42 @@
       "fieldTitle": "Forestry",
       "fieldTitleZh": "林业",
       "mode": "mechanism-explainer",
-      "titleZh": "预留单的后半段",
-      "summaryZh": "木工坊想提前排好下一季的材料，许岑桌上的生长预测看起来也有余地。回复供料前，她又翻到了另一行记录。",
+      "titleZh": "第九条板凳先别写名字",
+      "summaryZh": "林地记着会长十二份，小杰先留了九张板凳卡。翻到下一行，才看见有些树也会自然死去。",
       "storyParagraphsZh": [
-        "社区木工坊正在排下一季的长桌订单，想先把教学林地未来可能提供的木料锁进生产表。许岑负责给出下一管理期能不能继续按计划移除9个活立木体积单位的建议。她桌上的预测表显示，这一拟议期从100个活立木体积单位开始，预计毛生长12；第一眼看去，9似乎还留着余地。",
-        "她正准备回复木工坊，看到预测表下面还有一行预计自然死亡4。许岑把三项变化放到同一个拟议期里：毛生长12先扣自然死亡4，得到净增长8；如果再按计划采伐9个同口径的活立木体积单位，预测期末就是100+12-4-9=99。她在“12”旁边重新写上“毛生长”，免得它以后被误读成已经扣过死亡的净增长。",
-        "木工坊已经按整期供料安排好了加工时段。许岑打电话把原来的整期锁量改成分段确认：加工档期先保留，后段从这片林地实际能确认多少，再根据后续资源信息更新。负责人得重新安排配料，部分材料来源也可能需要调整。",
-        "同事问，预测期末只比期初少1个单位，是否值得动已经排好的安排。许岑把预测表推过去：“算完这一期的体积，还得看接下来由哪些树补上。更新、林木大小和年龄，还有这些预测有多稳，都要一起看。”她把更新和林分结构资料放到预留单旁边，准备核对后半段供料。",
-        "傍晚，木工坊把新的生产表发回来。原来横跨整季的一条供料预留被拆成前后两段，后半段留着待确认标记。许岑把它和预测表夹在一起。屏幕上，前半段的加工档期仍在原来的位置。"
+        "周末活动的桌面上排着九张板凳卡。小杰在第九张旁边画了一棵树，奶奶每次到模型公园都喜欢选树下的座位。这个游戏里，每做一张凳子用一块木料牌。模拟林地的记录说，期初活树共有一百份木材体积，这一期估计长出十二份。他推出来九个小木块：“那还多三份呢。”",
+        "许岑掀开写着十二的翻页。底下还有一行，估计有些树会自然死去，活树的木材体积要少四份。小杰在写着「长出来的」那一栏摆了十二个木块，再取走四个。新增的活木材只剩八份。若从原有一百份再加这八份，给九张凳子各用一份，期末账上就只剩九十九份了。",
+        "“以后每一期都拿八份？”小杰已经在第九张卡上画好了奶奶的树。许岑让他翻到下一页，那里还有幼树的图。哪一些能长到补上老树的位置、下一期还能长多少，卡片都写着待查。就眼前这一期的估算，八份只够让活树总量与期初一样。",
+        "小杰把板凳卡分开。前八张排到公园地图旁边，第九张夹进下一期的透明袋，等新的调查卡回来再拿出来。他把袋子翻了个面，奶奶喜欢的那棵树朝外。"
       ],
-      "overallZh": "这篇在讲：判断可持续采伐不能只拿毛生长和计划采伐直接比较。必须在同一林地、时期和活立木体积口径下，把毛生长、死亡和采伐分开核算，再结合更新、林分结构与不确定性判断长期生产能力。",
+      "overallZh": "林地记着会长十二份，小杰先留了九张板凳卡。翻到下一行，才看见有些树也会自然死去。",
       "conceptNameZh": "可持续采伐量",
       "explanationParagraphsZh": [
-        "本例固定同一片林地、同一个拟议管理期和同一活立木体积口径，不另计林地面积、分类变化或其他转入转出。期初100、预计毛生长12、预计自然死亡4，则净增长12-4=8；若计划采伐9，预测期末100+12-4-9=99。",
-        "12是毛生长；如果资料给出的已是净增长，就不能再减一次死亡。9也指计划移除的活立木体积，不是加工后成品量，本例没有给木料加工得率。",
-        "从100到99只是单期库存预测，不是现实许可或长期不可持续的证明。持续供给还需足够更新、合适林分结构及对未来生长和死亡的判断。死亡和采伐是不同流量，死木仍可能留在生态系统中发挥作用。"
+        "同一个时期内，活木材存量等于期初，加毛生长，减自然死亡，再减取走的数量。游戏里 12−4＝8 是净增加量，取 9 后期末是 99。可持续供给要看多个时期，还要核对幼树能否补上、现有林木的大小和年龄结构以及未来变动。保持一期体积不变只是这个简化账目里的一项检查。"
       ],
       "moduleZh": {
-        "intro": "先固定同一林地、同一时期和同一活立木体积口径，再把毛生长、死亡和采伐分别放入库存变化，并把单期算术与长期生产能力分开。",
-        "diagramTitle": "为什么预计毛生长12，仍不能直接把9个单位的计划采伐视为长期可持续",
+        "intro": "看活树多出来的量时，把同一时期少掉的量也算进去。",
+        "diagramTitle": "第九张板凳用掉了什么",
         "diagramSteps": [
-          "固定拟议期初活立木体积为100单位，并确认所有变化都使用同一活立木体积口径",
-          "记录预计毛生长12单位，并确认这12尚未扣除自然死亡和采伐",
-          "扣除预计自然死亡4单位，得到本拟议期预计净增长8单位",
-          "再扣除计划采伐9单位，得到预测期末100+12-4-9=99单位",
-          "把99视为单期库存结果，再结合更新、林分结构和不确定性决定是否需要调整后续供给安排"
+          "写下期初的活木材",
+          "计入预计生长",
+          "扣去从活树中损失的量",
+          "再减准备取走的量",
+          "核对下一期可能补进什么"
         ],
         "diagramStepNotes": [
-          "如果林地边界、时间范围或活立木分类不同，数字不能直接放在同一库存账中比较。",
-          "毛生长与净增长不是同一个量；净增长若已经扣除死亡，就不能再次减死亡。",
-          "自然死亡与采伐必须分开记录；死亡木材不因此自动成为额外可采量。",
-          "计划采伐9指同一活立木体积口径下的计划移除量，不等于9单位加工后木料或成品产量。",
-          "预测期末99既不自动证明长期不可持续，也不证明长期可以维持固定采伐；长期判断还需要更新和结构信息。"
+          "模型林地开始时有一百份。",
+          "新增预期是十二份，还未扣死亡。",
+          "预计自然死亡四份，净增长八份。",
+          "取走九份，期末账上是九十九。",
+          "下一期的生长和幼树补充仍需调查，板凳卡先留。"
         ],
         "mapping": [
-          "期初100 → 拟议期开始时同一固定林地内的活立木体积。",
-          "毛生长12 → 拟议期内预计新增的活立木体积，尚未扣死亡。",
-          "自然死亡4 → 从活立木库存中退出的预计死亡量，与采伐分开。",
-          "计划采伐9 → 同一活立木体积口径下拟议移除的量，不是加工成品量。",
-          "分段确认供料 → 把单期库存预测与更新、结构等后续信息连接到实际排程。"
+          "十二份新增减四份自然死亡 → 净增长。",
+          "净增长再减九份取出 → 这期活木材存量的变化。"
         ],
-        "boundary": "本例中的100、12、4、9和99均为虚构教学预测，不是实测林业数据或现实采伐许可。可持续采伐量关注的是不削弱长期生产能力的持续供给，但单期库存持平或接近持平都不足以证明更新、生物多样性或林分结构良好。若输入数据是净增长而非毛生长，死亡不得重复扣除。枯死木在生态系统中仍可能具有其他作用，本篇也不提供现实清理、采伐或经营操作指导。",
-        "reflection": "如果新表上写的是“净增长8”，并已扣除自然死亡4，你会怎样计算计划采伐9后的存量？为什么不能再把4减一次？"
+        "boundary": "游戏里的八份是一期估算出的净增长。即便取同样数量使存量暂时持平，也不能推出持续供给足够或生态条件可以维持。",
+        "reflection": "模型林地期初活木材 60 份，预计长 9 份，自然死去 3 份，做模型家具取走 7 份。期末是多少？只把取量减到 6 能证明以后一直这样可行吗？"
       },
       "referencesZh": [
         {
@@ -768,48 +754,42 @@
           "use": "支持区分毛生长、死亡与净增长，并支持把持续生产能力与再生更新、林分结构等长期条件联系起来；本篇只借用这些森林清查口径与长期供给原则，不把100、12、4、9、99等虚构教学数字称为Iowa报告数据，也不据此给出现实采伐量。"
         }
       ],
-      "title": "The Second Half of the Reservation",
-      "summary": "The workshop wants to plan next season’s materials, and the growth projection on Xu Cen’s desk seems to leave room. Before confirming supply, she notices another line.",
+      "title": "Leave the Ninth Bench for Now",
+      "summary": "The woodland is due to grow twelve units, and Leo has nine bench cards. Then he turns the page and sees how much live wood may be lost.",
       "storyParagraphs": [
-        "The community woodworking shop is scheduling its next season of long-table orders and wants to lock into its production plan the timber that the teaching forest may be able to provide. Xu Cen is responsible for advising whether the next management period can still include the planned removal of 9 units of live-tree volume. The projection sheet on her desk shows that the proposed period begins with 100 units of live-tree volume and is expected to have gross growth of 12. At first glance, 9 seems to leave some room.",
-        "She is about to reply to the workshop when she notices another line on the projection sheet: projected natural mortality of 4. Xu Cen places the three changes within the same proposed period. Gross growth of 12 minus natural mortality of 4 gives net growth of 8; if 9 units of live-tree volume on the same accounting basis are then harvested as planned, the projected ending volume is 100+12-4-9=99. Beside the '12,' she writes 'gross growth' again so that it will not later be misread as net growth that already excludes mortality.",
-        "The woodworking shop has already scheduled processing time around the full-period supply arrangement. Xu Cen calls to change the original locked quantity to staged confirmation: the processing slot stays reserved, while the amount that can later be confirmed from this forest will be updated as further resource information arrives. The manager has to revise the material schedule and may need to adjust some material sources.",
-        "A colleague asks whether it is worth changing an established arrangement when the projected ending volume is only 1 unit below the opening volume. Xu Cen pushes the projection sheet across the desk. “After calculating this period’s volume, we still need to see which trees will replenish it. Regeneration, tree sizes and ages, and how reliable these projections are all matter.” She places the regeneration and stand-structure material beside the reservation form to check the later supply section.",
-        "That evening, the woodworking shop sends back the revised production sheet. The supply reservation that once stretched across the season has been split into an early and a later section, with the second marked pending confirmation. Xu Cen clips it to the projection sheet. On the screen, the earlier processing slot remains in its original place."
+        "Nine bench cards stood in a row at the weekend activity. Leo drew a tree on the ninth card. Whenever his grandmother came to the model park, she picked a seat under a tree. In the game it took one block of wood to make a bench. The model woodland’s records showed a hundred units of wood in living trees at the start, and predicted another twelve units of growth this period. Leo pushed nine blocks towards the shop. “That leaves three.”",
+        "Estelle lifted the flap with the twelve on it. Underneath, the card said they expected to lose four units of live wood when some trees died naturally. Leo put twelve blocks in the column for new growth, then took four away. That left a net gain of eight units. Start with a hundred, add those eight and use nine for the benches, and the ledger would end at ninety-nine.",
+        "“Can we take eight every time, then?” Leo had finished drawing the tree on the ninth card. Estelle showed him the next page, where young trees were marked. The cards didn’t yet say which would grow big enough to replace the older trees, or how much the woodland would grow next period. With this estimate, taking eight only kept the amount of live wood level for this one period.",
+        "Leo split the bench cards. He set the first eight next to the park map and clipped the ninth into the clear pocket, ready for the next set of survey cards. He turned the pocket over so his grandmother’s tree faced out."
       ],
-      "overall": "This article explains that sustainable-yield reasoning cannot simply compare gross growth with planned harvest. Gross growth, mortality, and harvest must be accounted for separately within the same forest area, time period, and live-tree-volume basis, and long-term productive capacity also depends on regeneration, stand structure, and uncertainty.",
+      "overall": "The woodland is due to grow twelve units, and Leo has nine bench cards. Then he turns the page and sees how much live wood may be lost.",
       "conceptName": "Sustainable yield",
       "explanationParagraphs": [
-        "This example fixes one forest area, proposed management period and live-tree-volume basis, with no additional area, classification or other transfers. Opening volume 100, projected gross growth 12 and projected mortality 4 give net growth 12-4=8. With planned harvest 9, projected ending volume is 100+12-4-9=99.",
-        "The 12 is gross growth. If the input already reports net growth, mortality must not be deducted again. The 9 is planned live-tree-volume removal, not finished-product output; no wood-processing conversion yield is given.",
-        "The movement from 100 to 99 is one inventory projection, not a permit or proof of long-term unsustainability. Continued supply also needs sufficient regeneration, suitable stand structure, and assessment of future growth and mortality. Death and harvest are different flows; dead wood can remain in the ecosystem and play other roles."
+        "For the same period, the live wood left is the starting amount plus gross growth, less natural mortality and the amount removed. In the game 12 minus 4 gives a net gain of 8. Removing 9 leaves 99. A sustainable yield depends on more than one period and also on regeneration, the ages and sizes of trees, and how conditions change. Keeping the same volume for a single period is only one check in this simplified account."
       ],
       "module": {
-        "intro": "First fix the same forest area, time period, and live-tree-volume accounting basis. Then place gross growth, mortality, and harvest separately into the inventory change, and keep single-period arithmetic distinct from long-term productive capacity.",
-        "diagramTitle": "Why Doesn't Projected Gross Growth of 12 Automatically Make a Planned Harvest of 9 Long-Term Sustainable?",
+        "intro": "Count what the woodland loses in the same period as what it grows.",
+        "diagramTitle": "What the ninth bench would use",
         "diagramSteps": [
-          "Fix the proposed opening live-tree volume at 100 units and confirm that every change uses the same live-tree-volume basis",
-          "Record projected gross growth of 12 units and confirm that the 12 has not yet deducted natural mortality or harvest",
-          "Subtract projected natural mortality of 4 units to obtain projected net growth of 8 units for the proposed period",
-          "Then subtract the planned harvest of 9 units to obtain a projected ending volume of 100+12-4-9=99 units",
-          "Treat 99 as a single-period inventory result, then combine it with regeneration, stand structure, and uncertainty before deciding whether later supply arrangements need adjustment"
+          "Record the live wood at the start",
+          "Add expected growth",
+          "Subtract what dies naturally",
+          "Subtract what would be removed",
+          "Check future growth and young trees"
         ],
         "diagramStepNotes": [
-          "If forest boundaries, time periods, or live-tree classifications differ, the figures cannot simply be combined in the same inventory account.",
-          "Gross growth and net growth are not the same quantity. If net growth has already deducted mortality, mortality must not be deducted again.",
-          "Natural mortality and harvest must be recorded separately; dead trees do not thereby become additional harvestable volume.",
-          "The planned harvest of 9 is a planned removal measured on the same live-tree-volume basis, not 9 units of processed lumber or finished-product output.",
-          "A projected ending volume of 99 neither automatically proves long-term unsustainability nor proves that a fixed harvest can continue indefinitely; long-term judgment also requires regeneration and structural information."
+          "The model starts with 100 units.",
+          "Twelve units of new wood are expected, before losses.",
+          "Natural mortality takes four units out of the live stock. Net growth is eight.",
+          "Removing nine leaves 99 at the end of the period.",
+          "The next period needs another check of growth and young trees. Hold the bench card."
         ],
         "mapping": [
-          "Opening 100 → live-tree volume within the same fixed forest area at the beginning of the proposed period.",
-          "Gross growth 12 → projected addition to live-tree volume during the proposed period before mortality is deducted.",
-          "Natural mortality 4 → projected mortality leaving the live-tree inventory, recorded separately from harvest.",
-          "Planned harvest 9 → proposed removal on the same live-tree-volume basis, not processed-product output.",
-          "Staged supply confirmation → connecting the single-period inventory projection with later information on regeneration, structure, and other resource conditions."
+          "Twelve units of growth less four that die → Net growth.",
+          "Net growth less nine removed → The change in live wood this period."
         ],
-        "boundary": "The values 100, 12, 4, 9, and 99 in this example are fictional teaching projections, not measured forestry data or a real harvesting permit. Sustainable yield concerns continued supply without undermining long-term productive capacity, but a stable or nearly stable single-period inventory is not enough to prove adequate regeneration, biodiversity, or stand structure. If input data represent net growth rather than gross growth, mortality must not be deducted twice. Dead wood may continue to play other roles in the ecosystem, and this article provides no real-world guidance on removal, harvesting, or forest management operations.",
-        "reflection": "If a new sheet reports “net growth 8” after already deducting mortality 4, how would you calculate the inventory after planned harvest 9? Why must the 4 not be subtracted again?"
+        "boundary": "Eight units is an estimate for this one period. Taking exactly that amount would keep the amount of live wood level in the game. It would not establish a sustainable long-term yield or protection of other ecological conditions.",
+        "reflection": "A model woodland starts with 60 units of live wood. It is expected to grow 9 and lose 3 naturally, and 7 units are used for model furniture. How much is left? Would taking 6 instead show that this amount can be taken forever?"
       },
       "references": [
         {
@@ -844,48 +824,42 @@
       "fieldTitle": "Forestry",
       "fieldTitleZh": "林业",
       "mode": "mechanism-explainer",
-      "titleZh": "旧观察点的新树影",
-      "summaryZh": "下一季课程原本只需重印旧路线。沈禾提前踩点，却发现多年的草地观察站已经不再是记忆中的样子。",
+      "titleZh": "木桩还在，草地小了",
+      "summaryZh": "旧地图写着“开阔草地”。沈禾站在同一根木桩下举起取景框，一半都是灌木。",
       "storyParagraphsZh": [
-        "自然教育中心准备下一季的户外课程，沈禾想沿用一条已经走了多年的观察路线。其中一站一直叫“开阔草地”，学生会在那里比较低矮植物。可她提前去踩点时，原来的视野已经被灌木和几株幼树切成了几块，十几个学生再站在那里，很难看到旧记录里那片连续的草本。",
-        "她最初以为只是今年长得特别旺，便把历年的同一固定拍摄点找了出来。较早的相近季节照片里，土壤一直存在，原有多年生植物也没有全部消失；后来几年的记录中，木本幼株先零散出现在地块边缘，随后有一部分留下来并逐渐长大。照片里的变化并不是同一批草越长越高，而是地块里出现了新的成员。",
-        "沈禾继续往后翻，才看见真正改变她决定的一段过程。随着留下来的灌木和幼树冠幅扩大，原先明亮的地面出现了更多遮阴；一些过去铺得很开的喜光草本，在后来的同季节记录里只在较亮的空隙和边缘保持得更明显。也有新幼苗出现，有些早先的小木本又没有留下。她因此不再把这块地理解成“原来的草地只是长乱了”，而是把它看成同一地块里成员比例和分布正在改变。",
-        "她原来只需要把旧路线打印一遍，现在却把“开阔草地”那一站从大组活动中撤下来，改成少人数经过时观察多年变化；需要大面积比较草本的活动则移到另一处仍然开阔的地点。这样一来，课程要多走一段路，旧路线里连续多年的同地点活动也被打断了一部分。",
-        "正式带队前一天，沈禾把新路线卡夹到胸牌后面，又独自走到旧观察点。树影已经越过地上那块褪色的木桩标记，旁边一小片亮处仍长着低矮草本。她站在历年照片的取景位置拍下新的一张，没有拔掉木桩，只把路线卡上的箭头改向了下一站。"
+        "孩子们要画一整片草地，沈禾先从步道过去试一遍。旧地图写着“开阔草地”。她到了木桩旁，举起取景框。一半框进去的是灌木，剩下一半只有树枝下面很小一片草。",
+        "下午她从柜子里取出几摞照片。那一小块地多年前停了割草。自然教室每到春末都在木桩边朝同一个方向拍一张。最早那张，木桩后面是连成片的矮草。往后两年，边上多了几个带叶的小枝。照片旁的记录把旧草和新出现的灌木分开写，不是把草的高度量高了。",
+        "一些灌木继续长大，旁边出现了几株小树。还有几株早期出现过的小木本，在后几张里找不到。以前亮着的地面现在有一大片在枝叶下，仍成片的矮草多在边沿和亮处。只看今年的框，她会以为草比往年高了。把照片铺成一排，她才看出地块里留下的植物已经和早先不一样。",
+        "沈禾把画大面积草地的路线挪到还开阔的坡上。两队原本一起出发，现在要多走一段路。她也没拔掉旧木桩，给带队的人留下一小叠照片，请他们年年回到这个角度看。第二天有孩子把取景框贴到木桩上，指给沈禾看一小块亮处。“原来我们还看得到一点。”"
       ],
-      "overallZh": "这篇在讲：同一地块的群落组成会随着不同植物的存活、到达、建立和相互作用而改变；后来者形成的遮阴等条件又会影响哪些植物更容易继续存在。",
+      "overallZh": "旧地图写着“开阔草地”。沈禾站在同一根木桩下举起取景框，一半都是灌木。",
       "conceptNameZh": "生态演替",
       "explanationParagraphsZh": [
-        "本例用同一固定地点、相近季节的多年记录，区分“同一株长大”与“群落组成改变”。新出现的木本个体有一部分留下来，冠层扩大又改变近地受光，一些喜光草本的相对丰度和分布因而可能改变。",
-        "木本新个体可以来自后来到达的种子，也可以来自原有种子萌发或再生；仅凭这些照片，不能把其来源分开。",
-        "这些记录支持一种可理解的机制，但不能证明遮阴是唯一原因，也不能排除气候、管理历史或其他环境变化的作用。这里保留了土壤和原有根系，因此并非从裸地开始；后续路径也不必是单一直线，更不保证最终一定形成森林。"
+        "生态演替是同一片地方的生物群落随时间改变。旧地块停止割草后，照片与记录里陆续出现过去未记到的灌木和小树。有的留下长大，增加了枝叶下的阴影，低矮的草本后来更多集中在亮处。变化体现在有哪些成员和它们长在哪里。只看一年植株比较高，不能得到同样的结论。"
       ],
       "moduleZh": {
-        "intro": "先固定同一地点和相近季节，再追踪谁到达、谁建立、谁留下，以及这些成员如何改变后来者经历的条件。",
-        "diagramTitle": "为什么同一块地会从以草本为主，逐渐变成灌木和幼树更多",
+        "intro": "在同一个点、同一个季节比，留意有哪些植物增多或减少。",
+        "diagramTitle": "同一取景框里的植物怎样换了",
         "diagramSteps": [
-          "固定同一小地块和相近季节的多年记录，避免把季节差异或取景变化当成长期组成变化",
-          "观察到原有草本仍在，同时新的木本个体先后出现，其中一部分存活并逐渐长大",
-          "随着部分灌木和幼树长大，近地面出现更多遮阴和空间占用",
-          "在较暗条件下，一些喜光草本在地块中的相对丰度和分布减少，同时仍有新个体建立或消失",
-          "据此把变化理解为群落组成持续调整，而不是固定阶段表或必然通向某个最终群落"
+          "认准木桩旁的位置",
+          "对齐同季节旧图",
+          "找开始出现的新植物",
+          "比较枝叶下和亮处",
+          "留下位置继续观察"
         ],
         "diagramStepNotes": [
-          "同地点和相近季节能减少明显观察偏差，但不能排除所有气候、管理或其他环境因素。",
-          "种子到达不保证建立；原有种子也可能萌发，存活植物也可能再生。照片中的新个体不直接证明其种源来自地块之外。",
-          "遮阴只是本故事中可追踪的一种作用机制，不是唯一可能驱动因素。",
-          "这里描述的是同一地块内物种或功能群的相对丰度和分布变化，不是说原来的草本主动移动到亮处。",
-          "生态演替没有统一时间表，也不保证所有地点最后形成森林。"
+          "固定拍照点相同，视线仍朝同一个方向。",
+          "春末的照片让跨年比较少受常见季节差异影响。",
+          "在过去的矮草边，后来有灌木与小树。",
+          "近年的阴处草本少些，开阔的边沿仍能看到它们。",
+          "草地绘画活动另找地方，木桩用于回来看变化。"
         ],
         "mapping": [
-          "固定木桩与同一取景点 → 让多年记录指向同一地块。",
-          "后来出现并留下的木本个体 → 记录显示组成在改变，但没有直接确定其种源。",
-          "扩大后的灌木和幼树冠层 → 改变近地光照和空间条件。",
-          "喜光草本在亮处更明显 → 群落相对组成和分布随条件改变。",
-          "旧点保留但课程移位 → 人物承认地点在变化，同时继续长期记录。"
+          "同一地块、固定角度与季节 → 可相互对照的长期观察。",
+          "灌木小树和草本在不同位置增减 → 群落组成与分布的改变。"
         ],
-        "boundary": "本篇只解释同一地块群落组成随时间改变的一个机制入口。固定地点、相近季节的照片不能单独证明所有因果，气候、管理、扰动历史和其他环境因素也可能参与。保留土壤、根系或存活植物后，变化不必从裸岩开始；演替也没有统一直线、固定年表或永久终态，更不表示所有地点最终都会变成森林。",
-        "reflection": "如果后来几年灌木数量没有继续增加，而一次新的扰动又重新打开了大块光照空间，你会预期原来的变化方向一定继续吗？为什么？"
+        "boundary": "这些记录支持这一地点正在改变，不能确信最后一定成树林。后来的扰动、土壤和水分、新植物来源及管理也可能改变方向。",
+        "reflection": "一个停用旧操场，十年历次相同月份的记录从低矮草本、边缘新灌木，到中部出现小树、阴处有更少草。怎样区分草长高和群落组成改变？能断定最后会变成同一种地貌吗？"
       },
       "referencesZh": [
         {
@@ -901,48 +875,42 @@
           "use": "支持气候和扰动会影响植物建立，存活者、再生、种子传播和树冠遮阴都可能改变群落路径，并支持地点历史影响后续变化；本篇只借用这些一般作用关系，不移用美国西南物种或火间隔，也不据此断言所有演替通向森林。"
         }
       ],
-      "title": "New Shadows at the Old Stop",
-      "summary": "The next course was meant to reuse the old route. When Shen He checks the familiar grassland stop, it no longer looks like the place in the earlier records.",
+      "title": "The Post Is Still Here",
+      "summary": "The old map says “Open Meadow.” Jo holds up a viewfinder at the same marker post. Half of it is shrubs.",
       "storyParagraphs": [
-        "The nature education centre is preparing its outdoor course for the next season, and Shen He wants to reuse an observation route that has been followed for years. One stop has always been called the “open grassland,” where students compare low-growing plants. But when she visits the site in advance, shrubs and several young trees have already broken the old view into separate patches, making it difficult for a group of more than ten students to see the continuous herbaceous cover shown in the earlier records.",
-        "At first she thinks perhaps this year has simply been unusually vigorous, so she retrieves the multi-year photographs taken from the same fixed point. In the earlier photographs from similar seasons, soil is already present and the original perennial plants have not all disappeared. In later years, woody seedlings first appear sparsely along the edge of the plot, after which some remain and gradually grow. The change in the photographs is not simply the same grasses becoming taller; new members have appeared in the plot.",
-        "As Shen He continues through the later records, she sees the sequence that actually changes her decision. As the surviving shrubs and young trees expand their crowns, more shade appears on ground that was once bright. Some light-demanding herbaceous plants that had previously spread broadly are, in later records from comparable seasons, more conspicuous only in brighter gaps and along the edges. New seedlings also appear, while some woody plants that had established earlier do not remain. She therefore stops thinking of the site as “the old grassland that has simply grown untidy” and instead sees the proportions and distribution of members within the same plot as changing.",
-        "She had expected only to print the old route again. Instead, she removes the “open grassland” stop from the large-group activity and keeps it as a small-group stop for observing long-term change; the activity that requires a broad area for comparing herbaceous plants moves to another location that is still open. The course now requires a longer walk, and part of the continuity of the long-running activity at the old site is interrupted.",
-        "The day before leading the group, Shen He clips the new route card behind her badge and walks alone to the old observation point. The tree shadows have already crossed the faded wooden stake on the ground, while a small bright patch beside it still holds low-growing herbaceous plants. Standing at the same viewpoint used in the archive photographs, she takes a new picture. She leaves the wooden stake in place and changes only the arrow on the route card so that it points to the next stop."
+        "The children were going to draw a whole meadow, so Jo took a walk there ahead of the class. The old map said “Open Meadow.” At the marker post she held up the cardboard viewfinder. Half the frame was full of shrubs. In the other half there was only a little grass under the branches.",
+        "That afternoon she pulled bundles of photographs out of a cupboard. Mowing in that patch had stopped years ago. Every year in late spring the nature class had taken one picture from beside the post, facing the same way. In the oldest there was a stretch of short grass behind the post. A couple of years on, little leafy stems appeared at the edge. The notes listed grass and newly recorded shrubs separately.",
+        "Some of the shrubs grew larger, and a few young trees appeared alongside them. Some small woody plants that were in the early pictures were missing from later ones. Branches now shaded much of the ground that used to be bright. Patches of short grass were mostly at the edges or in the light. The viewfinder alone might have made her think the grass had just grown tall. With the photographs in a row, she could see that different plants were now growing in the same patch.",
+        "Jo moved the meadow drawing activity to a slope that was still open. The two groups would have a longer walk. She left the old post in place and kept a stack of pictures for the guides to use when they came back to the same spot next year. The next day a child held the viewfinder beside the post and showed Jo a patch of light. “There’s still a little bit we can see.”"
       ],
-      "overall": "This article explains that community composition within the same plot can change as different plants survive, arrive, establish, and interact, while conditions created by later arrivals, such as increased shade, can in turn affect which plants are more likely to persist.",
+      "overall": "The old map says “Open Meadow.” Jo holds up a viewfinder at the same marker post. Half of it is shrubs.",
       "conceptName": "Ecological succession",
       "explanationParagraphs": [
-        "This example uses multi-year records from the same fixed location and similar seasons to distinguish individual growth from a change in community composition. Some newly visible woody plants persist, and their expanding crowns alter near-ground light, which can affect the relative abundance and distribution of light-demanding herbs.",
-        "New woody growth can come from incoming seeds, previously present seeds, or regrowth; these photographs alone cannot distinguish those origins.",
-        "These records support one understandable mechanism, but they do not prove that shade is the only cause or exclude effects from climate, management history, or other environmental changes. Soil and existing roots remain present in this example, so the change does not begin from bare ground. The later pathway also need not follow a single straight line and is not guaranteed to end in forest."
+        "Ecological succession is change in the living community at a place over time. After mowing stopped, records began to show shrubs and young trees that had not appeared in the early meadow pictures. Some survived and grew, adding shade, and more of the short grass was found in the brighter gaps. The change concerns which plants are there and where they grow. An unusually tall patch of grass in one year would not show the same thing."
       ],
       "module": {
-        "intro": "First hold the location and season broadly comparable, then trace who arrives, who establishes, who remains, and how those members alter the conditions experienced by later organisms.",
-        "diagramTitle": "Why Can the Same Plot Shift from Herb-Dominated to Having More Shrubs and Young Trees?",
+        "intro": "Return in the same season and look for changes in which plants are present.",
+        "diagramTitle": "What changed in the same frame?",
         "diagramSteps": [
-          "Use multi-year records from the same small plot and similar seasons so that seasonal differences or viewpoint changes are not mistaken for long-term compositional change",
-          "Observe that original herbaceous plants remain while new woody individuals appear, some persist, and they gradually grow",
-          "As some shrubs and young trees grow, more shade and space occupation develop near the ground",
-          "Under darker conditions, some light-demanding herbaceous plants decline in relative abundance and distribution within the plot, while new individuals continue to establish or disappear",
-          "Interpret the result as an ongoing adjustment in community composition rather than a fixed stage sequence or an inevitable path toward one final community"
+          "Find the same marker",
+          "Line up pictures from the same season",
+          "Look for new plants",
+          "Compare shade and open ground",
+          "Return to the old spot again"
         ],
         "diagramStepNotes": [
-          "Using the same location and similar seasons reduces obvious observational confusion but does not exclude every influence from climate, management, or other environmental factors.",
-          "Seed arrival does not guarantee establishment; existing seeds can also germinate and surviving plants can regrow. A newly visible individual does not by itself prove that its seed came from outside the plot.",
-          "Shade is one traceable mechanism in this story, not the only possible driver.",
-          "The story describes changes in relative abundance and distribution of species or functional groups within the same plot; it does not mean the original herbaceous plants actively move toward brighter places.",
-          "Ecological succession has no universal timetable and does not guarantee that every site will eventually become forest."
+          "The camera points the same way at the same place.",
+          "Late-spring photographs limit differences that come only from the season.",
+          "Shrubs and young trees appear where only low plants had been noted before.",
+          "Later pictures show more shade, with short grass in gaps and at the edges.",
+          "The drawing moves to an open slope, and the marker stays for future comparisons."
         ],
         "mapping": [
-          "Fixed wooden stake and repeated viewpoint → keeping the multi-year records tied to the same plot.",
-          "Woody individuals that appear and persist → evidence of changing composition, without direct identification of their seed source.",
-          "Expanding shrub and young-tree crowns → changing near-ground light and space conditions.",
-          "Light-demanding herbaceous plants becoming more evident in brighter areas → community composition and distribution changing with local conditions.",
-          "Keeping the old site while moving the course activity → acknowledging that the site is changing while continuing the long-term record."
+          "Same season, angle and place → Observations that can be compared over years.",
+          "Changes in which plants grow and where → Changes in the community."
         ],
-        "boundary": "This article explains only one entry point into how community composition changes over time within the same plot. Photographs from a fixed site and similar seasons cannot by themselves establish every causal relationship; climate, management, disturbance history, and other environmental factors may also contribute. Where soil, roots, or surviving plants remain, change need not begin from bare rock. Succession also has no universal straight line, fixed timetable, or permanent endpoint, and it does not mean every site will ultimately become forest.",
-        "reflection": "If shrub abundance stopped increasing in later years and a new disturbance reopened a large amount of light space, would you expect the previous direction of change to continue automatically? Why or why not?"
+        "boundary": "The records show change at this site. They cannot establish that it will end up as forest. Later disturbances, water, soil, seed sources and management can all affect what comes next.",
+        "reflection": "Records of an unused playing field from the same month over ten years show short grass first, then shrubs at the edges, then small trees and less grass in the shade. How would you tell apart taller grass and a changing plant community? Could you predict one inevitable end state?"
       },
       "references": [
         {
@@ -982,48 +950,42 @@
       "fieldTitle": "Forestry",
       "fieldTitleZh": "林业",
       "mode": "mechanism-explainer",
-      "titleZh": "同一场火，三个停留点",
-      "summaryZh": "叶澄只有二十分钟带游客看火后的森林。她先选中一处黑色地表，调查组却送来了另外几个地点的照片。",
+      "titleZh": "把绿色那张也留下",
+      "summaryZh": "照片一张黑、一张绿。小禾觉得一定来自两处地方，直到他去看背面的调查编号。",
       "storyParagraphsZh": [
-        "森林教育员叶澄要为一条已经重新开放的步道准备二十分钟短课，只能安排很少几个停留点。她原本想在火场边界内选一处黑色地表，告诉游客“这里就是烧过后的样子”，然后把剩下时间留给另一项森林活动。可调查组的资料让这个安排变得太简单了。",
-        "在已经获准调查的几个固定点里，一处火前地表燃料较连续，火后低层植被和部分木本变化明显；另一处靠近裸露岩地，燃料分布更断续，资料中保留了更多未烧小斑块；还有一个坡位不同的地点，火后仍能看到存活的木本部分，但地表和低层植物已经发生改变。三处记录旁都附着当时的天气资料，叶澄把它们和照片一一对上。",
-        "叶澄把原先的单站课程摊开重排。她不能只挑最黑的一处，因为黑色外观不能告诉游客当时到底释放了多少能量；也不能只挑仍有绿色树冠的一处，因为木本部分存活不代表下面什么都没变。她最终保留三个地点，让大家把火前燃料分布、地形背景和火后留下的生物与地表变化放在一起看，而不是让一个点替整场火说话。",
-        "三次短暂停留把原来的时间吃掉了，叶澄只好删去计划中的树皮辨认小游戏。她还把讲义里那张统一涂黑的火场轮廓换成三个地点照片，每到一站只让大家比较眼前还保留什么、什么发生了变化，再和调查记录对应。",
-        "正式带队那天，最后一个停留点旁还能看到一块未烧的低矮植被，几步外地表却已经明显改变。计时器震了一下，提醒她二十分钟快到了。叶澄把原本装着树皮卡片的小袋塞回背包，举起三张地点照片，让队伍按刚走过的顺序重新排好。"
+        "林火过去以后，自然教育馆办了一面照片墙。林宁先摆了一张，照片里地上是黑的，低处只剩些短梗。小禾的爸爸正把外套挂起来。小禾从旁边的信封又抽出一张，里面有贴地的绿叶。“这一张拍的是火没到的地方吧？”",
+        "馆员把两张照片翻过来。它们都是事后同一天拍的，背面的调查点编号也落在这一次林火测绘出的范围里。林宁又找出该点火后的调查记录。只看相片，绿色也有可能是后来长的。记录说，这里有一小片原来的低矮植物没有烧到。",
+        "林宁又从调查图里找了第三张。高处一些树冠还绿着，但同一地点火前、火后的照片摆到一起，地面原有的叶层和几种矮植物少了。小禾正要把这一张和绿色那张叠在一起，看到对照照片才又分开。馆员告诉他，最黑的那张有没有特别热，光看黑色说不出来。",
+        "这一页本来还有地方贴小禾画的松鼠。最后他把松鼠放到另一面墙上，原地留下三张照片。他给它们各写了一张小签，告诉来的人这三处在同一片范围里，并不全长一个样。爸爸过来看时，他先把绿色那张翻给爸爸看。"
       ],
-      "overallZh": "这篇在讲：同一场火内部可以形成不同的烧过、未烧和生态影响斑块，因为燃料、天气、地形等条件并不处处相同；火后生态影响也不能由外框或颜色一概而论。",
+      "overallZh": "照片一张黑、一张绿。小禾觉得一定来自两处地方，直到他去看背面的调查编号。",
       "conceptNameZh": "火生态学",
       "explanationParagraphsZh": [
-        "相邻的可燃物能让火沿地表继续传播，裸露岩地等缺少可燃物的位置则可能打断这种连续性。燃料数量、含水状态、天气和地形还会共同影响燃烧，因此同一火场内可能留下未烧及生态变化程度不同的斑块。",
-        "绿色树冠不说明地表和低层植被没变，黑色地表也不说明所有生物都死亡。",
-        "燃烧强度与生态严重度不是同一概念：强度指燃烧过程中能量释放的程度，严重度关注火后生物和环境发生了多大变化。因此不能只凭火后颜色或一张照片倒推完整热释放过程。一次火形成的空间斑块也不等于已经知道该生态系统长期的火情势；后者还涉及频率、季节、范围等长期特征。"
+        "火生态学研究火与生物和环境的关系。一次火在同一测绘范围内也会留下不同变化。有的原有植被小斑块没烧，有的绿色树冠下面出现了植物或地表层改变。火的强度讲的是燃烧时的能量释放；生态影响程度看生物与环境改了多少。火后的单张照片不足以度量当时的热或代表整个地方。"
       ],
       "moduleZh": {
-        "intro": "先把一场火的外边界和内部斑块分开，再把燃料、天气和地形等背景与火后生态变化放在一起解释。",
-        "diagramTitle": "为什么同一场火的三个地点会留下不同的火后结果",
+        "intro": "先把同一次火的位置对上，再逐点看哪一层、哪些生物变了。",
+        "diagramTitle": "同一片林火里的三张照片",
         "diagramSteps": [
-          "确定三个地点都处在同一次火的边界内，但火前燃料连续性和地形背景并不完全相同",
-          "比较火后资料：有的地点保留未烧小斑块，有的地表和低层植被变化明显，有的仍保留部分木本存活",
-          "把这些差异与燃料、天气和地形等可能共同影响燃烧空间表现的因素联系起来",
-          "区分燃烧强度与生态严重度，不用黑色程度或绿色树冠单独推断热释放或整体生态影响",
-          "把本次火后的斑块作为一次事件的空间结果，并与长期火发生模式分开理解"
+          "核对拍摄时间",
+          "对上地点编号",
+          "看黑地能说明什么",
+          "对照绿叶和火前记录",
+          "用几处一起讲"
         ],
         "diagramStepNotes": [
-          "同一外框内并不代表燃料、地形或燃烧过程处处相同。",
-          "未烧、变化较轻或变化较重都可以在同一火场中形成斑块。",
-          "故事只支持这些因素共同影响空间差异的机制，不证明某个单一因素独自造成某一斑块。",
-          "强度关注能量释放，严重度关注生物和环境变化，两者不能从单张火后照片互相直接换算。",
-          "一次火的斑块分布不是长期火情势本身，不能据此单独推出未来频率、季节或恢复轨迹。"
+          "三张都用于比较同一次林火。",
+          "不同调查点都在这次火测绘出的范围内。",
+          "黑地和短梗让人看见火后的外表变化。",
+          "一处原有低矮植被未烧，另一处上部树冠绿、地面和矮植物却变了。",
+          "三张并列才能呈现区域内有不同结果。"
         ],
         "mapping": [
-          "燃料较连续的地点 → 燃烧传播条件与其他地点不同的背景之一。",
-          "靠裸露岩地的断续燃料 → 可能形成空间中断和未烧小斑块的背景之一。",
-          "仍存活的木本部分 → 局部生物存活，不代表地表或全区影响轻微。",
-          "黑色地表 → 火后外观，不能直接当成燃烧强度测量。",
-          "三个停留点 → 用空间对照代替一个地点代表整场火。"
+          "黑地或绿叶的位置 → 一处火后的观察线索。",
+          "前后记录和不同调查点 → 观察生态影响的依据。"
         ],
-        "boundary": "本篇只用已开放步道和既有调查资料解释火后生态斑块，不涉及游客进入许可、现场危险判断、点火或规定烧操作。黑色地表不能直接还原燃烧强度，绿色树冠也不能证明生态影响轻微；单次火后观察不能预测恢复结果。一次事件的空间斑块也不能替代长期火情势，后者涉及频率、季节、范围、强度和严重度等更长时间尺度的特征。",
-        "reflection": "如果另一次火发生在相似地形上，但当时燃料连续性和天气条件明显不同，你会期待火后斑块一定和这次一样吗？为什么？"
+        "boundary": "测绘范围里可以含未烧的小斑块。靠一张照片不能认定绿色来自原有植被还是新长，也不能推算燃烧时的热或说明整个范围的恢复情况。",
+        "reflection": "博物馆看同一次林火范围的三处调查照片：一处低矮植物仍绿，一处黑地，一处上绿下变。怎样说明差异？最黑照片能单独判断当时的热释放或代表整个区域吗？"
       },
       "referencesZh": [
         {
@@ -1039,48 +1001,42 @@
           "use": "支持火的作用会随植被、天气和地形而变化，并支持长期火情势包含频率、季节、范围、强度和严重度等特征；本篇不把Yosemite特定林型经验推广到所有生态系统，也不把有火或无火简单写成普遍好坏。"
         }
       ],
-      "title": "One Fire, Three Stops",
-      "summary": "Ye Cheng has twenty minutes to show visitors a forest after fire. She chooses a patch of blackened ground, then the survey team sends photographs from other locations.",
+      "title": "Keep the Green Picture Too",
+      "summary": "One photograph shows black ground and another shows green leaves. Finn turns them over and checks where each was taken.",
       "storyParagraphs": [
-        "Forest educator Ye Cheng has to prepare a twenty-minute lesson for a trail that has already reopened, leaving room for only a few stops. She originally plans to choose one patch of blackened ground within the fire perimeter, tell visitors, “This is what it looks like after a fire,” and save the remaining time for another forest activity. But the survey team's records make that arrangement look too simple.",
-        "Among several fixed points already included in authorized survey work, one location had relatively continuous surface fuel before the fire and later showed marked changes in low vegetation and some woody plants. Another lies beside exposed rock, where fuel distribution was more discontinuous and the records retain more small unburned patches. At a third point with a different slope position, surviving woody parts can still be seen after the fire even though the ground surface and low vegetation have changed. The records include the weather at the time. Ye Cheng matches each sheet to its site photograph.",
-        "Ye Cheng spreads out her original one-stop lesson and rearranges it. She cannot choose only the blackest location, because black appearance cannot tell visitors how much energy was released during burning. Nor can she choose only a place with surviving green canopy, because survival of woody parts does not mean nothing changed below. She keeps all three locations so that visitors can compare pre-fire fuel distribution, topographic context, and the biological and surface changes left after the fire rather than letting one point speak for the entire event.",
-        "Three short stops consume the time she had set aside, so Ye Cheng removes the planned bark-identification game. She also replaces the uniformly blackened fire-perimeter outline in the handout with three site photographs. At each stop, she asks visitors first to compare what remains and what has changed around them, then to relate those observations to the survey records.",
-        "On the day of the walk, a patch of low vegetation remains unburned beside the final stop, while only a few steps away the ground surface is visibly altered. The timer vibrates to warn her that the twenty minutes are nearly over. Ye Cheng puts the unused bag of bark cards back into her backpack, raises the three site photographs, and asks the group to arrange them in the order of the locations they have just visited."
+        "After the wildfire the nature centre made a photo wall. Lily laid out the first picture. The ground was black, with short stalks near the bottom. Finn’s dad was hanging up his coat. Finn took another picture from an envelope. It showed green leaves close to the ground. “This one’s from where the fire didn’t reach, right?”",
+        "The guide turned the two pictures over. They’d been taken on the same day after the fire, and the survey locations on their backs both fell inside the mapped boundary of that fire. Lily found the notes for the green patch. They said some of the plants that had been there before the fire had remained unburned. The colour alone could have been new growth.",
+        "Lily found a third photograph. Some of the tree crowns were still green. In the before-and-after pictures from that spot, some of the old leaf litter and a few kinds of low plants were gone. Finn had started to stack it with the green picture, then put the two apart again. The guide said they couldn’t tell how much heat the blackest spot had seen just by looking at its colour.",
+        "There had been space on that page for the squirrel Finn had drawn. He put the squirrel on another wall and left room for all three photographs. He made a small label for each to show how the same fire area could look different from place to place. When his dad came over, Finn turned the green one over to show him first."
       ],
-      "overall": "This article explains that a single fire can contain burned, unburned, and differently affected ecological patches because fuel, weather, topography, and other conditions are not uniform across the area; post-fire ecological effects therefore cannot be inferred from the perimeter or surface colour alone.",
+      "overall": "One photograph shows black ground and another shows green leaves. Finn turns them over and checks where each was taken.",
       "conceptName": "Fire ecology",
       "explanationParagraphs": [
-        "Adjacent combustible material can allow fire to keep spreading along the ground, while gaps in that material, such as exposed rock, can interrupt local continuity. Fuel amount and moisture, weather, and terrain also influence burning, so one fire can leave unburned patches and patches with different ecological effects.",
-        "A green canopy does not mean the ground and low vegetation were unchanged; blackened ground does not mean every organism died.",
-        "Fire intensity and ecological severity are not the same concept. Intensity concerns the degree of energy release during burning, while severity concerns how much biological and environmental change occurred after the fire. Post-fire colour or a single photograph therefore cannot reconstruct the full energy-release process. The spatial patchiness produced by one fire also does not by itself establish the ecosystem's long-term fire regime, which involves longer-term characteristics such as frequency, season, and extent."
+        "Fire ecology studies how fire relates to living things and their surroundings. One fire can leave different effects at different points inside the mapped area. Some low plants can remain unburned. Elsewhere green crowns can remain above a changed forest floor. Fire intensity concerns energy released during burning. Ecological severity concerns how much the living community and environment changed. An after photograph alone cannot measure the heat or speak for the entire area."
       ],
       "module": {
-        "intro": "Separate the outer perimeter of one fire from the patches within it, then interpret post-fire ecological change alongside background differences in fuel, weather, and topography.",
-        "diagramTitle": "Why Did Three Locations Within the Same Fire Leave Different Post-Fire Outcomes?",
+        "intro": "Match the records to the same fire, then check what changed at each point and at each level.",
+        "diagramTitle": "Three photographs from one fire area",
         "diagramSteps": [
-          "Establish that all three locations lie within the same fire perimeter while their pre-fire fuel continuity and topographic settings are not identical",
-          "Compare the post-fire records: some locations retain small unburned patches, some show marked changes in ground surface and low vegetation, and some retain surviving woody parts",
-          "Relate these differences to factors such as fuel, weather, and topography that can jointly influence the spatial expression of fire",
-          "Distinguish fire intensity from ecological severity, and do not use the darkness of the ground or the presence of green canopy alone to infer heat release or overall ecological impact",
-          "Treat the post-fire patches as spatial outcomes of one event and keep them conceptually separate from the long-term pattern of fire occurrence"
+          "Check when the photographs were taken",
+          "Match the survey locations",
+          "Describe the dark ground",
+          "Compare the green parts with earlier records",
+          "Show the sites together"
         ],
         "diagramStepNotes": [
-          "Being inside the same perimeter does not mean fuel, topography, or the burning process was identical everywhere.",
-          "Unburned, less changed, and more strongly changed patches can all occur within the same fire area.",
-          "The story supports only the mechanism that these factors can jointly influence spatial differences; it does not prove that any one factor alone created a particular patch.",
-          "Intensity concerns energy release, while severity concerns biological and environmental change; neither can be directly converted into the other from a single post-fire photograph.",
-          "The patch pattern from one fire is not itself the long-term fire regime and cannot by itself establish future frequency, season, or recovery trajectory."
+          "The photographs are being compared after the same fire.",
+          "The different survey points are all in its mapped area.",
+          "Black ground and short stalks show part of the aftermath.",
+          "One site had an unburned patch. Another kept green crowns above ground where some plants and litter had gone.",
+          "Keeping all three makes the variation from place to place visible."
         ],
         "mapping": [
-          "Location with more continuous fuel → one background condition in which fire spread conditions differ from other sites.",
-          "Discontinuous fuel beside exposed rock → one background condition that can contribute to spatial interruption and small unburned patches.",
-          "Surviving woody parts → local biological survival, not proof that ground-level or whole-area impacts were minor.",
-          "Blackened ground → a post-fire appearance, not a direct measurement of fire intensity.",
-          "Three lesson stops → using spatial comparison instead of allowing one location to represent the entire fire."
+          "Dark ground or green leaves at one place → A visible clue about the aftermath.",
+          "Records from before and after at different points → Evidence about different ecological effects."
         ],
-        "boundary": "This article uses an already reopened trail and existing survey records only to interpret post-fire ecological patchiness; it does not address visitor-entry authorization, on-site hazard assessment, ignition, or prescribed burning operations. Blackened ground cannot directly reconstruct fire intensity, and green canopy does not prove that ecological effects were minor. A single post-fire observation cannot predict recovery. Spatial patches from one event also cannot substitute for a long-term fire regime, which includes characteristics such as frequency, season, extent, intensity, and severity over longer time scales.",
-        "reflection": "If another fire occurred on similar terrain but fuel continuity and weather conditions were substantially different, would you expect its post-fire patch pattern to be identical to this one? Why or why not?"
+        "boundary": "A mapped area can include unburned patches. One picture cannot show whether green plants survived or grew later, how much heat was released, or how the whole area is recovering.",
+        "reflection": "At a museum, three photographs from the same mapped fire show green low plants at one point, black ground at another, and green crowns with changes beneath at a third. How would you explain the differences? Can the darkest picture tell you the heat released or speak for the whole area?"
       },
       "references": [
         {
