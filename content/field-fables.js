@@ -6923,93 +6923,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0232",
     "fieldTitle": "Literature and linguistics",
     "fieldTitleZh": "文学与语言学",
-    "title": "The New Label on the Cabinet Door",
-    "titleZh": "柜门上那张新标签",
-    "summary": "A community repair workshop merges the parts cabinets used by two worktables. Lin He chooses the supplier's most precise label, but that afternoon an old glass cabinet door leaves three people standing at one drawer with three different names for the same part.",
-    "summaryZh": "社区修理工坊把两张工作桌的零件柜合在一起。林禾选了供应商目录里最准确的标签，下午一扇旧玻璃柜门却让三个人站在同一只抽屉前说起三个名字。",
+    "title": "The Umbrella Behind the Glass",
+    "titleZh": "伞在玻璃后面",
+    "summary": "Lucy can see her red umbrella behind the glass. When she calls it by another name, the teacher reaches for it.",
+    "summaryZh": "同一把红伞就在玻璃后面。宁宁换了个叫法，老师这才伸手。",
     "storyParagraphs": [
-      "At 10:00 on Saturday morning, the community repair workshop was merging the parts cabinets used by the woodworking and framing tables, and the first open-repair session would begin at 2:00 that afternoon. Lin He was relabeling the drawers. The most awkward item was a box of gray plastic spacers: the supplier bag called them “3 mm slotted spacers,” the woodworking volunteers had always called them “swifts,” and the framing table listed them as “size sevens.” The pieces in the two old cabinets were identical in shape, dimensions, and package number.",
-      "Lin He checked six months of requisition sheets. “Swift” and “size seven” had each taken people straight to the correct drawer within their own work area. She still decided to make the supplier name the main label on the merged cabinet because ordering and stocktaking used that term. When a new volunteer, Xiao Zhou, arrived, Lin He asked him for “two 3 mm slotted spacers.” He followed the label and retrieved the right pieces immediately. The supplier name itself was neither obscure nor inaccurate.",
-      "The first repair that afternoon was an old glass cabinet door. The wooden frame and the glazing strip needed work from both teams. A-Lu held the frame and said, “Get two swifts,” while Yu Lan told Xiao Zhou, “They’re in the size-seven drawer.” Xiao Zhou went to the merged cabinet and saw only “3 mm slotted spacers.” He knew that was the term Lin He had just taught him, but he did not know whether either internal name referred to the same item, so he returned empty-handed to check. The frame was still clamped in the vise, and Yu Lan had to keep holding the glass while they waited.",
-      "Lin He brought the original supplier bag to the table. A-Lu recognized the notch and thickness as a “swift”; Yu Lan checked the package number and confirmed that it was the “size seven.” Only then could Xiao Zhou connect all three names to the same box. Before the repair continued, Lin He did not ask either team to change its vocabulary immediately. Instead, she added a temporary bridge label to the drawer: “3 mm slotted spacer | swift | size seven,” with the package number at the far right.",
-      "Halfway through the cabinet-door repair, Yu Lan needed another spacer. She still said “size seven,” but this time Xiao Zhou went straight to the drawer marked by the bridge label. A little later, Lin He asked him to add a “3 mm slotted spacer” to the parts tray, and he took one from the same box. Later that afternoon, the woodworking whiteboard still read “swift: 2 short,” while the framing requisition sheet still said “add 1 size seven.” All three names continued to work in the settings where they were shared.",
-      "Before closing, Lin He printed the permanent label again. The supplier name and package number were on the first line, with “swift / size seven” in smaller type below. The two old paper labels she had removed that morning were clipped into the label box. Three spacers were missing from the stack in the drawer."
+      "Lucy could see her red umbrella through the school office window. The rain was getting heavier. She went up on tiptoe. “Wǒ de sǎn,” she said. The teacher slid the window a little farther open and bent down. “Sorry?”",
+      "Lucy spoke Mandarin at home. Whenever she asked Grandma for a sǎn on the way out, Grandma went straight to the cupboard by the door. Lucy tried the word again. The teacher only looked at the schoolbag Lucy was holding over her head to stay dry.",
+      "A boy came up behind her with a blue umbrella. “I found an umbrella,” he said. The teacher took it from him and set it next to the red one. The handles knocked together. The blue one was still dripping.",
+      "“Umbrella,” Lucy repeated. The teacher turned round and reached toward the two umbrellas. “Which one?” Lucy pointed to the red one with her name on it. “Red,” she said. The teacher passed it out through the window. Lucy could finally lower her bag.",
+      "Dad was carrying a black umbrella when he came for her. Lucy held up her red one. “I said sǎn, but the teacher didn't understand. Then I said umbrella and she got it.” She thought for a second, then pointed up. “Yours is an umbrella too, right?”",
+      "“Right.” Dad moved his black umbrella over a little. Lucy opened her red one, and they went round the puddle by the gate, one on each side."
     ],
     "storyParagraphsZh": [
-      "星期六上午十点，社区修理工坊要把木工桌和装框桌的零件柜合并，下午两点第一场开放维修就会进人。林禾负责重贴抽屉标签，最麻烦的是一盒灰色塑料垫片：供应商袋上写着“3毫米开槽垫片”，木工桌一直叫它“雨燕”，装框桌的领料单则写“七码”。两边旧柜里的实物、尺寸和包装号完全一样。",
-      "林禾查了半年领料单，“雨燕”和“七码”各自在自己的桌边都能直接把人带到正确抽屉。她仍决定先用供应商名称做合柜后的主标签，因为订货、盘点都用这个名称。新志愿者小周刚到时，林禾让他拿“两片3毫米开槽垫片”，他照着标签立刻取对；这个名称本身并不难懂，也没有指错东西。",
-      "下午第一件维修是一扇旧玻璃柜门，木框和压条要两组人一起处理。阿鲁扶着木框说“拿两片雨燕”，余岚同时提醒小周“七码那格”。小周走到新柜前，只看见“3毫米开槽垫片”；他知道林禾刚才这样叫过，却不知道两个内部称呼是不是同一件东西，便空手回来确认。台钳还夹着木框，玻璃只能先由余岚扶着等。",
-      "林禾把原包装袋放到桌边。阿鲁看缺口和厚度认出“雨燕”，余岚按包装号确认“七码”，小周这才把三个叫法对到同一盒。维修继续前，林禾没有要求两组立刻改口，而是在抽屉上加了一张临时桥接条：“3毫米开槽垫片｜雨燕｜七码”，包装号写在最右边。",
-      "柜门装到一半，余岚又要一片。她仍说“七码”，小周这次直接从桥接标签对应的抽屉取出；随后林禾叫他补“3毫米开槽垫片”到托盘，他也取的是同一盒。木工桌晚些时候的白板仍写“雨燕缺2”，装框组领料单仍写“七码补1”，三种名称在各自共享的场合都继续工作。",
-      "闭馆前，林禾重新打印正式标签：供应商名称和包装号放在第一行，下面并排保留“雨燕 / 七码”。上午撕下来的两张旧纸条被夹进标签盒，抽屉里那叠灰色垫片少了三片。"
+      "宁宁的红伞就在传达室窗户里。外面雨越下越大，她踮着脚说：“我的伞。”值班老师把窗推开一些，弯下腰：“Sorry?”",
+      "宁宁在家说中文。出门前只要朝奶奶说一声“伞呢”，奶奶就会去开门边的柜子。宁宁又说了一遍，老师只看了看她举在头顶挡雨的书包。",
+      "后面一个男孩抱着一把蓝伞过来。他用英语说：“I found an umbrella.” 老师接过来，顺手放到红伞旁边。两把伞的柄碰了一下，蓝的还在滴水。",
+      "“Umbrella，”宁宁跟着念。老师回过头，手已经伸向那两把伞。“Which one?” 宁宁指着贴有自己名字的红伞说：“Red.” 老师把那把伞递出窗口。宁宁终于能把书包从头顶放下来。",
+      "爸爸撑着一把黑伞来接她。宁宁把手里那把举起来。“我刚才说‘伞’，老师没听懂。说 umbrella，她就知道我要什么了。”她想了想，又抬手指向爸爸头顶：“这把也是 umbrella，对吧？”",
+      "“对。”爸爸把黑伞往旁边让了让。宁宁撑开自己的红伞，两个人绕着校门边那摊水走，一人走一边。"
     ],
     "conceptName": "Arbitrariness of the sign",
     "conceptNameZh": "符号任意性",
     "explanationParagraphs": [
-      "The arbitrariness of the sign means that linguistic form and concept are usually not bound by one natural or inevitable connection: the same object can be stably referred to by different forms, and those forms work mainly because a community shares and maintains the association.",
-      "“Arbitrary” does not mean that individuals can rename things at will. Even a clear and accurate new form must enter shared use; sound symbolism, iconicity, word formation, historical habit, and the language system also constrain forms."
+      "A word’s sound and the concept it expresses usually have no single natural pairing. Mandarin sǎn and English umbrella can name the same kind of thing. Lucy changes the word, and the red umbrella stays the same.",
+      "This is called the arbitrariness of the sign. A word works through shared usage, so a name invented on the spot may mean nothing to the listener. Some word sounds do offer clues, as when a word imitates a sound."
     ],
     "explanationParagraphsZh": [
-      "符号任意性指语言形式与概念之间通常没有天然唯一绑定：同一对象可以由不同形式稳定指称，形式之所以能组织沟通，主要因为共同体共享并延续这种关联。",
-      "“任意”不等于个人可随意改名。新形式即使准确清楚，也需要进入共享使用；同时拟声、象似、构词、历史习惯和语言系统都会限制形式。"
+      "语言里，词的声音和它表达的概念通常没有唯一的天然搭配。中文的“伞”和英语的 umbrella 可以指同一类东西。宁宁换了词，红伞还是那一把。",
+      "这种关系叫符号任意性。词要靠共同用法才能传意思，临时起个名字，对方未必会懂。有些词的声音也会给人提示，比如拟声词。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "“3 mm slotted spacer” is accurate and works immediately among people who share it, while “swift” and “size seven” remain effective within their original groups. The cabinet merger does involve change management, but what determines whether a term can organize action immediately is whether speaker and listener share the form–concept relation. The bridge label makes the three conventions explicitly compatible.",
-    "overallZh": "“3毫米开槽垫片”准确且能在共享它的人之间立即工作，“雨燕”和“七码”也各自在原群体中稳定有效。合柜造成的困难确有变更管理成分，但真正决定一个称呼能否立刻组织协作的，是说者和听者是否共享形式与概念的对应；桥接标签把三套约定显式对齐。",
+    "overall": "Lucy can see her red umbrella behind the glass. When she calls it by another name, the teacher reaches for it.",
+    "overallZh": "同一把红伞就在玻璃后面。宁宁换了个叫法，老师这才伸手。",
     "module": {
-      "intro": "The same spacer is called a “swift” at the woodworking table, a “size seven” at the framing table, and something else in the supplier catalog. All three terms can accurately identify the part, but a term coordinates people immediately only after it is shared or explicitly connected to the others.",
-      "diagramTitle": "How a sign form gains stable function through shared convention",
+      "intro": "Lucy tries two ways of asking. Which word does the person at the window recognize?",
+      "diagramTitle": "One thing, different names",
       "diagramSteps": [
-        "The same object acquires different stable names in different user groups",
-        "Each name directly organizes action among people who share it",
-        "A new name enters the merged space before its shared range has caught up",
-        "A cross-group task exposes the coordination cost of unaligned conventions",
-        "Explicit bridging allows several forms to become mutually recognizable in the new shared setting"
+        "Ask for a sǎn at home",
+        "Say it again at school",
+        "Hear the boy say umbrella",
+        "Use a word the teacher recognizes",
+        "Try it for a different umbrella"
       ],
       "diagramStepNotes": [
-        "“Swift,” “size seven,” and the supplier term all refer to the same specification of spacer, so the problem does not come from one word being inaccurate.",
-        "Xiao Zhou retrieves the right item immediately when Lin He says “3 mm slotted spacer,” showing that a descriptive term works perfectly once it is shared.",
-        "He pauses at “swift / size seven” because he does not yet know how those forms map onto the standard label, not because the object has changed.",
-        "Training after a cabinet merger can certainly reduce the cost, but what training does is establish and transmit shared sign-to-concept mappings.",
-        "The bridge label makes all three established forms mutually recognizable without declaring any one of them naturally bound to the object."
+        "Grandma hears the word and goes to the cupboard.",
+        "The teacher doesn’t connect that sound with an umbrella.",
+        "The blue umbrella in his hands helps Lucy match the word to the thing.",
+        "The teacher now knows Lucy wants an umbrella and asks which one.",
+        "The name also works for Dad’s black one."
       ],
       "mapping": [
-        "The same box of gray spacers → the conceptual object remains unchanged.",
-        "“Swift,” “size seven,” and “3 mm slotted spacer” → several forms can all stably and accurately refer to the same object.",
-        "Xiao Zhou can act on the supplier term but cannot immediately equate the two older terms → usable meaning depends on shared mapping, not on which name seems more natural.",
-        "The delay during the glass-cabinet repair → unaligned conventions create a visible coordination cost.",
-        "The permanent bridge label → the merged community restores coordination by explicitly aligning existing terms with the standard name."
+        "Sǎn and umbrella → two forms for the same kind of thing.",
+        "Grandma’s and the teacher’s responses → understanding depends on the words both people know."
       ],
-      "boundary": "The arbitrariness of the sign does not mean that all names are equally good or that individuals can assign meanings however they like. Sound symbolism, iconicity, word formation, historical convention, and internal system relations can all constrain forms; organizational training and labeling also affect how quickly a convention becomes shared. This fictional workshop is only a concrete model and does not empirically establish that all linguistic signs are arbitrary to the same degree.",
-      "reflection": "Why could Xiao Zhou immediately retrieve the correct item when he heard “3 mm slotted spacer,” while “swift” and “size seven,” which referred just as accurately to the same item, first had to be linked to it for him?"
+      "boundary": "The story compares two names for this kind of umbrella. Words in different languages do not always cover precisely the same range of meanings, and a sound can sometimes imitate a feature of what it names.",
+      "reflection": "A new colleague uses a name for a tool that you’ve never heard. How could you find out what kind of tool they mean and whether other colleagues call it that too?"
     },
     "moduleZh": {
-      "intro": "同一种垫片在木工桌叫“雨燕”，在装框桌叫“七码”，供应商又给了它一个技术名称。三个称呼都能准确指向实物，但只有进入共同使用或被明确对齐后，才会让不同的人立即采取同一个行动。",
-      "diagramTitle": "符号形式怎样靠共享约定获得稳定功能",
+      "intro": "宁宁试过两种说法。看懂她在要什么，还要知道她在说哪个词。",
+      "diagramTitle": "一个东西，不同叫法",
       "diagramSteps": [
-        "同一对象在不同使用群体中形成不同稳定称呼",
-        "每种称呼在共享它的成员之间都能直接组织行动",
-        "新名称进入合并后的共同空间，但共享范围尚未同步",
-        "跨群体任务使未对齐的形式关系产生协调成本",
-        "显式桥接后，多套称呼可在新的共同体中被共同识别"
+        "在家说“伞”",
+        "在学校再说一次",
+        "听见男孩说 umbrella",
+        "换成老师也认识的词",
+        "拿去说另一把伞"
       ],
       "diagramStepNotes": [
-        "“雨燕”“七码”和供应商名称都指向同一规格垫片，问题不来自某个词本身不准确。",
-        "小周按“3毫米开槽垫片”立即取对，说明描述性名称一旦共享同样能稳定发挥作用。",
-        "他听到“雨燕／七码”时停下来，是因为尚不知道这些形式与柜上标准名的对应，而不是物件变了。",
-        "合柜培训当然能减少成本，但培训之所以有用，正是因为它建立和传播共同的符号对应关系。",
-        "桥接标签让三种既有形式共同可识别，并不宣告其中某一个与物件天然绑定。"
+        "奶奶一听就去开柜子。",
+        "老师没把这个声音和伞联系起来。",
+        "男孩手里的蓝伞帮宁宁对上了这个词。",
+        "老师先知道她要伞，再问要哪一把。",
+        "爸爸的黑伞也可以叫 umbrella。"
       ],
       "mapping": [
-        "同一盒灰色垫片 → 概念对象保持不变。",
-        "“雨燕”“七码”“3毫米开槽垫片” → 多个形式都可以准确稳定地指向同一对象。",
-        "小周能按供应商名取对、却不能立即把两个旧称等同 → 可用意义取决于共享对应，而非名称是否更自然。",
-        "玻璃柜门维修中的等待 → 未对齐的约定产生真实协调成本。",
-        "正式桥接标签 → 新共同体通过共享规则把原有称呼与标准名对齐。"
+        "“伞”与 umbrella → 同类事物，形式不同。",
+        "奶奶与老师的反应 → 理解取决于双方熟悉的叫法。"
       ],
-      "boundary": "符号任意性不等于所有名称质量相同，也不等于个人能随意规定词义。拟声、象似、构词、历史习惯和系统内部关系会限制形式；组织培训和标签管理也会影响共享速度。本故事是虚构工坊，只提供一个可感模型，不能据此实证所有语言符号都同样任意。",
-      "reflection": "为什么小周听到“3毫米开槽垫片”时能立刻取对，而同样准确指向这件物品的“雨燕”和“七码”却必须先建立对应关系？"
+      "boundary": "故事比较这一类伞的两种名称。不同语言的词义范围有时并不完全重合，声音也可能模仿事物的某一特征。",
+      "reflection": "新同事用了一个你从没听过的工具名。你怎样确认叫法指的是哪一种工具，又怎样知道其他同事都这么叫？"
     },
     "references": [
       {
@@ -7046,10 +7040,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 10:00 on Saturday morning, the community repair workshop was merging the parts cabinets used by the woodworking and framing tables, and the first open-repair session would begin at 2:00 that afternoon. Lin He was relabeling the drawers. The most awkward item was a box of gray plastic spacers: the supplier bag called them “3 mm slotted spacers,” the woodworking volunteers had always called them “swifts,” and the framing table listed them as “size sevens.” The pieces in the two old cabinets were identical in shape, dimensions, and package number.\n\nLin He checked six months of requisition sheets. “Swift” and “size seven” had each taken people straight to the correct drawer within their own work area. She still decided to make the supplier name the main label on the merged cabinet because ordering and stocktaking used that term. When a new volunteer, Xiao Zhou, arrived, Lin He asked him for “two 3 mm slotted spacers.” He followed the label and retrieved the right pieces immediately. The supplier name itself was neither obscure nor inaccurate.\n\nThe first repair that afternoon was an old glass cabinet door. The wooden frame and the glazing strip needed work from both teams. A-Lu held the frame and said, “Get two swifts,” while Yu Lan told Xiao Zhou, “They’re in the size-seven drawer.” Xiao Zhou went to the merged cabinet and saw only “3 mm slotted spacers.” He knew that was the term Lin He had just taught him, but he did not know whether either internal name referred to the same item, so he returned empty-handed to check. The frame was still clamped in the vise, and Yu Lan had to keep holding the glass while they waited.\n\nLin He brought the original supplier bag to the table. A-Lu recognized the notch and thickness as a “swift”; Yu Lan checked the package number and confirmed that it was the “size seven.” Only then could Xiao Zhou connect all three names to the same box. Before the repair continued, Lin He did not ask either team to change its vocabulary immediately. Instead, she added a temporary bridge label to the drawer: “3 mm slotted spacer | swift | size seven,” with the package number at the far right.\n\nHalfway through the cabinet-door repair, Yu Lan needed another spacer. She still said “size seven,” but this time Xiao Zhou went straight to the drawer marked by the bridge label. A little later, Lin He asked him to add a “3 mm slotted spacer” to the parts tray, and he took one from the same box. Later that afternoon, the woodworking whiteboard still read “swift: 2 short,” while the framing requisition sheet still said “add 1 size seven.” All three names continued to work in the settings where they were shared.\n\nBefore closing, Lin He printed the permanent label again. The supplier name and package number were on the first line, with “swift / size seven” in smaller type below. The two old paper labels she had removed that morning were clipped into the label box. Three spacers were missing from the stack in the drawer.",
-    "storyBodyZh": "星期六上午十点，社区修理工坊要把木工桌和装框桌的零件柜合并，下午两点第一场开放维修就会进人。林禾负责重贴抽屉标签，最麻烦的是一盒灰色塑料垫片：供应商袋上写着“3毫米开槽垫片”，木工桌一直叫它“雨燕”，装框桌的领料单则写“七码”。两边旧柜里的实物、尺寸和包装号完全一样。\n\n林禾查了半年领料单，“雨燕”和“七码”各自在自己的桌边都能直接把人带到正确抽屉。她仍决定先用供应商名称做合柜后的主标签，因为订货、盘点都用这个名称。新志愿者小周刚到时，林禾让他拿“两片3毫米开槽垫片”，他照着标签立刻取对；这个名称本身并不难懂，也没有指错东西。\n\n下午第一件维修是一扇旧玻璃柜门，木框和压条要两组人一起处理。阿鲁扶着木框说“拿两片雨燕”，余岚同时提醒小周“七码那格”。小周走到新柜前，只看见“3毫米开槽垫片”；他知道林禾刚才这样叫过，却不知道两个内部称呼是不是同一件东西，便空手回来确认。台钳还夹着木框，玻璃只能先由余岚扶着等。\n\n林禾把原包装袋放到桌边。阿鲁看缺口和厚度认出“雨燕”，余岚按包装号确认“七码”，小周这才把三个叫法对到同一盒。维修继续前，林禾没有要求两组立刻改口，而是在抽屉上加了一张临时桥接条：“3毫米开槽垫片｜雨燕｜七码”，包装号写在最右边。\n\n柜门装到一半，余岚又要一片。她仍说“七码”，小周这次直接从桥接标签对应的抽屉取出；随后林禾叫他补“3毫米开槽垫片”到托盘，他也取的是同一盒。木工桌晚些时候的白板仍写“雨燕缺2”，装框组领料单仍写“七码补1”，三种名称在各自共享的场合都继续工作。\n\n闭馆前，林禾重新打印正式标签：供应商名称和包装号放在第一行，下面并排保留“雨燕 / 七码”。上午撕下来的两张旧纸条被夹进标签盒，抽屉里那叠灰色垫片少了三片。",
-    "explanation": "The arbitrariness of the sign means that linguistic form and concept are usually not bound by one natural or inevitable connection: the same object can be stably referred to by different forms, and those forms work mainly because a community shares and maintains the association.\n\n“Arbitrary” does not mean that individuals can rename things at will. Even a clear and accurate new form must enter shared use; sound symbolism, iconicity, word formation, historical habit, and the language system also constrain forms.",
-    "explanationZh": "符号任意性指语言形式与概念之间通常没有天然唯一绑定：同一对象可以由不同形式稳定指称，形式之所以能组织沟通，主要因为共同体共享并延续这种关联。\n\n“任意”不等于个人可随意改名。新形式即使准确清楚，也需要进入共享使用；同时拟声、象似、构词、历史习惯和语言系统都会限制形式。"
+    "storyBody": "Lucy could see her red umbrella through the school office window. The rain was getting heavier. She went up on tiptoe. “Wǒ de sǎn,” she said. The teacher slid the window a little farther open and bent down. “Sorry?”\n\nLucy spoke Mandarin at home. Whenever she asked Grandma for a sǎn on the way out, Grandma went straight to the cupboard by the door. Lucy tried the word again. The teacher only looked at the schoolbag Lucy was holding over her head to stay dry.\n\nA boy came up behind her with a blue umbrella. “I found an umbrella,” he said. The teacher took it from him and set it next to the red one. The handles knocked together. The blue one was still dripping.\n\n“Umbrella,” Lucy repeated. The teacher turned round and reached toward the two umbrellas. “Which one?” Lucy pointed to the red one with her name on it. “Red,” she said. The teacher passed it out through the window. Lucy could finally lower her bag.\n\nDad was carrying a black umbrella when he came for her. Lucy held up her red one. “I said sǎn, but the teacher didn't understand. Then I said umbrella and she got it.” She thought for a second, then pointed up. “Yours is an umbrella too, right?”\n\n“Right.” Dad moved his black umbrella over a little. Lucy opened her red one, and they went round the puddle by the gate, one on each side.",
+    "storyBodyZh": "宁宁的红伞就在传达室窗户里。外面雨越下越大，她踮着脚说：“我的伞。”值班老师把窗推开一些，弯下腰：“Sorry?”\n\n宁宁在家说中文。出门前只要朝奶奶说一声“伞呢”，奶奶就会去开门边的柜子。宁宁又说了一遍，老师只看了看她举在头顶挡雨的书包。\n\n后面一个男孩抱着一把蓝伞过来。他用英语说：“I found an umbrella.” 老师接过来，顺手放到红伞旁边。两把伞的柄碰了一下，蓝的还在滴水。\n\n“Umbrella，”宁宁跟着念。老师回过头，手已经伸向那两把伞。“Which one?” 宁宁指着贴有自己名字的红伞说：“Red.” 老师把那把伞递出窗口。宁宁终于能把书包从头顶放下来。\n\n爸爸撑着一把黑伞来接她。宁宁把手里那把举起来。“我刚才说‘伞’，老师没听懂。说 umbrella，她就知道我要什么了。”她想了想，又抬手指向爸爸头顶：“这把也是 umbrella，对吧？”\n\n“对。”爸爸把黑伞往旁边让了让。宁宁撑开自己的红伞，两个人绕着校门边那摊水走，一人走一边。",
+    "explanation": "A word’s sound and the concept it expresses usually have no single natural pairing. Mandarin sǎn and English umbrella can name the same kind of thing. Lucy changes the word, and the red umbrella stays the same.\n\nThis is called the arbitrariness of the sign. A word works through shared usage, so a name invented on the spot may mean nothing to the listener. Some word sounds do offer clues, as when a word imitates a sound.",
+    "explanationZh": "语言里，词的声音和它表达的概念通常没有唯一的天然搭配。中文的“伞”和英语的 umbrella 可以指同一类东西。宁宁换了词，红伞还是那一把。\n\n这种关系叫符号任意性。词要靠共同用法才能传意思，临时起个名字，对方未必会懂。有些词的声音也会给人提示，比如拟声词。"
   },
   {
     "id": "0232-focalization",
@@ -7058,93 +7052,85 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0232",
     "fieldTitle": "Literature and linguistics",
     "fieldTitleZh": "文学与语言学",
-    "title": "The Sentence She Could Not Hear",
-    "titleZh": "耳机里没有那句话",
-    "summary": "Before five, Jo Ann must recut an audio story about a student searching for her bow just before a performance. The first version tells the listener everything the backstage team knows, making the person who is still searching sound unreasonable.",
-    "summaryZh": "五点前，乔安必须重剪一段学生上台前找不到琴弓的录音。第一版把后台知道的事全说了出来，于是听众反倒觉得那个正在寻找的人毫无道理。",
+    "title": "The Empty Chair in the Front Row",
+    "titleZh": "第一排的空椅子",
+    "summary": "The seat in the front row stays empty. The same concert sounds rather different from out in the corridor.",
+    "summaryZh": "第一排的座位一直空着。从走廊听这段演出，却是另一回事。",
     "storyParagraphs": [
-      "On Wednesday afternoon, the community theater had to deliver a four-minute anniversary audio piece before 5:00. Jo Ann chose the few minutes before a performance when student cellist Xiao Lan could not find her bow. But during a test listen to the first version, a colleague asked, “If everyone already knew the bow was in the costume room, why did she keep looking?” Jo Ann reopened the project and saw that she had given the listener information from several backstage channels all at once, making Xiao Lan’s urgency sound unreasonable.",
-      "She laid the material out again in order: 18:39, 18:40, 18:41, and onward. At 18:40, what Xiao Lan actually heard was the zipper of the empty bow case, a stage-call reminder, and a classmate saying, “You still had it in your hand just now.” On another headset channel at the same time, someone reported that a bow had been found in the costume room, but Xiao Lan was not wearing that channel. Jo Ann kept 18:40 in its original time position and simply left the backstage channel that Xiao Lan could not hear out of the finished audio at that point.",
-      "From 18:41 to 18:42, Xiao Lan first went back to the practice room, then asked around at stage left, and in a voice message guessed that she might have left the bow in the auditorium. The backstage log already said that “a lost item was received in the costume room.” In the narration, Jo Ann gave only the time and the phrase “backstage logged a lost item,” without telling listeners that it was the bow. The narrator’s voice did not change, but the judgments available through that narration stayed close to the information Xiao Lan herself could access.",
-      "At 18:43, a stage-left assistant told Xiao Lan directly, “Your bow has been found. It’s on its way over.” This was the first time she actually received the answer. Only from that moment did Jo Ann widen the information field: the next line of narration explained that the stage manager had learned earlier, on another channel, that the costume room had found the bow. The original 18:40 backstage radio clip remained in the project library and was not moved to 18:43 and presented as if it had happened then.",
-      "After 18:44, Xiao Lan had the bow back and was preparing to go onstage. Jo Ann then shifted the focalization explicitly to the stage manager. On the work channel, the team was checking the movement of costume-change bags: the bow had been leaning beside one of them and had been carried into the costume room with it. The shift did not tell listeners that Xiao Lan should have known earlier. Instead, it opened another worker’s field of perception and turned the same few minutes from a personal search into a backstage object-flow problem.",
-      "At 4:52, Jo Ann exported the third version. On the timeline, 18:39, 18:40, 18:41, 18:43, and 18:44 remained in order, and the same third-person narrator ran through the entire piece. The 18:40 backstage radio clip that Xiao Lan could not hear was still sitting unused in the project track library. Jo Ann renamed the file “Anniversary_audio_v3,” and the progress bar reached 100%."
+      "Tess had reached the part she knew by heart and finally dared to look up. Her red scarf was still draped over the back of the front-row chair. The chair was empty. Before the concert, Grandpa had promised to sit there. She'd planned to smile at him when she finished.",
+      "The side door clicked. From the piano bench, Tess could see only a sliver of corridor beyond the curtain. Was that Grandpa? She kept playing. By the time she could look up again, the chair was still empty. She waited until she could barely hear the last note, lifted her hands and stood up to bow.",
+      "The click came as Grandpa eased open the side door. The piano was already playing. His throat had picked that moment to tickle. He cupped his hand over his mouth and backed away so he wouldn't cough in the room. Around the corner he couldn't see the piano, but he could hear it. At one very soft note he thought the piece was over. He put a hand on the wall and was about to move when the next phrase began. He stayed right there until he heard applause.",
+      "Grandpa was still in the corridor when Tess came out. “I saved you a seat,” she said.",
+      "“I know,” Grandpa said. “There was one really quiet bit in the middle. I thought you'd finished.” Tess knew which note he meant. Her teacher had asked her to play that one softer. The people inside started calling her over for the photo. She took Grandpa in through the main door and held her scarf against her chest to free up his chair."
     ],
     "storyParagraphsZh": [
-      "星期三下午，社区剧场五点前必须交出一段四分钟周年音频。乔安选了学生大提琴手小岚演出前找不到琴弓的几分钟，可第一版试听时，同事问：“既然大家早知道琴弓在服装间，她为什么还一直找？”乔安回到工程文件，发现自己把后台不同频道掌握的信息全铺给了听众，小岚的着急因此像没来由。",
-      "她把素材按18:39、18:40、18:41往后重新排。18:40这一格里，小岚实际听到的是琴盒拉链、走台催促和同伴一句“刚才还在你手上”；另一条耳机频道同时有人报告服装间发现一把琴弓，但小岚没戴那一路耳机。乔安让18:40继续保留在原时间位置，只从最终音频里拿掉她当时无法听见的后台频道。",
-      "18:41到18:42，小岚先回练习室，又在侧台问人，语音里还猜“是不是落在观众席”。后台记录此时已经写下“服装间收到遗落物”，乔安在旁白里只报时间和“后台登记了一件遗落物”，不替听众点明是琴弓。旁白声音没变，但描述能给出的判断仍被限制在小岚当时可获得的范围附近。",
-      "18:43，侧台助理当面对小岚说：“你的弓找到了，正在送过来。”这是她第一次真正得到答案。乔安从这一刻才扩大音频的信息范围：下一句旁白说明，舞台经理比她更早从另一频道知道服装间发现了琴弓。那段18:40的后台原始对讲仍留在工程素材库里，没有被挪到18:43伪装成现在发生的声音。",
-      "18:44以后，小岚拿回琴弓，准备上台。乔安随后明确把焦点转到舞台经理：工作频道里正在核对服装袋流转，原来琴弓曾靠在换场袋边，被一起带进服装间。这个转换给出的不是“小岚早该知道”的答案，而是另一名工作人员当时能看见的物件路径，让同一事件从个人寻找变成后台流转问题。",
-      "四点五十二，乔安导出第三版。时间线上18:39、18:40、18:41、18:43、18:44依次排开，同一个第三人称旁白贯穿全段；18:40那条小岚听不到的后台对讲仍停在素材库未启用轨。文件名改成“Anniversary_audio_v3”，进度条走到100%。"
+      "芊芊弹到最熟的那一段，终于敢抬头。红围巾还搭在头一排的椅背上，椅子空着。开场前外公明明说好坐这里，她本打算最后朝那个位置笑一下。",
+      "教室侧门咔哒一响。芊芊坐在琴凳上，只看见幕布边露出一条走廊。是不是外公到了？她接着弹，等到下一次能抬眼时，那把椅子还是空的。最后一个音快听不见了，她才松开手，起来鞠躬。",
+      "侧门响那一下，是外公刚把门推开一条缝。里面已响着琴声。他偏在这时候嗓子发痒，怕进去咳嗽，就捂着嘴往后退。走廊拐角那儿看不见钢琴，但声音还在。芊芊弹到一个很轻的音，他以为结束了，扶着墙刚要走，里面又响起下一句。他就站在原地，一直等到掌声起来。",
+      "芊芊出来时，外公还在走廊上。她先说：“我给你留了位。”",
+      "“我知道，”外公说，“你中间有一下特别轻。我还以为已经弹完了。”芊芊想起那一下，老师还让她在那里轻一点。合照的人开始在教室里喊她。她牵着外公从正门进去，把搭在椅背上的围巾抱在怀里，给他腾了个位置。"
     ],
     "conceptName": "Focalization",
     "conceptNameZh": "叙事聚焦",
     "explanationParagraphs": [
-      "Focalization concerns whose range of information, perception, and judgment enters a narrative; it is different from the question of who narrates. The same narrative voice can be limited to what one character sees, knows, or misunderstands, and can later move to another range.",
-      "Focalization changes what readers or listeners can use to make judgments. Information from several people can all be true without any one character possessing the whole picture at the time; chronological order, narrative voice, and field of knowledge are separate dimensions."
+      "Focalization is about whose experience and knowledge shape what a story lets us see, hear or find out. Tess sees an empty chair and hears the side door click, without seeing who is there. The same narrator then follows Grandpa, and we find out why he stayed in the corridor.",
+      "A shift in focalization can also change the meaning of a detail. Tess plays a note softly because her teacher asked her to. Out in the corridor, Grandpa hears it and thinks the piece has ended. Each has different clues to go on."
     ],
     "explanationParagraphsZh": [
-      "叙事聚焦关注信息、感知和判断经由谁的范围进入故事，与“谁在讲述”不同。同一个叙述声音可以受限于某个角色所见、所知和所误解，也可在之后移动到另一范围。",
-      "聚焦改变读者依据什么作判断。多方信息可以都真实，但不等于任何角色当时拥有完整图景；时间顺序、叙述声音与可知范围是不同维度。"
+      "叙事聚焦关系到故事让我们跟着谁看、听和知道事情。芊芊看见空椅子，听见门响，没看到门后的人。同一个讲故事的声音转到外公身上，我们才知道他为什么一直在走廊。",
+      "视角还会影响当事人怎样理解细节。芊芊按老师的要求弹轻了一下，外公听着以为曲子已经结束。有没有听完、能否看见台上，两边各有自己的线索。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The third version does not move the 18:40 backstage message to 18:43. At 18:40, the finished piece contains only information Xiao Lan could actually access. Once she learns at 18:43 that the bow has been found, the narrative field widens; at 18:44 it explicitly shifts to the stage manager, and a new understanding comes from another person’s visible path of the object. Timeline, narrator, and focal field are therefore handled separately.",
-    "overallZh": "第三版没有把18:40的后台消息挪到18:43，而是让18:40仍只出现小岚实际可得的信息；她18:43获知琴弓找到后，叙述范围才扩大。18:44再明确转向舞台经理，新的理解来自另一人的可见物件路径。时间线、叙述声音和聚焦范围因此被分别处理。",
+    "overall": "The seat in the front row stays empty. The same concert sounds rather different from out in the corridor.",
+    "overallZh": "第一排的座位一直空着。从走廊听这段演出，却是另一回事。",
     "module": {
-      "intro": "The same narrator can follow one chronological timeline while admitting only what a particular character could perceive, know, and use to judge at that moment. The field can widen when the character receives new information, and a shift to another focalizer can change how the same event is understood.",
-      "diagramTitle": "How narrative voice, chronological order, and focal field organize information separately",
+      "intro": "Track what Tess and Grandpa can each know, then check when the story lets the reader find it out.",
+      "diagramTitle": "One click, two places to stand",
       "diagramSteps": [
-        "Keep events in their actual time positions and first ask who can perceive what at each moment",
-        "Make sounds, wording, and judgments stay within the current focalizer’s field of knowledge",
-        "Information held by other characters at the same moment may be true but remain outside the narration for now",
-        "When the current character gains new information, widen what may enter the narrative",
-        "Shift focalization explicitly so another field of knowledge can produce a new relational understanding"
+        "Tess looks at the front row",
+        "The side door clicks",
+        "Follow Grandpa at the moment of the click",
+        "Hear a very soft note",
+        "The two experiences meet in the corridor"
       ],
       "diagramStepNotes": [
-        "18:40 remains at 18:40; the earlier radio clip is not moved later to create a false chronology. What changes is whether that channel belongs to Xiao Lan’s perceptual field.",
-        "The same third-person narrator remains throughout, showing that narrator and focalizer are separate dimensions.",
-        "The narration says only “backstage logged a lost item” rather than naming the bow, so the narrator’s wording also respects the current information boundary.",
-        "After Xiao Lan hears the news herself at 18:43, the narration can state that the stage manager knew earlier; the field widens only after her knowledge changes.",
-        "At 18:44, the focus explicitly moves to the stage manager’s view of object movement, adding a new interpretation rather than merely revealing an answer that had been withheld."
+        "The chair Grandpa promised to take is still empty.",
+        "From her bench she can’t see who is at the door.",
+        "It was his hand on the door. He backed into the corridor when he felt a cough coming.",
+        "Tess knows there’s more to play. Grandpa thinks she’s finished.",
+        "When Grandpa mentions that note, Tess realizes he was listening."
       ],
       "mapping": [
-        "At 18:40, only the zipper, stage call, and classmate’s words that Xiao Lan can hear are used → chronology remains intact while the information entrance is focalized.",
-        "The unused backstage radio track → information can be true and available to the editor without having to enter the narrative immediately.",
-        "The same third-person narrator → “who speaks” does not change simply because the focal field changes.",
-        "The narrative widens after Xiao Lan learns the news at 18:43 → a change in character knowledge changes what information may enter.",
-        "The shift to the stage manager at 18:44 → moving focalization reveals an object-flow relation that Xiao Lan could not previously perceive."
+        "The empty chair and the click → what Tess has to go on at that moment.",
+        "The piano heard from the corridor → information we get by following Grandpa’s experience."
       ],
-      "boundary": "Focalization is not merely delaying an answer, and it does not require chronology to be disrupted. It describes whose field of information, perception, and judgment enters a narrative. Focalization may remain fixed, move, or combine perspectives, and a character’s perspective may itself be limited or mistaken. The theater and audio materials in this story are fictional and serve only as a conceptual entry point, not as a narratology experiment or universal template.",
-      "reflection": "Why can the 18:40 backstage radio message be completely true without needing to be heard in the 18:40 finished audio, while the narrative can reasonably widen after 18:43?"
+      "boundary": "This story limits parts of what it tells us to a character’s experience. A story may shift among more perspectives or tell us things beyond what any one character knows.",
+      "reflection": "In a film a child wonders why his mother keeps checking her watch. How might the edit keep us with the child at first, then let us find out what she was waiting for?"
     },
     "moduleZh": {
-      "intro": "同一个旁白可以沿着同一条时间线讲述，却只让某个角色当时能感知、知道和据以判断的信息进入。角色真正获得新消息后，信息范围才能扩大；转向另一名角色时，故事对同一事件的理解也随之改变。",
-      "diagramTitle": "叙述声音、时间顺序与聚焦范围如何分别组织信息",
+      "intro": "试着分开芊芊和外公各自知道的事，再看看读者是什么时候知道的。",
+      "diagramTitle": "一声门响，两个人的位置",
       "diagramSteps": [
-        "保持事件的时间位置，先确定谁在该时刻能感知什么",
-        "让声音、措辞和判断不越过当前聚焦者的可知范围",
-        "同一时刻其他角色拥有的信息可以真实存在但暂不进入叙述",
-        "当前角色获得新信息后，再扩大可进入的内容",
-        "明确转换聚焦者，让另一范围带来新的关系理解"
+        "芊芊看向前排",
+        "听见侧门响",
+        "跟着外公回到门响那一刻",
+        "听见一个很轻的音",
+        "两种经历在走廊碰上"
       ],
       "diagramStepNotes": [
-        "18:40仍位于18:40，没有把早先录音后移来制造时间假象；变化是那条频道是否属于小岚的感知范围。",
-        "同一第三人称旁白始终存在，说明叙述者和聚焦者可以分离。",
-        "“后台登记了一件遗落物”不点明琴弓，使旁白的知识呈现也服从当前信息边界。",
-        "18:43小岚亲自获知后，叙述才说明舞台经理更早知道；范围扩大建立在角色知识变化之后。",
-        "18:44明确转向舞台经理的物件流转视野，带来新的理解，而不是仅补一个此前藏起来的答案。"
+        "外公答应坐下的椅子还是空的。",
+        "她的座位看不清门口，只能猜谁来了。",
+        "同一声响来自他推门。他怕咳嗽，退到走廊。",
+        "芊芊知道后面还有一句，外公以为她已经弹完。",
+        "外公说起那个音，芊芊才知道他在听。"
       ],
       "mapping": [
-        "18:40只播小岚能听见的拉链、催场和同伴话语 → 时间顺序保持，信息入口受聚焦限制。",
-        "未启用的后台对讲轨 → 真实存在的信息不等于必须立刻进入叙述。",
-        "同一第三人称旁白 → “谁讲述”没有随着聚焦范围一起变化。",
-        "18:43小岚获得消息后叙述扩大 → 角色知识变化改变可进入信息。",
-        "18:44转向舞台经理 → 聚焦移动使听众看到此前不可见的物件流转关系。"
+        "空椅子和门响 → 芊芊当时能获得的信息。",
+        "走廊里听见的琴声 → 移到外公的经验范围后才提供给读者的信息。"
       ],
-      "boundary": "叙事聚焦不等于把答案故意拖后，也不要求时间顺序被打乱。它描述信息、感知和判断经由谁的范围进入叙述；聚焦可固定、移动或组合，角色视角也可能有限或错误。本故事中的剧场与音频均为虚构，只提供概念入口，不是叙事学实验或普遍模板。",
-      "reflection": "为什么18:40的后台对讲即使真实存在，也不必在18:40的成片里让听众听见，而18:43以后叙述又可以合理扩大？"
+      "boundary": "这是用角色经历筛选信息的一种聚焦方式。故事也可以切换更多视角或提供超出任何一位角色所知的内容。",
+      "reflection": "同一场电影，一个孩子看不懂母亲为什么总在看表。剪辑怎样让观众先跟着孩子，随后才知道母亲在等什么？"
     },
     "references": [
       {
@@ -7181,10 +7167,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Wednesday afternoon, the community theater had to deliver a four-minute anniversary audio piece before 5:00. Jo Ann chose the few minutes before a performance when student cellist Xiao Lan could not find her bow. But during a test listen to the first version, a colleague asked, “If everyone already knew the bow was in the costume room, why did she keep looking?” Jo Ann reopened the project and saw that she had given the listener information from several backstage channels all at once, making Xiao Lan’s urgency sound unreasonable.\n\nShe laid the material out again in order: 18:39, 18:40, 18:41, and onward. At 18:40, what Xiao Lan actually heard was the zipper of the empty bow case, a stage-call reminder, and a classmate saying, “You still had it in your hand just now.” On another headset channel at the same time, someone reported that a bow had been found in the costume room, but Xiao Lan was not wearing that channel. Jo Ann kept 18:40 in its original time position and simply left the backstage channel that Xiao Lan could not hear out of the finished audio at that point.\n\nFrom 18:41 to 18:42, Xiao Lan first went back to the practice room, then asked around at stage left, and in a voice message guessed that she might have left the bow in the auditorium. The backstage log already said that “a lost item was received in the costume room.” In the narration, Jo Ann gave only the time and the phrase “backstage logged a lost item,” without telling listeners that it was the bow. The narrator’s voice did not change, but the judgments available through that narration stayed close to the information Xiao Lan herself could access.\n\nAt 18:43, a stage-left assistant told Xiao Lan directly, “Your bow has been found. It’s on its way over.” This was the first time she actually received the answer. Only from that moment did Jo Ann widen the information field: the next line of narration explained that the stage manager had learned earlier, on another channel, that the costume room had found the bow. The original 18:40 backstage radio clip remained in the project library and was not moved to 18:43 and presented as if it had happened then.\n\nAfter 18:44, Xiao Lan had the bow back and was preparing to go onstage. Jo Ann then shifted the focalization explicitly to the stage manager. On the work channel, the team was checking the movement of costume-change bags: the bow had been leaning beside one of them and had been carried into the costume room with it. The shift did not tell listeners that Xiao Lan should have known earlier. Instead, it opened another worker’s field of perception and turned the same few minutes from a personal search into a backstage object-flow problem.\n\nAt 4:52, Jo Ann exported the third version. On the timeline, 18:39, 18:40, 18:41, 18:43, and 18:44 remained in order, and the same third-person narrator ran through the entire piece. The 18:40 backstage radio clip that Xiao Lan could not hear was still sitting unused in the project track library. Jo Ann renamed the file “Anniversary_audio_v3,” and the progress bar reached 100%.",
-    "storyBodyZh": "星期三下午，社区剧场五点前必须交出一段四分钟周年音频。乔安选了学生大提琴手小岚演出前找不到琴弓的几分钟，可第一版试听时，同事问：“既然大家早知道琴弓在服装间，她为什么还一直找？”乔安回到工程文件，发现自己把后台不同频道掌握的信息全铺给了听众，小岚的着急因此像没来由。\n\n她把素材按18:39、18:40、18:41往后重新排。18:40这一格里，小岚实际听到的是琴盒拉链、走台催促和同伴一句“刚才还在你手上”；另一条耳机频道同时有人报告服装间发现一把琴弓，但小岚没戴那一路耳机。乔安让18:40继续保留在原时间位置，只从最终音频里拿掉她当时无法听见的后台频道。\n\n18:41到18:42，小岚先回练习室，又在侧台问人，语音里还猜“是不是落在观众席”。后台记录此时已经写下“服装间收到遗落物”，乔安在旁白里只报时间和“后台登记了一件遗落物”，不替听众点明是琴弓。旁白声音没变，但描述能给出的判断仍被限制在小岚当时可获得的范围附近。\n\n18:43，侧台助理当面对小岚说：“你的弓找到了，正在送过来。”这是她第一次真正得到答案。乔安从这一刻才扩大音频的信息范围：下一句旁白说明，舞台经理比她更早从另一频道知道服装间发现了琴弓。那段18:40的后台原始对讲仍留在工程素材库里，没有被挪到18:43伪装成现在发生的声音。\n\n18:44以后，小岚拿回琴弓，准备上台。乔安随后明确把焦点转到舞台经理：工作频道里正在核对服装袋流转，原来琴弓曾靠在换场袋边，被一起带进服装间。这个转换给出的不是“小岚早该知道”的答案，而是另一名工作人员当时能看见的物件路径，让同一事件从个人寻找变成后台流转问题。\n\n四点五十二，乔安导出第三版。时间线上18:39、18:40、18:41、18:43、18:44依次排开，同一个第三人称旁白贯穿全段；18:40那条小岚听不到的后台对讲仍停在素材库未启用轨。文件名改成“Anniversary_audio_v3”，进度条走到100%。",
-    "explanation": "Focalization concerns whose range of information, perception, and judgment enters a narrative; it is different from the question of who narrates. The same narrative voice can be limited to what one character sees, knows, or misunderstands, and can later move to another range.\n\nFocalization changes what readers or listeners can use to make judgments. Information from several people can all be true without any one character possessing the whole picture at the time; chronological order, narrative voice, and field of knowledge are separate dimensions.",
-    "explanationZh": "叙事聚焦关注信息、感知和判断经由谁的范围进入故事，与“谁在讲述”不同。同一个叙述声音可以受限于某个角色所见、所知和所误解，也可在之后移动到另一范围。\n\n聚焦改变读者依据什么作判断。多方信息可以都真实，但不等于任何角色当时拥有完整图景；时间顺序、叙述声音与可知范围是不同维度。"
+    "storyBody": "Tess had reached the part she knew by heart and finally dared to look up. Her red scarf was still draped over the back of the front-row chair. The chair was empty. Before the concert, Grandpa had promised to sit there. She'd planned to smile at him when she finished.\n\nThe side door clicked. From the piano bench, Tess could see only a sliver of corridor beyond the curtain. Was that Grandpa? She kept playing. By the time she could look up again, the chair was still empty. She waited until she could barely hear the last note, lifted her hands and stood up to bow.\n\nThe click came as Grandpa eased open the side door. The piano was already playing. His throat had picked that moment to tickle. He cupped his hand over his mouth and backed away so he wouldn't cough in the room. Around the corner he couldn't see the piano, but he could hear it. At one very soft note he thought the piece was over. He put a hand on the wall and was about to move when the next phrase began. He stayed right there until he heard applause.\n\nGrandpa was still in the corridor when Tess came out. “I saved you a seat,” she said.\n\n“I know,” Grandpa said. “There was one really quiet bit in the middle. I thought you'd finished.” Tess knew which note he meant. Her teacher had asked her to play that one softer. The people inside started calling her over for the photo. She took Grandpa in through the main door and held her scarf against her chest to free up his chair.",
+    "storyBodyZh": "芊芊弹到最熟的那一段，终于敢抬头。红围巾还搭在头一排的椅背上，椅子空着。开场前外公明明说好坐这里，她本打算最后朝那个位置笑一下。\n\n教室侧门咔哒一响。芊芊坐在琴凳上，只看见幕布边露出一条走廊。是不是外公到了？她接着弹，等到下一次能抬眼时，那把椅子还是空的。最后一个音快听不见了，她才松开手，起来鞠躬。\n\n侧门响那一下，是外公刚把门推开一条缝。里面已响着琴声。他偏在这时候嗓子发痒，怕进去咳嗽，就捂着嘴往后退。走廊拐角那儿看不见钢琴，但声音还在。芊芊弹到一个很轻的音，他以为结束了，扶着墙刚要走，里面又响起下一句。他就站在原地，一直等到掌声起来。\n\n芊芊出来时，外公还在走廊上。她先说：“我给你留了位。”\n\n“我知道，”外公说，“你中间有一下特别轻。我还以为已经弹完了。”芊芊想起那一下，老师还让她在那里轻一点。合照的人开始在教室里喊她。她牵着外公从正门进去，把搭在椅背上的围巾抱在怀里，给他腾了个位置。",
+    "explanation": "Focalization is about whose experience and knowledge shape what a story lets us see, hear or find out. Tess sees an empty chair and hears the side door click, without seeing who is there. The same narrator then follows Grandpa, and we find out why he stayed in the corridor.\n\nA shift in focalization can also change the meaning of a detail. Tess plays a note softly because her teacher asked her to. Out in the corridor, Grandpa hears it and thinks the piece has ended. Each has different clues to go on.",
+    "explanationZh": "叙事聚焦关系到故事让我们跟着谁看、听和知道事情。芊芊看见空椅子，听见门响，没看到门后的人。同一个讲故事的声音转到外公身上，我们才知道他为什么一直在走廊。\n\n视角还会影响当事人怎样理解细节。芊芊按老师的要求弹轻了一下，外公听着以为曲子已经结束。有没有听完、能否看见台上，两边各有自己的线索。"
   },
   {
     "id": "0232-pragmatics",
@@ -7193,93 +7179,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0232",
     "fieldTitle": "Literature and linguistics",
     "fieldTitleZh": "文学与语言学",
-    "title": "There’s Another Group at Ten",
-    "titleZh": "十点还有下一组",
-    "summary": "The choir must clear the hall by 9:45, and a dance class enters at ten. Su Ning gives the conductor a brief reminder about the time; a volunteer coiling cables at the back hears it too. Minutes later, the main speaker needed by the next group is dark.",
-    "summaryZh": "合唱团必须在九点四十五前撤场，舞蹈班十点进门。苏宁对指挥说了一句时间提醒，后排收线的人也听见了；几分钟后，下一组要用的主音箱已经断电。",
+    "title": "I Just Mopped",
+    "titleZh": "地刚拖过",
+    "summary": "Aunt Helen says the same thing twice. Sophie puts away the mop, and Ellie ends up with a wet paper bag.",
+    "summaryZh": "姨妈两次说了同一句话。表姐收起拖把，小芮的纸袋却湿了。",
     "storyParagraphs": [
-      "On Thursday night, the choir had to finish clearing the community hall by 9:45, and the dance class would enter at 10:00 sharp. Facilities coordinator Su Ning needed to leave the main speaker booked by the dance class and an open floor, while removing the choir’s own music stands, microphones, cups, and coats. At 9:25, the conductor asked whether they could sing the final piece once more from the beginning. Su Ning looked at the clock and said only to him, “There’s another group at ten.” The conductor changed the plan from a full run to the last eight bars.",
-      "A sound volunteer working at the back also heard the sentence, although it had not been addressed to him. He had come in temporarily to help with teardown, and the choir checklist in his hand followed the usual practice: after a performance, the group cleared its microphones, cables, and sound area. On most Thursdays, no later group continued using the equipment. Tonight’s exception—the dance class had rented the main speaker—was written on a separate venue equipment sheet posted on the side wall, while he was facing away from it and coiling cables.",
-      "Seeing the conductor shorten rehearsal and everyone speed up, he interpreted the overheard reference to “the next group” as meaning “clear the space for them as quickly as possible.” At 9:38, he unplugged the main speaker and had already coiled half of the first shared audio cable. Su Ning came back from the equipment room and found the speaker dark. Reconnecting it, powering it up, and running a test would take at least four minutes, and the dance class needed that speaker immediately for warm-up music.",
-      "Su Ning walked over, flipped the side-wall equipment sheet to the line reading “Dance class: main speaker ×1,” and put one hand on the second cable he was about to unplug. This time she looked directly at him and said, “There’s another group at ten.” Following her hand, the volunteer looked at the equipment sheet and asked, “So the main speaker stays?” Su Ning said, “Yes.” He put the half-coiled shared cable back down and continued removing only the choir’s two microphones and extension lead.",
-      "Four minutes were already gone. At 9:43, several folding chairs were still blocking the side entrance, and members of the dance class had begun waiting outside. Su Ning did not use another indirect reminder. She told the parents moving the chairs, “They come in through the side door. Clear this first.” The chairs were moved to the equipment-room entrance. At 9:47, the sound volunteer finished a ten-second test; the dance teacher heard the speaker working normally and kept the students outside to change shoes rather than asking to enter early.",
-      "At 9:58, the last choir music stand went into the equipment room. The side-door passage was clear, the main speaker was still powered on, and the choir’s two microphones were packed away. At exactly 10:00, the dance teacher pressed play, and the first warm-up track came through the speaker that had just been reconnected."
+      "Ellie had just set her paper bag on the hall tiles when she heard Aunt Helen say, “I just mopped.” She left the bag where it was. A freshly mopped floor was better than one covered in mud from outside. She bent down and picked at a knot in her laces.",
+      "Before leaving home she'd rolled up the paper for Grandma's birthday present and stood it upright in the bag. By the time she'd taken one shoe off, the bottom of the bag was wet all the way round. The outside sheet was printed with little oranges. One of them slowly darkened at the edge.",
+      "Aunt Helen came over and lifted the bag onto a stool. “I was trying to tell you to keep it off the floor. It's still wet.”",
+      "“But you said the same thing to Sophie.” When Ellie came in, her cousin was holding the mop and asking her mum if the hall still needed doing. Aunt Helen had said, “I just mopped.” Sophie put the mop back on the balcony and went back to folding ribbon.",
+      "“She asked me whether to mop. I saw you set the paper bag down and I wanted you to move it.” Aunt Helen pulled the wrapping paper out of the bag. The water mark had reached the first row of oranges.",
+      "They wrapped the present in a dry sheet of brown paper. Ellie cut out an orange from the top of the roll and wrote “For Grandma” on the back. Sophie slipped it under the ribbon."
     ],
     "storyParagraphsZh": [
-      "周四晚上，社区礼堂九点四十五必须完成合唱团撤场，十点舞蹈班准时进来。场务苏宁要留下舞蹈班预订的主音箱和整块空地，同时收走合唱团自己的谱架、话筒、杯子和外套。九点二十五，指挥问能不能把最后一首从头再唱一遍。苏宁看了钟，只对他说：“十点还有下一组。”指挥把整首改成只排最后八小节。",
-      "后排的音响志愿者也听见了，但这句话并不是对他说的。他临时来帮撤场，手里的合唱团清单沿用平常做法：演出结束后把本组话筒、线材和音响区域清空；多数周四，后面没有另一组继续使用设备。今晚舞蹈班租用主音箱的例外写在场地方另一张设备单上，贴在侧墙，他当时正背对那边收线。",
-      "看见指挥缩短排练、大家开始加快动作，他便把旁听到的“下一组”理解成“给后面的人尽快腾空”。九点三十八，他拔掉主音箱电源，把第一根公共音频线卷到一半。苏宁从器材间回来才发现音箱灭了；重新接线、开机和测试至少要四分钟，而舞蹈班一进来就要用它放热身音乐。",
-      "苏宁走到他身边，把侧墙设备单翻到“舞蹈班：主音箱×1”，一只手按住他正要拔的第二根线。这次她直接对着他说：“十点还有下一组。”志愿者顺着她的手看到设备单，问：“所以主音箱留？”苏宁答“对”。他把卷到一半的公共线放回，只收合唱团自己的两支话筒和延长线。",
-      "四分钟已经花掉。九点四十三，几把折叠椅还堵着侧门，舞蹈班有人提前到门外等。苏宁没有继续用含蓄提醒，而是对搬椅子的家长说：“他们从侧门进，先把这里清出来。”家长把椅子推到器材间门口；九点四十七，音响志愿者重新跑完十秒测试，舞蹈老师听见声音正常，带学生先在门外换鞋。",
-      "九点五十八，最后一只谱架进入器材间。侧门走道空了，主音箱仍通着电，两支合唱团话筒已经装箱。十点整，舞蹈老师按下播放键，第一段热身音乐从刚才重新接好的音箱里响起来。"
+      "纸袋一放到门厅地砖上，小芮就听见姨妈说：“地刚拖过。”她没把袋子提起来。刚拖过总比沾着外面的泥好。她低头解鞋带，手指在打结的地方抠了半天。",
+      "出门前她把外婆生日要用的包装纸卷好，竖在纸袋里。等她脱下一只鞋，袋底已经湿了一圈。最外头那张画着小橘子，有只橘子的边缘慢慢洇成了深色。",
+      "姨妈过来把纸袋提上凳子。“我刚刚是让你别放地上。还没干呢。”",
+      "“可你刚才跟姐姐也这么说。”小芮进门的时候，表姐正拿着拖把问她妈妈门厅还用不用拖。姨妈说的也是“地刚拖过”。表姐听完就把拖把放回阳台，接着叠彩带去了。",
+      "“她问我要不要再拖。我看见你的纸袋快碰到地，就想叫你换个地方。”姨妈把包装纸从袋子里抽出来。水痕已经到第一排橘子了。",
+      "她们拿一张干的牛皮纸把礼物包上。小芮从那卷纸顶端剪下一只完好的橘子，反面写了“送给外婆”。表姐把它压到彩带底下。"
     ],
     "conceptName": "Pragmatics",
     "conceptNameZh": "语用学",
     "explanationParagraphs": [
-      "Pragmatics studies how listeners combine literal meaning, addressee, shared knowledge, relationships, timing, and the immediate task to infer what an utterance is doing in that situation. The same literal content can carry different implied actions in different contexts.",
-      "Pragmatic inference is not arbitrary guessing and does not always succeed. When shared background is incomplete, a reasonable listener can still misunderstand; in high-stakes or time-pressured situations, saying things directly is often better."
+      "Pragmatics looks at how the listener, what people are doing and what they already know help us work out what an utterance is doing. “I just mopped” gives the same fact both times. It answers Sophie’s question about whether to mop again and serves as a warning when Ellie is putting her paper bag down.",
+      "Ellie took the remark to mean the floor was clean and missed the warning about water. With less background in common, it’s easier to miss what someone is getting at. A direct request or a quick question can clear it up."
     ],
     "explanationParagraphsZh": [
-      "语用学研究听者怎样结合字面意义、说话对象、共同知识、关系、时机和现场任务，推断一句话在这里要完成什么行动。同一句字面内容可在不同情境中承担不同言外作用。",
-      "语用推断不是任意猜测，也不保证成功。共享背景不足时，合理听者也可能误解；高风险或赶时间时，直接说明往往更好。"
+      "语用学研究人怎样结合说话对象、正在做的事和彼此知道的情况，听懂一句话在此刻要表达什么。“地刚拖过”说的是同一个事实。它回答了表姐要不要再拖，也被姨妈用来提醒小芮别把纸袋搁下。",
+      "小芮注意到地会比较干净，没想到纸袋会沾水。共享的背景少，言外之意就容易漏掉。说清楚要对方做哪件事，或者听不准时再问一句，都能补上这一步。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The first “There’s another group at ten” is a reply to the conductor, while the sound volunteer only overhears it and reasonably interprets it through the hall’s usual teardown practice. The second time, the utterance is addressed directly to him, and the equipment sheet, Su Ning’s hand on the cable, and their shared object of attention complete the context. Only then does the same literal sentence narrow to “the next group needs the main speaker.” The misunderstanding costs about four minutes.",
-    "overallZh": "第一次“十点还有下一组”是对指挥的回应，音响志愿者只是旁听，并依据礼堂惯常撤场方式作出合理却错误的推断。第二次话语直接面向他，设备单、苏宁按住线缆和共同注意对象补齐语境，才把相同字面内容收窄为“下一组要用主音箱”。误解真实消耗了四分钟。",
+    "overall": "Aunt Helen says the same thing twice. Sophie puts away the mop, and Ellie ends up with a wet paper bag.",
+    "overallZh": "姨妈两次说了同一句话。表姐收起拖把，小芮的纸袋却湿了。",
     "module": {
-      "intro": "“There's another group at ten” supplies stable literal information, but it does not by itself say what should be removed or left in place. The conductor and the overhearing volunteer infer different actions from different task backgrounds. Their understanding aligns only when the equipment sheet, cable, and intended addressee become jointly clear.",
-      "diagramTitle": "How pragmatic inference is constrained jointly by literal meaning and shared context",
+      "intro": "The fact about the floor stays the same. The people and what they’re about to do make the difference.",
+      "diagramTitle": "What is the sentence doing here?",
       "diagramSteps": [
-        "An utterance first provides stable literal content within a specific speaking situation",
-        "Different listeners combine it with the shared background actually available to them",
-        "When background information is incomplete, a reasonable inference can still be wrong",
-        "A new shared object of attention and new evidence can revise the earlier inference",
-        "After a costly misunderstanding, the speaker can switch to more direct language"
+        "Sophie asks with the mop in hand",
+        "Aunt Helen says “I just mopped”",
+        "A paper bag is about to touch the floor",
+        "Ellie takes it a different way",
+        "Aunt Helen makes the request clear"
       ],
       "diagramStepNotes": [
-        "The first “There’s another group at ten” clearly answers the conductor’s request to extend rehearsal, so interpreting it as a refusal is natural for the conductor.",
-        "The sound volunteer only overhears it and relies on the usual Thursday practice of clearing the whole sound area; the rental exception is neither on his checklist nor in his line of sight at that moment.",
-        "He unplugs the main speaker not because he ignores shared information, but because the relevant exception has not yet become part of the background he shares.",
-        "The second time, Su Ning addresses him directly, holds the cable, and turns the equipment sheet to the relevant line; the literal sentence and shared focus together support “leave the main speaker.”",
-        "The four-minute recovery reduces the time available for the rest of the changeover, and Su Ning then states the side-door requirement directly, showing that pragmatic competence does not mean preferring indirectness."
+        "She wants to know whether the hall still needs doing.",
+        "The fact answers the question about doing the floor again.",
+        "Aunt Helen uses the same words to steer Ellie to another place.",
+        "She thinks the floor is clean. Her paper bag and wrapping paper get damp.",
+        "She says the floor is still wet and lifts the bag onto the stool."
       ],
       "mapping": [
-        "The conductor asks to sing the full piece again → the scheduling statement functions as an indirect refusal in that exchange.",
-        "The overhearing volunteer begins unplugging the main speaker based on normal teardown practice → pragmatic inference depends on the shared knowledge actually available to the listener.",
-        "Tonight’s rental exception is not salient at first → a reasonable inference can still fail when shared background is incomplete.",
-        "The equipment sheet, Su Ning’s hand on the cable, and direct address → new shared evidence constrains and revises the implied action.",
-        "Su Ning later says directly, “They come in through the side door” → clear explicit language and pragmatic inference are not opposites, and directness can be better when time is costly."
+        "“I just mopped” → the same fact on both occasions.",
+        "The mop and the paper bag → different tasks that help listeners infer what the words are doing."
       ],
-      "boundary": "Pragmatics is not simply “reading the room,” and it does not imply that indirect wording is more sophisticated. Inference is constrained by literal content, addressee, shared knowledge, relationships, timing, and situational evidence, and it can fail, be manipulated, or require clarification. The hall and characters are fictional; the four-minute rework is a concrete cost of pragmatic misunderstanding, and direct explanation is often preferable in critical tasks.",
-      "reflection": "Why was the sound volunteer’s first interpretation reasonable at the time, while seeing the equipment sheet and jointly attending to the same cable made the very same sentence support the opposite action?"
+      "boundary": "A sentence may support more than one reasonable inference. Where clues are thin and there are practical consequences, either person can make the intended action explicit.",
+      "reflection": "A bus driver tells someone looking for their bus and another passenger about to load a large box, “This bus is leaving now.” What would each person need to check?"
     },
     "moduleZh": {
-      "intro": "“十点还有下一组”提供了稳定的字面信息，却没有单独说出此刻该收什么、该留下什么。指挥和旁听的志愿者依据不同的任务背景作出不同推断；直到设备单、线缆和说话对象同时明确，行动含义才重新对齐。",
-      "diagramTitle": "语用推断如何由字面内容与共享情境共同约束",
+      "intro": "两次拖地提醒里的事实没变，谁正准备做什么变了。",
+      "diagramTitle": "一句话，此刻在说什么",
       "diagramSteps": [
-        "一句话先提供稳定的字面内容和明确说话场合",
-        "不同听者结合自己可得的共同背景推断言外行动",
-        "背景信息不足时，合理推断也可能产生误解",
-        "新的共同注意对象与证据可以修正先前推断",
-        "高时间成本出现后，说话者可改用更直接表达"
+        "表姐提着拖把问",
+        "姨妈说“地刚拖过”",
+        "纸袋快要碰到地",
+        "小芮按另一层意思理解",
+        "姨妈把提醒说明白"
       ],
       "diagramStepNotes": [
-        "第一次“十点还有下一组”明确回应指挥的延长请求，因此对指挥而言形成拒绝很自然。",
-        "志愿者只是旁听，并依据多数周四整套撤场的经验理解“赶紧腾空”；租赁例外不在他手中的清单上，也不在当时视线内。",
-        "主音箱被拔并非因为他无视已共享信息，而是因为相关例外尚未进入他的共同背景。",
-        "第二次苏宁直接面向他、按住线缆并翻到设备单，字面句与共同注意对象一起使推断转向“主音箱留下”。",
-        "四分钟返工压缩后续换场，苏宁随后对侧门问题直接说清，表明语用能力不等于追求含蓄。"
+        "她要知道门厅还用不用拖。",
+        "对着手拿拖把的人，这句话回答了需不需要再拖。",
+        "姨妈用同一句话，想让小芮另找地方放。",
+        "她想到地干净，纸袋和包装纸受了潮。",
+        "她说地还湿，同时把纸袋放到凳子上。"
       ],
       "mapping": [
-        "指挥提出再唱整首 → 同一句排程事实在当前对话中承担拒绝延长的作用。",
-        "旁听者依据平常整套撤场开始拔音箱 → 语用推断依赖听者实际拥有的共同知识。",
-        "今晚租赁信息当时不显眼可得 → 合理推断仍可能因共享背景不完整而失败。",
-        "设备单、按住线缆和直接面向志愿者 → 新的共享线索约束并修正言外理解。",
-        "后续改用“他们从侧门进”直接说明 → 清楚表达与语用推断并不对立，时间代价高时直说更有效。"
+        "“地刚拖过” → 两次谈到的同一件事。",
+        "拖把与纸袋 → 两个听话人手头的任务，帮助判断这句话在做什么。"
       ],
-      "boundary": "语用学不等于“会察言观色”，也不意味着含糊表达更高级。推断受字面内容、说话对象、共同知识、关系、时机和现场证据约束，也可能失败、被操纵或需要澄清。本故事中的礼堂与人物均为虚构；四分钟返工正是语用误解的现实代价，关键任务中直接说明常常更合适。",
-      "reflection": "为什么音响志愿者第一次的理解在当时是合理的，而第二次看到设备单并和苏宁共同看着同一根线后，同一句话却支持了相反的现场动作？"
+      "boundary": "同一句话可能支持不止一种合理推断。线索不足、事情又有后果时，可以直接说出动作，或者先问清楚。",
+      "reflection": "公交司机对正找车的乘客和正准备搬一只大纸箱上车的人都说“这辆车马上开”。两个人各需要确认什么？"
     },
     "references": [
       {
@@ -7316,10 +7296,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Thursday night, the choir had to finish clearing the community hall by 9:45, and the dance class would enter at 10:00 sharp. Facilities coordinator Su Ning needed to leave the main speaker booked by the dance class and an open floor, while removing the choir’s own music stands, microphones, cups, and coats. At 9:25, the conductor asked whether they could sing the final piece once more from the beginning. Su Ning looked at the clock and said only to him, “There’s another group at ten.” The conductor changed the plan from a full run to the last eight bars.\n\nA sound volunteer working at the back also heard the sentence, although it had not been addressed to him. He had come in temporarily to help with teardown, and the choir checklist in his hand followed the usual practice: after a performance, the group cleared its microphones, cables, and sound area. On most Thursdays, no later group continued using the equipment. Tonight’s exception—the dance class had rented the main speaker—was written on a separate venue equipment sheet posted on the side wall, while he was facing away from it and coiling cables.\n\nSeeing the conductor shorten rehearsal and everyone speed up, he interpreted the overheard reference to “the next group” as meaning “clear the space for them as quickly as possible.” At 9:38, he unplugged the main speaker and had already coiled half of the first shared audio cable. Su Ning came back from the equipment room and found the speaker dark. Reconnecting it, powering it up, and running a test would take at least four minutes, and the dance class needed that speaker immediately for warm-up music.\n\nSu Ning walked over, flipped the side-wall equipment sheet to the line reading “Dance class: main speaker ×1,” and put one hand on the second cable he was about to unplug. This time she looked directly at him and said, “There’s another group at ten.” Following her hand, the volunteer looked at the equipment sheet and asked, “So the main speaker stays?” Su Ning said, “Yes.” He put the half-coiled shared cable back down and continued removing only the choir’s two microphones and extension lead.\n\nFour minutes were already gone. At 9:43, several folding chairs were still blocking the side entrance, and members of the dance class had begun waiting outside. Su Ning did not use another indirect reminder. She told the parents moving the chairs, “They come in through the side door. Clear this first.” The chairs were moved to the equipment-room entrance. At 9:47, the sound volunteer finished a ten-second test; the dance teacher heard the speaker working normally and kept the students outside to change shoes rather than asking to enter early.\n\nAt 9:58, the last choir music stand went into the equipment room. The side-door passage was clear, the main speaker was still powered on, and the choir’s two microphones were packed away. At exactly 10:00, the dance teacher pressed play, and the first warm-up track came through the speaker that had just been reconnected.",
-    "storyBodyZh": "周四晚上，社区礼堂九点四十五必须完成合唱团撤场，十点舞蹈班准时进来。场务苏宁要留下舞蹈班预订的主音箱和整块空地，同时收走合唱团自己的谱架、话筒、杯子和外套。九点二十五，指挥问能不能把最后一首从头再唱一遍。苏宁看了钟，只对他说：“十点还有下一组。”指挥把整首改成只排最后八小节。\n\n后排的音响志愿者也听见了，但这句话并不是对他说的。他临时来帮撤场，手里的合唱团清单沿用平常做法：演出结束后把本组话筒、线材和音响区域清空；多数周四，后面没有另一组继续使用设备。今晚舞蹈班租用主音箱的例外写在场地方另一张设备单上，贴在侧墙，他当时正背对那边收线。\n\n看见指挥缩短排练、大家开始加快动作，他便把旁听到的“下一组”理解成“给后面的人尽快腾空”。九点三十八，他拔掉主音箱电源，把第一根公共音频线卷到一半。苏宁从器材间回来才发现音箱灭了；重新接线、开机和测试至少要四分钟，而舞蹈班一进来就要用它放热身音乐。\n\n苏宁走到他身边，把侧墙设备单翻到“舞蹈班：主音箱×1”，一只手按住他正要拔的第二根线。这次她直接对着他说：“十点还有下一组。”志愿者顺着她的手看到设备单，问：“所以主音箱留？”苏宁答“对”。他把卷到一半的公共线放回，只收合唱团自己的两支话筒和延长线。\n\n四分钟已经花掉。九点四十三，几把折叠椅还堵着侧门，舞蹈班有人提前到门外等。苏宁没有继续用含蓄提醒，而是对搬椅子的家长说：“他们从侧门进，先把这里清出来。”家长把椅子推到器材间门口；九点四十七，音响志愿者重新跑完十秒测试，舞蹈老师听见声音正常，带学生先在门外换鞋。\n\n九点五十八，最后一只谱架进入器材间。侧门走道空了，主音箱仍通着电，两支合唱团话筒已经装箱。十点整，舞蹈老师按下播放键，第一段热身音乐从刚才重新接好的音箱里响起来。",
-    "explanation": "Pragmatics studies how listeners combine literal meaning, addressee, shared knowledge, relationships, timing, and the immediate task to infer what an utterance is doing in that situation. The same literal content can carry different implied actions in different contexts.\n\nPragmatic inference is not arbitrary guessing and does not always succeed. When shared background is incomplete, a reasonable listener can still misunderstand; in high-stakes or time-pressured situations, saying things directly is often better.",
-    "explanationZh": "语用学研究听者怎样结合字面意义、说话对象、共同知识、关系、时机和现场任务，推断一句话在这里要完成什么行动。同一句字面内容可在不同情境中承担不同言外作用。\n\n语用推断不是任意猜测，也不保证成功。共享背景不足时，合理听者也可能误解；高风险或赶时间时，直接说明往往更好。"
+    "storyBody": "Ellie had just set her paper bag on the hall tiles when she heard Aunt Helen say, “I just mopped.” She left the bag where it was. A freshly mopped floor was better than one covered in mud from outside. She bent down and picked at a knot in her laces.\n\nBefore leaving home she'd rolled up the paper for Grandma's birthday present and stood it upright in the bag. By the time she'd taken one shoe off, the bottom of the bag was wet all the way round. The outside sheet was printed with little oranges. One of them slowly darkened at the edge.\n\nAunt Helen came over and lifted the bag onto a stool. “I was trying to tell you to keep it off the floor. It's still wet.”\n\n“But you said the same thing to Sophie.” When Ellie came in, her cousin was holding the mop and asking her mum if the hall still needed doing. Aunt Helen had said, “I just mopped.” Sophie put the mop back on the balcony and went back to folding ribbon.\n\n“She asked me whether to mop. I saw you set the paper bag down and I wanted you to move it.” Aunt Helen pulled the wrapping paper out of the bag. The water mark had reached the first row of oranges.\n\nThey wrapped the present in a dry sheet of brown paper. Ellie cut out an orange from the top of the roll and wrote “For Grandma” on the back. Sophie slipped it under the ribbon.",
+    "storyBodyZh": "纸袋一放到门厅地砖上，小芮就听见姨妈说：“地刚拖过。”她没把袋子提起来。刚拖过总比沾着外面的泥好。她低头解鞋带，手指在打结的地方抠了半天。\n\n出门前她把外婆生日要用的包装纸卷好，竖在纸袋里。等她脱下一只鞋，袋底已经湿了一圈。最外头那张画着小橘子，有只橘子的边缘慢慢洇成了深色。\n\n姨妈过来把纸袋提上凳子。“我刚刚是让你别放地上。还没干呢。”\n\n“可你刚才跟姐姐也这么说。”小芮进门的时候，表姐正拿着拖把问她妈妈门厅还用不用拖。姨妈说的也是“地刚拖过”。表姐听完就把拖把放回阳台，接着叠彩带去了。\n\n“她问我要不要再拖。我看见你的纸袋快碰到地，就想叫你换个地方。”姨妈把包装纸从袋子里抽出来。水痕已经到第一排橘子了。\n\n她们拿一张干的牛皮纸把礼物包上。小芮从那卷纸顶端剪下一只完好的橘子，反面写了“送给外婆”。表姐把它压到彩带底下。",
+    "explanation": "Pragmatics looks at how the listener, what people are doing and what they already know help us work out what an utterance is doing. “I just mopped” gives the same fact both times. It answers Sophie’s question about whether to mop again and serves as a warning when Ellie is putting her paper bag down.\n\nEllie took the remark to mean the floor was clean and missed the warning about water. With less background in common, it’s easier to miss what someone is getting at. A direct request or a quick question can clear it up.",
+    "explanationZh": "语用学研究人怎样结合说话对象、正在做的事和彼此知道的情况，听懂一句话在此刻要表达什么。“地刚拖过”说的是同一个事实。它回答了表姐要不要再拖，也被姨妈用来提醒小芮别把纸袋搁下。\n\n小芮注意到地会比较干净，没想到纸袋会沾水。共享的背景少，言外之意就容易漏掉。说清楚要对方做哪件事，或者听不准时再问一句，都能补上这一步。"
   },
   {
     "id": "0311-opportunity-cost",
@@ -7718,93 +7698,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0312",
     "fieldTitle": "Political sciences and civics",
     "fieldTitleZh": "政治科学与公民学",
-    "title": "Six Names for Wednesday Morning",
-    "titleZh": "星期三早上的六个名字",
-    "summary": "The car-free period outside a school needs six parents to volunteer for twenty minutes each day. Xu Cheng receives more than a dozen offers to help, yet by Tuesday night Wednesday's sixth box still holds only two pencilled question marks.",
-    "summaryZh": "校门前的无车时段每天需要六名家长轮值二十分钟。许澄收到十几条愿意帮忙的私信，可到周二晚上，周三表格的第六格仍只有两个铅笔问号。",
+    "title": "One Person Short",
+    "titleZh": "差一个人",
+    "summary": "Five parents turn up in yellow vests, but the road stays open. Two others said to call if there was only one spot left. Who was supposed to say yes first?",
+    "summaryZh": "校门口来了五个穿黄背心的家长，路还是封不了。两个说“差一个再叫我”的人，究竟该等谁先答应？",
     "storyParagraphs": [
-      "At 7:45 on Monday morning, Qinghe Elementary School began its first twenty-minute car-free arrival period. The community center had delivered two sets of movable barriers to the school entrance, but the rule was that at least six registered volunteers had to each cover twenty minutes before both ends of the street could be temporarily closed. Parent Xu Cheng was responsible for organizing the following week’s roster. By lunchtime, Wednesday had only three names; the fourth, fifth, and sixth boxes were still blank.",
-      "Private messages kept arriving that afternoon. One parent had an 8:00 meeting and said, “Call me if you already have five.” Another could do either Wednesday or Friday but wanted to wait and see which day needed help more. A third genuinely could not volunteer that week but still hoped to use the car-free street every morning when dropping off a child. Once the street was closed, families that had not signed up benefited too. Xu Cheng wrote the conditions in the margins, but the formal roster still stopped at three names.",
-      "By Tuesday evening, Wednesday had finally reached five. Beside the sixth box, Xu Cheng penciled two question marks: two parents had both said, “If you really need me, I’ll come,” but neither wanted to lock in twenty minutes before knowing whether the others would show up. At 7:45 the next morning, all five confirmed volunteers were there and the sixth box was still empty. The community worker did not lift out the barriers, and several drop-off cars continued to pass in front of the gate.",
-      "After school, Xu Cheng spread the paper roster and more than a dozen conditional messages across a bench. She did not blame any particular absent parent. Instead, she changed the following week’s form so that conditional commitments themselves were visible: a parent could first mark “available,” and the page would show how many people were already available for that day. Once six were reached, all six would receive a confirmation request. If fewer than six remained by 8:00 p.m., families would be notified in advance that the street would not close the next morning; confirmed volunteers could swap with another registered parent if necessary.",
-      "The new form still had blank spaces on its first evening. Four people first marked themselves available for Wednesday; a fifth joined after seeing the count, and a sixth later confirmed. The paper sign-in sheet eventually showed six names, with one swap arrow beside them. Monday, however, still had only four confirmed volunteers, so the community announced the night before that it would not close. On the other four car-free days, families that had not volunteered used the same twenty-minute car-free street as the families that had.",
-      "At the end of the second week, Xu Cheng clipped the two weeks’ rosters together. The sixth Wednesday box on the first sheet still carried a penciled question mark; the same box on the second sheet now held a signature. Monday still had two empty boxes. The barriers by the gate were pushed back into the community storeroom, and next week’s dates were left at the bottom of the roster."
+      "Five parents in yellow vests stood outside the school. Emma's son caught her hand. “Are cars coming through today?” One of the barriers had been wheeled to the curb, but the road was still open. The community worker needed six parents stationed at the two ends before she could close the road outside the school for twenty minutes.",
+      "Before dinner the night before, Emma had four firm yeses. Two other parents had each sent her the same message: “Call me if you're one short.” One needed to swap shifts with a colleague and wanted to know she wouldn't move things around for nothing. The other said it was fine by him if others took the shift. He'd still get a quiet walk to school with his daughter, but he could step in if they really needed him. “We're still two short,” Emma typed twice. A fifth parent only said he could make it just before Emma left that morning. She tried the other two again. One hadn’t found anyone to swap shifts with. The other was already on his way to work.",
+      "The community worker wheeled the barrier back against the wall. Emma told her son to wait while a car reversed, then took his hand again and walked him around the back of it.",
+      "When it was time to plan next Wednesday, Emma asked everyone who could come to put their name on the same list. “If we have six by eight on Tuesday night, we all show up. If we're short, the road stays open.” At half past seven a fifth name went up. The parent who needed to swap shifts rang. “I saw the five. My colleague and I just switched. Save me a vest.”",
+      "The following Wednesday, once the barriers were out, a car turned around at the corner. The other parent walked down the middle of the road with his daughter. A few steps in, she saw that her shoelace had come undone and squatted right where she was to tie it."
     ],
     "storyParagraphsZh": [
-      "周一早上七点四十五，青禾小学门口第一次试行二十分钟无车接送。社区中心把两组可移动路障送到校门边，却规定每天至少六名登记志愿者各守二十分钟，才能把两端临时封住。家长许澄负责排下周轮值。到午饭前，周三那一栏只有三个名字，第四、第五、第六格都还是空的。",
-      "下午私信却不断跳出来。有人八点要开会，说“如果已经有五个就叫我”；有人周三和周五都能来，但想先看看哪天更缺；还有人这周确实无法轮值，却仍希望每天送孩子时能走无车路。因为路一旦封住，没报名的家庭也一样受益。许澄把条件写在纸表边上，正式名字仍停在三个。",
-      "到周二晚上，周三栏终于写到五个人。第六格旁边，许澄铅笔写了两个问号，因为两位家长都说“真缺我就来”，却都不愿在不知道别人是否到场时先锁死自己的二十分钟。第二天七点四十五，五个人准时站在校门口，第六格仍空着。社区工作人员没有抬出路障，几辆送学车照常穿过门前。",
-      "放学后，许澄把纸表和十几条条件式私信摊在长椅上。她没有把问题归到某个没来的家长身上，而是把下周表格改成让条件承诺本身可见：名字旁可以先标“可来”，页面实时显示已有几人；某天累计到六个可来者后，再同时发确认。晚上八点前仍不足六人，就提前通知第二天不封路；确认后临时有事，可和另一名已登记家长交换。",
-      "新的表格第一晚仍有空格。周三四个人先标“可来”，第五个人看到人数后补上，第六个人随后确认；纸质签到表上最终有六个名字，旁边还画了一次换班箭头。可星期一仍只有四人，社区前一晚就通知不封路。其余四个封路日里，没有轮值的家庭仍和轮值家庭一样使用那二十分钟无车路。",
-      "第二周结束，许澄把两周表格一起夹进文件夹。第一张周三栏第六格还留着铅笔问号，第二张同一位置已经签了名字；星期一那一栏仍空着两格。门边的路障被推回社区仓库，名单最下面留着下周日期。"
+      "校门口来了五个穿黄背心的家长。许澄的儿子拉住她：“今天车还进来呀？”一只路障已经推到路边，还没摆开。社区工作人员说过，得有六个家长在两头帮忙，才能把校门前这段路封二十分钟。",
+      "昨晚吃饭前，许澄手里只有四个人的准信。另有两位家长各发来一句：“就差一个的话叫我。”其中一位得先跟同事换班，想知道这二十分钟会不会白请。另一位说，平时带孩子走过这儿，有别人值班就够了，实在缺人他也能顶。“还差两个。”许澄回了两遍。直到今早出门前，才有第五个人说赶得来。许澄又挨个问了一遍。一个没换到班，另一个已经在去上班的路上。",
+      "社区工作人员把那只路障推回墙根。许澄让儿子先别走，等一辆倒车的轿车挪开了，才拉着他从车尾过去。",
+      "给下个周三排班时，许澄让能来的家长把名字填在同一张表上。“周二晚上八点前凑齐六个，大家就都来。凑不齐，那天不封路。”七点半有了第五个名字。先前要换班的家长打来电话：“那个五我看见了。我刚跟同事换好班，给我留一件背心。”",
+      "下周三路障摆出来以后，一辆轿车在路口掉了头。另一位家长牵着女儿从路中间走过。女孩走了几步，发现鞋带松了，干脆蹲在原地慢慢系。"
     ],
     "conceptName": "Collective action problem",
     "conceptNameZh": "集体行动困境",
     "explanationParagraphs": [
-      "A collective action problem arises when a shared outcome requires enough people to contribute, while its benefits are difficult to reserve only for contributors. Everyone may genuinely value the outcome and still have reason to wait for others to bear the time, money, or risk first.",
-      "Communication, monitoring, conditional commitments, and rules can reduce uncertainty, but they do not remove the structure in which noncontributors can still benefit. Better cooperation does not mean the problem has permanently disappeared."
+      "A collective action problem arises when people want the same result but their individual incentives can keep them from getting it. Six parents have to volunteer to close the road, and everyone can use it once it is closed. Some can afford to wait for others to take a shift. Others are willing to pitch in but worry about rearranging their day for nothing. A shared count and an agreement to show up once there are six make it easier for them to commit. Parents who do no shift still get the safer walk."
     ],
     "explanationParagraphsZh": [
-      "集体行动困境出现在共享结果需要足够多人贡献，而收益又难以只留给贡献者时。每个人都可能真心重视结果，却仍有理由等待别人先承担时间、金钱或风险。",
-      "沟通、监测、条件承诺和规则能降低不确定性，但不能消除“不贡献也可受益”的结构，因此合作改善不等于困境永久解决。"
+      "集体行动困境是指一群人想要同一个结果，各自眼下的打算却可能让它落空。校门前要六个人轮值才能封路，没值班的人也能走无车路，有人因此愿意等别人先来。还有人确实愿意来，只怕先换了班，最后仍凑不齐。大家看得见报名人数，又知道满六人就一起到场，于是更容易做决定。没值班的人仍能受益。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "Six parents must each give twenty minutes to create a car-free street that every family can then use; families that do not volunteer are not excluded from the benefit. That makes “call me when you already have five” individually understandable, yet many such decisions can leave the sixth box empty. The new form mainly changes what commitments people can see and reduces uncertainty. It does not remove free access to the benefit, which is why Monday still has only four volunteers in the second week.",
-    "overallZh": "每天六名家长各付出二十分钟，才能形成所有家庭都可使用的无车路；未轮值者并不会被排除在收益之外。因此“差一个再叫我”对单个人有现实理由，却可能让第六格一直空着。新表格主要改变了大家能看见的承诺和不确定性，没有改变免费受益的结构，所以第二周仍有一天只有四人。",
+    "overall": "Five parents turn up in yellow vests, but the road stays open. Two others said to call if there was only one spot left. Who was supposed to say yes first?",
+    "overallZh": "校门口来了五个穿黄背心的家长，路还是封不了。两个说“差一个再叫我”的人，究竟该等谁先答应？",
     "module": {
-      "intro": "Once six parents each give twenty minutes, every family can use the car-free street, including families that did not volunteer. The old form makes coordination harder, but clearer information does not remove the gap between who contributes and who benefits.",
-      "diagramTitle": "How shared benefits and a contribution threshold create a collective action problem",
+      "intro": "Everyone wants a safer walk to school. Someone has to make time for the twenty-minute shift.",
+      "diagramTitle": "Why everyone wants the road closed and they are still one short",
       "diagramSteps": [
-        "A shared outcome requires individuals to bear a real contribution cost",
-        "Once the threshold is reached, contributors and noncontributors share the benefit",
-        "When others’ participation is uncertain, waiting can be individually reasonable",
-        "If many people wait at once, the contribution threshold can fail",
-        "Visible commitments reduce uncertainty but do not eliminate the free-rider structure"
+        "A safer walk",
+        "A shift to fill",
+        "Reasons to wait",
+        "Six parents commit together",
+        "Everyone can walk through"
       ],
       "diagramStepNotes": [
-        "Each volunteer must actually give twenty minutes, so contributing is not costless.",
-        "Once the car-free period is created, families that did not volunteer can still use it, so the benefit cannot be reserved for the six contributors.",
-        "“Call me when you already have five” reduces the risk of showing up unnecessarily or bearing the burden alone, so it is not evidence of indifference.",
-        "Five volunteers genuinely arrive in the first week and still cannot close the street, showing how individually reasonable waiting can add up to collective failure.",
-        "The second-week form improves information and commitments, but Monday still has only four volunteers, showing that a better interface does not remove the basic incentive structure."
+        "Parents want their children to reach the gate with fewer cars around.",
+        "The closure needs six parent volunteers to work for everyone.",
+        "Some hope others will volunteer. Some worry about swapping a shift and still falling short.",
+        "They can all see the same list and agree to come if it reaches six.",
+        "Families can use the closed road whether they took a shift or not."
       ],
       "mapping": [
-        "Twenty minutes of volunteer duty per person → a real individual contribution cost.",
-        "The six-person threshold → the minimum contribution required for the shared outcome.",
-        "Nonvolunteering families still use the car-free street → the benefit cannot be limited to contributors.",
-        "The question mark in Wednesday’s sixth box → conditional waiting caused by uncertainty about others’ participation.",
-        "Two blank boxes on Monday in the second week → the collective action problem can recur even after coordination improves."
+        "The car-free road is the shared benefit.",
+        "The visible count and conditional sign-up help parents coordinate."
       ],
-      "boundary": "A collective action problem does not show that participants are selfish, foolish, or unconcerned about the shared outcome, and not every scheduling problem is a collective action problem. Here, shared benefits, a real personal contribution cost, and uncertainty about others’ actions all coexist. Communication, monitoring, commitments, and rules can improve cooperation, but their effects depend on the setting. The school, community, and families in this story are fictional.",
-      "reflection": "Why can making conditional commitments visible help Wednesday reach six volunteers without guaranteeing that Monday will also succeed?"
+      "boundary": "A shared list can reduce uncertainty. It cannot provide people who are unavailable. Filling the roster once leaves everyone free to use the road.",
+      "reflection": "Everyone in the block wants a broken courtyard bench fixed, but no one wants to buy the materials first. What would you ask to tell who is hoping others will pay and who is worried the repair will fall through?"
     },
     "moduleZh": {
-      "intro": "每天六名家长各付出二十分钟后，所有家庭都能使用无车路，包括没有轮值的人。旧表格加重了协调困难，但即使信息更清楚，贡献成本与共享收益之间的差别仍然存在。",
-      "diagramTitle": "共享收益与贡献门槛怎样形成集体行动困境",
+      "intro": "大家都想走一条安全的上学路，可二十分钟的时间得有人腾出来。",
+      "diagramTitle": "为什么大家都愿意封路，却还差一个",
       "diagramSteps": [
-        "共同结果需要个人承担真实贡献成本",
-        "达到门槛后收益向贡献者和未贡献者共同开放",
-        "他人是否参与不确定时，等待具有个人合理性",
-        "多人同时等待会让贡献门槛落空",
-        "可见承诺降低不确定性，但不消除搭便车结构"
+        "想走无车路",
+        "谁来值班",
+        "各自再等等",
+        "六个人一起应下",
+        "没值班也能走"
       ],
       "diagramStepNotes": [
-        "每名志愿者需要实际承担二十分钟轮值，因此贡献并非零成本。",
-        "无车路形成后，没有轮值的家庭仍可使用，收益无法只留给六名志愿者。",
-        "“已有五个再叫我”能减少个人白跑或单独承担的风险，所以并非冷漠。",
-        "第一周五人真实到场仍无法封路，显示局部合理等待可以叠加成集体失败。",
-        "第二周表格改善了信息和承诺，但星期一仍只有四人，说明界面改进没有消除基本激励结构。"
+        "家长想让孩子走到校门口时少遇到车。",
+        "这段路要六个家长帮忙，大家才能用。",
+        "有人指望别人去，有人怕先换了班却封不成路。",
+        "报名放到同一张表上，凑六人就约定一起到场。",
+        "家长照旧能带孩子走过封起来的那段路。"
       ],
       "mapping": [
-        "每人二十分钟轮值 → 真实的个人贡献成本。",
-        "六人门槛 → 共享结果必须达到的最低贡献量。",
-        "未轮值家庭照样走无车路 → 收益不能只留给贡献者。",
-        "周三第六格的问号 → 对他人行动不确定导致的条件式等待。",
-        "第二周星期一仍空两格 → 协调改善后，集体行动困境仍可能再次出现。"
+        "校门前的无车路对应大家共享的好处。",
+        "看得见人数的条件报名帮助人们协调到场。"
       ],
-      "boundary": "集体行动困境不说明参与者自私、愚蠢或不重视共同结果，也不等于所有排班问题都是集体行动问题。这里的关键是共享收益、真实个人贡献成本与他人行动不确定性同时存在。沟通、监测、承诺和规则可能改善合作，但效果依情境而异。本故事中的学校、社区与家庭均为虚构。",
-      "reflection": "为什么让条件承诺变得可见能帮助周三凑够六人，却不能保证星期一也一定成功？"
+      "boundary": "公开人数和约定可以减少白等，能到的人确实不够时一样无法成事。一次凑齐，也没有改变没出力的人仍可受益的条件。",
+      "reflection": "院子共用的长椅坏了，大家都想修，却没人愿意先买材料。你会怎么问，才能听出哪位邻居只想等别人出钱，哪位只是担心修不成？"
     },
     "references": [
       {
@@ -7841,10 +7811,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 7:45 on Monday morning, Qinghe Elementary School began its first twenty-minute car-free arrival period. The community center had delivered two sets of movable barriers to the school entrance, but the rule was that at least six registered volunteers had to each cover twenty minutes before both ends of the street could be temporarily closed. Parent Xu Cheng was responsible for organizing the following week’s roster. By lunchtime, Wednesday had only three names; the fourth, fifth, and sixth boxes were still blank.\n\nPrivate messages kept arriving that afternoon. One parent had an 8:00 meeting and said, “Call me if you already have five.” Another could do either Wednesday or Friday but wanted to wait and see which day needed help more. A third genuinely could not volunteer that week but still hoped to use the car-free street every morning when dropping off a child. Once the street was closed, families that had not signed up benefited too. Xu Cheng wrote the conditions in the margins, but the formal roster still stopped at three names.\n\nBy Tuesday evening, Wednesday had finally reached five. Beside the sixth box, Xu Cheng penciled two question marks: two parents had both said, “If you really need me, I’ll come,” but neither wanted to lock in twenty minutes before knowing whether the others would show up. At 7:45 the next morning, all five confirmed volunteers were there and the sixth box was still empty. The community worker did not lift out the barriers, and several drop-off cars continued to pass in front of the gate.\n\nAfter school, Xu Cheng spread the paper roster and more than a dozen conditional messages across a bench. She did not blame any particular absent parent. Instead, she changed the following week’s form so that conditional commitments themselves were visible: a parent could first mark “available,” and the page would show how many people were already available for that day. Once six were reached, all six would receive a confirmation request. If fewer than six remained by 8:00 p.m., families would be notified in advance that the street would not close the next morning; confirmed volunteers could swap with another registered parent if necessary.\n\nThe new form still had blank spaces on its first evening. Four people first marked themselves available for Wednesday; a fifth joined after seeing the count, and a sixth later confirmed. The paper sign-in sheet eventually showed six names, with one swap arrow beside them. Monday, however, still had only four confirmed volunteers, so the community announced the night before that it would not close. On the other four car-free days, families that had not volunteered used the same twenty-minute car-free street as the families that had.\n\nAt the end of the second week, Xu Cheng clipped the two weeks’ rosters together. The sixth Wednesday box on the first sheet still carried a penciled question mark; the same box on the second sheet now held a signature. Monday still had two empty boxes. The barriers by the gate were pushed back into the community storeroom, and next week’s dates were left at the bottom of the roster.",
-    "storyBodyZh": "周一早上七点四十五，青禾小学门口第一次试行二十分钟无车接送。社区中心把两组可移动路障送到校门边，却规定每天至少六名登记志愿者各守二十分钟，才能把两端临时封住。家长许澄负责排下周轮值。到午饭前，周三那一栏只有三个名字，第四、第五、第六格都还是空的。\n\n下午私信却不断跳出来。有人八点要开会，说“如果已经有五个就叫我”；有人周三和周五都能来，但想先看看哪天更缺；还有人这周确实无法轮值，却仍希望每天送孩子时能走无车路。因为路一旦封住，没报名的家庭也一样受益。许澄把条件写在纸表边上，正式名字仍停在三个。\n\n到周二晚上，周三栏终于写到五个人。第六格旁边，许澄铅笔写了两个问号，因为两位家长都说“真缺我就来”，却都不愿在不知道别人是否到场时先锁死自己的二十分钟。第二天七点四十五，五个人准时站在校门口，第六格仍空着。社区工作人员没有抬出路障，几辆送学车照常穿过门前。\n\n放学后，许澄把纸表和十几条条件式私信摊在长椅上。她没有把问题归到某个没来的家长身上，而是把下周表格改成让条件承诺本身可见：名字旁可以先标“可来”，页面实时显示已有几人；某天累计到六个可来者后，再同时发确认。晚上八点前仍不足六人，就提前通知第二天不封路；确认后临时有事，可和另一名已登记家长交换。\n\n新的表格第一晚仍有空格。周三四个人先标“可来”，第五个人看到人数后补上，第六个人随后确认；纸质签到表上最终有六个名字，旁边还画了一次换班箭头。可星期一仍只有四人，社区前一晚就通知不封路。其余四个封路日里，没有轮值的家庭仍和轮值家庭一样使用那二十分钟无车路。\n\n第二周结束，许澄把两周表格一起夹进文件夹。第一张周三栏第六格还留着铅笔问号，第二张同一位置已经签了名字；星期一那一栏仍空着两格。门边的路障被推回社区仓库，名单最下面留着下周日期。",
-    "explanation": "A collective action problem arises when a shared outcome requires enough people to contribute, while its benefits are difficult to reserve only for contributors. Everyone may genuinely value the outcome and still have reason to wait for others to bear the time, money, or risk first.\n\nCommunication, monitoring, conditional commitments, and rules can reduce uncertainty, but they do not remove the structure in which noncontributors can still benefit. Better cooperation does not mean the problem has permanently disappeared.",
-    "explanationZh": "集体行动困境出现在共享结果需要足够多人贡献，而收益又难以只留给贡献者时。每个人都可能真心重视结果，却仍有理由等待别人先承担时间、金钱或风险。\n\n沟通、监测、条件承诺和规则能降低不确定性，但不能消除“不贡献也可受益”的结构，因此合作改善不等于困境永久解决。"
+    "storyBody": "Five parents in yellow vests stood outside the school. Emma's son caught her hand. “Are cars coming through today?” One of the barriers had been wheeled to the curb, but the road was still open. The community worker needed six parents stationed at the two ends before she could close the road outside the school for twenty minutes.\n\nBefore dinner the night before, Emma had four firm yeses. Two other parents had each sent her the same message: “Call me if you're one short.” One needed to swap shifts with a colleague and wanted to know she wouldn't move things around for nothing. The other said it was fine by him if others took the shift. He'd still get a quiet walk to school with his daughter, but he could step in if they really needed him. “We're still two short,” Emma typed twice. A fifth parent only said he could make it just before Emma left that morning. She tried the other two again. One hadn’t found anyone to swap shifts with. The other was already on his way to work.\n\nThe community worker wheeled the barrier back against the wall. Emma told her son to wait while a car reversed, then took his hand again and walked him around the back of it.\n\nWhen it was time to plan next Wednesday, Emma asked everyone who could come to put their name on the same list. “If we have six by eight on Tuesday night, we all show up. If we're short, the road stays open.” At half past seven a fifth name went up. The parent who needed to swap shifts rang. “I saw the five. My colleague and I just switched. Save me a vest.”\n\nThe following Wednesday, once the barriers were out, a car turned around at the corner. The other parent walked down the middle of the road with his daughter. A few steps in, she saw that her shoelace had come undone and squatted right where she was to tie it.",
+    "storyBodyZh": "校门口来了五个穿黄背心的家长。许澄的儿子拉住她：“今天车还进来呀？”一只路障已经推到路边，还没摆开。社区工作人员说过，得有六个家长在两头帮忙，才能把校门前这段路封二十分钟。\n\n昨晚吃饭前，许澄手里只有四个人的准信。另有两位家长各发来一句：“就差一个的话叫我。”其中一位得先跟同事换班，想知道这二十分钟会不会白请。另一位说，平时带孩子走过这儿，有别人值班就够了，实在缺人他也能顶。“还差两个。”许澄回了两遍。直到今早出门前，才有第五个人说赶得来。许澄又挨个问了一遍。一个没换到班，另一个已经在去上班的路上。\n\n社区工作人员把那只路障推回墙根。许澄让儿子先别走，等一辆倒车的轿车挪开了，才拉着他从车尾过去。\n\n给下个周三排班时，许澄让能来的家长把名字填在同一张表上。“周二晚上八点前凑齐六个，大家就都来。凑不齐，那天不封路。”七点半有了第五个名字。先前要换班的家长打来电话：“那个五我看见了。我刚跟同事换好班，给我留一件背心。”\n\n下周三路障摆出来以后，一辆轿车在路口掉了头。另一位家长牵着女儿从路中间走过。女孩走了几步，发现鞋带松了，干脆蹲在原地慢慢系。",
+    "explanation": "A collective action problem arises when people want the same result but their individual incentives can keep them from getting it. Six parents have to volunteer to close the road, and everyone can use it once it is closed. Some can afford to wait for others to take a shift. Others are willing to pitch in but worry about rearranging their day for nothing. A shared count and an agreement to show up once there are six make it easier for them to commit. Parents who do no shift still get the safer walk.",
+    "explanationZh": "集体行动困境是指一群人想要同一个结果，各自眼下的打算却可能让它落空。校门前要六个人轮值才能封路，没值班的人也能走无车路，有人因此愿意等别人先来。还有人确实愿意来，只怕先换了班，最后仍凑不齐。大家看得见报名人数，又知道满六人就一起到场，于是更容易做决定。没值班的人仍能受益。"
   },
   {
     "id": "0312-separation-of-powers",
@@ -7853,93 +7823,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0312",
     "fieldTitle": "Political sciences and civics",
     "fieldTitleZh": "政治科学与公民学",
-    "title": "The Permit at 4:20",
-    "titleZh": "十六点二十分的通行证",
-    "summary": "At 16:20 on Saturday, the municipal plaza lowers its vehicle barrier early, leaving Lin Su’s three hundred festival programs outside. Her permit is valid until 17:00, the information desk is waiting to pack the programs, and plaza management is dealing with a sudden surge in foot traffic.",
-    "summaryZh": "周六16:20，市政广场的车辆栏杆提前落下，林素订好的三百份节目单被挡在外面。通行证写着17:00前有效，信息台已经等着装袋，而管理处正忙着应付突然增大的人流。",
+    "title": "The Permit Said Five",
+    "titleZh": "证上写的是五点",
+    "summary": "It is still well before five, but the festival programmes are stuck outside the square. Nora has a permit, and the manager has a reason to keep the barrier down.",
+    "summaryZh": "还不到下午五点，节目单却被拦在广场外。林素手里有证，管广场的人也有不抬栏杆的理由。",
     "storyParagraphs": [
-      "At 16:20 on Saturday, Lin Su stood at the east entrance to the municipal plaza, with three hundred festival programs still in the delivery van. Her permit said “delivery valid before 17:00,” but the east barrier was already down. Eight volunteers at the information desk were supposed to start packing audience bags at 16:30. The driver checked the map: going around to the underground loading entrance would add at least forty minutes.",
-      "The plaza manager came out of the booth and explained that foot traffic had grown unexpectedly, so vehicles had been stopped at 16:00. He showed Lin Su the operating manual, which did allow staff to “adjust entrances and guidance according to on-site conditions.” Lin Su asked whether that also meant changing 17:00 to 16:00. The manager did not take away her permit; he only said that crowd control had to come first. The delivery company had already started charging waiting time.",
-      "Lin Su called the review number printed on the back of the permit. After checking the permit number, the duty officer added the plaza manager to the same call. The dispute was logged with the municipal rules review office, and plaza management could not withdraw the case and handle it internally. The reviewer did not ask how the barrier should be positioned; they pulled up the existing rule and operating manual and checked only whether the current text authorized a change to the cutoff time. The boxes of programs stayed untouched in the van, the driver switched off the engine, and the waiting fee kept rising.",
-      "A little over ten minutes later, the review office gave a narrow decision: the 17:00 cutoff still stood. Plaza management could redirect vehicles, narrow the lane, or admit vans one at a time, but it could not treat “adjusting entrances” as authority to move the vehicle ban forward by an hour. The reviewer also could not create a new 16:00 rule or tell staff how to operate the barrier. The manager looked at the growing crowd and decided to move the barrier just far enough for one vehicle to pass. The delivery van entered at 16:48.",
-      "By the time the programs reached the information desk, the volunteer briefing had lost more than twenty minutes, and the delivery company had added a waiting charge. When the first visitors arrived, one unopened stack of programs was still sitting on the corner of the table. Management did not remove its other crowd measures; instead, it made the opposite entrance one-way and stationed staff to guide people on foot. Later, the manager added “weekend vehicle ban from 16:00” to the agenda for the following week’s council meeting.",
-      "At exactly 17:00, the east barrier came down again. Lin Su slipped the permit back into the delivery folder. Its time stamp read “16:48.” Outside the barrier, the next vehicle without a permit had already turned around, while the information desk was finally opening the last stack of programs."
+      "The delivery van was carrying three boxes of music festival programmes, but the east gate of the square was closed. Nora rolled down the window and handed over the permit. It said deliveries could come in until five. The square manager could direct them to a different gate if there were queues. She glanced at her phone. Only four twenty.",
+      "Graham, the square manager, pointed past the barrier. The ticket queue had spilled to the edge of the lane, with a few children at the front. “I've stopped all the vans. There's no room to get through.” Inside the square the volunteers were spreading empty paper bags across a table, ready for the programmes. The driver had started charging for the wait.",
+      "Nora called the number on the back of the permit. It went to an independent appeals office that could overturn Graham’s decision. The reviewer asked Graham to get on the line. “You can switch entrances,” she said. “The council set five as the cutoff. Permission to switch gates doesn't let you end deliveries before five. I'm overturning the early cutoff. It's still your call which gate is safe to use.”",
+      "Graham pressed the button on his radio. “West gate, can you put up two rows of barriers and leave a lane for the van?” The team at the other gate said yes, once a group of people had passed. Graham sent the driver round. If he wanted weekend deliveries to end at four in future, he'd ask the council to consider it once the festival was over.",
+      "By the time the van came through the west gate, a line of people had already picked up bags with no programmes in them. Nora and a volunteer each took a stack and started working their way along the queue. The driver caught up to show her the extra charge. She freed one hand to fold the invoice into her pocket."
     ],
     "storyParagraphsZh": [
-      "周六下午四点二十分，林素站在市政广场东口，三百份音乐节节目单就在配送车后厢里。她手里的通行证写着“17:00前配送有效”，东口栏杆却已经放下。信息台八名志愿者原定四点半开始装观众袋；司机看了导航，若绕地下卸货口，至少多四十分钟。",
-      "管理处主管从岗亭出来，解释下午人流突然变大，所以十六点就把车辆挡在外面。他翻出执行手册，上面确实允许“根据现场情况调整入口和引导方式”。林素问这是否也包括把十七点改成十六点。主管没有收走通行证，只说现场秩序得先处理；等待计费已经开始。",
-      "林素拨通通行证背面的复核电话。值班员核对证号后，把管理处主管也接进同一通话；这项争议登记在市政规则复核室，管理处不能把工单撤回本处处理。复核员没有问该怎样摆栏杆，只调出既有规则和执行手册，确认现行文本有没有授权改变禁入时限。后厢里的节目单仍一箱没动，司机关掉发动机，等待费继续往上跳。",
-      "十几分钟后，复核室给出很窄的结论：十七点时限仍有效；管理处可以改入口、缩窄通道、逐辆放行，却不能把“调整入口”直接当成提前一小时禁车。复核员也不能自己制定一个十六点新规则，更不会指挥现场怎么开栏杆。主管看了一眼不断进场的人群，决定只移开够一辆车通过的宽度。配送车在十六点四十八分驶入。",
-      "节目单送到信息台时，培训已经少了二十多分钟，配送公司也多记了一段等待费。第一批观众进场时，桌角还有一摞节目单没拆封。管理处没有撤掉其他人流措施，反而把另一侧入口改成单向，并安排人员步行引导。晚些时候，主管把“周末十六点起禁车”的建议写进下周议事会议程。",
-      "十七点整，东口栏杆再次合上。林素把通行证夹回配送文件袋，上面的时间章是“16:48”。栏杆外，下一辆没有通行证的车已经调头，信息台那边终于把最后一摞节目单拆开。"
+      "配送车载着三箱音乐节节目单，到了广场东口却进不去。林素摇下车窗，把通行证递了出去。证上写着下午五点前能送货，碰上排队可以由广场负责人改进货的门。她瞄了眼手机，才四点二十。",
+      "管广场的老顾隔着栏杆指给她看。买票的人已经排到了车道边，最前头还有几个孩子。“我把送货车都拦在外面了。实在挤不过去。”林素往广场里看了看，志愿者正把一沓沓空纸袋摊到桌上，等着装节目单。司机已经开始算等候费。",
+      "林素照证背面的号码打给了独立复核处。那里有权撤销老顾的决定。值班员让老顾也听电话。“入口可以临时改，”她说，“送货到五点是市议会定的。单凭换入口那一条，就把时间全砍掉，这个决定得撤。到五点以前，哪个门能安全放行，还是由您定。”",
+      "老顾按住对讲机问西门：“拿两排护栏，给车留一条道，来得及吗？”西门回话说可以，得先等一拨人走完。老顾让司机绕过去。至于以后要不要把周末的送货时间改到四点，他准备等音乐节办完，提请市议会讨论。",
+      "车从西门进去时，已经有一排观众领了没装节目单的纸袋。林素和志愿者各抱一摞，沿着队伍往前补。司机追上来，把多出来的等候费写给她看。她只得腾出一只手，把账单折进衣兜。"
     ],
     "conceptName": "Separation of powers",
     "conceptNameZh": "权力分立",
     "explanationParagraphs": [
-      "Separation of powers assigns general rule-making, rule execution, and final dispute resolution to functions with real independence, so an executor cannot turn its own interpretation into both a new rule and the final judgment.",
-      "Separation does not mean complete isolation. Executive bodies still need room to act, while reviewing bodies should not take over rule-making or execution."
+      "Separation of powers assigns functions such as making rules, carrying them out, and deciding disputes independently to different bodies. In the story, the council sets the cutoff and the square manager picks an entrance that works on the day. An independent appeals office can overturn a decision the manager had no power to make, leaving him to choose how to admit vans safely. That check makes the manager answer for the scope of his authority, and it takes time. To bring the usual cutoff forward, he still has to go to the council."
     ],
     "explanationParagraphsZh": [
-      "权力分立把制定一般规则、执行规则和最终裁决争议交给具有实际独立性的不同职能，使执行者不能把自己的解释同时变成新规则和终局判决。",
-      "分立不等于彼此隔绝。执行机关仍需有行动空间；裁决机关也不能越俎代庖制定规则或代替执行。"
+      "权力分立把制定规则、执行规则和独立裁决争议等权力交给不同机构。故事里的市议会定时限，广场管理处按现场情况选入口。独立复核处可以撤销超出权限的决定，把安全放行的办法留给管理处。分工让执行规则的人得说明自己的权限从哪来，也让一次争议多花了时间。要不要普遍提前截止，仍要走市议会的程序。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The existing rule sets the 17:00 cutoff, plaza management handles on-site execution, and the independent review office decides only whether management’s interpretation exceeds its authority. The review office cannot create a new 16:00 rule in place of the rule-making body or operate the barrier for management; management still keeps discretion over one-way routing, lane width, and admitting vehicles one at a time. The waiting charge, lost training time, and unopened programs make the friction of institutional checks visible, without implying that every administrative delay is caused by divided power.",
-    "overallZh": "十七点时限由既有规则确定，管理处负责现场执行，独立复核室只判断执行解释是否越过授权。它既不能替议事机构制定十六点新规则，也不替管理处摆栏杆；管理处仍保留改单向、缩通道和逐辆放行的执行空间。等待费、培训损失和未拆节目单显示了制度摩擦的现实成本，但故事不把所有行政延迟都归因于分权。",
+    "overall": "It is still well before five, but the festival programmes are stuck outside the square. Nora has a permit, and the manager has a reason to keep the barrier down.",
+    "overallZh": "还不到下午五点，节目单却被拦在广场外。林素手里有证，管广场的人也有不抬栏杆的理由。",
     "module": {
-      "intro": "A general rule first marks the boundary of executive authority. The executing body then responds to conditions on the ground, while an independent reviewing body decides only whether the interpretation exceeds that authority. Each function constrains the others while retaining room to do its own work.",
-      "diagramTitle": "How rule-making, execution, and review constrain one another",
+      "intro": "Who sets the delivery hours, who picks the gate, and who can intervene if someone goes beyond their authority?",
+      "diagramTitle": "Who can decide what once the barrier comes down",
       "diagramSteps": [
-        "A general rule first sets the public boundary of executive authority",
-        "The executing body acts in response to conditions on the ground",
-        "A dispute arises between the executive interpretation and the existing rule",
-        "An independent reviewing body decides only whether the interpretation exceeds its authority",
-        "If the general rule needs to change, the issue returns to the rule-making process"
+        "The council sets the time",
+        "The manager handles the gates",
+        "An early cutoff is disputed",
+        "The appeals office overturns the cutoff",
+        "The manager finds a safe gate"
       ],
       "diagramStepNotes": [
-        "The 17:00 cutoff is already written on the permit, so plaza management cannot rewrite it that day through its own interpretation alone.",
-        "Management can still narrow the lane, make an entrance one-way, and admit vehicles individually, showing that separation does not eliminate executive capacity.",
-        "The review case cannot be withdrawn by plaza management or turned into an internal reconsideration, which gives the reviewing function practical independence.",
-        "The review office can decide only whether the cutoff is authorized; it cannot impose 16:00 itself or operate the barrier for management.",
-        "If vehicles are to be banned at 16:00 as a general rule in the future, the manager can only submit that proposal to the body with authority to amend the rule."
+        "The permit shows the five o’clock cutoff set by the council.",
+        "The queue has reached the lane, and the manager has to find a safe way in.",
+        "Nora uses the number on her permit to challenge the decision independently.",
+        "Permission to switch gates does not give the manager power to end deliveries early.",
+        "The west gate opens after the crowd clears. A permanent change goes to the council."
       ],
       "mapping": [
-        "The permit marked 17:00 → a general rule that exists before the day’s dispute.",
-        "The barrier lowered early → the executing body’s interpretation and action in response to sudden crowd conditions.",
-        "A review case that management cannot withdraw → an independent adjudicative function.",
-        "The 16:48 time stamp → the check directly changes whether Lin Su can enter at that moment.",
-        "The proposal for the following week → changing the general rule must return to the rule-making process."
+        "The square manager carries out the rules and decides how to manage access on the ground.",
+        "The independent appeals office can decide whether he overstepped and set aside his decision."
       ],
-      "boundary": "Separation of powers does not guarantee that every decision is correct, and it does not mean that every matter requires agreement among multiple bodies. If formally separate functions are actually controlled through the same appointments, interests, or information, the constraint may be weak. Emergency procedures can move faster, but they should have a defined scope, records, a time limit, and review. The city, institutions, and event in this story are fictional.",
-      "reflection": "Why is it important that the review office neither answers to plaza management nor has the power to create a 16:00 rule or personally operate the barrier?"
+      "boundary": "This is a fictional example of dividing powers. How legislatures, executives and courts share authority varies by system. Emergency powers may also be authorised separately.",
+      "reflection": "The council says the library must stay open until eight, but the director closes it an hour early because staff are short. What should the reviewer establish first? Who should arrange the shifts within the rules?"
     },
     "moduleZh": {
-      "intro": "一般规则先划定执行权的边界，执行机构再根据现场情况行动，独立裁决机构只判断解释是否越过授权。三种职能彼此制约，也各自保留完成本职工作的空间。",
-      "diagramTitle": "规则、执行与裁决怎样在分立中彼此制约",
+      "intro": "谁定送货时间，谁选入口，有人越权又能找谁？",
+      "diagramTitle": "栏杆落下后，谁能决定什么",
       "diagramSteps": [
-        "一般规则先确定执行权的公开边界",
-        "执行机构面对现场情况采取具体行动",
-        "执行解释与既有规则发生争议",
-        "独立裁决机构只判断是否越过授权",
-        "若需改变一般规则，再回到规则制定环节"
+        "议会定时间",
+        "管理处管入口",
+        "提前拦车起了争议",
+        "复核处撤销越权决定",
+        "决定从哪儿能进"
       ],
       "diagramStepNotes": [
-        "17:00时限先写在通行证上，管理处当天不能单凭自己的解释重写它。",
-        "管理处仍能缩窄通道、改单向和逐辆放行，说明分立没有取消执行能力。",
-        "复核工单不归管理处撤回或内部改判，体现裁决职能具有实际独立性。",
-        "复核室只能判断时限授权，不能自行规定16:00，也不能代替管理处操作栏杆。",
-        "以后若要普遍提前禁车，主管只能把建议提交有权修改一般规则的议事程序。"
+        "送货证上的五点来自议会的规则。",
+        "人群挤到车道边，管理处负责安排车辆从哪里安全通过。",
+        "林素照证背面的号码，请独立复核处看管理处有没有这个权限。",
+        "临时换入口的权限没有包含提前结束所有配送。",
+        "西门等一拨人走完再放车，常规时限的调整留待议会。"
       ],
       "mapping": [
-        "写着17:00的通行证 → 先于当天争议存在的一般规则。",
-        "提前放下的栏杆 → 执行机构对突发人流作出的现场解释与行动。",
-        "不能被管理处撤回的复核工单 → 独立裁决职能。",
-        "16:48时间章 → 制约直接改变了林素当时能否进入。",
-        "下周禁车建议 → 改变一般规则必须回到规则制定环节。"
+        "管广场的人负责落地执行，现场入口由他安排。",
+        "独立复核处能判断权限和撤销越权决定。"
       ],
-      "boundary": "权力分立不保证每个决定都正确，也不等于任何事项都要多个机关一致。形式上的三套职能若受同一人事、利益或信息控制，制约可能很弱。紧急程序可以更快，但应有明确范围、记录、期限和复核。本故事中的城市、机构与活动均为虚构。",
-      "reflection": "为什么复核室既不能听命于管理处，又不能自己改成16:00或亲自指挥栏杆，反而是这项制约发挥作用的关键？"
+      "boundary": "这是虚构城镇的分权示意。真正的立法、行政和司法怎样分配权力，依各地制度而异，现场紧急处置有时也会另有授权。",
+      "reflection": "市议会定了图书馆开放到八点的规则，馆长以人员不足为由提前一小时关门。复核人员要先弄清哪件事？在规则允许范围内，排班该由谁定？"
     },
     "references": [
       {
@@ -7976,10 +7936,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 16:20 on Saturday, Lin Su stood at the east entrance to the municipal plaza, with three hundred festival programs still in the delivery van. Her permit said “delivery valid before 17:00,” but the east barrier was already down. Eight volunteers at the information desk were supposed to start packing audience bags at 16:30. The driver checked the map: going around to the underground loading entrance would add at least forty minutes.\n\nThe plaza manager came out of the booth and explained that foot traffic had grown unexpectedly, so vehicles had been stopped at 16:00. He showed Lin Su the operating manual, which did allow staff to “adjust entrances and guidance according to on-site conditions.” Lin Su asked whether that also meant changing 17:00 to 16:00. The manager did not take away her permit; he only said that crowd control had to come first. The delivery company had already started charging waiting time.\n\nLin Su called the review number printed on the back of the permit. After checking the permit number, the duty officer added the plaza manager to the same call. The dispute was logged with the municipal rules review office, and plaza management could not withdraw the case and handle it internally. The reviewer did not ask how the barrier should be positioned; they pulled up the existing rule and operating manual and checked only whether the current text authorized a change to the cutoff time. The boxes of programs stayed untouched in the van, the driver switched off the engine, and the waiting fee kept rising.\n\nA little over ten minutes later, the review office gave a narrow decision: the 17:00 cutoff still stood. Plaza management could redirect vehicles, narrow the lane, or admit vans one at a time, but it could not treat “adjusting entrances” as authority to move the vehicle ban forward by an hour. The reviewer also could not create a new 16:00 rule or tell staff how to operate the barrier. The manager looked at the growing crowd and decided to move the barrier just far enough for one vehicle to pass. The delivery van entered at 16:48.\n\nBy the time the programs reached the information desk, the volunteer briefing had lost more than twenty minutes, and the delivery company had added a waiting charge. When the first visitors arrived, one unopened stack of programs was still sitting on the corner of the table. Management did not remove its other crowd measures; instead, it made the opposite entrance one-way and stationed staff to guide people on foot. Later, the manager added “weekend vehicle ban from 16:00” to the agenda for the following week’s council meeting.\n\nAt exactly 17:00, the east barrier came down again. Lin Su slipped the permit back into the delivery folder. Its time stamp read “16:48.” Outside the barrier, the next vehicle without a permit had already turned around, while the information desk was finally opening the last stack of programs.",
-    "storyBodyZh": "周六下午四点二十分，林素站在市政广场东口，三百份音乐节节目单就在配送车后厢里。她手里的通行证写着“17:00前配送有效”，东口栏杆却已经放下。信息台八名志愿者原定四点半开始装观众袋；司机看了导航，若绕地下卸货口，至少多四十分钟。\n\n管理处主管从岗亭出来，解释下午人流突然变大，所以十六点就把车辆挡在外面。他翻出执行手册，上面确实允许“根据现场情况调整入口和引导方式”。林素问这是否也包括把十七点改成十六点。主管没有收走通行证，只说现场秩序得先处理；等待计费已经开始。\n\n林素拨通通行证背面的复核电话。值班员核对证号后，把管理处主管也接进同一通话；这项争议登记在市政规则复核室，管理处不能把工单撤回本处处理。复核员没有问该怎样摆栏杆，只调出既有规则和执行手册，确认现行文本有没有授权改变禁入时限。后厢里的节目单仍一箱没动，司机关掉发动机，等待费继续往上跳。\n\n十几分钟后，复核室给出很窄的结论：十七点时限仍有效；管理处可以改入口、缩窄通道、逐辆放行，却不能把“调整入口”直接当成提前一小时禁车。复核员也不能自己制定一个十六点新规则，更不会指挥现场怎么开栏杆。主管看了一眼不断进场的人群，决定只移开够一辆车通过的宽度。配送车在十六点四十八分驶入。\n\n节目单送到信息台时，培训已经少了二十多分钟，配送公司也多记了一段等待费。第一批观众进场时，桌角还有一摞节目单没拆封。管理处没有撤掉其他人流措施，反而把另一侧入口改成单向，并安排人员步行引导。晚些时候，主管把“周末十六点起禁车”的建议写进下周议事会议程。\n\n十七点整，东口栏杆再次合上。林素把通行证夹回配送文件袋，上面的时间章是“16:48”。栏杆外，下一辆没有通行证的车已经调头，信息台那边终于把最后一摞节目单拆开。",
-    "explanation": "Separation of powers assigns general rule-making, rule execution, and final dispute resolution to functions with real independence, so an executor cannot turn its own interpretation into both a new rule and the final judgment.\n\nSeparation does not mean complete isolation. Executive bodies still need room to act, while reviewing bodies should not take over rule-making or execution.",
-    "explanationZh": "权力分立把制定一般规则、执行规则和最终裁决争议交给具有实际独立性的不同职能，使执行者不能把自己的解释同时变成新规则和终局判决。\n\n分立不等于彼此隔绝。执行机关仍需有行动空间；裁决机关也不能越俎代庖制定规则或代替执行。"
+    "storyBody": "The delivery van was carrying three boxes of music festival programmes, but the east gate of the square was closed. Nora rolled down the window and handed over the permit. It said deliveries could come in until five. The square manager could direct them to a different gate if there were queues. She glanced at her phone. Only four twenty.\n\nGraham, the square manager, pointed past the barrier. The ticket queue had spilled to the edge of the lane, with a few children at the front. “I've stopped all the vans. There's no room to get through.” Inside the square the volunteers were spreading empty paper bags across a table, ready for the programmes. The driver had started charging for the wait.\n\nNora called the number on the back of the permit. It went to an independent appeals office that could overturn Graham’s decision. The reviewer asked Graham to get on the line. “You can switch entrances,” she said. “The council set five as the cutoff. Permission to switch gates doesn't let you end deliveries before five. I'm overturning the early cutoff. It's still your call which gate is safe to use.”\n\nGraham pressed the button on his radio. “West gate, can you put up two rows of barriers and leave a lane for the van?” The team at the other gate said yes, once a group of people had passed. Graham sent the driver round. If he wanted weekend deliveries to end at four in future, he'd ask the council to consider it once the festival was over.\n\nBy the time the van came through the west gate, a line of people had already picked up bags with no programmes in them. Nora and a volunteer each took a stack and started working their way along the queue. The driver caught up to show her the extra charge. She freed one hand to fold the invoice into her pocket.",
+    "storyBodyZh": "配送车载着三箱音乐节节目单，到了广场东口却进不去。林素摇下车窗，把通行证递了出去。证上写着下午五点前能送货，碰上排队可以由广场负责人改进货的门。她瞄了眼手机，才四点二十。\n\n管广场的老顾隔着栏杆指给她看。买票的人已经排到了车道边，最前头还有几个孩子。“我把送货车都拦在外面了。实在挤不过去。”林素往广场里看了看，志愿者正把一沓沓空纸袋摊到桌上，等着装节目单。司机已经开始算等候费。\n\n林素照证背面的号码打给了独立复核处。那里有权撤销老顾的决定。值班员让老顾也听电话。“入口可以临时改，”她说，“送货到五点是市议会定的。单凭换入口那一条，就把时间全砍掉，这个决定得撤。到五点以前，哪个门能安全放行，还是由您定。”\n\n老顾按住对讲机问西门：“拿两排护栏，给车留一条道，来得及吗？”西门回话说可以，得先等一拨人走完。老顾让司机绕过去。至于以后要不要把周末的送货时间改到四点，他准备等音乐节办完，提请市议会讨论。\n\n车从西门进去时，已经有一排观众领了没装节目单的纸袋。林素和志愿者各抱一摞，沿着队伍往前补。司机追上来，把多出来的等候费写给她看。她只得腾出一只手，把账单折进衣兜。",
+    "explanation": "Separation of powers assigns functions such as making rules, carrying them out, and deciding disputes independently to different bodies. In the story, the council sets the cutoff and the square manager picks an entrance that works on the day. An independent appeals office can overturn a decision the manager had no power to make, leaving him to choose how to admit vans safely. That check makes the manager answer for the scope of his authority, and it takes time. To bring the usual cutoff forward, he still has to go to the council.",
+    "explanationZh": "权力分立把制定规则、执行规则和独立裁决争议等权力交给不同机构。故事里的市议会定时限，广场管理处按现场情况选入口。独立复核处可以撤销超出权限的决定，把安全放行的办法留给管理处。分工让执行规则的人得说明自己的权限从哪来，也让一次争议多花了时间。要不要普遍提前截止，仍要走市议会的程序。"
   },
   {
     "id": "0312-political-legitimacy",
@@ -7988,93 +7948,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0312",
     "fieldTitle": "Political sciences and civics",
     "fieldTitleZh": "政治科学与公民学",
-    "title": "The Orange Permit on Wednesday Morning",
-    "titleZh": "星期三清晨的橙色许可",
-    "summary": "Every Wednesday from 06:00 to 08:00, Liu Sen’s street must be cleared for a street sweeper. The old notice cites an ordinance and the street really does become cleaner, yet Mara must push an elderly dialysis patient two extra blocks each week. At month’s end, a new notice keeps the same two hours.",
-    "summaryZh": "每周三06:00–08:00，刘森所在的居民街都要腾空给清扫车。旧通知有条例依据，街道也确实更干净；玛拉却因此每周要推着透析老人多走两条街。月底，新通知仍写着同样的两个小时。",
+    "title": "Could I Stop for Five Minutes?",
+    "titleZh": "能不能停五分钟",
+    "summary": "Every Wednesday, June pushes Mrs. Ward two extra streets to get to the car. The street is clean, and everyone has moved their car. The town still has her five-minute question to answer.",
+    "summaryZh": "每逢周三，小梅得推周姨多走两条街去坐车。街扫得干净，车也都挪了。镇上为什么还得回答她那句“能不能停五分钟”？",
     "storyParagraphs": [
-      "On Tuesday evening, Liu Sen came home to find a notice tucked under his windshield wiper: the entire street would be no-parking on Wednesday from 06:00 to 08:00, and vehicles left in place could be towed. The notice cited a sanitation ordinance allowing “temporary operational measures when necessary.” The next morning, most residents complied, the street sweeper passed through without difficulty, several weeks of leaves and broken glass were cleared away, and after 08:00 the cars gradually returned.",
-      "Mara, a care worker next door, began leaving forty minutes earlier from the second week onward. Every Wednesday at 06:30, she had to pick up an elderly person with limited mobility for dialysis. Normally she needed only ten minutes at the front door. Under the parking ban, she left her car two blocks away, walked back alone, and pushed the wheelchair to it. The sanitation staff did not single her out or deny that this was a burden; they only said the notice had an ordinance behind it, applied equally to all vehicles, and that 06:00 to 08:00 was the smoothest time for cleaning.",
-      "On the third Tuesday, Liu Sen went with Mara to the municipal service desk. The staff could still point to the same authorizing provision and confirm that the sanitation office had power to use temporary operational measures. But the old notice did not explain why the whole street had to be covered, why these two hours were fixed, how long the measure would continue, or who should handle Mara’s care-related need. The next morning, residents moved their cars as usual and the street was cleaned on time again. The fact that people complied did not answer those questions.",
-      "At the end of the month, a new notice appeared under Liu Sen’s wiper. The front still said 06:00–08:00, but the back now gave an end date for an eight-week trial, explained the turning space the sweeper required and why a later time was not being used, and listed how to apply for short care stops, disability transport, and emergency repairs. If an application was denied, a separate parking review office would handle the dispute. Mara submitted her care schedule and received an orange permit allowing a brief stop at the front door from 06:20 to 06:40.",
-      "On the next Wednesday, Liu Sen still moved his car to the nearby parking lot at 05:50; the two-hour burden had not disappeared. At 06:25, Mara placed the orange permit inside her windshield and helped the elderly patient into the car. The street sweeper waited for a few minutes at the previous intersection, then went around her position and continued. She did not have to ask the sweeper driver for a personal favor, and the permit did not exempt her from the rest of the Wednesday rules. After 08:00, the street was just as clean and the cars gradually returned as before.",
-      "When Liu Sen got home, he placed the old notice and the new eight-week trial notice in the same clear sleeve. Both fronts said “06:00–08:00.” The newer one had a review number and a clear end date in the lower-right corner, with the orange permit tucked between the two sheets."
+      "Mrs. Ward already had her coat on. When she heard the car was parked two streets away, she pulled the lap blanket up a little higher. June took her to dialysis every Wednesday. Since the start of summer, cars weren’t allowed to stop on the street from six to eight on cleaning mornings, even to pick someone up. Cars left behind might be towed.",
+      "June pushed the wheelchair toward the car. The street sweeper had just gone by. There was hardly a scrap of leaf left on the road. A neighbour walking the same way pointed into the distance. “Mine's over there, too. Didn't want it towed. It's a long way, though.” The week before, June had asked the street cleaning office if she could pull up outside Mrs. Ward's for five minutes. The person on the phone read out part of the regulation and said the notice was up, so everyone had to move.",
+      "At the end of the month, June went with Mrs. Ward to a town meeting. Someone said it was better to finish early so the sweeper wouldn't block the corner in rush-hour traffic. Mrs. Ward waited until he'd finished, then raised her hand. “I have to get in a car at six thirty. If it stops outside mine for five minutes, could the sweeper do another bit first?” The street cleaning supervisor spread his route map flat. He traced a curve around the corner, said that stretch could be done later, and asked for her address after the meeting.",
+      "Two weeks later, the town put up a new notice for a trial period. The hours stayed at six to eight. This time the notice explained why the sweep had to finish before rush hour and gave an end date. It said how to apply in advance for a brief stop to pick up someone in your care, and where to ask for a separate review if your application was turned down. June got an orange pass to stop outside Mrs. Ward's between six thirty and six thirty-five.",
+      "On Wednesday the neighbour walked the same two streets. As he passed Mrs. Ward's door, June was folding the wheelchair into the boot. “I see why they want the corner clear. Still too early for me,” he said, holding the car door for her. Mrs. Ward was in her seat, folding the blanket on her lap."
     ],
     "storyParagraphsZh": [
-      "星期二傍晚，刘森回家时发现挡风玻璃下压着一张通知：周三06:00–08:00整条街禁止停车，未移车辆可被拖走。通知引用清洁条例里“必要时采取临时作业措施”的条款。第二天大多数住户都照做了，清扫车顺利通过，几周积下的落叶和碎玻璃一次清走，八点后车辆又陆续开回来。",
-      "隔壁照护员玛拉却从第二个星期开始提前四十分钟出门。她每周三六点半要接一位行动不便的老人去透析，原本只需在门口停十分钟。禁停后，她把车停到两条街外，再空手走回来推轮椅过去。清洁处的人没有针对她，也没有否认这项负担，只说通知有条例依据、对所有车辆一样，而且六点到八点清扫确实最顺。",
-      "第三个星期二，刘森陪玛拉去了市政服务台。工作人员仍能指出同一条授权条款，也确认清洁处有权采取临时作业措施，但旧通知没有说明为何必须整条街、为何固定这两个小时、措施会持续到什么时候，也没有告诉玛拉照护需要应由谁处理。第二天居民仍照常挪车，清扫仍按时完成；大家是否实际服从，并没有替这些问题作答。",
-      "月底，新的通知再次夹在刘森雨刷下。正面仍是06:00–08:00，背面多了八周试行的结束日期、清扫车所需转弯空间和选择这个时段的理由，并写明短时照护、残障接送和紧急维修的申请方式；若申请被拒，争议由另一个停车复核窗口处理。玛拉提交照护排班后，拿到一张橙色许可：06:20–06:40可以在门口短暂停靠。",
-      "新的星期三，刘森仍在五点五十分把车开去旁边停车场，两小时负担一点没消失。六点二十五分，玛拉把橙色许可放到挡风玻璃内侧，扶老人上车；清扫车在前一个路口等了几分钟，再绕过她的位置继续。她不需要向清扫司机临时求情，也没有因为拿到许可就免于其他周三规则。八点以后，街面同样干净，车辆也同样陆续开回。",
-      "刘森回家时，把旧通知和新的八周试行单夹进同一个透明袋。两张纸正面都写着“06:00–08:00”；后一张右下角多了一个复核编号和明确结束日期，橙色许可夹在中间。"
+      "周姨一早就穿好了外套。听说车停在两条街外，她把膝盖上的小毯子又往上拽了拽。小梅每周三送她去做透析。入夏后，清扫那天早上六点到八点这条街不能停靠车辆，连临时接人也得去别处。留下的车可能会被拖走。",
+      "小梅推着轮椅往车那边走。清扫车刚过去，地上几乎看不见碎叶。有个邻居也走在路上，冲她们指了指远处：“我也停到那边了。不挪怕被拖，挪了可真远。”上个星期，小梅问过清洁处能不能只在周姨门口停五分钟。接电话的人念了一段规定，说当时贴了通知，所有人都得挪。",
+      "月底，小梅陪周姨去了镇上的居民会。有人说扫完早点走，转角就不会堵在上班车流里。周姨等他讲完才举手：“我六点半要上车。要是只在我门口停五分钟，能不能让扫车先扫别处？”清扫负责人把路线图摊开，沿着街角划了半圈，说那段可以放在后面扫，叫她散会后把门牌号留一下。",
+      "两周后，镇上贴出新的试行通知。六点到八点还得挪车，下面写明赶在早高峰前扫完的理由和试行结束日期，也说了怎样提前申请短时照护接送。如果被拒，可以找另一个窗口复核。小梅拿到了橙色许可，上面写着六点半到六点三十五，可以在周姨门前短停。",
+      "到了周三，那个邻居照旧走了两条街。他路过周姨门口时，小梅正在把轮椅折进后备厢。“原来是怕堵那个弯啊。我还是嫌早。”他说着替小梅扶住车门。周姨已经坐进车里，正把小毯子叠起来。"
     ],
     "conceptName": "Political legitimacy",
     "conceptNameZh": "政治合法性",
     "explanationParagraphs": [
-      "Political legitimacy asks why public power is entitled to make binding demands. Actual compliance, effective control, good outcomes, or formal legal authorization do not automatically answer that normative question.",
-      "Public reasons, limits, time boundaries, rights protection, and opportunities to challenge power may all contribute to justification, but no single indicator is necessarily sufficient, and legitimacy is not the same as popularity or majority approval."
+      "Political legitimacy is commonly used in two senses: whether people see an authority as entitled to decide, and whether that authority can actually justify its power. Moving a car for fear of towing shows the ban can be enforced. A clean street shows it achieves something. Neither settles what entitles the town to impose the burden or how it should treat those hit hardest. Public reasons, a chance to be heard and an opportunity for review give people ways to scrutinise the decision. Residents can still object to the hour."
     ],
     "explanationParagraphsZh": [
-      "政治合法性追问公共权力为何有资格提出有约束力的要求。事实服从、有效控制、好结果或形式法律依据，都不能自动回答这一规范问题。",
-      "公共理由、边界、期限、权利保护与可质疑性可能参与正当化，但没有一个单一指标必然充分，合法性也不等同于受欢迎或多数同意。"
+      "政治合法性有两层常见的意思，一是人们是否把当局视作有权作决定，二是这种权力本身凭什么正当。挪车怕被拖，说明禁停能执行。街扫干净，说明它有用。这两件事都还没有回答，镇上凭什么给住户施加这项负担，又怎样对待特别受影响的人。公开解释、听取意见和复核渠道让理由更容易被检验。嫌时间早的人依然可以提出异议。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The old arrangement already has actual compliance, successful street cleaning, and an ordinance behind it, so the issue is not simply whether there is power or a legal provision. What changes under the eight-week arrangement is that the order explains why it operates this way, when it ends, how special burdens enter rights protection, and who reviews disputes. Both versions can control the street and achieve the cleaning goal, yet the claims they make on residents’ obedience do not therefore have exactly the same normative structure. The story does not treat the orange permit, a vote, or any single procedure as a sufficient formula for legitimacy.",
-    "overallZh": "旧安排已经具备实际服从、清扫效果和条例依据，因此问题不是“有没有权力”或“有没有法律条文”。变化在于新的八周安排说明为何如此、到何时结束、特殊负担怎样进入权利保护，以及争议由谁复核。两版都能控制街道并完成清扫，但对居民提出的服从主张并不因此具有完全相同的规范结构；故事也不把橙色许可、表决或某一程序写成合法性的单一充分条件。",
+    "overall": "Every Wednesday, June pushes Mrs. Ward two extra streets to get to the car. The street is clean, and everyone has moved their car. The town still has her five-minute question to answer.",
+    "overallZh": "每逢周三，小梅得推周姨多走两条街去坐车。街扫得干净，车也都挪了。镇上为什么还得回答她那句“能不能停五分钟”？",
     "module": {
-      "intro": "Compliance, effective results, and legal authorization do not automatically explain why public power is entitled to demand obedience. Reasons, limits, duration, rights protection, and channels for review all shape how that claim to authority can be justified.",
-      "diagramTitle": "How political legitimacy differs from actual compliance and effective control",
+      "intro": "People are following the rule. What gives the town the right to make them?",
+      "diagramTitle": "From avoiding a tow to understanding the reason",
       "diagramSteps": [
-        "A public institution issues a binding order that it can actually enforce",
-        "Residents comply and the policy produces a real result",
-        "Formal authorization still leaves questions about reasons, limits, and rights",
-        "Time limits, rights protection, and review change the relationship between power and those subject to it",
-        "Continue distinguishing factual acceptance from normative justification"
+        "Everyone moves their car",
+        "Someone has further to go",
+        "A resident gets heard",
+        "The town gives reasons",
+        "The neighbour still dislikes the hour"
       ],
       "diagramStepNotes": [
-        "The old notice has an ordinance behind it, residents comply, and the street becomes cleaner, so the story does not depend on a simple lack-of-authority problem.",
-        "Mara’s dialysis transport turns an abstract general rule into a concrete issue of burden and rights, rather than merely a question of clearer wording.",
-        "The new notice explains the timing and gives the trial an eight-week limit, making the scope and boundary of the power claim more explicit.",
-        "The orange permit and separate review process allow special burdens to enter rights protection, but neither one by itself guarantees legitimacy.",
-        "The 06:00–08:00 restriction and the cleaning outcome remain the same, showing that actual compliance and policy effectiveness cannot automatically equal normative justification."
+        "The possibility of being towed gives residents a practical reason to comply.",
+        "Mrs. Ward has to get to dialysis, and the ban adds two streets to the trip.",
+        "Mrs. Ward asks for five minutes and suggests changing the order of the sweep.",
+        "The notice explains the hours, gives an end date, and says how to apply or ask for a review.",
+        "He sees why the corner needs to be clear before rush hour. He still thinks it is too early."
       ],
       "mapping": [
-        "Residents move their cars under both versions → descriptive compliance.",
-        "Both versions leave the street clean → effective results.",
-        "The old notice cites an ordinance → formal legal authorization is not a complete answer by itself.",
-        "The eight-week limit, stated reasons, care permit, and review channel → boundaries, rights protection, and contestability within the structure of justification.",
-        "Two notices both marked 06:00–08:00 → the same burden can accompany different kinds of claims to authority."
+        "Moving cars for fear of towing shows the town can enforce the ban.",
+        "Public reasons and a way to challenge the rule let residents examine what justifies its use of power."
       ],
-      "boundary": "Political legitimacy is not the same as policy effectiveness, popularity, majority approval, the absence of coercion, or simple conformity with existing law. Different theories give different weight to consent, procedure, public reasons, rights, and democratic arrangements. The city, orders, and characters in this story are fictional.",
-      "reflection": "Why do residents’ compliance, a cleaner street, and an ordinance behind the old notice still fail, by themselves, to answer why public authority is entitled to require obedience?"
+      "boundary": "A public explanation or a single exception cannot establish legitimacy by itself. Who bears the burden, what powers the authority has, and whose rights are affected also matter.",
+      "reflection": "A town introduces an earlier closing time for a night market, and every stall closes on time. What would you check to find out why traders complied? What else would you need to judge whether the town was justified?"
     },
     "moduleZh": {
-      "intro": "人们事实上服从、政策产生效果、命令也有法律依据，仍未自动回答公共权力为何有资格要求服从。理由、边界、期限、权利保护与复核渠道共同影响这项权力主张如何获得正当化。",
-      "diagramTitle": "政治合法性怎样区别于事实上的服从与有效控制",
+      "intro": "一条大家都在遵守的街道规则，凭什么可以让大家照办？",
+      "diagramTitle": "从“怕被拖车”到“明白为什么”",
       "diagramSteps": [
-        "公共机构提出能够实际执行的约束性命令",
-        "居民服从且政策产生真实效果",
-        "形式授权仍留下理由、边界与权利问题",
-        "期限、权利保护和复核改变权力关系",
-        "继续区分事实接受与规范上的正当化"
+        "大家挪走车",
+        "看见谁多走了路",
+        "被影响的人开口",
+        "镇上说明理由",
+        "有人理解，仍嫌太早"
       ],
       "diagramStepNotes": [
-        "旧通知有条例依据、居民照做、街道变干净，因此故事不靠“无权乱收费式”问题成立。",
-        "玛拉的透析接送让一般命令的具体负担进入事件，而不是只讨论通知写得清不清楚。",
-        "新通知说明时段理由和八周期限，使权力主张出现可说明的范围与边界。",
-        "橙色许可和独立复核让特殊负担可以进入权利保护，但它们并不单独保证合法性。",
-        "06:00–08:00和清扫结果都没变，说明实际服从与政策有效性不能自动等同于规范正当性。"
+        "可能被拖车是一条很实际的理由。",
+        "周姨要赶去透析，禁停让她多走两条街。",
+        "周姨提出只停五分钟，并问清扫顺序能否调整。",
+        "通知给出时段、试行结束日期及申请和复核办法。",
+        "邻居听懂了为什么要在高峰前扫完，自己依然不喜欢这个时间。"
       ],
       "mapping": [
-        "居民两版都挪车 → 描述性的事实服从。",
-        "两版都把街道扫干净 → 有效结果。",
-        "旧通知引用条例 → 形式法律依据本身不是完整答案。",
-        "八周期限、理由、照护许可和复核渠道 → 正当化结构中的边界、权利保护与可质疑性。",
-        "两张都写06:00–08:00的通知 → 相同负担可以伴随不同性质的权威主张。"
+        "怕车被拖所产生的服从，说明当局有能力执行。",
+        "公开给出的理由及修正规则的渠道，让居民能检验当局为什么能这样管。"
       ],
-      "boundary": "政治合法性不等于政策有效、受欢迎、获得多数票、没有强制，也不等于只要符合现行条文便已回答全部规范问题。不同理论会赋予同意、程序、公共理由、权利与民主安排不同权重。本故事中的城市、命令和人物均为虚构。",
-      "reflection": "为什么居民都照做、街道也确实更干净、旧通知还有条例依据，仍不足以单独回答公共权力为何有资格要求他们服从？"
+      "boundary": "一条说明或一次例外并不能证明规则正当。利益分配、当局的权限与受影响者的权利仍需审视。这个镇的做法只是检验理由的一种方式。",
+      "reflection": "镇上临时把夜市关门时间提前，摊主们都准时收摊。要判断人们为何服从，以及镇上凭什么能提前关门，你分别会查什么？"
     },
     "references": [
       {
@@ -8111,10 +8061,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Tuesday evening, Liu Sen came home to find a notice tucked under his windshield wiper: the entire street would be no-parking on Wednesday from 06:00 to 08:00, and vehicles left in place could be towed. The notice cited a sanitation ordinance allowing “temporary operational measures when necessary.” The next morning, most residents complied, the street sweeper passed through without difficulty, several weeks of leaves and broken glass were cleared away, and after 08:00 the cars gradually returned.\n\nMara, a care worker next door, began leaving forty minutes earlier from the second week onward. Every Wednesday at 06:30, she had to pick up an elderly person with limited mobility for dialysis. Normally she needed only ten minutes at the front door. Under the parking ban, she left her car two blocks away, walked back alone, and pushed the wheelchair to it. The sanitation staff did not single her out or deny that this was a burden; they only said the notice had an ordinance behind it, applied equally to all vehicles, and that 06:00 to 08:00 was the smoothest time for cleaning.\n\nOn the third Tuesday, Liu Sen went with Mara to the municipal service desk. The staff could still point to the same authorizing provision and confirm that the sanitation office had power to use temporary operational measures. But the old notice did not explain why the whole street had to be covered, why these two hours were fixed, how long the measure would continue, or who should handle Mara’s care-related need. The next morning, residents moved their cars as usual and the street was cleaned on time again. The fact that people complied did not answer those questions.\n\nAt the end of the month, a new notice appeared under Liu Sen’s wiper. The front still said 06:00–08:00, but the back now gave an end date for an eight-week trial, explained the turning space the sweeper required and why a later time was not being used, and listed how to apply for short care stops, disability transport, and emergency repairs. If an application was denied, a separate parking review office would handle the dispute. Mara submitted her care schedule and received an orange permit allowing a brief stop at the front door from 06:20 to 06:40.\n\nOn the next Wednesday, Liu Sen still moved his car to the nearby parking lot at 05:50; the two-hour burden had not disappeared. At 06:25, Mara placed the orange permit inside her windshield and helped the elderly patient into the car. The street sweeper waited for a few minutes at the previous intersection, then went around her position and continued. She did not have to ask the sweeper driver for a personal favor, and the permit did not exempt her from the rest of the Wednesday rules. After 08:00, the street was just as clean and the cars gradually returned as before.\n\nWhen Liu Sen got home, he placed the old notice and the new eight-week trial notice in the same clear sleeve. Both fronts said “06:00–08:00.” The newer one had a review number and a clear end date in the lower-right corner, with the orange permit tucked between the two sheets.",
-    "storyBodyZh": "星期二傍晚，刘森回家时发现挡风玻璃下压着一张通知：周三06:00–08:00整条街禁止停车，未移车辆可被拖走。通知引用清洁条例里“必要时采取临时作业措施”的条款。第二天大多数住户都照做了，清扫车顺利通过，几周积下的落叶和碎玻璃一次清走，八点后车辆又陆续开回来。\n\n隔壁照护员玛拉却从第二个星期开始提前四十分钟出门。她每周三六点半要接一位行动不便的老人去透析，原本只需在门口停十分钟。禁停后，她把车停到两条街外，再空手走回来推轮椅过去。清洁处的人没有针对她，也没有否认这项负担，只说通知有条例依据、对所有车辆一样，而且六点到八点清扫确实最顺。\n\n第三个星期二，刘森陪玛拉去了市政服务台。工作人员仍能指出同一条授权条款，也确认清洁处有权采取临时作业措施，但旧通知没有说明为何必须整条街、为何固定这两个小时、措施会持续到什么时候，也没有告诉玛拉照护需要应由谁处理。第二天居民仍照常挪车，清扫仍按时完成；大家是否实际服从，并没有替这些问题作答。\n\n月底，新的通知再次夹在刘森雨刷下。正面仍是06:00–08:00，背面多了八周试行的结束日期、清扫车所需转弯空间和选择这个时段的理由，并写明短时照护、残障接送和紧急维修的申请方式；若申请被拒，争议由另一个停车复核窗口处理。玛拉提交照护排班后，拿到一张橙色许可：06:20–06:40可以在门口短暂停靠。\n\n新的星期三，刘森仍在五点五十分把车开去旁边停车场，两小时负担一点没消失。六点二十五分，玛拉把橙色许可放到挡风玻璃内侧，扶老人上车；清扫车在前一个路口等了几分钟，再绕过她的位置继续。她不需要向清扫司机临时求情，也没有因为拿到许可就免于其他周三规则。八点以后，街面同样干净，车辆也同样陆续开回。\n\n刘森回家时，把旧通知和新的八周试行单夹进同一个透明袋。两张纸正面都写着“06:00–08:00”；后一张右下角多了一个复核编号和明确结束日期，橙色许可夹在中间。",
-    "explanation": "Political legitimacy asks why public power is entitled to make binding demands. Actual compliance, effective control, good outcomes, or formal legal authorization do not automatically answer that normative question.\n\nPublic reasons, limits, time boundaries, rights protection, and opportunities to challenge power may all contribute to justification, but no single indicator is necessarily sufficient, and legitimacy is not the same as popularity or majority approval.",
-    "explanationZh": "政治合法性追问公共权力为何有资格提出有约束力的要求。事实服从、有效控制、好结果或形式法律依据，都不能自动回答这一规范问题。\n\n公共理由、边界、期限、权利保护与可质疑性可能参与正当化，但没有一个单一指标必然充分，合法性也不等同于受欢迎或多数同意。"
+    "storyBody": "Mrs. Ward already had her coat on. When she heard the car was parked two streets away, she pulled the lap blanket up a little higher. June took her to dialysis every Wednesday. Since the start of summer, cars weren’t allowed to stop on the street from six to eight on cleaning mornings, even to pick someone up. Cars left behind might be towed.\n\nJune pushed the wheelchair toward the car. The street sweeper had just gone by. There was hardly a scrap of leaf left on the road. A neighbour walking the same way pointed into the distance. “Mine's over there, too. Didn't want it towed. It's a long way, though.” The week before, June had asked the street cleaning office if she could pull up outside Mrs. Ward's for five minutes. The person on the phone read out part of the regulation and said the notice was up, so everyone had to move.\n\nAt the end of the month, June went with Mrs. Ward to a town meeting. Someone said it was better to finish early so the sweeper wouldn't block the corner in rush-hour traffic. Mrs. Ward waited until he'd finished, then raised her hand. “I have to get in a car at six thirty. If it stops outside mine for five minutes, could the sweeper do another bit first?” The street cleaning supervisor spread his route map flat. He traced a curve around the corner, said that stretch could be done later, and asked for her address after the meeting.\n\nTwo weeks later, the town put up a new notice for a trial period. The hours stayed at six to eight. This time the notice explained why the sweep had to finish before rush hour and gave an end date. It said how to apply in advance for a brief stop to pick up someone in your care, and where to ask for a separate review if your application was turned down. June got an orange pass to stop outside Mrs. Ward's between six thirty and six thirty-five.\n\nOn Wednesday the neighbour walked the same two streets. As he passed Mrs. Ward's door, June was folding the wheelchair into the boot. “I see why they want the corner clear. Still too early for me,” he said, holding the car door for her. Mrs. Ward was in her seat, folding the blanket on her lap.",
+    "storyBodyZh": "周姨一早就穿好了外套。听说车停在两条街外，她把膝盖上的小毯子又往上拽了拽。小梅每周三送她去做透析。入夏后，清扫那天早上六点到八点这条街不能停靠车辆，连临时接人也得去别处。留下的车可能会被拖走。\n\n小梅推着轮椅往车那边走。清扫车刚过去，地上几乎看不见碎叶。有个邻居也走在路上，冲她们指了指远处：“我也停到那边了。不挪怕被拖，挪了可真远。”上个星期，小梅问过清洁处能不能只在周姨门口停五分钟。接电话的人念了一段规定，说当时贴了通知，所有人都得挪。\n\n月底，小梅陪周姨去了镇上的居民会。有人说扫完早点走，转角就不会堵在上班车流里。周姨等他讲完才举手：“我六点半要上车。要是只在我门口停五分钟，能不能让扫车先扫别处？”清扫负责人把路线图摊开，沿着街角划了半圈，说那段可以放在后面扫，叫她散会后把门牌号留一下。\n\n两周后，镇上贴出新的试行通知。六点到八点还得挪车，下面写明赶在早高峰前扫完的理由和试行结束日期，也说了怎样提前申请短时照护接送。如果被拒，可以找另一个窗口复核。小梅拿到了橙色许可，上面写着六点半到六点三十五，可以在周姨门前短停。\n\n到了周三，那个邻居照旧走了两条街。他路过周姨门口时，小梅正在把轮椅折进后备厢。“原来是怕堵那个弯啊。我还是嫌早。”他说着替小梅扶住车门。周姨已经坐进车里，正把小毯子叠起来。",
+    "explanation": "Political legitimacy is commonly used in two senses: whether people see an authority as entitled to decide, and whether that authority can actually justify its power. Moving a car for fear of towing shows the ban can be enforced. A clean street shows it achieves something. Neither settles what entitles the town to impose the burden or how it should treat those hit hardest. Public reasons, a chance to be heard and an opportunity for review give people ways to scrutinise the decision. Residents can still object to the hour.",
+    "explanationZh": "政治合法性有两层常见的意思，一是人们是否把当局视作有权作决定，二是这种权力本身凭什么正当。挪车怕被拖，说明禁停能执行。街扫干净，说明它有用。这两件事都还没有回答，镇上凭什么给住户施加这项负担，又怎样对待特别受影响的人。公开解释、听取意见和复核渠道让理由更容易被检验。嫌时间早的人依然可以提出异议。"
   },
   {
     "id": "0313-cognitive-dissonance",
@@ -8123,93 +8073,85 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0313",
     "fieldTitle": "Psychology",
     "fieldTitleZh": "心理学",
-    "title": "The Recording She Kept Not Opening",
-    "titleZh": "那段一直没点开的录音",
-    "summary": "For years, Mei Ruo has insisted on anonymous first-round auditions with the same scoring system for everyone. She recognizes 17 as a former student and advances him; ten minutes later, the final sheet gives 17 a score of 82 and 23 a score of 86. She adds two unpublished criteria beside 17, then keeps avoiding 23’s backup recording.",
-    "summaryZh": "梅若多年坚持第一轮匿名试音、统一评分。她认出17号是旧学生，先把他写进下一轮；十分钟后，总分表显示17号82分、23号86分。她在17号旁补上两项从未公布的标准，却一直没点开23号的备用录音。",
+    "title": "Number Twenty-Three Was Still Unplayed",
+    "titleZh": "二十三号还没点开",
+    "summary": "Ruth promised to use the same score sheet for everyone. Then she recognizes a singer and comes up with a rule that helps him alone.",
+    "summaryZh": "梅若答应大家按同一张表选人。听出熟人的声音后，她发现自己多了一条只对他有利的标准。",
     "storyParagraphs": [
-      "On Tuesday evening, the community choir had to finalize its solo candidates before 10:00. Mei Ruo had already spent two hours listening to anonymous recordings. For several seasons, she had written into the audition notice that the first round would use numbers only and the same five scoring categories for everyone, and she had previously refused requests to see names in advance. But when she heard candidate 17, she recognized the voice of her former student Qiao Ning. With only three weeks left before the performance, she thought about how well he knew her conducting cues and wrote 17 onto the next-round list.",
-      "Ten minutes later, the assistant handed her the completed score summary. Candidate 17 had 82 points; candidate 23 had 86, with higher scores in both intonation and breath control. Mei Ruo did not change the list. Instead, she added “stage familiarity, rehearsal efficiency” beside 17. Neither item was part of the five first-round criteria that had been published in advance. When the assistant asked what to do about 23, she said to prepare the notification template first.",
-      "At home, Mei Ruo opened the audition email folder and saw the message she had sent to the entire choir the previous month: “First round anonymous. Use the same score sheet. Names are opened only at callbacks.” She closed the message and switched to 17’s backup recording. Candidate 23 had also uploaded a second clip. Her cursor paused over the filename, but she did not open it. The next day, when someone asked why 23 had not advanced, she said only, “Overall fit is not just about the numbers,” and closed the laptop.",
-      "At rehearsal that afternoon, 17 sang through a passage. Qiao Ning really was quick to follow Mei Ruo’s gestures, but one high note still needed to be lowered. During the break, the assistant placed a tablet on the piano; 23’s backup clip still showed “unplayed.” Mei Ruo went back to editing the score, then returned halfway through. At the top of the page were her own words: “anonymous first round.” She did not delete the rule, and she did not remove 17 from the list.",
-      "At 9:00 that evening, she finally opened 23’s backup recording and dragged 17’s version of the same passage beside it to listen again. She did not declare her earlier choice invalid or pretend it had never happened. Instead, she changed what happened next: both 17 and 23 received the same message inviting them to an added thirty-second live callback on Thursday, singing the same passage, with another conductor who had not taken part in the first-round scoring listening as well. The callback slot, originally reserved for only one person, grew by twenty minutes.",
-      "Before the Thursday callback began, two score sheets lay on the piano, marked only 17 and 23. Mei Ruo drew a thin line through “stage familiarity” beside 17 and left a new scoring box empty next to it. She laid the pen horizontally between the two numbered sheets. Someone was already waiting outside the door."
+      "Nora was about to press play when Ruth drew the laptop closer. “Leave number 23 for now. We’ve only got time for one more callback. I’m thinking of giving it to 17.”",
+      "There was an audible breath in 17’s recording. Ruth knew it was Ben, a former student. The spring concert was only three weeks away. Ben already knew her cues, which could save time rehearsing the solo.",
+      "Nora handed over the scores the panel had just finished. They’d marked the two recordings of the required song. Seventeen had 82 and 23 had 86. Ruth had promised to choose from the recordings using the same score sheet for everyone. Beside 17 she wrote, “Knows my cues.” The two scores were easier to look at with that note on the page. She closed the recording window and opened an invitation for 17.",
+      "“Twenty-three sent an extra recording of the bit you said was hardest.” Nora gathered up her music. “I’ve left the file here.”",
+      "Halfway through the invitation, Ruth pulled up the original email to check the time she’d given the applicants. The last line was in bold, added by Ruth herself: “If you recognize a voice, use the same score sheet.” She looked at it for a moment, put the invitation aside and played 23’s recording. Just before the change of key, her wrist lifted out of habit. The singer came in right on the next phrase.",
+      "Two invitations went out together. The conductor from the neighbouring choir agreed to listen. He got two copies of the music, marked only with numbers, and the same score sheet for both singers. Ruth had booked the room for fifteen minutes of piano practice straight after the callback. She gave that time to the second singer. When someone arrived, she went out into the corridor and heard Nora call from inside, “Seventeen and 23, who’d like to go first?”"
     ],
     "storyParagraphsZh": [
-      "周二晚上，社区合唱团要在十点前确定独唱候选人。梅若已经连续听了两个小时匿名录音；过去几季，她都把“第一轮只看编号、统一按五项评分”写进招募说明，还曾拒绝过提前查看姓名的请求。可听到17号时，她认出了旧学生乔宁的声音。离演出只剩三周，她想到乔宁熟悉自己的手势，先把17写进下一轮名单。",
-      "十分钟后，助理才把汇总完成的总分表递过来。17号82分，23号86分，而且23号在音准和呼吸两项都更高。梅若没有改名单，而是在17号旁边新添“熟悉舞台、排练效率高”。这两项原本不在第一轮公布的五项评分里。助理问23号怎么办，她让对方先准备通知模板。",
-      "回家后，梅若打开报名邮箱，看见自己上月发给全团的说明：“第一轮匿名，按同一张表走，名字到回调才打开。”她把那封邮件关掉，转去听17号的备用录音。23号也上传了第二段，她的鼠标停在文件名上，却没有点开。第二天有人问23号为何没进下一轮，她只说“整体适配不只看数字”，随后把电脑合上。",
-      "下午排练时，17号试唱了一段。乔宁确实熟悉梅若的手势，进入速度很快，但一个高音仍需要降调。休息时，助理把平板放到钢琴上，23号备用片段仍显示“未播放”。梅若先去改谱，改到一半又回来；页面最上方还写着她自己的“匿名第一轮”。她没有删除那句规则，也没有把17号从名单上划掉。",
-      "晚上九点，她终于点开23号的备用录音，又把17号同一段拖到旁边重听。她没有宣布自己先前的选择无效，也没有把它包装成从未发生，而是改变了下一步：给17和23都发出同一条消息，周四增加一轮三十秒现场回调，唱同一段旋律，再请一名没参与前轮评分的指挥一起听。原本只给一个人的回调时段因此多占了二十分钟。",
-      "周四开始前，钢琴上放着两张只写编号的谱页：17和23。梅若把17号旁边那句“熟悉舞台”用细线划掉，旁边留着一个新的评分格。她把笔横放在两张谱页之间，门外已经有人在等。"
+      "小羽刚要点播放，梅若把电脑拉近了一点。“二十三号先放着。场地只剩一个复试时段了，我想给十七号。”",
+      "十七号的录音里有一处换气很响。梅若听出那是乔宁，她以前的学生。离春季音乐会只剩三周，乔宁跟惯了她的指挥，排那段独唱能省些时间。",
+      "小羽把大家刚交齐的评分表递给她。打分时，他们听的是两人按要求各交的那首歌。十七号八十二，二十三号八十六。梅若答应过，第一轮只凭录音和统一的评分表选人。她在十七号旁边补了一句“熟悉我的手势”。写完再看，那两个分数好像也没那么碍眼了。她关掉录音窗口，打开给十七号的复试通知。",
+      "“二十三号那段备用的，是你说最难唱的几句。”小羽收起琴谱，“文件我留这儿了。”",
+      "梅若把通知写到一半，想核对发给报名者的时间，翻出了自己的原邮件。最底下加粗的是她亲手添的那句：“听出是谁，也照同一张表评。”她盯着那句话看了片刻，把写到一半的通知缩到一旁，打开了二十三号的录音。转调前她习惯性地抬了抬手腕。那个人稳稳接住了下一句。",
+      "两封复试通知后来一起发出。来听的是隔壁合唱团的指挥，他拿到的两份谱上只有号码，评分表也是同一张。梅若把紧接着复试、本来留给自己练琴的十五分钟让了出来。门外有人到了，她退到走廊上，听小羽在里面问：“十七号和二十三号，谁先来？”"
     ],
     "conceptName": "Cognitive dissonance",
     "conceptNameZh": "认知失调",
     "explanationParagraphs": [
-      "Cognitive dissonance is the discomfort that can arise when an action already taken conflicts with a valued commitment, evidence, or self-understanding. People may reduce the conflict by adding justifications, selectively approaching information, or changing what they do next.",
-      "It is not the same as every case of favoritism, hesitation, or rationalization, and it does not require the person to be completely innocent. The key is whether behavior after the conflict appears to move toward reducing the inconsistency."
+      "Cognitive dissonance is the discomfort people can feel when their actions clash with something they believe or have committed to. Ruth first adds a reason for her choice. Later she changes what she does. Either response can ease the discomfort. Hearing someone give a reason tells us little about the tension they actually feel."
     ],
     "explanationParagraphsZh": [
-      "认知失调指已作出的行动与珍视的承诺、证据或自我理解发生不一致后产生的不适。人可能通过增加理由、选择性接触信息或改变后续行动来减轻冲突。",
-      "它不等于任何偏袒、犹豫或合理化，也不要求当事人完全无辜；关键在于冲突出现后，行为是否朝减轻不一致的方向变化。"
+      "当人的做法和自己原先相信或承诺的事撞在一起，心里可能会不舒服。这是认知失调。梅若起初给自己的选择添了个理由，后来决定改变实际做法。两种反应都可以缓解冲突。单看一个人补充理由，无法知道他们内心到底有多为难。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "Mei Ruo advances 17 because she recognizes and favors him, and the story does not excuse that choice. What is specifically relevant to cognitive dissonance is what follows: only after the 82-versus-86 evidence appears does she add criteria that were not on the original score sheet and avoid 23’s recording. When those moves become harder to maintain, she reduces the conflict in another way by changing the next action and adding an equal callback. The story therefore distinguishes the earlier favoritism from how she deals with the self-conflict that follows it.",
-    "overallZh": "梅若先因熟悉17号而让他晋级，这个选择本身带有偏袒成分，并没有被故事洗白。真正与认知失调相关的是随后发生的减压路径：82对86的证据出现后，她才补写不在原评分表里的理由、回避23号录音；当这些做法越来越难维持，她又通过同条件回调改变后续行动。故事因此把偏袒行为与偏袒之后如何处理自我冲突区分开。",
+    "overall": "Ruth promised to use the same score sheet for everyone. Then she recognizes a singer and comes up with a rule that helps him alone.",
+    "overallZh": "梅若答应大家按同一张表选人。听出熟人的声音后，她发现自己多了一条只对他有利的标准。",
     "module": {
-      "intro": "Mei Ruo has long defended a public standard of fairness, then makes a choice that conflicts with it. The later scores sharpen that conflict. She adds reasons, avoids information, and eventually changes her next action to deal with the inconsistency.",
-      "diagramTitle": "How ways of reducing tension can change after a choice conflicts with a valued standard",
+      "intro": "Ruth has a rule for choosing singers and a candidate she’s reluctant to let go. Follow what she does when the two come into conflict.",
+      "diagramTitle": "From a familiar voice to a second callback invitation",
       "diagramSteps": [
-        "A person begins with a long-held and publicly maintained standard",
-        "They first make a choice that sits uneasily with that standard",
-        "Later evidence makes the inconsistency sharper",
-        "They reduce the conflict by adding reasons or avoiding information",
-        "They may also change the next action to deal with the conflict differently"
+        "Score the recordings by the same criteria",
+        "Set a spot aside for a familiar singer",
+        "Find a reason to stick with the choice",
+        "Read the original promise again",
+        "Change what happens next"
       ],
       "diagramStepNotes": [
-        "Anonymous first-round review and the same five scoring categories have been publicly used across several seasons, so the fairness standard is not invented after the fact.",
-        "Mei Ruo advances 17 before seeing the final summary showing 17 at 82 and 23 at 86.",
-        "“Stage familiarity, rehearsal efficiency” is added only after the score conflict appears, and neither item belonged to the original five first-round criteria.",
-        "Candidate 23’s backup recording remains unplayed, showing selective exposure to information rather than simple lack of access.",
-        "The equal callback changes the next action but does not erase Mei Ruo’s earlier favoritism toward 17 or turn the ending into moral absolution."
+        "Ruth’s announcement says to use the same sheet even if she recognizes a singer.",
+        "Ben already knows her cues. With the concert coming up, it’s a real advantage in rehearsal.",
+        "With 23 ahead on the score sheet, Ruth adds a reason for keeping Ben and leaves the other recording unplayed.",
+        "Checking the time in her email, Ruth sees the rule she added and stops writing the invitation.",
+        "Ruth gives up some rehearsal time so both singers can perform the same piece for another conductor."
       ],
       "mapping": [
-        "Long-standing public anonymous scoring → Mei Ruo’s genuinely valued fairness standard.",
-        "17 advances first, followed by the 82-versus-86 result → an existing choice comes into conflict with later evidence.",
-        "Adding “stage familiarity” → a new justification introduced after the conflict appears.",
-        "Not opening 23’s backup recording → selective contact with information after the conflict.",
-        "Two equally structured numbered callback sheets → another way of reducing the tension by changing the next action."
+        "Writing “Knows my cues” → Adding a reason can make a choice easier to live with.",
+        "Making room to hear both singers → Changing what happens next can bring her actions closer to what she promised."
       ],
-      "boundary": "Cognitive dissonance does not excuse all favoritism, poor judgment, or deliberate cheating, and it is not an automatic diagnosis for every rationalization. The story presents only one possible path: after an earlier choice conflicts with a valued standard, the person manages the discomfort through reasons, information exposure, and later action. The characters, choir, and auditions are fictional.",
-      "reflection": "Why does cognitive dissonance not explain away Mei Ruo’s initial favoritism toward 17, while the added justification, avoided recording, and new callback after the 82-versus-86 result are the changes the story is actually examining?"
+      "boundary": "Knowing a conductor’s cues can matter. If it had been announced in advance and applied equally to everyone, the conflict in this story would be different. An explanation alone tells you little about how someone feels.",
+      "reflection": "You said you’d compare prices, then placed the order without checking. Now you tell yourself the colour mattered most. What would help you work out whether you’re justifying your choice after the fact?"
     },
     "moduleZh": {
-      "intro": "梅若长期公开维护一套公平标准，却先作出了与它有张力的选择。后来出现的分数让冲突变得尖锐，她增加理由、避开信息，最后又通过改变下一步行动来处理这种不一致。",
-      "diagramTitle": "已作出的选择与自我标准冲突后，减压路径怎样变化",
+      "intro": "先有选人的约定，再有一个让梅若舍不得放手的人选。看她怎么处理两件事之间的冲突。",
+      "diagramTitle": "从熟悉的声音到第二张复试通知",
       "diagramSteps": [
-        "先存在长期珍视并公开坚持的标准",
-        "先作出与该标准有张力的选择",
-        "随后证据让不一致变得更尖锐",
-        "当事人通过加理由或避开信息减轻冲突",
-        "也可能改动后续行动以重新处理冲突"
+        "先按同一套标准评录音",
+        "先想给熟人留位",
+        "给自己的选择加理由",
+        "重读原先给大家的承诺",
+        "换一种做法来处理冲突"
       ],
       "diagramStepNotes": [
-        "匿名第一轮和统一五项评分在多个季度公开使用，说明公平标准并非事后发明。",
-        "梅若先让17号晋级，之后才看到17号82分、23号86分的汇总表。",
-        "“熟悉舞台、排练效率高”是在分数冲突出现后新增，而且原本不属于第一轮五项标准。",
-        "23号备用录音停在未播放状态，体现选择性接触信息，而不是单纯信息缺失。",
-        "同条件回调改变的是后续行动，并不抹去她先前偏袒17号的选择，也不是道德洗白。"
+        "梅若在招募邮件里说，即使听出是谁，也照同一张表评。",
+        "乔宁熟悉她的指挥。演出临近，梅若有理由看重这个便利。",
+        "明明二十三号分更高，她还是另写了一条对乔宁有利的理由，没去听另一个人。",
+        "梅若想核对时间，看见邮件最下面的约定，停下正在写的通知。",
+        "两人都按同一套条件复试。梅若腾出自己的排练时间，把评选交给隔壁团的指挥。"
       ],
       "mapping": [
-        "长期公开的匿名统一评分 → 梅若真实珍视的公平标准。",
-        "17号先晋级、随后出现82对86 → 已作出的选择与证据发生冲突。",
-        "新增“熟悉舞台” → 冲突出现后的协调理由。",
-        "未点开的23号备用录音 → 冲突出现后的选择性信息接触。",
-        "17和23两张同条件谱页 → 另一种减压路径：改变下一步行动。"
+        "写下“熟悉我的手势” → 添一条理由，让自己的选择更容易接受。",
+        "腾出一刻钟让两人复试 → 改变后续做法，让它更符合先前答应的标准。"
       ],
-      "boundary": "认知失调不能替所有偏袒、能力不足或蓄意作弊开脱，也不是对任何合理化的自动诊断。故事只呈现一种可能路径：既有选择与珍视标准冲突后，当事人通过理由、信息接触和后续行动处理不适。人物、合唱团与试音均为虚构。",
-      "reflection": "为什么梅若先偏向17号并不能由认知失调解释掉，而82对86出现之后的补理由、回避录音与新增回调才构成故事真正要观察的变化？"
+      "boundary": "熟悉指挥手势确实可能有用。如果本身就是提前公布、对每人同样适用的标准，故事里的冲突便不同。旁人也很难凭一句解释判断对方是否体验到失调。",
+      "reflection": "你说过买东西会先比较价格，结果没比较就下了单。要是你开始说“其实颜色才是我最在意的”，什么会让你怀疑自己是在替选择找理由？"
     },
     "references": [
       {
@@ -8246,10 +8188,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "On Tuesday evening, the community choir had to finalize its solo candidates before 10:00. Mei Ruo had already spent two hours listening to anonymous recordings. For several seasons, she had written into the audition notice that the first round would use numbers only and the same five scoring categories for everyone, and she had previously refused requests to see names in advance. But when she heard candidate 17, she recognized the voice of her former student Qiao Ning. With only three weeks left before the performance, she thought about how well he knew her conducting cues and wrote 17 onto the next-round list.\n\nTen minutes later, the assistant handed her the completed score summary. Candidate 17 had 82 points; candidate 23 had 86, with higher scores in both intonation and breath control. Mei Ruo did not change the list. Instead, she added “stage familiarity, rehearsal efficiency” beside 17. Neither item was part of the five first-round criteria that had been published in advance. When the assistant asked what to do about 23, she said to prepare the notification template first.\n\nAt home, Mei Ruo opened the audition email folder and saw the message she had sent to the entire choir the previous month: “First round anonymous. Use the same score sheet. Names are opened only at callbacks.” She closed the message and switched to 17’s backup recording. Candidate 23 had also uploaded a second clip. Her cursor paused over the filename, but she did not open it. The next day, when someone asked why 23 had not advanced, she said only, “Overall fit is not just about the numbers,” and closed the laptop.\n\nAt rehearsal that afternoon, 17 sang through a passage. Qiao Ning really was quick to follow Mei Ruo’s gestures, but one high note still needed to be lowered. During the break, the assistant placed a tablet on the piano; 23’s backup clip still showed “unplayed.” Mei Ruo went back to editing the score, then returned halfway through. At the top of the page were her own words: “anonymous first round.” She did not delete the rule, and she did not remove 17 from the list.\n\nAt 9:00 that evening, she finally opened 23’s backup recording and dragged 17’s version of the same passage beside it to listen again. She did not declare her earlier choice invalid or pretend it had never happened. Instead, she changed what happened next: both 17 and 23 received the same message inviting them to an added thirty-second live callback on Thursday, singing the same passage, with another conductor who had not taken part in the first-round scoring listening as well. The callback slot, originally reserved for only one person, grew by twenty minutes.\n\nBefore the Thursday callback began, two score sheets lay on the piano, marked only 17 and 23. Mei Ruo drew a thin line through “stage familiarity” beside 17 and left a new scoring box empty next to it. She laid the pen horizontally between the two numbered sheets. Someone was already waiting outside the door.",
-    "storyBodyZh": "周二晚上，社区合唱团要在十点前确定独唱候选人。梅若已经连续听了两个小时匿名录音；过去几季，她都把“第一轮只看编号、统一按五项评分”写进招募说明，还曾拒绝过提前查看姓名的请求。可听到17号时，她认出了旧学生乔宁的声音。离演出只剩三周，她想到乔宁熟悉自己的手势，先把17写进下一轮名单。\n\n十分钟后，助理才把汇总完成的总分表递过来。17号82分，23号86分，而且23号在音准和呼吸两项都更高。梅若没有改名单，而是在17号旁边新添“熟悉舞台、排练效率高”。这两项原本不在第一轮公布的五项评分里。助理问23号怎么办，她让对方先准备通知模板。\n\n回家后，梅若打开报名邮箱，看见自己上月发给全团的说明：“第一轮匿名，按同一张表走，名字到回调才打开。”她把那封邮件关掉，转去听17号的备用录音。23号也上传了第二段，她的鼠标停在文件名上，却没有点开。第二天有人问23号为何没进下一轮，她只说“整体适配不只看数字”，随后把电脑合上。\n\n下午排练时，17号试唱了一段。乔宁确实熟悉梅若的手势，进入速度很快，但一个高音仍需要降调。休息时，助理把平板放到钢琴上，23号备用片段仍显示“未播放”。梅若先去改谱，改到一半又回来；页面最上方还写着她自己的“匿名第一轮”。她没有删除那句规则，也没有把17号从名单上划掉。\n\n晚上九点，她终于点开23号的备用录音，又把17号同一段拖到旁边重听。她没有宣布自己先前的选择无效，也没有把它包装成从未发生，而是改变了下一步：给17和23都发出同一条消息，周四增加一轮三十秒现场回调，唱同一段旋律，再请一名没参与前轮评分的指挥一起听。原本只给一个人的回调时段因此多占了二十分钟。\n\n周四开始前，钢琴上放着两张只写编号的谱页：17和23。梅若把17号旁边那句“熟悉舞台”用细线划掉，旁边留着一个新的评分格。她把笔横放在两张谱页之间，门外已经有人在等。",
-    "explanation": "Cognitive dissonance is the discomfort that can arise when an action already taken conflicts with a valued commitment, evidence, or self-understanding. People may reduce the conflict by adding justifications, selectively approaching information, or changing what they do next.\n\nIt is not the same as every case of favoritism, hesitation, or rationalization, and it does not require the person to be completely innocent. The key is whether behavior after the conflict appears to move toward reducing the inconsistency.",
-    "explanationZh": "认知失调指已作出的行动与珍视的承诺、证据或自我理解发生不一致后产生的不适。人可能通过增加理由、选择性接触信息或改变后续行动来减轻冲突。\n\n它不等于任何偏袒、犹豫或合理化，也不要求当事人完全无辜；关键在于冲突出现后，行为是否朝减轻不一致的方向变化。"
+    "storyBody": "Nora was about to press play when Ruth drew the laptop closer. “Leave number 23 for now. We’ve only got time for one more callback. I’m thinking of giving it to 17.”\n\nThere was an audible breath in 17’s recording. Ruth knew it was Ben, a former student. The spring concert was only three weeks away. Ben already knew her cues, which could save time rehearsing the solo.\n\nNora handed over the scores the panel had just finished. They’d marked the two recordings of the required song. Seventeen had 82 and 23 had 86. Ruth had promised to choose from the recordings using the same score sheet for everyone. Beside 17 she wrote, “Knows my cues.” The two scores were easier to look at with that note on the page. She closed the recording window and opened an invitation for 17.\n\n“Twenty-three sent an extra recording of the bit you said was hardest.” Nora gathered up her music. “I’ve left the file here.”\n\nHalfway through the invitation, Ruth pulled up the original email to check the time she’d given the applicants. The last line was in bold, added by Ruth herself: “If you recognize a voice, use the same score sheet.” She looked at it for a moment, put the invitation aside and played 23’s recording. Just before the change of key, her wrist lifted out of habit. The singer came in right on the next phrase.\n\nTwo invitations went out together. The conductor from the neighbouring choir agreed to listen. He got two copies of the music, marked only with numbers, and the same score sheet for both singers. Ruth had booked the room for fifteen minutes of piano practice straight after the callback. She gave that time to the second singer. When someone arrived, she went out into the corridor and heard Nora call from inside, “Seventeen and 23, who’d like to go first?”",
+    "storyBodyZh": "小羽刚要点播放，梅若把电脑拉近了一点。“二十三号先放着。场地只剩一个复试时段了，我想给十七号。”\n\n十七号的录音里有一处换气很响。梅若听出那是乔宁，她以前的学生。离春季音乐会只剩三周，乔宁跟惯了她的指挥，排那段独唱能省些时间。\n\n小羽把大家刚交齐的评分表递给她。打分时，他们听的是两人按要求各交的那首歌。十七号八十二，二十三号八十六。梅若答应过，第一轮只凭录音和统一的评分表选人。她在十七号旁边补了一句“熟悉我的手势”。写完再看，那两个分数好像也没那么碍眼了。她关掉录音窗口，打开给十七号的复试通知。\n\n“二十三号那段备用的，是你说最难唱的几句。”小羽收起琴谱，“文件我留这儿了。”\n\n梅若把通知写到一半，想核对发给报名者的时间，翻出了自己的原邮件。最底下加粗的是她亲手添的那句：“听出是谁，也照同一张表评。”她盯着那句话看了片刻，把写到一半的通知缩到一旁，打开了二十三号的录音。转调前她习惯性地抬了抬手腕。那个人稳稳接住了下一句。\n\n两封复试通知后来一起发出。来听的是隔壁合唱团的指挥，他拿到的两份谱上只有号码，评分表也是同一张。梅若把紧接着复试、本来留给自己练琴的十五分钟让了出来。门外有人到了，她退到走廊上，听小羽在里面问：“十七号和二十三号，谁先来？”",
+    "explanation": "Cognitive dissonance is the discomfort people can feel when their actions clash with something they believe or have committed to. Ruth first adds a reason for her choice. Later she changes what she does. Either response can ease the discomfort. Hearing someone give a reason tells us little about the tension they actually feel.",
+    "explanationZh": "当人的做法和自己原先相信或承诺的事撞在一起，心里可能会不舒服。这是认知失调。梅若起初给自己的选择添了个理由，后来决定改变实际做法。两种反应都可以缓解冲突。单看一个人补充理由，无法知道他们内心到底有多为难。"
   },
   {
     "id": "0313-operant-conditioning",
@@ -8259,47 +8201,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Psychology",
     "fieldTitleZh": "心理学",
     "mode": "concept-fable",
-    "title": "Ten Minutes Beside the Red Charging Rack",
-    "summary": "The morning crew finds two uncharged batteries again. Xiao Yu wants to try a purple rim light, with only the last ten minutes before the studio closes available.",
+    "title": "A White Edge on the Moon",
+    "summary": "The camera dies in the morning. That evening Leo wants a photo of a blue paper moon. Hazel finds a way to connect the two.",
     "storyParagraphs": [
-      "On Monday morning, two batteries are once again lying at the bottom of the equipment cart instead of in the red charging rack. Lin Qiu, who runs the studio, checks the same closing sheet for the previous eight evening shifts. Under the existing rule, equipment must be put away, every used battery placed in the red rack, and the routine checks completed by 21:50; the studio locks at 22:00. Across those eight shifts, the battery item was completed on time only three times.",
-      "Xiao Yu has recently wanted to practice lighting with colored gels. When normal closing work is fully finished by 21:50, the studio already has ten minutes of slack before lockup; on most evenings, people simply wait for closing. Lin Qiu places an unused light and several gels on the worktable and makes an arrangement with him: if all batteries used that day are also in the rack by the same 21:50 deadline, he may use the remaining ten minutes for his own lighting tests.",
-      "That evening, Xiao Yu parks the equipment cart beside the charging cabinet first, matches the used batteries by number, and puts them in the red rack before folding the last backdrop. He stores the lenses and checks the cables, locks, and closing list as usual. At 21:49, every closing task is finished. Only then does he clip a blue gel onto the spare light and try two angles. At 21:59, he puts the gel away and switches off the test light. When he locks up at 22:00, his phone holds two new blue-violet photographs; the 22:17 metro is still his usual train.",
-      "Over the next several shifts, he starts wheeling the cart to the charging cabinet as soon as he unloads the camera, its strap still hanging from the handle. Once the batteries and other closing tasks are finished, he takes out a gel to try a color. One evening, the battery box on the list is not checked until 21:53; the gels stay in their bag. After lockup, Xiao Yu looks through photographs from earlier nights on the station platform and notes another angle he wants to try.",
-      "Two weeks later, Lin Qiu puts the two sets of closing sheets side by side: three on-time battery checkmarks in the earlier eight shifts, seven in the later eight. The one late sheet has “21:53” written beside it. The reminder sign is still beside the door. The cart’s parking place has changed, and a faint wheel mark now runs along the floor in front of the charging cabinet.",
-      "At the end of one evening shift later that month, Xiao Yu slides the last battery into the red rack, checks off the list, and looks up at the wall clock: 21:50. A purple gel lies on the worktable. He picks it up and walks toward the unused light."
+      "The photographer had counted to two when the camera went dark. The customer was still on the stool, waiting for a passport photo. Hazel opened the equipment cart. Two used batteries were lying at the bottom instead of in the charger. She asked the customer to wait while she fetched the spare from the back room.",
+      "Leo was closing that evening. He took a paper moon down from a cupboard to bring home. His sister needed a photo of a blue moon for her play. He’d tried it with a table lamp at home, and half the picture had come out yellow. Hazel had a spare studio lamp and a bag of coloured filters. “We still lock at ten,” she said. “If the batteries are charging and everything else is put away by nine fifty, you can use the last ten minutes to try the lamp.”",
+      "The next night, Leo lifted the camera off the cart, then pushed the cart straight to the charger. He folded the backdrop and put away the lenses with a minute to spare. He clipped a blue filter over the lamp and sent his sister a picture. She wrote back, “Very blue. Can you leave a little white at the edge?”",
+      "One night the backdrop stand jammed. By the time Leo got it apart and plugged in the last used battery, it was past nine fifty. The lamp stayed off. On the way home, he zoomed in on the picture and tried tracing a white edge around the moon on his phone.",
+      "Two weeks later, as Hazel set out the gear for the morning, she went through Leo’s closing sheets. He’d charged the batteries on time on three of his eight shifts before their deal and seven of his eight since. The reminder by the door hadn’t moved. That evening Leo took the camera off the cart and turned down the narrow aisle to the charger. As soon as the cart stopped, he reached for the first battery.",
+      "At nine fifty he picked up his paper moon and moved its right side out of the blue beam. The overhead light caught a narrow white crescent."
     ],
-    "overall": "Operant conditioning concerns how consequences change the future frequency of behavior. This example uses positive reinforcement: an opportunity for practice is added after the target behavior, and that behavior later becomes more frequent. “Positive” means addition; reinforcement is judged by the change in behavior.",
+    "overall": "The camera dies in the morning. That evening Leo wants a photo of a blue paper moon. Hazel finds a way to connect the two.",
     "conceptName": "Operant conditioning",
     "explanationParagraphs": [
-      "Across the eight evening shifts before the arrangement, all used batteries were in the rack by 21:50 on three occasions; across the next eight, this happened seven times. The extra lighting opportunity becomes available only after the target behavior is completed on time, while the existing checks, closing time, and commute remain unchanged.",
-      "Positive reinforcement requires an added consequence after behavior and greater frequency later. Liking a reward alone is insufficient. These before-and-after records may also be affected by reminders, interest, relationships, and other changes, so they are not a controlled causal experiment."
+      "In operant conditioning, what follows an action can change how often that action happens again. Leo gets time with the lamp after charging the batteries and putting the gear away on time. He then gets the used batteries into the charger on time more often, a pattern consistent with positive reinforcement. The change alone doesn’t establish what caused it."
     ],
     "module": {
-      "intro": "Positive reinforcement requires the same target behavior, the same criterion, an added consequence after the behavior, and a later increase in the behavior’s frequency.",
-      "diagramTitle": "From 3/8 to 7/8 Under the Same 21:50 Deadline",
+      "intro": "Leo gets a little time with the lamp each time he finishes closing on time. Watch when he starts putting the batteries on charge.",
+      "diagramTitle": "Get the batteries charging, then use the lamp",
       "diagramSteps": [
-        "Record the original frequency of the same target behavior across eight shifts",
-        "Place the lighting opportunity after completion of the target behavior",
-        "Keep existing checks and closing time unchanged",
-        "Observe whether Xiao Yu changes his closing sequence on his own",
-        "Compare the next eight shifts using the same deadline"
+        "Check what happened before",
+        "Tie lamp time to finishing the job",
+        "Give him lamp time after he finishes",
+        "Keep the closing time the same",
+        "See how often he does it now"
       ],
       "diagramStepNotes": [
-        "The target is to have all batteries used that day in the red rack by 21:50; originally this occurred in 3 of 8 shifts.",
-        "After batteries and other closing tasks are finished, up to ten minutes before lockup are available for practice; the light is switched off and put away afterward.",
-        "The studio still locks at 22:00 and the 22:17 metro remains unchanged.",
-        "Xiao Yu begins pushing the equipment cart to the charging cabinet first.",
-        "Across the next 8 shifts, the same standard is met 7 times."
+        "There’s already a reminder by the door. Leo got all the used batteries on charge on time in three of his eight previous shifts.",
+        "Leo wants a photograph of the moon in blue. If he finishes closing by nine fifty, Hazel lets him use the lamp for the rest of the shift.",
+        "Leo gets the batteries charging first, then puts everything else away. He makes the cutoff and takes his first photograph.",
+        "A jammed backdrop stand makes him late one night. The lamp stays off and the studio still locks at ten.",
+        "Afterwards he gets the batteries in on time on seven of eight shifts. He often wheels the cart to the charger as soon as the camera comes off."
       ],
       "mapping": [
-        "Red charging rack → the observable endpoint of the target behavior.",
-        "21:50 deadline → the common criterion used in the before-and-after comparison.",
-        "Ten minutes of gel-lighting practice → the added consequence after the behavior.",
-        "3/8 to 7/8 → change in the later frequency of the behavior."
+        "Getting the used batteries on charge before the cutoff → The action whose frequency changes.",
+        "Using the studio lamp after closing work is done → A new consequence he gets only if he meets the condition."
       ],
-      "boundary": "In positive reinforcement, “positive” means adding a consequence, not moral goodness, and “reinforcement” is judged by whether the behavior becomes more frequent in the future. This fictional story illustrates the mechanism but cannot strictly establish a single cause, because reminders, interest, relationships, and other uncontrolled factors may also affect behavior.",
-      "reflection": "If the before and after periods used different completion standards or deadlines, why would a higher number alone be insufficient to show that the target behavior truly became more frequent?"
+      "boundary": "Wanting the lamp makes it a possible reinforcer. Check whether the action actually happens more often. Other things may make the batteries easier to put away, and a simple before-and-after comparison can’t rule those out.",
+      "reflection": "Each time you make tomorrow’s lunch a day ahead, you spend half an hour on something you enjoy. After two weeks, what would help you judge whether the plan made advance preparation more frequent?"
     },
     "references": [
       {
@@ -8315,47 +8254,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports defining reinforcement by an increase in future behavior frequency, and positive/negative as adding or removing a stimulus rather than good or bad."
       }
     ],
-    "titleZh": "红槽旁的十分钟",
-    "summaryZh": "两块没充电的电池又被早班翻了出来。小俞想试一组紫色边光，摄影棚却只剩关门前的十分钟。",
+    "titleZh": "给月亮留一道白边",
+    "summaryZh": "上午的相机没电，晚上小俞想把纸月亮拍成蓝色。林秋把这两件事接到了一起。",
     "storyParagraphsZh": [
-      "周一早上，摄影棚开机前又有两块电池躺在器材车底层，没进红色充电槽。负责人林秋翻了过去八个晚班的同一张收班表：按原规定，二十一点五十分前要完成器材归位、用过的电池全部入红槽和例行检查，之后二十二点锁门。八个晚班里，电池这一项只有三次按时完成。",
-      "小俞最近想练彩色凝胶布光。正常收班若在二十一点五十分前全部完成，原本就会留出十分钟机动时间；大多数晚上大家只是等到锁门。林秋把一盏空闲灯和几片凝胶放到工作台旁，和小俞约定：只要当天用过的电池也在同一截止点前全部入槽，这十分钟就可以拿来做自己的灯光测试。",
-      "当晚，小俞先把器材车停到充电柜旁，按编号把用过的电池放进红槽，再去折最后一块背景布。他照常归好镜头，核对线缆、门锁和清单。二十一点四十九分，收班项目全部完成，他才把蓝色凝胶夹到空闲灯前，试了两个角度。二十一点五十九分，他收好胶片，关掉试灯电源；二十二点锁门时，手机里已经多了两张蓝紫色照片，二十二点十七分的地铁照旧。",
-      "接下来几次晚班，他卸完相机就先把车推到充电柜，背带还挂在扶手上。电池归好、其他收班项目结束，他便取一片凝胶试颜色。有一晚清单齐了，电池那一栏却到了二十一点五十三分才勾上，凝胶片仍留在袋里。锁门以后，小俞在站台翻着前几晚的照片，把想试的另一种角度记进手机。",
-      "两周后，林秋把前后两叠收班表并排放着：原来的八班有三个按时完成归槽的勾，后来的八班有七个。唯一没赶上那一张，旁边记着二十一点五十三分。门边提醒牌还贴在原处；器材车停靠的位置变了，充电柜前的地面上多出一道浅浅的轮印。",
-      "月底一个晚班结束，小俞把最后一块电池插进红槽，勾完清单，抬头看了眼墙钟：二十一点五十。工作台上压着一片紫色凝胶，他拿起它走向那盏空闲灯。"
+      "摄影师刚数到“二”，相机就熄了。来拍证件照的人还坐在凳子上。林秋拉开器材车。底下两块电池是昨晚用过的，没插进充电槽。她请客人稍等，进里屋取了备用电池。",
+      "那晚负责收工的是小俞。他从柜顶拿下一个纸扎的月亮，准备回家。妹妹排戏要用一张蓝月亮的照片。小俞在家拿台灯照过，拍出来半边还是黄的。林秋手边正有一盏空闲的灯和一袋色片。“还是十点锁门，”她说，“你哪天九点五十前把用过的电池都插上，再把别的东西收好，最后十分钟就给你试灯。”",
+      "第二天晚上，小俞把相机从车上拿下来，转身先推车去插电池。等他折好背景布、收完镜头，钟还差一分到九点五十。他夹上蓝片，拍了一张给妹妹看。她回：“好蓝。能不能留一点白边？”",
+      "有一晚背景架卡住了。小俞把它拆开收好，再把最后一块用过的电池插上，已经过了九点五十。灯当晚没开。他在回家的车上放大那张照片，试着在屏幕上给月亮圈出一道白边。",
+      "两周后，林秋给早班备器材，顺手翻了翻小俞的收工单。这个约定之前的八班，电池只有三次按时入槽。约定之后的八班，有七次。门边的提醒纸一直贴在原处。这天晚上，小俞刚卸下相机就拐进充电柜那条窄道，车一停稳，手已经摸到第一块电池。",
+      "九点五十，他拿起纸月亮，把纸的右边稍稍移出蓝光。棚里的白灯照着那一小弯。"
     ],
-    "overallZh": "操作性条件作用关注行为后果如何改变以后同类行为的频率。这里采用正强化：目标行为之后增加一个可获得的练习机会，随后行为更常出现；“正”表示增加，“强化”看实际变化。",
+    "overallZh": "上午的相机没电，晚上小俞想把纸月亮拍成蓝色。林秋把这两件事接到了一起。",
     "conceptNameZh": "操作性条件作用",
     "explanationParagraphsZh": [
-      "安排前八个晚班中，二十一点五十分前完整归槽三次；安排后八个晚班中七次完成。额外试灯机会只在目标行为按时完成后可用，且原有检查、关棚和通勤时间不变。",
-      "正强化的判断依据是行为后增加结果、以后行为更常发生。喜欢某项奖励本身不足以成立；这组前后记录仍可能受提醒、兴趣、人际关系及其他变化影响，不能当成受控因果实验。"
+      "在操作性条件作用中，行为之后的后果可以改变这种行为以后出现的频率。小俞按时归好电池并收完其余设备，随后得到试灯时间。之后按时归好电池的次数增加，这是正强化可能起作用的样子。故事里的前后变化只提供线索，无法单独证明是什么使行为改变。"
     ],
     "moduleZh": {
-      "intro": "正强化要看同一目标行为、同一判定标准、行为后的新增结果，以及之后频率是否上升。",
-      "diagramTitle": "同一21:50截止点下从3/8到7/8",
+      "intro": "每次把电池和其他设备按时收好，就有一小段试灯时间。看小俞接下来几班怎么收工。",
+      "diagramTitle": "插好电池，才有试灯时间",
       "diagramSteps": [
-        "记录原有八个晚班的同一目标频率",
-        "把试灯机会放在目标行为完成之后",
-        "保持原有检查与锁门时间不变",
-        "观察小俞是否主动改变收班顺序",
-        "用同一截止点比较后续八个晚班"
+        "先看原来的做法",
+        "把想做的事放到收工后面",
+        "在做到的那晚给试灯时间",
+        "晚了仍照常锁门",
+        "再看原来的动作是否常发生"
       ],
       "diagramStepNotes": [
-        "目标是21:50前把当天用过的电池全部入红槽；原来8班完成3次。",
-        "电池和其他收班项目完成后，关棚前最多十分钟可用于试灯；用完须关灯归位。",
-        "22:00仍锁门，22:17地铁不变。",
-        "小俞开始先把器材车推到充电柜。",
-        "后续8班按同一标准完成7次。"
+        "门边已经贴着提醒，小俞之前八个晚班只有三次按时把用过的电池全部插上。",
+        "小俞想用棚里的灯拍蓝月亮。九点五十前完成收工，他就能用剩下的时间试灯。",
+        "小俞先充电，再收其余设备。九点五十前完成，他用蓝片拍了第一张。",
+        "有一晚背景架卡住，最后一块电池插晚了。棚没多开十分钟，灯也没用上。",
+        "约定后的八班里，有七次及时把电池都插上。小俞卸完相机，常会直接把车推去充电。"
       ],
       "mapping": [
-        "红色充电槽 → 目标行为的可观察终点。",
-        "21:50截止点 → 前后比较保持一致的判定标准。",
-        "十分钟凝胶试灯 → 行为完成后增加的结果。",
-        "3/8到7/8 → 后续行为频率变化。"
+        "用过的电池按时进槽 → 被观察的行为。",
+        "完成收工后可以试灯 → 新增的、只有达成条件才会得到的后果。"
       ],
-      "boundary": "正强化中的“正”指增加结果，不表示好坏；“强化”要由未来行为频率是否增加来判断。这个虚构故事展示机制，不足以严格证明单一因果，因为提醒、兴趣、人际关系和其他未控制因素也可能影响行为。",
-      "reflection": "如果前后使用不同的完成标准或截止时间，为什么即使数字变高，也不能直接说目标行为频率真的增加了？"
+      "boundary": "试灯有吸引力只说明它有机会成为强化物。还要看同一行为后来是否更常发生。其他条件也可能使按时归位变容易，故事里的前后对照无法单独排除这些原因。",
+      "reflection": "你每次提前一天做完第二天的午餐，就留半小时做一件喜欢的事。两周后你会看什么，判断这个安排有没有帮你更常提前准备？"
     },
     "referencesZh": [
       {
@@ -8382,10 +8318,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/social-business-mixed-10-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "On Monday morning, two batteries are once again lying at the bottom of the equipment cart instead of in the red charging rack. Lin Qiu, who runs the studio, checks the same closing sheet for the previous eight evening shifts. Under the existing rule, equipment must be put away, every used battery placed in the red rack, and the routine checks completed by 21:50; the studio locks at 22:00. Across those eight shifts, the battery item was completed on time only three times.\n\nXiao Yu has recently wanted to practice lighting with colored gels. When normal closing work is fully finished by 21:50, the studio already has ten minutes of slack before lockup; on most evenings, people simply wait for closing. Lin Qiu places an unused light and several gels on the worktable and makes an arrangement with him: if all batteries used that day are also in the rack by the same 21:50 deadline, he may use the remaining ten minutes for his own lighting tests.\n\nThat evening, Xiao Yu parks the equipment cart beside the charging cabinet first, matches the used batteries by number, and puts them in the red rack before folding the last backdrop. He stores the lenses and checks the cables, locks, and closing list as usual. At 21:49, every closing task is finished. Only then does he clip a blue gel onto the spare light and try two angles. At 21:59, he puts the gel away and switches off the test light. When he locks up at 22:00, his phone holds two new blue-violet photographs; the 22:17 metro is still his usual train.\n\nOver the next several shifts, he starts wheeling the cart to the charging cabinet as soon as he unloads the camera, its strap still hanging from the handle. Once the batteries and other closing tasks are finished, he takes out a gel to try a color. One evening, the battery box on the list is not checked until 21:53; the gels stay in their bag. After lockup, Xiao Yu looks through photographs from earlier nights on the station platform and notes another angle he wants to try.\n\nTwo weeks later, Lin Qiu puts the two sets of closing sheets side by side: three on-time battery checkmarks in the earlier eight shifts, seven in the later eight. The one late sheet has “21:53” written beside it. The reminder sign is still beside the door. The cart’s parking place has changed, and a faint wheel mark now runs along the floor in front of the charging cabinet.\n\nAt the end of one evening shift later that month, Xiao Yu slides the last battery into the red rack, checks off the list, and looks up at the wall clock: 21:50. A purple gel lies on the worktable. He picks it up and walks toward the unused light.",
-    "storyBodyZh": "周一早上，摄影棚开机前又有两块电池躺在器材车底层，没进红色充电槽。负责人林秋翻了过去八个晚班的同一张收班表：按原规定，二十一点五十分前要完成器材归位、用过的电池全部入红槽和例行检查，之后二十二点锁门。八个晚班里，电池这一项只有三次按时完成。\n\n小俞最近想练彩色凝胶布光。正常收班若在二十一点五十分前全部完成，原本就会留出十分钟机动时间；大多数晚上大家只是等到锁门。林秋把一盏空闲灯和几片凝胶放到工作台旁，和小俞约定：只要当天用过的电池也在同一截止点前全部入槽，这十分钟就可以拿来做自己的灯光测试。\n\n当晚，小俞先把器材车停到充电柜旁，按编号把用过的电池放进红槽，再去折最后一块背景布。他照常归好镜头，核对线缆、门锁和清单。二十一点四十九分，收班项目全部完成，他才把蓝色凝胶夹到空闲灯前，试了两个角度。二十一点五十九分，他收好胶片，关掉试灯电源；二十二点锁门时，手机里已经多了两张蓝紫色照片，二十二点十七分的地铁照旧。\n\n接下来几次晚班，他卸完相机就先把车推到充电柜，背带还挂在扶手上。电池归好、其他收班项目结束，他便取一片凝胶试颜色。有一晚清单齐了，电池那一栏却到了二十一点五十三分才勾上，凝胶片仍留在袋里。锁门以后，小俞在站台翻着前几晚的照片，把想试的另一种角度记进手机。\n\n两周后，林秋把前后两叠收班表并排放着：原来的八班有三个按时完成归槽的勾，后来的八班有七个。唯一没赶上那一张，旁边记着二十一点五十三分。门边提醒牌还贴在原处；器材车停靠的位置变了，充电柜前的地面上多出一道浅浅的轮印。\n\n月底一个晚班结束，小俞把最后一块电池插进红槽，勾完清单，抬头看了眼墙钟：二十一点五十。工作台上压着一片紫色凝胶，他拿起它走向那盏空闲灯。",
-    "explanation": "Across the eight evening shifts before the arrangement, all used batteries were in the rack by 21:50 on three occasions; across the next eight, this happened seven times. The extra lighting opportunity becomes available only after the target behavior is completed on time, while the existing checks, closing time, and commute remain unchanged.\n\nPositive reinforcement requires an added consequence after behavior and greater frequency later. Liking a reward alone is insufficient. These before-and-after records may also be affected by reminders, interest, relationships, and other changes, so they are not a controlled causal experiment.",
-    "explanationZh": "安排前八个晚班中，二十一点五十分前完整归槽三次；安排后八个晚班中七次完成。额外试灯机会只在目标行为按时完成后可用，且原有检查、关棚和通勤时间不变。\n\n正强化的判断依据是行为后增加结果、以后行为更常发生。喜欢某项奖励本身不足以成立；这组前后记录仍可能受提醒、兴趣、人际关系及其他变化影响，不能当成受控因果实验。"
+    "storyBody": "The photographer had counted to two when the camera went dark. The customer was still on the stool, waiting for a passport photo. Hazel opened the equipment cart. Two used batteries were lying at the bottom instead of in the charger. She asked the customer to wait while she fetched the spare from the back room.\n\nLeo was closing that evening. He took a paper moon down from a cupboard to bring home. His sister needed a photo of a blue moon for her play. He’d tried it with a table lamp at home, and half the picture had come out yellow. Hazel had a spare studio lamp and a bag of coloured filters. “We still lock at ten,” she said. “If the batteries are charging and everything else is put away by nine fifty, you can use the last ten minutes to try the lamp.”\n\nThe next night, Leo lifted the camera off the cart, then pushed the cart straight to the charger. He folded the backdrop and put away the lenses with a minute to spare. He clipped a blue filter over the lamp and sent his sister a picture. She wrote back, “Very blue. Can you leave a little white at the edge?”\n\nOne night the backdrop stand jammed. By the time Leo got it apart and plugged in the last used battery, it was past nine fifty. The lamp stayed off. On the way home, he zoomed in on the picture and tried tracing a white edge around the moon on his phone.\n\nTwo weeks later, as Hazel set out the gear for the morning, she went through Leo’s closing sheets. He’d charged the batteries on time on three of his eight shifts before their deal and seven of his eight since. The reminder by the door hadn’t moved. That evening Leo took the camera off the cart and turned down the narrow aisle to the charger. As soon as the cart stopped, he reached for the first battery.\n\nAt nine fifty he picked up his paper moon and moved its right side out of the blue beam. The overhead light caught a narrow white crescent.",
+    "storyBodyZh": "摄影师刚数到“二”，相机就熄了。来拍证件照的人还坐在凳子上。林秋拉开器材车。底下两块电池是昨晚用过的，没插进充电槽。她请客人稍等，进里屋取了备用电池。\n\n那晚负责收工的是小俞。他从柜顶拿下一个纸扎的月亮，准备回家。妹妹排戏要用一张蓝月亮的照片。小俞在家拿台灯照过，拍出来半边还是黄的。林秋手边正有一盏空闲的灯和一袋色片。“还是十点锁门，”她说，“你哪天九点五十前把用过的电池都插上，再把别的东西收好，最后十分钟就给你试灯。”\n\n第二天晚上，小俞把相机从车上拿下来，转身先推车去插电池。等他折好背景布、收完镜头，钟还差一分到九点五十。他夹上蓝片，拍了一张给妹妹看。她回：“好蓝。能不能留一点白边？”\n\n有一晚背景架卡住了。小俞把它拆开收好，再把最后一块用过的电池插上，已经过了九点五十。灯当晚没开。他在回家的车上放大那张照片，试着在屏幕上给月亮圈出一道白边。\n\n两周后，林秋给早班备器材，顺手翻了翻小俞的收工单。这个约定之前的八班，电池只有三次按时入槽。约定之后的八班，有七次。门边的提醒纸一直贴在原处。这天晚上，小俞刚卸下相机就拐进充电柜那条窄道，车一停稳，手已经摸到第一块电池。\n\n九点五十，他拿起纸月亮，把纸的右边稍稍移出蓝光。棚里的白灯照着那一小弯。",
+    "explanation": "In operant conditioning, what follows an action can change how often that action happens again. Leo gets time with the lamp after charging the batteries and putting the gear away on time. He then gets the used batteries into the charger on time more often, a pattern consistent with positive reinforcement. The change alone doesn’t establish what caused it.",
+    "explanationZh": "在操作性条件作用中，行为之后的后果可以改变这种行为以后出现的频率。小俞按时归好电池并收完其余设备，随后得到试灯时间。之后按时归好电池的次数增加，这是正强化可能起作用的样子。故事里的前后变化只提供线索，无法单独证明是什么使行为改变。"
   },
   {
     "id": "0313-fundamental-attribution-error",
@@ -8395,47 +8331,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Psychology",
     "fieldTitleZh": "心理学",
     "mode": "lens-story",
-    "title": "The Old Textbook That Stalled at Counter A",
-    "summary": "Counter A’s queue reaches the engineering shelves, and Jianing has been listed for speed training. At lunchtime, another colleague takes her place.",
+    "title": "The Line by the Bookshelves",
+    "summary": "There’s always a long queue at Sophie’s counter. Then the fastest clerk in the shop takes over and asks Helen to hold a book open.",
     "storyParagraphs": [
-      "During textbook exchange week, just before classes begin, Counter A’s queue bends around the engineering shelves. Students wait with stacks of old books in their arms. Between restocking jobs, supervisor Zhou Ke checks the transaction summary: A takes one or two minutes longer per exchange than B. Jianing usually works at A, but Zhou Ke has only caught glimpses of the queue and has not watched a complete transaction. Beside the rota, she writes, “Jianing: speed training next week,” to arrange after the exchange rush.",
-      "Before lunch on Wednesday, the employee at Counter B is called to the stockroom to receive a shipment of new books, so Jianing covers B for twenty minutes. That counter mostly receives newer editions and has an updated scanner. She processes six transactions in a row at roughly the same speed as ordinary exchanges handled by the rest of the team. When the other employee returns, Jianing goes back to Counter A, and the queue slows again.",
-      "This time Zhou Ke is standing nearby. A student places three older engineering textbooks on the counter. The barcode on one 2019 edition is worn, and Counter A’s old scanner cannot read it. Jianing has to open the copyright page, type the ISBN manually, and then wait for the shared printer to produce a replacement label. Zhou Ke then notices that the sign at the entrance has always said, “Older editions and books without barcodes: Counter A.”",
-      "When Jianing goes to lunch, senior colleague A-Mo takes over at A. Before long, he gets an old textbook that will not scan, opens the copyright page, types its ISBN, and waits for the same printer. Zhou Ke opens the detailed transaction log and marks the older editions and books without barcodes: most have gone to A. She then finds Jianing’s exchanges of newer books at A; their times fall within the range of her colleagues’ ordinary exchanges. In front of A-Mo, the next student has already opened a book at its copyright page.",
-      "That afternoon, Zhou Ke puts the newer spare scanner at A and moves the old-edition routing sign between the counters. She asks waiting students to use whichever side has space, separating the queue crowded beside the shelves. Over the afternoon, A’s average time for ordinary exchanges falls and the gap between Jianing and her colleagues narrows. The shared printer remains on its original table; both counters still wait for replacement labels. Zhou Ke adds that item to the equipment list.",
-      "Over the weekend, Jianing encounters a complicated refund involving a revised-edition textbook and a payment method that does not match the original purchase. She is still unfamiliar with that refund sequence, so she stops to check the procedure sheet and asks A-Mo to confirm it. Zhou Ke changes the rota note to “practice complex refund procedure once more.” The final student places an older textbook on Counter A; the new scanner reads the barcode on the first try, and Jianing prints the label and pushes the book into the returns cart."
+      "By the shelves, a student put his stack of textbooks down to text a friend. “Go to class. I’m still here.” Helen looked up. Sophie’s counter was backed up again. There were only two people at the other one. Helen put aside twenty minutes on the rota to show Sophie how to take books in faster.",
+      "Just before lunch the other clerk went to take a delivery. Sophie covered. She took a book with a fresh barcode sticker, scanned it once and called the next person. Same with the next book. When she went back to her usual counter, the line stalled again. Helen came over as Sophie tried a third time. Half the barcode on the back of the book had worn away. Sophie turned to the page with the book number and typed it in, digit by digit.",
+      "Dan was the fastest clerk in the shop. He took over for Sophie at lunch, and the same scanner stayed quiet for him too. He asked Helen to hold the book open while he typed. The next student, who’d been watching them hunt for the number, opened her own book to the right page. Helen looked up and caught sight of a sign by the door that she normally walked past: “Old editions and books with no barcode: counter by the shelves.”",
+      "She turned the sign over and wrote on the back: “Please use the next available counter.” When Sophie came back, Helen plugged in a spare scanner that could read slightly worn barcodes. The badly worn ones still had to be typed. A few people near the shelves heard a call from the other counter and went over with their books. That afternoon Helen peeled the note about speed practice off the rota.",
+      "Near closing, a student came in to return a textbook that had been replaced by a new edition. Sophie turned the book over, looked at the receipt and still had to ask Dan how to do the refund. Helen saw them huddle by the till and went over to listen too."
     ],
-    "overall": "The fundamental attribution error is a tendency to give too much weight to character or ability and too little to circumstances when explaining another person’s behavior. Comparing the same person across settings and different people in similar settings can revise that judgment; individual differences still need specific examination.",
+    "overall": "There’s always a long queue at Sophie’s counter. Then the fastest clerk in the shop takes over and asks Helen to hold a book open.",
     "conceptName": "Fundamental attribution error",
     "explanationParagraphs": [
-      "Zhou Ke initially has only average transaction times and queue length, so “Jianing is slow” is reasonable but incomplete. Jianing’s shift to Counter B, A-Mo’s ordinary takeover of A, and the differences in old books and scanner conditions add comparable situational evidence.",
-      "Because the routing sign and scanner change at the same time, their separate effects cannot be identified. Jianing still has a specific skill gap in complex refunds, so revising the situational attribution does not erase all individual differences."
+      "The fundamental attribution error is the tendency to put too much weight on personal characteristics and too little on the situation when explaining someone else’s behaviour. Helen first blames Sophie for the queue. Then she sees that the counter gets different books and even Dan has to find the book number and type it in. Speed at the counter and experience with refunds call for separate evidence."
     ],
     "module": {
-      "intro": "Break poor performance into specific tasks, then use comparable information about people and settings to revise each part of the judgment.",
-      "diagramTitle": "From Backend Timing Data to Seeing the Process at Counter A",
+      "intro": "Helen thinks Sophie takes too long. Watch the same clerk switch counters, then see how two clerks handle the same kind of book.",
+      "diagramTitle": "What’s holding up the book exchange?",
       "diagramSteps": [
-        "Form an initial personal explanation from aggregate transaction times",
-        "Let the same person move to another counter through ordinary staffing needs",
-        "Directly observe task and tool constraints at Counter A",
-        "Use a natural handover to obtain another person’s comparable performance",
-        "After contextual changes, narrow the remaining training need"
+        "See a long queue and blame the clerk",
+        "Watch the same person at another counter",
+        "See what happens when another clerk takes over",
+        "Notice the rule that sorts the work",
+        "Act on the delay you can see"
       ],
       "diagramStepNotes": [
-        "Counter A is consistently slower, while Zhou Ke has not yet watched a full transaction.",
-        "Jianing covers Counter B for six transactions and handles ordinary exchanges at roughly peer speed.",
-        "Older books concentrate at A, and the old scanner often requires manual ISBN entry.",
-        "A-Mo covers A at lunch and is slowed by the same steps.",
-        "Ordinary exchanges improve after the environment changes, while complex refunds still reveal a specific unfamiliar step."
+        "Sophie usually works where the queue is longest. Helen sets aside time to teach her to work faster.",
+        "Sophie scans two books with fresh barcodes and calls the next person straightaway.",
+        "Dan also gets a book that won’t scan. He has to find the number inside and type it in.",
+        "The sign at the door directs old editions and books without barcodes to the counter by the shelves.",
+        "Helen shares the old books between counters, changes the scanner and cancels speed practice. Sophie still asks for help with a particular refund."
       ],
       "mapping": [
-        "Backend average time → basis for the initial attribution under limited information.",
-        "Worn old barcode and shared printer → visible situational constraints.",
-        "Covering Counter B and A-Mo taking over A → two naturally occurring comparisons.",
-        "Refund procedure sheet → a specific individual skill that still needs practice."
+        "The same clerk works faster at the other counter → Her ability hasn’t suddenly changed. The books and the work have.",
+        "The fastest clerk has to type the book number too → A fairer judgment starts with comparing what happens under similar conditions."
       ],
-      "boundary": "Situational evidence can weaken an overly strong personal attribution, but it cannot prove that ability or character never matters or excuse every error. Because the scanner and routing change together, the story cannot estimate their separate effects; culture and information conditions also influence attribution tendencies.",
-      "reflection": "If you initially had only average transaction times, but later saw the same person in another setting and another person in the original setting, how would you revise your first judgment about individual ability?"
+      "boundary": "A single switch doesn’t establish equal skill or measure the separate effects of equipment and routing. Look at the actual task and resources before deciding which skill someone needs to practise.",
+      "reflection": "Someone says a colleague who takes a long time to answer the group chat doesn’t care about the team. What two observations would you want before you agreed?"
     },
     "references": [
       {
@@ -8451,47 +8383,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "Supports the teaching definition of the fundamental attribution error, situational constraints, and cultural boundaries while preserving the possibility that dispositional explanations can sometimes have support."
       }
     ],
-    "titleZh": "那本旧版教材卡在A柜台",
-    "summaryZh": "A柜台的长队拐到了工程书架，佳宁又被记下需要速度训练。那天中午，另一位同事来接她的班。",
+    "titleZh": "排到书架旁的队伍",
+    "summaryZh": "佳宁守的柜台总排长队。店里手最快的阿莫来换班，也让周珂帮他按住书页。",
     "storyParagraphsZh": [
-      "开学前的教材交换周，书店A柜台的队伍弯到工程书架旁，等候的学生抱着一摞摞旧教材。主管周珂在补库存的间隙看后台汇总：A柜台平均每单比B柜台多一两分钟。佳宁大多守A，周珂这几天只零碎看过长队，还没从头跟完一单。她在排班表旁写下“佳宁：下周补速度训练”，准备等交换周结束再安排。",
-      "周三午前，B柜台同事被叫去后仓接一车新书，佳宁临时过去顶二十分钟。B柜台主要收新版教材，扫码枪也更新。她连续处理六单，耗时接近同组其他人的普通换书单。等同事回来，佳宁回A柜台，队伍又慢下来。",
-      "这一次周珂刚好站在旁边，看见一个学生推来三本旧版工程教材。其中一本2019年的条码磨花，A柜台的旧扫码枪读不出，佳宁只好翻版权页手输ISBN，再等共享打印机吐出新标签。周珂随后注意到门口分流牌一直写着“旧版及无条码教材请到A柜台”。",
-      "午饭时佳宁离开，资深同事阿莫接手A柜台。没多久，他也碰到一册扫不出的旧教材，翻版权页手输ISBN，等同一台打印机。周珂打开当天明细，把旧版和无条码书标出来：这些书大多到了A柜台。她又找出佳宁在A处理新版书的几笔记录，耗时落在同事普通换书单的范围里。阿莫面前，下一位学生已经把书翻到版权页等着了。",
-      "下午，周珂给A换上备用的新扫码枪，把旧版教材分流牌移到两个柜台之间。她请排队的人按两边空位走，把原来挤在书架旁的队伍分开。后半天的普通换书单里，A的平均耗时降了，佳宁和同事的差距也小了。共享打印机还在原来的桌上，两边需要补标签时仍会等纸，周珂将这一项另记在设备清单上。",
-      "周末，佳宁遇到一笔复杂退款：她对“已换版教材＋原付款方式不一致”的退款步骤还不熟，停下来查流程表并请阿莫确认。周珂把排班表上的备注改成“复杂退款流程再练一次”。最后一位学生把旧版教材放上A柜台，新扫码枪一次读出条码，佳宁打印标签后把书推入回收车。"
+      "队伍拐到书架旁，一个学生把旧教材放到脚边，腾出手发消息。“你先去上课吧，我还在这儿。”周珂抬头，佳宁守的柜台前又排满了，隔壁只剩两个人。她在排班表上给佳宁留了二十分钟，打算教她怎么收书收得快些。",
+      "午饭前，隔壁的人去接货。佳宁过去替班，接过一本条码贴纸还很新的书，扫一下，就叫了下一位。第二本也一样。等她回来，靠书架那边又停住了。周珂走过去，正赶上佳宁扫第三遍。那本书封底的条码已经磨得只剩半截。佳宁翻到印书号那一页，一位一位往电脑里敲。",
+      "店里收书最快的是阿莫。佳宁去吃饭时，他来换班，手里那把扫码枪还是没响。他索性请周珂帮他按住书页，好腾手输入号码。下一位学生看他们翻了半天，把自己的书也预先翻到那一页。周珂抬眼，见门口挂着一块她平时走过去都没细看的牌子：“旧版、无条码的书，到靠书架的柜台。”",
+      "她把那块牌子翻过来，在背面写上：“哪边空，到哪边办。”佳宁回来后，她把柜子里一把能读稍旧条码的备用扫码枪接到这边。磨得太厉害的条码仍然要手输，但有几个本来挤在书架边的人听见隔壁叫号，抱上书就过去了。下午，周珂撕掉了排班表旁那张写着“练速度”的便签。",
+      "快下班时，有位学生来退一本换过版的教材。佳宁把书翻过来，看着小票，还是问了阿莫一句该怎么退。周珂看了眼他们，一起凑过去听。"
     ],
-    "overallZh": "基本归因错误是解释他人行为时，过多看重性格或能力、过少考虑情境约束的倾向。比较同一个人在不同条件下、不同人在相似条件下的表现，有助于修正判断；个人差异仍需具体核查。",
+    "overallZh": "佳宁守的柜台总排长队。店里手最快的阿莫来换班，也让周珂帮他按住书页。",
     "conceptNameZh": "基本归因错误",
     "explanationParagraphsZh": [
-      "周珂最初只有汇总耗时和长队信息，因此“佳宁慢”是合理但不充分的解释。佳宁换到B柜台、阿莫自然接A柜台，以及旧版书和扫码工具差异，增加了可比情境证据。",
-      "分流牌和扫码枪同时调整后，无法单独识别各自效应；复杂退款中佳宁仍有具体技能缺口。情境修正不等于否认所有个人差异。"
+      "基本归因错误是解释他人行为时容易高估个人特质、低估处境的倾向。周珂起先把长队归到佳宁手慢，后来才看见柜台收到的书不同，遇到磨损的条码连阿莫也得手输。判断手速和判断退款经验，需要各看各的证据。"
     ],
     "moduleZh": {
-      "intro": "先把“表现差”拆成具体任务，再找人与情境的可比信息，逐项修正判断。",
-      "diagramTitle": "从后台耗时到看清A柜台过程",
+      "intro": "周珂以为佳宁收书太慢。把同一个人换到两张柜台，再看两个人在同一张柜台怎么做。",
+      "diagramTitle": "收书慢，到底卡在哪儿？",
       "diagramSteps": [
-        "用汇总耗时形成初步个人解释",
-        "因普通排班让同一个人换到另一柜台",
-        "直接看到A柜台的任务与工具约束",
-        "由自然接班获得其他人的可比表现",
-        "调整情境后重新缩小个人训练问题"
+        "从长队猜是人慢",
+        "看同一个人换个柜台",
+        "看别人遇到同样的麻烦",
+        "看到平时没留意的规定",
+        "先处理真正等候的地方"
       ],
       "diagramStepNotes": [
-        "A柜台长期更慢，周珂尚未完整观察单笔流程。",
-        "佳宁临时顶B柜台六单，普通单耗时接近同事。",
-        "旧版书集中A柜台，旧扫码枪常需手输ISBN。",
-        "阿莫午饭接A柜台，也被相同步骤拖慢。",
-        "环境调整后普通单改善，复杂退款仍有具体不熟步骤。"
+        "佳宁常在队长的那一边。周珂给她加了收书速度练习。",
+        "佳宁在隔壁收了两本条码完好的书，扫一下就能办完。",
+        "阿莫来换班，也遇到扫不出的书，也得翻页把书号敲进去。",
+        "门口的牌子把旧版和无条码的书都送到靠书架那边。",
+        "周珂把旧书分给两个柜台，换了扫码枪，撤掉速度练习。佳宁还会请同事帮她弄清一种复杂退款。"
       ],
       "mapping": [
-        "后台平均耗时 → 信息不足时的初步归因依据。",
-        "磨花旧条码与共享打印机 → 可见情境约束。",
-        "B柜台顶班与阿莫接A → 两种自然可比信息。",
-        "退款流程表 → 仍需训练的具体个人技能。"
+        "同一个人换地方速度变了 → 个人还没变，手里的书和柜台条件却变了。",
+        "店里最快的人也得手输书号 → 同样的任务能让人看见，拖慢速度的条件对不同人都存在。"
       ],
-      "boundary": "情境证据可以削弱过强的个人归因，但不能证明个人能力完全无关，也不能为所有失误免责。扫码枪和分流同时改变，因此故事不能单独估计各自效果；文化与信息条件也会影响归因倾向。",
-      "reflection": "如果你最初只有平均耗时，却后来看到同一个人换情境和其他人进入原情境的表现，你会怎样修改原先的个人能力判断？"
+      "boundary": "一次换岗无法证明每个人技术相同，也无法量出分流和设备各占多少影响。看清实际任务和资源后，再判断应不应该给某项操作练习。",
+      "reflection": "一位同事在群里经常回得慢，有人说他不在乎别人。你会先找哪两种观察，再判断这句话值不值得信？"
     },
     "referencesZh": [
       {
@@ -8518,10 +8446,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/social-business-mixed-10-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "During textbook exchange week, just before classes begin, Counter A’s queue bends around the engineering shelves. Students wait with stacks of old books in their arms. Between restocking jobs, supervisor Zhou Ke checks the transaction summary: A takes one or two minutes longer per exchange than B. Jianing usually works at A, but Zhou Ke has only caught glimpses of the queue and has not watched a complete transaction. Beside the rota, she writes, “Jianing: speed training next week,” to arrange after the exchange rush.\n\nBefore lunch on Wednesday, the employee at Counter B is called to the stockroom to receive a shipment of new books, so Jianing covers B for twenty minutes. That counter mostly receives newer editions and has an updated scanner. She processes six transactions in a row at roughly the same speed as ordinary exchanges handled by the rest of the team. When the other employee returns, Jianing goes back to Counter A, and the queue slows again.\n\nThis time Zhou Ke is standing nearby. A student places three older engineering textbooks on the counter. The barcode on one 2019 edition is worn, and Counter A’s old scanner cannot read it. Jianing has to open the copyright page, type the ISBN manually, and then wait for the shared printer to produce a replacement label. Zhou Ke then notices that the sign at the entrance has always said, “Older editions and books without barcodes: Counter A.”\n\nWhen Jianing goes to lunch, senior colleague A-Mo takes over at A. Before long, he gets an old textbook that will not scan, opens the copyright page, types its ISBN, and waits for the same printer. Zhou Ke opens the detailed transaction log and marks the older editions and books without barcodes: most have gone to A. She then finds Jianing’s exchanges of newer books at A; their times fall within the range of her colleagues’ ordinary exchanges. In front of A-Mo, the next student has already opened a book at its copyright page.\n\nThat afternoon, Zhou Ke puts the newer spare scanner at A and moves the old-edition routing sign between the counters. She asks waiting students to use whichever side has space, separating the queue crowded beside the shelves. Over the afternoon, A’s average time for ordinary exchanges falls and the gap between Jianing and her colleagues narrows. The shared printer remains on its original table; both counters still wait for replacement labels. Zhou Ke adds that item to the equipment list.\n\nOver the weekend, Jianing encounters a complicated refund involving a revised-edition textbook and a payment method that does not match the original purchase. She is still unfamiliar with that refund sequence, so she stops to check the procedure sheet and asks A-Mo to confirm it. Zhou Ke changes the rota note to “practice complex refund procedure once more.” The final student places an older textbook on Counter A; the new scanner reads the barcode on the first try, and Jianing prints the label and pushes the book into the returns cart.",
-    "storyBodyZh": "开学前的教材交换周，书店A柜台的队伍弯到工程书架旁，等候的学生抱着一摞摞旧教材。主管周珂在补库存的间隙看后台汇总：A柜台平均每单比B柜台多一两分钟。佳宁大多守A，周珂这几天只零碎看过长队，还没从头跟完一单。她在排班表旁写下“佳宁：下周补速度训练”，准备等交换周结束再安排。\n\n周三午前，B柜台同事被叫去后仓接一车新书，佳宁临时过去顶二十分钟。B柜台主要收新版教材，扫码枪也更新。她连续处理六单，耗时接近同组其他人的普通换书单。等同事回来，佳宁回A柜台，队伍又慢下来。\n\n这一次周珂刚好站在旁边，看见一个学生推来三本旧版工程教材。其中一本2019年的条码磨花，A柜台的旧扫码枪读不出，佳宁只好翻版权页手输ISBN，再等共享打印机吐出新标签。周珂随后注意到门口分流牌一直写着“旧版及无条码教材请到A柜台”。\n\n午饭时佳宁离开，资深同事阿莫接手A柜台。没多久，他也碰到一册扫不出的旧教材，翻版权页手输ISBN，等同一台打印机。周珂打开当天明细，把旧版和无条码书标出来：这些书大多到了A柜台。她又找出佳宁在A处理新版书的几笔记录，耗时落在同事普通换书单的范围里。阿莫面前，下一位学生已经把书翻到版权页等着了。\n\n下午，周珂给A换上备用的新扫码枪，把旧版教材分流牌移到两个柜台之间。她请排队的人按两边空位走，把原来挤在书架旁的队伍分开。后半天的普通换书单里，A的平均耗时降了，佳宁和同事的差距也小了。共享打印机还在原来的桌上，两边需要补标签时仍会等纸，周珂将这一项另记在设备清单上。\n\n周末，佳宁遇到一笔复杂退款：她对“已换版教材＋原付款方式不一致”的退款步骤还不熟，停下来查流程表并请阿莫确认。周珂把排班表上的备注改成“复杂退款流程再练一次”。最后一位学生把旧版教材放上A柜台，新扫码枪一次读出条码，佳宁打印标签后把书推入回收车。",
-    "explanation": "Zhou Ke initially has only average transaction times and queue length, so “Jianing is slow” is reasonable but incomplete. Jianing’s shift to Counter B, A-Mo’s ordinary takeover of A, and the differences in old books and scanner conditions add comparable situational evidence.\n\nBecause the routing sign and scanner change at the same time, their separate effects cannot be identified. Jianing still has a specific skill gap in complex refunds, so revising the situational attribution does not erase all individual differences.",
-    "explanationZh": "周珂最初只有汇总耗时和长队信息，因此“佳宁慢”是合理但不充分的解释。佳宁换到B柜台、阿莫自然接A柜台，以及旧版书和扫码工具差异，增加了可比情境证据。\n\n分流牌和扫码枪同时调整后，无法单独识别各自效应；复杂退款中佳宁仍有具体技能缺口。情境修正不等于否认所有个人差异。"
+    "storyBody": "By the shelves, a student put his stack of textbooks down to text a friend. “Go to class. I’m still here.” Helen looked up. Sophie’s counter was backed up again. There were only two people at the other one. Helen put aside twenty minutes on the rota to show Sophie how to take books in faster.\n\nJust before lunch the other clerk went to take a delivery. Sophie covered. She took a book with a fresh barcode sticker, scanned it once and called the next person. Same with the next book. When she went back to her usual counter, the line stalled again. Helen came over as Sophie tried a third time. Half the barcode on the back of the book had worn away. Sophie turned to the page with the book number and typed it in, digit by digit.\n\nDan was the fastest clerk in the shop. He took over for Sophie at lunch, and the same scanner stayed quiet for him too. He asked Helen to hold the book open while he typed. The next student, who’d been watching them hunt for the number, opened her own book to the right page. Helen looked up and caught sight of a sign by the door that she normally walked past: “Old editions and books with no barcode: counter by the shelves.”\n\nShe turned the sign over and wrote on the back: “Please use the next available counter.” When Sophie came back, Helen plugged in a spare scanner that could read slightly worn barcodes. The badly worn ones still had to be typed. A few people near the shelves heard a call from the other counter and went over with their books. That afternoon Helen peeled the note about speed practice off the rota.\n\nNear closing, a student came in to return a textbook that had been replaced by a new edition. Sophie turned the book over, looked at the receipt and still had to ask Dan how to do the refund. Helen saw them huddle by the till and went over to listen too.",
+    "storyBodyZh": "队伍拐到书架旁，一个学生把旧教材放到脚边，腾出手发消息。“你先去上课吧，我还在这儿。”周珂抬头，佳宁守的柜台前又排满了，隔壁只剩两个人。她在排班表上给佳宁留了二十分钟，打算教她怎么收书收得快些。\n\n午饭前，隔壁的人去接货。佳宁过去替班，接过一本条码贴纸还很新的书，扫一下，就叫了下一位。第二本也一样。等她回来，靠书架那边又停住了。周珂走过去，正赶上佳宁扫第三遍。那本书封底的条码已经磨得只剩半截。佳宁翻到印书号那一页，一位一位往电脑里敲。\n\n店里收书最快的是阿莫。佳宁去吃饭时，他来换班，手里那把扫码枪还是没响。他索性请周珂帮他按住书页，好腾手输入号码。下一位学生看他们翻了半天，把自己的书也预先翻到那一页。周珂抬眼，见门口挂着一块她平时走过去都没细看的牌子：“旧版、无条码的书，到靠书架的柜台。”\n\n她把那块牌子翻过来，在背面写上：“哪边空，到哪边办。”佳宁回来后，她把柜子里一把能读稍旧条码的备用扫码枪接到这边。磨得太厉害的条码仍然要手输，但有几个本来挤在书架边的人听见隔壁叫号，抱上书就过去了。下午，周珂撕掉了排班表旁那张写着“练速度”的便签。\n\n快下班时，有位学生来退一本换过版的教材。佳宁把书翻过来，看着小票，还是问了阿莫一句该怎么退。周珂看了眼他们，一起凑过去听。",
+    "explanation": "The fundamental attribution error is the tendency to put too much weight on personal characteristics and too little on the situation when explaining someone else’s behaviour. Helen first blames Sophie for the queue. Then she sees that the counter gets different books and even Dan has to find the book number and type it in. Speed at the counter and experience with refunds call for separate evidence.",
+    "explanationZh": "基本归因错误是解释他人行为时容易高估个人特质、低估处境的倾向。周珂起先把长队归到佳宁手慢，后来才看见柜台收到的书不同，遇到磨损的条码连阿莫也得手输。判断手速和判断退款经验，需要各看各的证据。"
   },
   {
     "id": "0314-social-construction",
@@ -8530,93 +8458,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0314",
     "fieldTitle": "Sociology and cultural studies",
     "fieldTitleZh": "社会学与文化研究",
-    "title": "The Card Marked ‘Lead Organizer’",
-    "titleZh": "那张写着“主理人”的卡",
-    "summary": "On Saturday morning, Lin Qiao only wants to open her pottery stall on time, but a ‘lead organizer’ card she never applied for sends her to distribute keys. After she hands it back, the emails and forms keep finding her.",
-    "summaryZh": "周六早上，林桥只想按时摆好自己的陶杯，却被一张从未申请过的“主理人”卡叫去分钥匙。她把卡交回后，邮件和表格仍在继续找她。",
+    "title": "Who Opens the Repair Café?",
+    "titleZh": "谁给维修屋开门",
+    "summary": "Nell comes to get her grandfather’s radio fixed. The people at the door are waiting for her to fetch the key.",
+    "summaryZh": "小满来修爷爷的收音机，等着开门的人却都来找她要钥匙。",
     "storyParagraphs": [
-      "At 8:30 on Saturday morning, the community craft market was suddenly short one person to guide new vendors through setup, and six carts were already jammed at the entrance. Lin Qiao had just carried her box of pottery mugs to her stall when a volunteer stopped her. “You’ve got the lead-organizer card, right? Can you hand out the keys first?” Lin Qiao looked down at the freshly printed card on her chest. She had never applied for that role.",
-      "The volunteer opened the sign-in folder. Beside Lin Qiao’s name were several entries in a row: “closing,” “key handover,” “new-vendor placement.” The first had happened simply because she lived nearby; later someone had casually passed her the keys, and after that the Saturday morning rota began listing her by default. The storage system also allowed only someone marked “lead organizer” to sign out spare tables. New vendors who saw the badge began bringing extension-cord requests, stall-number questions, and late-arrival notices straight to her.",
-      "Lin Qiao wanted to take the badge off, but two last-minute vendors were waiting for spare tables, so she signed them out first. Half an hour later, the coffee vendor handed her the backup card terminal for safekeeping because her name was also listed as the emergency contact on the insurance sheet. By the time Lin Qiao finally returned to her own stall, her first regular customers had already passed by. A whole box of pottery mugs was still unopened, and she started selling twenty-five minutes late.",
-      "In the afternoon, she put the keys, the card terminal, and the badge together on the coordination table. Before she could leave, the storage manager brought over the following week’s key confirmation, with her name still filled in automatically. Then a newcomer held up a phone showing the welcome email: “When you arrive, find Lin Qiao to confirm your stall.” Lin Qiao first walked the newcomer to the correct place, then worked with the coordinator to change the following week’s key list to a three-person rotation and asked for the insurance contact to follow the same rota.",
-      "The list changed, but the old pathways did not disappear at the same time. The next day, a supplier still sent Lin Qiao a ‘lead organizer confirmation’ using the old directory. On Monday, someone emailed her the stall map for the next market, and the storage reminder was still generated from the previous cycle’s data. While she forwarded the messages one by one, a vendor dragged over two electric kettles and asked whether, since she was still the contact, both could use the thin extension cable. Lin Qiao felt the cable’s casing warming and sent him to a wall socket instead. She removed her name from the contact fields she could edit, but another new message appeared in the forwarding queue.",
-      "At 8:25 the next Saturday, three rota cards lay on the entrance table. Lin Qiao’s said only “Vendor.” The card beside it said “Lead Organizer This Week.” She set down her pottery box and peeled back the first layer of foam. Someone was already pushing a cart through the entrance."
+      "Nell came upstairs with her broken radio. Her grandfather’s favourite station was written on a scrap of paper taped to the case. She was fourth in the queue outside when someone called from behind her. “Nell, where’s the key?” She looked up and saw a notice taped to the glass door: “Saturday: Ask Nell to let you in.”",
+      "The first time she helped, she’d got there early and picked up the key as she passed the front desk. Then the repairers began arriving with their hands full of toolboxes and asking her to set out a few chairs too. Before long, when people weren’t sure what time they could get in, they asked her in the group chat. Anne, who arranged activities for the community centre, saw that Nell knew where the key was and put her name on the door.",
+      "Today the front desk had already put the key in the box marked with her name. Even the repairers were waiting for her outside the hall. Nell left her radio on the windowsill, unlocked the door and set out the chairs. By the time she got to the sign-in table, someone who’d queued behind her had taken the last ticket for a radio repair.",
+      "“I’d like to get in line next Saturday,” Nell told Anne. “Could we take turns getting the key?” Anne asked three people to share the job. The rota had just been drawn up when someone asked Nell in the chat to open ten minutes early. Nell went downstairs. The key was still waiting for her at the front desk. She and Anne put the new list on the door and left a copy downstairs.",
+      "Nell got there first the following week. A man with a fan read the new notice and asked Colin, who was on duty, where the key was. Colin went downstairs to get it. When the door opened, Nell carried her radio straight to the sign-in table. The repairer read the note on the case and reached for the dial. “Let’s see if we can hear it.”"
     ],
     "storyParagraphsZh": [
-      "周六上午八点半，社区手作市集临时少了一个带新人布展的人，入口已经堵着六辆推车。林桥刚把自己的陶杯箱搬到摊位，就被志愿者叫住：“主理人卡在你这儿吧？先帮大家分钥匙。”她低头看见胸前那张刚打印的卡，自己明明从没申请过这个身份。",
-      "志愿者翻开签到夹，林桥名字后面连续写着“收尾”“钥匙交接”“新人带位”。第一次只是因为她住得近，后来有人顺手把钥匙交给她，再后来周六早班直接排到她名下。仓库系统也只允许“主理人”签备用桌。新摊主看到胸卡，便把延长线、摊位号和迟到通知都先拿来问她。",
-      "林桥本想摘卡，可两个临时增加的摊主正等着备用桌，她只好先签。半小时后，咖啡摊主又把备用刷卡机塞给她保管，因为保险联系人表上的紧急姓名也是她。等林桥终于回到自己的摊位，第一批熟客已经走过，桌上还有一整箱陶杯没拆，开摊晚了二十五分钟。",
-      "午后，她把钥匙、刷卡机和胸卡一起放回协调桌。可还没离开，仓库管理员拿来下一周钥匙确认，系统仍自动带出她的名字；一名新人也举着手机过来，欢迎邮件写着“到场后找林桥确认摊位”。林桥先把新人送到位置，再和协调员把下周钥匙名单改成三人轮值，同时请对方把保险联系人改到轮值表对应的人。",
-      "名单改了，旧路径却没有同时消失。第二天供应商仍按旧通讯录给她发“主理人确认”，周一又有人把下一场摊位图直接发到她邮箱；仓库提醒也仍沿用上一周期的数据。林桥正逐封转发，一名摊主拖来两只电热水壶，问既然她还是联系人，能不能把它们都插在那根细延长线上。林桥摸到线皮已经发热，叫他换到墙边插座。她删掉自己能改的联系人栏，转发框里却又跳出一封新邮件。",
-      "下个周六八点二十五，入口桌上放着三张轮值卡。林桥那张只写“摊主”，旁边另一张写“本周主理人”。她把自己的陶杯箱放上桌，先拆了第一层泡沫纸。入口已经有人推车进来。"
+      "小满抱着坏收音机上楼。外壳上贴了张纸，写着爷爷最爱听的电台。她刚在门外排到第四个，有人从后面叫她：“小满，钥匙呢？”她抬头看见玻璃门上贴着一张纸：“周六开门请找小满。”",
+      "她第一次帮忙，是来得早，顺路从传达室捎了钥匙。后来几个师傅提着工具来，请她顺手把椅子也摆一摆。再往后，大家拿不准几点能进，就在群里问她。有一回，社区中心办活动的安姨也在群里，见小满知道钥匙在哪儿，就把她的名字写到了门上。",
+      "今天传达室已经把钥匙放进标着她名字的盒子，几个师傅也站在门外等她。小满把收音机放到窗台上，去开门、摆椅子。她抱起收音机走到登记桌前，刚才排在她后面的人已经拿走了最后一张收音机维修号。",
+      "“我下个礼拜想排队修东西，”小满对安姨说，“钥匙能轮着拿吗？”安姨请了三个人轮流来。名单刚排好，群里又有人问小满能不能早开十分钟。小满下楼一看，传达室还照旧给她留了钥匙。她和安姨一起把新名单贴到门上，也给传达室留了一份。",
+      "下一周小满先到了。一个抱着电扇的人看完门口的新纸，问当班的周叔钥匙在哪儿。周叔下楼去取。门一开，小满抱着收音机第一个走到登记桌前。师傅读了读外壳上的纸，伸手够那只旋钮：“咱们试试能不能听见。”"
     ],
     "conceptName": "Social construction",
     "conceptNameZh": "社会建构",
     "explanationParagraphs": [
-      "Social construction describes how an identity, meaning, or social fact can become stable through repeated classification, institutional records, language, and mutual expectations, then go on to distribute real opportunities, responsibilities, risks, and resources.",
-      "This does not mean reality is fictional. Material constraints remain; the question is how a particular social meaning becomes institutionalized and why changing a label once does not immediately erase its effects."
+      "Social construction helps explain how people turn a repeated practice into something a group takes for granted. Nell picks up the key as a favour. Then people ask for her, Anne puts her name on the door, and the front desk sets the key aside for her. The arrangement gives everyone else someone to wait for and costs Nell her place. Once Anne draws up a rota, the people who use it need to know about it too."
     ],
     "explanationParagraphsZh": [
-      "社会建构指某种身份、意义或社会事实通过重复分类、制度记录、语言与相互期待逐渐稳定，并反过来真实分配机会、责任、风险和资源。",
-      "这不等于现实是虚构的。物质边界仍存在；关键是特定社会意义怎样被制度化，以及为何不能靠一次改名立刻消失。"
+      "社会建构可以解释，一个群体怎样把反复发生的做法变成大家都当成理所当然的安排。小满原来只是顺路拿一次钥匙，后来人们找她、等她，安姨把名字贴上门，传达室也照着留钥匙。谁负责开门成了能影响她排队、也能让别人据此做事的现实。改成轮值之后，还要把新安排交给会用它的人。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "“Lead organizer” is not a single database error. Lin Qiao’s early acts of helping entered sign-in records and key handovers, then were carried forward through the rota, sign-out permissions, insurance contact, newcomer emails, and supplier directory. Those records shaped what others expected from her, and those expectations created still more situations in which work was routed to her. The rotation changes later, but old records retain momentum. Pottery can still break and electrical loads can still exceed a cable’s capacity regardless of the label.",
-    "overallZh": "“主理人”不是一次数据库误标。林桥最初的顺手帮忙进入签到与钥匙交接，随后又被排班、签出权限、保险联系人、新人邮件和供应商通讯录相互承接；这些记录进一步塑造别人对她的期待，期待又让更多事务继续落到她手里。改成轮值后旧数据仍有惯性，但陶杯破碎、电路负载等物质约束不受标签支配。",
+    "overall": "Nell comes to get her grandfather’s radio fixed. The people at the door are waiting for her to fetch the key.",
+    "overallZh": "小满来修爷爷的收音机，等着开门的人却都来找她要钥匙。",
     "module": {
-      "intro": "Once repeated classification enters permissions, rotas, and communication records, it guides other people’s actions and feeds new responsibilities back into the system. Changing the identity requires practices, records, and shared expectations to move together.",
-      "diagramTitle": "How repeated classification becomes a social identity with real effects",
+      "intro": "The people who need the key come to take it for granted that Nell has it.",
+      "diagramTitle": "How a favour turns into a weekly job",
       "diagramSteps": [
-        "A convenient classification first enters everyday records",
-        "Several institutional processes begin carrying the same classification forward",
-        "Other people form stable expectations around that classification",
-        "Those expectations generate new records and responsibilities",
-        "After reclassification, old records and expectations still have to be changed over time"
+        "Pick up the key on the way",
+        "Get asked again",
+        "Put her name on the door",
+        "Act on the arrangement",
+        "Get the new rota to everyone"
       ],
       "diagramStepNotes": [
-        "Lin Qiao is first recorded because she lives nearby and often helps with closing; there is no natural “lead organizer” quality that makes the role inevitable.",
-        "The sign-in sheet, key permissions, rota, insurance contact, emails, and supplier directory reinforce one another, ruling out a single-point labeling error.",
-        "New vendors, the storage manager, and suppliers all act on the same classification, making it part of their practical expectations.",
-        "The more people route work to Lin Qiao through that identity, the more places in the system continue to record her that way, creating feedback between practice and expectation.",
-        "Even after the rota changes, old reminders and directories continue to point to her, showing that social facts have inertia while material conditions remain independent of the label."
+        "Nell arrives early and does a favour.",
+        "The repairers ask her to put out chairs. Visitors ask her when the doors open.",
+        "Anne makes a sign and the front desk puts the key aside for Nell.",
+        "The repairers wait for her. By the time she can join the queue, the radio table is full.",
+        "The rota goes on the door and to the front desk. A visitor asks the person on duty instead."
       ],
       "mapping": [
-        "Early closing and key handovers → the starting material for the classification.",
-        "Sign-in records, permissions, rota, insurance, and emails → institutional records that reinforce one another.",
-        "A twenty-five-minute late opening → a real time cost produced by the social identity.",
-        "The old supplier directory still pointing to Lin Qiao → persistence of expectations after reclassification.",
-        "Three rota cards → a social identity can be reorganized, but practices and records must change with it."
+        "The notice and the key box give the shared expectation practical force.",
+        "Losing a place in line shows the effect on Nell’s time and choices."
       ],
-      "boundary": "Social construction does not mean that all reality is created arbitrarily by words, or that changing a label makes its consequences disappear. Whether pottery breaks or a circuit overloads does not depend on an identity label. This example concerns only how the social identity of “who counts as the lead organizer” acquires stable effects through repeated practice, institutional records, and mutual expectations. The people, market, and systems are fictional.",
-      "reflection": "Why is removing “lead organizer” from one badge not enough, if the key permissions, rota, contact lists, and other people’s expectations still point in the old direction?"
+      "boundary": "This story concerns the opening arrangements at one community centre. The lock still takes a key and the repair table has limited capacity. In a different place, look for the specific people, objects and rules that keep the arrangement going.",
+      "reflection": "A landlord always asks the first tenant in a shared flat to let repair workers in. She’s moving out and wants her flatmates to take turns. Whom should she speak to, and what two things could they change?"
     },
     "moduleZh": {
-      "intro": "重复分类一旦进入权限、排班和沟通记录，就会成为别人行动的依据，并把新的责任和后果继续写回制度。改变身份需要同时改动实践、记录与共同期待。",
-      "diagramTitle": "重复分类怎样变成具有现实后果的社会身份",
+      "intro": "谁负责拿钥匙，慢慢变成了人人据此做事的一件事。",
+      "diagramTitle": "一次帮忙怎样变成每周的差事",
       "diagramSteps": [
-        "便利性的分类先进入日常记录",
-        "多个制度环节开始承接同一分类",
-        "他人据此形成稳定的行动期待",
-        "期待反过来增加新的记录与责任",
-        "重新分类后旧记录和期待仍需逐步改写"
+        "顺路取钥匙",
+        "渐渐都来找她",
+        "名字写进日常安排",
+        "别人照着办",
+        "一同改掉旧安排"
       ],
       "diagramStepNotes": [
-        "林桥最初只是因为住得近、常收尾而留下交接记录，不存在天然的“主理人”属性。",
-        "签到、钥匙权限、排班、保险联系人、邮件和供应商通讯录相互承接，排除了单点误标的解释。",
-        "新摊主、仓库管理员和供应商都据此找她，分类开始成为别人行动的依据。",
-        "越多人按这个身份把事务交给她，系统里越多地方继续记录她，形成实践与期待的反馈。",
-        "改轮值后旧提醒和旧通讯录仍继续指向她，说明社会事实有惯性，而物质条件并未被标签创造。"
+        "小满来得早，第一次只是捎一下。",
+        "师傅请她摆椅子，来客在群里问她开门时间。",
+        "门上写了她的名字，传达室也替她留钥匙。",
+        "师傅等她来，等她忙完，收音机那一桌已经满了。",
+        "新名单送到传达室、贴到门上，来客便改找当天值班的人。"
       ],
       "mapping": [
-        "最初的收尾与钥匙交接 → 分类形成的起点。",
-        "签到、权限、排班、保险和邮件 → 相互承接的制度记录。",
-        "晚开摊二十五分钟 → 社会身份带来的真实时间代价。",
-        "旧通讯录继续找林桥 → 改名后仍存在的期待惯性。",
-        "三张轮值卡 → 社会身份可以重组，但需要同步改变实践与记录。"
+        "门上的名字与钥匙盒：大家对谁负责的期待有了实际依托。",
+        "开门耽误排队：这份差事能改变一个人的时间和选择。"
       ],
-      "boundary": "社会建构不是说所有现实都由说法任意创造，也不是说改一个称呼就能让后果消失。陶杯会不会碎、电路是否过载等物质条件不由身份标签决定；本例只讨论“谁被当作主理人”这一社会身份如何通过重复实践、制度记录和相互期待获得稳定后果。人物、市集和制度均为虚构。",
-      "reflection": "为什么把“主理人”从一张胸卡上删掉还不够，而要连钥匙权限、排班、联系人和他人的期待一起改变？"
+      "boundary": "故事聚焦的是这个社区中心的开门职责。门锁仍得靠钥匙，维修桌的容量也有限。遇到别的机构，要看哪些人、设备或规定在维持当地安排。",
+      "reflection": "合租房里，房东总找最先入住的人安排修水管。她准备搬走了，想把这件事交给轮值的人。你会先找谁，改哪两处？"
     },
     "references": [
       {
@@ -8653,10 +8571,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 8:30 on Saturday morning, the community craft market was suddenly short one person to guide new vendors through setup, and six carts were already jammed at the entrance. Lin Qiao had just carried her box of pottery mugs to her stall when a volunteer stopped her. “You’ve got the lead-organizer card, right? Can you hand out the keys first?” Lin Qiao looked down at the freshly printed card on her chest. She had never applied for that role.\n\nThe volunteer opened the sign-in folder. Beside Lin Qiao’s name were several entries in a row: “closing,” “key handover,” “new-vendor placement.” The first had happened simply because she lived nearby; later someone had casually passed her the keys, and after that the Saturday morning rota began listing her by default. The storage system also allowed only someone marked “lead organizer” to sign out spare tables. New vendors who saw the badge began bringing extension-cord requests, stall-number questions, and late-arrival notices straight to her.\n\nLin Qiao wanted to take the badge off, but two last-minute vendors were waiting for spare tables, so she signed them out first. Half an hour later, the coffee vendor handed her the backup card terminal for safekeeping because her name was also listed as the emergency contact on the insurance sheet. By the time Lin Qiao finally returned to her own stall, her first regular customers had already passed by. A whole box of pottery mugs was still unopened, and she started selling twenty-five minutes late.\n\nIn the afternoon, she put the keys, the card terminal, and the badge together on the coordination table. Before she could leave, the storage manager brought over the following week’s key confirmation, with her name still filled in automatically. Then a newcomer held up a phone showing the welcome email: “When you arrive, find Lin Qiao to confirm your stall.” Lin Qiao first walked the newcomer to the correct place, then worked with the coordinator to change the following week’s key list to a three-person rotation and asked for the insurance contact to follow the same rota.\n\nThe list changed, but the old pathways did not disappear at the same time. The next day, a supplier still sent Lin Qiao a ‘lead organizer confirmation’ using the old directory. On Monday, someone emailed her the stall map for the next market, and the storage reminder was still generated from the previous cycle’s data. While she forwarded the messages one by one, a vendor dragged over two electric kettles and asked whether, since she was still the contact, both could use the thin extension cable. Lin Qiao felt the cable’s casing warming and sent him to a wall socket instead. She removed her name from the contact fields she could edit, but another new message appeared in the forwarding queue.\n\nAt 8:25 the next Saturday, three rota cards lay on the entrance table. Lin Qiao’s said only “Vendor.” The card beside it said “Lead Organizer This Week.” She set down her pottery box and peeled back the first layer of foam. Someone was already pushing a cart through the entrance.",
-    "storyBodyZh": "周六上午八点半，社区手作市集临时少了一个带新人布展的人，入口已经堵着六辆推车。林桥刚把自己的陶杯箱搬到摊位，就被志愿者叫住：“主理人卡在你这儿吧？先帮大家分钥匙。”她低头看见胸前那张刚打印的卡，自己明明从没申请过这个身份。\n\n志愿者翻开签到夹，林桥名字后面连续写着“收尾”“钥匙交接”“新人带位”。第一次只是因为她住得近，后来有人顺手把钥匙交给她，再后来周六早班直接排到她名下。仓库系统也只允许“主理人”签备用桌。新摊主看到胸卡，便把延长线、摊位号和迟到通知都先拿来问她。\n\n林桥本想摘卡，可两个临时增加的摊主正等着备用桌，她只好先签。半小时后，咖啡摊主又把备用刷卡机塞给她保管，因为保险联系人表上的紧急姓名也是她。等林桥终于回到自己的摊位，第一批熟客已经走过，桌上还有一整箱陶杯没拆，开摊晚了二十五分钟。\n\n午后，她把钥匙、刷卡机和胸卡一起放回协调桌。可还没离开，仓库管理员拿来下一周钥匙确认，系统仍自动带出她的名字；一名新人也举着手机过来，欢迎邮件写着“到场后找林桥确认摊位”。林桥先把新人送到位置，再和协调员把下周钥匙名单改成三人轮值，同时请对方把保险联系人改到轮值表对应的人。\n\n名单改了，旧路径却没有同时消失。第二天供应商仍按旧通讯录给她发“主理人确认”，周一又有人把下一场摊位图直接发到她邮箱；仓库提醒也仍沿用上一周期的数据。林桥正逐封转发，一名摊主拖来两只电热水壶，问既然她还是联系人，能不能把它们都插在那根细延长线上。林桥摸到线皮已经发热，叫他换到墙边插座。她删掉自己能改的联系人栏，转发框里却又跳出一封新邮件。\n\n下个周六八点二十五，入口桌上放着三张轮值卡。林桥那张只写“摊主”，旁边另一张写“本周主理人”。她把自己的陶杯箱放上桌，先拆了第一层泡沫纸。入口已经有人推车进来。",
-    "explanation": "Social construction describes how an identity, meaning, or social fact can become stable through repeated classification, institutional records, language, and mutual expectations, then go on to distribute real opportunities, responsibilities, risks, and resources.\n\nThis does not mean reality is fictional. Material constraints remain; the question is how a particular social meaning becomes institutionalized and why changing a label once does not immediately erase its effects.",
-    "explanationZh": "社会建构指某种身份、意义或社会事实通过重复分类、制度记录、语言与相互期待逐渐稳定，并反过来真实分配机会、责任、风险和资源。\n\n这不等于现实是虚构的。物质边界仍存在；关键是特定社会意义怎样被制度化，以及为何不能靠一次改名立刻消失。"
+    "storyBody": "Nell came upstairs with her broken radio. Her grandfather’s favourite station was written on a scrap of paper taped to the case. She was fourth in the queue outside when someone called from behind her. “Nell, where’s the key?” She looked up and saw a notice taped to the glass door: “Saturday: Ask Nell to let you in.”\n\nThe first time she helped, she’d got there early and picked up the key as she passed the front desk. Then the repairers began arriving with their hands full of toolboxes and asking her to set out a few chairs too. Before long, when people weren’t sure what time they could get in, they asked her in the group chat. Anne, who arranged activities for the community centre, saw that Nell knew where the key was and put her name on the door.\n\nToday the front desk had already put the key in the box marked with her name. Even the repairers were waiting for her outside the hall. Nell left her radio on the windowsill, unlocked the door and set out the chairs. By the time she got to the sign-in table, someone who’d queued behind her had taken the last ticket for a radio repair.\n\n“I’d like to get in line next Saturday,” Nell told Anne. “Could we take turns getting the key?” Anne asked three people to share the job. The rota had just been drawn up when someone asked Nell in the chat to open ten minutes early. Nell went downstairs. The key was still waiting for her at the front desk. She and Anne put the new list on the door and left a copy downstairs.\n\nNell got there first the following week. A man with a fan read the new notice and asked Colin, who was on duty, where the key was. Colin went downstairs to get it. When the door opened, Nell carried her radio straight to the sign-in table. The repairer read the note on the case and reached for the dial. “Let’s see if we can hear it.”",
+    "storyBodyZh": "小满抱着坏收音机上楼。外壳上贴了张纸，写着爷爷最爱听的电台。她刚在门外排到第四个，有人从后面叫她：“小满，钥匙呢？”她抬头看见玻璃门上贴着一张纸：“周六开门请找小满。”\n\n她第一次帮忙，是来得早，顺路从传达室捎了钥匙。后来几个师傅提着工具来，请她顺手把椅子也摆一摆。再往后，大家拿不准几点能进，就在群里问她。有一回，社区中心办活动的安姨也在群里，见小满知道钥匙在哪儿，就把她的名字写到了门上。\n\n今天传达室已经把钥匙放进标着她名字的盒子，几个师傅也站在门外等她。小满把收音机放到窗台上，去开门、摆椅子。她抱起收音机走到登记桌前，刚才排在她后面的人已经拿走了最后一张收音机维修号。\n\n“我下个礼拜想排队修东西，”小满对安姨说，“钥匙能轮着拿吗？”安姨请了三个人轮流来。名单刚排好，群里又有人问小满能不能早开十分钟。小满下楼一看，传达室还照旧给她留了钥匙。她和安姨一起把新名单贴到门上，也给传达室留了一份。\n\n下一周小满先到了。一个抱着电扇的人看完门口的新纸，问当班的周叔钥匙在哪儿。周叔下楼去取。门一开，小满抱着收音机第一个走到登记桌前。师傅读了读外壳上的纸，伸手够那只旋钮：“咱们试试能不能听见。”",
+    "explanation": "Social construction helps explain how people turn a repeated practice into something a group takes for granted. Nell picks up the key as a favour. Then people ask for her, Anne puts her name on the door, and the front desk sets the key aside for her. The arrangement gives everyone else someone to wait for and costs Nell her place. Once Anne draws up a rota, the people who use it need to know about it too.",
+    "explanationZh": "社会建构可以解释，一个群体怎样把反复发生的做法变成大家都当成理所当然的安排。小满原来只是顺路拿一次钥匙，后来人们找她、等她，安姨把名字贴上门，传达室也照着留钥匙。谁负责开门成了能影响她排队、也能让别人据此做事的现实。改成轮值之后，还要把新安排交给会用它的人。"
   },
   {
     "id": "0314-habitus",
@@ -8665,93 +8583,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0314",
     "fieldTitle": "Sociology and cultural studies",
     "fieldTitleZh": "社会学与文化研究",
-    "title": "The Blue Tags That Stayed Separate",
-    "titleZh": "蓝标签没有被并到一起",
-    "summary": "After twelve years in the wholesale flower market, Xu Lan combines three buckets of white tulips on her first day in a wedding studio. She understands the blue tags, but when the phone and trolley arrive together, her hands still send the flowers toward their old place.",
-    "summaryZh": "做了十二年批发花市的许岚，第一天便把三桶同色郁金香并到一起。她已经读懂蓝签，可电话和推车同时出现时，手仍先把花送往旧位置。",
+    "title": "Two Buckets of White Peonies",
+    "titleZh": "两桶白芍药",
+    "summary": "June can tell at a glance which bucket should go first at the flower market. When a wedding florist’s driver calls out, her hand moves the same way.",
+    "summaryZh": "在花市待久了，许岚一眼就知道哪桶该先搬。到婚礼花店，司机一催，她的手还是照旧伸出去。",
     "storyParagraphs": [
-      "At 7:00 on Monday morning, Xu Lan began her first day at a wedding-flower studio, with four table arrangements due by 9:00. She had spent twelve years in the wholesale flower market and could tell at a glance which bucket needed topping up and which bunch should move first. But as soon as she combined three buckets of white tulips, the lead florist pulled two of them apart again. The flowers were the same color, but the blue tags showed different clients and table numbers, and the stems had deliberately been left at different lengths.",
-      "Xu Lan reread all three blue tags and repeated aloud, “Same color still doesn’t mean same order.” Ten minutes later, the phone rang just as a delivery trolley blocked the aisle and two bunches of fast-opening peonies stood in the way. While talking, she had already moved the bunches closest to the door. In the wholesale market, that move did two useful things at once: it cleared the trolley and brought flowers that needed to move quickly closer to dispatch. When a colleague later came looking for the bride’s afternoon bouquet, one bunch had been mixed into another order. It took fifteen minutes to rebuild the correct combination of stems.",
-      "When the second delivery trolley arrived that morning, Xu Lan again cleared the aisle first, and this time the move worked perfectly. The driver passed without delay and even told her she was good at making space. But Xu Lan also slid a nearby bucket of fast-opening white flowers forward. When she turned back to the table order, she saw that the blue tag had rotated inward and the bucket had nearly been absorbed into the nearest order again. She turned the tag outward and, for the first time, treated “make way for the trolley” and “decide which order the flowers belong to” as two separate actions.",
-      "On the second day, she gave herself one small practice: touch the blue tag before taking any flowers. Twice that morning, her hand had already moved toward a same-color bucket before touching the plastic tag and changing direction. By the afternoon, when the trolley came through, she moved only empty buckets and cleared the aisle without shifting order flowers first. The four table arrangements took twenty minutes longer than planned, but nothing had to be taken apart and rebuilt. By closing time, several blue tags had creases from being touched so often.",
-      "Two weeks later, a new colleague came over with a table-order sheet and asked which bucket could spare five white stems. Xu Lan checked the blue tag first, then felt how open the flower heads were, and finally took five stems from the bucket farthest inside. A trolley came from behind; she moved only an empty bucket near her feet. When the colleague handed her the next blue tag, she pressed it against the rim before reaching for the flowers. Her old skills at reading flower condition and making space were still there, but they no longer decided order assignment automatically.",
-      "One morning at the end of the month, three buckets of white tulips were again standing side by side under the worktable. Xu Lan passed with a trolley, her hand already lifting, then stopped at the first blue tag. She shifted the trolley half a step to the left. None of the three buckets moved."
+      "The driver had just put down the ramp when June pushed a trolley with a bucket of open white peonies up it. Jo hurried to the door and tugged over a bucket from the wall. The buds were barely open. “These are for tomorrow’s wedding.”",
+      "June had been helping her family at the wholesale flower market since she was a girl. Before opening, her uncle would say, “Look at the heads first.” They moved the open flowers to the aisle to sell them that day. By the next day they’d be hard to sell. The tight new ones waited further in. June got to the point where she could walk past a row of buckets and know which one to bring forward without breaking stride.",
+      "Jo pulled the open flowers off the ramp. “These go up on the tables at noon. They’re for the next van. The hotel’s wedding is tomorrow. If we send this open bucket now, the petals will be dropping by the time they set the tables. Let’s send the buds to their flower room first.” She turned both tags so that June could read what time the flowers were going out on the tables.",
+      "The following week there were two events again, and the van was waiting outside. June had checked with Jo which bucket to send first. The moment the driver called to her, she reached for the most open flowers. The bucket turned under her hand. Its tag said this afternoon. The driver’s address was for tomorrow’s event. She stopped and pulled the two buckets apart. The driver went back to his cab to tell the customer he’d be a little late. For the next few days, Jo checked the event times and picked out the flowers with her before they loaded up.",
+      "Two weeks later someone wanted one more arrangement to collect by noon. June asked what time it was going on the table. “We sit down at twelve.” June felt a couple of flower heads and picked two stems from the bucket of open flowers."
     ],
     "storyParagraphsZh": [
-      "周一早上七点，许岚第一天到婚礼花艺工作室，九点前要完成四桌宴会花。她在批发花市做了十二年，最擅长在拥挤过道里一眼判断哪桶该补、哪束该先出。可她刚把三桶白郁金香并到一起，主花艺师就把其中两桶拉开：颜色一样，蓝签上的客户和桌号却不同，茎长也故意留得不一样。",
-      "许岚重新读了三张蓝签，还当面复述了“同色也不能并单”。十几分钟后，电话响起，送货推车正好堵在过道，两束快开的洋牡丹挡在前面。她一边接电话，一边已经把那两束移到最靠门的位置——在旧花市里，这样既能让推车过去，也能让快开的花先出货。等同事来找下午的新娘手捧花，其中一束已和另一单混在一起，大家花了十五分钟重新配齐枝材。",
-      "上午第二辆推车进来时，许岚又先让出过道，这次动作很有效：司机顺利通过，还说她“很会腾位置”。可她顺手把旁边一桶快开的白花也往前挪，转身才发现蓝签朝里，差点再次并进最近的一单。她把蓝签翻到外侧，第一次把“给推车让路”和“花材归哪张订单”拆成两个不同动作。",
-      "第二天，她给自己留了个小动作：每次取花前先碰一下蓝签。上午仍有两次手已经朝同色花桶递过去，碰到塑料签才改方向；下午推车经过时，她只挪空桶和通道，不先动订单花。四桌花比计划多用了二十分钟，却没有再拆开重配。收工时，几张蓝签已被她摸得起了折痕。",
-      "两周后，新人拿着一张桌花订单问哪桶白花能补五枝。许岚先看蓝签，再摸花头开放程度，最后从最里面那桶抽出五枝。推车从身后过来，她只移开脚边空桶；新人递来下一张蓝签，她先把签压在桶沿，再伸手。判断开放程度、腾通道这些旧本事仍在，只是不再自动决定花材归属。",
-      "月底的一个早晨，三桶白郁金香又并排放在操作台下。许岚推车经过，手已经抬起，却停在第一张蓝签上。她把推车向左让了半步，三只桶一只没动。"
+      "装车的人刚放下跳板，许岚就把装着一桶盛开白芍药的小车推了上去。同事阿乔追到门口，从墙边拉过一桶几乎还是花苞的。“去明天那个婚礼的是这桶。”",
+      "许岚小时候就跟着家里在批发花市帮忙。开市前，叔叔只说一句“先看花头”。开得多的早点搬到过道口，当天不卖，第二天就很难卖。新到的花还紧，先搁里头。干久了，许岚经过一排花桶，脚还在往前走，就知道哪桶得往外搬。",
+      "阿乔把已经张开的那桶拉下来。“这桶中午就要摆上桌，等下一辆车。酒店明天才用花。你要送这桶过去，到明天搬上桌，花瓣都要掉了。先送花苞去他们花房。”她把两张纸条朝外转了转，让许岚看上面各写了几点摆桌。",
+      "下一周又有两场宴会，车在门口等。许岚已经跟阿乔对过哪桶先送，一听见司机催，手还是伸向开得最足的那桶。桶一转，纸条上写的是这天下午，司机手里的地址是明天那一场。她手停了一下，把两只桶分开。司机跑回车里打电话，让客户多等一会儿。接下来几天，每回装车前，阿乔都陪她照着摆桌时间挑一遍花。",
+      "两周后有人临时加了一盆花，要中午拿。许岚先问几点摆上桌。电话那边说：“我们十二点就吃饭。”她摸过两只花头，从已经开了的那一桶里挑出了两枝。"
     ],
     "conceptName": "Habitus",
     "conceptNameZh": "惯习",
     "explanationParagraphs": [
-      "Habitus refers to bodily dispositions, ways of judging, and a practical sense that accumulate through long experience in a social environment, allowing action without constant rule-by-rule calculation. These dispositions are durable and transferable, but not rigid scripts.",
-      "When people enter a different field, old dispositions can misfit. Repeated practice and new feedback can gradually reshape them. Habitus is not simply carelessness, personality, or memorizing the wrong procedure."
+      "Habitus is a set of ways of noticing, judging and acting that people develop through the conditions they repeatedly live and work in. At the family flower stall, June learned to spot openings at a glance and move those flowers forward before they became hard to sell. At the florist, the event time matters. Under time pressure, her old judgement comes first. She still uses that trained eye and learns to check when the flowers will go on the tables."
     ],
     "explanationParagraphsZh": [
-      "惯习是长期社会环境沉积成的身体倾向、判断方式和实践感，使人无需逐条计算也能生成行动。它持久且可迁移，但不是死规矩。",
-      "进入不同场域后，旧倾向可能失配；反复实践与新反馈又会慢慢改造它。惯习不是粗心、性格或背错流程。"
+      "惯习是人在长期生活和工作中逐渐养成的一套感觉、判断和做事方式。花市的长辈、摆桶方式和当天卖花的压力，教会许岚一眼看出哪桶该靠前。婚礼花店按摆桌时间选花，旧判断在催车时又抢在前头。许岚仍靠这份眼力辨认花开到哪一步，也慢慢学会了先问花什么时候用。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "Xu Lan clearly understands the blue-tag system, so the problem is not lack of training. The ways she learned to clear paths, move fast-opening flowers forward, and combine stock had once been flexible and effective in the wholesale market. In a studio organized around client-specific orders, some of those actions still help while others misfit the new boundaries. The fifteen-minute re-sort and the twenty extra minutes on the second day make the adjustment cost visible, while the unmoved three buckets at month-end show change emerging through repeated practice rather than one verbal instruction.",
-    "overallZh": "许岚已经明确理解蓝签，所以问题不是培训不足。她在花市形成的让路、前移、归桶判断过去曾灵活而有效；进入按客户订单组织的工作室后，其中一部分动作仍有用，另一部分却因新场域的订单边界而失配。十五分钟重配和之后多用二十分钟显示调整有成本，而月底三桶花未被移动说明变化来自反复实践，不是一次口头提醒。",
+    "overall": "June can tell at a glance which bucket should go first at the flower market. When a wedding florist’s driver calls out, her hand moves the same way.",
+    "overallZh": "在花市待久了，许岚一眼就知道哪桶该先搬。到婚礼花店，司机一催，她的手还是照旧伸出去。",
     "module": {
-      "intro": "A long-term environment can settle judgment into the body, allowing action without rule-by-rule calculation. In a new field, some dispositions still work while others misfit and slowly reorganize through repeated practice.",
-      "diagramTitle": "How long-formed practical dispositions can misfit and adjust in a new field",
+      "intro": "June brings her trained eye to a new workplace. She has a new question to ask before she uses it.",
+      "diagramTitle": "What June’s hand reaches for first",
       "diagramSteps": [
-        "A long-term environment forms bodily tendencies that do not require constant calculation",
-        "Those tendencies were once flexibly effective in the familiar field",
-        "In a new field, the body still acts first on old cues",
-        "New task boundaries make some of those tendencies misfit",
-        "Repeated practice and feedback gradually reorganize action"
+        "Learn alongside family at the market",
+        "Know which bucket to bring forward",
+        "Work to a different timetable",
+        "Reach for the usual bucket under pressure",
+        "Keep the trained eye and change the order"
       ],
       "diagramStepNotes": [
-        "Twelve years in the wholesale market made clearing aisles, moving flowers forward, and grouping stock into practical judgments rather than memorized rules.",
-        "Clearing the path for the second trolley still works well, ruling out the idea that all of her old experience is simply wrong.",
-        "Xu Lan can already repeat the blue-tag rule, yet still moves the flowers first when the phone and trolley arrive together, so the problem is not merely lack of instruction.",
-        "The fifteen-minute re-sort and the extra twenty minutes the next day make the cost of misfit and adjustment visible.",
-        "Two weeks later, she still reads flower condition and makes room for trolleys, but checks the blue tag before assigning flowers to an order, showing gradual reshaping through practice."
+        "June’s uncle gets her to look at the flower heads. Open ones need to sell that day.",
+        "Years of practice let her tell at a glance.",
+        "Tomorrow’s hotel flowers go out today. How open they are matters in relation to when they’ll be used.",
+        "The tag and the address show that she nearly sends today’s flowers to tomorrow’s event.",
+        "When a customer calls for a noon arrangement, June asks when it will be used before picking stems."
       ],
       "mapping": [
-        "Twelve years in the wholesale flower market → the historical source of embodied practical judgment.",
-        "Making way for the trolley still works → old dispositions can transfer without being simply wrong.",
-        "Moving fast-opening flowers forward and mixing an order → the same disposition misfitting a new field.",
-        "Repeatedly touching the blue tag → new feedback entering bodily action.",
-        "Three buckets left unmoved at month-end → practical dispositions have begun to reorganize."
+        "Working with family at the market repeatedly gives June reasons to notice which flowers are opening.",
+        "Her quick judgement travels to the new shop, where it is useful and can also send her to the wrong bucket."
       ],
-      "boundary": "Habitus is not fixed personality, a bad work habit, an explicit etiquette list, or an unchangeable fate, and not every skilled action should be called habitus. It refers to durable practical dispositions formed in a long-term social environment and expressed in relation to the cues and rewards of a particular field. The people and studio in this story are fictional.",
-      "reflection": "Why can the same practical judgment Xu Lan brings from the wholesale market remain useful in one part of the new studio while another part has to change through repeated practice?"
+      "boundary": "Anyone can reach for the wrong thing once. The repeated response, long practice and still-useful trained eye give the story its example of habitus. Different histories and workplaces can shape different responses.",
+      "reflection": "A new care-home kitchen assistant grew up helping in the family takeaway. When things get busy, he wants to send out the first orders he can complete. Where could that instinct come from? What should he check before acting on it in the new kitchen?"
     },
     "moduleZh": {
-      "intro": "长期环境把判断沉进身体，使人无需逐条计算也能行动。进入新场域后，有些倾向仍有效，有些则会失配，并在反复实践中缓慢重组。",
-      "diagramTitle": "长期形成的实践倾向怎样在新场域中失配并调整",
+      "intro": "在旧地方练熟的眼力，换个地方还用得上。要先看什么，得重新找准。",
+      "diagramTitle": "看见花头，手已经伸出去了",
       "diagramSteps": [
-        "长期环境形成无需逐条计算的身体倾向",
-        "旧倾向在熟悉场域中曾灵活有效",
-        "进入新场域后身体仍先沿旧线索行动",
-        "新任务边界让部分倾向出现失配",
-        "反复实践与反馈逐步重组行动方式"
+        "跟着家里上花市",
+        "一眼知道怎么排桶",
+        "换地方，换了用花时间",
+        "司机一催，手照旧伸出去",
+        "带着旧眼力练新顺序"
       ],
       "diagramStepNotes": [
-        "十二年花市经验让让路、前移和归桶成为实践判断，而非一条死背的规则。",
-        "给第二辆推车腾出通道仍然有效，排除了“旧经验全部错误”的解释。",
-        "许岚已能复述蓝签要求，却仍在电话和推车同时出现时先移动花，说明问题不只是没学会流程。",
-        "十五分钟重配与随后多用二十分钟，是旧倾向在新场域中失配和调整的具体代价。",
-        "两周后她仍使用判断花材状态和让路的经验，却先看蓝签再决定归属，显示惯习会被反复实践缓慢改造。"
+        "叔叔让许岚先看花头。过了当天，开得足的花难卖。",
+        "她路过花桶就能辨认哪一桶得先送到过道口。",
+        "明天上桌的花今天先送到酒店，花苞和开花程度与用途一起看。",
+        "纸条和地址提示许岚差点把下午那桶发给明天的客人。",
+        "接到中午加单，她先问开饭时间，再从已经开的花里选。"
       ],
       "mapping": [
-        "十二年批发花市 → 身体化实践感的历史来源。",
-        "给推车让路仍有效 → 旧倾向具有可迁移性而非纯粹错误。",
-        "快开前移后混单 → 同一倾向进入新场域后的失配。",
-        "蓝签被反复触碰 → 新反馈进入身体动作的过程。",
-        "月底三桶花未被并动 → 实践倾向已开始重新组合。"
+        "花市一起搬桶、当天卖花：长期共同做事的条件。",
+        "先看花头的判断：到了新地方，还能用，也会让人差点选错。"
       ],
-      "boundary": "惯习不是固定性格、职业坏习惯、显性礼仪清单或无法改变的命运，也不能把所有熟练动作都叫作惯习。它指长期社会环境形成的持久实践倾向，与具体场域的线索和回报共同生成行动。本故事中的人物和工作室均为虚构。",
-      "reflection": "为什么同样是许岚从花市带来的身体判断，有的在新工作室里仍然有效，有的却必须经过反复实践才慢慢改变？"
+      "boundary": "一件错事可能只是疏忽。本篇靠长期在花市的练习、换场合后的反复反应及继续有用的眼力来描写惯习。不同人的经历和适应速度会有差异。",
+      "reflection": "一名常在快餐店帮家里的人到了养老院厨房。忙起来，他总想把能点齐的餐先送出去。什么经历可能让他这样做？养老院有哪些事得先问清？"
     },
     "references": [
       {
@@ -8788,10 +8696,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 7:00 on Monday morning, Xu Lan began her first day at a wedding-flower studio, with four table arrangements due by 9:00. She had spent twelve years in the wholesale flower market and could tell at a glance which bucket needed topping up and which bunch should move first. But as soon as she combined three buckets of white tulips, the lead florist pulled two of them apart again. The flowers were the same color, but the blue tags showed different clients and table numbers, and the stems had deliberately been left at different lengths.\n\nXu Lan reread all three blue tags and repeated aloud, “Same color still doesn’t mean same order.” Ten minutes later, the phone rang just as a delivery trolley blocked the aisle and two bunches of fast-opening peonies stood in the way. While talking, she had already moved the bunches closest to the door. In the wholesale market, that move did two useful things at once: it cleared the trolley and brought flowers that needed to move quickly closer to dispatch. When a colleague later came looking for the bride’s afternoon bouquet, one bunch had been mixed into another order. It took fifteen minutes to rebuild the correct combination of stems.\n\nWhen the second delivery trolley arrived that morning, Xu Lan again cleared the aisle first, and this time the move worked perfectly. The driver passed without delay and even told her she was good at making space. But Xu Lan also slid a nearby bucket of fast-opening white flowers forward. When she turned back to the table order, she saw that the blue tag had rotated inward and the bucket had nearly been absorbed into the nearest order again. She turned the tag outward and, for the first time, treated “make way for the trolley” and “decide which order the flowers belong to” as two separate actions.\n\nOn the second day, she gave herself one small practice: touch the blue tag before taking any flowers. Twice that morning, her hand had already moved toward a same-color bucket before touching the plastic tag and changing direction. By the afternoon, when the trolley came through, she moved only empty buckets and cleared the aisle without shifting order flowers first. The four table arrangements took twenty minutes longer than planned, but nothing had to be taken apart and rebuilt. By closing time, several blue tags had creases from being touched so often.\n\nTwo weeks later, a new colleague came over with a table-order sheet and asked which bucket could spare five white stems. Xu Lan checked the blue tag first, then felt how open the flower heads were, and finally took five stems from the bucket farthest inside. A trolley came from behind; she moved only an empty bucket near her feet. When the colleague handed her the next blue tag, she pressed it against the rim before reaching for the flowers. Her old skills at reading flower condition and making space were still there, but they no longer decided order assignment automatically.\n\nOne morning at the end of the month, three buckets of white tulips were again standing side by side under the worktable. Xu Lan passed with a trolley, her hand already lifting, then stopped at the first blue tag. She shifted the trolley half a step to the left. None of the three buckets moved.",
-    "storyBodyZh": "周一早上七点，许岚第一天到婚礼花艺工作室，九点前要完成四桌宴会花。她在批发花市做了十二年，最擅长在拥挤过道里一眼判断哪桶该补、哪束该先出。可她刚把三桶白郁金香并到一起，主花艺师就把其中两桶拉开：颜色一样，蓝签上的客户和桌号却不同，茎长也故意留得不一样。\n\n许岚重新读了三张蓝签，还当面复述了“同色也不能并单”。十几分钟后，电话响起，送货推车正好堵在过道，两束快开的洋牡丹挡在前面。她一边接电话，一边已经把那两束移到最靠门的位置——在旧花市里，这样既能让推车过去，也能让快开的花先出货。等同事来找下午的新娘手捧花，其中一束已和另一单混在一起，大家花了十五分钟重新配齐枝材。\n\n上午第二辆推车进来时，许岚又先让出过道，这次动作很有效：司机顺利通过，还说她“很会腾位置”。可她顺手把旁边一桶快开的白花也往前挪，转身才发现蓝签朝里，差点再次并进最近的一单。她把蓝签翻到外侧，第一次把“给推车让路”和“花材归哪张订单”拆成两个不同动作。\n\n第二天，她给自己留了个小动作：每次取花前先碰一下蓝签。上午仍有两次手已经朝同色花桶递过去，碰到塑料签才改方向；下午推车经过时，她只挪空桶和通道，不先动订单花。四桌花比计划多用了二十分钟，却没有再拆开重配。收工时，几张蓝签已被她摸得起了折痕。\n\n两周后，新人拿着一张桌花订单问哪桶白花能补五枝。许岚先看蓝签，再摸花头开放程度，最后从最里面那桶抽出五枝。推车从身后过来，她只移开脚边空桶；新人递来下一张蓝签，她先把签压在桶沿，再伸手。判断开放程度、腾通道这些旧本事仍在，只是不再自动决定花材归属。\n\n月底的一个早晨，三桶白郁金香又并排放在操作台下。许岚推车经过，手已经抬起，却停在第一张蓝签上。她把推车向左让了半步，三只桶一只没动。",
-    "explanation": "Habitus refers to bodily dispositions, ways of judging, and a practical sense that accumulate through long experience in a social environment, allowing action without constant rule-by-rule calculation. These dispositions are durable and transferable, but not rigid scripts.\n\nWhen people enter a different field, old dispositions can misfit. Repeated practice and new feedback can gradually reshape them. Habitus is not simply carelessness, personality, or memorizing the wrong procedure.",
-    "explanationZh": "惯习是长期社会环境沉积成的身体倾向、判断方式和实践感，使人无需逐条计算也能生成行动。它持久且可迁移，但不是死规矩。\n\n进入不同场域后，旧倾向可能失配；反复实践与新反馈又会慢慢改造它。惯习不是粗心、性格或背错流程。"
+    "storyBody": "The driver had just put down the ramp when June pushed a trolley with a bucket of open white peonies up it. Jo hurried to the door and tugged over a bucket from the wall. The buds were barely open. “These are for tomorrow’s wedding.”\n\nJune had been helping her family at the wholesale flower market since she was a girl. Before opening, her uncle would say, “Look at the heads first.” They moved the open flowers to the aisle to sell them that day. By the next day they’d be hard to sell. The tight new ones waited further in. June got to the point where she could walk past a row of buckets and know which one to bring forward without breaking stride.\n\nJo pulled the open flowers off the ramp. “These go up on the tables at noon. They’re for the next van. The hotel’s wedding is tomorrow. If we send this open bucket now, the petals will be dropping by the time they set the tables. Let’s send the buds to their flower room first.” She turned both tags so that June could read what time the flowers were going out on the tables.\n\nThe following week there were two events again, and the van was waiting outside. June had checked with Jo which bucket to send first. The moment the driver called to her, she reached for the most open flowers. The bucket turned under her hand. Its tag said this afternoon. The driver’s address was for tomorrow’s event. She stopped and pulled the two buckets apart. The driver went back to his cab to tell the customer he’d be a little late. For the next few days, Jo checked the event times and picked out the flowers with her before they loaded up.\n\nTwo weeks later someone wanted one more arrangement to collect by noon. June asked what time it was going on the table. “We sit down at twelve.” June felt a couple of flower heads and picked two stems from the bucket of open flowers.",
+    "storyBodyZh": "装车的人刚放下跳板，许岚就把装着一桶盛开白芍药的小车推了上去。同事阿乔追到门口，从墙边拉过一桶几乎还是花苞的。“去明天那个婚礼的是这桶。”\n\n许岚小时候就跟着家里在批发花市帮忙。开市前，叔叔只说一句“先看花头”。开得多的早点搬到过道口，当天不卖，第二天就很难卖。新到的花还紧，先搁里头。干久了，许岚经过一排花桶，脚还在往前走，就知道哪桶得往外搬。\n\n阿乔把已经张开的那桶拉下来。“这桶中午就要摆上桌，等下一辆车。酒店明天才用花。你要送这桶过去，到明天搬上桌，花瓣都要掉了。先送花苞去他们花房。”她把两张纸条朝外转了转，让许岚看上面各写了几点摆桌。\n\n下一周又有两场宴会，车在门口等。许岚已经跟阿乔对过哪桶先送，一听见司机催，手还是伸向开得最足的那桶。桶一转，纸条上写的是这天下午，司机手里的地址是明天那一场。她手停了一下，把两只桶分开。司机跑回车里打电话，让客户多等一会儿。接下来几天，每回装车前，阿乔都陪她照着摆桌时间挑一遍花。\n\n两周后有人临时加了一盆花，要中午拿。许岚先问几点摆上桌。电话那边说：“我们十二点就吃饭。”她摸过两只花头，从已经开了的那一桶里挑出了两枝。",
+    "explanation": "Habitus is a set of ways of noticing, judging and acting that people develop through the conditions they repeatedly live and work in. At the family flower stall, June learned to spot openings at a glance and move those flowers forward before they became hard to sell. At the florist, the event time matters. Under time pressure, her old judgement comes first. She still uses that trained eye and learns to check when the flowers will go on the tables.",
+    "explanationZh": "惯习是人在长期生活和工作中逐渐养成的一套感觉、判断和做事方式。花市的长辈、摆桶方式和当天卖花的压力，教会许岚一眼看出哪桶该靠前。婚礼花店按摆桌时间选花，旧判断在催车时又抢在前头。许岚仍靠这份眼力辨认花开到哪一步，也慢慢学会了先问花什么时候用。"
   },
   {
     "id": "0314-norm-enforcement",
@@ -8800,93 +8708,83 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0314",
     "fieldTitle": "Sociology and cultural studies",
     "fieldTitleZh": "社会学与文化研究",
-    "title": "The Ten-Minute Stall-Watching Sign",
-    "titleZh": "十分钟代看牌",
-    "summary": "After Han Zhou turns ‘back in ten minutes’ into twenty-seven, neighboring vendors become more cautious about taking his sign. Soon even Lin Man, who keeps relaxing the limit for him, finds her own sign harder to pass on.",
-    "summaryZh": "韩舟把“十分钟回来”拖成二十七分钟后，邻摊开始更谨慎地接他的牌。后来，就连一直替他放宽的林曼，也发现自己的牌没那么容易递出去了。",
+    "title": "Ten Minutes Later",
+    "titleZh": "十分钟以后",
+    "summary": "Ben said he’d be back in ten minutes. Mara covered for nearly half an hour. When he asks again, Joe leaves the sign in his hand.",
+    "summaryZh": "韩舟说十分钟回来，林曼却替他照看了快半小时。下午他再递牌，赵齐没接。",
     "storyParagraphs": [
-      "At 11:00 on Sunday, at the busiest point of the craft market, Han Zhou handed Lin Man at the next stall a small sign that read “Back in ten minutes” and asked her to watch his soap stall. No market manager required vendors to cover for one another. The six neighboring stalls had simply done it for two years: if someone needed the restroom or lunch, they passed the sign to a neighbor, who kept an eye on the stall for ten minutes.",
-      "Han Zhou was gone for twenty-seven minutes the first time. Lin Man took two payments for him and missed a customer at her own stall who wanted to order a custom bag. Han Zhou apologized when he returned and said the line had taken longer than expected. That afternoon, when he reached for the sign again, Zhao Qi pressed a hand over it. ‘Not today. I just had to help Lin Man make up for the customer she missed.’ Zhao Qi’s own stall was busy. Refusing this turn also gave him one less favor to ask of Han Zhou later, but he still did not hand over the sign.",
-      "The next week, Han Zhou brought lunch in advance but wanted to leave for fifteen minutes in the afternoon to collect a parcel. Lin Man thought he was trying to improve, so she took the sign and did not remind him about ten minutes. Han Zhou returned after twelve minutes, and nothing went wrong. But later, when Lin Man needed the restroom and offered the sign to the vendor on her other side, the vendor did not take it immediately. “How long this time?” they asked. Lin Man said ten minutes, and only then did the other person reach for the sign. For the first time, Lin Man saw that relaxing the expectation for Han Zhou was also changing how others treated her own requests.",
-      "Another Sunday, all six stalls were busy. Han Zhou offered the sign to Zhao Qi, who checked his phone and said he had to switch shifts in twelve minutes, so Han Zhou should ask someone else. Another vendor accepted it only after asking, ‘What time will you be back?’ Lin Man started to say, ‘He’s been quick lately,’ but A Ying, who sold jewellery, put down the cord she was knotting. ‘If it means anything whenever you feel like it, the sign might as well not say ten minutes.’ She had never watched Han Zhou’s stall, but over the previous two weeks two people had stopped her during the rush to ask what ten minutes now meant. When she picked up the cord again, the customer in front of her had moved to the earrings next door.",
-      "In the third week, Han Zhou picked up the sign again and said first, “I’ll be back before 11:42.” Zhao Qi took it. Han Zhou was back at 11:40 and then watched Zhao Qi’s stall for seven minutes. Later, a new vendor asked whether this was an official market rule. Lin Man said it was not in the handbook. But when the newcomer took the sign for the first time, they still checked the time on their phone.",
-      "Before closing, the laminated sign returned to the hook between the stalls, its edges worn pale. It still carried only the five Chinese characters meaning ‘Back in ten minutes.’ There was no signature line and no place to record a fine. A gust of wind made one corner tap twice against the hook."
+      "Mara showed a customer the bag she’d half finished. “Let me take this payment next door. I’ll be right back.” Ben had left her a little sign that said he’d be back in ten minutes. By the time he came back with lunch, the woman who wanted the bag was heading for the exit.",
+      "The stallholders along the row passed the sign to a neighbour whenever they went for water or a bite to eat. Ben held up his lunch box. The queue had taken ages. Mara checked her phone. He’d been gone nearly half an hour.",
+      "That afternoon Ben held the sign out again. Joe left it in his hand. “Mara was stuck there for ages. If you have an errand, find someone who’s got half an hour.” A little later Joe wanted some water. Ben was the only one with a free moment. Joe looked at his empty bottle and waited until the stallholder at the other end had finished with a customer before asking her to cover.",
+      "The following week Ben held out the sign. Mara reached for it. “Don’t you have to pick up your kid soon?” said Ali from the earring stall. “Ask him what time he’ll be back.” Ben set his packed lunch on the table. He was only going for water. “Back by eleven forty?” Mara asked. Ben checked his phone and agreed.",
+      "He got back at eleven thirty-nine carrying his jug and two paper cups. He poured Mara a cup. Just before noon, Joe handed Ben the sign. He wanted to go for water. Ben took it and pointed to the side door. “The fountain’s nearer. Someone’s collecting soap at twelve. Can you make it back by then?” Joe looked up at the clock, picked up his empty bottle and headed for the side door."
     ],
     "storyParagraphsZh": [
-      "周日上午十一点，手作市集最忙的时候，韩舟把一张写着“十分钟回来”的小牌递给隔壁林曼，请她代看香皂摊。这个市集没有经理规定摊主必须互相看摊；只是六个相邻摊位两年来都这么做，谁去洗手间或拿午饭，就把牌交给邻摊，对方顺手照看十分钟。",
-      "韩舟第一次出去二十七分钟。林曼替他收了两笔款，又错过自己摊上一位想订定制包的客人。韩舟回来后连声道歉，说排队比预想长。午后他再次伸手拿牌时，赵启把牌按住：“今天先别了，我刚才替林曼补她漏掉的客人。”赵启自己的摊正忙，拒绝这次代看，也意味着他下次少一次向韩舟开口的余地；他仍没把牌递出去。",
-      "下一周韩舟提前带了午饭，下午又想离开十五分钟去取快递。林曼觉得他已经在改，便接过牌，也没提醒十分钟。韩舟十二分钟就回来，没有造成新损失。可傍晚林曼想去洗手间，把牌递给另一边，那位摊主没有马上接，只问：“你这次多久？”林曼说十分钟，对方才伸手。林曼第一次发现，自己替韩舟放宽也开始影响别人怎样接她的牌。",
-      "再过一个周日，六个摊位都忙起来。韩舟朝赵启递牌，赵启先看手机，说自己十二分钟后要交班，让他换个人；另一位摊主接下时直接问“几点回来”。林曼想替韩舟说“他最近都很快”，卖首饰的阿莹却放下正在打结的线：“你要是每次都说算了，牌上干脆别写十分钟。”她从没替韩舟守过摊，只是这两周已有两个人在最忙时追问她，十分钟到底算多久。等她重新拿起线，面前的客人已经去看隔壁的耳环。",
-      "第三周韩舟再拿牌时，自己先说：“十一点四十二前回来。”赵启接了。十一点四十，韩舟已经回到摊位，还顺手替赵启看了七分钟。后来一个新摊主问这是不是市集规定，林曼说管理手册里没有；可那人第一次接牌时，还是先看了一眼手机上的时间。",
-      "收市前，那张塑封小牌回到中间的挂钩上，边角已经磨白。牌面只写着五个字：“十分钟回来。”旁边没有签名，也没有罚款栏。风一吹，牌角轻轻碰了两下挂钩。"
+      "林曼把做到一半的包给客人看。“我替隔壁收完这笔钱就回来，您等我一下。”她过去时，韩舟留在台上的代看牌写着十分钟。等韩舟端着午饭回来，订包的客人已经往出口走了。",
+      "这排摊位的人平时谁去打水、买饭，都会把小牌递给邻摊，请人顺手替自己照看一会儿。韩舟举起饭盒说排了半天。林曼看了一眼手机，他走了快半小时。",
+      "下午韩舟再举起牌，赵齐没接。“林曼刚才替你守了那么久。你要去取东西，先找个能待半小时的人。”一会儿赵齐想买水，隔壁正好就韩舟闲着。赵齐看了眼手里的空瓶，等另一头的人卖完手上那单，才问人家能不能帮忙。",
+      "下一周韩舟又递牌。这回林曼伸了手，卖耳环的阿雯在旁边说：“你等会儿要去接孩子吧？先问他几点回来。”韩舟把自带的饭盒放到台上，说只去打水。林曼说：“十一点四十前？”韩舟看了眼手机，说行。",
+      "十一点三十九，他回来了，除了水壶，他还拿着两只纸杯。他给林曼倒了一杯。快到十二点，赵齐把牌递给韩舟，说想去买水。韩舟接过来，给他指了指侧门：“那儿的饮水机近。十二点有人来取肥皂，你赶得回来吗？”赵齐看一眼钟，拿着空瓶去了侧门。"
     ],
     "conceptName": "Norm enforcement",
     "conceptNameZh": "规范执行",
     "explanationParagraphs": [
-      "Group norms can persist through approval, reminders, distancing, reputational changes, and other distributed sanctions. Members do not only expect others to comply; they also expect deviations to carry some cost.",
-      "Norm enforcement can also place pressure on people who repeatedly fail to enforce the norm. It differs from formal law, ordinary habit, or direct reciprocity because the shared expectation itself is maintained through peer action."
+      "Norm enforcement is how people sustain shared expectations through their responses to one another. The stallholders plan their breaks around ten minutes. When Ben stays away longer, Mara loses a customer. Joe refuses to cover for Ben again, Ali asks Mara to check when he’ll return, and Ben begins making the times clear himself. Their reactions change what they can expect from each other the next time they need help."
     ],
     "explanationParagraphsZh": [
-      "群体规范会通过成员的赞许、提醒、疏远、声誉变化或其他分散制裁持续。成员不仅预期别人遵守，也预期偏离者会付出代价。",
-      "规范执行还可能包含对不执行者的压力。它不同于正式法律、普通习惯或单纯互惠；关键是共同期待本身被同伴行动维持。"
+      "规范执行指的是一群人怎样用彼此的反应维持合适的做法。摊主们按十分钟安排自己的事，一次迟回来让林曼丢了生意。赵齐拒绝下一次代看，阿雯提醒先问回来的时间，韩舟也开始先和邻摊说清几点回来。这些反应会改变大家下次对彼此有什么期待。"
     ],
     "mode": "concept-fable",
     "status": "approved",
-    "overall": "The ten-minute stall-watching practice is not a formal order and is not merely direct reciprocity in the sense of “people stop helping whoever takes advantage.” After Han Zhou’s overrun, even vendors who were not directly harmed remind others, refuse, or raise the conditions for taking the sign. When Lin Man repeatedly relaxes the expectation, her own access to cooperation also tightens. These sanctions carry small costs but still occur, helping preserve the shared expectation. Cooperation gradually recovers only after Han Zhou starts stating 11:42 and returning at 11:40.",
-    "overallZh": "十分钟代看不是正式命令，也不只是“谁占便宜就没人帮谁”的直接互惠。韩舟超时后，同伴即使没有直接受损，也会提醒、拒绝或提高接牌条件；林曼持续放宽时，她自己的合作机会也开始收紧。这样的制裁有小成本，却仍发生，使共同期待得以延续。韩舟主动报11:42并在11:40回来后，互助才逐渐恢复。",
+    "overall": "Ben said he’d be back in ten minutes. Mara covered for nearly half an hour. When he asks again, Joe leaves the sign in his hand.",
+    "overallZh": "韩舟说十分钟回来，林曼却替他照看了快半小时。下午他再递牌，赵齐没接。",
     "module": {
-      "intro": "A social norm persists through shared expectations and distributed peer responses. Deviators face cooperation costs, and people who repeatedly excuse them may also face pressure, which distinguishes a norm from ordinary habit or direct reciprocity.",
-      "diagramTitle": "How distributed sanctions and pressure on non-enforcers sustain a norm",
+      "intro": "Ben comes back late. The people who were counting on him have to change what they do.",
+      "diagramTitle": "How the stallholders keep to ten minutes",
       "diagramSteps": [
-        "A group develops a predictable shared standard of behavior",
-        "A deviation imposes a real coordination cost on others",
-        "Peers respond with small, distributed sanctions",
-        "People who repeatedly fail to enforce the norm also face cooperation pressure",
-        "When behavior realigns, the shared expectation gradually recovers"
+        "Cover for a short break",
+        "Feel the cost of the overrun",
+        "Refuse to take the sign",
+        "Ask for a time",
+        "Start helping each other again"
       ],
       "diagramStepNotes": [
-        "The ten-minute practice is not ordered by a manager, yet it has long organized short absences across six stalls.",
-        "Han Zhou’s twenty-seven-minute absence causes Lin Man to miss a custom-bag order, giving the deviation a clear real cost.",
-        "When Zhao Qi refuses another high-traffic favor, he also gives up a small opportunity for reciprocal help, showing that enforcement is not completely costless.",
-        "A vendor who never watched Han Zhou’s stall still reminds Lin Man, while Lin Man’s own requests draw extra scrutiny, showing pressure extending to someone who repeatedly relaxes the norm.",
-        "Han Zhou states 11:42 and returns at 11:40; keeping the commitment changes what others expect the next time he hands over the sign."
+        "Stallholders usually ask their neighbours to watch the stall for about ten minutes.",
+        "Mara covers for nearly half an hour. Her own customer leaves.",
+        "Joe declines Ben’s request and waits longer to take his own break.",
+        "Ali prompts Mara to ask when Ben will be back. He gives her a time.",
+        "Ben returns on time. Joe asks Ben to cover again and they both check the clock."
       ],
       "mapping": [
-        "The worn ten-minute sign → the stable visible carrier of the shared expectation.",
-        "The twenty-seven-minute absence and missed order → the deviation and its real cost.",
-        "Zhao Qi refusing another turn → distributed peer sanction.",
-        "Lin Man’s own request being questioned → pressure on someone who repeatedly fails to enforce the norm.",
-        "The 11:42 promise and 11:40 return → behavior realigning and cooperation recovering."
+        "The ten-minute break is something other people plan around.",
+        "Refusal, reminders and renewed cooperation are ways the stallholders sustain their agreement."
       ],
-      "boundary": "Norm enforcement is not the same as formal law, a manager’s order, personal morality, ordinary reciprocity, or bullying. Norms may be useful, inefficient, or unfair, and sanctions may become excessive. This story shows only how one low-intensity mutual-help norm persists through mutual expectations, distributed sanctions, and pressure on those who fail to enforce it. The people and market are fictional.",
-      "reflection": "Why would someone who has never watched Han Zhou’s stall still remind Lin Man not to keep stretching the ten-minute expectation, and how is that different from simply calculating whether they personally will lose out?"
+      "boundary": "A group can maintain an unfair practice as well as a helpful one. Refusing to cover can strain a relationship, and an emergency may call for a different arrangement.",
+      "reflection": "Most residents clear their wash from a shared machine promptly. One person leaves theirs in all afternoon several times while others are waiting. What would show there is a shared norm? Who could remind them, and who would have to bear the cost?"
     },
     "moduleZh": {
-      "intro": "社会规范靠共同期待和分散的同伴回应持续。偏离者会付出合作代价，持续替偏离者放宽的人也可能受到压力，因此规范不同于普通习惯或直接互惠。",
-      "diagramTitle": "分散制裁与对未执行者的压力怎样维持规范",
+      "intro": "一个迟到的人回来了。隔壁那些在等的人，已经得按另一种办法做事。",
+      "diagramTitle": "邻摊怎样守住十分钟",
       "diagramSteps": [
-        "群体先形成可预期的共同行为标准",
-        "偏离给他人带来真实协作成本",
-        "同伴以分散的小制裁回应偏离",
-        "持续不执行规范者也承受合作压力",
-        "行为重新对齐后共同期待逐步恢复"
+        "大家按差不多的时长互助",
+        "有人承担超时的后果",
+        "邻居用拒绝表达不满",
+        "旁人提醒把时间说清",
+        "信任开始回来"
       ],
       "diagramStepNotes": [
-        "十分钟代看没有经理命令，却长期组织六个摊位的短暂离开。",
-        "韩舟二十七分钟未归让林曼错失定制订单，偏离产生明确成本。",
-        "赵启拒绝高峰代看时自己也放弃一次互助机会，说明执行并非完全无成本。",
-        "未直接替韩舟守摊的人也提醒林曼，且林曼自己的请求被多问一步，显示压力延伸到持续放宽者。",
-        "韩舟报11:42并在11:40回来，按时行为改变别人下一次接牌的预期。"
+        "邻摊临时缺人，通常照看十分钟左右。",
+        "林曼等了近半小时，准备订包的客人走了。",
+        "赵齐不接代看牌。他自己想走开，也得晚点找别人帮忙。",
+        "阿雯提醒林曼问回来时间，韩舟给出具体承诺。",
+        "韩舟按时回摊。赵齐又敢把牌递给他，两人先看钟。"
       ],
       "mapping": [
-        "磨白的十分钟小牌 → 群体共同期待的稳定载体。",
-        "二十七分钟离开与错失订单 → 偏离及其现实代价。",
-        "赵启拒绝再次接牌 → 分散同伴制裁。",
-        "林曼的请求也被追问 → 对持续不执行者的压力。",
-        "11:42承诺与11:40返回 → 行为重新对齐后合作恢复。"
+        "十分钟：大家据此作安排的一项共同期待。",
+        "拒绝代看、提醒与恢复互助：摊主维持约定的几种办法。"
       ],
-      "boundary": "规范执行不等于正式法律、老板命令、个人道德、普通互惠或霸凌。规范可能有益、低效甚至不公，制裁也可能过强。本故事只展示一个低强度互助规范如何通过相互期待、分散制裁和对未执行者的压力持续；人物和市集均为虚构。",
-      "reflection": "为什么一个从未替韩舟守过摊的人仍会提醒林曼别把十分钟继续放宽，而这种提醒与单纯计算自己会不会吃亏有什么不同？"
+      "boundary": "维持一种惯例与判断它合不合理是两回事。拒绝帮忙可能让邻里关系紧张，遇到紧急情况也需要另作安排。",
+      "reflection": "住户都把共享洗衣机的衣服及时拿走。有个人好几次留了一下午，别人排着队。怎样判断这是一条共同规范？谁可以提醒，成本又落在谁身上？"
     },
     "references": [
       {
@@ -8923,10 +8821,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "At 11:00 on Sunday, at the busiest point of the craft market, Han Zhou handed Lin Man at the next stall a small sign that read “Back in ten minutes” and asked her to watch his soap stall. No market manager required vendors to cover for one another. The six neighboring stalls had simply done it for two years: if someone needed the restroom or lunch, they passed the sign to a neighbor, who kept an eye on the stall for ten minutes.\n\nHan Zhou was gone for twenty-seven minutes the first time. Lin Man took two payments for him and missed a customer at her own stall who wanted to order a custom bag. Han Zhou apologized when he returned and said the line had taken longer than expected. That afternoon, when he reached for the sign again, Zhao Qi pressed a hand over it. ‘Not today. I just had to help Lin Man make up for the customer she missed.’ Zhao Qi’s own stall was busy. Refusing this turn also gave him one less favor to ask of Han Zhou later, but he still did not hand over the sign.\n\nThe next week, Han Zhou brought lunch in advance but wanted to leave for fifteen minutes in the afternoon to collect a parcel. Lin Man thought he was trying to improve, so she took the sign and did not remind him about ten minutes. Han Zhou returned after twelve minutes, and nothing went wrong. But later, when Lin Man needed the restroom and offered the sign to the vendor on her other side, the vendor did not take it immediately. “How long this time?” they asked. Lin Man said ten minutes, and only then did the other person reach for the sign. For the first time, Lin Man saw that relaxing the expectation for Han Zhou was also changing how others treated her own requests.\n\nAnother Sunday, all six stalls were busy. Han Zhou offered the sign to Zhao Qi, who checked his phone and said he had to switch shifts in twelve minutes, so Han Zhou should ask someone else. Another vendor accepted it only after asking, ‘What time will you be back?’ Lin Man started to say, ‘He’s been quick lately,’ but A Ying, who sold jewellery, put down the cord she was knotting. ‘If it means anything whenever you feel like it, the sign might as well not say ten minutes.’ She had never watched Han Zhou’s stall, but over the previous two weeks two people had stopped her during the rush to ask what ten minutes now meant. When she picked up the cord again, the customer in front of her had moved to the earrings next door.\n\nIn the third week, Han Zhou picked up the sign again and said first, “I’ll be back before 11:42.” Zhao Qi took it. Han Zhou was back at 11:40 and then watched Zhao Qi’s stall for seven minutes. Later, a new vendor asked whether this was an official market rule. Lin Man said it was not in the handbook. But when the newcomer took the sign for the first time, they still checked the time on their phone.\n\nBefore closing, the laminated sign returned to the hook between the stalls, its edges worn pale. It still carried only the five Chinese characters meaning ‘Back in ten minutes.’ There was no signature line and no place to record a fine. A gust of wind made one corner tap twice against the hook.",
-    "storyBodyZh": "周日上午十一点，手作市集最忙的时候，韩舟把一张写着“十分钟回来”的小牌递给隔壁林曼，请她代看香皂摊。这个市集没有经理规定摊主必须互相看摊；只是六个相邻摊位两年来都这么做，谁去洗手间或拿午饭，就把牌交给邻摊，对方顺手照看十分钟。\n\n韩舟第一次出去二十七分钟。林曼替他收了两笔款，又错过自己摊上一位想订定制包的客人。韩舟回来后连声道歉，说排队比预想长。午后他再次伸手拿牌时，赵启把牌按住：“今天先别了，我刚才替林曼补她漏掉的客人。”赵启自己的摊正忙，拒绝这次代看，也意味着他下次少一次向韩舟开口的余地；他仍没把牌递出去。\n\n下一周韩舟提前带了午饭，下午又想离开十五分钟去取快递。林曼觉得他已经在改，便接过牌，也没提醒十分钟。韩舟十二分钟就回来，没有造成新损失。可傍晚林曼想去洗手间，把牌递给另一边，那位摊主没有马上接，只问：“你这次多久？”林曼说十分钟，对方才伸手。林曼第一次发现，自己替韩舟放宽也开始影响别人怎样接她的牌。\n\n再过一个周日，六个摊位都忙起来。韩舟朝赵启递牌，赵启先看手机，说自己十二分钟后要交班，让他换个人；另一位摊主接下时直接问“几点回来”。林曼想替韩舟说“他最近都很快”，卖首饰的阿莹却放下正在打结的线：“你要是每次都说算了，牌上干脆别写十分钟。”她从没替韩舟守过摊，只是这两周已有两个人在最忙时追问她，十分钟到底算多久。等她重新拿起线，面前的客人已经去看隔壁的耳环。\n\n第三周韩舟再拿牌时，自己先说：“十一点四十二前回来。”赵启接了。十一点四十，韩舟已经回到摊位，还顺手替赵启看了七分钟。后来一个新摊主问这是不是市集规定，林曼说管理手册里没有；可那人第一次接牌时，还是先看了一眼手机上的时间。\n\n收市前，那张塑封小牌回到中间的挂钩上，边角已经磨白。牌面只写着五个字：“十分钟回来。”旁边没有签名，也没有罚款栏。风一吹，牌角轻轻碰了两下挂钩。",
-    "explanation": "Group norms can persist through approval, reminders, distancing, reputational changes, and other distributed sanctions. Members do not only expect others to comply; they also expect deviations to carry some cost.\n\nNorm enforcement can also place pressure on people who repeatedly fail to enforce the norm. It differs from formal law, ordinary habit, or direct reciprocity because the shared expectation itself is maintained through peer action.",
-    "explanationZh": "群体规范会通过成员的赞许、提醒、疏远、声誉变化或其他分散制裁持续。成员不仅预期别人遵守，也预期偏离者会付出代价。\n\n规范执行还可能包含对不执行者的压力。它不同于正式法律、普通习惯或单纯互惠；关键是共同期待本身被同伴行动维持。"
+    "storyBody": "Mara showed a customer the bag she’d half finished. “Let me take this payment next door. I’ll be right back.” Ben had left her a little sign that said he’d be back in ten minutes. By the time he came back with lunch, the woman who wanted the bag was heading for the exit.\n\nThe stallholders along the row passed the sign to a neighbour whenever they went for water or a bite to eat. Ben held up his lunch box. The queue had taken ages. Mara checked her phone. He’d been gone nearly half an hour.\n\nThat afternoon Ben held the sign out again. Joe left it in his hand. “Mara was stuck there for ages. If you have an errand, find someone who’s got half an hour.” A little later Joe wanted some water. Ben was the only one with a free moment. Joe looked at his empty bottle and waited until the stallholder at the other end had finished with a customer before asking her to cover.\n\nThe following week Ben held out the sign. Mara reached for it. “Don’t you have to pick up your kid soon?” said Ali from the earring stall. “Ask him what time he’ll be back.” Ben set his packed lunch on the table. He was only going for water. “Back by eleven forty?” Mara asked. Ben checked his phone and agreed.\n\nHe got back at eleven thirty-nine carrying his jug and two paper cups. He poured Mara a cup. Just before noon, Joe handed Ben the sign. He wanted to go for water. Ben took it and pointed to the side door. “The fountain’s nearer. Someone’s collecting soap at twelve. Can you make it back by then?” Joe looked up at the clock, picked up his empty bottle and headed for the side door.",
+    "storyBodyZh": "林曼把做到一半的包给客人看。“我替隔壁收完这笔钱就回来，您等我一下。”她过去时，韩舟留在台上的代看牌写着十分钟。等韩舟端着午饭回来，订包的客人已经往出口走了。\n\n这排摊位的人平时谁去打水、买饭，都会把小牌递给邻摊，请人顺手替自己照看一会儿。韩舟举起饭盒说排了半天。林曼看了一眼手机，他走了快半小时。\n\n下午韩舟再举起牌，赵齐没接。“林曼刚才替你守了那么久。你要去取东西，先找个能待半小时的人。”一会儿赵齐想买水，隔壁正好就韩舟闲着。赵齐看了眼手里的空瓶，等另一头的人卖完手上那单，才问人家能不能帮忙。\n\n下一周韩舟又递牌。这回林曼伸了手，卖耳环的阿雯在旁边说：“你等会儿要去接孩子吧？先问他几点回来。”韩舟把自带的饭盒放到台上，说只去打水。林曼说：“十一点四十前？”韩舟看了眼手机，说行。\n\n十一点三十九，他回来了，除了水壶，他还拿着两只纸杯。他给林曼倒了一杯。快到十二点，赵齐把牌递给韩舟，说想去买水。韩舟接过来，给他指了指侧门：“那儿的饮水机近。十二点有人来取肥皂，你赶得回来吗？”赵齐看一眼钟，拿着空瓶去了侧门。",
+    "explanation": "Norm enforcement is how people sustain shared expectations through their responses to one another. The stallholders plan their breaks around ten minutes. When Ben stays away longer, Mara loses a customer. Joe refuses to cover for Ben again, Ali asks Mara to check when he’ll return, and Ben begins making the times clear himself. Their reactions change what they can expect from each other the next time they need help.",
+    "explanationZh": "规范执行指的是一群人怎样用彼此的反应维持合适的做法。摊主们按十分钟安排自己的事，一次迟回来让林曼丢了生意。赵齐拒绝下一次代看，阿雯提醒先问回来的时间，韩舟也开始先和邻摊说清几点回来。这些反应会改变大家下次对彼此有什么期待。"
   },
   {
     "id": "0321-verification",
