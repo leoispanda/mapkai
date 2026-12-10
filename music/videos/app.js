@@ -16,7 +16,7 @@
       disclosure:'AI-created · Imagined scenes and portraits', count:'{count} music videos', pageTitle:'Music videos · MapKAI Music', pageDescription:'MapKAI music videos. Watch Hold The Frame, Read Before You Choose, Read the Small Print, Same Length, Warm a Little Longer, When the Money Arrives, Under the Blue, Leave a Little Room and Your Turn online.',
     },
   };
-  const order = ['hold-the-frame', 'read-before-you-choose', 'read-the-small-print', 'same-length', 'warm-a-little-longer', 'when-the-money-arrives', 'under-the-blue', 'leave-a-little-room', 'your-turn-asml', 'your-turn-artworks', 'your-turn-original'];
+  const order = ['same-stop', 'who-has-to-show', 'who-did-we-ask', 'show-me-what-changed-draft-1', 'hold-the-frame', 'read-before-you-choose', 'read-the-small-print', 'same-length', 'warm-a-little-longer', 'when-the-money-arrives', 'under-the-blue', 'leave-a-little-room', 'your-turn-asml', 'your-turn-artworks', 'your-turn-original'];
   const cards = new Map();
   const $ = id => document.getElementById(id);
   const label = (value, fallback = '') => value?.[language] || value?.en || value?.zh || fallback;
