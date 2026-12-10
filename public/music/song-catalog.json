@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 196,
+  "nextNumber": 199,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2487,6 +2487,45 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "195 Put My Name Down - MapKAI - Political sciences and civics - Collective action problem"
+    },
+    {
+      "id": "5ecb7028-f17e-4a2d-b53f-30fb23037055",
+      "number": 196,
+      "numberLabel": "196",
+      "songName": "Come In Through the Front",
+      "subjectName": "Care of the elderly and of disabled adults",
+      "canonicalSubjectName": "Care of the elderly and of disabled adults",
+      "conceptName": "Universal design",
+      "createdAt": "2026-12-10T07:07:16.981Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "196 Come In Through the Front - MapKAI - Care of the elderly and of disabled adults - Universal design"
+    },
+    {
+      "id": "3a520734-bb86-4b44-bcd3-32da6f7f695f",
+      "number": 197,
+      "numberLabel": "197",
+      "songName": "Stay With the Voice",
+      "subjectName": "Handicrafts",
+      "canonicalSubjectName": "Handicrafts",
+      "conceptName": "Tacit knowledge",
+      "createdAt": "2026-12-10T07:07:16.982Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "197 Stay With the Voice - MapKAI - Handicrafts - Tacit knowledge"
+    },
+    {
+      "id": "5bd90955-11a1-46a3-a260-1c049c051491",
+      "number": 198,
+      "numberLabel": "198",
+      "songName": "Keep That Light On",
+      "subjectName": "Electricity and energy",
+      "canonicalSubjectName": "Electricity and energy",
+      "conceptName": "Grid balancing",
+      "createdAt": "2026-12-10T07:07:16.983Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "198 Keep That Light On - MapKAI - Electricity and energy - Grid balancing"
     }
   ]
 }

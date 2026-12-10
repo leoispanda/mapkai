@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.392";
+const appVersion = "0.1.393";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15992,7 +15992,10 @@ const storyThemeSongIds = {
   "0922-attachment": "cf195e53-985b-4f23-a6d0-7c91d131ac40",
   "0222-source-criticism": "9c2e9f0d-0f37-42fc-a2c5-7538d3b6c94f",
   "0221-theological-hermeneutics": "9714c8f7-efc3-4d77-9e1b-b216eaf3515c",
-  "0312-collective-action-problem": "a06bf8c3-7933-4ec1-9d93-3e83e90196db"
+  "0312-collective-action-problem": "a06bf8c3-7933-4ec1-9d93-3e83e90196db",
+  "0921-universal-design": "5ecb7028-f17e-4a2d-b53f-30fb23037055",
+  "0214-tacit-knowledge": "3a520734-bb86-4b44-bcd3-32da6f7f695f",
+  "0713-grid-balancing": "5bd90955-11a1-46a3-a260-1c049c051491"
 };
 
 function renderStoryThemeSong(fable) {
@@ -19435,6 +19438,27 @@ const categoryGroupSongEditions = {
         "zh": "时尚、室内与工业设计",
         "en": "Fashion interior and industrial design"
       }
+    },
+    {
+      "id": "3a520734-bb86-4b44-bcd3-32da6f7f695f",
+      "title": "197 Stay With the Voice - MapKAI - Handicrafts - Tacit knowledge",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《推子旁的第三遍》创作。",
+        "en": "A story-theme song for The Third Pass at the Mixing Console."
+      },
+      "style": {
+        "zh": "独立流行 · 一句戏剧式高音 · 原始歌词",
+        "en": "Indie Pop with a brief theatrical high note · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "手工艺",
+        "en": "Handicrafts"
+      }
     }
   ],
   "041": [
@@ -20076,6 +20100,27 @@ const categoryGroupSongEditions = {
       "style": {
         "zh": "故事主题曲 · 原始歌词",
         "en": "Story theme · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "电力与能源",
+        "en": "Electricity and energy"
+      }
+    },
+    {
+      "id": "5bd90955-11a1-46a3-a260-1c049c051491",
+      "title": "198 Keep That Light On - MapKAI - Electricity and energy - Grid balancing",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《电量够用，怎么又买起了电》创作。",
+        "en": "A story-theme song for Enough Energy, but Rising Grid Imports."
+      },
+      "style": {
+        "zh": "民谣摇滚 · 一句戏剧式高音 · 原始歌词",
+        "en": "Folk Rock with a brief theatrical high note · Original lyrics"
       },
       "subjectLabel": {
         "zh": "电力与能源",
@@ -20821,6 +20866,27 @@ const categoryGroupSongEditions = {
         "zh": "儿童照护与青少年服务",
         "en": "Child care and youth services"
       }
+    },
+    {
+      "id": "5ecb7028-f17e-4a2d-b53f-30fb23037055",
+      "title": "196 Come In Through the Front - MapKAI - Care of the elderly and of disabled adults - Universal design",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《只有“需要帮助的人”才走的门》创作。",
+        "en": "A story-theme song for The Door Reserved for People Who Needed Help."
+      },
+      "style": {
+        "zh": "原声流行 · 一句戏剧式高音 · 原始歌词",
+        "en": "Acoustic Pop with a brief theatrical high note · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "老年人与残障成人照护",
+        "en": "Care of the elderly and of disabled adults"
+      }
     }
   ],
   "083": [
@@ -21296,7 +21362,10 @@ const categorySongTopicLabelsZh = {
   "Attachment": "依恋",
   "Source criticism": "史料批判",
   "Theological hermeneutics": "神学诠释",
-  "Collective action problem": "集体行动困境"
+  "Collective action problem": "集体行动困境",
+  "Universal design": "通用设计",
+  "Tacit knowledge": "默会知识",
+  "Grid balancing": "电网平衡"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21599,6 +21668,15 @@ const categorySongEditionFieldCodes = {
   ],
   "a06bf8c3-7933-4ec1-9d93-3e83e90196db": [
     "0312"
+  ],
+  "5ecb7028-f17e-4a2d-b53f-30fb23037055": [
+    "0921"
+  ],
+  "3a520734-bb86-4b44-bcd3-32da6f7f695f": [
+    "0214"
+  ],
+  "5bd90955-11a1-46a3-a260-1c049c051491": [
+    "0713"
   ]
 };
 
