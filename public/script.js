@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.426";
+const appVersion = "0.1.427";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15558,7 +15558,7 @@ function goToRoute(route, replace = false) {
     }
   }
   const visibleTarget = target;
-  document.querySelectorAll?.('.mapkai-video-preview video').forEach(player => player.pause());
+  document.querySelectorAll?.('.mapkai-video-preview video, .story-music-video video').forEach(player => player.pause());
   if (visibleTarget !== "/toolbox/pdc/session" && typeof cancelPdcGenerationRequest === "function") cancelPdcGenerationRequest();
   document.body.classList.toggle("pdc-public-route", visibleTarget === "/toolbox/pdc" || visibleTarget === "/toolbox/pdc/session");
   const toolboxNav = document.querySelector('.nav-toolbox');
@@ -16057,10 +16057,37 @@ function renderStoryMusic(fable) {
   return sections.join("");
 }
 
+const storyMusicVideos = {
+  "0321-source-triangulation": { id: "same-stop", title: "Same Stop" },
+  "0421-burden-of-proof": { id: "who-has-to-show", title: "Who Has to Show" },
+  "0542-sampling-bias": { id: "who-did-we-ask", title: "Who Did We Ask" },
+  "0111-formative-assessment": { id: "show-me-what-changed-draft-1", title: "Show Me What Changed (Draft 1)" },
+};
+
+function renderStoryMusicVideo(fable) {
+  const film = storyMusicVideos[fable.id];
+  if (!film) return "";
+  const zh = currentLanguage === "zh";
+  const label = zh ? "音乐影像" : "Music video";
+  const filmId = encodeURIComponent(film.id);
+  const title = escapeHtml(film.title);
+  return `<section class="field-music story-music-video" aria-labelledby="storyMusicVideoTitle">
+    <h2 id="storyMusicVideoTitle">${label} · ${title}</h2>
+    <div class="mapkai-video-preview-player">
+      <video controls controlslist="nodownload" playsinline preload="none" aria-label="${title}"
+        poster="/music/videos/posters/${filmId}.jpg" src="/api/music/video?id=${filmId}"></video>
+    </div>
+    <div class="knowledge-cross-links">
+      <a class="knowledge-cross-link" href="/share/film/${filmId}?lang=${currentLanguage}">${zh ? "打开独立播放页" : "Open video page"} ↗</a>
+    </div>
+  </section>`;
+}
+
 function renderConceptFableDetail(fableId) {
   resetCategorySongModules();
   const target = document.getElementById("conceptFableReader");
   if (!target) return;
+  target.querySelector(".story-music-video video")?.pause();
   const fable = getConceptFableById(fableId);
   if (!fable) {
     target.innerHTML = `
@@ -16117,6 +16144,7 @@ function renderConceptFableDetail(fableId) {
     </aside>
     ${renderConceptFableModule(fable)}
     ${renderStoryMusic(fable)}
+    ${renderStoryMusicVideo(fable)}
     ${renderSiblingConceptFables(fable)}
     ${renderStoryRatingPanel(ratingArticle)}
     ${renderStoryNavigation(ratingArticle)}`;
@@ -25358,7 +25386,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.426").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.427").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

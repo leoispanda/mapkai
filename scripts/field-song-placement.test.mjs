@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { findVideoQuality } from '../functions/api/music/_videos.js';
 
 const source = await readFile(new URL('../script.js', import.meta.url), 'utf8');
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
@@ -142,10 +143,11 @@ test('a real field with a slug id plays on both its short code route and full sl
 
 function storyReader(language) {
   const { context } = harness(language);
-  const reader = { innerHTML: '' };
+  const reader = { innerHTML: '', querySelector: () => null };
   const blank = () => '';
   Object.assign(context, {
     storyThemeSongIds: literal('storyThemeSongIds'), storyRelatedSongs: literal('storyRelatedSongs', true),
+    storyMusicVideos: literal('storyMusicVideos'),
     document: { getElementById: id => id === 'conceptFableReader' ? reader : null, querySelector: () => null },
     getConceptFableById: id => stories.find(story => story.id === id),
     getFieldByCode: code => fields.find(field => field.code === code),
@@ -154,7 +156,7 @@ function storyReader(language) {
     renderStoryDetailHeader: blank, renderKnowledgeCrossLinks: blank, renderConceptFableModule: blank,
     renderSiblingConceptFables: blank, renderStoryRatingPanel: blank, renderStoryNavigation: blank,
   });
-  vm.runInContext(['getConceptFableValue', 'getConceptFableList', 'renderStoryMusic',
+  vm.runInContext(['getConceptFableValue', 'getConceptFableList', 'renderStoryMusic', 'renderStoryMusicVideo',
     'renderConceptFableDetail'].map(handler).join('\n'), context);
   return { context, render(id) { context.renderConceptFableDetail(id); return reader.innerHTML; } };
 }
@@ -257,4 +259,31 @@ test('a related track from a different subject plays, pauses and resumes on its 
   await ctx.playCategorySongModule(button);
   assert.deepEqual(calls, [['play', id], ['pause', id], ['resume', id]]);
   assert.equal(ctx.window.location.pathname, route);
+});
+
+test('the four published music videos play on their exact story pages in both languages', () => {
+  const expected = new Map([
+    ['0321-source-triangulation', 'same-stop'],
+    ['0421-burden-of-proof', 'who-has-to-show'],
+    ['0542-sampling-bias', 'who-did-we-ask'],
+    ['0111-formative-assessment', 'show-me-what-changed-draft-1'],
+  ]);
+  for (const language of ['zh', 'en']) {
+    const h = storyReader(language);
+    for (const story of stories) {
+      const markup = h.render(story.id);
+      const videos = [...markup.matchAll(/<video\b[^>]*>/g)];
+      const filmId = expected.get(story.id);
+      assert.equal(videos.length, filmId ? 1 : 0, story.id);
+      if (!filmId) continue;
+      const { video, rendition } = findVideoQuality(filmId);
+      assert.equal(rendition.id, 'hd');
+      assert.ok(videos[0][0].includes(`src="/api/music/video?id=${filmId}"`));
+      assert.ok(videos[0][0].includes(`poster="${video.poster}"`));
+      assert.match(videos[0][0], /controls controlslist="nodownload" playsinline preload="none"/);
+      assert.doesNotMatch(videos[0][0], /autoplay/);
+      assert.ok(markup.includes(`href="/share/film/${filmId}?lang=${language}"`));
+      assert.ok(markup.includes(`${language === 'zh' ? '音乐影像' : 'Music video'} · ${video.title[language]}`));
+    }
+  }
 });
