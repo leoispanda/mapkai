@@ -283,7 +283,15 @@ test('the four published music videos play on their exact story pages in both la
       assert.match(videos[0][0], /controls controlslist="nodownload" playsinline preload="none"/);
       assert.doesNotMatch(videos[0][0], /autoplay/);
       assert.ok(markup.includes(`href="/share/film/${filmId}?lang=${language}"`));
-      assert.ok(markup.includes(`${language === 'zh' ? '音乐影像' : 'Music video'} · ${video.title[language]}`));
+      const sameStop = filmId === 'same-stop';
+      const label = language === 'zh'
+        ? (sameStop ? '同概念延伸' : '音乐影像')
+        : (sameStop ? 'The concept in another setting' : 'Music video');
+      assert.ok(markup.includes(`${label} · ${video.title[language]}`));
+      if (sameStop) {
+        const context = markup.match(/<h2 id="storyMusicVideoTitle">[^<]+<\/h2>\s*<p>([^<]+)<\/p>/)?.[1];
+        assert.match(context ?? '', language === 'zh' ? /主管道.*站台等车.*从家出发/ : /heating main.*wait at the stop.*leaving home/);
+      }
     }
   }
 });

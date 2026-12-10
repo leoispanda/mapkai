@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.427";
+const appVersion = "0.1.428";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16058,7 +16058,14 @@ function renderStoryMusic(fable) {
 }
 
 const storyMusicVideos = {
-  "0321-source-triangulation": { id: "same-stop", title: "Same Stop" },
+  "0321-source-triangulation": {
+    id: "same-stop",
+    title: "Same Stop",
+    context: {
+      zh: "故事里的记者分开核实主管道恢复和住户家里是否变暖。MV 把同样的方法用在公交出行中，分开看站台等车和从家出发的时间。",
+      en: "The reporter checks separately whether the heating main is working and whether residents’ homes have warmed up. The video applies the same method to a bus trip, distinguishing the wait at the stop from the time since leaving home.",
+    },
+  },
   "0421-burden-of-proof": { id: "who-has-to-show", title: "Who Has to Show" },
   "0542-sampling-bias": { id: "who-did-we-ask", title: "Who Did We Ask" },
   "0111-formative-assessment": { id: "show-me-what-changed-draft-1", title: "Show Me What Changed (Draft 1)" },
@@ -16068,11 +16075,15 @@ function renderStoryMusicVideo(fable) {
   const film = storyMusicVideos[fable.id];
   if (!film) return "";
   const zh = currentLanguage === "zh";
-  const label = zh ? "音乐影像" : "Music video";
+  const context = film.context?.[currentLanguage];
+  const label = context
+    ? (zh ? "同概念延伸" : "The concept in another setting")
+    : (zh ? "音乐影像" : "Music video");
   const filmId = encodeURIComponent(film.id);
   const title = escapeHtml(film.title);
   return `<section class="field-music story-music-video" aria-labelledby="storyMusicVideoTitle">
     <h2 id="storyMusicVideoTitle">${label} · ${title}</h2>
+    ${context ? `<p>${escapeHtml(context)}</p>` : ""}
     <div class="mapkai-video-preview-player">
       <video controls controlslist="nodownload" playsinline preload="none" aria-label="${title}"
         poster="/music/videos/posters/${filmId}.jpg" src="/api/music/video?id=${filmId}"></video>
@@ -25386,7 +25397,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.427").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.428").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
