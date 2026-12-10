@@ -18687,62 +18687,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0714",
     "fieldTitle": "Electronics and automation",
     "fieldTitleZh": "电子与自动化",
-    "title": "Wait for the Yellow-Dot Box",
-    "titleZh": "等那只黄点纸箱",
-    "summary": "On a gift-box packaging line, the labeling head and inspection camera are separated by several box positions. After Qiao Wei makes the first adjustment to the right, the next camera image still shows a box labeled before that adjustment, so she adjusts right once more. When the boxes corresponding to the two adjustments later reach the camera, the label moves from near the center to too far right. She then marks the first box after an adjustment with a yellow dot and waits until that box reaches the camera before deciding what to do next.",
-    "summaryZh": "礼盒包装线上，贴标头与检查相机相隔几个箱位。乔薇第一次右调后，下一张画面仍来自调整前已经贴好的纸箱，她又右调一次；等两次调整对应的纸箱陆续到达相机，标签从接近中央变成偏右。她随后给调整后的第一只纸箱贴黄点，等它到达相机再决定下一步。",
+    "title": "The Fifth Willow",
+    "titleZh": "船朝着第五棵柳树",
+    "summary": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock.",
+    "summaryZh": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。",
     "storyParagraphs": [
-      "Before the afternoon truck is loaded, Qiao Wei notices that the shipping labels on the gift boxes are clearly too far left, already close to the fold in the box face. The scanner can still read them now, but if they move any farther, the label edge may lift near the fold. She needs to bring the position back into an acceptable range before this batch goes onto the truck, while the conveyor keeps feeding boxes.",
-      "Qiao Wei moves the labeling head slightly to the right. The next camera image still shows the label too far left, so she moves it slightly to the right again. She glances at the loading clock, her hand still on the knob; the same fold is beside the label on the screen. But several box positions separate the labeling head from the inspection camera, and the boxes currently appearing on the screen were labeled earlier, before her first adjustment.",
-      "The first boxes actually affected by the first adjustment finally reach the camera, and their labels are already close to the center. Immediately afterward, boxes affected by the second adjustment arrive, and the labels continue moving right, past the position she wanted. Qiao Wei now matches the two actions with the two groups of boxes: when she made the second correction, she had not yet seen the result of the first.",
-      "She pulls the clearly misplaced boxes aside for relabeling without stopping the line. To bring the rightward error back toward the center, she makes one adjustment to the left, then sticks a removable yellow dot beside the label on the first box affected. The next boxes keep moving; she cannot yet know whether this change is enough. Only when the yellow dot enters the camera view does she use that box’s label to decide her next step.",
-      "By the time the yellow dot appears on the screen, a few more boxes are waiting beside her for new labels. The loader asks how much longer she needs. Qiao Wei asks him to take the row already checked while she relabels the boxes that are clearly off-center. The last rows are now within the acceptable range. She pushes the relabeled boxes back into the queue and peels off the final yellow dot."
+      "“Wait till we touch the bumper before you stand,” Lucy told Grandpa. He pointed ahead. “Where are you planning to dock?” Their pedal boat was aimed straight at a patch of reeds. The dock was off to the right, beside the fifth willow along the bank. Lucy had been steering toward that tree before she looked down at her phone.",
+      "She steered a little to the right. Just as the boat began to turn, Grandpa asked if he should take her phone. She handed it over with one hand and held the steering lever where it was with the other. When she looked up, the tree was off to the left. She'd missed the moment when she'd steered far enough.",
+      "Grandpa left the steering to her. He put the phone in his jacket pocket. “Look at the tree after each turn.”",
+      "Lucy slowed down. The tree was on her left now. She steered a little to the left and watched the bow swing. Just before the tree came straight ahead, she eased the lever back to slow the turn. A gust pushed the bow aside. She watched where it went and made another small correction. The rubber strip on the dock came into line with the side of the boat. The boat stopped with a soft bump.",
+      "Grandpa waited until the boat settled against the dock before he stood. “Can I get out now?” Lucy lifted one wet shoe and laughed. She let him go first."
     ],
     "storyParagraphsZh": [
-      "下午装车前，乔薇发现礼盒上的物流标签明显偏左，已经靠近箱面的折线。扫码枪现在还能读，但再偏一点，标签边缘就可能翘起来。她得在这批箱子上车前把位置拉回去，而输送带还在继续送盒子。",
-      "乔薇把贴标头往右调了一点。下一张相机画面里，标签还是偏左，她于是又往右调了一点。她看了一眼出货钟，手还没离开旋钮：屏幕上仍是左边那道折线。可贴标头和检查相机之间隔着几个箱位，此刻相机看到的纸箱，都是更早以前已经贴完标签的。",
-      "第一批真正受第一次调整影响的箱子终于走到相机前，标签已经接近中央。紧接着，受第二次调整影响的箱子到了，标签又继续往右，越过了她想要的位置。乔薇这才把两次动作和两批箱子对应起来：第二次修正发生时，她其实还没有看到第一次修正的结果。",
-      "她把几只偏得明显的箱子拉到旁边准备重贴，没有停掉整条线。要把偏右的位置拉回来，她这次只向左调一次，然后在调整后贴出的第一只纸箱的标签旁贴一枚可撕的小黄点。接下来几只箱子仍会继续往前，她还不能立刻知道这一调够不够。等黄点真正进入相机画面，她才根据那只箱子的标签决定下一步。",
-      "等黄点出现在屏幕上，旁边已经多了几只待重贴的箱子。装车的人来问还有多久，乔薇请他先推走已经检查好的那一排，自己把偏得明显的标签重新贴正。最后几排箱子都回到可接受的位置。她把重贴好的箱子推回队伍，顺手撕掉最后一枚小黄点。"
+      "“等碰到垫子再站。”陈妍刚嘱咐完爷爷，爷爷就指了指前面。“你打算靠哪儿？”脚踏船正对着一丛芦苇。还船的浮台在它右边，挨着岸上的第五棵柳树。刚才陈妍低头看手机前，船头还对着那棵树。",
+      "她往右带了点舵。船刚开始转，爷爷就问要不要替她拿手机。她腾出一只手递过去，另一只手还把舵扳在原处。等她抬头，树已经跑到船头左边。刚才往右调够了的时候，她没看见。",
+      "爷爷没接舵。他把手机放进口袋。“你每扳一下，都看一眼树。”",
+      "陈妍踩慢了些。这回树在左边，她小幅向左调，盯着船头慢慢转。树快回到正前方时，她松回一点舵，让船头别再接着转。一阵风把船头往旁边推，她看清偏到哪边，又补了一下。浮台边的橡胶垫渐渐和船边平行，船轻碰了一下就停住了。",
+      "爷爷等船贴稳才站起来。“现在我能下了？”陈妍抬起一只湿鞋，笑着让他先走。"
     ],
     "conceptName": "Feedback control",
     "conceptNameZh": "反馈控制",
     "explanationParagraphs": [
-      "Feedback control adjusts an input according to the measured difference between the result and the target, but the controlled process and measurement path can include response or transport delay. The feedback visible now may therefore correspond to an earlier action.",
-      "For example, if the camera is three box positions downstream from the labeling head, the first box affected by an adjustment has not yet reached the camera while the next images may still show the old setting. Repeating the same-direction adjustment too early can therefore accumulate into overshoot."
+      "Feedback control repeatedly compares what is happening with the target and adjusts the action accordingly. Lucy uses the tree as a reference and eases off as the bow turns toward it. A delay in observing the response can make a correction go too far. Turning speed, observation delays and outside forces all matter."
     ],
     "explanationParagraphsZh": [
-      "反馈控制根据测得结果与目标的偏差调整输入，但被控对象和测量常有响应或传输延迟；因此当前看到的反馈可能对应较早的动作。",
-      "例如相机位于贴标头下游3个箱位时，一次调整后的第一只箱子尚未到相机前，接下来的画面仍可能来自旧设置；过早再次同向调整就可能叠加过头。"
+      "反馈控制会反复看实际结果，再按它与目标的差别修正动作。陈妍用柳树估计船头偏向哪边，并根据船头转动的趋势适时放松舵。错过观察就可能用力过头。反应速度、观察延迟和外力都影响调整。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "本篇讲反馈控制中的一个简单动态问题：测量结果可能滞后于刚刚做出的调节。如果在前一次作用尚未反映到测量位置前，就依据旧反馈继续同方向修正，多个动作会叠加并造成过调。本篇只说明这种延迟入口，不讨论完整控制器设计。",
+    "overallZh": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。",
     "moduleZh": {
-      "intro": "沿着纸箱从贴标头走到相机的路程，区分现在的画面与刚才的调整。",
-      "diagramTitle": "现在的画面，对应哪一次调整？",
+      "intro": "看船头偏在哪边",
+      "diagramTitle": "靠向柳树的过程",
       "diagramSteps": [
-        "乔薇看到标签偏左，第一次把贴标头向右调整",
-        "下一张相机画面仍来自调整前的箱子，她又做第二次右调",
-        "第一次调整对应的箱子到达相机后，标签已接近中央",
-        "第二次调整对应的箱子随后到达，标签继续向右并出现过调",
-        "以后用黄点标记调整后的首只箱子，等对应结果到相机后再决定下一步"
+        "认出浮台旁的第五棵柳树",
+        "船头向左偏",
+        "右舵保持太久",
+        "边看边向左修正",
+        "对齐后靠上浮台"
       ],
       "diagramStepNotes": [
-        "纸箱贴好后还需经过几个箱位，当前画面可能属于较早的设置。",
-        "屏幕仍偏左时，第一次调节的效果尚未到达测量点。",
-        "先到的箱子接近中心，后到的箱子偏右，使两次调整的效果可以区分。",
-        "黄点放在标签旁，随箱子进入同一个相机画面。",
-        "线仍在运行，等待期间可能继续出现待重贴的箱子；调好需要看见对应结果，而非保证每次等待都增加废品。"
+        "以树和浮台的位置定目标。",
+        "抬头时发现实际方向偏了。",
+        "看手机期间船仍在转。",
+        "让这一小次调整先显出效果。",
+        "风再来时仍按新偏差调整。"
       ],
       "mapping": [
-        "偏左的物流标签 → 需要被纠正的可见输出。",
-        "下游相机 → 带有运输延迟的测量位置。",
-        "两次右调 → 在旧反馈下叠加的控制动作。",
-        "标签旁的小黄点 → 把一次调整与其后续测量结果对应起来的物件。"
+        "第五棵柳树 → 目标方向的参考.",
+        "船头和树的位置关系 → 观测得到的偏差.",
+        "带舵与回舵 → 按偏差和转动趋势修正."
       ],
-      "boundary": "测量和动作之间有延迟时，尚未显现的前一次纠正可能被下一次叠加。本篇只展示这种过调，不把“小调＋等待”当成普遍最佳方案。合适幅度和等待取决于对象、输送速度、箱距及测量位置；判断未得到新画面前，产线可能仍做出需要重贴的箱子。",
-      "reflection": "如果相机被移到贴标头旁边，调整后的箱子几乎立刻就能被看到，乔薇为什么不必继续照搬原来的等待长度？"
+      "boundary": "柳树只是此处的方向参照。船已经靠得很近时，还要看浮台边缘和距离，实际船只的转向响应也各不相同。",
+      "reflection": "如果柳树被挡住，你能从什么新位置继续看出船头偏了多少？"
     },
     "referencesZh": [
       {
@@ -18752,32 +18749,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持反馈系统中的动态响应、延迟、闭环修正以及过强或过早纠正可能造成振荡和过调等基本机制。"
       }
     ],
-    "overall": "This article introduces one dynamic issue in feedback control: the measured result can lag behind a recent adjustment. If another correction in the same direction is made before the effect of the previous action has reached the measurement point, the actions can accumulate and cause overshoot. The article focuses only on this delay mechanism and does not teach complete controller design.",
+    "overall": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock.",
     "module": {
-      "intro": "Follow a box from the labeling head to the camera, distinguishing the image being seen now from the most recent adjustment.",
-      "diagramTitle": "Which Adjustment Does This Image Show?",
+      "intro": "Watch where the bow is pointing",
+      "diagramTitle": "Bringing the boat alongside",
       "diagramSteps": [
-        "Qiao Wei sees the label too far left and makes the first rightward adjustment to the labeling head",
-        "The next camera image still comes from a box labeled before the adjustment, so she makes a second rightward adjustment",
-        "When the boxes corresponding to the first adjustment reach the camera, their labels are already near the center",
-        "Boxes corresponding to the second adjustment arrive next and continue moving right, creating overshoot",
-        "For later adjustments, mark the first affected box with a yellow dot and wait for its camera result before deciding the next action"
+        "Find the willow by the dock",
+        "See the bow drift left",
+        "Hold the correction too long",
+        "Watch and correct to the left",
+        "Come alongside the dock"
       ],
       "diagramStepNotes": [
-        "A labeled box must travel several positions before inspection, so the current image may reflect an earlier setting.",
-        "While the screen still shows a leftward error, the first adjustment has not yet reached the measurement point.",
-        "Earlier boxes are near the center and later ones are too far right, making the two effects distinguishable.",
-        "The dot sits beside the label and travels into the same camera view.",
-        "The line keeps running, so boxes needing relabeling may still appear while she waits. A correction needs its corresponding observation; waiting does not necessarily create rejects."
+        "The tree and dock give Lucy a heading to aim for.",
+        "The actual direction is now off target.",
+        "The boat keeps turning while Lucy looks away.",
+        "Lucy watches for the effect of this smaller adjustment.",
+        "She checks again after another gust."
       ],
       "mapping": [
-        "Shipping label too far left → the visible output that needs correction.",
-        "Downstream camera → the measurement point with transport delay.",
-        "Two rightward adjustments → control actions accumulated while viewing old feedback.",
-        "Yellow dot beside the label → a physical marker linking one adjustment to its later measured result."
+        "The fifth willow → Reference for the desired direction.",
+        "The bow relative to the tree → Observed deviation.",
+        "Steering and easing off → Correction based on deviation and movement."
       ],
-      "boundary": "With delay between action and measurement, a correction whose effect is still unseen may be compounded by the next action. This example shows that overshoot, without claiming “small adjustment plus waiting” is universally best. The appropriate size and interval depend on the process, conveyor speed, spacing, and measurement point. Until a new image confirms the change, the running line may still make boxes that need relabeling.",
-      "reflection": "If the camera were moved next to the labeling head so that an adjusted box could be seen almost immediately, why would Qiao Wei no longer need to copy the original waiting interval?"
+      "boundary": "The tree is a useful heading reference for this approach. Close to the dock, its edge and distance matter too. Different boats respond differently to steering.",
+      "reflection": "If you lost sight of the tree, what else could help you judge where the boat was pointing?"
     },
     "references": [
       {
@@ -18802,10 +18798,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor using13perspectives; four separate actual ordinary ChatGPT Extra High stages per article."
     },
     "collection": "field-core-fables",
-    "storyBody": "Before the afternoon truck is loaded, Qiao Wei notices that the shipping labels on the gift boxes are clearly too far left, already close to the fold in the box face. The scanner can still read them now, but if they move any farther, the label edge may lift near the fold. She needs to bring the position back into an acceptable range before this batch goes onto the truck, while the conveyor keeps feeding boxes.\n\nQiao Wei moves the labeling head slightly to the right. The next camera image still shows the label too far left, so she moves it slightly to the right again. She glances at the loading clock, her hand still on the knob; the same fold is beside the label on the screen. But several box positions separate the labeling head from the inspection camera, and the boxes currently appearing on the screen were labeled earlier, before her first adjustment.\n\nThe first boxes actually affected by the first adjustment finally reach the camera, and their labels are already close to the center. Immediately afterward, boxes affected by the second adjustment arrive, and the labels continue moving right, past the position she wanted. Qiao Wei now matches the two actions with the two groups of boxes: when she made the second correction, she had not yet seen the result of the first.\n\nShe pulls the clearly misplaced boxes aside for relabeling without stopping the line. To bring the rightward error back toward the center, she makes one adjustment to the left, then sticks a removable yellow dot beside the label on the first box affected. The next boxes keep moving; she cannot yet know whether this change is enough. Only when the yellow dot enters the camera view does she use that box’s label to decide her next step.\n\nBy the time the yellow dot appears on the screen, a few more boxes are waiting beside her for new labels. The loader asks how much longer she needs. Qiao Wei asks him to take the row already checked while she relabels the boxes that are clearly off-center. The last rows are now within the acceptable range. She pushes the relabeled boxes back into the queue and peels off the final yellow dot.",
-    "storyBodyZh": "下午装车前，乔薇发现礼盒上的物流标签明显偏左，已经靠近箱面的折线。扫码枪现在还能读，但再偏一点，标签边缘就可能翘起来。她得在这批箱子上车前把位置拉回去，而输送带还在继续送盒子。\n\n乔薇把贴标头往右调了一点。下一张相机画面里，标签还是偏左，她于是又往右调了一点。她看了一眼出货钟，手还没离开旋钮：屏幕上仍是左边那道折线。可贴标头和检查相机之间隔着几个箱位，此刻相机看到的纸箱，都是更早以前已经贴完标签的。\n\n第一批真正受第一次调整影响的箱子终于走到相机前，标签已经接近中央。紧接着，受第二次调整影响的箱子到了，标签又继续往右，越过了她想要的位置。乔薇这才把两次动作和两批箱子对应起来：第二次修正发生时，她其实还没有看到第一次修正的结果。\n\n她把几只偏得明显的箱子拉到旁边准备重贴，没有停掉整条线。要把偏右的位置拉回来，她这次只向左调一次，然后在调整后贴出的第一只纸箱的标签旁贴一枚可撕的小黄点。接下来几只箱子仍会继续往前，她还不能立刻知道这一调够不够。等黄点真正进入相机画面，她才根据那只箱子的标签决定下一步。\n\n等黄点出现在屏幕上，旁边已经多了几只待重贴的箱子。装车的人来问还有多久，乔薇请他先推走已经检查好的那一排，自己把偏得明显的标签重新贴正。最后几排箱子都回到可接受的位置。她把重贴好的箱子推回队伍，顺手撕掉最后一枚小黄点。",
-    "explanation": "Feedback control adjusts an input according to the measured difference between the result and the target, but the controlled process and measurement path can include response or transport delay. The feedback visible now may therefore correspond to an earlier action.\n\nFor example, if the camera is three box positions downstream from the labeling head, the first box affected by an adjustment has not yet reached the camera while the next images may still show the old setting. Repeating the same-direction adjustment too early can therefore accumulate into overshoot.",
-    "explanationZh": "反馈控制根据测得结果与目标的偏差调整输入，但被控对象和测量常有响应或传输延迟；因此当前看到的反馈可能对应较早的动作。\n\n例如相机位于贴标头下游3个箱位时，一次调整后的第一只箱子尚未到相机前，接下来的画面仍可能来自旧设置；过早再次同向调整就可能叠加过头。"
+    "storyBody": "“Wait till we touch the bumper before you stand,” Lucy told Grandpa. He pointed ahead. “Where are you planning to dock?” Their pedal boat was aimed straight at a patch of reeds. The dock was off to the right, beside the fifth willow along the bank. Lucy had been steering toward that tree before she looked down at her phone.\n\nShe steered a little to the right. Just as the boat began to turn, Grandpa asked if he should take her phone. She handed it over with one hand and held the steering lever where it was with the other. When she looked up, the tree was off to the left. She'd missed the moment when she'd steered far enough.\n\nGrandpa left the steering to her. He put the phone in his jacket pocket. “Look at the tree after each turn.”\n\nLucy slowed down. The tree was on her left now. She steered a little to the left and watched the bow swing. Just before the tree came straight ahead, she eased the lever back to slow the turn. A gust pushed the bow aside. She watched where it went and made another small correction. The rubber strip on the dock came into line with the side of the boat. The boat stopped with a soft bump.\n\nGrandpa waited until the boat settled against the dock before he stood. “Can I get out now?” Lucy lifted one wet shoe and laughed. She let him go first.",
+    "storyBodyZh": "“等碰到垫子再站。”陈妍刚嘱咐完爷爷，爷爷就指了指前面。“你打算靠哪儿？”脚踏船正对着一丛芦苇。还船的浮台在它右边，挨着岸上的第五棵柳树。刚才陈妍低头看手机前，船头还对着那棵树。\n\n她往右带了点舵。船刚开始转，爷爷就问要不要替她拿手机。她腾出一只手递过去，另一只手还把舵扳在原处。等她抬头，树已经跑到船头左边。刚才往右调够了的时候，她没看见。\n\n爷爷没接舵。他把手机放进口袋。“你每扳一下，都看一眼树。”\n\n陈妍踩慢了些。这回树在左边，她小幅向左调，盯着船头慢慢转。树快回到正前方时，她松回一点舵，让船头别再接着转。一阵风把船头往旁边推，她看清偏到哪边，又补了一下。浮台边的橡胶垫渐渐和船边平行，船轻碰了一下就停住了。\n\n爷爷等船贴稳才站起来。“现在我能下了？”陈妍抬起一只湿鞋，笑着让他先走。",
+    "explanation": "Feedback control repeatedly compares what is happening with the target and adjusts the action accordingly. Lucy uses the tree as a reference and eases off as the bow turns toward it. A delay in observing the response can make a correction go too far. Turning speed, observation delays and outside forces all matter.",
+    "explanationZh": "反馈控制会反复看实际结果，再按它与目标的差别修正动作。陈妍用柳树估计船头偏向哪边，并根据船头转动的趋势适时放松舵。错过观察就可能用力过头。反应速度、观察延迟和外力都影响调整。"
   },
   {
     "id": "0714-signal-to-noise-ratio",
@@ -18814,62 +18810,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0714",
     "fieldTitle": "Electronics and automation",
     "fieldTitleZh": "电子与自动化",
-    "title": "Louder Headphones, the Same Lost Words",
-    "titleZh": "耳机更响，句尾还是听不清",
-    "summary": "A pottery studio needs to finish recording an interview before closing, while the ventilation equipment cannot be turned off. A Lan first increases the recording input gain on the same microphone; the voice and fan noise both become louder, without becoming noticeably easier to distinguish. She then moves the microphone closer to the craftsperson so that the target voice is relatively stronger before entering the recorder, and sets an appropriate input gain before completing the recording.",
-    "summaryZh": "陶艺馆要在闭馆前录好一段访谈，抽风设备不能停。阿岚先提高同一支麦克风的录音输入增益，人声和风扇声一起变大，却没有明显更容易辨认。她把麦克风移近师傅，让目标人声在进入录音设备之前相对更强，再重新设好输入增益完成录音。",
+    "title": "It Sang Three Notes",
+    "titleZh": "它唱了三个音",
+    "summary": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird.",
+    "summaryZh": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。",
     "storyParagraphs": [
-      "Only half an hour remains before the community pottery studio closes. A Lan needs to finish a three-minute interview with the craftsperson for the course page the next day. The ventilation equipment beside the kiln room is still running and cannot simply be shut down for the recording. She puts on the headphones. The craftsperson's voice is audible, but the steady fan noise lies underneath every sentence, especially covering the ends of phrases.",
-      "A Lan first raises the input gain—the setting that amplifies sound entering the recorder. The craftsperson immediately sounds louder in the headphones, but the fan noise also grows louder, and even small taps of tools against the table become more noticeable. She asks the craftsperson to repeat the opening sentence. The overall level is higher, but the words are not noticeably easier to distinguish. She returns the input gain to an appropriate range and tries a different approach.",
-      "She moves the same microphone from the middle of the table closer to the craftsperson’s mouth, leaving the ventilation in place. She asks for the same sentence at the same speaking volume. This time she can hear the ending that was blurred before. As she listens, A Lan adjusts the recording level, leaving room for louder speech without exceeding the recorder’s range. Before filming, she records ten seconds for the craftsperson to hear.",
-      "The craftsperson nods after listening. A Lan checks the picture: the microphone now takes up a large patch beside the cup. “At least we’ve got a clear shot of that.” Reaching for the cup moves the speaker away from the microphone again. They shift the stool half a step so the cup is within reach and the speaking position stays steady. Some equipment remains in the frame; A Lan leaves it there instead of returning it to the middle of the table.",
-      "After the final take, the craftsperson puts the cup back on the table. A Lan stops recording, adjusts only the headphone playback volume to a comfortable level, and listens to the opening again. The sentence “This cup took longer than I expected” is already stored in the recording. Fan noise is still present underneath it, but the words are much easier to distinguish than they were at the start."
+      "“I only heard two.” Her sister dragged the recording back to the start. Ellie had leaned against the upstairs windowsill and heard the bird call three times. On the recording, there was a truck where the third call should have been. She needed fifteen seconds of birdsong for science class, and she had to leave at eight forty.",
+      "She turned up the same recording. The truck got louder, too, and still swallowed the last note. She tried cutting out the loudest stretch of traffic. On playback she realised the first note had been in that stretch too. Her sister zipped up her schoolbag. “It was singing in the courtyard when we went downstairs yesterday.”",
+      "Ellie went downstairs. From beside the courtyard bench she saw the bird on the low brick wall. She could still hear cars from under the tree. She stopped at the bend in the path. The bird was much closer now, and the road was still on the other side of the brick wall. She raised her phone. The bird called three times as a car went by. She could still hear the third call.",
+      "She played the new recording back. She set the playback to the same level as before. She could still hear traffic. The third note rose briefly above the sound of the car, later than she'd expected it. Her sister played those fifteen seconds again and nodded just as the last note came through."
     ],
     "storyParagraphsZh": [
-      "社区陶艺馆闭馆前只剩半小时，阿岚要录完一段三分钟的师傅访谈，第二天放到课程页面。窑房旁的抽风设备还在运行，不能为了录音随便停。她戴上耳机，师傅的声音能听见，可持续的风扇底声铺在每句话下面，句尾尤其容易被盖住。",
-      "阿岚先把输入增益调高，也就是把进入录音机的声音放大。耳机里师傅马上更响，风扇声也一起更响，连桌面轻碰工具的声音都更明显。她让师傅把开头那句话再说一遍，整体音量变大了，字却没有因此明显更容易分辨。她把输入增益退回合适范围，开始换另一个办法。",
-      "她把同一支麦克风从桌子中央移到离师傅嘴边更近的位置，抽风设备仍在原处。她请师傅用刚才的音量重说同一句，这回先前含混的句尾听见了。阿岚边听边调好录音音量，免得师傅说话稍大声就超出设备范围。正式开拍前，她录了十秒给师傅听。",
-      "师傅听完点头，阿岚看了一眼画面，麦克风却占了杯子旁的一大块。“这回倒是把它拍清楚了。”师傅伸手拿杯子，人又离话筒远了。两个人把凳子挪了半步，让杯子够得到，讲话位置也稳住。镜头里仍露着一点设备，阿岚没有再把它挪回桌子中央。",
-      "最后一遍录完，师傅把杯子放回桌上。阿岚停止录音，把耳机的回放音量调到舒服的位置，再听开头。那句“这只杯子，做得比我想的慢”已经保存在录音里，声音仍伴着风扇底声，却比最初容易辨认得多。"
+      "“我只听见两声。”姐姐把手机退回开头。叶禾趴在窗边，明明听见那只鸟叫了三声。可录音放到第三声该出来的时候，只听得见一辆卡车过去。她得给自然课交十五秒录音，八点四十就要出门。",
+      "她把同一段录音调大，卡车也跟着变响，最后一声还是埋在里面。她试着剪掉车声最响的那一截，回放时才发现第一声也在那里面。姐姐扣上书包。“昨天咱们下楼的时候，它就在院子里叫。”",
+      "叶禾下了楼。她在小院的长椅边看见那只鸟停在半堵砖墙顶上，树枝下还能听见路上的车。她走到小径拐角就停下了。那里离鸟近得多，道路还在砖墙另一面。她把手机举起来，旁边没人在说话。鸟又叫了三声，大路上正好过去一辆车。第三声还听得见。",
+      "她回放了新录音。她把回放调到刚才的音量，车声还听得见。第三个音在车声上面短短地冒出来，和头两个隔得比她想的还远。姐姐把那十五秒又听了一次，在第三个音响起的时候点了点头。"
     ],
     "conceptName": "Signal-to-noise ratio",
     "conceptNameZh": "信噪比",
     "explanationParagraphs": [
-      "Signal-to-noise ratio compares target-signal power with noise power. At the same measurement point and bandwidth, a higher ratio usually means the target is more prominent relative to the background, although intelligibility also depends on spectrum and other factors.",
-      "Using relative power units under the same measurement conditions, let signal S = 4 and noise N = 1, so S/N = 4. Ideal linear gain that doubles both amplitudes multiplies both powers by four: 16/4 is still 4. Common amplification does not improve the ratio. If moving the microphone increases voice power while noise remains approximately unchanged, the ratio increases."
+      "Signal-to-noise ratio compares the power of the signal with the power of the noise. Ellie wants the birdsong, and traffic masks it. Turning up the whole recording within its normal range raises both together. Changing the recording position can favour the sound you want when distance, direction or obstacles affect the two sounds differently."
     ],
     "explanationParagraphsZh": [
-      "信噪比比较目标信号功率与噪声功率。在相同测量位置和带宽下，比例越高通常表示目标相对背景更突出，但“可懂度”还会受频谱和其他因素影响。",
-      "取同一测量条件下的相对功率单位：信号S＝4、噪声N＝1，则S/N＝4。理想线性增益让两者幅度都翻倍时，功率各变为四倍，16/4仍为4；只共同放大不会改善比值。若移动麦克风只让人声功率增大而噪声近似不变，比值才会提高。"
+      "信噪比是有用信号的功率与噪声功率之比。录音里要留的是鸟叫，当时盖过它的是车声。同一段录音在正常范围内整体放大，两者会一起变响。换位置采集有机会让想要的声音相对更强，前提是它与干扰的距离、遮挡或方向确有不同。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
-    "overallZh": "本篇讲信噪比的直觉入口：目标信号是否容易从背景中分辨，关键在信号与噪声的相对大小，而不只是总音量。理想线性增益若把已有信号和噪声等比例放大，不会改善原有信噪比；本故事通过让麦克风更靠近人声，使进入设备前的目标信号相对增强。",
+    "overallZh": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。",
     "moduleZh": {
-      "intro": "把“更响”和“目标相对背景更突出”分开：先看共同放大为什么没有帮助，再看输入端相对关系怎样改变。",
-      "diagramTitle": "音量变大，为什么句尾仍不清楚？",
+      "intro": "把第三声录下来",
+      "diagramTitle": "车声还在，鸟声能听见",
       "diagramSteps": [
-        "同一麦克风同时收到师傅人声和持续风扇背景",
-        "提高录音输入增益后，两者一起变响，但辨认没有明显改善",
-        "把同一麦克风移近师傅，使进入设备前的人声相对更强",
-        "正式录音前重新设置输入增益并留出余量",
-        "录完后只调整耳机回放音量，保存下来的录音内容不再改变"
+        "窗边录到车声盖住鸟叫",
+        "整体调大",
+        "下楼换收音位置",
+        "按相同回放音量试听",
+        "听见第三声"
       ],
       "diagramStepNotes": [
-        "人声与风扇声由同一支麦克风接收，输入增益共同作用于它们。",
-        "理想等比例线性放大不会改变已有信号与噪声的功率比。",
-        "靠近人声改善的是进入录音设备前的相对水平。",
-        "真实放大器还可能增加自身噪声或出现饱和，因此不一定像理想模型。",
-        "回放音量属于听取保存文件的设置，不是录音输入增益。"
+        "鸟鸣是要保留的部分。",
+        "同一段里的两个声音一起变大。",
+        "靠近鸟，路还隔着墙。",
+        "不靠提高回放音量比较。",
+        "位置改变后，车过时仍能听到鸟鸣。"
       ],
       "mapping": [
-        "持续抽风声 → 稳定背景噪声。",
-        "录音输入增益旋钮 → 同时作用于进入设备的已有信号与噪声。",
-        "移近的麦克风 → 提高目标人声相对输入水平的动作。",
-        "进入画面的麦克风 → 改善相对信号所付出的具体拍摄代价。"
+        "第三声鸟鸣 → 想记录的信号.",
+        "车声 → 干扰.",
+        "拐角的位置 → 改变录进来的两种声音之比."
       ],
-      "boundary": "SNR比较需要明确相同测量点、带宽和统计条件；真实噪声可能随频率和时间变化，放大器也可能增加噪声或失真。较高SNR通常有利于分辨目标，但不与所有语音可懂度情形一一等同。滤波和平均也有带宽、瞬态和噪声统计等限制，本篇不展开。",
-      "reflection": "如果已经录好的文件里人声和风扇声都偏小，只把播放器回放音量提高两倍，为什么人声通常不会因此相对风扇变得更突出？"
+      "boundary": "两次自然录音的车声与鸟声都可能波动，这个片段只说明新录音更清楚。仅靠耳朵不能报出一个准确的信噪比。",
+      "reflection": "如果录一位发言人，背景音箱也在他身旁，单把话筒移近可能有什么结果？"
     },
     "referencesZh": [
       {
@@ -18879,32 +18870,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持信噪比以平均信号/噪声功率或RMS幅度关系表示，并支持理解滤波、平均及其带宽和噪声统计限制。"
       }
     ],
-    "overall": "This article introduces the intuition behind signal-to-noise ratio: how easily a target signal stands out from the background depends on the relative levels of signal and noise, not merely on total loudness. If ideal linear gain amplifies an existing signal and noise proportionally, it does not improve the original SNR. In the story, moving the microphone closer to the voice makes the target signal relatively stronger before it enters the recording device.",
+    "overall": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird.",
     "module": {
-      "intro": "Separate “louder” from “more prominent relative to the background”: first see why common amplification does not help, then see how the input relationship changes before recording.",
-      "diagramTitle": "Why Does a Louder Recording Still Lose the Words?",
+      "intro": "Catch the third note",
+      "diagramTitle": "Hear the bird through the traffic",
       "diagramSteps": [
-        "The same microphone receives both the craftsperson's voice and the steady fan background",
-        "Increasing recording input gain makes both louder, without noticeably improving distinction",
-        "Move the same microphone closer to the craftsperson so the voice is relatively stronger before entering the device",
-        "Reset the input gain before the formal recording and leave enough headroom",
-        "After recording, adjust only headphone playback volume; the saved recording itself no longer changes"
+        "Record by the upstairs window",
+        "Turn up the whole clip",
+        "Try another recording position",
+        "Replay at the same volume",
+        "Hear the third call"
       ],
       "diagramStepNotes": [
-        "The voice and fan are received by the same microphone; input gain acts on both.",
-        "Ideal proportional linear amplification does not change the existing signal-to-noise power ratio.",
-        "Moving closer to the speaker improves the relative input level of the target voice in this scenario.",
-        "A real amplifier may also add its own noise or saturate, so real behavior need not match the ideal model exactly.",
-        "Playback volume is a setting for listening to the saved file, not recording input gain."
+        "The bird is what Ellie wants to keep.",
+        "Both sounds get louder together.",
+        "The bird is closer, while the road is still behind the wall.",
+        "Using the same volume makes the clips easier to compare.",
+        "The bird is audible even as a car goes past."
       ],
       "mapping": [
-        "Continuous ventilation noise → the stable background noise.",
-        "Recording input-gain control → a control that raises the existing signal and noise entering the device.",
-        "Microphone moved closer → an action that makes the target voice relatively stronger at the input.",
-        "Microphone visible in the frame → the concrete filming cost of improving the relative signal."
+        "The third bird call → Wanted signal.",
+        "Passing traffic → Noise masking the signal.",
+        "The bend in the path → A new balance between the two recorded sounds."
       ],
-      "boundary": "SNR comparisons require a defined measurement point, bandwidth, and statistical conditions. Real noise can vary with frequency and time, and amplifiers can add noise or distortion. Higher SNR usually helps distinguish a target but is not identical to speech intelligibility in every situation. Filtering and averaging also involve bandwidth, transient preservation, and noise-statistics trade-offs that this article does not cover.",
-      "reflection": "If the voice and fan are both quiet in an already recorded file, why does doubling only the player's playback volume usually fail to make the voice stand out more relative to the fan?"
+      "boundary": "Birds and passing traffic vary between takes. This comparison shows which recording is clearer. It does not measure a numerical signal-to-noise ratio.",
+      "reflection": "If a speaker stands next to a loud background speaker, what might happen when you move the microphone closer?"
     },
     "references": [
       {
@@ -18929,10 +18919,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor using13perspectives; four separate actual ordinary ChatGPT Extra High stages per article."
     },
     "collection": "field-core-fables",
-    "storyBody": "Only half an hour remains before the community pottery studio closes. A Lan needs to finish a three-minute interview with the craftsperson for the course page the next day. The ventilation equipment beside the kiln room is still running and cannot simply be shut down for the recording. She puts on the headphones. The craftsperson's voice is audible, but the steady fan noise lies underneath every sentence, especially covering the ends of phrases.\n\nA Lan first raises the input gain—the setting that amplifies sound entering the recorder. The craftsperson immediately sounds louder in the headphones, but the fan noise also grows louder, and even small taps of tools against the table become more noticeable. She asks the craftsperson to repeat the opening sentence. The overall level is higher, but the words are not noticeably easier to distinguish. She returns the input gain to an appropriate range and tries a different approach.\n\nShe moves the same microphone from the middle of the table closer to the craftsperson’s mouth, leaving the ventilation in place. She asks for the same sentence at the same speaking volume. This time she can hear the ending that was blurred before. As she listens, A Lan adjusts the recording level, leaving room for louder speech without exceeding the recorder’s range. Before filming, she records ten seconds for the craftsperson to hear.\n\nThe craftsperson nods after listening. A Lan checks the picture: the microphone now takes up a large patch beside the cup. “At least we’ve got a clear shot of that.” Reaching for the cup moves the speaker away from the microphone again. They shift the stool half a step so the cup is within reach and the speaking position stays steady. Some equipment remains in the frame; A Lan leaves it there instead of returning it to the middle of the table.\n\nAfter the final take, the craftsperson puts the cup back on the table. A Lan stops recording, adjusts only the headphone playback volume to a comfortable level, and listens to the opening again. The sentence “This cup took longer than I expected” is already stored in the recording. Fan noise is still present underneath it, but the words are much easier to distinguish than they were at the start.",
-    "storyBodyZh": "社区陶艺馆闭馆前只剩半小时，阿岚要录完一段三分钟的师傅访谈，第二天放到课程页面。窑房旁的抽风设备还在运行，不能为了录音随便停。她戴上耳机，师傅的声音能听见，可持续的风扇底声铺在每句话下面，句尾尤其容易被盖住。\n\n阿岚先把输入增益调高，也就是把进入录音机的声音放大。耳机里师傅马上更响，风扇声也一起更响，连桌面轻碰工具的声音都更明显。她让师傅把开头那句话再说一遍，整体音量变大了，字却没有因此明显更容易分辨。她把输入增益退回合适范围，开始换另一个办法。\n\n她把同一支麦克风从桌子中央移到离师傅嘴边更近的位置，抽风设备仍在原处。她请师傅用刚才的音量重说同一句，这回先前含混的句尾听见了。阿岚边听边调好录音音量，免得师傅说话稍大声就超出设备范围。正式开拍前，她录了十秒给师傅听。\n\n师傅听完点头，阿岚看了一眼画面，麦克风却占了杯子旁的一大块。“这回倒是把它拍清楚了。”师傅伸手拿杯子，人又离话筒远了。两个人把凳子挪了半步，让杯子够得到，讲话位置也稳住。镜头里仍露着一点设备，阿岚没有再把它挪回桌子中央。\n\n最后一遍录完，师傅把杯子放回桌上。阿岚停止录音，把耳机的回放音量调到舒服的位置，再听开头。那句“这只杯子，做得比我想的慢”已经保存在录音里，声音仍伴着风扇底声，却比最初容易辨认得多。",
-    "explanation": "Signal-to-noise ratio compares target-signal power with noise power. At the same measurement point and bandwidth, a higher ratio usually means the target is more prominent relative to the background, although intelligibility also depends on spectrum and other factors.\n\nUsing relative power units under the same measurement conditions, let signal S = 4 and noise N = 1, so S/N = 4. Ideal linear gain that doubles both amplitudes multiplies both powers by four: 16/4 is still 4. Common amplification does not improve the ratio. If moving the microphone increases voice power while noise remains approximately unchanged, the ratio increases.",
-    "explanationZh": "信噪比比较目标信号功率与噪声功率。在相同测量位置和带宽下，比例越高通常表示目标相对背景更突出，但“可懂度”还会受频谱和其他因素影响。\n\n取同一测量条件下的相对功率单位：信号S＝4、噪声N＝1，则S/N＝4。理想线性增益让两者幅度都翻倍时，功率各变为四倍，16/4仍为4；只共同放大不会改善比值。若移动麦克风只让人声功率增大而噪声近似不变，比值才会提高。"
+    "storyBody": "“I only heard two.” Her sister dragged the recording back to the start. Ellie had leaned against the upstairs windowsill and heard the bird call three times. On the recording, there was a truck where the third call should have been. She needed fifteen seconds of birdsong for science class, and she had to leave at eight forty.\n\nShe turned up the same recording. The truck got louder, too, and still swallowed the last note. She tried cutting out the loudest stretch of traffic. On playback she realised the first note had been in that stretch too. Her sister zipped up her schoolbag. “It was singing in the courtyard when we went downstairs yesterday.”\n\nEllie went downstairs. From beside the courtyard bench she saw the bird on the low brick wall. She could still hear cars from under the tree. She stopped at the bend in the path. The bird was much closer now, and the road was still on the other side of the brick wall. She raised her phone. The bird called three times as a car went by. She could still hear the third call.\n\nShe played the new recording back. She set the playback to the same level as before. She could still hear traffic. The third note rose briefly above the sound of the car, later than she'd expected it. Her sister played those fifteen seconds again and nodded just as the last note came through.",
+    "storyBodyZh": "“我只听见两声。”姐姐把手机退回开头。叶禾趴在窗边，明明听见那只鸟叫了三声。可录音放到第三声该出来的时候，只听得见一辆卡车过去。她得给自然课交十五秒录音，八点四十就要出门。\n\n她把同一段录音调大，卡车也跟着变响，最后一声还是埋在里面。她试着剪掉车声最响的那一截，回放时才发现第一声也在那里面。姐姐扣上书包。“昨天咱们下楼的时候，它就在院子里叫。”\n\n叶禾下了楼。她在小院的长椅边看见那只鸟停在半堵砖墙顶上，树枝下还能听见路上的车。她走到小径拐角就停下了。那里离鸟近得多，道路还在砖墙另一面。她把手机举起来，旁边没人在说话。鸟又叫了三声，大路上正好过去一辆车。第三声还听得见。\n\n她回放了新录音。她把回放调到刚才的音量，车声还听得见。第三个音在车声上面短短地冒出来，和头两个隔得比她想的还远。姐姐把那十五秒又听了一次，在第三个音响起的时候点了点头。",
+    "explanation": "Signal-to-noise ratio compares the power of the signal with the power of the noise. Ellie wants the birdsong, and traffic masks it. Turning up the whole recording within its normal range raises both together. Changing the recording position can favour the sound you want when distance, direction or obstacles affect the two sounds differently.",
+    "explanationZh": "信噪比是有用信号的功率与噪声功率之比。录音里要留的是鸟叫，当时盖过它的是车声。同一段录音在正常范围内整体放大，两者会一起变响。换位置采集有机会让想要的声音相对更强，前提是它与干扰的距离、遮挡或方向确有不同。"
   },
   {
     "id": "0714-fail-safe-design",
@@ -18942,46 +18932,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Electronics and automation",
     "fieldTitleZh": "电子与自动化",
     "mode": "mechanism-explainer",
-    "titleZh": "运行灯灭了以后",
-    "summaryZh": "科普馆要演示一个自动注水装置。罗文切断控制电源，运行灯灭了，透明杯里的水却还在流；他得找到真正让水停下来的方式。",
+    "titleZh": "小熊一直在倒水",
+    "summaryZh": "断掉控制盒电源，科学馆小熊的灯熄了，水还在流。许安换了会在失电时回到关闭位置的演示阀，再看水究竟停没停。",
     "storyParagraphsZh": [
-      "科普馆准备一个桌面清水演示：按下按钮后，高处的小水箱靠重力把水送过阀门，流进透明杯。第一版通电时，执行机构打开阀门。罗文要验证一个具体情形：如果控制盒突然失去供电，这套演示能不能停止继续往杯里加水？",
-      "第一版运行时绿色灯亮着，水稳定流进杯里。罗文切断控制盒电源，灯灭了，可高位水箱仍提供重力压头，水位继续上涨。他从灯旁转向阀门：执行件失去驱动后仍停在开启位置。他先关上水箱另设的手动总阀，结束这一轮。",
-      "下一版在阀门上加入预置回位机构：正常时通电保持开启；失电时，回位动作不依赖失去的电源，把阀门推向这次演示选定的关闭位置。检查水箱仍有足够水后，罗文恢复控制盒供电，打开手动总阀并按运行键，让阀门开启、水重新流起来，然后再次切断控制电源。",
-      "阀门回到关闭位置后，罗文等管路里可能剩下的水流尽，再确认杯中不再进水。他保持装置停止并检查，再由讲解员按这次演示规程重新启动。这样会中断展示几分钟，也多一道人工确认；这一次，他们看到的不只是灯的变化，还有阀位回转和水流停止。",
-      "开放前最后一次排练，讲解员让水流起来，再切断控制盒电源。绿色运行灯灭了，阀门回位，透明杯的水面停止上涨。罗文等了一会儿，确认没有继续流入后，把杯里的水倒进回收桶，再放回托盘。下一场正式演示前，系统仍要按他们约定的步骤重新检查和启动。"
+      "绿灯灭了，小熊还在倒水。许安刚让搭档在排练中断开控制盒的电源，看看没电时水会不会停。离科学馆开门还有一天。她盯着那只杯子，水已经碰到杯沿。小熊的手一动不动，水却还顺着细管从它掌心往下流。",
+      "托盘里响了一滴。许安没去碰小熊，先推了个空杯过去。搭档关住上方水箱，她才把满杯端起来。灯熄得快，水停得晚，因为小熊手里的阀没动。控制盒平时负责开阀，也负责关。关阀也要靠那个盒子发出动作。断电后没人让阀门动，所以它留在开的位置。",
+      "他们当天借来另一种演示阀。通电时，它能打开。失去电源时，它会自己回到关的位置。许安先让水流稳，挑了个还没装满的杯子，请同事再断一次电。绿灯灭掉，管子既有的水又落下几滴。许安等了片刻，杯里的水面没再抬高。她摸出干纸巾，把刚才溅在托盘里的几滴吸掉。",
+      "开馆那天，有个孩子问能不能看小熊突然停下来。许安等到杯底刚盖住才让搭档断电。孩子凑过去数完三滴，转头问她：“电再回来，它现在就接着倒吗？”",
+      "“来电以后它还关着，要等我们看过杯子，再按启动。”许安把半杯水放到一旁，给下一位换了个空杯。"
     ],
-    "overallZh": "本篇用低风险清水演示说明故障安全设计的一个入口：针对明确识别的故障和危险，需要先选定较低风险状态，并让系统在该故障发生时能够实际向这个状态移动。报警或运行指示变化本身不等于执行安全动作；最终还要确认执行件位置和过程结果。",
+    "overallZh": "断掉控制盒电源，科学馆小熊的灯熄了，水还在流。许安换了会在失电时回到关闭位置的演示阀，再看水究竟停没停。",
     "conceptNameZh": "故障安全设计",
     "explanationParagraphsZh": [
-      "高位水箱的重力供水独立于控制盒电源。第一版通电时执行机构打开阀门，失去驱动后却可能停在开启位置；新版则在正常运行时用电保持开启，并在失电时由预置机构回位。针对控制供电丢失这一已识别故障，演示把关闭阀门选为较低风险状态。",
-      "核对时不能只看指示灯：切断控制供电后，先观察阀门是否实际移到关闭位置，再等可能的下游余水流尽，确认不再进水。灯不亮本身也不能排除灯具或线路故障。一次演示只覆盖这次失电情况，不能证明阀门卡滞、回位机构损坏或其他失效都已控制。"
+      "故障安全设计先问哪种故障可能造成什么损害，再让装置在该故障下进入能降低风险的状态。小熊失电时水源仍有水。只看指示灯辨别不了水阀的位置，新阀在这次指定故障下会关。等重新检查再启动，还能避免复电后立刻向杯里倒。"
     ],
     "moduleZh": {
-      "intro": "先定义本场景在失电时希望系统到达的状态，再区分‘知道失电了’和‘执行件真的完成保护动作’。",
-      "diagramTitle": "为什么运行灯熄灭，还不能证明水已经停了",
+      "intro": "灯灭后，看看水有没有停",
+      "diagramTitle": "断电演示的两次结果",
       "diagramSteps": [
-        "第一版通电时由执行机构打开阀门，高位水箱靠重力供水",
-        "切断第一版控制电源：运行灯熄灭，执行件仍停在开启位置",
-        "水仍流入杯中；关闭另设的手动总阀结束这一轮",
-        "新版通电保持阀门开启；失电后由预置回位机构推动关闭",
-        "确认阀位，等下游余水流尽并确认停止，再按演示规程检查重启"
+        "先确认要测试失电",
+        "第一次阀门仍开",
+        "换成会自行关闭的演示阀",
+        "重复断电观察水面",
+        "检查杯子后手动重启"
       ],
       "diagramStepNotes": [
-        "高位水箱的重力供水独立于控制盒电源；第一版未说明有失电回位。",
-        "绿色灯是运行指示，灯不亮本身不能排除灯具或线路故障，也不能证明阀位。",
-        "另设手动总阀只用来结束这一轮，并不替代新版对失电的自动回位动作。",
-        "关闭仅是此清水演示针对控制失电选择的较低风险状态，不是所有过程的通用安全状态。",
-        "一次测试只覆盖这一失电情形；卡滞或回位机构损坏需另行分析，人工重启是本例规程。"
+        "上方的水依然可能下流。",
+        "指示灯变暗，杯子却继续满。",
+        "切断同一份控制电源。",
+        "几滴余水落完，水面保持原位。",
+        "电回来仍先检查展示是否能继续。"
       ],
       "mapping": [
-        "高位小水箱 → 与控制电源独立的重力供水来源。",
-        "绿色运行灯 → 正常供电状态的显示，而不是保护动作本身。",
-        "失电回位机构 → 在指定失电情形下推动阀门向关闭位置移动的机制。",
-        "透明杯水面停止上涨 → 实际过程结果已随阀位改变的可见证据。"
+        "灯灭 → 通电指示的一项变化.",
+        "阀门自行回到关闭 → 对指定故障的保护动作.",
+        "观察杯中水面 → 验证实际后果."
       ],
-      "boundary": "所谓较低风险状态取决于具体过程与故障。某些真实系统在失电后仍需持续冷却、搅拌、抑制剂供应或其他主动功能，因此‘断电、关闭或停止’并非普遍安全答案。本故事只讨论一个低风险清水注杯演示中的控制供电丢失；不能据此提供真实设备改装、测试、认证或风险分析方法。保护动作也不意味着服务不中断，恢复供电后不一定应自动重启。",
-      "reflection": "这次断电试验成功后，若回位机构本身卡住，能否仅凭这一次结果断定阀门仍会关闭？还需另行考虑什么故障？"
+      "boundary": "关闭只对应这个演示指定的故障和水溢出的风险。换了故障或需要维持服务的场景，保护状态要另作判断。",
+      "reflection": "如果一个装置的停机本身也会有风险，应该先查清哪两件事再选它的保护状态？"
     },
     "referencesZh": [
       {
@@ -18997,46 +18985,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持在适用情况下，故障安全设计应考虑部件或系统失效时无需额外操作即可趋向指定安全状态，并考虑失效模式和可检测故障；本篇只借用这一一般原则解释清水教学演示，不把核设施要求当成其他设备的设计认证。"
       }
     ],
-    "title": "After the Running Light Went Dark",
-    "summary": "A science museum is preparing an automatic water-filling demonstration. Luo Wen cuts the control power and the running light goes dark, but water still enters the clear cup. He needs a way to make it stop.",
+    "title": "The Bear Kept Pouring",
+    "summary": "The museum bear’s light goes out, but it keeps pouring. Anna tries a valve that returns to closed when power fails and watches the water to see whether it stops.",
     "storyParagraphs": [
-      "The science museum is preparing a tabletop water demonstration. When a button is pressed, a small elevated tank sends water by gravity through a valve and into a clear cup. In the first version, the powered actuator opens the valve. Luo Wen wants to check one situation: if the control box suddenly loses power, can the demonstration stop adding water to the cup?",
-      "In the first version, the green running light is on and water flows steadily into the cup. Luo Wen cuts power to the control box. The light goes out, but the elevated tank still provides gravitational head and the level continues to rise. He turns from the lamp to the valve: the actuator has lost its drive yet remains in its open position, leaving the valve open. He closes a separate manual tank shutoff to end the first trial.",
-      "The next version adds a preset return mechanism: power holds the valve open during normal operation; on power loss, the return action uses no lost electrical supply and moves the valve toward the closed position selected for this demonstration. After checking that the tank still contains enough water, Luo Wen restores control power, opens the manual tank shutoff and presses the run button. With the valve open and water flowing again, he cuts control power once more.",
-      "After the valve returns to the closed position, Luo Wen waits for any water remaining downstream to drain, then confirms that no more enters the cup. He keeps the apparatus stopped and checks it before the presenter restarts it under this demonstration’s procedure. That interrupts the display for several minutes and adds a manual check. This time they have observed more than a change in the light: the valve moved and the water stopped.",
-      "During the final rehearsal before opening, the presenter starts the water and then cuts power to the control box. The green running light goes out, the valve returns, and the water level in the clear cup stops rising. Luo Wen waits for a moment to confirm that no more water is entering, pours the cup into the recovery container, and puts it back on the tray. Before the next public demonstration, the system will still be checked and restarted according to their agreed procedure."
+      "The green light went out. The bear kept pouring. Anna had asked her colleague to cut power to the control box during rehearsal and see whether the water stopped. The science museum was due to open the next day. She watched the water reach the rim of the cup. The bear's paw hadn't moved, but water was still running through the little tube in it.",
+      "A drop hit the tray. Anna slid an empty cup under the tube. Her colleague shut off the supply at the tank above them, and she lifted the full cup away. The light had gone out at once and the water didn't stop until he shut it off. The valve in the bear's paw hadn't moved. The control box normally opened it and closed it. When it lost power, the valve stayed open.",
+      "They borrowed a different demonstration valve that day. It could open while it had power. If the power went out, it would return to the closed position on its own. Anna waited for a steady stream, put a cup with room left under the tube and had her colleague cut the power again. The light went out and a few drops still in the tube fell into the cup. She waited. The water level didn't rise again. She found a dry paper towel and wiped the drops off the tray.",
+      "On opening day, a child asked to see the bear stop suddenly. Anna waited until the bottom of the cup was covered, then asked her colleague to cut the power. The child leaned in and counted three drops. “When the power comes back, does it start pouring again?”",
+      "“It stays shut when power comes back. We check the cup and then press Start.” Anna put the partly filled cup aside and set out an empty one for the next child."
     ],
-    "overall": "This article uses a low-risk water demonstration to introduce one aspect of fail-safe design: for a specifically identified failure and hazard, a lower-risk state must first be selected, and the system should actually move toward that state when the failure occurs. An alarm or change in operating indication is not itself the protective action; the actuator position and the resulting process state also need to be verified.",
+    "overall": "The museum bear’s light goes out, but it keeps pouring. Anna tries a valve that returns to closed when power fails and watches the water to see whether it stops.",
     "conceptName": "Fail-safe design",
     "explanationParagraphs": [
-      "The elevated tank’s gravity-driven water supply is independent of the control-box power. In the first version, the powered actuator opens the valve but may remain open after losing drive. In the new version, power holds it open during normal operation and a preset mechanism returns it on power loss. For the identified control-power failure, the demonstration selects valve closure as the lower-risk state.",
-      "The check cannot rely on the indicator light alone. After control power is cut, observe whether the valve actually moves closed, then allow any downstream residual water to drain and confirm that inflow stops. A dark light alone cannot rule out a failed bulb or wiring. One demonstration covers only this power-loss case; it does not prove that valve sticking, return-mechanism damage or other faults have been controlled."
+      "Fail-safe design considers what harm a particular failure could cause and gives the system a response that lowers the risk. In the demonstration, the tank can still supply water when the controls go dark. An indicator light does not show whether the valve has closed. The new valve returns to closed on power loss, and the team checks the cup before starting again."
     ],
     "module": {
-      "intro": "First define the state this scenario should reach after loss of power, then separate 'knowing that power is gone' from 'the actuator actually completing the protective action.'",
-      "diagramTitle": "Why Doesn't the Running Light Going Out Prove That the Water Has Stopped?",
+      "intro": "Check the water after the light goes dark",
+      "diagramTitle": "Two rehearsals for a power loss",
       "diagramSteps": [
-        "In the first powered version, the actuator opens the valve and the elevated tank supplies water by gravity",
-        "Cut first-version control power: the running light goes dark while the actuator remains in its open position, leaving the valve open",
-        "Water continues into the cup; close the separate manual tank shutoff to end the trial",
-        "In the new version, power holds the valve open; loss of power triggers the preset return toward closed",
-        "Check the valve, let downstream residual water drain and confirm flow stops, then check and restart under the demonstration procedure"
+        "Choose a loss-of-power test",
+        "See the first valve stay open",
+        "Fit a valve that returns to closed",
+        "Test again and watch the cup",
+        "Check before restarting"
       ],
       "diagramStepNotes": [
-        "The elevated tank supplies water by gravity independently of the control box; the first version has no specified loss-of-power return.",
-        "The green lamp is a running indicator. Darkness alone cannot rule out bulb or wiring failure and does not prove valve position.",
-        "The separate manual shutoff ends this trial; it is not a substitute for the new version’s automatic return on loss of power.",
-        "Closure is the lower-risk state selected for this water demonstration and control-power failure, not a universal safe state.",
-        "One test covers only this power-loss case; sticking or return-mechanism damage needs separate analysis, and manual restart is this demonstration’s procedure."
+        "Water can still flow from the tank above.",
+        "The light goes dark, while the cup keeps filling.",
+        "The new demonstration valve closes when power fails.",
+        "The last drops fall and the level stops rising.",
+        "Restored power leaves time to check the cup."
       ],
       "mapping": [
-        "Elevated small water tank → the gravity-driven water source independent of control power.",
-        "Green running light → indication of normal powered operation, not the protective action itself.",
-        "Loss-of-power return mechanism → the mechanism that moves the valve toward the closed position for the specified failure.",
-        "Water level in the clear cup stops rising → visible evidence that the process result has changed with the valve position."
+        "The light goes out → One indicator of a power change.",
+        "The valve returns to closed → Protective response to the selected fault.",
+        "The water level stops rising → Observation of the actual outcome."
       ],
-      "boundary": "The lower-risk state depends on the specific process and failure. Some real systems still require active cooling, mixing, inhibitor addition, or other functions after loss of power, so 'power off, close, or stop' is not a universal safe answer. This story covers only loss of control power in a low-risk tabletop water-filling demonstration. It does not provide a method for modifying, testing, certifying, or performing risk analysis on real equipment. A protective action also does not mean service remains uninterrupted, and restoration of power does not necessarily justify automatic restart.",
-      "reflection": "After this power-loss test succeeds, suppose the return mechanism itself sticks. Does this one result establish that the valve will still close? What failure would need separate consideration?"
+      "boundary": "Closing the valve addresses this demonstration’s chosen failure and overflow risk. Other failures or systems that need an uninterrupted service can call for a different protective state.",
+      "reflection": "If stopping a device also carries a risk, what would you check before deciding how it should respond to a fault?"
     },
     "references": [
       {
@@ -19068,10 +19054,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor applied 13 perspectives, with two additional read-only reviewer agents for the initial bilingual audit; four real ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The science museum is preparing a tabletop water demonstration. When a button is pressed, a small elevated tank sends water by gravity through a valve and into a clear cup. In the first version, the powered actuator opens the valve. Luo Wen wants to check one situation: if the control box suddenly loses power, can the demonstration stop adding water to the cup?\n\nIn the first version, the green running light is on and water flows steadily into the cup. Luo Wen cuts power to the control box. The light goes out, but the elevated tank still provides gravitational head and the level continues to rise. He turns from the lamp to the valve: the actuator has lost its drive yet remains in its open position, leaving the valve open. He closes a separate manual tank shutoff to end the first trial.\n\nThe next version adds a preset return mechanism: power holds the valve open during normal operation; on power loss, the return action uses no lost electrical supply and moves the valve toward the closed position selected for this demonstration. After checking that the tank still contains enough water, Luo Wen restores control power, opens the manual tank shutoff and presses the run button. With the valve open and water flowing again, he cuts control power once more.\n\nAfter the valve returns to the closed position, Luo Wen waits for any water remaining downstream to drain, then confirms that no more enters the cup. He keeps the apparatus stopped and checks it before the presenter restarts it under this demonstration’s procedure. That interrupts the display for several minutes and adds a manual check. This time they have observed more than a change in the light: the valve moved and the water stopped.\n\nDuring the final rehearsal before opening, the presenter starts the water and then cuts power to the control box. The green running light goes out, the valve returns, and the water level in the clear cup stops rising. Luo Wen waits for a moment to confirm that no more water is entering, pours the cup into the recovery container, and puts it back on the tray. Before the next public demonstration, the system will still be checked and restarted according to their agreed procedure.",
-    "storyBodyZh": "科普馆准备一个桌面清水演示：按下按钮后，高处的小水箱靠重力把水送过阀门，流进透明杯。第一版通电时，执行机构打开阀门。罗文要验证一个具体情形：如果控制盒突然失去供电，这套演示能不能停止继续往杯里加水？\n\n第一版运行时绿色灯亮着，水稳定流进杯里。罗文切断控制盒电源，灯灭了，可高位水箱仍提供重力压头，水位继续上涨。他从灯旁转向阀门：执行件失去驱动后仍停在开启位置。他先关上水箱另设的手动总阀，结束这一轮。\n\n下一版在阀门上加入预置回位机构：正常时通电保持开启；失电时，回位动作不依赖失去的电源，把阀门推向这次演示选定的关闭位置。检查水箱仍有足够水后，罗文恢复控制盒供电，打开手动总阀并按运行键，让阀门开启、水重新流起来，然后再次切断控制电源。\n\n阀门回到关闭位置后，罗文等管路里可能剩下的水流尽，再确认杯中不再进水。他保持装置停止并检查，再由讲解员按这次演示规程重新启动。这样会中断展示几分钟，也多一道人工确认；这一次，他们看到的不只是灯的变化，还有阀位回转和水流停止。\n\n开放前最后一次排练，讲解员让水流起来，再切断控制盒电源。绿色运行灯灭了，阀门回位，透明杯的水面停止上涨。罗文等了一会儿，确认没有继续流入后，把杯里的水倒进回收桶，再放回托盘。下一场正式演示前，系统仍要按他们约定的步骤重新检查和启动。",
-    "explanation": "The elevated tank’s gravity-driven water supply is independent of the control-box power. In the first version, the powered actuator opens the valve but may remain open after losing drive. In the new version, power holds it open during normal operation and a preset mechanism returns it on power loss. For the identified control-power failure, the demonstration selects valve closure as the lower-risk state.\n\nThe check cannot rely on the indicator light alone. After control power is cut, observe whether the valve actually moves closed, then allow any downstream residual water to drain and confirm that inflow stops. A dark light alone cannot rule out a failed bulb or wiring. One demonstration covers only this power-loss case; it does not prove that valve sticking, return-mechanism damage or other faults have been controlled.",
-    "explanationZh": "高位水箱的重力供水独立于控制盒电源。第一版通电时执行机构打开阀门，失去驱动后却可能停在开启位置；新版则在正常运行时用电保持开启，并在失电时由预置机构回位。针对控制供电丢失这一已识别故障，演示把关闭阀门选为较低风险状态。\n\n核对时不能只看指示灯：切断控制供电后，先观察阀门是否实际移到关闭位置，再等可能的下游余水流尽，确认不再进水。灯不亮本身也不能排除灯具或线路故障。一次演示只覆盖这次失电情况，不能证明阀门卡滞、回位机构损坏或其他失效都已控制。"
+    "storyBody": "The green light went out. The bear kept pouring. Anna had asked her colleague to cut power to the control box during rehearsal and see whether the water stopped. The science museum was due to open the next day. She watched the water reach the rim of the cup. The bear's paw hadn't moved, but water was still running through the little tube in it.\n\nA drop hit the tray. Anna slid an empty cup under the tube. Her colleague shut off the supply at the tank above them, and she lifted the full cup away. The light had gone out at once and the water didn't stop until he shut it off. The valve in the bear's paw hadn't moved. The control box normally opened it and closed it. When it lost power, the valve stayed open.\n\nThey borrowed a different demonstration valve that day. It could open while it had power. If the power went out, it would return to the closed position on its own. Anna waited for a steady stream, put a cup with room left under the tube and had her colleague cut the power again. The light went out and a few drops still in the tube fell into the cup. She waited. The water level didn't rise again. She found a dry paper towel and wiped the drops off the tray.\n\nOn opening day, a child asked to see the bear stop suddenly. Anna waited until the bottom of the cup was covered, then asked her colleague to cut the power. The child leaned in and counted three drops. “When the power comes back, does it start pouring again?”\n\n“It stays shut when power comes back. We check the cup and then press Start.” Anna put the partly filled cup aside and set out an empty one for the next child.",
+    "storyBodyZh": "绿灯灭了，小熊还在倒水。许安刚让搭档在排练中断开控制盒的电源，看看没电时水会不会停。离科学馆开门还有一天。她盯着那只杯子，水已经碰到杯沿。小熊的手一动不动，水却还顺着细管从它掌心往下流。\n\n托盘里响了一滴。许安没去碰小熊，先推了个空杯过去。搭档关住上方水箱，她才把满杯端起来。灯熄得快，水停得晚，因为小熊手里的阀没动。控制盒平时负责开阀，也负责关。关阀也要靠那个盒子发出动作。断电后没人让阀门动，所以它留在开的位置。\n\n他们当天借来另一种演示阀。通电时，它能打开。失去电源时，它会自己回到关的位置。许安先让水流稳，挑了个还没装满的杯子，请同事再断一次电。绿灯灭掉，管子既有的水又落下几滴。许安等了片刻，杯里的水面没再抬高。她摸出干纸巾，把刚才溅在托盘里的几滴吸掉。\n\n开馆那天，有个孩子问能不能看小熊突然停下来。许安等到杯底刚盖住才让搭档断电。孩子凑过去数完三滴，转头问她：“电再回来，它现在就接着倒吗？”\n\n“来电以后它还关着，要等我们看过杯子，再按启动。”许安把半杯水放到一旁，给下一位换了个空杯。",
+    "explanation": "Fail-safe design considers what harm a particular failure could cause and gives the system a response that lowers the risk. In the demonstration, the tank can still supply water when the controls go dark. An indicator light does not show whether the valve has closed. The new valve returns to closed on power loss, and the team checks the cup before starting again.",
+    "explanationZh": "故障安全设计先问哪种故障可能造成什么损害，再让装置在该故障下进入能降低风险的状态。小熊失电时水源仍有水。只看指示灯辨别不了水阀的位置，新阀在这次指定故障下会关。等重新检查再启动，还能避免复电后立刻向杯里倒。"
   },
   {
     "id": "0715-stress-strain",
@@ -19081,46 +19067,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mechanics and metal trades",
     "fieldTitleZh": "机械与金属工艺",
     "mode": "mechanism-explainer",
-    "titleZh": "先别退那箱拉带",
-    "summaryZh": "第二批试条比旧批多拉长了一倍，退货单已经打印。顾岚却在两张测试单上看见了不同的原长、截面积和拉力。",
+    "titleZh": "先别剪那卷松紧带",
+    "summaryZh": "六顶纸帽等着换带。新松紧带比旧的多拉长 1 厘米，陈意差点把整卷放回去。",
     "storyParagraphsZh": [
-      "下午四点前，金属工作室要回复供应商：第二批薄拉带到底收下，还是让来取货的司机原车带回去。顾岚桌上摊着两张测试单，新批那张写着“伸长0.2 mm”，旧批只有0.1 mm。同事已经把退货单打印出来一半——如果新材料真的更容易被拉长，后面的下料就得停。",
-      "平时工作室拿到的是相同尺寸的试样，直接比较伸长多少毫米很方便。这次实验室用了两条大小不同的直试条。每条都沿长度方向受拉，两道标记之间那一段粗细均匀，记录的原长就是两道标记的初始距离。旧批原长100 mm、原截面积10 mm²，在100 N拉力下伸长0.1 mm；新批原长200 mm、原截面积20 mm²，在200 N下伸长0.2 mm。顾岚把两条记录并排放好，第二条两道标记之间的原长，是第一条的两倍。",
-      "她没有继续只盯着0.1和0.2。旧批的100 N分到原来的10 mm²上，是10 MPa；新批200 N分到原来的20 mm²上，也是10 MPa。再看伸长占原长的比例：0.1/100=0.001，0.2/200也等于0.001。原来看起来翻倍的伸长，在把原始尺寸一起算进去后，这一个测试点并没有拉开差别。",
-      "顾岚把退货单从打印机旁拿回来，却没有在新批上盖“没问题”。这一点的结果相同，还不能回答更大载荷下会怎样。她让第二批留在待检架上，要求后续用可比尺寸的试样继续测试，下料因此推迟了半天。",
-      "供应商司机到门口时问：“这箱还带走吗？”顾岚把封箱胶带放回桌上：“先留着，别急着退。”那张写着0.2 mm的测试单仍压在箱子上，旁边多了一行手写字：原长200 mm。"
+      "彩排一低头，齐眉的纸帽就掉到了地上。陈意追着滚进桌底的帽子蹲下去，手上还捏着一卷新松紧带。她答应开场前给六顶帽子都换一根，可试样上的新料一拉长了 2 厘米，旧料只长了 1 厘米。再换上容易拉长的带子，怕是还得捡帽子。",
+      "俞林拿两条试样过来。它们摆齐一端，另一端差了一大截。旧料没拉时，两道记号离了 10 厘米，新料两道记号离了 20 厘米。陈意用手指沿两道记号走了一遍。“长一倍，拉长的也刚好是一倍？”",
+      "俞林把记录并在一起。两条试样一样厚，新料却有两倍宽。沿长边拉时，新料是用两倍的力拉的，摊到原来的截面上，每平方毫米分到的力和旧料一样。陈意用尺子点了点那两行数字。旧料伸长 1 厘米，占原来 10 厘米的十分之一。新料伸长 2 厘米，也是原来 20 厘米的十分之一。",
+      "在这一次试验里，两条试样拉长的比例其实一样。做成帽带以后有没有合适的松紧，还得戴在头上试。她先剪一段新料，用布夹夹到帽子两侧。齐眉试戴了两回，陈意把布夹往里挪了一点，才拿起针线。",
+      "齐眉低头捡起地上的节目单，再抬头时，纸帽还在。陈意这才把另外五顶排上桌，留给下一轮试戴。"
     ],
-    "overallZh": "比较两条不同尺寸的试样时，拉力要结合原截面积，伸长要结合原长。把记录换成这两个比值，才能比较故事中的同一个测试点；结果相同并不证明两批材料的强度或断裂表现也相同。",
+    "overallZh": "六顶纸帽等着换带。新松紧带比旧的多拉长 1 厘米，陈意差点把整卷放回去。",
     "conceptNameZh": "应力与应变",
     "explanationParagraphsZh": [
-      "工程应力在这个简单轴向拉伸例子中写作F/A0，其中A0是测试前的原截面积；工程应变写作ΔL/L0，其中L0是原标距长度。这两个比值让力和伸长都按试样测试前的尺寸来比较。",
-      "最小例子：100 N作用在原截面积10 mm²上，工程应力为10 N/mm²=10 MPa；原长100 mm、伸长0.1 mm，工程应变为0.1/100=0.001=0.1%。这些只是教学数字，不是现实选材或安全参数。"
+      "试样受直拉时，工程应力是拉力除以原始截面积，工程应变是伸长量除以标记间的原长。新试条原截面是两倍大，拉力也是两倍，所以工程应力相同。旧试条伸长 1/10，新试条也伸长 2/20，两者的工程应变都为 10%。两条数据只对比了同一应力的这一个点。"
     ],
     "moduleZh": {
-      "intro": "先看为什么“多伸了多少毫米”可能被试样尺寸误导，再把力和伸长分别除以对应的初始几何量。",
-      "diagramTitle": "同样的相对受力与变形，为什么原始毫米数可以不同",
+      "intro": "两个数字看着差一倍，先弄清它们各自是从什么尺寸出发的。",
+      "diagramTitle": "把同一次拉伸换成应力和应变来比",
       "diagramSteps": [
-        "旧批试样原长100 mm、原截面积10 mm²，在100 N下伸长0.1 mm",
-        "新批试样原长200 mm、原截面积20 mm²，在200 N下伸长0.2 mm",
-        "用测试前原截面积计算，两者工程应力都是10 MPa",
-        "用原长计算，两者工程应变都是0.001",
-        "因此这个测试点不能仅凭0.2 mm大于0.1 mm判定第二批材料更差"
+        "找出不同的试样",
+        "按原截面换算拉力",
+        "用原长换算伸长",
+        "比较同一测试点",
+        "让实际用法再验证"
       ],
       "diagramStepNotes": [
-        "先保留旧批试样测试前的尺寸、拉力和伸长记录。",
-        "新批也保留同样几类记录，不单凭伸长毫米数比较。",
-        "100/10=200/20=10 N/mm²，在本例中都是10 MPa。",
-        "0.1/100=0.2/200=0.001，也就是原长的0.1%。",
-        "一个测试点相同，不代表完整曲线、屈服或断裂表现相同。"
+        "新试样的初始标距加倍，厚度相同、宽度加倍。",
+        "拉力和原截面同为两倍，每平方毫米分到的力相同。",
+        "一条是 1÷10，另一条是 2÷20，都伸长了原长的 10%。",
+        "两条在同一工程应力下达到同一工程应变。",
+        "纸帽上带子的实际长度会影响松紧，先用夹子试戴。"
       ],
       "mapping": [
-        "0.1 mm与0.2 mm → 尚未按原长归一化的绝对伸长。",
-        "10 mm²与20 mm² → 计算本例工程应力时使用的原截面积。",
-        "10 MPa与0.001 → 两条试样在这个教学测试点上的归一化比较结果。",
-        "暂缓的退货单 → 重新理解测量记录后改变的决定。"
+        "拉力除以原截面积 → 工程应力。",
+        "伸长量除以原长 → 工程应变。"
       ],
-      "boundary": "本篇只处理均匀标距段、轴向拉伸下的工程应力F/A0和工程应变ΔL/L0，并用小变形教学数字说明几何归一化。它不提供完整应力—应变曲线，也不能由一个点推断屈服、强度、断裂、疲劳、结构安全或现实选材结论。",
-      "reflection": "如果一条原长200 mm的试样伸长0.2 mm，另一条原长100 mm的试样伸长0.15 mm，哪一条相对原长的变形更大？"
+      "boundary": "一个测试点不代表整条应力—应变曲线，也看不出卸载恢复、反复使用或不同松紧尺寸时的表现。",
+      "reflection": "两条带子同厚，短条 10 厘米，长条 20 厘米。后者宽两倍，受力两倍，伸长分别是 1 厘米和 2 厘米。如何比较应力与应变？这个结果能保证两种带子实际用起来一样吗？"
     },
     "referencesZh": [
       {
@@ -19130,46 +19113,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持工程应力使用原截面积、工程应变使用原长度，以及初始弹性响应与永久变形属于不同判断；本篇只取其入门定义，不用于结构选材或安全认证。"
       }
     ],
-    "title": "Hold That Box of Metal Strips",
-    "summary": "The new-batch specimen stretches twice as far, and the return form is already being printed. But Gu Lan notices that the two test sheets also list different original lengths, cross-sectional areas, and forces.",
+    "title": "Don’t Cut That Roll Yet",
+    "summary": "Six paper hats need new elastic. The new strip stretched an extra centimetre, and Iris nearly put the roll back.",
     "storyParagraphs": [
-      "Before 16:00, the metalworking shop has to tell the supplier whether to keep the second batch of thin metal strips or send it back on the same truck that is coming for collection. Two test sheets are spread across Gu Lan's desk. The new-batch sheet says “elongation 0.2 mm,” while the old batch shows only 0.1 mm. A colleague has already printed half of the return form—if the new material really does stretch more easily, the downstream cutting work has to stop.",
-      "Normally, the shop receives specimens of the same dimensions, so comparing their elongation in millimeters is convenient. This time the lab used two straight specimens of different sizes. Each was pulled along its length, and the section between two marks had a uniform cross-section; the recorded original length was the initial distance between those marks. The old-batch specimen started at 100 mm with an original cross-sectional area of 10 mm² and elongated 0.1 mm under 100 N. The new-batch specimen started at 200 mm with an original cross-sectional area of 20 mm² and elongated 0.2 mm under 200 N. Gu Lan places the two records side by side. The original distance between the marks on the second specimen was twice that on the first.",
-      "She stops looking only at 0.1 and 0.2. For the old batch, 100 N divided by the original 10 mm² gives 10 MPa; for the new batch, 200 N divided by the original 20 mm² also gives 10 MPa. Then she compares elongation with original length: 0.1/100=0.001, and 0.2/200 also equals 0.001. Once the initial dimensions are included, the apparently doubled elongation does not separate the two records at this test point.",
-      "Gu Lan takes the return form back from beside the printer, but she does not stamp the new batch “no problem.” Matching at this point still does not tell her what happens at higher loads. She leaves the second batch on the inspection rack and requests further tests using specimens with comparable dimensions, delaying cutting by half a day.",
-      "When the supplier's driver reaches the door, he asks, “Is this box coming back with me?” Gu Lan puts the packing tape back on the table. “Leave it here for now. Don't send it back yet.” The test sheet marked 0.2 mm still lies on top of the box, with one handwritten line added beside it: original length 200 mm."
+      "When Bea bent down at rehearsal, her paper hat fell off. Iris ducked under the table to retrieve it, still holding a roll of new elastic. She had promised to replace the elastic on all six hats before the show. But the new test strip had stretched two centimetres, and the old one only one. If she chose elastic that stretched too readily, she’d be picking hats up all evening.",
+      "Alex brought over both test pieces. He lined up one end and the other ends were nowhere near each other. Before they were stretched, the marks on the old piece had been ten centimetres apart. On the new one they’d been twenty apart. Iris ran a finger from one mark to the other. “Twice as long, and it stretched twice as far?”",
+      "Alex put the records side by side. The two strips were equally thick, but the new one was twice as wide. It had been pulled lengthwise with twice the force. That meant the force for each square millimetre of the original cross-section was the same. Iris tapped the two lines with her ruler. One centimetre was a tenth of the old strip’s ten. Two was a tenth of the new strip’s twenty.",
+      "Under that one test, both strips had stretched by the same fraction. How snug a finished hat would feel was something Bea could tell her. Iris cut one piece from the new roll and clipped it to the sides of the hat. Bea tried it twice. Iris moved the clips in a little before picking up her needle.",
+      "Bea bent to pick up her programme. When she stood up again, the hat was still on. Iris laid the other five out on the table for the next fitting."
     ],
-    "overall": "When comparing two specimens of different sizes, force must be considered alongside original cross-sectional area, and elongation alongside original length. These two ratios make the story’s test point comparable; matching there does not establish matching strength or fracture behavior.",
+    "overall": "Six paper hats need new elastic. The new strip stretched an extra centimetre, and Iris nearly put the roll back.",
     "conceptName": "Stress and strain",
     "explanationParagraphs": [
-      "In this simple axial-tension example, engineering stress is written as F/A0, where A0 is the original cross-sectional area before testing. Engineering strain is written as ΔL/L0, where L0 is the original gauge length. These ratios compare force and elongation in relation to the specimen’s dimensions before testing.",
-      "Minimal example: 100 N acting on an original cross-sectional area of 10 mm² gives an engineering stress of 10 N/mm²=10 MPa. With an original length of 100 mm and an elongation of 0.1 mm, engineering strain is 0.1/100=0.001=0.1%. These are teaching values, not real-world material-selection or safety parameters."
+      "In a straight pull, engineering stress is the force divided by the strip’s original cross-sectional area. Engineering strain is the extension divided by the original length between the marks. The new strip had twice the original area and was pulled with twice the force, so the engineering stress was the same. The two extension ratios were 1/10 and 2/20. Both strains were 10%. That compares a single point at a common stress."
     ],
     "module": {
-      "intro": "First see why “how many millimeters longer” can be misleading when specimen size changes, then divide force and elongation by the corresponding original geometric quantities.",
-      "diagramTitle": "Why Raw Elongation Can Differ Even When Relative Loading and Deformation Are the Same",
+      "intro": "Before comparing the numbers, check the size of each piece before it was stretched.",
+      "diagramTitle": "Compare the stress and strain in a pull",
       "diagramSteps": [
-        "The old-batch specimen starts at 100 mm with an original cross-sectional area of 10 mm² and elongates 0.1 mm under 100 N",
-        "The new-batch specimen starts at 200 mm with an original cross-sectional area of 20 mm² and elongates 0.2 mm under 200 N",
-        "Using the original cross-sectional areas, both engineering stresses are 10 MPa",
-        "Using the original lengths, both engineering strains are 0.001",
-        "Therefore this test point does not justify calling the second batch worse merely because 0.2 mm is greater than 0.1 mm"
+        "Compare the original strips",
+        "Divide the force by original area",
+        "Divide the extension by original length",
+        "Compare the matching test point",
+        "Try the elastic on a hat"
       ],
       "diagramStepNotes": [
-        "Keep the old specimen’s dimensions before testing, force, and elongation together.",
-        "Keep the same kinds of records for the new specimen rather than comparing elongation alone.",
-        "100/10=200/20=10 N/mm², giving 10 MPa in both cases.",
-        "0.1/100=0.2/200=0.001, or 0.1% of original length.",
-        "Matching at one point does not establish matching complete curves, yielding, or fracture behavior."
+        "The new strip starts with twice the length between marks and twice the width, with the same thickness.",
+        "Doubling force and original area leaves the same force per square millimetre.",
+        "One divided by ten and two divided by twenty both give 10%.",
+        "The two strips reach the same engineering strain at the same engineering stress.",
+        "The length of the elastic in the finished hat affects the fit, so Iris clips it in and tries it first."
       ],
       "mapping": [
-        "0.1 mm and 0.2 mm → absolute elongations not yet normalized by original length.",
-        "10 mm² and 20 mm² → original cross-sectional areas used to calculate engineering stress in this example.",
-        "10 MPa and 0.001 → normalized comparison values for the two specimens at this teaching test point.",
-        "Return form put on hold → a decision changed after the measurements were reinterpreted."
+        "Force divided by original cross-sectional area → Engineering stress.",
+        "Extension divided by original length → Engineering strain."
       ],
-      "boundary": "This article covers only engineering stress F/A0 and engineering strain ΔL/L0 for axial tension in a uniform gauge section, using small-deformation teaching values to illustrate geometric normalization. It does not provide a complete stress-strain curve, and one point cannot be used to infer yield, strength, fracture, fatigue, structural safety, or real-world material-selection conclusions.",
-      "reflection": "If a specimen with an original length of 200 mm elongates by 0.2 mm while a specimen with an original length of 100 mm elongates by 0.15 mm, which one changes more relative to its original length?"
+      "boundary": "One test point does not tell you the whole relationship between stress and strain, how far the strip springs back or how it behaves with repeated use or a different fit.",
+      "reflection": "Two strips have the same thickness. One is 10 centimetres long and the other 20. The longer strip is twice as wide and pulled twice as hard. They extend by 1 and 2 centimetres respectively. How do their stresses and strains compare? What does that still leave to check when you use them?"
     },
     "references": [
       {
@@ -19196,10 +19176,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using 13 perspectives; four actual ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "Before 16:00, the metalworking shop has to tell the supplier whether to keep the second batch of thin metal strips or send it back on the same truck that is coming for collection. Two test sheets are spread across Gu Lan's desk. The new-batch sheet says “elongation 0.2 mm,” while the old batch shows only 0.1 mm. A colleague has already printed half of the return form—if the new material really does stretch more easily, the downstream cutting work has to stop.\n\nNormally, the shop receives specimens of the same dimensions, so comparing their elongation in millimeters is convenient. This time the lab used two straight specimens of different sizes. Each was pulled along its length, and the section between two marks had a uniform cross-section; the recorded original length was the initial distance between those marks. The old-batch specimen started at 100 mm with an original cross-sectional area of 10 mm² and elongated 0.1 mm under 100 N. The new-batch specimen started at 200 mm with an original cross-sectional area of 20 mm² and elongated 0.2 mm under 200 N. Gu Lan places the two records side by side. The original distance between the marks on the second specimen was twice that on the first.\n\nShe stops looking only at 0.1 and 0.2. For the old batch, 100 N divided by the original 10 mm² gives 10 MPa; for the new batch, 200 N divided by the original 20 mm² also gives 10 MPa. Then she compares elongation with original length: 0.1/100=0.001, and 0.2/200 also equals 0.001. Once the initial dimensions are included, the apparently doubled elongation does not separate the two records at this test point.\n\nGu Lan takes the return form back from beside the printer, but she does not stamp the new batch “no problem.” Matching at this point still does not tell her what happens at higher loads. She leaves the second batch on the inspection rack and requests further tests using specimens with comparable dimensions, delaying cutting by half a day.\n\nWhen the supplier's driver reaches the door, he asks, “Is this box coming back with me?” Gu Lan puts the packing tape back on the table. “Leave it here for now. Don't send it back yet.” The test sheet marked 0.2 mm still lies on top of the box, with one handwritten line added beside it: original length 200 mm.",
-    "storyBodyZh": "下午四点前，金属工作室要回复供应商：第二批薄拉带到底收下，还是让来取货的司机原车带回去。顾岚桌上摊着两张测试单，新批那张写着“伸长0.2 mm”，旧批只有0.1 mm。同事已经把退货单打印出来一半——如果新材料真的更容易被拉长，后面的下料就得停。\n\n平时工作室拿到的是相同尺寸的试样，直接比较伸长多少毫米很方便。这次实验室用了两条大小不同的直试条。每条都沿长度方向受拉，两道标记之间那一段粗细均匀，记录的原长就是两道标记的初始距离。旧批原长100 mm、原截面积10 mm²，在100 N拉力下伸长0.1 mm；新批原长200 mm、原截面积20 mm²，在200 N下伸长0.2 mm。顾岚把两条记录并排放好，第二条两道标记之间的原长，是第一条的两倍。\n\n她没有继续只盯着0.1和0.2。旧批的100 N分到原来的10 mm²上，是10 MPa；新批200 N分到原来的20 mm²上，也是10 MPa。再看伸长占原长的比例：0.1/100=0.001，0.2/200也等于0.001。原来看起来翻倍的伸长，在把原始尺寸一起算进去后，这一个测试点并没有拉开差别。\n\n顾岚把退货单从打印机旁拿回来，却没有在新批上盖“没问题”。这一点的结果相同，还不能回答更大载荷下会怎样。她让第二批留在待检架上，要求后续用可比尺寸的试样继续测试，下料因此推迟了半天。\n\n供应商司机到门口时问：“这箱还带走吗？”顾岚把封箱胶带放回桌上：“先留着，别急着退。”那张写着0.2 mm的测试单仍压在箱子上，旁边多了一行手写字：原长200 mm。",
-    "explanation": "In this simple axial-tension example, engineering stress is written as F/A0, where A0 is the original cross-sectional area before testing. Engineering strain is written as ΔL/L0, where L0 is the original gauge length. These ratios compare force and elongation in relation to the specimen’s dimensions before testing.\n\nMinimal example: 100 N acting on an original cross-sectional area of 10 mm² gives an engineering stress of 10 N/mm²=10 MPa. With an original length of 100 mm and an elongation of 0.1 mm, engineering strain is 0.1/100=0.001=0.1%. These are teaching values, not real-world material-selection or safety parameters.",
-    "explanationZh": "工程应力在这个简单轴向拉伸例子中写作F/A0，其中A0是测试前的原截面积；工程应变写作ΔL/L0，其中L0是原标距长度。这两个比值让力和伸长都按试样测试前的尺寸来比较。\n\n最小例子：100 N作用在原截面积10 mm²上，工程应力为10 N/mm²=10 MPa；原长100 mm、伸长0.1 mm，工程应变为0.1/100=0.001=0.1%。这些只是教学数字，不是现实选材或安全参数。"
+    "storyBody": "When Bea bent down at rehearsal, her paper hat fell off. Iris ducked under the table to retrieve it, still holding a roll of new elastic. She had promised to replace the elastic on all six hats before the show. But the new test strip had stretched two centimetres, and the old one only one. If she chose elastic that stretched too readily, she’d be picking hats up all evening.\n\nAlex brought over both test pieces. He lined up one end and the other ends were nowhere near each other. Before they were stretched, the marks on the old piece had been ten centimetres apart. On the new one they’d been twenty apart. Iris ran a finger from one mark to the other. “Twice as long, and it stretched twice as far?”\n\nAlex put the records side by side. The two strips were equally thick, but the new one was twice as wide. It had been pulled lengthwise with twice the force. That meant the force for each square millimetre of the original cross-section was the same. Iris tapped the two lines with her ruler. One centimetre was a tenth of the old strip’s ten. Two was a tenth of the new strip’s twenty.\n\nUnder that one test, both strips had stretched by the same fraction. How snug a finished hat would feel was something Bea could tell her. Iris cut one piece from the new roll and clipped it to the sides of the hat. Bea tried it twice. Iris moved the clips in a little before picking up her needle.\n\nBea bent to pick up her programme. When she stood up again, the hat was still on. Iris laid the other five out on the table for the next fitting.",
+    "storyBodyZh": "彩排一低头，齐眉的纸帽就掉到了地上。陈意追着滚进桌底的帽子蹲下去，手上还捏着一卷新松紧带。她答应开场前给六顶帽子都换一根，可试样上的新料一拉长了 2 厘米，旧料只长了 1 厘米。再换上容易拉长的带子，怕是还得捡帽子。\n\n俞林拿两条试样过来。它们摆齐一端，另一端差了一大截。旧料没拉时，两道记号离了 10 厘米，新料两道记号离了 20 厘米。陈意用手指沿两道记号走了一遍。“长一倍，拉长的也刚好是一倍？”\n\n俞林把记录并在一起。两条试样一样厚，新料却有两倍宽。沿长边拉时，新料是用两倍的力拉的，摊到原来的截面上，每平方毫米分到的力和旧料一样。陈意用尺子点了点那两行数字。旧料伸长 1 厘米，占原来 10 厘米的十分之一。新料伸长 2 厘米，也是原来 20 厘米的十分之一。\n\n在这一次试验里，两条试样拉长的比例其实一样。做成帽带以后有没有合适的松紧，还得戴在头上试。她先剪一段新料，用布夹夹到帽子两侧。齐眉试戴了两回，陈意把布夹往里挪了一点，才拿起针线。\n\n齐眉低头捡起地上的节目单，再抬头时，纸帽还在。陈意这才把另外五顶排上桌，留给下一轮试戴。",
+    "explanation": "In a straight pull, engineering stress is the force divided by the strip’s original cross-sectional area. Engineering strain is the extension divided by the original length between the marks. The new strip had twice the original area and was pulled with twice the force, so the engineering stress was the same. The two extension ratios were 1/10 and 2/20. Both strains were 10%. That compares a single point at a common stress.",
+    "explanationZh": "试样受直拉时，工程应力是拉力除以原始截面积，工程应变是伸长量除以标记间的原长。新试条原截面是两倍大，拉力也是两倍，所以工程应力相同。旧试条伸长 1/10，新试条也伸长 2/20，两者的工程应变都为 10%。两条数据只对比了同一应力的这一个点。"
   },
   {
     "id": "0715-fatigue",
@@ -19209,46 +19189,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mechanics and metal trades",
     "fieldTitleZh": "机械与金属工艺",
     "mode": "mechanism-explainer",
-    "titleZh": "弹片还要再等几天",
-    "summaryZh": "产品实验室要决定下一版展示架是否继续使用一枚小金属弹片。一次加载检查原本通过就能推进，乔宁却想知道，反复开合会留下什么。",
+    "titleZh": "少了一张名字牌",
+    "summaryZh": "照片都在，名字牌掉了。周潼往上一看，昨天刚用过的夹子上多了一条细线。",
     "storyParagraphsZh": [
-      "产品实验室正在改一款折叠展示架，里面有一枚小金属弹片，每次展开和收起都会经历一次加载变化。乔宁要决定下一轮样件是否继续沿用这个结构。团队原本准备只做一次峰值加载检查：如果试片承受设定峰值力后卸载，表面检查没有新发现，就继续推进下一版。",
-      "乔宁却把真实使用动作又想了一遍：展示架不会只开合一次。她从同一批材料里准备两枚同材质、名义几何相同的独立试片，测试前用同一方法检查关注区域的表面，两枚都没有记录到可见裂纹。",
-      "两枚试片在同一台仪器和同样环境中，使用同一工装、加载方向和设定峰值力。第一枚只完成一次从低载荷升到峰值力再卸载的过程，随后被取下。第二枚留在仪器上，反复经历同样的加载—卸载循环。乔宁把两片的测试记录放在一起，等着下一次检查。",
-      "第一枚单次加载后，用同一检查方法仍没有记录到新的可见表面裂纹。第二枚在循环初期也没有新发现。实验人员按既定间隔暂停循环，用同样方法观察同一关注区域；经过一段循环历史后，发现了一条此前没有记录到的细裂纹，后续检查中这条裂纹又比前一次更长了一些。",
-      "乔宁把下一轮样机计划往后移了几天，并增加更多同几何试片，用于受控循环加载和后续观察。原定送去装配的下一版弹片因此暂时留在实验室周转架上。负责样机的人来取件时，她没有交出那盒零件：“再等几天。一次加载告诉我们的，还不够回答反复开合。”"
+      "一桌照片都还在，只有那张写名字的小牌朝下躺在桌上。周潼往上一看，昨天刚换过牌子的金属夹还挂着。她捏了一下，夹子没合回来。弯的地方有一道细线。",
+      "展览每半天换一组照片，小牌也跟着换。弟弟周恒拿来两只同批的新夹子。周潼先看了看弯折处，两只表面都没看出细线。周恒把其中一只捏开，松手，它就立刻合上。他把这一只留作对照，只反复开合另一只。两只都只张到刚好能夹住纸牌的程度。",
+      "第二只起初也一下就合上。周恒隔一段停下来，放到台灯下看弯折的地方。又开合一阵以后，他叫周潼来看。同一个位置出现了一道短线。等他再反复开合并回来检查时，那条线变长了。桌上只夹过一次的那只，表面还看不出裂纹。",
+      "门外有人问能不能进了。周潼先找了一个不用开合的桌面卡座，把牌子重新立起来。至于墙上那几个旧夹能撑多久，单看桌上的这两只还没法说。她把带裂纹的那只贴了张纸，免得忙起来又拿去挂卡片。",
+      "第一位客人俯身看了很久，问周潼牌上这个名字该怎么念。她把相邻两张照片往旁边让了让，让那张牌正对着他。"
     ],
-    "overallZh": "本篇用低风险教学试片说明材料疲劳的一个入口：金属在反复变化的载荷下，裂纹可能逐渐萌生并扩展，因此一次峰值加载后没有发现问题，并不能代表相同构件能够承受完整的循环载荷历史。疲劳判断需要关注载荷循环、裂纹发展和相关检查，而不仅是一次峰值。",
+    "overallZh": "照片都在，名字牌掉了。周潼往上一看，昨天刚用过的夹子上多了一条细线。",
     "conceptNameZh": "材料疲劳",
     "explanationParagraphsZh": [
-      "疲劳与重复或波动载荷有关。在某些金属和条件下，裂纹可以在循环历史中萌生并逐渐扩展，最终导致性能下降甚至断裂。单次加载没有出现可见问题，只说明那一次观察的结果，不能替代对循环历史的判断。",
-      "本例的对照让两枚独立试片的批次、名义几何、峰值力、工装、加载方向、仪器和环境尽量可比；一枚只加载一次，另一枚反复循环。循环试片后来首次被记录到细裂纹，后续检查又看到它变长，说明这一加载历史值得继续研究。首次发现不等于证明裂纹当时才萌生；两片试样也不能排除未检微缺陷、材料离散或确定通用寿命。"
+      "材料受到反复变化的力时，微小损伤可能累积，裂纹会在多次使用中出现或长大。这叫材料疲劳。两只小夹子的开合幅度相近。一只只开合一次，检查时未见裂纹。另一只反复开合，裂纹在先后两次观察间变长。一次夹纸没有出问题，不能代表一直夹下去也一样。"
     ],
     "moduleZh": {
-      "intro": "让试片批次、名义几何、峰值力、工装方向、仪器和环境尽量可比，再比较一次与反复加载的观察。",
-      "diagramTitle": "为什么一次峰值加载后未发现可见裂纹，仍不能代表反复开合也没问题",
+      "intro": "同样的动作做一次和反复做，结果可能不同。",
+      "diagramTitle": "夹子用久了，发生了什么",
       "diagramSteps": [
-        "准备两枚同批、同材质、名义几何相同的独立试片，并用同一方法做初始表面检查",
-        "在同一仪器和环境下，用同一工装、方向、设定峰值力和加载—卸载方式测试两片",
-        "第一片只完成一次加载后卸载，随后停止测试",
-        "第二片反复循环，并按既定间隔用同一方法检查同一关注区域",
-        "若循环试片后来首次被记录到细裂纹且后续观察变长，则下一轮开发增加循环验证"
+        "找到出问题的位置",
+        "先看两只新夹",
+        "对照一次和多次",
+        "复查线有没有长",
+        "先换能用的卡座"
       ],
       "diagramStepNotes": [
-        "初始检查没有发现可见裂纹，不代表排除了所有微小缺陷或材料离散。",
-        "峰值力、工装、加载方向和方式尽量一致，降低已记录条件差异；未检微缺陷仍可能不同。",
-        "单次试片在一次卸载后不再参与循环，因此不会发生时间顺序上的重复加载混淆。",
-        "定期检查只能在所用方法的能力范围内观察裂纹，不意味着每个循环都产生可见增长。",
-        "一对教学试片不能确定真实构件寿命、唯一根因或所有材料在所有应力水平下的疲劳表现。"
+        "掉下的姓名牌提醒周潼，旧夹子可能已经失去夹持能力。",
+        "同批新夹起初肉眼都没看出细线。",
+        "两只开到相近程度，一只一次，另一只反复开合。",
+        "多次开合的弯折处出现裂纹，后来观察到裂纹更长。",
+        "先让名字牌立起来，留下有裂纹的夹子继续核对。"
       ],
       "mapping": [
-        "一次加载试片 → 单次峰值条件下的有限观察。",
-        "重复循环试片 → 具有累积加载历史的教学对照。",
-        "后来首次被记录且后续变长的细裂纹 → 检出与扩展的观察，不能单凭首次发现确定萌生时间。",
-        "推迟下一版样机 → 为加入循环验证付出的开发时间和样件成本。"
+        "一次开合与反复开合 → 不同的受力历史。",
+        "先看到细线，后来线变长 → 可观察到的裂纹扩展。"
       ],
-      "boundary": "疲劳寿命受应力范围、平均应力、频率、几何、材料、加工、缺陷和环境等影响。早期裂纹可能低于表面检查的检测能力；初始微缺陷、腐蚀、磨损或未记录超载等也可能影响结果。两片教学试样不能确定唯一根因或真实构件寿命。本例没有足够应力资料判断是否屈服，也不提供检修方法、循环次数、载荷阈值或通用疲劳极限。",
-      "reflection": "某零件出厂时肉眼没有发现裂纹，使用一段时间后显微检查发现一道细纹。能断定裂纹一定是在使用之后才萌生吗？还需要知道哪些检查条件？"
+      "boundary": "一次短小的演示说明应考虑反复使用，不能据此预测同批零件的寿命。裂纹也可能受原有缺陷、开合幅度及材料差异影响。",
+      "reflection": "两个同款装纸用的弯折金属片，一只夹过一次没发现裂，另一只反复使用后出现一道越来越长的线。你会改变哪种检查？这能判断还在用的全部夹子多久坏吗？"
     },
     "referencesZh": [
       {
@@ -19264,46 +19241,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持疲劳与反复或波动载荷、环境因素、断裂力学和寿命管理有关的广泛范围；该航空资料不用于提供本虚构金属试片的通用检查间隔、寿命或疲劳强度。"
       }
     ],
-    "title": "A Few More Days for the Spring Element",
-    "summary": "A product laboratory must decide whether its next folding display stand will keep a small metal spring element. A single load check was meant to clear the way, but Qiao Ning wants to know what repeated opening and closing might leave behind.",
+    "title": "The Missing Name Card",
+    "summary": "The photographs are all there, but a name card has fallen. June looks up and sees a fine line in the clip she used yesterday.",
     "storyParagraphs": [
-      "The product laboratory is revising a folding display stand. Inside it is a small metal spring element that experiences a load change each time the stand is opened and closed. Qiao Ning has to decide whether the next prototype should keep this structure. The team had originally planned only a one-time peak-force check: if a specimen was loaded to the specified peak force, unloaded, and showed no newly recorded visible surface crack, they would move on to the next prototype.",
-      "Qiao Ning thinks again about how the product is actually used: the stand will not be opened and closed only once. She prepares two independent specimens from the same material batch with the same material and nominal geometry. Before testing, the same method records no visible surface cracks in the area of interest on either specimen.",
-      "The two specimens are tested in the same machine and environment with the same fixture, loading direction and specified peak force. The first makes one rise from a low load to that peak and is unloaded, then removed. The second remains in the machine for repeated cycles of the same loading and unloading. Qiao Ning puts the two test records side by side and waits for the next inspection.",
-      "After its single loading event, the first specimen is inspected again using the same method, and no newly recorded visible surface crack is found. The cyclic specimen also shows no new finding early in the test. At predetermined intervals, the laboratory pauses the cycling and examines the same region using the same method. After some cyclic history has accumulated, a fine crack that had not previously been recorded is found. In a later inspection, that crack is longer than it was before.",
-      "Qiao Ning moves the next prototype schedule back by several days and adds more specimens of the same geometry for controlled cyclic loading and follow-up observation. The next batch of spring elements that had been scheduled for assembly therefore remains on the laboratory transfer rack. When the prototype colleague comes to collect them, she does not hand over the box. “Give me a few more days. One load doesn't tell us enough about repeated opening and closing.”"
+      "All the photographs were still there. Only one name card lay facedown on the table. June looked up. The clip she’d used when she changed the card yesterday was still hanging there. She squeezed it. It didn’t spring shut. There was a fine line by the bend.",
+      "The show used a different set of photographs every half day, and the cards changed with them. June’s brother Oliver brought over two new clips from the same batch. June looked at the bends and couldn’t see a line on either one. Oliver squeezed one open, then let go. It snapped shut. He set that one aside and kept opening and closing the other. He only opened either clip far enough to take a card.",
+      "At first the second clip snapped shut just as quickly. Oliver stopped every so often to look at the bend under a desk lamp. After a while he called June over. There was a short line in the spot he’d been checking. He worked the clip some more and looked again. The line had grown. He still couldn’t see a crack on the clip he’d opened just once.",
+      "Someone at the door asked whether they could come in. June found a tabletop holder that didn’t need to open and stood the card up again. The two clips on the table told her little about how long the old ones still up would last. She stuck a note on the cracked clip so no one would reach for it in a rush.",
+      "The first visitor leaned over the table for a long time. He asked June how to pronounce the name on the card. She moved the photographs on either side a little so the name faced him."
     ],
-    "overall": "This article uses low-risk teaching specimens to introduce one aspect of material fatigue: under repeated or fluctuating loading, cracks can initiate and gradually grow, so a specimen showing no problem after a single peak load does not establish its ability to withstand an entire cyclic loading history. Fatigue reasoning therefore requires attention to load cycles, crack development, and relevant inspection rather than only to one peak event.",
+    "overall": "The photographs are all there, but a name card has fallen. June looks up and sees a fine line in the clip she used yesterday.",
     "conceptName": "Material fatigue",
     "explanationParagraphs": [
-      "Fatigue is associated with repeated or fluctuating loads. In some metals and conditions, cracks can initiate during cyclic loading and grow progressively, eventually reducing performance or leading to fracture. A one-time load with no visible problem reports only the result of that particular observation; it cannot replace consideration of cyclic history.",
-      "The comparison makes the two independent specimens’ batch, nominal geometry, peak force, fixture, loading direction, machine and environment as comparable as possible. One is loaded once and the other cycled repeatedly. A fine crack is first recorded later in the cyclic specimen and is observed to grow in a subsequent inspection, making that loading history worth further study. First detection does not prove when the crack initiated; two specimens cannot rule out undetected microscopic defects or material variability, or establish a universal life."
+      "When a material is loaded over and over, small amounts of damage can build up. A crack may appear or grow through repeated use. This is called fatigue. The two clips opened about the same distance. There was no visible crack on the clip opened once, while a crack on the repeatedly opened clip grew between checks. Holding a card one time tells you little about what will happen after many changes."
     ],
     "module": {
-      "intro": "Make batch, nominal geometry, peak force, fixture and direction, machine and environment as comparable as possible, then compare observations after one versus repeated loading.",
-      "diagramTitle": "Why Does Finding No Visible Crack After One Peak Load Not Prove Repeated Opening and Closing Will Be Fine?",
+      "intro": "Doing the same thing once and doing it many times can have different effects.",
+      "diagramTitle": "What happened to the clip with use?",
       "diagramSteps": [
-        "Prepare two independent specimens from the same batch with the same material and nominal geometry, and inspect both initially using the same surface method",
-        "Test both in the same machine and environment, using the same fixture, direction, peak force and loading-unloading pattern",
-        "Load the first specimen once to the peak force, unload it, and then remove it from further cyclic testing",
-        "Cycle the second specimen repeatedly and inspect the same region at predetermined intervals using the same method",
-        "If a previously unrecorded fine crack is later found in the cyclic specimen and observed to grow, add cyclic validation to the next development round"
+        "Find where the problem appeared",
+        "Look at two new clips first",
+        "Compare one opening with many",
+        "Check the line again",
+        "Use a holder that stays open"
       ],
       "diagramStepNotes": [
-        "No visible crack recorded during the initial inspection does not mean all microscopic defects or material variability have been excluded.",
-        "Match peak force, fixture, direction and loading pattern to reduce known differences; undetected microscopic defects may still differ.",
-        "The single-load specimen does not enter the later cyclic sequence, preventing confusion about its time history.",
-        "Periodic inspection can observe cracks only within the capability of the chosen method and does not mean every cycle produces visible crack growth.",
-        "A pair of teaching specimens cannot establish the fatigue life, unique cause, or cyclic behavior of all real components or all materials."
+        "A card on the table is a clue that its clip has lost its grip.",
+        "The two new clips from the same batch show no line at first.",
+        "Oliver opens each about the same amount, one once and one repeatedly.",
+        "A crack appears by the bend on the second clip and looks longer when he checks again.",
+        "June gets the card upright and puts the cracked clip aside for another look."
       ],
       "mapping": [
-        "Single-load specimen → a limited observation under one peak-force event.",
-        "Repeated-cycle specimen → a teaching comparison containing accumulated loading history.",
-        "A fine crack first recorded later and then observed to grow → an observation of detection and propagation, not proof of when initiation occurred.",
-        "Delayed next prototype → the development-time and specimen cost of adding cyclic validation."
+        "One opening compared with many → Different loading histories.",
+        "A short line that then grows → Visible crack growth."
       ],
-      "boundary": "Fatigue life depends on stress range, mean stress, frequency, geometry, material, processing, defects, environment and other factors. Early cracks can be below the detection capability of surface inspection; initial microscopic defects, corrosion, wear or unrecorded overload may also affect results. Two teaching specimens cannot establish a unique cause or a real component’s life. This example lacks enough stress information to determine whether yielding occurred, and it provides no inspection procedure, cycle count, load threshold or universal fatigue limit.",
-      "reflection": "A component leaves the factory with no crack seen by eye. After some use, microscopic inspection finds a fine crack. Does that establish that it must have initiated during use? What inspection conditions would you need to know?"
+      "boundary": "This brief comparison supports paying attention to repeated use. It does not predict when other clips will fail. Starting flaws, how far a clip opens and differences in materials can all matter.",
+      "reflection": "One metal paper clip looks fine after being opened once. A matching clip shows a line that gets longer after repeated use. What check would you add, and can you tell how much longer all the other clips will last?"
     },
     "references": [
       {
@@ -19335,10 +19309,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor applied 13 perspectives, with two additional read-only reviewer agents for the initial bilingual audit; four real ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The product laboratory is revising a folding display stand. Inside it is a small metal spring element that experiences a load change each time the stand is opened and closed. Qiao Ning has to decide whether the next prototype should keep this structure. The team had originally planned only a one-time peak-force check: if a specimen was loaded to the specified peak force, unloaded, and showed no newly recorded visible surface crack, they would move on to the next prototype.\n\nQiao Ning thinks again about how the product is actually used: the stand will not be opened and closed only once. She prepares two independent specimens from the same material batch with the same material and nominal geometry. Before testing, the same method records no visible surface cracks in the area of interest on either specimen.\n\nThe two specimens are tested in the same machine and environment with the same fixture, loading direction and specified peak force. The first makes one rise from a low load to that peak and is unloaded, then removed. The second remains in the machine for repeated cycles of the same loading and unloading. Qiao Ning puts the two test records side by side and waits for the next inspection.\n\nAfter its single loading event, the first specimen is inspected again using the same method, and no newly recorded visible surface crack is found. The cyclic specimen also shows no new finding early in the test. At predetermined intervals, the laboratory pauses the cycling and examines the same region using the same method. After some cyclic history has accumulated, a fine crack that had not previously been recorded is found. In a later inspection, that crack is longer than it was before.\n\nQiao Ning moves the next prototype schedule back by several days and adds more specimens of the same geometry for controlled cyclic loading and follow-up observation. The next batch of spring elements that had been scheduled for assembly therefore remains on the laboratory transfer rack. When the prototype colleague comes to collect them, she does not hand over the box. “Give me a few more days. One load doesn't tell us enough about repeated opening and closing.”",
-    "storyBodyZh": "产品实验室正在改一款折叠展示架，里面有一枚小金属弹片，每次展开和收起都会经历一次加载变化。乔宁要决定下一轮样件是否继续沿用这个结构。团队原本准备只做一次峰值加载检查：如果试片承受设定峰值力后卸载，表面检查没有新发现，就继续推进下一版。\n\n乔宁却把真实使用动作又想了一遍：展示架不会只开合一次。她从同一批材料里准备两枚同材质、名义几何相同的独立试片，测试前用同一方法检查关注区域的表面，两枚都没有记录到可见裂纹。\n\n两枚试片在同一台仪器和同样环境中，使用同一工装、加载方向和设定峰值力。第一枚只完成一次从低载荷升到峰值力再卸载的过程，随后被取下。第二枚留在仪器上，反复经历同样的加载—卸载循环。乔宁把两片的测试记录放在一起，等着下一次检查。\n\n第一枚单次加载后，用同一检查方法仍没有记录到新的可见表面裂纹。第二枚在循环初期也没有新发现。实验人员按既定间隔暂停循环，用同样方法观察同一关注区域；经过一段循环历史后，发现了一条此前没有记录到的细裂纹，后续检查中这条裂纹又比前一次更长了一些。\n\n乔宁把下一轮样机计划往后移了几天，并增加更多同几何试片，用于受控循环加载和后续观察。原定送去装配的下一版弹片因此暂时留在实验室周转架上。负责样机的人来取件时，她没有交出那盒零件：“再等几天。一次加载告诉我们的，还不够回答反复开合。”",
-    "explanation": "Fatigue is associated with repeated or fluctuating loads. In some metals and conditions, cracks can initiate during cyclic loading and grow progressively, eventually reducing performance or leading to fracture. A one-time load with no visible problem reports only the result of that particular observation; it cannot replace consideration of cyclic history.\n\nThe comparison makes the two independent specimens’ batch, nominal geometry, peak force, fixture, loading direction, machine and environment as comparable as possible. One is loaded once and the other cycled repeatedly. A fine crack is first recorded later in the cyclic specimen and is observed to grow in a subsequent inspection, making that loading history worth further study. First detection does not prove when the crack initiated; two specimens cannot rule out undetected microscopic defects or material variability, or establish a universal life.",
-    "explanationZh": "疲劳与重复或波动载荷有关。在某些金属和条件下，裂纹可以在循环历史中萌生并逐渐扩展，最终导致性能下降甚至断裂。单次加载没有出现可见问题，只说明那一次观察的结果，不能替代对循环历史的判断。\n\n本例的对照让两枚独立试片的批次、名义几何、峰值力、工装、加载方向、仪器和环境尽量可比；一枚只加载一次，另一枚反复循环。循环试片后来首次被记录到细裂纹，后续检查又看到它变长，说明这一加载历史值得继续研究。首次发现不等于证明裂纹当时才萌生；两片试样也不能排除未检微缺陷、材料离散或确定通用寿命。"
+    "storyBody": "All the photographs were still there. Only one name card lay facedown on the table. June looked up. The clip she’d used when she changed the card yesterday was still hanging there. She squeezed it. It didn’t spring shut. There was a fine line by the bend.\n\nThe show used a different set of photographs every half day, and the cards changed with them. June’s brother Oliver brought over two new clips from the same batch. June looked at the bends and couldn’t see a line on either one. Oliver squeezed one open, then let go. It snapped shut. He set that one aside and kept opening and closing the other. He only opened either clip far enough to take a card.\n\nAt first the second clip snapped shut just as quickly. Oliver stopped every so often to look at the bend under a desk lamp. After a while he called June over. There was a short line in the spot he’d been checking. He worked the clip some more and looked again. The line had grown. He still couldn’t see a crack on the clip he’d opened just once.\n\nSomeone at the door asked whether they could come in. June found a tabletop holder that didn’t need to open and stood the card up again. The two clips on the table told her little about how long the old ones still up would last. She stuck a note on the cracked clip so no one would reach for it in a rush.\n\nThe first visitor leaned over the table for a long time. He asked June how to pronounce the name on the card. She moved the photographs on either side a little so the name faced him.",
+    "storyBodyZh": "一桌照片都还在，只有那张写名字的小牌朝下躺在桌上。周潼往上一看，昨天刚换过牌子的金属夹还挂着。她捏了一下，夹子没合回来。弯的地方有一道细线。\n\n展览每半天换一组照片，小牌也跟着换。弟弟周恒拿来两只同批的新夹子。周潼先看了看弯折处，两只表面都没看出细线。周恒把其中一只捏开，松手，它就立刻合上。他把这一只留作对照，只反复开合另一只。两只都只张到刚好能夹住纸牌的程度。\n\n第二只起初也一下就合上。周恒隔一段停下来，放到台灯下看弯折的地方。又开合一阵以后，他叫周潼来看。同一个位置出现了一道短线。等他再反复开合并回来检查时，那条线变长了。桌上只夹过一次的那只，表面还看不出裂纹。\n\n门外有人问能不能进了。周潼先找了一个不用开合的桌面卡座，把牌子重新立起来。至于墙上那几个旧夹能撑多久，单看桌上的这两只还没法说。她把带裂纹的那只贴了张纸，免得忙起来又拿去挂卡片。\n\n第一位客人俯身看了很久，问周潼牌上这个名字该怎么念。她把相邻两张照片往旁边让了让，让那张牌正对着他。",
+    "explanation": "When a material is loaded over and over, small amounts of damage can build up. A crack may appear or grow through repeated use. This is called fatigue. The two clips opened about the same distance. There was no visible crack on the clip opened once, while a crack on the repeatedly opened clip grew between checks. Holding a card one time tells you little about what will happen after many changes.",
+    "explanationZh": "材料受到反复变化的力时，微小损伤可能累积，裂纹会在多次使用中出现或长大。这叫材料疲劳。两只小夹子的开合幅度相近。一只只开合一次，检查时未见裂纹。另一只反复开合，裂纹在先后两次观察间变长。一次夹纸没有出问题，不能代表一直夹下去也一样。"
   },
   {
     "id": "0715-engineering-tolerance",
@@ -19348,46 +19322,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mechanics and metal trades",
     "fieldTitleZh": "机械与金属工艺",
     "mode": "mechanism-explainer",
-    "titleZh": "两块都合格，合起来却宽了0.1毫米",
-    "summaryZh": "三十套灯等着发货，两个各自合格的垫片却在第三个铰链里卡住。林悦先量单件，再量两块合在一起占去的空间。",
+    "titleZh": "这一对字牌塞不进去",
+    "summaryZh": "两张字牌单独量都合格，放在一起却卡进了木座。梅佳伸手量了量槽的两头。",
     "storyParagraphsZh": [
-      "傍晚五点，快递要来取三十套折叠阅读灯。林悦装到第三套时，铰链忽然推不进去。她把两块铝垫片取出来，边缘没有毛刺，卡尺量过也都落在图纸允许的50±0.2 mm范围里。单件都合格，为什么两块放在一起反而卡住了？",
-      "上一款灯每个位置只用一块这种垫片，所以只要单件尺寸在范围内，装配通常就不会出问题。新款第一次改成两块并排放进同一条槽里。林悦把刚才那一对重新量了一遍：一块接近50.2 mm，另一块也接近50.2 mm；她又量了槽宽，读数是100.3 mm。",
-      "两块单独都没越界，可50.2+50.2=100.4 mm，比槽宽多0.1 mm。她从零件盘里拿了一块49.9 mm的合格垫片，和其中一块50.2 mm搭在一起，总长100.1 mm，这一对实际装入后顺利推进。她把两块的尺寸写在同一行，末尾加上合长，再把这张纸放在原来的单件检验记录旁。",
-      "当天还剩二十多套没装，林悦不能假定每一对都会碰巧有合适搭档。仓库里这一批共有八十多块已验收垫片，三十套灯总共需要六十块。她和同事把整盘重新量过、分格摆放，再逐对试装，实际凑出了足够的三十对；那些单独合格、但暂时不好与现有库存配成这一槽位组合的零件被留在盒里。",
-      "这办法救了当天的交货，却让原先准备随手拿取的零件变成了先量、再配、再试装，整批多花了四十多分钟。设计人员把100.3 mm槽宽和两件50±0.2 mm的组合记进下一版图纸讨论，没有简单要求所有尺寸都无限收紧。快递到门口时，三十套灯已经合上；检验桌上那两块50.2 mm的垫片仍各自合格，只是被装进同一个小袋，袋上写着“合长100.4 mm”。"
+      "“名字就两个字，怎么还没摆出来？”邻桌已经把蛋糕搬上了台。梅佳把写着摊名的两张字牌并排对齐，一起往木座的小槽里推。两张没到槽底就卡住了。她抽出来，擦掉木座上的面粉印，又试了一次，还是进不去。",
+      "做木座的人说，每张牌宽 40 毫米，上下半毫米都可以。梅佳量过，两张各是 40.5 毫米，都刚好在单张允许的上限。她把字牌并紧，发现一边已经抵到槽边，另一边还多出一丝。",
+      "她量了两头挡边之间能放牌的净宽，80.8 毫米。两张牌挨着是 81 毫米，比里面宽 0.2 毫米。她从写了一半的备牌里找到一张正好 40 毫米宽的，重写了第二个字。总宽变成 80.5 毫米，这一次她用两根指头就把牌推进去了。",
+      "邻桌要借走另外两个同款木座。梅佳找出配套的牌子，挨个试了一遍，把每一对和试过的木座装在一起。她在包上写了字。下次搭摊时，取出来的牌子还得放回配好的座。",
+      "蛋糕切到第三块，梅佳的摊名才立起来。换下来的那张宽牌回了备牌袋，袋上留了个尺寸。以后换个宽一点的木座，它还能用。"
     ],
-    "overallZh": "本篇用一个理想化的一维装配说明工程公差的入门问题：单个零件都落在各自允许范围内，并不自动保证多个尺寸组合后仍满足装配空间。最坏情况下，各项偏差可以在同一方向叠加；临时选配可以解决特定批次，却不等于实现任意合格件互换。",
+    "overallZh": "两张字牌单独量都合格，放在一起却卡进了木座。梅佳伸手量了量槽的两头。",
     "conceptNameZh": "工程公差",
     "explanationParagraphsZh": [
-      "公差允许实际尺寸在规定范围内变化。当多个尺寸沿同一装配方向相加时，每个零件都合格，组合后的总尺寸仍可能超过功能允许范围。",
-      "最小例子：两件各为50±0.2 mm，则单件范围是49.8–50.2 mm，两件合长的理想一维范围是99.6–100.4 mm。若固定槽宽为100.3 mm，最大组合100.4 mm会多出0.1 mm。"
+      "工程公差给尺寸留出允许的变动范围。字牌的标称宽度是 40 毫米，单件允许 39.5 至 40.5 毫米。在同一条槽里并排用时，两块的宽度要相加。最宽的两块各 40.5，总宽就是 81 毫米，放不进实测 80.8 毫米的槽。单件尺寸满足各自的范围，整体装配还要再算。"
     ],
     "moduleZh": {
-      "intro": "先看为什么两件各自合格仍可能组合失败，再用一个一维极值核对偏差怎样累积。",
-      "diagramTitle": "每块都合格，为什么两块一起仍可能超过100.3毫米",
+      "intro": "找到零件一起使用时，哪个方向的尺寸会加在一起。",
+      "diagramTitle": "两张牌的宽度怎样加到一起",
       "diagramSteps": [
-        "每块垫片允许尺寸为50±0.2 mm，即49.8–50.2 mm",
-        "两块沿同一方向并排时，最小理想合长为49.8+49.8=99.6 mm",
-        "最大理想合长为50.2+50.2=100.4 mm",
-        "本篇固定理想槽宽为100.3 mm，因此最大组合超出0.1 mm",
-        "当天通过实际量测和逐对试装从库存中选出足够组合，但这不恢复任意互换性"
+        "核对单件允许范围",
+        "量每张的实际宽度",
+        "量槽的实际净宽",
+        "比较合宽与槽宽",
+        "换一张试配并记录"
       ],
       "diagramStepNotes": [
-        "这个例子只处理一维尺寸相加，不涉及完整几何公差。",
-        "100.3 mm在本篇中被当作理想固定槽宽，不讨论槽本身的制造变化。",
-        "最坏情况把允许范围的极端值组合在一起，不假设误差会自然抵消。",
-        "合长不超过槽宽只是本篇简化装入条件，不能单独保证完整铰链性能。",
-        "选配增加测量、分组和试装。已经核对的是选定的配对，改换搭配后仍需检查。"
+        "标称 40 毫米，单件在 39.5–40.5 毫米之间。",
+        "两张都是 40.5 毫米，处在允许的上限。",
+        "在两头挡边之间可用的宽度是 80.8 毫米。",
+        "两张并排是 81 毫米，超出 0.2 毫米。",
+        "改为 40.5 加 40 毫米，配对合宽 80.5 毫米，实物可以滑入。"
       ],
       "mapping": [
-        "两块50.2 mm垫片 → 各自合格但组合达到最大100.4 mm。",
-        "100.3 mm固定槽 → 这一维教学例子的功能空间限制。",
-        "49.9 mm与50.2 mm配对 → 一个实际合长100.1 mm并成功装入的组合。",
-        "分格摆放的库存 → 为当天选配付出的额外工作。"
+        "40 毫米上下各 0.5 毫米 → 单件宽度的允许范围。",
+        "两张实际宽度相加再比槽宽 → 简单的一维公差叠加。"
       ],
-      "boundary": "本篇只使用明确的一维尺寸范围和理想固定槽宽，展示最坏情况下尺寸偏差如何累积。真实装配还可能涉及槽本身公差、形位误差、间隙、表面状态和其他功能要求，因此“合长不大于槽宽”不能单独证明铰链整体合格。临时选配也不等于设计上保证任意合格件互换，更不意味着所有公差都应一律收紧。",
-      "reflection": "如果两块零件仍各允许50±0.2 mm，但固定槽改成100.5 mm，这个一维最坏组合还能因为长度本身而超过槽宽吗？"
+      "boundary": "实际试过的一对能放进实测的槽。若希望任意配对都可用，还要对照零件最大合宽和槽的最小可用宽度，为顺畅装入留出合适间隙。",
+      "reflection": "两张卡片允许各为 29.8–30.2 毫米，槽内净宽是 60.3 毫米。任意两张一定能放下吗？若一对实测为 30.2 和 29.9 毫米，你怎样判断？"
     },
     "referencesZh": [
       {
@@ -19397,46 +19368,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持装配功能会受到多个零件尺寸变化累积影响，以及一维最坏情况分析可通过组合允许范围的极端值检查功能约束；不引入概率分布或现代标准合规结论。"
       }
     ],
-    "title": "Both Spacers Passed, but Together They Were 0.1 Millimeter Too Wide",
-    "summary": "Thirty lamps are waiting to be shipped, but two individually acceptable spacers jam in the third hinge. Lin Yue measures each piece, then the space they take up together.",
+    "title": "These Two Tiles Won’t Go In",
+    "summary": "Both tiles measure within their allowed widths. Poppy puts them side by side and they jam in the wooden stand.",
     "storyParagraphs": [
-      "At 17:00, the courier is due to collect thirty folding reading lamps. Lin Yue is assembling the third lamp when the hinge suddenly refuses to slide into place. She removes the two aluminum spacers. There are no burrs on their edges, and caliper measurements show that both fall within the drawing's allowed range of 50±0.2 mm. Each part is acceptable on its own, so why do the two jam when placed together?",
-      "The previous lamp design used only one of these spacers at each location, so keeping each individual part within range was usually enough for assembly. The new version is the first to place two side by side in the same slot. Lin Yue measures the troublesome pair again: one is close to 50.2 mm and the other is also close to 50.2 mm. She measures the slot width as well: 100.3 mm.",
-      "Neither spacer is individually outside its limit, but 50.2+50.2=100.4 mm, which is 0.1 mm wider than the slot. She takes a compliant 49.9 mm spacer from the parts tray and pairs it with one of the 50.2 mm pieces, giving a total of 100.1 mm. That pair slides into the assembly successfully. She writes the two dimensions on one line, adds their combined length at the end, and puts the sheet beside the original individual inspection records.",
-      "More than twenty lamps are still waiting, and Lin Yue cannot assume that every piece will happen to find a suitable partner. This batch contains more than eighty already accepted spacers in stock, while thirty lamps require only sixty. She and a colleague remeasure the whole tray, sort the pieces into compartments, and then trial-fit them pair by pair. They actually find enough combinations for all thirty lamps; individually acceptable pieces that cannot easily be paired with the remaining stock for this slot are left in a separate box.",
-      "The workaround saves the day's shipment, but parts meant to be picked freely now have to be measured, paired, and trial-fitted, adding more than forty minutes to the batch. The design team records the 100.3 mm slot and the two 50±0.2 mm spacers for discussion in the next drawing revision rather than simply demanding that every dimension be tightened indefinitely. When the courier arrives, all thirty lamps are closed. The two 50.2 mm spacers on the inspection table are still individually compliant, but they sit together in a small bag labeled “combined length 100.4 mm.”"
+      "“It’s only two letters. Where’s the sign?” The stall next door already had its cakes out. Poppy lined up the two letter tiles side by side and tried to slide them into the slot in the wooden stand together. They caught before they reached the bottom. She pulled them out, wiped a flour mark off the wood and tried again. They still caught.",
+      "The person who’d made the stand had said each tile could be half a millimetre either side of forty. Poppy measured both at 40.5. Each was right at the top of its allowed range. She pressed the tiles together. One end was already against the side of the slot, and the other stuck out a hair.",
+      "She measured the space between the two stops. It was 80.8 millimetres. Together the tiles measured 81, or 0.2 millimetres too wide. She found a spare tile that was exactly 40 millimetres wide and redid the second letter. The pair now measured 80.5. She slid them in with two fingers.",
+      "The stall next door wanted to borrow two more stands like it. Poppy found the tiles, tried the pairs in turn and packed each pair with the stand she’d tested it in. She labelled the packs so the tiles would go back in their matching stands next time.",
+      "By the time the third slice of cake was cut, her sign was up. The wide tile went back into the bag of spares with its width marked on the bag. It could still go in a wider stand another day."
     ],
-    "overall": "This article uses an idealized one-dimensional assembly to introduce engineering tolerance: individual parts can each lie within their allowed ranges without guaranteeing that the combined dimensions will fit the available assembly space. In a worst-case combination, deviations can accumulate in the same direction. Selective pairing can rescue a particular batch, but it does not create unrestricted interchangeability among all compliant parts.",
+    "overall": "Both tiles measure within their allowed widths. Poppy puts them side by side and they jam in the wooden stand.",
     "conceptName": "Engineering tolerance",
     "explanationParagraphs": [
-      "A tolerance allows an actual dimension to vary within a specified range. When several dimensions add along the same assembly direction, every individual part can be compliant while the combined dimension still exceeds the functional limit.",
-      "Minimal example: if each of two parts is 50±0.2 mm, each can range from 49.8 to 50.2 mm, so the ideal one-dimensional combined range is 99.6–100.4 mm. If the fixed slot width is 100.3 mm, the maximum combination of 100.4 mm exceeds it by 0.1 mm."
+      "An engineering tolerance allows a dimension to vary within a specified range. Each letter tile has a nominal width of 40 millimetres and may measure between 39.5 and 40.5. Side by side in one slot, their widths add up. The widest allowed pair measures 81 millimetres and cannot fit an 80.8-millimetre slot. Checking the dimensions of each tile is only the first step in checking the assembly."
     ],
     "module": {
-      "intro": "First see why two individually compliant parts can still fail together, then check how their allowed variations accumulate in a one-dimensional extreme case.",
-      "diagramTitle": "If Each Spacer Is Acceptable, Why Can Two Together Still Exceed 100.3 Millimeters?",
+      "intro": "Find the direction in which the measurements add when the pieces go together.",
+      "diagramTitle": "How two tile widths add up",
       "diagramSteps": [
-        "Each spacer is allowed to be 50±0.2 mm, giving an individual range of 49.8–50.2 mm",
-        "With two spacers side by side along the same direction, the minimum ideal combined length is 49.8+49.8=99.6 mm",
-        "The maximum ideal combined length is 50.2+50.2=100.4 mm",
-        "The ideal fixed slot width in this article is 100.3 mm, so the maximum combination exceeds it by 0.1 mm",
-        "For the day's batch, actual measurement and pair-by-pair trial fitting produce enough combinations, but do not restore unrestricted interchangeability"
+        "Check each tile’s allowed range",
+        "Measure both tiles",
+        "Measure the space inside the slot",
+        "Compare the total width with the opening",
+        "Try a different pair and keep it matched"
       ],
       "diagramStepNotes": [
-        "This example covers only one-dimensional addition of dimensions, not complete geometric tolerancing.",
-        "The 100.3 mm value is treated as an ideal fixed slot width in this article; variation in the slot itself is not modeled.",
-        "The worst case combines allowed extreme values and does not assume that errors naturally cancel.",
-        "Combined length not exceeding slot width is only the simplified fit condition in this article and does not by itself guarantee complete hinge performance.",
-        "Selective pairing adds measurement, sorting, and trial fitting. Only the selected combinations have been checked; new pairings need another fit check."
+        "The tiles are nominally 40 millimetres wide. Each can be between 39.5 and 40.5.",
+        "Both are 40.5 millimetres, within the range but at its upper limit.",
+        "The actual width between the two stops is 80.8 millimetres.",
+        "The tiles measure 81 millimetres together, 0.2 more than the slot.",
+        "A 40.5-millimetre tile with a 40-millimetre tile measures 80.5, and Poppy checks that the pair slides in."
       ],
       "mapping": [
-        "Two 50.2 mm spacers → individually compliant pieces whose combined length reaches the 100.4 mm maximum.",
-        "100.3 mm fixed slot → the functional space limit in this one-dimensional teaching example.",
-        "49.9 mm paired with 50.2 mm → an actual 100.1 mm combination that fits successfully.",
-        "Sorted stock compartments → the extra work required for selective pairing that day."
+        "40 millimetres plus or minus 0.5 → The allowed range for a single tile.",
+        "Two widths added and compared with the opening → A one-dimensional tolerance stack-up."
       ],
-      "boundary": "This article uses a clearly defined one-dimensional dimension range and an ideal fixed slot width to show how dimensional variation can accumulate in a worst-case combination. Real assemblies can also involve slot tolerances, geometric error, clearance, surface condition, and other functional requirements, so “combined length no greater than slot width” does not by itself establish that the complete hinge is acceptable. Selective pairing is also not the same as designing for unrestricted interchangeability, and the example does not imply that all tolerances should simply be tightened.",
-      "reflection": "If the two parts are still each allowed to be 50±0.2 mm but the fixed slot is changed to 100.5 mm, can the one-dimensional worst-case combination still exceed the slot because of length alone?"
+      "boundary": "The tested pair fits the particular slot Poppy measured. For any pair to fit any stand, compare the largest allowed pair with the smallest allowed opening and leave the clearance the assembly needs.",
+      "reflection": "Two cards are each allowed a width between 29.8 and 30.2 millimetres. The usable slot width is 60.3 millimetres. Is every allowed pair guaranteed to fit? What about one measured pair of 30.2 and 29.9 millimetres?"
     },
     "references": [
       {
@@ -19463,10 +19431,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using 13 perspectives; four actual ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "At 17:00, the courier is due to collect thirty folding reading lamps. Lin Yue is assembling the third lamp when the hinge suddenly refuses to slide into place. She removes the two aluminum spacers. There are no burrs on their edges, and caliper measurements show that both fall within the drawing's allowed range of 50±0.2 mm. Each part is acceptable on its own, so why do the two jam when placed together?\n\nThe previous lamp design used only one of these spacers at each location, so keeping each individual part within range was usually enough for assembly. The new version is the first to place two side by side in the same slot. Lin Yue measures the troublesome pair again: one is close to 50.2 mm and the other is also close to 50.2 mm. She measures the slot width as well: 100.3 mm.\n\nNeither spacer is individually outside its limit, but 50.2+50.2=100.4 mm, which is 0.1 mm wider than the slot. She takes a compliant 49.9 mm spacer from the parts tray and pairs it with one of the 50.2 mm pieces, giving a total of 100.1 mm. That pair slides into the assembly successfully. She writes the two dimensions on one line, adds their combined length at the end, and puts the sheet beside the original individual inspection records.\n\nMore than twenty lamps are still waiting, and Lin Yue cannot assume that every piece will happen to find a suitable partner. This batch contains more than eighty already accepted spacers in stock, while thirty lamps require only sixty. She and a colleague remeasure the whole tray, sort the pieces into compartments, and then trial-fit them pair by pair. They actually find enough combinations for all thirty lamps; individually acceptable pieces that cannot easily be paired with the remaining stock for this slot are left in a separate box.\n\nThe workaround saves the day's shipment, but parts meant to be picked freely now have to be measured, paired, and trial-fitted, adding more than forty minutes to the batch. The design team records the 100.3 mm slot and the two 50±0.2 mm spacers for discussion in the next drawing revision rather than simply demanding that every dimension be tightened indefinitely. When the courier arrives, all thirty lamps are closed. The two 50.2 mm spacers on the inspection table are still individually compliant, but they sit together in a small bag labeled “combined length 100.4 mm.”",
-    "storyBodyZh": "傍晚五点，快递要来取三十套折叠阅读灯。林悦装到第三套时，铰链忽然推不进去。她把两块铝垫片取出来，边缘没有毛刺，卡尺量过也都落在图纸允许的50±0.2 mm范围里。单件都合格，为什么两块放在一起反而卡住了？\n\n上一款灯每个位置只用一块这种垫片，所以只要单件尺寸在范围内，装配通常就不会出问题。新款第一次改成两块并排放进同一条槽里。林悦把刚才那一对重新量了一遍：一块接近50.2 mm，另一块也接近50.2 mm；她又量了槽宽，读数是100.3 mm。\n\n两块单独都没越界，可50.2+50.2=100.4 mm，比槽宽多0.1 mm。她从零件盘里拿了一块49.9 mm的合格垫片，和其中一块50.2 mm搭在一起，总长100.1 mm，这一对实际装入后顺利推进。她把两块的尺寸写在同一行，末尾加上合长，再把这张纸放在原来的单件检验记录旁。\n\n当天还剩二十多套没装，林悦不能假定每一对都会碰巧有合适搭档。仓库里这一批共有八十多块已验收垫片，三十套灯总共需要六十块。她和同事把整盘重新量过、分格摆放，再逐对试装，实际凑出了足够的三十对；那些单独合格、但暂时不好与现有库存配成这一槽位组合的零件被留在盒里。\n\n这办法救了当天的交货，却让原先准备随手拿取的零件变成了先量、再配、再试装，整批多花了四十多分钟。设计人员把100.3 mm槽宽和两件50±0.2 mm的组合记进下一版图纸讨论，没有简单要求所有尺寸都无限收紧。快递到门口时，三十套灯已经合上；检验桌上那两块50.2 mm的垫片仍各自合格，只是被装进同一个小袋，袋上写着“合长100.4 mm”。",
-    "explanation": "A tolerance allows an actual dimension to vary within a specified range. When several dimensions add along the same assembly direction, every individual part can be compliant while the combined dimension still exceeds the functional limit.\n\nMinimal example: if each of two parts is 50±0.2 mm, each can range from 49.8 to 50.2 mm, so the ideal one-dimensional combined range is 99.6–100.4 mm. If the fixed slot width is 100.3 mm, the maximum combination of 100.4 mm exceeds it by 0.1 mm.",
-    "explanationZh": "公差允许实际尺寸在规定范围内变化。当多个尺寸沿同一装配方向相加时，每个零件都合格，组合后的总尺寸仍可能超过功能允许范围。\n\n最小例子：两件各为50±0.2 mm，则单件范围是49.8–50.2 mm，两件合长的理想一维范围是99.6–100.4 mm。若固定槽宽为100.3 mm，最大组合100.4 mm会多出0.1 mm。"
+    "storyBody": "“It’s only two letters. Where’s the sign?” The stall next door already had its cakes out. Poppy lined up the two letter tiles side by side and tried to slide them into the slot in the wooden stand together. They caught before they reached the bottom. She pulled them out, wiped a flour mark off the wood and tried again. They still caught.\n\nThe person who’d made the stand had said each tile could be half a millimetre either side of forty. Poppy measured both at 40.5. Each was right at the top of its allowed range. She pressed the tiles together. One end was already against the side of the slot, and the other stuck out a hair.\n\nShe measured the space between the two stops. It was 80.8 millimetres. Together the tiles measured 81, or 0.2 millimetres too wide. She found a spare tile that was exactly 40 millimetres wide and redid the second letter. The pair now measured 80.5. She slid them in with two fingers.\n\nThe stall next door wanted to borrow two more stands like it. Poppy found the tiles, tried the pairs in turn and packed each pair with the stand she’d tested it in. She labelled the packs so the tiles would go back in their matching stands next time.\n\nBy the time the third slice of cake was cut, her sign was up. The wide tile went back into the bag of spares with its width marked on the bag. It could still go in a wider stand another day.",
+    "storyBodyZh": "“名字就两个字，怎么还没摆出来？”邻桌已经把蛋糕搬上了台。梅佳把写着摊名的两张字牌并排对齐，一起往木座的小槽里推。两张没到槽底就卡住了。她抽出来，擦掉木座上的面粉印，又试了一次，还是进不去。\n\n做木座的人说，每张牌宽 40 毫米，上下半毫米都可以。梅佳量过，两张各是 40.5 毫米，都刚好在单张允许的上限。她把字牌并紧，发现一边已经抵到槽边，另一边还多出一丝。\n\n她量了两头挡边之间能放牌的净宽，80.8 毫米。两张牌挨着是 81 毫米，比里面宽 0.2 毫米。她从写了一半的备牌里找到一张正好 40 毫米宽的，重写了第二个字。总宽变成 80.5 毫米，这一次她用两根指头就把牌推进去了。\n\n邻桌要借走另外两个同款木座。梅佳找出配套的牌子，挨个试了一遍，把每一对和试过的木座装在一起。她在包上写了字。下次搭摊时，取出来的牌子还得放回配好的座。\n\n蛋糕切到第三块，梅佳的摊名才立起来。换下来的那张宽牌回了备牌袋，袋上留了个尺寸。以后换个宽一点的木座，它还能用。",
+    "explanation": "An engineering tolerance allows a dimension to vary within a specified range. Each letter tile has a nominal width of 40 millimetres and may measure between 39.5 and 40.5. Side by side in one slot, their widths add up. The widest allowed pair measures 81 millimetres and cannot fit an 80.8-millimetre slot. Checking the dimensions of each tile is only the first step in checking the assembly.",
+    "explanationZh": "工程公差给尺寸留出允许的变动范围。字牌的标称宽度是 40 毫米，单件允许 39.5 至 40.5 毫米。在同一条槽里并排用时，两块的宽度要相加。最宽的两块各 40.5，总宽就是 81 毫米，放不进实测 80.8 毫米的槽。单件尺寸满足各自的范围，整体装配还要再算。"
   },
   {
     "id": "0716-stability-and-control",
@@ -19476,46 +19444,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Motor vehicles ships and aircraft",
     "fieldTitleZh": "机动车、船舶与航空器",
     "mode": "mechanism-explainer",
-    "titleZh": "机头第一次回来了，摄影师却继续拍",
-    "summaryZh": "摄影师想在模型机第一次回正时停机。李乔让镜头多留了几秒，拍到了第一下看不出的后续摆动。",
+    "titleZh": "木船一正，手先别伸",
+    "summaryZh": "一号船很快回正，帮忙的人伸手想接。它又越过中间，摇向另一边。",
     "storyParagraphsZh": [
-      "航空展馆下午要补拍一段展屏短片，摄制组只剩四十分钟。李乔面前有A、B两架外形相近的泡沫模型，摄影师喜欢A，因为它一松手就很快把机头转回来，画面干脆。要是这架就够用，他们还能提前收掉灯架。",
-      "模型装在透明演示箱里的同一套支承上，机头可以上下转动，这种运动叫俯仰。风扇持续提供稳定气流。尾部操纵面保持中立。工作人员把A的机头从原来的位置轻轻抬起，停稳后再松手，A马上朝原位置转回。摄影师刚想停机，机头已经越过中间，摆向另一边。",
-      "镜头继续拍。A又摆回来，再越过去，在这段示意观察时间里幅度没有明显收小。李乔换上B，保持同样的支承方式和气流条件，把机头抬到相同的小偏离角，停稳后再松手。B也最初朝原位置转回，也会越过中间，但随后的摆动一次比一次小。她把B的这一段留作成片，因为镜头现在既拍到了最初往哪边转，也拍到了后面的运动怎样发展。",
-      "第二段拍摄时，B仍放在同一装置和气流中，并重新回到中间附近。李乔不再用手推，而是用控制杆给出一个短促的抬头指令。镜头先拍到尾部操纵面明确转过一个小角度，随后机头向上转动；指令结束后，操纵面回到中立。她让摄影师把这段从操纵面动作开始保留，和前面的松手镜头分开剪。",
-      "分成两次拍摄多花了十几分钟，摄影师还重新调了一次机位，提前收灯的计划没实现。收工时，场记板上留下两行字：“轻推—松手”和“拨杆—响应”。李乔把它夹在B模型的演示架上，摄影师看了一眼时间：“还够下一条。”"
+      "小木船一歪，纸邮差帽子上的信就掉进了水盆。林真趴在剧社的台边，拿纸巾去捞。这场戏里，纸邮差要横过水盆去敲对岸的一扇门。船到了岸边还在晃，小邮差就没法从上面走下来。",
+      "社团借给她两艘看起来差不多的船。她等盆里的水静下来，把第一艘轻轻按向一边，对准盆边贴的一道斜线，再松手。它很快转正。帮忙的人伸手想接，它已经越过去，向另一边摇。等水重新静下来，林真用同一道斜线试第二艘。它也向中间回来，也越过去。接下来每一下都摆得小一点，终于停下来。",
+      "到了门口，船还得朝岸边低下一点，这样纸邮差的脚才能碰到门槛。林真让第二艘先停稳，再用细线把船上的一枚小配重往岸边拉。配重一动，船才朝她选的方向倾过去。她把这段又试了一遍。刚才是松手后看船怎么回正，这会儿是看她拉线时船肯不肯照着动。",
+      "下午，第一排有人问：“它真有信吗？”林真把擦干的小信塞回纸邮差腰边。小船到岸，停了一拍。她拉了一下细线，纸邮差正好朝那扇门低下身。"
     ],
-    "overallZh": "本篇用受控模型演示区分稳定性与操纵性的三个入门观察：受小扰动后最初是否有恢复趋势，后续运动幅度随时间如何发展，以及在明确操纵输入后模型怎样响应。三者相关但不是同一个问题；本演示不代表真实飞机的完整飞行稳定性、操纵品质或认证结果。",
+    "overallZh": "一号船很快回正，帮忙的人伸手想接。它又越过中间，摇向另一边。",
     "conceptNameZh": "稳定性与操纵性",
     "explanationParagraphsZh": [
-      "在航空入门语境中，静稳定关注模型受扰后最初的趋势，例如是否先朝原平衡状态方向恢复；动稳定还要继续看运动随时间是衰减、保持还是增大。第一次回正因此不能单独证明长期运动会收敛。",
-      "操纵性则关注明确控制输入后飞行器的响应。本故事另拍尾部操纵面偏转后的俯仰响应，目的只是把“没有持续指令时的扰动后运动”与“有意输入后的响应”分开观察，并不声称稳定性越强就一定越难操纵。"
+      "看系统的稳定性，先留意小扰动过后是否朝原位置转，再留意运动会怎样发展。两艘船一松手都先往中间回来，第二艘的后续摆动逐次收小。操纵性要另试。林真让船停稳后，用细线移动小配重，查看船会不会按她的输入方向倾斜。"
     ],
     "moduleZh": {
-      "intro": "把同一个模型场景拆成两个问题：松手以后它自己怎样运动，以及给出明确操纵指令后它怎样响应。",
-      "diagramTitle": "第一次朝原位回来，为什么还不能说明后面一定会稳定下来",
+      "intro": "把被推一下后的表现，与它接到操纵时的表现分开看。",
+      "diagramTitle": "小船回正和听从操纵的两个试验",
       "diagramSteps": [
-        "在稳定气流和相同俯仰支承条件下，让操纵面保持中立",
-        "把模型轻微偏离原位置并停稳后松手，观察最初运动方向",
-        "继续观察后续摆动幅度是减小、保持还是增大",
-        "重新回到中间附近后，给尾部操纵面一个明确的短指令",
-        "把扰动后的自行运动记录与操纵面指令后的响应分别保留"
+        "等水面静下来",
+        "给同样的小偏转",
+        "看先往哪边转",
+        "看接下来的摆幅",
+        "从稳定状态试一次操纵"
       ],
       "diagramStepNotes": [
-        "气流与可俯仰支承为这个气动教学演示提供必要条件。",
-        "先在偏离位置停稳，避免手施加的初始转动混入判断；松手后的初始趋势才是这里要观察的对象。",
-        "后续幅度发展属于随时间的动态表现，不能由第一次回正直接推出。",
-        "主动指令时操纵面实际发生偏转，响应不依赖操作者暗中继续推模型。",
-        "本例是虚构模型观察，不是FAA实测数据或真实整机飞行认证。"
+        "两次都等刚才的水波不再干扰。",
+        "把船沿同一斜线倾斜，松开手。",
+        "两艘船头一次都往中间回。",
+        "第一艘在这次观察中还摇着，第二艘的摆幅一次比一次小。",
+        "让第二艘停稳，拉动配重，观察船朝哪边倾。"
       ],
       "mapping": [
-        "A第一次回正 → 有初始恢复趋势，但观察期内摆动没有明显衰减。",
-        "B在这段记录里逐渐减小的摆动 → 本次观察中的衰减示意。",
-        "尾部操纵面转动 → 明确可见的主动控制输入。",
-        "两行场记板 → 把扰动试验和指令响应分开的拍摄记录。"
+        "松手时的起始转向 → 恢复趋势。",
+        "后来摆动收小、另试拉线 → 动态表现和对主动输入的响应。"
       ],
-      "boundary": "这是稳定气流中、受限俯仰自由度的模型教学演示，只用于区分初始恢复趋势、后续动态发展和明确控制输入后的响应。它不能代表真实飞机的全部纵向或横侧向运动，也不能作为飞行安全、操纵品质、稳定裕度或认证结论。稳定性与操纵性也不存在本篇可以普遍推出的“一个越强另一个必然越弱”关系。",
-      "reflection": "如果一个模型受扰后第一次朝原位置转回，但随后每次摆动都比前一次更大，只看第一次回正能否判断它最终会自行安定下来？"
+      "boundary": "这里观察的是模型小幅倾斜的表现。换载荷、换水况或改变倾斜幅度，需要重新观察。第一次回正只支持起始恢复趋势。",
+      "reflection": "两个桌面玩具从同样的小偏角松手。A 很快回中，之后摆幅不变；B 较慢回中，摆幅持续减小。各能判断什么？怎样另试拨动玩具的操纵片会朝哪方向走？"
     },
     "referencesZh": [
       {
@@ -19525,46 +19489,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持将受扰后的初始恢复趋势与运动随时间的发展区分开，并将明确操纵输入后的响应作为与稳定性不同的观察问题；不用于把模型演示外推成真实飞机认证。"
       }
     ],
-    "title": "The Nose Came Back the First Time, but the Camera Kept Rolling",
-    "summary": "The camera operator wants to stop when the model’s nose first turns back. Li Qiao keeps the camera rolling for a few more seconds and captures motion the first return did not reveal.",
+    "title": "Wait Until It Stops Rocking",
+    "summary": "The first boat comes upright so quickly that the helper reaches for it. It keeps going and swings the other way.",
     "storyParagraphs": [
-      "The aviation museum needs to reshoot a short clip for an exhibition screen that afternoon, and the crew has only forty minutes left. Two similar-looking foam models, A and B, sit in front of Li Qiao. The camera operator prefers A because as soon as it is released, its nose quickly turns back, making for a crisp shot. If that model is good enough, they can even start taking down the lighting rig early.",
-      "The model is mounted on the same support inside a transparent demonstration box. Its nose can rotate up and down, a motion called pitch, while a fan provides steady airflow. The tail control surface remains neutral. A staff member gently raises A's nose away from its original position, holds it still, and then releases it. A immediately turns back toward the original position. The camera operator is just about to stop recording when the nose passes through the middle and swings to the other side.",
-      "The camera keeps rolling. A swings back again, then crosses through once more, and during this demonstration observation period its amplitude does not noticeably decrease. Li Qiao replaces it with B, keeps the same support arrangement and airflow conditions, and raises the nose to the same small displaced angle, holds it still, and releases it. B also initially turns toward the original position and also passes through the middle, but each later oscillation becomes smaller. She keeps B's sequence for the final clip because the camera now shows both the initial direction of motion and how the motion develops afterward.",
-      "For the second sequence, B remains in the same apparatus and airflow and is returned near the middle position. Li Qiao no longer pushes it by hand. Instead, she uses the control stick to give a brief nose-up command. The camera first captures the tail control surface visibly deflecting through a small angle, followed by the model’s nose rotating upward; when the command ends, the control surface returns to neutral. She asks the camera operator to keep this sequence from the moment the control surface begins moving and to edit it separately from the earlier release shot.",
-      "Filming the two sequences separately costs more than ten extra minutes, and the camera operator has to reset the framing once, so the plan to take down the lights early is abandoned. At wrap, the slate carries two lines: “gentle push—release” and “control input—response.” Li Qiao clips it to B's demonstration stand. The camera operator checks the time. “Still enough for the next shot.”"
+      "The little boat tipped. A letter slipped off the paper postman’s hat into the basin. Lena leaned over the stage to fish it out with a tissue. In the show, the postman had to cross the basin and knock on a door at the far bank. If the boat was still rocking when it got there, the postman wouldn’t be able to step off.",
+      "The troupe had lent her two boats that looked much the same. She waited for the water to settle, leaned the first boat to match a slanted mark on the side of the basin, then let go. It came upright so fast that her helper reached for it. It kept going and swung the other way. When the ripples had gone, Lena used the same mark to try the second boat. It leaned back towards the middle and swung past it, too. Each swing after that was smaller, until the boat settled.",
+      "At the door, the boat still had to lean ashore a little so the postman’s paper feet could reach the step. Lena waited for the second boat to settle. She pulled a cord to slide a small weight across the deck towards the bank. As the weight moved, she saw the boat lean the way she wanted. She tried that part again. Earlier she’d watched what the boat did after she let go. This time she wanted to see how it moved when she pulled.",
+      "That afternoon, someone in the front row asked, “Has he really got a letter?” Lena tucked the little dried envelope into the postman’s belt. The boat reached the bank and paused. Lena pulled the cord, and the postman bowed just far enough towards the door."
     ],
-    "overall": "This article uses a controlled model demonstration to separate three introductory observations about stability and control: whether a model initially tends to return after a small disturbance, how the amplitude of its motion develops over time, and how it responds after a deliberate control input. These are related but not identical questions. The demonstration does not represent the complete stability, handling qualities, or certification of a real aircraft.",
+    "overall": "The first boat comes upright so quickly that the helper reaches for it. It keeps going and swings the other way.",
     "conceptName": "Stability and control",
     "explanationParagraphs": [
-      "In an introductory aviation context, static stability concerns the initial tendency after a disturbance, such as whether the model first moves back toward its original equilibrium. Dynamic stability requires continuing to observe whether the motion decreases, remains constant, or grows over time. An initial return therefore does not by itself prove that the longer-term motion will converge.",
-      "Controllability concerns the response to an explicit control input. The story separately films the pitch response following a tail-control-surface deflection so that uncommanded motion after a disturbance can be observed separately from deliberate commanded response. It does not claim that greater stability necessarily means poorer controllability."
+      "To check stability, first observe whether a small disturbance is followed by motion back towards the original position, then watch what happens over time. Both boats first move back towards the middle. The second boat’s later swings get smaller. The response to a command takes a separate observation. From rest, Lena moves a small weight with a cord to see whether the boat leans in the direction she intended."
     ],
     "module": {
-      "intro": "Split the same model scene into two questions: what it does on its own after release, and how it responds after an explicit control command.",
-      "diagramTitle": "Why Turning Back Once Does Not Yet Show That the Later Motion Will Settle",
+      "intro": "Observe what happens after a push and what happens after a chosen command.",
+      "diagramTitle": "Two ways to see how the little boat moves",
       "diagramSteps": [
-        "With steady airflow and the same pitch-support conditions, keep the control surface neutral",
-        "Displace the model slightly, hold it still, then release it and observe the initial direction of motion",
-        "Continue watching whether subsequent oscillation amplitudes decrease, stay similar, or grow",
-        "Return the model near the middle position and give the tail control surface an explicit short command",
-        "Keep the post-disturbance free-motion record separate from the response following the control-surface command"
+        "Let the water settle",
+        "Give each boat the same small tilt",
+        "Watch the initial movement",
+        "Watch how the swings develop",
+        "From rest, try a command"
       ],
       "diagramStepNotes": [
-        "Steady airflow and a support that permits pitch motion provide the necessary conditions for this aerodynamic teaching demonstration.",
-        "Hold the model still at the displaced position so a turn imparted by hand does not determine its first movement; observe the tendency after release.",
-        "How amplitude develops afterward is a time-dependent dynamic behavior and cannot be inferred from the first return alone.",
-        "During the commanded test, the control surface visibly deflects, so the response does not depend on an operator secretly continuing to push the model.",
-        "This is a fictional model observation, not FAA measured data or certification of a real aircraft."
+        "Let ripples from an earlier trial die away.",
+        "Tilt each boat to the same mark and let go.",
+        "Both boats initially turn back towards upright.",
+        "The first is still rocking during the observation. The second’s swings get smaller.",
+        "When the second boat settles, pull the weight and see which way it leans."
       ],
       "mapping": [
-        "A's first return → an initial restoring tendency while its oscillation does not noticeably decay during the observation period.",
-        "B's oscillations shrinking during this recording → an illustration of decay within the observation period.",
-        "Tail control-surface movement → an explicit, visible control input.",
-        "Two lines on the slate → a filming record that separates the disturbance test from the commanded-response sequence."
+        "Initial movement after release → The restoring tendency.",
+        "Later swings, then a separate pull on the cord → The motion over time and the response to a command."
       ],
-      "boundary": "This is a teaching demonstration using steady airflow and a model with constrained pitch freedom. It is only intended to distinguish initial restoring tendency, subsequent dynamic development, and response to an explicit control input. It does not represent all longitudinal or lateral-directional motion of a real aircraft and cannot establish flight safety, handling qualities, stability margins, or certification. The article also does not support any universal claim that stronger stability must imply weaker controllability.",
-      "reflection": "If a model first turns back toward its original position after a disturbance but each later oscillation becomes larger than the previous one, can the first return alone show that it will eventually settle on its own?"
+      "boundary": "This compares the models after a small tilt. A different load, water condition or size of disturbance needs its own observation. Coming back upright once only shows the initial tendency.",
+      "reflection": "Two upright toys are released from the same small tilt. A comes back faster, but its swings stay the same size. B comes back more slowly and its swings keep getting smaller. What can you tell about each? How would you separately test a command given to one toy?"
     },
     "references": [
       {
@@ -19591,10 +19551,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using 13 perspectives; four actual ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The aviation museum needs to reshoot a short clip for an exhibition screen that afternoon, and the crew has only forty minutes left. Two similar-looking foam models, A and B, sit in front of Li Qiao. The camera operator prefers A because as soon as it is released, its nose quickly turns back, making for a crisp shot. If that model is good enough, they can even start taking down the lighting rig early.\n\nThe model is mounted on the same support inside a transparent demonstration box. Its nose can rotate up and down, a motion called pitch, while a fan provides steady airflow. The tail control surface remains neutral. A staff member gently raises A's nose away from its original position, holds it still, and then releases it. A immediately turns back toward the original position. The camera operator is just about to stop recording when the nose passes through the middle and swings to the other side.\n\nThe camera keeps rolling. A swings back again, then crosses through once more, and during this demonstration observation period its amplitude does not noticeably decrease. Li Qiao replaces it with B, keeps the same support arrangement and airflow conditions, and raises the nose to the same small displaced angle, holds it still, and releases it. B also initially turns toward the original position and also passes through the middle, but each later oscillation becomes smaller. She keeps B's sequence for the final clip because the camera now shows both the initial direction of motion and how the motion develops afterward.\n\nFor the second sequence, B remains in the same apparatus and airflow and is returned near the middle position. Li Qiao no longer pushes it by hand. Instead, she uses the control stick to give a brief nose-up command. The camera first captures the tail control surface visibly deflecting through a small angle, followed by the model’s nose rotating upward; when the command ends, the control surface returns to neutral. She asks the camera operator to keep this sequence from the moment the control surface begins moving and to edit it separately from the earlier release shot.\n\nFilming the two sequences separately costs more than ten extra minutes, and the camera operator has to reset the framing once, so the plan to take down the lights early is abandoned. At wrap, the slate carries two lines: “gentle push—release” and “control input—response.” Li Qiao clips it to B's demonstration stand. The camera operator checks the time. “Still enough for the next shot.”",
-    "storyBodyZh": "航空展馆下午要补拍一段展屏短片，摄制组只剩四十分钟。李乔面前有A、B两架外形相近的泡沫模型，摄影师喜欢A，因为它一松手就很快把机头转回来，画面干脆。要是这架就够用，他们还能提前收掉灯架。\n\n模型装在透明演示箱里的同一套支承上，机头可以上下转动，这种运动叫俯仰。风扇持续提供稳定气流。尾部操纵面保持中立。工作人员把A的机头从原来的位置轻轻抬起，停稳后再松手，A马上朝原位置转回。摄影师刚想停机，机头已经越过中间，摆向另一边。\n\n镜头继续拍。A又摆回来，再越过去，在这段示意观察时间里幅度没有明显收小。李乔换上B，保持同样的支承方式和气流条件，把机头抬到相同的小偏离角，停稳后再松手。B也最初朝原位置转回，也会越过中间，但随后的摆动一次比一次小。她把B的这一段留作成片，因为镜头现在既拍到了最初往哪边转，也拍到了后面的运动怎样发展。\n\n第二段拍摄时，B仍放在同一装置和气流中，并重新回到中间附近。李乔不再用手推，而是用控制杆给出一个短促的抬头指令。镜头先拍到尾部操纵面明确转过一个小角度，随后机头向上转动；指令结束后，操纵面回到中立。她让摄影师把这段从操纵面动作开始保留，和前面的松手镜头分开剪。\n\n分成两次拍摄多花了十几分钟，摄影师还重新调了一次机位，提前收灯的计划没实现。收工时，场记板上留下两行字：“轻推—松手”和“拨杆—响应”。李乔把它夹在B模型的演示架上，摄影师看了一眼时间：“还够下一条。”",
-    "explanation": "In an introductory aviation context, static stability concerns the initial tendency after a disturbance, such as whether the model first moves back toward its original equilibrium. Dynamic stability requires continuing to observe whether the motion decreases, remains constant, or grows over time. An initial return therefore does not by itself prove that the longer-term motion will converge.\n\nControllability concerns the response to an explicit control input. The story separately films the pitch response following a tail-control-surface deflection so that uncommanded motion after a disturbance can be observed separately from deliberate commanded response. It does not claim that greater stability necessarily means poorer controllability.",
-    "explanationZh": "在航空入门语境中，静稳定关注模型受扰后最初的趋势，例如是否先朝原平衡状态方向恢复；动稳定还要继续看运动随时间是衰减、保持还是增大。第一次回正因此不能单独证明长期运动会收敛。\n\n操纵性则关注明确控制输入后飞行器的响应。本故事另拍尾部操纵面偏转后的俯仰响应，目的只是把“没有持续指令时的扰动后运动”与“有意输入后的响应”分开观察，并不声称稳定性越强就一定越难操纵。"
+    "storyBody": "The little boat tipped. A letter slipped off the paper postman’s hat into the basin. Lena leaned over the stage to fish it out with a tissue. In the show, the postman had to cross the basin and knock on a door at the far bank. If the boat was still rocking when it got there, the postman wouldn’t be able to step off.\n\nThe troupe had lent her two boats that looked much the same. She waited for the water to settle, leaned the first boat to match a slanted mark on the side of the basin, then let go. It came upright so fast that her helper reached for it. It kept going and swung the other way. When the ripples had gone, Lena used the same mark to try the second boat. It leaned back towards the middle and swung past it, too. Each swing after that was smaller, until the boat settled.\n\nAt the door, the boat still had to lean ashore a little so the postman’s paper feet could reach the step. Lena waited for the second boat to settle. She pulled a cord to slide a small weight across the deck towards the bank. As the weight moved, she saw the boat lean the way she wanted. She tried that part again. Earlier she’d watched what the boat did after she let go. This time she wanted to see how it moved when she pulled.\n\nThat afternoon, someone in the front row asked, “Has he really got a letter?” Lena tucked the little dried envelope into the postman’s belt. The boat reached the bank and paused. Lena pulled the cord, and the postman bowed just far enough towards the door.",
+    "storyBodyZh": "小木船一歪，纸邮差帽子上的信就掉进了水盆。林真趴在剧社的台边，拿纸巾去捞。这场戏里，纸邮差要横过水盆去敲对岸的一扇门。船到了岸边还在晃，小邮差就没法从上面走下来。\n\n社团借给她两艘看起来差不多的船。她等盆里的水静下来，把第一艘轻轻按向一边，对准盆边贴的一道斜线，再松手。它很快转正。帮忙的人伸手想接，它已经越过去，向另一边摇。等水重新静下来，林真用同一道斜线试第二艘。它也向中间回来，也越过去。接下来每一下都摆得小一点，终于停下来。\n\n到了门口，船还得朝岸边低下一点，这样纸邮差的脚才能碰到门槛。林真让第二艘先停稳，再用细线把船上的一枚小配重往岸边拉。配重一动，船才朝她选的方向倾过去。她把这段又试了一遍。刚才是松手后看船怎么回正，这会儿是看她拉线时船肯不肯照着动。\n\n下午，第一排有人问：“它真有信吗？”林真把擦干的小信塞回纸邮差腰边。小船到岸，停了一拍。她拉了一下细线，纸邮差正好朝那扇门低下身。",
+    "explanation": "To check stability, first observe whether a small disturbance is followed by motion back towards the original position, then watch what happens over time. Both boats first move back towards the middle. The second boat’s later swings get smaller. The response to a command takes a separate observation. From rest, Lena moves a small weight with a cord to see whether the boat leans in the direction she intended.",
+    "explanationZh": "看系统的稳定性，先留意小扰动过后是否朝原位置转，再留意运动会怎样发展。两艘船一松手都先往中间回来，第二艘的后续摆动逐次收小。操纵性要另试。林真让船停稳后，用细线移动小配重，查看船会不会按她的输入方向倾斜。"
   },
   {
     "id": "0716-drag",
@@ -19604,87 +19564,79 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Motor vehicles ships and aircraft",
     "fieldTitleZh": "机动车、船舶与航空器",
     "mode": "mechanism-explainer",
-    "titleZh": "草图上的“×2”被划掉了",
-    "title": "The “×2” on the Sketch Was Crossed Out",
-    "summaryZh": "园区接驳车想加快一段路线，车顶展示牌的支架也要重新考虑。有人估计速度翻倍，受风也只翻倍，周恺于是把小模型放上测试架。",
-    "summary": "The shuttle team wants to speed up part of its route, which means reconsidering the roof-sign support. Someone expects twice the speed to mean twice the air load, so Zhou Kai puts a small model on the test rig.",
+    "titleZh": "第二个圆点贴在哪儿",
+    "title": "Where Does the Second Dot Go?",
+    "summaryZh": "风快一倍，表针会走到两倍吗？陈桃把第二个圆点捏在手里，还没来得及贴。",
+    "summary": "If the air moves twice as fast, will the needle go twice as far? Ruby has the second dot ready to stick on.",
     "storyParagraphsZh": [
-      "周末活动要用电动接驳车在园区里来回接送来宾。运营同事想把一段空旷直路的速度提高一点，好让每圈少等几分钟，可车顶刚装上新的展示牌。周恺正在改支架图，听见“速度差不多翻倍”时停了笔：牌子没变，但迎面空气的作用会不会也只是多一倍？",
-      "旧路线一直较慢，原支架在那种使用条件下没有给他们添过麻烦，所以按原经验往上估并不奇怪。工作台上正好有一块同形状的小模型，周恺把它以同一姿态固定在简化风流测试架上。第一档稳定气流相对模型约10 m/s时，测力指针停在约5 N。",
-      "有人顺口说：“那20 m/s，大概10 N吧。”第二档把相对空气速度调到约20 m/s，模型的位置和姿态没有改变，指针却慢慢停在约20 N。周恺又回到第一档，读数仍在约5 N附近。速度只是变成两倍，眼前这个空气阻力却接近原来的四倍。草图上的“×2”被他划掉了。",
-      "这组小模型读数没有替他决定实车支架尺寸，却已经足够推翻今天那条线性估算。周恺把提速方案在运营表上圈出来，先保留原来的较慢路线，再把车顶展示牌的高速使用条件交回设计端核算。运营少省几分钟，但支架方案不再建立在“速度翻倍、空气作用也只翻倍”的猜测上。",
-      "散会时，运营同事拿走了修改后的路线表。周恺收起模型，盒盖上贴着两张纸：“约10 m/s—约5 N”“约20 m/s—约20 N”。刚才那行“10 N”的铅笔字还留在草图上，只是被一道横线穿了过去。"
+      "骑行活动快开门，大家正往教室里搬纸车。陈明只差一张展牌。他把演示车摆在风扇前，车尾抵着测力表的杆。纸车顶上的小旗直直地朝后。他给风力表的低档读数贴了一个圆点。妹妹陈桃问，下一档风要是快一倍，圆点是不是也贴到两倍的地方？",
+      "陈明让她先别贴。他让两档的车头都朝着风扇。车轮能在槽里前后滑，风一吹，往后的力只由测力表的杆顶住。第一档风速大约是每秒 3 米，测力表停在约 0.1 牛。他把风调到每秒约 6 米，表针经过陈桃准备贴圆点的地方，又往前走了一截，停在约 0.4 牛。",
+      "陈明调回第一档，表针也回到 0.1 左右。陈桃攥着那个还没贴的圆点，看了一眼这两档的风速。车和迎风的那一面都没有动，风速是原来的两倍，测到的力却接近四倍。她在展牌上写下两档读数，给圆点换了地方。",
+      "下午，一个小孩站到风扇旁，扶了扶刚要被吹走的帽沿。还没等表针走到第二个点，他先用手指按住了展牌。"
     ],
     "storyParagraphs": [
-      "A weekend event will use an electric shuttle to carry visitors around the site. The operations team wants to raise the speed on one open stretch so each circuit takes a few minutes less, but a new display sign has just been mounted on the roof. Zhou Kai is revising the support drawing when he hears that the speed would “roughly double” and stops writing: the sign is unchanged, but will the force from the oncoming air simply double too?",
-      "The old route has always been slower, and the original support has not caused trouble under those conditions, so extrapolating from past experience does not seem unreasonable. There happens to be a small model of the same shape on the workbench. Zhou Kai fixes it at the same attitude on a simplified airflow test rig. With the first steady airflow setting at a relative airspeed of about 10 m/s, the force indicator settles at about 5 N.",
-      "Someone says casually, “Then at 20 m/s, maybe around 10 N.” The second setting raises the relative airspeed to about 20 m/s. The model stays in the same position and attitude, but the indicator slowly settles near 20 N. Zhou Kai returns to the first setting and again sees about 5 N. The speed has only doubled, yet this air-drag force is close to four times as large. He crosses out the “×2” on the sketch.",
-      "Those small-model readings do not tell him what dimensions the full-size vehicle support should have, but they are enough to overturn today's linear estimate. Zhou Kai circles the speed-up proposal on the operations sheet, keeps the original slower route for now, and sends the high-speed operating condition for the roof sign back to the design team for calculation. Operations gives up a few minutes of potential time savings, but the support plan is no longer based on the guess that doubling speed merely doubles the air load.",
-      "At the end of the meeting, the operations colleague takes the revised route sheet. Zhou Kai packs away the model and sticks two labels on the box: “about 10 m/s—about 5 N” and “about 20 m/s—about 20 N.” The penciled “10 N” is still visible on the sketch, with a single line drawn through it."
+      "People were still carrying model vehicles into the classroom for the cycling fair. Elliot had just one display card left to finish. He set the little cart in front of the fan, with its back against the rod of the force gauge. The paper flag on its roof stuck straight out behind it. He marked the low reading on the force gauge with a dot. His sister Ruby asked if they should put the next dot at twice the reading if the wind was twice as fast.",
+      "Elliot asked her to wait. He kept the cart facing the fan for both readings. The wheels could roll back and forth in their tracks. When the fan blew, the gauge’s rod was the only thing stopping the cart from rolling back. At about three metres per second, the gauge settled near 0.1 newtons. He turned the fan up to about six metres per second. The needle went past where Ruby was about to put the dot. It stopped near 0.4.",
+      "Elliot switched back to the first setting and the needle returned to about 0.1. Ruby still had the second dot in her hand. The cart had stayed put, facing the same way. Twice the speed had produced nearly four times the force. She wrote down both readings on the display and moved the dot.",
+      "That afternoon a child held on to the brim of his hat beside the fan. Before the needle reached the second dot, he put a finger on the display card to stop it blowing away."
     ],
-    "overallZh": "本篇用一个教学风流比较说明阻力与运输效率中的一个入口：在空气密度、阻力系数和匹配参考面积保持不变时，空气阻力与相对空气速度的平方成正比。这个平方关系只描述空气阻力分量，不能直接变成实车支架载荷、整车总阻力或总能耗结论。",
-    "overall": "This article uses a teaching airflow comparison to introduce one aspect of drag and transport efficiency: when air density, drag coefficient, and the matching reference area remain unchanged, aerodynamic drag is proportional to the square of relative airspeed. This squared relationship describes only the aerodynamic-drag component and cannot be converted directly into a full-size support load, total vehicle resistance, or total energy-use conclusion.",
+    "overallZh": "风快一倍，表针会走到两倍吗？陈桃把第二个圆点捏在手里，还没来得及贴。",
+    "overall": "If the air moves twice as fast, will the needle go twice as far? Ruby has the second dot ready to stick on.",
     "conceptNameZh": "阻力与运输效率",
     "conceptName": "Drag and transport efficiency",
     "explanationParagraphsZh": [
-      "常见空气阻力表达式为D=CdρV²A/2：D是阻力，ρ是空气密度，V是物体相对空气的速度，A是参考面积，Cd是与所选参考面积配套使用的阻力系数。若ρ、Cd和A保持不变，速度翻倍会使空气阻力变为四倍。",
-      "最小示例：同一物体在相同条件下，若15 m/s时空气阻力为8 N，那么30 m/s时按平方关系为8×(30/15)²=32 N。这个计算只针对阻力分量，不表示总功率、行程能量或整车能耗也必然四倍。"
+      "空气阻力随物体和空气的相对速度而变。在空气密度、参考面积和阻力系数接近不变时，阻力与相对速度的平方成正比。从每秒约 3 米到约 6 米，速度变成两倍，测到的力从约 0.1 牛变成 0.4 牛，接近四倍。静止的车遇到风，同样存在相对速度。"
     ],
     "explanationParagraphs": [
-      "A common aerodynamic-drag expression is D=CdρV²A/2. D is drag, ρ is air density, V is speed relative to the air, A is the reference area, and Cd is the drag coefficient defined using that reference area. If ρ, Cd, and A remain unchanged, doubling speed makes aerodynamic drag four times as large.",
-      "Minimal example: for the same object under the same conditions, if drag is 8 N at 15 m/s, then at 30 m/s the squared relationship gives 8×(30/15)²=32 N. This calculation applies only to the drag component; it does not mean total power, trip energy, or whole-vehicle energy use must also quadruple."
+      "Air drag depends on the speed of the object relative to the air. When air density, reference area and drag coefficient are approximately constant, the force is proportional to the square of that speed. Here the air speed doubles from about 3 to 6 metres per second. The force rises from about 0.1 to 0.4 newtons, close to four times as much. A stationary cart in a wind still has a speed relative to the air."
     ],
     "moduleZh": {
-      "intro": "固定物体和气流比较条件，只改变相对空气速度，观察为什么阻力不能按速度线性放大。",
-      "diagramTitle": "速度翻倍时，为什么5牛不会只变成10牛",
+      "intro": "保持物件朝向与形状，比较两种迎面风速时的阻力读数。",
+      "diagramTitle": "表上的第二个圆点为什么离得远",
       "diagramSteps": [
-        "同一展示牌模型以固定姿态面对约10 m/s相对空气速度",
-        "教学测力读数约为5 N",
-        "保持模型、姿态和比较条件不变，把相对空气速度提高到约20 m/s",
-        "教学测力读数变为约20 N，约为原来的四倍",
-        "据此取消线性外推，并把真实高速支架方案留给独立工程评估"
+        "让小车对准迎面风",
+        "看第一档",
+        "换到两倍风速",
+        "再读阻力",
+        "回到原档复查"
       ],
       "diagramStepNotes": [
-        "这里的速度是模型相对空气的速度；模型的形状和姿态固定。",
-        "5 N是本故事的教学虚构读数，不是实车测量。",
-        "平方比较保持空气密度ρ、阻力系数Cd与匹配参考面积A不变；现实Cd可能随流动状态变化。",
-        "20/10=2，平方是4；5×4=20 N，和示意读数一致。",
-        "这次比较能否定简单的×2估算，不能直接确定实车支架载荷或整车能耗。"
+        "小车固定，迎风面不改变。",
+        "每秒约 3 米时，测力表约为 0.1 牛。",
+        "调到每秒约 6 米，只在演示中换风速。",
+        "新读数约 0.4 牛，约为前值的四倍。",
+        "回到第一档，表针约回到 0.1 牛。"
       ],
       "mapping": [
-        "路线提速建议 → 让相对空气速度发生变化的实际决策。",
-        "约5 N与约20 N → 同一教学模型在可比条件下的阻力变化。",
-        "被划掉的“×2” → 线性直觉被平方关系取代。",
-        "保留较慢路线 → 在完整设计核算前付出的运营时间代价。"
+        "迎面风速 → 相对空气的速度。",
+        "测力表的牛顿读数 → 在这个布置下的空气阻力。"
       ],
-      "boundary": "本篇只讨论空气阻力。平方比例成立的比较要求ρ、Cd和匹配的参考面积A保持不变，并以物体相对空气的速度V计算。现实流动条件变化可能改变Cd；缩比模型读数不能直接外推为全尺寸支架载荷，也不能由空气阻力四倍推出整车总阻力、总功率、油耗或行程能量必然四倍。",
-      "reflection": "同一物体在15 m/s相对空气速度下的阻力为8 N。若ρ、Cd、A不变，速度提高到22.5 m/s，阻力应是多少？为什么不能只把8 N乘以1.5？"
+      "boundary": "阻力系数会随流动情况、物件姿态等变化。空气阻力只是运输能耗的一部分，完整行程还涉及滚动、坡度、速度变化及实际路线。",
+      "reflection": "两次演示用同一车型、姿态和迎风面，相对空气速度从 4 到 8 米每秒。若密度与阻力系数相近，阻力怎么变？能用这个结果直接算完一段骑行的总能量吗？"
     },
     "module": {
-      "intro": "Hold the object and airflow comparison conditions fixed, change only relative airspeed, and observe why drag cannot be scaled linearly with speed.",
-      "diagramTitle": "When Speed Doubles, Why Doesn't 5 Newtons Simply Become 10?",
+      "intro": "Keep the shape and the way it faces the flow the same, then compare the force at two wind speeds.",
+      "diagramTitle": "Why the second dot is farther along the scale",
       "diagramSteps": [
-        "Expose the same display-sign model at a fixed attitude to a relative airspeed of about 10 m/s",
-        "The teaching force reading is about 5 N",
-        "Keep the model, attitude, and comparison conditions unchanged and raise relative airspeed to about 20 m/s",
-        "The teaching force reading becomes about 20 N, roughly four times the original value",
-        "Cancel the linear extrapolation and leave the real high-speed support design to a separate engineering assessment"
+        "Face the cart into the airflow",
+        "Read the first setting",
+        "Double the air speed",
+        "Check the new force",
+        "Check the first setting again"
       ],
       "diagramStepNotes": [
-        "The speed is relative to the air; the model’s shape and attitude are fixed.",
-        "The 5 N value is a fictional teaching reading, not a full-size vehicle measurement.",
-        "The squared comparison holds air density ρ, drag coefficient Cd, and matching reference area A fixed. In reality, Cd may change with flow conditions.",
-        "20/10=2, whose square is 4; 5×4=20 N, matching the illustrative reading.",
-        "The comparison rejects the simple ×2 estimate; it does not determine the full-size support load or whole-vehicle energy use."
+        "The cart stays in place and faces the same way.",
+        "The force is about 0.1 newtons at about 3 metres of airflow per second.",
+        "Turn the fan up to about 6 metres per second, keeping the cart as it was.",
+        "The gauge reads about 0.4 newtons, close to four times the first reading.",
+        "Return to the first setting and check for the original reading."
       ],
       "mapping": [
-        "Route speed-up proposal → the real decision that changes relative airspeed.",
-        "About 5 N and about 20 N → the change in drag for the same teaching model under comparable conditions.",
-        "Crossed-out “×2” → the linear intuition replaced by the squared relationship.",
-        "Keeping the slower route → the operational time cost paid while the complete design is reassessed."
+        "Wind speed towards the fixed cart → Speed relative to the air.",
+        "Force gauge in newtons → Air drag in this demonstration."
       ],
-      "boundary": "This article discusses aerodynamic drag only. The squared scaling comparison requires ρ, Cd, and the matching reference area A to remain unchanged and uses the object's speed V relative to the air. Changes in real flow conditions can change Cd. Small-scale model readings cannot be directly extrapolated into full-size support loads, and a fourfold increase in aerodynamic drag does not imply that total vehicle resistance, total power, fuel use, or trip energy must also increase fourfold.",
-      "reflection": "The same object has 8 N of drag at a relative airspeed of 15 m/s. If ρ, Cd, and A remain unchanged, what is its drag at 22.5 m/s, and why is multiplying 8 N by 1.5 insufficient?"
+      "boundary": "The drag coefficient can change with the flow or with how an object faces it. The total energy for a ride also depends on rolling, hills, changes in speed and the actual route.",
+      "reflection": "A bicycle model faces the same way with the same area towards the wind. Its speed relative to air rises from 4 to 8 metres per second. If air density and the drag coefficient stay about the same, what happens to drag? Could you use that alone to find the total energy for a ride?"
     },
     "referencesZh": [
       {
@@ -19718,10 +19670,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One editor using13 perspectives;four actual ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "A weekend event will use an electric shuttle to carry visitors around the site. The operations team wants to raise the speed on one open stretch so each circuit takes a few minutes less, but a new display sign has just been mounted on the roof. Zhou Kai is revising the support drawing when he hears that the speed would “roughly double” and stops writing: the sign is unchanged, but will the force from the oncoming air simply double too?\n\nThe old route has always been slower, and the original support has not caused trouble under those conditions, so extrapolating from past experience does not seem unreasonable. There happens to be a small model of the same shape on the workbench. Zhou Kai fixes it at the same attitude on a simplified airflow test rig. With the first steady airflow setting at a relative airspeed of about 10 m/s, the force indicator settles at about 5 N.\n\nSomeone says casually, “Then at 20 m/s, maybe around 10 N.” The second setting raises the relative airspeed to about 20 m/s. The model stays in the same position and attitude, but the indicator slowly settles near 20 N. Zhou Kai returns to the first setting and again sees about 5 N. The speed has only doubled, yet this air-drag force is close to four times as large. He crosses out the “×2” on the sketch.\n\nThose small-model readings do not tell him what dimensions the full-size vehicle support should have, but they are enough to overturn today's linear estimate. Zhou Kai circles the speed-up proposal on the operations sheet, keeps the original slower route for now, and sends the high-speed operating condition for the roof sign back to the design team for calculation. Operations gives up a few minutes of potential time savings, but the support plan is no longer based on the guess that doubling speed merely doubles the air load.\n\nAt the end of the meeting, the operations colleague takes the revised route sheet. Zhou Kai packs away the model and sticks two labels on the box: “about 10 m/s—about 5 N” and “about 20 m/s—about 20 N.” The penciled “10 N” is still visible on the sketch, with a single line drawn through it.",
-    "storyBodyZh": "周末活动要用电动接驳车在园区里来回接送来宾。运营同事想把一段空旷直路的速度提高一点，好让每圈少等几分钟，可车顶刚装上新的展示牌。周恺正在改支架图，听见“速度差不多翻倍”时停了笔：牌子没变，但迎面空气的作用会不会也只是多一倍？\n\n旧路线一直较慢，原支架在那种使用条件下没有给他们添过麻烦，所以按原经验往上估并不奇怪。工作台上正好有一块同形状的小模型，周恺把它以同一姿态固定在简化风流测试架上。第一档稳定气流相对模型约10 m/s时，测力指针停在约5 N。\n\n有人顺口说：“那20 m/s，大概10 N吧。”第二档把相对空气速度调到约20 m/s，模型的位置和姿态没有改变，指针却慢慢停在约20 N。周恺又回到第一档，读数仍在约5 N附近。速度只是变成两倍，眼前这个空气阻力却接近原来的四倍。草图上的“×2”被他划掉了。\n\n这组小模型读数没有替他决定实车支架尺寸，却已经足够推翻今天那条线性估算。周恺把提速方案在运营表上圈出来，先保留原来的较慢路线，再把车顶展示牌的高速使用条件交回设计端核算。运营少省几分钟，但支架方案不再建立在“速度翻倍、空气作用也只翻倍”的猜测上。\n\n散会时，运营同事拿走了修改后的路线表。周恺收起模型，盒盖上贴着两张纸：“约10 m/s—约5 N”“约20 m/s—约20 N”。刚才那行“10 N”的铅笔字还留在草图上，只是被一道横线穿了过去。",
-    "explanation": "A common aerodynamic-drag expression is D=CdρV²A/2. D is drag, ρ is air density, V is speed relative to the air, A is the reference area, and Cd is the drag coefficient defined using that reference area. If ρ, Cd, and A remain unchanged, doubling speed makes aerodynamic drag four times as large.\n\nMinimal example: for the same object under the same conditions, if drag is 8 N at 15 m/s, then at 30 m/s the squared relationship gives 8×(30/15)²=32 N. This calculation applies only to the drag component; it does not mean total power, trip energy, or whole-vehicle energy use must also quadruple.",
-    "explanationZh": "常见空气阻力表达式为D=CdρV²A/2：D是阻力，ρ是空气密度，V是物体相对空气的速度，A是参考面积，Cd是与所选参考面积配套使用的阻力系数。若ρ、Cd和A保持不变，速度翻倍会使空气阻力变为四倍。\n\n最小示例：同一物体在相同条件下，若15 m/s时空气阻力为8 N，那么30 m/s时按平方关系为8×(30/15)²=32 N。这个计算只针对阻力分量，不表示总功率、行程能量或整车能耗也必然四倍。"
+    "storyBody": "People were still carrying model vehicles into the classroom for the cycling fair. Elliot had just one display card left to finish. He set the little cart in front of the fan, with its back against the rod of the force gauge. The paper flag on its roof stuck straight out behind it. He marked the low reading on the force gauge with a dot. His sister Ruby asked if they should put the next dot at twice the reading if the wind was twice as fast.\n\nElliot asked her to wait. He kept the cart facing the fan for both readings. The wheels could roll back and forth in their tracks. When the fan blew, the gauge’s rod was the only thing stopping the cart from rolling back. At about three metres per second, the gauge settled near 0.1 newtons. He turned the fan up to about six metres per second. The needle went past where Ruby was about to put the dot. It stopped near 0.4.\n\nElliot switched back to the first setting and the needle returned to about 0.1. Ruby still had the second dot in her hand. The cart had stayed put, facing the same way. Twice the speed had produced nearly four times the force. She wrote down both readings on the display and moved the dot.\n\nThat afternoon a child held on to the brim of his hat beside the fan. Before the needle reached the second dot, he put a finger on the display card to stop it blowing away.",
+    "storyBodyZh": "骑行活动快开门，大家正往教室里搬纸车。陈明只差一张展牌。他把演示车摆在风扇前，车尾抵着测力表的杆。纸车顶上的小旗直直地朝后。他给风力表的低档读数贴了一个圆点。妹妹陈桃问，下一档风要是快一倍，圆点是不是也贴到两倍的地方？\n\n陈明让她先别贴。他让两档的车头都朝着风扇。车轮能在槽里前后滑，风一吹，往后的力只由测力表的杆顶住。第一档风速大约是每秒 3 米，测力表停在约 0.1 牛。他把风调到每秒约 6 米，表针经过陈桃准备贴圆点的地方，又往前走了一截，停在约 0.4 牛。\n\n陈明调回第一档，表针也回到 0.1 左右。陈桃攥着那个还没贴的圆点，看了一眼这两档的风速。车和迎风的那一面都没有动，风速是原来的两倍，测到的力却接近四倍。她在展牌上写下两档读数，给圆点换了地方。\n\n下午，一个小孩站到风扇旁，扶了扶刚要被吹走的帽沿。还没等表针走到第二个点，他先用手指按住了展牌。",
+    "explanation": "Air drag depends on the speed of the object relative to the air. When air density, reference area and drag coefficient are approximately constant, the force is proportional to the square of that speed. Here the air speed doubles from about 3 to 6 metres per second. The force rises from about 0.1 to 0.4 newtons, close to four times as much. A stationary cart in a wind still has a speed relative to the air.",
+    "explanationZh": "空气阻力随物体和空气的相对速度而变。在空气密度、参考面积和阻力系数接近不变时，阻力与相对速度的平方成正比。从每秒约 3 米到约 6 米，速度变成两倍，测到的力从约 0.1 牛变成 0.4 牛，接近四倍。静止的车遇到风，同样存在相对速度。"
   },
   {
     "id": "0716-redundancy",
@@ -19731,46 +19683,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Motor vehicles ships and aircraft",
     "fieldTitleZh": "机动车、船舶与航空器",
     "mode": "mechanism-explainer",
-    "titleZh": "灯亮以后，屏幕呢？",
-    "summaryZh": "交通体验馆开馆前，周屿要演练桌面小车的备用定位显示。主输入一断，备用指示灯亮了，屏幕却不再更新。",
+    "titleZh": "大屏停了，火车还在走",
+    "summaryZh": "大屏停在蓝站，车已经到了橙站。桌下备用平板还亮着，孩子们却看不见。",
     "storyParagraphsZh": [
-      "周末开放前，交通体验馆还差最后一项演练。桌面小车由独立驱动沿预设轨道缓慢前进，两路定位输入只负责把位置送到旁边的屏幕，不控制小车运动。周屿要确认，如果主定位输入突然中断，屏幕还能不能继续显示位置。第一遍模拟刚开始不久，他在一个已知参考位置断开主路，“收到备用输入”的指示灯亮了，屏幕上的位置却停住了。",
-      "实体小车没有停，仍沿轨道向前。它越过下一个已经标定好的参考点时，屏幕还留在断线前的位置。周屿顺着信号往后查，发现备用接收端确实还有输入，面板也知道备用端存在，但真正用于计算和更新位置的处理链仍在等已经断开的主路数据。两套接收端都在，并不等于必要功能已经被备用路径接过去。",
-      "他没有再加第三只接收器，而是和同事把已有备用输入接进故障识别和切换流程。这样一来，指定主路失去数据时，系统可以转到备用输入继续完成同一个位置功能。修改占掉了原本留给界面调试的时间，周末前还得重新跑完整段测试轨道。",
-      "第二次，小车仍从同一起点出发，沿相同轨道运行。到了同一个参考位置，周屿再次断开那条主输入；系统识别中断后转到备用路径。小车继续前进，每经过一个预设参考点，周屿都把轨道上的已知位置与系统最终输出逐一核对，直到整段行程结束。这个演练里，备用路径不只是亮了状态灯，而是在主路断开后继续完成了既定的位置输出功能。",
-      "收台时，周屿发现两路接收端后面仍连着同一块处理单元，便把这一项记进下一轮待查清单。盒盖搭在一边，小车重新接回主路。第二天值班的人来取设备，他把测试轨道也递过去：“交接时把这段一起跑完，看屏幕。”"
+      "小火车已经到了橙色的站台，屏幕上却还写着“蓝站”。车站馆的桌面模型才试跑到第二圈。几名先来试看的孩子等在栏杆外，麦宁答应他们看屏幕也能知道火车钻到哪儿。她刚按下大屏的暂停键，想看看备用的小平板能不能接上。平板明明还亮着，橙站的名字却没出现在观众面前。",
+      "她蹲到桌下，发现平板上已经写着“橙站”。小平板也能收到站名，可桌板挡住了。观众平时只看前面的大屏。大屏停在蓝站的时候，桌下这块屏幕亮着也没人能看见。",
+      "麦宁找来支架，先把大屏熄掉，把平板摆到栏杆前，从孩子们站的地方看了一眼。这次看得清。她请同事再跑一圈。过了蓝站，两人又停用大屏，站在栏杆边等。平板依次显示“橙站”和“绿站”，火车正好经过那两个颜色的台子。看见这两个站名，他们才把平板留在支架上。",
+      "两块屏幕的站名仍从桌角同一块面板发来。麦宁把这点告诉接班的人，约好闭馆后再查面板停了时会怎样。开门后，一个小孩站在蓝站前追问：“它钻到哪儿了？”麦宁指了指栏杆边的小屏幕。"
     ],
-    "overallZh": "冗余用相对独立的多种手段承担同一必要功能，独立性要针对具体故障核查。本例采用可切换主备：主输入中断后，备用输入须实际进入位置显示，最终输出再与独立参考核对。其他设计也可能并行工作，不都采用先停主路、再切备用的方式。",
+    "overallZh": "大屏停在蓝站，车已经到了橙站。桌下备用平板还亮着，孩子们却看不见。",
     "conceptNameZh": "安全冗余",
     "explanationParagraphsZh": [
-      "判断备用是否有效，不能只数组件或看状态灯。接收、故障识别、切换、处理和输出等必要环节，在指定故障后仍须履行各自作用；需要切换的环节须完成切换，不需要切换的共用处理器也必须继续正常工作。本例用预设轨道位置核对最终显示，不让主、备用两路读数互相投票决定谁正确。",
-      "一次成功的主路断开演练只说明该指定故障和测试条件下，备用路径完成了接管。两条路径仍可能共享处理器、软件、供电、维护条件或其他资源，从而受到共同原因影响；也不能凭这一次演练估算失效概率或推出完整车辆系统能容忍其他故障。"
+      "冗余是同一项功能有多条可用路径，使其中一条失效时还能由另一条继续。在展馆里，功能是让观众知道小火车在哪一站。平板收到正确的字样，但摆在桌底完成不了这件事。摆到栏杆前，并在大屏停用时核对后续站名，才表明它能接手这次问题。两屏仍共用站名面板，面板停了可能同时受影响。"
     ],
     "moduleZh": {
-      "intro": "先指定要容忍的主路故障，再沿完整功能链检查备用路径是否真的接管，并用独立参考核对最终输出。",
-      "diagramTitle": "为什么备用灯已经亮起，仍不能证明定位功能完成了冗余接管",
+      "intro": "先说清人需要得到什么，再检查其中一个部件停用时能不能继续做到。",
+      "diagramTitle": "备用屏亮了以后还要看什么",
       "diagramSteps": [
-        "让桌面小车沿预先标定的测试轨道运行，并记录轨道上的已知位置作为独立参考",
-        "在指定参考位置断开主定位输入，观察备用状态虽然出现但最终位置输出是否继续",
-        "沿接收、故障识别、切换、处理到最终位置输出逐段查找中断点",
-        "修正切换路径后，再断开同一主输入，让系统转到能力足够的备用输入",
-        "在完整测试行程中逐点核对备用路径下的最终位置输出与独立参考是否一致"
+        "定下需要的功能",
+        "停用主显示",
+        "看备用实际送到哪儿",
+        "把它摆到观众看得到处",
+        "复测并查共同依赖"
       ],
       "diagramStepNotes": [
-        "独立参考来自预设测试轨道，不依赖主、备用两路互相比较来决定真值。",
-        "这盏灯只表示收到备用端输入，不表示位置显示已切换或最终输出正确。",
-        "冗余涉及完整功能路径；只有第二个接收器，后续处理却未接入备用输入，仍不能保留本例的位置显示功能。",
-        "本例只模拟一条指定主输入断开，备用路径是否有足够能力也必须在该场景中实际核对。",
-        "一次成功演练不能证明共享处理、共享软件、供电或其他共同原因故障已经被覆盖。"
+        "观众能看清火车当前站名，尤其是在被模型挡住的时候。",
+        "大屏留在蓝站，火车已到橙站。",
+        "备用有对的站名，但被桌板挡住。",
+        "用支架把平板摆到栏杆前，从观众的位置看。",
+        "大屏停用后确认平板更新了橙站和绿站；两屏仍共用站名面板。"
       ],
       "mapping": [
-        "主定位输入 → 正常情况下承担定位功能的主要路径。",
-        "备用接收路径 → 在指定主路故障后候选接管同一定位功能的第二路径。",
-        "预设轨道参考点 → 独立于两条接收路径的已知位置参考。",
-        "最终位置输出继续与参考一致 → 本次指定故障下备用功能实际完成接管的证据。"
+        "观众实际看到正确站名 → 被保护的功能。",
+        "两块屏幕各可显示，同用一块面板 → 有条件的冗余和共同依赖。"
       ],
-      "boundary": "本篇只测试低风险台面演示中的位置显示：驱动独立于被测定位输入，不验证行驶、转向或制动安全。两组件、两图标或两不同读数不能自动证明冗余成立；两路读数矛盾时，仅靠两路本身不能确定谁正确。实际车辆、船舶和航空系统还需按适用标准分析路径独立性、故障检测与隔离、容量、适用切换及共因失效。本例不提供真实接线、运行或认证方法，也不从一次试验推导失效概率。",
-      "reflection": "如果这两路输入共用的处理单元失效，这次主输入断线演练能证明屏幕仍会显示正确位置吗？为什么？"
+      "boundary": "这次只验证了一个显示发生问题时另一个能继续。两块屏幕共用站名来源，来源停用时可能都无法更新。",
+      "reflection": "图书馆夜间桌面展览有两盏灯，都接同一个排插。要确认去掉一盏后牌子还能读，你会观察什么？这能判断排插没电时牌子还能读吗？"
     },
     "referencesZh": [
       {
@@ -19786,46 +19734,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持关注共同原因敏感性、功能和物理分离路径、故障隔离、检测与恢复，并通过分析和测试核对这些能力；不据此声称本虚构演示的路径已完全独立或给出任何量化失效概率。"
       }
     ],
-    "title": "The Light Is On. What About the Screen?",
-    "summary": "Before the transport centre opens, Zhou Yu tests the backup position display for a tabletop vehicle. The primary input is disconnected and a backup indicator lights up, but the screen stops updating.",
+    "title": "The Screen Stopped. The Train Didn’t.",
+    "summary": "The big screen still says Blue Station. The little train is at Orange, and the spare screen is lit where nobody can see it.",
     "storyParagraphs": [
-      "Before the weekend opening, the transport experience centre has one final exercise to complete. A tabletop vehicle moves slowly along a preset track under an independent drive. Its two positioning inputs supply only the nearby display; they do not control its motion. Zhou Yu needs to check whether the screen will keep showing position if the primary input drops out. Early in the first run, he disconnects that input at a known reference position. The “backup input received” indicator lights up, but the displayed position freezes.",
-      "The physical vehicle does not stop. It continues along the track. When it passes the next calibrated reference point, the screen is still showing the position from before the disconnection. Zhou Yu traces the signal downstream and finds that the backup receiver is indeed still receiving input, and the panel knows that the backup endpoint exists, but the processing chain responsible for calculating and updating position is still waiting for data from the disconnected primary path. Having two receiving endpoints does not mean the necessary function has actually transferred to the backup path.",
-      "Instead of adding a third receiver, he and his colleagues connect the existing backup input into the fault-detection and switching process. That way, when the specified primary path loses data, the system can switch to the backup input and continue the same positioning function. The change uses up time that had originally been reserved for interface debugging, and they still need to rerun the full test track before the weekend.",
-      "On the second run, the vehicle starts from the same point and follows the same track. At the same reference position, Zhou Yu disconnects the same primary input again. After detecting the interruption, the system switches to the backup path. As the vehicle continues, Zhou Yu checks the system's final position output against each known reference point on the track until the entire route is complete. In this exercise, the backup path does more than illuminate a status light: after the primary path is disconnected, it continues to perform the specified positioning-output function.",
-      "As they pack up, Zhou Yu notices that both receivers still lead into the same processing unit and adds that dependency to the next review list. The cover rests beside the box, and the vehicle is reconnected to the primary input. When the next day’s staff member collects the equipment, he hands over the test track too. “Run this whole section at handover. Watch the screen.”"
+      "The little train was already at the orange platform, but the screen still said “Blue Station.” The model at the railway museum was only on its second test lap. A few children who’d come in for a preview waited behind the rail. Max had promised they could use the display to follow the train after it went out of sight. He’d just pressed pause on the main screen to see whether the spare tablet could take over. Its screen was still lit, but none of the visitors could see the orange station name.",
+      "He crouched down. The tablet under the table already said “Orange Station.” It had received the name, but the tabletop hid it from view. Normally the visitors looked at the big screen at the front. When that display got stuck on Blue Station, the lit screen under the table did them no good.",
+      "Max found a stand. He turned the main screen off, put the tablet by the rail and looked from where the children stood. He could read it there. He asked his colleague to run another lap. Once the train passed Blue Station, they took the main screen out of use again and waited at the rail. Orange came up on the tablet, then Green, as the train passed those platforms. Only then did they leave the tablet on its stand.",
+      "Both screens still got the names from the same panel at the corner of the table. Max told the next volunteer. They agreed to run another check after closing to see what happened if the panel stopped. When the doors opened, a child at the Blue Station asked, “Where did it go?” Max pointed to the little screen by the rail."
     ],
-    "overall": "Redundancy uses relatively independent means to perform the same necessary function; independence must be examined against specific failures. This example uses a switchable primary and backup: after primary input is lost, backup input must actually feed the position display, whose output is checked against an independent reference. Other designs may work in parallel rather than switch to standby.",
+    "overall": "The big screen still says Blue Station. The little train is at Orange, and the spare screen is lit where nobody can see it.",
     "conceptName": "Safety redundancy",
     "explanationParagraphs": [
-      "Counting components or watching a status light is not enough to establish that a backup works. Necessary stages such as reception, fault detection, switching, processing and output must keep performing their roles after the specified failure. Stages that need to switch must do so; a shared processor that does not switch must still work correctly. The example checks the final display against preset track positions rather than letting two input readings vote on which is correct.",
-      "One successful primary-path disconnection exercise shows only that, under that specified failure and those test conditions, the backup path completed the takeover. The two paths may still share a processor, software, power supply, maintenance condition, or other resource and therefore remain vulnerable to common causes. The exercise also cannot be used to estimate failure probability or to conclude that the complete vehicle system can tolerate other failures."
+      "Redundancy means having more than one usable way to deliver a function, so one can carry on if another fails. At the museum the function is letting visitors see which station the train is at. The tablet under the table receives the right name but visitors cannot see it. Once it is by the rail, they check actual station names after the main display is taken out of use. Both screens still depend on the same station panel."
     ],
     "module": {
-      "intro": "First specify the primary-path failure to be tolerated, then trace the complete functional chain to see whether the backup really takes over, and use an independent reference to check the final output.",
-      "diagramTitle": "Why Doesn't a Lit Backup Indicator Prove That the Positioning Function Has Successfully Switched Over?",
+      "intro": "Start with what the visitor needs and see whether it is still available when one part drops out.",
+      "diagramTitle": "What to check once the spare screen is lit",
       "diagramSteps": [
-        "Run the tabletop vehicle along a pre-calibrated test track and use the known track positions as an independent reference",
-        "Disconnect the primary positioning input at a specified reference point and observe whether the final position output continues even though the backup status appears",
-        "Trace the path from reception through fault detection, switching, and processing to the final position output to find where the function stops",
-        "After correcting the switching path, disconnect the same primary input again and let the system transfer to a backup input with sufficient capability",
-        "Across the full test route, check point by point whether the final position output under the backup path remains consistent with the independent reference"
+        "Name the function",
+        "Take the main display out of use",
+        "See who gets the spare display",
+        "Put it where visitors can see it",
+        "Repeat and note what the displays share"
       ],
       "diagramStepNotes": [
-        "The independent reference comes from the preset test track and does not depend on comparing the primary and backup paths with each other to decide what is true.",
-        "This indicator means only that backup input is being received; it does not show that the display has switched or that the final output is correct.",
-        "Redundancy involves the complete functional path. A second receiver does not preserve this display function if downstream processing is still not receiving the backup input.",
-        "This example simulates only one specified primary-input disconnection, and the backup path's capability must be checked in that actual scenario.",
-        "One successful exercise does not show that shared processing, shared software, power, or other common-cause failures have been covered."
+        "Visitors need to read the current station name, even when the train is out of sight.",
+        "The main display still says Blue when the train reaches Orange.",
+        "The tablet shows the right station but the table hides it.",
+        "Use a stand by the rail and look from a visitor’s position.",
+        "Confirm that Orange and Green appear with the main display out of use. The screens still get names from one panel."
       ],
       "mapping": [
-        "Primary positioning input → the main path that normally performs the positioning function.",
-        "Backup receiving path → the second path intended to take over the same positioning function after the specified primary-path failure.",
-        "Preset track reference points → known position references independent of both receiving paths.",
-        "Final position output remaining consistent with the reference → evidence that the backup function actually took over under the specified failure."
+        "Visitors seeing the right station name → The function the spare needs to deliver.",
+        "Two displays with one station panel → Redundancy in display with a shared dependency."
       ],
-      "boundary": "The tested function is only position display in a low-risk tabletop demonstration. Motion is driven independently of the tested inputs; driving, steering and braking safety are not evaluated. Two components, icons or differing readings do not automatically establish redundancy, and the two paths alone cannot determine which conflicting reading is correct. Real vehicle, marine and aircraft systems require analysis under applicable standards of independence, fault detection and isolation, capacity, switching where applicable, and common-cause failures. This example provides no real wiring, operating or certification procedure and derives no failure probability from one test.",
-      "reflection": "If the processor shared by both inputs fails, does this primary-input disconnection test establish that the screen will still show the correct position? Why?"
+      "boundary": "The trial shows the spare can work when the main display is out of use. Both displays may still stop updating if the shared source of station names stops.",
+      "reflection": "A library exhibit uses two lamps connected to one power strip. What would you actually check to confirm that the signs are readable after one lamp is switched off? Would that show the signs stay readable if the power strip fails?"
     },
     "references": [
       {
@@ -19857,10 +19801,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Main editor applying13 perspectives; two collaborating read-only reviewers; four actual ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "Before the weekend opening, the transport experience centre has one final exercise to complete. A tabletop vehicle moves slowly along a preset track under an independent drive. Its two positioning inputs supply only the nearby display; they do not control its motion. Zhou Yu needs to check whether the screen will keep showing position if the primary input drops out. Early in the first run, he disconnects that input at a known reference position. The “backup input received” indicator lights up, but the displayed position freezes.\n\nThe physical vehicle does not stop. It continues along the track. When it passes the next calibrated reference point, the screen is still showing the position from before the disconnection. Zhou Yu traces the signal downstream and finds that the backup receiver is indeed still receiving input, and the panel knows that the backup endpoint exists, but the processing chain responsible for calculating and updating position is still waiting for data from the disconnected primary path. Having two receiving endpoints does not mean the necessary function has actually transferred to the backup path.\n\nInstead of adding a third receiver, he and his colleagues connect the existing backup input into the fault-detection and switching process. That way, when the specified primary path loses data, the system can switch to the backup input and continue the same positioning function. The change uses up time that had originally been reserved for interface debugging, and they still need to rerun the full test track before the weekend.\n\nOn the second run, the vehicle starts from the same point and follows the same track. At the same reference position, Zhou Yu disconnects the same primary input again. After detecting the interruption, the system switches to the backup path. As the vehicle continues, Zhou Yu checks the system's final position output against each known reference point on the track until the entire route is complete. In this exercise, the backup path does more than illuminate a status light: after the primary path is disconnected, it continues to perform the specified positioning-output function.\n\nAs they pack up, Zhou Yu notices that both receivers still lead into the same processing unit and adds that dependency to the next review list. The cover rests beside the box, and the vehicle is reconnected to the primary input. When the next day’s staff member collects the equipment, he hands over the test track too. “Run this whole section at handover. Watch the screen.”",
-    "storyBodyZh": "周末开放前，交通体验馆还差最后一项演练。桌面小车由独立驱动沿预设轨道缓慢前进，两路定位输入只负责把位置送到旁边的屏幕，不控制小车运动。周屿要确认，如果主定位输入突然中断，屏幕还能不能继续显示位置。第一遍模拟刚开始不久，他在一个已知参考位置断开主路，“收到备用输入”的指示灯亮了，屏幕上的位置却停住了。\n\n实体小车没有停，仍沿轨道向前。它越过下一个已经标定好的参考点时，屏幕还留在断线前的位置。周屿顺着信号往后查，发现备用接收端确实还有输入，面板也知道备用端存在，但真正用于计算和更新位置的处理链仍在等已经断开的主路数据。两套接收端都在，并不等于必要功能已经被备用路径接过去。\n\n他没有再加第三只接收器，而是和同事把已有备用输入接进故障识别和切换流程。这样一来，指定主路失去数据时，系统可以转到备用输入继续完成同一个位置功能。修改占掉了原本留给界面调试的时间，周末前还得重新跑完整段测试轨道。\n\n第二次，小车仍从同一起点出发，沿相同轨道运行。到了同一个参考位置，周屿再次断开那条主输入；系统识别中断后转到备用路径。小车继续前进，每经过一个预设参考点，周屿都把轨道上的已知位置与系统最终输出逐一核对，直到整段行程结束。这个演练里，备用路径不只是亮了状态灯，而是在主路断开后继续完成了既定的位置输出功能。\n\n收台时，周屿发现两路接收端后面仍连着同一块处理单元，便把这一项记进下一轮待查清单。盒盖搭在一边，小车重新接回主路。第二天值班的人来取设备，他把测试轨道也递过去：“交接时把这段一起跑完，看屏幕。”",
-    "explanation": "Counting components or watching a status light is not enough to establish that a backup works. Necessary stages such as reception, fault detection, switching, processing and output must keep performing their roles after the specified failure. Stages that need to switch must do so; a shared processor that does not switch must still work correctly. The example checks the final display against preset track positions rather than letting two input readings vote on which is correct.\n\nOne successful primary-path disconnection exercise shows only that, under that specified failure and those test conditions, the backup path completed the takeover. The two paths may still share a processor, software, power supply, maintenance condition, or other resource and therefore remain vulnerable to common causes. The exercise also cannot be used to estimate failure probability or to conclude that the complete vehicle system can tolerate other failures.",
-    "explanationZh": "判断备用是否有效，不能只数组件或看状态灯。接收、故障识别、切换、处理和输出等必要环节，在指定故障后仍须履行各自作用；需要切换的环节须完成切换，不需要切换的共用处理器也必须继续正常工作。本例用预设轨道位置核对最终显示，不让主、备用两路读数互相投票决定谁正确。\n\n一次成功的主路断开演练只说明该指定故障和测试条件下，备用路径完成了接管。两条路径仍可能共享处理器、软件、供电、维护条件或其他资源，从而受到共同原因影响；也不能凭这一次演练估算失效概率或推出完整车辆系统能容忍其他故障。"
+    "storyBody": "The little train was already at the orange platform, but the screen still said “Blue Station.” The model at the railway museum was only on its second test lap. A few children who’d come in for a preview waited behind the rail. Max had promised they could use the display to follow the train after it went out of sight. He’d just pressed pause on the main screen to see whether the spare tablet could take over. Its screen was still lit, but none of the visitors could see the orange station name.\n\nHe crouched down. The tablet under the table already said “Orange Station.” It had received the name, but the tabletop hid it from view. Normally the visitors looked at the big screen at the front. When that display got stuck on Blue Station, the lit screen under the table did them no good.\n\nMax found a stand. He turned the main screen off, put the tablet by the rail and looked from where the children stood. He could read it there. He asked his colleague to run another lap. Once the train passed Blue Station, they took the main screen out of use again and waited at the rail. Orange came up on the tablet, then Green, as the train passed those platforms. Only then did they leave the tablet on its stand.\n\nBoth screens still got the names from the same panel at the corner of the table. Max told the next volunteer. They agreed to run another check after closing to see what happened if the panel stopped. When the doors opened, a child at the Blue Station asked, “Where did it go?” Max pointed to the little screen by the rail.",
+    "storyBodyZh": "小火车已经到了橙色的站台，屏幕上却还写着“蓝站”。车站馆的桌面模型才试跑到第二圈。几名先来试看的孩子等在栏杆外，麦宁答应他们看屏幕也能知道火车钻到哪儿。她刚按下大屏的暂停键，想看看备用的小平板能不能接上。平板明明还亮着，橙站的名字却没出现在观众面前。\n\n她蹲到桌下，发现平板上已经写着“橙站”。小平板也能收到站名，可桌板挡住了。观众平时只看前面的大屏。大屏停在蓝站的时候，桌下这块屏幕亮着也没人能看见。\n\n麦宁找来支架，先把大屏熄掉，把平板摆到栏杆前，从孩子们站的地方看了一眼。这次看得清。她请同事再跑一圈。过了蓝站，两人又停用大屏，站在栏杆边等。平板依次显示“橙站”和“绿站”，火车正好经过那两个颜色的台子。看见这两个站名，他们才把平板留在支架上。\n\n两块屏幕的站名仍从桌角同一块面板发来。麦宁把这点告诉接班的人，约好闭馆后再查面板停了时会怎样。开门后，一个小孩站在蓝站前追问：“它钻到哪儿了？”麦宁指了指栏杆边的小屏幕。",
+    "explanation": "Redundancy means having more than one usable way to deliver a function, so one can carry on if another fails. At the museum the function is letting visitors see which station the train is at. The tablet under the table receives the right name but visitors cannot see it. Once it is by the rail, they check actual station names after the main display is taken out of use. Both screens still depend on the same station panel.",
+    "explanationZh": "冗余是同一项功能有多条可用路径，使其中一条失效时还能由另一条继续。在展馆里，功能是让观众知道小火车在哪一站。平板收到正确的字样，但摆在桌底完成不了这件事。摆到栏杆前，并在大屏停用时核对后续站名，才表明它能接手这次问题。两屏仍共用站名面板，面板停了可能同时受影响。"
   },
   {
     "id": "0721-thermal-processing",
