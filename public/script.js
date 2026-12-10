@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.429";
+const appVersion = "0.1.430";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16010,7 +16010,17 @@ const storyThemeSongIds = {
   "0214-material-affordance": "5ba3006d-4946-4ea2-b3cd-5fb9b57a0584",
   "0221-sacred-and-profane": "956e0049-7790-4493-8664-c0ec594c1bf5",
   "0221-theodicy": "1afbe6fd-0ff5-4db1-8685-cd6d78709b9c",
-  "0223-reflective-equilibrium": "0c5d2db0-e9cc-4d74-8fa9-b77479f49696"
+  "0223-reflective-equilibrium": "0c5d2db0-e9cc-4d74-8fa9-b77479f49696",
+  "0223-validity-and-soundness": "31b1d0cc-7e7b-40cc-825f-9471150773f9",
+  "0231-noticing-hypothesis": "85e150eb-adb1-490f-84a0-32d56cab3448",
+  "0232-arbitrariness-of-the-sign": "7400199c-b892-4de4-8ed5-7fb4194f4e23",
+  "0312-political-legitimacy": "d009d4df-b4b1-4de9-8383-1b3a59973ecc",
+  "0312-separation-of-powers": "39f590c4-5575-4a5b-89b5-c19d6b84e23f",
+  "0313-operant-conditioning": "15393255-6ebe-4c40-b53e-890624cc5945",
+  "0314-habitus": "efbc3af7-a704-4a58-af3c-05f71ec8721c",
+  "0314-norm-enforcement": "939f4d61-79d9-4806-af7e-60a03bb025b8",
+  "0314-social-construction": "2b6e66fe-710a-47c8-a97a-8fc543faa1e3",
+  "0322-metadata": "2ea9bef7-d69a-4aa8-86d0-339049dc298c"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -20336,6 +20346,132 @@ const categoryGroupSongEditions = {
         "zh": "政治科学与公民学",
         "en": "Political sciences and civics"
       }
+    },
+    {
+      "id": "d009d4df-b4b1-4de9-8383-1b3a59973ecc",
+      "title": "217 Five Minutes at Your Door - MapKAI - Political sciences and civics - Political legitimacy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《能不能停五分钟》创作。",
+        "en": "A story-theme song for Could I Stop for Five Minutes?."
+      },
+      "style": {
+        "zh": "灵魂抒情 · 福音钢琴 · 原始歌词",
+        "en": "Soul ballad with gospel piano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "政治科学与公民学",
+        "en": "Political sciences and civics"
+      }
+    },
+    {
+      "id": "39f590c4-5575-4a5b-89b5-c19d6b84e23f",
+      "title": "218 The Clock and the Gate - MapKAI - Political sciences and civics - Separation of powers",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《证上写的是五点》创作。",
+        "en": "A story-theme song for The Permit Said Five."
+      },
+      "style": {
+        "zh": "民谣摇滚 · 根源吉他 · 原始歌词",
+        "en": "Folk rock with roots guitar · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "政治科学与公民学",
+        "en": "Political sciences and civics"
+      }
+    },
+    {
+      "id": "15393255-6ebe-4c40-b53e-890624cc5945",
+      "title": "219 A Little White on the Moon - MapKAI - Psychology - Operant conditioning",
+      "durationSeconds": 129.044875,
+      "meta": {
+        "zh": "英文 · 原版 · 2:09 · 待听审",
+        "en": "English · Original · 2:09 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《给月亮留一道白边》创作。",
+        "en": "A story-theme song for A White Edge on the Moon."
+      },
+      "style": {
+        "zh": "梦幻流行 · 电子节拍 · 原始歌词",
+        "en": "Dream pop with sparse electronic pulse · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "心理学",
+        "en": "Psychology"
+      }
+    },
+    {
+      "id": "efbc3af7-a704-4a58-af3c-05f71ec8721c",
+      "title": "220 Heads and Tags - MapKAI - Sociology and cultural studies - Habitus",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《两桶白芍药》创作。",
+        "en": "A story-theme song for Two Buckets of White Peonies."
+      },
+      "style": {
+        "zh": "蓝草 · 指弹吉他 · 原始歌词",
+        "en": "Bluegrass with fingerpicked guitar · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "社会学与文化研究",
+        "en": "Sociology and cultural studies"
+      }
+    },
+    {
+      "id": "939f4d61-79d9-4806-af7e-60a03bb025b8",
+      "title": "221 Back in Ten - MapKAI - Sociology and cultural studies - Norm enforcement",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《十分钟以后》创作。",
+        "en": "A story-theme song for Ten Minutes Later."
+      },
+      "style": {
+        "zh": "柔和放克 · 击弦键盘 · 原始歌词",
+        "en": "Soft funk with clavinet · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "社会学与文化研究",
+        "en": "Sociology and cultural studies"
+      }
+    },
+    {
+      "id": "2b6e66fe-710a-47c8-a97a-8fc543faa1e3",
+      "title": "222 Somebody Turns the Key - MapKAI - Sociology and cultural studies - Social construction",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《谁给维修屋开门》创作。",
+        "en": "A story-theme song for Who Opens the Repair Café?."
+      },
+      "style": {
+        "zh": "蓝调民谣 · 滑棒吉他 · 原始歌词",
+        "en": "Blues folk with bottleneck guitar · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "社会学与文化研究",
+        "en": "Sociology and cultural studies"
+      }
     }
   ],
   "061": [
@@ -20553,6 +20689,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "新闻与报道",
         "en": "Journalism and reporting"
+      }
+    },
+    {
+      "id": "2ea9bef7-d69a-4aa8-86d0-339049dc298c",
+      "title": "223 Blue Case Upstairs - MapKAI - Library information and archival studies - Metadata",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《蓝琴盒里少了一根弓》创作。",
+        "en": "A story-theme song for No Bow in the Blue Case."
+      },
+      "style": {
+        "zh": "室内民谣 · 小提琴 · 原始歌词",
+        "en": "Chamber folk with violin · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "图书馆、信息与档案研究",
+        "en": "Library information and archival studies"
       }
     }
   ],
@@ -21047,6 +21204,27 @@ const categoryGroupSongEditions = {
         "zh": "哲学与伦理",
         "en": "Philosophy and ethics"
       }
+    },
+    {
+      "id": "31b1d0cc-7e7b-40cc-825f-9471150773f9",
+      "title": "214 Hold That Label - MapKAI - Philosophy and ethics - Validity and soundness",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那只碗先别打印标签》创作。",
+        "en": "A story-theme song for Hold That Label."
+      },
+      "style": {
+        "zh": "独立民谣 · 刷鼓 · 原始歌词",
+        "en": "Indie folk with brushed kit · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "哲学与伦理",
+        "en": "Philosophy and ethics"
+      }
     }
   ],
   "104": [
@@ -21195,6 +21373,48 @@ const categoryGroupSongEditions = {
       "style": {
         "zh": "音乐剧后台对唱 · 原始歌词",
         "en": "Musical theater backstage duet · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "文学与语言学",
+        "en": "Literature and linguistics"
+      }
+    },
+    {
+      "id": "85e150eb-adb1-490f-84a0-32d56cab3448",
+      "title": "215 Play It Back - MapKAI - Language acquisition - Noticing hypothesis",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《周六清单里的小改动》创作。",
+        "en": "A story-theme song for A Small Change in the Saturday List."
+      },
+      "style": {
+        "zh": "原声流行 · 手打击乐 · 原始歌词",
+        "en": "Acoustic pop with hand percussion · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "语言习得",
+        "en": "Language acquisition"
+      }
+    },
+    {
+      "id": "7400199c-b892-4de4-8ed5-7fb4194f4e23",
+      "title": "216 Same Red Umbrella - MapKAI - Literature and linguistics - Arbitrariness of the sign",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《伞在玻璃后面》创作。",
+        "en": "A story-theme song for The Umbrella Behind the Glass."
+      },
+      "style": {
+        "zh": "巴萨诺瓦 · 原始歌词",
+        "en": "Bossa nova · Original lyrics"
       },
       "subjectLabel": {
         "zh": "文学与语言学",
@@ -21804,7 +22024,17 @@ const categorySongTopicLabelsZh = {
   "Material affordance": "材料可供性",
   "Sacred and profane": "神圣与世俗",
   "Theodicy": "神义论",
-  "Reflective equilibrium": "反思平衡"
+  "Reflective equilibrium": "反思平衡",
+  "Validity and soundness": "有效性与可靠性",
+  "Noticing hypothesis": "注意假说",
+  "Arbitrariness of the sign": "符号任意性",
+  "Political legitimacy": "政治合法性",
+  "Separation of powers": "权力分立",
+  "Operant conditioning": "操作性条件作用",
+  "Habitus": "惯习",
+  "Norm enforcement": "规范执行",
+  "Social construction": "社会建构",
+  "Metadata": "元数据"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -22161,6 +22391,36 @@ const categorySongEditionFieldCodes = {
   ],
   "0c5d2db0-e9cc-4d74-8fa9-b77479f49696": [
     "0223"
+  ],
+  "31b1d0cc-7e7b-40cc-825f-9471150773f9": [
+    "0223"
+  ],
+  "85e150eb-adb1-490f-84a0-32d56cab3448": [
+    "0231"
+  ],
+  "7400199c-b892-4de4-8ed5-7fb4194f4e23": [
+    "0232"
+  ],
+  "d009d4df-b4b1-4de9-8383-1b3a59973ecc": [
+    "0312"
+  ],
+  "39f590c4-5575-4a5b-89b5-c19d6b84e23f": [
+    "0312"
+  ],
+  "15393255-6ebe-4c40-b53e-890624cc5945": [
+    "0313"
+  ],
+  "efbc3af7-a704-4a58-af3c-05f71ec8721c": [
+    "0314"
+  ],
+  "939f4d61-79d9-4806-af7e-60a03bb025b8": [
+    "0314"
+  ],
+  "2b6e66fe-710a-47c8-a97a-8fc543faa1e3": [
+    "0314"
+  ],
+  "2ea9bef7-d69a-4aa8-86d0-339049dc298c": [
+    "0322"
   ]
 };
 
@@ -25418,7 +25678,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.429").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.430").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
