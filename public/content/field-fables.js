@@ -13906,47 +13906,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Natural environments and wildlife",
     "fieldTitleZh": "自然环境与野生生物",
     "mode": "mechanism-explainer",
-    "titleZh": "连续三次约90只，够不够写成上限",
-    "summaryZh": "湿地管理员要为下一季写栖息地计划，三次巡查都看到约90只水鸟。她必须分清观测N、特定资源条件下的K、人均净增长与总净增长，才能判断这条平线是否真与承载力有关。",
+    "titleZh": "九十只的牌子",
+    "summaryZh": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？",
     "storyParagraphsZh": [
-      "虚构湿地芦湾连续三次月度巡查都记录到约90只同种水鸟。管理员唐沐正在写下一季栖息地计划，原本想把“90”直接写成环境可长期支持的数量。可调查页上的食物、巢位、出生、死亡和迁移栏还不完整，一条平线并没有告诉她数量为何稳定。",
-      "她先把资源机制写清：浅水食物和巢位若成为限制资源，N增加时每只鸟平均可获得的资源可能下降，竞争可降低繁殖成功或提高死亡，从而降低人均净增长。这里K的单位是“只”，表示在模型中这组环境条件可长期支持的鸟数；它不是物种永久数字，也不能直接当作管理者选用的安全数量。",
-      "办公室使用一个教学logistic模型：dN/dt=rN(1−N/K)。其中N和K都以“只”为单位，r以“每年”为单位，r(1−N/K)是人均净增长率，dN/dt是当前总净增长率、单位只/年。本轮比较不计迁入迁出，并固定r=0.3/年、K=120只。",
-      "唐沐算了两个点。N=60时，人均净增长率为0.3×(1−60/120)=0.15/年，总净增长为9只/年；N=100时，人均净增长率降到0.05/年，总净增长为5只/年。她在旁边注明：总增长并非N一增加就一直下降；在这个模型里它在K/2达到最大，再向K靠近时下降。",
-      "回到芦湾的巡查记录，三次约90只仍可能来自迁入迁出抵消、繁殖时序、捕食、季节事件或计数误差。几天后，维护部门确认下一季浅水觅食区会减少。唐沐把这写成“资源条件改变，旧K需复核”；如果浅水食物确实是限制资源，K可能下降，但方向和幅度仍需调查。",
-      "她只在模型旁做一个独立假设演示：若新条件下K假设为80只、当前N仍100，则dN/dt=0.3×100×(1−100/80)=−7.5只/年。这个负值不是芦湾预测。最终计划保留三次约90只，并要求补食物、巢位、出生死亡与迁移证据，没有把90或80写成管理上限。"
+      "观鸟台的牌子刚送来，蓝墨水还蹭手。唐沐把它立到栏杆边。最上面一行写着「芦湾能养活九十只水鸟」。过去三个星期日，志愿者数到的都是九十只上下。她和老师说好了，下周让孩子们用手里的计数器验一验。",
+      "同事老周举着本子从桥边回来。「今天也是九十上下。不过十来只从浅滩飞出去了，我在桥头又见一群从外面飞进来。」他把两拨鸟记在同一页。一只鸟从栏杆前掠过，唐沐摸了摸牌子上还没干的九字。总数差不多，来这里找吃的却未必一直是同一群。",
+      "星期日学校来时，水线已经往后退了。上回满是涟漪的地方，露着一片干泥。唐沐和孩子们分段数了一圈，还是约九十只。站在最前面的女孩放下计数器，指了指泥边。「原先那边也有一排。它们现在都在那道弯里。」那是湾里仅剩的一片浅水。好几只鸟在那里拨水草，有一只找了一阵，转头飞出了湾。",
+      "有孩子问那张牌还能不能用。唐沐把它从栏杆上取下来。「先写今天点数时看见多少只。等水少的时候多看几回，看它们还能不能在这里找到够吃的。」女孩想给下回来的同学留个记号，便从本子上撕了一张纸，沿着栏杆缝往外望，把蓝色一笔一笔涂到那道弯里。"
     ],
-    "overallZh": "环境承载力指特定环境条件下可长期支持的种群规模，简化logistic模型用K表示它。模型中，人均净增长率r(1−N/K)随N增加而下降；总净增长率rN(1−N/K)先增后减，在N=K时为0。环境条件变化后，应复核原K是否仍适用。",
+    "overallZh": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？",
     "conceptNameZh": "环境承载力",
     "explanationParagraphsZh": [
-      "r=0.3/年、K=120只时，N=60的人均净增长为0.15/年、总增长9只/年；N=100时分别为0.05/年和5只/年。这个比较处在K/2到K之间。",
-      "现实平线不能单独证明K。浅水区减少只说明资源条件变了；若该资源限制种群，K可能改变，但真实方向和数值需资源与人口过程证据。"
+      "环境承载力是一定条件下，环境长期能支持的一个种群的数量。当食物或巢位不足，鸟越多，每只平均能分到的资源就可能越少，繁殖或存活也会受影响。芦湾三次都约有九十只，同时仍有鸟进出。即使水退后还能数到九十，能觅食的浅水变少也值得跟踪。长期支持量要靠资源、繁殖、死亡和迁移等证据判断。"
     ],
     "moduleZh": {
-      "intro": "分开观测N、资源条件、人均净增长、总净增长和模型K，再判断平线是否支持承载力解释。",
-      "diagramTitle": "90只平线、K和增长率到底是哪三个量",
+      "intro": "数出来的数量、每只鸟得到的资源、环境能长期支持的数量，回答的是不同的问题。",
+      "diagramTitle": "九十只还能说明什么",
       "diagramSteps": [
-        "记录三次约90只但保留原因未知",
-        "连接限制资源与人均出生死亡净差",
-        "在固定K模型中分别计算人均和总净增长",
-        "用迁移、季节与观测误差检验平线的替代解释",
-        "资源条件变化后复核旧K是否仍适用并补充调查"
+        "记录当时的鸟数",
+        "看总数下面的进出",
+        "比较资源的变化",
+        "把资源接到长期维持",
+        "把牌上的话缩到证据范围"
       ],
       "diagramStepNotes": [
-        "三次约90只只是观测N，不是自动得到的K。",
-        "食物/巢位受限时竞争可降低繁殖成功或提高死亡，从而压低人均净增长。",
-        "比较不计迁入迁出，固定r=0.3/年、K=120只：N=60→人均0.15/年、总9只/年；N=100→0.05/年、总5只/年。",
-        "迁入迁出抵消、繁殖时序、捕食、季节事件和计数误差都可造成暂时平线。",
-        "浅水区减少触发K复核；K=80、N=100→−7.5只/年只是假设演示。"
+        "三次观鸟得到的都是九十只上下。",
+        "有鸟飞走，也有鸟从别处飞来，计数仍相近。",
+        "水退后，原本能找吃的浅水只剩下湾里一段。",
+        "继续看食物、巢位和种群进出繁殖，判断环境是否仍能支持这么多鸟。",
+        "唐沐保留见到的只数，约孩子一起追踪觅食处。"
       ],
       "mapping": [
-        "三次约90只巡查记录 → 现实观测的N。",
-        "浅水食物与巢位 → 可能形成密度依赖限制的资源。",
-        "logistic模型 → 区分人均增长下降与总增长的非单调变化。",
-        "下一轮资源/出生死亡/迁移调查 → 估计真实K仍需的证据。"
+        "三次约九十只 → 记录的是到场数量，可能包含大量更替。",
+        "浅水退到一处 → 先验证原来获取的食物是否成了限制条件。"
       ],
-      "boundary": "固定K的logistic模型是入门简化。K不是物理围栏、永久物种上限或管理安全配额；现实种群还受迁移、时滞、季节和密度非依赖事件影响。资源条件改变也不意味着K必然下降，除非相关资源确实成为限制因素。",
-      "reflection": "沿用r=0.3/年、K=120只，请计算N=20时的人均与总净增长率，并与N=60、100比较：人均增长随N下降，是否就意味着总增长也始终下降？"
+      "boundary": "简化的逻辑斯蒂模型可用一个固定承载力表示一组条件。季节变化可能改变承载力；短暂的平线也可能来自进出抵消、季节或计数误差。",
+      "reflection": "一处公园池塘三周都见到四十只同类鸟，而常见觅食岸边被洪水淹了。你会跟踪什么，才能判断四十只是否仍能在这里长期生活？"
     },
     "referencesZh": [
       {
@@ -13976,47 +13971,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "science-mechanism-mixed-14-pdc-b-edit-pass4-evidence.json"
       ]
     },
-    "title": "Three Counts Near 90—Is That Enough to Call It the Limit?",
-    "summary": "A wetland manager must write a habitat plan after three surveys each count about 90 birds. She has to separate observed N, K under a particular resource environment, per-capita net growth, and total net growth before deciding whether the flat record really says anything about carrying capacity.",
+    "title": "A Sign for Ninety Birds",
+    "summary": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?",
     "storyParagraphs": [
-      "Three monthly surveys in the fictional Luwan wetland each record about 90 birds of the same species. Manager Tang Mu is preparing the next season’s habitat plan and initially considers writing “90” as the number the environment can sustain over the long term. But the survey sheet still lacks complete entries for food, nesting sites, births, deaths, and movement, so a flat count alone does not reveal why the population appears stable.",
-      "She first writes out the resource mechanism. If shallow-water food or nesting sites become limiting resources, then as N increases the average amount available per bird may decline. Competition can reduce reproductive success or increase mortality, lowering per-capita net growth. Here K is measured in birds and represents how many birds these environmental conditions can support over the long term in this model. It is not a permanent species number or automatically the safe population target a manager should choose.",
-      "The office uses a teaching logistic model: dN/dt=rN(1−N/K). N and K are both measured in birds, r has units of per year, and r(1−N/K) is the per-capita net growth rate. The derivative dN/dt is the current total net growth rate, in birds per year. This comparison excludes immigration and emigration and holds r=0.3/year and K=120 birds fixed.",
-      "Tang Mu calculates two points. At N=60, the per-capita net growth rate is 0.3×(1−60/120)=0.15/year, giving total net growth of 9 birds/year. At N=100, the per-capita rate falls to 0.05/year and total net growth to 5 birds/year. She adds a note: total growth does not continually fall whenever N rises. In this model it reaches its maximum at K/2, then falls as N approaches K.",
-      "Returning to the Luwan survey record, the three counts near 90 could still reflect immigration balancing emigration, breeding timing, predation, seasonal events, or counting error. A few days later, maintenance staff confirm that a shallow-water feeding area will be reduced next season. Tang Mu records this as “resource conditions changed; previous K must be reassessed.” If shallow-water food is truly limiting, K may decline, but its direction and size still require investigation.",
-      "She makes only one separate teaching demonstration beside the model: if K under the new condition were hypothetically 80 birds while N remained 100, then dN/dt=0.3×100×(1−100/80)=−7.5 birds/year. That negative value is not a forecast for Luwan. The final plan keeps the three observed counts near 90 and calls for new evidence on food, nesting sites, births, deaths, and movement; neither 90 nor 80 is written as a management limit."
+      "The new sign still left blue ink on Tess’s fingers. She propped it against the railing at the bird hide. The top line read “The marsh can support ninety birds.” Volunteers had counted around ninety on each of the last three Sundays. When the school group came the following week, she’d promised the children could check the sign with their own tally counters.",
+      "Joe came back from the bridge with his notebook held open. “Around ninety today too. But a dozen left the shallows, and I saw another group come in from outside.” He’d written both groups on the same page. A bird flew low past the railing. Tess brushed a finger over the number on the sign. The same count could include different birds coming here to feed.",
+      "By the time the school arrived on Sunday, the waterline had receded. The patch where there had been ripples was dry mud. Tess and the children each counted a section and still came up with about ninety. The girl closest to the water put down her counter. “There used to be a whole row over there. They’re all round that bend now.” It held the last patch of shallow water. Several birds were pushing through weeds there. One searched for a while, then turned and flew out of the bay.",
+      "A boy asked if they could still use the sign. Tess lifted it off the railing. “Let’s write down how many were there when we counted. We’ll come back a few times while the water’s low and see if there’s still enough for them to eat.” The girl tore a page out of her notebook so the next group would know where to look. Peering between the rails, she coloured in the bend, a line of blue at a time."
     ],
-    "overall": "Carrying capacity is the population size a particular environment can sustain over the long term; the simplified logistic model represents it with K. In that model, the per-capita net growth rate r(1−N/K) falls as N rises. The total net growth rate rN(1−N/K) first rises and then falls, reaching zero at N=K. Changed environmental conditions call for checking whether the previous K still applies.",
+    "overall": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?",
     "conceptName": "Carrying capacity",
     "explanationParagraphs": [
-      "With r=0.3/year and K=120 birds, N=60 gives per-capita net growth of 0.15/year and total growth of 9 birds/year; N=100 gives 0.05/year and 5 birds/year. This comparison lies between K/2 and K.",
-      "Three real-world counts near 90 cannot by themselves establish K. Reduced shallow-water area only shows that resource conditions have changed; if that resource limits the population, K may change, but its real direction and value require resource and demographic evidence."
+      "Carrying capacity is the population size an environment can sustain over time under given conditions. If food or nesting sites are limited, more birds can mean fewer resources per bird, affecting survival or reproduction. At the marsh, groups fly in and out even when the count stays near ninety. The shallows then shrink while the count remains much the same. Learning what the marsh can support takes more evidence about resources, births, deaths and movement."
     ],
     "module": {
-      "intro": "Separate observed N, resource conditions, per-capita net growth, total net growth, and model K before deciding whether a flat record supports a carrying-capacity explanation.",
-      "diagramTitle": "A Flat Count Near 90, K, and Growth Rate—Which Quantity Is Which?",
+      "intro": "A head count tells you how many birds are there. What they can find to eat helps tell you how many the marsh could support over time.",
+      "diagramTitle": "What can a count of ninety tell us?",
       "diagramSteps": [
-        "Record three counts near 90 while keeping the cause unknown",
-        "Connect limiting resources to per-capita birth–death balance",
-        "Calculate per-capita and total net growth separately under fixed K",
-        "Test the flat record against alternatives such as movement, seasonality, and measurement error",
-        "Reassess whether the previous K still applies after resource conditions change, and gather further evidence"
+        "Record the birds present",
+        "Look at movement behind the count",
+        "Check what resources have changed",
+        "Connect resources to long-term support",
+        "Match the sign to the evidence"
       ],
       "diagramStepNotes": [
-        "Three monthly counts near 90 are observations of N, not an automatically known K.",
-        "When food or nesting sites are limiting, competition can reduce reproductive success or increase mortality, lowering per-capita net growth.",
-        "Excluding immigration and emigration, hold r=0.3/year and K=120 birds fixed: N=60 gives 0.15/year per capita and 9 birds/year in total; N=100 gives 0.05/year and 5 birds/year.",
-        "Immigration/emigration balance, breeding timing, predation, seasonal events, and counting error can all produce a temporary flat record.",
-        "Reduced shallow-water area triggers reassessment of K; K=80 with N=100 giving −7.5 birds/year is only a teaching assumption."
+        "Three visits give counts of roughly ninety.",
+        "Birds can come and go without much change in the total.",
+        "After the water drops, shallow feeding areas are confined to one bend.",
+        "Keep checking food, nesting, births, deaths and movements before estimating a sustained population.",
+        "Tess keeps the count and invites the children to track the feeding area over time."
       ],
       "mapping": [
-        "Three survey counts near 90 → real observations of N.",
-        "Shallow-water food and nesting sites → resources that may create density-dependent limitation.",
-        "Logistic model → separation of falling per-capita growth from non-monotonic total growth.",
-        "Next-round resource/birth/death/movement survey → evidence still needed to estimate real K."
+        "Three counts near ninety → These are observations of birds present, with possible turnover between counts.",
+        "Only one shallow bend remains → Test whether access to food is now limiting."
       ],
-      "boundary": "The fixed-K logistic model is an introductory simplification. K is not a physical fence, a permanent species maximum, or a management safety quota. Real populations are also affected by movement, time lags, seasonality, and density-independent events. A change in resource conditions also does not imply that K must fall unless the affected resource is actually limiting.",
-      "reflection": "Using r=0.3/year and K=120 birds, calculate the per-capita and total net growth rates at N=20, then compare them with N=60 and 100. Does falling per-capita growth mean that total growth must always fall as N rises?"
+      "boundary": "A simple logistic model uses a fixed carrying capacity for a given set of conditions. Seasonal change can shift it. Similar counts over a short period could also reflect birds coming and going, seasonal timing, or counting error.",
+      "reflection": "You see forty birds of one species at a park pond for three weeks, but their usual feeding bank is flooded. What would you track to judge whether the pond can still support forty over time?"
     },
     "references": [
       {
@@ -14034,10 +14024,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "status": "approved",
     "collection": "field-core-fables",
-    "storyBody": "Three monthly surveys in the fictional Luwan wetland each record about 90 birds of the same species. Manager Tang Mu is preparing the next season’s habitat plan and initially considers writing “90” as the number the environment can sustain over the long term. But the survey sheet still lacks complete entries for food, nesting sites, births, deaths, and movement, so a flat count alone does not reveal why the population appears stable.\n\nShe first writes out the resource mechanism. If shallow-water food or nesting sites become limiting resources, then as N increases the average amount available per bird may decline. Competition can reduce reproductive success or increase mortality, lowering per-capita net growth. Here K is measured in birds and represents how many birds these environmental conditions can support over the long term in this model. It is not a permanent species number or automatically the safe population target a manager should choose.\n\nThe office uses a teaching logistic model: dN/dt=rN(1−N/K). N and K are both measured in birds, r has units of per year, and r(1−N/K) is the per-capita net growth rate. The derivative dN/dt is the current total net growth rate, in birds per year. This comparison excludes immigration and emigration and holds r=0.3/year and K=120 birds fixed.\n\nTang Mu calculates two points. At N=60, the per-capita net growth rate is 0.3×(1−60/120)=0.15/year, giving total net growth of 9 birds/year. At N=100, the per-capita rate falls to 0.05/year and total net growth to 5 birds/year. She adds a note: total growth does not continually fall whenever N rises. In this model it reaches its maximum at K/2, then falls as N approaches K.\n\nReturning to the Luwan survey record, the three counts near 90 could still reflect immigration balancing emigration, breeding timing, predation, seasonal events, or counting error. A few days later, maintenance staff confirm that a shallow-water feeding area will be reduced next season. Tang Mu records this as “resource conditions changed; previous K must be reassessed.” If shallow-water food is truly limiting, K may decline, but its direction and size still require investigation.\n\nShe makes only one separate teaching demonstration beside the model: if K under the new condition were hypothetically 80 birds while N remained 100, then dN/dt=0.3×100×(1−100/80)=−7.5 birds/year. That negative value is not a forecast for Luwan. The final plan keeps the three observed counts near 90 and calls for new evidence on food, nesting sites, births, deaths, and movement; neither 90 nor 80 is written as a management limit.",
-    "storyBodyZh": "虚构湿地芦湾连续三次月度巡查都记录到约90只同种水鸟。管理员唐沐正在写下一季栖息地计划，原本想把“90”直接写成环境可长期支持的数量。可调查页上的食物、巢位、出生、死亡和迁移栏还不完整，一条平线并没有告诉她数量为何稳定。\n\n她先把资源机制写清：浅水食物和巢位若成为限制资源，N增加时每只鸟平均可获得的资源可能下降，竞争可降低繁殖成功或提高死亡，从而降低人均净增长。这里K的单位是“只”，表示在模型中这组环境条件可长期支持的鸟数；它不是物种永久数字，也不能直接当作管理者选用的安全数量。\n\n办公室使用一个教学logistic模型：dN/dt=rN(1−N/K)。其中N和K都以“只”为单位，r以“每年”为单位，r(1−N/K)是人均净增长率，dN/dt是当前总净增长率、单位只/年。本轮比较不计迁入迁出，并固定r=0.3/年、K=120只。\n\n唐沐算了两个点。N=60时，人均净增长率为0.3×(1−60/120)=0.15/年，总净增长为9只/年；N=100时，人均净增长率降到0.05/年，总净增长为5只/年。她在旁边注明：总增长并非N一增加就一直下降；在这个模型里它在K/2达到最大，再向K靠近时下降。\n\n回到芦湾的巡查记录，三次约90只仍可能来自迁入迁出抵消、繁殖时序、捕食、季节事件或计数误差。几天后，维护部门确认下一季浅水觅食区会减少。唐沐把这写成“资源条件改变，旧K需复核”；如果浅水食物确实是限制资源，K可能下降，但方向和幅度仍需调查。\n\n她只在模型旁做一个独立假设演示：若新条件下K假设为80只、当前N仍100，则dN/dt=0.3×100×(1−100/80)=−7.5只/年。这个负值不是芦湾预测。最终计划保留三次约90只，并要求补食物、巢位、出生死亡与迁移证据，没有把90或80写成管理上限。",
-    "explanation": "With r=0.3/year and K=120 birds, N=60 gives per-capita net growth of 0.15/year and total growth of 9 birds/year; N=100 gives 0.05/year and 5 birds/year. This comparison lies between K/2 and K.\n\nThree real-world counts near 90 cannot by themselves establish K. Reduced shallow-water area only shows that resource conditions have changed; if that resource limits the population, K may change, but its real direction and value require resource and demographic evidence.",
-    "explanationZh": "r=0.3/年、K=120只时，N=60的人均净增长为0.15/年、总增长9只/年；N=100时分别为0.05/年和5只/年。这个比较处在K/2到K之间。\n\n现实平线不能单独证明K。浅水区减少只说明资源条件变了；若该资源限制种群，K可能改变，但真实方向和数值需资源与人口过程证据。"
+    "storyBody": "The new sign still left blue ink on Tess’s fingers. She propped it against the railing at the bird hide. The top line read “The marsh can support ninety birds.” Volunteers had counted around ninety on each of the last three Sundays. When the school group came the following week, she’d promised the children could check the sign with their own tally counters.\n\nJoe came back from the bridge with his notebook held open. “Around ninety today too. But a dozen left the shallows, and I saw another group come in from outside.” He’d written both groups on the same page. A bird flew low past the railing. Tess brushed a finger over the number on the sign. The same count could include different birds coming here to feed.\n\nBy the time the school arrived on Sunday, the waterline had receded. The patch where there had been ripples was dry mud. Tess and the children each counted a section and still came up with about ninety. The girl closest to the water put down her counter. “There used to be a whole row over there. They’re all round that bend now.” It held the last patch of shallow water. Several birds were pushing through weeds there. One searched for a while, then turned and flew out of the bay.\n\nA boy asked if they could still use the sign. Tess lifted it off the railing. “Let’s write down how many were there when we counted. We’ll come back a few times while the water’s low and see if there’s still enough for them to eat.” The girl tore a page out of her notebook so the next group would know where to look. Peering between the rails, she coloured in the bend, a line of blue at a time.",
+    "storyBodyZh": "观鸟台的牌子刚送来，蓝墨水还蹭手。唐沐把它立到栏杆边。最上面一行写着「芦湾能养活九十只水鸟」。过去三个星期日，志愿者数到的都是九十只上下。她和老师说好了，下周让孩子们用手里的计数器验一验。\n\n同事老周举着本子从桥边回来。「今天也是九十上下。不过十来只从浅滩飞出去了，我在桥头又见一群从外面飞进来。」他把两拨鸟记在同一页。一只鸟从栏杆前掠过，唐沐摸了摸牌子上还没干的九字。总数差不多，来这里找吃的却未必一直是同一群。\n\n星期日学校来时，水线已经往后退了。上回满是涟漪的地方，露着一片干泥。唐沐和孩子们分段数了一圈，还是约九十只。站在最前面的女孩放下计数器，指了指泥边。「原先那边也有一排。它们现在都在那道弯里。」那是湾里仅剩的一片浅水。好几只鸟在那里拨水草，有一只找了一阵，转头飞出了湾。\n\n有孩子问那张牌还能不能用。唐沐把它从栏杆上取下来。「先写今天点数时看见多少只。等水少的时候多看几回，看它们还能不能在这里找到够吃的。」女孩想给下回来的同学留个记号，便从本子上撕了一张纸，沿着栏杆缝往外望，把蓝色一笔一笔涂到那道弯里。",
+    "explanation": "Carrying capacity is the population size an environment can sustain over time under given conditions. If food or nesting sites are limited, more birds can mean fewer resources per bird, affecting survival or reproduction. At the marsh, groups fly in and out even when the count stays near ninety. The shallows then shrink while the count remains much the same. Learning what the marsh can support takes more evidence about resources, births, deaths and movement.",
+    "explanationZh": "环境承载力是一定条件下，环境长期能支持的一个种群的数量。当食物或巢位不足，鸟越多，每只平均能分到的资源就可能越少，繁殖或存活也会受影响。芦湾三次都约有九十只，同时仍有鸟进出。即使水退后还能数到九十，能觅食的浅水变少也值得跟踪。长期支持量要靠资源、繁殖、死亡和迁移等证据判断。"
   },
   {
     "id": "0522-trophic-cascade",
@@ -14047,47 +14037,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Natural environments and wildlife",
     "fieldTitleZh": "自然环境与野生生物",
     "mode": "mechanism-explainer",
-    "titleZh": "清洁单停在了三只网笼",
-    "summaryZh": "苗圃开放前，林岑想把展示网笼整理得更清爽。六笼先接受相同的标签清洁与开笼处理，再随机选三笼把蜘蛛由10只减到5只；五天后，食叶毛虫和叶面积损失同时升高，她因此停止继续移蜘蛛。",
+    "titleZh": "洞少的那排",
+    "summaryZh": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。",
     "storyParagraphsZh": [
-      "苗圃周末要开放参观，林岑先整理六个育苗网笼。蛛网挡住几张标签，她用同一把软刷在六笼都只清掉挡字的蛛丝，开笼时间也尽量一致。原本的下一步是把蜘蛛再清掉一半，好让访客更容易看见叶面上的食叶毛虫。她先在清洁单上只勾了“标签可见”，把“移蜘蛛”留空。",
-      "六笼在育苗架上交错编号，不把处理笼全放在门边。每笼起始都有20只同类食叶毛虫和同样数量、同样大小的幼苗；温度、光照、浇水与网笼尺寸匹配。随机抽出的三笼从10只蜘蛛减到5只，另外三笼也开笼、捕捉同样时长，但蜘蛛随后放回，仍保持10只；操作中不碰毛虫和叶片。处理前，林岑给一批既有叶片编号，拍下完整面积，五天后仍比较这批叶片。",
-      "第五天，林岑先从定时录像里看到蜘蛛会捕食毛虫，毛虫则持续在叶片上取食。随后计数显示：低蜘蛛组三笼的毛虫平均剩17只，10只蜘蛛组三笼平均剩11只。逐笼对照标记叶片的前后照片，以缺损面积占其初始面积的比例估算，低蜘蛛组叶面积损失平均约28%，另一组约14%。她把录像时间点与当天计数一一对上。",
-      "林岑把六笼的温度记录摊在桌上，再逐一对照最初的幼苗表，两组的设置相同，五天内也没添过食物。她按笼号重放录像：蜘蛛捉住毛虫的片段后面，是同笼毛虫停在叶片边缘取食的画面。她给这些片段贴上笼号，连同第五天的计数、叶片前后照片放进同一页，准备继续追踪留下的三笼。",
-      "林岑把还没执行的“继续减蜘蛛”一栏划掉。入口处只修掉挡标签的蛛丝，观察窗旁添了一只放大镜，让访客照样能找毛虫。她把录像截帧、毛虫计数和叶片照片夹在同一块板上，板上各栏按笼号对齐，下次计数的位置仍空着。清洁单上留下了修标签的工作，减蜘蛛的那一栏不再往下勾。",
-      "开放当天，蜘蛛还在枝叶间移动。林岑把移蛛用的小捕捉杯收进柜子，清洁单停在“三笼已减、三笼保留”这一行；夹板上的11、17与14%、28%仍并排压在叶片照片下面。"
+      "「这里写的什么？」林岑的弟弟歪着头看展签。几根蛛丝正横在字前。他本来想找毛虫，蹲了半天却只数到两条。苗圃还有半小时开门。林岑已经拿起扫灰的小刷子，弟弟指着网罩里完整的叶片问：「这边怎么连洞也少？」",
+      "五天前苗圃学校组做了一个小比较。六个网罩各放了同样多的同种幼苗和食叶毛虫，遮光和浇水也一样。靠门和靠窗都放了两种罩，一种蜘蛛多些，一种少些。林岑把每个罩里几张叶片的旧照片调出来。弟弟认出那片带斑点的大叶子，抬头找了找，斑点旁的叶缘还是整的。",
+      "蜘蛛较少的一个罩里，叶子缺了一截，几条毛虫正在啃。蜘蛛多的几个罩里，剩下的毛虫少些，和五天前的照片比，原来那些叶片缺掉的面积也小些。林岑打开定时摄像头拍到的一段。画面里一只蜘蛛扑向毛虫。弟弟等视频重新播了一遍，又弯腰从网罩外看了看刚才那片叶子。",
+      "林岑把刷子放回去。她要把被蛛丝挡住的展签挪到架子外侧，弟弟先接过去，让她腾出一只手拿放大镜。门开时，两排都留在架上。第一个进来的女孩说她只看见蜘蛛。弟弟把放大镜转了半圈，镜片里，叶背的绿虫正往亮处爬。"
     ],
-    "overallZh": "营养级联是一个摄食层的变化通过消费者数量或行为，间接影响更下游资源或群落成员的过程。本篇六笼虚构比较用蜘蛛—食叶毛虫—幼苗链展示这一机制，但只支持该设定下的局部证据链。",
+    "overallZh": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。",
     "conceptNameZh": "营养级联",
     "explanationParagraphsZh": [
-      "营养级联指一个营养级的变化经两段或更多摄食关系，间接影响其他层级的消费者或资源。本篇追踪蜘蛛→食叶毛虫→叶片；10/5只蜘蛛对应11/17只毛虫与14%/28%叶损，是给定观察。",
-      "这些是虚构观察，不是由10/5直接计算出的必然结果。六笼小比较仍不能排除所有未测因素，也不能证明其他食物网会有同样方向或强度。"
+      "营养级联是一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛直接捕食毛虫，毛虫直接吃叶，蜘蛛因而可能间接减少叶片损失。故事的六个小罩是虚构比较。起始幼苗和毛虫相近，连续照片、观察到的捕食和毛虫余量共同支持这条解释。"
     ],
     "moduleZh": {
-      "intro": "先把清蛛丝与移蜘蛛拆开并匹配操作，再沿同一批网笼追踪捕食者、食叶消费者和叶片结果。",
-      "diagramTitle": "三笼减少蜘蛛后，哪两段变化把叶损连了起来",
+      "intro": "跟着谁吃谁看两步。吃叶的虫少了，变化才传到叶片。",
+      "diagramTitle": "从蜘蛛到叶片",
       "diagramSteps": [
-        "六笼做相同标签清洁并交错分配处理",
-        "三笼蜘蛛10→5，三笼假处理后仍为10",
-        "用录像确认蜘蛛捕食毛虫、毛虫取食叶片",
-        "比较五天后毛虫11/17与叶损14%/28%",
-        "停止继续移蜘蛛并保留记录作后续基线"
+        "先看到叶片差异",
+        "核对起点和摆放",
+        "核对中间一层",
+        "回到同一批叶片",
+        "保留眼前可见的线索"
       ],
       "diagramStepNotes": [
-        "清蛛丝不是移蜘蛛；六笼都做同类清洁。",
-        "每笼起始20只毛虫，幼苗和环境条件匹配，操作不碰毛虫和叶片。",
-        "行为观察补上捕食者→消费者→植物的具体路径。",
-        "叶损按同一批标记叶片缺损面积/初始面积计算；数值是虚构观察，不由蜘蛛数直接推算。",
-        "小样本仍可能有未测差异，因此不扩大成普遍效应。"
+        "有蜘蛛的那排标签难读，叶上的缺口反而少。",
+        "两组初始幼苗毛虫一样多，同样遮光浇水，位置交错。",
+        "蜘蛛较多的罩里剩下的毛虫较少，镜头里有蜘蛛捕食。",
+        "旧照片认得出叶片，比较相同叶子前后损失。",
+        "挪开展签，两排和叶背的虫都能继续观察。"
       ],
       "mapping": [
-        "软刷与标签 → 与移蜘蛛分开的清洁动作。",
-        "交错编号六笼 → 降低门边/里边位置混杂。",
-        "录像截帧 → 两段摄食关系的可见行为证据。",
-        "捕捉杯收回柜子 → 观察结果真正改变后续处理。"
+        "蜘蛛→毛虫 → 捕食把第一层的变化传到第二层。",
+        "毛虫→叶片 → 中间层的取食改变植物承受的损失。"
       ],
-      "boundary": "六笼均为虚构教学情境。消费者数量在真实生态中还会受温度、食物、疾病、迁移和随机过程影响；条件匹配只能限制部分替代解释。营养级联也不是任意一对捕食关系的同义词。",
-      "reflection": "如果低蜘蛛笼只有叶损更高，却没有毛虫数量和摄食行为记录，哪一段因果链仍然是空的？"
+      "boundary": "小规模观察还有未测差异。更复杂的食物网中，其他捕食者、替代食物和季节都可能改写级联的方向或强度。",
+      "reflection": "浅池里有鱼捕食吃藻的小动物。鱼变少后，要看哪些变化才能判断影响有没有传到藻类一层？"
     },
     "referencesZh": [
       {
@@ -14103,47 +14088,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持捕食者移除可改变群落关系的早期实验思路；不据此宣称所有生态系统都会出现同样层数或方向的响应。"
       }
     ],
-    "title": "The Cleaning Checklist Stops at Three Cages",
-    "summary": "Before the nursery opens, Lin Cen wants the display cages to look tidier. All six cages first receive the same label cleaning and cage-opening treatment, then three are randomly selected to reduce spiders from 10 to 5. Five days later, both leaf-eating caterpillar abundance and leaf-area loss are higher, so she stops removing more spiders.",
+    "title": "The Row with Fewer Holes",
+    "summary": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check.",
     "storyParagraphs": [
-      "The nursery is preparing to open for weekend visitors, and Lin Cen starts by tidying six seedling cages. Spider silk blocks several labels, so she uses the same soft brush in all six cages to remove only the strands covering text and keeps cage-opening time as similar as possible. Her original next step is to remove half the spiders as well, making the leaf-eating caterpillars easier for visitors to see. On the cleaning checklist, she checks only “labels visible” and leaves “remove spiders” blank.",
-      "The six cages are interleaved by number on the seedling rack so that all treatment cages are not clustered near the entrance. Each cage begins with 20 caterpillars of the same type and the same number and size of seedlings; temperature, light, watering, and cage dimensions are matched. Three cages chosen at random are reduced from 10 spiders to 5. The other three are also opened and handled for the same amount of capture time, but their spiders are returned, leaving 10. The handling does not touch caterpillars or leaves. Before treatment, Lin Cen marks a set of existing leaves and photographs their complete area; after five days, she compares those same leaves.",
-      "On the fifth day, Lin Cen first sees in time-lapse footage that spiders prey on caterpillars and that the caterpillars continue feeding on leaves. Counts then show that the three low-spider cages retain an average of 17 caterpillars, while the three cages with 10 spiders retain an average of 11. For every cage, before-and-after photographs of the marked leaves are compared, with loss measured as missing area divided by their initial area: average leaf-area loss is about 28% in the low-spider group and about 14% in the other group. She matches the video time points to the counts from the same day.",
-      "Lin Cen spreads the temperature logs across the table and checks each against the original seedling sheet. The settings match across groups, and no food has been added in five days. She replays the footage by cage number: a spider catching a caterpillar is followed by images of caterpillars feeding at leaf edges in that same cage. She labels the clips by cage and files them with the fifth-day counts and the before-and-after leaf photographs, ready to continue following the three retained cages.",
-      "Lin Cen crosses out the still-unperformed “continue reducing spiders” item. At the entrance, she trims only the silk blocking labels and adds a handheld magnifier beside the viewing window so visitors can still find caterpillars. She clips video stills, caterpillar counts, and leaf photographs to the same board with the columns aligned by cage number and the next count still blank. Label maintenance remains on the cleaning list; she stops checking off further spider removal.",
-      "On opening day, spiders are still moving among the leaves. Lin Cen puts the spider-capture cup back in the cabinet. The cleaning checklist stops at “three cages reduced, three retained,” while 11, 17, 14%, and 28% remain side by side beneath the leaf photographs."
+      "“What does that say?” Claire’s brother tilted his head to read the sign. Strands from a web stretched across the letters. He’d been looking for caterpillars for ages and had counted only two. The nursery would open in half an hour. Claire had already picked up her little dusting brush when he pointed at the leaves under the mesh. “How come there aren’t as many holes on this side either?”",
+      "Five days earlier the nursery’s school group had set up a small comparison. Each of six enclosures started with the same number of seedlings of the same kind and the same number of leaf-eating caterpillars, with matching shade and watering. There were enclosures with more spiders and with fewer spiders near both the door and the window. Claire opened the older photos of a few leaves from each one. Her brother recognised a large spotted leaf. He looked up and found the edge next to the spots intact.",
+      "In one of the enclosures with fewer spiders, pieces were missing from leaves and caterpillars were chewing around the edges. Fewer caterpillars were left in the enclosures with more spiders. Comparing photos of the same leaves from five days before showed that those enclosures had also lost less leaf area. Claire pulled up a recording from the camera. A spider pounced on a caterpillar. Her brother waited for the clip to play again, then bent to look at the spotted leaf from outside the mesh.",
+      "Claire put the brush down. Her brother took the card from her to clip it onto the outside of the rack, freeing her hand for a magnifier. Both groups were still on the rack when the doors opened. The first girl in said all she could see was a spider. Claire’s brother turned the magnifier half a turn. In the glass, a green caterpillar was crawling out from under a leaf toward the light."
     ],
-    "overall": "A trophic cascade is a process in which a change at one feeding level indirectly affects resources or community members further downstream through changes in consumer abundance or behavior. This six-cage fictional comparison uses a spider–leaf-eating caterpillar–seedling chain to illustrate the mechanism, but it supports only a local evidence chain under the stated setup.",
+    "overall": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check.",
     "conceptName": "Trophic cascade",
     "explanationParagraphs": [
-      "A trophic cascade is an indirect effect of change at one feeding level on consumers or resources at other levels through two or more feeding relationships. Here the chain is spiders→leaf-eating caterpillars→leaves; the 10/5 spider counts paired with 11/17 caterpillars and 14%/28% leaf loss are given observations.",
-      "These are fictional observations, not inevitable outputs calculated from 10/5. A six-cage comparison still cannot exclude every unmeasured factor or show that other food webs will have the same direction or strength."
+      "A trophic cascade occurs when a change at one level of a food web reaches another through a level in between. Spiders prey on caterpillars, and caterpillars eat leaves, so spiders may indirectly reduce leaf damage. The six fictional enclosures started with comparable seedlings and caterpillars. The photographs, observed feeding and remaining caterpillars together support that explanation."
     ],
     "module": {
-      "intro": "Separate silk cleaning from spider removal and match the handling, then trace predators, leaf-eating consumers, and leaf outcomes within the same cages.",
-      "diagramTitle": "After Spiders Are Reduced in Three Cages, Which Two Links Connect the Change to Leaf Loss?",
+      "intro": "Follow two feeding links. Changes in leaf eaters can pass on to the leaves themselves.",
+      "diagramTitle": "From spiders to leaves",
       "diagramSteps": [
-        "Give all six cages the same label cleaning and interleave treatment assignment",
-        "Reduce spiders from 10→5 in three cages; sham-handle the other three and keep 10",
-        "Use video to confirm spiders prey on caterpillars and caterpillars feed on leaves",
-        "Compare caterpillar averages of 11/17 and leaf loss of 14%/28% after five days",
-        "Stop further spider removal and retain the records as a later baseline"
+        "Notice the difference in leaves",
+        "Compare the starting conditions",
+        "Check the middle link",
+        "Go back to the same leaves",
+        "Keep what you can observe"
       ],
       "diagramStepNotes": [
-        "Removing obstructing silk is not the same intervention as removing spiders; all six cages receive the same type of cleaning.",
-        "Each cage begins with 20 caterpillars; seedlings and environmental conditions are matched, and handling does not touch caterpillars or leaves.",
-        "Behavioral observation supplies the concrete predator→consumer→plant pathway.",
-        "Leaf loss is missing area divided by initial area for the same marked leaves. The numbers are fictional observations, not calculated from spider counts.",
-        "The small comparison may still contain unmeasured differences, so the result is not generalized into a universal effect."
+        "Silk obscures the signs in one row, but fewer pieces of leaf are missing there.",
+        "The two groups start with equal numbers of seedlings and caterpillars, get matching shade and water, and use both shelf positions.",
+        "Fewer caterpillars remain where there are more spiders, and a camera records predation.",
+        "Photos tie each set of leaves to its earlier condition.",
+        "Move the label so visitors can compare both rows and look under the leaves."
       ],
       "mapping": [
-        "Soft brush and labels → a cleaning action kept separate from spider removal.",
-        "Six interleaved cage numbers → reduced entrance-versus-interior position confounding.",
-        "Video stills → visible evidence for the two feeding relationships.",
-        "Capture cup returned to the cabinet → the observations actually change the later treatment."
+        "Spiders to caterpillars → Predation transmits the first change to the next level.",
+        "Caterpillars to leaves → Feeding by the middle level changes how much leaf area is lost."
       ],
-      "boundary": "All six cages are a fictional teaching scenario. Consumer abundance in real ecosystems can also be affected by temperature, food, disease, migration, and stochastic processes; matching conditions limits only some alternative explanations. A trophic cascade is also not synonymous with any single predator–prey relationship.",
-      "reflection": "If the low-spider cages showed only greater leaf loss, but there were no caterpillar counts or feeding-behavior records, which link in the causal chain would still be missing?"
+      "boundary": "A small comparison cannot rule out every other difference. In a larger food web, other predators, alternative food and seasonal change can affect the direction or strength of a cascade.",
+      "reflection": "Fish in a shallow pond eat small algae grazers. If fish numbers fall, what changes would you check to see whether the effect reached the algae?"
     },
     "references": [
       {
@@ -14176,10 +14156,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "The nursery is preparing to open for weekend visitors, and Lin Cen starts by tidying six seedling cages. Spider silk blocks several labels, so she uses the same soft brush in all six cages to remove only the strands covering text and keeps cage-opening time as similar as possible. Her original next step is to remove half the spiders as well, making the leaf-eating caterpillars easier for visitors to see. On the cleaning checklist, she checks only “labels visible” and leaves “remove spiders” blank.\n\nThe six cages are interleaved by number on the seedling rack so that all treatment cages are not clustered near the entrance. Each cage begins with 20 caterpillars of the same type and the same number and size of seedlings; temperature, light, watering, and cage dimensions are matched. Three cages chosen at random are reduced from 10 spiders to 5. The other three are also opened and handled for the same amount of capture time, but their spiders are returned, leaving 10. The handling does not touch caterpillars or leaves. Before treatment, Lin Cen marks a set of existing leaves and photographs their complete area; after five days, she compares those same leaves.\n\nOn the fifth day, Lin Cen first sees in time-lapse footage that spiders prey on caterpillars and that the caterpillars continue feeding on leaves. Counts then show that the three low-spider cages retain an average of 17 caterpillars, while the three cages with 10 spiders retain an average of 11. For every cage, before-and-after photographs of the marked leaves are compared, with loss measured as missing area divided by their initial area: average leaf-area loss is about 28% in the low-spider group and about 14% in the other group. She matches the video time points to the counts from the same day.\n\nLin Cen spreads the temperature logs across the table and checks each against the original seedling sheet. The settings match across groups, and no food has been added in five days. She replays the footage by cage number: a spider catching a caterpillar is followed by images of caterpillars feeding at leaf edges in that same cage. She labels the clips by cage and files them with the fifth-day counts and the before-and-after leaf photographs, ready to continue following the three retained cages.\n\nLin Cen crosses out the still-unperformed “continue reducing spiders” item. At the entrance, she trims only the silk blocking labels and adds a handheld magnifier beside the viewing window so visitors can still find caterpillars. She clips video stills, caterpillar counts, and leaf photographs to the same board with the columns aligned by cage number and the next count still blank. Label maintenance remains on the cleaning list; she stops checking off further spider removal.\n\nOn opening day, spiders are still moving among the leaves. Lin Cen puts the spider-capture cup back in the cabinet. The cleaning checklist stops at “three cages reduced, three retained,” while 11, 17, 14%, and 28% remain side by side beneath the leaf photographs.",
-    "storyBodyZh": "苗圃周末要开放参观，林岑先整理六个育苗网笼。蛛网挡住几张标签，她用同一把软刷在六笼都只清掉挡字的蛛丝，开笼时间也尽量一致。原本的下一步是把蜘蛛再清掉一半，好让访客更容易看见叶面上的食叶毛虫。她先在清洁单上只勾了“标签可见”，把“移蜘蛛”留空。\n\n六笼在育苗架上交错编号，不把处理笼全放在门边。每笼起始都有20只同类食叶毛虫和同样数量、同样大小的幼苗；温度、光照、浇水与网笼尺寸匹配。随机抽出的三笼从10只蜘蛛减到5只，另外三笼也开笼、捕捉同样时长，但蜘蛛随后放回，仍保持10只；操作中不碰毛虫和叶片。处理前，林岑给一批既有叶片编号，拍下完整面积，五天后仍比较这批叶片。\n\n第五天，林岑先从定时录像里看到蜘蛛会捕食毛虫，毛虫则持续在叶片上取食。随后计数显示：低蜘蛛组三笼的毛虫平均剩17只，10只蜘蛛组三笼平均剩11只。逐笼对照标记叶片的前后照片，以缺损面积占其初始面积的比例估算，低蜘蛛组叶面积损失平均约28%，另一组约14%。她把录像时间点与当天计数一一对上。\n\n林岑把六笼的温度记录摊在桌上，再逐一对照最初的幼苗表，两组的设置相同，五天内也没添过食物。她按笼号重放录像：蜘蛛捉住毛虫的片段后面，是同笼毛虫停在叶片边缘取食的画面。她给这些片段贴上笼号，连同第五天的计数、叶片前后照片放进同一页，准备继续追踪留下的三笼。\n\n林岑把还没执行的“继续减蜘蛛”一栏划掉。入口处只修掉挡标签的蛛丝，观察窗旁添了一只放大镜，让访客照样能找毛虫。她把录像截帧、毛虫计数和叶片照片夹在同一块板上，板上各栏按笼号对齐，下次计数的位置仍空着。清洁单上留下了修标签的工作，减蜘蛛的那一栏不再往下勾。\n\n开放当天，蜘蛛还在枝叶间移动。林岑把移蛛用的小捕捉杯收进柜子，清洁单停在“三笼已减、三笼保留”这一行；夹板上的11、17与14%、28%仍并排压在叶片照片下面。",
-    "explanation": "A trophic cascade is an indirect effect of change at one feeding level on consumers or resources at other levels through two or more feeding relationships. Here the chain is spiders→leaf-eating caterpillars→leaves; the 10/5 spider counts paired with 11/17 caterpillars and 14%/28% leaf loss are given observations.\n\nThese are fictional observations, not inevitable outputs calculated from 10/5. A six-cage comparison still cannot exclude every unmeasured factor or show that other food webs will have the same direction or strength.",
-    "explanationZh": "营养级联指一个营养级的变化经两段或更多摄食关系，间接影响其他层级的消费者或资源。本篇追踪蜘蛛→食叶毛虫→叶片；10/5只蜘蛛对应11/17只毛虫与14%/28%叶损，是给定观察。\n\n这些是虚构观察，不是由10/5直接计算出的必然结果。六笼小比较仍不能排除所有未测因素，也不能证明其他食物网会有同样方向或强度。"
+    "storyBody": "“What does that say?” Claire’s brother tilted his head to read the sign. Strands from a web stretched across the letters. He’d been looking for caterpillars for ages and had counted only two. The nursery would open in half an hour. Claire had already picked up her little dusting brush when he pointed at the leaves under the mesh. “How come there aren’t as many holes on this side either?”\n\nFive days earlier the nursery’s school group had set up a small comparison. Each of six enclosures started with the same number of seedlings of the same kind and the same number of leaf-eating caterpillars, with matching shade and watering. There were enclosures with more spiders and with fewer spiders near both the door and the window. Claire opened the older photos of a few leaves from each one. Her brother recognised a large spotted leaf. He looked up and found the edge next to the spots intact.\n\nIn one of the enclosures with fewer spiders, pieces were missing from leaves and caterpillars were chewing around the edges. Fewer caterpillars were left in the enclosures with more spiders. Comparing photos of the same leaves from five days before showed that those enclosures had also lost less leaf area. Claire pulled up a recording from the camera. A spider pounced on a caterpillar. Her brother waited for the clip to play again, then bent to look at the spotted leaf from outside the mesh.\n\nClaire put the brush down. Her brother took the card from her to clip it onto the outside of the rack, freeing her hand for a magnifier. Both groups were still on the rack when the doors opened. The first girl in said all she could see was a spider. Claire’s brother turned the magnifier half a turn. In the glass, a green caterpillar was crawling out from under a leaf toward the light.",
+    "storyBodyZh": "「这里写的什么？」林岑的弟弟歪着头看展签。几根蛛丝正横在字前。他本来想找毛虫，蹲了半天却只数到两条。苗圃还有半小时开门。林岑已经拿起扫灰的小刷子，弟弟指着网罩里完整的叶片问：「这边怎么连洞也少？」\n\n五天前苗圃学校组做了一个小比较。六个网罩各放了同样多的同种幼苗和食叶毛虫，遮光和浇水也一样。靠门和靠窗都放了两种罩，一种蜘蛛多些，一种少些。林岑把每个罩里几张叶片的旧照片调出来。弟弟认出那片带斑点的大叶子，抬头找了找，斑点旁的叶缘还是整的。\n\n蜘蛛较少的一个罩里，叶子缺了一截，几条毛虫正在啃。蜘蛛多的几个罩里，剩下的毛虫少些，和五天前的照片比，原来那些叶片缺掉的面积也小些。林岑打开定时摄像头拍到的一段。画面里一只蜘蛛扑向毛虫。弟弟等视频重新播了一遍，又弯腰从网罩外看了看刚才那片叶子。\n\n林岑把刷子放回去。她要把被蛛丝挡住的展签挪到架子外侧，弟弟先接过去，让她腾出一只手拿放大镜。门开时，两排都留在架上。第一个进来的女孩说她只看见蜘蛛。弟弟把放大镜转了半圈，镜片里，叶背的绿虫正往亮处爬。",
+    "explanation": "A trophic cascade occurs when a change at one level of a food web reaches another through a level in between. Spiders prey on caterpillars, and caterpillars eat leaves, so spiders may indirectly reduce leaf damage. The six fictional enclosures started with comparable seedlings and caterpillars. The photographs, observed feeding and remaining caterpillars together support that explanation.",
+    "explanationZh": "营养级联是一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛直接捕食毛虫，毛虫直接吃叶，蜘蛛因而可能间接减少叶片损失。故事的六个小罩是虚构比较。起始幼苗和毛虫相近，连续照片、观察到的捕食和毛虫余量共同支持这条解释。"
   },
   {
     "id": "0522-habitat-fragmentation",
@@ -14189,47 +14169,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Natural environments and wildlife",
     "fieldTitleZh": "自然环境与野生生物",
     "mode": "lens-fable",
-    "titleZh": "通道照样铺，花带换了位置",
-    "summaryZh": "社区花园的3 m宽无障碍通道必须保留，它会占用原先一条40 m长的连续花草连接段。孟岚没有把40 m误当道路宽度，而是把被挪走的花草面积重新安排成沿路连续花带，减少两侧花区之间的裸露移动距离。",
+    "titleZh": "花地没有变小",
+    "summaryZh": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。",
     "storyParagraphsZh": [
-      "社区花园终于拿到预算，要铺一条3 m宽的平整通道，让轮椅和婴儿车能直达温室。孟岚跟工人走完放样线，发现路线沿着原有花草连接段伸出约40 m。铺装以后，两端花区之间这段连续植被就会断开，留下40 m缺少花草遮蔽的路线。她在图上标了路宽，又沿步行方向标出这段距离。",
-      "无障碍通行不能取消，孟岚先把总花草面积重新算清。施工前总量是1000㎡；被通道占用的花草会在其他位置补回，所以纸面总量仍可保持1000㎡。但她没有再用“1000=1000”结束讨论，因为花草被放在哪里会改变两侧区域之间是否还有连续可走的植被。",
-      "设计会上，她用一个独立假设比较帮助团队看清这个区别：两种布局都设1000㎡、花种和单位面积花密度相同；连续布局与“两块500㎡、最近花区之间有40 m无花覆盖距离”的布局各从西侧放40只标记蝴蝶，虚构30分钟观察分别有32只和13只到达东侧。这个观察是给定例子，不是从几何参数计算出的必然结果。",
-      "孟岚回到施工图，没有把32/13当成工程预测。3 m×40 m通道占去120㎡花草，原预算也安排补回120㎡。通道一侧有可种植的空地，她把其中80㎡改排成2 m×40 m连续花带，连接原来的两端，余下40㎡补在附近花区。总量账是1000−120+80+40=1000㎡。重排也改变斑块形状和边缘，因此这是改善连接的设计选择，不能用来单独测出连通性的效应。",
-      "新方案仍然有铺装路和边缘，窄花带也未必适合所有物种。孟岚只把目标写成“减少连续40 m无花覆盖”，并把后续观察位置留在连接带两端；真正是否提高现实物种穿越，要等建成后的数据，而不是从教学数字直接继承。",
-      "施工放样时，轮椅试走仍沿3 m宽通道通过，工人则按旁边的2 m花带线留出连续种植区。孟岚把图纸上的“40 m裸露段”划掉，换成两条并行的线：一条铺装，一条花带。"
+      "「这一段我自己来。」邻居把孟岚的手从轮椅扶手上轻轻推开，试着滚过工人临时铺好的平板。旧路下雨就积水，她有一回前轮陷进车辙，差点从椅子上滑下去。这回，板子只响了一声，轮椅就到了另一头。",
+      "正式的路要沿着原来的花边铺四十米，通到温室。孟岚拿着图去找在温室门口等她的小姑娘。小姑娘正蹲在一片低草前，看两只潮虫从叶子下面钻过去。「这些都要没了吗？」",
+      "工人说占了多少就补种多少。他们原打算把补种的都放到温室边，那里方便浇水。孟岚沿着地上的桩走回去，才看见这头的花丛和温室边的花丛，原本有一条低草带连在一起。照图一铺，从她站的这里到姑娘蹲的那里，中间四十米没有叶子可以躲。图上的两块花地加起来还是一样大。孟岚蹲下，把手指放进斑驳的叶影里，潮虫正沿着碰在一起的叶子往前。",
+      "他们重新拉了一道线。平整的路仍有三米宽，旁边用一块空地补出一条从头连到尾的草带，打算补的其余花草还种在温室边。小姑娘问潮虫是不是就能回来了。孟岚给她留了两个能蹲下看的地方，一个在近端，一个在温室门边。「先等这条带上的叶子挨到一起。到时候，两头都来看看。见到一只，就顺着叶子看它往哪儿走。」",
+      "路开放那天，邻居没喊孟岚，自己推过来了。小姑娘跟着她走到温室，回头瞧了瞧。草带里的苗刚立起来，还没能遮住土。她记清了两个观察点，说雨后再来。"
     ],
-    "overallZh": "栖息地破碎化是连续生境被分割成更小或更隔离斑块，使空间排列、边缘和连接发生变化；它应与单纯的生境总量丧失区分。本篇保留无障碍通道，同时通过重排花草面积降低隔离。 本篇人物和花园方案均为虚构。",
+    "overallZh": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。",
     "conceptNameZh": "栖息地破碎化",
     "explanationParagraphsZh": [
-      "栖息地破碎化是连续生境被分成较小或更隔离的斑块，改变空间连接与边缘；它需与生境总量丧失区分。等面积教学例中的32/13只蝴蝶为假设观察，不是从面积算出的结果。",
-      "通道占120㎡，补回80㎡连接带和40㎡附近花草，总量仍1000㎡。配置还改变形状和边缘，不能当成只改变连通性的实验。"
+      "栖息地破碎化会把原本连续的生境切成更小或更隔离的斑块。补回同样面积可以保住总量，配置不同仍会改变动物往来的连续遮蔽、路线与边缘。故事把部分植物沿路补成连接带，又保留了三米宽的无障碍路。连接带对潮虫实际能起多大作用，还要等植物长起来后观察。"
     ],
     "moduleZh": {
-      "intro": "先把3 m道路宽度与40 m无花移动距离分清，再在保留公共通行的前提下重排花草连接。",
-      "diagramTitle": "同样铺路，怎样把40米无花段改成并行花带",
+      "intro": "哪儿还有花草、它们之间隔着什么，要和总面积一起看。",
+      "diagramTitle": "面积一样，路还连着吗？",
       "diagramSteps": [
-        "确认通道宽3 m且沿原40 m花草连接段通过",
-        "保持花草总量补回而不把总量等同于连接",
-        "用40只起始蝴蝶的等面积假设比较说明可达性问题",
-        "把80㎡重排成2 m×40 m连续花带",
-        "保留通道并把现实穿越效果留待建成后观察"
+        "先守住要解决的问题",
+        "把原本的连接显出来",
+        "比较面积与间隔",
+        "把一部分补种放到连接处",
+        "等能观察到用途再判断"
       ],
       "diagramStepNotes": [
-        "40 m是沿移动方向缺少花草覆盖的长度，不是道路宽度。",
-        "面积相等不能自动保证空间功能相同。",
-        "32/13是给定虚构观察，不是模型公式输出。",
-        "通道占120㎡；补回80㎡连接带+40㎡附近花草。重排同时改变形状和边缘。",
-        "连接带可能减轻隔离，但不保证所有物种或功能恢复。"
+        "旧路会卡轮，平整路线能让邻居自己到温室。",
+        "低草从近端的花丛一直长到温室边。",
+        "一样多的花草全种在一端，原先的连接上仍会留下四十米空段。",
+        "预留三米道路，把部分植物沿路连起来。",
+        "两端都有观察点，小苗还没长成，暂时无法判断是否跨过。"
       ],
       "mapping": [
-        "3 m铺装线 → 合理且必须保留的无障碍需求。",
-        "40 m原花草连接段 → 被施工切断的连续移动条件。",
-        "2 m并行花带 → 以既有面积换来的连接设计。",
-        "两条并行放样线 → 通行与生态配置兼容后的具体结果。"
+        "面积相同的图纸 → 总量相同仍可能对应完全不同的分布。",
+        "连续的草带 → 为需要低处遮蔽的动物提供一条可检验的新路线。"
       ],
-      "boundary": "教学比较与32/13均为虚构设定。现实中面积、质量、边缘、行为和尺度会共同作用；总面积相同并不能证明局部质量相同。廊道或花带的实际效果需针对物种和场景验证，也不能替代全部丧失的生境功能。",
-      "reflection": "为什么把被占用的花草面积全部补到远处，可能保持1000㎡这个数字，却仍不能替代原来连续的40 m连接段？"
+      "boundary": "真实效果要看目标物种、宽度、微环境与周边路线。看到两端都有动物并不能证明同一个体已经穿越。",
+      "reflection": "两段溪边林隔着一排停车位。若补种计划都种回同样多的树，你会如何比较哪种更便于林下小动物往来？还要观察什么？"
     },
     "referencesZh": [
       {
@@ -14245,47 +14221,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持在特定实验条件下研究连通性和廊道效应；不据此宣称任何廊道对所有物种都保证有效。"
       }
     ],
-    "title": "The Path Still Gets Built; the Flower Strip Moves",
-    "summary": "The community garden’s 3 m-wide accessible path must remain, and it will occupy a previously continuous 40 m-long flower-and-grass connection. Meng Lan does not confuse the 40 m length with road width. Instead, she rearranges the displaced habitat area into a continuous strip beside the path, reducing the exposed movement distance between the two flower areas.",
+    "title": "The Beds Looked Just as Big",
+    "summary": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear.",
     "storyParagraphs": [
-      "The community garden finally has funding for a smooth 3 m-wide path so wheelchairs and strollers can reach the greenhouse directly. Meng Lan walks the layout line with the workers and finds that it follows an existing vegetation connection for about 40 m. Paving would interrupt that continuous cover between the flower areas at either end, leaving 40 m without flower-and-grass shelter. She marks the width on the drawing, then marks the distance along the route.",
-      "Accessible passage cannot be cancelled, so Meng Lan first recalculates the total flower-and-grass area. Before construction it totals 1000 m². The vegetation occupied by the path can be replanted elsewhere, so the paper total can still remain 1000 m². But she no longer lets “1000=1000” end the discussion, because where the vegetation is placed changes whether there is still continuous cover between the two areas.",
-      "At the design meeting, she uses a separate hypothetical comparison to make the distinction visible. Both layouts are assigned 1000 m², with the same flower species and flower density per unit area. In the continuous layout and in a layout with two 500 m² patches separated by 40 m without flower cover, 40 marked butterflies are released from the west side. In a fictional 30-minute observation, 32 and 13 respectively reach the east side. The observation is given as an example, not calculated as an inevitable result of the geometry.",
-      "Meng Lan returns to the construction drawing without treating 32/13 as a project prediction. The 3 m×40 m path displaces 120 m² of vegetation, and the budget provides 120 m² of replacement planting. Plantable ground is available beside the path. She places 80 m² of the replacement there as a continuous 2 m×40 m flower strip connecting the original endpoints, and puts the remaining 40 m² in nearby flower areas. The area account is 1000−120+80+40=1000 m². Rearrangement also changes patch shape and edges, so this is a design choice to improve connectivity, not a way to measure its effect in isolation.",
-      "The new design still contains pavement and edges, and a narrow flower strip may not suit every species. Meng Lan writes only the goal “reduce the continuous 40 m without flower cover” and marks future observation points at both ends of the connecting strip. Whether real species actually cross more often must come from post-construction data rather than being inherited from the hypothetical numbers.",
-      "During construction layout, the wheelchair trial still follows the 3 m-wide path successfully, while workers mark out the continuous 2 m flower strip beside it. Meng Lan crosses out “40 m exposed section” on the drawing and replaces it with two parallel lines: one paved, one planted."
+      "“I’ll try this stretch myself.” Rose’s neighbour gently pushed Rose’s hand off the wheelchair handle and rolled onto the flat boards the builders had put down. Rain filled a rut in the old path. Once a front wheel had dropped into it and she’d nearly slid out of the chair. This time the boards gave one small creak and she was across.",
+      "The permanent path would follow forty metres of the old planting along the way to the greenhouse. Rose took the plan over to a girl who was waiting for her there. The girl crouched beside the low plants, watching two woodlice disappear under a leaf. “Is this all going?”",
+      "The builder said they would replace every square metre of planting they took up. They’d planned to put all the replacement plants by the greenhouse, within easy reach of the tap. Rose followed the stakes back and saw that a low strip of vegetation linked the bed at this end to the one by the greenhouse. Under the new plan, forty metres between them would offer no leaves to shelter under. The two beds would add up to the same area on the plan. Rose put a finger in the mottled shade and watched a woodlouse walk under two leaves that touched.",
+      "They ran another string line. The level path would still be three metres wide. They’d use some open ground alongside it to plant a continuous strip, with the rest of the replacement plants going by the greenhouse. The girl asked whether the woodlice would come back. Rose pointed out two places for the girl to crouch and watch, one at the near end and one beside the greenhouse. “Let the leaves grow until they touch. Then we can look at both ends. If we spot one, we can watch where it goes along the strip.”",
+      "On opening day Rose’s neighbour rolled along the path without calling for help. The girl followed her to the greenhouse and looked back. Plants were standing up in the strip, but you could still see the soil between them. She made sure she knew where both lookout spots were and said she’d come back after rain."
     ],
-    "overall": "Habitat fragmentation is the division of continuous habitat into smaller or more isolated patches, changing spatial arrangement, edges, and connectivity. It should be distinguished from habitat loss in total area. This article keeps the accessible path while rearranging flower-and-grass area to reduce isolation. The people and garden design in this story are fictional.",
+    "overall": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear.",
     "conceptName": "Habitat fragmentation",
     "explanationParagraphs": [
-      "Habitat fragmentation divides continuous habitat into smaller or more isolated patches, changing spatial connectivity and edges. It should be distinguished from loss of total habitat area. The 32/13 butterflies in the equal-area teaching comparison are hypothetical observations, not results calculated from area.",
-      "The path occupies 120 m², replaced by an 80 m² connecting strip and 40 m² of nearby planting, retaining 1000 m² in total. Shape and edges also change, so this is not an experiment that changes connectivity alone."
+      "Fragmentation divides continuous habitat into smaller or more isolated patches. Replacing the same amount of habitat keeps the area on paper, but a different arrangement can change cover, movement routes and edges. In the story some planting goes alongside the accessible path as a continuous strip. How much this helps woodlice remains to be seen once it has grown in."
     ],
     "module": {
-      "intro": "Separate the 3 m road width from the 40 m movement distance without flower cover, then rearrange habitat connectivity while retaining public access.",
-      "diagramTitle": "With the Same Path, How Can a 40 m Uncovered Section Become a Parallel Flower Strip?",
+      "intro": "As well as counting the area, look at where the plants go and what lies between them.",
+      "diagramTitle": "The same area: is there still a way through?",
       "diagramSteps": [
-        "Confirm that the path is 3 m wide and runs along the original 40 m vegetation connection",
-        "Restore total vegetation area without treating total amount as equivalent to connectivity",
-        "Use an equal-area hypothetical comparison with 40 starting butterflies to illustrate accessibility",
-        "Rearrange 80 m² into a continuous 2 m×40 m flower strip",
-        "Keep the path and leave real crossing effects for post-construction observation"
+        "Keep the access goal in view",
+        "Find the connection in the original layout",
+        "Compare area and the gap",
+        "Put some replacement planting along the connection",
+        "Judge use once there is something to observe"
       ],
       "diagramStepNotes": [
-        "40 m is the length lacking flower cover along the movement direction, not the road width.",
-        "Equal area does not automatically guarantee equal spatial function.",
-        "32/13 are given fictional observations, not outputs from a model formula.",
-        "The path occupies 120 m²; replacement is 80 m² of connecting strip plus 40 m² nearby. Rearrangement also changes shape and edges.",
-        "The connecting strip may reduce isolation but does not guarantee recovery of all species or functions."
+        "The old rut catches wheels. A level path lets Rose’s neighbour reach the greenhouse on her own.",
+        "The low cover connects the near bed and the greenhouse bed.",
+        "The same total area next to the greenhouse still leaves forty uncovered metres on the original connection.",
+        "A three-metre path stays open beside the new strip of plants.",
+        "Keep observation spots at both ends and wait for the plants to grow in before drawing conclusions."
       ],
       "mapping": [
-        "3 m paved line → the legitimate accessible-route requirement that remains.",
-        "Original 40 m vegetation connection → the continuous movement condition interrupted by construction.",
-        "2 m parallel flower strip → a connectivity design created by rearranging existing habitat area.",
-        "Two parallel layout lines → the concrete result after making access and ecological configuration compatible."
+        "Equal areas on a plan → Matching totals can conceal a different arrangement.",
+        "Continuous low planting → A new route worth checking for animals that move under cover."
       ],
-      "boundary": "The teaching comparison and the 32/13 counts are fictional assumptions. In reality, area, quality, edge conditions, behavior, and scale can act together; equal total area does not prove equal local habitat quality. The actual effect of a corridor or flower strip must be tested for the species and setting, and it cannot replace all habitat functions that may be lost.",
-      "reflection": "Why can moving all displaced vegetation to a distant location preserve the number 1000 m² yet still fail to replace the original continuous 40 m connection?"
+      "boundary": "Effects depend on the species, width, microclimate and surrounding routes. Seeing animals at both ends does not show that the same animal crossed.",
+      "reflection": "A row of parking spaces separates two wooded strips along a creek. Two plans replace the same number of trees. How would you compare which layout better supports small animals moving under cover, and what would you observe?"
     },
     "references": [
       {
@@ -14318,10 +14290,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "The community garden finally has funding for a smooth 3 m-wide path so wheelchairs and strollers can reach the greenhouse directly. Meng Lan walks the layout line with the workers and finds that it follows an existing vegetation connection for about 40 m. Paving would interrupt that continuous cover between the flower areas at either end, leaving 40 m without flower-and-grass shelter. She marks the width on the drawing, then marks the distance along the route.\n\nAccessible passage cannot be cancelled, so Meng Lan first recalculates the total flower-and-grass area. Before construction it totals 1000 m². The vegetation occupied by the path can be replanted elsewhere, so the paper total can still remain 1000 m². But she no longer lets “1000=1000” end the discussion, because where the vegetation is placed changes whether there is still continuous cover between the two areas.\n\nAt the design meeting, she uses a separate hypothetical comparison to make the distinction visible. Both layouts are assigned 1000 m², with the same flower species and flower density per unit area. In the continuous layout and in a layout with two 500 m² patches separated by 40 m without flower cover, 40 marked butterflies are released from the west side. In a fictional 30-minute observation, 32 and 13 respectively reach the east side. The observation is given as an example, not calculated as an inevitable result of the geometry.\n\nMeng Lan returns to the construction drawing without treating 32/13 as a project prediction. The 3 m×40 m path displaces 120 m² of vegetation, and the budget provides 120 m² of replacement planting. Plantable ground is available beside the path. She places 80 m² of the replacement there as a continuous 2 m×40 m flower strip connecting the original endpoints, and puts the remaining 40 m² in nearby flower areas. The area account is 1000−120+80+40=1000 m². Rearrangement also changes patch shape and edges, so this is a design choice to improve connectivity, not a way to measure its effect in isolation.\n\nThe new design still contains pavement and edges, and a narrow flower strip may not suit every species. Meng Lan writes only the goal “reduce the continuous 40 m without flower cover” and marks future observation points at both ends of the connecting strip. Whether real species actually cross more often must come from post-construction data rather than being inherited from the hypothetical numbers.\n\nDuring construction layout, the wheelchair trial still follows the 3 m-wide path successfully, while workers mark out the continuous 2 m flower strip beside it. Meng Lan crosses out “40 m exposed section” on the drawing and replaces it with two parallel lines: one paved, one planted.",
-    "storyBodyZh": "社区花园终于拿到预算，要铺一条3 m宽的平整通道，让轮椅和婴儿车能直达温室。孟岚跟工人走完放样线，发现路线沿着原有花草连接段伸出约40 m。铺装以后，两端花区之间这段连续植被就会断开，留下40 m缺少花草遮蔽的路线。她在图上标了路宽，又沿步行方向标出这段距离。\n\n无障碍通行不能取消，孟岚先把总花草面积重新算清。施工前总量是1000㎡；被通道占用的花草会在其他位置补回，所以纸面总量仍可保持1000㎡。但她没有再用“1000=1000”结束讨论，因为花草被放在哪里会改变两侧区域之间是否还有连续可走的植被。\n\n设计会上，她用一个独立假设比较帮助团队看清这个区别：两种布局都设1000㎡、花种和单位面积花密度相同；连续布局与“两块500㎡、最近花区之间有40 m无花覆盖距离”的布局各从西侧放40只标记蝴蝶，虚构30分钟观察分别有32只和13只到达东侧。这个观察是给定例子，不是从几何参数计算出的必然结果。\n\n孟岚回到施工图，没有把32/13当成工程预测。3 m×40 m通道占去120㎡花草，原预算也安排补回120㎡。通道一侧有可种植的空地，她把其中80㎡改排成2 m×40 m连续花带，连接原来的两端，余下40㎡补在附近花区。总量账是1000−120+80+40=1000㎡。重排也改变斑块形状和边缘，因此这是改善连接的设计选择，不能用来单独测出连通性的效应。\n\n新方案仍然有铺装路和边缘，窄花带也未必适合所有物种。孟岚只把目标写成“减少连续40 m无花覆盖”，并把后续观察位置留在连接带两端；真正是否提高现实物种穿越，要等建成后的数据，而不是从教学数字直接继承。\n\n施工放样时，轮椅试走仍沿3 m宽通道通过，工人则按旁边的2 m花带线留出连续种植区。孟岚把图纸上的“40 m裸露段”划掉，换成两条并行的线：一条铺装，一条花带。",
-    "explanation": "Habitat fragmentation divides continuous habitat into smaller or more isolated patches, changing spatial connectivity and edges. It should be distinguished from loss of total habitat area. The 32/13 butterflies in the equal-area teaching comparison are hypothetical observations, not results calculated from area.\n\nThe path occupies 120 m², replaced by an 80 m² connecting strip and 40 m² of nearby planting, retaining 1000 m² in total. Shape and edges also change, so this is not an experiment that changes connectivity alone.",
-    "explanationZh": "栖息地破碎化是连续生境被分成较小或更隔离的斑块，改变空间连接与边缘；它需与生境总量丧失区分。等面积教学例中的32/13只蝴蝶为假设观察，不是从面积算出的结果。\n\n通道占120㎡，补回80㎡连接带和40㎡附近花草，总量仍1000㎡。配置还改变形状和边缘，不能当成只改变连通性的实验。"
+    "storyBody": "“I’ll try this stretch myself.” Rose’s neighbour gently pushed Rose’s hand off the wheelchair handle and rolled onto the flat boards the builders had put down. Rain filled a rut in the old path. Once a front wheel had dropped into it and she’d nearly slid out of the chair. This time the boards gave one small creak and she was across.\n\nThe permanent path would follow forty metres of the old planting along the way to the greenhouse. Rose took the plan over to a girl who was waiting for her there. The girl crouched beside the low plants, watching two woodlice disappear under a leaf. “Is this all going?”\n\nThe builder said they would replace every square metre of planting they took up. They’d planned to put all the replacement plants by the greenhouse, within easy reach of the tap. Rose followed the stakes back and saw that a low strip of vegetation linked the bed at this end to the one by the greenhouse. Under the new plan, forty metres between them would offer no leaves to shelter under. The two beds would add up to the same area on the plan. Rose put a finger in the mottled shade and watched a woodlouse walk under two leaves that touched.\n\nThey ran another string line. The level path would still be three metres wide. They’d use some open ground alongside it to plant a continuous strip, with the rest of the replacement plants going by the greenhouse. The girl asked whether the woodlice would come back. Rose pointed out two places for the girl to crouch and watch, one at the near end and one beside the greenhouse. “Let the leaves grow until they touch. Then we can look at both ends. If we spot one, we can watch where it goes along the strip.”\n\nOn opening day Rose’s neighbour rolled along the path without calling for help. The girl followed her to the greenhouse and looked back. Plants were standing up in the strip, but you could still see the soil between them. She made sure she knew where both lookout spots were and said she’d come back after rain.",
+    "storyBodyZh": "「这一段我自己来。」邻居把孟岚的手从轮椅扶手上轻轻推开，试着滚过工人临时铺好的平板。旧路下雨就积水，她有一回前轮陷进车辙，差点从椅子上滑下去。这回，板子只响了一声，轮椅就到了另一头。\n\n正式的路要沿着原来的花边铺四十米，通到温室。孟岚拿着图去找在温室门口等她的小姑娘。小姑娘正蹲在一片低草前，看两只潮虫从叶子下面钻过去。「这些都要没了吗？」\n\n工人说占了多少就补种多少。他们原打算把补种的都放到温室边，那里方便浇水。孟岚沿着地上的桩走回去，才看见这头的花丛和温室边的花丛，原本有一条低草带连在一起。照图一铺，从她站的这里到姑娘蹲的那里，中间四十米没有叶子可以躲。图上的两块花地加起来还是一样大。孟岚蹲下，把手指放进斑驳的叶影里，潮虫正沿着碰在一起的叶子往前。\n\n他们重新拉了一道线。平整的路仍有三米宽，旁边用一块空地补出一条从头连到尾的草带，打算补的其余花草还种在温室边。小姑娘问潮虫是不是就能回来了。孟岚给她留了两个能蹲下看的地方，一个在近端，一个在温室门边。「先等这条带上的叶子挨到一起。到时候，两头都来看看。见到一只，就顺着叶子看它往哪儿走。」\n\n路开放那天，邻居没喊孟岚，自己推过来了。小姑娘跟着她走到温室，回头瞧了瞧。草带里的苗刚立起来，还没能遮住土。她记清了两个观察点，说雨后再来。",
+    "explanation": "Fragmentation divides continuous habitat into smaller or more isolated patches. Replacing the same amount of habitat keeps the area on paper, but a different arrangement can change cover, movement routes and edges. In the story some planting goes alongside the accessible path as a continuous strip. How much this helps woodlice remains to be seen once it has grown in.",
+    "explanationZh": "栖息地破碎化会把原本连续的生境切成更小或更隔离的斑块。补回同样面积可以保住总量，配置不同仍会改变动物往来的连续遮蔽、路线与边缘。故事把部分植物沿路补成连接带，又保留了三米宽的无障碍路。连接带对潮虫实际能起多大作用，还要等植物长起来后观察。"
   },
   {
     "id": "0531-chemical-equilibrium",
@@ -14331,47 +14303,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Chemistry",
     "fieldTitleZh": "化学",
     "mode": "mechanism-explainer",
-    "titleZh": "A和B几乎不再变化，反应是不是结束了",
-    "summaryZh": "虚构A⇌B模型从[A]=6、[B]=0开始，A下降、B上升并逐渐接近2:4。分析员把有限时间的近似平台与理论平衡值分开，再用正逆速率、理想化加A扰动和给定催化设置检查动态平衡。",
+    "titleZh": "停在八和十六",
+    "summaryZh": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。",
     "storyParagraphsZh": [
-      "分析员沈岑要为培训材料解释一个虚构、恒温、固定体积的可逆反应A⇌B。模型起始设[A]=6、[B]=0 mmol/L，总浓度6。设k_f=0.02/min、k_r=0.01/min，速率规则为v_f=k_f[A]、v_r=k_r[B]，两速率单位都是mmol/(L·min)。所以t=0时正向速率0.12、逆向0；随着B生成，逆向反应也开始。",
-      "模拟继续运行时，[A]下降、[B]上升，正向速率逐渐降低、逆向逐渐升高。它们不会在有限时间突然“啪”地到达精确平衡。模拟到200 min时，屏幕约为[A]=2.01、[B]=3.99；曲线已经很平，但仍只是接近理论极限。",
-      "沈岑随后用模型方程算理论平衡，而不是把有限时刻读数当精确值。平衡要求0.02[A]=0.01[B]，即[B]/[A]=2；总浓度6，所以理论值是[A]=2、[B]=4。只有在这个理论平衡状态下，两方向速率才精确同为0.04 mmol/(L·min)，且都非零。",
-      "为了检查扰动，模拟器提供一个理想化“浓度设定”操作：从理论平衡状态出发，在温度和体积保持不变的模型里把[A]瞬时设为3、[B]保持4，相当于增加1 mmol/L A。这个按钮只改变模拟中的浓度，不模拟移液、混合或体积变化。随后体系重新封闭，此时v_f=0.06、v_r=0.04，B开始净增加。",
-      "扰动后总浓度为7，新平衡仍满足[B]/[A]=2，因此理论值为[A]=7/3、[B]=14/3。沈岑再启用模型的“催化设置”：它被明确定义为把k_f和k_r都翻倍。这个给定设置使松弛更快，但二者比值不变，所以同温下理论平衡组成仍是7/3和14/3。",
-      "她最后把两种画面并排：200 min时约2.01/3.99的有限模拟读数，以及方程算出的理论2/4。旁边保留正逆速率。她在培训稿中把“曲线平了，反应完成”改成“本模型的组成已接近理论平衡”，让非零的两条速率留在同一页。若换成实际体系，还要另查物质交换和速率规则，不能只搬用这张图的设置。"
+      "“是不是卡住了？”弟弟按住科学馆的屏幕。蓝点八个，黄点十六个，数字半天没动。他俩排了很久，身后又有人在等。许夏摸到屏幕下的“重新开始”，想把他带回开头那一幕。那时二十四个点全是蓝的，数字跳得很快。",
+      "弟弟没让她按。“刚才这个点闪了。”同一张画面里，点可以从蓝变黄，也可以从黄变蓝。旁边还有个慢放键。许夏退开半步，让他自己按。",
+      "一个蓝点变黄，接着又一个。两个黄点也变蓝了。每个变过颜色的点外面都暂时留一道白圈。弟弟用指尖跟着圈数了一遍。画面走完一格，蓝点少了两个，又从黄点那儿添了两个。黄点也一样，添了两个，少了两个。",
+      "他让下一格也慢慢放完。白圈换了地方，数字还是八和十六。身后的人问轮到她了吗。弟弟从椅子上滑下来，把椅子往她那边推了推。“它还在跑，”他说，“慢一点你就能看见。”"
     ],
-    "overallZh": "化学平衡是给定条件下可逆反应正逆速率相等的动态状态，浓度不必相等。本模型从6/0出发，在有限时间逐渐接近理论2/4，近似平台不等于精确平衡。组成扰动会打破原平衡；催化可加快接近过程，却不改变同温下的平衡常数。",
+    "overallZh": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。",
     "conceptNameZh": "化学平衡",
     "explanationParagraphsZh": [
-      "模型从6/0开始，t=0时速率0.12/0 mmol/(L·min)；200 min约2.01/3.99 mmol/L。理论平衡由速率式和总量算得精确2/4 mmol/L，此时正逆速率才都精确为0.04 mmol/(L·min)。",
-      "理想扰动把A设3、B保4 mmol/L后，速率为0.06/0.04 mmol/(L·min)；模型催化设置规定两个k同时翻倍，只加快松弛，不改变同温下1:2平衡比例。"
+      "化学平衡是可逆反应的一种动态状态。在封闭体系、条件保持不变时，平衡下正向与逆向反应速率相同，宏观组成保持稳定。展项把蓝点和黄点的互相转化放慢给人看。平衡时每格各换两颗，两种颜色的总数仍分别是八和十六。两边相等的是转化速率，各有多少颗可以不同。"
     ],
     "moduleZh": {
-      "intro": "把有限时间的近似平台、理论平衡值、扰动和催化设置分开，避免从一条平线直接推断微观状态。",
-      "diagramTitle": "从6:0到接近2:4，正逆速率怎样靠近",
+      "intro": "看见组成停在同一组数字后，再看两边是否还在转化。",
+      "diagramTitle": "为什么八和十六依然在动",
       "diagramSteps": [
-        "从[A]=6、[B]=0计算初始正逆速率",
-        "跟踪组成变化如何让正向下降、逆向上升",
-        "用方程求理论2:4并与有限时刻近似值区分",
-        "理想化增加A后重新计算0.06与0.04并观察松弛",
-        "在给定双k翻倍设置下比较到达速度与最终组成"
+        "同一体系里有两种状态",
+        "起初两边的转化量不同",
+        "总数变化变小",
+        "放慢并分别数两种方向",
+        "相抵后组成保持稳定"
       ],
       "diagramStepNotes": [
-        "k_f=0.02/min、k_r=0.01/min；t=0时v_f=0.02×6=0.12、v_r=0 mmol/(L·min)。",
-        "B出现后逆向反应立即非零；200 min约A=2.01、B=3.99。",
-        "理论平衡A=2、B=4 mmol/L，此时v_f=v_r=0.04 mmol/(L·min)。",
-        "固定温度/体积模型中理想设A=3、B=4 mmol/L，随后重新封闭，v_f=0.06>v_r=0.04 mmol/(L·min)。",
-        "催化设置明确定义k_f、k_r都翻倍；这是模型比较，不是所有真实催化剂的定量规律。"
+        "全部二十四颗粒子都在屏幕同一体系内，蓝可以变黄，黄也可以变蓝。",
+        "开始全是蓝点，蓝能变黄，黄还很少，逆向事件少。",
+        "黄点多起来后，逆向转化也多了。展项后来停留在八蓝、十六黄。",
+        "放慢后，一格展示两个蓝变黄和两个黄变蓝。两种方向都在发生。",
+        "同一段时间内，蓝的减少量和增加量相抵。黄也一样。"
       ],
       "mapping": [
-        "6→约2.01的A轨迹与0→约3.99的B轨迹 → 有限时间松弛。",
-        "理论2/4值 → 由模型规则求出的平衡极限。",
-        "理想A浓度设定 → 明确的组成扰动而非现实加液步骤。",
-        "双k翻倍设置 → 保持k_f/k_r不变的可比催化模型。"
+        "点的颜色 → 教学模型中可逆反应的两种化学状态。",
+        "一格内分方向记数 → 在相同的时间里比较正向与逆向转化速率。"
       ],
-      "boundary": "本例规定一级速率式，数值只作教学。若催化后仍用同温下相同的A⇌B一级形式，k_f/k_r须保持原平衡比；真实催化路径可能引入新步骤或速率式，不能一律照搬“双k翻倍”。真实平台还可能来自极慢反应、仪器分辨率不足或开放稳态；实际加料也涉及体积与混合。",
-      "reflection": "把200 min的四舍五入读数[A]=2.01、[B]=3.99 mmol/L代入给定速率式：正逆速率是否为零、是否恰好相等？这能怎样帮助你检查“曲线近乎水平，所以反应停止”的说法？"
+      "boundary": "屏幕用固定步数画出理想平衡。真实体系中的单次事件可能涨落，观察的是宏观组成和平均速率。只看到数字不变，还要核对是否有物质进出以及反应是否仍在发生。",
+      "reflection": "若保持同样条件，左边有五十颗、右边有五颗，每分钟仍各有一颗换到对面，你能从中判断出什么？"
     },
     "referencesZh": [
       {
@@ -14401,47 +14368,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "science-mechanism-mixed-14-pdc-b-edit-pass3-evidence.json"
       ]
     },
-    "title": "A and B Hardly Change Anymore—Has the Reaction Ended?",
-    "summary": "A fictional A⇌B model starts at [A]=6 and [B]=0. A falls and B rises, gradually approaching 2:4. The analyst separates a finite-time near-plateau from the theoretical equilibrium values, then checks dynamic equilibrium using forward and reverse rates, an idealized A perturbation, and a defined catalyst setting.",
+    "title": "Still at Eight and Sixteen",
+    "summary": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other.",
     "storyParagraphs": [
-      "Analyst Shen Cen needs to explain a fictional reversible reaction A⇌B for training materials, at constant temperature and fixed volume. The model starts at [A]=6 and [B]=0 mmol/L, for a total concentration of 6. It sets k_f=0.02/min and k_r=0.01/min, with rate laws v_f=k_f[A] and v_r=k_r[B]. Both rates are in mmol/(L·min). At t=0 the forward rate is therefore 0.12 and the reverse rate zero; as B forms, the reverse reaction starts as well.",
-      "As the simulation continues, [A] falls and [B] rises. The forward rate gradually decreases while the reverse rate increases. They do not suddenly snap to exact equilibrium at a finite moment. At 200 min, the screen shows approximately [A]=2.01 and [B]=3.99; the curves are already very flat, but the values are still only approaching the theoretical limit.",
-      "Shen Cen then calculates the theoretical equilibrium from the model equations rather than treating a finite-time reading as exact. Equilibrium requires 0.02[A]=0.01[B], so [B]/[A]=2. With total concentration 6, the theoretical values are [A]=2 and [B]=4. Only at this theoretical equilibrium state are the two directional rates exactly equal at 0.04 mmol/(L·min), and both remain nonzero.",
-      "To test a perturbation, the simulator provides an idealized “concentration setting” operation. Starting from the theoretical equilibrium state, it sets [A]=3 while [B] remains 4, with temperature and volume fixed, equivalent to increasing A by 1 mmol/L. The control changes only the simulated concentration; it does not model pipetting, mixing, or a volume change. The system is then closed again, with v_f=0.06 and v_r=0.04, so B begins to increase net.",
-      "After the perturbation, total concentration is 7. The same rate rules still apply, so the new equilibrium requires [B]/[A]=2, giving theoretical values [A]=7/3 and [B]=14/3. Shen Cen then activates the model’s “catalyst setting,” explicitly defined as doubling both k_f and k_r. This specified comparison relaxes to equilibrium faster, but their ratio is unchanged, so the theoretical equilibrium composition at the same temperature remains 7/3 and 14/3.",
-      "She ends by placing two views side by side: the finite simulation reading of about 2.01/3.99 at 200 min and the theoretical 2/4 calculated from the equations. The forward and reverse rates remain beside them. In the training draft, she replaces “flat curves, reaction completed” with “the composition in this model is close to theoretical equilibrium,” keeping both nonzero rates on the same page. An actual system would require separate checks of material exchange and rate rules, rather than simply borrowing these settings."
+      "“Is it stuck?” Emma’s brother had his finger on the museum screen. Eight blue dots, sixteen yellow. The numbers hadn’t changed in ages. They’d queued for a long time, and someone was already waiting behind them. Emma reached for Reset so he could go back to the beginning, when all twenty-four dots were blue and the numbers changed quickly.",
+      "Her brother stopped her. “That one just flashed.” A dot could turn from blue to yellow or from yellow to blue, right there on the same screen. There was a button to slow the display down. Emma stepped back and let him press it.",
+      "One blue dot turned yellow, then another. Two yellow dots turned blue as well. A white ring lingered around every dot that changed colour. He counted the rings with his finger. By the end of the step the blue side had lost two dots and gained two from the yellow side. Yellow had gained two and lost two as well.",
+      "He let the next step play slowly too. The rings appeared in different places. The numbers still read eight and sixteen. The person behind them asked if it was her turn. He slid off the chair and pushed it towards her. “It’s still going,” he said. “Slow it down and you can see.”"
     ],
-    "overall": "Chemical equilibrium is a dynamic state in which the forward and reverse rates of a reversible reaction are equal under given conditions; the concentrations need not be equal. Starting from 6/0, this model approaches the theoretical 2/4 values over time, so its finite-time near-plateau is not exact equilibrium. A composition perturbation disrupts the original equilibrium. Catalysis can speed the approach without changing the equilibrium constant at the same temperature.",
+    "overall": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other.",
     "conceptName": "Chemical equilibrium",
     "explanationParagraphs": [
-      "Starting at 6/0, the rates at t=0 are 0.12/0 mmol/(L·min); at 200 min the concentrations are about 2.01/3.99 mmol/L. The rate laws and total concentration give theoretical equilibrium at exactly 2/4 mmol/L, where both rates are exactly 0.04 mmol/(L·min).",
-      "After the ideal perturbation sets A to 3 and keeps B at 4 mmol/L, the rates are 0.06/0.04 mmol/(L·min). The model’s catalytic setting doubles both k values, speeding relaxation without changing the 1:2 equilibrium ratio at the same temperature."
+      "Chemical equilibrium is a dynamic state of a reversible reaction. In a closed system under fixed conditions, the forward and reverse reactions occur at the same rate and the overall composition stays steady. The display slows down a model in which blue and yellow dots change into each other. At equilibrium two dots change each way per step, leaving eight blue dots and sixteen yellow. It is the rates that are equal. The amounts can differ."
     ],
     "module": {
-      "intro": "Separate the finite-time near-plateau, the theoretical equilibrium values, the perturbation, and the defined catalyst setting so that a flat curve is not used by itself to infer the microscopic state.",
-      "diagramTitle": "From 6:0 Toward 2:4—How the Forward and Reverse Rates Converge",
+      "intro": "When the overall counts stop changing, check whether changes are still happening in both directions.",
+      "diagramTitle": "Why eight and sixteen stay put",
       "diagramSteps": [
-        "Start at [A]=6 and [B]=0 and calculate the initial directional rates",
-        "Track how composition changes lower the forward rate and raise the reverse rate",
-        "Calculate the theoretical 2:4 equilibrium and distinguish it from the finite-time approximation",
-        "Ideally increase A, recalculate 0.06 and 0.04, and observe relaxation",
-        "Under the defined double-k setting, compare approach speed with final equilibrium composition"
+        "Two states in the same system",
+        "The two rates start out unequal",
+        "The net change becomes smaller",
+        "Slow it down and count both ways",
+        "The changes cancel out"
       ],
       "diagramStepNotes": [
-        "k_f=0.02/min and k_r=0.01/min; at t=0, v_f=0.02×6=0.12 and v_r=0 mmol/(L·min).",
-        "Once B appears, the reverse reaction is immediately nonzero; at 200 min A≈2.01 and B≈3.99.",
-        "Theoretical equilibrium is A=2 and B=4 mmol/L, with v_f=v_r=0.04 mmol/(L·min).",
-        "In the fixed-temperature, fixed-volume model, ideally set A=3 and B=4 mmol/L, then close the system again: v_f=0.06>v_r=0.04 mmol/(L·min).",
-        "The catalyst setting is explicitly defined as doubling both k_f and k_r; this is a model comparison, not a quantitative rule for every real catalyst."
+        "All twenty-four dots stay in the model. Blue can turn yellow, and yellow can turn blue.",
+        "At first, all the dots are blue. Blue can turn yellow, but there are few yellow dots to change back.",
+        "As more yellow dots appear, more can change back. The display later settles at eight blue and sixteen yellow.",
+        "With the display slowed down, one step shows two changing each way. Both processes are still active.",
+        "Over the same interval, blue gains as many as it loses. So does yellow."
       ],
       "mapping": [
-        "A trajectory 6→about 2.01 and B trajectory 0→about 3.99 → finite-time relaxation.",
-        "Theoretical 2/4 values → the equilibrium limit calculated from the model rules.",
-        "Ideal A concentration setting → an explicit composition perturbation rather than a real liquid-addition procedure.",
-        "Double-k setting → a comparable catalyst model that keeps k_f/k_r unchanged."
+        "The colour of a dot → One of two chemical states in the model.",
+        "Count each change in the same step → Compare the forward and reverse rates over the same time."
       ],
-      "boundary": "This teaching example specifies first-order rate laws. If the same A⇌B first-order form is retained after catalysis at the same temperature, k_f/k_r must remain consistent with the original equilibrium ratio. Real catalytic pathways may introduce different steps or rate laws, so “double both k values” is not a universal recipe. A real plateau can also reflect slow reaction, instrument limits, or an open-flow steady state; actual addition involves volume and mixing.",
-      "reflection": "Insert the rounded 200-min readings [A]=2.01 and [B]=3.99 mmol/L into the stated rate laws. Are the forward and reverse rates zero, and are they exactly equal? How does this check help you assess the claim that nearly flat curves mean the reaction has stopped?"
+      "boundary": "The animation uses regular steps to portray an ideal equilibrium. Individual events can fluctuate in a real system, so look at average rates and overall composition. Steady counts on their own also leave open other explanations, such as material flowing in and out.",
+      "reflection": "Under fixed conditions there are fifty units on the left and five on the right, and one changes in each direction every minute. What does that tell you?"
     },
     "references": [
       {
@@ -14459,10 +14421,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "status": "approved",
     "collection": "field-core-fables",
-    "storyBody": "Analyst Shen Cen needs to explain a fictional reversible reaction A⇌B for training materials, at constant temperature and fixed volume. The model starts at [A]=6 and [B]=0 mmol/L, for a total concentration of 6. It sets k_f=0.02/min and k_r=0.01/min, with rate laws v_f=k_f[A] and v_r=k_r[B]. Both rates are in mmol/(L·min). At t=0 the forward rate is therefore 0.12 and the reverse rate zero; as B forms, the reverse reaction starts as well.\n\nAs the simulation continues, [A] falls and [B] rises. The forward rate gradually decreases while the reverse rate increases. They do not suddenly snap to exact equilibrium at a finite moment. At 200 min, the screen shows approximately [A]=2.01 and [B]=3.99; the curves are already very flat, but the values are still only approaching the theoretical limit.\n\nShen Cen then calculates the theoretical equilibrium from the model equations rather than treating a finite-time reading as exact. Equilibrium requires 0.02[A]=0.01[B], so [B]/[A]=2. With total concentration 6, the theoretical values are [A]=2 and [B]=4. Only at this theoretical equilibrium state are the two directional rates exactly equal at 0.04 mmol/(L·min), and both remain nonzero.\n\nTo test a perturbation, the simulator provides an idealized “concentration setting” operation. Starting from the theoretical equilibrium state, it sets [A]=3 while [B] remains 4, with temperature and volume fixed, equivalent to increasing A by 1 mmol/L. The control changes only the simulated concentration; it does not model pipetting, mixing, or a volume change. The system is then closed again, with v_f=0.06 and v_r=0.04, so B begins to increase net.\n\nAfter the perturbation, total concentration is 7. The same rate rules still apply, so the new equilibrium requires [B]/[A]=2, giving theoretical values [A]=7/3 and [B]=14/3. Shen Cen then activates the model’s “catalyst setting,” explicitly defined as doubling both k_f and k_r. This specified comparison relaxes to equilibrium faster, but their ratio is unchanged, so the theoretical equilibrium composition at the same temperature remains 7/3 and 14/3.\n\nShe ends by placing two views side by side: the finite simulation reading of about 2.01/3.99 at 200 min and the theoretical 2/4 calculated from the equations. The forward and reverse rates remain beside them. In the training draft, she replaces “flat curves, reaction completed” with “the composition in this model is close to theoretical equilibrium,” keeping both nonzero rates on the same page. An actual system would require separate checks of material exchange and rate rules, rather than simply borrowing these settings.",
-    "storyBodyZh": "分析员沈岑要为培训材料解释一个虚构、恒温、固定体积的可逆反应A⇌B。模型起始设[A]=6、[B]=0 mmol/L，总浓度6。设k_f=0.02/min、k_r=0.01/min，速率规则为v_f=k_f[A]、v_r=k_r[B]，两速率单位都是mmol/(L·min)。所以t=0时正向速率0.12、逆向0；随着B生成，逆向反应也开始。\n\n模拟继续运行时，[A]下降、[B]上升，正向速率逐渐降低、逆向逐渐升高。它们不会在有限时间突然“啪”地到达精确平衡。模拟到200 min时，屏幕约为[A]=2.01、[B]=3.99；曲线已经很平，但仍只是接近理论极限。\n\n沈岑随后用模型方程算理论平衡，而不是把有限时刻读数当精确值。平衡要求0.02[A]=0.01[B]，即[B]/[A]=2；总浓度6，所以理论值是[A]=2、[B]=4。只有在这个理论平衡状态下，两方向速率才精确同为0.04 mmol/(L·min)，且都非零。\n\n为了检查扰动，模拟器提供一个理想化“浓度设定”操作：从理论平衡状态出发，在温度和体积保持不变的模型里把[A]瞬时设为3、[B]保持4，相当于增加1 mmol/L A。这个按钮只改变模拟中的浓度，不模拟移液、混合或体积变化。随后体系重新封闭，此时v_f=0.06、v_r=0.04，B开始净增加。\n\n扰动后总浓度为7，新平衡仍满足[B]/[A]=2，因此理论值为[A]=7/3、[B]=14/3。沈岑再启用模型的“催化设置”：它被明确定义为把k_f和k_r都翻倍。这个给定设置使松弛更快，但二者比值不变，所以同温下理论平衡组成仍是7/3和14/3。\n\n她最后把两种画面并排：200 min时约2.01/3.99的有限模拟读数，以及方程算出的理论2/4。旁边保留正逆速率。她在培训稿中把“曲线平了，反应完成”改成“本模型的组成已接近理论平衡”，让非零的两条速率留在同一页。若换成实际体系，还要另查物质交换和速率规则，不能只搬用这张图的设置。",
-    "explanation": "Starting at 6/0, the rates at t=0 are 0.12/0 mmol/(L·min); at 200 min the concentrations are about 2.01/3.99 mmol/L. The rate laws and total concentration give theoretical equilibrium at exactly 2/4 mmol/L, where both rates are exactly 0.04 mmol/(L·min).\n\nAfter the ideal perturbation sets A to 3 and keeps B at 4 mmol/L, the rates are 0.06/0.04 mmol/(L·min). The model’s catalytic setting doubles both k values, speeding relaxation without changing the 1:2 equilibrium ratio at the same temperature.",
-    "explanationZh": "模型从6/0开始，t=0时速率0.12/0 mmol/(L·min)；200 min约2.01/3.99 mmol/L。理论平衡由速率式和总量算得精确2/4 mmol/L，此时正逆速率才都精确为0.04 mmol/(L·min)。\n\n理想扰动把A设3、B保4 mmol/L后，速率为0.06/0.04 mmol/(L·min)；模型催化设置规定两个k同时翻倍，只加快松弛，不改变同温下1:2平衡比例。"
+    "storyBody": "“Is it stuck?” Emma’s brother had his finger on the museum screen. Eight blue dots, sixteen yellow. The numbers hadn’t changed in ages. They’d queued for a long time, and someone was already waiting behind them. Emma reached for Reset so he could go back to the beginning, when all twenty-four dots were blue and the numbers changed quickly.\n\nHer brother stopped her. “That one just flashed.” A dot could turn from blue to yellow or from yellow to blue, right there on the same screen. There was a button to slow the display down. Emma stepped back and let him press it.\n\nOne blue dot turned yellow, then another. Two yellow dots turned blue as well. A white ring lingered around every dot that changed colour. He counted the rings with his finger. By the end of the step the blue side had lost two dots and gained two from the yellow side. Yellow had gained two and lost two as well.\n\nHe let the next step play slowly too. The rings appeared in different places. The numbers still read eight and sixteen. The person behind them asked if it was her turn. He slid off the chair and pushed it towards her. “It’s still going,” he said. “Slow it down and you can see.”",
+    "storyBodyZh": "“是不是卡住了？”弟弟按住科学馆的屏幕。蓝点八个，黄点十六个，数字半天没动。他俩排了很久，身后又有人在等。许夏摸到屏幕下的“重新开始”，想把他带回开头那一幕。那时二十四个点全是蓝的，数字跳得很快。\n\n弟弟没让她按。“刚才这个点闪了。”同一张画面里，点可以从蓝变黄，也可以从黄变蓝。旁边还有个慢放键。许夏退开半步，让他自己按。\n\n一个蓝点变黄，接着又一个。两个黄点也变蓝了。每个变过颜色的点外面都暂时留一道白圈。弟弟用指尖跟着圈数了一遍。画面走完一格，蓝点少了两个，又从黄点那儿添了两个。黄点也一样，添了两个，少了两个。\n\n他让下一格也慢慢放完。白圈换了地方，数字还是八和十六。身后的人问轮到她了吗。弟弟从椅子上滑下来，把椅子往她那边推了推。“它还在跑，”他说，“慢一点你就能看见。”",
+    "explanation": "Chemical equilibrium is a dynamic state of a reversible reaction. In a closed system under fixed conditions, the forward and reverse reactions occur at the same rate and the overall composition stays steady. The display slows down a model in which blue and yellow dots change into each other. At equilibrium two dots change each way per step, leaving eight blue dots and sixteen yellow. It is the rates that are equal. The amounts can differ.",
+    "explanationZh": "化学平衡是可逆反应的一种动态状态。在封闭体系、条件保持不变时，平衡下正向与逆向反应速率相同，宏观组成保持稳定。展项把蓝点和黄点的互相转化放慢给人看。平衡时每格各换两颗，两种颜色的总数仍分别是八和十六。两边相等的是转化速率，各有多少颗可以不同。"
   },
   {
     "id": "0531-activation-energy",
@@ -14472,47 +14434,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Chemistry",
     "fieldTitleZh": "化学",
     "mode": "mechanism-explainer",
-    "titleZh": "产物更低，模拟为什么还是判得很慢",
-    "summaryZh": "虚构单步模型中，反应物能量0、产物−20 kJ/mol，原路径峰顶却在60。课程编辑在固定温度和其他条件下比较60与35两条路径，再把升温、催化、ΔH和Ea分开。",
+    "titleZh": "明明在下面",
+    "summaryZh": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。",
     "storyParagraphsZh": [
-      "课程编辑何序正在测试一个虚构单步反应模型。简化能量图的纵轴采用相对焓，把反应物设为0 kJ/mol、产物设为−20 kJ/mol，时间轴却把原路径标为较慢。她第一反应是模拟可能有错：既然终点更低、模型设为放热，为什么过程还会慢？",
-      "她展开原路径：能量先从0升到过渡态峰顶60，再降到−20。正向Ea=60−0=60 kJ/mol，逆向Ea=60−(−20)=80 kJ/mol，而ΔH=−20−0=−20 kJ/mol。Ea与ΔH是不同量，但在同一能量图中有关系：Ea,正−Ea,逆=ΔH。",
-      "模型再给一条替代路径，反应物和产物仍是0与−20，峰顶改为35。于是正向Ea=35、逆向Ea=55，两边门槛都比原路径低25，而ΔH仍是−20。模拟在相同温度、浓度下，还把两条路径的碰撞/前因子设为相同，才用较低门槛显示更快；它没有从一张峰图单独推算真实反应速率。",
-      "何序接着切换“升温”按钮。模型保持原路径Ea=60不动，只让粒子能量分布改变，使具有足够能量越过门槛的比例增加；碰撞仍需满足适当取向。再切“催化路径”时，改变的是反应机制和峰顶位置，而不是把温度效应改名成Ea下降。",
-      "她在旁注又加一句：图中kJ/mol是每摩尔的能量标度，并非每个分子都带着60 kJ；Ea表示从反应物状态到过渡态的门槛，也不是反应后永久“消耗掉”的能量。真实观测速率还会受浓度、混合、传质、接触和取向影响，因此单次快慢不能独立测出Ea。",
-      "测试页最后停在两条同起点、同终点的路径上，一条峰顶60、一条35。旁边的粒子能量分布图保留60 kJ/mol的门槛线；升温时改变的是分布曲线和门槛右侧的比例。何序删掉“放热所以很快”，把“是否放热”和“怎样变快”分别写在两张图旁：前者看起终点差，后者还要比较门槛、温度和碰撞条件。负的ΔH也不能替她判定ΔG或自发性。"
+      "接珠子的铁盒搁在活动桌下面，弹珠却第三次滚回林芸手里。弟弟把头探到桌下，敲了一下空盒。“明明在下面呀。”再过十分钟，他就要给同学演示这条轨道。",
+      "林芸没再发射。她把手指从发射台沿着轨道往前滑，滑到中段不得不抬起手腕。那一段先往上拱，珠子每次都差一点才到顶。弟弟从材料箱里翻出一段矮一些的坡，换进轨道中段的卡槽。发射台没挪，桌下的铁盒也没挪。",
+      "发射杆上贴着一小段胶带。林芸用同一颗珠子试了两回，两回都把杆拉到胶带线。装高坡时，弹珠爬高一截又滑回手边。换上矮坡，珠子翻过去，桌下立刻响了一声。",
+      "这回弟弟挑了高坡，把发射杆再往后拉一点。珠子刚翻过顶部就加速往下，敲得铁盒一震。第一排同学进来的时候，他没急着拿盒子给人看。他把发射杆推回胶带线上，把两截坡摆在桌边。“你挑一截。咱们猜盒子这回响不响。”"
     ],
-    "overallZh": "在这张简化教学图中，Ea表示反应物到过渡态的门槛，ΔH表示起终点的净焓差；二者不同，但正逆门槛之差与ΔH相容。升温改变粒子能量分布，催化改变反应路径。控制温度、浓度和前因子后，较低门槛可加快本模型反应，而热力学起终态不变。",
+    "overallZh": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。",
     "conceptNameZh": "活化能",
     "explanationParagraphsZh": [
-      "本图纵轴为相对焓：原路径R=0、P=−20、TS=60，所以Ea正=60、Ea逆=80、ΔH=−20，并满足60−80=−20；替代路径35/55仍保持同一ΔH。",
-      "“峰顶35更快”只在本模型固定温度、浓度且两路径前因子相同时成立。真实速率差还可能来自传质等因素，ΔH<0也不等于已证明ΔG<0。"
+      "活化能是反应沿某条路径达到过渡状态所需跨过的能量门槛。轨道的起点和终点保持原位，换上矮坡后，以同样的方式发射的珠子才过得去。在化学里，产物比反应物能量低，也可能隔着很高的门槛。催化剂能提供门槛更低的反应路径，同一个反应的焓变不因此改变。"
     ],
     "moduleZh": {
-      "intro": "在同一能量图中分别计算正逆Ea与ΔH，再把升温和换催化路径的作用分开。",
-      "diagramTitle": "同样从0到−20，60峰顶和35峰顶改变了什么",
+      "intro": "分别看起点到终点的能量差，以及起点到途中最高点的门槛。",
+      "diagramTitle": "铁盒一样低，坡还得先过去",
       "diagramSteps": [
-        "标出反应物0、产物−20与原过渡态60",
-        "计算Ea正=60、Ea逆=80和ΔH=−20",
-        "保持起终点不变换到峰顶35的替代路径",
-        "保持Ea不变观察升温如何改变高能粒子比例",
-        "回到现实速率区分能垒、碰撞条件与传质等因素"
+        "找出起点和终点",
+        "找中间的最高点",
+        "让两次发射处于同样条件",
+        "换成门槛较低的路径",
+        "用原路径再比一次"
       ],
       "diagramStepNotes": [
-        "简化相对焓图：原路径R=0、TS=60、P=−20 kJ/mol。",
-        "60−80=−20，与ΔH一致；Ea与ΔH不是同一个量。",
-        "替代路径Ea正=35、Ea逆=55，两边门槛各低25，起终点不变。",
-        "升温时原路径门槛仍为60；粒子能量分布曲线改变，门槛右侧比例增加，碰撞还需合适取向。",
-        "更快不能单独证明真实Ea降低，浓度、前因子、传质等也会影响速率。"
+        "桌上的发射台和下方的铁盒保持原位。反应图也先标出反应物和产物。",
+        "中途先上坡，从起点到最高点这段对应活化能。",
+        "同一颗弹珠从同一胶带记号发射，装高坡时过不去。",
+        "矮坡版本越得过去，起点和终点并未改动。催化的相似处在于给出另一条门槛较低的路径。",
+        "装回高坡，给珠子更多起始能量也能过去。对给定反应路径，升温改变的是粒子能量的分布。"
       ],
       "mapping": [
-        "0/−20起终点 → 反应净焓差。",
-        "60/35峰顶 → 两条简化反应路径的过渡态门槛。",
-        "温度分布按钮 → 改变越过固定门槛的粒子比例。",
-        "较快时间轴 → 同温、同浓度且前因子相同的模型路径比较。"
+        "发射台到铁盒的落差 → 单看反应物与产物的能量差。",
+        "发射台到坡顶的上升 → 单条反应路径的活化能。"
       ],
-      "boundary": "这是原创单步教学能量图，不是具体物质实测Ea或复杂多步反应的普适表观参数。kJ/mol采用每摩尔标度；Ea不是每个分子永久消耗的能量。ΔH<0不足以判断ΔG、自发性或反应速度。能量分布曲线与反应路径曲线也不是同一张图。",
-      "reflection": "分别按下模型的“升温”和“替代路径”按钮时，哪张图的哪个量会改变？若你只看见时间轴缩短，却不知道温度、浓度或路径是否改变，为什么还不能把加快直接归因于Ea降低？"
+      "boundary": "珠子只有一次发射，化学体系里许多粒子有不同的能量，碰撞的方向也可能重要。这个模型不从坡高推算真实反应速率，也不靠反应焓判断自发性。",
+      "reflection": "两条反应路径的起点和终点相同，最高点却不同。仅有起终点的能量差，能判断什么，还缺什么？"
     },
     "referencesZh": [
       {
@@ -14541,47 +14498,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "science-mechanism-mixed-14-pdc-b-edit-pass2-evidence.json"
       ]
     },
-    "title": "The Product Is Lower in Energy—So Why Is the Simulation Still Slow?",
-    "summary": "In a fictional single-step model, the reactants are at 0 and the products at −20 kJ/mol, yet the original pathway peaks at 60. The course editor compares paths peaking at 60 and 35 under the same temperature and other conditions, then separates temperature, catalysis, ΔH, and Ea.",
+    "title": "But It’s Down There",
+    "summary": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings.",
     "storyParagraphs": [
-      "Course editor He Xu is testing a fictional single-step reaction model. The simplified energy diagram uses relative enthalpy on its vertical axis, placing reactants at 0 kJ/mol and products at −20 kJ/mol, yet the timeline labels the original path as relatively slow. Her first reaction is that the simulation may be wrong: if the endpoint is lower and the model is exothermic, why should the process still be slow?",
-      "She expands the original pathway. Energy first rises from 0 to a transition-state peak at 60 and then falls to −20. The forward Ea is therefore 60−0=60 kJ/mol, the reverse Ea is 60−(−20)=80 kJ/mol, and ΔH=−20−0=−20 kJ/mol. Ea and ΔH are different quantities, but they are related within the same energy diagram: Ea,forward−Ea,reverse=ΔH.",
-      "The model then provides an alternative path. Reactants and products remain at 0 and −20, but the peak becomes 35. Forward Ea is therefore 35 and reverse Ea 55: both barriers are 25 lower while ΔH remains −20. Along with the same temperature and concentration, the simulation assigns the same collision/pre-exponential factor to both paths before showing the lower-barrier path as faster. It does not infer a real reaction rate from a peak diagram alone.",
-      "He Xu next switches the “increase temperature” control. The model keeps the original Ea=60 unchanged and changes only the particle-energy distribution, increasing the fraction with enough energy to cross the barrier; collisions must still have suitable orientation. Switching instead to the “catalyzed pathway” changes the reaction mechanism and the peak position. The temperature effect is not renamed as a decrease in Ea.",
-      "She adds another note: the diagram’s kJ/mol is an energy scale per mole, rather than 60 kJ for each molecule. Ea represents the barrier from the reactant state to the transition state, not energy permanently “used up” by the reaction. Real observed rates can also depend on concentration, mixing, mass transfer, contact, and orientation, so a single difference in reaction time cannot independently measure Ea.",
-      "The test page ends with two paths sharing the same endpoints, one peaking at 60 and the other at 35. The adjacent particle-energy distribution keeps a threshold line at 60 kJ/mol; warming changes the distribution curve and the fraction to the right of that line. He Xu deletes “exothermic, therefore fast” and labels the two panels with separate questions: does the reaction release heat, and what makes it faster? The first uses the endpoint difference; the second also requires comparing barriers, temperature, and collision conditions. Negative ΔH cannot decide ΔG or spontaneity for her."
+      "The tin box sat below the activity table, but the marble rolled back into Grace’s hand for the third time. Her brother put his head under the table and tapped the empty tin. “But it’s down there.” In ten minutes he was supposed to show the track to his class.",
+      "Grace didn’t launch it again. She ran a finger along the track from the start until she had to lift her wrist. In the middle it rose, and the marble had fallen just short of the top on every run. Her brother found a lower rise in the supply box and clipped it into the middle of the track. The launcher stayed where it was. So did the tin below the table.",
+      "There was a strip of tape on the launcher. Grace used the same marble for both runs and pulled the handle back to the tape each time. With the higher rise in place, the marble climbed partway and slid back to her hand. When they fitted the lower one, the marble cleared it and there was a clink under the table.",
+      "This time he picked the higher rise and pulled the handle back a little farther. The marble just cleared the top, then picked up speed and rattled the tin. When the first classmates came in, he didn’t reach down to show them the box. He set the handle back at the tape and put both rises on the table. “Pick one. Do you think the tin will ring?”"
     ],
-    "overall": "In this simplified teaching diagram, Ea represents the barrier from reactants to the transition state, while ΔH is the net enthalpy difference between endpoints. They are different quantities, with the difference between forward and reverse barriers consistent with ΔH. Warming changes the particle-energy distribution; catalysis changes the reaction path. With temperature, concentration, and the pre-exponential factor controlled, a lower barrier speeds this model reaction without changing its thermodynamic endpoints.",
+    "overall": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings.",
     "conceptName": "Activation energy",
     "explanationParagraphs": [
-      "The graph uses relative enthalpy: for the original path R=0, P=−20, and TS=60, forward Ea=60, reverse Ea=80, and ΔH=−20, satisfying 60−80=−20. The alternative path gives 35/55 with the same ΔH.",
-      "The 35-peak path is shown as faster only in this model with fixed temperature and concentration and the same pre-exponential factor for both paths. Real rate differences may also come from mass transfer and other factors, and ΔH<0 does not establish ΔG<0."
+      "Activation energy is the energy barrier from the reactants to the transition state for a given reaction path. The track keeps its start and finish in the same places. Fitting the lower rise lets the same launch get the marble over. A chemical reaction can end at a lower energy and still have a high barrier. A catalyst can provide a lower-barrier route while leaving the reaction’s overall enthalpy change unchanged."
     ],
     "module": {
-      "intro": "Calculate forward and reverse Ea and ΔH on the same energy diagram, then keep the effects of temperature and a catalyzed pathway distinct.",
-      "diagramTitle": "From 0 to −20 in Both Cases—What Changes When the Peak Is 60 or 35?",
+      "intro": "Compare the overall energy change with the energy needed to reach the highest point along the path.",
+      "diagramTitle": "Same low finish, a different rise",
       "diagramSteps": [
-        "Mark reactants at 0, products at −20, and the original transition state at 60",
-        "Calculate forward Ea=60, reverse Ea=80, and ΔH=−20",
-        "Keep the endpoints fixed and switch to the alternative path peaking at 35",
-        "Keep Ea fixed while observing how higher temperature changes the high-energy fraction",
-        "Return to real rate observations and separate barrier effects from collision conditions and mass transfer"
+        "Find the start and finish",
+        "Find the highest point",
+        "Keep the launch the same",
+        "Try a path with a lower barrier",
+        "Return to the first path"
       ],
       "diagramStepNotes": [
-        "Simplified relative-enthalpy graph: the original path is R=0, TS=60, P=−20 kJ/mol.",
-        "60−80=−20, consistent with ΔH; Ea and ΔH are not the same quantity.",
-        "The alternative path has forward Ea=35 and reverse Ea=55; both barriers are 25 lower while endpoints stay unchanged.",
-        "On warming, the original path’s barrier stays at 60; the particle-energy distribution changes and the fraction beyond the threshold increases. Collisions still need suitable orientation.",
-        "A faster observed rate does not by itself prove lower real Ea because concentration, pre-exponential factors, mass transfer, and other conditions also affect rate."
+        "The launcher and tin stay where they were. A reaction diagram likewise marks the energies of reactants and products.",
+        "The track rises first. The climb from the start to its highest point stands for activation energy.",
+        "The same marble starts at the same tape mark. It fails to clear the higher rise.",
+        "It clears the lower rise without changing the start or finish. A catalyst can similarly offer another route with a lower activation barrier.",
+        "On the original path, a stronger launch can also work. For a given chemical pathway, heating changes the range of particle energies."
       ],
       "mapping": [
-        "0/−20 endpoints → net reaction enthalpy difference.",
-        "60/35 peaks → transition-state barriers for the two simplified pathways.",
-        "Temperature-distribution control → change in the fraction of particles able to cross a fixed barrier.",
-        "Faster timeline → model path comparison at the same temperature, concentration, and pre-exponential factor."
+        "Drop from launcher to tin → The difference between the energies of the reactants and products.",
+        "Climb from launcher to the top of the rise → The activation energy along one reaction path."
       ],
-      "boundary": "This is an original single-step teaching diagram, not a measured Ea for a specific substance or a universal apparent parameter for complex multistep reactions. kJ/mol uses a per-mole scale; Ea is not energy permanently consumed by each molecule. ΔH<0 does not determine ΔG, spontaneity, or speed. A particle-energy distribution and a reaction-path profile are different graphs.",
-      "reflection": "When you press the model’s “warming” and “alternative path” controls, which quantity changes in which graph? If you see only a shorter timeline without knowing whether temperature, concentration, or path changed, why can you not directly attribute the speedup to lower Ea?"
+      "boundary": "A single marble stands in for a system with many particles at different energies. Collision orientation can matter too. The track does not predict actual reaction rates, and the reaction’s enthalpy change alone does not determine spontaneity.",
+      "reflection": "Two reaction paths have the same endpoints but different peak heights. What can you tell from the endpoints alone, and what else would you need to compare?"
     },
     "references": [
       {
@@ -14599,10 +14551,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "status": "approved",
     "collection": "field-core-fables",
-    "storyBody": "Course editor He Xu is testing a fictional single-step reaction model. The simplified energy diagram uses relative enthalpy on its vertical axis, placing reactants at 0 kJ/mol and products at −20 kJ/mol, yet the timeline labels the original path as relatively slow. Her first reaction is that the simulation may be wrong: if the endpoint is lower and the model is exothermic, why should the process still be slow?\n\nShe expands the original pathway. Energy first rises from 0 to a transition-state peak at 60 and then falls to −20. The forward Ea is therefore 60−0=60 kJ/mol, the reverse Ea is 60−(−20)=80 kJ/mol, and ΔH=−20−0=−20 kJ/mol. Ea and ΔH are different quantities, but they are related within the same energy diagram: Ea,forward−Ea,reverse=ΔH.\n\nThe model then provides an alternative path. Reactants and products remain at 0 and −20, but the peak becomes 35. Forward Ea is therefore 35 and reverse Ea 55: both barriers are 25 lower while ΔH remains −20. Along with the same temperature and concentration, the simulation assigns the same collision/pre-exponential factor to both paths before showing the lower-barrier path as faster. It does not infer a real reaction rate from a peak diagram alone.\n\nHe Xu next switches the “increase temperature” control. The model keeps the original Ea=60 unchanged and changes only the particle-energy distribution, increasing the fraction with enough energy to cross the barrier; collisions must still have suitable orientation. Switching instead to the “catalyzed pathway” changes the reaction mechanism and the peak position. The temperature effect is not renamed as a decrease in Ea.\n\nShe adds another note: the diagram’s kJ/mol is an energy scale per mole, rather than 60 kJ for each molecule. Ea represents the barrier from the reactant state to the transition state, not energy permanently “used up” by the reaction. Real observed rates can also depend on concentration, mixing, mass transfer, contact, and orientation, so a single difference in reaction time cannot independently measure Ea.\n\nThe test page ends with two paths sharing the same endpoints, one peaking at 60 and the other at 35. The adjacent particle-energy distribution keeps a threshold line at 60 kJ/mol; warming changes the distribution curve and the fraction to the right of that line. He Xu deletes “exothermic, therefore fast” and labels the two panels with separate questions: does the reaction release heat, and what makes it faster? The first uses the endpoint difference; the second also requires comparing barriers, temperature, and collision conditions. Negative ΔH cannot decide ΔG or spontaneity for her.",
-    "storyBodyZh": "课程编辑何序正在测试一个虚构单步反应模型。简化能量图的纵轴采用相对焓，把反应物设为0 kJ/mol、产物设为−20 kJ/mol，时间轴却把原路径标为较慢。她第一反应是模拟可能有错：既然终点更低、模型设为放热，为什么过程还会慢？\n\n她展开原路径：能量先从0升到过渡态峰顶60，再降到−20。正向Ea=60−0=60 kJ/mol，逆向Ea=60−(−20)=80 kJ/mol，而ΔH=−20−0=−20 kJ/mol。Ea与ΔH是不同量，但在同一能量图中有关系：Ea,正−Ea,逆=ΔH。\n\n模型再给一条替代路径，反应物和产物仍是0与−20，峰顶改为35。于是正向Ea=35、逆向Ea=55，两边门槛都比原路径低25，而ΔH仍是−20。模拟在相同温度、浓度下，还把两条路径的碰撞/前因子设为相同，才用较低门槛显示更快；它没有从一张峰图单独推算真实反应速率。\n\n何序接着切换“升温”按钮。模型保持原路径Ea=60不动，只让粒子能量分布改变，使具有足够能量越过门槛的比例增加；碰撞仍需满足适当取向。再切“催化路径”时，改变的是反应机制和峰顶位置，而不是把温度效应改名成Ea下降。\n\n她在旁注又加一句：图中kJ/mol是每摩尔的能量标度，并非每个分子都带着60 kJ；Ea表示从反应物状态到过渡态的门槛，也不是反应后永久“消耗掉”的能量。真实观测速率还会受浓度、混合、传质、接触和取向影响，因此单次快慢不能独立测出Ea。\n\n测试页最后停在两条同起点、同终点的路径上，一条峰顶60、一条35。旁边的粒子能量分布图保留60 kJ/mol的门槛线；升温时改变的是分布曲线和门槛右侧的比例。何序删掉“放热所以很快”，把“是否放热”和“怎样变快”分别写在两张图旁：前者看起终点差，后者还要比较门槛、温度和碰撞条件。负的ΔH也不能替她判定ΔG或自发性。",
-    "explanation": "The graph uses relative enthalpy: for the original path R=0, P=−20, and TS=60, forward Ea=60, reverse Ea=80, and ΔH=−20, satisfying 60−80=−20. The alternative path gives 35/55 with the same ΔH.\n\nThe 35-peak path is shown as faster only in this model with fixed temperature and concentration and the same pre-exponential factor for both paths. Real rate differences may also come from mass transfer and other factors, and ΔH<0 does not establish ΔG<0.",
-    "explanationZh": "本图纵轴为相对焓：原路径R=0、P=−20、TS=60，所以Ea正=60、Ea逆=80、ΔH=−20，并满足60−80=−20；替代路径35/55仍保持同一ΔH。\n\n“峰顶35更快”只在本模型固定温度、浓度且两路径前因子相同时成立。真实速率差还可能来自传质等因素，ΔH<0也不等于已证明ΔG<0。"
+    "storyBody": "The tin box sat below the activity table, but the marble rolled back into Grace’s hand for the third time. Her brother put his head under the table and tapped the empty tin. “But it’s down there.” In ten minutes he was supposed to show the track to his class.\n\nGrace didn’t launch it again. She ran a finger along the track from the start until she had to lift her wrist. In the middle it rose, and the marble had fallen just short of the top on every run. Her brother found a lower rise in the supply box and clipped it into the middle of the track. The launcher stayed where it was. So did the tin below the table.\n\nThere was a strip of tape on the launcher. Grace used the same marble for both runs and pulled the handle back to the tape each time. With the higher rise in place, the marble climbed partway and slid back to her hand. When they fitted the lower one, the marble cleared it and there was a clink under the table.\n\nThis time he picked the higher rise and pulled the handle back a little farther. The marble just cleared the top, then picked up speed and rattled the tin. When the first classmates came in, he didn’t reach down to show them the box. He set the handle back at the tape and put both rises on the table. “Pick one. Do you think the tin will ring?”",
+    "storyBodyZh": "接珠子的铁盒搁在活动桌下面，弹珠却第三次滚回林芸手里。弟弟把头探到桌下，敲了一下空盒。“明明在下面呀。”再过十分钟，他就要给同学演示这条轨道。\n\n林芸没再发射。她把手指从发射台沿着轨道往前滑，滑到中段不得不抬起手腕。那一段先往上拱，珠子每次都差一点才到顶。弟弟从材料箱里翻出一段矮一些的坡，换进轨道中段的卡槽。发射台没挪，桌下的铁盒也没挪。\n\n发射杆上贴着一小段胶带。林芸用同一颗珠子试了两回，两回都把杆拉到胶带线。装高坡时，弹珠爬高一截又滑回手边。换上矮坡，珠子翻过去，桌下立刻响了一声。\n\n这回弟弟挑了高坡，把发射杆再往后拉一点。珠子刚翻过顶部就加速往下，敲得铁盒一震。第一排同学进来的时候，他没急着拿盒子给人看。他把发射杆推回胶带线上，把两截坡摆在桌边。“你挑一截。咱们猜盒子这回响不响。”",
+    "explanation": "Activation energy is the energy barrier from the reactants to the transition state for a given reaction path. The track keeps its start and finish in the same places. Fitting the lower rise lets the same launch get the marble over. A chemical reaction can end at a lower energy and still have a high barrier. A catalyst can provide a lower-barrier route while leaving the reaction’s overall enthalpy change unchanged.",
+    "explanationZh": "活化能是反应沿某条路径达到过渡状态所需跨过的能量门槛。轨道的起点和终点保持原位，换上矮坡后，以同样的方式发射的珠子才过得去。在化学里，产物比反应物能量低，也可能隔着很高的门槛。催化剂能提供门槛更低的反应路径，同一个反应的焓变不因此改变。"
   },
   {
     "id": "0531-stoichiometry",
@@ -14612,47 +14564,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Chemistry",
     "fieldTitleZh": "化学",
     "mode": "mechanism-explainer",
-    "titleZh": "8克对32克，谁会先用完",
-    "summaryZh": "顾岚要确认一页反应题的答案能不能上线。按克数看，32克氧气似乎很多；但把两边都换成摩尔并按方程系数比较后，本题真正限制理论反应进度的一方反而是氧气。",
+    "titleZh": "还有一对翅膀",
+    "summaryZh": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。",
     "storyParagraphsZh": [
-      "顾岚要在午前确认一页化学练习解析。题目给出2 H2 + O2 → 2 H2O，以及纯H2 8.0 g、纯O2 32.0 g。现成答案写着：“2:1，所以8.0 g氢气只需4.0 g氧气，氧气肯定剩很多。”只看克数，这个判断甚至很顺眼。",
-      "她先按这套答案往后推，立刻碰到一个问题：方程式前的2和1究竟在比什么。题目同时给了教学近似摩尔质量H2=2.0 g/mol、O2=32.0 g/mol、H2O=18.0 g/mol。顾岚把8.0 g换成4.0 mol H2，把32.0 g换成1.0 mol O2，原来的大小直觉在本题里反了过来。",
-      "这时才轮到系数2:1。她把物质的量记作n，再除以对应计量数：4.0 mol/2=2.0 mol，1.0 mol/1=1.0 mol。这里两个商仍以mol计，可理解为按该配平方程可推进的理论反应进度上限；较小的1.0 mol来自O2，所以本题由氧气限制。",
-      "按理论反应进度1.0 mol，消耗2.0 mol H2和1.0 mol O2。前者是4.0 g，后者是32.0 g；同时形成2.0 mol H2O，也就是36.0 g。原有4.0 mol H2只用掉一半，还剩2.0 mol，即4.0 g。",
-      "顾岚把纸页翻到背面核质量：投入共40.0 g。在“只生成水、纯物质、按方程完全反应”的纸面模型里，理论上对应36.0 g水和4.0 g剩余H2，正好仍是40.0 g。这个核对只验证模型内部的守恒与配比，不能证明真实实验一定完全反应或真的收得36.0 g水。",
-      "她把原答案里“氧气过量”划掉，旁边改成“先换mol，再比较各反应物的n/计量数，取较小值”。页面最后保留两个结果框：理论水36.0 g，剩余H2 4.0 g；实际收得量一栏仍为空白。"
+      "周梨给六个小纸袋都贴好了名字。再过五分钟，来做蝴蝶牌的孩子就要进门。她端着两盘零件走到秤边，想看看要不要回库房再找一点。秤只记零件的重量，沉底扣那盘四十克，轻翅膀那盘二十四克。“翅膀少了。”她给正在库房的同事发了条消息。",
+      "桌角立着一只做好的蝴蝶。周梨翻到背面，压着两片翅膀的是一枚底扣。底扣每枚八克，四十克其实只有五枚。翅膀每片两克，二十四克倒有十二片。她拣出一枚底扣、两片翅膀，放进第一个袋。后面的袋子照样装。",
+      "到第五个袋，她的手指碰到空盘底。另一只盘里还有一左一右两片，第六只要用的翅膀都在。手机亮了，同事发来一张纸盒的照片，里面都是翅膀。周梨回道：“这盘不用补。底扣还差一枚。”",
+      "第一个孩子推门进来时，同事从楼梯口赶回来，把底扣往桌上一放。周梨没再上秤。她把底扣放进最后一只袋，跟那对翅膀碰了一下，小纸袋里咔哒一声。"
     ],
-    "overallZh": "配平方程的系数给出粒子数或物质的量关系，不是直接的克数比。质量题要先通过摩尔质量换成mol，再按计量数比较理论反应进度，进而确定限制反应物、理论产物和过量反应物剩余量。",
+    "overallZh": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。",
     "conceptNameZh": "化学计量",
     "explanationParagraphsZh": [
-      "本题4.0 mol H2除以计量数2得2.0 mol，1.0 mol O2除以计量数1得1.0 mol；较小值决定理论反应进度，因此O2限制本题。",
-      "理论上形成2.0 mol水=36.0 g，并剩4.0 g H2。真实实验是否完全、实际收率和反应时间均未给出，纯物质也不等于必然完全反应。"
+      "化学计量用配平方程中的系数，确定反应物消耗和产物形成的比例。系数比的是粒子数或物质的量。给定质量时，先用各自的摩尔质量换成摩尔数，再按系数比较哪种反应物先用完。蝴蝶每只用一个底扣和两片翅膀。四十克底扣有五枚，二十四克翅膀有十二片。按每只所需份数计算，两盘分别够做五只和六只，底扣限制了起初能做的数量。"
     ],
     "moduleZh": {
-      "intro": "先把克数换成mol，再用配平方程计量数比较理论反应进度；最后用剩余量和质量账检查模型结果。",
-      "diagramTitle": "8.0克H2和32.0克O2为什么由O2限制",
+      "intro": "先把重量换成可用的份数，再按一组需要多少来算。",
+      "diagramTitle": "第六只蝴蝶究竟少什么",
       "diagramSteps": [
-        "读取配平方程并确认系数描述物质的量关系",
-        "用摩尔质量把两种给定质量换成mol",
-        "计算n/计量数并比较理论反应进度上限",
-        "按较小进度计算理论水和剩余H2",
-        "用总质量核对模型并把理论量与实际收率分开"
+        "称出各自的重量",
+        "换算有多少份",
+        "确认每组的比例",
+        "比较各自够做几组",
+        "算出理论数量与剩余"
       ],
       "diagramStepNotes": [
-        "2 H2 + O2 → 2 H2O中的2:1不是克数比。",
-        "H2=4.0 mol，O2=1.0 mol。",
-        "n表示物质的量；4.0 mol/2=2.0 mol，1.0 mol/1=1.0 mol，所以本题由O2限制。",
-        "理论形成2.0 mol H2O=36.0 g，剩2.0 mol H2=4.0 g。",
-        "40.0 g=36.0 g+4.0 g只核纸面理想模型；实际收率未知。"
+        "底扣总重四十克，翅膀二十四克。只比较克数会把轻的翅膀看成不够。",
+        "各自除以单件重量，分别是五枚和十二片。化学中的对应操作是用质量除以摩尔质量。",
+        "每只蝴蝶都需要一枚底扣和两片翅膀。反应中对应的是配平方程给出的系数比。",
+        "底扣能配五只，翅膀能配六只。每种材料可配出的组数要分开算。",
+        "起初最多配五套，底扣用完，翅膀剩两片。补一枚底扣后才够六套。"
       ],
       "mapping": [
-        "被划掉的“氧气过量” → 被mol换算推翻的本题预测。",
-        "摩尔质量栏 → 克数进入方程数量关系的转换桥梁。",
-        "两个n/计量数 → 限制理论反应进度的比较。",
-        "36.0 g与4.0 g结果框 → 理论产物与过量反应物剩余量。"
+        "每件零件的重量 → 同样质量下，不同物质的摩尔数可以不同。",
+        "每只用一枚和两片 → 配平方程的系数告诉我们消耗的物质的量比例。"
       ],
-      "boundary": "这里只在给定配平方程、纯物质和理想完全反应条件下计算。方程系数是粒子数或mol比，不能直接当克数比，也不能改化学式下标。理论产率、实际收率、纯度和反应速度是不同问题。",
-      "reflection": "在同一纸面模型里，若纯H2改为16.0 g而O2仍为32.0 g，理论水量和剩余H2各会怎样变？哪些关于实际收得量的判断仍不能下？"
+      "boundary": "这里按固定配比数出的是理论上限。真实化学反应可能因未反应完全、其他反应或收集损失，实际取得的产物更少。",
+      "reflection": "在虚构反应 A + 2 B → C 中，起初有 5 mol A 和 12 mol B。按方程完全反应，最多有多少 C？哪一种会剩？"
     },
     "referencesZh": [
       {
@@ -14668,47 +14615,42 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持限制反应物约束理论产量，并区分理论量与实际收得量；过量反应物可在理想计算中剩余。"
       }
     ],
-    "title": "8 Grams Versus 32 Grams: Which One Runs Out First?",
-    "summary": "Gu Lan needs to approve the answer to a reaction problem. By mass, 32 grams of oxygen looks like a lot; but after converting both reactants to moles and comparing them through the equation coefficients, oxygen turns out to be the reactant that limits the theoretical reaction progress in this problem.",
+    "title": "One Pair of Wings Left",
+    "summary": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing.",
     "storyParagraphs": [
-      "Gu Lan needs to approve a chemistry exercise solution before noon. The problem gives 2 H2 + O2 → 2 H2O, together with 8.0 g of pure H2 and 32.0 g of pure O2. The existing answer says, “The ratio is 2:1, so 8.0 g of hydrogen needs only 4.0 g of oxygen. Oxygen is clearly in excess.” If she looks only at grams, that conclusion even feels intuitive.",
-      "She follows that answer one step further and immediately hits a question: what exactly do the 2 and 1 in front of the formulas compare? The problem also gives approximate teaching molar masses: H2=2.0 g/mol, O2=32.0 g/mol, and H2O=18.0 g/mol. Gu Lan converts 8.0 g into 4.0 mol H2 and 32.0 g into 1.0 mol O2. In this problem, the original size intuition reverses.",
-      "Only now does the 2:1 coefficient ratio enter. She denotes amount of substance by n and divides it by the corresponding stoichiometric number: 4.0 mol/2=2.0 mol and 1.0 mol/1=1.0 mol. Both quotients are still measured in mol and can be interpreted as upper limits on the theoretical extent of reaction allowed by each supply. The smaller value, 1.0 mol, comes from O2, so oxygen limits this problem.",
-      "At a theoretical reaction extent of 1.0 mol, 2.0 mol H2 and 1.0 mol O2 are consumed. Those correspond to 4.0 g and 32.0 g. The reaction simultaneously forms 2.0 mol H2O, or 36.0 g. Of the original 4.0 mol H2, only half is used, leaving 2.0 mol, which is 4.0 g.",
-      "Gu Lan turns the page over and checks the mass account. The total input is 40.0 g. In this paper model, which assumes pure substances, only water as product, and complete reaction according to the equation, the theoretical result is 36.0 g of water plus 4.0 g of remaining H2, still totaling 40.0 g. This check tests consistency within the model; it does not prove that a real experiment must go to completion or actually yield 36.0 g of water.",
-      "She crosses out “oxygen in excess” and writes beside it, “convert to mol first, then compare n/stoichiometric number for each reactant and take the smaller value.” The page keeps two final boxes: theoretical water, 36.0 g; remaining H2, 4.0 g. The field for actual amount collected remains blank."
+      "Leah had put names on six little paper bags. The children were due in five minutes to make their butterfly badges. She took both trays of parts to the scale to see whether she should ask for more. The scale showed just the weight of the parts. The heavy backings came to forty grams, the light wings to twenty-four. “Could you find more wings?” she texted her colleague in the storeroom.",
+      "A finished butterfly stood at the corner of the table. Leah turned it over. One backing held two wings in place. A backing weighed eight grams, so forty grams gave her just five. Each wing weighed two grams, so twenty-four grams gave her twelve. She put one backing and two wings in the first bag and went on packing the others the same way.",
+      "Her fingers touched the bottom of the tray at bag five. The other tray still held one left wing and one right wing, all the wings she needed for the sixth butterfly. Her phone lit up with a picture from her colleague: a box full of wings. Leah wrote back, “We’re fine for wings. One more backing, please.”",
+      "The first child pushed the door open just as her colleague made it back from the stairs and set a backing on the table. Leah didn’t take it to the scale. She slipped it into the last bag. It tapped the pair of wings with a little click."
     ],
-    "overall": "Stoichiometry uses the coefficients of a balanced equation to express particle-number or amount-of-substance relationships, not direct mass ratios. In mass problems, grams must first be converted to moles using molar mass, then compared through the stoichiometric numbers to determine the limiting reactant, theoretical product, and remaining excess reactant.",
+    "overall": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing.",
     "conceptName": "Stoichiometry",
     "explanationParagraphs": [
-      "In this problem, 4.0 mol H2 divided by stoichiometric number 2 gives 2.0 mol, while 1.0 mol O2 divided by 1 gives 1.0 mol. The smaller value sets the theoretical reaction extent, so O2 is limiting here.",
-      "The model theoretically forms 2.0 mol water=36.0 g and leaves 4.0 g H2. Whether a real reaction goes to completion, its actual yield, and its reaction time are not given; using pure reactants does not itself guarantee complete reaction."
+      "Reaction stoichiometry uses the coefficients of a balanced equation to determine the proportions of reactants consumed and products formed. The coefficients give ratios of particles or moles. If the starting amounts are given by mass, first divide by the molar masses, then use the coefficients to find which reactant would run out first. Each butterfly needs one backing and two wings. Forty grams gives five backings and twenty-four grams gives twelve wings. The supplies can make five and six sets respectively, so the backings limit how many complete sets Leah can make at first."
     ],
     "module": {
-      "intro": "Convert grams to moles first, then use the balanced-equation stoichiometric numbers to compare theoretical reaction extent; finally, check the model with remaining mass and the mass balance.",
-      "diagramTitle": "Why 32.0 g O2 Limits the Reaction with 8.0 g H2",
+      "intro": "Convert the weights to available amounts, then check how much of each you need per set.",
+      "diagramTitle": "What the sixth butterfly is missing",
       "diagramSteps": [
-        "Read the balanced equation and confirm that the coefficients describe amount-of-substance relationships",
-        "Use molar masses to convert both given masses to moles",
-        "Calculate n/stoichiometric number and compare the theoretical reaction-extent limits",
-        "Use the smaller extent to calculate theoretical water and remaining H2",
-        "Check total mass and keep theoretical amount separate from actual yield"
+        "Weigh the two supplies",
+        "Convert mass into counts",
+        "Check the ratio for each set",
+        "Compare how many sets each supply allows",
+        "Find the maximum and what remains"
       ],
       "diagramStepNotes": [
-        "The 2:1 in 2 H2 + O2 → 2 H2O is not a gram ratio.",
-        "H2=4.0 mol and O2=1.0 mol.",
-        "n denotes amount of substance; 4.0 mol/2=2.0 mol and 1.0 mol/1=1.0 mol, so O2 limits this problem.",
-        "The model forms 2.0 mol H2O=36.0 g and leaves 2.0 mol H2=4.0 g.",
-        "40.0 g=36.0 g+4.0 g checks only the ideal paper model; actual yield is unknown."
+        "The backings weigh forty grams and the wings twenty-four. Looking at grams alone makes the wings seem scarce.",
+        "Dividing by the weight per piece gives five backings and twelve wings. In chemistry, divide mass by molar mass to get moles.",
+        "One butterfly needs one backing and two wings. In chemistry, the balanced equation gives the ratio.",
+        "The backings allow five sets and the wings six. Work out each limit separately.",
+        "Five full sets use up the backings and leave two wings. One more backing makes a sixth set possible."
       ],
       "mapping": [
-        "Crossed-out “oxygen in excess” → the prediction overturned by converting to moles.",
-        "Molar-mass row → the bridge from grams to the equation’s amount relationship.",
-        "Two n/stoichiometric-number results → the comparison that limits theoretical reaction extent.",
-        "36.0 g and 4.0 g result boxes → theoretical product and remaining excess reactant."
+        "Weight per piece → Equal masses of different substances can represent different numbers of moles.",
+        "One backing and two wings → The ratios of amounts consumed come from the balanced equation."
       ],
-      "boundary": "The calculation applies only to the given balanced equation, pure substances, and the ideal complete-reaction conditions stated in the problem. Equation coefficients are particle-number or mole ratios, not direct gram ratios, and they do not change formula subscripts. Theoretical yield, actual yield, purity, and reaction rate are different questions.",
-      "reflection": "In the same paper model, if pure H2 is increased to 16.0 g while O2 stays at 32.0 g, how do the theoretical water amount and remaining H2 change? What can you still not conclude about the amount actually collected?"
+      "boundary": "The fixed ratio gives a theoretical maximum. An actual chemical reaction may yield less product because it is incomplete, other reactions take place, or some product is lost during collection.",
+      "reflection": "A made-up reaction is A + 2 B → C. It starts with 5 mol of A and 12 mol of B. If it runs as far as the equation allows, how much C can form and what remains?"
     },
     "references": [
       {
@@ -14739,10 +14681,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Gu Lan needs to approve a chemistry exercise solution before noon. The problem gives 2 H2 + O2 → 2 H2O, together with 8.0 g of pure H2 and 32.0 g of pure O2. The existing answer says, “The ratio is 2:1, so 8.0 g of hydrogen needs only 4.0 g of oxygen. Oxygen is clearly in excess.” If she looks only at grams, that conclusion even feels intuitive.\n\nShe follows that answer one step further and immediately hits a question: what exactly do the 2 and 1 in front of the formulas compare? The problem also gives approximate teaching molar masses: H2=2.0 g/mol, O2=32.0 g/mol, and H2O=18.0 g/mol. Gu Lan converts 8.0 g into 4.0 mol H2 and 32.0 g into 1.0 mol O2. In this problem, the original size intuition reverses.\n\nOnly now does the 2:1 coefficient ratio enter. She denotes amount of substance by n and divides it by the corresponding stoichiometric number: 4.0 mol/2=2.0 mol and 1.0 mol/1=1.0 mol. Both quotients are still measured in mol and can be interpreted as upper limits on the theoretical extent of reaction allowed by each supply. The smaller value, 1.0 mol, comes from O2, so oxygen limits this problem.\n\nAt a theoretical reaction extent of 1.0 mol, 2.0 mol H2 and 1.0 mol O2 are consumed. Those correspond to 4.0 g and 32.0 g. The reaction simultaneously forms 2.0 mol H2O, or 36.0 g. Of the original 4.0 mol H2, only half is used, leaving 2.0 mol, which is 4.0 g.\n\nGu Lan turns the page over and checks the mass account. The total input is 40.0 g. In this paper model, which assumes pure substances, only water as product, and complete reaction according to the equation, the theoretical result is 36.0 g of water plus 4.0 g of remaining H2, still totaling 40.0 g. This check tests consistency within the model; it does not prove that a real experiment must go to completion or actually yield 36.0 g of water.\n\nShe crosses out “oxygen in excess” and writes beside it, “convert to mol first, then compare n/stoichiometric number for each reactant and take the smaller value.” The page keeps two final boxes: theoretical water, 36.0 g; remaining H2, 4.0 g. The field for actual amount collected remains blank.",
-    "storyBodyZh": "顾岚要在午前确认一页化学练习解析。题目给出2 H2 + O2 → 2 H2O，以及纯H2 8.0 g、纯O2 32.0 g。现成答案写着：“2:1，所以8.0 g氢气只需4.0 g氧气，氧气肯定剩很多。”只看克数，这个判断甚至很顺眼。\n\n她先按这套答案往后推，立刻碰到一个问题：方程式前的2和1究竟在比什么。题目同时给了教学近似摩尔质量H2=2.0 g/mol、O2=32.0 g/mol、H2O=18.0 g/mol。顾岚把8.0 g换成4.0 mol H2，把32.0 g换成1.0 mol O2，原来的大小直觉在本题里反了过来。\n\n这时才轮到系数2:1。她把物质的量记作n，再除以对应计量数：4.0 mol/2=2.0 mol，1.0 mol/1=1.0 mol。这里两个商仍以mol计，可理解为按该配平方程可推进的理论反应进度上限；较小的1.0 mol来自O2，所以本题由氧气限制。\n\n按理论反应进度1.0 mol，消耗2.0 mol H2和1.0 mol O2。前者是4.0 g，后者是32.0 g；同时形成2.0 mol H2O，也就是36.0 g。原有4.0 mol H2只用掉一半，还剩2.0 mol，即4.0 g。\n\n顾岚把纸页翻到背面核质量：投入共40.0 g。在“只生成水、纯物质、按方程完全反应”的纸面模型里，理论上对应36.0 g水和4.0 g剩余H2，正好仍是40.0 g。这个核对只验证模型内部的守恒与配比，不能证明真实实验一定完全反应或真的收得36.0 g水。\n\n她把原答案里“氧气过量”划掉，旁边改成“先换mol，再比较各反应物的n/计量数，取较小值”。页面最后保留两个结果框：理论水36.0 g，剩余H2 4.0 g；实际收得量一栏仍为空白。",
-    "explanation": "In this problem, 4.0 mol H2 divided by stoichiometric number 2 gives 2.0 mol, while 1.0 mol O2 divided by 1 gives 1.0 mol. The smaller value sets the theoretical reaction extent, so O2 is limiting here.\n\nThe model theoretically forms 2.0 mol water=36.0 g and leaves 4.0 g H2. Whether a real reaction goes to completion, its actual yield, and its reaction time are not given; using pure reactants does not itself guarantee complete reaction.",
-    "explanationZh": "本题4.0 mol H2除以计量数2得2.0 mol，1.0 mol O2除以计量数1得1.0 mol；较小值决定理论反应进度，因此O2限制本题。\n\n理论上形成2.0 mol水=36.0 g，并剩4.0 g H2。真实实验是否完全、实际收率和反应时间均未给出，纯物质也不等于必然完全反应。"
+    "storyBody": "Leah had put names on six little paper bags. The children were due in five minutes to make their butterfly badges. She took both trays of parts to the scale to see whether she should ask for more. The scale showed just the weight of the parts. The heavy backings came to forty grams, the light wings to twenty-four. “Could you find more wings?” she texted her colleague in the storeroom.\n\nA finished butterfly stood at the corner of the table. Leah turned it over. One backing held two wings in place. A backing weighed eight grams, so forty grams gave her just five. Each wing weighed two grams, so twenty-four grams gave her twelve. She put one backing and two wings in the first bag and went on packing the others the same way.\n\nHer fingers touched the bottom of the tray at bag five. The other tray still held one left wing and one right wing, all the wings she needed for the sixth butterfly. Her phone lit up with a picture from her colleague: a box full of wings. Leah wrote back, “We’re fine for wings. One more backing, please.”\n\nThe first child pushed the door open just as her colleague made it back from the stairs and set a backing on the table. Leah didn’t take it to the scale. She slipped it into the last bag. It tapped the pair of wings with a little click.",
+    "storyBodyZh": "周梨给六个小纸袋都贴好了名字。再过五分钟，来做蝴蝶牌的孩子就要进门。她端着两盘零件走到秤边，想看看要不要回库房再找一点。秤只记零件的重量，沉底扣那盘四十克，轻翅膀那盘二十四克。“翅膀少了。”她给正在库房的同事发了条消息。\n\n桌角立着一只做好的蝴蝶。周梨翻到背面，压着两片翅膀的是一枚底扣。底扣每枚八克，四十克其实只有五枚。翅膀每片两克，二十四克倒有十二片。她拣出一枚底扣、两片翅膀，放进第一个袋。后面的袋子照样装。\n\n到第五个袋，她的手指碰到空盘底。另一只盘里还有一左一右两片，第六只要用的翅膀都在。手机亮了，同事发来一张纸盒的照片，里面都是翅膀。周梨回道：“这盘不用补。底扣还差一枚。”\n\n第一个孩子推门进来时，同事从楼梯口赶回来，把底扣往桌上一放。周梨没再上秤。她把底扣放进最后一只袋，跟那对翅膀碰了一下，小纸袋里咔哒一声。",
+    "explanation": "Reaction stoichiometry uses the coefficients of a balanced equation to determine the proportions of reactants consumed and products formed. The coefficients give ratios of particles or moles. If the starting amounts are given by mass, first divide by the molar masses, then use the coefficients to find which reactant would run out first. Each butterfly needs one backing and two wings. Forty grams gives five backings and twenty-four grams gives twelve wings. The supplies can make five and six sets respectively, so the backings limit how many complete sets Leah can make at first.",
+    "explanationZh": "化学计量用配平方程中的系数，确定反应物消耗和产物形成的比例。系数比的是粒子数或物质的量。给定质量时，先用各自的摩尔质量换成摩尔数，再按系数比较哪种反应物先用完。蝴蝶每只用一个底扣和两片翅膀。四十克底扣有五枚，二十四克翅膀有十二片。按每只所需份数计算，两盘分别够做五只和六只，底扣限制了起初能做的数量。"
   },
   {
     "id": "0532-plate-tectonics",
@@ -14752,47 +14694,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Earth sciences",
     "fieldTitleZh": "地球科学",
     "mode": "mechanism-explainer",
-    "titleZh": "两张相向图，火山链能照搬吗",
-    "summaryZh": "动画师程野发现两张相向运动的边界图被套用了同一个火山图层。她逐层查看岩石圈类型与相对运动后，海洋俯冲和大陆碰撞要求不同画面；同一示意框架中的箭头只能说明相对运动，不能替代材料条件。",
+    "titleZh": "第二幕还冒烟吗",
+    "summaryZh": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。",
     "storyParagraphsZh": [
-      "动画师程野正在整理一组地学剖面。甲、乙两图都有两支相向箭头，美术模板便自动给两张图都叠了一排火山。她本来想保留这个统一画面，直到打开乙图的材料标签：两侧都是大陆岩石圈，和甲图并不是同一种条件。若继续复用模板，第二张图就会凭空补进题目没给的俯冲条件。",
-      "她先把图层里的对象重新命名。移动的是岩石圈板块，也就是岩石圈的分块；岩石圈包括地壳以及上部地幔最上方相对刚性的部分。板块不等于大陆轮廓，也不是漂在液态海洋上；其下方地幔主要仍是固态岩石，可在地质时间尺度缓慢变形。她把大陆/海洋标签固定在每张剖面的边缘。",
-      "甲图标明一侧是海洋岩石圈，并已知向另一板块下方俯冲。程野留下火山相关图层，但把机制改细：下沉板片可释放流体，促使上覆地幔局部熔融，形成的岩浆可能上升，也可能在地下凝固。她给火山链加注“可能的结果”，删掉原先把整块冷板片直接熔成岩浆的红色带。",
-      "再切回乙图，两侧大陆岩石圈已经碰撞并增厚。相向运动仍成立，但本图没有给定甲图中的海洋板片俯冲条件。程野试着把甲图的俯冲板片轮廓拖到乙图下方，发现那会擅自加入本图未给定的海洋板片，于是撤销操作，关闭复制火山链，改成挤压、缩短和地壳增厚形成山系。",
-      "第三张图显示两侧沿断层主要水平擦过；在同一示意参考框架里，她把箭头改成平行错动，留下应力积累与滑动释放的说明，不画新增或吞没洋底。最后一张张裂图则打开洋中脊图层，两侧分开，新海洋岩石圈在脊部形成。",
-      "程野最后一次播放时，甲图保留标着“可能结果”的火山相关图层，乙图按给定条件只画增厚的地壳与山系，第三张断层两侧横向错过，第四张从中脊向两侧展开。四段图仍共用同一图例和参考框架，区别只来自各自已给的相对运动和岩石圈条件；她把“相向箭头=同一种结果”的模板图层彻底关掉。"
+      "“我现在举烟吗？”弟弟把纸烟举到了灯前。林禾赶紧拉低他的手。礼堂门口已经有人探头。他刚给第一幕举过烟，现在险些又让第二幕的山冒了烟。",
+      "这是学校开放日的影子戏。第一张图画着海底和大陆，第二张画着两块大陆。两图各有一对朝中间指的箭头。林禾原先用的是同一排火山，图一换，弟弟听见铃响就照样举烟。",
+      "她翻过第一张教学图，背面画着地下的样子。海底那块板往大陆下方斜着沉，地震点也从海沟附近一路标到内陆更深的地方。图上还画了沉下去的板片释放的水。水促使上方一部分岩石熔化，岩浆可能再往上走。弟弟照图压低海底那端，把纸烟移到了陆地这一头。",
+      "轮到第二幕，他在桌下找那条往下走的纸片。林禾给他看另一张侧面图。地下画的是两边大陆抵住、挤短、叠厚。这一幕没有画第一幕那段正在下沉的海底板片。林禾叠起两张棕纸，剪出一排高峰。弟弟把刚伸向纸烟的手挪开，扶住了棕纸底下那一层。",
+      "台下坐满了人。第二道铃声响起，两个箭头和第一幕一样朝中间移。墙上的山升了起来。弟弟一直扶着山脚，纸烟躺在他空出来的椅子上。"
     ],
-    "overallZh": "板块构造的判断要同时看岩石圈板块的相对运动和两侧材料条件。相向运动可对应海洋岩石圈俯冲，也可对应大陆碰撞；转换和张裂是另外两类边界运动。单一剖面或局部箭头只能支持一般机制判断，不能证明某真实地点的完整地史。",
+    "overallZh": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。",
     "conceptNameZh": "板块构造",
     "explanationParagraphsZh": [
-      "岩石圈包括地壳和上部地幔最上方相对刚性的部分。甲图已知海洋板片俯冲，因此可追踪板片流体→上覆地幔局部熔融→岩浆可能上升。",
-      "乙图已知大陆碰撞增厚，不能仅凭相向箭头复制甲图机制；转换图支持水平错动，张裂图支持洋中脊新生海洋岩石圈。"
+      "板块构造研究地球坚硬外层如何分成相对运动的板块。相向运动有不同结果。海洋板片俯冲时释放的水等流体能促使上方地幔局部熔化，生成的岩浆可能上升并供给陆侧火山。大陆与大陆碰撞时，地壳可以缩短、增厚并抬升成山。箭头要配合岩石圈类型和地下证据才能解释地貌。"
     ],
     "moduleZh": {
-      "intro": "在同一示意参考框架中，先识别岩石圈类型，再根据相对运动决定各边界图层应保留什么。",
-      "diagramTitle": "两张汇聚剖面为什么需要不同机制图层",
+      "intro": "一对相向箭头只能告诉你两侧正在靠近。侧面图里还能看出发生了哪一种相遇。",
+      "diagramTitle": "纸烟该留在哪一幕",
       "diagramSteps": [
-        "确认板块是岩石圈分块并读取两侧材料",
-        "按相对运动区分张裂、汇聚和转换三类边界",
-        "在两张汇聚图中继续区分海洋俯冲与大陆碰撞",
-        "分别保留俯冲流体—局部熔融和大陆增厚过程",
-        "把转换错动与洋中脊新生岩石圈放回各自边界"
+        "看两侧如何运动",
+        "分清相遇的岩石圈",
+        "顺着俯冲证据往下看",
+        "比较大陆碰撞",
+        "按不同机制画出结果"
       ],
       "diagramStepNotes": [
-        "岩石圈含地壳和上部地幔最上方相对刚性部分；下方地幔主要固态、可缓慢变形。",
-        "甲乙同属汇聚，所以四幅图只有三类边界。",
-        "甲已知海洋岩石圈俯冲；乙已知大陆—大陆碰撞。",
-        "甲的火山图层示意可能结果，不保证喷发；乙本图未给定俯冲条件，强调缩短和增厚。",
-        "丙图水平错动；张裂图在洋中脊形成新海洋岩石圈。"
+        "两张图的箭头都朝中间，表示板块相向移动。",
+        "第一幕一侧是海底，第二幕两边都是大陆。",
+        "第一幕的地震点向陆地下方加深，海洋板片下沉释放流体，有助于上方岩石局部熔化。",
+        "第二幕示意大陆相挤，地壳变短变厚，没有给出第一幕的海洋板片俯冲条件。",
+        "第一幕纸烟到陆侧，第二幕两张棕纸叠起成山。"
       ],
       "mapping": [
-        "自动复制的火山图层 → 只看相向箭头造成的错误套用。",
-        "甲/乙材料标签 → 区分两种汇聚机制的关键条件。",
-        "乙图撤销的俯冲轮廓与火山链 → 不凭空补入本图未给定的条件。",
-        "完成后的四段动画 → 三类边界在给定条件下的示意，火山图层表示可能结果。"
+        "箭头相同 → 只有相对运动这一项相同。",
+        "侧面图中的板片与地震点 → 解释板块怎样相遇所需的线索。"
       ],
-      "boundary": "软流圈不是液态海洋，板块也不等同于大陆；一块板块可同时含大陆和海洋部分。板块运动驱动力可能涉及板片拉力、洋脊推力和地幔运动。教学箭头表示给定参考框架中的相对运动；要判断具体地区，还需要独立证据，不能仅由示意图推出完整地史或精确地震时间。",
-      "reflection": "如果甲乙两图都有相向箭头，为什么“相向”只能先判成汇聚，而不能直接决定是否该画俯冲火山链？"
+      "boundary": "这里是两张理想化的剖面。真实碰撞区可能保存较早俯冲的痕迹，也可能有其他成因的岩浆活动。纸片和箭头不表示板块在液体上行驶。",
+      "reflection": "有一张相向运动的地图只标了几座高山。还想查到哪些现象，才决定地下是否有正在俯冲的海洋板片？"
     },
     "referencesZh": [
       {
@@ -14808,47 +14746,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持洋中脊形成新海洋岩石圈，以及俯冲板片释放流体、促使上方地幔局部熔融并使岩浆可能上升；不把教学图当具体地点完整历史。"
       }
     ],
-    "title": "Can a Volcanic Chain Be Copied Between Converging Diagrams?",
-    "summary": "Animator Cheng Ye finds that the same volcanic layer has been applied to two boundary diagrams with converging arrows. After checking lithosphere type and relative motion layer by layer, oceanic subduction and continental collision require different visuals; arrows within the same schematic reference frame show relative motion but cannot replace material conditions.",
+    "title": "Does It Smoke in Scene Two?",
+    "summary": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene.",
     "storyParagraphs": [
-      "Animator Cheng Ye is organizing a set of Earth-science cross-sections. Diagrams A and B both contain two arrows pointing toward one another, so the art template automatically adds a row of volcanoes to both. She initially considers keeping the consistent look, until she opens the material labels on diagram B: both sides are continental lithosphere, unlike diagram A. Reusing the template would silently insert a subduction condition that the diagram never supplied.",
-      "She first renames the objects in the layers. What moves are lithospheric plates, meaning pieces of the lithosphere. The lithosphere includes the crust and the relatively rigid uppermost part of the upper mantle. A plate is not the outline of a continent, nor does it float on a liquid ocean. The mantle beneath is still mainly solid rock and can deform slowly over geologic time. She pins continental/oceanic labels to the edge of each cross-section.",
-      "Diagram A identifies one side as oceanic lithosphere and explicitly states that it subducts beneath another plate. Cheng Ye keeps the volcano-related layer but makes the mechanism more precise: the descending slab can release fluids, promoting partial melting in the overlying mantle; magma may rise and may also solidify underground. She labels the volcanic chain “a possible outcome” and deletes the old red band showing the entire cold slab directly melting into magma.",
-      "She switches back to diagram B. Both sides are continental lithosphere that are already colliding and thickening. Convergence still applies, but this diagram does not specify the oceanic-slab subduction condition given in A. Cheng Ye tries dragging A’s subducting-slab outline beneath B and sees that this would add an oceanic slab not specified in the model. She undoes the move, turns off the copied volcanic chain, and replaces it with compression, shortening, and crustal thickening that build a mountain belt.",
-      "The third diagram shows the two sides moving mainly horizontally past one another along a fault. Within the same schematic reference frame, she changes the arrows to parallel strike-slip motion, keeps the explanation of stress accumulation and release during fault slip, and does not draw creation or consumption of ocean floor. In the final rifting diagram, she turns on the mid-ocean-ridge layer: the sides separate and new oceanic lithosphere forms at the ridge.",
-      "On the final playback, diagram A keeps its volcano-related layer labeled “possible outcome.” Under the conditions given, diagram B shows only thickened crust and mountains; the two sides of the third fault slide laterally past each other, and the fourth spreads away from the ridge. All four still share the same legend and reference frame; their differences come only from the stated relative motions and lithospheric conditions. She disables the template rule “converging arrows = same outcome.”"
+      "“Do I lift the smoke now?” Her brother held the paper plume in front of the lamp. Maya quickly lowered his hand. People were already peering through the hall door. He’d put smoke over the first scene and was about to do the same for the second.",
+      "This was their shadow play for the school open day. One map showed an ocean floor meeting a continent. The other showed two continents. Both had a pair of arrows pointing inwards. Maya had planned to use the same strip of volcanoes twice. Whenever the bell rang, her brother would lift the smoke.",
+      "She turned over the first teaching map. The drawing on the back showed what lay below the surface. The plate beneath the ocean bent down under the continent, and the dots marking earthquakes got deeper from the trench towards the interior. The diagram showed water released by the sinking plate. It helped some of the rock above melt. The magma could then rise. Her brother lowered the end with the ocean floor and moved his plume to the land side.",
+      "For scene two he reached under the table for the strip that dipped. Maya showed him the other side view. The two continental edges were squeezed together, shortening and thickening. This scene had no picture of an ocean plate actively sinking like the one in the first scene. Maya stacked two sheets of brown paper and cut a row of high peaks. Her brother’s hand stopped halfway to the smoke. He held the bottom sheet of the mountains steady instead.",
+      "The seats filled up. At the second bell, the arrows slid towards each other just as they had in the first scene. The mountains rose on the wall. Her brother kept his hands at the foot of the range. The plume lay on his empty chair."
     ],
-    "overall": "Plate tectonics must be interpreted from both the relative motion of lithospheric plates and the material conditions on each side. Convergence can involve subduction of oceanic lithosphere or collision of continents, while transform and divergent motion form the other two boundary categories. A single cross-section or local arrow supports only a general mechanism interpretation and does not establish the full geologic history of a real location.",
+    "overall": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene.",
     "conceptName": "Plate tectonics",
     "explanationParagraphs": [
-      "The lithosphere includes the crust and the relatively rigid uppermost part of the upper mantle. Because diagram A explicitly includes oceanic-slab subduction, it can trace slab fluids → partial melting of the overlying mantle → possible magma ascent.",
-      "Diagram B specifies continental collision and thickening, so converging arrows alone do not justify copying A’s mechanism. The transform diagram supports horizontal slip, while the divergent diagram supports creation of new oceanic lithosphere at a mid-ocean ridge."
+      "Plate tectonics explains how pieces of Earth’s rigid outer shell move relative to one another. Plates can converge in different ways. Fluids released from a descending oceanic plate can help melt some of the mantle above it, producing magma that may rise and feed volcanoes inland. When two continents collide, their crust can shorten, thicken and rise into mountains. The arrows make sense alongside the type of lithosphere and evidence from below the surface."
     ],
     "module": {
-      "intro": "Within one schematic reference frame, identify lithosphere type first, then use relative motion to decide which boundary-process layers should remain.",
-      "diagramTitle": "Why Two Convergent Cross-Sections Need Different Mechanism Layers",
+      "intro": "Inward arrows show that two sides are approaching. A side view can reveal what kind of encounter it is.",
+      "diagramTitle": "Which Scene Gets the Paper Smoke?",
       "diagramSteps": [
-        "Confirm that plates are pieces of lithosphere and read the materials on both sides",
-        "Classify divergent, convergent, and transform motion from relative movement",
-        "Within the two convergent diagrams, distinguish oceanic subduction from continental collision",
-        "Keep slab-fluid/partial-melting processes separate from continental thickening",
-        "Return transform slip and mid-ocean-ridge lithosphere creation to their own boundary types"
+        "Read the relative motion",
+        "Check which plates are meeting",
+        "Follow the evidence for subduction",
+        "Compare colliding continents",
+        "Draw what each process can produce"
       ],
       "diagramStepNotes": [
-        "The lithosphere includes the crust and the relatively rigid uppermost mantle; the mantle below is mainly solid and can deform slowly.",
-        "A and B are both convergent, so the four diagrams represent only three boundary categories.",
-        "A explicitly has oceanic-lithosphere subduction; B explicitly has continent–continent collision.",
-        "A’s volcanic layer illustrates a possible outcome, not a guaranteed eruption; B does not specify subduction and emphasizes shortening and thickening.",
-        "The third diagram is horizontal slip; the divergent diagram forms new oceanic lithosphere at a mid-ocean ridge."
+        "In both scenes, the inward arrows show that the plates are moving towards each other.",
+        "The first shows ocean floor meeting a continent, and the second shows two continents meeting.",
+        "Earthquakes in the first scene deepen inland. Fluids from the descending oceanic plate can help melt rock above it.",
+        "Continental crust shortens and thickens in the second scene. It does not show the same active oceanic subduction as the first.",
+        "Maya puts the plume inland in the first scene and stacks brown paper for mountains in the second."
       ],
       "mapping": [
-        "Automatically copied volcano layer → the mistaken inference produced by looking only at converging arrows.",
-        "Material labels on A/B → the key conditions that separate two convergent mechanisms.",
-        "Subducting outline and volcanic chain removed from B → not adding conditions that this model does not specify.",
-        "Completed four-part animation → three boundary categories under given conditions, with the volcanic layer showing a possible outcome."
+        "Identical arrows → One feature in common: the relative motion.",
+        "The dipping slab and earthquake dots → Clues to how the plates are meeting."
       ],
-      "boundary": "The asthenosphere is not a liquid ocean, and plates are not the same thing as continents; one plate can include both continental and oceanic parts. Plate motion can involve slab pull, ridge push, and mantle motion. Teaching arrows show relative motion in the stated reference frame. Interpreting a real location requires independent evidence; a schematic alone cannot establish its full geologic history or precise earthquake timing.",
-      "reflection": "If diagrams A and B both show arrows pointing toward each other, why does “converging” classify only the boundary motion rather than determine whether a subduction volcanic chain should be drawn?"
+      "boundary": "These are simplified cross-sections. A real collision zone can preserve traces of older subduction and can have magma from other causes. The paper strips do not depict plates moving over liquid.",
+      "reflection": "A map shows inward arrows and a high mountain range. What other clues would you look for before deciding whether an oceanic plate is actively descending beneath it?"
     },
     "references": [
       {
@@ -14879,10 +14813,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Animator Cheng Ye is organizing a set of Earth-science cross-sections. Diagrams A and B both contain two arrows pointing toward one another, so the art template automatically adds a row of volcanoes to both. She initially considers keeping the consistent look, until she opens the material labels on diagram B: both sides are continental lithosphere, unlike diagram A. Reusing the template would silently insert a subduction condition that the diagram never supplied.\n\nShe first renames the objects in the layers. What moves are lithospheric plates, meaning pieces of the lithosphere. The lithosphere includes the crust and the relatively rigid uppermost part of the upper mantle. A plate is not the outline of a continent, nor does it float on a liquid ocean. The mantle beneath is still mainly solid rock and can deform slowly over geologic time. She pins continental/oceanic labels to the edge of each cross-section.\n\nDiagram A identifies one side as oceanic lithosphere and explicitly states that it subducts beneath another plate. Cheng Ye keeps the volcano-related layer but makes the mechanism more precise: the descending slab can release fluids, promoting partial melting in the overlying mantle; magma may rise and may also solidify underground. She labels the volcanic chain “a possible outcome” and deletes the old red band showing the entire cold slab directly melting into magma.\n\nShe switches back to diagram B. Both sides are continental lithosphere that are already colliding and thickening. Convergence still applies, but this diagram does not specify the oceanic-slab subduction condition given in A. Cheng Ye tries dragging A’s subducting-slab outline beneath B and sees that this would add an oceanic slab not specified in the model. She undoes the move, turns off the copied volcanic chain, and replaces it with compression, shortening, and crustal thickening that build a mountain belt.\n\nThe third diagram shows the two sides moving mainly horizontally past one another along a fault. Within the same schematic reference frame, she changes the arrows to parallel strike-slip motion, keeps the explanation of stress accumulation and release during fault slip, and does not draw creation or consumption of ocean floor. In the final rifting diagram, she turns on the mid-ocean-ridge layer: the sides separate and new oceanic lithosphere forms at the ridge.\n\nOn the final playback, diagram A keeps its volcano-related layer labeled “possible outcome.” Under the conditions given, diagram B shows only thickened crust and mountains; the two sides of the third fault slide laterally past each other, and the fourth spreads away from the ridge. All four still share the same legend and reference frame; their differences come only from the stated relative motions and lithospheric conditions. She disables the template rule “converging arrows = same outcome.”",
-    "storyBodyZh": "动画师程野正在整理一组地学剖面。甲、乙两图都有两支相向箭头，美术模板便自动给两张图都叠了一排火山。她本来想保留这个统一画面，直到打开乙图的材料标签：两侧都是大陆岩石圈，和甲图并不是同一种条件。若继续复用模板，第二张图就会凭空补进题目没给的俯冲条件。\n\n她先把图层里的对象重新命名。移动的是岩石圈板块，也就是岩石圈的分块；岩石圈包括地壳以及上部地幔最上方相对刚性的部分。板块不等于大陆轮廓，也不是漂在液态海洋上；其下方地幔主要仍是固态岩石，可在地质时间尺度缓慢变形。她把大陆/海洋标签固定在每张剖面的边缘。\n\n甲图标明一侧是海洋岩石圈，并已知向另一板块下方俯冲。程野留下火山相关图层，但把机制改细：下沉板片可释放流体，促使上覆地幔局部熔融，形成的岩浆可能上升，也可能在地下凝固。她给火山链加注“可能的结果”，删掉原先把整块冷板片直接熔成岩浆的红色带。\n\n再切回乙图，两侧大陆岩石圈已经碰撞并增厚。相向运动仍成立，但本图没有给定甲图中的海洋板片俯冲条件。程野试着把甲图的俯冲板片轮廓拖到乙图下方，发现那会擅自加入本图未给定的海洋板片，于是撤销操作，关闭复制火山链，改成挤压、缩短和地壳增厚形成山系。\n\n第三张图显示两侧沿断层主要水平擦过；在同一示意参考框架里，她把箭头改成平行错动，留下应力积累与滑动释放的说明，不画新增或吞没洋底。最后一张张裂图则打开洋中脊图层，两侧分开，新海洋岩石圈在脊部形成。\n\n程野最后一次播放时，甲图保留标着“可能结果”的火山相关图层，乙图按给定条件只画增厚的地壳与山系，第三张断层两侧横向错过，第四张从中脊向两侧展开。四段图仍共用同一图例和参考框架，区别只来自各自已给的相对运动和岩石圈条件；她把“相向箭头=同一种结果”的模板图层彻底关掉。",
-    "explanation": "The lithosphere includes the crust and the relatively rigid uppermost part of the upper mantle. Because diagram A explicitly includes oceanic-slab subduction, it can trace slab fluids → partial melting of the overlying mantle → possible magma ascent.\n\nDiagram B specifies continental collision and thickening, so converging arrows alone do not justify copying A’s mechanism. The transform diagram supports horizontal slip, while the divergent diagram supports creation of new oceanic lithosphere at a mid-ocean ridge.",
-    "explanationZh": "岩石圈包括地壳和上部地幔最上方相对刚性的部分。甲图已知海洋板片俯冲，因此可追踪板片流体→上覆地幔局部熔融→岩浆可能上升。\n\n乙图已知大陆碰撞增厚，不能仅凭相向箭头复制甲图机制；转换图支持水平错动，张裂图支持洋中脊新生海洋岩石圈。"
+    "storyBody": "“Do I lift the smoke now?” Her brother held the paper plume in front of the lamp. Maya quickly lowered his hand. People were already peering through the hall door. He’d put smoke over the first scene and was about to do the same for the second.\n\nThis was their shadow play for the school open day. One map showed an ocean floor meeting a continent. The other showed two continents. Both had a pair of arrows pointing inwards. Maya had planned to use the same strip of volcanoes twice. Whenever the bell rang, her brother would lift the smoke.\n\nShe turned over the first teaching map. The drawing on the back showed what lay below the surface. The plate beneath the ocean bent down under the continent, and the dots marking earthquakes got deeper from the trench towards the interior. The diagram showed water released by the sinking plate. It helped some of the rock above melt. The magma could then rise. Her brother lowered the end with the ocean floor and moved his plume to the land side.\n\nFor scene two he reached under the table for the strip that dipped. Maya showed him the other side view. The two continental edges were squeezed together, shortening and thickening. This scene had no picture of an ocean plate actively sinking like the one in the first scene. Maya stacked two sheets of brown paper and cut a row of high peaks. Her brother’s hand stopped halfway to the smoke. He held the bottom sheet of the mountains steady instead.\n\nThe seats filled up. At the second bell, the arrows slid towards each other just as they had in the first scene. The mountains rose on the wall. Her brother kept his hands at the foot of the range. The plume lay on his empty chair.",
+    "storyBodyZh": "“我现在举烟吗？”弟弟把纸烟举到了灯前。林禾赶紧拉低他的手。礼堂门口已经有人探头。他刚给第一幕举过烟，现在险些又让第二幕的山冒了烟。\n\n这是学校开放日的影子戏。第一张图画着海底和大陆，第二张画着两块大陆。两图各有一对朝中间指的箭头。林禾原先用的是同一排火山，图一换，弟弟听见铃响就照样举烟。\n\n她翻过第一张教学图，背面画着地下的样子。海底那块板往大陆下方斜着沉，地震点也从海沟附近一路标到内陆更深的地方。图上还画了沉下去的板片释放的水。水促使上方一部分岩石熔化，岩浆可能再往上走。弟弟照图压低海底那端，把纸烟移到了陆地这一头。\n\n轮到第二幕，他在桌下找那条往下走的纸片。林禾给他看另一张侧面图。地下画的是两边大陆抵住、挤短、叠厚。这一幕没有画第一幕那段正在下沉的海底板片。林禾叠起两张棕纸，剪出一排高峰。弟弟把刚伸向纸烟的手挪开，扶住了棕纸底下那一层。\n\n台下坐满了人。第二道铃声响起，两个箭头和第一幕一样朝中间移。墙上的山升了起来。弟弟一直扶着山脚，纸烟躺在他空出来的椅子上。",
+    "explanation": "Plate tectonics explains how pieces of Earth’s rigid outer shell move relative to one another. Plates can converge in different ways. Fluids released from a descending oceanic plate can help melt some of the mantle above it, producing magma that may rise and feed volcanoes inland. When two continents collide, their crust can shorten, thicken and rise into mountains. The arrows make sense alongside the type of lithosphere and evidence from below the surface.",
+    "explanationZh": "板块构造研究地球坚硬外层如何分成相对运动的板块。相向运动有不同结果。海洋板片俯冲时释放的水等流体能促使上方地幔局部熔化，生成的岩浆可能上升并供给陆侧火山。大陆与大陆碰撞时，地壳可以缩短、增厚并抬升成山。箭头要配合岩石圈类型和地下证据才能解释地貌。"
   },
   {
     "id": "0532-deep-time",
@@ -14892,47 +14826,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Earth sciences",
     "fieldTitleZh": "地球科学",
     "mode": "mechanism-explainer",
-    "titleZh": "深度号留在盒盖上",
-    "summaryZh": "采石场要把一层贝壳化石泥岩与另一钻孔做时间对照，单写深度号只能在本孔定位。梁秋用上下原地火山灰的独立年龄和地层顺序，把该层记录为大致介于约12.4与11.8 Ma之间，并保留两侧±0.1 Ma报告不确定度。",
+    "titleZh": "两声之间",
+    "summaryZh": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。",
     "storyParagraphsZh": [
-      "采石场刚取出一根新岩芯，另一组人正在等着把其中一层贝壳化石泥岩与远处第二钻孔做时间对照。梁秋手里的“37.6 m深”只在这一根孔里有意义，不能直接拿去对另一孔。她必须在交班前给这层样品补一个有证据来源的年代范围。",
-      "岩芯上下共有四十三层细砂和泥，先帮她确认相对位置：化石层夹在两层火山灰之间，岩层未见倒转。测年报告也注明，本例所用两层灰保持原位，所测矿物被当作该次喷发形成并在之后没有明显时钟重置；这些条件在任务里已经作为可接受前提。",
-      "两份独立年龄报告分别写着：下方灰12.4±0.1 Ma，上方灰11.8±0.1 Ma。Ma是百万年的时间单位，这里的数值表示距今的年龄。梁秋把报告夹在对应层位，抄数字时把两处±0.1也一并保留。两张纸分别夹在上下灰层旁，所记的时间却已超出她能用年历摆出的范围。",
-      "结合层序，她能说的是：中间泥岩大致位于约12.4 Ma与11.8 Ma这两个年龄锚点之间，而两侧测年各自带着报告中的±0.1 Ma不确定度。四十三层帮助确定先后，却没有告诉她每一层持续多久，也不能把整段时间平均分给每层。",
-      "梁秋删掉了“每层约一万年”的旧笔记，继续保留四十三层编号。沉积有快有慢，还可能出现停积或侵蚀；现代某处测得的速率不能无条件套进整段岩芯。至于采用哪种数值定年方法，也必须看材料和时间范围，而不是看见“年龄”就套同一种钟。",
-      "交班时，她在跨孔对照表里写下：“化石层：约受12.4±0.1 Ma下灰与11.8±0.1 Ma上灰夹持。”原来的37.6 m深度号仍保留在样品盒上，一个负责本孔定位，一个负责时间对照。第二钻孔的同事收到表格后，先按年代范围筛候选层，再比对岩性、化石和各自深度，没有仅凭区间相容就把两层合并。"
+      "“等一下。”女儿把话筒从嘴边放下来，“这些贝壳才三十七岁？”梁秋按停录音。博物馆五点关门，她答应今天把这段新导览录完。",
+      "玻璃下摆着一根切开的岩芯，像半截长石柱。盒沿印着“三十七点六米深”。梁秋指给女儿看，数字是钻孔里取出贝壳那段的位置。展柜另一头，第二个钻孔也有一排贝壳，标签上的位置更深。女儿正要问那排是不是更老，梁秋把两份只属于第一盒的报告拿了过来。",
+      "第一盒的岩层一直保持着上下顺序。贝壳那层的下方和上方，各有一道当初落在那里的火山灰。实验室用灰里随喷发形成的矿物测年。下方的灰约在一千二百四十万年前落下，上方约在一千一百八十万年前。每个数都有约十万年的不确定度。梁秋把两个年龄念了一遍。女儿拿起那张纸看了一会儿，问：“两道灰，隔了六十万年？”",
+      "“用报告上那两个估计值相减，是六十万。”梁秋说。女儿在录音里敲了一下桌面。她们约好一秒代表十万年，等了六秒，又敲一下。玻璃下面，两道灰纹中间还隔着一排薄层。女儿把手指悬在桌上，问要不要替贝壳另敲一下。梁秋说，只知道含贝壳这层沉积在两次落灰之间，现有的数还不够让她把那一声放准。至于第二盒，也得先找它自己的时间线索。",
+      "广播请参观的人往门口走。女儿把合在一起的录音倒回两声敲击那里。第一声响了。录音里还能听见她们等第二声时，有人在展柜前慢慢走了几步。"
     ],
-    "overallZh": "深时指远超个人生活和人类历史尺度的漫长地质时间。认识这种时间需要把相对地层顺序与合适材料的独立数值定年结合；本篇用上下灰层年龄为中间泥岩提供近似时间约束，而不是把层数当时钟。",
+    "overallZh": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。",
     "conceptNameZh": "深时",
     "explanationParagraphsZh": [
-      "深时指远超个人生命与人类文字历史的漫长地质时间。层序给先后，适合材料的独立数值定年给时间锚点；本例用12.4±0.1 Ma下灰与11.8±0.1 Ma上灰约束中间层。",
-      "±0.1的统计含义未另给，因此只保留报告不确定度，不把两数当绝对硬界。测年还依赖灰层原位、矿物时钟有效等前提。"
+      "深时是远超个人一生和文字历史的地质时间。保持原有顺序的地层给出先后，适合的数值定年给出带不确定度的时间参照。故事中的两层原位火山灰分别约为一千二百四十万年和一千一百八十万年前，夹住了中间贝壳层沉积的时间。它们的估计值相差六十万年，贝壳层本身的沉积时长仍然未知。"
     ],
     "moduleZh": {
-      "intro": "让深度号负责本孔定位，让地层顺序与两份独立年龄负责跨孔时间对照。",
-      "diagramTitle": "四十三层顺序怎样与两份灰层年龄合成一个年代约束",
+      "intro": "钻孔深度能找到样品。要把它放进漫长的地质时间，需要另外的线索。",
+      "diagramTitle": "为什么只录了两次敲击",
       "diagramSteps": [
-        "确认化石层位于两层原地灰之间且岩层未倒转",
-        "接受任务中已核验的矿物时钟前提",
-        "读取12.4±0.1与11.8±0.1 Ma报告",
-        "用层序把中间泥岩放在两个年龄锚点之间",
-        "同时保留深度号与带不确定度的年代记录"
+        "把深度当作位置",
+        "检查岩层的原有顺序",
+        "给两场落灰安排时间",
+        "用声音缩放时间间隔",
+        "让贝壳留在两声之间"
       ],
       "diagramStepNotes": [
-        "相对层序不能单独给持续时间。",
-        "前提包括灰层未重搬、矿物代表该次喷发且无明显后期重置。",
-        "Ma是百万年的单位；本标签报告距今约多少百万年。",
-        "不把±0.1擅自转成绝对置信边界。",
-        "深度用于本孔定位，年龄用于跨孔时间比较。"
+        "三十七点六米在第一孔里定位样品，另一孔更深不等于更老。",
+        "第一盒由下到上是下灰、贝壳层、上灰，灰层仍在原处。",
+        "适合测年的火山矿物给出两个年龄估计，每个约有十万年不确定度。",
+        "按中心值相减是六十万年。每十万年设为一秒，两声隔六秒。",
+        "贝壳层夹在两次落灰之间，现有测年没给出它的精确位置或沉积时长。"
       ],
       "mapping": [
-        "37.6 m样品号 → 本钻孔中的空间位置。",
-        "四十三层 → 相对先后证据。",
-        "上下两份灰层报告 → 独立数值时间锚点。",
-        "跨孔对照表 → 组合两类证据后真正改变的工作结果。"
+        "盒沿数字 → 样品在某个钻孔的位置。",
+        "两声敲击 → 两个有测年依据的早晚参照。"
       ],
-      "boundary": "岩芯和年龄均为虚构教学设定。数值定年必须满足材料、封闭性和事件对应等方法前提；继承晶体、重搬或后期重置都会改变解释。层数、厚度和现代速率不能单独给出漫长持续时间。 年代范围相容也不等于两孔中的岩层必为同一层，还需结合岩性与化石等证据。 本例未提供±0.1的统计定义，因此不由它换算绝对年龄界限或置信概率。",
-      "reflection": "为什么37.6 m深度号足以找回这块样品，却不足以和另一钻孔说它们是不是同一时代？"
+      "boundary": "例子与数值为虚构。若灰层被搬动、所测矿物比喷发更老或在之后失去原来的计时记录，两次测年未必能代表两场落灰。沉积速度也可变化或中断。",
+      "reflection": "另一展柜里，化石层上方有一道可靠测年的火山灰，下方还没有数值年龄。关于化石层沉积时间，你能说到哪里？"
     },
     "referencesZh": [
       {
@@ -14948,47 +14878,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持半衰期、矿物时钟及用可定年层为沉积事件提供时间边界；本篇年龄为假设数值。"
       }
     ],
-    "title": "The Depth Label Stays on the Box",
-    "summary": "A quarry needs to compare a shell-bearing mudstone layer with a second borehole. A depth label locates it only within the current core. Liang Qiu combines the stratigraphic order with independent ages from in-place ash layers above and below, recording the layer as lying approximately between about 12.4 and 11.8 Ma while preserving the reported ±0.1 Ma uncertainties on both sides.",
+    "title": "Between Two Taps",
+    "summary": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder.",
     "storyParagraphs": [
-      "A quarry has just recovered a new core, and another team is waiting to compare one shell-bearing mudstone layer with a distant second borehole in time. Liang Qiu’s label “37.6 m deep” is meaningful only within this one borehole and cannot be transferred directly to the other. Before handoff, she must give the sample an age range with an evidential basis.",
-      "The core contains forty-three thin sand and mud layers around the target, which first help establish relative position: the fossil layer lies between two volcanic-ash layers, and the strata show no sign of overturning. The dating report also states that the two ash layers used here remain in place, that the dated minerals are treated as having formed in the eruptions, and that there has been no obvious later clock resetting; those conditions are accepted premises for this task.",
-      "The two independent age reports read lower ash 12.4±0.1 Ma and upper ash 11.8±0.1 Ma. Ma is a unit of millions of years; these numbers give ages before present. Liang Qiu clips the reports to their corresponding levels and copies both ±0.1 terms along with the ages. The sheets are clipped beside the lower and upper ash layers, but their times stretch beyond anything she could lay out in annual calendars.",
-      "Combining the sequence with the age reports, what she can say is that the intervening mudstone lies approximately between the two age anchors near 12.4 Ma and 11.8 Ma, while each dating result retains its reported ±0.1 Ma uncertainty. The forty-three layers establish order, but they do not say how long each layer took to form, and the entire time interval cannot simply be divided equally among them.",
-      "Liang Qiu deletes an old note saying “about ten thousand years per layer” but keeps all forty-three layer numbers. Deposition can be fast or slow and may include pauses or erosion; a rate measured at a modern site cannot be applied without justification across the entire core. The numerical dating method itself also has to fit the material and time range rather than treating every question about age as if it used the same clock.",
-      "At handoff, she writes in the cross-borehole comparison table: “Fossil layer: approximately bracketed by lower ash at 12.4±0.1 Ma and upper ash at 11.8±0.1 Ma.” The original 37.6 m depth label remains on the sample box: one record locates the layer within this borehole, while the other supports temporal comparison. The team at the second borehole uses the age range to narrow candidate layers, then compares rock characteristics, fossils, and each core’s own depth, without merging two layers merely because their age ranges are compatible."
+      "“Wait.” Her daughter lowered the microphone. “These shells are only thirty-seven years old?” Anna stopped the recording. The museum closed at five. She’d promised to finish the new audio guide that day.",
+      "Under the glass lay a split core, half a long cylinder of stone. The rim of the box read “Depth: 37.6 metres.” Anna pointed it out. That number marked where the part with the shells had come from in the borehole. At the other end of the case, a second borehole had yielded a row of shells at a greater depth. Her daughter was about to ask if those were older. Anna brought over two reports that belonged to the first box alone.",
+      "The layers in the first box were still in their original order. Above and below the shell bed lay two bands of volcanic ash, each where it had originally fallen. The lab had dated minerals in the ash that formed in the eruptions. It put the lower ash fall at about 12.4 million years ago and the upper one at about 11.8 million. Each estimate had an uncertainty of about 100,000 years. Anna read the ages out loud. Her daughter considered them for a moment. “Six hundred thousand years between the two falls?”",
+      "“If you subtract the estimates on the reports, yes,” Anna said. Her daughter tapped the table for the recording. They’d agreed that one second would stand for 100,000 years. They waited six seconds and tapped again. In the case, a row of thin beds lay between the two stripes of ash. Her daughter held a finger over the table and asked if they should give the shells a tap of their own. Anna said they could only place the layer that held the shells between the ash falls. The dates couldn't tell them exactly where to put another tap. For the second box, they’d need clues to its own age.",
+      "The announcement asked visitors to make their way to the doors. Her daughter wound the new recording back to the taps. There was the first one. In the wait for the second, she could hear someone taking a few slow steps past the case."
     ],
-    "overall": "Deep time refers to geological time spans far beyond individual lives and human historical scales. Understanding such durations requires combining relative stratigraphic order with independent numerical dating of suitable materials. Here, ages from ash layers above and below provide an approximate temporal constraint on the intervening mudstone rather than turning layer count into a clock.",
+    "overall": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder.",
     "conceptName": "Deep time",
     "explanationParagraphs": [
-      "Deep time means geological durations far beyond individual lives and written human history. Stratigraphic order establishes sequence, while independent numerical dating of suitable materials gives time anchors. Here, lower ash at 12.4±0.1 Ma and upper ash at 11.8±0.1 Ma constrain the intervening layer.",
-      "The statistical meaning of ±0.1 is not otherwise given, so the reported uncertainty is preserved rather than converted into absolute hard boundaries. Dating also depends on premises such as in-place ash and a valid mineral clock."
+      "Deep time extends far beyond a human lifetime or the written record. Layers in their original order show what happened first. Suitable numerical dating places some events in time, with uncertainty. In this example, ash deposited about 12.4 and 11.8 million years ago brackets when the shell bed accumulated. The central estimates are 600,000 years apart. The duration of the shell bed itself is still unknown."
     ],
     "module": {
-      "intro": "Let the depth number locate the sample within one borehole, while stratigraphic order plus two independent ages support cross-borehole temporal comparison.",
-      "diagramTitle": "How Forty-Three Layers and Two Ash Ages Combine into an Age Constraint",
+      "intro": "The depth locates a sample in one borehole. Putting it in deep time takes other clues.",
+      "diagramTitle": "Why the Recording Has Just Two Taps",
       "diagramSteps": [
-        "Confirm that the fossil layer lies between two in-place ash layers and that the strata are not overturned",
-        "Accept the mineral-clock premises already checked for the task",
-        "Read the 12.4±0.1 and 11.8±0.1 Ma reports",
-        "Use stratigraphic order to place the mudstone between the two age anchors",
-        "Retain both the depth label and the age record with its uncertainty"
+        "Use depth to locate the sample",
+        "Check the original order of layers",
+        "Give the two ash falls ages",
+        "Scale the interval into sound",
+        "Leave the shells between the taps"
       ],
       "diagramStepNotes": [
-        "Relative stratigraphy does not by itself give duration.",
-        "The premises include no reworking of the ash, minerals representing the eruptions, and no obvious later reset.",
-        "Ma is a unit of millions of years; here the label reports approximately how many millions of years before present.",
-        "±0.1 is not converted into an unstated absolute confidence boundary.",
-        "Depth locates the sample within the borehole; age supports comparison across boreholes."
+        "The 37.6-metre mark locates this sample. Greater depth in another borehole does not establish an older age.",
+        "The first box has lower ash, a shell bed and upper ash, with both ash beds in place.",
+        "Minerals suitable for dating give two age estimates, each with about 100,000 years of uncertainty.",
+        "The central estimates differ by 600,000 years. At 100,000 years a second, the taps are six seconds apart.",
+        "The shell bed accumulated between the falls. The lab results do not give its exact age or duration."
       ],
       "mapping": [
-        "37.6 m sample label → spatial position within this borehole.",
-        "Forty-three layers → evidence for relative sequence.",
-        "Two ash-age reports → independent numerical time anchors.",
-        "Cross-borehole comparison table → the work product changed by combining both kinds of evidence."
+        "The number on the box rim → Where a sample was in one borehole.",
+        "The two taps → Two events whose ages the lab can estimate."
       ],
-      "boundary": "The core and ages are fictional teaching inputs. Numerical dating depends on method conditions linking the material, a closed or otherwise valid clock, and the event being dated; inherited crystals, reworking, or later resetting can change the interpretation. Layer count, thickness, and modern rates cannot by themselves provide long durations. Compatible age ranges do not establish that layers in two boreholes are the same layer; rock characteristics and fossils provide further evidence. The statistical definition of ±0.1 is not supplied here, so it is not converted into absolute age bounds or confidence probabilities.",
-      "reflection": "Why is the 37.6 m depth label enough to find the sample again but not enough to tell a second borehole whether its layer is from the same time?"
+      "boundary": "The scene and dates are fictional. Ash can be moved, and a mineral can predate an eruption or lose its record of the original date. Sediment can also accumulate at uneven rates or stop accumulating altogether.",
+      "reflection": "In a different case a reliably dated ash bed lies above a fossil bed, with no numerical age for the rock below it. What can you say about when the fossil bed accumulated?"
     },
     "references": [
       {
@@ -15021,10 +14947,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "A quarry has just recovered a new core, and another team is waiting to compare one shell-bearing mudstone layer with a distant second borehole in time. Liang Qiu’s label “37.6 m deep” is meaningful only within this one borehole and cannot be transferred directly to the other. Before handoff, she must give the sample an age range with an evidential basis.\n\nThe core contains forty-three thin sand and mud layers around the target, which first help establish relative position: the fossil layer lies between two volcanic-ash layers, and the strata show no sign of overturning. The dating report also states that the two ash layers used here remain in place, that the dated minerals are treated as having formed in the eruptions, and that there has been no obvious later clock resetting; those conditions are accepted premises for this task.\n\nThe two independent age reports read lower ash 12.4±0.1 Ma and upper ash 11.8±0.1 Ma. Ma is a unit of millions of years; these numbers give ages before present. Liang Qiu clips the reports to their corresponding levels and copies both ±0.1 terms along with the ages. The sheets are clipped beside the lower and upper ash layers, but their times stretch beyond anything she could lay out in annual calendars.\n\nCombining the sequence with the age reports, what she can say is that the intervening mudstone lies approximately between the two age anchors near 12.4 Ma and 11.8 Ma, while each dating result retains its reported ±0.1 Ma uncertainty. The forty-three layers establish order, but they do not say how long each layer took to form, and the entire time interval cannot simply be divided equally among them.\n\nLiang Qiu deletes an old note saying “about ten thousand years per layer” but keeps all forty-three layer numbers. Deposition can be fast or slow and may include pauses or erosion; a rate measured at a modern site cannot be applied without justification across the entire core. The numerical dating method itself also has to fit the material and time range rather than treating every question about age as if it used the same clock.\n\nAt handoff, she writes in the cross-borehole comparison table: “Fossil layer: approximately bracketed by lower ash at 12.4±0.1 Ma and upper ash at 11.8±0.1 Ma.” The original 37.6 m depth label remains on the sample box: one record locates the layer within this borehole, while the other supports temporal comparison. The team at the second borehole uses the age range to narrow candidate layers, then compares rock characteristics, fossils, and each core’s own depth, without merging two layers merely because their age ranges are compatible.",
-    "storyBodyZh": "采石场刚取出一根新岩芯，另一组人正在等着把其中一层贝壳化石泥岩与远处第二钻孔做时间对照。梁秋手里的“37.6 m深”只在这一根孔里有意义，不能直接拿去对另一孔。她必须在交班前给这层样品补一个有证据来源的年代范围。\n\n岩芯上下共有四十三层细砂和泥，先帮她确认相对位置：化石层夹在两层火山灰之间，岩层未见倒转。测年报告也注明，本例所用两层灰保持原位，所测矿物被当作该次喷发形成并在之后没有明显时钟重置；这些条件在任务里已经作为可接受前提。\n\n两份独立年龄报告分别写着：下方灰12.4±0.1 Ma，上方灰11.8±0.1 Ma。Ma是百万年的时间单位，这里的数值表示距今的年龄。梁秋把报告夹在对应层位，抄数字时把两处±0.1也一并保留。两张纸分别夹在上下灰层旁，所记的时间却已超出她能用年历摆出的范围。\n\n结合层序，她能说的是：中间泥岩大致位于约12.4 Ma与11.8 Ma这两个年龄锚点之间，而两侧测年各自带着报告中的±0.1 Ma不确定度。四十三层帮助确定先后，却没有告诉她每一层持续多久，也不能把整段时间平均分给每层。\n\n梁秋删掉了“每层约一万年”的旧笔记，继续保留四十三层编号。沉积有快有慢，还可能出现停积或侵蚀；现代某处测得的速率不能无条件套进整段岩芯。至于采用哪种数值定年方法，也必须看材料和时间范围，而不是看见“年龄”就套同一种钟。\n\n交班时，她在跨孔对照表里写下：“化石层：约受12.4±0.1 Ma下灰与11.8±0.1 Ma上灰夹持。”原来的37.6 m深度号仍保留在样品盒上，一个负责本孔定位，一个负责时间对照。第二钻孔的同事收到表格后，先按年代范围筛候选层，再比对岩性、化石和各自深度，没有仅凭区间相容就把两层合并。",
-    "explanation": "Deep time means geological durations far beyond individual lives and written human history. Stratigraphic order establishes sequence, while independent numerical dating of suitable materials gives time anchors. Here, lower ash at 12.4±0.1 Ma and upper ash at 11.8±0.1 Ma constrain the intervening layer.\n\nThe statistical meaning of ±0.1 is not otherwise given, so the reported uncertainty is preserved rather than converted into absolute hard boundaries. Dating also depends on premises such as in-place ash and a valid mineral clock.",
-    "explanationZh": "深时指远超个人生命与人类文字历史的漫长地质时间。层序给先后，适合材料的独立数值定年给时间锚点；本例用12.4±0.1 Ma下灰与11.8±0.1 Ma上灰约束中间层。\n\n±0.1的统计含义未另给，因此只保留报告不确定度，不把两数当绝对硬界。测年还依赖灰层原位、矿物时钟有效等前提。"
+    "storyBody": "“Wait.” Her daughter lowered the microphone. “These shells are only thirty-seven years old?” Anna stopped the recording. The museum closed at five. She’d promised to finish the new audio guide that day.\n\nUnder the glass lay a split core, half a long cylinder of stone. The rim of the box read “Depth: 37.6 metres.” Anna pointed it out. That number marked where the part with the shells had come from in the borehole. At the other end of the case, a second borehole had yielded a row of shells at a greater depth. Her daughter was about to ask if those were older. Anna brought over two reports that belonged to the first box alone.\n\nThe layers in the first box were still in their original order. Above and below the shell bed lay two bands of volcanic ash, each where it had originally fallen. The lab had dated minerals in the ash that formed in the eruptions. It put the lower ash fall at about 12.4 million years ago and the upper one at about 11.8 million. Each estimate had an uncertainty of about 100,000 years. Anna read the ages out loud. Her daughter considered them for a moment. “Six hundred thousand years between the two falls?”\n\n“If you subtract the estimates on the reports, yes,” Anna said. Her daughter tapped the table for the recording. They’d agreed that one second would stand for 100,000 years. They waited six seconds and tapped again. In the case, a row of thin beds lay between the two stripes of ash. Her daughter held a finger over the table and asked if they should give the shells a tap of their own. Anna said they could only place the layer that held the shells between the ash falls. The dates couldn't tell them exactly where to put another tap. For the second box, they’d need clues to its own age.\n\nThe announcement asked visitors to make their way to the doors. Her daughter wound the new recording back to the taps. There was the first one. In the wait for the second, she could hear someone taking a few slow steps past the case.",
+    "storyBodyZh": "“等一下。”女儿把话筒从嘴边放下来，“这些贝壳才三十七岁？”梁秋按停录音。博物馆五点关门，她答应今天把这段新导览录完。\n\n玻璃下摆着一根切开的岩芯，像半截长石柱。盒沿印着“三十七点六米深”。梁秋指给女儿看，数字是钻孔里取出贝壳那段的位置。展柜另一头，第二个钻孔也有一排贝壳，标签上的位置更深。女儿正要问那排是不是更老，梁秋把两份只属于第一盒的报告拿了过来。\n\n第一盒的岩层一直保持着上下顺序。贝壳那层的下方和上方，各有一道当初落在那里的火山灰。实验室用灰里随喷发形成的矿物测年。下方的灰约在一千二百四十万年前落下，上方约在一千一百八十万年前。每个数都有约十万年的不确定度。梁秋把两个年龄念了一遍。女儿拿起那张纸看了一会儿，问：“两道灰，隔了六十万年？”\n\n“用报告上那两个估计值相减，是六十万。”梁秋说。女儿在录音里敲了一下桌面。她们约好一秒代表十万年，等了六秒，又敲一下。玻璃下面，两道灰纹中间还隔着一排薄层。女儿把手指悬在桌上，问要不要替贝壳另敲一下。梁秋说，只知道含贝壳这层沉积在两次落灰之间，现有的数还不够让她把那一声放准。至于第二盒，也得先找它自己的时间线索。\n\n广播请参观的人往门口走。女儿把合在一起的录音倒回两声敲击那里。第一声响了。录音里还能听见她们等第二声时，有人在展柜前慢慢走了几步。",
+    "explanation": "Deep time extends far beyond a human lifetime or the written record. Layers in their original order show what happened first. Suitable numerical dating places some events in time, with uncertainty. In this example, ash deposited about 12.4 and 11.8 million years ago brackets when the shell bed accumulated. The central estimates are 600,000 years apart. The duration of the shell bed itself is still unknown.",
+    "explanationZh": "深时是远超个人一生和文字历史的地质时间。保持原有顺序的地层给出先后，适合的数值定年给出带不确定度的时间参照。故事中的两层原位火山灰分别约为一千二百四十万年和一千一百八十万年前，夹住了中间贝壳层沉积的时间。它们的估计值相差六十万年，贝壳层本身的沉积时长仍然未知。"
   },
   {
     "id": "0532-rock-cycle",
@@ -15034,47 +14960,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Earth sciences",
     "fieldTitleZh": "地球科学",
     "mode": "mechanism-explainer",
-    "titleZh": "一层松砂，离砂岩还差什么",
-    "summaryZh": "林汐的路线题已经给出一层沉积好的松散砂，她却直接把下一格写成砂岩；另一条线又把未熔融的石灰岩“受热”直接连到岩浆。补齐当前材料状态和条件后，两种错误被分开。",
+    "titleZh": "门口又有砂了",
+    "summaryZh": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。",
     "storyParagraphsZh": [
-      "地学入门课的学生林汐正准备提交一张岩石转化路线题。第一条路线已经给定“风化侵蚀→搬运→沉积”，当前格明确是一层已沉积的松散砂。她却把下一支箭头直接连到砂岩；第二条路线则从石灰岩写“受热”，下一格就画成岩浆。她以为下一格的岩类名称齐全，路线就已经交代完了。",
-      "她先处理松砂。既然题目已经把碎屑搬运并沉积成层，这一支指定的后续成岩路线就不再重复上游步骤；真正缺的是后续埋藏，以及压实和胶结。林汐把短箭头拆成“埋藏→压实/胶结→固结的碎屑沉积岩”，并在两格旁分别写上“松散”和“固结”。",
-      "她再读第二条路线的条件：石灰岩在适当热、压力等作用下发生矿物和结构重组，但题目注明没有熔融。林汐把“受热→岩浆”删掉，在箭头旁标“固态重组”，下一格改成大理岩。这里改变的是固态岩石内部组织，不是先变成熔体。",
-      "为了确认熔体路线，她另取题目中的“某岩石达到熔融条件”分支。只有这时材料才进入岩浆状态；她在下一支箭头旁写“冷却固化，形成火成岩”，通常会伴随结晶，快速冷却的熔岩也可能形成火山玻璃。她没有给统一熔融温度，因为实际条件取决于岩石组成、压力和其他地质因素。",
-      "题目最后另给一个条件：“这块大理岩后来被抬升并暴露在地表。”林汐据此把它接到“可开始经历风化和侵蚀”的分支，而不是把抬升本身写成岩类变化。旁边另留一条虚线：若以后在更深部满足熔融条件，才可能转入岩浆路径。",
-      "提交前，林汐先遮住图上的岩类名称，只沿箭头读过程。松砂那一格必须接上埋藏、压实和胶结，不能靠“砂岩”两字补足；石灰岩旁仍写着“未熔融”，下一格便不能放岩浆。她再看大理岩后的分叉：抬升暴露允许它经历风化，要转入岩浆，却还得满足另一支箭头注明的熔融条件。两支短箭头都已改好，图上的分叉没有被重新接成一个必经圆圈。"
+      "陈和从后门缺角的台阶前，扫起第三小堆砂。他把砂倒进一个纸袋，拿给正趴在地上量台阶的外公。“咱们把这些倒回去，压实了，能补上吗？”外公把量尺递给他，要他先记下宽度。",
+      "石材店的柜台上有一块断开的砂岩。店主把它转过来，断面上还能看见一粒粒的砂。陈和撕开自己袋口的一小段，把里面的砂倒在掌心，一斜手就散了。店主又把砂岩往上抬了一寸。颗粒跟着整块石头一起起来。",
+      "“这块以前也有这么松的时候？”陈和问。店主在柜台上比了个高低。砂埋在下面，上面越堆越多，颗粒慢慢挤得更紧。地下水里的矿物还会在粒缝里沉下来，把砂粒粘在一起。陈和用小指按了按掌心的砂，挪开指头，那里只留下一个浅窝。",
+      "外公去前头核对台阶的尺寸。陈和留在柜台边，看中一小块白色的石头。他问，大理岩的颗粒是不是小得看不见。店主翻给他看一张放大的对照图。左边的石灰岩成分是方解石，右边的大理岩还是方解石，晶粒却长成了挨得很紧的一片。这对标本讲的是石灰岩在地下受热等作用后，晶体在固态里重新长过。柜台上那块白石头在变的时候没有先化成一汪液体。",
+      "外公把尺寸单折好，带陈和走回家。过几天新台阶装上了。陈和照样把旧院子扫了一遍，仍扫出一点砂。他把小铲倾到花盆旁，听它轻轻响了一下，低头看见新台阶的面上也全是细粒，脚踩上去，哪一粒都没跟着鞋走。"
     ],
-    "overallZh": "岩石循环描述多种有条件的转化路径，而不是每块岩石必须按固定顺序轮换。本例的碎屑成岩路线走沉积后埋藏、压实和胶结；变质主要在固态发生；熔体冷却固化形成火成岩，常伴结晶，也可能形成火山玻璃。",
+    "overallZh": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。",
     "conceptNameZh": "岩石循环",
     "explanationParagraphsZh": [
-      "本题中的松砂已经完成搬运和沉积，因此这条指定成岩路线后续补埋藏、压实和胶结；自然界中的松砂仍可能再次被侵蚀搬运。",
-      "石灰岩在未熔融条件下可固态重组为大理岩；抬升暴露只改变环境条件，不会立即改变岩类，熔融也需另外满足条件。"
+      "岩石循环有多条转化路径。松散的砂埋藏后可被压实，水中析出的矿物也能把砂粒胶结起来，形成砂岩。石灰岩可在没有熔融时发生重结晶，变成大理岩。岩石如果熔融，熔体随后冷却固结，则是另一条形成火成岩的路径。岩石能走哪条路取决于它经历的环境。"
     ],
     "moduleZh": {
-      "intro": "先确认材料当前状态和题目已发生的过程，再补该分支真正缺少的条件。",
-      "diagramTitle": "已沉积松砂、固态大理岩和岩浆路线怎样不互相混写",
+      "intro": "岩石的成分和颗粒告诉你一些事。识别它怎样形成，还要问颗粒经历了什么。",
+      "diagramTitle": "从一掌心的砂到几种石头",
       "diagramSteps": [
-        "从题目已沉积的松散砂继续判断指定成岩分支",
-        "补上埋藏、压实和胶结形成固结碎屑岩",
-        "按未熔融条件把石灰岩留在固态变质路线",
-        "只有满足熔融条件才进入岩浆，再冷却固化形成火成岩",
-        "把大理岩抬升暴露理解为进入风化条件而非立即变岩"
+        "并排看松砂与砂岩",
+        "看埋藏怎样挤紧砂粒",
+        "找出粘住砂粒的矿物",
+        "比较另一条固态路径",
+        "给熔融留出另一条路"
       ],
       "diagramStepNotes": [
-        "题目已完成搬运和沉积，所以该分支不重复上游；自然界并非禁止再搬运。",
-        "松砂经埋藏、压实和胶结后进入本例的碎屑沉积成岩。",
-        "石灰岩在热、压力等条件下未熔融，可形成大理岩。",
-        "受热不等于熔融；熔体冷却固化形成火成岩，常伴结晶，也可形成火山玻璃。",
-        "抬升暴露允许后续风化侵蚀，但抬升本身不改变岩类。"
+        "松砂斜手就散，砂岩断面也见砂粒，却能整块抬起。",
+        "砂层上继续堆积物质，下面的砂粒渐渐靠得更近。",
+        "地下水留下的矿物可以填到粒缝里，把砂粒连在一起。",
+        "石灰岩等在适当条件下可在固态重结晶，大理岩是一个例子。",
+        "岩石只有达到了熔融条件才进入熔体路径，冷却固结可形成火成岩。"
       ],
       "mapping": [
-        "已沉积松砂格 → 当前材料状态与已完成步骤。",
-        "埋藏/压实/胶结箭头 → 该碎屑成岩分支真正缺少的过程。",
-        "“未熔融”标记 → 区分固态变质与岩浆形成。",
-        "大理岩后的条件分支 → 同一岩石可因后续条件进入不同路径。"
+        "掌心一按只留浅窝 → 临时挤紧还不足以把砂变成所见砂岩。",
+        "对照图里长在一起的方解石 → 变质可以在固态中改变晶体结构。"
       ],
-      "boundary": "本例的压实胶结只代表碎屑沉积成岩，不覆盖所有沉积岩。变质主要在固态进行，熔融、冷却、抬升和暴露各有条件。过程图列出可能路径，不能仅凭一张图、薄片或单个样本证明某块岩石完整经历过哪些步骤。",
-      "reflection": "已沉积的这层砂若又被水流带走，你会把它接向哪条分支？要再次接到本例的砂岩格，还需满足哪些过程和条件？"
+      "boundary": "台阶可以风化掉粒，院里的砂也可能来自其他地方。本故事没有鉴定纸袋里的砂。沉积物也可能在胶结前被侵蚀搬走。",
+      "reflection": "一块旧砂岩露在屋外，渐渐掉了几粒砂。接下来若遇到河水搬运，或一直埋在地下，可能走上哪些不同路径？"
     },
     "referencesZh": [
       {
@@ -15090,47 +15012,43 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "仅使用Week 12的Rocks and Minerals内容，支持三类岩石、多条转化路线与无唯一固定起点，也支持快速冷却的熔岩可形成火山玻璃；不采用该页面其他教学章节。"
       }
     ],
-    "title": "A Layer of Loose Sand—What Is Still Missing Before Sandstone?",
-    "summary": "Lin Xi’s pathway exercise already gives her a deposited layer of loose sand, yet she connects it directly to sandstone. Another line sends unmelted limestone straight from “heating” to magma. Once she fills in the current material states and conditions, the two errors separate.",
+    "title": "Sand by the Door Again",
+    "summary": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together.",
     "storyParagraphs": [
-      "Lin Xi, a student in an introductory Earth-science course, is preparing to submit a rock-transformation pathway exercise. The first pathway already gives “weathering and erosion → transport → deposition,” and the current box is explicitly a deposited layer of loose sand. Yet she connects the next arrow directly to sandstone. A second pathway starts from limestone, labels the process “heating,” and places magma in the very next box. She thinks that naming the rock type in the next box is enough to explain the pathway.",
-      "She fixes the sand pathway first. Because the problem has already moved and deposited the sediment into a layer, this specified downstream lithification path does not repeat those upstream steps. What is missing is later burial, followed by compaction and cementation. Lin Xi replaces the short arrow with “burial → compaction/cementation → consolidated clastic sedimentary rock” and labels the two boxes “loose” and “consolidated.”",
-      "She rereads the conditions for the second pathway: under suitable heat, pressure, and related conditions, the limestone undergoes mineral and structural reorganization, but the problem specifies that it does not melt. Lin Xi deletes “heating → magma,” writes “solid-state reorganization” beside the arrow, and changes the next box to marble. The change is in the organization of solid rock rather than a prior transition into melt.",
-      "To check the melt pathway, she separately takes the branch labeled “a rock reaches melting conditions.” Only at that point does the material become magma. Beside the next arrow she writes “cooling and solidification, forming igneous rock.” This usually involves crystallization, but rapidly cooled lava can also form volcanic glass. She does not assign one universal melting temperature because the actual conditions depend on composition, pressure, and other geologic factors.",
-      "The problem finally adds another condition: “this marble is later uplifted and exposed at the surface.” Lin Xi connects that to a branch labeled “can begin to undergo weathering and erosion,” instead of treating uplift itself as a change of rock type. She leaves a separate dashed branch showing that only if melting conditions are later met at depth could the material enter a magma pathway.",
-      "Before submitting, Lin Xi covers the rock-type names and reads only the processes along the arrows. The loose-sand box needs burial, compaction, and cementation; the word “sandstone” cannot supply those missing steps. The limestone label still says “unmelted,” so magma cannot occupy the next box. She checks the branches after marble: uplift and exposure allow weathering, while entering magma still requires the melting conditions written beside the other arrow. Both short arrows are now repaired, and the branches remain separate rather than being joined into one compulsory circle."
+      "Caleb swept up a third little pile of sand by the chipped back step. He tipped it into a paper bag and took it to Grandpa, who was on the ground measuring the step. “Could we pour this back and press it into the corner?” Grandpa handed him the tape measure and asked him to write down the width first.",
+      "There was a broken slab of sandstone on the stone shop’s counter. The owner turned it so Caleb could see individual grains on the broken face. Caleb tore open a corner of his bag and tipped some sand into his palm. It scattered when he tilted his hand. The owner lifted the slab an inch. All the grains went up with it.",
+      "“Was this ever as loose as mine?” Caleb asked. The owner held one hand above the other. When sand is buried, more material piles up on top and the grains get pressed closer together. Groundwater can also leave minerals in the gaps. Those minerals bind the grains. Caleb pressed the sand in his palm with his little finger. When he took it away, there was only a shallow dent.",
+      "Grandpa went to check the measurements at the front desk. Caleb stayed at the counter, looking at a small white stone. Could marble have grains too small for him to see? The owner turned over a card with two enlarged pictures. The limestone on the left was made of calcite. So was the marble on the right, but its crystals had grown tightly together. The paired samples showed what can happen as heat and other conditions underground cause the calcite crystals to reorganize while the rock stays solid. The white stone on the counter hadn’t been a pool of liquid first.",
+      "Grandpa folded the order slip and walked home with Caleb. A few days later the new step went in. Caleb swept the yard as usual and found a little more sand. He tipped the dustpan beside a flowerpot and heard it patter. The face of the new step was full of tiny grains too. He put his foot down on it. None came away on his shoe."
     ],
-    "overall": "Rock cycle relationships are multiple conditional transformation pathways, not a fixed sequence that every rock must follow. The clastic lithification route in this example continues after deposition through burial, compaction, and cementation. Metamorphism mainly occurs in the solid state. Melt cools and solidifies to form igneous rock, often with crystallization, but volcanic glass can also form.",
+    "overall": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together.",
     "conceptName": "Rock cycle",
     "explanationParagraphs": [
-      "The loose sand in this exercise has already been transported and deposited, so the specified lithification route next adds burial, compaction, and cementation. Loose sand in nature can still be eroded and transported again.",
-      "Under unmelted conditions, limestone can reorganize in the solid state to become marble. Uplift and exposure change environmental conditions rather than instantly changing rock type, and melting requires separate conditions."
+      "The rock cycle has several routes. Loose sand can compact after burial and become sandstone when minerals precipitate from water and cement the grains. Limestone can recrystallise into marble while staying solid. Rock that melts can take a different route, forming igneous rock as its melt cools and solidifies. Which route a rock takes depends on the conditions it encounters."
     ],
     "module": {
-      "intro": "Identify the material’s current state and the processes the problem says have already happened, then add the conditions actually missing from that branch.",
-      "diagramTitle": "How Deposited Loose Sand, Solid Marble, and a Magma Path Stay Distinct",
+      "intro": "Composition and texture can tell you part of a rock’s story. How it formed also depends on what happened to the grains.",
+      "diagramTitle": "From a Handful of Sand to Different Kinds of Rock",
       "diagramSteps": [
-        "Continue from the deposited loose sand specified in the problem",
-        "Add burial, compaction, and cementation to form consolidated clastic rock",
-        "Keep limestone on a solid-state metamorphic route under unmelted conditions",
-        "Enter magma only when melting conditions are met, then cool and solidify to form igneous rock",
-        "Treat marble uplift and exposure as entry into weathering conditions, not immediate rock-type change"
+        "Compare loose sand and sandstone",
+        "See how burial presses grains closer",
+        "Find what binds the grains",
+        "Follow another route in solid rock",
+        "Keep a separate route for melting"
       ],
       "diagramStepNotes": [
-        "Transport and deposition have already occurred in the problem, so this branch does not repeat them; nature does not forbid later re-transport.",
-        "Loose sand enters the clastic lithification route through burial, compaction, and cementation.",
-        "Limestone can form marble under heat, pressure, and related conditions without melting.",
-        "Heating alone is not melting; melt cools and solidifies to form igneous rock, often with crystallization, but volcanic glass can also form.",
-        "Uplift and exposure allow later weathering and erosion, but uplift itself does not change rock type."
+        "Loose sand scatters, but the slab lifts as a single piece with grains still visible on its broken face.",
+        "More material piles up on the sand and presses the grains closer together.",
+        "Minerals left by groundwater can fill spaces and bind adjacent grains.",
+        "Under suitable conditions calcite crystals in limestone can grow and interlock while the rock stays solid, forming marble.",
+        "Only when conditions allow melting does material enter the melt route. It can form igneous rock after cooling and solidifying."
       ],
       "mapping": [
-        "Deposited loose-sand box → the material’s current state and the already completed steps.",
-        "Burial/compaction/cementation arrows → the processes actually missing from this clastic lithification branch.",
-        "“Unmelted” label → separation of solid-state metamorphism from magma formation.",
-        "Conditional branches after marble → different later paths depending on subsequent conditions."
+        "Pressing a dent into sand → Packing grains together does not reproduce the process that formed the slab.",
+        "Interlocking calcite crystals in the picture → Metamorphism can change texture in solid rock."
       ],
-      "boundary": "Compaction and cementation here describe clastic sedimentary lithification and do not cover every sedimentary-rock formation process. Metamorphism mainly occurs in the solid state, while melting, cooling, uplift, and exposure each require their own conditions. A pathway diagram lists possible processes and cannot by itself, from one diagram, thin section, or sample, prove the complete history of a particular rock.",
-      "reflection": "If this deposited layer of sand is carried away by water again, which branch would you connect it to? What processes and conditions would still be needed before reconnecting it to the sandstone box in this example?"
+      "boundary": "Steps can lose grains as they weather, but sand in a yard can come from several places. The story does not trace the grains Caleb swept up. Sediment can also be moved again before it becomes rock.",
+      "reflection": "An outdoor sandstone block sheds a few grains over time. How might those grains take different paths if running water carries them away or if they stay buried?"
     },
     "references": [
       {
@@ -15161,10 +15079,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Lin Xi, a student in an introductory Earth-science course, is preparing to submit a rock-transformation pathway exercise. The first pathway already gives “weathering and erosion → transport → deposition,” and the current box is explicitly a deposited layer of loose sand. Yet she connects the next arrow directly to sandstone. A second pathway starts from limestone, labels the process “heating,” and places magma in the very next box. She thinks that naming the rock type in the next box is enough to explain the pathway.\n\nShe fixes the sand pathway first. Because the problem has already moved and deposited the sediment into a layer, this specified downstream lithification path does not repeat those upstream steps. What is missing is later burial, followed by compaction and cementation. Lin Xi replaces the short arrow with “burial → compaction/cementation → consolidated clastic sedimentary rock” and labels the two boxes “loose” and “consolidated.”\n\nShe rereads the conditions for the second pathway: under suitable heat, pressure, and related conditions, the limestone undergoes mineral and structural reorganization, but the problem specifies that it does not melt. Lin Xi deletes “heating → magma,” writes “solid-state reorganization” beside the arrow, and changes the next box to marble. The change is in the organization of solid rock rather than a prior transition into melt.\n\nTo check the melt pathway, she separately takes the branch labeled “a rock reaches melting conditions.” Only at that point does the material become magma. Beside the next arrow she writes “cooling and solidification, forming igneous rock.” This usually involves crystallization, but rapidly cooled lava can also form volcanic glass. She does not assign one universal melting temperature because the actual conditions depend on composition, pressure, and other geologic factors.\n\nThe problem finally adds another condition: “this marble is later uplifted and exposed at the surface.” Lin Xi connects that to a branch labeled “can begin to undergo weathering and erosion,” instead of treating uplift itself as a change of rock type. She leaves a separate dashed branch showing that only if melting conditions are later met at depth could the material enter a magma pathway.\n\nBefore submitting, Lin Xi covers the rock-type names and reads only the processes along the arrows. The loose-sand box needs burial, compaction, and cementation; the word “sandstone” cannot supply those missing steps. The limestone label still says “unmelted,” so magma cannot occupy the next box. She checks the branches after marble: uplift and exposure allow weathering, while entering magma still requires the melting conditions written beside the other arrow. Both short arrows are now repaired, and the branches remain separate rather than being joined into one compulsory circle.",
-    "storyBodyZh": "地学入门课的学生林汐正准备提交一张岩石转化路线题。第一条路线已经给定“风化侵蚀→搬运→沉积”，当前格明确是一层已沉积的松散砂。她却把下一支箭头直接连到砂岩；第二条路线则从石灰岩写“受热”，下一格就画成岩浆。她以为下一格的岩类名称齐全，路线就已经交代完了。\n\n她先处理松砂。既然题目已经把碎屑搬运并沉积成层，这一支指定的后续成岩路线就不再重复上游步骤；真正缺的是后续埋藏，以及压实和胶结。林汐把短箭头拆成“埋藏→压实/胶结→固结的碎屑沉积岩”，并在两格旁分别写上“松散”和“固结”。\n\n她再读第二条路线的条件：石灰岩在适当热、压力等作用下发生矿物和结构重组，但题目注明没有熔融。林汐把“受热→岩浆”删掉，在箭头旁标“固态重组”，下一格改成大理岩。这里改变的是固态岩石内部组织，不是先变成熔体。\n\n为了确认熔体路线，她另取题目中的“某岩石达到熔融条件”分支。只有这时材料才进入岩浆状态；她在下一支箭头旁写“冷却固化，形成火成岩”，通常会伴随结晶，快速冷却的熔岩也可能形成火山玻璃。她没有给统一熔融温度，因为实际条件取决于岩石组成、压力和其他地质因素。\n\n题目最后另给一个条件：“这块大理岩后来被抬升并暴露在地表。”林汐据此把它接到“可开始经历风化和侵蚀”的分支，而不是把抬升本身写成岩类变化。旁边另留一条虚线：若以后在更深部满足熔融条件，才可能转入岩浆路径。\n\n提交前，林汐先遮住图上的岩类名称，只沿箭头读过程。松砂那一格必须接上埋藏、压实和胶结，不能靠“砂岩”两字补足；石灰岩旁仍写着“未熔融”，下一格便不能放岩浆。她再看大理岩后的分叉：抬升暴露允许它经历风化，要转入岩浆，却还得满足另一支箭头注明的熔融条件。两支短箭头都已改好，图上的分叉没有被重新接成一个必经圆圈。",
-    "explanation": "The loose sand in this exercise has already been transported and deposited, so the specified lithification route next adds burial, compaction, and cementation. Loose sand in nature can still be eroded and transported again.\n\nUnder unmelted conditions, limestone can reorganize in the solid state to become marble. Uplift and exposure change environmental conditions rather than instantly changing rock type, and melting requires separate conditions.",
-    "explanationZh": "本题中的松砂已经完成搬运和沉积，因此这条指定成岩路线后续补埋藏、压实和胶结；自然界中的松砂仍可能再次被侵蚀搬运。\n\n石灰岩在未熔融条件下可固态重组为大理岩；抬升暴露只改变环境条件，不会立即改变岩类，熔融也需另外满足条件。"
+    "storyBody": "Caleb swept up a third little pile of sand by the chipped back step. He tipped it into a paper bag and took it to Grandpa, who was on the ground measuring the step. “Could we pour this back and press it into the corner?” Grandpa handed him the tape measure and asked him to write down the width first.\n\nThere was a broken slab of sandstone on the stone shop’s counter. The owner turned it so Caleb could see individual grains on the broken face. Caleb tore open a corner of his bag and tipped some sand into his palm. It scattered when he tilted his hand. The owner lifted the slab an inch. All the grains went up with it.\n\n“Was this ever as loose as mine?” Caleb asked. The owner held one hand above the other. When sand is buried, more material piles up on top and the grains get pressed closer together. Groundwater can also leave minerals in the gaps. Those minerals bind the grains. Caleb pressed the sand in his palm with his little finger. When he took it away, there was only a shallow dent.\n\nGrandpa went to check the measurements at the front desk. Caleb stayed at the counter, looking at a small white stone. Could marble have grains too small for him to see? The owner turned over a card with two enlarged pictures. The limestone on the left was made of calcite. So was the marble on the right, but its crystals had grown tightly together. The paired samples showed what can happen as heat and other conditions underground cause the calcite crystals to reorganize while the rock stays solid. The white stone on the counter hadn’t been a pool of liquid first.\n\nGrandpa folded the order slip and walked home with Caleb. A few days later the new step went in. Caleb swept the yard as usual and found a little more sand. He tipped the dustpan beside a flowerpot and heard it patter. The face of the new step was full of tiny grains too. He put his foot down on it. None came away on his shoe.",
+    "storyBodyZh": "陈和从后门缺角的台阶前，扫起第三小堆砂。他把砂倒进一个纸袋，拿给正趴在地上量台阶的外公。“咱们把这些倒回去，压实了，能补上吗？”外公把量尺递给他，要他先记下宽度。\n\n石材店的柜台上有一块断开的砂岩。店主把它转过来，断面上还能看见一粒粒的砂。陈和撕开自己袋口的一小段，把里面的砂倒在掌心，一斜手就散了。店主又把砂岩往上抬了一寸。颗粒跟着整块石头一起起来。\n\n“这块以前也有这么松的时候？”陈和问。店主在柜台上比了个高低。砂埋在下面，上面越堆越多，颗粒慢慢挤得更紧。地下水里的矿物还会在粒缝里沉下来，把砂粒粘在一起。陈和用小指按了按掌心的砂，挪开指头，那里只留下一个浅窝。\n\n外公去前头核对台阶的尺寸。陈和留在柜台边，看中一小块白色的石头。他问，大理岩的颗粒是不是小得看不见。店主翻给他看一张放大的对照图。左边的石灰岩成分是方解石，右边的大理岩还是方解石，晶粒却长成了挨得很紧的一片。这对标本讲的是石灰岩在地下受热等作用后，晶体在固态里重新长过。柜台上那块白石头在变的时候没有先化成一汪液体。\n\n外公把尺寸单折好，带陈和走回家。过几天新台阶装上了。陈和照样把旧院子扫了一遍，仍扫出一点砂。他把小铲倾到花盆旁，听它轻轻响了一下，低头看见新台阶的面上也全是细粒，脚踩上去，哪一粒都没跟着鞋走。",
+    "explanation": "The rock cycle has several routes. Loose sand can compact after burial and become sandstone when minerals precipitate from water and cement the grains. Limestone can recrystallise into marble while staying solid. Rock that melts can take a different route, forming igneous rock as its melt cools and solidifies. Which route a rock takes depends on the conditions it encounters.",
+    "explanationZh": "岩石循环有多条转化路径。松散的砂埋藏后可被压实，水中析出的矿物也能把砂粒胶结起来，形成砂岩。石灰岩可在没有熔融时发生重结晶，变成大理岩。岩石如果熔融，熔体随后冷却固结，则是另一条形成火成岩的路径。岩石能走哪条路取决于它经历的环境。"
   },
   {
     "id": "0533-conservation-of-energy",
