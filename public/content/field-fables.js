@@ -26002,35 +26002,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0921",
     "fieldTitle": "Care of the elderly and of disabled adults",
     "fieldTitleZh": "老年人与残障成人照护",
-    "title": "The Baker Who Was Not Allowed Up Before Eight",
-    "titleZh": "早上八点才准起床的面包师",
-    "summary": "A care home places everyone on one schedule, while a lifelong baker waits each dawn outside a locked kitchen.",
-    "summaryZh": "养老院把所有人安排进同一张作息表，做了一辈子面包的老人却每天在锁着的厨房门外等天亮。",
+    "title": "These Two Words Are Mine",
+    "titleZh": "这两个字我来写",
+    "summary": "The day centre’s cards are ready to go. Jean asks Leah to keep hers back. There are two words she wants her sister to see in her own handwriting.",
+    "summaryZh": "同一批卡片等着寄出，宋姨却请林舒把她那张先放一放。她要让妹妹认出里面的两个字是自己写的。",
     "storyParagraphs": [
-      "Uncle Hu had baked bread for fifty years and rose at four each morning. After moving into a care home, every resident was woken at eight, ate at eight-thirty, and bathed on Wednesday. Staff were kind and efficient, but sent him back to bed whenever he approached the kitchen. Hu began knocking on its door before dawn. The record called him agitated and noncompliant.",
-      "The standard routine kept staffing predictable and prevented overnight incidents. Managers used the low incident count to defend it. Hu stopped attending breakfast and once tried to carry a bowl of dough through a staff corridor, slipping without injury. The home proposed sedating the behaviour or moving him to a locked floor before the next inspection.",
-      "New carer Mina asked what mattered during his day rather than starting with the disturbance. Hu forgot some dates but could judge dough by touch and wanted to bake small rolls for his granddaughter each week. The schedule had treated his identity, skill, and remaining ability as a problem. His daughter brought the worn wooden dough scraper he had used in his shop.",
-      "The transfer form was ready beside the inspection checklist. The manager crossed out Hu's destination, accepted extra staffing cost, and rebuilt his plan while inspection preparation fell behind. With Hu and family, staff agreed an earlier routine, safe access to a small kitchen, and participation matched to his abilities. Necessary care, medicines, communication, pain, sleep, and fall concerns were reviewed individually. Inspectors arrived before the kitchen plan was complete. The home received a corrective notice for inconsistent documentation, and the manager lost the score she had tried to protect.",
-      "Hu received understandable choices and could refuse or revise activities. Staff retained professional responsibilities, resources, and the rights of other residents; no request was automatically granted. The kitchen initially opened only on selected mornings. When Hu tired halfway through one batch, Mina completed the hot-tray task while he decided how the rolls should be shaped.",
-      "The early knocking stopped. Hu still needed more help on some days, and the plan changed when his condition changed. The home recorded his goals, strengths, relationships, communication, and risks alongside clinical needs so every shift did not restart from the institutional timetable. It also protected Mina's hours rather than making personalized support unpaid work. Hu's granddaughter later brought an empty tin for the rolls. Staff wrote her visit into the shared plan so the next shift knew why the flour mattered.",
-      "One Wednesday the kitchen light came on at five. Hu pushed the first tray out with staff support and set the old wooden scraper beside it. When the eight-thirty breakfast bell rang, the scraper was dusted white and the dining room already smelled of bread."
+      "Leah had written “Happy New Home” on the bottom half of the card. She was about to read it aloud when Jean put the cap back on her pen. “Don’t put this one in the envelope yet.” The day centre posted cards together on Fridays. Two other people were waiting at the table. The only thing Jean had written herself was the date.",
+      "Leah put the envelope down and asked what Jean wanted her sister to see when she opened the card. Jean turned the card over and traced a couple of shapes with her finger. “Little Goose. That’s what we called her as a girl. If she sees that in my writing, she’ll know it came from me.” Jean had always drawn the last stroke out just a little. She still wanted to write it. A whole line of tiny letters tired her out.",
+      "“What about the envelope? Shall I do that part?” Jean read the new address quietly to Leah. At the low table in the corner, she could rest her arm and go back to the chunky pen she always used. The post basket was due at the front desk. Leah asked her colleague to help the two people who were waiting. She’d stay here for a few minutes and take Jean’s card up herself. Jean looked up. “Ask me next time too. Some days I’ll write a bit. Other days I might want you to do more.”",
+      "Jean wrote two words and put down the pen. Leah brought the envelope and waited for her to look the card over. Jean held it up. The tail of the second word curled a little. “Little Goose will know.”"
     ],
     "storyParagraphsZh": [
-      "胡叔做了五十年面包，习惯凌晨四点起床。搬进照护院后，所有住户八点起床、八点半早餐、周三洗澡。员工友善高效，却每逢他靠近厨房就劝回床上。胡叔开始天亮前敲厨房门，记录写着“清晨躁动，不配合作息”。",
-      "统一安排让排班容易，也减少夜间事件，管理层便用低事故数字替它辩护。胡叔不再去吃早餐，一次还端着面团走员工通道，滑了一下但未受伤。检查来临前，院方提出用药压住行为，或把他转去上锁楼层。",
-      "新照护员米娜没有先处理扰乱，而是问他一天中什么重要。胡叔会忘日期，却能用手判断面团，也想每周为孙女烤小圆面包。日程把他的身份、技能和剩余能力都当成麻烦。女儿带来他旧店用过的木刮板。",
-      "转院表已经摆在迎检清单旁。经理划掉胡叔的目的地，承担额外排班费用，在迎检准备落后的情况下重做计划。员工同胡叔和家人商定较早作息、安全开放小厨房，并按能力支持参与；必要照护、药物、沟通、疼痛、睡眠和跌倒风险仍逐项评估。检查员到来时，早班厨房计划尚未完善。照护院因记录不一致收到整改通知，经理失去原想保住的评分。",
-      "胡叔得到可理解选择，也可拒绝或修改活动。员工仍承担专业责任、资源限制与其他住户权利，不对所有要求自动答应。厨房起初只在选定清晨开放；一次胡叔半途疲倦，米娜接手热烤盘，他则决定面包形状。",
-      "清晨敲门停止了。胡叔有时仍需更多帮助，状态变化时计划也更新。院方把目标、优势、关系、沟通与风险同临床需要并排记录，让每个班次不再从机构时刻表重新开始；米娜的支持时间也列入工时，没有靠无薪付出。孙女后来带来空铁盒装面包。员工把探访写进共同计划，让下一班知道面粉为何重要。",
-      "一个星期三，厨房五点亮灯。胡叔在支持下推出第一盘，把旧木刮板放在旁边。八点半早餐铃响时，刮板已经沾满白粉，餐厅也早有面包香。"
+      "林舒把“新家快乐”写到卡片下半截，刚准备念给宋姨听，宋姨把笔帽扣上了。“这张先别装进信封。”日间照护中心每周五一起寄卡，桌边还有两个人等着。那张卡上，宋姨只自己写了一个日期。",
+      "林舒把信封放下，问她希望妹妹打开后先读到什么。宋姨把卡翻过来，用手指在背面比了两下。“小雁。她小时候就叫这个。看见这两个字，她知道是我写的。”以前她给妹妹写卡，总把雁字最后一笔拖得长些。她还想自己写，就是一整行小字写下去会累。",
+      "“那信封呢，要我帮你写吗？”宋姨把新地址只念给林舒听。她们到活动室角落的矮桌边，宋姨把前臂搁好，换回自己一直用的粗笔。收信的筐原本要转去前台，林舒请同事先把等着的两位弄好，她在这一桌多留几分钟，自己再把宋姨那封送过去。宋姨抬头又说：“下回也先问我。有时写两笔，有时想请你多帮一点。”",
+      "宋姨写了两个字，放下笔。林舒拿来信封，等她把卡片看完。宋姨举起来给她看，第二个字末尾那一笔拐了个弯。“小雁会认出来。”"
     ],
     "conceptName": "Person-centred care",
     "conceptNameZh": "以人为中心的照护",
     "explanationParagraphs": [
-      "Person-centred care aligns support with an individual's values, goals, identity, strengths, communication, relationships, and changing needs and coordinates it across teams. It requires participation, accessible information, decision support, and professional evidence. It is neither a uniform schedule nor unconditional agreement to every request. Safety, resources, and the rights of others are weighed transparently with personal goals."
+      "Person-centred care starts with what matters to the person receiving support and works out the help with them. Jean wants her sister to recognise her handwriting. She also wants help with the address. The table, pen and staffing work around those choices, and Jean can ask for different help next time."
     ],
     "explanationParagraphsZh": [
-      "以人为中心的照护使支持与个体的价值、目标、身份、优势、沟通方式、关系和变化中的需要相一致，并跨团队协调。它要求当事人参与、信息可及、决策支持和专业证据，既不是统一作息，也不是对所有要求无条件同意。安全、资源和他人权利应同个人目标透明权衡。"
+      "以人为中心的照护，从当事人自己重视的目标、选择和生活方式出发，共同商量怎样提供支持。宋姨想让妹妹认出自己的字，也愿意有人帮忙写地址。桌面、笔和排班配合了这两个选择，下一次需要怎么帮仍由她和照护者重新商量。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26040,11 +26034,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先问对方想做成什么，再决定哪些部分需要帮手。",
+      "diagramTitle": "一张卡怎样按宋姨的意思寄出",
+      "diagramSteps": [
+        "听见停下的请求",
+        "问她最想让妹妹看到什么",
+        "一起分好谁做哪一部分",
+        "留出做成这件事的条件",
+        "留给本人检查和改选"
+      ],
+      "diagramStepNotes": [
+        "宋姨请林舒先别装进信封。",
+        "两字外号和熟悉的笔迹最重要。",
+        "宋姨写外号，愿意把地址交给林舒写。",
+        "使用熟悉的笔和能搁手臂的桌子，调整同事收件的安排。",
+        "宋姨看过卡再寄，也请林舒下次继续问她想要怎样帮。"
+      ],
+      "mapping": [
+        "“小雁” → 本人赋予任务的目标。",
+        "亲手写外号，帮助写地址 → 协商出的支持。",
+        "下次先问 → 偏好与需要可以改变。"
+      ],
+      "boundary": "一项支持能否安排，还取决于资源和其他人的需要。照护者应解释实际选择、尊重隐私并征求同意，让安排随本人目标和情形更新。",
+      "reflection": "有位社区中心来访者平时由志愿者帮忙录一段口述回忆。他这次想自己挑照片，只希望有人把他说的长句打出来。可以怎么问、怎么分工、怎么改？"
+    },
+    "module": {
+      "intro": "Ask what the person wants to do before deciding which parts need help.",
+      "diagramTitle": "How Jean sends the card she wants",
+      "diagramSteps": [
+        "Hear the request to pause",
+        "Ask what she most wants her sister to see",
+        "Agree on who does each part",
+        "Make room for that plan",
+        "Let Jean check and choose again later"
+      ],
+      "diagramStepNotes": [
+        "Jean asks Leah to leave the card out of the envelope.",
+        "The nickname in Jean’s own writing is what matters to her.",
+        "Jean writes the nickname and asks Leah to write the address.",
+        "Use a familiar pen and a place to rest her arm. Arrange for colleagues to handle the other cards.",
+        "Jean looks over the card before it goes and asks Leah to check what she wants next time."
+      ],
+      "mapping": [
+        "“Little Goose” → A goal the person defines for herself.",
+        "Jean writing the nickname and Leah writing the address → The support they agree on.",
+        "“Ask me next time” → Preferences and needs can change."
+      ],
+      "boundary": "What can be arranged depends on resources and the needs of other people. Staff should explain the available options, respect privacy, check consent and revisit support when the person’s priorities or circumstances change.",
+      "reflection": "A community centre volunteer usually helps someone record a spoken memory. This time he wants to choose the photographs himself and asks someone to type the longer passages. How could they check what matters, share the work and give him room to change his mind?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Uncle Hu had baked bread for fifty years and rose at four each morning. After moving into a care home, every resident was woken at eight, ate at eight-thirty, and bathed on Wednesday. Staff were kind and efficient, but sent him back to bed whenever he approached the kitchen. Hu began knocking on its door before dawn. The record called him agitated and noncompliant.\n\nThe standard routine kept staffing predictable and prevented overnight incidents. Managers used the low incident count to defend it. Hu stopped attending breakfast and once tried to carry a bowl of dough through a staff corridor, slipping without injury. The home proposed sedating the behaviour or moving him to a locked floor before the next inspection.\n\nNew carer Mina asked what mattered during his day rather than starting with the disturbance. Hu forgot some dates but could judge dough by touch and wanted to bake small rolls for his granddaughter each week. The schedule had treated his identity, skill, and remaining ability as a problem. His daughter brought the worn wooden dough scraper he had used in his shop.\n\nThe transfer form was ready beside the inspection checklist. The manager crossed out Hu's destination, accepted extra staffing cost, and rebuilt his plan while inspection preparation fell behind. With Hu and family, staff agreed an earlier routine, safe access to a small kitchen, and participation matched to his abilities. Necessary care, medicines, communication, pain, sleep, and fall concerns were reviewed individually. Inspectors arrived before the kitchen plan was complete. The home received a corrective notice for inconsistent documentation, and the manager lost the score she had tried to protect.\n\nHu received understandable choices and could refuse or revise activities. Staff retained professional responsibilities, resources, and the rights of other residents; no request was automatically granted. The kitchen initially opened only on selected mornings. When Hu tired halfway through one batch, Mina completed the hot-tray task while he decided how the rolls should be shaped.\n\nThe early knocking stopped. Hu still needed more help on some days, and the plan changed when his condition changed. The home recorded his goals, strengths, relationships, communication, and risks alongside clinical needs so every shift did not restart from the institutional timetable. It also protected Mina's hours rather than making personalized support unpaid work. Hu's granddaughter later brought an empty tin for the rolls. Staff wrote her visit into the shared plan so the next shift knew why the flour mattered.\n\nOne Wednesday the kitchen light came on at five. Hu pushed the first tray out with staff support and set the old wooden scraper beside it. When the eight-thirty breakfast bell rang, the scraper was dusted white and the dining room already smelled of bread.",
-    "storyBodyZh": "胡叔做了五十年面包，习惯凌晨四点起床。搬进照护院后，所有住户八点起床、八点半早餐、周三洗澡。员工友善高效，却每逢他靠近厨房就劝回床上。胡叔开始天亮前敲厨房门，记录写着“清晨躁动，不配合作息”。\n\n统一安排让排班容易，也减少夜间事件，管理层便用低事故数字替它辩护。胡叔不再去吃早餐，一次还端着面团走员工通道，滑了一下但未受伤。检查来临前，院方提出用药压住行为，或把他转去上锁楼层。\n\n新照护员米娜没有先处理扰乱，而是问他一天中什么重要。胡叔会忘日期，却能用手判断面团，也想每周为孙女烤小圆面包。日程把他的身份、技能和剩余能力都当成麻烦。女儿带来他旧店用过的木刮板。\n\n转院表已经摆在迎检清单旁。经理划掉胡叔的目的地，承担额外排班费用，在迎检准备落后的情况下重做计划。员工同胡叔和家人商定较早作息、安全开放小厨房，并按能力支持参与；必要照护、药物、沟通、疼痛、睡眠和跌倒风险仍逐项评估。检查员到来时，早班厨房计划尚未完善。照护院因记录不一致收到整改通知，经理失去原想保住的评分。\n\n胡叔得到可理解选择，也可拒绝或修改活动。员工仍承担专业责任、资源限制与其他住户权利，不对所有要求自动答应。厨房起初只在选定清晨开放；一次胡叔半途疲倦，米娜接手热烤盘，他则决定面包形状。\n\n清晨敲门停止了。胡叔有时仍需更多帮助，状态变化时计划也更新。院方把目标、优势、关系、沟通与风险同临床需要并排记录，让每个班次不再从机构时刻表重新开始；米娜的支持时间也列入工时，没有靠无薪付出。孙女后来带来空铁盒装面包。员工把探访写进共同计划，让下一班知道面粉为何重要。\n\n一个星期三，厨房五点亮灯。胡叔在支持下推出第一盘，把旧木刮板放在旁边。八点半早餐铃响时，刮板已经沾满白粉，餐厅也早有面包香。",
-    "explanation": "Person-centred care aligns support with an individual's values, goals, identity, strengths, communication, relationships, and changing needs and coordinates it across teams. It requires participation, accessible information, decision support, and professional evidence. It is neither a uniform schedule nor unconditional agreement to every request. Safety, resources, and the rights of others are weighed transparently with personal goals.",
-    "explanationZh": "以人为中心的照护使支持与个体的价值、目标、身份、优势、沟通方式、关系和变化中的需要相一致，并跨团队协调。它要求当事人参与、信息可及、决策支持和专业证据，既不是统一作息，也不是对所有要求无条件同意。安全、资源和他人权利应同个人目标透明权衡。"
+    "storyBody": "Leah had written “Happy New Home” on the bottom half of the card. She was about to read it aloud when Jean put the cap back on her pen. “Don’t put this one in the envelope yet.” The day centre posted cards together on Fridays. Two other people were waiting at the table. The only thing Jean had written herself was the date.\n\nLeah put the envelope down and asked what Jean wanted her sister to see when she opened the card. Jean turned the card over and traced a couple of shapes with her finger. “Little Goose. That’s what we called her as a girl. If she sees that in my writing, she’ll know it came from me.” Jean had always drawn the last stroke out just a little. She still wanted to write it. A whole line of tiny letters tired her out.\n\n“What about the envelope? Shall I do that part?” Jean read the new address quietly to Leah. At the low table in the corner, she could rest her arm and go back to the chunky pen she always used. The post basket was due at the front desk. Leah asked her colleague to help the two people who were waiting. She’d stay here for a few minutes and take Jean’s card up herself. Jean looked up. “Ask me next time too. Some days I’ll write a bit. Other days I might want you to do more.”\n\nJean wrote two words and put down the pen. Leah brought the envelope and waited for her to look the card over. Jean held it up. The tail of the second word curled a little. “Little Goose will know.”",
+    "storyBodyZh": "林舒把“新家快乐”写到卡片下半截，刚准备念给宋姨听，宋姨把笔帽扣上了。“这张先别装进信封。”日间照护中心每周五一起寄卡，桌边还有两个人等着。那张卡上，宋姨只自己写了一个日期。\n\n林舒把信封放下，问她希望妹妹打开后先读到什么。宋姨把卡翻过来，用手指在背面比了两下。“小雁。她小时候就叫这个。看见这两个字，她知道是我写的。”以前她给妹妹写卡，总把雁字最后一笔拖得长些。她还想自己写，就是一整行小字写下去会累。\n\n“那信封呢，要我帮你写吗？”宋姨把新地址只念给林舒听。她们到活动室角落的矮桌边，宋姨把前臂搁好，换回自己一直用的粗笔。收信的筐原本要转去前台，林舒请同事先把等着的两位弄好，她在这一桌多留几分钟，自己再把宋姨那封送过去。宋姨抬头又说：“下回也先问我。有时写两笔，有时想请你多帮一点。”\n\n宋姨写了两个字，放下笔。林舒拿来信封，等她把卡片看完。宋姨举起来给她看，第二个字末尾那一笔拐了个弯。“小雁会认出来。”",
+    "explanation": "Person-centred care starts with what matters to the person receiving support and works out the help with them. Jean wants her sister to recognise her handwriting. She also wants help with the address. The table, pen and staffing work around those choices, and Jean can ask for different help next time.",
+    "explanationZh": "以人为中心的照护，从当事人自己重视的目标、选择和生活方式出发，共同商量怎样提供支持。宋姨想让妹妹认出自己的字，也愿意有人帮忙写地址。桌面、笔和排班配合了这两个选择，下一次需要怎么帮仍由她和照护者重新商量。"
   },
   {
     "id": "0921-dignity-of-risk",
@@ -26053,33 +26097,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0921",
     "fieldTitle": "Care of the elderly and of disabled adults",
     "fieldTitleZh": "老年人与残障成人照护",
-    "title": "The Route He Was Never Allowed to Travel Alone",
-    "titleZh": "一条永远不让他独自走的路",
-    "summary": "After one fall, carers forbid an adult man from travelling alone; as a result, he does not visit his sister across town for an entire year.",
-    "summaryZh": "照护人员为了避免一次跌倒，禁止成年男子独自乘车，结果他整整一年没有去看住在城另一头的姐姐。",
+    "title": "Which Side for the Cash Box?",
+    "titleZh": "钱盒摆在哪一边",
+    "summary": "Aaron pulls the cash box towards himself. Ruby remembers a mix-up with the change last time. They work out how he can try the first few sales.",
+    "summaryZh": "方正把钱盒推到自己这边，想亲手卖一本书。罗佳记得上回找零出过错，这次两人商量怎么先试几单。",
     "storyParagraphs": [
-      "Cheng An, an adult with a learning disability, had long taken a two-stop bus to his sister's home alone. After he slipped on a rainy platform, the support organization required staff accompaniment forever. No further travel incident occurred. Yet staff rotas rarely matched his visits, so Cheng spent a year without seeing his sister and eventually stopped asking about weekends. His sister called each Sunday with the kettle already boiling, then poured the water away. The organization recorded no transport harm but did not record twelve missed relationships.",
-      "The organization showed the zero-incident chart to inspectors. A new social worker, Lian, placed Cheng's unused bus card beside it. She did not define success as no risk, nor simply remove every protection. With accessible pictures and decision support, she asked what he wanted, what had happened, which harms could be reduced, and which ordinary uncertainties he was prepared to accept.",
-      "Cheng, his sister, transit staff, and the support team developed proportionate support under applicable duties. They reviewed the route, communication, weather, and effects on others; tried supported journeys at quieter times; and created clear contact arrangements. The plan retained review and emergency support. It did not assume that needing help erased an adult's right to participate, choose, and sometimes make a small mistake. Cheng practised reading the destination display and choosing whom to contact, but the team did not promise that every disruption could be rehearsed. The support card carried information agreed with him and respected his privacy.",
-      "Management feared that one late arrival would damage its safety rating. With the permanent-ban notice still pinned above the desk, the manager signed a staged return and kept an incident form beside the clock. Cheng's first independent trip met a temporary service change. He used his agreed support card to seek help and arrived twenty minutes late. His sister's tea went cold, but he reached the correct stop. The delay triggered three calls between the organization and his sister; managers had already begun filling the form before he arrived.",
-      "The director wanted to reinstate the ban. Lian put the late journey beside the twelve months of missed visits. The team updated information about route changes without treating one manageable deviation as proof that autonomy must end. If evidence of risk changed, support would be reviewed again; respect did not mean abandonment. The inspector accepted a report that included both the slip hazard and the cost of isolation. For the first time, the dashboard showed visits completed beside incidents avoided.",
-      "On the return journey, Cheng placed his ticket beneath a photograph at his bedside. In the picture, he and his sister sat on one sofa beside a teapot. The bus card that had remained unused for a year now carried a fresh crease from his pocket."
+      "Aaron pulled the cash box towards himself. Ruby, the volunteer, slid it back to the corner. The second-hand book stall was opening in fifteen minutes. Aaron had already chosen the six books he wanted at the front. “I’d like someone to buy one from me.” He’d checked them for torn pages at the support centre. He knew which one was missing a picture.",
+      "There’d been a mistake making change at the last stall. It had been quicker to put Ruby on the cash box ever since. She asked Aaron which part worried him. He knew counting took him time, especially when somebody wanted two books and was also asking to see the pictures. They chose a few books with clear price tags and put the coins in separate compartments. They’d try a few sales. Aaron could call Ruby over to count with him or hand her the next sale if he wanted. She took a spot at the end of the table where she could serve people if the queue grew.",
+      "The first customer bought one book and left. The next chose two. When Aaron handed over the change, the man said he was still one coin short. Aaron checked the price tags and called Ruby. Together they spread out the coins, counted them again and handed over the missing one. Someone behind him waited a little longer and started leafing through a book.",
+      "Ruby waited until the customer left and asked if Aaron wanted her to take the next sale. He glanced at the person waiting. He’d like to try a couple more. “I was one coin short. This time I’ll put the price tags side by side first.” He turned one of the illustrated books towards the waiting customer, with the box still beside his hand."
     ],
     "storyParagraphsZh": [
-      "有学习障碍的成年人程安，过去一直独自乘两站公交去姐姐家。一次雨天在站台滑倒后，照护机构规定他此后永远由员工陪同。途中事故确实归零，排班却总凑不上探访；程安一年没见姐姐，后来连周末都不再询问。姐姐每个星期日都先把水烧开，等不到人再倒掉。机构记录没有途中伤害，却没记录十二个月错过的关系。",
-      "机构向检查员展示零事故图。新社工连敏把程安没用过的公交卡放到旁边。她没有把目标写成“没有风险”，也没有直接取消全部保护，而是用易懂图片和决策支持询问他想要什么、发生过什么、哪些伤害可降低、哪些普通不确定是他愿承担的。",
-      "程安、姐姐、公交人员和照护团队在适用责任下制定相称支持。他们查看路线、沟通、天气和对他人的影响，在较安静时段尝试有支持旅程，并建立清楚联系安排；复核与紧急支持仍在。需要帮助，不会自动抹去成年人参与、选择和犯小错的权利。程安练习看目的地显示和选择联系对象，但团队没有承诺能预演每次中断。支持卡只写与他商定的资料，也保护隐私。",
-      "管理层担心一次迟到就损害安全评分。永久禁令仍钉在桌上方，主管却签下逐步恢复计划，把事故表压在时钟旁。第一次独行遇到临时改线，程安使用约定支持卡求助，晚二十分钟到达；姐姐的茶凉了，他仍找对站。迟到引发机构与姐姐之间三次电话。程安到达前，主管已经开始填写那张表。",
-      "主管想恢复禁令。连敏把这次迟到同十二个月错过的探访并排。团队补充改线信息，没有把一次可管理偏差当作永久收回自主的证明；风险证据若改变，支持仍会复核，尊重不等于放弃照护。检查员接受一份同时写滑倒风险与隔离代价的报告。仪表板第一次把完成探访与避免事故并排。",
-      "返程后，程安把车票压在床头照片下。画面里，他与姐姐坐在同一张沙发，旁边放着茶壶。那张闲置一年的公交卡，如今多了一道口袋折痕。"
+      "方正把钱盒推到自己这边，志愿者罗佳又把它移回桌角。社区旧书摊还有一刻钟开张，方正已经挑出他想摆在前排的六本。“我也想让来的人跟我买一本。”他在生活支持点检查过这些书的破页，知道哪本少了一张插图。",
+      "上次摆摊，有一单找零弄错，后来图省事，大家都把收钱分给罗佳。罗佳问方正最怕哪一步。他知道自己算得慢，尤其有人把书摊开来给他看、同时又说要两本的时候。他们挑定几本价格写得清楚的书，零钞分开放。两人商量先试几单。方正要是想请她一起数，就叫一声，随时也可以把下一单交给她。罗佳站到桌尾，客人多时可以另开一列。",
+      "第一位买一本的走了，后来的顾客一下选了两本。方正把零钱递过去，对方说还差一枚。他看了看价签，叫罗佳来。他们把零钱摊开重新数，补了那一枚。后面有一个人多等了一小会儿，去翻起旁边的书。",
+      "罗佳等顾客走了才问，下一单要不要她接。方正看了一眼排在旁边的人，说他还想试两本。“刚才少找了一枚。这回我想先把两本的价签并在一起。”他把一本有插图的朝外摆，钱盒还在他手边。"
     ],
     "conceptName": "Dignity of risk",
     "conceptNameZh": "风险尊严",
     "explanationParagraphs": [
-      "Dignity of risk recognizes that informed and reasonable risk-taking is part of adult autonomy, identity, participation, and growth. Practice requires accessible information, decision support, individualized assessment, and proportionate measures to reduce avoidable harm while respecting legal limits and others' rights. It is neither blanket prohibition in the name of safety nor abandonment of care responsibility; deviations should prompt evidence-based review."
+      "Dignity of risk means recognising a person’s right to make their own choices, including choices involving ordinary risks, with information and suitable support. Aaron knows he might make a mistake with the change. He agrees with Ruby to try a few sales and ask for help or hand over when he wants. They correct one mistake and check what he wants to do next."
     ],
     "explanationParagraphsZh": [
-      "风险尊严承认，知情且合理的风险承担是成年人自主、身份、参与和成长的一部分。实践中应提供可及信息与决策支持，进行个体化评估，并用相称措施降低可避免伤害，同时尊重合法限制和他人权利。它既不是以安全名义全面禁止，也不是放弃照护责任；偏差发生后仍应按证据复核。"
+      "风险尊严承认人有权在理解可能结果、得到合适支持的条件下作自己的选择，连同其中普通且可以处理的风险。方正知道找零可能错，和罗佳约定先试几单、按需要求助，也能换人。一次出错有后果，实际补上以后，他们仍可以重新选择。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26089,11 +26129,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "别只问能不能避免出错，也问这件事对本人有什么用。",
+      "diagramTitle": "怎样自己试一单，又能在需要时求助",
+      "diagramSteps": [
+        "让本人说想做什么",
+        "把可能的困难谈清楚",
+        "约好可以改变的支持",
+        "看实际失误与后果",
+        "继续让本人参与选择"
+      ],
+      "diagramStepNotes": [
+        "方正想直接卖一本自己挑过的书。",
+        "同时拿两本时更难算，过去有一单找零弄错。",
+        "先试几单，标清价格，随时可叫罗佳来或把下一单交给她。",
+        "找少了一枚，接到提醒后一起复数补齐，等候的人多站片刻。",
+        "方正愿意继续，把要看的价签先并到一起。"
+      ],
+      "mapping": [
+        "钱盒留在方正手边 → 由本人实际执行选择。",
+        "旁边有人可问 → 有支持仍留出本人行动的空间。",
+        "补好零钱后重新约定 → 从可纠正后果复核安排。"
+      ],
+      "boundary": "故事只写一种后果有限且能当场纠正的日常活动。遇到更严重或难恢复的风险，要用适合此人和情境的支持，也顾及他人。不能把一次顺利或出错当成某人总能或总不能做决定的证据。",
+      "reflection": "一位美术活动参加者想在附近小店自己买材料，但同伴怕耽误排队，总提前替他办完。怎样问他想试什么、约定何时帮忙、处理可能出现的差错？"
+    },
+    "module": {
+      "intro": "Ask what the activity means to the person as well as what could go wrong.",
+      "diagramTitle": "Trying a sale with help within reach",
+      "diagramSteps": [
+        "Hear what the person wants to do",
+        "Discuss what could go wrong",
+        "Agree on support that can change",
+        "See what happens in practice",
+        "Keep the person involved in the next choice"
+      ],
+      "diagramStepNotes": [
+        "Aaron wants to sell a book he picked out himself.",
+        "It’s harder to make change when someone buys two books. There was a mistake last time.",
+        "Try a few sales, use clear price tags and have Ruby close enough to help or take over if asked.",
+        "A customer is one coin short. Ruby and Aaron check the change and fix it. Someone else waits a little longer.",
+        "Aaron wants to continue, with the two price tags side by side this time."
+      ],
+      "mapping": [
+        "Cash box beside Aaron → His choice can be put into practice.",
+        "Ruby close enough to ask → Support that leaves room for him to act.",
+        "Corrected change and a new plan → Review after a consequence that could be put right."
+      ],
+      "boundary": "The example is an ordinary activity with limited consequences that can be put right. Greater or harder-to-reverse risks call for support suited to the person and situation, with other people’s interests considered too. One success or mistake cannot establish what someone can decide in every situation.",
+      "reflection": "A person in an art group wants to buy their own supplies, but a friend finishes the purchase for them because the queue can get long. How could they decide what the person wants to try, when help is welcome and what to do if a mistake happens?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Cheng An, an adult with a learning disability, had long taken a two-stop bus to his sister's home alone. After he slipped on a rainy platform, the support organization required staff accompaniment forever. No further travel incident occurred. Yet staff rotas rarely matched his visits, so Cheng spent a year without seeing his sister and eventually stopped asking about weekends. His sister called each Sunday with the kettle already boiling, then poured the water away. The organization recorded no transport harm but did not record twelve missed relationships.\n\nThe organization showed the zero-incident chart to inspectors. A new social worker, Lian, placed Cheng's unused bus card beside it. She did not define success as no risk, nor simply remove every protection. With accessible pictures and decision support, she asked what he wanted, what had happened, which harms could be reduced, and which ordinary uncertainties he was prepared to accept.\n\nCheng, his sister, transit staff, and the support team developed proportionate support under applicable duties. They reviewed the route, communication, weather, and effects on others; tried supported journeys at quieter times; and created clear contact arrangements. The plan retained review and emergency support. It did not assume that needing help erased an adult's right to participate, choose, and sometimes make a small mistake. Cheng practised reading the destination display and choosing whom to contact, but the team did not promise that every disruption could be rehearsed. The support card carried information agreed with him and respected his privacy.\n\nManagement feared that one late arrival would damage its safety rating. With the permanent-ban notice still pinned above the desk, the manager signed a staged return and kept an incident form beside the clock. Cheng's first independent trip met a temporary service change. He used his agreed support card to seek help and arrived twenty minutes late. His sister's tea went cold, but he reached the correct stop. The delay triggered three calls between the organization and his sister; managers had already begun filling the form before he arrived.\n\nThe director wanted to reinstate the ban. Lian put the late journey beside the twelve months of missed visits. The team updated information about route changes without treating one manageable deviation as proof that autonomy must end. If evidence of risk changed, support would be reviewed again; respect did not mean abandonment. The inspector accepted a report that included both the slip hazard and the cost of isolation. For the first time, the dashboard showed visits completed beside incidents avoided.\n\nOn the return journey, Cheng placed his ticket beneath a photograph at his bedside. In the picture, he and his sister sat on one sofa beside a teapot. The bus card that had remained unused for a year now carried a fresh crease from his pocket.",
-    "storyBodyZh": "有学习障碍的成年人程安，过去一直独自乘两站公交去姐姐家。一次雨天在站台滑倒后，照护机构规定他此后永远由员工陪同。途中事故确实归零，排班却总凑不上探访；程安一年没见姐姐，后来连周末都不再询问。姐姐每个星期日都先把水烧开，等不到人再倒掉。机构记录没有途中伤害，却没记录十二个月错过的关系。\n\n机构向检查员展示零事故图。新社工连敏把程安没用过的公交卡放到旁边。她没有把目标写成“没有风险”，也没有直接取消全部保护，而是用易懂图片和决策支持询问他想要什么、发生过什么、哪些伤害可降低、哪些普通不确定是他愿承担的。\n\n程安、姐姐、公交人员和照护团队在适用责任下制定相称支持。他们查看路线、沟通、天气和对他人的影响，在较安静时段尝试有支持旅程，并建立清楚联系安排；复核与紧急支持仍在。需要帮助，不会自动抹去成年人参与、选择和犯小错的权利。程安练习看目的地显示和选择联系对象，但团队没有承诺能预演每次中断。支持卡只写与他商定的资料，也保护隐私。\n\n管理层担心一次迟到就损害安全评分。永久禁令仍钉在桌上方，主管却签下逐步恢复计划，把事故表压在时钟旁。第一次独行遇到临时改线，程安使用约定支持卡求助，晚二十分钟到达；姐姐的茶凉了，他仍找对站。迟到引发机构与姐姐之间三次电话。程安到达前，主管已经开始填写那张表。\n\n主管想恢复禁令。连敏把这次迟到同十二个月错过的探访并排。团队补充改线信息，没有把一次可管理偏差当作永久收回自主的证明；风险证据若改变，支持仍会复核，尊重不等于放弃照护。检查员接受一份同时写滑倒风险与隔离代价的报告。仪表板第一次把完成探访与避免事故并排。\n\n返程后，程安把车票压在床头照片下。画面里，他与姐姐坐在同一张沙发，旁边放着茶壶。那张闲置一年的公交卡，如今多了一道口袋折痕。",
-    "explanation": "Dignity of risk recognizes that informed and reasonable risk-taking is part of adult autonomy, identity, participation, and growth. Practice requires accessible information, decision support, individualized assessment, and proportionate measures to reduce avoidable harm while respecting legal limits and others' rights. It is neither blanket prohibition in the name of safety nor abandonment of care responsibility; deviations should prompt evidence-based review.",
-    "explanationZh": "风险尊严承认，知情且合理的风险承担是成年人自主、身份、参与和成长的一部分。实践中应提供可及信息与决策支持，进行个体化评估，并用相称措施降低可避免伤害，同时尊重合法限制和他人权利。它既不是以安全名义全面禁止，也不是放弃照护责任；偏差发生后仍应按证据复核。"
+    "storyBody": "Aaron pulled the cash box towards himself. Ruby, the volunteer, slid it back to the corner. The second-hand book stall was opening in fifteen minutes. Aaron had already chosen the six books he wanted at the front. “I’d like someone to buy one from me.” He’d checked them for torn pages at the support centre. He knew which one was missing a picture.\n\nThere’d been a mistake making change at the last stall. It had been quicker to put Ruby on the cash box ever since. She asked Aaron which part worried him. He knew counting took him time, especially when somebody wanted two books and was also asking to see the pictures. They chose a few books with clear price tags and put the coins in separate compartments. They’d try a few sales. Aaron could call Ruby over to count with him or hand her the next sale if he wanted. She took a spot at the end of the table where she could serve people if the queue grew.\n\nThe first customer bought one book and left. The next chose two. When Aaron handed over the change, the man said he was still one coin short. Aaron checked the price tags and called Ruby. Together they spread out the coins, counted them again and handed over the missing one. Someone behind him waited a little longer and started leafing through a book.\n\nRuby waited until the customer left and asked if Aaron wanted her to take the next sale. He glanced at the person waiting. He’d like to try a couple more. “I was one coin short. This time I’ll put the price tags side by side first.” He turned one of the illustrated books towards the waiting customer, with the box still beside his hand.",
+    "storyBodyZh": "方正把钱盒推到自己这边，志愿者罗佳又把它移回桌角。社区旧书摊还有一刻钟开张，方正已经挑出他想摆在前排的六本。“我也想让来的人跟我买一本。”他在生活支持点检查过这些书的破页，知道哪本少了一张插图。\n\n上次摆摊，有一单找零弄错，后来图省事，大家都把收钱分给罗佳。罗佳问方正最怕哪一步。他知道自己算得慢，尤其有人把书摊开来给他看、同时又说要两本的时候。他们挑定几本价格写得清楚的书，零钞分开放。两人商量先试几单。方正要是想请她一起数，就叫一声，随时也可以把下一单交给她。罗佳站到桌尾，客人多时可以另开一列。\n\n第一位买一本的走了，后来的顾客一下选了两本。方正把零钱递过去，对方说还差一枚。他看了看价签，叫罗佳来。他们把零钱摊开重新数，补了那一枚。后面有一个人多等了一小会儿，去翻起旁边的书。\n\n罗佳等顾客走了才问，下一单要不要她接。方正看了一眼排在旁边的人，说他还想试两本。“刚才少找了一枚。这回我想先把两本的价签并在一起。”他把一本有插图的朝外摆，钱盒还在他手边。",
+    "explanation": "Dignity of risk means recognising a person’s right to make their own choices, including choices involving ordinary risks, with information and suitable support. Aaron knows he might make a mistake with the change. He agrees with Ruby to try a few sales and ask for help or hand over when he wants. They correct one mistake and check what he wants to do next.",
+    "explanationZh": "风险尊严承认人有权在理解可能结果、得到合适支持的条件下作自己的选择，连同其中普通且可以处理的风险。方正知道找零可能错，和罗佳约定先试几单、按需要求助，也能换人。一次出错有后果，实际补上以后，他们仍可以重新选择。"
   },
   {
     "id": "0921-universal-design",
@@ -26102,33 +26192,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0921",
     "fieldTitle": "Care of the elderly and of disabled adults",
     "fieldTitleZh": "老年人与残障成人照护",
-    "title": "The Door Reserved for People Who Needed Help",
-    "titleZh": "只有“需要帮助的人”才走的门",
-    "summary": "A library hides its step-free entrance in an alley and labels it special access; on lecture day, a wheelchair user finds the door blocked by boxes.",
-    "summaryZh": "图书馆把无台阶入口藏在后巷并标成特殊通道，演讲当天，轮椅来宾却被堆满纸箱的门挡在外面。",
+    "title": "This One Is Easy to Press Too",
+    "titleZh": "这一支也能按得动",
+    "summary": "Stan needs the spare recorder with the big buttons. So do people who never thought to ask for it. June invites them to try changing the regular one.",
+    "summaryZh": "朱叔得另外借一支套着大按钮的录音笔，抱孩子的人和戴手套的人也碰到麻烦。孙荷请他们试试普通借具能不能做得好用一点。",
     "storyParagraphs": [
-      "The new library rose behind twenty-four ceremonial steps. Architect Wei called them dignified. A step-free entrance was added later in the service alley under a sign reading SPECIAL ACCESS—RING BELL. It also received deliveries. Parents with prams, cane users, staff with book carts, and travellers with luggage all passed bins and waited beside stacked cartons. During rain, delivery water pooled beside the bins and soaked the lower edge of the special-access sign. People waiting there could hear applause from the main hall above.",
-      "At a public lecture, the wheelchair-using speaker reached the alley and found the bell broken. Inside, new-book boxes narrowed the route. The event began forty minutes late, the interpreter booking expired, and the audience left before questions. The director called it an unfortunate failure affecting one guest. The speaker waited in the alley under an umbrella while staff searched for a key. Her opening slide remained on the main screen, displaying the word WELCOME to an empty stage.",
-      "A usage count told a wider story. Older people, temporarily injured visitors, families, delivery workers, and staff all depended on the alley at different times. Wei withdrew his architecture-prize entry, crossed the marble inscription off the budget, and began measuring the main route with users. Removing the inscription meant returning a donor's naming gift. The director signed the repayment while the old service bell remained on the wall, unrepaired.",
-      "The main entrance gained a step-free route and doors usable with varied strength. Signs could be seen and touched; service points had different heights; lecture access included captions and hearing support; digital services worked without a mouse; seating and quiet space offered options. Diverse users tested early designs. The work addressed common barriers in the ordinary route rather than defining one average body and sending everyone else behind the bins.",
-      "No single design met every individual requirement. The library retained assistive technology, reasonable adjustments, human help, and applicable accessibility duties. A tactile sign was moved after testing, and one automatic door was slowed when a child found it startling. Inclusive planning reduced predictable barriers; it did not abolish individual support or promise universal perfection. A parent found the revised door easier with a pram, while one cane user requested a stronger visual contrast at the threshold. Both notes altered the work order before stone was fixed.",
-      "At reopening, workers removed the SPECIAL ACCESS sign from the alley. The speaker and a librarian pushing a full book cart entered together through the front. Behind them the automatic door closed, while the old brass bell lay in a crate beneath the uncarved marble slab."
+      "“Did it catch what I just said?” Stan held the recorder in the air. The community story room was collecting short memories from people who had lived along the canal. Stan had finally remembered how the man across the water used to call out. He’d pressed the wrong button. The two were right next to each other, and the lettering on the screen was too small to see unless he looked down.",
+      "June went behind the desk for the spare with the big button covers. On her way back she saw a parent holding a sleeping child and trying the regular recorder with one hand. A volunteer wearing work gloves had to free his thumb to tell which button he’d reached. Stan turned the old recorder over in his hand. “Will I have to ask you for a different one next week too?”",
+      "June asked each of them to try the new model. The record and stop buttons were apart. One was round and one was square, so they felt different too. There was a short beep and a light when recording started. The parent could check the light with the child still in her arms. Stan kept his eyes on his companion, felt the round button, pressed it and waited for the beep. The person with gloves wanted another try. Some sounds, he said, were hard to hear by the door. June put the model on the regular borrowing shelf and added a sign saying that the attendant could still help.",
+      "At the next session Stan took one from the shelf and asked the person beside him if she’d like to say something. He waited for her nod before handing it over. “Wait till you hear it or see the light.” He’d heard his own piece and wanted to know what she remembered about the sound of boats passing."
     ],
     "storyParagraphsZh": [
-      "新图书馆正门有二十四级典礼台阶，建筑师魏宁称它庄严。后来才在后巷补无台阶入口，牌上写“特殊通道，请按铃”，那里也兼作收货口。婴儿车、拐杖使用者、推书车员工和拖箱旅客都要绕过垃圾桶，在纸箱旁等待。雨天，送货积水聚在垃圾桶旁，泡湿“特殊通道”牌下沿。等在那里的人能听见上方大厅掌声。",
-      "一次公开演讲，使用轮椅的主讲人到后巷，门铃却坏了，门内新书箱又缩窄通道。活动迟到四十分钟，手语翻译预约到时离开，观众没等到提问便散场。馆长称这是只影响一位客人的不幸故障。主讲人在后巷撑伞等候，员工四处找钥匙。大厅屏幕仍放着她的开场页：“欢迎”，台上却没人。",
-      "实际清点显示，老人、临时受伤者、家庭、送货员和员工都会在不同时候依赖后巷。魏宁撤回建筑奖参评，把大理石题字从预算划掉，开始同使用者实测主路径。取消题字还要退还捐助者冠名款。馆长签退款时，旧服务铃仍挂在墙上，没有再修。",
-      "主入口增加无台阶路线和适合不同力量开启的门；标识可看也可触，服务台有不同高度，讲座提供字幕与助听，数字服务不依赖鼠标，座椅和安静空间也有选择。不同使用者在早期试验。工程在普通路线减少常见障碍，不先设一个平均身体，再把其他人送去垃圾桶后。",
-      "一种设计无法覆盖每项个别需要。图书馆仍保留辅助技术、合理调整、人工帮助和适用无障碍责任。一块触觉牌经试用后移动，一扇自动门也因孩子受惊而调慢。包容规划减少可预见障碍，却不取消个别支持，也不承诺万能。一名家长推婴儿车觉得新门更易用，一名拐杖使用者则要求门槛增强视觉对比。石材固定前，两项意见都改了工单。",
-      "重开时，工人拆下后巷“特殊通道”牌。那位主讲人与推满书车的馆员从正门并肩进入，自动门在身后合上。旧黄铜门铃躺在木箱，下面压着未刻字的大理石板。"
+      "“我刚才那句进去了吗？”朱叔把录音笔停在半空。社区故事室这周收集从前在运河边住过的人讲的一小段回忆。朱叔好不容易想起对岸店主怎么喊人，刚才却按错了键。两键挨在一起，屏上那点字不低头看不见。",
+      "孙荷去柜台后取装大键套的备用笔。回来时，她看见一位家长抱着刚睡着的孩子，也正在用一只手找那个键；志愿者搬东西戴着手套，得把拇指腾出来才知道碰的是哪一个。朱叔把原来的笔翻来翻去。“我下星期也得请你给我换一支吗？”",
+      "孙荷请他们分别试新借具。录音和停止的键分开，一个圆、一个方，手指在上面也能摸到；录音一开，有一声短提示，前面也亮灯。抱孩子的人只看灯就知道按到了。朱叔眼睛还看着同伴，指腹摸到圆面，按下去，再听一声。戴手套的人说还得再试，有些声音他在门口根本听不清。孙荷把试过的这款放到常用借具那一排，又将“需要时可以请值班员帮忙”写在借用台上。",
+      "下一场，朱叔从常用那排拿了一支，问坐在旁边的人愿不愿说一句。他等她点头才把笔递过去。“听到或者看到录上了再说。”他已经听过自己的那句，想听对方记不记得船开过时什么声音。"
     ],
     "conceptName": "Universal design",
     "conceptNameZh": "通用设计",
     "explanationParagraphs": [
-      "Universal design makes products, environments, services, and programmes usable by the widest possible range of people from the outset, anticipating diversity in ability, age, language, and situation and reducing foreseeable barriers. It is not one universal solution and does not remove accessibility standards, assistive technology, reasonable accommodation, user participation, or individual support. Its value lies in placing inclusion on the main route rather than adding a side door afterward."
+      "Universal design makes the ordinary product, environment or service usable by as many people as possible. On the recorder, the buttons are distinguishable by sight and touch, and the light and beep confirm the same action. Different users can use the cue that suits them. Testing and individual help still matter."
     ],
     "explanationParagraphsZh": [
-      "通用设计从一开始就让产品、环境、服务和方案在最大可能程度上可由最广泛人群使用，预先考虑能力、年龄、语言和情境的多样性，减少可预见障碍。它不是一个万能方案，也不取消无障碍规范、辅助技术、合理便利、使用者参与或个别支持；其价值在于把包容放进主路径，而非事后补一扇侧门。"
+      "通用设计力求让平时就用的物件、环境或服务适用于尽可能多的人。录音笔的两个有别的键可以看和摸，录上时有声音也有灯。不同的人可以用适合自己的线索完成同一个动作。反馈依然需要按真实使用改善，也仍可提供个别帮助。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26138,11 +26224,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先看哪些不同的人在普通用具上遇到同样的障碍。",
+      "diagramTitle": "让常用录音笔容易看、摸和确认",
+      "diagramSteps": [
+        "看大家用普通设备容易在哪一步卡住",
+        "找出阻碍影响的不同人",
+        "在共同设备里提供多种线索",
+        "让不同使用者提前试",
+        "把好用的器材放到常用架上"
+      ],
+      "diagramStepNotes": [
+        "按钮挨着，图标小，录没录上需要再看。",
+        "朱叔、抱孩子的人和戴手套的人都有实际麻烦。",
+        "圆键和方键分开，有亮灯，也有一声提示。",
+        "实际一只手的操作与不用看键的操作都试过，门口听声的困难也记下来。",
+        "借笔时不必另作申请，有需要仍可叫人帮忙。"
+      ],
+      "mapping": [
+        "圆键方键与间距 → 看得清、摸得出并容易分开的操作。",
+        "灯和声音 → 用不同感官方式通知同一件事。",
+        "常用借具架 → 让改进进入普通服务。"
+      ],
+      "boundary": "同一设计难以覆盖所有人的听觉、视觉、动作或沟通需要；应继续收集使用意见、提供其他适用方式和个别帮助。试用只代表观察过的环境和人。",
+      "reflection": "社区活动室的储物柜只靠“叮”一声提示已锁。在嘈杂处、手上拿着东西时和看不清标记时，哪些新反馈或操作办法可能有用？怎样提早让实际使用者试？"
+    },
+    "module": {
+      "intro": "See how the same ordinary tool can get in the way for people in different situations.",
+      "diagramTitle": "A recorder people can use by sight, touch or sound",
+      "diagramSteps": [
+        "Watch where people get stuck",
+        "See who else meets the barrier",
+        "Build different cues into the shared device",
+        "Try it with different users",
+        "Put the design into the regular service"
+      ],
+      "diagramStepNotes": [
+        "The buttons are close together, the symbols small and recording hard to confirm.",
+        "Stan, a parent with a sleeping child and a volunteer in gloves each have trouble.",
+        "Separate the round and square buttons. Use a light and a beep to show that recording has started.",
+        "Check one-handed use, using it without looking down and hearing it in the noisy doorway.",
+        "People can borrow it from the usual shelf, and the attendant is available when more help is needed."
+      ],
+      "mapping": [
+        "Round button, square button and space between → Controls that can be seen, felt and told apart.",
+        "Light and sound → Two ways to convey the same feedback.",
+        "Regular borrowing shelf → A shared improvement in the everyday service."
+      ],
+      "boundary": "One design can leave some hearing, vision, movement or communication needs unmet. Keep gathering feedback and offering alternative formats and individual help. The trial shows what happened with those users in that setting.",
+      "reflection": "A locker at a community hall uses only a chime to signal that it has locked. What other cues or ways of operating it might help in a noisy hall, with full hands or when the markings are hard to see? Whom would you ask to try it?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The new library rose behind twenty-four ceremonial steps. Architect Wei called them dignified. A step-free entrance was added later in the service alley under a sign reading SPECIAL ACCESS—RING BELL. It also received deliveries. Parents with prams, cane users, staff with book carts, and travellers with luggage all passed bins and waited beside stacked cartons. During rain, delivery water pooled beside the bins and soaked the lower edge of the special-access sign. People waiting there could hear applause from the main hall above.\n\nAt a public lecture, the wheelchair-using speaker reached the alley and found the bell broken. Inside, new-book boxes narrowed the route. The event began forty minutes late, the interpreter booking expired, and the audience left before questions. The director called it an unfortunate failure affecting one guest. The speaker waited in the alley under an umbrella while staff searched for a key. Her opening slide remained on the main screen, displaying the word WELCOME to an empty stage.\n\nA usage count told a wider story. Older people, temporarily injured visitors, families, delivery workers, and staff all depended on the alley at different times. Wei withdrew his architecture-prize entry, crossed the marble inscription off the budget, and began measuring the main route with users. Removing the inscription meant returning a donor's naming gift. The director signed the repayment while the old service bell remained on the wall, unrepaired.\n\nThe main entrance gained a step-free route and doors usable with varied strength. Signs could be seen and touched; service points had different heights; lecture access included captions and hearing support; digital services worked without a mouse; seating and quiet space offered options. Diverse users tested early designs. The work addressed common barriers in the ordinary route rather than defining one average body and sending everyone else behind the bins.\n\nNo single design met every individual requirement. The library retained assistive technology, reasonable adjustments, human help, and applicable accessibility duties. A tactile sign was moved after testing, and one automatic door was slowed when a child found it startling. Inclusive planning reduced predictable barriers; it did not abolish individual support or promise universal perfection. A parent found the revised door easier with a pram, while one cane user requested a stronger visual contrast at the threshold. Both notes altered the work order before stone was fixed.\n\nAt reopening, workers removed the SPECIAL ACCESS sign from the alley. The speaker and a librarian pushing a full book cart entered together through the front. Behind them the automatic door closed, while the old brass bell lay in a crate beneath the uncarved marble slab.",
-    "storyBodyZh": "新图书馆正门有二十四级典礼台阶，建筑师魏宁称它庄严。后来才在后巷补无台阶入口，牌上写“特殊通道，请按铃”，那里也兼作收货口。婴儿车、拐杖使用者、推书车员工和拖箱旅客都要绕过垃圾桶，在纸箱旁等待。雨天，送货积水聚在垃圾桶旁，泡湿“特殊通道”牌下沿。等在那里的人能听见上方大厅掌声。\n\n一次公开演讲，使用轮椅的主讲人到后巷，门铃却坏了，门内新书箱又缩窄通道。活动迟到四十分钟，手语翻译预约到时离开，观众没等到提问便散场。馆长称这是只影响一位客人的不幸故障。主讲人在后巷撑伞等候，员工四处找钥匙。大厅屏幕仍放着她的开场页：“欢迎”，台上却没人。\n\n实际清点显示，老人、临时受伤者、家庭、送货员和员工都会在不同时候依赖后巷。魏宁撤回建筑奖参评，把大理石题字从预算划掉，开始同使用者实测主路径。取消题字还要退还捐助者冠名款。馆长签退款时，旧服务铃仍挂在墙上，没有再修。\n\n主入口增加无台阶路线和适合不同力量开启的门；标识可看也可触，服务台有不同高度，讲座提供字幕与助听，数字服务不依赖鼠标，座椅和安静空间也有选择。不同使用者在早期试验。工程在普通路线减少常见障碍，不先设一个平均身体，再把其他人送去垃圾桶后。\n\n一种设计无法覆盖每项个别需要。图书馆仍保留辅助技术、合理调整、人工帮助和适用无障碍责任。一块触觉牌经试用后移动，一扇自动门也因孩子受惊而调慢。包容规划减少可预见障碍，却不取消个别支持，也不承诺万能。一名家长推婴儿车觉得新门更易用，一名拐杖使用者则要求门槛增强视觉对比。石材固定前，两项意见都改了工单。\n\n重开时，工人拆下后巷“特殊通道”牌。那位主讲人与推满书车的馆员从正门并肩进入，自动门在身后合上。旧黄铜门铃躺在木箱，下面压着未刻字的大理石板。",
-    "explanation": "Universal design makes products, environments, services, and programmes usable by the widest possible range of people from the outset, anticipating diversity in ability, age, language, and situation and reducing foreseeable barriers. It is not one universal solution and does not remove accessibility standards, assistive technology, reasonable accommodation, user participation, or individual support. Its value lies in placing inclusion on the main route rather than adding a side door afterward.",
-    "explanationZh": "通用设计从一开始就让产品、环境、服务和方案在最大可能程度上可由最广泛人群使用，预先考虑能力、年龄、语言和情境的多样性，减少可预见障碍。它不是一个万能方案，也不取消无障碍规范、辅助技术、合理便利、使用者参与或个别支持；其价值在于把包容放进主路径，而非事后补一扇侧门。"
+    "storyBody": "“Did it catch what I just said?” Stan held the recorder in the air. The community story room was collecting short memories from people who had lived along the canal. Stan had finally remembered how the man across the water used to call out. He’d pressed the wrong button. The two were right next to each other, and the lettering on the screen was too small to see unless he looked down.\n\nJune went behind the desk for the spare with the big button covers. On her way back she saw a parent holding a sleeping child and trying the regular recorder with one hand. A volunteer wearing work gloves had to free his thumb to tell which button he’d reached. Stan turned the old recorder over in his hand. “Will I have to ask you for a different one next week too?”\n\nJune asked each of them to try the new model. The record and stop buttons were apart. One was round and one was square, so they felt different too. There was a short beep and a light when recording started. The parent could check the light with the child still in her arms. Stan kept his eyes on his companion, felt the round button, pressed it and waited for the beep. The person with gloves wanted another try. Some sounds, he said, were hard to hear by the door. June put the model on the regular borrowing shelf and added a sign saying that the attendant could still help.\n\nAt the next session Stan took one from the shelf and asked the person beside him if she’d like to say something. He waited for her nod before handing it over. “Wait till you hear it or see the light.” He’d heard his own piece and wanted to know what she remembered about the sound of boats passing.",
+    "storyBodyZh": "“我刚才那句进去了吗？”朱叔把录音笔停在半空。社区故事室这周收集从前在运河边住过的人讲的一小段回忆。朱叔好不容易想起对岸店主怎么喊人，刚才却按错了键。两键挨在一起，屏上那点字不低头看不见。\n\n孙荷去柜台后取装大键套的备用笔。回来时，她看见一位家长抱着刚睡着的孩子，也正在用一只手找那个键；志愿者搬东西戴着手套，得把拇指腾出来才知道碰的是哪一个。朱叔把原来的笔翻来翻去。“我下星期也得请你给我换一支吗？”\n\n孙荷请他们分别试新借具。录音和停止的键分开，一个圆、一个方，手指在上面也能摸到；录音一开，有一声短提示，前面也亮灯。抱孩子的人只看灯就知道按到了。朱叔眼睛还看着同伴，指腹摸到圆面，按下去，再听一声。戴手套的人说还得再试，有些声音他在门口根本听不清。孙荷把试过的这款放到常用借具那一排，又将“需要时可以请值班员帮忙”写在借用台上。\n\n下一场，朱叔从常用那排拿了一支，问坐在旁边的人愿不愿说一句。他等她点头才把笔递过去。“听到或者看到录上了再说。”他已经听过自己的那句，想听对方记不记得船开过时什么声音。",
+    "explanation": "Universal design makes the ordinary product, environment or service usable by as many people as possible. On the recorder, the buttons are distinguishable by sight and touch, and the light and beep confirm the same action. Different users can use the cue that suits them. Testing and individual help still matter.",
+    "explanationZh": "通用设计力求让平时就用的物件、环境或服务适用于尽可能多的人。录音笔的两个有别的键可以看和摸，录上时有声音也有灯。不同的人可以用适合自己的线索完成同一个动作。反馈依然需要按真实使用改善，也仍可提供个别帮助。"
   },
   {
     "id": "0922-attachment",
@@ -26151,33 +26287,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0922",
     "fieldTitle": "Child care and youth services",
     "fieldTitleZh": "儿童照护与青少年服务",
-    "title": "A Different Person for Every Cry",
-    "titleZh": "每次哭声都换一个人",
-    "summary": "Frequent shifts at a temporary care home bring a different adult to every cry; when a toddler stops crying and seeking comfort, staff mistake the silence for adjustment.",
-    "summaryZh": "临时照护所每天换班频繁，幼儿后来不再哭也不再求抱，工作人员却把这种安静当成了适应得好。",
+    "title": "The Chair Was Still There",
+    "titleZh": "那把椅子还在",
+    "summary": "Kit stays quietly by a chair until the yellow car rolls away. Then Mae sees whom he turns to look for.",
+    "summaryZh": "乐乐坐在椅脚旁，一整天都安安静静。等黄车滑到桌底，梅阿姨才看到他转回来找谁。",
     "storyParagraphs": [
-      "Two-year-old Nono cried whenever an unfamiliar carer left the temporary home. The rota spread feeding, sleep, and transport across many well-meaning adults, changing faces each day. Managers valued flexibility because no child depended on one absent worker. After several months, Nono stopped crying and rarely reached to be held. His file called him independent and well adjusted. The rota board changed colours every few hours. Staff carried Nono's cup from one handover to the next, but no name remained beside it for more than a shift.",
-      "At first the quiet was rewarded. Staff could complete handovers quickly, and Nono caused no delay. Yet he stayed against the playroom wall, guarded toys, and would not explore if no familiar adult remained. When he fell, he looked around once and lowered his head rather than approach anyone. The home proposed moving him to the most independent group. On visitor day, he stood silent while other children ran to carers. Managers photographed the quiet room as evidence that the new rota prevented distress.",
-      "A child psychologist observed patterns without labelling his fixed character or blaming one worker. Nono had met care, but not reliably from a small set of predictable people when distressed. Reducing bids for comfort could look like calm. Without someone likely to remain available, he had little reason to use a carer as a safe place from which to explore and return.",
-      "The manager erased the staffing-bonus column from the efficient rota and wrote the same small caregiving group across the next weeks, paying for overlap. Familiar carers responded consistently to Nono's distress and approach while letting him move away and return at his own pace. Several adults became familiar rather than one exclusive person. Some staff lost preferred shifts, and the home hired cover for illness. The manager signed the added payroll line beside the photograph of the quiet room.",
-      "At first Nono became more clingy, and a manager called the change regression. The psychologist asked them to keep observing. Weeks later he began travelling farther toward toys and other children, returning briefly before leaving again. Development, culture, adversity, and later support shaped these patterns; no one turned them into a permanent destiny or a score for parents. The blue scarf became a predictable cue during handover, but carers did not use it as a trick or substitute for relationship. It stayed with the familiar adult who returned.",
-      "One afternoon Nono walked alone to the sand tray. He looked back. A familiar carer remained on the same wooden bench, her blue scarf draped across one end. Nono planted his small shovel in the sand. The old 'independent' label had been removed from his file and folded beneath the scarf."
+      "Someone had left Kit a little space at the block table. The playroom had just opened and the blankets on the little beds were still rolled up. Kit squeezed a yellow car in one hand and sat beside the leg of a chair. People walked around him. At tidy-up time a volunteer checked a box on the sheet. “Good at playing on his own today.”",
+      "Mae had noticed Kit hadn’t moved from the chair since he arrived. The next day she was waiting in the same seat. The car slipped out of his hand and rolled under the table. Kit turned to find her. Mae answered and asked if he wanted her to help look. He took her hand to get it back, then pushed the car around her chair a few more times.",
+      "That week two familiar adults took turns being there when Kit arrived. Their shifts had just met at the changeover. They now stayed together a few minutes to pass on what had happened and show the children who would be there next. Kit played farther away, then came back with a new block. He left it by their knees, saw them still there and took the car out again. The volunteer picked up the sheet. This time she wrote that he’d gone from the chair to the table and back twice.",
+      "On a rainy morning a door banged, and Kit came back to the chair. Sam held a hand out. Kit sat beside him for a while. When wheels sounded on the floor again, there was a yellow car at the block table with a blue block riding on it."
     ],
     "storyParagraphsZh": [
-      "两岁的诺诺来到临时照护所时，每逢陌生照护者离开都会哭。排班让许多善意成人轮流喂饭、哄睡和接送，每天面孔不同；管理者喜欢灵活，因为不会有孩子只依赖某位缺勤员工。几个月后，诺诺不再哭，也很少伸手求抱，档案写着“独立、适应良好”。排班板每几小时就换颜色。员工把诺诺的杯子从一次交接递到下一次，却没有一个名字在旁边留过整班以上。",
-      "安静起初得到奖励。员工能快速交接，诺诺也不拖延。他却总贴着游戏室墙边，护住玩具；若没有熟悉成人留下，便不敢探索。一次摔倒后，他只环顾一眼，就低头坐着，没有靠近任何人。院方准备把他转进最独立组。探访日里，别的孩子跑向照护者，诺诺仍沉默站着。经理拍下安静房间，作为新排班减少困扰的证据。",
-      "儿童心理师观察关系模式，没有给孩子贴固定性格，也不责怪某个员工。诺诺得到过照料，却没有在受惊时从一小组可预测成人那里获得可靠回应；减少寻求可能看起来像平静。若没人很可能留在原处，他也难把照护者当作探索后可以回来的安全位置。",
-      "经理从高效排班表上擦掉奖金一栏，把同一个稳定小组连续写进随后几周，并支付交叠工时。熟悉照护者一致回应诺诺的哭声与靠近，也允许他按自己的速度离开和回来。渐渐熟悉他的成人不只一位。重排让部分员工失去偏好班次，院方也须为病假增聘替班。经理在那张安静房间照片旁签下新增工资。",
-      "起初诺诺更加黏人，经理称这是退步，心理师请大家继续观察。几周后，他开始走向更远玩具和其他孩子，短暂回来后再离开。发展、文化、逆境和后来支持都会影响关系模式，没人再把它写成固定命运或父母评分。蓝围巾在交接时成为可预测线索，却没有被当成技巧或关系替代；它始终跟着会回来的熟悉成人。",
-      "一个下午，诺诺独自走到沙盘边，回头看见熟悉照护员仍坐在木长椅，蓝围巾搭在一端。他把小铲插进沙里。档案里的旧“独立”标签已经取下，折在围巾下面。"
+      "积木桌留了一小块给乐乐。托育点刚开门，小床上的毯子还卷着。他捏着一辆黄车坐在椅脚旁，走动的人都绕过他。快收玩具时，志愿者在记录上勾了个钩。“今天挺能自己玩了。”",
+      "梅阿姨留意他从进门到收玩具没换过地方。第二天她在同一把椅子上等他。黄车从他手里滑到桌底，乐乐转过来找她。梅阿姨应了一声，问他要不要一起找。乐乐拉住她的手去把车拿回来，在她身边又推了几圈。",
+      "那一周有两位照护员轮着等乐乐进门。两人本来换班时间刚好错开，现在多留几分钟把当天的事交代清楚，也好当面告诉孩子谁会接着在。乐乐蹲远了一点玩，过一会儿走回来，把新的积木放到他们膝边，看到熟面孔还在才推车出去。志愿者重新拿起表，这次写的是他从椅边去桌边两次、各回来一次。",
+      "下雨的早晨，一声关门声响起来，乐乐又靠回椅子。小鹿老师伸出手，让他靠着坐了一会儿。等车轮声又在地板上响起来，积木桌上多了一辆载着蓝积木的黄车。"
     ],
     "conceptName": "Attachment",
     "conceptNameZh": "依恋",
     "explanationParagraphs": [
-      "Attachment is an enduring, selective bond through which a child seeks safety and comfort from familiar caregivers under stress and uses them as a secure base for exploration. Its expression emerges from relationships and context, not fixed personality, destiny, or a parental score. Stable, sensitive, predictable response matters, while multiple caregivers, culture, development, adversity, and later support influence its formation and change."
+      "An attachment relationship can provide a familiar person to return to when a child needs comfort and a secure base for exploration. Staying quiet tells the adults little on its own about how settled Kit is. Watching him seek help, noticing how familiar adults respond, and seeing him return and then go out to play again give them more information."
     ],
     "explanationParagraphsZh": [
-      "依恋是孩子同熟悉照护者形成的持久、选择性联结，使其在压力时寻求安全与安慰，并把照护者作为探索的安全基地。表现来自关系与情境，不是固定性格、命运或父母评分。稳定、敏感和可预测的回应很重要，多名照护者、文化、发展、逆境及后续支持也会影响形成与变化。"
+      "依恋关系可以让孩子在需要时有熟悉、可信赖的成人可以靠近，也给探索提供一个可回去的地方。乐乐安静待着时，工作人员不能只靠这一个现象判断他是否安定。熟悉的成人接得住他的求助，并在他离开去积木桌时仍在，这更能帮助理解几次往返。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26187,11 +26319,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "看孩子何时靠近，成人怎么回答，孩子接下来又去哪儿。",
+      "diagramTitle": "乐乐从椅边到积木桌的几个来回",
+      "diagramSteps": [
+        "留意安静时在做什么",
+        "看他遇到困难找谁",
+        "看成人怎样回应",
+        "保留前后连续的人",
+        "观察回来了还能再走开吗"
+      ],
+      "diagramStepNotes": [
+        "他一直在椅脚旁，没有换到积木桌。",
+        "黄车滚走时，他转身找熟悉的梅阿姨。",
+        "她应了一声，按乐乐需要一起去找。",
+        "两位熟悉的成人交叠几分钟，孩子知道谁接着在。",
+        "他把积木放到他们膝边，看到熟面孔后又推车出去。"
+      ],
+      "mapping": [
+        "找到能回应的熟悉成人 → 需要时有安全感的来源。",
+        "去玩、回来、又去玩 → 从熟悉的关系出发探索。"
+      ],
+      "boundary": "一次靠近、哭、安静或离开玩，都不足以判断某种依恋类型。受场所、熟悉度和其他情况影响，要观察孩子和成人在多次情境里的互动。",
+      "reflection": "同一个孩子初到亲子画室很安静，待在门边。几次后先在熟悉成人旁安定再走去取颜料，碰到陌生声响又回来。怎样看这些来回和成人的反应？单凭安静或一次靠近能评价孩子或家庭吗？"
+    },
+    "module": {
+      "intro": "Notice when the child comes close, how the adult responds, and where the child goes next.",
+      "diagramTitle": "Between the chair and the block table",
+      "diagramSteps": [
+        "Notice what quiet play looks like",
+        "Watch whom he turns to",
+        "See how the adult responds",
+        "Keep a familiar adult available",
+        "Look for a return and a new outing"
+      ],
+      "diagramStepNotes": [
+        "Kit stays beside the chair and does not go to the blocks.",
+        "When the car rolls away, he turns to look for Mae.",
+        "She answers and helps look with him when he wants help.",
+        "Two people Kit knows overlap at the changeover so he can see who will be there.",
+        "He brings a block back, sees a familiar face and takes the car out again."
+      ],
+      "mapping": [
+        "Looking for a familiar adult who responds → A possible source of comfort.",
+        "Going out to play, returning and going out again → Exploring with a familiar relationship to return to."
+      ],
+      "boundary": "One instance of approaching, crying, staying quiet or playing does not establish an attachment classification. Familiarity and surroundings matter. The pattern involves both the child and adults across occasions.",
+      "reflection": "A child stays quietly by the door at a family art session. After several visits they settle beside a familiar adult, go out to get paints and return after a strange noise. What would you observe about the returns and adult responses? Can one quiet visit or one return establish a label for the child or family?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Two-year-old Nono cried whenever an unfamiliar carer left the temporary home. The rota spread feeding, sleep, and transport across many well-meaning adults, changing faces each day. Managers valued flexibility because no child depended on one absent worker. After several months, Nono stopped crying and rarely reached to be held. His file called him independent and well adjusted. The rota board changed colours every few hours. Staff carried Nono's cup from one handover to the next, but no name remained beside it for more than a shift.\n\nAt first the quiet was rewarded. Staff could complete handovers quickly, and Nono caused no delay. Yet he stayed against the playroom wall, guarded toys, and would not explore if no familiar adult remained. When he fell, he looked around once and lowered his head rather than approach anyone. The home proposed moving him to the most independent group. On visitor day, he stood silent while other children ran to carers. Managers photographed the quiet room as evidence that the new rota prevented distress.\n\nA child psychologist observed patterns without labelling his fixed character or blaming one worker. Nono had met care, but not reliably from a small set of predictable people when distressed. Reducing bids for comfort could look like calm. Without someone likely to remain available, he had little reason to use a carer as a safe place from which to explore and return.\n\nThe manager erased the staffing-bonus column from the efficient rota and wrote the same small caregiving group across the next weeks, paying for overlap. Familiar carers responded consistently to Nono's distress and approach while letting him move away and return at his own pace. Several adults became familiar rather than one exclusive person. Some staff lost preferred shifts, and the home hired cover for illness. The manager signed the added payroll line beside the photograph of the quiet room.\n\nAt first Nono became more clingy, and a manager called the change regression. The psychologist asked them to keep observing. Weeks later he began travelling farther toward toys and other children, returning briefly before leaving again. Development, culture, adversity, and later support shaped these patterns; no one turned them into a permanent destiny or a score for parents. The blue scarf became a predictable cue during handover, but carers did not use it as a trick or substitute for relationship. It stayed with the familiar adult who returned.\n\nOne afternoon Nono walked alone to the sand tray. He looked back. A familiar carer remained on the same wooden bench, her blue scarf draped across one end. Nono planted his small shovel in the sand. The old 'independent' label had been removed from his file and folded beneath the scarf.",
-    "storyBodyZh": "两岁的诺诺来到临时照护所时，每逢陌生照护者离开都会哭。排班让许多善意成人轮流喂饭、哄睡和接送，每天面孔不同；管理者喜欢灵活，因为不会有孩子只依赖某位缺勤员工。几个月后，诺诺不再哭，也很少伸手求抱，档案写着“独立、适应良好”。排班板每几小时就换颜色。员工把诺诺的杯子从一次交接递到下一次，却没有一个名字在旁边留过整班以上。\n\n安静起初得到奖励。员工能快速交接，诺诺也不拖延。他却总贴着游戏室墙边，护住玩具；若没有熟悉成人留下，便不敢探索。一次摔倒后，他只环顾一眼，就低头坐着，没有靠近任何人。院方准备把他转进最独立组。探访日里，别的孩子跑向照护者，诺诺仍沉默站着。经理拍下安静房间，作为新排班减少困扰的证据。\n\n儿童心理师观察关系模式，没有给孩子贴固定性格，也不责怪某个员工。诺诺得到过照料，却没有在受惊时从一小组可预测成人那里获得可靠回应；减少寻求可能看起来像平静。若没人很可能留在原处，他也难把照护者当作探索后可以回来的安全位置。\n\n经理从高效排班表上擦掉奖金一栏，把同一个稳定小组连续写进随后几周，并支付交叠工时。熟悉照护者一致回应诺诺的哭声与靠近，也允许他按自己的速度离开和回来。渐渐熟悉他的成人不只一位。重排让部分员工失去偏好班次，院方也须为病假增聘替班。经理在那张安静房间照片旁签下新增工资。\n\n起初诺诺更加黏人，经理称这是退步，心理师请大家继续观察。几周后，他开始走向更远玩具和其他孩子，短暂回来后再离开。发展、文化、逆境和后来支持都会影响关系模式，没人再把它写成固定命运或父母评分。蓝围巾在交接时成为可预测线索，却没有被当成技巧或关系替代；它始终跟着会回来的熟悉成人。\n\n一个下午，诺诺独自走到沙盘边，回头看见熟悉照护员仍坐在木长椅，蓝围巾搭在一端。他把小铲插进沙里。档案里的旧“独立”标签已经取下，折在围巾下面。",
-    "explanation": "Attachment is an enduring, selective bond through which a child seeks safety and comfort from familiar caregivers under stress and uses them as a secure base for exploration. Its expression emerges from relationships and context, not fixed personality, destiny, or a parental score. Stable, sensitive, predictable response matters, while multiple caregivers, culture, development, adversity, and later support influence its formation and change.",
-    "explanationZh": "依恋是孩子同熟悉照护者形成的持久、选择性联结，使其在压力时寻求安全与安慰，并把照护者作为探索的安全基地。表现来自关系与情境，不是固定性格、命运或父母评分。稳定、敏感和可预测的回应很重要，多名照护者、文化、发展、逆境及后续支持也会影响形成与变化。"
+    "storyBody": "Someone had left Kit a little space at the block table. The playroom had just opened and the blankets on the little beds were still rolled up. Kit squeezed a yellow car in one hand and sat beside the leg of a chair. People walked around him. At tidy-up time a volunteer checked a box on the sheet. “Good at playing on his own today.”\n\nMae had noticed Kit hadn’t moved from the chair since he arrived. The next day she was waiting in the same seat. The car slipped out of his hand and rolled under the table. Kit turned to find her. Mae answered and asked if he wanted her to help look. He took her hand to get it back, then pushed the car around her chair a few more times.\n\nThat week two familiar adults took turns being there when Kit arrived. Their shifts had just met at the changeover. They now stayed together a few minutes to pass on what had happened and show the children who would be there next. Kit played farther away, then came back with a new block. He left it by their knees, saw them still there and took the car out again. The volunteer picked up the sheet. This time she wrote that he’d gone from the chair to the table and back twice.\n\nOn a rainy morning a door banged, and Kit came back to the chair. Sam held a hand out. Kit sat beside him for a while. When wheels sounded on the floor again, there was a yellow car at the block table with a blue block riding on it.",
+    "storyBodyZh": "积木桌留了一小块给乐乐。托育点刚开门，小床上的毯子还卷着。他捏着一辆黄车坐在椅脚旁，走动的人都绕过他。快收玩具时，志愿者在记录上勾了个钩。“今天挺能自己玩了。”\n\n梅阿姨留意他从进门到收玩具没换过地方。第二天她在同一把椅子上等他。黄车从他手里滑到桌底，乐乐转过来找她。梅阿姨应了一声，问他要不要一起找。乐乐拉住她的手去把车拿回来，在她身边又推了几圈。\n\n那一周有两位照护员轮着等乐乐进门。两人本来换班时间刚好错开，现在多留几分钟把当天的事交代清楚，也好当面告诉孩子谁会接着在。乐乐蹲远了一点玩，过一会儿走回来，把新的积木放到他们膝边，看到熟面孔还在才推车出去。志愿者重新拿起表，这次写的是他从椅边去桌边两次、各回来一次。\n\n下雨的早晨，一声关门声响起来，乐乐又靠回椅子。小鹿老师伸出手，让他靠着坐了一会儿。等车轮声又在地板上响起来，积木桌上多了一辆载着蓝积木的黄车。",
+    "explanation": "An attachment relationship can provide a familiar person to return to when a child needs comfort and a secure base for exploration. Staying quiet tells the adults little on its own about how settled Kit is. Watching him seek help, noticing how familiar adults respond, and seeing him return and then go out to play again give them more information.",
+    "explanationZh": "依恋关系可以让孩子在需要时有熟悉、可信赖的成人可以靠近，也给探索提供一个可回去的地方。乐乐安静待着时，工作人员不能只靠这一个现象判断他是否安定。熟悉的成人接得住他的求助，并在他离开去积木桌时仍在，这更能帮助理解几次往返。"
   },
   {
     "id": "0922-safeguarding",
@@ -26200,33 +26380,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0922",
     "fieldTitle": "Child care and youth services",
     "fieldTitleZh": "儿童照护与青少年服务",
-    "title": "The Secret She Could Not Promise to Keep",
-    "titleZh": "那句不能保证的秘密",
-    "summary": "A young person asks a centre worker never to tell anyone; an immediate promise would leave him alone with the danger.",
-    "summaryZh": "少年请活动中心老师绝不把一件事告诉任何人，老师若立刻答应，反而会把他独自留在危险里。",
+    "title": "It Won’t Go on the Board",
+    "titleZh": "不是写在白板上",
+    "summary": "Kit is afraid everyone will know if she says what made her feel unsafe. She stays behind to ask what would happen to what she tells Mae.",
+    "summaryZh": "阿青怕一开口，全组都会知道。她留下来，梅姐先请她找个地方坐。",
     "storyParagraphs": [
-      "At a weekend youth centre, fourteen-year-old Aze waited until others left and told teacher Ms Qin that a coach often contacted him privately at night and requested closed-door sessions. He began, 'You have to promise nobody will know.' Qin wanted to preserve the trust that had taken months to build. The centre's public festival opened next morning, and a disclosure could close its most popular programme. Aze twisted the festival wristband around his fingers while speaking and asked twice whether Qin believed him. She answered that she took what he said seriously without promising an outcome.",
-      "Qin did not promise secrecy she might be unable to keep. She explained in plain language that she would listen, share only what was necessary with people responsible for protection, and try to tell him what would happen next. She did not interrogate him, confront the coach, or canvass other children herself. She recorded Aze's words and immediate safety needs and contacted the designated child-protection lead under the centre's procedure. Qin wrote the time, place, and his own words without turning gaps into guesses. Before he left, she checked who could stay with him and how the designated lead would update him.",
-      "The director urged her to wait until after the festival because the information was incomplete. Qin looked at the crowd entering the programme, closed the contact room under applicable authority, and initiated the authorized response before facts were established. Public suspicion arrived immediately. Aze received support and updates, and information was shared only on a need-to-know basis. Qin kept the statutory emergency number beside the record in case immediate danger emerged.",
-      "The festival's main court remained empty, sponsors withdrew, and staff fielded rumours they could not answer. Authorized professionals handled assessment and investigation with due process; centre staff did not decide guilt in the corridor. The response kept the child's welfare and voice in view while respecting lawful roles and the rights of those involved. One newspaper named the centre before the authorized process was complete. Qin did not answer its request for details; the centre arranged communication through the proper role and continued support.",
-      "Review found broader weaknesses: rushed recruitment checks, vague conduct rules, poorly governed online contact, an isolated room, and no child-friendly reporting route. The centre updated safer recruitment, supervision, boundaries, training, record ownership, and accessible reporting. Young people walked through the building and marked places where speaking up felt difficult. Children asked for a reporting box near the main desk rather than in the basement. Staff moved it and published who opened it, when, and how responses were recorded.",
-      "Before the basement room reopened, workers removed the old solid door that could be locked from inside. Aze passed in the corridor and saw a clear panel in the replacement. Qin's festival wristband, never used, hung from the designated lead's closed case file."
+      "As the session was ending, Kit held on to her youth centre card and stayed behind while her friends went out. Something had made her feel unsafe. She wanted to tell Mae but worried everyone would know by the time she came back. A whiteboard on the wall showed who was away and who would be helping on each activity.",
+      "Mae closed the sign-in sheet and asked where Kit would like to sit. Mae could listen. It wouldn’t go on the board, but she couldn’t promise to tell nobody. If someone who helped keep young people safe needed to know, she would let Kit know what would happen next. Kit sat beside her and said as much as she wanted to say. Mae didn’t supply the missing parts.",
+      "Kit asked if a volunteer she knew could wait with her by the activity table. Mae told Kit she would speak to the staff member in charge of young people’s safety and asked how she’d like to hear back. Following the centre’s arrangement, she shared what Kit had said and the support she needed now with the person responsible.",
+      "When Kit returned, that staff member was there with Mae. Kit first asked who would come with her to put down her bag, and when she could ask what was happening next. On the board, her name was still only down for the jigsaw group."
     ],
     "storyParagraphsZh": [
-      "周末青年中心里，十四岁的阿泽等其他人离开，告诉秦老师：某位教练常在夜里私下联系，还要求关门单独训练。他先说：“你必须保证谁也不知道。”秦老师很想守住几个月才建立的信任，中心第二天又有公开活动；一旦报告，最受欢迎项目可能关闭。阿泽说话时不断扭着活动腕带，两次问秦老师是否相信。她只说会认真对待，没有承诺调查结果。",
-      "秦老师没有承诺做不到的保密。她用清楚语言说明会认真听，只把必要信息交给负责保护的人，并尽量告诉他下一步。她没有审问、当场质问教练或自行询问其他孩子，只记录阿泽原话和眼前安全需要，按中心程序联系指定保护负责人。秦老师记录时间、地点与原话，没有用猜测填空。阿泽离开前，她确认谁能陪伴，以及指定负责人怎样更新。",
-      "主任劝她等活动结束，因为信息尚不完整。秦老师望着正进入项目的人群，依适用权力关上接触室，在事实查清前启动获授权回应。公众怀疑立刻涌来。阿泽得到支持与更新，信息只按需要知情分享；秦老师把法定紧急号码压在记录旁，以防出现即时危险。",
-      "活动主场空着，赞助商退出，员工面对无法回答的传言。评估与调查由有权限的专业人员依正当程序处理，中心员工不在走廊判罪。回应同时关注孩子的安全、意见和知情，也维护合法角色与相关人员权利。有报纸在获授权程序完成前点名中心。秦老师没有向记者提供细节，中心改由适当角色统一沟通，并继续支持。",
-      "复核还发现更广弱点：招聘核查仓促，行为规则模糊，线上联系缺少管理，房间隔绝，孩子也不知怎样报告。中心更新安全招聘、监督、边界、培训、记录责任和可及报告方式；年轻人亲自走遍建筑，标出不敢说话的地方。孩子要求把报告箱放在主服务台附近，不要留在地下室。员工照做，并公开谁负责开启、何时开启及怎样记录回应。",
-      "地下室重开前，工人拆掉能从里面反锁的实心旧门。阿泽经过走廊，看见新门多了透明窗。秦老师没用上的活动腕带，挂在指定负责人已经合起的档案上。"
+      "活动快结束时，阿青拿着青年中心的卡片，没跟同伴一起往外走。她想跟梅姐说说有件事让她觉得不安全，但怕再来活动时，别人都知道她说过什么。墙上有块白板，谁请假、谁帮忙都写在上面。",
+      "梅姐把桌上的名单合起来，先问阿青想在哪儿坐。她说会听她讲，这件事不会写上白板，也不能答应谁都不说。如果需要请负责保护年轻人的同事来帮忙，她会让阿青知道接下来会发生什么。阿青坐到她旁边，把想说的那部分说了出来。梅姐没有替她补没说的地方。",
+      "阿青想请熟悉的志愿者陪她在活动桌边等。梅姐先告诉她会联络中心里负责保护事务的人，也问她希望怎样收到消息。按中心的程序，她只把已经听到的情况和阿青眼下需要的支持交给了该负责人。",
+      "下一次来中心时，负责人和梅姐都在。阿青先问今天谁会陪她过去放书包，再问什么时候还可以问后面的事。她去看白板，自己的名字仍只写在拼图组的名单下面。"
     ],
     "conceptName": "Safeguarding",
     "conceptNameZh": "儿童与青少年保护",
     "explanationParagraphs": [
-      "Safeguarding children and young people is the organized prevention, recognition, reporting, and response to abuse, exploitation, neglect, and other risks of harm. It includes safe recruitment, conduct rules, supervision, accessible reporting, need-to-know confidentiality, child-centred support, and lawful referral. Staff record, protect, and report through procedure rather than promise absolute secrecy or investigate and decide alone; both the child's best interests and due process require protection."
+      "Safeguarding includes giving children a trusted way to raise concerns and helping people with the right responsibilities support them. Mae listens and explains the limits of secrecy. She keeps the concern away from public information and shares what is needed with the designated lead. She also makes clear whom Kit can ask and how she can hear what happens next."
     ],
     "explanationParagraphsZh": [
-      "儿童与青少年保护是对虐待、剥削、忽视和其他伤害风险进行有组织的预防、识别、报告与回应。它包括安全招募、行为规范、监督、可及报告、必要知情保密、以孩子为中心的支持和合法转介。工作人员应记录、保护并按程序报告，不承诺绝对保密，也不自行调查或判定；儿童最佳利益与正当程序都需维护。"
+      "儿童与青少年保护包括让孩子有可信赖的办法表达担忧，也让负责的人能照适用程序提供支持。梅姐先听，说明不能保证谁也不说，也不会把孩子的话公开给无关的人。她让阿青知道接下来会去找谁、怎样继续问，并把已经听到的情况交给指定负责人。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26236,11 +26412,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "让孩子知道谁会听、哪些人可能需要知道、下次能问谁。",
+      "diagramTitle": "阿青留下说话以后",
+      "diagramSteps": [
+        "让孩子选择坐在哪里",
+        "解释会怎么对待她说的话",
+        "听清她愿意说的部分",
+        "联络负责保护的人",
+        "让孩子有方式继续问"
+      ],
+      "diagramStepNotes": [
+        "梅姐合上公开名单，另找适合说话的位置。",
+        "内容不会写上白板，必要时会联系负责支持的人。",
+        "阿青按自己的话说，梅姐不填没说的地方。",
+        "按中心程序向指定负责人说明需要知道的情况和现实支持。",
+        "问她希望怎样收到消息，并约好陪她和可询问的人。"
+      ],
+      "mapping": [
+        "白板与负责人的记录 → 公开活动信息和限制分享的保护信息。",
+        "陪伴者和更新安排 → 让孩子继续得到支持和消息。"
+      ],
+      "boundary": "这一幕重在有尊重的回应及向指定人员交接。事实核查由有职责的人完成；保护流程和紧急安排须按所在机构和地区适用的要求。",
+      "reflection": "社区手工组有孩子说感觉不安全，要求谁都别知道。成人怎样说明能承诺的边界与下一步，怎样让孩子之后还能问、有支持？当场可以自行定结论吗？"
+    },
+    "module": {
+      "intro": "Let the young person know who can listen, who may need to know and how they can ask what happens next.",
+      "diagramTitle": "After Kit stays behind to talk",
+      "diagramSteps": [
+        "Offer a place to talk",
+        "Explain the limits of secrecy",
+        "Listen to what she chooses to say",
+        "Contact the safeguarding lead",
+        "Keep support and updates available"
+      ],
+      "diagramStepNotes": [
+        "Mae closes the sign-in sheet and asks where Kit would like to sit.",
+        "The concern won’t go on a public board, but someone who can help may need to know.",
+        "Kit uses her own words. Mae does not fill in missing parts.",
+        "The designated lead gets the information and immediate support needs through the centre’s reporting arrangement.",
+        "Mae asks how Kit would like to hear back and helps her find someone to sit with."
+      ],
+      "mapping": [
+        "The public board and the lead’s report → Different audiences for different information.",
+        "A familiar person to wait with and a contact for updates → Ongoing support for the child."
+      ],
+      "boundary": "The story focuses on listening and handing a concern to the person responsible. Findings and any next steps belong to the people authorised under applicable procedures.",
+      "reflection": "A child at a community craft group says they feel unsafe and asks you to tell no one. How could an adult explain what can be kept private, what they may need to share and whom the child can ask for support? Does the adult have enough to decide what happened on the spot?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "At a weekend youth centre, fourteen-year-old Aze waited until others left and told teacher Ms Qin that a coach often contacted him privately at night and requested closed-door sessions. He began, 'You have to promise nobody will know.' Qin wanted to preserve the trust that had taken months to build. The centre's public festival opened next morning, and a disclosure could close its most popular programme. Aze twisted the festival wristband around his fingers while speaking and asked twice whether Qin believed him. She answered that she took what he said seriously without promising an outcome.\n\nQin did not promise secrecy she might be unable to keep. She explained in plain language that she would listen, share only what was necessary with people responsible for protection, and try to tell him what would happen next. She did not interrogate him, confront the coach, or canvass other children herself. She recorded Aze's words and immediate safety needs and contacted the designated child-protection lead under the centre's procedure. Qin wrote the time, place, and his own words without turning gaps into guesses. Before he left, she checked who could stay with him and how the designated lead would update him.\n\nThe director urged her to wait until after the festival because the information was incomplete. Qin looked at the crowd entering the programme, closed the contact room under applicable authority, and initiated the authorized response before facts were established. Public suspicion arrived immediately. Aze received support and updates, and information was shared only on a need-to-know basis. Qin kept the statutory emergency number beside the record in case immediate danger emerged.\n\nThe festival's main court remained empty, sponsors withdrew, and staff fielded rumours they could not answer. Authorized professionals handled assessment and investigation with due process; centre staff did not decide guilt in the corridor. The response kept the child's welfare and voice in view while respecting lawful roles and the rights of those involved. One newspaper named the centre before the authorized process was complete. Qin did not answer its request for details; the centre arranged communication through the proper role and continued support.\n\nReview found broader weaknesses: rushed recruitment checks, vague conduct rules, poorly governed online contact, an isolated room, and no child-friendly reporting route. The centre updated safer recruitment, supervision, boundaries, training, record ownership, and accessible reporting. Young people walked through the building and marked places where speaking up felt difficult. Children asked for a reporting box near the main desk rather than in the basement. Staff moved it and published who opened it, when, and how responses were recorded.\n\nBefore the basement room reopened, workers removed the old solid door that could be locked from inside. Aze passed in the corridor and saw a clear panel in the replacement. Qin's festival wristband, never used, hung from the designated lead's closed case file.",
-    "storyBodyZh": "周末青年中心里，十四岁的阿泽等其他人离开，告诉秦老师：某位教练常在夜里私下联系，还要求关门单独训练。他先说：“你必须保证谁也不知道。”秦老师很想守住几个月才建立的信任，中心第二天又有公开活动；一旦报告，最受欢迎项目可能关闭。阿泽说话时不断扭着活动腕带，两次问秦老师是否相信。她只说会认真对待，没有承诺调查结果。\n\n秦老师没有承诺做不到的保密。她用清楚语言说明会认真听，只把必要信息交给负责保护的人，并尽量告诉他下一步。她没有审问、当场质问教练或自行询问其他孩子，只记录阿泽原话和眼前安全需要，按中心程序联系指定保护负责人。秦老师记录时间、地点与原话，没有用猜测填空。阿泽离开前，她确认谁能陪伴，以及指定负责人怎样更新。\n\n主任劝她等活动结束，因为信息尚不完整。秦老师望着正进入项目的人群，依适用权力关上接触室，在事实查清前启动获授权回应。公众怀疑立刻涌来。阿泽得到支持与更新，信息只按需要知情分享；秦老师把法定紧急号码压在记录旁，以防出现即时危险。\n\n活动主场空着，赞助商退出，员工面对无法回答的传言。评估与调查由有权限的专业人员依正当程序处理，中心员工不在走廊判罪。回应同时关注孩子的安全、意见和知情，也维护合法角色与相关人员权利。有报纸在获授权程序完成前点名中心。秦老师没有向记者提供细节，中心改由适当角色统一沟通，并继续支持。\n\n复核还发现更广弱点：招聘核查仓促，行为规则模糊，线上联系缺少管理，房间隔绝，孩子也不知怎样报告。中心更新安全招聘、监督、边界、培训、记录责任和可及报告方式；年轻人亲自走遍建筑，标出不敢说话的地方。孩子要求把报告箱放在主服务台附近，不要留在地下室。员工照做，并公开谁负责开启、何时开启及怎样记录回应。\n\n地下室重开前，工人拆掉能从里面反锁的实心旧门。阿泽经过走廊，看见新门多了透明窗。秦老师没用上的活动腕带，挂在指定负责人已经合起的档案上。",
-    "explanation": "Safeguarding children and young people is the organized prevention, recognition, reporting, and response to abuse, exploitation, neglect, and other risks of harm. It includes safe recruitment, conduct rules, supervision, accessible reporting, need-to-know confidentiality, child-centred support, and lawful referral. Staff record, protect, and report through procedure rather than promise absolute secrecy or investigate and decide alone; both the child's best interests and due process require protection.",
-    "explanationZh": "儿童与青少年保护是对虐待、剥削、忽视和其他伤害风险进行有组织的预防、识别、报告与回应。它包括安全招募、行为规范、监督、可及报告、必要知情保密、以孩子为中心的支持和合法转介。工作人员应记录、保护并按程序报告，不承诺绝对保密，也不自行调查或判定；儿童最佳利益与正当程序都需维护。"
+    "storyBody": "As the session was ending, Kit held on to her youth centre card and stayed behind while her friends went out. Something had made her feel unsafe. She wanted to tell Mae but worried everyone would know by the time she came back. A whiteboard on the wall showed who was away and who would be helping on each activity.\n\nMae closed the sign-in sheet and asked where Kit would like to sit. Mae could listen. It wouldn’t go on the board, but she couldn’t promise to tell nobody. If someone who helped keep young people safe needed to know, she would let Kit know what would happen next. Kit sat beside her and said as much as she wanted to say. Mae didn’t supply the missing parts.\n\nKit asked if a volunteer she knew could wait with her by the activity table. Mae told Kit she would speak to the staff member in charge of young people’s safety and asked how she’d like to hear back. Following the centre’s arrangement, she shared what Kit had said and the support she needed now with the person responsible.\n\nWhen Kit returned, that staff member was there with Mae. Kit first asked who would come with her to put down her bag, and when she could ask what was happening next. On the board, her name was still only down for the jigsaw group.",
+    "storyBodyZh": "活动快结束时，阿青拿着青年中心的卡片，没跟同伴一起往外走。她想跟梅姐说说有件事让她觉得不安全，但怕再来活动时，别人都知道她说过什么。墙上有块白板，谁请假、谁帮忙都写在上面。\n\n梅姐把桌上的名单合起来，先问阿青想在哪儿坐。她说会听她讲，这件事不会写上白板，也不能答应谁都不说。如果需要请负责保护年轻人的同事来帮忙，她会让阿青知道接下来会发生什么。阿青坐到她旁边，把想说的那部分说了出来。梅姐没有替她补没说的地方。\n\n阿青想请熟悉的志愿者陪她在活动桌边等。梅姐先告诉她会联络中心里负责保护事务的人，也问她希望怎样收到消息。按中心的程序，她只把已经听到的情况和阿青眼下需要的支持交给了该负责人。\n\n下一次来中心时，负责人和梅姐都在。阿青先问今天谁会陪她过去放书包，再问什么时候还可以问后面的事。她去看白板，自己的名字仍只写在拼图组的名单下面。",
+    "explanation": "Safeguarding includes giving children a trusted way to raise concerns and helping people with the right responsibilities support them. Mae listens and explains the limits of secrecy. She keeps the concern away from public information and shares what is needed with the designated lead. She also makes clear whom Kit can ask and how she can hear what happens next.",
+    "explanationZh": "儿童与青少年保护包括让孩子有可信赖的办法表达担忧，也让负责的人能照适用程序提供支持。梅姐先听，说明不能保证谁也不说，也不会把孩子的话公开给无关的人。她让阿青知道接下来会去找谁、怎样继续问，并把已经听到的情况交给指定负责人。"
   },
   {
     "id": "0922-positive-youth-development",
@@ -26249,31 +26473,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0922",
     "fieldTitle": "Child care and youth services",
     "fieldTitleZh": "儿童照护与青少年服务",
-    "title": "The Youth Centre Where Every Sign Said No",
-    "titleZh": "只写着“不许”的青年中心",
-    "summary": "A youth centre covers its walls with prohibitions, yet a window is broken on a rainy night because young people have never been given a key or meaningful work there.",
-    "summaryZh": "青年中心为防止麻烦贴满禁令，窗户仍在一个雨夜被打破，因为年轻人在那里从未得到一把钥匙或一件正事。",
+    "title": "A New Sign by the Window",
+    "titleZh": "窗边新贴了张纸",
+    "summary": "He only came to borrow thread. A week later, the young people at the table are putting up a new sign of their own.",
+    "summaryZh": "男生只想借线修书袋。一个周六以后，窗边那张纸由来过的人自己换了一张。",
     "storyParagraphs": [
-      "East District Youth Centre covered its walls with prohibitions: no noise, no paint, no lingering, no tool room. Adults believed fewer risks would produce better young people. Yet the doors closed at five. Fourteen-year-old Xia Chuan and friends sheltered outside in rain until an argument sent a basketball through a window. The board proposed bars and another rule. The board had measured success by silence inside the building. It did not count how many young people stood outside after five or how often nearby shopkeepers asked them to move.",
-      "New director Lian required the group to help repair the damage, but also asked what the centre actually needed them for. Xia could repair bicycles, one friend designed posters, and another knew older residents nearby. The old programme had treated them as problems waiting to be prevented. It had offered no task in which their ability or contribution mattered. Xia brought a bent bicycle wheel to the meeting and straightened it while adults debated the bars. The repair took twenty minutes; the board had never asked him to show that skill.",
-      "The grant approval arrived beside the iron-bar quotation. The board left the broken window boarded and gave the money to a supervised programme designed by youth and adults, accepting complaints about being soft. Rain still dripped through a board seam into an old blue bucket. The youth group shaped hours and activities, learned budgeting, repair, communication, and conflict skills, and met consistent supportive adults. The tool room gained training, supervision, inventory, and clear boundaries. The cold room lost a hall booking. Young people accepted named duties; adults retained responsibility for supervision, protection, insurance, and safe equipment.",
-      "Some participants needed additional support for trauma, poverty, discrimination, or immediate risk, and no one required every teenager to lead. Xia opened a weekly repair table and used its first earnings toward the window. The group disagreed over the mural, revised its plan, and presented the budget to the board. Young people gained voice through real responsibility rather than praise alone. The first repair table fixed only two bicycles and overspent on parts. Instead of declaring failure, the group reviewed prices and asked a local mechanic for guidance. The next week the account balanced.",
-      "On a rainy closing night, Xia counted the tools, locked the room, and returned the key to the staff box. He passed the repaired window, now painted with the group's bicycle design. The iron bars remained in the supplier's yard, their unpaid invoice clipped to the old list of prohibitions."
+      "There was an empty table by the window at the youth centre, and a fresh list of rules on the wall. The rain had just stopped when Dana saw a boy outside the glass door carrying a bag by its broken handle. He said he knew how to sew, but had no thread at home. He’d only come to borrow some.",
+      "The boy said a few of his friends had bags to fix too. Dana gathered them by the window and asked if they’d like to use the table on a Saturday. They could choose which jobs to take and when to open. The boy who’d come for thread knew how to sew. Another wanted to welcome newcomers, and someone else drew little pictures of the repairs they could do. Dana said she’d look after the budget and materials. They could come to her about jobs they didn’t know how to do. The group wrote “Bag Mending on Saturday” and put the sign in the window.",
+      "On the first afternoon, someone brought a bag with two tears and a broken zip. By closing time they had mended two bags and used half the thread. They turned down the zip and spent half an hour talking to a local mender. They decided to take only a few kinds of small tears, with room for people to switch jobs. Before the next Saturday they drew what they could mend on a new sign and set hours they could cover. Dana helped them work out how much to keep in stock.",
+      "The boy came back with his own bag and two boxes of thread. Someone waiting wanted to know if they could help with a little hole. The boy put his bag by the table. “Can you show him which picture to look at?” he asked the young artist. The artist took the pencil from behind their ear and stepped up to the table."
     ],
     "storyParagraphsZh": [
-      "东区青年中心墙上写满“不许喧哗、不许涂画、不许逗留、不许进工具房”。成年人相信风险越少，年轻人就会越好，中心却五点关门。十四岁的夏川和朋友只能在门外躲雨，一次争执中篮球撞碎窗户，管理会决定加铁栏和新禁令。管理会用楼内安静衡量成功，却没数五点后多少青年站在门外，也没数附近商家赶过他们多少次。",
-      "新负责人连青要求他们参与修复，也问中心究竟需要年轻人做什么。夏川会修自行车，一名朋友擅长画海报，另一人熟悉附近老人。旧计划只把他们当作等待预防的问题，没有提供任何让能力与贡献真正有用的任务。会议中，夏川带来一只变形车轮，在成人争论铁栏时把它校正。修理只用二十分钟，管理会过去从未问他会什么。",
-      "拨款批文送到时，旁边正放着铁栏报价单。管理会让破窗继续封板，把钱交给由青年与成人共同设计的有监督项目，也承担“太软弱”的批评。雨水仍从木板缝滴进一只旧蓝桶里。青年小组参与安排开放时间和活动，学习预算、修理、沟通与冲突处理，并有稳定支持性成人；工具房增加培训、监督、清点和边界。冰冷的封板房间失去一场场地租用。年轻人承担具名任务，成人仍负责监督、保护、保险与安全设备。",
-      "部分成员仍需针对创伤、贫困、歧视或即时危险的专门支持，也没人要求每个青少年都当领袖。夏川开设每周修车桌，把第一笔收入用于窗户。小组对壁画有分歧，重做方案，再向管理会解释预算。发言权来自真实责任，不只来自称赞。第一次修车桌只修两辆，还超支买零件。小组没有宣布失败，而是复核价格，请本地技师指导；下一周账目才平。",
-      "一个雨夜关门时，夏川清点工具、锁门，把钥匙放回员工盒。他经过已修好的窗，玻璃上画着小组的自行车图案。铁栏仍在供应商院里，未付款发票夹在旧禁令清单上。"
+      "青少年活动室窗边有一张空桌，墙上新贴了一纸规则。雨刚停，徐宁看见一个男生拎着断了提手的书袋站在玻璃门外。他说他会缝，可他家没有线。他本来只是来借线。",
+      "男生说同伴也有袋子想修。徐宁把几个人叫到窗边，问他们想不想把这张桌用起来，周六试开一下午。时间和愿意接的活由他们商量。借线的男生会缝，有人愿意迎接新来的人，还有人把能补的破口画成几幅小图。徐宁说预算和材料由她看着，接到不会的活先来找她。那几个人在纸牌上写了“周六修书袋”，贴到窗边。",
+      "头一天下午，有人带着一只袋子来，两处破口，拉链也坏了。他们到关门只补好两只袋子，线也用完了一半。几个人没答应修那个拉链，请来熟悉修补的店员聊了半小时，才决定只接几种小破口，愿意做哪一项也可改。第二个周六前，他们自己把能做的画到新招牌上，换了一段更容易守住的开放时间。徐宁同时帮他们重算要留的材料。",
+      "那个男生带着自己的书袋又来了，这次带了两盒线。等候的人只想问有没有人帮忙看一下一个小洞。他先把袋子放到桌边，对画画的同伴说：“你告诉他挑哪一幅看。”画画的人把笔从耳后拿出来，站到桌前去。"
     ],
     "conceptName": "Positive youth development",
     "conceptNameZh": "积极青少年发展",
     "explanationParagraphs": [
-      "Positive youth development intentionally builds young people's strengths, agency, and contribution through supportive adult relationships, meaningful participation, skill development, safe opportunities, and enabling environments. It treats youth as partners rather than only as risks while retaining adult safeguarding responsibility. It complements prevention and specialist support without denying trauma, inequality, or danger or requiring every young person to succeed in one way."
+      "Positive youth development builds on young people’s abilities and interests by giving them meaningful opportunities and reliable adult support. At the table they can mend, welcome people or draw instructions. After seeing what they can actually do in one afternoon, they change the jobs they offer and the hours. An adult supports the work and keeps responsibility for resources and safety."
     ],
     "explanationParagraphsZh": [
-      "积极青少年发展通过支持性成人关系、有意义参与、技能培养、安全机会和有利环境，有意识地发展年轻人的优势、能动性与贡献。它把青年视为伙伴而非只是一组风险，同时保留成人的保护责任。该方法补充预防和专门支持，不否认创伤、不平等或危险，也不要求所有青年以同一种方式成功。"
+      "积极青少年发展从能力和兴趣出发，让年轻人和支持他们的成人一起完成实际有用的事。桌边有人会缝，有人愿意迎接新来的人，也有人擅于画图。第一天的实际情况使他们重定能接的活和开放时间。成人提供材料、监督、帮助与边界，决定不是全替年轻人做。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26283,11 +26505,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "给年轻人一个能用到自己本领、也能根据结果改决定的任务。",
+      "diagramTitle": "一张书袋修补桌怎样办起来",
+      "diagramSteps": [
+        "听一个真实需求",
+        "找不同的本领",
+        "定好角色和成人支持",
+        "看第一天的结果",
+        "由参与者改下一轮"
+      ],
+      "diagramStepNotes": [
+        "男生为自己断了提手的书袋来借线。",
+        "有人会缝，有人迎新，有人画说明。",
+        "年轻人挑愿意做的活，成人管材料、预算和求助。",
+        "两只袋子修完、线用掉一半，拉链超出本次能做的量。",
+        "让会修的人提供意见，缩小服务并改开放时间。"
+      ],
+      "mapping": [
+        "修补、迎新和画示意 → 用不同能力参与真实活动。",
+        "第一轮后换告示 → 青少年实际影响下一次做法。"
+      ],
+      "boundary": "并非每个人必须领头，退出或换任务也可以。成人仍负责保障安全和管理资源，需要专门的支持时应另外提供。",
+      "reflection": "青少年想在中心做玩具借还桌，工作人员已写好规则。怎样让青少年自己选一个实际责任、练一次、再根据反馈修改？哪些资源和边界仍由成人负责？"
+    },
+    "module": {
+      "intro": "Offer a real job where young people can use their strengths and change the plan after seeing how it works.",
+      "diagramTitle": "How the bag-mending table got going",
+      "diagramSteps": [
+        "Listen to an actual need",
+        "Make room for different strengths",
+        "Choose roles and agree adult support",
+        "Look at what happened the first day",
+        "Let the participants revise the next round"
+      ],
+      "diagramStepNotes": [
+        "A boy comes to borrow thread because the handle on his bag broke.",
+        "Some can mend, some can welcome visitors and others can illustrate what is possible.",
+        "Young people choose the jobs, with an adult managing resources and available to help.",
+        "They mend two bags, use half the thread and turn down a zip.",
+        "They ask a mender for advice, narrow the jobs and change the opening hours."
+      ],
+      "mapping": [
+        "Mending, explaining and drawing → Different ways to contribute to actual work.",
+        "Changing the sign after the first day → Young people influencing how it runs next time."
+      ],
+      "boundary": "Young people can contribute without having to lead and can change roles. Adults still have responsibilities for safety and resources, and for arranging additional help when it is needed.",
+      "reflection": "Young people want a toy lending table, but staff already have a plan. How could they choose a real task, learn from its first run and change the next one? Which resources and responsibilities should adults keep?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "East District Youth Centre covered its walls with prohibitions: no noise, no paint, no lingering, no tool room. Adults believed fewer risks would produce better young people. Yet the doors closed at five. Fourteen-year-old Xia Chuan and friends sheltered outside in rain until an argument sent a basketball through a window. The board proposed bars and another rule. The board had measured success by silence inside the building. It did not count how many young people stood outside after five or how often nearby shopkeepers asked them to move.\n\nNew director Lian required the group to help repair the damage, but also asked what the centre actually needed them for. Xia could repair bicycles, one friend designed posters, and another knew older residents nearby. The old programme had treated them as problems waiting to be prevented. It had offered no task in which their ability or contribution mattered. Xia brought a bent bicycle wheel to the meeting and straightened it while adults debated the bars. The repair took twenty minutes; the board had never asked him to show that skill.\n\nThe grant approval arrived beside the iron-bar quotation. The board left the broken window boarded and gave the money to a supervised programme designed by youth and adults, accepting complaints about being soft. Rain still dripped through a board seam into an old blue bucket. The youth group shaped hours and activities, learned budgeting, repair, communication, and conflict skills, and met consistent supportive adults. The tool room gained training, supervision, inventory, and clear boundaries. The cold room lost a hall booking. Young people accepted named duties; adults retained responsibility for supervision, protection, insurance, and safe equipment.\n\nSome participants needed additional support for trauma, poverty, discrimination, or immediate risk, and no one required every teenager to lead. Xia opened a weekly repair table and used its first earnings toward the window. The group disagreed over the mural, revised its plan, and presented the budget to the board. Young people gained voice through real responsibility rather than praise alone. The first repair table fixed only two bicycles and overspent on parts. Instead of declaring failure, the group reviewed prices and asked a local mechanic for guidance. The next week the account balanced.\n\nOn a rainy closing night, Xia counted the tools, locked the room, and returned the key to the staff box. He passed the repaired window, now painted with the group's bicycle design. The iron bars remained in the supplier's yard, their unpaid invoice clipped to the old list of prohibitions.",
-    "storyBodyZh": "东区青年中心墙上写满“不许喧哗、不许涂画、不许逗留、不许进工具房”。成年人相信风险越少，年轻人就会越好，中心却五点关门。十四岁的夏川和朋友只能在门外躲雨，一次争执中篮球撞碎窗户，管理会决定加铁栏和新禁令。管理会用楼内安静衡量成功，却没数五点后多少青年站在门外，也没数附近商家赶过他们多少次。\n\n新负责人连青要求他们参与修复，也问中心究竟需要年轻人做什么。夏川会修自行车，一名朋友擅长画海报，另一人熟悉附近老人。旧计划只把他们当作等待预防的问题，没有提供任何让能力与贡献真正有用的任务。会议中，夏川带来一只变形车轮，在成人争论铁栏时把它校正。修理只用二十分钟，管理会过去从未问他会什么。\n\n拨款批文送到时，旁边正放着铁栏报价单。管理会让破窗继续封板，把钱交给由青年与成人共同设计的有监督项目，也承担“太软弱”的批评。雨水仍从木板缝滴进一只旧蓝桶里。青年小组参与安排开放时间和活动，学习预算、修理、沟通与冲突处理，并有稳定支持性成人；工具房增加培训、监督、清点和边界。冰冷的封板房间失去一场场地租用。年轻人承担具名任务，成人仍负责监督、保护、保险与安全设备。\n\n部分成员仍需针对创伤、贫困、歧视或即时危险的专门支持，也没人要求每个青少年都当领袖。夏川开设每周修车桌，把第一笔收入用于窗户。小组对壁画有分歧，重做方案，再向管理会解释预算。发言权来自真实责任，不只来自称赞。第一次修车桌只修两辆，还超支买零件。小组没有宣布失败，而是复核价格，请本地技师指导；下一周账目才平。\n\n一个雨夜关门时，夏川清点工具、锁门，把钥匙放回员工盒。他经过已修好的窗，玻璃上画着小组的自行车图案。铁栏仍在供应商院里，未付款发票夹在旧禁令清单上。",
-    "explanation": "Positive youth development intentionally builds young people's strengths, agency, and contribution through supportive adult relationships, meaningful participation, skill development, safe opportunities, and enabling environments. It treats youth as partners rather than only as risks while retaining adult safeguarding responsibility. It complements prevention and specialist support without denying trauma, inequality, or danger or requiring every young person to succeed in one way.",
-    "explanationZh": "积极青少年发展通过支持性成人关系、有意义参与、技能培养、安全机会和有利环境，有意识地发展年轻人的优势、能动性与贡献。它把青年视为伙伴而非只是一组风险，同时保留成人的保护责任。该方法补充预防和专门支持，不否认创伤、不平等或危险，也不要求所有青年以同一种方式成功。"
+    "storyBody": "There was an empty table by the window at the youth centre, and a fresh list of rules on the wall. The rain had just stopped when Dana saw a boy outside the glass door carrying a bag by its broken handle. He said he knew how to sew, but had no thread at home. He’d only come to borrow some.\n\nThe boy said a few of his friends had bags to fix too. Dana gathered them by the window and asked if they’d like to use the table on a Saturday. They could choose which jobs to take and when to open. The boy who’d come for thread knew how to sew. Another wanted to welcome newcomers, and someone else drew little pictures of the repairs they could do. Dana said she’d look after the budget and materials. They could come to her about jobs they didn’t know how to do. The group wrote “Bag Mending on Saturday” and put the sign in the window.\n\nOn the first afternoon, someone brought a bag with two tears and a broken zip. By closing time they had mended two bags and used half the thread. They turned down the zip and spent half an hour talking to a local mender. They decided to take only a few kinds of small tears, with room for people to switch jobs. Before the next Saturday they drew what they could mend on a new sign and set hours they could cover. Dana helped them work out how much to keep in stock.\n\nThe boy came back with his own bag and two boxes of thread. Someone waiting wanted to know if they could help with a little hole. The boy put his bag by the table. “Can you show him which picture to look at?” he asked the young artist. The artist took the pencil from behind their ear and stepped up to the table.",
+    "storyBodyZh": "青少年活动室窗边有一张空桌，墙上新贴了一纸规则。雨刚停，徐宁看见一个男生拎着断了提手的书袋站在玻璃门外。他说他会缝，可他家没有线。他本来只是来借线。\n\n男生说同伴也有袋子想修。徐宁把几个人叫到窗边，问他们想不想把这张桌用起来，周六试开一下午。时间和愿意接的活由他们商量。借线的男生会缝，有人愿意迎接新来的人，还有人把能补的破口画成几幅小图。徐宁说预算和材料由她看着，接到不会的活先来找她。那几个人在纸牌上写了“周六修书袋”，贴到窗边。\n\n头一天下午，有人带着一只袋子来，两处破口，拉链也坏了。他们到关门只补好两只袋子，线也用完了一半。几个人没答应修那个拉链，请来熟悉修补的店员聊了半小时，才决定只接几种小破口，愿意做哪一项也可改。第二个周六前，他们自己把能做的画到新招牌上，换了一段更容易守住的开放时间。徐宁同时帮他们重算要留的材料。\n\n那个男生带着自己的书袋又来了，这次带了两盒线。等候的人只想问有没有人帮忙看一下一个小洞。他先把袋子放到桌边，对画画的同伴说：“你告诉他挑哪一幅看。”画画的人把笔从耳后拿出来，站到桌前去。",
+    "explanation": "Positive youth development builds on young people’s abilities and interests by giving them meaningful opportunities and reliable adult support. At the table they can mend, welcome people or draw instructions. After seeing what they can actually do in one afternoon, they change the jobs they offer and the hours. An adult supports the work and keeps responsibility for resources and safety.",
+    "explanationZh": "积极青少年发展从能力和兴趣出发，让年轻人和支持他们的成人一起完成实际有用的事。桌边有人会缝，有人愿意迎接新来的人，也有人擅于画图。第一天的实际情况使他们重定能接的活和开放时间。成人提供材料、监督、帮助与边界，决定不是全替年轻人做。"
   },
   {
     "id": "0923-ecological-systems-perspective",
@@ -26296,35 +26566,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0923",
     "fieldTitle": "Social work and counselling",
     "fieldTitleZh": "社会工作与咨询",
-    "title": "The Girl Who Was Twenty Minutes Late Every Day",
-    "titleZh": "每天迟到二十分钟的女孩",
-    "summary": "A school treats a girl's lateness as an attitude problem until a social worker walks her morning route and finds childcare and bus timetables trapping her in the same twenty minutes.",
-    "summaryZh": "学校把女孩的迟到归为态度问题，直到社工陪她走了一次早晨的路，发现托儿所和公交表把她困在同一段时间里。",
+    "title": "Maya’s Empty Place at the Table",
+    "titleZh": "桌边空着的那个位置",
+    "summary": "Jo has sent the start time twice. When Maya gets to the library, the other prints are hanging above the sink again.",
+    "summaryZh": "阿乔已经发过两次开始时间。周宁进门时，别人印好的画又挂起来了。",
     "storyParagraphs": [
-      "Fifteen-year-old Lin Kui arrived about twenty minutes late each day. Her teacher made an alarm chart, lectured her about responsibility, and removed activity points. Kui promised improvement and still entered after the first lesson. The school labelled her unmotivated before anyone travelled the route between her bed and classroom.",
-      "A social worker joined one morning. Kui's father had not returned from night work; she prepared her younger brother and waited for childcare to open at 7:30. A recent bus cut made the next connection late by design. Kui hid the situation because she feared that describing family difficulty would separate them. The alarm chart measured only the first action in a chain she did not control alone.",
-      "The teacher doubled the penalty after another late week. Kui then stopped entering class at all when the bell had rung, spending first period in a stairwell to avoid public remarks. A personal correction had created a second problem inside the school. Her brother's childcare receipt and the bus timetable remained folded behind the untouched alarm chart. The janitor found her there and filed a safety report. The teacher's stricter rule had reduced visible lateness by moving it behind a stairwell door.",
-      "The public penalty notice was already on the wall. That day, the school took it down in front of the class, temporarily adjusted first-period check-in, and arranged missed learning while still giving Kui named responsibilities. Childcare explored an earlier reception option, transport planners received route evidence, and her father approached his employer about shifts. Kui helped shape the plan, prepared bags at night, and sent a message when conditions changed.",
-      "No single service promised to solve the family. Changes at one level affected the others: an earlier bus meant little if childcare stayed closed, while a new work shift altered who could escort the child. Peers, school climate, income, institutions, policy, and changes over time could carry risk or support. Kui's own choices remained part of the plan without being treated as the entire cause.",
-      "The transport agency first rejected the extra trip as a low-ridership expense. The school presented combined demand from students, clinic staff, and workers. A trial morning service began, but the team kept reviewing cost and access rather than declaring the person fixed. Kui arrived on time most days; on one family emergency she still used the agreed message and support. During the trial, one bus ran empty on a holiday. Planners corrected the calendar rather than using that trip to cancel the entire route.",
-      "On the first permanent bus morning, Kui reached school five minutes early. She did not collect a late slip. She removed the six-month alarm chart from her bag and folded it around the old childcare receipt and cancelled timetable, then handed the packet to the social worker."
+      "By the time Maya came in, the prints were hanging over the sink. Her own card was still blank. Jo had saved her a place at the library print club and had sent her the start time twice. “Do you get those messages?” Maya unlocked her phone. Jo could see both of them above a photo of the new bus timetable.",
+      "Maya picked up her little brother from his after-school group. She stayed with him until her mother got home from work. The bus she used to catch to the library had been taken off the timetable. The next one got her there at five past five. The group inked the blocks at quarter to five.",
+      "Maya and Jo spread the club times and the bus times out next to each other. Maya’s aunt could take her brother home on some Tuesdays, depending on her shift. She couldn’t help the following week. Jo asked the group if they could cut paper first and wait until ten past five to open the ink. Two members had to rearrange how they shared the paper cutter. Maya offered to send through her sketch before she got on the bus, so the materials for her print could be set aside.",
+      "The next Tuesday, Maya took the same bus. She walked in as Jo took the lid off the ink. Her sketch was clipped above the blocks. She pulled down the paper they’d cut for her and chose a colour while the others finished their sheets."
     ],
     "storyParagraphsZh": [
-      "十五岁的林葵每天迟到约二十分钟。班主任给她闹钟表、讲责任、扣活动分；林葵每次答应，第二天仍在第一节后进门。学校先把她写成缺乏动机，没有人走过她从床边到教室的路。",
-      "社工陪她过一个早晨。父亲夜班未归，她先照顾弟弟，等托儿所七点半开门；公交刚削减，下一班按时刻必然迟到。林葵怕说出家庭困难会让姐弟分开，只把训话听完。闹钟表只测到了这条链上第一个动作。",
-      "又一周迟到后，老师加倍处罚。此后只要铃已响，林葵干脆不进教室，躲在楼梯间避开公开评论。针对个人的纠正，在学校内部制造了第二个问题。弟弟托儿收据和公交表仍折在未用的闹钟表后。清洁员在那里找到她并提交安全报告。更严规则只是把看得见的迟到移到楼梯门后。",
-      "公开处罚通知已经贴上墙。学校当天当众把它取下，临时调整第一节签到并安排补课，仍给林葵写明应负责任；托儿所寻找更早接收，交通部门收到线路证据，父亲也同雇主谈班次。林葵参与制定计划，前夜整理书包，情况变化时发消息。",
-      "没有一家服务承诺独自解决。一个层面的变化会碰到另一个：公交早开而托儿所不开，仍然无用；父亲换班又会改变谁送孩子。同伴、学校文化、收入、机构、政策和时间变化都可能提供压力或支持。林葵的选择仍在计划里，却不再承担全部原因。",
-      "交通部门起初以客流低拒绝增班，学校汇总学生、诊所员工和工人需求，争取到早车试行。团队继续复核费用与可及，没有宣布“这个人已经修好”。林葵多数日子准时，一次家庭突发时仍使用约定消息与支持。试行中，一班车在假日空跑。规划人员修正日历，没有拿这一趟取消整条路线。",
-      "早班车正式保留那天，林葵提前五分钟到校，没有领取迟到条。她从书包抽出用了半年的闹钟表，把旧托儿收据和取消班次表折在里面，交给社工。"
+      "周宁进门时，印好的画已经挂在水槽上方，她那张纸还空着。阿乔一直给她留着图书馆版画小组的位置，已经把开始时间发给她两次了。“消息收到了吗？”周宁打开手机。两条消息都在，下面还有一张新公交时刻表的照片。",
+      "放学后周宁要去托管班接弟弟，陪他等妈妈下班回家。她原先去图书馆坐的那班车撤掉了。下一班到图书馆是五点零五分，小组四点四十五分就要给版上墨。",
+      "两人把版画小组的安排和公交时刻摆在一块。有几个周二，姨妈下班早就能接弟弟，下周她却排不开。阿乔问小组的人，能不能先裁纸，等到五点十分再开墨。两个共用裁纸机的人要重排一下。周宁说她可以在上车前先把自己的草图发过来，请大家留出她要用的纸。",
+      "下个周二，周宁还是坐的那班车。她进门时，阿乔刚把墨盒的盖子打开。她的草图夹在版画台上方。她拿下大家帮她裁好的纸，趁大家还在剪各自的纸，先挑了一个颜色。"
     ],
     "conceptName": "Ecological systems perspective",
     "conceptNameZh": "生态系统视角",
     "explanationParagraphs": [
-      "An ecological systems perspective places a person within interacting family, peer, school, work, community, institutional, policy, and time contexts. It traces risks, resources, and feedback across levels and locates action where it can operate. It does not deny agency or responsibility or blame everything on environment; it explains why individual change alone may be insufficient and how interventions across levels can support or conflict."
+      "An ecological systems perspective looks at how the settings around a person affect one another. Maya waits with her brother until her mother gets home. Once the bus timetable changes, she gets to the library at five past five even when she leaves on time. The print club inks its blocks at quarter to five. Those arrangements together leave her missing the first print.",
+      "The club prepares paper before inking, so Maya can still travel on the same bus and join the first print. She sends her sketch ahead so they have her materials ready. Help from her aunt is another option on the days her aunt’s shift allows it."
     ],
     "explanationParagraphsZh": [
-      "生态系统视角把个人置于相互作用的家庭、同伴、学校、工作、社区、机构、政策与时间变化中，追踪各层次的风险、资源和反馈，并把行动放到合适位置。它不否认个人能动性或责任，也不把一切归咎环境；其价值在于解释为什么只改变个人可能不足，以及多层干预如何彼此支持或冲突。"
+      "生态系统视角把人放在相互影响的生活环境中理解。周宁要陪弟弟等妈妈下班。原先那班车撤掉以后，她按时出门也要五点零五分才到。小组四点四十五分开墨，三件事接在一起，她每次都错过开印。",
+      "调一下小组的先后，把裁纸放前面，给仍坐同一班车的周宁留出参加第一次印刷的机会。周宁也把草图提前发出来，让小组能留好材料。姨妈有时能帮忙，班次又会决定哪天能这样做。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26334,11 +26600,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "顺着她从托管班到版画桌边的路，把几个时刻放到一起。",
+      "diagramTitle": "为什么记得时间还是赶不上",
+      "diagramSteps": [
+        "找出放学后的安排",
+        "核对公交和小组时刻",
+        "在能调整的位置重新排",
+        "边做边看条件有没有变"
+      ],
+      "diagramStepNotes": [
+        "周宁先陪弟弟，等妈妈下班才能走。",
+        "新班次到图书馆是五点零五分，原来的上墨时间是四点四十五分。",
+        "小组先裁纸，十过五点再开墨。周宁提前发草图，大家能留出纸。",
+        "这一次她仍坐同一班车，进门时刚好开墨。姨妈能不能帮忙要看具体周二。"
+      ],
+      "mapping": [
+        "照看弟弟与家里工作时间 → 家庭安排。",
+        "公交时刻变化 → 社区服务改变能做到的事。",
+        "小组开始顺序与草图 → 团体和个人都能调整的行动。"
+      ],
+      "boundary": "这个调整让周宁赶上了所写的一次活动。路线、家庭安排和其他成员的需要还会变，继续核对这些条件比一次到场更有信息。",
+      "reflection": "一个合唱团的成员常赶不上开头。她的轮班时间、接送的人和练习顺序可能都有关。怎样问清这些因素是怎样连起来的？哪些地方可以和她一起商量？"
+    },
+    "module": {
+      "intro": "Follow Maya from her brother’s after-school group to the print table and line up the times.",
+      "diagramTitle": "Why remembering the start time is only part of getting there",
+      "diagramSteps": [
+        "Check the after-school arrangements",
+        "Put the bus and club times together",
+        "Change the part the club and Maya can change",
+        "See what happens and keep checking conditions"
+      ],
+      "diagramStepNotes": [
+        "Maya stays with her brother until their mother gets home.",
+        "The next bus gets Maya to the library after the club inks the blocks.",
+        "The club cuts paper first and opens the ink at ten past five. Maya sends her sketch ahead.",
+        "She takes the same bus and joins the printing. Her aunt’s availability still depends on her shift."
+      ],
+      "mapping": [
+        "Her brother’s care and the family’s shifts → What Maya can do before leaving.",
+        "A change in the bus timetable → A change in the options available to get there.",
+        "Club schedule and the sketch → Actions the group and Maya can take together."
+      ],
+      "boundary": "The new sequence works for this visit. Bus times, family arrangements and other members’ needs can change, so the conditions matter when assessing the change over time.",
+      "reflection": "A choir member often misses the first song. Her shift, her ride and the rehearsal order may all matter. What could you ask to see how they fit together, and which arrangements could the choir and the member discuss?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Fifteen-year-old Lin Kui arrived about twenty minutes late each day. Her teacher made an alarm chart, lectured her about responsibility, and removed activity points. Kui promised improvement and still entered after the first lesson. The school labelled her unmotivated before anyone travelled the route between her bed and classroom.\n\nA social worker joined one morning. Kui's father had not returned from night work; she prepared her younger brother and waited for childcare to open at 7:30. A recent bus cut made the next connection late by design. Kui hid the situation because she feared that describing family difficulty would separate them. The alarm chart measured only the first action in a chain she did not control alone.\n\nThe teacher doubled the penalty after another late week. Kui then stopped entering class at all when the bell had rung, spending first period in a stairwell to avoid public remarks. A personal correction had created a second problem inside the school. Her brother's childcare receipt and the bus timetable remained folded behind the untouched alarm chart. The janitor found her there and filed a safety report. The teacher's stricter rule had reduced visible lateness by moving it behind a stairwell door.\n\nThe public penalty notice was already on the wall. That day, the school took it down in front of the class, temporarily adjusted first-period check-in, and arranged missed learning while still giving Kui named responsibilities. Childcare explored an earlier reception option, transport planners received route evidence, and her father approached his employer about shifts. Kui helped shape the plan, prepared bags at night, and sent a message when conditions changed.\n\nNo single service promised to solve the family. Changes at one level affected the others: an earlier bus meant little if childcare stayed closed, while a new work shift altered who could escort the child. Peers, school climate, income, institutions, policy, and changes over time could carry risk or support. Kui's own choices remained part of the plan without being treated as the entire cause.\n\nThe transport agency first rejected the extra trip as a low-ridership expense. The school presented combined demand from students, clinic staff, and workers. A trial morning service began, but the team kept reviewing cost and access rather than declaring the person fixed. Kui arrived on time most days; on one family emergency she still used the agreed message and support. During the trial, one bus ran empty on a holiday. Planners corrected the calendar rather than using that trip to cancel the entire route.\n\nOn the first permanent bus morning, Kui reached school five minutes early. She did not collect a late slip. She removed the six-month alarm chart from her bag and folded it around the old childcare receipt and cancelled timetable, then handed the packet to the social worker.",
-    "storyBodyZh": "十五岁的林葵每天迟到约二十分钟。班主任给她闹钟表、讲责任、扣活动分；林葵每次答应，第二天仍在第一节后进门。学校先把她写成缺乏动机，没有人走过她从床边到教室的路。\n\n社工陪她过一个早晨。父亲夜班未归，她先照顾弟弟，等托儿所七点半开门；公交刚削减，下一班按时刻必然迟到。林葵怕说出家庭困难会让姐弟分开，只把训话听完。闹钟表只测到了这条链上第一个动作。\n\n又一周迟到后，老师加倍处罚。此后只要铃已响，林葵干脆不进教室，躲在楼梯间避开公开评论。针对个人的纠正，在学校内部制造了第二个问题。弟弟托儿收据和公交表仍折在未用的闹钟表后。清洁员在那里找到她并提交安全报告。更严规则只是把看得见的迟到移到楼梯门后。\n\n公开处罚通知已经贴上墙。学校当天当众把它取下，临时调整第一节签到并安排补课，仍给林葵写明应负责任；托儿所寻找更早接收，交通部门收到线路证据，父亲也同雇主谈班次。林葵参与制定计划，前夜整理书包，情况变化时发消息。\n\n没有一家服务承诺独自解决。一个层面的变化会碰到另一个：公交早开而托儿所不开，仍然无用；父亲换班又会改变谁送孩子。同伴、学校文化、收入、机构、政策和时间变化都可能提供压力或支持。林葵的选择仍在计划里，却不再承担全部原因。\n\n交通部门起初以客流低拒绝增班，学校汇总学生、诊所员工和工人需求，争取到早车试行。团队继续复核费用与可及，没有宣布“这个人已经修好”。林葵多数日子准时，一次家庭突发时仍使用约定消息与支持。试行中，一班车在假日空跑。规划人员修正日历，没有拿这一趟取消整条路线。\n\n早班车正式保留那天，林葵提前五分钟到校，没有领取迟到条。她从书包抽出用了半年的闹钟表，把旧托儿收据和取消班次表折在里面，交给社工。",
-    "explanation": "An ecological systems perspective places a person within interacting family, peer, school, work, community, institutional, policy, and time contexts. It traces risks, resources, and feedback across levels and locates action where it can operate. It does not deny agency or responsibility or blame everything on environment; it explains why individual change alone may be insufficient and how interventions across levels can support or conflict.",
-    "explanationZh": "生态系统视角把个人置于相互作用的家庭、同伴、学校、工作、社区、机构、政策与时间变化中，追踪各层次的风险、资源和反馈，并把行动放到合适位置。它不否认个人能动性或责任，也不把一切归咎环境；其价值在于解释为什么只改变个人可能不足，以及多层干预如何彼此支持或冲突。"
+    "storyBody": "By the time Maya came in, the prints were hanging over the sink. Her own card was still blank. Jo had saved her a place at the library print club and had sent her the start time twice. “Do you get those messages?” Maya unlocked her phone. Jo could see both of them above a photo of the new bus timetable.\n\nMaya picked up her little brother from his after-school group. She stayed with him until her mother got home from work. The bus she used to catch to the library had been taken off the timetable. The next one got her there at five past five. The group inked the blocks at quarter to five.\n\nMaya and Jo spread the club times and the bus times out next to each other. Maya’s aunt could take her brother home on some Tuesdays, depending on her shift. She couldn’t help the following week. Jo asked the group if they could cut paper first and wait until ten past five to open the ink. Two members had to rearrange how they shared the paper cutter. Maya offered to send through her sketch before she got on the bus, so the materials for her print could be set aside.\n\nThe next Tuesday, Maya took the same bus. She walked in as Jo took the lid off the ink. Her sketch was clipped above the blocks. She pulled down the paper they’d cut for her and chose a colour while the others finished their sheets.",
+    "storyBodyZh": "周宁进门时，印好的画已经挂在水槽上方，她那张纸还空着。阿乔一直给她留着图书馆版画小组的位置，已经把开始时间发给她两次了。“消息收到了吗？”周宁打开手机。两条消息都在，下面还有一张新公交时刻表的照片。\n\n放学后周宁要去托管班接弟弟，陪他等妈妈下班回家。她原先去图书馆坐的那班车撤掉了。下一班到图书馆是五点零五分，小组四点四十五分就要给版上墨。\n\n两人把版画小组的安排和公交时刻摆在一块。有几个周二，姨妈下班早就能接弟弟，下周她却排不开。阿乔问小组的人，能不能先裁纸，等到五点十分再开墨。两个共用裁纸机的人要重排一下。周宁说她可以在上车前先把自己的草图发过来，请大家留出她要用的纸。\n\n下个周二，周宁还是坐的那班车。她进门时，阿乔刚把墨盒的盖子打开。她的草图夹在版画台上方。她拿下大家帮她裁好的纸，趁大家还在剪各自的纸，先挑了一个颜色。",
+    "explanation": "An ecological systems perspective looks at how the settings around a person affect one another. Maya waits with her brother until her mother gets home. Once the bus timetable changes, she gets to the library at five past five even when she leaves on time. The print club inks its blocks at quarter to five. Those arrangements together leave her missing the first print.\n\nThe club prepares paper before inking, so Maya can still travel on the same bus and join the first print. She sends her sketch ahead so they have her materials ready. Help from her aunt is another option on the days her aunt’s shift allows it.",
+    "explanationZh": "生态系统视角把人放在相互影响的生活环境中理解。周宁要陪弟弟等妈妈下班。原先那班车撤掉以后，她按时出门也要五点零五分才到。小组四点四十五分开墨，三件事接在一起，她每次都错过开印。\n\n调一下小组的先后，把裁纸放前面，给仍坐同一班车的周宁留出参加第一次印刷的机会。周宁也把草图提前发出来，让小组能留好材料。姨妈有时能帮忙，班次又会决定哪天能这样做。"
   },
   {
     "id": "0923-therapeutic-alliance",
@@ -26347,33 +26659,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0923",
     "fieldTitle": "Social work and counselling",
     "fieldTitleZh": "社会工作与咨询",
-    "title": "The Client Who Missed the Third Session",
-    "titleZh": "第三次没有来的来访者",
-    "summary": "A therapist follows the most suitable manual carefully, but the client disappears before session three because they never agreed what they were trying to solve together.",
-    "summaryZh": "咨询师严格执行最合适的手册，来访者却在第三次会谈消失，因为两人从未说清究竟要一起解决什么。",
+    "title": "The Fold He Came For",
+    "titleZh": "他是来改裤脚的",
+    "summary": "Another row of fabric strips is ready and Mo misses his third slot. When he comes back, he wants the trousers he brought in.",
+    "summaryZh": "又一排练习布摆好了，莫林第三次却没来。他回来是想拿那条一直没改好的裤子。",
     "storyParagraphs": [
-      "Counsellor Su Yao prepared an evidence-based insomnia programme for Meng Chuan. She followed the manual, asked structured questions, and assigned records. Meng nodded at each instruction but completed little. Su interpreted silence as resistance and explained the rationale in greater detail at the second meeting. At the third appointment, his chair remained empty. Su had promised her supervisor that the manual would improve completion rates. She kept a neat stack of untouched forms on the table and entered Meng's absences as missed compliance targets.",
-      "The receptionist reached him only after two calls. Meng said the sessions felt like school discipline. His urgent goal was keeping a night-shift job, and he did not understand how the forms helped him function before work. A question about family had crossed a boundary for him, but he had not felt able to say so. A potentially appropriate technique had never become a shared task. Meng had used unpaid leave for the sessions. The family question followed a night when he had nearly lost his shift; he left feeling that the counsellor's curiosity mattered more than his job.",
-      "Su held the noncompliance stamp above the file, then returned it to the drawer and used a billable treatment slot to invite Meng back. She began without defending herself and acknowledged moving too quickly. Meng wanted first to improve sleep before shifts, not discuss every part of his history. They negotiated a goal, selected a feasible task, explained its purpose, and preserved his right to decline or revise. The repair session did not count toward the clinic's quota. Su accepted a lower productivity score and wrote the rupture in supervision notes instead of hiding it.",
-      "The relationship did not become friendship or a promise that talking alone would cure insomnia. Su retained professional limits, competence, consent, evidence, and safety responsibilities. She checked whether goals still matched, tasks remained usable, and trust had been injured again. When one record felt burdensome, they changed the format rather than quietly abandoning the plan.",
-      "Meng missed another exercise during a difficult work week but attended and said so. The pair reviewed the obstacle instead of repeating the first pattern. Progress remained uneven, and neither claimed that agreement guaranteed outcome. The repaired collaboration allowed relevant care to be used and evaluated rather than leaving a correct manual unopened. Su reviewed that disclosure with her supervisor so the adjustment remained clinically accountable rather than becoming an unexamined favour.",
-      "At the fourth meeting, Meng dragged the formerly empty chair away from the wall and placed it nearer the table. He did not sit beside Su. The distance shortened by one floor tile, and the untouched stack of old forms remained on the far corner."
+      "Nell had set out a fresh row of fabric strips for Mo to practise on. It was their third slot at the community centre sewing table. Mo’s chair stayed empty. Near closing time Nell lifted the pair of trousers he’d left under it. The pins were still in both cuffs.",
+      "Mo came back just as she was putting the trousers into a bag. “I need these for my niece’s concert.” Nell asked about practising a longer seam first. He put his hand on the bag. “I wasn’t sure when we’d get to these. I thought I had to finish all that other sewing before I could ask.”",
+      "Nell pulled the bag back onto the table. “I should have asked what you came in to do.” Mo wanted to know where to put the fold so he could turn up the trousers himself afterwards. They had twenty minutes left. They agreed to practise the fold once on a scrap and check one cuff together before the table closed. “Tell me if I go past what you want to do today,” Nell said.",
+      "When Nell started to move a pin, Mo asked her to stop. He showed her where he wanted the bottom of the trousers to sit. Nell waited while he put the pin in there himself. He chose another short slot before Saturday. On the outside of the bag he wrote the word “Hem.”"
     ],
     "storyParagraphsZh": [
-      "咨询师苏遥为失眠来访者孟川准备了有证据支持的方案。她按手册提问、布置记录，孟川每次点头，却很少完成。苏遥把沉默理解成抗拒，第二次讲得更详细。第三次预约，他的椅子一直空着。苏遥曾向督导保证手册能提高完成率。她把未动表格整齐叠在桌上，把孟川缺席记成未达依从目标。",
-      "前台打两次电话才联系上。孟川说会谈像学校训话；他最急的是保住夜班工作，也不明白表格如何帮助上班前的状态。一次家庭追问越过了他的边界，他却没觉得自己能说。可能合适的技术，从未成为双方共同任务。孟川用无薪假来会谈。家庭问题出现在他差点丢班之后，他离开时觉得咨询师的好奇比自己的工作更重要。",
-      "苏遥把“不配合”的印章悬在档案上方，随后收回抽屉，拿一个收费时段邀请孟川回来。她没有先辩护，承认推进过快。孟川希望先改善夜班前入睡，不想立即谈全部经历。两人重商目标，选定可行任务，解释理由，也保留拒绝与修改权。修复会谈不计入机构治疗额度。苏遥接受较低产能评分，把裂痕写进督导记录，没有藏起。",
-      "关系没有因此变成友谊，也没有承诺只靠谈话治好失眠。苏遥仍保留专业边界、能力、同意、证据与安全责任，并持续检查目标是否一致、任务能否使用、信任是否再次受伤。一项记录太重，他们便改格式，没有悄悄丢掉方案。",
-      "一个艰难工作周里，孟川又没完成练习，却仍赴约并如实说出。两人检查阻碍，没有重演最初模式。进展仍不均匀，没人声称达成共识就保证结果；修复后的合作让相关照护可以被实际使用和评估，而非让正确手册一直合着。苏遥同督导复核这次说明，让调整仍具专业问责，不变成未经检查的人情。",
-      "第四次见面，孟川把曾经靠墙的空椅拖近桌边，没有坐到苏遥旁边。距离只缩短一块地砖，旧表格仍整叠放在最远桌角。"
+      "苏宁在桌上给莫林摆好一排新的布条。这是他们在社区中心缝补桌上约的第三次。椅子一直空着。快收桌时，苏宁拿起他留下的裤子。两只裤脚上的针还扎在原处。",
+      "莫林回来时，她刚把裤子装进袋里。“我得穿着它去看侄女演出。”苏宁问要不要先练一遍长线。莫林把手搭到袋口上。“我也不知道几时轮得到这条裤子。以为前面那些都得学完才好问。”",
+      "苏宁把袋子又放回桌面：“我应该先问你是来做什么的。”莫林只想知道裤脚的折线放在哪儿，回去好自己缝。离收桌还有二十分钟，他们说好先拿废布折一次，再一起看一只裤脚。苏宁说：“要是我讲到你今天用不着的地方，你可以叫我停一下。”",
+      "苏宁伸手要换一根针的位置时，莫林请她先停一下。他指给她看裤子想留到哪里。苏宁等他自己把那根针插好。他选了星期六之前还能用的短时段，在袋子外面写了两个字：“裤脚”。"
     ],
     "conceptName": "Therapeutic alliance",
     "conceptNameZh": "治疗联盟",
     "explanationParagraphs": [
-      "A therapeutic alliance consists of shared goals, agreed tasks, and a collaborative bond of trust and respect. It requires continuing review, and misaligned goals, unclear tasks, or relational ruptures can be addressed through acknowledgement and repair. It is not friendship and cannot constitute adequate treatment alone. Competence, evidence, boundaries, consent, and safety remain necessary, while alliance shapes participation, persistence, and how treatment is implemented together."
+      "The therapeutic alliance refers to collaboration in care around shared goals, agreed tasks and a relationship with enough trust and respect to raise concerns. The sewing table illustrates those three parts. Nell set out drills and Mo wanted to know how to turn up his trousers before the concert. His nods left the actual goal and tasks unresolved.",
+      "Nell acknowledges that she needed to ask and they agree on a fold on scrap and a check of one cuff in the time they have. When Mo asks Nell to stop, she waits and lets him show what he wants. He can bring his own view back into the work."
     ],
     "explanationParagraphsZh": [
-      "治疗联盟由共同目标、商定任务以及信任与尊重的合作联结构成。联盟需要持续检查，目标错位、任务不明或关系受伤时，可通过承认和修复恢复合作。它不是友谊，也不能单独构成充分治疗；专业能力、证据、边界、同意与安全仍然必要，但联盟会影响参与、坚持和治疗如何被共同实施。"
+      "治疗联盟通常指实际照护中的三方面合作。双方对目标有共识，同意用哪些任务去达成它，还有足够的信任和尊重来说明遇到的问题。缝补桌是一个日常类比。苏宁原来安排练直线，莫林其实想在演出前弄清怎么改裤脚。他一直点头，目标和任务还没有谈拢。",
+      "苏宁承认自己应该先问，并和他按剩余时间约定拿废布折一次、一起看一只裤脚。莫林请她停一停，苏宁真的等他。这让他能继续提出自己的需要。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26383,11 +26693,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "目标、要做的事、能不能开口提意见，各在什么时候变了？",
+      "diagramTitle": "缝补桌上怎么重新谈妥",
+      "diagramSteps": [
+        "从空椅子看见合作停住",
+        "把自己真正要做的事说明白",
+        "按目标约好一段能做完的任务",
+        "尊重对方中途说停"
+      ],
+      "diagramStepNotes": [
+        "练习布已经摆好，莫林却没来第三次。",
+        "苏宁承认还没问清。莫林想为周六的演出改裤脚。",
+        "二十分钟里先用废布做一个折，再一起看一只裤脚。",
+        "莫林说想把针放另一处，苏宁等他自己调整。他另外选了下一次时间。"
+      ],
+      "mapping": [
+        "演出前会自己改裤脚 → 共同说清的目标。",
+        "废布上的一个折和一只裤脚 → 和目标相连、双方同意的任务。",
+        "请停下来也能得到回应 → 信任和尊重看得见的表现。"
+      ],
+      "boundary": "故事用日常协作说明三方面。专业照护还需要相应能力、证据、知情同意与边界，合作本身无法保证结果。",
+      "reflection": "一位图书馆工作人员帮读者做家庭相册，读者以为得先学完整的排版课才好提自己的请求。聊一聊怎样重订目标和任务，另举一个能看出对方敢提出异议的细节。"
+    },
+    "module": {
+      "intro": "Watch how the goal, the task and permission to speak up change.",
+      "diagramTitle": "Getting back to work at the sewing table",
+      "diagramSteps": [
+        "Notice that their work has stalled",
+        "Say what each person thought the meeting was for",
+        "Agree on a task that fits the goal",
+        "Make room to speak up while doing it"
+      ],
+      "diagramStepNotes": [
+        "Nell has more practice strips ready and Mo misses the slot.",
+        "Mo wants to turn up the trousers before Saturday. Nell acknowledges she should have asked.",
+        "They have twenty minutes and agree to practise a fold once and check one cuff.",
+        "Mo asks her to pause and shows where he wants the hem. She waits and he chooses another short slot."
+      ],
+      "mapping": [
+        "Turn up the trousers for the concert → Shared goal.",
+        "A fold on scrap and one cuff → Agreed task that serves the goal.",
+        "Being able to ask Nell to stop → Trust and respect shown in the work."
+      ],
+      "boundary": "The sewing example illustrates the relationship. In professional care, collaboration works alongside competent practice, evidence, informed consent and boundaries. It does not guarantee an outcome.",
+      "reflection": "A library worker is helping someone make a family album. The person thinks they must first finish a whole course in page layout before asking for the help they need. How could they agree on the goal and a task? What would show that the person feels able to disagree?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Counsellor Su Yao prepared an evidence-based insomnia programme for Meng Chuan. She followed the manual, asked structured questions, and assigned records. Meng nodded at each instruction but completed little. Su interpreted silence as resistance and explained the rationale in greater detail at the second meeting. At the third appointment, his chair remained empty. Su had promised her supervisor that the manual would improve completion rates. She kept a neat stack of untouched forms on the table and entered Meng's absences as missed compliance targets.\n\nThe receptionist reached him only after two calls. Meng said the sessions felt like school discipline. His urgent goal was keeping a night-shift job, and he did not understand how the forms helped him function before work. A question about family had crossed a boundary for him, but he had not felt able to say so. A potentially appropriate technique had never become a shared task. Meng had used unpaid leave for the sessions. The family question followed a night when he had nearly lost his shift; he left feeling that the counsellor's curiosity mattered more than his job.\n\nSu held the noncompliance stamp above the file, then returned it to the drawer and used a billable treatment slot to invite Meng back. She began without defending herself and acknowledged moving too quickly. Meng wanted first to improve sleep before shifts, not discuss every part of his history. They negotiated a goal, selected a feasible task, explained its purpose, and preserved his right to decline or revise. The repair session did not count toward the clinic's quota. Su accepted a lower productivity score and wrote the rupture in supervision notes instead of hiding it.\n\nThe relationship did not become friendship or a promise that talking alone would cure insomnia. Su retained professional limits, competence, consent, evidence, and safety responsibilities. She checked whether goals still matched, tasks remained usable, and trust had been injured again. When one record felt burdensome, they changed the format rather than quietly abandoning the plan.\n\nMeng missed another exercise during a difficult work week but attended and said so. The pair reviewed the obstacle instead of repeating the first pattern. Progress remained uneven, and neither claimed that agreement guaranteed outcome. The repaired collaboration allowed relevant care to be used and evaluated rather than leaving a correct manual unopened. Su reviewed that disclosure with her supervisor so the adjustment remained clinically accountable rather than becoming an unexamined favour.\n\nAt the fourth meeting, Meng dragged the formerly empty chair away from the wall and placed it nearer the table. He did not sit beside Su. The distance shortened by one floor tile, and the untouched stack of old forms remained on the far corner.",
-    "storyBodyZh": "咨询师苏遥为失眠来访者孟川准备了有证据支持的方案。她按手册提问、布置记录，孟川每次点头，却很少完成。苏遥把沉默理解成抗拒，第二次讲得更详细。第三次预约，他的椅子一直空着。苏遥曾向督导保证手册能提高完成率。她把未动表格整齐叠在桌上，把孟川缺席记成未达依从目标。\n\n前台打两次电话才联系上。孟川说会谈像学校训话；他最急的是保住夜班工作，也不明白表格如何帮助上班前的状态。一次家庭追问越过了他的边界，他却没觉得自己能说。可能合适的技术，从未成为双方共同任务。孟川用无薪假来会谈。家庭问题出现在他差点丢班之后，他离开时觉得咨询师的好奇比自己的工作更重要。\n\n苏遥把“不配合”的印章悬在档案上方，随后收回抽屉，拿一个收费时段邀请孟川回来。她没有先辩护，承认推进过快。孟川希望先改善夜班前入睡，不想立即谈全部经历。两人重商目标，选定可行任务，解释理由，也保留拒绝与修改权。修复会谈不计入机构治疗额度。苏遥接受较低产能评分，把裂痕写进督导记录，没有藏起。\n\n关系没有因此变成友谊，也没有承诺只靠谈话治好失眠。苏遥仍保留专业边界、能力、同意、证据与安全责任，并持续检查目标是否一致、任务能否使用、信任是否再次受伤。一项记录太重，他们便改格式，没有悄悄丢掉方案。\n\n一个艰难工作周里，孟川又没完成练习，却仍赴约并如实说出。两人检查阻碍，没有重演最初模式。进展仍不均匀，没人声称达成共识就保证结果；修复后的合作让相关照护可以被实际使用和评估，而非让正确手册一直合着。苏遥同督导复核这次说明，让调整仍具专业问责，不变成未经检查的人情。\n\n第四次见面，孟川把曾经靠墙的空椅拖近桌边，没有坐到苏遥旁边。距离只缩短一块地砖，旧表格仍整叠放在最远桌角。",
-    "explanation": "A therapeutic alliance consists of shared goals, agreed tasks, and a collaborative bond of trust and respect. It requires continuing review, and misaligned goals, unclear tasks, or relational ruptures can be addressed through acknowledgement and repair. It is not friendship and cannot constitute adequate treatment alone. Competence, evidence, boundaries, consent, and safety remain necessary, while alliance shapes participation, persistence, and how treatment is implemented together.",
-    "explanationZh": "治疗联盟由共同目标、商定任务以及信任与尊重的合作联结构成。联盟需要持续检查，目标错位、任务不明或关系受伤时，可通过承认和修复恢复合作。它不是友谊，也不能单独构成充分治疗；专业能力、证据、边界、同意与安全仍然必要，但联盟会影响参与、坚持和治疗如何被共同实施。"
+    "storyBody": "Nell had set out a fresh row of fabric strips for Mo to practise on. It was their third slot at the community centre sewing table. Mo’s chair stayed empty. Near closing time Nell lifted the pair of trousers he’d left under it. The pins were still in both cuffs.\n\nMo came back just as she was putting the trousers into a bag. “I need these for my niece’s concert.” Nell asked about practising a longer seam first. He put his hand on the bag. “I wasn’t sure when we’d get to these. I thought I had to finish all that other sewing before I could ask.”\n\nNell pulled the bag back onto the table. “I should have asked what you came in to do.” Mo wanted to know where to put the fold so he could turn up the trousers himself afterwards. They had twenty minutes left. They agreed to practise the fold once on a scrap and check one cuff together before the table closed. “Tell me if I go past what you want to do today,” Nell said.\n\nWhen Nell started to move a pin, Mo asked her to stop. He showed her where he wanted the bottom of the trousers to sit. Nell waited while he put the pin in there himself. He chose another short slot before Saturday. On the outside of the bag he wrote the word “Hem.”",
+    "storyBodyZh": "苏宁在桌上给莫林摆好一排新的布条。这是他们在社区中心缝补桌上约的第三次。椅子一直空着。快收桌时，苏宁拿起他留下的裤子。两只裤脚上的针还扎在原处。\n\n莫林回来时，她刚把裤子装进袋里。“我得穿着它去看侄女演出。”苏宁问要不要先练一遍长线。莫林把手搭到袋口上。“我也不知道几时轮得到这条裤子。以为前面那些都得学完才好问。”\n\n苏宁把袋子又放回桌面：“我应该先问你是来做什么的。”莫林只想知道裤脚的折线放在哪儿，回去好自己缝。离收桌还有二十分钟，他们说好先拿废布折一次，再一起看一只裤脚。苏宁说：“要是我讲到你今天用不着的地方，你可以叫我停一下。”\n\n苏宁伸手要换一根针的位置时，莫林请她先停一下。他指给她看裤子想留到哪里。苏宁等他自己把那根针插好。他选了星期六之前还能用的短时段，在袋子外面写了两个字：“裤脚”。",
+    "explanation": "The therapeutic alliance refers to collaboration in care around shared goals, agreed tasks and a relationship with enough trust and respect to raise concerns. The sewing table illustrates those three parts. Nell set out drills and Mo wanted to know how to turn up his trousers before the concert. His nods left the actual goal and tasks unresolved.\n\nNell acknowledges that she needed to ask and they agree on a fold on scrap and a check of one cuff in the time they have. When Mo asks Nell to stop, she waits and lets him show what he wants. He can bring his own view back into the work.",
+    "explanationZh": "治疗联盟通常指实际照护中的三方面合作。双方对目标有共识，同意用哪些任务去达成它，还有足够的信任和尊重来说明遇到的问题。缝补桌是一个日常类比。苏宁原来安排练直线，莫林其实想在演出前弄清怎么改裤脚。他一直点头，目标和任务还没有谈拢。\n\n苏宁承认自己应该先问，并和他按剩余时间约定拿废布折一次、一起看一只裤脚。莫林请她停一停，苏宁真的等他。这让他能继续提出自己的需要。"
   },
   {
     "id": "0923-motivational-interviewing",
@@ -26396,31 +26752,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0923",
     "fieldTitle": "Social work and counselling",
     "fieldTitleZh": "社会工作与咨询",
-    "title": "The Man Who Wanted Change Less with Every Lecture",
-    "titleZh": "越劝越不想改的人",
-    "summary": "Ren Kai misses his daughter's performance after drinking; the more a counsellor lists harms, the more he defends alcohol as though change belonged to someone else.",
-    "summaryZh": "任凯因饮酒错过女儿演出，咨询师越列举危害，他越替酒辩护，仿佛改变是对方想要而不是他自己想要。",
+    "title": "After the Bakery",
+    "titleZh": "买完面包以后",
+    "summary": "A neighbour offers Alex a seven o’clock slot at the garden. Alex wants to grow beans with his daughter and wants to keep Saturday breakfast with her.",
+    "summaryZh": "邻居把周六七点的菜地值班表递过来。任凯想种豆子，也想和女儿好好吃顿早饭。",
     "storyParagraphs": [
-      "Ren Kai came to counselling after drinking contributed to missing his daughter's school performance. His family wanted an immediate promise of abstinence. The first worker listed health, money, and family consequences, then pressed him to agree. Ren had arrived ashamed; by the end he was defending the relaxation and friendship he associated with drinking. Change sounded entirely like the counsellor's argument. The missed performance ticket stayed in Ren's wallet, creased from being shown during the argument at home. His daughter had stopped telling him rehearsal times because she expected another absence.",
-      "A second counsellor did not debate or pretend there was no risk. She asked what Ren valued about drinking and what no longer fitted the life he wanted, reflecting both sides without ridicule. With permission, she offered brief relevant information and asked what he made of it. Ren named his own reasons: remembering weekends, arguing less at home, and attending the next performance. Ren first answered with short jokes. The counsellor reflected the jokes and the shame beneath them without claiming to know him better than he knew himself. Silence lasted long enough for him to add the next sentence.",
-      "His confidence remained low. The referral service wanted a signed promise that day, but the counsellor left its plan box empty and asked Ren about a past occasion when change had been possible, what had supported it, and one small action he was willing to try. His answer looked unimpressive on the form, yet the language and ownership were his. The blank box cost the service its rapid-completion bonus. When the counsellor refused to manufacture a larger promise, the manager removed the case from the quick-success report.",
-      "They agreed on Ren's plan and follow-up, including how to review difficulty without turning a lapse into either catastrophe or permission to abandon the goal. The counsellor did not manipulate him, make guarantees, or substitute conversation for indicated healthcare or practical housing, financial, and family support. Immediate safety or child-protection duties would still require appropriate action; autonomy was not a reason to delay them. Ren chose who could be involved in ordinary follow-up, but the limits of confidentiality and any relevant protection duties were explained before planning. No one promised that motivation alone would remove dependence, withdrawal risk, or social pressure.",
-      "On the evening of the next school performance, friends invited Ren to the pub. He stood under its sign, read the message, and touched the unused ticket from the previous performance in his wallet. Then he put the phone away and walked toward the school. He sent the counsellor no photograph proving it. At the school door, his daughter saw the old ticket when he opened his wallet for the new one. She took his hand without asking what the counsellor had said."
+      "“You can put your name down for seven.” Alex’s neighbour had brought the Saturday garden list to his door. Alex could smell toast behind him. Saturday breakfast with his daughter was the time he least wanted to give up. He’d also left the bean seeds unopened in the drawer for three weeks. He told the neighbour he’d think about it and handed the pen back.",
+      "When he went to collect the gate key, the garden volunteer, Mara, asked whether he wanted to talk about what he’d like to do with his plot. He said he didn’t want another thing that had to happen early. Then he told her his daughter had been saving sticks for the beans. “You want to keep breakfast,” Mara said, “and you’d like to do something with the beans together.” She waited. Alex rolled the key across his palm.",
+      "He remembered a Saturday when the two of them had walked down to the garden after the bakery. They’d stayed just long enough for his daughter to find a worm in the tray. “I could try that walk once,” he said. He asked when the gate would be open, and Mara showed him the times. He picked up the key and left the seven o’clock box empty.",
+      "The next Saturday he and his daughter walked into the garden with a bag of bread still warm through the paper. He put the seeds on the bench and asked which part she wanted to look at first."
     ],
     "storyParagraphsZh": [
-      "任凯因饮酒错过女儿学校演出，被家人催来咨询；家人要他立刻承诺戒酒。第一位工作人员列出健康、金钱和家庭后果，催他同意。任凯本来满心愧疚，结束时却在辩护饮酒带来的放松与朋友关系，改变听起来全是咨询师的论点。错过的演出票一直在任凯钱包里，家庭争吵时被反复拿出，已经折皱。女儿也不再告诉他排练时间，因为预期他还会缺席。",
-      "第二位咨询师没有争辩，也没假装没有风险。她询问任凯喜欢什么、哪些已不合想要的生活，不嘲讽地反映两面；得到允许后，提供简短相关信息，再问他怎样理解。任凯自己说出理由：记得周末、少在家争吵、参加下一场演出。任凯起初只用笑话回答。咨询师既回应笑话，也试探其下的羞愧，没有声称比他更懂自己。沉默持续得足够久，他才补上下一句话。",
-      "他的信心仍低。转介机构当天就要一份签字承诺，咨询师却让计划栏保持空白，只问任凯过去哪次曾做到改变、什么支持过他，以及现在愿意尝试哪个小动作。他的回答写在表上并不起眼，语言和决定却来自自己。那个空栏让机构失去快速结案奖金。咨询师拒绝制造更大的承诺，经理便把案例从快速成功报告里删掉。",
-      "他们约定由任凯提出的计划与复诊，也讨论遇到困难时怎样复核，不把一次偏离写成灾难或放弃目标的许可。咨询师不操纵、不保证，也不以谈话替代有指征的医疗或住房、经济、家庭支持；若有即时安全或儿童保护责任，仍须采取适当行动，自主不能成为拖延理由。任凯选择日常复诊可让谁参与，计划前也已说明保密边界与相关保护责任。没人承诺只靠动机就能消除依赖、戒断风险或社交压力。",
-      "下一次学校演出当晚，朋友发消息叫任凯去酒馆。他站在招牌下读完，摸到钱包里上次演出没用的票，随后收起手机，转身走向学校，没有给咨询师发证明照片。学校门口，他掏新票时，女儿看见旧票。她没有问咨询师说了什么，只牵住他的手。"
+      "“你可以签早上七点那一栏。”邻居把周六的菜地值班表拿到任凯家门口，身后已经闻得到烤面包的味道。周六和女儿一起吃早饭，是他最舍不得省掉的时间。可抽屉里的豆种也放了三个星期，还没拆。他说再想想，把笔还了回去。",
+      "去拿大门钥匙时，菜地志愿者玛拉问他想不想聊聊自己想怎么用那一小块地。任凯说他不想再多一件非得起早做的事。接着又说，女儿已经攒了几根棍子，要给豆子插架。“早饭你想照常吃，豆子也想跟她一起种。”玛拉说完等了等。任凯把钥匙在手心里翻了个面。",
+      "他想起有一次和女儿买完面包走去菜地。待的时间不长，正好够她在托盘里发现一条蚯蚓。“可以先试着走这一趟。”他问几点开门，玛拉把时段给他看。任凯拿了钥匙，把七点那一栏留空了。",
+      "下个周六，两人带着面包走进菜地。隔着纸袋还能摸到余温。任凯把种子搁到长椅上，问女儿想先去看哪儿。"
     ],
     "conceptName": "Motivational interviewing",
     "conceptNameZh": "动机式访谈",
     "explanationParagraphs": [
-      "Motivational interviewing is a collaborative, goal-oriented communication style that uses partnership, acceptance, compassion, and careful listening to explore ambivalence, evoke the person's own reasons for change, and support autonomy. It has direction without argument, manipulation, or deciding for the person and can provide information with permission. It cannot replace emergency protection, practical resources, or other indicated treatment and support."
+      "Motivational interviewing is a collaborative conversation with a direction. It makes room to explore mixed feelings and hear the person’s own reasons for change. Alex wants time in the garden and wants to keep having Saturday breakfast with his daughter. Mara asks if he wants to talk and reflects both of the things he values.",
+      "Alex remembers visiting the garden after the bakery and suggests trying that walk once. Mara answers his question about opening times, and he leaves the seven o’clock slot open. Whether and how he goes again stays his decision."
     ],
     "explanationParagraphsZh": [
-      "动机式访谈是一种合作、以目标为导向的沟通方式，通过伙伴关系、接纳、关怀和细致倾听探索矛盾心态，唤起当事人自己的改变理由并支持自主。它有方向但不争辩、操纵或替人决定，可在获得允许后提供信息。它不能替代紧急保护、实际资源或其他有指征的治疗与支持。"
+      "动机式访谈是一种有方向的合作对话，帮助人说出自己的犹豫和改变理由。任凯准备种豆子，也舍不得周六的早餐。玛拉先问他愿不愿意聊，再把两件他都珍惜的事说回给他听。",
+      "任凯自己想起买完面包顺路去菜地的那一次，并提出先走一趟。玛拉在被问及时提供开门时间，七点的班仍可以不报。下一次做不做、怎样做，都可以由他再考虑。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26430,11 +26786,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "把他两边都舍不得的事情说完整，再看他愿意试什么。",
+      "diagramTitle": "从七点的值班表到自己想去的一次",
+      "diagramSteps": [
+        "听到别人提出一个时间",
+        "先问他愿不愿意聊",
+        "把他在意的两件事都说出来",
+        "由他选下一步并补所需信息"
+      ],
+      "diagramStepNotes": [
+        "邻居推荐七点，任凯先把笔还了回去。",
+        "玛拉询问他愿不愿意聊怎样用菜地。",
+        "他想和女儿吃早饭，也想和她一起种豆子。",
+        "他选择买完面包后走一趟。玛拉给他看开门时段，早班栏还是空的。"
+      ],
+      "mapping": [
+        "说出早饭和种豆子 → 看清当事人顾虑与愿望。",
+        "想起自己做过的顺路一趟 → 从自己的经历找可能的办法。",
+        "由他决定试一次 → 保留选择权和改主意的空间。"
+      ],
+      "boundary": "这是日常计划对话。别人能不能去还受开门时段、时间和资源影响。走过一次也只说明这次走得成。",
+      "reflection": "朋友想多参加社区读书会，又不想放弃每周唯一一晚的家庭聚餐。怎样听出他两边在意的是什么？如果他自己想试一件事，谁来定、还可以保留什么？"
+    },
+    "module": {
+      "intro": "Hear both things he cares about before asking what he might want to try.",
+      "diagramTitle": "From a suggested slot to a plan Alex chooses",
+      "diagramSteps": [
+        "Hear the suggested time",
+        "Check whether Alex wants to talk",
+        "Reflect what matters on both sides",
+        "Let him choose a next step and ask for information"
+      ],
+      "diagramStepNotes": [
+        "The neighbour suggests seven and Alex hands the pen back.",
+        "Mara asks whether he wants to talk about what he wants from the plot.",
+        "He values having breakfast with his daughter and growing beans with her.",
+        "He chooses one walk after the bakery. Mara shows him when the gate is open. The early slot stays empty."
+      ],
+      "mapping": [
+        "Breakfast and beans → Values and reasons on both sides of the choice.",
+        "Remembering a walk that fitted → Finding options in the person’s own experience.",
+        "Choosing to try once → Keeping control over how to proceed."
+      ],
+      "boundary": "The example is about an everyday plan. Opening hours, time and other resources matter too. One visit shows what was possible that morning.",
+      "reflection": "A friend wants to join a community book group more often and also wants to keep their only family dinner of the week. How could you hear what matters on both sides? If they decide to try something, who chooses it and what can stay open?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Ren Kai came to counselling after drinking contributed to missing his daughter's school performance. His family wanted an immediate promise of abstinence. The first worker listed health, money, and family consequences, then pressed him to agree. Ren had arrived ashamed; by the end he was defending the relaxation and friendship he associated with drinking. Change sounded entirely like the counsellor's argument. The missed performance ticket stayed in Ren's wallet, creased from being shown during the argument at home. His daughter had stopped telling him rehearsal times because she expected another absence.\n\nA second counsellor did not debate or pretend there was no risk. She asked what Ren valued about drinking and what no longer fitted the life he wanted, reflecting both sides without ridicule. With permission, she offered brief relevant information and asked what he made of it. Ren named his own reasons: remembering weekends, arguing less at home, and attending the next performance. Ren first answered with short jokes. The counsellor reflected the jokes and the shame beneath them without claiming to know him better than he knew himself. Silence lasted long enough for him to add the next sentence.\n\nHis confidence remained low. The referral service wanted a signed promise that day, but the counsellor left its plan box empty and asked Ren about a past occasion when change had been possible, what had supported it, and one small action he was willing to try. His answer looked unimpressive on the form, yet the language and ownership were his. The blank box cost the service its rapid-completion bonus. When the counsellor refused to manufacture a larger promise, the manager removed the case from the quick-success report.\n\nThey agreed on Ren's plan and follow-up, including how to review difficulty without turning a lapse into either catastrophe or permission to abandon the goal. The counsellor did not manipulate him, make guarantees, or substitute conversation for indicated healthcare or practical housing, financial, and family support. Immediate safety or child-protection duties would still require appropriate action; autonomy was not a reason to delay them. Ren chose who could be involved in ordinary follow-up, but the limits of confidentiality and any relevant protection duties were explained before planning. No one promised that motivation alone would remove dependence, withdrawal risk, or social pressure.\n\nOn the evening of the next school performance, friends invited Ren to the pub. He stood under its sign, read the message, and touched the unused ticket from the previous performance in his wallet. Then he put the phone away and walked toward the school. He sent the counsellor no photograph proving it. At the school door, his daughter saw the old ticket when he opened his wallet for the new one. She took his hand without asking what the counsellor had said.",
-    "storyBodyZh": "任凯因饮酒错过女儿学校演出，被家人催来咨询；家人要他立刻承诺戒酒。第一位工作人员列出健康、金钱和家庭后果，催他同意。任凯本来满心愧疚，结束时却在辩护饮酒带来的放松与朋友关系，改变听起来全是咨询师的论点。错过的演出票一直在任凯钱包里，家庭争吵时被反复拿出，已经折皱。女儿也不再告诉他排练时间，因为预期他还会缺席。\n\n第二位咨询师没有争辩，也没假装没有风险。她询问任凯喜欢什么、哪些已不合想要的生活，不嘲讽地反映两面；得到允许后，提供简短相关信息，再问他怎样理解。任凯自己说出理由：记得周末、少在家争吵、参加下一场演出。任凯起初只用笑话回答。咨询师既回应笑话，也试探其下的羞愧，没有声称比他更懂自己。沉默持续得足够久，他才补上下一句话。\n\n他的信心仍低。转介机构当天就要一份签字承诺，咨询师却让计划栏保持空白，只问任凯过去哪次曾做到改变、什么支持过他，以及现在愿意尝试哪个小动作。他的回答写在表上并不起眼，语言和决定却来自自己。那个空栏让机构失去快速结案奖金。咨询师拒绝制造更大的承诺，经理便把案例从快速成功报告里删掉。\n\n他们约定由任凯提出的计划与复诊，也讨论遇到困难时怎样复核，不把一次偏离写成灾难或放弃目标的许可。咨询师不操纵、不保证，也不以谈话替代有指征的医疗或住房、经济、家庭支持；若有即时安全或儿童保护责任，仍须采取适当行动，自主不能成为拖延理由。任凯选择日常复诊可让谁参与，计划前也已说明保密边界与相关保护责任。没人承诺只靠动机就能消除依赖、戒断风险或社交压力。\n\n下一次学校演出当晚，朋友发消息叫任凯去酒馆。他站在招牌下读完，摸到钱包里上次演出没用的票，随后收起手机，转身走向学校，没有给咨询师发证明照片。学校门口，他掏新票时，女儿看见旧票。她没有问咨询师说了什么，只牵住他的手。",
-    "explanation": "Motivational interviewing is a collaborative, goal-oriented communication style that uses partnership, acceptance, compassion, and careful listening to explore ambivalence, evoke the person's own reasons for change, and support autonomy. It has direction without argument, manipulation, or deciding for the person and can provide information with permission. It cannot replace emergency protection, practical resources, or other indicated treatment and support.",
-    "explanationZh": "动机式访谈是一种合作、以目标为导向的沟通方式，通过伙伴关系、接纳、关怀和细致倾听探索矛盾心态，唤起当事人自己的改变理由并支持自主。它有方向但不争辩、操纵或替人决定，可在获得允许后提供信息。它不能替代紧急保护、实际资源或其他有指征的治疗与支持。"
+    "storyBody": "“You can put your name down for seven.” Alex’s neighbour had brought the Saturday garden list to his door. Alex could smell toast behind him. Saturday breakfast with his daughter was the time he least wanted to give up. He’d also left the bean seeds unopened in the drawer for three weeks. He told the neighbour he’d think about it and handed the pen back.\n\nWhen he went to collect the gate key, the garden volunteer, Mara, asked whether he wanted to talk about what he’d like to do with his plot. He said he didn’t want another thing that had to happen early. Then he told her his daughter had been saving sticks for the beans. “You want to keep breakfast,” Mara said, “and you’d like to do something with the beans together.” She waited. Alex rolled the key across his palm.\n\nHe remembered a Saturday when the two of them had walked down to the garden after the bakery. They’d stayed just long enough for his daughter to find a worm in the tray. “I could try that walk once,” he said. He asked when the gate would be open, and Mara showed him the times. He picked up the key and left the seven o’clock box empty.\n\nThe next Saturday he and his daughter walked into the garden with a bag of bread still warm through the paper. He put the seeds on the bench and asked which part she wanted to look at first.",
+    "storyBodyZh": "“你可以签早上七点那一栏。”邻居把周六的菜地值班表拿到任凯家门口，身后已经闻得到烤面包的味道。周六和女儿一起吃早饭，是他最舍不得省掉的时间。可抽屉里的豆种也放了三个星期，还没拆。他说再想想，把笔还了回去。\n\n去拿大门钥匙时，菜地志愿者玛拉问他想不想聊聊自己想怎么用那一小块地。任凯说他不想再多一件非得起早做的事。接着又说，女儿已经攒了几根棍子，要给豆子插架。“早饭你想照常吃，豆子也想跟她一起种。”玛拉说完等了等。任凯把钥匙在手心里翻了个面。\n\n他想起有一次和女儿买完面包走去菜地。待的时间不长，正好够她在托盘里发现一条蚯蚓。“可以先试着走这一趟。”他问几点开门，玛拉把时段给他看。任凯拿了钥匙，把七点那一栏留空了。\n\n下个周六，两人带着面包走进菜地。隔着纸袋还能摸到余温。任凯把种子搁到长椅上，问女儿想先去看哪儿。",
+    "explanation": "Motivational interviewing is a collaborative conversation with a direction. It makes room to explore mixed feelings and hear the person’s own reasons for change. Alex wants time in the garden and wants to keep having Saturday breakfast with his daughter. Mara asks if he wants to talk and reflects both of the things he values.\n\nAlex remembers visiting the garden after the bakery and suggests trying that walk once. Mara answers his question about opening times, and he leaves the seven o’clock slot open. Whether and how he goes again stays his decision.",
+    "explanationZh": "动机式访谈是一种有方向的合作对话，帮助人说出自己的犹豫和改变理由。任凯准备种豆子，也舍不得周六的早餐。玛拉先问他愿不愿意聊，再把两件他都珍惜的事说回给他听。\n\n任凯自己想起买完面包顺路去菜地的那一次，并提出先走一趟。玛拉在被问及时提供开门时间，七点的班仍可以不报。下一次做不做、怎样做，都可以由他再考虑。"
   },
   {
     "id": "1011-invisible-labour",
