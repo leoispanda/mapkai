@@ -29380,31 +29380,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1041",
     "fieldTitle": "Transport services",
     "fieldTitleZh": "运输服务",
-    "title": "The Extra Fourth Lane",
-    "titleZh": "多出来的第四条车道",
-    "summary": "A widened bridge halves commute time; within two years, routes, schedules, travel modes, and locations adapt to the faster road and fill it again.",
-    "summaryZh": "跨河桥加宽后，通勤时间短了一半；两年内，旧路线、旧时段和旧出行方式都随更快道路改变，桥又一次堵满。",
+    "title": "The Ten Minutes We Got Back",
+    "titleZh": "空出来的十分钟",
+    "summary": "A new lane gets Lucy to Grandad’s ten minutes early, and she adds a Thursday visit. Months later she sees several different reasons why more cars are showing up.",
+    "summaryZh": "桥头新车道通了，周雪提早十分钟到外公家，又添了星期四的一趟。几个月后再排队，她发现车流里有几类不同的改变。",
     "storyParagraphs": [
-      "East Bridge carried three lanes of traffic and forty-minute queues. Mayor Lin faced an election beside a half-built housing district, so she approved a fourth lane using a forecast that held travel behaviour constant. When it opened, the crossing fell to twenty minutes. Shops advertised faster access, land sales rose, and Lin placed the old congestion photograph in a silver frame marked SOLVED. For four months the silver frame toured council offices. Drivers left home later, and the housing developer sold units by promising the twenty-minute crossing. The road authority reduced the bus schedule because early counts showed fewer riders.",
-      "The improvement changed choices. Drivers who had used North Bridge returned, some travellers moved back into the peak, and some former bus passengers drove. Trips previously abandoned became worthwhile. Developers built farther from existing services because the bridge now appeared quick. None of these decisions was irrational; together they filled the new space over different timescales. New shops changed delivery times to use the bridge. Employers widened recruitment areas, and families accepted longer distances between home, school, and work. When congestion returned, many of those choices could not be reversed by leaving ten minutes earlier.",
-      "After two years, all four lanes queued and average speed approached the old level. Lin proposed a fifth lane using the same fixed-demand forecast. The transport analyst put two counts beside the framed photograph: vehicles crossing had grown, yet the number of people reliably reaching work per hour had barely improved because buses sat in the same queue. New trips brought real opportunities, but the promised permanent empty lane had never been a stable outcome. Buses carried more people per vehicle but lost reliability in the same queue. A fifth lane model counted their delay as just another vehicle delay, hiding the number of passengers affected.",
-      "Residents from the proposed demolition block placed their house keys beside the silver model of the fifth lane. With the election calendar open, Lin signed a plan review and returned the construction deposit. The housing developer's representative withdrew his endorsement and left the room. The city compared bus priority, walking and cycling links, pricing and peak management, land-use choices, and targeted road changes. Forecasts tested shifts in route, time, mode, trip frequency, destination, and longer-term development rather than treating demand as fixed water.",
-      "Some road work remained for safety and a local bottleneck, but evaluation used accessibility, reliability, people moved, distribution, cost, and environmental effects alongside vehicle speed. At the next bridge ceremony, Lin did not cut a ribbon for lane five. She stood at the bus platform counting the people carried past the silver frame, which now held both the before and after congestion photographs."
+      "Grandad was still folding the newspaper he put under the soup container when Lucy called through the door. She was ten minutes early. The new lane by the bridge had just opened. Normally she brought dinner on Wednesday and left him to heat the rest. As she ladled the soup, he asked, “Could we have it hot tomorrow, too?”",
+      "Three months later, on her Thursday dinner trip, she waited through two changes of the lights just before the bridge. Marge from the shop was ahead of her, with the turn signal on. She used to take another route to buy flowers at the market. Now she turned here too. Lucy also saw a neighbour who had usually waited until after rush hour. He’d said he was trying an earlier trip now that the bridge approach had opened up.",
+      "At a community meeting, the transport officer brought two sets of counts taken on comparable days. In the same evening window, the first week’s queues had moved faster. Three months later, more cars came through and on some days people again waited through two lights. The transport officer pointed out that the supermarket across the bridge had opened in the meantime. Lucy wrote her name, Marge’s and the neighbour’s on different parts of her notepad. Some people had changed their route or hour. She actually made an extra trip. There were other drivers they’d never asked. A queue coming back couldn’t tell them how many journeys were new.",
+      "At home she opened her calendar. She’d added Thursday dinners and now she’d arrive five minutes later than she’d first planned. When she rang Grandad, she asked him to put the ladle out."
     ],
     "storyParagraphsZh": [
-      "东桥三车道每天排队四十分钟。林市长面临选举，旁边还有半建住宅区，便批准第四车道；预测假定出行行为不变。开通后，过桥降到二十分钟，商店宣传更快到达，土地销售上升。林市长把旧拥堵照片装进银框，写上“已解决”。四个月里，银框在各议会办公室展示。司机可以晚些出门，开发商靠二十分钟过桥出售住宅；早期公交客流下降，公路部门还削减班次。",
-      "改善改变了选择。原走北桥的司机回来，一些人重新进入高峰，部分公交乘客改开车；过去放弃的旅程又变得值得，更远住宅也因桥快而建设。每项决定都有理由，却在不同时间尺度上共同填满新增空间。新商店调整配送使用东桥，雇主扩大招聘范围，家庭也接受居住、学校与工作相距更远。拥堵回来时，许多选择已不能靠早出门十分钟逆转。",
-      "两年后，四条车道一起排满，平均速度接近旧水平。林市长用同样固定需求预测提出第五条。交通分析员把两项数字放到银框旁：过桥车辆增加，每小时可靠到达工作的人数却几乎没改善，因为公交也困在车流里。新增旅程带来真实机会，永久空车道却从未是稳定结果。公交每辆载人更多，却在同一队伍里失去可靠。第五车道模型只把它算成一辆车的延误，藏住受影响乘客人数。",
-      "拟拆街区居民把房门钥匙放在第五车道的银色模型旁，选举日历仍摊在桌上。林市长签下方案复核和退还施工订金，住宅开发商代表随即撤回支持、离开会场。城市比较公交优先、步行骑行连接、定价与高峰管理、土地使用和局部道路调整；预测测试路线、时段、方式、频率、目的地与长期开发变化，不再把需求当固定水量。",
-      "部分道路工程仍为安全与局部瓶颈保留，但评估把可达、可靠、运送人数、分配、成本与环境同车速并列。下一次桥边活动，林市长没有为第五道剪彩，只站在公交站数经过的人。银框里如今并排放着扩建前后的拥堵照片。"
+      "外公还在折垫饭盒的报纸，周雪已经从门外问汤放哪儿了。桥头新加的车道刚开，她今天早到了十分钟。平时她只在星期三来送饭，其余的留外公自己热。舀汤时外公问：“那明天也能喝热的？”",
+      "过了三个月，周雪星期四送饭，在靠近桥头的路口又等了两轮灯。店里的许姨在前面打着转向灯。以前她去市场买花从另一条路走，现在也往这儿拐。周雪还在车外看见邻居的车，他先前会等过了晚高峰才回去，这周说桥开大了，试着提早一点走。",
+      "社区开会那天，交通员拿出两组相同日子的路口计数。他们用同一个傍晚时段比较，开通第一周等得短，三个月后车流多了，有些日子又得等两轮灯。交通员说桥对面那家超市也是最近开的。周雪把邻居、许姨和自己的名字随手写到不同的位置。有人只是换了路线和时间，她却实际多了一趟，有些车怎么来的他们没有问过。队重新出现不等于又多出同样多的新出行。",
+      "她回到家，打开才添了星期四的日程，把到门口的时间再往后挪五分钟。给外公打电话时，她叫他先把舀汤的勺找出来。"
     ],
     "conceptName": "Induced demand",
     "conceptNameZh": "诱发需求",
     "explanationParagraphs": [
-      "Induced demand occurs when improved travel conditions change routes, times, modes, frequency, destinations, or residential and development locations, producing more use than a fixed-demand forecast expects. It does not mean every expansion or additional trip lacks value. Evaluation should distinguish short-term shifts from long-term change and assess accessibility, reliability, and multiple modes. Road expansion should be compared and coordinated with land-use, transit, and demand policies."
+      "Induced demand describes how lower travel costs can encourage additional trips. Traffic on one road can also grow when people switch routes or time of travel, or when something else changes. Lucy makes a new trip. Two other drivers change their route or hour. A count at one junction can’t tell how many new trips the whole network gained."
     ],
     "explanationParagraphsZh": [
-      "诱发需求是出行条件改善后，人们改变路线、时段、方式、频率、目的地或居住与开发区位，使新增使用量超过固定需求预测。它不表示所有扩容或新增旅程都无价值，而是要求区分短期转移与长期变化，并以可达性、可靠性和多种方式评估方案。道路扩建应同土地、公共交通和需求政策比较与配套。"
+      "诱发需求描述较低的出行成本可能鼓励更多的出行。眼前公路流量增长也可能由改道、错开时段或其他变化带来。周雪亲身多跑一趟，邻居和许姨改的是时间和路。要判断整个网络多了多少出行，还需核对更多路段、时段和额外变化。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29414,11 +29412,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "那十分钟让谁出门了",
+      "diagramTitle": "同一个路口，几类改变",
+      "diagramSteps": [
+        "新增车道后第一次早到",
+        "周雪多排一趟星期四",
+        "另外两位改变路线或时间",
+        "同窗口再次计数",
+        "保留超市开业等可能解释"
+      ],
+      "diagramStepNotes": [
+        "眼下的时间成本下降。",
+        "原先没有的出行来到这条路。",
+        "部分车辆原本也在路上。",
+        "计数显示这一地点这个时段更多车。",
+        "未逐辆查出变化原因。"
+      ],
+      "mapping": [
+        "提前十分钟 → 一次出行成本下降的体验。",
+        "多送一次饭 → 新增加的出行。",
+        "灯口总车数 → 一段时间的路段流量。"
+      ],
+      "boundary": "这个虚构观察无法隔离扩宽和沿线其他变化。短期、长期和整体网络的影响需要分别核实。",
+      "reflection": "如果一条自行车道修宽后更多人来，你会怎样区分换道和新多跑一趟？"
+    },
+    "module": {
+      "intro": "What did the extra ten minutes change?",
+      "diagramTitle": "Separate the ways this road got busier",
+      "diagramSteps": [
+        "Arrive earlier after the lane opens",
+        "Add a Thursday trip",
+        "Notice other drivers change routes or hours",
+        "Count at the same time again",
+        "Check what else changed nearby"
+      ],
+      "diagramStepNotes": [
+        "The immediate cost in time falls.",
+        "Lucy makes a trip she hadn’t made before.",
+        "Some of the vehicles would have made trips anyway.",
+        "The junction is busier in the same window.",
+        "The new supermarket may also affect travel."
+      ],
+      "mapping": [
+        "Ten minutes saved → A lower cost in travel time.",
+        "An extra dinner visit → A new journey.",
+        "Cars counted at the lights → Traffic on one route at one time."
+      ],
+      "boundary": "The fictional count cannot isolate widening from other changes. The short- and long-term effects, and changes across the network, require separate evidence.",
+      "reflection": "How would you tell apart people using a wider cycle path instead of another road and people making an extra trip?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "East Bridge carried three lanes of traffic and forty-minute queues. Mayor Lin faced an election beside a half-built housing district, so she approved a fourth lane using a forecast that held travel behaviour constant. When it opened, the crossing fell to twenty minutes. Shops advertised faster access, land sales rose, and Lin placed the old congestion photograph in a silver frame marked SOLVED. For four months the silver frame toured council offices. Drivers left home later, and the housing developer sold units by promising the twenty-minute crossing. The road authority reduced the bus schedule because early counts showed fewer riders.\n\nThe improvement changed choices. Drivers who had used North Bridge returned, some travellers moved back into the peak, and some former bus passengers drove. Trips previously abandoned became worthwhile. Developers built farther from existing services because the bridge now appeared quick. None of these decisions was irrational; together they filled the new space over different timescales. New shops changed delivery times to use the bridge. Employers widened recruitment areas, and families accepted longer distances between home, school, and work. When congestion returned, many of those choices could not be reversed by leaving ten minutes earlier.\n\nAfter two years, all four lanes queued and average speed approached the old level. Lin proposed a fifth lane using the same fixed-demand forecast. The transport analyst put two counts beside the framed photograph: vehicles crossing had grown, yet the number of people reliably reaching work per hour had barely improved because buses sat in the same queue. New trips brought real opportunities, but the promised permanent empty lane had never been a stable outcome. Buses carried more people per vehicle but lost reliability in the same queue. A fifth lane model counted their delay as just another vehicle delay, hiding the number of passengers affected.\n\nResidents from the proposed demolition block placed their house keys beside the silver model of the fifth lane. With the election calendar open, Lin signed a plan review and returned the construction deposit. The housing developer's representative withdrew his endorsement and left the room. The city compared bus priority, walking and cycling links, pricing and peak management, land-use choices, and targeted road changes. Forecasts tested shifts in route, time, mode, trip frequency, destination, and longer-term development rather than treating demand as fixed water.\n\nSome road work remained for safety and a local bottleneck, but evaluation used accessibility, reliability, people moved, distribution, cost, and environmental effects alongside vehicle speed. At the next bridge ceremony, Lin did not cut a ribbon for lane five. She stood at the bus platform counting the people carried past the silver frame, which now held both the before and after congestion photographs.",
-    "storyBodyZh": "东桥三车道每天排队四十分钟。林市长面临选举，旁边还有半建住宅区，便批准第四车道；预测假定出行行为不变。开通后，过桥降到二十分钟，商店宣传更快到达，土地销售上升。林市长把旧拥堵照片装进银框，写上“已解决”。四个月里，银框在各议会办公室展示。司机可以晚些出门，开发商靠二十分钟过桥出售住宅；早期公交客流下降，公路部门还削减班次。\n\n改善改变了选择。原走北桥的司机回来，一些人重新进入高峰，部分公交乘客改开车；过去放弃的旅程又变得值得，更远住宅也因桥快而建设。每项决定都有理由，却在不同时间尺度上共同填满新增空间。新商店调整配送使用东桥，雇主扩大招聘范围，家庭也接受居住、学校与工作相距更远。拥堵回来时，许多选择已不能靠早出门十分钟逆转。\n\n两年后，四条车道一起排满，平均速度接近旧水平。林市长用同样固定需求预测提出第五条。交通分析员把两项数字放到银框旁：过桥车辆增加，每小时可靠到达工作的人数却几乎没改善，因为公交也困在车流里。新增旅程带来真实机会，永久空车道却从未是稳定结果。公交每辆载人更多，却在同一队伍里失去可靠。第五车道模型只把它算成一辆车的延误，藏住受影响乘客人数。\n\n拟拆街区居民把房门钥匙放在第五车道的银色模型旁，选举日历仍摊在桌上。林市长签下方案复核和退还施工订金，住宅开发商代表随即撤回支持、离开会场。城市比较公交优先、步行骑行连接、定价与高峰管理、土地使用和局部道路调整；预测测试路线、时段、方式、频率、目的地与长期开发变化，不再把需求当固定水量。\n\n部分道路工程仍为安全与局部瓶颈保留，但评估把可达、可靠、运送人数、分配、成本与环境同车速并列。下一次桥边活动，林市长没有为第五道剪彩，只站在公交站数经过的人。银框里如今并排放着扩建前后的拥堵照片。",
-    "explanation": "Induced demand occurs when improved travel conditions change routes, times, modes, frequency, destinations, or residential and development locations, producing more use than a fixed-demand forecast expects. It does not mean every expansion or additional trip lacks value. Evaluation should distinguish short-term shifts from long-term change and assess accessibility, reliability, and multiple modes. Road expansion should be compared and coordinated with land-use, transit, and demand policies.",
-    "explanationZh": "诱发需求是出行条件改善后，人们改变路线、时段、方式、频率、目的地或居住与开发区位，使新增使用量超过固定需求预测。它不表示所有扩容或新增旅程都无价值，而是要求区分短期转移与长期变化，并以可达性、可靠性和多种方式评估方案。道路扩建应同土地、公共交通和需求政策比较与配套。"
+    "storyBody": "Grandad was still folding the newspaper he put under the soup container when Lucy called through the door. She was ten minutes early. The new lane by the bridge had just opened. Normally she brought dinner on Wednesday and left him to heat the rest. As she ladled the soup, he asked, “Could we have it hot tomorrow, too?”\n\nThree months later, on her Thursday dinner trip, she waited through two changes of the lights just before the bridge. Marge from the shop was ahead of her, with the turn signal on. She used to take another route to buy flowers at the market. Now she turned here too. Lucy also saw a neighbour who had usually waited until after rush hour. He’d said he was trying an earlier trip now that the bridge approach had opened up.\n\nAt a community meeting, the transport officer brought two sets of counts taken on comparable days. In the same evening window, the first week’s queues had moved faster. Three months later, more cars came through and on some days people again waited through two lights. The transport officer pointed out that the supermarket across the bridge had opened in the meantime. Lucy wrote her name, Marge’s and the neighbour’s on different parts of her notepad. Some people had changed their route or hour. She actually made an extra trip. There were other drivers they’d never asked. A queue coming back couldn’t tell them how many journeys were new.\n\nAt home she opened her calendar. She’d added Thursday dinners and now she’d arrive five minutes later than she’d first planned. When she rang Grandad, she asked him to put the ladle out.",
+    "storyBodyZh": "外公还在折垫饭盒的报纸，周雪已经从门外问汤放哪儿了。桥头新加的车道刚开，她今天早到了十分钟。平时她只在星期三来送饭，其余的留外公自己热。舀汤时外公问：“那明天也能喝热的？”\n\n过了三个月，周雪星期四送饭，在靠近桥头的路口又等了两轮灯。店里的许姨在前面打着转向灯。以前她去市场买花从另一条路走，现在也往这儿拐。周雪还在车外看见邻居的车，他先前会等过了晚高峰才回去，这周说桥开大了，试着提早一点走。\n\n社区开会那天，交通员拿出两组相同日子的路口计数。他们用同一个傍晚时段比较，开通第一周等得短，三个月后车流多了，有些日子又得等两轮灯。交通员说桥对面那家超市也是最近开的。周雪把邻居、许姨和自己的名字随手写到不同的位置。有人只是换了路线和时间，她却实际多了一趟，有些车怎么来的他们没有问过。队重新出现不等于又多出同样多的新出行。\n\n她回到家，打开才添了星期四的日程，把到门口的时间再往后挪五分钟。给外公打电话时，她叫他先把舀汤的勺找出来。",
+    "explanation": "Induced demand describes how lower travel costs can encourage additional trips. Traffic on one road can also grow when people switch routes or time of travel, or when something else changes. Lucy makes a new trip. Two other drivers change their route or hour. A count at one junction can’t tell how many new trips the whole network gained.",
+    "explanationZh": "诱发需求描述较低的出行成本可能鼓励更多的出行。眼前公路流量增长也可能由改道、错开时段或其他变化带来。周雪亲身多跑一趟，邻居和许姨改的是时间和路。要判断整个网络多了多少出行，还需核对更多路段、时段和额外变化。"
   },
   {
     "id": "1041-network-topology",
@@ -29427,33 +29475,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1041",
     "fieldTitle": "Transport services",
     "fieldTitleZh": "运输服务",
-    "title": "Every Route Passed Through One Station",
-    "titleZh": "所有路都经过同一座车站",
-    "summary": "A city feeds every line into one central hub for efficient transfers; when flood closes the hub, intact outer stations still cannot reach one another.",
-    "summaryZh": "城市把每条线路都接进中央枢纽，平日换乘高效，一场洪水关闭枢纽后，外环完好的车站也彼此到不了。",
+    "title": "When the Round Peg Comes Out",
+    "titleZh": "过不了圆点怎么办",
+    "summary": "Three toy routes can reach the library. One round clip comes out and the children discover that all three depended on the same station.",
+    "summaryZh": "三条线都能到图书馆。圆夹一拿走，孩子们发现看着各走各的三列车，都要经过同一个站。",
     "storyParagraphs": [
-      "Bay City redesigned transit around Central Station. Every suburb gained one direct line to the centre, schedules were easier to coordinate, and central commuters changed less. To balance the operating budget, director Vale closed several lightly used cross-town links. On ordinary days they looked redundant, and the central map won a planning award for elegant simplicity.",
-      "Heavy rain later flooded Central Station's signal room. Every radial line stopped outside it. Tracks, vehicles, and stations in the north and west remained usable, yet there was no practical route between those branches without the centre. Hospital staff, repair crews, and displaced passengers stood on separate platforms looking at a dark central dot. The hospital called staff individually to say wards were short. A repair crew could see its destination across the bay but spent three hours moving back toward the centre before learning the hub would stay closed.",
-      "Vale ordered buses to carry everyone around the closure, but no prepared timetable, loading plan, or through ticket existed. Drivers arrived from different operators, passengers queued twice, and one accessible vehicle was sent to the wrong branch. The concentrated centre had reduced cost in normal service; its interruption now propagated across trips that never needed to enter downtown. By evening, temporary signs contradicted one another and separate tickets would not validate across services. Vale used the award map to direct passengers until rain dissolved one corner and erased the only central interchange symbol.",
-      "Planners compared several arrangements using small tokens on a board. A central hub concentrated demand and shortened some journeys but increased dependence on one node. Rings, grids, trees, and hybrids offered different path lengths, transfers, costs, and alternatives. A drawn connection counted only if capacity, frequency, fares, compatible vehicles, power, and operations made it usable under the relevant condition.",
-      "The award-winning centre's decorative drawings covered the station-expansion grant sheet. Vale rolled them up and funded less visible links: selected cross-town service, part of an outer ring, and coordinated bridging when the hub closed. Critical nodes received flood protection and reviewed dependencies. The changes did not give every station a direct line; they protected essential groups and routes where one failure had caused disproportionate isolation. The outer connection cancelled the concourse decoration. Vale accepted the bare walls and published which essential trips the investment protected during closure.",
-      "At the next storm, Central Station turned grey on the electronic map. A curved outer segment stayed green. North-side hospital workers followed that arc west while Vale stood beneath the old award plaque, holding the first rain-stained central map."
+      "The library was a few centimetres away and none of the three toy trains could reach it. Hana held the round clip from the middle of the transit map in her hand. The five clips left on the table each stood for a station. That morning the children had argued about whose train could deliver a book fastest. Now they pulled their three cords this way and that. None got through.",
+      "The round clip wasn’t the one nearest the library. Hana straightened the cords. The east and west stations already had lines to the northern one, but every route to the little stop by the library still passed through the centre. There was no connection from north straight to that stop. On another map she connected the north station directly to the stop by the library. Two children removed the central clip from this one too. From east or west they could use an old line to reach the north station, then take the new one. The trip took a little longer, but the books arrived.",
+      "A boy tried adding another stretch of track to the original map. Hana had him remove the round clip again. Both stretches still met at the missing station and the train still stopped. He took the new cord and clipped one end to the north station, the other to the small stop.",
+      "On the last run the girl who always picked the fastest train put her book on another one. She tapped the north station twice. “I’m going around this way.”"
     ],
     "storyParagraphsZh": [
-      "环湾城把公共交通改成以中央站为心。每个郊区有一条直进中心的线，时刻较易协调，中心通勤者也少换乘。为平衡运营预算，主管维尔关闭几条客流较低的横线；正常日里它们像重复，中央地图还因简洁获得规划奖。",
-      "后来暴雨淹没中央站信号室，所有辐射线停在外围。北区与西区的轨道、车辆、车站仍可用，两分支之间却没有不经中心的实际路径。医院员工、维修队和转移旅客站在不同站台，一起望着熄灭的中央圆点。医院逐个致电员工，说明病区缺人。一支维修队隔湾能看见目的地，却先向中心挪了三小时，才知道枢纽不会重开。",
-      "维尔命公交把所有人绕过去，却没有预备时刻、运力安排或贯通票证。不同运营方车辆陆续到达，乘客排两次队，一辆无障碍车还被派错分支。集中中心在正常服务中降低了成本，中断却传播到本来无需进入市区的旅程。傍晚，临时标牌互相矛盾，不同服务的车票也无法贯通。维尔拿获奖地图指路，雨水却泡烂一角，抹掉唯一中央换乘标记。",
-      "规划师用小木片在板上比较多种排列。中央枢纽聚集需求、缩短部分行程，也更依赖一个节点；环、网格、树形与混合结构各有路径、换乘、成本和替代。图上画了连接还不够，容量、班次、票制、车辆兼容、电力与运营必须让它在相关情形下真能使用。",
-      "获奖中心的装饰图盖住扩站拨款表。维尔把图卷起，将款项投向不显眼的连接：恢复关键横线，增加一段外环，并准备枢纽关闭时的协调接驳；关键节点加强防洪并复核共同依赖。城市没有让每站互相直达，而是保护因一次故障遭到过度隔离的重要群体与路线。外部连接取消了新站大厅装饰，维尔接受空墙，并公开说明这笔投资在中心关闭时保护哪些必要旅程。",
-      "下一场暴雨，电子图上的中央站变灰，一段外环弧线仍亮绿。北区医院员工沿弧线绕到西边，维尔站在旧奖牌下，手里拿着第一张被雨泡皱的中心地图。"
+      "图书馆就差几厘米，可三列小火车都过不去了。贺宁把交通展地图中间的圆夹捏在手里，桌上还剩五个夹子，每个都是一座站。孩子们早上还在争哪队送书最快。现在他们把三条绳拉来拉去，火车一列都到不了。",
+      "圆夹不是最靠近书馆的地方。贺宁把三个绳圈拉直，才看见东、西两站各有一根线通到北站，但到馆边小站的最后一段都要经过中央，北站没有直通那一站。她又拿出一张新的图，把北站直接连到馆边小站。两个孩子把中央的夹子再拿掉，这回能沿原来的线各自到北站，再用新线过来。多走一段，却确实送得到。",
+      "一个男孩又想照原样多架一段同色小铁轨。贺宁让他在同一张图上把中间圆夹再取一次，让他自己看会怎样。两根铁轨仍要到原夹位置，最后还是停住。他把新添的绳子一头夹在北站，另一头夹在馆边小站。",
+      "最后一轮，那个原来总挑快火车的女孩把书放到另一列车上。她手指在北边的小站点了两下。“我从这儿绕。”"
     ],
     "conceptName": "Transport network topology",
     "conceptNameZh": "运输网络拓扑",
     "explanationParagraphs": [
-      "Transport network topology describes how nodes and links are arranged, shaping connectivity, path length, transfers, concentration, accessibility, and alternative routes after disruption. Hub-and-spoke, ring, grid, tree, and hybrid structures carry different efficiency and resilience trade-offs. Actual performance also depends on capacity, frequency, interoperability, demand, operations, and common failure sources, not the map alone."
+      "A transport network’s topology describes which places connect and which routes share a node. In the model, taking away the centre interrupts three routes at once. The direct link from north to the library stop is a genuine alternative to going through the centre. Real journeys also depend on service frequency, capacity and travel time."
     ],
     "explanationParagraphsZh": [
-      "运输网络拓扑描述节点与连接怎样排列，从而影响连通性、路径长度、换乘、集中程度、可达性及中断后的替代路线。枢纽辐射、环形、网格、树形和混合结构各有不同效率与韧性权衡。实际表现还取决于容量、班次、互操作性、需求、运营和共同故障来源，不能只看线路图。"
+      "运输网络的拓扑说明哪些地方彼此相连，哪些路线要经过同一个节点。在模型里，中央停用切断三列车的共同下一步。北站加到馆边小站的路径才绕过中央。在真实网络，地图上连通还需考虑班次、容量与时间，不能由一根线直接推出服务稳定。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -29463,11 +29507,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "找一条不经过圆夹的路",
+      "diagramTitle": "先去掉中间站，再看哪里还能通",
+      "diagramSteps": [
+        "看三队正常送书",
+        "移去中央圆夹",
+        "沿已有连线核查共同路径",
+        "试北站到馆边的直接连接",
+        "比较一个平行但仍进中央的路线"
+      ],
+      "diagramStepNotes": [
+        "正常时看起来各有路。",
+        "移除这个节点后都停下。",
+        "到北站有路，前往书馆却共用中央。",
+        "经新线仍能送达，但多绕一段。",
+        "独立替代路线与重复线不等效。"
+      ],
+      "mapping": [
+        "各色夹子 → 各个站点。",
+        "绳子 → 站点之间可通行的连接。",
+        "中央夹子 → 多条路线共用的节点。"
+      ],
+      "boundary": "桌面只测中央不可用时，这几组起终点在图上是否连通。它不能测现实客流、承载能力或其他同时中断。",
+      "reflection": "如果两条小路最后都在同一个门口汇合，那扇门关了，你会怎样确认所谓的第二条路能否出去？"
+    },
+    "module": {
+      "intro": "Can a train get around the round clip?",
+      "diagramTitle": "Remove the centre and trace the routes",
+      "diagramSteps": [
+        "Run the trains on the normal map",
+        "Remove the central clip",
+        "Trace where the routes were shared",
+        "Test the direct connection from north",
+        "Compare a second track into the same centre"
+      ],
+      "diagramStepNotes": [
+        "At first all three can deliver a book.",
+        "They all stop when that node goes.",
+        "Existing lines can reach north, but not the library after the outage.",
+        "A different connection restores that route, with a longer trip.",
+        "A duplicate into the same station does not bypass it."
+      ],
+      "mapping": [
+        "Clips → Stations.",
+        "Cords → Links between them.",
+        "The round clip → A common node on several paths."
+      ],
+      "boundary": "The demonstration checks whether certain routes still connect after one closure. It does not measure real demand, travel time or multiple disruptions.",
+      "reflection": "If two paths lead to one gate, how would you check whether either one is a usable alternative when that gate closes?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Bay City redesigned transit around Central Station. Every suburb gained one direct line to the centre, schedules were easier to coordinate, and central commuters changed less. To balance the operating budget, director Vale closed several lightly used cross-town links. On ordinary days they looked redundant, and the central map won a planning award for elegant simplicity.\n\nHeavy rain later flooded Central Station's signal room. Every radial line stopped outside it. Tracks, vehicles, and stations in the north and west remained usable, yet there was no practical route between those branches without the centre. Hospital staff, repair crews, and displaced passengers stood on separate platforms looking at a dark central dot. The hospital called staff individually to say wards were short. A repair crew could see its destination across the bay but spent three hours moving back toward the centre before learning the hub would stay closed.\n\nVale ordered buses to carry everyone around the closure, but no prepared timetable, loading plan, or through ticket existed. Drivers arrived from different operators, passengers queued twice, and one accessible vehicle was sent to the wrong branch. The concentrated centre had reduced cost in normal service; its interruption now propagated across trips that never needed to enter downtown. By evening, temporary signs contradicted one another and separate tickets would not validate across services. Vale used the award map to direct passengers until rain dissolved one corner and erased the only central interchange symbol.\n\nPlanners compared several arrangements using small tokens on a board. A central hub concentrated demand and shortened some journeys but increased dependence on one node. Rings, grids, trees, and hybrids offered different path lengths, transfers, costs, and alternatives. A drawn connection counted only if capacity, frequency, fares, compatible vehicles, power, and operations made it usable under the relevant condition.\n\nThe award-winning centre's decorative drawings covered the station-expansion grant sheet. Vale rolled them up and funded less visible links: selected cross-town service, part of an outer ring, and coordinated bridging when the hub closed. Critical nodes received flood protection and reviewed dependencies. The changes did not give every station a direct line; they protected essential groups and routes where one failure had caused disproportionate isolation. The outer connection cancelled the concourse decoration. Vale accepted the bare walls and published which essential trips the investment protected during closure.\n\nAt the next storm, Central Station turned grey on the electronic map. A curved outer segment stayed green. North-side hospital workers followed that arc west while Vale stood beneath the old award plaque, holding the first rain-stained central map.",
-    "storyBodyZh": "环湾城把公共交通改成以中央站为心。每个郊区有一条直进中心的线，时刻较易协调，中心通勤者也少换乘。为平衡运营预算，主管维尔关闭几条客流较低的横线；正常日里它们像重复，中央地图还因简洁获得规划奖。\n\n后来暴雨淹没中央站信号室，所有辐射线停在外围。北区与西区的轨道、车辆、车站仍可用，两分支之间却没有不经中心的实际路径。医院员工、维修队和转移旅客站在不同站台，一起望着熄灭的中央圆点。医院逐个致电员工，说明病区缺人。一支维修队隔湾能看见目的地，却先向中心挪了三小时，才知道枢纽不会重开。\n\n维尔命公交把所有人绕过去，却没有预备时刻、运力安排或贯通票证。不同运营方车辆陆续到达，乘客排两次队，一辆无障碍车还被派错分支。集中中心在正常服务中降低了成本，中断却传播到本来无需进入市区的旅程。傍晚，临时标牌互相矛盾，不同服务的车票也无法贯通。维尔拿获奖地图指路，雨水却泡烂一角，抹掉唯一中央换乘标记。\n\n规划师用小木片在板上比较多种排列。中央枢纽聚集需求、缩短部分行程，也更依赖一个节点；环、网格、树形与混合结构各有路径、换乘、成本和替代。图上画了连接还不够，容量、班次、票制、车辆兼容、电力与运营必须让它在相关情形下真能使用。\n\n获奖中心的装饰图盖住扩站拨款表。维尔把图卷起，将款项投向不显眼的连接：恢复关键横线，增加一段外环，并准备枢纽关闭时的协调接驳；关键节点加强防洪并复核共同依赖。城市没有让每站互相直达，而是保护因一次故障遭到过度隔离的重要群体与路线。外部连接取消了新站大厅装饰，维尔接受空墙，并公开说明这笔投资在中心关闭时保护哪些必要旅程。\n\n下一场暴雨，电子图上的中央站变灰，一段外环弧线仍亮绿。北区医院员工沿弧线绕到西边，维尔站在旧奖牌下，手里拿着第一张被雨泡皱的中心地图。",
-    "explanation": "Transport network topology describes how nodes and links are arranged, shaping connectivity, path length, transfers, concentration, accessibility, and alternative routes after disruption. Hub-and-spoke, ring, grid, tree, and hybrid structures carry different efficiency and resilience trade-offs. Actual performance also depends on capacity, frequency, interoperability, demand, operations, and common failure sources, not the map alone.",
-    "explanationZh": "运输网络拓扑描述节点与连接怎样排列，从而影响连通性、路径长度、换乘、集中程度、可达性及中断后的替代路线。枢纽辐射、环形、网格、树形和混合结构各有不同效率与韧性权衡。实际表现还取决于容量、班次、互操作性、需求、运营和共同故障来源，不能只看线路图。"
+    "storyBody": "The library was a few centimetres away and none of the three toy trains could reach it. Hana held the round clip from the middle of the transit map in her hand. The five clips left on the table each stood for a station. That morning the children had argued about whose train could deliver a book fastest. Now they pulled their three cords this way and that. None got through.\n\nThe round clip wasn’t the one nearest the library. Hana straightened the cords. The east and west stations already had lines to the northern one, but every route to the little stop by the library still passed through the centre. There was no connection from north straight to that stop. On another map she connected the north station directly to the stop by the library. Two children removed the central clip from this one too. From east or west they could use an old line to reach the north station, then take the new one. The trip took a little longer, but the books arrived.\n\nA boy tried adding another stretch of track to the original map. Hana had him remove the round clip again. Both stretches still met at the missing station and the train still stopped. He took the new cord and clipped one end to the north station, the other to the small stop.\n\nOn the last run the girl who always picked the fastest train put her book on another one. She tapped the north station twice. “I’m going around this way.”",
+    "storyBodyZh": "图书馆就差几厘米，可三列小火车都过不去了。贺宁把交通展地图中间的圆夹捏在手里，桌上还剩五个夹子，每个都是一座站。孩子们早上还在争哪队送书最快。现在他们把三条绳拉来拉去，火车一列都到不了。\n\n圆夹不是最靠近书馆的地方。贺宁把三个绳圈拉直，才看见东、西两站各有一根线通到北站，但到馆边小站的最后一段都要经过中央，北站没有直通那一站。她又拿出一张新的图，把北站直接连到馆边小站。两个孩子把中央的夹子再拿掉，这回能沿原来的线各自到北站，再用新线过来。多走一段，却确实送得到。\n\n一个男孩又想照原样多架一段同色小铁轨。贺宁让他在同一张图上把中间圆夹再取一次，让他自己看会怎样。两根铁轨仍要到原夹位置，最后还是停住。他把新添的绳子一头夹在北站，另一头夹在馆边小站。\n\n最后一轮，那个原来总挑快火车的女孩把书放到另一列车上。她手指在北边的小站点了两下。“我从这儿绕。”",
+    "explanation": "A transport network’s topology describes which places connect and which routes share a node. In the model, taking away the centre interrupts three routes at once. The direct link from north to the library stop is a genuine alternative to going through the centre. Real journeys also depend on service frequency, capacity and travel time.",
+    "explanationZh": "运输网络的拓扑说明哪些地方彼此相连，哪些路线要经过同一个节点。在模型里，中央停用切断三列车的共同下一步。北站加到馆边小站的路径才绕过中央。在真实网络，地图上连通还需考虑班次、容量与时间，不能由一根线直接推出服务稳定。"
   },
   {
     "id": "1041-last-mile-integration",
@@ -29476,31 +29570,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1041",
     "fieldTitle": "Transport services",
     "fieldTitleZh": "运输服务",
-    "title": "A Thirty-Minute Train and a Two-Hour Journey",
-    "titleZh": "三十分钟的列车，两个小时的旅程",
-    "summary": "A new express reduces travel between two cities to thirty minutes, yet passengers still spend two hours getting from home to the remote station and onward to work.",
-    "summaryZh": "新快线把两城之间缩到三十分钟，乘客从家到偏远车站、再从终点到办公室，却仍要花上两个小时。",
+    "title": "How Long After the Train?",
+    "titleZh": "下车以后还有多久",
+    "summary": "Alice sends the orchestra a screenshot of her train arrival. The teacher asks whether that means the station or the rehearsal room.",
+    "summaryZh": "许佳把火车到站时间截图发给乐团，排练老师却问她答应的是到站还是到教室。",
     "storyParagraphs": [
-      "The Sea Plain Express advertised thirty minutes between two cities. Accountant Suna left home at 6:30 on opening day, waited forty minutes for a feeder bus, and reached the suburban station just before departure. The train arrived on time, but the city bus at the other end had left two minutes earlier. She dragged a suitcase to the office on foot. The thirty-minute service produced a two-hour door-to-door journey. Suna arrived forty minutes late to a client meeting and paid for a taxi on the final section. Her manager held up the rail advertisement and asked why a thirty-minute trip needed an expense claim.",
-      "The railway said its train was punctual. Each bus company said it followed its own timetable, and the station accepted no responsibility between separate tickets. Every segment met its internal target while the handoffs failed. A wheelchair user missed an inaccessible connection, a night worker found the feeder already closed, and a small trader lost a parcel whose transfer record ended at the main platform. The parcel belonged to medicine stock for a clinic; staff found it only after the receiving window had closed. None of the separate dashboards showed a delay because responsibility had vanished at the transfer.",
-      "The mayor had promised that faster rail would bring employers to the region. A prospective tenant waited for the published train time while local operators waited for blame. She withheld the investment campaign, lost the tenant, and sent the organisations to rebuild the complete journey. Teams travelled passenger and parcel routes, measuring waiting, walking, reliability, accessibility, information, fares, luggage handover, and responsibility at disruption—not only time in the fastest vehicle. They found that the shortest transfer on paper forced users through stairs and a long outside crossing. A slightly longer same-level connection was faster for many travellers and survived small delays better.",
-      "Feeder arrivals gained reliable transfer margins; walking and cycling routes became continuous with secure parking; platforms were made accessible; fares, real-time information, and delay responsibility were coordinated where feasible. Parcel and baggage transfers received accountable handover. Connections were not tightened to a single fragile minute: small delays needed space, while excessive waiting remained a cost. Drivers' shifts, affordability, neighbourhood service, environment, and different users constrained the design. One bus operator resisted waiting because it would harm its punctuality score. The city changed the shared measure to completed connections and total journey reliability, then funded the extra driver time.",
-      "Months later, Suna took the express again. The train doors opened as the connecting bus displayed her district across the same accessible level. Her suitcase transfer appeared on one record, and one fare covered the trip. She crossed without running. The old thirty-minute advertisement remained folded in the suitcase pocket beside her first two-hour taxi receipt."
+      "“Thirty minutes.” Alice sent the rehearsal group a screenshot of the train’s arrival time. Two borrowed music stands were wedged by her feet. She promised she’d be there before they opened up. The teacher with the key asked, “To the station or to the room?”",
+      "Across the street from the station, Alice saw the school shuttle pull away. The next one was in forty-five minutes. A riverside walk looked quicker, but part of it was a flight of steps. Alice had two stands clipped together and had already had to put them down to open the heavy door at the station. Water dripped from the awning. She checked the address again.",
+      "Before the following week’s rehearsal, the organiser asked Alice which train she planned to take. Alice had come out on the east side, while the shuttle picked people up on the west. The organiser checked both sides, then put the route from the west exit to the shuttle on the hall’s page and marked the sloping walking route separately from the steps. They also pushed rehearsal back ten minutes to allow time for that connection.",
+      "On rehearsal day Alice followed the note from the west exit and caught the shuttle. The organiser was turning the key as the bus pulled up beside the rehearsal room. Alice passed over the stands and replied to her own screenshot. “This time, the room.”"
     ],
     "storyParagraphsZh": [
-      "海原快线广告只写“两城三十分钟”。开通首日，会计师苏娜六点半离家，等四十分钟接驳车，赶到郊外站；列车准时抵达另一城，市内公交却在两分钟前开走。她拖箱步行到办公室，三十分钟列车制造了一趟两小时门到门旅程。苏娜迟到四十分钟，最后一段还付了出租车费。经理举着铁路广告问，三十分钟旅程为何要报销。",
-      "铁路说列车准点，各公交公司说遵守自身时刻，车站也不负责两张票之间。每段内部指标都合格，交接却破碎。轮椅使用者错过不可及连接，夜班工人发现接驳已停，一名小商人的包裹则在主站台后失去转运记录。丢失包裹装的是诊所用品，找到时收货窗口已关闭。各家公司仪表都没有延误，因为责任在交接处消失。",
-      "市长曾承诺快线会吸引企业。一名潜在租户等着公布列车时间，地方运营方则等着被归咎。她压下招商宣传，失去这名租户，并让各机构重做完整旅程。团队亲自走完乘客与包裹路径，测量等待、步行、可靠、无障碍、信息、票价、行李交接和中断责任，不只看最快车辆里的时间。团队发现，纸上最短换乘要经过楼梯与漫长室外通道；稍长的同层连接对许多人反而更快，也更能容纳小延误。",
-      "接驳到站留出可靠换乘余量，步行骑行路线连续并有存车，站台实现无障碍；票证、实时信息与延误责任在可行处协调，包裹行李有具名交接。连接没有压成脆弱的一分钟：小延误需要余量，过久等待也是成本。司机排班、可负担性、社区服务、环境与不同使用者共同限制设计。一家公交运营方拒绝等候，怕损害准点分。城市把共同指标改为完成换乘和全程可靠，并为额外司机工时付费。",
-      "几个月后，苏娜再次乘快线。列车门打开时，对面同层无障碍站台的公交亮出她所在区；行李转运出现在一条记录里，一张票覆盖全程。她不用奔跑。旧“三十分钟”广告仍折在箱袋，旁边是第一次两小时旅程的出租车票。"
+      "“三十分钟。”许佳把火车到站时间截给排练的人看，两只借来的谱架已经挤在脚边。她答应赶在开门前到。负责开门的老师问：“你到的是火车站，还是教室？”",
+      "下车过街以后，她才看见傍晚去学校的接驳车刚走。下一班四十五分钟后。地图上沿河走比等车快，前面却有一段台阶。她手里两只谱架夹在一起，放到地上才能抬车站那扇重门。雨从屋沿滴下来，她重新看了看会场地址。",
+      "为下周的排练，负责人先问她打算坐哪一班火车，再核对接驳车停在车站哪一侧。许佳上次从东出口出来，还得绕回西侧才能到接驳站。负责人问过以后，在会场网站上写明西出口到接驳车的路线，另标出步行时有坡的一段和有台阶的一段。接下来的排练晚十分钟开，给走这条接驳路线的人留时间。",
+      "排练那天，许佳照指示从西出口走，赶上靠那边的车。车停到教室旁时，负责人正转钥匙。许佳把谱架递过去，重新点开那条截图，在下面写了一句：“这回是教室。”"
     ],
     "conceptName": "Last-mile and intermodal integration",
     "conceptNameZh": "最后一公里与多式联运",
     "explanationParagraphs": [
-      "Last-mile and intermodal integration coordinates origin and destination movement with handoffs among modes in infrastructure, schedules, information, tickets, equipment, baggage or freight, responsibility, and accessibility. The goal is a reliable door-to-door journey rather than the fastest trunk segment. Interfaces need compatibility, traceability, and disruption plans while accounting for total cost, workers, users, communities, and environment."
+      "Intermodal integration joins the start, the main ride, transfers and the final leg into one trip. Time on a train doesn’t include finding the right exit, waiting for another service or reaching the actual destination. Information, timings and usable routes need to fit together."
     ],
     "explanationParagraphsZh": [
-      "最后一公里与多式联运把起点和终点移动，同不同运输方式在基础设施、时刻、信息、票证、设备、行李或货物、责任和无障碍上的交接协调起来，目标是可靠门到门旅程而非单段最快。接口需兼容、可追踪并有中断应变，同时兼顾总成本、劳动者、使用者、社区和环境。"
+      "多式联运把起点、主程、换乘和最后一段放在同一次出行里。火车在途时间没有包含找出口、等接驳或从下车点进会场。要让人用得上，信息、车次和实际可走的路要接得上。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29510,10 +29602,60 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "火车到站不是排练教室",
+      "diagramTitle": "算整段路，核每一处能否接上",
+      "diagramSteps": [
+        "先看三十分钟的火车",
+        "发现换乘错过",
+        "查东西出口与停靠点",
+        "公布步行和接驳方案",
+        "按实际到教室时间复试"
+      ],
+      "diagramStepNotes": [
+        "车辆行驶时间只覆盖主程。",
+        "等下一班也算整段时间。",
+        "从东边出来需要额外绕路。",
+        "把有坡和有台阶的路线写清。",
+        "开门安排留了连接时间。"
+      ],
+      "mapping": [
+        "火车到站时间 → 主程时刻。",
+        "等车、找出口和走路 → 接近目的地的环节。",
+        "教室开门 → 旅程实际用途能够开始。"
+      ],
+      "boundary": "场景核对的是一条路、一个时段与两件随身物。其他人的行动需求与车况要单独检查。",
+      "reflection": "如果朋友说坐地铁只要二十分钟，你要记哪些时间来判断多久能到他的门口？"
+    },
+    "module": {
+      "intro": "Getting to the room",
+      "diagramTitle": "Check the trip beyond the main ride",
+      "diagramSteps": [
+        "See the thirty-minute train journey",
+        "Miss the shuttle",
+        "Check both exits and its stop",
+        "Explain the available routes",
+        "Compare the actual room arrival"
+      ],
+      "diagramStepNotes": [
+        "On-board time describes one part of the trip.",
+        "Waiting counts in total travel time.",
+        "Leaving through the east exit means going back around.",
+        "Show the sloping route separately from the steps.",
+        "Allow time to make the connection before rehearsal."
+      ],
+      "mapping": [
+        "The train’s arrival time → Timing of the main ride.",
+        "Waiting, exits and walking → Connections and the last part.",
+        "The unlocked rehearsal room → The activity the travel serves."
+      ],
+      "boundary": "This story checks one route, time and set of carried items. Other people, travel conditions and trips require their own checks.",
+      "reflection": "If a friend says it takes twenty minutes by metro, what other times would you record to know when you can actually be at their door?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The Sea Plain Express advertised thirty minutes between two cities. Accountant Suna left home at 6:30 on opening day, waited forty minutes for a feeder bus, and reached the suburban station just before departure. The train arrived on time, but the city bus at the other end had left two minutes earlier. She dragged a suitcase to the office on foot. The thirty-minute service produced a two-hour door-to-door journey. Suna arrived forty minutes late to a client meeting and paid for a taxi on the final section. Her manager held up the rail advertisement and asked why a thirty-minute trip needed an expense claim.\n\nThe railway said its train was punctual. Each bus company said it followed its own timetable, and the station accepted no responsibility between separate tickets. Every segment met its internal target while the handoffs failed. A wheelchair user missed an inaccessible connection, a night worker found the feeder already closed, and a small trader lost a parcel whose transfer record ended at the main platform. The parcel belonged to medicine stock for a clinic; staff found it only after the receiving window had closed. None of the separate dashboards showed a delay because responsibility had vanished at the transfer.\n\nThe mayor had promised that faster rail would bring employers to the region. A prospective tenant waited for the published train time while local operators waited for blame. She withheld the investment campaign, lost the tenant, and sent the organisations to rebuild the complete journey. Teams travelled passenger and parcel routes, measuring waiting, walking, reliability, accessibility, information, fares, luggage handover, and responsibility at disruption—not only time in the fastest vehicle. They found that the shortest transfer on paper forced users through stairs and a long outside crossing. A slightly longer same-level connection was faster for many travellers and survived small delays better.\n\nFeeder arrivals gained reliable transfer margins; walking and cycling routes became continuous with secure parking; platforms were made accessible; fares, real-time information, and delay responsibility were coordinated where feasible. Parcel and baggage transfers received accountable handover. Connections were not tightened to a single fragile minute: small delays needed space, while excessive waiting remained a cost. Drivers' shifts, affordability, neighbourhood service, environment, and different users constrained the design. One bus operator resisted waiting because it would harm its punctuality score. The city changed the shared measure to completed connections and total journey reliability, then funded the extra driver time.\n\nMonths later, Suna took the express again. The train doors opened as the connecting bus displayed her district across the same accessible level. Her suitcase transfer appeared on one record, and one fare covered the trip. She crossed without running. The old thirty-minute advertisement remained folded in the suitcase pocket beside her first two-hour taxi receipt.",
-    "storyBodyZh": "海原快线广告只写“两城三十分钟”。开通首日，会计师苏娜六点半离家，等四十分钟接驳车，赶到郊外站；列车准时抵达另一城，市内公交却在两分钟前开走。她拖箱步行到办公室，三十分钟列车制造了一趟两小时门到门旅程。苏娜迟到四十分钟，最后一段还付了出租车费。经理举着铁路广告问，三十分钟旅程为何要报销。\n\n铁路说列车准点，各公交公司说遵守自身时刻，车站也不负责两张票之间。每段内部指标都合格，交接却破碎。轮椅使用者错过不可及连接，夜班工人发现接驳已停，一名小商人的包裹则在主站台后失去转运记录。丢失包裹装的是诊所用品，找到时收货窗口已关闭。各家公司仪表都没有延误，因为责任在交接处消失。\n\n市长曾承诺快线会吸引企业。一名潜在租户等着公布列车时间，地方运营方则等着被归咎。她压下招商宣传，失去这名租户，并让各机构重做完整旅程。团队亲自走完乘客与包裹路径，测量等待、步行、可靠、无障碍、信息、票价、行李交接和中断责任，不只看最快车辆里的时间。团队发现，纸上最短换乘要经过楼梯与漫长室外通道；稍长的同层连接对许多人反而更快，也更能容纳小延误。\n\n接驳到站留出可靠换乘余量，步行骑行路线连续并有存车，站台实现无障碍；票证、实时信息与延误责任在可行处协调，包裹行李有具名交接。连接没有压成脆弱的一分钟：小延误需要余量，过久等待也是成本。司机排班、可负担性、社区服务、环境与不同使用者共同限制设计。一家公交运营方拒绝等候，怕损害准点分。城市把共同指标改为完成换乘和全程可靠，并为额外司机工时付费。\n\n几个月后，苏娜再次乘快线。列车门打开时，对面同层无障碍站台的公交亮出她所在区；行李转运出现在一条记录里，一张票覆盖全程。她不用奔跑。旧“三十分钟”广告仍折在箱袋，旁边是第一次两小时旅程的出租车票。",
-    "explanation": "Last-mile and intermodal integration coordinates origin and destination movement with handoffs among modes in infrastructure, schedules, information, tickets, equipment, baggage or freight, responsibility, and accessibility. The goal is a reliable door-to-door journey rather than the fastest trunk segment. Interfaces need compatibility, traceability, and disruption plans while accounting for total cost, workers, users, communities, and environment.",
-    "explanationZh": "最后一公里与多式联运把起点和终点移动，同不同运输方式在基础设施、时刻、信息、票证、设备、行李或货物、责任和无障碍上的交接协调起来，目标是可靠门到门旅程而非单段最快。接口需兼容、可追踪并有中断应变，同时兼顾总成本、劳动者、使用者、社区和环境。"
+    "storyBody": "“Thirty minutes.” Alice sent the rehearsal group a screenshot of the train’s arrival time. Two borrowed music stands were wedged by her feet. She promised she’d be there before they opened up. The teacher with the key asked, “To the station or to the room?”\n\nAcross the street from the station, Alice saw the school shuttle pull away. The next one was in forty-five minutes. A riverside walk looked quicker, but part of it was a flight of steps. Alice had two stands clipped together and had already had to put them down to open the heavy door at the station. Water dripped from the awning. She checked the address again.\n\nBefore the following week’s rehearsal, the organiser asked Alice which train she planned to take. Alice had come out on the east side, while the shuttle picked people up on the west. The organiser checked both sides, then put the route from the west exit to the shuttle on the hall’s page and marked the sloping walking route separately from the steps. They also pushed rehearsal back ten minutes to allow time for that connection.\n\nOn rehearsal day Alice followed the note from the west exit and caught the shuttle. The organiser was turning the key as the bus pulled up beside the rehearsal room. Alice passed over the stands and replied to her own screenshot. “This time, the room.”",
+    "storyBodyZh": "“三十分钟。”许佳把火车到站时间截给排练的人看，两只借来的谱架已经挤在脚边。她答应赶在开门前到。负责开门的老师问：“你到的是火车站，还是教室？”\n\n下车过街以后，她才看见傍晚去学校的接驳车刚走。下一班四十五分钟后。地图上沿河走比等车快，前面却有一段台阶。她手里两只谱架夹在一起，放到地上才能抬车站那扇重门。雨从屋沿滴下来，她重新看了看会场地址。\n\n为下周的排练，负责人先问她打算坐哪一班火车，再核对接驳车停在车站哪一侧。许佳上次从东出口出来，还得绕回西侧才能到接驳站。负责人问过以后，在会场网站上写明西出口到接驳车的路线，另标出步行时有坡的一段和有台阶的一段。接下来的排练晚十分钟开，给走这条接驳路线的人留时间。\n\n排练那天，许佳照指示从西出口走，赶上靠那边的车。车停到教室旁时，负责人正转钥匙。许佳把谱架递过去，重新点开那条截图，在下面写了一句：“这回是教室。”",
+    "explanation": "Intermodal integration joins the start, the main ride, transfers and the final leg into one trip. Time on a train doesn’t include finding the right exit, waiting for another service or reaching the actual destination. Information, timings and usable routes need to fit together.",
+    "explanationZh": "多式联运把起点、主程、换乘和最后一段放在同一次出行里。火车在途时间没有包含找出口、等接驳或从下车点进会场。要让人用得上，信息、车次和实际可走的路要接得上。"
   }
 ];
