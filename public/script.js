@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.419";
+const appVersion = "0.1.420";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15996,7 +15996,8 @@ const storyThemeSongIds = {
   "0921-universal-design": "5ecb7028-f17e-4a2d-b53f-30fb23037055",
   "0214-tacit-knowledge": "3a520734-bb86-4b44-bcd3-32da6f7f695f",
   "0713-grid-balancing": "5bd90955-11a1-46a3-a260-1c049c051491",
-  "0021-orthographic-mapping": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9"
+  "0021-orthographic-mapping": "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9",
+  "0031-metacognitive-regulation": "9b324a9e-7938-40cd-afd2-28b44809ec0a"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -19131,6 +19132,27 @@ const categoryGroupSongEditions = {
         "zh": "个人技能与发展",
         "en": "Personal skills and development"
       }
+    },
+    {
+      "id": "9b324a9e-7938-40cd-afd2-28b44809ec0a",
+      "title": "200 Leave the Gloves Out - MapKAI - Personal skills and development - Metacognitive regulation",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那六双手套》创作。",
+        "en": "A story-theme song for The Six Pairs of Gloves."
+      },
+      "style": {
+        "zh": "室内流行 · 灵魂抒情唱法 · 原始歌词",
+        "en": "Chamber pop with soul-ballad phrasing · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "个人技能与发展",
+        "en": "Personal skills and development"
+      }
     }
   ],
   "009": [
@@ -21422,7 +21444,8 @@ const categorySongTopicLabelsZh = {
   "Universal design": "通用设计",
   "Tacit knowledge": "默会知识",
   "Grid balancing": "电网平衡",
-  "Orthographic mapping": "正字法映射"
+  "Orthographic mapping": "正字法映射",
+  "Metacognitive regulation": "元认知调节"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -21737,6 +21760,9 @@ const categorySongEditionFieldCodes = {
   ],
   "3d7abe06-6c2d-4ba4-b0e1-53bbfe011bb9": [
     "0021"
+  ],
+  "9b324a9e-7938-40cd-afd2-28b44809ec0a": [
+    "0031"
   ]
 };
 
@@ -24994,7 +25020,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.419").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.420").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

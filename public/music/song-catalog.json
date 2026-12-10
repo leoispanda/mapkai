@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 200,
+  "nextNumber": 201,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2539,6 +2539,19 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "199 By Ear, By Sight - MapKAI - Literacy and numeracy - Orthographic mapping"
+    },
+    {
+      "id": "9b324a9e-7938-40cd-afd2-28b44809ec0a",
+      "number": 200,
+      "numberLabel": "200",
+      "songName": "Leave the Gloves Out",
+      "subjectName": "Personal skills and development",
+      "canonicalSubjectName": "Personal skills and development",
+      "conceptName": "Metacognitive regulation",
+      "createdAt": "2026-12-10T19:25:03.527Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "200 Leave the Gloves Out - MapKAI - Personal skills and development - Metacognitive regulation"
     }
   ]
 }
