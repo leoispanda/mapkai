@@ -24595,31 +24595,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0913",
     "fieldTitle": "Nursing and midwifery",
     "fieldTitleZh": "护理与助产",
-    "title": "Every Number Was Still Below Its Line",
-    "titleZh": "每个数字都还没有越线",
-    "summary": "A night nurse sees ordinary-looking numbers drift in the same direction and must interrupt an overstretched ward before any single box turns red.",
-    "summaryZh": "夜班护士发现几项看似普通的数字同时缓慢偏移，在任何单项变红之前，她必须打断一个已超负荷的病区。",
+    "title": "The Three Bowls on the Cards",
+    "titleZh": "纸上的三只小碗",
+    "summary": "The mannequin says it’s fine. Ava’s sister is about to put the green sticker on the board when three observations make her look again.",
+    "summaryZh": "假人说“都好”，赵悦的妹妹已经要贴上完成。三张先后记录让她看出模拟病人的表现还在变化。",
     "storyParagraphs": [
-      "At two in the morning, Nurse Ye Ning had twenty patients, one assistant, and an admission waiting in the corridor. Bed Twelve belonged to Uncle Chen, who had returned from a procedure that afternoon. Each number on his chart still sat near the ward's usual limits. The electronic score did not demand an urgent call. The covering doctor was inserting a line elsewhere and had warned the nurses to reserve calls for clear changes. Ye Ning wanted to finish medicines and observations before the admission arrived, so she copied the score, straightened the blanket, and moved on. The paper chart felt cold against its metal clip; midnight's readings waited one row above.",
-      "Half an hour later Uncle Chen's daughter said, 'He answers me, but he isn't answering like himself.' Ye Ning returned. His breathing was a little faster, pulse a little higher, pressure a little lower, urine output smaller, and skin cooler than at midnight. None alone looked theatrical. On the paper chart, however, Ye Ning drew five small arrows beside the consecutive readings. They all pointed the same way. She checked the equipment, repeated the measurements, and compared them with his earlier baseline rather than with one universal number.",
-      "The covering doctor heard the current score and asked to be called if it crossed the trigger. The admission trolley struck the doorframe behind Ye Ning; another patient was ringing. She could erase the arrows as normal variation and regain ten minutes. Instead she stated the trend, Uncle Chen's changed appearance, and his daughter's concern, then asked for a definite review time. When the promised time passed, she used the ward's escalation route and stayed with the reassessment while her colleague absorbed the unfinished round.",
-      "The senior clinician arrived as the first single value finally crossed its threshold. Ye Ning handed over the chart and said, 'The arrows began before the red box.' Further assessment found a developing complication, and the team changed the level of monitoring and treatment without waiting for a collapse. The earlier baseline, repeated observations, changed appearance, checked equipment, family concern, and closed-loop escalation were all visible in her notes. Ye Ning still paid a cost. Her medication round finished late, the admission waited, and she spent the morning explaining every delay.",
-      "At handover, Ye Ning did not circle the final red number. She passed on the full sequence, what had been checked, who had reviewed it, and what still required follow-up. Uncle Chen's daughter had fallen asleep in the chair, one hand on the blanket. The chart left the ward in a plastic sleeve. Through it, the five pencil arrows remained visible, faint and parallel, beginning several lines before the red box."
+      "“I’m fine.” It was the third time the mannequin had said it. Ava’s little sister had already peeled up the corner of the green “Done” sticker. At the nursing school open day each group had three minutes at the simulation bed. The next child was waiting outside the curtain.",
+      "The nurse running the demonstration pointed to a picture beside the bed. “Look again. Has anyone touched the soup in this last bowl?” Ava’s sister let go of the sticker. She took three cards out from behind the board. All showed the same fictional patient. The cards were marked morning, midday and evening. The soup was finished in the morning, half left at midday and untouched in the evening. In the morning the patient spoke first as the nurse arrived. Later the patient only spoke when asked. Any one of those cards on its own could have passed without notice.",
+      "Ava laid the cards beside the bed in order and asked what else had changed. The instructor put the sticker to one side. She asked the next group to describe the observations in order to the nurse supervising the simulation and say which part they’d seen for themselves. They didn't yet know the cause and couldn't name a condition from a set of cards.",
+      "Ava’s sister put the sticker back where it had been. She moved the bowls into a row. “Would I still see what changed if the first one was missing?”"
     ],
     "storyParagraphsZh": [
-      "凌晨两点，叶宁要照看二十名患者，身边只有一名助手，走廊里还等着一位新入院者。十二床的陈伯下午刚做完操作，记录表上每个数值仍靠近病区平常范围，电子评分也没有要求立即呼叫。值班医生正在别处置管，先前还提醒护士只在“明显变化”时联系。叶宁想在新病人进来前完成给药与观察，便抄下分数，拉直被角，先走向下一床。金属夹板摸上去冰凉，午夜读数还排在刚写的一行上方，像一条尚未引人注意的旧水位线。",
-      "半小时后，陈伯女儿说：“他会回答，可说话不像平时。”叶宁返回床边。陈伯的呼吸比午夜稍快，脉搏稍高，压力稍低，尿量少了一些，皮肤也凉了一些。没有一项惊人。可把连续记录排在一起，她在五个数字旁各画了一支小箭头，方向完全相同。她先检查仪器，再重复测量，并把结果与陈伯此前的基线比较，而不是只盯一个通用界值。",
-      "值班医生听完当前评分，仍让她等越过触发线再打电话。身后，入院推车撞到门框，另一床铃声也响了。叶宁只要把箭头当成正常波动，就能立刻省下十分钟。她却再次说明连续趋势、患者外观变化和家属担忧，并要求约定明确复评时间。约定时间过去仍无人来，她按病区升级路径再次联系，自己留在床边复查，同事只好接过她未完成的工作。",
-      "高级医生赶到时，第一个单项数值刚越过警戒线。叶宁递过记录表，只说：“箭头在红框以前就开始了。”进一步评估发现并发问题正在发展，团队随即调整监测与处理，没有等到患者突然崩溃。此前基线、重复观察、外观变化、仪器核验、家属担忧和闭环升级都留在记录中。叶宁也付了代价：给药延迟，新入院者等得更久，天亮后她逐项解释所有耽搁。",
-      "交班时，叶宁没有只圈最后那个红色数字。她把完整趋势、已核查事项、谁完成复评以及仍需跟进的环节都交了出去。陈伯女儿已经靠在椅上睡着，一只手还搭着被角。记录表装进透明套离开病房，隔着塑料仍能看见五支淡淡的铅笔箭头，它们从红框前好几行便开始并排向下。"
+      "“都好。”假人第三次这样说。赵悦的妹妹已经把绿贴纸揭开一角，上面写着“完成”。护理学院给这张模拟病床留了三分钟，下一个预约的小孩正等在床帘外。",
+      "带活动的护士指了指床边那张纸卡。“再看看，最后这碗汤喝过吗？”妹妹松开了绿贴纸。她从纸板背面抽出三张卡，都是同一个虚构病人。三张分别记着早、中、晚的场景。早上那碗汤喝完了，中午剩一半，晚上一口没碰。早上的病人先同护士说话，后两次要等人问才答。每张卡单独拿出来，都不像一个确定的警报。",
+      "赵悦把卡从前到后摆在床边，问假人现在还有什么不同。老师把“完成”这一步挪开，请下一轮同学按先后复述给这个模拟病人的带教护士，也说清哪一次是他们亲眼看见的。还不知道变化是谁造成的，也不能从卡片给这个病人起一个病名。",
+      "妹妹把绿贴纸放回原来的地方，又把三只小碗挪成一排。这次她问：“如果少了第一只，我还能看见是怎么变的吗？”"
     ],
     "conceptName": "Early warning through clinical observation",
     "conceptNameZh": "临床观察与早期预警",
     "explanationParagraphs": [
-      "Early warning observation combines repeated vital signs, change from the patient's baseline, trends, overall clinical appearance, and concerns raised by staff, patients, or families. Structured scores and trigger thresholds can standardize recognition and escalation, but one normal value or a low score does not automatically cancel a concerning pattern, and a score does not replace clinical judgment. Reliable practice includes verifying unexpected readings, documenting change, reassessing, communicating the trajectory, and closing the loop on who will review and follow up. Exact thresholds and responses depend on the patient, setting, and local protocol."
+      "Early observation compares a person’s baseline, later changes, and evidence from different sources. An individual sign can be ambiguous. Putting what was observed, when it occurred and what remains uncertain on the same timeline helps the person responsible for reviewing the situation."
     ],
     "explanationParagraphsZh": [
-      "临床早期预警把重复生命体征、相对患者基线的变化、连续趋势、整体表现及医护、患者或家属的担忧结合起来。结构化评分和触发线可帮助统一识别与升级，但单个正常值或低分不能自动抵消可疑趋势，评分也不替代临床判断。还需核验异常读数、记录变化、复评、传递完整轨迹并闭环确认由谁跟进；具体阈值依患者、场景与当地流程而定。"
+      "早期观察需要结合同一人的先前状态、随后变化和不同来源的证据。有些信号单独看并不明确，把出现时间、实际见到的现象以及还不知道的部分写在同一条时间线上，可供负责评估的人复核。"
     ],
     "mode": "lens-fable",
     "status": "approved",
@@ -24629,11 +24627,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "把三张模拟记录排成一行",
+      "diagramTitle": "为什么要多看前后变化",
+      "diagramSteps": [
+        "听见假人的答复",
+        "找到三张不同时段的记录",
+        "对照进食与互动的过去和现在",
+        "按先后复述观察",
+        "保留下一步待核实事项"
+      ],
+      "diagramStepNotes": [
+        "重复的话只是单项信息。",
+        "三张对应同一个虚构病人。",
+        "持续变化比孤立结果多提供线索。",
+        "说明不同记录来源。",
+        "模拟观察不自行推出病名。"
+      ],
+      "mapping": [
+        "三只小碗 → 同一现象在三个时段的记录。",
+        "当面听到的话 → 此刻的单条观察。",
+        "给带教护士的复述 → 带时间和来源交接。"
+      ],
+      "boundary": "示范只用于理解观察连续性，没有临床评分、阈值或具体处置指引。",
+      "reflection": "如果三条记录中漏了午间一次，你会怎样把变化与不确定写给下一位观察者？"
+    },
+    "module": {
+      "intro": "Line up the three simulation cards",
+      "diagramTitle": "Why changes over time matter",
+      "diagramSteps": [
+        "Hear the mannequin answer",
+        "Find three observations at different times",
+        "Compare food and conversation across them",
+        "Describe the observations in order",
+        "Leave the cause open for review"
+      ],
+      "diagramStepNotes": [
+        "A repeated answer is one piece of evidence.",
+        "The three cards refer to the same fictional person.",
+        "Change over time adds a clue.",
+        "Say what you personally observed and what was recorded.",
+        "The simulation does not establish a diagnosis."
+      ],
+      "mapping": [
+        "Three soup bowls → A series of observations.",
+        "What the mannequin says now → One observation at the current time.",
+        "The report to the nurse → A chronological handover with sources."
+      ],
+      "boundary": "The simulation illustrates observation over time. Its examples do not define clinical thresholds or action for a patient.",
+      "reflection": "If the middle observation was missing, how would you explain what had changed and what you still did not know?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "At two in the morning, Nurse Ye Ning had twenty patients, one assistant, and an admission waiting in the corridor. Bed Twelve belonged to Uncle Chen, who had returned from a procedure that afternoon. Each number on his chart still sat near the ward's usual limits. The electronic score did not demand an urgent call. The covering doctor was inserting a line elsewhere and had warned the nurses to reserve calls for clear changes. Ye Ning wanted to finish medicines and observations before the admission arrived, so she copied the score, straightened the blanket, and moved on. The paper chart felt cold against its metal clip; midnight's readings waited one row above.\n\nHalf an hour later Uncle Chen's daughter said, 'He answers me, but he isn't answering like himself.' Ye Ning returned. His breathing was a little faster, pulse a little higher, pressure a little lower, urine output smaller, and skin cooler than at midnight. None alone looked theatrical. On the paper chart, however, Ye Ning drew five small arrows beside the consecutive readings. They all pointed the same way. She checked the equipment, repeated the measurements, and compared them with his earlier baseline rather than with one universal number.\n\nThe covering doctor heard the current score and asked to be called if it crossed the trigger. The admission trolley struck the doorframe behind Ye Ning; another patient was ringing. She could erase the arrows as normal variation and regain ten minutes. Instead she stated the trend, Uncle Chen's changed appearance, and his daughter's concern, then asked for a definite review time. When the promised time passed, she used the ward's escalation route and stayed with the reassessment while her colleague absorbed the unfinished round.\n\nThe senior clinician arrived as the first single value finally crossed its threshold. Ye Ning handed over the chart and said, 'The arrows began before the red box.' Further assessment found a developing complication, and the team changed the level of monitoring and treatment without waiting for a collapse. The earlier baseline, repeated observations, changed appearance, checked equipment, family concern, and closed-loop escalation were all visible in her notes. Ye Ning still paid a cost. Her medication round finished late, the admission waited, and she spent the morning explaining every delay.\n\nAt handover, Ye Ning did not circle the final red number. She passed on the full sequence, what had been checked, who had reviewed it, and what still required follow-up. Uncle Chen's daughter had fallen asleep in the chair, one hand on the blanket. The chart left the ward in a plastic sleeve. Through it, the five pencil arrows remained visible, faint and parallel, beginning several lines before the red box.",
-    "storyBodyZh": "凌晨两点，叶宁要照看二十名患者，身边只有一名助手，走廊里还等着一位新入院者。十二床的陈伯下午刚做完操作，记录表上每个数值仍靠近病区平常范围，电子评分也没有要求立即呼叫。值班医生正在别处置管，先前还提醒护士只在“明显变化”时联系。叶宁想在新病人进来前完成给药与观察，便抄下分数，拉直被角，先走向下一床。金属夹板摸上去冰凉，午夜读数还排在刚写的一行上方，像一条尚未引人注意的旧水位线。\n\n半小时后，陈伯女儿说：“他会回答，可说话不像平时。”叶宁返回床边。陈伯的呼吸比午夜稍快，脉搏稍高，压力稍低，尿量少了一些，皮肤也凉了一些。没有一项惊人。可把连续记录排在一起，她在五个数字旁各画了一支小箭头，方向完全相同。她先检查仪器，再重复测量，并把结果与陈伯此前的基线比较，而不是只盯一个通用界值。\n\n值班医生听完当前评分，仍让她等越过触发线再打电话。身后，入院推车撞到门框，另一床铃声也响了。叶宁只要把箭头当成正常波动，就能立刻省下十分钟。她却再次说明连续趋势、患者外观变化和家属担忧，并要求约定明确复评时间。约定时间过去仍无人来，她按病区升级路径再次联系，自己留在床边复查，同事只好接过她未完成的工作。\n\n高级医生赶到时，第一个单项数值刚越过警戒线。叶宁递过记录表，只说：“箭头在红框以前就开始了。”进一步评估发现并发问题正在发展，团队随即调整监测与处理，没有等到患者突然崩溃。此前基线、重复观察、外观变化、仪器核验、家属担忧和闭环升级都留在记录中。叶宁也付了代价：给药延迟，新入院者等得更久，天亮后她逐项解释所有耽搁。\n\n交班时，叶宁没有只圈最后那个红色数字。她把完整趋势、已核查事项、谁完成复评以及仍需跟进的环节都交了出去。陈伯女儿已经靠在椅上睡着，一只手还搭着被角。记录表装进透明套离开病房，隔着塑料仍能看见五支淡淡的铅笔箭头，它们从红框前好几行便开始并排向下。",
-    "explanation": "Early warning observation combines repeated vital signs, change from the patient's baseline, trends, overall clinical appearance, and concerns raised by staff, patients, or families. Structured scores and trigger thresholds can standardize recognition and escalation, but one normal value or a low score does not automatically cancel a concerning pattern, and a score does not replace clinical judgment. Reliable practice includes verifying unexpected readings, documenting change, reassessing, communicating the trajectory, and closing the loop on who will review and follow up. Exact thresholds and responses depend on the patient, setting, and local protocol.",
-    "explanationZh": "临床早期预警把重复生命体征、相对患者基线的变化、连续趋势、整体表现及医护、患者或家属的担忧结合起来。结构化评分和触发线可帮助统一识别与升级，但单个正常值或低分不能自动抵消可疑趋势，评分也不替代临床判断。还需核验异常读数、记录变化、复评、传递完整轨迹并闭环确认由谁跟进；具体阈值依患者、场景与当地流程而定。"
+    "storyBody": "“I’m fine.” It was the third time the mannequin had said it. Ava’s little sister had already peeled up the corner of the green “Done” sticker. At the nursing school open day each group had three minutes at the simulation bed. The next child was waiting outside the curtain.\n\nThe nurse running the demonstration pointed to a picture beside the bed. “Look again. Has anyone touched the soup in this last bowl?” Ava’s sister let go of the sticker. She took three cards out from behind the board. All showed the same fictional patient. The cards were marked morning, midday and evening. The soup was finished in the morning, half left at midday and untouched in the evening. In the morning the patient spoke first as the nurse arrived. Later the patient only spoke when asked. Any one of those cards on its own could have passed without notice.\n\nAva laid the cards beside the bed in order and asked what else had changed. The instructor put the sticker to one side. She asked the next group to describe the observations in order to the nurse supervising the simulation and say which part they’d seen for themselves. They didn't yet know the cause and couldn't name a condition from a set of cards.\n\nAva’s sister put the sticker back where it had been. She moved the bowls into a row. “Would I still see what changed if the first one was missing?”",
+    "storyBodyZh": "“都好。”假人第三次这样说。赵悦的妹妹已经把绿贴纸揭开一角，上面写着“完成”。护理学院给这张模拟病床留了三分钟，下一个预约的小孩正等在床帘外。\n\n带活动的护士指了指床边那张纸卡。“再看看，最后这碗汤喝过吗？”妹妹松开了绿贴纸。她从纸板背面抽出三张卡，都是同一个虚构病人。三张分别记着早、中、晚的场景。早上那碗汤喝完了，中午剩一半，晚上一口没碰。早上的病人先同护士说话，后两次要等人问才答。每张卡单独拿出来，都不像一个确定的警报。\n\n赵悦把卡从前到后摆在床边，问假人现在还有什么不同。老师把“完成”这一步挪开，请下一轮同学按先后复述给这个模拟病人的带教护士，也说清哪一次是他们亲眼看见的。还不知道变化是谁造成的，也不能从卡片给这个病人起一个病名。\n\n妹妹把绿贴纸放回原来的地方，又把三只小碗挪成一排。这次她问：“如果少了第一只，我还能看见是怎么变的吗？”",
+    "explanation": "Early observation compares a person’s baseline, later changes, and evidence from different sources. An individual sign can be ambiguous. Putting what was observed, when it occurred and what remains uncertain on the same timeline helps the person responsible for reviewing the situation.",
+    "explanationZh": "早期观察需要结合同一人的先前状态、随后变化和不同来源的证据。有些信号单独看并不明确，把出现时间、实际见到的现象以及还不知道的部分写在同一条时间线上，可供负责评估的人复核。"
   },
   {
     "id": "0913-continuity-of-care",
@@ -24642,33 +24690,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0913",
     "fieldTitle": "Nursing and midwifery",
     "fieldTitleZh": "护理与助产",
-    "title": "Beginning Again for the Seventh Time",
-    "titleZh": "第七次从头说起",
-    "summary": "A discharge nurse tries to send a patient home before a holiday, but scattered records, an ownerless result, and an unknown staircase turn speed into risk.",
-    "summaryZh": "出院护士想在假日前送患者回家，散落的记录、无人负责的结果和一段未知楼梯，却让速度变成风险。",
+    "title": "No Need to Start Over",
+    "titleZh": "不用从头说那一天",
+    "summary": "Helen is ready to read her explanation all over again. The new clinic has the time she agreed to and first asks whether she can still speak privately.",
+    "summaryZh": "彭瑛本想把整张纸上的解释再读一遍。新地点接过预约时先问十一点还能不能接电话，她只需要回答眼下的问题。",
     "storyParagraphs": [
-      "The hospital wanted every safe discharge completed before the New Year road closures. Nurse Cao was promised two days off if Ward Four cleared six beds by noon. Aunt Lin, recovering after a complicated admission for several chronic conditions, was the sixth. She had seen the emergency team, two ward teams, a pharmacist, a therapist, and the community service. Each had written a competent note in a different place, while she began her history again for each one. Cao printed the discharge pages, slid them into a red folder, and told Lin's daughter to bring the car around. For ten minutes the bed board finally showed green.",
-      "At the elevator, the daughter asked why the folder listed a medicine that had been stopped after a reaction in the emergency department. The ward list had copied an older record. Cao corrected it, but then found a laboratory result still pending with no named person responsible for reviewing it after discharge. The therapist's note said Aunt Lin could walk the ward corridor; nobody had recorded that her flat was above two narrow flights of stairs. Every fragment was accurate within its own room. Together they had never formed a usable journey home.",
-      "The bed manager called twice. A patient in the emergency department needed the bed, and snow had begun to strike the windows. Cao could hand the daughter three phone numbers and trust the next team to notice the gaps. Instead she brought Aunt Lin back from the elevator and opened the red folder across the nurses' station. The decision cost the ward its green square immediately.",
-      "Cao called the prescriber and pharmacist to reconcile the current medication list, asked the responsible clinician to assign ownership and a deadline for the pending result, and brought the therapist and community nurse into one conversation about the stairs and home support. For the seventh conversation, Aunt Lin stated her priorities instead of repeating her entire history: sleep in her own bed, avoid another fall, and know whom to call. The teams agreed on a coordinated plan and documented not merely information, but responsibility for what would happen next.",
-      "The road closed before the last transport. Aunt Lin spent one more night in hospital, the emergency patient waited elsewhere, and Cao lost the first day of her leave. Continuity did not make resources appear or erase delay. It made the delay visible and owned. The next morning a suitable transfer was arranged; the receiving nurse already knew the revised list, the staircase problem, the pending result, and the name of the person who would act on it.",
-      "Three weeks later the red folder returned in the hospital mail. The daughter had added one page showing the result had been reviewed and one showing the home plan had changed after reassessment. Cao removed nothing. She punched two new holes and tied the pages together with white cord. On the cover, five different teams had signed their names around one blank that was no longer blank: 'Next responsible person.'"
+      "Helen had filled a sheet of paper with what she needed to explain. “After work I can take a call. My lunch break would work too, once I’m outside.” The clinic was moving next week’s routine appointment to another site. The last time someone new took over, she’d read out the whole thing and still ended up with a time that clashed with work.",
+      "Before she left, a staff member asked her to look at the details the new clinic would see. Helen pointed to a line. “It says I’m free in the afternoon. I swapped shifts and can’t do that now. At eleven I can step outside to take the call.” She was happy to share when she could take a call. The other details about her job could stay with her.",
+      "They updated the time together. The staff member checked who could see the note and asked the receiving team to schedule eleven and check when they called that Helen could still talk privately. The new clinic replied that it now held the booking and would check before asking Helen to share anything else.",
+      "The following week, the new clinic rang at eleven. The first thing they asked was whether she still had time and a quiet place to speak. Helen curled her sheet of paper up in her hand. “That one I can answer.”"
     ],
     "storyParagraphsZh": [
-      "医院要求在新年封路前完成所有安全出院。四病区若能在中午前腾出六张床，曹护士就能休两天假。患有几种慢性病、复杂住院后逐渐稳定的林姨正是第六位。她先后见过急诊团队、两个病区团队、药师、治疗师和社区服务人员，每个人都在不同地方写下合格记录，她也对每个人从头讲起。曹护士打印出院资料，塞进红文件夹，让林姨女儿把车开来。十分钟里，床位板终于亮成绿色。",
-      "走到电梯口，女儿问，为什么文件里还有一种急诊时因不良反应而停用的药。病区清单复制了旧记录。曹护士刚改好，又发现一项尚未出结果的检验，出院后没有任何人被指定负责查看。治疗师写着林姨能走完病区走廊，却没人记录她家在没有电梯的二楼，要爬两段窄楼梯。每一块信息在自己的房间里都没错，合在一起却从未变成一条能走回家的路。",
-      "床位管理员打来两次电话，急诊还有患者等这张床，窗外也开始落雪。曹护士可以把三个电话号码交给家属，相信下一队人会自行发现缺口。她最后把林姨从电梯口带回来，在护士站摊开红文件夹。床位板上的绿色立刻熄灭，许诺的假期也开始往后退。",
-      "曹护士联系开方医生与药师核对当前用药，又请负责医生为待出结果指定查看人和期限，并让治疗师与社区护士就楼梯、家庭支持进行一次共同沟通。第七次谈话里，林姨不再复述全部病史，只说最重要的目标：睡回自己的床、别再跌倒、知道有事找谁。团队写下的不只是一堆信息，还有下一步由谁做、何时完成。",
-      "最后一班转运前道路封闭，林姨在院内多住一夜，急诊患者也只能等待别处安排，曹护士失去了第一天休假。衔接没有凭空增加资源，也没有抹掉延误；它只是让延误被看见、被负责。次日，合适转运终于完成，接收护士事先已知道修订后的清单、楼梯问题、待出结果以及谁会据此行动。",
-      "三周后，红文件夹通过院内邮件回到曹护士桌上。女儿加了一页结果已查看的记录，也加了一页复评后调整的居家计划。曹护士没有抽走旧纸，只打了两个新孔，用白绳把所有页面系在一起。封面上，五支团队的签名围着一个曾经空白、如今填好的格子：下一位负责人。"
+      "彭瑛已经把那段话写满了一张纸。“我下了班才能接电话。午休也行，得等我走到外面。”社区诊室要把她下周的例行会面换到另一个点。上次换人，她照纸从头念了一遍，后来约的时间还是撞了班。",
+      "离开前，工作人员请彭瑛重新看了一遍下次预约纸上可以共享的内容。彭瑛指了指一行字。“这里写着下午有空。我那天和人换了班，下午现在不行了。十一点我能出去接电话。”她愿意把可接电话的时段告诉新地点，其他工作细节不用跟过去。",
+      "两人把纸上旧时段改了。工作人员在转预约的时候确认谁能看见说明，请接手的人按十一点重新预约，到了再确认谈话是否方便。新诊室收到后回了两句，预约现在由他们负责，缺的资料要等彭瑛同意后再核对。",
+      "下周等到十一点，新地点打来了电话，先问现在方便说话吗。彭瑛把准备好的一长串解释在手里卷了起来。“这一句我能答。”"
     ],
     "conceptName": "Continuity of care",
     "conceptNameZh": "照护连续性",
     "explanationParagraphs": [
-      "Continuity of care means that care remains coherent across time, people, settings, and transitions. It includes informational continuity (relevant knowledge follows the patient), relational continuity (a trusted clinical relationship when feasible), and management continuity (plans and responsibilities remain coordinated as needs change). Useful practices include medication reconciliation, clear handovers, shared records, named ownership of pending results, and closed-loop follow-up. Continuity does not require the same professional forever, nor does sending information prove it was received or acted on. It must be adapted to resources, urgency, patient goals, and local systems."
+      "Continuity of care requires that information relevant to the next step, responsibility for it and the person’s priorities reach the right team. The receiving team confirms that it has taken over and checks whether the plan is still current. Only the information needed for that contact is shared."
     ],
     "explanationParagraphsZh": [
-      "照护连续性指照护跨越时间、人员、场所和转衔后仍保持连贯，包括信息连续、关系连续与管理连续。常见支点有用药核对、清楚交班、共享记录、为待出结果指定负责人以及闭环随访。它不要求永远由同一人照护，也不能把“资料已发送”当成“已经接收并行动”。具体安排需结合资源、紧急程度、患者目标和当地系统。"
+      "照护连续性需要与下一步有关的信息、接手责任和当事人的目标一起转到正确的人。接手方确认并检查旧安排是否仍适用，照护对象也知道由谁继续。交接仅包括此次需要的信息。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -24678,11 +24722,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "新地点先问十一点还能不能说话",
+      "diagramTitle": "从旧预约到新地点",
+      "diagramSteps": [
+        "发现现有时段过期",
+        "与本人改正新时段",
+        "确认可共享的必要信息",
+        "接手方回确认",
+        "实际通话先问是否仍方便"
+      ],
+      "diagramStepNotes": [
+        "旧纸上的下午已不适用。",
+        "她说十一点可私下接电话。",
+        "排班私事无需共享。",
+        "新地点接下这一次预约。",
+        "实际情况还能在开头确认。"
+      ],
+      "mapping": [
+        "改写到十一点 → 共享当前计划。",
+        "接手回复 → 确认谁对下一步负责。",
+        "先问能否说话 → 交接后验证情况。"
+      ],
+      "boundary": "此例只涉及例行会面。不同交接的责任、可共享信息和工具需按服务规定与当事人情况确认。",
+      "reflection": "假如临时换了地点又改变了联系方式，哪两件事该在交接时确认？"
+    },
+    "module": {
+      "intro": "The first question at eleven",
+      "diagramTitle": "Following a routine appointment to a new clinic",
+      "diagramSteps": [
+        "See that the old time is out of date",
+        "Confirm a new one with Helen",
+        "Share details needed for this call",
+        "Get an acknowledgement from the new clinic",
+        "Check the timing in the actual call"
+      ],
+      "diagramStepNotes": [
+        "The afternoon no longer works.",
+        "Helen picks a private moment at eleven.",
+        "Details beyond the booking stay with Helen.",
+        "The new site confirms it holds the appointment.",
+        "Conditions still need a quick check."
+      ],
+      "mapping": [
+        "The changed time → Handover of a current plan.",
+        "The receiving clinic’s acknowledgement → Confirmed responsibility for the next step.",
+        "Checking on the call → Making sure the arrangement still works."
+      ],
+      "boundary": "The example concerns a routine appointment. What each service can share and who takes responsibility depend on the setting and the person’s circumstances.",
+      "reflection": "If an appointment changed places just as the contact details changed, what would the two teams have to confirm?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The hospital wanted every safe discharge completed before the New Year road closures. Nurse Cao was promised two days off if Ward Four cleared six beds by noon. Aunt Lin, recovering after a complicated admission for several chronic conditions, was the sixth. She had seen the emergency team, two ward teams, a pharmacist, a therapist, and the community service. Each had written a competent note in a different place, while she began her history again for each one. Cao printed the discharge pages, slid them into a red folder, and told Lin's daughter to bring the car around. For ten minutes the bed board finally showed green.\n\nAt the elevator, the daughter asked why the folder listed a medicine that had been stopped after a reaction in the emergency department. The ward list had copied an older record. Cao corrected it, but then found a laboratory result still pending with no named person responsible for reviewing it after discharge. The therapist's note said Aunt Lin could walk the ward corridor; nobody had recorded that her flat was above two narrow flights of stairs. Every fragment was accurate within its own room. Together they had never formed a usable journey home.\n\nThe bed manager called twice. A patient in the emergency department needed the bed, and snow had begun to strike the windows. Cao could hand the daughter three phone numbers and trust the next team to notice the gaps. Instead she brought Aunt Lin back from the elevator and opened the red folder across the nurses' station. The decision cost the ward its green square immediately.\n\nCao called the prescriber and pharmacist to reconcile the current medication list, asked the responsible clinician to assign ownership and a deadline for the pending result, and brought the therapist and community nurse into one conversation about the stairs and home support. For the seventh conversation, Aunt Lin stated her priorities instead of repeating her entire history: sleep in her own bed, avoid another fall, and know whom to call. The teams agreed on a coordinated plan and documented not merely information, but responsibility for what would happen next.\n\nThe road closed before the last transport. Aunt Lin spent one more night in hospital, the emergency patient waited elsewhere, and Cao lost the first day of her leave. Continuity did not make resources appear or erase delay. It made the delay visible and owned. The next morning a suitable transfer was arranged; the receiving nurse already knew the revised list, the staircase problem, the pending result, and the name of the person who would act on it.\n\nThree weeks later the red folder returned in the hospital mail. The daughter had added one page showing the result had been reviewed and one showing the home plan had changed after reassessment. Cao removed nothing. She punched two new holes and tied the pages together with white cord. On the cover, five different teams had signed their names around one blank that was no longer blank: 'Next responsible person.'",
-    "storyBodyZh": "医院要求在新年封路前完成所有安全出院。四病区若能在中午前腾出六张床，曹护士就能休两天假。患有几种慢性病、复杂住院后逐渐稳定的林姨正是第六位。她先后见过急诊团队、两个病区团队、药师、治疗师和社区服务人员，每个人都在不同地方写下合格记录，她也对每个人从头讲起。曹护士打印出院资料，塞进红文件夹，让林姨女儿把车开来。十分钟里，床位板终于亮成绿色。\n\n走到电梯口，女儿问，为什么文件里还有一种急诊时因不良反应而停用的药。病区清单复制了旧记录。曹护士刚改好，又发现一项尚未出结果的检验，出院后没有任何人被指定负责查看。治疗师写着林姨能走完病区走廊，却没人记录她家在没有电梯的二楼，要爬两段窄楼梯。每一块信息在自己的房间里都没错，合在一起却从未变成一条能走回家的路。\n\n床位管理员打来两次电话，急诊还有患者等这张床，窗外也开始落雪。曹护士可以把三个电话号码交给家属，相信下一队人会自行发现缺口。她最后把林姨从电梯口带回来，在护士站摊开红文件夹。床位板上的绿色立刻熄灭，许诺的假期也开始往后退。\n\n曹护士联系开方医生与药师核对当前用药，又请负责医生为待出结果指定查看人和期限，并让治疗师与社区护士就楼梯、家庭支持进行一次共同沟通。第七次谈话里，林姨不再复述全部病史，只说最重要的目标：睡回自己的床、别再跌倒、知道有事找谁。团队写下的不只是一堆信息，还有下一步由谁做、何时完成。\n\n最后一班转运前道路封闭，林姨在院内多住一夜，急诊患者也只能等待别处安排，曹护士失去了第一天休假。衔接没有凭空增加资源，也没有抹掉延误；它只是让延误被看见、被负责。次日，合适转运终于完成，接收护士事先已知道修订后的清单、楼梯问题、待出结果以及谁会据此行动。\n\n三周后，红文件夹通过院内邮件回到曹护士桌上。女儿加了一页结果已查看的记录，也加了一页复评后调整的居家计划。曹护士没有抽走旧纸，只打了两个新孔，用白绳把所有页面系在一起。封面上，五支团队的签名围着一个曾经空白、如今填好的格子：下一位负责人。",
-    "explanation": "Continuity of care means that care remains coherent across time, people, settings, and transitions. It includes informational continuity (relevant knowledge follows the patient), relational continuity (a trusted clinical relationship when feasible), and management continuity (plans and responsibilities remain coordinated as needs change). Useful practices include medication reconciliation, clear handovers, shared records, named ownership of pending results, and closed-loop follow-up. Continuity does not require the same professional forever, nor does sending information prove it was received or acted on. It must be adapted to resources, urgency, patient goals, and local systems.",
-    "explanationZh": "照护连续性指照护跨越时间、人员、场所和转衔后仍保持连贯，包括信息连续、关系连续与管理连续。常见支点有用药核对、清楚交班、共享记录、为待出结果指定负责人以及闭环随访。它不要求永远由同一人照护，也不能把“资料已发送”当成“已经接收并行动”。具体安排需结合资源、紧急程度、患者目标和当地系统。"
+    "storyBody": "Helen had filled a sheet of paper with what she needed to explain. “After work I can take a call. My lunch break would work too, once I’m outside.” The clinic was moving next week’s routine appointment to another site. The last time someone new took over, she’d read out the whole thing and still ended up with a time that clashed with work.\n\nBefore she left, a staff member asked her to look at the details the new clinic would see. Helen pointed to a line. “It says I’m free in the afternoon. I swapped shifts and can’t do that now. At eleven I can step outside to take the call.” She was happy to share when she could take a call. The other details about her job could stay with her.\n\nThey updated the time together. The staff member checked who could see the note and asked the receiving team to schedule eleven and check when they called that Helen could still talk privately. The new clinic replied that it now held the booking and would check before asking Helen to share anything else.\n\nThe following week, the new clinic rang at eleven. The first thing they asked was whether she still had time and a quiet place to speak. Helen curled her sheet of paper up in her hand. “That one I can answer.”",
+    "storyBodyZh": "彭瑛已经把那段话写满了一张纸。“我下了班才能接电话。午休也行，得等我走到外面。”社区诊室要把她下周的例行会面换到另一个点。上次换人，她照纸从头念了一遍，后来约的时间还是撞了班。\n\n离开前，工作人员请彭瑛重新看了一遍下次预约纸上可以共享的内容。彭瑛指了指一行字。“这里写着下午有空。我那天和人换了班，下午现在不行了。十一点我能出去接电话。”她愿意把可接电话的时段告诉新地点，其他工作细节不用跟过去。\n\n两人把纸上旧时段改了。工作人员在转预约的时候确认谁能看见说明，请接手的人按十一点重新预约，到了再确认谈话是否方便。新诊室收到后回了两句，预约现在由他们负责，缺的资料要等彭瑛同意后再核对。\n\n下周等到十一点，新地点打来了电话，先问现在方便说话吗。彭瑛把准备好的一长串解释在手里卷了起来。“这一句我能答。”",
+    "explanation": "Continuity of care requires that information relevant to the next step, responsibility for it and the person’s priorities reach the right team. The receiving team confirms that it has taken over and checks whether the plan is still current. Only the information needed for that contact is shared.",
+    "explanationZh": "照护连续性需要与下一步有关的信息、接手责任和当事人的目标一起转到正确的人。接手方确认并检查旧安排是否仍适用，照护对象也知道由谁继续。交接仅包括此次需要的信息。"
   },
   {
     "id": "0913-informed-consent",
@@ -24691,35 +24785,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0913",
     "fieldTitle": "Nursing and midwifery",
     "fieldTitleZh": "护理与助产",
-    "title": "The Conversation That Began After the Signature",
-    "titleZh": "签名以后，谈话才开始",
-    "summary": "Seamstress Mia signs for a hand procedure to satisfy a full operating list, but her brass thimble reveals that patient and team have agreed to different futures.",
-    "summaryZh": "裁缝米娅为配合排满的手术表签下文件，一枚铜顶针却暴露出患者与团队同意的是两个不同未来。",
+    "title": "Leave the Signature Line Blank",
+    "titleZh": "先把签名栏空着",
+    "summary": "Amy has taken the cap off the pen when the clinic worker asks Mum what she expects from a phone appointment. She thinks the call is only a reminder before a visit.",
+    "summaryZh": "梁茵已经准备替妈妈填预约单。工作人员请妈妈复述电话会面是什么，这才发现原来她以为之后还要坐车去一趟。",
     "storyParagraphs": [
-      "Seamstress Mia made buttonholes fine enough for silk. After months of hand trouble, she was booked for a procedure on the final operating day before the holiday. The surgeon had fourteen minutes between cases; the ward needed the bed that evening, and Mia's brother had borrowed money for her train. A nurse handed her a dense form. Mia nodded while the surgeon described the procedure, signed beside three printed risks, and tucked her brass thimble into the folded paper so it would not blow off the trolley. Everyone gained time.",
-      "As the porter arrived, Nurse Min asked Mia what she expected to be able to do the following week. 'Finish two hundred buttonholes,' Mia said. She believed the procedure would restore fine touch immediately and that the printed alternative meant doing nothing forever. The surgeon stopped with one glove on. Those were not the outcomes he had explained. Mia had heard the words, but the meaning had been squeezed between the train, her brother's debt, unfamiliar terminology, and the fear of losing the only available slot.",
-      "The team could repeat the same paragraph more loudly and point to the signature. Instead Min brought an interpreter Mia trusted, cleared the trolley, and placed the brass thimble in the center. The surgeon described the purpose, likely benefits, material risks, uncertainties, recovery burden, reasonable alternatives, and the option of no procedure now. He related each choice to the pinch and fine-touch tasks Mia valued, without promising an outcome. Mia then explained the options back in her own words. Several details had to be corrected twice.",
-      "Her brother arrived angry. The train ticket could not be refunded, the loan was already spent, and another slot might take weeks. 'You signed,' he said, tapping the page. Mia looked at the thimble and asked whether she could delay. The surgeon knew the empty theatre time would be reported against him and another patient could not be prepared safely at that minute. He also knew that family pressure and institutional waste could not make Mia's decision voluntary.",
-      "They cancelled the case. The ward lost its target, the surgeon wrote an incident review, and Mia paid for a train she did not take. Her brother did not speak to her on the journey home. The cancellation was not celebrated as the medically superior choice; it protected her ability to choose after understanding. Over the next weeks, the team assessed decision-making capacity, answered questions, discussed alternatives and timing, and checked that she could revise her decision without penalty or coercion.",
-      "Mia later chose a plan after weighing the trade-offs against her work and support at home. It included a procedure, but not on the day the schedule had chosen for her. Before signing the new form, she asked the surgeon to state what was uncertain and described what result would still be unacceptable to her. The conversation changed the plan and the preparation. Her signature came last.",
-      "The first form remained in the record, marked 'not proceeded.' Its fold held a round dent from the brass thimble. Months later Mia returned wearing a coat she had finished; several buttonholes were larger because her hand work had changed. Min placed the thimble back into the dent. The inked signature was still visible underneath, but nobody used it as proof that the first conversation had been enough."
+      "By the time Mum nodded, Amy had taken the cap off the pen. The community clinic had asked them to choose between a phone call and a visit for the next routine appointment. The staff member left the pen where it was and turned to Mum. “What do you picture happening at a phone appointment?”",
+      "“You’d ring me to say when to come in,” Mum said. “Then I’d take the bus.” Amy put the pen down. The staff member explained that this particular appointment could happen on the call or at the clinic. A call saved a journey. Coming in meant setting aside time for the bus. Mum said she usually took calls in the shop, then remembered that other people would hear. The staff member asked her how the two options sounded now.",
+      "Mum said there would be a plumber making noise at home that day. She didn't want to take the call outside where the neighbours could hear. Could she still choose later if she didn't sign today? The staff member said Mum could leave the form unsigned and ask about available times tomorrow. Mum told her what had clicked. “If I choose the phone, that’s the appointment. I don’t need to make the trip afterwards.”",
+      "On the way out, Mum folded the paper and put it in her bag. The signature line was blank. “I'll call tomorrow,” she told Amy. “I know which journey I’m willing to make now.”"
     ],
     "storyParagraphsZh": [
-      "裁缝米娅做的扣眼细得适合丝绸。手部困扰持续数月后，她被安排在节前最后一个手术日接受操作。两台手术之间，外科医生只有十四分钟；病区希望当晚腾床，米娅的哥哥也借钱买好了火车票。护士递来一张密密麻麻的文件。医生讲解时，米娅不断点头，在三项印刷风险旁签名，又把随身铜顶针夹进折起的纸里，免得文件被推车边的风吹走。所有人都省下了时间。",
-      "转运员刚到，敏护士问米娅，下周最希望能做什么。“做完两百个扣眼。”她以为操作后精细触觉会立刻恢复，也以为纸上的替代方案就是从此什么都不做。外科医生戴着一只手套停住了。这并不是他想表达的结果。米娅听见了每个词，意思却被车票、哥哥的债、陌生术语和失去唯一名额的恐惧挤在一起。",
-      "团队可以把同一段话说得更响，再指向签名。敏护士却请来米娅信任的口译者，清空推车，把铜顶针放在中央。医生重新说明目的、可能收益、重要风险、不确定性、恢复负担、合理替代，以及暂时不做的选项；每种选择都联系到她在意的捏取与触觉任务，却不许诺结果。米娅再用自己的话讲回来，有几个细节直到第二遍仍需纠正。",
-      "哥哥赶来后很生气。车票不能退，借款已经花出，下个名额可能还要等几周。“你签过字了。”他敲着纸说。米娅看着顶针，问能不能延后。医生知道空掉的手术时间会算在自己头上，当下也来不及安全替补其他患者；他同样知道，家属压力和机构损失不能把米娅的决定变成自愿。",
-      "手术被取消。病区失去指标，医生写了事件复盘，米娅也为一张没有乘坐的车票付钱。没人把取消庆祝成医学上必然更优的选择；它只是保住她在理解后决定的机会。此后数周，团队评估她的决策能力，回答问题，讨论替代方案与时机，也确认她可以不受惩罚或强迫地修改决定。哥哥在回家路上一直没有和她说话。",
-      "米娅后来结合工作需要与家庭支持，权衡利弊后选定一套方案，其中仍包括操作，却不再发生在排班替她选定的那一天。签新文件前，她要求医生明确哪些结果尚不确定，也说出哪种后果即使概率不高仍是自己不能接受的。谈话改变了计划与准备方式，签名最后才落下。",
-      "第一张文件留在病历里，标着“未实施”。折痕间留着铜顶针压出的圆凹痕。几个月后，米娅穿着自己完成的外套回来；因手部情况改变，几个扣眼做得更大。敏护士把顶针重新放回凹痕。下面那道墨水签名仍清楚，却再没有人拿它证明第一次谈话已经足够。"
+      "妈妈点头那一下，梁茵已经把笔拔开了。社区诊所请她们选下次例行会面用电话还是到场。工作人员没有去接笔，先朝妈妈看了一眼。“你想象中的电话会面，是怎么回事？”",
+      "妈妈说：“你们来电告诉我哪天到，我就再坐车过来。”梁茵把笔轻轻放下。工作人员换了一句，解释这次指定的例行会面可以在电话里完成，也可以在现场谈。电话省一趟车，现场要预留路上时间。妈妈先说自己常在临街小店里接电话，又想起来那儿有人听得见。工作人员请她把两个选择再说一遍。",
+      "妈妈说，她家里那天有人来修水管，出去接又不想让邻居听见。她问了一句，不今天在这张纸上签，以后还能再选吗？工作人员说可以先不签，两种方式的空余时段明天还可以问。妈妈说了她现在听懂的地方：“选电话的话，这一回就不用再坐车去了。”",
+      "回去前，妈妈把纸折好放进袋里，签名栏还是空的。她对梁茵说：“明天我回个电话。我想清楚哪一段路是愿意走的了。”"
     ],
     "conceptName": "Informed consent and shared decision-making",
     "conceptNameZh": "知情同意与共同决策",
     "explanationParagraphs": [
-      "Valid informed consent is an ongoing, voluntary process, not merely a signature. A person with decision-making capacity needs understandable information about purpose, expected benefits, material risks, uncertainties, reasonable alternatives, and the option of no intervention, with a chance to ask questions and revise the decision. Shared decision-making combines clinical evidence and professional judgment with the person's values, goals, and acceptable trade-offs. Communication support and checks of understanding may be needed. Urgency and capacity can alter the process under applicable law and policy; this fictional story is not legal advice or a universal consent protocol."
+      "Informed consent and shared decisions require understanding the options, their implications and what matters to the person choosing. A person’s own description can reveal a misunderstanding and give staff a chance to clarify. The time and freedom to consider the options are part of the choice."
     ],
     "explanationParagraphsZh": [
-      "有效知情同意是持续、自愿的过程，不只是签名。有决策能力者需以可理解方式获得目的、预期收益、重要风险、不确定性、合理替代及不干预选项，并能提问和改变决定。共同决策把临床证据与专业判断同个人价值、目标和可接受取舍结合；必要时应提供沟通支持并核对理解。紧急程度、能力、法律和当地政策会改变具体流程，故事不构成法律意见。"
+      "知情同意和共同决策需要当事人理解相关选择、可能的代价与自己的偏好。用自己的话复述可以发现沟通错位，工作人员再澄清。知道可以暂不决定，与知道有几种选择一样重要。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -24729,11 +24817,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "签名前先说一遍要发生什么",
+      "diagramTitle": "从点头到理解两种选择",
+      "diagramSteps": [
+        "准备填选择单",
+        "听到她把电话理解成提醒",
+        "澄清本次两种方式",
+        "让她自己复述",
+        "留出时间考虑"
+      ],
+      "diagramStepNotes": [
+        "点头不一定说明听懂选项。",
+        "预期还要去诊室。",
+        "电话和到场的时间、隐私取舍不同。",
+        "表明这一次电话能完成会面。",
+        "当事人可先不签和再查时段。"
+      ],
+      "mapping": [
+        "笔已经打开 → 接近确认的时点。",
+        "她自己的复述 → 检查理解是否一致。",
+        "没有签名 → 给本人留出考虑的空间。"
+      ],
+      "boundary": "例子仅是预约形式。真实医疗同意的条件、可选时间和说明范围须按当事人及该次服务具体核对。",
+      "reflection": "如果一个人点头但复述的是另一种方案，你会先重新说明什么？"
+    },
+    "module": {
+      "intro": "Listen before filling in the form",
+      "diagramTitle": "From a nod to understanding both choices",
+      "diagramSteps": [
+        "Get ready to complete the form",
+        "Hear what Mum thinks the call means",
+        "Explain both ways to meet",
+        "Ask her to put it in her own words",
+        "Give her time to decide"
+      ],
+      "diagramStepNotes": [
+        "A nod alone does not establish understanding.",
+        "Mum expects to travel afterwards.",
+        "Privacy and travel differ across options.",
+        "She explains that the call itself completes this appointment.",
+        "She can leave the line blank and check times later."
+      ],
+      "mapping": [
+        "The pen cap is off → A decision is about to be recorded.",
+        "Mum’s own description → A check of what she understood.",
+        "The unsigned form → Time to make her own decision."
+      ],
+      "boundary": "The scene concerns appointment arrangements. What constitutes valid consent in a particular care setting depends on the person and the decision involved.",
+      "reflection": "If someone nods but repeats back a different choice, what would you make clear before recording a decision?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Seamstress Mia made buttonholes fine enough for silk. After months of hand trouble, she was booked for a procedure on the final operating day before the holiday. The surgeon had fourteen minutes between cases; the ward needed the bed that evening, and Mia's brother had borrowed money for her train. A nurse handed her a dense form. Mia nodded while the surgeon described the procedure, signed beside three printed risks, and tucked her brass thimble into the folded paper so it would not blow off the trolley. Everyone gained time.\n\nAs the porter arrived, Nurse Min asked Mia what she expected to be able to do the following week. 'Finish two hundred buttonholes,' Mia said. She believed the procedure would restore fine touch immediately and that the printed alternative meant doing nothing forever. The surgeon stopped with one glove on. Those were not the outcomes he had explained. Mia had heard the words, but the meaning had been squeezed between the train, her brother's debt, unfamiliar terminology, and the fear of losing the only available slot.\n\nThe team could repeat the same paragraph more loudly and point to the signature. Instead Min brought an interpreter Mia trusted, cleared the trolley, and placed the brass thimble in the center. The surgeon described the purpose, likely benefits, material risks, uncertainties, recovery burden, reasonable alternatives, and the option of no procedure now. He related each choice to the pinch and fine-touch tasks Mia valued, without promising an outcome. Mia then explained the options back in her own words. Several details had to be corrected twice.\n\nHer brother arrived angry. The train ticket could not be refunded, the loan was already spent, and another slot might take weeks. 'You signed,' he said, tapping the page. Mia looked at the thimble and asked whether she could delay. The surgeon knew the empty theatre time would be reported against him and another patient could not be prepared safely at that minute. He also knew that family pressure and institutional waste could not make Mia's decision voluntary.\n\nThey cancelled the case. The ward lost its target, the surgeon wrote an incident review, and Mia paid for a train she did not take. Her brother did not speak to her on the journey home. The cancellation was not celebrated as the medically superior choice; it protected her ability to choose after understanding. Over the next weeks, the team assessed decision-making capacity, answered questions, discussed alternatives and timing, and checked that she could revise her decision without penalty or coercion.\n\nMia later chose a plan after weighing the trade-offs against her work and support at home. It included a procedure, but not on the day the schedule had chosen for her. Before signing the new form, she asked the surgeon to state what was uncertain and described what result would still be unacceptable to her. The conversation changed the plan and the preparation. Her signature came last.\n\nThe first form remained in the record, marked 'not proceeded.' Its fold held a round dent from the brass thimble. Months later Mia returned wearing a coat she had finished; several buttonholes were larger because her hand work had changed. Min placed the thimble back into the dent. The inked signature was still visible underneath, but nobody used it as proof that the first conversation had been enough.",
-    "storyBodyZh": "裁缝米娅做的扣眼细得适合丝绸。手部困扰持续数月后，她被安排在节前最后一个手术日接受操作。两台手术之间，外科医生只有十四分钟；病区希望当晚腾床，米娅的哥哥也借钱买好了火车票。护士递来一张密密麻麻的文件。医生讲解时，米娅不断点头，在三项印刷风险旁签名，又把随身铜顶针夹进折起的纸里，免得文件被推车边的风吹走。所有人都省下了时间。\n\n转运员刚到，敏护士问米娅，下周最希望能做什么。“做完两百个扣眼。”她以为操作后精细触觉会立刻恢复，也以为纸上的替代方案就是从此什么都不做。外科医生戴着一只手套停住了。这并不是他想表达的结果。米娅听见了每个词，意思却被车票、哥哥的债、陌生术语和失去唯一名额的恐惧挤在一起。\n\n团队可以把同一段话说得更响，再指向签名。敏护士却请来米娅信任的口译者，清空推车，把铜顶针放在中央。医生重新说明目的、可能收益、重要风险、不确定性、恢复负担、合理替代，以及暂时不做的选项；每种选择都联系到她在意的捏取与触觉任务，却不许诺结果。米娅再用自己的话讲回来，有几个细节直到第二遍仍需纠正。\n\n哥哥赶来后很生气。车票不能退，借款已经花出，下个名额可能还要等几周。“你签过字了。”他敲着纸说。米娅看着顶针，问能不能延后。医生知道空掉的手术时间会算在自己头上，当下也来不及安全替补其他患者；他同样知道，家属压力和机构损失不能把米娅的决定变成自愿。\n\n手术被取消。病区失去指标，医生写了事件复盘，米娅也为一张没有乘坐的车票付钱。没人把取消庆祝成医学上必然更优的选择；它只是保住她在理解后决定的机会。此后数周，团队评估她的决策能力，回答问题，讨论替代方案与时机，也确认她可以不受惩罚或强迫地修改决定。哥哥在回家路上一直没有和她说话。\n\n米娅后来结合工作需要与家庭支持，权衡利弊后选定一套方案，其中仍包括操作，却不再发生在排班替她选定的那一天。签新文件前，她要求医生明确哪些结果尚不确定，也说出哪种后果即使概率不高仍是自己不能接受的。谈话改变了计划与准备方式，签名最后才落下。\n\n第一张文件留在病历里，标着“未实施”。折痕间留着铜顶针压出的圆凹痕。几个月后，米娅穿着自己完成的外套回来；因手部情况改变，几个扣眼做得更大。敏护士把顶针重新放回凹痕。下面那道墨水签名仍清楚，却再没有人拿它证明第一次谈话已经足够。",
-    "explanation": "Valid informed consent is an ongoing, voluntary process, not merely a signature. A person with decision-making capacity needs understandable information about purpose, expected benefits, material risks, uncertainties, reasonable alternatives, and the option of no intervention, with a chance to ask questions and revise the decision. Shared decision-making combines clinical evidence and professional judgment with the person's values, goals, and acceptable trade-offs. Communication support and checks of understanding may be needed. Urgency and capacity can alter the process under applicable law and policy; this fictional story is not legal advice or a universal consent protocol.",
-    "explanationZh": "有效知情同意是持续、自愿的过程，不只是签名。有决策能力者需以可理解方式获得目的、预期收益、重要风险、不确定性、合理替代及不干预选项，并能提问和改变决定。共同决策把临床证据与专业判断同个人价值、目标和可接受取舍结合；必要时应提供沟通支持并核对理解。紧急程度、能力、法律和当地政策会改变具体流程，故事不构成法律意见。"
+    "storyBody": "By the time Mum nodded, Amy had taken the cap off the pen. The community clinic had asked them to choose between a phone call and a visit for the next routine appointment. The staff member left the pen where it was and turned to Mum. “What do you picture happening at a phone appointment?”\n\n“You’d ring me to say when to come in,” Mum said. “Then I’d take the bus.” Amy put the pen down. The staff member explained that this particular appointment could happen on the call or at the clinic. A call saved a journey. Coming in meant setting aside time for the bus. Mum said she usually took calls in the shop, then remembered that other people would hear. The staff member asked her how the two options sounded now.\n\nMum said there would be a plumber making noise at home that day. She didn't want to take the call outside where the neighbours could hear. Could she still choose later if she didn't sign today? The staff member said Mum could leave the form unsigned and ask about available times tomorrow. Mum told her what had clicked. “If I choose the phone, that’s the appointment. I don’t need to make the trip afterwards.”\n\nOn the way out, Mum folded the paper and put it in her bag. The signature line was blank. “I'll call tomorrow,” she told Amy. “I know which journey I’m willing to make now.”",
+    "storyBodyZh": "妈妈点头那一下，梁茵已经把笔拔开了。社区诊所请她们选下次例行会面用电话还是到场。工作人员没有去接笔，先朝妈妈看了一眼。“你想象中的电话会面，是怎么回事？”\n\n妈妈说：“你们来电告诉我哪天到，我就再坐车过来。”梁茵把笔轻轻放下。工作人员换了一句，解释这次指定的例行会面可以在电话里完成，也可以在现场谈。电话省一趟车，现场要预留路上时间。妈妈先说自己常在临街小店里接电话，又想起来那儿有人听得见。工作人员请她把两个选择再说一遍。\n\n妈妈说，她家里那天有人来修水管，出去接又不想让邻居听见。她问了一句，不今天在这张纸上签，以后还能再选吗？工作人员说可以先不签，两种方式的空余时段明天还可以问。妈妈说了她现在听懂的地方：“选电话的话，这一回就不用再坐车去了。”\n\n回去前，妈妈把纸折好放进袋里，签名栏还是空的。她对梁茵说：“明天我回个电话。我想清楚哪一段路是愿意走的了。”",
+    "explanation": "Informed consent and shared decisions require understanding the options, their implications and what matters to the person choosing. A person’s own description can reveal a misunderstanding and give staff a chance to clarify. The time and freedom to consider the options are part of the choice.",
+    "explanationZh": "知情同意和共同决策需要当事人理解相关选择、可能的代价与自己的偏好。用自己的话复述可以发现沟通错位，工作人员再澄清。知道可以暂不决定，与知道有几种选择一样重要。"
   },
   {
     "id": "0914-sensitivity-specificity",
@@ -25021,31 +25159,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0915",
     "fieldTitle": "Therapy and rehabilitation",
     "fieldTitleZh": "治疗与康复",
-    "title": "The First Note to Sound Again",
-    "titleZh": "第一个重新响起的音",
-    "summary": "After illness leaves pianist He Wen's fingers landing on one key, a promise of quick brain rerouting drives him into painful repetition until one button and one note rebuild practice.",
-    "summaryZh": "病后钢琴师贺闻五指总落在同一键上，一句“换条脑路”的速成许诺让他练到疼痛，最后从一颗纽扣和一个音重新开始。",
+    "title": "The Last Note Was Wrong Again",
+    "titleZh": "最后那个音又弹错了",
+    "summary": "Nell keeps missing one note in the tune her uncle used to hum. When the stickers go away, can she still find the key?",
+    "summaryZh": "梁欣总在舅舅爱哼的歌里弹错一个音。等蓝圆点不见了，她才知道自己还记不记得那只琴键。",
     "storyParagraphs": [
-      "After an illness affected his brain, pianist He Wen's right hand moved slowly and all five fingers often landed on the same key. His annual recital was twelve weeks away; cancelling would surrender the hall deposit and his teaching season's publicity. A promoter of a new program promised that the brain would simply open another route if He Wen repeated whole pieces hard enough. The first morning he forced the opening chord into something loud, which sounded like progress. He pinned the recital poster above the piano and practiced until midnight.",
-      "Within a week his forearm hurt and the notes still crowded together. He repeated the same failed passage faster, then began avoiding the piano when nobody watched. Therapist Zhou found the recital jacket unbuttoned on a chair and asked him to fasten one button. He Wen laughed bitterly; he had come to recover a sonata, not dress himself. Yet the small task showed which fingers could separate, how touch guided them, and where fatigue changed the movement. It also mattered outside the clinic.",
-      "After individualized reassessment, Zhou rebuilt practice around specific useful tasks rather than a universal promise. Each morning He Wen worked on the button, selected finger movements, and then one meaningful piano note, with repetition, feedback, variation, progression, and rest chosen for his condition. One afternoon the first note sounded clearly three times, then disappeared when another musician entered. They slowed down and changed the context instead of punishing the hand. Change could be task- and context-specific, uneven, and sometimes unhelpful when painful errors were the pattern repeated most.",
-      "On the confirmation date, only a short phrase was reliable. He Wen placed the hall contract beside the button. Forcing the full sonata would preserve the announcement for one more week, but exhaustion had already made his practice worse. He telephoned the hall and cancelled. The deposit was lost, students moved to another teacher, and the promoter removed his name from the campaign. He Wen sat through the recital evening in his buttoned jacket without touching the closed piano.",
-      "Months later he played a short piece at a studio gathering. Recovery remained incomplete; Zhou never claimed that every injured nervous system would change alike or fully recover, and limited gains were not blamed on insufficient effort. On the old recital poster, He Wen crossed out the sonata and drew the first rebuilt note. He sewed the practice button through that spot with red thread. The paper wrinkled when he pulled the thread tight, but the note remained visible."
+      "Nell wanted to play the song her uncle used to hum when he cycled her to school. There were blue dots on the keyboard in the activity room to tell her where to go. For the third time she landed on the same wrong note. Someone was already waiting outside to use the keyboard. Nell got up and let them have the bench.",
+      "Her friend played the old recording up to the place she’d got stuck. Nell wrote the two bars on the back of a birthday card covered in balloons and stopped the recording after the last note. When her hand slid a key too far to the right, the sound was like a sudden knock at the door. She tried more slowly. When the last note matched the recording, she knew which key her hand needed to stop on.",
+      "Over several visits she played just those two bars. Once she got them right twice and slid a key too far on the third go. The next time she came back to the same keyboard, a cleaner had peeled the dots off. Nell paused once in the middle, but the last note matched the recording. Her friend asked her to try a different song. Her hand stopped in the air again. She picked up the birthday card. She wanted to be sure of these two bars first.",
+      "When her uncle came in that afternoon, Nell didn’t play the whole song. He opened his birthday card, listened to those two bars and hummed the line that came next."
     ],
     "storyParagraphsZh": [
-      "病后脑功能受影响，钢琴师贺闻右手变慢，五根手指常一起落在同一只琴键上。年度独奏会还有十二周；取消就会失去场地定金，也会影响下一季招生。一名新疗法推销者保证，只要拼命重复整首曲子，大脑自然会另开道路。第一天清晨，贺闻把开场和弦砸得很响，听起来像是进步。他把演出海报钉在琴上方，一直练到午夜。",
-      "一周后，他的前臂开始疼，音符仍挤成一团。他把失败乐段练得更快，没人看时却开始绕开钢琴。周治疗师看见演出礼服摊在椅上，一颗纽扣没扣，便请他先扣好。贺闻苦笑：自己要恢复的是奏鸣曲，不是穿衣。可这个小任务显出了哪些手指还能分开、触觉怎样引导动作，以及疲劳何时改变表现；它在诊室外也确实有用。",
-      "个体复评后，周治疗师没有许诺通用捷径，而是围绕具体有用的任务重建训练。每天清晨，贺闻先练纽扣和几个选定指动作，再练一个有意义的琴音，按他的情况安排重复、反馈、变化、进阶与休息。一天下午，第一个音连续三次清楚响起；另一名琴手进门后，它又消失了。两人减慢速度、改变情境，没有惩罚那只手。改变可能受任务和场景限制，也会起伏；若反复最多的是疼痛中的错误，形成的未必是好路线。",
-      "确认演出的日期到来时，只有一小句较可靠。贺闻把场地合同放在纽扣旁。硬撑整首奏鸣曲还能让公告多挂一周，疲惫却已经让练习恶化。他最终打电话取消，定金不退，学生转投别的老师，推销者也从宣传中删掉他的名字。独奏会当晚，贺闻穿着扣好的礼服坐在琴前，始终没有掀开琴盖。",
-      "几个月后，他在工作室聚会上弹完一首短曲。恢复仍不完整，周治疗师从未声称所有受损神经系统都会同样改变或完全恢复，有限进步也不能归咎于不够努力。旧海报上，贺闻划掉奏鸣曲，画上最先重建的那个音，又用红线把练习纽扣缝在音符位置。线拉紧时纸面起了皱，音符仍露在旁边。"
+      "梁欣想给舅舅弹他以前骑车送她上学时哼的歌。活动室的电子琴上贴了几张蓝圆点，她把它们当路标。她第三次弹到同一个错音时，门外已经有人等着用琴。她只好先让出琴凳。",
+      "同学把旧录音放到她卡住的地方。梁欣把那两小节记在一张画满气球的生日卡背后，听到最后一个音就停下来。手往右多滑了一格的时候，声音像突然有人敲门。她慢一点再弹，听到最后一个音和录音一样，才知道手该停在哪一键。",
+      "她分几次只弹这两小节。有一次弹对了两遍，第三遍又滑过一格。后来回到同一台琴，蓝圆点被清洁的人撕了。她中间停了一次，最后一个音却正好对上旧录音。朋友要她顺手接到另一首，刚才熟起来的手指又停在半空。梁欣还是拿起那张生日卡，打算先把这一小段弹稳。",
+      "舅舅来的那天下午，梁欣没有弹整首。他拆开生日卡，听着这两小节，自己把紧挨着的下一句哼了出来。"
     ],
     "conceptName": "Neuroplasticity",
     "conceptNameZh": "神经可塑性",
     "explanationParagraphs": [
-      "Neuroplasticity is the nervous system's capacity to change patterns of activity, connections, and functional organization with learning, experience, environment, or injury. Rehabilitation can use task-specific practice, repetition, salience, feedback, progression, variability, and adequate recovery, but effects depend on the person, lesion, timing, dose, and context. Gains may not transfer automatically from one trained measure to an untrained daily task, and plastic change can also support unhelpful patterns. The concept does not promise full recovery or imply that limited improvement reflects insufficient effort; assessment and training must be individualized."
+      "Neuroplasticity is the nervous system’s capacity to change in structure or function with experience. We can observe learning in everyday skills, but a change in performance does not tell us exactly what changed in the nervous system. Nell can play the note she worked on without the dots, and a different song still stops her. What carries over depends on the task and setting."
     ],
     "explanationParagraphsZh": [
-      "神经可塑性指神经系统随学习、经验、环境或损伤改变活动模式、连接与功能组织的能力。康复可利用针对任务的练习、重复、意义、反馈、进阶、变化与充分恢复，但效果受个体、损伤、时机、剂量和情境影响。某项训练指标的进步不会自动迁移到未练任务，改变也可能形成不利模式。它不保证完全恢复，更不能把有限进步归咎于患者不够努力。"
+      "神经可塑性是神经系统随经验发生结构或功能变化的能力。练会一项技能是可在生活中观察到的学习，但仅凭表现不能看出神经系统具体改变了什么。梁欣在多次回到同一台琴后，不靠圆点也能弹出练过的音，还不能顺手换到另一首。学到的东西会受任务和环境影响。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -25055,11 +25191,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "留意一小段动作哪些渐渐熟起来，哪些换了情境还要重来。",
+      "diagramTitle": "最后一个琴音是怎么找回来的",
+      "diagramSteps": [
+        "找到出错的位置",
+        "把一小段与录音对照",
+        "比较几次弹奏",
+        "去掉琴键上的提示",
+        "看看会不会用到另一首"
+      ],
+      "diagramStepNotes": [
+        "老按错的音在两小节末尾。",
+        "慢一点弹，和旧录音听到的一样才知道按对。",
+        "有一次弹对两遍，下一遍仍会滑过去。",
+        "回到同一台琴，在没有蓝圆点时也弹对一次。",
+        "另一首仍会卡住，所以先弹已经能认出的那一段。"
+      ],
+      "mapping": [
+        "重复弹奏并核对听到的音 → 在相同动作上继续学习所得到的反馈。",
+        "熟的一段和不同的一首 → 已观察到的学习及迁移边界。"
+      ],
+      "boundary": "这是一个日常学习例子。弹得出来不告诉我们神经回路准确发生了什么变化，也不能据此推任何人的临床恢复或完整练习安排。",
+      "reflection": "一个刺绣课学员反复做同一针脚并对照纸样。隔周不用示意图还能做，换图案仍出错。观察说明什么？还有什么不能从这一次推出？"
+    },
+    "module": {
+      "intro": "Look for what gets more familiar and what still takes work when the task changes.",
+      "diagramTitle": "How Nell found the last note",
+      "diagramSteps": [
+        "Find the note that keeps going wrong",
+        "Compare two bars with the recording",
+        "Notice what varies across tries",
+        "See what happens without the dots",
+        "Try a different task"
+      ],
+      "diagramStepNotes": [
+        "The recurring wrong note comes at the end of two bars.",
+        "Slowing down and comparing with the recording lets Nell hear when she has the right note.",
+        "She gets it right twice once, and misses it on the third go.",
+        "She finds it on the same keyboard after the stickers have been removed.",
+        "Her hand still stops in a different song, so she plays the little passage she knows."
+      ],
+      "mapping": [
+        "Repeat a short passage and compare what you hear → Feedback on a specific skill.",
+        "A known passage and a different song → Learning observed so far and the limits of transfer."
+      ],
+      "boundary": "This is a story about everyday learning. A correct note alone does not reveal what changed in a neural circuit or predict anyone’s clinical recovery.",
+      "reflection": "A learner repeats an embroidery stitch while comparing it against a paper example. A week later they can do it without the diagram but still make mistakes in a different pattern. What has the learner shown? What is still unknown?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "After an illness affected his brain, pianist He Wen's right hand moved slowly and all five fingers often landed on the same key. His annual recital was twelve weeks away; cancelling would surrender the hall deposit and his teaching season's publicity. A promoter of a new program promised that the brain would simply open another route if He Wen repeated whole pieces hard enough. The first morning he forced the opening chord into something loud, which sounded like progress. He pinned the recital poster above the piano and practiced until midnight.\n\nWithin a week his forearm hurt and the notes still crowded together. He repeated the same failed passage faster, then began avoiding the piano when nobody watched. Therapist Zhou found the recital jacket unbuttoned on a chair and asked him to fasten one button. He Wen laughed bitterly; he had come to recover a sonata, not dress himself. Yet the small task showed which fingers could separate, how touch guided them, and where fatigue changed the movement. It also mattered outside the clinic.\n\nAfter individualized reassessment, Zhou rebuilt practice around specific useful tasks rather than a universal promise. Each morning He Wen worked on the button, selected finger movements, and then one meaningful piano note, with repetition, feedback, variation, progression, and rest chosen for his condition. One afternoon the first note sounded clearly three times, then disappeared when another musician entered. They slowed down and changed the context instead of punishing the hand. Change could be task- and context-specific, uneven, and sometimes unhelpful when painful errors were the pattern repeated most.\n\nOn the confirmation date, only a short phrase was reliable. He Wen placed the hall contract beside the button. Forcing the full sonata would preserve the announcement for one more week, but exhaustion had already made his practice worse. He telephoned the hall and cancelled. The deposit was lost, students moved to another teacher, and the promoter removed his name from the campaign. He Wen sat through the recital evening in his buttoned jacket without touching the closed piano.\n\nMonths later he played a short piece at a studio gathering. Recovery remained incomplete; Zhou never claimed that every injured nervous system would change alike or fully recover, and limited gains were not blamed on insufficient effort. On the old recital poster, He Wen crossed out the sonata and drew the first rebuilt note. He sewed the practice button through that spot with red thread. The paper wrinkled when he pulled the thread tight, but the note remained visible.",
-    "storyBodyZh": "病后脑功能受影响，钢琴师贺闻右手变慢，五根手指常一起落在同一只琴键上。年度独奏会还有十二周；取消就会失去场地定金，也会影响下一季招生。一名新疗法推销者保证，只要拼命重复整首曲子，大脑自然会另开道路。第一天清晨，贺闻把开场和弦砸得很响，听起来像是进步。他把演出海报钉在琴上方，一直练到午夜。\n\n一周后，他的前臂开始疼，音符仍挤成一团。他把失败乐段练得更快，没人看时却开始绕开钢琴。周治疗师看见演出礼服摊在椅上，一颗纽扣没扣，便请他先扣好。贺闻苦笑：自己要恢复的是奏鸣曲，不是穿衣。可这个小任务显出了哪些手指还能分开、触觉怎样引导动作，以及疲劳何时改变表现；它在诊室外也确实有用。\n\n个体复评后，周治疗师没有许诺通用捷径，而是围绕具体有用的任务重建训练。每天清晨，贺闻先练纽扣和几个选定指动作，再练一个有意义的琴音，按他的情况安排重复、反馈、变化、进阶与休息。一天下午，第一个音连续三次清楚响起；另一名琴手进门后，它又消失了。两人减慢速度、改变情境，没有惩罚那只手。改变可能受任务和场景限制，也会起伏；若反复最多的是疼痛中的错误，形成的未必是好路线。\n\n确认演出的日期到来时，只有一小句较可靠。贺闻把场地合同放在纽扣旁。硬撑整首奏鸣曲还能让公告多挂一周，疲惫却已经让练习恶化。他最终打电话取消，定金不退，学生转投别的老师，推销者也从宣传中删掉他的名字。独奏会当晚，贺闻穿着扣好的礼服坐在琴前，始终没有掀开琴盖。\n\n几个月后，他在工作室聚会上弹完一首短曲。恢复仍不完整，周治疗师从未声称所有受损神经系统都会同样改变或完全恢复，有限进步也不能归咎于不够努力。旧海报上，贺闻划掉奏鸣曲，画上最先重建的那个音，又用红线把练习纽扣缝在音符位置。线拉紧时纸面起了皱，音符仍露在旁边。",
-    "explanation": "Neuroplasticity is the nervous system's capacity to change patterns of activity, connections, and functional organization with learning, experience, environment, or injury. Rehabilitation can use task-specific practice, repetition, salience, feedback, progression, variability, and adequate recovery, but effects depend on the person, lesion, timing, dose, and context. Gains may not transfer automatically from one trained measure to an untrained daily task, and plastic change can also support unhelpful patterns. The concept does not promise full recovery or imply that limited improvement reflects insufficient effort; assessment and training must be individualized.",
-    "explanationZh": "神经可塑性指神经系统随学习、经验、环境或损伤改变活动模式、连接与功能组织的能力。康复可利用针对任务的练习、重复、意义、反馈、进阶、变化与充分恢复，但效果受个体、损伤、时机、剂量和情境影响。某项训练指标的进步不会自动迁移到未练任务，改变也可能形成不利模式。它不保证完全恢复，更不能把有限进步归咎于患者不够努力。"
+    "storyBody": "Nell wanted to play the song her uncle used to hum when he cycled her to school. There were blue dots on the keyboard in the activity room to tell her where to go. For the third time she landed on the same wrong note. Someone was already waiting outside to use the keyboard. Nell got up and let them have the bench.\n\nHer friend played the old recording up to the place she’d got stuck. Nell wrote the two bars on the back of a birthday card covered in balloons and stopped the recording after the last note. When her hand slid a key too far to the right, the sound was like a sudden knock at the door. She tried more slowly. When the last note matched the recording, she knew which key her hand needed to stop on.\n\nOver several visits she played just those two bars. Once she got them right twice and slid a key too far on the third go. The next time she came back to the same keyboard, a cleaner had peeled the dots off. Nell paused once in the middle, but the last note matched the recording. Her friend asked her to try a different song. Her hand stopped in the air again. She picked up the birthday card. She wanted to be sure of these two bars first.\n\nWhen her uncle came in that afternoon, Nell didn’t play the whole song. He opened his birthday card, listened to those two bars and hummed the line that came next.",
+    "storyBodyZh": "梁欣想给舅舅弹他以前骑车送她上学时哼的歌。活动室的电子琴上贴了几张蓝圆点，她把它们当路标。她第三次弹到同一个错音时，门外已经有人等着用琴。她只好先让出琴凳。\n\n同学把旧录音放到她卡住的地方。梁欣把那两小节记在一张画满气球的生日卡背后，听到最后一个音就停下来。手往右多滑了一格的时候，声音像突然有人敲门。她慢一点再弹，听到最后一个音和录音一样，才知道手该停在哪一键。\n\n她分几次只弹这两小节。有一次弹对了两遍，第三遍又滑过一格。后来回到同一台琴，蓝圆点被清洁的人撕了。她中间停了一次，最后一个音却正好对上旧录音。朋友要她顺手接到另一首，刚才熟起来的手指又停在半空。梁欣还是拿起那张生日卡，打算先把这一小段弹稳。\n\n舅舅来的那天下午，梁欣没有弹整首。他拆开生日卡，听着这两小节，自己把紧挨着的下一句哼了出来。",
+    "explanation": "Neuroplasticity is the nervous system’s capacity to change in structure or function with experience. We can observe learning in everyday skills, but a change in performance does not tell us exactly what changed in the nervous system. Nell can play the note she worked on without the dots, and a different song still stops her. What carries over depends on the task and setting.",
+    "explanationZh": "神经可塑性是神经系统随经验发生结构或功能变化的能力。练会一项技能是可在生活中观察到的学习，但仅凭表现不能看出神经系统具体改变了什么。梁欣在多次回到同一台琴后，不靠圆点也能弹出练过的音，还不能顺手换到另一首。学到的东西会受任务和环境影响。"
   },
   {
     "id": "0915-graded-exposure",
@@ -25068,33 +25252,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0915",
     "fieldTitle": "Therapy and rehabilitation",
     "fieldTitleZh": "治疗与康复",
-    "title": "The Staircase That Had Only Seven Steps Left",
-    "titleZh": "只剩七级的楼梯",
-    "summary": "After her ankle heals, dancer Jian Qiu rushes the theatre's seven stairs to keep her role; the failed leap forces a slower return built from tested predictions rather than pressure.",
-    "summaryZh": "脚伤愈合后，舞者简秋为保住角色急冲剧院七级楼梯；这次失败迫使她用一次次被检验的预测重新靠近舞台。",
+    "title": "Just One Place Name",
+    "titleZh": "广播只报了一个地名",
+    "summary": "Louis thinks he’ll forget his words as soon as he hears himself in the headphones. There are three place names in the opening. He agrees to try one.",
+    "summaryZh": "小邹怕一听到耳机里自己的声音就忘词。开场有三个地名，他只答应试一个。",
     "storyParagraphs": [
-      "Dancer Jian Qiu had fallen on the theatre's seven stone steps and broken her ankle. Months later the bone had healed and her clinical team judged selected stair practice physically appropriate, yet the lowest step still brought back the fall: wet stone, a torn ribbon, the sound of her shoe striking the edge. The spring premiere was six weeks away. If Jian Qiu did not return, the understudy would keep the leading role. She used the freight lift, avoided similar stairs, and watched both leg strength and confidence shrink.",
-      "The director offered her full pay if she climbed all seven steps in costume that Friday. With the cast watching, Jian Qiu reached the third. Her heart raced; she clutched the rail, ran back down, and left through the loading door. For the next week she avoided even the low practice block in therapy. The hurried test had not shown that the stairs were unsafe. It had paired the highest fear with escape and made her prediction of another fall feel more certain.",
-      "Therapist Zhou first reassessed genuine physical risk and separated a dry, well-lit therapeutic setting from the wet, crowded conditions of the accident. Jian Qiu then wrote feared tasks on seven cards: looking at the stairwell, standing at the bottom, placing one foot, pausing on a step, turning, climbing with different shoes, and entering the stage. The cards were a working map, not commands. New safety information could split, repeat, reorder, or remove a task.",
-      "Before each selected practice, Jian Qiu wrote what she expected her ankle and body to do. She stayed long enough to compare prediction with outcome, repeated tasks under agreed conditions, and gradually reduced unhelpful avoidance while keeping necessary rail, lighting, and crowd safeguards. Anxiety did not politely disappear. Some days they moved one card; on others they stopped after reassessment. Progress meant new learning and usable function, not obedience, reassurance, or a performance of courage.",
-      "Premiere week arrived while Jian Qiu could manage five steps but not the turn onto stage. She withdrew before the dress rehearsal. The understudy kept the role and the season's pay; the director removed Jian Qiu's name from the poster. Zhou recorded both gains and limits without promising a date. Work continued after fresh assessment, closer to stage conditions but still inside real safety requirements.",
-      "Months later Jian Qiu climbed all seven steps during a quiet, professionally supervised rehearsal. Fear remained on the top two, and required safety conditions remained in place. She collected the seven cards from Zhou's desk and tied them with the ribbon torn in the original fall. The third card was soft from being carried in her pocket. On its back, her first prediction stood beside three later outcomes, each written in a different pencil."
+      "The radio club’s opening was meant to cover events at all three school fields. The host nudged the microphone towards Louis and asked if he’d like to put his name on the list. At a show last time, he’d lost his place in the first sentence and someone in the back row had laughed. He thought that as soon as he heard himself through the headphones, he’d forget the next words again.",
+      "When the club finished, Liv handed him the water bottle he’d left on the desk. The opening had other readers lined up. If Louis wanted, he could try just one place name. Nothing would go out on air; he would only hear it in his own headphones. He thought about it and agreed to try. First he wrote a guess. “When I hear myself, I’ll forget the last two words.” He did pause midway. He looked at his sheet and said the last two words.",
+      "At the next sound check, Liv asked if he’d like two classmates he knew to sit at the back. Louis said yes and kept the same place name. He was still nervous with people listening, but he didn’t lose the last two words. Afterwards he looked back at the prediction and added, “Heart still racing. Got the whole name out.” He gave Liv the other two names to read.",
+      "When the broadcast went out, Louis read the first place name. Liv took the paper. Before he turned his microphone off, he glanced at the rota. There was just one place name below his own. It was the one he’d said."
     ],
     "storyParagraphsZh": [
-      "舞者简秋从剧院七级石阶上摔下，脚踝骨折。数月后骨伤已愈，临床团队也判断可在特定条件下练习楼梯，可最低一级仍会带回事故细节：湿石面、扯断的缎带、鞋撞上台阶边的响声。春季首演只剩六周，若她不能回来，替补就会保住主角。简秋改走货梯，绕开相似楼梯，腿力和信心一起下降。",
-      "导演承诺，只要她周五穿戏服走完七级台阶，就恢复全部报酬。全团注视下，简秋走到第三级，心跳猛升，抓紧扶手，又冲回楼下，从装卸门离开。接下来一周，她连治疗室的低台都避开。那次赶考没有证明楼梯不安全，却把最强恐惧和逃离重新绑在一起，让“再走就会摔”的预测更确定。",
-      "周治疗师先复评真实的身体风险，把干燥、明亮的治疗条件与事故时湿滑、拥挤的环境区分开。简秋再把害怕的任务写成七张卡：看楼梯间、站到底部、放上一只脚、在一级停留、转身、换鞋攀登、进入舞台。卡片只是工作地图，不是命令；若出现新安全信息，任务可以拆分、重复、换序或取消。",
-      "每次选定练习前，简秋先写下她预料脚踝和身体会怎样。她在商定条件下停留、重复，对照预测与实际结果，并逐步减少无助于学习的回避，同时保留必要的扶手、照明与人群安全措施。焦虑没有礼貌地消失。有些日子能移动一张卡，另一些日子复评后便停下。进步意味着获得新信息和可用功能，不是服从、被安慰或表演勇敢。",
-      "首演周到来时，简秋能走五级，却还不能转上舞台。她在彩排前退出，替补保住角色和整季报酬，导演也从海报上划掉她的名字。周治疗师只记录已恢复功能与限制，没有许诺日期。重新评估后，训练继续接近舞台环境，也继续服从真实安全要求。",
-      "几个月后，简秋在专业监督的安静彩排中走完七级台阶，最上两级仍让她害怕，必要安全条件也仍保留。她从周治疗师桌上收走七张卡，用事故中扯断的缎带系在一起。第三张因长期放在口袋里已经发软，背面并排写着最初预测和三次实际结果，铅笔颜色各不相同。"
+      "广播社的开场本来要把三个操场的活动全念一遍。主持人把话筒朝小邹那边推了推，问他愿不愿意在名单上加个名字。上次演出他在第一句丢了词，后排有人笑。只要耳机里又听到自己，他觉得下一句也会马上想不起来。",
+      "活动结束，志愿者阿岚把小邹落下的水壶递给他。开场本来就另有人念，小邹今天要是愿意，可以只试说一个地名，话筒不会把声音送出去，只有自己能在耳机里听见。他想了想，同意试一次。临说前，他写下自己的猜想：“听到自己，我会忘掉最后两个字。”他说到中间真的停了一下，看着手上的纸，还是把那两个字念出来了。",
+      "下次试音，阿岚问他要不要让两位熟悉的同学坐在台后。小邹答应了，仍只挑同一个地名。有人听的时候他还是紧张，但这次没把最后两个字丢掉。读完他看了看先前那句预测，在下面写了“心跳还快，名字念全”。至于三个地名连念，他把剩下两张交给了阿岚。",
+      "广播响起来时，小邹报了第一个地名。阿岚接过纸。他在关掉话筒前又看了一眼排班表。自己的名字下面只写了一个地名，正是他说的那个。"
     ],
     "conceptName": "Graded exposure",
     "conceptNameZh": "分级暴露",
     "explanationParagraphs": [
-      "Graded exposure is a collaborative, progressive approach used after appropriate assessment to help a person re-engage with feared and avoided situations, sensations, or activities. Repeated, planned experience can test and update threat predictions and restore function. A hierarchy is individualized and flexible; pace, repetition, context, goals, and safety behaviors are reviewed rather than increased mechanically. Exposure is not coercion, flooding, reassurance alone, or removal of precautions against genuine danger, and anxiety need not disappear for learning to occur. Suitability and safety require professional judgment; this fictional sequence is not a self-treatment protocol."
+      "Graded exposure involves approaching situations that differ in difficulty and learning from what actually happens instead of relying only on what was feared. In this radio club example Louis chooses to say the same place name first into his own headphones and later with two classmates there. He is still nervous and gets the last two words out both times. That experience can change what he expects in those settings without telling him what will happen with any audience or task."
     ],
     "explanationParagraphsZh": [
-      "分级暴露是在适当评估后，以合作、渐进方式帮助个体重新接触所恐惧和回避的情境、感觉或活动。计划性重复经验可检验并更新威胁预测、恢复功能。层级应个体化且可调整，速度、重复、情境、目标与安全行为都需复核。它不是强迫、猛然淹没、只靠安慰或撤掉真实危险的防护；焦虑也不必完全消失才会发生学习。是否适用与安全应由专业判断。"
+      "分级暴露有关的是分开不同难度的情境，观察担心发生的事实际有没有发生，并从中更新预期。在这个广播社例子里，小邹自愿说同一个地名，先只听自己的耳机，再有两个熟悉同学旁听。他还是紧张，但两次都把最后两个字念出来。新的证据出自那个具体情境，不能直接推到所有听众或任务。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -25104,11 +25284,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "比较原先预期什么，与实际发生了什么。",
+      "diagramTitle": "一个地名和两次不同的试音",
+      "diagramSteps": [
+        "写下担心发生的事",
+        "同意一个具体任务",
+        "看第一次实际发生什么",
+        "看多两位听众时怎样",
+        "保留自己选择的范围"
+      ],
+      "diagramStepNotes": [
+        "小邹怕听见自己的声音时忘掉最后两个字。",
+        "他愿意试同一个地名，第一次不对外播放。",
+        "他停了一下，看纸后念全。",
+        "有熟悉同学听时也紧张，但没有忘掉那两个字。",
+        "正式开场只念商量好的一项，其余由同伴念。"
+      ],
+      "mapping": [
+        "写下的原先猜想与实际结果 → 能用来调整预期的证据。",
+        "不同人数与自己同意的一项 → 具体难度与主动参与。"
+      ],
+      "boundary": "故事写的是广播社，没有把紧张是否消失当成判断。在真实的临床情境中是否采用分级暴露、如何处理风险与范围，需要专业评估，不由比喻给出。",
+      "reflection": "学校戏剧里有人怕上台一定忘词；自愿在空台说同一句，再愿意让两个熟面孔旁听，虽紧张但说完。哪些新证据能更新原先猜想？能确认面对观众也一样吗？"
+    },
+    "module": {
+      "intro": "Compare what the person expected with what actually happened.",
+      "diagramTitle": "One place name at two different sound checks",
+      "diagramSteps": [
+        "Name what might go wrong",
+        "Choose one task to try",
+        "Check what happened the first time",
+        "See what changes with listeners",
+        "Keep the agreed scope"
+      ],
+      "diagramStepNotes": [
+        "Louis expects to forget the last two words when he hears himself.",
+        "He agrees to say one place name without putting his voice on air.",
+        "He pauses, looks at the sheet and gets the words out.",
+        "With familiar classmates there, he still feels nervous and finishes the name.",
+        "For the broadcast he reads just the part he chose and someone else reads the rest."
+      ],
+      "mapping": [
+        "The written prediction and what happened → Evidence for updating an expectation.",
+        "A different audience and one chosen task → Conditions with different demands."
+      ],
+      "boundary": "This is an everyday radio club story. It does not evaluate the suitability of exposure therapy or show how to carry it out. A real clinical decision requires professional assessment of the person and risks.",
+      "reflection": "Someone in a school play predicts they will forget their line on stage. They volunteer to say it on an empty stage, then in front of two people they know. They are still nervous and say it in full. What new evidence could change their expectation? Can they expect precisely the same result with an audience?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Dancer Jian Qiu had fallen on the theatre's seven stone steps and broken her ankle. Months later the bone had healed and her clinical team judged selected stair practice physically appropriate, yet the lowest step still brought back the fall: wet stone, a torn ribbon, the sound of her shoe striking the edge. The spring premiere was six weeks away. If Jian Qiu did not return, the understudy would keep the leading role. She used the freight lift, avoided similar stairs, and watched both leg strength and confidence shrink.\n\nThe director offered her full pay if she climbed all seven steps in costume that Friday. With the cast watching, Jian Qiu reached the third. Her heart raced; she clutched the rail, ran back down, and left through the loading door. For the next week she avoided even the low practice block in therapy. The hurried test had not shown that the stairs were unsafe. It had paired the highest fear with escape and made her prediction of another fall feel more certain.\n\nTherapist Zhou first reassessed genuine physical risk and separated a dry, well-lit therapeutic setting from the wet, crowded conditions of the accident. Jian Qiu then wrote feared tasks on seven cards: looking at the stairwell, standing at the bottom, placing one foot, pausing on a step, turning, climbing with different shoes, and entering the stage. The cards were a working map, not commands. New safety information could split, repeat, reorder, or remove a task.\n\nBefore each selected practice, Jian Qiu wrote what she expected her ankle and body to do. She stayed long enough to compare prediction with outcome, repeated tasks under agreed conditions, and gradually reduced unhelpful avoidance while keeping necessary rail, lighting, and crowd safeguards. Anxiety did not politely disappear. Some days they moved one card; on others they stopped after reassessment. Progress meant new learning and usable function, not obedience, reassurance, or a performance of courage.\n\nPremiere week arrived while Jian Qiu could manage five steps but not the turn onto stage. She withdrew before the dress rehearsal. The understudy kept the role and the season's pay; the director removed Jian Qiu's name from the poster. Zhou recorded both gains and limits without promising a date. Work continued after fresh assessment, closer to stage conditions but still inside real safety requirements.\n\nMonths later Jian Qiu climbed all seven steps during a quiet, professionally supervised rehearsal. Fear remained on the top two, and required safety conditions remained in place. She collected the seven cards from Zhou's desk and tied them with the ribbon torn in the original fall. The third card was soft from being carried in her pocket. On its back, her first prediction stood beside three later outcomes, each written in a different pencil.",
-    "storyBodyZh": "舞者简秋从剧院七级石阶上摔下，脚踝骨折。数月后骨伤已愈，临床团队也判断可在特定条件下练习楼梯，可最低一级仍会带回事故细节：湿石面、扯断的缎带、鞋撞上台阶边的响声。春季首演只剩六周，若她不能回来，替补就会保住主角。简秋改走货梯，绕开相似楼梯，腿力和信心一起下降。\n\n导演承诺，只要她周五穿戏服走完七级台阶，就恢复全部报酬。全团注视下，简秋走到第三级，心跳猛升，抓紧扶手，又冲回楼下，从装卸门离开。接下来一周，她连治疗室的低台都避开。那次赶考没有证明楼梯不安全，却把最强恐惧和逃离重新绑在一起，让“再走就会摔”的预测更确定。\n\n周治疗师先复评真实的身体风险，把干燥、明亮的治疗条件与事故时湿滑、拥挤的环境区分开。简秋再把害怕的任务写成七张卡：看楼梯间、站到底部、放上一只脚、在一级停留、转身、换鞋攀登、进入舞台。卡片只是工作地图，不是命令；若出现新安全信息，任务可以拆分、重复、换序或取消。\n\n每次选定练习前，简秋先写下她预料脚踝和身体会怎样。她在商定条件下停留、重复，对照预测与实际结果，并逐步减少无助于学习的回避，同时保留必要的扶手、照明与人群安全措施。焦虑没有礼貌地消失。有些日子能移动一张卡，另一些日子复评后便停下。进步意味着获得新信息和可用功能，不是服从、被安慰或表演勇敢。\n\n首演周到来时，简秋能走五级，却还不能转上舞台。她在彩排前退出，替补保住角色和整季报酬，导演也从海报上划掉她的名字。周治疗师只记录已恢复功能与限制，没有许诺日期。重新评估后，训练继续接近舞台环境，也继续服从真实安全要求。\n\n几个月后，简秋在专业监督的安静彩排中走完七级台阶，最上两级仍让她害怕，必要安全条件也仍保留。她从周治疗师桌上收走七张卡，用事故中扯断的缎带系在一起。第三张因长期放在口袋里已经发软，背面并排写着最初预测和三次实际结果，铅笔颜色各不相同。",
-    "explanation": "Graded exposure is a collaborative, progressive approach used after appropriate assessment to help a person re-engage with feared and avoided situations, sensations, or activities. Repeated, planned experience can test and update threat predictions and restore function. A hierarchy is individualized and flexible; pace, repetition, context, goals, and safety behaviors are reviewed rather than increased mechanically. Exposure is not coercion, flooding, reassurance alone, or removal of precautions against genuine danger, and anxiety need not disappear for learning to occur. Suitability and safety require professional judgment; this fictional sequence is not a self-treatment protocol.",
-    "explanationZh": "分级暴露是在适当评估后，以合作、渐进方式帮助个体重新接触所恐惧和回避的情境、感觉或活动。计划性重复经验可检验并更新威胁预测、恢复功能。层级应个体化且可调整，速度、重复、情境、目标与安全行为都需复核。它不是强迫、猛然淹没、只靠安慰或撤掉真实危险的防护；焦虑也不必完全消失才会发生学习。是否适用与安全应由专业判断。"
+    "storyBody": "The radio club’s opening was meant to cover events at all three school fields. The host nudged the microphone towards Louis and asked if he’d like to put his name on the list. At a show last time, he’d lost his place in the first sentence and someone in the back row had laughed. He thought that as soon as he heard himself through the headphones, he’d forget the next words again.\n\nWhen the club finished, Liv handed him the water bottle he’d left on the desk. The opening had other readers lined up. If Louis wanted, he could try just one place name. Nothing would go out on air; he would only hear it in his own headphones. He thought about it and agreed to try. First he wrote a guess. “When I hear myself, I’ll forget the last two words.” He did pause midway. He looked at his sheet and said the last two words.\n\nAt the next sound check, Liv asked if he’d like two classmates he knew to sit at the back. Louis said yes and kept the same place name. He was still nervous with people listening, but he didn’t lose the last two words. Afterwards he looked back at the prediction and added, “Heart still racing. Got the whole name out.” He gave Liv the other two names to read.\n\nWhen the broadcast went out, Louis read the first place name. Liv took the paper. Before he turned his microphone off, he glanced at the rota. There was just one place name below his own. It was the one he’d said.",
+    "storyBodyZh": "广播社的开场本来要把三个操场的活动全念一遍。主持人把话筒朝小邹那边推了推，问他愿不愿意在名单上加个名字。上次演出他在第一句丢了词，后排有人笑。只要耳机里又听到自己，他觉得下一句也会马上想不起来。\n\n活动结束，志愿者阿岚把小邹落下的水壶递给他。开场本来就另有人念，小邹今天要是愿意，可以只试说一个地名，话筒不会把声音送出去，只有自己能在耳机里听见。他想了想，同意试一次。临说前，他写下自己的猜想：“听到自己，我会忘掉最后两个字。”他说到中间真的停了一下，看着手上的纸，还是把那两个字念出来了。\n\n下次试音，阿岚问他要不要让两位熟悉的同学坐在台后。小邹答应了，仍只挑同一个地名。有人听的时候他还是紧张，但这次没把最后两个字丢掉。读完他看了看先前那句预测，在下面写了“心跳还快，名字念全”。至于三个地名连念，他把剩下两张交给了阿岚。\n\n广播响起来时，小邹报了第一个地名。阿岚接过纸。他在关掉话筒前又看了一眼排班表。自己的名字下面只写了一个地名，正是他说的那个。",
+    "explanation": "Graded exposure involves approaching situations that differ in difficulty and learning from what actually happens instead of relying only on what was feared. In this radio club example Louis chooses to say the same place name first into his own headphones and later with two classmates there. He is still nervous and gets the last two words out both times. That experience can change what he expects in those settings without telling him what will happen with any audience or task.",
+    "explanationZh": "分级暴露有关的是分开不同难度的情境，观察担心发生的事实际有没有发生，并从中更新预期。在这个广播社例子里，小邹自愿说同一个地名，先只听自己的耳机，再有两个熟悉同学旁听。他还是紧张，但两次都把最后两个字念出来。新的证据出自那个具体情境，不能直接推到所有听众或任务。"
   },
   {
     "id": "0915-biopsychosocial-model",
@@ -25117,35 +25345,29 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0915",
     "fieldTitle": "Therapy and rehabilitation",
     "fieldTitleZh": "治疗与康复",
-    "title": "Only a Faint Line on the Scan",
-    "titleZh": "影像上只有一道浅线",
-    "summary": "Porter Ma Liang's persistent pain is first dismissed by a faint scan finding and then exaggerated by his foreman, until three ordinary records reveal interacting burdens that require different actions.",
-    "summaryZh": "搬运工马良的持续疼痛先因影像浅线被否定，又被工头夸大；三份日常记录最终显出需要分别处理的相互负担。",
+    "title": "The Third Chair Stayed Empty",
+    "titleZh": "第三把椅子一直空着",
+    "summary": "Jean sends her music back. When Beth brings it round again, Jean is checking the last bus.",
+    "summaryZh": "安姨把歌谱退回来了。等林婉把歌谱送回去，才看见她正查末班车。",
     "storyParagraphs": [
-      "Porter Ma Liang strained his back unloading grain, yet the pain remained six months later. He wanted one scan to tell the warehouse whether he could carry sacks again. The film showed only a faint line of a common minor change, with no finding that neatly explained the severity and variation of his symptoms. A rushed doctor said, 'Nothing much,' and returned it. Ma heard, 'Nothing real.' The foreman heard about the line and reached the opposite verdict: another load would ruin Ma's spine. He cut Ma's work and pay in half and hung Ma's frayed lifting strap on a nail.",
-      "Ma trained furiously at home to prove both men wrong. A generic strength test improved, but his sleep shrank under debt, every bend began with guarding, and the warehouse called him only for unpredictable emergency loads. One morning he froze beside a handcart while coworkers watched. The foreman pointed to the scan; Ma's family pointed to the missing wages. Tissue sensitivity, conditioning, fear, sleep, work rules, and financial pressure were pulling on the same day, but none alone matched the whole pattern.",
-      "Rehabilitation physician Dr. Luo laid three records on the table: the scan, Ma's sleep and symptom diary, and the warehouse roster. She did not claim that worry invented pain or that tissue findings were irrelevant. She asked which biological, psychological or behavioral, and social or environmental factors had credible links to his current function—and which remained guesses. Their relative weight might change over time. Ignoring one domain could undermine work in another, yet listing every domain did not make each one equally causal.",
-      "The examination supported individualized work on physical capacity and task tolerance rather than decisions based on the scan alone. Fearful predictions about movement were addressed with rehabilitation strategies judged suitable for Ma. Sleep and financial strain required different responses. With his agreement, the occupational team asked the warehouse for predictable loads, defined duties, and a temporary progression. Every proposed action needed its own rationale; there was no vague package for treating everything at once.",
-      "The foreman offered one concession: Ma could enter the progression only after surrendering two months of overtime. Ma signed. His family pawned their delivery bicycle to cover rent, and another porter took the most profitable route. The choice bought room for reassessment and recovery while making the household poorer. No meeting could redistribute that cost until it disappeared.",
-      "Symptoms still fluctuated. Some weeks Ma lifted more with less fear; during poor sleep, pain rose despite sensible training. The team tracked function, goals, adverse responses, and new evidence, changing only components whose rationale remained. Improvement in one domain did not prove it had been the sole cause, and a setback did not make pain imaginary. Ma returned to selected heavier loads, but not to the old arrangement of surprise work without limits.",
-      "On his first morning back at the main loading bay, Ma took the frayed lifting strap from its nail. He did not tie it around a sack. In his locker he placed it beside the faint scan, the revised roster, and a sleep diary with several blank nights. At closing he lifted all four, checked the next day's assigned load, and returned them to the same shelf. None was filed as the whole story."
+      "The third chair at the neighbourhood choir had been empty for two weeks. Jean asked a friend to return her music. Her voice tired easily, she said, and she worried everyone would hear her running out of breath. The organiser, Beth, remembered that Jean had finished the opening of the same song while seated with her singing partner.",
+      "When Beth brought the music back to Jean’s door, Jean was looking up the evening bus on her phone. She used to get a lift at the end, but her friend now worked a different shift. If Jean stayed for the final song, she’d miss the last bus home. Beth asked if Jean could still get there for the opening, how long she could comfortably sing and whether it would help to sit where she could hear her partner. Jean could make the opening and would have to leave early. She also cared whether people thought she couldn’t sing a line.",
+      "She kept the music. She wanted to come back, hand out copies and sing some familiar lines if she felt up to it. Beth held two seats together for her and her partner and put the choir piece near the start. To make room, two singers moved their solo work back and stayed a little longer.",
+      "The next week they got to the familiar opening. The third music stand was turned to page one. Jean sang a few lines, finished handing out the copies and wrapped her scarf round her neck before the final run. At the door she turned back. “Save me the same chair next time. I can still make the bus.”"
     ],
     "storyParagraphsZh": [
-      "搬运工马良卸粮时扭伤腰，疼痛半年后仍未消失。他只想让一张影像告诉仓库自己还能不能扛货。片子上只有一道常见的轻微改变，没有哪一处能整齐解释症状的严重程度与起伏。匆忙的医生说“没什么”，把片子递回，马良听成“根本不疼”。工头听说影像有线，却下了相反结论：再搬就会毁掉脊柱。他把马良的工作和收入砍掉一半，又将那条磨毛的搬运带挂到钉子上。",
-      "马良在家拼命训练，想证明两个人都错。统一力量测试的次数增加，债务却压缩了睡眠；每次弯腰他都会先绷紧，仓库还只在临时缺人时突然叫他搬重货。一天清晨，他在手推车旁僵住，同事全看着。工头指向影像，家人指向少掉的工钱。组织敏感、体能、恐惧、睡眠、工作规则和经济压力都拉扯着同一天，却没有一项单独吻合全部变化。",
-      "康复医生罗医生在桌上并排放了三份记录：影像片、马良的睡眠与症状日记、仓库排班表。她没有说担忧制造了疼痛，也没有说组织发现毫无意义，只追问哪些生物因素、心理与行为因素、社会与环境因素有可信依据联系到眼前功能，哪些仍只是猜测。它们的分量会随时间变化。漏掉一个领域可能让另一个领域的努力失效，把所有领域列出却不代表每项同等致病。",
-      "检查支持针对身体能力与任务耐受的个体方案，而非只按影像下结论。对动作的恐惧预测用适合马良的康复策略处理，睡眠与经济压力则需要不同回应。经他同意，职业团队要求仓库给出可预测负荷、明确职责和临时进阶安排。每项行动都要有自己的依据，没有一个模糊套餐可以同时包治所有问题。",
-      "工头只让了一步：马良若接受两个月没有加班费，便可进入进阶安排。马良签了字。家里典当送货用的自行车补房租，另一名搬运工接走最赚钱的路线。这个决定换来重新评估和恢复的空间，也让全家更穷。没有哪场会议能把代价分配到消失。",
-      "症状仍会起伏。有些周，马良搬得更多，也没那么害怕；睡不好时，即使训练合理，疼痛仍会升高。团队追踪功能、目标、不良反应与新证据，只调整仍有明确依据的环节。一个领域改善，不能证明它曾是唯一原因；一次反复，也不能把疼痛变成想象。马良后来恢复部分重货，却没有回到随时加码、没有边界的旧安排。",
-      "回到主装卸口的第一个清晨，马良从钉子上取下磨毛的搬运带，却没有立刻系上粮袋。他把带子放进储物柜，与浅线影像、修订排班表和有几个夜晚空白的睡眠日记并排。收工时，他拿起四样东西，先核对次日指定负荷，再把它们放回同一层架子。没有哪一份被归档成全部答案。"
+      "社区合唱团的第三把椅子空了两周。安姨请别人把谱子送回来，说自己嗓子容易累，还怕唱到一半全组都听着她喘气。管排练的林婉还记得，上次同一首歌，安姨在搭档旁边坐着的时候却唱完了开头。",
+      "林婉把谱放到安姨家门口，发现她正拿手机查晚班公交。以前散场后有同伴捎她回去，那人换了班，安姨现在得自己赶末班车。合唱团唱到最后一轮，她就没车回家。林婉先问，是不是开场还能赶得上，唱到什么时候容易累，要不要给她留一个能自己听清搭档的位子。安姨说，开头她能来，晚了要先走。她还在意大家以为她一句也唱不出来。",
+      "她把谱留下，说愿意回来做发谱的活，愿意唱时再接几个自己熟的句子。林婉给她和搭档留相邻的位置，把全体唱的那首排到前面。为腾出这段时间，原先排在开头的两段独唱练习挪到了后面，得请另外两个人多留一会儿。",
+      "第二周轮到熟的开头，第三个谱架翻到了第一页。安姨唱了几句，发完谱子，最后一轮之前就开始绕围巾。走到门口她回头说：“下次给我留同一把椅子。我还能赶上车。”"
     ],
     "conceptName": "Biopsychosocial model",
     "conceptNameZh": "生物心理社会模型",
     "explanationParagraphs": [
-      "The biopsychosocial model understands health and disability through interacting biological, psychological or behavioral, and social or environmental influences. It does not divide symptoms into physical versus imagined, assume every domain contributes equally, or justify an indiscriminate bundle of treatments. The relative importance of factors differs among people and over time, and proposed links should be supported by assessment and evidence. Care may target several domains when each action has a defensible rationale, while outcomes include function and goals as well as symptoms. Structural findings can matter without being a complete explanation."
+      "The biopsychosocial model considers how bodily conditions, thoughts and feelings, and the social and physical environment relate to health and function. Jean’s voice gets tired and she worries others will hear her struggling. Her lift home is no longer available and the last bus leaves before the end. With a seat beside her partner and the opening moved earlier, she can take part in some of the rehearsal. That does not establish that her voice has changed."
     ],
     "explanationParagraphsZh": [
-      "生物心理社会模型从相互作用的生物、心理与行为、社会与环境因素理解健康和功能受限。它不把症状分成“身体的”或“想象的”，不假定各领域同等重要，也不支持无差别套餐。因素权重会因人、因时变化，彼此联系需由评估与证据支持。若每项措施都有合理依据，照护可同时作用于多个领域；结局除症状外还包括功能与个人目标。结构发现可能重要，却未必是完整解释。"
+      "生物心理社会模型从身体状态、想法与感受、环境与社会条件的联系去理解健康和功能。安姨唱久会累，也担心被团里人听出喘气。同时送她回去的人换班，排练结尾已经晚于她能搭的末班车。保留搭档和调换排练顺序后，她愿意回来做一部分活动，身体上的疲劳并没有因此被证明改变。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -25155,11 +25377,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "看一个人实际想做的事，再找身体、感受与环境分别使参与怎样容易或困难。",
+      "diagramTitle": "一把椅子怎么又有人坐了",
+      "diagramSteps": [
+        "发现原有活动中断",
+        "听身体的实际感受",
+        "问当事人在意什么",
+        "查遇到的环境限制",
+        "用回来的活动查变化"
+      ],
+      "diagramStepNotes": [
+        "合唱团少了安姨，她把谱子送回来。",
+        "她说唱久嗓子会累。",
+        "她怕别人听到喘气，也在意大家怎么理解她。",
+        "接送没了，末班车让她无法留到最后。",
+        "搭档的座位与靠前的合唱让她回来唱几句，发完谱子赶车。"
+      ],
+      "mapping": [
+        "嗓音疲劳、担心、交通变化 → 身体、心理与社会环境的相关信息。",
+        "参与唱几句与发谱 → 功能结果可以在实际活动里观察。"
+      ],
+      "boundary": "一次能回来不能证明某一方面是唯一原因，也不能诊断疲劳原因。视情境变化，三个方面的重要性会变，不要求每项都同样影响。",
+      "reflection": "社区舞蹈课的一位参加者容易腿累、怕跟不上他人，送他回家的车现在早走。三方面分别会影响什么？怎样用参与变化来观察，能否只凭一次回来断定原因？"
+    },
+    "module": {
+      "intro": "Start with what the person wants to do, then notice bodily, personal and environmental factors that affect it.",
+      "diagramTitle": "How the third chair was filled again",
+      "diagramSteps": [
+        "Notice a change in participation",
+        "Hear what happens physically",
+        "Ask what matters to the person",
+        "Check the surroundings and arrangements",
+        "Observe participation after changes"
+      ],
+      "diagramStepNotes": [
+        "Jean returns her music and stops attending.",
+        "Her voice gets tired when she sings for a while.",
+        "She worries about people hearing her struggle or thinking she cannot sing.",
+        "She loses her lift home and the last bus leaves before the end.",
+        "She joins familiar lines, helps with the music and catches her bus."
+      ],
+      "mapping": [
+        "Tired voice, worry and the changed journey home → Bodily, psychological and social or environmental information.",
+        "Singing a few lines and helping with the music → Participation in an actual activity."
+      ],
+      "boundary": "A return on one occasion does not establish a single cause or explain the tired voice. The importance of the different factors can vary with the person and situation.",
+      "reflection": "A community dance participant’s legs tire, they worry about keeping up, and the person who used to give them a lift now leaves early. How might those three things affect participation? What would you observe if they came back, and would one return settle the cause?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Porter Ma Liang strained his back unloading grain, yet the pain remained six months later. He wanted one scan to tell the warehouse whether he could carry sacks again. The film showed only a faint line of a common minor change, with no finding that neatly explained the severity and variation of his symptoms. A rushed doctor said, 'Nothing much,' and returned it. Ma heard, 'Nothing real.' The foreman heard about the line and reached the opposite verdict: another load would ruin Ma's spine. He cut Ma's work and pay in half and hung Ma's frayed lifting strap on a nail.\n\nMa trained furiously at home to prove both men wrong. A generic strength test improved, but his sleep shrank under debt, every bend began with guarding, and the warehouse called him only for unpredictable emergency loads. One morning he froze beside a handcart while coworkers watched. The foreman pointed to the scan; Ma's family pointed to the missing wages. Tissue sensitivity, conditioning, fear, sleep, work rules, and financial pressure were pulling on the same day, but none alone matched the whole pattern.\n\nRehabilitation physician Dr. Luo laid three records on the table: the scan, Ma's sleep and symptom diary, and the warehouse roster. She did not claim that worry invented pain or that tissue findings were irrelevant. She asked which biological, psychological or behavioral, and social or environmental factors had credible links to his current function—and which remained guesses. Their relative weight might change over time. Ignoring one domain could undermine work in another, yet listing every domain did not make each one equally causal.\n\nThe examination supported individualized work on physical capacity and task tolerance rather than decisions based on the scan alone. Fearful predictions about movement were addressed with rehabilitation strategies judged suitable for Ma. Sleep and financial strain required different responses. With his agreement, the occupational team asked the warehouse for predictable loads, defined duties, and a temporary progression. Every proposed action needed its own rationale; there was no vague package for treating everything at once.\n\nThe foreman offered one concession: Ma could enter the progression only after surrendering two months of overtime. Ma signed. His family pawned their delivery bicycle to cover rent, and another porter took the most profitable route. The choice bought room for reassessment and recovery while making the household poorer. No meeting could redistribute that cost until it disappeared.\n\nSymptoms still fluctuated. Some weeks Ma lifted more with less fear; during poor sleep, pain rose despite sensible training. The team tracked function, goals, adverse responses, and new evidence, changing only components whose rationale remained. Improvement in one domain did not prove it had been the sole cause, and a setback did not make pain imaginary. Ma returned to selected heavier loads, but not to the old arrangement of surprise work without limits.\n\nOn his first morning back at the main loading bay, Ma took the frayed lifting strap from its nail. He did not tie it around a sack. In his locker he placed it beside the faint scan, the revised roster, and a sleep diary with several blank nights. At closing he lifted all four, checked the next day's assigned load, and returned them to the same shelf. None was filed as the whole story.",
-    "storyBodyZh": "搬运工马良卸粮时扭伤腰，疼痛半年后仍未消失。他只想让一张影像告诉仓库自己还能不能扛货。片子上只有一道常见的轻微改变，没有哪一处能整齐解释症状的严重程度与起伏。匆忙的医生说“没什么”，把片子递回，马良听成“根本不疼”。工头听说影像有线，却下了相反结论：再搬就会毁掉脊柱。他把马良的工作和收入砍掉一半，又将那条磨毛的搬运带挂到钉子上。\n\n马良在家拼命训练，想证明两个人都错。统一力量测试的次数增加，债务却压缩了睡眠；每次弯腰他都会先绷紧，仓库还只在临时缺人时突然叫他搬重货。一天清晨，他在手推车旁僵住，同事全看着。工头指向影像，家人指向少掉的工钱。组织敏感、体能、恐惧、睡眠、工作规则和经济压力都拉扯着同一天，却没有一项单独吻合全部变化。\n\n康复医生罗医生在桌上并排放了三份记录：影像片、马良的睡眠与症状日记、仓库排班表。她没有说担忧制造了疼痛，也没有说组织发现毫无意义，只追问哪些生物因素、心理与行为因素、社会与环境因素有可信依据联系到眼前功能，哪些仍只是猜测。它们的分量会随时间变化。漏掉一个领域可能让另一个领域的努力失效，把所有领域列出却不代表每项同等致病。\n\n检查支持针对身体能力与任务耐受的个体方案，而非只按影像下结论。对动作的恐惧预测用适合马良的康复策略处理，睡眠与经济压力则需要不同回应。经他同意，职业团队要求仓库给出可预测负荷、明确职责和临时进阶安排。每项行动都要有自己的依据，没有一个模糊套餐可以同时包治所有问题。\n\n工头只让了一步：马良若接受两个月没有加班费，便可进入进阶安排。马良签了字。家里典当送货用的自行车补房租，另一名搬运工接走最赚钱的路线。这个决定换来重新评估和恢复的空间，也让全家更穷。没有哪场会议能把代价分配到消失。\n\n症状仍会起伏。有些周，马良搬得更多，也没那么害怕；睡不好时，即使训练合理，疼痛仍会升高。团队追踪功能、目标、不良反应与新证据，只调整仍有明确依据的环节。一个领域改善，不能证明它曾是唯一原因；一次反复，也不能把疼痛变成想象。马良后来恢复部分重货，却没有回到随时加码、没有边界的旧安排。\n\n回到主装卸口的第一个清晨，马良从钉子上取下磨毛的搬运带，却没有立刻系上粮袋。他把带子放进储物柜，与浅线影像、修订排班表和有几个夜晚空白的睡眠日记并排。收工时，他拿起四样东西，先核对次日指定负荷，再把它们放回同一层架子。没有哪一份被归档成全部答案。",
-    "explanation": "The biopsychosocial model understands health and disability through interacting biological, psychological or behavioral, and social or environmental influences. It does not divide symptoms into physical versus imagined, assume every domain contributes equally, or justify an indiscriminate bundle of treatments. The relative importance of factors differs among people and over time, and proposed links should be supported by assessment and evidence. Care may target several domains when each action has a defensible rationale, while outcomes include function and goals as well as symptoms. Structural findings can matter without being a complete explanation.",
-    "explanationZh": "生物心理社会模型从相互作用的生物、心理与行为、社会与环境因素理解健康和功能受限。它不把症状分成“身体的”或“想象的”，不假定各领域同等重要，也不支持无差别套餐。因素权重会因人、因时变化，彼此联系需由评估与证据支持。若每项措施都有合理依据，照护可同时作用于多个领域；结局除症状外还包括功能与个人目标。结构发现可能重要，却未必是完整解释。"
+    "storyBody": "The third chair at the neighbourhood choir had been empty for two weeks. Jean asked a friend to return her music. Her voice tired easily, she said, and she worried everyone would hear her running out of breath. The organiser, Beth, remembered that Jean had finished the opening of the same song while seated with her singing partner.\n\nWhen Beth brought the music back to Jean’s door, Jean was looking up the evening bus on her phone. She used to get a lift at the end, but her friend now worked a different shift. If Jean stayed for the final song, she’d miss the last bus home. Beth asked if Jean could still get there for the opening, how long she could comfortably sing and whether it would help to sit where she could hear her partner. Jean could make the opening and would have to leave early. She also cared whether people thought she couldn’t sing a line.\n\nShe kept the music. She wanted to come back, hand out copies and sing some familiar lines if she felt up to it. Beth held two seats together for her and her partner and put the choir piece near the start. To make room, two singers moved their solo work back and stayed a little longer.\n\nThe next week they got to the familiar opening. The third music stand was turned to page one. Jean sang a few lines, finished handing out the copies and wrapped her scarf round her neck before the final run. At the door she turned back. “Save me the same chair next time. I can still make the bus.”",
+    "storyBodyZh": "社区合唱团的第三把椅子空了两周。安姨请别人把谱子送回来，说自己嗓子容易累，还怕唱到一半全组都听着她喘气。管排练的林婉还记得，上次同一首歌，安姨在搭档旁边坐着的时候却唱完了开头。\n\n林婉把谱放到安姨家门口，发现她正拿手机查晚班公交。以前散场后有同伴捎她回去，那人换了班，安姨现在得自己赶末班车。合唱团唱到最后一轮，她就没车回家。林婉先问，是不是开场还能赶得上，唱到什么时候容易累，要不要给她留一个能自己听清搭档的位子。安姨说，开头她能来，晚了要先走。她还在意大家以为她一句也唱不出来。\n\n她把谱留下，说愿意回来做发谱的活，愿意唱时再接几个自己熟的句子。林婉给她和搭档留相邻的位置，把全体唱的那首排到前面。为腾出这段时间，原先排在开头的两段独唱练习挪到了后面，得请另外两个人多留一会儿。\n\n第二周轮到熟的开头，第三个谱架翻到了第一页。安姨唱了几句，发完谱子，最后一轮之前就开始绕围巾。走到门口她回头说：“下次给我留同一把椅子。我还能赶上车。”",
+    "explanation": "The biopsychosocial model considers how bodily conditions, thoughts and feelings, and the social and physical environment relate to health and function. Jean’s voice gets tired and she worries others will hear her struggling. Her lift home is no longer available and the last bus leaves before the end. With a seat beside her partner and the opening moved earlier, she can take part in some of the rehearsal. That does not establish that her voice has changed.",
+    "explanationZh": "生物心理社会模型从身体状态、想法与感受、环境与社会条件的联系去理解健康和功能。安姨唱久会累，也担心被团里人听出喘气。同时送她回去的人换班，排练结尾已经晚于她能搭的末班车。保留搭档和调换排练顺序后，她愿意回来做一部分活动，身体上的疲劳并没有因此被证明改变。"
   },
   {
     "id": "0916-therapeutic-window",
@@ -25453,35 +25723,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0917",
     "fieldTitle": "Traditional and complementary medicine and therapy",
     "fieldTitleZh": "传统与补充医学及疗法",
-    "title": "Two Identical Treatment Rooms",
-    "titleZh": "两间一模一样的治疗室",
-    "summary": "A clinic claims that a rare heated stone relieves pain; a researcher places it and an ordinary stone within the same ritual, and patients improve in both rooms.",
-    "summaryZh": "疗养院声称一块稀有暖石能止痛，研究者把它和普通石头放进相同仪式里，病人却在两间房都报告改善。",
+    "title": "The Gold Pencil on the Form",
+    "titleZh": "订货单上的金铅笔",
+    "summary": "Alice’s second line comes out steadier. Toby is about to order more gold pencils when Mira recalls what else changed between the two attempts.",
+    "summaryZh": "小爱第二遍的字写稳了。陶博正准备订更多金铅笔，米拉想起她两次写字时周围并不一样。",
     "storyParagraphs": [
-      "The mountain clinic was famous for its Moon-Stone Room. A therapist listened without rushing, dimmed the lights, and placed a warm patterned stone near an aching area. Many visitors reported less pain afterward. Owner Gao attributed every improvement to a rare mineral property and ordered five hundred stones for sale. The loan payment depended on the launch.",
-      "At first the story sold itself. Visitors liked the long appointment, warmth, attention, and ritual; testimonials filled the lobby. One woman returned when pain naturally fluctuated upward and bought three more stones, believing the first had cured it. Gao used her earlier improvement as proof and raised the price.",
-      "Researcher An proposed two rooms with ordinary and branded stones matched in appearance and temperature, randomized under suitable study safeguards. Participants and assessors did not know which was used; both rooms kept the same time, listening, expectation, and ceremony. Improvement occurred in both, but the difference did not support Gao's claim of a special mineral action.",
-      "Gao changed his defence: if the ordinary stone also helped, then all improvement was imaginary and the study had proved care useless. An placed the follow-up charts beside him. Expectations, learning, relationship, reassuring surroundings, and ritual could change real symptom experience and some responses. Natural course, regression toward typical levels, measurement, and simultaneous care could also produce before-and-after change. None alone established the stone's specific mechanism.",
-      "With the lender waiting downstairs, Gao locked the result in his drawer and kept the certainty brochure on the counter. A staff member then found an older visitor postponing assessed care because the brochure promised the stone was sufficient. Gao brought the result back out, stopped the sale, contacted buyers with corrected information, and surrendered the launch deposit. Stone boxes filled the treatment-room corridor. Two buyers demanded refunds while delivery workers stacked unopened cartons. Gao sold his office desk to cover the first repayments and used a folding table for the disclosure meeting.",
-      "Listening, comfort, respectful language, and adequate appointment time remained. The clinic removed false ingredient claims and did not use deception to create expectations. Visitors received evidence and uncertainty honestly, and indicated treatment was not displaced. Future evaluations used appropriate comparators to separate specific effects, surrounding context, and changes that would have occurred anyway. Staff recorded which claim each comparison could actually test.",
-      "Gao removed the gold MOON-STONE ROOM sign from the door. The comfortable chairs remained; the warm stones moved into a drawer labelled HEAT PACKS. One unused gold letter fell from the sign into the first unopened sales box."
+      "“I didn’t break the line once.” Alice held her second piece of lettering up by the window. Toby pointed to the gold pencil in her hand. This was the first weekend of the library lettering club, and the supplier had lent them a box of the expensive pencils to try. Toby was ready to order enough for every seat.",
+      "Mira had seen Alice draw the first line while somebody was still getting her a chair. The second time she’d sat at the quiet end of the table and watched Mira turn the pencil at the corner of the letter. Toby had already opened the order form. “Give me a week,” Mira said.",
+      "The next Saturday she brought two kinds of gold pencil, some from the expensive box and some from an ordinary set. She covered the brand names and shuffled the numbered pencils in a bag. Each person drew one. They used their pencil for a first try, watched the same demonstration, then tried again with the same amount of time. A volunteer compared the first and second pieces before seeing the list of pencil numbers. Both groups had steadier work the second time. The expensive pencils showed no clear advantage in this trial.",
+      "Alice asked if she could have the quiet seat again next week. Mira said yes and moved the spare chair back beside it. Toby changed the order form. He crossed out the expensive box and put through the booking for another Saturday at the library."
     ],
     "storyParagraphsZh": [
-      "山间诊所以“月纹石室”闻名。治疗师不催促地倾听，调暗灯光，把温热花纹石放在疼处附近。许多人结束后报告疼痛减轻，院主高先生便把全部改善归给稀有矿物，贷款订购五百块准备出售，首发收入决定能否还款。",
-      "起初，这个故事很好卖。来访者喜欢长预约、温度、关注和仪式，感谢信贴满大厅。一名女士在疼痛自然回升时回来，又买三块，认为第一块曾治好她；高先生拿她早先改善作证明，再次提价。",
-      "研究者安岚提出两间治疗室，在合适研究保障下随机使用外观、温度相同的普通石与品牌石。参与者和评估者不知道当天用哪种，两边保留同样时间、倾听、期待和仪式。两组都有人改善，差异却不支持特殊矿物作用。",
-      "高先生换了辩解：普通石也有人好转，便证明一切都是想象，照护也没用。安岚把随访图放到他面前。期待、学习、关系、安心环境和仪式可能改变真实症状体验及部分反应；自然病程、向常态回归、测量和同时照护也会造成前后差别。它们都不能单独证明石头有特异机制。",
-      "贷款人正在楼下等，高先生却先把结果锁进抽屉，让那张出售确定性的宣传单继续摆在柜台。员工随后发现一位老人因宣传说石头已足够，正推迟应接受评估的照护。高先生重新取出结果，叫停售卖，向买家更正信息，放弃首发订金。石箱堆满治疗室走廊。两名买家在大厅要求退款，送货员把未拆箱子越堆越高。高先生卖掉办公室桌子支付首批退款，改用折叠桌召开说明会。",
-      "充分倾听、舒适、尊重语言和足够预约时间都保留。诊所删除虚假成分，不靠欺骗制造期待；来访者如实获知证据与不确定性，需要的有效照护也不被替代。以后评估使用合适对照，区分特异作用、周围情境与本会发生的变化。",
-      "高先生从门上拆下“月纹石室”金字牌。舒适椅子仍在，温石移进“热敷用品”抽屉。一枚未用的金色字母，从招牌落进第一只未拆销售箱。"
+      "“这次一笔都没断。”小爱举着第二张练字纸给人看。陶博指了指她手里的金色铅笔。图书馆写字小组刚开始活动，供应商借给他们一盒贵铅笔试用。陶博准备给每个座位都订一支。",
+      "米拉还记得小爱画第一笔时，有人还在帮她搬椅子。第二遍，她已经坐到了桌子安静的一头，看米拉示范过写到转角时怎么用笔。陶博已经点开订货单。米拉说：“能不能等我一周？”",
+      "下个周六，她带来两种金色铅笔，一些来自那盒贵的，一些来自普通的一套。她把牌子遮住、编好号，放在袋子里打乱，每个人从袋里抽一支。他们用抽到的笔先写一遍，看同一个示范，再用同样久的时间写第二遍。志愿者先看两遍的字，最后才看铅笔的对照表。两组的第二张都写得更稳。这次试写，贵铅笔那组没显出什么特别的优势。",
+      "小爱问下周还能不能坐安静的那个位置。米拉说可以，把多搬来的椅子又摆到旁边。陶博改了订货单，删掉那盒贵笔，把下一个周六的场地预约交了上去。"
     ],
     "conceptName": "Contextual and placebo effects",
     "conceptNameZh": "情境效应与安慰剂效应",
     "explanationParagraphs": [
-      "Contextual and placebo effects arise from expectation, learning, meaning, relationship, communication, and ritual surrounding an intervention and can influence genuine experience and some physiological responses. Before-and-after improvement may also reflect natural history, regression to the mean, measurement, and concurrent care, so it cannot establish a treatment's specific mechanism. Suitable controls help separate effects, and supportive context can be used honestly without deception."
+      "Contextual effects concern how the circumstances around an activity can influence its outcome. Alice’s pencil changed, and so did her seating, instruction and amount of practice. A steadier line therefore shows her performance changed. Comparing the pencils under the same conditions tests the specific contribution of the pencil more directly. Both groups improved, and the costly pencil showed no clear advantage in this trial.",
+      "In health research, placebo effects are among the changes that can arise from context, including expectations and experience. A change over time can also reflect natural fluctuations or how the result was measured. An appropriate comparison helps distinguish these contributions."
     ],
     "explanationParagraphsZh": [
-      "情境效应与安慰剂效应来自干预周围的期待、学习、意义、关系、沟通和仪式，可影响真实体验与部分生理反应。治疗前后改善还可能来自自然病程、均值回归、测量和同时照护，因此不能据此证明某种疗法的特异机制。合适对照帮助分离效应，诚实利用支持性情境也不需要欺骗。"
+      "情境效应包括周围条件和经历怎样影响结果。小爱第二遍换了笔，也有了安静的座位、看了示范，又练了一遍。因此第二张更稳，最多证明表现变了。把两种铅笔给不同的人试，同时保持其他安排一样，可以更有针对性地比较笔的差别。两组都进步，这次试验看不出贵铅笔的明确优势。",
+      "安慰剂效应是健康研究中与情境有关的一类效果，例如期待和经历所带来的变化。研究里出现前后改善，还可能有时间变化、自然波动或测量等原因。合适的对照帮助判断某个因素贡献了多少。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -25491,11 +25757,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "看见第二次表现变好时，找找笔以外还有哪些地方也变了。",
+      "diagramTitle": "怎样看出金铅笔有多大作用",
+      "diagramSteps": [
+        "发现第二张字更稳",
+        "回想另外变了什么",
+        "在同样的安排下比两种笔",
+        "保留支持写字的条件"
+      ],
+      "diagramStepNotes": [
+        "小爱换过笔，陶博准备把笔订给所有人。",
+        "她还有了安静的座位，先看过示范，又练了一遍。",
+        "大家抽取遮住品牌的笔，按相同示范和练习时间完成。评阅时还没看品牌。",
+        "两组都有进步，这次试写看不出贵笔占优势。下次仍留好座位，照常示范。"
+      ],
+      "mapping": [
+        "品牌铅笔 → 想单独判断的因素。",
+        "座位、示范与练习 → 在笔之外也可能影响表现的因素。",
+        "共享的前后改善 → 还需要对照来分辨来源。"
+      ],
+      "boundary": "这次试写比较两种笔在共享安排下的表现。座位、示范与练习分别贡献多少，需要另外设计比较。",
+      "reflection": "一位主持人换了新计时器，同时先带大家练了一遍桌游，第二局玩得快了。怎样分别比较计时器和练习可能带来的影响？"
+    },
+    "module": {
+      "intro": "When the second attempt improves, check what else changed besides the pencil.",
+      "diagramTitle": "Testing what the gold pencil contributes",
+      "diagramSteps": [
+        "Notice the steadier line",
+        "Recall what else changed",
+        "Compare the pencils under the same conditions",
+        "Keep the workshop conditions people value"
+      ],
+      "diagramStepNotes": [
+        "Alice changed pencils and Toby prepared to order them for everyone.",
+        "She also sat somewhere quieter, watched a demonstration and had a second attempt.",
+        "Participants draw pencils with the brands covered and get the same instruction and practice. Work is compared before the pencil brands are revealed.",
+        "Both groups improve, and the costly pencil shows no clear advantage in this trial. The quiet seat and the demonstration stay available."
+      ],
+      "mapping": [
+        "Branded pencil → The contribution the workshop is trying to isolate.",
+        "Seat, demonstration and practice → Other influences on the work.",
+        "Improvement across both groups → A change that still needs separate evidence to explain."
+      ],
+      "boundary": "The trial compares pencils used in the same workshop conditions. Separate comparisons would be needed to estimate what the seat, the instruction or the extra practice contributed.",
+      "reflection": "A host gets a new timer and gives everyone a practice round of a game. The second round goes faster. What comparisons could help distinguish the timer’s contribution from practice?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The mountain clinic was famous for its Moon-Stone Room. A therapist listened without rushing, dimmed the lights, and placed a warm patterned stone near an aching area. Many visitors reported less pain afterward. Owner Gao attributed every improvement to a rare mineral property and ordered five hundred stones for sale. The loan payment depended on the launch.\n\nAt first the story sold itself. Visitors liked the long appointment, warmth, attention, and ritual; testimonials filled the lobby. One woman returned when pain naturally fluctuated upward and bought three more stones, believing the first had cured it. Gao used her earlier improvement as proof and raised the price.\n\nResearcher An proposed two rooms with ordinary and branded stones matched in appearance and temperature, randomized under suitable study safeguards. Participants and assessors did not know which was used; both rooms kept the same time, listening, expectation, and ceremony. Improvement occurred in both, but the difference did not support Gao's claim of a special mineral action.\n\nGao changed his defence: if the ordinary stone also helped, then all improvement was imaginary and the study had proved care useless. An placed the follow-up charts beside him. Expectations, learning, relationship, reassuring surroundings, and ritual could change real symptom experience and some responses. Natural course, regression toward typical levels, measurement, and simultaneous care could also produce before-and-after change. None alone established the stone's specific mechanism.\n\nWith the lender waiting downstairs, Gao locked the result in his drawer and kept the certainty brochure on the counter. A staff member then found an older visitor postponing assessed care because the brochure promised the stone was sufficient. Gao brought the result back out, stopped the sale, contacted buyers with corrected information, and surrendered the launch deposit. Stone boxes filled the treatment-room corridor. Two buyers demanded refunds while delivery workers stacked unopened cartons. Gao sold his office desk to cover the first repayments and used a folding table for the disclosure meeting.\n\nListening, comfort, respectful language, and adequate appointment time remained. The clinic removed false ingredient claims and did not use deception to create expectations. Visitors received evidence and uncertainty honestly, and indicated treatment was not displaced. Future evaluations used appropriate comparators to separate specific effects, surrounding context, and changes that would have occurred anyway. Staff recorded which claim each comparison could actually test.\n\nGao removed the gold MOON-STONE ROOM sign from the door. The comfortable chairs remained; the warm stones moved into a drawer labelled HEAT PACKS. One unused gold letter fell from the sign into the first unopened sales box.",
-    "storyBodyZh": "山间诊所以“月纹石室”闻名。治疗师不催促地倾听，调暗灯光，把温热花纹石放在疼处附近。许多人结束后报告疼痛减轻，院主高先生便把全部改善归给稀有矿物，贷款订购五百块准备出售，首发收入决定能否还款。\n\n起初，这个故事很好卖。来访者喜欢长预约、温度、关注和仪式，感谢信贴满大厅。一名女士在疼痛自然回升时回来，又买三块，认为第一块曾治好她；高先生拿她早先改善作证明，再次提价。\n\n研究者安岚提出两间治疗室，在合适研究保障下随机使用外观、温度相同的普通石与品牌石。参与者和评估者不知道当天用哪种，两边保留同样时间、倾听、期待和仪式。两组都有人改善，差异却不支持特殊矿物作用。\n\n高先生换了辩解：普通石也有人好转，便证明一切都是想象，照护也没用。安岚把随访图放到他面前。期待、学习、关系、安心环境和仪式可能改变真实症状体验及部分反应；自然病程、向常态回归、测量和同时照护也会造成前后差别。它们都不能单独证明石头有特异机制。\n\n贷款人正在楼下等，高先生却先把结果锁进抽屉，让那张出售确定性的宣传单继续摆在柜台。员工随后发现一位老人因宣传说石头已足够，正推迟应接受评估的照护。高先生重新取出结果，叫停售卖，向买家更正信息，放弃首发订金。石箱堆满治疗室走廊。两名买家在大厅要求退款，送货员把未拆箱子越堆越高。高先生卖掉办公室桌子支付首批退款，改用折叠桌召开说明会。\n\n充分倾听、舒适、尊重语言和足够预约时间都保留。诊所删除虚假成分，不靠欺骗制造期待；来访者如实获知证据与不确定性，需要的有效照护也不被替代。以后评估使用合适对照，区分特异作用、周围情境与本会发生的变化。\n\n高先生从门上拆下“月纹石室”金字牌。舒适椅子仍在，温石移进“热敷用品”抽屉。一枚未用的金色字母，从招牌落进第一只未拆销售箱。",
-    "explanation": "Contextual and placebo effects arise from expectation, learning, meaning, relationship, communication, and ritual surrounding an intervention and can influence genuine experience and some physiological responses. Before-and-after improvement may also reflect natural history, regression to the mean, measurement, and concurrent care, so it cannot establish a treatment's specific mechanism. Suitable controls help separate effects, and supportive context can be used honestly without deception.",
-    "explanationZh": "情境效应与安慰剂效应来自干预周围的期待、学习、意义、关系、沟通和仪式，可影响真实体验与部分生理反应。治疗前后改善还可能来自自然病程、均值回归、测量和同时照护，因此不能据此证明某种疗法的特异机制。合适对照帮助分离效应，诚实利用支持性情境也不需要欺骗。"
+    "storyBody": "“I didn’t break the line once.” Alice held her second piece of lettering up by the window. Toby pointed to the gold pencil in her hand. This was the first weekend of the library lettering club, and the supplier had lent them a box of the expensive pencils to try. Toby was ready to order enough for every seat.\n\nMira had seen Alice draw the first line while somebody was still getting her a chair. The second time she’d sat at the quiet end of the table and watched Mira turn the pencil at the corner of the letter. Toby had already opened the order form. “Give me a week,” Mira said.\n\nThe next Saturday she brought two kinds of gold pencil, some from the expensive box and some from an ordinary set. She covered the brand names and shuffled the numbered pencils in a bag. Each person drew one. They used their pencil for a first try, watched the same demonstration, then tried again with the same amount of time. A volunteer compared the first and second pieces before seeing the list of pencil numbers. Both groups had steadier work the second time. The expensive pencils showed no clear advantage in this trial.\n\nAlice asked if she could have the quiet seat again next week. Mira said yes and moved the spare chair back beside it. Toby changed the order form. He crossed out the expensive box and put through the booking for another Saturday at the library.",
+    "storyBodyZh": "“这次一笔都没断。”小爱举着第二张练字纸给人看。陶博指了指她手里的金色铅笔。图书馆写字小组刚开始活动，供应商借给他们一盒贵铅笔试用。陶博准备给每个座位都订一支。\n\n米拉还记得小爱画第一笔时，有人还在帮她搬椅子。第二遍，她已经坐到了桌子安静的一头，看米拉示范过写到转角时怎么用笔。陶博已经点开订货单。米拉说：“能不能等我一周？”\n\n下个周六，她带来两种金色铅笔，一些来自那盒贵的，一些来自普通的一套。她把牌子遮住、编好号，放在袋子里打乱，每个人从袋里抽一支。他们用抽到的笔先写一遍，看同一个示范，再用同样久的时间写第二遍。志愿者先看两遍的字，最后才看铅笔的对照表。两组的第二张都写得更稳。这次试写，贵铅笔那组没显出什么特别的优势。\n\n小爱问下周还能不能坐安静的那个位置。米拉说可以，把多搬来的椅子又摆到旁边。陶博改了订货单，删掉那盒贵笔，把下一个周六的场地预约交了上去。",
+    "explanation": "Contextual effects concern how the circumstances around an activity can influence its outcome. Alice’s pencil changed, and so did her seating, instruction and amount of practice. A steadier line therefore shows her performance changed. Comparing the pencils under the same conditions tests the specific contribution of the pencil more directly. Both groups improved, and the costly pencil showed no clear advantage in this trial.\n\nIn health research, placebo effects are among the changes that can arise from context, including expectations and experience. A change over time can also reflect natural fluctuations or how the result was measured. An appropriate comparison helps distinguish these contributions.",
+    "explanationZh": "情境效应包括周围条件和经历怎样影响结果。小爱第二遍换了笔，也有了安静的座位、看了示范，又练了一遍。因此第二张更稳，最多证明表现变了。把两种铅笔给不同的人试，同时保持其他安排一样，可以更有针对性地比较笔的差别。两组都进步，这次试验看不出贵铅笔的明确优势。\n\n安慰剂效应是健康研究中与情境有关的一类效果，例如期待和经历所带来的变化。研究里出现前后改善，还可能有时间变化、自然波动或测量等原因。合适的对照帮助判断某个因素贡献了多少。"
   },
   {
     "id": "0917-evidence-hierarchy",
@@ -25504,33 +25816,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0917",
     "fieldTitle": "Traditional and complementary medicine and therapy",
     "fieldTitleZh": "传统与补充医学及疗法",
-    "title": "Seven Kinds of Evidence on One Table",
-    "titleZh": "同一张桌上的七份证据",
-    "summary": "A council asks whether a herb works and receives seven answers from seven forms of evidence because they are answering different questions.",
-    "summaryZh": "议会想知道一种草药是否有效，七份证据给出七种答案，因为它们其实在回答不同问题。",
+    "title": "The Report That Stayed on Top",
+    "titleZh": "压在最上面的那份报告",
+    "summary": "The print order rests on the thickest report. Pia points out that most of the studies were about staying on one floor, while these arrows lead upstairs.",
+    "summaryZh": "印刷单压在最厚的报告上。箭头要指去楼上阅览室，皮娅提醒莫林，报告里多半是在同一层找路。",
     "storyParagraphs": [
-      "The city had to decide whether to buy Silverroot for its clinics. Seven items lay on one council table: a patient's letter, a clinic series, an animal experiment, an observational comparison, a randomized trial, a synthesis of several studies, and an adverse-event register. Chair Wu wanted one permanent ranking that would stamp the purchase TRUE or FALSE before a supplier's discount expired. The supplier's representative kept a wax seal warm beside the unsigned contract and reminded Wu that the price would rise at noon.",
-      "He placed the synthesis on top and pushed the other six aside. Reviewer Mei asked which question it answered. The patient letter revealed an experience worth investigating but had no comparison; the clinic series was broader but remained vulnerable to selection and natural recovery. The trial was better suited to estimating an average specific effect, yet was small and excluded many older residents who would receive the product.",
-      "Rare harms, long-term outcomes, real-world implementation, and reasons people refused could not all be answered by the same design. Mei separated the questions: which outcome, for whom, compared with what, over what time, with which harms, and under what delivery conditions? Each source was judged for bias, consistency, precision, directness, completeness, and fit to the question—not by its label alone.",
-      "The supplier gave the council one hour. Wu left the signature line empty until the clock struck, and the discount vanished. Opposition members photographed the unsigned contract. A better-conducted body of trials increased confidence about one outcome; registers and monitoring carried much of the rare-harm evidence; interviews explained poor acceptance. Some conclusions remained uncertain. Clinics had already cleared shelf space. One director accused Wu of wasting the season and removed his name from the opening programme.",
-      "The council approved a smaller, conditional programme with monitoring rather than a universal claim. New evidence could update the decision. A poorly conducted study did not become decisive merely because its design name usually started higher, and one vivid story did not estimate an average effect. Different drawers could hold evidence for benefit, harm, applicability, and implementation without pretending those questions were interchangeable. The smaller programme required explaining uncertainty to residents instead of hiding behind one stamp. Wu attended the first meeting and heard a patient ask why the answer differed by outcome.",
-      "After the meeting, Wu did not stack the seven documents into a pyramid. He asked the clerk for four drawers labelled BENEFIT, HARM, WHO, and DELIVERY. The expired discount contract went into a fifth drawer marked DECISIONS TO REVISIT."
+      "“Can I send the arrows to the printer?” The library’s open day was three days away. Mo had the phone in one hand and a thick review of library signs beside the other. The new arrows were for the upstairs rooms. He rested the print order on the review because it looked like the strongest piece of evidence they had.",
+      "Pia unfolded the floor plan. “The arrows in those studies mostly lead people along one floor.” She put a report from their own library beside it. They’d handed out two different arrow maps by drawing lots, all from the same starting desk, and counted the wrong turns for each. The new layout had fewer. Beside it was one note from a volunteer about a door that was locked later in the day. A reader interviewed during the pilot had thought the stair symbol meant she had to take the stairs. The step-free route started at the far end of the ground floor.",
+      "Mo moved the print order off the review. He drew a question mark beside the late opening hours and pulled the volunteer’s note closer. The trial had compared wrong turns on the route. It hadn’t checked the door after dark. One reader’s account didn’t tell him how many people had missed the step-free route, either. It gave them somewhere to start looking.",
+      "The printer had given up the slot by the time they were done. Mo left a few temporary arrows in use and sent a volunteer out at the time the side door was supposed to still be open. On the wall map he added two notes, one by the turn and one by the door."
     ],
     "storyParagraphsZh": [
-      "城里要决定是否为诊所采购银根草。议事桌上摆着七份材料：病人来信、诊所病例系列、动物实验、观察比较、随机试验、数项研究综合和不良事件登记。吴议长想找出一套永久排序，在供应商优惠到期前给采购盖“真”或“假”。供应商代表把蜡印放在未签合同旁保温，不断提醒吴议长中午就涨价。",
-      "他把研究综合放在最上面，推开其余六份。审稿人梅洁先问它回答什么。病人来信提示一种值得调查的经历，却没有比较；诊所记录人数更多，仍可能受选择和自然恢复影响。随机试验较适合估计平均特异效果，却样本小，还排除了将实际使用的许多老人。",
-      "罕见伤害、长期结果、现实实施和拒绝原因，无法都由同一种设计回答。梅洁先拆开问题：哪个结局、对谁、同什么相比、多久、有哪些伤害、如何实施？每份资料按偏倚、一致、精确、直接、完整与问题适配判断，不只看名称。",
-      "供应商只给议会一小时。吴议长让签字栏一直空到钟响，优惠随即消失，反对者拍下未签合同。较可靠的一组试验提高了对一项结局的把握，登记与监测承担罕见风险证据，访谈解释接受度；部分结论仍然不确定。诊所已经腾空货架。一名主管指责吴议长浪费季节，把他的名字从开幕单删去。",
-      "议会最后批准较小、有条件且伴随监测的方案，没有宣布普遍真理；新证据可更新决定。执行很差的研究不会只因设计名称通常靠前便自动胜出，一封动人来信也不能估计平均效果。获益、伤害、适用与实施可以分别放置，不必假装问题相同。较小方案要求向居民解释不确定，不能躲在一个印章后。吴议长参加首次会议，听见病人追问为何不同结局有不同答案。",
-      "散会后，吴议长没有把七份材料叠成金字塔，只让书记准备四个抽屉，标着“获益”“伤害”“谁适用”“怎样实施”。过期优惠合同则进了第五格：“等待重审的决定”。"
+      "“这套箭头能发给印刷厂了吗？”离图书馆开放日还有三天。莫林一手拿手机，另一边放着一本厚厚的图书馆标识综述。新箭头是指去楼上阅览室的。他把印刷单搁在综述上，这一本看起来最能定事情。",
+      "皮娅把平面图摊开：“这些研究里的箭头，多半只指同一层的走廊。”她把本馆试用的报告摆在旁边。来试走的人都从同一个服务台出发，靠抽签拿到两种图里的一种。有人负责数走错的次数，用新图的拐错得少一些。还有一张志愿者的便条，说傍晚有扇门上了锁。一位访谈里的读者说，她看到楼梯符号就以为得走楼梯，其实一层另一头还有条不用上台阶的路。",
+      "莫林把印刷单从综述上拿走，在傍晚开放时间旁画个问号，把志愿者的便条拉到跟前。试走比的是沿途拐错几次，没查天黑后那扇门开不开。一位读者的话也不能让他知道究竟有多少人没找到无障碍路线，但能给他指个地方，先去看看。",
+      "等他们说完，印刷厂原来留的时段已经没了。莫林留下几块临时箭头，让志愿者等到傍晚侧门本该还开着的时候亲自去看。墙上的平面图多了两张便条，一张贴在转弯处，一张贴在门边。"
     ],
     "conceptName": "Hierarchy of evidence",
     "conceptNameZh": "证据层级",
     "explanationParagraphs": [
-      "A hierarchy of evidence gives different starting weight to evidence according to the specific question and a design's ability to limit bias and support causal or other inference, rather than applying one rigid universal ranking. Final certainty also depends on conduct, consistency, precision, directness, publication bias, and the whole body. Benefit, rare harm, diagnosis, prognosis, experience, and implementation may require different designs."
+      "An evidence hierarchy starts with the question and asks which study design usually supports the relevant inference. A trial assigning visitors different maps at random can compare wrong turns more directly than one visitor’s account. A volunteer’s observation and a check at the same time are useful for finding out whether a particular door is locked in the evening. An interview can show why a reader interpreted a sign the way she did.",
+      "The quality of individual studies still matters. Look at bias, precision, consistency and how directly the work matches the people and setting in question. A review can bring together many studies, and its relevance still depends on what those studies examined."
     ],
     "explanationParagraphsZh": [
-      "证据层级按具体问题和研究设计限制偏倚、支持因果或其他推断的能力，给予不同证据不同起始权重，而非僵硬通用排名。最终确定性还取决于执行质量、一致性、精确度、直接性、发表偏倚和整体证据。疗效、罕见伤害、诊断、预后、体验与实施问题可能各自需要不同设计。"
+      "证据层级是针对问题看哪类设计一般更能支持判断。随机发两种图并计数，能比一位读者的经历更直接地比较谁拐错弯较少。若要知道晚些时候的门开不开，志愿者的现场记录和相同时间的复查更有用。访谈还能指出读者怎么理解标记。",
+      "同一类研究也有做得强和做得弱的。要看执行中的偏倚、样本有多精确、各份结果是否一致，也要看场所和人群与眼下问题是否贴近。厚厚的综述可以汇集研究，换楼层的指路问题还要问证据是否直接适用。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -25540,11 +25850,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "先把要决定的事情说清楚，再挑能回答它的材料。",
+      "diagramTitle": "同一项改动，证据分别能回答什么",
+      "diagramSteps": [
+        "对照综述里的环境",
+        "用试走比拐错弯",
+        "查门在计划时段能否使用",
+        "让访谈指出误解从何而来"
+      ],
+      "diagramStepNotes": [
+        "多是同层走廊，对楼上阅览室的路线直接性有限。",
+        "从同一服务台出发，靠抽签拿到两种图，比较错转数量。",
+        "志愿者在开门时段去现场核实锁门的记录。",
+        "读者说自己以为要走楼梯，给改标记一个可复核的线索。"
+      ],
+      "mapping": [
+        "抽签试走 → 适合比较本次指路是否减少走错。",
+        "现场便条和复查 → 找出门在特定时间有无开放。",
+        "读者访谈 → 理解用途或障碍怎样被看见。"
+      ],
+      "boundary": "研究类型提供判断的起点，可信度还要看执行、精确度、一致性与问题是否适合。访谈能发现原因线索，估计有多少人遇到同一问题还需要合适的计数。",
+      "reflection": "一个博物馆决定是否把展品说明加大字体。若要比较读对率、理解观众为什么看不见和查少数人是否仍然无法靠近，各要找什么证据？"
+    },
+    "module": {
+      "intro": "Decide what you need to know, then find the evidence that addresses it.",
+      "diagramTitle": "What each kind of evidence can answer",
+      "diagramSteps": [
+        "Check which setting the review covers",
+        "Compare wrong turns on the route",
+        "Check whether the door can be used",
+        "Use the interview to find a misunderstanding"
+      ],
+      "diagramStepNotes": [
+        "Most of the review is about single-floor corridors. Its findings may apply only indirectly to the upstairs rooms.",
+        "Visitors start from the same desk and draw one of two maps. The trial counts wrong turns.",
+        "A volunteer checks the report of a locked door at the time it is supposed to be available.",
+        "The visitor’s account points to a stair symbol that she interpreted as the only option."
+      ],
+      "mapping": [
+        "Randomly assigned route trial → Comparison of wrong turns.",
+        "Incident note and repeat observation → A particular barrier at a particular time.",
+        "Visitor interview → How someone experienced or understood the route."
+      ],
+      "boundary": "Study design is a starting point for judging evidence. Bias, precision, consistency and relevance can change how much confidence a result warrants. An individual account can reveal a problem whose frequency still needs checking.",
+      "reflection": "A museum wants to enlarge the print on its labels. What evidence would you use to compare reading accuracy, understand why a visitor could not read the text and check whether some visitors still cannot reach the sign?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "The city had to decide whether to buy Silverroot for its clinics. Seven items lay on one council table: a patient's letter, a clinic series, an animal experiment, an observational comparison, a randomized trial, a synthesis of several studies, and an adverse-event register. Chair Wu wanted one permanent ranking that would stamp the purchase TRUE or FALSE before a supplier's discount expired. The supplier's representative kept a wax seal warm beside the unsigned contract and reminded Wu that the price would rise at noon.\n\nHe placed the synthesis on top and pushed the other six aside. Reviewer Mei asked which question it answered. The patient letter revealed an experience worth investigating but had no comparison; the clinic series was broader but remained vulnerable to selection and natural recovery. The trial was better suited to estimating an average specific effect, yet was small and excluded many older residents who would receive the product.\n\nRare harms, long-term outcomes, real-world implementation, and reasons people refused could not all be answered by the same design. Mei separated the questions: which outcome, for whom, compared with what, over what time, with which harms, and under what delivery conditions? Each source was judged for bias, consistency, precision, directness, completeness, and fit to the question—not by its label alone.\n\nThe supplier gave the council one hour. Wu left the signature line empty until the clock struck, and the discount vanished. Opposition members photographed the unsigned contract. A better-conducted body of trials increased confidence about one outcome; registers and monitoring carried much of the rare-harm evidence; interviews explained poor acceptance. Some conclusions remained uncertain. Clinics had already cleared shelf space. One director accused Wu of wasting the season and removed his name from the opening programme.\n\nThe council approved a smaller, conditional programme with monitoring rather than a universal claim. New evidence could update the decision. A poorly conducted study did not become decisive merely because its design name usually started higher, and one vivid story did not estimate an average effect. Different drawers could hold evidence for benefit, harm, applicability, and implementation without pretending those questions were interchangeable. The smaller programme required explaining uncertainty to residents instead of hiding behind one stamp. Wu attended the first meeting and heard a patient ask why the answer differed by outcome.\n\nAfter the meeting, Wu did not stack the seven documents into a pyramid. He asked the clerk for four drawers labelled BENEFIT, HARM, WHO, and DELIVERY. The expired discount contract went into a fifth drawer marked DECISIONS TO REVISIT.",
-    "storyBodyZh": "城里要决定是否为诊所采购银根草。议事桌上摆着七份材料：病人来信、诊所病例系列、动物实验、观察比较、随机试验、数项研究综合和不良事件登记。吴议长想找出一套永久排序，在供应商优惠到期前给采购盖“真”或“假”。供应商代表把蜡印放在未签合同旁保温，不断提醒吴议长中午就涨价。\n\n他把研究综合放在最上面，推开其余六份。审稿人梅洁先问它回答什么。病人来信提示一种值得调查的经历，却没有比较；诊所记录人数更多，仍可能受选择和自然恢复影响。随机试验较适合估计平均特异效果，却样本小，还排除了将实际使用的许多老人。\n\n罕见伤害、长期结果、现实实施和拒绝原因，无法都由同一种设计回答。梅洁先拆开问题：哪个结局、对谁、同什么相比、多久、有哪些伤害、如何实施？每份资料按偏倚、一致、精确、直接、完整与问题适配判断，不只看名称。\n\n供应商只给议会一小时。吴议长让签字栏一直空到钟响，优惠随即消失，反对者拍下未签合同。较可靠的一组试验提高了对一项结局的把握，登记与监测承担罕见风险证据，访谈解释接受度；部分结论仍然不确定。诊所已经腾空货架。一名主管指责吴议长浪费季节，把他的名字从开幕单删去。\n\n议会最后批准较小、有条件且伴随监测的方案，没有宣布普遍真理；新证据可更新决定。执行很差的研究不会只因设计名称通常靠前便自动胜出，一封动人来信也不能估计平均效果。获益、伤害、适用与实施可以分别放置，不必假装问题相同。较小方案要求向居民解释不确定，不能躲在一个印章后。吴议长参加首次会议，听见病人追问为何不同结局有不同答案。\n\n散会后，吴议长没有把七份材料叠成金字塔，只让书记准备四个抽屉，标着“获益”“伤害”“谁适用”“怎样实施”。过期优惠合同则进了第五格：“等待重审的决定”。",
-    "explanation": "A hierarchy of evidence gives different starting weight to evidence according to the specific question and a design's ability to limit bias and support causal or other inference, rather than applying one rigid universal ranking. Final certainty also depends on conduct, consistency, precision, directness, publication bias, and the whole body. Benefit, rare harm, diagnosis, prognosis, experience, and implementation may require different designs.",
-    "explanationZh": "证据层级按具体问题和研究设计限制偏倚、支持因果或其他推断的能力，给予不同证据不同起始权重，而非僵硬通用排名。最终确定性还取决于执行质量、一致性、精确度、直接性、发表偏倚和整体证据。疗效、罕见伤害、诊断、预后、体验与实施问题可能各自需要不同设计。"
+    "storyBody": "“Can I send the arrows to the printer?” The library’s open day was three days away. Mo had the phone in one hand and a thick review of library signs beside the other. The new arrows were for the upstairs rooms. He rested the print order on the review because it looked like the strongest piece of evidence they had.\n\nPia unfolded the floor plan. “The arrows in those studies mostly lead people along one floor.” She put a report from their own library beside it. They’d handed out two different arrow maps by drawing lots, all from the same starting desk, and counted the wrong turns for each. The new layout had fewer. Beside it was one note from a volunteer about a door that was locked later in the day. A reader interviewed during the pilot had thought the stair symbol meant she had to take the stairs. The step-free route started at the far end of the ground floor.\n\nMo moved the print order off the review. He drew a question mark beside the late opening hours and pulled the volunteer’s note closer. The trial had compared wrong turns on the route. It hadn’t checked the door after dark. One reader’s account didn’t tell him how many people had missed the step-free route, either. It gave them somewhere to start looking.\n\nThe printer had given up the slot by the time they were done. Mo left a few temporary arrows in use and sent a volunteer out at the time the side door was supposed to still be open. On the wall map he added two notes, one by the turn and one by the door.",
+    "storyBodyZh": "“这套箭头能发给印刷厂了吗？”离图书馆开放日还有三天。莫林一手拿手机，另一边放着一本厚厚的图书馆标识综述。新箭头是指去楼上阅览室的。他把印刷单搁在综述上，这一本看起来最能定事情。\n\n皮娅把平面图摊开：“这些研究里的箭头，多半只指同一层的走廊。”她把本馆试用的报告摆在旁边。来试走的人都从同一个服务台出发，靠抽签拿到两种图里的一种。有人负责数走错的次数，用新图的拐错得少一些。还有一张志愿者的便条，说傍晚有扇门上了锁。一位访谈里的读者说，她看到楼梯符号就以为得走楼梯，其实一层另一头还有条不用上台阶的路。\n\n莫林把印刷单从综述上拿走，在傍晚开放时间旁画个问号，把志愿者的便条拉到跟前。试走比的是沿途拐错几次，没查天黑后那扇门开不开。一位读者的话也不能让他知道究竟有多少人没找到无障碍路线，但能给他指个地方，先去看看。\n\n等他们说完，印刷厂原来留的时段已经没了。莫林留下几块临时箭头，让志愿者等到傍晚侧门本该还开着的时候亲自去看。墙上的平面图多了两张便条，一张贴在转弯处，一张贴在门边。",
+    "explanation": "An evidence hierarchy starts with the question and asks which study design usually supports the relevant inference. A trial assigning visitors different maps at random can compare wrong turns more directly than one visitor’s account. A volunteer’s observation and a check at the same time are useful for finding out whether a particular door is locked in the evening. An interview can show why a reader interpreted a sign the way she did.\n\nThe quality of individual studies still matters. Look at bias, precision, consistency and how directly the work matches the people and setting in question. A review can bring together many studies, and its relevance still depends on what those studies examined.",
+    "explanationZh": "证据层级是针对问题看哪类设计一般更能支持判断。随机发两种图并计数，能比一位读者的经历更直接地比较谁拐错弯较少。若要知道晚些时候的门开不开，志愿者的现场记录和相同时间的复查更有用。访谈还能指出读者怎么理解标记。\n\n同一类研究也有做得强和做得弱的。要看执行中的偏倚、样本有多精确、各份结果是否一致，也要看场所和人群与眼下问题是否贴近。厚厚的综述可以汇集研究，换楼层的指路问题还要问证据是否直接适用。"
   },
   {
     "id": "0917-herb-drug-interactions",
@@ -25553,33 +25909,31 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0917",
     "fieldTitle": "Traditional and complementary medicine and therapy",
     "fieldTitleZh": "传统与补充医学及疗法",
-    "title": "The Leaves That Did Not Count as Medicine",
-    "titleZh": "那包没有被算作药的叶子",
-    "summary": "A patient brings a complete medicine list to every visit but leaves his daily herbal tea in the kitchen because he never considers a natural plant part of treatment.",
-    "summaryZh": "病人每次都带来完整药单，却把每天喝的草叶茶留在厨房，因为他从未把天然植物当成用药的一部分。",
+    "title": "The Sheet Nobody Wrote Down",
+    "titleZh": "没写进表里的那张垫纸",
+    "summary": "The blue circle fades just before the children arrive. Jo reaches for a spare stamp and Grace asks what else has been put on the tray.",
+    "summaryZh": "蓝圈在等候的孩子进门前变淡了。小乔准备换邮戳，葛兰先问台面上还放了什么。",
     "storyParagraphs": [
-      "Mr Du brought a careful prescription list to every appointment. A neighbour gave him dried leaves for sleep, and Du brewed them nightly without mentioning them. They were plants, he thought, and the clinic form asked only about medicines. Weeks later, a treatment that had been stable appeared to change. Du and his doctor first blamed the prescription product itself. Du packed for the journey and bought his granddaughter a paper kite. When the treatment change appeared, he worried the doctor would cancel the trip if he mentioned the tea, so the packet stayed behind the prescription list.",
-      "The doctor proposed changing it quickly before an important family trip. During full reconciliation, a pharmacist asked separately about teas, powders, traditional products, supplements, and foods. Du placed the leaf packet on the desk for the first time. Its shop label lacked a clear ingredient record, and the two batches in his cupboard did not even smell alike. The pharmacist compared the two packets and photographed their labels for the record. One carried a batch mark; the other did not. Du could not say which one he had brewed on the nights before the change.",
-      "Some plant constituents can alter drug processing or transport and raise or lower exposure; others may add to a physiological effect. Product identity, concentration, quality, and batch can vary. Natural origin therefore did not establish inactivity. But the pharmacist also refused to declare the leaves the cause from a generic warning list: many proposed interactions rely on indirect, limited, or conflicting evidence.",
-      "The departure whistle sounded and platform wind lifted Du's coat while he put the non-refundable ticket back in its envelope and asked qualified professionals to assess the products, timing, clinical importance, and individual risk. He did not ask the doctor to change a stable prescription with incomplete information, suddenly stop it, or rely on separating the tea by a few hours. His granddaughter's birthday passed while the clinical team made the situation-specific decisions. She flew the paper kite without him and mailed back its torn tail. The team refused to turn that loss into a rushed conclusion.",
-      "The clinic revised its intake form so herbs, traditional preparations, nonprescription products, supplements, and foods appeared beside prescriptions rather than below 'other'. Staff used nonjudgmental questions, retained relevant product details for review or reporting, and made clear that uncertainty required professional assessment rather than either panic or reassurance.",
-      "At the next visit, Du emptied his medicine bag onto the desk. The leaf packet landed among the labelled bottles instead of beside the teacup. His cancelled train ticket was folded around it, and nobody pushed it back to the refreshments tray."
+      "The toy post office stamped a neat blue circle on each ticket. Then Jo lifted a ticket with hardly any blue on it. The first children were waiting behind the counter curtain. She thought the stamp had worn out and put a spare on the table.",
+      "Grace asked what else was different. The volunteer working the queue lifted a ticket from the tray. “I’ve been slipping a sheet under each one so we wouldn’t mark the tray.” Both packets of pads said “Packing” in the same big letters. One sheet bent and the other held its shape. She’d cleared the trial tickets away and couldn't remember which pad had been underneath them.",
+      "Keeping the original stamp, Jo took two tickets from the same stack. She stamped one on the bendy sample and one directly on the tray. With the sheet underneath, the circle came out fainter. They’d seen the sheet change the stamp’s mark in that test. Which sheet had been in place when the marks first faded was still a question. Jo put the spare stamp back into its case.",
+      "Jo slid the ticket with the clear circle under the curtain to the first child. Grace clipped another page under the ticket record. Until that morning it had listed stamps and tickets. The volunteer picked up one of the packets again and looked for the smaller name printed on the side. She wanted to write the pad down as well."
     ],
     "storyParagraphsZh": [
-      "杜先生每次复诊都认真带处方药单。邻居送他一包助眠干叶，他每晚泡茶，却没提起：那是植物，问诊表只写“药物”。几周后，一项原本稳定的治疗似乎发生变化，杜先生和医生先怀疑处方产品本身。杜先生已经收拾行李，还给孙女买了纸鸢。治疗变化出现后，他担心一提茶就会被取消旅行，叶包于是一直藏在处方单后。",
-      "医生想在一次重要家庭旅行前尽快更换。完整核对时，药师另外询问茶、粉、传统制剂、补充剂和食物，草叶第一次被放上诊桌。商店标签没有清楚成分记录，杜先生柜里两批叶子的气味甚至不同。药师对比两包并拍下标签留档。一包有批号，另一包没有；杜先生也说不清变化前几个晚上泡的是哪包。",
-      "某些植物成分可能改变药物处理或转运，使暴露升高或降低；另一些可能叠加生理作用。产品身份、浓度、质量和批次也会变化，天然来源不能证明没有活性。但药师也拒绝依据通用警告表直接断言草叶就是原因：许多推测只来自间接、有限或互相矛盾的证据。",
-      "发车汽笛响起，站台风掀着衣角。杜先生把不可退的车票放回信封，请合格人员评估产品、时间、治疗重要性与个体风险。他没有让医生在信息不全时改掉稳定处方，也没有突然停药或仅把茶错开几小时便继续。临床团队仍在作针对他的判断，孙女生日却已经过去；她只能自己放纸鸢，再寄回撕裂的尾巴。团队没有因为这项损失就匆忙下结论。",
-      "诊所改写问诊表，让草药、传统制剂、非处方产品、补充剂与食物同处方并列，不再躲在“其他”下面。员工用不责备的方式询问，保留相关产品资料供复核或报告，并说明不确定性需要专业评估，不能拿来制造恐慌或保证。",
-      "下次复诊，杜先生把药袋倒在桌上。草叶包落在带标签药瓶之间，没有再放到茶杯旁。取消的车票折在叶包外，没有人把它推回茶点盘。"
+      "玩具邮局要在每张票上盖个清楚的蓝圈。小乔拿起最新盖的一张，上面几乎看不见蓝印。第一批孩子已经在柜台帘子外面等了。她觉得邮戳用旧了，就先在桌上放了个备用的。",
+      "葛兰问还有什么变了。管排队的志愿者从托盘里提起一张票：“我在每张票下面垫了一层，省得印到托盘上。”两包垫纸上都印着一样大的“包装用”。有一张拿起来就弯，另一张能挺得住。试过的票已经收走了，她想不起第一次垫的是哪张。",
+      "小乔还用原来的邮戳，从同一摞里拿出两张票。一张搁在那张软垫纸上盖，一张直接放托盘上盖。隔着垫纸盖出的圈果然淡一些。这次看见垫纸能让蓝印变淡，之前出问题的时候下面垫的是什么，还说不准。小乔把备用邮戳放回了盒里。",
+      "小乔把蓝圈清楚的那张票从帘下递给第一个孩子。葛兰在记录后面又夹了一页。早上那张表只写了邮戳和票。志愿者又拿起一包垫纸，去找印在侧边的小字。她想把垫纸也记上去。"
     ],
     "conceptName": "Herb-drug interactions",
     "conceptNameZh": "草药与药物相互作用",
     "explanationParagraphs": [
-      "Herb-drug interactions occur when a herbal product changes medicine exposure or effects through absorption, metabolism, transport, excretion, or physiological action. Product identity, quality, concentration, dose, timing, individual factors, and the medicine's therapeutic window affect risk. Evidence for many proposed interactions remains limited, so neither assuming natural means safe nor stopping medicines from a generic list is appropriate; complete reconciliation and professional assessment are more reliable."
+      "An interaction asks whether one thing changes the result when it is used alongside another. The toy post office recorded the stamps and tickets and had left out the pad. Using the same stamp and tickets from the same batch, the team can compare how that particular sheet affects the mark. The incomplete record leaves the first faded mark unexplained.",
+      "The toy example shows how an additional item can go unrecorded in health care too. Herbal products and medicines can interact. Information about the specific products and what changed can help qualified staff assess a concern. Similar packaging or two changes occurring in sequence tell only part of the story."
     ],
     "explanationParagraphsZh": [
-      "草药与药物相互作用是草药产品通过影响吸收、代谢、转运、排泄或生理作用，改变药物暴露或效果。产品身份、质量、浓度、剂量、时机、个体与药物治疗窗都会影响风险。许多潜在相互作用证据仍有限，既不能假定天然即安全，也不应照通用禁用表自行停药；完整核对和专业评估更可靠。"
+      "相互作用的基本问题是，两样东西在一起时，其中一个会不会改变另一个的表现。玩具邮局里，票和印章的记录漏掉了垫纸。用同一个邮戳、同一摞里的票、对比有没有那一张垫纸，能看出它对这一次印记的影响。之前留下的不明记录仍不足以锁定原因。",
+      "这个玩具例子对应医疗里容易少写一项的情况。草药产品和药物可能相互影响，了解具体产品和一同出现的变化，有助于专业人员评估。包装名称相似或两件事先后出现，都只提供部分信息。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -25589,11 +25943,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openCritical": 0,
       "openMajor": 0
     },
+    "moduleZh": {
+      "intro": "每次试的时候，把用到的东西都摆到台面上。",
+      "diagramTitle": "从只记票和邮戳，到把垫纸也记上",
+      "diagramSteps": [
+        "蓝印突然变淡",
+        "发现记录里缺了一项",
+        "在同样的票和邮戳下比一次",
+        "留下已知和仍未知的地方"
+      ],
+      "diagramStepNotes": [
+        "小乔先怀疑邮戳，把备用品拿出来。",
+        "志愿者在票下垫过纸。包装长得很像，原先用过的那张已经不知道是哪张。",
+        "用认得出的软垫样品与空托盘对照。这一次加垫纸的印记比较淡。",
+        "留待核对的资料包括垫纸名称，原先那轮的实际情况仍不明确。"
+      ],
+      "mapping": [
+        "邮戳加上垫纸 → 需要把同时使用的东西都列进记录。",
+        "两包名称看起来一样 → 相似外观不能替代核对具体产品。",
+        "当场对照与过去资料 → 有不同的证明范围。"
+      ],
+      "boundary": "邮局模型只说明额外的一项可能改变结果，并帮助人们想清楚该记录什么。真实相互作用要根据具体产品、观察和专业证据判断。",
+      "reflection": "一套模型灯最近老是变暗，值班的人才想起在反光板后加过衬纸，以前没记是哪一张。还缺哪些信息？怎样区分当场对照能说明的事与上一次发生了什么？"
+    },
+    "module": {
+      "intro": "Put everything that went into each run on the table.",
+      "diagramTitle": "Finding the missing line on the record",
+      "diagramSteps": [
+        "Notice the faint mark",
+        "Find one item the record left out",
+        "Compare with the same tickets and stamp",
+        "Write down what is known and what is missing"
+      ],
+      "diagramStepNotes": [
+        "Jo first suspects wear and takes a spare stamp out of its box.",
+        "A pad had been slipped under the ticket. Two packets share a label and the original sheet is unknown.",
+        "A comparison with an identified bendy pad and the bare tray gives different marks in this test.",
+        "The record can now name the pad in the new run. The old run still needs evidence."
+      ],
+      "mapping": [
+        "Stamp and extra pad → Include the items used together in the record.",
+        "Matching labels → Check which product was actually used.",
+        "The new comparison and the old record → Evidence about different events."
+      ],
+      "boundary": "The post office model illustrates how an extra item can change a result and why it belongs in the record. An actual interaction requires evidence about the specific products and assessment by qualified professionals.",
+      "reflection": "A model lamp has been dimmer since someone put a backing sheet behind its reflector. The old log does not identify which sheet was used. What information is missing? What could a comparison now tell you, and what would it leave open about the earlier run?"
+    },
     "collection": "field-core-fables",
-    "storyBody": "Mr Du brought a careful prescription list to every appointment. A neighbour gave him dried leaves for sleep, and Du brewed them nightly without mentioning them. They were plants, he thought, and the clinic form asked only about medicines. Weeks later, a treatment that had been stable appeared to change. Du and his doctor first blamed the prescription product itself. Du packed for the journey and bought his granddaughter a paper kite. When the treatment change appeared, he worried the doctor would cancel the trip if he mentioned the tea, so the packet stayed behind the prescription list.\n\nThe doctor proposed changing it quickly before an important family trip. During full reconciliation, a pharmacist asked separately about teas, powders, traditional products, supplements, and foods. Du placed the leaf packet on the desk for the first time. Its shop label lacked a clear ingredient record, and the two batches in his cupboard did not even smell alike. The pharmacist compared the two packets and photographed their labels for the record. One carried a batch mark; the other did not. Du could not say which one he had brewed on the nights before the change.\n\nSome plant constituents can alter drug processing or transport and raise or lower exposure; others may add to a physiological effect. Product identity, concentration, quality, and batch can vary. Natural origin therefore did not establish inactivity. But the pharmacist also refused to declare the leaves the cause from a generic warning list: many proposed interactions rely on indirect, limited, or conflicting evidence.\n\nThe departure whistle sounded and platform wind lifted Du's coat while he put the non-refundable ticket back in its envelope and asked qualified professionals to assess the products, timing, clinical importance, and individual risk. He did not ask the doctor to change a stable prescription with incomplete information, suddenly stop it, or rely on separating the tea by a few hours. His granddaughter's birthday passed while the clinical team made the situation-specific decisions. She flew the paper kite without him and mailed back its torn tail. The team refused to turn that loss into a rushed conclusion.\n\nThe clinic revised its intake form so herbs, traditional preparations, nonprescription products, supplements, and foods appeared beside prescriptions rather than below 'other'. Staff used nonjudgmental questions, retained relevant product details for review or reporting, and made clear that uncertainty required professional assessment rather than either panic or reassurance.\n\nAt the next visit, Du emptied his medicine bag onto the desk. The leaf packet landed among the labelled bottles instead of beside the teacup. His cancelled train ticket was folded around it, and nobody pushed it back to the refreshments tray.",
-    "storyBodyZh": "杜先生每次复诊都认真带处方药单。邻居送他一包助眠干叶，他每晚泡茶，却没提起：那是植物，问诊表只写“药物”。几周后，一项原本稳定的治疗似乎发生变化，杜先生和医生先怀疑处方产品本身。杜先生已经收拾行李，还给孙女买了纸鸢。治疗变化出现后，他担心一提茶就会被取消旅行，叶包于是一直藏在处方单后。\n\n医生想在一次重要家庭旅行前尽快更换。完整核对时，药师另外询问茶、粉、传统制剂、补充剂和食物，草叶第一次被放上诊桌。商店标签没有清楚成分记录，杜先生柜里两批叶子的气味甚至不同。药师对比两包并拍下标签留档。一包有批号，另一包没有；杜先生也说不清变化前几个晚上泡的是哪包。\n\n某些植物成分可能改变药物处理或转运，使暴露升高或降低；另一些可能叠加生理作用。产品身份、浓度、质量和批次也会变化，天然来源不能证明没有活性。但药师也拒绝依据通用警告表直接断言草叶就是原因：许多推测只来自间接、有限或互相矛盾的证据。\n\n发车汽笛响起，站台风掀着衣角。杜先生把不可退的车票放回信封，请合格人员评估产品、时间、治疗重要性与个体风险。他没有让医生在信息不全时改掉稳定处方，也没有突然停药或仅把茶错开几小时便继续。临床团队仍在作针对他的判断，孙女生日却已经过去；她只能自己放纸鸢，再寄回撕裂的尾巴。团队没有因为这项损失就匆忙下结论。\n\n诊所改写问诊表，让草药、传统制剂、非处方产品、补充剂与食物同处方并列，不再躲在“其他”下面。员工用不责备的方式询问，保留相关产品资料供复核或报告，并说明不确定性需要专业评估，不能拿来制造恐慌或保证。\n\n下次复诊，杜先生把药袋倒在桌上。草叶包落在带标签药瓶之间，没有再放到茶杯旁。取消的车票折在叶包外，没有人把它推回茶点盘。",
-    "explanation": "Herb-drug interactions occur when a herbal product changes medicine exposure or effects through absorption, metabolism, transport, excretion, or physiological action. Product identity, quality, concentration, dose, timing, individual factors, and the medicine's therapeutic window affect risk. Evidence for many proposed interactions remains limited, so neither assuming natural means safe nor stopping medicines from a generic list is appropriate; complete reconciliation and professional assessment are more reliable.",
-    "explanationZh": "草药与药物相互作用是草药产品通过影响吸收、代谢、转运、排泄或生理作用，改变药物暴露或效果。产品身份、质量、浓度、剂量、时机、个体与药物治疗窗都会影响风险。许多潜在相互作用证据仍有限，既不能假定天然即安全，也不应照通用禁用表自行停药；完整核对和专业评估更可靠。"
+    "storyBody": "The toy post office stamped a neat blue circle on each ticket. Then Jo lifted a ticket with hardly any blue on it. The first children were waiting behind the counter curtain. She thought the stamp had worn out and put a spare on the table.\n\nGrace asked what else was different. The volunteer working the queue lifted a ticket from the tray. “I’ve been slipping a sheet under each one so we wouldn’t mark the tray.” Both packets of pads said “Packing” in the same big letters. One sheet bent and the other held its shape. She’d cleared the trial tickets away and couldn't remember which pad had been underneath them.\n\nKeeping the original stamp, Jo took two tickets from the same stack. She stamped one on the bendy sample and one directly on the tray. With the sheet underneath, the circle came out fainter. They’d seen the sheet change the stamp’s mark in that test. Which sheet had been in place when the marks first faded was still a question. Jo put the spare stamp back into its case.\n\nJo slid the ticket with the clear circle under the curtain to the first child. Grace clipped another page under the ticket record. Until that morning it had listed stamps and tickets. The volunteer picked up one of the packets again and looked for the smaller name printed on the side. She wanted to write the pad down as well.",
+    "storyBodyZh": "玩具邮局要在每张票上盖个清楚的蓝圈。小乔拿起最新盖的一张，上面几乎看不见蓝印。第一批孩子已经在柜台帘子外面等了。她觉得邮戳用旧了，就先在桌上放了个备用的。\n\n葛兰问还有什么变了。管排队的志愿者从托盘里提起一张票：“我在每张票下面垫了一层，省得印到托盘上。”两包垫纸上都印着一样大的“包装用”。有一张拿起来就弯，另一张能挺得住。试过的票已经收走了，她想不起第一次垫的是哪张。\n\n小乔还用原来的邮戳，从同一摞里拿出两张票。一张搁在那张软垫纸上盖，一张直接放托盘上盖。隔着垫纸盖出的圈果然淡一些。这次看见垫纸能让蓝印变淡，之前出问题的时候下面垫的是什么，还说不准。小乔把备用邮戳放回了盒里。\n\n小乔把蓝圈清楚的那张票从帘下递给第一个孩子。葛兰在记录后面又夹了一页。早上那张表只写了邮戳和票。志愿者又拿起一包垫纸，去找印在侧边的小字。她想把垫纸也记上去。",
+    "explanation": "An interaction asks whether one thing changes the result when it is used alongside another. The toy post office recorded the stamps and tickets and had left out the pad. Using the same stamp and tickets from the same batch, the team can compare how that particular sheet affects the mark. The incomplete record leaves the first faded mark unexplained.\n\nThe toy example shows how an additional item can go unrecorded in health care too. Herbal products and medicines can interact. Information about the specific products and what changed can help qualified staff assess a concern. Similar packaging or two changes occurring in sequence tell only part of the story.",
+    "explanationZh": "相互作用的基本问题是，两样东西在一起时，其中一个会不会改变另一个的表现。玩具邮局里，票和印章的记录漏掉了垫纸。用同一个邮戳、同一摞里的票、对比有没有那一张垫纸，能看出它对这一次印记的影响。之前留下的不明记录仍不足以锁定原因。\n\n这个玩具例子对应医疗里容易少写一项的情况。草药产品和药物可能相互影响，了解具体产品和一同出现的变化，有助于专业人员评估。包装名称相似或两件事先后出现，都只提供部分信息。"
   },
   {
     "id": "0921-person-centred-care",
