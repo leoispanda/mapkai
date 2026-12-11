@@ -13,7 +13,7 @@ implemented with conservative usage allowances before accessing paid R2:
 | R2 Class A operations (PUT/LIST) | 100,000 per cycle |
 | R2 Class B operations (GET/HEAD) | 8,000,000 per cycle |
 | New uploaded bytes | 4 GiB per cycle |
-| Lifetime conservative storage reservation | 8 GiB |
+| Lifetime conservative storage reservation | 9.5 GiB |
 | Initial reservation from the five-bucket audit | 3 GiB (actual audit: 2.74 GB) |
 
 The cycle starts on day 7 UTC, matching the observed R2 subscription billing
@@ -28,9 +28,10 @@ The owner requested a larger upload allowance with monthly protection on
 2026-10-15. The selected 4 GiB allowance retains the 8 GiB lifetime storage
 reservation, request limits and existing counters. Reaching any allowance
 stops protected operations; uploads never trigger purchases or plan upgrades.
-Deploy the same allowance to MapKAI Pages, Turnpo Pages and the shared media
-Worker before uploads pass the previous 512 MiB allowance: older readers also
-validate the cumulative upload counter.
+On 2026-12-11, the owner raised the lifetime storage reservation to 9.5 GiB.
+Deploy the current allowances to MapKAI Pages, Turnpo Pages and the shared
+media Worker before reservations exceed the previous maximum. All three
+validate the same cumulative counters.
 
 ## Resources and routes
 
