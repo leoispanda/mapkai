@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.432";
+const appVersion = "0.1.433";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16022,7 +16022,17 @@ const storyThemeSongIds = {
   "0314-social-construction": "2b6e66fe-710a-47c8-a97a-8fc543faa1e3",
   "0322-metadata": "2ea9bef7-d69a-4aa8-86d0-339049dc298c",
   "0322-provenance": "5d5ad98a-d6d2-4021-9dd3-55a11d377054",
-  "0411-accrual-accounting": "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a"
+  "0411-accrual-accounting": "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a",
+  "0411-tax-incidence": "c11d8177-ebcf-4798-be79-8c9d5cd65346",
+  "0412-diversification": "8c60a73b-43cf-406e-8304-d8811054775b",
+  "0412-moral-hazard": "7bb06e78-ec4a-4b68-9590-aa3616710f4a",
+  "0412-time-value-of-money": "bbea87c7-5e1f-42bd-aa91-4cc3b6414a55",
+  "0413-dynamic-capabilities": "c4cf371c-5868-4683-b195-015172ee2c42",
+  "0413-principal-agent-problem": "7d2f4941-936b-42b9-82dc-d2fec661d4a0",
+  "0414-customer-lifetime-value": "d1e5bf11-da79-4ddc-b0ea-22f48addf72f",
+  "0414-segmentation-targeting-positioning": "e3425b1d-1282-4339-907f-9dad76c92859",
+  "0415-information-triage": "b349f713-7754-49b0-8fe4-af1a1a09d1e7",
+  "0415-record-version-control": "2f47b2f7-2aa3-45a3-8b7a-7bb15cf497cc"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -20004,6 +20014,216 @@ const categoryGroupSongEditions = {
         "zh": "会计与税务",
         "en": "Accounting and taxation"
       }
+    },
+    {
+      "id": "c11d8177-ebcf-4798-be79-8c9d5cd65346",
+      "title": "228 Two from Your Side - MapKAI - Accounting and taxation - Tax incidence",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《空出来的两个车架》创作。",
+        "en": "A story-theme song for The Two Empty Bike Racks."
+      },
+      "style": {
+        "zh": "根源流行 · 原声吉他 · 原始歌词",
+        "en": "Roots pop with acoustic guitar · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "会计与税务",
+        "en": "Accounting and taxation"
+      }
+    },
+    {
+      "id": "8c60a73b-43cf-406e-8304-d8811054775b",
+      "title": "229 Same Ramp, Same Wind - MapKAI - Finance banking and insurance - Diversification",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《海边的两件背心》创作。",
+        "en": "A story-theme song for Two Vests at the Beach."
+      },
+      "style": {
+        "zh": "独立流行 · 清音吉他 · 原始歌词",
+        "en": "Clean guitar indie pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "金融、银行与保险",
+        "en": "Finance banking and insurance"
+      }
+    },
+    {
+      "id": "7bb06e78-ec4a-4b68-9590-aa3616710f4a",
+      "title": "230 Take the Case - MapKAI - Finance banking and insurance - Moral hazard",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《箱子没跟来》创作。",
+        "en": "A story-theme song for The Case Stayed Behind."
+      },
+      "style": {
+        "zh": "蓝调民谣 · 滑棒吉他 · 原始歌词",
+        "en": "Blues folk with slide guitar · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "金融、银行与保险",
+        "en": "Finance banking and insurance"
+      }
+    },
+    {
+      "id": "bbea87c7-5e1f-42bd-aa91-4cc3b6414a55",
+      "title": "231 Meet Me at the Door - MapKAI - Finance banking and insurance - Time value of money",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《明年的银幕》创作。",
+        "en": "A story-theme song for A Screen for Next Year."
+      },
+      "style": {
+        "zh": "电影感钢琴民谣 · 原始歌词",
+        "en": "Cinematic piano folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "金融、银行与保险",
+        "en": "Finance banking and insurance"
+      }
+    },
+    {
+      "id": "c4cf371c-5868-4683-b195-015172ee2c42",
+      "title": "232 Measure the Door - MapKAI - Management and administration - Dynamic capabilities",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《过不了门的戏台》创作。",
+        "en": "A story-theme song for The Stage That Wouldn’t Fit."
+      },
+      "style": {
+        "zh": "原声民谣摇滚 · 原始歌词",
+        "en": "Acoustic folk rock · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "管理与行政",
+        "en": "Management and administration"
+      }
+    },
+    {
+      "id": "7d2f4941-936b-42b9-82dc-d2fec661d4a0",
+      "title": "233 Corner First - MapKAI - Management and administration - Principal-agent problem",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《洗小了一截的袋子》创作。",
+        "en": "A story-theme song for The Bag That Came Back Smaller."
+      },
+      "style": {
+        "zh": "灵魂乐风格室内流行 · 原始歌词",
+        "en": "Soul-leaning chamber pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "管理与行政",
+        "en": "Management and administration"
+      }
+    },
+    {
+      "id": "d1e5bf11-da79-4ddc-b0ea-22f48addf72f",
+      "title": "234 One Little Box - MapKAI - Marketing and advertising - Customer lifetime value",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《最后一包试烘豆》创作。",
+        "en": "A story-theme song for The Last Bag of Sample Beans."
+      },
+      "style": {
+        "zh": "小编制爵士民谣 · 原始歌词",
+        "en": "Small-group jazz folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "市场营销与广告",
+        "en": "Marketing and advertising"
+      }
+    },
+    {
+      "id": "e3425b1d-1282-4339-907f-9dad76c92859",
+      "title": "235 Eighteen Faces - MapKAI - Marketing and advertising - Segmentation, targeting, and positioning",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《别让十八个人出门》创作。",
+        "en": "A story-theme song for Eighteen People, Still at Work."
+      },
+      "style": {
+        "zh": "明亮的室内灵魂乐 · 原始歌词",
+        "en": "Bright chamber soul · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "市场营销与广告",
+        "en": "Marketing and advertising"
+      }
+    },
+    {
+      "id": "b349f713-7754-49b0-8fe4-af1a1a09d1e7",
+      "title": "236 Side Door First - MapKAI - Secretarial and office work - Information triage",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《先回哪一条》创作。",
+        "en": "A story-theme song for Which One First?."
+      },
+      "style": {
+        "zh": "民谣灵魂乐 · 钢琴 · 原始歌词",
+        "en": "Folk soul with piano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "秘书与办公室工作",
+        "en": "Secretarial and office work"
+      }
+    },
+    {
+      "id": "2f47b2f7-2aa3-45a3-8b7a-7bb15cf497cc",
+      "title": "237 On the Clipboard Now - MapKAI - Secretarial and office work - Record version control",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《二维码还早了一天》创作。",
+        "en": "A story-theme song for A Day Too Early for the QR Code."
+      },
+      "style": {
+        "zh": "原声流行 · 电钢琴 · 原始歌词",
+        "en": "Acoustic pop with electric piano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "秘书与办公室工作",
+        "en": "Secretarial and office work"
+      }
     }
   ],
   "052": [
@@ -22126,7 +22346,17 @@ const categorySongTopicLabelsZh = {
   "Provenance": "来源原则",
   "Accrual accounting": "权责发生制",
   "Stratigraphy": "地层学",
-  "Opportunity cost": "机会成本"
+  "Opportunity cost": "机会成本",
+  "Tax incidence": "税负归宿",
+  "Diversification": "分散化",
+  "Moral hazard": "道德风险",
+  "Time value of money": "货币时间价值",
+  "Dynamic capabilities": "动态能力",
+  "Principal-agent problem": "委托代理问题",
+  "Customer lifetime value": "客户终身价值",
+  "Segmentation, targeting, and positioning": "细分、目标选择与定位",
+  "Information triage": "信息分诊",
+  "Record version control": "记录版本控制"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -22525,6 +22755,36 @@ const categorySongEditionFieldCodes = {
   ],
   "d76bae01-03a8-4a0e-8e65-3767f0cd72eb": [
     "0311"
+  ],
+  "c11d8177-ebcf-4798-be79-8c9d5cd65346": [
+    "0411"
+  ],
+  "8c60a73b-43cf-406e-8304-d8811054775b": [
+    "0412"
+  ],
+  "7bb06e78-ec4a-4b68-9590-aa3616710f4a": [
+    "0412"
+  ],
+  "bbea87c7-5e1f-42bd-aa91-4cc3b6414a55": [
+    "0412"
+  ],
+  "c4cf371c-5868-4683-b195-015172ee2c42": [
+    "0413"
+  ],
+  "7d2f4941-936b-42b9-82dc-d2fec661d4a0": [
+    "0413"
+  ],
+  "d1e5bf11-da79-4ddc-b0ea-22f48addf72f": [
+    "0414"
+  ],
+  "e3425b1d-1282-4339-907f-9dad76c92859": [
+    "0414"
+  ],
+  "b349f713-7754-49b0-8fe4-af1a1a09d1e7": [
+    "0415"
+  ],
+  "2f47b2f7-2aa3-45a3-8b7a-7bb15cf497cc": [
+    "0415"
   ]
 };
 
@@ -25782,7 +26042,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.432").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.433").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
