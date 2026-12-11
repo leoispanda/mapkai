@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 226,
+  "nextNumber": 228,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2877,6 +2877,32 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "225 Fold the Other Two - MapKAI - Accounting and taxation - Accrual accounting"
+    },
+    {
+      "id": "69a7f152-9d21-4065-8db5-fd237415ec69",
+      "number": 226,
+      "numberLabel": "226",
+      "songName": "Order in the Soil",
+      "subjectName": "History and archaeology",
+      "canonicalSubjectName": "History and archaeology",
+      "conceptName": "Stratigraphy",
+      "createdAt": "2026-12-11T07:52:46.832Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "226 Order in the Soil - MapKAI - History and archaeology - Stratigraphy"
+    },
+    {
+      "id": "d76bae01-03a8-4a0e-8e65-3767f0cd72eb",
+      "number": 227,
+      "numberLabel": "227",
+      "songName": "Second Place",
+      "subjectName": "Economics",
+      "canonicalSubjectName": "Economics",
+      "conceptName": "Opportunity cost",
+      "createdAt": "2026-12-11T07:52:46.833Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "227 Second Place - MapKAI - Economics - Opportunity cost"
     }
   ]
 }

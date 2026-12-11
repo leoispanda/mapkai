@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.431";
+const appVersion = "0.1.432";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16049,6 +16049,8 @@ const storyRelatedSongs = [
   {"id": "b0bc9407-b3c7-425e-84f2-a1470ac9a1ba", "title": "Follow the Little Number", "storyIds": ["0723-supply-chain-traceability"]},
   {"id": "910ed1ef-f802-47d1-945d-96a2e638a818", "title": "Start at the Source", "storyIds": ["1022-hierarchy-of-controls"]},
   {"id": "25422116-ab16-4dad-b6e6-112be1d30ede", "title": "Keep the Whole Line", "storyIds": ["0021-functional-literacy"]},
+  {"id":"69a7f152-9d21-4065-8db5-fd237415ec69","title":"Order in the Soil","storyIds":["0222-stratigraphy"]},
+  {"id":"d76bae01-03a8-4a0e-8e65-3767f0cd72eb","title":"Second Place","storyIds":["0311-opportunity-cost"]},
 ];
 
 function renderStoryMusic(fable) {
@@ -20495,6 +20497,27 @@ const categoryGroupSongEditions = {
         "zh": "社会学与文化研究",
         "en": "Sociology and cultural studies"
       }
+    },
+    {
+      "id": "d76bae01-03a8-4a0e-8e65-3767f0cd72eb",
+      "title": "227 Second Place - MapKAI - Economics - Opportunity cost",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "歌曲用另一段情节讲《星期一，客户伸手晃了晃展架》里的机会成本。",
+        "en": "The song explores the concept of Opportunity cost in a different setting."
+      },
+      "style": {
+        "zh": "原声独立民谣 · 原始歌词",
+        "en": "Acoustic indie folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "经济学",
+        "en": "Economics"
+      }
     }
   ],
   "061": [
@@ -21268,6 +21291,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "哲学与伦理",
         "en": "Philosophy and ethics"
+      }
+    },
+    {
+      "id": "69a7f152-9d21-4065-8db5-fd237415ec69",
+      "title": "226 Order in the Soil - MapKAI - History and archaeology - Stratigraphy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "歌曲用另一段情节讲《半条蓝鱼》里的地层学。",
+        "en": "The song explores the concept of Stratigraphy in a different setting."
+      },
+      "style": {
+        "zh": "拉丁民谣 · 原始歌词",
+        "en": "Latin folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "历史与考古",
+        "en": "History and archaeology"
       }
     }
   ],
@@ -22080,7 +22124,9 @@ const categorySongTopicLabelsZh = {
   "Social construction": "社会建构",
   "Metadata": "元数据",
   "Provenance": "来源原则",
-  "Accrual accounting": "权责发生制"
+  "Accrual accounting": "权责发生制",
+  "Stratigraphy": "地层学",
+  "Opportunity cost": "机会成本"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -22473,6 +22519,12 @@ const categorySongEditionFieldCodes = {
   ],
   "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a": [
     "0411"
+  ],
+  "69a7f152-9d21-4065-8db5-fd237415ec69": [
+    "0222"
+  ],
+  "d76bae01-03a8-4a0e-8e65-3767f0cd72eb": [
+    "0311"
   ]
 };
 
@@ -25730,7 +25782,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.431").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.432").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
