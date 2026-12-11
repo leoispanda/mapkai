@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.433";
+const appVersion = "0.1.434";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16032,7 +16032,17 @@ const storyThemeSongIds = {
   "0414-customer-lifetime-value": "d1e5bf11-da79-4ddc-b0ea-22f48addf72f",
   "0414-segmentation-targeting-positioning": "e3425b1d-1282-4339-907f-9dad76c92859",
   "0415-information-triage": "b349f713-7754-49b0-8fe4-af1a1a09d1e7",
-  "0415-record-version-control": "2f47b2f7-2aa3-45a3-8b7a-7bb15cf497cc"
+  "0415-record-version-control": "2f47b2f7-2aa3-45a3-8b7a-7bb15cf497cc",
+  "0416-price-discrimination": "0e8bd6bc-8637-4a4a-8777-a23370a03656",
+  "0417-adaptive-expertise": "247cab8c-0550-4b9b-a170-4d0cd2915ce7",
+  "0417-role-clarity": "fd9f15c3-dce3-48c3-961e-ba54e0c871aa",
+  "0421-precedent": "890a69a2-9c57-4860-8ccd-c269766cd92c",
+  "0511-gene-environment-interaction": "11046904-24f8-4f63-962f-1bb33f139c6e",
+  "0511-homeostasis": "a482255d-129d-476b-9a2c-96682068c790",
+  "0511-natural-selection": "538e3af7-60f8-48e9-a4e1-31d826e63fb6",
+  "0512-enzyme-catalysis": "be007b1e-a20f-4b63-abad-52e1f165275a",
+  "0512-feedback-inhibition": "42c301b1-4153-404c-a705-f44929d2478f",
+  "0512-protein-structure-function": "ff0df805-c241-4c0f-a5a9-415c0cefb7bf"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -20224,6 +20234,69 @@ const categoryGroupSongEditions = {
         "zh": "秘书与办公室工作",
         "en": "Secretarial and office work"
       }
+    },
+    {
+      "id": "0e8bd6bc-8637-4a4a-8777-a23370a03656",
+      "title": "238 Same Saturday - MapKAI - Wholesale and retail sales - Price discrimination",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《同一张周六通行证》创作。",
+        "en": "A story-theme song for The Same Saturday Pass."
+      },
+      "style": {
+        "zh": "独立民谣流行 · 原始歌词",
+        "en": "Indie folk-pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "批发与零售销售",
+        "en": "Wholesale and retail sales"
+      }
+    },
+    {
+      "id": "247cab8c-0550-4b9b-a170-4d0cd2915ce7",
+      "title": "239 Turn the Paper - MapKAI - Work skills - Adaptive expertise",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《桌牌背后的白线》创作。",
+        "en": "A story-theme song for The White Line on the Place Card."
+      },
+      "style": {
+        "zh": "室内民谣 · 立式钢琴 · 原始歌词",
+        "en": "Chamber folk with upright piano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "工作技能",
+        "en": "Work skills"
+      }
+    },
+    {
+      "id": "fd9f15c3-dce3-48c3-961e-ba54e0c871aa",
+      "title": "240 Yellow Tray - MapKAI - Work skills - Role clarity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《黄色托盘又回来了》创作。",
+        "en": "A story-theme song for The Yellow Tray Came Back Again."
+      },
+      "style": {
+        "zh": "原声灵魂乐 · 原始歌词",
+        "en": "Acoustic soul · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "工作技能",
+        "en": "Work skills"
+      }
     }
   ],
   "052": [
@@ -21774,6 +21847,27 @@ const categoryGroupSongEditions = {
         "zh": "法律",
         "en": "Law"
       }
+    },
+    {
+      "id": "890a69a2-9c57-4860-8ccd-c269766cd92c",
+      "title": "241 Turn the Slip Over - MapKAI - Law - Precedent",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《把单子翻过来》创作。",
+        "en": "A story-theme song for Turn the Slip Over."
+      },
+      "style": {
+        "zh": "美式叙事民谣 · 原始歌词",
+        "en": "Storytelling Americana · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "法律",
+        "en": "Law"
+      }
     }
   ],
   "092": [
@@ -21861,6 +21955,134 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "渔业",
         "en": "Fisheries"
+      }
+    }
+  ],
+  "051": [
+    {
+      "id": "11046904-24f8-4f63-962f-1bb33f139c6e",
+      "title": "242 Which Row? - MapKAI - Biology - Gene-environment interaction",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那支箭头指哪一排》创作。",
+        "en": "A story-theme song for Which Row Does the Arrow Point To?."
+      },
+      "style": {
+        "zh": "轻快独立流行 · 原始歌词",
+        "en": "Light indie pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "生物学",
+        "en": "Biology"
+      }
+    },
+    {
+      "id": "a482255d-129d-476b-9a2c-96682068c790",
+      "title": "243 Blue Light Still On - MapKAI - Biology - Homeostasis",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《蓝灯还亮着》创作。",
+        "en": "A story-theme song for The Blue Light Was Still On."
+      },
+      "style": {
+        "zh": "柔和合成器民谣 · 原始歌词",
+        "en": "Soft synth-folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "生物学",
+        "en": "Biology"
+      }
+    },
+    {
+      "id": "538e3af7-60f8-48e9-a4e1-31d826e63fb6",
+      "title": "244 Past the Twelve-Bead Line - MapKAI - Biology - Natural selection",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《十二粒那条线》创作。",
+        "en": "A story-theme song for The Twelve-Bead Line."
+      },
+      "style": {
+        "zh": "原声民谣 · 原始歌词",
+        "en": "Acoustic folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "生物学",
+        "en": "Biology"
+      }
+    },
+    {
+      "id": "be007b1e-a20f-4b63-abad-52e1f165275a",
+      "title": "245 The Spoon Stayed Clean - MapKAI - Biochemistry - Enzyme catalysis",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《糖勺还在盘里》创作。",
+        "en": "A story-theme song for The Spoon Was Still Clean."
+      },
+      "style": {
+        "zh": "咖啡馆灵魂乐 · 原始歌词",
+        "en": "Coffeehouse soul · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "生物化学",
+        "en": "Biochemistry"
+      }
+    },
+    {
+      "id": "42c301b1-4153-404c-a705-f44929d2478f",
+      "title": "246 Lift One from the Tray - MapKAI - Biochemistry - Feedback inhibition",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《谁让第一只轮子慢下来》创作。",
+        "en": "A story-theme song for What Slowed the First Roller?."
+      },
+      "style": {
+        "zh": "原声流行 · 原始歌词",
+        "en": "Acoustic pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "生物化学",
+        "en": "Biochemistry"
+      }
+    },
+    {
+      "id": "ff0df805-c241-4c0f-a5a9-415c0cefb7bf",
+      "title": "247 Same Carton, Two Bowls - MapKAI - Biochemistry - Protein structure and function",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《一道尖，一圈水》创作。",
+        "en": "A story-theme song for A Peak and a Ring of Water."
+      },
+      "style": {
+        "zh": "柔和钢琴流行 · 原始歌词",
+        "en": "Soft piano pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "生物化学",
+        "en": "Biochemistry"
       }
     }
   ]
@@ -22356,7 +22578,17 @@ const categorySongTopicLabelsZh = {
   "Customer lifetime value": "客户终身价值",
   "Segmentation, targeting, and positioning": "细分、目标选择与定位",
   "Information triage": "信息分诊",
-  "Record version control": "记录版本控制"
+  "Record version control": "记录版本控制",
+  "Price discrimination": "价格歧视",
+  "Adaptive expertise": "适应性专长",
+  "Role clarity": "角色清晰度",
+  "Precedent": "判例原则",
+  "Gene-environment interaction": "基因与环境交互",
+  "Homeostasis": "稳态",
+  "Natural selection": "自然选择",
+  "Enzyme catalysis": "酶催化",
+  "Feedback inhibition": "反馈抑制",
+  "Protein structure and function": "蛋白质结构与功能"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -22785,6 +23017,36 @@ const categorySongEditionFieldCodes = {
   ],
   "2f47b2f7-2aa3-45a3-8b7a-7bb15cf497cc": [
     "0415"
+  ],
+  "0e8bd6bc-8637-4a4a-8777-a23370a03656": [
+    "0416"
+  ],
+  "247cab8c-0550-4b9b-a170-4d0cd2915ce7": [
+    "0417"
+  ],
+  "fd9f15c3-dce3-48c3-961e-ba54e0c871aa": [
+    "0417"
+  ],
+  "890a69a2-9c57-4860-8ccd-c269766cd92c": [
+    "0421"
+  ],
+  "11046904-24f8-4f63-962f-1bb33f139c6e": [
+    "0511"
+  ],
+  "a482255d-129d-476b-9a2c-96682068c790": [
+    "0511"
+  ],
+  "538e3af7-60f8-48e9-a4e1-31d826e63fb6": [
+    "0511"
+  ],
+  "be007b1e-a20f-4b63-abad-52e1f165275a": [
+    "0512"
+  ],
+  "42c301b1-4153-404c-a705-f44929d2478f": [
+    "0512"
+  ],
+  "ff0df805-c241-4c0f-a5a9-415c0cefb7bf": [
+    "0512"
   ]
 };
 
@@ -26042,7 +26304,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.433").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.434").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
