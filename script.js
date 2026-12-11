@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.430";
+const appVersion = "0.1.431";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16020,7 +16020,9 @@ const storyThemeSongIds = {
   "0314-habitus": "efbc3af7-a704-4a58-af3c-05f71ec8721c",
   "0314-norm-enforcement": "939f4d61-79d9-4806-af7e-60a03bb025b8",
   "0314-social-construction": "2b6e66fe-710a-47c8-a97a-8fc543faa1e3",
-  "0322-metadata": "2ea9bef7-d69a-4aa8-86d0-339049dc298c"
+  "0322-metadata": "2ea9bef7-d69a-4aa8-86d0-339049dc298c",
+  "0322-provenance": "5d5ad98a-d6d2-4021-9dd3-55a11d377054",
+  "0411-accrual-accounting": "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -19979,6 +19981,27 @@ const categoryGroupSongEditions = {
         "zh": "秘书与办公室工作",
         "en": "Secretarial and office work"
       }
+    },
+    {
+      "id": "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a",
+      "title": "225 Fold the Other Two - MapKAI - Accounting and taxation - Accrual accounting",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《下个月的两条裙子》创作。",
+        "en": "A story-theme song for Two Dresses for Later."
+      },
+      "style": {
+        "zh": "原声流行 · 轻摇摆 · 原始歌词",
+        "en": "Acoustic pop with light swing · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "会计与税务",
+        "en": "Accounting and taxation"
+      }
     }
   ],
   "052": [
@@ -20706,6 +20729,27 @@ const categoryGroupSongEditions = {
       "style": {
         "zh": "室内民谣 · 小提琴 · 原始歌词",
         "en": "Chamber folk with violin · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "图书馆、信息与档案研究",
+        "en": "Library information and archival studies"
+      }
+    },
+    {
+      "id": "5d5ad98a-d6d2-4021-9dd3-55a11d377054",
+      "title": "224 Turn the Picture Over - MapKAI - Library information and archival studies - Provenance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《公交车门前的六个人》创作。",
+        "en": "A story-theme song for Six People by the Bus Door."
+      },
+      "style": {
+        "zh": "室内民谣 · 华尔兹 · 原始歌词",
+        "en": "Chamber folk with a gentle waltz · Original lyrics"
       },
       "subjectLabel": {
         "zh": "图书馆、信息与档案研究",
@@ -22034,7 +22078,9 @@ const categorySongTopicLabelsZh = {
   "Habitus": "惯习",
   "Norm enforcement": "规范执行",
   "Social construction": "社会建构",
-  "Metadata": "元数据"
+  "Metadata": "元数据",
+  "Provenance": "来源原则",
+  "Accrual accounting": "权责发生制"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -22421,6 +22467,12 @@ const categorySongEditionFieldCodes = {
   ],
   "2ea9bef7-d69a-4aa8-86d0-339049dc298c": [
     "0322"
+  ],
+  "5d5ad98a-d6d2-4021-9dd3-55a11d377054": [
+    "0322"
+  ],
+  "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a": [
+    "0411"
   ]
 };
 
@@ -25678,7 +25730,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.430").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.431").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

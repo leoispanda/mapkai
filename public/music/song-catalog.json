@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 224,
+  "nextNumber": 226,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -2851,6 +2851,32 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "223 Blue Case Upstairs - MapKAI - Library information and archival studies - Metadata"
+    },
+    {
+      "id": "5d5ad98a-d6d2-4021-9dd3-55a11d377054",
+      "number": 224,
+      "numberLabel": "224",
+      "songName": "Turn the Picture Over",
+      "subjectName": "Library information and archival studies",
+      "canonicalSubjectName": "Library information and archival studies",
+      "conceptName": "Provenance",
+      "createdAt": "2026-12-11T07:36:13.779Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "224 Turn the Picture Over - MapKAI - Library information and archival studies - Provenance"
+    },
+    {
+      "id": "e2d61a5d-515d-4f9b-8e98-1c0f39eaaa2a",
+      "number": 225,
+      "numberLabel": "225",
+      "songName": "Fold the Other Two",
+      "subjectName": "Accounting and taxation",
+      "canonicalSubjectName": "Accounting and taxation",
+      "conceptName": "Accrual accounting",
+      "createdAt": "2026-12-11T07:36:13.780Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "225 Fold the Other Two - MapKAI - Accounting and taxation - Accrual accounting"
     }
   ]
 }
