@@ -112,2402 +112,2402 @@ export default {
   },
   "/concept-fables/0011-prerequisite-structure": {
     "zh": {
-      "title": "海图夹里的免修卡",
-      "description": "一名海图成绩出色、且通过基础免修测试的学生，在综合单独航行中发现：被训练分工长期代办的甲板基础，仍是高阶航行能否独立完成的一环。"
+      "title": "第一针没落下",
+      "description": "周荃明明踩下踏板，帆布上却只留下了一排针孔。原来有一步，练习时一直由同桌替她做。"
     },
     "en": {
-      "title": "The Exemption Card in the Chart Folder",
-      "description": "A student who excels at chart work and has passed a fundamentals exemption test discovers during a comprehensive solo voyage that the deck basics long handled for him by the training division of labor are still part of what makes advanced navigation possible on his own."
+      "title": "The First Stitch Never Formed",
+      "description": "Nora runs the sewing machine and finds only a row of holes. One step in setting it up has always been done by her classmate."
     }
   },
   "/concept-fables/0011-mastery-learning": {
     "zh": {
-      "title": "二十八秒",
-      "description": "新咖啡店开业前，阿岚因统一训练时刻表在一次表面合格后进入更复杂的连单任务，随后用拆分任务与重复证据定位压粉缺口，经过针对性纠正并按原标准反复验证后才继续后续训练。"
+      "title": "三张桌号",
+      "description": "只点了两杯拿铁，吧台却在做第三杯。沈檬得找出哪一步出了错，再用三张订单过一次关。"
     },
     "en": {
-      "title": "Twenty-Eight Seconds",
-      "description": "Before a new café opens, A-Lan moves into a more complex multi-order task after a single apparently successful attempt because everyone follows the same training timetable. By separating the task and gathering repeated evidence, the trainer later pinpoints a tamping gap; only after targeted correction and repeated checks against the original standard does A-Lan continue to the next stage of training."
+      "title": "Three Table Numbers",
+      "description": "Two lattes were ordered, but a third is already being made. Maya has to find the missed step and try again with three orders."
     }
   },
   "/concept-fables/0011-transfer-of-learning": {
     "zh": {
-      "title": "计时器响了以后",
-      "description": "新店开业早晨，一名西点师沿用在稳定厨房里可靠的二十分钟节奏，却逐渐发现同样的时间在新的温度与设备条件下已不再代表同样的面团状态。"
+      "title": "计时器响了",
+      "description": "计时器和从前一样响，第一盘点心却漏了油。罗茵得在新厨房重新判断什么时候能擀。"
     },
     "en": {
-      "title": "After the Timer Rang",
-      "description": "On the morning a new bakery opens, a pastry chef follows the reliable twenty-minute rhythm she learned in a stable kitchen, only to discover that the same amount of time no longer means the same state under different temperatures and equipment conditions."
+      "title": "When the Timer Rang",
+      "description": "The timer goes off as it always did. In a new bakery, Kate has to work out when the dough and butter are actually ready."
     }
   },
   "/concept-fables/0021-orthographic-mapping": {
     "zh": {
-      "title": "蓝线捆住的剪影本",
-      "description": "一名靠整词外形快速认地址的送花学徒，在业务固定包含多种手写订单后发现这种方法无法迁移，转而把字母、声音与已知词义连接起来。"
+      "title": "面包店门口那块纸板",
+      "description": "安岚认识取款机上的 CASH，却把面包店门口的手写小牌看成了另一回事。"
     },
     "en": {
-      "title": "The Silhouette Book Bound in Blue Thread",
-      "description": "A flower-delivery apprentice who recognizes addresses quickly by the overall shape of whole words finds that the method does not transfer once the business routinely includes handwriting from many different people, and begins linking letters and sounds to meanings he already knows."
+      "title": "The Sign Outside the Bakery",
+      "description": "Anna knows CASH on a machine. At the bakery she mistakes a handwritten sign and only finds out at the till."
     }
   },
   "/concept-fables/0021-number-sense": {
     "zh": {
-      "title": "十二个黑格",
-      "description": "洪水逼近粮仓时，一名搬运工先用八十加四十确定目标，再把散袋重组为五与十的可复核单位，为及时装船提供判断，并由最终逐袋点数确认。"
+      "title": "最后四排",
+      "description": "电影搬进室内，一百二十张票已经发了。爸爸数到一半被打断，小岚沿过道去数白胶带。"
     },
     "en": {
-      "title": "Twelve Black Squares",
-      "description": "As floodwater closes in on a granary, a porter first uses eighty and forty to define what is needed, then reorganizes loose sacks into checkable groups of five and ten so the boat can be loaded in time, with a final sack-by-sack count confirming the total."
+      "title": "Four More Rows",
+      "description": "The film has moved indoors, and 120 tickets are out. Dad loses count and Lena starts looking for strips of white tape."
     }
   },
   "/concept-fables/0021-functional-literacy": {
     "zh": {
-      "title": "只露出Q7的一折",
-      "description": "一名能准确校读并朗读整张燃料告示的印刷工，在真正代领物资时却没有把街区代码、日期、仓库、时段与凭证连成行动，直到他改变使用文件的方式。"
+      "title": "书就在里面",
+      "description": "图书馆说闭馆后也能取书，短信说书已到了。陈峤站在门外，却找不到能输进柜子的码。"
     },
     "en": {
-      "title": "A Fold Showing Only Q7",
-      "description": "A printer who can accurately proofread and read aloud an entire fuel notice still fails when he must actually collect supplies because he does not connect the district code, date, depot, time slot, and required documents into an action, until he changes the way he uses the document."
+      "title": "The Book Was Right Inside",
+      "description": "The library advertises after-hours pickup and a text says the atlas is ready. Daniel gets to the lockers and has no code."
     }
   },
   "/concept-fables/0031-metacognitive-regulation": {
     "zh": {
-      "title": "胸牌后的四十分钟",
-      "description": "一名博物馆见习讲解员发现，反复超时并不是因为讲稿太长，而是她总把“观众可能没听懂”的感觉直接变成继续解释；直到她让预测、证据和检查点真正改变下一步动作。"
+      "title": "那六双手套",
+      "description": "游客一皱眉，宁岚就多讲一点。下一团出发前，她换了个办法判断什么时候该继续。"
     },
     "en": {
-      "title": "Forty Minutes Behind the Badge",
-      "description": "A trainee museum guide discovers that her repeated overruns are not caused by an overly long script, but by turning the feeling that “the visitors may not have understood” directly into more explanation—until predictions, evidence, and checkpoints begin to change what she does next."
+      "title": "The Six Pairs of Gloves",
+      "description": "Nora explains more whenever a visitor frowns. Before the next tour she decides to check a different way."
     }
   },
   "/concept-fables/0031-self-efficacy": {
     "zh": {
-      "title": "绿灯亮起以前",
-      "description": "一名已经具备播报基本技能、却总避开真实麦克风的见习站务员，通过一系列可核验的现场完成记录，逐步更新自己对“我能不能在现场把它做完”的判断。"
+      "title": "话筒还在手里",
+      "description": "余南在练习室总能播完，真开麦却被一声对讲机打断。再有声音打断她时，她还握着话筒。"
     },
     "en": {
-      "title": "Before the Green Light Comes On",
-      "description": "A trainee station worker who already has the basic skills for announcements but keeps avoiding the real microphone gradually updates her judgment of “Can I finish this live?” through a series of verifiable on-the-job completions."
+      "title": "She Still Had the Microphone",
+      "description": "Mia never struggles in practice, but a radio call breaks her first live announcement. The next time a sound interrupts her, she keeps hold of the microphone."
     }
   },
   "/concept-fables/0031-deliberate-practice": {
     "zh": {
       "title": "最后八厘米",
-      "description": "一名裁缝学徒发现，整件裙子做得越来越快，却没有让隐形拉链的最后八厘米变平；她于是把最弱的一小段从熟练流程中拆出来，让每次反馈都能直接改变下一次动作。"
+      "description": "第十四条裙子的拉链和第一条一样鼓。舒兰让师傅单独计了最后八厘米的时间。"
     },
     "en": {
-      "title": "The Last Eight Centimeters",
-      "description": "A tailoring apprentice finds that making whole skirts faster does not make the last eight centimeters of an invisible zipper lie flat, so she removes that weakest segment from the familiar routine and makes every piece of feedback change the next attempt directly."
+      "title": "The Last Eight Centimetres",
+      "description": "The fourteenth skirt puckers like the first. Nora asks how long she spends on the last eight centimetres of the zip."
     }
   },
   "/concept-fables/0111-constructivist-learning": {
     "zh": {
       "title": "转不过去的书架",
-      "description": "门洞明明比书架宽，安宁的判断却在转角处失效。周老师没有让她随便试，而是给出可观察、可记录的办法，让她用证据重画“能通过”到底意味着什么。"
+      "description": "书架比门窄两厘米，却过不了拐角。安宁在纸上重新走了一遍。"
     },
     "en": {
-      "title": "The Bookshelf That Wouldn't Make the Turn",
-      "description": "The doorway is clearly wider than the bookshelf, yet Anning's conclusion fails at the corner. Instead of letting her keep trying at random, Teacher Zhou gives the group a way to make their movement visible and recordable, so that evidence can change what “it will fit” actually means."
+      "title": "The Bookcase That Wouldn’t Turn",
+      "description": "The bookcase is two centimetres narrower than the doorway and still will not turn. Anna traces its path on paper."
     }
   },
   "/concept-fables/0111-formative-assessment": {
     "zh": {
-      "title": "关上窑门以前",
-      "description": "小禾收到的成品判断一直准确，却总在杯子已经无法修改以后才到来。当可检查的接缝证据在统一交件截止前出现，她第一次能让证据改变下一步动作，即使第五只杯子因此赶不上集市。"
+      "title": "第五张价签",
+      "description": "小禾给第五只杯子写好了价签，陈老师却借她一根切泥线，先让她看两块剩泥里面。"
     },
     "en": {
-      "title": "Before the Kiln Door Closes",
-      "description": "Xiaohe’s finished cups are judged accurately, but too late for repairs. A test joint gives her evidence she can act on before submission, even though the fifth cup will miss the fair."
+      "title": "The Fifth Price Tag",
+      "description": "The fifth cup already has a price tag. Then the teacher asks her to cut through two scraps of clay she has just joined."
     }
   },
   "/concept-fables/0111-cognitive-load": {
     "zh": {
-      "title": "开门前的七件事",
-      "description": "同样七件开放日前的差事，阿久第一天越背越乱；第二天任务一点没少，只是未完成的信息不再全部挤在脑子里。"
+      "title": "蓝壶还是白壶",
+      "description": "第一次值早班，茶壶的问题打断了阿久接投影。第二天，他用一张卡把动作接回来。"
     },
     "en": {
-      "title": "Seven Things Before the Doors Open",
-      "description": "The same seven opening-day tasks overwhelm Ajiu on the first day; on the second, none of the work disappears, but the unfinished information no longer has to stay in his head all at once."
+      "title": "The Blue Pot or the White One?",
+      "description": "A question about a teapot makes Ben lose track of the projector. On his next opening shift, a card helps him get back to it."
     }
   },
   "/concept-fables/0112-play-based-learning": {
     "zh": {
-      "title": "纸箱公交站",
-      "description": "林老师为了开放日把孩子的公交游戏整理成固定路线和练习，秩序有了，游戏却停了。她随后保留孩子自己的目的地和选择，只用环境与问题支持他们把游戏继续下去。"
+      "title": "我去诊所！",
+      "description": "两辆椅子车发的是一样的白票。朵朵想去诊所，却听见前头喊公园到了。"
     },
     "en": {
-      "title": "The Cardboard Bus Stop",
-      "description": "To prepare for an open day, Teacher Lin turns the children’s bus game into a fixed route with exercises. The room becomes orderly, but the game stops. She then keeps the children’s own destinations and choices, using only the environment and questions to support them in carrying the game forward."
+      "title": "I’m Going to the Clinic!",
+      "description": "Both pretend buses have blank tickets. Lily is going to the clinic and hears the driver announce the park."
     }
   },
   "/concept-fables/0112-joint-attention": {
     "zh": {
-      "title": "窗外那根细线",
-      "description": "周五观课前，许老师越想把小默拉回图卡，互动越少；直到她开始跟随他的指向，也让他跟随自己的指向，两人才真正把注意协调到同一件正在发生的事上。"
+      "title": "窗外的红线",
+      "description": "小默指了三次窗外，许老师却一直在问图卡。直到她站到窗边，才看见那一小截红毛线。"
     },
     "en": {
-      "title": "The Thin Line Outside the Window",
-      "description": "Before Friday’s observation, Teacher Xu finds that the harder she tries to pull Xiaomo back to the picture cards, the less interaction there is. Only when she begins to follow his pointing—and lets him follow hers—do they start coordinating attention around the same unfolding event."
+      "title": "The Red Yarn Outside",
+      "description": "Eli keeps pointing outside, while Ms Miller is asking about the picture card. When she follows his point, she catches sight of a piece of red yarn."
     }
   },
   "/concept-fables/0112-emergent-curriculum": {
     "zh": {
       "title": "雨后那条粉笔河",
-      "description": "一场雨只是起点；真正改变“形状周”的，是孩子们关于排水的问题跨天持续，并且每一次新的发现都具体改变了周老师下一步准备的材料、规则和评价。"
+      "description": "纸船被雨水推下排水口。孩子第二天又回到泥印旁，想知道叶子把洞盖住以后会怎样。"
     },
     "en": {
       "title": "The Chalk River After the Rain",
-      "description": "The rain is only the starting point. What truly changes Shape Week is that the children’s questions about drainage continue across several days, and each new finding directly shapes what Teacher Zhou prepares, constrains, and assesses next."
+      "description": "A paper boat goes down the drain. The next day the children come back to the muddy line with a question about a leaf."
     }
   },
   "/concept-fables/0113-teacher-noticing": {
     "zh": {
-      "title": "页边那架小梯子",
-      "description": "检查前，林老师差点把瑞安页边的小图当成杂乱裁掉；一次量丝带的现场，让那几道线从背景变成需要继续观察、而不是立刻下结论的线索。"
+      "title": "别剪那架梯子",
+      "description": "瑞安请老师别剪页边那架小梯子。她听过两道题的理由，才知道他每次是怎么数长度的。"
     },
     "en": {
-      "title": "The Little Ladder in the Margin",
-      "description": "Before an inspection, Teacher Lin nearly trims away a small repeated drawing in Rui’an’s workbook as untidy clutter. A ribbon-measuring moment turns those lines into a clue that needs further checking rather than an immediate conclusion."
+      "title": "Don’t Cut Off the Little Ladder",
+      "description": "Ryan asks his teacher not to cut off a little ladder he drew. Listening to two answers reveals how he actually measures."
     }
   },
   "/concept-fables/0113-inclusive-pedagogy": {
     "zh": {
       "title": "地图从墙上下来以后",
-      "description": "顾老师原本用三张小桌认真提供帮助，却让三名学生的判断很少进入全班路线任务；真正的变化不是多添了几种工具，而是共同任务被重新设计后，他们能够参与、影响结果，同时继续获得需要的个别支持。"
+      "description": "两个孩子手里都有校园图，却没法一起选一条无台阶路线。直到那张大图从墙上下来。"
     },
     "en": {
       "title": "After the Map Came Down from the Wall",
-      "description": "Teacher Gu has thoughtfully provided three separate support tables, but the students’ judgments rarely enter the class’s shared route-planning task. The real change comes not from adding more tools, but from redesigning the common task so they can participate, influence the outcome, and still receive the individual support they need."
+      "description": "Two children have maps and still cannot plan a step-free route together. Then the big map comes down from the wall."
     }
   },
   "/concept-fables/0113-classroom-routines": {
     "zh": {
       "title": "铃响以后，谁先动",
-      "description": "孩子们每件事都会做，换课时却总挤成一团；公开课前，程老师终于不再催速度，而是让全班练出一套谁都能接上的转换常规。"
+      "description": "美术课一结束，端杯子的和送画的孩子就堵在过道上。再练一次，他们发现得先挪东西。"
     },
     "en": {
-      "title": "Who Moves First After the Bell",
-      "description": "The children can do every task on its own, yet every lesson change turns into a tangle. Before an observed lesson, Teacher Cheng finally stops pushing for speed and helps the class build a transition routine that anyone can follow."
+      "title": "Who Moves First After the Bell?",
+      "description": "As art ends, children carrying cups and paintings meet in a narrow aisle. When they replay it, they find something that needs to move."
     }
   },
   "/concept-fables/0114-pedagogical-content-knowledge": {
     "zh": {
       "title": "影子末端的太阳",
-      "description": "学生能背对规则、也能照着模型摆对，独立做日晷时却把太阳放回影子末端；严老师必须找到那个“会答却没懂”的具体误解。"
+      "description": "小舟照老师的样子能放对太阳，自己摆又放到影子尾巴。严老师改用一张还没有影子的白纸。"
     },
     "en": {
       "title": "The Sun at the End of the Shadow",
-      "description": "Students can recite the rule correctly and arrange the model when shown how, yet when they build a sundial independently they put the sun back at the end of the shadow. Teacher Yan has to uncover the specific misconception behind being able to answer without understanding."
+      "description": "Noah places the sun correctly when he copies his teacher, then puts it back at the shadow’s tip. She gives him a blank sheet with no shadow yet."
     }
   },
   "/concept-fables/0114-misconception-diagnosis": {
     "zh": {
       "title": "苹果押在重球旁",
-      "description": "全班都会写对“同加速度”，阿洛却把午饭的苹果押在较重的球上。苏老师不把一次下注当作诊断，而是让预测和理由在一组对照中逐渐显形。"
+      "description": "阿洛拿苹果押重球先落。两声闷响太近，老师换成了同一张纸的两种落法。"
     },
     "en": {
-      "title": "The Apple Beside the Heavy Ball",
-      "description": "The class can all write the accepted statement about equal acceleration, yet A-Luo still bets his lunch apple on the heavier ball. Teacher Su does not treat one wager as a diagnosis; she lets predictions and reasons become visible across a sequence of classroom comparisons."
+      "title": "The Apple Beside the Heavier Ball",
+      "description": "Owen bets an apple on the heavier ball. When two impacts are too close to tell apart, the teacher drops the same piece of paper two ways."
     }
   },
   "/concept-fables/0114-disciplinary-literacy": {
     "zh": {
       "title": "那条太顺的标题",
-      "description": "三名实习教师都能把旧材料概括得一模一样，却没人肯替那个顺滑的结论签字；问题不在有没有读懂，而在不同学科怎样判断“这算不算证据”。"
+      "description": "十八分钟后就要交头版。新标题指着一家工厂，编辑却找不到哪张纸能证明那个“把”字。"
     },
     "en": {
-      "title": "The Headline That Was Too Neat",
-      "description": "Three trainee teachers can summarise the old materials in almost exactly the same way, yet none will sign off on the smooth conclusion. The issue is not whether they understood the documents, but how different disciplines decide what counts as evidence."
+      "title": "The Headline That Came Too Easily",
+      "description": "Eighteen minutes before deadline, the headline blames a factory. The editor cannot find a record that supports the claim."
     }
   },
   "/concept-fables/0211-montage": {
     "zh": {
       "title": "二十七号袋",
-      "description": "交片前，阿澈必须把一场无对白的关店戏剪明白：店员为什么已经锁门，却又把门打开。同样的素材没有换表情，只通过订单号镜头的可见性、顺序和时长，就让观众更容易建立“骑手来取27号袋”的关系，同时仍保留对人物情绪的不同理解。"
+      "description": "门已经打烊落锁，短片里的店员却又去开门。阿澈得让观众早一点看清两个二十七。"
     },
     "en": {
-      "title": "Bag No. 27",
-      "description": "Before the submission deadline, A-Che has to make a dialogue-free closing scene readable: why does the clerk unlock the door after the shop is already closed? The expression never changes; instead, the visibility, order, and duration of the order-number shots make it easier for viewers to connect the courier with Bag No. 27, while still leaving room for different readings of the clerk’s mood."
+      "title": "Bag Twenty-Seven",
+      "description": "The shop is already locked, then the clerk opens it again. Alex has to let viewers see two matching numbers sooner."
     }
   },
   "/concept-fables/0211-diegetic-sound": {
     "zh": {
       "title": "街角之后的四个音",
-      "description": "宁佳要让观众先听见门后的排练，又不让同一段钢琴在人物走出剧场后像贴在她身上一样继续。一次“她是不是戴着耳机”的试听误解，迫使她重新处理从排练室、走廊、大厅到街道的空间连续性，并为片尾重新出现的四个音留出清楚的断点。"
+      "description": "人走到了街上，琴声还像在她耳边。宁佳把同一段四音录音放进了两个不同的位置。"
     },
     "en": {
-      "title": "The Four Notes After the Street Corner",
-      "description": "Ning Jia needs the audience to hear the rehearsal behind a closed door without making the same piano phrase seem physically attached to the character after she leaves the theatre. A test listener’s “Is she wearing headphones?” forces her to rebuild the spatial continuity from rehearsal room to corridor, lobby, and street, then create a clear break before the four notes return at the end."
+      "title": "Four Notes Around the Corner",
+      "description": "The character is already outside, but the piano still sounds close. Sophie gives the same four notes two different roles."
     }
   },
   "/concept-fables/0211-framing": {
     "zh": {
       "title": "十五秒里的工具箱",
-      "description": "十五秒短片已经剪到音乐点上，负责人却问：“这里怎么像在抢箱子？”林岚今晚就得交片。"
+      "description": "十五秒的回顾片里，一只手伸出画框，看着像在抢箱子。林岚找到另一机位，才看清那只手挡住了什么。"
     },
     "en": {
       "title": "The Toolbox in Fifteen Seconds",
-      "description": "The fifteen-second clip is already cut to the music when the coordinator asks, “Why does this look like they’re fighting over the toolbox?” Lin Lan has to deliver it tonight."
+      "description": "A hand goes out of frame in a fifteen-second recap. It looks like a fight over a toolbox until Mia sees what the second hand was stopping."
     }
   },
   "/concept-fables/0212-affordance": {
     "zh": {
       "title": "那只绿色拉环",
-      "description": "开放前，小然必须展开最后一辆展车才能挂上自己组的版画。绿色箭头让她知道从哪里、往哪边操作，却没有解决薄手柄难抓的问题；只有在可调搭扣保持可靠锁闭的前提下改变抓握方式和预紧，她才真正能完成这个动作。"
+      "description": "小然明明照着绿箭头拉，展板还是打不开。陆遥看她拎起装画的布袋，发现了另一种抓法。"
     },
     "en": {
       "title": "The Green Pull Loop",
-      "description": "Before opening time, Xiaoran has to unfold the last display cart so her group can hang its prints. A green arrow tells her where and in which direction to act, but it does not solve the problem of a thin handle that is hard to grip. Only when the gripping method and preload are changed within the adjustable latch’s reliable locking range can she actually perform the action."
+      "description": "Nora follows the green arrow and still can’t open the display panel. Then Ben sees how she lifts her bag of prints."
     }
   },
   "/concept-fables/0212-ergonomics": {
     "zh": {
       "title": "四点前的按扣",
-      "description": "二十四件舞台夹克等着四点装车。熟练的乔岚短暂休息后确实恢复了一阵，但同一批按扣继续做下去又开始费力；她给台式压机装上适配同批按扣的模具后完成余量。故事把变化落在工具交互上，同时保留休息、熟悉和节奏等其他可能影响。"
+      "description": "手钳补一颗扣子很顺手。四点前要压完二十四件夹克，乔岚却开始用两只手捏钳柄，布也跟着跑了。"
     },
     "en": {
       "title": "The Snaps Before Four",
-      "description": "Twenty-four stage jackets have to be loaded by four. After a short break, the experienced Qiao Lan does recover for a while, but the same batch of snaps soon becomes difficult again; she then fits a bench press with dies made for the same batch and finishes the remaining work. The story places the change in the interaction with the tool while still leaving room for rest, familiarity, pace, and other influences."
+      "description": "Hand pliers are handy for a repair. With twenty-four jackets due by four, Claire needs both hands to close them and has none left to steady the cloth."
     }
   },
   "/concept-fables/0212-design-constraints": {
     "zh": {
       "title": "装车前的拱门",
-      "description": "巡演木偶剧团的拱门既要装进车、两人十五分钟搭完，又要让观众看到连续的正面。岑宁重新量车门、追查要求来源、做纸样并试搭，最后留下五件可运输硬构件；第二次搭建和拆台还直接改变了装车次序。"
+      "description": "拱门装不进面包车，缩窄又让两个木偶撞了耳朵。岑宁找到了写下“整块”那句话的人。"
     },
     "en": {
       "title": "The Arch Before Loading",
-      "description": "The touring puppet company’s arch has to fit through the van door, be assembled by two people within fifteen minutes, and still look continuous from the audience. Cen Ning remeasures the vehicle, traces where each requirement came from, builds a paper mock-up, and tests assembly. The result is five transportable rigid pieces, and the second assembly and teardown directly change the loading order."
+      "description": "The arch won’t go into the van, and making it narrower makes the puppets bump ears. Nina traces the instruction to make it in one piece."
     }
   },
   "/concept-fables/0213-visual-hierarchy": {
     "zh": {
       "title": "入口那块夜场板",
-      "description": "夜场开门前，入口志愿者小陶总要从同一块板上找“几点、几楼、末班车”。罗青没有删掉原有活动内容，而是重新安排时间、活动名、楼层和交通的位置与显著程度；开门后，未参与测试的访客也从不同入口完成了查找。"
+      "description": "小陶一眼看见了七点半，却念成隔壁那场的楼层。入口板需要帮她把目光带到同一场的下一条信息。"
     },
     "en": {
       "title": "The Entrance Board for Museum Night",
-      "description": "Before the evening opening, entrance volunteer Xiao Tao keeps having to search the same board for “what time, which floor, and the last shuttle.” Luo Qing does not remove the original activity content. Instead, she reorganizes the positions and visual emphasis of times, activity names, floors, and transport information. After the doors open, visitors who did not take part in testing also find information through different entry points."
+      "description": "Bea spots seven-thirty at once and still reads the floor from the next listing. The entrance board needs to help her find the next piece of information."
     }
   },
   "/concept-fables/0213-negative-space": {
     "zh": {
       "title": "椅背旁那块米白",
-      "description": "阿岚要在三点前印完八十张舞蹈节封面。人物细节越补越清楚，动作却仍粘成一团；她先在重复试印上用白色遮盖可逆地比较几块负形，发现手臂内侧挖得过宽会破坏腰线，再把确认后的形状转回木版正式落刀。"
+      "description": "舞者的后腿和椅脚印成了一团，鞋带刻深也没用。阿岚在两张试印上从白的地方找办法。"
     },
     "en": {
       "title": "The Off-White Shape Beside the Chair Back",
-      "description": "A-Lan has to finish eighty dance-festival program covers by three. The more clearly she refines the figure and chair, the more the movement seems to merge together. Before cutting the woodblock again, she uses opaque white gouache on duplicate proofs to compare several negative shapes reversibly, discovers that making the inner-arm gap too wide breaks the waist, and only then transfers the chosen shapes back to the block."
+      "description": "The dancer’s leg and the chair leg print as one shape. Anna tries two different shapes of white on spare proofs of the same block."
     }
   },
   "/concept-fables/0213-medium-specificity": {
     "zh": {
       "title": "站台屏没有第一页",
-      "description": "齐羽要把十四页折页书转成二十四秒地铁长屏作品。工作室里从零秒看，逐页版本仍像一本完整的书；第一次到站台，她发现即使没有文字，乘客从中途加入时也只会撞上被截开的蓝线和某一页场景。第二次现场测试又继续改变远距离细节与文字时机。"
+      "description": "折页书里的蓝线一路连着。搬到站台屏，男孩才刚看见它，整页就换掉了。"
     },
     "en": {
       "title": "The Platform Screen Has No First Page",
-      "description": "Qi Yu has to adapt a fourteen-page accordion book into a twenty-four-second work for a subway platform screen. From zero seconds in the studio, the page-by-page version still feels like a complete book. At the station, however, she finds that even when there is no text on screen, passengers who join midway encounter a broken blue line and isolated scenes. A second station test then changes the treatment of distant detail and the timing of text."
+      "description": "The blue line runs through the whole accordion book. On the platform screen, a boy has barely seen it when the whole page cuts away."
     }
   },
   "/concept-fables/0214-tacit-knowledge": {
     "zh": {
       "title": "推子旁的第三遍",
-      "description": "小乔第一次独立守完整场朗读演出。通道表让她接对设备、守住基础位置和进出提示，但演员转离话筒时她总补得太晚；何闻在赶去主厅前用示范、回放、换位监听和再次操作帮她校准。正式联排里速度和距离又变了，她只能重新听和判断，仍留下一处晚半拍。"
+      "description": "小乔的表上写清了推子的位置。演员一边转身一边说话，她还是得听出声音什么时候真的退下去。"
     },
     "en": {
       "title": "The Third Pass at the Mixing Console",
-      "description": "Qiao is running a full spoken-word performance on her own for the first time. The channel sheet lets her connect the system correctly, hold baseline positions, and follow entry and exit cues, but she still compensates too late when the actor turns away from the microphone. Before hurrying to the main hall, He Wen uses demonstration, playback, changes of listening position, and another attempt to help her calibrate. During the full run, the actor changes speed and distance again, so she has to listen and judge afresh—and still leaves one half-beat-late moment marked with a triangle."
+      "description": "Jo has a mark for the fader position. When the actor speaks during a turn, she still has to hear when his voice actually begins to recede."
     }
   },
   "/concept-fables/0214-material-affordance": {
     "zh": {
       "title": "灯罩上的三道卡口",
-      "description": "书展开幕前，闻予必须在四点前装好十二只阅读灯罩。纸模型的六角折面本来成立，但场地方已确认使用的阻燃级0.8毫米半透明聚丙烯片在锐折后会回弹、发白；同一片材绕过已接吊线时形成的卷曲和重叠，又让三组插接卡口成为可行结构。"
+      "description": "纸灯罩能折出六个角，半透明片一松手就弹开。老周拿边料绕到灯旁，两条边在他手里搭了起来。"
     },
     "en": {
       "title": "Three Fastenings on the Lampshade",
-      "description": "Before the book fair opens, Wen Yu has to install twelve reading lampshades by four. The hexagonal folds work in the paper model, but the specified flame-retardant 0.8 mm translucent polypropylene springs back and turns white at sharp folds. When the same sheet is wrapped around the prewired suspension cables, its ability to curve and overlap makes three tab-and-slot fastenings a workable structure."
+      "description": "The paper lampshade holds six sharp corners. The translucent sheet springs open until Tom curves an offcut around the side of the light."
     }
   },
   "/concept-fables/0214-iterative-craftsmanship": {
     "zh": {
       "title": "摊开以后还会合上的书",
-      "description": "周末写生课已经满员，叶欣周五六点前必须交出十八本速写本。第一本蓝封样书在常规桌面检查里确实能平摊，却在膝上绘画、湿画和反复翻页中依次暴露新的使用问题；第一本正式灰封书验证结构后计入十八本，周末回流的使用痕迹只成为下一批继续观察的依据。"
+      "description": "蓝封样书在桌上摊得开，到了长椅上却咬住了林栎的拇指，右下角还留下一块铅笔灰。"
     },
     "en": {
       "title": "The Book That Would Not Stay Open",
-      "description": "A weekend urban-sketching class is full, and Ye Xin has to deliver eighteen sketchbooks by six on Friday. The first blue-cover prototype genuinely meets the usual flat-opening requirement on a table, but new issues emerge in sequence through lap drawing, wet media, repeated front-and-back page turning, and a full class. The first gray-cover production book counts as one of the eighteen; feedback from weekend use becomes evidence only for the next batch."
+      "description": "A blue sample book lies flat on the workbench. On Ruth’s lap it needs her thumb to hold it down, leaving a grey smear."
     }
   },
   "/concept-fables/0215-entrainment": {
     "zh": {
       "title": "转身之后还要接回第一拍",
-      "description": "九十秒双人节目里，转身后还有八拍。若宁的脚步越跳越落在鼓声后面，两人得把这一段接过去。"
+      "description": "两个人单练都稳，合起来鼓声和鞋跟却越隔越开。转身后，他们想在不停下来的情况下重新对齐。"
     },
     "en": {
       "title": "After the Turn, Back to the First Beat",
-      "description": "There are eight beats after the turn in the ninety-second duet. Ruoning’s steps keep falling behind the drum, and the two performers have to get through that passage."
+      "description": "The drummer and dancer both feel steady alone. Together the drum and heel drift apart, and they have to find each other again after a turn."
     }
   },
   "/concept-fables/0215-tension-and-resolution": {
     "zh": {
       "title": "第八拍没有落下",
-      "description": "开放预演前，安愉刚把双人段落第四次穿越改成跨过第八拍的悬停，旧配乐却仍在前三次相同的位置落下木块声。删滚奏没有解决提前收束，彻底拿掉木块又失去熟悉关系的完成点；最后陆森保留前三次参照，只把第四次那一声延到真实接腕。"
+      "description": "木块在第八拍响了，脚却还在半空。陆森试过删掉那一声，也试过只换一个拍子。"
     },
     "en": {
       "title": "The Eighth Beat Does Not Land",
-      "description": "Before the open preview, An Yu has just changed the fourth crossing of a duet into a suspension that carries past the eighth beat, while the old music still places the same woodblock note where it landed in the first three crossings. Thinning the electronic roll does not remove the premature sense of closure; removing the fourth woodblock entirely removes the familiar completion point. Lu Sen therefore keeps the first three references and delays only the fourth hit until the wrist catch actually happens."
+      "description": "The woodblock sounds on beat eight with a foot still in the air. Sam tries leaving out the strike and then simply moving it to a new count."
     }
   },
   "/concept-fables/0215-ensemble-coordination": {
     "zh": {
       "title": "最后四小节谁先动",
-      "description": "录音棚五点清场，弦乐三重奏只有三次完整录音机会。最后四小节一放宽，小提琴要保住旋律长线、中提琴要托住内声部、大提琴又不能过早撤掉低音。第一次明显抬弓提示让所有人一起收早；后来第二条完整轨里低音临时多留了一点，另外两人当场接住了这个变化。"
+      "description": "录音里，小提琴拖着长音，大提琴却先断了。三个人试过把手势做大，后来得听见对方怎样收。"
     },
     "en": {
       "title": "Who Moves First in the Last Four Bars",
-      "description": "The studio closes at 5:00, and the string trio has only three full takes left. As the last four bars broaden, the violin needs to sustain the melodic line, the viola must support the inner voice, and the cello cannot withdraw the bass too early. The first obvious bow-lift cue makes everyone release too soon; later, in the second full take, the cello holds the bass slightly longer without prior agreement, and the other two players adjust to it in real time."
+      "description": "The violin is still playing when the cello drops out of the recording. A bigger signal does not help the trio hear how each part is ending."
     }
   },
   "/concept-fables/0221-sacred-and-profane": {
     "zh": {
-      "title": "周六下午的长桌",
-      "description": "社区中心下午一点封厅布置，三点追思礼开始、五点结束，晚餐组五点二十分进场、六点开饭。阿勤和敏雅围着同一张长桌安排工具、白布、照片、花、窄线和餐盘；随着念名仪式开始和结束，整张桌周围可接受的动作被建立，又逐项撤回。"
+      "title": "空着的桌角",
+      "description": "艾米端着盘子进大厅。长桌的一头明明还空着，外公却把她叫住了。"
     },
     "en": {
-      "title": "The Long Table on Saturday Afternoon",
-      "description": "At 1:00, the community center closes for setup; the memorial begins at 3:00 and ends at 5:00, the dinner team enters at 5:20, and dinner starts at 6:00. A-Qin and Minya organize tools, a white cloth, family photographs, flowers, a narrow floor line, and dinner plates around the same long table. As the reading of names begins and ends, the actions considered acceptable around the table are established and then withdrawn one by one."
+      "title": "The Empty End of the Table",
+      "description": "Emma brings a stack of plates into the hall. There’s plenty of room at one end of the long table, but Grandpa calls her back."
     }
   },
   "/concept-fables/0221-theological-hermeneutics": {
     "zh": {
-      "title": "那张写着“彼此等候”的卡片",
-      "description": "堂区六点十五分必须开饭，六名食物银行志愿者六点三十五分才能到，七点半还有晚祷。玛尔塔和托马斯都不想让晚到的人被落下：一个坚持全体等候，一个主张先开饭并留餐。重读林前11章和十年前记录后，他们改变的不是经文，而是当前堂区如何把“彼此等候（林前11:33）”落实成共同用餐。"
+      "title": "今晚等谁？",
+      "description": "堂区的卡片上写着「彼此等候」。三个人赶不上开饭，玛尔塔和托马斯各有一个办法。"
     },
     "en": {
-      "title": "The Card That Says “Wait for One Another”",
-      "description": "The parish meal has to begin at 6:15, six food-bank volunteers cannot arrive until 6:35, and evening prayer begins at 7:30. Marta and Thomas both want to avoid leaving late arrivals outside the shared meal: she favors waiting for everyone, while he proposes starting on time and holding food. After rereading 1 Corinthians 11 and checking records from ten years earlier, they do not change the text; they change how this contemporary parish applies “Wait for one another (1 Cor. 11:33)” to its common meal."
+      "title": "Who Are We Waiting For?",
+      "description": "A card in the parish hall says “Wait for one another.” Three people will miss the start of dinner, and Marta and Thomas have different ideas about what to do."
     }
   },
   "/concept-fables/0221-theodicy": {
     "zh": {
-      "title": "删掉“为了”的那一行",
-      "description": "一张问答卡即将送印，提问的父亲却要求删去女儿受苦的解释。问题可以留下，那句话该怎样改？"
+      "title": "水退以后",
+      "description": "洪水退了，邻居送来一袋热早饭。小真和姨妈都很感激，可她们还有一个问题没想通。"
     },
     "en": {
-      "title": "Delete the Line with “So That”",
-      "description": "A handout is almost ready for the printer when the father who submitted the question asks for an explanation of his daughter’s suffering to be removed. The question can stay. What should replace that sentence?"
+      "title": "After the Water Went Down",
+      "description": "The water has gone down and a neighbor brings a bag of hot breakfast. Jane and her aunt are grateful, and there’s a question they still can’t answer."
     }
   },
   "/concept-fables/0222-source-criticism": {
     "zh": {
-      "title": "那间仓库该写成什么",
-      "description": "下午四点展签就要送印，唐茵还没找到“临时诊所”四个字的依据；排版同事正在等她确认。"
+      "title": "仓库门里有什么",
+      "description": "镇展馆要给洪水中的仓库照片换展签。旧说明写着“临时诊所”，唐茵想知道当年的人在门口等什么。"
     },
     "en": {
-      "title": "What Should the Label Say About That Warehouse?",
-      "description": "The exhibit label goes to print at four, but Tang Yin has not yet found grounds for the words “temporary clinic.” The layout editor is waiting for her answer."
+      "title": "What Was Inside the Warehouse?",
+      "description": "The town museum needs a new caption for a photo of a warehouse during the flood. The old caption says “Temporary Clinic.” Ellen wants to know what the people at the door were waiting for."
     }
   },
   "/concept-fables/0222-stratigraphy": {
     "zh": {
-      "title": "五个编号该怎样连",
-      "description": "探沟第二天就要盖上保护层。钱瑜的关系图还空着，一块陶片的类型判断又与眼前的坑边界对不上。"
+      "title": "半条蓝鱼",
+      "description": "许晴找鱼尾巴的时候，发现后院的白石子到一根烂木柱旁就断了。"
     },
     "en": {
-      "title": "How Should the Five Contexts Be Linked?",
-      "description": "The trench will be covered tomorrow. Qian Yu’s relationship diagram is still blank, and the provisional type of one sherd seems at odds with the pit boundary before her."
+      "title": "Half a Blue Fish",
+      "description": "While looking for the rest of a painted fish, Nell notices that the line of white gravel in the yard breaks off at a rotten fence post."
     }
   },
   "/concept-fables/0222-historical-contingency": {
     "zh": {
       "title": "侧巷那扇绿门",
-      "description": "老自行车店要改入口，女儿从铁盒里翻出两份旧图。今天熟悉的绿门，当年是怎么留下来的？"
+      "description": "老林喜欢朝大街开门。三十多年后，来店里打气的人都知道该往侧巷找那扇绿门。"
     },
     "en": {
-      "title": "The Green Door in the Side Alley",
-      "description": "The old bicycle shop needs an accessible entrance. In a metal box, the owner’s daughter finds two original plans. How did the familiar green door become the one everyone uses?"
+      "title": "The Green Door in the Alley",
+      "description": "Frank had his heart set on a door onto the main street. More than thirty years later, anyone stopping in for air knows to look for the green door in the alley."
     }
   },
   "/concept-fables/0223-reflective-equilibrium": {
     "zh": {
-      "title": "那张蓝卡要不要留下",
-      "description": "展览开幕前，保育员要决定一张观众写过的蓝卡是否留下。旧照片改了她的想法，却没有替她作决定。"
+      "title": "第一排的三件外套",
+      "description": "露天电影快开场了。岑岑伸手去收椅背上的外套，旁边的小男孩却问，她会不会连他这把椅子也收走。"
     },
     "en": {
-      "title": "Should the Blue Card Stay?",
-      "description": "Before an exhibition opens, a conservator must decide whether to leave a visitor’s handwritten blue card in place. Old photographs change her understanding, but they do not make the decision for her."
+      "title": "Three Jackets in the Front Row",
+      "description": "The outdoor film is about to start. Mia reaches for a jacket draped over a chair, and the boy beside it asks what will happen to his seat if he gets up."
     }
   },
   "/concept-fables/0223-moral-luck": {
     "zh": {
-      "title": "第三条绑带没有用上",
-      "description": "社区科学展撤场时，两辆手推车同时经过门槛，只有一边的展板撞坏了借来的投影仪。维修有了归属，关于‘谁更可靠’的说法也随之分开。"
+      "title": "两只杯子都在桌边",
+      "description": "两个人都把茶杯搁在桌边。猫从窗帘后面蹿出来以后，妈妈只叫其中一个人以后别再收借来的东西。"
     },
     "en": {
-      "title": "The Third Strap Was Never Used",
-      "description": "During teardown at a community science fair, two carts cross the same threshold together, but only one load damages the borrowed projector. The repair work finds an owner, and so does a new story about who can be trusted."
+      "title": "Both Cups Were at the Edge",
+      "description": "Both players leave their tea at the edge of the table. After the cat shoots out from behind the curtain, Mum trusts only one of them to look after borrowed things."
     }
   },
   "/concept-fables/0223-validity-and-soundness": {
     "zh": {
       "title": "那只碗先别打印标签",
-      "description": "开放日只剩一天，浅口碗的纸标签掉了。阿澄把窑号填进草稿，准备打印时，又看见另一只杯子。"
+      "description": "歪口碗的小纸签掉了。阿澄靠碗底的粉笔印猜了一个窑号，何师傅刚拿来的杯子上也有同样的印。"
     },
     "en": {
-      "title": "Don’t Print the Label for That Bowl Yet",
-      "description": "With one day left before the open house, the shallow bowl has lost its paper label. A-Cheng drafts the kiln number, then notices another cup before printing."
+      "title": "Hold That Label",
+      "description": "The tag on a lopsided bowl goes missing. Clara guesses the kiln number from a chalk mark, then looks at the base of a cup Ben has brought over."
     }
   },
   "/concept-fables/0231-comprehensible-input": {
     "zh": {
       "title": "还要再晾一会儿",
-      "description": "米娅必须和同组在午饭前印完十二张海报。她听不懂老师的整句话，只能先跟着湿墨、晾架和手势把事情做对。"
+      "description": "一张湿海报，让米娅听懂了“还得晾”"
     },
     "en": {
       "title": "It Still Needs More Time to Dry",
-      "description": "Mia’s group has to print twelve posters before lunch. She cannot understand the teacher’s whole sentence, so at first she can only follow the wet ink, the drying rack, and the gesture well enough to keep the work moving."
+      "description": "A wet poster helps Mia make sense of the words for “still needs to dry”"
     }
   },
   "/concept-fables/0231-interlanguage": {
     "zh": {
-      "title": "交班本上的第三种过去时",
-      "description": "月底排班前，周然的正式交班越来越正确，主管却仍看不出她本人在使用怎样的英语。几张被保留下来的原稿，开始讲出另一条变化中的线索。"
+      "title": "交班本旁的便签",
+      "description": "周然写过 go、goed 和 went。为什么有了正确的那一个，电话里还是会跑出旧说法？"
     },
     "en": {
-      "title": "The Third Past Tense in the Handover Log",
-      "description": "Before the end-of-month schedule is fixed, Zhou Ran’s formal handovers look increasingly correct, yet her supervisor still cannot see what English she can produce herself. A few preserved drafts begin to reveal another, changing pattern."
+      "title": "The Slip Beside the Handover Log",
+      "description": "Rose has written go, goed and went. Why does the old form still come out on the phone after she gets it right on paper?"
     }
   },
   "/concept-fables/0231-noticing-hypothesis": {
     "zh": {
       "title": "周六清单里的小改动",
-      "description": "陈禾正在整理周六烘焙清单。东西她都安排明白了，英文草稿里却有一个词，让她回头又听了一遍语音。"
+      "description": "陈禾早就听懂没人买黄油。重听一小段，她才发现自己写的词和原来的语音不一样。"
     },
     "en": {
       "title": "A Small Change in the Saturday List",
-      "description": "Chen He is making the Saturday baking checklist. She has the supplies sorted out, but one word in her English draft sends her back to the voice messages."
+      "description": "Alice already knows that nobody bought the butter. On replay she hears that the speaker used a different word form from the one she wrote."
     }
   },
   "/concept-fables/0232-arbitrariness-of-the-sign": {
     "zh": {
-      "title": "柜门上那张新标签",
-      "description": "社区修理工坊把两张工作桌的零件柜合在一起。林禾选了供应商目录里最准确的标签，下午一扇旧玻璃柜门却让三个人站在同一只抽屉前说起三个名字。"
+      "title": "伞在玻璃后面",
+      "description": "同一把红伞就在玻璃后面。宁宁换了个叫法，老师这才伸手。"
     },
     "en": {
-      "title": "The New Label on the Cabinet Door",
-      "description": "A community repair workshop merges the parts cabinets used by two worktables. Lin He chooses the supplier's most precise label, but that afternoon an old glass cabinet door leaves three people standing at one drawer with three different names for the same part."
+      "title": "The Umbrella Behind the Glass",
+      "description": "Lucy can see her red umbrella behind the glass. When she calls it by another name, the teacher reaches for it."
     }
   },
   "/concept-fables/0232-focalization": {
     "zh": {
-      "title": "耳机里没有那句话",
-      "description": "五点前，乔安必须重剪一段学生上台前找不到琴弓的录音。第一版把后台知道的事全说了出来，于是听众反倒觉得那个正在寻找的人毫无道理。"
+      "title": "第一排的空椅子",
+      "description": "第一排的座位一直空着。从走廊听这段演出，却是另一回事。"
     },
     "en": {
-      "title": "The Sentence She Could Not Hear",
-      "description": "Before five, Jo Ann must recut an audio story about a student searching for her bow just before a performance. The first version tells the listener everything the backstage team knows, making the person who is still searching sound unreasonable."
+      "title": "The Empty Chair in the Front Row",
+      "description": "The seat in the front row stays empty. The same concert sounds rather different from out in the corridor."
     }
   },
   "/concept-fables/0232-pragmatics": {
     "zh": {
-      "title": "十点还有下一组",
-      "description": "合唱团必须在九点四十五前撤场，舞蹈班十点进门。苏宁对指挥说了一句时间提醒，后排收线的人也听见了；几分钟后，下一组要用的主音箱已经断电。"
+      "title": "地刚拖过",
+      "description": "姨妈两次说了同一句话。表姐收起拖把，小芮的纸袋却湿了。"
     },
     "en": {
-      "title": "There’s Another Group at Ten",
-      "description": "The choir must clear the hall by 9:45, and a dance class enters at ten. Su Ning gives the conductor a brief reminder about the time; a volunteer coiling cables at the back hears it too. Minutes later, the main speaker needed by the next group is dark."
+      "title": "I Just Mopped",
+      "description": "Aunt Helen says the same thing twice. Sophie puts away the mop, and Ellie ends up with a wet paper bag."
     }
   },
   "/concept-fables/0311-opportunity-cost": {
     "zh": {
-      "title": "最后九十分钟的切割机",
-      "description": "周五下午，陈未把两块透明板靠在创客室的切割机旁。机器只剩九十分钟：左边是周六要装的二十四块触觉标牌，右边是周一客户要试的六个连接件。"
+      "title": "星期一，客户伸手晃了晃展架",
+      "description": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。"
     },
     "en": {
-      "title": "The Laser Cutter’s Last Ninety Minutes",
-      "description": "On Friday afternoon, Chen Wei leans two acrylic sheets beside the makerspace laser cutter. Only ninety minutes remain: the left sheet is for twenty-four tactile signs needed on Saturday, and the right for six connectors a client expects to test on Monday."
+      "title": "On Monday, the Client Gave It a Shake",
+      "description": "Ninety minutes remain on Friday. Emma can cut signs for Saturday or the real joints her client wants to try on Monday."
     }
   },
   "/concept-fables/0311-marginal-analysis": {
     "zh": {
-      "title": "十二点前的最后一个烤盘",
-      "description": "十二点前，许妍收到两个追加十份的询价：一个要准时取，一个能晚四十分钟。台面上只剩一个空烤盘和咖啡店等待确认的便签。"
+      "title": "同样十份午饭，怎么这单就不接了？",
+      "description": "两批午饭都是十份，也都出一百欧。许妍收下第一单，第二单却问能不能改到明天。"
     },
     "en": {
-      "title": "The Last Oven Slot Before Noon",
-      "description": "Before noon, Xu Yan receives two requests for ten extra lunches: one needs them on time, the other can collect forty minutes later. One empty oven slot and an unconfirmed café order remain."
+      "title": "Ten More Lunches, Same Price. Why Turn Them Down?",
+      "description": "Both orders are for ten lunches at one hundred euros. Nora takes the first and asks if the next customer can wait until tomorrow."
     }
   },
   "/concept-fables/0311-negative-externality": {
     "zh": {
-      "title": "院子里多出来的第三个早晨",
-      "description": "唐静把晨间律动课搬进获准使用的免费院子，价格减半，两场很快满员。她加开周五时，三楼一名从未报名的夜班口译员也开始改自己的时间表。"
+      "title": "六堂课的钱",
+      "description": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。"
     },
     "en": {
-      "title": "The Third Morning in the Courtyard",
-      "description": "Tang Jing moves her morning movement class into a free courtyard approved for community use. She halves the price, fills two sessions, and adds Friday—just as a night-shift interpreter upstairs begins changing his own schedule."
+      "title": "The Price of Six Dance Classes",
+      "description": "Anna moves the dance class outside and halves the price. At the end of the month, a receipt looks like payment for six lessons."
     }
   },
   "/concept-fables/0312-collective-action-problem": {
     "zh": {
-      "title": "星期三早上的六个名字",
-      "description": "校门前的无车时段每天需要六名家长轮值二十分钟。许澄收到十几条愿意帮忙的私信，可到周二晚上，周三表格的第六格仍只有两个铅笔问号。"
+      "title": "差一个人",
+      "description": "校门口来了五个穿黄背心的家长，路还是封不了。两个说“差一个再叫我”的人，究竟该等谁先答应？"
     },
     "en": {
-      "title": "Six Names for Wednesday Morning",
-      "description": "The car-free period outside a school needs six parents to volunteer for twenty minutes each day. Xu Cheng receives more than a dozen offers to help, yet by Tuesday night Wednesday's sixth box still holds only two pencilled question marks."
+      "title": "One Person Short",
+      "description": "Five parents turn up in yellow vests, but the road stays open. Two others said to call if there was only one spot left. Who was supposed to say yes first?"
     }
   },
   "/concept-fables/0312-separation-of-powers": {
     "zh": {
-      "title": "十六点二十分的通行证",
-      "description": "周六16:20，市政广场的车辆栏杆提前落下，林素订好的三百份节目单被挡在外面。通行证写着17:00前有效，信息台已经等着装袋，而管理处正忙着应付突然增大的人流。"
+      "title": "证上写的是五点",
+      "description": "还不到下午五点，节目单却被拦在广场外。林素手里有证，管广场的人也有不抬栏杆的理由。"
     },
     "en": {
-      "title": "The Permit at 4:20",
-      "description": "At 16:20 on Saturday, the municipal plaza lowers its vehicle barrier early, leaving Lin Su’s three hundred festival programs outside. Her permit is valid until 17:00, the information desk is waiting to pack the programs, and plaza management is dealing with a sudden surge in foot traffic."
+      "title": "The Permit Said Five",
+      "description": "It is still well before five, but the festival programmes are stuck outside the square. Nora has a permit, and the manager has a reason to keep the barrier down."
     }
   },
   "/concept-fables/0312-political-legitimacy": {
     "zh": {
-      "title": "星期三清晨的橙色许可",
-      "description": "每周三06:00–08:00，刘森所在的居民街都要腾空给清扫车。旧通知有条例依据，街道也确实更干净；玛拉却因此每周要推着透析老人多走两条街。月底，新通知仍写着同样的两个小时。"
+      "title": "能不能停五分钟",
+      "description": "每逢周三，小梅得推周姨多走两条街去坐车。街扫得干净，车也都挪了。镇上为什么还得回答她那句“能不能停五分钟”？"
     },
     "en": {
-      "title": "The Orange Permit on Wednesday Morning",
-      "description": "Every Wednesday from 06:00 to 08:00, Liu Sen’s street must be cleared for a street sweeper. The old notice cites an ordinance and the street really does become cleaner, yet Mara must push an elderly dialysis patient two extra blocks each week. At month’s end, a new notice keeps the same two hours."
+      "title": "Could I Stop for Five Minutes?",
+      "description": "Every Wednesday, June pushes Mrs. Ward two extra streets to get to the car. The street is clean, and everyone has moved their car. The town still has her five-minute question to answer."
     }
   },
   "/concept-fables/0313-cognitive-dissonance": {
     "zh": {
-      "title": "那段一直没点开的录音",
-      "description": "梅若多年坚持第一轮匿名试音、统一评分。她认出17号是旧学生，先把他写进下一轮；十分钟后，总分表显示17号82分、23号86分。她在17号旁补上两项从未公布的标准，却一直没点开23号的备用录音。"
+      "title": "二十三号还没点开",
+      "description": "梅若答应大家按同一张表选人。听出熟人的声音后，她发现自己多了一条只对他有利的标准。"
     },
     "en": {
-      "title": "The Recording She Kept Not Opening",
-      "description": "For years, Mei Ruo has insisted on anonymous first-round auditions with the same scoring system for everyone. She recognizes 17 as a former student and advances him; ten minutes later, the final sheet gives 17 a score of 82 and 23 a score of 86. She adds two unpublished criteria beside 17, then keeps avoiding 23’s backup recording."
+      "title": "Number Twenty-Three Was Still Unplayed",
+      "description": "Ruth promised to use the same score sheet for everyone. Then she recognizes a singer and comes up with a rule that helps him alone."
     }
   },
   "/concept-fables/0313-operant-conditioning": {
     "zh": {
-      "title": "红槽旁的十分钟",
-      "description": "两块没充电的电池又被早班翻了出来。小俞想试一组紫色边光，摄影棚却只剩关门前的十分钟。"
+      "title": "给月亮留一道白边",
+      "description": "上午的相机没电，晚上小俞想把纸月亮拍成蓝色。林秋把这两件事接到了一起。"
     },
     "en": {
-      "title": "Ten Minutes Beside the Red Charging Rack",
-      "description": "The morning crew finds two uncharged batteries again. Xiao Yu wants to try a purple rim light, with only the last ten minutes before the studio closes available."
+      "title": "A White Edge on the Moon",
+      "description": "The camera dies in the morning. That evening Leo wants a photo of a blue paper moon. Hazel finds a way to connect the two."
     }
   },
   "/concept-fables/0313-fundamental-attribution-error": {
     "zh": {
-      "title": "那本旧版教材卡在A柜台",
-      "description": "A柜台的长队拐到了工程书架，佳宁又被记下需要速度训练。那天中午，另一位同事来接她的班。"
+      "title": "排到书架旁的队伍",
+      "description": "佳宁守的柜台总排长队。店里手最快的阿莫来换班，也让周珂帮他按住书页。"
     },
     "en": {
-      "title": "The Old Textbook That Stalled at Counter A",
-      "description": "Counter A’s queue reaches the engineering shelves, and Jianing has been listed for speed training. At lunchtime, another colleague takes her place."
+      "title": "The Line by the Bookshelves",
+      "description": "There’s always a long queue at Sophie’s counter. Then the fastest clerk in the shop takes over and asks Helen to hold a book open."
     }
   },
   "/concept-fables/0314-social-construction": {
     "zh": {
-      "title": "那张写着“主理人”的卡",
-      "description": "周六早上，林桥只想按时摆好自己的陶杯，却被一张从未申请过的“主理人”卡叫去分钥匙。她把卡交回后，邮件和表格仍在继续找她。"
+      "title": "谁给维修屋开门",
+      "description": "小满来修爷爷的收音机，等着开门的人却都来找她要钥匙。"
     },
     "en": {
-      "title": "The Card Marked ‘Lead Organizer’",
-      "description": "On Saturday morning, Lin Qiao only wants to open her pottery stall on time, but a ‘lead organizer’ card she never applied for sends her to distribute keys. After she hands it back, the emails and forms keep finding her."
+      "title": "Who Opens the Repair Café?",
+      "description": "Nell comes to get her grandfather’s radio fixed. The people at the door are waiting for her to fetch the key."
     }
   },
   "/concept-fables/0314-habitus": {
     "zh": {
-      "title": "蓝标签没有被并到一起",
-      "description": "做了十二年批发花市的许岚，第一天便把三桶同色郁金香并到一起。她已经读懂蓝签，可电话和推车同时出现时，手仍先把花送往旧位置。"
+      "title": "两桶白芍药",
+      "description": "在花市待久了，许岚一眼就知道哪桶该先搬。到婚礼花店，司机一催，她的手还是照旧伸出去。"
     },
     "en": {
-      "title": "The Blue Tags That Stayed Separate",
-      "description": "After twelve years in the wholesale flower market, Xu Lan combines three buckets of white tulips on her first day in a wedding studio. She understands the blue tags, but when the phone and trolley arrive together, her hands still send the flowers toward their old place."
+      "title": "Two Buckets of White Peonies",
+      "description": "June can tell at a glance which bucket should go first at the flower market. When a wedding florist’s driver calls out, her hand moves the same way."
     }
   },
   "/concept-fables/0314-norm-enforcement": {
     "zh": {
-      "title": "十分钟代看牌",
-      "description": "韩舟把“十分钟回来”拖成二十七分钟后，邻摊开始更谨慎地接他的牌。后来，就连一直替他放宽的林曼，也发现自己的牌没那么容易递出去了。"
+      "title": "十分钟以后",
+      "description": "韩舟说十分钟回来，林曼却替他照看了快半小时。下午他再递牌，赵齐没接。"
     },
     "en": {
-      "title": "The Ten-Minute Stall-Watching Sign",
-      "description": "After Han Zhou turns ‘back in ten minutes’ into twenty-seven, neighboring vendors become more cautious about taking his sign. Soon even Lin Man, who keeps relaxing the limit for him, finds her own sign harder to pass on."
+      "title": "Ten Minutes Later",
+      "description": "Ben said he’d be back in ten minutes. Mara covered for nearly half an hour. When he asks again, Joe leaves the sign in his hand."
     }
   },
   "/concept-fables/0321-verification": {
     "zh": {
-      "title": "那段十四秒的视频",
-      "description": "一段十四秒视频写着“天花板坍塌，已经有人受伤”。离截稿不到一小时，苏遥发现画面是真的，那句话却未必是。"
+      "title": "那声“塌了”",
+      "description": "姨妈已经到了路口。视频是真的，可转发的人怎么知道天花板塌了？"
     },
     "en": {
-      "title": "The Fourteen-Second Video",
-      "description": "A fourteen-second video says a mall ceiling has collapsed and people are injured. With less than an hour to deadline, Su Yao finds that the footage is real, but the sentence may not be."
+      "title": "“Did It Collapse?”",
+      "description": "Nora’s aunt is already at the corner. The video is real, but how did the person who shared it know the ceiling had collapsed?"
     }
   },
   "/concept-fables/0321-agenda-setting": {
     "zh": {
-      "title": "咖啡机旁的第三张问题卡",
-      "description": "问答会前，林真给诊所和排水各写一张问题卡。咖啡机旁的周报，她每天早上都会翻一遍。"
+      "title": "咖啡机旁的第三张卡",
+      "description": "街口的末班车还是十点二十，林真却多写了一张问题卡。"
     },
     "en": {
-      "title": "The Third Question Card Beside the Coffee Machine",
-      "description": "Before the public Q&A, Lin Zhen writes a question card for the clinic and another for drainage repairs. Each morning she turns through the weekly beside her coffee machine."
+      "title": "The Third Card by the Coffee Machine",
+      "description": "The last bus still leaves at the same time. Nina reaches for a third question card by the coffee machine anyway."
     }
   },
   "/concept-fables/0321-source-triangulation": {
     "zh": {
-      "title": "到底有多少户没修好",
-      "description": "同一次供暖维修，物业说只剩7户，维修公司说完成92%，回访却有11户仍冷。三张纸都没撒谎，却不能写成同一个答案。"
+      "title": "这张单已经结了",
+      "description": "报修单说“已完成”。金阿姨把记者的手往暖气片下面带了带。"
     },
     "en": {
-      "title": "How Many Homes Were Still Cold?",
-      "description": "After the same heating repair, property management says 7 homes remain, the contractor reports 92% completion, and 11 residents still report cold rooms. None of the three sheets is false, yet they cannot become the same answer."
+      "title": "This Ticket Is Closed",
+      "description": "The repair ticket says “Completed.” Anita guides the reporter’s hand toward the bottom of her radiator."
     }
   },
   "/concept-fables/0322-provenance": {
     "zh": {
-      "title": "照片背后的铅笔编号",
-      "description": "一张1986年的真实照片已经配好“第一批女司机”展签。布展前两天，背后的TR-4/12让顾夏把展签又抽了出来。"
+      "title": "公交车门前的六个人",
+      "description": "一张旧合照已经有了展签。顾夏在背面发现一行铅笔字，顺着它翻出了一本被拆开的样稿。"
     },
     "en": {
-      "title": "The Pencil Number on the Back of the Photograph",
-      "description": "An authentic 1986 photograph already has a label calling its subjects the city's first female bus drivers. Two days before installation, TR-4/12 on the back makes Gu Xia pull the label out again."
+      "title": "Six People by the Bus Door",
+      "description": "An old photograph already has a museum caption. A pencil mark on the back leads Sarah to a booklet the picture once belonged to."
     }
   },
   "/concept-fables/0322-metadata": {
     "zh": {
-      "title": "蓝琴盒里的那张借用卡",
-      "description": "周六早上，周羽要在九点半前凑齐六套小提琴。蓝琴盒里的V-12还在，借用卡、三支弓和下午演出却指向不同答案。"
+      "title": "蓝琴盒里少了一根弓",
+      "description": "小提琴还在蓝盒里，琴弓却不见了。孩子们等车去演出，晓琴沿着几条旧记录找的是哪一根？"
     },
     "en": {
-      "title": "The Loan Card in the Blue Violin Case",
-      "description": "On Saturday morning, Zhou Yu must assemble six violins by 9:30. V-12 is still in its blue case, but its loan card, three bows, and the afternoon performance point to different answers."
+      "title": "No Bow in the Blue Case",
+      "description": "The violin is still in the blue case, but the bow is gone. With the children waiting for their concert bus, which bow should Sophie look for?"
     }
   },
   "/concept-fables/0322-archival-silence": {
     "zh": {
       "title": "托儿角里没有全名",
-      "description": "展板第二天就要送印，照片里拿钥匙的女人却没有全名。秦悦沿着那串钥匙查下去，找到的每条线索都只照亮她的一部分。"
+      "description": "夜校的三位老师都有全名。照片里那个人蹲在门口替孩子系外套，录音稿却不知道该怎么叫她。"
     },
     "en": {
-      "title": "No Full Name in the Childcare Corner",
-      "description": "The exhibition panel goes to print the next day, but the woman holding the keys in two photographs has no full name. Qin Yue follows the keys, and every new trace illuminates only part of her role."
+      "title": "The Name Missing from the Children’s Room",
+      "description": "All three night-school teachers are named in full. The woman buttoning a child’s coat in the photograph is harder to introduce in the recording."
     }
   },
   "/concept-fables/0411-double-entry-bookkeeping": {
     "zh": {
-      "title": "到账的一万二",
-      "description": "四点前要确认奖金，16:15课程名额就到期；刚到账的设备贷款，让罗宁想把暂填的奖金表提前发出去。"
+      "title": "烤盘上的信封",
+      "description": "银行里多了六百欧元，苏宁拿出奖金信封。妹妹翻开合同，在同一笔进账下记了两行。"
     },
     "en": {
-      "title": "The Twelve Thousand That Arrived",
-      "description": "The bonus pool must be confirmed before four o’clock, and Cen Ning’s course place expires at 16:15. A newly arrived equipment loan makes Luo Ning want to send the provisionally completed bonus sheet early."
+      "title": "The Envelope by the Baking Trays",
+      "description": "An extra €600 appears in the bakery’s account. Nina reaches for a bonus envelope. Her sister opens the loan agreement and writes two lines."
     }
   },
   "/concept-fables/0411-accrual-accounting": {
     "zh": {
-      "title": "六月账上的六千欧元",
-      "description": "六月最后一天，6,000欧元刚刚到账，林澄却还在等沈妍答复：下个月能给她留多少工作日？"
+      "title": "下个月的两条裙子",
+      "description": "六百欧元已经到账，防尘布下还有两条裙子没改。小满在等答复，好定下七月的两个星期三。"
     },
     "en": {
-      "title": "The €6,000 on June’s Books",
-      "description": "On the last day of June, €6,000 has just arrived, but Lin Cheng is still waiting for Shen Yan’s answer: how many workdays can the studio hold for her next month?"
+      "title": "Two Dresses for Later",
+      "description": "The €600 is already in the bank. Two dresses under the dust sheet still need altering, and Beth needs an answer about two Wednesdays in July."
     }
   },
   "/concept-fables/0411-tax-incidence": {
     "zh": {
-      "title": "下一场展会的价签",
-      "description": "新税开始的第一个周六，周岚把全天租借价从10改成14欧元。客人看过价签，收起了手机线。"
+      "title": "空出来的两个车架",
+      "description": "唐梨给自行车租金加了四欧元，客人去别处借了。几周后他们重新来到桥头，车把上的价牌换成了十二欧元。"
     },
     "en": {
-      "title": "The Price Tag for the Next Exhibition",
-      "description": "On the first Saturday under a new tax, Zhou Lan changes the all-day rental sign from €10 to €14. A customer reads it and puts his charging cable away."
+      "title": "The Two Empty Bike Racks",
+      "description": "Leah adds four euros to the bike rental and a customer goes elsewhere. The family comes back weeks later to a day rate of twelve."
     }
   },
   "/concept-fables/0412-time-value-of-money": {
     "zh": {
-      "title": "报价单上的两个日期",
-      "description": "压面机的报价可以今天付9,600欧元，也可以一年后付10,200；顾宁已经写好延期付款的回复，还没按下发送。"
+      "title": "明年的银幕",
+      "description": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。"
     },
     "en": {
-      "title": "Two Dates on the Quote",
-      "description": "The dough sheeter can be paid for at €9,600 today or €10,200 one year from now. Gu Ning has already drafted a reply choosing deferred payment, but has not yet pressed Send."
+      "title": "A Screen for Next Year",
+      "description": "The film has started, and two steps are keeping Vivian outside. Iris wants the next screening to be in a hall Vivian can enter."
     }
   },
   "/concept-fables/0412-diversification": {
     "zh": {
-      "title": "两张名字不同的基金页",
-      "description": "傍晚委员会要开会，李雯正在打印两家基金公司的资料。前十大持仓那两页刚出来，荧光笔先停在了同一个名字上。"
+      "title": "海边的两件背心",
+      "description": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。"
     },
     "en": {
-      "title": "Two Fund Pages with Different Names",
-      "description": "With an evening committee meeting approaching, Li Wen prints documents from two fund companies. As the top-holdings pages emerge, her highlighter stops at the same name on both."
+      "title": "Two Vests at the Beach",
+      "description": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts."
     }
   },
   "/concept-fables/0412-moral-hazard": {
     "zh": {
-      "title": "软包还在第二层",
-      "description": "咖啡馆开始收椅子，周遥要把录音机带回工作室。隔壁柜子里有软包，手边也有一只空托特，离归还时间还有十多分钟。"
+      "title": "箱子没跟来",
+      "description": "排第一的女孩点了巧克力口味，宋圆一抬华夫饼炉，把手却歪了。出门前那只硬箱还留在楼上。"
     },
     "en": {
-      "title": "The Padded Case Is Still on the Second Shelf",
-      "description": "As the café stacks its chairs, Zhou Yao needs to return the recorder. A padded case is in the cabinet next door, an empty tote is at hand, and he still has more than ten minutes."
+      "title": "The Case Stayed Behind",
+      "description": "The first girl in line asks for chocolate as the borrowed waffle iron’s handle twists in Ruby’s hand. Its hard case is still back in the kitchen."
     }
   },
   "/concept-fables/0413-principal-agent-problem": {
     "zh": {
-      "title": "周五之前要锁单",
-      "description": "周年市集还剩两周。林屿桌上的帆布样要在周五送回印刷间，第二只样品却最快周六才能到。"
+      "title": "洗小了一截的袋子",
+      "description": "布袋在市集前准时到货。客人洗过一回，才发现装不下那本画册了。"
     },
     "en": {
-      "title": "The Order Has to Be Locked by Friday",
-      "description": "The anniversary market is two weeks away. The canvas sample on Lin Yu’s desk must return to the print room on Friday; a second cannot arrive before Saturday."
+      "title": "The Bag That Came Back Smaller",
+      "description": "The bags arrive in time for the bookshop fair. After one wash, a regular can no longer fit her art book inside."
     }
   },
   "/concept-fables/0413-psychological-safety": {
     "zh": {
-      "title": "黄色格先别清掉",
-      "description": "目录周五锁版，边桌的外箱高度却有78和82两个数。阿衡把两份文件留在便签里，设计师那页还按原来的数字往下做。"
+      "title": "第三行字幕",
+      "description": "厨房的门还关着，字幕已经写出“他回来了”。小岑和阿衡都看见了，却只交换了一个眼神。"
     },
     "en": {
-      "title": "Leave the Yellow Cell Until It Is Checked",
-      "description": "The catalog locks on Friday, but the side-table carton has two heights: 78 and 82. A-Heng keeps both files in his notes while the designer continues using the earlier figure."
+      "title": "The Third Caption",
+      "description": "The kitchen door is still shut, but the caption already says “He’s back.” Ellie and Max both see it and exchange a look."
     }
   },
   "/concept-fables/0413-dynamic-capabilities": {
     "zh": {
-      "title": "十天里要跑三个城市",
-      "description": "展陈租赁公司用铝框和蓝箱完成三城快闪后，没有把模块菜单本身当成答案。最后留在现场的，不只是一套反复看新询价、做小试、再决定是否调整模块资源的组织安排。"
+      "title": "过不了门的戏台",
+      "description": "大戏台卡在图书馆门口。就算拆开了能进，演出前的四十分钟也来不及重新搭。"
     },
     "en": {
-      "title": "Three Cities in Ten Days",
-      "description": "After an exhibition-rental company completes a three-city pop-up using aluminum frames and blue bins, it does not treat the module menu itself as the answer. What remains is an organizational arrangement for repeatedly reviewing new inquiries, running small tests, and then deciding whether modular resources should be changed again."
+      "title": "The Stage That Wouldn’t Fit",
+      "description": "The big puppet stage gets stuck in the library doorway. Even in pieces, it would take longer to put up than the forty minutes they’ve been given."
     }
   },
   "/concept-fables/0414-segmentation-targeting-positioning": {
     "zh": {
-      "title": "灰色背景布周二要去哪里",
-      "description": "肖像工作室周中只有一套便携灯和一个助理，却同时收到求职头像、创作棚拍和28人团队照三类询问。林乔必须决定有限的周中时间优先解决哪一种需要，并把承诺做成真能交付的服务。"
+      "title": "别让十八个人出门",
+      "description": "办公室要更新十八张头像。林乔只有一个助理，周二早上还有人想租棚拍三套造型。"
     },
     "en": {
-      "title": "Where Should the Gray Backdrop Go on Tuesday?",
-      "description": "A portrait studio has only one portable lighting kit and one assistant during the week, yet receives three different inquiries: a job-seeker headshot, a creative studio shoot, and individual staff headshots for a 28-person team. Lin Qiao must decide which need gets priority for limited weekday capacity and turn that choice into a service the studio can actually deliver."
+      "title": "Eighteen People, Still at Work",
+      "description": "An office needs eighteen new portraits. Jo has one assistant, and a dance teacher wants the studio on Tuesday morning too."
     }
   },
   "/concept-fables/0414-signaling": {
     "zh": {
-      "title": "发票后面的六十天卡",
-      "description": "程墨怕重编的车轮过几周又得返店。两份报价差6欧元，一张发票后面还订着六十天服务卡。"
+      "title": "下周三那半小时",
+      "description": "两家店架上的车轮都转得很直。程墨看到有人递出一张卡，把原本能收费的半小时订走了。"
     },
     "en": {
-      "title": "The Sixty-Day Card Behind the Invoice",
-      "description": "Cheng Mo worries that a rebuilt wheel may send him back to the workshop a few weeks later. The quotes differ by €6, and one comes with a sixty-day service card."
+      "title": "Half an Hour Next Wednesday",
+      "description": "The wheels on both repair stands spin straight. Then Ben sees a rider book a half-hour with a card, taking a slot the shop could have charged for."
     }
   },
   "/concept-fables/0414-customer-lifetime-value": {
     "zh": {
-      "title": "那十八欧元要不要花",
-      "description": "乔安要在下午发车前决定：客户包裹里寄两包试烘豆，是否还要加上那个礼盒？"
+      "title": "最后一包试烘豆",
+      "description": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？"
     },
     "en": {
-      "title": "Whether to Spend Those Eighteen Euros",
-      "description": "Joanne has until the afternoon shipment to decide: should the two sample-roast bags go out with an extra gift box?"
+      "title": "The Last Bag of Sample Beans",
+      "description": "Elm Café bought plenty of coffee last year. It is sampling another roaster’s beans, and the van is about to leave. Does the €18 tasting service go in?"
     }
   },
   "/concept-fables/0415-information-triage": {
     "zh": {
-      "title": "九点开门前的四条消息",
-      "description": "工作坊九点开场，前台只有两个人。侧门、报名、收据和标题的四条消息同时进来，陈杉把备用签到表放在桌下。"
+      "title": "先回哪一条",
+      "description": "侧门打不开，报名表有人看不见，另外还有两条消息。离合唱课开始只剩二十分钟。"
     },
     "en": {
-      "title": "Four Messages Before the Doors Open at Nine",
-      "description": "The workshop opens at 9:00 with two front-desk staff. Four messages concern the side door, registrations, a receipt, and a title. Chen Shan keeps a backup sign-in sheet under the desk."
+      "title": "Which One First?",
+      "description": "The step-free entrance won't open, someone can't see the sign-up list, and two more requests come in with twenty minutes to spare."
     }
   },
   "/concept-fables/0415-record-version-control": {
     "zh": {
-      "title": "周日该用哪一版",
-      "description": "周日读书会的前三位访客填完表，二维码却打不开。小罗回到共享盘，找到了v2、v3和昨晚打印的v4。"
+      "title": "二维码还早了一天",
+      "description": "读书会来客扫不出罗茵刚印的码。共享盘里最新的版本、已批准的版本和今天能用的版本各是不同的一张。"
     },
     "en": {
-      "title": "Which Version Applies on Sunday?",
-      "description": "The first three Sunday visitors complete their forms, but the QR code will not open. Xiao Luo returns to the shared drive and finds v2, v3, and the v4 she printed last night."
+      "title": "A Day Too Early for the QR Code",
+      "description": "A book group visitor can’t open the QR code Rosa printed. The newest draft, the approved replacement and the form in force today are three different sheets."
     }
   },
   "/concept-fables/0415-coordination-cost": {
     "zh": {
-      "title": "四点前要发出去",
-      "description": "培训资料必须在16:00前完成上传和校验，主讲人的头衔却在最后一刻变了。三个文件已经改好，苏宁仍要等绿色变更单上的六处签字齐全，才能提交。"
+      "title": "箱子要自己来取",
+      "description": "离送印还有五十分钟，李芸得改一行讲师信息。绿色单还要六人签完，印厂的车可不等人。"
     },
     "en": {
-      "title": "It Has to Go Out Before Four",
-      "description": "The training files must finish uploading and validation before 16:00, but the speaker’s job title changes at the last minute. Su Ning has updated all three files; she still needs all six signatures on the green change form before she can submit them."
+      "title": "Two Boxes to Pick Up",
+      "description": "Gail has fifty minutes to change a line about a speaker, get six signatures and make the printer’s delivery cutoff."
     }
   },
   "/concept-fables/0416-inventory-turnover": {
     "zh": {
-      "title": "架子上的刹车碟",
-      "description": "补货单改成两周一批后，米拉收到了三家维修店等货的消息，下一张采购单还没发出。"
+      "title": "车在修理架上等",
+      "description": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。"
     },
     "en": {
-      "title": "The Brake Rotors on the Shelf",
-      "description": "After switching to deliveries every two weeks, Mira hears that three repair shops are waiting for stock. The next purchase order is still unsent."
+      "title": "A Bike Waiting on the Stand",
+      "description": "There are plenty of boxes on the shelf, but the mechanic can’t find the one he needs. Mira has to rethink how she keeps less money tied up in stock."
     }
   },
   "/concept-fables/0416-bullwhip-effect": {
     "zh": {
-      "title": "四个滤芯挤上周转架",
-      "description": "A型滤芯一周只多卖了四个，下一周却送来二十八个。许岑把四个放上临时周转架，随后沿着补货规则追出这张订单是怎么来的。"
+      "title": "四只滤芯上不了架",
+      "description": "最近一周只卖了二十四只滤芯，车却拉来了二十八只。仓库还想给下一单再留几个箱子。"
     },
     "en": {
-      "title": "Four Filter Cartridges Spill onto the Overflow Rack",
-      "description": "Sales of Type A water-filter cartridges rise by only four units for one week, yet the next delivery contains twenty-eight. Xu Cen puts four on the temporary overflow rack and traces the replenishment rule that produced the order."
+      "title": "Four Filters That Didn’t Fit",
+      "description": "Customers bought twenty-four filters last week, but twenty-eight arrive. The warehouse wants to know whether it should put more cartons aside for the next order."
     }
   },
   "/concept-fables/0416-price-discrimination": {
     "zh": {
       "title": "同一张周六通行证",
-      "description": "前台等着印价牌：同一张周六通行证，要继续统一10欧元，还是改成标准12、学生7欧元？"
+      "description": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。"
     },
     "en": {
       "title": "The Same Saturday Pass",
-      "description": "The front desk is waiting to print the sign: should the same Saturday pass stay at €10 for everyone, or become €12 standard and €7 for students?"
+      "description": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve."
     }
   },
   "/concept-fables/0417-community-of-practice": {
     "zh": {
-      "title": "那支偶尔失声的单簧管",
-      "description": "一支学生单簧管第二次送回维修室：静态检查几乎正常，低音却偶尔发不出。米娅拿着漏气灯，第一次跟着老技师尝试重现这个具体问题。"
+      "title": "吹到第五遍",
+      "description": "单簧管当着米娅的面吹得好好的。男孩偏说谱上那个地方有时只听得见气。"
     },
     "en": {
-      "title": "The Clarinet That Sometimes Lost Its Low Note",
-      "description": "A student clarinet returns to the repair room for a second time: the static check looks almost normal, but a low note still sometimes fails. Holding the leak light, Mia joins a senior technician in trying to reproduce this particular problem for the first time."
+      "title": "On the Fifth Try",
+      "description": "The clarinet sounds fine when Mia listens. The boy insists his low note sometimes comes out as air."
     }
   },
   "/concept-fables/0417-role-clarity": {
     "zh": {
-      "title": "黄色托盘里的四十九欧元",
-      "description": "下午三点前，退货批次要交财务。齐安已经把一件49欧元床品核完，却卡在“谁先点批准、谁先收货”这一步。"
+      "title": "黄色托盘又回来了",
+      "description": "四十九欧元的床品又被送回齐安桌边。两边都知道各自能做什么，却都等对方先动。"
     },
     "en": {
-      "title": "The €49 Item in the Yellow Returns Tray",
-      "description": "The returns batch must go to finance before 15:00. Qi An has already checked a €49 bedding return but gets stuck on one question: who clicks “approve” first, and who receives the item first?"
+      "title": "The Yellow Tray Came Back Again",
+      "description": "A €49 bedding set keeps coming back to Alex’s desk. Both sides know their own jobs and each is waiting for the other to go first."
     }
   },
   "/concept-fables/0417-adaptive-expertise": {
     "zh": {
-      "title": "方框没掉下来",
-      "description": "四十块展示牌周一要交。新板和旧板一样厚，岑越按旧卡切的第一个方框却还连在测试片上，边缘也深了一圈。"
+      "title": "桌牌背后的白线",
+      "description": "新卡纸看起来和旧纸差不多，折一下却冒出白纹。四十张桌牌今天就要交。"
     },
     "en": {
-      "title": "The Square Would Not Drop Free",
-      "description": "Forty display panels are due on Monday. The new boards are as thick as the old ones, but the first square Cen Yue cuts with the old settings stays attached to the test strip, its edge darker than before."
+      "title": "The White Line on the Place Card",
+      "description": "The new card feels much like the old stock. Then the first fold turns white, with forty place cards due that evening."
     }
   },
   "/concept-fables/0421-rule-of-law": {
     "zh": {
-      "title": "四张桌子和一条1.8米通道",
-      "description": "周六的旧书募捐还差一张许可。林澄提交的四桌方案留下1.8米通道，许可员却要求按部门近期惯用的2.2米标准重画。"
+      "title": "桌脚踩在线上",
+      "description": "书摊的四张桌子得重画。镇上公布的通道宽是一米八，许可窗口却要她留两米二。"
     },
     "en": {
-      "title": "Four Tables and a 1.8-Meter Passage",
-      "description": "Saturday’s used-book fundraiser still needs a permit. Lin Cheng’s four-table plan leaves a 1.8-meter passage, but the permit officer asks her to redraw it for the department’s recent 2.2-meter practice."
+      "title": "A Table Leg on the Line",
+      "description": "Claire is told to redraw her book stall. The town’s published rule says 1.8 metres of clear passage, but the permit office asks for 2.2."
     }
   },
   "/concept-fables/0421-precedent": {
     "zh": {
-      "title": "维修单背面的二十五欧元",
-      "description": "洗衣机已经修好，赵岚却拒付一根18欧元的泵口连接软管。她拿来上级法院旧判决，维修店则指出：她签过的授权不仅有金额上限，也写明了什么情况下这种耗材可直接更换。"
+      "title": "把单子翻过来",
+      "description": "两次维修都没打电话确认额外零件。周岚带来了旧判决，店主却让她把自己的单子翻过来。"
     },
     "en": {
-      "title": "The Twenty-Five-Euro Clause on the Back of the Repair Form",
-      "description": "The washing machine has been repaired, but Zhao Lan refuses to pay €18 for a pump-connection hose. She brings an earlier appellate-court judgment, while the repair shop points out that her signed authorization sets not only a price limit but also the conditions under which this kind of consumable may be replaced without a second quote."
+      "title": "Turn the Slip Over",
+      "description": "Neither repair shop called about an extra part. Rosa brings an earlier judgment, and the repairer asks her to turn over her own slip."
     }
   },
   "/concept-fables/0421-burden-of-proof": {
     "zh": {
-      "title": "归还小票上的21:10",
-      "description": "陈禾因投影仪后侧支脚裂纹面临220欧元索赔。店方根据最后使用和次晨发现推断损坏发生在她租期内，但需要证明这一说法比租期外形成更可能，而非要求陈禾找出真相。"
+      "title": "照片绕不到背面",
+      "description": "店主拿来两张照片和二百二十欧元的索赔。归还小票写着九点十分，出租前的照片却看不见裂开的后脚。"
     },
     "en": {
-      "title": "21:10 on the Return Receipt",
-      "description": "Chen He faces a €220 claim for a crack in the projector’s rear foot. The shop infers damage during her rental from last use and next-morning discovery, but must establish that account as more likely than formation outside the rental, rather than requiring her to discover the truth."
+      "title": "The Photo Doesn’t Go Round the Back",
+      "description": "The shop brings two pictures and a €220 claim. Molly has a 9:10 return slip, but the checkout photo doesn’t show the cracked foot."
     }
   },
   "/concept-fables/0511-natural-selection": {
     "zh": {
-      "title": "下一代为什么不再各占一半",
-      "description": "一个确定性的虚构教学模型从两种可遗传植物类型各40株开始。模型直接给定较干环境下两型的繁殖贡献不同，再让全部可育种子成株，用来追踪自然选择如何跨代改变频率。"
+      "title": "十二粒那条线",
+      "description": "八株纸植物全活到结籽。顾乐给两只纸盒画下同一条线，下一代的种子却没平着落到线边。"
     },
     "en": {
-      "title": "Why the Next Generation Is No Longer Half and Half",
-      "description": "A deterministic fictional teaching model begins with 40 plants of each of two heritable types. The model directly assigns different reproductive contributions to the two types under a drier environment, then makes every viable seed become an adult, so that students can trace how natural selection changes frequencies across generations."
+      "title": "The Twelve-Bead Line",
+      "description": "All eight paper plants survive to make seeds. Lucy marks the same line on both boxes, but the next generation doesn’t come out even."
     }
   },
   "/concept-fables/0511-homeostasis": {
     "zh": {
-      "title": "外界还冷，为什么响应已经减弱",
-      "description": "简化哺乳动物模型里，外界低温保持不变，核心体温偏差却从－1.2缩到－0.1。骨骼肌产热和皮肤小血管减少散热的响应从峰值下降，但仍高于扰动前基线。"
+      "title": "蓝灯还亮着",
+      "description": "透明人形抖得比刚才轻了，代表冷风的蓝灯却一直没灭。"
     },
     "en": {
-      "title": "Why Has the Response Weakened While It Is Still Cold Outside?",
-      "description": "In a simplified mammalian model, the cold external disturbance stays unchanged while the core-temperature deviation shrinks from −1.2 to −0.1. Skeletal-muscle heat production and the skin-vessel response that reduces heat loss fall from their peaks but remain above the pre-disturbance baseline."
+      "title": "The Blue Light Was Still On",
+      "description": "The clear plastic figure has nearly stopped shaking, but the light for the cold air hasn’t gone out."
     }
   },
   "/concept-fables/0511-gene-environment-interaction": {
     "zh": {
-      "title": "抽屉里的“+4厘米”",
-      "description": "孟乔原想把四个教学组合等权概括成“较暖平均+4 cm”。每格同样6盆重复，A从10到16、B从8到10；拆开后分别是+6和+2，说明统一平均会隐藏两种基因型不同的环境响应。"
+      "title": "那支箭头指哪一排",
+      "description": "门上的箭头说暖一点能多长四厘米。孟乔的弟弟刚好想挪一盆浅绿叶的苗。"
     },
     "en": {
-      "title": "The “+4 cm” Sign in the Drawer",
-      "description": "Meng Qiao initially wants to summarize the four teaching combinations as “warmer conditions add an average of 4 cm.” Each cell has the same six replicate pots. A rises from 10 to 16 and B from 8 to 10; separating them gives +6 and +2, showing that the single average hides different environmental responses by the two genotypes."
+      "title": "Which Row Does the Arrow Point To?",
+      "description": "The arrow on the greenhouse door promises four more centimetres of growth. June’s brother is about to move his own pale-leaved plant to a warmer spot."
     }
   },
   "/concept-fables/0512-enzyme-catalysis": {
     "zh": {
-      "title": "能结合底物，为什么还是几乎不出产物",
-      "description": "相同条件和等量酶下，E与E*都能结合底物，产物量却不同。技术员先检查这些读数能说明什么，再用独立教学模型追踪催化循环、活性位点和自由能门槛，避免把“可结合”直接当成机制定位。"
+      "title": "糖勺还在盘里",
+      "description": "可可比昨天甜了一点，糖勺却还干干净净。许苒翻过奶盒，发现发生变化的是牛奶原有的糖。"
     },
     "en": {
-      "title": "It Can Bind the Substrate—So Why Does It Still Produce Almost No Product?",
-      "description": "Under matched conditions and equal enzyme amounts, both E and E* can bind substrate, yet their product amounts differ. The technician first checks what these readouts establish, then uses a separate teaching model to trace the catalytic cycle, active site, and free-energy barrier without treating detectable binding as a diagnosis of the mechanism."
+      "title": "The Spoon Was Still Clean",
+      "description": "The cocoa tastes sweeter than yesterday, but the sugar spoon is still clean. Eve turns over the carton and finds a clue in the sugar that was already in the milk."
     }
   },
   "/concept-fables/0512-protein-structure-function": {
     "zh": {
-      "title": "12号和47号为什么会一起碰到配体",
-      "description": "两个原创蛋白模型长度、数量和整体轮廓近似，却不能据此标成“功能相同”。编辑沿链图追踪12号和47号到三维口袋，并把它们与同一个指定配体的两个互补化学位置对上。"
+      "title": "一道尖，一圈水",
+      "description": "同一盒蛋白打出来的两盆泡沫，一盆还立着小尖，另一盆已经是一圈水。"
     },
     "en": {
-      "title": "Why Do Positions 12 and 47 Both Contact the Ligand?",
-      "description": "Two original protein models have similar lengths, quantities, and overall outlines, but that is not enough to label their functions as identical. The editor traces positions 12 and 47 from the sequence into a three-dimensional pocket and aligns them with two complementary chemical positions on the same specified ligand."
+      "title": "A Peak and a Ring of Water",
+      "description": "Two bowls started with the same carton of egg whites. One still holds a peak. The other has a ring of liquid around the edge."
     }
   },
   "/concept-fables/0512-feedback-inhibition": {
     "zh": {
-      "title": "同一批酶，为什么P多时反而慢",
-      "description": "虚构小试的排查演练中，P积累伴随入口E1变慢。周宁在模型里保持其他条件，只改变P水平，追踪同一批酶设定下的部分恢复，再把可逆影响、调节位点假设和库存变化分开，列出下一轮待验证比较。"
+      "title": "谁让第一只轮子慢下来",
+      "description": "出票机的送纸轮越来越慢，电池还没换，程棠拿掉几张成品票，轮子却又转起来了。"
     },
     "en": {
-      "title": "Why Does the Same Batch of Enzyme Slow Down When P Is High?",
-      "description": "In a troubleshooting rehearsal for a fictional trial, P accumulation accompanies a slowdown at E1. Zhou Ning changes only P in a model with otherwise matched conditions, traces partial recovery for the same modeled enzyme batch, and separates a reversible effect, a regulatory-site hypothesis, and inventory changes before listing comparisons to verify next."
+      "title": "What Slowed the First Roller?",
+      "description": "The ticket machine’s feeder slows. Tess takes a few finished tickets out, and it picks up before anyone changes the battery."
     }
   },
   "/concept-fables/0521-ecosystem-services": {
     "zh": {
-      "title": "花篱只开了两米",
-      "description": "苏岚原计划整条清掉花篱来扩大拖车转弯空间。她把清理推迟到果实初期可比较结果之后，并用同样开袋、触碰和时长的两种网袋处理，只让一组真正转移花粉；结果改变了她清多少，而不是让她宣称花篱贡献已经被测出。"
+      "title": "雨水到了门口",
+      "description": "一场雨让林芸看见了那块要填平的花地正在做什么。"
     },
     "en": {
-      "title": "A Two-Meter Gap in the Hedge",
-      "description": "Su Lan originally plans to clear the entire hedgerow to widen a trailer turning area. She postpones the decision until comparable early-fruit results are available and uses two bagged-flower treatments with the same opening, touching, and timing, with actual pollen transfer added only to one group. The result changes how much she clears without letting her claim that the hedgerow’s contribution has been measured."
+      "title": "The Rain at the Library Door",
+      "description": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing."
     }
   },
   "/concept-fables/0521-tragedy-of-the-commons": {
     "zh": {
-      "title": "补水栏每天都是60升",
-      "description": "300 L共享水箱每天固定补60 L。以每天20:00为统一结算时点，六户连续三天实际各取12 L，总取72 L，账面水量240→228→216→204 L；随后六户遵守9 L试行额度七天，实际记录54 L/天，水量回到246 L。"
+      "title": "最后一桶还差一截",
+      "description": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？"
     },
     "en": {
-      "title": "The Refill Column Always Says 60 Liters",
-      "description": "A shared 300 L tank receives a fixed 60 L replenishment each day. Using 20:00 as the common accounting time, all six households actually take 12 L each for three consecutive days, for 72 L total, and the ledger falls 240→228→216→204 L. The six then comply with a 9 L trial allowance for seven days, recording 54 L/day and bringing the account back to 246 L."
+      "title": "The Last Bucket Comes Up Short",
+      "description": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?"
     }
   },
   "/concept-fables/0521-ecological-resilience": {
     "zh": {
-      "title": "关掉压力以后",
-      "description": "岑雨要给一个定性草地教学模型设置默认恢复按钮。模型不计算真实百分比，而用明确状态转移规则表示覆盖、表土/水分保持和新生草本之间的反馈；同样把外部压力设为0，不同内部状态会得到不同的可能推演。"
+      "title": "绳子两边的草地",
+      "description": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？"
     },
     "en": {
-      "title": "After the Pressure Is Turned Off",
-      "description": "Cen Yu needs to set the default recovery control for a qualitative grassland teaching model. The model does not calculate real percentages; instead, explicit state-transition rules represent feedback among vegetation cover, soil/water retention, and new plant establishment. Setting external pressure to 0 can produce different possible trajectories from different internal states."
+      "title": "The Lawn on Either Side of the Rope",
+      "description": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?"
     }
   },
   "/concept-fables/0522-carrying-capacity": {
     "zh": {
-      "title": "连续三次约90只，够不够写成上限",
-      "description": "湿地管理员要为下一季写栖息地计划，三次巡查都看到约90只水鸟。她必须分清观测N、特定资源条件下的K、人均净增长与总净增长，才能判断这条平线是否真与承载力有关。"
+      "title": "九十只的牌子",
+      "description": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？"
     },
     "en": {
-      "title": "Three Counts Near 90—Is That Enough to Call It the Limit?",
-      "description": "A wetland manager must write a habitat plan after three surveys each count about 90 birds. She has to separate observed N, K under a particular resource environment, per-capita net growth, and total net growth before deciding whether the flat record really says anything about carrying capacity."
+      "title": "A Sign for Ninety Birds",
+      "description": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?"
     }
   },
   "/concept-fables/0522-trophic-cascade": {
     "zh": {
-      "title": "清洁单停在了三只网笼",
-      "description": "苗圃开放前，林岑想把展示网笼整理得更清爽。六笼先接受相同的标签清洁与开笼处理，再随机选三笼把蜘蛛由10只减到5只；五天后，食叶毛虫和叶面积损失同时升高，她因此停止继续移蜘蛛。"
+      "title": "洞少的那排",
+      "description": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。"
     },
     "en": {
-      "title": "The Cleaning Checklist Stops at Three Cages",
-      "description": "Before the nursery opens, Lin Cen wants the display cages to look tidier. All six cages first receive the same label cleaning and cage-opening treatment, then three are randomly selected to reduce spiders from 10 to 5. Five days later, both leaf-eating caterpillar abundance and leaf-area loss are higher, so she stops removing more spiders."
+      "title": "The Row with Fewer Holes",
+      "description": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check."
     }
   },
   "/concept-fables/0522-habitat-fragmentation": {
     "zh": {
-      "title": "通道照样铺，花带换了位置",
-      "description": "社区花园的3 m宽无障碍通道必须保留，它会占用原先一条40 m长的连续花草连接段。孟岚没有把40 m误当道路宽度，而是把被挪走的花草面积重新安排成沿路连续花带，减少两侧花区之间的裸露移动距离。"
+      "title": "花地没有变小",
+      "description": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。"
     },
     "en": {
-      "title": "The Path Still Gets Built; the Flower Strip Moves",
-      "description": "The community garden’s 3 m-wide accessible path must remain, and it will occupy a previously continuous 40 m-long flower-and-grass connection. Meng Lan does not confuse the 40 m length with road width. Instead, she rearranges the displaced habitat area into a continuous strip beside the path, reducing the exposed movement distance between the two flower areas."
+      "title": "The Beds Looked Just as Big",
+      "description": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear."
     }
   },
   "/concept-fables/0531-chemical-equilibrium": {
     "zh": {
-      "title": "A和B几乎不再变化，反应是不是结束了",
-      "description": "虚构A⇌B模型从[A]=6、[B]=0开始，A下降、B上升并逐渐接近2:4。分析员把有限时间的近似平台与理论平衡值分开，再用正逆速率、理想化加A扰动和给定催化设置检查动态平衡。"
+      "title": "停在八和十六",
+      "description": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。"
     },
     "en": {
-      "title": "A and B Hardly Change Anymore—Has the Reaction Ended?",
-      "description": "A fictional A⇌B model starts at [A]=6 and [B]=0. A falls and B rises, gradually approaching 2:4. The analyst separates a finite-time near-plateau from the theoretical equilibrium values, then checks dynamic equilibrium using forward and reverse rates, an idealized A perturbation, and a defined catalyst setting."
+      "title": "Still at Eight and Sixteen",
+      "description": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other."
     }
   },
   "/concept-fables/0531-activation-energy": {
     "zh": {
-      "title": "产物更低，模拟为什么还是判得很慢",
-      "description": "虚构单步模型中，反应物能量0、产物−20 kJ/mol，原路径峰顶却在60。课程编辑在固定温度和其他条件下比较60与35两条路径，再把升温、催化、ΔH和Ea分开。"
+      "title": "明明在下面",
+      "description": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。"
     },
     "en": {
-      "title": "The Product Is Lower in Energy—So Why Is the Simulation Still Slow?",
-      "description": "In a fictional single-step model, the reactants are at 0 and the products at −20 kJ/mol, yet the original pathway peaks at 60. The course editor compares paths peaking at 60 and 35 under the same temperature and other conditions, then separates temperature, catalysis, ΔH, and Ea."
+      "title": "But It’s Down There",
+      "description": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings."
     }
   },
   "/concept-fables/0531-stoichiometry": {
     "zh": {
-      "title": "8克对32克，谁会先用完",
-      "description": "顾岚要确认一页反应题的答案能不能上线。按克数看，32克氧气似乎很多；但把两边都换成摩尔并按方程系数比较后，本题真正限制理论反应进度的一方反而是氧气。"
+      "title": "还有一对翅膀",
+      "description": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。"
     },
     "en": {
-      "title": "8 Grams Versus 32 Grams: Which One Runs Out First?",
-      "description": "Gu Lan needs to approve the answer to a reaction problem. By mass, 32 grams of oxygen looks like a lot; but after converting both reactants to moles and comparing them through the equation coefficients, oxygen turns out to be the reactant that limits the theoretical reaction progress in this problem."
+      "title": "One Pair of Wings Left",
+      "description": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing."
     }
   },
   "/concept-fables/0532-plate-tectonics": {
     "zh": {
-      "title": "两张相向图，火山链能照搬吗",
-      "description": "动画师程野发现两张相向运动的边界图被套用了同一个火山图层。她逐层查看岩石圈类型与相对运动后，海洋俯冲和大陆碰撞要求不同画面；同一示意框架中的箭头只能说明相对运动，不能替代材料条件。"
+      "title": "第二幕还冒烟吗",
+      "description": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。"
     },
     "en": {
-      "title": "Can a Volcanic Chain Be Copied Between Converging Diagrams?",
-      "description": "Animator Cheng Ye finds that the same volcanic layer has been applied to two boundary diagrams with converging arrows. After checking lithosphere type and relative motion layer by layer, oceanic subduction and continental collision require different visuals; arrows within the same schematic reference frame show relative motion but cannot replace material conditions."
+      "title": "Does It Smoke in Scene Two?",
+      "description": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene."
     }
   },
   "/concept-fables/0532-deep-time": {
     "zh": {
-      "title": "深度号留在盒盖上",
-      "description": "采石场要把一层贝壳化石泥岩与另一钻孔做时间对照，单写深度号只能在本孔定位。梁秋用上下原地火山灰的独立年龄和地层顺序，把该层记录为大致介于约12.4与11.8 Ma之间，并保留两侧±0.1 Ma报告不确定度。"
+      "title": "两声之间",
+      "description": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。"
     },
     "en": {
-      "title": "The Depth Label Stays on the Box",
-      "description": "A quarry needs to compare a shell-bearing mudstone layer with a second borehole. A depth label locates it only within the current core. Liang Qiu combines the stratigraphic order with independent ages from in-place ash layers above and below, recording the layer as lying approximately between about 12.4 and 11.8 Ma while preserving the reported ±0.1 Ma uncertainties on both sides."
+      "title": "Between Two Taps",
+      "description": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder."
     }
   },
   "/concept-fables/0532-rock-cycle": {
     "zh": {
-      "title": "一层松砂，离砂岩还差什么",
-      "description": "林汐的路线题已经给出一层沉积好的松散砂，她却直接把下一格写成砂岩；另一条线又把未熔融的石灰岩“受热”直接连到岩浆。补齐当前材料状态和条件后，两种错误被分开。"
+      "title": "门口又有砂了",
+      "description": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。"
     },
     "en": {
-      "title": "A Layer of Loose Sand—What Is Still Missing Before Sandstone?",
-      "description": "Lin Xi’s pathway exercise already gives her a deposited layer of loose sand, yet she connects it directly to sandstone. Another line sends unmelted limestone straight from “heating” to magma. Once she fills in the current material states and conditions, the two errors separate."
+      "title": "Sand by the Door Again",
+      "description": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together."
     }
   },
   "/concept-fables/0533-conservation-of-energy": {
     "zh": {
-      "title": "电池少了12焦耳，为什么只抬高了8焦耳",
-      "description": "虚拟升降模型里，电池化学账户下降12 J，负载—地球重力势能只增加8 J。沈禾通过扩大与缩小系统边界发现：完整系统还给定了电机/其他部件内能增加4 J，而电池自身的非化学内能在模型中设为不变。"
+      "title": "月亮怎么变重了",
+      "description": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。"
     },
     "en": {
-      "title": "The Battery Loses 12 Joules—So Why Does the Load Gain Only 8?",
-      "description": "In a virtual lifting model, the battery’s chemical-energy account falls by 12 J while the load–Earth gravitational potential energy rises by only 8 J. By expanding and shrinking the system boundary, Shen He finds that the full model also assigns a 4 J increase to the motor/other components’ internal energy, while the battery’s own nonchemical internal energy is defined as unchanged."
+      "title": "Has the Moon Got Heavier?",
+      "description": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt."
     }
   },
   "/concept-fables/0533-entropy": {
     "zh": {
-      "title": "余热管只画了一个方向",
-      "description": "面包房评估一段被动余热连接，分析把400 K与300 K两块巨大热体近似为理想热库，120 J相对其热容量很小。能量一出一入仍对称，但两端状态量变化相加为+0.10 J/K；反向若靠装置实现，必须扩大系统边界。"
+      "title": "冰箱背后的热风",
+      "description": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。"
     },
     "en": {
-      "title": "The Waste-Heat Pipe Gets Only One Arrow",
-      "description": "A bakery evaluates a passive waste-heat connection by approximating large bodies at 400 K and 300 K as ideal reservoirs, with 120 J small relative to their heat capacities. The energy outflow and inflow remain symmetric, but the two state changes sum to +0.10 J/K. If reverse transfer is accomplished with a device, the system boundary must be expanded."
+      "title": "The Warm Air Behind the Fridge",
+      "description": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again."
     }
   },
   "/concept-fables/0533-field-concept": {
     "zh": {
-      "title": "三颗测试小球让顾言先去查批次标签",
-      "description": "静电偏转装置在P点的参考记录是向右约200 N/C。顾言保持源设置和P位置不变，用三个已知小电荷得到独立测力记录；三次F/q都约为+200 N/C，因此她先查探针批次，而没有把力变化直接解释成P点背景量变化。"
+      "title": "贴纸朝哪边",
+      "description": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？"
     },
     "en": {
-      "title": "Three Test Spheres Send Gu Yan to Check the Batch Labels First",
-      "description": "The reference record for point P in the electrostatic deflection device is about 200 N/C to the right. Gu Yan keeps the source setting and point P fixed and obtains independent force measurements using three small known charges. All three F/q values are about +200 N/C, so she checks probe batches first rather than interpreting the force changes directly as changes in the background quantity at P."
+      "title": "Which Way Should the Sticker Point?",
+      "description": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?"
     }
   },
   "/concept-fables/0541-invariance": {
     "zh": {
-      "title": "按多少步也到不了(2,2)，三个按钮哪里限制了路线",
-      "description": "关卡从(1,2)出发，只允许左边+2、右边+2或交换两项。测试失败本身不是证明；乔宁改为对任意状态(x,y)逐一检查三种合法操作，得到能覆盖任意有限按钮序列的奇偶限制。"
+      "title": "只留一颗红星",
+      "description": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。"
     },
     "en": {
-      "title": "Why Can No Number of Legal Moves Reach (2,2)?",
-      "description": "The level starts at (1,2) and permits only “left +2,” “right +2,” or swapping the two entries. Failed testing is not a proof. Qiao Ning instead checks all three legal operations for an arbitrary state (x,y), obtaining a parity restriction that covers every finite button sequence."
+      "title": "Just One Red Star",
+      "description": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one."
     }
   },
   "/concept-fables/0541-proof-by-contradiction": {
     "zh": {
-      "title": "数轴上能不能放一个“最小正刻度”",
-      "description": "陆弦要判断全部正有理数中是否存在最小元素。候选1/10、1/20、1/40不断向0靠近，却不能处理全体；她转而准确假设“存在一个最小正有理数r”，再从同一论域构造r/2。"
+      "title": "零右边的那个空位",
+      "description": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？"
     },
     "en": {
-      "title": "Can a Number Line Display a “Smallest Positive Tick”?",
-      "description": "Lu Xian needs to decide whether the positive rational numbers contain a smallest element. Candidates 1/10, 1/20, and 1/40 move closer and closer to 0 but cannot settle the entire set. She instead assumes precisely that a smallest positive rational r exists and constructs r/2 within the same domain."
+      "title": "The Space Next to Zero",
+      "description": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?"
     }
   },
   "/concept-fables/0541-mathematical-induction": {
     "zh": {
-      "title": "第五张截图",
-      "description": "许澄要给自动连点功能写一条对任意规模成立的规则保证。截图只能检验有限规模的实现；她把抽象规则单独拿出来，从n=1起证明任意k的正确结构都能在不改删旧点线的情况下推进到k+1。"
+      "title": "还差一只扣子吗",
+      "description": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。"
     },
     "en": {
-      "title": "The Fifth Screenshot",
-      "description": "Xu Cheng needs to write a rule guarantee for an automatic point-connection feature that holds at any scale. Screenshots can test only finitely many sizes of the implementation; she separates out the abstract rule and proves from n=1 that any correct structure at an arbitrary k can advance to k+1 without changing or deleting existing points or edges."
+      "title": "Are We One Clip Short?",
+      "description": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes."
     }
   },
   "/concept-fables/0542-sampling-bias": {
     "zh": {
-      "title": "80%的便签被翻到了背面",
-      "description": "健身房经理用App问卷决定是否提前晚课，100名App会员全部回答且80%支持。她随后发现另100名前台/电话会员从未见到问卷，并通过补访得到其中20人支持；完整200人支持率因此是50%，原便利渠道系统性偏向了更支持调整的一组。"
+      "title": "大提琴赶不上提前的车",
+      "description": "八成同意提前发车。等杜枚背着大提琴来问票箱在哪儿，陈澜才发现那二十张票都来自同一场排练。"
     },
     "en": {
-      "title": "The 80% Note Gets Turned Over",
-      "description": "A gym manager uses an app survey to decide whether to move an evening class earlier. All 100 app members respond and 80% support the change. She then discovers another 100 front-desk/phone members who never saw the survey and follows up with them, finding 20 supporters. The full 200-member support rate is therefore 50%, showing that the convenience channel systematically overrepresented the more supportive group."
+      "title": "The Cello Would Miss the Early Coach",
+      "description": "Eight in ten agreed to leave earlier. When Mae arrives with her cello and asks where the ballot box was, Anna checks whose votes she actually counted."
     }
   },
   "/concept-fables/0542-regression-to-the-mean": {
     "zh": {
-      "title": "红签下的第二行数字",
-      "description": "三只称重传感器第一次都读到96 g，被按规则贴红签。无调整复测得到100、104、100 g，实际均值约101.33 g；林琪再用稳定值100 g加独立等概率−4/0/+4 g波动的有限模型核对，确认极端值筛选本身就会造成平均回摆，不能把这次复测改善当成维修效果。"
+      "title": "抽屉里的蓝沙包",
+      "description": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。"
     },
     "en": {
-      "title": "The Second Row beneath the Red Tags",
-      "description": "Three weighing sensors all read 96 g on the first check and are red-tagged under the inspection rule. An unadjusted retest gives 100, 104, and 100 g, with an actual mean of about 101.33 g. Lin Qi then checks a finite model with a stable value of 100 g and independent, equally likely −4/0/+4 g fluctuations, confirming that selection by an extreme first value can itself create average movement back toward the center and that the retest improvement cannot be treated as a repair effect."
+      "title": "The Blue Beanbags in the Drawer",
+      "description": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer."
     }
   },
   "/concept-fables/0542-bayesian-updating": {
     "zh": {
-      "title": "蓝贴旁的两本记录",
-      "description": "无编号模块只可能来自A或B两批；对眼前同型号返修件，当天记录给A/B先验1/4与3/4。蓝贴在A/B中的条件概率为1/2与1/6，更新后两边各1/2，于是林珂改变查找策略，但并未确认来源。"
+      "title": "椅脚上的蓝胶带",
+      "description": "四十把椅子里，有三十把来自楼下。最后这把椅脚上露出一圈蓝胶带，孟楠得重新想想该先问谁。"
     },
     "en": {
-      "title": "Two Logs Beside a Blue Sticker",
-      "description": "An unnumbered module can come only from batches A or B. For the same-model returns in question, the day’s records assign priors of 1/4 and 3/4. The blue sticker has conditional probabilities 1/2 and 1/6 under A and B, so the updated probabilities become 1/2 each. Lin Ke changes her search strategy without confirming the source."
+      "title": "The Blue Tape on the Chair Leg",
+      "description": "Thirty of the forty borrowed chairs came from downstairs. A ring of blue tape on the last chair changes where Lucy looks first."
     }
   },
   "/concept-fables/0611-mental-models": {
     "zh": {
-      "title": "6:30还在手机上",
-      "description": "叶宁要赶早班火车，把晨间供暖从7:00拖到6:30；旧界面立即用“下一次6:30”反馈草稿状态，使她按已生效来安排行程。实际设备仍执行7:00。她后来看到草稿计划、住宅当前计划与下发确认被分开呈现，预测才随界面反馈一起改变。"
+      "title": "手机上已经是六点半",
+      "description": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。"
     },
     "en": {
-      "title": "6:30 Is Still on the Phone",
-      "description": "Ye Ning needs to catch an early train and drags the morning heating schedule from 7:00 to 6:30. The old interface immediately shows “Next: 6:30” for the draft state, so she plans her morning as if the change has already taken effect. The device still follows 7:00. Later, when the draft schedule, current home schedule, and deployment confirmation are shown separately, her prediction changes with the visible system feedback."
+      "title": "Six Thirty on the Phone",
+      "description": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times."
     }
   },
   "/concept-fables/0611-file-hierarchy": {
     "zh": {
-      "title": "周五的收藏",
-      "description": "设计工作室同时维护两个活动项目，两边都合法地有final.pdf。叶桐用完整父子路径完成河畔节印刷交付；客户确认项目完成后，她手动把项目目录从Active移入Archive，文件仍在但旧路径失效。业务资产号帮助团队更新位置记录，却不被当作文件系统永久身份。"
+      "title": "那页上印着周日",
+      "description": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。"
     },
     "en": {
-      "title": "Friday’s Bookmark",
-      "description": "A design studio maintains two event projects, and both legitimately contain a file named final.pdf. Ye Tong uses the full parent-child path to complete the RiverFest print delivery. After the client confirms the project is finished, she manually moves the project directory from Active to Archive; the file remains, but the old path stops working. A business asset number helps the team update its location record, but it is not treated as a permanent file-system identity."
+      "title": "The Page That Said Sunday",
+      "description": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday."
     }
   },
   "/concept-fables/0611-least-privilege": {
     "zh": {
-      "title": "最后一张照片在17:54传完",
-      "description": "周末摄影师需要在48小时内持续上传并替换自己提交的活动照片。团队先在测试环境比较同一越界请求在整站管理员与窄角色下的服务端结果，再正式只发放活动上传区的读取、上传和替换本人文件权限；周日18:00权限完全撤回。"
+      "title": "六点关门的相册",
+      "description": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。"
     },
     "en": {
-      "title": "The Last Photo Finishes Uploading at 17:54",
-      "description": "A weekend photographer needs to keep uploading and replacing his own event photos during a 48-hour window. The team first compares the server-side result of the same out-of-scope request under a site-wide administrator role and a narrow role in a test environment. The production account is then granted only read, upload, and own-file replacement access within the event upload area, and all access is revoked at 18:00 Sunday."
+      "title": "The Photo Drop Closes at Six",
+      "description": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six."
     }
   },
   "/concept-fables/0612-database-normalization": {
     "zh": {
-      "title": "今天送河路，旧签收单还写着松街",
-      "description": "器材租赁店要给老客户周遥送一套灯架。旧单表把客户当前联系方式和每笔历史租单的送达地址混在同一组字段里；沈禾用原始签收凭证核对历史快照，再把Customer与Rental按不同事实拆开并通过键关联。今天订单取当前资料，旧订单保持原地址。"
+      "title": "还去松街吗",
+      "description": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。"
     },
     "en": {
-      "title": "Today’s Delivery Goes to River Road; the Old Receipt Still Says Pine Street",
-      "description": "An equipment-rental shop needs to deliver a lighting rig to returning customer Zhou Yao. The old single table mixes the customer’s current contact information with the delivery address of each historical rental. Shen He checks the historical snapshot against the original signed receipt, then separates Customer and Rental facts and reconnects them with keys. Today’s order uses the current information, while the old order preserves its original address."
+      "title": "Pine Street Again?",
+      "description": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too."
     }
   },
   "/concept-fables/0612-distributed-consensus": {
     "zh": {
-      "title": "页面超时以后，梅先查预约结果",
-      "description": "固定五节点、非拜占庭的预约服务发生网络分裂。任期8领导只把梅的14:00请求持久写到A、B两台便失联；任期9新领导C在多数节点提交另一条14:00预约命令并应用后才返回成功。后续D在任期10凭较新日志获三票，当旧任期42复制到多数时仍不直接提交，而由当前任期43多数提交后带动前缀提交。"
+      "title": "四点见，约上了吗",
+      "description": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。"
     },
     "en": {
-      "title": "After the Page Times Out, Mei Checks the Booking Result",
-      "description": "A fixed five-node, non-Byzantine booking service experiences a network partition. The term-8 leader persistently writes Mei’s 14:00 request to only A and B before losing contact. In term 9, new leader C commits another 14:00 booking command on a majority and applies it before returning success. Later, D wins term 10 with three votes because of its more up-to-date log; even after old-term entry 42 is replicated to a majority, it is not committed merely by counting copies, but becomes part of the committed prefix after current-term entry 43 is replicated to a majority."
+      "title": "See You at Four?",
+      "description": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot."
     }
   },
   "/concept-fables/0612-defense-in-depth": {
     "zh": {
-      "title": "恢复名单上的三个订单号",
-      "description": "配送平台在隔离演练环境中预设一个客服会话已失守。网络分区阻断财务和备份网络，应用角色限制到指定测试队列；队列内仍有三笔测试订单被改，审计日志让监测锁定订单集合，恢复人员只还原这三笔，另一个正常演练订单保留有效修改。"
+      "title": "只找回这三行",
+      "description": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。"
     },
     "en": {
-      "title": "Three Order IDs on the Recovery List",
-      "description": "In an isolated exercise environment, a delivery platform assumes that one customer-service session is already compromised. Network segmentation blocks the finance and backup networks, while the application role limits actions to a dedicated test queue. Three permitted test orders are still changed. Audit logs let monitoring identify that affected set, and recovery restores only those three while preserving the valid address B on the separate normal exercise order N-17."
+      "title": "Just Those Three Lines",
+      "description": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place."
     }
   },
   "/concept-fables/0613-modularity": {
     "zh": {
-      "title": "蓝字典的封面去了哪里",
-      "description": "二手书平台最初让商品页、聊天预览和导出工具直接使用供应商URL。供应商改变链接规则时，蓝字典的三个调用方都要修改；团队随后统一存mediaId，并通过get(mediaId)获取当前可用URL。第二次迁移在mediaId映射、对象内容、访问语义和接口契约保持不变时，只需改媒体组件内部。"
+      "title": "请再笑一次",
+      "description": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。"
     },
     "en": {
-      "title": "Where Did the Blue Dictionary’s Cover Go?",
-      "description": "A secondhand-book platform initially lets the product page, chat preview, and export tool use storage-provider URLs directly. When the provider changes its link rules, all three callers for the blue dictionary must be changed. The team then stores mediaId consistently and obtains a currently usable URL through get(mediaId). During the second migration, only the media component needs to change because the mediaId mapping, object content, access semantics, and interface contract remain unchanged."
+      "title": "Play Her Laugh Again",
+      "description": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three."
     }
   },
   "/concept-fables/0613-software-testing": {
     "zh": {
-      "title": "优惠入口等到€21.60才打开",
-      "description": "咖啡店上线九折优惠前，3杯×€8在无税、运费或其他附加费的测试规则下应为€21.60，页面却两次稳定显示€23.20。安澜保留两张失败订单，开发者随后调试出“只给一杯打折”的实现问题；修复后原用例确认通过，再检查同类边界与原本正确路径。"
+      "title": "少减的 1.20 欧",
+      "description": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。"
     },
     "en": {
-      "title": "The Discount Stays Closed Until the Total Reaches €21.60",
-      "description": "Before a coffee shop releases a 10%-off promotion, three €8 drinks should total €21.60 under a test rule with no tax, delivery charge, or other fee, but the page repeatedly shows €23.20. An Lan keeps two failed orders. Only afterward does the developer debug the implementation and locate a one-item-only discount. Once fixed, the original case passes, then the team checks the two-item boundary and previously correct one-item and no-discount paths."
+      "title": "The Missing €1.20",
+      "description": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40."
     }
   },
   "/concept-fables/0613-computational-complexity": {
     "zh": {
-      "title": "17:00以前的400张报销单",
-      "description": "财务团队17:00前要完成重复发票初筛。配对法对100、200、400条做4,950、19,900、79,800次比较，更快电脑只改单步常数。哈希索引在键长有界、查找期望成本固定、插入摊还成本固定的假设下按记录处理；同键记录仍交人工复核。"
+      "title": "八十把伞，两张一样的号",
+      "description": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。"
     },
     "en": {
-      "title": "400 Expense Records before 17:00",
-      "description": "The finance team needs invoice screening before 17:00. The pairwise method uses 4,950, 19,900, and 79,800 comparisons for 100, 200, and 400 records; faster hardware changes only per-step constants. A hash index processes records under bounded-key, fixed expected lookup, and fixed amortized insertion assumptions. Matching keys still go to human reviewers."
+      "title": "Eighty Umbrellas and Two Number 24s",
+      "description": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats."
     }
   },
   "/concept-fables/0711-mass-balance": {
     "zh": {
-      "title": "罐车等着一枚放行章",
-      "description": "清洗剂试产结束后，550 kg液体已离开过程边界进入待放行罐车，30 kg湿滤饼也在11:50称重后离开边界。韩宁把8:00–12:00内600 kg输入和系统库存200→220 kg放在同一湿质量基准核算，得到600 − 580 = 20 kg，正好对应库存增加20 kg；产品仍等待独立质量检验。"
+      "title": "还有哪一桌没签",
+      "description": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。"
     },
     "en": {
-      "title": "The Tanker Waits for a Release Stamp",
-      "description": "After the cleaning-agent trial, 550 kg of liquid has crossed the process boundary into a tanker that is still awaiting release, while 30 kg of wet filter cake left the boundary after being weighed at 11:50. Han Ning places the 600 kg input from 8:00–12:00 and the system inventory change from 200 to 220 kg on the same wet-mass basis, giving 600 − 580 = 20 kg, exactly matching the 20 kg inventory increase. The product still awaits an independent quality test."
+      "title": "Who Hasn’t Signed?",
+      "description": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap."
     }
   },
   "/concept-fables/0711-residence-time": {
     "zh": {
-      "title": "计算器写着6分钟，收集瓶一直排到20分钟",
-      "description": "1200 L调节罐在200 L/min一次通过清水条件下，名义空间时间V/Q为6 min。毛宁瞬时加入100 g惰性示踪物，把0–20 min出口连续分成五段收集，并在20 min后确认信号回到仪器背景范围。五段教学回收量用代表时刻近似加权得5.95 min，但并不表示每份流体都停6分钟。"
+      "title": "六分钟还没到",
+      "description": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。"
     },
     "en": {
-      "title": "The Calculator Says 6 Minutes, but the Collection Bottles Continue to 20",
-      "description": "For a 1200 L conditioning tank under once-through water flow at 200 L/min, the nominal space time V/Q is 6 min. Mao Ning injects a 100 g inert tracer pulse, divides the 0–20 min outlet continuously into five collection intervals, and after 20 min continues sampling until the signal returns to the instrument’s background range. The five simplified teaching recoveries give an approximate mass-weighted time of 5.95 min using representative interval times, but that does not mean every fluid element remains for 6 min."
+      "title": "Six Minutes Aren’t Up Yet",
+      "description": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel."
     }
   },
   "/concept-fables/0711-process-control": {
     "zh": {
-      "title": "午饭前的那排空瓶",
-      "description": "果酱工坊过去用固定蒸汽位置就能稳定灌装。冷库原料进入后，出口工作温度下降，林澄根据测量结果加热；等原料逐渐回温，同样的加热又开始过多，她只好再收回蒸汽。故事入口是一个简单闭环：测结果、和目标比较、再改变可控输入。"
+      "title": "排练室里谁还穿着外套",
+      "description": "合唱团提着谱子来了，外套却没人脱。昨天好用的暖气旋钮位置，今天只把屋子暖到 18 度。"
     },
     "en": {
-      "title": "The Empty Bottles Before Lunch",
-      "description": "A jam workshop had been able to keep filling stable with a fixed steam setting. When chilled raw material entered, the outlet working temperature fell, so Lin Cheng increased heating in response to the measurement. As the material gradually warmed, the same heating became excessive and she had to reduce the steam again. The story uses one simple loop: measure the result, compare it with the target, then change a controllable input."
+      "title": "Who’s Still Wearing a Coat?",
+      "description": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today."
     }
   },
   "/concept-fables/0712-treatment-train": {
     "zh": {
-      "title": "没拆开的第二支滤芯",
-      "description": "社区维修站雨后要洗二十多辆满是砂泥的单车，原本够用的细滤芯很快堵住。季岚把这批预先干擦过明显链条油、且未使用乳化型除油剂的清洗回水，依次经过沉砂、自由油分离和细滤；前段先拿走粗砂与浮油，让新的后段滤芯承受更小负荷，但增加了清泥、收油和占地。"
+      "title": "铃只响了两下",
+      "description": "外公做的磨坊只响了两下。陈遥换了粗网，铃有望响起来，砂子却一路滑到了水车边。"
     },
     "en": {
-      "title": "The Second Spare Filter",
-      "description": "After rain, a community repair station needs to wash more than twenty bicycles covered in grit. The fine filter that had normally been sufficient clogs quickly. Ji Lan routes this wash water—after visible chain oil has already been wiped off and without emulsifying degreaser—through grit settling, free-oil separation, and then fine filtration. The upstream stages remove coarse solids and floating free oil before they reach the new downstream filter, at the cost of more space, sludge removal, oil collection, and maintenance."
+      "title": "The Bell Rang Twice",
+      "description": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel."
     }
   },
   "/concept-fables/0712-source-control": {
     "zh": {
-      "title": "越修越高的烟囱",
-      "description": "窑场每收到一次烟尘投诉就把烟囱加高，直到落在远处水库上的黑灰又被全城喝了回来。"
+      "title": "第十三面旗还在布上",
+      "description": "舞厅里要十二面旗。小姑娘问门外能不能也挂一面，可十二张纸样从桌头排到桌尾，布已经快用完了。"
     },
     "en": {
-      "title": "The Chimney That Kept Growing",
-      "description": "A kiln yard answers every smoke complaint by raising its chimney, until soot falling on a distant reservoir returns in the whole city's drinking water."
+      "title": "The Thirteenth Pennant",
+      "description": "The band needs twelve pennants. A girl asks for another flag to mark the entrance, just as the twelve patterns reach almost to the end of the cloth."
     }
   },
   "/concept-fables/0712-life-cycle-assessment": {
     "zh": {
-      "title": "杯子在装茶以前",
-      "description": "客栈老板想选出最清洁的茶杯，却发现一只杯子的故事早在装茶之前开始，也不会在客人喝完时结束。"
+      "title": "雪街从哪扇门走",
+      "description": "同一条雪街要在四个礼堂上台。杜佳已经有了两个数，走到装货口，又发现一个能改变结果的空位。"
     },
     "en": {
-      "title": "Before the Cup Held Tea",
-      "description": "An innkeeper seeks the cleanest cup for serving tea and discovers that a cup's story begins before the tea and continues after the guest leaves."
+      "title": "How the Snowy Street Got to the Show",
+      "description": "A snowy street has to appear in four halls. Tess has two estimates until she spots a space at the loading door that could change the result."
     }
   },
   "/concept-fables/0713-grid-balancing": {
     "zh": {
-      "title": "电量够用，怎么又买起了电",
-      "description": "大学开放日原计划的全天电量仍有余量，但厚云提前到来、体育馆又提前启动设备，使某一时刻的本地功率不足。公共电网立即承担净差额，电池控制系统自动快速放电；米娅随后延后一组可调负荷，避免原计划启动造成的额外外购并保留电池余量。"
+      "title": "箭头掉了个头",
+      "description": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。"
     },
     "en": {
-      "title": "Enough Energy, but Rising Grid Imports",
-      "description": "The university open-day plan still has enough energy over the whole day, but thick cloud arrives early just as the arena starts equipment tests, leaving local instantaneous power insufficient. The public grid immediately supplies the net difference and the battery control system rapidly increases discharge. Mia then delays one flexible load to avoid the extra imports its scheduled start would require and preserve battery energy for later in the evening."
+      "title": "The Arrow Turned Around",
+      "description": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around."
     }
   },
   "/concept-fables/0713-energy-efficiency": {
     "zh": {
       "title": "那条不能上楼的毛巾",
-      "description": "酒店要决定是否再换两台烘干机。新机器第一次只用了4.8 kWh，但毛巾仍有潮气，这次结果不能用来比较效率。苏芮随后用干重相同的12 kg毛巾、相近脱水后含水状态和同一最终干燥要求重新测试：旧机约9 kWh，新机约6 kWh，但新机每批更慢。"
+      "description": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。"
     },
     "en": {
-      "title": "The Towel That Could Not Go Upstairs",
-      "description": "The hotel must decide whether to replace two more dryers. The new machine uses only 4.8 kWh in its first run, but the towels are still damp, so that result cannot be used to compare efficiency. Su Rui then repeats the test with 12 kg dry weight of the same towels, similar post-spin moisture conditions, and the same final dryness requirement: the old dryer uses about 9 kWh and the new one about 6 kWh, but the new machine takes longer per load."
+      "title": "The Towel That Couldn't Go Upstairs",
+      "description": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem."
     }
   },
   "/concept-fables/0713-energy-storage": {
     "zh": {
-      "title": "装满水却点不亮灯的水库",
-      "description": "岛上的高水库存够了一夜的风，却因一根太窄的水管，没能撑过庆典开始的那一刻。"
+      "title": "露天电影的茶",
+      "description": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。"
     },
     "en": {
-      "title": "The Full Reservoir That Could Not Light the Town",
-      "description": "An island reservoir stores a whole night of wind, yet one narrow pipe cannot carry the town through the instant its festival begins."
+      "title": "Tea at the Film Night",
+      "description": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea."
     }
   },
   "/concept-fables/0714-feedback-control": {
     "zh": {
-      "title": "等那只黄点纸箱",
-      "description": "礼盒包装线上，贴标头与检查相机相隔几个箱位。乔薇第一次右调后，下一张画面仍来自调整前已经贴好的纸箱，她又右调一次；等两次调整对应的纸箱陆续到达相机，标签从接近中央变成偏右。她随后给调整后的第一只纸箱贴黄点，等它到达相机再决定下一步。"
+      "title": "船朝着第五棵柳树",
+      "description": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。"
     },
     "en": {
-      "title": "Wait for the Yellow-Dot Box",
-      "description": "On a gift-box packaging line, the labeling head and inspection camera are separated by several box positions. After Qiao Wei makes the first adjustment to the right, the next camera image still shows a box labeled before that adjustment, so she adjusts right once more. When the boxes corresponding to the two adjustments later reach the camera, the label moves from near the center to too far right. She then marks the first box after an adjustment with a yellow dot and waits until that box reaches the camera before deciding what to do next."
+      "title": "The Fifth Willow",
+      "description": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock."
     }
   },
   "/concept-fables/0714-signal-to-noise-ratio": {
     "zh": {
-      "title": "耳机更响，句尾还是听不清",
-      "description": "陶艺馆要在闭馆前录好一段访谈，抽风设备不能停。阿岚先提高同一支麦克风的录音输入增益，人声和风扇声一起变大，却没有明显更容易辨认。她把麦克风移近师傅，让目标人声在进入录音设备之前相对更强，再重新设好输入增益完成录音。"
+      "title": "它唱了三个音",
+      "description": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。"
     },
     "en": {
-      "title": "Louder Headphones, the Same Lost Words",
-      "description": "A pottery studio needs to finish recording an interview before closing, while the ventilation equipment cannot be turned off. A Lan first increases the recording input gain on the same microphone; the voice and fan noise both become louder, without becoming noticeably easier to distinguish. She then moves the microphone closer to the craftsperson so that the target voice is relatively stronger before entering the recorder, and sets an appropriate input gain before completing the recording."
+      "title": "It Sang Three Notes",
+      "description": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird."
     }
   },
   "/concept-fables/0714-fail-safe-design": {
     "zh": {
-      "title": "断气以后落下的刹车",
-      "description": "矿场升降笼原本靠气压推住刹车，一根管子破裂后，众人才发现故障发生时机器会选择哪一边。"
+      "title": "小熊一直在倒水",
+      "description": "断掉控制盒电源，科学馆小熊的灯熄了，水还在流。许安换了会在失电时回到关闭位置的演示阀，再看水究竟停没停。"
     },
     "en": {
-      "title": "The Brake That Fell When the Air Was Lost",
-      "description": "A mine cage relies on air pressure to apply its brake, until a ruptured pipe reveals which way the machine chooses when it fails."
+      "title": "The Bear Kept Pouring",
+      "description": "The museum bear’s light goes out, but it keeps pouring. Anna tries a valve that returns to closed when power fails and watches the water to see whether it stops."
     }
   },
   "/concept-fables/0715-stress-strain": {
     "zh": {
-      "title": "最不肯弯的车轴",
-      "description": "车匠为庆典挑中一根受压时最直的车轴，却在第一处深坑前发现，直、强与不易断并不是一回事。"
+      "title": "先别剪那卷松紧带",
+      "description": "六顶纸帽等着换带。新松紧带比旧的多拉长 1 厘米，陈意差点把整卷放回去。"
     },
     "en": {
-      "title": "The Axle That Refused to Bend",
-      "description": "A cartwright chooses the axle that stays straightest under load, then learns at the first deep rut that stiffness, strength, and resistance to breaking are not the same."
+      "title": "Don’t Cut That Roll Yet",
+      "description": "Six paper hats need new elastic. The new strip stretched an extra centimetre, and Iris nearly put the roll back."
     }
   },
   "/concept-fables/0715-fatigue": {
     "zh": {
-      "title": "从未超载的吊钩",
-      "description": "码头吊钩每次都只提额定重量的一半，却在第八千多次起吊时，从一道旧划痕处突然裂开。"
+      "title": "少了一张名字牌",
+      "description": "照片都在，名字牌掉了。周潼往上一看，昨天刚用过的夹子上多了一条细线。"
     },
     "en": {
-      "title": "The Hook That Was Never Overloaded",
-      "description": "A dock hook lifts only half its rated load each time, yet cracks from an old scratch after more than eight thousand lifts."
+      "title": "The Missing Name Card",
+      "description": "The photographs are all there, but a name card has fallen. June looks up and sees a fine line in the clip she used yesterday."
     }
   },
   "/concept-fables/0715-engineering-tolerance": {
     "zh": {
-      "title": "每一块都合格的拱门",
-      "description": "二十家石坊交来的拱石全都通过木尺检验，合在一起时，最后一块却怎么也放不进去。"
+      "title": "这一对字牌塞不进去",
+      "description": "两张字牌单独量都合格，放在一起却卡进了木座。梅佳伸手量了量槽的两头。"
     },
     "en": {
-      "title": "The Arch Whose Every Stone Passed",
-      "description": "Every arch stone from twenty workshops passes its wooden gauge, yet the final stone will not fit when the pieces meet."
+      "title": "These Two Tiles Won’t Go In",
+      "description": "Both tiles measure within their allowed widths. Poppy puts them side by side and they jam in the wooden stand."
     }
   },
   "/concept-fables/0716-stability-and-control": {
     "zh": {
-      "title": "最稳的船错过了港口",
-      "description": "船主为了让渡船再也不倾斜，不断加深龙骨、加宽船身，最后它顶住了侧风，也拒绝听从舵手。"
+      "title": "木船一正，手先别伸",
+      "description": "一号船很快回正，帮忙的人伸手想接。它又越过中间，摇向另一边。"
     },
     "en": {
-      "title": "The Steadiest Ship Missed the Harbour",
-      "description": "An owner deepens a ferry's keel and widens its hull until it resists every roll, then finds that it also resists its helmsman."
+      "title": "Wait Until It Stops Rocking",
+      "description": "The first boat comes upright so quickly that the helper reaches for it. It keeps going and swings the other way."
     }
   },
   "/concept-fables/0716-drag": {
     "zh": {
-      "title": "赢了赛船的货船",
-      "description": "一艘新货船在空载试航中快过全港，却为了送完同一批粮食，多跑了两趟。"
+      "title": "第二个圆点贴在哪儿",
+      "description": "风快一倍，表针会走到两倍吗？陈桃把第二个圆点捏在手里，还没来得及贴。"
     },
     "en": {
-      "title": "The Cargo Boat That Won the Race",
-      "description": "A new cargo boat outruns every vessel in the harbour while empty, then needs two extra voyages to deliver the same grain."
+      "title": "Where Does the Second Dot Go?",
+      "description": "If the air moves twice as fast, will the needle go twice as far? Ruby has the second dot ready to stick on."
     }
   },
   "/concept-fables/0716-redundancy": {
     "zh": {
-      "title": "两台一起沉默的水泵",
-      "description": "渡船装了两台排水泵，船主以为漏水不再可怕，却没有注意它们共用同一块低处配电板。"
+      "title": "大屏停了，火车还在走",
+      "description": "大屏停在蓝站，车已经到了橙站。桌下备用平板还亮着，孩子们却看不见。"
     },
     "en": {
-      "title": "The Two Pumps That Fell Silent Together",
-      "description": "A ferry owner installs two bilge pumps and believes leaks are no longer dangerous, overlooking the low-mounted switchboard they share."
+      "title": "The Screen Stopped. The Train Didn’t.",
+      "description": "The big screen still says Blue Station. The little train is at Orange, and the spare screen is lit where nobody can see it."
     }
   },
   "/concept-fables/0721-thermal-processing": {
     "zh": {
-      "title": "最慢热的那一罐",
-      "description": "罐头房的蒸汽表已经越过目标刻线，仓库里却还是鼓起了一排罐盖，因为最里面那罐从未热透。"
+      "title": "不肯落下去的那一勺",
+      "description": "周远从镜头里等着果酱落下来。许宁把勺子越倾越斜，莓果酱仍挂在勺边。"
     },
     "en": {
-      "title": "The Jar That Heated Last",
-      "description": "The cannery's steam gauge passes its target mark, yet a row of lids later swells because the innermost jar never heated through."
+      "title": "The Spoonful That Wouldn't Fall",
+      "description": "Owen is waiting for the berry sauce to fall into the frame. Mara tilts the spoon farther, and the sauce still hangs there."
     }
   },
   "/concept-fables/0721-water-activity": {
     "zh": {
-      "title": "看起来更干的那一盒",
-      "description": "点心商只按总水分挑选远行货物，外表较干的糕先长了霉，亮晶晶的果酱却仍安稳地封在罐里。"
+      "title": "掰不断的那片饼干",
+      "description": "两种果酱的标签都写着含水量约 22%。挨着一种酱的薄脆却已经能掰弯。"
     },
     "en": {
-      "title": "The Box That Looked Drier",
-      "description": "A confectioner chooses travel goods by total moisture alone; the drier-looking cake moulds while glossy preserve remains sound in its jar."
+      "title": "The Cracker That Wouldn't Snap",
+      "description": "Both fruit dip labels say about 22 percent water. The cracker beside one of the cups bends without a snap."
     }
   },
   "/concept-fables/0721-haccp": {
     "zh": {
-      "title": "最后一口尝不出的危险",
-      "description": "肉饼坊把安全交给出炉后的试吃者，直到一炉味道正常的饼让春集上的客人接连病倒。"
+      "title": "门口那辆小车",
+      "description": "老方已经把手搭上推车。传送带末端的测试包却落进了不该去的托盘。"
     },
     "en": {
-      "title": "The Danger the Final Taste Could Not Find",
-      "description": "A pie shop entrusts safety to a final taster, until normal-tasting pies from one oven make customers at the spring fair ill."
+      "title": "The Cart at the Door",
+      "description": "Dan already has a hand on the cart. At the end of the belt, the marked test packet lands in the wrong tray."
     }
   },
   "/concept-fables/0722-structure-property-relationship": {
     "zh": {
-      "title": "同一张配方的两块玻璃",
-      "description": "两家玻璃坊照着同一张配方烧窗，成品看起来毫无区别，第一场寒雨却只击碎了其中一边。"
+      "title": "小陶马在鞠躬",
+      "description": "前蹄一放上去，小陶马就在展箱里低下了头。方琪找来同样大的一块灰泡棉，手里的分量却变了。"
     },
     "en": {
-      "title": "Two Panes from the Same Recipe",
-      "description": "Two glassworks follow the same recipe for a winter garden; the panes look identical until the first cold rain breaks only one side."
+      "title": "Why Is the Little Horse Bowing?",
+      "description": "The little horse dips its nose as soon as its hooves touch the case lining. Amy picks up a piece of foam the same size, but it feels different in her hand."
     }
   },
   "/concept-fables/0722-anisotropy": {
     "zh": {
-      "title": "只朝一个方向长大的门",
-      "description": "木匠用最结实的长板做仓门，雨季里它没有变长多少，却横着挤死了整副门框。"
+      "title": "把食谱放开看看",
+      "description": "钱姨得拿木勺压住食谱，才看得见盐放多少。夏宁从同一张封面纸上剪下两块，只改了折的方向。"
     },
     "en": {
-      "title": "The Door That Grew in One Direction",
-      "description": "A carpenter builds a storehouse door from his strongest long boards; in the wet season they barely lengthen, yet swell sideways until the frame is trapped."
+      "title": "Go On, Let Go of the Recipe",
+      "description": "Aunt May has to pin the recipe open with her spoon. Nina cuts two squares from the same cover sheet and changes only the way she folds them."
     }
   },
   "/concept-fables/0722-design-for-circularity": {
     "zh": {
-      "title": "写着“可回收”的灯",
-      "description": "街灯厂把“可回收”刻在每只灯壳上，一个坏掉的小开关却让整盏灯只能进入废料场。"
+      "title": "红提手，十七号",
+      "description": "小宇托着提手断了的画袋走到公园出口。柜台还在另一头，这只袋子下周还有人要用。"
     },
     "en": {
-      "title": "The Lamp Marked Recyclable",
-      "description": "A street-lamp maker stamps Recyclable on every casing, yet one failed switch sends the whole lamp to the waste yard."
+      "title": "Red Handle, Number Seventeen",
+      "description": "Finn carries his drawing bag to the park gate with one handle loose. The desk is at the other end, and the bag has another job next weekend."
     }
   },
   "/concept-fables/0723-fibre-structure-property": {
     "zh": {
-      "title": "最厚的雨衣",
-      "description": "邮队为山路挑了最厚的羊毛雨衣，第一场长雨后，它吸饱了水，也把穿衣的人拖得最慢。"
+      "title": "那只伸不进袖口的手",
+      "description": "两件衣服用同一卷蓝纱，袖口撑开的幅度却不同。林雪看过线圈的变化，给男孩换了袖边。"
     },
     "en": {
-      "title": "The Thickest Raincoat",
-      "description": "Mountain couriers choose the thickest wool raincoat; after the first long storm it holds the most water and slows its wearer most."
+      "title": "The Hand That Wouldn't Go Through",
+      "description": "Two blue fabrics came from the same spool and stretched differently. Mia follows the movement of the loops before changing the cuffs."
     }
   },
   "/concept-fables/0723-grain-and-pattern-alignment": {
     "zh": {
-      "title": "省下一尺布的制服",
-      "description": "裁衣坊为了省下昂贵格纹布，把袖片和前襟转着塞进空处，制服穿上身后也跟着转了起来。"
+      "title": "侧面那一张",
+      "description": "用旧格纹窗帘裁裙子，周荔发现纸样外边对齐时，缝好后的绿线反而接不上。"
     },
     "en": {
-      "title": "The Uniform That Saved One Yard of Cloth",
-      "description": "To save costly checked cloth, a workshop rotates sleeves and fronts into empty spaces; once worn, the uniforms begin twisting too."
+      "title": "The Side View",
+      "description": "Lena is cutting a skirt from an old plaid curtain. The green stripes appear to match at the paper edges, until she checks where the seams will actually meet."
     }
   },
   "/concept-fables/0723-supply-chain-traceability": {
     "zh": {
-      "title": "没有姓氏的棉线",
-      "description": "一批校服被发现使用禁用染料，店主手里证书齐全，却说不出问题棉线进了哪一件衣服。"
+      "title": "哪十二条围裙用的是旧幕布",
+      "description": "开门前一刻钟，江娜发现两箱灰围裙里有两条放错了。她逐个核对号码，确认哪些真用过捐来的旧幕布。"
     },
     "en": {
-      "title": "Cotton Thread Without a Family Name",
-      "description": "A batch of school uniforms contains a banned dye; the merchant has certificates for every supplier but cannot say which garments received the affected thread."
+      "title": "Which Twelve Were Made from the Curtain?",
+      "description": "Fifteen minutes before opening, Jess finds two aprons in the wrong boxes. She traces their tags to check which twelve came from the donated curtain."
     }
   },
   "/concept-fables/0724-cut-off-grade": {
     "zh": {
-      "title": "昨天的废石",
-      "description": "矿长把铜含量低于红线的石头称作废物，几年后，新工艺却让同一堆石头重新排在选矿厂门口。"
+      "title": "两张卡都写着 0.8%",
+      "description": "两张卡正面都写着含铜 0.8%。翻到背面，弟弟才发现只有一张能赚到代币。"
     },
     "en": {
-      "title": "Yesterday's Waste Rock",
-      "description": "A mine manager calls every rock below a red copper line waste; years later, a new process sends the same pile back to the mill gate."
+      "title": "Both Cards Say 0.8%",
+      "description": "Both cards say 0.8% copper on the front. It takes turning them over to see that only one earns tokens."
     }
   },
   "/concept-fables/0724-extraction-externalities": {
     "zh": {
-      "title": "最便宜的石头",
-      "description": "市府选中了报价最低的采石场，桥梁省下的钱却从公路、果园和下游水渠的账上重新花了出去。"
+      "title": "菜地里的那张账单",
+      "description": "陶艺教室准备订黏土。菜园的人来借桶，带来一笔报价上从来没有的清理费。"
     },
     "en": {
-      "title": "The Cheapest Stone",
-      "description": "The city selects the lowest-priced quarry, then spends the savings again through road repairs, damaged orchards, and a silted downstream canal."
+      "title": "The Bill in the Garden",
+      "description": "The pottery class is about to order clay. The gardener comes looking for buckets and brings a bill the quote left out."
     }
   },
   "/concept-fables/0724-geotechnical-risk": {
     "zh": {
-      "title": "没有移动的那根标杆",
-      "description": "露天矿坡脚开始渗出浑水，经理仍指着一根没有移动的标杆，坚持整面山坡都很安全。"
+      "title": "把那根红线先擦掉",
+      "description": "旧导览是一条红线，新坡面记录是一片阴影。林静把它们叠在一起，发现有人可能在边上停下来拍照。"
     },
     "en": {
-      "title": "The Survey Pin That Did Not Move",
-      "description": "Muddy water begins seeping from an open-pit slope, but the manager points to one unmoved survey pin and declares the entire wall safe."
+      "title": "Rub Out the Red Line",
+      "description": "The old guide has a red route. The new note has a shaded patch. Eva lays one over the other and sees where people might stop to take pictures."
     }
   },
   "/concept-fables/0731-human-scale": {
     "zh": {
-      "title": "入口前的两只花箱",
-      "description": "阅读节明天开场，花箱和桌椅都已摆好。周宁准备签字收工时，却在入口前遇见一辆过不去的婴儿车。"
+      "title": "柜台上露出两只眼睛",
+      "description": "小满带了零花钱来买第一张电影票，踮起脚也看不见今天放什么。周佳坐下来，才知道他眼前隔着什么。"
     },
     "en": {
-      "title": "The Two Planters by the Entrance",
-      "description": "The reading festival opens tomorrow, and the planters and tables are already in place. Zhou Ning is about to sign off on the setup when a stroller gets stuck near the entrance."
+      "title": "Two Eyes Above the Counter",
+      "description": "Tom brings his pocket money to buy the first cinema ticket. Even on tiptoe he can’t read what’s showing. Grace sits down and sees what’s in the way."
     }
   },
   "/concept-fables/0731-mixed-use-development": {
     "zh": {
-      "title": "回家前的三件事",
-      "description": "托育点、眼镜店和面包店都在家门口，陈禾却接连两天没能办完下班后的几件事。他带去观察会的，是一条绕了又绕的路线。"
+      "title": "星期天还得坐几站",
+      "description": "胡敏推的是被罩，孙师傅量的是快递柜。两个人在楼下说起，原来还有件事得搭公交才能办。"
     },
     "en": {
-      "title": "Three Errands on the Way Home",
-      "description": "The childcare centre, optical shop and bakery are all close to home, yet Chen He fails to finish his errands two evenings in a row. He brings the neighbourhood meeting a route full of detours."
+      "title": "How Many Stops This Sunday?",
+      "description": "Nell is heading for the bus with a duvet cover. Dan is measuring up another parcel point. Their conversation brings a different need into view."
     }
   },
   "/concept-fables/0731-adaptive-reuse": {
     "zh": {
-      "title": "旧厂房的新课表",
-      "description": "合作社想在旧印刷厂开学习厨房和手作课。许棠舍不得那排旧长桌，可把新课表放进旧房间，并不像换块招牌那么简单。"
+      "title": "那个等车的座位",
+      "description": "在旧候车室里，鼓手只敲了一下，余声却把报拍拉远了。程音想留下曾经等车的座位，也要让人真正来这里排练。"
     },
     "en": {
-      "title": "A New Timetable for the Old Printing Works",
-      "description": "A cooperative wants to open a teaching kitchen and craft classroom in an old printing works. Xu Tang wants to keep the old worktables, but fitting the new timetable into the old rooms takes more than a new sign."
+      "title": "The Seat Where She Used to Wait",
+      "description": "The drummer strikes once in the old waiting room. The sound lingers so long that the count is hard to hear. Eva wants a rehearsal room that can keep something of the old station."
     }
   },
   "/concept-fables/0732-load-path": {
     "zh": {
-      "title": "每根梁都很结实的屋顶",
-      "description": "宴会厅的梁、柱和地基各自都通过检验，第一场大雪却在一只装饰托架上找到了它们之间断掉的路。"
+      "title": "粗柱旁边",
+      "description": "硬币又从黄点滑到了桌沿。平台下离它最近的，偏偏是整座模型最粗的柱子。"
     },
     "en": {
-      "title": "The Roof with Strong Beams Everywhere",
-      "description": "Every beam, column, and footing in a banquet hall passes inspection, but the first heavy snow finds the broken route between them at a decorative bracket."
+      "title": "Beside the Thick Post",
+      "description": "Another coin rolls right to the edge of the table. The thickest post stands right by the corner that keeps dipping."
     }
   },
   "/concept-fables/0732-factor-of-safety": {
     "zh": {
-      "title": "桥头那个巨大的“二”",
-      "description": "市长在桥头写下“承受力是需要的两倍”，直到洪水从这个数字没有计算过的桥墩下面掏走了河床。"
+      "title": "纸做的月亮",
+      "description": "纸月亮相当于六枚小垫圈。支臂试到十二枚才起折痕，罗莎却在挂月亮前又停了一下。"
     },
     "en": {
-      "title": "The Giant Number Two at the Bridge",
-      "description": "A mayor paints 'twice the required strength' at a bridge entrance, until a flood removes the riverbed beneath a pier that the number never considered."
+      "title": "The Paper Moon",
+      "description": "The paper moon weighs as much as six small washers. A spare arm first creased at twelve, and Rosa pauses before hanging the moon."
     }
   },
   "/concept-fables/0732-infrastructure-life-cycle": {
     "zh": {
-      "title": "预算表右边的六列",
-      "description": "林澈今天要提交公共通道更新方案。较贵的方案会挤压今年的照明预算，维护负责人却让她再看一张表。"
+      "title": "多出来的六栏",
+      "description": "姑娘手里攥着四十二枚筹码，正好够换一条步道、装一盏灯。等她把步道卡翻过来，背面还有六年的费用。"
     },
     "en": {
-      "title": "Six More Columns in the Budget",
-      "description": "Lin Che must submit a walkway upgrade plan today. The dearer option would squeeze this year’s lighting budget, but the maintenance manager asks her to look at another table."
+      "title": "Six More Columns",
+      "description": "The girl has forty-two tokens, just enough for the path and the lamp. The back of the path card carries six more years of costs."
     }
   },
   "/concept-fables/0811-nutrient-cycling": {
     "zh": {
-      "title": "十二枚磁片和一封邮件",
-      "description": "唐悠想省下半天课程准备时间，凭堆肥报告取消一次核查。写讲义时，一个问题让她停在了发送键前。"
+      "title": "那条线到门口就断了",
+      "description": "空菜筐会回到菜园，筐里的豆子却留在厨房。许莲重新画出离开、送入和留在园内的养分。"
     },
     "en": {
-      "title": "Twelve Tokens and an Email",
-      "description": "Tang You hopes to save half a day of class preparation by using a compost report to cancel a check. While writing the handout, a question stops her before she sends the email."
+      "title": "The Line Stopped at the Gate",
+      "description": "The empty basket comes back, but the beans stay in the kitchen. Lena redrafts her poster to show where nutrients can enter, leave or cycle within the garden."
     }
   },
   "/concept-fables/0811-integrated-pest-management": {
     "zh": {
-      "title": "绕开的那一段",
-      "description": "周末采摘前，何淼在入口旁发现新叶孔。整片处理的单子已经准备好了，她却还需要弄清这些痕迹意味着什么。"
+      "title": "有孔的那一排",
+      "description": "三排豆苗本来都要开放。朱玲看到叶洞后先比较旧照片和新叶，再决定观察哪一段、开放哪一段。"
     },
     "en": {
-      "title": "The Section They Walked Around",
-      "description": "Before the weekend harvest event, He Miao finds fresh holes in leaves near the entrance. The form for treating the whole area is ready, but she still needs to find out what the damage means."
+      "title": "The Row with Holes",
+      "description": "Jo plans to open three rows for picking. A hole in a leaf sends her to photos from the day before, then back through all three rows to decide where to act."
     }
   },
   "/concept-fables/0811-selective-breeding-tradeoffs": {
     "zh": {
-      "title": "只剩一个评估名额",
-      "description": "奶牛育种组下一阶段只够评估一个候选。程知眼前，生产预测最高的一份资料，并没有在每一列都领先。"
+      "title": "谁的番茄多留一年",
+      "description": "五篮比四篮多，但尝过番茄的人更愿意选四篮那排做冷菜。童芮得决定明年把正式试种的一排留给谁。"
     },
     "en": {
-      "title": "Only One Evaluation Slot Remained",
-      "description": "The dairy breeding team can evaluate only one candidate in the next stage. The record with the highest production prediction does not lead in every column."
+      "title": "Which Tomato Gets Another Year?",
+      "description": "One row produced five baskets and another four. The smaller harvest wins the tasting vote. Nora has one full trial row for next year and has to pick what matters for the fair."
     }
   },
   "/concept-fables/0812-grafting": {
     "zh": {
-      "title": "照片里的最高枝",
-      "description": "繁殖展只差一张主照片就能送印。志愿者选中了最旺的新枝，顾遥却蹲下来寻找它的起点。"
+      "title": "两棵树都叫红玉",
+      "description": "方瑶想找一棵表弟够得着的苹果树。果园里两棵高矮不同，挂牌却都写着红玉。"
     },
     "en": {
-      "title": "The Tallest Shoot in the Photograph",
-      "description": "The propagation exhibit needs one main photograph before it can go to print. A volunteer picks the most vigorous new shoot, while Gu Yao crouches down to trace its origin."
+      "title": "Both Trees Say “Jonathan”",
+      "description": "Bea wants to find an apple tree her cousin can reach. The orchard has two trees of different heights with the same name on the sign."
     }
   },
   "/concept-fables/0812-microclimate": {
     "zh": {
-      "title": "院子两边",
-      "description": "植物展原本要在小院入口做对称陈列。第一次试摆到下午，林初发现相隔几步的两组盆栽并不一样。"
+      "title": "左边还湿，右边干了",
+      "description": "两盆花摆在图书馆门的两边，看着对称。傍晚往土上一摸，一边湿，另一边干了。"
     },
     "en": {
-      "title": "Two Sides of the Courtyard",
-      "description": "The plant exhibition is meant to have a symmetrical courtyard entrance. By the afternoon of the first trial, Lin Chu notices a difference between two groups of pots just a few steps apart."
+      "title": "Still Damp on the Left",
+      "description": "There’s one pot on either side of the library door. By evening one still feels damp and the other is dry."
     }
   },
   "/concept-fables/0812-phenology": {
     "zh": {
-      "title": "日历没有迟到",
-      "description": "果园每年都在同一天迎接蜂箱，那年梨花提前开放，蜂车准时到达时，枝头已经落满白瓣。"
+      "title": "花还没开，海报先到了",
+      "description": "去年的这一天已经有玉兰开了。今年海报到了，窗外还是合着花苞。"
     },
     "en": {
-      "title": "The Calendar Was Not Late",
-      "description": "The orchard receives its hives on the same date every year; when blossom opens early, the bees arrive exactly on time beneath falling petals."
+      "title": "The Poster Beat the Blossom",
+      "description": "Last year the magnolia already had open flowers on this date. This year the poster arrives to a tree full of closed buds."
     }
   },
   "/concept-fables/0821-sustainable-yield": {
     "zh": {
-      "title": "预留单的后半段",
-      "description": "木工坊想提前排好下一季的材料，许岑桌上的生长预测看起来也有余地。回复供料前，她又翻到了另一行记录。"
+      "title": "第九条板凳先别写名字",
+      "description": "林地记着会长十二份，小杰先留了九张板凳卡。翻到下一行，才看见有些树也会自然死去。"
     },
     "en": {
-      "title": "The Second Half of the Reservation",
-      "description": "The workshop wants to plan next season’s materials, and the growth projection on Xu Cen’s desk seems to leave room. Before confirming supply, she notices another line."
+      "title": "Leave the Ninth Bench for Now",
+      "description": "The woodland is due to grow twelve units, and Leo has nine bench cards. Then he turns the page and sees how much live wood may be lost."
     }
   },
   "/concept-fables/0821-ecological-succession": {
     "zh": {
-      "title": "旧观察点的新树影",
-      "description": "下一季课程原本只需重印旧路线。沈禾提前踩点，却发现多年的草地观察站已经不再是记忆中的样子。"
+      "title": "木桩还在，草地小了",
+      "description": "旧地图写着“开阔草地”。沈禾站在同一根木桩下举起取景框，一半都是灌木。"
     },
     "en": {
-      "title": "New Shadows at the Old Stop",
-      "description": "The next course was meant to reuse the old route. When Shen He checks the familiar grassland stop, it no longer looks like the place in the earlier records."
+      "title": "The Post Is Still Here",
+      "description": "The old map says “Open Meadow.” Jo holds up a viewfinder at the same marker post. Half of it is shrubs."
     }
   },
   "/concept-fables/0821-fire-ecology": {
     "zh": {
-      "title": "同一场火，三个停留点",
-      "description": "叶澄只有二十分钟带游客看火后的森林。她先选中一处黑色地表，调查组却送来了另外几个地点的照片。"
+      "title": "把绿色那张也留下",
+      "description": "照片一张黑、一张绿。小禾觉得一定来自两处地方，直到他去看背面的调查编号。"
     },
     "en": {
-      "title": "One Fire, Three Stops",
-      "description": "Ye Cheng has twenty minutes to show visitors a forest after fire. She chooses a patch of blackened ground, then the survey team sends photographs from other locations."
+      "title": "Keep the Green Picture Too",
+      "description": "One photograph shows black ground and another shows green leaves. Finn turns them over and checks where each was taken."
     }
   },
   "/concept-fables/0831-maximum-sustainable-yield": {
     "zh": {
-      "title": "午前的仓位预约",
-      "description": "午前就要回复冷库了。唐沅想拿整排仓位的折扣，却还不能确定合作社下一季的稳定到货量。"
+      "title": "“每回都拿二十五格？”",
+      "description": "配音说每一轮都能取走二十五格，小成却把模型湖的起点拨到二十格。照拿以后，湖就没回到原样。"
     },
     "en": {
-      "title": "A Storage Booking Before Noon",
-      "description": "Tang Yuan must reply to the cold-storage operator before noon. She wants the full-row discount, but the cooperative’s steady arrival volume for next season is still uncertain."
+      "title": "“Twenty-Five Every Time?”",
+      "description": "The recording says visitors can take twenty-five units every round. Ben changes the starting amount and can’t get the lake back to where it began."
     }
   },
   "/concept-fables/0831-bycatch": {
     "zh": {
-      "title": "签字栏上的便签",
-      "description": "餐厅们等着确定下一季度的食材成本。孟青手里的两份鱼货记录，目标鱼到货量差不多，附件却不一样。"
+      "title": "小鱼没有上岸",
+      "description": "两张秤台照看着像差不多的一天，姚文却在底下翻出一条没有上岸的小鱼。"
     },
     "en": {
-      "title": "The Note on the Signature Line",
-      "description": "The restaurants are waiting to fix next quarter's ingredient costs. Meng Qing has two fish-supply records with similar target-fish deliveries but different supporting information."
+      "title": "The Little Fish Never Reached the Quay",
+      "description": "The two pictures at the quay look like much the same day. Then Joan finds a photograph of a fish that never came ashore."
     }
   },
   "/concept-fables/0831-fisheries-co-management": {
     "zh": {
-      "title": "透明纸上的边界",
-      "description": "程放想在周五前定好一条渔业作业边界。办公室里的直线很省事，渔民带来的几张透明纸却让它不再那么简单。"
+      "title": "最后一班谁来等",
+      "description": "登记窗口要关了，最后一批船还没回。新办法该让谁留下，渔业站要和两个组织一起定。"
     },
     "en": {
-      "title": "The Boundary on the Transparent Sheets",
-      "description": "Cheng Fang wants a fishing boundary settled by Friday. The office's straight line is convenient, until fishers lay their transparent sheets over it."
+      "title": "Who Will Wait for the Last Boats?",
+      "description": "The reporting desk is about to close and the last boats are still out. The fisheries office and two groups have to agree who will keep it open."
     }
   },
   "/concept-fables/0841-one-health": {
     "zh": {
-      "title": "暂缓开放的院角",
-      "description": "第一次家庭开放日前，顾遥把农场路线排得很紧凑。一场雨和一次共同试走，让最方便的院角有了新的问题。"
+      "title": "池塘边那条路",
+      "description": "长椅放在围栏边，孩子看得到羊，大人也能歇一歇。顺路走一遍，顾遥发现还要给别的东西留地方。"
     },
     "en": {
-      "title": "The Courtyard Corner That Waited",
-      "description": "Before the farm's first family open day, Gu Yao has planned a compact route. Rain and a joint walk-through raise new questions about its most convenient corner."
+      "title": "The Route by the Pond",
+      "description": "A bench by the pen would let adults rest while their children watched the goats. Trying the route shows Lena what else needs room."
     }
   },
   "/concept-fables/0841-herd-immunity": {
     "zh": {
-      "title": "红片会走到哪里",
-      "description": "两张接触图都是八蓝两白。季岚只有十分钟，要让听众明白为什么红片未必能走到同一个地方。"
+      "title": "红片停在哪儿",
+      "description": "两块演示板都是八张蓝卡、两张白卡。小林拿着红片，想看看两块板上是不是都能走到同一个地方。"
     },
     "en": {
-      "title": "Where Will the Red Token Go?",
-      "description": "Both contact diagrams have eight blue cards and two white ones. Ji Lan has ten minutes to show her audience why a red token may travel differently on them."
+      "title": "Where the Red Counter Stops",
+      "description": "The demonstration boards each have eight blue cards and two white ones. Sam wants to know whether the red counter can get to the other white card on both boards."
     }
   },
   "/concept-fables/0841-five-domains-welfare": {
     "zh": {
       "title": "两场探访之间",
-      "description": "兔舍吃喝稳定，干净又安静，苏岑已排好全天探访。照护员却请她多看几次走廊有人经过时的情形。"
+      "description": "兔舍周六要重新开放。有一个空格就在两场探访之间，孩子想把名字填进去。"
     },
     "en": {
       "title": "Between Two Visits",
-      "description": "The rabbit housing is clean and quiet, feeding is stable, and Su Cen has scheduled visits all day. The care worker asks her to watch more closely when people pass along the corridor."
+      "description": "The rabbit room reopens on Saturday. One slot on the sheet is empty, and a boy wants to put his name in it."
     }
   },
   "/concept-fables/0911-caries-biofilm": {
     "zh": {
-      "title": "还没有洞的那颗牙",
-      "description": "糕点学徒为保住婚宴订单不断试味，牙面一块尚未成洞的白斑，迫使他在赶工与改变致病条件之间选择。"
+      "title": "两张卡之间还缺一张",
+      "description": "展板只留了“完整”和“有洞”两栏。周艾用三幅模型图，给表面尚完整而内部已发生变化的牙留出位置。"
     },
     "en": {
-      "title": "The Tooth That Had No Hole Yet",
-      "description": "A pastry apprentice keeps tasting tiny spoonfuls to save a wedding order, until an intact white mark on his tooth forces him to choose between speed and changing the conditions that produced it."
+      "title": "The Missing Middle Card",
+      "description": "Tessa’s exhibition has just two labels: “Looks whole” and “Has a hole.” The tooth model needs a place for changes that occur before the surface breaks."
     }
   },
   "/concept-fables/0911-occlusion": {
     "zh": {
-      "title": "总是先碰到的那颗牙",
-      "description": "牙医为赶上琴师演出，只凭一次静态咬纸完成牙冠，随后不得不在继续磨牙与承认重做之间选择。"
+      "title": "模型先碰到哪一颗",
+      "description": "同样的模型牙，合上时却先在左边响一声。钟鸣和同学用纸条观察不同位置下真正接触的是哪一部分。"
     },
     "en": {
-      "title": "The Tooth That Always Met First",
-      "description": "A dentist rushes a musician's new crown by trusting one still bite, then must choose between grinding more healthy tooth and admitting the crown needs to be remade."
+      "title": "Which Model Tooth Touches First?",
+      "description": "The model teeth click on the left before the right side closes. Owen and his partner use two strips of paper to see where the teeth touch in different positions."
     }
   },
   "/concept-fables/0911-minimal-intervention-dentistry": {
     "zh": {
-      "title": "一颗牙的第四次修补",
-      "description": "商人陆明曾三次相信整块更换旧填料最可靠；第四次修补时，他与牙医不得不面对那些整齐更新已经耗去多少真牙。"
+      "title": "别把整块都擦掉",
+      "description": "看见牙模型上一小块灰色，爸爸误以为整片积木都代表坏掉的牙。程亚最后把大片白色放回照片。"
     },
     "en": {
-      "title": "A Tooth's Fourth Repair",
-      "description": "Merchant Lu Ming has trusted three complete replacements of the same filling; at the fourth repair, he and his dentist must face how much sound tooth those tidy renewals have already spent."
+      "title": "Leave the Whole Piece in the Picture",
+      "description": "A small grey patch on a tooth model makes Dad think an entire section is damaged. Maya puts the healthy white area back before he takes the picture."
     }
   },
   "/concept-fables/0912-differential-diagnosis": {
     "zh": {
-      "title": "星期日就不疼的头",
-      "description": "厂医因印刷学徒小浦的头痛每逢星期日便消失，将其归为压力；当同样规律蔓延到整间工坊，省事答案开始变得危险。"
+      "title": "最后一排有三只手",
+      "description": "最后一排有人听不清问题，陈葵先想到他的听力。翻到背面，座位图上却有三个人举过手。"
     },
     "en": {
-      "title": "The Headache That Rested on Sundays",
-      "description": "A factory doctor calls printing apprentice Xiaopu's workday headaches stress because they disappear on Sundays, until the same pattern spreads across the room and makes the convenient answer dangerous."
+      "title": "Three Hands in the Back Row",
+      "description": "Cara thinks about the student’s hearing first. Then she turns the page and sees three raised hands on the seating plan."
     }
   },
   "/concept-fables/0912-base-rate-reasoning": {
     "zh": {
-      "title": "一百二十张红纸",
-      "description": "卫生主管在低风险职工筛查中得到120张阳性红纸便急于庆功，直到它们按疾病基础率与假阳性率重新排列。"
+      "title": "她数了两堆红牌",
+      "description": "牌架说十张标记牌能筛中九张。叶可拿到的是红牌，想知道其中到底有多少真有记号。"
     },
     "en": {
-      "title": "One Hundred and Twenty Red Slips",
-      "description": "A health director celebrates 120 positive screens in a low-risk workforce, until the red slips are sorted by the starting frequency of disease and the test's false-positive rate."
+      "title": "She Counted Two Red Piles",
+      "description": "The sign says the game finds nine out of ten marked cards. Lea wants to know how many of the red cards really have a mark."
     }
   },
   "/concept-fables/0912-evidence-based-medicine": {
     "zh": {
-      "title": "论文里没有的那位病人",
-      "description": "年轻医生照着著名试验为屋顶匠老齐制定治疗，后来才发现他的梯子、工钱和最重要的治疗负担从未出现在论文表格中。"
+      "title": "报告里没有二十分钟",
+      "description": "研究里，视频让一些人少跑一趟诊所。石叔关心的是能不能按时到学校接外孙。"
     },
     "en": {
-      "title": "The Patient Missing from the Paper",
-      "description": "A young doctor follows a celebrated trial for roof worker Old Qi, then discovers that his ladders, wages, and most important treatment burden never appeared in the paper's table."
+      "title": "The Twenty Minutes Missing from the Study",
+      "description": "In the study, video saved some clinic trips. Mr King wants to reach the school gate in time to pick up his grandson."
     }
   },
   "/concept-fables/0913-early-warning-observation": {
     "zh": {
-      "title": "每个数字都还没有越线",
-      "description": "夜班护士发现几项看似普通的数字同时缓慢偏移，在任何单项变红之前，她必须打断一个已超负荷的病区。"
+      "title": "纸上的三只小碗",
+      "description": "假人说“都好”，赵悦的妹妹已经要贴上完成。三张先后记录让她看出模拟病人的表现还在变化。"
     },
     "en": {
-      "title": "Every Number Was Still Below Its Line",
-      "description": "A night nurse sees ordinary-looking numbers drift in the same direction and must interrupt an overstretched ward before any single box turns red."
+      "title": "The Three Bowls on the Cards",
+      "description": "The mannequin says it’s fine. Ava’s sister is about to put the green sticker on the board when three observations make her look again."
     }
   },
   "/concept-fables/0913-continuity-of-care": {
     "zh": {
-      "title": "第七次从头说起",
-      "description": "出院护士想在假日前送患者回家，散落的记录、无人负责的结果和一段未知楼梯，却让速度变成风险。"
+      "title": "不用从头说那一天",
+      "description": "彭瑛本想把整张纸上的解释再读一遍。新地点接过预约时先问十一点还能不能接电话，她只需要回答眼下的问题。"
     },
     "en": {
-      "title": "Beginning Again for the Seventh Time",
-      "description": "A discharge nurse tries to send a patient home before a holiday, but scattered records, an ownerless result, and an unknown staircase turn speed into risk."
+      "title": "No Need to Start Over",
+      "description": "Helen is ready to read her explanation all over again. The new clinic has the time she agreed to and first asks whether she can still speak privately."
     }
   },
   "/concept-fables/0913-informed-consent": {
     "zh": {
-      "title": "签名以后，谈话才开始",
-      "description": "裁缝米娅为配合排满的手术表签下文件，一枚铜顶针却暴露出患者与团队同意的是两个不同未来。"
+      "title": "先把签名栏空着",
+      "description": "梁茵已经准备替妈妈填预约单。工作人员请妈妈复述电话会面是什么，这才发现原来她以为之后还要坐车去一趟。"
     },
     "en": {
-      "title": "The Conversation That Began After the Signature",
-      "description": "Seamstress Mia signs for a hand procedure to satisfy a full operating list, but her brass thimble reveals that patient and team have agreed to different futures."
+      "title": "Leave the Signature Line Blank",
+      "description": "Amy has taken the cap off the pen when the clinic worker asks Mum what she expects from a phone appointment. She thinks the call is only a reminder before a visit."
     }
   },
   "/concept-fables/0914-sensitivity-specificity": {
     "zh": {
-      "title": "把门槛移低以后",
-      "description": "医院院长要求实验室降低阈值以少漏患者，却发现同一动作也把许多未患病者送进后续评估。"
+      "title": "桌上的两摞卡片",
+      "description": "扫描仪要找的是折痕，却把一条印上去的蓝线也标了出来。许宁把判定线往下移后，桌上的一摞卡越堆越高。"
     },
     "en": {
-      "title": "After the Threshold Was Lowered",
-      "description": "A hospital director lowers a laboratory threshold to miss fewer affected people, only to discover that the same move sends many unaffected people into follow-up."
+      "title": "The Two Piles on the Table",
+      "description": "The scanner is looking for creases, and it flags a postcard with a blue line printed on it. Since Ava lowered the cut-off, the pile beside Sam has grown."
     }
   },
   "/concept-fables/0914-signal-detection": {
     "zh": {
-      "title": "看见每一道影子的医生",
-      "description": "影像医生顾青漏掉一处微弱异常后，把每道灰影都标成可疑，直到误报挤满走廊，反而遮住最初的问题。"
+      "title": "玻璃后面的鸟",
+      "description": "志愿者还没问完，周雯已经按了“有鸟”。掀开玻璃一看，翅膀的形状从灯上来。"
     },
     "en": {
-      "title": "The Doctor Who Saw Every Shadow",
-      "description": "After missing a faint abnormality, imaging doctor Gu Qing marks every gray shadow suspicious until false alarms fill the corridor and obscure the original problem."
+      "title": "The Shape Behind the Glass",
+      "description": "Nell presses “bird” before the volunteer finishes asking. The shape that made her press the button was a reflection on the glass."
     }
   },
   "/concept-fables/0914-calibration": {
     "zh": {
-      "title": "十二支一起读错的温度计",
-      "description": "社区诊所十二支温度计读数完全一致；共同使用的主温度计却证明，一致也可能把同一种偏差保存下来。"
+      "title": "十二个一样的读数",
+      "description": "铜猫挨个上了十二台秤，屏上全是 102 克。钱宇刚要贴“已检查”，小莫问它原本有多重。"
     },
     "en": {
-      "title": "Twelve Thermometers That Agreed and Were Wrong",
-      "description": "Twelve thermometers in a community clinic agree perfectly, but their shared master thermometer reveals that agreement can preserve the same hidden bias."
+      "title": "Twelve Readings in a Row",
+      "description": "The brass cat reads 102 grams on twelve scales. Ezra reaches for the stickers and Mia asks what the cat actually weighs."
     }
   },
   "/concept-fables/0915-neuroplasticity": {
     "zh": {
-      "title": "第一个重新响起的音",
-      "description": "病后钢琴师贺闻五指总落在同一键上，一句“换条脑路”的速成许诺让他练到疼痛，最后从一颗纽扣和一个音重新开始。"
+      "title": "最后那个音又弹错了",
+      "description": "梁欣总在舅舅爱哼的歌里弹错一个音。等蓝圆点不见了，她才知道自己还记不记得那只琴键。"
     },
     "en": {
-      "title": "The First Note to Sound Again",
-      "description": "After illness leaves pianist He Wen's fingers landing on one key, a promise of quick brain rerouting drives him into painful repetition until one button and one note rebuild practice."
+      "title": "The Last Note Was Wrong Again",
+      "description": "Nell keeps missing one note in the tune her uncle used to hum. When the stickers go away, can she still find the key?"
     }
   },
   "/concept-fables/0915-graded-exposure": {
     "zh": {
-      "title": "只剩七级的楼梯",
-      "description": "脚伤愈合后，舞者简秋为保住角色急冲剧院七级楼梯；这次失败迫使她用一次次被检验的预测重新靠近舞台。"
+      "title": "广播只报了一个地名",
+      "description": "小邹怕一听到耳机里自己的声音就忘词。开场有三个地名，他只答应试一个。"
     },
     "en": {
-      "title": "The Staircase That Had Only Seven Steps Left",
-      "description": "After her ankle heals, dancer Jian Qiu rushes the theatre's seven stairs to keep her role; the failed leap forces a slower return built from tested predictions rather than pressure."
+      "title": "Just One Place Name",
+      "description": "Louis thinks he’ll forget his words as soon as he hears himself in the headphones. There are three place names in the opening. He agrees to try one."
     }
   },
   "/concept-fables/0915-biopsychosocial-model": {
     "zh": {
-      "title": "影像上只有一道浅线",
-      "description": "搬运工马良的持续疼痛先因影像浅线被否定，又被工头夸大；三份日常记录最终显出需要分别处理的相互负担。"
+      "title": "第三把椅子一直空着",
+      "description": "安姨把歌谱退回来了。等林婉把歌谱送回去，才看见她正查末班车。"
     },
     "en": {
-      "title": "Only a Faint Line on the Scan",
-      "description": "Porter Ma Liang's persistent pain is first dismissed by a faint scan finding and then exaggerated by his foreman, until three ordinary records reveal interacting burdens that require different actions."
+      "title": "The Third Chair Stayed Empty",
+      "description": "Jean sends her music back. When Beth brings it round again, Jean is checking the last bus."
     }
   },
   "/concept-fables/0916-therapeutic-window": {
     "zh": {
-      "title": "两条线之间的一小格",
-      "description": "病人的药量没有改变，身体清除药物的速度却变慢，昨日合适的暴露在今日悄悄越过了上面那条线。"
+      "title": "兔耳朵露得太早",
+      "description": "灯亮了一点，后排终于看见纸狐狸，下一幕的白兔也提前露头。施怡在旋钮旁找到两道有用的记号。"
     },
     "en": {
-      "title": "The Narrow Space Between Two Lines",
-      "description": "A patient's dose remains unchanged while the body's clearance slows, and yesterday's suitable exposure quietly crosses the upper line today."
+      "title": "The Rabbit’s Ears Came Out Too Soon",
+      "description": "Brighter light makes the paper fox visible from the back row and reveals the rabbit a scene early. Beth finds two useful marks beside the control."
     }
   },
   "/concept-fables/0916-pharmacokinetics": {
     "zh": {
-      "title": "同一颗药走过的两条路",
-      "description": "同样一颗药、同样一个时刻服下，病后归来的身体却让它停得更久，下一颗到来时，上一颗还没有离开。"
+      "title": "快门里只有一封信",
+      "description": "分拣桌上的一封黄信，被拍成了两场争论的证据。可快门按下前，铃究竟响了几次？"
     },
     "en": {
-      "title": "Two Journeys of the Same Tablet",
-      "description": "The same tablet is taken at the same hour, but an altered body keeps it longer, so the previous dose remains when the next arrives."
+      "title": "Only One Envelope in the Photo",
+      "description": "The sorting table has one yellow envelope in the photo. The boy says he put four in. Grace asks when the picture was taken."
     }
   },
   "/concept-fables/0916-drug-interactions": {
     "zh": {
-      "title": "每一瓶单独都没有错",
-      "description": "三位医生各自开出合理的药，瓶子单独看都没有问题，放到同一只药袋里后，病人却再也走不稳。"
+      "title": "小鱼刚才还在",
+      "description": "唐晴用任一灰片都还看得见纸鱼，两片一起插回原位，鱼却没了。弟弟先去找地上有没有。"
     },
     "en": {
-      "title": "Every Bottle Was Correct on Its Own",
-      "description": "Three physicians prescribe reasonable medicines; every bottle is correct alone, but together in one bag they leave the patient unable to walk steadily."
+      "title": "The Fish Was Here a Moment Ago",
+      "description": "Kate can see the paper fish through either grey sheet. Put both sheets back and it vanishes. Her brother checks the floor."
     }
   },
   "/concept-fables/0917-contextual-effects": {
     "zh": {
-      "title": "两间一模一样的治疗室",
-      "description": "疗养院声称一块稀有暖石能止痛，研究者把它和普通石头放进相同仪式里，病人却在两间房都报告改善。"
+      "title": "订货单上的金铅笔",
+      "description": "小爱第二遍的字写稳了。陶博正准备订更多金铅笔，米拉想起她两次写字时周围并不一样。"
     },
     "en": {
-      "title": "Two Identical Treatment Rooms",
-      "description": "A clinic claims that a rare heated stone relieves pain; a researcher places it and an ordinary stone within the same ritual, and patients improve in both rooms."
+      "title": "The Gold Pencil on the Form",
+      "description": "Alice’s second line comes out steadier. Toby is about to order more gold pencils when Mira recalls what else changed between the two attempts."
     }
   },
   "/concept-fables/0917-evidence-hierarchy": {
     "zh": {
-      "title": "同一张桌上的七份证据",
-      "description": "议会想知道一种草药是否有效，七份证据给出七种答案，因为它们其实在回答不同问题。"
+      "title": "压在最上面的那份报告",
+      "description": "印刷单压在最厚的报告上。箭头要指去楼上阅览室，皮娅提醒莫林，报告里多半是在同一层找路。"
     },
     "en": {
-      "title": "Seven Kinds of Evidence on One Table",
-      "description": "A council asks whether a herb works and receives seven answers from seven forms of evidence because they are answering different questions."
+      "title": "The Report That Stayed on Top",
+      "description": "The print order rests on the thickest report. Pia points out that most of the studies were about staying on one floor, while these arrows lead upstairs."
     }
   },
   "/concept-fables/0917-herb-drug-interactions": {
     "zh": {
-      "title": "那包没有被算作药的叶子",
-      "description": "病人每次都带来完整药单，却把每天喝的草叶茶留在厨房，因为他从未把天然植物当成用药的一部分。"
+      "title": "没写进表里的那张垫纸",
+      "description": "蓝圈在等候的孩子进门前变淡了。小乔准备换邮戳，葛兰先问台面上还放了什么。"
     },
     "en": {
-      "title": "The Leaves That Did Not Count as Medicine",
-      "description": "A patient brings a complete medicine list to every visit but leaves his daily herbal tea in the kitchen because he never considers a natural plant part of treatment."
+      "title": "The Sheet Nobody Wrote Down",
+      "description": "The blue circle fades just before the children arrive. Jo reaches for a spare stamp and Grace asks what else has been put on the tray."
     }
   },
   "/concept-fables/0921-person-centred-care": {
     "zh": {
-      "title": "早上八点才准起床的面包师",
-      "description": "养老院把所有人安排进同一张作息表，做了一辈子面包的老人却每天在锁着的厨房门外等天亮。"
+      "title": "这两个字我来写",
+      "description": "同一批卡片等着寄出，宋姨却请林舒把她那张先放一放。她要让妹妹认出里面的两个字是自己写的。"
     },
     "en": {
-      "title": "The Baker Who Was Not Allowed Up Before Eight",
-      "description": "A care home places everyone on one schedule, while a lifelong baker waits each dawn outside a locked kitchen."
+      "title": "These Two Words Are Mine",
+      "description": "The day centre’s cards are ready to go. Jean asks Leah to keep hers back. There are two words she wants her sister to see in her own handwriting."
     }
   },
   "/concept-fables/0921-dignity-of-risk": {
     "zh": {
-      "title": "一条永远不让他独自走的路",
-      "description": "照护人员为了避免一次跌倒，禁止成年男子独自乘车，结果他整整一年没有去看住在城另一头的姐姐。"
+      "title": "钱盒摆在哪一边",
+      "description": "方正把钱盒推到自己这边，想亲手卖一本书。罗佳记得上回找零出过错，这次两人商量怎么先试几单。"
     },
     "en": {
-      "title": "The Route He Was Never Allowed to Travel Alone",
-      "description": "After one fall, carers forbid an adult man from travelling alone; as a result, he does not visit his sister across town for an entire year."
+      "title": "Which Side for the Cash Box?",
+      "description": "Aaron pulls the cash box towards himself. Ruby remembers a mix-up with the change last time. They work out how he can try the first few sales."
     }
   },
   "/concept-fables/0921-universal-design": {
     "zh": {
-      "title": "只有“需要帮助的人”才走的门",
-      "description": "图书馆把无台阶入口藏在后巷并标成特殊通道，演讲当天，轮椅来宾却被堆满纸箱的门挡在外面。"
+      "title": "这一支也能按得动",
+      "description": "朱叔得另外借一支套着大按钮的录音笔，抱孩子的人和戴手套的人也碰到麻烦。孙荷请他们试试普通借具能不能做得好用一点。"
     },
     "en": {
-      "title": "The Door Reserved for People Who Needed Help",
-      "description": "A library hides its step-free entrance in an alley and labels it special access; on lecture day, a wheelchair user finds the door blocked by boxes."
+      "title": "This One Is Easy to Press Too",
+      "description": "Stan needs the spare recorder with the big buttons. So do people who never thought to ask for it. June invites them to try changing the regular one."
     }
   },
   "/concept-fables/0922-attachment": {
     "zh": {
-      "title": "每次哭声都换一个人",
-      "description": "临时照护所每天换班频繁，幼儿后来不再哭也不再求抱，工作人员却把这种安静当成了适应得好。"
+      "title": "那把椅子还在",
+      "description": "乐乐坐在椅脚旁，一整天都安安静静。等黄车滑到桌底，梅阿姨才看到他转回来找谁。"
     },
     "en": {
-      "title": "A Different Person for Every Cry",
-      "description": "Frequent shifts at a temporary care home bring a different adult to every cry; when a toddler stops crying and seeking comfort, staff mistake the silence for adjustment."
+      "title": "The Chair Was Still There",
+      "description": "Kit stays quietly by a chair until the yellow car rolls away. Then Mae sees whom he turns to look for."
     }
   },
   "/concept-fables/0922-safeguarding": {
     "zh": {
-      "title": "那句不能保证的秘密",
-      "description": "少年请活动中心老师绝不把一件事告诉任何人，老师若立刻答应，反而会把他独自留在危险里。"
+      "title": "不是写在白板上",
+      "description": "阿青怕一开口，全组都会知道。她留下来，梅姐先请她找个地方坐。"
     },
     "en": {
-      "title": "The Secret She Could Not Promise to Keep",
-      "description": "A young person asks a centre worker never to tell anyone; an immediate promise would leave him alone with the danger."
+      "title": "It Won’t Go on the Board",
+      "description": "Kit is afraid everyone will know if she says what made her feel unsafe. She stays behind to ask what would happen to what she tells Mae."
     }
   },
   "/concept-fables/0922-positive-youth-development": {
     "zh": {
-      "title": "只写着“不许”的青年中心",
-      "description": "青年中心为防止麻烦贴满禁令，窗户仍在一个雨夜被打破，因为年轻人在那里从未得到一把钥匙或一件正事。"
+      "title": "窗边新贴了张纸",
+      "description": "男生只想借线修书袋。一个周六以后，窗边那张纸由来过的人自己换了一张。"
     },
     "en": {
-      "title": "The Youth Centre Where Every Sign Said No",
-      "description": "A youth centre covers its walls with prohibitions, yet a window is broken on a rainy night because young people have never been given a key or meaningful work there."
+      "title": "A New Sign by the Window",
+      "description": "He only came to borrow thread. A week later, the young people at the table are putting up a new sign of their own."
     }
   },
   "/concept-fables/0923-ecological-systems-perspective": {
     "zh": {
-      "title": "每天迟到二十分钟的女孩",
-      "description": "学校把女孩的迟到归为态度问题，直到社工陪她走了一次早晨的路，发现托儿所和公交表把她困在同一段时间里。"
+      "title": "桌边空着的那个位置",
+      "description": "阿乔已经发过两次开始时间。周宁进门时，别人印好的画又挂起来了。"
     },
     "en": {
-      "title": "The Girl Who Was Twenty Minutes Late Every Day",
-      "description": "A school treats a girl's lateness as an attitude problem until a social worker walks her morning route and finds childcare and bus timetables trapping her in the same twenty minutes."
+      "title": "Maya’s Empty Place at the Table",
+      "description": "Jo has sent the start time twice. When Maya gets to the library, the other prints are hanging above the sink again."
     }
   },
   "/concept-fables/0923-therapeutic-alliance": {
     "zh": {
-      "title": "第三次没有来的来访者",
-      "description": "咨询师严格执行最合适的手册，来访者却在第三次会谈消失，因为两人从未说清究竟要一起解决什么。"
+      "title": "他是来改裤脚的",
+      "description": "又一排练习布摆好了，莫林第三次却没来。他回来是想拿那条一直没改好的裤子。"
     },
     "en": {
-      "title": "The Client Who Missed the Third Session",
-      "description": "A therapist follows the most suitable manual carefully, but the client disappears before session three because they never agreed what they were trying to solve together."
+      "title": "The Fold He Came For",
+      "description": "Another row of fabric strips is ready and Mo misses his third slot. When he comes back, he wants the trousers he brought in."
     }
   },
   "/concept-fables/0923-motivational-interviewing": {
     "zh": {
-      "title": "越劝越不想改的人",
-      "description": "任凯因饮酒错过女儿演出，咨询师越列举危害，他越替酒辩护，仿佛改变是对方想要而不是他自己想要。"
+      "title": "买完面包以后",
+      "description": "邻居把周六七点的菜地值班表递过来。任凯想种豆子，也想和女儿好好吃顿早饭。"
     },
     "en": {
-      "title": "The Man Who Wanted Change Less with Every Lecture",
-      "description": "Ren Kai misses his daughter's performance after drinking; the more a counsellor lists harms, the more he defends alcohol as though change belonged to someone else."
+      "title": "After the Bakery",
+      "description": "A neighbour offers Alex a seven o’clock slot at the garden. Alex wants to grow beans with his daughter and wants to keep Saturday breakfast with her."
     }
   },
   "/concept-fables/1011-invisible-labour": {
     "zh": {
-      "title": "从不出故障的房子",
-      "description": "雇主只看见家政员擦桌洗衣的时间，以为屋子其余时候会自己运转，直到她请了一周假。"
+      "title": "外婆来住的那个周五",
+      "description": "阿哲记得自己背过外婆的书袋，却直到外婆被楼门拦住才发现，提前问几点到、备门卡也有人一直在做。"
     },
     "en": {
-      "title": "The House Where Nothing Ever Went Wrong",
-      "description": "An employer counts only the housekeeper's hours spent wiping and washing and assumes the rest of the home runs itself until she takes one week off."
+      "title": "The Friday Gran Came to Stay",
+      "description": "Adam remembers carrying Gran’s bag. When she has no way through the front door, he sees the work of checking her plans and making sure she can get in."
     }
   },
   "/concept-fables/1011-standardisation-personalisation": {
     "zh": {
-      "title": "四十五分钟里一样的家",
-      "description": "家政公司要求每间屋子按同一清单在四十五分钟内完成，结果最整齐的一次服务，也把客户最需要保留的秩序清走了。"
+      "title": "三只开口朝外的杯子",
+      "description": "两户人家用同一张检查单。江姨伸手碰到高杯后，宋梅保留共用的清洗步骤，把三只小杯放到江姨选的位置。"
     },
     "en": {
-      "title": "Homes Made Identical in Forty-Five Minutes",
-      "description": "A cleaning company requires every home to follow one forty-five-minute checklist; its neatest visit removes the order its client most needed preserved."
+      "title": "Three Handles Facing Out",
+      "description": "Both households use the same checklist. Mei keeps the shared washing and drying steps and lets Edie choose a way to reach her cups easily."
     }
   },
   "/concept-fables/1011-cross-contamination": {
     "zh": {
-      "title": "那块越来越干净的抹布",
-      "description": "清洁员从厨房一路擦到儿童房，抹布上的污迹越来越淡，示踪粉却在整间屋子里越走越远。"
+      "title": "白盘上那道蓝线",
+      "description": "布还白着，白盘上却有一道蓝线。周琪用两只都没碰过印花台的展示盘做对照，找到颜色怎么绕了过来。"
     },
     "en": {
-      "title": "The Cloth That Looked Cleaner Every Time",
-      "description": "A cleaner wipes from kitchen to children's room; the cloth looks cleaner with each surface while tracer powder travels farther through the house."
+      "title": "The Blue Line on the White Plate",
+      "description": "The cloth still looks white. A blue line on a clean-looking display plate makes Ellie trace what the cloth touched before it reached the plate."
     }
   },
   "/concept-fables/1012-hair-and-skin-structure": {
     "zh": {
-      "title": "会长出来的根，不会愈合的发梢",
-      "description": "美发师把同一种强处理从新生发根涂到反复漂染的发梢，冲洗时，最旧的那一段先留在梳子上。"
+      "title": "新长的是哪一头",
+      "description": "额前的头发又长了一截。齐漫望着橡皮筋上挂住的分叉发梢，不知道等一等会不会也合起来。"
     },
     "en": {
-      "title": "Roots That Grow and Ends That Do Not Heal",
-      "description": "A stylist applies one strong process from new roots to repeatedly lightened ends; during rinsing, the oldest section remains in the comb."
+      "title": "Which End Is New?",
+      "description": "The hair at Elise’s forehead has grown. She looks at the split end caught in her hair tie and wonders whether waiting will make it close too."
     }
   },
   "/concept-fables/1012-colour-chemistry": {
     "zh": {
-      "title": "照片里的银灰色",
-      "description": "顾客带来一张银灰发色照片，美发师照抄照片上的配方，却没有先问她的黑发下面还藏着两年前的红染。"
+      "title": "两束都写了银灰",
+      "description": "两束头发共用一张“银灰”标签，在摄影灯下却一束偏暖，一束偏冷。"
     },
     "en": {
-      "title": "The Silver Grey in the Photograph",
-      "description": "A client brings a photograph of silver-grey hair; the stylist copies its formula without asking about the red dye still hidden beneath her dark hair."
+      "title": "Both Swatches Said Silver Grey",
+      "description": "Both swatches say “silver grey.” Under the photograph lamp one looks warmer and the other cooler."
     }
   },
   "/concept-fables/1012-ethical-consultation": {
     "zh": {
-      "title": "镜子旁多出来的红圈",
-      "description": "顾客只想修整眉形，美容顾问却在镜上圈出她从未介意过的下颌和鼻尖，随后递来一张更长的价目表。"
+      "title": "把那几张照片先收起来",
+      "description": "赵敏原来只想梳一下眉尾。看到几张修过的示范照，她不知不觉开始在镜子里数还有哪里不像。"
     },
     "en": {
-      "title": "The Extra Red Circles Beside the Mirror",
-      "description": "A client asks only for brow shaping; the consultant circles a jaw and nose she never disliked, then offers a much longer price list."
+      "title": "Put Those Photos Away for a Minute",
+      "description": "Mira came in to smooth a stray eyebrow. A few retouched sample photographs make her look for other things to change."
     }
   },
   "/concept-fables/1013-service-dominant-logic": {
     "zh": {
-      "title": "每道菜都完美的晚餐",
-      "description": "餐厅把周年晚餐设计成不容更改的七道菜，厨师交出了完美作品，淋雨赶来的客人却只想要热汤和安静。"
+      "title": "那条路从茶杯底下过",
+      "description": "下午茶的三层架挡住半张旧照片。两姐妹要讲给外孙女听的上学路，就停在茶杯前。"
     },
     "en": {
-      "title": "The Dinner Where Every Dish Was Perfect",
-      "description": "A restaurant designs an unchangeable seven-course anniversary dinner; the chef delivers perfect work to rain-soaked guests who want only hot soup and quiet."
+      "title": "The Road Went Under a Teacup",
+      "description": "The afternoon-tea stand covers half an old photograph. The school route the sisters want to show their granddaughter stops at the teacups."
     }
   },
   "/concept-fables/1013-service-recovery-paradox": {
     "zh": {
-      "title": "被安排错的那间房",
-      "description": "旅馆迅速补救一次订房错误后，客人比预期更满意；老板却据此放松核对，让同样错误一再发生。"
+      "title": "衣袋里少了条围巾",
+      "description": "陈茵拿错的围巾要赶在演出前找回来。那次取件的满意分比上回顺利拿件还高，经理却仍补了一道核对。"
     },
     "en": {
-      "title": "The Room Assigned by Mistake",
-      "description": "After a hotel recovers one booking mistake brilliantly, the guest is happier than expected; the owner relaxes checks and lets the error repeat."
+      "title": "The Scarf Missing from the Bag",
+      "description": "Helen needs her own scarf back before the show. She rates the recovery above her last trouble-free collection. The manager adds a check anyway."
     }
   },
   "/concept-fables/1013-revenue-management": {
     "zh": {
-      "title": "日落后就卖不出去的房间",
-      "description": "旅馆房间一旦空过当夜便永远失去收入，老板为避免空房多卖了几间，偏偏那晚所有客人都来了。"
+      "title": "五点那桌留不留",
+      "description": "最后一张五点桌有人肯提前订。唐盈看了演出日的记录，留了桌，还有一种结果要等到五点才会知道。"
     },
     "en": {
-      "title": "The Room That Could Not Be Sold After Sunset",
-      "description": "A hotel room earns nothing once its night passes; to avoid emptiness the owner sells several extra rooms, and that night every guest arrives."
+      "title": "Hold the Five O’Clock Table?",
+      "description": "A caller will book the last five o’clock table now. Nell checks the show-day numbers and keeps the table open. The actual result will have to wait."
     }
   },
   "/concept-fables/1014-progressive-overload": {
     "zh": {
-      "title": "每天都比昨天重的杠铃",
-      "description": "举重手把进步理解为每天多加一片铁，力量最初上升，后来动作先坏，疼痛再替训练表喊停。"
+      "title": "胶带线又往后移了",
+      "description": "小陶每周都想离筐更远一点。到了最远那道线，沙包在筐前停住了。"
     },
     "en": {
-      "title": "The Barbell That Grew Heavier Every Day",
-      "description": "A lifter defines progress as adding one plate every day; strength rises first, then technique fails before pain stops the programme."
+      "title": "The Tape Line Moved Again",
+      "description": "Rory wants to stand farther from the bowl each week. At the far line his red beanbag stops short."
     }
   },
   "/concept-fables/1014-periodisation": {
     "zh": {
-      "title": "每个星期都要到达巅峰的跑手",
-      "description": "赞助商要求跑手每周六都跑出最好成绩，她在训练场一次次获胜，真正决赛到来时，双腿却没有留下任何新鲜力气。"
+      "title": "留给那个周六",
+      "description": "黎澄已经画好四个单打比分空格。阿里的球拍碰上她的球拍，提醒他们开放日要打的是双打。"
     },
     "en": {
-      "title": "The Runner Who Had to Peak Every Week",
-      "description": "A sponsor demands a runner's best time every Saturday; she wins repeated training trials and reaches the real final with no fresh strength left."
+      "title": "The Saturday They Were Saving For",
+      "description": "Nina has already drawn four more boxes for singles scores. A tap of paddles reminds her that the open-day match is doubles."
     }
   },
   "/concept-fables/1014-constraints-led-approach": {
     "zh": {
-      "title": "没有对手时从不失误的前锋",
-      "description": "前锋在标志桶间把同一套过人动作练得毫无差错，比赛里第一个后卫没有站在教练画好的位置。"
+      "title": "空当换了一边",
+      "description": "小宋照着脚边的胶带滚球，泡沫球却撞上了挡板。两扇门里，这次空着的是另一扇。"
     },
     "en": {
-      "title": "The Forward Who Never Failed Without an Opponent",
-      "description": "A forward perfects one dribble among cones; in the match, the first defender refuses to stand where the coach drew him."
+      "title": "The Gap Was On the Other Side",
+      "description": "Leo follows the tape by his shoe and the foam ball hits a blocker. This time the other gate is open."
     }
   },
   "/concept-fables/1015-tourism-carrying-capacity": {
     "zh": {
-      "title": "五百人永远刚好的小岛",
-      "description": "海岛把每日上限定为五百人，以为一个数字能永久保护所有地方，四百名游客却在同一场低潮挤进了最脆弱的海湾。"
+      "title": "今天明明还有票",
+      "description": "公园今天还有六十张票。可孩子要去的看鸟窗前，赵姐已经拉上了绳。"
     },
     "en": {
-      "title": "The Island Where Five Hundred Was Always Perfect",
-      "description": "An island fixes a permanent daily limit of five hundred, yet four hundred visitors enter its most fragile bay during the same low tide."
+      "title": "There Were Still Tickets Today",
+      "description": "The park has sixty tickets left today. At the path to the window for watching birds, Gail has already put up a rope."
     }
   },
   "/concept-fables/1015-experience-economy": {
     "zh": {
-      "title": "那只歪掉的茶杯",
-      "description": "陶坊为游客准备了整齐表演和一排完美纪念杯，大家拍完照便忘了，只有一只亲手拉歪的杯子被带回了家。"
+      "title": "那张票印歪了",
+      "description": "每张纪念票都印着同一个站名。小木想印的，却是外婆小时候下车的那一站。"
     },
     "en": {
-      "title": "The Crooked Teacup",
-      "description": "A pottery studio stages a polished show and offers perfect souvenir cups; visitors forget them after photographs, but carry home one cup they shaped crookedly themselves."
+      "title": "The Ticket That Came Out Crooked",
+      "description": "Every souvenir ticket carries the same station. Alfie wants one for the place his nan used to get off the train."
     }
   },
   "/concept-fables/1015-tourism-leakage": {
     "zh": {
-      "title": "只在岛上住了一夜的一百枚金币",
-      "description": "游客在海岛度假村花下一百枚金币，政府庆祝收入增长，第二天却有大半金币随佣金、进口和利润离开了港口。"
+      "title": "账单印着村子的名字",
+      "description": "游客付了一百元，票据印着山谷村。小邱把收款拆开核对，发现纸封套里还有一笔会离村的款。"
     },
     "en": {
-      "title": "One Hundred Coins That Stayed on the Island for One Night",
-      "description": "A visitor spends one hundred coins at an island resort; officials celebrate, but by the next day most coins leave through commissions, imports, and remitted profit."
+      "title": "The Receipt Had the Village Name on It",
+      "description": "A visitor pays one hundred euros for a walk and gets a receipt bearing the village name. Sam looks at the payments and finds another outgoing cost in the booklet sleeve."
     }
   },
   "/concept-fables/1021-sanitation-service-chain": {
     "zh": {
-      "title": "城里最干净的厕所，城外最脏的河",
-      "description": "城市建成一万座新厕所后宣布卫生问题解决，粪污却由无监管车辆在夜里运到城外河岸倾倒。"
+      "title": "照片只拍到门口",
+      "description": "市集的绿门刚刷好。梁雪准备贴“全天开放”，却发现过去暂停使用的原因在门外还没有接上的服务。"
     },
     "en": {
-      "title": "The City's Cleanest Toilets and Its Dirtiest River",
-      "description": "After building ten thousand toilets, a city declares its sanitation problem solved while unregulated trucks dump the waste beside the river at night."
+      "title": "The Photo Stopped at the Door",
+      "description": "The green door has fresh paint. May is ready to post “Open all day” until she sees why last week’s service stopped beyond that doorway."
     }
   },
   "/concept-fables/1021-wash-behaviour-change": {
     "zh": {
-      "title": "每个人都知道该洗手的村庄",
-      "description": "村民在培训后都能背出洗手步骤，新水台却因离厨房太远、肥皂锁在柜里而很少有人使用。"
+      "title": "门后有一块肥皂",
+      "description": "孩子会念吃饭前洗手的画，却跟队走过水池。杨真看看肥皂放哪儿、队伍怎样走，再观察同一组人。"
     },
     "en": {
-      "title": "The Village Where Everyone Knew to Wash",
-      "description": "After training, every villager can recite the handwashing steps, yet the new station is rarely used because it is far from kitchens and the soap is locked away."
+      "title": "There Was Soap Behind the Door",
+      "description": "Children can read the handwashing poster and still go straight to lunch. May follows their route and looks at what it takes to stop."
     }
   },
   "/concept-fables/1021-wastewater-surveillance": {
     "zh": {
-      "title": "下水道发出的早信号",
-      "description": "城市污水中的病原标记突然上升，市长想据此寻找具体患者，实验室却只能确认整片汇水区正在发生变化。"
+      "title": "那条线只有一半的城",
+      "description": "图上第二周数值比第一周高。男孩指着地图边上没接入的一片屋子，陆思重新检查这条线可以代表哪里。"
     },
     "en": {
-      "title": "The Early Signal from the Sewer",
-      "description": "A pathogen marker rises sharply in city wastewater; the mayor wants individual patients identified, but the laboratory can confirm only a change across the catchment."
+      "title": "The Line Covered Half the Town",
+      "description": "A boy asks about houses beyond the blue line. Sam checks what the fictional wastewater readings cover before writing about a rising number."
     }
   },
   "/concept-fables/1022-hierarchy-of-controls": {
     "zh": {
-      "title": "发给每个人的一副新口罩",
-      "description": "家具厂每逢溶剂气味加重就换更好的口罩，却一直没有问，能否不让那股气味进入车间。"
+      "title": "工作台旁边的飘带",
+      "description": "故事节还没开，送书车就勾歪了欢迎纸带。再过一趟前，许琴得给推车和招牌都找到地方。"
     },
     "en": {
-      "title": "A New Mask for Every Worker",
-      "description": "A furniture factory responds to stronger solvent fumes with better masks but never asks whether the fumes can be kept out of the workshop."
+      "title": "The Streamer Beside the Worktable",
+      "description": "A book trolley catches the welcome streamer before the story festival opens. Before the next trip, Ada needs room for the trolley and a place for the sign."
     }
   },
   "/concept-fables/1022-swiss-cheese-model": {
     "zh": {
-      "title": "五道防线同时开着的夜班",
-      "description": "包装机伤人后，厂长只责怪最后按下按钮的工人，调查却在更早的五个环节里找到彼此对齐的缺口。"
+      "title": "拐角那块水",
+      "description": "拐角前，书在箱里滑了一下。徐晶绕到敞开的门后，才看见那张该在转弯前看见的牌。"
     },
     "en": {
-      "title": "The Night Shift When Five Defences Were Open",
-      "description": "After a packaging-machine injury, the manager blames the worker who pressed the final button; the investigation finds aligned gaps in five earlier defences."
+      "title": "The Puddle Around the Corner",
+      "description": "Two books slide to the end of a box on the turn. Grace finds the warning sign after she walks around the open door."
     }
   },
   "/concept-fables/1022-normalisation-of-deviance": {
     "zh": {
-      "title": "从未用过的救生艇",
-      "description": "渡船为了准点开航，逐渐省掉救生艇检查；多年没有事故，反而成了继续省略的最好理由。"
+      "title": "没标的那个箱子",
+      "description": "后门的箱子没挂标牌，带她的人说这就是空箱。梁可拉了一下，纸边皱了，箱子还在原地。"
     },
     "en": {
-      "title": "The Lifeboat That Had Never Been Needed",
-      "description": "A ferry gradually skips lifeboat checks to depart on time; years without an emergency become the strongest reason to keep skipping them."
+      "title": "The Box Without a Tag",
+      "description": "Nina was told a box without a tag by the back door was empty. She tugs. The rim crumples, and the box stays where it is."
     }
   },
   "/concept-fables/1031-deterrence": {
     "zh": {
-      "title": "没有人看见的城墙",
-      "description": "边城把最强防线藏在山后，又把警告说得含糊；对手看不见能力，也不相信决心，最终把沉默误认为空缺。"
+      "title": "留在原处的星星",
+      "description": "黄星星就在小陶够得着的地方。图书馆拼片桌上，他伸出了两个手指。"
     },
     "en": {
-      "title": "The Wall No One Could See",
-      "description": "A border state hides its strongest defences behind the mountains and speaks in vague warnings; its opponent sees neither capability nor resolve and mistakes silence for absence."
+      "title": "The Star That Stayed Where It Was",
+      "description": "The yellow star is within easy reach. Theo puts out two fingers at the library tile table."
     }
   },
   "/concept-fables/1031-ooda-loop": {
     "zh": {
-      "title": "最快下令的指挥官",
-      "description": "演习中的指挥官以四分钟完成一次决策为荣，却把每条新情报都塞进旧地图，因而比任何人更快地重复同一个错误。"
+      "title": "那不是买票的队",
+      "description": "第二个验票台已经开了，博物馆门口的队伍却几乎没动。莫娜绕到队伍前面才知道大家在等什么。"
     },
     "en": {
-      "title": "The Commander Who Issued Orders Fastest",
-      "description": "An exercise commander prides himself on four-minute decisions, yet forces every new report into an old map and repeats the same error faster than anyone else."
+      "title": "The Line That Wasn’t for Tickets",
+      "description": "A second check-in desk opens, and the museum line barely moves. Mona walks up to the front to find out what people are waiting for."
     }
   },
   "/concept-fables/1031-civilian-control": {
     "zh": {
-      "title": "将军桌上的第二枚印章",
-      "description": "边境胜利后，将军开始用军事印章发布税收与外交命令，因为他相信懂得怎样赢下一场战斗，也就懂得国家该追求什么。"
+      "title": "路线表上的两格签名",
+      "description": "集市已经给借书车留了位置。顾言手里拿着钥匙，路线表却还有一格等人签名。"
     },
     "en": {
-      "title": "The Second Seal on the General's Desk",
-      "description": "After a border victory, a general uses his military seal for tax and diplomatic orders, believing that knowing how to win a battle means knowing what the state should seek."
+      "title": "Two Boxes on the Route Form",
+      "description": "The fair has saved a space for the library van. Alex has the key in her hand, and there is a route form to sign."
     }
   },
   "/concept-fables/1032-situational-crime-prevention": {
     "zh": {
-      "title": "总在第三排消失的自行车",
-      "description": "车站每周都有自行车被盗，失窃却几乎总发生在被广告牌遮住、靠近后巷出口的第三排。"
+      "title": "第三把才是我的",
+      "description": "黑伞看着都一样。戏院门上写着要拿自己的那把，就连伞主人也得撑开才找得到标记。"
     },
     "en": {
-      "title": "The Bicycles That Vanished from Row Three",
-      "description": "Bicycles disappear from a station every week, almost always from row three behind an advertising board beside the rear-alley exit."
+      "title": "The Third One Is Mine",
+      "description": "The black umbrellas all look alike. The sign asks people to take their own, but the owner has to open one to look for her mark."
     }
   },
   "/concept-fables/1032-layered-security": {
     "zh": {
-      "title": "每道锁都各自有效的博物馆",
-      "description": "博物馆有门禁、摄像、展柜警报和守卫，每一项测试都合格，一枚被盗证件却从它们彼此的空隙间走了进去。"
+      "title": "纸船停在第几张桌",
+      "description": "盒子没压坏，托盘也没滑。清点表已经打过钩，小纸船却还没到展桌。"
     },
     "en": {
-      "title": "The Museum Where Every Lock Worked Alone",
-      "description": "A museum has access control, cameras, case alarms, and guards; every item passes its own test, yet a stolen badge walks through the gaps between them."
+      "title": "Which Table Gets the Paper Boat?",
+      "description": "The boat’s box and tray did their jobs. The register has a tick. The display table is still empty."
     }
   },
   "/concept-fables/1032-de-escalation": {
     "zh": {
-      "title": "声音越大，门厅越小",
-      "description": "父亲在医院门厅找不到住院的儿子，守卫每提高一次声音，围观者和退路便同时少一点。"
+      "title": "预约条上是哪间房",
+      "description": "两张预约都是七点，两个人都以为是眼前这张桌。梁音先听他们急着做什么。"
     },
     "en": {
-      "title": "The Louder the Voices, the Smaller the Lobby",
-      "description": "A father cannot find his hospitalized son; every time a guard raises his voice, the crowd grows and the available exits shrink."
+      "title": "Which Room Was on the Booking?",
+      "description": "Two booking slips say seven and both people think they have the same table. Lena starts by asking what each needs to do."
     }
   },
   "/concept-fables/1041-induced-demand": {
     "zh": {
-      "title": "多出来的第四条车道",
-      "description": "跨河桥加宽后，通勤时间短了一半；两年内，旧路线、旧时段和旧出行方式都随更快道路改变，桥又一次堵满。"
+      "title": "空出来的十分钟",
+      "description": "桥头新车道通了，周雪提早十分钟到外公家，又添了星期四的一趟。几个月后再排队，她发现车流里有几类不同的改变。"
     },
     "en": {
-      "title": "The Extra Fourth Lane",
-      "description": "A widened bridge halves commute time; within two years, routes, schedules, travel modes, and locations adapt to the faster road and fill it again."
+      "title": "The Ten Minutes We Got Back",
+      "description": "A new lane gets Lucy to Grandad’s ten minutes early, and she adds a Thursday visit. Months later she sees several different reasons why more cars are showing up."
     }
   },
   "/concept-fables/1041-network-topology": {
     "zh": {
-      "title": "所有路都经过同一座车站",
-      "description": "城市把每条线路都接进中央枢纽，平日换乘高效，一场洪水关闭枢纽后，外环完好的车站也彼此到不了。"
+      "title": "过不了圆点怎么办",
+      "description": "三条线都能到图书馆。圆夹一拿走，孩子们发现看着各走各的三列车，都要经过同一个站。"
     },
     "en": {
-      "title": "Every Route Passed Through One Station",
-      "description": "A city feeds every line into one central hub for efficient transfers; when flood closes the hub, intact outer stations still cannot reach one another."
+      "title": "When the Round Peg Comes Out",
+      "description": "Three toy routes can reach the library. One round clip comes out and the children discover that all three depended on the same station."
     }
   },
   "/concept-fables/1041-last-mile-integration": {
     "zh": {
-      "title": "三十分钟的列车，两个小时的旅程",
-      "description": "新快线把两城之间缩到三十分钟，乘客从家到偏远车站、再从终点到办公室，却仍要花上两个小时。"
+      "title": "下车以后还有多久",
+      "description": "许佳把火车到站时间截图发给乐团，排练老师却问她答应的是到站还是到教室。"
     },
     "en": {
-      "title": "A Thirty-Minute Train and a Two-Hour Journey",
-      "description": "A new express reduces travel between two cities to thirty minutes, yet passengers still spend two hours getting from home to the remote station and onward to work."
+      "title": "How Long After the Train?",
+      "description": "Alice sends the orchestra a screenshot of her train arrival. The teacher asks whether that means the station or the rehearsal room."
     }
   }
 };
