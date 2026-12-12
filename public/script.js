@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.439";
+const appVersion = "0.1.440";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -20,7 +20,7 @@ const themeKey = "mapkaiTheme";
 const founderModeKey = "mapkaiFounderMode";
 const founderStoriesKey = "mapkaiFounderStories";
 const founderConsoleTabKey = "mapkaiFounderConsoleTab";
-const mapChallengeKey = "mapkaiMapChallengeV1";
+
 const languageButtons = Array.from(document.querySelectorAll("[data-language]"));
 const themeButtons = Array.from(document.querySelectorAll("[data-theme-option]"));
 const navToggle = document.querySelector(".nav-toggle");
@@ -11921,13 +11921,6 @@ let challengeHistory = [];
 let challengeReviewIndex = null;
 let challengeQuestionPool = [];
 let challengePoolIndex = 0;
-let activeMapChallengeSubject = challengeSubjects[0];
-let activeMapChallengeQuestion = null;
-let currentMapChallengeResult = null;
-let mapChallengeHistory = [];
-let mapChallengeQuestionPool = [];
-let mapChallengePoolIndex = 0;
-let mapChallengeComplete = false;
 let lastTitleModalAt = 0;
 let activeTitleModalStats = null;
 let challengeRoundComplete = false;
@@ -15674,7 +15667,7 @@ function goToRoute(route, replace = false) {
 
   if (visibleTarget === "/toolbox/pdc/session") initPdcPilotPage();
   closeNavMenu();
-  if (visibleTarget === "/map") drawKnowledgeMap();
+  if (visibleTarget === "/map" || visibleTarget === "/map-challenge") loadMapChallengeProgress();
   updateRouteMeta(visibleTarget);
   if (replace) return;
   if (window.location.protocol === "file:") {
@@ -17717,191 +17710,116 @@ function syncMapChallengeProgress(subjectCode) {
   });
 }
 
-function getAllMapChallengeQuestions() {
-  return Object.entries(questionBank).flatMap(([subjectCode, subject]) => {
-    return subject.questions.map((question) => ({ subjectCode, question }));
-  });
-}
+const mapBankVersion = "v1";
+let mapStore;
+let mapRound;
+let mapLoadFailed = false;
+let mapRequest = 0;
 
-function getMapChallengeTotalQuestionCount() {
-  return getAllMapChallengeQuestions().length;
-}
-
-function getMapChallengeAnsweredCount() {
-  return mapChallengeHistory.length;
-}
-
-function getMapChallengeCorrectCount() {
-  return Object.values(mapChallengeState).reduce((total, state) => total + state.correct, 0);
-}
-
-function refillMapChallengeQuestionPool() {
-  mapChallengeQuestionPool = shuffleQuestions(getAllMapChallengeQuestions());
-  mapChallengePoolIndex = 0;
-}
-
-function setRandomMapChallengeQuestion() {
-  if (mapChallengeComplete) {
-    activeMapChallengeQuestion = null;
-    return null;
-  }
-  if (!mapChallengeQuestionPool.length) refillMapChallengeQuestionPool();
-  if (mapChallengePoolIndex >= mapChallengeQuestionPool.length) {
-    mapChallengeComplete = true;
-    activeMapChallengeQuestion = null;
-    currentMapChallengeResult = null;
-    return null;
-  }
-  const nextItem = mapChallengeQuestionPool[mapChallengePoolIndex];
-  mapChallengePoolIndex += 1;
-  activeMapChallengeSubject = nextItem.subjectCode;
-  activeMapChallengeQuestion = nextItem.question;
-  currentMapChallengeResult = null;
-  return nextItem;
-}
-
-function saveMapChallengeProgress() {
+async function loadMapChallengeProgress(action) {
+  const request = ++mapRequest;
   try {
-    const payload = {
-      subjects: Object.fromEntries(challengeSubjects.map((code) => [code, {
-        correct: mapChallengeState[code].correct,
-        answered: mapChallengeState[code].answered,
-      }])),
-      history: mapChallengeHistory,
-    };
-    browserStorage.setItem(mapChallengeKey, JSON.stringify(payload));
-  } catch (error) {
-    // A full or locked storage must not break the map.
+    let locks;
+    try { locks = navigator.locks; } catch { /* Continue without persistent writes. */ }
+    mapStore ||= createMapProgressStore({
+      questions: Object.values(questionBank).flatMap(subject => subject.questions),
+      bankVersion: mapBankVersion, storage: browserStorage, locks, shuffle: shuffleQuestions,
+    });
+    const result = await mapStore.dispatch(action);
+    if (request !== mapRequest) return;
+    mapRound = result;
+    Object.assign(mapChallengeState, result.subjects);
+    syncMapChallengeProgress();
+    mapLoadFailed = false;
+  } catch {
+    mapLoadFailed = true;
   }
-}
-
-function loadMapChallengeProgress() {
-  let saved = null;
-  try {
-    saved = JSON.parse(browserStorage.getItem(mapChallengeKey) || "null");
-  } catch (error) {
-    saved = null;
-  }
-  if (!saved || typeof saved !== "object") return;
-  const subjects = saved.subjects && typeof saved.subjects === "object" ? saved.subjects : {};
-  challengeSubjects.forEach((code) => {
-    const entry = subjects[code];
-    if (!entry || typeof entry !== "object") return;
-    const pool = questionBank[code]?.questions || [];
-    const validIds = new Set(pool.map((question) => question.id));
-    const answered = Array.isArray(entry.answered) ? entry.answered.filter((id) => validIds.has(id)) : [];
-    const correct = Number(entry.correct);
-    mapChallengeState[code].answered = answered;
-    // clamp, so an edited or stale record can never unlock more than was answered
-    mapChallengeState[code].correct = Number.isFinite(correct)
-      ? Math.max(0, Math.min(Math.floor(correct), answered.length))
-      : 0;
-  });
-  if (Array.isArray(saved.history)) {
-    mapChallengeHistory = saved.history.filter((item) => item && challengeSubjects.includes(item.subjectCode));
-  }
-  syncMapChallengeProgress();
-}
-
-function resetMapChallenge() {
-  challengeSubjects.forEach((code) => {
-    mapChallengeState[code].correct = 0;
-    mapChallengeState[code].answered = [];
-    mapChallengeProgress[code] = "ocean";
-  });
-  activeMapChallengeSubject = challengeSubjects[0];
-  activeMapChallengeQuestion = null;
-  currentMapChallengeResult = null;
-  mapChallengeHistory = [];
-  mapChallengeQuestionPool = [];
-  mapChallengePoolIndex = 0;
-  mapChallengeComplete = false;
-  saveMapChallengeProgress();
-  setRandomMapChallengeQuestion();
   renderMapChallenge();
   drawKnowledgeMap();
+}
+
+function mapProgressNotice() {
+  const zh = currentLanguage === "zh";
+  const { legacySummary, legacyIssue, persistent, clearFailed } = mapRound;
+  const summary = challengeSubjects.flatMap(code => {
+    const row = legacySummary[code];
+    if (!row) return [];
+    const name = getCategoryTitle(getCategory(code) || {}) || getSubjectTitle(code);
+    return [escapeHtml(zh ? name + " 答对 " + row.correct + "/" + row.answered : name + " " + row.correct + "/" + row.answered + " correct")];
+  });
+  const retained = zh
+    ? "本机保存本轮题号、选项标识和进度。旧版记录可能仍含选项原文。清除会移除本机所有版本的地图挑战记录。"
+    : "This device saves question and option IDs and progress. Older records may include option text. Clearing removes all Map Challenge versions on this device.";
+  return `
+    ${!persistent ? `<p role="status">${zh ? "本次进度仅在当前页面保留。" : "This page can only keep progress until you leave or reload."}</p>` : ""}
+    ${clearFailed ? `<p role="alert">${zh ? "未能完整清除本机记录，请检查浏览器的存储设置。" : "Could not clear all records. Check your browser storage settings."}</p>` : ""}
+    ${legacyIssue ? `<p role="status">${zh ? "部分旧记录无法核实，未计入本轮。" : "Some older records could not be verified and are excluded from this round."}</p>` : ""}
+    ${summary.length ? `<details><summary>${zh ? "查看旧版汇总（不计分）" : "Older totals (not scored)"}</summary><p>${summary.join(" · ")}</p></details>` : ""}
+    <details><summary>${zh ? "本机进度与清除" : "Local progress and deletion"}</summary>
+      <p>${retained}</p>
+      <button class="button secondary" type="button" data-map-challenge-clear>${zh ? "清除地图挑战记录" : "Clear Map Challenge records"}</button>
+    </details>`;
 }
 
 function renderMapChallenge() {
   const target = document.getElementById("mapChallengeCard");
   if (!target) return;
-  if (!activeMapChallengeQuestion && !mapChallengeComplete) setRandomMapChallengeQuestion();
-
-  const answered = getMapChallengeAnsweredCount();
-  const total = getMapChallengeTotalQuestionCount();
-  const correct = getMapChallengeCorrectCount();
-  const openedCounts = challengeSubjects.reduce((counts, code) => {
-    counts[mapChallengeProgress[code] || "ocean"] += 1;
-    return counts;
-  }, { ocean: 0, snow: 0, land: 0, green: 0 });
-
-  if (mapChallengeComplete) {
-    target.innerHTML = `
-      <div class="challenge-progress-line">${escapeHtml(t("mapChallengeEyebrow"))}</div>
-      <h2 class="challenge-question">${escapeHtml(t("mapChallengeCompleteTitle"))}</h2>
-      <p>${escapeHtml(t("mapChallengeCompleteCopy"))}</p>
-      <div class="challenge-status is-green">${escapeHtml(t("mapChallengeStatus", correct, answered, openedCounts.snow, openedCounts.land, openedCounts.green))}</div>
-      <div class="hero-actions">
-        <a class="button primary" href="/map" data-route="/map">${escapeHtml(t("mapChallengeViewMap"))}</a>
-        <button class="button secondary" type="button" data-map-challenge-reset>${escapeHtml(t("mapChallengeRestart"))}</button>
-      </div>`;
+  if (mapLoadFailed) {
+    target.textContent = currentLanguage === "zh" ? "地图挑战暂时无法载入，请刷新页面重试。" : "Map Challenge could not load. Please reload to try again.";
     return;
   }
-
-  const question = activeMapChallengeQuestion;
-  const questionContent = getQuestionContent(question);
-  const options = Array.isArray(questionContent.options) ? questionContent.options : [];
-  const answeredCurrent = Boolean(currentMapChallengeResult);
-  const subjectName = getSubjectTitle(activeMapChallengeSubject);
+  if (!mapRound) return;
+  const { question, ordinal, selectedIndex, answered, correct, remaining, complete, token } = mapRound;
+  const subjectCode = question.subject;
+  const subjectName = getCategoryTitle(getCategory(subjectCode) || {}) || getSubjectTitle(subjectCode);
+  const content = getQuestionContent(question);
+  const submitted = selectedIndex >= 0;
+  const levels = Object.values(mapChallengeProgress);
+  const counts = ["snow", "land", "green"].map(level => levels.filter(value => value === level).length);
+  const feedback = submitted ? `
+    <div class="challenge-result ${question.optionIds[selectedIndex] === question.answerOptionId ? "is-correct" : "is-incorrect"}">
+      <strong>${escapeHtml(t(question.optionIds[selectedIndex] === question.answerOptionId ? "mapChallengeCorrect" : "mapChallengeIncorrect"))}</strong>
+      <p>${escapeHtml(content.explanation)}</p>
+    </div>` : "";
   target.innerHTML = `
-    <div class="challenge-progress-line">${escapeHtml(t("mapChallengeProgress", answered + 1, total, subjectName))}</div>
-    <h2 class="challenge-question">${escapeHtml(questionContent.question || "")}</h2>
+    ${complete ? `<h2>${escapeHtml(t("mapChallengeCompleteTitle"))}</h2>` : ""}
+    <div class="challenge-progress-line">${escapeHtml(t("mapChallengeProgress", ordinal, answered + remaining, subjectName))}</div>
+    <h2 class="challenge-question">${escapeHtml(content.question)}</h2>
     <div class="answer-grid">
-      ${options.map((option, index) => {
-        const selected = currentMapChallengeResult?.selectedIndex === index;
-        const correctOption = answeredCurrent && option === questionContent.answer;
-        const className = correctOption ? "is-correct" : selected ? "is-wrong" : "";
-        return `<button class="${className}" type="button" data-map-challenge-answer="${index}" ${answeredCurrent ? "disabled" : ""}>${escapeHtml(option)}</button>`;
+      ${content.options.map((option, index) => {
+        const correctOption = submitted && question.optionIds[index] === question.answerOptionId;
+        const className = correctOption ? "is-correct" : selectedIndex === index ? "is-wrong" : "";
+        return `<button class="${className}" type="button" data-map-challenge-answer="${index}" ${submitted ? "disabled" : ""}>${escapeHtml(option)}</button>`;
       }).join("")}
     </div>
-    ${currentMapChallengeResult ? `
-      <div class="challenge-result ${currentMapChallengeResult.correct ? "is-correct" : "is-incorrect"}">
-        <strong>${escapeHtml(currentMapChallengeResult.correct ? t("mapChallengeCorrect") : t("mapChallengeIncorrect"))}</strong>
-        <p>${escapeHtml(questionContent.explanation || "")}</p>
-      </div>` : ""}
-    <div class="challenge-status">${escapeHtml(t("mapChallengeStatus", correct, answered, openedCounts.snow, openedCounts.land, openedCounts.green))}</div>
+    ${feedback}
+    <div class="challenge-status">${escapeHtml(t("mapChallengeStatus", correct, answered, ...counts))}</div>
     <div class="hero-actions">
-      ${answeredCurrent ? `<button class="button primary" type="button" data-map-challenge-next>${escapeHtml(t("mapChallengeNext"))}</button>` : ""}
+      ${submitted && !complete ? `<button class="button primary" type="button" data-map-challenge-next>${escapeHtml(t("mapChallengeNext"))}</button>` : ""}
       <a class="button secondary" href="/map" data-route="/map">${escapeHtml(t("mapChallengeViewMap"))}</a>
-      <button class="button secondary" type="button" data-map-challenge-reset>${escapeHtml(t("mapChallengeRestartShort"))}</button>
+      <button class="button secondary" type="button" data-map-challenge-reset>${escapeHtml(t(complete ? "mapChallengeRestart" : "mapChallengeRestartShort"))}</button>
     </div>
-    <div class="founder-note internal-code">${escapeHtml(t("mapChallengeSource", activeMapChallengeSubject, subjectName, question.id || ""))}</div>`;
+    <div class="founder-note internal-code">${escapeHtml(t("mapChallengeSource", subjectCode, subjectName, question.id))}</div>
+    ${mapProgressNotice()}`;
+  // Capture the rendered token, not a mutable navigation or question variable.
+  target.querySelectorAll("[data-map-challenge-answer]").forEach((button, index) => {
+    button.addEventListener("click", () => loadMapChallengeProgress({ ...token, type: "answer", optionId: question.optionIds[index] }));
+  });
+  target.querySelector("[data-map-challenge-next]")?.addEventListener("click", () => loadMapChallengeProgress({ ...token, type: "next" }));
+  target.querySelector("[data-map-challenge-reset]").addEventListener("click", () => loadMapChallengeProgress({ ...token, type: "restart" }));
+  target.querySelector("[data-map-challenge-clear]").addEventListener("click", () => {
+    if (window.confirm(currentLanguage === "zh" ? "清除本机所有版本的地图挑战记录？" : "Clear all Map Challenge records on this device?")) {
+      loadMapChallengeProgress({ type: "clear" });
+    }
+  });
 }
 
-function answerMapChallenge(optionIndex) {
-  const question = activeMapChallengeQuestion;
-  const subjectCode = activeMapChallengeSubject;
-  const state = mapChallengeState[subjectCode];
-  const questionContent = getQuestionContent(question);
-  const options = Array.isArray(questionContent.options) ? questionContent.options : [];
-  const selectedOption = options[optionIndex];
-  if (!question || !state || selectedOption === undefined || currentMapChallengeResult) return;
-  const isCorrect = selectedOption === questionContent.answer;
-  state.answered.push(question.id);
-  if (isCorrect) state.correct += 1;
-  syncMapChallengeProgress(subjectCode);
-  currentMapChallengeResult = { selectedIndex: optionIndex, correct: isCorrect };
-  mapChallengeHistory.push({ subjectCode, questionId: question.id, selectedOption, correct: isCorrect });
-  saveMapChallengeProgress();
-  renderMapChallenge();
-  drawKnowledgeMap();
-}
-
-function moveToNextMapChallengeQuestion() {
-  setRandomMapChallengeQuestion();
-  renderMapChallenge();
-  drawKnowledgeMap();
-}
+window.addEventListener("storage", event => {
+  if (mapStore && (!event.key || mapStore.keys.includes(event.key))) loadMapChallengeProgress();
+});
+window.addEventListener("pageshow", event => {
+  if (mapStore && event.persisted) loadMapChallengeProgress();
+});
 
 function renderPassport(targetId, passport) {
   const target = document.getElementById(targetId);
@@ -26238,7 +26156,6 @@ function mapSyncControls() {
 
 function mapOpenSubject(code) {
   if (!code) return;
-  activeMapChallengeSubject = code;
   goToRoute(`/categories/${code}`);
 }
 
@@ -26256,7 +26173,6 @@ function mapSelectSubject(code, options = {}) {
     return;
   }
   mapSelected = code;
-  activeMapChallengeSubject = code;
   mapKeyIndex = mapCodes().indexOf(code);
   mapShowCard(code);
   if (options.fly !== false) mapFlyTo(code);
@@ -26611,7 +26527,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.439").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.440").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26703,19 +26619,6 @@ document.addEventListener("click", (event) => {
   }
   if (event.target.closest("[data-copy-lens-prompt]")) {
     copyKnowledgeLensPrompt();
-    return;
-  }
-  const mapChallengeAnswer = event.target.closest("[data-map-challenge-answer]");
-  if (mapChallengeAnswer) {
-    answerMapChallenge(Number(mapChallengeAnswer.dataset.mapChallengeAnswer));
-    return;
-  }
-  if (event.target.closest("[data-map-challenge-next]")) {
-    moveToNextMapChallengeQuestion();
-    return;
-  }
-  if (event.target.closest("[data-map-challenge-reset]")) {
-    resetMapChallenge();
     return;
   }
   if (event.target.closest("[data-answer-key], [data-start-new-round]")) {
@@ -26884,7 +26787,6 @@ document.addEventListener("click", (event) => {
   event.preventDefault();
   if (link.dataset.mapSubject) {
     pendingMapSubject = link.dataset.mapSubject;
-    activeMapChallengeSubject = link.dataset.mapSubject;
   }
   goToRoute(link.dataset.route);
 });
@@ -26952,9 +26854,7 @@ renderPassport("pathPassport", modulePassports.path);
 renderField();
 renderLearning();
 renderChallenge();
-renderMapChallenge();
 renderReflectionPanel();
-loadMapChallengeProgress();
 drawKnowledgeMap();
 applyTheme();
 applyLanguage();

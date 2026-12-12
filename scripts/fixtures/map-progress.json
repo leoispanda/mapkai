@@ -1,0 +1,2068 @@
+{
+  "baseline": "a077e29a3a6d1a7e6eadf3181efb86b123324798",
+  "synthetic": true,
+  "storageKey": "mapkaiMapChallengeV1",
+  "instructions": "在独立内存存储中，每个用例全新开始。输入为 JSON.stringify(legacy)，有 rawValue 时直接使用该字符串。expected 指修复后迁移到兼容旧题库的首次表现。不要写入真实用户存储。",
+  "cases": [
+    {
+      "id": "M-01",
+      "name": "首次错误，复答正确",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 1,
+            "answered": [
+              "00-q1",
+              "00-q1"
+            ]
+          },
+          "01": {
+            "correct": 0,
+            "answered": []
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 0,
+            "answered": []
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "00",
+            "questionId": "00-q1",
+            "selectedOption": "品牌忠诚",
+            "correct": false
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q1",
+            "selectedOption": "用基础数字能力做更聪明的日常选择",
+            "correct": true
+          }
+        ]
+      },
+      "expected": {
+        "answered": 1,
+        "correct": 0,
+        "complete": false,
+        "remaining": 131,
+        "note": "保留首次表现。复习答对不应抬高首答正确数。"
+      }
+    },
+    {
+      "id": "M-02",
+      "name": "跨领域错记",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 0,
+            "answered": []
+          },
+          "01": {
+            "correct": 0,
+            "answered": []
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 0,
+            "answered": []
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 1,
+            "answered": [
+              "08-q6"
+            ]
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "09",
+            "questionId": "08-q6",
+            "selectedOption": "间伐能减少竞争、改善森林健康",
+            "correct": true
+          }
+        ]
+      },
+      "expected": {
+        "answered": 1,
+        "correct": 1,
+        "complete": false,
+        "remaining": 131,
+        "note": "按题号还原到 08，09 的已答和正确数均为零。"
+      }
+    },
+    {
+      "id": "M-03",
+      "name": "多语言重复和不可信汇总",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 0,
+            "answered": []
+          },
+          "01": {
+            "correct": 0,
+            "answered": []
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 20,
+            "answered": [
+              "04-q4",
+              "04-q4",
+              "04-q5"
+            ]
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "04",
+            "questionId": "04-q4",
+            "selectedOption": "Quality alone does not create awareness",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q4",
+            "selectedOption": "营销只对坏产品有用",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q5",
+            "selectedOption": "电话里多发几个表情",
+            "correct": false
+          }
+        ]
+      },
+      "expected": {
+        "answered": 2,
+        "correct": 1,
+        "complete": false,
+        "remaining": 130,
+        "note": "04 已答 2、正确 1。不得继承伪高分。"
+      }
+    },
+    {
+      "id": "M-04",
+      "name": "含无效题号及异常记录",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 0,
+            "answered": []
+          },
+          "01": {
+            "correct": 1,
+            "answered": [
+              "01-q2"
+            ]
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 0,
+            "answered": []
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "01",
+            "questionId": "01-q2",
+            "selectedOption": "先给临时支持，再让独立能力长出来",
+            "correct": true
+          },
+          null,
+          {
+            "subjectCode": "01",
+            "questionId": "01-q999",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q7",
+            "correct": "true"
+          }
+        ]
+      },
+      "expected": {
+        "answered": 1,
+        "correct": 1,
+        "complete": false,
+        "remaining": 131,
+        "note": "忽略未知题号和无法验证正误的无效记录，保留可恢复提示。请勿因单条异常丢掉全档。"
+      }
+    },
+    {
+      "id": "M-05",
+      "name": "只有缺失逐题明细的汇总",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 1,
+            "answered": [
+              "00-q1",
+              "00-q2"
+            ]
+          },
+          "01": {
+            "correct": 0,
+            "answered": []
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 0,
+            "answered": []
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        }
+      },
+      "expected": {
+        "answered": 0,
+        "correct": 0,
+        "complete": false,
+        "remaining": 132,
+        "note": "本测试期望 0 条可验证首答。历史概览另显示 00 有 2 次作答和 1 次正确，禁止推断具体题目的对错。"
+      }
+    },
+    {
+      "id": "M-06",
+      "name": "已答一半",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 6,
+            "answered": [
+              "00-q1",
+              "00-q10",
+              "00-q11",
+              "00-q12",
+              "00-q2",
+              "00-q3",
+              "00-q4",
+              "00-q5",
+              "00-q6",
+              "00-q7",
+              "00-q8",
+              "00-q9"
+            ]
+          },
+          "01": {
+            "correct": 6,
+            "answered": [
+              "01-q1",
+              "01-q10",
+              "01-q11",
+              "01-q12",
+              "01-q2",
+              "01-q3",
+              "01-q4",
+              "01-q5",
+              "01-q6",
+              "01-q7",
+              "01-q8",
+              "01-q9"
+            ]
+          },
+          "02": {
+            "correct": 6,
+            "answered": [
+              "02-q1",
+              "02-q10",
+              "02-q11",
+              "02-q12",
+              "02-q2",
+              "02-q3",
+              "02-q4",
+              "02-q5",
+              "02-q6",
+              "02-q7",
+              "02-q8",
+              "02-q9"
+            ]
+          },
+          "03": {
+            "correct": 6,
+            "answered": [
+              "03-q1",
+              "03-q10",
+              "03-q11",
+              "03-q12",
+              "03-q2",
+              "03-q3",
+              "03-q4",
+              "03-q5",
+              "03-q6",
+              "03-q7",
+              "03-q8",
+              "03-q9"
+            ]
+          },
+          "04": {
+            "correct": 6,
+            "answered": [
+              "04-q1",
+              "04-q10",
+              "04-q11",
+              "04-q12",
+              "04-q2",
+              "04-q3",
+              "04-q4",
+              "04-q5",
+              "04-q6",
+              "04-q7",
+              "04-q8",
+              "04-q9"
+            ]
+          },
+          "05": {
+            "correct": 3,
+            "answered": [
+              "05-q1",
+              "05-q10",
+              "05-q11",
+              "05-q12",
+              "05-q2",
+              "05-q3"
+            ]
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "00",
+            "questionId": "00-q1",
+            "selectedOption": "用基础数字能力做更聪明的日常选择",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q10",
+            "selectedOption": "你以后只能学一个主题",
+            "correct": false
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q11",
+            "selectedOption": "平衡接触面、精力和真正的进步",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q12",
+            "selectedOption": "文件夹图标不够醒目",
+            "correct": false
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q2",
+            "selectedOption": "日常生活本身也包含学习",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q3",
+            "selectedOption": "信息越长效果越好",
+            "correct": false
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q4",
+            "selectedOption": "理解能帮你知道该算什么",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q5",
+            "selectedOption": "面试喜欢模糊回答",
+            "correct": false
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q6",
+            "selectedOption": "基础能力能提升独立性和参与感",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q7",
+            "selectedOption": "先继续收集更多材料再说",
+            "correct": false
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q8",
+            "selectedOption": "一个有优先级的学习路径",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q9",
+            "selectedOption": "哪个主题现在最流行？",
+            "correct": false
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q1",
+            "selectedOption": "听到后尽快重复并使用这个名字",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q10",
+            "selectedOption": "舒适练习会自然降低天赋",
+            "correct": false
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q11",
+            "selectedOption": "外部结构替代了内部判断能力",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q12",
+            "selectedOption": "行为改变主要取决于是否记住术语",
+            "correct": false
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q2",
+            "selectedOption": "先给临时支持，再让独立能力长出来",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q3",
+            "selectedOption": "都不是，因为学习无法检查",
+            "correct": false
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q4",
+            "selectedOption": "间隔重复能逐步加强记忆",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q5",
+            "selectedOption": "它证明员工不需要规则",
+            "correct": false
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q6",
+            "selectedOption": "任务得到了足够支撑，脑子没那么 overload",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q7",
+            "selectedOption": "现实场景主要靠自信而不是能力",
+            "correct": false
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q8",
+            "selectedOption": "周围工作系统可能仍在奖励旧行为",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q9",
+            "selectedOption": "倍速播放会自动降低智力",
+            "correct": false
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q1",
+            "selectedOption": "画面用艺术信号影响情绪",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q10",
+            "selectedOption": "演员说话比书里更清楚",
+            "correct": false
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q11",
+            "selectedOption": "历史保留应该在多大程度上优先于现实使用体验",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q12",
+            "selectedOption": "人们通常更喜欢看起来像意外的作品",
+            "correct": false
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q2",
+            "selectedOption": "视觉风格改变了人们感受到的意义",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q3",
+            "selectedOption": "老画家都是随便选颜色",
+            "correct": false
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q4",
+            "selectedOption": "好故事可以容纳多个有证据的理解",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q5",
+            "selectedOption": "标签让椅子变贵",
+            "correct": false
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q6",
+            "selectedOption": "真实材料也会被叙事方式重新组织",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q7",
+            "selectedOption": "旅游一定会立刻毁掉所有文化价值",
+            "correct": false
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q8",
+            "selectedOption": "让情绪沉淀和记忆形成的节奏感",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q9",
+            "selectedOption": "博物馆是否应该让观众阅读",
+            "correct": false
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q1",
+            "selectedOption": "先核对原始来源",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q10",
+            "selectedOption": "犯罪统计通常隐藏了所有真实情况",
+            "correct": false
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q11",
+            "selectedOption": "社会压力正在减少观点多样性",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q12",
+            "selectedOption": "人们只要有选择就一定更喜欢假消息",
+            "correct": false
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q2",
+            "selectedOption": "社会行为会在群体中传播",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q3",
+            "selectedOption": "它去掉了故事里的情绪",
+            "correct": false
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q4",
+            "selectedOption": "人常会回应社会规范",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q5",
+            "selectedOption": "民调永远完美反映现实",
+            "correct": false
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q6",
+            "selectedOption": "平台可能因为互动而放大愤怒",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q7",
+            "selectedOption": "只要出现科技，人就一定会失去理性",
+            "correct": false
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q8",
+            "selectedOption": "背景信息会强烈影响社会判断",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q9",
+            "selectedOption": "高百分比天然会引发公众不信任",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q1",
+            "selectedOption": "套餐改变了人们对划算的感觉",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q10",
+            "selectedOption": "公司天然讨厌直接谈钱",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q11",
+            "selectedOption": "组织实际上奖励的是“避免风险”而不是实验",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q12",
+            "selectedOption": "数字化汇报一定会提高协作",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q2",
+            "selectedOption": "收入不等于利润",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q3",
+            "selectedOption": "合同会变透明",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q4",
+            "selectedOption": "质量本身不会自动带来认知",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q5",
+            "selectedOption": "电话里多发几个表情",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q6",
+            "selectedOption": "激励鼓励了错误行为",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q7",
+            "selectedOption": "把员工友善程度放在利润前面",
+            "correct": false
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q8",
+            "selectedOption": "把短期激励误当成了长期真实需求",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q9",
+            "selectedOption": "组织最好完全没有规则",
+            "correct": false
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q1",
+            "selectedOption": "金属更快带走你身体的热量",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q10",
+            "selectedOption": "城市空气无法被可靠测量",
+            "correct": false
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q11",
+            "selectedOption": "小规模早期研究可能会放大不稳定规律",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q12",
+            "selectedOption": "所有图表只要不从 0 开始就不科学",
+            "correct": false
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q2",
+            "selectedOption": "概率描述不确定性，不是个人保证",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q3",
+            "selectedOption": "睡眠永远不会影响精力",
+            "correct": false
+          }
+        ]
+      },
+      "expected": {
+        "answered": 66,
+        "correct": 33,
+        "complete": false,
+        "remaining": 66,
+        "note": "待答池恰为剩余 66 题，重复启动不产生新作答。"
+      }
+    },
+    {
+      "id": "M-07",
+      "name": "已经全部完成且额外重复了一题",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 12,
+            "answered": [
+              "10-q1",
+              "10-q10",
+              "10-q11",
+              "10-q12",
+              "10-q2",
+              "10-q3",
+              "10-q4",
+              "10-q5",
+              "10-q6",
+              "10-q7",
+              "10-q8",
+              "10-q9"
+            ]
+          },
+          "00": {
+            "correct": 13,
+            "answered": [
+              "00-q1",
+              "00-q10",
+              "00-q11",
+              "00-q12",
+              "00-q2",
+              "00-q3",
+              "00-q4",
+              "00-q5",
+              "00-q6",
+              "00-q7",
+              "00-q8",
+              "00-q9",
+              "00-q1"
+            ]
+          },
+          "01": {
+            "correct": 12,
+            "answered": [
+              "01-q1",
+              "01-q10",
+              "01-q11",
+              "01-q12",
+              "01-q2",
+              "01-q3",
+              "01-q4",
+              "01-q5",
+              "01-q6",
+              "01-q7",
+              "01-q8",
+              "01-q9"
+            ]
+          },
+          "02": {
+            "correct": 12,
+            "answered": [
+              "02-q1",
+              "02-q10",
+              "02-q11",
+              "02-q12",
+              "02-q2",
+              "02-q3",
+              "02-q4",
+              "02-q5",
+              "02-q6",
+              "02-q7",
+              "02-q8",
+              "02-q9"
+            ]
+          },
+          "03": {
+            "correct": 12,
+            "answered": [
+              "03-q1",
+              "03-q10",
+              "03-q11",
+              "03-q12",
+              "03-q2",
+              "03-q3",
+              "03-q4",
+              "03-q5",
+              "03-q6",
+              "03-q7",
+              "03-q8",
+              "03-q9"
+            ]
+          },
+          "04": {
+            "correct": 12,
+            "answered": [
+              "04-q1",
+              "04-q10",
+              "04-q11",
+              "04-q12",
+              "04-q2",
+              "04-q3",
+              "04-q4",
+              "04-q5",
+              "04-q6",
+              "04-q7",
+              "04-q8",
+              "04-q9"
+            ]
+          },
+          "05": {
+            "correct": 12,
+            "answered": [
+              "05-q1",
+              "05-q10",
+              "05-q11",
+              "05-q12",
+              "05-q2",
+              "05-q3",
+              "05-q4",
+              "05-q5",
+              "05-q6",
+              "05-q7",
+              "05-q8",
+              "05-q9"
+            ]
+          },
+          "06": {
+            "correct": 12,
+            "answered": [
+              "06-q1",
+              "06-q10",
+              "06-q11",
+              "06-q12",
+              "06-q2",
+              "06-q3",
+              "06-q4",
+              "06-q5",
+              "06-q6",
+              "06-q7",
+              "06-q8",
+              "06-q9"
+            ]
+          },
+          "07": {
+            "correct": 12,
+            "answered": [
+              "07-q1",
+              "07-q10",
+              "07-q11",
+              "07-q12",
+              "07-q2",
+              "07-q3",
+              "07-q4",
+              "07-q5",
+              "07-q6",
+              "07-q7",
+              "07-q8",
+              "07-q9"
+            ]
+          },
+          "08": {
+            "correct": 12,
+            "answered": [
+              "08-q1",
+              "08-q10",
+              "08-q11",
+              "08-q12",
+              "08-q2",
+              "08-q3",
+              "08-q4",
+              "08-q5",
+              "08-q6",
+              "08-q7",
+              "08-q8",
+              "08-q9"
+            ]
+          },
+          "09": {
+            "correct": 12,
+            "answered": [
+              "09-q1",
+              "09-q10",
+              "09-q11",
+              "09-q12",
+              "09-q2",
+              "09-q3",
+              "09-q4",
+              "09-q5",
+              "09-q6",
+              "09-q7",
+              "09-q8",
+              "09-q9"
+            ]
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "00",
+            "questionId": "00-q1",
+            "selectedOption": "用基础数字能力做更聪明的日常选择",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q10",
+            "selectedOption": "你在浅尝知识，但没有形成深度",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q11",
+            "selectedOption": "平衡接触面、精力和真正的进步",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q12",
+            "selectedOption": "团队没有共同的分类习惯",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q2",
+            "selectedOption": "日常生活本身也包含学习",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q3",
+            "selectedOption": "清楚表达能把不满变成行动",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q4",
+            "selectedOption": "理解能帮你知道该算什么",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q5",
+            "selectedOption": "适应能力常常比某个工具更持久",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q6",
+            "selectedOption": "基础能力能提升独立性和参与感",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q7",
+            "selectedOption": "把这些想法整理成一个简单的知识地图",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q8",
+            "selectedOption": "一个有优先级的学习路径",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q9",
+            "selectedOption": "这些主题背后有什么共同系统？",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q1",
+            "selectedOption": "听到后尽快重复并使用这个名字",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q10",
+            "selectedOption": "学习者正在优化熟练感，而不是成长",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q11",
+            "selectedOption": "外部结构替代了内部判断能力",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q12",
+            "selectedOption": "其中一个人持续在真实场景中反复应用这些方法",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q2",
+            "selectedOption": "先给临时支持，再让独立能力长出来",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q3",
+            "selectedOption": "Tom，因为回忆会暴露薄弱点",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q4",
+            "selectedOption": "间隔重复能逐步加强记忆",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q5",
+            "selectedOption": "它把抽象提醒变成反复真实选择",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q6",
+            "selectedOption": "任务得到了足够支撑，脑子没那么 overload",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q7",
+            "selectedOption": "知识更偏向熟悉模式，而不是可迁移理解",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q8",
+            "selectedOption": "周围工作系统可能仍在奖励旧行为",
+            "correct": true
+          },
+          {
+            "subjectCode": "01",
+            "questionId": "01-q9",
+            "selectedOption": "信息摄入速度超过了真正整合与沉淀速度",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q1",
+            "selectedOption": "画面用艺术信号影响情绪",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q10",
+            "selectedOption": "人物内心变化与情绪沉淀的过程被削弱了",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q11",
+            "selectedOption": "历史保留应该在多大程度上优先于现实使用体验",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q12",
+            "selectedOption": "模糊与留白会让观众主动参与理解",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q2",
+            "selectedOption": "视觉风格改变了人们感受到的意义",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q3",
+            "selectedOption": "材料也能带有社会和历史意义",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q4",
+            "selectedOption": "好故事可以容纳多个有证据的理解",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q5",
+            "selectedOption": "它的设计连接了历史、社会和人的需要",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q6",
+            "selectedOption": "真实材料也会被叙事方式重新组织",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q7",
+            "selectedOption": "原本构成街区气质的日常生活结构被削弱了",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q8",
+            "selectedOption": "让情绪沉淀和记忆形成的节奏感",
+            "correct": true
+          },
+          {
+            "subjectCode": "02",
+            "questionId": "02-q9",
+            "selectedOption": "可进入性与解释深度之间的取舍",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q1",
+            "selectedOption": "先核对原始来源",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q10",
+            "selectedOption": "高频曝光会扭曲人对发生概率的感知",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q11",
+            "selectedOption": "社会压力正在减少观点多样性",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q12",
+            "selectedOption": "快速情绪化内容通常比谨慎核实更容易扩散",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q2",
+            "selectedOption": "社会行为会在群体中传播",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q3",
+            "selectedOption": "它利用好奇心吸引注意",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q4",
+            "selectedOption": "人常会回应社会规范",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q5",
+            "selectedOption": "问题措辞会影响民意数据",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q6",
+            "selectedOption": "平台可能因为互动而放大愤怒",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q7",
+            "selectedOption": "平台的注意力机制正在悄悄塑造行为",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q8",
+            "selectedOption": "背景信息会强烈影响社会判断",
+            "correct": true
+          },
+          {
+            "subjectCode": "03",
+            "questionId": "03-q9",
+            "selectedOption": "样本可能排除了已经不满意而离开的人",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q1",
+            "selectedOption": "套餐改变了人们对划算的感觉",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q10",
+            "selectedOption": "讨论维度越多，可交换的取舍空间越大",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q11",
+            "selectedOption": "组织实际上奖励的是“避免风险”而不是实验",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q12",
+            "selectedOption": "可视化系统开始与真实执行争夺资源",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q2",
+            "selectedOption": "收入不等于利润",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q3",
+            "selectedOption": "公司可能在用麻烦留住顾客",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q4",
+            "selectedOption": "质量本身不会自动带来认知",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q5",
+            "selectedOption": "清楚写下交付条件",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q6",
+            "selectedOption": "激励鼓励了错误行为",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q7",
+            "selectedOption": "把容易被统计的指标当成了真正结果",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q8",
+            "selectedOption": "把短期激励误当成了长期真实需求",
+            "correct": true
+          },
+          {
+            "subjectCode": "04",
+            "questionId": "04-q9",
+            "selectedOption": "降低风险的同时增加了协调成本",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q1",
+            "selectedOption": "金属更快带走你身体的热量",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q10",
+            "selectedOption": "测量地点本身会影响最终结论",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q11",
+            "selectedOption": "小规模早期研究可能会放大不稳定规律",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q12",
+            "selectedOption": "数据的视觉 framing 会强烈影响理解",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q2",
+            "selectedOption": "概率描述不确定性，不是个人保证",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q3",
+            "selectedOption": "一次经历不能证明因果关系",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q4",
+            "selectedOption": "样本太小，不太可靠",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q5",
+            "selectedOption": "对照能帮助分辨机器效果和其他因素",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q6",
+            "selectedOption": "一个地点不一定代表全城",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q7",
+            "selectedOption": "相关性并不自动等于因果关系",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q8",
+            "selectedOption": "概率预测描述的是不确定性，而不是每个人的确定结果",
+            "correct": true
+          },
+          {
+            "subjectCode": "05",
+            "questionId": "05-q9",
+            "selectedOption": "早期测试样本不一定代表整体人群",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q1",
+            "selectedOption": "它们能修补安全漏洞和软件问题",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q10",
+            "selectedOption": "短期便利削弱了长期知识可访问性",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q11",
+            "selectedOption": "减少 friction 有时会降低系统韧性",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q12",
+            "selectedOption": "任务完成速度正在超过真实理解能力的成长",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q2",
+            "selectedOption": "一个被盗密码可能打开很多账号",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q3",
+            "selectedOption": "只排序了一列，而不是整张表",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q4",
+            "selectedOption": "基于条件的指令",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q5",
+            "selectedOption": "糟糕的数据结构会破坏系统逻辑",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q6",
+            "selectedOption": "自动化会同时放大好规则和坏规则",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q7",
+            "selectedOption": "效率提高了，但灵活性下降了",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q8",
+            "selectedOption": "很多小的便利选择累积成了大规模数据暴露",
+            "correct": true
+          },
+          {
+            "subjectCode": "06",
+            "questionId": "06-q9",
+            "selectedOption": "对互动的优化正在缩小探索范围",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q1",
+            "selectedOption": "形状和受力方向会影响强度",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q10",
+            "selectedOption": "短期优化正在累积长期隐藏风险",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q11",
+            "selectedOption": "更简单的系统通常会减少协调和故障点",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q12",
+            "selectedOption": "增加容量有时会反过来增加使用需求",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q2",
+            "selectedOption": "三角形能帮助结构在受力下稳定",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q3",
+            "selectedOption": "硬度和韧性不是一回事",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q4",
+            "selectedOption": "专门化步骤能减少切换、提升流动",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q5",
+            "selectedOption": "设计要考虑热、光和真实使用条件",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q6",
+            "selectedOption": "设计只优化一个特性，却忽略系统取舍",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q7",
+            "selectedOption": "系统提高了效率，但减少了运行余量",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q8",
+            "selectedOption": "真实使用方式有时比理想设计假设更重要",
+            "correct": true
+          },
+          {
+            "subjectCode": "07",
+            "questionId": "07-q9",
+            "selectedOption": "美观设计可能会增加长期运维复杂度",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q1",
+            "selectedOption": "叶子长太多可能牺牲结果",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q10",
+            "selectedOption": "动物健康依赖整体照护系统，而不只是单一因素",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q11",
+            "selectedOption": "长期压制小扰动，让更大风险不断累积",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q12",
+            "selectedOption": "面向全球市场优化，可能降低本地韧性",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q2",
+            "selectedOption": "湿土容易被压实，之后伤根",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q3",
+            "selectedOption": "轮作能打断害虫循环并支持土壤平衡",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q4",
+            "selectedOption": "共享资源可能被每个人单独行动而过度使用",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q5",
+            "selectedOption": "热应激会降低动物产出和福利",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q6",
+            "selectedOption": "间伐能减少竞争、改善森林健康",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q7",
+            "selectedOption": "通过单一化获得效率的同时，也降低了韧性",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q8",
+            "selectedOption": "技术提高了获取速度，却超过了自然恢复速度",
+            "correct": true
+          },
+          {
+            "subjectCode": "08",
+            "questionId": "08-q9",
+            "selectedOption": "生态系统内部存在高度相互依赖",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q1",
+            "selectedOption": "用正确方法轻柔、规律地刷",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q10",
+            "selectedOption": "系统更偏向处理结果，而不是底层原因",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q11",
+            "selectedOption": "更多信息有时会强化过度关注，而不是安心感",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q12",
+            "selectedOption": "社会连接本身会改变人对压力的体验",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q2",
+            "selectedOption": "咖啡因可能降低睡眠质量，即使你睡着了",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q3",
+            "selectedOption": "循序渐进，并留出恢复时间",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q4",
+            "selectedOption": "个人选择会产生群体层面的健康影响",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q5",
+            "selectedOption": "提前停止可能留下细菌并增加耐药风险",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q6",
+            "selectedOption": "健康也受社会和现实条件影响",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q7",
+            "selectedOption": "人的表现不仅依赖输出时间，也依赖恢复能力",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q8",
+            "selectedOption": "照护系统不仅需要效率，也需要韧性空间",
+            "correct": true
+          },
+          {
+            "subjectCode": "09",
+            "questionId": "09-q9",
+            "selectedOption": "同一种激励系统会因不同情境而产生不同结果",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q1",
+            "selectedOption": "服务体验由很多小的照顾瞬间组成",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q10",
+            "selectedOption": "个体便利提升后，整体系统负荷也增加了",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q11",
+            "selectedOption": "很多准备工作的价值，体现在“事故没有发生”",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q12",
+            "selectedOption": "体验往往是由大量微小信号共同塑造的",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q2",
+            "selectedOption": "干净的地板湿了仍有安全风险",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q3",
+            "selectedOption": "协调和时间安排也是服务质量的一部分",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q4",
+            "selectedOption": "在瓶颈前给出清楚准备说明",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q5",
+            "selectedOption": "服务增加了优先通道，却没有管理总容量",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q6",
+            "selectedOption": "指标只奖励速度，忽略服务质量和安全",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q7",
+            "selectedOption": "标准化提高了效率，但削弱了处理例外情况的能力",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q8",
+            "selectedOption": "高度优化的系统往往也会更容易受扰动影响",
+            "correct": true
+          },
+          {
+            "subjectCode": "10",
+            "questionId": "10-q9",
+            "selectedOption": "人与人之间自然调整和真实互动的能力",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q1",
+            "selectedOption": "用基础数字能力做更聪明的日常选择",
+            "correct": true
+          }
+        ]
+      },
+      "expected": {
+        "answered": 132,
+        "correct": 132,
+        "complete": true,
+        "remaining": 0,
+        "note": "所有 11 个领域均为 12/12，保持完成状态，无第 133 题。"
+      }
+    },
+    {
+      "id": "M-08",
+      "name": "格式升级中途无法保存",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 0,
+            "answered": []
+          },
+          "01": {
+            "correct": 0,
+            "answered": []
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 1,
+            "answered": [
+              "04-q4"
+            ]
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "04",
+            "questionId": "04-q4",
+            "selectedOption": "质量本身不会自动带来认知",
+            "correct": true
+          }
+        ]
+      },
+      "expected": {
+        "answered": 1,
+        "correct": 1,
+        "complete": false,
+        "remaining": 131,
+        "note": "注入写入配额耗尽。旧记录保持不变，内存可继续，恢复存储后重试只迁移一次。"
+      },
+      "inject": "QuotaExceededError on first write"
+    },
+    {
+      "id": "M-09",
+      "name": "损坏 JSON",
+      "rawValue": "{\"subjects\":",
+      "expected": {
+        "answered": 0,
+        "correct": 0,
+        "complete": false,
+        "remaining": 132,
+        "note": "可进入页面。不得清除同源其他记录或丢弃可供恢复的旧原件。"
+      }
+    },
+    {
+      "id": "M-10",
+      "name": "新旧版本隔离",
+      "legacy": {
+        "subjects": {
+          "10": {
+            "correct": 0,
+            "answered": []
+          },
+          "00": {
+            "correct": 2,
+            "answered": [
+              "00-q1",
+              "00-q2"
+            ]
+          },
+          "01": {
+            "correct": 0,
+            "answered": []
+          },
+          "02": {
+            "correct": 0,
+            "answered": []
+          },
+          "03": {
+            "correct": 0,
+            "answered": []
+          },
+          "04": {
+            "correct": 0,
+            "answered": []
+          },
+          "05": {
+            "correct": 0,
+            "answered": []
+          },
+          "06": {
+            "correct": 0,
+            "answered": []
+          },
+          "07": {
+            "correct": 0,
+            "answered": []
+          },
+          "08": {
+            "correct": 0,
+            "answered": []
+          },
+          "09": {
+            "correct": 0,
+            "answered": []
+          }
+        },
+        "history": [
+          {
+            "subjectCode": "00",
+            "questionId": "00-q1",
+            "selectedOption": "用基础数字能力做更聪明的日常选择",
+            "correct": true
+          },
+          {
+            "subjectCode": "00",
+            "questionId": "00-q2",
+            "selectedOption": "日常生活本身也包含学习",
+            "correct": true
+          }
+        ]
+      },
+      "expected": {
+        "answered": 2,
+        "correct": 2,
+        "complete": false,
+        "remaining": 130,
+        "note": "此计数只属于旧版。首次切换到 v2 已答为 0。新版作答后往返两版，各自只显示本版进度。"
+      }
+    }
+  ]
+}
