@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.458";
+const appVersion = "0.1.459";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16277,7 +16277,17 @@ const storyThemeSongIds = {
   "0533-conservation-of-energy": "36bfe446-120b-461c-b1f8-bedaffc8cfe2",
   "0533-entropy": "ba8f57c7-c7e0-48f0-a29f-12351abb6e4d",
   "0533-field-concept": "a4332751-e4f0-44e8-975c-744e99840eae",
-  "0541-invariance": "e8fc4ebf-23f8-401c-b6c9-e86cd25ba0b7"
+  "0541-invariance": "e8fc4ebf-23f8-401c-b6c9-e86cd25ba0b7",
+  "0541-mathematical-induction": "cda9d796-07a5-441f-aa3e-ba4835bd871c",
+  "0541-proof-by-contradiction": "6bda22fe-10e2-40c4-809d-7f25bf1c2b59",
+  "0542-bayesian-updating": "c7a60c61-8298-4eba-be36-399c8ae7f0f2",
+  "0611-file-hierarchy": "bd09c28b-7faa-4a4f-a622-55968dbd011c",
+  "0611-least-privilege": "6847dedc-4a89-4ddc-808a-a73d1ad89e43",
+  "0612-database-normalization": "3b007f67-fc4d-4b90-bf4f-bdca83c5424e",
+  "0612-defense-in-depth": "069f09ea-2d9d-407e-9446-45e81e01fa57",
+  "0612-distributed-consensus": "bd9166c1-9af9-4999-977a-b4a5e4e4f1d2",
+  "0613-computational-complexity": "aabd0de8-e1cc-4beb-8769-b768985440f2",
+  "0711-residence-time": "c743ff3a-fc66-49fe-aace-b0f0b08fd64a"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -21123,6 +21133,132 @@ const categoryGroupSongEditions = {
         "zh": "软件与应用开发及分析",
         "en": "Software and applications development and analysis"
       }
+    },
+    {
+      "id": "bd09c28b-7faa-4a4f-a622-55968dbd011c",
+      "title": "261 Same Name on the Page - MapKAI - Computer use - Hierarchical information organization",
+      "durationSeconds": 100.048958,
+      "meta": {
+        "zh": "英文 · 原版 · 1:40 · 待听审",
+        "en": "English · Original · 1:40 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那页上印着周日》创作。",
+        "en": "A story-theme song for The Page That Said Sunday."
+      },
+      "style": {
+        "zh": "轻快原声流行 · 原始歌词",
+        "en": "Light acoustic pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "计算机使用",
+        "en": "Computer use"
+      }
+    },
+    {
+      "id": "6847dedc-4a89-4ddc-808a-a73d1ad89e43",
+      "title": "262 One Picture Till Six - MapKAI - Computer use - Principle of least privilege",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《六点关门的相册》创作。",
+        "en": "A story-theme song for The Photo Drop Closes at Six."
+      },
+      "style": {
+        "zh": "柔和独立流行 · 原始歌词",
+        "en": "Gentle indie pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "计算机使用",
+        "en": "Computer use"
+      }
+    },
+    {
+      "id": "3b007f67-fc4d-4b90-bf4f-bdca83c5424e",
+      "title": "263 Each Trip Keeps Its Own Door - MapKAI - Database and network design and administration - Database normalization",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《还去松街吗》创作。",
+        "en": "A story-theme song for Pine Street Again?."
+      },
+      "style": {
+        "zh": "乡村民谣抒情曲 · 原始歌词",
+        "en": "Country folk ballad · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "数据库与网络设计及管理",
+        "en": "Database and network design and administration"
+      }
+    },
+    {
+      "id": "069f09ea-2d9d-407e-9446-45e81e01fa57",
+      "title": "264 Just Those Three Lines - MapKAI - Database and network design and administration - Defense in depth",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《只找回这三行》创作。",
+        "en": "A story-theme song for Just Those Three Lines."
+      },
+      "style": {
+        "zh": "柔和美式民谣 · 原始歌词",
+        "en": "Gentle Americana · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "数据库与网络设计及管理",
+        "en": "Database and network design and administration"
+      }
+    },
+    {
+      "id": "bd9166c1-9af9-4999-977a-b4a5e4e4f1d2",
+      "title": "265 Wait for the Number - MapKAI - Database and network design and administration - Distributed consensus",
+      "durationSeconds": 90.044083,
+      "meta": {
+        "zh": "英文 · 原版 · 1:30 · 待听审",
+        "en": "English · Original · 1:30 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《四点见，约上了吗》创作。",
+        "en": "A story-theme song for See You at Four?."
+      },
+      "style": {
+        "zh": "中速独立流行 · 原始歌词",
+        "en": "Midtempo indie pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "数据库与网络设计及管理",
+        "en": "Database and network design and administration"
+      }
+    },
+    {
+      "id": "aabd0de8-e1cc-4beb-8769-b768985440f2",
+      "title": "266 Square Twenty-Four - MapKAI - Software and applications development and analysis - Computational complexity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《八十把伞，两张一样的号》创作。",
+        "en": "A story-theme song for Eighty Umbrellas and Two Number 24s."
+      },
+      "style": {
+        "zh": "轻快原声民谣流行 · 原始歌词",
+        "en": "Upbeat acoustic folk-pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "软件与应用开发及分析",
+        "en": "Software and applications development and analysis"
+      }
     }
   ],
   "071": [
@@ -21208,6 +21344,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "电力与能源",
         "en": "Electricity and energy"
+      }
+    },
+    {
+      "id": "c743ff3a-fc66-49fe-aace-b0f0b08fd64a",
+      "title": "267 Six Minutes on the Watch - MapKAI - Chemical engineering and processes - Residence time",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《六分钟还没到》创作。",
+        "en": "A story-theme song for Six Minutes Aren’t Up Yet."
+      },
+      "style": {
+        "zh": "柔和原声民谣 · 原始歌词",
+        "en": "Soft acoustic folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "化学工程与工艺",
+        "en": "Chemical engineering and processes"
       }
     }
   ],
@@ -21682,6 +21839,69 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "数学",
         "en": "Mathematics"
+      }
+    },
+    {
+      "id": "cda9d796-07a5-441f-aa3e-ba4835bd871c",
+      "title": "258 One More Basket, One More Clip - MapKAI - Mathematics - Mathematical induction",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《还差一只扣子吗》创作。",
+        "en": "A story-theme song for Are We One Clip Short?."
+      },
+      "style": {
+        "zh": "原声民谣流行 · 原始歌词",
+        "en": "Acoustic folk-pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "数学",
+        "en": "Mathematics"
+      }
+    },
+    {
+      "id": "6bda22fe-10e2-40c4-809d-7f25bf1c2b59",
+      "title": "259 Half of What You Wrote - MapKAI - Mathematics - Proof by contradiction",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《零右边的那个空位》创作。",
+        "en": "A story-theme song for The Space Next to Zero."
+      },
+      "style": {
+        "zh": "亲密钢琴抒情曲 · 原始歌词",
+        "en": "Intimate piano ballad · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "数学",
+        "en": "Mathematics"
+      }
+    },
+    {
+      "id": "c7a60c61-8298-4eba-be36-399c8ae7f0f2",
+      "title": "260 Blue Tape Round One Leg - MapKAI - Statistics - Bayesian updating",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《椅脚上的蓝胶带》创作。",
+        "en": "A story-theme song for The Blue Tape on the Chair Leg."
+      },
+      "style": {
+        "zh": "民谣灵魂乐 · 原始歌词",
+        "en": "Folk soul · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "统计学",
+        "en": "Statistics"
       }
     }
   ],
@@ -22851,7 +23071,17 @@ const categorySongTopicLabelsZh = {
   "Conservation of energy": "能量守恒",
   "Entropy": "熵",
   "Field concept": "场概念",
-  "Invariance": "不变量"
+  "Invariance": "不变量",
+  "Mathematical induction": "数学归纳法",
+  "Proof by contradiction": "反证法",
+  "Bayesian updating": "贝叶斯更新",
+  "Hierarchical information organization": "层级化信息组织",
+  "Principle of least privilege": "最小权限原则",
+  "Database normalization": "数据库规范化",
+  "Defense in depth": "纵深防御",
+  "Distributed consensus": "分布式共识",
+  "Computational complexity": "计算复杂度",
+  "Residence time": "停留时间"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -23340,6 +23570,36 @@ const categorySongEditionFieldCodes = {
   ],
   "e8fc4ebf-23f8-401c-b6c9-e86cd25ba0b7": [
     "0541"
+  ],
+  "cda9d796-07a5-441f-aa3e-ba4835bd871c": [
+    "0541"
+  ],
+  "6bda22fe-10e2-40c4-809d-7f25bf1c2b59": [
+    "0541"
+  ],
+  "c7a60c61-8298-4eba-be36-399c8ae7f0f2": [
+    "0542"
+  ],
+  "bd09c28b-7faa-4a4f-a622-55968dbd011c": [
+    "0611"
+  ],
+  "6847dedc-4a89-4ddc-808a-a73d1ad89e43": [
+    "0611"
+  ],
+  "3b007f67-fc4d-4b90-bf4f-bdca83c5424e": [
+    "0612"
+  ],
+  "069f09ea-2d9d-407e-9446-45e81e01fa57": [
+    "0612"
+  ],
+  "bd9166c1-9af9-4999-977a-b4a5e4e4f1d2": [
+    "0612"
+  ],
+  "aabd0de8-e1cc-4beb-8769-b768985440f2": [
+    "0613"
+  ],
+  "c743ff3a-fc66-49fe-aace-b0f0b08fd64a": [
+    "0711"
   ]
 };
 
@@ -26593,7 +26853,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.458").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.459").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
