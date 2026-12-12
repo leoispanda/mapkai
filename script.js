@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.441";
+const appVersion = "0.1.442";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -401,7 +401,7 @@ const uiText = {
     speakingRecommendStart: "Start a conversation ↗",
     speakingRecommendTools: "Explore Toolbox ↗",
 
-    homeCopy: "Answer three everyday questions. See which areas feel active, quiet, or worth exploring next.",
+    homeCopy: "Answer three everyday questions and see what you noticed first.",
     homePrimary: "Start exploration",
     homeMapAction: "View Knowledge Map",
     homePdcAction: "Explore PDC",
@@ -512,9 +512,9 @@ const uiText = {
     skipQuickMirror: "Skip and start full exploration",
     quickMirrorQuestionProgress: (current, total) => `${current}/${total}`,
     quickMirrorFirstSignal: "Your first signal",
-    quickMirrorBoundary: "This is an early signal, not a personality label.",
+    quickMirrorBoundary: "These are the choices you made in three situations.",
     quickMirrorDeeperMap: "A deeper map needs more signals.",
-    quickMirrorContinue: "Continue to reveal your deeper map",
+    quickMirrorContinue: "Explore 20 new situations",
     quickMirrorRestart: "Try again",
     quickMirrorInviteZh: "我最近在做 MapKAI，想邀请你做第一批体验者。\n\n它不是心理测试，也不用注册。\n我现在想先测试一个 30 秒思维镜像：3 个日常问题，看它能不能捕捉一个人的第一选择模式。\n\n你愿意帮我试一下吗？\n试完只要告诉我三件事：\n1. 第一眼看懂了吗？\n2. 结果有没有一点像你？\n3. 你会不会想继续探索？",
     quickMirrorInviteEn: "I’m testing a small early experience for MapKAI.\n\nIt is not a personality test and does not require login.\nIt is a 30-second thinking mirror with 3 everyday questions, designed to see whether it can capture a person’s first choice pattern.\n\nWould you be open to trying it and sharing quick feedback?\n\nI’m mainly looking for:\n1. Whether the idea is clear at first glance\n2. Whether the result feels somewhat relevant\n3. Whether you would continue exploring after it",
@@ -523,7 +523,7 @@ const uiText = {
     challengeCopy: "",
     challengeCompleteEyebrow: "Exploration complete",
     challengeCompleteTitle: "Your 20 situations are complete.",
-    challengeCompleteCopy: "Generate your local Knowledge Lens Map. MapKAI does not save your result.",
+    challengeCompleteCopy: "See your investigation choices and the tasks you preferred in this round.",
     totalCorrect: "Total selections",
     correct: "Correct.",
     notYet: "Not yet.",
@@ -551,8 +551,8 @@ const uiText = {
     exploredPatterns: "Explored patterns",
     currentMapState: "Current map state",
     questionProgress: (answered, total) => `${answered}/${total} situations explored`,
-    generateLensMap: "Generate Knowledge Lens Map",
-    lensResultTitle: "Your Knowledge Lens Map",
+    generateLensMap: "Show my choices",
+    lensResultTitle: "Your choices this round",
     strongestLenses: "Strongest lenses",
     supportingLenses: "Supporting lenses",
     quietAreas: "Quiet areas",
@@ -562,9 +562,24 @@ const uiText = {
     copyPrompt: "Copy Diagnosis Prompt",
     copiedPrompt: "Copied",
     resultPrivacyNote: "MapKAI does not save your result. Copy your prompt before leaving.",
-    promptConversationNote: "This prompt is designed for a short 2-3 round conversation with your own AI, not a one-time report.",
+    promptConversationNote: "Copy these observations if you want to discuss your choices with an AI tool.",
     knowledgeLensSummaryLabel: "Knowledge Lens Summary",
     actionEnergySummaryLabel: "Action Energy Summary",
+    exploreInvestigation: "What you wanted to investigate",
+    exploreTasks: "What you wanted to take on",
+    exploreAcrossFields: "Explore across fields",
+    exploreParticipation: (answered, skipped) => `Answered ${answered} · Skipped ${skipped}`,
+    exploreNotOffered: "outside this set of situations",
+    exploreOnlySkipped: "available only in the situations you skipped",
+    exploreChoiceCount: (selected, answered) => `chosen ${selected} of ${answered} opportunities`,
+    exploreExample: choice => `One of your choices · ${choice}`,
+    exploreNoResponses: "No choices recorded for these situations.",
+    exploreRelated: "Browse the related field",
+    exploreBrowse: "Choose what to read next",
+    exploreStructureStory: "Read The First Stitch Never Formed",
+    exploreSkip: "Skip this situation",
+    explorePromptIntro: "These are my choices from one Explore round on MapKAI.",
+    explorePromptRequest: "Discuss one or two of the recorded choices and suggest a different approach I could try.",
     exploreEyebrow: "Explore",
     exploreTitle: "Answer questions to reveal your knowledge patterns.",
     exploreCopy: "Explore is the active MapKAI loop: answer one question at a time, reveal progress across clear knowledge maps, and unlock reflection after enough exploration.",
@@ -574,7 +589,7 @@ const uiText = {
     reflectionLockedEyebrow: "Reflection locked",
     reflectionUnlockedEyebrow: "Reflection unlocked",
     reflectionTitle: "Knowledge Reflection",
-    reflectionLockedCopy: (answered, remaining) => `${answered} answered. Answer ${remaining} more questions to unlock reflection.`,
+    reflectionLockedCopy: (answered, remaining) => `${answered} situations reviewed. Answer or skip the remaining ${remaining} to see your choices.`,
     reflectionUnlockedCopy: "You have explored enough to generate a knowledge reflection. It only runs when you choose it.",
     generateReflection: "Generate My Knowledge Reflection",
     reflectionSummaryLabel: "Summary",
@@ -1004,7 +1019,7 @@ const uiText = {
     speakingRecommendStart: "开始对话 ↗",
     speakingRecommendTools: "打开工具箱 ↗",
 
-    homeCopy: "回答三个日常问题，看看哪些区域活跃、安静，或值得继续探索。",
+    homeCopy: "做三个日常选择，看看你先注意到什么。",
     homePrimary: "开始探索",
     homeMapAction: "查看知识地图",
     homePdcAction: "探索 PDC",
@@ -1115,9 +1130,9 @@ const uiText = {
     skipQuickMirror: "跳过，直接开始完整探索",
     quickMirrorQuestionProgress: (current, total) => `${current}/${total}`,
     quickMirrorFirstSignal: "你的第一个信号",
-    quickMirrorBoundary: "这只是早期信号，不是人格标签。",
+    quickMirrorBoundary: "这里记录你刚才在三个情境中的选择。",
     quickMirrorDeeperMap: "更完整的地图需要更多信号。",
-    quickMirrorContinue: "继续探索，生成更完整的自己",
+    quickMirrorContinue: "另做 20 题，试试不同情境",
     quickMirrorRestart: "重新体验",
     quickMirrorInviteZh: "我最近在做 MapKAI，想邀请你做第一批体验者。\n\n它不是心理测试，也不用注册。\n我现在想先测试一个 30 秒思维镜像：3 个日常问题，看它能不能捕捉一个人的第一选择模式。\n\n你愿意帮我试一下吗？\n试完只要告诉我三件事：\n1. 第一眼看懂了吗？\n2. 结果有没有一点像你？\n3. 你会不会想继续探索？",
     quickMirrorInviteEn: "I’m testing a small early experience for MapKAI.\n\nIt is not a personality test and does not require login.\nIt is a 30-second thinking mirror with 3 everyday questions, designed to see whether it can capture a person’s first choice pattern.\n\nWould you be open to trying it and sharing quick feedback?\n\nI’m mainly looking for:\n1. Whether the idea is clear at first glance\n2. Whether the result feels somewhat relevant\n3. Whether you would continue exploring after it",
@@ -1126,7 +1141,7 @@ const uiText = {
     challengeCopy: "",
     challengeCompleteEyebrow: "探索完成",
     challengeCompleteTitle: "你已经完成 20 个情境。",
-    challengeCompleteCopy: "生成你的知识视角地图。MapKAI 不保存你的结果。",
+    challengeCompleteCopy: "查看本轮想先调查的线索与愿意承担的任务。",
     totalCorrect: "选择总数",
     correct: "答对了。",
     notYet: "还不对。",
@@ -1154,8 +1169,8 @@ const uiText = {
     exploredPatterns: "已探索模式",
     currentMapState: "当前地图状态",
     questionProgress: (answered, total) => `已探索 ${answered}/${total} 个情境`,
-    generateLensMap: "生成知识视角地图",
-    lensResultTitle: "你的知识视角地图",
+    generateLensMap: "查看我的选择",
+    lensResultTitle: "你在本轮做出的选择",
     strongestLenses: "你的主要知识视角",
     supportingLenses: "也被激活的视角",
     quietAreas: "安静区域",
@@ -1165,9 +1180,24 @@ const uiText = {
     copyPrompt: "复制诊断 Prompt",
     copiedPrompt: "已复制",
     resultPrivacyNote: "MapKAI 不保存你的结果。离开页面前，请复制你的 Prompt。",
-    promptConversationNote: "这段 Prompt 适合和你自己的 AI 进行 2–3 轮深入对话，而不是生成一次性报告。",
+    promptConversationNote: "可复制这些观察，再和自己的 AI 工具讨论本轮选择。",
     knowledgeLensSummaryLabel: "知识视角总结",
     actionEnergySummaryLabel: "行动能量总结",
+    exploreInvestigation: "我想先调查的线索",
+    exploreTasks: "我愿意承担的任务",
+    exploreAcrossFields: "跨学科探索",
+    exploreParticipation: (answered, skipped) => `已选择 ${answered} 题 · 跳过 ${skipped} 题`,
+    exploreNotOffered: "本组情境未覆盖",
+    exploreOnlySkipped: "仅在本轮跳过的题目中可选",
+    exploreChoiceCount: (selected, answered) => `${answered} 次可选机会中选了 ${selected} 次`,
+    exploreExample: choice => `本轮有一次你选了「${choice}」`,
+    exploreNoResponses: "这组情境暂无选择记录。",
+    exploreRelated: "浏览相关领域",
+    exploreBrowse: "选择下一篇想读的内容",
+    exploreStructureStory: "阅读《第一针没落下》",
+    exploreSkip: "跳过此情境",
+    explorePromptIntro: "这些是我在 MapKAI 的本轮情境选择。",
+    explorePromptRequest: "请讨论其中一两项实际选择，再建议一个我下次可以试试的做法。",
     exploreEyebrow: "探索",
     exploreTitle: "通过回答问题，看见你的知识模式。",
     exploreCopy: "Explore 是 MapKAI 的主动循环：一次回答一道题，在地图上显现进度，并在足够探索后解锁反思。",
@@ -1177,7 +1207,7 @@ const uiText = {
     reflectionLockedEyebrow: "反思未解锁",
     reflectionUnlockedEyebrow: "反思已解锁",
     reflectionTitle: "知识画像",
-    reflectionLockedCopy: (answered, remaining) => `已完成 ${answered} 题。再回答 ${remaining} 题即可解锁知识画像。`,
+    reflectionLockedCopy: (answered, remaining) => `已看过 ${answered} 题。剩余 ${remaining} 题可以选择或跳过。`,
     reflectionUnlockedCopy: "你已经完成足够探索，可以生成知识画像。它只会在你手动点击时生成。",
     generateReflection: "生成我的知识画像",
     reflectionSummaryLabel: "摘要",
@@ -17016,306 +17046,61 @@ function generateKnowledgeLensResult() {
   renderReflectionPanel();
 }
 
-function getKnowledgeLensResult() {
-  const counts = Object.fromEntries(challengeSubjects.map((code) => [code, 0]));
-  const modeCounts = {
-    knowledge_lens_probe: Object.fromEntries(challengeSubjects.map((code) => [code, 0])),
-    task_preference_probe: Object.fromEntries(challengeSubjects.map((code) => [code, 0])),
-  };
-  challengeHistory.forEach((entry) => {
-    const subjectCode = getLensSubjectCode(entry.profile);
-    counts[subjectCode] = (counts[subjectCode] || 0) + 1;
-    if (modeCounts[entry.question.questionMode]) {
-      modeCounts[entry.question.questionMode][subjectCode] = (modeCounts[entry.question.questionMode][subjectCode] || 0) + 1;
+function summarizeExploreChoices(questions, history, subjectCodes) {
+  const submitted = new Map(history.map(entry => [entry.question.id, entry.selectedKey]));
+  return ["knowledge_lens_probe", "task_preference_probe"].map(mode => {
+    const rows = new Map(subjectCodes.map(code => [code, { code, offered: 0, answered: 0, selected: 0 }]));
+    let answered = 0;
+    let skipped = 0;
+    let example = null;
+    for (const question of questions) {
+      if (question.questionMode !== mode) continue;
+      const directions = new Set(Object.values(question.optionProfiles).map(getLensSubjectCode));
+      const key = submitted.get(question.id);
+      const profile = key ? question.optionProfiles[key] : null;
+      if (profile) {
+        answered += 1;
+        example ||= { question, key };
+      } else if (submitted.has(question.id)) skipped += 1;
+      for (const code of directions) {
+        const row = rows.get(code);
+        if (!row) continue;
+        row.offered += 1;
+        if (profile) row.answered += 1;
+      }
+      const selectedRow = profile && rows.get(getLensSubjectCode(profile));
+      if (selectedRow) selectedRow.selected += 1;
     }
+    return { mode, rows: [...rows.values()], answered, skipped, example };
   });
-  const ranked = challengeSubjects
-    .map((code) => ({ code, count: counts[code] || 0, label: getKnowledgeLensName(code) }))
-    .sort((left, right) => right.count - left.count || left.code.localeCompare(right.code));
-  const strongest = ranked.filter((item) => item.count > 0).slice(0, 3);
-  const supporting = ranked.filter((item) => item.count > 0 && !strongest.some((top) => top.code === item.code));
-  const quiet = ranked.filter((item) => item.count === 0).sort((left, right) => left.code.localeCompare(right.code));
-  const knowledgeLensTop = rankMode(modeCounts.knowledge_lens_probe).slice(0, 3);
-  const actionEnergyTop = rankMode(modeCounts.task_preference_probe).slice(0, 3);
-  return {
-    counts,
-    ranked,
-    strongest,
-    supporting,
-    quiet,
-    mostActivated: strongest,
-    occasionallyActivated: supporting,
-    underused: quiet,
-    knowledgeLensTop,
-    actionEnergyTop,
-    knowledgeLensSummary: buildModeSummary(knowledgeLensTop, "knowledge"),
-    actionEnergySummary: buildModeSummary(actionEnergyTop, "action"),
-  };
 }
 
-function rankMode(counts) {
-  return challengeSubjects
-    .map((code) => ({ code, count: counts[code] || 0, label: getKnowledgeLensName(code) }))
-    .filter((item) => item.count > 0)
-    .sort((left, right) => right.count - left.count || left.code.localeCompare(right.code));
+function getKnowledgeLensResult() {
+  const questions = getAllChallengeQuestions().map(({ question }) => question);
+  return summarizeExploreChoices(questions, challengeHistory, challengeSubjects);
 }
 
-function formatLensList(items) {
-  return items.length
-    ? items.map((item) => `- ${item.label}: ${item.count}`).join("\n")
-    : (currentLanguage === "zh" ? "- 暂无明显集中项" : "- No clear concentration yet");
+function exploreModeLabel(mode) {
+  return mode === "knowledge_lens_probe" ? t("exploreInvestigation") : t("exploreTasks");
 }
 
-function joinLensNames(items) {
-  return items.map((item) => item.label).join(currentLanguage === "zh" ? "、" : ", ");
-}
-
-function buildModeSummary(items, type) {
-  const names = joinLensNames(items.slice(0, 3));
-  if (currentLanguage === "zh") {
-    if (!items.length) return "这部分暂时没有明显集中视角。";
-    return type === "action"
-      ? `你的行动能量更偏向 ${names}。你更愿意负责组织、判断、优化、照顾体验或推动落地的任务。`
-      : `你的知识视角更常从 ${names} 进入问题。你会先寻找结构、证据、意义、系统或情境中的关键线索。`;
-  }
-  if (!items.length) return "This part does not show a strong concentration yet.";
-  return type === "action"
-    ? `Your action energy leans toward ${names}. You seem more willing to take responsibility for organizing, judging, optimizing, caring for experience, or moving work forward.`
-    : `Your knowledge lens often enters problems through ${names}. You tend to look first for structure, evidence, meaning, systems, or contextual signals.`;
-}
-
-function buildLensResultSummary(result = getKnowledgeLensResult()) {
-  const strongest = result.strongest || result.mostActivated || [];
-  const quiet = result.quiet || result.underused || [];
-  const summaryFocus = buildLensFocusSentence(strongest);
-  const quietNames = joinLensNames(quiet.slice(0, 3));
-  if (currentLanguage === "zh") {
-    return [
-      summaryFocus,
-      quietNames ? `本轮没有被激活的方向包括 ${quietNames}。这不代表弱项，只是提示下一步可以有意识让这些视角进入问题。` : "本轮没有明显完全安静的方向。下一步可以继续观察哪些视角只是偶尔出现。",
-    ].join("\n\n");
-  }
-  return [
-    summaryFocus,
-    quietNames ? `Quiet areas this round include ${quietNames}. They are not weaknesses; they simply mark directions you may want to invite into future problems.` : "There are no fully quiet areas this round. The next useful signal may be which lenses only appeared once.",
-  ].join("\n\n");
-}
-
-const lensSummaryConcepts = {
-  en: {
-    "00": "overall judgment",
-    "01": "learning loops",
-    "02": "meaning and expression",
-    "03": "social context",
-    "04": "goals and trade-offs",
-    "05": "evidence and patterns",
-    "06": "digital systems",
-    "07": "system structure",
-    "08": "long-term sustainability",
-    "09": "sustainable energy",
-    "10": "service experience",
-  },
-  zh: {
-    "00": "综合判断",
-    "01": "学习循环",
-    "02": "意义表达",
-    "03": "社会情境",
-    "04": "目标与取舍",
-    "05": "证据与规律",
-    "06": "数字系统",
-    "07": "系统结构",
-    "08": "长期可持续",
-    "09": "可持续精力",
-    "10": "服务体验",
-  },
-};
-
-function buildLensFocusSentence(items) {
-  const codes = items.map((item) => item.code);
-  const labels = codes.map((code) => (currentLanguage === "zh" ? lensSummaryConcepts.zh[code] : lensSummaryConcepts.en[code])).filter(Boolean);
-  if (currentLanguage === "zh") {
-    if (!labels.length) return "你的知识地图暂时没有明显集中方向。继续完成更多选择后，模式会更清楚。";
-    return `你的知识地图偏向${labels.join("、")}。你常常会关注什么最值得优先处理，事情如何被组织起来，以及哪些现实条件会影响长期推进。`;
-  }
-  if (!labels.length) return "Your knowledge map does not show a strong center yet. The pattern will become clearer after more choices.";
-  return `Your map leans toward ${labels.join(", ")}. You often look for what should be prioritized, how things can be structured, and which real-world conditions affect whether something can keep going.`;
+function exploreChoiceLabel(row) {
+  if (!row.offered) return t("exploreNotOffered");
+  if (!row.answered) return t("exploreOnlySkipped");
+  return t("exploreChoiceCount", row.selected, row.answered);
 }
 
 function buildKnowledgeLensPrompt(result = getKnowledgeLensResult()) {
-  if (currentLanguage === "zh") {
-    return `我刚完成了一次 MapKAI 知识视角探索。
-
-MapKAI 不测试对错。它观察的是：
-1. 我自然使用哪些知识视角理解问题
-2. 我更愿意负责哪类任务
-3. 哪些视角在我的当前知识地图中可能较少被调用
-
-这是我的 MapKAI 结果：
-
-最常激活的知识视角：
-${formatLensList(result.strongest)}
-
-也被激活的知识视角：
-${formatLensList(result.supporting)}
-
-较少调用的视角 / 潜在知识盲区：
-${formatLensList(result.quiet)}
-
-知识视角总结：
-${result.knowledgeLensSummary}
-
-行动能量总结：
-${result.actionEnergySummary}
-
-请结合这份 MapKAI 结果，以及你从我们过去对话里已经了解的我，给我做一次客观但不生硬的问题分析。
-
-请先判断使用什么语言：
-- 如果你能根据我们过去的对话判断我最常用的语言，请直接使用那个语言。
-- 如果你不确定，请先问我：“你希望我用中文还是英文继续？”
-
-请不要一开始给我完整长报告。
-
-第一轮只做两件事：
-
-1. 给我一个简要但准确的初步判断。
-这段要包含：
-- 我的核心知识视角模式
-- 我最常调用的知识角度
-- 我长期以来可能忽略的知识盲点
-- 这个盲点在现实生活中可能让我少看见什么
-
-第一轮重点不要放在夸我擅长什么，而要放在我可能长期忽略的问题上。
-
-要求：
-- 中文不超过 220 字
-- 不要先鼓励我
-- 不要泛泛夸奖
-- 不要像测评报告
-- 不要像职业测评
-- 不要像营销文案
-- 不要说这些结果定义了我是谁
-- 要像一个了解我的老朋友，直接、客观、自然地指出我可能没注意到的问题
-- 不是批评，也不是安慰
-
-2. 第一轮结尾只问我一句：
-“我可以继续给你一份更精确、更详细的版本。你想听吗？”
-
-如果我回答“想”“可以”“继续”或类似意思，再进入第二轮。
-
-第二轮请给我详细分析，包括：
-1. 我的核心模式
-2. 高频知识视角如何帮到我
-3. 长期忽略的 blind point 是什么
-4. 这个 blind point 如何影响我的工作、关系、学习、消费、旅行和日常决策
-5. 我的行动偏好说明我更愿意负责什么
-6. 哪些任务我可能嘴上觉得重要，但长期不太想碰
-7. 我的模式可能更接近哪些职业领域、工作方式或项目角色
-8. 一个不舒服但有用的提醒
-9. 未来 30 天可以尝试的 3 个小行动
-
-如果有必要，第二轮之后最多再问一个追问，用来补充第三轮总结。
-
-第三轮请给我一个非常简短的最终总结，包括：
-- 我的核心模式
-- 我的主要优势
-- 我最可能的盲区
-- 一个实际下一步
-
-重要规则：
-- 不要把这当成性格测试
-- 不要把这当成预测
-- 不要给泛泛建议
-- 不要过度夸奖
-- 不要下确定结论
-- 不要说这个结果定义了我是谁
-- 如果你没有足够的过去对话记录，请明确说明，并主要基于这份 MapKAI 结果分析`;
-  }
-  return `I completed a MapKAI Knowledge Lens exploration.
-
-MapKAI does not test right or wrong answers. It observes:
-1. which knowledge lenses I naturally use to understand problems
-2. which types of tasks I prefer to take responsibility for
-3. which perspectives may be underused in my current knowledge map
-
-Here is my result:
-
-Most Activated Knowledge Lenses:
-${formatLensList(result.strongest)}
-
-Supporting Lenses:
-${formatLensList(result.supporting)}
-
-Underused Perspectives / Potential Knowledge Blind Spots:
-${formatLensList(result.quiet)}
-
-Knowledge Lens Summary:
-${result.knowledgeLensSummary}
-
-Action Energy Summary:
-${result.actionEnergySummary}
-
-Please read this together with what you already know about me from our past conversations, and give me an objective but human analysis of my current pattern.
-
-First, decide which language to use:
-- If you know my usual language from our past conversations, use that language directly.
-- If you are not sure, ask me: “Would you like to continue in English or Chinese?”
-
-Do not give me a long final report immediately.
-
-In the first round, do only two things:
-
-1. Give me a brief but accurate initial diagnosis.
-This should include:
-- my core knowledge-lens pattern
-- the knowledge angles I use most often
-- the knowledge blind point I may have been overlooking for a long time
-- what this blind point may cause me to miss in real life
-
-The first round should focus less on what I am good at and more on what I may have been overlooking.
-
-Requirements:
-- under 160 words
-- do not begin with encouragement
-- do not give generic praise
-- do not sound like a personality-test report
-- do not sound like a career-assessment report
-- do not sound like marketing copy
-- do not say this result defines who I am
-- sound like someone who has known me for a while: direct, objective, natural, and specific
-- not critical, not comforting, just honest
-
-2. End the first round with only this question:
-“I can continue with a more precise and detailed version. Would you like to hear it?”
-
-If I answer “yes”, “continue”, or something similar, then move to the second round.
-
-In the second round, give me a detailed analysis including:
-1. my core pattern
-2. how my strongest knowledge lenses may help me
-3. what long-term blind point may be present
-4. how this blind point may affect my work, relationships, learning, consumption, travel, and daily decisions
-5. what my action preference says about what I like to take responsibility for
-6. what tasks I may say are important but quietly avoid over time
-7. which professional fields, work styles, or project roles this pattern may align with
-8. one uncomfortable but useful reminder
-9. three small actions I can try in the next 30 days
-
-After the second round, if necessary, ask at most one follow-up question to support a third-round summary.
-
-In the third round, give me a very concise final summary including:
-- my core pattern
-- my main strength
-- my most likely blind spot
-- one practical next step
-
-Important rules:
-- do not treat this as a personality test
-- do not treat this as a prediction
-- do not give generic advice
-- do not overpraise me
-- do not make deterministic claims
-- do not say this result defines who I am
-- if you do not have enough past conversation history about me, say that clearly and base your response mainly on the MapKAI result`;
+  const groups = result.map(group => {
+    const example = group.example && getQuestionContent(group.example.question).options[group.example.key];
+    return [
+      exploreModeLabel(group.mode),
+      t("exploreParticipation", group.answered, group.skipped),
+      ...group.rows.map(row => "- " + getKnowledgeLensName(row.code) + " · " + exploreChoiceLabel(row)),
+      ...(example ? [t("exploreExample", example)] : []),
+    ].join("\n");
+  });
+  return [t("explorePromptIntro"), ...groups, t("explorePromptRequest")].join("\n\n");
 }
 
 async function copyKnowledgeLensPrompt() {
@@ -17330,23 +17115,18 @@ async function copyKnowledgeLensPrompt() {
   }
 }
 
-function renderLensBucket(title, items, maxCount, variant = "supporting") {
+function renderExploreChoices(group) {
+  const example = group.example && getQuestionContent(group.example.question).options[group.example.key];
+  const exampleSubject = group.example && getLensSubjectCode(group.example.question.optionProfiles[group.example.key]);
   return `
-    <section class="lens-result-group is-${variant}">
-      <h3>${title}</h3>
-      ${variant === "quiet" ? `
-        <div class="quiet-lens-list">
-          ${items.length ? items.map((item) => `<span>${escapeHtml(item.label)}</span>`).join("") : `<p>${currentLanguage === "zh" ? "本轮没有完全安静的视角。" : "No fully quiet areas this round."}</p>`}
-        </div>
-        <p class="lens-group-note">${t("quietAreasCopy")}</p>
-      ` : items.length ? items.map((item) => {
-        const width = maxCount ? Math.max(6, Math.round((item.count / maxCount) * 100)) : 0;
-        return `<div class="lens-bar-row">
-          <span>${escapeHtml(item.label)}</span>
-          <div class="lens-bar-track"><i style="width: ${width}%"></i></div>
-          <strong>${item.count}/${getTotalQuestionCount()}</strong>
-        </div>`;
-      }).join("") : `<p>${currentLanguage === "zh" ? "暂无明显项目。" : "No clear items yet."}</p>`}
+    <section class="lens-result-group">
+      <h3>${escapeHtml(exploreModeLabel(group.mode))}</h3>
+      <p>${escapeHtml(t("exploreParticipation", group.answered, group.skipped))}</p>
+      ${group.answered ? `
+        <ul>${group.rows.map(row => `<li>${escapeHtml(getKnowledgeLensName(row.code))} · ${escapeHtml(exploreChoiceLabel(row))}</li>`).join("")}</ul>
+        <p>${escapeHtml(t("exploreExample", example))}</p>
+        <a href="/categories/${exampleSubject}" data-route="/categories/${exampleSubject}">${escapeHtml(t("exploreRelated"))}</a>
+      ` : `<p>${escapeHtml(t("exploreNoResponses"))}</p>`}
     </section>`;
 }
 
@@ -17358,7 +17138,6 @@ function renderReflectionPanel() {
   const unlocked = answered >= total;
   const result = lensResultGenerated ? getKnowledgeLensResult() : null;
   const prompt = result ? buildKnowledgeLensPrompt(result) : "";
-  const maxCount = result?.ranked?.[0]?.count || 0;
   target.classList.toggle("is-locked", !unlocked);
   target.classList.toggle("is-unlocked", unlocked);
   target.innerHTML = `
@@ -17370,15 +17149,8 @@ function renderReflectionPanel() {
     </div>
     ${result ? `<div class="reflection-output lens-result-output">
       <p class="content-label">${escapeHtml(t("contentLabelLocal"))}</p>
-      <div class="lens-chart">
-        ${renderLensBucket(t("strongestLenses"), result.strongest, maxCount, "strongest")}
-        ${renderLensBucket(t("supportingLenses"), result.supporting, maxCount, "supporting")}
-        ${renderLensBucket(t("quietAreas"), result.quiet, maxCount, "quiet")}
-      </div>
-      <article class="reflection-summary-card">
-        <h3>${t("resultSummaryTitle")}</h3>
-        <p>${escapeHtml(buildLensResultSummary(result))}</p>
-      </article>
+      <div class="lens-chart">${result.map(renderExploreChoices).join("")}</div>
+      <p><a href="/categories" data-route="/categories">${escapeHtml(t("exploreBrowse"))}</a></p>
       <section class="deep-prompt-panel">
         <h3>${t("continueWithOwnAi")}</h3>
         <p>${t("promptConversationNote")}</p>
@@ -17525,36 +17297,29 @@ function getQuickMirrorResult() {
   const topKeys = Object.entries(counts)
     .filter(([, count]) => count === max)
     .map(([key]) => key);
-  const activeKeys = (topKeys.length ? topKeys : ["A"]).slice(0, 2);
-  const activeResults = activeKeys.map((key) => quickMirrorResults[key]).filter(Boolean);
-  if (activeResults.length === 1) {
-    const result = activeResults[0];
-    return {
-      name: currentLanguage === "zh" ? result.nameZh : result.nameEn,
-      mirror: currentLanguage === "zh" ? result.mirrorZh : result.mirrorEn,
-    };
-  }
-  const signal = activeResults
-    .map((result) => currentLanguage === "zh" ? result.signalZh : result.signalEn.split(" / ")[0])
-    .join(" + ");
-  return {
-    name: signal,
-    mirror: currentLanguage === "zh"
-      ? `你的前三个选择在 ${signal} 之间摆动。这个信号还很早，但它显示你可能会同时关注判断依据和现实推进方式。`
-      : `Your first choices move between ${signal}. This signal is still early, but it suggests you may notice more than one route into a situation.`,
-  };
+  const results = topKeys.map(key => quickMirrorResults[key]);
+  const name = results.map(result => currentLanguage === "zh" ? result.signalZh : result.signalEn.split(" / ")[0]).join(" + ");
+  const choices = quickMirrorState.answers.map((key, index) => quickMirrorQuestions[index]?.[currentLanguage]?.options[key]).filter(Boolean);
+  return { name, choices, topKeys };
 }
 
 function renderQuickMirrorResult(target) {
   const result = getQuickMirrorResult();
+  const relatedSubjects = { A: "04", C: "02", D: "09" };
+  const stories = result.topKeys.map(key => {
+    if (key === "B") return { href: "/concept-fables/0011-prerequisite-structure", label: t("exploreStructureStory") };
+    const code = relatedSubjects[key];
+    return { href: `/lens-stories/${code}-subject-intro`, label: getKnowledgeLensName(code) };
+  });
   target.innerHTML = `
     <div class="quick-mirror-card is-result">
       <p class="eyebrow">${t("quickMirrorFirstSignal")}</p>
       <p class="content-label">${escapeHtml(t("contentLabelLocal"))}</p>
       <h2>${escapeHtml(result.name)}</h2>
-      <p class="quick-mirror-sentence">${escapeHtml(result.mirror)}</p>
+      <ul class="quick-mirror-choices">${result.choices.map(choice => `<li>${escapeHtml(choice)}</li>`).join("")}</ul>
       <p class="quick-mirror-boundary">${t("quickMirrorBoundary")}</p>
-      <p class="quick-mirror-deeper">${t("quickMirrorDeeperMap")}</p>
+      <p class="quick-mirror-deeper">${escapeHtml(t("exploreBrowse"))}</p>
+      <ul>${stories.map(({ href, label }) => `<li><a href="${href}" data-route="${href}">${escapeHtml(label)}</a></li>`).join("")}</ul>
       <div class="quick-mirror-actions">
         <button class="button primary" type="button" data-quick-mirror-continue>${t("quickMirrorContinue")}</button>
         <button class="button secondary" type="button" data-quick-mirror-reset>${t("quickMirrorRestart")}</button>
@@ -17652,9 +17417,10 @@ function renderChallenge() {
     <h2 class="challenge-question">${questionContent.question}</h2>
     <div class="answer-grid">
       ${optionEntries.map(([optionKey, option]) => {
-        return `<button type="button" data-answer-key="${optionKey}">${option}</button>`;
+        return `<button type="button" data-explore-question="${escapeHtml(question.id)}" data-answer-key="${escapeHtml(optionKey)}">${escapeHtml(option)}</button>`;
       }).join("")}
     </div>
+    <button class="button secondary" type="button" data-explore-question="${escapeHtml(question.id)}" data-explore-skip>${escapeHtml(t("exploreSkip"))}</button>
     <div class="challenge-status">${t("questionProgress", getTotalAnsweredQuestions(), getTotalQuestionCount())}</div>
     <div class="founder-note internal-code">Question: ${question.id} · Mode: ${question.questionMode}</div>`;
 }
@@ -17666,23 +17432,15 @@ function handleChallengeClick(event) {
     return;
   }
 
-  const answerButton = event.target.closest("[data-answer-key]");
-  if (!answerButton) return;
+  const button = event.target.closest("[data-explore-question]");
   const question = activeChallengeQuestion;
-  if (!question) return;
+  if (!button || !question || button.dataset.exploreQuestion !== question.id
+    || challengeHistory.some(entry => entry.question.id === question.id)) return;
 
-  const selectedKey = answerButton.dataset.answerKey;
-  const profile = question.optionProfiles?.[selectedKey];
-  const selectedSubjectCode = getLensSubjectCode(profile);
-  const state = challengeState[selectedSubjectCode];
-  if (!profile || !state) return;
-  state.answered.push(question.id);
-  state.correct += 1;
-  syncMasteryProgress(selectedSubjectCode);
-  activeChallengeSubject = selectedSubjectCode;
-  const answeredQuestion = { subjectCode: selectedSubjectCode, question, selectedKey, correct: true, profile };
-  challengeHistory.push(answeredQuestion);
-  drawKnowledgeMap();
+  const selectedKey = button.hasAttribute("data-explore-skip") ? null : button.dataset.answerKey;
+  const profile = selectedKey ? question.optionProfiles?.[selectedKey] : null;
+  if (selectedKey && !profile) return;
+  challengeHistory.push({ question, selectedKey, profile, subjectCode: profile ? getLensSubjectCode(profile) : null });
   if (getTotalAnsweredQuestions() >= getTotalQuestionCount()) {
     completeChallengeRound();
   } else {
@@ -17690,7 +17448,6 @@ function handleChallengeClick(event) {
   }
   renderChallenge();
   renderReflectionPanel();
-  if (!challengeRoundComplete) maybeShowKnowledgeTitleModal();
 }
 
 function getMapChallengeMasteryFromCorrect(subjectCode) {
@@ -26529,7 +26286,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.441").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.442").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
