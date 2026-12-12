@@ -1,5 +1,5 @@
 import { checkRateLimit, getClientIp } from '../_shared/rate-limit.js';
-import { errorResponse, inputError, json, musicBucket, readBoundedBody, readTrack, requireSameOrigin } from './_shared.js';
+import { InvalidTrackMetadata, errorResponse, inputError, json, musicBucket, readBoundedBody, readTrack, requireSameOrigin } from './_shared.js';
 import { ensureListeningSchema, listeningDatabase, MAX_TOTALS, parseListening, publicListeningTotal,
   READ_SESSION, READ_TOTAL, READ_TOTALS, SAVE_SESSION } from './_listening-shared.js';
 
@@ -31,7 +31,7 @@ export async function onRequest({ request, env = {} }) {
       let track;
       try { track = await readTrack(musicBucket(env), event.id); }
       catch (error) {
-        if (error instanceof SyntaxError || error?.message === 'Invalid stored track.') throw inputError('Song not found.', 404);
+        if (error instanceof InvalidTrackMetadata) throw inputError('Song not found.', 404);
         throw error;
       }
       if (!track) throw inputError('Song not found.', 404);

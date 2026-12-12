@@ -58,7 +58,10 @@
   const requestedLanguage = new URL(location.href).searchParams.get('lang');
   let language = ['en', 'zh'].includes(requestedLanguage) ? requestedLanguage : 'en';
   let tracks = [];
+  // A single resolved song or a partial queue is playable before the last page.
   let loaded = false;
+  let libraryComplete = false;
+  let retryPage = null;
   let libraryPromise = null;
   let initialVotesReady = null;
   let libraryFailed = false;
@@ -244,7 +247,9 @@
     if (!raw || !['en', 'nl', 'zh'].includes(raw.language) || typeof raw.id !== 'string' || typeof raw.title !== 'string' || typeof raw.url !== 'string') return null;
     try {
       const url = new URL(raw.url, location.href);
-      if (url.origin !== location.origin || !['https:', 'http:'].includes(url.protocol)) return null;
+      if (url.origin !== location.origin || !['https:', 'http:'].includes(url.protocol)
+        || url.pathname !== '/api/music/audio' || url.searchParams.get('id') !== raw.id || !raw.title.trim()
+        || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(raw.id)) return null;
       const lyrics = typeof raw.lyrics === 'string' ? raw.lyrics.slice(0, 12000).replace(/\r\n?/g, '\n').trim() : '';
       const display = lyricsSync?.playbackLyrics?.({ lyrics, lyricsTiming: raw.lyricsTiming, lyricCaptions: raw.lyricCaptions });
       return { ...raw, title: raw.title.slice(0, 120), description: typeof raw.description === 'string' ? raw.description.slice(0, 500) : '', lyrics, lyricsTiming: lyricsSync?.validateTiming(lyrics, raw.lyricsTiming) || null, url: url.href,
@@ -961,9 +966,9 @@
 
   function revealLinkedTrack() {
     if (!loaded || linkedTrackHandled) return;
-    linkedTrackHandled = true;
     const card = linkedTrackId && cards.get(linkedTrackId);
     if (!card) return;
+    linkedTrackHandled = true;
     $('song-search').value = '';
     $('subject-filter').value = '';
     $('tempo-filter').value = '';
@@ -976,35 +981,65 @@
     });
   }
 
+  async function ensureTrack(id) {
+    if (cards.has(id)) return;
+    if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(id)) throw new Error('Invalid song ID');
+    const raw = musicTempo?.requestTrack ? await musicTempo.requestTrack(id)
+      : (await jsonRequest(`/api/music/tracks?id=${encodeURIComponent(id)}`)).track;
+    const track = safeTrack(raw);
+    if (track?.id !== id) throw new Error('Invalid song metadata');
+    if (cards.has(id)) return;
+    tracks.push(track);
+    loaded = true;
+    syncCards();
+  }
+
   async function fetchLibrary() {
     libraryFailed = false;
+    libraryComplete = false;
     $('retry-library').disabled = true;
     $('library-error').hidden = true;
     if (!loaded) updateLibrary();
+    const progress = retryPage || { results: new Map(), cursors: new Set(), cursor: null };
+    const { results, cursors } = progress;
     try {
-      const results = new Map();
-      const cursors = new Set();
-      let cursor = null;
       do {
+        const { cursor } = progress;
         const data = await jsonRequest(`/api/music/tracks${cursor ? `?cursor=${encodeURIComponent(cursor)}` : ''}`);
-        if (!Array.isArray(data.tracks)) throw new Error('Invalid collection');
+        const next = data.nextCursor ?? '';
+        if (!Array.isArray(data.tracks) || data.tracks.length > 500 || typeof next !== 'string'
+          || next.length > 2048 || cursors.has(next)) throw new Error('Invalid collection page');
         data.tracks.map(safeTrack).filter(Boolean).forEach(track => results.set(track.id, track));
-        cursor = typeof data.nextCursor === 'string' && data.nextCursor ? data.nextCursor : null;
-        if (cursor && cursors.has(cursor)) throw new Error('Invalid collection page');
-        if (cursor) cursors.add(cursor);
-      } while (cursor);
-      // Show the first queue in vote order, even when the catalog arrives first.
+        progress.cursor = next;
+        if (next) cursors.add(next);
+      } while (progress.cursor);
+      // A direct play never waits here. Keep normal first-load vote ordering.
       if (!loaded) await initialVotesReady;
       tracks = Array.from(results.values());
+      retryPage = null;
+      libraryComplete = true;
       loaded = true;
       syncCards();
       revealLinkedTrack();
       return true;
     } catch {
       libraryFailed = true;
+      libraryComplete = false;
+      retryPage = progress.cursor ? progress : null;
       $('library-error').hidden = false;
-      if (!loaded) $('track-count').textContent = '—';
-      updatePlaylist({ immediate: true });
+      if (results.size) {
+        // Preserve the active card (including a separately fetched song) and
+        // earlier successes until a complete refresh can replace the catalog.
+        const combined = new Map(tracks.map(track => [track.id, track]));
+        for (const [id, track] of results) combined.set(id, track);
+        tracks = Array.from(combined.values());
+        loaded = true;
+        syncCards();
+        revealLinkedTrack();
+      } else {
+        if (!loaded) $('track-count').textContent = '—';
+        updatePlaylist({ immediate: true });
+      }
       return false;
     } finally { $('retry-library').disabled = false; }
   }
@@ -1234,6 +1269,8 @@
       revokePreview();
       $('upload-form').reset();
       setUploadStatus('uploaded', 'success');
+      // A new ID may sort before a previously failed cursor.
+      retryPage = null;
       const refreshed = await loadLibrary();
       if (!refreshed) setUploadStatus('uploadedRefresh', 'success');
     } catch (error) {
@@ -1299,11 +1336,11 @@
   // It never creates a second playing audio on the Music page.
   window.MapKAIMusicPage = Object.freeze({
     snapshot: () => ({ tracks, track: selectedCard?.track || null, audio: selectedCard?.audio || null,
-      loaded, libraryFailed, pending: Boolean(selectedCard?.pending || selectedCard?.waiting),
+      loaded, libraryComplete, libraryFailed, pending: Boolean(selectedCard?.pending || selectedCard?.waiting),
       failed: Boolean(selectedCard && !selectedCard.error.hidden), complete: playlistComplete, volume: playbackVolume, continuousPlay,
       playbackIntent, advancing: advancing || naturalContinuationPending(),
       pendingPosition: Number.isFinite(selectedCard?.restoreSeconds) ? selectedCard.restoreSeconds : null }),
-    load: loadLibrary,
+    load: loadLibrary, ensureTrack,
     toggle: () => selectedCard && !playlistComplete ? togglePlayback(selectedCard) : playAll(),
     pause: () => pausePlayback(),
     move: movePlaylist,

@@ -43,5 +43,30 @@
       estimated: true, unknown: false, confidence: estimate.confidence };
   }
 
-  globalThis.MapKAIMusicTempo = Object.freeze({ sanitize, describe });
+  // Share one guarded read per recording between the BPM label and transport.
+  // Cache only successful public responses for this document.
+  const requests = new Map();
+  function requestTrack(id) {
+    if (typeof id !== 'string' || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(id)) {
+      return Promise.reject(new Error('Invalid song ID'));
+    }
+    if (requests.has(id)) return requests.get(id);
+    const request = fetch(`/api/music/tracks?id=${encodeURIComponent(id)}`, {
+      credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(10000),
+    }).then(async response => {
+      if (!response.ok) throw Object.assign(new Error('Song unavailable'), { status: response.status });
+      const { track } = await response.json();
+      if (track?.id !== id || track.url !== `/api/music/audio?id=${id}` || typeof track.title !== 'string'
+        || !track.title.trim() || !['en', 'zh', 'nl'].includes(track.language)) throw new Error('Invalid song metadata');
+      return track;
+    }).catch(error => {
+      if (requests.get(id) === request) requests.delete(id);
+      throw error;
+    });
+    if (requests.size >= 64) requests.delete(requests.keys().next().value);
+    requests.set(id, request);
+    return request;
+  }
+
+  globalThis.MapKAIMusicTempo = Object.freeze({ sanitize, describe, requestTrack });
 })();

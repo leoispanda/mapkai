@@ -1,5 +1,5 @@
 import { validateAudio } from './_audio-validation.js';
-import { GENERATION_PROVIDER, MAX_MUSIC_UPLOAD_BYTES, SONG_LANGUAGES, TRACK_PREFIX, TRACK_SCHEMA, TRACK_ID_PATTERN, audioKey, errorResponse, inputError, json, metadataKey,
+import { GENERATION_PROVIDER, InvalidTrackMetadata, MAX_MUSIC_UPLOAD_BYTES, SONG_LANGUAGES, TRACK_PREFIX, TRACK_SCHEMA, TRACK_ID_PATTERN, audioKey, errorResponse, inputError, json, metadataKey,
   musicBucket, normalizeLyrics, publicTrack, readBoundedBody, readTrack, requireOwner } from './_shared.js';
 
 const clean = value => value.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '').trim();
@@ -20,12 +20,23 @@ async function listTracks(request, env) {
   if (cursor && (cursor.length > 2048 || /[\u0000-\u001f\u007f]/.test(cursor))) throw inputError('This song list link is invalid.');
   const bucket = musicBucket(env);
   const page = await bucket.list({ prefix: TRACK_PREFIX, limit: 50, ...(cursor ? { cursor } : {}) });
-  if (!Array.isArray(page?.objects) || (page.truncated && typeof page.cursor !== 'string')) throw new Error('Invalid music index.');
+  if (!Array.isArray(page?.objects) || (page.truncated && (typeof page.cursor !== 'string' || !page.cursor
+    || page.cursor === cursor || page.cursor.length > 2048 || /[\u0000-\u001f\u007f]/.test(page.cursor)))) throw new Error('Invalid music index.');
   const tracks = await Promise.all(page.objects.map(async object => {
-    const id = object.key?.slice(TRACK_PREFIX.length, -5);
-    if (object.key !== metadataKey(id) || !TRACK_ID_PATTERN.test(id || '')) throw new Error('Invalid music index.');
-    const track = await readTrack(bucket, id);
-    return track ? publicTrack(track) : null;
+    if (typeof object?.key !== 'string') throw new Error('Invalid music index.');
+    const id = object.key.slice(TRACK_PREFIX.length, -5);
+    if (object.key !== metadataKey(id) || !TRACK_ID_PATTERN.test(id || '')) {
+      console.warn('Music catalog skipped an invalid metadata key.');
+      return null;
+    }
+    try {
+      const track = await readTrack(bucket, id);
+      return track ? publicTrack(track) : null;
+    } catch (error) {
+      if (!(error instanceof InvalidTrackMetadata)) throw error;
+      console.warn('Music catalog skipped invalid metadata', id, error.message);
+      return null;
+    }
   }));
   const publicTracks = tracks.filter(Boolean);
   publicTracks.sort((left, right) => right.createdAt.localeCompare(left.createdAt) || left.id.localeCompare(right.id));

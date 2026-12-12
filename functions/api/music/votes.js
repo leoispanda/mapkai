@@ -1,5 +1,5 @@
 import { checkRateLimit, getClientIp } from '../_shared/rate-limit.js';
-import { errorResponse, inputError, json, musicBucket, readBoundedBody, readTrack, requireSameOrigin } from './_shared.js';
+import { InvalidTrackMetadata, errorResponse, inputError, json, musicBucket, readBoundedBody, readTrack, requireSameOrigin } from './_shared.js';
 import { ensureVoteSchema, INSERT_VOTE_SQL, MAX_VOTE_BODY_BYTES, MAX_VOTE_TOTALS, parseVote,
   publicVoteTotal, READ_EVENT_SQL, READ_TOTAL_SQL, READ_TOTALS_SQL, voteDatabase } from './_votes-shared.js';
 
@@ -37,7 +37,7 @@ async function addVote(request, env) {
   catch (error) {
     // Broken stored JSON/base metadata is not a public voting target. Cost guard
     // exhaustion and service failures retain their original fail-closed errors.
-    if (error instanceof SyntaxError || error?.message === 'Invalid stored track.') {
+    if (error instanceof InvalidTrackMetadata) {
       throw inputError('Song not found.', 404);
     }
     throw error;

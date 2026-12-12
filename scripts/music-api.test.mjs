@@ -385,7 +385,10 @@ test('malformed stored lyrics cannot reach the public catalog or audio response'
     const { env, install, calls } = fixture();
     const stored = install(id, 'Invalid lyrics', { lyrics });
     assert.equal(safeTrack(stored), false);
-    assert.equal((await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env })).status, 503);
+    const catalog = await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env });
+    assert.equal(catalog.status, 200);
+    assert.deepEqual((await catalog.json()).tracks, []);
+    assert.equal((await tracks({ request: new Request(`https://www.mapkai.com/api/music/tracks?id=${id}`), env })).status, 503);
     calls.length = 0;
     assert.equal((await audio({ request: new Request(`https://www.mapkai.com/api/music/audio?id=${id}`), env })).status, 503);
     assert.deepEqual(calls.map(call => call.operation), ['get']);
@@ -716,7 +719,10 @@ test('partial or invalid stored AI provenance cannot publish or serve audio', as
   ]) {
     const { env, install, calls } = fixture();
     install(id, 'Unverified disclosure', metadata);
-    assert.equal((await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env })).status, 503);
+    const catalog = await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env });
+    assert.equal(catalog.status, 200);
+    assert.deepEqual((await catalog.json()).tracks, []);
+    assert.equal((await tracks({ request: new Request(`https://www.mapkai.com/api/music/tracks?id=${id}`), env })).status, 503);
     calls.length = 0;
     const response = await audio({ request: new Request(`https://www.mapkai.com/api/music/audio?id=${id}`), env });
     assert.equal(response.status, 503);
@@ -878,12 +884,53 @@ test('malformed archived records fail closed before accessing their audio object
   ]) {
     const { env, install, calls } = fixture();
     install(id, 'Invalid archived song', { visibility: 'ARCHIVED', ...invalid });
-    assert.equal((await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env })).status, 503);
+    const catalog = await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env });
+    assert.equal(catalog.status, 200);
+    assert.deepEqual((await catalog.json()).tracks, []);
+    assert.equal((await tracks({ request: new Request(`https://www.mapkai.com/api/music/tracks?id=${id}`), env })).status, 503);
     for (const method of ['GET', 'HEAD']) {
       calls.length = 0;
       const response = await audio({ request: new Request(`https://www.mapkai.com/api/music/audio?id=${id}`, { method }), env });
       assert.equal(response.status, 503);
       assert.deepEqual(calls.map(({ operation, key }) => ({ operation, key })), [{ operation: 'get', key: metadataKey(id) }]);
     }
+  }
+});
+
+test('one corrupt record on page five is isolated and does not increase guarded reads', async t => {
+  const { env, objects, calls, reservations, install } = fixture();
+  const ids = Array.from({ length: 247 }, (_, index) => `00000000-0000-4000-8000-${String(index + 1).padStart(12, '0')}`);
+  for (const trackId of ids) install(trackId);
+  objects.get(metadataKey(ids[200])).bytes = encoder.encode('{"title":"broken');
+  const log = t.mock.method(console, 'warn', () => {});
+  const results = [];
+  let cursor = null;
+  do {
+    const response = await tracks({ request: new Request(`https://www.mapkai.com/api/music/tracks${cursor ? `?cursor=${cursor}` : ''}`), env });
+    assert.equal(response.status, 200);
+    const data = await response.json();
+    results.push(...data.tracks.map(track => track.id));
+    cursor = data.nextCursor;
+  } while (cursor);
+  assert.deepEqual(results, ids.filter((_, index) => index !== 200));
+  assert.equal(log.mock.callCount(), 1);
+  assert.deepEqual(log.mock.calls[0].arguments.slice(1), [ids[200], 'Malformed JSON']);
+  assert.equal(calls.filter(item => item.operation === 'list').length, 5);
+  assert.equal(calls.filter(item => item.operation === 'get').length, 247);
+  assert.equal(reservations(), 252);
+});
+
+test('catalog never converts a denied quota, provider outage or interrupted read into an empty page', async () => {
+  for (const fault of ['quota', 'storage', 'stream']) {
+    const { env, install } = fixture(fault === 'quota' ? { reservationLimit: 1 } : {});
+    install();
+    const failure = async () => { throw new Error('Internal service failure'); };
+    if (fault === 'storage') env.MAPKAI_REVIEW_MEDIA.get = failure;
+    if (fault === 'stream') env.MAPKAI_REVIEW_MEDIA.get = async () => ({ size: 12, json: failure });
+    const response = await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env });
+    assert.equal(response.status, fault === 'quota' ? 429 : 503);
+    const data = await response.json();
+    assert.equal(Object.hasOwn(data, 'tracks'), false);
+    assert.doesNotMatch(data.error, /Internal service/);
   }
 });

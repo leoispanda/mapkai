@@ -22,8 +22,8 @@ const flush = async () => { for (let count = 0; count < 12; count++) await Promi
 
 // Delayed catalog and media events run the actual dock source. The small DOM and
 // page bridge model only browser/integration contracts, not playback decisions.
-function harness({ saved = null, pageLoaded = null, pageFailed = false, playGate = null, playFailure = false, catalogFailure = false, catalogPages = null, continuous = 'on', initialMediaActions = [], playGates = [], audioSessionType = null, hidden = false, pagehideClearsIntent = false, savedCarLyrics = 'off' } = {}) {
-  const ids = new Map(), elements = [], operations = [], selectWrites = [], mutationObservers = [];
+function harness({ saved = null, pageLoaded = null, pageFailed = false, playGate = null, playFailure = false, catalogFailure = false, catalogPages = null, requestSong = null, votesReady = null, continuous = 'on', initialMediaActions = [], playGates = [], audioSessionType = null, hidden = false, pagehideClearsIntent = false, savedCarLyrics = 'off' } = {}) {
+  const requestUrls = [], ids = new Map(), elements = [], operations = [], selectWrites = [], mutationObservers = [];
   class Target {
     addEventListener(type, callback, options = {}) {
       const list = this.listeners?.get(type) || [];
@@ -170,6 +170,8 @@ function harness({ saved = null, pageLoaded = null, pageFailed = false, playGate
   }
   if (pagehideClearsIntent) window.addEventListener('pagehide', () => { pageState.playbackIntent = false; pageState.advancing = false; });
   context = vm.createContext({ document, window, URL, Event: class { constructor(type) { this.type = type; } },
+    MapKAIMusicPreferences: votesReady && { refresh: () => { requestUrls.push('votes'); return votesReady; },
+      subscribe() {}, compare: (a, b) => a.title.localeCompare(b.title) },
     navigator: { mediaSession, audioSession }, MediaMetadata: class { constructor(value) { Object.assign(this, value); } },
     Date: class extends Date { static now() { return now; } },
     location: { href: 'https://www.mapkai.com/explore', origin: 'https://www.mapkai.com' },
@@ -181,17 +183,21 @@ function harness({ saved = null, pageLoaded = null, pageFailed = false, playGate
       observe(target, options) { mutationObservers.push({ target, options, callback: this.callback }); }
     },
     AbortSignal: { timeout: () => undefined },
-    fetch: async () => {
+    fetch: async url => {
+      requestUrls.push(url);
+      const id = new URL(url, 'https://www.mapkai.com').searchParams.get('id');
       const requestIndex = fetchCalls++;
-      const data = Array.isArray(catalogPages) ? catalogPages[requestIndex] : await request.promise;
-      return { ok: !catalogFailure, json: async () => vm.runInContext(`JSON.parse(${JSON.stringify(JSON.stringify(data))})`, context) };
+      const data = id && requestSong ? await requestSong(id) : Array.isArray(catalogPages) ? catalogPages[requestIndex] : await request.promise;
+      const body = id && data?.tracks ? { track: data.tracks.find(item => item.id === id) } : data;
+      const status = data?.status || (catalogFailure ? 503 : id && !body?.track ? 404 : 200);
+      return { ok: status === 200, status, json: async () => vm.runInContext(`JSON.parse(${JSON.stringify(JSON.stringify(body))})`, context) };
     },
   });
   vm.runInContext(syncSource, context, { filename: 'music/lyrics-sync.js' });
   vm.runInContext(tempoSource, context, { filename: 'music/tempo.js' });
   vm.runInContext(dockSource, context, { filename: 'music/dock.js' });
   return { control: id => ids.get(`music-dock-${id}`), ownAudio: elements.find(element => element.tagName === 'AUDIO'),
-    request, fetchCalls: () => fetchCalls, page: window.MapKAIMusicPage, pageCalls, pageState, dock: window.MapKAIMusicDock,
+    request, requestUrls, tempo: context.MapKAIMusicTempo, fetchCalls: () => fetchCalls, page: window.MapKAIMusicPage, pageCalls, pageState, dock: window.MapKAIMusicDock,
     session: () => JSON.parse(stored.get('mapkaiMusicDock')), mediaSession, mediaActions, playbackStates, stateEvents, operations, selectWrites, audioSession, audioSessionTypes, preferencesStore,
     updatePage: update, visibility: () => { document.dispatchEvent({ type: 'visibilitychange' }); },
     language: value => {
@@ -321,7 +327,7 @@ for (const pageLoaded of [null, true]) {
     if (pageLoaded === null) h.request.resolve({ tracks: catalog });
     assert.equal(await play, true); await flush();
     const audio = pageLoaded === null ? h.ownAudio : h.pageState.audio;
-    audio.metadata(120); h.control('collapse').onclick();
+    audio.metadata(120); h.control('collapse').onclick(); await flush();
     const select = h.control('select'), options = [...select.options];
     // A native popup can highlight a different option before it commits change.
     select.value = secondId; h.selectWrites.length = 0;
@@ -480,9 +486,9 @@ test('absent and unsafe catalog tracks cannot be selected through the subject AP
   }
 });
 
-test('the latest subject choice wins a shared delayed standalone catalog', async () => {
+test('the latest subject choice wins concurrent standalone requests', async () => {
   const h = harness(), older = h.dock.play(firstId), newer = h.dock.play(secondId);
-  assert.equal(await older, false); assert.equal(h.fetchCalls(), 1);
+  assert.equal(await older, false); assert.deepEqual(h.requestUrls, [`/api/music/tracks?id=${firstId}`, `/api/music/tracks?id=${secondId}`]);
   h.request.resolve({ tracks: catalog }); assert.equal(await newer, true); await flush();
   assert.equal(h.ownAudio.playCalls, 1); assert.equal(h.control('select').value, secondId);
 });
@@ -518,7 +524,7 @@ test('new subject choices and dropdown selection cancel older pending media star
     const gate = deferred(), h = harness({ playGate: gate }), older = h.dock.play(firstId);
     h.request.resolve({ tracks: catalog }); await flush(); assert.equal(h.ownAudio.playCalls, 1);
     let newer;
-    if (dropdown) { h.control('select').value = secondId; h.control('select').onchange(); }
+    if (dropdown) { h.control('collapse').onclick(); await flush(); h.control('select').value = secondId; h.control('select').onchange(); }
     else newer = h.dock.play(secondId);
     assert.equal(await older, false); gate.resolve(); if (newer) assert.equal(await newer, true); await flush();
     assert.equal(h.control('select').value, secondId); assert.equal(h.ownAudio.paused, false);
@@ -784,6 +790,8 @@ test('natural pause then ended keeps Media Session playing through delayed next 
   for (const hidden of [false, true]) {
     const nextGate = deferred(), h = harness({ hidden, playGates: [null, nextGate], audioSessionType: 'auto' });
     const play = h.dock.play(firstId); h.request.resolve({ tracks: catalog }); await play; await flush(); h.ownAudio.metadata();
+    h.ownAudio.currentTime = h.ownAudio.duration - 10; h.ownAudio.event('timeupdate'); await flush();
+    assert.deepEqual(h.requestUrls, [`/api/music/tracks?id=${firstId}`, '/api/music/tracks']);
     const statesStart = h.playbackStates.length;
     h.ownAudio.currentTime = h.ownAudio.duration; h.ownAudio.paused = true; h.ownAudio.ended = true;
     h.ownAudio.event('pause');
@@ -976,4 +984,101 @@ test('standalone car mode uses validated MV captions without modifying written l
   assert.equal(h.mediaSession.metadata.title, 'Actually sung…'); assert.equal(h.control('line').textContent, 'Actually sung…');
   assert.equal(h.control('original-text').textContent, catalog[0].lyrics);
   assert.equal(h.control('caption-note').hidden, false);
+});
+
+test('known song shares an in-flight BPM read, starts before votes and remains independent of the catalog', async () => {
+  const song = deferred(), votes = deferred();
+  const h = harness({ requestSong: () => song.promise, votesReady: votes.promise });
+  const tempo = h.tempo.requestTrack(firstId);
+  const play = h.dock.play(firstId);
+  song.resolve({ track: { ...catalog[0], tempoBpm: 120 } });
+  assert.equal(await play, true);
+  assert.equal((await tempo).tempoBpm, 120);
+  assert.deepEqual(h.requestUrls, [`/api/music/tracks?id=${firstId}`]);
+  h.control('collapse').onclick();
+  assert.equal(h.control('play').textContent, 'Pause');
+  assert.equal(h.dock.snapshot().pending, false);
+  assert.equal(h.dock.pause(firstId), true);
+  await flush();
+  assert.equal(await h.dock.resume(firstId), true);
+  h.request.resolve({ status: 503 });
+  await flush();
+  assert.equal(h.control('retry-library').hidden, false);
+  assert.deepEqual({ ...h.dock.snapshot() }, { id: firstId, playing: true, pending: false, failed: false });
+  votes.resolve();
+});
+
+test('missing, mismatched and unavailable metadata can be retried without a full catalog fetch', async () => {
+  const responses = [{ status: 404 }, { track: catalog[1] }, { status: 503 }, { track: catalog[0] }];
+  const h = harness({ requestSong: () => responses.shift() });
+  for (let count = 0; count < 3; count++) {
+    assert.equal(await h.dock.play(firstId), false);
+    assert.equal(h.dock.snapshot().failed, true);
+    assert.equal(h.ownAudio.playCalls, 0);
+  }
+  assert.equal(await h.control('play').onclick(), true);
+  assert.deepEqual(h.requestUrls, Array(4).fill(`/api/music/tracks?id=${firstId}`));
+});
+
+test('late metadata cannot take playback or an error state from a newer choice', async () => {
+  for (const late of [{ track: catalog[0] }, { status: 503 }]) {
+    const gate = deferred();
+    const h = harness({ requestSong: id => id === firstId ? gate.promise : { track: catalog[1] } });
+    const first = h.dock.play(firstId);
+    assert.equal(await h.dock.play(secondId), true);
+    assert.equal(await first, false);
+    gate.resolve(late); await flush();
+    assert.deepEqual({ ...h.dock.snapshot() }, { id: secondId, playing: true, pending: false, failed: false });
+    assert.equal(h.ownAudio.playCalls, 1);
+  }
+});
+
+test('the previous recording’s queued pause cannot cancel the replacement, but an explicit Pause can', async () => {
+  for (const cancel of [true, false]) {
+    const gate = deferred();
+    const h = harness({ requestSong: id => id === secondId ? gate.promise : { track: catalog[0] } });
+    assert.equal(await h.dock.play(firstId), true);
+    const second = h.dock.play(secondId);
+    await flush();
+    assert.equal(h.dock.snapshot().pending, true);
+    if (cancel) assert.equal(h.dock.pause(secondId), true);
+    gate.resolve({ track: catalog[1] });
+    assert.equal(await second, !cancel);
+    assert.equal(h.ownAudio.playCalls, cancel ? 1 : 2);
+  }
+});
+
+test('catalog page five retries at the same cursor while 200 songs remain playable in the dock', async () => {
+  const songs = Array.from({ length: 247 }, (_, index) => {
+    const id = `00000000-0000-4000-8000-${String(index + 1).padStart(12, '0')}`;
+    return { ...catalog[0], id, url: `/api/music/audio?id=${id}`, title: `Song ${index + 1}` };
+  });
+  const pages = [0, 50, 100, 150].map(offset => ({ tracks: songs.slice(offset, offset + 50), nextCursor: String(offset + 50) }));
+  const h = harness({ catalogPages: [...pages, { status: 503 }, { tracks: songs.slice(200), nextCursor: null }] });
+  h.control('collapse').onclick();
+  await new Promise(resolve => setTimeout(resolve, 0));
+  assert.equal(h.control('select').options.length, 201);
+  assert.equal(h.control('retry-library').hidden, false);
+  assert.equal(await h.dock.play(songs[199].id), true);
+  assert.equal(h.fetchCalls(), 5);
+  h.ownAudio.metadata(); h.ownAudio.currentTime = 31;
+  await h.control('retry-library').onclick();
+  assert.equal(h.control('select').options.length, 248);
+  assert.equal(h.control('retry-library').hidden, true);
+  assert.equal(h.fetchCalls(), 6);
+  assert.deepEqual(h.requestUrls.slice(-2), Array(2).fill('/api/music/tracks?cursor=200'));
+  assert.equal(h.ownAudio.currentTime, 31);
+  assert.equal(h.ownAudio.playCalls, 1);
+});
+
+test('cancelling while the queue loads after a natural end cannot restart the song', async () => {
+  const h = harness({ requestSong: () => ({ track: catalog[0] }) });
+  assert.equal(await h.dock.play(firstId), true);
+  h.ownAudio.metadata(); h.ownAudio.paused = true; h.ownAudio.ended = true;
+  h.ownAudio.event('pause'); h.ownAudio.event('ended'); await flush();
+  assert.equal(h.dock.snapshot().pending, true);
+  assert.equal(h.dock.pause(firstId), true);
+  h.request.resolve({ tracks: catalog }); await flush();
+  assert.equal(h.ownAudio.playCalls, 1);
+  assert.equal(h.dock.snapshot().playing, false);
 });

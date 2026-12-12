@@ -19,8 +19,8 @@ const flush = async () => { for (let index = 0; index < 30; index++) await Promi
 
 // Execute the production app with a small DOM/media model. Tests drive user and
 // native media events, not extracted copies of the queue implementation.
-function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage = null, url = 'https://www.mapkai.com/music/', failPlay = false, songs = catalog, audioSession = null, savedSort = 'rank', votesReady = null, initialScores = [], listeningTotals = null } = {}) {
-  const trace = [], snapshots = [];
+function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage = null, requestPage = null, url = 'https://www.mapkai.com/music/', failPlay = false, songs = catalog, audioSession = null, savedSort = 'rank', votesReady = null, initialScores = [], listeningTotals = null } = {}) {
+  const trace = [], snapshots = [], requestUrls = [];
   const ids = new Map(), all = [], values = new Map(), scores = new Map(initialScores);
   if (savedContinuous) values.set('mapkaiMusicContinuous.v1', savedContinuous);
   // Media-copy tests choose Chinese explicitly; language-default tests pass null.
@@ -113,15 +113,20 @@ function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage 
       subscribe() {}, refresh() {},
     },
     matchMedia: () => ({ matches: false, addEventListener() {} }), getComputedStyle: () => ({ paddingLeft: '0', paddingRight: '0' }),
-    AbortController, setTimeout, clearTimeout, queueMicrotask,
-    fetch: async () => { fetchCalls++; return { ok: true, json: async () => vm.runInContext(`JSON.parse(${JSON.stringify(JSON.stringify({ tracks: currentSongs, nextCursor: null }))})`, context) }; },
+    AbortController, AbortSignal, setTimeout, clearTimeout, queueMicrotask,
+    fetch: async url => {
+      requestUrls.push(url);
+      const data = requestPage ? await requestPage(url, fetchCalls++) : { tracks: currentSongs, nextCursor: null };
+      const status = data.status || 200;
+      return { ok: status === 200, status, json: async () => vm.runInContext(`JSON.parse(${JSON.stringify(JSON.stringify(data))})`, context) };
+    },
   });
   vm.runInContext(syncSource, context, { filename: 'music/lyrics-sync.js' });
   vm.runInContext(tempoSource, context, { filename: 'music/tempo.js' });
   vm.runInContext(appSource, context, { filename: 'music/app.js' });
   window.addEventListener('mapkai:music-update', () => snapshots.push(window.MapKAIMusicPage.snapshot()));
   return {
-    trace, snapshots, location, history, backLink,
+    trace, snapshots, location, history, backLink, requestUrls,
     language: () => document.documentElement.lang,
     chooseLanguage: language => languageButtons.find(button => button.dataset.language === language).dispatchEvent({ type: 'click' }),
     delayNext: () => { let resolve, reject; const gate = { promise: new Promise((done, fail) => { resolve = done; reject = fail; }), resolve: value => resolve(value), reject: value => reject(value) }; window.MapKAIMusicPage.snapshot().audio.nextPlay = gate; return gate; },
@@ -490,4 +495,74 @@ test('opening lyric settings recalculates overflow after the hidden region gains
   assert.equal(span.style.transform, 'translateX(-90px)');
   region.clientWidth = 313; h.element('playlist-options').dispatchEvent({ type: 'toggle' });
   assert.equal(span.style.transform, 'translateX(0px)'); assert.equal(audio.paused, false);
+});
+
+test('Music page can play one validated recording while the library and initial votes are pending', async () => {
+  let finishCatalog, finishVotes;
+  const collection = new Promise(resolve => { finishCatalog = resolve; });
+  const votesReady = new Promise(resolve => { finishVotes = resolve; });
+  const song = catalog[1];
+  const h = harness({ votesReady, requestPage: url => url.includes('?id=') ? { track: song } : collection });
+  await h.page.ensureTrack(song.id);
+  await h.page.play(song.id);
+  const audio = h.page.snapshot().audio;
+  assert.equal(audio.paused, false);
+  assert.equal(h.page.snapshot().loaded, true);
+  assert.equal(h.page.snapshot().libraryComplete, false);
+  assert.deepEqual(h.requestUrls, ['/api/music/tracks', `/api/music/tracks?id=${song.id}`]);
+  audio.metadata(); audio.currentTime = 31;
+  finishCatalog({ tracks: catalog }); finishVotes();
+  await flush();
+  assert.equal(h.page.snapshot().libraryComplete, true);
+  assert.equal(h.page.snapshot().audio, audio);
+  assert.equal(audio.currentTime, 31);
+  assert.equal(audio.playCalls, 1);
+});
+
+test('Music page keeps 200 songs through a page-five failure and resumes at its cursor', async () => {
+  const songs = Array.from({ length: 247 }, (_, index) => {
+    const id = `00000000-0000-4000-8000-${String(index + 1).padStart(12, '0')}`;
+    return { ...catalog[0], id, url: `/api/music/audio?id=${id}`, title: `${String(index + 1).padStart(3, '0')} Song` };
+  });
+  const h = harness({ requestPage: (url, index) => {
+    if (index === 4) return { status: 503 };
+    const offset = Number(new URL(url, 'https://www.mapkai.com').searchParams.get('cursor') || '0');
+    return { tracks: songs.slice(offset, offset + 50), nextCursor: offset < 200 ? String(offset + 50) : null };
+  } });
+  assert.equal(await h.page.load(), false);
+  assert.equal(h.page.snapshot().libraryFailed, true);
+  assert.equal(h.page.snapshot().libraryComplete, false);
+  assert.equal(h.element('library-error').hidden, false);
+  assert.equal(h.rows().length, 200);
+  assert.equal(h.element('empty-library').hidden, true);
+  await h.page.play(songs[199].id);
+  const audio = h.page.snapshot().audio;
+  audio.metadata(); audio.currentTime = 48;
+  h.click(h.element('retry-library'));
+  assert.equal(await h.page.load(), true);
+  assert.equal(h.page.snapshot().libraryFailed, false);
+  assert.equal(h.page.snapshot().libraryComplete, true);
+  assert.equal(h.rows().length, 247);
+  assert.equal(h.requestUrls.length, 6);
+  assert.deepEqual(h.requestUrls.slice(-2), Array(2).fill('/api/music/tracks?cursor=200'));
+  assert.equal(h.page.snapshot().audio, audio);
+  assert.equal(audio.currentTime, 48);
+  assert.equal(audio.paused, false);
+  audio.finish(); await flush();
+  assert.equal(h.page.snapshot().track.id, songs[200].id);
+});
+
+test('a later partial refresh keeps an active recording outside its successful pages', async () => {
+  const pages = [{ tracks: catalog }, { tracks: [catalog[0]], nextCursor: 'later' }, { status: 503 },
+    { tracks: [catalog[1], catalog[2]], nextCursor: null }];
+  const h = harness({ requestPage: () => pages.shift() });
+  await h.page.load();
+  await h.page.play(catalog[2].id);
+  const audio = h.page.snapshot().audio;
+  assert.equal(await h.page.load(), false);
+  assert.equal(h.page.snapshot().audio, audio);
+  assert.equal(h.rows().length, 3);
+  assert.equal(audio.paused, false);
+  assert.equal(await h.page.load(), true);
+  assert.equal(audio.playCalls, 1);
 });

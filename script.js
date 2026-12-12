@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.451";
+const appVersion = "0.1.452";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -22191,10 +22191,6 @@ function waitForCategorySongPlayer() {
   });
 }
 
-// Subject cards share the identity-bound public estimates with Music. A single
-// guarded metadata read per displayed recording avoids loading the whole library.
-const categorySongTempoRequests = new Map();
-
 function categorySongTempoText(track) {
   const language = currentLanguage === "zh" ? "zh" : "en";
   return (track && window.MapKAIMusicTempo?.describe(track, language).text)
@@ -22202,23 +22198,12 @@ function categorySongTempoText(track) {
 }
 
 function refreshCategorySongTempos() {
-  if (!window.MapKAIMusicTempo) return;
+  if (!window.MapKAIMusicTempo?.requestTrack) return;
   document.querySelectorAll(".category-song-tempo[data-song-tempo-id]").forEach((element) => {
     const id = element.dataset.songTempoId;
     if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(id || "")) return;
     element.textContent = currentLanguage === "zh" ? "正在载入BPM…" : "Loading BPM…";
-    if (!categorySongTempoRequests.has(id)) {
-      const request = fetch(`/api/music/tracks?id=${encodeURIComponent(id)}`, {
-        credentials: "same-origin", cache: "no-store", signal: AbortSignal.timeout(10000),
-      }).then(async (response) => {
-        if (!response.ok) throw new Error("Song tempo unavailable");
-        const data = await response.json();
-        if (data?.track?.id !== id) throw new Error("Song identity mismatch");
-        return data.track;
-      }).catch(() => null);
-      categorySongTempoRequests.set(id, request);
-    }
-    categorySongTempoRequests.get(id).then((track) => {
+    window.MapKAIMusicTempo.requestTrack(id).catch(() => null).then((track) => {
       if (element.isConnected && element.dataset.songTempoId === id) {
         element.textContent = categorySongTempoText(track);
       }
@@ -26425,7 +26410,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.451").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.452").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

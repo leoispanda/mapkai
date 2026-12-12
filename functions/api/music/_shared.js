@@ -176,20 +176,30 @@ export function publicTrack(track) {
     createdAt: track.createdAt, filename: track.filename };
 }
 
+// Only errors raised for a particular stored record may be isolated during
+// discovery. Authentication, quota and storage errors must still reject the page.
+export class InvalidTrackMetadata extends Error {}
+
 export async function readTrack(bucket, id) {
   if (!TRACK_ID_PATTERN.test(id || '')) return null;
   const object = await bucket.get(metadataKey(id));
   if (!object) return null;
-  if (!Number.isSafeInteger(object.size) || object.size > MAX_TRACK_METADATA_BYTES) throw new Error('Invalid stored track.');
-  const track = await object.json();
+  if (!Number.isSafeInteger(object.size) || object.size < 0) throw new Error('Invalid storage response.');
+  if (object.size > MAX_TRACK_METADATA_BYTES) throw new InvalidTrackMetadata('Metadata too large');
+  let track;
+  try { track = await object.json(); }
+  catch (error) {
+    if (error instanceof SyntaxError) throw new InvalidTrackMetadata('Malformed JSON');
+    throw error;
+  }
   // Archiving preserves the song and its audio, but removes public discovery
   // and playback. Validate the same complete base record before hiding it.
   if (track?.visibility === 'ARCHIVED') {
-    if (track.id !== id || !safeTrack({ ...track, visibility: 'PUBLIC' })) throw new Error('Invalid stored track.');
+    if (track.id !== id || !safeTrack({ ...track, visibility: 'PUBLIC' })) throw new InvalidTrackMetadata('Invalid stored track.');
     return null;
   }
   if (!SONG_LANGUAGES.includes(track?.language)) return null;
-  if (!safeTrack(track) || track.id !== id) throw new Error('Invalid stored track.');
+  if (!safeTrack(track) || track.id !== id) throw new InvalidTrackMetadata('Invalid stored track.');
   const readable = { ...track, lyricsTiming: [] };
   delete readable.lyricsTimingSha256;
   if (Object.hasOwn(track, 'lyricsTiming') && typeof track.lyricsTimingSha256 === 'string'

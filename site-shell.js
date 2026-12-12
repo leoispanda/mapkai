@@ -78,7 +78,7 @@
     };
     const mountDock = () => {
       const script = document.createElement('script');
-      script.src = '/music/dock.js?v=catalog-on-expand-20261111'; document.head.append(script);
+      script.src = '/music/dock.js?v=direct-track-20261212'; document.head.append(script);
     };
     const launch = () => {
       const ready = () => {
@@ -91,7 +91,7 @@
       helper.addEventListener('load', ready, { once: true });
       helper.addEventListener('error', launchDock, { once: true });
       if (!existing) {
-        helper.src = '/music/tempo.js?v=bpm-estimates-20261018';
+        helper.src = '/music/tempo.js?v=direct-track-20261212';
         document.head.append(helper);
       }
     };

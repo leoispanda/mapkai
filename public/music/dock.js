@@ -40,6 +40,7 @@
       <p id="music-dock-car-note" class="music-dock-status"></p>
       <p id="music-dock-caption-note" class="music-dock-status" hidden></p>
       <p id="music-dock-status" class="music-dock-status" role="status"></p>
+      <button id="music-dock-retry-library" type="button" hidden></button>
     </div></div>`;
   const ownAudio = document.createElement('audio'); ownAudio.preload = 'none'; ownAudio.hidden = true;
   dock.append(ownAudio); document.body.append(dock);
@@ -47,6 +48,8 @@
   const $ = name => document.getElementById(`music-dock-${name}`);
   let tracks = [], selected = null, loaded = false, loading = false, failed = false, libraryFailed = false, pending = false, complete = false;
   let sequence = 0, fetchPromise = null, restoreDone = false, restoring = false, lastSave = 0, optionSignature = '', selectSignature = '', currentLine = null, lineSource = null, resumeSeconds = null;
+  let catalogCursor = null, failedRequestId = null;
+  const catalogCursors = new Set();
   let requestedPlay = null, explicitSelection = false, delegatingPlay = false;
   let restorePlayIntent = saved?.wasPlaying === true, autoResumeBlocked = false, leaving = false, navigationWasPlaying = false;
   let mediaTrackId = null, mediaSessionOwned = false, externalMediaOwner = null, mediaSignature = '', ownedMetadata = null;
@@ -60,11 +63,13 @@
   const page = () => window.MapKAIMusicPage;
   const state = () => page()?.snapshot() || { tracks, track: selected, audio: selected ? ownAudio : null, loaded, libraryFailed, pending, failed, complete, volume, playbackIntent, advancing };
   const active = state => Boolean(state.audio && !state.audio.paused && !state.audio.ended && !state.audio.error);
+  const waitingForPlayback = current => Boolean(current.pending || current.advancing || pending);
+  const hasPlaybackError = current => Boolean(current.failed || failedRequestId || current.audio?.error
+    || (current.libraryFailed && !current.track && !current.tracks.length));
   function publicSnapshot() {
     const current = state();
     return Object.freeze({ id: current.track?.id || null, playing: active(current),
-      pending: Boolean(current.pending || current.advancing || loading),
-      failed: Boolean(current.failed || current.libraryFailed || current.audio?.error) });
+      pending: waitingForPlayback(current), failed: hasPlaybackError(current) });
   }
   function emitStateChange() {
     const signature = JSON.stringify(publicSnapshot());
@@ -122,7 +127,8 @@
   }
 
   function render() {
-    const current = state(), list = current.tracks, audio = current.audio, track = current.track;
+    const current = state(), audio = current.audio, track = current.track;
+    const list = track && !current.tracks.some(item => item.id === track.id) ? [track, ...current.tracks] : current.tracks;
     dock.setAttribute('aria-label', 'MapKAI Music');
     const title = track?.title || t('title');
     const compactTitle = track ? songName(track) : 'MapKAI Music';
@@ -154,15 +160,18 @@
       selectSignature = nextSelectSignature;
     }
     const index = track ? list.findIndex(item => item.id === track.id) : -1;
-    const waiting = current.pending || current.advancing || loading;
-    const action = waiting ? 'cancel' : autoResumeBlocked ? 'resume' : current.failed || current.libraryFailed ? 'retry' : active(current) ? 'pause' : current.complete ? 'replay' : track ? 'resume' : continuousEnabled(current) ? 'play' : 'singlePlay';
-    $('play').textContent = t(action); $('play').disabled = current.loaded && !list.length && !current.libraryFailed;
+    const waiting = waitingForPlayback(current);
+    $('retry-library').hidden = !current.libraryFailed;
+    $('retry-library').textContent = t('retry');
+    $('retry-library').disabled = loading;
+    const action = waiting ? 'cancel' : autoResumeBlocked ? 'resume' : hasPlaybackError(current) ? 'retry' : active(current) ? 'pause' : current.complete ? 'replay' : track ? 'resume' : continuousEnabled(current) ? 'play' : 'singlePlay';
+    $('play').textContent = t(action); $('play').disabled = current.loaded && !list.length && !current.libraryFailed && !failedRequestId;
     $('mini-play').textContent = action === 'pause' ? 'Ⅱ' : action === 'cancel' ? '×' : action === 'retry' || action === 'replay' ? '↻' : '▶';
     $('mini-play').setAttribute('aria-label', t(action)); $('mini-play').title = t(action); $('mini-play').disabled = $('play').disabled;
     for (const [name, symbol] of [['prev', '⏮'], ['next', '⏭']]) {
       $(name).textContent = t(name === 'prev' ? 'previous' : 'next');
       $(`mini-${name}`).textContent = symbol; $(`mini-${name}`).setAttribute('aria-label', $(name).textContent); $(`mini-${name}`).title = $(name).textContent;
-      $(name).disabled = $(`mini-${name}`).disabled = index < 0 || list.length < 2;
+      $(name).disabled = $(`mini-${name}`).disabled = index < 0 || (list.length < 2 && current.loaded && !current.libraryFailed);
     }
     $('volume-label').textContent = t('volume'); $('volume').setAttribute('aria-label', t('volume')); $('volume').value = Math.round(current.volume * 100);
     const total = audio?.duration;
@@ -205,7 +214,7 @@
     $('car-note').textContent = t(!carSupported ? 'carUnsupported' : carLyrics && track && !timing ? 'carNoTiming' : 'carHint');
     $('caption-note').hidden = !track?.captionFallback;
     $('caption-note').textContent = t('captionHint');
-    let message = autoResumeBlocked ? t('navigationResume') : current.libraryFailed ? t('libraryError') : current.failed ? t('error') : waiting ? t('loading') : current.loaded && !list.length ? t('empty') : track && !timing ? t('unavailable') : index >= 0 ? t('position').replace('{n}', index + 1).replace('{total}', list.length) : t(continuousEnabled(current) ? 'ready' : 'singleReady');
+    let message = autoResumeBlocked ? t('navigationResume') : current.failed || failedRequestId ? t('error') : current.libraryFailed ? t('libraryError') : waiting ? t('loading') : current.loaded && !list.length ? t('empty') : track && !timing ? t('unavailable') : index >= 0 && current.loaded ? t('position').replace('{n}', index + 1).replace('{total}', list.length) : t(continuousEnabled(current) ? 'ready' : 'singleReady');
     if (track && !current.libraryFailed && !current.failed && !waiting && !autoResumeBlocked) message += ` · ${t(continuousEnabled(current) ? 'continuousOn' : 'continuousOff')}`;
     if ($('status').textContent !== message) $('status').textContent = message;
     const collapsed = dock.classList.contains('is-collapsed');
@@ -230,6 +239,24 @@
   }
   const ranks = new Map([['c2a4a749-933b-4b4b-95fb-0d2d3f12ac6f', -1], ['ccb37c55-bae6-4f72-a80a-d1bc94e40ae0', 0], ['e4363fdb-2354-4e5c-98f0-9549b689b5c3', 1], ['bb5957e7-9e91-45e1-a978-5643451d7820', 2]]);
   const compareTracks = (a, b) => preferences ? preferences.compare(a, b) : (ranks.get(a.id) ?? 3) - (ranks.get(b.id) ?? 3) || (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0);
+  async function getTrack(id) {
+    const cached = tracks.find(item => item.id === id) || (selected?.id === id && selected);
+    if (cached) return cached;
+    let raw;
+    if (musicTempo?.requestTrack) raw = await musicTempo.requestTrack(id);
+    else {
+      // Playback still works if the optional BPM script did not load.
+      const response = await fetch(`/api/music/tracks?id=${encodeURIComponent(id)}`, {
+        credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(10000),
+      });
+      if (!response.ok) throw Object.assign(new Error('Song unavailable'), { status: response.status });
+      raw = (await response.json()).track;
+    }
+    const track = validTrack(raw);
+    if (track?.id !== id) throw new Error('Invalid song metadata');
+    return track;
+  }
+
   async function load() {
     if (page()) {
       loading = true; render();
@@ -238,22 +265,22 @@
     }
     if (fetchPromise) return fetchPromise;
     loading = true; libraryFailed = false; render();
-    const votesReady = preferences?.refresh().catch(() => {});
+    if (!catalogCursor) preferences?.refresh().catch(() => {});
     fetchPromise = (async () => {
-      const found = new Map(), cursors = new Set(); let cursor = null;
-      while (true) {
-        const response = await fetch(`/api/music/tracks${cursor ? `?cursor=${encodeURIComponent(cursor)}` : ''}`, { credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(20000) });
+      const found = new Map(tracks.map(track => [track.id, track]));
+      do {
+        const response = await fetch(`/api/music/tracks${catalogCursor ? `?cursor=${encodeURIComponent(catalogCursor)}` : ''}`, { credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(20000) });
         if (!response.ok) throw new Error('Catalog unavailable');
-        const data = await response.json(); if (!Array.isArray(data.tracks) || data.tracks.length > 500) throw new Error('Invalid catalog');
+        const data = await response.json(), next = data?.nextCursor ?? '';
+        if (!Array.isArray(data?.tracks) || data.tracks.length > 500 || typeof next !== 'string'
+          || next.length > 2048 || catalogCursors.has(next)) throw new Error('Invalid catalog page');
         for (const raw of data.tracks) { const track = validTrack(raw); if (track) found.set(track.id, track); }
-        cursor = data.nextCursor;
-        if (cursor === null || cursor === undefined || cursor === '') break;
-        if (typeof cursor !== 'string' || cursor.length > 2048 || cursors.has(cursor)) throw new Error('Invalid catalog cursor');
-        cursors.add(cursor);
-      }
-      await votesReady;
-      tracks = [...found.values()].sort(compareTracks);
+        tracks = [...found.values()].sort(compareTracks);
+        catalogCursor = next;
+        if (next) { catalogCursors.add(next); render(); }
+      } while (catalogCursor);
       loaded = true;
+      catalogCursors.clear();
     })().catch(() => { libraryFailed = true; }).finally(() => { loading = false; fetchPromise = null; restore(); render(); });
     return fetchPromise;
   }
@@ -262,7 +289,7 @@
     listeningTracker?.select(track.id, { restart: true, restore: seconds !== null });
     sequence++;
     if (!immediatePlay) { clearPlaybackIntent(); ownAudio.pause(); }
-    selected = track; pending = false; failed = false; complete = false;
+    selected = track; failedRequestId = null; pending = false; failed = false; complete = false;
     resumeSeconds = seconds; ownAudio.src = track.url;
     // The next native play request must precede DOM/storage work at a natural end.
     if (!immediatePlay) render();
@@ -277,7 +304,7 @@
     persist(true);
   }
   function pauseTrack(id) {
-    const selectedId = state().track?.id;
+    const selectedId = requestedPlay?.id || state().track?.id;
     if (typeof id !== 'string' || !selectedId || id.toLowerCase() !== selectedId.toLowerCase()) return false;
     pause(); return true;
   }
@@ -306,10 +333,11 @@
   // Resolve false immediately when a newer choice, pause, or page intent wins.
   function playTrack(id) {
     if (typeof id !== 'string' || !uuid.test(id)) return Promise.resolve(false);
-    externalMediaOwner = null; explicitSelection = true; pause();
+    id = id.toLowerCase();
+    externalMediaOwner = null; explicitSelection = true; restoreDone = true; failedRequestId = null; pause();
     return new Promise(resolve => {
       let settled = false, cleanup = () => {};
-      const operation = { finish(success) {
+      const operation = { id, finish(success) {
         if (settled) return;
         settled = true; cleanup();
         if (requestedPlay === operation) { requestedPlay = null; pending = false; render(); }
@@ -318,18 +346,25 @@
       requestedPlay = operation; pending = true; failed = false; render();
       (async () => {
         try {
-          const before = state();
-          if (!before.loaded || before.libraryFailed) await load();
-          if (requestedPlay !== operation) return;
-          const current = state();
-          const track = current.loaded && !current.libraryFailed && current.tracks.find(item => validTrack(item) && item.id.toLowerCase() === id.toLowerCase());
-          if (!track) { operation.finish(false); return; }
           const bridge = page();
-          if (!bridge) { select(track, null, true); operation.finish(await start()); return; }
+          if (!bridge) {
+            const track = await getTrack(id);
+            if (requestedPlay !== operation || page()) return;
+            select(track, null, true);
+            operation.finish(await start());
+            return;
+          }
+          if (!state().tracks.some(track => track.id === id)) {
+            if (bridge.ensureTrack) await bridge.ensureTrack(id);
+            else if (!state().loaded || state().libraryFailed) await load();
+          }
+          if (requestedPlay !== operation) return;
+          const track = state().tracks.find(item => item.id === id && validTrack(item));
+          if (!track) throw new Error('Song unavailable');
           const check = () => {
             if (requestedPlay !== operation) return;
             const playing = state();
-            if (playing.track?.id !== track.id || playing.libraryFailed || playing.failed || playing.audio?.error) operation.finish(false);
+            if (playing.track?.id !== track.id || playing.failed || playing.audio?.error) operation.finish(false);
             else if (!playing.pending) operation.finish(active(playing));
           };
           // The existing Music page play method returns no promise. Its update
@@ -340,7 +375,10 @@
           delegatingPlay = true;
           try { bridge.play(track.id); } finally { delegatingPlay = false; }
           check();
-        } catch { operation.finish(false); }
+        } catch {
+          if (requestedPlay === operation) failedRequestId = id;
+          operation.finish(false);
+        }
       })();
     });
   }
@@ -348,12 +386,12 @@
     const current = state();
     if (typeof id !== 'string' || !current.track || current.track.id.toLowerCase() !== id.toLowerCase()) return Promise.resolve(false);
     if (active(current)) return Promise.resolve(true);
-    if (current.pending || current.advancing || loading) return Promise.resolve(false);
-    externalMediaOwner = null; explicitSelection = true; restorePlayIntent = false; autoResumeBlocked = false;
+    if (waitingForPlayback(current)) return Promise.resolve(false);
+    externalMediaOwner = null; explicitSelection = true; failedRequestId = null; restorePlayIntent = false; autoResumeBlocked = false;
     cancelRequestedPlay();
     return new Promise(resolve => {
       let settled = false, cleanup = () => {};
-      const operation = { finish(success) {
+      const operation = { id, finish(success) {
         if (settled) return;
         settled = true; cleanup();
         if (requestedPlay === operation) { requestedPlay = null; pending = false; render(); }
@@ -367,7 +405,7 @@
           const check = () => {
             if (requestedPlay !== operation) return;
             const playing = state();
-            if (playing.track?.id !== current.track.id || playing.libraryFailed || playing.failed || playing.audio?.error) operation.finish(false);
+            if (playing.track?.id !== current.track.id || playing.failed || playing.audio?.error) operation.finish(false);
             else if (!playing.pending) operation.finish(active(playing));
           };
           const update = () => Promise.resolve().then(check);
@@ -384,27 +422,44 @@
   async function toggle() {
     externalMediaOwner = null; restorePlayIntent = false; autoResumeBlocked = false;
     const current = state();
-    if (current.pending || current.advancing || loading || active(current)) { pause(); return; }
+    if (waitingForPlayback(current) || active(current)) { pause(); return; }
+    if (failedRequestId) return playTrack(failedRequestId);
     cancelRequestedPlay();
     const request = ++sequence;
-    if (!current.loaded || current.libraryFailed) { pending = true; await load(); if (request !== sequence) return; pending = false; }
+    if (!current.track && (!current.loaded || current.libraryFailed)) {
+      pending = true; await load(); if (request !== sequence) return; pending = false;
+    }
     if (page()) { page().toggle(); return; }
-    if (!tracks.length || libraryFailed) { render(); return; }
-    if (!selected || (complete && continuousEnabled(current))) select(tracks[0], null, true);
+    if (!selected && !tracks.length) { render(); return; }
+    if (!selected || (complete && continuousEnabled(current) && tracks.length)) select(tracks[0], null, true);
     start();
   }
-  function move(direction) {
+  async function move(direction, automatic = false) {
     externalMediaOwner = null; restorePlayIntent = false; autoResumeBlocked = false; cancelRequestedPlay();
-    sequence++; pending = false;
+    const request = ++sequence; pending = false;
     if (page()) { page().move(direction); return; }
+    if (!loaded && !libraryFailed) {
+      advancing = true;
+      await load();
+      if (request !== sequence || page() || leaving) return;
+      if (automatic && (!playbackIntent || !continuousEnabled())) {
+        clearPlaybackIntent(); complete = true; render(); return;
+      }
+    }
     const index = tracks.findIndex(track => track.id === selected?.id);
-    if (index < 0 || !tracks.length) return; select(tracks[(index + direction + tracks.length) % tracks.length], null, true); start();
+    if (!tracks.length || (tracks.length === 1 && index === 0 && !loaded)) {
+      if (automatic) clearPlaybackIntent();
+      advancing = false; render(); return;
+    }
+    const next = index < 0 ? (direction > 0 ? 0 : tracks.length - 1) : (index + direction + tracks.length) % tracks.length;
+    select(tracks[next], null, true); start();
   }
-  function restore() {
-    const current = state(); if (restoreDone || !current.loaded) return;
+  function restore(single = null) {
+    const current = state(); if (restoreDone || (!current.loaded && !single)) return;
+    const track = single || current.tracks.find(item => item.id === saved?.id);
+    if (saved?.id && !track && current.libraryComplete === false && !explicitSelection) return;
     restoreDone = true; restoring = true;
     if (saved) { volume = saved.volume; if (page()) page().volume(volume); else ownAudio.volume = volume; }
-    const track = current.tracks.find(item => item.id === saved?.id);
     if (track && !current.track && !explicitSelection) {
       if (page()) page().restore(track.id, saved.seconds);
       else select(track, saved.seconds);
@@ -419,7 +474,7 @@
   function attemptRestorePlayback() {
     const current = state();
     if (restorePlayIntent && (current.failed || current.audio?.error)) { restorePlayIntent = false; persist(true); return; }
-    if (!restoreDone || !restorePlayIntent || restoring || leaving || !current.track || current.audio?.readyState < 1 || current.pending || loading) return;
+    if (!restoreDone || !restorePlayIntent || restoring || leaving || !current.track || current.audio?.readyState < 1 || current.pending) return;
     restorePlayIntent = false;
     if (active(current)) return;
     if (page()) {
@@ -491,7 +546,7 @@
         try { Promise.resolve(externalMediaOwner.play()).catch(() => {}); } catch {}
         return;
       }
-      const current = state(); if (!current.pending && !loading && !sessionPlaying(current)) toggle();
+      const current = state(); if (!waitingForPlayback(current) && !sessionPlaying(current)) toggle();
     };
     const sessionSeek = seconds => mediaSeek(seconds, externalMediaOwner);
     const actions = { play: systemPlay,
@@ -503,6 +558,7 @@
     for (const [action, handler] of Object.entries(actions)) { try { mediaSession.setActionHandler(action, handler); } catch {} }
   }
 
+  $('retry-library').onclick = load;
   $('play').onclick = toggle; $('mini-play').onclick = toggle;
   $('car').onchange = () => setCarLyrics($('car').checked);
   $('prev').onclick = $('mini-prev').onclick = () => move(-1); $('next').onclick = $('mini-next').onclick = () => move(1);
@@ -541,7 +597,9 @@
     render();
   });
   ownAudio.addEventListener('pause', () => {
-    if (page() || !ownAudio.paused) return;
+    // Pausing the old recording enqueues a native event. It can arrive while
+    // the replacement metadata is still in flight.
+    if (page() || !ownAudio.paused || (!playbackIntent && requestedPlay)) return;
     // Native playback ends with pause before ended. Only the real ended flag
     // preserves intent; an OS/user pause near the end is still a true pause.
     if (playbackIntent && ownAudio.ended && continuousEnabled() && !leaving) advancing = true;
@@ -551,11 +609,14 @@
   ownAudio.addEventListener('ended', () => {
     if (!selected || !ownAudio.ended || page()) return;
     if (!playbackIntent || !continuousEnabled()) { clearPlaybackIntent(); pending = false; complete = true; render(); persist(true); return; }
-    const index = tracks.findIndex(track => track.id === selected.id);
-    if (index >= 0 && tracks.length) {
-      advancing = true;
-      select(tracks[(index + 1) % tracks.length], null, true); start();
-    } else { clearPlaybackIntent(); pending = false; render(); }
+    advancing = true;
+    move(1, true);
+  });
+  // Prepare an imminent continuous handoff without charging a first click or
+  // a single-song listener for the catalog. An ended event can also load it.
+  ownAudio.addEventListener('timeupdate', () => {
+    if (!page() && !loaded && !loading && !libraryFailed && playbackIntent && continuousEnabled()
+      && !ownAudio.paused && ownAudio.currentTime > 0 && ownAudio.duration - ownAudio.currentTime <= 15) load();
   });
   ownAudio.addEventListener('error', () => { clearPlaybackIntent(); cancelRequestedPlay(); sequence++; pending = false; failed = true; render(); persist(true); });
   for (const event of ['play', 'playing']) ownAudio.addEventListener(event, () => {
@@ -584,6 +645,7 @@
   window.addEventListener('mapkai:music-update', () => { restore(); render(); });
   window.addEventListener('mapkai:music-intent', () => {
     if (delegatingPlay) return;
+    failedRequestId = null;
     externalMediaOwner = null; restorePlayIntent = false; autoResumeBlocked = false; cancelRequestedPlay(); sequence++; pending = false; explicitSelection = true;
   });
   window.addEventListener('mapkai:music-ready', () => { clearPlaybackIntent(); cancelRequestedPlay(); sequence++; ownAudio.pause(); restore(); render(); });
@@ -614,5 +676,15 @@
   window.dispatchEvent(new Event('mapkai:music-dock-ready'));
   render(); restore();
   // Restore returning listeners immediately; new visitors load on expansion or Play.
-  if (saved?.id && !page()) load();
+  if (saved?.id && !page()) {
+    getTrack(saved.id.toLowerCase()).then(track => {
+      if (!page() && !restoreDone && !explicitSelection) restore(track);
+    }).catch(error => {
+      if (page() || restoreDone || explicitSelection) return;
+      restorePlayIntent = false;
+      if (error.status === 404) { restoreDone = true; persist(true); }
+      else failedRequestId = saved.id;
+      render();
+    });
+  }
 })();
