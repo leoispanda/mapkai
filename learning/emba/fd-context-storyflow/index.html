@@ -11,7 +11,7 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/site-shell.css?v=0.1.373">
   <link rel="stylesheet" href="/learning/emba/fd-context-storyflow/styles.css?v=learning-v21">
-  <script src="/learning/emba/fd-context-storyflow/script.js?v=learning-v17" defer></script>
+  <script src="/learning/emba/fd-context-storyflow/script.js?v=learning-v18" defer></script>
 </head>
 <body data-mapkai-page="emba">
   <!-- FD Academy creed -->
@@ -234,11 +234,11 @@
           <div>
             <p class="hero-eyebrow">FD ACADEMY SESSIONS · FD CLUB CONCEPT</p>
             <h2>Executive Sessions &amp; fd. The Club</h2>
-            <p class="section-dek">Explore scheduled FD Academy sessions and a separate A-Team United concept for peer exchange. The proposed Club has no confirmed events, venues or hosts.</p>
+            <p class="section-dek">Explore sample FD Academy sessions and a separate A-Team United concept for peer exchange. The proposed Club has no confirmed events, venues or hosts.</p>
           </div>
           <div class="flagship-cohort-pill">
             <span class="live-pulse"></span>
-            <span>FD Academy schedule · 2026–2027</span>
+            <span>Sample schedule · 2026–2027</span>
           </div>
         </div>
 
@@ -254,7 +254,7 @@
           <div>
             <p class="hero-eyebrow">FD ACADEMY · EXECUTIVE PROGRAMS &amp; STRATEGIC SYMPOSIA</p>
             <h2>Executive Learning &amp; Global Symposia Modules</h2>
-            <p class="section-dek">Five dedicated cohort modules bridging boardroom strategic dilemmas with MapKAI foundational disciplines. Preview active schedules directly on each module block or click in to explore full masterclass syllabi and register.</p>
+            <p class="section-dek">Five dedicated cohort modules bridging boardroom strategic dilemmas with MapKAI foundational disciplines. Explore example schedules and masterclass syllabi. Registration is a classroom demo only.</p>
           </div>
           <div class="module-filter-pills" role="tablist" aria-label="Executive Module Selection">
             <button type="button" class="module-pill active" data-mod-filter="all" role="tab" aria-selected="true">All 5 Modules</button>
@@ -550,7 +550,7 @@
               </div>
             </div>
 
-            <!-- Executive Learning Roadmap & Masterclass RSVP -->
+            <!-- Executive Learning Roadmap & Masterclass Preview -->
             <div class="sidebar-box learning-roadmap-sidebar-box" id="learning-roadmap-box">
               <!-- Rendered dynamically by script.js -->
             </div>
@@ -620,7 +620,7 @@
     </div>
   </footer>
 
-  <!-- Executive Event Registration Modal -->
+  <!-- Executive Event Demo -->
   <div class="event-modal-backdrop" id="event-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-event-title">
     <div class="event-modal-card">
       <div class="event-modal-header">
@@ -640,7 +640,7 @@
         <p class="modal-event-meta" id="modal-event-meta">📅 November 18, 2026 · 17:00 CET · Faculty: Erik Brynjolfsson &amp; David Solomon</p>
         <p class="modal-event-target" id="modal-event-target" hidden>👥 Target: For founders, co-founders and early-stage start-ups</p>
         <p class="modal-event-domain" id="modal-event-domain">🏛️ Linked Discipline: ISCED 0412 Corporate Finance &amp; Valuation</p>
-        <div class="modal-seats-pill" id="modal-seats-count">🟢 Limited Cohort Seats Remaining</div>
+        <div class="modal-seats-pill" id="modal-seats-count">Classroom demo only · No bookings or emails</div>
         
         <div class="modal-pillars-box" id="modal-pillars-box" hidden>
           <h4 class="modal-syllabus-heading">Key Focus Pillars:</h4>
@@ -652,46 +652,14 @@
           <ul class="modal-syllabus-list" id="modal-syllabus-list"></ul>
         </div>
         
-        <form class="event-reg-form" id="event-reg-form">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="reg-name">Full Name *</label>
-              <input type="text" id="reg-name" required placeholder="e.g. Elena Rostova">
-            </div>
-            <div class="form-group">
-              <label for="reg-title">Executive Title *</label>
-              <input type="text" id="reg-title" required placeholder="e.g. Chief Financial Officer">
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="reg-email">Corporate Email *</label>
-              <input type="email" id="reg-email" required placeholder="elena@enterprise.com">
-            </div>
-            <div class="form-group">
-              <label for="reg-company">Organization / Firm *</label>
-              <input type="text" id="reg-company" required placeholder="e.g. Global Logistics AG">
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="reg-cohort-goal">Executive Discussion Topic / Board Objective</label>
-            <input type="text" id="reg-cohort-goal" placeholder="e.g. Assessing balance sheet capacity for AI compute leasebacks">
-          </div>
+        <section class="event-reg-form" aria-label="Registration demo">
+          <p class="modal-event-meta">Sample participant · Alex Example, project lead at Example Company</p>
           <div class="modal-actions-row">
-            <button type="button" class="btn-modal-cancel" id="btn-modal-cancel">Cancel</button>
-            <button type="submit" class="btn-modal-submit" id="btn-modal-submit">Confirm Registration &amp; RSVP →</button>
+            <button type="button" class="btn-modal-cancel" id="btn-modal-cancel">Close</button>
+            <button type="button" class="btn-modal-submit" id="btn-modal-submit" aria-controls="modal-demo-result">Try registration demo →</button>
           </div>
-        </form>
-      </div>
-
-      <!-- Success View (Shown after submission) -->
-      <div class="event-modal-success" id="modal-success-view" hidden>
-        <div class="success-icon-box">✓</div>
-        <h3 id="success-title">Registration Confirmed</h3>
-        <p class="success-text" id="success-message">You have successfully secured your seat for the executive cohort. A calendar invitation (.ics) and MapKAI foundational pre-reading monograph have been delivered to your email.</p>
-        <div class="success-actions">
-          <button type="button" class="btn-modal-done" id="btn-modal-done">Done &amp; Return to Academy</button>
-        </div>
+          <p class="modal-event-meta" id="modal-demo-result" role="status" tabindex="-1" hidden>Demo only. No registration was saved, no seat was reserved and no email was sent.</p>
+        </section>
       </div>
     </div>
   </div>

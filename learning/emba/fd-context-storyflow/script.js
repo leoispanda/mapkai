@@ -1,16 +1,5 @@
 // MapKAI FD Academy + Executive Decision Science & Knowledge Architecture
 
-function escapeHtml(str) {
-  if (typeof str !== 'string') return '';
-  return str.replace(/[&<>"']/g, match => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  }[match]));
-}
-
 const peopleLibrary = Object.freeze({
   "Jensen Huang": {
     imageUrl: "/learning/emba/fd-context-storyflow/assets/portraits/jensen-huang.jpg",
@@ -2311,26 +2300,7 @@ const executiveLeaderboard = [
 ];
 
 // 5. FD Academy & The Club: 3 Amsterdam In-Person Flagship Events Data
-const STORAGE_KEY_REGISTERED = "mapkai_fd_registered_events";
 const STORAGE_KEY_STORY = "mapkai_fd_emba_story";
-function loadRegisteredEvents() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY_REGISTERED);
-    if (raw) {
-      const arr = JSON.parse(raw);
-      if (Array.isArray(arr)) return new Set(arr);
-    }
-  } catch {}
-  return new Set();
-}
-function saveRegisteredEvents() {
-  try {
-    localStorage.setItem(STORAGE_KEY_REGISTERED, JSON.stringify(Array.from(registeredEventIds)));
-  } catch {}
-}
-const registeredEventIds = loadRegisteredEvents();
-if (registeredEventIds.delete("flagship-the-club")) saveRegisteredEvents();
-let activeModalEvent = null;
 
 const flagshipEventsData = [
   {
@@ -2350,10 +2320,8 @@ const flagshipEventsData = [
     enterpriseHost: "Amsterdam Tech Founders & VC Consortium",
     faculty: "Dutch Tech Founders, Investors & Industry Experts",
     facultyAvatars: ["Brian Chesky", "David Solomon", "Marc Benioff"],
-    seatsLeft: 18,
     posterImage: "/learning/emba/fd-context-storyflow/assets/events/from-ideation-to-investment.jpg",
     cardPosterImage: "/learning/emba/fd-context-storyflow/assets/events/from-ideation-card.png",
-    buttonText: "Register now →",
     tagline: "Part of FD Academy — Financial knowledge for the next generation of business leaders.",
     pillars: [
       { icon: "🪙", title: "Accessing funding in the Netherlands" },
@@ -2391,10 +2359,8 @@ const flagshipEventsData = [
     enterpriseHost: "European Insurance & Institutional Investors Forum",
     faculty: "FD Mediagroep Senior Journalists & Insurer Chief Risk Officers",
     facultyAvatars: ["Andy Jassy", "Albert Bourla", "David Solomon"],
-    seatsLeft: 14,
     posterImage: "/learning/emba/fd-context-storyflow/assets/events/climate-risk-investments-insurance.jpg",
     cardPosterImage: "/learning/emba/fd-context-storyflow/assets/events/climate-risk-card.png",
-    buttonText: "Register now →",
     tagline: "Part of FD Academy — Financial knowledge for a more resilient world.",
     pillars: [
       { icon: "📊", title: "Industry perspectives from leading insurers" },
@@ -2471,7 +2437,6 @@ const academyModulesData = [
         faculty: "Andy Jassy (Amazon) & Dr. Kathryn Huff (Advanced Reactor Systems)",
         facultyAvatars: ["Andy Jassy", "Demis Hassabis"],
         format: "Live Interactive Broadcast · Cap 100 Executives",
-        seatsLeft: 42,
         linkedStoryId: 4,
         syllabus: [
           "Baseload power capacity factors: advanced nuclear SMRs vs intermittent renewables",
@@ -2493,7 +2458,6 @@ const academyModulesData = [
         faculty: "Marc Benioff (Salesforce) & Prof. Shoshana Zuboff (Harvard)",
         facultyAvatars: ["Marc Benioff", "Sundar Pichai"],
         format: "Executive Roundtable & Live Agentic Sandbox Demo",
-        seatsLeft: 24,
         linkedStoryId: 3,
         syllabus: [
           "Decoupling informational chatbots from state-changing transactional database agents",
@@ -2515,7 +2479,6 @@ const academyModulesData = [
         faculty: "Sundar Pichai (Google) & Mathias Döpfner (Axel Springer)",
         facultyAvatars: ["Sundar Pichai", "Reed Hastings"],
         format: "Interactive Fireside Dialogue & Licensing Case Analysis",
-        seatsLeft: 36,
         linkedStoryId: 2,
         syllabus: [
           "Synthesized answers vs referer clickthrough rates: modeling 40% organic traffic contractions",
@@ -2547,10 +2510,8 @@ const academyModulesData = [
         faculty: "Dutch Tech Founders, Investors & Industry Experts",
         facultyAvatars: ["Brian Chesky", "David Solomon", "Marc Benioff"],
         format: "In-Person Masterclass · Amsterdam · For Founders & Early-Stage Startups",
-        seatsLeft: 18,
         linkedStoryId: 5,
         posterImage: "/learning/emba/fd-context-storyflow/assets/events/from-ideation-to-investment.jpg",
-        buttonText: "Register now →",
         pillars: [
           { icon: "🪙", title: "Accessing funding in the Netherlands" },
           { icon: "📈", title: "Financial planning for growth" },
@@ -2584,7 +2545,6 @@ const academyModulesData = [
         faculty: "David Solomon (Goldman Sachs) & Prof. Erik Brynjolfsson (Stanford)",
         facultyAvatars: ["David Solomon", "Satya Nadella"],
         format: "Live Interactive Case Lab · Cap 35 Board Executives",
-        seatsLeft: 6,
         linkedStoryId: 5,
         syllabus: [
           "Modeling accelerated 3-year GPU depreciation schedules on stated earnings",
@@ -2606,7 +2566,6 @@ const academyModulesData = [
         faculty: "Peter Wennink (ASML Advisory) & Dr. C.C. Wei (TSMC)",
         facultyAvatars: ["Peter Wennink", "C.C. Wei"],
         format: "Hybrid Executive Seminar · Cap 40 Leaders",
-        seatsLeft: 9,
         linkedStoryId: 7,
         syllabus: [
           "13.5nm EUV laser-produced tin plasma physics and yield economics",
@@ -2628,7 +2587,6 @@ const academyModulesData = [
         faculty: "Demis Hassabis (Google DeepMind) & Prof. Jean Tirole (Nobel Laureate)",
         facultyAvatars: ["Demis Hassabis", "Sam Altman"],
         format: "Executive Strategy Clinic · Cap 30 Leaders",
-        seatsLeft: 12,
         linkedStoryId: 0,
         syllabus: [
           "Network effects in model-to-model agent handoffs and proprietary standard lock-in",
@@ -2650,7 +2608,6 @@ const academyModulesData = [
         faculty: "Lars Fruergaard Jørgensen (Novo Nordisk) & David Ricks (Eli Lilly)",
         facultyAvatars: ["Lars Fruergaard Jørgensen", "David Ricks"],
         format: "Executive Cohort Seminar · Cap 35 Leaders",
-        seatsLeft: 15,
         linkedStoryId: 10,
         syllabus: [
           "Manufacturing supply-chain bottlenecks for sterile fill-finish injectable peptide pens",
@@ -2682,10 +2639,8 @@ const academyModulesData = [
         faculty: "FD Mediagroep Senior Journalists & Insurer Chief Risk Officers",
         facultyAvatars: ["Andy Jassy", "Albert Bourla", "David Solomon"],
         format: "In-Person Industry Forum · Amsterdam · Insurance Leaders & Investors",
-        seatsLeft: 14,
         linkedStoryId: 4,
         posterImage: "/learning/emba/fd-context-storyflow/assets/events/climate-risk-investments-insurance.jpg",
-        buttonText: "Register now →",
         pillars: [
           { icon: "📊", title: "Industry perspectives from leading insurers" },
           { icon: "🍃", title: "Climate risk and financial impact" },
@@ -2719,7 +2674,6 @@ const academyModulesData = [
         faculty: "Prof. Shoshana Zuboff (Harvard) & Marc Benioff (Salesforce)",
         facultyAvatars: ["Marc Benioff", "Brian Chesky", "Sundar Pichai"],
         format: "Executive Roundtable & C-Suite Q&A",
-        seatsLeft: 14,
         linkedStoryId: 3,
         syllabus: [
           "Board fiduciary duties in autonomous corporate decision loops",
@@ -2741,7 +2695,6 @@ const academyModulesData = [
         faculty: "Peter Wennink (ASML) & Dr. C.C. Wei (TSMC)",
         facultyAvatars: ["Peter Wennink", "C.C. Wei", "Lisa Su"],
         format: "Roundtable & Sovereign Fab Briefing",
-        seatsLeft: 8,
         linkedStoryId: 7,
         syllabus: [
           "Geopolitical capital subsidies vs gross fab margin sustainability",
@@ -2763,7 +2716,6 @@ const academyModulesData = [
         faculty: "Andy Jassy (Amazon) & European Utility Chairmen",
         facultyAvatars: ["Andy Jassy", "Jensen Huang"],
         format: "Executive Roundtable · Chatham House Rule",
-        seatsLeft: 20,
         linkedStoryId: 4,
         syllabus: [
           "Behind-the-meter nuclear colocations: regulatory hurdles and grid tariff impacts",
@@ -2795,7 +2747,6 @@ const academyModulesData = [
         faculty: "Prof. Erik Brynjolfsson (Stanford) & MIT Sloan Faculty",
         facultyAvatars: ["David Solomon", "Jensen Huang"],
         format: "Academic Seminar & Monograph Discussion",
-        seatsLeft: 25,
         linkedStoryId: 0,
         syllabus: [
           "Coasean boundary-of-the-firm models under zero-marginal-cost intelligence",
@@ -2817,7 +2768,6 @@ const academyModulesData = [
         faculty: "Demis Hassabis (AlphaFold Co-Creator) & Dr. Albert Bourla",
         facultyAvatars: ["Demis Hassabis", "Albert Bourla"],
         format: "Research Fellows Colloquium · Hybrid",
-        seatsLeft: 18,
         linkedStoryId: 10,
         syllabus: [
           "Protein folding de novo vs traditional high-throughput phenotypic screening",
@@ -2839,7 +2789,6 @@ const academyModulesData = [
         faculty: "MapKAI Principal Scientists & European Higher Ed Council",
         facultyAvatars: ["Tim Cook", "Satya Nadella"],
         format: "Academic Roundtable & Ontology Demonstration",
-        seatsLeft: 30,
         linkedStoryId: 1,
         syllabus: [
           "Mapping unstructured business events into UNESCO ISCED-F disciplinary taxonomy",
@@ -2871,7 +2820,6 @@ const academyModulesData = [
         faculty: "EU Digital Commissioner & US Special Envoy on AI",
         facultyAvatars: ["Sundar Pichai", "Satya Nadella"],
         format: "Diplomatic & C-Suite Policy Dialogue",
-        seatsLeft: 16,
         linkedStoryId: 1,
         syllabus: [
           "Harmonizing EU AI Act enforcement with US Federal executive frameworks",
@@ -2893,7 +2841,6 @@ const academyModulesData = [
         faculty: "OECD Trade Directorate & ASML / TSMC Board Advisors",
         facultyAvatars: ["Peter Wennink", "C.C. Wei"],
         format: "Multilateral Assembly & Trade Briefing",
-        seatsLeft: 22,
         linkedStoryId: 7,
         syllabus: [
           "Bilateral export restrictions on DUV/EUV photolithography and wafer inspection tools",
@@ -2915,7 +2862,6 @@ const academyModulesData = [
         faculty: "WHO Health Financing Directorate & Nordic Health Ministers",
         facultyAvatars: ["Lars Fruergaard Jørgensen", "Albert Bourla"],
         format: "Multilateral Roundtable & Fiscal Briefing",
-        seatsLeft: 28,
         linkedStoryId: 10,
         syllabus: [
           "Reference pricing frameworks across North America, Europe, and Asia-Pacific",
@@ -3060,13 +3006,9 @@ function renderFlagshipEvents() {
       `;
     }
 
-    const isRegistered = registeredEventIds.has(evt.id);
-    const btnLabel = isRegistered ? "✓ Registered (RSVP Confirmed)" : evt.buttonText;
-    const btnClass = `btn-flagship-register ${isRegistered ? 'is-registered' : ''}`;
-
     return `
       <article class="flagship-card" data-event-id="${evt.id}">
-        <div class="flagship-poster-media" data-event-id="${evt.id}" title="Click to view full details and register">
+        <div class="flagship-poster-media" data-event-id="${evt.id}" title="Preview the session and registration demo">
           <img class="flagship-poster-img" src="${evt.cardPosterImage || evt.posterImage}" alt="${evt.title}" loading="lazy" decoding="async">
           <div class="flagship-poster-overlay">
             <span class="flagship-format-badge">${evt.badge}</span>
@@ -3090,8 +3032,8 @@ function renderFlagshipEvents() {
           </div>
 
           <div class="flagship-footer-actions">
-            <button type="button" class="${btnClass}" data-event-id="${evt.id}" aria-label="Register for ${evt.title}">
-              <span class="btn-text">${btnLabel}</span>
+            <button type="button" class="btn-flagship-register" data-event-id="${evt.id}" aria-label="Preview registration demo for ${evt.title}">
+              <span class="btn-text">Registration demo →</span>
             </button>
             <button type="button" class="btn-view-details-ghost" data-event-id="${evt.id}" aria-label="View pillars and agenda details in modal">
               View Pillars &amp; Agenda Details →
@@ -3154,7 +3096,6 @@ function renderAcademyModules(filter = "all") {
   gridEl.innerHTML = filteredModules.map(mod => {
     const firstAct = mod.activities[0] || {};
     const moreCount = mod.activities.length - 1;
-    const isFirstRegistered = registeredEventIds.has(firstAct.id);
 
     return `
       <article class="module-block-card" data-module-id="${mod.id}">
@@ -3173,10 +3114,9 @@ function renderAcademyModules(filter = "all") {
         <p class="module-desc">${mod.desc}</p>
 
         <!-- Compact Upcoming Session Preview -->
-        <div class="module-preview-block" data-activity-id="${firstAct.id || ''}" title="Click to view syllabus and register">
+        <div class="module-preview-block" data-activity-id="${firstAct.id || ''}" title="Preview the syllabus">
           <div class="preview-tag-row">
-            <span class="preview-lead-kicker">UPCOMING SESSION</span>
-            ${firstAct.seatsLeft ? `<span class="preview-seats-tag">🟢 ${firstAct.seatsLeft} seats</span>` : ''}
+            <span class="preview-lead-kicker">SAMPLE SESSION</span>
           </div>
           <h4 class="preview-session-title">${firstAct.title || ''}</h4>
           <div class="preview-meta-row">
@@ -3192,8 +3132,8 @@ function renderAcademyModules(filter = "all") {
         ` : ''}
 
         <div class="module-card-footer">
-          <button type="button" class="btn-open-module" data-module-id="${mod.id}" aria-label="Explore syllabus and register for ${mod.name}">
-            Explore Syllabi &amp; Register (${mod.activities.length}) →
+          <button type="button" class="btn-open-module" data-module-id="${mod.id}" aria-label="Preview syllabus for ${mod.name}">
+            Explore sample syllabi (${mod.activities.length}) →
           </button>
         </div>
       </article>
@@ -3290,7 +3230,6 @@ function openEventModal(eventData) {
   if (eventData?.id === "flagship-the-club") return;
   const modal = document.querySelector("#event-modal");
   if (!modal) return;
-  activeModalEvent = eventData;
 
   const typeEl = document.querySelector("#modal-event-type");
   if (typeEl) typeEl.textContent = (eventData.badge || eventData.moduleType || eventData.type || "EXECUTIVE MASTERCLASS").toUpperCase();
@@ -3330,16 +3269,6 @@ function openEventModal(eventData) {
 
   const domainEl = document.querySelector("#modal-event-domain");
   if (domainEl) domainEl.textContent = `🏛️ Academic Discipline: ${eventData.domainCode} ${eventData.domainName || ''}`;
-
-  const seatsEl = document.querySelector("#modal-seats-count");
-  if (seatsEl) {
-    const isRegistered = registeredEventIds.has(eventData.id);
-    if (isRegistered) {
-      seatsEl.textContent = "✓ RSVP Confirmed for Your Seat";
-    } else {
-      seatsEl.textContent = eventData.seatsLeft ? `🟢 ${eventData.seatsLeft} Cohort Seats Remaining · RSVP Open` : "🟢 Limited Cohort Seats Remaining";
-    }
-  }
 
   // Poster Image Preview in Modal
   const posterBox = document.querySelector("#modal-poster-box");
@@ -3388,17 +3317,8 @@ function openEventModal(eventData) {
     }
   }
 
-  // Submit button text
-  const submitBtn = document.querySelector("#btn-modal-submit");
-  if (submitBtn) submitBtn.textContent = "Confirm Registration & RSVP →";
-
-  // Reset form
-  const form = document.querySelector("#event-reg-form");
-  if (form) form.reset();
-
-  document.querySelector("#modal-form-view").hidden = false;
-  document.querySelector("#modal-success-view").hidden = true;
-
+  document.querySelector("#modal-demo-result").hidden = true;
+  document.querySelector("#btn-modal-submit").disabled = false;
   modal.hidden = false;
   document.body.style.overflow = "hidden";
 }
@@ -3714,7 +3634,7 @@ function renderStory(index, updateStorage = true) {
     learningBoxEl.innerHTML = `
       <div class="sidebar-box-header">
         <span class="sidebar-tag">ACADEMY LEARNING TRACK</span>
-        <span class="audit-seal">RSVP OPEN</span>
+        <span class="audit-seal">CLASSROOM DEMO</span>
       </div>
       <div class="learning-roadmap-card">
         <span class="roadmap-title">Core Discipline Concepts</span>
@@ -3730,7 +3650,7 @@ function renderStory(index, updateStorage = true) {
         <strong style="display:block; font-size:12.5px; color:var(--ink); margin-bottom:4px; line-height:1.3;">${linkedEvent.title}</strong>
         <p style="font-size:11px; color:var(--muted-ink); margin-bottom:8px;">📅 ${linkedEvent.date} · Faculty: ${linkedEvent.faculty}</p>
         <button type="button" class="btn-rsvp-linked-event" data-event-id="${linkedEvent.id}" style="width:100%; font-family:var(--sans-ui); font-size:11.5px; font-weight:700; color:#ffffff; background:var(--rule); border:none; padding:7px 10px; cursor:pointer; border-radius:2px; transition:all 120ms ease;">
-          Register for Masterclass Lab →
+          Preview masterclass demo →
         </button>
       </div>
     `;
@@ -3803,33 +3723,12 @@ function renderStory(index, updateStorage = true) {
 }
 
 
-function updateRegistrationButtons() {
-  document.querySelectorAll(".btn-flagship-register").forEach(btn => {
-    const eventId = btn.dataset.eventId;
-    if (eventId === "flagship-the-club") return;
-    if (registeredEventIds.has(eventId)) {
-      btn.classList.add("is-registered");
-      btn.innerHTML = `<span class="btn-text">✓ Registered & Confirmed</span>`;
-      btn.setAttribute("aria-label", "Registration confirmed for this session");
-    }
-  });
-
-  document.querySelectorAll(".btn-activity-register").forEach(btn => {
-    const actId = btn.dataset.activityId;
-    if (registeredEventIds.has(actId)) {
-      btn.classList.add("is-registered");
-      btn.innerHTML = `✓ Registered`;
-      btn.setAttribute("aria-label", "Registration confirmed for this session");
-    }
-  });
-
-  document.querySelectorAll(".btn-rsvp-linked-event").forEach(btn => {
-    const eventId = btn.dataset.eventId;
-    if (registeredEventIds.has(eventId)) {
-      btn.style.background = "#15803d";
-      btn.innerHTML = `✓ Registered for Session`;
-    }
-  });
+function showEventDemo() {
+  const result = document.querySelector("#modal-demo-result");
+  if (!result || !result.hidden) return;
+  document.querySelector("#btn-modal-submit").disabled = true;
+  result.hidden = false;
+  result.focus();
 }
 
 // Initialize all DOM events
@@ -3943,83 +3842,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 8. Event Registration Modal Listeners
+  // 8. Classroom demo. Only the separate Club interest form accepts submissions.
   document.querySelector("#btn-close-modal")?.addEventListener("click", closeEventModal);
   document.querySelector("#btn-modal-cancel")?.addEventListener("click", closeEventModal);
-  document.querySelector("#btn-modal-done")?.addEventListener("click", closeEventModal);
+  document.querySelector("#btn-modal-submit")?.addEventListener("click", showEventDemo);
   document.querySelector("#event-modal")?.addEventListener("click", (e) => {
     if (e.target.id === "event-modal") closeEventModal();
   });
   window.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeEventModal();
-  });
-
-  document.querySelector("#event-reg-form")?.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const formView = document.querySelector("#modal-form-view");
-    const successView = document.querySelector("#modal-success-view");
-    const submitBtn = document.querySelector("#btn-modal-submit");
-
-    const name = document.querySelector("#reg-name")?.value.trim() || "Executive";
-    const title = document.querySelector("#reg-title")?.value.trim() || "";
-    const email = document.querySelector("#reg-email")?.value.trim() || "";
-    const company = document.querySelector("#reg-company")?.value.trim() || "";
-    const cohortGoal = document.querySelector("#reg-cohort-goal")?.value.trim() || "";
-
-    const titleEl = document.querySelector("#success-title");
-    const msgEl = document.querySelector("#success-message");
-
-    const originalBtnText = submitBtn ? submitBtn.textContent : "Confirm Registration →";
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Connecting to API & Recording...";
-    }
-
-    // Call real backend registration API (triggers Resend email & Cloudflare D1 persistence if configured)
-    try {
-      await fetch("/api/emba/register", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          eventId: activeModalEvent?.id || "unknown",
-          eventTitle: activeModalEvent?.title || "Executive Program",
-          name,
-          title,
-          email,
-          company,
-          cohortGoal
-        })
-      });
-    } catch (err) {
-      console.warn("Notice: Local or offline registration mode:", err);
-    } finally {
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = originalBtnText;
-      }
-    }
-
-    if (activeModalEvent) {
-      registeredEventIds.add(activeModalEvent.id);
-      saveRegisteredEvents();
-      if (activeModalEvent.seatsLeft && activeModalEvent.seatsLeft > 0) {
-        activeModalEvent.seatsLeft -= 1;
-      }
-
-      if (titleEl && msgEl) {
-        const safeName = escapeHtml(name);
-        const safeEmail = escapeHtml(email || 'your corporate email');
-        const safeTitle = escapeHtml(activeModalEvent.title);
-        titleEl.textContent = "Registration Confirmed";
-        msgEl.innerHTML = `Congratulations, <strong>${safeName}</strong>! You have successfully secured your seat for <strong>${safeTitle}</strong> in Amsterdam. A calendar invitation (.ics), venue pass, and executive reading monograph have been dispatched to <strong>${safeEmail}</strong>.`;
-      }
-
-      updateRegistrationButtons();
-    }
-
-    if (formView && successView) {
-      formView.hidden = true;
-      successView.hidden = false;
-    }
   });
 });
