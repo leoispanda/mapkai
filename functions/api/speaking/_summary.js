@@ -1,4 +1,6 @@
 import { json } from './_shared.js';
+import { admitAiRequest } from '../_shared/ai-usage.js';
+import { isSameOrigin } from '../_shared/rate-limit.js';
 
 // https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash
 const SUMMARY_MODEL = 'gemini-3.8-flash';
@@ -14,6 +16,7 @@ const messages = {
     large: 'This conversation is too long to summarize in one request. Your conversation record is still available.',
     unavailable: 'Conversation summaries are temporarily unavailable. Please try again later.',
     busy: 'Google is temporarily at its available capacity or quota. Please try again later.',
+    limit: 'MapKAI summaries are busy. Please try again later. Your conversation record is still available.',
     failed: 'The summary could not be generated. Your conversation record is still available; please try again.',
   },
   zh: {
@@ -22,6 +25,7 @@ const messages = {
     large: '这次对话过长，无法一次生成总结。对话记录仍然保留。',
     unavailable: '对话总结暂时不可用，请稍后再试。',
     busy: 'Google 暂时达到可用额度或并发上限，请稍后再试。',
+    limit: 'MapKAI 对话总结暂时繁忙，请稍后再试。对话记录仍然保留。',
     failed: '暂时无法生成总结。对话记录仍然保留，请重试。',
   },
 };
@@ -178,9 +182,9 @@ function validateSummary(value, turns, key) {
   return result;
 }
 
-export async function createSummary(request, env) {
+export async function createSummary(request, env = {}) {
   if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
-  if (request.headers.get('Origin') !== new URL(request.url).origin ||
+  if (!isSameOrigin(request) ||
       request.headers.get('Content-Type')?.split(';')[0].trim() !== 'application/json') {
     return json({ error: messages.en.origin }, 403);
   }
@@ -200,6 +204,10 @@ export async function createSummary(request, env) {
   }
   const key = env.GEMINI_API_KEY;
   if (!key) return json({ error: messages[language].unavailable }, 503);
+  const admission = await admitAiRequest(env, 'speakingSummary', request);
+  if (admission.status !== 200) return json({
+    error: messages[language][admission.status === 429 ? 'limit' : 'unavailable'],
+  }, admission.status, admission.headers);
   try {
     const signal = AbortSignal.timeout(30000);
     const upstream = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${SUMMARY_MODEL}:generateContent`, {
@@ -228,5 +236,7 @@ export async function createSummary(request, env) {
   } catch {
     // Never return provider bodies/errors or log transcript/credentials.
     return json({ error: messages[language].failed }, 502);
+  } finally {
+    await admission.release();
   }
 }

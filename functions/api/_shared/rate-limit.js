@@ -5,8 +5,31 @@ export function getClientIp(request) {
   return String(forwarded).split(",")[0].trim() || "unknown";
 }
 
-export async function checkRateLimit(database, key, { limit, windowSeconds }) {
-  if (!database || !key || !limit || !windowSeconds) return { ok: true, skipped: true };
+export async function requesterKey(request) {
+  const address = request.headers.get('CF-Connecting-IP')?.trim() || 'unknown';
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(address));
+  return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+export function isSameOrigin(request) {
+  return request.headers.get('Origin') === new URL(request.url).origin
+    && request.headers.get('Sec-Fetch-Site') !== 'cross-site';
+}
+
+export async function checkFounderAttempts(database, request) {
+  try {
+    return await checkRateLimit(database, `founder-auth:${await requesterKey(request)}`, {
+      limit: 5, windowSeconds: 15 * 60, required: true,
+    });
+  } catch {
+    return { ok: false, unavailable: true };
+  }
+}
+
+export async function checkRateLimit(database, key, { limit, windowSeconds, required = false }) {
+  if (!database || !key || !limit || !windowSeconds) {
+    return required ? { ok: false, unavailable: true } : { ok: true, skipped: true };
+  }
   await database.prepare(
     `CREATE TABLE IF NOT EXISTS rate_limits (
       rate_key TEXT PRIMARY KEY,
@@ -35,6 +58,10 @@ export async function checkRateLimit(database, key, { limit, windowSeconds }) {
        END
      RETURNING count, reset_at`,
   ).bind(safeKey, resetAt, now, now).first();
+  if (required && (!Number.isSafeInteger(row?.count) || row.count < 1 ||
+    !Number.isSafeInteger(row?.reset_at) || row.reset_at <= now)) {
+    return { ok: false, unavailable: true };
+  }
   const count = Number(row?.count || 1);
   const activeResetAt = Number(row?.reset_at || resetAt);
   if (count > limit) {

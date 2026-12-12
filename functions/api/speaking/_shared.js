@@ -1,17 +1,17 @@
 export const model = 'gemini-3.8-live';
 
-export function json(data, status = 200) {
+export function json(data, status = 200, headers = {}) {
   return Response.json(data, { status, headers: {
     'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff',
     'Referrer-Policy': 'no-referrer',
+    ...headers,
   } });
 }
 
-// No accounts or usage quotas: the site owner sponsors public conversations.
 // A single-use Live token is the only credential ever returned to a visitor.
-export async function createSession(env) {
+export async function createSession(env, admission) {
   const key = env.GEMINI_API_KEY;
-  if (!key) return json({ error: '语音服务正在准备中，请稍后再试。' }, 503);
+  let tokenIssued = false;
   try {
     const expiresAt = Date.now() + 30 * 60 * 1000;
     const upstream = await fetch('https://generativelanguage.googleapis.com/v1beta/auth_tokens', {
@@ -37,8 +37,14 @@ export async function createSession(env) {
     if (typeof result.name !== 'string' || !result.name.startsWith('auth_tokens/') || result.name.includes(key)) {
       return json({ error: '语音授权未完成，请重新连接。' }, 502);
     }
-    return json({ token: result.name, model, expiresAt });
+    const response = json({ token: result.name, model, expiresAt });
+    // Audio goes directly to Gemini. Keep the reservation until the token
+    // expires because this API cannot observe the end of the conversation.
+    tokenIssued = true;
+    return response;
   } catch {
     return json({ error: '连接语音服务超时或暂时不可用，请稍后再试。' }, 502);
+  } finally {
+    if (!tokenIssued) await admission.release();
   }
 }

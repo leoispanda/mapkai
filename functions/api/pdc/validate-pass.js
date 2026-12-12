@@ -10,8 +10,10 @@ import {
   json,
 } from "./_shared.js";
 import { pdcModes } from "./pdc-service.js";
+import { checkFounderAttempts, isSameOrigin } from "../_shared/rate-limit.js";
+import { readBoundedBody } from "../_shared/bounded-body.js";
 
-export async function onRequest({ request, env }) {
+export async function onRequest({ request, env = {} }) {
   if (!["GET", "POST"].includes(request.method)) return json({ ok: false, error: "Method not allowed." }, 405);
 
   const url = new URL(request.url);
@@ -26,19 +28,35 @@ export async function onRequest({ request, env }) {
   }
   if (request.method !== "POST") return json({ ok: false, error: "Method not allowed." }, 405);
 
-  const body = await request.json().catch(() => ({}));
-  const passCode = String(body.pass || "").trim();
+  if (!isSameOrigin(request)) return json({ ok: false, valid: false, message: "Open MapKAI to verify an access code." }, 403);
+  if (!/^application\/json(?:;|$)/i.test(request.headers.get("Content-Type") || "")) {
+    return json({ ok: false, valid: false, message: "Send the access code as JSON." }, 415);
+  }
+  let passCode;
+  try {
+    const body = JSON.parse(new TextDecoder().decode(await readBoundedBody(request, 4096)));
+    passCode = typeof body?.pass === "string" ? body.pass.trim() : "";
+    if (!passCode || passCode.length > 256) throw new Error("Invalid access code");
+  } catch (error) {
+    const status = error?.status === 413 ? 413 : 400;
+    return json({ ok: false, valid: false, message: INVALID_PDC_LINK_MESSAGE }, status);
+  }
 
-  if (request.method === "POST" && isFounderAccessCode(env, passCode)) {
+  const limit = await checkFounderAttempts(env.MAPKAI_DB, request);
+  if (limit.unavailable) return json({ ok: false, valid: false, message: "Sign-in is temporarily unavailable." }, 503);
+  if (!limit.ok) {
+    return json({ ok: false, valid: false, message: "Too many sign-in attempts. Please try again later." }, 429, { "Retry-After": String(limit.retryAfter) });
+  }
+
+  if (isFounderAccessCode(env, passCode)) {
     const founderCookie = await createFounderAccessCookie(env, request);
+    if (!founderCookie) return json({ ok: false, valid: false, message: "Sign-in is temporarily unavailable." }, 503);
     return json(
       { ok: true, valid: true, founder_preview: true },
       200,
-      founderCookie ? { "Set-Cookie": founderCookie } : {},
+      { "Set-Cookie": founderCookie },
     );
   }
-
-  if (!env.MAPKAI_DB) return json({ ok: false, valid: false, message: INVALID_PDC_LINK_MESSAGE }, 200);
 
   await ensurePdcTables(env.MAPKAI_DB);
   const pass = passCode ? await getPass(env.MAPKAI_DB, passCode) : null;

@@ -1,10 +1,14 @@
 import { cleanText, json } from "./_shared.js";
+import { admitAiRequest } from "../_shared/ai-usage.js";
+import { isSameOrigin } from "../_shared/rate-limit.js";
+import { readBoundedBody } from "../_shared/bounded-body.js";
 import { generatePdcCouncilRecap, generatePdcDialogue, generatePdcFinalRecap, hasPdcProvider, pdcModes, resolveCouncilTier, resolveDialogueProvider, resolvePdcModels, resolveSessionRoster, toCouncilRoomPersona } from "./pdc-service.js";
 
 const MAX_REQUEST_BYTES = 64 * 1024;
 
 export async function onRequest({ request, env = {} }) {
   if (request.method !== "POST") return json({ ok: false, error: "METHOD_NOT_ALLOWED", message: "Use POST for PDC requests." }, 405, { Allow: "POST" });
+  if (!isSameOrigin(request)) return json({ ok: false, error: "INVALID_ORIGIN", message: "Start the discussion from MapKAI." }, 403);
   let body;
   try {
     body = await readRequestJson(request);
@@ -30,7 +34,7 @@ export async function onRequest({ request, env = {} }) {
   if (guidance.error) return json({ ok: false, code: guidance.error, ...guidance }, 400);
 
   // Public PDC has one Gemini council. Legacy pass, founder and tier fields cannot select another service.
-  const providerEnv = { ...env, PDC_DIALOGUE_PROVIDER: "gemini" };
+  const providerEnv = { ...env, PDC_DIALOGUE_PROVIDER: "gemini", reserveGeminiCall: () => admitAiRequest(env, "pdc", request) };
   const phase = body.final_recap === true ? "final" : body.continue_phase === true ? "continue" : "start";
   try {
     requirePdcProvider(providerEnv);
@@ -108,30 +112,13 @@ function readPdcGuidance(body) {
 
 async function readRequestJson(request) {
   if (!/^application\/json(?:;|$)/i.test(request.headers.get("Content-Type") || "")) throw inputError("INVALID_CONTENT_TYPE", "Send PDC requests as JSON.", 415);
-  if (Number(request.headers.get("Content-Length")) > MAX_REQUEST_BYTES) {
-    await request.body?.cancel().catch(() => {});
-    throw inputError("BODY_TOO_LARGE", "This PDC request is too large. Please shorten the discussion context.", 413);
+  let bytes;
+  try {
+    bytes = await readBoundedBody(request, MAX_REQUEST_BYTES);
+  } catch (error) {
+    if (error?.status === 413) throw inputError("BODY_TOO_LARGE", "This PDC request is too large. Please shorten the discussion context.", 413);
+    throw error;
   }
-  const chunks = [];
-  let size = 0;
-  if (request.body) {
-    const reader = request.body.getReader();
-    try {
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        size += value.byteLength;
-        if (size > MAX_REQUEST_BYTES) {
-          await reader.cancel().catch(() => {});
-          throw inputError("BODY_TOO_LARGE", "This PDC request is too large. Please shorten the discussion context.", 413);
-        }
-        chunks.push(value);
-      }
-    } finally { reader.releaseLock(); }
-  }
-  const bytes = new Uint8Array(size);
-  let offset = 0;
-  for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
   let body;
   try { body = JSON.parse(new TextDecoder().decode(bytes)); }
   catch { throw inputError("INVALID_JSON", "Enter a valid PDC request.", 400); }

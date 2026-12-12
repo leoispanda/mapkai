@@ -43,15 +43,23 @@ async function callGeminiJson({ env = {}, model, instructions, prompt, schemaNam
   if (!key) throw pdcProviderError('MODEL_NOT_CONFIGURED', 503);
   if (!/^gemini-[a-zA-Z0-9._-]+$/.test(model)) throw pdcProviderError('MODEL_NOT_CONFIGURED', 503);
   const configuredTimeout = Number(env.PDC_PROVIDER_TIMEOUT_MS) || 45000;
-  const remaining = env[deadlineKey] ? env[deadlineKey] - Date.now() : 60000;
-  if (remaining <= 0) throw pdcProviderError('MODEL_TIMEOUT', 504);
-  const timeoutMs = Math.max(1, Math.min(configuredTimeout, remaining, 60000));
+  if (env[deadlineKey] && env[deadlineKey] <= Date.now()) throw pdcProviderError('MODEL_TIMEOUT', 504);
   const outputBudget = Math.min(16384, Math.max(maxOutputTokens || 0, Number(env.PDC_GEMINI_MAX_OUTPUT_TOKENS) || 8192));
+  // Acquire for every outbound call, including JSON repair. Only the public
+  // endpoint attaches this control to the otherwise reusable provider.
+  const admission = await env.reserveGeminiCall?.();
+  if (admission && admission.status !== 200) {
+    const error = pdcProviderError(admission.status === 429 ? 'MODEL_RATE_LIMITED' : 'MODEL_UNAVAILABLE', admission.status);
+    error.retryAfter = admission.headers?.['Retry-After'];
+    throw error;
+  }
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  const remaining = env[deadlineKey] ? env[deadlineKey] - Date.now() : 60000;
+  const timer = setTimeout(() => controller.abort(), Math.max(1, Math.min(configuredTimeout, remaining, 60000)));
   const startedAt = Date.now();
   let response;
   try {
+    if (remaining <= 0) throw pdcProviderError('MODEL_TIMEOUT', 504);
     response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: 'POST',
       headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' },
@@ -100,6 +108,7 @@ async function callGeminiJson({ env = {}, model, instructions, prompt, schemaNam
     throw pdcProviderError('MODEL_UNAVAILABLE', 502);
   } finally {
     clearTimeout(timer);
+    await admission?.release();
   }
 }
 

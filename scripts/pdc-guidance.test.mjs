@@ -3,19 +3,23 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { onRequest } from '../functions/api/pdc/start.js';
+import { sqliteBinding } from './fixtures/d1-sqlite.mjs';
 
 const source = readFileSync(new URL('../script.js', import.meta.url), 'utf8');
 const question = 'Should I take the pilot project?';
 const condition = n => '🚲\n' + '中'.repeat(n - 7) + '禁止夜班';
-const endpoint = body => onRequest({
+const endpoint = (body, database) => onRequest({
   request: new Request('https://example.invalid/api/pdc/start', {
-    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://example.invalid' },
     body: JSON.stringify({ user_question: question, ...body }),
   }),
-  env: { GEMINI_API_KEY: 'synthetic-only' },
+  env: { GEMINI_API_KEY: 'synthetic-only', MAPKAI_DB: database },
 });
 
 test('Gemini receives whole active conditions for discussion and recap, including legacy requests', async t => {
+  const database = sqliteBinding();
+  t.after(() => database.sqlite.close());
+  const request = body => endpoint(body, database);
   const calls = [];
   t.mock.method(globalThis, 'fetch', async (_url, options) => {
     calls.push(JSON.parse(options.body).contents[0].parts[0].text);
@@ -26,25 +30,25 @@ test('Gemini receives whole active conditions for discussion and recap, includin
     const texts = [299, 300, 301, 500].map(condition);
     for (const length of [6, 9]) {
       const entries = Array.from({ length }, (_, i) => ({ id: 'key-' + i, text: texts[i] || 'Extra ' + i }));
-      const response = await endpoint({ ...action, user_interventions: [...entries, entries[0]] });
+      const response = await request({ ...action, user_interventions: [...entries, entries[0]] });
       assert.equal(response.status, 429);
       const prompt = calls.at(-1);
       for (const entry of entries) assert.ok(prompt.includes(entry.text));
       assert.equal(prompt.split(texts[0]).length, 2);
     }
     const legacy = action.final_recap ? { user_interventions: [condition(500)] } : { user_intervention: condition(500) };
-    assert.equal((await endpoint({ ...action, ...legacy })).status, 429);
+    assert.equal((await request({ ...action, ...legacy })).status, 429);
     assert.ok(calls.at(-1).includes(condition(500)));
     const count = calls.length;
-    const invalid = await endpoint({ ...action, user_interventions: [{ id: 'x', text: condition(501) }] });
+    const invalid = await request({ ...action, user_interventions: [{ id: 'x', text: condition(501) }] });
     assert.equal(invalid.status, 400);
     assert.equal((await invalid.json()).code, 'GUIDANCE_TOO_LONG');
-    assert.equal((await endpoint({ ...action, user_intervention: condition(501) })).status, 400);
-    assert.equal((await endpoint({ ...action, user_question: 'a'.repeat(1201) })).status, 400);
-    assert.equal((await endpoint({ ...action, previous_summary: '中'.repeat(22000) })).status, 413);
+    assert.equal((await request({ ...action, user_intervention: condition(501) })).status, 400);
+    assert.equal((await request({ ...action, user_question: 'a'.repeat(1201) })).status, 400);
+    assert.equal((await request({ ...action, previous_summary: '中'.repeat(22000) })).status, 413);
     assert.equal(calls.length, count);
   }
-  assert.equal((await endpoint({ continue_phase: true, user_question: 'b'.repeat(1200), user_intervention: condition(500).replace('\n', '\r\n') })).status, 429);
+  assert.equal((await request({ continue_phase: true, user_question: 'b'.repeat(1200), user_intervention: condition(500).replace('\n', '\r\n') })).status, 429);
   assert.ok(calls.at(-1).includes(condition(500)));
 });
 

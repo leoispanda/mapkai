@@ -1,5 +1,5 @@
 import { createFounderAccessCookie, getFounderAccessCode, hasValidFounderAccessCookie, isFounderAccessCode } from '../pdc/_shared.js';
-import { checkRateLimit, getClientIp } from '../_shared/rate-limit.js';
+import { checkFounderAttempts } from '../_shared/rate-limit.js';
 import { errorResponse, inputError, json, readBoundedBody, requireSameOrigin, uploadConfigured } from './_shared.js';
 
 export async function onRequest({ request, env = {} }) {
@@ -8,7 +8,8 @@ export async function onRequest({ request, env = {} }) {
     if (request.method === 'GET') return json({ owner: await hasValidFounderAccessCookie(request, env), uploadConfigured: uploadConfigured(env) });
     requireSameOrigin(request);
     if (!getFounderAccessCode(env) || typeof env.MAPKAI_DB?.prepare !== 'function') throw inputError('Owner sign-in is temporarily unavailable.', 503);
-    const limit = await checkRateLimit(env.MAPKAI_DB, `music-owner:${getClientIp(request)}`, { limit: 5, windowSeconds: 15 * 60 });
+    const limit = await checkFounderAttempts(env.MAPKAI_DB, request);
+    if (limit.unavailable) throw inputError('Owner sign-in is temporarily unavailable.', 503);
     if (!limit.ok) return json({ error: 'Too many sign-in attempts. Please try again later.' }, 429, { 'Retry-After': String(limit.retryAfter) });
     if (!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type') || '')) throw inputError('Use the owner sign-in form.', 415);
     let body;

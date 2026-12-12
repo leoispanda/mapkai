@@ -1,3 +1,4 @@
+import { readBoundedBody as readSharedBoundedBody } from '../_shared/bounded-body.js';
 import { wrapR2Bucket, costResponse } from '../../_shared/cost-guard.js';
 import { hasValidFounderAccessCookie } from '../pdc/_shared.js';
 import { auditedTempoEstimate } from './_tempo-estimates.js';
@@ -96,35 +97,13 @@ export async function requireOwner(request, env) {
   if (!uploadConfigured(env)) throw inputError('Music uploads are temporarily unavailable.', 503);
 }
 
-// Bound the actual body as well as Content-Length; chunked requests cannot
-// bypass the limit or allocate arbitrary amounts of Worker memory.
 export async function readBoundedBody(request, maximum) {
-  const suppliedLength = request.headers.get('Content-Length');
-  if (suppliedLength !== null && (!/^\d+$/.test(suppliedLength) || Number(suppliedLength) > maximum)) {
-    await request.body?.cancel().catch(() => {});
-    throw inputError('This upload is too large.', 413);
+  try {
+    return await readSharedBoundedBody(request, maximum);
+  } catch (error) {
+    if (error?.status === 413) throw inputError('This upload is too large.', 413);
+    throw error;
   }
-  const chunks = [];
-  let size = 0;
-  if (request.body) {
-    const reader = request.body.getReader();
-    try {
-      while (true) {
-        const { value, done } = await reader.read();
-        if (done) break;
-        size += value.byteLength;
-        if (size > maximum) {
-          await reader.cancel().catch(() => {});
-          throw inputError('This upload is too large.', 413);
-        }
-        chunks.push(value);
-      }
-    } finally { reader.releaseLock(); }
-  }
-  const bytes = new Uint8Array(size);
-  let offset = 0;
-  for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
-  return bytes;
 }
 
 export const metadataKey = id => `${TRACK_PREFIX}${id}.json`;

@@ -2,6 +2,7 @@
 set -eu
 
 node scripts/check-map-csp.mjs
+node scripts/check-map-mirrors.mjs --staged
 node scripts/build-field-fable-assets.mjs --check
 node scripts/build-question-banks.mjs --check
 node scripts/update-asset-version.js --stage
