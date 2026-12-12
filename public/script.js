@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.461";
+const appVersion = "0.1.462";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16294,7 +16294,17 @@ const storyThemeSongIds = {
   "0612-defense-in-depth": "069f09ea-2d9d-407e-9446-45e81e01fa57",
   "0612-distributed-consensus": "bd9166c1-9af9-4999-977a-b4a5e4e4f1d2",
   "0613-computational-complexity": "aabd0de8-e1cc-4beb-8769-b768985440f2",
-  "0711-residence-time": "c743ff3a-fc66-49fe-aace-b0f0b08fd64a"
+  "0711-residence-time": "c743ff3a-fc66-49fe-aace-b0f0b08fd64a",
+  "0712-life-cycle-assessment": "79f2a057-0f0e-483d-8583-7cdb3cfd8b81",
+  "0712-source-control": "5325b42b-6229-4c8a-bdd8-b88b910d0489",
+  "0712-treatment-train": "3b6bb6be-a61c-4123-8eba-1e72b14af3f3",
+  "0713-energy-efficiency": "eea4bb3f-30ee-4578-b222-26327343d81f",
+  "0714-fail-safe-design": "b80ad03c-063f-45a4-aac3-78ba581cea18",
+  "0715-stress-strain": "46cf45de-332e-461b-ac48-73ec6c0c4bc4",
+  "0716-drag": "31a9ed5b-0073-4937-a12b-4ace5def6921",
+  "0716-redundancy": "94616444-3abd-465a-881b-a65752516fb7",
+  "0716-stability-and-control": "38e59e8b-2641-4e26-ad7e-009555f9915a",
+  "0721-haccp": "8e596442-d784-4552-946c-c60df2d1bc08"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -21399,6 +21409,195 @@ const categoryGroupSongEditions = {
         "zh": "化学工程与工艺",
         "en": "Chemical engineering and processes"
       }
+    },
+    {
+      "id": "79f2a057-0f0e-483d-8583-7cdb3cfd8b81",
+      "title": "268 Leave a Little Room for Snow - MapKAI - Environmental protection technology - Life-cycle assessment",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《雪街从哪扇门走》创作。",
+        "en": "A story-theme song for How the Snowy Street Got to the Show."
+      },
+      "style": {
+        "zh": "民谣摇滚 · 原始歌词",
+        "en": "Folk rock · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "环境保护技术",
+        "en": "Environmental protection technology"
+      }
+    },
+    {
+      "id": "5325b42b-6229-4c8a-bdd8-b88b910d0489",
+      "title": "269 Turn One Round - MapKAI - Environmental protection technology - Source control",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第十三面旗还在布上》创作。",
+        "en": "A story-theme song for The Thirteenth Pennant."
+      },
+      "style": {
+        "zh": "波萨诺瓦 · 原始歌词",
+        "en": "Bossa nova · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "环境保护技术",
+        "en": "Environmental protection technology"
+      }
+    },
+    {
+      "id": "3b6bb6be-a61c-4123-8eba-1e72b14af3f3",
+      "title": "270 Ring, Little Bell, Ring - MapKAI - Environmental protection technology - Treatment train",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《铃只响了两下》创作。",
+        "en": "A story-theme song for The Bell Rang Twice."
+      },
+      "style": {
+        "zh": "爵士华尔兹 · 原始歌词",
+        "en": "Jazz waltz · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "环境保护技术",
+        "en": "Environmental protection technology"
+      }
+    },
+    {
+      "id": "eea4bb3f-30ee-4578-b222-26327343d81f",
+      "title": "271 Feel the Hem - MapKAI - Electricity and energy - Energy efficiency",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那条不能上楼的毛巾》创作。",
+        "en": "A story-theme song for The Towel That Couldn't Go Upstairs."
+      },
+      "style": {
+        "zh": "新灵魂乐 · 原始歌词",
+        "en": "Neo-soul · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "电力与能源",
+        "en": "Electricity and energy"
+      }
+    },
+    {
+      "id": "b80ad03c-063f-45a4-aac3-78ba581cea18",
+      "title": "272 Watch the Water, Watch the Cup - MapKAI - Electronics and automation - Fail-safe design",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《小熊一直在倒水》创作。",
+        "en": "A story-theme song for The Bear Kept Pouring."
+      },
+      "style": {
+        "zh": "慢拍电子 · 原始歌词",
+        "en": "Downtempo · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "电子与自动化",
+        "en": "Electronics and automation"
+      }
+    },
+    {
+      "id": "46cf45de-332e-461b-ac48-73ec6c0c4bc4",
+      "title": "273 Mark to Mark - MapKAI - Mechanics and metal trades - Stress and strain",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《先别剪那卷松紧带》创作。",
+        "en": "A story-theme song for Don’t Cut That Roll Yet."
+      },
+      "style": {
+        "zh": "叮当流行 · 原始歌词",
+        "en": "Jangle pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "机械与金属工艺",
+        "en": "Mechanics and metal trades"
+      }
+    },
+    {
+      "id": "31a9ed5b-0073-4937-a12b-4ace5def6921",
+      "title": "274 Past the Dot - MapKAI - Motor vehicles ships and aircraft - Drag and transport efficiency",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第二个圆点贴在哪儿》创作。",
+        "en": "A story-theme song for Where Does the Second Dot Go?."
+      },
+      "style": {
+        "zh": "合成器流行 · 原始歌词",
+        "en": "Synth pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "机动车、船舶与航空器",
+        "en": "Motor vehicles ships and aircraft"
+      }
+    },
+    {
+      "id": "94616444-3abd-465a-881b-a65752516fb7",
+      "title": "275 Orange, There You Are - MapKAI - Motor vehicles ships and aircraft - Safety redundancy",
+      "durationSeconds": 138.031,
+      "meta": {
+        "zh": "英文 · 原版 · 2:18 · 待听审",
+        "en": "English · Original · 2:18 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《大屏停了，火车还在走》创作。",
+        "en": "A story-theme song for The Screen Stopped. The Train Didn’t.."
+      },
+      "style": {
+        "zh": "嘟喔普 · 原始歌词",
+        "en": "Doo-wop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "机动车、船舶与航空器",
+        "en": "Motor vehicles ships and aircraft"
+      }
+    },
+    {
+      "id": "38e59e8b-2641-4e26-ad7e-009555f9915a",
+      "title": "276 Let It Rock Till It Rests - MapKAI - Motor vehicles ships and aircraft - Stability and control",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《木船一正，手先别伸》创作。",
+        "en": "A story-theme song for Wait Until It Stops Rocking."
+      },
+      "style": {
+        "zh": "室内配乐圆舞曲 · 原始歌词",
+        "en": "Chamber soundtrack waltz · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "机动车、船舶与航空器",
+        "en": "Motor vehicles ships and aircraft"
+      }
     }
   ],
   "091": [
@@ -22214,6 +22413,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "材料：玻璃、纸、塑料与木材",
         "en": "Materials glass paper plastic and wood"
+      }
+    },
+    {
+      "id": "8e596442-d784-4552-946c-c60df2d1bc08",
+      "title": "277 Hold That Cart at the Door - MapKAI - Food processing - Hazard Analysis and Critical Control Points",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《门口那辆小车》创作。",
+        "en": "A story-theme song for The Cart at the Door."
+      },
+      "style": {
+        "zh": "美式根源民谣 · 原始歌词",
+        "en": "Americana · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "食品加工",
+        "en": "Food processing"
       }
     }
   ],
@@ -23114,7 +23334,17 @@ const categorySongTopicLabelsZh = {
   "Defense in depth": "纵深防御",
   "Distributed consensus": "分布式共识",
   "Computational complexity": "计算复杂度",
-  "Residence time": "停留时间"
+  "Residence time": "停留时间",
+  "Life-cycle assessment": "生命周期评价",
+  "Source control": "源头控制",
+  "Treatment train": "处理工艺链",
+  "Energy efficiency": "能源效率",
+  "Fail-safe design": "故障安全设计",
+  "Stress and strain": "应力与应变",
+  "Drag and transport efficiency": "阻力与运输效率",
+  "Safety redundancy": "安全冗余",
+  "Stability and control": "稳定性与操纵性",
+  "Hazard Analysis and Critical Control Points": "危害分析与关键控制点"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -23633,6 +23863,36 @@ const categorySongEditionFieldCodes = {
   ],
   "c743ff3a-fc66-49fe-aace-b0f0b08fd64a": [
     "0711"
+  ],
+  "79f2a057-0f0e-483d-8583-7cdb3cfd8b81": [
+    "0712"
+  ],
+  "5325b42b-6229-4c8a-bdd8-b88b910d0489": [
+    "0712"
+  ],
+  "3b6bb6be-a61c-4123-8eba-1e72b14af3f3": [
+    "0712"
+  ],
+  "eea4bb3f-30ee-4578-b222-26327343d81f": [
+    "0713"
+  ],
+  "b80ad03c-063f-45a4-aac3-78ba581cea18": [
+    "0714"
+  ],
+  "46cf45de-332e-461b-ac48-73ec6c0c4bc4": [
+    "0715"
+  ],
+  "31a9ed5b-0073-4937-a12b-4ace5def6921": [
+    "0716"
+  ],
+  "94616444-3abd-465a-881b-a65752516fb7": [
+    "0716"
+  ],
+  "38e59e8b-2641-4e26-ad7e-009555f9915a": [
+    "0716"
+  ],
+  "8e596442-d784-4552-946c-c60df2d1bc08": [
+    "0721"
   ]
 };
 
@@ -26886,7 +27146,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.461").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.462").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
