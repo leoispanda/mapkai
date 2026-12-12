@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.449";
+const appVersion = "0.1.450";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -85,7 +85,7 @@ const activeCategoryPublicEntries = {};
 let storyRatingSummaries = {};
 let storyRatingTopList = [];
 let storyRatingsLoaded = false;
-let storyRatingStatus = "";
+const storyRatingQueues = new Map();
 let publicPreviewCatalogPromise = null;
 let categoryVideoRenderToken = 0;
 let categorySongRenderToken = 0;
@@ -273,7 +273,8 @@ const uiText = {
     ratingNoAverage: "No ratings yet.",
     ratingYourScore: (score) => `Your score: ${score}/5`,
     ratingSaved: "Thanks. Rating saved and synced.",
-    ratingLocalSaved: "Saved locally. Online rating sync is unavailable right now.",
+    ratingPending: "Your score has not synced. Try again.",
+    ratingRetry: "Retry sync",
     ratingSyncing: "Syncing rating...",
     ratingChoose: "Choose a score",
     topRatedEyebrow: "Reader recommendations",
@@ -896,7 +897,8 @@ const uiText = {
     ratingNoAverage: "还没有评分。",
     ratingYourScore: (score) => `你的评分：${score}/5`,
     ratingSaved: "谢谢，评分已保存，人数已同步。",
-    ratingLocalSaved: "已先保存在本地。在线评分同步暂时不可用。",
+    ratingPending: "评分尚未同步，请重试。",
+    ratingRetry: "重试同步",
     ratingSyncing: "正在同步评分...",
     ratingChoose: "选择分数",
     topRatedEyebrow: "读者推荐",
@@ -8982,10 +8984,10 @@ function getLocalStoryRatings() {
   }
 }
 
-function setLocalStoryRating(storyId, rating) {
+function setLocalStoryRating(storyId, rating, pendingId = "") {
   const ratings = getLocalStoryRatings();
   ratings[storyId] = {
-    rating,
+    rating, pendingId,
     updatedAt: new Date().toISOString(),
   };
   browserStorage.setItem(storyRatingsKey, JSON.stringify(ratings));
@@ -9125,7 +9127,8 @@ function getRateableArticleById(storyId) {
 
 function getStoryRatingSummary(storyId) {
   const savedSummary = storyRatingSummaries[storyId];
-  const userRating = getUserStoryRating(storyId);
+  const local = getLocalStoryRatings()[storyId];
+  const userRating = local?.pendingId ? 0 : Number(local?.rating || 0);
   if (savedSummary?.ratingCount) return savedSummary;
   return userRating ? { storyId, averageRating: userRating, ratingCount: 1 } : { storyId, averageRating: 0, ratingCount: 0 };
 }
@@ -9137,6 +9140,7 @@ function formatAverageRating(value) {
 
 function getLocalTopRatedStorySummaries() {
   return Object.entries(getLocalStoryRatings())
+    .filter(([, item]) => !item.pendingId)
     .map(([storyId, item]) => ({
       storyId,
       averageRating: Number(item.rating || 0),
@@ -9162,6 +9166,7 @@ function renderStoryRatingPanel(article) {
   if (!article?.id || (!arePublicArticlesVisible() && !getRateableArticleById(article.id))) return "";
   const summary = getStoryRatingSummary(article.id);
   const userRating = getUserStoryRating(article.id);
+  const ratingStatus = getStoryRatingStatus(article.id);
   const average = formatAverageRating(summary.averageRating);
   const averageText = summary.ratingCount ? t("ratingAverage", average, summary.ratingCount) : t("ratingNoAverage");
   const buttons = [1, 2, 3, 4, 5].map((score) => `
@@ -9180,7 +9185,9 @@ function renderStoryRatingPanel(article) {
         ${buttons}
       </div>
       <p class="story-rating-summary">${escapeHtml(averageText)}${userRating ? ` · ${escapeHtml(t("ratingYourScore", userRating))}` : ""}</p>
-      ${storyRatingStatus ? `<p class="story-rating-status">${escapeHtml(storyRatingStatus)}</p>` : ""}
+      ${ratingStatus ? `<p class="story-rating-status" role="status">${escapeHtml(t(ratingStatus))}
+        ${ratingStatus === "ratingPending" ? `<button type="button" class="button secondary" data-rate-story="${escapeHtml(article.id)}" data-rating-value="${userRating}">${escapeHtml(t("ratingRetry"))}</button>` : ""}
+      </p>` : ""}
     </section>`;
 }
 
@@ -9227,8 +9234,24 @@ function renderTopRatedStories() {
     <div class="top-rated-story-grid">${cards}</div>`;
 }
 
+function storyRatingQueue(storyId) {
+  if (!storyRatingQueues.has(storyId)) storyRatingQueues.set(storyId, { revision: 0, queued: null, running: null, savedAt: "" });
+  return storyRatingQueues.get(storyId);
+}
+
+function getStoryRatingStatus(storyId) {
+  const local = getLocalStoryRatings()[storyId];
+  const queue = storyRatingQueues.get(storyId);
+  if (local?.pendingId) return queue?.running ? "ratingSyncing" : "ratingPending";
+  return queue?.savedAt && queue.savedAt === local?.updatedAt ? "ratingSaved" : "";
+}
+
 async function syncStoryRatingForArticle(storyId) {
   if (!storyId || (!arePublicArticlesVisible() && !getRateableArticleById(storyId))) return false;
+  const queue = storyRatingQueue(storyId);
+  const before = getLocalStoryRatings()[storyId];
+  if (queue.running || before?.pendingId) return false;
+  const revision = ++queue.revision;
   try {
     const query = new URLSearchParams({
       storyId,
@@ -9238,10 +9261,12 @@ async function syncStoryRatingForArticle(storyId) {
     const response = await fetch(`/api/story-ratings?${query}`, { cache: "no-store" });
     if (!response.ok) throw new Error("Story rating API unavailable");
     const data = await response.json();
+    const local = getLocalStoryRatings()[storyId];
+    if (data.ok !== true || queue.revision !== revision || local?.pendingId || local?.updatedAt !== before?.updatedAt) return false;
     (data.summaries || []).forEach(mergeStoryRatingSummary);
     storyRatingTopList = (data.top || []).map(normalizeRatingSummary).filter(Boolean);
     const userRating = Number(data.userRatings?.[storyId] || 0);
-    if (userRating) setLocalStoryRating(storyId, userRating);
+    if (userRating && userRating !== local?.rating) setLocalStoryRating(storyId, userRating);
     return true;
   } catch {
     // The local rating stays visible if the API is not available in development.
@@ -9275,40 +9300,58 @@ async function loadStoryRatingForArticle(storyId) {
   renderTopRatedStories();
 }
 
-async function rateStory(storyId, rating) {
-  const article = getRateableArticleById(storyId);
-  if (!article || !rating) return;
-  setLocalStoryRating(storyId, rating);
-  storyRatingStatus = t("ratingSyncing");
-  renderStoryRatingPanels();
-  renderTopRatedStories();
-
-  try {
-    const response = await fetch("/api/story-ratings", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        storyId,
-        rating,
-        visitorId: getVisitorId(),
-        pagePath: window.location.pathname,
-        language: currentLanguage,
-      }),
-    });
-    if (!response.ok) throw new Error("Story rating API unavailable");
-    const data = await response.json();
-    mergeStoryRatingSummary(data.summary);
-    storyRatingTopList = (data.top || []).map(normalizeRatingSummary).filter(Boolean);
-    if (data.userRating) setLocalStoryRating(storyId, Number(data.userRating));
-    storyRatingStatus = t("ratingSaved");
-    await syncStoryRatingForArticle(storyId);
-  } catch {
-    storyRatingTopList = getLocalTopRatedStorySummaries();
-    storyRatingStatus = t("ratingLocalSaved");
+async function submitStoryRating(queue, change) {
+  const { storyId, rating, visitorId, pagePath, language, pendingId } = change;
+  // A later click in this page or a sibling tab may already have superseded us.
+  const current = () => getLocalStoryRatings()[storyId]?.pendingId === pendingId;
+  if (!current()) return;
+  const response = await fetch("/api/story-ratings", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ storyId, rating, visitorId, pagePath, language }),
+    signal: AbortSignal.timeout(15000),
+  });
+  const data = await response.json();
+  if (!current()) return;
+  if (!response.ok || data.ok !== true || data.userRating !== rating || data.summary?.storyId !== storyId) {
+    throw new Error("Unconfirmed story rating");
   }
+  mergeStoryRatingSummary(data.summary);
+  storyRatingTopList = (data.top || []).map(normalizeRatingSummary).filter(Boolean);
+  setLocalStoryRating(storyId, rating);
+  queue.savedAt = getLocalStoryRatings()[storyId]?.updatedAt;
+}
 
+async function flushStoryRatings(queue) {
+  while (queue.queued) {
+    const change = queue.queued;
+    queue.queued = null;
+    try {
+      const locks = globalThis.navigator?.locks;
+      if (locks) await locks.request(`mapkai-rating:${change.storyId}`, () => submitStoryRating(queue, change));
+      else await submitStoryRating(queue, change);
+    } catch {
+      // The pending id survives a failed write and reload. Retry only on user action.
+    }
+  }
+}
+
+function rateStory(storyId, rating) {
+  if (!getRateableArticleById(storyId) || !Number.isInteger(rating) || rating < 1 || rating > 5) return;
+  const queue = storyRatingQueue(storyId);
+  const pendingId = crypto.randomUUID?.() || `${Date.now()}-${Math.random()}`;
+  queue.revision++;
+  queue.queued = { storyId, rating, visitorId: getVisitorId(), pagePath: window.location.pathname, language: currentLanguage, pendingId };
+  setLocalStoryRating(storyId, rating, pendingId);
+  if (!queue.running) {
+    queue.running = flushStoryRatings(queue).finally(() => {
+      queue.running = null;
+      renderStoryRatingPanels();
+      renderTopRatedStories();
+    });
+  }
   renderStoryRatingPanels();
-  renderTopRatedStories();
+  return queue.running;
 }
 
 function getStoryFieldCodes(story) {
@@ -26382,7 +26425,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.449").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.450").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26702,6 +26745,9 @@ document.addEventListener("click", (event) => {
   if (event.target.closest('.home-page a[href="/explore"]')) sendCourseEvent("homepage_explore_clicked");
 });
 
+window.addEventListener("storage", event => {
+  if (event.key === storyRatingsKey) renderStoryRatingPanels();
+});
 window.addEventListener("popstate", () => goToRoute(normalizeRoute(window.location.pathname), true));
 window.addEventListener("hashchange", () => goToRoute(normalizeRoute(window.location.pathname), true));
 
