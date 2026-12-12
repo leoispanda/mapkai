@@ -19,7 +19,6 @@ const words = {
   draft: ['草稿版本', 'Draft version'], songCollection: ['歌曲', 'Songs'],
   introCollection: ['可读学科导论', 'Readable introductions'], videoCollection: ['学科视频', 'Subject videos'],
   films: ['MV 作品', 'Music video works'], preview: ['含待审预览', 'Includes previews under review'],
-  complete: ['完整课程 · 需课程密码', 'Complete course · Course password required'], openCourse: ['打开课程入口 ↗', 'Open the course entrance ↗'],
   noVideos: ['视频目录暂时无法核实，相关数量与状态灯保持“待核实”。稍后重新打开此页可再次读取。', 'The video directory could not be verified. Its counts and lights remain unverified. Reopen this page to try again.'],
   liveVideos: ['视频状态来自当前公开目录；待审预览并不代表完整审核通过。', 'Video availability follows the current public directory. A preview is not a full review approval.'],
   catalogFailure: ['内容目录暂时无法载入，请稍后重新打开。', 'The content directory could not be loaded. Please reopen this page later.'],
@@ -267,11 +266,6 @@ function renderCounts() {
   $('collection-counts').innerHTML = stats.map(([href,n,title,note],i) => `<a class="overview-stat" href="${href}" title="${esc(`${title} · ${note}`)}" aria-label="${esc(`${n} ${title} · ${note}`)}"><strong>${esc(n)}</strong><span>${esc(shortTitles[i])}</span><small>${esc(note)}</small></a>`).join('');
   $('coverage').textContent = zh ? `${catalog.categories.length} 个学科大类 · ${catalog.categories.flatMap(c => c.fields).length} 个小学科 · 每科 3 个故事` : `${catalog.categories.length} subjects · ${catalog.categories.flatMap(c => c.fields).length} fields · 3 stories per field`;
 }
-function renderCourse() {
-  const c = catalog.course;
-  const href = zh ? '/zh/learning/corporate-finance' : '/learning/corporate-finance';
-  $('course').innerHTML = `<div><p>${esc(t('complete'))}</p><h2 id="course-title">${esc(pick(c.title))}</h2><p>${esc(zh ? `${c.lessons.length} 天 · 中英文 · ${c.videoCount} 部视频＋${c.podcastCount} 段播客（含总览）` : `${c.lessons.length} days · Chinese & English · ${c.videoCount} videos + ${c.podcastCount} podcasts, including orientation`)}</p></div><a class="button secondary" href="${href}">${esc(t('openCourse'))}</a><div class="course-days">${c.lessons.map(l => `<a href="${href}/day-${l.day}">Day ${l.day} · ${esc(pick(l.title))}</a>`).join('')}</div>`;
-}
 function renderSongs() {
   const songs = catalog.songs.filter(song => songMatches(song));
   $('song-count').textContent = zh ? `${songs.length} / ${catalog.songs.length} 首可听` : `${songs.length} / ${catalog.songs.length} available recordings`;
@@ -295,7 +289,7 @@ async function initialize() {
     const navigation=$('map-navigation'),navigationToggle=$('map-nav-toggle');
     navigationToggle.addEventListener('click',()=>{navigation.open=!navigation.open;navigationToggle.setAttribute('aria-expanded',String(navigation.open));});
     navigation.addEventListener('toggle',()=>navigationToggle.setAttribute('aria-expanded',String(navigation.open)));
-    renderCounts(); renderCourse(); renderTree(true); renderSongs();
+    renderCounts(); renderTree(true); renderSongs();
     const params = new URLSearchParams(location.search);
     const initialStory = params.get('story');
     const initialField = params.get('field');

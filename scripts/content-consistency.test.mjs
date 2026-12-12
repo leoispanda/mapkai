@@ -5,6 +5,7 @@ import test from 'node:test';
 import vm from 'node:vm';
 import shares from '../functions/_shared/article-share-data.js';
 import { articleShareMeta } from '../functions/_shared/article-share.js';
+import { onRequest } from '../functions/_middleware.js';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const directory = JSON.parse(read('public/toolbox/overview/catalog.json'));
@@ -180,5 +181,30 @@ test('initial article HTML uses the reader title, canonical URL and social previ
     assert.equal(values.get('link[rel="canonical"]:href'), url.href);
     assert.equal(values.get('meta[property="og:url"]:content'), url.href);
     assert.equal(values.get('html:lang'), lang === 'zh' ? 'zh-CN' : 'en');
+  }
+});
+
+test('the retired course is absent from the directory and all overview entry points', () => {
+  assert.equal(Object.hasOwn(directory, 'course'), false);
+  for (const file of ['app.js', 'index.html', 'en/index.html', 'zh/index.html']) {
+    assert.doesNotMatch(read('public/toolbox/overview/' + file), /corporate-finance|id="course"|renderCourse|catalog\.course/, file);
+  }
+});
+
+test('both retired course entrances and ten lessons stay gone while current resources remain available', async () => {
+  for (const prefix of ['', '/zh']) {
+    for (const suffix of ['', '/day-1', '/day-2', '/day-3', '/day-4', '/day-5']) {
+      const path = prefix + '/learning/corporate-finance' + suffix;
+      const response = await onRequest({
+        request: new Request('https://www.mapkai.com' + path),
+        next() { assert.fail('Unexpected fallthrough for ' + path); },
+      });
+      assert.equal(response.status, 410, path);
+    }
+  }
+  for (const path of ['/learning/emba/fd-context-storyflow/', '/toolbox/', '/fields/0412-finance-banking-and-insurance']) {
+    const expected = new Response('Live');
+    const actual = await onRequest({ request: new Request('https://www.mapkai.com' + path), next: () => expected });
+    assert.equal(actual, expected, path);
   }
 });

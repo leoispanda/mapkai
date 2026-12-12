@@ -10,10 +10,16 @@ The locally served, pinned D3 7.9.0 bundle (`vendor/`, ISC licence included) pro
 
 For resource markers, green means available, red means needed, and hollow grey dashed means unverified. For individual story circles, available current material is green and available earlier material is yellow; missing material stays red regardless of version. All six markers remain present for every field. The story resource indicator reports availability, while the three individual circles carry version colour. Detail-panel circles follow the same colour rule, and full version information remains in accessible labels.
 
-Prepared drafts are labelled separately from readable articles; hidden story bodies are not exported or linked. Shared group songs, recordings, creative video versions and quality options remain separate counts. The Corporate Finance entrance retains the existing EMBA password gate.
+Prepared drafts are labelled separately from readable articles; hidden story bodies are not exported or linked. Shared group songs, recordings, creative video versions and quality options remain separate counts. Retired courses are excluded from this directory. The server continues to return HTTP 410 for their former URLs.
 
 `scripts/build-content-overview.mjs` derives title-only metadata from the canonical taxonomy, story visibility gate and song catalogue. The page refreshes songs from the current public static song catalogue and reads the existing public subject-video catalogue and music-video projection. Failed video reads remain unverified and video-dependent filters stay disabled. No media bytes or private factory records are exported.
 
 Search covers both languages, concepts and song names. Filters cover all fields, complete resource sets, missing music/video, available videos/shared songs and earlier story versions. The optional subjects-only view is temporary; reset and reload restore the complete 80-field atlas. Explanatory notes sit below the map in an expandable legend.
 
 `node scripts/build-content-overview.mjs` rebuilds this directory alone. Full Toolbox/public UI builds include it automatically and copy an explicit public-file allowlist.
+
+After a story release, rebuild the overview and article previews from the same revision and verify both against the public reader before committing.
+
+    node scripts/build-content-overview.mjs
+    node scripts/build-article-share.mjs
+    node --test scripts/content-consistency.test.mjs scripts/content-share.test.mjs scripts/retired-courses.test.mjs
