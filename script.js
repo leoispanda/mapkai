@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.435";
+const appVersion = "0.1.436";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -27,10 +27,57 @@ const navToggle = document.querySelector(".nav-toggle");
 const navPanel = document.querySelector(".nav-panel");
 const supportedLanguages = ["en", "zh"];
 const supportedThemes = ["light", "dark"];
+function createBrowserStorage(openStorage) {
+  const values = new Map();
+  const fallbackKeys = new Set();
+
+  function write(key, value) {
+    values.set(key, value);
+    try {
+      const storage = openStorage();
+      if (value === null) storage.removeItem(key);
+      else storage.setItem(key, value);
+      fallbackKeys.delete(key);
+      return true;
+    } catch {
+      fallbackKeys.add(key);
+      return false;
+    }
+  }
+
+  return {
+    readItem(key) {
+      if (!fallbackKeys.has(key)) {
+        try {
+          const value = openStorage().getItem(key);
+          values.set(key, value);
+          return { value, persistent: true };
+        } catch {
+          // A denied read can be retried if the browser restores access.
+        }
+      }
+      return { value: values.get(key) ?? null, persistent: false };
+    },
+    getItem(key) { return this.readItem(key).value; },
+    setItem(key, value) { return write(key, String(value)); },
+    removeItem(key) { return write(key, null); },
+    hasFallback(key) { return fallbackKeys.has(key); },
+    getPersistedItem(key) { return openStorage().getItem(key); },
+    forgetFallback(key) { fallbackKeys.delete(key); },
+  };
+}
+
+const browserStorage = createBrowserStorage(() => globalThis.localStorage);
+const browserSessionStorage = createBrowserStorage(() => globalThis.sessionStorage);
 const requestedLanguage = new URLSearchParams(location.search).get('lang');
-let currentLanguage = supportedLanguages.includes(requestedLanguage) ? requestedLanguage : supportedLanguages.includes(localStorage.getItem(languageKey)) ? localStorage.getItem(languageKey) : "en";
-if (supportedLanguages.includes(requestedLanguage)) localStorage.setItem(languageKey, requestedLanguage);
-let currentTheme = supportedThemes.includes(localStorage.getItem(themeKey)) ? localStorage.getItem(themeKey) : "light";
+const storedLanguage = browserStorage.getItem(languageKey);
+const storedTheme = browserStorage.getItem(themeKey);
+let currentLanguage = supportedLanguages.includes(requestedLanguage) ? requestedLanguage
+  : supportedLanguages.includes(storedLanguage) ? storedLanguage : "en";
+if (supportedLanguages.includes(requestedLanguage) && requestedLanguage !== storedLanguage) {
+  browserStorage.setItem(languageKey, requestedLanguage);
+}
+let currentTheme = supportedThemes.includes(storedTheme) ? storedTheme : "light";
 let lastVisitStats = null;
 const activeCategorySubmodules = {};
 const activeCategoryFields = {};
@@ -8545,7 +8592,7 @@ function getPublishedStories() {
 
 function getFounderStories() {
   try {
-    const stored = JSON.parse(localStorage.getItem(founderStoriesKey) || "[]");
+    const stored = JSON.parse(browserStorage.getItem(founderStoriesKey) || "[]");
     return Array.isArray(stored) ? stored.filter((story) => story && typeof story === "object") : [];
   } catch {
     return [];
@@ -8654,7 +8701,7 @@ function getHiddenStoriesRedirectRoute(route) {
 }
 
 function saveFounderStories(nextStories) {
-  localStorage.setItem(founderStoriesKey, JSON.stringify(nextStories));
+  browserStorage.setItem(founderStoriesKey, JSON.stringify(nextStories));
 }
 
 function getStoryTitle(story) {
@@ -8888,7 +8935,7 @@ function mergeStoryRatingSummary(summary) {
 
 function getLocalStoryRatings() {
   try {
-    const stored = JSON.parse(localStorage.getItem(storyRatingsKey) || "{}");
+    const stored = JSON.parse(browserStorage.getItem(storyRatingsKey) || "{}");
     return stored && typeof stored === "object" && !Array.isArray(stored) ? stored : {};
   } catch {
     return {};
@@ -8901,7 +8948,7 @@ function setLocalStoryRating(storyId, rating) {
     rating,
     updatedAt: new Date().toISOString(),
   };
-  localStorage.setItem(storyRatingsKey, JSON.stringify(ratings));
+  browserStorage.setItem(storyRatingsKey, JSON.stringify(ratings));
 }
 
 function getUserStoryRating(storyId) {
@@ -11893,7 +11940,7 @@ let lensResultGenerated = false;
 let lensPromptCopied = false;
 let founderMessages = [];
 let founderMessageStatus = { state: "idle", loaded: 0, detail: "" };
-let founderConsoleTab = localStorage.getItem(founderConsoleTabKey) || "messages";
+let founderConsoleTab = browserStorage.getItem(founderConsoleTabKey) || "messages";
 let storyStudioInput = "";
 let storyStudioValidation = null;
 let pdcState = createPdcBaseState();
@@ -12604,7 +12651,7 @@ async function handleContactSubmit(event) {
       throw new Error(data.error || `Message submit failed with HTTP ${response.status}`);
     }
     status.textContent = t("messageSaved");
-    localStorage.removeItem(messageBoardKey);
+    browserStorage.removeItem(messageBoardKey);
     form.reset();
     if (document.body.classList.contains("founder-mode")) {
       loadFounderMessages();
@@ -12621,7 +12668,7 @@ function isValidContactEmail(value) {
 
 function getMessageBoardEntries() {
   try {
-    const entries = JSON.parse(localStorage.getItem(messageBoardKey) || "[]");
+    const entries = JSON.parse(browserStorage.getItem(messageBoardKey) || "[]");
     return Array.isArray(entries) ? entries.filter((entry) => entry?.message) : [];
   } catch {
     return [];
@@ -15313,14 +15360,14 @@ function applyTheme() {
 function setTheme(theme) {
   if (!supportedThemes.includes(theme)) return;
   currentTheme = theme;
-  localStorage.setItem(themeKey, theme);
+  browserStorage.setItem(themeKey, theme);
   applyTheme();
 }
 
 function setLanguage(language) {
   if (!supportedLanguages.includes(language)) return;
   currentLanguage = language;
-  localStorage.setItem(languageKey, language);
+  browserStorage.setItem(languageKey, language);
   const url = new URL(location.href);
   url.searchParams.set('lang', language);
   history.replaceState(history.state, '', url.pathname + url.search + url.hash);
@@ -17722,7 +17769,7 @@ function saveMapChallengeProgress() {
       }])),
       history: mapChallengeHistory,
     };
-    localStorage.setItem(mapChallengeKey, JSON.stringify(payload));
+    browserStorage.setItem(mapChallengeKey, JSON.stringify(payload));
   } catch (error) {
     // A full or locked storage must not break the map.
   }
@@ -17731,7 +17778,7 @@ function saveMapChallengeProgress() {
 function loadMapChallengeProgress() {
   let saved = null;
   try {
-    saved = JSON.parse(localStorage.getItem(mapChallengeKey) || "null");
+    saved = JSON.parse(browserStorage.getItem(mapChallengeKey) || "null");
   } catch (error) {
     saved = null;
   }
@@ -26564,7 +26611,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.435").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.436").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26750,7 +26797,7 @@ document.addEventListener("click", (event) => {
   const consoleTab = event.target.closest("[data-founder-console-tab]");
   if (consoleTab) {
     founderConsoleTab = consoleTab.dataset.founderConsoleTab;
-    localStorage.setItem(founderConsoleTabKey, founderConsoleTab);
+    browserStorage.setItem(founderConsoleTabKey, founderConsoleTab);
     renderFounderConsole();
     return;
   }
@@ -26928,10 +26975,10 @@ function setFounderMode(enabled) {
     founderToggle.setAttribute("aria-pressed", String(enabled));
   }
   if (enabled) {
-    localStorage.setItem(founderModeKey, "true");
+    browserStorage.setItem(founderModeKey, "true");
   } else {
-    localStorage.removeItem(founderModeKey);
-    sessionStorage.removeItem(pdcFounderAccessSessionKey);
+    browserStorage.removeItem(founderModeKey);
+    browserSessionStorage.removeItem(pdcFounderAccessSessionKey);
   }
   renderMessageBoards();
   if (enabled && !document.body.classList.contains("pdc-public-route")) {
@@ -26952,7 +26999,7 @@ function setFounderMode(enabled) {
 }
 
 function isFounderMode() {
-  return localStorage.getItem(founderModeKey) === "true";
+  return browserStorage.getItem(founderModeKey) === "true";
 }
 
 function exitFounderMode() {
@@ -26961,10 +27008,10 @@ function exitFounderMode() {
 }
 
 function getVisitorId() {
-  let visitorId = localStorage.getItem(visitorIdKey);
+  let visitorId = browserStorage.getItem(visitorIdKey);
   if (!visitorId) {
     visitorId = crypto.randomUUID ? crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-    localStorage.setItem(visitorIdKey, visitorId);
+    browserStorage.setItem(visitorIdKey, visitorId);
   }
   return visitorId;
 }
