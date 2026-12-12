@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.444";
+const appVersion = "0.1.445";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -436,7 +436,7 @@ const uiText = {
     mapLensAction: "Try Lens Explore",
     mapChallengeEyebrow: "Map Challenge",
     mapChallengeTitle: "Open the knowledge map.",
-    mapChallengeCopy: "Answer challenge questions from the original MapKAI question bank. Correct answers gradually reveal snowy mountains, land, and green oases.",
+    mapChallengeCopy: "Answer questions to reveal snowy mountains, land, and green oases. These levels reflect your first answers in this round.",
     mapChallengeViewMap: "View Map",
     mapChallengeProgress: (current, total, subject) => `Question ${current}/${total} · ${subject}`,
     mapChallengeCompleteTitle: "Challenge complete.",
@@ -1054,7 +1054,7 @@ const uiText = {
     mapLensAction: "试试视角探索",
     mapChallengeEyebrow: "地图挑战",
     mapChallengeTitle: "开启你的知识地图。",
-    mapChallengeCopy: "回答 MapKAI 原始题库里的挑战题。答对后，雪山、大陆和绿洲会逐步显现。",
+    mapChallengeCopy: "答对后，雪山、大陆和绿洲会逐步显现。地图显示本轮首次作答的表现。",
     mapChallengeViewMap: "查看地图",
     mapChallengeProgress: (current, total, subject) => `第 ${current}/${total} 题 · ${subject}`,
     mapChallengeCompleteTitle: "挑战完成。",
@@ -16593,8 +16593,11 @@ function isSubjectComplete(subjectCode) {
   return Boolean(questionBank[subjectCode]) && !getCurrentQuestion(subjectCode);
 }
 
+// Replaced only in an isolated build by scripts/build-question-preview.mjs.
+const questionPreview = null;
+
 function getAllChallengeQuestions() {
-  return mapkaiKnowledgeLensQuestionsV1.map((question) => ({ subjectCode: question.subject || "00", question }));
+  return (questionPreview?.explore || mapkaiKnowledgeLensQuestionsV1).map((question) => ({ subjectCode: question.subject || "00", question }));
 }
 
 function getTotalQuestionCount() {
@@ -17471,7 +17474,7 @@ function syncMapChallengeProgress(subjectCode) {
   });
 }
 
-const mapBankVersion = "v1";
+const mapBankVersion = questionPreview?.map ? questionPreview.version : "v1";
 let mapStore;
 let mapRound;
 let mapLoadFailed = false;
@@ -17483,7 +17486,7 @@ async function loadMapChallengeProgress(action) {
     let locks;
     try { locks = navigator.locks; } catch { /* Continue without persistent writes. */ }
     mapStore ||= createMapProgressStore({
-      questions: Object.values(questionBank).flatMap(subject => subject.questions),
+      questions: questionPreview?.map || Object.values(questionBank).flatMap(subject => subject.questions),
       bankVersion: mapBankVersion, storage: browserStorage, locks, shuffle: shuffleQuestions,
     });
     const result = await mapStore.dispatch(action);
@@ -26286,7 +26289,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.444").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.445").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
