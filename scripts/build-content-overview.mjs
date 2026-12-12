@@ -16,6 +16,17 @@ const origins = literal('subjectIntroStoriesZh20260628', 'array');
 const fieldLabels = literal('publicFieldLabels');
 const categorySongs = literal('categorySongTracks');
 const groupSongs = literal('categoryGroupSongTracks');
+// Evaluate the reader's actual placement function with only its catalog inputs.
+// Group assignments alone do not describe the buttons on each field page.
+const readerPlacement = source.match(/^function getFieldSongs\(field\) \{[\s\S]*?^\}/m);
+if (!readerPlacement) throw new Error('Missing reader song placement rule');
+const getFieldSongs = vm.runInNewContext(`(${readerPlacement[0]})`, {
+  categorySongTracks: categorySongs, categoryGroupSongTracks: groupSongs,
+  categoryGroupSongEditions: literal('categoryGroupSongEditions'),
+  categorySongFieldCodes: literal('categorySongFieldCodes'),
+  categoryGroupSongFieldCodes: literal('categoryGroupSongFieldCodes'),
+  categorySongEditionFieldCodes: literal('categorySongEditionFieldCodes'),
+}, { timeout: 3000 });
 const topicLabels = literal('categorySongTopicLabelsZh');
 const visibility = literal('publicContentVisibility');
 const rebuilt = source.match(/const rebuiltSubjectIntroCategoryCodes = new Set\((\[[\s\S]*?\])\);/);
@@ -40,9 +51,13 @@ const built = categories.map(category => {
       ready: story.status === 'approved', public: Boolean((visibility.articles || isFieldCoreFable(story)) && story.status === 'approved'), newer: Boolean(story.module && story.moduleZh),
     }));
     if (stories.length !== 3) throw new Error(`Expected three stories for ${code}`);
-    const songId = groupSongs[group.code]?.id || null;
-    if (songId && !songIds.has(songId)) throw new Error(`Missing shared song for ${code}`);
-    return { code, title: { zh: fieldLabels.zh[code] || titleZh || title, en: title }, slug: `${code}-${slug(title)}`, group: group.code, songId, stories };
+    const groupSongId = groupSongs[group.code]?.id || null;
+    if (groupSongId && !songIds.has(groupSongId)) throw new Error(`Missing shared song for ${code}`);
+    const fieldSongIds = getFieldSongs({ code }).map(song => song.id);
+    if (new Set(fieldSongIds).size !== fieldSongIds.length || fieldSongIds.some(id => !songIds.has(id))) {
+      throw new Error(`Missing or duplicate reader song for ${code}`);
+    }
+    return { code, title: { zh: fieldLabels.zh[code] || titleZh || title, en: title }, slug: `${code}-${slug(title)}`, group: group.code, groupSongId, fieldSongIds, stories };
   }));
   const songId = categorySongs[category.code]?.id || null;
   if (songId && !songIds.has(songId)) throw new Error(`Missing subject song ${category.code}`);
@@ -81,3 +96,4 @@ await writeFile(new URL('index.html', target), localized(template, 'en'));
 await writeFile(new URL('en/index.html', target), localized(template, 'en'));
 await writeFile(new URL('zh/index.html', target), localized(template, 'zh'));
 console.log(`Built content overview: ${built.length} subjects, ${fields.length} fields, ${stories.length} stories and ${songs.length} songs.`);
+console.log(`Music coverage: ${fields.filter(f => f.fieldSongIds.length).length} field pages with songs, ${fields.filter(f => f.groupSongId).length} fields with a group song.`);

@@ -68,7 +68,7 @@
   "红灯：待补": "Red: resource needed",
   "灰色虚线：待核实": "Grey dashed: not yet verified",
   "80科完整全景 · 点击学科放大": "All 80 fields · Select a subject to zoom",
-  "音乐含分组共享歌曲": "Music includes shared group songs",
+  "音乐灯按学科页实际歌曲入口统计，分组共享曲单独计数": "Music lights count songs on field pages. Group songs are counted separately.",
   "以MapKAI为中心向四周发散，默认完整显示80个小学科、所有资源灯和三个故事的新旧标记。点击学科放大看细节，回到全图恢复完整脉络。已有资源为绿色，待补为红色；版本用无底框文字标注。支持拖动、滚轮和双指缩放。": "A radial map with MapKAI at its centre. The initial view shows all 80 fields, every resource light and three individual story versions. Select a subject to zoom into its details; Show all restores the complete atlas. Green means available and red means needed. Version labels use plain text without coloured boxes. Drag to pan and scroll or pinch to zoom.",
   "音乐 / 视频 / 故事": "Music / Video / Stories",
   "音 / 视 / 故": "M / V / S",

@@ -296,3 +296,49 @@ test('the four published music videos play on their exact story pages in both la
     }
   }
 });
+
+test('every overview field lists the same recordings as the actual bilingual field buttons', async () => {
+  const overview = JSON.parse(await readFile(new URL('../public/toolbox/overview/catalog.json', import.meta.url), 'utf8'));
+  const listed = overview.categories.flatMap(category => category.fields);
+  assert.equal(listed.length, 80);
+  const app = await readFile(new URL('../public/toolbox/overview/app.js', import.meta.url), 'utf8');
+  const boundary = app.indexOf('async function initialize()');
+  assert.ok(boundary > 0);
+  for (const language of ['zh', 'en']) {
+    const reader = harness(language);
+    const context = vm.createContext({ document: { documentElement: { lang: language } }, overview });
+    vm.runInContext(app.slice(0, boundary).replace('export function videoIndex', 'function videoIndex')
+      + '\ncatalog = overview; songsById = new Map(overview.songs.map(song => [song.id, song]));', context);
+    for (const field of listed) {
+      const expected = Array.from(reader.render(field.code).matchAll(/data-category-song-id="([^"]+)"/g), match => match[1]);
+      assert.deepEqual(field.fieldSongIds, expected, field.code);
+      assert.equal(field.groupSongId, tracks.categoryGroupSongTracks[field.group]?.id || null, field.code);
+      const html = context.renderFieldMusic(field);
+      const links = Array.from(html.matchAll(/href="\/share\/song\/([^?"]+)\?lang=(zh|en)"/g), match => match[1]);
+      assert.deepEqual(links, expected, field.code);
+      assert.equal(context.graphSignals(field, true)[0].ready, expected.length > 0, field.code);
+      for (const [filter, expectedMatch] of [['music', expected.length > 0], ['missing-music', !expected.length], ['shared-music', Boolean(field.groupSongId)]]) {
+        vm.runInContext(`filter = '${filter}'`, context);
+        assert.equal(context.passesFilter(field), expectedMatch, field.code + ' ' + filter);
+      }
+    }
+    const example = listed.find(field => field.groupSongId && !field.fieldSongIds.length);
+    if (example) {
+      const shared = context.groupSong(example);
+      context.term = shared.title.toLowerCase();
+      vm.runInContext("query = term; filter = 'shared-music'", context);
+      assert.equal(context.fieldMatches(example), true);
+      vm.runInContext("filter = 'music'", context);
+      assert.equal(context.fieldMatches(example), false);
+    }
+    const field = listed.find(item => item.fieldSongIds.length);
+    context.sample = field;
+    vm.runInContext("query = fieldSongs(sample)[0].title.toLowerCase()", context);
+    assert.equal(context.fieldMatches(field), true);
+    vm.runInContext('for (const id of sample.fieldSongIds) songsById.delete(id)', context);
+    assert.equal(context.hasFieldMusic(field), false);
+    assert.doesNotMatch(context.renderFieldMusic(field), /href=/);
+    const legacy = { ...field, fieldSongIds: undefined, songId: field.groupSongId, groupSongId: undefined };
+    assert.equal(context.graphSignals(legacy, true)[0].ready, undefined);
+  }
+});

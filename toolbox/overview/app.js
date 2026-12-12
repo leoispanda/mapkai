@@ -14,7 +14,7 @@ const words = {
   openMap: ['知识地图', 'Knowledge map'],
   watch: ['看总览视频', 'Watch overview'], listen: ['听主题歌', 'Play theme song'],
   openField: ['进入小学科', 'Open field'], watchField: ['观看视频', 'Watch video'],
-  read: ['阅读故事', 'Read story'], listenShared: ['听共享歌曲', 'Play shared song'],
+  read: ['阅读故事', 'Read story'], fieldMusic: ['学科页歌曲', 'Field songs'],
   prepared: ['故事稿已备', 'Story drafts ready'], open: ['可阅读', 'Open for reading'],
   draft: ['草稿版本', 'Draft version'], songCollection: ['歌曲', 'Songs'],
   introCollection: ['可读学科导论', 'Readable introductions'], videoCollection: ['学科视频', 'Subject videos'],
@@ -52,22 +52,31 @@ export function videoIndex(payload) {
   return output;
 }
 function videoFor(item) { return videos === null ? undefined : videos.get(item.title.en) || null; }
+// Older cached catalogs only recorded the group song. Keep that information
+// separate and show unknown placement until field IDs are available.
+function groupSong(field) { return songsById.get(field.groupSongId ?? field.songId); }
+function fieldSongs(field) {
+  return Array.isArray(field.fieldSongIds) ? field.fieldSongIds.map(id => songsById.get(id)).filter(Boolean) : [];
+}
+function hasFieldMusic(field) { return Array.isArray(field.fieldSongIds) ? fieldSongs(field).length > 0 : undefined; }
 function fieldScore(field) {
-  const v = videoFor(field);
-  return v === undefined ? null : Number(songsById.has(field.songId)) + Number(Boolean(v)) + Number(field.stories.some(s => s.ready));
+  const v = videoFor(field), music = hasFieldMusic(field);
+  return v === undefined || music === undefined ? null : Number(music) + Number(Boolean(v)) + Number(field.stories.some(s => s.ready));
 }
 function songAnchor(id, label) { return anchor(`/share/song/${id}`, label); }
 function watchAnchor(video, label) { return video ? anchor(`/share/video/${video.slug}`, label) : `<span>${esc(video === undefined ? (zh?'视频待核实':'Video unverified') : (zh?'视频待补':'Video needed'))}</span>`; }
 function matches(...values) { return !query || values.flat(Infinity).filter(Boolean).join(' ').toLocaleLowerCase().includes(query); }
-function songMatches(song) { return song && matches(song.title, song.subject, Object.values(song.concept)); }
+function songMatches(song) { return song && matches(song.number, song.title, song.subject, Object.values(song.concept)); }
 function fieldMatches(field) {
-  return matches(Object.values(field.title), field.stories.flatMap(s => [...Object.values(s.title), ...Object.values(s.concept)])) || Boolean(query && songMatches(songsById.get(field.songId)));
+  if (matches(field.code, Object.values(field.title), field.stories.flatMap(s => [...Object.values(s.title), ...Object.values(s.concept)]))) return true;
+  return filter === 'shared-music' ? Boolean(songMatches(groupSong(field))) : fieldSongs(field).some(songMatches);
 }
 function passesFilter(field) {
   if (filter === 'complete') return fieldScore(field) === null || fieldScore(field) === 3;
   if (filter === 'video') return videoFor(field) !== null;
-  if (filter === 'music') return songsById.has(field.songId);
-  if (filter === 'missing-music') return !songsById.has(field.songId);
+  if (filter === 'music') return hasFieldMusic(field) === true;
+  if (filter === 'missing-music') return hasFieldMusic(field) === false;
+  if (filter === 'shared-music') return Boolean(groupSong(field));
   if (filter === 'missing-video') return videoFor(field) === null;
   if (filter === 'older') return field.stories.some(story => !story.newer);
   return true;
@@ -75,9 +84,17 @@ function passesFilter(field) {
 function graphSignal(ready, label, shared = false) {
   return {ready, shared, label:`${label}: ${ready === undefined ? t('unknown') : ready ? t('ready') : t('missing')}${shared ? ` · ${t('shared')}` : ''}`};
 }
-function graphSignals(item, stories, shared = false) {
-  const song = songsById.get(item.songId), video = videoFor(item);
-  return [graphSignal(Boolean(song),t('music'),shared&&Boolean(song)),graphSignal(video===undefined?undefined:Boolean(video),t('video')),graphSignal(stories,t('stories'))];
+function graphSignals(field, stories) {
+  const songs = fieldSongs(field), video = videoFor(field);
+  const usesShared = songs.some(song => song.id === groupSong(field)?.id);
+  return [graphSignal(hasFieldMusic(field),t('fieldMusic'),usesShared),graphSignal(video===undefined?undefined:Boolean(video),t('video')),graphSignal(stories,t('stories'))];
+}
+function renderFieldMusic(field) {
+  const songs = fieldSongs(field), shared = groupSong(field);
+  const status = hasFieldMusic(field) === undefined ? t('unknown') : songs.length || (zh ? '暂无歌曲' : 'No songs');
+  const links = songs.map(song => songAnchor(song.id, `${song.number} ${song.title}`)).join('');
+  return `<p>${esc(t('fieldMusic'))} · ${esc(status)}</p><div class="overview-resource-links">${links}</div>
+    <p>${esc(t('shared'))} · ${esc(shared ? `${shared.number} ${shared.title}` : t('missing'))}</p>`;
 }
 function resetMap() {
   query='';filter='all';expandedAll=true;selected='root';expandedFields.clear();
@@ -130,9 +147,9 @@ function renderSelection(node) {
   }else if(node.kind==='field'){
     const category=node.category||catalog.categories.find(c=>c.fields.some(f=>f.code===item.code));
     titleHref=`/fields/${item.slug}`;
-    links=[anchor(`/fields/${item.slug}`,t('openField')),category?anchor(`/categories/${category.code}`,t('openSubject')):'',category?anchor(`/map?subject=${category.code}`,t('openMap')):'',watchAnchor(videoFor(item),t('watchField')),songsById.has(item.songId)?songAnchor(item.songId,t('listenShared')):`<span>${esc(zh?'音乐待补':'Music needed')}</span>`];
+    links=[anchor(`/fields/${item.slug}`,t('openField')),category?anchor(`/categories/${category.code}`,t('openSubject')):'',category?anchor(`/map?subject=${category.code}`,t('openMap')):'',watchAnchor(videoFor(item),t('watchField'))];
     note=zh?'点击下方小故事可直接进入阅读':'Select any story below to read directly';
-    stories=`<div class="selection-stories">${item.stories.map((story,i)=>renderStoryEntry(story,i)).join('')}</div>`;
+    stories=`<div class="selection-stories">${item.stories.map((story,i)=>renderStoryEntry(story,i)).join('')}</div>${renderFieldMusic(item)}`;
   }else{
     const category=catalog.categories.find(c=>c.fields.some(f=>f.stories.some(s=>s.id===item.id)));
     const field=category?.fields.find(f=>f.stories.some(s=>s.id===item.id));
@@ -147,19 +164,27 @@ function renderSelection(node) {
   $('map-selection').hidden=false;
 }
 function availability(field) {
-  const video=videoFor(field),music=songsById.has(field.songId),stories=field.stories.some(s=>s.ready);
+  const video=videoFor(field),music=hasFieldMusic(field),stories=field.stories.some(s=>s.ready);
   if(music&&video&&stories)return zh?'✓ 大满贯':'✓ All three ready';
   const missing=[];
-  if(!music)missing.push(zh?'缺音乐':'Music needed');
+  if(music===undefined)missing.push(zh?'歌曲待核实':'Songs unverified');else if(!music)missing.push(zh?'学科页无歌':'No field songs');
   if(video===undefined)missing.push(zh?'视频待核实':'Video unverified');else if(!video)missing.push(zh?'缺视频':'Video needed');
   if(!stories)missing.push(zh?'缺故事':'Stories needed');
   return missing.join(' · ');
 }
 function renderFilters() {
   const fields=catalog.categories.flatMap(c=>c.fields);
-  const options=[['all',zh?'全部':'All',fields.length,false],['complete',zh?'大满贯':'All three',videos===null?'—':fields.filter(f=>fieldScore(f)===3).length,videos===null],
-    ['missing-music',zh?'缺音乐':'Music needed',fields.filter(f=>!songsById.has(f.songId)).length,false],['missing-video',zh?'缺视频':'Video needed',videos===null?'—':fields.filter(f=>videoFor(f)===null).length,videos===null],
-    ['video',zh?'有视频':'With video',videos===null?'—':fields.filter(f=>videoFor(f)).length,videos===null],['music',zh?'有共享歌':'Shared song',fields.filter(f=>songsById.has(f.songId)).length,false],['older',zh?'含较早故事的学科':'Fields with earlier stories',fields.filter(f=>f.stories.some(story=>!story.newer)).length,false]];
+  const unknown = fields.some(field => hasFieldMusic(field) === undefined);
+  const options = [
+    ['all',zh?'全部':'All',fields.length,false],
+    ['complete',zh?'大满贯':'All three',videos===null || unknown?'—':fields.filter(f=>fieldScore(f)===3).length,videos===null || unknown],
+    ['missing-music',zh?'学科页无歌':'No field songs',unknown?'—':fields.filter(f=>!hasFieldMusic(f)).length,unknown],
+    ['missing-video',zh?'缺视频':'Video needed',videos===null?'—':fields.filter(f=>videoFor(f)===null).length,videos===null],
+    ['video',zh?'有视频':'With video',videos===null?'—':fields.filter(f=>videoFor(f)).length,videos===null],
+    ['music',zh?'学科页有歌':'With field songs',unknown?'—':fields.filter(hasFieldMusic).length,unknown],
+    ['shared-music',zh?'分组有共享曲':'With group song',fields.filter(groupSong).length,false],
+    ['older',zh?'含较早故事的学科':'Fields with earlier stories',fields.filter(f=>f.stories.some(story=>!story.newer)).length,false],
+  ];
   if(!$('overview-filters').children.length)$('overview-filters').innerHTML=options.map(([value])=>`<button type="button" data-filter="${value}"><span></span><strong></strong></button>`).join('');
   for(const [value,label,count,disabled]of options){const button=$('overview-filters').querySelector(`[data-filter="${value}"]`);button.querySelector('span').textContent=label;button.querySelector('strong').textContent=count;button.disabled=disabled;button.setAttribute('aria-pressed',String(filter===value));}
 }
@@ -171,8 +196,7 @@ function renderTree() {
   const categories = [], allNodes = [root];
   let matchedFieldCount = 0;
   for (const category of catalog.categories) {
-    const song = songsById.get(category.songId);
-    const categoryMatch = matches(Object.values(category.title), category.introduction ? Object.values(category.introduction.title) : []) || Boolean(query && songMatches(song));
+    const categoryMatch = matches(Object.values(category.title), category.introduction ? Object.values(category.introduction.title) : []);
     const fieldsWithMatch = category.fields.map(field => {
       const isMatched = (categoryMatch || fieldMatches(field)) && passesFilter(field);
       if (isMatched) matchedFieldCount++;
@@ -191,7 +215,7 @@ function renderTree() {
         id: `field-${field.code}`, kind: 'field', item: field, category, label: pick(field.title), subtitle: availability(field), score: fieldScore(field),
         matched,
         expandable: true, expanded: expandedFields.has(`field-${field.code}`) || Boolean(query && field.stories.some(story => matches(Object.values(story.title), Object.values(story.concept)))),
-        signals: graphSignals(field, field.stories.some(s => s.ready), true),
+        signals: graphSignals(field, field.stories.some(s => s.ready)),
         storySignals: field.stories.map((story, i) => {
           const statusLabel = `${pick(story.title)} · ${t(story.newer ? 'newer' : 'older')} · ${story.ready ? t(story.public ? 'open' : 'pending') : t('missing')}`;
           return { ready: story.ready, shared: false, label: statusLabel, id: story.id, newer: story.newer, node: children[i] };
@@ -231,7 +255,7 @@ function renderTree() {
     const score = fieldScore(field);
     if (score !== null) counts[score] = (counts[score] || 0) + 1;
   }
-  $('readiness').textContent = videos === null ? (zh ? '正在核实视频资源' : 'Verifying videos') : (zh ? `${counts[3]} 大满贯 · ${counts[2]} 双绿 · ${counts[1]} 单绿` : `${counts[3]} complete · ${counts[2]} with two · ${counts[1]} with one`);
+  $('readiness').textContent = catalog.categories.some(c => c.fields.some(f => hasFieldMusic(f) === undefined)) ? t('unknown') : videos === null ? (zh ? '正在核实视频资源' : 'Verifying videos') : (zh ? `${counts[3]} 大满贯 · ${counts[2]} 双绿 · ${counts[1]} 单绿` : `${counts[3]} complete · ${counts[2]} with two · ${counts[1]} with one`);
   if (!$('overview-subject').querySelector('option[data-category]')) $('overview-subject').insertAdjacentHTML('beforeend', catalog.categories.map(c => `<option data-category="${c.code}" value="${c.code}">${esc(pick(c.title))}</option>`).join(''));
   const visible = new Set(categories.filter(c => c.matched).map(c => c.item.code));
   $('overview-subject').querySelectorAll('option[data-category]').forEach(option => { option.disabled = !visible.has(option.value); });
@@ -240,9 +264,13 @@ function renderTree() {
 function renderCounts() {
   const fields = catalog.categories.flatMap(c => c.fields);
   const stories = fields.flatMap(f => f.stories);
+  const musicPages = fields.some(field => hasFieldMusic(field) === undefined) ? null : fields.filter(hasFieldMusic).length;
+  const sharedPages = fields.filter(groupSong).length;
+  const musicNote = zh ? `学科页有歌 ${musicPages ?? '—'} / ${fields.length} · 分组有共享曲 ${sharedPages} / ${fields.length}${songsCurrent ? '' : ' · 目录快照'}`
+    : `Fields with songs ${musicPages ?? '—'} / ${fields.length} · Fields with a group song ${sharedPages} / ${fields.length}${songsCurrent ? '' : ' · Directory snapshot'}`;
   const progress = [
     {key:'stories', title:t('stories'), total:stories.length, done:stories.filter(s => s.ready && s.newer).length, unit:zh?'篇':'stories', completed:zh?'已转换':'Converted', remaining:zh?'待转换':'To convert', note:zh?'按故事版本转换计数；已备稿不代表正文已开放。':'Counts current story versions. Prepared drafts may not be open for reading.'},
-    {key:'music', title:t('music'), total:fields.length, done:fields.filter(f => songsById.has(f.songId)).length, unit:zh?'科':'fields', completed:zh?'已覆盖':'Covered', remaining:zh?'待补':'Needed', note:zh?`按小学科覆盖计数，含分组共享歌曲${songsCurrent?'':'；当前为目录快照'}。`:`Field coverage, including shared group songs${songsCurrent?'':'; directory snapshot'}.`},
+    {key:'music', title:t('fieldMusic'), total:fields.length, done:musicPages, unit:zh?'科':'fields', completed:zh?'已覆盖':'Covered', remaining:zh?'待补':'Needed', note:musicNote},
     {key:'video', title:t('video'), total:fields.length, done:videos === null ? null : fields.filter(f => videoFor(f)).length, unit:zh?'科':'fields', completed:zh?'已覆盖':'Covered', remaining:zh?'待补':'Needed', note:videoFailed?t('noVideos'):t('liveVideos')},
   ];
   $('content-counts').innerHTML = progress.map(({key,title,total,done,unit,completed,remaining,note}) => {
@@ -265,6 +293,7 @@ function renderCounts() {
   const shortTitles=zh?['导论','视频','歌曲','MV']:['Intros','Videos','Songs','MVs'];
   $('collection-counts').innerHTML = stats.map(([href,n,title,note],i) => `<a class="overview-stat" href="${href}" title="${esc(`${title} · ${note}`)}" aria-label="${esc(`${n} ${title} · ${note}`)}"><strong>${esc(n)}</strong><span>${esc(shortTitles[i])}</span><small>${esc(note)}</small></a>`).join('');
   $('coverage').textContent = zh ? `${catalog.categories.length} 个学科大类 · ${catalog.categories.flatMap(c => c.fields).length} 个小学科 · 每科 3 个故事` : `${catalog.categories.length} subjects · ${catalog.categories.flatMap(c => c.fields).length} fields · 3 stories per field`;
+  $('coverage').textContent += ` · ${musicNote}`;
 }
 function renderSongs() {
   const songs = catalog.songs.filter(song => songMatches(song));
