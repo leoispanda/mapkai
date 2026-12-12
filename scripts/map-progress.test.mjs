@@ -200,3 +200,94 @@ test('the review list contains only answered questions and never affects stored 
   assert.equal(values.get(store.key), stored);
   assert.equal((await open().dispatch()).correct, 0);
 });
+
+const v2 = 'v2-2026-10-03';
+const v3 = 'v3-2026-12-12';
+const versions = ['v1', v2, v3];
+const bankQuestions = new Map([['v1', questions]]);
+for (const version of [v2, v3]) {
+  const bank = name => JSON.parse(read('../question-banks/' + version + '/' + name + '.json'));
+  const editorial = new Map(bank('editorial-knowledge').map(row => [row.id, row]));
+  bankQuestions.set(version, bank('map-132').map(question => {
+    const { optionIds, answerOptionId } = editorial.get(question.id);
+    return { ...question, optionIds, answerOptionId };
+  }));
+}
+const resumeBank = (open, version) => open(version, { questions: bankQuestions.get(version) });
+const oldHistory = fixture.cases.find(item => item.id === 'M-10').legacy.history;
+
+test('a v3 launch leaves both older banks intact, including a rollback to legacy history', async () => {
+  const initial = JSON.stringify({ history: oldHistory.slice(0, 1) });
+  const { open, values } = setup(initial);
+  const old = resumeBank(open, 'v1');
+  const preview = resumeBank(open, v2);
+  const live = resumeBank(open, v3);
+  const legacyRound = await old.dispatch();
+  assert.equal(legacyRound.correct, 1);
+  const incorrect = await choose(preview, await preview.dispatch(), false);
+  const before = new Map(values);
+  const start = await live.dispatch();
+  assert.equal(start.answered, 0);
+  assert.deepEqual(start.legacySummary, {});
+  const answer = await choose(live, start);
+  assert.equal(answer.correct, 1);
+  assert.match(answer.question.id, /-v3-/);
+  assert.deepEqual(Object.values(JSON.parse(values.get(live.key)).firstAttempts), [start.question.answerOptionId]);
+  for (const [key, value] of before) assert.equal(values.get(key), value, key);
+  assert.deepEqual(await resumeBank(open, 'v1').dispatch(), legacyRound);
+  assert.deepEqual(await resumeBank(open, v2).dispatch(), incorrect);
+  const rollback = JSON.stringify({ history: oldHistory });
+  values.set(legacyKey, rollback);
+  assert.equal((await old.dispatch()).correct, 2);
+  assert.equal(values.get(legacyKey), rollback);
+  assert.deepEqual(await resumeBank(open, v3).dispatch(), answer);
+  assert.deepEqual(await act(live, legacyRound, 'restart'), answer);
+  assert.equal((await act(old, await old.dispatch(), 'restart')).answered, 0);
+  assert.deepEqual(await live.dispatch(), answer);
+  assert.deepEqual(await preview.dispatch(), incorrect);
+});
+
+for (const source of versions) test('clear from ' + source + ' clears every bank, including in stale tabs', async () => {
+  const { values, open } = setup(JSON.stringify({ history: oldHistory }));
+  const tabs = versions.map(version => resumeBank(open, version));
+  const keys = [legacyKey, ...tabs.map(tab => tab.key)];
+  const current = [];
+  for (const tab of tabs) {
+    assert.deepEqual(tab.keys, keys);
+    const feedback = await choose(tab, await tab.dispatch());
+    current.push(await act(tab, feedback, 'next'));
+  }
+  assert.ok(keys.every(key => values.has(key)));
+  const cleared = await tabs[versions.indexOf(source)].dispatch({ type: 'clear' });
+  assert.equal(cleared.clearFailed, false);
+  assert.equal(cleared.answered, 0);
+  assert.deepEqual([...values], [['unrelated', 'keep']]);
+  for (const [i, tab] of tabs.entries()) {
+    const stale = await choose(tab, current[i]);
+    assert.notEqual(stale.token.roundId, current[i].token.roundId);
+    assert.equal(stale.answered, 0);
+    assert.equal((await tab.dispatch()).answered, 0);
+  }
+  assert.deepEqual([...values], [['unrelated', 'keep']]);
+  const fresh = await tabs[2].dispatch();
+  const answer = await choose(tabs[2], fresh);
+  assert.equal(answer.correct, 1);
+  assert.deepEqual(await resumeBank(open, v3).dispatch(), answer);
+  assert.ok(keys.slice(0, 3).every(key => !values.has(key)));
+});
+
+test('a failed removal of the archived bank is reported and can be retried from v1', async () => {
+  const { values, open, storage } = setup();
+  const live = resumeBank(open, v3);
+  const old = resumeBank(open, 'v1');
+  await choose(live, await live.dispatch());
+  await choose(old, await old.dispatch());
+  const remove = storage.removeItem;
+  storage.removeItem = key => key === live.key || remove(key); // A lying removeItem.
+  assert.equal((await old.dispatch({ type: 'clear' })).clearFailed, true);
+  assert.equal((await live.dispatch()).answered, 1);
+  storage.removeItem = remove;
+  assert.equal((await old.dispatch({ type: 'clear' })).clearFailed, false);
+  assert.equal((await live.dispatch()).answered, 0);
+  assert.deepEqual([...values], [['unrelated', 'keep']]);
+});

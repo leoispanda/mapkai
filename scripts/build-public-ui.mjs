@@ -1,11 +1,13 @@
 // One build entry keeps public pages on the same shell and source versions.
 import { cp } from 'node:fs/promises';
+import { buildQuestionBanks } from './build-question-banks.mjs';
 const root = new URL('../', import.meta.url);
 await import('./build-finance-pages.mjs');
 await import('./build-speaking.mjs');
 await import('./build-toolbox.mjs');
 await import('./build-music.mjs');
 await import('./build-field-fable-assets.mjs');
+buildQuestionBanks();
 await import('./build-article-share.mjs');
 for (const file of ['content-share.js', 'content-share.css', 'shared-work.js']) {
   await cp(new URL(file, root), new URL(`public/${file}`, root));

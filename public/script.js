@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.457";
+const appVersion = "0.1.458";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -446,7 +446,8 @@ const uiText = {
     mapChallengeViewMap: "View Map",
     mapChallengeProgress: (current, total, subject) => `Question ${current}/${total} · ${subject}`,
     mapChallengeCompleteTitle: "Challenge complete.",
-    mapChallengeCompleteCopy: "You explored the original MapKAI question bank. The map now reflects your correct answers by knowledge area.",
+    mapChallengeCompleteCopy: "Your map now shows how many questions you answered correctly in each knowledge area.",
+    exploreBankUnavailable: "Explore questions could not load. Please reload to try again.",
     mapChallengeRestart: "Restart Challenge",
     mapChallengeRestartShort: "Restart",
     mapChallengeNext: "Next question",
@@ -1070,7 +1071,8 @@ const uiText = {
     mapChallengeViewMap: "查看地图",
     mapChallengeProgress: (current, total, subject) => `第 ${current}/${total} 题 · ${subject}`,
     mapChallengeCompleteTitle: "挑战完成。",
-    mapChallengeCompleteCopy: "你已经探索了 MapKAI 原始题库。地图会根据每个知识领域的答对情况呈现进度。",
+    mapChallengeCompleteCopy: "地图现在会根据各知识领域的答对情况呈现进度。",
+    exploreBankUnavailable: "暂时无法载入探索题，请刷新页面重试。",
     mapChallengeRestart: "重新挑战",
     mapChallengeRestartShort: "重来",
     mapChallengeNext: "下一题",
@@ -15763,6 +15765,12 @@ function goToRoute(route, replace = false, link) {
     for (const key of [...params.keys()]) if (key !== "lang") params.delete(key);
   }
 
+  const mapRoute = target === "/map" || target === "/map-challenge";
+  const fromMap = ["/map", "/map-challenge"].includes(normalizeRoute(current.pathname));
+  const bank = destination.searchParams.get("bank") ?? (fromMap ? current.searchParams.get("bank") : null);
+  if (mapRoute && bank === "v1") params.set("bank", bank);
+  else params.delete("bank");
+
   if (!usesFile) {
     const query = params.toString();
     const address = target + (query ? "?" + query : "") + fragment;
@@ -16793,13 +16801,20 @@ function isSubjectComplete(subjectCode) {
 
 // Replaced only in an isolated build by scripts/build-question-preview.mjs.
 const questionPreview = null;
+const liveQuestionBankVersion = "v3-2026-12-12";
+const liveQuestionBanks = globalThis.MAPKAI_QUESTION_BANKS?.version === liveQuestionBankVersion
+  ? globalThis.MAPKAI_QUESTION_BANKS
+  : null;
+const exploreQuestions = questionPreview
+  ? questionPreview.explore || mapkaiKnowledgeLensQuestionsV1
+  : liveQuestionBanks?.explore || [];
 
 function getAllChallengeQuestions() {
-  return (questionPreview?.explore || mapkaiKnowledgeLensQuestionsV1).map((question) => ({ subjectCode: question.subject || "00", question }));
+  return exploreQuestions.map((question) => ({ subjectCode: question.subject || "00", question }));
 }
 
 function getTotalQuestionCount() {
-  return getAllChallengeQuestions().length;
+  return exploreQuestions.length;
 }
 
 function shuffleQuestions(items) {
@@ -17241,7 +17256,8 @@ async function copyDeepReflectionPrompt() {
 }
 
 function generateKnowledgeLensResult() {
-  if (getTotalAnsweredQuestions() < getTotalQuestionCount()) return;
+  const total = getTotalQuestionCount();
+  if (!total || getTotalAnsweredQuestions() < total) return;
   lensResultGenerated = true;
   lensPromptCopied = false;
   renderReflectionPanel();
@@ -17336,6 +17352,10 @@ function renderReflectionPanel() {
   if (!target) return;
   const answered = getTotalAnsweredQuestions();
   const total = getTotalQuestionCount();
+  if (!total) {
+    target.textContent = t("exploreBankUnavailable");
+    return;
+  }
   const unlocked = answered >= total;
   const result = lensResultGenerated ? getKnowledgeLensResult() : null;
   const prompt = result ? buildKnowledgeLensPrompt(result) : "";
@@ -17582,6 +17602,10 @@ function syncMasteryProgress(subjectCode) {
 function renderChallenge() {
   const cardTarget = document.getElementById("challengeCard");
   if (!cardTarget) return;
+  if (!getTotalQuestionCount()) {
+    cardTarget.textContent = t("exploreBankUnavailable");
+    return;
+  }
 
   if (challengeRoundComplete) {
     cardTarget.innerHTML = `
@@ -17672,8 +17696,17 @@ function syncMapChallengeProgress(subjectCode) {
   });
 }
 
-const mapBankVersion = questionPreview?.map ? questionPreview.version : "v1";
+function wantsLegacyMapBank() {
+  return new URLSearchParams(window.location.search).get("bank") === "v1";
+}
+
+function getMapQuestionBankVersion() {
+  if (questionPreview) return questionPreview.map ? questionPreview.version : "v1";
+  return wantsLegacyMapBank() ? "v1" : liveQuestionBankVersion;
+}
+
 let mapStore;
+let loadedMapBankVersion;
 let mapRound;
 let mapReview;
 let mapLoadFailed = false;
@@ -17681,13 +17714,24 @@ let mapRequest = 0;
 
 async function loadMapChallengeProgress(action) {
   const request = ++mapRequest;
+  const bankVersion = getMapQuestionBankVersion();
+  if (bankVersion !== loadedMapBankVersion) {
+    loadedMapBankVersion = bankVersion;
+    mapStore = mapRound = mapReview = undefined;
+    mapLoadFailed = false;
+    for (const code of challengeSubjects) mapChallengeState[code] = { correct: 0, answered: [] };
+    renderMapChallenge();
+  }
   try {
-    let locks;
-    try { locks = navigator.locks; } catch { /* Continue without persistent writes. */ }
-    mapStore ||= createMapProgressStore({
-      questions: questionPreview?.map || Object.values(questionBank).flatMap(subject => subject.questions),
-      bankVersion: mapBankVersion, storage: browserStorage, locks, shuffle: shuffleQuestions,
-    });
+    if (!mapStore) {
+      const questions = bankVersion === "v1"
+        ? Object.values(questionBank).flatMap(subject => subject.questions)
+        : questionPreview?.map || liveQuestionBanks?.map;
+      if (!questions?.length) throw new Error("Map question bank unavailable");
+      let locks;
+      try { locks = navigator.locks; } catch { /* Continue without persistent writes. */ }
+      mapStore = createMapProgressStore({ questions, bankVersion, storage: browserStorage, locks, shuffle: shuffleQuestions });
+    }
     const result = await mapStore.dispatch(action);
     if (request !== mapRequest) return;
     mapRound = result;
@@ -17695,6 +17739,7 @@ async function loadMapChallengeProgress(action) {
     syncMapChallengeProgress();
     mapLoadFailed = false;
   } catch {
+    if (request !== mapRequest) return;
     mapLoadFailed = true;
   }
   renderMapChallenge();
@@ -17771,13 +17816,27 @@ function renderMapReview(target) {
 }
 
 function renderMapChallenge() {
+  const versionLink = document.getElementById("mapChallengeBankLink");
+  if (versionLink && !questionPreview) {
+    const useLegacy = wantsLegacyMapBank();
+    const params = new URLSearchParams({ lang: currentLanguage });
+    if (!useLegacy) params.set("bank", "v1");
+    versionLink.href = "/map-challenge?" + params;
+    versionLink.textContent = currentLanguage === "zh"
+      ? (useLegacy ? "打开新版 v3 题库" : "继续旧版地图挑战")
+      : (useLegacy ? "Open the v3 question bank" : "Continue the earlier Map Challenge");
+    versionLink.hidden = false;
+  }
   const target = document.getElementById("mapChallengeCard");
   if (!target) return;
   if (mapLoadFailed) {
     target.textContent = currentLanguage === "zh" ? "地图挑战暂时无法载入，请刷新页面重试。" : "Map Challenge could not load. Please reload to try again.";
     return;
   }
-  if (!mapRound) return;
+  if (!mapRound) {
+    target.textContent = currentLanguage === "zh" ? "正在载入地图挑战…" : "Loading Map Challenge…";
+    return;
+  }
   if (mapReview?.roundId === mapRound.token.roundId && mapRound.reviewQuestions[mapReview.index]) {
     renderMapReview(target);
     return;
@@ -17834,11 +17893,15 @@ function renderMapChallenge() {
   });
 }
 
+function isMapChallengeRoute() {
+  return ["/map", "/map-challenge"].includes(normalizeRoute(window.location.pathname));
+}
+
 window.addEventListener("storage", event => {
-  if (mapStore && (!event.key || mapStore.keys.includes(event.key))) loadMapChallengeProgress();
+  if (mapStore && isMapChallengeRoute() && (!event.key || mapStore.keys.includes(event.key))) loadMapChallengeProgress();
 });
 window.addEventListener("pageshow", event => {
-  if (mapStore && event.persisted) loadMapChallengeProgress();
+  if (mapStore && isMapChallengeRoute() && event.persisted) loadMapChallengeProgress();
 });
 
 function renderPassport(targetId, passport) {
@@ -26530,7 +26593,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.457").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.458").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

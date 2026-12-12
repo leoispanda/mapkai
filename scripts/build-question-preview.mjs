@@ -7,99 +7,18 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { lesson, installPreviewLesson } from './question-lesson-preview.mjs';
+import { readQuestionData, adaptQuestionData } from './question-bank-data.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const version = 'v2-2026-10-03';
-const codes = Array.from({ length: 11 }, (_, i) => String(i).padStart(2, '0'));
-const modes = ['knowledge_lens_probe', 'task_preference_probe'];
 const sha = data => createHash('sha256').update(data).digest('hex');
-const present = value => typeof value === 'string' && value.trim().length > 0;
-const unique = (values, size) => Array.isArray(values) && values.length === size &&
-  new Set(values).size === size && values.every(present);
 
 export function readCandidate(dir = join(root, 'question-banks', version)) {
-  const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
-  assert.equal(manifest.version, version);
-  function checked(name) {
-    const data = readFileSync(join(dir, name));
-    assert.equal(sha(data), manifest.files[name].sha256, name + ' differs from the reviewed export');
-    return JSON.parse(data);
-  }
-  return {
-    map: checked('map-132.json'), mapReview: checked('editorial-knowledge.json'),
-    explore: checked('explore-20.json'), exploreReview: checked('editorial-explore.json'),
-  };
+  return readQuestionData(dir, version);
 }
 
-export function adaptCandidate({ map, mapReview, explore, exploreReview }) {
-  assert(unique([...map, ...explore].map(q => q.id), 152), 'Invalid or duplicate question ID');
-  function index(rows, count) {
-    assert(unique(rows.map(row => row.id), count), 'Missing or duplicate review IDs');
-    assert(unique(rows.map(row => row.sourceId), count), 'Missing or duplicate source IDs');
-    assert(rows.every(row => row.bankVersion === version), 'Mixed bank versions');
-    return new Map(rows.map(row => [row.id, row]));
-  }
-  const knowledge = index(mapReview, 132);
-  const preference = index(exploreReview, 20);
-  const ids = new Set();
-  function validate(q, optionIds, count) {
-    assert(unique(optionIds, count), 'Invalid option IDs in ' + q.id);
-    for (const id of optionIds) {
-      assert(id.startsWith(q.id + '-') && /^[a-z0-9-]+$/.test(id) && !ids.has(id), 'Invalid or duplicate option ' + id);
-      ids.add(id);
-    }
-    for (const lang of ['en', 'zh']) {
-      assert(present(q[lang].question) && unique(q[lang].options, count), 'Invalid ' + lang + ' content in ' + q.id);
-    }
-  }
-
-  const mapQuestions = map.map(q => {
-    const row = knowledge.get(q.id);
-    assert(row && codes.includes(q.subject) && q.id.startsWith(q.subject + '-') &&
-      row.sourceId.startsWith(q.subject + '-'), 'Missing review or subject mismatch in ' + q.id);
-    const { optionIds, answerOptionId, keepLogicalOrder } = row;
-    validate(q, optionIds, 3);
-    assert(optionIds.includes(answerOptionId), 'Missing answer ID in ' + q.id);
-    for (const lang of ['en', 'zh']) {
-      const t = q[lang];
-      assert(present(t.explanation) && optionIds[t.options.indexOf(t.answer)] === answerOptionId,
-        'Invalid answer or explanation in ' + q.id + '/' + lang);
-    }
-    // Preserve the reviewed order verbatim, including numeric and sequence items.
-    return { id: q.id, subject: q.subject, optionIds, answerOptionId, keepLogicalOrder, en: q.en, zh: q.zh };
-  });
-  for (const code of codes) assert.equal(mapQuestions.filter(q => q.subject === code).length, 12, 'Coverage ' + code);
-  assert.equal(mapQuestions.filter(q => q.keepLogicalOrder).length, 24);
-  assert.equal(mapReview.filter(row => row.id === row.sourceId).length, 91);
-
-  const exploreQuestions = explore.map(q => {
-    const { id, questionMode, scenarioType, optionIds, optionProfiles, skipAllowed } = q;
-    const row = preference.get(id);
-    assert(row && skipAllowed === true && modes.includes(questionMode), 'Invalid Explore metadata in ' + id);
-    validate(q, optionIds, 4);
-    assert.equal(Object.keys(optionProfiles).length, 4);
-    for (const choice of optionIds) {
-      const profile = optionProfiles[choice];
-      assert(profile && codes.includes(profile.subject) && choice.endsWith('-' + profile.subject) &&
-        present(row.optionMappingReasons[choice]), 'Invalid profile mapping in ' + choice);
-    }
-    assert.equal(new Set(optionIds.map(choice => optionProfiles[choice].subject)).size, 4, 'Duplicate direction in ' + id);
-    const content = lang => ({
-      question: q[lang].question,
-      options: Object.fromEntries(optionIds.map((choice, i) => [choice, q[lang].options[i]])),
-    });
-    return { id, questionMode, scenarioType, skipAllowed, optionIds, optionProfiles, en: content('en'), zh: content('zh') };
-  });
-  for (const [i, mode] of modes.entries()) {
-    const group = exploreQuestions.filter(q => q.questionMode === mode);
-    assert.equal(group.length, i === 0 ? 8 : 12);
-    for (const code of codes) {
-      const opportunities = group.filter(q => q.optionIds.some(id => q.optionProfiles[id].subject === code)).length;
-      assert((i === 0 ? [2, 3] : [4, 5]).includes(opportunities), mode + ' coverage ' + code);
-    }
-  }
-  assert.equal(ids.size, 476);
-  return { version, map: mapQuestions, explore: exploreQuestions };
+export function adaptCandidate(data) {
+  return adaptQuestionData(data, version);
 }
 
 export function previewAssets(source, html, banks, { map = 'v1', explore = 'v1' } = {}) {

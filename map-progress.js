@@ -6,7 +6,11 @@ globalThis.createMapProgressStore = function createMapProgressStore({
   const legacyKey = "mapkaiMapChallengeV1";
   const prefix = "mapkaiMapChallenge:v2:";
   const key = prefix + bankVersion;
-  const keys = [...new Set([legacyKey, prefix + "v1", prefix + "v2-2026-10-03", key])];
+  // The prefix names the save schema, not the content version. Keep every
+  // supported bank in the clear/listen set even when resuming an older one.
+  const keys = [...new Set([
+    legacyKey, prefix + "v1", prefix + "v2-2026-10-03", prefix + "v3-2026-12-12", key,
+  ])];
   const bank = new Map(questions.map((q) => {
     // v1's optionOrder contains the original option identities after shuffling.
     const optionIds = q.optionIds || q.optionOrder.map((i) => q.id + "-o" + i);
@@ -24,6 +28,7 @@ globalThis.createMapProgressStore = function createMapProgressStore({
   let dirty = false;
   let damaged = false;
   let clearFailed = false;
+  let cleared = false;
 
   function newRound() {
     return {
@@ -166,6 +171,7 @@ globalThis.createMapProgressStore = function createMapProgressStore({
         if (clearFailed) break;
       }
       if (!clearFailed) {
+        cleared = true;
         round = null;
         lastRead = null;
         dirty = false;
@@ -182,6 +188,10 @@ globalThis.createMapProgressStore = function createMapProgressStore({
     if (raw !== undefined && legacy !== undefined) {
       // Pending writes may be retried only against the exact same base. A
       // newer tab's committed state (especially a new round) takes priority.
+      // A clear in this or another tab must not immediately recreate an
+      // empty save on a storage event or on a delayed pre-clear click.
+      if (raw !== null || legacy !== null) cleared = false;
+      else if (lastRead !== null) cleared = true;
       if (!round || raw !== lastRead) {
         const saved = parse(raw);
         damaged = raw !== null && !validRound(saved);
@@ -194,6 +204,10 @@ globalThis.createMapProgressStore = function createMapProgressStore({
     if (!round) round = newRound();
     position();
     apply(action);
+    if (cleared && !Object.keys(round.firstAttempts).length) {
+      dirty = !locked;
+      return snapshot();
+    }
     const encoded = JSON.stringify(round);
     dirty = !locked || damaged || encoded !== raw;
     if (dirty && locked && !damaged && !clearFailed) {
