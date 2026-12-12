@@ -1,4 +1,4 @@
-import { t, language, translatePage, setLanguage } from '/speaking/i18n.js?v=0.1.448';
+import { t, language, translatePage, setLanguage } from '/speaking/i18n.js?v=0.1.449';
 import { storyContext, appendImportedStories, buildSessionContext } from '/speaking/story-context.js';
 import { readStoryFile } from '/speaking/story-import.js';
 const $ = id => document.getElementById(id);
@@ -27,19 +27,22 @@ $('story-files').onchange = async () => {
   const files = Array.from($('story-files').files);
   if (!files.length || importing || conversation || pending || stopping) return;
   if (files.length > 6) { $('import-status').textContent = t('每次最多导入 6 份文件。'); $('story-files').value = ''; return; }
+  const token = generation;
   importing = true; setControls(); $('import-status').classList.remove('error');
   try {
     const documents = [];
     for (const file of files) {
       $('import-status').textContent = t(`正在读取 ${file.name}…`);
       documents.push({ name: file.name, text: await readStoryFile(file) });
+      if (token !== generation) return;
     }
     $('story').value = appendImportedStories($('story').value, documents);
     $('import-status').textContent = t(`已导入 ${files.length} 份文件。可以修改下面的文字，然后直接开始聊天。`);
   } catch (error) {
+    if (token !== generation) return;
     $('import-status').textContent = `${t(error.message || '读取失败，请换成文字文件。')} ${t('本次未修改原有资料。')}`;
     $('import-status').classList.add('error');
-  } finally { importing = false; $('story-files').value = ''; updateMaterials(); setControls(); }
+  } finally { if (token === generation) { importing = false; $('story-files').value = ''; updateMaterials(); setControls(); } }
 };
 function notice(message, type = '') { $('notice').hidden = false; $('notice').textContent = t(message); $('notice').className = `notice ${type}`; }
 async function syncConfig() {
@@ -68,7 +71,7 @@ function setControls() {
   $('start').hidden = $('skip').hidden = locked;
   $('start').disabled = $('skip').disabled = importing;
   $('start').textContent = t('确认输入并 Process');
-  $('stop').hidden = !locked && !(record?.ended && !record.reviewRequested && transcript.length); $('stop').disabled = stopping;
+  $('stop').hidden = !locked; $('stop').disabled = stopping;
   $('stop').textContent = t(pending ? '取消连接' : stopping ? '正在结束…' : '结束聊天');
   $('live-settings').hidden = !active;
   $('live-level').disabled = $('live-voice').disabled = switchingVoice || !active;
@@ -114,62 +117,95 @@ function summaryElements(summary) {
   content.append(grid);
   const next = document.createElement('section'); next.className = 'review-section review-next'; const heading = document.createElement('h3'); heading.textContent = t('下一次可以试试'); next.append(heading, list(summary.nextSteps)); content.append(next); return content;
 }
+function hasResponse(item) {
+  return item.turns.some(turn => turn.source === 'user' && turn.kind !== 'control' && turn.text.trim());
+}
+function reviewStatus(item) {
+  if (!item?.ended) return '';
+  if (!hasResponse(item)) return t('没有记录到你的发言，无法生成总结。');
+  if (item.summaryState === 'loading') return t('正在生成总结…');
+  if (item.summaryState === 'error') return t(item.error);
+  return t(item.summary ? '根据本次对话记录生成。' : '对话已结束，尚未生成总结。');
+}
+function reviewAction(item) {
+  if (!item?.ended || !hasResponse(item) || item.summary || item.summaryState === 'loading') return '';
+  return t(item.summaryState === 'error' ? '重新生成总结' : '生成这次总结');
+}
 function renderSummary() {
-  $('summary-panel').hidden = !record?.reviewRequested;
+  $('summary-panel').hidden = !record?.ended;
   $('summary-panel').setAttribute('aria-busy', String(record?.summaryState === 'loading'));
-  $('summary-status').textContent = record?.summaryState === 'loading' ? t('正在回看这次对话，整理内容、表达和思考深度…') : record?.summaryState === 'error' ? record.error : record?.summary ? t('根据本次对话记录生成。') : t('还没有可总结的发言，聊几句再来看看。');
+  $('summary-status').textContent = reviewStatus(record);
   $('summary-status').classList.toggle('error', record?.summaryState === 'error');
-  $('retry-summary').hidden = record?.summaryState !== 'error';
+  const action = reviewAction(record);
+  $('retry-summary').hidden = !action;
+  $('retry-summary').textContent = action;
   $('summary-content').replaceChildren(...(record?.summary ? [summaryElements(record.summary)] : []));
 }
 function renderHistory() {
+  const expanded = new Set([...$('history-content').querySelectorAll('details[open]')].map(node => node.dataset.session));
   $('session-history').hidden = !history.length; $('history-content').replaceChildren();
   for (const previous of [...history].reverse()) {
     const details = document.createElement('details'); details.className = 'history-session';
+    details.dataset.session = previous.id; details.open = expanded.has(previous.id);
     const title = document.createElement('summary'); title.textContent = new Date(previous.startedAt).toLocaleString(language === 'en' ? 'en-GB' : 'zh-CN'); details.append(title);
     const turns = document.createElement('div'); turns.className = 'transcript'; turns.append(...previous.turns.map(turnElement)); details.append(turns);
     if (previous.summary) details.append(summaryElements(previous.summary));
-    else if (previous.reviewRequested) {
-      details.append(paragraph(previous.summaryState === 'loading' ? t('正在生成总结…') : previous.error || t('还没有可总结的发言，聊几句再来看看。')));
-      if (previous.summaryState === 'error') { const retry = document.createElement('button'); retry.className = 'text-button'; retry.textContent = t('重新生成总结'); retry.onclick = () => { void summarize(previous); }; details.append(retry); }
+    else {
+      details.append(paragraph(reviewStatus(previous)));
+      const action = reviewAction(previous);
+      if (action) {
+        const button = document.createElement('button'); button.type = 'button'; button.className = 'text-button';
+        button.textContent = action; button.onclick = () => { void summarize(previous); }; details.append(button);
+      }
     }
     $('history-content').append(details);
   }
 }
 async function summarize(target) {
-  if (target.summaryState === 'loading') return;
-  const turns = target.turns.filter(turn => turn.kind !== 'control').map(({ source, text }) => ({ source: source === 'user' ? 'user' : 'ai', text }));
-  if (!turns.length) return;
-  target.summaryState = 'loading'; target.error = ''; target.controller = new AbortController();
+  if (!reviewAction(target)) return;
+  const turns = target.turns.filter(turn => turn.kind !== 'control' && turn.text.trim()).map(({ source, text }) => ({ source: source === 'user' ? 'user' : 'ai', text }));
+  const controller = new AbortController();
+  target.summaryState = 'loading'; target.error = ''; target.controller = controller;
   renderSummary(); renderHistory();
   try {
-    const response = await fetch('/api/speaking/summary', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ language: target.language, turns }), signal: AbortSignal.any([target.controller.signal, AbortSignal.timeout(65000)]) });
+    const response = await fetch('/api/speaking/summary', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ language: target.language, turns }), signal: AbortSignal.any([controller.signal, AbortSignal.timeout(65000)]) });
     const result = await response.json();
+    if (target.controller !== controller) return;
     if (!response.ok || !result.summary) throw new Error(result.error || t('总结暂时无法生成。记录还在，可以重试。'));
     target.summary = result.summary; target.summaryState = 'complete';
-  } catch (error) { target.summaryState = 'error'; target.error = error.name === 'TimeoutError' ? t('总结生成超时。记录还在，可以重试。') : error.message || t('总结暂时无法生成。记录还在，可以重试。'); }
-  finally { target.controller = null; renderSummary(); renderHistory(); }
+  } catch (error) {
+    if (target.controller !== controller) return;
+    target.summaryState = 'error';
+    target.error = error.name === 'TimeoutError' ? '总结生成超时。记录还在，可以重试。' : error.message || '总结暂时无法生成。记录还在，可以重试。';
+  } finally {
+    if (target.controller === controller) { target.controller = null; renderSummary(); renderHistory(); }
+  }
 }
 function finishRecord(requestReview = false) {
-  if (!record || record.reviewRequested) return;
-  record.ended = true; record.reviewRequested = requestReview; record.duration = Math.max(0, Date.now() - record.startedAt);
+  if (!record || record.ended) return;
+  record.ended = true; record.summaryState = 'unreviewed'; record.duration = Math.max(0, Date.now() - record.startedAt);
   renderSummary(); setControls();
-  if (requestReview && transcript.length) { void summarize(record); scrollTo($('summary-panel')); }
+  if (requestReview) { void summarize(record); scrollTo($('summary-panel')); }
 }
-$('retry-summary').onclick = () => { if (record) void summarize(record); };
-function resetCall(message = '聊天已停止，记录已保留。点击结束聊天后生成总结。') {
-  clearInterval(timer); timer = null; conversation = null; pending = false; stopping = false; muted = false;
+$('retry-summary').onclick = () => { void summarize(record); };
+function resetCall(message = '语音已断开。你可以开始新聊天。') {
+  clearInterval(timer); timer = null; conversation = null; pending = false; stopping = false; muted = false; switchingVoice = false;
+  connectionAbort?.abort(); connectionAbort = null;
   if (!transcript.length) preparing = true;
   $('mute').textContent = t('静音'); $('mute').setAttribute('aria-pressed', 'false'); $('mic-monitor').hidden = true; $('mic-level').value = 0;
+  $('live-settings-status').textContent = '';
   $('orb').className = 'orb'; $('call-status').textContent = t(message); if (!$('notice').classList.contains('error')) notice(message); setControls();
 }
 async function stop(message, requestReview = false) {
   if (stopping) return;
+  const token = generation, current = conversation;
   stopping = true; pending = false; clearInterval(timer); setControls();
-  const current = conversation;
   try { if (current) await current.endSession(); }
-  catch { notice('关闭连接时出现问题；如麦克风指示仍亮着，请关闭此页面。', 'error'); }
-  finally { generation++; connectionAbort?.abort(); connectionAbort = null; resetCall(requestReview ? '对话已结束。记录已保留，下面会整理本次总结。' : message); finishRecord(requestReview); }
+  catch { if (token === generation) notice('关闭连接时出现问题；如麦克风指示仍亮着，请关闭此页面。', 'error'); }
+  if (token !== generation) return;
+  generation++;
+  resetCall(requestReview && record && hasResponse(record) ? '对话已结束。记录已保留，下面会整理本次总结。' : message);
+  finishRecord(requestReview);
 }
 function connectionError(error) {
   if (error?.name === 'NotAllowedError') return t('麦克风权限被拒绝。请在浏览器地址栏允许麦克风后重试。');
@@ -192,8 +228,9 @@ async function start(skipBackground = false) {
     audioContexts = { output: new AudioContext({ sampleRate: 24000 }), input: new AudioContext({ sampleRate: 16000 }) };
     for (const context of Object.values(audioContexts)) void context.resume().catch(() => {});
     connectionAbort.signal.addEventListener('abort', () => { for (const context of Object.values(audioContexts)) void context.close().catch(() => {}); }, { once: true });
-    const { Conversation } = await import('/speaking/gemini.js?v=0.1.448');
-    const promptResponse = await fetch('/speaking/agent-prompt.txt?v=0.1.448');
+    const { Conversation } = await import('/speaking/gemini.js?v=0.1.449');
+    if (token !== generation) return;
+    const promptResponse = await fetch('/speaking/agent-prompt.txt?v=0.1.449', { signal: connectionAbort.signal });
     if (!promptResponse.ok) throw new Error(t('陪练说明加载失败，请刷新页面。'));
     let prompt = await promptResponse.text();
     const context = buildSessionContext({ name: $('learner-name').value.trim(), level: $('level').value, mode: materials.items.length ? 'podcast' : 'open', scenario: 'A relaxed, curious conversation with open-ended questions', focus: '', boundaries: $('boundaries').value.trim(), minutes: null }, materials);
@@ -218,11 +255,12 @@ async function start(skipBackground = false) {
       openingMessage: materials.items.length ? 'Greet me briefly and ask one easy question connected to my background notes. Follow my answer naturally, one question at a time.' : 'There are no background notes for this conversation. Greet me briefly and start with one friendly open-ended question inspired by the opening suggestion. Do not ask me to upload notes or give a topic first.',
       onConversationCreated: instance => { if (token === generation) conversation = instance; },
       onMessage: event => { if (token === generation) addTurn(event.source, event.message, event.event_id); },
-      onModeChange: ({ mode }) => { if (token !== generation) return; $('orb').className = `orb ${mode}`; $('call-status').textContent = mode === 'speaking' ? t('Kai 正在说话，你随时可以开口。') : muted ? t('麦克风已静音，你仍可以打字。') : t('在听，慢慢说。'); },
+      onModeChange: ({ mode }) => { if (token !== generation || !conversation || pending || stopping) return; $('orb').className = `orb ${mode}`; $('call-status').textContent = mode === 'speaking' ? t('Kai 正在说话，你随时可以开口。') : muted ? t('麦克风已静音，你仍可以打字。') : t('在听，慢慢说。'); },
       onDisconnect: details => { if (token !== generation || stopping) return; generation++; if (details?.reason === 'error') notice('语音连接中断，请检查网络、语音服务状态。', 'error'); resetCall(); finishRecord(); },
       onError: () => { if (token !== generation || stopping) return; notice('连接出现问题，请检查网络后重试。', 'error'); void stop('连接已结束，可以重试。'); },
     });
     if (token !== generation) { await created.endSession(); return; }
+    if (!created) throw new Error('Disconnected');
     conversation = created; pending = false; startedAt = Date.now(); record.startedAt = startedAt;
     $('orb').className = 'orb listening'; $('call-status').textContent = t('在听，慢慢说。');
     notice('语音已连接 · 停顿后 Kai 会自动回答 · 可以随时结束', 'ready'); setControls(); scrollTo(document.querySelector('.conversation-panel'));
@@ -249,9 +287,10 @@ $('live-voice').onchange = async () => {
     voice = nextVoice; storage.set('voice', voice); $('voice').value = voice;
     $('live-settings-status').textContent = t('声音已切换，可以继续聊。');
   } catch {
+    if (token !== generation) return;
     $('live-voice').value = voice;
-    if (token === generation) notice('声音切换未完成。记录已保留，可以重新开始聊天。', 'error');
-  } finally { switchingVoice = false; setControls(); }
+    notice('声音切换未完成。记录已保留，可以重新开始聊天。', 'error');
+  } finally { if (token === generation) { switchingVoice = false; setControls(); } }
 };
 $('new-chat').onclick = () => { preparing = true; setControls(); scrollTo(document.querySelector('.background-panel')); $('story').focus(); };
 $('start').onclick = () => { void start(false); }; $('skip').onclick = () => { void start(true); };
@@ -276,7 +315,31 @@ $('download').onclick = () => {
   const content = records.map(item => ['MapKAI Speaking · ' + new Date(item.startedAt).toLocaleString(), '', ...item.turns.map(turn => `[${elapsed(turn.at)}] ${turn.kind === 'control' ? 'Prompt' : turn.source === 'user' ? 'You' : 'Kai (AI)'}: ${turn.text}\n`), summaryText(item.summary) || t('总结尚未生成。')].join('\n')).join('\n\n──────────\n\n');
   const url = URL.createObjectURL(new Blob([content], { type: 'text/plain;charset=utf-8' })); const link = document.createElement('a'); link.href = url; link.download = `mapkai-speaking-${new Date().toISOString().slice(0,10)}.txt`; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
 };
-window.addEventListener('pagehide', () => { generation++; connectionAbort?.abort(); if (conversation) void conversation.endSession(); for (const item of [...history, record]) item?.controller?.abort(); });
+window.addEventListener('pagehide', () => {
+  // The page can come back with its JavaScript heap intact. Invalidate callbacks
+  // synchronously, including any pending stop or review, before it is frozen.
+  generation++;
+  const current = conversation;
+  navigator.mediaDevices?.removeEventListener('devicechange', refreshMicrophones);
+  if (importing) { importing = false; $('story-files').value = ''; $('import-status').textContent = ''; }
+  preparing = true;
+  resetCall('语音已断开。你可以开始新聊天。');
+  if (current) void current.endSession().catch(() => {});
+  finishRecord();
+  for (const item of [...history, record]) {
+    if (!item?.controller) continue;
+    item.controller.abort(); item.controller = null;
+    item.summaryState = 'error'; item.error = '总结已中断，记录仍在本页，可重新生成。';
+  }
+  renderSummary(); renderHistory();
+});
+window.addEventListener('pageshow', event => {
+  if (!event.persisted) return;
+  navigator.mediaDevices?.addEventListener('devicechange', refreshMicrophones);
+  void refreshMicrophones();
+  setControls(); renderTranscript(); renderSummary(); renderHistory();
+  void syncConfig();
+});
 translatePage(document.documentElement.lang.startsWith('en') ? 'en' : 'zh');
 document.querySelectorAll('[data-language]').forEach(button => { button.onclick = () => { setLanguage(button.dataset.language); setControls(); updateMaterials(); renderTranscript(); renderSummary(); renderHistory(); void refreshMicrophones(); }; });
 setControls(); updateMaterials(); void syncConfig();

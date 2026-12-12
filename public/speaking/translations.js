@@ -1,4 +1,9 @@
 export const translations = {
+'没有记录到你的发言，无法生成总结。':'No responses from you were recorded, so there is nothing to review.',
+'对话已结束，尚未生成总结。':'Conversation ended. No review yet.',
+'生成这次总结':'Review this conversation',
+'语音已断开。你可以开始新聊天。':'Voice disconnected. You can start a new conversation.',
+'总结已中断，记录仍在本页，可重新生成。':'The review was interrupted. Your transcript is still on this page. You can try again.',
 '使用提醒':'Before you start',
 '这只是一个英语口语练习小工具。请勿在聊天、粘贴内容或上传文件中分享自己或他人的隐私与敏感信息，例如真实姓名、联系方式、住址、证件号码、财务或健康信息。可以使用化名或虚构情境来练习。':'This is a small tool for practising spoken English. Please do not share private or sensitive information about yourself or others in conversation, pasted text, or uploaded files, such as real names, contact details, addresses, ID numbers, financial details, or health information. Use made-up names or fictional situations to practise.',
 

@@ -222,13 +222,13 @@ export const Conversation = {
       options.onStatus?.('正在启动浏览器音频…');
       await Promise.all([output.resume(), input.resume()]); assertOpen();
       options.onStatus?.('正在等待麦克风权限，请在弹窗中允许…');
-      const devices = await navigator.mediaDevices.enumerateDevices();
+      const devices = await navigator.mediaDevices.enumerateDevices(); assertOpen();
       const selectedDevice = selectMicrophone(devices, options.microphoneId);
       const audio = { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true };
       stream = await navigator.mediaDevices.getUserMedia({ audio: { ...audio, ...(selectedDevice ? { deviceId: { exact: selectedDevice } } : {}) } });
       // Before first permission, labels may be hidden. Re-evaluate after permission.
       if (!options.microphoneId && !selectedDevice && !closed) {
-        const preferred = selectMicrophone(await navigator.mediaDevices.enumerateDevices());
+        const preferred = selectMicrophone(await navigator.mediaDevices.enumerateDevices()); assertOpen();
         if (preferred && preferred !== stream.getAudioTracks()[0]?.getSettings().deviceId) {
           stream.getTracks().forEach(track => track.stop());
           stream = await navigator.mediaDevices.getUserMedia({ audio: { ...audio, deviceId: { exact: preferred } } });
@@ -242,7 +242,7 @@ export const Conversation = {
       // Leaving a permission dialog open must not consume its start window.
       if (options.createToken) credentials = await options.createToken();
       assertOpen();
-      await connect();
+      await connect(); assertOpen();
       source = input.createMediaStreamSource(stream); microphone = new AudioWorkletNode(input, 'mapkai-mic'); silent = input.createGain(); silent.gain.value = 0;
       source.connect(microphone); microphone.connect(silent); silent.connect(input.destination);
       microphone.port.onmessage = ({ data }) => {
