@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.455";
+const appVersion = "0.1.456";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16369,12 +16369,65 @@ function renderStoryMusicVideo(fable) {
   </section>`;
 }
 
-function renderConceptFableDetail(fableId) {
+const fieldFableRequests = new Map();
+let fieldFableReaderToken = 0;
+
+async function fetchFieldFableBody(fable) {
+  const path = `/content/field-fable-bodies/${encodeURIComponent(fable.id)}.json?v=${fable.bodyRevision}`;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const response = await fetch(path, { signal: controller.signal });
+    if (!response.ok) throw new Error("Field fable unavailable");
+    const { article, bodyRevision } = await response.json();
+    if (bodyRevision !== fable.bodyRevision || article?.id !== fable.id || !isFieldCoreConceptFable(article) ||
+        !["storyParagraphs", "storyParagraphsZh", "explanationParagraphs", "explanationParagraphsZh"]
+          .every(key => Array.isArray(article[key]) && article[key].length)) {
+      throw new Error("Invalid field fable body");
+    }
+    applyPdcWebsiteStoryGateZh20260621(article);
+    applyGptWebsiteStoryOverrideZh20260622(article);
+    return article;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function loadFieldFableDetail(fable, target) {
+  const token = ++fieldFableReaderToken;
+  const isCurrent = () => token === fieldFableReaderToken &&
+    normalizeRoute(window.location.pathname) === `/concept-fables/${fable.id}`;
+  const title = `<h1>${escapeHtml(getConceptFableValue(fable, "title"))}</h1>`;
+  const zh = currentLanguage === "zh";
+  target.innerHTML = title + `<p role="status">${zh ? "正在加载故事…" : "Loading story…"}</p>`;
+  let request = fieldFableRequests.get(fable.id);
+  if (!request) {
+    request = fetchFieldFableBody(fable);
+    fieldFableRequests.set(fable.id, request);
+    if (fieldFableRequests.size > 12) fieldFableRequests.delete(fieldFableRequests.keys().next().value);
+  }
+  let article;
+  try {
+    article = await request;
+  } catch {
+    if (fieldFableRequests.get(fable.id) === request) fieldFableRequests.delete(fable.id);
+    if (!isCurrent()) return;
+    target.innerHTML = title + `<p role="alert">${zh ? "故事暂时无法加载，请重试或刷新页面。" : "Could not load this story. Try again or refresh the page."}</p>
+      <button type="button" class="button secondary" data-retry-fable>${zh ? "重试" : "Try again"}</button>`;
+    target.querySelector("[data-retry-fable]")?.addEventListener("click", () => {
+      if (isCurrent()) return renderConceptFableDetail(fable.id);
+    }, { once: true });
+    return;
+  }
+  if (isCurrent()) renderConceptFableDetail(fable.id, article);
+}
+
+function renderConceptFableDetail(fableId, loadedFable = null) {
   resetCategorySongModules();
   const target = document.getElementById("conceptFableReader");
   if (!target) return;
   target.querySelector(".story-music-video video")?.pause();
-  const fable = getConceptFableById(fableId);
+  const fable = loadedFable || getConceptFableById(fableId);
   if (!fable) {
     target.innerHTML = `
       <h1>${escapeHtml(t("conceptFableNotFoundTitle"))}</h1>
@@ -16396,6 +16449,7 @@ function renderConceptFableDetail(fableId) {
       backLink.dataset.route = "/concept-fables";
     }
   }
+  if (!loadedFable && fable.bodyRevision) return loadFieldFableDetail(fable, target);
   const storyParagraphs = getConceptFableList(fable, "storyParagraphs");
   const explanationParagraphs = getConceptFableList(fable, "explanationParagraphs");
   const overall = getConceptFableValue(fable, "overall")
@@ -26468,7 +26522,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.455").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.456").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

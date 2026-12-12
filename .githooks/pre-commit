@@ -2,4 +2,5 @@
 set -eu
 
 node scripts/check-map-csp.mjs
+node scripts/build-field-fable-assets.mjs --check
 node scripts/update-asset-version.js --stage

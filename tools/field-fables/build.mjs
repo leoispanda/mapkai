@@ -40,4 +40,5 @@ for (const outputPath of outputPaths) {
   fs.writeFileSync(outputPath, output);
 }
 
+await import("../../scripts/build-field-fable-assets.mjs");
 console.log(`Built ${articles.length} approved field fables into ${outputPaths.length} browser data files.`);
