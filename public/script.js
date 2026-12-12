@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.445";
+const appVersion = "0.1.446";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -17546,7 +17546,7 @@ function renderMapChallenge() {
       <p>${escapeHtml(content.explanation)}</p>
     </div>` : "";
   target.innerHTML = `
-    ${complete ? `<h2>${escapeHtml(t("mapChallengeCompleteTitle"))}</h2>` : ""}
+    ${complete ? `<p class="challenge-status is-green" role="status">${escapeHtml(t("mapChallengeCompleteTitle"))}</p>` : ""}
     <div class="challenge-progress-line">${escapeHtml(t("mapChallengeProgress", ordinal, answered + remaining, subjectName))}</div>
     <h2 class="challenge-question">${escapeHtml(content.question)}</h2>
     <div class="answer-grid">
@@ -26289,7 +26289,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.445").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.446").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
