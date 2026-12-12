@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.443";
+const appVersion = "0.1.444";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -26286,7 +26286,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.443").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.444").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26380,7 +26380,7 @@ document.addEventListener("click", (event) => {
     copyKnowledgeLensPrompt();
     return;
   }
-  if (event.target.closest("[data-answer-key], [data-start-new-round]")) {
+  if (event.target.closest("[data-explore-question], [data-start-new-round]")) {
     handleChallengeClick(event);
     return;
   }

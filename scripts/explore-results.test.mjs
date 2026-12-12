@@ -69,3 +69,8 @@ test('Explore prompt uses the same counts as the UI and gives a concrete next st
   assert.doesNotMatch(prompt, /blind spot|盲区|ranked/i);
   assert.match(read('renderExploreChoices'), /exploreChoiceLabel\(row\)/);
 });
+
+test('the public click dispatcher handles both skips and option selections', () => {
+  assert.match(source, /closest\("\[data-explore-question\], \[data-start-new-round\]"\)/);
+  assert.match(read('renderChallenge'), /data-explore-question=.*?data-explore-skip/);
+});
