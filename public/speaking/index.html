@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow"><title>Speaking Studio · MapKAI</title>
-  <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/speaking/styles.css?v=0.1.459"><link rel="stylesheet" href="/site-shell.css?v=0.1.459"><link rel="stylesheet" href="/speaking/studio.css?v=0.1.459">
-  <script src="/site-shell.js?v=0.1.459" defer></script>
-  <script type="module" src="/speaking/app.js?v=0.1.459"></script>
+  <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/speaking/styles.css?v=0.1.460"><link rel="stylesheet" href="/site-shell.css?v=0.1.460"><link rel="stylesheet" href="/speaking/studio.css?v=0.1.460">
+  <script src="/site-shell.js?v=0.1.460" defer></script>
+  <script type="module" src="/speaking/app.js?v=0.1.460"></script>
 </head>
 <body data-mapkai-page="speaking">
   <header class="topbar"><a class="brand" href="/" aria-label="MapKAI 首页"><img src="/mapkai-logo-transparent.png" alt="MapKAI"></a><nav aria-label="导航"><a class="toolbox-link" href="/toolbox/">MapKAI Toolbox</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" data-language="en" lang="en" aria-pressed="false">EN</button><button type="button" data-language="zh" lang="zh" aria-pressed="true">中文</button></div></header>
@@ -19,8 +19,9 @@
         <details class="background-upload"><summary>上传背景文件</summary><input id="story-files" type="file" accept=".txt,.md,.docx,.pdf" multiple aria-label="上传背景文件"><p class="microcopy">TXT / Markdown / Word / 文字型 PDF · 每份 5 MB 内</p></details>
         <p id="import-status" class="microcopy" role="status"></p><p id="material-status" class="microcopy" role="status">确认输入后开始聊，也可以直接跳过。</p>
       </div>
-      <div class="start-actions"><button id="start" class="button primary">确认输入并 Process</button><button id="skip" class="button secondary">跳过，随便聊聊</button></div>
-      <p class="privacy">开始后，背景和语音会发送给 Google Gemini；结束后，对话文字会经 MapKAI 发送给 Gemini 生成总结。记录仅留在当前页面，可导出保存。</p>
+      <p class="privacy" id="speaking-ai-notice">Kai 是 AI 对话伙伴，声音由 AI 合成。</p>
+      <p class="privacy" id="speaking-data-notice">开始对话时，语音和你提供的背景会发送给 Google Gemini。生成回顾时，MapKAI 会把对话文字发送给 Gemini。你可以从当前页面导出记录。</p>
+      <div class="start-actions"><button id="start" class="button primary" aria-describedby="speaking-ai-notice speaking-data-notice">确认输入并 Process</button><button id="skip" class="button secondary" aria-describedby="speaking-ai-notice speaking-data-notice">跳过，随便聊聊</button></div>
     </section>
     <div class="live-workspace">
     <section class="conversation-panel panel" aria-labelledby="conversation-heading">

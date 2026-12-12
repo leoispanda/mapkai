@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow"><title>Speaking Studio · MapKAI</title>
-  <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/speaking/styles.css?v=0.1.459"><link rel="stylesheet" href="/site-shell.css?v=0.1.459"><link rel="stylesheet" href="/speaking/studio.css?v=0.1.459">
-  <script src="/site-shell.js?v=0.1.459" defer></script>
-  <script type="module" src="/speaking/app.js?v=0.1.459"></script>
+  <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/speaking/styles.css?v=0.1.460"><link rel="stylesheet" href="/site-shell.css?v=0.1.460"><link rel="stylesheet" href="/speaking/studio.css?v=0.1.460">
+  <script src="/site-shell.js?v=0.1.460" defer></script>
+  <script type="module" src="/speaking/app.js?v=0.1.460"></script>
 </head>
 <body data-mapkai-page="speaking">
   <header class="topbar"><a class="brand" href="/" aria-label="MapKAI home"><img src="/mapkai-logo-transparent.png" alt="MapKAI"></a><nav aria-label="Navigation"><a class="toolbox-link" href="/toolbox/en/">MapKAI Toolbox</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" data-language="en" lang="en" aria-pressed="true">EN</button><button type="button" data-language="zh" lang="zh" aria-pressed="false">中文</button></div></header>
@@ -19,8 +19,9 @@
         <details class="background-upload"><summary>Upload background</summary><input id="story-files" type="file" accept=".txt,.md,.docx,.pdf" multiple aria-label="Upload background"><p class="microcopy">TXT / Markdown / Word / text-based PDF · up to 5 MB each</p></details>
         <p id="import-status" class="microcopy" role="status"></p><p id="material-status" class="microcopy" role="status">Confirm your background to start, or skip it.</p>
       </div>
-      <div class="start-actions"><button id="start" class="button primary">Confirm & Process</button><button id="skip" class="button secondary">Skip, let’s chat</button></div>
-      <p class="privacy">When you start, your background and audio go to Google Gemini. Afterward, your transcript is sent through MapKAI to Gemini for a review. Records stay in this page; export them to keep a copy.</p>
+      <p class="privacy" id="speaking-ai-notice">Kai is an AI conversation partner with a synthetic voice.</p>
+      <p class="privacy" id="speaking-data-notice">When you start a conversation, your audio and any background you provide go to Google Gemini. When you generate a review, MapKAI sends the transcript to Gemini. You can export the record from this page.</p>
+      <div class="start-actions"><button id="start" class="button primary" aria-describedby="speaking-ai-notice speaking-data-notice">Confirm & Process</button><button id="skip" class="button secondary" aria-describedby="speaking-ai-notice speaking-data-notice">Skip, let’s chat</button></div>
     </section>
     <div class="live-workspace">
     <section class="conversation-panel panel" aria-labelledby="conversation-heading">

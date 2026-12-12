@@ -63,12 +63,12 @@
     <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="stylesheet" href="/styles.css?v=0.1.459" />
-    <link rel="stylesheet" href="/map3d.css?v=0.1.459" />
-    <link rel="stylesheet" href="/site-shell.css?v=0.1.459" />
+    <link rel="stylesheet" href="/styles.css?v=0.1.460" />
+    <link rel="stylesheet" href="/map3d.css?v=0.1.460" />
+    <link rel="stylesheet" href="/site-shell.css?v=0.1.460" />
     <link rel="stylesheet" href="/home-toolbox.css?v=1" />
     <script src="/home-toolbox.js?v=1" defer></script>
-    <script src="/site-shell.js?v=0.1.459" defer></script>
+    <script src="/site-shell.js?v=0.1.460" defer></script>
     <script type="importmap">{"imports":{"three":"/assets/vendor/three/three.module.js"}}</script>
     <link rel="stylesheet" href="/content-share.css?v=quiet-actions-20261024">
     <script src="/content-share.js?v=quiet-actions-20261024" defer></script>
@@ -86,7 +86,7 @@
           <a href="/" data-route="/">Home</a>
           <a href="/explore" data-route="/explore">Explore</a>
           <a href="/map" data-route="/map">Knowledge Map</a>
-          <a href="/categories" data-route="/categories" data-i18n="navLearning">Learning</a>
+          <a href="/categories" data-route="/categories" data-i18n="navCategories">Subjects</a>
           <a class="nav-emba" href="/emba/">EMBA</a>
           <a class="nav-toolbox" href="/toolbox">MapKAI Toolbox</a>
           <a href="/about" data-route="/about">About</a>
@@ -112,10 +112,11 @@
         <div class="hero home-minimal">
           <p class="eyebrow" data-i18n="homeEyebrow">MapKAI</p>
           <h1 data-i18n="homeTitle">Map your knowledge with AI</h1>
-          <p class="hero-copy" data-i18n="homeCopy">Answer three everyday questions and see what you noticed first.</p>
-          <p class="hero-microcopy" data-i18n="homeQuickMirrorHint">No login. No account. Just a quiet starting point.</p>
+          <p class="hero-copy" data-i18n="homeCopy">Explore how you approach everyday situations, or browse subjects to find a story, song or concept.</p>
+          <p class="hero-microcopy" data-i18n="homeQuickMirrorHint">Start with three quick questions. Then, if you like, explore 20 more situations.</p>
           <div class="hero-actions">
             <a class="button primary" href="/explore" data-route="/explore" data-i18n="homePrimary">Start exploration</a>
+            <a class="button secondary" href="/categories" data-route="/categories" data-i18n="homeBrowseSubjects">Browse subjects</a>
           </div>
         </div>
         <section class="home-section home-toolbox" aria-labelledby="home-toolbox-title">
@@ -128,45 +129,45 @@
           </div>
           <div class="home-toolbox-viewport" id="home-toolbox-viewport">
             <div class="home-toolbox-track"><div class="home-toolbox-group">
-              <a class="home-toolbox-card" data-home-tool="dishkai" href="/toolbox/dishkai/en/" data-home-href-en="/toolbox/dishkai/en/" data-home-href-zh="/toolbox/dishkai/" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="dishkai" href="/toolbox/dishkai/en/" data-home-href-en="/toolbox/dishkai/en/" data-home-href-zh="/toolbox/dishkai/">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="5"/><path d="M2 5v8m3-8v8m-3-3h3M3.5 13v14M29 5v22m0-22c-4 4-4 10 0 10"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="Menu Reader · DishKAI" data-home-zh="菜单助手 · DishKAI">Menu Reader · DishKAI</strong><small data-home-en="Understand a menu in a snap." data-home-zh="拍下菜单，看懂陌生菜名。">Understand a menu in a snap.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="frameworks" href="/toolbox/frameworks/en/" data-home-href-en="/toolbox/frameworks/en/" data-home-href-zh="/toolbox/frameworks/" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="frameworks" href="/toolbox/frameworks/en/" data-home-href-en="/toolbox/frameworks/en/" data-home-href-zh="/toolbox/frameworks/">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="10" height="10" rx="2"/><rect x="18" y="4" width="10" height="10" rx="2"/><rect x="4" y="18" width="10" height="10" rx="2"/><path d="M18 20h10m-10 6h7"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="Thinking Frameworks" data-home-zh="思维框架">Thinking Frameworks</strong><small data-home-en="Find a fresh way to think." data-home-zh="给眼前的问题换一个思路。">Find a fresh way to think.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="pdc" href="/toolbox/pdc?lang=en" data-home-href-en="/toolbox/pdc?lang=en" data-home-href-zh="/toolbox/pdc?lang=zh" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="pdc" href="/toolbox/pdc?lang=en" data-home-href-en="/toolbox/pdc?lang=en" data-home-href-zh="/toolbox/pdc?lang=zh">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="m20 12-2 6-6 2 2-6 6-2Z"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="PDC Decision Room" data-home-zh="PDC 决策室">PDC Decision Room</strong><small data-home-en="See a decision from every angle." data-home-zh="从不同角度想清楚一个决定。">See a decision from every angle.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="metronome" href="/toolbox/metronome/en/" data-home-href-en="/toolbox/metronome/en/" data-home-href-zh="/toolbox/metronome/" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="metronome" href="/toolbox/metronome/en/" data-home-href-en="/toolbox/metronome/en/" data-home-href-zh="/toolbox/metronome/">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h6l4-10 6 20 4-10h6"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="Running Metronome" data-home-zh="跑步节拍器">Running Metronome</strong><small data-home-en="Set your pace. Find your rhythm." data-home-zh="设好步频，跟着节奏跑。">Set your pace. Find your rhythm.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="music" href="/music/" data-home-href-en="/music/" data-home-href-zh="/music/" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="music" href="/music/?lang=en" data-home-href-en="/music/?lang=en" data-home-href-zh="/music/?lang=zh">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 23V7l14-3v16M13 12l14-3"/><ellipse cx="9" cy="23" rx="4" ry="3"/><ellipse cx="23" cy="20" rx="4" ry="3"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="MapKAI Music" data-home-zh="MapKAI Music">MapKAI Music</strong><small data-home-en="A song. A new idea." data-home-zh="听一首歌，认识一个新概念。">A song. A new idea.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="map" href="/map?lang=en" data-home-href-en="/map?lang=en" data-home-href-zh="/map?lang=zh" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="map" href="/map?lang=en" data-home-href-en="/map?lang=en" data-home-href-zh="/map?lang=zh">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 8 8-4 8 4 8-4v20l-8 4-8-4-8 4V8Zm8-4v20m8-16v20"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="Knowledge Map" data-home-zh="知识地图">Knowledge Map</strong><small data-home-en="Discover how knowledge connects." data-home-zh="看看不同知识领域如何相连。">Discover how knowledge connects.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="stories" href="/categories?lang=en" data-home-href-en="/categories?lang=en" data-home-href-zh="/categories?lang=zh" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="stories" href="/categories?lang=en" data-home-href-en="/categories?lang=en" data-home-href-zh="/categories?lang=zh">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8c-4-3-8-3-12-2v20c4-1 8-1 12 2 4-3 8-3 12-2V6c-4-1-8-1-12 2Zm0 0v20"/></svg></span>
-                <span class="home-toolbox-copy"><strong data-home-en="Knowledge Stories" data-home-zh="知识故事">Knowledge Stories</strong><small data-home-en="Open a concept through a story." data-home-zh="用一段故事打开一个概念。">Open a concept through a story.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-copy"><strong data-home-en="Subjects" data-home-zh="学科">Subjects</strong><small data-home-en="Open a concept through a story." data-home-zh="用一段故事打开一个概念。">Open a concept through a story.</small></span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
-              <a class="home-toolbox-card" data-home-tool="speaking" href="/speaking/en/" data-home-href-en="/speaking/en/" data-home-href-zh="/speaking/" target="_blank" rel="noopener noreferrer">
+              <a class="home-toolbox-card" data-home-tool="speaking" href="/speaking/en/" data-home-href-en="/speaking/en/" data-home-href-zh="/speaking/">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 15v2m4-8v14m4-18v22m4-18v14m4-8v2"/></svg></span>
                 <span class="home-toolbox-copy"><strong data-home-en="Speaking Studio" data-home-zh="英语对话">Speaking Studio</strong><small data-home-en="A little English conversation." data-home-zh="用英语，轻松聊一会儿。">A little English conversation.</small></span>
-                <span class="home-toolbox-arrow" aria-hidden="true">↗</span>
+                <span class="home-toolbox-arrow" aria-hidden="true">→</span>
               </a>
               <a class="home-toolbox-card" data-home-tool="profile" href="https://www.turnpo.com/u/leo" data-home-href-en="https://www.turnpo.com/u/leo" data-home-href-zh="https://www.turnpo.com/u/leo" target="_blank" rel="noopener noreferrer">
                 <span class="home-toolbox-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="10" r="5"/><path d="M6 28v-3a10 10 0 0 1 20 0v3"/></svg></span>
@@ -367,6 +368,11 @@
             <h2 data-i18n="privacyTechTitle">Technical processing</h2>
             <p data-i18n="privacyTechP1">Basic technical logs may exist through hosting and security providers such as Cloudflare.</p>
             <p data-i18n="privacyTechP2">A browser visitor ID supports aggregate visit counts and article ratings. Submitting a rating sends that ID, the rating, the article path and the interface language to MapKAI.</p>
+          </section>
+          <section class="legal-block">
+            <h2 data-i18n="privacyServicesTitle">AI tools and listening statistics</h2>
+            <p data-i18n="privacyAiData">PDC sends your question and relevant discussion context to Google Gemini. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.</p>
+            <p data-i18n="privacyMusicData">Music sends a random playback session ID, the song ID and progress to count plays, completion and skips. Votes and article ratings contribute to shared totals. Clearing browser data removes local records. Contact MapKAI about server records.</p>
           </section>
           <section class="legal-block">
             <h2 data-i18n="privacyFutureTitle">Future changes</h2>
@@ -835,9 +841,9 @@
         <ol class="learning-timeline" id="foundationTimeline"></ol>
       </section>
     </main>
-    <script src="/content/field-fables-index.js?v=0.1.459"></script>
-    <script src="/map-progress.js?v=0.1.459"></script>
-    <script src="/content/question-banks.js?v=0.1.459"></script>
-    <script src="/script.js?v=0.1.459"></script>
+    <script src="/content/field-fables-index.js?v=0.1.460"></script>
+    <script src="/map-progress.js?v=0.1.460"></script>
+    <script src="/content/question-banks.js?v=0.1.460"></script>
+    <script src="/script.js?v=0.1.460"></script>
   </body>
 </html>

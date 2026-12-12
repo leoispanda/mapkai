@@ -6,7 +6,7 @@ const builtins = [
   { id: 'overview', name: '内容总览', description: '一眼看清已有内容，直接打开想学的。', category: 'learn', url: '/toolbox/overview/', icon: 'map' },
   { id: 'speaking', name: '英语对话', description: '用语音练英语，结束后回顾对话。', category: 'speak', url: '/speaking/', icon: 'voice' },
   { id: 'map', name: '知识地图', description: '探索知识领域之间的联系。', category: 'learn', url: '/map', icon: 'map' },
-  { id: 'stories', name: '知识故事', description: '通过故事理解一个概念。', category: 'learn', url: '/categories', icon: 'book' },
+  { id: 'stories', name: '学科', description: '通过故事理解一个概念。', category: 'learn', url: '/categories', icon: 'book' },
   { id: 'pdc', name: 'PDC 决策室', description: '从不同角度梳理选择与下一步。', category: 'think', url: '/toolbox/pdc', icon: 'compass' },
   { id: 'frameworks', name: '思维框架', description: '查找适合问题的思维框架。', category: 'learn', url: '/toolbox/frameworks/', icon: 'framework' },
   { id: 'metronome', name: '跑步节拍器', description: '跟随节拍跑步，自由调整步频。', category: 'other', url: '/toolbox/metronome/', icon: 'pulse' },
@@ -109,10 +109,19 @@ function card(tool) {
   const article = node('article', `tool-card ${tool.category}`);
   const symbol = node('span', 'tool-icon');
   symbol.innerHTML = `<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${icons[tool.icon] || icons.link}</svg>`;
-  const link = node('a', 'tool-link'); link.href = tool.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+  const link = node('a', 'tool-link');
+  const url = new URL(tool.url, location.origin);
+  const newTab = tool.id.startsWith('custom-') || url.origin !== location.origin;
+  if (newTab) {
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  } else if (['/categories', '/map', '/toolbox/pdc', '/music/'].includes(url.pathname)) {
+    url.searchParams.set('lang', document.documentElement.lang === 'en' ? 'en' : 'zh');
+  }
+  link.href = url.href;
   const copy = node('div', 'tool-copy');
   copy.append(node('h3', '', tool.name), node('p', 'tool-description', tool.description || '你保存的网站或工具。'));
-  const arrow = node('span', 'open-label', '↗'); arrow.setAttribute('aria-hidden', 'true');
+  const arrow = node('span', 'open-label', newTab ? '↗' : '→'); arrow.setAttribute('aria-hidden', 'true');
   link.append(symbol, copy, arrow);
   article.append(link, favorite(tool));
   if (tool.id.startsWith('custom-')) {

@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.459";
+const appVersion = "0.1.460";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -219,7 +219,7 @@ const uiText = {
     navExplore: "Explore",
     navMap: "Knowledge Map",
     navPdc: "PDC",
-    navCategories: "Fields",
+    navCategories: "Subjects",
     navLearning: "Learning",
     navQuickPickups: "General Knowledge Quick Pickups",
     navMenuOpen: "Open menu",
@@ -407,11 +407,12 @@ const uiText = {
     speakingRecommendStart: "Start a conversation ↗",
     speakingRecommendTools: "Explore Toolbox ↗",
 
-    homeCopy: "Answer three everyday questions and see what you noticed first.",
+    homeCopy: "Explore how you approach everyday situations, or browse subjects to find a story, song or concept.",
     homePrimary: "Start exploration",
+    homeBrowseSubjects: "Browse subjects",
     homeMapAction: "View Knowledge Map",
     homePdcAction: "Explore PDC",
-    homeQuickMirrorHint: "No login. No account. Just a quiet starting point.",
+    homeQuickMirrorHint: "Start with three quick questions. Then, if you like, explore 20 more situations.",
     homeSystemEyebrow: "One system, three steps",
     homeSystemTitle: "From knowledge awareness to better decisions",
     homeDiscoverLabel: "01 · Discover",
@@ -797,6 +798,9 @@ const uiText = {
     privacyTechTitle: "Technical processing",
     privacyTechP1: "Basic technical logs may exist through hosting and security providers such as Cloudflare.",
     privacyTechP2: "A browser visitor ID supports aggregate visit counts and article ratings. Submitting a rating sends that ID, the rating, the article path and the interface language to MapKAI.",
+    privacyServicesTitle: "AI tools and listening statistics",
+    privacyAiData: "PDC sends your question and relevant discussion context to Google Gemini. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.",
+    privacyMusicData: "Music sends a random playback session ID, the song ID and progress to count plays, completion and skips. Votes and article ratings contribute to shared totals. Clearing browser data removes local records. Contact MapKAI about server records.",
     privacyFutureTitle: "Future changes",
     privacyFutureP1: "If MapKAI introduces new features, accounts, or data practices in the future, this page should be updated clearly.",
     responsibleEyebrow: "Responsible Use",
@@ -844,7 +848,7 @@ const uiText = {
     navExplore: "探索",
     navMap: "知识地图",
     navPdc: "PDC",
-    navCategories: "知识镜头",
+    navCategories: "学科",
     navLearning: "学习路径",
     navQuickPickups: "通识知识快速拾取",
     navMenuOpen: "打开菜单",
@@ -1032,11 +1036,12 @@ const uiText = {
     speakingRecommendStart: "开始对话 ↗",
     speakingRecommendTools: "打开工具箱 ↗",
 
-    homeCopy: "做三个日常选择，看看你先注意到什么。",
+    homeCopy: "看看自己会如何面对日常情境，或直接浏览学科，找一个故事、一首歌或一个想了解的概念。",
     homePrimary: "开始探索",
+    homeBrowseSubjects: "浏览学科",
     homeMapAction: "查看知识地图",
     homePdcAction: "探索 PDC",
-    homeQuickMirrorHint: "无需登录，无需账号。只是一个安静的起点。",
+    homeQuickMirrorHint: "先做 3 道快速体验题，也可以接着探索另外 20 个情境。",
     homeSystemEyebrow: "一个系统，三个步骤",
     homeSystemTitle: "从认识知识结构，到做出更清晰的决定",
     homeDiscoverLabel: "01 · 发现",
@@ -1420,6 +1425,9 @@ const uiText = {
     privacyTechTitle: "技术处理",
     privacyTechP1: "托管和安全服务提供方，例如 Cloudflare，可能产生基础技术日志。",
     privacyTechP2: "浏览器访客标识用于访问统计和文章评分。提交评分时，MapKAI 会收到该标识、评分、文章路径与界面语言。",
+    privacyServicesTitle: "AI 工具与收听统计",
+    privacyAiData: "PDC 会把你的问题和相关讨论上下文发送给 Google Gemini。Speaking Studio 会把语音和你提供的背景发送给 Gemini。生成回顾时，MapKAI 会把对话文字发送给 Gemini。",
+    privacyMusicData: "音乐会发送随机播放会话标识、歌曲编号和播放进度，用于计算播放、听完和切歌次数。歌曲投票和文章评价会计入共享统计。清除浏览器数据可移除本机记录。如需查询服务器上的记录，请联系 MapKAI。",
     privacyFutureTitle: "未来变化",
     privacyFutureP1: "如果 MapKAI 未来引入新功能、账户或新的数据实践，本页面应清楚更新。",
     responsibleEyebrow: "负责任使用",
@@ -15569,9 +15577,8 @@ function applyLanguage() {
   setText('.nav-links a[data-route="/"]', t("navHome"));
   setText('.nav-links a[data-route="/explore"]', t("navExplore"));
   setText('.nav-links a[data-route="/map"]', t("navMap"));
-  setText('.nav-links a[data-route="/categories"]', t("navLearning"));
+  setText('.nav-links a[data-route="/categories"]', t("navCategories"));
   setText('.nav-links a[data-route="/toolbox/pdc"]', t("navPdc"));
-  setText(".nav-learning-trigger", t("navLearning"));
   setText('.nav-links a[data-route="/about"]', t("navAbout"));
   setText(".stories-page .stories-hero .eyebrow", t("storiesEyebrow"));
   setText(".stories-page .stories-hero h1", t("storiesTitle"));
@@ -15582,7 +15589,6 @@ function applyLanguage() {
   setText(".home-page .hero .eyebrow", t("homeEyebrow"));
   setText(".home-page .hero h1", t("homeTitle"));
   setText(".home-page .hero-copy", t("homeCopy"));
-  setAllText(".home-page .hero-actions .button", [t("homePrimary")]);
   setText(".home-page .hero-microcopy", t("homeQuickMirrorHint"));
   updateNavMenuState();
 
@@ -26853,7 +26859,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.459").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.460").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

@@ -27,7 +27,8 @@ function fixture({ useLocks = true } = {}) {
     const src = readFileSync(new URL(lang === 'zh' ? '../public/toolbox/app.js' : '../public/toolbox/en/app.js', import.meta.url), 'utf8');
     const elements = {}, get = id => elements[id] ||= element();
     const ctx = vm.createContext({
-      localStorage: shared, crypto, URL, navigator: { locks: useLocks ? locks : undefined },
+      localStorage: shared, crypto, URL, location: { origin: 'https://mapkai.example' },
+      navigator: { locks: useLocks ? locks : undefined },
       window: { addEventListener(type, cb) { if (type === 'storage') events.push(cb); } },
       document: { documentElement: { lang }, getElementById: get, querySelectorAll: () => [], createElement: element },
     });

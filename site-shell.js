@@ -2,6 +2,15 @@
 (() => {
   const body = document.body;
   const standalone = ['speaking', 'toolbox', 'music'].includes(body.dataset.mapkaiPage);
+  const destinations = [
+    { path: '/', en: 'Home', zh: '首页' },
+    { path: '/explore', en: 'Explore', zh: '探索' },
+    { path: '/map', en: 'Knowledge Map', zh: '知识地图' },
+    { path: '/categories', en: 'Subjects', zh: '学科' },
+    { path: '/emba/', en: 'EMBA', zh: 'EMBA' },
+    { path: '/toolbox/', en: 'MapKAI Toolbox', zh: 'MapKAI Toolbox' },
+    { path: '/about', en: 'About', zh: '关于' },
+  ];
   const language = () => document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
   const readTheme = () => { try { return localStorage.getItem('mapkaiTheme') === 'dark' ? 'dark' : 'light'; } catch { return 'light'; } };
   const persistTheme = theme => { try { localStorage.setItem('mapkaiTheme', theme); } catch {} };
@@ -9,10 +18,17 @@
   let panel, toggle, nav, themeGroup;
   const closeMenu = () => { if (!panel) return; panel.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); refreshLabels(); };
   function refreshLabels() {
-    const zh = language() === 'zh';
+    const lang = language();
+    const zh = lang === 'zh';
     if (nav) {
-      const labels = zh ? ['首页', '探索', '知识地图', '学习路径', 'MapKAI Toolbox', '关于'] : ['Home', 'Explore', 'Knowledge Map', 'Learning', 'MapKAI Toolbox', 'About'];
-      nav.querySelectorAll('a').forEach((link, index) => { link.textContent = labels[index]; if (index === 4) link.href = zh ? '/toolbox/' : '/toolbox/en/'; });
+      nav.querySelectorAll('a').forEach((link, index) => {
+        const { path, [lang]: label } = destinations[index];
+        link.textContent = label;
+        link.href = path === '/toolbox/' ? (zh ? path : '/toolbox/en/')
+          : path === '/emba/' ? path : `${path}?lang=${lang}`;
+      });
+      const brand = document.querySelector('.site-shell-header .brand');
+      if (brand) brand.href = `/?lang=${lang}`;
       nav.setAttribute('aria-label', zh ? '主导航' : 'Site');
       toggle.setAttribute('aria-label', toggle.getAttribute('aria-expanded') === 'true' ? (zh ? '关闭菜单' : 'Close menu') : (zh ? '打开菜单' : 'Open menu'));
     }
@@ -32,9 +48,16 @@
       for (let i = 0; i < 3; i++) toggle.append(document.createElement('span'));
       panel = document.createElement('div'); panel.id = 'site-shell-nav'; panel.className = 'nav-panel';
       nav = document.createElement('nav'); nav.className = 'nav-links';
-      ['/', '/explore', '/map', '/learning', '/toolbox/', '/about'].forEach((href, index) => {
-        const link = document.createElement('a'); link.href = href;
-        if (index === 4) { link.className = 'nav-toolbox toolbox-link is-current'; if (body.dataset.mapkaiPage === 'toolbox') link.setAttribute('aria-current', 'page'); }
+      destinations.forEach(({ path }) => {
+        const link = document.createElement('a'); link.href = path;
+        if (path === '/emba/') link.className = 'nav-emba';
+        if (path === '/toolbox/') {
+          link.className = 'nav-toolbox toolbox-link';
+          if (body.dataset.mapkaiPage === 'toolbox') {
+            link.classList.add('is-current');
+            link.setAttribute('aria-current', 'page');
+          }
+        }
         nav.append(link);
       });
       const preferences = document.createElement('div'); preferences.className = 'nav-preferences';

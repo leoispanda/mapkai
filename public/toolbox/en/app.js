@@ -6,7 +6,7 @@ const builtins = [
   { id: 'overview', name: 'Content Overview', description: 'See what is available and open what you want to learn.', category: 'learn', url: '/toolbox/overview/en/', icon: 'map' },
   { id: 'speaking', name: 'Speaking Studio', description: 'Practise spoken English and review your conversation.', category: 'speak', url: '/speaking/en/', icon: 'voice' },
   { id: 'map', name: 'Knowledge Map', description: 'Explore connections across fields of knowledge.', category: 'learn', url: '/map', icon: 'map' },
-  { id: 'stories', name: 'Knowledge Stories', description: 'Understand a concept through a story.', category: 'learn', url: '/categories', icon: 'book' },
+  { id: 'stories', name: 'Subjects', description: 'Understand a concept through a story.', category: 'learn', url: '/categories', icon: 'book' },
   { id: 'pdc', name: 'PDC Decision Room', description: 'Explore choices and next steps from different perspectives.', category: 'think', url: '/toolbox/pdc', icon: 'compass' },
   { id: 'frameworks', name: 'Thinking Frameworks', description: 'Find a thinking framework that fits your question.', category: 'learn', url: '/toolbox/frameworks/en/', icon: 'framework' },
   { id: 'metronome', name: 'Running Metronome', description: 'Run to the beat and set your own cadence.', category: 'other', url: '/toolbox/metronome/en/', icon: 'pulse' },
@@ -109,10 +109,19 @@ function card(tool) {
   const article = node('article', `tool-card ${tool.category}`);
   const symbol = node('span', 'tool-icon');
   symbol.innerHTML = `<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${icons[tool.icon] || icons.link}</svg>`;
-  const link = node('a', 'tool-link'); link.href = tool.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+  const link = node('a', 'tool-link');
+  const url = new URL(tool.url, location.origin);
+  const newTab = tool.id.startsWith('custom-') || url.origin !== location.origin;
+  if (newTab) {
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  } else if (['/categories', '/map', '/toolbox/pdc', '/music/'].includes(url.pathname)) {
+    url.searchParams.set('lang', document.documentElement.lang === 'en' ? 'en' : 'zh');
+  }
+  link.href = url.href;
   const copy = node('div', 'tool-copy');
   copy.append(node('h3', '', tool.name), node('p', 'tool-description', tool.description || 'A website or tool you saved.'));
-  const arrow = node('span', 'open-label', '↗'); arrow.setAttribute('aria-hidden', 'true');
+  const arrow = node('span', 'open-label', newTab ? '↗' : '→'); arrow.setAttribute('aria-hidden', 'true');
   link.append(symbol, copy, arrow);
   article.append(link, favorite(tool));
   if (tool.id.startsWith('custom-')) {
