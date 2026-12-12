@@ -26,6 +26,9 @@ export async function onRequest({ request, env = {} }) {
   if (userQuestion.length < 8) return json({ ok: false, error: "INVALID_QUESTION", message: "Please enter a decision question before starting." }, 400);
   if (userQuestion.length > 1200) return json({ ok: false, error: "QUESTION_TOO_LONG", message: "Please keep the decision question under 1200 characters." }, 400);
 
+  const guidance = readPdcGuidance(body);
+  if (guidance.error) return json({ ok: false, code: guidance.error, ...guidance }, 400);
+
   // Public PDC has one Gemini council. Legacy pass, founder and tier fields cannot select another service.
   const providerEnv = { ...env, PDC_DIALOGUE_PROVIDER: "gemini" };
   const phase = body.final_recap === true ? "final" : body.continue_phase === true ? "continue" : "start";
@@ -49,7 +52,7 @@ export async function onRequest({ request, env = {} }) {
         modeId, modeLabel: pdcModes[modeId].label, userQuestion, activeRoster, observerRoster,
         latestPhase: sanitizeLatestPhase(body.latest_phase), meetingMemory: sanitizeMeetingMemory(body.meeting_memory),
         voteSummary: sanitizeVoteSummary(body.vote_summary),
-        userInterventions: Array.isArray(body.user_interventions) ? body.user_interventions.map(item => cleanText(item, 300)).filter(Boolean).slice(-8) : [],
+        userInterventions: guidance.texts,
         provider, env: providerEnv, tierInfo,
       });
       requireGeneratedResult(result);
@@ -61,7 +64,7 @@ export async function onRequest({ request, env = {} }) {
       modeId, modeLabel: pdcModes[modeId].label, sessionRoster: activeRoster, observerRoster, userQuestion,
       provider, roundNumber, phaseType: String(body.phase_type || "A").toUpperCase() === "B" ? "B" : "A",
       previousSummary: cleanText(body.previous_summary, 1200), meetingMemory: sanitizeMeetingMemory(body.meeting_memory),
-      userIntervention: cleanText(body.user_intervention, 500), env: providerEnv, tierInfo,
+      userIntervention: guidance.texts.join("\n"), env: providerEnv, tierInfo,
     });
     requireGeneratedResult(result);
     const nextPhase = Array.isArray(result.rounds) && result.rounds.length ? result.rounds[0] : null;
@@ -75,6 +78,32 @@ export async function onRequest({ request, env = {} }) {
   } catch (error) {
     return generationErrorResponse(error, phase);
   }
+}
+
+function readPdcGuidance(body) {
+  // Older clients send a single string for discussion or a list of strings for recaps.
+  const invalid = { error: "INVALID_GUIDANCE", message: "Check the format of your conditions and retry." };
+  const entries = body.user_interventions ?? [];
+  if (!Array.isArray(entries)) return invalid;
+  const texts = [];
+  const seen = new Map();
+  for (const entry of [...entries, body.user_intervention ?? ""]) {
+    const legacy = typeof entry === "string";
+    const raw = legacy ? entry : entry?.text;
+    if (typeof raw !== "string") return invalid;
+    const text = raw.replace(/\r\n?/g, "\n");
+    if (text.length > 500) return { error: "GUIDANCE_TOO_LONG", message: "Shorten each condition to at most 500 units." };
+    if (!legacy) {
+      if (!text.trim() || typeof entry.id !== "string" || !entry.id || entry.id.length > 80) return invalid;
+      if (seen.has(entry.id)) {
+        if (seen.get(entry.id) !== text) return invalid;
+        continue;
+      }
+      seen.set(entry.id, text);
+    }
+    if (text.trim()) texts.push(text);
+  }
+  return { texts };
 }
 
 async function readRequestJson(request) {

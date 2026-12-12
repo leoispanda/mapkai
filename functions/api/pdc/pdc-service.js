@@ -1973,8 +1973,8 @@ ${compactMemoryItems.length ? compactMemoryItems.map((item) => `- ${item}`).join
 Compact member state summaries:
 ${memberStateSummaries.length ? JSON.stringify(memberStateSummaries) : "None yet; this may be the opening phase."}
 
-User guidance:
-${normalizeShortText(userIntervention, 300) || "None."}
+Active user conditions (apply all of them, disregarding earlier conditions missing from this list):
+${userIntervention || "None."}
 
 Instructions:
 - This is a real PDC council phase for the exact user question.
@@ -3155,8 +3155,8 @@ ${activeRoster.map((p) => `${p.id}: displayName=${p.displayName || p.englishName
 Archived perspective summaries:
 ${archivedSummaries.map((p) => `${p.speakerId}: ${p.name} — ${p.role}. Archived phase: ${p.archivedPhase || "not specified"}. Archived because: ${p.reasonArchived || "not specified"}. Archived stance: ${p.archivedView || "not specified"}. Last contribution: ${p.lastContribution || "not specified"}.`).join("\n") || "None"}
 
-User guidance history:
-${(userInterventions || []).filter(Boolean).slice(-5).join("\n") || "None"}
+Active user conditions (apply all of them, disregarding earlier conditions missing from this list):
+${(userInterventions || []).filter(Boolean).join("\n") || "None"}
 
 Return JSON only:
 {

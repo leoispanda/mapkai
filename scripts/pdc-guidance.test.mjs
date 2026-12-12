@@ -1,0 +1,158 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+import { onRequest } from '../functions/api/pdc/start.js';
+
+const source = readFileSync(new URL('../script.js', import.meta.url), 'utf8');
+const question = 'Should I take the pilot project?';
+const condition = n => '🚲\n' + '中'.repeat(n - 7) + '禁止夜班';
+const endpoint = body => onRequest({
+  request: new Request('https://example.invalid/api/pdc/start', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ user_question: question, ...body }),
+  }),
+  env: { GEMINI_API_KEY: 'synthetic-only' },
+});
+
+test('Gemini receives whole active conditions for discussion and recap, including legacy requests', async t => {
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async (_url, options) => {
+    calls.push(JSON.parse(options.body).contents[0].parts[0].text);
+    return new Response(null, { status: 429 });
+  });
+  t.mock.method(console, 'warn', () => {});
+  for (const action of [{ continue_phase: true }, { final_recap: true }]) {
+    const texts = [299, 300, 301, 500].map(condition);
+    for (const length of [6, 9]) {
+      const entries = Array.from({ length }, (_, i) => ({ id: 'key-' + i, text: texts[i] || 'Extra ' + i }));
+      const response = await endpoint({ ...action, user_interventions: [...entries, entries[0]] });
+      assert.equal(response.status, 429);
+      const prompt = calls.at(-1);
+      for (const entry of entries) assert.ok(prompt.includes(entry.text));
+      assert.equal(prompt.split(texts[0]).length, 2);
+    }
+    const legacy = action.final_recap ? { user_interventions: [condition(500)] } : { user_intervention: condition(500) };
+    assert.equal((await endpoint({ ...action, ...legacy })).status, 429);
+    assert.ok(calls.at(-1).includes(condition(500)));
+    const count = calls.length;
+    const invalid = await endpoint({ ...action, user_interventions: [{ id: 'x', text: condition(501) }] });
+    assert.equal(invalid.status, 400);
+    assert.equal((await invalid.json()).code, 'GUIDANCE_TOO_LONG');
+    assert.equal((await endpoint({ ...action, user_intervention: condition(501) })).status, 400);
+    assert.equal((await endpoint({ ...action, user_question: 'a'.repeat(1201) })).status, 400);
+    assert.equal((await endpoint({ ...action, previous_summary: '中'.repeat(22000) })).status, 413);
+    assert.equal(calls.length, count);
+  }
+  assert.equal((await endpoint({ continue_phase: true, user_question: 'b'.repeat(1200), user_intervention: condition(500).replace('\n', '\r\n') })).status, 429);
+  assert.ok(calls.at(-1).includes(condition(500)));
+});
+
+const uiNames = [
+  'createPdcBaseState', 'preparePdcGuidance', 'acceptPdcGuidance', 'renderPdcPhaseGuidance',
+  'updatePdcGuidance', 'removePdcCondition', 'serializePdcContext', 'getPdcPhases',
+  'continuePdcPhase', 'requestNextPdcPhase', 'requestPdcFinalRecap', 'stopAndSummarizePdc',
+  'isCurrentPdcGeneration', 'cancelPdcGenerationRequest', 'fetchPdcGeneration', 'getPdcRequestErrorMessage',
+  'getNextPdcPhaseSpec', 'getPdcPhaseLabel', 'clampPdcIndex', 'isPdcPreparedResponse', 'isPdcPlaybackActive',
+];
+const uiSource = uiNames.map(name => {
+  const fn = source.match(new RegExp('^(?:async )?function ' + name + '\\([\\s\\S]*?^\\}', 'm'))?.[0];
+  assert.ok(fn, name);
+  return fn;
+}).join('\n');
+const live = () => Response.json({
+  ok: true, provider: 'gemini', phase: { roundNumber: 2, phaseType: 'A', dialogue: [{ text: 'Example' }] },
+  recap: { decisionFrame: 'Pilot' },
+});
+function client() {
+  const draft = { value: '' };
+  const requests = [];
+  const ctx = vm.createContext({
+    AbortController, TextEncoder, pdcGenerationRequest: null, pdcGenerationTimeoutMs: 100,
+    setTimeout(callback) { ctx.timeOut = callback; }, clearTimeout() {},
+    document: { querySelector: () => draft }, t: key => key, escapeHtml: String,
+    renderPdcPilot() { draft.value = ctx.pdcState.pendingPhaseGuidance; },
+    beginPdcWarmup() {}, cancelPdcWarmup() {}, finishPdcWarmup() {}, beginPdcPhasePlayback() {},
+    getPdcRosterPersonas: () => [], buildPdcCompactPhaseMemory: () => ({}), normalizePdcPhase: phase => phase,
+    normalizePdcReintroducedForDisplay: () => null, normalizePdcRecapSectionsForDisplay: x => x,
+    appendPdcMemberHistoryFromPhase() {}, applyPdcRosterUpdate() {}, reply: live,
+    fetch: async (_url, options) => { requests.push(JSON.parse(options.body)); return ctx.reply(options.signal); },
+  });
+  vm.runInContext(uiSource, ctx);
+  ctx.pdcState = ctx.createPdcBaseState({
+    question, pdcSessionId: 'session', recap: { councilRoom: {} },
+    pdcPhases: [{ roundNumber: 1, phaseType: 'A', dialogue: [{ text: 'Start' }] }],
+  });
+  return { ctx, draft, requests, state: ctx.pdcState };
+}
+
+test('oversize paste stays editable, retries reuse ids, edits and removals reach the recap', async () => {
+  const { ctx, draft, requests, state } = client();
+  draft.value = condition(501);
+  await ctx.continuePdcPhase();
+  await ctx.stopAndSummarizePdc();
+  assert.equal(requests.length, 0);
+  assert.match(ctx.renderPdcPhaseGuidance(), /501\/500/);
+  assert.equal(draft.value, condition(501));
+  draft.value = condition(500);
+  ctx.reply = () => Response.json({ code: 'MODEL_RATE_LIMITED' }, { status: 429 });
+  await ctx.continuePdcPhase();
+  assert.equal(state.userInterventions.length, 0);
+  assert.equal(draft.value, condition(500));
+  ctx.reply = live;
+  await ctx.continuePdcPhase();
+  assert.deepEqual(requests[0].user_interventions, requests[1].user_interventions);
+  for (let i = 2; i <= 9; i++) {
+    draft.value = 'Extra ' + i;
+    await ctx.continuePdcPhase();
+    assert.equal(requests.at(-1).user_interventions[0].text, condition(500));
+  }
+  assert.equal(new Set(state.userInterventions.map(x => x.id)).size, 9);
+  ctx.removePdcCondition('condition-1');
+  ctx.updatePdcGuidance({ dataset: { pdcCondition: 'condition-2' }, value: 'new', closest: () => ({ querySelector: () => ({}) }), setAttribute() {} });
+  draft.value = 'include this in recap';
+  await ctx.stopAndSummarizePdc();
+  const last = requests.at(-1);
+  assert.equal(last.final_recap, true);
+  assert.equal(last.user_interventions.length, 9);
+  assert.deepEqual(last.user_interventions[0], { id: 'condition-2', text: 'new' });
+  assert.equal(last.user_interventions.at(-1).text, 'include this in recap');
+  assert.ok(!JSON.stringify(last).includes('禁止夜班'));
+  assert.equal(state.discussionStopped, true);
+});
+
+test('timeout, cancellation and a late response never append or clear a draft', async () => {
+  for (const action of ['cancelPdcGenerationRequest', 'timeOut', 'newSession']) {
+    const { ctx, draft, state } = client();
+    let finish;
+    ctx.reply = () => new Promise(resolve => { finish = resolve; });
+    draft.value = condition(301);
+    const operation = ctx.continuePdcPhase();
+    if (action === 'newSession') ctx.pdcState = ctx.createPdcBaseState({ pdcSessionId: 'next' });
+    else ctx[action]();
+    finish(live());
+    await operation;
+    assert.equal(state.userInterventions.length, 0);
+    assert.equal(state.pdcPhases.length, 1);
+    assert.equal(state.pendingPhaseGuidance, condition(301));
+    if (action === 'newSession') assert.equal(ctx.pdcState.pdcPhases.length, 0);
+    else assert.equal(state.phaseMessage, action === 'timeOut' ? 'pdcGenerationTimeout' : 'pdcGenerationCancelled');
+  }
+});
+
+test('64 KiB budget first removes redundant details and never drops a condition', async () => {
+  const { ctx, draft, requests, state } = client();
+  const conditions = [{ id: 'a', text: condition(500) }];
+  const encoded = ctx.serializePdcContext({
+    user_interventions: conditions, latest_phase: { dialogue: ['中'.repeat(24000)], blueWhaleSummary: { text: 'Summary' } },
+  });
+  assert.ok(Buffer.byteLength(encoded) <= 65536);
+  assert.deepEqual(JSON.parse(encoded).user_interventions, conditions);
+  state.userInterventions = Array.from({ length: 46 }, (_, i) => ({ id: 'x' + i, text: condition(500) }));
+  draft.value = 'Keep draft';
+  await ctx.stopAndSummarizePdc();
+  assert.equal(requests.length, 0);
+  assert.equal(state.finalRecapError, 'pdcContextTooLarge');
+  assert.equal(draft.value, 'Keep draft');
+  assert.equal(state.userInterventions.length, 46);
+});

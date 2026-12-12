@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.446";
+const appVersion = "0.1.447";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -326,9 +326,14 @@ const uiText = {
     pdcCouncilSpeaking: "The council is still speaking...",
     pdcSummarySuggestion: "You have enough discussion to ask for a summary. You can also continue exploring.",
     pdcRoundLabel: (round, phase) => `Round ${round}${phase} — ${phase === "A" ? "Views" : "Challenges & votes"}`,
-    pdcGuideLabel: "Guide the next round",
+    pdcGuideLabel: "Add a condition (optional)",
     pdcGuidePlaceholder: "Optional: what should the council focus on next?",
-    pdcGuideCopy: "The next round builds on the discussion and your guidance.",
+    pdcGuideCopy: "These conditions apply to the next discussion and the recap. Edit or remove them here. Each has a 500-unit limit. Some emoji count as two.",
+    pdcActiveCondition: (n) => `Active condition ${n}`,
+    pdcRemoveCondition: "Remove condition",
+    pdcConditionTooLong: "Please shorten each condition to 500 units or fewer. Your draft is still here.",
+    pdcConditionEmpty: "Enter a condition or remove the empty one.",
+    pdcContextTooLarge: "The discussion is too large to send. Shorten or remove a condition and try again. Your draft is still here.",
     pdcCouncilMembers: "Council members",
     pdcActiveMembers: "Speaking members",
     pdcObservers: "Observers",
@@ -945,9 +950,14 @@ const uiText = {
     pdcCouncilSpeaking: "委员会还在发言……",
     pdcSummarySuggestion: "讨论已经积累了一些观点，你可以生成总结，也可以继续深入。",
     pdcRoundLabel: (round, phase) => `第 ${round} 轮 ${phase} — ${phase === "A" ? "观点" : "挑战与投票"}`,
-    pdcGuideLabel: "引导下一轮",
+    pdcGuideLabel: "新增条件（选填）",
     pdcGuidePlaceholder: "选填：下一轮希望重点讨论什么？",
-    pdcGuideCopy: "下一轮会结合已有讨论和你的引导继续深入。",
+    pdcGuideCopy: "这些条件会用于后续讨论和总结，可在这里编辑或撤销。每条最多 500 个字符，部分表情占两个字符。",
+    pdcActiveCondition: (n) => `生效条件 ${n}`,
+    pdcRemoveCondition: "撤销条件",
+    pdcConditionTooLong: "请将每条条件缩短至 500 个字符以内。草稿已保留。",
+    pdcConditionEmpty: "请填写空白条件或将它撤销。",
+    pdcContextTooLarge: "讨论内容超过发送上限。请缩短或撤销部分条件后重试，草稿已保留。",
     pdcCouncilMembers: "委员会成员",
     pdcActiveMembers: "发言成员",
     pdcObservers: "观察成员",
@@ -12017,6 +12027,7 @@ function createPdcBaseState(overrides = {}) {
     advancedAuditCompletedSessionId: "",
     providerDiagnostics: null,
     userInterventions: [],
+    guidanceSequence: 0,
     discussionStopped: false,
     phaseLoading: false,
     phaseMessage: "",
@@ -12114,6 +12125,7 @@ function resetPdcSessionState({ question = "", status = "ready", message = "" } 
     advancedAuditCompletedSessionId: "",
     providerDiagnostics: null,
     userInterventions: [],
+    guidanceSequence: 0,
     discussionStopped: false,
     phaseLoading: false,
     phaseMessage: "",
@@ -13296,14 +13308,90 @@ function renderPdcDemoRoundControls({ hasDialogue, playbackActive = false, curre
   </div>`;
 }
 
-function renderPdcPhaseGuidance(currentRound) {
-  if (pdcState.discussionStopped || pdcState.demoMode) return "";
+function renderPdcPhaseGuidance() {
+  if (pdcState.demoMode || (pdcState.discussionStopped && !pdcState.userInterventions.length)) return "";
+  const locked = pdcState.discussionStopped || pdcState.phaseLoading || pdcState.finalRecapLoading;
+  const field = ({ id, text }, index) => {
+    const label = id ? t("pdcActiveCondition", index + 1) : t("pdcGuideLabel");
+    const attributes = id ? `data-pdc-condition="${escapeHtml(id)}"` : "data-pdc-phase-guidance";
+    // HTML drops a newline immediately after the opening textarea tag.
+    const content = (text.startsWith("\n") ? "\n" : "") + text;
+    return `<div>
+      <label><span>${escapeHtml(label)} · <span data-pdc-condition-count>${text.length}/500</span></span>
+        <textarea ${attributes} rows="3" ${locked ? "readonly" : ""} placeholder="${escapeHtml(t("pdcGuidePlaceholder"))}">${escapeHtml(content)}</textarea>
+      </label>
+      ${id && !locked ? `<button class="button secondary" type="button" data-pdc-remove-condition="${escapeHtml(id)}" aria-label="${escapeHtml(t("pdcRemoveCondition") + " " + (index + 1))}">${escapeHtml(t("pdcRemoveCondition"))}</button>` : ""}
+    </div>`;
+  };
   return `<div class="pdc-phase-guidance">
-    <label><span>${escapeHtml(t("pdcGuideLabel"))}</span>
-      <textarea data-pdc-phase-guidance maxlength="500" rows="3" placeholder="${escapeHtml(t("pdcGuidePlaceholder"))}">${escapeHtml(pdcState.pendingPhaseGuidance || "")}</textarea>
-    </label>
-    <p>${escapeHtml(t("pdcGuideCopy"))}</p>
+    ${pdcState.userInterventions.map(field).join("")}
+    ${pdcState.discussionStopped ? "" : field({ text: pdcState.pendingPhaseGuidance })}
+    ${pdcState.discussionStopped ? "" : `<p>${escapeHtml(t("pdcGuideCopy"))}</p>`}
   </div>`;
+}
+
+function updatePdcGuidance(input) {
+  const id = input.dataset.pdcCondition;
+  if (id) {
+    const entry = pdcState.userInterventions.find(item => item.id === id);
+    if (entry) entry.text = input.value;
+  } else {
+    pdcState.pendingPhaseGuidance = input.value;
+  }
+  const count = input.closest("label").querySelector("[data-pdc-condition-count]");
+  count.textContent = `${input.value.length}/500`;
+  input.setAttribute("aria-invalid", String(input.value.length > 500));
+}
+
+function removePdcCondition(id) {
+  if (pdcState.phaseLoading || pdcState.finalRecapLoading || pdcState.discussionStopped) return;
+  pdcState.userInterventions = pdcState.userInterventions.filter(item => item.id !== id);
+  pdcState.phaseMessage = "";
+  renderPdcPilot();
+}
+
+// Keep the same id through retries. Commit a new condition only after a live result.
+function preparePdcGuidance() {
+  const input = document.querySelector("[data-pdc-phase-guidance]");
+  if (input) pdcState.pendingPhaseGuidance = input.value.replace(/\r\n?/g, "\n");
+  const text = pdcState.pendingPhaseGuidance;
+  const conditions = pdcState.userInterventions.map(item => ({ ...item }));
+  if (text.trim()) conditions.push({ id: `condition-${pdcState.guidanceSequence + 1}`, text });
+  const tooLong = text.length > 500 || conditions.some(item => item.text.length > 500);
+  if (tooLong || conditions.some(item => !item.text.trim())) {
+    pdcState.phaseMessage = t(tooLong ? "pdcConditionTooLong" : "pdcConditionEmpty");
+    renderPdcPilot();
+    return null;
+  }
+  pdcState.phaseMessage = "";
+  return conditions;
+}
+
+function acceptPdcGuidance(conditions) {
+  if (conditions.length > pdcState.userInterventions.length) pdcState.guidanceSequence++;
+  pdcState.userInterventions = conditions;
+  pdcState.pendingPhaseGuidance = "";
+}
+
+function serializePdcContext(payload) {
+  const encoder = new TextEncoder();
+  const fits = body => encoder.encode(body).byteLength <= 64 * 1024;
+  let body = JSON.stringify(payload);
+  if (fits(body)) return body;
+  // Drop only optional context, never shorten a question or an active condition.
+  const phase = payload.latest_phase;
+  if (phase) payload.latest_phase = {
+    phaseLabel: phase.phaseLabel, roundNumber: phase.roundNumber, phaseType: phase.phaseType,
+    blueWhaleSummary: phase.blueWhaleSummary, rosterUpdate: phase.rosterUpdate,
+  };
+  delete payload.observer_roster_context;
+  if (payload.meeting_memory) payload.meeting_memory = {
+    compactSummary: payload.meeting_memory.compactSummary,
+    compactMemory: payload.meeting_memory.compactMemory,
+  };
+  body = JSON.stringify(payload);
+  if (!fits(body)) throw new Error(t("pdcContextTooLarge"));
+  return body;
 }
 
 function getPdcPlaybackForRound(round) {
@@ -13678,6 +13766,8 @@ function getPdcRequestErrorMessage(data, fallback = t("pdcLiveUnavailable")) {
     MODEL_INVALID_RESPONSE: "pdcUnreadableResponse",
     MODEL_BLOCKED: "pdcQuestionBlocked",
     INVALID_QUESTION: "pdcQuestionRequired",
+    GUIDANCE_TOO_LONG: "pdcConditionTooLong",
+    BODY_TOO_LARGE: "pdcContextTooLarge",
   };
   const key = messages[data?.code || data?.error];
   return key ? t(key) : data?.message || fallback;
@@ -13685,16 +13775,16 @@ function getPdcRequestErrorMessage(data, fallback = t("pdcLiveUnavailable")) {
 
 async function continuePdcPhase() {
   const room = pdcState.recap?.councilRoom;
-  if (!room || pdcState.discussionStopped || pdcState.phaseLoading || pdcState.finalRecapLoading || isPdcPlaybackActive()) return;
+  if (!room || pdcState.demoMode || pdcState.discussionStopped || pdcState.phaseLoading || pdcState.finalRecapLoading || isPdcPlaybackActive()) return;
   const phases = getPdcPhases(room);
   const phaseIndex = clampPdcIndex(pdcState.activeRoundIndex, phases.length);
   const currentPhase = phases[phaseIndex];
   const dialogueLength = Array.isArray(currentPhase?.dialogue) ? currentPhase.dialogue.length : 0;
   if (!dialogueLength) return;
   const nextIndex = phaseIndex + 1;
-  const guidanceInput = document.querySelector("[data-pdc-phase-guidance]");
-  const userIntervention = (guidanceInput ? guidanceInput.value : pdcState.pendingPhaseGuidance || "").trim().slice(0, 500);
-  pdcState.pendingPhaseGuidance = userIntervention;
+  if (nextIndex !== phases.length) return;
+  const conditions = preparePdcGuidance();
+  if (!conditions) return;
   const sessionState = pdcState;
   const sessionId = pdcState.pdcSessionId;
   pdcState.phaseLoading = true;
@@ -13703,16 +13793,14 @@ async function continuePdcPhase() {
   const activeWarmupPersonas = getPdcRosterPersonas(room, phases).filter((persona) => pdcState.activeRosterIds.includes(persona.id));
   beginPdcWarmup({ ...nextSpec, activePersonas: activeWarmupPersonas });
   try {
-    if (!phases[nextIndex]) {
-      phases.push(await requestNextPdcPhase({ previousPhase: currentPhase, room, userIntervention }));
-    }
+    const nextPhase = await requestNextPdcPhase({ previousPhase: currentPhase, room, conditions });
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
+    phases.push(nextPhase);
     const warmupDiagnostics = finishPdcWarmup();
     pdcState.activeRoundIndex = nextIndex;
     pdcState.phaseMessage = "";
     pdcState.finalRecapError = "";
-    if (userIntervention) pdcState.userInterventions.push(userIntervention);
-    pdcState.pendingPhaseGuidance = "";
+    acceptPdcGuidance(conditions);
     if (warmupDiagnostics) {
       if (pdcState.providerDiagnostics?.contentDiagnostics) {
         pdcState.providerDiagnostics.contentDiagnostics = { ...pdcState.providerDiagnostics.contentDiagnostics, ...warmupDiagnostics };
@@ -13732,13 +13820,14 @@ async function continuePdcPhase() {
   }
 }
 
-async function requestNextPdcPhase({ previousPhase, room, userIntervention }) {
+async function requestNextPdcPhase({ previousPhase, room, conditions }) {
+  const userIntervention = pdcState.pendingPhaseGuidance;
   const nextSpec = getNextPdcPhaseSpec(previousPhase);
   const headers = { "Content-Type": "application/json" };
   const { response, data } = await fetchPdcGeneration({
     method: "POST",
     headers,
-    body: JSON.stringify({
+    body: serializePdcContext({
       continue_phase: true,
       mode_id: "personal",
       user_question: pdcState.question || room.decisionOnTable || "",
@@ -13761,7 +13850,7 @@ async function requestNextPdcPhase({ previousPhase, room, userIntervention }) {
       phase_label: nextSpec.phaseLabel,
       previous_summary: previousPhase?.blueWhaleSummary?.text || "",
       meeting_memory: buildPdcCompactPhaseMemory(previousPhase),
-      user_intervention: userIntervention,
+      user_interventions: conditions,
     }),
   });
   if (!response.ok || data.ok !== true || !data.phase) throw new Error(getPdcRequestErrorMessage(data));
@@ -13893,13 +13982,15 @@ function getNextPdcPhaseSpec(previousPhase) {
 async function stopAndSummarizePdc() {
   if (!pdcState.recap || pdcState.demoMode || pdcState.discussionStopped) return;
   if (pdcState.finalRecapLoading || pdcState.phaseLoading || isPdcPlaybackActive()) return;
+  const conditions = preparePdcGuidance();
+  if (!conditions) return;
   const sessionState = pdcState;
   const sessionId = pdcState.pdcSessionId;
   pdcState.finalRecapLoading = true;
   pdcState.finalRecapError = "";
   renderPdcPilot();
   try {
-    const result = await requestPdcFinalRecap();
+    const result = await requestPdcFinalRecap(conditions);
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
     if (!result.recap || isPdcPreparedResponse(result)) throw new Error(t("pdcLiveUnavailable"));
     pdcState.councilTier = result.effectiveTier || result.councilTier || pdcState.councilTier || "standard";
@@ -13922,6 +14013,7 @@ async function stopAndSummarizePdc() {
       final: result,
       advancedAudit: null,
     };
+    acceptPdcGuidance(conditions);
     pdcState.discussionStopped = true;
   } catch (error) {
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
@@ -13939,7 +14031,7 @@ async function stopAndSummarizePdc() {
   }
 }
 
-async function requestPdcFinalRecap() {
+async function requestPdcFinalRecap(conditions) {
   const room = pdcState.recap?.councilRoom || {};
   const phases = getPdcPhases(room);
   const latestPhase = phases[clampPdcIndex(pdcState.activeRoundIndex, phases.length)] || phases[phases.length - 1] || null;
@@ -13947,12 +14039,12 @@ async function requestPdcFinalRecap() {
   const { response, data } = await fetchPdcGeneration({
     method: "POST",
     headers,
-    body: JSON.stringify({
+    body: serializePdcContext({
       final_recap: true,
       mode_id: "personal",
       user_question: pdcState.question || room.decisionOnTable || "",
       council_tier: "standard",
-      latest_phase: latestPhase,
+      latest_phase: latestPhase && { ...latestPhase, userIntervention: undefined },
       meeting_memory: latestPhase?.meetingMemory || null,
       vote_summary: latestPhase?.voteSummary || null,
       active_roster_ids: pdcState.activeRosterIds.length ? pdcState.activeRosterIds : getPdcRosterPersonas(room, phases).map((persona) => persona.id),
@@ -13969,7 +14061,7 @@ async function requestPdcFinalRecap() {
         };
       }),
       final_reintroduced_perspective: pdcState.finalReintroducedPerspective,
-      user_interventions: pdcState.userInterventions,
+      user_interventions: conditions,
     }),
   });
   if (!response.ok || data.ok !== true) throw new Error(getPdcRequestErrorMessage(data));
@@ -14854,6 +14946,7 @@ async function startPdcExperience() {
       },
     } : null;
     pdcState.userInterventions = [];
+    pdcState.guidanceSequence = 0;
     pdcState.discussionStopped = false;
     beginPdcPhasePlayback(0);
   } catch (error) {
@@ -26289,7 +26382,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.446").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.447").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26397,6 +26490,11 @@ document.addEventListener("click", (event) => {
     const personaId = pdcPersona.dataset.pdcPersona;
     pdcState.selectedPersonaId = pdcState.selectedPersonaId === personaId ? "" : personaId;
     renderPdcPilot();
+    return;
+  }
+  const removeCondition = event.target.closest("[data-pdc-remove-condition]");
+  if (removeCondition) {
+    removePdcCondition(removeCondition.dataset.pdcRemoveCondition);
     return;
   }
   if (event.target.closest("[data-pdc-continue-phase]")) {
@@ -26563,6 +26661,9 @@ document.addEventListener("keydown", (event) => {
   }
 });
 document.addEventListener("input", (event) => {
+  if (event.target.matches("[data-pdc-phase-guidance], [data-pdc-condition]")) {
+    updatePdcGuidance(event.target);
+  }
   if (event.target.matches("[data-pdc-question]")) {
     pdcState.question = event.target.value.slice(0, 1200);
     const count = document.querySelector(".pdc-count");
