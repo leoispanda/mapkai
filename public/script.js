@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.434";
+const appVersion = "0.1.435";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16042,7 +16042,17 @@ const storyThemeSongIds = {
   "0511-natural-selection": "538e3af7-60f8-48e9-a4e1-31d826e63fb6",
   "0512-enzyme-catalysis": "be007b1e-a20f-4b63-abad-52e1f165275a",
   "0512-feedback-inhibition": "42c301b1-4153-404c-a705-f44929d2478f",
-  "0512-protein-structure-function": "ff0df805-c241-4c0f-a5a9-415c0cefb7bf"
+  "0512-protein-structure-function": "ff0df805-c241-4c0f-a5a9-415c0cefb7bf",
+  "0521-ecological-resilience": "5bff38a6-fefe-482f-99ea-1ed22b8082f7",
+  "0522-carrying-capacity": "fe127311-d1cc-4804-868c-9f38671135a6",
+  "0522-trophic-cascade": "d2dd490a-16c4-4ece-a8c4-b27cc9dc9b3c",
+  "0531-stoichiometry": "4aae2f8c-6077-4278-9f39-f04f23d5d5f0",
+  "0532-deep-time": "34d88c54-a56a-4c79-8a94-938b82e058d5",
+  "0532-plate-tectonics": "facb4cde-feef-4b20-ab01-b60ceefcd9d8",
+  "0533-conservation-of-energy": "36bfe446-120b-461c-b1f8-bedaffc8cfe2",
+  "0533-entropy": "ba8f57c7-c7e0-48f0-a29f-12351abb6e4d",
+  "0533-field-concept": "a4332751-e4f0-44e8-975c-744e99840eae",
+  "0541-invariance": "e8fc4ebf-23f8-401c-b6c9-e86cd25ba0b7"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -20362,6 +20372,69 @@ const categoryGroupSongEditions = {
         "zh": "环境科学",
         "en": "Environmental sciences"
       }
+    },
+    {
+      "id": "5bff38a6-fefe-482f-99ea-1ed22b8082f7",
+      "title": "248 This Side of the Rope - MapKAI - Environmental sciences - Ecological resilience and tipping points",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《绳子两边的草地》创作。",
+        "en": "A story-theme song for The Lawn on Either Side of the Rope."
+      },
+      "style": {
+        "zh": "田园独立民谣 · 原始歌词",
+        "en": "Pastoral indie folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "环境科学",
+        "en": "Environmental sciences"
+      }
+    },
+    {
+      "id": "fe127311-d1cc-4804-868c-9f38671135a6",
+      "title": "249 Ninety Here This Morning - MapKAI - Natural environments and wildlife - Carrying capacity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《九十只的牌子》创作。",
+        "en": "A story-theme song for A Sign for Ninety Birds."
+      },
+      "style": {
+        "zh": "指弹乡村民谣 · 原始歌词",
+        "en": "Fingerstyle country-folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "自然环境与野生生物",
+        "en": "Natural environments and wildlife"
+      }
+    },
+    {
+      "id": "d2dd490a-16c4-4ece-a8c4-b27cc9dc9b3c",
+      "title": "250 Look Through the Little Glass - MapKAI - Natural environments and wildlife - Trophic cascade",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《洞少的那排》创作。",
+        "en": "A story-theme song for The Row with Fewer Holes."
+      },
+      "style": {
+        "zh": "室内乐民谣流行 · 原始歌词",
+        "en": "Chamber folk-pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "自然环境与野生生物",
+        "en": "Natural environments and wildlife"
+      }
     }
   ],
   "053": [
@@ -20426,6 +20499,132 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "化学",
         "en": "Chemistry"
+      }
+    },
+    {
+      "id": "4aae2f8c-6077-4278-9f39-f04f23d5d5f0",
+      "title": "251 One Back, Two Wings - MapKAI - Chemistry - Stoichiometry",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《还有一对翅膀》创作。",
+        "en": "A story-theme song for One Pair of Wings Left."
+      },
+      "style": {
+        "zh": "轻快原声流行 · 原始歌词",
+        "en": "Upbeat acoustic pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "化学",
+        "en": "Chemistry"
+      }
+    },
+    {
+      "id": "34d88c54-a56a-4c79-8a94-938b82e058d5",
+      "title": "252 Between Two Taps - MapKAI - Earth sciences - Deep time",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《两声之间》创作。",
+        "en": "A story-theme song for Between Two Taps."
+      },
+      "style": {
+        "zh": "钢琴民谣抒情曲 · 原始歌词",
+        "en": "Piano folk ballad · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "地球科学",
+        "en": "Earth sciences"
+      }
+    },
+    {
+      "id": "facb4cde-feef-4b20-ab01-b60ceefcd9d8",
+      "title": "253 When the Second Bell Rings - MapKAI - Earth sciences - Plate tectonics",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《第二幕还冒烟吗》创作。",
+        "en": "A story-theme song for Does It Smoke in Scene Two?."
+      },
+      "style": {
+        "zh": "独立室内流行 · 原始歌词",
+        "en": "Indie chamber pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "地球科学",
+        "en": "Earth sciences"
+      }
+    },
+    {
+      "id": "36bfe446-120b-461c-b1f8-bedaffc8cfe2",
+      "title": "254 Same Moon, Same Red Mark - MapKAI - Physics - Conservation of energy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《月亮怎么变重了》创作。",
+        "en": "A story-theme song for Has the Moon Got Heavier?."
+      },
+      "style": {
+        "zh": "原声布鲁斯 · 原始歌词",
+        "en": "Acoustic blues · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "物理学",
+        "en": "Physics"
+      }
+    },
+    {
+      "id": "ba8f57c7-c7e0-48f0-a29f-12351abb6e4d",
+      "title": "255 Warm Air Behind the Fridge - MapKAI - Physics - Entropy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《冰箱背后的热风》创作。",
+        "en": "A story-theme song for The Warm Air Behind the Fridge."
+      },
+      "style": {
+        "zh": "轻柔酒廊爵士 · 原始歌词",
+        "en": "Soft lounge jazz · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "物理学",
+        "en": "Physics"
+      }
+    },
+    {
+      "id": "a4332751-e4f0-44e8-975c-744e99840eae",
+      "title": "256 One Circle, One Arrow - MapKAI - Physics - Field concept",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《贴纸朝哪边》创作。",
+        "en": "A story-theme song for Which Way Should the Sticker Point?."
+      },
+      "style": {
+        "zh": "明快合成器流行 · 原始歌词",
+        "en": "Bright synth-pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "物理学",
+        "en": "Physics"
       }
     }
   ],
@@ -21414,6 +21613,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "统计学",
         "en": "Statistics"
+      }
+    },
+    {
+      "id": "e8fc4ebf-23f8-401c-b6c9-e86cd25ba0b7",
+      "title": "257 Two Turn Red, Two Turn White - MapKAI - Mathematics - Invariance",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《只留一颗红星》创作。",
+        "en": "A story-theme song for Just One Red Star."
+      },
+      "style": {
+        "zh": "原声剧场民谣 · 原始歌词",
+        "en": "Acoustic theater folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "数学",
+        "en": "Mathematics"
       }
     }
   ],
@@ -22588,7 +22808,17 @@ const categorySongTopicLabelsZh = {
   "Natural selection": "自然选择",
   "Enzyme catalysis": "酶催化",
   "Feedback inhibition": "反馈抑制",
-  "Protein structure and function": "蛋白质结构与功能"
+  "Protein structure and function": "蛋白质结构与功能",
+  "Ecological resilience and tipping points": "生态韧性与临界点",
+  "Carrying capacity": "环境承载力",
+  "Trophic cascade": "营养级联",
+  "Stoichiometry": "化学计量",
+  "Deep time": "深时",
+  "Plate tectonics": "板块构造",
+  "Conservation of energy": "能量守恒",
+  "Entropy": "熵",
+  "Field concept": "场概念",
+  "Invariance": "不变量"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -23047,6 +23277,36 @@ const categorySongEditionFieldCodes = {
   ],
   "ff0df805-c241-4c0f-a5a9-415c0cefb7bf": [
     "0512"
+  ],
+  "5bff38a6-fefe-482f-99ea-1ed22b8082f7": [
+    "0521"
+  ],
+  "fe127311-d1cc-4804-868c-9f38671135a6": [
+    "0522"
+  ],
+  "d2dd490a-16c4-4ece-a8c4-b27cc9dc9b3c": [
+    "0522"
+  ],
+  "4aae2f8c-6077-4278-9f39-f04f23d5d5f0": [
+    "0531"
+  ],
+  "34d88c54-a56a-4c79-8a94-938b82e058d5": [
+    "0532"
+  ],
+  "facb4cde-feef-4b20-ab01-b60ceefcd9d8": [
+    "0532"
+  ],
+  "36bfe446-120b-461c-b1f8-bedaffc8cfe2": [
+    "0533"
+  ],
+  "ba8f57c7-c7e0-48f0-a29f-12351abb6e4d": [
+    "0533"
+  ],
+  "a4332751-e4f0-44e8-975c-744e99840eae": [
+    "0533"
+  ],
+  "e8fc4ebf-23f8-401c-b6c9-e86cd25ba0b7": [
+    "0541"
   ]
 };
 
@@ -26304,7 +26564,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.434").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.435").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
