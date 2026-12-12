@@ -1,4 +1,8 @@
 {
+  "未能读取工具箱。请检查浏览器存储设置。": "Could not load your toolbox. Check your browser storage settings.",
+  "工具已在其他标签页更改，请查看最新内容。": "Another tab changed this tool. Check the latest version.",
+  "另存为新工具": "Save as a new tool",
+  "此工具已在其他标签页修改或移除。可将当前草稿另存为新工具。": "Another tab changed or removed this tool. You can save your draft as a new tool.",
   "内容总览": "Content Overview",
   "一眼看清已有内容，直接打开想学的。": "See what is available and open what you want to learn.",
   "个人主页 · Turnpo": "Personal Profile · Turnpo",

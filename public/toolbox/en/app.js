@@ -29,30 +29,79 @@ const icons = {
 function validUrl(value) {
   try { const url = new URL(value); return ['http:', 'https:'].includes(url.protocol) && !url.username && !url.password ? url.href : null; } catch { return null; }
 }
-let state = { tools: [], favorites: ['speaking'] };
-let loadIssue = false;
-try {
-  const raw = JSON.parse(localStorage.getItem(key));
-  if (raw) {
-    if (!Array.isArray(raw.tools) || !Array.isArray(raw.favorites)) throw new Error();
-    state.tools = raw.tools.filter(t => t && typeof t.id === 'string' && t.id.startsWith('custom-') && typeof t.name === 'string' && t.name.trim() && typeof t.description === 'string' && categories[t.category] && validUrl(t.url)).slice(0, 100);
-    state.favorites = raw.favorites.filter(id => typeof id === 'string');
-  }
-} catch { loadIssue = true; }
+function readCollection(snapshot) {
+  if (snapshot === null) return { tools: [], favorites: ['speaking'] };
+  const raw = JSON.parse(snapshot);
+  if (!Array.isArray(raw?.tools) || !Array.isArray(raw.favorites)) throw new Error('Invalid collection');
+  const tools = raw.tools.filter(t => t && typeof t.id === 'string' && t.id.startsWith('custom-') && typeof t.name === 'string' && t.name.trim() && typeof t.description === 'string' && categories[t.category] && validUrl(t.url));
+  if (tools.length !== raw.tools.length || tools.length > 100 || new Set(tools.map(t => t.id)).size !== tools.length) throw new Error('Invalid tools');
+  return { tools, favorites: [...new Set(raw.favorites.filter(id => typeof id === 'string'))] };
+}
+let state = readCollection(null);
 let filter = 'all', editing = null, removed = null;
 function showNotice(message, undo = false) { $('notice-text').textContent = message; $('notice').hidden = false; $('undo').hidden = !undo; }
-function persist(next) {
-  try { localStorage.setItem(key, JSON.stringify(next)); state = next; return true; }
-  catch { showNotice('Could not save. Check your browser storage or privacy settings and try again.'); return false; }
+function refreshCollection() {
+  try { state = readCollection(localStorage.getItem(key)); }
+  catch { showNotice('Could not load your toolbox. Check your browser storage settings.'); }
+  render();
+}
+
+// Apply an operation to the latest collection inside the origin-wide lock.
+// Without Web Locks, retry when the serialized version changes during a read.
+async function persist(change) {
+  function commit() {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const snapshot = localStorage.getItem(key);
+      const next = readCollection(snapshot);
+      const { action, tool, original } = change;
+      const index = next.tools.findIndex(item => item.id === tool.id);
+      const current = next.tools[index];
+      const favorites = new Set(next.favorites);
+      const wasFavorite = favorites.has(tool.id);
+      if (original && JSON.stringify(current) !== JSON.stringify(original)) return { conflict: true };
+      if (action === 'favorite') {
+        if (tool.id.startsWith('custom-') && !current) return { conflict: true };
+        if (change.selected) favorites.add(tool.id);
+        else favorites.delete(tool.id);
+      } else if (action === 'remove') {
+        next.tools.splice(index, 1);
+        favorites.delete(tool.id);
+      } else if (action === 'edit') {
+        next.tools[index] = tool;
+      } else if (action === 'add') {
+        if (current) return { conflict: true };
+        if (next.tools.length >= 100) return { full: true };
+        next.tools.push(tool);
+        if (change.selected) favorites.add(tool.id);
+      } else throw new Error('Invalid tool operation');
+      next.favorites = [...favorites];
+      if (localStorage.getItem(key) !== snapshot) continue;
+      localStorage.setItem(key, JSON.stringify(next));
+      state = next;
+      return { ok: true, wasFavorite };
+    }
+    return { conflict: true };
+  }
+  let result;
+  try { result = navigator.locks ? await navigator.locks.request(key, commit) : commit(); }
+  catch { result = { error: true }; }
+  if (!result.ok) {
+    refreshCollection();
+    result.message = result.conflict ? 'Another tab changed this tool. Check the latest version.'
+      : result.full ? 'Your toolbox has 100 tools. Remove one before adding another.'
+      : 'Could not save. Check your browser storage or privacy settings and try again.';
+    showNotice(result.message, Boolean(removed));
+  }
+  return result;
 }
 function node(tag, className, text) { const el = document.createElement(tag); if (className) el.className = className; if (text) el.textContent = text; return el; }
 function favorite(tool) {
   const selected = state.favorites.includes(tool.id);
   const button = node('button', `favorite${selected ? ' selected' : ''}`, selected ? '★' : '☆');
   button.type = 'button'; button.setAttribute('aria-label', `${selected ? 'Remove favorite' : 'Add favorite'}: ${tool.name}`); button.setAttribute('aria-pressed', String(selected));
-  button.onclick = () => {
-    const next = selected ? state.favorites.filter(id => id !== tool.id) : [...state.favorites, tool.id];
-    if (persist({ ...state, favorites: next })) { render(); showNotice(selected ? 'Removed from favorites.' : 'Added to favorites.'); }
+  button.onclick = async () => {
+    const result = await persist({ action: 'favorite', tool, selected: !selected });
+    if (result.ok) { render(); showNotice(selected ? 'Removed from favorites.' : 'Added to favorites.'); }
   };
   return button;
 }
@@ -70,10 +119,10 @@ function card(tool) {
     const actions = node('div', 'card-actions'); const edit = node('button', '', 'Edit'); const remove = node('button', '', 'Remove from toolbox');
     edit.setAttribute('aria-label', `Edit: ${tool.name}`); remove.setAttribute('aria-label', `Remove: ${tool.name}`);
     edit.onclick = () => openDialog(tool);
-    remove.onclick = () => {
-      const wasFavorite = state.favorites.includes(tool.id);
-      if (persist({ tools: state.tools.filter(t => t.id !== tool.id), favorites: state.favorites.filter(id => id !== tool.id) })) {
-        removed = { tool, wasFavorite }; render(); showNotice(`Removed “${tool.name}”.`, true);
+    remove.onclick = async () => {
+      const result = await persist({ action: 'remove', tool, original: tool });
+      if (result.ok) {
+        removed = { tool, wasFavorite: result.wasFavorite }; render(); showNotice(`Removed “${tool.name}”.`, true);
       }
     };
     actions.append(edit, remove); article.append(actions);
@@ -91,7 +140,7 @@ function render() {
   document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
 }
 function openDialog(tool) {
-  editing = tool?.id || null;
+  editing = tool || null;
   $('tool-form').reset(); $('form-error').textContent = '';
   $('dialog-title').textContent = tool ? 'Edit tool' : 'Add a tool';
   $('save-tool').textContent = tool ? 'Save changes' : 'Add tool ↗';
@@ -100,24 +149,35 @@ function openDialog(tool) {
 }
 $('add-tool').onclick = () => openDialog();
 $('close-dialog').onclick = () => $('tool-dialog').close();
-$('tool-form').onsubmit = event => {
+$('tool-dialog').oncancel = event => { if ($('save-tool').disabled) event.preventDefault(); };
+$('tool-form').onsubmit = async event => {
   event.preventDefault();
+  if ($('save-tool').disabled) return;
   const name = $('tool-name').value.trim(), url = validUrl($('tool-url').value.trim());
   if (!name || !url) { $('form-error').textContent = 'Enter a name and a full http:// or https:// address without a username or password.'; return; }
-  if (!editing && state.tools.length >= 100) { $('form-error').textContent = 'Your toolbox has 100 tools. Remove one before adding another.'; return; }
-  const item = { id: editing || `custom-${crypto.randomUUID()}`, name, url, description: $('tool-description').value.trim(), category: $('tool-category').value };
-  const tools = editing ? state.tools.map(t => t.id === editing ? item : t) : [...state.tools, item];
-  if (!persist({ ...state, tools })) { $('form-error').textContent = 'Could not save. Your entries are still here.'; return; }
+  const item = { id: editing?.id || `custom-${crypto.randomUUID()}`, name, url, description: $('tool-description').value.trim(), category: $('tool-category').value };
+  $('save-tool').disabled = $('close-dialog').disabled = true;
+  const result = await persist({ action: editing ? 'edit' : 'add', tool: item, original: editing });
+  $('save-tool').disabled = $('close-dialog').disabled = false;
+  if (!result.ok) {
+    if (result.conflict && editing) {
+      editing = null;
+      $('save-tool').textContent = 'Save as a new tool';
+      $('form-error').textContent = 'Another tab changed or removed this tool. You can save your draft as a new tool.';
+    } else $('form-error').textContent = result.message;
+    return;
+  }
   $('tool-dialog').close(); filter = 'all'; $('search').value = ''; render(); showNotice(editing ? 'Changes saved.' : 'Tool added.');
 };
-$('undo').onclick = () => {
+$('undo').onclick = async () => {
   if (!removed) return;
   const { tool, wasFavorite } = removed;
-  if (state.tools.some(item => item.id === tool.id)) return;
-  if (persist({ tools: [...state.tools, tool], favorites: wasFavorite ? [...state.favorites, tool.id] : state.favorites })) { removed = null; render(); showNotice('Tool restored.'); }
+  const result = await persist({ action: 'add', tool, selected: wasFavorite });
+  if (result.ok) { removed = null; render(); showNotice('Tool restored.'); }
 };
 $('search').oninput = render;
 document.querySelectorAll('[data-filter]').forEach(button => { button.onclick = () => { filter = button.dataset.filter; render(); }; });
 $('reset-filter').onclick = () => { filter = 'all'; $('search').value = ''; render(); };
-render();
-if (loadIssue) showNotice('Could not read your saved collection. Showing the built-in MapKAI tools.');
+window.addEventListener('storage', event => { if (event.key === key || event.key === null) refreshCollection(); });
+window.addEventListener('pageshow', event => { if (event.persisted) refreshCollection(); });
+refreshCollection();
