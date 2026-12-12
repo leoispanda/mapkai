@@ -63,7 +63,7 @@ function reader() {
   Object.assign(ctx, {
     escapeHtml: String, resetCategorySongModules: blank, refreshCategorySongModules: blank,
     getConceptFableDetailMetaText: blank, renderStoryDetailHeader: String, renderKnowledgeCrossLinks: blank,
-    renderConceptFableModule: blank, renderStoryMusic: blank, renderStoryMusicVideo: blank,
+    renderConceptFableModule: blank, renderSubjectPractice: blank, renderStoryMusic: blank, renderStoryMusicVideo: blank,
     renderSiblingConceptFables: blank, renderStoryRatingPanel: blank, renderStoryNavigation: blank,
     loadStoryRatingForArticle(id) { ratings.push(id); }, normalizeRoute: String,
   });

@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.460";
+const appVersion = "0.1.461";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -12807,7 +12807,8 @@ async function initPdcPilotPage() {
   if (normalizeRoute(window.location.pathname) !== "/toolbox/pdc/session") return;
   replacePdcPilotUrl();
   if (pdcState.status === "idle" || !pdcState.valid) {
-    resetPdcSessionState({ question: "", status: "ready", message: "" });
+    const question = globalThis.MapKAISubjectPractice?.fromHash(window.location.hash || "", "pdc", currentLanguage) || "";
+    resetPdcSessionState({ question, status: "ready", message: "" });
   }
   renderPdcPilot();
 }
@@ -16516,6 +16517,7 @@ function renderConceptFableDetail(fableId, loadedFable = null) {
     ${renderConceptFableModule(fable)}
     ${renderStoryMusic(fable)}
     ${renderStoryMusicVideo(fable)}
+    ${renderSubjectPractice(fable.fieldCode, fable.id)}
     ${renderSiblingConceptFables(fable)}
     ${renderStoryRatingPanel(ratingArticle)}
     ${renderStoryNavigation(ratingArticle)}`;
@@ -16634,6 +16636,30 @@ function renderMapStoryLayer() {
     .join("");
 }
 
+function renderSubjectPractice(fieldCode, storyId = "") {
+  const preset = globalThis.MapKAISubjectPractice?.presets.find(item =>
+    item.field === fieldCode && (!storyId || item.story === storyId));
+  if (!preset) return "";
+  const lang = currentLanguage === "zh" ? "zh" : "en";
+  const zh = lang === "zh";
+  const hash = `#practice=${preset.story}`;
+  const speakingPath = zh ? "/speaking/" : "/speaking/en/";
+  const frameworkPath = zh ? "/toolbox/frameworks/" : "/toolbox/frameworks/en/";
+  const tool = (id, label, href) => `<details data-subject-practice-tool="${id}">
+    <summary>${label}</summary>
+    <p>${escapeHtml(preset[id][lang])}</p>
+    <a class="button secondary" href="${href}${hash}">${zh ? "打开草稿" : "Open draft"}</a>
+  </details>`;
+  return `<section class="subject-practice" aria-labelledby="subjectPracticeTitle">
+    <h2 id="subjectPracticeTitle">${zh ? "用一用这个概念" : "Put the concept to work"}</h2>
+    ${storyId ? "" : `<p><a href="/concept-fables/${preset.story}" data-route="/concept-fables/${preset.story}">${escapeHtml(getConceptFableValue(getConceptFableById(preset.story), "title"))}</a></p>`}
+    <p><a href="${frameworkPath}#${preset.framework}">${preset.name[lang]}</a> · ${preset.why[lang]}</p>
+    <p>${zh ? "展开查看将带入的示例。你可以编辑草稿。开始练习时，工具才会发送内容。" : "Expand to see the example. You can edit the draft. The tool sends it when you start."}</p>
+    ${tool("speaking", zh ? "用英语讲一讲" : "Explain it in English", speakingPath + "?lang=" + lang)}
+    ${tool("pdc", zh ? "用 PDC 比较做法" : "Compare options in PDC", "/toolbox/pdc/session?lang=" + lang)}
+  </section>`;
+}
+
 function renderFieldDetail(code) {
   resetCategorySongModules();
   const target = document.getElementById("fieldDetailCard");
@@ -16699,6 +16725,7 @@ function renderFieldDetail(code) {
         : `<p class="field-core-fables-pending">${escapeHtml(t("fieldCoreFablesPending"))}</p>`}
     </section>
     ${renderFieldSongs(field, `/fields/${code}`)}
+    ${renderSubjectPractice(field.code)}
     <dl class="story-meta founder-only">
       <div><dt>Area</dt><dd>${escapeHtml(area ? getAreaDisplayTitle(area) : "Not available")}</dd></div>
       <div><dt>Narrow field</dt><dd>${escapeHtml(narrowField?.title || "Not available")}</dd></div>
@@ -26859,7 +26886,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.460").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.461").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

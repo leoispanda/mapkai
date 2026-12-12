@@ -13,7 +13,7 @@ await import('./build-article-share.mjs');
 for (const file of ['content-share.js', 'content-share.css', 'shared-work.js']) {
   await cp(new URL(file, root), new URL(`public/${file}`, root));
 }
-for (const file of ['site-shell.css', 'site-shell.js', 'home-toolbox.css', 'home-toolbox.js', 'map-progress.js', 'script.js', 'styles.css', 'finance-course.js', 'factory-review.html', 'factory-review.js']) {
+for (const file of ['site-shell.css', 'site-shell.js', 'home-toolbox.css', 'home-toolbox.js', 'map-progress.js', 'subject-practice.js', 'script.js', 'styles.css', 'finance-course.js', 'factory-review.html', 'factory-review.js']) {
   await cp(new URL(file, root), new URL(`public/${file}`, root));
 }
 await syncMapMirrors();

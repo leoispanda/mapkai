@@ -4600,6 +4600,10 @@ canvas {
 .category-story-column { min-width: 0; }
 .category-page > .mapkai-video-preview { margin-bottom: 24px; }
 .field-music { margin: 28px 0; }
+.subject-practice { margin: 28px 0; padding: 18px; border: 1px solid var(--line); border-radius: 12px; }
+.subject-practice h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.subject-practice details { padding: 9px 0; }
+.subject-practice summary { cursor: pointer; font-weight: 600; }
 .field-music h2 { margin: 0 0 12px; color: var(--muted); font-size: 0.85rem; font-weight: 600; }
 .field-music-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; }
 .category-song-module { min-width: 0; }

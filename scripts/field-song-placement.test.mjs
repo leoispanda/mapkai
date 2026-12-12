@@ -28,6 +28,7 @@ const tracks = Object.fromEntries(['categorySongTracks', 'categoryGroupSongTrack
   'categorySongTopicLabelsZh'].map(name => [name, literal(name)]));
 function harness(language = 'en') {
   const context = vm.createContext({ ...tracks, categories, currentLanguage: language, URLSearchParams,
+    renderSubjectPractice: () => '',
     getPublicCategoryTitle: code => `Category ${code}`, getFieldDisplayTitle: field => field.title,
     getCategoryGroupForField: field => {
       const category = categories.find(c => c.groups.some(g => g.fields.some(([code]) => code === field.code)));
