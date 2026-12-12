@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.456";
+const appVersion = "0.1.457";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -15693,9 +15693,7 @@ function applyLanguage() {
     target.textContent = t("footerNotice");
   });
 
-  renderCategories();
-  renderStories();
-  renderConceptFables();
+  renderRouteListing(normalizeRoute(window.location.pathname));
   renderTopRatedStories();
   const activeField = normalizeRoute(window.location.pathname).match(/^\/fields\/([a-z0-9-]+)$/);
   if (activeField) renderFieldDetail(activeField[1]);
@@ -15705,12 +15703,11 @@ function applyLanguage() {
   if (activeConceptFable) renderConceptFableDetail(activeConceptFable[1]);
   const activeLensStory = normalizeRoute(window.location.pathname).match(/^\/lens-stories\/([a-z0-9-]+)$/);
   if (activeLensStory) renderLensStoryDetail(activeLensStory[1]);
-  renderStoryMap();
+  if (normalizeRoute(window.location.pathname) === "/map") renderStoryMap();
   if (document.getElementById("categoryDetail")?.classList.contains("is-active")) {
     const match = normalizeRoute(window.location.pathname).match(/^\/categories\/(\d{2})$/);
     if (match) renderCategoryDetail(match[1]);
   }
-  renderLearning();
   renderMessageBoards();
   if (document.body.classList.contains("founder-mode")) loadFounderMessages();
   renderPdcPilot();
@@ -15730,6 +15727,15 @@ function normalizeRoute(path) {
   }
   const clean = (path || "/").replace(/\/$/, "") || "/";
   return legacyPdcRoutes[clean] || clean;
+}
+
+function renderRouteListing(route) {
+  if (route === "/categories") renderCategories();
+  if (route === "/stories") renderStories();
+  if (route === "/concept-fables") renderConceptFables();
+  if (route === "/categories/04/0412") renderField();
+  if (route === "/learning") renderLearning();
+  if (route === "/learning/foundation") renderPassport("pathPassport", modulePassports.path);
 }
 
 function goToRoute(route, replace = false, link) {
@@ -15840,6 +15846,7 @@ function goToRoute(route, replace = false, link) {
   });
 
   if (languageChanged) applyLanguage();
+  else renderRouteListing(visibleTarget);
   if (visibleTarget === "/toolbox/pdc/session") initPdcPilotPage();
   closeNavMenu();
   if (visibleTarget === "/map" || visibleTarget === "/map-challenge") loadMapChallengeProgress();
@@ -16502,6 +16509,7 @@ function renderStoryMap() {
 function renderCoverageSummary() {
   const target = document.getElementById("coverageSummary");
   const founderTarget = document.getElementById("coverageFounderDashboard");
+  if (!target && !founderTarget) return;
   const stats = getCoverageStats();
   if (target) {
     target.innerHTML = `
@@ -26522,7 +26530,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.456").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.457").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26848,23 +26856,14 @@ window.addEventListener("storage", event => {
 window.addEventListener("popstate", () => goToRoute(normalizeRoute(window.location.pathname), true));
 window.addEventListener("hashchange", () => goToRoute(normalizeRoute(window.location.pathname), true));
 
-renderCategories();
-renderStories();
-renderConceptFables();
-renderTopRatedStories();
-renderStoryMap();
+const initialRoute = normalizeRoute(window.location.pathname);
 renderContactSections();
 renderSiteFooters();
 registerVisit();
-renderPassport("pathPassport", modulePassports.path);
-renderField();
-renderLearning();
 renderChallenge();
 renderReflectionPanel();
-drawKnowledgeMap();
 applyTheme();
 applyLanguage();
-const initialRoute = normalizeRoute(window.location.pathname);
 goToRoute(initialRoute, true);
 loadStoryRatings();
 
@@ -26895,8 +26894,7 @@ function setFounderMode(enabled) {
     pdcFounderStatus = { state: "idle", detail: "" };
   }
   drawKnowledgeMap();
-  renderStories();
-  renderStoryMap();
+  if (normalizeRoute(window.location.pathname) === "/map") renderStoryMap();
   renderChallenge();
   renderMapChallenge();
   if (normalizeRoute(window.location.pathname) === "/toolbox/pdc/session") {

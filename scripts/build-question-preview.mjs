@@ -147,6 +147,7 @@ export function buildPreview(options) {
   const out = mkdtempSync(join(tmpdir(), 'mapkai-question-preview-'));
   const scripts = [...preview.html.matchAll(/(?:src|href)="\/([\w./-]+\.(?:js|css))(?:\?[^"]*)?"/g)]
     .map(match => match[1]).filter(file => file !== preview.file);
+  if (scripts.includes('content/field-fables-index.js')) scripts.push('content/field-fable-bodies');
   for (const file of new Set([...scripts, 'assets', 'map3d.js', 'map3d-flora.js', 'map3d-terrain.js'])) {
     cpSync(join(base, file), join(out, file), { recursive: true });
   }

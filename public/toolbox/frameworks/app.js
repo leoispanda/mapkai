@@ -1,7 +1,7 @@
-import { frameworks } from './data.js?v=0.1.456';
-import { diagramNotes, drawDiagram } from './diagrams.js?v=0.1.456';
-import { references, categories, evidence } from './references.js?v=0.1.456';
-import { categoryStories } from './stories.js?v=0.1.456';
+import { frameworks } from './data.js?v=0.1.457';
+import { diagramNotes, drawDiagram } from './diagrams.js?v=0.1.457';
+import { references, categories, evidence } from './references.js?v=0.1.457';
+import { categoryStories } from './stories.js?v=0.1.457';
 import { frameworkStoryFor } from './framework-stories.js?v=0.1.253';
 
 const language = document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';

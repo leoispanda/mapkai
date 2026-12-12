@@ -18,7 +18,7 @@ test('maps keep a valid subject, language and fragment through the history URL',
     languageKey:'language', supportedLanguages:['en','zh'], currentLanguage:'en', browserStorage:{setItem(){}},
     categories:[{code:'04'}], mapCodes:()=>['04'], document:{querySelectorAll:()=>[],querySelector:()=>null,body:{classList:{toggle(){}}}},
     pages:[], routeLinks:[], legacyPdcRoutes:{}, getHiddenStoriesRedirectRoute:()=>null, isFounderMode:()=>false, setFounderMode(){},
-    closeNavMenu(){}, loadMapChallengeProgress(){}, applyLanguage(){}, updateRouteMeta(){},
+    closeNavMenu(){}, loadMapChallengeProgress(){}, applyLanguage(){}, updateRouteMeta(){}, renderRouteListing(){},
   });
   vm.runInContext(['normalizeRoute','goToRoute','resolveRequestedMapSubject'].map(read).join('\n'),context);
   context.link = { href:'https://mapkai.test/map?subject=04&lang=zh#details', dataset:{} };
@@ -32,4 +32,22 @@ test('maps keep a valid subject, language and fragment through the history URL',
   vm.runInContext('goToRoute("/map", true)',context);
   assert.deepEqual(calls.at(-1), ['replaceState','/map?lang=en']);
   assert.equal(vm.runInContext('resolveRequestedMapSubject()',context), '');
+});
+
+test('the first route renders only its relevant listing', () => {
+  const calls = [];
+  const render = name => () => calls.push(name);
+  const c = vm.createContext({
+    renderCategories:render('categories'), renderStories:render('stories'),
+    renderConceptFables:render('fables'), renderField:render('field'),
+    renderLearning:render('learning'), renderPassport:render('passport'),
+    modulePassports:{path:{}},
+  });
+  vm.runInContext(read('renderRouteListing'), c);
+  for (const route of ['/', '/explore', '/toolbox/pdc', '/map', '/concept-fables/0011-prerequisite-structure']) {
+    c.renderRouteListing(route);
+  }
+  assert.deepEqual(calls, []);
+  for (const route of ['/categories','/concept-fables','/learning/foundation']) c.renderRouteListing(route);
+  assert.deepEqual(calls,['categories','fables','passport']);
 });
