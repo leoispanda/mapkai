@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.440";
+const appVersion = "0.1.441";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -766,15 +766,15 @@ const uiText = {
     privacyLowP2: "MapKAI does not require or build a customer profile for the current exploration flow.",
     privacyLowP3: "We do not use advertising tracking for the current MapKAI experience.",
     privacyQuizTitle: "Quiz and reflection data",
-    privacyQuizP1: "Quiz progress is not linked to a personal profile. The current exploration result is generated in your browser and can disappear when you leave or refresh.",
-    privacyQuizP2: "Raw quiz records are not stored by default. If temporary quality checks are introduced later, records should be anonymized, aggregated, or deleted regularly, preferably within 30 days.",
-    privacyQuizP3: "Aggregated statistics may be used to improve questions and site experience if they are not linked to personal profiles.",
+    privacyQuizP1: "Explore results are calculated during your visit. Map Challenge progress is saved in this browser when storage is available.",
+    privacyQuizP2: "Map Challenge stores question IDs and results in this browser. Older progress may also contain the text of selected answers. Use the clear progress action on Map Challenge to remove challenge records from this browser.",
+    privacyQuizP3: "Explore choices and Map Challenge answers stay in this browser. If you copy an Explore prompt to an AI service, that service receives the text you paste.",
     privacyContactTitle: "Contact is optional",
     privacyContactP1: "If you send a contact message, MapKAI uses it only to respond to you. Contact messages are separate from quiz progress and should be reviewed or deleted periodically.",
     privacyContactP2: "Please avoid sharing highly sensitive personal information in the message box.",
     privacyTechTitle: "Technical processing",
     privacyTechP1: "Basic technical logs may exist through hosting and security providers such as Cloudflare.",
-    privacyTechP2: "MapKAI uses browser storage for small product states such as language preference, Founder mode state, and visitor-count continuity. See the Cookies page for more detail.",
+    privacyTechP2: "A browser visitor ID supports aggregate visit counts and article ratings. Submitting a rating sends that ID, the rating, the article path and the interface language to MapKAI.",
     privacyFutureTitle: "Future changes",
     privacyFutureP1: "If MapKAI introduces new features, accounts, or data practices in the future, this page should be updated clearly.",
     responsibleEyebrow: "Responsible Use",
@@ -795,10 +795,10 @@ const uiText = {
     cookiesLead: "We do not use advertising or tracking cookies for the current MapKAI experience. If this changes, we will update this page clearly and request consent where required.",
     cookiesCurrentTitle: "Current approach",
     cookiesCurrentP1: "The current code audit did not find advertising scripts, tracking pixels, or third-party analytics tags.",
-    cookiesCurrentP2: "MapKAI uses localStorage for language preference, Founder mode state, a local visitor id used by the visitor counter, and temporary interface state. The audit did not find sessionStorage usage. The repository also includes email-auth endpoints that can set a short-lived login challenge cookie if those endpoints are configured and used; this is not required for the current public exploration flow.",
+    cookiesCurrentP2: "Browser storage holds preferences, challenge progress, a visitor ID and local interface state. Music uses session storage to keep its playback session and sends listening progress to MapKAI. Some protected or login features can set their own cookies.",
     cookiesCurrentP3: "Hosting and security providers may still process basic technical logs when pages or API routes are requested.",
     cookiesManageTitle: "Managing storage",
-    cookiesManageP1: "You can clear cookies and browser storage through your browser settings. Clearing localStorage may reset language preference, visitor-count continuity, and local interface state.",
+    cookiesManageP1: "Use Clear progress in Map Challenge to remove its records in this browser. Browser settings can clear other local site data and preferences. These actions do not delete server records.",
     termsEyebrow: "Terms",
     termsTitle: "Terms of use",
     termsLead: "MapKAI is currently a free knowledge initiative. It provides educational and reflection support.",
@@ -1367,15 +1367,15 @@ const uiText = {
     privacyLowP2: "当前探索流程不需要，也不会建立客户档案。",
     privacyLowP3: "当前 MapKAI 体验不使用广告追踪。",
     privacyQuizTitle: "答题与反思数据",
-    privacyQuizP1: "答题进度不会绑定到个人档案。当前探索结果在你的浏览器中生成，离开或刷新后可以消失。",
-    privacyQuizP2: "默认不保存原始答题记录。如果未来为了质量改进临时收集，应进行匿名化、聚合，或定期删除，最好在 30 天内处理。",
-    privacyQuizP3: "如果统计结果不绑定个人档案，MapKAI 可能使用聚合统计来改进题目和网站体验。",
+    privacyQuizP1: "Explore 结果在本次访问期间于浏览器内计算。浏览器可以存储数据时，知识地图挑战进度会保存在本机。",
+    privacyQuizP2: "知识地图挑战在本机保存题号与答题结果。旧记录可能仍含所选答案原文。可在知识地图挑战中清除本机记录。",
+    privacyQuizP3: "Explore 选择与地图挑战的作答留在本机。若将 Explore 提示词粘贴到 AI 服务，该服务会收到你主动粘贴的内容。",
     privacyContactTitle: "联系是可选的",
     privacyContactP1: "如果你发送联系留言，MapKAI 只会用它来回复你。联系留言与答题进度分开，并应定期查看或删除。",
     privacyContactP2: "请避免在留言框中提交高度敏感的个人信息。",
     privacyTechTitle: "技术处理",
     privacyTechP1: "托管和安全服务提供方，例如 Cloudflare，可能产生基础技术日志。",
-    privacyTechP2: "MapKAI 使用浏览器存储保存少量产品状态，例如语言偏好、Founder mode 状态、访客计数连续性。更多细节见 Cookies 页面。",
+    privacyTechP2: "浏览器访客标识用于访问统计和文章评分。提交评分时，MapKAI 会收到该标识、评分、文章路径与界面语言。",
     privacyFutureTitle: "未来变化",
     privacyFutureP1: "如果 MapKAI 未来引入新功能、账户或新的数据实践，本页面应清楚更新。",
     responsibleEyebrow: "负责任使用",
@@ -1396,10 +1396,10 @@ const uiText = {
     cookiesLead: "当前 MapKAI 体验不使用广告或追踪 cookies。如果未来发生变化，我们会清楚更新本页面，并在需要时请求同意。",
     cookiesCurrentTitle: "当前方式",
     cookiesCurrentP1: "当前代码审计没有发现广告脚本、追踪像素或第三方 analytics 标签。",
-    cookiesCurrentP2: "MapKAI 使用 localStorage 保存语言偏好、Founder mode 状态、访客计数所需的本地 visitor id，以及临时界面状态。审计未发现 sessionStorage 使用。仓库中也包含邮箱验证端点；如果这些端点被配置并使用，可能设置一个短期 login challenge cookie，但当前公开探索流程不需要它。",
+    cookiesCurrentP2: "浏览器存储包含偏好、挑战进度、访客标识和本机界面状态。音乐使用会话存储保留播放会话，并向 MapKAI 发送播放进度。部分受限页面或登录功能可能设置各自的 Cookie。",
     cookiesCurrentP3: "当页面或 API 路由被请求时，托管和安全服务提供方仍可能处理基础技术日志。",
     cookiesManageTitle: "管理存储",
-    cookiesManageP1: "你可以在浏览器设置中清除 cookies 和浏览器存储。清除 localStorage 可能会重置语言偏好、访客计数连续性和本地界面状态。",
+    cookiesManageP1: "可在知识地图挑战中清除本机挑战进度。浏览器设置可清除其他本机站点数据和偏好。清除本机数据不会删除服务器上的记录。",
     termsEyebrow: "使用条款",
     termsTitle: "使用条款",
     termsLead: "MapKAI 目前是一个免费的知识倡议，提供教育与反思支持。",
@@ -15566,36 +15566,44 @@ function normalizeRoute(path) {
   return legacyPdcRoutes[clean] || clean;
 }
 
-function goToRoute(route, replace = false) {
+function goToRoute(route, replace = false, link) {
   let target = legacyPdcRoutes[route] || route || "/";
-  // Open the only public learning path without an extra landing-page click.
-  if (target === "/learning") {
-    target = "/categories";
-    if (replace && window.location.protocol !== "file:") {
-      history.replaceState({ route: target }, "", target + window.location.search + window.location.hash);
-    }
-  }
-  if (target === "/leoyangandxinli") {
-    target = "/";
-    replace = true;
-    if (window.location.protocol !== "file:") {
-      history.replaceState({ route: "/" }, "", "/");
-    }
-  }
-  if (target === "/knowledge-graph") {
-    target = "/categories";
-    replace = true;
-    if (window.location.protocol !== "file:") {
-      history.replaceState({ route: "/categories" }, "", "/categories");
-    }
-  }
+  const current = new URL(window.location.href);
+  const usesFile = current.protocol === "file:";
+  const destination = link ? new URL(link.href, current) : current;
+  const incoming = replace && destination.pathname === current.pathname;
+  const params = new URLSearchParams(incoming ? current.search : "");
+  const lang = destination.searchParams.get("lang") || current.searchParams.get("lang");
+  if (supportedLanguages.includes(lang)) params.set("lang", lang);
+  const fragment = usesFile ? "" : (link || replace ? destination.hash : "");
+  if (target === "/learning" || target === "/knowledge-graph") target = "/categories";
+  if (target === "/leoyangandxinli") target = "/";
   const hiddenStoriesRedirect = getHiddenStoriesRedirectRoute(target);
-  if (hiddenStoriesRedirect) {
-    target = hiddenStoriesRedirect;
-    replace = true;
-    if (window.location.protocol !== "file:") {
-      history.replaceState({ route: target }, "", target);
+  if (hiddenStoriesRedirect) target = hiddenStoriesRedirect;
+  if (target === "/map") {
+    const subject = link?.dataset.mapSubject || ((link || replace) && destination.searchParams.get("subject"));
+    if (categories.some(category => category.code === subject)) params.set("subject", subject);
+    else params.delete("subject");
+  } else {
+    params.delete("subject");
+  }
+  if (incoming && target !== normalizeRoute(current.pathname) && target !== "/categories") {
+    for (const key of [...params.keys()]) if (key !== "lang") params.delete(key);
+  }
+
+  if (!usesFile) {
+    const query = params.toString();
+    const address = target + (query ? "?" + query : "") + fragment;
+    if (address !== current.pathname + current.search + current.hash) {
+      if (replace) history.replaceState({ route: target }, "", address);
+      else history.pushState({ route: target }, "", address);
     }
+  }
+  const routeLanguage = params.get("lang");
+  const languageChanged = supportedLanguages.includes(routeLanguage) && routeLanguage !== currentLanguage;
+  if (languageChanged) {
+    currentLanguage = routeLanguage;
+    browserStorage.setItem(languageKey, routeLanguage);
   }
   const visibleTarget = target;
   document.querySelectorAll?.('.mapkai-video-preview video, .story-music-video video').forEach(player => player.pause());
@@ -15665,16 +15673,12 @@ function goToRoute(route, replace = false) {
     link.classList.toggle("is-current", isCurrent);
   });
 
+  if (languageChanged) applyLanguage();
   if (visibleTarget === "/toolbox/pdc/session") initPdcPilotPage();
   closeNavMenu();
   if (visibleTarget === "/map" || visibleTarget === "/map-challenge") loadMapChallengeProgress();
   updateRouteMeta(visibleTarget);
-  if (replace) return;
-  if (window.location.protocol === "file:") {
-    window.location.hash = target;
-  } else {
-    history.pushState({ route: target }, "", target);
-  }
+  if (!replace && usesFile) window.location.hash = target;
 }
 
 function updateRouteMeta(route) {
@@ -16428,7 +16432,7 @@ function renderFieldDetail(code) {
       ${areaTitle ? `<p class="field-detail-area"><a href="${escapeHtml(categoryHref)}" data-route="${escapeHtml(categoryHref)}">${escapeHtml(areaTitle)} ↗</a></p>` : ""}
       <nav class="knowledge-cross-links" aria-label="${escapeHtml(zh ? "关联导航" : "Related navigation")}">
         ${areaTitle ? `<a class="knowledge-cross-link" href="${escapeHtml(categoryHref)}" data-route="${escapeHtml(categoryHref)}">${escapeHtml(zh ? `所属领域：${areaTitle}` : `Domain: ${areaTitle}`)} ↗</a>` : ""}
-        <a class="knowledge-cross-link" href="/map${areaCode ? `?subject=${escapeHtml(areaCode)}` : ""}" data-route="/map"${areaCode ? ` data-map-subject="${escapeHtml(areaCode)}"` : ""}>${escapeHtml(zh ? "知识地图" : "Knowledge Map")} ↗</a>
+        <a class="knowledge-cross-link" href="${escapeHtml(areaCode ? buildMapSubjectHref(areaCode) : "/map")}" data-route="/map"${areaCode ? ` data-map-subject="${escapeHtml(areaCode)}"` : ""}>${escapeHtml(zh ? "知识地图" : "Knowledge Map")} ↗</a>
         <a class="knowledge-cross-link" href="${escapeHtml(overviewHref)}">${escapeHtml(zh ? "内容总览定位" : "Content Overview")} ↗</a>
       </nav>
     </header>
@@ -23433,6 +23437,7 @@ function renderCategoryDetail(code) {
   const detailMapLink = document.querySelector('#categoryDetail .route-cta a[data-route="/map"]');
   if (detailMapLink) {
     detailMapLink.dataset.mapSubject = category.code;
+    detailMapLink.href = buildMapSubjectHref(category.code);
   }
 }
 
@@ -23557,7 +23562,7 @@ function renderKnowledgeCrossLinks({ categoryCode = "", field = null, storyId = 
   const links = [
     fieldHref ? `<a class="knowledge-cross-link" href="${escapeHtml(fieldHref)}" data-route="${escapeHtml(fieldHref)}">${escapeHtml(zh ? `小学科：${fieldTitle}` : `Subfield: ${fieldTitle}`)} ↗</a>` : "",
     resolvedCode ? `<a class="knowledge-cross-link" href="/categories/${escapeHtml(resolvedCode)}" data-route="/categories/${escapeHtml(resolvedCode)}">${escapeHtml(zh ? `领域：${categoryTitle || resolvedCode}` : `Domain: ${categoryTitle || resolvedCode}`)} ↗</a>` : "",
-    `<a class="knowledge-cross-link" href="/map${resolvedCode ? `?subject=${escapeHtml(resolvedCode)}` : ""}" data-route="/map"${resolvedCode ? ` data-map-subject="${escapeHtml(resolvedCode)}"` : ""}>${escapeHtml(zh ? "知识地图" : "Knowledge Map")} ↗</a>`,
+    `<a class="knowledge-cross-link" href="${escapeHtml(resolvedCode ? buildMapSubjectHref(resolvedCode) : "/map")}" data-route="/map"${resolvedCode ? ` data-map-subject="${escapeHtml(resolvedCode)}"` : ""}>${escapeHtml(zh ? "知识地图" : "Knowledge Map")} ↗</a>`,
     `<a class="knowledge-cross-link" href="${escapeHtml(overviewHref)}">${escapeHtml(zh ? "内容总览" : "Content Overview")} ↗</a>`,
   ].filter(Boolean);
   return `<nav class="knowledge-cross-links" aria-label="${escapeHtml(zh ? "关联导航" : "Related navigation")}">${links.join("")}</nav>`;
@@ -23730,7 +23735,7 @@ function renderCategoryTree(category) {
         <div class="category-subject-heading-meta">
           <p class="category-subfield-context">${escapeHtml(t("subfieldContextLine", visibleFieldEntries.length))}</p>
           <div class="knowledge-cross-links">
-            <a class="knowledge-cross-link" href="/map?subject=${escapeHtml(category.code)}" data-route="/map" data-map-subject="${escapeHtml(category.code)}">${escapeHtml(zh ? "在知识地图查看" : "View on Knowledge Map")} ↗</a>
+            <a class="knowledge-cross-link" href="${escapeHtml(buildMapSubjectHref(category.code))}" data-route="/map" data-map-subject="${escapeHtml(category.code)}">${escapeHtml(zh ? "在知识地图查看" : "View on Knowledge Map")} ↗</a>
             <a class="knowledge-cross-link" href="${escapeHtml(overviewHref)}">${escapeHtml(zh ? "在内容总览查看" : "View in Content Overview")} ↗</a>
           </div>
         </div></div>
@@ -26490,12 +26495,13 @@ function mapStartEntrance() {
 let spatialAtlasInstance = null;
 let spatialAtlasImport = null;
 let spatialAtlasFailed = false;
-let pendingMapSubject = "";
+function buildMapSubjectHref(subject) {
+  return "/map?" + new URLSearchParams({ subject, lang: currentLanguage });
+}
+
 function resolveRequestedMapSubject() {
   const fromQuery = new URLSearchParams(window.location.search).get("subject");
-  const candidate = pendingMapSubject || (fromQuery && mapCodes().includes(fromQuery) ? fromQuery : "");
-  pendingMapSubject = "";
-  return candidate && mapCodes().includes(candidate) ? candidate : "";
+  return fromQuery && mapCodes().includes(fromQuery) ? fromQuery : "";
 }
 function spatialAtlasState() {
   return {
@@ -26522,12 +26528,8 @@ function drawKnowledgeMap() {
     if (requestedSubject) spatialAtlasInstance.select?.(requestedSubject, true);
     return;
   }
-  if (spatialAtlasImport) {
-    if (requestedSubject) pendingMapSubject = requestedSubject;
-    return;
-  }
-  if (requestedSubject) pendingMapSubject = requestedSubject;
-  spatialAtlasImport = import("/map3d.js?v=0.1.440").then(({ createSpatialAtlas }) => {
+  if (spatialAtlasImport) return;
+  spatialAtlasImport = import("/map3d.js?v=0.1.441").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -26783,12 +26785,12 @@ document.addEventListener("click", (event) => {
     return;
   }
   const link = event.target.closest("[data-route]");
-  if (!link) return;
+  if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey
+    || link.hasAttribute("download") || (link.target && link.target !== "_self")) return;
+  const destination = new URL(link.href, window.location.href);
+  if (destination.origin !== window.location.origin) return;
   event.preventDefault();
-  if (link.dataset.mapSubject) {
-    pendingMapSubject = link.dataset.mapSubject;
-  }
-  goToRoute(link.dataset.route);
+  goToRoute(link.dataset.route, false, link);
 });
 
 document.addEventListener("submit", (event) => {

@@ -63,12 +63,12 @@
     <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="stylesheet" href="/styles.css?v=0.1.440" />
-    <link rel="stylesheet" href="/map3d.css?v=0.1.440" />
-    <link rel="stylesheet" href="/site-shell.css?v=0.1.440" />
+    <link rel="stylesheet" href="/styles.css?v=0.1.441" />
+    <link rel="stylesheet" href="/map3d.css?v=0.1.441" />
+    <link rel="stylesheet" href="/site-shell.css?v=0.1.441" />
     <link rel="stylesheet" href="/home-toolbox.css?v=1" />
     <script src="/home-toolbox.js?v=1" defer></script>
-    <script src="/site-shell.js?v=0.1.440" defer></script>
+    <script src="/site-shell.js?v=0.1.441" defer></script>
     <script type="importmap">{"imports":{"three":"/assets/vendor/three/three.module.js"}}</script>
     <link rel="stylesheet" href="/content-share.css?v=quiet-actions-20261024">
     <script src="/content-share.js?v=quiet-actions-20261024" defer></script>
@@ -354,9 +354,9 @@
           </section>
           <section class="legal-block">
             <h2 data-i18n="privacyQuizTitle">Quiz and reflection data</h2>
-            <p data-i18n="privacyQuizP1">Quiz progress is not linked to a personal profile. The current exploration result is generated in your browser and can disappear when you leave or refresh.</p>
-            <p data-i18n="privacyQuizP2">Raw quiz records are not stored by default. If temporary quality checks are introduced later, records should be anonymized, aggregated, or deleted regularly, preferably within 30 days.</p>
-            <p data-i18n="privacyQuizP3">Aggregated statistics may be used to improve questions and site experience if they are not linked to personal profiles.</p>
+            <p data-i18n="privacyQuizP1">Explore results are calculated during your visit. Map Challenge progress is saved in this browser when storage is available.</p>
+            <p data-i18n="privacyQuizP2">Map Challenge stores question IDs and results in this browser. Older progress may also contain the text of selected answers. Use the clear progress action on Map Challenge to remove challenge records from this browser.</p>
+            <p data-i18n="privacyQuizP3">Explore choices and Map Challenge answers stay in this browser. If you copy an Explore prompt to an AI service, that service receives the text you paste.</p>
           </section>
           <section class="legal-block">
             <h2 data-i18n="privacyContactTitle">Contact is optional</h2>
@@ -366,7 +366,7 @@
           <section class="legal-block">
             <h2 data-i18n="privacyTechTitle">Technical processing</h2>
             <p data-i18n="privacyTechP1">Basic technical logs may exist through hosting and security providers such as Cloudflare.</p>
-            <p data-i18n="privacyTechP2">MapKAI uses browser storage for small product states such as language preference, Founder mode state, and visitor-count continuity. See the Cookies page for more detail.</p>
+            <p data-i18n="privacyTechP2">A browser visitor ID supports aggregate visit counts and article ratings. Submitting a rating sends that ID, the rating, the article path and the interface language to MapKAI.</p>
           </section>
           <section class="legal-block">
             <h2 data-i18n="privacyFutureTitle">Future changes</h2>
@@ -411,12 +411,12 @@
           <section class="legal-block">
             <h2 data-i18n="cookiesCurrentTitle">Current approach</h2>
             <p data-i18n="cookiesCurrentP1">The current code audit did not find advertising scripts, tracking pixels, or third-party analytics tags.</p>
-            <p data-i18n="cookiesCurrentP2">MapKAI uses localStorage for language preference, Founder mode state, a local visitor id used by the visitor counter, and temporary interface state. The audit did not find sessionStorage usage. The repository also includes email-auth endpoints that can set a short-lived login challenge cookie if those endpoints are configured and used; this is not required for the current public exploration flow.</p>
+            <p data-i18n="cookiesCurrentP2">Browser storage holds preferences, challenge progress, a visitor ID and local interface state. Music uses session storage to keep its playback session and sends listening progress to MapKAI. Some protected or login features can set their own cookies.</p>
             <p data-i18n="cookiesCurrentP3">Hosting and security providers may still process basic technical logs when pages or API routes are requested.</p>
           </section>
           <section class="legal-block">
             <h2 data-i18n="cookiesManageTitle">Managing storage</h2>
-            <p data-i18n="cookiesManageP1">You can clear cookies and browser storage through your browser settings. Clearing localStorage may reset language preference, visitor-count continuity, and local interface state.</p>
+            <p data-i18n="cookiesManageP1">Use Clear progress in Map Challenge to remove its records in this browser. Browser settings can clear other local site data and preferences. These actions do not delete server records.</p>
           </section>
         </div>
       </section>
@@ -834,8 +834,8 @@
         <ol class="learning-timeline" id="foundationTimeline"></ol>
       </section>
     </main>
-    <script src="/content/field-fables.js?v=0.1.440"></script>
-    <script src="/map-progress.js?v=0.1.440"></script>
-    <script src="/script.js?v=0.1.440"></script>
+    <script src="/content/field-fables.js?v=0.1.441"></script>
+    <script src="/map-progress.js?v=0.1.441"></script>
+    <script src="/script.js?v=0.1.441"></script>
   </body>
 </html>
