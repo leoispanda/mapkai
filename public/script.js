@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.454";
+const appVersion = "0.1.455";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -17613,6 +17613,7 @@ function syncMapChallengeProgress(subjectCode) {
 const mapBankVersion = questionPreview?.map ? questionPreview.version : "v1";
 let mapStore;
 let mapRound;
+let mapReview;
 let mapLoadFailed = false;
 let mapRequest = 0;
 
@@ -17661,6 +17662,52 @@ function mapProgressNotice() {
     </details>`;
 }
 
+function renderMapReview(target) {
+  const zh = currentLanguage === "zh";
+  const { reviewQuestions } = mapRound;
+  const question = reviewQuestions[mapReview.index];
+  const content = getQuestionContent(question);
+  const selected = mapReview.selected;
+  const answered = selected !== null;
+  const correct = selected === question.answerOptionId;
+  target.innerHTML = `
+    <div class="challenge-progress-line">${zh ? "复习" : "Review"} · ${mapReview.index + 1}/${reviewQuestions.length}</div>
+    <h2 class="challenge-question">${escapeHtml(content.question)}</h2>
+    <div class="answer-grid">${content.options.map((option, index) => {
+      const id = question.optionIds[index];
+      const style = answered && id === question.answerOptionId ? "is-correct" : selected === id ? "is-wrong" : "";
+      return `<button class="${style}" type="button" data-map-review-answer ${answered ? "disabled" : ""}>${escapeHtml(option)}</button>`;
+    }).join("")}</div>
+    ${answered ? `<div class="challenge-result ${correct ? "is-correct" : "is-incorrect"}">
+      <strong>${escapeHtml(t(correct ? "mapChallengeCorrect" : "mapChallengeIncorrect"))}</strong>
+      <p>${escapeHtml(content.explanation)}</p></div>` : ""}
+    <p>${zh ? "复习成绩单独练习，首次作答和地图进度保持原样。" : "This practice leaves the first-attempt score and map progress unchanged."}</p>
+    <div class="hero-actions">
+      <button class="button secondary" type="button" data-map-review-previous ${mapReview.index === 0 ? "disabled" : ""}>${zh ? "上一题" : "Previous"}</button>
+      <button class="button secondary" type="button" data-map-review-next ${mapReview.index + 1 === reviewQuestions.length ? "disabled" : ""}>${zh ? "下一题" : "Next"}</button>
+      <button class="button primary" type="button" data-map-review-exit>${zh ? "返回挑战" : "Back to challenge"}</button>
+    </div>`;
+  target.querySelectorAll("[data-map-review-answer]").forEach((button, index) => {
+    button.addEventListener("click", () => {
+      mapReview.selected = question.optionIds[index];
+      renderMapChallenge();
+    });
+  });
+  const move = offset => {
+    const next = mapReview.index + offset;
+    if (next < 0 || next >= reviewQuestions.length) return;
+    mapReview = { roundId: mapReview.roundId, index: next, selected: null };
+    renderMapChallenge();
+  };
+  target.querySelector("[data-map-review-previous]").addEventListener("click", () => move(-1));
+  target.querySelector("[data-map-review-next]").addEventListener("click", () => move(1));
+  target.querySelector("[data-map-review-exit]").addEventListener("click", () => {
+    mapReview = undefined;
+    renderMapChallenge();
+    target.querySelector("[data-map-review-start]")?.focus();
+  });
+}
+
 function renderMapChallenge() {
   const target = document.getElementById("mapChallengeCard");
   if (!target) return;
@@ -17669,6 +17716,11 @@ function renderMapChallenge() {
     return;
   }
   if (!mapRound) return;
+  if (mapReview?.roundId === mapRound.token.roundId && mapRound.reviewQuestions[mapReview.index]) {
+    renderMapReview(target);
+    return;
+  }
+  mapReview = undefined;
   const { question, ordinal, selectedIndex, answered, correct, remaining, complete, token } = mapRound;
   const subjectCode = question.subject;
   const subjectName = getCategoryTitle(getCategory(subjectCode) || {}) || getSubjectTitle(subjectCode);
@@ -17697,6 +17749,7 @@ function renderMapChallenge() {
     <div class="hero-actions">
       ${submitted && !complete ? `<button class="button primary" type="button" data-map-challenge-next>${escapeHtml(t("mapChallengeNext"))}</button>` : ""}
       <a class="button secondary" href="/map" data-route="/map">${escapeHtml(t("mapChallengeViewMap"))}</a>
+      ${answered ? `<button class="button secondary" type="button" data-map-review-start>${currentLanguage === "zh" ? "复习本轮已答题目" : "Review answered questions"}</button>` : ""}
       <button class="button secondary" type="button" data-map-challenge-reset>${escapeHtml(t(complete ? "mapChallengeRestart" : "mapChallengeRestartShort"))}</button>
     </div>
     <div class="founder-note internal-code">${escapeHtml(t("mapChallengeSource", subjectCode, subjectName, question.id))}</div>
@@ -17706,6 +17759,11 @@ function renderMapChallenge() {
     button.addEventListener("click", () => loadMapChallengeProgress({ ...token, type: "answer", optionId: question.optionIds[index] }));
   });
   target.querySelector("[data-map-challenge-next]")?.addEventListener("click", () => loadMapChallengeProgress({ ...token, type: "next" }));
+  target.querySelector("[data-map-review-start]")?.addEventListener("click", () => {
+    mapReview = { roundId: token.roundId, index: 0, selected: null };
+    renderMapChallenge();
+    target.querySelector("[data-map-review-answer]")?.focus();
+  });
   target.querySelector("[data-map-challenge-reset]").addEventListener("click", () => loadMapChallengeProgress({ ...token, type: "restart" }));
   target.querySelector("[data-map-challenge-clear]").addEventListener("click", () => {
     if (window.confirm(currentLanguage === "zh" ? "清除本机所有版本的地图挑战记录？" : "Clear all Map Challenge records on this device?")) {
@@ -26410,7 +26468,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.454").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.455").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

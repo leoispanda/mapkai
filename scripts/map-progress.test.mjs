@@ -187,3 +187,16 @@ test('stored version mismatch never scores, even when the question ids match', a
   assert.equal(different.persistent, false);
   assert.equal(values.get(v2.key), values.get(v1.key));
 });
+
+test('the review list contains only answered questions and never affects stored attempts', async () => {
+  const { open, values } = setup();
+  const store = open();
+  const first = await store.dispatch();
+  assert.equal(first.reviewQuestions.length, 0);
+  const wrong = await choose(store, first, false);
+  assert.deepEqual(wrong.reviewQuestions.map(q => q.id), [first.question.id]);
+  const stored = values.get(store.key);
+  await act(store, wrong, 'review', first.question.answerOptionId);
+  assert.equal(values.get(store.key), stored);
+  assert.equal((await open().dispatch()).correct, 0);
+});

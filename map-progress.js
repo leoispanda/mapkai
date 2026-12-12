@@ -147,6 +147,7 @@ globalThis.createMapProgressStore = function createMapProgressStore({
     return {
       token: { bankVersion, roundId, questionId: currentQuestionId, phase },
       question, subjects, correct, answered, remaining: ids.length - answered,
+      reviewQuestions: round.order.filter(id => own(firstAttempts, id)).map(id => bank.get(id)),
       complete: phase === "complete", ordinal: answered + Number(phase === "question"),
       selectedIndex: question.optionIds.indexOf(firstAttempts[currentQuestionId]),
       legacyIssue: Boolean(round.legacyIssue || damaged), legacySummary: round.legacySummary || {},
