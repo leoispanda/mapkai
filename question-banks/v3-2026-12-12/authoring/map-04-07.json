@@ -1,0 +1,1634 @@
+[
+  {
+    "subject": "04",
+    "concept": "机会成本",
+    "objective": "找出选择占用场地所放弃的最佳收益",
+    "cognitiveOperation": "比较",
+    "context": "排练室的互斥用途",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要筛掉已付费用和不能并行的方案",
+    "answerIndex": 2,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "把三种安排都要付的管理费当成了放弃的最佳净收益。",
+      "只看出租收入，漏掉了净收益更高的工作坊。",
+      ""
+    ],
+    "zh": {
+      "question": "今晚排练室只能接一场活动。出租给合唱团可净赚 300 元，自办工作坊可净赚 450 元。若改为免费给社团排练，场地管理费仍和这两种方案一样是 100 元，前述净收益已扣除这笔钱。放弃的最佳替代方案值多少？",
+      "options": [
+        "100 元",
+        "300 元",
+        "450 元"
+      ],
+      "explanation": "排练室只有一间，放弃的机会要按原本能选到的最高净收益算。工作坊比出租多赚 150 元，场地管理费在三种安排下都要付。"
+    },
+    "en": {
+      "question": "A rehearsal room can host just one event tonight. Renting it to a choir would net 300 credits and running a workshop would net 450. Both figures include a room fee of 100 credits, also payable if a club rehearses for free. If the club gets the room, what is the best forgone alternative worth?",
+      "options": [
+        "100 credits",
+        "300 credits",
+        "450 credits"
+      ],
+      "explanation": "Only one event can use the room. The best alternative is the workshop, which nets 150 credits more than renting to the choir. The room fee applies to all three plans."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "沉没成本",
+    "objective": "比较继续和停止项目从今天起的得失",
+    "cognitiveOperation": "应用",
+    "context": "展览图录印刷",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要排除两条路径都无法收回的支出",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "把合计亏损的 700 元当成继续印刷相对停印的损失。",
+      "只算新增货款，遗漏了新增印费。"
+    ],
+    "zh": {
+      "question": "展览图录已花掉 900 元设计费，无法退回。现在停印不再有收支，继续印刷需再付 500 元，确定能收到 700 元货款。只比较从今天起的收支，印刷会怎样？",
+      "options": [
+        "比停印多留下 200 元",
+        "比停印少留下 700 元",
+        "比停印多留下 700 元"
+      ],
+      "explanation": "停印也拿不回设计费。比较两个决定时，只计会随决定改变的金额，印刷多收 700 元、多付 500 元，净多留 200 元。项目整体仍然亏损。"
+    },
+    "en": {
+      "question": "The nonrefundable design fee for an exhibition catalog was 900 credits. Stopping now means no further transactions. Printing costs another 500 credits and guarantees sales of 700 credits. How would printing affect cash from today onward compared with stopping?",
+      "options": [
+        "Leave 200 credits more",
+        "Leave 700 credits less",
+        "Leave 700 credits more"
+      ],
+      "explanation": "The design fee is gone either way. Printing brings in 700 credits and costs another 500, leaving 200 more than stopping. The project still makes a loss overall."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "库存补货",
+    "objective": "用库存位置判断是否触发订货",
+    "cognitiveOperation": "计算",
+    "context": "花店纸袋补货",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "在手、在途和已承诺的数量方向不同",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "把已经答应给顾客的 15 个纸袋也当成可用库存。",
+      "",
+      "扣除了已承诺数量，却没有计入在途的 20 个。"
+    ],
+    "zh": {
+      "question": "花店把在手纸袋加上已订未到的纸袋，再减去已答应给顾客但尚未交出的纸袋，按这个数补足到 100 个。店里有 60 个，其中 15 个已答应给顾客，另有 20 个在途。这次要再订多少个？",
+      "options": [
+        "20 个",
+        "35 个",
+        "55 个"
+      ],
+      "explanation": "在手的 60 个中只有 45 个可另作安排。加上在途的 20 个，预计可用 65 个，还差 35 个。补货时既要算进已订的货，也要扣掉已作承诺的部分。"
+    },
+    "en": {
+      "question": "A florist orders enough bags to bring stock on hand plus incoming orders minus bags promised to customers up to 100. Of the 60 bags in the shop, 15 are promised to customers. Another 20 are on the way. How many more should the florist order?",
+      "options": [
+        "20 bags",
+        "35 bags",
+        "55 bags"
+      ],
+      "explanation": "Only 45 of the 60 bags on hand are uncommitted. The 20 on order bring expected availability to 65, leaving a gap of 35. A replenishment decision needs both incoming stock and outstanding commitments."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "客户留存",
+    "objective": "区分期初客户留存与期末规模",
+    "cognitiveOperation": "计算",
+    "context": "陶艺工作室续会",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需分别选对分子和分母",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "用年末人数作分母，算成了老会员在期末会员中的占比。",
+      "",
+      "直接用年初人数除以年末人数，忽略了实际留下的 60 人。"
+    ],
+    "zh": {
+      "question": "陶艺工作室年初有 80 名会员。年末的 100 名会员中，40 人是今年新加入的，其余都来自年初那一批。年初那批会员有多大比例在年末仍是会员？",
+      "options": [
+        "60%",
+        "75%",
+        "80%"
+      ],
+      "explanation": "年末的 100 人中有 60 人来自年初那一批。要追踪这批人留下多少，就用 60 除以最初的 80。用年末人数作分母，回答的会是老会员在现有会员中占多少。"
+    },
+    "en": {
+      "question": "A pottery studio started the year with 80 members. Of the 100 members at year-end, 40 were new and the rest were members at the start. What percentage of the original members were still members at year-end?",
+      "options": [
+        "60%",
+        "75%",
+        "80%"
+      ],
+      "explanation": "Of the 100 members at year-end, 60 belonged to the original group. Divide 60 by the original 80 to measure retention. Dividing by 100 would tell you the share of current members who were there at the start."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "成本分摊",
+    "objective": "把共同费用分配给实际占用资源的部门",
+    "cognitiveOperation": "应用",
+    "context": "共享录音棚",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需从三种比例中选定使用量",
+    "answerIndex": 2,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "把配音组使用的 3 小时算成了播客组的占用时间。",
+      "按预约次数平分，忽略了每次时长不同。",
+      ""
+    ],
+    "zh": {
+      "question": "播客组和配音组合租录音棚，按实际占用时长分摊租金。播客组占了 3 个时段，每段 2 小时。配音组占了 3 个时段，每段 1 小时。播客组应承担租金的几分之几？",
+      "options": [
+        "三分之一",
+        "二分之一",
+        "三分之二"
+      ],
+      "explanation": "播客组用了 6 小时，配音组用了 3 小时。播客组的分摊比例是 6 ÷ 9。按预约次数对半分会忽略每次占用的时间差。"
+    },
+    "en": {
+      "question": "A podcast team and a voice-over team split studio rent by hours used. The podcast team booked three two-hour sessions. The voice-over team booked three one-hour sessions. Both used all their booked time. What fraction of the rent goes to the podcast team?",
+      "options": [
+        "One third",
+        "One half",
+        "Two thirds"
+      ],
+      "explanation": "The podcast team used six hours and the voice-over team used three. The podcast team owes 6 out of 9 hours' worth of rent. Counting bookings equally would miss the difference in session lengths."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "收入确认",
+    "objective": "按练习账的履约规则判断收入归属",
+    "cognitiveOperation": "应用",
+    "context": "四次导览预售",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分收款、履约和作废时间",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "把四月尚未提供的三次服务记成了当月已完成的服务。",
+      "把四月份收到的预付款全部当成当月已履约收入。"
+    ],
+    "zh": {
+      "question": "模拟账本规定，每次导览完成时才记入对应收入。游客在四月预付 360 元购买四次等价导览，四月参加一次，五月参加两次，最后一次留在六月。四月应记多少导览收入？",
+      "options": [
+        "90 元",
+        "270 元",
+        "360 元"
+      ],
+      "explanation": "每次导览对应 360 ÷ 4 = 90 元。四月只完成了其中一次，其余 270 元对应未来的服务。要看这本账记录的是何时履约，还是何时收钱。"
+    },
+    "en": {
+      "question": "In a practice ledger, tour revenue is recorded when each tour is delivered. A visitor prepays 360 credits in April for four equally priced tours, takes one in April and two in May, and saves one for June. How much tour revenue belongs in April?",
+      "options": [
+        "90 credits",
+        "270 credits",
+        "360 credits"
+      ],
+      "explanation": "Each tour is worth 360 ÷ 4 = 90 credits. Only one took place in April. The other 270 credits cover future services. The ledger tracks service dates separately from payment dates."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "新旧产品替代",
+    "objective": "估计新品给门店带来的净新增销量",
+    "cognitiveOperation": "判断证据",
+    "context": "餐车新品试卖",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需扣除转移自原有产品的销量",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "把从旧餐点转来的 30 份销量当成净新增销量。",
+      "将新品销量全部视为新增，未扣除替代旧餐点的部分。"
+    ],
+    "zh": {
+      "question": "餐车今天卖出 50 份新品和 80 份原有餐点。按试卖模型，若没有新品，其中 30 位新品买家会各买一份原有餐点，另外 20 位会直接离开，其他人选择不变。新品给餐车净增加了多少份销量？",
+      "options": [
+        "20 份",
+        "30 份",
+        "50 份"
+      ],
+      "explanation": "有新品时卖出 130 份，没有新品时预计卖出 80 加 30，共 110 份。差额才是新增销量。那 30 位换了口味的买家只改变了产品组合。"
+    },
+    "en": {
+      "question": "A food truck sold 50 portions of a new dish and 80 of its regular dishes today. In a trial model, without the new dish, 30 of its buyers would each have bought one regular portion and 20 would have walked away. All other purchases stay the same. How many extra portions did the new dish generate overall?",
+      "options": [
+        "20 portions",
+        "30 portions",
+        "50 portions"
+      ],
+      "explanation": "Sales totaled 130 portions with the new dish. Without it, the truck would have sold 80 plus 30, or 110. The difference is the extra volume. The 30 customers who switched merely changed the mix of dishes sold."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "职责分离",
+    "objective": "找出仍能单人完成不相容操作的岗位",
+    "cognitiveOperation": "辨认",
+    "context": "剧团道具报销分工",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "对照角色与两项关键权限",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "把申请和修改当成了规则明确要求分开的批准和付款。",
+      "制作人能批准申请，但并没有付款权限。",
+      ""
+    ],
+    "zh": {
+      "question": "剧团要求报销的批准和付款必须由不同的人负责。道具员能提交和修改申请，制作人能查看和批准申请，出纳能批准申请和付款。哪一岗位现有的权限组合违反了要求？",
+      "options": [
+        "道具员",
+        "制作人",
+        "出纳"
+      ],
+      "explanation": "把两个需要分开的动作圈出来，检查哪个岗位同时握有这两项权限。出纳可以从批准一路做到付款，即使实际安排了两个人操作，权限上仍留着这个缺口。"
+    },
+    "en": {
+      "question": "A theater requires separate people to approve reimbursements and issue payments. The props manager can file and edit claims, the producer can view and approve claims, and the cashier can approve claims and issue payments. Which role holds a prohibited combination of permissions?",
+      "options": [
+        "Props manager",
+        "Producer",
+        "Cashier"
+      ],
+      "explanation": "Look for the two actions that must be separated. The cashier can approve a claim and pay it. Assigning those steps to different people in practice would still leave both permissions with the cashier."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "授权范围",
+    "objective": "按模拟许可判断哪项用途需要补充授权",
+    "cognitiveOperation": "迁移",
+    "context": "展馆插画借用",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分清媒介范围和不同使用方式",
+    "answerIndex": 1,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "把许可明确允许的尺寸变化误认为新增使用方式。",
+      "",
+      "缩小印刷尺寸没有改变免费纸质导览册这一许可用途。"
+    ],
+    "zh": {
+      "question": "在模拟展馆里，插画许可只涵盖馆内纸质展签和发给观众的免费纸质导览册，尺寸不限。哪项计划需要扩大许可范围？",
+      "options": [
+        "把插画放大印在馆内纸质展签上",
+        "把插画放进供下载的免费导览册",
+        "把插画缩小印在免费纸质导览册上"
+      ],
+      "explanation": "许可限定了使用场合和载体。可下载的导览册即使免费也属于电子版本，超出了纸质范围。纸质展签或免费纸质导览册上的尺寸变化都在允许范围内。"
+    },
+    "en": {
+      "question": "In a museum simulation, an illustration license covers only printed gallery labels on site and free printed guides for visitors. Size is unrestricted. Which plan requires broader permission?",
+      "options": [
+        "Enlarge the illustration on a printed gallery label",
+        "Include the illustration in a free downloadable guide",
+        "Shrink the illustration for a free printed guide"
+      ],
+      "explanation": "The license specifies both the use and the medium. A downloadable guide is digital even if it is free. Resizing on either permitted print format stays within the stated terms."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "规则优先级",
+    "objective": "按明确的适用次序处理条款冲突",
+    "cognitiveOperation": "应用",
+    "context": "创作比赛模拟章程",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "先识别有效文件再判断例外",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "把发布时间更晚当成权限更高，忽略了提醒仅供参考。",
+      "套用了通用章程的上限，未执行优先适用的拼贴组细则。"
+    ],
+    "zh": {
+      "question": "模拟创作比赛规定，分组细则优先于通用章程，管理员提醒只供参考。通用章程允许每人交三件作品，拼贴组细则规定每人只收一件，管理员后来提醒大家可交两件。拼贴组每人最多可交几件？",
+      "options": [
+        "一件",
+        "两件",
+        "三件"
+      ],
+      "explanation": "先看哪份文件对拼贴组有决定作用，再看数量。分组细则把上限定为一件。提醒发得更晚也没有改写规则的效力。"
+    },
+    "en": {
+      "question": "In a fictional art contest, category rules take priority over the general rules. Organizer reminders are advisory only. The general limit is three entries per person, the collage category allows one per person, and a later reminder says two. How many entries may one person submit in collage?",
+      "options": [
+        "One entry",
+        "Two entries",
+        "Three entries"
+      ],
+      "explanation": "Identify which document governs the collage category before looking at the numbers. Its specific rules allow one entry. A more recent reminder has no power to change that limit."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "举证责任",
+    "objective": "按模拟裁判规则判断证据不足的后果",
+    "cognitiveOperation": "判断证据",
+    "context": "桌面游戏里的印章争议",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分主张未证成与反面获证实",
+    "answerIndex": 1,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "把指控尚未证明误当成反面已经证明。",
+      "",
+      "把另一种可能解释当成了已有充分证据的事实。"
+    ],
+    "zh": {
+      "question": "桌游里，指控印章被调包的一方要证明发生了调包。裁判只记录证据能支持的结论。现场证据既能解释为调包，也能解释为贴错标签，无法区分。裁判应怎样记录？",
+      "options": [
+        "已证实印章没有被调包",
+        "尚未证实印章被调包",
+        "已证实标签贴错了"
+      ],
+      "explanation": "两种过程都能产生眼前的证据，指控方还没排除另一种可能。说调包尚未得到证明，仍然保留它发生过的可能，也没有认定是标签出了错。"
+    },
+    "en": {
+      "question": "In a board game, the player alleging a stamp swap must prove it. The referee records only conclusions supported by the evidence. The clues fit a swap and a labeling mistake equally well. What should the referee record?",
+      "options": [
+        "The stamp was never swapped",
+        "The swap allegation is unproven",
+        "The label was attached in error"
+      ],
+      "explanation": "Either event could account for the clues. The player making the allegation has not ruled out the alternative. An unproven swap is still possible, and a labeling mistake has not been established either."
+    }
+  },
+  {
+    "subject": "04",
+    "concept": "约束资源分配",
+    "objective": "选择使总贡献最大的整数生产组合",
+    "cognitiveOperation": "比较",
+    "context": "工坊剩余窑位安排",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "比单位贡献后仍需核算整批限制",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "按单位窑位收益优先装杯子，配上碟子也只赚 94 元。",
+      "追求装进最多批次的碟子，三批合计只有 84 元。",
+      ""
+    ],
+    "zh": {
+      "question": "窑炉还剩 10 个位置。每批杯子占 6 个位置，多赚 66 元。每批碗占 5 个，多赚 50 元。每批碟子占 3 个，多赚 28 元。收益均已扣除新增成本，成品都能售出。这次只能整批烧制，怎样装窑收益最高？",
+      "options": [
+        "一批杯子和一批碟子",
+        "三批碟子",
+        "两批碗"
+      ],
+      "explanation": "每个窑位摊下来，杯子能赚 11 元，碗能赚 10 元。一批杯子留下的 4 个位置只能再装一批碟子，共赚 94 元。三批碟子赚 84 元。两批碗正好装满，合计多赚 100 元。遇到整批限制，要把剩余空间也算进去。"
+    },
+    "en": {
+      "question": "A kiln has 10 slots left. A batch of cups takes 6 slots and earns 66 credits after extra costs. A batch of bowls takes 5 slots and earns 50. A batch of plates takes 3 slots and earns 28. All earnings are after extra costs. Only whole batches can be fired and everything will sell. Which loading plan earns the most?",
+      "options": [
+        "One batch each of cups and plates",
+        "Three batches of plates",
+        "Two batches of bowls"
+      ],
+      "explanation": "Cups earn 11 credits per slot and bowls earn 10. The four slots left after a batch of cups can only fit a batch of plates, for a total of 94 credits. Three batches of plates earn 84. Two batches of bowls fit exactly and earn 100 credits. Whole batches can make unused capacity decisive."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "密度与浮沉",
+    "objective": "根据质量和体积判断模型中的浮沉",
+    "cognitiveOperation": "比较",
+    "context": "透明水槽中的实心块",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "不能只按质量或体积排序",
+    "answerIndex": 1,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "只挑质量最小的块，忽略它的体积也小，密度达到每立方厘米 1.2 克。",
+      "",
+      "把体积除以质量与水比较，颠倒了密度的计算顺序。"
+    ],
+    "zh": {
+      "question": "在水槽模型里，实心块的平均密度小于水就上浮，大于水就下沉。水的密度为每立方厘米 1 克。把下面三个块完全浸没后松手，哪个会上浮？",
+      "options": [
+        "24 克，体积 20 立方厘米",
+        "30 克，体积 40 立方厘米",
+        "45 克，体积 30 立方厘米"
+      ],
+      "explanation": "把质量除以体积，三个块每立方厘米分别重 1.2 克、0.75 克和 1.5 克。第二块虽然比第一块重，每单位体积的质量却更小，只有它的密度低于水。"
+    },
+    "en": {
+      "question": "In a tank model, a solid block rises if its average density is below that of water and sinks if it is above. Water has a density of 1 gram per cubic centimeter. Which block will rise when released underwater?",
+      "options": [
+        "24 g in 20 cm³",
+        "30 g in 40 cm³",
+        "45 g in 30 cm³"
+      ],
+      "explanation": "Divide mass by volume. The densities are 1.2, 0.75 and 1.5 grams per cubic centimeter. The second block is heavier than the first, yet its mass per unit volume is smaller. Only its density falls below that of water."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "光的选择性透过",
+    "objective": "推演连续两层滤片后的光色",
+    "cognitiveOperation": "预测",
+    "context": "舞台彩灯试色",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "找两张透过清单共同的颜色",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "保留了第二张会挡住的红光，还漏掉两张都能透过的绿光。",
+      "保留了第一张已挡住的蓝光，还漏掉两张都能透过的黄光。",
+      ""
+    ],
+    "zh": {
+      "question": "舞台灯同时发出红、绿、蓝、黄四种光。第一张滤片只透过红、绿、黄光，第二张只透过绿、蓝、黄光。滤片不会发光或改变光的颜色。光依次通过两张滤片后，还有哪些颜色？",
+      "options": [
+        "红光和黄光",
+        "绿光和蓝光",
+        "绿光和黄光"
+      ],
+      "explanation": "每种光都要连过两关。蓝光被第一片挡住，红光被第二片挡住，绿光和黄光都能通过两片。第二片虽然能透蓝光，到达它的光里却已经没有蓝光了。"
+    },
+    "en": {
+      "question": "A stage lamp emits red, green, blue and yellow light together. A first filter transmits only red, green and yellow. A second transmits only green, blue and yellow. Neither filter emits light or changes its color. What comes through the pair?",
+      "options": [
+        "Red and yellow",
+        "Green and blue",
+        "Green and yellow"
+      ],
+      "explanation": "Each color must pass both filters. The first stops blue and the second stops red. Green and yellow pass both. The second filter could transmit blue, but no blue light reaches it."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "溶解度与析出",
+    "objective": "追踪降温后析出的晶体质量",
+    "cognitiveOperation": "计算",
+    "context": "虚构晶体的溶液",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分初始总量和两种温度下的容量",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "用冷水里仍溶解的 20 克作答，混淆了溶液中的量与析出量。",
+      "直接用两个溶解上限相减，误以为热水中原有 50 克晶体。"
+    ],
+    "zh": {
+      "question": "某种晶体在 100 克水里，热时最多溶解 50 克，冷时最多溶解 20 克。把 35 克晶体完全溶在 100 克热水里，再冷却到上述低温。水没有蒸发，多出的晶体全部析出。能收集多少克晶体？",
+      "options": [
+        "15 克",
+        "20 克",
+        "30 克"
+      ],
+      "explanation": "冷却后水里还能溶着 20 克，原来的 35 克有 15 克析出。热水最多能溶的 50 克只是上限，起初并没有加到那么多。"
+    },
+    "en": {
+      "question": "A 100-gram sample of water can dissolve up to 50 grams of a certain crystal when hot and 20 grams when cold. You dissolve 35 grams completely in 100 grams of hot water and cool it to the stated cold temperature. No water evaporates and all excess material crystallizes. How much solid can you collect?",
+      "options": [
+        "15 g",
+        "20 g",
+        "30 g"
+      ],
+      "explanation": "The cold water still holds 20 grams in solution, so 15 of the original 35 grams crystallize. The hot limit of 50 grams was a capacity, not the amount you put in."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "回声测距",
+    "objective": "根据往返传播时间推算距离",
+    "cognitiveOperation": "应用",
+    "context": "峡谷回声",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需判断两段相等的传播路径",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "把声音往返的总路程当成了到岩壁的单程距离。",
+      "用声速除以往返时间再减半，混淆了速度与时间的乘除关系。"
+    ],
+    "zh": {
+      "question": "面对峡谷对岸的岩壁拍一下手，0.5 秒后听到岩壁反射回来的声音。假定声速为每秒 340 米，声音沿同一直线往返。岩壁离你多远？",
+      "options": [
+        "85 米",
+        "170 米",
+        "340 米"
+      ],
+      "explanation": "半秒内声音共走过 170 米。拍手到听见回声包含去程和回程，两段等长，所以到岩壁的距离为 170 ÷ 2 = 85 米。"
+    },
+    "en": {
+      "question": "You clap facing a canyon wall and hear the echo from that wall 0.5 seconds later. Assume that sound travels at 340 meters per second and returns along the same straight line. How far away is the wall?",
+      "options": [
+        "85 m",
+        "170 m",
+        "340 m"
+      ],
+      "explanation": "Sound covers 170 meters in half a second. The time from clap to echo covers two equal legs, out and back. The distance to the wall is 170 ÷ 2 = 85 meters."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "食物网间接影响",
+    "objective": "推断两层取食关系传递的变化",
+    "cognitiveOperation": "解释机制",
+    "context": "简化海湾食物网",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "连续两条作用方向相反的关系",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "将大鱼减少直接套到小鱼数量上，颠倒了捕食者与猎物的影响方向。",
+      "把小鱼受到的捕食压力减轻误认为水藻也会受到更少取食。"
+    ],
+    "zh": {
+      "question": "简化的海湾模型中，大鱼吃小鱼，小鱼吃水藻。捕食者减少会让猎物增多，捕食者增多会让猎物减少。若大鱼数量持续减少，等两层取食关系都产生影响后，模型预测小鱼和水藻各有什么变化？忽略其他影响。",
+      "options": [
+        "小鱼增多，水藻减少",
+        "小鱼减少，水藻增多",
+        "小鱼增多，水藻增多"
+      ],
+      "explanation": "大鱼减少，小鱼被吃掉的机会随之减少。小鱼增多后会吃掉更多水藻。沿食物网逐层追踪，同一变化可以给不同层带来相反的结果。"
+    },
+    "en": {
+      "question": "In a simplified bay model, large fish eat small fish, and small fish eat algae. Fewer predators mean more prey, and more predators mean less prey. Large fish decline and stay scarce. Once both feeding links have responded, what changes does the model predict? Ignore other effects.",
+      "options": [
+        "More small fish, less algae",
+        "Fewer small fish, more algae",
+        "More small fish, more algae"
+      ],
+      "explanation": "With fewer large fish, fewer small fish are eaten. As small fish become more numerous, they eat more algae. Following the feeding links one at a time reveals opposite effects at different levels."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "地层相对年代",
+    "objective": "从切穿和覆盖关系推断事件次序",
+    "cognitiveOperation": "判断证据",
+    "context": "岩层剖面",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把两条相对时间证据拼起来",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "把裂缝排在被它切穿的岩层之前，违反了切穿关系。",
+      "把裂缝排在覆盖层之后，忽略完整沉积物盖住了已有裂缝。",
+      ""
+    ],
+    "zh": {
+      "question": "一条裂缝切穿下层岩石，裂缝顶端又被完整的上层沉积物盖住。已知裂缝比被它切穿的岩石形成得晚，比盖住它的沉积物形成得早。三件事从早到晚怎样排列？",
+      "options": [
+        "出现裂缝、形成下层、沉积上层",
+        "形成下层、沉积上层、出现裂缝",
+        "形成下层、出现裂缝、沉积上层"
+      ],
+      "explanation": "裂缝切开下层，说明下层当时已存在。上层完整盖住裂缝，说明上层沉积时裂缝已经出现。把两处接触关系合起来，就能确定裂缝形成的时间范围。"
+    },
+    "en": {
+      "question": "A crack cuts through a lower rock layer. Its top is covered by an intact upper layer of sediment. A crack is younger than the rock it cuts and older than the sediment that covers it. In what order did the events occur, earliest first?",
+      "options": [
+        "Crack opens, lower layer forms, upper layer settles",
+        "Lower layer forms, upper layer settles, crack opens",
+        "Lower layer forms, crack opens, upper layer settles"
+      ],
+      "explanation": "The lower rock had to exist for the crack to cut it. The upper sediment settled over a crack that was already there. Combining the two contacts places the crack between the two layers in time."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "中位数",
+    "objective": "找出极端记录修正后不变的统计量",
+    "cognitiveOperation": "辨认",
+    "context": "七次观星时长",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需判断中间位置是否发生变化",
+    "answerIndex": 1,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "以为极端值不会影响平均数，实际七次时长总和减少了 60 分钟。",
+      "",
+      "只注意到最小值未变，忽略了极差的另一端从 90 变为 30。"
+    ],
+    "zh": {
+      "question": "七次观星的时长按分钟记录为 10、12、13、15、16、18、90。最后一项抄错了，应为 30。只改这一项，哪项统计量保持不变？",
+      "options": [
+        "平均数",
+        "中位数",
+        "极差"
+      ],
+      "explanation": "改成 30 后，最后一项仍是最大值，排在正中的第 4 项仍为 15。总时长和最大值都变小了，所以平均数和最大值减最小值得到的极差也会变小。"
+    },
+    "en": {
+      "question": "Seven stargazing sessions lasted 10, 12, 13, 15, 16, 18 and 90 minutes according to a log. The last entry should have been 30. Which statistic stays the same when you correct that entry?",
+      "options": [
+        "Mean",
+        "Median",
+        "Range"
+      ],
+      "explanation": "The corrected value, 30, is still the largest. The fourth value in order, 15, remains in the middle. Both the total and the maximum fall, so the mean and the range from minimum to maximum shrink."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "条件概率",
+    "objective": "根据附加线索重建等可能样本空间",
+    "cognitiveOperation": "计算",
+    "context": "双色双面筹码",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要以可见面计数并保留同色的两个面",
+    "answerIndex": 2,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "仍按抽到双红筹码的初始概率计算，漏掉了朝上为红色的新信息。",
+      "只数两枚可能的筹码，没考虑双红筹码有两个面能产生这条线索。",
+      ""
+    ],
+    "zh": {
+      "question": "三枚筹码，一枚两面红，一枚一红一蓝，一枚两面蓝。等概率抽一枚，再等概率选一面朝上。看到朝上的是红色，另一面也是红色的概率是多少？",
+      "options": [
+        "三分之一",
+        "二分之一",
+        "三分之二"
+      ],
+      "explanation": "把六个面看成六个同样可能朝上的位置。其中三个是红色，两个属于双红筹码，一个属于红蓝筹码。看到红色后，能留下的是三个面，双红筹码占了其中两个。"
+    },
+    "en": {
+      "question": "One token is red on both sides, one is red on one side and blue on the other, and one is blue on both sides. Choose a token at random with equal chances, then toss it so either face is equally likely to land on top. The top face is red. What is the probability that the other face is red too?",
+      "options": [
+        "One third",
+        "One half",
+        "Two thirds"
+      ],
+      "explanation": "Each of the six faces was equally likely to be on top. Three of them are red. Two belong to the double-red token and one to the red-blue token. Of the three possible red faces you could now be looking at, two have red on the back."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "等差数列",
+    "objective": "判断累积图形的项数与增量",
+    "cognitiveOperation": "应用",
+    "context": "接成长排的方形框",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "首项边数与每次新增边数不同",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "将每次新增三根套用到第一个正方形，漏掉最外侧一根。",
+      "",
+      "按十个独立正方形计数，重复计算了九条共用边。"
+    ],
+    "zh": {
+      "question": "用等长小棒排一行 10 个正方形。相邻正方形共用一整条边，其余边互不重叠，每条边用一根小棒。总共需要多少根？",
+      "options": [
+        "30 根",
+        "31 根",
+        "40 根"
+      ],
+      "explanation": "第一个正方形要 4 根，以后每添一个只需补 3 根。增加的次数是 9 次，所以总数为 4 + 9 × 3 = 31。按每个 3 根算会漏掉开头的边。"
+    },
+    "en": {
+      "question": "Build a row of 10 squares with equal sticks. Neighbors share one full side, no other sides overlap, and each side takes one stick. How many sticks do you need?",
+      "options": [
+        "30 sticks",
+        "31 sticks",
+        "40 sticks"
+      ],
+      "explanation": "The first square takes four sticks. Each of the next nine adds only three, giving 4 + 9 × 3 = 31. Allowing three for every square leaves out the first outer edge."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "均值与分组权重",
+    "objective": "推断两组都提高而总体下降时的比例变化",
+    "cognitiveOperation": "判断证据",
+    "context": "观测站分区记录",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要排除固定权重再确定变化方向",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "两站均值都增加了 1 千米，比例不变时合并均值也会增加 1 千米。",
+      "山站本来均值就高，提高它的权重无法抵消两站均值的增长。"
+    ],
+    "zh": {
+      "question": "两处观测站各自记录能见度，记录次数可以不同。去年山站和谷站各次记录的平均值分别为 10 和 4 千米，今年分别为 11 和 5 千米。把两站的每条记录等权合并，今年均值却更低。哪种变化能解释这一点？",
+      "options": [
+        "谷站记录所占比例上升",
+        "两站记录所占比例不变",
+        "山站记录所占比例上升"
+      ],
+      "explanation": "若两站比例不变，合并均值就会跟着升高 1 千米。山站始终数值较高，增大它的比例只会再推高均值。只有较低的谷站占比增加得足够多，合并均值才可能下降。"
+    },
+    "en": {
+      "question": "Two stations record visibility and may take different numbers of readings. Last year the mountain and valley stations averaged 10 and 4 kilometers respectively. This year they averaged 11 and 5. Yet the mean across all individual readings, weighted equally, fell. Which change could explain this?",
+      "options": [
+        "The valley's share of readings rose",
+        "The shares of readings stayed the same",
+        "The mountain's share of readings rose"
+      ],
+      "explanation": "With fixed shares the combined mean would rise by one kilometer. Giving the higher mountain readings more weight would raise it further. A large enough shift toward the lower valley readings can pull the overall mean down."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "反例",
+    "objective": "用单个反例检验全称命题",
+    "cognitiveOperation": "判断证据",
+    "context": "整数平方猜想",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要求同时满足前提并违反结论",
+    "answerIndex": 2,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "3 的平方为 9，不能被 4 整除，因此没有通过前提检验。",
+      "4 和它的平方都能被 4 整除，提供的是符合猜想的例子。",
+      ""
+    ],
+    "zh": {
+      "question": "有人提出猜想，只要整数的平方能被 4 整除，这个整数本身就能被 4 整除。下面哪个整数可以推翻这个猜想？",
+      "options": [
+        "3",
+        "4",
+        "6"
+      ],
+      "explanation": "6 的平方是 36，能被 4 整除，但 6 本身不能。找反例时，先让前提成立，再看结论是否落空。3 的平方不满足前提，4 则同时满足两项条件。"
+    },
+    "en": {
+      "question": "Someone claims that if the square of an integer is divisible by 4, then the integer itself is divisible by 4. Which integer disproves the claim?",
+      "options": [
+        "3",
+        "4",
+        "6"
+      ],
+      "explanation": "The square of 6 is 36, a multiple of 4, yet 6 itself is not. A counterexample must satisfy the premise and violate the conclusion. The square of 3 fails the premise, while 4 meets both conditions."
+    }
+  },
+  {
+    "subject": "05",
+    "concept": "周期与相位",
+    "objective": "找出具有不同起点的两个周期的首次重合",
+    "cognitiveOperation": "预测",
+    "context": "两个变星的简化亮度模型",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "不能直接套用共同周期",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "第 12 天是乙星的高峰，但忽略甲星从第 2 天起算才会选中这一天。",
+      "",
+      "把两个周期的最小公倍数当作首次重合时间，忽略了各自起点。"
+    ],
+    "zh": {
+      "question": "从第 0 天开始记录两颗星的亮度。在简化模型中，甲星第一次在第 2 天达到最亮，此后每隔 6 天一次。乙星第一次在第 4 天达到最亮，此后每隔 8 天一次。两星第一次同日达到最亮是第几天？",
+      "options": [
+        "第 12 天",
+        "第 20 天",
+        "第 24 天"
+      ],
+      "explanation": "甲星的高峰在第 2、8、14、20 天，乙星的高峰在第 4、12、20 天。两串记录第一次在第 20 天重合。周期的最小公倍数 24 天给出的是两次重合的间隔。"
+    },
+    "en": {
+      "question": "In a simplified model, observations begin on day 0. Star A first peaks on day 2 and peaks every 6 days after that. Star B first peaks on day 4 and peaks every 8 days after that. On which day do both peak together for the first time?",
+      "options": [
+        "Day 12",
+        "Day 20",
+        "Day 24"
+      ],
+      "explanation": "Star A peaks on days 2, 8, 14 and 20. Star B peaks on days 4, 12 and 20. The first shared peak falls on day 20. The least common multiple of the periods, 24 days, gives the gap between shared peaks."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "无损压缩",
+    "objective": "选择适合连续重复编码的数据",
+    "cognitiveOperation": "比较",
+    "context": "像素条纹存档",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "看连续段数而非颜色数",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "把首尾相同颜色合并，忽略它们之间隔着不同颜色的像素。",
+      "看到两个相同图案就按图案重复编码，题中只能合并相邻同色像素。"
+    ],
+    "zh": {
+      "question": "黑白图像的一行按从左到右的顺序存储。连续相同的像素记成一条记录，写下颜色和连续个数，每条记录一样长。哪一行压缩后占用的空间最少？",
+      "options": [
+        "黑黑黑黑白白白白",
+        "黑黑白白白白黑黑",
+        "黑黑白白黑黑白白"
+      ],
+      "explanation": "连续段越少，所需记录就越少。第一行只用两条，记下黑色 4 个和白色 4 个就能还原。第二行开头和结尾虽同色，却被白色隔开，要分开记。"
+    },
+    "en": {
+      "question": "A row of black and white pixels is stored from left to right. Each uninterrupted run of one color uses a single fixed-size record containing the color and the count. Which row takes the least space after compression?",
+      "options": [
+        "B B B B W W W W",
+        "B B W W W W B B",
+        "B B W W B B W W"
+      ],
+      "explanation": "Fewer runs mean fewer records. The first row needs just two records, four black pixels and four white ones. The black pixels at the two ends of the second row are separated by white pixels and need separate records."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "位数与状态数",
+    "objective": "为多个状态选择足够的最短固定编码",
+    "cognitiveOperation": "计算",
+    "context": "导览器状态灯",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需计入空闲状态再找容量下界",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "三位刚好能表示八个展厅，没有空余编码留给展厅外的状态。",
+      "",
+      "算出四位能覆盖九种状态后，又为已经计入的展厅外状态多留了一位。"
+    ],
+    "zh": {
+      "question": "导览器需要表示八个展厅中的任意一个，或者表示当前不在展厅。每种状态都有独立的等长二进制编码，每位可选 0 或 1。最短需要几位？",
+      "options": [
+        "3 位",
+        "4 位",
+        "5 位"
+      ],
+      "explanation": "八个展厅加一个空闲状态，共需九种编码。三位有 2 × 2 × 2 = 8 种组合，再加一位就有 16 种。空闲状态也能用这 16 种组合中的一种表示。"
+    },
+    "en": {
+      "question": "An audio guide must indicate one of eight galleries or that the visitor is outside all galleries. Each state gets a distinct binary code of the same length. Each bit can be 0 or 1. What is the shortest possible code length?",
+      "options": [
+        "3 bits",
+        "4 bits",
+        "5 bits"
+      ],
+      "explanation": "Eight galleries plus one outside state require nine codes. Three bits give 2 × 2 × 2 = 8 combinations. A fourth doubles the capacity to 16. One of those 16 codes can represent the outside state."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "循环与累加器",
+    "objective": "跟踪循环中依次覆盖的变量",
+    "cognitiveOperation": "预测",
+    "context": "逐步变化的动画步长",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要区分更新前后的变量值",
+    "answerIndex": 2,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "把初始步长当作固定步长，三帧只各移动了一个单位。",
+      "按照先移动后更新的顺序累加了 1、2、3，颠倒了指令顺序。",
+      ""
+    ],
+    "zh": {
+      "question": "动画里的小点从位置 0 出发，步长初始为 1。每一帧先把步长加 1，再把新步长加到当前位置上。完成三帧后，小点在什么位置？",
+      "options": [
+        "位置 3",
+        "位置 6",
+        "位置 9"
+      ],
+      "explanation": "三帧使用的步长依次为 2、3、4，所以位置依次变成 2、5、9。程序里两条更新指令的顺序会影响结果，先移动再增大步长才会走到 6。"
+    },
+    "en": {
+      "question": "An animated dot starts at position 0 with a step size of 1. Each frame first increases the step size by 1, then adds the new step size to the current position. Where is the dot after three frames?",
+      "options": [
+        "Position 3",
+        "Position 6",
+        "Position 9"
+      ],
+      "explanation": "The three steps have sizes 2, 3 and 4, so the positions are 2, 5 and 9. Update order matters. Moving before increasing the step size would give a final position of 6."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "边界测试",
+    "objective": "选出能区分两个相邻阈值实现的输入",
+    "cognitiveOperation": "应用",
+    "context": "图片导入宽度限制",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "定位两个规则唯一不同的端点",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "选择了边界内的相邻值，两种实现都会接受。",
+      "",
+      "选择了越界的相邻值，两种实现都会拒绝。"
+    ],
+    "zh": {
+      "question": "图片导入规则允许宽度最多为 1024 像素。开发者怀疑程序写成了只接受宽度小于 1024 像素的图片。其他条件都合格，只测试一张图，选哪种宽度能区分这两条规则？",
+      "options": [
+        "1023 像素",
+        "1024 像素",
+        "1025 像素"
+      ],
+      "explanation": "低于上限，两种写法都接受。超过上限，两种写法都拒绝。恰好等于 1024 时，包含边界的规则会接受，严格小于的规则会拒绝。"
+    },
+    "en": {
+      "question": "An image importer should allow widths up to and including 1,024 pixels. A developer suspects it only accepts widths strictly below 1,024. All other requirements are met. Which single image width distinguishes the two rules?",
+      "options": [
+        "1,023 pixels",
+        "1,024 pixels",
+        "1,025 pixels"
+      ],
+      "explanation": "Below the limit both rules accept the image. Above it both reject it. Exactly at 1,024, the inclusive rule accepts the image and the strict rule rejects it."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "数据表连接",
+    "objective": "解释为什么关联后总数被放大",
+    "cognitiveOperation": "解释机制",
+    "context": "书目与标签表",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分主记录条数和匹配行数",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "只按册数去重会把恰好有相同册数的不同书目也合并。",
+      "按标签分组后相加会让有多个标签的书重复贡献同一批册数。",
+      ""
+    ],
+    "zh": {
+      "question": "馆藏表中每个书号只有一行，记录该书的馆藏册数。标签表中每本书每个标签占一行。把两表按书号配对后，《潮汐》有三行，每行都显示馆藏 4 册，标签各不相同。每本书至少有一个标签，不同书号也可能有相同册数。哪种求和方法总能算对总册数？",
+      "options": [
+        "对每个不同的册数只加一次",
+        "按每个标签分组求和再相加",
+        "对每个不同的书号只加一次"
+      ],
+      "explanation": "先确定一行代表什么。配对后的一行代表书与标签的一次匹配，《潮汐》的 4 册只能计一次。要按书号辨认同一本书，因为两本不同的书也可能恰好各有 4 册。"
+    },
+    "en": {
+      "question": "A library table has one row per book ID with its number of copies. A tag table has one row per tag assigned to a book. After matching by book ID, Tides appears in three rows with different tags, each showing 4 copies. Every book has a tag, and different titles can have equal copy counts. Which method reliably totals the copies?",
+      "options": [
+        "Add each distinct copy count once",
+        "Sum by tag and add the subtotals",
+        "Add the copy count once per book ID"
+      ],
+      "explanation": "Identify what each row represents. Each matched row describes one link between a book and a tag. Count the four copies of Tides once. Use the book ID to do that, since two different books can both have four copies."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "并发更新",
+    "objective": "找出两次保存后丢失的修改",
+    "cognitiveOperation": "预测",
+    "context": "协作编辑整页覆盖",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "看写入顺序和读取快照",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "假定系统只合并改过的字段，与整张覆盖的保存方式不符。",
+      "停留在甲保存后的版本，忽略了乙后来提交的完整副本。"
+    ],
+    "zh": {
+      "question": "两位编辑同时打开一张标题为“海边”、底色为白色的海报。甲把底色改成蓝色并保存。乙没有刷新，只把标题改成“海风”，随后也保存。系统每次都用提交的整张海报覆盖原稿。最后存下来的是什么？",
+      "options": [
+        "“海风”，白色底",
+        "“海风”，蓝色底",
+        "“海边”，蓝色底"
+      ],
+      "explanation": "乙打开的是白底版本，改标题并没有改变本地的底色。最后一次保存连白底一起写回，甲的蓝底就丢了。若系统只合并改过的字段，结果才会保留两人的修改。"
+    },
+    "en": {
+      "question": "Two editors open the same white poster titled Coast. The first saves a blue background. Without refreshing, the second changes only the title to Breeze and saves afterward. Each save replaces the entire stored poster with the submitted copy. What is stored at the end?",
+      "options": [
+        "Breeze on white",
+        "Breeze on blue",
+        "Coast on blue"
+      ],
+      "explanation": "The second editor started with the white copy and changed only its title. Saving that entire copy writes white back over blue. A system that merged just the edited fields could have kept both changes."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "缓存失效",
+    "objective": "在已知缓存键规则下选取精准刷新办法",
+    "cognitiveOperation": "应用",
+    "context": "展馆电子导览图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分内容变化与请求标识变化",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "修改文字说明不会改变图片缓存使用的网址。",
+      "只改服务器上的文件，平板仍会按原网址命中当天的旧副本。",
+      ""
+    ],
+    "zh": {
+      "question": "展馆平板把图片按完整网址缓存一天，包括网址后的版本参数。一天内再打开同一网址会直接使用缓存。服务器已用新版地图替换旧图，任何版本参数都会返回当前地图。要马上更新地图，又保留其他图片的缓存，应该怎么改？",
+      "options": [
+        "只改地图下方的文字说明",
+        "只提高服务器上地图的分辨率",
+        "给地图网址换个新版本号"
+      ],
+      "explanation": "平板先按网址找本地副本。换一个没用过的版本号，就会发出新请求并取得新版地图。说明文字和服务器里的图片尺寸都不会改变平板查找旧图时用的网址。"
+    },
+    "en": {
+      "question": "A museum tablet caches images for a day using the full URL, including its version parameter. A repeat visit to the same URL uses the cached copy. The server has replaced the map and returns the current image for any version parameter. How can the museum refresh just the map immediately while keeping other images cached?",
+      "options": [
+        "Change the caption under the map",
+        "Raise the map resolution on the server",
+        "Use a fresh version in the map URL"
+      ],
+      "explanation": "The tablet looks for a local copy by URL first. A previously unused version number prompts a new request for the current map. Neither the caption nor the image resolution on the server changes the URL the tablet looks up."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "分组重组",
+    "objective": "利用序号判断缺失片段",
+    "cognitiveOperation": "判断证据",
+    "context": "分段传输的语音明信片",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "去重并忽略到达次序",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "第 2 段虽然迟到，但已在第三次到达时收到。",
+      "",
+      "把重复收到的第 4 段误当成需要补取的片段。"
+    ],
+    "zh": {
+      "question": "一条语音明信片拆成五段，依次编号 1 到 5。接收端按到达顺序记下 1、4、2、4、5。同一编号的内容相同。为了拼回完整录音，还要补取哪一段？",
+      "options": [
+        "第 2 段",
+        "第 3 段",
+        "第 4 段"
+      ],
+      "explanation": "收到五次不代表收到五个不同片段。按编号去重后只有 1、2、4、5，缺的是第 3 段。到达次序决定先收到什么，编号决定它放在录音的哪里。"
+    },
+    "en": {
+      "question": "A voice postcard is split into five parts numbered 1 through 5 in playback order. The receiver logs arrivals in this order, 1, 4, 2, 4, 5. Copies with the same number are identical. Which part must still be requested to reconstruct the recording?",
+      "options": [
+        "Part 2",
+        "Part 3",
+        "Part 4"
+      ],
+      "explanation": "Five arrivals can contain fewer than five distinct parts. Removing duplicates leaves 1, 2, 4 and 5, so part 3 is missing. Arrival order tells you when each part arrived, while its number tells you where it belongs."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "依赖图",
+    "objective": "找出能够解除循环等待的改动",
+    "cognitiveOperation": "应用",
+    "context": "应用组件的初始化",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要追踪依赖方向并检验剩余关系",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "只解除了循环之外的工具栏依赖，画布、字体和主题仍相互等待。",
+      "改动后画布等主题且主题等画布，形成了更短的循环。"
+    ],
+    "zh": {
+      "question": "应用启动时，画布等字体加载完，字体等主题加载完，主题又等画布加载完。工具栏另等画布加载完。没有其他等待关系，每个组件都能在等待条件满足后自行加载。只改一条等待关系，哪项能让全部组件都启动？",
+      "options": [
+        "让主题不再等画布",
+        "让工具栏不再等画布",
+        "让画布改为等待主题"
+      ],
+      "explanation": "主题先启动，字体、画布、工具栏就能依次启动。单独放行工具栏不会解除其余三个组件的相互等待。让画布改等主题则会让画布和主题互相等。"
+    },
+    "en": {
+      "question": "At startup, the canvas waits for fonts, fonts wait for the theme, and the theme waits for the canvas. A toolbar also waits for the canvas. These are the only dependencies. Each component loads once its prerequisites are ready. Which single change lets them all start?",
+      "options": [
+        "Let the theme start without the canvas",
+        "Let the toolbar start without the canvas",
+        "Make the canvas wait for the theme instead"
+      ],
+      "explanation": "Starting the theme lets the fonts load, followed by the canvas and the toolbar. Freeing the toolbar alone leaves the original cycle intact. Making the canvas wait directly for the theme leaves those two waiting on each other."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "相对路径",
+    "objective": "按文件位置变化推导新的引用",
+    "cognitiveOperation": "迁移",
+    "context": "离线相册搬动页面",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "以页面所在目录为起点逐级解析",
+    "answerIndex": 2,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "直接进入 images 会从 trips 内部查找，并未退回根目录。",
+      "只退一级停在 pages，继续用了网页移动前的旧路径。",
+      ""
+    ],
+    "zh": {
+      "question": "离线相册根目录下有 pages 和 images 两个文件夹。照片一直放在 images 里的 lake.jpg。网页从 pages 移到 pages 里的 trips 文件夹。相对路径从网页所在文件夹起算，每个 ../ 返回上一级。移动后网页应怎样引用照片？",
+      "options": [
+        "images/lake.jpg",
+        "../images/lake.jpg",
+        "../../images/lake.jpg"
+      ],
+      "explanation": "网页现在位于 pages/trips。第一次返回上一级到 pages，第二次才回到根目录。接下来进入 images，就能找到 lake.jpg。路径的起点随引用它的网页一起移动。"
+    },
+    "en": {
+      "question": "An offline album has two folders at its root, pages and images. The photo lake.jpg stays in images. A web page moves from pages into a subfolder called trips inside pages. Relative paths start in the page's folder, and each ../ goes up one level. Which path now points to the photo?",
+      "options": [
+        "images/lake.jpg",
+        "../images/lake.jpg",
+        "../../images/lake.jpg"
+      ],
+      "explanation": "The page is now in pages/trips. Going up once reaches pages and going up twice reaches the root. From there, enter images to find lake.jpg. The starting point of a relative path moves with the page that uses it."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "字段类型",
+    "objective": "选择能保留标识符信息的数据类型",
+    "cognitiveOperation": "辨认",
+    "context": "图书架位码入库",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "必须区分值相等与写法相同",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "转为整数后两个编号都是 7，统一补到三位会把它们都显示成 007。",
+      "统一前缀不能恢复导入整数时丢掉的前导零个数。"
+    ],
+    "zh": {
+      "question": "图书馆两排书架的编号分别写成 07 和 007，指向不同位置。导入后要保留原写法，查询时也要能区分两者。系统按字段实际存储的值判断相等。哪种导入方式满足要求？",
+      "options": [
+        "把原编号逐字存成文本",
+        "存为整数，显示时补足三位",
+        "存为整数，另设统一编号前缀"
+      ],
+      "explanation": "原样存为文本能保留每一个零。转成整数后两个值都变成 7，再统一补零或加前缀，也没有信息能还原原本各有几个零。编号的写法有时就是数据的一部分。"
+    },
+    "en": {
+      "question": "Library shelf codes 07 and 007 refer to different locations. An import must preserve both spellings and keep them distinct in searches. The system compares the actual values stored in the field. Which method meets both requirements?",
+      "options": [
+        "Store the original codes as text",
+        "Store integers and display three digits",
+        "Store integers with a common display prefix"
+      ],
+      "explanation": "Text keeps each leading zero. Converting both codes to the integer 7 loses the original number of zeros. Applying the same padding or prefix afterward cannot recover that information. The spelling of an identifier can carry meaning."
+    }
+  },
+  {
+    "subject": "06",
+    "concept": "抽样与混叠",
+    "objective": "根据离散观测限定可知的运动",
+    "cognitiveOperation": "判断证据",
+    "context": "转盘定时拍照",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要考虑相邻帧之间未记录的整圈",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "每秒半圈会让标记在相邻照片中一上一下，无法始终朝上。",
+      "",
+      "每秒一圈半会多出半圈，下一张照片里的标记会朝下。"
+    ],
+    "zh": {
+      "question": "相机每秒给转盘拍一张清晰的瞬时照片。转盘上只有一个标记，每张照片里它都指向正上方。已知转盘一直在匀速转动，转速大于 0 且小于每秒 3 圈。哪组中的两种转速都能产生这些照片？",
+      "options": [
+        "每秒 0.5 圈或 1 圈",
+        "每秒 1 圈或 2 圈",
+        "每秒 1.5 圈或 2 圈"
+      ],
+      "explanation": "相邻照片中的标记方向相同，说明每秒都恰好转过整数圈。符合速度范围的只有每秒 1 圈和 2 圈。离散的照片留下了位置，却不能区分两次拍照之间完整经过几圈。"
+    },
+    "en": {
+      "question": "A camera takes a sharp instantaneous photo of a disk every second. Its only mark points straight up in every photo. The disk turns at a constant speed greater than zero and less than three turns per second. Which pair of speeds could both produce these photos?",
+      "options": [
+        "0.5 or 1 turn per second",
+        "1 or 2 turns per second",
+        "1.5 or 2 turns per second"
+      ],
+      "explanation": "The mark returns to the same orientation between consecutive photos, so the disk makes a whole number of turns each second. Only one and two fit the range. The snapshots reveal the position but cannot distinguish how many full turns occurred between frames."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "齿轮传动方向",
+    "objective": "预测增加中间轮后的转向与转速",
+    "cognitiveOperation": "预测",
+    "context": "手摇机械剧场",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分啮合次数与齿数比",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "只考虑了一次方向反转，忽略了首轮到末轮之间有两次啮合。",
+      "算到中间轮的转速就停住了，忽略末轮的齿数又减半。",
+      ""
+    ],
+    "zh": {
+      "question": "手摇剧场里，三个外齿轮排成一列，相邻齿轮直接啮合。首轮和末轮各有 12 齿，中间轮有 24 齿。每次啮合都会反转方向，两轮每分钟经过接触点的齿数相等。从同一侧看，首轮每分钟顺时针转 10 圈，末轮怎样转？",
+      "options": [
+        "每分钟逆时针转 10 圈",
+        "每分钟顺时针转 5 圈",
+        "每分钟顺时针转 10 圈"
+      ],
+      "explanation": "方向反转两次，末轮和首轮同向。首轮每分钟带过 120 个齿，中间轮转 5 圈就能带过 120 个齿，末轮齿数减半，需要转回 10 圈。"
+    },
+    "en": {
+      "question": "Three external gears in a model theater mesh in a row. They have 12, 24 and 12 teeth in order. Each contact reverses direction and passes equal numbers of teeth per minute on both gears. The first turns clockwise at 10 revolutions per minute (rpm). Viewed from the same side, how does the last turn?",
+      "options": [
+        "Counterclockwise at 10 rpm",
+        "Clockwise at 5 rpm",
+        "Clockwise at 10 rpm"
+      ],
+      "explanation": "Two reversals bring the last gear back to the original direction. The first gear moves 120 teeth past the contact point each minute. The middle gear does that in five turns. The last gear has half as many teeth as the middle one and needs ten turns."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "热胀间隙",
+    "objective": "计算两侧共同变形后的接缝宽度",
+    "cognitiveOperation": "计算",
+    "context": "拼接式陈列轨道",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "每段只有一端向缝内移动",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "仅扣掉了一侧的伸长量，漏掉另一侧也向缝内移动。",
+      "把轨道伸长误当成缝加宽，还只算了一段轨道的变化。"
+    ],
+    "zh": {
+      "question": "两段直轨在展柜中央相对，两端之间原有 10 毫米的缝。每段轨道远离缝的一端固定，靠近缝的一端可以自由移动。升温后，每段都沿轨道方向伸长 2 毫米。缝还剩多宽？",
+      "options": [
+        "6 毫米",
+        "8 毫米",
+        "12 毫米"
+      ],
+      "explanation": "外端固定，两段轨道的伸长量都会挤进中间的缝。左边占去 2 毫米，右边也占去 2 毫米，所以剩下 10 − 2 − 2 = 6 毫米。判断接缝变化要看每段的固定点在哪里。"
+    },
+    "en": {
+      "question": "Two straight rails meet at the center of a display case with a 10 mm gap. Each rail is fixed at its outer end and free to move at the gap. When heated, each rail lengthens by 2 mm along its axis. How wide is the remaining gap?",
+      "options": [
+        "6 mm",
+        "8 mm",
+        "12 mm"
+      ],
+      "explanation": "The fixed outer ends force both rails to expand into the gap. The left takes up 2 mm and the right takes up another 2 mm, leaving 10 − 2 − 2 = 6 mm. Check where each section is fixed before predicting how a joint moves."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "尺寸公差",
+    "objective": "判断任意组合下的最小装配间隙",
+    "cognitiveOperation": "比较",
+    "context": "抽屉与框架配合",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "最不利尺寸分别取两个范围的不同端点",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "选了最大外宽的抽屉却同时放宽了框，仍有 3 毫米间隙。",
+      "框虽然最窄，抽屉也最窄，留下的 3 毫米不是最小间隙。",
+      ""
+    ],
+    "zh": {
+      "question": "抽屉框的内宽允许在 501 至 503 毫米之间，抽屉的外宽允许在 498 至 500 毫米之间。两侧间隙之和等于框内宽减去抽屉外宽。要检查所有合格零件任意组装时最小会留多大间隙，应拿哪一组尺寸来算？",
+      "options": [
+        "框宽 503 毫米，抽屉宽 500 毫米",
+        "框宽 501 毫米，抽屉宽 498 毫米",
+        "框宽 501 毫米，抽屉宽 500 毫米"
+      ],
+      "explanation": "间隙是两个宽度的差。要让差最小，取最窄的框配最宽的抽屉，合计只剩 1 毫米。两个宽度同时取最大值或同时取最小值，都会算出 3 毫米，掩盖最紧的配合。"
+    },
+    "en": {
+      "question": "A drawer opening may be 501 to 503 mm wide and the drawer may be 498 to 500 mm wide. Total side clearance equals opening width minus drawer width. Which dimensions should you use to check the smallest possible clearance across all permitted combinations?",
+      "options": [
+        "503 mm opening, 500 mm drawer",
+        "501 mm opening, 498 mm drawer",
+        "501 mm opening, 500 mm drawer"
+      ],
+      "explanation": "To minimize the difference, pair the narrowest opening with the widest drawer. That leaves only 1 mm in total. Using both upper limits or both lower limits gives 3 mm and misses the tightest fit."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "过程测量偏差",
+    "objective": "从标准件的重复检测分辨偏差与离散",
+    "cognitiveOperation": "判断证据",
+    "context": "切纸机量尺校对",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要把读数集中程度和偏离基准分开",
+    "answerIndex": 1,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "把三次结果彼此接近误认为它们也接近真实长度。",
+      "",
+      "把偏离标准值的程度当作读数之间的跨度，调换了评价依据。"
+    ],
+    "zh": {
+      "question": "用切纸机的量尺反复测量一块已知长 100.0 毫米的标准件，三次读数是 102.0、102.1、102.0 毫米。规定读数跨度不超过 0.2 毫米算重复性合格，平均值偏离标准不超过 0.5 毫米算准确度合格。这组读数怎样？",
+      "options": [
+        "重复性和准确度都合格",
+        "重复性合格，准确度不合格",
+        "准确度合格，重复性不合格"
+      ],
+      "explanation": "最大和最小读数只差 0.1 毫米，重复性达标。但所有读数都比标准长了至少 2 毫米，平均起来仍偏高。多测几次能看出读数是否稳定，也要用已知标准检查偏差。"
+    },
+    "en": {
+      "question": "A paper cutter's scale reads 102.0, 102.1 and 102.0 mm on a reference piece known to be 100.0 mm long. Repeatability passes if the spread is at most 0.2 mm. Accuracy passes if the mean is within 0.5 mm of the reference. How do these readings rate?",
+      "options": [
+        "Both repeatability and accuracy pass",
+        "Repeatability passes, accuracy fails",
+        "Accuracy passes, repeatability fails"
+      ],
+      "explanation": "The highest and lowest readings differ by just 0.1 mm, so repeatability passes. Every reading is at least 2 mm above the reference, so the mean is high too. Repeating a measurement tests consistency. A reference also reveals bias."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "一次合格率",
+    "objective": "从返修记录计算首次通过比例",
+    "cognitiveOperation": "计算",
+    "context": "陶杯烧制检验",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "排除返工后才合格的产品",
+    "answerIndex": 0,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "",
+      "把返修后才合格的 15 只计入了首次通过的数量。",
+      "把首次通过的 80 只当成整个送检批次，排除了所有首检未通过的杯子。"
+    ],
+    "zh": {
+      "question": "一批 100 只陶杯首次检验有 80 只合格。其余 20 只中，15 只返修后合格，5 只报废。工坊用一次合格率衡量有多少产品无需返修就通过了检验。这批的一次合格率是多少？",
+      "options": [
+        "80%",
+        "95%",
+        "100%"
+      ],
+      "explanation": "一次合格率要保留最初送检的整批作为分母，分子只数首次就合格的 80 只。返修成功使最终可用的比例升到 95%，但不会改变首轮结果。"
+    },
+    "en": {
+      "question": "Of 100 ceramic cups, 80 passed their first inspection. Of the remaining 20, 15 passed after rework and 5 were scrapped. The workshop uses first-pass yield to measure how many items passed without rework. What was the first-pass yield?",
+      "options": [
+        "80%",
+        "95%",
+        "100%"
+      ],
+      "explanation": "Keep the original batch of 100 as the denominator and count only the 80 cups that passed the first time. Successful rework brings the final usable share to 95% while leaving the first-pass result unchanged."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "力矩平衡",
+    "objective": "用作用力与力臂的关系配平横杆",
+    "cognitiveOperation": "应用",
+    "context": "悬挂式展品",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要把总力和转动效果区分开",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "把拉力增加一半误当成距离应缩短一半，乘积只剩 90 牛顿厘米。",
+      "",
+      "按拉力增加的比例放大距离，使两侧转动效果的差距更大。"
+    ],
+    "zh": {
+      "question": "展厅的水平横杆能绕支点转动，横杆自身重量忽略不计。两侧的向下拉力乘以各自到支点的水平距离，乘积相等时横杆平衡。左侧挂件在距支点 30 厘米处向下拉 4 牛顿。右侧挂件向下拉 6 牛顿，应挂在距支点多远的地方？",
+      "options": [
+        "15 厘米",
+        "20 厘米",
+        "45 厘米"
+      ],
+      "explanation": "左侧的转动效果为 4 × 30 = 120 牛顿厘米。右侧的拉力较大，用较短的距离就能平衡。120 ÷ 6 = 20 厘米。拉力与距离的乘积叫作力矩。"
+    },
+    "en": {
+      "question": "A horizontal display bar pivots freely and its own weight is negligible. It balances when the downward force times the horizontal distance to the pivot is equal on both sides. A hanging object pulls down with 4 newtons 30 cm to the left of the pivot. How far to the right should an object pulling down with 6 newtons hang?",
+      "options": [
+        "15 cm",
+        "20 cm",
+        "45 cm"
+      ],
+      "explanation": "The turning effect on the left is 4 × 30 = 120 newton-centimeters. The stronger pull on the right needs less distance. Dividing 120 by 6 gives 20 cm. This product of force and distance is called torque."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "排水坡度",
+    "objective": "用两端高程差判断坡向和坡度",
+    "cognitiveOperation": "应用",
+    "context": "模型庭院水槽",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "同时检查方向和单位换算",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "高差比例算对了，却把较高的甲端当作下坡方向。",
+      "把 4 厘米高差直接写成 4%，漏掉了 2 米的水平距离。",
+      ""
+    ],
+    "zh": {
+      "question": "模型庭院的直水槽从甲端到乙端水平距离为 2 米。相对同一基准面，槽底甲端高 14 厘米，乙端高 10 厘米，中间均匀倾斜。坡度按高差除以水平距离再化成百分数。水槽向哪边下降，坡度是多少？",
+      "options": [
+        "向甲端下降，坡度 2%",
+        "向乙端下降，坡度 4%",
+        "向乙端下降，坡度 2%"
+      ],
+      "explanation": "甲端比乙端高 4 厘米，所以向乙端下降。把水平距离也换成厘米，4 ÷ 200 = 0.02，也就是 2%。高差相同的水槽，水平距离越长，坡度越小。"
+    },
+    "en": {
+      "question": "A straight channel in a model courtyard spans 2 meters horizontally between A and B. Above the same reference level, the bed is 14 cm high at A and 10 cm high at B, with a uniform slope. Express the drop divided by the horizontal distance as a percentage. Which way does it slope down, and by how much?",
+      "options": [
+        "Toward A at 2%",
+        "Toward B at 4%",
+        "Toward B at 2%"
+      ],
+      "explanation": "A is 4 cm higher than B, so the channel slopes down toward B. Use centimeters for the horizontal distance too. The ratio 4 ÷ 200 is 0.02, or 2%. For the same drop, a longer horizontal run gives a gentler slope."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "热桥",
+    "objective": "找出绕过连续保温层的传热路径",
+    "cognitiveOperation": "解释机制",
+    "context": "保温陈列箱剖面",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要识别接通两面的材料路径",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "两片金属之间还有泡沫，不能构成从外壁通到内壁的连续金属路径。",
+      "金属条虽然连续，却只沿着外壁延伸，没有接到内壁。"
+    ],
+    "zh": {
+      "question": "保温陈列箱的内外壁之间填满泡沫，箱外比箱内热。金属比泡沫更容易传热。下面哪种装法会让热量沿着一条连续金属路径，从外壁传到内壁？",
+      "options": [
+        "一根金属杆贯穿泡沫并接触两壁",
+        "两块金属片分贴两壁，中间隔着泡沫",
+        "一根金属条沿外壁铺设，两端都在外壁"
+      ],
+      "explanation": "贯穿杆把两壁直接连起来，热量可以沿金属绕过泡沫的隔热作用。这类局部传热更容易的通道叫热桥。另两种装法都还需要经过泡沫才能传到内壁。"
+    },
+    "en": {
+      "question": "Foam fills the gap between the inner and outer walls of an insulated display case. The outside is warmer, and metal conducts heat more readily than foam. Which arrangement gives heat a continuous metal path from the outer wall to the inner one?",
+      "options": [
+        "A metal rod through the foam touching both walls",
+        "Metal plates on opposite walls with foam between them",
+        "A metal strip with both ends on the outer wall"
+      ],
+      "explanation": "The rod connects the two walls directly, letting heat travel through metal around the insulating effect of the foam. This local path of easier heat flow is called a thermal bridge. Both other arrangements still require heat to cross foam to reach the inner wall."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "空间邻接",
+    "objective": "从平面连接关系判断功能分区",
+    "cognitiveOperation": "迁移",
+    "context": "小剧场后台动线",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须同时考虑直接通达和隔离",
+    "answerIndex": 0,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "",
+      "化妆间居中时，候场间不能直接上台，还会和化妆间直通。",
+      "候场间居中时，化妆间上台必须经过候场间，不符合直接通达要求。"
+    ],
+    "zh": {
+      "question": "小剧场的三个空间排成一列，相邻空间有门，首尾之间没有门。演员要能从化妆间和候场间分别直接进舞台，化妆间与候场间之间不设直通门。哪种排列符合要求？",
+      "options": [
+        "化妆间、舞台、候场间",
+        "舞台、化妆间、候场间",
+        "化妆间、候场间、舞台"
+      ],
+      "explanation": "只有中间的房间能直接通往另外两间。把舞台放在中间，两端的人都能一步进舞台，同时两端之间也没有直通门。画平面草图时，可以先数每个空间需要几条直接连接。"
+    },
+    "en": {
+      "question": "Three spaces in a small theater form a row. Neighbors share a door, while the two ends have no direct connection. Performers need direct access to the stage from both the dressing room and the waiting room. The two rooms must have no direct door between them. Which layout works?",
+      "options": [
+        "Dressing room, stage, waiting room",
+        "Stage, dressing room, waiting room",
+        "Dressing room, waiting room, stage"
+      ],
+      "explanation": "Only the middle space connects directly to both others. Putting the stage there gives each room its own door to the stage without a door between the rooms. To sketch a layout, count how many direct connections each space needs."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "裁切损耗",
+    "objective": "把锯缝计入实际下料方案",
+    "cognitiveOperation": "计算",
+    "context": "展示架木条裁切",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需分辨切口数和成品数以及余料",
+    "answerIndex": 1,
+    "keepLogicalOrder": true,
+    "distractorReasons": [
+      "只把四段成品长度相加，遗漏了锯片切走的材料。",
+      "",
+      "按每段切一刀计算，却没有利用原木条两端已经修齐的条件。"
+    ],
+    "zh": {
+      "question": "要把一根木条切成 4 段，每段成品长 250 毫米。木条两端已修齐，可直接作为成品端面。锯片每切一刀会损失 2 毫米木料。若切完恰好没有余料，原木条需要多长？",
+      "options": [
+        "1000 毫米",
+        "1006 毫米",
+        "1008 毫米"
+      ],
+      "explanation": "四段成品共长 1000 毫米。原来的两端都能用，四段之间只需切三刀，三道锯缝带走 6 毫米。下料时应按实际切口数计损耗。"
+    },
+    "en": {
+      "question": "A wooden strip must yield four pieces, each 250 mm long. Both ends are already square and can serve as finished ends. Each saw cut removes 2 mm of material. How long must the original strip be to leave no offcut?",
+      "options": [
+        "1,000 mm",
+        "1,006 mm",
+        "1,008 mm"
+      ],
+      "explanation": "The four pieces total 1,000 mm. With both original ends usable, only three cuts separate the four pieces. Those cuts remove 6 mm. Count actual cuts when allowing for material lost to the saw."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "装配防错",
+    "objective": "找出从几何上排除反装的结构",
+    "cognitiveOperation": "比较",
+    "context": "印章盒可换字板",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需判断旋转后定位特征是否仍重合",
+    "answerIndex": 1,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "中心圆孔在半圈旋转后位置和轮廓都不变，仍可装反。",
+      "",
+      "把长方形不能与自身转四分之一圈后重合误用于半圈旋转。"
+    ],
+    "zh": {
+      "question": "长方形字板按原方向或在平面内转半圈，外形都能放进印章盒。现在给字板背面加一个定位孔，盒底加一根形状和尺寸吻合的定位柱。字板不能翻面，孔柱必须对准。哪种孔能防止字板装反？",
+      "options": [
+        "正中心的圆孔",
+        "偏离中心的圆孔",
+        "正中心的长方孔"
+      ],
+      "explanation": "转半圈时，偏心孔会跑到中心另一侧，无法套住原位的定位柱。中心圆孔和中心长方孔转半圈后都能重合。防反装时要检查错误方向下的形状和位置是否仍然对得上。"
+    },
+    "en": {
+      "question": "A rectangular stamp plate fits its case in its original orientation or after a half-turn. Add a hole in the back and an exactly matching peg in the base. They must line up and the plate cannot flip over. Which hole allows the plate to fit only in its original orientation?",
+      "options": [
+        "A centered round hole",
+        "An off-center round hole",
+        "A centered rectangular hole"
+      ],
+      "explanation": "After a half-turn, the off-center hole lies on the opposite side of the center and misses the peg. A centered circle and a centered rectangle both match themselves after a half-turn. To prevent reversed assembly, check both shape and position in the wrong orientation."
+    }
+  },
+  {
+    "subject": "07",
+    "concept": "关键路径",
+    "objective": "判断缩短哪道工序能提前项目完工",
+    "cognitiveOperation": "应用",
+    "context": "展台并行施工计划",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "平行分支在会合前取较晚时间",
+    "answerIndex": 2,
+    "keepLogicalOrder": false,
+    "distractorReasons": [
+      "按单项省时最多选择地板，忽略缩短这条较短分支后仍需等墙。",
+      "布展缩短一天确实能提前完工，但总工期仍比缩短背景墙的方案多一天。",
+      ""
+    ],
+    "zh": {
+      "question": "展台的地板和背景墙同时开工，地板要 4 天，背景墙要 7 天。两项都完成后才能布展，布展要 3 天。各组互不占用人手，工期可按整天缩短。只选一项改动，哪项能让展台最早完工？",
+      "options": [
+        "地板工期缩短 3 天",
+        "布展工期缩短 1 天",
+        "背景墙工期缩短 2 天"
+      ],
+      "explanation": "原计划要等较慢的背景墙做完，再加 3 天布展，一共 10 天。加快地板仍得等墙。加快布展能缩到 9 天，背景墙改用 5 天则总共只需 8 天。并行工序会合前要看哪条路径决定开工时间。"
+    },
+    "en": {
+      "question": "Flooring and backdrop construction start together on an exhibition stand. The floor takes 4 days and the backdrop takes 7. Setup takes 3 days and can start only after both are finished. The crews work independently and can shorten tasks by whole days. Which single change finishes the stand earliest?",
+      "options": [
+        "Flooring takes 3 fewer days",
+        "Setup takes 1 fewer day",
+        "Backdrop takes 2 fewer days"
+      ],
+      "explanation": "The original plan waits for the slower backdrop and adds three days of setup, for ten days in all. Faster flooring still leaves the wait for the backdrop. Faster setup gives nine days. A five-day backdrop brings the total to eight. At a join, check which incoming path sets the start time."
+    }
+  }
+]

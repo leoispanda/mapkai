@@ -1,0 +1,55 @@
+{
+  "version": "v3-2026-12-12",
+  "principles": "MapKAI Principles v3 (2026-10-02)",
+  "counts": {
+    "knowledge": 132,
+    "explore": 20,
+    "bilingualItems": 152,
+    "stableOptionIds": 476
+  },
+  "status": "editorial candidate / awaiting human tryout",
+  "realUserTryoutPerformed": false,
+  "runtimeActivated": false,
+  "files": {
+    "blueprint.zh.md": {
+      "sha256": "becbc7ce9da1ae209037756647df43ad17cf513a948a0e732c34c4ad9bcc2652",
+      "bytes": 31039
+    },
+    "editorial-explore.json": {
+      "sha256": "e755c65d0ea16865b6e2f3491e6b2b2b1ad46d79c4e64c29ab047bdc71269e72",
+      "bytes": 36112
+    },
+    "editorial-knowledge.json": {
+      "sha256": "28dcddd74d5e112b8bb88749a178e8ad244ba45f48fc2178050e2ebdae080e73",
+      "bytes": 189671
+    },
+    "explore-20.json": {
+      "sha256": "009e0ced9194cab9bd189263dfb23da53f5700659c57c2ebf1994185017ede12",
+      "bytes": 61264
+    },
+    "explore-20.zh-en.md": {
+      "sha256": "30a305aa156f3e6b735f253386ab80c442ef572e53e8e7a7ea578f332381c5c6",
+      "bytes": 21842
+    },
+    "map-132-answers.zh-en.md": {
+      "sha256": "e4bfa52ada81e029abd61f29532ce87a45035a7e9e65aed56b6c3bb24501c485",
+      "bytes": 59864
+    },
+    "map-132.json": {
+      "sha256": "4274c92400d153452425c8acd2e65a2aa61362c9bae01c6bef1b3fdd9faa6f14",
+      "bytes": 173923
+    },
+    "map-132.zh-en.md": {
+      "sha256": "d4aba3046071759a1ea98062e8da4022bf87f056d76953b3dbe6773668bade67",
+      "bytes": 84220
+    },
+    "review/metrics.json": {
+      "sha256": "107a0479bcb7bffbb01a324d7d3986d9b724f531c6d7d25d646e4e7e11e647a4",
+      "bytes": 16262
+    },
+    "tryout.html": {
+      "sha256": "4edbedeadae9354c348a50c26c6e00977f19d5e7d81d8867c0f05ee7e84c4d2e",
+      "bytes": 214466
+    }
+  }
+}

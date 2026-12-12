@@ -1,0 +1,742 @@
+[
+  {
+    "id": "lens-v3-001",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "parcel_shelf",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-001-opt-06",
+        "direction": "06",
+        "actionZh": "核对到件通知有没有发出、送到和显示。",
+        "actionEn": "Check whether arrival alerts were sent, received and displayed.",
+        "mappingReason": "追踪数字通知在系统里经过哪些环节。"
+      },
+      {
+        "optionId": "lens-v3-001-opt-07",
+        "direction": "07",
+        "actionZh": "记录架子的分格、标签位置和摆放方式。",
+        "actionEn": "Record the shelf divisions, label positions and parcel layout.",
+        "mappingReason": "检查物理架构和摆放是否便于辨认。"
+      },
+      {
+        "optionId": "lens-v3-001-opt-10",
+        "direction": "10",
+        "actionZh": "跟一次取件流程，记下来回往返的地方。",
+        "actionEn": "Follow a pickup from start to finish and note any steps that require backtracking.",
+        "mappingReason": "观察取件服务给使用者带来的往返。"
+      },
+      {
+        "optionId": "lens-v3-001-opt-03",
+        "direction": "03",
+        "actionZh": "问问邻居平时怎么代领、转告和交接。",
+        "actionEn": "Ask neighbors how they collect parcels for each other and pass along messages.",
+        "mappingReason": "关注邻居之间如何协作交接。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-002",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "oral_history_captions",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-002-opt-05",
+        "direction": "05",
+        "actionZh": "按片段统计暂停，把不同回合的数据放在一起比较。",
+        "actionEn": "Count pauses for each segment and compare the results across screenings.",
+        "mappingReason": "用多次观察确认暂停位置有没有稳定规律。"
+      },
+      {
+        "optionId": "lens-v3-002-opt-06",
+        "direction": "06",
+        "actionZh": "查播放器和字幕文件的时间记录，找有无对不齐的片段。",
+        "actionEn": "Compare player and caption timestamps to look for segments that fall out of sync.",
+        "mappingReason": "检查数字文件与播放器的时间对齐。"
+      },
+      {
+        "optionId": "lens-v3-002-opt-02",
+        "direction": "02",
+        "actionZh": "对照原音和字幕，找出玩笑、语气或称呼有没有变味。",
+        "actionEn": "Compare the audio and captions for changes in jokes, tone or forms of address.",
+        "mappingReason": "检查表达形式改变后保留了哪些意思。"
+      },
+      {
+        "optionId": "lens-v3-002-opt-01",
+        "direction": "01",
+        "actionZh": "请试看的观众用自己的话复述一小段，记下他们在哪里卡住。",
+        "actionEn": "Ask viewers to retell a short part in their own words and note where they get stuck.",
+        "mappingReason": "用复述查看听众能否使用刚理解的内容。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-003",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "refill_trial",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-003-opt-00",
+        "direction": "00",
+        "actionZh": "问使用者觉得什么变化才值得继续试，再整理这些判断标准。",
+        "actionEn": "Ask what change would make the trial worthwhile for users, then group their criteria.",
+        "mappingReason": "先澄清决策目标和继续试验的条件。"
+      },
+      {
+        "optionId": "lens-v3-003-opt-05",
+        "direction": "05",
+        "actionZh": "把补水台启用前后的领杯次数按相同星期几比较。",
+        "actionEn": "Compare cup pickups before and after the station opened, matching days of the week.",
+        "mappingReason": "通过可比基线检验观察到的变化。"
+      },
+      {
+        "optionId": "lens-v3-003-opt-04",
+        "direction": "04",
+        "actionZh": "把清洁耗时、日常耗材和维护支出列在一起。",
+        "actionEn": "Put cleaning time, routine supplies and maintenance costs in one place.",
+        "mappingReason": "看服务运行需要持续投入什么资源。"
+      },
+      {
+        "optionId": "lens-v3-003-opt-08",
+        "direction": "08",
+        "actionZh": "核对菜园灌溉与补水台同时用水的时段，比较两处用量。",
+        "actionEn": "Compare garden irrigation and refill-station use at times when both draw on the same water supply.",
+        "mappingReason": "从共用水源看种植和日常补水的资源关系。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-004",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "quieter_dining_room",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-004-opt-03",
+        "direction": "03",
+        "actionZh": "看看不同桌的人怎样提醒同伴，并记录哪些提醒最常被接受。",
+        "actionEn": "Observe how diners remind others at their table and which reminders are usually accepted.",
+        "mappingReason": "观察群体规则如何通过同伴互动形成。"
+      },
+      {
+        "optionId": "lens-v3-004-opt-02",
+        "direction": "02",
+        "actionZh": "比较现场标牌怎么用文字和图画表达「安静用餐」。",
+        "actionEn": "Compare how the signs use wording and images to convey quiet dining.",
+        "mappingReason": "关注同一个要求如何经由字句与视觉传达。"
+      },
+      {
+        "optionId": "lens-v3-004-opt-09",
+        "direction": "09",
+        "actionZh": "问问对声音敏感的用餐者，哪些时段最容易感到疲惫。",
+        "actionEn": "Ask diners sensitive to sound when they tend to feel most fatigued.",
+        "mappingReason": "关注声音环境与个体感官负担。"
+      },
+      {
+        "optionId": "lens-v3-004-opt-07",
+        "direction": "07",
+        "actionZh": "记录不同桌位的回音，再比对隔板和墙面的位置。",
+        "actionEn": "Record echoes at different tables and compare them with the position of dividers and walls.",
+        "mappingReason": "把可观察的物理表现与空间布置连起来。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-005",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "evening_practice_room",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-005-opt-09",
+        "direction": "09",
+        "actionZh": "问来过的人，下班或放学后哪个时段还有精力练习。",
+        "actionEn": "Ask past visitors when they still have energy to practice after work or school.",
+        "mappingReason": "观察开始练习前的精力和恢复条件。"
+      },
+      {
+        "optionId": "lens-v3-005-opt-10",
+        "direction": "10",
+        "actionZh": "试约第二次练习，记录从选时段到拿到确认需要做什么。",
+        "actionEn": "Try booking a second visit and note the steps from picking a slot to getting confirmation.",
+        "mappingReason": "追踪回访时预约服务的使用路径。"
+      },
+      {
+        "optionId": "lens-v3-005-opt-01",
+        "direction": "01",
+        "actionZh": "看第一次来的人有没有得到反馈，并知道下次能继续练什么。",
+        "actionEn": "See whether first-time visitors received feedback and knew what to practice next.",
+        "mappingReason": "关注反馈能否支持下一轮练习。"
+      },
+      {
+        "optionId": "lens-v3-005-opt-04",
+        "direction": "04",
+        "actionZh": "比较各时段的到访人数和工作人员投入，看看开放时间怎么分配。",
+        "actionEn": "Compare visitor numbers and staffing across time slots to see how opening hours are allocated.",
+        "mappingReason": "把需求与人力资源放在同一项排班决策里。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-006",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "clothing_exchange",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-006-opt-04",
+        "direction": "04",
+        "actionZh": "分品类记下带来的数量和被换走的数量，看看下场哪些类别可以少备一点。",
+        "actionEn": "Compare items brought and taken by category to see where the next event might start with less.",
+        "mappingReason": "用实际流转数量调整下一次活动的备量。"
+      },
+      {
+        "optionId": "lens-v3-006-opt-00",
+        "direction": "00",
+        "actionZh": "把参加者提到的合身、实用和风格列出来，看他们遇到冲突时怎么取舍。",
+        "actionEn": "List fit, practicality and style as participants mention them, then see how they choose when those criteria conflict.",
+        "mappingReason": "关注选择标准发生冲突时怎样作总体判断。"
+      },
+      {
+        "optionId": "lens-v3-006-opt-08",
+        "direction": "08",
+        "actionZh": "按衣物用料分组，追踪剩下的衣服进入了再用、修补还是废弃。",
+        "actionEn": "Group leftover clothing by material and track what was reused, repaired or discarded.",
+        "mappingReason": "从衣物用料和循环利用途径观察资源去向。"
+      },
+      {
+        "optionId": "lens-v3-006-opt-02",
+        "direction": "02",
+        "actionZh": "比较衣物标签的照片、用词和摆法，看它们传达了什么印象。",
+        "actionEn": "Compare the photos, wording and presentation on the tags to see what impression they convey.",
+        "mappingReason": "研究展示形式怎样传递衣物的意义与形象。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-007",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "rain_level_watch",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-007-opt-08",
+        "direction": "08",
+        "actionZh": "对照农田排水沟汇入溪流的时间和两次水位记录。",
+        "actionEn": "Compare the timing of flows from the field drains with the two stream readings.",
+        "mappingReason": "从农田排水和径流时序理解水位差异。"
+      },
+      {
+        "optionId": "lens-v3-007-opt-01",
+        "direction": "01",
+        "actionZh": "请两位新手照说明各读一次水尺，看看他们在哪一步开始用不同方法。",
+        "actionEn": "Have two beginners read the gauge using the instructions and see where their methods diverge.",
+        "mappingReason": "观察学习者如何理解操作说明。"
+      },
+      {
+        "optionId": "lens-v3-007-opt-05",
+        "direction": "05",
+        "actionZh": "让几个人在同一地点同时各自读数，再把读数之差和早晚差异比较。",
+        "actionEn": "Have several people read the same gauge at the same time and compare the differences with those seen between morning and evening.",
+        "mappingReason": "用重复测量区分读数波动与跨时段变化。"
+      },
+      {
+        "optionId": "lens-v3-007-opt-06",
+        "direction": "06",
+        "actionZh": "查记录表和手机的日期设置，看看同一天的记录按哪个时间归组。",
+        "actionEn": "Check the date settings on the phone and log to see how readings were assigned to a day.",
+        "mappingReason": "调查数字记录的时间规则和归组方式。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "lens-v3-008",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "seating_choice",
+    "choiceCondition": "四条调查线索均可获得，选想先看的线索。",
+    "mapping": [
+      {
+        "optionId": "lens-v3-008-opt-07",
+        "direction": "07",
+        "actionZh": "从各区坐着看舞台，记录前排和立柱会挡住哪里。",
+        "actionEn": "Sit in each area and record where people in front or pillars block the stage.",
+        "mappingReason": "检查座位布局和遮挡的物理关系。"
+      },
+      {
+        "optionId": "lens-v3-008-opt-09",
+        "direction": "09",
+        "actionZh": "请坐过不同座区的人比较一段时间后的颈肩和听觉感受。",
+        "actionEn": "Ask people who have used different areas how their neck, shoulders and ears feel after a while.",
+        "mappingReason": "关注持续坐姿和声音带来的身体负担。"
+      },
+      {
+        "optionId": "lens-v3-008-opt-03",
+        "direction": "03",
+        "actionZh": "观察结伴来的观众怎样占位、找同伴和挪座。",
+        "actionEn": "Watch how people arriving together save seats, find each other and move around.",
+        "mappingReason": "关注同行者如何协调和影响座位选择。"
+      },
+      {
+        "optionId": "lens-v3-008-opt-10",
+        "direction": "10",
+        "actionZh": "从验票处分别走到各座区，比较哪些地方最容易需要问路。",
+        "actionEn": "Walk from ticket check to each seating area and note where directions are needed.",
+        "mappingReason": "从观众路径比较入场服务的便利度。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-001",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "lost_property_trial",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-001-opt-06",
+        "direction": "06",
+        "actionZh": "试做一张能按日期和物品类别检索的电子登记表。",
+        "actionEn": "Prototype a digital log that lets people search by date and item type.",
+        "mappingReason": "设计数字登记表的字段和检索方式。"
+      },
+      {
+        "optionId": "task-v3-001-opt-10",
+        "direction": "10",
+        "actionZh": "请两位来访者演练认领，整理他们各自需要几步。",
+        "actionEn": "Have two visitors try claiming an item and map the steps each person needs.",
+        "mappingReason": "沿着认领人经过的服务步骤找阻力。"
+      },
+      {
+        "optionId": "task-v3-001-opt-03",
+        "direction": "03",
+        "actionZh": "试写一份场地成员交接失物的约定，请使用者一起改。",
+        "actionEn": "Draft an agreement for how room users hand over found items and revise it with them.",
+        "mappingReason": "协调共同使用者之间的交接约定。"
+      },
+      {
+        "optionId": "task-v3-001-opt-07",
+        "direction": "07",
+        "actionZh": "试装两种摆放托盘，看看常见物品怎么分格更稳。",
+        "actionEn": "Try two tray designs and see how compartments can keep common items in place.",
+        "mappingReason": "对物件的实体分隔和稳定性做原型测试。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-002",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "texture_collection",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-002-opt-02",
+        "direction": "02",
+        "actionZh": "把四块纹理样片排成两种图案，比较各自给人的视觉和触觉印象。",
+        "actionEn": "Arrange four texture samples into two patterns and compare the visual and tactile impressions they make.",
+        "mappingReason": "通过排列和构成组织感官表达。"
+      },
+      {
+        "optionId": "task-v3-002-opt-05",
+        "direction": "05",
+        "actionZh": "交换两组的摸样顺序，对比同一块样片的辨认结果。",
+        "actionEn": "Swap the sample order for two groups and compare how they identify the same piece.",
+        "mappingReason": "用平衡顺序的比较区分试验条件和表现。"
+      },
+      {
+        "optionId": "task-v3-002-opt-09",
+        "direction": "09",
+        "actionZh": "请试用者比较不同拿握姿势下短时触摸的舒适感。",
+        "actionEn": "Ask testers to compare how comfortable different grips feel during brief trials.",
+        "mappingReason": "观察手部姿势与舒适度。"
+      },
+      {
+        "optionId": "task-v3-002-opt-01",
+        "direction": "01",
+        "actionZh": "做一轮有提示的练习，看哪种反馈能帮新手在下一轮摸出物件。",
+        "actionEn": "Design a guided practice round and see which feedback helps beginners identify objects by touch next time.",
+        "mappingReason": "用反馈帮助学习者迁移辨认纹理的方法。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-003",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "courtyard_cover",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-003-opt-00",
+        "direction": "00",
+        "actionZh": "把现场意见整理成三条判断标准，试用它们比较两种办法。",
+        "actionEn": "Turn feedback into three decision criteria and try applying them to two proposals.",
+        "mappingReason": "将模糊意见变成可比较的判断标准。"
+      },
+      {
+        "optionId": "task-v3-003-opt-04",
+        "direction": "04",
+        "actionZh": "列出两份同样能用的搭建方案的购买和维护支出。",
+        "actionEn": "List the purchase and upkeep costs of two workable designs.",
+        "mappingReason": "比较备选方案的成本构成。"
+      },
+      {
+        "optionId": "task-v3-003-opt-07",
+        "direction": "07",
+        "actionZh": "用同一组小模型试两种支撑位置，记录遮挡和可用空间。",
+        "actionEn": "Use the same model kit to try two support layouts and record obstructions and usable space.",
+        "mappingReason": "用物理原型比较结构布局的影响。"
+      },
+      {
+        "optionId": "task-v3-003-opt-08",
+        "direction": "08",
+        "actionZh": "画出棚顶雨水的去向，比较两种放法对旁边种植区的影响。",
+        "actionEn": "Trace runoff from the roof and compare how two placements affect the planting area.",
+        "mappingReason": "把雨水流向与周边生态影响连起来。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-004",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "time_exchange",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-004-opt-01",
+        "direction": "01",
+        "actionZh": "做一个十分钟试教样例，帮初次教别人的人练习给反馈。",
+        "actionEn": "Create a ten-minute teaching example to help first-time instructors practice giving feedback.",
+        "mappingReason": "关注如何支持同伴学习和反馈。"
+      },
+      {
+        "optionId": "task-v3-004-opt-04",
+        "direction": "04",
+        "actionZh": "比较每轮可安排的交换数和协调工时，提出两种规模方案。",
+        "actionEn": "Compare the number of exchanges per round with coordination time and propose two ways to size the program.",
+        "mappingReason": "用规模、人员和资源作取舍。"
+      },
+      {
+        "optionId": "task-v3-004-opt-06",
+        "direction": "06",
+        "actionZh": "试做一个录入技能和空档的表单，检查系统怎样避开时间重叠。",
+        "actionEn": "Prototype a skills and availability form and check how it handles overlapping slots.",
+        "mappingReason": "把可用时段和冲突处理组织成数字流程。"
+      },
+      {
+        "optionId": "task-v3-004-opt-03",
+        "direction": "03",
+        "actionZh": "召集两位参与者比较他们对互换的期待，整理共同约定。",
+        "actionEn": "Bring two participants together to compare their expectations and draw up a shared agreement.",
+        "mappingReason": "处理互惠关系与成员规范。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-005",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "indoor_plant_notes",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-005-opt-05",
+        "direction": "05",
+        "actionZh": "核对两份观察记录是不是在相同条件下取得，标出可比较的地方。",
+        "actionEn": "Check whether two logs were collected under comparable conditions and mark the parts worth comparing.",
+        "mappingReason": "用条件一致性判定证据能否比较。"
+      },
+      {
+        "optionId": "task-v3-005-opt-08",
+        "direction": "08",
+        "actionZh": "拿现成记录绘制一个窗边光照与浇水的环境示意。",
+        "actionEn": "Use the existing records to sketch the light and watering conditions by the window.",
+        "mappingReason": "关注植物所处环境和资源条件。"
+      },
+      {
+        "optionId": "task-v3-005-opt-10",
+        "direction": "10",
+        "actionZh": "用现有访谈记录做两版查找示意，标出路过的人找到想读的观察需要几步。",
+        "actionEn": "Use the interview notes to sketch two layouts and trace the steps a passer-by would take to find an observation.",
+        "mappingReason": "从使用者出发评估公告能否顺手获得。"
+      },
+      {
+        "optionId": "task-v3-005-opt-02",
+        "direction": "02",
+        "actionZh": "把三张照片从同一角度排起来，做一小段看得懂的变化故事。",
+        "actionEn": "Arrange three photos from the same angle into a short visual account of what changed.",
+        "mappingReason": "以图像序列讲清变化过程。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-006",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "short_audio_route",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-006-opt-09",
+        "direction": "09",
+        "actionZh": "请试听者比较连续听和分段听时各自哪里觉得吃力。",
+        "actionEn": "Ask testers where they feel listening effort differs between continuous and segmented versions.",
+        "mappingReason": "观察连续与分段呈现带来的听觉负荷。"
+      },
+      {
+        "optionId": "task-v3-006-opt-02",
+        "direction": "02",
+        "actionZh": "录两种开场说法，请试听者说说各自给人的感觉。",
+        "actionEn": "Record two opening lines and ask listeners what impression each creates.",
+        "mappingReason": "比较语言风格和语气的表达效果。"
+      },
+      {
+        "optionId": "task-v3-006-opt-06",
+        "direction": "06",
+        "actionZh": "在两种设备上试暂停和返回，核对播放器记住了什么。",
+        "actionEn": "Pause and return on two devices to check what the player remembers.",
+        "mappingReason": "检查界面的播放状态在设备上如何保持。"
+      },
+      {
+        "optionId": "task-v3-006-opt-10",
+        "direction": "10",
+        "actionZh": "模拟第一次来访，试试从入口找到再播放介绍要经过哪些步骤。",
+        "actionEn": "Simulate a first visit and track the steps from the entrance to finding and playing the introduction.",
+        "mappingReason": "检查首次来访者找到服务需要的步骤。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-007",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "sport_kit_reuse",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-007-opt-08",
+        "direction": "08",
+        "actionZh": "按材料给物品分类，画出再用、翻修和回收后的去向。",
+        "actionEn": "Sort the items by material and map where they go when reused, refurbished or recycled.",
+        "mappingReason": "追踪材料在循环利用中的不同路径。"
+      },
+      {
+        "optionId": "task-v3-007-opt-07",
+        "direction": "07",
+        "actionZh": "按物品尺寸和重量试摆两种架内布局，记录空间和取放限制。",
+        "actionEn": "Try two shelf layouts based on size and weight and note space and handling constraints.",
+        "mappingReason": "把实体尺寸、重量和取放限制用于布局。"
+      },
+      {
+        "optionId": "task-v3-007-opt-00",
+        "direction": "00",
+        "actionZh": "草拟一条决定「直接转借」还是「先处理」的规则，用几个例子试一遍。",
+        "actionEn": "Draft a rule for lending an item as it is or processing it first, then test it on a few examples.",
+        "mappingReason": "设计并试用一个跨物品的取舍规则。"
+      },
+      {
+        "optionId": "task-v3-007-opt-04",
+        "direction": "04",
+        "actionZh": "估算两种分拨办法所需的储位和工作人员时间。",
+        "actionEn": "Estimate the storage space and staff time needed for two distribution plans.",
+        "mappingReason": "比较运营资源和人员安排。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-008",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "shared_drawing_hour",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-008-opt-03",
+        "direction": "03",
+        "actionZh": "和参加者拟一份同桌分享用品与作品的约定。",
+        "actionEn": "Work with participants on agreements for sharing supplies and showing work at a table.",
+        "mappingReason": "建立共同使用空间时的互动规则。"
+      },
+      {
+        "optionId": "task-v3-008-opt-01",
+        "direction": "01",
+        "actionZh": "做一张新手练习卡，看看换个物件时大家还能不能用上同一画法。",
+        "actionEn": "Make a practice card for beginners and see whether they can use the technique on a different object.",
+        "mappingReason": "用新物件检查学到的画法能否迁移。"
+      },
+      {
+        "optionId": "task-v3-008-opt-02",
+        "direction": "02",
+        "actionZh": "用同一套示例，做两种不同的构图展示供大家比较。",
+        "actionEn": "Make two contrasting displays of composition using the same sample material.",
+        "mappingReason": "以两种构图展示视觉表达差异。"
+      },
+      {
+        "optionId": "task-v3-008-opt-09",
+        "direction": "09",
+        "actionZh": "问问参加者坐多久想停一下，试排一种更舒服的休息节奏。",
+        "actionEn": "Ask when participants feel ready for a break and try a more comfortable rest schedule.",
+        "mappingReason": "关注活动中的身体感受与休息节奏。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-009",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "shared_departure_board",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-009-opt-10",
+        "direction": "10",
+        "actionZh": "请已到场的两位新手走一遍模拟路线，记录从找出发点到上车哪里需要问路。",
+        "actionEn": "Ask two first-time users already on site to try the simulated route, noting where they ask for help between finding the departure point and boarding.",
+        "mappingReason": "从完整服务路径找信息交接的阻力。"
+      },
+      {
+        "optionId": "task-v3-009-opt-06",
+        "direction": "06",
+        "actionZh": "试做一条更新规则，让改动的时间能同步到手机和信息板。",
+        "actionEn": "Prototype a rule that sends a changed time to both phones and the board.",
+        "mappingReason": "关注数字信息如何同步及防止旧状态滞留。"
+      },
+      {
+        "optionId": "task-v3-009-opt-05",
+        "direction": "05",
+        "actionZh": "抽几条记录和已有的现场时间对照，看看误差是否集中在某类时段。",
+        "actionEn": "Sample a few entries and check them against existing observations to see when discrepancies cluster.",
+        "mappingReason": "用抽样和误差规律检验信息可靠性。"
+      },
+      {
+        "optionId": "task-v3-009-opt-00",
+        "direction": "00",
+        "actionZh": "做一个比较表，让人能同时看总用时、步行和等候怎么取舍。",
+        "actionEn": "Make a comparison that lets people weigh total time, walking and waiting together.",
+        "mappingReason": "把不同条件做成通用选择工具。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-010",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "shared_cooking_notes",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-010-opt-01",
+        "direction": "01",
+        "actionZh": "做一组「换一份现有食材还能怎么搭」的小练习，留一个回顾问题。",
+        "actionEn": "Create a short exercise on adapting a meal to a different ingredient and add one question for reflection.",
+        "mappingReason": "设计让读者迁移做法的练习。"
+      },
+      {
+        "optionId": "task-v3-010-opt-03",
+        "direction": "03",
+        "actionZh": "阅读各家关于谁做、谁选和怎么分的摘录，再整理几种协商方式。",
+        "actionEn": "Read the excerpts on how households agree who cooks, who chooses and how to share, then summarize a few approaches.",
+        "mappingReason": "比较家庭合作和角色协调方式。"
+      },
+      {
+        "optionId": "task-v3-010-opt-04",
+        "direction": "04",
+        "actionZh": "比较两种采购安排在花费和备料时间上的差异。",
+        "actionEn": "Compare two shopping arrangements by spending and preparation time.",
+        "mappingReason": "同时考虑采购成本与投入时间。"
+      },
+      {
+        "optionId": "task-v3-010-opt-09",
+        "direction": "09",
+        "actionZh": "从站久会累的人留下的摘录里，整理哪些操作时最常需要休息或换姿势。",
+        "actionEn": "Use the excerpts from people who tire from standing to identify which steps most often prompt them to rest or change posture.",
+        "mappingReason": "关注日常任务对身体耐受度的要求。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-011",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "outdoor_lighting",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-011-opt-07",
+        "direction": "07",
+        "actionZh": "试摆两种支撑位置，画出灯和线怎样绕开通行区域。",
+        "actionEn": "Try two mounting positions and sketch where the lights and cables can stay clear of walkways.",
+        "mappingReason": "把支撑点和线路约束落实到实体布置。"
+      },
+      {
+        "optionId": "task-v3-011-opt-00",
+        "direction": "00",
+        "actionZh": "把照清、少打扰和容易收拾三条要求整理成一个方案对照表。",
+        "actionEn": "Make a comparison that weighs visibility, keeping disturbance low and ease of packing up.",
+        "mappingReason": "把多个目标写成明确的取舍条件。"
+      },
+      {
+        "optionId": "task-v3-011-opt-08",
+        "direction": "08",
+        "actionZh": "画出灯照到的草丛和树篱，安排一轮对照观察，看看两处夜间昆虫出现的情况。",
+        "actionEn": "Map where the lights reach grass and hedges, then plan a comparison of nighttime insect observations in the two areas.",
+        "mappingReason": "关注活动光照与附近生物的观察条件。"
+      },
+      {
+        "optionId": "task-v3-011-opt-05",
+        "direction": "05",
+        "actionZh": "用同一把测光仪重复测几个位置，比较每个点的读数有多稳定。",
+        "actionEn": "Use the same light meter to repeat readings at several spots and compare how consistent they are.",
+        "mappingReason": "用重复测量检查读数的稳定性。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "task-v3-012",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "photo_scan_day",
+    "choiceCondition": "同一阶段的小任务，用时与支持相近，可并行，选愿意负责的工作。",
+    "mapping": [
+      {
+        "optionId": "task-v3-012-opt-04",
+        "direction": "04",
+        "actionZh": "比较两种预约安排可以接待多少人，以及各需要多少协助时间。",
+        "actionEn": "Compare two booking plans by people served and the time helpers need to give.",
+        "mappingReason": "比较候选运营方案的服务量和投入。"
+      },
+      {
+        "optionId": "task-v3-012-opt-09",
+        "direction": "09",
+        "actionZh": "观察连续处理几张照片后，试用者什么时候想换姿势或稍停。",
+        "actionEn": "Observe when testers want to change position or pause after handling several photographs.",
+        "mappingReason": "检查重复活动对体力和舒适度的影响。"
+      },
+      {
+        "optionId": "task-v3-012-opt-01",
+        "direction": "01",
+        "actionZh": "做一张新手练习卡，请试用者照着完成一张，再独立试另一张。",
+        "actionEn": "Make a beginner practice card, then ask a tester to scan one photo with it and a second one independently.",
+        "mappingReason": "观察练习支持能否帮助独立完成任务。"
+      },
+      {
+        "optionId": "task-v3-012-opt-06",
+        "direction": "06",
+        "actionZh": "做个测试文件夹，试出怎样命名和标记才能找到原图及副本。",
+        "actionEn": "Set up a test folder and try names and labels that help people find originals and copies.",
+        "mappingReason": "设计数字文件的识别与管理规则。"
+      }
+    ],
+    "status": "editorial candidate / awaiting human tryout"
+  }
+]

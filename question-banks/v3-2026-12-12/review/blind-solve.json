@@ -1,0 +1,665 @@
+{
+  "scope": "132 Map questions, Chinese first pass with the author keys excluded from the reading extract. Revised stems and unchanged keys rechecked. This was an editorial check by an AI agent, not a human tryout.",
+  "items": [
+    {
+      "id": "00-v3-q01",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q02",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q03",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q04",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q05",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q06",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q07",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q08",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q09",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q10",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q11",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "00-v3-q12",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q01",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q02",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q03",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q04",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q05",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q06",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q07",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q08",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q09",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q10",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q11",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "01-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q01",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q02",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q03",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q04",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q05",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q06",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q07",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q08",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q09",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q10",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q11",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "02-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q01",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q02",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q03",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q04",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q05",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q06",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q07",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q08",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q09",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q10",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q11",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "03-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q01",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q02",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q03",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q04",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q05",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q06",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q07",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q08",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q09",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q10",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q11",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "04-v3-q12",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q01",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q02",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q03",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q04",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q05",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q06",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q07",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q08",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q09",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q10",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q11",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "05-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q01",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q02",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q03",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q04",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q05",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q06",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q07",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q08",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q09",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q10",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q11",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "06-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q01",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q02",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q03",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q04",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q05",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q06",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q07",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q08",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q09",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q10",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q11",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "07-v3-q12",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q01",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q02",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q03",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q04",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q05",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q06",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q07",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q08",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q09",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q10",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q11",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "08-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q01",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q02",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q03",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q04",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q05",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q06",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q07",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q08",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q09",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q10",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q11",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "09-v3-q12",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q01",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q02",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q03",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q04",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q05",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q06",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q07",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q08",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q09",
+      "blindChoiceLabelInTrial": "A",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q10",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q11",
+      "blindChoiceLabelInTrial": "C",
+      "matchesKey": true
+    },
+    {
+      "id": "10-v3-q12",
+      "blindChoiceLabelInTrial": "B",
+      "matchesKey": true
+    }
+  ]
+}

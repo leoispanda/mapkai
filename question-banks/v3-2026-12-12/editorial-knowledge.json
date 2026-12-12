@@ -1,0 +1,4490 @@
+[
+  {
+    "id": "00-v3-q01",
+    "sourceId": "00-v3-q01",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "通告中的例外",
+    "objective": "按脚注判断具体日期的适用安排",
+    "cognitiveOperation": "应用",
+    "context": "阅览室开放公告",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "把同一天代入常规时段与特例。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「通告中的例外」完成「按脚注判断具体日期的适用安排」。",
+    "optionIds": [
+      "00-v3-q01-opt-1",
+      "00-v3-q01-opt-2",
+      "00-v3-q01-opt-3"
+    ],
+    "answerOptionId": "00-v3-q01-opt-2",
+    "answerEvidence": "先看这一天有没有特别安排。盘点只改了开门时间，当天可用的时段是 13 点到 18 点。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q01-opt-1",
+        "error": "把周三的常规时段套到了盘点日。"
+      },
+      {
+        "optionId": "00-v3-q01-opt-3",
+        "error": "把上午暂停开放理解为全天闭馆。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q02",
+    "sourceId": "00-v3-q02",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "含首尾的计数",
+    "objective": "计算连续页码包含的实际页数",
+    "cognitiveOperation": "计算",
+    "context": "打印手册摘页",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "区分页码差与页数。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「含首尾的计数」完成「计算连续页码包含的实际页数」。",
+    "optionIds": [
+      "00-v3-q02-opt-1",
+      "00-v3-q02-opt-2",
+      "00-v3-q02-opt-3"
+    ],
+    "answerOptionId": "00-v3-q02-opt-3",
+    "answerEvidence": "从第 37 页翻到第 45 页要翻 8 次。把起始页也算上，就有 8＋1＝9 页。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q02-opt-1",
+        "error": "把首尾两页都排除在打印范围外。"
+      },
+      {
+        "optionId": "00-v3-q02-opt-2",
+        "error": "直接用末页减首页得到的是页码间隔数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q03",
+    "sourceId": "00-v3-q03",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "双向查表",
+    "objective": "按行列交点读取相应格子的值",
+    "cognitiveOperation": "查读",
+    "context": "自习室空位简表",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "同时对准地点和时段。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「双向查表」完成「按行列交点读取相应格子的值」。",
+    "optionIds": [
+      "00-v3-q03-opt-1",
+      "00-v3-q03-opt-2",
+      "00-v3-q03-opt-3"
+    ],
+    "answerOptionId": "00-v3-q03-opt-1",
+    "answerEvidence": "先找到东厅这一行，再按表头取第二个数。6 和 4 都属于东厅，只有 4 对应下午。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q03-opt-2",
+        "error": "选到了同一房间的上午空位数。"
+      },
+      {
+        "optionId": "00-v3-q03-opt-3",
+        "error": "选到了西厅在下午的空位数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q04",
+    "sourceId": "00-v3-q04",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "整包取用",
+    "objective": "由需求量和包装量求最少整包数",
+    "cognitiveOperation": "计算",
+    "context": "布置展墙的挂钩",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要考虑除不尽时剩余需求。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「整包取用」完成「由需求量和包装量求最少整包数」。",
+    "optionIds": [
+      "00-v3-q04-opt-1",
+      "00-v3-q04-opt-2",
+      "00-v3-q04-opt-3"
+    ],
+    "answerOptionId": "00-v3-q04-opt-3",
+    "answerEvidence": "共要挂 25 幅画。4 包只有 24 个挂钩，差的那一个也得开一包。遇到“至少要多少整包”，可以用少一包够不够来复核。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q04-opt-1",
+        "error": "只按第二面墙的 13 幅画计算，漏掉了另一面墙。"
+      },
+      {
+        "optionId": "00-v3-q04-opt-2",
+        "error": "只取商的整数部分，得到的挂钩还少一个。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q05",
+    "sourceId": "00-v3-q05",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "代词指向",
+    "objective": "在交接记录中明确动作的执行者",
+    "cognitiveOperation": "改写",
+    "context": "两人交接相机",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "辨别施事者并保留交接方向。",
+    "keepLogicalOrder": false,
+    "domainRationale": "通用课程与资格 · 用「代词指向」完成「在交接记录中明确动作的执行者」。",
+    "optionIds": [
+      "00-v3-q05-opt-1",
+      "00-v3-q05-opt-2",
+      "00-v3-q05-opt-3"
+    ],
+    "answerOptionId": "00-v3-q05-opt-1",
+    "answerEvidence": "把做检查的人直接写出来，再核对相机从谁手里交到谁手里。这里检查和交出相机的都是林。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q05-opt-2",
+        "error": "在改写中把检查动作明确分给了另一人。"
+      },
+      {
+        "optionId": "00-v3-q05-opt-3",
+        "error": "调换了交接双方，改变了事件。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q06",
+    "sourceId": "00-v3-q06",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "跨日时长",
+    "objective": "把跨越午夜的时段合并成分钟数",
+    "cognitiveOperation": "计算",
+    "context": "录音机连续录制",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要跨过零点并用六十进制合并。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「跨日时长」完成「把跨越午夜的时段合并成分钟数」。",
+    "optionIds": [
+      "00-v3-q06-opt-1",
+      "00-v3-q06-opt-2",
+      "00-v3-q06-opt-3"
+    ],
+    "answerOptionId": "00-v3-q06-opt-3",
+    "answerEvidence": "先算到午夜。23:35 到 24:00 有 25 分钟，零点后又录了 25 分钟，合起来是 50 分钟。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q06-opt-1",
+        "error": "直接将两个时刻的分钟数相减，忽略了跨小时。"
+      },
+      {
+        "optionId": "00-v3-q06-opt-2",
+        "error": "只算了午夜之后的时长。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q07",
+    "sourceId": "00-v3-q07",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "相对日期",
+    "objective": "把转发消息中的相对日期还原为原意",
+    "cognitiveOperation": "推断",
+    "context": "转发的排练通知",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要找到说话时的日期。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「相对日期」完成「把转发消息中的相对日期还原为原意」。",
+    "optionIds": [
+      "00-v3-q07-opt-1",
+      "00-v3-q07-opt-2",
+      "00-v3-q07-opt-3"
+    ],
+    "answerOptionId": "00-v3-q07-opt-2",
+    "answerEvidence": "“后天”跟着原发言的时间走。从 12 日往后数两天就是 14 日，转发不会把排练再推迟一天。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q07-opt-1",
+        "error": "把收到转发的日子当成了排练日。"
+      },
+      {
+        "optionId": "00-v3-q07-opt-3",
+        "error": "从收到转发的日期起又往后推了两天。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q08",
+    "sourceId": "00-v3-q08",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "数量上限",
+    "objective": "区分最多可取与实际已取的数量",
+    "cognitiveOperation": "判断证据",
+    "context": "材料柜领用登记",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "上限和记录共同限定可推断范围。",
+    "keepLogicalOrder": false,
+    "domainRationale": "通用课程与资格 · 用「数量上限」完成「区分最多可取与实际已取的数量」。",
+    "optionIds": [
+      "00-v3-q08-opt-3",
+      "00-v3-q08-opt-2",
+      "00-v3-q08-opt-1"
+    ],
+    "answerOptionId": "00-v3-q08-opt-1",
+    "answerEvidence": "勾号说明小余至少领了 1 张，规则又给出了 5 张的上限。要知道确切数量，登记时还得记张数。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q08-opt-2",
+        "error": "把最低已确认数量当成了实际总数。"
+      },
+      {
+        "optionId": "00-v3-q08-opt-3",
+        "error": "把可领取的最大数量当成了实际总数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q09",
+    "sourceId": "00-v3-q09",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "剩余量中的分数",
+    "objective": "按当前剩余部分求下一次用量",
+    "cognitiveOperation": "计算",
+    "context": "贴纸册分次使用",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要更新分数所指的整体。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「剩余量中的分数」完成「按当前剩余部分求下一次用量」。",
+    "optionIds": [
+      "00-v3-q09-opt-1",
+      "00-v3-q09-opt-2",
+      "00-v3-q09-opt-3"
+    ],
+    "answerOptionId": "00-v3-q09-opt-2",
+    "answerEvidence": "遇到“一半”，先问是哪一堆的一半。周二开始时还有 30－12＝18 张，其中一半是 9 张。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q09-opt-1",
+        "error": "取了周一用掉那部分的一半。"
+      },
+      {
+        "optionId": "00-v3-q09-opt-3",
+        "error": "把原有的全部贴纸当成了周二计算一半的基数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q10",
+    "sourceId": "00-v3-q10",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "笔记中的信息来源",
+    "objective": "还原讨论笔记中提议和决定的区别",
+    "cognitiveOperation": "辨认",
+    "context": "社团会议纪要",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须追踪提案状态并避免把建议当决议。",
+    "keepLogicalOrder": false,
+    "domainRationale": "通用课程与资格 · 用「笔记中的信息来源」完成「还原讨论笔记中提议和决定的区别」。",
+    "optionIds": [
+      "00-v3-q10-opt-3",
+      "00-v3-q10-opt-2",
+      "00-v3-q10-opt-1"
+    ],
+    "answerOptionId": "00-v3-q10-opt-3",
+    "answerEvidence": "看清“同意”后面接的是哪件事。社团敲定了投票安排，湖边仍是一个候选地点，野餐日期也没定。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q10-opt-1",
+        "error": "把成员提出的意向写成了已经通过的地点。"
+      },
+      {
+        "optionId": "00-v3-q10-opt-2",
+        "error": "把投票的时间错记成了野餐的时间。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q11",
+    "sourceId": "00-v3-q11",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "反向核对",
+    "objective": "用逆运算还原更正前的记录",
+    "cognitiveOperation": "推算",
+    "context": "拼图零件盘点",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "两个方向相反的更正需逐步撤销。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「反向核对」完成「用逆运算还原更正前的记录」。",
+    "optionIds": [
+      "00-v3-q11-opt-1",
+      "00-v3-q11-opt-2",
+      "00-v3-q11-opt-3"
+    ],
+    "answerOptionId": "00-v3-q11-opt-2",
+    "answerEvidence": "倒着走一遍，先加回扣掉的 2 块得到 35，再撤销补记的 5 块得到 30。正向复核也能对上，30＋5－2＝33。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q11-opt-1",
+        "error": "撤销补记时又减去了两件已剔除的重复项。"
+      },
+      {
+        "optionId": "00-v3-q11-opt-3",
+        "error": "把净增加的三件再次加到了更正后的数目上。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "00-v3-q12",
+    "sourceId": "00-v3-q12",
+    "changeType": "new",
+    "subject": "00",
+    "concept": "精度与估算",
+    "objective": "判断合计时逐项取整造成的偏差",
+    "cognitiveOperation": "比较",
+    "context": "三段步道的长度",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "比较分段舍入与求和后舍入。",
+    "keepLogicalOrder": true,
+    "domainRationale": "通用课程与资格 · 用「精度与估算」完成「判断合计时逐项取整造成的偏差」。",
+    "optionIds": [
+      "00-v3-q12-opt-1",
+      "00-v3-q12-opt-2",
+      "00-v3-q12-opt-3"
+    ],
+    "answerOptionId": "00-v3-q12-opt-1",
+    "answerEvidence": "分段取整会把三个 0.4 都舍掉，只剩 3 千米。保留小数相加得 4.2，取整为 4 千米。要估总路程，尽量把舍入留到最后一步。",
+    "distractors": [
+      {
+        "optionId": "00-v3-q12-opt-2",
+        "error": "以为分段舍入会与合计后舍入得到相同结果。"
+      },
+      {
+        "optionId": "00-v3-q12-opt-3",
+        "error": "误判了三个小数部分被舍去后偏差的方向。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q01",
+    "sourceId": "01-v3-q01",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "诊断性提问",
+    "objective": "选择能区分两种小数比较策略的题",
+    "cognitiveOperation": "设计",
+    "context": "学生比较两个小数",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要预判两套规则在每组材料上的结果。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「诊断性提问」完成「选择能区分两种小数比较策略的题」。",
+    "optionIds": [
+      "01-v3-q01-opt-3",
+      "01-v3-q01-opt-2",
+      "01-v3-q01-opt-1"
+    ],
+    "answerOptionId": "01-v3-q01-opt-3",
+    "answerEvidence": "0.6 可以写成 0.60，数值比 0.28 大。只数小数位却会选 0.28。设计诊断题时，要让想区分的两种思路作出不同预测。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q01-opt-1",
+        "error": "两种方法都会选 0.63，无法区分。"
+      },
+      {
+        "optionId": "01-v3-q01-opt-2",
+        "error": "两种方法都会选 0.57，无法区分。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q02",
+    "sourceId": "01-v3-q02",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "分项评价",
+    "objective": "根据分项评分记录确定学习差异",
+    "cognitiveOperation": "比较",
+    "context": "口头报告评分",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需比较同分作品的分项表现。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「分项评价」完成「根据分项评分记录确定学习差异」。",
+    "optionIds": [
+      "01-v3-q02-opt-1",
+      "01-v3-q02-opt-2",
+      "01-v3-q02-opt-3"
+    ],
+    "answerOptionId": "01-v3-q02-opt-1",
+    "answerEvidence": "逐项比较就能看见，证据一项小禾领先 2 分，表达一项小夏领先 2 分。相加时两处差异刚好抵消。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q02-opt-2",
+        "error": "把两人的证据得分和表达得分看反了。"
+      },
+      {
+        "optionId": "01-v3-q02-opt-3",
+        "error": "总分相同并不能推出两个分项各自相同。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q03",
+    "sourceId": "01-v3-q03",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "达标与排名",
+    "objective": "在既定达标规则下识别应获通过的学员",
+    "cognitiveOperation": "应用",
+    "context": "打字课结业",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要分开排名和固定标准。",
+    "keepLogicalOrder": true,
+    "domainRationale": "教育 · 用「达标与排名」完成「在既定达标规则下识别应获通过的学员」。",
+    "optionIds": [
+      "01-v3-q03-opt-1",
+      "01-v3-q03-opt-2",
+      "01-v3-q03-opt-3"
+    ],
+    "answerOptionId": "01-v3-q03-opt-2",
+    "answerEvidence": "“至少 30”包含 30。只要对照同一条标准，安和博都能通过，不需要先决定班上有几个名额。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q03-opt-1",
+        "error": "把固定的达标线改成了只收第一名。"
+      },
+      {
+        "optionId": "01-v3-q03-opt-3",
+        "error": "把参加考核误当成达到每分钟 30 个单词的标准。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q04",
+    "sourceId": "01-v3-q04",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "分组作品的个人证据",
+    "objective": "识别小组成果中能归到个人的学习证据",
+    "cognitiveOperation": "判断证据",
+    "context": "合作绘制校园地图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分团队产出、个人角色与技能证据。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「分组作品的个人证据」完成「识别小组成果中能归到个人的学习证据」。",
+    "optionIds": [
+      "01-v3-q04-opt-3",
+      "01-v3-q04-opt-2",
+      "01-v3-q04-opt-1"
+    ],
+    "answerOptionId": "01-v3-q04-opt-3",
+    "answerEvidence": "找出记录里谁做了要考的动作。画图的人也可能照着草稿描，亲自用图例解释符号才留下了读图证据。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q04-opt-1",
+        "error": "署名说明参与制作，没标明谁会读图例。"
+      },
+      {
+        "optionId": "01-v3-q04-opt-2",
+        "error": "作者分工说明小羽负责画图标，不能说明她能按图例读出含义。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q05",
+    "sourceId": "01-v3-q05",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "教学目标与检查任务",
+    "objective": "将提出问题的学习目标落实为可观察的任务",
+    "cognitiveOperation": "设计",
+    "context": "采访技巧课",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分生成、识别与回答问题。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「教学目标与检查任务」完成「将提出问题的学习目标落实为可观察的任务」。",
+    "optionIds": [
+      "01-v3-q05-opt-1",
+      "01-v3-q05-opt-3",
+      "01-v3-q05-opt-2"
+    ],
+    "answerOptionId": "01-v3-q05-opt-2",
+    "answerEvidence": "如果要看学员如何抓住“三份工作”这个线索，就留出让他们自己发问的空位。给出现成的追问会替他们完成拟问这一步。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q05-opt-1",
+        "error": "找出现成追问只要求识别，没有展示自己拟问。"
+      },
+      {
+        "optionId": "01-v3-q05-opt-3",
+        "error": "作出回答练习的是受访者的任务。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q06",
+    "sourceId": "01-v3-q06",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "减少无关能力干扰",
+    "objective": "选择保留听辨任务且不要求识字的回应方式",
+    "cognitiveOperation": "应用",
+    "context": "初学者听辨乐器",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要同时保留听觉线索与排除文字负担。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「减少无关能力干扰」完成「选择保留听辨任务且不要求识字的回应方式」。",
+    "optionIds": [
+      "01-v3-q06-opt-3",
+      "01-v3-q06-opt-2",
+      "01-v3-q06-opt-1"
+    ],
+    "answerOptionId": "01-v3-q06-opt-1",
+    "answerEvidence": "播放声音后用熟悉的图片作答，孩子可以直接展示听到的是哪种乐器。文字选项会额外考识字，演奏画面又可能提前揭晓答案。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q06-opt-2",
+        "error": "看文字选乐器名称引入了识字要求。"
+      },
+      {
+        "optionId": "01-v3-q06-opt-3",
+        "error": "先看到演奏画面后可以靠外观选对，绕过了听辨。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q07",
+    "sourceId": "01-v3-q07",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "概念教学的反例",
+    "objective": "利用一个反例排除对概念的过度概括",
+    "cognitiveOperation": "应用",
+    "context": "图形分类教学",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "既要符合学生的误判规则又要违背目标规则。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「概念教学的反例」完成「利用一个反例排除对概念的过度概括」。",
+    "optionIds": [
+      "01-v3-q07-opt-3",
+      "01-v3-q07-opt-2",
+      "01-v3-q07-opt-1"
+    ],
+    "answerOptionId": "01-v3-q07-opt-2",
+    "answerEvidence": "反例得先让学生的规则作出预测，再让实际分类推翻它。红色圆形按颜色会进星组，却因为形状不符要进月组。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q07-opt-1",
+        "error": "红色三角形同时满足两条规则，无法推翻学生的说法。"
+      },
+      {
+        "optionId": "01-v3-q07-opt-3",
+        "error": "蓝色圆形既不符合学生的红色条件也不属于目标类。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q08",
+    "sourceId": "01-v3-q08",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "评分者一致性",
+    "objective": "逐份核对两位教师的等级判定",
+    "cognitiveOperation": "计算",
+    "context": "课堂短文等级评定",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "两人给高等级的总数相同却可能判给不同作品。",
+    "keepLogicalOrder": true,
+    "domainRationale": "教育 · 用「评分者一致性」完成「逐份核对两位教师的等级判定」。",
+    "optionIds": [
+      "01-v3-q08-opt-1",
+      "01-v3-q08-opt-2",
+      "01-v3-q08-opt-3"
+    ],
+    "answerOptionId": "01-v3-q08-opt-1",
+    "answerEvidence": "按篇对齐，只有第五篇都得乙。两位老师都给出两个甲、三个乙，却可能把同一批等级分给不同作品。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q08-opt-2",
+        "error": "两人各给了两个甲，误把甲的数量当成一致的篇数。"
+      },
+      {
+        "optionId": "01-v3-q08-opt-3",
+        "error": "两人各给了三个乙，误把乙的数量当成一致的篇数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q09",
+    "sourceId": "01-v3-q09",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "形成性教学调整",
+    "objective": "根据课中两类错误为不同组分配教学活动",
+    "cognitiveOperation": "设计",
+    "context": "读温度计的课堂检查",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把两类错误各自对应到教学内容。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「形成性教学调整」完成「根据课中两类错误为不同组分配教学活动」。",
+    "optionIds": [
+      "01-v3-q09-opt-2",
+      "01-v3-q09-opt-1",
+      "01-v3-q09-opt-3"
+    ],
+    "answerOptionId": "01-v3-q09-opt-3",
+    "answerEvidence": "把读数拆成两步，看每格代表几度，再判断在零上还是零下。甲组卡在第一步，乙组卡在第二步，短讲可以各补一处。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q09-opt-1",
+        "error": "把两类错误对应的教学内容对调了。"
+      },
+      {
+        "optionId": "01-v3-q09-opt-2",
+        "error": "两组都练正负号，没有回应甲组误读刻度间隔的问题。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q10",
+    "sourceId": "01-v3-q10",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "测验内容覆盖",
+    "objective": "找出测验漏查的教学目标",
+    "cognitiveOperation": "辨认",
+    "context": "播客制作课考核",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "对照目标清单与现有题目。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「测验内容覆盖」完成「找出测验漏查的教学目标」。",
+    "optionIds": [
+      "01-v3-q10-opt-3",
+      "01-v3-q10-opt-1",
+      "01-v3-q10-opt-2"
+    ],
+    "answerOptionId": "01-v3-q10-opt-2",
+    "answerEvidence": "把任务和目标一一配对，录开场和调音量都有了对应动作。再给一段带口误的素材，才看得出学员能否剪掉说错的部分。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q10-opt-1",
+        "error": "检查录音开头是否自报节目名已经覆盖了开场目标。"
+      },
+      {
+        "optionId": "01-v3-q10-opt-3",
+        "error": "调整两段人声到相同响度已经覆盖了音量目标。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q11",
+    "sourceId": "01-v3-q11",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "测验上限",
+    "objective": "辨认现有测试何时无法区分更高水平",
+    "cognitiveOperation": "判断证据",
+    "context": "分级阅读挑战",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分得分相同与真实能力相同。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「测验上限」完成「辨认现有测试何时无法区分更高水平」。",
+    "optionIds": [
+      "01-v3-q11-opt-2",
+      "01-v3-q11-opt-3",
+      "01-v3-q11-opt-1"
+    ],
+    "answerOptionId": "01-v3-q11-opt-3",
+    "answerEvidence": "测验到第 5 级就停了。满分记录了学生已做到哪一步，若要知道再往上谁读得更好，还得提供更高一级的材料。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q11-opt-1",
+        "error": "把同为满分推成两人在更高难度上的表现相同。"
+      },
+      {
+        "optionId": "01-v3-q11-opt-2",
+        "error": "把测验设置的上限当成了两名学生的个人上限。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "01-v3-q12",
+    "sourceId": "01-v3-q12",
+    "changeType": "new",
+    "subject": "01",
+    "concept": "起点与进步",
+    "objective": "比较同一量尺上不同起点的学习增量",
+    "cognitiveOperation": "比较",
+    "context": "外语拼写前后测",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "终点最高与增量最大落在不同人。",
+    "keepLogicalOrder": false,
+    "domainRationale": "教育 · 用「起点与进步」完成「比较同一量尺上不同起点的学习增量」。",
+    "optionIds": [
+      "01-v3-q12-opt-3",
+      "01-v3-q12-opt-1",
+      "01-v3-q12-opt-2"
+    ],
+    "answerOptionId": "01-v3-q12-opt-1",
+    "answerEvidence": "给每个人用后一次的正确数减去前一次，结果依次是 7、4、6。安安最后全对，乐乐在这张清单上增加的正确数最多。",
+    "distractors": [
+      {
+        "optionId": "01-v3-q12-opt-2",
+        "error": "只比较了后测答对的总数，忽略了起点。"
+      },
+      {
+        "optionId": "01-v3-q12-opt-3",
+        "error": "前测得分最低的学生并未取得最大的绝对增量。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q01",
+    "sourceId": "02-v3-q01",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "节奏重音",
+    "objective": "按周期确定重音落点",
+    "cognitiveOperation": "应用",
+    "context": "鼓手的循环鼓点",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "在连续等长拍中找到一组的开头。",
+    "keepLogicalOrder": true,
+    "domainRationale": "艺术与人文 · 用「节奏重音」完成「按周期确定重音落点」。",
+    "optionIds": [
+      "02-v3-q01-opt-1",
+      "02-v3-q01-opt-2",
+      "02-v3-q01-opt-3"
+    ],
+    "answerOptionId": "02-v3-q01-opt-2",
+    "answerEvidence": "可以一边数一边拍手。重拍依次落在 1、4、7、10，每次相隔三拍。数到 9 时，第三组刚好结束。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q01-opt-1",
+        "error": "把第三组的末拍当作第四组的首拍。"
+      },
+      {
+        "optionId": "02-v3-q01-opt-3",
+        "error": "从第二拍开始分组，把每次重音都推迟了一拍。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q02",
+    "sourceId": "02-v3-q02",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "反复句的变化",
+    "objective": "从重复诗句中辨认意象关系的变化",
+    "cognitiveOperation": "细读",
+    "context": "自拟小诗中的渡船",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须从相同句式中追踪变化的对象。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「反复句的变化」完成「从重复诗句中辨认意象关系的变化」。",
+    "optionIds": [
+      "02-v3-q02-opt-1",
+      "02-v3-q02-opt-2",
+      "02-v3-q02-opt-3"
+    ],
+    "answerOptionId": "02-v3-q02-opt-1",
+    "answerEvidence": "把两句里“在”和“等”后面的字圈出来。船和岸交换了位置，等候的人也换了立足点，那个“等”字却一路跟上了船。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q02-opt-2",
+        "error": "船和岸的语法位置发生了变化，但“我”始终在等。"
+      },
+      {
+        "optionId": "02-v3-q02-opt-3",
+        "error": "两处都说“等”，没有写出等待已经结束。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q03",
+    "sourceId": "02-v3-q03",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "限知视角",
+    "objective": "选择符合指定人物感知范围的续句",
+    "cognitiveOperation": "应用",
+    "context": "雨夜旅店的小说片段",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "辨别角色能感知的细节与旁人的内心。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「限知视角」完成「选择符合指定人物感知范围的续句」。",
+    "optionIds": [
+      "02-v3-q03-opt-2",
+      "02-v3-q03-opt-1",
+      "02-v3-q03-opt-3"
+    ],
+    "answerOptionId": "02-v3-q03-opt-3",
+    "answerEvidence": "把自己放到米拉所在的位置。关着的门挡住了走廊的景象，门外传来的问话仍可听见。别人的回忆和打算需要另外的线索。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q03-opt-1",
+        "error": "直接说出门外人的记忆，超出了房内人物能感知的范围。"
+      },
+      {
+        "optionId": "02-v3-q03-opt-2",
+        "error": "把门外人尚未说出口的计划直接告诉了读者。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q04",
+    "sourceId": "02-v3-q04",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "戏剧中的信息差",
+    "objective": "选择制造观众先知而角色不知的舞台调度",
+    "cognitiveOperation": "设计",
+    "context": "舞台上调换信件",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分别追踪观众和角色所见。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「戏剧中的信息差」完成「选择制造观众先知而角色不知的舞台调度」。",
+    "optionIds": [
+      "02-v3-q04-opt-3",
+      "02-v3-q04-opt-2",
+      "02-v3-q04-opt-1"
+    ],
+    "answerOptionId": "02-v3-q04-opt-3",
+    "answerEvidence": "把“谁能看到换信”分开检查。台前的动作让观众知情，送信人背对桌子却错过了这一刻。随后他说“信没离开过我”，观众就能听出另一层意思。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q04-opt-1",
+        "error": "演员和观众同时看到调包，角色没有落后于观众。"
+      },
+      {
+        "optionId": "02-v3-q04-opt-2",
+        "error": "观众和角色都看不到调包，缺少预先知情的一方。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q05",
+    "sourceId": "02-v3-q05",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "单点透视",
+    "objective": "按指定消失点选择远端线条走向",
+    "cognitiveOperation": "应用",
+    "context": "走廊布景草图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需把消失点的位置转化为两条边线的走向。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「单点透视」完成「按指定消失点选择远端线条走向」。",
+    "optionIds": [
+      "02-v3-q05-opt-3",
+      "02-v3-q05-opt-1",
+      "02-v3-q05-opt-2"
+    ],
+    "answerOptionId": "02-v3-q05-opt-2",
+    "answerEvidence": "可以从两个底角各拉一根线到中心点。两条线在画纸上逐渐收拢，就能把走廊向远处延伸的感觉画出来。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q05-opt-1",
+        "error": "把近端较宽的效果沿远处继续扩大，线条无法交到给定点。"
+      },
+      {
+        "optionId": "02-v3-q05-opt-3",
+        "error": "线条保持平行就无法在画面中的指定点相交。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q06",
+    "sourceId": "02-v3-q06",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "语用与翻译",
+    "objective": "根据场景保留原话在对话中完成的动作",
+    "cognitiveOperation": "比较",
+    "context": "餐桌对白的字幕",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "字面提问和礼貌请求可能有不同译法。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「语用与翻译」完成「根据场景保留原话在对话中完成的动作」。",
+    "optionIds": [
+      "02-v3-q06-opt-3",
+      "02-v3-q06-opt-2",
+      "02-v3-q06-opt-1"
+    ],
+    "answerOptionId": "02-v3-q06-opt-1",
+    "answerEvidence": "翻译对话时，可以先问听者听完会做什么。原话希望邻座递盐，另两种译法会让邻座指位置或回答自己要不要盐。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q06-opt-2",
+        "error": "把请别人递盐变成了询问盐放在哪里。"
+      },
+      {
+        "optionId": "02-v3-q06-opt-3",
+        "error": "把请求对方递盐变成了主动问对方要不要盐。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q07",
+    "sourceId": "02-v3-q07",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "版画的镜像",
+    "objective": "由直接转印的反向关系推回印版构图",
+    "cognitiveOperation": "推断",
+    "context": "木刻书签上的月亮与箭头",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分别反转图案位置和箭头方向。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「版画的镜像」完成「由直接转印的反向关系推回印版构图」。",
+    "optionIds": [
+      "02-v3-q07-opt-3",
+      "02-v3-q07-opt-2",
+      "02-v3-q07-opt-1"
+    ],
+    "answerOptionId": "02-v3-q07-opt-1",
+    "answerEvidence": "左右镜像会同时改变图案的位置和朝向。成品右侧的箭头回到印版左侧，箭尖也要朝左。圆月只需换边。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q07-opt-2",
+        "error": "只反转了箭头朝向，漏掉了两个图案位置的互换。"
+      },
+      {
+        "optionId": "02-v3-q07-opt-3",
+        "error": "调换了图案位置，却没有反转箭头本身。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q08",
+    "sourceId": "02-v3-q08",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "雕塑与观看路径",
+    "objective": "据视线遮挡推断移动后出现的轮廓",
+    "cognitiveOperation": "预测",
+    "context": "展厅中的两个实心球",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需将平面重叠和实际前后位置区分开。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「雕塑与观看路径」完成「据视线遮挡推断移动后出现的轮廓」。",
+    "optionIds": [
+      "02-v3-q08-opt-2",
+      "02-v3-q08-opt-1",
+      "02-v3-q08-opt-3"
+    ],
+    "answerOptionId": "02-v3-q08-opt-2",
+    "answerEvidence": "站在入口时，两个球的间距沿着视线延伸。换到侧面，这段距离就横在眼前。球心同高又隔得够远，所以两个轮廓左右分开。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q08-opt-1",
+        "error": "把入口处的遮挡关系当成了所有方向都能看到的轮廓。"
+      },
+      {
+        "optionId": "02-v3-q08-opt-3",
+        "error": "两个球心等高，平视时不会呈现上下排列。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q09",
+    "sourceId": "02-v3-q09",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "考古复刻的证据边界",
+    "objective": "据不同工具的复刻结果判断纹样能否唯一指认制作用具",
+    "cognitiveOperation": "判断证据",
+    "context": "复刻古代陶片上的沟纹",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须区分做得出来与能判定原来怎么做。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「考古复刻的证据边界」完成「据不同工具的复刻结果判断纹样能否唯一指认制作用具」。",
+    "optionIds": [
+      "02-v3-q09-opt-2",
+      "02-v3-q09-opt-3",
+      "02-v3-q09-opt-1"
+    ],
+    "answerOptionId": "02-v3-q09-opt-3",
+    "answerEvidence": "复刻成功说明一种做法可行。当两种工具都能留下同样的痕迹，就要另找能分辨它们的线索，比如这两种工具在转弯处留下的细小差异。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q09-opt-1",
+        "error": "木梳能复刻出沟纹，贝壳也能，无法据此锁定木梳。"
+      },
+      {
+        "optionId": "02-v3-q09-opt-2",
+        "error": "贝壳能复刻出沟纹，木梳也能，无法据此锁定贝壳。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q10",
+    "sourceId": "02-v3-q10",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "词义的语境线索",
+    "objective": "从搭配辨认同形词在具体句中的义项",
+    "cognitiveOperation": "辨认",
+    "context": "故事中变冷的回答",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "同一个词在不同搭配下有多种含义。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「词义的语境线索」完成「从搭配辨认同形词在具体句中的义项」。",
+    "optionIds": [
+      "02-v3-q10-opt-2",
+      "02-v3-q10-opt-3",
+      "02-v3-q10-opt-1"
+    ],
+    "answerOptionId": "02-v3-q10-opt-3",
+    "answerEvidence": "看“冷”落在什么东西上。屋子和茶都带着暖意，变冷的是回答，这个温度词让人听出了说话者的疏远。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q10-opt-1",
+        "error": "把人物的态度读成了房间的气温。"
+      },
+      {
+        "optionId": "02-v3-q10-opt-2",
+        "error": "把回应的态度读成了饮料的温度。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q11",
+    "sourceId": "02-v3-q11",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "叙述顺序与事件顺序",
+    "objective": "从倒叙片段还原实际发生顺序",
+    "cognitiveOperation": "排序",
+    "context": "小提琴和一场演出",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分清讲述起点、往事和回到现在。",
+    "keepLogicalOrder": false,
+    "domainRationale": "艺术与人文 · 用「叙述顺序与事件顺序」完成「从倒叙片段还原实际发生顺序」。",
+    "optionIds": [
+      "02-v3-q11-opt-1",
+      "02-v3-q11-opt-3",
+      "02-v3-q11-opt-2"
+    ],
+    "answerOptionId": "02-v3-q11-opt-1",
+    "answerEvidence": "先圈出“十年前”和“今晚”两个时间标记。买琴在叙述中排第二，却发生得最早。登台和散场再按当晚的先后排列。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q11-opt-2",
+        "error": "按作品讲述的先后照抄，把回忆当成此刻正在发生的事。"
+      },
+      {
+        "optionId": "02-v3-q11-opt-3",
+        "error": "把散场放到了当晚登台之前。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "02-v3-q12",
+    "sourceId": "02-v3-q12",
+    "changeType": "new",
+    "subject": "02",
+    "concept": "旋律移调",
+    "objective": "按等距移调保留旋律的音程走向",
+    "cognitiveOperation": "应用",
+    "context": "为三音短句换起音",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "同时保持上行与下行的距离。",
+    "keepLogicalOrder": true,
+    "domainRationale": "艺术与人文 · 用「旋律移调」完成「按等距移调保留旋律的音程走向」。",
+    "optionIds": [
+      "02-v3-q12-opt-1",
+      "02-v3-q12-opt-2",
+      "02-v3-q12-opt-3"
+    ],
+    "answerOptionId": "02-v3-q12-opt-2",
+    "answerEvidence": "原旋律先上行 3 格，再下行 2 格。从 6 出发就到 9，再回到 7。也可以把原来的每个键号都加 4，核对整段旋律是否平移。",
+    "distractors": [
+      {
+        "optionId": "02-v3-q12-opt-1",
+        "error": "只保留了第一步上行三格，第二步下行距离发生变化。"
+      },
+      {
+        "optionId": "02-v3-q12-opt-3",
+        "error": "保留了第二步下行两格，但把第一步上行改成四格。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q01",
+    "sourceId": "03-v3-q01",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "新闻来源的独立性",
+    "objective": "沿信息转引关系计算独立观察的次数",
+    "cognitiveOperation": "判断证据",
+    "context": "三家媒体报道一场游行",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要识别不同渠道依赖的同一记录。",
+    "keepLogicalOrder": true,
+    "domainRationale": "社会科学、新闻与信息 · 用「新闻来源的独立性」完成「沿信息转引关系计算独立观察的次数」。",
+    "optionIds": [
+      "03-v3-q01-opt-1",
+      "03-v3-q01-opt-2",
+      "03-v3-q01-opt-3"
+    ],
+    "answerOptionId": "03-v3-q01-opt-1",
+    "answerEvidence": "沿着数字往回追，丙网指向乙台，乙台又指向甲报。传播渠道有三个，现场计数的起点只有一个。另派人清点才能多一份独立核对。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q01-opt-2",
+        "error": "把照引报纸数字的电视台当作独立计数者。"
+      },
+      {
+        "optionId": "03-v3-q01-opt-3",
+        "error": "直接用报道篇数代替独立现场清点次数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q02",
+    "sourceId": "03-v3-q02",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "新闻事实与推测",
+    "objective": "辨认用现场观察能够直接证实的报道",
+    "cognitiveOperation": "辨认",
+    "context": "社区市集提前收摊",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "区分先后顺序、原因与动机。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「新闻事实与推测」完成「辨认用现场观察能够直接证实的报道」。",
+    "optionIds": [
+      "03-v3-q02-opt-2",
+      "03-v3-q02-opt-1",
+      "03-v3-q02-opt-3"
+    ],
+    "answerOptionId": "03-v3-q02-opt-3",
+    "answerEvidence": "时间记录能把两件事排好顺序。要把“雨后”写成“因为下雨”，还得向摊主核实他们收摊的原因。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q02-opt-1",
+        "error": "把开始下雨和随后收摊的时间顺序写成了动机。"
+      },
+      {
+        "optionId": "03-v3-q02-opt-2",
+        "error": "判断摊主是否接到主办方通知需要现场记录之外的证据。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q03",
+    "sourceId": "03-v3-q03",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "比较基准与报道角度",
+    "objective": "识别同一数字涨跌说法所用的参照期",
+    "cognitiveOperation": "比较",
+    "context": "报纸报道剧场观众人数",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需核对两种相反说法各自的起点。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「比较基准与报道角度」完成「识别同一数字涨跌说法所用的参照期」。",
+    "optionIds": [
+      "03-v3-q03-opt-2",
+      "03-v3-q03-opt-3",
+      "03-v3-q03-opt-1"
+    ],
+    "answerOptionId": "03-v3-q03-opt-2",
+    "answerEvidence": "从 1200 到 1000 才是减少 200。换成上个月的 800，同一个月又可以写成增加 200。读到涨跌时，值得先把起点补进标题。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q03-opt-1",
+        "error": "与上月相比人数实际增加了 200。"
+      },
+      {
+        "optionId": "03-v3-q03-opt-3",
+        "error": "前两个参照期的平均人数恰好也是 1000，没有下降。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q04",
+    "sourceId": "03-v3-q04",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "多选调查的比例",
+    "objective": "判断多选结果的比例分母与总和",
+    "cognitiveOperation": "解释",
+    "context": "居民出行方式调查",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需理解一人可计入多类。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「多选调查的比例」完成「判断多选结果的比例分母与总和」。",
+    "optionIds": [
+      "03-v3-q04-opt-2",
+      "03-v3-q04-opt-1",
+      "03-v3-q04-opt-3"
+    ],
+    "answerOptionId": "03-v3-q04-opt-1",
+    "answerEvidence": "每项都除以 100 位居民。步行去车站再坐公交的人可以给两项各贡献一次，所以这些比例相加可以超过 100%。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q04-opt-2",
+        "error": "两种方式的分母都是 100 位居民，不能把它们解释为全部勾选次数中的占比。"
+      },
+      {
+        "optionId": "03-v3-q04-opt-3",
+        "error": "两个百分数的和超过一百，说明有重叠，无法由此判断有人重复交卷。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q05",
+    "sourceId": "03-v3-q05",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "群体数据与个人行为",
+    "objective": "识别能核对个人层面关联的记录",
+    "cognitiveOperation": "判断证据",
+    "context": "街区骑行与借书统计",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "区分街区总数和同一人的配对记录。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「群体数据与个人行为」完成「识别能核对个人层面关联的记录」。",
+    "optionIds": [
+      "03-v3-q05-opt-2",
+      "03-v3-q05-opt-1",
+      "03-v3-q05-opt-3"
+    ],
+    "answerOptionId": "03-v3-q05-opt-3",
+    "answerEvidence": "两个总数可能来自两批完全不同的人。把同一个人的两项记录放在一起，才能在街区内按骑车与否分组，比较每人借书次数。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q05-opt-1",
+        "error": "街区总数加得再细也没有说明同一个人是否做过两件事。"
+      },
+      {
+        "optionId": "03-v3-q05-opt-2",
+        "error": "两个群体的平均年龄没有把借书行为与个人骑行记录对应起来。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q06",
+    "sourceId": "03-v3-q06",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "社交网络的桥梁",
+    "objective": "识别连接两个群体的唯一联络人",
+    "cognitiveOperation": "推断",
+    "context": "两个兴趣小组互传消息",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分组内联系人数量与跨组连通作用。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「社交网络的桥梁」完成「识别连接两个群体的唯一联络人」。",
+    "optionIds": [
+      "03-v3-q06-opt-1",
+      "03-v3-q06-opt-3",
+      "03-v3-q06-opt-2"
+    ],
+    "answerOptionId": "03-v3-q06-opt-2",
+    "answerEvidence": "试着在图上擦掉一个人，再看消息还能不能走到另一组。博连接着两边，组内联系人再多也替代不了这条跨组路径。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q06-opt-1",
+        "error": "安联系的人多，但没有把消息送到另一组的渠道。"
+      },
+      {
+        "optionId": "03-v3-q06-opt-3",
+        "error": "辰只在摄影组内联络，离开后仍有跨组的传递路径。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q07",
+    "sourceId": "03-v3-q07",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "人口净迁移",
+    "objective": "从人口变化中扣除自然增减得到净迁移",
+    "cognitiveOperation": "计算",
+    "context": "小镇一年人口登记",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把多个变动来源放在同一账目里。",
+    "keepLogicalOrder": true,
+    "domainRationale": "社会科学、新闻与信息 · 用「人口净迁移」完成「从人口变化中扣除自然增减得到净迁移」。",
+    "optionIds": [
+      "03-v3-q07-opt-1",
+      "03-v3-q07-opt-2",
+      "03-v3-q07-opt-3"
+    ],
+    "answerOptionId": "03-v3-q07-opt-2",
+    "answerEvidence": "人口总共多了 60 人，出生和死亡合计带来 35－15＝20 人的增长。余下的 40 人就是净迁入。这仍然不能告诉我们单独有多少人迁入。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q07-opt-1",
+        "error": "把出生人数全部当作自然增长，漏掉了死亡人数。"
+      },
+      {
+        "optionId": "03-v3-q07-opt-3",
+        "error": "把全镇总增长当作净迁入，漏掉了自然增长。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q08",
+    "sourceId": "03-v3-q08",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "社区互助中的回报路径",
+    "objective": "辨认受助者把帮助传给第三人的互助链",
+    "cognitiveOperation": "应用",
+    "context": "邻里互助记录",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要追踪接受帮助的人下一步帮助了谁。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「社区互助中的回报路径」完成「辨认受助者把帮助传给第三人的互助链」。",
+    "optionIds": [
+      "03-v3-q08-opt-2",
+      "03-v3-q08-opt-3",
+      "03-v3-q08-opt-1"
+    ],
+    "answerOptionId": "03-v3-q08-opt-3",
+    "answerEvidence": "沿着帮助的方向画箭头。第一段是阿清到小田，要接下去就该由小田帮第三个人。小田回头帮阿清也有价值，走的是直接回报这条路。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q08-opt-1",
+        "error": "小田把帮助还给了最初帮助自己的人，属于直接回报。"
+      },
+      {
+        "optionId": "03-v3-q08-opt-2",
+        "error": "两次都是阿清提供帮助，小田没有把帮助传下去。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q09",
+    "sourceId": "03-v3-q09",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "集体行动困境",
+    "objective": "比较个人与全体在公共项目上的收益方向",
+    "cognitiveOperation": "比较",
+    "context": "三人共同维护院落的积分游戏",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需要固定他人选择再换到全员视角。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「集体行动困境」完成「比较个人与全体在公共项目上的收益方向」。",
+    "optionIds": [
+      "03-v3-q09-opt-1",
+      "03-v3-q09-opt-3",
+      "03-v3-q09-opt-2"
+    ],
+    "answerOptionId": "03-v3-q09-opt-1",
+    "answerEvidence": "你付出 2 分拿回 1 分，净少 1 分。另外两人各多 1 分，三人合计反而多 1 分。个人和集体面对的得失方向正好相反。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q09-opt-2",
+        "error": "只看到参与者也能获 1 分，漏掉本人付出的 2 分。"
+      },
+      {
+        "optionId": "03-v3-q09-opt-3",
+        "error": "把参与者的个人损失直接当成三人总损失，漏掉另外两人的得分。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q10",
+    "sourceId": "03-v3-q10",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "社会角色冲突",
+    "objective": "区分来自不同角色的责任冲突与单一角色内的分歧",
+    "cognitiveOperation": "辨认",
+    "context": "社区合唱团的双重职责",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要追踪每项要求源自哪一重身份。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「社会角色冲突」完成「区分来自不同角色的责任冲突与单一角色内的分歧」。",
+    "optionIds": [
+      "03-v3-q10-opt-2",
+      "03-v3-q10-opt-1",
+      "03-v3-q10-opt-3"
+    ],
+    "answerOptionId": "03-v3-q10-opt-3",
+    "answerEvidence": "追踪每一项责任来自哪个身份。台上带唱来自指挥职责，门外验票来自管理职责。另两种情况中，冲突都发生在同一种身份内部。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q10-opt-1",
+        "error": "两项要求都来自指挥这一身份。"
+      },
+      {
+        "optionId": "03-v3-q10-opt-2",
+        "error": "两项要求都来自场地管理员这一身份。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q11",
+    "sourceId": "03-v3-q11",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "投票规则与结果",
+    "objective": "比较得票最多与过半当选产生的结果",
+    "cognitiveOperation": "应用",
+    "context": "读书会选下一本书",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "分开核对最高票数和过半门槛。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「投票规则与结果」完成「比较得票最多与过半当选产生的结果」。",
+    "optionIds": [
+      "03-v3-q11-opt-1",
+      "03-v3-q11-opt-2",
+      "03-v3-q11-opt-3"
+    ],
+    "answerOptionId": "03-v3-q11-opt-1",
+    "answerEvidence": "票数最多只需领先每个对手，5 票已经够了。超过 12 票的一半要至少 7 票，三本书都没到这条线。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q11-opt-2",
+        "error": "五票低于过半所需的七票，无法按两条规则同时胜出。"
+      },
+      {
+        "optionId": "03-v3-q11-opt-3",
+        "error": "五票已经单独领先，按票数最多的规则可以选出甲书。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "03-v3-q12",
+    "sourceId": "03-v3-q12",
+    "changeType": "new",
+    "subject": "03",
+    "concept": "档案人名辨识",
+    "objective": "用独立的生平记录为同名作者的信件归档",
+    "cognitiveOperation": "判断证据",
+    "context": "地方档案馆的同名作者",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要找出能区分两名作者的时间地点组合。",
+    "keepLogicalOrder": false,
+    "domainRationale": "社会科学、新闻与信息 · 用「档案人名辨识」完成「用独立的生平记录为同名作者的信件归档」。",
+    "optionIds": [
+      "03-v3-q12-opt-1",
+      "03-v3-q12-opt-2",
+      "03-v3-q12-opt-3"
+    ],
+    "answerOptionId": "03-v3-q12-opt-2",
+    "answerEvidence": "把信里的地点和时间放在一起查。地名本身两人都符合，加上 1930 年就能排除乙。给同名作者分档时，这类交叉线索比姓名更有用。",
+    "distractors": [
+      {
+        "optionId": "03-v3-q12-opt-1",
+        "error": "两人都曾住在河城，单独一个地名无法排除任何一人。"
+      },
+      {
+        "optionId": "03-v3-q12-opt-3",
+        "error": "两人都给诗刊写过诗，这条经历不能锁定作者。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q01",
+    "sourceId": "04-v3-q01",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "机会成本",
+    "objective": "找出选择占用场地所放弃的最佳收益",
+    "cognitiveOperation": "比较",
+    "context": "排练室的互斥用途",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要筛掉已付费用和不能并行的方案",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「机会成本」完成「找出选择占用场地所放弃的最佳收益」。",
+    "optionIds": [
+      "04-v3-q01-opt-1",
+      "04-v3-q01-opt-2",
+      "04-v3-q01-opt-3"
+    ],
+    "answerOptionId": "04-v3-q01-opt-3",
+    "answerEvidence": "排练室只有一间，放弃的机会要按原本能选到的最高净收益算。工作坊比出租多赚 150 元，场地管理费在三种安排下都要付。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q01-opt-1",
+        "error": "把三种安排都要付的管理费当成了放弃的最佳净收益。"
+      },
+      {
+        "optionId": "04-v3-q01-opt-2",
+        "error": "只看出租收入，漏掉了净收益更高的工作坊。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q02",
+    "sourceId": "04-v3-q02",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "沉没成本",
+    "objective": "比较继续和停止项目从今天起的得失",
+    "cognitiveOperation": "应用",
+    "context": "展览图录印刷",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要排除两条路径都无法收回的支出",
+    "keepLogicalOrder": false,
+    "domainRationale": "商业、管理与法律 · 用「沉没成本」完成「比较继续和停止项目从今天起的得失」。",
+    "optionIds": [
+      "04-v3-q02-opt-2",
+      "04-v3-q02-opt-1",
+      "04-v3-q02-opt-3"
+    ],
+    "answerOptionId": "04-v3-q02-opt-1",
+    "answerEvidence": "停印也拿不回设计费。比较两个决定时，只计会随决定改变的金额，印刷多收 700 元、多付 500 元，净多留 200 元。项目整体仍然亏损。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q02-opt-2",
+        "error": "把合计亏损的 700 元当成继续印刷相对停印的损失。"
+      },
+      {
+        "optionId": "04-v3-q02-opt-3",
+        "error": "只算新增货款，遗漏了新增印费。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q03",
+    "sourceId": "04-v3-q03",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "库存补货",
+    "objective": "用库存位置判断是否触发订货",
+    "cognitiveOperation": "计算",
+    "context": "花店纸袋补货",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "在手、在途和已承诺的数量方向不同",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「库存补货」完成「用库存位置判断是否触发订货」。",
+    "optionIds": [
+      "04-v3-q03-opt-1",
+      "04-v3-q03-opt-2",
+      "04-v3-q03-opt-3"
+    ],
+    "answerOptionId": "04-v3-q03-opt-2",
+    "answerEvidence": "在手的 60 个中只有 45 个可另作安排。加上在途的 20 个，预计可用 65 个，还差 35 个。补货时既要算进已订的货，也要扣掉已作承诺的部分。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q03-opt-1",
+        "error": "把已经答应给顾客的 15 个纸袋也当成可用库存。"
+      },
+      {
+        "optionId": "04-v3-q03-opt-3",
+        "error": "扣除了已承诺数量，却没有计入在途的 20 个。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q04",
+    "sourceId": "04-v3-q04",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "客户留存",
+    "objective": "区分期初客户留存与期末规模",
+    "cognitiveOperation": "计算",
+    "context": "陶艺工作室续会",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需分别选对分子和分母",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「客户留存」完成「区分期初客户留存与期末规模」。",
+    "optionIds": [
+      "04-v3-q04-opt-1",
+      "04-v3-q04-opt-2",
+      "04-v3-q04-opt-3"
+    ],
+    "answerOptionId": "04-v3-q04-opt-2",
+    "answerEvidence": "年末的 100 人中有 60 人来自年初那一批。要追踪这批人留下多少，就用 60 除以最初的 80。用年末人数作分母，回答的会是老会员在现有会员中占多少。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q04-opt-1",
+        "error": "用年末人数作分母，算成了老会员在期末会员中的占比。"
+      },
+      {
+        "optionId": "04-v3-q04-opt-3",
+        "error": "直接用年初人数除以年末人数，忽略了实际留下的 60 人。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q05",
+    "sourceId": "04-v3-q05",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "成本分摊",
+    "objective": "把共同费用分配给实际占用资源的部门",
+    "cognitiveOperation": "应用",
+    "context": "共享录音棚",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需从三种比例中选定使用量",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「成本分摊」完成「把共同费用分配给实际占用资源的部门」。",
+    "optionIds": [
+      "04-v3-q05-opt-1",
+      "04-v3-q05-opt-2",
+      "04-v3-q05-opt-3"
+    ],
+    "answerOptionId": "04-v3-q05-opt-3",
+    "answerEvidence": "播客组用了 6 小时，配音组用了 3 小时。播客组的分摊比例是 6 ÷ 9。按预约次数对半分会忽略每次占用的时间差。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q05-opt-1",
+        "error": "把配音组使用的 3 小时算成了播客组的占用时间。"
+      },
+      {
+        "optionId": "04-v3-q05-opt-2",
+        "error": "按预约次数平分，忽略了每次时长不同。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q06",
+    "sourceId": "04-v3-q06",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "收入确认",
+    "objective": "按练习账的履约规则判断收入归属",
+    "cognitiveOperation": "应用",
+    "context": "四次导览预售",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分收款、履约和作废时间",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「收入确认」完成「按练习账的履约规则判断收入归属」。",
+    "optionIds": [
+      "04-v3-q06-opt-1",
+      "04-v3-q06-opt-2",
+      "04-v3-q06-opt-3"
+    ],
+    "answerOptionId": "04-v3-q06-opt-1",
+    "answerEvidence": "每次导览对应 360 ÷ 4 = 90 元。四月只完成了其中一次，其余 270 元对应未来的服务。要看这本账记录的是何时履约，还是何时收钱。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q06-opt-2",
+        "error": "把四月尚未提供的三次服务记成了当月已完成的服务。"
+      },
+      {
+        "optionId": "04-v3-q06-opt-3",
+        "error": "把四月份收到的预付款全部当成当月已履约收入。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q07",
+    "sourceId": "04-v3-q07",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "新旧产品替代",
+    "objective": "估计新品给门店带来的净新增销量",
+    "cognitiveOperation": "判断证据",
+    "context": "餐车新品试卖",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需扣除转移自原有产品的销量",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「新旧产品替代」完成「估计新品给门店带来的净新增销量」。",
+    "optionIds": [
+      "04-v3-q07-opt-1",
+      "04-v3-q07-opt-2",
+      "04-v3-q07-opt-3"
+    ],
+    "answerOptionId": "04-v3-q07-opt-1",
+    "answerEvidence": "有新品时卖出 130 份，没有新品时预计卖出 80 加 30，共 110 份。差额才是新增销量。那 30 位换了口味的买家只改变了产品组合。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q07-opt-2",
+        "error": "把从旧餐点转来的 30 份销量当成净新增销量。"
+      },
+      {
+        "optionId": "04-v3-q07-opt-3",
+        "error": "将新品销量全部视为新增，未扣除替代旧餐点的部分。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q08",
+    "sourceId": "04-v3-q08",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "职责分离",
+    "objective": "找出仍能单人完成不相容操作的岗位",
+    "cognitiveOperation": "辨认",
+    "context": "剧团道具报销分工",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "对照角色与两项关键权限",
+    "keepLogicalOrder": false,
+    "domainRationale": "商业、管理与法律 · 用「职责分离」完成「找出仍能单人完成不相容操作的岗位」。",
+    "optionIds": [
+      "04-v3-q08-opt-2",
+      "04-v3-q08-opt-3",
+      "04-v3-q08-opt-1"
+    ],
+    "answerOptionId": "04-v3-q08-opt-3",
+    "answerEvidence": "把两个需要分开的动作圈出来，检查哪个岗位同时握有这两项权限。出纳可以从批准一路做到付款，即使实际安排了两个人操作，权限上仍留着这个缺口。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q08-opt-1",
+        "error": "把申请和修改当成了规则明确要求分开的批准和付款。"
+      },
+      {
+        "optionId": "04-v3-q08-opt-2",
+        "error": "制作人能批准申请，但并没有付款权限。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q09",
+    "sourceId": "04-v3-q09",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "授权范围",
+    "objective": "按模拟许可判断哪项用途需要补充授权",
+    "cognitiveOperation": "迁移",
+    "context": "展馆插画借用",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分清媒介范围和不同使用方式",
+    "keepLogicalOrder": false,
+    "domainRationale": "商业、管理与法律 · 用「授权范围」完成「按模拟许可判断哪项用途需要补充授权」。",
+    "optionIds": [
+      "04-v3-q09-opt-1",
+      "04-v3-q09-opt-3",
+      "04-v3-q09-opt-2"
+    ],
+    "answerOptionId": "04-v3-q09-opt-2",
+    "answerEvidence": "许可限定了使用场合和载体。可下载的导览册即使免费也属于电子版本，超出了纸质范围。纸质展签或免费纸质导览册上的尺寸变化都在允许范围内。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q09-opt-1",
+        "error": "把许可明确允许的尺寸变化误认为新增使用方式。"
+      },
+      {
+        "optionId": "04-v3-q09-opt-3",
+        "error": "缩小印刷尺寸没有改变免费纸质导览册这一许可用途。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q10",
+    "sourceId": "04-v3-q10",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "规则优先级",
+    "objective": "按明确的适用次序处理条款冲突",
+    "cognitiveOperation": "应用",
+    "context": "创作比赛模拟章程",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "先识别有效文件再判断例外",
+    "keepLogicalOrder": true,
+    "domainRationale": "商业、管理与法律 · 用「规则优先级」完成「按明确的适用次序处理条款冲突」。",
+    "optionIds": [
+      "04-v3-q10-opt-1",
+      "04-v3-q10-opt-2",
+      "04-v3-q10-opt-3"
+    ],
+    "answerOptionId": "04-v3-q10-opt-1",
+    "answerEvidence": "先看哪份文件对拼贴组有决定作用，再看数量。分组细则把上限定为一件。提醒发得更晚也没有改写规则的效力。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q10-opt-2",
+        "error": "把发布时间更晚当成权限更高，忽略了提醒仅供参考。"
+      },
+      {
+        "optionId": "04-v3-q10-opt-3",
+        "error": "套用了通用章程的上限，未执行优先适用的拼贴组细则。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q11",
+    "sourceId": "04-v3-q11",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "举证责任",
+    "objective": "按模拟裁判规则判断证据不足的后果",
+    "cognitiveOperation": "判断证据",
+    "context": "桌面游戏里的印章争议",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分主张未证成与反面获证实",
+    "keepLogicalOrder": false,
+    "domainRationale": "商业、管理与法律 · 用「举证责任」完成「按模拟裁判规则判断证据不足的后果」。",
+    "optionIds": [
+      "04-v3-q11-opt-3",
+      "04-v3-q11-opt-1",
+      "04-v3-q11-opt-2"
+    ],
+    "answerOptionId": "04-v3-q11-opt-2",
+    "answerEvidence": "两种过程都能产生眼前的证据，指控方还没排除另一种可能。说调包尚未得到证明，仍然保留它发生过的可能，也没有认定是标签出了错。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q11-opt-1",
+        "error": "把指控尚未证明误当成反面已经证明。"
+      },
+      {
+        "optionId": "04-v3-q11-opt-3",
+        "error": "把另一种可能解释当成了已有充分证据的事实。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "04-v3-q12",
+    "sourceId": "04-v3-q12",
+    "changeType": "new",
+    "subject": "04",
+    "concept": "约束资源分配",
+    "objective": "选择使总贡献最大的整数生产组合",
+    "cognitiveOperation": "比较",
+    "context": "工坊剩余窑位安排",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "比单位贡献后仍需核算整批限制",
+    "keepLogicalOrder": false,
+    "domainRationale": "商业、管理与法律 · 用「约束资源分配」完成「选择使总贡献最大的整数生产组合」。",
+    "optionIds": [
+      "04-v3-q12-opt-3",
+      "04-v3-q12-opt-2",
+      "04-v3-q12-opt-1"
+    ],
+    "answerOptionId": "04-v3-q12-opt-3",
+    "answerEvidence": "每个窑位摊下来，杯子能赚 11 元，碗能赚 10 元。一批杯子留下的 4 个位置只能再装一批碟子，共赚 94 元。三批碟子赚 84 元。两批碗正好装满，合计多赚 100 元。遇到整批限制，要把剩余空间也算进去。",
+    "distractors": [
+      {
+        "optionId": "04-v3-q12-opt-1",
+        "error": "按单位窑位收益优先装杯子，配上碟子也只赚 94 元。"
+      },
+      {
+        "optionId": "04-v3-q12-opt-2",
+        "error": "追求装进最多批次的碟子，三批合计只有 84 元。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q01",
+    "sourceId": "05-v3-q01",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "密度与浮沉",
+    "objective": "根据质量和体积判断模型中的浮沉",
+    "cognitiveOperation": "比较",
+    "context": "透明水槽中的实心块",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "不能只按质量或体积排序",
+    "keepLogicalOrder": false,
+    "domainRationale": "自然科学、数学与统计 · 用「密度与浮沉」完成「根据质量和体积判断模型中的浮沉」。",
+    "optionIds": [
+      "05-v3-q01-opt-1",
+      "05-v3-q01-opt-2",
+      "05-v3-q01-opt-3"
+    ],
+    "answerOptionId": "05-v3-q01-opt-2",
+    "answerEvidence": "把质量除以体积，三个块每立方厘米分别重 1.2 克、0.75 克和 1.5 克。第二块虽然比第一块重，每单位体积的质量却更小，只有它的密度低于水。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q01-opt-1",
+        "error": "只挑质量最小的块，忽略它的体积也小，密度达到每立方厘米 1.2 克。"
+      },
+      {
+        "optionId": "05-v3-q01-opt-3",
+        "error": "把体积除以质量与水比较，颠倒了密度的计算顺序。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q02",
+    "sourceId": "05-v3-q02",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "光的选择性透过",
+    "objective": "推演连续两层滤片后的光色",
+    "cognitiveOperation": "预测",
+    "context": "舞台彩灯试色",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "找两张透过清单共同的颜色",
+    "keepLogicalOrder": false,
+    "domainRationale": "自然科学、数学与统计 · 用「光的选择性透过」完成「推演连续两层滤片后的光色」。",
+    "optionIds": [
+      "05-v3-q02-opt-1",
+      "05-v3-q02-opt-2",
+      "05-v3-q02-opt-3"
+    ],
+    "answerOptionId": "05-v3-q02-opt-3",
+    "answerEvidence": "每种光都要连过两关。蓝光被第一片挡住，红光被第二片挡住，绿光和黄光都能通过两片。第二片虽然能透蓝光，到达它的光里却已经没有蓝光了。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q02-opt-1",
+        "error": "保留了第二张会挡住的红光，还漏掉两张都能透过的绿光。"
+      },
+      {
+        "optionId": "05-v3-q02-opt-2",
+        "error": "保留了第一张已挡住的蓝光，还漏掉两张都能透过的黄光。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q03",
+    "sourceId": "05-v3-q03",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "溶解度与析出",
+    "objective": "追踪降温后析出的晶体质量",
+    "cognitiveOperation": "计算",
+    "context": "虚构晶体的溶液",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分初始总量和两种温度下的容量",
+    "keepLogicalOrder": true,
+    "domainRationale": "自然科学、数学与统计 · 用「溶解度与析出」完成「追踪降温后析出的晶体质量」。",
+    "optionIds": [
+      "05-v3-q03-opt-1",
+      "05-v3-q03-opt-2",
+      "05-v3-q03-opt-3"
+    ],
+    "answerOptionId": "05-v3-q03-opt-1",
+    "answerEvidence": "冷却后水里还能溶着 20 克，原来的 35 克有 15 克析出。热水最多能溶的 50 克只是上限，起初并没有加到那么多。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q03-opt-2",
+        "error": "用冷水里仍溶解的 20 克作答，混淆了溶液中的量与析出量。"
+      },
+      {
+        "optionId": "05-v3-q03-opt-3",
+        "error": "直接用两个溶解上限相减，误以为热水中原有 50 克晶体。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q04",
+    "sourceId": "05-v3-q04",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "回声测距",
+    "objective": "根据往返传播时间推算距离",
+    "cognitiveOperation": "应用",
+    "context": "峡谷回声",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需判断两段相等的传播路径",
+    "keepLogicalOrder": true,
+    "domainRationale": "自然科学、数学与统计 · 用「回声测距」完成「根据往返传播时间推算距离」。",
+    "optionIds": [
+      "05-v3-q04-opt-1",
+      "05-v3-q04-opt-2",
+      "05-v3-q04-opt-3"
+    ],
+    "answerOptionId": "05-v3-q04-opt-1",
+    "answerEvidence": "半秒内声音共走过 170 米。拍手到听见回声包含去程和回程，两段等长，所以到岩壁的距离为 170 ÷ 2 = 85 米。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q04-opt-2",
+        "error": "把声音往返的总路程当成了到岩壁的单程距离。"
+      },
+      {
+        "optionId": "05-v3-q04-opt-3",
+        "error": "用声速除以往返时间再减半，混淆了速度与时间的乘除关系。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q05",
+    "sourceId": "05-v3-q05",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "食物网间接影响",
+    "objective": "推断两层取食关系传递的变化",
+    "cognitiveOperation": "解释机制",
+    "context": "简化海湾食物网",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "连续两条作用方向相反的关系",
+    "keepLogicalOrder": false,
+    "domainRationale": "自然科学、数学与统计 · 用「食物网间接影响」完成「推断两层取食关系传递的变化」。",
+    "optionIds": [
+      "05-v3-q05-opt-1",
+      "05-v3-q05-opt-3",
+      "05-v3-q05-opt-2"
+    ],
+    "answerOptionId": "05-v3-q05-opt-1",
+    "answerEvidence": "大鱼减少，小鱼被吃掉的机会随之减少。小鱼增多后会吃掉更多水藻。沿食物网逐层追踪，同一变化可以给不同层带来相反的结果。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q05-opt-2",
+        "error": "将大鱼减少直接套到小鱼数量上，颠倒了捕食者与猎物的影响方向。"
+      },
+      {
+        "optionId": "05-v3-q05-opt-3",
+        "error": "把小鱼受到的捕食压力减轻误认为水藻也会受到更少取食。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q06",
+    "sourceId": "05-v3-q06",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "地层相对年代",
+    "objective": "从切穿和覆盖关系推断事件次序",
+    "cognitiveOperation": "判断证据",
+    "context": "岩层剖面",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把两条相对时间证据拼起来",
+    "keepLogicalOrder": false,
+    "domainRationale": "自然科学、数学与统计 · 用「地层相对年代」完成「从切穿和覆盖关系推断事件次序」。",
+    "optionIds": [
+      "05-v3-q06-opt-2",
+      "05-v3-q06-opt-3",
+      "05-v3-q06-opt-1"
+    ],
+    "answerOptionId": "05-v3-q06-opt-3",
+    "answerEvidence": "裂缝切开下层，说明下层当时已存在。上层完整盖住裂缝，说明上层沉积时裂缝已经出现。把两处接触关系合起来，就能确定裂缝形成的时间范围。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q06-opt-1",
+        "error": "把裂缝排在被它切穿的岩层之前，违反了切穿关系。"
+      },
+      {
+        "optionId": "05-v3-q06-opt-2",
+        "error": "把裂缝排在覆盖层之后，忽略完整沉积物盖住了已有裂缝。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q07",
+    "sourceId": "05-v3-q07",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "中位数",
+    "objective": "找出极端记录修正后不变的统计量",
+    "cognitiveOperation": "辨认",
+    "context": "七次观星时长",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需判断中间位置是否发生变化",
+    "keepLogicalOrder": false,
+    "domainRationale": "自然科学、数学与统计 · 用「中位数」完成「找出极端记录修正后不变的统计量」。",
+    "optionIds": [
+      "05-v3-q07-opt-1",
+      "05-v3-q07-opt-3",
+      "05-v3-q07-opt-2"
+    ],
+    "answerOptionId": "05-v3-q07-opt-2",
+    "answerEvidence": "改成 30 后，最后一项仍是最大值，排在正中的第 4 项仍为 15。总时长和最大值都变小了，所以平均数和最大值减最小值得到的极差也会变小。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q07-opt-1",
+        "error": "以为极端值不会影响平均数，实际七次时长总和减少了 60 分钟。"
+      },
+      {
+        "optionId": "05-v3-q07-opt-3",
+        "error": "只注意到最小值未变，忽略了极差的另一端从 90 变为 30。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q08",
+    "sourceId": "05-v3-q08",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "条件概率",
+    "objective": "根据附加线索重建等可能样本空间",
+    "cognitiveOperation": "计算",
+    "context": "双色双面筹码",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要以可见面计数并保留同色的两个面",
+    "keepLogicalOrder": true,
+    "domainRationale": "自然科学、数学与统计 · 用「条件概率」完成「根据附加线索重建等可能样本空间」。",
+    "optionIds": [
+      "05-v3-q08-opt-1",
+      "05-v3-q08-opt-2",
+      "05-v3-q08-opt-3"
+    ],
+    "answerOptionId": "05-v3-q08-opt-3",
+    "answerEvidence": "把六个面看成六个同样可能朝上的位置。其中三个是红色，两个属于双红筹码，一个属于红蓝筹码。看到红色后，能留下的是三个面，双红筹码占了其中两个。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q08-opt-1",
+        "error": "仍按抽到双红筹码的初始概率计算，漏掉了朝上为红色的新信息。"
+      },
+      {
+        "optionId": "05-v3-q08-opt-2",
+        "error": "只数两枚可能的筹码，没考虑双红筹码有两个面能产生这条线索。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q09",
+    "sourceId": "05-v3-q09",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "等差数列",
+    "objective": "判断累积图形的项数与增量",
+    "cognitiveOperation": "应用",
+    "context": "接成长排的方形框",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "首项边数与每次新增边数不同",
+    "keepLogicalOrder": true,
+    "domainRationale": "自然科学、数学与统计 · 用「等差数列」完成「判断累积图形的项数与增量」。",
+    "optionIds": [
+      "05-v3-q09-opt-1",
+      "05-v3-q09-opt-2",
+      "05-v3-q09-opt-3"
+    ],
+    "answerOptionId": "05-v3-q09-opt-2",
+    "answerEvidence": "第一个正方形要 4 根，以后每添一个只需补 3 根。增加的次数是 9 次，所以总数为 4 + 9 × 3 = 31。按每个 3 根算会漏掉开头的边。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q09-opt-1",
+        "error": "将每次新增三根套用到第一个正方形，漏掉最外侧一根。"
+      },
+      {
+        "optionId": "05-v3-q09-opt-3",
+        "error": "按十个独立正方形计数，重复计算了九条共用边。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q10",
+    "sourceId": "05-v3-q10",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "均值与分组权重",
+    "objective": "推断两组都提高而总体下降时的比例变化",
+    "cognitiveOperation": "判断证据",
+    "context": "观测站分区记录",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要排除固定权重再确定变化方向",
+    "keepLogicalOrder": false,
+    "domainRationale": "自然科学、数学与统计 · 用「均值与分组权重」完成「推断两组都提高而总体下降时的比例变化」。",
+    "optionIds": [
+      "05-v3-q10-opt-1",
+      "05-v3-q10-opt-3",
+      "05-v3-q10-opt-2"
+    ],
+    "answerOptionId": "05-v3-q10-opt-1",
+    "answerEvidence": "若两站比例不变，合并均值就会跟着升高 1 千米。山站始终数值较高，增大它的比例只会再推高均值。只有较低的谷站占比增加得足够多，合并均值才可能下降。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q10-opt-2",
+        "error": "两站均值都增加了 1 千米，比例不变时合并均值也会增加 1 千米。"
+      },
+      {
+        "optionId": "05-v3-q10-opt-3",
+        "error": "山站本来均值就高，提高它的权重无法抵消两站均值的增长。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q11",
+    "sourceId": "05-v3-q11",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "反例",
+    "objective": "用单个反例检验全称命题",
+    "cognitiveOperation": "判断证据",
+    "context": "整数平方猜想",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要求同时满足前提并违反结论",
+    "keepLogicalOrder": true,
+    "domainRationale": "自然科学、数学与统计 · 用「反例」完成「用单个反例检验全称命题」。",
+    "optionIds": [
+      "05-v3-q11-opt-1",
+      "05-v3-q11-opt-2",
+      "05-v3-q11-opt-3"
+    ],
+    "answerOptionId": "05-v3-q11-opt-3",
+    "answerEvidence": "6 的平方是 36，能被 4 整除，但 6 本身不能。找反例时，先让前提成立，再看结论是否落空。3 的平方不满足前提，4 则同时满足两项条件。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q11-opt-1",
+        "error": "3 的平方为 9，不能被 4 整除，因此没有通过前提检验。"
+      },
+      {
+        "optionId": "05-v3-q11-opt-2",
+        "error": "4 和它的平方都能被 4 整除，提供的是符合猜想的例子。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "05-v3-q12",
+    "sourceId": "05-v3-q12",
+    "changeType": "new",
+    "subject": "05",
+    "concept": "周期与相位",
+    "objective": "找出具有不同起点的两个周期的首次重合",
+    "cognitiveOperation": "预测",
+    "context": "两个变星的简化亮度模型",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "不能直接套用共同周期",
+    "keepLogicalOrder": true,
+    "domainRationale": "自然科学、数学与统计 · 用「周期与相位」完成「找出具有不同起点的两个周期的首次重合」。",
+    "optionIds": [
+      "05-v3-q12-opt-1",
+      "05-v3-q12-opt-2",
+      "05-v3-q12-opt-3"
+    ],
+    "answerOptionId": "05-v3-q12-opt-2",
+    "answerEvidence": "甲星的高峰在第 2、8、14、20 天，乙星的高峰在第 4、12、20 天。两串记录第一次在第 20 天重合。周期的最小公倍数 24 天给出的是两次重合的间隔。",
+    "distractors": [
+      {
+        "optionId": "05-v3-q12-opt-1",
+        "error": "第 12 天是乙星的高峰，但忽略甲星从第 2 天起算才会选中这一天。"
+      },
+      {
+        "optionId": "05-v3-q12-opt-3",
+        "error": "把两个周期的最小公倍数当作首次重合时间，忽略了各自起点。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q01",
+    "sourceId": "06-v3-q01",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "无损压缩",
+    "objective": "选择适合连续重复编码的数据",
+    "cognitiveOperation": "比较",
+    "context": "像素条纹存档",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "看连续段数而非颜色数",
+    "keepLogicalOrder": false,
+    "domainRationale": "信息与通信技术 · 用「无损压缩」完成「选择适合连续重复编码的数据」。",
+    "optionIds": [
+      "06-v3-q01-opt-2",
+      "06-v3-q01-opt-3",
+      "06-v3-q01-opt-1"
+    ],
+    "answerOptionId": "06-v3-q01-opt-1",
+    "answerEvidence": "连续段越少，所需记录就越少。第一行只用两条，记下黑色 4 个和白色 4 个就能还原。第二行开头和结尾虽同色，却被白色隔开，要分开记。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q01-opt-2",
+        "error": "把首尾相同颜色合并，忽略它们之间隔着不同颜色的像素。"
+      },
+      {
+        "optionId": "06-v3-q01-opt-3",
+        "error": "看到两个相同图案就按图案重复编码，题中只能合并相邻同色像素。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q02",
+    "sourceId": "06-v3-q02",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "位数与状态数",
+    "objective": "为多个状态选择足够的最短固定编码",
+    "cognitiveOperation": "计算",
+    "context": "导览器状态灯",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需计入空闲状态再找容量下界",
+    "keepLogicalOrder": true,
+    "domainRationale": "信息与通信技术 · 用「位数与状态数」完成「为多个状态选择足够的最短固定编码」。",
+    "optionIds": [
+      "06-v3-q02-opt-1",
+      "06-v3-q02-opt-2",
+      "06-v3-q02-opt-3"
+    ],
+    "answerOptionId": "06-v3-q02-opt-2",
+    "answerEvidence": "八个展厅加一个空闲状态，共需九种编码。三位有 2 × 2 × 2 = 8 种组合，再加一位就有 16 种。空闲状态也能用这 16 种组合中的一种表示。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q02-opt-1",
+        "error": "三位刚好能表示八个展厅，没有空余编码留给展厅外的状态。"
+      },
+      {
+        "optionId": "06-v3-q02-opt-3",
+        "error": "算出四位能覆盖九种状态后，又为已经计入的展厅外状态多留了一位。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q03",
+    "sourceId": "06-v3-q03",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "循环与累加器",
+    "objective": "跟踪循环中依次覆盖的变量",
+    "cognitiveOperation": "预测",
+    "context": "逐步变化的动画步长",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要区分更新前后的变量值",
+    "keepLogicalOrder": true,
+    "domainRationale": "信息与通信技术 · 用「循环与累加器」完成「跟踪循环中依次覆盖的变量」。",
+    "optionIds": [
+      "06-v3-q03-opt-1",
+      "06-v3-q03-opt-2",
+      "06-v3-q03-opt-3"
+    ],
+    "answerOptionId": "06-v3-q03-opt-3",
+    "answerEvidence": "三帧使用的步长依次为 2、3、4，所以位置依次变成 2、5、9。程序里两条更新指令的顺序会影响结果，先移动再增大步长才会走到 6。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q03-opt-1",
+        "error": "把初始步长当作固定步长，三帧只各移动了一个单位。"
+      },
+      {
+        "optionId": "06-v3-q03-opt-2",
+        "error": "按照先移动后更新的顺序累加了 1、2、3，颠倒了指令顺序。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q04",
+    "sourceId": "06-v3-q04",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "边界测试",
+    "objective": "选出能区分两个相邻阈值实现的输入",
+    "cognitiveOperation": "应用",
+    "context": "图片导入宽度限制",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "定位两个规则唯一不同的端点",
+    "keepLogicalOrder": true,
+    "domainRationale": "信息与通信技术 · 用「边界测试」完成「选出能区分两个相邻阈值实现的输入」。",
+    "optionIds": [
+      "06-v3-q04-opt-1",
+      "06-v3-q04-opt-2",
+      "06-v3-q04-opt-3"
+    ],
+    "answerOptionId": "06-v3-q04-opt-2",
+    "answerEvidence": "低于上限，两种写法都接受。超过上限，两种写法都拒绝。恰好等于 1024 时，包含边界的规则会接受，严格小于的规则会拒绝。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q04-opt-1",
+        "error": "选择了边界内的相邻值，两种实现都会接受。"
+      },
+      {
+        "optionId": "06-v3-q04-opt-3",
+        "error": "选择了越界的相邻值，两种实现都会拒绝。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q05",
+    "sourceId": "06-v3-q05",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "数据表连接",
+    "objective": "解释为什么关联后总数被放大",
+    "cognitiveOperation": "解释机制",
+    "context": "书目与标签表",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分主记录条数和匹配行数",
+    "keepLogicalOrder": false,
+    "domainRationale": "信息与通信技术 · 用「数据表连接」完成「解释为什么关联后总数被放大」。",
+    "optionIds": [
+      "06-v3-q05-opt-1",
+      "06-v3-q05-opt-2",
+      "06-v3-q05-opt-3"
+    ],
+    "answerOptionId": "06-v3-q05-opt-3",
+    "answerEvidence": "先确定一行代表什么。配对后的一行代表书与标签的一次匹配，《潮汐》的 4 册只能计一次。要按书号辨认同一本书，因为两本不同的书也可能恰好各有 4 册。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q05-opt-1",
+        "error": "只按册数去重会把恰好有相同册数的不同书目也合并。"
+      },
+      {
+        "optionId": "06-v3-q05-opt-2",
+        "error": "按标签分组后相加会让有多个标签的书重复贡献同一批册数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q06",
+    "sourceId": "06-v3-q06",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "并发更新",
+    "objective": "找出两次保存后丢失的修改",
+    "cognitiveOperation": "预测",
+    "context": "协作编辑整页覆盖",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "看写入顺序和读取快照",
+    "keepLogicalOrder": false,
+    "domainRationale": "信息与通信技术 · 用「并发更新」完成「找出两次保存后丢失的修改」。",
+    "optionIds": [
+      "06-v3-q06-opt-1",
+      "06-v3-q06-opt-2",
+      "06-v3-q06-opt-3"
+    ],
+    "answerOptionId": "06-v3-q06-opt-1",
+    "answerEvidence": "乙打开的是白底版本，改标题并没有改变本地的底色。最后一次保存连白底一起写回，甲的蓝底就丢了。若系统只合并改过的字段，结果才会保留两人的修改。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q06-opt-2",
+        "error": "假定系统只合并改过的字段，与整张覆盖的保存方式不符。"
+      },
+      {
+        "optionId": "06-v3-q06-opt-3",
+        "error": "停留在甲保存后的版本，忽略了乙后来提交的完整副本。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q07",
+    "sourceId": "06-v3-q07",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "缓存失效",
+    "objective": "在已知缓存键规则下选取精准刷新办法",
+    "cognitiveOperation": "应用",
+    "context": "展馆电子导览图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分内容变化与请求标识变化",
+    "keepLogicalOrder": false,
+    "domainRationale": "信息与通信技术 · 用「缓存失效」完成「在已知缓存键规则下选取精准刷新办法」。",
+    "optionIds": [
+      "06-v3-q07-opt-3",
+      "06-v3-q07-opt-2",
+      "06-v3-q07-opt-1"
+    ],
+    "answerOptionId": "06-v3-q07-opt-3",
+    "answerEvidence": "平板先按网址找本地副本。换一个没用过的版本号，就会发出新请求并取得新版地图。说明文字和服务器里的图片尺寸都不会改变平板查找旧图时用的网址。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q07-opt-1",
+        "error": "修改文字说明不会改变图片缓存使用的网址。"
+      },
+      {
+        "optionId": "06-v3-q07-opt-2",
+        "error": "只改服务器上的文件，平板仍会按原网址命中当天的旧副本。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q08",
+    "sourceId": "06-v3-q08",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "分组重组",
+    "objective": "利用序号判断缺失片段",
+    "cognitiveOperation": "判断证据",
+    "context": "分段传输的语音明信片",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "去重并忽略到达次序",
+    "keepLogicalOrder": true,
+    "domainRationale": "信息与通信技术 · 用「分组重组」完成「利用序号判断缺失片段」。",
+    "optionIds": [
+      "06-v3-q08-opt-1",
+      "06-v3-q08-opt-2",
+      "06-v3-q08-opt-3"
+    ],
+    "answerOptionId": "06-v3-q08-opt-2",
+    "answerEvidence": "收到五次不代表收到五个不同片段。按编号去重后只有 1、2、4、5，缺的是第 3 段。到达次序决定先收到什么，编号决定它放在录音的哪里。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q08-opt-1",
+        "error": "第 2 段虽然迟到，但已在第三次到达时收到。"
+      },
+      {
+        "optionId": "06-v3-q08-opt-3",
+        "error": "把重复收到的第 4 段误当成需要补取的片段。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q09",
+    "sourceId": "06-v3-q09",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "依赖图",
+    "objective": "找出能够解除循环等待的改动",
+    "cognitiveOperation": "应用",
+    "context": "应用组件的初始化",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要追踪依赖方向并检验剩余关系",
+    "keepLogicalOrder": false,
+    "domainRationale": "信息与通信技术 · 用「依赖图」完成「找出能够解除循环等待的改动」。",
+    "optionIds": [
+      "06-v3-q09-opt-1",
+      "06-v3-q09-opt-2",
+      "06-v3-q09-opt-3"
+    ],
+    "answerOptionId": "06-v3-q09-opt-1",
+    "answerEvidence": "主题先启动，字体、画布、工具栏就能依次启动。单独放行工具栏不会解除其余三个组件的相互等待。让画布改等主题则会让画布和主题互相等。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q09-opt-2",
+        "error": "只解除了循环之外的工具栏依赖，画布、字体和主题仍相互等待。"
+      },
+      {
+        "optionId": "06-v3-q09-opt-3",
+        "error": "改动后画布等主题且主题等画布，形成了更短的循环。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q10",
+    "sourceId": "06-v3-q10",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "相对路径",
+    "objective": "按文件位置变化推导新的引用",
+    "cognitiveOperation": "迁移",
+    "context": "离线相册搬动页面",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "以页面所在目录为起点逐级解析",
+    "keepLogicalOrder": true,
+    "domainRationale": "信息与通信技术 · 用「相对路径」完成「按文件位置变化推导新的引用」。",
+    "optionIds": [
+      "06-v3-q10-opt-1",
+      "06-v3-q10-opt-2",
+      "06-v3-q10-opt-3"
+    ],
+    "answerOptionId": "06-v3-q10-opt-3",
+    "answerEvidence": "网页现在位于 pages/trips。第一次返回上一级到 pages，第二次才回到根目录。接下来进入 images，就能找到 lake.jpg。路径的起点随引用它的网页一起移动。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q10-opt-1",
+        "error": "直接进入 images 会从 trips 内部查找，并未退回根目录。"
+      },
+      {
+        "optionId": "06-v3-q10-opt-2",
+        "error": "只退一级停在 pages，继续用了网页移动前的旧路径。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q11",
+    "sourceId": "06-v3-q11",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "字段类型",
+    "objective": "选择能保留标识符信息的数据类型",
+    "cognitiveOperation": "辨认",
+    "context": "图书架位码入库",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "必须区分值相等与写法相同",
+    "keepLogicalOrder": false,
+    "domainRationale": "信息与通信技术 · 用「字段类型」完成「选择能保留标识符信息的数据类型」。",
+    "optionIds": [
+      "06-v3-q11-opt-1",
+      "06-v3-q11-opt-2",
+      "06-v3-q11-opt-3"
+    ],
+    "answerOptionId": "06-v3-q11-opt-1",
+    "answerEvidence": "原样存为文本能保留每一个零。转成整数后两个值都变成 7，再统一补零或加前缀，也没有信息能还原原本各有几个零。编号的写法有时就是数据的一部分。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q11-opt-2",
+        "error": "转为整数后两个编号都是 7，统一补到三位会把它们都显示成 007。"
+      },
+      {
+        "optionId": "06-v3-q11-opt-3",
+        "error": "统一前缀不能恢复导入整数时丢掉的前导零个数。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "06-v3-q12",
+    "sourceId": "06-v3-q12",
+    "changeType": "new",
+    "subject": "06",
+    "concept": "抽样与混叠",
+    "objective": "根据离散观测限定可知的运动",
+    "cognitiveOperation": "判断证据",
+    "context": "转盘定时拍照",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要考虑相邻帧之间未记录的整圈",
+    "keepLogicalOrder": true,
+    "domainRationale": "信息与通信技术 · 用「抽样与混叠」完成「根据离散观测限定可知的运动」。",
+    "optionIds": [
+      "06-v3-q12-opt-1",
+      "06-v3-q12-opt-2",
+      "06-v3-q12-opt-3"
+    ],
+    "answerOptionId": "06-v3-q12-opt-2",
+    "answerEvidence": "相邻照片中的标记方向相同，说明每秒都恰好转过整数圈。符合速度范围的只有每秒 1 圈和 2 圈。离散的照片留下了位置，却不能区分两次拍照之间完整经过几圈。",
+    "distractors": [
+      {
+        "optionId": "06-v3-q12-opt-1",
+        "error": "每秒半圈会让标记在相邻照片中一上一下，无法始终朝上。"
+      },
+      {
+        "optionId": "06-v3-q12-opt-3",
+        "error": "每秒一圈半会多出半圈，下一张照片里的标记会朝下。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q01",
+    "sourceId": "07-v3-q01",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "齿轮传动方向",
+    "objective": "预测增加中间轮后的转向与转速",
+    "cognitiveOperation": "预测",
+    "context": "手摇机械剧场",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分啮合次数与齿数比",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「齿轮传动方向」完成「预测增加中间轮后的转向与转速」。",
+    "optionIds": [
+      "07-v3-q01-opt-3",
+      "07-v3-q01-opt-2",
+      "07-v3-q01-opt-1"
+    ],
+    "answerOptionId": "07-v3-q01-opt-3",
+    "answerEvidence": "方向反转两次，末轮和首轮同向。首轮每分钟带过 120 个齿，中间轮转 5 圈就能带过 120 个齿，末轮齿数减半，需要转回 10 圈。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q01-opt-1",
+        "error": "只考虑了一次方向反转，忽略了首轮到末轮之间有两次啮合。"
+      },
+      {
+        "optionId": "07-v3-q01-opt-2",
+        "error": "算到中间轮的转速就停住了，忽略末轮的齿数又减半。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q02",
+    "sourceId": "07-v3-q02",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "热胀间隙",
+    "objective": "计算两侧共同变形后的接缝宽度",
+    "cognitiveOperation": "计算",
+    "context": "拼接式陈列轨道",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "每段只有一端向缝内移动",
+    "keepLogicalOrder": true,
+    "domainRationale": "工程、制造与建筑 · 用「热胀间隙」完成「计算两侧共同变形后的接缝宽度」。",
+    "optionIds": [
+      "07-v3-q02-opt-1",
+      "07-v3-q02-opt-2",
+      "07-v3-q02-opt-3"
+    ],
+    "answerOptionId": "07-v3-q02-opt-1",
+    "answerEvidence": "外端固定，两段轨道的伸长量都会挤进中间的缝。左边占去 2 毫米，右边也占去 2 毫米，所以剩下 10 − 2 − 2 = 6 毫米。判断接缝变化要看每段的固定点在哪里。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q02-opt-2",
+        "error": "仅扣掉了一侧的伸长量，漏掉另一侧也向缝内移动。"
+      },
+      {
+        "optionId": "07-v3-q02-opt-3",
+        "error": "把轨道伸长误当成缝加宽，还只算了一段轨道的变化。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q03",
+    "sourceId": "07-v3-q03",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "尺寸公差",
+    "objective": "判断任意组合下的最小装配间隙",
+    "cognitiveOperation": "比较",
+    "context": "抽屉与框架配合",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "最不利尺寸分别取两个范围的不同端点",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「尺寸公差」完成「判断任意组合下的最小装配间隙」。",
+    "optionIds": [
+      "07-v3-q03-opt-3",
+      "07-v3-q03-opt-2",
+      "07-v3-q03-opt-1"
+    ],
+    "answerOptionId": "07-v3-q03-opt-3",
+    "answerEvidence": "间隙是两个宽度的差。要让差最小，取最窄的框配最宽的抽屉，合计只剩 1 毫米。两个宽度同时取最大值或同时取最小值，都会算出 3 毫米，掩盖最紧的配合。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q03-opt-1",
+        "error": "选了最大外宽的抽屉却同时放宽了框，仍有 3 毫米间隙。"
+      },
+      {
+        "optionId": "07-v3-q03-opt-2",
+        "error": "框虽然最窄，抽屉也最窄，留下的 3 毫米不是最小间隙。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q04",
+    "sourceId": "07-v3-q04",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "过程测量偏差",
+    "objective": "从标准件的重复检测分辨偏差与离散",
+    "cognitiveOperation": "判断证据",
+    "context": "切纸机量尺校对",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要把读数集中程度和偏离基准分开",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「过程测量偏差」完成「从标准件的重复检测分辨偏差与离散」。",
+    "optionIds": [
+      "07-v3-q04-opt-1",
+      "07-v3-q04-opt-2",
+      "07-v3-q04-opt-3"
+    ],
+    "answerOptionId": "07-v3-q04-opt-2",
+    "answerEvidence": "最大和最小读数只差 0.1 毫米，重复性达标。但所有读数都比标准长了至少 2 毫米，平均起来仍偏高。多测几次能看出读数是否稳定，也要用已知标准检查偏差。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q04-opt-1",
+        "error": "把三次结果彼此接近误认为它们也接近真实长度。"
+      },
+      {
+        "optionId": "07-v3-q04-opt-3",
+        "error": "把偏离标准值的程度当作读数之间的跨度，调换了评价依据。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q05",
+    "sourceId": "07-v3-q05",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "一次合格率",
+    "objective": "从返修记录计算首次通过比例",
+    "cognitiveOperation": "计算",
+    "context": "陶杯烧制检验",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "排除返工后才合格的产品",
+    "keepLogicalOrder": true,
+    "domainRationale": "工程、制造与建筑 · 用「一次合格率」完成「从返修记录计算首次通过比例」。",
+    "optionIds": [
+      "07-v3-q05-opt-1",
+      "07-v3-q05-opt-2",
+      "07-v3-q05-opt-3"
+    ],
+    "answerOptionId": "07-v3-q05-opt-1",
+    "answerEvidence": "一次合格率要保留最初送检的整批作为分母，分子只数首次就合格的 80 只。返修成功使最终可用的比例升到 95%，但不会改变首轮结果。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q05-opt-2",
+        "error": "把返修后才合格的 15 只计入了首次通过的数量。"
+      },
+      {
+        "optionId": "07-v3-q05-opt-3",
+        "error": "把首次通过的 80 只当成整个送检批次，排除了所有首检未通过的杯子。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q06",
+    "sourceId": "07-v3-q06",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "力矩平衡",
+    "objective": "用作用力与力臂的关系配平横杆",
+    "cognitiveOperation": "应用",
+    "context": "悬挂式展品",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要把总力和转动效果区分开",
+    "keepLogicalOrder": true,
+    "domainRationale": "工程、制造与建筑 · 用「力矩平衡」完成「用作用力与力臂的关系配平横杆」。",
+    "optionIds": [
+      "07-v3-q06-opt-1",
+      "07-v3-q06-opt-2",
+      "07-v3-q06-opt-3"
+    ],
+    "answerOptionId": "07-v3-q06-opt-2",
+    "answerEvidence": "左侧的转动效果为 4 × 30 = 120 牛顿厘米。右侧的拉力较大，用较短的距离就能平衡。120 ÷ 6 = 20 厘米。拉力与距离的乘积叫作力矩。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q06-opt-1",
+        "error": "把拉力增加一半误当成距离应缩短一半，乘积只剩 90 牛顿厘米。"
+      },
+      {
+        "optionId": "07-v3-q06-opt-3",
+        "error": "按拉力增加的比例放大距离，使两侧转动效果的差距更大。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q07",
+    "sourceId": "07-v3-q07",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "排水坡度",
+    "objective": "用两端高程差判断坡向和坡度",
+    "cognitiveOperation": "应用",
+    "context": "模型庭院水槽",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "同时检查方向和单位换算",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「排水坡度」完成「用两端高程差判断坡向和坡度」。",
+    "optionIds": [
+      "07-v3-q07-opt-1",
+      "07-v3-q07-opt-3",
+      "07-v3-q07-opt-2"
+    ],
+    "answerOptionId": "07-v3-q07-opt-3",
+    "answerEvidence": "甲端比乙端高 4 厘米，所以向乙端下降。把水平距离也换成厘米，4 ÷ 200 = 0.02，也就是 2%。高差相同的水槽，水平距离越长，坡度越小。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q07-opt-1",
+        "error": "高差比例算对了，却把较高的甲端当作下坡方向。"
+      },
+      {
+        "optionId": "07-v3-q07-opt-2",
+        "error": "把 4 厘米高差直接写成 4%，漏掉了 2 米的水平距离。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q08",
+    "sourceId": "07-v3-q08",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "热桥",
+    "objective": "找出绕过连续保温层的传热路径",
+    "cognitiveOperation": "解释机制",
+    "context": "保温陈列箱剖面",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要识别接通两面的材料路径",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「热桥」完成「找出绕过连续保温层的传热路径」。",
+    "optionIds": [
+      "07-v3-q08-opt-3",
+      "07-v3-q08-opt-2",
+      "07-v3-q08-opt-1"
+    ],
+    "answerOptionId": "07-v3-q08-opt-1",
+    "answerEvidence": "贯穿杆把两壁直接连起来，热量可以沿金属绕过泡沫的隔热作用。这类局部传热更容易的通道叫热桥。另两种装法都还需要经过泡沫才能传到内壁。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q08-opt-2",
+        "error": "两片金属之间还有泡沫，不能构成从外壁通到内壁的连续金属路径。"
+      },
+      {
+        "optionId": "07-v3-q08-opt-3",
+        "error": "金属条虽然连续，却只沿着外壁延伸，没有接到内壁。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q09",
+    "sourceId": "07-v3-q09",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "空间邻接",
+    "objective": "从平面连接关系判断功能分区",
+    "cognitiveOperation": "迁移",
+    "context": "小剧场后台动线",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须同时考虑直接通达和隔离",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「空间邻接」完成「从平面连接关系判断功能分区」。",
+    "optionIds": [
+      "07-v3-q09-opt-2",
+      "07-v3-q09-opt-3",
+      "07-v3-q09-opt-1"
+    ],
+    "answerOptionId": "07-v3-q09-opt-1",
+    "answerEvidence": "只有中间的房间能直接通往另外两间。把舞台放在中间，两端的人都能一步进舞台，同时两端之间也没有直通门。画平面草图时，可以先数每个空间需要几条直接连接。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q09-opt-2",
+        "error": "化妆间居中时，候场间不能直接上台，还会和化妆间直通。"
+      },
+      {
+        "optionId": "07-v3-q09-opt-3",
+        "error": "候场间居中时，化妆间上台必须经过候场间，不符合直接通达要求。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q10",
+    "sourceId": "07-v3-q10",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "裁切损耗",
+    "objective": "把锯缝计入实际下料方案",
+    "cognitiveOperation": "计算",
+    "context": "展示架木条裁切",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需分辨切口数和成品数以及余料",
+    "keepLogicalOrder": true,
+    "domainRationale": "工程、制造与建筑 · 用「裁切损耗」完成「把锯缝计入实际下料方案」。",
+    "optionIds": [
+      "07-v3-q10-opt-1",
+      "07-v3-q10-opt-2",
+      "07-v3-q10-opt-3"
+    ],
+    "answerOptionId": "07-v3-q10-opt-2",
+    "answerEvidence": "四段成品共长 1000 毫米。原来的两端都能用，四段之间只需切三刀，三道锯缝带走 6 毫米。下料时应按实际切口数计损耗。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q10-opt-1",
+        "error": "只把四段成品长度相加，遗漏了锯片切走的材料。"
+      },
+      {
+        "optionId": "07-v3-q10-opt-3",
+        "error": "按每段切一刀计算，却没有利用原木条两端已经修齐的条件。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q11",
+    "sourceId": "07-v3-q11",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "装配防错",
+    "objective": "找出从几何上排除反装的结构",
+    "cognitiveOperation": "比较",
+    "context": "印章盒可换字板",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需判断旋转后定位特征是否仍重合",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「装配防错」完成「找出从几何上排除反装的结构」。",
+    "optionIds": [
+      "07-v3-q11-opt-1",
+      "07-v3-q11-opt-3",
+      "07-v3-q11-opt-2"
+    ],
+    "answerOptionId": "07-v3-q11-opt-2",
+    "answerEvidence": "转半圈时，偏心孔会跑到中心另一侧，无法套住原位的定位柱。中心圆孔和中心长方孔转半圈后都能重合。防反装时要检查错误方向下的形状和位置是否仍然对得上。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q11-opt-1",
+        "error": "中心圆孔在半圈旋转后位置和轮廓都不变，仍可装反。"
+      },
+      {
+        "optionId": "07-v3-q11-opt-3",
+        "error": "把长方形不能与自身转四分之一圈后重合误用于半圈旋转。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "07-v3-q12",
+    "sourceId": "07-v3-q12",
+    "changeType": "new",
+    "subject": "07",
+    "concept": "关键路径",
+    "objective": "判断缩短哪道工序能提前项目完工",
+    "cognitiveOperation": "应用",
+    "context": "展台并行施工计划",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "平行分支在会合前取较晚时间",
+    "keepLogicalOrder": false,
+    "domainRationale": "工程、制造与建筑 · 用「关键路径」完成「判断缩短哪道工序能提前项目完工」。",
+    "optionIds": [
+      "07-v3-q12-opt-2",
+      "07-v3-q12-opt-1",
+      "07-v3-q12-opt-3"
+    ],
+    "answerOptionId": "07-v3-q12-opt-3",
+    "answerEvidence": "原计划要等较慢的背景墙做完，再加 3 天布展，一共 10 天。加快地板仍得等墙。加快布展能缩到 9 天，背景墙改用 5 天则总共只需 8 天。并行工序会合前要看哪条路径决定开工时间。",
+    "distractors": [
+      {
+        "optionId": "07-v3-q12-opt-1",
+        "error": "按单项省时最多选择地板，忽略缩短这条较短分支后仍需等墙。"
+      },
+      {
+        "optionId": "07-v3-q12-opt-2",
+        "error": "布展缩短一天确实能提前完工，但总工期仍比缩短背景墙的方案多一天。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q01",
+    "sourceId": "08-v3-q01",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "商品果产量",
+    "objective": "比较分级后可交货的果品数量",
+    "cognitiveOperation": "比较",
+    "context": "梨园分级收购",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把两块果园的采收量和达标比例配对。",
+    "keepLogicalOrder": false,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「商品果产量」完成「比较分级后可交货的果品数量」。",
+    "optionIds": [
+      "08-v3-q01-opt-2",
+      "08-v3-q01-opt-1",
+      "08-v3-q01-opt-3"
+    ],
+    "answerOptionId": "08-v3-q01-opt-2",
+    "answerEvidence": "东园能交12 × 3/4 = 9吨，西园能交10 × 9/10 = 9吨。估计能交多少货，采收量和达标率缺一不可。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q01-opt-1",
+        "error": "只看采收总量会漏掉东园未达标的四分之一。"
+      },
+      {
+        "optionId": "08-v3-q01-opt-3",
+        "error": "西园的达标率较高，但它的采收总量较小。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q02",
+    "sourceId": "08-v3-q02",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "农产品批次追溯",
+    "objective": "沿混装和分装记录核对产地声明",
+    "cognitiveOperation": "判断证据",
+    "context": "茶叶合作社分装",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需穿过两级批次记录识别混入的另一产地。",
+    "keepLogicalOrder": false,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「农产品批次追溯」完成「沿混装和分装记录核对产地声明」。",
+    "optionIds": [
+      "08-v3-q02-opt-3",
+      "08-v3-q02-opt-2",
+      "08-v3-q02-opt-1"
+    ],
+    "answerOptionId": "08-v3-q02-opt-3",
+    "answerEvidence": "追溯产地要沿每条进货记录往回查。两种盒装茶都用过混合批次，只有散装柜的茶能全部追到南坡。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q02-opt-1",
+        "error": "松纹盒和竹纹盒都用了混合批次，单看松纹盒还会误把北坡茶算入。"
+      },
+      {
+        "optionId": "08-v3-q02-opt-2",
+        "error": "竹纹盒也取用了混合批次，追加南坡茶不能证明整盒来自南坡。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q03",
+    "sourceId": "08-v3-q03",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "林地连通性",
+    "objective": "选择让指定动物能到达最多林地的新廊道",
+    "cognitiveOperation": "应用",
+    "context": "断开的林间通道",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要追踪连通后的整组林地，不能只数直接相邻地块。",
+    "keepLogicalOrder": false,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「林地连通性」完成「选择让指定动物能到达最多林地的新廊道」。",
+    "optionIds": [
+      "08-v3-q03-opt-1",
+      "08-v3-q03-opt-2",
+      "08-v3-q03-opt-3"
+    ],
+    "answerOptionId": "08-v3-q03-opt-1",
+    "answerEvidence": "松林、柳林和竹林本来就连在一起。把竹林接到杉林，动物还能经杉林到桦林，一条通道多连上两片林地。新路的价值取决于另一端还通向哪里。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q03-opt-2",
+        "error": "松林与竹林已经通过柳林相通，加直达路只能缩短路程。"
+      },
+      {
+        "optionId": "08-v3-q03-opt-3",
+        "error": "连到孤立的枫林只能多到一块林地。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q04",
+    "sourceId": "08-v3-q04",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "灌溉的边际产出",
+    "objective": "依据每轮额外收成安排有限灌溉次数",
+    "cognitiveOperation": "应用",
+    "context": "两畦蔬菜分配水量",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需区分追加收益和累计收益，并比较多种用水组合。",
+    "keepLogicalOrder": true,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「灌溉的边际产出」完成「依据每轮额外收成安排有限灌溉次数」。",
+    "optionIds": [
+      "08-v3-q04-opt-1",
+      "08-v3-q04-opt-2",
+      "08-v3-q04-opt-3"
+    ],
+    "answerOptionId": "08-v3-q04-opt-3",
+    "answerEvidence": "西畦第一份水能多收9筐，第二份却只能多收4筐。东畦的三份水各自都比这4筐划算。给东畦三份、西畦一份，共增收7 + 6 + 5 + 9 = 27筐。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q04-opt-1",
+        "error": "西畦第一次增收较多，后两次的增收却低于东畦后两次。"
+      },
+      {
+        "optionId": "08-v3-q04-opt-2",
+        "error": "平均分水时，西畦第二次增收4筐，少于东畦第三次的5筐。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q05",
+    "sourceId": "08-v3-q05",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "单位捕捞努力量",
+    "objective": "在出海时长不同的情况下解读渔获变化",
+    "cognitiveOperation": "判断证据",
+    "context": "同船不同航次记录",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "将两次总量换到相同的时间单位即可。",
+    "keepLogicalOrder": true,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「单位捕捞努力量」完成「在出海时长不同的情况下解读渔获变化」。",
+    "optionIds": [
+      "08-v3-q05-opt-1",
+      "08-v3-q05-opt-2",
+      "08-v3-q05-opt-3"
+    ],
+    "answerOptionId": "08-v3-q05-opt-2",
+    "answerEvidence": "两次都是每小时6筐。原始记录多了12筐，也多了2小时的捕鱼时间。这个比值衡量的是这两次作业的渔获效率，单凭它还推不出海里有多少鱼。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q05-opt-1",
+        "error": "第二次的总渔获增加了20%，但实际作业时间也增加了20%。"
+      },
+      {
+        "optionId": "08-v3-q05-opt-3",
+        "error": "只把第二次较长的作业时间代入分母，漏掉了渔获量的增加。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q06",
+    "sourceId": "08-v3-q06",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "轮牧休牧期",
+    "objective": "按完整休牧日推算最早回牧日期",
+    "cognitiveOperation": "预测",
+    "context": "羊群轮换草场",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需要把首尾放牧日和中间的休牧日分开。",
+    "keepLogicalOrder": true,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「轮牧休牧期」完成「按完整休牧日推算最早回牧日期」。",
+    "optionIds": [
+      "08-v3-q06-opt-1",
+      "08-v3-q06-opt-2",
+      "08-v3-q06-opt-3"
+    ],
+    "answerOptionId": "08-v3-q06-opt-3",
+    "answerEvidence": "周二、周三、周四是三个完整的空场日。周一仍放过羊，周四早晨第三天还没过完。把休牧日逐个标在日历上，下一格才是回牧日。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q06-opt-1",
+        "error": "周三回牧只能让草场完整休息周二一天。"
+      },
+      {
+        "optionId": "08-v3-q06-opt-2",
+        "error": "周四早晨回牧会把尚未过完的周四也算成休牧日。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q07",
+    "sourceId": "08-v3-q07",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "林分蓄积抽样",
+    "objective": "按各林区面积推算木材总蓄积",
+    "cognitiveOperation": "计算",
+    "context": "林场分区清查",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "不同面积的林区不能直接平均单位面积估计值。",
+    "keepLogicalOrder": true,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「林分蓄积抽样」完成「按各林区面积推算木材总蓄积」。",
+    "optionIds": [
+      "08-v3-q07-opt-1",
+      "08-v3-q07-opt-2",
+      "08-v3-q07-opt-3"
+    ],
+    "answerOptionId": "08-v3-q07-opt-2",
+    "answerEvidence": "先按各自面积把每公顷的量换成整片的量。坡地有3 × 10 = 30立方米，谷地有1 × 30 = 30立方米。直接平均两种密度会把只占四分之一的谷地当成一半。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q07-opt-1",
+        "error": "直接相加两个每公顷的数值只相当于各取一公顷。"
+      },
+      {
+        "optionId": "08-v3-q07-opt-3",
+        "error": "直接平均两个单位面积估计值再乘总面积，会给小林区过大的权重。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q08",
+    "sourceId": "08-v3-q08",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "生鲜批次调度",
+    "objective": "利用分批交货期安排果蔬去向",
+    "cognitiveOperation": "应用",
+    "context": "菜箱两个交货点",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需将剩余保鲜期与到货日匹配，进仓日期只提供部分信息。",
+    "keepLogicalOrder": false,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「生鲜批次调度」完成「利用分批交货期安排果蔬去向」。",
+    "optionIds": [
+      "08-v3-q08-opt-3",
+      "08-v3-q08-opt-2",
+      "08-v3-q08-opt-1"
+    ],
+    "answerOptionId": "08-v3-q08-opt-1",
+    "answerEvidence": "蓝箱的交货期限最早，周二就是它的最后机会。随后周三交红箱，周四交绿箱。不同批次的剩余保鲜期有长有短，先入库的未必最先到期。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q08-opt-2",
+        "error": "周二先发红箱会让蓝箱错过当天的交货期限。"
+      },
+      {
+        "optionId": "08-v3-q08-opt-3",
+        "error": "把保鲜期最长的绿箱提前发完，剩下两箱都赶不上周四的要求。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q09",
+    "sourceId": "08-v3-q09",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "动物照护资源竞争",
+    "objective": "区分动物轮流占用设施与同时使用设施的证据",
+    "cognitiveOperation": "辨认",
+    "context": "马场活动区观察",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要找到能反映同一时刻被挡在外面的观察记录。",
+    "keepLogicalOrder": false,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「动物照护资源竞争」完成「区分动物轮流占用设施与同时使用设施的证据」。",
+    "optionIds": [
+      "08-v3-q09-opt-1",
+      "08-v3-q09-opt-3",
+      "08-v3-q09-opt-2"
+    ],
+    "answerOptionId": "08-v3-q09-opt-1",
+    "answerEvidence": "即使每匹马每天都能进棚，仍可能有好几匹想同时进去。把棚内是否已满和棚口有没有马等待记在同一时刻，才能看见这种争用。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q09-opt-2",
+        "error": "逐匹累计的使用时长无法显示它们是否想在同一时刻进入。"
+      },
+      {
+        "optionId": "08-v3-q09-opt-3",
+        "error": "每天有几匹马用过遮棚只能说明使用范围，无法识别同时争用。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q10",
+    "sourceId": "08-v3-q10",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "农田生态带评估",
+    "objective": "扣除参照田的同期变化估计额外变化",
+    "cognitiveOperation": "计算",
+    "context": "田埂草带与鸟类记录",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需分别求前后差再比较，并保留观测指标边界。",
+    "keepLogicalOrder": true,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「农田生态带评估」完成「扣除参照田的同期变化估计额外变化」。",
+    "optionIds": [
+      "08-v3-q10-opt-1",
+      "08-v3-q10-opt-2",
+      "08-v3-q10-opt-3"
+    ],
+    "answerOptionId": "08-v3-q10-opt-2",
+    "answerEvidence": "留草带的田多了13次，邻田也多了4次。按题设扣除两田可能共有的变化，余下13 − 4 = 9次。这里数的是来访次数，同一只鸟可以来好几次。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q10-opt-1",
+        "error": "4次是参照田自身的增加量，尚未与改造田比较。"
+      },
+      {
+        "optionId": "08-v3-q10-opt-3",
+        "error": "13次是改造田自身的增加量，尚未扣除参照田同期变化。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q11",
+    "sourceId": "08-v3-q11",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "农场副产物利用",
+    "objective": "核算有既定用途的秸秆能否转供其他用途",
+    "cognitiveOperation": "应用",
+    "context": "稻草还田与包装用料",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分同一份原料的重复申报和可用余量。",
+    "keepLogicalOrder": true,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「农场副产物利用」完成「核算有既定用途的秸秆能否转供其他用途」。",
+    "optionIds": [
+      "08-v3-q11-opt-1",
+      "08-v3-q11-opt-2",
+      "08-v3-q11-opt-3"
+    ],
+    "answerOptionId": "08-v3-q11-opt-3",
+    "answerEvidence": "先在库存里划掉已有去处的稻草。能供给作坊的只剩90 − 50 − 30 = 10捆，与订单相比还差25 − 10 = 15捆。核算副产物的新用途时要先扣除旧用途。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q11-opt-1",
+        "error": "5捆是两笔订单的数量差，无法说明现有稻草还缺多少。"
+      },
+      {
+        "optionId": "08-v3-q11-opt-2",
+        "error": "10捆是现有可用量，未与25捆的新订单比较。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "08-v3-q12",
+    "sourceId": "08-v3-q12",
+    "changeType": "new",
+    "subject": "08",
+    "concept": "林木更新的年龄结构",
+    "objective": "根据年龄分组推断下一期进入可采期的地块",
+    "cognitiveOperation": "预测",
+    "context": "林场年度更新图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要将年龄前推并排除本期已采伐的林块。",
+    "keepLogicalOrder": false,
+    "domainRationale": "农业、林业、渔业与兽医 · 用「林木更新的年龄结构」完成「根据年龄分组推断下一期进入可采期的地块」。",
+    "optionIds": [
+      "08-v3-q12-opt-3",
+      "08-v3-q12-opt-1",
+      "08-v3-q12-opt-2"
+    ],
+    "answerOptionId": "08-v3-q12-opt-1",
+    "answerEvidence": "路边林明冬刚好满20年。山顶林今冬已经采完，明冬新树只有1年。推算来年的可采林块，要先更新本期已经采掉的那一批。",
+    "distractors": [
+      {
+        "optionId": "08-v3-q12-opt-2",
+        "error": "溪边林再过一年才满19年，还未达到20年的采伐标准。"
+      },
+      {
+        "optionId": "08-v3-q12-opt-3",
+        "error": "山顶林在今年冬天已采完，明年要从补种后的新树龄算起。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q01",
+    "sourceId": "09-v3-q01",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "福利项目新增覆盖",
+    "objective": "区分首次纳入支持和已获其他支持的家庭",
+    "cognitiveOperation": "计算",
+    "context": "社区照护计划扩展",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需按新增口径剔除重复覆盖。",
+    "keepLogicalOrder": true,
+    "domainRationale": "健康与福利 · 用「福利项目新增覆盖」完成「区分首次纳入支持和已获其他支持的家庭」。",
+    "optionIds": [
+      "09-v3-q01-opt-1",
+      "09-v3-q01-opt-2",
+      "09-v3-q01-opt-3"
+    ],
+    "answerOptionId": "09-v3-q01-opt-1",
+    "answerEvidence": "24户都多了一项可用的服务。其中15户早已在社区的服务范围里，只有其余24 − 15 = 9户是首次获得支持。统计服务种类和统计覆盖家庭回答的是两个问题。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q01-opt-2",
+        "error": "15户是原本已有支持、现在又能用送餐服务的家庭。"
+      },
+      {
+        "optionId": "09-v3-q01-opt-3",
+        "error": "把24户全部算作新增会把原本已获支持的家庭重复计入。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q02",
+    "sourceId": "09-v3-q02",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "照护服务趋势图",
+    "objective": "从累计接收曲线辨别接收增量最大的时段",
+    "cognitiveOperation": "辨认",
+    "context": "日间照护登记图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "累计高度和相邻点的增量需要分开理解。",
+    "keepLogicalOrder": true,
+    "domainRationale": "健康与福利 · 用「照护服务趋势图」完成「从累计接收曲线辨别接收增量最大的时段」。",
+    "optionIds": [
+      "09-v3-q02-opt-1",
+      "09-v3-q02-opt-2",
+      "09-v3-q02-opt-3"
+    ],
+    "answerOptionId": "09-v3-q02-opt-1",
+    "answerEvidence": "沿着累计曲线看每段升了多少。三个时段依次新增15、13、8人。图线最后的位置最高，但上升最快的两小时在最前面。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q02-opt-2",
+        "error": "第二段末的累计人数较高，但这一段只新增了13人。"
+      },
+      {
+        "optionId": "09-v3-q02-opt-3",
+        "error": "最后一个点最高是因为它包括前几段的登记人数，最后一段只增加8人。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q03",
+    "sourceId": "09-v3-q03",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "康复项目完成成本",
+    "objective": "在完成标准统一时比较每位完成者的成本",
+    "cognitiveOperation": "比较",
+    "context": "两个社区康复班",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要把预算除以完成人数，报名人数容易被当成分母。",
+    "keepLogicalOrder": false,
+    "domainRationale": "健康与福利 · 用「康复项目完成成本」完成「在完成标准统一时比较每位完成者的成本」。",
+    "optionIds": [
+      "09-v3-q03-opt-2",
+      "09-v3-q03-opt-3",
+      "09-v3-q03-opt-1"
+    ],
+    "answerOptionId": "09-v3-q03-opt-2",
+    "answerEvidence": "甲班每位完成者分摊3600 ÷ 24 = 150元，乙班为3000 ÷ 20 = 150元。若用报名人数去除，算到的是每个报名名额的支出，回答不了完成课程的成本问题。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q03-opt-1",
+        "error": "甲班完成人数较多，同时总支出也较高，单看人数无法比较单位成本。"
+      },
+      {
+        "optionId": "09-v3-q03-opt-3",
+        "error": "乙班总支出较少，但达到完成标准的人也较少。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q04",
+    "sourceId": "09-v3-q04",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "按需求衡量服务公平",
+    "objective": "配置新增名额使两区覆盖率差距最小",
+    "cognitiveOperation": "应用",
+    "context": "社区喘息服务名额",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要同时考虑两个地区的资格人数和已覆盖人数。",
+    "keepLogicalOrder": true,
+    "domainRationale": "健康与福利 · 用「按需求衡量服务公平」完成「配置新增名额使两区覆盖率差距最小」。",
+    "optionIds": [
+      "09-v3-q04-opt-1",
+      "09-v3-q04-opt-2",
+      "09-v3-q04-opt-3"
+    ],
+    "answerOptionId": "09-v3-q04-opt-3",
+    "answerEvidence": "北区已覆盖40/80，也就是一半。南区还要增加10户才达到20/40，恰好也是一半。按覆盖比例衡量公平时，原有的差距会影响下一批名额该分给谁。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q04-opt-1",
+        "error": "按符合条件的家庭总数大致分配，未能补上南区原有的覆盖差距。"
+      },
+      {
+        "optionId": "09-v3-q04-opt-2",
+        "error": "各分5个名额后，北区覆盖45/80，南区仅15/40，仍有差距。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q05",
+    "sourceId": "09-v3-q05",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "失访与结果边界",
+    "objective": "用未回访人数判断服务目标能否确认达成",
+    "cognitiveOperation": "判断证据",
+    "context": "居家支持项目回访",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需分别考虑未回访家庭达标和未达标两种极端。",
+    "keepLogicalOrder": false,
+    "domainRationale": "健康与福利 · 用「失访与结果边界」完成「用未回访人数判断服务目标能否确认达成」。",
+    "optionIds": [
+      "09-v3-q05-opt-3",
+      "09-v3-q05-opt-1",
+      "09-v3-q05-opt-2"
+    ],
+    "answerOptionId": "09-v3-q05-opt-1",
+    "answerEvidence": "先把未知的12户全按一周内见到来算，达标的也只有45 + 12 = 57户。连最高可能值都低于60户，所以这一次可以确定未达标。缺少回访并不总会让结论悬而未决。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q05-opt-2",
+        "error": "即使12户未回访家庭都达标，也只能有57户达标，达不到60户。"
+      },
+      {
+        "optionId": "09-v3-q05-opt-3",
+        "error": "把已回访的68户全算作达标，混淆了接受回访和达到目标。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q06",
+    "sourceId": "09-v3-q06",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "等待时间分布",
+    "objective": "判断典型等待时间与长等待人数是否同步变化",
+    "cognitiveOperation": "比较",
+    "context": "辅助器具借用排队",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把中间顺位与超过期限的人数分开读取。",
+    "keepLogicalOrder": false,
+    "domainRationale": "健康与福利 · 用「等待时间分布」完成「判断典型等待时间与长等待人数是否同步变化」。",
+    "optionIds": [
+      "09-v3-q06-opt-2",
+      "09-v3-q06-opt-3",
+      "09-v3-q06-opt-1"
+    ],
+    "answerOptionId": "09-v3-q06-opt-3",
+    "answerEvidence": "两周排第三位的人分别等了4天和3天。超过7天的，上周只有等11天的那位，本周有等8天和9天的两位。中位数下降时，等得特别久的人仍可能变多。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q06-opt-1",
+        "error": "按顺序排在中间的等待时间由4天下降到3天，并没有变长。"
+      },
+      {
+        "optionId": "09-v3-q06-opt-2",
+        "error": "只比较两周的最长等待时间会忽略第二周多了一位等候超过7天的人。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q07",
+    "sourceId": "09-v3-q07",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "转介流失",
+    "objective": "按进入各阶段的人数判断哪一环流失比例最高",
+    "cognitiveOperation": "比较",
+    "context": "家庭支持转介",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "人数最多的流失环节未必流失比例最大。",
+    "keepLogicalOrder": true,
+    "domainRationale": "健康与福利 · 用「转介流失」完成「按进入各阶段的人数判断哪一环流失比例最高」。",
+    "optionIds": [
+      "09-v3-q07-opt-1",
+      "09-v3-q07-opt-2",
+      "09-v3-q07-opt-3"
+    ],
+    "answerOptionId": "09-v3-q07-opt-3",
+    "answerEvidence": "第一步流失40/100，第二步流失20/60，最后一步流失20/40。最后一步有一半没来，比例最高。若想知道哪个环节损失的家庭总数最多，才会选第一步。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q07-opt-1",
+        "error": "这一步流失的40户数量最多，但只占转介总数的40%。"
+      },
+      {
+        "optionId": "09-v3-q07-opt-2",
+        "error": "这一段流失20户，与最后一段一样多，但这里有60户进入该环节。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q08",
+    "sourceId": "09-v3-q08",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "服务入口的可及性",
+    "objective": "识别后续居家服务无法弥补的首次登记障碍",
+    "cognitiveOperation": "应用",
+    "context": "上门照护申请领码",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "逐步检查申请人能否在家完成每个必要环节。",
+    "keepLogicalOrder": false,
+    "domainRationale": "健康与福利 · 用「服务入口的可及性」完成「识别后续居家服务无法弥补的首次登记障碍」。",
+    "optionIds": [
+      "09-v3-q08-opt-3",
+      "09-v3-q08-opt-1",
+      "09-v3-q08-opt-2"
+    ],
+    "answerOptionId": "09-v3-q08-opt-1",
+    "answerEvidence": "居民先得拿到申请码，才用得上后面的居家服务。视频核验把领码这一步也移到家里，后面的资格审核照常进行。检查服务能否用上，要从第一步查起。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q08-opt-2",
+        "error": "增加服务站发码的时段仍要求申请人亲自到场。"
+      },
+      {
+        "optionId": "09-v3-q08-opt-3",
+        "error": "提供上门评估只能帮助已经拿到申请码的人，登记入口仍然受阻。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q09",
+    "sourceId": "09-v3-q09",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "康复目标的结果指标",
+    "objective": "从活动和结果记录中选出直接反映独立完成任务的指标",
+    "cognitiveOperation": "辨认",
+    "context": "社区康复厨房",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需把目标动作和是否依赖提示同时纳入观察。",
+    "keepLogicalOrder": false,
+    "domainRationale": "健康与福利 · 用「康复目标的结果指标」完成「从活动和结果记录中选出直接反映独立完成任务的指标」。",
+    "optionIds": [
+      "09-v3-q09-opt-3",
+      "09-v3-q09-opt-1",
+      "09-v3-q09-opt-2"
+    ],
+    "answerOptionId": "09-v3-q09-opt-2",
+    "answerEvidence": "目标同时包含完成动作和独立完成。只要给学员一次无提示的摆放机会，就能按同一标准观察这两点。出勤率和速度可以另记，它们解释不了学员是否还依赖提醒。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q09-opt-1",
+        "error": "参加练习反映参与程度，不说明能否在没有提示时独立完成。"
+      },
+      {
+        "optionId": "09-v3-q09-opt-3",
+        "error": "完成用时不能显示工作人员是否提供了提示。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q10",
+    "sourceId": "09-v3-q10",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "照护服务连续性",
+    "objective": "将连续服务天数的规则用于跨月更换机构的记录",
+    "cognitiveOperation": "应用",
+    "context": "换机构期间的短托服务",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要按实际服务日拼接两个机构的日志，区分转介与服务。",
+    "keepLogicalOrder": true,
+    "domainRationale": "健康与福利 · 用「照护服务连续性」完成「将连续服务天数的规则用于跨月更换机构的记录」。",
+    "optionIds": [
+      "09-v3-q10-opt-1",
+      "09-v3-q10-opt-2",
+      "09-v3-q10-opt-3"
+    ],
+    "answerOptionId": "09-v3-q10-opt-3",
+    "answerEvidence": "逐日看，4月30日和5月1日都没有人到场。办妥转介意味着手续完成，服务何时接上要看下一次实际到场的日期。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q10-opt-1",
+        "error": "把已经办好转介当成已经提供服务，会漏掉全部空档。"
+      },
+      {
+        "optionId": "09-v3-q10-opt-2",
+        "error": "只检查新月份的记录会漏掉上一个月末的空档。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q11",
+    "sourceId": "09-v3-q11",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "福利补助的边际变化",
+    "objective": "按补助递减规则估算多一笔收入带来的可用余额",
+    "cognitiveOperation": "计算",
+    "context": "家庭照护补助模拟",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要识别越过门槛的那部分收入才触发扣减。",
+    "keepLogicalOrder": true,
+    "domainRationale": "健康与福利 · 用「福利补助的边际变化」完成「按补助递减规则估算多一笔收入带来的可用余额」。",
+    "optionIds": [
+      "09-v3-q11-opt-1",
+      "09-v3-q11-opt-2",
+      "09-v3-q11-opt-3"
+    ],
+    "answerOptionId": "09-v3-q11-opt-2",
+    "answerEvidence": "只有60 − 20 = 40元进入扣减计算，补助减少40 ÷ 2 = 20元。新增收入和补助变化合起来，这户可多用60 − 20 = 40元。分段规则下，先找出落在扣减区间里的部分。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q11-opt-1",
+        "error": "将全部60元都按一半扣减，忽略了前20元不影响补助。"
+      },
+      {
+        "optionId": "09-v3-q11-opt-3",
+        "error": "直接把增加的收入当作可用总额增量，漏掉了补助减少的20元。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "09-v3-q12",
+    "sourceId": "09-v3-q12",
+    "changeType": "new",
+    "subject": "09",
+    "concept": "支持性决策",
+    "objective": "选择由当事人作最终选择的沟通安排",
+    "cognitiveOperation": "迁移",
+    "context": "日间活动项目选择",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "将协助表达和替人决定区分开即可。",
+    "keepLogicalOrder": false,
+    "domainRationale": "健康与福利 · 用「支持性决策」完成「选择由当事人作最终选择的沟通安排」。",
+    "optionIds": [
+      "09-v3-q12-opt-2",
+      "09-v3-q12-opt-1",
+      "09-v3-q12-opt-3"
+    ],
+    "answerOptionId": "09-v3-q12-opt-2",
+    "answerEvidence": "把安排画出来、讲清楚，可以帮助小林理解选项。由小林指图确认，才知道这次想选什么。过去的偏好可以帮助沟通，但不能替代这一次的决定。",
+    "distractors": [
+      {
+        "optionId": "09-v3-q12-opt-1",
+        "error": "照上次的选择报名可省时间，但没有确认本人这次的意愿。"
+      },
+      {
+        "optionId": "09-v3-q12-opt-3",
+        "error": "请同伴代选保留了熟悉程度，却把最终决定交给了别人。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q01",
+    "sourceId": "10-v3-q01",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "连住与可售房晚",
+    "objective": "按客人是否换房判断连续入住能否兑现",
+    "cognitiveOperation": "判断证据",
+    "context": "民宿空房日历",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要按房号跨晚核查，不能仅按每天的空房总数判断。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「连住与可售房晚」完成「按客人是否换房判断连续入住能否兑现」。",
+    "optionIds": [
+      "10-v3-q01-opt-1",
+      "10-v3-q01-opt-2",
+      "10-v3-q01-opt-3"
+    ],
+    "answerOptionId": "10-v3-q01-opt-1",
+    "answerEvidence": "花园房只在前两晚连着空，阁楼房只在后两晚连着空，海景房中间一晚有人。核对不换房的连住请求时，要逐晚找同一个房号。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q01-opt-2",
+        "error": "每天都有空房不代表至少一间房连续三晚都空着。"
+      },
+      {
+        "optionId": "10-v3-q01-opt-3",
+        "error": "把每天空着的两间房直接当作能连住三晚的两间房，忽略了房号变化。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q02",
+    "sourceId": "10-v3-q02",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "公共交通票价封顶",
+    "objective": "按换乘规则与当日上限确定最后一程扣款",
+    "cognitiveOperation": "计算",
+    "context": "城市交通卡",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要先剔除免费换乘，再核对余下可扣款金额。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「公共交通票价封顶」完成「按换乘规则与当日上限确定最后一程扣款」。",
+    "optionIds": [
+      "10-v3-q02-opt-1",
+      "10-v3-q02-opt-2",
+      "10-v3-q02-opt-3"
+    ],
+    "answerOptionId": "10-v3-q02-opt-2",
+    "answerEvidence": "前三次实际扣了5 + 0 + 5 = 10元，离当天上限只差2元。最后一程虽按单程计费，扣款也只能补到12元。核对封顶金额时看实际扣款记录。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q02-opt-1",
+        "error": "把免费换乘也计成一次收费，会误以为上车前已触及每日上限。"
+      },
+      {
+        "optionId": "10-v3-q02-opt-3",
+        "error": "直接按单程票价扣款会使当日合计超过12元。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q03",
+    "sourceId": "10-v3-q03",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "连座利用率",
+    "objective": "为单人分配保留最多连座选择的座位",
+    "cognitiveOperation": "应用",
+    "context": "演出场馆售座",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "应数能容纳整组的连续空位，不能只数剩余空座总数。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「连座利用率」完成「为单人分配保留最多连座选择的座位」。",
+    "optionIds": [
+      "10-v3-q03-opt-1",
+      "10-v3-q03-opt-2",
+      "10-v3-q03-opt-3"
+    ],
+    "answerOptionId": "10-v3-q03-opt-3",
+    "answerEvidence": "卖掉8号，余下的1至7号连成一排。四人可以从1、2、3或4号开始坐，共有四种选择。若卖掉2号或4号，空位总数一样，但可用的四连座分别只剩三种和一种。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q03-opt-1",
+        "error": "选2号后只有3至6、4至7、5至8三种四连座可选。"
+      },
+      {
+        "optionId": "10-v3-q03-opt-2",
+        "error": "选4号后只剩5至8这一种四连座可选。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q04",
+    "sourceId": "10-v3-q04",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "游客解说的参与设计",
+    "objective": "让参观者运用现场线索作出有依据的判断",
+    "cognitiveOperation": "迁移",
+    "context": "港口步行导览",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需辨别观察任务和单纯复述背景资料。",
+    "keepLogicalOrder": false,
+    "domainRationale": "服务 · 用「游客解说的参与设计」完成「让参观者运用现场线索作出有依据的判断」。",
+    "optionIds": [
+      "10-v3-q04-opt-3",
+      "10-v3-q04-opt-1",
+      "10-v3-q04-opt-2"
+    ],
+    "answerOptionId": "10-v3-q04-opt-1",
+    "answerEvidence": "让游客选地点并指出痕迹，导游才能听出他们如何把特征用在眼前的岸线上。复述名字或找到标记都能顺利完成，却未必用到了现场证据。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q04-opt-2",
+        "error": "背出码头名称可以检验记忆，却不要求根据现场线索作判断。"
+      },
+      {
+        "optionId": "10-v3-q04-opt-3",
+        "error": "按地图找到已标出的装货点属于认路，地图已经给出了结论。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q05",
+    "sourceId": "10-v3-q05",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "区间客流",
+    "objective": "依据逐站上下车人数判断可售区间",
+    "cognitiveOperation": "预测",
+    "context": "沿湖观光船",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需同时更新各航段占用量并考虑新乘客全程占位。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「区间客流」完成「依据逐站上下车人数判断可售区间」。",
+    "optionIds": [
+      "10-v3-q05-opt-1",
+      "10-v3-q05-opt-2",
+      "10-v3-q05-opt-3"
+    ],
+    "answerOptionId": "10-v3-q05-opt-3",
+    "answerEvidence": "逐段算已有乘客，第一段6人，第二段6 − 1 + 4 = 9人，第三段9 − 3 + 1 = 7人。柳湾到石桥只有一个空位，两个人都要坐到终点，只能等到石桥再上船。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q05-opt-1",
+        "error": "第一段虽有4个空位，但两人继续乘坐会占用下一段已预订的座位。"
+      },
+      {
+        "optionId": "10-v3-q05-opt-2",
+        "error": "柳湾站完成上下客后只剩1个空位，坐不下两人。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q06",
+    "sourceId": "10-v3-q06",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "体育赛事同分排序",
+    "objective": "应用小组赛同分规则确定出线队",
+    "cognitiveOperation": "应用",
+    "context": "社区球赛排名",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要按明示顺序应用比较标准，不能直接选总进球最多的队。",
+    "keepLogicalOrder": false,
+    "domainRationale": "服务 · 用「体育赛事同分排序」完成「应用小组赛同分规则确定出线队」。",
+    "optionIds": [
+      "10-v3-q06-opt-2",
+      "10-v3-q06-opt-3",
+      "10-v3-q06-opt-1"
+    ],
+    "answerOptionId": "10-v3-q06-opt-2",
+    "answerEvidence": "海星净胜2球，河岸和松林都净胜3球。此时只在后两队之间比较进球数，河岸以8球超过松林的7球。第二项规则只用来分开第一项仍相同的队。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q06-opt-1",
+        "error": "海星队进球最多，但净胜球少于另两队，第一项比较就已落后。"
+      },
+      {
+        "optionId": "10-v3-q06-opt-3",
+        "error": "松林队与河岸队净胜球相同，比较进球数时少1个。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q07",
+    "sourceId": "10-v3-q07",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "寄存物品核对",
+    "objective": "从分段记录定位首次出现错配的交接点",
+    "cognitiveOperation": "判断证据",
+    "context": "剧院衣帽间",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "对照标签与实物在相邻环节的记录即可定位。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「寄存物品核对」完成「从分段记录定位首次出现错配的交接点」。",
+    "optionIds": [
+      "10-v3-q07-opt-1",
+      "10-v3-q07-opt-2",
+      "10-v3-q07-opt-3"
+    ],
+    "answerOptionId": "10-v3-q07-opt-1",
+    "answerEvidence": "追踪同一张衣牌，17号在收衣台对应灰色，挂上衣架时已变蓝。后面的记录一直相同。沿服务流程找第一次不一致，能把核查范围缩到相邻两步。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q07-opt-2",
+        "error": "挂上衣架时17号已经对应蓝外套，错配在此以前就出现了。"
+      },
+      {
+        "optionId": "10-v3-q07-opt-3",
+        "error": "交还时沿用的配对与取衣台相同，错误并非在这个环节首次出现。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q08",
+    "sourceId": "10-v3-q08",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "餐饮备料出成率",
+    "objective": "将可用成品量反推整包采购量",
+    "cognitiveOperation": "计算",
+    "context": "宴会果盘采购",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要按可用比例反推并将采购单位向上取整。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「餐饮备料出成率」完成「将可用成品量反推整包采购量」。",
+    "optionIds": [
+      "10-v3-q08-opt-1",
+      "10-v3-q08-opt-2",
+      "10-v3-q08-opt-3"
+    ],
+    "answerOptionId": "10-v3-q08-opt-3",
+    "answerEvidence": "成品需要30 × 150 = 4500克果肉。按每箱能装盘的600克来算，需要7.5箱，采购时向上取整到8箱。计算备料量要用可用部分的重量。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q08-opt-1",
+        "error": "按整箱重量计算会把不能装盘的部分也算进成品。"
+      },
+      {
+        "optionId": "10-v3-q08-opt-2",
+        "error": "7箱只能提供4200克果肉，还差300克才够30份。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q09",
+    "sourceId": "10-v3-q09",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "服务补救的主动告知",
+    "objective": "在已知延误时保留顾客改变安排的机会",
+    "cognitiveOperation": "应用",
+    "context": "洗衣店取件延期",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需辨别顾客仍有调整余地的通知时点。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「服务补救的主动告知」完成「在已知延误时保留顾客改变安排的机会」。",
+    "optionIds": [
+      "10-v3-q09-opt-1",
+      "10-v3-q09-opt-2",
+      "10-v3-q09-opt-3"
+    ],
+    "answerOptionId": "10-v3-q09-opt-1",
+    "answerEvidence": "改派窗口在16点45分就关了。16点50分通知虽然赶在取件前，顾客已经少了一个选择。安排延误通知时，先看替代方案最晚何时还能办。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q09-opt-2",
+        "error": "16点50分虽早于原定取件时间，却已经错过改派截止时间。"
+      },
+      {
+        "optionId": "10-v3-q09-opt-3",
+        "error": "17点才通知能说明延误，但顾客已经无法改派。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q10",
+    "sourceId": "10-v3-q10",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "旅游客流的空间分散",
+    "objective": "选择减少重点区高峰拥挤且保留游客量的路线",
+    "cognitiveOperation": "比较",
+    "context": "古镇分时导览",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需跟踪替换路线后各时段的客流，而非只看移走人数。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「旅游客流的空间分散」完成「选择减少重点区高峰拥挤且保留游客量的路线」。",
+    "optionIds": [
+      "10-v3-q10-opt-1",
+      "10-v3-q10-opt-2",
+      "10-v3-q10-opt-3"
+    ],
+    "answerOptionId": "10-v3-q10-opt-2",
+    "answerEvidence": "正午至少要移走15人。上午还有20个空位，接收15人后各场为45、50、35人。傍晚只剩15个空位，转去20人就会形成新的高峰。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q10-opt-1",
+        "error": "正午还剩55人，原有高峰并未降到目标之内。"
+      },
+      {
+        "optionId": "10-v3-q10-opt-3",
+        "error": "傍晚原有35人，再加20人就达到55人，拥挤被移到下一时段。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q11",
+    "sourceId": "10-v3-q11",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "体积计费与合并托运",
+    "objective": "比较分箱和合箱两种计费结果",
+    "cognitiveOperation": "比较",
+    "context": "行李寄送柜台",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要逐件取两种重量的较大值后再合计，并与合箱比较。",
+    "keepLogicalOrder": true,
+    "domainRationale": "服务 · 用「体积计费与合并托运」完成「比较分箱和合箱两种计费结果」。",
+    "optionIds": [
+      "10-v3-q11-opt-1",
+      "10-v3-q11-opt-2",
+      "10-v3-q11-opt-3"
+    ],
+    "answerOptionId": "10-v3-q11-opt-3",
+    "answerEvidence": "分寄要逐件选较大值，小箱按7千克，大箱按9千克，共16千克。合箱后只比较一次，取14千克。计费规则作用在每件行李上，先合计再比较会算出不同的数。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q11-opt-1",
+        "error": "看到合箱的体积折算重量超过实际重量，就误以为也超过了分寄时两件的计费重量之和。"
+      },
+      {
+        "optionId": "10-v3-q11-opt-2",
+        "error": "把两箱的实际重量先相加再和体积折算重量之和比较，改变了逐件计费的规则。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  },
+  {
+    "id": "10-v3-q12",
+    "sourceId": "10-v3-q12",
+    "changeType": "new",
+    "subject": "10",
+    "concept": "首次联系解决率",
+    "objective": "从跨渠道再次求助记录判断哪些请求已一次解决",
+    "cognitiveOperation": "辨认",
+    "context": "票务咨询回访",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分同一诉求再次联系与同一顾客提出新问题。",
+    "keepLogicalOrder": false,
+    "domainRationale": "服务 · 用「首次联系解决率」完成「从跨渠道再次求助记录判断哪些请求已一次解决」。",
+    "optionIds": [
+      "10-v3-q12-opt-1",
+      "10-v3-q12-opt-2",
+      "10-v3-q12-opt-3"
+    ],
+    "answerOptionId": "10-v3-q12-opt-2",
+    "answerEvidence": "判断单位是一件诉求。改签已在线办完，第二天的停车咨询属于另一件事。换渠道继续办改签，或者由客服主动回拨办完，原诉求都跨了两次联系。",
+    "distractors": [
+      {
+        "optionId": "10-v3-q12-opt-1",
+        "error": "换到电话继续处理同一张票的改签，仍属为同一诉求再次联系。"
+      },
+      {
+        "optionId": "10-v3-q12-opt-3",
+        "error": "首次只登记了改签，后续由客服回拨完成，首次联系时没有解决。"
+      }
+    ],
+    "comparisonNote": "此任务在 v3 使用独立候选题号。旧题与具体比对以本批编辑与查重记录为准。",
+    "factSources": [],
+    "status": "editorial candidate / awaiting human tryout"
+  }
+]

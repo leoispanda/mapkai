@@ -1,0 +1,1226 @@
+[
+  {
+    "subject": "08",
+    "concept": "商品果产量",
+    "objective": "比较分级后可交货的果品数量",
+    "cognitiveOperation": "比较",
+    "context": "梨园分级收购",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把两块果园的采收量和达标比例配对。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "只看采收总量会漏掉东园未达标的四分之一。",
+      "",
+      "西园的达标率较高，但它的采收总量较小。"
+    ],
+    "zh": {
+      "question": "两座梨园只交付达到收购等级的梨。东园采了12吨，四分之三达标。西园采了10吨，十分之九达标。两园可交货的重量怎么比？",
+      "options": [
+        "东园交得多",
+        "两园一样多",
+        "西园交得多"
+      ],
+      "explanation": "东园能交12 × 3/4 = 9吨，西园能交10 × 9/10 = 9吨。估计能交多少货，采收量和达标率缺一不可。"
+    },
+    "en": {
+      "question": "Two orchards sell only pears that meet the buyer’s grade. East picked 12 tonnes and three quarters made the grade. West picked 10 tonnes and nine tenths made it. How do the weights available for delivery compare?",
+      "options": [
+        "East can deliver more",
+        "The weights are equal",
+        "West can deliver more"
+      ],
+      "explanation": "East can deliver 12 × 3/4 = 9 tonnes. West can deliver 10 × 9/10 = 9 tonnes. A larger harvest can make up for a lower share meeting the grade."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "农产品批次追溯",
+    "objective": "沿混装和分装记录核对产地声明",
+    "cognitiveOperation": "判断证据",
+    "context": "茶叶合作社分装",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需穿过两级批次记录识别混入的另一产地。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "松纹盒和竹纹盒都用了混合批次，单看松纹盒还会误把北坡茶算入。",
+      "竹纹盒也取用了混合批次，追加南坡茶不能证明整盒来自南坡。",
+      ""
+    ],
+    "zh": {
+      "question": "合作社把北坡和南坡的茶混成一批。松纹盒只装这批茶，竹纹盒装这批茶再加南坡茶，散装柜只装单独存放的南坡茶。按这些记录，哪处能标“全部来自南坡”？",
+      "options": [
+        "松纹盒",
+        "竹纹盒",
+        "散装柜"
+      ],
+      "explanation": "追溯产地要沿每条进货记录往回查。两种盒装茶都用过混合批次，只有散装柜的茶能全部追到南坡。"
+    },
+    "en": {
+      "question": "A co-op makes a blend using tea from North Hill and South Hill. The Pine box holds just the blend. The Bamboo box holds the blend plus more South Hill tea. The loose tea bin is filled only from unblended South Hill sacks. Which can be labelled “Entirely from South Hill”?",
+      "options": [
+        "Pine box",
+        "Bamboo box",
+        "Loose tea bin"
+      ],
+      "explanation": "Trace every input back to its source. Both boxes use the blend, so their records lead to both hills. Only the leaves in the loose tea bin all come from South Hill."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "林地连通性",
+    "objective": "选择让指定动物能到达最多林地的新廊道",
+    "cognitiveOperation": "应用",
+    "context": "断开的林间通道",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要追踪连通后的整组林地，不能只数直接相邻地块。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "松林与竹林已经通过柳林相通，加直达路只能缩短路程。",
+      "连到孤立的枫林只能多到一块林地。"
+    ],
+    "zh": {
+      "question": "一只动物只能沿双向林带活动。松林通柳林，柳林通竹林。另一边，杉林通桦林。枫林单独一块。除此之外没有通道。要让从松林出发的动物能到达最多的林地，应该新接哪两片林？",
+      "options": [
+        "竹林与杉林",
+        "松林与竹林",
+        "松林与枫林"
+      ],
+      "explanation": "松林、柳林和竹林本来就连在一起。把竹林接到杉林，动物还能经杉林到桦林，一条通道多连上两片林地。新路的价值取决于另一端还通向哪里。"
+    },
+    "en": {
+      "question": "An animal can move only along two-way wooded strips. Pine connects to Willow, and Willow to Bamboo. Fir connects to Birch. Maple stands alone. There are no other links. Which new strip would let an animal starting in Pine reach the most woods?",
+      "options": [
+        "Bamboo to Fir",
+        "Pine to Bamboo",
+        "Pine to Maple"
+      ],
+      "explanation": "Pine, Willow and Bamboo are already connected. A strip from Bamboo to Fir opens up both Fir and Birch. To value a new link, look at what can be reached beyond its far end."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "灌溉的边际产出",
+    "objective": "依据每轮额外收成安排有限灌溉次数",
+    "cognitiveOperation": "应用",
+    "context": "两畦蔬菜分配水量",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需区分追加收益和累计收益，并比较多种用水组合。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "西畦第一次增收较多，后两次的增收却低于东畦后两次。",
+      "平均分水时，西畦第二次增收4筐，少于东畦第三次的5筐。",
+      ""
+    ],
+    "zh": {
+      "question": "菜园有4份水，东西两畦至少各用1份。东畦第1、2、3份水分别能多收7、6、5筐菜，西畦分别多收9、4、3筐。两畦互不影响。怎样分水才能让总增收量最大？",
+      "options": [
+        "东畦1份，西畦3份",
+        "东畦2份，西畦2份",
+        "东畦3份，西畦1份"
+      ],
+      "explanation": "西畦第一份水能多收9筐，第二份却只能多收4筐。东畦的三份水各自都比这4筐划算。给东畦三份、西畦一份，共增收7 + 6 + 5 + 9 = 27筐。"
+    },
+    "en": {
+      "question": "A grower has four equal units of water. Each of two beds must get at least one. The first, second and third units add 7, 6 and 5 baskets of produce in the east bed and 9, 4 and 3 in the west bed. The beds are independent. Which split gives the biggest extra harvest?",
+      "options": [
+        "1 east, 3 west",
+        "2 east, 2 west",
+        "3 east, 1 west"
+      ],
+      "explanation": "The first unit in the west adds 9 baskets, but the second adds only 4. Each of the three units in the east adds more than 4. Three in the east and one in the west give 7 + 6 + 5 + 9 = 27 extra baskets."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "单位捕捞努力量",
+    "objective": "在出海时长不同的情况下解读渔获变化",
+    "cognitiveOperation": "判断证据",
+    "context": "同船不同航次记录",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "将两次总量换到相同的时间单位即可。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "第二次的总渔获增加了20%，但实际作业时间也增加了20%。",
+      "",
+      "只把第二次较长的作业时间代入分母，漏掉了渔获量的增加。"
+    ],
+    "zh": {
+      "question": "同一条渔船两次出海，用同样的渔具和同样大小的鱼筐。第一次实际捕鱼10小时，装满60筐。第二次捕鱼12小时，装满72筐。按每小时装满的筐数看，第二次有何变化？",
+      "options": [
+        "每小时装得更多",
+        "每小时装得一样多",
+        "每小时装得更少"
+      ],
+      "explanation": "两次都是每小时6筐。原始记录多了12筐，也多了2小时的捕鱼时间。这个比值衡量的是这两次作业的渔获效率，单凭它还推不出海里有多少鱼。"
+    },
+    "en": {
+      "question": "A boat uses the same gear and basket size on two trips. It fills 60 baskets in 10 hours of fishing on the first trip and 72 in 12 hours on the second. How did the number of baskets filled per fishing hour change?",
+      "options": [
+        "More per hour",
+        "The same per hour",
+        "Fewer per hour"
+      ],
+      "explanation": "Both trips yielded 6 baskets per fishing hour. The extra 12 baskets came with 2 extra hours of fishing. This rate describes the catch for the effort on these trips. It cannot tell us how many fish are in the sea."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "轮牧休牧期",
+    "objective": "按完整休牧日推算最早回牧日期",
+    "cognitiveOperation": "预测",
+    "context": "羊群轮换草场",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需要把首尾放牧日和中间的休牧日分开。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "周三回牧只能让草场完整休息周二一天。",
+      "周四早晨回牧会把尚未过完的周四也算成休牧日。",
+      ""
+    ],
+    "zh": {
+      "question": "牧场规定，一块草场用过后，要连续空出3个完整的自然日，才能在次日早晨再放羊。羊群周一傍晚离开北坡，最早哪天早晨能回北坡？",
+      "options": [
+        "周三早晨",
+        "周四早晨",
+        "周五早晨"
+      ],
+      "explanation": "周二、周三、周四是三个完整的空场日。周一仍放过羊，周四早晨第三天还没过完。把休牧日逐个标在日历上，下一格才是回牧日。"
+    },
+    "en": {
+      "question": "A farm leaves a paddock ungrazed for three full calendar days before sheep can return the following morning. The flock leaves North Paddock on Monday evening. When can it return at the earliest?",
+      "options": [
+        "Wednesday morning",
+        "Thursday morning",
+        "Friday morning"
+      ],
+      "explanation": "Tuesday, Wednesday and Thursday are the three full days without grazing. Monday was still a grazing day and Thursday morning comes before the third day is over. Mark the rest days first, then move one day ahead."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "林分蓄积抽样",
+    "objective": "按各林区面积推算木材总蓄积",
+    "cognitiveOperation": "计算",
+    "context": "林场分区清查",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "不同面积的林区不能直接平均单位面积估计值。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "直接相加两个每公顷的数值只相当于各取一公顷。",
+      "",
+      "直接平均两个单位面积估计值再乘总面积，会给小林区过大的权重。"
+    ],
+    "zh": {
+      "question": "林场清查时，坡地每公顷约有10立方米立木，谷地每公顷约有30立方米。坡地有3公顷，谷地有1公顷。两片林地合起来约有多少立方米立木？",
+      "options": [
+        "40立方米",
+        "60立方米",
+        "80立方米"
+      ],
+      "explanation": "先按各自面积把每公顷的量换成整片的量。坡地有3 × 10 = 30立方米，谷地有1 × 30 = 30立方米。直接平均两种密度会把只占四分之一的谷地当成一半。"
+    },
+    "en": {
+      "question": "A forest survey estimates 10 cubic metres of standing timber per hectare on a slope and 30 per hectare in a valley. The slope covers 3 hectares and the valley covers 1. About how much standing timber is there in total?",
+      "options": [
+        "40 cubic metres",
+        "60 cubic metres",
+        "80 cubic metres"
+      ],
+      "explanation": "Multiply each estimate by the area it represents. The slope holds 3 × 10 = 30 cubic metres and the valley holds 1 × 30 = 30. Giving the two estimates equal weight would treat the valley as half the forest when it covers only a quarter."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "生鲜批次调度",
+    "objective": "利用分批交货期安排果蔬去向",
+    "cognitiveOperation": "应用",
+    "context": "菜箱两个交货点",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需将剩余保鲜期与到货日匹配，进仓日期只提供部分信息。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "周二先发红箱会让蓝箱错过当天的交货期限。",
+      "把保鲜期最长的绿箱提前发完，剩下两箱都赶不上周四的要求。"
+    ],
+    "zh": {
+      "question": "合作社有三箱菜，按入库先后是红、蓝、绿。按买家的收货标准，红箱最迟周三交，蓝箱最迟周二交，绿箱最迟周五交。周二要交一箱，周三和周四也各交一箱。周二该先发哪箱？",
+      "options": [
+        "蓝箱",
+        "红箱",
+        "绿箱"
+      ],
+      "explanation": "蓝箱的交货期限最早，周二就是它的最后机会。随后周三交红箱，周四交绿箱。不同批次的剩余保鲜期有长有短，先入库的未必最先到期。"
+    },
+    "en": {
+      "question": "A co-op received three vegetable crates in this order, red, blue and green. Under the buyer’s freshness rules, red must arrive by Wednesday, blue by Tuesday and green by Friday. One crate is due each day from Tuesday through Thursday. Which goes first?",
+      "options": [
+        "Blue crate",
+        "Red crate",
+        "Green crate"
+      ],
+      "explanation": "Tuesday is the last possible day for blue. Red can follow on Wednesday and green on Thursday. When batches keep for different lengths of time, the oldest one may still have more time left."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "动物照护资源竞争",
+    "objective": "区分动物轮流占用设施与同时使用设施的证据",
+    "cognitiveOperation": "辨认",
+    "context": "马场活动区观察",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要找到能反映同一时刻被挡在外面的观察记录。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "逐匹累计的使用时长无法显示它们是否想在同一时刻进入。",
+      "每天有几匹马用过遮棚只能说明使用范围，无法识别同时争用。"
+    ],
+    "zh": {
+      "question": "马场的遮棚只能同时容纳两匹马。管理员想核查有没有马在棚满时尝试进入却只能等待。哪种记录能直接回答这个问题？",
+      "options": [
+        "棚满时棚口的进出和等待记录",
+        "每匹马一天在棚内的总时长",
+        "每天至少进过一次棚的马匹数"
+      ],
+      "explanation": "即使每匹马每天都能进棚，仍可能有好几匹想同时进去。把棚内是否已满和棚口有没有马等待记在同一时刻，才能看见这种争用。"
+    },
+    "en": {
+      "question": "A shelter holds two horses at a time. The stable manager wants to know whether a horse ever tries to enter while the shelter is full and has to wait. Which record would directly answer that question?",
+      "options": [
+        "Entries and waits at the door while full",
+        "Total shelter time per horse each day",
+        "Horses using the shelter at least once a day"
+      ],
+      "explanation": "Every horse might get a turn over the day and still have to wait at busy times. Recording occupancy and attempts to enter at the same moment reveals competition for space."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "农田生态带评估",
+    "objective": "扣除参照田的同期变化估计额外变化",
+    "cognitiveOperation": "计算",
+    "context": "田埂草带与鸟类记录",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需分别求前后差再比较，并保留观测指标边界。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "4次是参照田自身的增加量，尚未与改造田比较。",
+      "",
+      "13次是改造田自身的增加量，尚未扣除参照田同期变化。"
+    ],
+    "zh": {
+      "question": "一块田在田埂留了草带，邻田保持原样。等长观察期内，留草带的田记录到的鸟类来访从12次升到25次，邻田从5次升到9次。若以邻田的增量估计共同变化，留草带的田额外增加了多少次来访？",
+      "options": [
+        "4次",
+        "9次",
+        "13次"
+      ],
+      "explanation": "留草带的田多了13次，邻田也多了4次。按题设扣除两田可能共有的变化，余下13 − 4 = 9次。这里数的是来访次数，同一只鸟可以来好几次。"
+    },
+    "en": {
+      "question": "One field gained a grassy strip along its edge. A neighbouring field stayed unchanged. Over equal observation periods, bird visits rose from 12 to 25 in the first field and from 5 to 9 in the neighbour. Using the neighbour’s increase to estimate the shared change, how many extra visits remain in the first field?",
+      "options": [
+        "4 visits",
+        "9 visits",
+        "13 visits"
+      ],
+      "explanation": "Visits rose by 13 in the field with the strip and by 4 next door. Subtract the estimated shared change to get 13 − 4 = 9 extra visits. A bird can visit more than once, so this is a count of visits."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "农场副产物利用",
+    "objective": "核算有既定用途的秸秆能否转供其他用途",
+    "cognitiveOperation": "应用",
+    "context": "稻草还田与包装用料",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分同一份原料的重复申报和可用余量。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "5捆是两笔订单的数量差，无法说明现有稻草还缺多少。",
+      "10捆是现有可用量，未与25捆的新订单比较。",
+      ""
+    ],
+    "zh": {
+      "question": "稻田收了90捆稻草，其中50捆要留在田里，另有30捆已经卖给牧场。包装作坊新订25捆。每捆只能用一次，前两项承诺都要保留。要接下新订单，还缺多少捆？",
+      "options": [
+        "5捆",
+        "10捆",
+        "15捆"
+      ],
+      "explanation": "先在库存里划掉已有去处的稻草。能供给作坊的只剩90 − 50 − 30 = 10捆，与订单相比还差25 − 10 = 15捆。核算副产物的新用途时要先扣除旧用途。"
+    },
+    "en": {
+      "question": "A rice farm has 90 bundles of straw. It must leave 50 in the field and has sold another 30 to a livestock farm. A packaging workshop now orders 25 bundles. Each bundle can be used once. Keeping both earlier commitments, how many more bundles are needed?",
+      "options": [
+        "5 bundles",
+        "10 bundles",
+        "15 bundles"
+      ],
+      "explanation": "Set aside the straw that already has a use. Only 90 − 50 − 30 = 10 bundles remain for the workshop. Filling the new order requires 25 − 10 = 15 more."
+    }
+  },
+  {
+    "subject": "08",
+    "concept": "林木更新的年龄结构",
+    "objective": "根据年龄分组推断下一期进入可采期的地块",
+    "cognitiveOperation": "预测",
+    "context": "林场年度更新图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要将年龄前推并排除本期已采伐的林块。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "溪边林再过一年才满19年，还未达到20年的采伐标准。",
+      "山顶林在今年冬天已采完，明年要从补种后的新树龄算起。"
+    ],
+    "zh": {
+      "question": "林场每年冬天采完所有树龄满20年的林块，随即补种，补种时树龄按0年算。今冬采伐前，路边林19年、溪边林18年、山顶林20年。每过一年树龄加1。明冬哪片林能采？",
+      "options": [
+        "路边林",
+        "溪边林",
+        "山顶林"
+      ],
+      "explanation": "路边林明冬刚好满20年。山顶林今冬已经采完，明冬新树只有1年。推算来年的可采林块，要先更新本期已经采掉的那一批。"
+    },
+    "en": {
+      "question": "Each winter a forest manager harvests every stand aged 20 years or more and immediately replants it at age zero. Just before this winter’s harvest, Roadside is 19, Creekside is 18 and Hilltop is 20. Each stand ages one year per year. Which stand will be ready next winter?",
+      "options": [
+        "Roadside",
+        "Creekside",
+        "Hilltop"
+      ],
+      "explanation": "Roadside will turn 20 next winter. Hilltop will be harvested this winter, so its replacement trees will be only one year old. Update the harvested stands before projecting next year’s supply."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "福利项目新增覆盖",
+    "objective": "区分首次纳入支持和已获其他支持的家庭",
+    "cognitiveOperation": "计算",
+    "context": "社区照护计划扩展",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需按新增口径剔除重复覆盖。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "15户是原本已有支持、现在又能用送餐服务的家庭。",
+      "把24户全部算作新增会把原本已获支持的家庭重复计入。"
+    ],
+    "zh": {
+      "question": "社区原有上门探访服务，现在又为24户家庭开通送餐，其中15户已在探访名单上。原服务全部保留。能使用至少一项服务的家庭增加了多少户？",
+      "options": [
+        "9户",
+        "15户",
+        "24户"
+      ],
+      "explanation": "24户都多了一项可用的服务。其中15户早已在社区的服务范围里，只有其余24 − 15 = 9户是首次获得支持。统计服务种类和统计覆盖家庭回答的是两个问题。"
+    },
+    "en": {
+      "question": "A community offers home visits and now adds meal delivery for 24 households. Of these, 15 already receive visits. All existing services continue. How many more households now have access to at least one service?",
+      "options": [
+        "9 households",
+        "15 households",
+        "24 households"
+      ],
+      "explanation": "All 24 households gain a service, but 15 were already covered. The remaining 24 − 15 = 9 households gain access for the first time. Counting new services and counting newly reached households tell different stories."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "照护服务趋势图",
+    "objective": "从累计接收曲线辨别接收增量最大的时段",
+    "cognitiveOperation": "辨认",
+    "context": "日间照护登记图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "累计高度和相邻点的增量需要分开理解。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "第二段末的累计人数较高，但这一段只新增了13人。",
+      "最后一个点最高是因为它包括前几段的登记人数，最后一段只增加8人。"
+    ],
+    "zh": {
+      "question": "日间照护中心的折线图记录当天累计登记人数。8点有8人，10点有23人，12点有36人，14点有44人。哪两个小时内新登记的人最多？",
+      "options": [
+        "8点到10点",
+        "10点到12点",
+        "12点到14点"
+      ],
+      "explanation": "沿着累计曲线看每段升了多少。三个时段依次新增15、13、8人。图线最后的位置最高，但上升最快的两小时在最前面。"
+    },
+    "en": {
+      "question": "A day centre plots cumulative registrations for the day. The count is 8 at 08:00, 23 at 10:00, 36 at 12:00 and 44 at 14:00. Which two-hour period had the most new registrations?",
+      "options": [
+        "08:00–10:00",
+        "10:00–12:00",
+        "12:00–14:00"
+      ],
+      "explanation": "Read the rise between consecutive points. The increases are 15, 13 and 8 registrations. The line ends at its highest point, but it climbed fastest in the first two hours."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "康复项目完成成本",
+    "objective": "在完成标准统一时比较每位完成者的成本",
+    "cognitiveOperation": "比较",
+    "context": "两个社区康复班",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要把预算除以完成人数，报名人数容易被当成分母。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "甲班完成人数较多，同时总支出也较高，单看人数无法比较单位成本。",
+      "",
+      "乙班总支出较少，但达到完成标准的人也较少。"
+    ],
+    "zh": {
+      "question": "两个社区康复班按同一标准记录是否完成课程。甲班支出3600元，24人完成。乙班支出3000元，20人完成。两个班各有30人报名。按每位完成者分摊的支出，两个班怎么比？",
+      "options": [
+        "甲班较低",
+        "两班相同",
+        "乙班较低"
+      ],
+      "explanation": "甲班每位完成者分摊3600 ÷ 24 = 150元，乙班为3000 ÷ 20 = 150元。若用报名人数去除，算到的是每个报名名额的支出，回答不了完成课程的成本问题。"
+    },
+    "en": {
+      "question": "Two community rehabilitation classes use the same definition of course completion. Class A spent 3,600 yuan and 24 people finished. Class B spent 3,000 yuan and 20 finished. Each enrolled 30 people. How does spending per person who finished compare?",
+      "options": [
+        "Class A costs less",
+        "Both cost the same",
+        "Class B costs less"
+      ],
+      "explanation": "Class A spent 3,600 ÷ 24 = 150 yuan per person who finished. Class B spent 3,000 ÷ 20 = 150. Dividing by 30 would give spending per enrolment, a different measure."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "按需求衡量服务公平",
+    "objective": "配置新增名额使两区覆盖率差距最小",
+    "cognitiveOperation": "应用",
+    "context": "社区喘息服务名额",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要同时考虑两个地区的资格人数和已覆盖人数。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "按符合条件的家庭总数大致分配，未能补上南区原有的覆盖差距。",
+      "各分5个名额后，北区覆盖45/80，南区仅15/40，仍有差距。",
+      ""
+    ],
+    "zh": {
+      "question": "短时托护能让家人暂时歇一歇。北区80户符合条件，已有40户用上服务。南区40户符合条件，已有10户用上。新增10个名额，每个名额服务一户尚未用上的家庭。怎样分才能让两区的覆盖比例最接近？",
+      "options": [
+        "北区7个，南区3个",
+        "北区5个，南区5个",
+        "北区0个，南区10个"
+      ],
+      "explanation": "北区已覆盖40/80，也就是一半。南区还要增加10户才达到20/40，恰好也是一半。按覆盖比例衡量公平时，原有的差距会影响下一批名额该分给谁。"
+    },
+    "en": {
+      "question": "A programme offers short breaks for family carers. In North, 80 families qualify. In South, 40 qualify. So far 40 in North and 10 in South have a place. Ten new places will each go to a family without one. Which split brings the shares of eligible families served closest together?",
+      "options": [
+        "7 North, 3 South",
+        "5 North, 5 South",
+        "0 North, 10 South"
+      ],
+      "explanation": "North already serves half its eligible families, 40 out of 80. Another 10 places in South would take it to 20 out of 40, also half. Equalising coverage requires taking the existing gap into account."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "失访与结果边界",
+    "objective": "用未回访人数判断服务目标能否确认达成",
+    "cognitiveOperation": "判断证据",
+    "context": "居家支持项目回访",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需分别考虑未回访家庭达标和未达标两种极端。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "即使12户未回访家庭都达标，也只能有57户达标，达不到60户。",
+      "把已回访的68户全算作达标，混淆了接受回访和达到目标。"
+    ],
+    "zh": {
+      "question": "居家支持项目为80户家庭安排了上门服务，目标是至少60户在一周内见到服务人员。回访到的68户中，45户在一周内见到了，其他都超过一周。剩下12户还没联系上。现在能作出什么判断？",
+      "options": [
+        "可以确认未达到目标",
+        "要等回访后才能判断",
+        "可以确认已达到目标"
+      ],
+      "explanation": "先把未知的12户全按一周内见到来算，达标的也只有45 + 12 = 57户。连最高可能值都低于60户，所以这一次可以确定未达标。缺少回访并不总会让结论悬而未决。"
+    },
+    "en": {
+      "question": "A home support programme aims to visit at least 60 of 80 households within a week. Of the 68 reached for follow-up, 45 had a visit within a week and the rest waited longer. Twelve households have yet to respond. What can the team conclude now?",
+      "options": [
+        "The target was missed",
+        "The outcome is unclear",
+        "The target was reached"
+      ],
+      "explanation": "Even if all 12 households without a follow-up had timely visits, the total would be 45 + 12 = 57. This upper limit falls below 60. Sometimes incomplete records still settle whether a target was met."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "等待时间分布",
+    "objective": "判断典型等待时间与长等待人数是否同步变化",
+    "cognitiveOperation": "比较",
+    "context": "辅助器具借用排队",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把中间顺位与超过期限的人数分开读取。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "按顺序排在中间的等待时间由4天下降到3天，并没有变长。",
+      "只比较两周的最长等待时间会忽略第二周多了一位等候超过7天的人。",
+      ""
+    ],
+    "zh": {
+      "question": "助行器借用处每周记录5人的等待天数。上周从短到长为1、3、4、5、11天，本周为1、2、3、8、9天。分别看排在中间的那个人和等候超过7天的人数，本周有何变化？",
+      "options": [
+        "中间的等得更久，超7天的人更多",
+        "中间的等得更短，超7天的人更少",
+        "中间的等得更短，超7天的人更多"
+      ],
+      "explanation": "两周排第三位的人分别等了4天和3天。超过7天的，上周只有等11天的那位，本周有等8天和9天的两位。中位数下降时，等得特别久的人仍可能变多。"
+    },
+    "en": {
+      "question": "A walking aid loan desk records five waits each week. In days, sorted from shortest to longest, last week’s waits were 1, 3, 4, 5 and 11. This week’s were 1, 2, 3, 8 and 9. What happened to the middle wait and the number waiting more than 7 days?",
+      "options": [
+        "Longer middle wait, more over 7 days",
+        "Shorter middle wait, fewer over 7 days",
+        "Shorter middle wait, more over 7 days"
+      ],
+      "explanation": "The third person in each list waited 4 days and 3 days respectively. One wait exceeded 7 days last week, and two did this week. A falling median can go hand in hand with more long waits."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "转介流失",
+    "objective": "按进入各阶段的人数判断哪一环流失比例最高",
+    "cognitiveOperation": "比较",
+    "context": "家庭支持转介",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "人数最多的流失环节未必流失比例最大。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "这一步流失的40户数量最多，但只占转介总数的40%。",
+      "这一段流失20户，与最后一段一样多，但这里有60户进入该环节。",
+      ""
+    ],
+    "zh": {
+      "question": "在同一批100户获转介的家庭中，60户联系上了服务站，其中40户约好时间，最后20户到场。每一步都用该步开始时的家庭数作分母。哪一步流失的比例最高？",
+      "options": [
+        "从转介到取得联系",
+        "从联系到约好时间",
+        "从预约到实际到场"
+      ],
+      "explanation": "第一步流失40/100，第二步流失20/60，最后一步流失20/40。最后一步有一半没来，比例最高。若想知道哪个环节损失的家庭总数最多，才会选第一步。"
+    },
+    "en": {
+      "question": "Of 100 families referred to a support centre, 60 made contact. Of those, 40 booked an appointment and 20 attended. At which step did the largest share of families drop out, measured against the number starting that step?",
+      "options": [
+        "From referral to contact",
+        "From contact to booking",
+        "From booking to attendance"
+      ],
+      "explanation": "The losses were 40 out of 100, 20 out of 60 and 20 out of 40. The final step lost half its families, the highest proportion. The first step lost the largest number of families."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "服务入口的可及性",
+    "objective": "识别后续居家服务无法弥补的首次登记障碍",
+    "cognitiveOperation": "应用",
+    "context": "上门照护申请领码",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "逐步检查申请人能否在家完成每个必要环节。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "增加服务站发码的时段仍要求申请人亲自到场。",
+      "提供上门评估只能帮助已经拿到申请码的人，登记入口仍然受阻。"
+    ],
+    "zh": {
+      "question": "上门照护申请分两步。申请人先亲自到服务站领取申请码，之后能在家填表并接受资格审核。一些独居居民能在家接视频通话，但无法出门，也无人代办。哪项调整能让他们在家走完整个申请流程，同时保留资格审核？",
+      "options": [
+        "允许在视频通话中核对身份并发码",
+        "增设周末到站核对身份和发码的时段",
+        "领码后可预约工作人员上门协助填表"
+      ],
+      "explanation": "居民先得拿到申请码，才用得上后面的居家服务。视频核验把领码这一步也移到家里，后面的资格审核照常进行。检查服务能否用上，要从第一步查起。"
+    },
+    "en": {
+      "question": "Applying for home care takes two steps. Applicants must first collect a code in person at a centre. They can then complete the form and eligibility review from home. Some residents live alone and can take video calls at home, but cannot go out and have no one to help. Which change lets them apply entirely from home while keeping the eligibility review?",
+      "options": [
+        "Check identity and issue the code by video call",
+        "Offer weekend hours for code collection at the centre",
+        "Send a helper to complete forms after code collection"
+      ],
+      "explanation": "Residents need a code before any of the later support is available. Video verification lets them obtain it from home while the eligibility review still goes ahead. To find a barrier, trace the process from the first step."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "康复目标的结果指标",
+    "objective": "从活动和结果记录中选出直接反映独立完成任务的指标",
+    "cognitiveOperation": "辨认",
+    "context": "社区康复厨房",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需把目标动作和是否依赖提示同时纳入观察。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "参加练习反映参与程度，不说明能否在没有提示时独立完成。",
+      "",
+      "完成用时不能显示工作人员是否提供了提示。"
+    ],
+    "zh": {
+      "question": "社区康复厨房的目标是让学员能独立摆好一套餐具，全程无需他人提示。项目组想知道多少人已经达到这个目标。结课时最该统计哪项？",
+      "options": [
+        "参加过每次摆餐具练习的人数",
+        "无人提示就能摆齐餐具的人数",
+        "在规定时间内摆齐餐具的人数"
+      ],
+      "explanation": "目标同时包含完成动作和独立完成。只要给学员一次无提示的摆放机会，就能按同一标准观察这两点。出勤率和速度可以另记，它们解释不了学员是否还依赖提醒。"
+    },
+    "en": {
+      "question": "A community rehabilitation kitchen wants learners to set one complete place at a table without prompting. Which count at the end of the course most directly measures how many learners have reached that goal?",
+      "options": [
+        "Learners who attended every practice session",
+        "Learners who set a full place without cues",
+        "Learners who set a full place within a time limit"
+      ],
+      "explanation": "The goal covers both completing the task and doing it independently. An unprompted attempt lets the team check both at once. Attendance and speed leave open how much help a learner needed."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "照护服务连续性",
+    "objective": "将连续服务天数的规则用于跨月更换机构的记录",
+    "cognitiveOperation": "应用",
+    "context": "换机构期间的短托服务",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要按实际服务日拼接两个机构的日志，区分转介与服务。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把已经办好转介当成已经提供服务，会漏掉全部空档。",
+      "只检查新月份的记录会漏掉上一个月末的空档。",
+      ""
+    ],
+    "zh": {
+      "question": "短托项目按自然日提供服务，只有实际到场照护才算覆盖当天。旧机构最后一次到场是4月29日。4月30日办妥转介，新机构5月2日第一次到场。两次到场之间没有其他人提供照护。中间有几天没有覆盖？",
+      "options": [
+        "0天",
+        "1天",
+        "2天"
+      ],
+      "explanation": "逐日看，4月30日和5月1日都没有人到场。办妥转介意味着手续完成，服务何时接上要看下一次实际到场的日期。"
+    },
+    "en": {
+      "question": "A respite programme counts a calendar day as covered only if a carer attends. The previous provider last attended on 29 April. The transfer was completed on 30 April and the new provider first attended on 2 May. No other care was provided in between. How many days were uncovered?",
+      "options": [
+        "0 days",
+        "1 day",
+        "2 days"
+      ],
+      "explanation": "No carer attended on 30 April or 1 May. The transfer date marks the end of the paperwork. To check for gaps in care, compare the actual days of attendance across the two providers."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "福利补助的边际变化",
+    "objective": "按补助递减规则估算多一笔收入带来的可用余额",
+    "cognitiveOperation": "计算",
+    "context": "家庭照护补助模拟",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要识别越过门槛的那部分收入才触发扣减。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "将全部60元都按一半扣减，忽略了前20元不影响补助。",
+      "",
+      "直接把增加的收入当作可用总额增量，漏掉了补助减少的20元。"
+    ],
+    "zh": {
+      "question": "模拟照护补助的规则是每月新增收入的前20元不影响补助，超过部分每增加2元，补助减少1元。某户原有100元补助，本月新增60元收入。其他收支不变，收入和补助合计比原来多多少？",
+      "options": [
+        "30元",
+        "40元",
+        "60元"
+      ],
+      "explanation": "只有60 − 20 = 40元进入扣减计算，补助减少40 ÷ 2 = 20元。新增收入和补助变化合起来，这户可多用60 − 20 = 40元。分段规则下，先找出落在扣减区间里的部分。"
+    },
+    "en": {
+      "question": "In a model care allowance scheme, the first 20 yuan of extra monthly income leave the allowance unchanged. Each additional 2 yuan above that cuts it by 1 yuan. A household receiving 100 yuan in allowance earns an extra 60 yuan this month. With everything else unchanged, how much does its combined income and allowance rise?",
+      "options": [
+        "30 yuan",
+        "40 yuan",
+        "60 yuan"
+      ],
+      "explanation": "Only 60 − 20 = 40 yuan count towards the reduction. The allowance falls by 40 ÷ 2 = 20 yuan, so the household gains 60 − 20 = 40 yuan overall. Apply the reduction only to the part above the threshold."
+    }
+  },
+  {
+    "subject": "09",
+    "concept": "支持性决策",
+    "objective": "选择由当事人作最终选择的沟通安排",
+    "cognitiveOperation": "迁移",
+    "context": "日间活动项目选择",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "将协助表达和替人决定区分开即可。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "照上次的选择报名可省时间，但没有确认本人这次的意愿。",
+      "",
+      "请同伴代选保留了熟悉程度，却把最终决定交给了别人。"
+    ],
+    "zh": {
+      "question": "日间中心的活动由参加者本人决定。小林看图能表达选择，希望有人帮忙看懂手工课和园艺课的安排。哪种做法既提供帮助又让小林决定这次参加哪一项？",
+      "options": [
+        "说明两张图后，照上次的选择报名",
+        "逐图讲解安排，请小林指图确认",
+        "对照图片说明，请熟悉的同伴代选"
+      ],
+      "explanation": "把安排画出来、讲清楚，可以帮助小林理解选项。由小林指图确认，才知道这次想选什么。过去的偏好可以帮助沟通，但不能替代这一次的决定。"
+    },
+    "en": {
+      "question": "Participants choose their own activities at a day centre. Lin can express choices using pictures and wants help understanding the craft and gardening sessions. Which approach gives Lin support while keeping this decision in Lin’s hands?",
+      "options": [
+        "Explain the pictures and repeat Lin’s last booking",
+        "Explain each picture and invite Lin to point to a choice",
+        "Explain the pictures and ask a close friend to choose"
+      ],
+      "explanation": "Explaining the pictures helps Lin understand what is on offer. Pointing to one lets Lin communicate a choice for today. Previous preferences can guide a conversation without settling a new decision."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "连住与可售房晚",
+    "objective": "按客人是否换房判断连续入住能否兑现",
+    "cognitiveOperation": "判断证据",
+    "context": "民宿空房日历",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要按房号跨晚核查，不能仅按每天的空房总数判断。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "每天都有空房不代表至少一间房连续三晚都空着。",
+      "把每天空着的两间房直接当作能连住三晚的两间房，忽略了房号变化。"
+    ],
+    "zh": {
+      "question": "民宿周五晚空着海景房和花园房，周六晚空着花园房和阁楼房，周日晚空着海景房和阁楼房。客人要连住这三晚，期间不换房。符合要求的房间有几间？",
+      "options": [
+        "0间",
+        "1间",
+        "2间"
+      ],
+      "explanation": "花园房只在前两晚连着空，阁楼房只在后两晚连着空，海景房中间一晚有人。核对不换房的连住请求时，要逐晚找同一个房号。"
+    },
+    "en": {
+      "question": "A guesthouse has the Sea and Garden rooms free on Friday night, the Garden and Loft rooms on Saturday night, and the Sea and Loft rooms on Sunday night. A guest wants all three nights without changing rooms. How many rooms qualify?",
+      "options": [
+        "0 rooms",
+        "1 room",
+        "2 rooms"
+      ],
+      "explanation": "Garden is free for the first two nights and Loft for the last two. Sea is booked on Saturday. For a stay without a room change, look for a room that appears on every night’s list."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "公共交通票价封顶",
+    "objective": "按换乘规则与当日上限确定最后一程扣款",
+    "cognitiveOperation": "计算",
+    "context": "城市交通卡",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要先剔除免费换乘，再核对余下可扣款金额。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把免费换乘也计成一次收费，会误以为上车前已触及每日上限。",
+      "",
+      "直接按单程票价扣款会使当日合计超过12元。"
+    ],
+    "zh": {
+      "question": "一张交通卡单程5元，当天累计最多扣12元。今天前三次乘车中，第二次属于免费换乘，其余两次按单程收费。第四次乘车不属于免费换乘。这次实际扣多少元？",
+      "options": [
+        "0元",
+        "2元",
+        "5元"
+      ],
+      "explanation": "前三次实际扣了5 + 0 + 5 = 10元，离当天上限只差2元。最后一程虽按单程计费，扣款也只能补到12元。核对封顶金额时看实际扣款记录。"
+    },
+    "en": {
+      "question": "A transit card charges 5 yuan per ride with a daily cap of 12 yuan. Of the first three rides today, the second was a free transfer and the other two were charged at full fare. The fourth ride is not a free transfer. How much is charged for it?",
+      "options": [
+        "0 yuan",
+        "2 yuan",
+        "5 yuan"
+      ],
+      "explanation": "The first three rides cost 5 + 0 + 5 = 10 yuan, leaving 2 yuan before the daily cap. Only that remaining amount can be charged for the fourth ride. Use actual charges when checking a fare cap."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "连座利用率",
+    "objective": "为单人分配保留最多连座选择的座位",
+    "cognitiveOperation": "应用",
+    "context": "演出场馆售座",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "应数能容纳整组的连续空位，不能只数剩余空座总数。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "选2号后只有3至6、4至7、5至8三种四连座可选。",
+      "选4号后只剩5至8这一种四连座可选。",
+      ""
+    ],
+    "zh": {
+      "question": "剧场一排有1至8号座位，现在全部空着。先卖给一位单人观众一个座位，下一组四人希望坐在连续的四个座位上。先卖下面哪个座位，能给四人组留下最多种不同的连座选择？",
+      "options": [
+        "2号座",
+        "4号座",
+        "8号座"
+      ],
+      "explanation": "卖掉8号，余下的1至7号连成一排。四人可以从1、2、3或4号开始坐，共有四种选择。若卖掉2号或4号，空位总数一样，但可用的四连座分别只剩三种和一种。"
+    },
+    "en": {
+      "question": "A theatre row has eight empty seats numbered 1 to 8. A single ticket is sold first. The next party of four wants four consecutive seats. Which of these seats should the theatre sell first to leave that party the most possible seating choices?",
+      "options": [
+        "Seat 2",
+        "Seat 4",
+        "Seat 8"
+      ],
+      "explanation": "Selling seat 8 leaves seats 1 to 7 together. The party can start at seat 1, 2, 3 or 4, giving four choices. Selling seat 2 or seat 4 leaves just as many seats vacant, but only three choices or one, respectively."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "游客解说的参与设计",
+    "objective": "让参观者运用现场线索作出有依据的判断",
+    "cognitiveOperation": "迁移",
+    "context": "港口步行导览",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需辨别观察任务和单纯复述背景资料。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "背出码头名称可以检验记忆，却不要求根据现场线索作判断。",
+      "按地图找到已标出的装货点属于认路，地图已经给出了结论。"
+    ],
+    "zh": {
+      "question": "港口导览要让游客自己根据现场痕迹推断哪段岸边曾装过货。导游会说明旧装货点的特征，岸边几处遗迹都看得清。哪个任务最能检验游客会不会用这些线索？",
+      "options": [
+        "选出一段岸线，指出支持判断的痕迹",
+        "看完岸边遗迹，复述导游讲的码头名称",
+        "按图走到已标出的装货点，报出位置"
+      ],
+      "explanation": "让游客选地点并指出痕迹，导游才能听出他们如何把特征用在眼前的岸线上。复述名字或找到标记都能顺利完成，却未必用到了现场证据。"
+    },
+    "en": {
+      "question": "A harbour guide wants visitors to infer where cargo used to be loaded from traces still visible along the shore. The guide explains what to look for. Several sites are in view. Which task best checks whether visitors can use those clues?",
+      "options": [
+        "Pick a stretch of shore and point out evidence for it",
+        "Inspect the sites and recall the dock names from the tour",
+        "Follow a map to a marked loading site and report its location"
+      ],
+      "explanation": "Choosing a site and pointing out the traces shows how visitors applied the clues to the shore in front of them. Remembering names or following a marked route can be done without drawing that inference."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "区间客流",
+    "objective": "依据逐站上下车人数判断可售区间",
+    "cognitiveOperation": "预测",
+    "context": "沿湖观光船",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需同时更新各航段占用量并考虑新乘客全程占位。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "第一段虽有4个空位，但两人继续乘坐会占用下一段已预订的座位。",
+      "柳湾站完成上下客后只剩1个空位，坐不下两人。",
+      ""
+    ],
+    "zh": {
+      "question": "观光船有10个座位，每人一座。船依次停靠湖口、柳湾、石桥和终点。按现有预订，湖口上船6人，柳湾下1人上4人，石桥下3人上1人。另有两人想一起上船，坐到终点。若保留全部预订，他们最早能在哪站上船？",
+      "options": [
+        "湖口",
+        "柳湾",
+        "石桥"
+      ],
+      "explanation": "逐段算已有乘客，第一段6人，第二段6 − 1 + 4 = 9人，第三段9 − 3 + 1 = 7人。柳湾到石桥只有一个空位，两个人都要坐到终点，只能等到石桥再上船。"
+    },
+    "en": {
+      "question": "A sightseeing boat has 10 seats, one per passenger. Its stops are Lake Gate, Willow Bay, Stone Bridge and the terminus, in that order. Existing bookings put 6 aboard at Lake Gate. At Willow Bay 1 leaves and 4 board. At Stone Bridge 3 leave and 1 boards. Where can two more people first board together and ride to the terminus without displacing any bookings?",
+      "options": [
+        "Lake Gate",
+        "Willow Bay",
+        "Stone Bridge"
+      ],
+      "explanation": "The three legs have 6, then 6 − 1 + 4 = 9, then 9 − 3 + 1 = 7 booked passengers. The middle leg has just one spare seat. The pair must wait until Stone Bridge to travel together all the way to the end."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "体育赛事同分排序",
+    "objective": "应用小组赛同分规则确定出线队",
+    "cognitiveOperation": "应用",
+    "context": "社区球赛排名",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要按明示顺序应用比较标准，不能直接选总进球最多的队。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "海星队进球最多，但净胜球少于另两队，第一项比较就已落后。",
+      "",
+      "松林队与河岸队净胜球相同，比较进球数时少1个。"
+    ],
+    "zh": {
+      "question": "社区足球赛只剩一个出线名额，三队积分相同。规则是先比净胜球，即进球数减失球数，仍相同再比进球数，都是多者优先。海星队进12球失10球，河岸队进8球失5球，松林队进7球失4球。哪队出线？",
+      "options": [
+        "海星队",
+        "河岸队",
+        "松林队"
+      ],
+      "explanation": "海星净胜2球，河岸和松林都净胜3球。此时只在后两队之间比较进球数，河岸以8球超过松林的7球。第二项规则只用来分开第一项仍相同的队。"
+    },
+    "en": {
+      "question": "Three teams are tied on points for one remaining place in a community football tournament. The higher goal difference, goals scored minus goals conceded, wins. If that is tied, more goals scored wins. Starfish scored 12 and conceded 10, Riverside scored 8 and conceded 5, and Woodland scored 7 and conceded 4. Who qualifies?",
+      "options": [
+        "Starfish",
+        "Riverside",
+        "Woodland"
+      ],
+      "explanation": "Starfish have a goal difference of 2. Riverside and Woodland both have 3. Only those two go to the next comparison, where Riverside’s 8 goals beat Woodland’s 7. Apply a second tie-breaker only to teams still level on the first."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "寄存物品核对",
+    "objective": "从分段记录定位首次出现错配的交接点",
+    "cognitiveOperation": "判断证据",
+    "context": "剧院衣帽间",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "对照标签与实物在相邻环节的记录即可定位。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "挂上衣架时17号已经对应蓝外套，错配在此以前就出现了。",
+      "交还时沿用的配对与取衣台相同，错误并非在这个环节首次出现。"
+    ],
+    "zh": {
+      "question": "剧院衣帽间在四处记录衣牌和外套颜色。收衣台记为17号灰、18号蓝。挂上衣架时记为17号蓝、18号灰。取衣台和交还时都记为17号蓝、18号灰。若记录准确，配对最早在哪两个环节之间发生变化？",
+      "options": [
+        "收衣到挂上衣架",
+        "挂上衣架到取衣台",
+        "取衣台到交还外套"
+      ],
+      "explanation": "追踪同一张衣牌，17号在收衣台对应灰色，挂上衣架时已变蓝。后面的记录一直相同。沿服务流程找第一次不一致，能把核查范围缩到相邻两步。"
+    },
+    "en": {
+      "question": "A theatre cloakroom logs coat colours and claim numbers at four points. At intake, 17 is grey and 18 is blue. On the rack, 17 is blue and 18 is grey. The collection desk and the final handover both show 17 blue and 18 grey. If the records are accurate, between which steps did the pairing first change?",
+      "options": [
+        "Intake and hanging up the coats",
+        "The rack and the collection desk",
+        "The collection desk and handover"
+      ],
+      "explanation": "Follow one number. Coat 17 was grey at intake and already blue on the rack. Every later entry agrees with the rack. Finding the first mismatch narrows the check to two neighbouring steps."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "餐饮备料出成率",
+    "objective": "将可用成品量反推整包采购量",
+    "cognitiveOperation": "计算",
+    "context": "宴会果盘采购",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要按可用比例反推并将采购单位向上取整。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "按整箱重量计算会把不能装盘的部分也算进成品。",
+      "7箱只能提供4200克果肉，还差300克才够30份。",
+      ""
+    ],
+    "zh": {
+      "question": "宴会要做30份果盘，每份装150克净果肉。水果每箱1千克，按这批货的实测出成率，每箱恰好能取600克净果肉。只能买整箱，至少要买多少箱？",
+      "options": [
+        "5箱",
+        "7箱",
+        "8箱"
+      ],
+      "explanation": "成品需要30 × 150 = 4500克果肉。按每箱能装盘的600克来算，需要7.5箱，采购时向上取整到8箱。计算备料量要用可用部分的重量。"
+    },
+    "en": {
+      "question": "A banquet needs 30 fruit plates with 150 grams of prepared fruit each. Fruit comes in 1 kg boxes. For this batch each box yields exactly 600 grams after trimming. The kitchen can buy only whole boxes. How many must it buy at a minimum?",
+      "options": [
+        "5 boxes",
+        "7 boxes",
+        "8 boxes"
+      ],
+      "explanation": "The plates require 30 × 150 = 4,500 grams of prepared fruit. At 600 usable grams per box, that takes 7.5 boxes. Round up to 8 because the kitchen buys whole boxes."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "服务补救的主动告知",
+    "objective": "在已知延误时保留顾客改变安排的机会",
+    "cognitiveOperation": "应用",
+    "context": "洗衣店取件延期",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "需辨别顾客仍有调整余地的通知时点。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "16点50分虽早于原定取件时间，却已经错过改派截止时间。",
+      "17点才通知能说明延误，但顾客已经无法改派。"
+    ],
+    "zh": {
+      "question": "洗衣店16点20分确认，原定17点取的衣服要到18点才好。顾客可以改用晚间配送，但必须在16点45分前确认。顾客收到消息就能立即回复。哪次通知还能让顾客选择晚间配送？",
+      "options": [
+        "16点30分通知",
+        "16点50分通知",
+        "17点整通知"
+      ],
+      "explanation": "改派窗口在16点45分就关了。16点50分通知虽然赶在取件前，顾客已经少了一个选择。安排延误通知时，先看替代方案最晚何时还能办。"
+    },
+    "en": {
+      "question": "At 16:20 a laundry learns that clothes due for collection at 17:00 will be ready at 18:00. The customer can switch to evening delivery by confirming before 16:45 and can reply as soon as the message arrives. Which notification time keeps that option open?",
+      "options": [
+        "16:30",
+        "16:50",
+        "17:00"
+      ],
+      "explanation": "The delivery option closes at 16:45. A 16:50 message would still precede the original collection time, but the customer would have lost that choice. Plan delay notices around the deadline for the alternative."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "旅游客流的空间分散",
+    "objective": "选择减少重点区高峰拥挤且保留游客量的路线",
+    "cognitiveOperation": "比较",
+    "context": "古镇分时导览",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需跟踪替换路线后各时段的客流，而非只看移走人数。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "正午还剩55人，原有高峰并未降到目标之内。",
+      "",
+      "傍晚原有35人，再加20人就达到55人，拥挤被移到下一时段。"
+    ],
+    "zh": {
+      "question": "古镇一条窄巷的三场导览，上午30人、正午65人、傍晚35人。所有游客都愿意改到其他场次。若每人仍参加一场，哪个调整能让各场都不超过50人？",
+      "options": [
+        "从正午调10人到上午",
+        "从正午调15人到上午",
+        "从正午调20人到傍晚"
+      ],
+      "explanation": "正午至少要移走15人。上午还有20个空位，接收15人后各场为45、50、35人。傍晚只剩15个空位，转去20人就会形成新的高峰。"
+    },
+    "en": {
+      "question": "Walking tours through a narrow lane have 30 visitors in the morning, 65 at noon and 35 in the evening. Everyone is willing to change time slots. Which change keeps every tour at 50 or fewer visitors while each person still takes one tour?",
+      "options": [
+        "Move 10 from noon to morning",
+        "Move 15 from noon to morning",
+        "Move 20 from noon to evening"
+      ],
+      "explanation": "At least 15 people need to move out of the noon tour. The morning can take 20 more, so moving 15 there gives groups of 45, 50 and 35. The evening can take only 15 more. Moving 20 there would create a new peak."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "体积计费与合并托运",
+    "objective": "比较分箱和合箱两种计费结果",
+    "cognitiveOperation": "比较",
+    "context": "行李寄送柜台",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要逐件取两种重量的较大值后再合计，并与合箱比较。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "看到合箱的体积折算重量超过实际重量，就误以为也超过了分寄时两件的计费重量之和。",
+      "把两箱的实际重量先相加再和体积折算重量之和比较，改变了逐件计费的规则。",
+      ""
+    ],
+    "zh": {
+      "question": "寄存处提供行李寄送。每件行李按实际重量和按体积折算的重量中较大的一个计费。小箱实际3千克、体积折算7千克，大箱实际9千克、体积折算5千克。合成一箱后实际12千克、体积折算14千克。与分寄相比，合箱后的计费重量如何变化？",
+      "options": [
+        "多2千克",
+        "没有变化",
+        "少2千克"
+      ],
+      "explanation": "分寄要逐件选较大值，小箱按7千克，大箱按9千克，共16千克。合箱后只比较一次，取14千克。计费规则作用在每件行李上，先合计再比较会算出不同的数。"
+    },
+    "en": {
+      "question": "A luggage desk ships each item at the higher of its actual weight and the weight calculated from its size. A small case weighs 3 kg and rates 7 kg by size. A large case weighs 9 kg and rates 5 kg by size. Packed together, they weigh 12 kg and rate 14 kg by size. How does the billed weight change if the items travel as one?",
+      "options": [
+        "2 kg more",
+        "No change",
+        "2 kg less"
+      ],
+      "explanation": "For separate cases, take the higher weight for each one. The desk bills 7 kg plus 9 kg, or 16 kg. As one item, the higher weight is 14 kg. Applying the rule item by item changes what gets added together."
+    }
+  },
+  {
+    "subject": "10",
+    "concept": "首次联系解决率",
+    "objective": "从跨渠道再次求助记录判断哪些请求已一次解决",
+    "cognitiveOperation": "辨认",
+    "context": "票务咨询回访",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需区分同一诉求再次联系与同一顾客提出新问题。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "换到电话继续处理同一张票的改签，仍属为同一诉求再次联系。",
+      "",
+      "首次只登记了改签，后续由客服回拨完成，首次联系时没有解决。"
+    ],
+    "zh": {
+      "question": "票务中心把“首次解决”定义为同一诉求在第一次联系结束前办完，不需要后续沟通。以下三位顾客都先用在线客服办理改签。哪一笔改签算首次解决？",
+      "options": [
+        "在线选好新场次，顾客再打电话确认改签",
+        "在线完成改签，顾客隔天致电询问停车",
+        "在线登记改签，客服当天回电办完手续"
+      ],
+      "explanation": "判断单位是一件诉求。改签已在线办完，第二天的停车咨询属于另一件事。换渠道继续办改签，或者由客服主动回拨办完，原诉求都跨了两次联系。"
+    },
+    "en": {
+      "question": "A box office counts a request as resolved on first contact if it is completed before the initial conversation ends and needs no follow-up. Three customers start by using online chat to change a ticket. Which change qualifies?",
+      "options": [
+        "A customer chooses a date in chat and calls to confirm it",
+        "A customer changes the ticket in chat and later calls about parking",
+        "An agent logs the request in chat and calls back to finish it"
+      ],
+      "explanation": "Track the request. The parking call concerns a new issue after the ticket change was complete. A switch to a phone call or an agent’s callback to finish the change both spread the original request over two contacts."
+    }
+  }
+]

@@ -1,0 +1,822 @@
+{
+  "method": "Length excludes whitespace. Strategies choose first display position when tied. Exploration has no correct answer.",
+  "no_exact_copy": {
+    "map": {
+      "zh": {
+        "exactDuplicatesAgainstV2": 0,
+        "exactDuplicatesAgainstV1": 0
+      },
+      "en": {
+        "exactDuplicatesAgainstV2": 0,
+        "exactDuplicatesAgainstV1": 0
+      }
+    },
+    "explore": {
+      "zh": {
+        "exactDuplicatesAgainstV2": 0
+      },
+      "en": {
+        "exactDuplicatesAgainstV2": 0
+      }
+    }
+  },
+  "map": {
+    "v3": {
+      "zh": {
+        "chooseLongest": 39,
+        "chooseShortest": 40,
+        "longestTie": 101,
+        "shortestTie": 93,
+        "answerPositions": {
+          "A": 44,
+          "B": 44,
+          "C": 44
+        },
+        "uniqueLongestCorrect": 8,
+        "uniqueLongestIds": [
+          "01-v3-q10",
+          "01-v3-q11",
+          "02-v3-q04",
+          "03-v3-q02",
+          "06-v3-q10",
+          "07-v3-q12",
+          "08-v3-q05",
+          "09-v3-q04"
+        ],
+        "largerUniqueLongestGaps": []
+      },
+      "en": {
+        "chooseLongest": 34,
+        "chooseShortest": 47,
+        "longestTie": 68,
+        "shortestTie": 64,
+        "answerPositions": {
+          "A": 44,
+          "B": 44,
+          "C": 44
+        },
+        "uniqueLongestCorrect": 18,
+        "uniqueLongestIds": [
+          "02-v3-q10",
+          "03-v3-q05",
+          "04-v3-q05",
+          "04-v3-q09",
+          "04-v3-q11",
+          "05-v3-q02",
+          "05-v3-q07",
+          "05-v3-q08",
+          "06-v3-q06",
+          "06-v3-q10",
+          "08-v3-q02",
+          "08-v3-q05",
+          "09-v3-q04",
+          "09-v3-q07",
+          "09-v3-q12",
+          "10-v3-q05",
+          "10-v3-q06",
+          "10-v3-q12"
+        ],
+        "largerUniqueLongestGaps": []
+      }
+    },
+    "v2": {
+      "zh": {
+        "chooseLongest": 42,
+        "chooseShortest": 49,
+        "longestTie": 91,
+        "shortestTie": 86,
+        "answerPositions": {
+          "A": 51,
+          "B": 47,
+          "C": 34
+        },
+        "uniqueLongestCorrect": 12,
+        "uniqueLongestIds": [
+          "01-q3",
+          "01-q5",
+          "01-q7",
+          "02-v2-q08",
+          "04-q6",
+          "05-q3",
+          "06-q4",
+          "07-q1",
+          "07-q2",
+          "08-q1",
+          "09-q3",
+          "09-q4"
+        ],
+        "largerUniqueLongestGaps": []
+      },
+      "en": {
+        "chooseLongest": 44,
+        "chooseShortest": 46,
+        "longestTie": 42,
+        "shortestTie": 48,
+        "answerPositions": {
+          "A": 51,
+          "B": 47,
+          "C": 34
+        },
+        "uniqueLongestCorrect": 24,
+        "uniqueLongestIds": [
+          "01-q6",
+          "02-q12",
+          "03-v2-q02",
+          "03-q6",
+          "03-q9",
+          "04-q9",
+          "05-q1",
+          "05-q2",
+          "06-q5",
+          "06-q8",
+          "06-v2-q11",
+          "07-q2",
+          "07-q10",
+          "07-q12",
+          "08-q1",
+          "08-q4",
+          "08-q5",
+          "08-q6",
+          "08-q9",
+          "09-q4",
+          "09-v2-q05",
+          "09-q12",
+          "10-q4",
+          "10-q12"
+        ],
+        "largerUniqueLongestGaps": [
+          {
+            "id": "07-q12",
+            "lengths": [
+              44,
+              42,
+              56
+            ],
+            "gap": 12
+          },
+          {
+            "id": "08-q4",
+            "lengths": [
+              36,
+              47,
+              36
+            ],
+            "gap": 11
+          }
+        ]
+      }
+    },
+    "bySubject": {
+      "00": {
+        "zh": {
+          "chooseLongest": 3,
+          "chooseShortest": 3,
+          "longestTie": 10,
+          "shortestTie": 10,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 2,
+          "chooseShortest": 5,
+          "longestTie": 8,
+          "shortestTie": 10,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "01": {
+        "zh": {
+          "chooseLongest": 6,
+          "chooseShortest": 2,
+          "longestTie": 7,
+          "shortestTie": 8,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 2,
+          "uniqueLongestIds": [
+            "01-v3-q10",
+            "01-v3-q11"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 2,
+          "chooseShortest": 6,
+          "longestTie": 6,
+          "shortestTie": 5,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "02": {
+        "zh": {
+          "chooseLongest": 4,
+          "chooseShortest": 3,
+          "longestTie": 8,
+          "shortestTie": 6,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "02-v3-q04"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 3,
+          "chooseShortest": 4,
+          "longestTie": 4,
+          "shortestTie": 3,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "02-v3-q10"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "03": {
+        "zh": {
+          "chooseLongest": 5,
+          "chooseShortest": 2,
+          "longestTie": 7,
+          "shortestTie": 7,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "03-v3-q02"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 2,
+          "chooseShortest": 4,
+          "longestTie": 6,
+          "shortestTie": 4,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "03-v3-q05"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "04": {
+        "zh": {
+          "chooseLongest": 2,
+          "chooseShortest": 5,
+          "longestTie": 9,
+          "shortestTie": 8,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 4,
+          "chooseShortest": 5,
+          "longestTie": 6,
+          "shortestTie": 5,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 3,
+          "uniqueLongestIds": [
+            "04-v3-q05",
+            "04-v3-q09",
+            "04-v3-q11"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "05": {
+        "zh": {
+          "chooseLongest": 3,
+          "chooseShortest": 4,
+          "longestTie": 12,
+          "shortestTie": 10,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 4,
+          "chooseShortest": 4,
+          "longestTie": 8,
+          "shortestTie": 8,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 3,
+          "uniqueLongestIds": [
+            "05-v3-q02",
+            "05-v3-q07",
+            "05-v3-q08"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "06": {
+        "zh": {
+          "chooseLongest": 2,
+          "chooseShortest": 5,
+          "longestTie": 9,
+          "shortestTie": 8,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "06-v3-q10"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 2,
+          "chooseShortest": 4,
+          "longestTie": 6,
+          "shortestTie": 6,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 2,
+          "uniqueLongestIds": [
+            "06-v3-q06",
+            "06-v3-q10"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "07": {
+        "zh": {
+          "chooseLongest": 4,
+          "chooseShortest": 4,
+          "longestTie": 8,
+          "shortestTie": 8,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "07-v3-q12"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 2,
+          "chooseShortest": 3,
+          "longestTie": 7,
+          "shortestTie": 7,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "08": {
+        "zh": {
+          "chooseLongest": 5,
+          "chooseShortest": 3,
+          "longestTie": 10,
+          "shortestTie": 10,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "08-v3-q05"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 3,
+          "chooseShortest": 3,
+          "longestTie": 4,
+          "shortestTie": 5,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 2,
+          "uniqueLongestIds": [
+            "08-v3-q02",
+            "08-v3-q05"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "09": {
+        "zh": {
+          "chooseLongest": 2,
+          "chooseShortest": 5,
+          "longestTie": 11,
+          "shortestTie": 8,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 1,
+          "uniqueLongestIds": [
+            "09-v3-q04"
+          ],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 5,
+          "chooseShortest": 6,
+          "longestTie": 7,
+          "shortestTie": 4,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 3,
+          "uniqueLongestIds": [
+            "09-v3-q04",
+            "09-v3-q07",
+            "09-v3-q12"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      },
+      "10": {
+        "zh": {
+          "chooseLongest": 3,
+          "chooseShortest": 4,
+          "longestTie": 10,
+          "shortestTie": 10,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 0,
+          "uniqueLongestIds": [],
+          "largerUniqueLongestGaps": []
+        },
+        "en": {
+          "chooseLongest": 5,
+          "chooseShortest": 3,
+          "longestTie": 6,
+          "shortestTie": 7,
+          "answerPositions": {
+            "A": 4,
+            "B": 4,
+            "C": 4
+          },
+          "uniqueLongestCorrect": 3,
+          "uniqueLongestIds": [
+            "10-v3-q05",
+            "10-v3-q06",
+            "10-v3-q12"
+          ],
+          "largerUniqueLongestGaps": []
+        }
+      }
+    }
+  },
+  "explore": {
+    "knowledge_lens_probe": {
+      "positions_ABCD": {
+        "00": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "01": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "02": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "03": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "04": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "05": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "06": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "07": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "08": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "09": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "10": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "opportunities": {
+        "00": 2,
+        "01": 3,
+        "02": 3,
+        "03": 3,
+        "04": 3,
+        "05": 3,
+        "06": 3,
+        "07": 3,
+        "08": 3,
+        "09": 3,
+        "10": 3
+      },
+      "positionsChosenByLongest": {
+        "zh": {
+          "06": 1,
+          "01": 2,
+          "00": 1,
+          "03": 1,
+          "04": 2,
+          "10": 1
+        },
+        "en": {
+          "10": 1,
+          "06": 1,
+          "08": 1,
+          "07": 1,
+          "04": 1,
+          "00": 1,
+          "05": 1,
+          "09": 1
+        }
+      }
+    },
+    "task_preference_probe": {
+      "positions_ABCD": {
+        "00": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "01": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "02": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "03": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "04": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "05": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "06": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "07": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "08": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "09": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "10": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "opportunities": {
+        "00": 4,
+        "01": 5,
+        "02": 4,
+        "03": 4,
+        "04": 5,
+        "05": 4,
+        "06": 5,
+        "07": 4,
+        "08": 4,
+        "09": 5,
+        "10": 4
+      },
+      "positionsChosenByLongest": {
+        "zh": {
+          "03": 1,
+          "02": 1,
+          "00": 2,
+          "06": 1,
+          "10": 3,
+          "01": 1,
+          "09": 1,
+          "08": 1,
+          "04": 1
+        },
+        "en": {
+          "03": 1,
+          "01": 3,
+          "07": 1,
+          "04": 1,
+          "10": 3,
+          "00": 1,
+          "09": 1,
+          "08": 1
+        }
+      }
+    }
+  },
+  "exploreCombinedPositions_ABCD": {
+    "00": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "01": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "02": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "03": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "04": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "05": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "06": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "07": [
+      2,
+      2,
+      1,
+      2
+    ],
+    "08": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "09": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "10": [
+      1,
+      2,
+      2,
+      2
+    ]
+  }
+}

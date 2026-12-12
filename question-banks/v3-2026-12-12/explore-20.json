@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "lens-v3-001",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "parcel_shelf",
+    "optionIds": [
+      "lens-v3-001-opt-06",
+      "lens-v3-001-opt-07",
+      "lens-v3-001-opt-10",
+      "lens-v3-001-opt-03"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "公寓大厅试放了一个包裹架。有的包裹当天被取走，有的到第二天还没人认领。四项调查都能做，你想从哪项开始？",
+      "options": [
+        "核对到件通知有没有发出、送到和显示。",
+        "记录架子的分格、标签位置和摆放方式。",
+        "跟一次取件流程，记下来回往返的地方。",
+        "问问邻居平时怎么代领、转告和交接。"
+      ]
+    },
+    "en": {
+      "question": "An apartment lobby is testing a parcel shelf. Some parcels are picked up the same day. Others are still there the next day. You can investigate any of these four leads. Which would you start with?",
+      "options": [
+        "Check whether arrival alerts were sent, received and displayed.",
+        "Record the shelf divisions, label positions and parcel layout.",
+        "Follow a pickup from start to finish and note any steps that require backtracking.",
+        "Ask neighbors how they collect parcels for each other and pass along messages."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-001-opt-06": {
+        "subject": "06",
+        "lens": "notification_delivery",
+        "reflectionZh": "本轮你选择了「核对到件通知有没有发出、送到和显示」。",
+        "reflectionEn": "Your choice this round was “Check whether arrival alerts were sent, received and displayed.”"
+      },
+      "lens-v3-001-opt-07": {
+        "subject": "07",
+        "lens": "shelf_layout",
+        "reflectionZh": "本轮你选择了「记录架子的分格、标签位置和摆放方式」。",
+        "reflectionEn": "Your choice this round was “Record the shelf divisions, label positions and parcel layout.”"
+      },
+      "lens-v3-001-opt-10": {
+        "subject": "10",
+        "lens": "collection_process",
+        "reflectionZh": "本轮你选择了「跟一次取件流程，记下来回往返的地方」。",
+        "reflectionEn": "Your choice this round was “Follow a pickup from start to finish and note any steps that require backtracking.”"
+      },
+      "lens-v3-001-opt-03": {
+        "subject": "03",
+        "lens": "neighbor_handoffs",
+        "reflectionZh": "本轮你选择了「问问邻居平时怎么代领、转告和交接」。",
+        "reflectionEn": "Your choice this round was “Ask neighbors how they collect parcels for each other and pass along messages.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-002",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "oral_history_captions",
+    "optionIds": [
+      "lens-v3-002-opt-05",
+      "lens-v3-002-opt-06",
+      "lens-v3-002-opt-02",
+      "lens-v3-002-opt-01"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一段口述录音加了字幕，有人说容易跟上，也有人常按暂停。可以联系试看的观众，也能查看录音和播放记录。你想先调查哪项？",
+      "options": [
+        "按片段统计暂停，把不同回合的数据放在一起比较。",
+        "查播放器和字幕文件的时间记录，找有无对不齐的片段。",
+        "对照原音和字幕，找出玩笑、语气或称呼有没有变味。",
+        "请试看的观众用自己的话复述一小段，记下他们在哪里卡住。"
+      ]
+    },
+    "en": {
+      "question": "A recorded interview has captions. Some viewers find it easy to follow, while others often pause. You can contact the viewers and access the recording and playback logs. What would you investigate first?",
+      "options": [
+        "Count pauses for each segment and compare the results across screenings.",
+        "Compare player and caption timestamps to look for segments that fall out of sync.",
+        "Compare the audio and captions for changes in jokes, tone or forms of address.",
+        "Ask viewers to retell a short part in their own words and note where they get stuck."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-002-opt-05": {
+        "subject": "05",
+        "lens": "pause_pattern",
+        "reflectionZh": "本轮你选择了「按片段统计暂停，把不同回合的数据放在一起比较」。",
+        "reflectionEn": "Your choice this round was “Count pauses for each segment and compare the results across screenings.”"
+      },
+      "lens-v3-002-opt-06": {
+        "subject": "06",
+        "lens": "caption_sync",
+        "reflectionZh": "本轮你选择了「查播放器和字幕文件的时间记录，找有无对不齐的片段」。",
+        "reflectionEn": "Your choice this round was “Compare player and caption timestamps to look for segments that fall out of sync.”"
+      },
+      "lens-v3-002-opt-02": {
+        "subject": "02",
+        "lens": "speech_representation",
+        "reflectionZh": "本轮你选择了「对照原音和字幕，找出玩笑、语气或称呼有没有变味」。",
+        "reflectionEn": "Your choice this round was “Compare the audio and captions for changes in jokes, tone or forms of address.”"
+      },
+      "lens-v3-002-opt-01": {
+        "subject": "01",
+        "lens": "practice_transfer",
+        "reflectionZh": "本轮你选择了「请试看的观众用自己的话复述一小段，记下他们在哪里卡住」。",
+        "reflectionEn": "Your choice this round was “Ask viewers to retell a short part in their own words and note where they get stuck.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-003",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "refill_trial",
+    "optionIds": [
+      "lens-v3-003-opt-00",
+      "lens-v3-003-opt-05",
+      "lens-v3-003-opt-04",
+      "lens-v3-003-opt-08"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一座社区菜园旁的公共大厅试摆了补水台。团队想了解这项试验值不值得继续。四类资料都能收集，你想先看哪一类？",
+      "options": [
+        "问使用者觉得什么变化才值得继续试，再整理这些判断标准。",
+        "把补水台启用前后的领杯次数按相同星期几比较。",
+        "把清洁耗时、日常耗材和维护支出列在一起。",
+        "核对菜园灌溉与补水台同时用水的时段，比较两处用量。"
+      ]
+    },
+    "en": {
+      "question": "A public hall beside a community garden is trying out a water refill station. The team wants to learn whether to continue the trial. It can collect all four kinds of information. Which would you look at first?",
+      "options": [
+        "Ask what change would make the trial worthwhile for users, then group their criteria.",
+        "Compare cup pickups before and after the station opened, matching days of the week.",
+        "Put cleaning time, routine supplies and maintenance costs in one place.",
+        "Compare garden irrigation and refill-station use at times when both draw on the same water supply."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-003-opt-00": {
+        "subject": "00",
+        "lens": "decision_criteria",
+        "reflectionZh": "本轮你选择了「问使用者觉得什么变化才值得继续试，再整理这些判断标准」。",
+        "reflectionEn": "Your choice this round was “Ask what change would make the trial worthwhile for users, then group their criteria.”"
+      },
+      "lens-v3-003-opt-05": {
+        "subject": "05",
+        "lens": "baseline_comparison",
+        "reflectionZh": "本轮你选择了「把补水台启用前后的领杯次数按相同星期几比较」。",
+        "reflectionEn": "Your choice this round was “Compare cup pickups before and after the station opened, matching days of the week.”"
+      },
+      "lens-v3-003-opt-04": {
+        "subject": "04",
+        "lens": "operating_cost",
+        "reflectionZh": "本轮你选择了「把清洁耗时、日常耗材和维护支出列在一起」。",
+        "reflectionEn": "Your choice this round was “Put cleaning time, routine supplies and maintenance costs in one place.”"
+      },
+      "lens-v3-003-opt-08": {
+        "subject": "08",
+        "lens": "shared_water_supply",
+        "reflectionZh": "本轮你选择了「核对菜园灌溉与补水台同时用水的时段，比较两处用量」。",
+        "reflectionEn": "Your choice this round was “Compare garden irrigation and refill-station use at times when both draw on the same water supply.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-004",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "quieter_dining_room",
+    "optionIds": [
+      "lens-v3-004-opt-03",
+      "lens-v3-004-opt-02",
+      "lens-v3-004-opt-09",
+      "lens-v3-004-opt-07"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一间公共餐厅重新布置后试行安静用餐时段。大家对体验的说法不一样，四项调查都能做，你想从哪项开始？",
+      "options": [
+        "看看不同桌的人怎样提醒同伴，并记录哪些提醒最常被接受。",
+        "比较现场标牌怎么用文字和图画表达「安静用餐」。",
+        "问问对声音敏感的用餐者，哪些时段最容易感到疲惫。",
+        "记录不同桌位的回音，再比对隔板和墙面的位置。"
+      ]
+    },
+    "en": {
+      "question": "After rearranging its seating, a public dining room tried a quiet dining period. People describe the experience differently. You can investigate any of these four leads. Which would you start with?",
+      "options": [
+        "Observe how diners remind others at their table and which reminders are usually accepted.",
+        "Compare how the signs use wording and images to convey quiet dining.",
+        "Ask diners sensitive to sound when they tend to feel most fatigued.",
+        "Record echoes at different tables and compare them with the position of dividers and walls."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-004-opt-03": {
+        "subject": "03",
+        "lens": "group_norms",
+        "reflectionZh": "本轮你选择了「看看不同桌的人怎样提醒同伴，并记录哪些提醒最常被接受」。",
+        "reflectionEn": "Your choice this round was “Observe how diners remind others at their table and which reminders are usually accepted.”"
+      },
+      "lens-v3-004-opt-02": {
+        "subject": "02",
+        "lens": "sign_interpretation",
+        "reflectionZh": "本轮你选择了「比较现场标牌怎么用文字和图画表达「安静用餐」」。",
+        "reflectionEn": "Your choice this round was “Compare how the signs use wording and images to convey quiet dining.”"
+      },
+      "lens-v3-004-opt-09": {
+        "subject": "09",
+        "lens": "sensory_comfort",
+        "reflectionZh": "本轮你选择了「问问对声音敏感的用餐者，哪些时段最容易感到疲惫」。",
+        "reflectionEn": "Your choice this round was “Ask diners sensitive to sound when they tend to feel most fatigued.”"
+      },
+      "lens-v3-004-opt-07": {
+        "subject": "07",
+        "lens": "acoustic_layout",
+        "reflectionZh": "本轮你选择了「记录不同桌位的回音，再比对隔板和墙面的位置」。",
+        "reflectionEn": "Your choice this round was “Record echoes at different tables and compare them with the position of dividers and walls.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-005",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "evening_practice_room",
+    "optionIds": [
+      "lens-v3-005-opt-09",
+      "lens-v3-005-opt-10",
+      "lens-v3-005-opt-01",
+      "lens-v3-005-opt-04"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一处夜间练习室开放了两个星期，回访的人不多。四条线索都能查到，你最想先了解哪条？",
+      "options": [
+        "问来过的人，下班或放学后哪个时段还有精力练习。",
+        "试约第二次练习，记录从选时段到拿到确认需要做什么。",
+        "看第一次来的人有没有得到反馈，并知道下次能继续练什么。",
+        "比较各时段的到访人数和工作人员投入，看看开放时间怎么分配。"
+      ]
+    },
+    "en": {
+      "question": "An evening practice room has been open for two weeks. Few people have returned. All four leads are available. Which would you follow first?",
+      "options": [
+        "Ask past visitors when they still have energy to practice after work or school.",
+        "Try booking a second visit and note the steps from picking a slot to getting confirmation.",
+        "See whether first-time visitors received feedback and knew what to practice next.",
+        "Compare visitor numbers and staffing across time slots to see how opening hours are allocated."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-005-opt-09": {
+        "subject": "09",
+        "lens": "energy_constraints",
+        "reflectionZh": "本轮你选择了「问来过的人，下班或放学后哪个时段还有精力练习」。",
+        "reflectionEn": "Your choice this round was “Ask past visitors when they still have energy to practice after work or school.”"
+      },
+      "lens-v3-005-opt-10": {
+        "subject": "10",
+        "lens": "return_booking",
+        "reflectionZh": "本轮你选择了「试约第二次练习，记录从选时段到拿到确认需要做什么」。",
+        "reflectionEn": "Your choice this round was “Try booking a second visit and note the steps from picking a slot to getting confirmation.”"
+      },
+      "lens-v3-005-opt-01": {
+        "subject": "01",
+        "lens": "practice_feedback",
+        "reflectionZh": "本轮你选择了「看第一次来的人有没有得到反馈，并知道下次能继续练什么」。",
+        "reflectionEn": "Your choice this round was “See whether first-time visitors received feedback and knew what to practice next.”"
+      },
+      "lens-v3-005-opt-04": {
+        "subject": "04",
+        "lens": "staffing_tradeoffs",
+        "reflectionZh": "本轮你选择了「比较各时段的到访人数和工作人员投入，看看开放时间怎么分配」。",
+        "reflectionEn": "Your choice this round was “Compare visitor numbers and staffing across time slots to see how opening hours are allocated.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-006",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "clothing_exchange",
+    "optionIds": [
+      "lens-v3-006-opt-04",
+      "lens-v3-006-opt-00",
+      "lens-v3-006-opt-08",
+      "lens-v3-006-opt-02"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "几个人整理社区衣物交换会的记录，有些衣物很快就被换走，有些没动。四项都可查，你最想先看看哪项？",
+      "options": [
+        "分品类记下带来的数量和被换走的数量，看看下场哪些类别可以少备一点。",
+        "把参加者提到的合身、实用和风格列出来，看他们遇到冲突时怎么取舍。",
+        "按衣物用料分组，追踪剩下的衣服进入了再用、修补还是废弃。",
+        "比较衣物标签的照片、用词和摆法，看它们传达了什么印象。"
+      ]
+    },
+    "en": {
+      "question": "A group is reviewing a clothing exchange. Some items were taken quickly and others stayed put. You can investigate any of these four leads. Which would you start with?",
+      "options": [
+        "Compare items brought and taken by category to see where the next event might start with less.",
+        "List fit, practicality and style as participants mention them, then see how they choose when those criteria conflict.",
+        "Group leftover clothing by material and track what was reused, repaired or discarded.",
+        "Compare the photos, wording and presentation on the tags to see what impression they convey."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-006-opt-04": {
+        "subject": "04",
+        "lens": "supply_matching",
+        "reflectionZh": "本轮你选择了「分品类记下带来的数量和被换走的数量，看看下场哪些类别可以少备一点」。",
+        "reflectionEn": "Your choice this round was “Compare items brought and taken by category to see where the next event might start with less.”"
+      },
+      "lens-v3-006-opt-00": {
+        "subject": "00",
+        "lens": "criteria_comparison",
+        "reflectionZh": "本轮你选择了「把参加者提到的合身、实用和风格列出来，看他们遇到冲突时怎么取舍」。",
+        "reflectionEn": "Your choice this round was “List fit, practicality and style as participants mention them, then see how they choose when those criteria conflict.”"
+      },
+      "lens-v3-006-opt-08": {
+        "subject": "08",
+        "lens": "reuse_pathways",
+        "reflectionZh": "本轮你选择了「按衣物用料分组，追踪剩下的衣服进入了再用、修补还是废弃」。",
+        "reflectionEn": "Your choice this round was “Group leftover clothing by material and track what was reused, repaired or discarded.”"
+      },
+      "lens-v3-006-opt-02": {
+        "subject": "02",
+        "lens": "display_story",
+        "reflectionZh": "本轮你选择了「比较衣物标签的照片、用词和摆法，看它们传达了什么印象」。",
+        "reflectionEn": "Your choice this round was “Compare the photos, wording and presentation on the tags to see what impression they convey.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-007",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "rain_level_watch",
+    "optionIds": [
+      "lens-v3-007-opt-08",
+      "lens-v3-007-opt-01",
+      "lens-v3-007-opt-05",
+      "lens-v3-007-opt-06"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一个志愿小组在下雨后记录流经农田的溪流水位。有时同一天的两条记录差很多。四类线索都能查，你想先了解什么？",
+      "options": [
+        "对照农田排水沟汇入溪流的时间和两次水位记录。",
+        "请两位新手照说明各读一次水尺，看看他们在哪一步开始用不同方法。",
+        "让几个人在同一地点同时各自读数，再把读数之差和早晚差异比较。",
+        "查记录表和手机的日期设置，看看同一天的记录按哪个时间归组。"
+      ]
+    },
+    "en": {
+      "question": "Volunteers record the level of a stream beside farmland after rain. Sometimes two readings on the same day are far apart. All four leads are available. What would you look at first?",
+      "options": [
+        "Compare the timing of flows from the field drains with the two stream readings.",
+        "Have two beginners read the gauge using the instructions and see where their methods diverge.",
+        "Have several people read the same gauge at the same time and compare the differences with those seen between morning and evening.",
+        "Check the date settings on the phone and log to see how readings were assigned to a day."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-007-opt-08": {
+        "subject": "08",
+        "lens": "catchment_runoff",
+        "reflectionZh": "本轮你选择了「对照农田排水沟汇入溪流的时间和两次水位记录」。",
+        "reflectionEn": "Your choice this round was “Compare the timing of flows from the field drains with the two stream readings.”"
+      },
+      "lens-v3-007-opt-01": {
+        "subject": "01",
+        "lens": "reading_instruction",
+        "reflectionZh": "本轮你选择了「请两位新手照说明各读一次水尺，看看他们在哪一步开始用不同方法」。",
+        "reflectionEn": "Your choice this round was “Have two beginners read the gauge using the instructions and see where their methods diverge.”"
+      },
+      "lens-v3-007-opt-05": {
+        "subject": "05",
+        "lens": "measurement_variation",
+        "reflectionZh": "本轮你选择了「让几个人在同一地点同时各自读数，再把读数之差和早晚差异比较」。",
+        "reflectionEn": "Your choice this round was “Have several people read the same gauge at the same time and compare the differences with those seen between morning and evening.”"
+      },
+      "lens-v3-007-opt-06": {
+        "subject": "06",
+        "lens": "timestamp_alignment",
+        "reflectionZh": "本轮你选择了「查记录表和手机的日期设置，看看同一天的记录按哪个时间归组」。",
+        "reflectionEn": "Your choice this round was “Check the date settings on the phone and log to see how readings were assigned to a day.”"
+      }
+    }
+  },
+  {
+    "id": "lens-v3-008",
+    "questionMode": "knowledge_lens_probe",
+    "scenarioType": "seating_choice",
+    "optionIds": [
+      "lens-v3-008-opt-07",
+      "lens-v3-008-opt-09",
+      "lens-v3-008-opt-03",
+      "lens-v3-008-opt-10"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一个小型现场演出有几个票价相同的座区。有些区域总是早早坐满。四种观察都能做，你最想先看哪种？",
+      "options": [
+        "从各区坐着看舞台，记录前排和立柱会挡住哪里。",
+        "请坐过不同座区的人比较一段时间后的颈肩和听觉感受。",
+        "观察结伴来的观众怎样占位、找同伴和挪座。",
+        "从验票处分别走到各座区，比较哪些地方最容易需要问路。"
+      ]
+    },
+    "en": {
+      "question": "A small live show has several seating areas at the same price. Some consistently fill early. All four observations are possible. Which would you make first?",
+      "options": [
+        "Sit in each area and record where people in front or pillars block the stage.",
+        "Ask people who have used different areas how their neck, shoulders and ears feel after a while.",
+        "Watch how people arriving together save seats, find each other and move around.",
+        "Walk from ticket check to each seating area and note where directions are needed."
+      ]
+    },
+    "optionProfiles": {
+      "lens-v3-008-opt-07": {
+        "subject": "07",
+        "lens": "stage_sightline",
+        "reflectionZh": "本轮你选择了「从各区坐着看舞台，记录前排和立柱会挡住哪里」。",
+        "reflectionEn": "Your choice this round was “Sit in each area and record where people in front or pillars block the stage.”"
+      },
+      "lens-v3-008-opt-09": {
+        "subject": "09",
+        "lens": "seated_comfort",
+        "reflectionZh": "本轮你选择了「请坐过不同座区的人比较一段时间后的颈肩和听觉感受」。",
+        "reflectionEn": "Your choice this round was “Ask people who have used different areas how their neck, shoulders and ears feel after a while.”"
+      },
+      "lens-v3-008-opt-03": {
+        "subject": "03",
+        "lens": "group_seating",
+        "reflectionZh": "本轮你选择了「观察结伴来的观众怎样占位、找同伴和挪座」。",
+        "reflectionEn": "Your choice this round was “Watch how people arriving together save seats, find each other and move around.”"
+      },
+      "lens-v3-008-opt-10": {
+        "subject": "10",
+        "lens": "seating_support",
+        "reflectionZh": "本轮你选择了「从验票处分别走到各座区，比较哪些地方最容易需要问路」。",
+        "reflectionEn": "Your choice this round was “Walk from ticket check to each seating area and note where directions are needed.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-001",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "lost_property_trial",
+    "optionIds": [
+      "task-v3-001-opt-06",
+      "task-v3-001-opt-10",
+      "task-v3-001-opt-03",
+      "task-v3-001-opt-07"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "公共活动室准备试行一套失物认领方案。四项是同一轮可独立做的小试，资料和帮手都已备好，用时相近。你更想领哪项？",
+      "options": [
+        "试做一张能按日期和物品类别检索的电子登记表。",
+        "请两位来访者演练认领，整理他们各自需要几步。",
+        "试写一份场地成员交接失物的约定，请使用者一起改。",
+        "试装两种摆放托盘，看看常见物品怎么分格更稳。"
+      ]
+    },
+    "en": {
+      "question": "A public activity room is preparing a lost-property trial. The four small tests can run independently. Each has the materials and help it needs and takes about as long. Which would you take on?",
+      "options": [
+        "Prototype a digital log that lets people search by date and item type.",
+        "Have two visitors try claiming an item and map the steps each person needs.",
+        "Draft an agreement for how room users hand over found items and revise it with them.",
+        "Try two tray designs and see how compartments can keep common items in place."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-001-opt-06": {
+        "subject": "06",
+        "lens": "claim_search",
+        "reflectionZh": "本轮你选择了「试做一张能按日期和物品类别检索的电子登记表」。",
+        "reflectionEn": "Your choice this round was “Prototype a digital log that lets people search by date and item type.”"
+      },
+      "task-v3-001-opt-10": {
+        "subject": "10",
+        "lens": "claim_journey",
+        "reflectionZh": "本轮你选择了「请两位来访者演练认领，整理他们各自需要几步」。",
+        "reflectionEn": "Your choice this round was “Have two visitors try claiming an item and map the steps each person needs.”"
+      },
+      "task-v3-001-opt-03": {
+        "subject": "03",
+        "lens": "claim_agreement",
+        "reflectionZh": "本轮你选择了「试写一份场地成员交接失物的约定，请使用者一起改」。",
+        "reflectionEn": "Your choice this round was “Draft an agreement for how room users hand over found items and revise it with them.”"
+      },
+      "task-v3-001-opt-07": {
+        "subject": "07",
+        "lens": "claim_tray",
+        "reflectionZh": "本轮你选择了「试装两种摆放托盘，看看常见物品怎么分格更稳」。",
+        "reflectionEn": "Your choice this round was “Try two tray designs and see how compartments can keep common items in place.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-002",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "texture_collection",
+    "optionIds": [
+      "task-v3-002-opt-02",
+      "task-v3-002-opt-05",
+      "task-v3-002-opt-09",
+      "task-v3-002-opt-01"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "有人做了一套「摸纹理猜物件」的体验。现成材料和试用者都已到位，下面四项改进每项约半小时，没有固定顺序。你更愿意做哪项？",
+      "options": [
+        "把四块纹理样片排成两种图案，比较各自给人的视觉和触觉印象。",
+        "交换两组的摸样顺序，对比同一块样片的辨认结果。",
+        "请试用者比较不同拿握姿势下短时触摸的舒适感。",
+        "做一轮有提示的练习，看哪种反馈能帮新手在下一轮摸出物件。"
+      ]
+    },
+    "en": {
+      "question": "A group made a game where visitors identify objects by feeling their textures. The materials and testers are ready. Each improvement takes about half an hour and can be done in any order. Which would you prefer?",
+      "options": [
+        "Arrange four texture samples into two patterns and compare the visual and tactile impressions they make.",
+        "Swap the sample order for two groups and compare how they identify the same piece.",
+        "Ask testers to compare how comfortable different grips feel during brief trials.",
+        "Design a guided practice round and see which feedback helps beginners identify objects by touch next time."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-002-opt-02": {
+        "subject": "02",
+        "lens": "texture_arrangement",
+        "reflectionZh": "本轮你选择了「把四块纹理样片排成两种图案，比较各自给人的视觉和触觉印象」。",
+        "reflectionEn": "Your choice this round was “Arrange four texture samples into two patterns and compare the visual and tactile impressions they make.”"
+      },
+      "task-v3-002-opt-05": {
+        "subject": "05",
+        "lens": "texture_evidence",
+        "reflectionZh": "本轮你选择了「交换两组的摸样顺序，对比同一块样片的辨认结果」。",
+        "reflectionEn": "Your choice this round was “Swap the sample order for two groups and compare how they identify the same piece.”"
+      },
+      "task-v3-002-opt-09": {
+        "subject": "09",
+        "lens": "texture_comfort",
+        "reflectionZh": "本轮你选择了「请试用者比较不同拿握姿势下短时触摸的舒适感」。",
+        "reflectionEn": "Your choice this round was “Ask testers to compare how comfortable different grips feel during brief trials.”"
+      },
+      "task-v3-002-opt-01": {
+        "subject": "01",
+        "lens": "guided_texture_feedback",
+        "reflectionZh": "本轮你选择了「做一轮有提示的练习，看哪种反馈能帮新手在下一轮摸出物件」。",
+        "reflectionEn": "Your choice this round was “Design a guided practice round and see which feedback helps beginners identify objects by touch next time.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-003",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "courtyard_cover",
+    "optionIds": [
+      "task-v3-003-opt-00",
+      "task-v3-003-opt-04",
+      "task-v3-003-opt-07",
+      "task-v3-003-opt-08"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "几个人想在院子里试放一个等候时遮阳的小棚。不同任务都能独立试，有材料说明和帮手，时间相近。你愿意负责哪项？",
+      "options": [
+        "把现场意见整理成三条判断标准，试用它们比较两种办法。",
+        "列出两份同样能用的搭建方案的购买和维护支出。",
+        "用同一组小模型试两种支撑位置，记录遮挡和可用空间。",
+        "画出棚顶雨水的去向，比较两种放法对旁边种植区的影响。"
+      ]
+    },
+    "en": {
+      "question": "A group wants to try a small shade shelter for people waiting in a courtyard. Each task can be tried independently, with materials, instructions and help. They take about as long. Which would you take on?",
+      "options": [
+        "Turn feedback into three decision criteria and try applying them to two proposals.",
+        "List the purchase and upkeep costs of two workable designs.",
+        "Use the same model kit to try two support layouts and record obstructions and usable space.",
+        "Trace runoff from the roof and compare how two placements affect the planting area."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-003-opt-00": {
+        "subject": "00",
+        "lens": "shelter_decision_criteria",
+        "reflectionZh": "本轮你选择了「把现场意见整理成三条判断标准，试用它们比较两种办法」。",
+        "reflectionEn": "Your choice this round was “Turn feedback into three decision criteria and try applying them to two proposals.”"
+      },
+      "task-v3-003-opt-04": {
+        "subject": "04",
+        "lens": "shelter_costing",
+        "reflectionZh": "本轮你选择了「列出两份同样能用的搭建方案的购买和维护支出」。",
+        "reflectionEn": "Your choice this round was “List the purchase and upkeep costs of two workable designs.”"
+      },
+      "task-v3-003-opt-07": {
+        "subject": "07",
+        "lens": "shelter_form",
+        "reflectionZh": "本轮你选择了「用同一组小模型试两种支撑位置，记录遮挡和可用空间」。",
+        "reflectionEn": "Your choice this round was “Use the same model kit to try two support layouts and record obstructions and usable space.”"
+      },
+      "task-v3-003-opt-08": {
+        "subject": "08",
+        "lens": "shelter_surface_water",
+        "reflectionZh": "本轮你选择了「画出棚顶雨水的去向，比较两种放法对旁边种植区的影响」。",
+        "reflectionEn": "Your choice this round was “Trace runoff from the roof and compare how two placements affect the planting area.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-004",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "time_exchange",
+    "optionIds": [
+      "task-v3-004-opt-01",
+      "task-v3-004-opt-04",
+      "task-v3-004-opt-06",
+      "task-v3-004-opt-03"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "邻里试行技能互换。规则草案已定，四个岗位能同期开工，每项都有同样时长和支持。你更想领哪一个？",
+      "options": [
+        "做一个十分钟试教样例，帮初次教别人的人练习给反馈。",
+        "比较每轮可安排的交换数和协调工时，提出两种规模方案。",
+        "试做一个录入技能和空档的表单，检查系统怎样避开时间重叠。",
+        "召集两位参与者比较他们对互换的期待，整理共同约定。"
+      ]
+    },
+    "en": {
+      "question": "A neighborhood is trying a skill swap. Draft rules are ready. Four roles can start at the same time, with similar time and support. Which would you choose?",
+      "options": [
+        "Create a ten-minute teaching example to help first-time instructors practice giving feedback.",
+        "Compare the number of exchanges per round with coordination time and propose two ways to size the program.",
+        "Prototype a skills and availability form and check how it handles overlapping slots.",
+        "Bring two participants together to compare their expectations and draw up a shared agreement."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-004-opt-01": {
+        "subject": "01",
+        "lens": "peer_teaching_template",
+        "reflectionZh": "本轮你选择了「做一个十分钟试教样例，帮初次教别人的人练习给反馈」。",
+        "reflectionEn": "Your choice this round was “Create a ten-minute teaching example to help first-time instructors practice giving feedback.”"
+      },
+      "task-v3-004-opt-04": {
+        "subject": "04",
+        "lens": "coordination_capacity",
+        "reflectionZh": "本轮你选择了「比较每轮可安排的交换数和协调工时，提出两种规模方案」。",
+        "reflectionEn": "Your choice this round was “Compare the number of exchanges per round with coordination time and propose two ways to size the program.”"
+      },
+      "task-v3-004-opt-06": {
+        "subject": "06",
+        "lens": "availability_form",
+        "reflectionZh": "本轮你选择了「试做一个录入技能和空档的表单，检查系统怎样避开时间重叠」。",
+        "reflectionEn": "Your choice this round was “Prototype a skills and availability form and check how it handles overlapping slots.”"
+      },
+      "task-v3-004-opt-03": {
+        "subject": "03",
+        "lens": "reciprocity_expectations",
+        "reflectionZh": "本轮你选择了「召集两位参与者比较他们对互换的期待，整理共同约定」。",
+        "reflectionEn": "Your choice this round was “Bring two participants together to compare their expectations and draw up a shared agreement.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-005",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "indoor_plant_notes",
+    "optionIds": [
+      "task-v3-005-opt-05",
+      "task-v3-005-opt-08",
+      "task-v3-005-opt-10",
+      "task-v3-005-opt-02"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "街区公告栏邀请大家做一页「窗边植物观察」。已收集好照片、记录和访谈，每项工作都是一页内可交付的小任务。你更愿意做哪项？",
+      "options": [
+        "核对两份观察记录是不是在相同条件下取得，标出可比较的地方。",
+        "拿现成记录绘制一个窗边光照与浇水的环境示意。",
+        "用现有访谈记录做两版查找示意，标出路过的人找到想读的观察需要几步。",
+        "把三张照片从同一角度排起来，做一小段看得懂的变化故事。"
+      ]
+    },
+    "en": {
+      "question": "A neighborhood noticeboard is inviting one-page observations on windowsill plants. Photos, logs and interviews are ready. Each task produces a small contribution that fits on one page. Which would you prefer?",
+      "options": [
+        "Check whether two logs were collected under comparable conditions and mark the parts worth comparing.",
+        "Use the existing records to sketch the light and watering conditions by the window.",
+        "Use the interview notes to sketch two layouts and trace the steps a passer-by would take to find an observation.",
+        "Arrange three photos from the same angle into a short visual account of what changed."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-005-opt-05": {
+        "subject": "05",
+        "lens": "plant_log_comparability",
+        "reflectionZh": "本轮你选择了「核对两份观察记录是不是在相同条件下取得，标出可比较的地方」。",
+        "reflectionEn": "Your choice this round was “Check whether two logs were collected under comparable conditions and mark the parts worth comparing.”"
+      },
+      "task-v3-005-opt-08": {
+        "subject": "08",
+        "lens": "plant_light_water",
+        "reflectionZh": "本轮你选择了「拿现成记录绘制一个窗边光照与浇水的环境示意」。",
+        "reflectionEn": "Your choice this round was “Use the existing records to sketch the light and watering conditions by the window.”"
+      },
+      "task-v3-005-opt-10": {
+        "subject": "10",
+        "lens": "noticeboard_access",
+        "reflectionZh": "本轮你选择了「用现有访谈记录做两版查找示意，标出路过的人找到想读的观察需要几步」。",
+        "reflectionEn": "Your choice this round was “Use the interview notes to sketch two layouts and trace the steps a passer-by would take to find an observation.”"
+      },
+      "task-v3-005-opt-02": {
+        "subject": "02",
+        "lens": "plant_visual_narrative",
+        "reflectionZh": "本轮你选择了「把三张照片从同一角度排起来，做一小段看得懂的变化故事」。",
+        "reflectionEn": "Your choice this round was “Arrange three photos from the same angle into a short visual account of what changed.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-006",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "short_audio_route",
+    "optionIds": [
+      "task-v3-006-opt-09",
+      "task-v3-006-opt-02",
+      "task-v3-006-opt-06",
+      "task-v3-006-opt-10"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一间读书室试做一段可听的入门介绍。录音和试用名额已准备好，四项都是同一轮的小测试。你更愿意负责哪项？",
+      "options": [
+        "请试听者比较连续听和分段听时各自哪里觉得吃力。",
+        "录两种开场说法，请试听者说说各自给人的感觉。",
+        "在两种设备上试暂停和返回，核对播放器记住了什么。",
+        "模拟第一次来访，试试从入口找到再播放介绍要经过哪些步骤。"
+      ]
+    },
+    "en": {
+      "question": "A reading room is testing a short audio introduction. Recordings and tester slots are ready. The four tasks are small tests in the same round. Which would you take on?",
+      "options": [
+        "Ask testers where they feel listening effort differs between continuous and segmented versions.",
+        "Record two opening lines and ask listeners what impression each creates.",
+        "Pause and return on two devices to check what the player remembers.",
+        "Simulate a first visit and track the steps from the entrance to finding and playing the introduction."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-006-opt-09": {
+        "subject": "09",
+        "lens": "audio_listening_effort",
+        "reflectionZh": "本轮你选择了「请试听者比较连续听和分段听时各自哪里觉得吃力」。",
+        "reflectionEn": "Your choice this round was “Ask testers where they feel listening effort differs between continuous and segmented versions.”"
+      },
+      "task-v3-006-opt-02": {
+        "subject": "02",
+        "lens": "audio_wording_tone",
+        "reflectionZh": "本轮你选择了「录两种开场说法，请试听者说说各自给人的感觉」。",
+        "reflectionEn": "Your choice this round was “Record two opening lines and ask listeners what impression each creates.”"
+      },
+      "task-v3-006-opt-06": {
+        "subject": "06",
+        "lens": "audio_resume_state",
+        "reflectionZh": "本轮你选择了「在两种设备上试暂停和返回，核对播放器记住了什么」。",
+        "reflectionEn": "Your choice this round was “Pause and return on two devices to check what the player remembers.”"
+      },
+      "task-v3-006-opt-10": {
+        "subject": "10",
+        "lens": "audio_findability",
+        "reflectionZh": "本轮你选择了「模拟第一次来访，试试从入口找到再播放介绍要经过哪些步骤」。",
+        "reflectionEn": "Your choice this round was “Simulate a first visit and track the steps from the entrance to finding and playing the introduction.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-007",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "sport_kit_reuse",
+    "optionIds": [
+      "task-v3-007-opt-08",
+      "task-v3-007-opt-07",
+      "task-v3-007-opt-00",
+      "task-v3-007-opt-04"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "活动室攒了几箱运动用品，准备整理后再分配。四项工作可以同时试，用到的材料都在，投入相近。你更愿意做哪项？",
+      "options": [
+        "按材料给物品分类，画出再用、翻修和回收后的去向。",
+        "按物品尺寸和重量试摆两种架内布局，记录空间和取放限制。",
+        "草拟一条决定「直接转借」还是「先处理」的规则，用几个例子试一遍。",
+        "估算两种分拨办法所需的储位和工作人员时间。"
+      ]
+    },
+    "en": {
+      "question": "An activity room has collected several boxes of sports equipment to sort and redistribute. All four tasks can run in parallel, with similar time and materials. Which would you prefer?",
+      "options": [
+        "Sort the items by material and map where they go when reused, refurbished or recycled.",
+        "Try two shelf layouts based on size and weight and note space and handling constraints.",
+        "Draft a rule for lending an item as it is or processing it first, then test it on a few examples.",
+        "Estimate the storage space and staff time needed for two distribution plans."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-007-opt-08": {
+        "subject": "08",
+        "lens": "reuse_materials",
+        "reflectionZh": "本轮你选择了「按材料给物品分类，画出再用、翻修和回收后的去向」。",
+        "reflectionEn": "Your choice this round was “Sort the items by material and map where they go when reused, refurbished or recycled.”"
+      },
+      "task-v3-007-opt-07": {
+        "subject": "07",
+        "lens": "reuse_rack",
+        "reflectionZh": "本轮你选择了「按物品尺寸和重量试摆两种架内布局，记录空间和取放限制」。",
+        "reflectionEn": "Your choice this round was “Try two shelf layouts based on size and weight and note space and handling constraints.”"
+      },
+      "task-v3-007-opt-00": {
+        "subject": "00",
+        "lens": "reuse_decision_rule",
+        "reflectionZh": "本轮你选择了「草拟一条决定「直接转借」还是「先处理」的规则，用几个例子试一遍」。",
+        "reflectionEn": "Your choice this round was “Draft a rule for lending an item as it is or processing it first, then test it on a few examples.”"
+      },
+      "task-v3-007-opt-04": {
+        "subject": "04",
+        "lens": "reuse_capacity",
+        "reflectionZh": "本轮你选择了「估算两种分拨办法所需的储位和工作人员时间」。",
+        "reflectionEn": "Your choice this round was “Estimate the storage space and staff time needed for two distribution plans.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-008",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "shared_drawing_hour",
+    "optionIds": [
+      "task-v3-008-opt-03",
+      "task-v3-008-opt-01",
+      "task-v3-008-opt-02",
+      "task-v3-008-opt-09"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一间公共休息室试开「一起画一小时」。下一轮已有参加者和材料，四项工作可独立进行，用时相近。你想负责哪项？",
+      "options": [
+        "和参加者拟一份同桌分享用品与作品的约定。",
+        "做一张新手练习卡，看看换个物件时大家还能不能用上同一画法。",
+        "用同一套示例，做两种不同的构图展示供大家比较。",
+        "问问参加者坐多久想停一下，试排一种更舒服的休息节奏。"
+      ]
+    },
+    "en": {
+      "question": "A public lounge is trying an hour of drawing together. Participants and materials are ready for the next session. Each job can be done independently in about the same time. Which would you take on?",
+      "options": [
+        "Work with participants on agreements for sharing supplies and showing work at a table.",
+        "Make a practice card for beginners and see whether they can use the technique on a different object.",
+        "Make two contrasting displays of composition using the same sample material.",
+        "Ask when participants feel ready for a break and try a more comfortable rest schedule."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-008-opt-03": {
+        "subject": "03",
+        "lens": "drawing_table_norms",
+        "reflectionZh": "本轮你选择了「和参加者拟一份同桌分享用品与作品的约定」。",
+        "reflectionEn": "Your choice this round was “Work with participants on agreements for sharing supplies and showing work at a table.”"
+      },
+      "task-v3-008-opt-01": {
+        "subject": "01",
+        "lens": "drawing_practice_prompt",
+        "reflectionZh": "本轮你选择了「做一张新手练习卡，看看换个物件时大家还能不能用上同一画法」。",
+        "reflectionEn": "Your choice this round was “Make a practice card for beginners and see whether they can use the technique on a different object.”"
+      },
+      "task-v3-008-opt-02": {
+        "subject": "02",
+        "lens": "drawing_composition",
+        "reflectionZh": "本轮你选择了「用同一套示例，做两种不同的构图展示供大家比较」。",
+        "reflectionEn": "Your choice this round was “Make two contrasting displays of composition using the same sample material.”"
+      },
+      "task-v3-008-opt-09": {
+        "subject": "09",
+        "lens": "drawing_rest_rhythm",
+        "reflectionZh": "本轮你选择了「问问参加者坐多久想停一下，试排一种更舒服的休息节奏」。",
+        "reflectionEn": "Your choice this round was “Ask when participants feel ready for a break and try a more comfortable rest schedule.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-009",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "shared_departure_board",
+    "optionIds": [
+      "task-v3-009-opt-10",
+      "task-v3-009-opt-06",
+      "task-v3-009-opt-05",
+      "task-v3-009-opt-00"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "几个街坊把不同出发点的接送消息汇总到一块板上。信息都备齐了，试用者也已到场，四项改进各可独立试半小时。你更愿意做哪项？",
+      "options": [
+        "请已到场的两位新手走一遍模拟路线，记录从找出发点到上车哪里需要问路。",
+        "试做一条更新规则，让改动的时间能同步到手机和信息板。",
+        "抽几条记录和已有的现场时间对照，看看误差是否集中在某类时段。",
+        "做一个比较表，让人能同时看总用时、步行和等候怎么取舍。"
+      ]
+    },
+    "en": {
+      "question": "Neighbors have combined pickup information for several departure points on one board. The information is ready and testers are on site. Each improvement can be tried independently in half an hour. Which would you prefer?",
+      "options": [
+        "Ask two first-time users already on site to try the simulated route, noting where they ask for help between finding the departure point and boarding.",
+        "Prototype a rule that sends a changed time to both phones and the board.",
+        "Sample a few entries and check them against existing observations to see when discrepancies cluster.",
+        "Make a comparison that lets people weigh total time, walking and waiting together."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-009-opt-10": {
+        "subject": "10",
+        "lens": "departure_user_journey",
+        "reflectionZh": "本轮你选择了「请已到场的两位新手走一遍模拟路线，记录从找出发点到上车哪里需要问路」。",
+        "reflectionEn": "Your choice this round was “Ask two first-time users already on site to try the simulated route, noting where they ask for help between finding the departure point and boarding.”"
+      },
+      "task-v3-009-opt-06": {
+        "subject": "06",
+        "lens": "departure_updates",
+        "reflectionZh": "本轮你选择了「试做一条更新规则，让改动的时间能同步到手机和信息板」。",
+        "reflectionEn": "Your choice this round was “Prototype a rule that sends a changed time to both phones and the board.”"
+      },
+      "task-v3-009-opt-05": {
+        "subject": "05",
+        "lens": "departure_record_quality",
+        "reflectionZh": "本轮你选择了「抽几条记录和已有的现场时间对照，看看误差是否集中在某类时段」。",
+        "reflectionEn": "Your choice this round was “Sample a few entries and check them against existing observations to see when discrepancies cluster.”"
+      },
+      "task-v3-009-opt-00": {
+        "subject": "00",
+        "lens": "departure_comparison",
+        "reflectionZh": "本轮你选择了「做一个比较表，让人能同时看总用时、步行和等候怎么取舍」。",
+        "reflectionEn": "Your choice this round was “Make a comparison that lets people weigh total time, walking and waiting together.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-010",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "shared_cooking_notes",
+    "optionIds": [
+      "task-v3-010-opt-01",
+      "task-v3-010-opt-03",
+      "task-v3-010-opt-04",
+      "task-v3-010-opt-09"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "几户人家想合写一份日常配餐笔记。厨房例子、匿名访谈摘录和记录已备好，四项任务都是一页小稿，能同时写。你愿意接哪项？",
+      "options": [
+        "做一组「换一份现有食材还能怎么搭」的小练习，留一个回顾问题。",
+        "阅读各家关于谁做、谁选和怎么分的摘录，再整理几种协商方式。",
+        "比较两种采购安排在花费和备料时间上的差异。",
+        "从站久会累的人留下的摘录里，整理哪些操作时最常需要休息或换姿势。"
+      ]
+    },
+    "en": {
+      "question": "Several households want to write shared notes on everyday meal planning. Kitchen examples, anonymous interview excerpts and logs are ready. Each task is a one-page contribution that can be drafted independently. Which would you choose?",
+      "options": [
+        "Create a short exercise on adapting a meal to a different ingredient and add one question for reflection.",
+        "Read the excerpts on how households agree who cooks, who chooses and how to share, then summarize a few approaches.",
+        "Compare two shopping arrangements by spending and preparation time.",
+        "Use the excerpts from people who tire from standing to identify which steps most often prompt them to rest or change posture."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-010-opt-01": {
+        "subject": "01",
+        "lens": "cooking_transfer_practice",
+        "reflectionZh": "本轮你选择了「做一组「换一份现有食材还能怎么搭」的小练习，留一个回顾问题」。",
+        "reflectionEn": "Your choice this round was “Create a short exercise on adapting a meal to a different ingredient and add one question for reflection.”"
+      },
+      "task-v3-010-opt-03": {
+        "subject": "03",
+        "lens": "cooking_shared_norms",
+        "reflectionZh": "本轮你选择了「阅读各家关于谁做、谁选和怎么分的摘录，再整理几种协商方式」。",
+        "reflectionEn": "Your choice this round was “Read the excerpts on how households agree who cooks, who chooses and how to share, then summarize a few approaches.”"
+      },
+      "task-v3-010-opt-04": {
+        "subject": "04",
+        "lens": "cooking_purchase_pattern",
+        "reflectionZh": "本轮你选择了「比较两种采购安排在花费和备料时间上的差异」。",
+        "reflectionEn": "Your choice this round was “Compare two shopping arrangements by spending and preparation time.”"
+      },
+      "task-v3-010-opt-09": {
+        "subject": "09",
+        "lens": "cooking_physical_effort",
+        "reflectionZh": "本轮你选择了「从站久会累的人留下的摘录里，整理哪些操作时最常需要休息或换姿势」。",
+        "reflectionEn": "Your choice this round was “Use the excerpts from people who tire from standing to identify which steps most often prompt them to rest or change posture.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-011",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "outdoor_lighting",
+    "optionIds": [
+      "task-v3-011-opt-07",
+      "task-v3-011-opt-00",
+      "task-v3-011-opt-08",
+      "task-v3-011-opt-05"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一个街区准备为晚间公共活动试摆几盏灯。位置和各项所需材料都备好了，四项小测试能独立进行，用时相近。你更愿意负责哪项？",
+      "options": [
+        "试摆两种支撑位置，画出灯和线怎样绕开通行区域。",
+        "把照清、少打扰和容易收拾三条要求整理成一个方案对照表。",
+        "画出灯照到的草丛和树篱，安排一轮对照观察，看看两处夜间昆虫出现的情况。",
+        "用同一把测光仪重复测几个位置，比较每个点的读数有多稳定。"
+      ]
+    },
+    "en": {
+      "question": "A neighborhood is testing lights for an outdoor evening event. Test locations and materials are ready. The four short tests can run independently and take about as long. Which would you take on?",
+      "options": [
+        "Try two mounting positions and sketch where the lights and cables can stay clear of walkways.",
+        "Make a comparison that weighs visibility, keeping disturbance low and ease of packing up.",
+        "Map where the lights reach grass and hedges, then plan a comparison of nighttime insect observations in the two areas.",
+        "Use the same light meter to repeat readings at several spots and compare how consistent they are."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-011-opt-07": {
+        "subject": "07",
+        "lens": "lighting_mount",
+        "reflectionZh": "本轮你选择了「试摆两种支撑位置，画出灯和线怎样绕开通行区域」。",
+        "reflectionEn": "Your choice this round was “Try two mounting positions and sketch where the lights and cables can stay clear of walkways.”"
+      },
+      "task-v3-011-opt-00": {
+        "subject": "00",
+        "lens": "lighting_tradeoff",
+        "reflectionZh": "本轮你选择了「把照清、少打扰和容易收拾三条要求整理成一个方案对照表」。",
+        "reflectionEn": "Your choice this round was “Make a comparison that weighs visibility, keeping disturbance low and ease of packing up.”"
+      },
+      "task-v3-011-opt-08": {
+        "subject": "08",
+        "lens": "lighting_habitat",
+        "reflectionZh": "本轮你选择了「画出灯照到的草丛和树篱，安排一轮对照观察，看看两处夜间昆虫出现的情况」。",
+        "reflectionEn": "Your choice this round was “Map where the lights reach grass and hedges, then plan a comparison of nighttime insect observations in the two areas.”"
+      },
+      "task-v3-011-opt-05": {
+        "subject": "05",
+        "lens": "lighting_measurement",
+        "reflectionZh": "本轮你选择了「用同一把测光仪重复测几个位置，比较每个点的读数有多稳定」。",
+        "reflectionEn": "Your choice this round was “Use the same light meter to repeat readings at several spots and compare how consistent they are.”"
+      }
+    }
+  },
+  {
+    "id": "task-v3-012",
+    "questionMode": "task_preference_probe",
+    "scenarioType": "photo_scan_day",
+    "optionIds": [
+      "task-v3-012-opt-04",
+      "task-v3-012-opt-09",
+      "task-v3-012-opt-01",
+      "task-v3-012-opt-06"
+    ],
+    "skipAllowed": true,
+    "zh": {
+      "question": "一个公共活动室想试办旧照片扫描时段。设备、照片样例和试用者都已准备好，四项都是同一轮的小测试。你更愿意做哪项？",
+      "options": [
+        "比较两种预约安排可以接待多少人，以及各需要多少协助时间。",
+        "观察连续处理几张照片后，试用者什么时候想换姿势或稍停。",
+        "做一张新手练习卡，请试用者照着完成一张，再独立试另一张。",
+        "做个测试文件夹，试出怎样命名和标记才能找到原图及副本。"
+      ]
+    },
+    "en": {
+      "question": "A public activity room wants to trial a session for scanning old photographs. The equipment, sample photos and testers are ready. Each task is a small test in the same round. Which would you prefer?",
+      "options": [
+        "Compare two booking plans by people served and the time helpers need to give.",
+        "Observe when testers want to change position or pause after handling several photographs.",
+        "Make a beginner practice card, then ask a tester to scan one photo with it and a second one independently.",
+        "Set up a test folder and try names and labels that help people find originals and copies."
+      ]
+    },
+    "optionProfiles": {
+      "task-v3-012-opt-04": {
+        "subject": "04",
+        "lens": "scanning_slot_allocation",
+        "reflectionZh": "本轮你选择了「比较两种预约安排可以接待多少人，以及各需要多少协助时间」。",
+        "reflectionEn": "Your choice this round was “Compare two booking plans by people served and the time helpers need to give.”"
+      },
+      "task-v3-012-opt-09": {
+        "subject": "09",
+        "lens": "scanning_physical_comfort",
+        "reflectionZh": "本轮你选择了「观察连续处理几张照片后，试用者什么时候想换姿势或稍停」。",
+        "reflectionEn": "Your choice this round was “Observe when testers want to change position or pause after handling several photographs.”"
+      },
+      "task-v3-012-opt-01": {
+        "subject": "01",
+        "lens": "scanning_learning_aid",
+        "reflectionZh": "本轮你选择了「做一张新手练习卡，请试用者照着完成一张，再独立试另一张」。",
+        "reflectionEn": "Your choice this round was “Make a beginner practice card, then ask a tester to scan one photo with it and a second one independently.”"
+      },
+      "task-v3-012-opt-06": {
+        "subject": "06",
+        "lens": "scanning_file_identity",
+        "reflectionZh": "本轮你选择了「做个测试文件夹，试出怎样命名和标记才能找到原图及副本」。",
+        "reflectionEn": "Your choice this round was “Set up a test folder and try names and labels that help people find originals and copies.”"
+      }
+    }
+  }
+]

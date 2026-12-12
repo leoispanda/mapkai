@@ -1,0 +1,119 @@
+I1|parcel_shelf|公寓大厅试放了一个包裹架。有的包裹当天被取走，有的到第二天还没人认领。四项调查都能做，你想从哪项开始？|An apartment lobby is testing a parcel shelf. Some parcels are picked up the same day. Others are still there the next day. You can investigate any of these four leads. Which would you start with?
+03|neighbor_handoffs|问问邻居平时怎么代领、转告和交接。|Ask neighbors how they collect parcels for each other and pass along messages.|关注邻居之间如何协作交接。
+06|notification_delivery|核对到件通知有没有发出、送到和显示。|Check whether arrival alerts were sent, received and displayed.|追踪数字通知在系统里经过哪些环节。
+07|shelf_layout|记录架子的分格、标签位置和摆放方式。|Record the shelf divisions, label positions and parcel layout.|检查物理架构和摆放是否便于辨认。
+10|collection_process|跟一次取件流程，记下来回往返的地方。|Follow a pickup from start to finish and note any steps that require backtracking.|观察取件服务给使用者带来的往返。
+
+I2|oral_history_captions|一段口述录音加了字幕，有人说容易跟上，也有人常按暂停。可以联系试看的观众，也能查看录音和播放记录。你想先调查哪项？|A recorded interview has captions. Some viewers find it easy to follow, while others often pause. You can contact the viewers and access the recording and playback logs. What would you investigate first?
+01|practice_transfer|请试看的观众用自己的话复述一小段，记下他们在哪里卡住。|Ask viewers to retell a short part in their own words and note where they get stuck.|用复述查看听众能否使用刚理解的内容。
+02|speech_representation|对照原音和字幕，找出玩笑、语气或称呼有没有变味。|Compare the audio and captions for changes in jokes, tone or forms of address.|检查表达形式改变后保留了哪些意思。
+05|pause_pattern|按片段统计暂停，把不同回合的数据放在一起比较。|Count pauses for each segment and compare the results across screenings.|用多次观察确认暂停位置有没有稳定规律。
+06|caption_sync|查播放器和字幕文件的时间记录，找有无对不齐的片段。|Compare player and caption timestamps to look for segments that fall out of sync.|检查数字文件与播放器的时间对齐。
+
+I3|refill_trial|一座社区菜园旁的公共大厅试摆了补水台。团队想了解这项试验值不值得继续。四类资料都能收集，你想先看哪一类？|A public hall beside a community garden is trying out a water refill station. The team wants to learn whether to continue the trial. It can collect all four kinds of information. Which would you look at first?
+00|decision_criteria|问使用者觉得什么变化才值得继续试，再整理这些判断标准。|Ask what change would make the trial worthwhile for users, then group their criteria.|先澄清决策目标和继续试验的条件。
+04|operating_cost|把清洁耗时、日常耗材和维护支出列在一起。|Put cleaning time, routine supplies and maintenance costs in one place.|看服务运行需要持续投入什么资源。
+05|baseline_comparison|把补水台启用前后的领杯次数按相同星期几比较。|Compare cup pickups before and after the station opened, matching days of the week.|通过可比基线检验观察到的变化。
+08|shared_water_supply|核对菜园灌溉与补水台同时用水的时段，比较两处用量。|Compare garden irrigation and refill-station use at times when both draw on the same water supply.|从共用水源看种植和日常补水的资源关系。
+
+I4|quieter_dining_room|一间公共餐厅重新布置后试行安静用餐时段。大家对体验的说法不一样，四项调查都能做，你想从哪项开始？|After rearranging its seating, a public dining room tried a quiet dining period. People describe the experience differently. You can investigate any of these four leads. Which would you start with?
+02|sign_interpretation|比较现场标牌怎么用文字和图画表达「安静用餐」。|Compare how the signs use wording and images to convey quiet dining.|关注同一个要求如何经由字句与视觉传达。
+03|group_norms|看看不同桌的人怎样提醒同伴，并记录哪些提醒最常被接受。|Observe how diners remind others at their table and which reminders are usually accepted.|观察群体规则如何通过同伴互动形成。
+07|acoustic_layout|记录不同桌位的回音，再比对隔板和墙面的位置。|Record echoes at different tables and compare them with the position of dividers and walls.|把可观察的物理表现与空间布置连起来。
+09|sensory_comfort|问问对声音敏感的用餐者，哪些时段最容易感到疲惫。|Ask diners sensitive to sound when they tend to feel most fatigued.|关注声音环境与个体感官负担。
+
+I5|evening_practice_room|一处夜间练习室开放了两个星期，回访的人不多。四条线索都能查到，你最想先了解哪条？|An evening practice room has been open for two weeks. Few people have returned. All four leads are available. Which would you follow first?
+01|practice_feedback|看第一次来的人有没有得到反馈，并知道下次能继续练什么。|See whether first-time visitors received feedback and knew what to practice next.|关注反馈能否支持下一轮练习。
+04|staffing_tradeoffs|比较各时段的到访人数和工作人员投入，看看开放时间怎么分配。|Compare visitor numbers and staffing across time slots to see how opening hours are allocated.|把需求与人力资源放在同一项排班决策里。
+09|energy_constraints|问来过的人，下班或放学后哪个时段还有精力练习。|Ask past visitors when they still have energy to practice after work or school.|观察开始练习前的精力和恢复条件。
+10|return_booking|试约第二次练习，记录从选时段到拿到确认需要做什么。|Try booking a second visit and note the steps from picking a slot to getting confirmation.|追踪回访时预约服务的使用路径。
+
+I6|clothing_exchange|几个人整理社区衣物交换会的记录，有些衣物很快就被换走，有些没动。四项都可查，你最想先看看哪项？|A group is reviewing a clothing exchange. Some items were taken quickly and others stayed put. You can investigate any of these four leads. Which would you start with?
+00|criteria_comparison|把参加者提到的合身、实用和风格列出来，看他们遇到冲突时怎么取舍。|List fit, practicality and style as participants mention them, then see how they choose when those criteria conflict.|关注选择标准发生冲突时怎样作总体判断。
+02|display_story|比较衣物标签的照片、用词和摆法，看它们传达了什么印象。|Compare the photos, wording and presentation on the tags to see what impression they convey.|研究展示形式怎样传递衣物的意义与形象。
+04|supply_matching|分品类记下带来的数量和被换走的数量，看看下场哪些类别可以少备一点。|Compare items brought and taken by category to see where the next event might start with less.|用实际流转数量调整下一次活动的备量。
+08|reuse_pathways|按衣物用料分组，追踪剩下的衣服进入了再用、修补还是废弃。|Group leftover clothing by material and track what was reused, repaired or discarded.|从衣物用料和循环利用途径观察资源去向。
+
+I7|rain_level_watch|一个志愿小组在下雨后记录流经农田的溪流水位。有时同一天的两条记录差很多。四类线索都能查，你想先了解什么？|Volunteers record the level of a stream beside farmland after rain. Sometimes two readings on the same day are far apart. All four leads are available. What would you look at first?
+01|reading_instruction|请两位新手照说明各读一次水尺，看看他们在哪一步开始用不同方法。|Have two beginners read the gauge using the instructions and see where their methods diverge.|观察学习者如何理解操作说明。
+05|measurement_variation|让几个人在同一地点同时各自读数，再把读数之差和早晚差异比较。|Have several people read the same gauge at the same time and compare the differences with those seen between morning and evening.|用重复测量区分读数波动与跨时段变化。
+06|timestamp_alignment|查记录表和手机的日期设置，看看同一天的记录按哪个时间归组。|Check the date settings on the phone and log to see how readings were assigned to a day.|调查数字记录的时间规则和归组方式。
+08|catchment_runoff|对照农田排水沟汇入溪流的时间和两次水位记录。|Compare the timing of flows from the field drains with the two stream readings.|从农田排水和径流时序理解水位差异。
+
+I8|seating_choice|一个小型现场演出有几个票价相同的座区。有些区域总是早早坐满。四种观察都能做，你最想先看哪种？|A small live show has several seating areas at the same price. Some consistently fill early. All four observations are possible. Which would you make first?
+03|group_seating|观察结伴来的观众怎样占位、找同伴和挪座。|Watch how people arriving together save seats, find each other and move around.|关注同行者如何协调和影响座位选择。
+07|stage_sightline|从各区坐着看舞台，记录前排和立柱会挡住哪里。|Sit in each area and record where people in front or pillars block the stage.|检查座位布局和遮挡的物理关系。
+09|seated_comfort|请坐过不同座区的人比较一段时间后的颈肩和听觉感受。|Ask people who have used different areas how their neck, shoulders and ears feel after a while.|关注持续坐姿和声音带来的身体负担。
+10|seating_support|从验票处分别走到各座区，比较哪些地方最容易需要问路。|Walk from ticket check to each seating area and note where directions are needed.|从观众路径比较入场服务的便利度。
+
+T1|lost_property_trial|公共活动室准备试行一套失物认领方案。四项是同一轮可独立做的小试，资料和帮手都已备好，用时相近。你更想领哪项？|A public activity room is preparing a lost-property trial. The four small tests can run independently. Each has the materials and help it needs and takes about as long. Which would you take on?
+03|claim_agreement|试写一份场地成员交接失物的约定，请使用者一起改。|Draft an agreement for how room users hand over found items and revise it with them.|协调共同使用者之间的交接约定。
+06|claim_search|试做一张能按日期和物品类别检索的电子登记表。|Prototype a digital log that lets people search by date and item type.|设计数字登记表的字段和检索方式。
+07|claim_tray|试装两种摆放托盘，看看常见物品怎么分格更稳。|Try two tray designs and see how compartments can keep common items in place.|对物件的实体分隔和稳定性做原型测试。
+10|claim_journey|请两位来访者演练认领，整理他们各自需要几步。|Have two visitors try claiming an item and map the steps each person needs.|沿着认领人经过的服务步骤找阻力。
+
+T2|texture_collection|有人做了一套「摸纹理猜物件」的体验。现成材料和试用者都已到位，下面四项改进每项约半小时，没有固定顺序。你更愿意做哪项？|A group made a game where visitors identify objects by feeling their textures. The materials and testers are ready. Each improvement takes about half an hour and can be done in any order. Which would you prefer?
+01|guided_texture_feedback|做一轮有提示的练习，看哪种反馈能帮新手在下一轮摸出物件。|Design a guided practice round and see which feedback helps beginners identify objects by touch next time.|用反馈帮助学习者迁移辨认纹理的方法。
+02|texture_arrangement|把四块纹理样片排成两种图案，比较各自给人的视觉和触觉印象。|Arrange four texture samples into two patterns and compare the visual and tactile impressions they make.|通过排列和构成组织感官表达。
+05|texture_evidence|交换两组的摸样顺序，对比同一块样片的辨认结果。|Swap the sample order for two groups and compare how they identify the same piece.|用平衡顺序的比较区分试验条件和表现。
+09|texture_comfort|请试用者比较不同拿握姿势下短时触摸的舒适感。|Ask testers to compare how comfortable different grips feel during brief trials.|观察手部姿势与舒适度。
+
+T3|courtyard_cover|几个人想在院子里试放一个等候时遮阳的小棚。不同任务都能独立试，有材料说明和帮手，时间相近。你愿意负责哪项？|A group wants to try a small shade shelter for people waiting in a courtyard. Each task can be tried independently, with materials, instructions and help. They take about as long. Which would you take on?
+00|shelter_decision_criteria|把现场意见整理成三条判断标准，试用它们比较两种办法。|Turn feedback into three decision criteria and try applying them to two proposals.|将模糊意见变成可比较的判断标准。
+04|shelter_costing|列出两份同样能用的搭建方案的购买和维护支出。|List the purchase and upkeep costs of two workable designs.|比较备选方案的成本构成。
+07|shelter_form|用同一组小模型试两种支撑位置，记录遮挡和可用空间。|Use the same model kit to try two support layouts and record obstructions and usable space.|用物理原型比较结构布局的影响。
+08|shelter_surface_water|画出棚顶雨水的去向，比较两种放法对旁边种植区的影响。|Trace runoff from the roof and compare how two placements affect the planting area.|把雨水流向与周边生态影响连起来。
+
+T4|time_exchange|邻里试行技能互换。规则草案已定，四个岗位能同期开工，每项都有同样时长和支持。你更想领哪一个？|A neighborhood is trying a skill swap. Draft rules are ready. Four roles can start at the same time, with similar time and support. Which would you choose?
+01|peer_teaching_template|做一个十分钟试教样例，帮初次教别人的人练习给反馈。|Create a ten-minute teaching example to help first-time instructors practice giving feedback.|关注如何支持同伴学习和反馈。
+03|reciprocity_expectations|召集两位参与者比较他们对互换的期待，整理共同约定。|Bring two participants together to compare their expectations and draw up a shared agreement.|处理互惠关系与成员规范。
+04|coordination_capacity|比较每轮可安排的交换数和协调工时，提出两种规模方案。|Compare the number of exchanges per round with coordination time and propose two ways to size the program.|用规模、人员和资源作取舍。
+06|availability_form|试做一个录入技能和空档的表单，检查系统怎样避开时间重叠。|Prototype a skills and availability form and check how it handles overlapping slots.|把可用时段和冲突处理组织成数字流程。
+
+T5|indoor_plant_notes|街区公告栏邀请大家做一页「窗边植物观察」。已收集好照片、记录和访谈，每项工作都是一页内可交付的小任务。你更愿意做哪项？|A neighborhood noticeboard is inviting one-page observations on windowsill plants. Photos, logs and interviews are ready. Each task produces a small contribution that fits on one page. Which would you prefer?
+02|plant_visual_narrative|把三张照片从同一角度排起来，做一小段看得懂的变化故事。|Arrange three photos from the same angle into a short visual account of what changed.|以图像序列讲清变化过程。
+05|plant_log_comparability|核对两份观察记录是不是在相同条件下取得，标出可比较的地方。|Check whether two logs were collected under comparable conditions and mark the parts worth comparing.|用条件一致性判定证据能否比较。
+08|plant_light_water|拿现成记录绘制一个窗边光照与浇水的环境示意。|Use the existing records to sketch the light and watering conditions by the window.|关注植物所处环境和资源条件。
+10|noticeboard_access|用现有访谈记录做两版查找示意，标出路过的人找到想读的观察需要几步。|Use the interview notes to sketch two layouts and trace the steps a passer-by would take to find an observation.|从使用者出发评估公告能否顺手获得。
+
+T6|short_audio_route|一间读书室试做一段可听的入门介绍。录音和试用名额已准备好，四项都是同一轮的小测试。你更愿意负责哪项？|A reading room is testing a short audio introduction. Recordings and tester slots are ready. The four tasks are small tests in the same round. Which would you take on?
+02|audio_wording_tone|录两种开场说法，请试听者说说各自给人的感觉。|Record two opening lines and ask listeners what impression each creates.|比较语言风格和语气的表达效果。
+06|audio_resume_state|在两种设备上试暂停和返回，核对播放器记住了什么。|Pause and return on two devices to check what the player remembers.|检查界面的播放状态在设备上如何保持。
+09|audio_listening_effort|请试听者比较连续听和分段听时各自哪里觉得吃力。|Ask testers where they feel listening effort differs between continuous and segmented versions.|观察连续与分段呈现带来的听觉负荷。
+10|audio_findability|模拟第一次来访，试试从入口找到再播放介绍要经过哪些步骤。|Simulate a first visit and track the steps from the entrance to finding and playing the introduction.|检查首次来访者找到服务需要的步骤。
+
+T7|sport_kit_reuse|活动室攒了几箱运动用品，准备整理后再分配。四项工作可以同时试，用到的材料都在，投入相近。你更愿意做哪项？|An activity room has collected several boxes of sports equipment to sort and redistribute. All four tasks can run in parallel, with similar time and materials. Which would you prefer?
+00|reuse_decision_rule|草拟一条决定「直接转借」还是「先处理」的规则，用几个例子试一遍。|Draft a rule for lending an item as it is or processing it first, then test it on a few examples.|设计并试用一个跨物品的取舍规则。
+04|reuse_capacity|估算两种分拨办法所需的储位和工作人员时间。|Estimate the storage space and staff time needed for two distribution plans.|比较运营资源和人员安排。
+07|reuse_rack|按物品尺寸和重量试摆两种架内布局，记录空间和取放限制。|Try two shelf layouts based on size and weight and note space and handling constraints.|把实体尺寸、重量和取放限制用于布局。
+08|reuse_materials|按材料给物品分类，画出再用、翻修和回收后的去向。|Sort the items by material and map where they go when reused, refurbished or recycled.|追踪材料在循环利用中的不同路径。
+
+T8|shared_drawing_hour|一间公共休息室试开「一起画一小时」。下一轮已有参加者和材料，四项工作可独立进行，用时相近。你想负责哪项？|A public lounge is trying an hour of drawing together. Participants and materials are ready for the next session. Each job can be done independently in about the same time. Which would you take on?
+01|drawing_practice_prompt|做一张新手练习卡，看看换个物件时大家还能不能用上同一画法。|Make a practice card for beginners and see whether they can use the technique on a different object.|用新物件检查学到的画法能否迁移。
+02|drawing_composition|用同一套示例，做两种不同的构图展示供大家比较。|Make two contrasting displays of composition using the same sample material.|以两种构图展示视觉表达差异。
+03|drawing_table_norms|和参加者拟一份同桌分享用品与作品的约定。|Work with participants on agreements for sharing supplies and showing work at a table.|建立共同使用空间时的互动规则。
+09|drawing_rest_rhythm|问问参加者坐多久想停一下，试排一种更舒服的休息节奏。|Ask when participants feel ready for a break and try a more comfortable rest schedule.|关注活动中的身体感受与休息节奏。
+
+T9|shared_departure_board|几个街坊把不同出发点的接送消息汇总到一块板上。信息都备齐了，试用者也已到场，四项改进各可独立试半小时。你更愿意做哪项？|Neighbors have combined pickup information for several departure points on one board. The information is ready and testers are on site. Each improvement can be tried independently in half an hour. Which would you prefer?
+00|departure_comparison|做一个比较表，让人能同时看总用时、步行和等候怎么取舍。|Make a comparison that lets people weigh total time, walking and waiting together.|把不同条件做成通用选择工具。
+05|departure_record_quality|抽几条记录和已有的现场时间对照，看看误差是否集中在某类时段。|Sample a few entries and check them against existing observations to see when discrepancies cluster.|用抽样和误差规律检验信息可靠性。
+06|departure_updates|试做一条更新规则，让改动的时间能同步到手机和信息板。|Prototype a rule that sends a changed time to both phones and the board.|关注数字信息如何同步及防止旧状态滞留。
+10|departure_user_journey|请已到场的两位新手走一遍模拟路线，记录从找出发点到上车哪里需要问路。|Ask two first-time users already on site to try the simulated route, noting where they ask for help between finding the departure point and boarding.|从完整服务路径找信息交接的阻力。
+
+T10|shared_cooking_notes|几户人家想合写一份日常配餐笔记。厨房例子、匿名访谈摘录和记录已备好，四项任务都是一页小稿，能同时写。你愿意接哪项？|Several households want to write shared notes on everyday meal planning. Kitchen examples, anonymous interview excerpts and logs are ready. Each task is a one-page contribution that can be drafted independently. Which would you choose?
+01|cooking_transfer_practice|做一组「换一份现有食材还能怎么搭」的小练习，留一个回顾问题。|Create a short exercise on adapting a meal to a different ingredient and add one question for reflection.|设计让读者迁移做法的练习。
+03|cooking_shared_norms|阅读各家关于谁做、谁选和怎么分的摘录，再整理几种协商方式。|Read the excerpts on how households agree who cooks, who chooses and how to share, then summarize a few approaches.|比较家庭合作和角色协调方式。
+04|cooking_purchase_pattern|比较两种采购安排在花费和备料时间上的差异。|Compare two shopping arrangements by spending and preparation time.|同时考虑采购成本与投入时间。
+09|cooking_physical_effort|从站久会累的人留下的摘录里，整理哪些操作时最常需要休息或换姿势。|Use the excerpts from people who tire from standing to identify which steps most often prompt them to rest or change posture.|关注日常任务对身体耐受度的要求。
+
+T11|outdoor_lighting|一个街区准备为晚间公共活动试摆几盏灯。位置和各项所需材料都备好了，四项小测试能独立进行，用时相近。你更愿意负责哪项？|A neighborhood is testing lights for an outdoor evening event. Test locations and materials are ready. The four short tests can run independently and take about as long. Which would you take on?
+00|lighting_tradeoff|把照清、少打扰和容易收拾三条要求整理成一个方案对照表。|Make a comparison that weighs visibility, keeping disturbance low and ease of packing up.|把多个目标写成明确的取舍条件。
+05|lighting_measurement|用同一把测光仪重复测几个位置，比较每个点的读数有多稳定。|Use the same light meter to repeat readings at several spots and compare how consistent they are.|用重复测量检查读数的稳定性。
+07|lighting_mount|试摆两种支撑位置，画出灯和线怎样绕开通行区域。|Try two mounting positions and sketch where the lights and cables can stay clear of walkways.|把支撑点和线路约束落实到实体布置。
+08|lighting_habitat|画出灯照到的草丛和树篱，安排一轮对照观察，看看两处夜间昆虫出现的情况。|Map where the lights reach grass and hedges, then plan a comparison of nighttime insect observations in the two areas.|关注活动光照与附近生物的观察条件。
+
+T12|photo_scan_day|一个公共活动室想试办旧照片扫描时段。设备、照片样例和试用者都已准备好，四项都是同一轮的小测试。你更愿意做哪项？|A public activity room wants to trial a session for scanning old photographs. The equipment, sample photos and testers are ready. Each task is a small test in the same round. Which would you prefer?
+01|scanning_learning_aid|做一张新手练习卡，请试用者照着完成一张，再独立试另一张。|Make a beginner practice card, then ask a tester to scan one photo with it and a second one independently.|观察练习支持能否帮助独立完成任务。
+04|scanning_slot_allocation|比较两种预约安排可以接待多少人，以及各需要多少协助时间。|Compare two booking plans by people served and the time helpers need to give.|比较候选运营方案的服务量和投入。
+06|scanning_file_identity|做个测试文件夹，试出怎样命名和标记才能找到原图及副本。|Set up a test folder and try names and labels that help people find originals and copies.|设计数字文件的识别与管理规则。
+09|scanning_physical_comfort|观察连续处理几张照片后，试用者什么时候想换姿势或稍停。|Observe when testers want to change position or pause after handling several photographs.|检查重复活动对体力和舒适度的影响。

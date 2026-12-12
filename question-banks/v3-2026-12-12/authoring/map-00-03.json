@@ -1,0 +1,1634 @@
+[
+  {
+    "subject": "00",
+    "concept": "通告中的例外",
+    "objective": "按脚注判断具体日期的适用安排",
+    "cognitiveOperation": "应用",
+    "context": "阅览室开放公告",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "把同一天代入常规时段与特例。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把周三的常规时段套到了盘点日。",
+      "",
+      "把上午暂停开放理解为全天闭馆。"
+    ],
+    "zh": {
+      "question": "阅览室公告写着“周三 9 点至 18 点开放。每月第一个周三上午盘点，改为 13 点开门，闭馆时间不变”。本月第一个周三，读者最早何时能进去？",
+      "options": [
+        "上午 9 点",
+        "下午 1 点",
+        "当天不开门"
+      ],
+      "explanation": "先看这一天有没有特别安排。盘点只改了开门时间，当天可用的时段是 13 点到 18 点。"
+    },
+    "en": {
+      "question": "A reading room normally opens on Wednesdays from 9 am to 6 pm. On the first Wednesday of each month, a morning inventory moves opening time to 1 pm. Closing time stays the same. When can readers first enter on the first Wednesday this month?",
+      "options": [
+        "At 9 am",
+        "At 1 pm",
+        "Closed all day"
+      ],
+      "explanation": "Check for an exception on the date you plan to visit. Inventory changes the opening time only, leaving a window from 1 pm to 6 pm."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "含首尾的计数",
+    "objective": "计算连续页码包含的实际页数",
+    "cognitiveOperation": "计算",
+    "context": "打印手册摘页",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "区分页码差与页数。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把首尾两页都排除在打印范围外。",
+      "直接用末页减首页得到的是页码间隔数。",
+      ""
+    ],
+    "zh": {
+      "question": "打印手册第 37 页到第 45 页，首尾两页都要。共打印多少页？",
+      "options": [
+        "7 页",
+        "8 页",
+        "9 页"
+      ],
+      "explanation": "从第 37 页翻到第 45 页要翻 8 次。把起始页也算上，就有 8＋1＝9 页。"
+    },
+    "en": {
+      "question": "You want pages 37 through 45 of a manual, including both end pages. How many pages will you print?",
+      "options": [
+        "7 pages",
+        "8 pages",
+        "9 pages"
+      ],
+      "explanation": "It takes eight page turns to get from page 37 to page 45. Count the starting page too and you have 8 + 1 = 9 pages."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "双向查表",
+    "objective": "按行列交点读取相应格子的值",
+    "cognitiveOperation": "查读",
+    "context": "自习室空位简表",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "同时对准地点和时段。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "选到了同一房间的上午空位数。",
+      "选到了西厅在下午的空位数。"
+    ],
+    "zh": {
+      "question": "自习室空位表每行按“上午、下午”排列。东厅一行写着“6、4”，西厅一行写着“3、8”。东厅下午有几个空位？",
+      "options": [
+        "4 个",
+        "6 个",
+        "8 个"
+      ],
+      "explanation": "先找到东厅这一行，再按表头取第二个数。6 和 4 都属于东厅，只有 4 对应下午。"
+    },
+    "en": {
+      "question": "A study hall lists free seats in two columns, morning then afternoon. The East Room row reads “6, 4” and the West Room row reads “3, 8”. How many seats are free in the East Room in the afternoon?",
+      "options": [
+        "4 seats",
+        "6 seats",
+        "8 seats"
+      ],
+      "explanation": "Find the East Room row, then use the second column. Both 6 and 4 belong to that room, but only 4 is an afternoon count."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "整包取用",
+    "objective": "由需求量和包装量求最少整包数",
+    "cognitiveOperation": "计算",
+    "context": "布置展墙的挂钩",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要考虑除不尽时剩余需求。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "只按第二面墙的 13 幅画计算，漏掉了另一面墙。",
+      "只取商的整数部分，得到的挂钩还少一个。",
+      ""
+    ],
+    "zh": {
+      "question": "两面展墙分别要挂 12 幅和 13 幅画，每幅用一个挂钩。挂钩每包 6 个，只能整包领。最少领几包才够？",
+      "options": [
+        "3 包",
+        "4 包",
+        "5 包"
+      ],
+      "explanation": "共要挂 25 幅画。4 包只有 24 个挂钩，差的那一个也得开一包。遇到“至少要多少整包”，可以用少一包够不够来复核。"
+    },
+    "en": {
+      "question": "An exhibit has 12 pictures on one wall and 13 on another. Each picture needs one hook. Hooks come in packs of six, and you can only take whole packs. What is the smallest number of packs you need?",
+      "options": [
+        "3 packs",
+        "4 packs",
+        "5 packs"
+      ],
+      "explanation": "There are 25 pictures. Four packs give you 24 hooks. Even one more hook requires a fifth pack. To check a minimum like this, see whether one fewer pack would cover the job."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "代词指向",
+    "objective": "在交接记录中明确动作的执行者",
+    "cognitiveOperation": "改写",
+    "context": "两人交接相机",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "辨别施事者并保留交接方向。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "在改写中把检查动作明确分给了另一人。",
+      "调换了交接双方，改变了事件。"
+    ],
+    "zh": {
+      "question": "林检查了电池，随后把相机交给乔。记录员写成“林把相机交给乔之前，他检查了电池”。两人都用“他”，哪种改写能消除歧义并保留原意？",
+      "options": [
+        "林检查电池后，把相机交给乔。",
+        "乔检查电池后，林把相机交给乔。",
+        "林检查电池后，乔把相机交给林。"
+      ],
+      "explanation": "把做检查的人直接写出来，再核对相机从谁手里交到谁手里。这里检查和交出相机的都是林。"
+    },
+    "en": {
+      "question": "Lin checked the battery and then handed the camera to Joe. A log says, “Before Lin handed Joe the camera, he checked the battery.” Both use “he.” Which rewrite is unambiguous and faithful to what happened?",
+      "options": [
+        "Lin checked the battery and handed the camera to Joe.",
+        "Joe checked the battery, then Lin handed Joe the camera.",
+        "Lin checked the battery, then Joe handed Lin the camera."
+      ],
+      "explanation": "Name the person who did the check, then check the direction of the handoff. Lin both checked the battery and passed the camera to Joe."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "跨日时长",
+    "objective": "把跨越午夜的时段合并成分钟数",
+    "cognitiveOperation": "计算",
+    "context": "录音机连续录制",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要跨过零点并用六十进制合并。",
+    "keepLogicalOrder": true,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "直接将两个时刻的分钟数相减，忽略了跨小时。",
+      "只算了午夜之后的时长。",
+      ""
+    ],
+    "zh": {
+      "question": "录音机从 23:35 连续录到次日 00:25，期间时钟正常走时。录音有多长？",
+      "options": [
+        "10 分钟",
+        "25 分钟",
+        "50 分钟"
+      ],
+      "explanation": "先算到午夜。23:35 到 24:00 有 25 分钟，零点后又录了 25 分钟，合起来是 50 分钟。"
+    },
+    "en": {
+      "question": "A recorder runs from 23:35 to 00:25 the next day, with no clock change. How long is the recording?",
+      "options": [
+        "10 minutes",
+        "25 minutes",
+        "50 minutes"
+      ],
+      "explanation": "Split the recording at midnight. There are 25 minutes from 23:35 to midnight and another 25 after it, for a total of 50 minutes."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "相对日期",
+    "objective": "把转发消息中的相对日期还原为原意",
+    "cognitiveOperation": "推断",
+    "context": "转发的排练通知",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要找到说话时的日期。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把收到转发的日子当成了排练日。",
+      "",
+      "从收到转发的日期起又往后推了两天。"
+    ],
+    "zh": {
+      "question": "6 月 12 日，团长发消息说“排练改到后天”。你在 6 月 13 日收到原文转发。原通知说的是哪天排练？",
+      "options": [
+        "6 月 13 日",
+        "6 月 14 日",
+        "6 月 15 日"
+      ],
+      "explanation": "“后天”跟着原发言的时间走。从 12 日往后数两天就是 14 日，转发不会把排练再推迟一天。"
+    },
+    "en": {
+      "question": "On June 12 the director wrote, “Rehearsal has moved to the day after tomorrow.” You received this message as a forward on June 13. When did the director say rehearsal would be?",
+      "options": [
+        "June 13",
+        "June 14",
+        "June 15"
+      ],
+      "explanation": "Anchor “the day after tomorrow” to when the director wrote it. Two days after June 12 is June 14. Forwarding the message doesn't move rehearsal another day."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "数量上限",
+    "objective": "区分最多可取与实际已取的数量",
+    "cognitiveOperation": "判断证据",
+    "context": "材料柜领用登记",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "上限和记录共同限定可推断范围。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "把最低已确认数量当成了实际总数。",
+      "把可领取的最大数量当成了实际总数。"
+    ],
+    "zh": {
+      "question": "材料柜每人每天最多领 5 张纸，每次可领 1 张或更多。今天小余已经领过纸，登记栏只打了一个“已领”的勾。仅凭这些，能确定什么？",
+      "options": [
+        "领了 1 到 5 张",
+        "正好领了 1 张",
+        "正好领了 5 张"
+      ],
+      "explanation": "勾号说明小余至少领了 1 张，规则又给出了 5 张的上限。要知道确切数量，登记时还得记张数。"
+    },
+    "en": {
+      "question": "The supply cupboard allows up to five sheets of paper per person per day, with at least one sheet per pickup. Yu has collected paper today. The only entry is a check mark for “collected.” What does that establish?",
+      "options": [
+        "Yu took 1 to 5 sheets.",
+        "Yu took exactly 1 sheet.",
+        "Yu took exactly 5 sheets."
+      ],
+      "explanation": "The check mark puts the minimum at one. The daily rule sets the maximum at five. An exact count would require a quantity field in the log."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "剩余量中的分数",
+    "objective": "按当前剩余部分求下一次用量",
+    "cognitiveOperation": "计算",
+    "context": "贴纸册分次使用",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要更新分数所指的整体。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "取了周一用掉那部分的一半。",
+      "",
+      "把原有的全部贴纸当成了周二计算一半的基数。"
+    ],
+    "zh": {
+      "question": "一本贴纸册原有 30 张贴纸。周一用掉 12 张，周二用掉剩余贴纸的一半。周二用掉多少张？",
+      "options": [
+        "6 张",
+        "9 张",
+        "15 张"
+      ],
+      "explanation": "遇到“一半”，先问是哪一堆的一半。周二开始时还有 30－12＝18 张，其中一半是 9 张。"
+    },
+    "en": {
+      "question": "A sticker book starts with 30 stickers. You use twelve on Monday and half of what remains on Tuesday. How many do you use on Tuesday?",
+      "options": [
+        "6 stickers",
+        "9 stickers",
+        "15 stickers"
+      ],
+      "explanation": "When you see “half,” ask which pile it refers to. Tuesday starts with 30 − 12 = 18 stickers, so you use nine that day."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "笔记中的信息来源",
+    "objective": "还原讨论笔记中提议和决定的区别",
+    "cognitiveOperation": "辨认",
+    "context": "社团会议纪要",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须追踪提案状态并避免把建议当决议。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把成员提出的意向写成了已经通过的地点。",
+      "把投票的时间错记成了野餐的时间。",
+      ""
+    ],
+    "zh": {
+      "question": "社团纪要写着“阿宁提议去湖边野餐。大家同意周五投票选地点”。整理待办时，哪一条忠实保留了会议决定？",
+      "options": [
+        "确认野餐地点定在湖边",
+        "确认野餐时间定在周五",
+        "安排周五投票选定地点"
+      ],
+      "explanation": "看清“同意”后面接的是哪件事。社团敲定了投票安排，湖边仍是一个候选地点，野餐日期也没定。"
+    },
+    "en": {
+      "question": "Club minutes read, “Ning suggested a picnic by the lake. Members agreed to vote on the location on Friday.” Which entry captures the decision for the club's task list?",
+      "options": [
+        "Confirm the lake as the picnic site.",
+        "Confirm Friday as the picnic date.",
+        "Arrange Friday's vote on the site."
+      ],
+      "explanation": "Look at what the group agreed to do. It settled the voting schedule. The lake is still a proposal, and the picnic date is open."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "反向核对",
+    "objective": "用逆运算还原更正前的记录",
+    "cognitiveOperation": "推算",
+    "context": "拼图零件盘点",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "两个方向相反的更正需逐步撤销。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "撤销补记时又减去了两件已剔除的重复项。",
+      "",
+      "把净增加的三件再次加到了更正后的数目上。"
+    ],
+    "zh": {
+      "question": "拼图盘点员先把漏记的 5 块补进总数，再扣掉重复计入的 2 块，更正后共有 33 块。更正前纸上写着多少块？",
+      "options": [
+        "26 块",
+        "30 块",
+        "36 块"
+      ],
+      "explanation": "倒着走一遍，先加回扣掉的 2 块得到 35，再撤销补记的 5 块得到 30。正向复核也能对上，30＋5－2＝33。"
+    },
+    "en": {
+      "question": "A puzzle count was corrected by adding five missing pieces to the tally, then removing two double counts. The corrected total was 33. What was written down before the corrections?",
+      "options": [
+        "26 pieces",
+        "30 pieces",
+        "36 pieces"
+      ],
+      "explanation": "Undo the steps in reverse. Put back the two deductions to get 35, then undo the addition of five to get 30. A forward check gives 30 + 5 − 2 = 33."
+    }
+  },
+  {
+    "subject": "00",
+    "concept": "精度与估算",
+    "objective": "判断合计时逐项取整造成的偏差",
+    "cognitiveOperation": "比较",
+    "context": "三段步道的长度",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "比较分段舍入与求和后舍入。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "以为分段舍入会与合计后舍入得到相同结果。",
+      "误判了三个小数部分被舍去后偏差的方向。"
+    ],
+    "zh": {
+      "question": "一条步道有三段，每段 1.4 千米。先把每段四舍五入到整千米再相加，和先相加再四舍五入到整千米相比，前一种结果怎样？",
+      "options": [
+        "少 1 千米",
+        "相同",
+        "多 1 千米"
+      ],
+      "explanation": "分段取整会把三个 0.4 都舍掉，只剩 3 千米。保留小数相加得 4.2，取整为 4 千米。要估总路程，尽量把舍入留到最后一步。"
+    },
+    "en": {
+      "question": "A trail has three sections of 1.4 km each. If you round each section to the nearest kilometre before adding, how does the result compare with adding first and rounding the total to the nearest kilometre?",
+      "options": [
+        "1 km less",
+        "The same",
+        "1 km more"
+      ],
+      "explanation": "Rounding each section drops 0.4 km three times, giving 3 km. The actual sum is 4.2 km, which rounds to 4 km. For a route total, keep the decimals until the end."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "诊断性提问",
+    "objective": "选择能区分两种小数比较策略的题",
+    "cognitiveOperation": "设计",
+    "context": "学生比较两个小数",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "要预判两套规则在每组材料上的结果。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "两种方法都会选 0.63，无法区分。",
+      "两种方法都会选 0.57，无法区分。",
+      ""
+    ],
+    "zh": {
+      "question": "学生说 0.42 大于 0.3。老师想知道他会比较数值，还是总选小数点后位数多的那个。让他再选一次较大的数，哪组能让两种方法得出不同答案？",
+      "options": [
+        "0.63 和 0.5",
+        "0.4 和 0.57",
+        "0.28 和 0.6"
+      ],
+      "explanation": "0.6 可以写成 0.60，数值比 0.28 大。只数小数位却会选 0.28。设计诊断题时，要让想区分的两种思路作出不同预测。"
+    },
+    "en": {
+      "question": "A student says 0.42 is greater than 0.3. The teacher wonders if he compares values or always picks the number with more decimal places. For which pair would the two methods pick different numbers as the larger one?",
+      "options": [
+        "0.63 and 0.5",
+        "0.4 and 0.57",
+        "0.28 and 0.6"
+      ],
+      "explanation": "Writing 0.6 as 0.60 shows why it beats 0.28. Counting decimal places would pick 0.28. A diagnostic question works when the two ideas predict different answers."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "分项评价",
+    "objective": "根据分项评分记录确定学习差异",
+    "cognitiveOperation": "比较",
+    "context": "口头报告评分",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "只需比较同分作品的分项表现。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "把两人的证据得分和表达得分看反了。",
+      "总分相同并不能推出两个分项各自相同。"
+    ],
+    "zh": {
+      "question": "两份口头报告总分都是 8 分。小禾的证据和表达分别得 5 分、3 分，小夏分别得 3 分、5 分。分项评分比总分多告诉了我们什么？",
+      "options": [
+        "小禾证据得分高，小夏表达得分高",
+        "小禾表达得分高，小夏证据得分高",
+        "两人在证据和表达上分别打平"
+      ],
+      "explanation": "逐项比较就能看见，证据一项小禾领先 2 分，表达一项小夏领先 2 分。相加时两处差异刚好抵消。"
+    },
+    "en": {
+      "question": "Two presentations both scored 8. On evidence and delivery, respectively, Hana scored 5 and 3 while Sam scored 3 and 5. What do the separate scores tell us beyond the totals?",
+      "options": [
+        "Hana led on evidence and Sam on delivery.",
+        "Hana led on delivery and Sam on evidence.",
+        "They tied on both evidence and delivery."
+      ],
+      "explanation": "Compare one category at a time. Hana's two-point lead on evidence cancels out Sam's two-point lead on delivery when the scores are added."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "达标与排名",
+    "objective": "在既定达标规则下识别应获通过的学员",
+    "cognitiveOperation": "应用",
+    "context": "打字课结业",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "要分开排名和固定标准。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把固定的达标线改成了只收第一名。",
+      "",
+      "把参加考核误当成达到每分钟 30 个单词的标准。"
+    ],
+    "zh": {
+      "question": "打字课规定每分钟正确输入至少 30 个单词就通过。三名学员安、博、晨分别正确输入 34、30、29 个单词，用时均为一分钟。谁通过了？",
+      "options": [
+        "只有安",
+        "安和博",
+        "安、博和晨"
+      ],
+      "explanation": "“至少 30”包含 30。只要对照同一条标准，安和博都能通过，不需要先决定班上有几个名额。"
+    },
+    "en": {
+      "question": "A typing class awards a pass for at least 30 correct words per minute. In one minute, Ana, Ben and Cal typed 34, 30 and 29 words correctly, respectively. Who passed?",
+      "options": [
+        "Ana alone",
+        "Ana and Ben",
+        "Ana, Ben and Cal"
+      ],
+      "explanation": "“At least 30” includes 30. Checking each result against the same threshold gives both Ana and Ben a pass, regardless of class rank."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "分组作品的个人证据",
+    "objective": "识别小组成果中能归到个人的学习证据",
+    "cognitiveOperation": "判断证据",
+    "context": "合作绘制校园地图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分团队产出、个人角色与技能证据。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "署名说明参与制作，没标明谁会读图例。",
+      "作者分工说明小羽负责画图标，不能说明她能按图例读出含义。",
+      ""
+    ],
+    "zh": {
+      "question": "小组完成了一张校园地图。老师要判断小羽本人能否根据图例读出图标的含义。哪条课堂记录直接展示了这项能力？",
+      "options": [
+        "小羽的名字列在地图作者栏里",
+        "小羽负责把图标画到地图上",
+        "小羽查图例说出了图标的含义"
+      ],
+      "explanation": "找出记录里谁做了要考的动作。画图的人也可能照着草稿描，亲自用图例解释符号才留下了读图证据。"
+    },
+    "en": {
+      "question": "A group made a campus map. The teacher wants to know whether Maya can use a map key to interpret a symbol. Which observation directly shows that skill?",
+      "options": [
+        "Maya was listed among the map's creators.",
+        "Maya drew the symbols on the group map.",
+        "Maya used the key to explain a map symbol."
+      ],
+      "explanation": "Look for the student performing the skill being assessed. Someone drawing symbols might be copying a draft. Using the key to explain one demonstrates how Maya reads the map."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "教学目标与检查任务",
+    "objective": "将提出问题的学习目标落实为可观察的任务",
+    "cognitiveOperation": "设计",
+    "context": "采访技巧课",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分生成、识别与回答问题。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "找出现成追问只要求识别，没有展示自己拟问。",
+      "",
+      "作出回答练习的是受访者的任务。"
+    ],
+    "zh": {
+      "question": "采访课要检查学员能否听出回答里的线索，自己提出追问。播放一段访谈，到嘉宾说“那年我换了三份工作”时暂停。接下来让学员做什么？",
+      "options": [
+        "从三条追问中选出紧扣回答的一条",
+        "根据刚听到的回答口头拟一句追问",
+        "扮演嘉宾回答主持人准备的追问"
+      ],
+      "explanation": "如果要看学员如何抓住“三份工作”这个线索，就留出让他们自己发问的空位。给出现成的追问会替他们完成拟问这一步。"
+    },
+    "en": {
+      "question": "An interviewing course checks whether learners can pick up a detail in an answer and create a follow-up question. A recording stops when the guest says, “I changed jobs three times that year.” What should learners do next?",
+      "options": [
+        "Pick the most relevant of three follow-ups.",
+        "Ask a follow-up based on the guest's reply.",
+        "Play the guest and answer the host's follow-up."
+      ],
+      "explanation": "Leave room for learners to turn “three times” into a question of their own. A list of ready-made questions does the composing for them."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "减少无关能力干扰",
+    "objective": "选择保留听辨任务且不要求识字的回应方式",
+    "cognitiveOperation": "应用",
+    "context": "初学者听辨乐器",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需要同时保留听觉线索与排除文字负担。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "看文字选乐器名称引入了识字要求。",
+      "先看到演奏画面后可以靠外观选对，绕过了听辨。"
+    ],
+    "zh": {
+      "question": "孩子认识鼓和笛子的图片，还没学会认字。老师只想检查他们能否凭声音区分这两种乐器。哪种做法更合适？",
+      "options": [
+        "放一段录音，让孩子指认图片",
+        "放一段录音，让孩子圈出名称",
+        "放一段演奏视频，让孩子指认图片"
+      ],
+      "explanation": "播放声音后用熟悉的图片作答，孩子可以直接展示听到的是哪种乐器。文字选项会额外考识字，演奏画面又可能提前揭晓答案。"
+    },
+    "en": {
+      "question": "Children recognize pictures of a drum and a flute but cannot read yet. A teacher wants to check whether they can tell the instruments apart by sound alone. Which task fits?",
+      "options": [
+        "Play audio and have them point to a matching picture.",
+        "Play audio and have them circle a written label.",
+        "Show a performance video and have them point to a picture."
+      ],
+      "explanation": "Familiar pictures let children answer from sound alone. Written labels add a reading task, while seeing the performance can give away which instrument is playing."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "概念教学的反例",
+    "objective": "利用一个反例排除对概念的过度概括",
+    "cognitiveOperation": "应用",
+    "context": "图形分类教学",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "既要符合学生的误判规则又要违背目标规则。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "红色三角形同时满足两条规则，无法推翻学生的说法。",
+      "",
+      "蓝色圆形既不符合学生的红色条件也不属于目标类。"
+    ],
+    "zh": {
+      "question": "老师把红色三角形都归入星组，其他图形都归入月组。学生以为“红色的都进星组”。要用一个归入月组的反例纠正这个想法，该拿出哪张卡？",
+      "options": [
+        "红色三角形",
+        "红色圆形",
+        "蓝色圆形"
+      ],
+      "explanation": "反例得先让学生的规则作出预测，再让实际分类推翻它。红色圆形按颜色会进星组，却因为形状不符要进月组。"
+    },
+    "en": {
+      "question": "A teacher puts red triangles in the Star group and everything else in the Moon group. A student thinks all red cards go in Star. Which card could the teacher put in Moon as a counterexample?",
+      "options": [
+        "Red triangle",
+        "Red circle",
+        "Blue circle"
+      ],
+      "explanation": "A counterexample has to make the student's rule predict the wrong group. The red circle looks like a Star card by colour, but its shape puts it in Moon."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "评分者一致性",
+    "objective": "逐份核对两位教师的等级判定",
+    "cognitiveOperation": "计算",
+    "context": "课堂短文等级评定",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "两人给高等级的总数相同却可能判给不同作品。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "两人各给了两个甲，误把甲的数量当成一致的篇数。",
+      "两人各给了三个乙，误把乙的数量当成一致的篇数。"
+    ],
+    "zh": {
+      "question": "两位老师按同一顺序给五篇短文评甲或乙。老师一给“甲、甲、乙、乙、乙”，老师二给“乙、乙、甲、甲、乙”。有几篇短文的等级两人评得一样？",
+      "options": [
+        "1 篇",
+        "2 篇",
+        "3 篇"
+      ],
+      "explanation": "按篇对齐，只有第五篇都得乙。两位老师都给出两个甲、三个乙，却可能把同一批等级分给不同作品。"
+    },
+    "en": {
+      "question": "Two teachers grade the same five essays in the same order. One gives A, A, B, B, B and the other gives B, B, A, A, B. On how many essays do they agree?",
+      "options": [
+        "1 essay",
+        "2 essays",
+        "3 essays"
+      ],
+      "explanation": "Line up the grades essay by essay. Only the fifth gets a B from both teachers. Identical counts of two As and three Bs can hide disagreements about individual essays."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "形成性教学调整",
+    "objective": "根据课中两类错误为不同组分配教学活动",
+    "cognitiveOperation": "设计",
+    "context": "读温度计的课堂检查",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把两类错误各自对应到教学内容。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把两类错误对应的教学内容对调了。",
+      "两组都练正负号，没有回应甲组误读刻度间隔的问题。",
+      ""
+    ],
+    "zh": {
+      "question": "读温度计时，甲组知道零下要写负号，却把每格 2 度看成 1 度。乙组知道每格几度，却把零下读数写成正数。给每组安排一次针对本组错误的短讲，怎么分？",
+      "options": [
+        "甲组讲正负号，乙组讲每格几度",
+        "甲组讲正负号，乙组也讲正负号",
+        "甲组讲每格几度，乙组讲正负号"
+      ],
+      "explanation": "把读数拆成两步，看每格代表几度，再判断在零上还是零下。甲组卡在第一步，乙组卡在第二步，短讲可以各补一处。"
+    },
+    "en": {
+      "question": "Group A gives below-zero temperatures a minus sign but reads each two-degree interval as one degree. Group B reads the intervals correctly but writes positive values below zero. Which mini-lessons address each group's error?",
+      "options": [
+        "Signs for A and interval size for B",
+        "Signs for A and signs for B",
+        "Interval size for A and signs for B"
+      ],
+      "explanation": "Break the reading into two decisions. How many degrees does a gap represent, and which side of zero is the mark on? Group A needs help with the first and Group B with the second."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "测验内容覆盖",
+    "objective": "找出测验漏查的教学目标",
+    "cognitiveOperation": "辨认",
+    "context": "播客制作课考核",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "对照目标清单与现有题目。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "检查录音开头是否自报节目名已经覆盖了开场目标。",
+      "",
+      "调整两段人声到相同响度已经覆盖了音量目标。"
+    ],
+    "zh": {
+      "question": "播客课要教会学员录开场、剪掉口误、平衡人声音量。期末任务要求录一段介绍节目名的开场，再把两段人声调到同样响。还缺哪项操作才能覆盖三个目标？",
+      "options": [
+        "录制节目开场",
+        "剪去说错的字句",
+        "调平两段人声"
+      ],
+      "explanation": "把任务和目标一一配对，录开场和调音量都有了对应动作。再给一段带口误的素材，才看得出学员能否剪掉说错的部分。"
+    },
+    "en": {
+      "question": "A podcast course covers recording an intro, editing out slips of the tongue and balancing voices. The final task asks learners to record an opening naming the show and match the loudness of two voices. Which skill still needs a task?",
+      "options": [
+        "Recording the show intro",
+        "Editing out a verbal slip",
+        "Balancing the two voices"
+      ],
+      "explanation": "Match each goal to a performance. The intro and volume adjustments are covered. A clip containing a verbal slip would let learners show how they edit it out."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "测验上限",
+    "objective": "辨认现有测试何时无法区分更高水平",
+    "cognitiveOperation": "判断证据",
+    "context": "分级阅读挑战",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分得分相同与真实能力相同。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把同为满分推成两人在更高难度上的表现相同。",
+      "把测验设置的上限当成了两名学生的个人上限。",
+      ""
+    ],
+    "zh": {
+      "question": "阅读挑战最高只到第 5 级，麦和宁都答对了前 5 级的全部题。老师想比较两人读第 6 级材料的表现。现有成绩能支持哪种判断？",
+      "options": [
+        "两人读第 6 级会得同样的分数",
+        "两人读第 6 级都会遇到困难",
+        "还无法比较两人读第 6 级的表现"
+      ],
+      "explanation": "测验到第 5 级就停了。满分记录了学生已做到哪一步，若要知道再往上谁读得更好，还得提供更高一级的材料。"
+    },
+    "en": {
+      "question": "A reading challenge stops at Level 5. Mai and Ning answer every question through Level 5 correctly. Their teacher wants to compare how they would read Level 6 material. What do the results support?",
+      "options": [
+        "They would tie on the Level 6 material.",
+        "Both would struggle with the Level 6 text.",
+        "How they compare at Level 6 is unclear."
+      ],
+      "explanation": "The test runs out of questions at Level 5. A perfect score shows what a reader has already done. To compare performance beyond that ceiling, offer harder material."
+    }
+  },
+  {
+    "subject": "01",
+    "concept": "起点与进步",
+    "objective": "比较同一量尺上不同起点的学习增量",
+    "cognitiveOperation": "比较",
+    "context": "外语拼写前后测",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "终点最高与增量最大落在不同人。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "只比较了后测答对的总数，忽略了起点。",
+      "前测得分最低的学生并未取得最大的绝对增量。"
+    ],
+    "zh": {
+      "question": "三人两次拼写测验都用同一张 20 词清单。乐乐从 10 个正确升到 17 个，安安从 16 个升到 20 个，圆圆从 8 个升到 14 个。按多拼对的词数算，谁的进步最大？",
+      "options": [
+        "乐乐",
+        "安安",
+        "圆圆"
+      ],
+      "explanation": "给每个人用后一次的正确数减去前一次，结果依次是 7、4、6。安安最后全对，乐乐在这张清单上增加的正确数最多。"
+    },
+    "en": {
+      "question": "Three learners take the same 20-word spelling test twice. Lee goes from 10 correct to 17, Ana from 16 to 20, and Ray from 8 to 14. Who gains the most in number of words spelled correctly?",
+      "options": [
+        "Lee",
+        "Ana",
+        "Ray"
+      ],
+      "explanation": "Subtract each learner's first score from their second. The gains are 7, 4 and 6 words. Ana finishes with a perfect score, while Lee gains the most on this list."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "节奏重音",
+    "objective": "按周期确定重音落点",
+    "cognitiveOperation": "应用",
+    "context": "鼓手的循环鼓点",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "在连续等长拍中找到一组的开头。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把第三组的末拍当作第四组的首拍。",
+      "",
+      "从第二拍开始分组，把每次重音都推迟了一拍。"
+    ],
+    "zh": {
+      "question": "鼓手按“强、弱、弱”循环演奏，第一拍是强拍。连续数下去，第四次强拍落在第几拍？",
+      "options": [
+        "第 9 拍",
+        "第 10 拍",
+        "第 11 拍"
+      ],
+      "explanation": "可以一边数一边拍手。重拍依次落在 1、4、7、10，每次相隔三拍。数到 9 时，第三组刚好结束。"
+    },
+    "en": {
+      "question": "A drummer repeats a strong, soft, soft pattern, starting with a strong beat. Counting continuously, which beat gets the fourth accent?",
+      "options": [
+        "Beat 9",
+        "Beat 10",
+        "Beat 11"
+      ],
+      "explanation": "Try clapping the accents as you count. They fall on 1, 4, 7 and 10, three beats apart. Beat 9 is the end of the third group."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "反复句的变化",
+    "objective": "从重复诗句中辨认意象关系的变化",
+    "cognitiveOperation": "细读",
+    "context": "自拟小诗中的渡船",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须从相同句式中追踪变化的对象。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "船和岸的语法位置发生了变化，但“我”始终在等。",
+      "两处都说“等”，没有写出等待已经结束。"
+    ],
+    "zh": {
+      "question": "一首短诗开头写“我在岸上等船来”，结尾写“我在船上等岸来”。把这两句对读，哪一种变化能从字面看出来？",
+      "options": [
+        "等候的人换了位置，等的对象也换了",
+        "等候的人留在原地，船成了等候的一方",
+        "等候的人登上了船，等待也就此结束"
+      ],
+      "explanation": "把两句里“在”和“等”后面的字圈出来。船和岸交换了位置，等候的人也换了立足点，那个“等”字却一路跟上了船。"
+    },
+    "en": {
+      "question": "A poem opens with “On the shore I wait for the boat” and ends with “On the boat I wait for the shore.” What change can you trace in the words themselves?",
+      "options": [
+        "The speaker changes places and waits for something new.",
+        "The speaker stays put and the boat takes over the waiting.",
+        "The speaker boards the boat and the waiting comes to an end."
+      ],
+      "explanation": "Look at what follows “on” and “wait for” in each line. Boat and shore trade places. The speaker has moved, and the waiting has come aboard too."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "限知视角",
+    "objective": "选择符合指定人物感知范围的续句",
+    "cognitiveOperation": "应用",
+    "context": "雨夜旅店的小说片段",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "辨别角色能感知的细节与旁人的内心。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "直接说出门外人的记忆，超出了房内人物能感知的范围。",
+      "把门外人尚未说出口的计划直接告诉了读者。",
+      ""
+    ],
+    "zh": {
+      "question": "小说这一段只写米拉当下能看到、听到的事。她独自在旅店房里，房门紧闭，看不见走廊。哪句续写保持了这个视角？",
+      "options": [
+        "门外的客人想起自己上次住过这间房。",
+        "门外的客人打算等雨小一些再敲门。",
+        "门外传来一句“这屋有人吗？”"
+      ],
+      "explanation": "把自己放到米拉所在的位置。关着的门挡住了走廊的景象，门外传来的问话仍可听见。别人的回忆和打算需要另外的线索。"
+    },
+    "en": {
+      "question": "A novel describes only what Mira can see and hear at this moment. She is alone in an inn room with the door shut and no view of the hallway. Which next line keeps that viewpoint?",
+      "options": [
+        "A guest outside remembered staying in this room before.",
+        "A guest outside planned to knock once the rain eased.",
+        "A voice just outside asked, “Is anyone staying in here?”"
+      ],
+      "explanation": "Put yourself where Mira is. A closed door blocks her view of the hall, but a voice can reach her. A stranger's memories and plans would require another way into the scene."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "戏剧中的信息差",
+    "objective": "选择制造观众先知而角色不知的舞台调度",
+    "cognitiveOperation": "设计",
+    "context": "舞台上调换信件",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分别追踪观众和角色所见。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "演员和观众同时看到调包，角色没有落后于观众。",
+      "观众和角色都看不到调包，缺少预先知情的一方。",
+      ""
+    ],
+    "zh": {
+      "question": "舞台上有两封外观相同的信。导演想让观众知道信被换了，让送信人仍以为手里是原来那封。没有旁白，换信动作是唯一线索。该怎么排？",
+      "options": [
+        "送信人望着桌面，另一人当面换信",
+        "送信人转身离开，另一人在幕后换信",
+        "送信人背对桌子，另一人在台前悄悄换信"
+      ],
+      "explanation": "把“谁能看到换信”分开检查。台前的动作让观众知情，送信人背对桌子却错过了这一刻。随后他说“信没离开过我”，观众就能听出另一层意思。"
+    },
+    "en": {
+      "question": "Two letters look identical. The audience should see a switch while the courier still believes the letter is the original. There is no narration, and the switch is the only clue. How should the scene be staged?",
+      "options": [
+        "Switch the letters in full view as the courier watches the table.",
+        "Switch them behind a closed curtain while the courier steps away.",
+        "Switch them downstage as the courier faces away from the table."
+      ],
+      "explanation": "Check each line of sight. A visible switch gives the audience advance knowledge while the courier misses it. A later line like “I've kept it with me all along” now carries another meaning for the audience."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "单点透视",
+    "objective": "按指定消失点选择远端线条走向",
+    "cognitiveOperation": "应用",
+    "context": "走廊布景草图",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需把消失点的位置转化为两条边线的走向。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把近端较宽的效果沿远处继续扩大，线条无法交到给定点。",
+      "",
+      "线条保持平行就无法在画面中的指定点相交。"
+    ],
+    "zh": {
+      "question": "画走廊时，两条墙脚线要从画面底部左右两角出发，延长后交在画面正中央的消失点。往远处画，两条线该怎么走？",
+      "options": [
+        "都向上，彼此越来越远",
+        "都向上，彼此越来越近",
+        "都向上，间距保持不变"
+      ],
+      "explanation": "可以从两个底角各拉一根线到中心点。两条线在画纸上逐渐收拢，就能把走廊向远处延伸的感觉画出来。"
+    },
+    "en": {
+      "question": "In a corridor sketch, the two floor edges start at the bottom corners. Extended, they must meet at a vanishing point in the centre of the picture. How should they run into the distance?",
+      "options": [
+        "Upward and farther apart",
+        "Upward and closer together",
+        "Upward at a constant distance"
+      ],
+      "explanation": "Trace a line from each bottom corner to the centre. The gap narrows on the page, giving the impression that the corridor recedes into the distance."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "语用与翻译",
+    "objective": "根据场景保留原话在对话中完成的动作",
+    "cognitiveOperation": "比较",
+    "context": "餐桌对白的字幕",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "字面提问和礼貌请求可能有不同译法。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "把请别人递盐变成了询问盐放在哪里。",
+      "把请求对方递盐变成了主动问对方要不要盐。"
+    ],
+    "zh": {
+      "question": "一段外语对白里，客人伸手够不到盐，便用问句请邻座把盐递给自己。哪句字幕保留了这句台词的用意？",
+      "options": [
+        "能麻烦你把盐递给我吗？",
+        "能告诉我盐放在哪儿吗？",
+        "需要我把盐递给你吗？"
+      ],
+      "explanation": "翻译对话时，可以先问听者听完会做什么。原话希望邻座递盐，另两种译法会让邻座指位置或回答自己要不要盐。"
+    },
+    "en": {
+      "question": "In a foreign-language scene, a diner cannot reach the salt and uses a question to ask a neighbour to pass it over. Which subtitle preserves what the line is doing?",
+      "options": [
+        "Could you pass me the salt, please?",
+        "Could you tell me where the salt is?",
+        "Would you like me to pass the salt?"
+      ],
+      "explanation": "Ask what the listener is being invited to do. The diner wants the neighbour to pass the salt. The other lines invite directions or a response to an offer."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "版画的镜像",
+    "objective": "由直接转印的反向关系推回印版构图",
+    "cognitiveOperation": "推断",
+    "context": "木刻书签上的月亮与箭头",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分别反转图案位置和箭头方向。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "只反转了箭头朝向，漏掉了两个图案位置的互换。",
+      "调换了图案位置，却没有反转箭头本身。"
+    ],
+    "zh": {
+      "question": "印版正面与纸上的成品左右互为镜像，上下不变。书签成品左边是圆月，右边是向右的箭头。面对印版正面，应看到什么？",
+      "options": [
+        "左边是向左的箭头，右边是圆月",
+        "左边是圆月，右边是向左的箭头",
+        "左边是向右的箭头，右边是圆月"
+      ],
+      "explanation": "左右镜像会同时改变图案的位置和朝向。成品右侧的箭头回到印版左侧，箭尖也要朝左。圆月只需换边。"
+    },
+    "en": {
+      "question": "The face of a printing block and its print are left-right mirror images, with the top unchanged. The printed bookmark has a full moon on the left and a right-pointing arrow on the right. What should the block face show?",
+      "options": [
+        "A left-pointing arrow on the left, moon on the right",
+        "A moon on the left, left-pointing arrow on the right",
+        "A right-pointing arrow on the left, moon on the right"
+      ],
+      "explanation": "A mirror flip changes both position and direction. The arrow moves from the right of the print to the left of the block, and its tip turns left. The round moon just changes sides."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "雕塑与观看路径",
+    "objective": "据视线遮挡推断移动后出现的轮廓",
+    "cognitiveOperation": "预测",
+    "context": "展厅中的两个实心球",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需将平面重叠和实际前后位置区分开。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把入口处的遮挡关系当成了所有方向都能看到的轮廓。",
+      "",
+      "两个球心等高，平视时不会呈现上下排列。"
+    ],
+    "zh": {
+      "question": "展厅里两个同样大的实心球球心等高，球心相距三个球的直径。从入口沿球心连线看，近球挡住了远球。现在站到这条连线中点的正侧面，与球心等高，两球都在视野内。会看到怎样的轮廓？",
+      "options": [
+        "一个圆挡在另一个圆前面",
+        "两个圆左右分开，中间有空隙",
+        "两个圆上下分开，中间有空隙"
+      ],
+      "explanation": "站在入口时，两个球的间距沿着视线延伸。换到侧面，这段距离就横在眼前。球心同高又隔得够远，所以两个轮廓左右分开。"
+    },
+    "en": {
+      "question": "Two solid spheres of equal size in a gallery have centres at the same height, three diameters apart. From the entrance, one hides the other. You move to the side at centre height, looking straight at the midpoint from a right angle to that line. Both spheres are in view. What outlines do you see?",
+      "options": [
+        "One circle hiding the other",
+        "Two circles side by side with a gap",
+        "Two circles one above the other with a gap"
+      ],
+      "explanation": "From the entrance the separation runs along your line of sight. From the side it runs across your view. Equal heights and ample spacing leave two distinct outlines side by side."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "考古复刻的证据边界",
+    "objective": "据不同工具的复刻结果判断纹样能否唯一指认制作用具",
+    "cognitiveOperation": "判断证据",
+    "context": "复刻古代陶片上的沟纹",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "须区分做得出来与能判定原来怎么做。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "木梳能复刻出沟纹，贝壳也能，无法据此锁定木梳。",
+      "贝壳能复刻出沟纹，木梳也能，无法据此锁定贝壳。",
+      ""
+    ],
+    "zh": {
+      "question": "一块古陶片上有成排的细沟纹。研究者分别用木梳和带齿贝壳在湿陶土上复刻，两种工具留下的纹路与陶片上的纹路都无法区分。只看这些沟纹，能对原来的工具作何判断？",
+      "options": [
+        "木梳留下的痕迹更符合原纹样",
+        "贝壳留下的痕迹更符合原纹样",
+        "两种工具都能解释原有的纹样"
+      ],
+      "explanation": "复刻成功说明一种做法可行。当两种工具都能留下同样的痕迹，就要另找能分辨它们的线索，比如这两种工具在转弯处留下的细小差异。"
+    },
+    "en": {
+      "question": "An ancient potsherd has rows of fine grooves. Researchers press a wooden comb and a ridged shell into wet clay. The marks from each tool are indistinguishable from the original grooves. What do the grooves alone tell us about the original tool?",
+      "options": [
+        "The comb gives a closer match to the marks.",
+        "The shell gives a closer match to the marks.",
+        "Both tools could account for the marks."
+      ],
+      "explanation": "Reproducing the pattern shows that a method works. When two tools leave the same pattern, look for a feature that might set them apart, such as tiny differences where a stroke changes direction."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "词义的语境线索",
+    "objective": "从搭配辨认同形词在具体句中的义项",
+    "cognitiveOperation": "辨认",
+    "context": "故事中变冷的回答",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "同一个词在不同搭配下有多种含义。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把人物的态度读成了房间的气温。",
+      "把回应的态度读成了饮料的温度。",
+      ""
+    ],
+    "zh": {
+      "question": "故事里写道“屋里暖和，茶还冒着热气。可我一提到妹妹，他的回答就冷了下来”。这里的“冷”在形容什么？",
+      "options": [
+        "屋里的气温",
+        "杯中茶的温度",
+        "说话时的态度"
+      ],
+      "explanation": "看“冷”落在什么东西上。屋子和茶都带着暖意，变冷的是回答，这个温度词让人听出了说话者的疏远。"
+    },
+    "en": {
+      "question": "A story reads, “The room was warm and the tea was still steaming. But when I mentioned my sister, his replies turned cold.” What does “cold” describe here?",
+      "options": [
+        "The air in the room",
+        "The tea in the cup",
+        "The speaker's manner"
+      ],
+      "explanation": "Look at what turns cold. The room and tea are warm. Attaching the temperature word to the replies lets us hear distance in the speaker's voice."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "叙述顺序与事件顺序",
+    "objective": "从倒叙片段还原实际发生顺序",
+    "cognitiveOperation": "排序",
+    "context": "小提琴和一场演出",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要分清讲述起点、往事和回到现在。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "按作品讲述的先后照抄，把回忆当成此刻正在发生的事。",
+      "把散场放到了当晚登台之前。"
+    ],
+    "zh": {
+      "question": "小说先写小舟今晚抱着小提琴登台，接着写她想起十年前第一次买下这把琴，最后写今晚演出散场。按事情实际发生的先后，怎么排？",
+      "options": [
+        "买琴、登台、散场",
+        "登台、买琴、散场",
+        "买琴、散场、登台"
+      ],
+      "explanation": "先圈出“十年前”和“今晚”两个时间标记。买琴在叙述中排第二，却发生得最早。登台和散场再按当晚的先后排列。"
+    },
+    "en": {
+      "question": "A novel opens with Jo taking the stage tonight with a violin. She remembers buying it ten years ago. The chapter ends as tonight's audience leaves after the show. In what order did the events happen?",
+      "options": [
+        "Purchase, entrance, audience departure",
+        "Entrance, purchase, audience departure",
+        "Purchase, audience departure, entrance"
+      ],
+      "explanation": "Mark “ten years ago” and “tonight.” The purchase comes second in the telling and first in time. Within tonight's events, the entrance precedes the audience leaving."
+    }
+  },
+  {
+    "subject": "02",
+    "concept": "旋律移调",
+    "objective": "按等距移调保留旋律的音程走向",
+    "cognitiveOperation": "应用",
+    "context": "为三音短句换起音",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "同时保持上行与下行的距离。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "只保留了第一步上行三格，第二步下行距离发生变化。",
+      "",
+      "保留了第二步下行两格，但把第一步上行改成四格。"
+    ],
+    "zh": {
+      "question": "琴键从低到高连续编号，每相邻两键的音高距离相同。一段旋律依次弹 2、5、3 号键。把起音移到 6 号键，每一步上行或下行的距离都要原样保留。该弹哪组？",
+      "options": [
+        "6、9、6",
+        "6、9、7",
+        "6、10、8"
+      ],
+      "explanation": "原旋律先上行 3 格，再下行 2 格。从 6 出发就到 9，再回到 7。也可以把原来的每个键号都加 4，核对整段旋律是否平移。"
+    },
+    "en": {
+      "question": "Keys are numbered from low to high with equal pitch steps between neighbours. A tune uses keys 2, 5, 3. Start it on key 6 and keep the size and direction of each step. Which keys should you play?",
+      "options": [
+        "6, 9, 6",
+        "6, 9, 7",
+        "6, 10, 8"
+      ],
+      "explanation": "The tune goes up three steps and down two. Starting on 6 takes you to 9 and back to 7. As a check, moving every original key up by four gives the same tune at the new pitch."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "新闻来源的独立性",
+    "objective": "沿信息转引关系计算独立观察的次数",
+    "cognitiveOperation": "判断证据",
+    "context": "三家媒体报道一场游行",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要识别不同渠道依赖的同一记录。",
+    "keepLogicalOrder": true,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "把照引报纸数字的电视台当作独立计数者。",
+      "直接用报道篇数代替独立现场清点次数。"
+    ],
+    "zh": {
+      "question": "三家媒体都报道游行队伍里有 18 辆花车。甲报记者现场数了一遍，乙台照引甲报的数字，丙网又转述乙台。三家都没有做其他清点。这三篇报道合起来有几次独立清点？",
+      "options": [
+        "1 次",
+        "2 次",
+        "3 次"
+      ],
+      "explanation": "沿着数字往回追，丙网指向乙台，乙台又指向甲报。传播渠道有三个，现场计数的起点只有一个。另派人清点才能多一份独立核对。"
+    },
+    "en": {
+      "question": "Three outlets report 18 floats in a parade. A newspaper reporter counted them on site. A station quoted the paper's figure, and a website quoted the station. No other counts were made. How many independent counts underlie these reports?",
+      "options": [
+        "1 count",
+        "2 counts",
+        "3 counts"
+      ],
+      "explanation": "Trace the number backwards. The website leads to the station and the station to the paper. All three paths end at one person counting. A separate count would add independent evidence."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "新闻事实与推测",
+    "objective": "辨认用现场观察能够直接证实的报道",
+    "cognitiveOperation": "辨认",
+    "context": "社区市集提前收摊",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "区分先后顺序、原因与动机。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "把开始下雨和随后收摊的时间顺序写成了动机。",
+      "判断摊主是否接到主办方通知需要现场记录之外的证据。",
+      ""
+    ],
+    "zh": {
+      "question": "记者在市集记下“14:00 开始下雨，14:10 三位摊主收起摊位”。记者没有采访摊主，也没收到主办方消息。仅凭这两条观察，哪句话可以直接写进现场报道？",
+      "options": [
+        "三位摊主因为要躲雨而收起摊位",
+        "三位摊主接到主办方通知后收摊",
+        "开始下雨 10 分钟后三位摊主收摊"
+      ],
+      "explanation": "时间记录能把两件事排好顺序。要把“雨后”写成“因为下雨”，还得向摊主核实他们收摊的原因。"
+    },
+    "en": {
+      "question": "A reporter's market notes say “14:00 rain begins” and “14:10 three vendors pack up.” The reporter has neither interviewed vendors nor heard from the organizer. Which sentence follows directly from those observations?",
+      "options": [
+        "Three vendors packed up to get out of the rain.",
+        "Three vendors packed up after an organizer’s notice.",
+        "Three vendors packed up 10 minutes after rain began."
+      ],
+      "explanation": "The timestamps establish the sequence. Moving from “after it rained” to “because it rained” would take evidence about why the vendors packed up."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "比较基准与报道角度",
+    "objective": "识别同一数字涨跌说法所用的参照期",
+    "cognitiveOperation": "比较",
+    "context": "报纸报道剧场观众人数",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需核对两种相反说法各自的起点。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "与上月相比人数实际增加了 200。",
+      "",
+      "前两个参照期的平均人数恰好也是 1000，没有下降。"
+    ],
+    "zh": {
+      "question": "剧场这个月有 1000 名观众，上个月有 800 名，去年同月有 1200 名。一家报纸写“本月观众减少 200 人”。它用了哪个比较基准？",
+      "options": [
+        "上个月的人数",
+        "去年同月的人数",
+        "前述两期的平均人数"
+      ],
+      "explanation": "从 1200 到 1000 才是减少 200。换成上个月的 800，同一个月又可以写成增加 200。读到涨跌时，值得先把起点补进标题。"
+    },
+    "en": {
+      "question": "A theatre had 1,000 visitors this month, 800 last month and 1,200 in the same month last year. A paper reports “Attendance down by 200 this month.” What baseline did it use?",
+      "options": [
+        "Last month’s attendance",
+        "Attendance a year earlier",
+        "The mean for those two months"
+      ],
+      "explanation": "A fall of 200 starts at 1,200. Start at last month's 800 and the same figure becomes a rise of 200. Try putting the comparison period back into a headline about a change."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "多选调查的比例",
+    "objective": "判断多选结果的比例分母与总和",
+    "cognitiveOperation": "解释",
+    "context": "居民出行方式调查",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "需理解一人可计入多类。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "两种方式的分母都是 100 位居民，不能把它们解释为全部勾选次数中的占比。",
+      "两个百分数的和超过一百，说明有重叠，无法由此判断有人重复交卷。"
+    ],
+    "zh": {
+      "question": "100 位居民每人交一张问卷，可以勾选一周内用过的多种出行方式。60 人勾选步行，55 人勾选公交。为什么报告把这两项写成 60% 和 55% 仍然说得通？",
+      "options": [
+        "同一位居民可以同时计入这两项",
+        "每项都用全部勾选次数作了分母",
+        "有些居民可能分别交了两张问卷"
+      ],
+      "explanation": "每项都除以 100 位居民。步行去车站再坐公交的人可以给两项各贡献一次，所以这些比例相加可以超过 100%。"
+    },
+    "en": {
+      "question": "Each of 100 residents submits one form and may tick several travel modes used that week. Sixty tick walking and 55 tick the bus. Why can a report reasonably give the figures as 60% and 55%?",
+      "options": [
+        "One resident can appear in both travel counts.",
+        "Each figure uses all ticks as its denominator.",
+        "Some residents may have filed two forms each."
+      ],
+      "explanation": "Divide each count by the 100 residents. Someone who walks to a stop and takes a bus can contribute to both counts. Percentages like these can add up to more than 100%."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "群体数据与个人行为",
+    "objective": "识别能核对个人层面关联的记录",
+    "cognitiveOperation": "判断证据",
+    "context": "街区骑行与借书统计",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "区分街区总数和同一人的配对记录。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "街区总数加得再细也没有说明同一个人是否做过两件事。",
+      "两个群体的平均年龄没有把借书行为与个人骑行记录对应起来。",
+      ""
+    ],
+    "zh": {
+      "question": "借书人数多的街区，骑车的人也多。要查清同一街区内骑车者是否比不骑车者更常借书，哪份按街区整理的匿名资料可以直接用？",
+      "options": [
+        "各月骑车人数和借书人数的两份总表",
+        "骑车者与借书者各自的平均年龄表",
+        "每人是否骑车和当月借书次数明细"
+      ],
+      "explanation": "两个总数可能来自两批完全不同的人。把同一个人的两项记录放在一起，才能在街区内按骑车与否分组，比较每人借书次数。"
+    },
+    "en": {
+      "question": "Neighbourhoods with more library borrowers also have more cyclists. Do cyclists borrow more often than non-cyclists within each neighbourhood? Which anonymous records, organized by neighbourhood, let you check directly?",
+      "options": [
+        "Monthly totals of cyclists and of library borrowers",
+        "Average ages of cyclists and of library borrowers",
+        "Cycling status and monthly loan count for each resident"
+      ],
+      "explanation": "The two totals could describe completely different people. Pairing each resident's cycling status with their loan count lets you compare borrowing frequency between the two groups in the same neighbourhood."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "社交网络的桥梁",
+    "objective": "识别连接两个群体的唯一联络人",
+    "cognitiveOperation": "推断",
+    "context": "两个兴趣小组互传消息",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要区分组内联系人数量与跨组连通作用。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "安联系的人多，但没有把消息送到另一组的渠道。",
+      "",
+      "辰只在摄影组内联络，离开后仍有跨组的传递路径。"
+    ],
+    "zh": {
+      "question": "安在合唱团里联系了 8 人，辰在摄影组里联系了 9 人。两组平时各自在组内联络。联络员博是组外的人，只联系 4 人，合唱团和摄影组各 2 人。两组之间没有其他联系。谁退出后会让两组之间的消息中断？",
+      "options": [
+        "安",
+        "博",
+        "辰"
+      ],
+      "explanation": "试着在图上擦掉一个人，再看消息还能不能走到另一组。博连接着两边，组内联系人再多也替代不了这条跨组路径。"
+    },
+    "en": {
+      "question": "Ana has eight contacts in a choir. Cal has nine in a photo club. The groups usually talk among themselves. Kai, an outside coordinator, has just four contacts, two in each group. There are no other links between the groups. Whose departure cuts communication between the groups?",
+      "options": [
+        "Ana",
+        "Kai",
+        "Cal"
+      ],
+      "explanation": "Erase one person from the network and try to trace a message across. Kai connects the two sides. A long list of contacts within one group cannot replace that link."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "人口净迁移",
+    "objective": "从人口变化中扣除自然增减得到净迁移",
+    "cognitiveOperation": "计算",
+    "context": "小镇一年人口登记",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要把多个变动来源放在同一账目里。",
+    "keepLogicalOrder": true,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "把出生人数全部当作自然增长，漏掉了死亡人数。",
+      "",
+      "把全镇总增长当作净迁入，漏掉了自然增长。"
+    ],
+    "zh": {
+      "question": "小镇人口一年内从 1000 人增至 1060 人。期间出生 35 人，死亡 15 人，其他人口变化全来自迁入和迁出。迁入比迁出多多少人？",
+      "options": [
+        "25 人",
+        "40 人",
+        "60 人"
+      ],
+      "explanation": "人口总共多了 60 人，出生和死亡合计带来 35－15＝20 人的增长。余下的 40 人就是净迁入。这仍然不能告诉我们单独有多少人迁入。"
+    },
+    "en": {
+      "question": "A town grows from 1,000 people to 1,060 in one year. There are 35 births and 15 deaths. All other changes come from people moving in or out. By how many did arrivals exceed departures?",
+      "options": [
+        "25 people",
+        "40 people",
+        "60 people"
+      ],
+      "explanation": "The town gained 60 people. Births minus deaths account for 35 − 15 = 20 of them. The remaining 40 are net arrivals. That still leaves the total number of arrivals unknown."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "社区互助中的回报路径",
+    "objective": "辨认受助者把帮助传给第三人的互助链",
+    "cognitiveOperation": "应用",
+    "context": "邻里互助记录",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要追踪接受帮助的人下一步帮助了谁。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "小田把帮助还给了最初帮助自己的人，属于直接回报。",
+      "两次都是阿清提供帮助，小田没有把帮助传下去。",
+      ""
+    ],
+    "zh": {
+      "question": "邻里互助站把“受人帮助后，转去帮助另一位邻居”记作一次爱心接力。阿清刚帮小田修好了椅子。哪条后续记录能和这件事组成一次接力？",
+      "options": [
+        "小田给阿清的花园浇了水",
+        "阿清帮小路装好了窗帘",
+        "小田帮小路搬了一张桌子"
+      ],
+      "explanation": "沿着帮助的方向画箭头。第一段是阿清到小田，要接下去就该由小田帮第三个人。小田回头帮阿清也有价值，走的是直接回报这条路。"
+    },
+    "en": {
+      "question": "A neighbourhood group records a “pay it forward” chain when someone receives help and then helps a different neighbour. Kim has just repaired a chair for Pat. Which next entry completes a chain?",
+      "options": [
+        "Pat watered Kim’s garden.",
+        "Kim hung curtains for Lee.",
+        "Pat moved a table for Lee."
+      ],
+      "explanation": "Draw an arrow from the helper to the recipient. The first arrow goes from Kim to Pat, so the next goes from Pat to a third person. Helping Kim in return would be direct reciprocity."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "集体行动困境",
+    "objective": "比较个人与全体在公共项目上的收益方向",
+    "cognitiveOperation": "比较",
+    "context": "三人共同维护院落的积分游戏",
+    "difficultyEstimate": "hard",
+    "difficultyReason": "需要固定他人选择再换到全员视角。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "只看到参与者也能获 1 分，漏掉本人付出的 2 分。",
+      "把参与者的个人损失直接当成三人总损失，漏掉另外两人的得分。"
+    ],
+    "zh": {
+      "question": "三人玩庭院维护游戏。每多一人参加维护，这个人付出 2 分，包括参加者在内，三人各得 1 分。其余两人的选择不变。你从不参加改为参加，你的得分和三人总分各怎么变？",
+      "options": [
+        "自己少 1 分，总分多 1 分",
+        "自己多 1 分，总分多 3 分",
+        "自己少 1 分，总分少 1 分"
+      ],
+      "explanation": "你付出 2 分拿回 1 分，净少 1 分。另外两人各多 1 分，三人合计反而多 1 分。个人和集体面对的得失方向正好相反。"
+    },
+    "en": {
+      "question": "In a three-person courtyard game, each extra volunteer pays 2 points and all three players gain 1 point each, including the volunteer. The other two keep their choices fixed. If you switch from sitting out to volunteering, how do your score and the group total change?",
+      "options": [
+        "You lose 1 and the group gains 1.",
+        "You gain 1 and the group gains 3.",
+        "You lose 1 and the group loses 1."
+      ],
+      "explanation": "Your cost of 2 and gain of 1 leave you down 1. The other two each gain 1, so the group ends up ahead by 1. The individual and collective incentives point in opposite directions."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "社会角色冲突",
+    "objective": "区分来自不同角色的责任冲突与单一角色内的分歧",
+    "cognitiveOperation": "辨认",
+    "context": "社区合唱团的双重职责",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要追踪每项要求源自哪一重身份。",
+    "keepLogicalOrder": false,
+    "answerIndex": 2,
+    "distractorReasons": [
+      "两项要求都来自指挥这一身份。",
+      "两项要求都来自场地管理员这一身份。",
+      ""
+    ],
+    "zh": {
+      "question": "岚同时是合唱团指挥和场地管理员。这里把“两种身份各带来一项无法同时履行的职责”称为角色间冲突。哪种情况符合？",
+      "options": [
+        "两支声部都要求岚以指挥身份同时单独排练",
+        "两位租户都要求岚以管理员身份同时带看不同场地",
+        "指挥要在台上带唱，管理员要同时在门外验票"
+      ],
+      "explanation": "追踪每一项责任来自哪个身份。台上带唱来自指挥职责，门外验票来自管理职责。另两种情况中，冲突都发生在同一种身份内部。"
+    },
+    "en": {
+      "question": "Lan is both choir director and venue manager. A conflict between roles occurs when two roles impose duties that cannot be met at the same time. Which case fits?",
+      "options": [
+        "Two sections each need Lan as director for separate rehearsals at once.",
+        "Two tenants each need Lan as manager for separate venue tours at once.",
+        "Lan must direct onstage and check tickets outside as manager at once."
+      ],
+      "explanation": "Trace each duty to its source. Leading the choir comes with directing, while checking tickets comes with managing the venue. In the other cases, competing demands come from within a single role."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "投票规则与结果",
+    "objective": "比较得票最多与过半当选产生的结果",
+    "cognitiveOperation": "应用",
+    "context": "读书会选下一本书",
+    "difficultyEstimate": "easy",
+    "difficultyReason": "分开核对最高票数和过半门槛。",
+    "keepLogicalOrder": false,
+    "answerIndex": 0,
+    "distractorReasons": [
+      "",
+      "五票低于过半所需的七票，无法按两条规则同时胜出。",
+      "五票已经单独领先，按票数最多的规则可以选出甲书。"
+    ],
+    "zh": {
+      "question": "读书会 12 人各投一票。甲书得 5 票，乙书 4 票，丙书 3 票。规则一选得票最多的书，规则二要求得票超过一半才能当选。分别按这两条规则，结果怎样？",
+      "options": [
+        "规则一选甲，规则二没有书当选",
+        "规则一选甲，规则二也选甲",
+        "规则一没有书当选，规则二也没有"
+      ],
+      "explanation": "票数最多只需领先每个对手，5 票已经够了。超过 12 票的一半要至少 7 票，三本书都没到这条线。"
+    },
+    "en": {
+      "question": "Twelve book club members cast one vote each. Book A gets 5 votes, B gets 4 and C gets 3. Rule 1 picks the book with the most votes. Rule 2 requires more than half of all votes. What happens under each rule?",
+      "options": [
+        "Rule 1 picks A. Rule 2 picks no book.",
+        "Rule 1 picks A. Rule 2 picks A as well.",
+        "Rule 1 picks no book. Neither does Rule 2."
+      ],
+      "explanation": "Five votes beat each rival's count. More than half of 12 requires at least seven votes, a threshold none of the books reaches."
+    }
+  },
+  {
+    "subject": "03",
+    "concept": "档案人名辨识",
+    "objective": "用独立的生平记录为同名作者的信件归档",
+    "cognitiveOperation": "判断证据",
+    "context": "地方档案馆的同名作者",
+    "difficultyEstimate": "medium",
+    "difficultyReason": "要找出能区分两名作者的时间地点组合。",
+    "keepLogicalOrder": false,
+    "answerIndex": 1,
+    "distractorReasons": [
+      "两人都曾住在河城，单独一个地名无法排除任何一人。",
+      "",
+      "两人都给诗刊写过诗，这条经历不能锁定作者。"
+    ],
+    "zh": {
+      "question": "档案馆的一封信肯定出自两位同名诗人之一，两人都曾住在河城，也都给诗刊写过诗。旅行日记确认 1930 年全年，甲在河城，乙在海城。信上哪条自述能把作者锁定为甲？",
+      "options": [
+        "“我也曾经在河城住过。”",
+        "“1930 年我住在河城。”",
+        "“我也曾经给诗刊写过诗。”"
+      ],
+      "explanation": "把信里的地点和时间放在一起查。地名本身两人都符合，加上 1930 年就能排除乙。给同名作者分档时，这类交叉线索比姓名更有用。"
+    },
+    "en": {
+      "question": "An archive knows a letter came from one of two poets with the same name. Both once lived in River City and wrote for poetry magazines. Diaries place A in River City and B in Sea City throughout 1930. Which line identifies A?",
+      "options": [
+        "“I once lived in River City.”",
+        "“I lived in River City in 1930.”",
+        "“I wrote for a poetry magazine.”"
+      ],
+      "explanation": "Check the place and date together. The city alone fits both people. Adding 1930 rules out B. Combining clues can separate records that a shared name leaves tangled."
+    }
+  }
+]
