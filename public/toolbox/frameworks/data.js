@@ -1,4 +1,4 @@
-import { additions } from './library.js?v=0.1.379';
+import { additions } from './library.js?v=0.1.437';
 // Stable ids preserve existing deep links.
 export const frameworks = [
   {
