@@ -27,7 +27,7 @@ const tracks = Object.fromEntries(['categorySongTracks', 'categoryGroupSongTrack
   'categorySongFieldCodes', 'categoryGroupSongFieldCodes', 'categorySongEditionFieldCodes', 'categorySongSubjectLabels',
   'categorySongTopicLabelsZh'].map(name => [name, literal(name)]));
 function harness(language = 'en') {
-  const context = vm.createContext({ ...tracks, categories, currentLanguage: language,
+  const context = vm.createContext({ ...tracks, categories, currentLanguage: language, URLSearchParams,
     getPublicCategoryTitle: code => `Category ${code}`, getFieldDisplayTitle: field => field.title,
     getCategoryGroupForField: field => {
       const category = categories.find(c => c.groups.some(g => g.fields.some(([code]) => code === field.code)));
@@ -36,7 +36,7 @@ function harness(language = 'en') {
     escapeHtml: value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;'),
   });
   vm.runInContext(['getCategorySongDisplayTitle', 'getCategorySongSubject', 'renderCategorySongButton',
-    'renderCategorySongModule', 'getFieldSongs', 'renderFieldSongs'].map(handler).join('\n'), context);
+    'renderCategorySongModule', 'getFieldSongs', 'renderFieldSongs', 'buildMapSubjectHref'].map(handler).join('\n'), context);
   return { songs: code => context.getFieldSongs(fields.find(field => field.code === code)),
     render: (code, route = `/fields/${code}`) => context.renderFieldSongs(fields.find(field => field.code === code), route), context };
 }
