@@ -8,56 +8,70 @@
       "fieldCode": "0611",
       "fieldTitle": "Computer use",
       "fieldTitleZh": "计算机使用",
-      "title": "Six Thirty on the Phone",
-      "titleZh": "手机上已经是六点半",
-      "summary": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times.",
-      "summaryZh": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。",
+      "title": "At Least My Phone Was Warm",
+      "titleZh": "暖和的是我的手机",
+      "summary": "Mom had a seven o’clock train to catch. Our heating waited until she’d left to come on.",
+      "summaryZh": "妈妈去赶七点的火车，家里的暖气偏偏等她走了才响。",
       "storyParagraphs": [
-        "Mom held her hand against the radiator, then pulled it back into her sleeve. “What time did you say it was coming on?” Nina showed her the heating app on her phone. It said six thirty. The clock on the wall said six forty. Mom slipped her coat on over her pajamas and ate her oatmeal standing up.",
-        "Mom had a seven o'clock train to catch both mornings that weekend. The night before, Nina had slid the living-room heating from seven to six thirty. When she changed an alarm on her phone, it was set as soon as she let go. The numbers in the heating app moved right along with her finger, too, so she'd put the phone down.",
-        "At seven on the dot, after Mom had left, the radiator clicked. Nina tapped the little arrow next to six thirty. Two lines appeared. The first read “Phone draft 6:30.” The second read “Current heating schedule 7:00.” Nina had changed the first line the night before. The heat had come on right when the second line said it would.",
-        "That evening Nina slid Sunday's time to six thirty and opened up both lines again. She tapped Apply and waited until the second line changed to six thirty before putting down her phone. At six forty the next morning, she touched the radiator again. Mom left her coat on the back of a chair and sat down to eat."
+        "Mom was taking a weekend course in the next town. Both mornings she’d need to catch the seven o’clock train. Luckily the station was a five-minute walk away. I hung my thickest scarf by the door for her. Before bed I dragged the start time for Saturday’s heating back from seven to six thirty on my phone.",
+        "At six forty the next morning, I found Mom in the kitchen, standing by the stove eating porridge already dressed for the day, coat and all.",
+        "“Why don’t you go sit in the living room?”",
+        "“You go sit in the living room.”",
+        "I put a hand on the radiator. Stone cold. I held my phone up for her. “Look. It came on at six thirty.”",
+        "Mom pressed the back of her hand against my phone. “Well, that’s nice and warm.”",
+        "I walked her to the little station round the corner. As I opened our front door on my way back, the pipes gurgled. Seven on the dot, my usual wake-up time.",
+        "I knew I’d moved the time. I set my alarm that way every day. Lift your finger and it sticks. The heating app still said six thirty. I was about to send Mom a screenshot in my defense. To get the full schedule into the picture, I tapped a little arrow.",
+        "Two boxes opened up. “Draft on phone, 6:30.” “Current heating schedule, 7:00.” In between was a button I hadn’t touched last night. Send.",
+        "That evening I changed Sunday’s time and tapped Send. I watched the second box until the heater confirmed receipt and the time changed to six thirty. Then I went to bed.",
+        "At six thirty on Sunday I heard the pipes from bed. By the time I’d pulled on a sweater, Mom was having breakfast in the living room. I reached for the radiator. She caught my arm.",
+        "“Feel this.”",
+        "She took my face in her two lovely warm hands. My scarf was still waiting by the door."
       ],
       "storyParagraphsZh": [
-        "妈妈把手贴到暖气片上，又缩回袖子里。「你说它几点开来着？」何岚给她看手机上的暖气 App，上面写着六点半。墙上的钟指着六点四十。妈妈把大衣披在睡衣外面，站着喝完了粥。",
-        "妈妈周末两天都要赶七点的火车。头天晚上，何岚特地把客厅供暖从七点拖到了六点半。平时她改手机闹钟，松开手，铃就会按新时间响。暖气 App 上的数字也跟着手指变了，她便把手机扣在床头。",
-        "七点整，妈妈已经出了门，客厅的暖气片响了一声。何岚点开六点半旁边的小箭头。她这才看见两行字。第一行写着「手机草稿 6:30」，第二行是「暖气当前计划 7:00」。她昨晚改了第一行，暖气一早照第二行开了。",
-        "当天晚上，何岚把周日的时间也拖到六点半，顺手展开那两行。她点下「应用」，等到第二行也变成了六点半才放下手机。第二天六点四十，她又去摸了摸暖气片。妈妈把大衣搁在椅背上，坐下来喝粥。"
+        "妈妈周末连续两天去邻市上课，要坐早上七点那班车。好在从家走到车站只要五分钟。我特意把自己最厚的围巾挂在门边，睡前还在手机上把周六客厅供暖的时间从七点拖到了六点半。",
+        "第二天六点四十，我进厨房一看，妈妈连出门的大衣都穿好了，捧着碗站在灶台边喝粥。",
+        "“你怎么不去客厅坐着？”",
+        "“你去坐坐。”",
+        "我过去摸了摸暖气片，冰凉。我不服，把手机递到她眼前：“你看，明明六点半就开了。”",
+        "妈妈拿手背贴了贴我的手机：“嗯，它倒是挺暖和。”",
+        "我送她去街角的小站，回来一开门，客厅的管子咕噜响了一声。七点整，还是我平时起床的点。",
+        "我昨晚分明把时间拖到了六点半。手机闹钟天天这么改，手指一松就管用。点开暖气那个页面，六点半也还在，我差点截个图发给妈妈，给自己讨回一点面子。想把完整时间表也截进去，就戳了一下旁边的小箭头。",
+        "底下冒出两个框。一个写着“手机草稿，六点半”。另一个写着“暖气当前计划，七点”。中间还有个我昨晚没按过的按钮，叫“发送”。",
+        "当晚，我改完星期天的时间，按了发送。这次我盯着第二个框，等到“设备已收到”亮起来，底下那行也变成了六点半，才去睡。",
+        "星期天六点半，我在床上就听见管子咕噜响。等我披了件衣服出来，妈妈已经坐在客厅喝粥了。我伸手去摸暖气，她拉住了我。",
+        "“摸这个。”",
+        "她把我的脸夹在两只暖烘烘的手心里。围巾还好好地挂在门边。"
       ],
       "conceptName": "Mental models in human-computer interaction",
       "conceptNameZh": "人机交互中的心智模型",
       "explanationParagraphs": [
-        "In software, a mental model is your idea of how the system works. Nina carried over what she knew about setting alarms and expected a change on the screen to change what the heater would do. The two status lines showed her that dragging only changed a draft. The current schedule updated once the heater received the new time."
+        "A mental model is our working idea of how something operates. A phone alarm that saves on release can lead us to expect the heating app to work the same way. Comparing the draft with the schedule on the heater reveals the missing step."
       ],
       "explanationParagraphsZh": [
-        "在使用软件时，心智模型是你对它怎么运作的理解。何岚把以前改闹钟的经验用在了暖气上，以为屏幕数字一动，设备的时间也跟着变。展开后的两行状态让她看见，拖动只改了草稿。设备接收计划后，「暖气当前计划」才会更新。"
+        "心智模型是我们心里对一件东西怎么运作的理解。改闹钟时一松手就生效，让人以为暖气也这样。把手机草稿和设备已收到的计划放在一起看，就知道拖动后还差哪一步了。"
       ],
       "mode": "lens-fable",
       "status": "approved",
       "overallZh": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。",
       "moduleZh": {
-        "intro": "何岚先凭改闹钟的经验预测暖气会怎样运行，再用实际结果检查自己的想法。",
-        "diagramTitle": "从一个时间，到看清暖气在用哪个时间",
+        "intro": "屏幕上已经是六点半，暖气里呢？",
+        "diagramTitle": "两个时间从哪里来",
         "diagramSteps": [
-          "沿用闹钟的经验",
-          "看到手机变成六点半",
-          "在六点四十摸到冷暖气片",
-          "打开草稿和当前计划",
-          "等当前计划更新，再摸暖气片"
+          "沿用改闹钟的经验",
+          "看两个框",
+          "再查设备"
         ],
         "diagramStepNotes": [
-          "平时拖动闹钟时间，新的设定就生效。",
-          "她据此判断暖气的当前计划已经改好。",
-          "到了七点，暖气片才响。这个结果让她回去查计划。",
-          "六点半是草稿，七点才是暖气正在使用的时间。",
-          "点「应用」后等第二行变成六点半，第二天用实际供暖再次确认。"
+          "一松手，手机上已经显示新时间。",
+          "草稿是六点半，设备的计划仍是七点。",
+          "这次发送后，设备确认收到，第二个框跟着变了。"
         ],
         "mapping": [
-          "从闹钟带来的经验 → 人会用过去熟悉的操作预测新软件。",
-          "两行时间和实际供暖 → 分别说明手机上改了什么、设备按什么运行。"
+          "沿用改闹钟的经验 → 一松手，手机上已经显示新时间。",
+          "再查设备 → 这次发送后，设备确认收到，第二个框跟着变了。"
         ],
-        "boundary": "不同界面可能直接保存、等待确认或延迟同步。遇到设备是否已执行的问题，优先看能说明设备状态的反馈，再结合实际结果。",
-        "reflection": "教室日历里，你拖动预约后看到了新时间，同学却按原时间到了。你会先找哪个双方都能核对的状态，怎样判断预约究竟有没有改？"
+        "boundary": "有些应用会自动保存。设备接受计划与实际升温也要分开看。",
+        "reflection": "改了共享日历里的时间，同伴怎么知道自己看见的是新安排？"
       },
       "referencesZh": [
         {
@@ -75,28 +89,24 @@
       ],
       "overall": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times.",
       "module": {
-        "intro": "Nina predicts what the heater will do based on her experience with alarms, then checks that prediction against what actually happens.",
-        "diagramTitle": "Find out which time the heater is using",
+        "intro": "The phone says six thirty. What about the heater?",
+        "diagramTitle": "Where the two times come from",
         "diagramSteps": [
-          "Rely on what you know about alarms",
-          "See six thirty on the phone",
-          "Feel a cold radiator at six forty",
-          "Find the draft and the current schedule",
-          "Wait for the current schedule, then check the heat"
+          "Expect an instant save",
+          "Read both boxes",
+          "Check the device"
         ],
         "diagramStepNotes": [
-          "Moving the time usually sets Nina’s alarm right away.",
-          "Nina takes that to mean the heater’s schedule has changed.",
-          "The radiator only clicks at seven. Nina goes back to check the settings.",
-          "Six thirty belongs to the draft. The heater is still using seven.",
-          "Nina taps Apply, waits for the second line to change and checks the radiator the next morning."
+          "The display changes as soon as the finger lifts.",
+          "The draft says six thirty. The heater still says seven.",
+          "After the change is sent, the heater acknowledges it and the second box updates."
         ],
         "mapping": [
-          "Experience with the alarm → People predict what a new interface will do by drawing on familiar ones.",
-          "Two status lines and an actual heating cycle → Evidence of what changed on the phone and what the heater followed."
+          "Expect an instant save → The display changes as soon as the finger lifts.",
+          "Check the device → After the change is sent, the heater acknowledges it and the second box updates."
         ],
-        "boundary": "Some interfaces save immediately. Others wait for confirmation or take time to sync. If you need to know whether a device acted, check feedback about the device and look at the result.",
-        "reflection": "You move a classroom booking on your calendar, and it shows the new time on your screen. A classmate arrives at the old time. What could you both check to see whether the shared booking actually changed?"
+        "boundary": "Some apps save automatically. Receiving a schedule and actually warming a room are separate events.",
+        "reflection": "After a shared calendar changes, how could a friend check that their copy is current?"
       },
       "references": [
         {
@@ -135,29 +145,45 @@
       "fieldCode": "0611",
       "fieldTitle": "Computer use",
       "fieldTitleZh": "计算机使用",
-      "title": "The Page That Said Sunday",
-      "titleZh": "那页上印着周日",
-      "summary": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday.",
-      "summaryZh": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。",
+      "title": "A Hundred Sundays",
+      "titleZh": "差点印了一百个星期天",
+      "summary": "A friend who stopped by to borrow scissors saved me the cost of a hundred posters.",
+      "summaryZh": "隔壁桌来借剪刀的姑娘，替我省下了一百张海报的钱。",
       "storyParagraphs": [
-        "“One hundred copies. Shall I run them now?” the printer asked. Alex had his finger over Send. Jo, who'd come over to borrow scissors, glanced at the screen. “The River Festival's on Saturday.” Alex looked again. The big word at the bottom of the poster was SUNDAY.",
-        "He'd searched the shared drive for “Poster.pdf” and got two results with exactly the same name. He opened the file locations. The first was under Active › Night Market › Print, and the second was under Active › River Festival › Print. He opened the second poster and scrolled to the bottom. There it was: SATURDAY. He sent it to the printer and bookmarked that address in the shared drive.",
-        "A week after the festival, the library wanted a poster for its collection. The print shop asked Alex to send the file again. He clicked the bookmark. The drive couldn't find a file at that address. Jo leaned over from her desk. “I moved River Festival to Archive on Monday. The whole folder.”",
-        "Alex opened Archive at the top of the shared drive and went down through River Festival to Print. The poster was there, with SATURDAY still at the bottom. He sent the poster again and changed his bookmark to Archive › River Festival › Print › Poster.pdf. Moving the folder had changed the poster’s address. Its filename had stayed the same."
+        "I was on the phone with the print shop when Jo came looking for scissors. I nodded toward the drawer. Help yourself.",
+        "She took the scissors but didn’t leave. “Isn’t the river festival on Saturday?” she asked, glancing back at my screen.",
+        "The printer was waiting. “A hundred copies? Shall I start as soon as the file comes in?”",
+        "I snatched my finger off Send. In big letters at the bottom. Sunday. The same designer had done the night market and river festival posters. White lettering on blue, practically twins. Two minutes earlier I’d searched the shared drive for Poster.pdf and got two results with exactly that name. I’d picked the first one.",
+        "I widened the folder column. Active, then Night Market, then Print. Of course. The night market was on Sunday. The other file was under Active, then River Festival. That had a Print folder too.",
+        "This time I checked. Three boats on the river. Saturday underneath. I sent it off and bookmarked the address.",
+        "A week after the festival the library asked for a copy. “Give me three seconds,” I said.",
+        "One. Click the bookmark. Two. No file at that address. Three. “Jo!”",
+        "“I moved the whole festival folder to Archive.”",
+        "I opened Archive on the shared drive. River Festival, Print, Poster.pdf. Same three boats. Same Saturday. I sent the file, changed the bookmark and clicked again to check.",
+        "“Three seconds?” Jo said.",
+        "“Look,” I said, pointing at the screen. “Three seconds now.”"
       ],
       "storyParagraphsZh": [
-        "「一百张，现在印？」印刷店老板在电话里问。李言手已经放在发送键上。来借剪刀的乔宁瞥了一眼屏幕：「河畔节是周六啊。」李言这才看见，海报最下面印着一个大大的「周日」。",
-        "他在共享盘里搜的「海报.pdf」有两条结果，名字一模一样。点开文件位置，第一条在「进行中 › 夜市 › 印刷」，第二条在「进行中 › 河畔节 › 印刷」。李言打开第二张，拉到最下面。「周六」这两个字终于对上了。他发给印刷店，又在共享盘里收藏了这个地址。",
-        "河畔节过了一周，社区图书馆想留一张海报，印刷店请李言再发一次。李言点开收藏，屏幕提示那个地址上找不到文件。乔宁从桌对面探过头来：「我周一把河畔节挪到了归档。整个文件夹。」",
-        "李言从共享盘根目录点进「归档」，往下找「河畔节 › 印刷」。海报还在，底下仍然写着「周六」。他重新发了海报，把收藏里的地址换成了「归档 › 河畔节 › 印刷 › 海报.pdf」。文件夹挪进归档，海报换了地址。文件名一字没改。"
+        "小乔来借剪刀的时候，我正给印刷店打电话。我朝抽屉努了努嘴，示意她自己拿。",
+        "她拿了剪刀却没走，又看了一眼我的屏幕：“咱们河畔节不是星期六吗？”",
+        "印刷店老板还在电话里催：“一百份，文件到了就开印？”",
+        "我赶紧把手从发送键上拿开。海报底下一行大字，星期天。夜市和河畔节是同一个美工做的，蓝底白字，乍一看跟双胞胎似的。两分钟前我才在共享盘里搜了“海报.pdf”，跳出两份一模一样的文件名。我挑了排在头一份的。",
+        "我把文件夹那一栏拖宽。“进行中”，往下是“夜市”，再往下是“印刷”。怪不得，夜市才是星期天！另一份藏在“进行中”下面的“河畔节”里，也有个叫“印刷”的文件夹。",
+        "这回我看清了，河上三只船，底下星期六。我把它发给印刷店，还把这个地址存进了收藏夹。",
+        "河畔节过后一星期，图书馆想留一张海报。我拍着胸口说，等我三秒。",
+        "第一秒，点开收藏。第二秒，跳出一行字，“原地址没有这个文件”。第三秒，我回头喊“小乔！”",
+        "“我把河畔节整个挪到归档啦。”",
+        "我从共享盘的“归档”点进去，河畔节，印刷，海报.pdf。三只船还在，星期六也还在。我发完文件，把收藏的地址换了，又点开试了一回。",
+        "“三秒？”小乔问。",
+        "“你看，”我指着屏幕，“现在三秒就够了。”"
       ],
       "conceptName": "Hierarchical information organization",
       "conceptNameZh": "层级化信息组织",
       "explanationParagraphs": [
-        "Folders can contain other folders. A path tells you where to start, which folders to go through and which filename to look for at the end. Two projects can each have a Poster.pdf, so Alex checks the path and then the poster itself. When the River Festival folder moves to Archive, the poster stays the same and its path changes."
+        "A file hierarchy nests folders inside folders. A path names each level along the way. Files in different places can share a name, and moving a parent folder changes the paths of its contents."
       ],
       "explanationParagraphsZh": [
-        "文件夹一层套一层。路径说明从哪个位置出发、要进哪些文件夹，最后才是文件名。两个项目可以各有一份「海报.pdf」，所以李言要先看路径，再看海报内容。后来整个河畔节文件夹挪到归档，海报本身没改，经过的上级目录变了。"
+        "层级化信息组织把文件放进一层层文件夹。路径把经过的每一层都列出来。同名文件可以分处两地，移动上层文件夹也会改变里面文件的路径。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -178,28 +204,24 @@
       },
       "overallZh": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。",
       "moduleZh": {
-        "intro": "先沿目录区分两份同名海报，再找到原海报移动后的地址。",
-        "diagramTitle": "一份文件的地址包含上面各层文件夹",
+        "intro": "两份海报同名，怎样找对要印的那一张？",
+        "diagramTitle": "到达海报的两条路",
         "diagramSteps": [
-          "发现印错会印一百张",
-          "展开两个同名结果的位置",
-          "核对项目和海报日期",
-          "看到旧地址失效",
-          "沿新路径找到同一份海报"
+          "只看文件名",
+          "展开位置",
+          "项目归档"
         ],
         "diagramStepNotes": [
-          "夜市的海报写周日，印刷店等着河畔节的正确文件。",
-          "夜市和河畔节各有一个印刷文件夹，各放了一份「海报.pdf」。",
-          "进入河畔节的印刷文件夹，打开海报看见「周六」。",
-          "从「进行中」收藏的原地址还指向那里，河畔节已被整个移到「归档」。",
-          "从「归档」进入河畔节和印刷，确认正文未改，再换掉收藏里的地址。"
+          "两个项目各有一份海报.pdf。",
+          "进行中的夜市和河畔节各有印刷文件夹，后者才有星期六的船。",
+          "从归档进入河畔节，再进印刷。原来的文件名没动。"
         ],
         "mapping": [
-          "夜市和河畔节各自的「海报.pdf」 → 文件名要和所在目录一起看。",
-          "进行中改成归档 → 移动上级文件夹会改变经过它的路径。"
+          "只看文件名 → 两个项目各有一份海报.pdf。",
+          "项目归档 → 从归档进入河畔节，再进印刷。原来的文件名没动。"
         ],
-        "boundary": "这块共享盘的收藏保存路径。某些平台的链接会按文件自身的标识定位，移动后仍能打开。判断前先弄清手里的地址属于哪一种，再核对文件内容。",
-        "reflection": "合唱团把「秋演」整个从「筹备」移到「往期」。两个演出都有《节目单.pdf》，原来按地址保存的收藏已经打不开。你怎么找到并核对正确文件，再更新这条收藏？"
+        "boundary": "这里的收藏按路径定位。按文件标识定位的链接可能在移动后仍然有效。",
+        "reflection": "两门课的讲义都叫第一课.pdf，把整个年级挪到去年资料里，原路径要改哪一段？"
       },
       "referencesZh": [
         {
@@ -217,28 +239,24 @@
       ],
       "overall": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday.",
       "module": {
-        "intro": "Follow the folders to tell apart two posters with the same name, then find the right poster after its project moves.",
-        "diagramTitle": "A file’s address includes the folders above it",
+        "intro": "How do you pick the right poster when both have the same name?",
+        "diagramTitle": "Two routes to a poster",
         "diagramSteps": [
-          "Notice what a hundred copies would repeat",
-          "Open both file locations",
-          "Check the project and the date",
-          "See the old address fail",
-          "Find the same poster at its new address"
+          "Read the name",
+          "Expand the path",
+          "Move the project"
         ],
         "diagramStepNotes": [
-          "The Night Market poster says Sunday. The printer needs the River Festival file.",
-          "Night Market and River Festival each have a Print folder with its own Poster.pdf.",
-          "The poster in River Festival › Print says SATURDAY at the bottom.",
-          "The bookmark still points into Active, but the River Festival folder has moved to Archive.",
-          "Go through Archive, River Festival and Print. Check the poster still says SATURDAY and update the bookmark."
+          "Both projects have a Poster.pdf.",
+          "Night Market and River Festival each have a Print folder under Active. The latter holds Saturday’s boats.",
+          "Start in Archive, then River Festival, then Print. The file keeps its name."
         ],
         "mapping": [
-          "One Poster.pdf in each project → The folders and the filename together show which file is which.",
-          "Active changes to Archive → Moving a folder changes the paths that go through it."
+          "Read the name → Both projects have a Poster.pdf.",
+          "Move the project → Start in Archive, then River Festival, then Print. The file keeps its name."
         ],
-        "boundary": "This shared drive’s bookmark stores a path. Some services use links tied to a file’s own identifier, so they can still work after a move. Check what your link points to, and open the file to confirm you have the right one.",
-        "reflection": "A choir moves its Fall Concert folder from Upcoming to Past. Two concerts each have a Program.pdf and a bookmark to the old path no longer works. How would you find the right program, check it and update the bookmark?"
+        "boundary": "This bookmark stores a path. A link using a persistent file identifier might survive a move.",
+        "reflection": "Two courses have a Lesson One.pdf. Which part of the paths changes when the whole grade moves to last year’s archive?"
       },
       "references": [
         {
@@ -262,58 +280,70 @@
       "fieldCode": "0611",
       "fieldTitle": "Computer use",
       "fieldTitleZh": "计算机使用",
-      "title": "The Photo Drop Closes at Six",
-      "titleZh": "六点关门的相册",
-      "summary": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six.",
-      "summaryZh": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。",
+      "title": "Grandpa Wakes Up",
+      "titleZh": "爷爷终于醒了",
+      "summary": "The photographer came running back just after he’d handed in his group shot. He had a train to catch, and he needed Grandpa to open his eyes.",
+      "summaryZh": "合照刚一交上去，摄影师就背着包跑了回来。他要赶车，还想让爷爷睁开眼。",
       "storyParagraphs": [
-        "“Wait. Grandpa's got his eyes closed.” Ben pulled up the next shot for Claire. She still had three pictures to check, and Ben had a train to catch. “Can I swap it in myself? Then I'll get out of your way.”",
-        "Claire opened the site's members page and paused over Site Editor. That was her role. It covered tomorrow's event page and everything in the queue to go live. Ben just needed to find the picture he'd submitted and swap in another one.",
-        "Claire gave him a link to his submission for that day's event. It would work until six. Ben saw the picture he'd just submitted with a Replace button next to it. He chose the second shot and waited until Grandpa was looking out of the thumbnail before shutting his laptop. The picture said “Awaiting review.” Ben grabbed his bag and headed for the train.",
-        "After six, Ben was on the platform and wanted to show Grandpa the picture. His link had expired. The replacement photo was still in Claire's review queue. She checked the full-size image and posted it on the event page.",
-        "Before he got on the train, Ben opened the event page and sent the picture to Grandpa. A voice message came back a moment later. “Hey, I've got my eyes open in that one.”"
+        "“If this one goes online, I’ll never hear the end of it.”",
+        "Max came back with his backpack hanging off one shoulder. His train left in half an hour. He had me zoom in on the group shot he’d just sent in from our community choir festival. There in the middle of the second row was Grandpa, apparently fast asleep.",
+        "“He blinks every time I take a picture. He showed people our last family portrait and told them he’d fallen asleep standing up.”",
+        "Luckily Max had taken two shots today. Grandpa was wide awake in the second. I still had a stack of photos to review. Max checked the time. “Can I swap it myself? Then I can go.”",
+        "I opened the site’s member list and nearly ticked the box for my own role, Site Editor. That would have let him change tomorrow’s program and publish an entire event’s photos himself.",
+        "It was five forty. He wanted to replace one picture.",
+        "I found his photo under today’s event, gave just him permission to replace it and sent him the link. “You can swap yours until six. I’ll take care of publishing.”",
+        "He tapped Replace. Grandpa woke up inside the little square. Underneath, “Waiting for review.” Max snapped his laptop shut, grabbed his bag and ran.",
+        "At six oh one he texted from the platform. “Grandpa wants to see it, so I tried the link again. It’s closed. Do you still have the photo?”",
+        "His new photo was still there on my screen. I checked it at full size, hit Publish and sent him the event page. He passed it on to Grandpa.",
+        "As his train pulled in, Max forwarded a voice message.",
+        "“Well, look at that. Both eyes open!”",
+        "Underneath, Max had typed, “I’m standing here on the platform laughing. Hang on, I have to play it again.”"
       ],
       "storyParagraphsZh": [
-        "「等一下，爷爷闭着眼。」程野把另一张合照调出来给许晴看。许晴手边还有三张照片等着核对，程野得赶车。「能不能让我自己换？我传完就走。」",
-        "许晴打开网站的成员页，鼠标停在「网站编辑」上。她自己用的就是这个角色，明天的活动页和整列待发布内容都归它管。程野只需要找出自己交的那张照片，再换一张。",
-        "许晴给他开了今天这场活动的照片投递，到六点结束。程野打开页面，看到自己刚交的照片和旁边的「替换」。他选了第二张，等缩略图里爷爷睁开了眼，才把电脑合上。照片旁边挂着「待审核」，他背着包去赶车了。",
-        "六点后，程野在站台上想把照片给爷爷看看，点开原来的入口，显示投递已经关闭。许晴的待审列表里还在那张新照片。她打开大图确认过，才把它发到活动页。",
-        "程野上车前直接打开了活动页，把照片发给爷爷。没过一会儿，爷爷回了语音。「哎，这张我眼睛是睁着的。」"
+        "“这张放到网上，我爷爷又得说我了。”",
+        "阿野回来的时候，书包只挂在一边肩膀上。再过半小时火车就开了，他指着刚交来的社区合唱节大合影，叫我放大看。第二排正中间，爷爷双眼紧闭，睡得可香。",
+        "“每回我一按快门他就闭眼。上回全家福他拿去给人看，说自己是站着睡着的。”",
+        "好在今天阿野连按了两张。第二张，爷爷眼睛睁得溜圆。我手里还有一摞照片要核，阿野看看表：“能不能让我自己换，换完我就走？”",
+        "我点开网站的成员名单，差点顺手给他勾上我自己用的“网站编辑”。这一下，他连明天的节目单都能改，还能把一整场活动的照片直接发出去。",
+        "我看看时间，五点四十。他只想换掉一张照片。",
+        "我在今天的活动里选中他交的那张照片，只给他本人开了替换入口，把链接发过去。“六点以前，你自己换。上网的事归我。”",
+        "阿野点了“替换”。小方框里，爷爷醒了。底下写着“等候审核”。他合上电脑，背起包就跑。",
+        "六点零一，阿野从站台上发来消息：“爷爷催我发照片，我又点了一下，那个链接关了。照片还在吗？”",
+        "我这儿那张新照片还在。等我核过大图，按下发布，才给他发了活动页的地址。他转给了爷爷。",
+        "火车进站时，阿野给我转来一条爷爷的语音。",
+        "“哟，今天两只眼睛都带上了！”",
+        "底下是阿野打的几个字：“我在站台上笑了半天。等会儿，我再听一遍。”"
       ],
       "conceptName": "Principle of least privilege",
       "conceptNameZh": "最小权限原则",
       "explanationParagraphs": [
-        "The principle of least privilege gives people or programs the access they need to do their work. Ben needs to upload, view and replace his own photos for this event. Other event pages and publishing stay with the editor, and his access to the drop ends at the agreed time."
+        "Least privilege means matching access to the task. Max needs to view and replace his own photo before six. Other events and publication remain with the editor."
       ],
       "explanationParagraphsZh": [
-        "最小权限原则要求给人或程序完成任务所需的访问范围。程野的任务是提交、查看和替换这场活动里自己的照片。其他活动和网站发布继续由编辑负责，投递权限也在约定时间结束。"
+        "最小权限原则要求按任务分配访问范围。阿野只需要在六点前查看和替换自己提交的那张照片。其他活动和最后的发布仍由编辑负责。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。",
       "moduleZh": {
-        "intro": "从程野要办的事倒推他用得到哪些权限。",
-        "diagramTitle": "换一张合照，需要哪些权限？",
+        "intro": "换一张合影要给摄影师多大的权限？",
+        "diagramTitle": "一张照片经过三双手",
         "diagramSteps": [
-          "确定摄影志愿者要做的事",
-          "看清网站编辑角色的范围",
-          "把投递限定到这场、本人和时限",
-          "到六点停掉投递权限",
-          "由网站编辑检查和发布"
+          "摄影师替换",
+          "编辑审核",
+          "爷爷看成片"
         ],
         "diagramStepNotes": [
-          "程野需要交这场活动的照片，能找到自己交过的那张并替换。",
-          "这个角色还负责别的活动页面及待发布内容。",
-          "许晴给这次活动开了投递。程野确认能找到自己的照片，并换成正确的那张。",
-          "原入口显示已关闭，第二张照片留在待审列表里。",
-          "许晴核对大图后发布。程野可以像其他读者一样打开活动页。"
+          "只开放本人在这次活动中提交的照片。",
+          "六点后替换入口关闭，新照片还留在待审列表。",
+          "活动页发布后，分享给爷爷的是页面地址。"
         ],
         "mapping": [
-          "志愿者的投递入口 → 只给一件工作所需的对象、操作和时间。",
-          "编辑待审列表 → 已交的照片可继续经过审核，投递权限已经结束。"
+          "摄影师替换 → 只开放本人在这次活动中提交的照片。",
+          "爷爷看成片 → 活动页发布后，分享给爷爷的是页面地址。"
         ],
-        "boundary": "先确认这个范围能让人正常完成工作。任务有变化时，重新核对所需访问和时限。短期限只是一个方面，活动范围和可做的操作也要分别限定。",
-        "reflection": "一名访客要翻译本周三条活动字幕，能查看并修订自己的译文。主编保留审核发布，站上另有捐款人名单。你会给访客哪个范围、哪些操作，何时结束，怎样确认他能正常交稿？"
+        "boundary": "只缩短时限，仍可能让人接触不相干的内容。还要分清对象和允许的操作。",
+        "reflection": "同伴要帮你校对一份讲义，需要哪些权限，哪些可以留给你？"
       },
       "referencesZh": [
         {
@@ -331,28 +361,24 @@
       ],
       "overall": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six.",
       "module": {
-        "intro": "Start with what Ben needs to get done and work out what access comes with that job.",
-        "diagramTitle": "What does Ben need to swap one photo?",
+        "intro": "How much access does a photographer need to swap a picture?",
+        "diagramTitle": "One picture, three people",
         "diagramSteps": [
-          "Identify the photographer’s task",
-          "See what the Site Editor role covers",
-          "Limit the drop to his work and the time he needs",
-          "End upload access at six",
-          "Leave review and publishing with the editor"
+          "Photographer",
+          "Editor",
+          "Grandpa"
         ],
         "diagramStepNotes": [
-          "Ben needs to submit his pictures from this event, find a picture he submitted and replace it.",
-          "The role also covers other event pages and items waiting to go live.",
-          "Claire opens a drop for this event. Ben can find his own picture and replace it with the right one.",
-          "The drop says it has closed. The replacement photo is still in the review queue.",
-          "Claire checks and posts the full-size photo. Ben can open the event page like any other reader."
+          "The link covers his own submission to this event.",
+          "The link expires at six. The replacement stays in the review queue.",
+          "Once the editor publishes, he gets a link to the public page."
         ],
         "mapping": [
-          "The volunteer’s photo drop → Access limited to the work, actions and time the job calls for.",
-          "The editor’s queue → A picture can stay in review after the volunteer’s access has ended."
+          "Photographer → The link covers his own submission to this event.",
+          "Grandpa → Once the editor publishes, he gets a link to the public page."
         ],
-        "boundary": "Confirm that the access is enough for ordinary work. When the task changes, revisit the scope and the deadline. The time limit is one part of the decision, alongside which resources and actions to allow.",
-        "reflection": "A guest needs to translate three event captions this week and see and revise their own translations. Your editor will review and publish them. The site also contains a donor list. What access would you give the guest, when would it end and how would you check they can submit their work?"
+        "boundary": "A short deadline can still leave unrelated material exposed. Check which items and which actions are available.",
+        "reflection": "If a classmate will proofread one handout, what access do they need and what can stay with you?"
       },
       "references": [
         {
@@ -391,29 +417,51 @@
       "fieldCode": "0612",
       "fieldTitle": "Database and network design and administration",
       "fieldTitleZh": "数据库与网络设计及管理",
-      "title": "Pine Street Again?",
-      "titleZh": "还去松街吗",
-      "summary": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too.",
-      "summaryZh": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。",
+      "title": "She Only Moved Yesterday",
+      "titleZh": "她昨晚才搬的家",
+      "summary": "One click and I’d have moved a customer into her new place a month before she got there.",
+      "summaryZh": "我在电脑上按一下，差点让一个昨天刚搬家的人，上个月就住进了新房子。",
       "storyParagraphs": [
-        "“Pine Street? Same green door as last time?” The driver had already loaded the two light stands. Helen leaned out of the window. “Hang on. She moved to River Road last night.” He passed his clipboard through. Today's slip still said Pine Street.",
-        "The old sheet copied Maya's contact address into every booking. Helen selected all four cells, ready to change them to River Road. Ben set a signed delivery slip on her desk. A corner still showed a grey blotch from the rain that day. “Keep this one. I took the stands through the green door. She signed right there.”",
-        "Helen closed the replacement box. Maya was customer C208, with one current contact address and one current phone number. Helen linked each booking to C208 so it could pull up that number. The delivery address had its own place on each booking. Today's stands hadn't gone out, so she entered the River Road address Maya had just confirmed. Last month's order kept Pine Street, as the signed slip showed. If the old sheet gave only a contact address, she looked for the signed delivery slip. If she couldn’t find it, she marked the delivery address as unverified.",
-        "The driver waited for the printer to go again. Helen handed him one sheet and slid the other back into the drawer. When he rang from River Road she thought something else had gone wrong. “The door isn't green,” he said. “Maya's just come out to meet me.”"
+        "“Pine Street, green door, right?”",
+        "The driver held a delivery slip up to my window. Two lighting stands were already on the truck.",
+        "“Hang on. Zoe moved to River Road last night. That’s where we’re going today.”",
+        "I rent equipment to photographers. Including today, Zoe had hired stands four times. I’d copied her contact address onto each order. I searched for her name and got four rows of Pine Street. I was about to click Replace All when Finn laid a signed receipt on the back of my hand.",
+        "“Moving her last month too, are you?”",
+        "A gray water stain ran along the fold. It had been pouring when Finn showed up on Pine Street with the two stands. Zoe had answered the green door and signed under an umbrella.",
+        "Finn remembered that rain. His new white sneakers had stayed white for half a day. I closed Replace All.",
+        "If the destination changed, I just phoned the driver. Four entries for Pine Street. No way to tell from the sheet which trips had actually gone there.",
+        "I called her to check today’s delivery, printed a fresh slip for River Road and handed it to the driver.",
+        "I gave Zoe a customer record of her own, C208. River Road for the current contact address. One phone number, kept there. I entered that code on all four orders. When I clicked through from last month’s order, up came her current number. Where the stands went was a separate entry on each order.",
+        "Pine Street for last month. Two question marks for the trips I couldn’t find receipts for.",
+        "A few minutes later the driver called from River Road. “Something’s wrong.”",
+        "I shot out of my chair.",
+        "“The door’s blue. It’s fine, she’s coming out.”",
+        "I put the rain-stained receipt back in the drawer."
       ],
       "storyParagraphsZh": [
-        "“松街，还是原来那扇绿门？”司机已经把两支灯架搬上车。顾宁从窗口探出头：“等一下。她昨晚搬去河路了。”司机把夹板伸进来，今天这张出车单上写的还是松街。",
-        "旧表把周遥的联系地址抄进了每次订单。顾宁选中那四格，本想全换成河路。邻座的小冯把刚查到的签收单按在桌上，纸角还沾着上次那场雨留下的一团灰。“这个别改。我当时把灯架送进绿门，她就站在门里签的。”",
-        "顾宁关掉批量替换的窗口。顾客资料页上，周遥的编号是 C208。她在那里留下一条联系地址和一个当前号码。再打开订单时，她用 C208 带出这个号码。至于送达地址，今天这张还未送，她按刚确认的地址另外填上河路，上月那张则照签收单保留松街。遇到只剩旧联系地址的订单，她就去找签收凭证。凭证也找不到的，送达地址先标“待核”。",
-        "司机等到打印机又响了一次。顾宁把两张纸分开放，一张给他，一张收回抽屉。等他到河路打来电话，她还以为哪里又错了。“门不是绿的，”司机说，“不过周遥已经出来接了。”"
+        "“松街，绿门，对吧？”",
+        "司机举着出车单在窗外问我。两副灯架已经装上了车。",
+        "“等等。周遥昨晚搬去河路了，今天得往河路送。”",
+        "我是给摄影棚出租器材的。算上今天，周遥一共租过四次灯架。我每回都往订单上抄她的联系地址。一搜她的名字，四行全是松街。正要点“全部替换”，同事小冯把一张签收单压在了我手背上。",
+        "“上个月这一趟，你也替她搬啊？”",
+        "折痕上有一道灰灰的水印。那天下大雨，小冯抱着两副灯架站在松街门口，周遥给他开了那扇绿门，撑着伞签的字。",
+        "小冯一直记得那场雨。他新买的那双白布鞋，就白了半天。我把“全部替换”关了。",
+        "临时改送别处，我图省事，打个电话告诉司机就完了。四行松街，哪几回真送到松街，表上根本看不出来。",
+        "我先打电话跟周遥确认，今天送河路，重新印了张单子给司机。",
+        "我给周遥单独留了一张顾客卡，编号C208，联系地址改成河路，电话也只留在这儿。我在四张单子上填上同一个编号，试着从上月那张点进去，调出来的也是她现在的电话。至于灯架送去哪儿，每张单子各写各的。",
+        "上个月那张写松街。还有两趟没找到签收单，我先打了两个问号。",
+        "没多久，司机从河路打过来：“不对呀。”",
+        "我一听就从椅子上站了起来。",
+        "“门是蓝的。没事，她出来了。”",
+        "我把那张带着雨印的签收单收回了抽屉。"
       ],
       "conceptName": "Database normalization",
       "conceptNameZh": "数据库规范化",
       "explanationParagraphs": [
-        "Database normalization begins by identifying what determines each field. If each customer has one current contact address, the customer ID determines that address. The order ID determines where a delivery took place, and the same customer can have deliveries at different places. Storing customer details and orders separately and linking them by customer ID reduces update anomalies caused by maintaining the same fact in several places. Each order still keeps its own delivery details."
+        "Database normalization asks which key determines each fact. Zoe’s customer ID points to one current contact address shared across orders. Each delivery belongs to its order, so a change of home need not rewrite last month’s trip."
       ],
       "explanationParagraphsZh": [
-        "数据库规范化先分清每个字段由什么决定。若一位顾客有一个当前联系地址，那么顾客编号决定当前联系地址。实际送达地址则由订单编号决定，即使是同一个顾客，几次送货的地点也可以不同。把顾客资料和订单分别存放，以顾客编号关联，可减少反复维护同一事实导致的更新异常。订单仍保存自身的送货资料。"
+        "数据库规范化要分清哪些事实由哪个编号决定。周遥的当前联系地址由顾客编号确定，存一处就能供多张订单查询。每次送到哪儿则跟着订单走，换了住址也不会改掉上个月的记录。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -434,28 +482,24 @@
       },
       "overallZh": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。",
       "moduleZh": {
-        "intro": "顾客搬家时，维护顾客的当前联系地址。要改变这趟车去哪里，还得看这趟订单确认的地址。",
-        "diagramTitle": "从一张出车单分出两类事实",
+        "intro": "搬家以后，哪些地址该改？",
+        "diagramTitle": "同一个人，四次订单",
         "diagramSteps": [
-          "认出谁搬家了",
-          "找出重复的联系资料",
-          "在顾客表维护当前资料",
-          "在订单表保留送货资料",
-          "按订单和凭证核对"
+          "分清两件事",
+          "按顾客编号找人",
+          "按订单保留地点"
         ],
         "diagramStepNotes": [
-          "用编号 C208 找到周遥，避免仅凭姓名认人。",
-          "旧表把同一个当前联系地址抄进多条订单，还没来得及更新。",
-          "顾客编号是顾客表的主键，一个编号对应这位顾客的一行当前资料。",
-          "订单存顾客编号作为外键，也单独保存这趟确认或实际送达的地址。",
-          "今天去河路来自新确认。上次送到松街来自签收单。"
+          "现在住哪和上次送到哪可以有不同答案。",
+          "四张订单通过C208找到同一份当前联系方式。",
+          "松街有签收单，河路有本次确认，另两趟待核。"
         ],
         "mapping": [
-          "C208 在资料页与订单上出现 → 顾客主键让订单关联到同一个顾客。",
-          "今天的河路与旧单的松街 → 同一顾客的两次送货可以各有各的记录。"
+          "分清两件事 → 现在住哪和上次送到哪可以有不同答案。",
+          "按订单保留地点 → 松街有签收单，河路有本次确认，另两趟待核。"
         ],
-        "boundary": "只有当反复出现的是同一个当前事实，才适合合并存放。订单证据缺失时，改表无法找回历史地点。把表拆对之后，还要保证订单引用的顾客确实存在。",
-        "reflection": "一个剧团每次借音响，都把会员的当前电话和领设备的剧场写在同一行。有会员换了号码，也有一次真的换了剧场。两项分别该由哪个编号决定？之前的领用记录怎么处理？"
+        "boundary": "这里假定一位顾客有一个当前联系地址，一单只送一地。重新组织表格补不出丢失的事实。",
+        "reflection": "书店改了书的现价，上个月卖出时的价格该放在哪里？"
       },
       "referencesZh": [
         {
@@ -473,28 +517,24 @@
       ],
       "overall": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too.",
       "module": {
-        "intro": "Update Maya’s current contact record when she moves. To change where the van goes, check the address agreed for that order.",
-        "diagramTitle": "Two kinds of facts on one slip",
+        "intro": "Which addresses change after a move?",
+        "diagramTitle": "One customer, four orders",
         "diagramSteps": [
-          "Identify the customer who moved",
-          "Find the repeated contact details",
-          "Keep current details on the customer record",
-          "Keep delivery details on each order",
-          "Check the booking and its evidence"
+          "Separate the facts",
+          "Look up the customer",
+          "Keep the destinations"
         ],
         "diagramStepNotes": [
-          "C208 identifies Maya without relying on her name alone.",
-          "The old sheet copied the same current contact address into several orders, and those copies had gone stale.",
-          "The customer ID is the primary key. One customer ID identifies one current customer record.",
-          "The order uses customer ID as a foreign key and keeps its own confirmed or actual delivery address.",
-          "Maya confirmed River Road today. The signed slip shows that the previous delivery went to Pine Street."
+          "Where she lives now can differ from where the stands went.",
+          "Four orders refer to C208 for current contact details.",
+          "A receipt supports Pine Street, a call confirms River Road, and two trips remain unverified."
         ],
         "mapping": [
-          "C208 on the customer record and the order → The order refers to the same customer through a stable key.",
-          "River Road today and Pine Street last month → Two deliveries for one customer can each have an address of their own."
+          "Separate the facts → Where she lives now can differ from where the stands went.",
+          "Keep the destinations → A receipt supports Pine Street, a call confirms River Road, and two trips remain unverified."
         ],
-        "boundary": "The design brings together repeated copies of one current fact. If a delivery slip is missing, reorganizing the records cannot recover the actual address. Each order still needs to refer to an existing customer record.",
-        "reflection": "A theatre group writes a member’s current phone number and the pickup venue on each equipment loan. A member changes numbers, and one loan genuinely moves to a different venue. Which ID determines each fact, and what should happen to the older loans?"
+        "boundary": "This example assumes one current contact address per customer and one destination per order. A better table cannot recover missing facts.",
+        "reflection": "If a bookstore changes today’s price, where should it keep what a customer paid last month?"
       },
       "references": [
         {
@@ -518,31 +558,49 @@
       "fieldCode": "0612",
       "fieldTitle": "Database and network design and administration",
       "fieldTitleZh": "数据库与网络设计及管理",
-      "title": "See You at Four?",
-      "titleZh": "四点见，约上了吗",
-      "summary": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot.",
-      "summaryZh": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。",
+      "title": "Dad, Hold Off on the Coat",
+      "titleZh": "爸，外套先别穿",
+      "summary": "Dad said he’d see me at four. I typed “OK” and quickly erased it.",
+      "summaryZh": "爸爸说四点见。我在手机上敲了个“好”字，又赶紧删掉了。",
       "storyParagraphs": [
-        "“I'll meet you outside the studio at four.” Dad sent a voice message. Nora had just tapped Book. The circle kept spinning until the page said it hadn't received a result. She deleted the “Booked!” she'd started typing. The last time Dad had made the trip for a passport photo, he'd found the studio closed for the day.",
-        "Maggie answered at the desk. “Can you read me the request number?” Nora read it off the bottom of the page. Maggie found it on her screen. Of the three sites keeping the same booking record, only one had received Nora's request. It lost its connection before the service could agree with the others where the request belonged in the record. The request was still pending there.",
-        "The other two sites could still reach each other, and the service chose one of them to put new requests in order under its usual rules. Liam then asked for four. The site in charge added his request to the record and waited for the other site to save the same entry before it was confirmed. When the service applied that entry, four was still free, so Liam got a confirmation number. The isolated site still had Nora's request but couldn't confirm it.",
-        "After the connection came back, the isolated site caught up with the confirmed record. It forwarded Nora’s pending request to the site putting new requests in order. When that request came up, four was already taken. Nora checked the result using her original request number. She chose four twenty and waited for a confirmation number this time before texting Dad.",
-        "“Then I'll leave a bit later,” Dad wrote back. A few seconds later another message came in. “I can hang up my coat again.”"
+        "Dad needed a passport photo. Last time I’d told him to go on ahead, he’d spent ten minutes standing at attention in front of the studio’s closed shutters.",
+        "This time I tapped the four o’clock slot on my phone. Dad sent a voice message. “Coat’s by the door. See you at four.” I typed “OK,” took another look at the screen and erased it.",
+        "A little wheel spun and spun. Then “No reply yet.” There was a number underneath.",
+        "Had I booked it and missed the reply? Or had I missed out? “Hang on, Dad.” I saved the number and called the studio.",
+        "“I see it,” said Sue at the desk. “That’s your request number. Don’t send your dad in just yet.”",
+        "“You can see it and we still have to wait?” I could picture Dad standing guard outside the shutters again.",
+        "“We’ve got three desks,” Sue said. “Each computer has a copy of the appointment book. Only Desk One got your request. It lost its connection, and it can’t book you in on its own.”",
+        "Another message from Dad. “How many people ahead of me?”",
+        "I asked Sue. “You tapped first,” she said. “But you’re not in the queue yet. Someone else just got in.”",
+        "Desks Two and Three were still connected. Under the studio’s rules, Two took over the queue. While I was waiting for a reply, another customer, Liam, had asked for four. Two put his name on the next line. Once Three had it on that line too, his place in the queue was set. My request was still sitting at Desk One. Four was free. He got a booking code.",
+        "When One came back online, it had to copy Liam’s entry before passing my request to Two. I checked with my original number. Four was gone.",
+        "I tried four twenty. The request number came up. I held off. When a confirmation code appeared underneath with the word “Booked,” I sent Dad the time.",
+        "He sent back a picture. One arm in a coat sleeve.",
+        "“I’ll hang it up again.”"
       ],
       "storyParagraphsZh": [
-        "“那我四点在店门口等你。”爸爸发来语音。周宁刚按了预约，屏幕一直转，最后跳出“暂时没有收到结果”。她把打到一半的“约好了”删掉。爸爸上回跑去办证件照，到了才知道店休。",
-        "柜台的许姐接了电话。“你记得那串申请号吗？”周宁把页面底下的号码念给她。许姐在值班屏上找到了。那一刻，三个保存同一份预约记录的地点里，只有一个收到了周宁的申请。它还没同另外两个确认这一笔的顺序，连接就断了，申请还挂着。",
-        "另外两处仍能互通，预约服务按规则在那边选出了负责排单的一处。罗易提交四点预约后，负责的那一处把这一笔排进记录，等另一处也存下了同一笔才确认。轮到这条记录生效时，四点还空着，罗易收到确认号。孤立的一处还挂着周宁的申请，但给不了她确认。",
-        "连通恢复后，落单的那一处跟上已确认的记录，又把周宁待处理的申请转给现在负责排单的那一处。轮到她的申请时，四点已经有人了。周宁用原来的申请号查到了结果。她选了四点二十，这回等到页面给出确认号，才把时间发给爸爸。",
-        "“那我晚点出门。”爸爸隔了几秒又发一条，“我可以把外套先挂回去。”"
+        "爸爸要去照证件照。上次我让他先过去，结果他对着照相馆的卷帘门，端端正正站了十分钟。",
+        "这回我特意在手机上约下午四点。爸爸发来语音：“外套就挂在门口，四点见啊。”我打了个“好”字，看看手机，又删了。",
+        "屏幕上的小圈转了半天，跳出一行字：“暂时没有收到结果。”底下倒是有个号码。",
+        "我是约上了没收到回信，还是压根没约上？“爸，等会儿。”我把号码记下来，打给了照相馆。",
+        "“看到了，是您的申请号。”柜台的许姐说，“您先别让叔叔过来。”",
+        "“您都看到了，还得等？”我几乎能看见我爸又在卷帘门前站军姿了。",
+        "许姐说，他们有三个柜台，每台电脑里都有一份预约簿。“您这笔，只有一号柜台收到了。偏巧一号断了线，它一个说了不算。”",
+        "爸爸又来了一条语音：“排我前面还有几个人？”",
+        "我问许姐。她说：“您那边点得早，可还没排进队。刚刚倒有一位排上了。”",
+        "二号和三号还连着，按店里的规矩，由二号接手排队。就在我等回音时，另一位客人利亚姆也选了四点。二号把他的申请写进预约簿的下一行，三号也记在同一行，这才排定了顺序。我的申请还搁在一号，四点空着，利亚姆拿到了确认号。",
+        "等一号重新连上，先得把利亚姆那行补上，再把我的申请交给二号排队。我拿原来的申请号一查，四点已经满了。",
+        "我另约了四点二十。这回申请号刚出来，我把手指收了回来。直到下面又多了个确认号，旁边写着“预约成功”，我才把时间发给爸爸。",
+        "他回了一张照片。外套刚刚穿了一只袖子。",
+        "“那我再挂回去。”"
       ],
       "conceptName": "Distributed consensus",
       "conceptNameZh": "分布式共识",
       "explanationParagraphs": [
-        "Distributed consensus lets multiple replicas agree under a common protocol on which records take effect and in what order. The story follows a three-replica case like Raft. With one site disconnected, the two still in contact can form a majority and confirm new entries under the election and log rules. The booking service then applies requests in that order. Whoever gets four must find it available when their entry is applied. A page timeout tells the user a reply did not arrive in time. The request number lets the user ask the current service what actually happened."
+        "Distributed consensus allows replicas to agree on an ordered record under shared rules. Here two of three computers can elect a leader and commit an entry. One isolated computer cannot. The booking still depends on availability when that entry is applied."
       ],
       "explanationParagraphsZh": [
-        "分布式共识让多个副本按共同规则确定可以生效的记录和顺序。故事采用类似 Raft 的三副本情形。一处掉线后，另外两处仍达到多数，可以在满足选举和日志规则时确认新请求。预约还要按这个顺序处理，四点仍然空着才会分给申请人。页面没及时收到回复只表示这次回应没有到达。按申请号查当时可信的服务结果，才能知道实际有没有约到。"
+        "分布式共识让多处保存的记录按共同规则定下顺序。这里三处里有两处还能按规则选出排单方并确认记录，孤立的一处无法单独定夺。请求排定后，还要看轮到它时有没有空位。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -563,28 +621,24 @@
       },
       "overallZh": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。",
       "moduleZh": {
-        "intro": "三个地方可以各有一份预约记录，店里却只能把四点交给一位客人。",
-        "diagramTitle": "四点预约怎样才算确认",
+        "intro": "看得见申请，为什么还不能出门？",
+        "diagramTitle": "四点这个时段归谁",
         "diagramSteps": [
-          "页面等待结果",
-          "一处只存了自己的请求",
-          "能互通的两处确定负责人",
-          "确认顺序，再处理预约",
-          "按申请号查实际结果"
+          "一处收到申请",
+          "两处定下顺序",
+          "重新连通"
         ],
         "diagramStepNotes": [
-          "周宁有了申请号。页面没有及时收到预约结果。",
-          "收到周宁申请的地点还没和其他地方确认这一笔的顺序，连接就断了。",
-          "预约服务按选举规则指定其中一处排单，两处在三个副本中占多数。",
-          "两处按规则存下罗易同一笔记录，令这笔生效。当时四点仍空，系统发罗易一个确认号。",
-          "正常连接恢复后，落单副本跟上记录，周宁查到未约上四点，再确认四点二十。"
+          "有申请号，页面没收到结果，是否约成还未知。",
+          "排单方和另一处按规则存下利亚姆的申请，轮到他时四点还空着。",
+          "落单处跟上已定记录，原申请接着处理。四点已满，四点二十另约成功。"
         ],
         "mapping": [
-          "三处保存预约记录 → 三个副本参与共有记录的决定与保存。",
-          "四点只发给一位客人 → 预约系统按确认的共同顺序处理业务。申请号供查询，确认号表示请求办成。"
+          "一处收到申请 → 有申请号，页面没收到结果，是否约成还未知。",
+          "重新连通 → 落单处跟上已定记录，原申请接着处理。四点已满，四点二十另约成功。"
         ],
-        "boundary": "多数是这类协议的一部分。还需有选举、日志规则、正确的请求处理，以及能提供当前结果的读取方式。掉线一方暂时不能自行确认请求，等待或查询可能增加延迟。",
-        "reflection": "学校只剩一把琴能借。你收到申请号，页面却超时了。三个服务点有一个暂时联系不上，另外两个按共同规则继续记录出借。你知道了哪些事？还需要核实什么？"
+        "boundary": "这里简化了类似 Raft 的三副本系统。除了多数，还需要选举和记录规则，以及能查到当前结果的方式。",
+        "reflection": "买票页面突然没回音，订单号和出票凭证各能告诉你什么？"
       },
       "referencesZh": [
         {
@@ -602,28 +656,24 @@
       ],
       "overall": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot.",
       "module": {
-        "intro": "Three sites can each hold booking records. The studio still has only one appointment to give away at four.",
-        "diagramTitle": "How the four o’clock booking gets confirmed",
+        "intro": "Why wait if the desk can see a request?",
+        "diagramTitle": "Who gets four o’clock?",
         "diagramSteps": [
-          "The page waits for a result",
-          "One site has seen the request",
-          "The connected sites establish who is in charge",
-          "Confirm the order and process the request",
-          "Check what happened to the request"
+          "One receives a request",
+          "Two agree on order",
+          "Reconnect"
         ],
         "diagramStepNotes": [
-          "Nora has a request number. The page has not received a booking outcome in time.",
-          "The site with Nora’s request disconnects before the service agrees where it goes in the record.",
-          "The service follows its election rules. The two sites that can communicate form a majority of the three replicas.",
-          "Both sites save the same entry for Liam under the protocol. When the service applies it, four is still free, so Liam gets a confirmation number.",
-          "Once it reconnects, the isolated replica catches up. Nora checks her request, sees she missed four, and confirms four twenty."
+          "A request number and a missing reply leave the outcome unknown.",
+          "The leader and a second computer record Liam’s request under the rules. Four is free at his turn.",
+          "The isolated desk catches up and passes the first request on. Four is taken. A new request secures four twenty."
         ],
         "mapping": [
-          "Booking records held at three sites → Three replicas participate in agreeing on and preserving a common record.",
-          "One customer gets four → The booking service applies requests in the agreed order. A request number lets you check. A confirmation number tells you the booking succeeded."
+          "One receives a request → A request number and a missing reply leave the outcome unknown.",
+          "Reconnect → The isolated desk catches up and passes the first request on. Four is taken. A new request secures four twenty."
         ],
-        "boundary": "A majority is one part of this kind of protocol. Correct election, log, and request handling rules also matter, as does a way to read a current result. The isolated site cannot confirm requests on its own, and waiting or checking can add delay.",
-        "reflection": "The school has one violin left to lend. You get a request number, then the page times out. One of three sites disconnects while the other two continue recording loans under a shared protocol. What do you know, and what still needs checking?"
+        "boundary": "This simplifies a three-replica system like Raft. A majority also needs election and log rules, plus a reliable way to read a current result.",
+        "reflection": "If a ticket page stops responding, what do an order number and an issued ticket each tell you?"
       },
       "references": [
         {
@@ -647,56 +697,68 @@
       "fieldCode": "0612",
       "fieldTitle": "Database and network design and administration",
       "fieldTitleZh": "数据库与网络设计及管理",
-      "title": "Just Those Three Lines",
-      "titleZh": "只找回这三行",
-      "summary": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place.",
-      "summaryZh": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。",
+      "title": "Granddad’s Still at the Door",
+      "titleZh": "爷爷还在门口呢",
+      "summary": "A girl said her granddad was here to collect a violin. Our list said it had gone home. The case was right by my knee.",
+      "summaryZh": "小姑娘说她爷爷来领琴。我一查，琴早就领走了。可那只琴袋正挨着我的膝盖。",
       "storyParagraphs": [
-        "“Granddad's only just got here. Why does it say the violin's been collected?” The girl pushed her slip across the counter. Alice looked along the bottom shelf and found case 31, still zipped up. Two tables away, Dan turned over a few slips. “Wait. These are reservations. I put them down as pickups.”",
-        "Dan could edit the north hall's pickup list. He was signed in to do exactly that work and had made three mistakes within it. Someone else ran the list for the south hall, where they'd just added a note allowing one person to collect two violins for a neighbour. That person was already on their way. Alice asked the attendants to hold the three affected cases and keep the other pickups moving.",
-        "The supervisor opened the record of changes and matched Dan's last update against the three slips at the desk. Once they had all three numbers, Alice asked the person who kept the backups for the copy made before opening. It was kept under a separate account that Dan's desk login couldn't change. Someone asked if they should put the old list back. Alice pointed to the new pickup note. “We agreed that one just now. Keep it.”",
-        "After checking the slips against the backup, they put just those three cases back to Awaiting Pickup. Alice brought case 31 down, and Granddad could finally sign the back of the slip. As he reached for the case, the south hall clerk cleared a space for the person collecting for a neighbour. “You've got two. One big, one little.”"
+        "“Are you sure he hasn’t already been in today?”",
+        "The little girl thrust a slip into my hand. “He only just got here. He’s still at the door!”",
+        "I looked down. Violin case 31 sat on the bottom rack under the counter, zipped tight. I checked the North Hall list again. Number 31, collected.",
+        "At the next desk, Dan turned over the slips in his hand. “Oh no. I took these reservations for signed receipts. I’ve just put three through.”",
+        "We checked the numbers. All three cases were on the rack. We held those back and carried on handing out the rest. Dan could only update North Hall. He couldn’t touch the South Hall list. But marking pickups was his job at North, and the system saved his mistakes quite happily.",
+        "I checked the three changes logged under Dan’s name against the three reservation slips. The numbers matched. Our backup keeper showed us both lists from before opening. That copy was under a separate account, out of Dan’s reach.",
+        "“Shall we just put both lists back the way they were this morning?” I asked.",
+        "“Wait!” someone called from South. “I’ve just checked an authorization and added a note that a neighbor can collect two cases. He’s on his way. I’ll lose that note.”",
+        "All three entries said “Awaiting pickup” on the old list. We checked the slips, made sure nobody had signed, and changed just those three entries back.",
+        "The girl brought her granddad in. I handed him a pen. He glanced over at South. The neighbor carrying two cases, one big and one small, was trying to free a hand to open the door.",
+        "Granddad signed in a hurry, passed the violin to his granddaughter and hurried over to hold the door.",
+        "She hugged the case and smiled at me. “See? Now he’s on his way out.”"
       ],
       "storyParagraphsZh": [
-        "“爷爷刚到。怎么写着琴已经取了？”女孩把领琴的小票推到柜台上。林真沿着架子找，看见 31 号琴袋垂在最下层，拉链还闭着。两张桌外，北厅登记员小杜把几张小票翻了一面。“等等。我把预约票当成签收票记了。”",
-        "小杜能改北厅的取件表。他自己登录，刚才也确实在他的工作范围内，只是这三笔改错了。南厅由别人登记，里面还有一条临时的代领安排。受托的人已经出门，按约可以替邻居一起带走两把琴。林真让同事暂缓发这三只袋，其他照旧。",
-        "值班员打开改动记录，把小杜刚才那次录入和柜台留存的三张小票对上。三个号码找齐，林真请专管副本的人查当天开门前那份。那份留存在单独的账户下，小杜平时登记用的账户改不了它。有人问要不要用旧表整个盖过去。林真指了指屏幕上刚添的代领。“那条是刚刚确认的，别跟着退回去。”",
-        "三行按小票和副本核对后改回“待领”。林真把 31 号琴袋拿下来，爷爷终于能在小票背面签字。他伸手提琴时，南厅同事正给那个代领的人腾开桌面，一边说：“你的是一大一小两把。”"
+        "“咦？你爷爷今天是不是来过一趟了？”",
+        "小姑娘快急了，把一张小票塞进我手里：“我爷爷刚到，他还在门口呢！”",
+        "我低下头，三十一号琴袋就搁在柜台下层的架子上，拉链拉得好好的。再看北厅的取琴表，三十一号，“已领取”。",
+        "隔壁桌小杜把手里的票翻了个面。“坏了，预约票上都还没人签字呢，我就记成领走了。刚刚一连记了三张。”",
+        "我俩按票上的号码一找，三只琴袋都在架上。先留住这三只，其他的照常发。他只管北厅，连南厅的表都动不了。可在北厅，他每天干的就是给人登记取琴，点错了也照样能存进去。",
+        "我翻出小杜账号下刚才的三条改动记录，跟柜台上那三张预约票一对，号码全对上了。保管备份的同事调出开门前的两厅名单。那份另有账号，小杜动不了。",
+        "“要不，两张表都换回早上那份？”我问。",
+        "南厅的同事赶紧喊：“别！我刚核过委托，添了条备注，允许那位邻居一次领两把。他都出门了，你这一换，备注就没了。”",
+        "这三笔在旧名单上都是“待领”。我们对过小票，又查清没人签收，只把北厅那三行改了回来。",
+        "小姑娘拉着爷爷进来。我把笔递给他，他偏头往南厅看。刚才说的那位邻居拎着一大一小两把琴，正费劲地腾出一只手来开门。",
+        "爷爷低头飞快签了字，把琴交给孙女，赶过去替人推开了门。",
+        "小姑娘抱着琴朝我笑：“您看，他这才出去。”"
       ],
       "conceptName": "Defense in depth",
       "conceptNameZh": "纵深防御",
       "explanationParagraphs": [
-        "Defense in depth combines safeguards with different jobs. The violin desk uses separate permissions to contain mistakes, a change record and paper slips to identify affected entries, and a separately held backup to support recovery. Separate permissions cannot prevent every mistake people make during authorized work. The other safeguards help locate and repair the damage. Knowing the exact scope lets the team keep newer, correct entries."
+        "Defense in depth combines protections that do different jobs. Hall-specific access limits the reach of mistakes, logs and slips locate them, and a separately held copy helps restore the right entries. South Hall keeps its later authorization."
       ],
       "explanationParagraphsZh": [
-        "纵深防御把有不同任务的保护措施放在一起。琴房用分开的登记权限限制错误波及范围，用改动记录和纸质小票查到受影响的记录，再用另一账户保管的副本作恢复依据。第一道权限限制不能阻止每次正常操作中的笔误，另外两道提供了定位和恢复的机会。恢复范围越清楚，就越能保住正确的新记录。"
+        "纵深防御让不同保护措施各管一件事。分厅授权限制差错范围，记录和小票帮忙定位，独立保管的副本提供恢复依据。只改三行，也保住了南厅后来添的委托。"
       ],
       "mode": "concept-fable",
       "status": "approved",
       "overallZh": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。",
       "moduleZh": {
-        "intro": "三行取件状态改错后，权限划分、改动记录和独立副本各做了一件事。",
-        "diagramTitle": "一张写错的表怎样恢复",
+        "intro": "有早上的名单，为什么不整张换回去？",
+        "diagramTitle": "三件事分别由谁来管",
         "diagramSteps": [
-          "先留住受影响的琴",
-          "确认错误能波及哪里",
-          "找齐具体记录",
-          "拿到独立保管的副本",
-          "修复并核对这三行"
+          "限制范围",
+          "找出哪几笔",
+          "恢复需要的部分"
         ],
         "diagramStepNotes": [
-          "让这三只袋暂缓放行。其余领琴保留正常安排。",
-          "小杜只负责北厅，南厅的代领安排由另一名登记员维护。",
-          "值班员把近期改动与柜台留存的三张小票对上。",
-          "副本保存在另一账户下，北厅登记员平常用的账户无法改动。",
-          "根据副本及小票恢复待领状态，刚录对的代领安排照常生效。"
+          "北厅登记员可以记错本厅的领取情况，改不了南厅。",
+          "用改动记录对上预约票，再查琴袋和签收。",
+          "用另一个账户保管的副本核对原状态，只改回三行。"
         ],
         "mapping": [
-          "北厅和南厅分开登记 → 权限能限制一次失误影响的范围。",
-          "改动记录与单独保管的副本 → 一个帮忙定位，一个给恢复提供旧状态。"
+          "限制范围 → 北厅登记员可以记错本厅的领取情况，改不了南厅。",
+          "恢复需要的部分 → 用另一个账户保管的副本核对原状态，只改回三行。"
         ],
-        "boundary": "副本早于后来发生的正确改动，所以整表覆盖会丢记录。多层措施也可能共用同一个失效点，譬如一套日常账户可以改业务表和副本。要验证的是各层真的能完成范围限制、定位或恢复。",
-        "reflection": "义卖小组误把三笔已付款写成退款，随后又正确登记了一笔付款。分开权限、改动记录和独立副本各能帮上什么？你会核对哪些凭证，再修哪些记录？"
+        "boundary": "副本可能早于其他正确变动。多道措施若一起失效，层数本身并不保证能恢复。",
+        "reflection": "社团误删三张照片，怎样找回它们又保住下午新传的照片？"
       },
       "referencesZh": [
         {
@@ -714,28 +776,24 @@
       ],
       "overall": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place.",
       "module": {
-        "intro": "When three pickup entries go wrong, permissions, change records and an independently kept copy each do a different job.",
-        "diagramTitle": "How the desk puts three entries right",
+        "intro": "Why leave most of this morning’s backup alone?",
+        "diagramTitle": "Three distinct jobs",
         "diagramSteps": [
-          "Hold the affected violins",
-          "Check the scope of the mistake",
-          "Identify the entries",
-          "Get the separately kept copy",
-          "Repair and check those three entries"
+          "Limit the scope",
+          "Find the entries",
+          "Restore selectively"
         ],
         "diagramStepNotes": [
-          "Put the three cases on hold. Keep other pickups moving.",
-          "Dan can edit the north hall list. A different clerk manages the south hall’s pickup arrangement.",
-          "The supervisor matches the latest changes to the three paper slips.",
-          "The backup sits under another account. Dan’s day-to-day sign-in cannot change it.",
-          "The desk uses the copy and the slips to restore Awaiting Pickup. The newer collection arrangement stays in place."
+          "The North clerk can make a mistake in North but cannot edit South.",
+          "Match the log with slips. Check the cases and signatures.",
+          "A copy under another account helps confirm the earlier status of the three entries."
         ],
         "mapping": [
-          "Separate desks and lists → Permissions limit how far one mistake can spread.",
-          "The change record and the separately held copy → One locates the problem. The other provides earlier data for recovery."
+          "Limit the scope → The North clerk can make a mistake in North but cannot edit South.",
+          "Restore selectively → A copy under another account helps confirm the earlier status of the three entries."
         ],
-        "boundary": "A backup may predate newer, correct entries, so restoring the whole copy can erase good work. Layers can also share a point of failure if a single everyday account can change both live records and backups. Check that the layers actually provide containment, traceability, or recovery.",
-        "reflection": "A charity sale mistakenly marks three paid orders as refunded and then correctly records a new payment. What would separate permissions, a record of changes, and an independently held copy each help you do? Which records would you verify and repair?"
+        "boundary": "A backup can predate valid changes. Multiple protections can also fail together, so their number alone cannot guarantee recovery.",
+        "reflection": "A club lost three photos. How might it recover them while keeping this afternoon’s additions?"
       },
       "references": [
         {
@@ -774,58 +832,64 @@
       "fieldCode": "0613",
       "fieldTitle": "Software and applications development and analysis",
       "fieldTitleZh": "软件与应用开发及分析",
-      "title": "Play Her Laugh Again",
-      "titleZh": "请再笑一次",
-      "summary": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three.",
-      "summaryZh": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。",
+      "title": "Has Anyone Seen the Whale?",
+      "titleZh": "有人找到蓝鲸了吗",
+      "summary": "The day my sister’s new picture book went on sale, the blue whale on its cover disappeared.",
+      "summaryZh": "姐姐的新书上架那天，封面上那头蓝鲸偏偏不见了。",
       "storyParagraphs": [
-        "Grandad put on the headphones at the listening table. He said he couldn't hear Grandma laugh. Maya leaned over and pressed play. The little circle spun for a few seconds, then the play button came back.",
-        "It was one of the stories the neighbourhood had recorded the year before. Grandad was bringing his sister in to hear it that afternoon. Maya tried the touchscreen by the gallery door and then opened the exhibition website on her phone. The same recording failed in both places. The day before, the audio folder had been moved to a temporary drive. The people who built the listening table, the touchscreen and the website had each put the old address into their own program. Fixing one left the other two broken.",
-        "She called Ben, who looked after the screens and the website. He changed all three addresses so Grandad could listen. That afternoon the recordings were due to move again, into the exhibition's permanent library, and his sister was arriving at three. Maya copied number 17 from the recording list. “Next time, could all three just ask, ‘Where can I play recording 17?’”",
-        "Ben wrote one small program to look up playback addresses. He changed the table, the touchscreen and the website once so each would send the recording number there. A list kept by that program said where each recording lived. Ben tried number 17 in all three places before the move. Afterwards he updated the list and tried 17 again. This time he didn't change any of the three programs.",
-        "At three, Grandad's sister slid one earcup off and beckoned him closer. In the recording, Grandma was saying she'd never once haggled at the market. Halfway through, she started laughing."
+        "My sister sent me a screenshot on launch day. Title, price, Buy button. All there. In place of the cover, a tiny question mark.",
+        "“Remind me what my book’s called?”",
+        "Find the Blue Whale.",
+        "I look after our bookshop’s website. I tried to send her the cover through the shop’s chat window. Another question mark. The noon report on new releases landed in my colleagues’ inboxes with a third one.",
+        "Yesterday the place we keep our pictures had changed the rules for building an address. To save time I’d written the same instructions in three places, so I had to find and fix all three. I opened the sales page and the chat window, then generated a fresh report. Only when I’d seen the whale three times could I breathe again.",
+        "“If it moves again,” my sister asked, “do you have to go hunting three times?”",
+        "I gave the picture a short name, B17, and wrote a little program to look up pictures. I had to change all three places again. This time they just handed over B17. The new program worked out where to find it.",
+        "I checked the sales page and chat as a customer and opened a new report as a member of staff. A colleague sent another question mark. She’d opened her first copy of that noon report. The address inside that old file had expired. I sent her a fresh copy.",
+        "Two months later we moved the pictures to a server in another region. I changed only the lookup program. All three still asked for B17. I opened the sales page and chat and ran a fresh noon report. Three whales. Then my sister sent a photo.",
+        "A child sat on the floor, one finger planted on the whale’s forehead. Underneath my sister had written, “This reader was quicker than you.”"
       ],
       "storyParagraphsZh": [
-        "爷爷在试听桌戴上耳机，说听不见奶奶笑。林蓉探身按了一次播放。屏幕上的圆圈转了几秒，又跳回了原位。",
-        "那是去年社区录下的街坊故事。今天下午，爷爷要带妹妹来听。林蓉先到展厅入口试了触屏，再用手机打开展览网页。两处都播不出同一段录音。前一天，录音文件夹临时移到了另一块盘上。做试听桌、入口触屏和网页的人，各自在程序里写了一遍旧地址。谁手快改好一个，另两个也不会跟着好。",
-        "她打电话给负责展厅设备和网页的罗健。他先把三处地址都改到新位置，让爷爷听上了。下午还要把这一批录音挪到正式展库，而妹妹三点就到。林蓉从录音名单里抄下编号 17，问他：“下次能不能让这三处都只问一句，‘17 号录音在哪儿播？’”",
-        "罗健加了一个专门查播放地址的程序。试听桌、触屏和网页各改一次，从此把录音编号交给它。每段录音放在哪儿，只有它管的表上写着。罗健用 17 号试了三处，才开始搬录音。搬完以后，他更新那张表，又把 17 号试了一遍。这次三处的程序都没动。",
-        "三点，妹妹把耳机挪开一边，叫爷爷也贴近些。录音里，奶奶说自己从没在菜市场跟人砍过价。说到一半，她先笑了。"
+        "姐姐的新绘本上架那天，给我发来一张截图。书名，定价，购买按钮，一样不少。封面那块，只剩个小小的问号。",
+        "“弟，你猜我这本书叫什么？”",
+        "《找找蓝鲸》。",
+        "我们书店的网站是我管的。我想把封面从店里的聊天窗口发给她，点开一看，也是问号。中午自动发给同事的新书简报里，第三个问号正等着我。",
+        "昨天存图片的地方改了地址规则。我当初图省事，售书页、聊天窗口、简报各写了一遍怎么拼出那个地址。现在得把三处都翻出来改。我先后打开售书页、聊天窗口，又生成一份新简报。第三次见着蓝鲸，总算能喘口气。",
+        "“下次它搬家，你还得找三回？”姐姐问。",
+        "我给这张图起了个短名字，叫B17，又写了个专门替人找图片的小程序。三个地方都得再改一遍，这回只让它们报出B17。到哪儿找图，由那个小程序去算。",
+        "我以顾客身份试了售书页和聊天窗口，又用店员账号查过新简报。刚查完，同事又发来一个问号。原来她点开的是中午头一回收到的那份旧简报，里头夹着的旧地址已经过期。我给她补发了新简报。",
+        "两个月后，图片又搬去了另一个地区的机房。这回我只改了找图的小程序，三个地方报的还是B17。我打开售书页，点进聊天窗口，又生成一份新书简报。三头鲸都在。姐姐这时发来一张照片。",
+        "照片里，一个小朋友坐在地上，指头按在蓝鲸脑门上。底下配了一行字：“这个读者找得比你快。”"
       ],
       "conceptName": "Modularity",
       "conceptNameZh": "模块化",
       "explanationParagraphs": [
-        "One way to make software modular is to put a decision that may change in one part and give the other parts a stable way to ask for what they need. The three players all give one module the recording number and get a playback address back. When only the file location changes, Ben updates the address list that module keeps. Each player needs work to make the switch, and each still needs a playback check."
+        "Modularity can put a frequently changing decision behind a stable interface. All three callers now supply image ID B17. The lookup program builds the address. If only storage changes, the callers can keep asking the same way."
       ],
       "explanationParagraphsZh": [
-        "模块化的一种做法，是让一个模块管一类容易变的决定，再给其他部分一个稳定的用法。在故事里，三个播放入口都报同一个录音编号，由查找模块回答去哪里播放。以后只换文件位置时，只需更新查找模块管理的地址表。三个入口第一次接进来都要改，搬完也还要逐个试播。"
+        "模块化可以把经常变化的决定交给一处管理，让其他部分沿用稳定的接口。三处现在只报图片编号B17，地址怎么算归找图程序管。下次只换存放地点时，三个入口都能照旧提问。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。",
       "moduleZh": {
-        "intro": "先找出哪些地方都在重复保存同一个容易变的信息。",
-        "diagramTitle": "三处怎么找到同一段录音",
+        "intro": "同一头蓝鲸，为什么得找三回？",
+        "diagramTitle": "谁来管理封面的地址",
         "diagramSteps": [
-          "找出几个播放入口",
-          "用编号叫同一段录音",
-          "集中管理文件地址",
-          "搬移后更新地址",
-          "逐个试播"
+          "旧办法",
+          "第一次改造",
+          "再次搬家"
         ],
         "diagramStepNotes": [
-          "试听桌、入口触屏和网页都记着旧地址。",
-          "录音从哪里播会变，名单上的 17 号仍指向同一段录音。",
-          "三个入口初次都要改为报录音号，再接收播放地址。",
-          "查找模块管的表改一次即可。",
-          "同一个 17 号搬前和搬后都在三处试播。"
+          "三处各自拼地址，规则一变，三处都要修。",
+          "每处都得改成报编号，另有一个程序负责查找。",
+          "改查找程序，检查售书页、聊天和新简报。"
         ],
         "mapping": [
-          "录音编号 → 入口和查找模块约定的输入。",
-          "播放地址 → 查找模块给入口的结果。"
+          "旧办法 → 三处各自拼地址，规则一变，三处都要修。",
+          "再次搬家 → 改查找程序，检查售书页、聊天和新简报。"
         ],
-        "boundary": "换位置只改地址表，前提是编号和播放方式仍相容。若新录音格式需要更换播放器，即使地址能查到，几个入口也可能得改。",
-        "reflection": "市图书馆的手机 App 和借书机都显示图书在哪个馆。图书经常调馆，两个入口应交给共用的部件什么信息？它应回什么？只改位置的办法在什么情况下才成立？"
+        "boundary": "编号和使用方式要继续相容。旧文件里已经写死的地址可能照样失效。",
+        "reflection": "如果三个页面都要算运费，哪些规则值得放在同一处？"
       },
       "referencesZh": [
         {
@@ -843,28 +907,24 @@
       ],
       "overall": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three.",
       "module": {
-        "intro": "Look for places that each keep their own copy of information that can change.",
-        "diagramTitle": "How three players find one recording",
+        "intro": "Why hunt for one whale three times?",
+        "diagramTitle": "Who manages the cover address?",
         "diagramSteps": [
-          "Find the players",
-          "Use the same recording number",
-          "Keep playback addresses together",
-          "Update the address after moving",
-          "Try all three players"
+          "Three copies",
+          "First redesign",
+          "Next move"
         ],
         "diagramStepNotes": [
-          "The listening table, touchscreen and website each have the old address.",
-          "The file can move, but number 17 still refers to the same recording.",
-          "Change each player once so it sends a recording number and gets a playback address back.",
-          "Update the list managed by the lookup module.",
-          "Play number 17 in all three places before and after the move."
+          "Each caller builds addresses. A rule change means three fixes.",
+          "Each caller switches to an ID. One program handles lookup.",
+          "Change lookup and test the sales page, chat and a fresh report."
         ],
         "mapping": [
-          "Recording number → What the players send to the lookup module.",
-          "Playback address → What the lookup module returns."
+          "Three copies → Each caller builds addresses. A rule change means three fixes.",
+          "Next move → Change lookup and test the sales page, chat and a fresh report."
         ],
-        "boundary": "An address change is enough only while the recording number still means the same thing and the players can play the new file. A new format may require changes to the players as well.",
-        "reflection": "A library app and a self-service borrowing machine both show which branch holds a book. Books move between branches. What should the two screens send to a shared component, and what should it return? When would updating the location alone be enough?"
+        "boundary": "The ID and calling convention must still work. An address already embedded in an old file can expire.",
+        "reflection": "If three pages calculate shipping, what rules might belong in one place?"
       },
       "references": [
         {
@@ -903,58 +963,70 @@
       "fieldCode": "0613",
       "fieldTitle": "Software and applications development and analysis",
       "fieldTitleZh": "软件与应用开发及分析",
-      "title": "The Missing €1.20",
-      "titleZh": "少减的 1.20 欧",
-      "summary": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40.",
-      "summaryZh": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。",
+      "title": "All I Had to Do Was Turn a Sign",
+      "titleZh": "我只管翻个牌子",
+      "summary": "I had the easiest job on opening day. Twice I reached for the sign. Twice I had to stop.",
+      "summaryZh": "开张第一天，老板交给我最容易的差事。可我伸了两回手，都没能把门牌翻过来。",
       "storyParagraphs": [
-        "Nina had offered to order lunch for two of her neighbours. The soup shop downstairs was about to open preorders. The owner asked Nina to try the page first. She picked three tomato soups at six euros each and entered the shop's ten-percent discount code. Then she stopped at the payment screen. It said €17.40. Ten percent off €18 should come to €16.20.",
-        "She took a screenshot. Her brother Sam had built the order page for the shop and asked if she'd added bread. Nina emptied the basket, put three tomato soups back in and left the sides alone. The total was €18 without the code and €17.40 with it. Sam followed the steps she'd sent, starting with an empty basket. He got the same numbers.",
-        "They tried one soup. It cost six euros, or €5.40 with the code. That one worked. Sam followed the clue into the code and found it was taking sixty cents off just one soup, even when the quantity was three. With a little over ten minutes before orders opened, he asked Nina to hold off sending the link while he fixed the discount calculation.",
-        "Nina tried both orders again after the fix. One soup with the code was still €5.40. Three came to €16.20 and went back to €18 when she removed the code. Sam saved the items, quantities and expected totals as tests. The next time he changed the order page, the program could run through those cases again.",
-        "Nina sent the link to her building’s group chat. A neighbour soon asked if she could order an extra soup and collect it at the same time. Nina said yes and posted the shop's pickup hours."
+        "We’d barely got the chairs down off the tables and three people were already outside. My job was to turn Closed to Open. Just as I reached up, the owner called out, “Try the opening offer first.”",
+        "The sign promised ten percent off every hot chocolate with our code. Six euros each. I put three in an empty test cart, entered the code and got €17.40.",
+        "I borrowed the menu chalk and did the sums on the back of the counter. Sixty cents off each. That’s €1.80 off three. Take that from eighteen and surely you get €16.20?",
+        "“Any extra cream?” asked Nina, who’d built the ordering page.",
+        "I emptied the cart. Three plain hot chocolates, no extras. Eighteen euros before the code. Still €17.40 after. I saved the order and sent her every step. She tried it from scratch. Same price. We tried a single cup. €5.40. That one worked.",
+        "Nina took a look inside the program. Only the first cup was getting the discount.",
+        "The line was out to the florist’s. “Could we let them in one at a time?”",
+        "“What if the first one wants three?” the owner asked.",
+        "Nina fixed it. I reached for the sign.",
+        "“Hang on. Every cup?”",
+        "I emptied the cart and tried both orders again. One cup, €5.40. For three, I opened the itemized bill. Each cup was €5.40. Total, €16.20. I removed the code. Back to €18. Nina saved the orders and expected prices. Next time she changed the program, it could run through them and check the totals automatically.",
+        "At last I turned the sign.",
+        "Our first customer turned around. “What are you two having?”"
       ],
       "storyParagraphsZh": [
-        "许宁答应帮两位邻居一起订午饭。楼下汤铺的预订页面还没公开，店主请她先试一次。她往购物车里放了三份番茄汤，每份六欧。她输了店里贴出的九折码，付款前停住了。手机上写着 17.40 欧。十八欧打九折，应该付 16.20 欧。",
-        "她截了图。弟弟许川帮店里做的下单页，看完问她是不是加了面包。许宁把购物车清空，没加任何配菜，重新放进三份番茄汤。没输码时是 18 欧，输码后还是 17.40 欧。许川照着她发来的步骤，从空购物车做了一遍，得到了同样的数。",
-        "两人又试了一份汤。原价六欧，输码后 5.40 欧，这一单算对了。许川顺着这条线索去看程序，发现它每次只给一份汤减六毛，数量填三也一样。离开放预订还有十几分钟。许川请她等等再发链接，自己去改折扣算法。",
-        "改完后，许宁重做刚才两单。一份汤用码仍是 5.40 欧。三份用码变成了 16.20 欧，去掉码又回到 18 欧。许川把这几笔的商品、数量和应该付的钱写进测试，以后再改下单页，也能让程序把这几种情况重跑一遍。",
-        "许宁这才把链接发进楼群。没多久，有邻居问，多订一份能不能一起拿。她回了句“可以”，把汤铺的取餐时间也贴了上去。"
+        "开张头一天，椅子刚从桌上搬下来，门外已经站了三个人。我负责把“休息中”翻到“营业中”。手都伸出去了，老板叫住我：“先试试新店优惠。”",
+        "门口写着，今天用优惠码，每杯热巧克力都打九折。六欧一杯，我打开试用的点单页，往空购物车里放了三杯，输完优惠码，屏幕上写着17.40欧。",
+        "我拿起写菜单的粉笔，在柜台背后又算了一遍。每杯该减0.60欧，三杯该省1.80欧。十八减一块八，怎么也得是16.20吧。",
+        "写程序的阿宁问我：“是不是多点了奶油？”",
+        "我清空购物车，三杯原味，不加料。输码前18欧，输码后还是17.40。我把订单和每一步都发给她。她从头做了一遍，得了同一个数。我们又试了一杯，5.40，倒是对的。",
+        "阿宁查了一会儿，说程序只给头一杯打折。",
+        "我瞄瞄门外，已经排到花店了。“要不让他们一个一个进？”",
+        "老板说：“头一个人要买三杯呢？”",
+        "阿宁改好了。我手又伸向门牌。",
+        "“等等。每杯都对了？”",
+        "我清空购物车，重做了刚才两单。一杯5.40。三杯那单，我点开明细，每杯都是5.40，合起来16.20。再删掉优惠码，18。阿宁把这几笔存了下来，以后程序一改，就让它自己照着下单，逐笔核对该收多少钱。",
+        "我终于把牌子翻了过来。",
+        "头一位客人回身问队伍后面：“你们两个喝什么？”"
       ],
       "conceptName": "Software testing and feedback",
       "conceptNameZh": "软件测试与反馈",
       "explanationParagraphs": [
-        "A software test spells out the conditions, what to do and what should happen, then checks what actually happens. Here, the offer told Nina what the total should be. Starting over let her see the same error, and comparing one soup with three narrowed it down to the quantity. The saved checks are regression tests. After future changes, they can catch the old mistake if it returns."
+        "Software testing compares actual results with expectations. Repeating the order reproduces the error. A one-cup order makes quantity a useful clue. Saving those cases for later runs helps detect a returning fault."
       ],
       "explanationParagraphsZh": [
-        "软件测试把条件、动作和预期结果写下来，再检查程序的实际表现。那天，折扣规则给出了预期值。许宁用同样的操作重复看到差错，用一份和三份的对照把问题缩小到数量。修完以后，几种订单被保存成回归测试，日后改动时还能检查已修过的问题是否又出现。"
+        "软件测试把实际结果跟预期比较。重做三杯的订单能复现差价，再试一杯，才发现数量是条线索。修好后把例子留下，以后改程序时再跑一遍，就能检查旧问题有没有回来。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。",
       "moduleZh": {
-        "intro": "先从规则算出应该付多少钱，再看下单页给出什么。",
-        "diagramTitle": "从付款金额找到出错的条件",
+        "intro": "一杯价钱对了，三杯呢？",
+        "diagramTitle": "把门口的承诺算一遍",
         "diagramSteps": [
-          "写下应该付的金额",
-          "从空购物车重做",
-          "换一个数量作对照",
-          "修完重跑几笔订单",
-          "存成日后能重跑的测试"
+          "照规则算",
+          "重复与对照",
+          "修后再跑"
         ],
         "diagramStepNotes": [
-          "三份共 18 欧，整笔打九折应付 16.20 欧。",
-          "三份汤、无配菜、同一个折扣码。再次显示 17.40 欧。",
-          "一份汤用码得到正确的 5.40 欧，三份时页面仍只减六毛。",
-          "核对一份用码、三份用码和三份不用码三种情况。",
-          "保存输入和预期金额，用来检查以后改动有无带回旧问题。"
+          "三杯原价18欧，打九折该收16.20欧。",
+          "三杯收17.40欧，一杯收5.40欧。查程序才确定只折第一杯。",
+          "逐杯查看，三杯合计16.20欧。去掉优惠码恢复18欧。"
         ],
         "mapping": [
-          "购物车、数量和折扣码 → 一次测试的条件和动作。",
-          "应付金额与屏幕金额 → 预期结果和实际结果。"
+          "照规则算 → 三杯原价18欧，打九折该收16.20欧。",
+          "修后再跑 → 逐杯查看，三杯合计16.20欧。去掉优惠码恢复18欧。"
         ],
-        "boundary": "通过这几笔只能说明这些条件下的价格符合规则。不同商品、折扣组合、税费或需要取整的价钱都有自己的条件。",
-        "reflection": "活动页写第二张起每张减 2 欧，原价每张 8 欧。列出能区分按额外张数减与整笔只减一次的订单和预期金额，再说一个这些订单没查过的条件。"
+        "boundary": "这几笔只能检验对应条件。换商品或叠加优惠还得另试。",
+        "reflection": "买两件免运费，最值得拿哪几种数量来试？"
       },
       "referencesZh": [
         {
@@ -972,28 +1044,24 @@
       ],
       "overall": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40.",
       "module": {
-        "intro": "Work out what the order should cost from the offer before you look at what the page says.",
-        "diagramTitle": "How the total helps find when the order page goes wrong",
+        "intro": "One cup costs the right amount. What about three?",
+        "diagramTitle": "Check the promise on the sign",
         "diagramSteps": [
-          "Work out the expected total",
-          "Start again with an empty basket",
-          "Try a different quantity",
-          "Rerun the orders after the fix",
-          "Keep checks you can run again"
+          "Work out the price",
+          "Repeat and compare",
+          "Retest"
         ],
         "diagramStepNotes": [
-          "The three soups cost €18 before the code. Ten percent off brings that to €16.20.",
-          "Use three soups, no sides and the same code. The page shows €17.40 again.",
-          "One soup with the code correctly costs €5.40. With three, the page still takes off only sixty cents.",
-          "Check one soup with the code, three with it and three without it.",
-          "Save the inputs and expected totals to catch the same issue after future changes."
+          "Ten percent off €18 gives €16.20.",
+          "€17.40 for three, €5.40 for one. Inspection confirms that only the first cup got the discount.",
+          "Each cup is discounted and three cost €16.20. Removing the code restores €18."
         ],
         "mapping": [
-          "Basket, quantity and discount code → Test conditions and actions.",
-          "Expected price and displayed price → Expected and actual results."
+          "Work out the price → Ten percent off €18 gives €16.20.",
+          "Retest → Each cup is discounted and three cost €16.20. Removing the code restores €18."
         ],
-        "boundary": "Passing these tests covers those particular orders. Other products, combined offers, taxes or totals that need rounding may require their own checks.",
-        "reflection": "A ticket page says every ticket after the first is €2 off. One ticket normally costs €8. Which orders and expected totals distinguish a discount per extra ticket from taking €2 off just once? Name one condition those orders leave untested."
+        "boundary": "These checks cover the cases tried. Other items or combined offers need separate tests.",
+        "reflection": "For free shipping on two or more items, which quantities would you try?"
       },
       "references": [
         {
@@ -1032,31 +1100,47 @@
       "fieldCode": "0613",
       "fieldTitle": "Software and applications development and analysis",
       "fieldTitleZh": "软件与应用开发及分析",
-      "title": "Eighty Umbrellas and Two Number 24s",
-      "titleZh": "八十把伞，两张一样的号",
-      "summary": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats.",
-      "summaryZh": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。",
+      "title": "Who Had Twenty-Four?",
+      "titleZh": "谁的二十四号",
+      "summary": "I called twenty-four and two slips went up. Both owners were in a hurry.",
+      "summaryZh": "我喊了一声“二十四号”，人群里举起两张纸条。偏偏这两把伞的主人都赶着走。",
       "storyParagraphs": [
-        "A queue had formed at the community hall. Emma called number 24. Two people held up their slips. There were two entries for 24 on the list, one for a green umbrella and one for a black one. She asked both people to step aside to identify their umbrellas and stopped calling numbers. She wanted to find any other repeats before the rain came down harder.",
-        "Her brother Jack pulled up the little program he'd written for her last week. There had been only ten entries then. The program compared each entry with every entry below it. The first took nine comparisons, the second eight, for forty-five altogether. With today's eighty entries, the first alone would take seventy-nine. The full run would take 3,160 comparisons. The list was eight times as long, but the program had over seventy times the comparisons to make.",
-        "Emma picked up a sheet of squared paper and numbered the first ten squares. The umbrella tags ran from 1 to 100. She filled in the rest of the numbers and started at the top of the list. The first 24 was on line seven, so she wrote 7 in square 24. When she got to the next 24, she could go straight to that square and find both entries without going back through the list.",
-        "Jack changed the program to work the same way, with one slot per tag for the line number where it first appeared. He ran it on the same eighty entries. It still had to read every entry, but it needed only one slot lookup per entry. A single pass flagged two sets of entries to check.",
-        "The queue began to move again. Emma asked the two people with number 24 to describe a mark on their umbrella. One remembered white tape on the curved handle. Emma pulled the cover off the green umbrella and saw a corner of the tape curling up. Then she handed it over."
+        "The rain was coming down harder. Two people at the hall door were holding up number 24. The claim sheet showed two entries for 24, a green umbrella and a black one. While a colleague went to fetch them from the back room, I spread out the sheet.",
+        "“Give me a minute,” I said. “Let me check for other doubles.”",
+        "“Told you we should use my program,” said my brother. He’d shown it to me last week with ten entries. Compare the first line with the nine after it, the second with the next eight, right down to the last pair. Ten lines, forty-five comparisons.",
+        "Today we had eighty lines. My brother worked it out. Seventy-nine comparisons for the first line alone. Add up everything from seventy-nine down to one and you get 3,160.",
+        "“Eight times as many lines and over seventy times as many comparisons?”",
+        "“Where’s your computer?” I asked. He pointed out into the rain. “Home.”",
+        "I pulled some graph paper from the back of our register. We’d written the claim slips by hand, using numbers from one to a hundred. I took a moment to write all hundred down, one per square. “You read,” I said. “I’ll write.”",
+        "On line seven he called out twenty-four. I put a seven in square 24. “Why not just put a check mark?” he asked.",
+        "The next time I heard twenty-four, that seven was waiting for me. I circled line seven and the line he’d just read and told him to keep going. Once the squares were ready I’d needed one lookup per line, eighty in all. We found another double.",
+        "“My program could do that,” my brother said.",
+        "My colleague came back with the umbrellas. “And these two?”",
+        "“Mine’s got white tape round the handle,” a woman said.",
+        "I pulled the sleeve off the green umbrella. The white tape on its curved handle was peeling up at one end. She took it, pushed the door open and stepped into the rain."
       ],
       "storyParagraphsZh": [
-        "社区礼堂门口排起了队。罗雯刚叫到 24，队伍里就有两个人举起了纸条。领伞单上有两条 24 号，一条写绿伞，一条写黑伞。她请两位先到旁边认伞，又把还没叫到的号码停下来。她想趁雨下大之前找出单子上还有哪些号码写重了。",
-        "弟弟罗畅拿出上周帮她写的小程序。上回只有十条记录，他让每条记录跟它后面的每条比一次。第一条要比九次，第二条八次，一共比四十五次。今天的八十条放进去，第一条就要比七十九次。全部比完是三千一百六十次，十条的八倍，比的次数却超过了七十倍。",
-        "罗雯拿起一张方格纸，顺手给前十格写上号码。伞牌印的是 1 到 100。她把格子补齐，从单子第一行往下看。第一个 24 是第七行，她就在 24 那格写了个 7。看到第二个 24，她不用回头翻前面的记录，只要再看一眼同一个格子，就能把两行一起找出来。",
-        "罗畅照这个办法改了程序，给每个号码留一个位置放首次出现的行号。他用同样的八十条跑了一遍。程序还是要看完每一条，可每条只用查自己的号码格，一次走下来就找出了两组需要核对的记录。",
-        "队伍又往前挪了。罗雯请拿着 24 的两位说说伞上有什么记号。一位说弯柄上贴了块白胶布。罗雯掀开绿伞的套子，看见胶布已经翘了个角，才把伞递过去。"
+        "雨越下越大。礼堂门口，拿着二十四号的两个人都在看我。领伞单上两行都写着二十四，一把绿伞，一把黑伞。趁同事进里屋去取这两把伞，我把单子铺了开来。",
+        "“等一下，我找找还有没有重的。”我说。",
+        "弟弟说：“早叫你用我写的程序。”他上周拿十行单子给我演示过。头一行跟后面九行挨个比，第二行跟余下八行比，一直比到最后两行。十行，四十五次。",
+        "今天有八十行。弟弟掐指一算，光头一行就要比七十九次。七十九一直加到一，三千一百六十次。",
+        "“单子长到八倍，怎么比较次数成了原来的七十多倍？”",
+        "“电脑呢？”我问。弟弟朝雨里一指：“在家。”",
+        "我从签到簿后头抽出一张方格纸。今天的寄伞条都是手写的，号码只用一到一百。我花了点工夫在纸上写好这一百个数。我给每个号码留一格，跟弟弟说：“你念。我写。”",
+        "第七行，他念到了二十四。我在二十四号的格子里写了个七。他说：“打个钩不就得了？”",
+        "又听见二十四的时候，格子里那个七还在等着我。我把单子第七行和他刚念的这行圈在一起，叫他接着念。格子备好以后，每念一行只查一格。八十行查了八十回，还真又逮住一组重号。",
+        "“下回我的程序也这么找。”弟弟说。",
+        "同事正好拎着两把伞回来。“那这两把呢？”",
+        "“我的伞柄上缠着白胶布。”一个姑娘说。",
+        "我掀开绿伞的套子，弯柄上那截白胶布已经翘了边。她接过去，推开门，撑起了伞。"
       ],
       "conceptName": "Computational complexity",
       "conceptNameZh": "计算复杂度",
       "explanationParagraphs": [
-        "Computational complexity looks at how the work grows as a problem gets bigger. Comparing every pair takes n(n−1)/2 comparisons for n entries. On large lists, doubling the entries nearly quadruples the comparisons. The umbrella tags only go from 1 to 100. With a place set aside for each possible number, one lookup per entry is enough to flag repeats. That scan grows in step with the list, and setting up the slots takes time and space too."
+        "Computational complexity describes how work grows with input size. Comparing each pair once takes n(n−1)/2 comparisons for n lines. With a fixed table of a hundred squares ready, each extra line needs one extra lookup."
       ],
       "explanationParagraphsZh": [
-        "计算复杂度看的是问题变大时，完成它所需的工作量如何增加。每对记录比一次，要做 n(n−1)/2 次比较，记录很多时数量翻倍，比较次数接近四倍。伞牌只用 1 到 100，可以提前留好 100 个位置，看到一条就直接查对应位置。这趟扫描的查找次数随记录数等比例增加，还要预留并清空这些位置。查出的重号要由人核对。"
+        "计算复杂度关心输入变大时，工作量增长多快。把每两行比一次，n行要比n(n−1)/2次。用固定的一百格查号码，格子备好以后，每多一行只多查一次。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1077,28 +1161,24 @@
       },
       "overallZh": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。",
       "moduleZh": {
-        "intro": "数一数，名单拉长时，同一种动作会多做多少次。",
-        "diagramTitle": "八十条记录的两种查法",
+        "intro": "十行变八十行，工作量也跟着变八倍吗？",
+        "diagramTitle": "找重号的两种算法",
         "diagramSteps": [
-          "先数短名单",
-          "算长名单的比较次数",
-          "给每个编号留槽",
-          "一行一行查",
-          "拿着重号核对物件"
+          "逐对比较",
+          "预留位置",
+          "逐行查格"
         ],
         "diagramStepNotes": [
-          "十条记录中，第一条有九个比较对象，第二条八个，合计四十五次。",
-          "八十条要比 3,160 次。名单变为八倍，比较次数超过七十倍。",
-          "伞牌编号固定在 1 到 100，每格可记首次出现的行号。",
-          "一条记录只查一个槽。槽里已有行号就标记核对。",
-          "编号相同只说明记录重号，仍请领伞人描述记号。"
+          "十行比较45次，八十行比较3160次。",
+          "号码限于1到100。每个格子存第一次出现的行号。",
+          "八十行查八十次。格子非空时，找到了要核对的记录。"
         ],
         "mapping": [
-          "所有记录两两比较 → 比较次数接近按输入规模的平方增长。",
-          "按编号查格子 → 固定编号范围内，一次扫描的查格次数等于记录条数。"
+          "逐对比较 → 十行比较45次，八十行比较3160次。",
+          "逐行查格 → 八十行查八十次。格子非空时，找到了要核对的记录。"
         ],
-        "boundary": "直接编号的格子适合小而固定的编号范围。若编号跨度很大，格子也会占用更多空间，准备格子要花更多时间。",
-        "reflection": "饭票册从 30 条增到 60 条，两两比对时次数大约变多少倍？饭票编号固定在 1 到 100，怎样扫一遍找出重号？重号还不能说明什么？"
+        "boundary": "比较一次和查格一次未必同样快。格子还占空间，号码范围大时尤其要算准备成本。",
+        "reflection": "只有二十件包裹，编号却有十位，还会给每个可能的编号留格吗？"
       },
       "referencesZh": [
         {
@@ -1116,28 +1196,24 @@
       ],
       "overall": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats.",
       "module": {
-        "intro": "Count how many times the same action has to happen as the list gets longer.",
-        "diagramTitle": "Two ways to check eighty entries",
+        "intro": "Does eight times the input mean eight times the work?",
+        "diagramTitle": "Two ways to find repeats",
         "diagramSteps": [
-          "Count comparisons on the short list",
-          "Count comparisons on the long list",
-          "Set aside a slot for each tag number",
-          "Check one entry at a time",
-          "Check the matching records against the umbrellas"
+          "Compare pairs",
+          "Reserve space",
+          "Look up each line"
         ],
         "diagramStepNotes": [
-          "With ten entries, the first has nine entries below it and the second has eight. There are forty-five pairs in all.",
-          "Eighty entries take 3,160 comparisons. The list is eight times as long, and there are more than seventy times as many pairs.",
-          "The tags go from 1 to 100. Use each slot to store the line where its number first appears.",
-          "Check one slot per entry. Flag the entries for review if that slot already has a line number.",
-          "Two entries sharing a number still need checking against the actual umbrellas."
+          "Ten lines take 45 comparisons. Eighty take 3,160.",
+          "Numbers run from 1 to 100. Each square stores the first line carrying its number.",
+          "Eighty lines need eighty lookups. A filled square flags a repeat to check."
         ],
         "mapping": [
-          "Compare every pair → The number of comparisons grows roughly with the square of the number of entries.",
-          "Look up a numbered slot → Within a fixed range of tag numbers, a scan uses one lookup per entry."
+          "Compare pairs → Ten lines take 45 comparisons. Eighty take 3,160.",
+          "Look up each line → Eighty lines need eighty lookups. A filled square flags a repeat to check."
         ],
-        "boundary": "Numbered slots work well when the range is small and known. A much wider range takes more space and more time to set up.",
-        "reflection": "A meal ticket register grows from 30 entries to 60. About how many times as many comparisons does an all-pairs check need? If tickets are numbered from 1 to 100, how would you flag repeats in one pass? What does a repeated number still leave unresolved?"
+        "boundary": "A comparison and a lookup may take different amounts of time. Table setup and space matter, especially for large number ranges.",
+        "reflection": "Would you reserve a square for every possible ten-digit code to check twenty parcels?"
       },
       "references": [
         {
@@ -1161,31 +1237,43 @@
       "fieldCode": "0711",
       "fieldTitle": "Chemical engineering and processes",
       "fieldTitleZh": "化学工程与工艺",
-      "title": "Who Hasn’t Signed?",
-      "titleZh": "还有哪一桌没签",
-      "summary": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap.",
-      "summaryZh": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。",
+      "title": "Check Your Pockets, Dad",
+      "titleZh": "爸，再翻翻口袋",
+      "summary": "Dad said he’d handed in every delivery slip. Surely he hadn’t drunk five kilos of lemonade on the way.",
+      "summaryZh": "爸爸说所有回单都在。我说，那你总不能在路上喝掉五公斤柠檬水吧。",
       "storyParagraphs": [
-        "“Which table hasn’t signed?” Clara stopped the drinks trolley and tapped the 21 kilos on the sheet. She had been looking after the lemonade at the neighbourhood fundraiser. There had been six kilos in the dispenser that morning and she'd poured in twenty more. She’d weighed the drink on the same scale each time, leaving out the weight of the containers. The deliveries left five kilos she couldn’t account for.",
-        "Noah spread out the slips, some sticky with lemonade. All five tables had signed. Next door, people were already clearing away the tablecloths. He turned to the last slip and showed Clara the signature blurred by a splash in the corner.",
-        "Clara reached for the tap and heard a drop land in the little bucket below it. She’d put it there empty that morning and hadn’t emptied it since. It was heavier than she'd expected. Looking down into the dispenser, she could see there was still a little lemonade at the bottom.",
-        "She poured the lemonade from the two containers into the same jug one at a time and put it on the scale. A kilo had dripped into the little bucket and four were still in the dispenser. She was trying to find where the lemonade in the dispenser had gone, so the drips had to count as well. The 21 kilos delivered, the one that had leaked out and the four still inside added up to 26.",
-        "Noah still had his hands on the trolley, waiting for the sheet. Clara crossed out the query and fetched a clean jug for the four kilos left in the dispenser. “The people clearing up still have cups, right? One last stop.”"
+        "I was in charge of the big lemonade dispenser at our neighborhood fundraiser. Dad had the cart for deliveries to five long tables. First time we’d worked together. He grabbed my notebook and wrote “Gold Medal Delivery Service” on the cover.",
+        "Any table could ask for a refill. As we were packing up, I stopped him. “Dad, check your pockets. Aren’t you missing a slip?”",
+        "We’d started with six kilos in the dispenser and added twenty more, twenty-six altogether. I weighed every jug before it went out and subtracted the jug’s weight and wrote the amount on a slip that went along with the jug for someone at the table to sign. Dad’s five slips came to twenty-one kilos. Five missing. I drew a pencil line through “Gold Medal.”",
+        "Dad turned out two empty pockets and laid the five slips down so I could check the signatures. The name on the last one had run into a blur. He held the slip up to the light and took me through it one letter at a time.",
+        "“So where’d the other five kilos go? Don’t tell me you drank them.”",
+        "He stuck out his belly. “Want to weigh me?”",
+        "I was putting the scale away when I heard a drip at my feet. That morning I’d put an empty pail under the leaky tap and promptly forgotten about it.",
+        "I waited for the dripping to stop and bent to pick it up. Heavier than I’d expected. A kilo after subtracting the pail. I’d assumed that once the tap stopped running, the dispenser was empty. There was still a pool below the tap. Four kilos after subtracting the dispenser.",
+        "I read the numbers out to Dad. “Twenty-one delivered, one leaked, four left inside. Twenty-six.”",
+        "He said nothing. Just nodded at my notebook.",
+        "I turned it over, found an eraser and very carefully rubbed out the pencil line through “Gold Medal.”"
       ],
       "storyParagraphsZh": [
-        "“还有哪一桌没签？”李青挡住送餐车，指着单子上的 21 公斤。她守着社区义卖的柠檬水桶。早上里头有 6 公斤，她后来又倒进 20 公斤。她记的一直是饮料的重量。每回用同一把秤，把桶和壶的分量扣掉。可送到各桌的量加起来，还有 5 公斤说不清。",
-        "周越把沾着柠檬汁的几张回单摊开。他送的五桌都签了。隔壁已经有人收桌布，他翻到最后一张，给李青看角上那个被水洇开的签名。",
-        "李青伸手关龙头，听见下面的小桶里滴答一声。上午摆摊时，她刚把空桶放在那儿接漏，一直没倒过。她掂起来，比想的沉。再低头看大桶，桶底还有一层柠檬水。",
-        "她把两处的饮料分别倒进刚用过的壶，放到秤上称。小桶里接了 1 公斤，大桶里还有 4 公斤。既然要查大桶里的水都去哪儿了，滴进小桶的也算出了大桶。送出去的 21 公斤，加上滴漏的 1 公斤，再加桶里剩的 4 公斤，正好 26 公斤。",
-        "周越还扶着送餐车，等她把单子还回来。李青把那行“待核”划掉，拿了一个干净壶来装大桶里剩下的四公斤。“收桌子那边还有杯子吧？最后一趟。”"
+        "社区义卖那天，我管着一大桶柠檬水，爸爸推着小车，负责给五张长桌送饮料。我俩头一回搭班，他抢过我的记账本，在封皮上端端正正写了五个字，金牌送水员。",
+        "哪桌喝完就喊他再来一壶。快收摊了，我把他叫住：“爸，再翻翻口袋，还有一张单子没给我吧？”",
+        "早上大桶里有六公斤，中途又补了二十公斤，前后共二十六公斤。每送走一壶，我都称一下，扣掉壶的重量，把净重写在一张小纸条上，随壶送走，请那桌的人签字。爸爸交回五张单，加起来二十一公斤。差了整整五公斤。我拿铅笔把“金牌”两个字划了。",
+        "爸爸把两个裤兜都翻了出来，空的。他把五张单挨张铺开，让我自己看签名。最后一张上，名字洇成一团。他把单子举到灯下，带着我一个字一个字地认。",
+        "“那五公斤上哪儿去了？总不能是你喝了吧。”",
+        "他把肚子一挺：“你掂掂？”",
+        "我正要收拾秤，听见脚底下滴答一声。早上大桶的龙头关不严，我在底下放了个空小桶，后来忙着收钱，再也没管。",
+        "等最后一滴落下，我蹲下一提，还挺沉。扣掉桶重，正好一公斤。我以为龙头不出水就空了，哪知道大桶底还藏着一汪。扣掉大桶的重量，正好四公斤。",
+        "我指着秤念给他听：“送出去二十一，漏出去一，桶里剩四……二十六。”",
+        "爸爸没接话，朝我的本子努了努嘴。",
+        "我翻到封皮，找出橡皮，仔仔细细擦掉了“金牌”上那道铅笔印。"
       ],
       "conceptName": "Mass balance",
       "conceptNameZh": "物料衡算",
       "explanationParagraphs": [
-        "A material balance starts by choosing what to count as inside and setting a start and end time. The dispenser started with 6 kilos and took in 20 more. Those 26 kilos show up as 21 delivered, 1 leaked and 4 still inside. The same check works on the change in contents. With 20 kilos added and 22 leaving, the contents fall by 2 kilos, from 6 to 4."
+        "A mass balance starts with a boundary and a time interval. For the big dispenser today, the starting amount plus additions equals the amount leaving plus what remains. The kilo in the pail has already left the dispenser."
       ],
       "explanationParagraphsZh": [
-        "物料衡算先选定要查的容器和起止时间，再核对进入、流出和存量。对大桶来说，期初 6 公斤加补进的 20 公斤，应等于送出 21 公斤、滴出 1 公斤和期末还剩 4 公斤。换一种写法，进出的净差是 20 − 22 = −2 公斤，与桶内的存量变化 4 − 6 = −2 公斤一致。"
+        "物料衡算先选定范围和时间。只看今天的大桶，开头有的加上补进的，要和流出去的加上最后剩下的对得上。小桶里那一公斤已经流出了大桶。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1206,28 +1294,24 @@
       },
       "overallZh": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。",
       "moduleZh": {
-        "intro": "从大桶开始，看看水在这段时间经过了哪些出口。",
-        "diagramTitle": "柠檬水的 26 公斤怎么对上",
+        "intro": "回单上的二十一公斤，离二十六公斤差在哪儿？",
+        "diagramTitle": "只盯大桶算一天",
         "diagramSteps": [
-          "圈出大桶",
-          "记下期初和加入量",
-          "核对每个出口",
-          "称期末剩余",
-          "重算同一段时间的账"
+          "原有加补进",
+          "进入桌面或小桶",
+          "桶底剩下"
         ],
         "diagramStepNotes": [
-          "从记下早上的 6 公斤算到查账时，只算大桶里的饮料。",
-          "期初 6 公斤，又添进 20 公斤。",
-          "送到各桌的有 21 公斤，滴进小桶的有 1 公斤。两部分都已经离开大桶。",
-          "大桶仍有 4 公斤，称之前扣掉壶的重量。",
-          "可核对 6 + 20 = 21 + 1 + 4。"
+          "6加20，共26公斤。",
+          "送到五桌21公斤，龙头漏出1公斤。",
+          "另有4公斤还在大桶内。21加1再加4，合计26公斤。"
         ],
         "mapping": [
-          "龙头和滴漏 → 两条离开所选容器边界的路径。",
-          "开始的 6 公斤和最后的 4 公斤 → 两个时点的容器内存量。"
+          "原有加补进 → 6加20，共26公斤。",
+          "桶底剩下 → 另有4公斤还在大桶内。21加1再加4，合计26公斤。"
         ],
-        "boundary": "换一个边界就要重新归类。若把小桶也算在里面，滴进去的量只是内部转移，最终存量要把两个桶加起来。总质量对上，也不能从中推知糖或其他单一成分各有多少。",
-        "reflection": "花园水箱原有 12 公斤水，后来加了 8 公斤，送去花坛 15 公斤，现在还剩 3 公斤。能断定是加水量记错了吗？你会怎么查余下的水？"
+        "boundary": "若连小桶一起算，滴漏变成内部转移，两个桶里合计还剩5公斤。",
+        "reflection": "如果把五张桌上的壶也算进来，哪些量要重新分类？"
       },
       "referencesZh": [
         {
@@ -1245,28 +1329,24 @@
       ],
       "overall": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap.",
       "module": {
-        "intro": "Start with the dispenser and follow each way the drink can leave it.",
-        "diagramTitle": "Where all 26 kilos of lemonade went",
+        "intro": "Where is the gap between twenty-one and twenty-six kilos?",
+        "diagramTitle": "One dispenser, one day",
         "diagramSteps": [
-          "Set the boundary at the dispenser",
-          "Count what was there and what went in",
-          "Check every way out",
-          "Weigh what is left",
-          "Balance the amounts for the same period"
+          "Initial amount and input",
+          "Outflows",
+          "Final amount"
         ],
         "diagramStepNotes": [
-          "Start with the six kilos that were weighed in the morning and stop when Clara checks the totals. Count the lemonade inside the dispenser.",
-          "It starts with 6 kilos. Clara adds another 20.",
-          "The tables got 21 kilos, and the little bucket caught 1. Both amounts are outside the dispenser.",
-          "The dispenser still holds 4 kilos. Clara leaves the jug’s weight out of the reading.",
-          "The check is 6 + 20 = 21 + 1 + 4."
+          "6 plus 20 makes 26 kg.",
+          "21 kg to the tables and 1 kg through the leak.",
+          "4 kg remains. The three amounts add to 26 kg."
         ],
         "mapping": [
-          "The tap and the drips → Two ways across the dispenser’s boundary.",
-          "The initial 6 kilos and final 4 kilos → What the dispenser holds at two points in time."
+          "Initial amount and input → 6 plus 20 makes 26 kg.",
+          "Final amount → 4 kg remains. The three amounts add to 26 kg."
         ],
-        "boundary": "A different boundary changes what goes in each column. Include the drip bucket and the drips become an internal transfer. What is left is then the sum in both containers. A balance on the whole drink does not tell you how much sugar it contains.",
-        "reflection": "A garden tank starts with 12 kilos of water. Someone adds 8 kilos and delivers 15 to the flower beds. There are 3 kilos left in the tank. Is that enough to decide that the amount added was written down wrong? How would you account for the difference?"
+        "boundary": "Include the pail and the leak becomes an internal transfer. The two containers hold 5 kg at the end.",
+        "reflection": "Which quantities would change categories if the boundary included the serving jugs too?"
       },
       "references": [
         {
@@ -1290,29 +1370,43 @@
       "fieldCode": "0711",
       "fieldTitle": "Chemical engineering and processes",
       "fieldTitleZh": "化学工程与工艺",
-      "title": "Six Minutes Aren’t Up Yet",
-      "titleZh": "六分钟还没到",
-      "summary": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel.",
-      "summaryZh": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。",
+      "title": "Don’t Blink at Six Minutes",
+      "titleZh": "六分钟的时候别眨眼",
+      "summary": "I’d promised to give my brother a signal. Then he started waving at me.",
+      "summaryZh": "我说好要给弟弟一个信号。谁知道，最先朝我挥手的是他。",
       "storyParagraphs": [
-        "Eli stood by the window with a stopwatch, ready to signal to his colleague. The museum’s new exhibit had a clear water channel. He wanted the first group of children to come in just as blue water reached the outlet. The tank held six litres all the time, with one litre flowing in and out each minute. He planned to open the door six minutes after adding the colour.",
-        "There was time for one rehearsal before opening. His colleague poured a small cup of blue water into the inlet and went straight back to feeding it clear water. A minute and a bit later, a streak of pale blue flashed down the clear channel. Eli forgot to signal. He caught a little water in a white cup, and there it was.",
-        "The stopwatch went past six minutes. The next cup still had a blue tint. Eli set the two cups side by side on the windowsill. The colour had gone in together and come out at different times. At that flow, six minutes was enough to let six litres out. Looking at the cups, he could no longer treat six minutes as the time that little cup of blue water would take to arrive.",
-        "At opening time, the children pressed their faces against the glass. Once the outlet ran clear again, Eli asked his colleague to pour in one more cup of blue water. He crouched by the outlet himself. At the first streak of blue, he raised his hand. His colleague opened the door, and the first child through pointed at the channel. “Look, it’s still coming!”"
+        "“Wait till I wave before you come in. Six minutes. Don’t blink.”",
+        "It was my first time running the water tank demonstration as a museum intern. My little brother had brought his whole class. I’d promised him the first glimpse of blue water shooting out of the clear pipe.",
+        "The tank held six liters. One liter in, one out every minute, the water level steady. In six minutes six liters would come out. I pictured the blue arriving all together right then. Stopwatch in hand, I decided to have a rehearsal.",
+        "It was raining outside. My brother had his face pressed to the glass. My colleague switched the inlet from clear water to a small cup of blue, at the same rate, then back to clear. I glanced at my watch. My brother was pounding on the window, pointing at the outlet.",
+        "Barely a minute gone. What was that blue doing there?",
+        "I caught a little in a white cup. A faint streak of blue. Had it all rushed through already? Six minutes after the pour I filled another cup and set it next to the first. Both blue.",
+        "I’d pictured the blue traveling together in one neat little wave. I looked into the tank. The color had spread through the clear water. A whole tankful had flowed out. Some of the blue had arrived early. Some was still coming through.",
+        "We waited until the outlet looked clear again. My colleague poured in another cup of blue. This time I waved the children in straight away. My brother led the rush to the channel and crouched down to watch the outlet.",
+        "“There!” my brother called. A good while later a girl still had her chin down by the water. “Look, it’s still coming!”",
+        "Afterward I asked my brother how he’d known to watch through the window.",
+        "“You said don’t blink. I wanted to see how long I could last.”"
       ],
       "storyParagraphsZh": [
-        "周文拿着秒表站在窗边，等着给同事一个手势。博物馆新展品有一条透明的水道，他想让第一批孩子进来时，正好看见蓝色从出口流出来。展品的水箱里一直有六升水，流进和流出的水每分钟都是一升。他原本打算在加颜色六分钟后让人开门。",
-        "离开门还有一场彩排。同事从入口加了一小杯蓝色的水，紧接着进来的又是清水。周文的秒表刚走过一分多钟，透明水道就闪过一道很淡的蓝。他没来得及招手，先拿起白杯接了一点水，蓝色一下就看清了。",
-        "秒表过了六分钟，后面接的一杯依然泛蓝。周文把两只杯子并排摆在窗边。进来的是同一小杯颜色，出来却有早有晚。按水箱的大小和流量算，六分钟能流出六升水。两只杯子摆在眼前，他没法再把六分钟当成那杯蓝水的到站时间。",
-        "开门的时间到了，孩子们在门外把脸贴到玻璃上。等出口恢复清亮，周文请同事再加一小杯蓝水。他自己蹲到出口旁。水刚透出一线蓝，他就举起手。同事一推门，走在最前头的小孩指着水道喊：“它还在往这儿流！”"
+        "“等我挥手再进来，六分钟的时候别眨眼。”",
+        "我在博物馆实习，头一次负责给孩子们演示水箱。弟弟带着全班来捧场，我答应让他第一个看见蓝水从透明的管子里冲出来。",
+        "箱子里有六升水。每分钟进一升，出一升，水面纹丝不动。我算了算，六分钟正好流出六升，那一小杯蓝水也该一块儿到了吧。我拿着秒表，打算先彩排一回。",
+        "外头在下雨，弟弟等不及，脸贴着玻璃往里看。同事把入口的清水换成一小杯蓝水，流得一样快，倒完就换回清水。我刚低头看了一眼秒表，弟弟就在外头拼命拍窗户，指着出口。",
+        "才一分多钟，哪儿来的蓝？",
+        "我赶紧拿只白杯子接了一点。真有一抹淡淡的蓝。是不是这一小杯已经跑完了？到六分钟，我又接了一杯，摆在头一杯旁边。两杯都是蓝的。",
+        "我还以为那杯蓝水会整整齐齐地挤在一块儿往前走。再往箱子里一瞧，蓝色早在清水里散开了。流出去的水已经够装满一整箱。可一起倒进去的蓝颜色，有的早早就到了，有的这会儿还在往外冒。",
+        "等出口重新看着清亮了，同事又倒了一小杯蓝水。这回我没等，立刻挥手让孩子们进来。弟弟带头跑到水道旁边，蹲下去盯着出口。",
+        "“来了！”弟弟叫了一声。过了好一阵，旁边一个小姑娘还趴在水道边：“你看，它还在往这儿流！”",
+        "散场时，我问弟弟，刚才怎么知道要往窗户里看？",
+        "“你说别眨眼嘛。我就想先试试，能忍多久。”"
       ],
       "conceptName": "Residence time",
       "conceptNameZh": "停留时间",
       "explanationParagraphs": [
-        "Residence time is how long a portion of the material that flows in stays in the system. The tank holds six litres and puts out one litre a minute. Dividing volume by flow gives six minutes, the time it takes for one tank volume to flow out at that rate. The two blue cups show that material from the same brief addition comes out at different times. Measuring how much came out in each period would take measurements of colour concentration and flow over time."
+        "Residence time is how long a portion of material spends between entry and exit. Six liters divided by one liter per minute gives six minutes for a tank volume to flow out. Two blue samples show that one addition of color passed the outlet at different times."
       ],
       "explanationParagraphsZh": [
-        "停留时间是随水进入的一小部分物料在系统里待的时间。水箱稳定保有 6 升、每分钟流出 1 升，容积除以流量得到 6 分钟。这是在当时条件下的容积周转时间。早晚两杯都有颜色，表明同一小杯加入的颜色分散在不同时间通过出口。要量出各时间段出来多少，还需要分时测量颜色浓度和流量。"
+        "停留时间说的是一小部分物料从进入到离开待了多久。六升除以每分钟一升，六分钟能流出相当于一箱的水。两杯都有蓝色，说明同一回加入的颜色在不同时间经过了出口。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1333,28 +1427,24 @@
       },
       "overallZh": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。",
       "moduleZh": {
-        "intro": "把能看见的颜色短暂加进水里，再观察出口什么时候能看见它。",
-        "diagramTitle": "一小杯蓝水什么时候出来",
+        "intro": "六分钟够流出一箱水，蓝色什么时候出来？",
+        "diagramTitle": "秒表和两只白杯",
         "diagramSteps": [
-          "记下容积与流量",
-          "算容积周转时间",
-          "加一小杯蓝水",
-          "比较早晚两杯",
-          "按实际出口变化行动"
+          "流量稳定",
+          "刚过一分钟",
+          "到六分钟"
         ],
         "diagramStepNotes": [
-          "水箱存水保持 6 升，每分钟进出各 1 升。",
-          "按当时的流量，要 6 分钟才会流出相当于一个水箱容积的水。",
-          "让颜色随水走，随后继续流入清水。",
-          "一分多钟后能看到蓝色，超过 6 分钟仍能看到淡蓝。",
-          "用出口第一次可见的蓝色作为开门信号。"
+          "箱内六升，每分钟进出各一升。",
+          "第一只杯里已经看得见淡蓝。",
+          "第二只杯子也泛蓝。那一小杯颜色分散着出来。"
         ],
         "mapping": [
-          "6 升除以每分钟 1 升 → 一个容积的周转尺度。",
-          "早晚都带颜色的两只杯子 → 离开时间有分布。"
+          "流量稳定 → 箱内六升，每分钟进出各一升。",
+          "到六分钟 → 第二只杯子也泛蓝。那一小杯颜色分散着出来。"
         ],
-        "boundary": "两杯只说明颜色在不同时间出现，不能据此判定箱内哪处流得快，也不能确认何时全部流完。再做一次演示前看到出水恢复清亮，只能说肉眼已看不见蓝色。",
-        "reflection": "另一个水箱是 12 升，进出每分钟各 2 升。入口只短暂加一次颜色，出口第 2 分钟和第 8 分钟均能看到。算出的 6 分钟代表什么？如果要求出口达到一种特定颜色才换桶，你会看什么？"
+        "boundary": "两杯不能告诉我们每段时间出来多少，更不能证明最后一点颜色何时离开。还需分时测量浓度和流量。",
+        "reflection": "若要比较两个水箱各自出蓝色的早晚，怎样安排接水和测量？"
       },
       "referencesZh": [
         {
@@ -1372,28 +1462,24 @@
       ],
       "overall": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel.",
       "module": {
-        "intro": "Add a short burst of visible colour and watch the outlet to see when it shows up.",
-        "diagramTitle": "When does one cup of blue water come out?",
+        "intro": "Six minutes for a tankful. When will the blue arrive?",
+        "diagramTitle": "One watch and two cups",
         "diagramSteps": [
-          "Note the working volume and flow",
-          "Work out a volume turnover time",
-          "Add one small cup of blue water",
-          "Compare an early and a late cup",
-          "Use the change you see at the outlet"
+          "Steady flow",
+          "Just past a minute",
+          "At six minutes"
         ],
         "diagramStepNotes": [
-          "The tank stays at 6 litres, with 1 litre flowing in and out each minute.",
-          "At that rate it takes 6 minutes for a volume equal to the contents of the tank to flow out.",
-          "Send the colour in with the water and then keep the clear water flowing.",
-          "There is blue after a minute and a bit, and still a tint after 6 minutes.",
-          "Open the door when blue can first be seen at the outlet."
+          "Six liters inside, one liter in and out each minute.",
+          "The first white cup already shows blue.",
+          "The second cup is blue too. The color came through over time."
         ],
         "mapping": [
-          "Six litres divided by one litre per minute → A tank-volume turnover time.",
-          "Colour in both the early and late cups → Material can spend different amounts of time in the system."
+          "Steady flow → Six liters inside, one liter in and out each minute.",
+          "At six minutes → The second cup is blue too. The color came through over time."
         ],
-        "boundary": "The cups show that colour appeared at different times. They cannot tell Eli which route it took or when the last of it came out. Once it looks clear, there may still be colour below what the eye can see.",
-        "reflection": "Another tank holds 12 litres, with 2 litres flowing in and out each minute. One brief addition of colour is visible at the outlet after 2 minutes and after 8. What does the calculated 6 minutes mean? If you need a specific shade at the outlet before switching containers, what would you check?"
+        "boundary": "Two samples cannot reveal how much left during each interval or when the last trace left. That calls for concentration and flow measurements over time.",
+        "reflection": "How would you sample two tanks to compare when the color appears?"
       },
       "references": [
         {
@@ -1417,81 +1503,85 @@
       "fieldCode": "0711",
       "fieldTitle": "Chemical engineering and processes",
       "fieldTitleZh": "化学工程与工艺",
-      "title": "Who’s Still Wearing a Coat?",
-      "titleZh": "排练室里谁还穿着外套",
-      "summary": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today.",
-      "summaryZh": "合唱团提着谱子来了，外套却没人脱。昨天好用的暖气旋钮位置，今天只把屋子暖到 18 度。",
+      "title": "Conducting from the Back Row",
+      "titleZh": "我在最后一排指挥",
+      "summary": "At rehearsal Frank held up three fingers. I hurriedly turned to page three.",
+      "summaryZh": "排练那天，老吴冲我伸出三根手指。我赶紧把谱子翻到第三页。",
       "storyParagraphs": [
-        "Grace set the heater where she usually left it and hurried out to meet the choir. Ten minutes later, singers were still in their coats, leafing through their music. The wall thermometer showed 18 degrees. By now the room would normally be at 21. People were carrying chairs through the back door, and cold air was coming in along the corridor into the rehearsal room.",
-        "The singer at the end of the front row held down his music with both hands. Could he keep his coat on to sing? Grace turned the heater up a little and asked the person by the piano to hand out the music for her. The thermometer stayed at 18. She put her hand back on the dial, then let go and gave the first adjustment time to change the reading. After a while it ticked up to 19.",
-        "The people next door finished with the chairs. The back door finally stayed shut. The conductor turned to page one as the reading reached 20. It was still climbing. Less cold air was coming in and the heater was still turned up. When the reading reached 21, Grace turned the heat down a little and stayed to check it. It briefly reached 22 before settling back around 21.",
-        "After the second run-through the singer’s coat was hanging over the back of his chair. Grace took her copy of the music and found a seat. From there she could see the thermometer on the wall."
+        "I sit in the back row at choir practice, next to the knob on the radiator. It’s an old one with a few heat settings you adjust by hand. Anyone with strong feelings about the temperature can usually get them across with a look.",
+        "We’d barely sat down when Frank, in the row ahead, turned up his collar and held up three fingers.",
+        "I thought he was telling me to turn to page three. I did. He waved those fingers at the thermometer. Eighteen degrees. Three short of the twenty-one we’d agreed on.",
+        "The knob was at its usual setting. Next door they were moving chairs. Every time the back door opened another gust came skimming across the floor. I turned the heat up a little.",
+        "The conductor took us back to page one. At the end of the piano introduction, still eighteen. Up went those three fingers again.",
+        "My hand was back on the knob when I remembered the last time I’d turned it up three times in a row. By the second verse people were fanning themselves with their music. I let go. A little later, nineteen.",
+        "The last chair went out. The back door finally stayed shut. The reading climbed from nineteen to twenty and kept going. I turned the heat down a little as soon as it hit twenty-one. It went straight on up to twenty-two anyway. Only after a while did it settle back near twenty-one.",
+        "I was singing away, eyes on the thermometer, when Frank turned around again. Coat on the back of his chair. Three fingers in the air.",
+        "I pointed at the thermometer and spread my hands. Frank tapped his music impatiently. The moment the piano stopped he leaned over.",
+        "“This time I do mean page three. Why are you still singing page two?”"
       ],
       "storyParagraphsZh": [
-        "陆敏把暖气开到平常的位置，赶去门口接合唱团。十分钟后她回到排练室，歌手们还裹着外套翻谱子。墙上温度计显示 18 度。平时屋里这时该有 21 度，今天搬椅子的人不停开后门，门外的冷风顺着走廊吹进了排练室。",
-        "坐在最外排的人把谱子按在膝盖上，抬头问能不能把外套穿着唱。陆敏把暖气调大了一点，请钢琴旁的人先帮她发谱子。她站在温度计旁看了几眼，数字还停在 18。她手都搭回旋钮上了，又松开，等前一次调节慢慢起作用。过了一会儿，数字跳到了 19。",
-        "隔壁收完椅子，后门终于关住了。指挥翻到第一页时，陆敏见数字走到了 20，还在升。冷风进得少了，暖气却还开在刚才的位置。她等到 21 度就把暖气收小一些，留下来又看了几次。温度计短暂到了 22，后来才回到 21 附近。",
-        "第二遍唱完，最外排那人的外套已经搁到了椅背上。陆敏接过自己的谱子，找了个位子坐下来。从那儿正好能看见墙上的温度计。"
+        "合唱团排练的时候，我坐最后一排，正好挨着暖气旋钮。老式的，只有大小几档，得自己拧。大家有什么冷暖上的意见，直接冲我使眼色。",
+        "那天刚坐下，坐我前一排的老吴把外套领子立起来，朝我伸出三根手指。",
+        "我以为他提醒我翻谱，赶紧翻到第三页。他把手指头冲着墙上的温度计又晃了晃。十八度。离我们说好的二十一度，差三度。",
+        "暖气明明还开在平常的位置。隔壁正往外搬椅子，后门开了又关，一股股冷风贴着地板往里钻。我把旋钮往上拧了一点。",
+        "指挥让我们从第一页重新来。一段前奏弹完，十八。老吴的三根手指又竖了起来。",
+        "我刚想再拧一把，记起上回连拧了三次，唱到第二段，大家拿谱子当扇子。我把手缩了回来。过了会儿，十九。",
+        "隔壁搬完最后一把椅子，后门终于关严了。温度计从十九爬到二十。我看它还往上走，刚到二十一就把暖气调小了点。数字却没听我的，又冒到二十二，过了一阵才慢慢回到二十一附近。",
+        "我光顾着瞧温度计，正唱得起劲，老吴又转过身来。外套已经挂到了椅背上，三根手指却还举着。",
+        "我指了指温度计，摊开手。老吴急得拿手拍了拍谱子，等钢琴声一停，就凑过来说：",
+        "“这回真是第三页。你怎么还在唱第二页？”"
       ],
       "conceptName": "Process control",
       "conceptNameZh": "过程控制",
       "explanationParagraphs": [
-        "Process control can use the difference between a measured value and its target to decide what to do next. Grace wants 21 degrees, sees 18 and adds a little heat, then waits for the temperature to respond. The closed door lets less heat escape. As the reading climbs, she turns the heat down. Measure, adjust and check the response again. That is feedback control. Room temperature takes time to respond, and it can keep rising briefly after she turns the heater down."
+        "One approach to process control compares a measurement with a target, acts on the gap and measures again. Feedback needs to allow for delays. Once the draft stops, the temperature may still rise for a while after the heat is turned down."
       ],
       "explanationParagraphsZh": [
-        "过程控制可用实测值与目标值的差来决定下一次操作。陆敏把 21 度当成目标，读到 18 度就多加一点热，再等温度回应。后门关上后，屋子散热变少，她看读数回升后把热量收小。量一次、调一次、再看实际变化，这就是反馈控制。房间的温度有滞后，即使已经收小暖气，短时间内还可能继续升。"
+        "过程控制可以把实测值与目标值比较，再按差距采取行动，看看结果再调。这种反馈要给变化留出时间。后门关了，冷风少了，暖气调小后温度也可能再升一阵。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "合唱团提着谱子来了，外套却没人脱。昨天好用的暖气旋钮位置，今天只把屋子暖到 18 度。",
       "overall": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today.",
       "moduleZh": {
-        "intro": "把设定目标、实际读数和调整动作分开看。",
-        "diagramTitle": "排练室温度怎样回到 21 度附近",
+        "intro": "老吴又举起三根手指，这回该加热吗？",
+        "diagramTitle": "暖气的反应慢了半拍",
         "diagramSteps": [
-          "定下目标",
-          "看实际温度",
-          "加一点热",
-          "等读数变化",
-          "收小并复查"
+          "比较",
+          "调整再看",
+          "环境改变"
         ],
         "diagramStepNotes": [
-          "排练时希望屋里在 21°C 附近。",
-          "后门频繁开启，原来的旋钮位置只让温度计显示 18°C。",
-          "陆敏把暖气稍微开大。",
-          "暖气刚调过时读数还没变。后来门关住，温度继续升。",
-          "读数到 21°C 时收小暖气，继续观察短暂升到 22°C 后怎样变化。"
+          "目标21度，温度计显示18度。",
+          "调大一点，先没变化，稍后升到19度。",
+          "后门关了。21度时收小暖气，短时到22度，后来回到目标附近。"
         ],
         "mapping": [
-          "墙上温度计 → 实际测量。",
-          "21 度的目标和暖气旋钮 → 对照的目标与能调的输入。"
+          "比较 → 目标21度，温度计显示18度。",
+          "环境改变 → 后门关了。21度时收小暖气，短时到22度，后来回到目标附近。"
         ],
-        "boundary": "控制能通过反复测量和调整改善温度。门若一直开着而暖气已到最大，房间仍可能达不到目标。只有一支温度计时，也只能直接知道它所在位置的读数。",
-        "reflection": "社区活动室的空调目标是 24°C。室外很热，开窗后屋里升到 27°C。空调调强后一时还是偏高，后来窗关上。值班人下一步看什么、何时再调，为什么？"
+        "boundary": "一支温度计只能直接测到它所在的地方。暖气能力有限，也可能达不到目标。",
+        "reflection": "午餐排队超过五分钟，换了取餐顺序之后，你会再量什么？"
       },
       "module": {
-        "intro": "Keep the target, the reading and the adjustment distinct.",
-        "diagramTitle": "How the rehearsal room gets back near 21 degrees",
+        "intro": "Three fingers again. More heat?",
+        "diagramTitle": "A slow response",
         "diagramSteps": [
-          "Set a target",
-          "Read the actual temperature",
-          "Add a little heat",
-          "Give the room time to respond",
-          "Turn the heat down and check again"
+          "Compare",
+          "Adjust and watch",
+          "Conditions change"
         ],
         "diagramStepNotes": [
-          "The choir wants the room around 21°C.",
-          "With the back door opening repeatedly, the usual heater setting leaves the reading at 18°C.",
-          "Grace turns the heater up a little.",
-          "The reading barely moves at first. Later the door stays shut and the temperature climbs.",
-          "At 21°C she turns the heat down and checks what happens after it briefly reaches 22°C."
+          "The target is 21°C. The thermometer reads 18°C.",
+          "A small increase shows no immediate effect, then the reading reaches 19°C.",
+          "The door closes. Heat is reduced at 21°C, the reading reaches 22°C briefly, then settles near target."
         ],
         "mapping": [
-          "The wall thermometer → The measured value.",
-          "The goal of 21 degrees and the heater dial → The target and the input Grace can adjust."
+          "Compare → The target is 21°C. The thermometer reads 18°C.",
+          "Conditions change → The door closes. Heat is reduced at 21°C, the reading reaches 22°C briefly, then settles near target."
         ],
-        "boundary": "Repeated checks and adjustments can help. If the door stays open and the heater is already at full power, the room may stay below target. One thermometer directly measures the temperature only where it sits.",
-        "reflection": "A community room’s air conditioning is set for 24°C. It is hot outside, and with an open window the room reaches 27°C. The reading stays high for a while after the cooling is turned up. Then the window is closed. What would you check now, when would you adjust again, and why?"
+        "boundary": "One thermometer measures its own location. Limited heating capacity can put the target out of reach.",
+        "reflection": "A lunch line takes longer than five minutes. After changing pickup arrangements, what would you measure again?"
       },
       "referencesZh": [
         {
@@ -1531,83 +1621,89 @@
       "fieldCode": "0712",
       "fieldTitle": "Environmental protection technology",
       "fieldTitleZh": "环境保护技术",
-      "title": "The Bell Rang Twice",
-      "titleZh": "铃只响了两下",
-      "summary": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel.",
-      "summaryZh": "外公做的磨坊只响了两下。陈遥换了粗网，铃有望响起来，砂子却一路滑到了水车边。",
+      "title": "Front Row for Grandad",
+      "titleZh": "外公，你坐第一排",
+      "summary": "I saved Grandad a seat in the front row. A few seconds into rehearsal I was hoping he’d be late.",
+      "summaryZh": "我给外公留了第一排的座位。彩排刚开始，我却盼他晚点来。",
       "storyParagraphs": [
-        "The bell rang twice and stopped. Nora could see wet paper leaves plastered against the filter cloth. Water was backing up, with only a trickle reaching the mill. The craft fair was opening in ten minutes. Nora had saved Grandad a seat next to the children so they could hear the wooden mill he’d made. Every time the wheel went around, a wooden tab on its axle struck the bell.",
-        "She took out the cloth filter and put in a coarse screen borrowed from the kitchen. She’d put paper leaves and clean, fine sand into the model to show the children what a stream can carry. The screen caught the leaves and water began to run freely again. She was about to call Grandad over when a little sand slid down the chute all the way to the wheel. The cloth had been enough when there was only a little sand. A fresh piece would soon have leaves stuck to it too.",
-        "Grandad tried out a chair in the front row. Nora took two jugs filled to the same level, with the same amount of paper leaves and sand in each. She poured the first jug through a clean filter cloth on its own. As soon as a few leaves stuck, the water beneath it slowed to a trickle. For the second jug she put the coarse screen first and used another clean piece of the same cloth behind it. The leaves stayed in the screen, only sand reached the cloth, and the water ran freely down the chute. Now she had one more thing to clean at the end of the fair. She found a saucer for the wet leaves.",
-        "When the doors opened, a child leaned in close. “One, two, three…” He got to six, then Grandad raised a finger for him to listen for the next ring."
+        "Grandad made a little wooden mill that fit in the palm of my hand. With every turn of the waterwheel a wooden peg tapped a bell. I’d borrowed it for our school craft fair and saved him an aisle seat right up front.",
+        "“Give it enough water and it’ll ring a hundred times,” he’d told me yesterday.",
+        "At rehearsal, ding, ding. Nothing.",
+        "I’d put paper leaves and fine sand in my model river to show the kids what came downriver in the rain. To keep grit out of the wheel I’d stretched a filter cloth upstream. Wet leaves clung to it. Water was about to spill over the top, with barely a trickle getting through.",
+        "I borrowed a coarse strainer from the kitchen and put it in place of the cloth. It caught the leaves. Water came rushing through. So did the sand, which beat me to the bottom of the wheel.",
+        "I cleared the sand away. Someone was folding an umbrella by the door. Grandad, with the first children in tow.",
+        "I filled two jugs equally and gave each the same amount of leaves and sand. For the first I used a clean cloth on its own. Clogged again. I put in an identical fresh cloth with the strainer upstream of it. I poured the second jug. Leaves in the strainer, sand on the cloth. A stream of water hit the little wheel.",
+        "Grandad’s head came up.",
+        "A child leaned over the seat beside him, counting each ring. “Three, four, five, six…”",
+        "At six he stopped. I held my breath.",
+        "Ding.",
+        "Grandad propped his cane against his seat. “Better bring another jug. Ninety-three to go.”"
       ],
       "storyParagraphsZh": [
-        "铃响了两下，停了。陈遥看见几片湿纸叶紧贴在滤布上，水在布前越积越高，只有一小股流向磨坊。离手作展开门还有十分钟。她特意请外公坐在孩子们旁边，想让大家听听他做的木头磨坊。水车每转一圈，轴上的一小片木头就会碰一下铃。",
-        "她把滤布拿下来，换上厨房借来的粗网。她想给孩子们看小河会带来什么，刚才在模型的水里放了纸叶和干净的细砂。粗网兜住了纸叶，水又跑起来。她弯下腰刚要叫外公来看，一小撮砂子已经顺着斜槽滑到了轮叶边上。平时只有一点细砂，一块布就够了。今天再换一块新布，纸叶还会贴上去。",
-        "外公在第一排试了试椅子。陈遥拿来两壶水，装得一样满，每壶都放同样多的纸叶和细砂。第一壶只过一块干净的滤布。头几片叶子一贴上去，布底下的水就细了。她把粗网放在滤布前面，给第二壶也换上一块同样干净的布。叶子全留在网里，布上只落了砂，这一壶的水顺顺当当地过了斜槽。收摊前得多清一样东西，她找了个碟子，专门放清出来的湿叶子。",
-        "门开以后，一个小孩趴近了数：“一、二、三……”他数到六，外公竖起一根手指，示意他听下一声。"
+        "外公做了座巴掌大的木头磨坊，水车每转一圈，就有个小木片去碰一下铃。我把它借来参加学校的手作展，还特意在第一排靠过道的地方给外公留了把椅子。",
+        "“水够的话，敲一百下都没问题。”外公昨天还这么跟我说。",
+        "彩排时，叮，叮，没了。",
+        "我往模型小河里放了些纸叶和细砂，想让孩子们看看雨天河里会漂来什么。怕砂子磨坏水车，我在上游蒙了块滤布。现在叶子湿漉漉地贴在布上，水快漫出来了，底下却只淌下来一小股。",
+        "我跑去厨房借了个粗眼筛子，撤掉滤布，把筛子架上去。叶子兜住了，水也痛痛快快地往下淌。可那一撮细砂跑得比我还快，已经滑到轮子底下了。",
+        "我清掉轮子旁的砂。门口有人在收伞。外公领着头几个来看展的孩子进来了。",
+        "我提过两壶一样多的水，各放同样多的纸叶和砂。头一壶只用一块新滤布，果然又给糊住了。我换上一块同样干净的滤布，在它上游又架好筛子。第二壶水往下一倒，叶子留在筛子里，砂子躺在布上。布底下流出一股水，正好冲在小木轮上。",
+        "外公猛地抬起头。",
+        "旁边一个孩子趴在椅背上，跟着铃声数：“三，四，五，六……”",
+        "数到六，他忽然闭了嘴。我也屏住了气。",
+        "叮。",
+        "外公把拐杖往椅子边一靠。“再给我添壶水吧。还差九十三下呢。”"
       ],
       "conceptName": "Treatment train",
       "conceptNameZh": "处理工艺链",
       "explanationParagraphs": [
-        "A treatment train links stages that do different jobs. In the model, the coarse screen catches paper leaves first, and the cloth catches fine sand the screen lets through. The first stage changes what reaches the second, so leaves don’t cover the cloth as quickly."
+        "A treatment train passes material through a sequence of stages. In this model the strainer keeps leaves from blocking the cloth, so the cloth can catch fine sand."
       ],
       "explanationParagraphsZh": [
-        "把几种各有所长的处理单元接在一起，就是处理工艺链。在这个模型里，粗网先拦大纸叶，后面的滤布再拦下它能留住的细砂。粗网改变了到达滤布的东西，叶片就不会那么快糊在细布上。"
+        "处理工艺链让不同工序依次接手。这个模型里，筛子先拦纸叶，后面的滤布少了容易糊住它的湿叶子，还能拦下细砂。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "外公做的磨坊只响了两下。陈遥换了粗网，铃有望响起来，砂子却一路滑到了水车边。",
       "overall": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel.",
       "moduleZh": {
-        "intro": "先弄清楚水里有什么，以及各段能留下什么。",
-        "diagramTitle": "粗网怎样帮后面的滤布",
+        "intro": "一块布和一只筛子，谁放在前面？",
+        "diagramTitle": "跟着一壶水往下走",
         "diagramSteps": [
-          "看水里带来什么",
-          "只过细布",
-          "让水先过粗网",
-          "让滤布接着处理",
-          "照看两处留下来的东西"
+          "只用布",
+          "只用筛子",
+          "让筛子走在前面"
         ],
         "diagramStepNotes": [
-          "两壶水带来同样多的纸叶和细砂。",
-          "细布能留住细砂，纸叶贴上去却很快拖慢水流。",
-          "粗网拦住纸叶，细砂随水进入下一段。",
-          "细布主要接到砂子，示范中的水还能顺畅流向磨坊。",
-          "多了一层，就多一个要检查和清理的地方。"
+          "纸叶贴住滤布，水流变细。",
+          "叶子被拦住，砂子能穿过去。",
+          "上游留住叶子，下游的布拦住砂，水继续推着轮子。"
         ],
         "mapping": [
-          "粗网 → 前段先去除会堵住细布的大碎片。",
-          "滤布 → 后段处理粗网会放过去的细砂。",
-          "两壶水 → 在这个模型里，对照同样的来水如何影响滤布和水流。"
+          "只用布 → 纸叶贴住滤布，水流变细。",
+          "让筛子走在前面 → 上游留住叶子，下游的布拦住砂，水继续推着轮子。"
         ],
-        "boundary": "先粗后细适合故事里大小不同的固体。真实系统要按来水、流量和出水用途选工序。这个小模型只展示拦住部分固体，水流顺畅也只说明它还能推水车。",
-        "reflection": "艺术教室准备回用冲洗水来洗工具。粗网挡住了纸片，水里仍有很轻的细屑。你会先问清哪些情况，再判断粗网后面该接什么？"
+        "boundary": "这里只比较模型里两种固体的去向，无法据此判断水是否适合饮用。",
+        "reflection": "如果纸叶的数量翻倍，先观察哪道工序？"
       },
       "module": {
-        "intro": "Start by asking what the water carries and what each stage can catch.",
-        "diagramTitle": "How the coarse screen helps the cloth filter",
+        "intro": "What changes if the strainer goes first?",
+        "diagramTitle": "Follow a jug of water",
         "diagramSteps": [
-          "Check what comes in",
-          "Try the cloth alone",
-          "Send the water through the screen first",
-          "Let the cloth take the next stage",
-          "Clear away what each stage collects"
+          "Cloth alone",
+          "Strainer alone",
+          "Strainer before cloth"
         ],
         "diagramStepNotes": [
-          "Both jugs contain the same amounts of paper leaves and fine sand.",
-          "It can catch sand, but paper leaves stick to it and slow the flow.",
-          "The screen holds the leaves and lets the fine sand pass.",
-          "Mostly sand reaches the cloth. Water can still flow freely towards the model mill.",
-          "An extra stage adds another place to inspect and clean."
+          "Wet leaves block the flow.",
+          "Leaves stop, but sand gets through.",
+          "Leaves stay upstream, the cloth catches sand and the water turns the wheel."
         ],
         "mapping": [
-          "Coarse screen → The first stage takes out the larger pieces that can block the cloth.",
-          "Filter cloth → The next stage catches fine sand that passes the screen.",
-          "Two jugs → A comparison of how the same incoming mixture affects the cloth and water flow in this model."
+          "Cloth alone → Wet leaves block the flow.",
+          "Strainer before cloth → Leaves stay upstream, the cloth catches sand and the water turns the wheel."
         ],
-        "boundary": "Coarse before fine fits the mix of solid particles here. Real systems need stages suited to the incoming water, flow and intended use. The model shows how some solids are caught and whether enough water gets through to turn a wheel.",
-        "reflection": "An art room plans to reuse rinse water for washing tools. A screen has caught the paper scraps, but the water still carries lightweight flecks. What would you want to know before deciding what should come after the screen?"
+        "boundary": "This model tracks two solids. It cannot establish whether the water is safe to drink.",
+        "reflection": "If the number of leaves doubled, which stage would you watch first?"
       },
       "referencesZh": [
         {
@@ -1660,43 +1756,45 @@
       "fieldTitle": "Environmental protection technology",
       "fieldTitleZh": "环境保护技术",
       "mode": "mechanism-explainer",
-      "titleZh": "第十三面旗还在布上",
-      "summaryZh": "舞厅里要十二面旗。小姑娘问门外能不能也挂一面，可十二张纸样从桌头排到桌尾，布已经快用完了。",
+      "titleZh": "我把第十三面旗送给了门",
+      "summaryZh": "女儿说，舞厅里十二面旗，外头一面也没有。外公走错了门，谁去找他？",
       "storyParagraphsZh": [
-        "「旗子挂在里面，外头的人怎么知道是这扇门？」赵悦的小女儿隔着玻璃指了指舞厅。沈宜手边摆着十二张一样的三角纸样，今晚乐队头顶正好挂十二面旗。她答应看看布尾还能不能留下一块，给门口也做个记号。",
-        "沈宜照去年做法先把十二个尖对着窗。这样从桌头一路往下剪，剪完一面就能顺手叠上去。摆到第十二张，布尺正好指着三米。剩下的布可以留着下次用，可做一面门旗嫌短。赵悦去找装碎布的筐，说还是请收布的人多带一个袋子吧。",
-        "沈宜把布边卷回来时，一张纸样从桌上转了半圈。尖头刚好进了旁边两个纸样中间的空当。这匹素蓝布顺着两个方向摸起来都一样。她把隔一个的纸样转过去，一个一个挪，给缝边留出位置。布宽没变，纸样还是那十二张。这回布尺只走到两米四。省下来的六十厘米还是全幅的，够做一面门旗。",
-        "重新排纸样多花了一会儿。两人剪完，先把十二面一样大的旗送进舞厅。赵悦把留下的碎布放进原来的筐，等人来收。沈宜另从桌边那整段布上剪了一面大的，让小姑娘自己拿去挑地方。晚上，乐队还在试音，玻璃门上已经有一面蓝旗在往来的人头顶飘。"
+        "女儿趴在舞厅的玻璃门上，鼻尖都挤白了。她退两步，左右看看，又趴到隔壁那扇玻璃门上去。",
+        "“妈，你还记得外公上回在哪儿听完的音乐会吗？”",
+        "我当然记得。他走错了门，坐在隔壁听人家讲了半场血压，还以为那是我们请来的报幕员。",
+        "今晚又是女儿演出。我负责做乐队头顶那十二面蓝旗。女儿想在门外也挂一面，我把那卷蓝布摊开给她看。十二张三角纸样都算上了缝边，尖尖一律朝窗，排到最后一张刚好三米。我在布边用粉笔点了个记号。十二个尖尖之间倒是有好些三角形的空当，卷尾剩的那截却比她的手还短。",
+        "“碎布拼拼呢？”她去拎装边角料的袋子。",
+        "我正准备下剪子，她回来时胳膊扫过桌角，一张纸样转了半圈。尖尖正好钻进旁边两张之间那块空布里。",
+        "我把剪刀搁下，拿起蓝布顺着两个方向各看了一眼。素色的，顺着摸倒着摸都一样。索性隔一张转过来一张，边挨着边，谁也没压着谁。还是十二面，一面也没缩小，最后一剪却落在两米四的地方。",
+        "从最后一张纸样到刚才的粉笔点，空出一整段蓝布。女儿拿手去比这六十厘米。这一回，她得把两只手都伸开。",
+        "边角料照旧装袋送去回收。我从那一整段蓝布上又裁了一面大旗。女儿把它举到玻璃门边，让我贴在她刚才趴过的位置。",
+        "乐队刚开始试音，我爸就推门进来了。",
+        "“这回我没走错吧？”他说，“血压计我可没带。”"
       ],
       "overallZh": "舞厅里要十二面旗。小姑娘问门外能不能也挂一面，可十二张纸样从桌头排到桌尾，布已经快用完了。",
       "conceptNameZh": "源头控制",
       "explanationParagraphsZh": [
-        "源头控制要在废物产生之前改变做法。沈宜在同样宽的布上重排十二张纸样，给同样的十二面旗少划出六十厘米。六十厘米留成整幅布，能做另一面旗。把已经剪下的碎料送去回收，是后面另一件有用的事。"
+        "源头控制在废料产生前改变做法。同样宽的布，同样十二面旗，把尖角排进空隙，能多留六十厘米整布。裁完再回收碎料是另一件事。"
       ],
       "moduleZh": {
-        "intro": "先固定要做成的东西，再看哪里本来会成为碎料。",
-        "diagramTitle": "一截整布怎样省下来",
+        "intro": "第十三面旗是从哪里省出来的？",
+        "diagramTitle": "下剪子之前",
         "diagramSteps": [
-          "固定十二面旗的要求",
-          "看原来怎么排",
-          "先重排，再动剪刀",
-          "把整幅布留给下一件事",
-          "剩下的碎料照旧处理"
+          "原排法",
+          "倒转一半",
+          "同样十二面"
         ],
         "diagramStepNotes": [
-          "用同一匹布、同样的纸样和缝边。",
-          "旗尖朝同一方向，裁十二面要用三米。",
-          "纸样转半圈，旗尖能伸进相邻纸样之间，用布缩到两米四。",
-          "在这十二面旗的用料之外，多留出全幅的六十厘米。",
-          "筐里还有碎布，仍交给原来收布的人。"
+          "十二张纸样尖头同向，用布三米。",
+          "素布可以掉头，三角形交错，缝边仍保留。",
+          "只用两米四，多留的整布又能做旗。"
         ],
         "mapping": [
-          "把旗尖错开 → 在剪裁前改变用料方式。",
-          "同样的十二面旗 → 判断用料是否真的减少的共同结果。",
-          "收碎布的人 → 处理已经产生的废料。"
+          "原排法 → 十二张纸样尖头同向，用布三米。",
+          "同样十二面 → 只用两米四，多留的整布又能做旗。"
         ],
-        "boundary": "这个比较限于用料和布料边角。换成有绒向、正反图案或异向强度不同的布，先检查倒过来的旗是否仍满足要求。实际改进还要留意排版时间和其他用料。",
-        "reflection": "食品店每周包同样数量的点心，发现有些盒子大到必须填一圈纸。换合身的盒子和给顾客多设一个废纸箱分别改变了哪件事？比较时还要核对什么？"
+        "boundary": "遇到有方向的花纹或绒面，倒转后可能不合要求。还要考虑重新排布花的时间。",
+        "reflection": "裁带字的旗子，怎样判断这个排法还能不能用？"
       },
       "referencesZh": [
         {
@@ -1712,43 +1810,45 @@
           "use": "支持使用按单位产品调整的指标区分工艺改进与产量变化，并强调测量假设和边界。本篇因此固定100张合格标签作为共同产出；示例数字为虚构教学值，不来自该EPA文件。"
         }
       ],
-      "title": "The Thirteenth Pennant",
-      "summary": "The band needs twelve pennants. A girl asks for another flag to mark the entrance, just as the twelve patterns reach almost to the end of the cloth.",
+      "title": "Flag Number Thirteen",
+      "summary": "My daughter counted twelve flags inside the hall and none outside. Who was going to find Grandad if he wandered into the wrong room again?",
       "storyParagraphs": [
-        "“If the flags are inside, how will people know to use this door?” Ruth’s daughter pointed through the glass at the hall. On Lena’s table lay twelve identical paper triangles. The band needed twelve flags overhead that evening. Lena promised to see whether there’d be enough fabric left for a sign by the door.",
-        "She set all twelve points facing the window, as she had the previous year. Then she could cut her way down the table and stack each flag as it came free. At number twelve, the tape measure reached three metres. The cloth at the end could go back on the shelf, but there wasn’t enough for a flag above the door. Ruth went to fetch the offcuts basket. Maybe the volunteer who collected them should bring another bag.",
-        "As Lena rolled the edge of the cloth back, one paper pattern turned halfway around. Its point settled in the gap between two others. The plain blue cloth felt the same whichever way she ran her hand along it. She turned every other pattern and nudged them into place, leaving room for the seams. Same width of cloth, same twelve patterns. This time the tape stopped at two metres forty. The extra sixty centimetres ran the full width of the cloth. That was enough for a flag over the door.",
-        "It took longer to lay out the patterns. When the cutting was done, they sent twelve matching pennants into the hall. Ruth put the offcuts in the usual basket for collection. Lena cut a separate flag from the unbroken length of cloth and let the girl find a spot for it. The band was still tuning up when the blue flag went up over the glass door."
+        "My daughter pressed her nose flat against the glass door of the hall. She stepped back, looked both ways and tried the glass door next door.",
+        "“Mom, remember where Grandad spent the first half of our last concert?”",
+        "I did. Next door, halfway through a talk on blood pressure. He’d thought the speaker was introducing the band.",
+        "She was playing again tonight. I was making twelve blue flags to hang over the band. She wanted one outside too. I unrolled the cloth and showed her my twelve paper triangles, seam allowances included, every point facing the window. Three meters to the far edge of the last one. I marked that spot in chalk. There were plenty of triangular gaps between the points, but the bit at the end of the roll was shorter than her hand.",
+        "“Could we sew scraps together?” She went to get the bag of offcuts.",
+        "I’d just picked up my scissors when her elbow brushed the table. One pattern spun halfway round. Its tip slipped into the space between two others.",
+        "I put the scissors down and ran my hand both ways over the plain blue cloth. It felt the same in either direction. I turned every second triangle around, edges meeting without overlapping. Twelve flags, just as big. My last cut now fell at two meters forty.",
+        "Between the last pattern and the chalk mark lay a whole strip of blue. My daughter measured those sixty centimeters with her hands. This time she had to spread both arms.",
+        "The scraps still went for recycling. I cut one big flag from that whole strip of blue. She held it up to the glass and had me fasten it right where her nose had been.",
+        "The band had barely started tuning when Dad pushed the door open.",
+        "“Right place this time?” he asked. “I didn’t bring my blood pressure cuff.”"
       ],
       "overall": "The band needs twelve pennants. A girl asks for another flag to mark the entrance, just as the twelve patterns reach almost to the end of the cloth.",
       "conceptName": "Source control",
       "explanationParagraphs": [
-        "Source control changes how work is done before waste is made. Lena rearranges the same twelve patterns across the same width of cloth. The twelve pennants need sixty centimetres less, leaving that length intact for another flag. Sending scraps to a collector is still useful once they’ve been cut."
+        "Source reduction changes a process before waste is created. The same twelve flags on the same width of cloth leave sixty extra centimeters intact when the points fit into the gaps. Recycling scraps happens later."
       ],
       "module": {
-        "intro": "Keep the finished work the same and look for the material that would become scrap.",
-        "diagramTitle": "How to leave a usable length of cloth",
+        "intro": "Where did the thirteenth flag come from?",
+        "diagramTitle": "Before the first cut",
         "diagramSteps": [
-          "Keep the finished pennants the same",
-          "Lay the patterns out the old way",
-          "Rearrange them before cutting",
-          "Save the uncut piece",
-          "Collect the remaining offcuts"
+          "All points alike",
+          "Alternate the points",
+          "Keep all twelve"
         ],
         "diagramStepNotes": [
-          "Use the same fabric, patterns and seam allowances for all twelve.",
-          "With every point facing the same way, the twelve take up three metres.",
-          "Turning every other pattern brings the points into neighbouring gaps. The layout now takes up 2.4 metres.",
-          "The new layout leaves sixty extra centimetres at the full width of the cloth, outside the fabric used for the twelve.",
-          "The scraps that remain still go to the usual collector."
+          "The original layout takes three meters.",
+          "The plain cloth works both ways. Seam allowances remain intact.",
+          "They fit in 2.4 meters, leaving a whole strip for another flag."
         ],
         "mapping": [
-          "Nesting the points → Changing how much material is needed before cutting.",
-          "The same twelve pennants → A common output for comparing fabric use.",
-          "The scrap collector → Handling waste after it has been produced."
+          "All points alike → The original layout takes three meters.",
+          "Keep all twelve → They fit in 2.4 meters, leaving a whole strip for another flag."
         ],
-        "boundary": "This comparison follows fabric use and fabric scraps. For cloth with a directional pile, print or strength, check that rotated pieces still meet the requirements. A real decision also has to account for layout time and other materials.",
-        "reflection": "A bakery packs the same number of pastries each week and finds its boxes need a ring of paper to fill the extra space. What changes if it uses boxes that fit? What changes if it gives customers another paper recycling bin? What else should it check when making the comparison?"
+        "boundary": "Directional prints or nap may rule out turning the pieces. Rearrangement also takes time.",
+        "reflection": "How would you check whether this works on cloth printed with words?"
       },
       "references": [
         {
@@ -1788,43 +1888,45 @@
       "fieldTitle": "Environmental protection technology",
       "fieldTitleZh": "环境保护技术",
       "mode": "mechanism-explainer",
-      "titleZh": "雪街从哪扇门走",
-      "summaryZh": "同一条雪街要在四个礼堂上台。杜佳已经有了两个数，走到装货口，又发现一个能改变结果的空位。",
+      "titleZh": "借你车上一个位置，装点雪",
+      "summaryZh": "我差点放弃那条布做的雪街。幸好，司机提醒我还有一架假钢琴要搬。",
       "storyParagraphsZh": [
-        "排练散场，演员刚走，杜佳就得决定台上的雪街跟不跟他们走。剧团下个月要去四个礼堂演这出戏。到一个地方印一张纸景，只需在当地等它送来，拆下来就进回收。做一挂能跟车走的布景，也能在四个台上遮住同样大的一面墙，观众看见的是同一条雪街。",
-        "剧团想知道，把这条街摆上四次台，哪种办法造成的气候影响更小。杜佳把各种温室气体的影响折成同一个数，用公斤二氧化碳当量来算。纸景算上用料、制作、送到礼堂和回收处置，估计每场是 3 公斤，四场就是 12。布景只做一挂，用料、制作和最后的处置估计是 6 公斤，每一场另算运送。单独叫车的话，每场估计要再添 2 公斤，四场合起来是 14。",
-        "杜佳把后台的样布卷起来，走到装货口。剧团的道具车还没开。用哪种布景，这辆车都要跑这四趟。司机看了一眼卷起来的布，说最里边还空着一条，得把两箱道具换个位置。他们对了四个地址，确定不用绕路。杜佳重新估计了道具车多载一挂布景增加的排放，每场约半公斤。四场的运送加起来是 2 公斤，再加布景那 6 公斤，总数是 8。她给布景留了那个位置。",
-        "第一场结束以后，最后一个走的演员还在门口抖鞋，司机已经来找那条雪街了。"
+        "排练完，演员都走了，我还在台上给屋顶添雪。一条铺满雪的街，光画这张设计稿就用了我三个晚上。下个月剧团要去四个礼堂巡演，我得决定是让每个地方各印一张纸景，还是把雪街印在布上，卷起来带着走。",
+        "两种都能给四场戏铺满同样大的一面墙，观众看不出分别。团长说，选温室气体排放少的那个。我一听就选布。四张纸景，演一次就拆下来送去回收，多可惜。",
+        "真算起来，我还替布景捏了把汗。",
+        "我们把不同温室气体的影响都折成公斤二氧化碳当量。纸景从用料、印制、送到礼堂到最后回收处理，估下来每张三公斤。四场合计十二公斤。",
+        "布景只做一张，连用料、制作和最后的处置算六公斤。可要是另叫一辆车运布景，光这四趟就得再添八公斤。一共十四公斤，比纸景还多。",
+        "我抱着跟正式布景一样大的样布卷去找司机，想问问他，能不能再少跑一趟。",
+        "“我四个礼堂都得去呀。你们那架假钢琴，打算让谁背过去？”",
+        "他跳上道具车，把两个箱子挪到一边，地板上空出一道长条。我把布卷放下去，刚刚好。",
+        "我们对了四个地址，用纸景还是布景，道具车都要跑这四趟，一步也不用绕。车反正要走，多载这卷布，每趟多烧的那点油，折下来约半公斤。四趟两公斤，加上做布景和处理它的六公斤，总共八公斤。",
+        "第一场散了，我正卷起那条街，司机就来敲后台的门。",
+        "“雪呢？我的钢琴还等着它上车呢。”"
       ],
       "overallZh": "同一条雪街要在四个礼堂上台。杜佳已经有了两个数，走到装货口，又发现一个能改变结果的空位。",
       "conceptNameZh": "生命周期评价",
       "explanationParagraphsZh": [
-        "生命周期评价先说明要比较的服务，再追踪为提供这项服务而发生的生产、运输、使用和最终处置等过程。剧团只估了一项气候影响。纸景四场合计 12 公斤二氧化碳当量。布景固定部分是 6 公斤，专车方案加 8 公斤，共 14；随原有道具车运送加 2 公斤，共 8。选择随实际运输条件而变。"
+        "生命周期评价把同样的服务放在一起比较，追踪从生产到最终处置的影响。四场相同的雪景，按这里的气候影响估算，布景用专车时高于纸景，搭道具车时却低于纸景。"
       ],
       "moduleZh": {
-        "intro": "先确认两个方案在做同一件事，再比较为了做成这件事各用了什么。",
-        "diagramTitle": "同一条雪街上四次台的账",
+        "intro": "给雪景换辆车，结论会变吗？",
+        "diagramTitle": "四场戏的温室气体排放估计",
         "diagramSteps": [
-          "把比较单位定下来",
-          "沿两种布景的路往前后查",
-          "先算专车方案",
-          "把新的运输条件算进去",
-          "按眼下的条件作选择"
+          "纸景",
+          "布景用专车",
+          "布景搭道具车"
         ],
         "diagramStepNotes": [
-          "在四场戏中遮住同样大的墙，让观众看到同样的雪街。",
-          "纸景四张，每张包括用料、印刷、运送和回收处置。布景一挂，包括用料、制作、运送和最终处置。",
-          "纸景四场 4 × 3 = 12，布景 6 + 4 × 2 = 14，单位都是公斤二氧化碳当量。",
-          "道具车本来就跑四趟，不用绕路，额外载重估成每场 0.5，布景变成 6 + 4 × 0.5 = 8。",
-          "这四场能共用道具车，按这组气候估算选布景。车程或使用次数变了，就重新算。"
+          "每场3公斤二氧化碳当量，四场共12公斤。",
+          "制作和处置共6公斤，运输再加8公斤，共14公斤。",
+          "原本就走同一路线，多载布景增加2公斤，共8公斤。"
         ],
         "mapping": [
-          "四场戏里同样的雪街 → 比较两种方案的功能单位。",
-          "从原料算到最后处置 → 划定要追踪哪些环节。",
-          "两种运法 → 检查同一个假设的变化能否改变结果。"
+          "纸景 → 每场3公斤二氧化碳当量，四场共12公斤。",
+          "布景搭道具车 → 原本就走同一路线，多载布景增加2公斤，共8公斤。"
         ],
-        "boundary": "数字是故事里的估算，只比较一种气候影响。实际结论取决于运输路线、布景能用多久、回收去向以及采用的数据。其他环境影响要另行衡量。",
-        "reflection": "学校要让同一群学生借用三天运动服，考虑借洗后重复使用或为每个人新买一套。怎样让两个方案的任务一样？哪项有关清洗或回收的变化可能扭转比较？"
+        "boundary": "这是简化的气候影响估算。路线、寿命和处置方式会改变结果，用水等其他影响要另算。",
+        "reflection": "若加演两场，哪些数字能沿用，哪些需要再估？"
       },
       "referencesZh": [
         {
@@ -1846,43 +1948,46 @@
           "use": "支持区分可涵盖多个环境影响类别的LCA与只关注温室气体的碳足迹范围，并支持在目标与范围阶段确定功能单位和系统边界；本篇只借用这些一般概念，不套用氢专题方法或数据。"
         }
       ],
-      "title": "How the Snowy Street Got to the Show",
-      "summary": "A snowy street has to appear in four halls. Tess has two estimates until she spots a space at the loading door that could change the result.",
+      "title": "Room for a Little Snow",
+      "summary": "I nearly gave up on the cloth backdrop. Then our driver reminded me about a fake piano.",
       "storyParagraphs": [
-        "The cast went home after rehearsal. Tess still had to decide whether the snowy street onstage would travel with them. The company was playing four halls the following month. They could have a paper backdrop printed locally for each show and send it for recycling when it came down. Or they could take a cloth backdrop that would cover the same amount of wall in each hall. The audience would see the same snowy street either way.",
-        "The company wanted to know which plan would have a smaller effect on the climate over the four shows. Tess used kilograms of carbon dioxide equivalent so she could count the effects of different greenhouse gases together. The paper came to an estimated three kilograms per show for materials, printing, delivery and recycling. That was twelve for four shows. The cloth would be made once. Its materials, production and disposal came to an estimated six kilograms, with transport extra for each show. A separate vehicle would add an estimated two kilograms each time. That brought the cloth total to fourteen.",
-        "Tess rolled up the sample from backstage and walked to the loading door. The company van was still there. It would make all four trips whichever backdrop they chose. The driver took one look at the roll. There was a strip of space at the back if he moved two boxes. They checked the four addresses. There’d be no need for a detour. Tess estimated how much carrying the extra load would add to the van’s emissions, about half a kilogram per show. Transport for four shows came to two kilograms. With the other six, that made eight. She reserved the space in the van.",
-        "At the end of the first show the last actor was still shaking out a shoe by the door when the driver came looking for the snowy street."
+        "Rehearsal was over. The actors had gone home. I was still onstage putting snow on rooftops. The design for that one snowy street had taken me three evenings.",
+        "Next month we’d take the show to four halls. Should we print the street on paper locally each time, or print it once on cloth and take it with us?",
+        "Both would fill the same stretch of wall at all four shows and look identical to the audience. The director wanted the one with lower greenhouse gas emissions. Cloth, I said straight away. Four paper backdrops, each pulled down and sent for recycling after one show. What a waste.",
+        "Then I did the sums. It was touch and go for cloth.",
+        "We put the climate effects of different gases into one unit, kilograms of carbon dioxide equivalent. Our estimate for materials, printing, delivery and recycling came to three kilos per paper backdrop. Twelve kilos for all four shows.",
+        "Making and disposing of a single cloth backdrop came to six kilos. A dedicated van added an estimated eight for the four trips. Fourteen kilos in all, more than paper.",
+        "I took a roll of sample fabric the size of the real thing to our driver. Could he skip a trip?",
+        "“I’m going to all four halls. Who’s going to carry that fake piano on their back?”",
+        "He hopped into the props van and shifted two boxes. A long strip of floor opened up. My roll fit perfectly.",
+        "We checked the four addresses. Paper or cloth, the props van was making those four trips. No detours. The extra fuel for the weight came to about half a kilo of emissions per trip. Two for all four trips. Add six for the cloth itself and we were down to eight.",
+        "After the first show I was rolling up the street when the driver knocked.",
+        "“Where’s my snow? The piano’s waiting.”"
       ],
       "overall": "A snowy street has to appear in four halls. Tess has two estimates until she spots a space at the loading door that could change the result.",
       "conceptName": "Life-cycle assessment",
       "explanationParagraphs": [
-        "Life-cycle assessment starts by defining the service being compared, then follows the activities needed to provide it, including production, transport, use and what happens at the end. The theatre estimates one climate impact. Paper comes to 12 kilograms of carbon dioxide equivalent. Cloth has a fixed estimate of 6 and adds 8 for separate transport, making 14. Travel with the existing props adds just 2, making 8. The comparison changes with the transport plan."
+        "Life cycle assessment compares equivalent services and traces impacts from production through final disposal. For four identical stage settings, the climate estimate puts cloth above paper with a dedicated van and below paper in the props van."
       ],
       "module": {
-        "intro": "Agree on what both options must deliver, then follow everything each needs to deliver it.",
-        "diagramTitle": "The climate estimate for four snowy streets onstage",
+        "intro": "Can a different ride change the verdict?",
+        "diagramTitle": "Estimated emissions for four shows",
         "diagramSteps": [
-          "Define the service for comparison",
-          "Follow both backdrops through their lives",
-          "Start with a separate vehicle",
-          "Account for a change in transport",
-          "Choose for the conditions at hand"
+          "Paper",
+          "Cloth with its own van",
+          "Cloth with the props"
         ],
         "diagramStepNotes": [
-          "Cover the same amount of wall and show the audience the same snowy street at all four performances.",
-          "Make, ship and recycle four paper backdrops. Make one cloth backdrop, move it between shows and deal with it at the end.",
-          "Paper totals 4 × 3 = 12 and cloth totals 6 + 4 × 2 = 14, in kilograms of carbon dioxide equivalent.",
-          "The props van already makes the four trips without a detour. The extra load adds an estimated 0.5 per show, so cloth totals 6 + 4 × 0.5 = 8.",
-          "With space in the van, the cloth has the smaller estimated climate impact for this run. Recalculate if the trips or number of uses change."
+          "Three kilograms of carbon dioxide equivalent per show makes twelve.",
+          "Six for making and disposal plus eight for transport makes fourteen.",
+          "Two extra on existing routes plus six makes eight."
         ],
         "mapping": [
-          "The same snowy street onstage four times → The functional unit shared by the two options.",
-          "From materials through disposal → The stages included in the comparison.",
-          "Two transport plans → A check of whether changing one assumption changes the result."
+          "Paper → Three kilograms of carbon dioxide equivalent per show makes twelve.",
+          "Cloth with the props → Two extra on existing routes plus six makes eight."
         ],
-        "boundary": "The figures are fictional estimates for one climate measure. Real comparisons depend on actual routes, the backdrop’s lifetime, what happens to it at the end and the data used. Other environmental impacts need their own assessment.",
-        "reflection": "A school needs to provide sports kit for the same group of students for three days. It can borrow and launder used kits or buy each student a new one. How could it make the service comparable? What change in washing or end-of-life handling might change the result?"
+        "boundary": "These are simplified climate estimates. Routes, useful life and disposal matter. Other impacts such as water use need separate assessment.",
+        "reflection": "If the tour adds two shows, what needs a new estimate?"
       },
       "references": [
         {

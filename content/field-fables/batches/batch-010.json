@@ -8,83 +8,85 @@
       "fieldCode": "0713",
       "fieldTitle": "Electricity and energy",
       "fieldTitleZh": "电力与能源",
-      "title": "The Arrow Turned Around",
-      "titleZh": "箭头掉了个头",
-      "summary": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
-      "summaryZh": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。",
+      "title": "The Lights Stayed On. My Sign Came Down.",
+      "titleZh": "灯还亮着，牌子先撤了",
+      "summary": "I made a sign for the arena at our university open day. Five minutes into rehearsal I wanted to take it down.",
+      "summaryZh": "大学开放日，我在体育馆门口做了块牌子。彩排刚开始，我就想把它撕下来。",
       "storyParagraphs": [
-        "“Why’s that arrow pointing in?” Grace still had a strip of tape stuck to her thumb. She’d come to put up a sign for university open day. The sign said tonight’s stage lights were running on power from the roof. On the hall’s energy display, an arrow pointed from the public grid into the university.",
-        "At lunchtime, Grace had brought a group of visitors past this screen. The rooftop panels were making more power than the buildings needed. The extra went out onto the grid, and the arrow had pointed out. The forecast for the whole day showed enough solar energy to cover the university’s use. “I made the sign after that tour,” Grace said.",
-        "The dress rehearsal started. Through the glass she saw the stage light up as a cloud passed over the roof. Mia, the campus energy manager, called up the readings. The buildings needed 70 kilowatts at that moment, and output from the roof had fallen to 40. The arrow into the university showed the other 30 kilowatts coming in from the grid. The stage stayed lit. Grace put the sign down.",
-        "A radio crackled. The grounds team wanted to test the fountain pumps before the show. Mia checked that the test could wait. The pumps would have added 10 kilowatts at the same time as the stage lights, and the grid would have had to supply those too at the current solar output. The team tested the fountain once rehearsal ended and the stage lights went off.",
-        "Grace turned her sign over and wrote on the blank side. “Which way is the arrow pointing now?” A boy waiting for the doors to open stood on tiptoe to check."
+        "“Tonight the arena lights come on without our campus buying a single unit of grid electricity.”",
+        "My words. At noon I’d taken a group of kids to see the ice sculptures and then the solar panels. The forecast put our solar generation for the day at enough to cover a whole day’s campus use. The battery still held some of the power we’d made at noon. I thought I could afford to make a bold claim.",
+        "Early that evening the arena lights blazed on for rehearsal just as a cloud wiped every shadow off the field. A boy tugged at my sleeve and pointed to the lobby display. “Why’s the arrow pointing in?”",
+        "At noon I’d explained how the arrow pointed out when we sent spare power to the grid. Now it pointed straight to us.",
+        "I went to Sam, who was on duty. Campus demand was seventy kilowatts. The roof was giving us forty. “There’s charge in the battery. Can’t it give us more?”",
+        "“It’s already giving us ten kilowatts. That’s as fast as it can go.”",
+        "Twenty short. The light over the door hadn’t so much as flickered. The city grid was supplying the missing twenty.",
+        "A call came in about starting the cooling cycle for the ice sculptures in the cold room. The exhibit manager checked the temperature. Still within range. It could wait a few minutes. We still needed twenty kilowatts from the grid, but at least we wouldn’t be adding the cooling load just then. We let the cooling start when the cloud lifted and solar output picked up.",
+        "I turned my sign over and asked the boy what to write.",
+        "He took the pen. “Guess which way the arrow points.” As our first visitors came in under the light, he was out in front holding my sign."
       ],
       "storyParagraphsZh": [
-        "“这箭头怎么朝里了？”周怡拇指上还粘着一截胶带。她准备给大学开放日的晚场演出贴张牌子，上面写着今晚照亮舞台的是屋顶发的电。大厅那块看用电的屏上，一个箭头正从公共电网指向学校。",
-        "中午，周怡刚带一队参观的人看过这块屏。屋顶太阳能板发的电超过了当时校园用的，多出来的电送进公共电网，箭头是朝外的。按预测，屋顶发的电加起来也够学校一天的用量。“我就是带完那一队才做的牌子。”她说。",
-        "彩排开始了。隔着玻璃，她看见舞台灯一起亮起来，屋顶上却飘过一朵云。负责校园用电的沈青调出读数。校园这会儿要用 70 千瓦，太阳能板的输出降到了 40 千瓦，差的 30 千瓦正从公共电网送进来。舞台上的灯一直亮着。周怡放下了牌子。",
-        "对讲机响了，园林组问能不能试一下院里的喷泉泵。沈青确认晚点试也行。泵要是这时候开，会在舞台灯亮着时再添 10 千瓦。照眼下屋顶的出力，这 10 千瓦也得从电网取。等彩排结束，舞台灯熄了，园林组才开喷泉。",
-        "周怡把牌子翻了个面，在空白处写了一句：“现在箭头朝哪儿？”门口等开场的小男孩踮起脚，往屏上看。"
+        "“今晚开场灯，学校一度电也不用从外面买。”",
+        "这句是我写的。中午我领着一群孩子逛完冰雕展，又去看屋顶的太阳能板，按当天的预报，发出来的电加起来够全校用一天。学校的电池里还存着中午屋顶发的电，我想，这回总能把牌子写得响亮点。",
+        "傍晚，彩排一开始，场灯齐刷刷地亮起来。偏在这时候，一朵云把操场的影子全收走了。一个小男孩扯扯我，指着大厅屏幕：“姐姐，那个箭头怎么朝里了？”",
+        "中午我才教过他，学校有多余的电送出去，箭头就朝外。现在，箭头从城市电网一直指到我们脚底下。",
+        "我去找值班的沈老师。校园这会儿要七十千瓦，屋顶只出四十。“电池里还有啊，叫它多送点呢？”",
+        "“它已经在出力了。你看，十千瓦，再快就不行了。”",
+        "还差二十千瓦。门上那盏灯连闪都没闪一下，电网正好补上了这二十。",
+        "这时有人打电话来，问装冰雕的小冷库要不要按原计划启动制冷。展览负责人看了温度，说仍在展品允许的范围内，晚几分钟也行。眼下还得向电网要那二十千瓦，好在不用再加上冷库这份。等云散开，屋顶出力回来了，才让冷库开起来。",
+        "我把牌子翻了个面，问小男孩，背面写什么好。",
+        "他拿起笔，写下“猜猜箭头朝哪儿”。第一拨客人从门灯底下走过时，他举着我的牌子站在最前头。"
       ],
       "conceptName": "Grid balancing",
       "conceptNameZh": "电网平衡",
       "explanationParagraphs": [
-        "Grid balancing means keeping power supply and demand close at each moment. A kilowatt (kW) measures the rate of supply or use. A kilowatt-hour (kWh) measures how much energy is supplied or used over time. During rehearsal the university draws 70 kW, the rooftop panels supply 40 kW, and the connected public grid supplies the remaining 30 kW. The midday export and the rehearsal import happen at different times.",
-        "Changing how much power is supplied or shifting when people use it can help match supply and demand. Moving the fountain test takes a 10 kW load out of rehearsal. The pumps still need electricity later. Across the wider grid, supply and demand change as well and the system continually works to keep them in balance."
+        "Grid balancing matches supply and demand for power at each moment. A whole day’s solar output may look sufficient while evening power falls short. A battery with charge still has a limit on how fast it can deliver."
       ],
       "explanationParagraphsZh": [
-        "电网平衡关心的是每一刻供电功率和用电功率能否相配。千瓦（kW）说的是这一刻供电或用电有多快，千瓦时（kWh）把一段时间的用电量加起来。彩排那一刻学校要用 70 kW，屋顶供出 40 kW，接通的公共电网就供了余下的 30 kW。中午送出的电和这时取进的电发生在不同时段。",
-        "调整供给和调整用电时间都能帮助匹配。推迟喷泉试水移开了彩排时的一项 10 kW 负荷，泵稍后仍会用电。公共电网范围更大，系统还要随时平衡整个相连区域的供需。"
+        "电网平衡要求每一刻供电和用电的功率相配。全天发电量够用，不保证傍晚那一刻也够。电池里有存电，还要看它此刻最多能送出多少。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "周怡正要挂起开放日的牌子，说舞台用的是屋顶发的电。大厅里，电力流向的箭头却转了个方向。",
       "overall": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
       "moduleZh": {
-        "intro": "先看一天的总电量，再把目光移到彩排那一刻。",
-        "diagramTitle": "电力流向的箭头为什么转了",
+        "intro": "箭头什么时候会掉头？",
+        "diagramTitle": "彩排时，校园要70千瓦",
         "diagramSteps": [
-          "中午屋顶发的电多",
-          "彩排时用电升、光伏降",
-          "电网补进差额",
-          "喷泉改在彩排后测试"
+          "屋顶",
+          "电池",
+          "公共电网"
         ],
         "diagramStepNotes": [
-          "学校用不完的电送进公共电网，箭头朝外。",
-          "学校这时用 70 kW，屋顶只能供出 40 kW。",
-          "差的 30 kW 由公共电网供应，箭头朝里。",
-          "避开灯亮着的时段少叠加 10 kW，试水之后照常进行。"
+          "云过去时，太阳能板只供40千瓦。",
+          "存电还有，输出已经到10千瓦上限。",
+          "补足余下20千瓦。冷库晚些启动，避开这次同时用电。"
         ],
         "mapping": [
-          "全天的发电和用电预测 → 一段时间的总电量。",
-          "彩排时屏幕上的数 → 同一时刻各自的功率。",
-          "改试水的时间 → 挪开一项刚好会叠加的需求。"
+          "屋顶 → 云过去时，太阳能板只供40千瓦。",
+          "公共电网 → 补足余下20千瓦。冷库晚些启动，避开这次同时用电。"
         ],
-        "boundary": "这里的流向看的是校园与公共电网之间的交换。公共电网能承担这次差额，要有可用的供电和输送能力。移开用电高峰可以让某时刻少取电，全天用电量是否减少要另算。",
-        "reflection": "一座有屋顶太阳能的展馆在午间用电 45 kW、发电 60 kW。入场时用电仍是 45 kW，发电降到 25 kW。两次箭头各朝哪儿、功率是多少？"
+        "boundary": "千瓦是功率，千瓦时是电量。推迟一次用电未必减少全天用电量，电网补足差额也要有余力。",
+        "reflection": "中午发电有富余，想留给晚场，除了电池容量还得看什么？"
       },
       "module": {
-        "intro": "Start with the total energy for the day, then look at what happens during rehearsal.",
-        "diagramTitle": "Why the arrow turns",
+        "intro": "When does the arrow turn?",
+        "diagramTitle": "Campus demand at rehearsal is 70 kW",
         "diagramSteps": [
-          "Export solar power at noon",
-          "Demand rises as solar output falls",
-          "Import the difference",
-          "Move the fountain test"
+          "Solar roof",
+          "Battery",
+          "Grid"
         ],
         "diagramStepNotes": [
-          "The rooftop system supplies more power than the buildings need. The extra flows out to the public grid.",
-          "During rehearsal the buildings draw 70 kW and the panels supply 40 kW.",
-          "The grid supplies 30 kW. The arrow now points in.",
-          "Moving the test removes a 10 kW load from rehearsal. The fountains can still be tested later."
+          "Cloud cover cuts output to 40 kW.",
+          "Charge remains, but output is already at its 10 kW limit.",
+          "The grid supplies 20 kW. Cooling starts later, avoiding an extra simultaneous load."
         ],
         "mapping": [
-          "Forecast for the whole day → Total energy over a period.",
-          "Readings during rehearsal → Power at that moment.",
-          "Moving the fountain test → Shifting demand to another time."
+          "Solar roof → Cloud cover cuts output to 40 kW.",
+          "Grid → The grid supplies 20 kW. Cooling starts later, avoiding an extra simultaneous load."
         ],
-        "boundary": "The arrow shows the power exchanged between the university and the public grid. Imports at the time of rehearsal depend on available supply and room on the network. A shift in the timing of demand can reduce imports at one moment. The effect on total energy use depends on what happens over the day.",
-        "reflection": "At noon an exhibition hall draws 45 kW and the roof produces 60 kW. At opening time demand is still 45 kW, and rooftop output has dropped to 25 kW. Which way does power flow at each time, and how much?"
+        "boundary": "Kilowatts measure power, kilowatt-hours measure energy. Delaying use may leave daily energy unchanged. Grid support also needs available capacity.",
+        "reflection": "To use midday solar energy at an evening event, what matters besides storage capacity?"
       },
       "referencesZh": [
         {
@@ -136,61 +138,64 @@
       "fieldCode": "0713",
       "fieldTitle": "Electricity and energy",
       "fieldTitleZh": "电力与能源",
-      "title": "The Towel That Couldn't Go Upstairs",
-      "titleZh": "那条不能上楼的毛巾",
-      "summary": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
-      "summaryZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
+      "title": "Feel the Hem",
+      "titleZh": "摸摸边上",
+      "summary": "I had my phone out the moment the new dryer stopped. Jo handed me a towel, and the photo never got sent.",
+      "summaryZh": "新烘干机一停，我就掏出手机拍电表。阿乔递给我一条毛巾，照片没发出去。",
       "storyParagraphs": [
-        "Ruth had just photographed the meter when Jo dropped a towel across her wrist. “Feel the hem.” Ruth pinched it between two fingers. The new dryer had stopped after using 4.8 kilowatt-hours, and there was still a damp strip along the edge.",
-        "Upstairs they were waiting for the three o’clock laundry cart. The owner was waiting for word on the trial dryer before he ordered two more. Ruth had a message open with the meter photo attached. She set the phone down, sent the dry towels upstairs and took the damp ones back to finish.",
-        "The next morning Ruth made up two twelve-kilo loads from the same kind of dry towels. She washed and spun them on the same settings, then weighed them damp. They came out close. She started the dryers together and asked Jo to check each batch the way she did before sending towels upstairs.",
-        "The old dryer finished first. Its meter showed about 9 kilowatt-hours. Ruth watched Jo fold most of its towels before the new dryer was done. Jo checked the hems again and passed that load too. The new dryer had used about 6 kilowatt-hours, and it had taken fifteen minutes longer to finish.",
-        "The owner came downstairs with the order form. “Two more?” Ruth showed him both readings, then pulled the weekend laundry schedule out from under a basket. “Let’s see what happens when the sheets come down.” They left the order form on the folding table and counted the Saturday loads."
+        "Dad runs a hotel. He’d never trusted me with a purchase as big as this one before. The dryer I’d picked arrived on Thursday for a trial. I chose the quickest cycle. At three, just as housekeeping arrived with an empty cart for the towels, the machine stopped.",
+        "The meter said 4.8 kilowatt-hours. I snapped a photo and typed, “Order the other two!”",
+        "Jo laid a towel over my wrist. “Feel the hem.”",
+        "Warm in the middle, but the thick hem clung damply to my skin. Back into the basket it went, along with a dozen others for another round in the dryer. My finger hovered over Send. I deleted the photo.",
+        "The next day was Friday. I weighed out two loads of identical dry towels, twelve kilos each. Same wash and spin cycle. I weighed them wet, too. Almost the same. One load per dryer, old and new. This time I chose the towel cycle on each. We reset both energy meters and started the machines together. Jo would check them the way she always did.",
+        "The old dryer finished first. About nine kilowatt-hours. Jo checked the hems and started folding. She was most of the way through the cart when the new dryer stopped. About six kilowatt-hours. Fifteen minutes longer.",
+        "Jo came over with the cart. This time I put my phone away and offered her my wrist. She grinned and laid a towel across it. Dry! She checked the whole load and accepted every towel.",
+        "Dad came down with the order form. “Two more?”",
+        "Only then did I get my phone out and photograph both meters for him, then fished Saturday’s schedule out of the basket. Every room booked. A long list of sheets to dry after the towels.",
+        "“Dad, how about we come down again tomorrow at three?”"
       ],
       "storyParagraphsZh": [
-        "苏芮刚拍下电表，阿乔就把一条毛巾搭到她手腕上。“摸摸边上。”她伸出两根手指捏了一下。新烘干机用到 4.8 度就停了，毛巾边上还潮着。",
-        "客房部的人三点来收毛巾。老板也等着试机的消息，好决定要不要再订两台。苏芮的消息框里已经贴好了电表照片。她把手机一搁，请客房部的人先拿走干透的毛巾，把潮的推回去继续烘。",
-        "第二天早上，苏芮挑了两批同款干毛巾，各称出十二公斤。洗涤、脱水用的都是同一套程序。她把两批湿毛巾也称了一遍，重量相近，才往两台烘干机里装。机器同时开，请阿乔照平常送毛巾上楼的标准验收。",
-        "旧机先烘完，电表显示用了约 9 度。苏芮看着阿乔把那车毛巾叠了大半，新机才停。阿乔又摸了一遍毛巾边，这批也收了。新机用了约 6 度，多花了十五分钟。",
-        "老板拿着订货单下来：“再买两台？”苏芮把两个读数给他看，又从筐底抽出周末的洗衣排班表。“得看看床单送下来以后怎么排。”两人把订货单留在折叠台上，先数起周六要烘的批次。"
+        "我爸开旅馆，头一回把买设备这么大的事交给我。星期四，我看中的烘干机送来试用。我挑了最快的那档。下午三点，客房部推着空车来收毛巾，机器刚好停了。",
+        "电表上，4.8度。我赶紧拍了张照片，给爸爸打了行字：“另外两台也订了吧！”",
+        "阿乔在我手腕上搭了一条毛巾：“摸摸边上。”",
+        "正中间热乎乎的，边上那道厚边却潮得贴住了我的手。我眼看着她把这一条，还有后头十来条，统统扔回筐里等着再烘。我的手指在发送键上停了好一会儿，最后把照片删了。",
+        "第二天是星期五。我称了两批同款干毛巾，各十二公斤。洗涤、脱水用同一套程序，出来再称，两筐湿毛巾也差不多重。旧机一筐，新机一筐，这回两台都选各自的毛巾程序。电表先清零，再同时开，还是请阿乔照平常的标准验收。",
+        "旧机先停，约九度电。阿乔摸完边，开始叠毛巾。她叠完大半车，新机才停，约六度电，整整多等了十五分钟。",
+        "阿乔推着车过来。这次我先把手机塞回口袋，朝她伸出手腕。她笑着往上一搭，干的！这一车她从头验到尾，也全收了。",
+        "我爸拿着订货单下来：“再买两台？”",
+        "我这才掏出手机，拍了两台机器各自的电表给他看，又从筐底下抽出周六的排班表。客房全满，毛巾后面还排着一长溜床单。",
+        "“爸，明天三点，咱俩再来一趟吧。”"
       ],
       "conceptName": "Energy efficiency",
       "conceptNameZh": "能源效率",
       "explanationParagraphs": [
-        "Energy efficiency asks how much energy we need to get the same job done. The first run used 4.8 kWh and left the towels damp. In the second comparison, both dryers started with matching loads at similar moisture levels and both met housekeeping’s dryness standard. The new dryer used about 6 kWh, compared with about 9 kWh for the old machine. That is about a third less electricity for a finished load.",
-        "The new dryer took fifteen minutes longer to finish the load. When several loads have to be ready by a deadline, the number of machines and the time each load takes matter too."
+        "Energy efficiency compares the energy needed to deliver the same service. For similar loads dried to housekeeping’s standard, the old machine used about nine kilowatt-hours and the new one six, roughly a third less. That first 4.8 left work undone."
       ],
       "explanationParagraphsZh": [
-        "能源效率可以用一个问题来判断：完成同样的事，要用多少能量？第一次新机停在 4.8 度时，毛巾还潮，活还没做完。第二次，两台机器各烘一批同样的毛巾，开烘前的含水量相近，最后都达到客房部收货的标准。旧机用了约 9 度，新机用了约 6 度。同样一批干毛巾，新机大约少用三分之一的电。",
-        "一次烘多久也影响酒店的排班。新机完成这一批多花了十五分钟。若整天要处理好几批，按时交活还取决于机器台数和每批所需的时间。"
+        "比较能源效率要先约定做到什么程度。两批相近的湿毛巾都烘到客房部肯收，旧机约用九度电，新机约用六度，省了约三分之一。头一天的4.8度还没有把活干完。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
       "moduleZh": {
-        "intro": "先说清怎么算烘完，再比较电表。",
-        "diagramTitle": "比较两台机器烘好一批毛巾的用电量",
+        "intro": "电表停了，毛巾能送上楼了吗？",
+        "diagramTitle": "比较同样一筐活儿",
         "diagramSteps": [
-          "摸到潮湿的边",
-          "称两批干毛巾",
-          "核对开烘前的重量",
-          "按同一标准验收",
-          "比较整批用电和时间"
+          "起点相近",
+          "终点相同",
+          "再看代价"
         ],
         "diagramStepNotes": [
-          "4.8 度只烘到还有一点潮的程度。",
-          "两批同款毛巾的干重各十二公斤。",
-          "两批经相同程序洗涤、脱水，湿重也相近。",
-          "两车都达到客房部接受的干燥程度。",
-          "旧机约 9 度，新机约 6 度。新机慢十五分钟。"
+          "同款毛巾各十二公斤干重，洗后湿重也接近。",
+          "都按客房部的标准摸过厚边，整批收下。",
+          "新机少用约三度电，却多等十五分钟。"
         ],
         "mapping": [
-          "同款同重的毛巾、相近含水量 → 两台机器从相近的工作量开始。",
-          "同一干燥标准下的用电 → 烘成可交付的一批毛巾需要多少能量。",
-          "晚十五分钟完成 → 批次时间会影响排班。"
+          "起点相近 → 同款毛巾各十二公斤干重，洗后湿重也接近。",
+          "再看代价 → 新机少用约三度电，却多等十五分钟。"
         ],
-        "boundary": "这次读数适用于试过的毛巾和程序。床单、不同装量、起始含水量和烘干要求可能改变结果，采购还要看酒店平时处理的衣物。",
-        "reflection": "两台咖啡机都要给早餐厅准备同样多的热水。一台用电少，出水却比要求的温度低。怎样重做测试才能比较效率？"
+        "boundary": "结果限于试过的装量和程序。床单和满房周末还要分别看耗电和周转。",
+        "reflection": "换一种床单再试，要让哪些条件尽量相同？"
       },
       "referencesZh": [
         {
@@ -202,29 +207,24 @@
       ],
       "overall": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
       "module": {
-        "intro": "Decide what counts as finished before comparing the meters.",
-        "diagramTitle": "Comparing electricity for one finished load",
+        "intro": "The dryer stopped. Can the towels go upstairs?",
+        "diagramTitle": "Compare equivalent loads",
         "diagramSteps": [
-          "Check the damp hem",
-          "Weigh two dry loads",
-          "Check the weights after spinning",
-          "Apply the same dryness standard",
-          "Compare electricity and time"
+          "Similar starts",
+          "Same finish",
+          "Different costs"
         ],
         "diagramStepNotes": [
-          "The towels were still damp when the first run stopped at 4.8 kWh.",
-          "Use twelve kilos of the same kind of towels for each load.",
-          "After the same wash and spin settings, the damp loads weigh almost the same.",
-          "Housekeeping accepts both finished loads.",
-          "The old dryer uses about 9 kWh and the new one about 6 kWh. The new one takes fifteen minutes longer."
+          "Identical towels, twelve kilos dry per load and similar wet weights.",
+          "Housekeeping checks the hems and accepts both full loads.",
+          "The new machine saves about three kilowatt-hours but takes fifteen minutes longer."
         ],
         "mapping": [
-          "Matching towels at similar moisture levels → Similar work to do at the start.",
-          "Electricity at the same dryness standard → Energy needed for a load that housekeeping can take.",
-          "Fifteen extra minutes → A possible effect on the laundry schedule."
+          "Similar starts → Identical towels, twelve kilos dry per load and similar wet weights.",
+          "Different costs → The new machine saves about three kilowatt-hours but takes fifteen minutes longer."
         ],
-        "boundary": "The readings apply to the towels and programmes in this trial. Sheets, different load sizes, starting moisture or different requirements can change the result. A purchase decision can use tests on the kinds of loads the hotel normally handles.",
-        "reflection": "Two coffee machines are tested for making the same amount of hot water. One uses less electricity, and its water is cooler than the breakfast service requires. How would you repeat the test to compare efficiency?"
+        "boundary": "These results cover the tested loads and settings. Sheets and a fully booked weekend raise further questions about energy and throughput.",
+        "reflection": "What would you keep comparable in a trial with sheets?"
       },
       "references": [
         {
@@ -257,45 +257,45 @@
       "fieldTitle": "Electricity and energy",
       "fieldTitleZh": "电力与能源",
       "mode": "mechanism-explainer",
-      "titleZh": "露天电影的茶",
-      "summaryZh": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。",
+      "titleZh": "妈，明早我来开门",
+      "summaryZh": "妈妈来学校打扫教室。我在书签背面算了两道题，结果她也坐下来读起了书。",
       "storyParagraphsZh": [
-        "唐杰把纸杯在院墙上摆成一排：“烧水桶插哪儿？”插座在楼里。许清刚把投影和音响用的电池推到院里。唐杰拍了拍它的把手：“这里面还够烧一桶水吗？”",
-        "下午，许清看着太阳能的电表，电池充进了 4 度电。算上储存和放电的损耗，晚上能用到其中的八成，也就是 3.2 度。试映时，投影和音响一直用着 1.5 千瓦。电影放两小时，要用掉 3 度电。",
-        "许清看一眼烧水桶，要 1 千瓦。跟电影一块儿开就要 2.5 千瓦，这台设备只能持续供出 2 千瓦。唐杰看看已经在门边等的几个人：“那我现在先烧呢？”",
-        "“这一桶要多久？”许清问。唐杰比了比水位。“得半小时。”许清在票背面算了一下，要用半度电。给电影留足 3 度以后，能用来烧水的只有 0.2 度。她让唐杰先看着门，自己去厨房借了两壶热水。",
-        "最先进来的人端着茶走到折叠椅边。安静的片头字幕一出来，唐杰停了停手，也转过去看。"
+        "学校办夜读会，妈妈负责散场后打扫教室。她把清洁机推到墙边，问我：“后半间今天空着，我现在就把那一片打扫完，等会儿咱俩一起回家，好不好？”",
+        "我也想早走。可今晚这栋楼停电检修，明早才恢复。这间教室全靠一台电池供电。太阳好的时候，屋顶的太阳能板到中午就给它充进了四度电。到晚上，算上存进去、取出来的损耗，能用到八成，也就是3.2度。",
+        "我抽出书签，在正面算同时开要多大功率。夜读会刚开场，灯和大屏幕一共要1.5千瓦。妈妈那台机器要1千瓦，同时开就是2.5千瓦。墙边的电池最多只能一直供出2千瓦。",
+        "“那我等你们读完再开。”她把电线绕回把手上。",
+        "我翻过书签，在背面算一晚上要用多少电。灯和屏幕开两小时，要用三度电。等最后一页读完，只剩0.2度。妈妈打扫完后半间，得开半小时机器，半度电。",
+        "“妈，明早来吧。我给你开门。”",
+        "“行，赶得上第一节课。”她把机器推到一旁，“那你们今天读哪一本？”",
+        "我把正在读的那本书推过去。她拉开我旁边那把椅子，坐了下来。",
+        "那天晚上，我头一回跟妈妈一起参加了夜读会。最后一页读完，屏幕一黑，她把书签夹回书里。",
+        "第二天一早，楼里恢复供电，我拿钥匙来开门。妈妈已经推着清洁机等在外头。",
+        "“昨天那本书还能借吗？”她问，“就那本，里头夹着你数学作业的。”"
       ],
       "overallZh": "电影快开场了。唐杰想用白天充的电再烧一桶水，给大家倒杯热茶。",
       "conceptNameZh": "储能与间歇性",
       "explanationParagraphsZh": [
-        "储能可以把白天太阳能发出的电留到晚上用，储存和放电会有损耗。这个例子从同一用电侧口径看，白天充进去 4 度电（kWh），按 80% 的往返效率，晚间能供出 3.2 度。电影放两小时，按 1.5 kW 的功率用去 3 度，余下 0.2 度连一桶需要 0.5 度的热水也烧不了。",
-        "还要另看设备一刻能供多大功率。电影和烧水桶同时开要 2.5 kW，超过 2 kW 的持续输出上限。把两项工作错开能避开同时用电，完成两项工作仍需要合计 3.5 度。"
+        "储能把有阳光时的电留到晚上，还要算损耗。能供多久看可用电量，能否同时带动设备还看输出功率。把清洁机挪到散场后，虽避开了同时用电的问题，余电却仍不够。"
       ],
       "moduleZh": {
-        "intro": "天黑后有多少电可用？两件事挤在一起又要多大的功率？",
-        "diagramTitle": "一块电池要过的两关",
+        "intro": "清洁机等到散场，够用了吗？",
+        "diagramTitle": "电池要过两道关",
         "diagramSteps": [
-          "白天充进去 4 度电",
-          "晚上能供出 3.2 度",
-          "两小时电影要 3 度",
-          "烧水另需半度",
-          "同时开会超过输出上限"
+          "可用多少电",
+          "同时开",
+          "先后开"
         ],
         "diagramStepNotes": [
-          "这笔电来自有阳光时的太阳能输出。",
-          "按这次 80% 的往返效率，4 × 0.8 = 3.2 kWh。",
-          "投影和音响合计 1.5 kW，运行两小时。",
-          "烧水桶 1 kW，运行半小时。和电影的用电错开也要用 0.5 kWh。",
-          "同时要供 2.5 kW，这套设备能持续供出 2 kW。"
+          "输入4度，按八成算，能供出3.2度。",
+          "两项合计2.5千瓦，超过持续输出上限2千瓦。",
+          "夜读用3度，只剩0.2度，打扫要0.5度。"
         ],
         "mapping": [
-          "白天充、天黑后用 → 把能量移到任务需要的时间。",
-          "充 4 度、供出 3.2 度 → 往返损耗。",
-          "能用几度和同时要多少千瓦 → 分别判断能用多久和能同时做什么。"
+          "可用多少电 → 输入4度，按八成算，能供出3.2度。",
+          "先后开 → 夜读用3度，只剩0.2度，打扫要0.5度。"
         ],
-        "boundary": "这里采用恒定用电功率和给定的可交付电量。实际可用电量要看当时的存电量和使用条件，持续输出也按实际设备标明的额定值判断。",
-        "reflection": "如果电影缩成一小时，电池还有没有足够电量在开场前烧一桶水？电影和烧水能不能同时进行？"
+        "boundary": "计算假定功率稳定、当晚没有补充电源。设备实际耗电和电池可用电量要按使用条件核对。",
+        "reflection": "如果灯和屏幕少开半小时，先后使用够不够？同时使用呢？"
       },
       "referencesZh": [
         {
@@ -317,45 +317,45 @@
           "use": "支持将往返效率理解为储能输出电量与充入电量的比值以及充放电存在能量损失；本故事采用的80%只是虚构教学假设，并不代表所有现实储能设备。"
         }
       ],
-      "title": "Tea at the Film Night",
-      "summary": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea.",
+      "title": "I’ll Unlock the Door in the Morning",
+      "summary": "Mom came to clean a classroom. Two sums on the back of a bookmark later, she’d joined the reading group.",
       "storyParagraphs": [
-        "Tom set a row of paper cups on the courtyard wall. “Where can I plug the tea urn in?” The nearest sockets were inside the building. Ava had just brought out the battery pack for the projector and speakers. Tom tapped its handle. “Is there enough in there for a round of tea?”",
-        "Ava had watched the solar meter that afternoon. The pack had taken in 4 kilowatt-hours. Taking storage losses into account, the pack could deliver 80 percent of that after dark, or 3.2 kilowatt-hours. At the test screening, the projector and speakers had drawn a steady 1.5 kilowatts. For a two-hour film, that would take 3 kilowatt-hours.",
-        "Ava looked at Tom’s urn. It drew 1 kilowatt, which would take them to 2.5 kilowatts if everything ran together. The power unit could provide up to 2 continuously. Tom looked at the people already waiting by the gate. “What if I put the water on now?”",
-        "“How long does it need?” Ava asked. “Half an hour for this much water,” said Tom. Ava worked it out on the back of a ticket. It would use half a kilowatt-hour, and she had just 0.2 to spare once she set aside enough for the film. She asked Tom to hold the gate while she borrowed two flasks of hot water from the kitchen.",
-        "The first people through the gate carried their cups over to the folding chairs. When the quiet opening credits came up, Tom stopped pouring for a moment and turned to watch."
+        "Mom was due to clean the classroom after our evening reading group. She wheeled the floor cleaner over to the wall. “I’ve only got the empty half at the back to do. How about I do it now? Then we can go home together.”",
+        "I wanted an early finish too. But the building’s power was off for maintenance until morning. This room was running on a battery. By noon the solar panels on the school roof had put four kilowatt-hours into it. After losses on the way in and out, we could use eighty percent that evening. That left 3.2 kilowatt-hours.",
+        "On the front of my bookmark I worked out the power we’d need all at once. Reading group was just starting. The lights and screen drew 1.5 kilowatts together. Mom’s cleaner needed one. Together that made 2.5. The battery could supply only two kilowatts continuously.",
+        "“I’ll wait till you finish reading.” She wound the cord back around the handle.",
+        "I turned the bookmark over and worked out the energy for the whole evening. Two hours of lights and screen would take three kilowatt-hours. That left 0.2. Mom needed half an hour for the back of the room. Half a kilowatt-hour.",
+        "“Come in the morning, Mom. I’ll unlock the door.”",
+        "“That gives me time before the first class.” She wheeled the cleaner aside. “What are you reading tonight?”",
+        "I slid the book across the table. She pulled out the chair next to me.",
+        "That was the first time Mom and I ever went to reading group together. After the last page the screen went black. She slipped the bookmark back into the book.",
+        "Early next morning the power was back. I brought the key. Mom was waiting outside with the cleaner.",
+        "“Can I borrow yesterday’s book?” she asked. “The one with your math homework in it.”"
       ],
       "overall": "The film is about to start. Tom wants to use some of the electricity stored during the day to heat water for tea.",
       "conceptName": "Energy storage and intermittency",
       "explanationParagraphs": [
-        "Storage moves some of the daytime solar energy to after sunset. Some energy is lost in storage and discharge. In this example, 4 kWh goes into the storage system. At 80 percent round-trip efficiency it can deliver 3.2 kWh to the evening equipment. The film draws 1.5 kW for two hours and uses 3 kWh. That leaves 0.2 kWh for an urn that needs 0.5 kWh.",
-        "There is a separate limit on how much power the pack can deliver at a time. Running the film equipment and urn together would draw 2.5 kW, above the 2 kW continuous rating. Running them at different times lowers the combined power needed at any one moment. The two jobs still require 3.5 kWh in total."
+        "Storage shifts solar energy into the evening with some losses. Usable energy limits duration. Output power limits what can run together. Waiting until after the reading avoids the overlap but still leaves too little energy."
       ],
       "module": {
-        "intro": "Check how much energy is available after dark and how much power the tasks draw together.",
-        "diagramTitle": "Two checks for one battery",
+        "intro": "Will waiting until the reading ends help?",
+        "diagramTitle": "Two limits on the battery",
         "diagramSteps": [
-          "Charge with 4 kWh in daylight",
-          "Deliver 3.2 kWh after dark",
-          "Allow 3 kWh for the film",
-          "Allow 0.5 kWh for the urn",
-          "Check the loads running together"
+          "Usable energy",
+          "Together",
+          "In sequence"
         ],
         "diagramStepNotes": [
-          "The solar panels produce the electricity while the sun is up.",
-          "The example uses 80 percent round-trip efficiency. 4 × 0.8 = 3.2 kWh.",
-          "The projector and speakers draw 1.5 kW for two hours.",
-          "The urn draws 1 kW for half an hour. It still uses 0.5 kWh if it runs before the film.",
-          "The two loads draw 2.5 kW together. The power unit can supply 2 kW continuously."
+          "Four kilowatt-hours in at 80% round-trip efficiency gives 3.2 out.",
+          "The combined 2.5 kW exceeds the continuous limit of 2 kW.",
+          "Reading uses 3 kWh, leaving 0.2. Cleaning needs 0.5."
         ],
         "mapping": [
-          "Charge in daylight and use after sunset → Move energy to when it is needed.",
-          "4 kWh in and 3.2 kWh available out → Round-trip loss.",
-          "Usable energy and continuous power → How long the jobs can run and which ones can run together."
+          "Usable energy → Four kilowatt-hours in at 80% round-trip efficiency gives 3.2 out.",
+          "In sequence → Reading uses 3 kWh, leaving 0.2. Cleaning needs 0.5."
         ],
-        "boundary": "The example uses steady loads and a given amount of deliverable energy. In practice, available energy depends on the state of charge and conditions, and continuous output depends on the equipment rating.",
-        "reflection": "If the film lasts one hour instead of two, is there enough energy to heat the water beforehand? Can the film equipment and the urn run together?"
+        "boundary": "This assumes steady loads and no further charging that evening. Actual loads and usable energy depend on conditions.",
+        "reflection": "If the reading ended half an hour earlier, could both jobs run in sequence? What about together?"
       },
       "references": [
         {
@@ -400,59 +400,69 @@
       "fieldCode": "0714",
       "fieldTitle": "Electronics and automation",
       "fieldTitleZh": "电子与自动化",
-      "title": "The Fifth Willow",
-      "titleZh": "船朝着第五棵柳树",
-      "summary": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock.",
-      "summaryZh": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。",
+      "title": "Grandpa Filmed Me Too",
+      "titleZh": "爷爷也给我拍了一段",
+      "summary": "We were supposed to return our boat under the fifth willow. With me steering, that tree kept changing sides.",
+      "summaryZh": "还船的地方在第五棵柳树底下。我掌舵的时候，那棵树一会儿往左，一会儿往右。",
       "storyParagraphs": [
-        "“Wait till we touch the bumper before you stand,” Lucy told Grandpa. He pointed ahead. “Where are you planning to dock?” Their pedal boat was aimed straight at a patch of reeds. The dock was off to the right, beside the fifth willow along the bank. Lucy had been steering toward that tree before she looked down at her phone.",
-        "She steered a little to the right. Just as the boat began to turn, Grandpa asked if he should take her phone. She handed it over with one hand and held the steering lever where it was with the other. When she looked up, the tree was off to the left. She'd missed the moment when she'd steered far enough.",
-        "Grandpa left the steering to her. He put the phone in his jacket pocket. “Look at the tree after each turn.”",
-        "Lucy slowed down. The tree was on her left now. She steered a little to the left and watched the bow swing. Just before the tree came straight ahead, she eased the lever back to slow the turn. A gust pushed the bow aside. She watched where it went and made another small correction. The rubber strip on the dock came into line with the side of the boat. The boat stopped with a soft bump.",
-        "Grandpa waited until the boat settled against the dock before he stood. “Can I get out now?” Lucy lifted one wet shoe and laughed. She let him go first."
+        "I took a video of Grandpa on our pedal boat. I wanted the family to see that at seventy-six his legs were still quicker than mine.",
+        "“Finished?” he asked.",
+        "“Yep.”",
+        "“Are we going into the reeds, then?”",
+        "I put the phone down. A minute ago the bow had been pointing straight at the fifth willow. While I filmed Grandpa, the bow had swung left. From my seat it looked as though the tree had wandered off to the right. Our little landing was right under it.",
+        "I steered a bit to the right and kept one hand there while I passed Grandpa my phone with the other and showed him how to play the video. By the time I looked up, the tree was on the left.",
+        "“Your turn.” I tried to hand him the tiller too.",
+        "He closed the video I’d shown him and turned the camera on me. “You filmed me. Now I get to film you. How about looking at the tree after each turn?”",
+        "I slowed my pedaling and eased the bow left. The tree drifted back toward the middle. Just before it got there I eased off. The boat kept turning a little longer. Just right.",
+        "A gust sent the willow off to the right again. I made a small correction to the right and watched it come back in line with the bow. Close in, I switched my attention to the rubber bumper along the landing. The boat nudged it gently. “May I get off now?” asked Grandpa.",
+        "When I got home there was already a video in our family chat. Grandpa’s.",
+        "My eyes followed the tree slowly left and back again. From behind the camera came Grandpa’s voice.",
+        "“Look, everyone. Two whole minutes without looking at a phone.”"
       ],
       "storyParagraphsZh": [
-        "“等碰到垫子再站。”陈妍刚嘱咐完爷爷，爷爷就指了指前面。“你打算靠哪儿？”脚踏船正对着一丛芦苇。还船的浮台在它右边，挨着岸上的第五棵柳树。刚才陈妍低头看手机前，船头还对着那棵树。",
-        "她往右带了点舵。船刚开始转，爷爷就问要不要替她拿手机。她腾出一只手递过去，另一只手还把舵扳在原处。等她抬头，树已经跑到船头左边。刚才往右调够了的时候，她没看见。",
-        "爷爷没接舵。他把手机放进口袋。“你每扳一下，都看一眼树。”",
-        "陈妍踩慢了些。这回树在左边，她小幅向左调，盯着船头慢慢转。树快回到正前方时，她松回一点舵，让船头别再接着转。一阵风把船头往旁边推，她看清偏到哪边，又补了一下。浮台边的橡胶垫渐渐和船边平行，船轻碰了一下就停住了。",
-        "爷爷等船贴稳才站起来。“现在我能下了？”陈妍抬起一只湿鞋，笑着让他先走。"
+        "我给爷爷拍了一段视频，打算发到家里，证明他七十六岁了，踩起脚踏船来，腿脚还比我利索。",
+        "“拍完了？”爷爷问。",
+        "“拍完了。”",
+        "“那咱们是要进芦苇丛吗？”",
+        "我赶紧收起手机。刚才明明对准了第五棵柳树，低头拍了这么一会儿，船头就偏向了左边。再看那棵树，倒像是它跑到右边去了。还船的浮台就在那棵树底下。",
+        "我往右扳了点舵，一只手还按在那儿，另一只手把手机递给爷爷，顺便教他怎么回放。等我再抬头，柳树已经到了左边。",
+        "“您来吧。”我想把舵也交出去。",
+        "爷爷把我教他的回放关了，镜头转向我：“你给我拍了，我也得给你拍一段。你每回扳完，倒是抬头看看那棵树呀。”",
+        "这回我慢慢踩，把船头往左带。树一点点往船头中间挪。我看它快到了，先把舵松回来一点。船头还接着转了一小段，正好。",
+        "一阵风过来，树又往右跑。我只往右补了一小下，盯着那棵树重新回到船头前面。快靠岸时，眼睛就得盯着浮台边上的橡胶垫了。船身轻轻挨上去，爷爷问：“这回能下了吧？”",
+        "回家一看，家里群里已经有了一段视频。爷爷拍的。",
+        "视频里，我眼睛跟着那棵树，慢慢往左转，又一点点挪回来。画面外头传来爷爷的声音：“大家看，难得啊，能有整整两分钟不看手机。”"
       ],
       "conceptName": "Feedback control",
       "conceptNameZh": "反馈控制",
       "explanationParagraphs": [
-        "Feedback control repeatedly compares what is happening with the target and adjusts the action accordingly. Lucy uses the tree as a reference and eases off as the bow turns toward it. A delay in observing the response can make a correction go too far. Turning speed, observation delays and outside forces all matter."
+        "Feedback control compares the actual result with a target and uses that information to adjust the next action. Looking away lets the boat turn too far. Watching both the heading and its rate of change helps with timing."
       ],
       "explanationParagraphsZh": [
-        "反馈控制会反复看实际结果，再按它与目标的差别修正动作。陈妍用柳树估计船头偏向哪边，并根据船头转动的趋势适时放松舵。错过观察就可能用力过头。反应速度、观察延迟和外力都影响调整。"
+        "反馈控制要把实际结果跟目标反复比较，再决定下一步怎么调整。拍视频时没再看树，船头转过了。第二次一边看方向一边看船头还转得多快，才知道什么时候松手。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。",
       "moduleZh": {
-        "intro": "看船头偏在哪边",
-        "diagramTitle": "靠向柳树的过程",
+        "intro": "同一棵柳树，怎么一会儿在左一会儿在右？",
+        "diagramTitle": "船头和柳树之间",
         "diagramSteps": [
-          "认出浮台旁的第五棵柳树",
-          "船头向左偏",
-          "右舵保持太久",
-          "边看边向左修正",
-          "对齐后靠上浮台"
+          "看偏差",
+          "观察变化",
+          "及时修正"
         ],
         "diagramStepNotes": [
-          "以树和浮台的位置定目标。",
-          "抬头时发现实际方向偏了。",
-          "看手机期间船仍在转。",
-          "让这一小次调整先显出效果。",
-          "风再来时仍按新偏差调整。"
+          "柳树在右，船头需要向右转。",
+          "把舵留在原处，船头会继续转。再抬头，柳树已经到了左边。",
+          "根据剩下的偏差和转动趋势回舵，再看看风带来的变化。"
         ],
         "mapping": [
-          "第五棵柳树 → 目标方向的参考.",
-          "船头和树的位置关系 → 观测得到的偏差.",
-          "带舵与回舵 → 按偏差和转动趋势修正."
+          "看偏差 → 柳树在右，船头需要向右转。",
+          "及时修正 → 根据剩下的偏差和转动趋势回舵，再看看风带来的变化。"
         ],
-        "boundary": "柳树只是此处的方向参照。船已经靠得很近时，还要看浮台边缘和距离，实际船只的转向响应也各不相同。",
-        "reflection": "如果柳树被挡住，你能从什么新位置继续看出船头偏了多少？"
+        "boundary": "树只能帮忙看方向，接近浮台时还要看位置和距离。不同船的响应速度也不同。",
+        "reflection": "你调整摄像头追拍移动的人，画面慢半拍会怎样？"
       },
       "referencesZh": [
         {
@@ -464,29 +474,24 @@
       ],
       "overall": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock.",
       "module": {
-        "intro": "Watch where the bow is pointing",
-        "diagramTitle": "Bringing the boat alongside",
+        "intro": "Why does the same tree keep switching sides?",
+        "diagramTitle": "Between bow and willow",
         "diagramSteps": [
-          "Find the willow by the dock",
-          "See the bow drift left",
-          "Hold the correction too long",
-          "Watch and correct to the left",
-          "Come alongside the dock"
+          "Notice the gap",
+          "Watch the change",
+          "Adjust in time"
         ],
         "diagramStepNotes": [
-          "The tree and dock give Lucy a heading to aim for.",
-          "The actual direction is now off target.",
-          "The boat keeps turning while Lucy looks away.",
-          "Lucy watches for the effect of this smaller adjustment.",
-          "She checks again after another gust."
+          "The tree is to the right of the bow.",
+          "Holding the turn takes the bow past the tree. Now the tree is on the left.",
+          "Ease off as the gap closes. Check again after a gust."
         ],
         "mapping": [
-          "The fifth willow → Reference for the desired direction.",
-          "The bow relative to the tree → Observed deviation.",
-          "Steering and easing off → Correction based on deviation and movement."
+          "Notice the gap → The tree is to the right of the bow.",
+          "Adjust in time → Ease off as the gap closes. Check again after a gust."
         ],
-        "boundary": "The tree is a useful heading reference for this approach. Close to the dock, its edge and distance matter too. Different boats respond differently to steering.",
-        "reflection": "If you lost sight of the tree, what else could help you judge where the boat was pointing?"
+        "boundary": "The tree helps with direction. Near the landing, position and distance matter too. Boats respond differently.",
+        "reflection": "How might a delayed preview affect your attempts to keep a moving subject in the frame?"
       },
       "references": [
         {
@@ -518,57 +523,66 @@
       "fieldCode": "0714",
       "fieldTitle": "Electronics and automation",
       "fieldTitleZh": "电子与自动化",
-      "title": "It Sang Three Notes",
-      "titleZh": "它唱了三个音",
-      "summary": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird.",
-      "summaryZh": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。",
+      "title": "Does That Have to Be in the Shot?",
+      "titleZh": "非得让它上镜吗",
+      "summary": "Half an hour to closing. I’d recorded the kiln fan, a fingernail tapping the table and almost everything except the words I wanted.",
+      "summaryZh": "采访只剩半个钟头，我录到了窑边的风扇，录到了师傅轻轻敲桌子的声音，偏偏漏了最想听的几个字。",
       "storyParagraphs": [
-        "“I only heard two.” Her sister dragged the recording back to the start. Ellie had leaned against the upstairs windowsill and heard the bird call three times. On the recording, there was a truck where the third call should have been. She needed fifteen seconds of birdsong for science class, and she had to leave at eight forty.",
-        "She turned up the same recording. The truck got louder, too, and still swallowed the last note. She tried cutting out the loudest stretch of traffic. On playback she realised the first note had been in that stretch too. Her sister zipped up her schoolbag. “It was singing in the courtyard when we went downstairs yesterday.”",
-        "Ellie went downstairs. From beside the courtyard bench she saw the bird on the low brick wall. She could still hear cars from under the tree. She stopped at the bend in the path. The bird was much closer now, and the road was still on the other side of the brick wall. She raised her phone. The bird called three times as a car went by. She could still hear the third call.",
-        "She played the new recording back. She set the playback to the same level as before. She could still hear traffic. The third note rose briefly above the sound of the car, later than she'd expected it. Her sister played those fifteen seconds again and nodded just as the last note came through."
+        "A potter spent the morning teaching me to make a cup. I couldn’t even get the handle on. He pointed to a cup with a crooked handle. His first. All I needed to finish my little film was the line he’d said about it.",
+        "“This cup took me…”",
+        "The end disappeared under the fan by the kiln. Half an hour till closing. He cradled the cup. “Was I too quiet?”",
+        "I couldn’t bear to ask him to raise his voice. I loved that slightly sheepish way he’d told me.",
+        "I turned the recording level up and asked him to say it again just as before. His voice got louder in my headphones. So did the fan. He tapped a fingernail against the table and I nearly tore the headphones off. I still missed the ending.",
+        "The fan had to stay on. I moved the microphone from my end of the table to just in front of him, farther from the fan. I turned the level back down, leaving room for a sudden laugh.",
+        "Same quiet voice. I played him ten seconds. The fan was still there and every word came through.",
+        "He looked at the screen. “That black thing going to be in the film too?”",
+        "The microphone took up a corner of the picture. His elbow nearly caught it as he reached for the cup. We moved his stool half a step. He tried the line again. Still clear. The microphone stayed in view. He could lift his cup.",
+        "He set it down after the last take. I looked at my own cup, still without a handle. I settled my headphones over my ears and listened once more.",
+        "“This cup took me a lot longer than I thought it would.”"
       ],
       "storyParagraphsZh": [
-        "“我只听见两声。”姐姐把手机退回开头。叶禾趴在窗边，明明听见那只鸟叫了三声。可录音放到第三声该出来的时候，只听得见一辆卡车过去。她得给自然课交十五秒录音，八点四十就要出门。",
-        "她把同一段录音调大，卡车也跟着变响，最后一声还是埋在里面。她试着剪掉车声最响的那一截，回放时才发现第一声也在那里面。姐姐扣上书包。“昨天咱们下楼的时候，它就在院子里叫。”",
-        "叶禾下了楼。她在小院的长椅边看见那只鸟停在半堵砖墙顶上，树枝下还能听见路上的车。她走到小径拐角就停下了。那里离鸟近得多，道路还在砖墙另一面。她把手机举起来，旁边没人在说话。鸟又叫了三声，大路上正好过去一辆车。第三声还听得见。",
-        "她回放了新录音。她把回放调到刚才的音量，车声还听得见。第三个音在车声上面短短地冒出来，和头两个隔得比她想的还远。姐姐把那十五秒又听了一次，在第三个音响起的时候点了点头。"
+        "陶艺师傅花一个上午教我做杯子。我连把手都没粘上。他指着旁边那只歪把手的杯子，说是他头一件作品。我给他拍的短片，结尾就缺他讲这只杯子的那句话。",
+        "“这个杯子呀，做起来比我想的……”",
+        "后半句全叫窑边的风扇盖住了。离关门还有半小时。师傅捧着那只歪把手的杯子，问我：“刚才是不是说得太轻了？”",
+        "我舍不得让他扯着嗓子重说。刚才那口气多好，像在跟人讲一件有点不好意思的事。",
+        "我把话筒的输入音量调大一截，请他照原样再说一遍。耳机里，人声响了，风扇跟着响。他用指甲轻轻碰了下桌面，我差点把耳机摘了。句尾呢，还是没听清。",
+        "风扇得一直开着。我把话筒从桌子这头挪到他嘴边，离风扇倒远了些。再把刚才拧大的音量退回来，免得他一高兴笑出声，声音就破了。",
+        "同样轻轻的一句话，我截下十秒放给他听。风扇还在转，可那几个字这回听得一清二楚。",
+        "他往屏幕上一瞧：“这黑乎乎的也得留在片子里？”",
+        "话筒占了画面一角。他伸手去拿杯子，胳膊肘还差点撞上去。我们把凳子往旁边挪了半步，他对着话筒又试了一句。声音还是清楚的，话筒留在画面里，杯子也能端起来了。",
+        "拍完他放下杯子。我低头看看自己那个没安上把手的杯子，戴好耳机，又听了一遍。",
+        "“这个杯子呀，做起来比我想的久多了。”"
       ],
       "conceptName": "Signal-to-noise ratio",
       "conceptNameZh": "信噪比",
       "explanationParagraphs": [
-        "Signal-to-noise ratio compares the power of the signal with the power of the noise. Ellie wants the birdsong, and traffic masks it. Turning up the whole recording within its normal range raises both together. Changing the recording position can favour the sound you want when distance, direction or obstacles affect the two sounds differently."
+        "Signal-to-noise ratio compares the power of a desired signal with noise power. Amplifying speech and fan noise together can still leave speech buried. Moving the microphone closer to the speaker can improve their relative levels."
       ],
       "explanationParagraphsZh": [
-        "信噪比是有用信号的功率与噪声功率之比。录音里要留的是鸟叫，当时盖过它的是车声。同一段录音在正常范围内整体放大，两者会一起变响。换位置采集有机会让想要的声音相对更强，前提是它与干扰的距离、遮挡或方向确有不同。"
+        "信噪比是有用信号功率与噪声功率之比。录音时一起放大人声和风扇声，句尾仍可能被盖住。让话筒靠近说话的人，有机会多收到人声，少受风扇干扰。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。",
       "moduleZh": {
-        "intro": "把第三声录下来",
-        "diagramTitle": "车声还在，鸟声能听见",
+        "intro": "听不清后半句，该把什么调大？",
+        "diagramTitle": "声音从哪里来",
         "diagramSteps": [
-          "窗边录到车声盖住鸟叫",
-          "整体调大",
-          "下楼换收音位置",
-          "按相同回放音量试听",
-          "听见第三声"
+          "分清目标",
+          "调大输入",
+          "换个位置"
         ],
         "diagramStepNotes": [
-          "鸟鸣是要保留的部分。",
-          "同一段里的两个声音一起变大。",
-          "靠近鸟，路还隔着墙。",
-          "不靠提高回放音量比较。",
-          "位置改变后，车过时仍能听到鸟鸣。"
+          "想录的是师傅的声音，干扰来自窑边的风扇。",
+          "在正常放大范围内，两者一起变响。",
+          "靠近人声，远离风扇，再听相同的话检查效果。"
         ],
         "mapping": [
-          "第三声鸟鸣 → 想记录的信号.",
-          "车声 → 干扰.",
-          "拐角的位置 → 改变录进来的两种声音之比."
+          "分清目标 → 想录的是师傅的声音，干扰来自窑边的风扇。",
+          "换个位置 → 靠近人声，远离风扇，再听相同的话检查效果。"
         ],
-        "boundary": "两次自然录音的车声与鸟声都可能波动，这个片段只说明新录音更清楚。仅靠耳朵不能报出一个准确的信噪比。",
-        "reflection": "如果录一位发言人，背景音箱也在他身旁，单把话筒移近可能有什么结果？"
+        "boundary": "试听可以判断话是否听清，不能给出精确的信噪比。录音过载还会失真。",
+        "reflection": "在车站采访，什么情况下只调高话筒输入没有帮助？"
       },
       "referencesZh": [
         {
@@ -580,29 +594,24 @@
       ],
       "overall": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird.",
       "module": {
-        "intro": "Catch the third note",
-        "diagramTitle": "Hear the bird through the traffic",
+        "intro": "What needs to be louder for the sentence to come through?",
+        "diagramTitle": "Where the sounds come from",
         "diagramSteps": [
-          "Record by the upstairs window",
-          "Turn up the whole clip",
-          "Try another recording position",
-          "Replay at the same volume",
-          "Hear the third call"
+          "Choose the signal",
+          "Raise the gain",
+          "Move the microphone"
         ],
         "diagramStepNotes": [
-          "The bird is what Ellie wants to keep.",
-          "Both sounds get louder together.",
-          "The bird is closer, while the road is still behind the wall.",
-          "Using the same volume makes the clips easier to compare.",
-          "The bird is audible even as a car goes past."
+          "Speech is wanted. The fan interferes.",
+          "Within the linear range, both get louder together.",
+          "Closer to speech and farther from the fan, try the same line again."
         ],
         "mapping": [
-          "The third bird call → Wanted signal.",
-          "Passing traffic → Noise masking the signal.",
-          "The bend in the path → A new balance between the two recorded sounds."
+          "Choose the signal → Speech is wanted. The fan interferes.",
+          "Move the microphone → Closer to speech and farther from the fan, try the same line again."
         ],
-        "boundary": "Birds and passing traffic vary between takes. This comparison shows which recording is clearer. It does not measure a numerical signal-to-noise ratio.",
-        "reflection": "If a speaker stands next to a loud background speaker, what might happen when you move the microphone closer?"
+        "boundary": "Listening tests intelligibility but gives no precise ratio. Overloading the recording can introduce distortion.",
+        "reflection": "During a station interview, when might more recording gain be of little help?"
       },
       "references": [
         {
@@ -635,44 +644,46 @@
       "fieldTitle": "Electronics and automation",
       "fieldTitleZh": "电子与自动化",
       "mode": "mechanism-explainer",
-      "titleZh": "小熊一直在倒水",
-      "summaryZh": "断掉控制盒电源，科学馆小熊的灯熄了，水还在流。许安换了会在失电时回到关闭位置的演示阀，再看水究竟停没停。",
+      "titleZh": "小熊收工了吗",
+      "summaryZh": "科学馆开门前一天，我给小熊断了电。它一动不动，还在往杯子里倒水。",
       "storyParagraphsZh": [
-        "绿灯灭了，小熊还在倒水。许安刚让搭档在排练中断开控制盒的电源，看看没电时水会不会停。离科学馆开门还有一天。她盯着那只杯子，水已经碰到杯沿。小熊的手一动不动，水却还顺着细管从它掌心往下流。",
-        "托盘里响了一滴。许安没去碰小熊，先推了个空杯过去。搭档关住上方水箱，她才把满杯端起来。灯熄得快，水停得晚，因为小熊手里的阀没动。控制盒平时负责开阀，也负责关。关阀也要靠那个盒子发出动作。断电后没人让阀门动，所以它留在开的位置。",
-        "他们当天借来另一种演示阀。通电时，它能打开。失去电源时，它会自己回到关的位置。许安先让水流稳，挑了个还没装满的杯子，请同事再断一次电。绿灯灭掉，管子既有的水又落下几滴。许安等了片刻，杯里的水面没再抬高。她摸出干纸巾，把刚才溅在托盘里的几滴吸掉。",
-        "开馆那天，有个孩子问能不能看小熊突然停下来。许安等到杯底刚盖住才让搭档断电。孩子凑过去数完三滴，转头问她：“电再回来，它现在就接着倒吗？”",
-        "“来电以后它还关着，要等我们看过杯子，再按启动。”许安把半杯水放到一旁，给下一位换了个空杯。"
+        "我答应女儿，科学馆一开门就带她去看我做的小熊。小熊会给客人倒水，胸口那盏绿灯一灭，它就该收工了。",
+        "至少彩排之前，我是这么想的。",
+        "搭档按计划切断控制盒的电源。绿灯灭了，小熊一动不动。水却还顺着它手心里那根管子往下流。水面碰到杯沿，一滴水从托盘上蹦了出去。我连忙把第二只空杯子推进去，搭档跑去关了上面的水箱。",
+        "我蹲到小熊身边一看，那道让水通过的小阀门还开着。",
+        "平时，控制盒叫它开，它才开。叫它关，它才关。断了电，连那声“关”也没人喊了。水箱还在高处，水照样往下淌。",
+        "后来我们换了个演示阀，得一直有电才开得住。让小熊倒到半杯，再试着断电。绿灯灭了，阀门自己关上，管子里原有的水又落了几滴。等了一会儿，杯里的水没再往上长。",
+        "第二天，我们把断电这一段也演给孩子们看。女儿第一个跑过来。杯底刚盖上一层水，搭档就断了电。女儿蹲到杯子边上数。",
+        "“一，二，三。”",
+        "她的指头横在杯子外头，贴着水面比了一会儿，水没再涨。她抬起头：“爸爸，要是这会儿又有电呢？”",
+        "我们把电接回去。绿灯亮了，小熊没倒水。除了换阀，我们还改了启动方式，恢复供电后要重新按一次。我检查过杯子，换了个空的，才按下启动。",
+        "排在后面的小男孩问她：“灯一灭，它就停了吧？”",
+        "女儿把他往杯子跟前让了让。“你蹲下来，我教你数。”"
       ],
       "overallZh": "断掉控制盒电源，科学馆小熊的灯熄了，水还在流。许安换了会在失电时回到关闭位置的演示阀，再看水究竟停没停。",
       "conceptNameZh": "故障安全设计",
       "explanationParagraphsZh": [
-        "故障安全设计先问哪种故障可能造成什么损害，再让装置在该故障下进入能降低风险的状态。小熊失电时水源仍有水。只看指示灯辨别不了水阀的位置，新阀在这次指定故障下会关。等重新检查再启动，还能避免复电后立刻向杯里倒。"
+        "故障安全设计要先说清担心什么故障、可能带来什么后果。这里断电后水箱仍能供水，让阀门失电时回到关闭位置，可以减少溢水风险。恢复供电后另等一次启动，免得水又流起来。"
       ],
       "moduleZh": {
-        "intro": "灯灭后，看看水有没有停",
-        "diagramTitle": "断电演示的两次结果",
+        "intro": "绿灯灭掉的那一刻，水在哪里？",
+        "diagramTitle": "观察水面",
         "diagramSteps": [
-          "先确认要测试失电",
-          "第一次阀门仍开",
-          "换成会自行关闭的演示阀",
-          "重复断电观察水面",
-          "检查杯子后手动重启"
+          "原来的阀门",
+          "换阀再看",
+          "重新供电"
         ],
         "diagramStepNotes": [
-          "上方的水依然可能下流。",
-          "指示灯变暗，杯子却继续满。",
-          "切断同一份控制电源。",
-          "几滴余水落完，水面保持原位。",
-          "电回来仍先检查展示是否能继续。"
+          "断电时没有关阀指令，水仍往下流。",
+          "失电时阀门关闭，管内余水落下后水面不再上升。",
+          "装置等待工作人员查看杯子并按下启动。"
         ],
         "mapping": [
-          "灯灭 → 通电指示的一项变化.",
-          "阀门自行回到关闭 → 对指定故障的保护动作.",
-          "观察杯中水面 → 验证实际后果."
+          "原来的阀门 → 断电时没有关阀指令，水仍往下流。",
+          "重新供电 → 装置等待工作人员查看杯子并按下启动。"
         ],
-        "boundary": "关闭只对应这个演示指定的故障和水溢出的风险。换了故障或需要维持服务的场景，保护状态要另作判断。",
-        "reflection": "如果一个装置的停机本身也会有风险，应该先查清哪两件事再选它的保护状态？"
+        "boundary": "关闭对应的是这里的失电和溢水情境。其他故障或需要持续工作的装置，合适状态可能不同。",
+        "reflection": "停电时走廊指示灯也全灭，能照搬小熊的做法吗？"
       },
       "referencesZh": [
         {
@@ -688,44 +699,46 @@
           "use": "支持在适用情况下，故障安全设计应考虑部件或系统失效时无需额外操作即可趋向指定安全状态，并考虑失效模式和可检测故障；本篇只借用这一一般原则解释清水教学演示，不把核设施要求当成其他设备的设计认证。"
         }
       ],
-      "title": "The Bear Kept Pouring",
-      "summary": "The museum bear’s light goes out, but it keeps pouring. Anna tries a valve that returns to closed when power fails and watches the water to see whether it stops.",
+      "title": "Is the Bear Off Duty?",
+      "summary": "The day before the science museum opened, I cut the power to our bear. He stood perfectly still and kept pouring.",
       "storyParagraphs": [
-        "The green light went out. The bear kept pouring. Anna had asked her colleague to cut power to the control box during rehearsal and see whether the water stopped. The science museum was due to open the next day. She watched the water reach the rim of the cup. The bear's paw hadn't moved, but water was still running through the little tube in it.",
-        "A drop hit the tray. Anna slid an empty cup under the tube. Her colleague shut off the supply at the tank above them, and she lifted the full cup away. The light had gone out at once and the water didn't stop until he shut it off. The valve in the bear's paw hadn't moved. The control box normally opened it and closed it. When it lost power, the valve stayed open.",
-        "They borrowed a different demonstration valve that day. It could open while it had power. If the power went out, it would return to the closed position on its own. Anna waited for a steady stream, put a cup with room left under the tube and had her colleague cut the power again. The light went out and a few drops still in the tube fell into the cup. She waited. The water level didn't rise again. She found a dry paper towel and wiped the drops off the tray.",
-        "On opening day, a child asked to see the bear stop suddenly. Anna waited until the bottom of the cup was covered, then asked her colleague to cut the power. The child leaned in and counted three drops. “When the power comes back, does it start pouring again?”",
-        "“It stays shut when power comes back. We check the cup and then press Start.” Anna put the partly filled cup aside and set out an empty one for the next child."
+        "I’d promised my daughter she could come see the bear I’d built as soon as the museum opened. He poured water for visitors. When the green light on his chest went out, his shift was over.",
+        "Or so I thought until rehearsal.",
+        "My colleague cut power to the control box as planned. The green light went out. The bear froze. Water kept coming down the tube in his paw. It reached the rim and a drop bounced off the tray. I slipped an empty cup under the stream. My colleague hurried over and shut the tank above it.",
+        "I crouched beside the bear. The little valve that let water through was still open.",
+        "Usually the control box told it to open and told it to close. Without power there was nobody left to say “Close.” The tank was still up high. Water kept flowing down.",
+        "We tried a demonstration valve that needed power to stay open. At half a cup we cut power again. The green light went out. The valve closed by itself. A few drops already in the tube fell into the cup. We waited. The level held steady.",
+        "Next day we showed the children what happened when the power went off. My daughter was first in line. As soon as water covered the bottom of the cup my colleague cut power. She crouched down to count.",
+        "“One, two, three.”",
+        "She held a finger against the side of the cup at the waterline and waited. The level stayed put. She looked up. “Dad, what if the power comes back now?”",
+        "We brought the power back. Green light on. No water. Along with the valve change we’d changed how the bear restarted. Someone had to press Start again. I checked the cup and switched to an empty one before pressing the button.",
+        "The boy behind her asked, “He stops when the light goes out, right?”",
+        "My daughter stepped aside. “Come down here. I’ll show you how to count.”"
       ],
       "overall": "The museum bear’s light goes out, but it keeps pouring. Anna tries a valve that returns to closed when power fails and watches the water to see whether it stops.",
       "conceptName": "Fail-safe design",
       "explanationParagraphs": [
-        "Fail-safe design considers what harm a particular failure could cause and gives the system a response that lowers the risk. In the demonstration, the tank can still supply water when the controls go dark. An indicator light does not show whether the valve has closed. The new valve returns to closed on power loss, and the team checks the cup before starting again."
+        "Fail-safe design begins with a particular failure and the harm it could cause. Here the tank still supplies water during power loss, so a valve that closes then reduces overflow risk. A separate restart keeps flow from resuming unexpectedly."
       ],
       "module": {
-        "intro": "Check the water after the light goes dark",
-        "diagramTitle": "Two rehearsals for a power loss",
+        "intro": "Where is the water when the light goes out?",
+        "diagramTitle": "Watch the waterline",
         "diagramSteps": [
-          "Choose a loss-of-power test",
-          "See the first valve stay open",
-          "Fit a valve that returns to closed",
-          "Test again and watch the cup",
-          "Check before restarting"
+          "Original valve",
+          "Replacement",
+          "Power returns"
         ],
         "diagramStepNotes": [
-          "Water can still flow from the tank above.",
-          "The light goes dark, while the cup keeps filling.",
-          "The new demonstration valve closes when power fails.",
-          "The last drops fall and the level stops rising.",
-          "Restored power leaves time to check the cup."
+          "Power fails before any close command. Water keeps flowing.",
+          "The valve closes on power loss. Residual drops fall, then the level steadies.",
+          "The bear waits for a cup check and a fresh start."
         ],
         "mapping": [
-          "The light goes out → One indicator of a power change.",
-          "The valve returns to closed → Protective response to the selected fault.",
-          "The water level stops rising → Observation of the actual outcome."
+          "Original valve → Power fails before any close command. Water keeps flowing.",
+          "Power returns → The bear waits for a cup check and a fresh start."
         ],
-        "boundary": "Closing the valve addresses this demonstration’s chosen failure and overflow risk. Other failures or systems that need an uninterrupted service can call for a different protective state.",
-        "reflection": "If stopping a device also carries a risk, what would you check before deciding how it should respond to a fault?"
+        "boundary": "Closing addresses this loss of power and risk of overflow. A different failure or a service that must continue may need a different state.",
+        "reflection": "Would turning off be a good response to a blackout for every corridor sign?"
       },
       "references": [
         {
@@ -765,43 +778,45 @@
       "fieldTitle": "Mechanics and metal trades",
       "fieldTitleZh": "机械与金属工艺",
       "mode": "mechanism-explainer",
-      "titleZh": "先别剪那卷松紧带",
-      "summaryZh": "六顶纸帽等着换带。新松紧带比旧的多拉长 1 厘米，陈意差点把整卷放回去。",
+      "titleZh": "第一顶会谢幕的帽子",
+      "summaryZh": "再过二十分钟，六个小演员就要上台。彩排时，最先给观众鞠躬的是妹妹的纸帽子。",
       "storyParagraphsZh": [
-        "彩排一低头，齐眉的纸帽就掉到了地上。陈意追着滚进桌底的帽子蹲下去，手上还捏着一卷新松紧带。她答应开场前给六顶帽子都换一根，可试样上的新料一拉长了 2 厘米，旧料只长了 1 厘米。再换上容易拉长的带子，怕是还得捡帽子。",
-        "俞林拿两条试样过来。它们摆齐一端，另一端差了一大截。旧料没拉时，两道记号离了 10 厘米，新料两道记号离了 20 厘米。陈意用手指沿两道记号走了一遍。“长一倍，拉长的也刚好是一倍？”",
-        "俞林把记录并在一起。两条试样一样厚，新料却有两倍宽。沿长边拉时，新料是用两倍的力拉的，摊到原来的截面上，每平方毫米分到的力和旧料一样。陈意用尺子点了点那两行数字。旧料伸长 1 厘米，占原来 10 厘米的十分之一。新料伸长 2 厘米，也是原来 20 厘米的十分之一。",
-        "在这一次试验里，两条试样拉长的比例其实一样。做成帽带以后有没有合适的松紧，还得戴在头上试。她先剪一段新料，用布夹夹到帽子两侧。齐眉试戴了两回，陈意把布夹往里挪了一点，才拿起针线。",
-        "齐眉低头捡起地上的节目单，再抬头时，纸帽还在。陈意这才把另外五顶排上桌，留给下一轮试戴。"
+        "妹妹一低头，纸帽子就滚下了台。她一路追到桌底下，我拿着一卷新松紧带站在台边，迟迟没敢下剪子。",
+        "我答应给六顶纸帽子换帽带。可同学刚帮我拉过两条试样，沿带子往两头拉，旧带子上两道记号之间长了一厘米，新带子上足足长了两厘米。这要换上去，谢幕时我岂不得在底下拿个筐接帽子？",
+        "“你光看长了多少？”他把两根带子在桌上一铺。",
+        "都还没拉时，旧带子上两道黑线隔十厘米。新带子上，隔了二十厘米。我拿手一比。十厘米多出一厘米，二十厘米多出两厘米，不都是长了十分之一？",
+        "我刚想问他是不是偷偷给新带子使了更大的劲，他倒先承认了：“足足两倍。”",
+        "两条一样厚，新的却有旧的两倍宽。他把两根带子的切口竖给我看。“你看，这个切口能并排放下两个旧的。”两倍的力，摊在两倍大的切口上，每一小块分到的力正好一样。",
+        "“那我照旧长度剪六根？”",
+        "妹妹从桌子底下冒出个脑袋：“你先问问我呀。”",
+        "我先剪一根，用两个小夹子夹在帽子两边。妹妹朝我鞠了个躬，赶紧伸手扶住帽檐。我把夹子往里挪一点，问她勒不勒。等她说“这儿正好”，才拿针线缝上。",
+        "她低头捡起地上的节目单，再抬头，帽子还在。",
+        "剩下五个小脑袋，已经在桌边排好了队。"
       ],
       "overallZh": "六顶纸帽等着换带。新松紧带比旧的多拉长 1 厘米，陈意差点把整卷放回去。",
       "conceptNameZh": "应力与应变",
       "explanationParagraphsZh": [
-        "试样受直拉时，工程应力是拉力除以原始截面积，工程应变是伸长量除以标记间的原长。新试条原截面是两倍大，拉力也是两倍，所以工程应力相同。旧试条伸长 1/10，新试条也伸长 2/20，两者的工程应变都为 10%。两条数据只对比了同一应力的这一个点。"
+        "直拉试样时，工程应力是拉力除以原始截面积，工程应变是伸长量除以标记间的原长。新带子截面积和拉力都翻倍，应力相同。伸长量和原长也都翻倍，应变同为10%。"
       ],
       "moduleZh": {
-        "intro": "两个数字看着差一倍，先弄清它们各自是从什么尺寸出发的。",
-        "diagramTitle": "把同一次拉伸换成应力和应变来比",
+        "intro": "多长了一厘米，能判定更容易拉长吗？",
+        "diagramTitle": "比较两条松紧带",
         "diagramSteps": [
-          "找出不同的试样",
-          "按原截面换算拉力",
-          "用原长换算伸长",
-          "比较同一测试点",
-          "让实际用法再验证"
+          "看截面",
+          "看拉力",
+          "看变化比例"
         ],
         "diagramStepNotes": [
-          "新试样的初始标距加倍，厚度相同、宽度加倍。",
-          "拉力和原截面同为两倍，每平方毫米分到的力相同。",
-          "一条是 1÷10，另一条是 2÷20，都伸长了原长的 10%。",
-          "两条在同一工程应力下达到同一工程应变。",
-          "纸帽上带子的实际长度会影响松紧，先用夹子试戴。"
+          "同厚，宽两倍，原始截面积就是两倍。",
+          "两倍的力分到两倍的面积，每平方毫米分得一样多。",
+          "旧带1除以10，新带2除以20，都是十分之一。"
         ],
         "mapping": [
-          "拉力除以原截面积 → 工程应力。",
-          "伸长量除以原长 → 工程应变。"
+          "看截面 → 同厚，宽两倍，原始截面积就是两倍。",
+          "看变化比例 → 旧带1除以10，新带2除以20，都是十分之一。"
         ],
-        "boundary": "一个测试点不代表整条应力—应变曲线，也看不出卸载恢复、反复使用或不同松紧尺寸时的表现。",
-        "reflection": "两条带子同厚，短条 10 厘米，长条 20 厘米。后者宽两倍，受力两倍，伸长分别是 1 厘米和 2 厘米。如何比较应力与应变？这个结果能保证两种带子实际用起来一样吗？"
+        "boundary": "只比较了同一应力下的一个点。卸力后能否复原、反复戴着舒不舒服还得另看。",
+        "reflection": "两根等粗的带子，标记间原长不同，怎样比较一次拉伸？"
       },
       "referencesZh": [
         {
@@ -811,43 +826,45 @@
           "use": "支持工程应力使用原截面积、工程应变使用原长度，以及初始弹性响应与永久变形属于不同判断；本篇只取其入门定义，不用于结构选材或安全认证。"
         }
       ],
-      "title": "Don’t Cut That Roll Yet",
-      "summary": "Six paper hats need new elastic. The new strip stretched an extra centimetre, and Iris nearly put the roll back.",
+      "title": "The First Hat to Take a Bow",
+      "summary": "Twenty minutes to showtime. At rehearsal my sister’s paper hat took the first bow.",
       "storyParagraphs": [
-        "When Bea bent down at rehearsal, her paper hat fell off. Iris ducked under the table to retrieve it, still holding a roll of new elastic. She had promised to replace the elastic on all six hats before the show. But the new test strip had stretched two centimetres, and the old one only one. If she chose elastic that stretched too readily, she’d be picking hats up all evening.",
-        "Alex brought over both test pieces. He lined up one end and the other ends were nowhere near each other. Before they were stretched, the marks on the old piece had been ten centimetres apart. On the new one they’d been twenty apart. Iris ran a finger from one mark to the other. “Twice as long, and it stretched twice as far?”",
-        "Alex put the records side by side. The two strips were equally thick, but the new one was twice as wide. It had been pulled lengthwise with twice the force. That meant the force for each square millimetre of the original cross-section was the same. Iris tapped the two lines with her ruler. One centimetre was a tenth of the old strip’s ten. Two was a tenth of the new strip’s twenty.",
-        "Under that one test, both strips had stretched by the same fraction. How snug a finished hat would feel was something Bea could tell her. Iris cut one piece from the new roll and clipped it to the sides of the hat. Bea tried it twice. Iris moved the clips in a little before picking up her needle.",
-        "Bea bent to pick up her programme. When she stood up again, the hat was still on. Iris laid the other five out on the table for the next fitting."
+        "My sister bent forward and her paper hat rolled offstage. She chased it under a table. I stood in the wings with a roll of new elastic, reluctant to cut.",
+        "I’d promised to replace the straps on six hats. A classmate had just tested two strips, pulling lengthwise. Between two marks, the old one grew by a centimeter. The new one grew by two. Was I going to need a basket to catch all those hats at curtain call?",
+        "“You’re only looking at how much longer they got?” He laid both strips on the table.",
+        "Before the pull, the marks on the old strip were ten centimeters apart. On the new one they were twenty apart. One extra on ten. Two extra on twenty. Hadn’t both stretched by a tenth?",
+        "I was about to accuse him of pulling harder on the new strip when he owned up. “Twice as hard.”",
+        "Same thickness, but the new elastic was twice as wide. He held up the cut ends. “Two of the old ends would fit side by side on this one.” Twice the pull spread over twice the area. The same force per square millimeter.",
+        "“Right. Cut six the old length?”",
+        "My sister’s head popped up from under the table. “How about asking me first?”",
+        "I cut a single strap and clipped it to both sides of her hat. She took a bow and grabbed the brim. I moved the clips in a little. “Too tight?” I waited for her “Just there” before stitching it in place.",
+        "She bent to pick up her program. Up she came, hat and all.",
+        "Five more heads were lined up at the table."
       ],
       "overall": "Six paper hats need new elastic. The new strip stretched an extra centimetre, and Iris nearly put the roll back.",
       "conceptName": "Stress and strain",
       "explanationParagraphs": [
-        "In a straight pull, engineering stress is the force divided by the strip’s original cross-sectional area. Engineering strain is the extension divided by the original length between the marks. The new strip had twice the original area and was pulled with twice the force, so the engineering stress was the same. The two extension ratios were 1/10 and 2/20. Both strains were 10%. That compares a single point at a common stress."
+        "Under axial tension, engineering stress is force divided by original cross-sectional area. Engineering strain is extension divided by original gauge length. Force and area both doubled, so stress was equal. Extension and length doubled too, giving 10% strain in each strip."
       ],
       "module": {
-        "intro": "Before comparing the numbers, check the size of each piece before it was stretched.",
-        "diagramTitle": "Compare the stress and strain in a pull",
+        "intro": "Does one extra centimeter mean the new strip stretches more easily?",
+        "diagramTitle": "Two strips under tension",
         "diagramSteps": [
-          "Compare the original strips",
-          "Divide the force by original area",
-          "Divide the extension by original length",
-          "Compare the matching test point",
-          "Try the elastic on a hat"
+          "Compare areas",
+          "Compare forces",
+          "Compare proportions"
         ],
         "diagramStepNotes": [
-          "The new strip starts with twice the length between marks and twice the width, with the same thickness.",
-          "Doubling force and original area leaves the same force per square millimetre.",
-          "One divided by ten and two divided by twenty both give 10%.",
-          "The two strips reach the same engineering strain at the same engineering stress.",
-          "The length of the elastic in the finished hat affects the fit, so Iris clips it in and tries it first."
+          "Same thickness and twice the width gives twice the original area.",
+          "Twice the pull over twice the area gives the same force per unit area.",
+          "One over ten and two over twenty both give a tenth."
         ],
         "mapping": [
-          "Force divided by original cross-sectional area → Engineering stress.",
-          "Extension divided by original length → Engineering strain."
+          "Compare areas → Same thickness and twice the width gives twice the original area.",
+          "Compare proportions → One over ten and two over twenty both give a tenth."
         ],
-        "boundary": "One test point does not tell you the whole relationship between stress and strain, how far the strip springs back or how it behaves with repeated use or a different fit.",
-        "reflection": "Two strips have the same thickness. One is 10 centimetres long and the other 20. The longer strip is twice as wide and pulled twice as hard. They extend by 1 and 2 centimetres respectively. How do their stresses and strains compare? What does that still leave to check when you use them?"
+        "boundary": "This compares one stress level. Recovery after unloading and comfort in repeated use still need checking.",
+        "reflection": "How would you compare two equally thick and equally wide strips with different distances between marks?"
       },
       "references": [
         {
@@ -882,43 +899,48 @@
       "fieldTitle": "Mechanics and metal trades",
       "fieldTitleZh": "机械与金属工艺",
       "mode": "mechanism-explainer",
-      "titleZh": "少了一张名字牌",
-      "summaryZh": "照片都在，名字牌掉了。周潼往上一看，昨天刚用过的夹子上多了一条细线。",
+      "titleZh": "它明明每次都弹回来了",
+      "summaryZh": "叔叔来取样品的那天，我把打好包的纸箱又往桌子底下推了推。",
       "storyParagraphsZh": [
-        "一桌照片都还在，只有那张写名字的小牌朝下躺在桌上。周潼往上一看，昨天刚换过牌子的金属夹还挂着。她捏了一下，夹子没合回来。弯的地方有一道细线。",
-        "展览每半天换一组照片，小牌也跟着换。弟弟周恒拿来两只同批的新夹子。周潼先看了看弯折处，两只表面都没看出细线。周恒把其中一只捏开，松手，它就立刻合上。他把这一只留作对照，只反复开合另一只。两只都只张到刚好能夹住纸牌的程度。",
-        "第二只起初也一下就合上。周恒隔一段停下来，放到台灯下看弯折的地方。又开合一阵以后，他叫周潼来看。同一个位置出现了一道短线。等他再反复开合并回来检查时，那条线变长了。桌上只夹过一次的那只，表面还看不出裂纹。",
-        "门外有人问能不能进了。周潼先找了一个不用开合的桌面卡座，把牌子重新立起来。至于墙上那几个旧夹能撑多久，单看桌上的这两只还没法说。她把带裂纹的那只贴了张纸，免得忙起来又拿去挂卡片。",
-        "第一位客人俯身看了很久，问周潼牌上这个名字该怎么念。她把相邻两张照片往旁边让了让，让那张牌正对着他。"
+        "我给叔叔的玩具店做了个会鞠躬的小木人。按一下帽子，他弯下腰，一松手，帽子底下那根小弹簧就把他顶回去。",
+        "叔叔特别喜欢，约好下星期五来取样品，摆在收银台旁边。",
+        "“每天得鞠多少个躬呀？”我弟问。",
+        "这我倒没想过。我试过一次按得最深的，松手就弹回来了。可要是小孩子排着队来按呢？",
+        "做样品还剩几根同一批钢丝绕的弹簧。我们挑了两根，放到试验台旁边。先对着灯看过，都看不见裂纹。第一根压到测力表上那道红线，再放开。对着灯一照，还是好好的，就把它搁到一旁。",
+        "第二根换到同一个试验台。每回都压到同一道红线，再退回起点。试验台一下一下地响。每隔一阵，我们停下来照着灯看一遍。",
+        "头几回，弟弟总说：“好着呢。”",
+        "有一天，他没说话，把台灯往我这边推了推。一条比头发丝还细的线，得把弹簧转到某个角度才看得见。",
+        "“第几下裂的？”我问。弟弟摇摇头。我们只知道上回检查时还没看见。",
+        "又试了一阵，那道裂纹顺着钢丝往前爬了一小截。弹簧照样弹回来。",
+        "星期五，叔叔在门口喊：“我来接那小家伙上班啦！”",
+        "我把纸箱往里推了推，说再给我几天。",
+        "“怎么，他还没学会鞠躬？”",
+        "“会了。”我把试验台边的灯拧亮，“我想让他明天也能直起腰来。”"
       ],
       "overallZh": "照片都在，名字牌掉了。周潼往上一看，昨天刚用过的夹子上多了一条细线。",
       "conceptNameZh": "材料疲劳",
       "explanationParagraphsZh": [
-        "材料受到反复变化的力时，微小损伤可能累积，裂纹会在多次使用中出现或长大。这叫材料疲劳。两只小夹子的开合幅度相近。一只只开合一次，检查时未见裂纹。另一只反复开合，裂纹在先后两次观察间变长。一次夹纸没有出问题，不能代表一直夹下去也一样。"
+        "材料疲劳指反复受力时损伤可能逐步累积，裂纹会出现或长大。一次受力后看不出裂纹，不能据此判断它能一直重复同样的动作。"
       ],
       "moduleZh": {
-        "intro": "同样的动作做一次和反复做，结果可能不同。",
-        "diagramTitle": "夹子用久了，发生了什么",
+        "intro": "还能弹回来，为什么先不交货？",
+        "diagramTitle": "在同一束灯光下看弹簧",
         "diagramSteps": [
-          "找到出问题的位置",
-          "先看两只新夹",
-          "对照一次和多次",
-          "复查线有没有长",
-          "先换能用的卡座"
+          "一次受力",
+          "一次次重复",
+          "前后观察"
         ],
         "diagramStepNotes": [
-          "掉下的姓名牌提醒周潼，旧夹子可能已经失去夹持能力。",
-          "同批新夹起初肉眼都没看出细线。",
-          "两只开到相近程度，一只一次，另一只反复开合。",
-          "多次开合的弯折处出现裂纹，后来观察到裂纹更长。",
-          "先让名字牌立起来，留下有裂纹的夹子继续核对。"
+          "第一根压到规定读数后放开，没有看到裂纹。",
+          "第二根每次到相同读数再放开，隔一阵就检查。",
+          "细线出现后又变长，弹簧却还能弹回来。"
         ],
         "mapping": [
-          "一次开合与反复开合 → 不同的受力历史。",
-          "先看到细线，后来线变长 → 可观察到的裂纹扩展。"
+          "一次受力 → 第一根压到规定读数后放开，没有看到裂纹。",
+          "前后观察 → 细线出现后又变长，弹簧却还能弹回来。"
         ],
-        "boundary": "一次短小的演示说明应考虑反复使用，不能据此预测同批零件的寿命。裂纹也可能受原有缺陷、开合幅度及材料差异影响。",
-        "reflection": "两个同款装纸用的弯折金属片，一只夹过一次没发现裂，另一只反复使用后出现一道越来越长的线。你会改变哪种检查？这能判断还在用的全部夹子多久坏吗？"
+        "boundary": "两根弹簧不足以推算一批零件的寿命。原有缺陷和受力条件都可能影响结果。",
+        "reflection": "换一批材料，想比较反复使用时的表现，哪些条件需要相同？"
       },
       "referencesZh": [
         {
@@ -934,43 +956,48 @@
           "use": "支持疲劳与反复或波动载荷、环境因素、断裂力学和寿命管理有关的广泛范围；该航空资料不用于提供本虚构金属试片的通用检查间隔、寿命或疲劳强度。"
         }
       ],
-      "title": "The Missing Name Card",
-      "summary": "The photographs are all there, but a name card has fallen. June looks up and sees a fine line in the clip she used yesterday.",
+      "title": "It Kept Springing Back",
+      "summary": "The day my uncle came for the prototype, I nudged the box a little farther under the table.",
       "storyParagraphs": [
-        "All the photographs were still there. Only one name card lay facedown on the table. June looked up. The clip she’d used when she changed the card yesterday was still hanging there. She squeezed it. It didn’t spring shut. There was a fine line by the bend.",
-        "The show used a different set of photographs every half day, and the cards changed with them. June’s brother Oliver brought over two new clips from the same batch. June looked at the bends and couldn’t see a line on either one. Oliver squeezed one open, then let go. It snapped shut. He set that one aside and kept opening and closing the other. He only opened either clip far enough to take a card.",
-        "At first the second clip snapped shut just as quickly. Oliver stopped every so often to look at the bend under a desk lamp. After a while he called June over. There was a short line in the spot he’d been checking. He worked the clip some more and looked again. The line had grown. He still couldn’t see a crack on the clip he’d opened just once.",
-        "Someone at the door asked whether they could come in. June found a tabletop holder that didn’t need to open and stood the card up again. The two clips on the table told her little about how long the old ones still up would last. She stuck a note on the cracked clip so no one would reach for it in a rush.",
-        "The first visitor leaned over the table for a long time. He asked June how to pronounce the name on the card. She moved the photographs on either side a little so the name faced him."
+        "I made a wooden man for my uncle’s toy shop. Press his hat and he bows. Let go and a little spring under the hat brings him upright.",
+        "My uncle loved him. Next Friday he’d come and collect the prototype for the counter by the till.",
+        "“How many bows a day?” my brother asked.",
+        "I hadn’t thought of that. I’d pushed the hat down as far as it went once and up he’d popped. What if a line of kids came in to have a go?",
+        "We took two spare springs from the prototype batch to the test stand. Both came from the same batch of steel wire. Under a lamp neither showed a crack. We compressed the first one to the red mark on the force gauge and let go. Still looked fine. We set it aside.",
+        "We put the second spring on the same stand. Every cycle took the needle up to that same red mark and back to the start. The stand kept up its little rhythm. Every so often we stopped to look under the lamp.",
+        "The first few times my brother said, “Looks good.”",
+        "One day he said nothing. He slid the lamp my way. A hairline so fine you had to turn the spring just so to see it.",
+        "“Which bow did that?” I asked. He shook his head. All we knew was that we hadn’t seen it at the last check.",
+        "Another stretch on the stand and the crack had crept a little farther along the wire. The spring still sprang back.",
+        "On Friday my uncle called from the door. “Here to take the little fellow to work!”",
+        "I nudged the box farther in and asked for a few more days.",
+        "“Hasn’t learned to bow yet?”",
+        "“He has.” I turned up the lamp by the stand. “I’d like him to be able to stand up straight tomorrow too.”"
       ],
       "overall": "The photographs are all there, but a name card has fallen. June looks up and sees a fine line in the clip she used yesterday.",
       "conceptName": "Material fatigue",
       "explanationParagraphs": [
-        "When a material is loaded over and over, small amounts of damage can build up. A crack may appear or grow through repeated use. This is called fatigue. The two clips opened about the same distance. There was no visible crack on the clip opened once, while a crack on the repeatedly opened clip grew between checks. Holding a card one time tells you little about what will happen after many changes."
+        "Material fatigue involves damage that can accumulate under repeated loading. Cracks may appear or grow. A single pull or push with no visible crack tells little about how long an item can keep repeating that motion."
       ],
       "module": {
-        "intro": "Doing the same thing once and doing it many times can have different effects.",
-        "diagramTitle": "What happened to the clip with use?",
+        "intro": "Why hold back a spring that still works?",
+        "diagramTitle": "Two springs under the lamp",
         "diagramSteps": [
-          "Find where the problem appeared",
-          "Look at two new clips first",
-          "Compare one opening with many",
-          "Check the line again",
-          "Use a holder that stays open"
+          "Load once",
+          "Repeat",
+          "Compare inspections"
         ],
         "diagramStepNotes": [
-          "A card on the table is a clue that its clip has lost its grip.",
-          "The two new clips from the same batch show no line at first.",
-          "Oliver opens each about the same amount, one once and one repeatedly.",
-          "A crack appears by the bend on the second clip and looks longer when he checks again.",
-          "June gets the card upright and puts the cracked clip aside for another look."
+          "After one trip to the chosen force and back, the first has no visible crack.",
+          "The second reaches the same force each cycle, with inspections at intervals.",
+          "A hairline appears and grows while the spring can still return."
         ],
         "mapping": [
-          "One opening compared with many → Different loading histories.",
-          "A short line that then grows → Visible crack growth."
+          "Load once → After one trip to the chosen force and back, the first has no visible crack.",
+          "Compare inspections → A hairline appears and grows while the spring can still return."
         ],
-        "boundary": "This brief comparison supports paying attention to repeated use. It does not predict when other clips will fail. Starting flaws, how far a clip opens and differences in materials can all matter.",
-        "reflection": "One metal paper clip looks fine after being opened once. A matching clip shows a line that gets longer after repeated use. What check would you add, and can you tell how much longer all the other clips will last?"
+        "boundary": "Two specimens cannot predict the life of a batch. Initial flaws and loading conditions may affect the outcome.",
+        "reflection": "When comparing another batch under repeated loads, what should stay the same?"
       },
       "references": [
         {
@@ -1010,43 +1037,47 @@
       "fieldTitle": "Mechanics and metal trades",
       "fieldTitleZh": "机械与金属工艺",
       "mode": "mechanism-explainer",
-      "titleZh": "这一对字牌塞不进去",
-      "summaryZh": "两张字牌单独量都合格，放在一起却卡进了木座。梅佳伸手量了量槽的两头。",
+      "titleZh": "正好，差了一点",
+      "summaryZh": "给蛋糕摊取了个最省事的名字，两个字。姐姐的蛋糕都烤好了，我的招牌还没摆出来。",
       "storyParagraphsZh": [
-        "“名字就两个字，怎么还没摆出来？”邻桌已经把蛋糕搬上了台。梅佳把写着摊名的两张字牌并排对齐，一起往木座的小槽里推。两张没到槽底就卡住了。她抽出来，擦掉木座上的面粉印，又试了一次，还是进不去。",
-        "做木座的人说，每张牌宽 40 毫米，上下半毫米都可以。梅佳量过，两张各是 40.5 毫米，都刚好在单张允许的上限。她把字牌并紧，发现一边已经抵到槽边，另一边还多出一丝。",
-        "她量了两头挡边之间能放牌的净宽，80.8 毫米。两张牌挨着是 81 毫米，比里面宽 0.2 毫米。她从写了一半的备牌里找到一张正好 40 毫米宽的，重写了第二个字。总宽变成 80.5 毫米，这一次她用两根指头就把牌推进去了。",
-        "邻桌要借走另外两个同款木座。梅佳找出配套的牌子，挨个试了一遍，把每一对和试过的木座装在一起。她在包上写了字。下次搭摊时，取出来的牌子还得放回配好的座。",
-        "蛋糕切到第三块，梅佳的摊名才立起来。换下来的那张宽牌回了备牌袋，袋上留了个尺寸。以后换个宽一点的木座，它还能用。"
+        "我和姐姐摆摊卖小蛋糕。她负责烤，我负责写招牌。她问摊子叫什么，我说：“一口一个，正好。就叫正好吧。”",
+        "两个字，一块小木牌写一个，往木座的槽里一推，活儿就算干完了。",
+        "我先放“正”，再放“好”。好字进不去。",
+        "换个顺序，这回不行的是正。",
+        "姐姐用沾了面粉的手在木座上一抹：“你这字写得也太胖了吧？”",
+        "我拿出做木工用的数显卡尺，量给她看。做木牌的人说，每块宽四十毫米，宽一点窄一点都行，别差过半毫米。我的两块，四十点五，四十点五。光看这两个读数，都刚好压在上限上。",
+        "我把牌子并紧，姐姐接过卡尺，量木槽里两块挡边之间能放牌的地方。八十点八毫米。",
+        "两块牌加起来八十一。多出来的零点二毫米，挡得住整整一个“好”字。",
+        "我从备牌里挑出一块正好四十毫米宽的，重新写了个好。加起来八十点五，这回两根手指轻轻一推，两块牌就都进去了。",
+        "姐姐说，要不把刚换下来的扔了。我倒舍不得。换块窄些的“正”，这个“好”就能用。我在它背后写了“40.5，别配另一块宽的”，收进备牌袋。",
+        "招牌刚立起来，姐姐往我嘴里塞了一块，问我味道怎么样。",
+        "我说：“正好。”",
+        "她瞥了一眼招牌：“你量过啦？”"
       ],
       "overallZh": "两张字牌单独量都合格，放在一起却卡进了木座。梅佳伸手量了量槽的两头。",
       "conceptNameZh": "工程公差",
       "explanationParagraphsZh": [
-        "工程公差给尺寸留出允许的变动范围。字牌的标称宽度是 40 毫米，单件允许 39.5 至 40.5 毫米。在同一条槽里并排用时，两块的宽度要相加。最宽的两块各 40.5，总宽就是 81 毫米，放不进实测 80.8 毫米的槽。单件尺寸满足各自的范围，整体装配还要再算。"
+        "工程公差给尺寸规定允许的变动范围。每块牌宽40毫米，允许上下差0.5毫米。两块都取上限，合宽81毫米，反而装不进80.8毫米的槽。配合时得把同一方向的尺寸合起来算。"
       ],
       "moduleZh": {
-        "intro": "找到零件一起使用时，哪个方向的尺寸会加在一起。",
-        "diagramTitle": "两张牌的宽度怎样加到一起",
+        "intro": "两个字单看都合要求，怎么放不进同一只木座？",
+        "diagramTitle": "最宽的一对",
         "diagramSteps": [
-          "核对单件允许范围",
-          "量每张的实际宽度",
-          "量槽的实际净宽",
-          "比较合宽与槽宽",
-          "换一张试配并记录"
+          "先看单块",
+          "再看合宽",
+          "换一块"
         ],
         "diagramStepNotes": [
-          "标称 40 毫米，单件在 39.5–40.5 毫米之间。",
-          "两张都是 40.5 毫米，处在允许的上限。",
-          "在两头挡边之间可用的宽度是 80.8 毫米。",
-          "两张并排是 81 毫米，超出 0.2 毫米。",
-          "改为 40.5 加 40 毫米，配对合宽 80.5 毫米，实物可以滑入。"
+          "规定范围是39.5到40.5毫米。",
+          "两块各40.5，加起来81，比这个槽宽0.2毫米。",
+          "40.5加40，合宽80.5毫米，留下0.3毫米余量。"
         ],
         "mapping": [
-          "40 毫米上下各 0.5 毫米 → 单件宽度的允许范围。",
-          "两张实际宽度相加再比槽宽 → 简单的一维公差叠加。"
+          "先看单块 → 规定范围是39.5到40.5毫米。",
+          "换一块 → 40.5加40，合宽80.5毫米，留下0.3毫米余量。"
         ],
-        "boundary": "实际试过的一对能放进实测的槽。若希望任意配对都可用，还要对照零件最大合宽和槽的最小可用宽度，为顺畅装入留出合适间隙。",
-        "reflection": "两张卡片允许各为 29.8–30.2 毫米，槽内净宽是 60.3 毫米。任意两张一定能放下吗？若一对实测为 30.2 和 29.9 毫米，你怎样判断？"
+        "boundary": "要保证互换，还得比较最大合宽与最小可用槽宽，并考虑松动、测量误差和所需间隙。",
+        "reflection": "若每块最多宽41毫米，槽最窄82毫米，能保证滑得进去吗？"
       },
       "referencesZh": [
         {
@@ -1056,43 +1087,47 @@
           "use": "支持装配功能会受到多个零件尺寸变化累积影响，以及一维最坏情况分析可通过组合允许范围的极端值检查功能约束；不引入概率分布或现代标准合规结论。"
         }
       ],
-      "title": "These Two Tiles Won’t Go In",
-      "summary": "Both tiles measure within their allowed widths. Poppy puts them side by side and they jam in the wooden stand.",
+      "title": "Just Right, Give or Take",
+      "summary": "We picked the easiest name in the world for our cake stall. Two words. My sister finished the cakes before I managed to get the name up.",
       "storyParagraphs": [
-        "“It’s only two letters. Where’s the sign?” The stall next door already had its cakes out. Poppy lined up the two letter tiles side by side and tried to slide them into the slot in the wooden stand together. They caught before they reached the bottom. She pulled them out, wiped a flour mark off the wood and tried again. They still caught.",
-        "The person who’d made the stand had said each tile could be half a millimetre either side of forty. Poppy measured both at 40.5. Each was right at the top of its allowed range. She pressed the tiles together. One end was already against the side of the slot, and the other stuck out a hair.",
-        "She measured the space between the two stops. It was 80.8 millimetres. Together the tiles measured 81, or 0.2 millimetres too wide. She found a spare tile that was exactly 40 millimetres wide and redid the second letter. The pair now measured 80.5. She slid them in with two fingers.",
-        "The stall next door wanted to borrow two more stands like it. Poppy found the tiles, tried the pairs in turn and packed each pair with the stand she’d tested it in. She labelled the packs so the tiles would go back in their matching stands next time.",
-        "By the time the third slice of cake was cut, her sign was up. The wide tile went back into the bag of spares with its width marked on the bag. It could still go in a wider stand another day."
+        "My sister did the baking. I did the sign. What would we call our stall? “One bite each,” I said. “Just right. Let’s call it Just Right.”",
+        "Two words, one little wooden tile per word. Slide them into the holder. Job done.",
+        "I put Just in first. Right wouldn’t fit.",
+        "I reversed them. Now Just wouldn’t fit.",
+        "My sister ran a floury hand over the holder. “Maybe your handwriting’s too fat.”",
+        "I got out our digital calipers. The woodworker said each tile should be forty millimeters wide, give or take half a millimeter. Mine read 40.5 and 40.5. Both readings were right on the upper limit.",
+        "I held the tiles together while my sister measured the space between the stops inside the holder. 80.8 millimeters.",
+        "Together the tiles came to 81. Two tenths of a millimeter were keeping an entire word out.",
+        "I found a blank exactly forty millimeters wide and wrote Right again. Total width, 80.5. A gentle push with two fingers and both slid in.",
+        "“Throw the other one out,” my sister said. I couldn’t. The wide Right would still fit with a narrower Just. I wrote “40.5. Keep away from other wide tiles” on the back and tucked it away.",
+        "The sign was up at last. My sister popped a little cake in my mouth and asked how it tasted.",
+        "“Just right.”",
+        "She glanced at the sign. “Did you measure?”"
       ],
       "overall": "Both tiles measure within their allowed widths. Poppy puts them side by side and they jam in the wooden stand.",
       "conceptName": "Engineering tolerance",
       "explanationParagraphs": [
-        "An engineering tolerance allows a dimension to vary within a specified range. Each letter tile has a nominal width of 40 millimetres and may measure between 39.5 and 40.5. Side by side in one slot, their widths add up. The widest allowed pair measures 81 millimetres and cannot fit an 80.8-millimetre slot. Checking the dimensions of each tile is only the first step in checking the assembly."
+        "Dimensional tolerance sets an allowed range. Each tile has a nominal width of 40 mm with 0.5 mm allowed either way. Two at the upper limit total 81 mm, too wide for an 80.8 mm slot. Widths add when parts sit side by side."
       ],
       "module": {
-        "intro": "Find the direction in which the measurements add when the pieces go together.",
-        "diagramTitle": "How two tile widths add up",
+        "intro": "Why can two acceptable tiles fail to fit together?",
+        "diagramTitle": "The widest pair",
         "diagramSteps": [
-          "Check each tile’s allowed range",
-          "Measure both tiles",
-          "Measure the space inside the slot",
-          "Compare the total width with the opening",
-          "Try a different pair and keep it matched"
+          "Each tile",
+          "Combined width",
+          "Swap one"
         ],
         "diagramStepNotes": [
-          "The tiles are nominally 40 millimetres wide. Each can be between 39.5 and 40.5.",
-          "Both are 40.5 millimetres, within the range but at its upper limit.",
-          "The actual width between the two stops is 80.8 millimetres.",
-          "The tiles measure 81 millimetres together, 0.2 more than the slot.",
-          "A 40.5-millimetre tile with a 40-millimetre tile measures 80.5, and Poppy checks that the pair slides in."
+          "The stated range is 39.5 to 40.5 mm.",
+          "Two at 40.5 total 81, exceeding this slot by 0.2 mm.",
+          "40.5 plus 40 leaves 0.3 mm of clearance."
         ],
         "mapping": [
-          "40 millimetres plus or minus 0.5 → The allowed range for a single tile.",
-          "Two widths added and compared with the opening → A one-dimensional tolerance stack-up."
+          "Each tile → The stated range is 39.5 to 40.5 mm.",
+          "Swap one → 40.5 plus 40 leaves 0.3 mm of clearance."
         ],
-        "boundary": "The tested pair fits the particular slot Poppy measured. For any pair to fit any stand, compare the largest allowed pair with the smallest allowed opening and leave the clearance the assembly needs.",
-        "reflection": "Two cards are each allowed a width between 29.8 and 30.2 millimetres. The usable slot width is 60.3 millimetres. Is every allowed pair guaranteed to fit? What about one measured pair of 30.2 and 29.9 millimetres?"
+        "boundary": "Interchangeability requires checking the maximum combined width against the narrowest usable slot, plus looseness, measurement uncertainty and required clearance.",
+        "reflection": "If tiles can each reach 41 mm and a slot can be as narrow as 82 mm, is sliding fit guaranteed?"
       },
       "references": [
         {
@@ -1127,42 +1162,46 @@
       "fieldTitle": "Motor vehicles ships and aircraft",
       "fieldTitleZh": "机动车、船舶与航空器",
       "mode": "mechanism-explainer",
-      "titleZh": "木船一正，手先别伸",
-      "summaryZh": "一号船很快回正，帮忙的人伸手想接。它又越过中间，摇向另一边。",
+      "titleZh": "收信的人别伸手",
+      "summaryZh": "爸爸生日那晚，我请他坐在第一排看戏，只提了一个要求。无论如何，别帮忙。",
       "storyParagraphsZh": [
-        "小木船一歪，纸邮差帽子上的信就掉进了水盆。林真趴在剧社的台边，拿纸巾去捞。这场戏里，纸邮差要横过水盆去敲对岸的一扇门。船到了岸边还在晃，小邮差就没法从上面走下来。",
-        "社团借给她两艘看起来差不多的船。她等盆里的水静下来，把第一艘轻轻按向一边，对准盆边贴的一道斜线，再松手。它很快转正。帮忙的人伸手想接，它已经越过去，向另一边摇。等水重新静下来，林真用同一道斜线试第二艘。它也向中间回来，也越过去。接下来每一下都摆得小一点，终于停下来。",
-        "到了门口，船还得朝岸边低下一点，这样纸邮差的脚才能碰到门槛。林真让第二艘先停稳，再用细线把船上的一枚小配重往岸边拉。配重一动，船才朝她选的方向倾过去。她把这段又试了一遍。刚才是松手后看船怎么回正，这会儿是看她拉线时船肯不肯照着动。",
-        "下午，第一排有人问：“它真有信吗？”林真把擦干的小信塞回纸邮差腰边。小船到岸，停了一拍。她拉了一下细线，纸邮差正好朝那扇门低下身。"
+        "我爸看我演木偶戏，最爱帮忙。上回纸狮子追兔子，兔子还没跑出两步，就被他从台边一把捞了回去。",
+        "他生日那天，我跟弟弟借了个大水盆，想让一个纸邮差坐船过河，到对岸那扇画出来的门前敲门，给爸爸送一封生日信。信我亲手写的，小得连个邮票都贴不下。",
+        "彩排时，船往旁边一歪，邮差帽子上的信滑进了水盆。我拿纸巾小心翼翼把它吸干。再掉一回，爸爸就收不到了。",
+        "剧社还有另一只木船。两只船舱里都装着一块能滑动的小铁片。我让邮差轮流坐上去，在盆边贴了条斜线，等水静了，把头一只按斜到那条线，再放手。它一晃就正了。我刚想伸手，船又往对面倒，等到邮差该下船了，它还在摇。",
+        "换第二只，还是静水，还是那条斜线。这只也摆过了头，可后面每一下都比前一下轻，慢慢停稳了。",
+        "我把第二只船推到小门前，等它彻底停稳。邮差的脚还够不到台阶。细线拴在小铁片上。我一拉，铁片就在船舱里往岸边滑了一小截。船跟着向岸边低了低。小纸鞋刚好碰上第一级。",
+        "晚上，我把晾干的信塞回帽檐下。邮差到了岸边，晃了两下。爸爸的手已经伸到水面上，看看我，硬生生停在了半空。",
+        "我等到船停稳，才拉那根线。小纸鞋一碰到台阶，我捏着邮差的胳膊，轻轻往门上敲。",
+        "笃，笃，笃。",
+        "“有人在家吗？”",
+        "爸爸举了半天的那只手总算伸了过来。",
+        "“在呢。要签收吗？”"
       ],
       "overallZh": "一号船很快回正，帮忙的人伸手想接。它又越过中间，摇向另一边。",
       "conceptNameZh": "稳定性与操纵性",
       "explanationParagraphsZh": [
-        "看系统的稳定性，先留意小扰动过后是否朝原位置转，再留意运动会怎样发展。两艘船一松手都先往中间回来，第二艘的后续摆动逐次收小。操纵性要另试。林真让船停稳后，用细线移动小配重，查看船会不会按她的输入方向倾斜。"
+        "稳定性关心扰动过后系统自己怎么动。船刚向中间转，只能说明它有回正趋势，接下来还得看摇晃是否减弱。操纵性要另试，看看拉动配重时，船能不能照人的意图倾斜。"
       ],
       "moduleZh": {
-        "intro": "把被推一下后的表现，与它接到操纵时的表现分开看。",
-        "diagramTitle": "小船回正和听从操纵的两个试验",
+        "intro": "回正了一次，邮差就能下船吗？",
+        "diagramTitle": "先松手，再拉线",
         "diagramSteps": [
-          "等水面静下来",
-          "给同样的小偏转",
-          "看先往哪边转",
-          "看接下来的摆幅",
-          "从稳定状态试一次操纵"
+          "同一斜线",
+          "多等一会儿",
+          "主动试一次"
         ],
         "diagramStepNotes": [
-          "两次都等刚才的水波不再干扰。",
-          "把船沿同一斜线倾斜，松开手。",
-          "两艘船头一次都往中间回。",
-          "第一艘在这次观察中还摇着，第二艘的摆幅一次比一次小。",
-          "让第二艘停稳，拉动配重，观察船朝哪边倾。"
+          "两只船受小幅倾斜后松开，起初都朝中间转。",
+          "第一只到点还在摇。第二只摆幅逐次减小，终于停稳。",
+          "第二只船静止后，移动小配重，船朝岸边低下去。"
         ],
         "mapping": [
-          "松手时的起始转向 → 恢复趋势。",
-          "后来摆动收小、另试拉线 → 动态表现和对主动输入的响应。"
+          "同一斜线 → 两只船受小幅倾斜后松开，起初都朝中间转。",
+          "主动试一次 → 第二只船静止后，移动小配重，船朝岸边低下去。"
         ],
-        "boundary": "这里观察的是模型小幅倾斜的表现。换载荷、换水况或改变倾斜幅度，需要重新观察。第一次回正只支持起始恢复趋势。",
-        "reflection": "两个桌面玩具从同样的小偏角松手。A 很快回中，之后摆幅不变；B 较慢回中，摆幅持续减小。各能判断什么？怎样另试拨动玩具的操纵片会朝哪方向走？"
+        "boundary": "这只是模型船在这次载荷和静水中的观察。换了载荷或水况，还得再看。",
+        "reflection": "遥控小车被推偏后自己回正，能说明它听得懂转弯的指令吗？"
       },
       "referencesZh": [
         {
@@ -1172,42 +1211,47 @@
           "use": "支持将受扰后的初始恢复趋势与运动随时间的发展区分开，并将明确操纵输入后的响应作为与稳定性不同的观察问题；不用于把模型演示外推成真实飞机认证。"
         }
       ],
-      "title": "Wait Until It Stops Rocking",
-      "summary": "The first boat comes upright so quickly that the helper reaches for it. It keeps going and swings the other way.",
+      "title": "Hands Off, Dad",
+      "summary": "I saved Dad a front row seat for his birthday. I had one request. Whatever happened, please don’t help.",
       "storyParagraphs": [
-        "The little boat tipped. A letter slipped off the paper postman’s hat into the basin. Lena leaned over the stage to fish it out with a tissue. In the show, the postman had to cross the basin and knock on a door at the far bank. If the boat was still rocking when it got there, the postman wouldn’t be able to step off.",
-        "The troupe had lent her two boats that looked much the same. She waited for the water to settle, leaned the first boat to match a slanted mark on the side of the basin, then let go. It came upright so fast that her helper reached for it. It kept going and swung the other way. When the ripples had gone, Lena used the same mark to try the second boat. It leaned back towards the middle and swung past it, too. Each swing after that was smaller, until the boat settled.",
-        "At the door, the boat still had to lean ashore a little so the postman’s paper feet could reach the step. Lena waited for the second boat to settle. She pulled a cord to slide a small weight across the deck towards the bank. As the weight moved, she saw the boat lean the way she wanted. She tried that part again. Earlier she’d watched what the boat did after she let go. This time she wanted to see how it moved when she pulled.",
-        "That afternoon, someone in the front row asked, “Has he really got a letter?” Lena tucked the little dried envelope into the postman’s belt. The boat reached the bank and paused. Lena pulled the cord, and the postman bowed just far enough towards the door."
+        "Dad loves helping with my puppet shows. Last time the paper lion chased the rabbit, the rabbit barely got two hops in before Dad scooped it up from the edge of the stage.",
+        "For his birthday I borrowed a big basin from my brother. A paper postman would sail across, knock on a painted door on the far bank and deliver Dad’s birthday letter. I’d written it by hand. There wasn’t even room for a stamp.",
+        "At rehearsal the boat tipped and the letter slipped off the postman’s cap into the basin. I blotted it very carefully. One more dunk and Dad wouldn’t get his letter.",
+        "The drama club had another wooden boat. Both boats carried a little sliding metal weight. I tried the postman in each. I put a sloping mark on the side of the basin, waited for the water to settle, tipped the first boat to the mark and let go.",
+        "It came upright at once. I nearly reached for it. But over it went the other way. At the postman’s cue to step off, it was still rocking.",
+        "Second boat. Still water, same mark. It swung past upright too, but each swing was smaller until the boat came to rest.",
+        "I brought the second boat up to the little door and waited until it was still. The postman’s feet couldn’t reach the step. I pulled a thread tied to the weight. It slid a little way across the boat toward the bank. The boat leaned that way. His paper shoes just touched the step.",
+        "That evening I tucked the dry letter back under the brim of his cap. The postman reached the bank and rocked back and forth. Dad’s hand was already over the water. He caught my eye and froze.",
+        "I waited till the boat settled. Then I pulled. When the paper shoes touched the step, I took the postman’s arm and tapped his hand against the door.",
+        "Knock, knock, knock.",
+        "“Anybody home?”",
+        "At last Dad could put that hand to work.",
+        "“I am. Do you need a signature?”"
       ],
       "overall": "The first boat comes upright so quickly that the helper reaches for it. It keeps going and swings the other way.",
       "conceptName": "Stability and control",
       "explanationParagraphs": [
-        "To check stability, first observe whether a small disturbance is followed by motion back towards the original position, then watch what happens over time. Both boats first move back towards the middle. The second boat’s later swings get smaller. The response to a command takes a separate observation. From rest, Lena moves a small weight with a cord to see whether the boat leans in the direction she intended."
+        "Stability concerns how a system behaves after a disturbance. Turning back toward upright shows an initial tendency. Whether the rocking dies down takes longer to see. Control is a separate question about how the boat responds to a deliberate input."
       ],
       "module": {
-        "intro": "Observe what happens after a push and what happens after a chosen command.",
-        "diagramTitle": "Two ways to see how the little boat moves",
+        "intro": "Can the postman step off after one swing back?",
+        "diagramTitle": "Let go, then pull",
         "diagramSteps": [
-          "Let the water settle",
-          "Give each boat the same small tilt",
-          "Watch the initial movement",
-          "Watch how the swings develop",
-          "From rest, try a command"
+          "Same mark",
+          "Wait",
+          "Give an input"
         ],
         "diagramStepNotes": [
-          "Let ripples from an earlier trial die away.",
-          "Tilt each boat to the same mark and let go.",
-          "Both boats initially turn back towards upright.",
-          "The first is still rocking during the observation. The second’s swings get smaller.",
-          "When the second boat settles, pull the weight and see which way it leans."
+          "Both boats begin to return after a small tilt.",
+          "The first still rocks at the cue. The second’s swings shrink until it settles.",
+          "Moving a weight on the second boat at rest makes it lean toward shore."
         ],
         "mapping": [
-          "Initial movement after release → The restoring tendency.",
-          "Later swings, then a separate pull on the cord → The motion over time and the response to a command."
+          "Same mark → Both boats begin to return after a small tilt.",
+          "Give an input → Moving a weight on the second boat at rest makes it lean toward shore."
         ],
-        "boundary": "This compares the models after a small tilt. A different load, water condition or size of disturbance needs its own observation. Coming back upright once only shows the initial tendency.",
-        "reflection": "Two upright toys are released from the same small tilt. A comes back faster, but its swings stay the same size. B comes back more slowly and its swings keep getting smaller. What can you tell about each? How would you separately test a command given to one toy?"
+        "boundary": "These observations concern models in still water under the tested loads. Other conditions may give different behavior.",
+        "reflection": "If a model car straightens after a nudge, does that tell you how it responds to a steering command?"
       },
       "references": [
         {
@@ -1242,79 +1286,87 @@
       "fieldTitle": "Motor vehicles ships and aircraft",
       "fieldTitleZh": "机动车、船舶与航空器",
       "mode": "mechanism-explainer",
-      "titleZh": "第二个圆点贴在哪儿",
-      "title": "Where Does the Second Dot Go?",
-      "summaryZh": "风快一倍，表针会走到两倍吗？陈桃把第二个圆点捏在手里，还没来得及贴。",
-      "summary": "If the air moves twice as fast, will the needle go twice as far? Ruby has the second dot ready to stick on.",
+      "titleZh": "先别松手",
+      "title": "Don’t Let Go Yet",
+      "summaryZh": "我给妹妹指了个位置，让她贴上第二个黄点。幸好她没马上松手。",
+      "summary": "I showed my sister where the second yellow dot should go. Luckily she didn’t let go right away.",
       "storyParagraphsZh": [
-        "骑行活动快开门，大家正往教室里搬纸车。陈明只差一张展牌。他把演示车摆在风扇前，车尾抵着测力表的杆。纸车顶上的小旗直直地朝后。他给风力表的低档读数贴了一个圆点。妹妹陈桃问，下一档风要是快一倍，圆点是不是也贴到两倍的地方？",
-        "陈明让她先别贴。他让两档的车头都朝着风扇。车轮能在槽里前后滑，风一吹，往后的力只由测力表的杆顶住。第一档风速大约是每秒 3 米，测力表停在约 0.1 牛。他把风调到每秒约 6 米，表针经过陈桃准备贴圆点的地方，又往前走了一截，停在约 0.4 牛。",
-        "陈明调回第一档，表针也回到 0.1 左右。陈桃攥着那个还没贴的圆点，看了一眼这两档的风速。车和迎风的那一面都没有动，风速是原来的两倍，测到的力却接近四倍。她在展牌上写下两档读数，给圆点换了地方。",
-        "下午，一个小孩站到风扇旁，扶了扶刚要被吹走的帽沿。还没等表针走到第二个点，他先用手指按住了展牌。"
+        "学校办科学展，我做了一辆纸车，妹妹负责贴圆点。两张小黄贴，一张记小风的推力，一张记大风的。她把第二张往大拇指上一按，说这样不会丢。",
+        "车头对着风扇，车轮能在平槽里很轻松地前后滑，车尾抵着测力表的小杆。妹妹给表盘加了一圈白纸边，等指针停在哪儿，就在正对着的纸边上贴个点。第一档风一吹，车顶的红旗立刻往后伸得笔直。风速每秒大约三米，车抵在小杆上，表针停在0.1附近。表上写着一个N，妹妹特意查过，念“牛顿”，是力的单位。",
+        "妹妹把头一个圆点贴好。第二档风速是每秒六米，她问：“这回贴哪儿？”",
+        "“风快一倍，当然是0.2。”",
+        "她刚把拇指按在展板上，表针就从那儿过去了。",
+        "“哥，别动。”她抓住我的手，“你是不是把车往后推了一下？”",
+        "我把两只手都举到了头顶。车头还是冲着风扇。表针慢慢停在0.4附近。",
+        "妹妹自己调回低档。针回到第一个黄点。再开高档，又是0.4。风速从每秒三米到六米，测到的力从大约0.1牛到0.4牛，差不多是原来的四倍。",
+        "“黄点呢？”我问。",
+        "她把大拇指举起来。幸好，还粘在上面。",
+        "这回她等表针停稳，才扶住展板，把圆点贴上去。",
+        "下午来了个小男孩，抢着要试第二档。还没等表针越过头一个点，他先用两只手按住了自己的帽檐。"
       ],
       "storyParagraphs": [
-        "People were still carrying model vehicles into the classroom for the cycling fair. Elliot had just one display card left to finish. He set the little cart in front of the fan, with its back against the rod of the force gauge. The paper flag on its roof stuck straight out behind it. He marked the low reading on the force gauge with a dot. His sister Ruby asked if they should put the next dot at twice the reading if the wind was twice as fast.",
-        "Elliot asked her to wait. He kept the cart facing the fan for both readings. The wheels could roll back and forth in their tracks. When the fan blew, the gauge’s rod was the only thing stopping the cart from rolling back. At about three metres per second, the gauge settled near 0.1 newtons. He turned the fan up to about six metres per second. The needle went past where Ruby was about to put the dot. It stopped near 0.4.",
-        "Elliot switched back to the first setting and the needle returned to about 0.1. Ruby still had the second dot in her hand. The cart had stayed put, facing the same way. Twice the speed had produced nearly four times the force. She wrote down both readings on the display and moved the dot.",
-        "That afternoon a child held on to the brim of his hat beside the fan. Before the needle reached the second dot, he put a finger on the display card to stop it blowing away."
+        "I made a little paper cart for our school science fair. My sister was in charge of the dots. Two yellow stickers, one for the push of a light wind, one for a stronger wind. She stuck the second one on her thumb for safekeeping.",
+        "The cart faced a fan. Its wheels rolled easily in a level track. The back rested against the little rod of a force gauge. My sister had put a white paper rim around the dial. She’d add a dot wherever the needle pointed. On low, the cart’s red flag streamed straight back. With wind at about three meters per second, the needle settled near 0.1. My sister had looked up the N on the dial. Newtons, a unit of force.",
+        "She stuck on the first dot. High was six meters per second. “Where does this one go?”",
+        "“Twice the wind speed. Got to be 0.2.”",
+        "She’d barely pressed her thumb to the display when the needle sailed past it.",
+        "“Hold still.” She caught my hand. “Did you just give it a shove?”",
+        "I put both hands over my head. Same cart, still facing the fan. The needle settled near 0.4.",
+        "She turned the fan back down herself. The needle returned to the first dot. Up to high, 0.4 again. Three meters per second to six. About 0.1 newtons to 0.4. Nearly four times the force.",
+        "“Where’s the sticker?” I asked.",
+        "She held up her thumb. Still there.",
+        "This time she waited for the needle to settle, steadied the display and pressed the dot into place.",
+        "That afternoon a little boy came over eager to try the high setting. Before the needle could pass the first dot, he had both hands on the brim of his hat."
       ],
       "overallZh": "风快一倍，表针会走到两倍吗？陈桃把第二个圆点捏在手里，还没来得及贴。",
       "overall": "If the air moves twice as fast, will the needle go twice as far? Ruby has the second dot ready to stick on.",
       "conceptNameZh": "阻力与运输效率",
       "conceptName": "Drag and transport efficiency",
       "explanationParagraphsZh": [
-        "空气阻力随物体和空气的相对速度而变。在空气密度、参考面积和阻力系数接近不变时，阻力与相对速度的平方成正比。从每秒约 3 米到约 6 米，速度变成两倍，测到的力从约 0.1 牛变成 0.4 牛，接近四倍。静止的车遇到风，同样存在相对速度。"
+        "空气阻力跟物体和空气的相对速度有关。空气密度、迎风面积和阻力系数近似不变时，阻力与相对速度的平方成正比。风速翻倍，测到的力接近四倍。"
       ],
       "explanationParagraphs": [
-        "Air drag depends on the speed of the object relative to the air. When air density, reference area and drag coefficient are approximately constant, the force is proportional to the square of that speed. Here the air speed doubles from about 3 to 6 metres per second. The force rises from about 0.1 to 0.4 newtons, close to four times as much. A stationary cart in a wind still has a speed relative to the air."
+        "Aerodynamic drag depends on speed relative to the air. When air density, reference area and drag coefficient stay nearly constant, drag is proportional to the square of relative speed. Double the wind speed here and the force is about four times as large."
       ],
       "moduleZh": {
-        "intro": "保持物件朝向与形状，比较两种迎面风速时的阻力读数。",
-        "diagramTitle": "表上的第二个圆点为什么离得远",
+        "intro": "车没往前开，风也能推得动它吗？",
+        "diagramTitle": "风速和读数",
         "diagramSteps": [
-          "让小车对准迎面风",
-          "看第一档",
-          "换到两倍风速",
-          "再读阻力",
-          "回到原档复查"
+          "低档",
+          "高档",
+          "调回再试"
         ],
         "diagramStepNotes": [
-          "小车固定，迎风面不改变。",
-          "每秒约 3 米时，测力表约为 0.1 牛。",
-          "调到每秒约 6 米，只在演示中换风速。",
-          "新读数约 0.4 牛，约为前值的四倍。",
-          "回到第一档，表针约回到 0.1 牛。"
+          "约每秒3米，测力表约0.1牛。",
+          "约每秒6米，读数约0.4牛。",
+          "相同朝向下，指针先回到低档读数，再到高档读数。"
         ],
         "mapping": [
-          "迎面风速 → 相对空气的速度。",
-          "测力表的牛顿读数 → 在这个布置下的空气阻力。"
+          "低档 → 约每秒3米，测力表约0.1牛。",
+          "调回再试 → 相同朝向下，指针先回到低档读数，再到高档读数。"
         ],
-        "boundary": "阻力系数会随流动情况、物件姿态等变化。空气阻力只是运输能耗的一部分，完整行程还涉及滚动、坡度、速度变化及实际路线。",
-        "reflection": "两次演示用同一车型、姿态和迎风面，相对空气速度从 4 到 8 米每秒。若密度与阻力系数相近，阻力怎么变？能用这个结果直接算完一段骑行的总能量吗？"
+        "boundary": "车的形状和姿态可能改变阻力系数。实际行程的能耗还受坡度、滚动等因素影响。",
+        "reflection": "同一辆车遇到迎面风，路上的速度还等于它相对空气的速度吗？"
       },
       "module": {
-        "intro": "Keep the shape and the way it faces the flow the same, then compare the force at two wind speeds.",
-        "diagramTitle": "Why the second dot is farther along the scale",
+        "intro": "Can a stationary cart feel drag?",
+        "diagramTitle": "Wind speed and readings",
         "diagramSteps": [
-          "Face the cart into the airflow",
-          "Read the first setting",
-          "Double the air speed",
-          "Check the new force",
-          "Check the first setting again"
+          "Low",
+          "High",
+          "Repeat"
         ],
         "diagramStepNotes": [
-          "The cart stays in place and faces the same way.",
-          "The force is about 0.1 newtons at about 3 metres of airflow per second.",
-          "Turn the fan up to about 6 metres per second, keeping the cart as it was.",
-          "The gauge reads about 0.4 newtons, close to four times the first reading.",
-          "Return to the first setting and check for the original reading."
+          "About 3 m/s gives roughly 0.1 N.",
+          "About 6 m/s gives roughly 0.4 N.",
+          "The cart faces the same way. The needle returns to low and then to high."
         ],
         "mapping": [
-          "Wind speed towards the fixed cart → Speed relative to the air.",
-          "Force gauge in newtons → Air drag in this demonstration."
+          "Low → About 3 m/s gives roughly 0.1 N.",
+          "Repeat → The cart faces the same way. The needle returns to low and then to high."
         ],
-        "boundary": "The drag coefficient can change with the flow or with how an object faces it. The total energy for a ride also depends on rolling, hills, changes in speed and the actual route.",
-        "reflection": "A bicycle model faces the same way with the same area towards the wind. Its speed relative to air rises from 4 to 8 metres per second. If air density and the drag coefficient stay about the same, what happens to drag? Could you use that alone to find the total energy for a ride?"
+        "boundary": "Shape and orientation can change the drag coefficient. Energy use on a trip also depends on rolling resistance, slopes and other factors.",
+        "reflection": "In a headwind, is road speed the same as speed relative to the air?"
       },
       "referencesZh": [
         {
@@ -1502,81 +1554,86 @@
       "fieldTitle": "Food processing",
       "fieldTitleZh": "食品加工",
       "mode": "mechanism-explainer",
-      "titleZh": "不肯落下去的那一勺",
-      "title": "The Spoonful That Wouldn't Fall",
-      "summaryZh": "周远从镜头里等着果酱落下来。许宁把勺子越倾越斜，莓果酱仍挂在勺边。",
-      "summary": "Owen is waiting for the berry sauce to fall into the frame. Mara tilts the spoon farther, and the sauce still hangs there.",
+      "titleZh": "欧文，快拍",
+      "title": "Owen, Now!",
+      "summaryZh": "灯光刚好，角度刚好，连我举勺子的手都没抖。欧文的手指却一直搁在快门上。",
+      "summary": "The light was right. The angle was right. Even my hand was steady. Owen’s finger hovered over the shutter.",
       "storyParagraphsZh": [
-        "“就这个角度，别动。”周远凑在相机后头。许宁把勺子往白盘上方一斜，莓果酱鼓起一团，挂在勺边。她再把勺抬高一点，那团果酱还是下不来。",
-        "水浴跟平时一样暖，酱壶的外壁摸着也热。今天这一壶酱要拍好几张照片，平时用来暖酱的小杯还在架子上。她把勺子探到壶里更深的地方，再舀一勺，里面的酱比表面还稠。",
-        "许宁找来两只一样的壶，从同一批冷藏的酱里各倒了等量进去，然后两只一起放进温水浴。她在一只壶里测温，测点在酱里半深的地方，离壶壁有一段距离。壶外的水温已经稳在 40 摄氏度，壶里这个位置才 28 度。",
-        "“包装盒那张拍了吗？”周远去挪灯，许宁让两壶留在水里。水温没变，壶里的读数慢慢往上走。等灯要搬回来时，她从另一壶里舀一点，拿备用盘接着。这一回，果酱从勺边拉出细细的一条红线。",
-        "他们给相机底下换了个干净盘子。果酱还没落到盘上，周远就按下了快门。"
+        "“就这个角度，别动。”",
+        "欧文趴在相机后头。我斜着勺子，底下是只白瓷盘。我们要拍一缕莓果酱从勺子上垂下来的样子，给新包装用。",
+        "我没动。果酱也没动。",
+        "等我手指开始发酸，欧文把头探出来：“你在等我喊开始吗？”",
+        "我把勺子递给他。他使劲一抖，那一团红通通的东西在勺边颤了两下，又缩了回去。",
+        "壶明明一直浸在温水里，外面摸着都热了。我把勺子伸到里面再舀一回，越往下舀，越稠。平常只拍一张，用的是小杯。今天为了多拍几个角度，头一回换了大壶。",
+        "我还想知道，壶里那一勺到底有多热。可勺子捞来捞去，总要碰着温度计。我拿两只一样的壶，从同一批冷藏的莓果酱里各倒一样多，一起放进温水浴。左边插温度计，右边留着舀酱。水温稳在四十度，左边壶里的探头伸到一半深，离开壶壁，读数才二十八度。",
+        "欧文把灯挪去拍包装盒。我坐在水浴边等。水温没变，探头还在原来的位置，读数却慢慢往上走。我从右边那壶舀了一勺，在备用盘上方轻轻一斜。一条细细的红线落了下来。",
+        "“欧文！快！”",
+        "欧文扛着灯回来，喘着气说：“这回可别等我喊开始。”我换上干净盘子，又从右边那壶舀了一勺。",
+        "这次他比果酱快了一点点。照片上，那根红丝还悬在半空，盘子依旧白得发亮。"
       ],
       "storyParagraphs": [
-        "“Hold it there.” Owen had his eye to the camera. Mara tipped the spoon over a white plate. The berry sauce hung over the edge in a lump. She tipped the spoon farther. It still wouldn't fall.",
-        "The water in the bath was as warm as usual, and the side of the jug felt warm. Today the jug held enough sauce for several pictures. The little cup Mara usually warmed was back on the shelf. When she scooped down into the jug for another spoonful, the sauce came out thicker than the sauce at the surface.",
-        "Mara put equal amounts from the same chilled batch into two identical jugs. She set them in the bath side by side and checked a spot halfway down in one jug, away from the sides. The water around both jugs was holding at 40°C. The spot in the sauce was still at 28°C.",
-        "“Have you got the picture of the box yet?” While Owen moved the lights, Mara left both jugs in the bath. The water reading held steady as the spot inside the first jug warmed. Before Owen moved the lights back, she tried a little from the other jug on a spare plate. It came off the spoon in a narrow ribbon.",
-        "They slid a clean plate under the camera. This time Owen took the picture before the sauce reached the plate."
+        "“Perfect angle. Hold it.”",
+        "Owen crouched behind his camera. I tipped a spoon over a white plate. For the new packaging we wanted a ribbon of berry sauce hanging from the spoon.",
+        "I held still. So did the sauce.",
+        "When my fingers started aching, Owen peered around the camera. “Are you waiting for me to say go?”",
+        "I handed him the spoon. He shook it hard. The red blob quivered twice and retreated.",
+        "The jug had been sitting in warm water. It felt hot on the outside. I dipped the spoon deeper. The farther down I went the thicker the sauce seemed. Usually we took one shot and used a little cup. Today we wanted several angles and had switched to a big jug.",
+        "I wanted to know how warm it was inside. I couldn’t keep the thermometer still with a spoon dipping in and out. I put equal amounts from the same batch of chilled sauce into two identical jugs and set them in a warm water bath together. Thermometer on the left, spoonfuls from the right. When the bath held steady at forty degrees Celsius, the probe halfway down the left jug, clear of the sides, read just twenty-eight.",
+        "Owen moved the light to photograph the box. I sat beside the bath. Same water temperature, same probe position, but the reading inside kept creeping up. I took a spoonful from the right-hand jug and tilted it over a spare plate. A fine red line ran down from the spoon.",
+        "“Owen! Now!”",
+        "He lugged the light back, out of breath. “Don’t wait for me to say go this time.”",
+        "I set out a clean plate and lifted a fresh spoonful from that same jug.",
+        "This time he was just a little faster than the sauce. In the photo the red thread still hangs in midair. The plate is a brilliant white."
       ],
       "overallZh": "周远从镜头里等着果酱落下来。许宁把勺子越倾越斜，莓果酱仍挂在勺边。",
       "overall": "Owen is waiting for the berry sauce to fall into the frame. Mara tilts the spoon farther, and the sauce still hangs there.",
       "conceptNameZh": "热加工",
       "conceptName": "Thermal processing",
       "explanationParagraphsZh": [
-        "热加工过程中，设备周围的温度和食品内部的温度随时间变化得不一样。温水先把热量传到壶壁，再逐步传入壶里的酱。水已经稳在 40 摄氏度时，酱中半深处的读数还只有 28 度。后来水温仍是原来的温度，酱里的测点却继续升温。",
-        "壶的形状、酱的装量和起始温度都可能影响里面多久变暖。许宁在一壶上观察内部温度，还在另一壶上试倒，确认拍照时需要的流动状态。"
+        "热加工中，热量从周围的水经过壶壁传进酱里。水温稳定时，壶中半深处还在升温。拍摄要等到什么状态，另一壶试倒的结果比摸壶壁更有用。"
       ],
       "explanationParagraphs": [
-        "During thermal processing, the temperature of the heating medium and the temperature inside the food can change at different rates. Heat reaches the jug wall from the bath and takes time to reach farther into the sauce. With the bath holding at 40°C, the spot halfway down in the sauce still reads 28°C. That spot continues warming while the bath stays at the same temperature.",
-        "The shape and fill of the jug and the temperature of the sauce at the start can all affect how long warming takes. Mara watches a spot in one jug and tries pouring from the other to check the consistency required for the photo."
+        "In thermal processing, heat passes from the surrounding water through the jug wall into the sauce. A point halfway down can still be warming after the bath temperature has settled. A trial pour from the other jug checks the effect needed for the photograph."
       ],
       "moduleZh": {
-        "intro": "同一时刻，温度计在壶外和壶内说的是两件事。",
-        "diagramTitle": "水温稳了以后，壶里发生什么",
+        "intro": "为什么壶已经热了，勺子上的酱还不肯下来？",
+        "diagramTitle": "从水浴到壶里",
         "diagramSteps": [
-          "发现勺上的酱还稠",
-          "测壶外的水和壶内的酱",
-          "观察壶内继续升温",
-          "用另一壶试倒"
+          "看外面",
+          "看里面",
+          "试状态"
         ],
         "diagramStepNotes": [
-          "温水浴照着平时的温度运行，盛得多的酱在较深处仍很稠。",
-          "壶外的水是 40 摄氏度，壶里选定的位置是 28 摄氏度。",
-          "水温保持不变，测点仍随时间变暖。",
-          "同批、同量的另一壶酱能从勺边连成一条线，达到了拍摄要求。"
+          "水浴稳定在40摄氏度。",
+          "一壶半深处的读数只有28摄氏度，后来继续升高。",
+          "从另一壶试倒，观察到拍摄要的细线。"
         ],
         "mapping": [
-          "水浴温度 → 壶外供热的条件。",
-          "壶内部一个测点的温度 → 热传到那个位置后的结果。",
-          "从勺边落下的细线 → 摄影师实际要拍到的状态。"
+          "看外面 → 水浴稳定在40摄氏度。",
+          "试状态 → 从另一壶试倒，观察到拍摄要的细线。"
         ],
-        "boundary": "一个测点只代表它所在的位置。杯子形状、液体流动和装量会改变各处升温的快慢。故事里的读数用于拍摄质量判断。",
-        "reflection": "一锅浓芝麻酱分成小浅盒和大深盒，同时从冷处取出放到同一温度的暖水里。怎样观察哪一盒内部先变暖？只摸盒壁能回答吗？"
+        "boundary": "一个测点只代表当地温度。这里的温度与试倒只服务于拍摄，不能用来判断食品安全。",
+        "reflection": "换个容量更大的壶，你会重新观察什么？"
       },
       "module": {
-        "intro": "A reading outside the jug and one inside it describe different points in the same process.",
-        "diagramTitle": "What happens inside once the bath holds steady",
+        "intro": "What does the warm outside of the jug tell us?",
+        "diagramTitle": "From bath to sauce",
         "diagramSteps": [
-          "Check the sauce on the spoon",
-          "Measure the bath and the sauce",
-          "Watch the inside continue to warm",
-          "Check the pour from the other jug"
+          "Outside",
+          "Inside",
+          "Check flow"
         ],
         "diagramStepNotes": [
-          "The bath is at its usual temperature and the sauce deeper in the jug is still thick.",
-          "The water reads 40°C and the selected spot in the sauce reads 28°C.",
-          "The spot in the sauce continues to warm even while the bath temperature stays the same.",
-          "The matching jug now pours a continuous ribbon for the photograph."
+          "The bath holds at 40°C.",
+          "One point halfway down one jug reads only 28°C, then continues to warm.",
+          "A trial spoonful from the other jug makes the desired ribbon."
         ],
         "mapping": [
-          "Bath temperature → Conditions outside the jug.",
-          "Temperature at a spot inside → How far warming has progressed at that spot.",
-          "Ribbon falling from the spoon → What the photographer needs for the shot."
+          "Outside → The bath holds at 40°C.",
+          "Check flow → A trial spoonful from the other jug makes the desired ribbon."
         ],
-        "boundary": "One measurement describes a single spot. Container shape, motion within the liquid and fill affect how different positions warm. The readings in this story are used to judge consistency for a photo.",
-        "reflection": "A thick sesame sauce goes into a shallow tub and a deeper tub. Both are taken out of the refrigerator and put in the same warm bath. How could you check which warms first inside? Would touching the outside tell you?"
+        "boundary": "One point represents only its location. These readings and the pour concern photography and cannot establish food safety.",
+        "reflection": "What would you observe again if the jug held more sauce?"
       },
       "referencesZh": [
         {
@@ -1630,79 +1687,85 @@
       "fieldTitle": "Food processing",
       "fieldTitleZh": "食品加工",
       "mode": "mechanism-explainer",
-      "titleZh": "掰不断的那片饼干",
-      "title": "The Cracker That Wouldn't Snap",
-      "summaryZh": "两种果酱的标签都写着含水量约 22%。挨着一种酱的薄脆却已经能掰弯。",
-      "summary": "Both fruit dip labels say about 22 percent water. The cracker beside one of the cups bends without a snap.",
+      "titleZh": "你先别嚼，听一听",
+      "title": "Before You Bite, Listen",
+      "summaryZh": "为了给一盒薄脆选包装，我跟小乔把耳朵凑到了一起。",
+      "summary": "Jo and I put our heads together to choose a package for a box of crackers. Literally.",
       "storyParagraphsZh": [
-        "“你听。”安琪用两根手指掰一片薄脆饼干。饼干从中间弯了下去，几乎没响。小乔从另一个零食盒拿了一片，啪的一声就断了。安琪把两张水果蘸酱的标签拉近一点，上面都写着总含水量约 22%。",
-        "薄脆是从同一袋拿出来的，两盒在桌上并排放了同样久。隔板挡住了酱，盒盖下面却有空隙，空气能从上方过去。安琪从试过的两批酱里各取一小份，装进温度相同的密闭测量杯，等酱上方空气的湿度读数稳下来。原来挨着软饼干的那份，读数停在 70%，另一份是 55%。她按同样的温度和密闭条件测了一片刚从袋里拿出来的薄脆，读数比两种酱都低。",
-        "小乔已经在问要不要改第一种酱的配方。安琪看着隔板上方的空隙：“会不会是酱里的水分从这儿过去了？”她又装了两盒，给每盒的小杯装上同样多的第一种酱。这一次，她只给其中一个杯子扣上盖。",
-        "两盒又并排放了同样久。小乔从带盖杯旁边拿起一片薄脆，在手心上方掰断。安琪拿起另一盒的一片，饼干又弯了。小乔把带小盖的杯子放在桌子正中，等做包装的人进来就能看见。"
+        "“啪。”",
+        "小乔掰断一片薄脆，把另一盒推给我。我捏起一片，用力一掰。饼干竟然弯了个腰，愣是没断。",
+        "这是我们给新零食盒做的头一次试装。一边是薄脆，一边是水果蘸酱，中间有道隔板。两盒的饼干来自同一袋，在架子上挨着放了一个钟头。蘸酱口味不同，标签上的总含水量倒一模一样，都是22%。",
+        "我把变软的饼干翻来覆去看。干干净净，一点酱也没沾到。小乔把盒盖扣好，朝灯一照。隔板和盖子之间，透着一小道亮。",
+        "我们想看看，哪份酱上面的空气更潮？两份酱各取一点，分装在同样温度的密闭测量杯里，等杯里空气的相对湿度稳定下来。软饼干那一盒的酱上方是70%，另一份只有55%。我们在相同温度下单独量了刚拆袋的薄脆，等读数稳了，比两种酱都低。",
+        "小乔又把盒子举到灯下。“要是那点湿气从隔板上头跑过去了呢？”",
+        "我拿同一袋里的新薄脆，重新装了两盒。这回蘸酱都用头一种，分量一样。一杯敞着，一杯扣上小盖，谁也碰不着饼干。",
+        "又过一个钟头，我俩把椅子挪到一块儿。敞口杯旁边那片，弯了。小乔把带盖那杯旁边的薄脆举到我耳朵边。",
+        "啪。",
+        "做包装的同事推门进来。小乔把那只小盖摆在桌子正中，从带盖那杯旁边又抽出一片薄脆，递到他手里。",
+        "“你先别嚼，听一听。”"
       ],
       "storyParagraphs": [
-        "“Listen.” Nina bent a thin cracker between her fingers. It bowed in the middle and made almost no sound. Her colleague Jo took one from the other snack box. That one broke with a snap. Nina pulled the two fruit dip labels closer. Both said about 22 percent water.",
-        "The crackers had come from the same bag. The boxes had sat side by side for the same length of time. A divider kept each dip from touching its crackers, and there was space under the lid for air to move between compartments. Nina took some of each dip from the batches she’d tested, put them in separate sealed measuring cups at the same temperature and waited for the humidity over each to settle. Above the dip that had sat beside the soft crackers, the air settled at 70 percent relative humidity. The other reading was 55 percent. Nina tested a cracker straight from the bag in another sealed cup at the same temperature. Its reading was lower than either dip’s.",
-        "Jo was already asking if they should change the first recipe. Nina looked at the gap above the divider. “Could moisture from the dip be going through there?” She set up two more boxes with identical portions of the first dip in their own little cups. This time she snapped a lid onto one cup and left the other open.",
-        "After the same time side by side, Jo took a cracker from beside the sealed cup and broke it over her palm. Nina reached for one in the other box. It bent again. Jo put the cup with the lid in the middle of the table so the packaging team would see it when they came in."
+        "Snap.",
+        "Jo broke a cracker and slid the other box over to me. I picked one up and tried to break it. It took a deep bow and stayed in one piece.",
+        "Our first snack boxes had crackers on one side and a fruit dip on the other, separated by a divider. Same bag of crackers. Same hour side by side on the shelf. Different flavors of dip, but both labels gave the same total moisture content, 22%.",
+        "I turned the limp cracker over. Spotless. It hadn’t touched the dip. Jo closed the box and held it up to the light. A sliver of light came through the gap above the divider.",
+        "Which dip had damper air above it? We tested each in a separate sealed cup at the same temperature and waited for the relative humidity to settle. Above the dip from the soft cracker’s box it was 70%. Above the other, 55%. We measured a fresh cracker separately at the same temperature. Its steady reading was lower than either dip’s.",
+        "Jo held the box up to the light again. “What if the damp air got across through that gap?”",
+        "I packed two more boxes with fresh crackers from the same bag. Same amount of the first dip in each. One cup open, one capped tight. Neither dip touched a cracker.",
+        "An hour later we pulled our chairs together. The cracker by the open cup bent. Jo held one from beside the closed cup up to my ear.",
+        "Snap.",
+        "Our packaging designer came in. Jo put the little lid in the middle of the table and handed him another cracker from beside the closed cup.",
+        "“Before you bite, listen.”"
       ],
       "overallZh": "两种果酱的标签都写着含水量约 22%。挨着一种酱的薄脆却已经能掰弯。",
       "overall": "Both fruit dip labels say about 22 percent water. The cracker beside one of the cups bends without a snap.",
       "conceptNameZh": "水分活度",
       "conceptName": "Water activity",
       "explanationParagraphsZh": [
-        "总含水量看的是食物里一共有多少水。水分活度比较的是，在同一温度下，食物上方的平衡水蒸气压占纯水上方平衡水蒸气压的多少。在密闭测量杯里，等样品和上方空气达到平衡，可以用平衡相对湿度的百分数除以 100。70% 对应水分活度 0.70，55% 对应 0.55。",
-        "两份酱的总含水量相近，水分活度却不同。薄脆的读数低于两种酱，共用盒里的空气时，水分有从酱向薄脆转移的趋势。给酱杯加盖能减弱这种转移，是否还脆要看实际放过之后的结果。"
+        "总含水量衡量水有多少。水分活度比较同温下食物与纯水的平衡水蒸气压。在密闭杯中达到平衡后，相对湿度70%对应水分活度0.70，55%对应0.55。薄脆的读数更低，共用空气时水分有从酱向薄脆迁移的趋势。"
       ],
       "explanationParagraphs": [
-        "Moisture content measures how much water a food contains. Water activity compares the equilibrium water vapour pressure above the food with the corresponding pressure above pure water at the same temperature. In a sealed measuring cup, let the sample reach equilibrium with the air above it and divide the percentage relative humidity by 100. Readings of 70 and 55 percent give water activities of 0.70 and 0.55.",
-        "The dips have similar moisture content and different water activities. The crackers have a lower reading than either dip. If they share air, moisture tends to move from the dip towards the crackers. A separate lid limits that movement, and the snap test checks the effect on texture."
+        "Total moisture measures how much water is present. Water activity compares equilibrium vapor pressure over a food with that over pure water at the same temperature. Equilibrium relative humidities of 70% and 55% correspond to activities of 0.70 and 0.55. With a lower value for crackers, moisture tends to move toward them through shared air."
       ],
       "moduleZh": {
-        "intro": "记下酱里一共有多少水，再看看它和周围的空气达到平衡后是什么读数。",
-        "diagramTitle": "隔板挡住了酱，空气仍可以经过",
+        "intro": "两份酱水分一样多，饼干为什么表现不同？",
+        "diagramTitle": "从标签到小盖子",
         "diagramSteps": [
-          "用相同薄脆试两份酱",
-          "比较平衡湿度",
-          "给一种酱加盖复试",
-          "在同样时间后掰饼干"
+          "看总量",
+          "看平衡湿度",
+          "只改杯盖"
         ],
         "diagramStepNotes": [
-          "两份酱的总含水量相近，旁边薄脆的口感却不同。",
-          "让几份样品在同温下与各自杯中的空气达到平衡。第一种酱上方 70%，另一种 55%，薄脆更低。",
-          "再用同一种酱做两盒，只给其中一个酱杯加盖。",
-          "带盖杯旁边的薄脆能掰断，敞开杯旁边的薄脆变软。"
+          "两份酱的总含水量都是22%。",
+          "同温下两份酱上方空气的湿度不同，薄脆的更低。",
+          "换成同一种酱，敞口旁的薄脆弯了，盖紧旁的还能掰响。"
         ],
         "mapping": [
-          "总含水量约 22% → 酱里水的总量。",
-          "70% 和 55% → 两份酱各自与空气达到平衡后的相对湿度。",
-          "给酱单独加盖 → 限制共用空气中的水分转移。"
+          "看总量 → 两份酱的总含水量都是22%。",
+          "只改杯盖 → 换成同一种酱，敞口旁的薄脆弯了，盖紧旁的还能掰响。"
         ],
-        "boundary": "同温下的水分活度差有助于判断水分的迁移方向。变化有多快，还看食品和包装、相隔的材料以及时间。这里只比较测试包装里的酥脆程度。",
-        "reflection": "一盒点心内的脆麦片和果干虽然不接触，麦片还是会变软。除了两个配料各有多少水，你还想知道什么？怎样试一试包装的影响？"
+        "boundary": "变化速度还受包装、时间和材料影响。这里观察的是薄脆的口感。",
+        "reflection": "若把酱和薄脆分别密封，原来的湿度差还能直接预测多久变软吗？"
       },
       "module": {
-        "intro": "Compare the amount of water present with what each food does to the humidity of the air around it.",
-        "diagramTitle": "What can cross the top of a divider?",
+        "intro": "Why might two dips with equal moisture affect crackers differently?",
+        "diagramTitle": "From label to lid",
         "diagramSteps": [
-          "Try two dips beside identical crackers",
-          "Compare equilibrium humidity",
-          "Repeat with a lid over one cup of dip",
-          "Check both crackers after the same time"
+          "Total water",
+          "Equilibrium humidity",
+          "Change the lid"
         ],
         "diagramStepNotes": [
-          "The two dips contain about the same amount of water. The crackers beside them end up with different textures.",
-          "The samples reach equilibrium with the air above them at the same temperature. The two dips give 70 and 55 percent, and the cracker gives a lower reading.",
-          "Make up two boxes with the same dip. Put a lid on one dip cup and leave the other open.",
-          "The cracker by the sealed cup snaps. The one by the open cup has softened."
+          "Each dip has 22% moisture.",
+          "The dips give different readings at the same temperature. The cracker gives a lower one.",
+          "With the same dip, a cracker bends by the open cup and snaps by the closed one."
         ],
         "mapping": [
-          "Moisture content of about 22 percent → The total amount of water in each dip.",
-          "Readings of 70 and 55 percent → The equilibrium relative humidity above the respective dips.",
-          "A lid over the dip → Restricts moisture transfer through the shared air."
+          "Total water → Each dip has 22% moisture.",
+          "Change the lid → With the same dip, a cracker bends by the open cup and snaps by the closed one."
         ],
-        "boundary": "A difference in water activity at the same temperature indicates which way moisture tends to move. Food properties, packaging and time affect how much it moves. The comparison here tests crispness in these boxes.",
-        "reflection": "Crisp cereal softens in a snack pack with dried fruit, even though the foods never touch. What would you compare besides how much water each contains? How could you test the effect of packaging?"
+        "boundary": "Packaging, time and materials influence the rate. This trial concerns texture.",
+        "reflection": "If the dip and crackers were separately sealed, could the original difference alone tell you when the crackers would soften?"
       },
       "referencesZh": [
         {
@@ -1744,44 +1807,48 @@
       "fieldTitle": "Food processing",
       "fieldTitleZh": "食品加工",
       "mode": "mechanism-explainer",
-      "titleZh": "门口那辆小车",
-      "summaryZh": "老方已经把手搭上推车。传送带末端的测试包却落进了不该去的托盘。",
+      "titleZh": "那天下午太安静了",
+      "summaryZh": "老方的车轮都已经轧上门槛了。一下午安安静静，到底有什么不对劲？",
       "storyParagraphsZh": [
-        "“这一车能走了吗？”老方一只手已经搭在推车上。姚琳盯着传送带末端。刚过去的测试包带着记号，本来该进旁边那个托盘，却落进了正常的托盘。她还在等报警声，走廊里只听得见另一辆推车的轮子响。",
-        "调味料小袋封好后都过这台设备，查的是可能混进来的金属碎屑。按计划检查的时候，他们会用一个带记号的测试包。设备照常运转时，遇上这个包会报警，也会把它拨进另一个托盘。老方朝车里瞧了一眼。“一个下午都没响过。”记录上也是这么写的。姚琳把测试包拿了起来：“刚才连这包过去都没响。”",
-        "她把车从门口拉回来，让生产线先停下。同事翻到上一次机器既报了警、又把测试包拨进旁边托盘的记录。照厂里的计划，那之后过设备的各批调味料都贴好标签扣下来，维修人员去查设备出了什么问题。老方出去告诉司机，这趟先装不了这些货。",
-        "傍晚，一辆新车推到了门口。维修人员修好设备，负责质量检查的人确认它能正常响应，生产线才重新开动。姚琳把批次标签和放行记录对了一遍，车上的小袋是复工后生产、检测的。白天扣下的各批还在等待区，等质量人员决定怎么处理。她才让老方把新车推到货车旁。"
+        "“老方，等一下。”",
+        "他扶着推车站在门槛上，外面送货的司机已经在看表了。我却趴在传送带末尾，盯着一小包调味料。",
+        "那是我放上去的测试包，做过记号，里面有一小片金属。",
+        "厂里的调味料封好袋，每一包都要过这台机器，查有没有混进金属碎屑。按计划检查机器时，我得看它碰上这个测试包会不会报警，再把包拨到旁边的托盘里。",
+        "刚才，我眼睁睁看着它落进了普通托盘。跟别的小袋挤在一块儿，安安静静。",
+        "老方看看记录：“一下午都没响过。”",
+        "“是啊。”我把那只包挑出来给他看，“连这包都没响。”",
+        "平时每到最后一趟，老方总嫌我慢。这次我还没再开口，他已经把推车从门槛上拉了回来。",
+        "我们停了线，按这条生产线的计划去查最近一次通过检查的记录。上一次测试包顺利报警、落进旁盘，记录上还留着我的签名。谁也说不准它从什么时候开始漏报。那次检查后过机器的几批货，我们全贴上标记，先扣下来。老方去跟司机说，今天得多等一会儿。",
+        "傍晚，设备修好，质检员又试了一回。这次响了。测试包啪嗒一声落进旁盘。",
+        "质检员确认设备恢复正常，才让生产线重新开起来。新做的那一批，逐包过机，单独办了放行。老方推了另一辆车过来。",
+        "“这回能走了吗？”我问他。",
+        "“等一下。”他把车停在门槛前，“你把这车的批号念给我听听。”",
+        "我拿着放行单跟他一个字一个字核对。那晚只有复工后新做的这一批装了货车。下午那辆推车还靠在墙边，车上的货一批也没放行，等质检员另行处理。"
       ],
       "overallZh": "老方已经把手搭上推车。传送带末端的测试包却落进了不该去的托盘。",
       "conceptNameZh": "危害分析与关键控制点",
       "explanationParagraphsZh": [
-        "危害分析与关键控制点（HACCP）先识别所在流程中需要控制的显著危害，再决定哪一步必须把它控制住。这个案例把金属碎屑列为显著物理危害，并把封袋后的检测设为关键控制点。生产时持续检测每包调味料并留下记录。按计划另外检查设备会不会识别测试包，属于这条线的验证。",
-        "测试包漏过，说明此时设备的能力有疑问，失去控制的起点和之前成品的情况仍待调查。依照厂里的计划，团队从最近一次确认设备正常的记录划出暂扣范围。恢复生产后要对新批次另行检查和放行，先前扣下的批次继续由质量人员处理。"
+        "危害分析与关键控制点（HACCP）先辨认显著危害，再确定必须控制它的环节。这条线把金属碎屑列为显著危害，封袋后的逐包检测是关键控制点上的监测。按计划另用测试包确认机器会响应，属于验证。"
       ],
       "moduleZh": {
-        "intro": "顺着装箱前的那一步，看看设备、记录和两车货如何连在一起。",
-        "diagramTitle": "一包测试件没有触发设备之后",
+        "intro": "一下午没听见报警，记录就够了吗？",
+        "diagramTitle": "同一个门口，两辆车",
         "diagramSteps": [
-          "确认关键控制点",
-          "发现计划核查异常",
-          "按记录追溯并暂扣",
-          "修好设备并重新确认",
-          "核对新批次的放行记录"
+          "测试包漏过",
+          "划出暂扣范围",
+          "单独核对新批次"
         ],
         "diagramStepNotes": [
-          "这条调味料线用封袋后的检测设备控制已识别的金属碎屑危害。",
-          "带记号的参考包进了正常托盘，设备也没报警。",
-          "根据上次检查正常的记录，按既定方案隔离相关批次。",
-          "维修人员排查故障，质量人员确认设备响应之后才恢复生产。",
-          "恢复后生产、监测并取得放行记录的新批次可以出货，暂扣批次还待评估。"
+          "设备此刻的表现有问题，何时开始失效仍未知。",
+          "依本厂计划，从上一次确认正常后经过的批次先扣下，交质量人员处理。",
+          "设备复核通过后复工。新批次有自己的检查和放行记录。"
         ],
         "mapping": [
-          "每袋通过设备并留记录 → 日常监测。",
-          "计划中的参考包核查 → 验证设备在指定条件下会响应。",
-          "暂停、暂扣、修复和评估 → 控制偏离后的纠正措施。"
+          "测试包漏过 → 设备此刻的表现有问题，何时开始失效仍未知。",
+          "单独核对新批次 → 设备复核通过后复工。新批次有自己的检查和放行记录。"
         ],
-        "boundary": "实际的关键控制点、关键限值和异常批次范围由具体流程、经确认的控制依据和现场计划决定。现场团队需要根据受影响批次的证据作出处理决定。",
-        "reflection": "一家饼干厂在自己的食品安全计划中规定，装箱前必须检查包装上的过敏原标签。午后发现对照标签的设备没有识别某个标记。这时哪些记录有用？修好设备后，怎样分别看待新货和之前的货？"
+        "boundary": "这里按虚构工厂的既定计划叙述。实际控制点、限值及批次处置取决于具体流程、现场计划和证据。",
+        "reflection": "修好设备后，哪类证据还需要单独为旧批次寻找？"
       },
       "referencesZh": [
         {
@@ -1803,44 +1870,48 @@
           "use": "FDA海产品指南区分产品连续监测与参考标准的验证，并在检测设备未运行的情形列出从最近确认正常起暂扣产品的措施。本故事在参考试件未通过、性能历史不明时保守暂扣，是虚构厂内计划对该逻辑的应用；不证明整个期间设备未运行或成品含金属。不引用其中的工艺数值，也不将海产品示例当成调味料的现成计划或法规。"
         }
       ],
-      "title": "The Cart at the Door",
-      "summary": "Dan already has a hand on the cart. At the end of the belt, the marked test packet lands in the wrong tray.",
+      "title": "A Very Quiet Afternoon",
+      "summary": "Dan’s cart was already halfway through the door. What could be wrong with a peaceful afternoon?",
       "storyParagraphs": [
-        "“Can I take this one?” Dan had a hand on the cart. Beth was looking at the end of the belt. The marked test packet had just passed the detector and landed in the ordinary tray. She waited for the alarm. All she could hear was the wheels of another cart in the corridor.",
-        "Every sealed packet of seasoning went through that detector to check for metal fragments. The team used a marked reference packet for scheduled checks. The detector was supposed to sound and send that packet into a separate tray. Dan looked at the ready cart. “Nothing set it off all afternoon.” That was what the record showed as well. Beth picked up the test packet. “It missed this one just now.”",
-        "She took the cart back from the door and stopped the line. A teammate found the last time the detector had sounded and sent the reference packet into the right tray. Under the site's plan they labelled and held every lot that had gone through since that check, while the technician looked for the fault. Dan went to tell the driver the bags weren’t coming out with this load.",
-        "That evening a new cart reached the door. The technician had repaired the detector and the quality team had confirmed its response before restarting production. Beth matched the batch label to the release record. These packets had been made and checked after the restart. The earlier ones were still in the holding area until the quality team decided what to do with them. She let Dan wheel the new cart to the van."
+        "“Dan, hang on.”",
+        "He had one hand on the cart. The driver outside was checking his watch. I was leaning over the end of the belt, staring at a little packet of seasoning.",
+        "It was my marked test pack. Inside was a small piece of metal.",
+        "Every sealed packet of seasoning at our plant goes through a machine that checks for stray metal fragments. At scheduled checks I have to see whether it sounds the alarm and sends my test pack into the side tray.",
+        "I’d just watched it land in the regular tray, nestled among the other packets. Silence.",
+        "Dan checked the log. “It hasn’t gone off all afternoon.”",
+        "“Exactly.” I held up my packet. “Not even for this.”",
+        "Dan’s usually the one hurrying me along on the last run. This time he pulled the cart back before I could say another word.",
+        "We stopped the line and followed our plant’s plan back to the last successful check. My signature was still beside the last check where the alarm had sounded and the pack had gone to the side. We couldn’t tell when the machine had started missing things. We tagged and held all the lots that had passed through since then. Dan went out to tell the driver there’d be a wait.",
+        "That evening, after the repair, the quality inspector tested the machine again. The alarm rang. The pack landed in the side tray with a slap.",
+        "Production resumed only after the inspector confirmed the machine was working. Every packet in the new lot went through the check. That lot got its own release. Dan wheeled up a different cart.",
+        "“Can this one go?” I asked him.",
+        "“Hang on.” He stopped short of the threshold. “Read me the lot number.”",
+        "I read it out and together we checked every digit against the release sheet. Only the new lot made it onto the van that night. The afternoon cart stayed by the wall, every lot still on hold for the quality team to assess."
       ],
       "overall": "Dan already has a hand on the cart. At the end of the belt, the marked test packet lands in the wrong tray.",
       "conceptName": "Hazard Analysis and Critical Control Points",
       "explanationParagraphs": [
-        "Hazard Analysis and Critical Control Points (HACCP) starts by identifying the significant hazards in a particular process and deciding where control is essential. Here the team has identified metal fragments as a significant physical hazard and designated the detector after sealing as a critical control point. Each packet passes through the detector in production and the monitoring is recorded. Making sure the detector responds to a marked test packet is a separate verification activity in this plan.",
-        "The missed test packet raises a question about how the equipment was working. The time when the fault began and the condition of any earlier packets still need investigation. Under the site plan, the detector’s last confirmed response gives the team a starting point for the hold. After the repair, new lots need their own monitoring and release records while the quality team evaluates the held lots."
+        "Hazard analysis and critical control points (HACCP) identifies significant hazards and where control is essential. Here the plant monitors sealed packs for metal fragments at a critical control point. A separate scheduled test verifies the equipment’s response."
       ],
       "module": {
-        "intro": "Follow two carts through one control point and see what the records establish for each.",
-        "diagramTitle": "When a check at a control point fails",
+        "intro": "What can an afternoon without alarms establish?",
+        "diagramTitle": "Two carts at one door",
         "diagramSteps": [
-          "Identify the critical control point",
-          "Notice a failed response",
-          "Trace and hold the affected lots",
-          "Repair and confirm the detector",
-          "Review the release record for the new lot"
+          "Missed test",
+          "Identify lots to hold",
+          "Check the new lot separately"
         ],
         "diagramStepNotes": [
-          "The team has identified metal fragments as a significant hazard and uses the detector after sealing to control it.",
-          "The reference packet lands in the regular tray and the alarm remains silent.",
-          "Use the previous successful check to trace and set aside the lots specified by the site plan.",
-          "The quality team confirms the detector’s response before production resumes.",
-          "The new lot has its own monitoring and release record. The earlier ones stay on hold for evaluation."
+          "The equipment has just failed a check. When that began is unknown.",
+          "The plant’s plan puts lots since the last successful check on hold for the quality team.",
+          "After verification and restart the new lot has its own checks and release."
         ],
         "mapping": [
-          "Every packet goes through the detector and the line records it → Routine monitoring.",
-          "A scheduled check with a marked packet → Verification of the detector’s response.",
-          "Stop, hold, repair and evaluate → Corrective action after loss of confidence in the control."
+          "Missed test → The equipment has just failed a check. When that began is unknown.",
+          "Check the new lot separately → After verification and restart the new lot has its own checks and release."
         ],
-        "boundary": "The critical control point, its limits and the range of an affected lot depend on the product, the evidence for the control and the site’s plan. The decision on a held lot requires evidence about that lot.",
-        "reflection": "A biscuit maker’s food safety plan calls for an allergen label check before packing. One afternoon the label checker misses one of its reference marks. Which records would help the team decide what to hold? After repair, why would they treat the earlier and later batches separately?"
+        "boundary": "This fictional plant follows its own plan. Actual control points, limits and lot decisions depend on the process, site plan and evidence.",
+        "reflection": "After a repair, what evidence would still need to be gathered for earlier lots?"
       },
       "references": [
         {
