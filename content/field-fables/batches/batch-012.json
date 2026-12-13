@@ -9,43 +9,45 @@
       "fieldTitle": "Crop and livestock production",
       "fieldTitleZh": "作物与畜牧生产",
       "mode": "mechanism-explainer",
-      "titleZh": "那条线到门口就断了",
-      "summaryZh": "空菜筐会回到菜园，筐里的豆子却留在厨房。许莲重新画出离开、送入和留在园内的养分。",
+      "titleZh": "弟弟不肯还那筐豆子",
+      "summaryZh": "我给学校画的海报快画完了。弟弟说，照我这么画，今天的午饭可就没了。",
       "storyParagraphsZh": [
-        "“这筐回不回来？”一个小孩在菜园门口，追着厨房的推车问。许莲点点头，每周三都是这个车把空筐推回来。小孩却把手往筐里一指。“我是说菜。”今天收完最后一筐豆，剪下来的豆藤也要另装一袋，送去绿废站。",
-        "许莲给校庆画的海报还没画完。她找出从土走到豆苗的那条线，再从豆苗画到收菜筐，可到了门口就断了。她原先画的是一个圈。菜摘走以后，会回到土里的还有什么？她拿去问卢叔。",
-        "菜园的卢叔指了指树下的一小块地。秋天的枯叶已经不大看得出样子，边上几个豆根也还留在土里。卢叔拾起一片碎叶。“叶子、老根留在这儿，慢慢烂掉，其中一部分养分才会再被根吸到。”冬天来过一辆装本地堆肥的推车，许莲也记得。厨房收走的豆子和绿废车运走的豆藤，手上可没有它们回来的记录。",
-        "许莲给两条出门的线画了箭头，又从老根和落叶画回土里。上一次外面送进来的那车堆肥，她另画了一条进门的线。校庆那天，那个小孩把空筐放回原来的位置，跑去看海报。他指着厨房那张照片。“这回你把菜和筐分开画啦。”"
+        "“早饭都没吃呢，你就知道中午吃什么？”",
+        "弟弟一早就看我在海报上画炒豆子。我说，早上刚送走一筐，去厨房还能干什么？",
+        "“那你干吗又把它们全倒回菜地里？”",
+        "“谁倒了？”我顺着他的手指头看过去。画上那条线，从泥土到豆苗，再到一筐豆子。厨房的车每回都把筐送回来，我就顺手从厨房画回了菜地，正好一个圈。",
+        "这时候送筐的小车真回来了。我把筐接过来，往菜园门口一搁。空的。藤呢？那一大袋剪下来的豆藤，早叫另一辆车拉去绿废站了。后来去了哪儿，我可不知道。",
+        "我没见过豆子和豆藤再运回来。我把那个圈擦掉一半，豆藤那条线指向园外，豆子那条线停在厨房的盘子边。豆苗从土里吸了那么多养分，有什么还会回来？",
+        "弟弟蹲在菜园角落那棵树下叫我过去，说他把去年的秋天找着了。",
+        "一小片褐色的叶子，拿起来就剩下几根筋。旁边几条没挖走的老豆根，一碰也碎了。卢叔说，老根和落叶慢慢烂掉，里面的一些养分，就又有机会被新根吸走。",
+        "我把回到土里的箭头，从老根和落叶那里画了过去。弟弟替我找了支棕色蜡笔，画上去年冬天那辆车。那天我们亲手卸过车，从园外运进来一车堆肥。我从大门外又画了一条线进来。",
+        "午饭铃响了。弟弟拿手指顺着老根，一路划到土里，又往厨房那头瞧了瞧。",
+        "“现在可以把豆子留给我吃了吧？”"
       ],
       "overallZh": "空菜筐会回到菜园，筐里的豆子却留在厨房。许莲重新画出离开、送入和留在园内的养分。",
       "conceptNameZh": "养分循环",
       "explanationParagraphsZh": [
-        "养分沿植物、土壤和残体移动。根从土里取得养分，一部分留在落叶和老根里，分解之后可能再供根吸收。采收的豆子和运走的豆藤则跨出了菜园的范围。补进新的材料和残体在园里循环，是两条不同的路。"
+        "养分循环说的是养分在土壤、生物和残体之间的移动。根从土里吸收养分，留在园内的老根、落叶分解后，一些养分又可能供新根吸收。"
       ],
       "moduleZh": {
-        "intro": "菜筐出去，又空着回来",
-        "diagramTitle": "菜园的几条养分路径",
+        "intro": "菜筐回来了，筐里带走的东西呢？",
+        "diagramTitle": "园门内外的三条线",
         "diagramSteps": [
-          "根从土里吸收",
-          "随豆子送厨房",
-          "藤送去绿废站",
-          "老根落叶分解",
-          "堆肥另从门外进来"
+          "往外",
+          "园内",
+          "往里"
         ],
         "diagramStepNotes": [
-          "菜在地里生长。",
-          "筐回来了，菜被带走。",
-          "暂时没有这批材料回到菜园的记录。",
-          "逐渐释放部分可用养分。",
-          "来自外部的输入另记。"
+          "豆子和豆藤运走，也带走其中的养分。",
+          "老根和落叶留在园里慢慢分解。",
+          "堆肥从外面送来，是另一路补充。"
         ],
         "mapping": [
-          "豆苗 → 吸收土中养分。",
-          "老根和落叶 → 在园里逐渐分解的残体。",
-          "送豆子和送藤 → 从选定地块输出。"
+          "往外 → 豆子和豆藤运走，也带走其中的养分。",
+          "往里 → 堆肥从外面送来，是另一路补充。"
         ],
-        "boundary": "这里只说明养分可能在哪里、沿哪条路移动。数量、可用形态与变成可吸收状态的时间各须另查。",
-        "reflection": "同一花圃的落叶被装走，后来送了一车其他地方的腐熟堆肥，你会给这两个动作各画什么方向？"
+        "boundary": "箭头只表示可能的去向，无法说明具体有多少养分、怎样变化、多久能被吸收。",
+        "reflection": "树叶若全部扫走，原来哪一段路会少一部分养分？"
       },
       "referencesZh": [
         {
@@ -61,43 +63,45 @@
           "use": "支持氮在有机形态、无机可利用形态和植物之间发生转化与吸收，同时现实农业系统还存在收获带走、淋失和气态损失等路径；本篇不据此提供施肥剂量、真实田间数值或产量保证。"
         }
       ],
-      "title": "The Line Stopped at the Gate",
-      "summary": "The empty basket comes back, but the beans stay in the kitchen. Lena redrafts her poster to show where nutrients can enter, leave or cycle within the garden.",
+      "title": "My Brother Wouldn’t Give the Beans Back",
+      "summary": "My school poster was nearly finished. My brother took one look and said we’d be going hungry.",
       "storyParagraphs": [
-        "“Is that coming back?” A child called after the kitchen cart at the gate. Lena nodded. Every Wednesday the cart brought the empty basket back to the garden. The boy pointed into it. “I mean the beans.” They’d picked the last basket that morning. The cut bean vines were going out in a separate bag to the green-waste centre.",
-        "Lena had an unfinished garden poster for the school fair. She followed the line from soil to bean plant, then drew one from the plant to the picking basket. At the gate her line stopped. She’d planned to draw a circle. With the beans leaving, what was left to go back to the soil? She took the poster over to Mr Lewis.",
-        "Mr Lewis pointed under a tree by the garden. Last autumn’s leaves had mostly lost their shape. A few old bean roots had stayed in the bed at the edge of the tree. Mr Lewis picked up part of a leaf. “When old leaves and roots break down here, some of the nutrients become available to roots again.” Lena also remembered a cart bringing in local compost in winter. She had no record of the kitchen beans or the vines from the green-waste truck coming back.",
-        "Lena put arrowheads on the two lines out of the gate. She drew another line from the roots and fallen leaves back to the soil, and one coming in through the gate for the winter compost. On the day of the fair, the boy set the empty basket back in its place and ran over to the poster. He pointed to the picture of the kitchen. “You drew the beans and the basket separately this time.”"
+        "“We haven’t even had breakfast. How do you know what’s for lunch?”",
+        "My brother had caught me drawing a plate of stir-fried beans on my poster. We’d just sent a whole basket to the kitchen. What else would they be making?",
+        "“Then why are you tipping them all back into the garden?”",
+        "“Who’s tipping anything?” I followed his finger. There was my line from the soil up through the bean plants to a basket of beans. The kitchen cart always brought the basket back. I’d drawn the line from the kitchen right back to the garden. A perfect circle.",
+        "Along came the cart. I took the basket and set it by the gate. Empty. And the bag of vines we’d cut? A different truck had taken them to the yard waste center. Where they went after that I couldn’t say.",
+        "I’d never seen the beans or vines come back. I erased half the circle. An arrow for the vines led out of the garden. The line for the beans stopped at the plate in the kitchen. The plants had taken up all those nutrients from the soil. Did anything come back?",
+        "My brother called from under the tree in the corner of the garden. He’d found last autumn.",
+        "I picked up a brown leaf and had just a few veins left in my hand. Some old bean roots crumbled at a touch. Mr. Lu said that as dead leaves and old roots broke down, some of the nutrients in them could feed new roots.",
+        "I drew an arrow from the old roots and leaves back into the soil. My brother found a brown crayon for the cart that brought in compost last winter. We’d helped unload it ourselves. I drew another arrow in from outside the gate.",
+        "The lunch bell rang. He traced the line from the old roots into the soil, then glanced toward the kitchen.",
+        "“Can I have those beans now?”"
       ],
       "overall": "The empty basket comes back, but the beans stay in the kitchen. Lena redrafts her poster to show where nutrients can enter, leave or cycle within the garden.",
       "conceptName": "Nutrient cycling",
       "explanationParagraphs": [
-        "Nutrients move among plants, soil and plant remains. Roots take up nutrients from the soil. Some stay in fallen leaves and old roots, which can later release nutrients that roots can use. The harvest and removed vines carry nutrients out of the garden. Material that comes in through the gate is an input to that plot."
+        "Nutrient cycling describes how nutrients move among soil, living things and their remains. Roots take up nutrients. As fallen leaves and old roots decompose, some nutrients may become available to new roots."
       ],
       "module": {
-        "intro": "The empty basket comes back",
-        "diagramTitle": "Where nutrients go",
+        "intro": "The basket came back. What about its contents?",
+        "diagramTitle": "Three lines at the gate",
         "diagramSteps": [
-          "Roots take up nutrients",
-          "The beans go to the kitchen",
-          "The vines go to green waste",
-          "Old roots and leaves break down",
-          "Outside compost comes through the gate"
+          "Out",
+          "Within",
+          "In"
         ],
         "diagramStepNotes": [
-          "The crop grows in the soil.",
-          "The container returns while the harvest leaves.",
-          "There is no record of that material returning.",
-          "Some nutrients become available again over time.",
-          "Record this as a separate input."
+          "Harvested beans and removed vines carry nutrients away.",
+          "Old roots and leaves break down in the garden.",
+          "Compost brought through the gate is a separate input."
         ],
         "mapping": [
-          "Bean plants → Take up nutrients from the soil.",
-          "Old roots and leaves → Plant remains that break down in place.",
-          "The harvest and removed vines → Nutrients moving out of the chosen area."
+          "Out → Harvested beans and removed vines carry nutrients away.",
+          "In → Compost brought through the gate is a separate input."
         ],
-        "boundary": "This shows possible pathways. Amounts, available forms and timing each need additional evidence.",
-        "reflection": "If leaves are taken away from a flower bed and compost from elsewhere is added later, which way would you draw each arrow?"
+        "boundary": "Arrows alone cannot tell us quantities, changes of form or how soon roots can use the nutrients.",
+        "reflection": "If all the leaves were swept away, which route would lose some nutrients?"
       },
       "references": [
         {
@@ -137,43 +141,46 @@
       "fieldTitle": "Crop and livestock production",
       "fieldTitleZh": "作物与畜牧生产",
       "mode": "concept-fable",
-      "titleZh": "有孔的那一排",
-      "summaryZh": "三排豆苗本来都要开放。朱玲看到叶洞后先比较旧照片和新叶，再决定观察哪一段、开放哪一段。",
+      "titleZh": "带队的第一天",
+      "summaryZh": "我把牌子一插，带着七个比我小的孩子，走了三步。",
       "storyParagraphsZh": [
-        "“你说能采的，是这一排吗？”小孩伸手要指豆荚，手指先穿过一个叶洞。朱玲把写着“从这里开始”的牌子拔起来。下午要带一群孩子采豆，她本来准备三排都开。那片洞是昨晚就有，还是今天还在长，她一下说不准。",
-        "马特昨天给每排拍过照，把手机递给她。照片里那排旧孔和今天差不多，可靠木箱边的两片叶子昨晚还是完整的。朱玲翻过一片新叶，在背面看见一条小虫。她拍了近照给义工看，又在两片新缺口旁发现同样的小虫。义工来之前，她带两个孩子把三排今天看得到的嫩叶拍下来，留到第二天对照。",
-        "她们又走了一圈。看到新缺口的只有靠木箱几株。再有一排新冒的叶子受损，她们就暂停那一排的采摘，请义工一起确认。眼下只把这几株围开，让义工把看见的小虫移走。孩子去摘别排时，多走一个转角。",
-        "隔天，朱玲拿昨天的照片一张张比。几片新叶上的洞没再扩大，隔排也没出现新的损伤。有人还问用不用把孔叶摘干净。朱玲把牌子移到隔排入口。小孩把手伸向第一只豆荚，这回指尖结结实实地碰上了它。"
+        "头一回带小班去摘豆子，我练了一晚上怎么排队、怎么报数。老师让我自己挑一排，插上那块写着“从这里开始”的小木牌。",
+        "才走了三步，队伍就停了。“这排吗？”最前头的小妹妹伸手去指一只豆荚。她的食指从豆叶背后钻了出来，朝我弯了两下。",
+        "我一看，叶子上好大个洞。赶紧拔了牌子。往后一瞧，隔壁那排也有洞。",
+        "“是不是今天摘不成了？”",
+        "老师翻出昨天手机里拍的照片。我俩蹲下去一张张比。小妹妹刚才伸手指的那个洞，昨天就这么大了。木箱边上倒有两片新叶，昨天还好好的，今天都缺了一口。",
+        "我托起一片翻过来看。一条青虫蜷在缺口底下。另一片上也有。",
+        "我们把三排豆子看了个遍，新缺口只在木箱旁边几株。我跟老师约好，要是隔排嫩叶也有新缺口，就先腾出那排，方便菜园的义工进去查看。",
+        "义工过来看了看：“可能是这几条毛毛虫。你看见它们啃了吗？”我摇摇头。她先把看见的几条挪走了。我们只把木箱边那几株围起来。老师拍下三排嫩叶，我领着孩子们多拐一个弯，去了另一排。",
+        "第二天，还有一队孩子要来。趁早，我跟老师先去对照片。昨天的洞没见长大，隔排也没添新洞。",
+        "我摸了摸那片有个大洞的叶子，还是让它待在原处。",
+        "昨天带头的小妹妹又跑来了，说她今天认得路。我把牌子往隔排地里一插。她又伸出一根手指头。",
+        "这回指尖结结实实顶上了一只豆荚。"
       ],
       "overallZh": "三排豆苗本来都要开放。朱玲看到叶洞后先比较旧照片和新叶，再决定观察哪一段、开放哪一段。",
       "conceptNameZh": "综合虫害管理",
       "explanationParagraphsZh": [
-        "综合虫害管理从识别新损伤和可能的原因开始，再看范围和变化是否到了需要行动的程度。朱玲判断目前只有木箱旁几株需要处理，对其他排继续观察。干预之后还要回来检查。"
+        "综合虫害管理要辨认可疑的损伤和可能的原因，判断什么时候需要行动，选择合适的措施，再看变化。旧洞的位置和新缺口的分布，影响了这次行动的范围。"
       ],
       "moduleZh": {
-        "intro": "叶洞旁的新缺口",
-        "diagramTitle": "先对照，再行动",
+        "intro": "为什么大洞留下，小缺口倒让人蹲了半天？",
+        "diagramTitle": "三排豆子，两天照片",
         "diagramSteps": [
-          "小孩发现叶洞",
-          "找昨天同位置的照片",
-          "沿三排看新叶",
-          "只处理受影响几株",
-          "次日再查变化"
+          "对照",
+          "局部处理",
+          "复看"
         ],
         "diagramStepNotes": [
-          "先前的损伤不会凭一眼消失。",
-          "两片新缺口不在旧照片里。",
-          "范围限制在靠木箱几株。",
-          "义工移走看见的虫，采摘绕开。",
-          "新缺口或扩大才提示要再调查。"
+          "大洞昨天就有，木箱旁两片嫩叶新添了缺口。",
+          "新缺口附近发现毛毛虫，义工移走看见的几条，孩子绕开几株。",
+          "隔天没看到新损伤，仍要继续留意。"
         ],
         "mapping": [
-          "旧照片 → 观察的参照。",
-          "其他排出现新缺口 → 重新考虑是否行动的条件。",
-          "局部绕行和再查 → 干预与复核。"
+          "对照 → 大洞昨天就有，木箱旁两片嫩叶新添了缺口。",
+          "复看 → 隔天没看到新损伤，仍要继续留意。"
         ],
-        "boundary": "叶片的洞可有不同来源，处理后没继续扩大也不是已证明是哪一项措施单独有效。不同作物或场所需要各自判断。",
-        "reflection": "看见一条菜床受损，而其他几条一周没变化时，什么证据会改变你下一步？"
+        "boundary": "叶洞可能有多种成因。短期没变化不能证明哪项措施单独起了作用。不同场所的行动条件也不同。",
+        "reflection": "若明天另一排多出新缺口，还没发现虫，你会先比较哪些记录？"
       },
       "referencesZh": [
         {
@@ -183,43 +190,45 @@
           "use": "支持以行动界线、监测与识别、预防、多种控制方法和结果检查形成信息驱动的虫害管理循环，并支持在需要时合理采用控制措施；本篇只借用这一决策框架，不把任何虚构现场情节写成EPA案例，也不提供统一阈值、具体药品、剂量或全球通用操作规范。"
         }
       ],
-      "title": "The Row with Holes",
-      "summary": "Jo plans to open three rows for picking. A hole in a leaf sends her to photos from the day before, then back through all three rows to decide where to act.",
+      "title": "My First Day in Charge",
+      "summary": "I planted the sign and led seven younger children a grand total of three steps.",
       "storyParagraphs": [
-        "“Is this the row we can pick from?” A child went to point at a pod and stuck his finger through a leaf. Jo pulled up the sign that said “Start here.” She’d planned to open all three rows for the children that afternoon. She couldn’t tell whether the damage had been there yesterday or was still spreading.",
-        "Matt had photographed each row the day before. He handed her his phone. The row had about the same holes as yesterday, but two leaves by a wooden planter had still been whole in the evening. Jo turned one of the fresh leaves over and saw a small caterpillar. She sent a close-up to the garden volunteers. She saw the same kind of caterpillar by two fresh holes. While she waited for a volunteer, she took the children along all three rows to photograph the new leaves for tomorrow’s comparison.",
-        "They walked around again. Only a few plants by the box showed fresh damage. If they saw fresh holes in another row, they’d stop picking there and check with a volunteer. For now they cordoned off the few plants and let the volunteer remove the caterpillars they could see. The children picking in the other rows had one more corner to go round.",
-        "The next day Jo went through the pictures again. The damage on the fresh leaves hadn't spread and they couldn't see any on the next row. Someone asked whether to take the old chewed leaves off, too. Jo moved the sign to the entrance of the next row. The child reached for the first pod. This time his finger touched it."
+        "My first time leading the little kids on a bean-picking trip. I’d spent all evening practicing how to line everybody up and count them off. Our teacher let me pick a row and put up the little wooden Start Here sign.",
+        "Three steps and we stopped. “This row?” The girl in front reached to point at a bean. Her finger came right through a leaf and wiggled at me.",
+        "A great big hole. I pulled up the sign. I looked across. Holes in the next row too.",
+        "“Do we have to go home?”",
+        "Our teacher found yesterday’s pictures on her phone. We squatted down to compare. The hole the girl had put her finger through was already that big yesterday. Two new leaves by the wooden box had been whole. Each had a bite out of it today.",
+        "I turned one over. A green caterpillar curled under the missing bit. Same on the other one.",
+        "We looked down all three rows. Only a few plants by the box had fresh damage. We agreed that if the next row got new bites on its young leaves too, we’d pause picking there to give the garden volunteers room to check.",
+        "A volunteer came by. “Could be these caterpillars. Did you actually see them eating?” I shook my head. She moved the ones we could see. We roped off just those few plants. Our teacher took pictures of the young leaves in all three rows and I led everyone around one more corner to another row.",
+        "Another group was coming the next day. We checked the photos first. Yesterday’s holes hadn’t grown. No new ones in the next row. I touched the leaf with the big hole and left it where it was.",
+        "Back came yesterday’s little girl. She knew the way today, she said. I put the sign in the next row. Out came that finger.",
+        "This time it landed squarely on a bean."
       ],
       "overall": "Jo plans to open three rows for picking. A hole in a leaf sends her to photos from the day before, then back through all three rows to decide where to act.",
       "conceptName": "Integrated pest management",
       "explanationParagraphs": [
-        "Integrated pest management starts by identifying likely causes, looking for new damage and judging whether the extent or change calls for action. Jo acts on the plants by one box and keeps checking the other rows. Checking after an intervention helps decide whether anything else is needed."
+        "Integrated pest management involves identifying possible damage and causes, deciding when action is warranted, choosing a suitable response and checking again. Here the pattern of fresh damage shaped the response."
       ],
       "module": {
-        "intro": "The new holes beside the planter",
-        "diagramTitle": "Compare, then decide where to act",
+        "intro": "Why leave a big hole alone and look closely at two small bites?",
+        "diagramTitle": "Three rows, two days of photos",
         "diagramSteps": [
-          "Spot a hole in a leaf",
-          "Compare a photo of the same spot",
-          "Look at fresh leaves along all three rows",
-          "Deal with the affected plants",
-          "Check for change the next day"
+          "Compare",
+          "Act locally",
+          "Check again"
         ],
         "diagramStepNotes": [
-          "Old damage can still be visible.",
-          "Two damaged leaves looked whole yesterday.",
-          "The fresh damage is limited to the plants by the box.",
-          "A volunteer takes away the visible caterpillars and visitors go round.",
-          "New or spreading damage would justify investigating again."
+          "The big hole was old. Two leaves by the box had new damage.",
+          "Caterpillars were nearby. A volunteer moved those she found. The children walked around a few plants.",
+          "No spread was visible the next day. Continue watching."
         ],
         "mapping": [
-          "Yesterday’s photos → A baseline for what changed.",
-          "New damage elsewhere → A reason to decide again.",
-          "A local response and a second check → Act, then monitor the outcome."
+          "Compare → The big hole was old. Two leaves by the box had new damage.",
+          "Check again → No spread was visible the next day. Continue watching."
         ],
-        "boundary": "Holes can have several causes. Seeing no further damage does not establish what action caused it. Different plants and places can call for different judgment.",
-        "reflection": "What evidence would change your next decision if one bed had new damage and the others had looked the same all week?"
+        "boundary": "Holes have several possible causes. A brief pause in damage cannot isolate which action helped. Criteria differ across settings.",
+        "reflection": "If another row had new bites tomorrow but no visible insects, what records would you compare first?"
       },
       "references": [
         {
@@ -253,96 +262,114 @@
       "fieldTitle": "Crop and livestock production",
       "fieldTitleZh": "作物与畜牧生产",
       "mode": "mechanism-explainer",
-      "titleZh": "谁的番茄多留一年",
-      "summaryZh": "五篮比四篮多，但尝过番茄的人更愿意选四篮那排做冷菜。童芮得决定明年把正式试种的一排留给谁。",
+      "titleZh": "你能把那碟推近一点吗",
+      "summaryZh": "我给自己种的番茄报了名，却连自己这票都没能给它。",
       "storyParagraphsZh": [
-        "最后一个学生投票时，把票折成小帐篷，立在只有四篮收成的番茄照片下。童芮已经把明年试种的卡片别在了五篮那张上。校花园只腾得出一整排，结果刚好和投票不一样。",
-        "两排一样长，同一周采熟果，能进厨房的左边四篮、右边五篮。叶阿姨从两边都挑了这天刚摘、成熟程度相近的果子，切进只写编号的小碟。十一人尝过之后，八人选了左边那排做冷菜，三人选右边。童芮等票投完才在照片上写票数。",
-        "“你给我炒菜，五篮当然都接。”叶阿姨把两张照片往冷盘边推。“不过这回我们给校庆选冷菜，只要三篮。”童芮又把那张种子卡摘了下来。她们先把一整排给左边的品种。靠围栏的两个空盆留给右边的品种，再摆两个对照盆种左边的品种。两种都只在今年这两排试过，她们明年还会再称一回、再尝一回。",
-        "有个孩子看见卡上的两个词，一个是“篮数”，一个是“味道”。他问能不能明年把两项都填得更好。童芮把卡后面的空白指给他看。她也想看看明年能不能找到一个。"
+        "左边四篮，右边五篮。我种的番茄比隔壁多结了一整篮。",
+        "两排一样长，同一周采熟果，能进厨房的都算。明年校庆的凉拌番茄只留一排地。我早把写着“明年再种”的卡片别在了我那五篮上。",
+        "叶阿姨说，别急着回家，留下吃片番茄。",
+        "她从两边各拣了一个一样熟的红番茄，切成薄片再切小块，分在两只小碟里。碟上只有一号、二号。从菜地里回来的十一个人，谁也没看见她是怎么分的。",
+        "我先尝一号，再尝二号。二号刚咽下去，我就把筷子又伸了出去。“你能把二号再往我这边推一点吗？”",
+        "“喜欢就投它一票。”",
+        "我刚画完勾，长桌那头就有人喊：“二号还有吗？”",
+        "一数票，八个二号，三个一号。叶阿姨把两只碟子往两排筐前一摆，二号正对着四篮。她悄悄把空碟子翻过来，让我看看碟底写的品种名。",
+        "“要是送去炒菜，”她说，“你那五篮，我全要。可这回拌冷盘，三篮就够。”",
+        "我摘下卡片，给隔壁那排别上。叶阿姨替我腾出围栏边上的四只大花盆，两只再试我的，另两只种隔壁的，明年再比一回收成。“这回每边才尝了一个，”我说，“下回咱们每边多挑几个。”",
+        "洗碟子的时候，我忽然想起一件事。",
+        "“阿姨，那四篮里头，能给我留一个吗？”"
       ],
       "overallZh": "五篮比四篮多，但尝过番茄的人更愿意选四篮那排做冷菜。童芮得决定明年把正式试种的一排留给谁。",
       "conceptNameZh": "选择育种的权衡",
       "explanationParagraphsZh": [
-        "选择育种要同时看生产、食用和其他性状。一批材料在产量上胜出，不保证在口味上也胜出。种植者要明确什么目标、哪项标准一定要过，并用更多季节和地块复核。童芮先做品种试种的选择，这还不是培育出一个新品种。"
+        "选择育种常要在多种性状之间权衡。这次只是选品种试种，也要兼顾收成和味道。冷盘要三篮，今年两排各自的收成都够，于是孩子们再看哪一种更合口味。"
       ],
       "moduleZh": {
-        "intro": "篮数和口味都要看",
-        "diagramTitle": "为什么换了试种名单",
+        "intro": "少一篮的品种，怎么赢得了下一排地？",
+        "diagramTitle": "从篮子到小碟",
         "diagramSteps": [
-          "两排同时收果",
-          "记四篮和五篮",
-          "编号试吃",
-          "按校庆用途选择",
-          "另留对照下年再测"
+          "数收成",
+          "尝味道",
+          "再试"
         ],
         "diagramStepNotes": [
-          "产量用同一周和相同排长作比。",
-          "可用的果按篮数记。",
-          "尝的人不知道小碟对应哪排。",
-          "试吃台的需求是三篮，也想挑口味。",
-          "第二年不把一个试验当作长期保证。"
+          "同一周，两排分别有四篮和五篮能进厨房。",
+          "藏起品种名，十一人里有八人选了收成四篮的那种。",
+          "冷盘优先选它。两个品种都留盆试种，再比收成和风味。"
         ],
         "mapping": [
-          "两个番茄品种 → 可以比较的材料。",
-          "篮数与口味票 → 不同目标的实测结果。",
-          "下年多比较 → 检查结果在其他条件如何。"
+          "数收成 → 同一周，两排分别有四篮和五篮能进厨房。",
+          "再试 → 冷盘优先选它。两个品种都留盆试种，再比收成和风味。"
         ],
-        "boundary": "这次票数只反映当前小群体和两排。口味和产量都有环境影响，不能从中推断两项永远相抵。",
-        "reflection": "为社区烘焙挑一种面粉，如果一种更耐储存、另一种口感更好，会怎样把两个目标写在同一张比较表上？"
+        "boundary": "只尝过两个果子，收成也只来自两排。环境会影响两项表现，不能据此认定好吃的总是结得少。",
+        "reflection": "如果冷盘必须有五篮，你会怎样重看这次选择？"
       },
       "referencesZh": [
         {
-          "id": "umn-dairy-genetics",
-          "citation": "Armstrong, J., & Heins, B. (2023, reviewed). Dairy cattle genetics. University of Minnesota Extension.",
-          "url": "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/dairy-cattle-genetics",
-          "use": "支持奶牛遗传评价和PTA属于预测、应在适当品种与评价基准内比较并考虑可靠性，也支持用多性状指数按育种目标赋权而不是只凭一个性状选择亲本；本篇只借用这些一般遗传评价关系，所有候选与标准分均为虚构，不使用真实PTA，也不提供现实配种方案。"
+          "id": "psu-2024-tomato-sensory",
+          "citation": "Penn State Extension (2024). Tomato Cultivar Evaluation: Appearance and Taste Test Results.",
+          "url": "https://extension.psu.edu/tomato-cultivar-evaluation-appearance-and-taste-test-results",
+          "use": "番茄品种评价会在产量评估之外另作风味等感官评价。故事中的收成和票数为虚构示例。"
+        },
+        {
+          "id": "umn-master-gardener-seed-trials",
+          "citation": "University of Minnesota Extension. Recommended plant varieties from the Master Gardener seed trials.",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/master-gardener-seed-trials",
+          "use": "支持品种试验中对风味、产量等多种表现作综合比较。"
         }
       ],
-      "title": "Which Tomato Gets Another Year?",
-      "summary": "One row produced five baskets and another four. The smaller harvest wins the tasting vote. Nora has one full trial row for next year and has to pick what matters for the fair.",
+      "title": "Could You Slide That Plate My Way?",
+      "summary": "I’d been planning a whole row of my favorite tomato for next year. Then I tasted two slices and didn’t even vote for it.",
       "storyParagraphs": [
-        "The last pupil folded his vote into a tent and stood it below a photo of the tomatoes that had filled only four baskets. Nora had already clipped next year’s trial card to the five-basket photo. The school had room for one full row. The votes were going the other way.",
-        "The rows were the same length and the ripe fruit had been picked in the same week. Four usable baskets came from the left-hand row and five from the right. Mrs Lee picked similarly ripe tomatoes from both of that day’s baskets, cut them up and put them on saucers marked only with numbers. Eight of the eleven tasters chose the left-hand variety for a cold dish. Nora wrote the totals on the photos after the vote.",
-        "“I’d take all five baskets for cooking.” Mrs Lee pushed both photos toward the cold dishes. “But we’re choosing tomatoes for the fair’s tasting table. Three baskets is enough.” Nora took the trial card off the photo. They gave the four-basket variety the full trial row. In four spare pots by the fence, they would grow two plants of each kind for a side-by-side comparison. So far they’d tried the two varieties in just those two rows this year. They would weigh and taste them again the next.",
-        "A boy spotted the two headings on the card, “Baskets” and “Taste.” Could they get better at both next year? Nora pointed to the blank underneath. She wanted to see whether they could, too."
+        "Four baskets on the left. Five on the right. My tomatoes had beaten the next row by a whole basket.",
+        "Same length of row, same week of picking. Every ripe tomato fit for the kitchen counted. We had one row for next year’s school festival salad. I’d already pinned the Grow Again card to my pile of five.",
+        "“Don’t go home yet,” said Mrs. Lin from the kitchen. “Have a slice.”",
+        "She chose one equally ripe red tomato from each side. She cut the slices into bite-size pieces and set them on two little plates marked 1 and 2. None of the eleven of us coming in from the garden had seen which was which.",
+        "I tried number one. Then two. I’d barely swallowed when I reached out with my chopsticks again. “Could you slide number two my way?”",
+        "“Give it your vote if you like it.”",
+        "I’d just made my mark when somebody at the far end of the table called out, “Any more of number two?”",
+        "Eight votes for two. Three for one. Mrs. Lin set the plates in front of their baskets. Number two was right in front of the four. She tipped up the empty plate so I could see the variety written underneath.",
+        "“For a big stir-fry I’d take all five of yours,” she said. “For this salad we only need three.”",
+        "I unpinned the card and gave it to the other row. Mrs. Lin found four big pots by the fence, two for mine, two for theirs. Next year we’d compare the harvests again. “We only tasted one from each row,” I said. “Let’s try a few from each next time.”",
+        "Washing up, I remembered something.",
+        "“Mrs. Lin, could you save me one from that pile of four?”"
       ],
       "overall": "One row produced five baskets and another four. The smaller harvest wins the tasting vote. Nora has one full trial row for next year and has to pick what matters for the fair.",
       "conceptName": "Selective breeding trade-offs",
       "explanationParagraphs": [
-        "Selection in breeding weighs production, eating quality and other traits. A candidate that leads in yield need not lead in flavour. Set goals and minimum requirements and check the results in other plots or years. Nora is choosing which variety to examine next. She has not bred a new variety."
+        "Selective breeding often involves weighing several traits. Even this simpler choice of varieties for a trial considers both yield and flavor. Each row produced enough for three baskets of salad this year, so taste could guide the choice."
       ],
       "module": {
-        "intro": "Basket counts and tasting votes",
-        "diagramTitle": "Why the trial choice changes",
+        "intro": "How did the smaller harvest win a whole row?",
+        "diagramTitle": "From baskets to plates",
         "diagramSteps": [
-          "Pick the two rows in the same week",
-          "Compare four and five baskets",
-          "Taste samples marked only with numbers",
-          "Choose for the fair’s tasting table",
-          "Keep a comparison for next year"
+          "Count",
+          "Taste",
+          "Retest"
         ],
         "diagramStepNotes": [
-          "The rows have the same length and picking week.",
-          "Only usable fruit counts toward the baskets.",
-          "Tasters do not know which row they are trying.",
-          "Three baskets will cover the tasting service.",
-          "Try both traits again under next year’s conditions."
+          "Four baskets and five fit for the kitchen in the same week.",
+          "With variety names hidden, eight of eleven tasters chose the four-basket variety.",
+          "It gets the salad row. Both varieties also get pots for another comparison of yield and flavor."
         ],
         "mapping": [
-          "Two tomato varieties → Two candidates to compare.",
-          "Basket counts and votes → Measured results on different goals.",
-          "A further trial → A check of how results hold elsewhere."
+          "Count → Four baskets and five fit for the kitchen in the same week.",
+          "Retest → It gets the salad row. Both varieties also get pots for another comparison of yield and flavor."
         ],
-        "boundary": "The votes describe these tasters and plots. Both traits can be affected by the environment, and these results do not imply that one always reduces the other.",
-        "reflection": "If choosing flour for a community bakery, how would you compare shelf life and how people like the bread when each option leads on a different goal?"
+        "boundary": "Two fruits and two rows offer limited evidence. Growing conditions affect both traits. Better taste needn’t mean a smaller crop.",
+        "reflection": "If the salad required five baskets, how would you reconsider the choice?"
       },
       "references": [
         {
-          "id": "umn-dairy-genetics",
-          "citation": "Armstrong, J., & Heins, B. (2023, reviewed). Dairy cattle genetics. University of Minnesota Extension.",
-          "url": "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/dairy-cattle-genetics",
-          "use": "Supports treating dairy genetic evaluations and PTA as predictions that should be compared within an appropriate breed and evaluation base while considering reliability, and supports using multi-trait indexes weighted according to breeding objectives rather than selecting parents from a single trait alone. This article borrows only those general genetic-evaluation relationships; all candidates and standardized scores are fictional, no real PTA values are used, and no real mating plan is provided."
+          "id": "psu-2024-tomato-sensory",
+          "citation": "Penn State Extension (2024). Tomato Cultivar Evaluation: Appearance and Taste Test Results.",
+          "url": "https://extension.psu.edu/tomato-cultivar-evaluation-appearance-and-taste-test-results",
+          "use": "Illustrates evaluating tomato cultivars by sensory traits alongside separate yield assessments. The school vote and harvest figures are fictional."
+        },
+        {
+          "id": "umn-master-gardener-seed-trials",
+          "citation": "University of Minnesota Extension. Recommended plant varieties from the Master Gardener seed trials.",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/master-gardener-seed-trials",
+          "use": "Supports comparing flavor and productivity along with other traits when evaluating varieties."
         }
       ],
       "status": "approved",

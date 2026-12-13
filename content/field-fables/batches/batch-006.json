@@ -1144,81 +1144,92 @@
       "fieldCode": "0416",
       "fieldTitle": "Wholesale and retail sales",
       "fieldTitleZh": "批发与零售销售",
-      "title": "A Bike Waiting on the Stand",
-      "titleZh": "车在修理架上等",
-      "summary": "There are plenty of boxes on the shelf, but the mechanic can’t find the one he needs. Mira has to rethink how she keeps less money tied up in stock.",
-      "summaryZh": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。",
+      "title": "I Should Have Made the Four Smaller",
+      "titleZh": "我把那个四写得太大了",
+      "summary": "I’d made room on a whole row of shelves. The mechanic on the phone couldn’t make room on a single repair stand.",
+      "summaryZh": "我给仓库腾出了一整排货架。修车的老何打来电话，他那边连一只修理架都腾不出来。",
       "storyParagraphs": [
-        "Dan pushed the box back. “That one won’t fit. The bike’s still on the stand, and she needs to ride it home after work.” Mira crouched down and felt all the way to the back of the shelf. Her fingers found a wad of packing paper. There was a whole row of the size next to it. Dan called another supplier from the counter. They had the one he needed. He put his phone away and left.",
-        "Mira sold bike parts to repair shops. The warehouse used to take one delivery of brake discs a month. She’d switched to deliveries every two weeks and cut back on every size. Carrying less stock left more cash in the business. Two weeks in, the two sizes mechanics asked for most had sold out. A few boxes next to them hadn’t moved.",
-        "She spread last quarter’s report on the counter. The discs she’d sold had cost the warehouse €48,000. On the shelf, she’d held about €12,000 worth on average, at cost. So she’d sold four times what she kept in stock on average. She started to put that figure next to this month’s, then pushed the report away. The trial was only two weeks old. Dan’s order wasn’t in the sales figures either.",
-        "Mira called the supplier and confirmed they could still deliver every two weeks. She added a few discs of each popular size to the order and kept the quantities down for the boxes gathering dust. Her boss looked at the new order. “That leaves us a little less cash.” Mira nodded and asked for half an hour on each delivery day to count what was left from the previous shipment, especially the popular sizes.",
-        "The next shipment arrived and Dan came in for the same size. Mira handed him a box and asked if he had another bike on the stand. He checked the number. “Haven’t put it up yet. I wanted to see if you had one first.”"
+        "“Mira, can I pick up a brake disc today?”",
+        "On the video call, Hugh flipped his phone round. A red bike hung from a repair stand, one wheel off. A little yellow raincoat was draped over the back.",
+        "“The owner needs it to pick her daughter up after work. Put one aside for me?”",
+        "I reached to the back of the bin and came out with a ball of packing paper. Plenty in the next bin. One size too big.",
+        "Just yesterday I’d been telling my boss how much space I’d saved. A whole row of shelves.",
+        "We supply parts to bike shops. I’d switched from a big delivery every month to a smaller one every two weeks. I’d trimmed a few boxes off the order for each size too. Less cash tied up in boxes.",
+        "I had last quarter’s figures taped to the counter. The brake discs we sold those three months had cost us forty-eight thousand euros. At cost, we’d had an average of twelve thousand euros’ worth of discs on the shelf. Enough sales to turn that stock over four times.",
+        "I’d written a big blue four across half the page. I was planning on an even bigger number next quarter.",
+        "Hugh couldn’t wait for our next delivery. He bought the disc elsewhere.",
+        "For two days before the truck came we were out of our two most popular sizes. Three shops called, including Hugh’s. When I pulled up our sales for those sizes there was no sign of those calls. They might never have happened.",
+        "Two weeks into the new schedule, a full quarter was a long way off. I squeezed three phone calls in beside the blue four. Against Hugh’s I wrote “Bought elsewhere.”",
+        "I kept the fortnightly deliveries. For those two sizes I put a few boxes back on the order.",
+        "Another rainy day, Hugh called for the same size. I held a box up to the camera. “That red bike again?”",
+        "“Long gone. The little girl waved to me from the back in her yellow raincoat.” He flipped his phone round. An empty repair stand.",
+        "“This time I thought I’d better ask you before I tell them to bring the bike in.”"
       ],
       "storyParagraphsZh": [
-        "老何把纸盒推回来。「这个装不上。客人的车还在架上，她下班得骑回去。」米拉蹲下去，把那格掏到底，只摸到一小团包装纸。旁边那种刹车碟倒有一排。老何当着她的面给另一家供货商打电话。听见有货，他收起手机就走了。",
-        "米拉做自行车配件批发。以前仓库一个月进一批碟片，她刚换成每两周进一批，还把每种都减了一层。架上少压一点货，手头就多留一点现金。试了两星期，修理店最常要的两种先卖光了，旁边几盒却没挪过地方。",
-        "她把上季的报表摊到柜台。上季卖出去的碟片，进货成本合计四万八千欧元。架上平均存着约一万二千欧元的货。四万八对一万二，等于一季卖掉了四份这样的库存。她刚想拿这个数跟本月比，又把报表推开了。现在才试了两个星期。老何那一单也没进销售记录。",
-        "米拉给供货商打电话，确认还是两个星期一送。她把常用的两种每种加回几只，边上落灰的那几种照旧少订。老板看了看新单。「那手头得少留点钱了。」米拉点头，先问他每隔两周收货时能不能腾半小时清点，看看常用的两种到下一批来之前还剩多少。",
-        "下一批到了，老何又来问同一种。米拉抽出一只盒子递给他，问是不是又有车在架上。老何低头看了一眼编号。「还没推上去。我得先看看你这儿有没有。」"
+        "“米拉，刹车碟今天能拿吗？”",
+        "视频里，老何把手机转了个面。一辆红自行车吊在修理架上，轮子卸了，旁边搭着件小黄雨衣。",
+        "“车主下班得骑车去接女儿。你先帮我留一只。”",
+        "我伸手往格子里一探，摸出一团皱纸。隔壁格子满满当当，可那种大一号，装不上。",
+        "昨天我才跟老板夸过口，改了订货办法，整整腾出一排架子。",
+        "我们给修车铺批发配件。我把以前每月一大车改成每两周来一小车，每种还各减了几盒。少压几盒货，手头就多留些钱。",
+        "柜台上贴着上季度的报表。那三个月卖出去的刹车碟，进货花了四万八千欧元。按进货价算，架上平均存着一万二千欧元的刹车碟。算下来，一季卖掉了四份这样的库存。我拿蓝笔写了个四，占了半页，准备下个季度给它换个更大的数。",
+        "老何等不到下次送货，从别家买了。",
+        "到货前两天，两种常用的碟片全卖空了。连老何在内，三家修车铺打来电话。结账的时候，报表里找不到这三家，跟他们压根没来问过一样。",
+        "这才试了两个星期，离一季还早。我在蓝色的四旁边挤着记下了三通电话，老何那一行又添了“别家买了”。",
+        "下张订货单，两周还是两周，常用的那两种，我各加回了几盒。",
+        "又一个雨天，老何打来视频电话，要的还是那一号。我抽出盒子给他看。“还是那辆红车？”",
+        "“那辆早骑走啦。小丫头穿着黄雨衣，坐在她妈妈后座上跟我招手呢。”他把手机转了个面。修理架上，空空荡荡。",
+        "“这回我得先问你，才敢叫人把车送来。”"
       ],
       "conceptName": "Inventory turnover",
       "conceptNameZh": "库存周转",
       "explanationParagraphs": [
-        "Inventory turnover usually divides the cost of goods sold by average inventory at cost over the same period. Last quarter the brake discs sold cost €48,000, against average inventory of about €12,000, or four turns. A two-week trial cannot be compared directly with a full quarter. When shelves run empty, sales can miss some demand, so a restocking decision also needs lead times, stockouts and demand for each size."
+        "Inventory turnover usually divides cost of goods sold by average inventory at cost for the same period. Last quarter the discs sold cost €48,000, four times average stock of €12,000. The ratio misses demand that never became a sale."
       ],
       "explanationParagraphsZh": [
-        "库存周转率通常用同一期间的销售成本除以按成本计价的平均库存。上季卖出的碟片进货成本是 48,000 欧元，平均库存约 12,000 欧元，周转约四次。试行两周不能直接跟一个季度相比。货架空了会使销售记录漏掉一部分需求，补货还要看交期、缺货和各规格的实际需求。"
+        "库存周转率通常用同一期间的销售成本除以按成本计价的平均库存。上季度卖出的刹车碟成本四万八千欧元，相当于平均库存一万二千欧元的四倍。这个数字看不到顾客没买到的货。"
       ],
       "overall": "There are plenty of boxes on the shelf, but the mechanic can’t find the one he needs. Mira has to rethink how she keeps less money tied up in stock.",
       "overallZh": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。",
       "module": {
-        "intro": "Compare the cost of what sold with the inventory usually on hand, then check for business the sales figures missed.",
-        "diagramTitle": "Why is that shelf empty?",
+        "intro": "Check who asked for the missing sizes.",
+        "diagramTitle": "A blue four and three calls",
         "diagramSteps": [
-          "Look for a sale that didn’t happen",
-          "Find a complete comparison period",
-          "Use the same cost basis",
-          "Check what the figure leaves out",
-          "Restock according to demand"
+          "Last quarter",
+          "Two-week trial",
+          "New order"
         ],
         "diagramStepNotes": [
-          "Dan needs a common size, but there are only boxes of a slower-selling size.",
-          "Last quarter’s discs sold cost €48,000, with about €12,000 in stock on average.",
-          "€48,000 divided by €12,000 gives about four turns for the quarter.",
-          "The trial is only two weeks old, and the lost sale never appears in the figures.",
-          "Two-week deliveries continue. Mira raises stock of the popular sizes and keeps less of the slow ones."
+          "48,000 divided by 12,000 gives about four turns.",
+          "Two sizes ran out for two days. Three shops called. One bought elsewhere.",
+          "Keep fortnightly deliveries, carry more of those sizes and keep checking shortages."
         ],
         "mapping": [
-          "Cost of discs sold ÷ average inventory at cost → Turns for the same period.",
-          "The order that went elsewhere → Demand missing from the sales records."
+          "Last quarter → 48,000 divided by 12,000 gives about four turns.",
+          "New order → Keep fortnightly deliveries, carry more of those sizes and keep checking shortages."
         ],
-        "boundary": "Average inventory is an estimate. Opening and closing balances can miss changes within the period. A faster turnover figure alone does not establish that service or profit improved.",
-        "reflection": "A bakery sold flour that cost it €900 in January and kept €300 worth on average. The February sales cost is the same, but average stock fell and the shop ran out twice. What would you calculate, then check?"
+        "boundary": "Average inventory is an estimate. Two weeks and a quarter aren’t directly comparable. Faster turnover alone proves neither higher profit nor more reliable supply.",
+        "reflection": "Some sizes sit untouched while others run out. What could one turnover figure for the entire range hide?"
       },
       "moduleZh": {
-        "intro": "用已卖的货和平均存货比较，再看看账上漏掉了哪些没能做成的生意。",
-        "diagramTitle": "那一格为什么空了",
+        "intro": "架子空出来以后，再看看谁来问过。",
+        "diagramTitle": "蓝色的四和三通电话",
         "diagramSteps": [
-          "先找没卖成的单",
-          "查一个完整期间",
-          "按同一成本口径算",
-          "看数字没说什么",
-          "按实际需求补货"
+          "上一季",
+          "试行两周",
+          "新订单"
         ],
         "diagramStepNotes": [
-          "老何需要常用规格，货架上只剩卖得慢的。",
-          "上季已售碟片成本 48,000 欧元，平均库存约 12,000 欧元。",
-          "48,000 ÷ 12,000 约等于一季四次。",
-          "试行只过了两周，丢掉的订单没有计入销量。",
-          "两周一批照旧，常用碟加回几只，慢动的继续少订。"
+          "四万八千除以一万二千，周转约四次。",
+          "两种规格缺了两天，三家来问，一家已去别处买。",
+          "维持两周一送，常用的两种多留几盒，继续核对缺货。"
         ],
         "mapping": [
-          "卖出碟片的进货成本 ÷ 平均库存成本 → 同一期间的周转次数。",
-          "没货后去了别家的一单 → 销售账看不到的需求。"
+          "上一季 → 四万八千除以一万二千，周转约四次。",
+          "新订单 → 维持两周一送，常用的两种多留几盒，继续核对缺货。"
         ],
-        "boundary": "平均库存是估算。用期初期末两点会漏掉中间变化。较快的周转并不能单凭一个数字证明交货更可靠或者整体赚得更多。",
-        "reflection": "面包店一月卖出面粉的成本是 900 欧元，月均存货 300 欧元。二月数字相同，库存却更低，还发生过断货。看这两月该算什么、再查什么？"
+        "boundary": "平均库存是估算。两周和一季不能直接比，周转加快也不能单独证明赚钱更多或交货更可靠。",
+        "reflection": "同一排货里，有的尺寸落灰，有的常缺，光看整排的周转率会漏掉什么？"
       },
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1253,43 +1264,52 @@
       "fieldTitle": "Wholesale and retail sales",
       "fieldTitleZh": "批发与零售销售",
       "mode": "mechanism-explainer",
-      "title": "Four Filters That Didn’t Fit",
-      "summary": "Customers bought twenty-four filters last week, but twenty-eight arrive. The warehouse wants to know whether it should put more cartons aside for the next order.",
+      "title": "You’ll Have to Take These Four Back",
+      "summary": "The shelf held forty boxes. Here I was with four more in my arms and the driver about to close the door.",
       "storyParagraphs": [
-        "Nina stood in front of the shelf with four water filters in her arms. All forty spaces were taken. The van had brought twenty-eight, and she’d signed for them, but customers had bought only twenty-four the week before. She set the four down on a trolley. Now the warehouse wanted a call back. Should they put a few more cartons aside for the shop’s next order?",
-        "Nina found the weekend order on her manager’s desk. Each weekend, the shop averaged the last two weeks’ sales. The whole order came on Monday. They aimed to have two weeks’ worth in stock after delivery in case more customers came in before the next van. When sales held at twenty filters a week, forty filled the shelf nicely.",
-        "Last week customers had bought four extra, taking sales to twenty-four. Her manager wrote down twenty and twenty-four. The average was now twenty-two a week. Under the same rule, the shop wanted forty-four after delivery. Nina pulled the delivery slip closer. They’d had sixteen left when they ordered. It took twenty-eight to get to forty-four. Twenty-four replaced what had gone out. The other four came from the shop raising the stock it wanted to keep.",
-        "This week customers bought twenty again. At the weekend, the two most recent weeks were still twenty-four and twenty, so the target stayed the same. Nina ordered just twenty. The warehouse had seen orders jump to twenty-eight and drop back to twenty. Customers had only ever bought four extra that one week.",
-        "By the weekend she had room on the shelf for the spare four. She put them away and sent the warehouse one column for actual sales and another for orders. The reply came back. “I thought you’d sold twenty-eight last week.”"
+        "“Hang on! You’ve given us four extra!”",
+        "The driver leaned out of the cab. “Twenty-eight boxes,” he called. “Your manager signed for them. Check again!”",
+        "I set the water filters on the spare rack and took a picture to send the manager.",
+        "My phone rang before I could send it. Lou from the warehouse. “Busy week? Want me to hold a couple of cases for you?”",
+        "“Please don’t. I’ve got nowhere to put these.”",
+        "One filter per box, forty boxes on the shelf. We used to sell twenty a week. Every Monday morning the truck brought twenty more, leaving us with enough to last two weeks. It always came out so neatly.",
+        "I counted the receipts. We’d sold twenty-four last week. I was on my second count and the driver was still waiting.",
+        "My manager handed me the order book. “Go back one more line. We always use the average of the last two weeks to estimate sales.”",
+        "The week before last we’d sold twenty. With last week’s twenty-four that made an average of twenty-two.",
+        "“At that rate how many do we need for two weeks?”",
+        "“Forty-four.” I turned round. Forty on the shelf, four on the spare rack. Exactly forty-four.",
+        "I wrote two figures on the slip. Sunday, before ordering, sixteen left. Monday, after delivery, forty-four wanted. Replacing the twenty-four we’d sold would fill the shelf. Getting to forty-four meant ordering another four. No wonder the truck brought twenty-eight.",
+        "I ran out to apologise to the driver.",
+        "This week sales were back to twenty, leaving twenty-four boxes. My turn to order. The two-week average was still twenty-two, so I wanted forty-four after delivery. I only had to order twenty.",
+        "I sent Lou a photo of the page. Sales on the left. Twenty, twenty-four, twenty. Orders on the right. Twenty, twenty-eight, twenty.",
+        "He sent it back with the two middle numbers circled.",
+        "“How come you sold four extra at your end and I put eight extra on the truck at mine?”",
+        "I sent him Monday’s picture of the spare rack. “Here are the other four.”"
       ],
       "overall": "Customers bought twenty-four filters last week, but twenty-eight arrive. The warehouse wants to know whether it should put more cartons aside for the next order.",
       "conceptName": "Bullwhip effect",
       "explanationParagraphs": [
-        "The bullwhip effect occurs when orders sent upstream vary more than customer demand. Weekly sales at Nina’s shop normally run at 20 filters. Last week’s 24 sales lift the two-week average from 20 to 22 and its target stock from 40 to 44. The order of 28 replaces the 24 sold and adds another four to reach the new target. Four additional sales have produced eight additional orders relative to the usual 20."
+        "The bullwhip effect occurs when orders sent upstream fluctuate more than customer demand. This shop holds two weeks of stock based on the last two weeks’ average sales. Customers buy four extra and the shop raises its target by four. The warehouse sees an order eight above normal."
       ],
       "module": {
-        "intro": "Separate what people bought from what the shop ordered to see how four filters ended up off the shelf.",
-        "diagramTitle": "Where did the other four come from?",
+        "intro": "Compare sales with orders.",
+        "diagramTitle": "Eight extra on the truck",
         "diagramSteps": [
-          "Start at twenty sales a week",
-          "Add four actual sales",
-          "Raise the stock target",
-          "Send eight additional orders",
-          "Send both sets of figures"
+          "Sales",
+          "Stock target",
+          "Order"
         ],
         "diagramStepNotes": [
-          "Two weeks of stock means forty filters, just enough to fill the shelf.",
-          "The average of twenty and twenty-four is twenty-two.",
-          "The target reaches forty-four, and sixteen are on hand before the order.",
-          "The order of twenty-eight replaces twenty-four sales and adds four for the higher target.",
-          "Sales move back to twenty. With the average and stock target unchanged, the shop orders twenty."
+          "A rise from 20 to 24 brings the two-week average to 22.",
+          "Two weeks of sales now means 44 instead of 40.",
+          "With 16 left, order 28. Replace 24 sales and add four to stock."
         ],
         "mapping": [
-          "Weekly sales → Filters customers actually bought.",
-          "Weekly orders → Replacements for sales plus any change to the stock target."
+          "Sales → A rise from 20 to 24 brings the two-week average to 22.",
+          "Order → With 16 left, order 28. Replace 24 sales and add four to stock."
         ],
-        "boundary": "The example assumes no backorders and a full delivery every Monday. It illustrates one possible cause of amplification. Other forecasts, deliveries or sales can give different results. Sharing actual sales helps the warehouse interpret orders. It does not by itself change the shop’s ordering rule.",
-        "reflection": "A florist normally sells ten bunches a week, then sells fourteen. It stocks twice its average sales for the last two weeks, and six of the original twenty are still on hand. What does it order now, and what might the wholesaler infer from that order alone?"
+        "boundary": "This assumes no backlog and full delivery on Monday. Different forecasts or delivery schedules may change the effect. Sharing sales helps explain the order.",
+        "reflection": "If 24 sold but the shop still wanted only 40 after delivery, how many should it order?"
       },
       "references": [
         {
@@ -1305,43 +1325,53 @@
           "use": "Supports the research framework on how forecasting, lead times, and demand information affect order variability, and how sharing demand information may reduce but not necessarily eliminate amplification; the story numbers are original simplified conditions."
         }
       ],
-      "titleZh": "四只滤芯上不了架",
-      "summaryZh": "最近一周只卖了二十四只滤芯，车却拉来了二十八只。仓库还想给下一单再留几个箱子。",
+      "titleZh": "这四盒你得拉回去",
+      "summaryZh": "货架刚好摆四十盒。周一的货都卸完了，我还抱着四盒，司机已经在拉车门。",
       "storyParagraphsZh": [
-        "许岑抱着四只净水滤芯，在架子前找空位。架上四十个位置全满了。送货车拉来二十八只，她签过字了，可上周明明只卖了二十四只。她把四只先搁到周转车上。仓库正等她回电话，想问下周要不要给门店多留几个箱子。",
-        "她在店长桌上翻到了周末的订货单。店里每周末看最近两周卖了多少，取个平均。下一趟是周一，照例一次送齐。为了应付中途来买的人，他们一直按两个星期的量备货。过去每周卖二十只，架上装满四十只就够了。",
-        "上周顾客多买了四只，卖到二十四只。店长在纸上并排写出二十和二十四，每周平均就成了二十二。照老办法，下一趟送完要有四十四只。许岑把送货单拖近了看。下单时柜里剩十六只，补进二十八只才够四十四。二十四只是把上周走掉的货补回来，另外四只，是他们自己把要留的货加多了。",
-        "这周顾客又只买了二十只。周末一算，最新两周还是二十四和二十，平均没变。于是她这次只订了二十只。仓库一周收到二十八只的单，下一周又变成二十。店里的顾客一共只多买过四只。",
-        "到了这个周末，架上也腾出了位置。许岑把多出来的四只放回去，再把实卖和订货分成两列发给仓库。仓库的人说：「我还以为你们上周卖了二十八只呢。」"
+        "“等等！多送了四盒！”",
+        "司机从驾驶座上探出头来：“你们店长签的，二十八盒。你再看看！”",
+        "我把怀里的净水滤芯放到备用架上，掏出手机，拍了张照片，准备发给店长。",
+        "电话先来了。是仓库的小陆。“这星期卖这么快？我给你们多留两箱？”",
+        "“先别留，我这儿多得没处放了。”",
+        "店里滤芯一只一盒，货架上正好放四十盒。以前每周卖二十盒，周一一早送二十盒，送完刚好够卖两个星期。一向都这么整齐。",
+        "我一张张数小票。上星期卖了二十四盒。我都数到第二遍了，司机还在那儿等着。",
+        "店长把订货本递给我，叫我往前多看一行。",
+        "“我们每次按最近两个星期的平均数估销量。你算算。”",
+        "再往前一周，卖了二十。跟上星期的二十四加起来，平均每周二十二。",
+        "“假如下周也卖这么多，两个星期呢？”",
+        "“四十四。”我说完回头一看。架上四十，备用架四。可不就是四十四吗？",
+        "我拿笔在单子上写下，周日下单前，剩十六。周一收货后，要有四十四。补上卖掉的二十四盒，架子就满了。可要备够四十四盒，还得多订四盒。难怪单子上写着二十八。",
+        "我跑去跟司机赔了个不是。",
+        "这星期卖得又跟平时一样了，二十盒，剩二十四。这次我自己开单。两周平均下来还是二十二，送完要有四十四。我一算，只用订二十。",
+        "我给小陆拍了张照片。左边一列实卖，二十、二十四、二十。右边一列订货，二十、二十八、二十。",
+        "他把照片发还给我，圈出中间两个数。",
+        "“你那头多卖了四盒，怎么到我这儿，车上就多了八盒？”",
+        "我翻出周一拍的备用架照片。“还有四盒，在这儿呢。”"
       ],
       "overallZh": "最近一周只卖了二十四只滤芯，车却拉来了二十八只。仓库还想给下一单再留几个箱子。",
       "conceptNameZh": "牛鞭效应",
       "explanationParagraphsZh": [
-        "牛鞭效应指向上游传出的订单波动比顾客需求更大。门店原本每周卖 20 只。上周卖 24，只多 4 只，但最近两周的平均销量从 20 升到 22，备货目标也从 40 升到 44。门店订 28 只，其中 24 只补回已售，另外 4 只来自抬高的备货目标。因此门店的订货量比常态多了 8 只。"
+        "牛鞭效应指传给上游的订单波动比顾客需求的波动更大。店里按近两周平均销量备两个星期的货。顾客多买四盒，门店补货时还要多留四盒，仓库看到的订单就多了八盒。"
       ],
       "moduleZh": {
-        "intro": "把实卖和门店采购分开看，四只挤出货架的滤芯就能找到来处。",
-        "diagramTitle": "谁多要了四只",
+        "intro": "把实卖和订货分成两列。",
+        "diagramTitle": "货车上的八盒从哪来",
         "diagramSteps": [
-          "原来每周卖二十",
-          "实卖多了四只",
-          "备货目标一起上升",
-          "下单多出八只",
-          "把两种数字发出去"
+          "实卖",
+          "备货",
+          "下单"
         ],
         "diagramStepNotes": [
-          "两周的货是四十只，正好放满架子。",
-          "二十和二十四的平均数是二十二。",
-          "目标变成四十四，下单时只剩十六。",
-          "订二十八，二十四补实卖，四只填高出来的目标。",
-          "实卖回二十时，平均和目标未变，门店也只订二十。"
+          "每周二十变成二十四。最近两周平均每周二十二。",
+          "要留两周用量，目标从四十变成四十四。",
+          "剩十六，补二十八。二十四补实卖，四盒垫高库存。"
         ],
         "mapping": [
-          "周销量 → 顾客实际买走的数量。",
-          "周订单 → 补回卖掉的量，再加库存目标变化。"
+          "实卖 → 每周二十变成二十四。最近两周平均每周二十二。",
+          "下单 → 剩十六，补二十八。二十四补实卖，四盒垫高库存。"
         ],
-        "boundary": "这里假设没有欠货、周一一次到齐。这几周的演算展示一种放大机制，换预测规则、到货节奏或销售情况会得到不同结果。共享销量能帮助上游辨认来源，门店的订货规则仍要另看。",
-        "reflection": "一家花店平时每周卖十束。一周卖到十四束后，店主按最近两周平均的两倍备货。原来有二十束，到下单只剩六束，会订多少？批发商只看到订单会怎样想？"
+        "boundary": "这里假定没有欠货、周一一次到齐。换预测办法和交期，放大的幅度也会变。分享销量能帮仓库看懂订单。",
+        "reflection": "如果卖了二十四盒，店里仍只想备到四十，应该订几盒？"
       },
       "referencesZh": [
         {
@@ -1380,79 +1410,94 @@
       "fieldCode": "0416",
       "fieldTitle": "Wholesale and retail sales",
       "fieldTitleZh": "批发与零售销售",
-      "title": "The Same Saturday Pass",
-      "titleZh": "同一张周六通行证",
-      "summary": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve.",
-      "summaryZh": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。",
+      "title": "Is Yours Just Till Noon?",
+      "titleZh": "你那张票只管到中午吗",
+      "summary": "We each took a broken lamp to the workshop. By the time we got home, only one of us had a light.",
+      "summaryZh": "咱俩一人拎着一盏坏台灯去修。回到家，只有你的灯能亮了。",
       "storyParagraphs": [
-        "“Mine was only seven euros.” Lucy held out her phone. Liv hadn’t bought her ticket yet. Her screen said twelve. They’d brought two broken lamps to the makerspace and planned to fix them at the same row of benches. Liv pointed to the screen. “Does hers only get her in for half the day?”",
-        "Erin turned the new price sign around. Both tickets were for the whole day, and everyone picked up tools at the same counter. It used to be ten euros for everyone, with empty spots among the ninety workstations most Saturdays. Last week a few students had asked at the door whether they could come in for seven. Any more and they’d go back to campus and borrow a soldering station. Erin had looked at the empty stools and decided to try two prices for two Saturdays. She asked a few regulars too. Some would still pay twelve. Others said they’d work at home instead.",
-        "Liv looked at her watch. “Can Lucy buy me one at seven, then?” Erin said the name was on the pass, and anyone using a student ticket had to show student ID. Liv worked nearby and didn’t have one. She looked at the bottom of her lamp and put it back in the bag. “I’ll see if I can find a plug that fits. Don’t wait for me.”",
-        "That afternoon Lucy shared a row with three students who’d never been in before. One stool near the door stayed empty. Lucy put her toolbox there, plugged in the lamp she’d just fixed and took a picture for Liv. The shade lit up. Lucy sent the photo, and Liv replied right away. “I borrowed a soldering iron. Bring your lamp next week and I’ll check the wires are in properly.”"
+        "At the makerspace door we put our broken lamps down side by side in their paper bags and got out our phones to buy tickets. You paid first and held up your screen.",
+        "“Seven euros! It’s gone down!”",
+        "My phone said twelve.",
+        "“Is yours just till noon?”",
+        "You hadn’t noticed. You were scrolling back through the small print when Ellen at the desk smiled. “All day for both. Take any bench you like. Same tools.”",
+        "The row of stools by the display case was empty. Last Saturday I’d pointed through the glass at the two nearest the door and said we’d sit there today. For once, you said, we wouldn’t have to share the one at my place.",
+        "Day passes used to cost ten euros. Ellen had watched students like you do the sums on their phones. Several said they’d sooner wait their turn for tools at school. She’d asked a few regulars too. Some would still come at twelve.",
+        "“Costs me the same to have either of you here,” Ellen said. She set the prices and was trying something for two Saturdays. Seven euros for students, twelve for everyone else.",
+        "“Could you get me a seven-euro one too?”",
+        "You opened the ticket page again. Ellen turned the sign by the door round for us. They checked names on the way in. Student tickets needed a student card. I’d handed mine back when I graduated last year.",
+        "I lifted my lamp out of its paper bag. A line of little ducks we’d painted ran round the shade. One was crooked. Yours.",
+        "Twelve euros. I put it back in its bag and carried it home alone.",
+        "That evening you sent a picture. First bench by the door, your lamp shining. Behind you, three classmates on their first visit. The stool next to you was empty.",
+        "I took a picture for you too. My paper bag on the floor, right beside a toolbox I’d just borrowed from a friend.",
+        "“Mine next time?”",
+        "Your reply came straight back. “Save me that stool at your place.”"
       ],
       "storyParagraphsZh": [
-        "「我的才七欧元。」路璐把手机递过去。陈夏的票还没买，屏幕上是十二。她们带了两盏坏台灯，打算在创客空间借同一排的工具修。陈夏指着手机问前台：「她这张是只让待半天吗？」",
-        "前台的艾琳把新价牌转过来。两种票都是全天，进门也在一处领工具。以前一律十欧元，九十个工位常有空的。上个周六有几个学生站在门口，问七欧元能不能进。门票再贵一点，她们说就回学校借焊台。艾琳看着那几把空椅子，打算试两个周六。她另外问了些常来的人，十二欧元还有人愿意买，也有人说要改在家里做。",
-        "陈夏看了看表。「那路璐能帮我买一张七欧元的吗？」艾琳说，刷进去的是名字，学生票还得出示学生证。陈夏在附近上班，手里没这种证件。她又看一眼灯底，把它放回袋子里。「我先去找个合适的插头。你别等我了。」",
-        "午后，路璐和三个第一次来的学生挤在一排。门边有一把椅子一直空着。她往那里放下工具盒，插上自己刚接好的灯给陈夏拍照。灯罩亮了。她把照片发过去，陈夏很快回了消息：「我借到烙铁了。下周把你的灯带来，我给你看看线接得牢不牢。」"
+        "咱俩把装着坏台灯的纸袋并排放在创客工坊门口，掏出手机买票。你先付完，把屏幕举到我眼前：“七欧元，降价啦！”",
+        "我的手机上写着十二。",
+        "“你那张票只管到中午吗？”",
+        "你说没留意，赶紧往下翻。前台的艾琳已经笑了：“都能待一整天。桌子随便挑，工具都一样。”",
+        "展柜边那排凳子空着。上周六我还隔着玻璃指给你看，说咱们今天就坐最靠门那两把。你说总算不用跟我挤家里那一把了。",
+        "以前全天票卖十欧元。艾琳说，像你这样的学生，掏出手机算一算，有好几个舍不得这十欧元，宁可回学校等工具。她问过几个常客，有人说涨到十二也来。",
+        "“招待你俩，我这边的成本都一样。”艾琳说。票价由她定，她想试两个周六，学生七欧元，其他人十二。",
+        "“那你替我也买一张七欧的？”",
+        "你又点开了买票那一页，艾琳把门边的牌子转过来。入场要对名字，学生票还得看学生证。我的那张，去年毕业就交回去了。",
+        "我把灯从纸袋里提出来看了看。灯罩上有咱俩画的小鸭子。一只歪了，你画的。",
+        "十二欧元。我把灯放回袋子里，一个人拎回了家。",
+        "傍晚，你的消息来了。靠门第一张桌子，你的灯亮着。后头坐着三个头一回来工坊的同学。边上那把凳子空着。",
+        "我也拍了一张给你。纸袋还在地上，旁边多了个刚从朋友家抱回来的工具箱。",
+        "“下次修我这盏吧。”",
+        "你回得好快：“好。你家那把凳子给我留着。”"
       ],
       "conceptName": "Price discrimination",
       "conceptNameZh": "价格歧视",
       "explanationParagraphs": [
-        "In economics, price discrimination means charging different prices for identical or comparable goods or services when the price difference is not fully explained by differences in cost. Here the hours, benches and tools are the same for both passes. The makerspace has room to set its own prices, uses student status to distinguish groups and checks tickets to restrict resale across them. Some students can now come in, while some people facing the higher price walk away."
+        "Economists use price discrimination for different prices for the same or comparable goods or services when costs don’t fully explain the gap. The workshop sets prices by student status and checks names and cards to limit use of cheaper tickets by other visitors."
       ],
       "explanationParagraphsZh": [
-        "经济学中的价格歧视，是卖家对相同或可比的商品和服务收取不同价格，差价不能由成本差充分解释。这里两类购票者用同样时段、工位和工具。创客空间能试自己的价，学生身份用来区分两类顾客，验票限制低价票给另一类人使用。较低的票价能让一些学生进门，较高的普通票也会让一些人离开。"
+        "经济学中的价格歧视指卖家对相同或可比的商品或服务收取不同价格，成本差异不足以解释价差。工坊能自行定价，按学生身份分组，又核对名字和证件，限制别人使用低价票。"
       ],
       "overall": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve.",
       "overallZh": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。",
       "module": {
-        "intro": "Watch who comes in and who walks away when the same service has two prices.",
-        "diagramTitle": "Same workbench, two prices",
+        "intro": "Two empty stools and only one taker for the pair.",
+        "diagramTitle": "Two prices for a day pass",
         "diagramSteps": [
-          "Check what each pass buys",
-          "Start with the uniform price",
-          "Watch how each group responds",
-          "Check who can use the lower fare",
-          "Count both kinds of change"
+          "Compare access",
+          "Group prices",
+          "Attendance"
         ],
         "diagramStepNotes": [
-          "Both allow a full day and give access to the same tools and benches.",
-          "At ten euros for everyone, the workshop usually had some empty places.",
-          "Some students will pay seven. At twelve some regulars will come, and some may work at home.",
-          "The student pass bears the buyer’s name and requires student ID.",
-          "Several students come for the first time, and Liv leaves."
+          "Same hours, benches, tools and cost to serve.",
+          "Students pay seven euros, other visitors twelve. The desk checks eligibility.",
+          "New students come. One would-be visitor takes a lamp home."
         ],
         "mapping": [
-          "The same benches and tools → The higher fare buys no extra service.",
-          "A named ticket and student ID → People outside the eligible group cannot easily use the lower fare."
+          "Compare access → Same hours, benches, tools and cost to serve.",
+          "Attendance → New students come. One would-be visitor takes a lamp home."
         ],
-        "boundary": "Student status distinguishes groups without revealing what every individual is willing to pay. One visit cannot tell which scheme earns more. Ticket counts, costs, verification time and lost customers all matter.",
-        "reflection": "A cinema offers student tickets for the same film with the same seating. What happens to the price difference if the cheap tickets can be resold freely? What would you first check if the cheaper tickets were for folding chairs instead?"
+        "boundary": "Status doesn’t reveal each person’s willingness to pay. Profit also depends on volumes, costs, verification time and lost customers.",
+        "reflection": "If the cheaper ticket only lasted two hours, would a price gap alone lead to the same conclusion?"
       },
       "moduleZh": {
-        "intro": "看同样服务的两种票怎样改变谁进门，也看谁为什么走开。",
-        "diagramTitle": "同样的工位，两种票价",
+        "intro": "同样一天，两把凳子只坐满一把。",
+        "diagramTitle": "一张通行证的两个价钱",
         "diagramSteps": [
-          "确认买到的是同一项服务",
-          "从统一的旧价格出发",
-          "看两类顾客怎么选",
-          "区分两种票的使用人",
-          "两种变化都看"
+          "比较服务",
+          "分组定价",
+          "看看谁来"
         ],
         "diagramStepNotes": [
-          "两种票均可来一整天，工具和工位一样。",
-          "原来每人十欧元，空间还有空的工位。",
-          "有学生愿出七欧元；普通票到十二，有人愿意来，也有人考虑在家做。",
-          "学生票记名，还要出示学生证。",
-          "几名学生第一次来，陈夏则走了。"
+          "都能用一天，桌子和工具相同，接待成本也一样。",
+          "学生七欧元，其他人十二，进门核对身份。",
+          "有学生愿意试，原想一起来的人把灯拎回了家。"
         ],
         "mapping": [
-          "相同工位和工具 → 价差并没有买到额外服务。",
-          "记名票和学生证 → 低价票不容易转到普通购票人手里。"
+          "比较服务 → 都能用一天，桌子和工具相同，接待成本也一样。",
+          "看看谁来 → 有学生愿意试，原想一起来的人把灯拎回了家。"
         ],
-        "boundary": "学生身份只是区分需求的一种方式，无法判断每个人愿付多少。一次观察不能证明哪个方案利润更高。还要看票量、成本、核验用时和普通访客的流失。",
-        "reflection": "电影院给一场同样座位的电影提供学生票。如果低价票能转手，价格差会遇到什么问题？若学生票只能坐折叠椅，哪件事要先比较？"
+        "boundary": "身份不能说明每个人愿付多少。判断利润还要查票量、成本、查验用时和流失的顾客。",
+        "reflection": "如果便宜的票只能用两小时，还能光凭票价不同作同样判断吗？"
       },
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -1487,43 +1532,49 @@
       "fieldTitle": "Work skills",
       "fieldTitleZh": "工作技能",
       "mode": "concept-fable",
-      "title": "On the Fifth Try",
-      "summary": "The clarinet sounds fine when Mia listens. The boy insists his low note sometimes comes out as air.",
+      "title": "Please Try It Again, Miss",
+      "summary": "The last thing the boy wanted was for me to get a good note out of his clarinet. I’d done it four times in a row.",
       "storyParagraphs": [
-        "“That’s the note. Sometimes all I get there is air.” The boy folded his sheet music back to bar eight and played it for Mia. The low note came out cleanly. He looked worried. His school had rehearsal that afternoon, and he would have to leave the clarinet with her first.",
-        "Mia was new to the school district’s instrument repair room. On Tuesdays the woodwind repairers worked around one long bench. Mia put an inspection light inside the clarinet and tried the key on its own. No light escaped when it shut. Bill opened the shared repair book to a page from last year. “Try the change between notes as well. Last time we pressed one key by itself and saw nothing.”",
-        "Mia played the two bars over and over. On the fifth try the low note came out as air. She tried the same movement a few more times, and Bill watched from the other side. Bill saw another key, linked to the one they’d checked, that was sometimes slow to spring back. After Bill worked on it, they played the little phrase several times and got the note every time. By pickup the boy had missed half his rehearsal. He played it once more by the door, then ran for school.",
-        "Mia wrote down bar eight and the moment the key stuck. The following week Sam came to look at the page. He had a clarinet that sometimes went quiet too, and all its repair slip said was “low note.” He and Mia made a small card asking students to write down which notes they’d played in order and which keys they’d pressed. On the next repair Sam wrote the results on the back and asked Mia to leave space for the school to tell them how it played after a few days.",
-        "Another Tuesday, a new trainee set up a music stand at the far end of the bench. Mia picked up a card a student had filled in beside the light and went to look at it with him. “Start with these two notes before it,” she said. “Let’s hear what happens.”"
+        "“Please, Miss. Just once more?”",
+        "He’d crumpled two pages of music in his fists. Sometimes the low note in bar eight came out as a puff of air. Naturally, when he played it for me it came out fine. When I tried it, so did mine.",
+        "I’d been in the school district’s instrument shop a week. When anyone said “Miss” I still turned round to see who was behind me.",
+        "I put a light inside the clarinet and tried the key on its own. Perfect darkness all around the pad. It was Tuesday, the day the woodwind repairers met at the long bench. Mr Chen slid our workshop log across to me. On a page from last year someone had drawn two notes side by side.",
+        "“Listen to what comes just before it this time,” he said.",
+        "I took out the light and started at bar seven. On my fifth try I got a puff of air.",
+        "The boy practically jumped over the bench. “That’s it!”",
+        "I put the light back inside and worked the keys the way I’d just played them. Mr Chen leaned in from the other side. A neighbouring key that moved with mine was slow coming back. A sliver of light escaped around the pad.",
+        "Once it was fixed the boy played those two bars five times straight. He grabbed his music and ran. He could still catch the second half of rehearsal.",
+        "Mr Chen and I drew the moment the light came through in the log. I made a little card with space for students to write down the pair of notes that gave them trouble.",
+        "Mr Chen added, “If you can’t see from your side, call me over.”",
+        "We left a stack of copies by the light. Weeks later I picked up a card someone had filled in. On the back Gus had marked where he’d seen light. Fran, who took calls from the schools, had added a box. “How did it play after a few days at school?” Someone had already filled it in. “Friday rehearsal. No more leaks.”",
+        "At the far end of the bench a new trainee had a card beside him too. He was trying another clarinet. He got a good note first try.",
+        "He went to put the card away. I pulled up a chair.",
+        "“Play the two notes before it as well. I’ll watch the other side.”"
       ],
       "overall": "The clarinet sounds fine when Mia listens. The boy insists his low note sometimes comes out as air.",
       "conceptName": "Community of practice",
       "explanationParagraphs": [
-        "A community of practice grows when people with a shared craft learn together over time. The repairers and Mia draw on a past case to reproduce the student's problem. Mia and a colleague later improve a repair card and invite students and schools to send observations back. The card matters because the group uses it, adds to it and shows newcomers what to do with it."
+        "A community of practice grows when people engaged in the same kind of work regularly learn together. A newcomer applies an old example with a colleague, then designs a card. Others improve it in use. The next trainee has a partner too."
       ],
       "module": {
-        "intro": "People who work on similar problems learn from one another over time and leave something useful for the next person.",
-        "diagramTitle": "How one repair becomes something the group can use",
+        "intro": "Follow the card around the bench.",
+        "diagramTitle": "Learning at the long bench",
         "diagramSteps": [
-          "Bring a real problem",
-          "Use an earlier case",
-          "Observe together and recheck",
-          "Put the lesson back into use",
-          "Let newcomers take part"
+          "Try together",
+          "Record together",
+          "Keep improving"
         ],
         "diagramStepNotes": [
-          "The student points out bar eight, but the note sounds fine that time.",
-          "The repair book reminds them to play the notes in sequence.",
-          "Mia plays while Bill watches the keys. They play again after the adjustment.",
-          "Sam writes the next result on the card and adds space for feedback from the school.",
-          "Mia and a new trainee use a filled-in card to decide what to listen for."
+          "Use an old log entry to reproduce the fingering and watch both sides.",
+          "Sketch the leak and make room for notes about the change of fingering and when to call for help.",
+          "Someone adds a follow-up box. The former beginner helps the next trainee."
         ],
         "mapping": [
-          "The shared bench and repair book → People doing the work can draw on earlier cases.",
-          "From bar eight to a card people update → A single experience becomes part of the shared practice."
+          "Try together → Use an old log entry to reproduce the fingering and watch both sides.",
+          "Keep improving → Someone adds a follow-up box. The former beginner helps the next trainee."
         ],
-        "boundary": "A single exchange or a notebook on a shelf does not establish a community of practice. Shared methods still need to change when new cases call for it.",
-        "reflection": "Several school newspaper editors have run into misquoted remarks. What would be different about sending one reminder versus regularly comparing real cases and updating shared examples?"
+        "boundary": "One favour or a notebook alone is weak evidence. Look for repeated use, discussion and revision.",
+        "reflection": "A new baker learns how to judge a rise. What would show that colleagues later learned from her too?"
       },
       "references": [
         {
@@ -1539,43 +1590,49 @@
           "use": "Supports the authors’ explanation of the combination of domain, community, and shared practice, and of sustained interaction creating experience, tools, and ways of handling problems."
         }
       ],
-      "titleZh": "吹到第五遍",
-      "summaryZh": "单簧管当着米娅的面吹得好好的。男孩偏说谱上那个地方有时只听得见气。",
+      "titleZh": "老师，您再吹一次",
+      "summaryZh": "男孩最怕我把他的单簧管吹响。我试了四遍，四遍都响了。",
       "storyParagraphsZh": [
-        "“就是这个音。吹到这儿，有时候只剩一口气。”男孩把谱折到第八小节，吹给米娅听。低音稳稳地出来了。他有点急，学校下午还要排练，他得先把这支单簧管留下来。",
-        "米娅是学区乐器维修室的新手。星期二，几位修木管的同事在公用长桌边做检查。米娅在管里放了检查灯，单按那个键，合上时也没漏光。陈师傅把公用维修簿翻到去年的一页：“这回也试试他怎么换音。上回我们单按一个键，什么也没看见。”",
-        "米娅照着那两小节反复吹。第五遍，低音果然成了一口气。她再按原来的动作试了几次，陈师傅趴在管身另一侧，看见旁边跟那个键一起动的另一个键，偶尔回来得慢。处理完以后，那一小段连吹几遍都出了声。男孩来取乐器时，已经错过半场排练。他在门边又吹一次，这才往学校跑。",
-        "米娅把第八小节和那一下慢动作写在维修簿里。隔周，同事郭宁来翻这页，他手上也有一支有时没声的管，送来的人只留了“低音”两个字。他和米娅做了一张报修小卡，请学生写下哪两个音连着吹、当时按了哪些键。下一支送来时，郭宁在卡背写上试吹结果，又请米娅加一格，留给学校用上几天后回话。",
-        "又是星期二，有个第一次来的实习生在长桌那头支起谱架。米娅从灯旁抽出一张学生填过的小卡，和他并排看。“前面这两个音也带上，”她说，“咱们听一遍。”"
+        "“老师，您再吹一次，求您了。”",
+        "男孩急得把两页乐谱都攥皱了。单簧管吹到第八小节，那个低音有时候只剩一口气。偏偏他吹给我听，响了。我试，也响。",
+        "我才进学区乐器维修室一周，别人喊我老师，我还总要回头找找陈师傅。",
+        "我把检查灯放进管子里，单按那个键，看衬垫四周，黑得严严实实。星期二，几个修木管的师傅都在长桌边。陈师傅把大家共用的维修簿推过来。去年的一页上，画着两个挨在一起的音符。",
+        "“你听听这回，前头接的是什么音？”",
+        "我取出检查灯，从第七小节吹起。第五遍，那个低音一下漏成了气声。",
+        "男孩扑过来：“就这个！”",
+        "我把检查灯放回管子，照着刚才换音的指法又按了几回。陈师傅从另一边凑过来看。旁边一只跟着动的键回去迟了半拍，一丝光从垫子边上溜了出来。",
+        "修好以后，男孩把那两小节连吹了五遍，收起谱子就跑。他还赶得上后半场排练。",
+        "那天我和陈师傅把漏光的那一下画进维修簿。我又画了张报修卡，留两行给学生写哪两个音连起来容易出毛病。",
+        "陈师傅添了一句，“自己这边看不清的时候，叫我。”",
+        "我们复印了一叠放在灯旁。几个星期后，我随手拿起一张填过的卡。背面老郭画了漏光的位置。值班接电话的方姐又添了一格，“回校试用几天，怎么样？”已经有人填了，“周五合奏，没再漏。”",
+        "长桌那头，新来的实习生手边也放着一张卡。他试吹的那支管子，第一遍就响了。",
+        "他想把卡片收起来。我往他旁边挪了把椅子。",
+        "“来，前面那两个音也带上。我帮你看另一边。”"
       ],
       "overallZh": "单簧管当着米娅的面吹得好好的。男孩偏说谱上那个地方有时只听得见气。",
       "conceptNameZh": "实践共同体",
       "explanationParagraphsZh": [
-        "实践共同体由对一类实践有持续兴趣、经常一起学习的人形成。修理室的人用共同手册里的旧例，和米娅把学生的问题重现出来。后来新手也和同事改出报修卡，再让学生和学校带回信息。这张卡有用，是因为大家会实际使用、补充和教给别人。"
+        "实践共同体是围绕一类实践持续交流、一起学习的一群人。新手借助旧例和同事重现漏光，接着把经验画成卡片。别人用过再改，下一名新手也有了搭档。"
       ],
       "moduleZh": {
-        "intro": "修同类乐器的人反复交换真实问题和做法，也让新人参与并留下下一次能用的东西。",
-        "diagramTitle": "一支单簧管怎样留下办法",
+        "intro": "看看卡片先后经过谁的手。",
+        "diagramTitle": "长桌边学会的事",
         "diagramSteps": [
-          "带来具体问题",
-          "从过去的案例找线索",
-          "分工观察并复查",
-          "让新经验回到大家手里",
-          "让新人边做边学"
+          "一起试",
+          "一起记",
+          "接着改"
         ],
         "diagramStepNotes": [
-          "学生指出第八小节，现场暂时听不出故障。",
-          "公用簿里有过单按键查不到的情况，于是改试连着的音。",
-          "米娅反复试吹，陈师傅看见键回位慢。处理后再吹。",
-          "下一次报修用小卡，郭宁写下结果，加上学校回话的位置。",
-          "米娅和实习生一起看实际填过的小卡，听报修处前后的音。"
+          "从维修簿里找到线索，照学生的指法操作，两边一起看。",
+          "画下漏光时刻，卡上留位置记录换音和需要帮忙的时机。",
+          "同事添回访栏，原来的新手也能陪下一位试。"
         ],
         "mapping": [
-          "长桌和维修簿 → 让正在修的人能碰到有用的旧经验。",
-          "从第八小节到可补充的小卡 → 一次经验变成别人也用得上的做法。"
+          "一起试 → 从维修簿里找到线索，照学生的指法操作，两边一起看。",
+          "接着改 → 同事添回访栏，原来的新手也能陪下一位试。"
         ],
-        "boundary": "一次互相帮忙，或放一本笔记在那里，不能说明已经形成共同体。留存的办法也要随新问题修正。",
-        "reflection": "几位校报编辑都碰到过误引发言。仅发一封注意事项，和用真实稿子定期复盘、更新例句，会有什么不同？"
+        "boundary": "一次援手或一本簿子不足以说明有这样的共同体。办法要持续使用、交流和修订。",
+        "reflection": "新来的面包师学到一个判断发酵的办法。怎样看出以后同事也从她身上学到了东西？"
       },
       "referencesZh": [
         {
@@ -1614,43 +1671,52 @@
       "fieldTitle": "Work skills",
       "fieldTitleZh": "工作技能",
       "mode": "concept-fable",
-      "title": "The Yellow Tray Came Back Again",
-      "summary": "A €49 bedding set keeps coming back to Alex’s desk. Both sides know their own jobs and each is waiting for the other to go first.",
+      "title": "The Third Time the Yellow Tray Came Back",
+      "summary": "The stockroom was waiting for me to approve a return. I was waiting for them to take it so I could hit Approve.",
       "storyParagraphs": [
-        "The yellow tray landed beside Alex’s desk with a thump. The stockroom had brought back the €49 bedding set. The seal was intact. A note on the box said “Not approved.” Alex had sent it over so they could check the item before he pressed the approval button.",
-        "The customer had been hurrying to pick up her child. “Will you be able to tell me today?” she’d asked. Alex looked up the order and took a photo of the seal. The staff handbook said he could approve sealed returns up to fifty euros when the paperwork was complete. A notice on the stockroom door said that their staff had to log goods before putting them away. Alex didn’t know which step came first. The tray had already been back and forth twice.",
-        "At two forty-five, the manager asked Bea from the stockroom to come and look at the parcel. She opened the handbook. “For this refund, you check the paperwork and approve it first. Bea logs the parcel once she sees your approval. If she’s logged it by half past two, accounts can add it to the three o’clock batch.” Bea slid the tray a little closer. “I’ll leave anything that’s waiting for approval with you. If it’s damaged or over fifty, I can put it on the shelf for the manager to look at.”",
-        "Alex messaged the customer that it would have to wait until the next day. In the morning he checked the paperwork, approved the return and handed it to Bea. Before lunch the screen said “Queued for today’s refund batch.” That was the message he sent the customer.",
-        "That afternoon a vase came in with a chip on the rim. It had cost sixty-five euros. Alex sent the order and photographs to the manager and asked Bea to put the vase on the shelf for items awaiting a decision. The yellow tray was empty. Across the counter he heard Bea call to the manager from the shelf. “Those photos go with this one. Come take a look.”"
+        "Back came the yellow tray. This time there was a peppermint on top of the boxed sheets.",
+        "I picked it up. A note fluttered out.",
+        "“Even the tray’s getting tired. Still no approval. Bea.”",
+        "I looked across at the stockroom. Bea spread her hands. The green Approve button had been lit up on my screen for nearly half an hour. I hadn’t dared touch it.",
+        "The woman returning the sheets had been in a hurry to pick up her child. On her way out she’d leaned over the counter. “Will I know before tonight?”",
+        "I’d nodded.",
+        "I opened the handbook. Up to fifty euros, seal intact, all the right paperwork. I could approve those. These sheets were forty-nine. Seal intact. I’d checked the order twice. But the sign on the stockroom door clearly said all returns had to be logged by the stockroom.",
+        "The first two times I’d added more paperwork. This time I’d even included a photo of the seal. What else did she need?",
+        "By the time the manager came over it was a quarter to three.",
+        "“I can approve it before Bea logs it?”",
+        "“That’s what she’s waiting for.” The manager slid the tray my way. “You approve it. Then Bea logs it. Anything she logs by half past two can go on the three o’clock refund run. Damaged goods or anything over fifty go straight to the shelf for review. I decide those.”",
+        "I hurried back to my screen. The green button had gone grey. “Batch closed. Approvals reopen tomorrow morning.” I rang the woman to tell her the next list wouldn’t open until morning. She had just one question. “Will you be there tomorrow?”",
+        "“I will. I’ll keep an eye on it for you.”",
+        "First thing next morning I checked the order and hit the green button. Bea took the tray. Before noon I’d sent the woman a message. “Queued for today.”",
+        "That afternoon someone brought back a sixty-five-euro vase with a chip in the rim.",
+        "Bea saw I hadn’t pressed the button. She took the vase, put it on the review shelf and called the manager over.",
+        "When I turned back the yellow tray was empty.",
+        "I unwrapped the peppermint. Yesterday’s. I’d never got round to eating it."
       ],
       "overall": "A €49 bedding set keeps coming back to Alex’s desk. Both sides know their own jobs and each is waiting for the other to go first.",
       "conceptName": "Role clarity",
       "explanationParagraphs": [
-        "Role clarity means knowing what you and the other people involved are expected to do and when responsibility passes between you. Alex already knows how to check the order and has authority to approve this return. The missing detail is who acts first. Once the manager and the stockroom agree on the order, deadline and route for exceptions, Alex can tell the customer which batch the refund is in and send a damaged vase to the right decision-maker."
+        "Role clarity means knowing who is responsible, who can decide and when to hand work over. Both employees know a step but each expects the other to go first. Sequence, cutoffs and exceptions complete the picture."
       ],
       "module": {
-        "intro": "People can pick up the next step when they know who decides, what happens first, when it is due and where exceptions go.",
-        "diagramTitle": "Why the yellow tray keeps coming back",
+        "intro": "Follow the tray along two routes.",
+        "diagramTitle": "Who takes over?",
         "diagramSteps": [
-          "Find what each side is waiting for",
-          "Name the decision-maker for a standard return",
-          "Agree when it changes hands",
-          "Report where it actually stands",
-          "Route exceptions separately"
+          "Routine return",
+          "Today’s run",
+          "Exception"
         ],
         "diagramStepNotes": [
-          "Alex waits for an inspection and the stockroom waits for approval.",
-          "Alex checks the paperwork and approves a sealed return up to fifty euros.",
-          "The stockroom logs it after approval, in time for the same-day batch if it meets the cutoff.",
-          "The customer hears that the refund is queued for today.",
-          "The manager decides on damaged or higher-value items, which can wait on a separate shelf."
+          "For sealed goods up to €50 with complete proof, the counter checks and approves first.",
+          "If Bea logs it by 2.30, accounts can include it at three.",
+          "Damaged goods or returns over €50 go on the review shelf for a manager."
         ],
         "mapping": [
-          "The “Not approved” note → The stockroom needs to see Alex’s decision before it can log the parcel.",
-          "Manager approval and the holding shelf → Physical custody and authority to decide can belong to different people."
+          "Routine return → For sealed goods up to €50 with complete proof, the counter checks and approves first.",
+          "Exception → Damaged goods or returns over €50 go on the review shelf for a manager."
         ],
-        "boundary": "The amount, cutoff and stockroom process belong to the shop in this story. Clear responsibilities still need usable information, access and somewhere to take exceptions.",
-        "reflection": "Costumes need to be returned after a show, and the crew and laundry are each waiting for the other to log them. What would you agree about their tasks, the handoff and missing items?"
+        "boundary": "These are shop rules. Clear roles still require information, access and help with exceptions. Queued refunds may not have reached customers yet.",
+        "reflection": "A handover says only “Follow up refund.” What else does the next person need to know?"
       },
       "references": [
         {
@@ -1666,43 +1732,52 @@
           "use": "Supports practical guidance on clarifying work requirements, responsibilities, and routes for responding to uncertainty; it is not treated as a legal requirement for all organizations worldwide."
         }
       ],
-      "titleZh": "黄色托盘又回来了",
-      "summaryZh": "四十九欧元的床品又被送回齐安桌边。两边都知道各自能做什么，却都等对方先动。",
+      "titleZh": "黄色托盘第三次回来的时候",
+      "summaryZh": "仓库说没批准不能收。我正等着他们收了，好按下那个批准键。",
       "storyParagraphsZh": [
-        "黄色托盘咚的一声落到齐安桌边。四十九欧元的床品又被仓库送了回来，封条好好的，盒上贴着一张纸：“未批准。”齐安本来把它推过去，就是想请他们先验货，好让自己按下批准键。",
-        "来退货的人赶着去接孩子，临走问齐安：“今天能给我个准话吗？”他照交接时听过的流程，查到订单，拍了封条。值班手册写着，五十欧元以内、未拆封、凭证齐全的退货由他批准。仓库门旁的纸也还贴着，说商品入库要经过他们点收。齐安没弄清哪件在前，托盘已经来回两趟。",
-        "两点四十五，主管让仓库的阿月一起来看这盒货。她把手册翻到那一行：“退这盒钱，你核凭证、先批准。阿月收到批准记录才接货。两点半以前接下的，能进财务三点那一批。”阿月把托盘往自己这边拉了一下：“普通退货还没批准，就先放在你桌边。你批准了再叫我。破了或者超过五十的，我可以收去待判架，等主管决定。”",
-        "齐安给顾客发消息，说这笔要等下一天才能排上。第二天一早，他重新拿起这盒，查完凭证就批准，把它交给了阿月。午饭前系统已经显示“进入今天的退款队列”，齐安把这句话发给顾客。",
-        "下午来了个六十五欧元的花瓶，瓶口缺了一角。齐安把照片和订单发给主管，让阿月先收进待判架。黄色托盘空了。隔着柜台，齐安能听见阿月在架边对主管说：“照片是这单的，你过来能直接看。”"
+        "黄色托盘又回来了。这回上面除了那盒床单，还躺着一颗薄荷糖。",
+        "我刚想剥，底下掉出一张纸条。",
+        "“托盘都跑累了。还没批准呢。贝娅。”",
+        "我望了一眼仓库那头。贝娅正冲我摊手。我的屏幕上，一个绿色的批准键亮了快半小时。我就是没敢按。",
+        "来退床单的女士赶着去接孩子，临走前趴在柜台上问我：“今天晚上以前，能给我个准话吗？”",
+        "我点过头了。",
+        "我翻开手册。五十欧元以内，没拆封，凭证齐全，我能批。床单四十九，封条完整，订单我查了两遍。可仓库门口明明写着，退回的货要由仓库登记。",
+        "头两趟我都补了单据，这次连封条的照片都附上了。她到底还缺什么？",
+        "等主管过来，墙上的钟已经走到两点四十五。",
+        "“贝娅还没登记，我就能批了吗？”我问。",
+        "“对。她等的就是你这一下。”主管把托盘往我这边推，“你先批，贝娅才能登记。她两点半以前登好的，财务三点就能排进去。破损或者超过五十的，贝娅先收去待判架，等我来决定。”",
+        "我赶紧回到桌边。绿键已经变灰了，旁边一行字，“本批已截止，明早开放审批”。我给那位女士打了电话，告诉她这盒床单得等明早开下一批单子。她听完只问了一句：“那明天你还在吗？”",
+        "“在。我给您盯着。”",
+        "第二天一上班，我核完订单，按下绿键。贝娅接过托盘。还没到中午，我已经把“进入今天的退款队列”发了过去。",
+        "下午，有人拿了只六十五欧元的花瓶来退，瓶口缺了一块。",
+        "贝娅看我没按绿键，接过瓶子就往里走，放上待判架，招呼主管过来看。",
+        "再回头，黄色托盘已经空了。",
+        "我剥开薄荷糖。昨天下午那颗，一直没顾上吃。"
       ],
       "overallZh": "四十九欧元的床品又被送回齐安桌边。两边都知道各自能做什么，却都等对方先动。",
       "conceptNameZh": "角色清晰度",
       "explanationParagraphsZh": [
-        "角色清晰度是当事人了解自己和相关岗位分别负责什么、什么时候互相接手。齐安会查凭证也有权批准这笔退货，原来缺的是谁先做哪步。主管和仓库把顺序、当日截止时间与异常件的分流一起说清后，齐安能告诉顾客已进入哪一批，也知道破损花瓶该交谁决定。"
+        "角色清晰度指当事人清楚自己和相关岗位分别做什么、能决定什么、何时交接。两个人都知道自己的那一步，却都在等对方先动。补上先后顺序、批次时间和例外去向，才知道怎么接手。"
       ],
       "moduleZh": {
-        "intro": "把决定权、交接顺序、完成时间和例外去向说清，别人才能接着做。",
-        "diagramTitle": "黄色托盘为什么来回走",
+        "intro": "同一只托盘，两条不同的路。",
+        "diagramTitle": "谁先接手",
         "diagramSteps": [
-          "找到双方等的那一步",
-          "确定标准件由谁决定",
-          "约定接手条件",
-          "把结果说到实际完成处",
-          "约定例外走哪里"
+          "普通件",
+          "当天批次",
+          "例外件"
         ],
         "diagramStepNotes": [
-          "齐安等验货，仓库等批准。",
-          "齐安核齐凭证，批准五十欧元以内的未拆封件。",
-          "仓库看到批准记录后才点收，赶上截止的才进当日批。",
-          "顾客收到的是今天已入队的信息。",
-          "破损或超额件由主管决定，实物可先交待判架。"
+          "五十欧元以内，未拆封、凭证齐全，柜台先核准。",
+          "贝娅两点半前登记，财务可排进三点的退款批次。",
+          "破损或超过五十欧元，先放待判架，由主管决定。"
         ],
         "mapping": [
-          "盒上“未批准”的纸条 → 仓库需要先看到另一岗位的动作。",
-          "主管审批与待判实物 → 实物保管和决定权可以分开交接。"
+          "普通件 → 五十欧元以内，未拆封、凭证齐全，柜台先核准。",
+          "例外件 → 破损或超过五十欧元，先放待判架，由主管决定。"
         ],
-        "boundary": "金额、截止与仓库流程是故事中这家店的约定。分工说清后仍要提供足够信息、系统权限和应付异常的渠道。",
-        "reflection": "演出结束后服装必须归还，剧组和洗衣房都在等对方登记。怎么定各自的动作、交接条件和丢失件的去处？"
+        "boundary": "这些是店内约定。分工明确还需要信息、系统权限和能处理例外的人。入列也不保证已到账。",
+        "reflection": "换班时只留一句“跟进退款”，接班的人还要知道哪些事？"
       },
       "referencesZh": [
         {
@@ -1741,43 +1816,50 @@
       "fieldTitle": "Work skills",
       "fieldTitleZh": "工作技能",
       "mode": "concept-fable",
-      "title": "The White Line on the Place Card",
-      "summary": "The new card feels much like the old stock. Then the first fold turns white, with forty place cards due that evening.",
+      "title": "Don’t Bow Yet, Mum",
+      "summary": "The woman who came to see the sample spotted her mother’s name on the first place card. She’d barely said “Mum” when the card fell flat.",
       "storyParagraphs": [
-        "Tess stood up the first place card. It slowly tipped forward. She caught one edge and saw a thin white crack in the dark blue fold. The community theatre had already sent her forty names. The cards had to be on the tables that night.",
-        "With the usual stock, she used the old layout, pressed a crease on the back and the card stood up. That stock was out, and the substitute felt about as thick. Her coworker handed her the creasing tool. “Try going over it again?” She did, on a spare edge. The fold still sprang back, with the same white mark along it.",
-        "Tess took a sheet of the old card out of the cupboard. Held up to the light, it showed the direction of the fibres, the one she knew it would fold along more easily. She marked two lines on the same sheet of new stock, one parallel to its long edge and one parallel to its short edge. Then she cut out the two pieces and folded each along its marked line. One turned white when she folded it. The other bent easily and hardly sprang back.",
-        "She rotated each card in the print layout so the fold ran in the direction that had worked on the second strip. A sheet now held one fewer name. She counted out more sheets and set one aside for more tests and another for a full sample. The first complete sample had the name and the blue background where she wanted them. She folded it and it stood.",
-        "Tess asked the theatre to collect the cards fifteen minutes later. She left the failed card beside the creasing tool and saved the layout for the new stock as a separate file. The woman collecting the order took out her mother’s card, set it on the counter and bent to take a picture. The card stayed put."
+        "The community theatre was holding its closing-night supper. Forty names, all on dark blue place cards. The woman who came to see the sample recognised the first name straight away. It was her mother’s.",
+        "“Oh, Mum, look at you…”",
+        "Before she could get her phone steady the card tipped slowly forward and took a bow.",
+        "She laughed. I couldn’t.",
+        "I picked it up. A thin white crack ran along the blue fold. We’d run out of our usual card. The new stock felt about as thick. I’d printed from the old layout, scored the back and folded it. As soon as I let go, the two sides slid apart.",
+        "“Press a little harder?” my partner suggested.",
+        "I tried on a scrap. It sprang right back. The white line was worse.",
+        "I found a piece of the old card in the cupboard and held it up to the light. I could just make out fine streaks that seemed to run along the old fold. I could hear the printer who’d trained me. “Go with the grain and it’ll do as it’s told.”",
+        "On one new sheet I marked two lines, one lengthwise and one across. I cut out the two pieces and folded each along its line.",
+        "The long fold went white. Across the sheet I was folding with the grain. A clean edge, hardly any spring.",
+        "Back at the computer I turned the layout ninety degrees to run the folds across the sheet. Four names to a sheet instead of five. Two extra sheets for forty guests.",
+        "I got out more card and asked if we could move pickup back fifteen minutes. First I printed one complete sample the new way. Her mum again.",
+        "She turned the card towards her and let go. She backed up slowly. All the way back by the door, she could still read her mother’s name. The card hadn’t budged.",
+        "This time she got her picture.",
+        "She sent it to her mother and held down the voice button.",
+        "“Mum, save your bows for the stage tonight. At supper you can take it easy.”"
       ],
       "overall": "The new card feels much like the old stock. Then the first fold turns white, with forty place cards due that evening.",
       "conceptName": "Adaptive expertise",
       "explanationParagraphs": [
-        "Adaptive expertise includes skill at familiar tasks and the ability to draw on what you know when conditions change. Tess knows that paper has a grain. She tests folds in two directions on the same sheet and checks the revised layout on a full sample. The new arrangement takes more paper and some extra time. Her original layout still works on the original stock."
+        "Adaptive expertise combines fluency in familiar work with using underlying principles when conditions change. Knowing that the grain affects a fold, the printer tests two directions on the same stock, then checks a full sample."
       ],
       "module": {
-        "intro": "Knowing why a familiar method works helps you decide what to test when conditions change.",
-        "diagramTitle": "When the old layout meets new stock",
+        "intro": "The thickness feels familiar. Why has the fold changed?",
+        "diagramTitle": "Turning the layout",
         "diagramSteps": [
-          "Spot what changed",
-          "Recall what made the routine work",
-          "Compare on scraps",
-          "Check a whole sample",
-          "Account for the cost and keep both methods"
+          "Routine",
+          "Small test",
+          "Full sample"
         ],
         "diagramStepNotes": [
-          "The old layout leaves a white mark and the card springs back.",
-          "The usual stock folds readily along its grain. The replacement only feels similar.",
-          "Tess tries folds in two directions on the same sheet.",
-          "Rotating the layout only counts if the finished card looks right and stands up.",
-          "The rotated layout fits one fewer name per sheet and takes longer. Tess saves it separately."
+          "The old layout leaves a white line on new stock. More pressure doesn’t solve it.",
+          "Two pieces of one sheet are folded lengthwise and across. The crosswise fold works better.",
+          "The card stands. Each sheet fits one fewer name and pickup moves back fifteen minutes."
         ],
         "mapping": [
-          "Two folds on one sheet → A comparison with fewer other differences.",
-          "Two saved layouts → The next choice can depend on the stock in hand."
+          "Routine → The old layout leaves a white line on new stock. More pressure doesn’t solve it.",
+          "Full sample → The card stands. Each sheet fits one fewer name and pickup moves back fifteen minutes."
         ],
-        "boundary": "The test supports this stock and this design for the job at hand. A new material or process may need a fresh check. A familiar method still saves time when its conditions hold.",
-        "reflection": "A new bread turns soft after half a day in your usual sandwich wrapping. How could you test a change without risking the whole week's orders?"
+        "boundary": "This test covers one batch and design. Other stock needs checking. The old layout may still suit the original stock.",
+        "reflection": "For a larger place card, what would you check before choosing a layout?"
       },
       "references": [
         {
@@ -1793,43 +1875,49 @@
           "use": "Supports the transfer framework in which efficiency and innovation develop together and adaptation uses prior knowledge and available learning resources."
         }
       ],
-      "titleZh": "桌牌背后的白线",
-      "summaryZh": "新卡纸看起来和旧纸差不多，折一下却冒出白纹。四十张桌牌今天就要交。",
+      "titleZh": "妈，您先别鞠躬",
+      "summaryZh": "来店里看样的女士赶上我做第一张桌牌。她一眼认出母亲的名字，刚喊了声“妈”，桌牌就趴下了。",
       "storyParagraphsZh": [
-        "岑越刚把第一张桌牌立起来，它就慢慢往前趴。她扶住一边，深蓝色折线上有一条发白的细纹。社区剧场的四十个名字已经排进文件里。今晚这批牌就得上桌。",
-        "她平常用旧版的位置印，翻过来压一道，牌就站住了。这次常用的卡纸没货，新送来的纸摸着差不多厚。搭档给她递来压折的工具：“要不再压一遍？”她在一张废边上试过，折口还是往回弹，白纹也还在。",
-        "岑越从柜子里摸出一张旧纸。以前对着灯看，纤维在纸里有个方向，顺着那一方向折就省力。她先在一张新纸的两处做记号，一道跟长边平行，一道跟短边平行。她剪下这两块，照各自的记号折了一下。第一条折过去就冒白，第二条弯得顺，放开也没弹回多少。",
-        "她把每个桌牌的印刷位置转了九十度，让折线顺着第二条纸的方向。转过去之后，纸上少排了一个名字。她重新算了张数，另外拿出两张纸，一张接着试，一张做完整样张。第一张完整的新样里，名字和蓝底都在该在的位置。这回折好，牌站住了。",
-        "岑越把取货往后挪了一刻钟。她把第一张失败的样子留在压折台边，又把新纸的版面另存起来。来取货的女士抽出自己妈妈那张，往柜台上一放，弯着身子拍了一张照。桌牌这回没倒。"
+        "社区剧场今天办谢幕宴，四十个人的名字都得印在深蓝色的桌牌上。来店里看样的女士一眼就认出来了。第一张上印着她妈妈的名字。",
+        "“妈，你看你……”她还没把手机举稳，桌牌就慢慢往前一趴，给我们俩鞠了个躬。",
+        "她笑了。我没笑出来。",
+        "我拎起桌牌。深蓝色折痕上裂出一道白线。常用的卡纸卖完了，今天这批摸着差不多厚。我照老版面印，翻过来压一道，折好一松手，两边就往外滑。",
+        "“再使点劲儿？”搭档说。",
+        "我拿一块废边试了试。还是弹，白线更扎眼了。",
+        "柜子里还有一小片旧纸。我举起来对着灯看。隐隐约约能看见些细纹，好像顺着原来的折痕往下走。以前师傅教我，顺着纤维折，纸听话。",
+        "我在同一张新纸上画了两道线，一道顺着长边，一道横过来。剪成两小块，各照着线折。",
+        "顺着长边那块一弯就白。横过来，倒正好顺着这批纸的纹路，折得干净，松了手也没怎么弹。",
+        "我回到电脑前，把整套版面转了九十度，好让折线横过纸面。一张纸原来排五个名字，现在排四个。四十张桌牌，得多用两张纸。",
+        "我又取了一摞纸，和那位女士商量，把取货时间往后推一刻钟，先照新方向印出一张完整的。还是她妈妈。",
+        "她把桌牌转向自己，手松开，慢慢往后退。一直退到店门口，她妈妈的名字还端端正正地立在那儿。",
+        "这回她举起了手机。",
+        "她把刚拍的照片发给妈妈，按住了说话键。",
+        "“妈，今晚鞠躬的事留在台上。吃饭的时候，您歇歇。”"
       ],
       "overallZh": "新卡纸看起来和旧纸差不多，折一下却冒出白纹。四十张桌牌今天就要交。",
       "conceptNameZh": "适应性专长",
       "explanationParagraphsZh": [
-        "适应性专长包括熟练完成常见任务，也包括在条件变化时借助已有原理调整做法。岑越知道纸有纤维方向，以同一张纸的两个方向做小试验，比过折口，再用完整样张确认新版面。新排法一张纸少印一个名字，也用了额外时间。原版面依然适合原来的卡纸。"
+        "适应性专长包括熟练完成常见任务，也包括在条件变化时借助原理调整做法。印刷师知道折线方向和纸张纤维有关，于是拿同一张纸试两个方向，最后印完整样张确认。"
       ],
       "moduleZh": {
-        "intro": "熟悉一种做法，也知道它在什么条件下有效，遇到变化时就能有根据地试另一种办法。",
-        "diagramTitle": "旧版面遇上新纸",
+        "intro": "纸厚差不多，折痕为什么变了？",
+        "diagramTitle": "把桌牌转过来",
         "diagramSteps": [
-          "看见变化",
-          "找原办法依赖的条件",
-          "在小样上比较",
-          "用完整样张验证",
-          "付出代价，保留经验"
+          "旧办法",
+          "小试验",
+          "验整张"
         ],
         "diagramStepNotes": [
-          "新纸按旧版面折，发白又往回弹。",
-          "原来的纸沿纤维方向好折，新纸看起来同样厚。",
-          "同一张新纸取两个方向，分别试折。",
-          "转过版面，检查折线、名字、颜色和能否立住。",
-          "新排版少印一个名字，多用纸、晚交一刻钟，旧版面仍保存。"
+          "换纸后原版面折口发白，更用力压也没解决。",
+          "同一张纸取两块，一块沿长边折，一块横折。横折更顺。",
+          "转版后桌牌站稳，每张纸少排一个名字，取货推迟一刻钟。"
         ],
         "mapping": [
-          "同一张纸的两道折痕 → 比较尽可能少改变的条件。",
-          "两个各自保存的版面 → 让下一次按实际材料选方法。"
+          "旧办法 → 换纸后原版面折口发白，更用力压也没解决。",
+          "验整张 → 转版后桌牌站稳，每张纸少排一个名字，取货推迟一刻钟。"
         ],
-        "boundary": "当事人只验证了这批纸、这个图样和交付所需的条件，换材料或流程还要复查。熟悉的条件仍在时，沿用成熟办法可省时间。",
-        "reflection": "你做的三明治换了面包，照旧包好放半天却发软。怎样先试出问题，又保住本周的订单？"
+        "boundary": "只验证了这批纸和这个版面。换材料要复查，旧纸仍可沿用原办法。",
+        "reflection": "做了一批更大的桌牌，要检查哪些条件才能决定用哪一版？"
       },
       "referencesZh": [
         {

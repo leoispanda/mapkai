@@ -1725,44 +1725,47 @@
       "fieldTitle": "Psychology",
       "fieldTitleZh": "心理学",
       "mode": "concept-fable",
-      "title": "A White Edge on the Moon",
-      "summary": "The camera dies in the morning. That evening Leo wants a photo of a blue paper moon. Hazel finds a way to connect the two.",
+      "title": "Too Blue, My Sister Said",
+      "summary": "The reminder I wrote was no help to Hazel. My sister’s paper moon was another matter.",
       "storyParagraphs": [
-        "The photographer had counted to two when the camera went dark. The customer was still on the stool, waiting for a passport photo. Hazel opened the equipment cart. Two used batteries were lying at the bottom instead of in the charger. She asked the customer to wait while she fetched the spare from the back room.",
-        "Leo was closing that evening. He took a paper moon down from a cupboard to bring home. His sister needed a photo of a blue moon for her play. He’d tried it with a table lamp at home, and half the picture had come out yellow. Hazel had a spare studio lamp and a bag of coloured filters. “We still lock at ten,” she said. “If the batteries are charging and everything else is put away by nine fifty, you can use the last ten minutes to try the lamp.”",
-        "The next night, Leo lifted the camera off the cart, then pushed the cart straight to the charger. He folded the backdrop and put away the lenses with a minute to spare. He clipped a blue filter over the lamp and sent his sister a picture. She wrote back, “Very blue. Can you leave a little white at the edge?”",
-        "One night the backdrop stand jammed. By the time Leo got it apart and plugged in the last used battery, it was past nine fifty. The lamp stayed off. On the way home, he zoomed in on the picture and tried tracing a white edge around the moon on his phone.",
-        "Two weeks later, as Hazel set out the gear for the morning, she went through Leo’s closing sheets. He’d charged the batteries on time on three of his eight shifts before their deal and seven of his eight since. The reminder by the door hadn’t moved. That evening Leo took the camera off the cart and turned down the narrow aisle to the charger. As soon as the cart stopped, he reached for the first battery.",
-        "At nine fifty he picked up his paper moon and moved its right side out of the blue beam. The overhead light caught a narrow white crescent."
+        "Hazel had just counted to two for a passport photo when the camera went to sleep. She pulled out the equipment cart. Two used batteries were sleeping soundly in the bottom. Our customer sat waiting while Hazel fetched a spare from the back room.",
+        "I'd closed up the night before.",
+        "I pointed to the reminder by the charging cabinet. Of course I knew the batteries needed charging.",
+        "“I know you know,” Hazel said. “You wrote the note.”",
+        "She glanced at the top of the cabinet. There sat a paper moon I'd made for my sister. Her school play needed a picture of a blue moon. I'd taken a dozen shots at home, but my desk lamp always left half of it yellow.",
+        "“We lock up at ten. Any night you've got all the used batteries plugged in and the gear put away by ten to ten, the blue studio light is yours for the last ten minutes.”",
+        "Next night I took the camera off the cart and headed straight down the narrow aisle to the charging cabinet. By the time I'd folded the last backdrop, it was 9:49.",
+        "At 9:50 I switched on the light. Before ten I'd sent my sister a lovely blue full moon.",
+        "“This one’s for the first act. Could you try a few more with a little white on them?”",
+        "One night a backdrop stand jammed. By the time I got it apart and plugged in the last battery I was two minutes late. The lamp stayed off. We locked up at ten as usual. On the ride home I traced the edge of the moon on my phone with one finger.",
+        "Two weeks later Hazel checked my closing sheets. Three of the previous eight shifts with the batteries plugged in on time. Seven of the next eight. The note by the cabinet still said the same thing. “Batteries in by 9:50.”",
+        "That night my hand went straight from the camera to the first battery. At ten to ten, with everything put away, I took down my moon and slid it a little way out of the blue beam.",
+        "The white ceiling light drew a tiny crescent along one edge."
       ],
       "overall": "The camera dies in the morning. That evening Leo wants a photo of a blue paper moon. Hazel finds a way to connect the two.",
       "conceptName": "Operant conditioning",
       "explanationParagraphs": [
-        "In operant conditioning, what follows an action can change how often that action happens again. Leo gets time with the lamp after charging the batteries and putting the gear away on time. He then gets the used batteries into the charger on time more often, a pattern consistent with positive reinforcement. The change alone doesn’t establish what caused it."
+        "Operant conditioning concerns how the consequences of an action affect how often it happens later. Putting the gear away and plugging in batteries on time earned access to the studio light. More on-time shifts are consistent with positive reinforcement."
       ],
       "module": {
-        "intro": "Leo gets a little time with the lamp each time he finishes closing on time. Watch when he starts putting the batteries on charge.",
-        "diagramTitle": "Get the batteries charging, then use the lamp",
+        "intro": "Remembering the batteries",
+        "diagramTitle": "A moon and a closing sheet",
         "diagramSteps": [
-          "Check what happened before",
-          "Tie lamp time to finishing the job",
-          "Give him lamp time after he finishes",
-          "Keep the closing time the same",
-          "See how often he does it now"
+          "Before",
+          "New arrangement",
+          "After"
         ],
         "diagramStepNotes": [
-          "There’s already a reminder by the door. Leo got all the used batteries on charge on time in three of his eight previous shifts.",
-          "Leo wants a photograph of the moon in blue. If he finishes closing by nine fifty, Hazel lets him use the lamp for the rest of the shift.",
-          "Leo gets the batteries charging first, then puts everything else away. He makes the cutoff and takes his first photograph.",
-          "A jammed backdrop stand makes him late one night. The lamp stays off and the studio still locks at ten.",
-          "Afterwards he gets the batteries in on time on seven of eight shifts. He often wheels the cart to the charger as soon as the camera comes off."
+          "The batteries were plugged in on time on three of eight shifts.",
+          "Finishing everything by 9:50 earns ten minutes with the light.",
+          "Seven of the next eight shifts show batteries in on time."
         ],
         "mapping": [
-          "Getting the used batteries on charge before the cutoff → The action whose frequency changes.",
-          "Using the studio lamp after closing work is done → A new consequence he gets only if he meets the condition."
+          "Before → The batteries were plugged in on time on three of eight shifts.",
+          "After → Seven of the next eight shifts show batteries in on time."
         ],
-        "boundary": "Wanting the lamp makes it a possible reinforcer. Check whether the action actually happens more often. Other things may make the batteries easier to put away, and a simple before-and-after comparison can’t rule those out.",
-        "reflection": "Each time you make tomorrow’s lunch a day ahead, you spend half an hour on something you enjoy. After two weeks, what would help you judge whether the plan made advance preparation more frequent?"
+        "boundary": "A reward counts as reinforcement if it increases the behavior. These numbers alone cannot rule out practice or a lighter workload.",
+        "reflection": "How could you tell whether praise changed what somebody did the next time?"
       },
       "references": [
         {
@@ -1778,44 +1781,46 @@
           "use": "Supports defining reinforcement by an increase in future behavior frequency, and positive/negative as adding or removing a stimulus rather than good or bad."
         }
       ],
-      "titleZh": "给月亮留一道白边",
-      "summaryZh": "上午的相机没电，晚上小俞想把纸月亮拍成蓝色。林秋把这两件事接到了一起。",
+      "titleZh": "妹妹嫌月亮太蓝了",
+      "summaryZh": "秋姐拿我写的那张提醒纸没办法，倒是我妹妹的一轮纸月亮帮了她。",
       "storyParagraphsZh": [
-        "摄影师刚数到“二”，相机就熄了。来拍证件照的人还坐在凳子上。林秋拉开器材车。底下两块电池是昨晚用过的，没插进充电槽。她请客人稍等，进里屋取了备用电池。",
-        "那晚负责收工的是小俞。他从柜顶拿下一个纸扎的月亮，准备回家。妹妹排戏要用一张蓝月亮的照片。小俞在家拿台灯照过，拍出来半边还是黄的。林秋手边正有一盏空闲的灯和一袋色片。“还是十点锁门，”她说，“你哪天九点五十前把用过的电池都插上，再把别的东西收好，最后十分钟就给你试灯。”",
-        "第二天晚上，小俞把相机从车上拿下来，转身先推车去插电池。等他折好背景布、收完镜头，钟还差一分到九点五十。他夹上蓝片，拍了一张给妹妹看。她回：“好蓝。能不能留一点白边？”",
-        "有一晚背景架卡住了。小俞把它拆开收好，再把最后一块用过的电池插上，已经过了九点五十。灯当晚没开。他在回家的车上放大那张照片，试着在屏幕上给月亮圈出一道白边。",
-        "两周后，林秋给早班备器材，顺手翻了翻小俞的收工单。这个约定之前的八班，电池只有三次按时入槽。约定之后的八班，有七次。门边的提醒纸一直贴在原处。这天晚上，小俞刚卸下相机就拐进充电柜那条窄道，车一停稳，手已经摸到第一块电池。",
-        "九点五十，他拿起纸月亮，把纸的右边稍稍移出蓝光。棚里的白灯照着那一小弯。"
+        "拍证件照那天，秋姐刚数到二，相机睡着了。等她拉开器材车，底下两块用过的电池也睡得好好的。客人只好坐在那儿，等她去里屋取备用电池。",
+        "昨晚收工的人是我。",
+        "我指着充电柜边的提醒纸说，我当然知道电池要充电。秋姐说：“我知道你知道，那张纸还是你写的呢。”",
+        "她往柜子顶上看了一眼。那里搁着我给妹妹糊的纸月亮。学校演戏要张蓝月亮的照片，我在家拍了十几张，台灯一照，月亮总有半边发黄。",
+        "“咱们十点锁门。哪天你九点五十以前把用过的电池全插上，器材也都收好，最后十分钟，棚里的蓝灯归你。”",
+        "第二天我收起相机，先推着车拐进充电柜那条窄道。收完最后一块背景布，九点四十九。",
+        "九点五十，灯一开。还没到十点，我就给妹妹发去一轮蓝汪汪的满月。",
+        "“哥，今晚这张演第一幕。还能给我拍几张，留一点白的？”",
+        "有天晚上背景架卡住了。我好不容易拆好，插上最后一块电池，晚了两分钟。那晚蓝灯没亮。十点照常锁了门。我在回家的车上，拿手指在照片边上比画了半天。",
+        "两周后，秋姐翻出我的收工单。以前八个晚班，按时插好电池的只有三回。后面八班，七回。充电柜边的纸倒是一直写着同一句，“九点五十前插好电池”。",
+        "那晚我从器材车上卸下相机，手就摸到了第一块电池。九点五十，东西收齐，我拿下纸月亮，往蓝光外面挪了一点点。",
+        "头顶的白灯，在月亮边上画出一道小小的弯。"
       ],
       "overallZh": "上午的相机没电，晚上小俞想把纸月亮拍成蓝色。林秋把这两件事接到了一起。",
       "conceptNameZh": "操作性条件作用",
       "explanationParagraphsZh": [
-        "在操作性条件作用中，行为之后的后果可以改变这种行为以后出现的频率。小俞按时归好电池并收完其余设备，随后得到试灯时间。之后按时归好电池的次数增加，这是正强化可能起作用的样子。故事里的前后变化只提供线索，无法单独证明是什么使行为改变。"
+        "操作性条件作用关注一个行为之后的结果怎样改变这个行为往后出现的频率。按时收好器材、插上电池，随后得到试灯机会。后来按时插电池的次数多了，符合正强化可能起作用的情形。"
       ],
       "moduleZh": {
-        "intro": "每次把电池和其他设备按时收好，就有一小段试灯时间。看小俞接下来几班怎么收工。",
-        "diagramTitle": "插好电池，才有试灯时间",
+        "intro": "为什么这回记得了？",
+        "diagramTitle": "月亮和收工单",
         "diagramSteps": [
-          "先看原来的做法",
-          "把想做的事放到收工后面",
-          "在做到的那晚给试灯时间",
-          "晚了仍照常锁门",
-          "再看原来的动作是否常发生"
+          "以前",
+          "新约定",
+          "以后"
         ],
         "diagramStepNotes": [
-          "门边已经贴着提醒，小俞之前八个晚班只有三次按时把用过的电池全部插上。",
-          "小俞想用棚里的灯拍蓝月亮。九点五十前完成收工，他就能用剩下的时间试灯。",
-          "小俞先充电，再收其余设备。九点五十前完成，他用蓝片拍了第一张。",
-          "有一晚背景架卡住，最后一块电池插晚了。棚没多开十分钟，灯也没用上。",
-          "约定后的八班里，有七次及时把电池都插上。小俞卸完相机，常会直接把车推去充电。"
+          "八班有三次按时插好用过的电池。",
+          "九点五十前收好器材、插上电池，就能用十分钟蓝灯。",
+          "接下来八班有七次按时插好。"
         ],
         "mapping": [
-          "用过的电池按时进槽 → 被观察的行为。",
-          "完成收工后可以试灯 → 新增的、只有达成条件才会得到的后果。"
+          "以前 → 八班有三次按时插好用过的电池。",
+          "以后 → 接下来八班有七次按时插好。"
         ],
-        "boundary": "试灯有吸引力只说明它有机会成为强化物。还要看同一行为后来是否更常发生。其他条件也可能使按时归位变容易，故事里的前后对照无法单独排除这些原因。",
-        "reflection": "你每次提前一天做完第二天的午餐，就留半小时做一件喜欢的事。两周后你会看什么，判断这个安排有没有帮你更常提前准备？"
+        "boundary": "奖励是否起到强化作用要看后来行为的变化。两组数字不能排除熟练程度、当晚工作量等其他因素。",
+        "reflection": "一个人得了夸奖，怎样才知道夸奖有没有改变他下回的做法？"
       },
       "referencesZh": [
         {
@@ -1850,43 +1855,46 @@
       "fieldTitle": "Psychology",
       "fieldTitleZh": "心理学",
       "mode": "lens-story",
-      "title": "The Line by the Bookshelves",
-      "summary": "There’s always a long queue at Sophie’s counter. Then the fastest clerk in the shop takes over and asks Helen to hold a book open.",
+      "title": "Who's Slowest at Buyback?",
+      "summary": "I set aside twenty minutes to teach Nina to work faster. At lunch I went to give her a hand first.",
       "storyParagraphs": [
-        "By the shelves, a student put his stack of textbooks down to text a friend. “Go to class. I’m still here.” Helen looked up. Sophie’s counter was backed up again. There were only two people at the other one. Helen put aside twenty minutes on the rota to show Sophie how to take books in faster.",
-        "Just before lunch the other clerk went to take a delivery. Sophie covered. She took a book with a fresh barcode sticker, scanned it once and called the next person. Same with the next book. When she went back to her usual counter, the line stalled again. Helen came over as Sophie tried a third time. Half the barcode on the back of the book had worn away. Sophie turned to the page with the book number and typed it in, digit by digit.",
-        "Dan was the fastest clerk in the shop. He took over for Sophie at lunch, and the same scanner stayed quiet for him too. He asked Helen to hold the book open while he typed. The next student, who’d been watching them hunt for the number, opened her own book to the right page. Helen looked up and caught sight of a sign by the door that she normally walked past: “Old editions and books with no barcode: counter by the shelves.”",
-        "She turned the sign over and wrote on the back: “Please use the next available counter.” When Sophie came back, Helen plugged in a spare scanner that could read slightly worn barcodes. The badly worn ones still had to be typed. A few people near the shelves heard a call from the other counter and went over with their books. That afternoon Helen peeled the note about speed practice off the rota.",
-        "Near closing, a student came in to return a textbook that had been replaced by a new edition. Sophie turned the book over, looked at the receipt and still had to ask Dan how to do the refund. Helen saw them huddle by the till and went over to listen too."
+        "I'd just taken over textbook buyback at our bookstore. By the engineering shelf a student set six fat books on the floor and said into his phone, “Go ahead. I'll probably miss the next class too.”",
+        "I leaned out from behind the counters to see where he was headed. Nina's again. Only two people waiting across the aisle. I wrote “slow” next to her name on the schedule. I'd give her twenty minutes of coaching that afternoon.",
+        "Before lunch the clerk across the aisle went to take a delivery. Nina filled in. Somebody handed her a stack of recent editions. Beep, beep, beep. Six books went through before I got the lid off my coffee. Even Max would have struggled to beat that.",
+        "Back at her own counter she slowed right down.",
+        "I put our fastest clerk, Max, in her place. He raised the scanner, lowered it and tried again. Silence.",
+        "“Hold that page down for me?”",
+        "Half the barcode had worn away. He found the page with the book number and typed it in one digit at a time. Then we waited for the printer to spit out a new label. I stepped round to the student’s side to hold the page flat and looked up. From here I could read the front of the sign.",
+        "“Older editions and books without barcodes to the counter by the shelves.”",
+        "That afternoon I turned the sign over and wrote “Next available counter.” I gave Nina a scanner that could read faded print. For codes worn half away, both counters still had to type.",
+        "Near closing time a student brought back a textbook from last term. There was a new edition now. Nina stopped Max to ask how to handle the refund.",
+        "I rubbed out “slow.” I kept the twenty minutes and wrote “Refunds on old editions.”",
+        "“Max, could you teach us both tomorrow? I'm a little hazy on that one too.”"
       ],
       "overall": "There’s always a long queue at Sophie’s counter. Then the fastest clerk in the shop takes over and asks Helen to hold a book open.",
       "conceptName": "Fundamental attribution error",
       "explanationParagraphs": [
-        "The fundamental attribution error is the tendency to put too much weight on personal characteristics and too little on the situation when explaining someone else’s behaviour. Helen first blames Sophie for the queue. Then she sees that the counter gets different books and even Dan has to find the book number and type it in. Speed at the counter and experience with refunds call for separate evidence."
+        "The fundamental attribution error is the tendency to overemphasize personal traits and underweight circumstances when explaining someone's behavior. A long line makes Nina look slow. Faced with worn codes, even the quickest clerk has to type each number."
       ],
       "module": {
-        "intro": "Helen thinks Sophie takes too long. Watch the same clerk switch counters, then see how two clerks handle the same kind of book.",
-        "diagramTitle": "What’s holding up the book exchange?",
+        "intro": "Who is slow?",
+        "diagramTitle": "Change the person or the books",
         "diagramSteps": [
-          "See a long queue and blame the clerk",
-          "Watch the same person at another counter",
-          "See what happens when another clerk takes over",
-          "Notice the rule that sorts the work",
-          "Act on the delay you can see"
+          "First impression",
+          "Other books",
+          "Other clerk"
         ],
         "diagramStepNotes": [
-          "Sophie usually works where the queue is longest. Helen sets aside time to teach her to work faster.",
-          "Sophie scans two books with fresh barcodes and calls the next person straightaway.",
-          "Dan also gets a book that won’t scan. He has to find the number inside and type it in.",
-          "The sign at the door directs old editions and books without barcodes to the counter by the shelves.",
-          "Helen shares the old books between counters, changes the scanner and cancels speed practice. Sophie still asks for help with a particular refund."
+          "The line keeps forming at Nina's counter.",
+          "Nina flies through six newer copies.",
+          "Max has to enter a worn code by hand."
         ],
         "mapping": [
-          "The same clerk works faster at the other counter → Her ability hasn’t suddenly changed. The books and the work have.",
-          "The fastest clerk has to type the book number too → A fairer judgment starts with comparing what happens under similar conditions."
+          "First impression → The line keeps forming at Nina's counter.",
+          "Other clerk → Max has to enter a worn code by hand."
         ],
-        "boundary": "A single switch doesn’t establish equal skill or measure the separate effects of equipment and routing. Look at the actual task and resources before deciding which skill someone needs to practise.",
-        "reflection": "Someone says a colleague who takes a long time to answer the group chat doesn’t care about the team. What two observations would you want before you agreed?"
+        "boundary": "Switching counters reveals a difference in tasks. It can't establish identical skills. Refund experience needs its own evidence.",
+        "reflection": "What assignments would you compare before deciding a colleague was slow at organizing records?"
       },
       "references": [
         {
@@ -1902,43 +1910,46 @@
           "use": "Supports the teaching definition of the fundamental attribution error, situational constraints, and cultural boundaries while preserving the possibility that dispositional explanations can sometimes have support."
         }
       ],
-      "titleZh": "排到书架旁的队伍",
-      "summaryZh": "佳宁守的柜台总排长队。店里手最快的阿莫来换班，也让周珂帮他按住书页。",
+      "titleZh": "我们店里谁收书最慢",
+      "summaryZh": "我给佳宁留了二十分钟，准备教她怎么快一点。午饭时，我先去她那边打了个下手。",
       "storyParagraphsZh": [
-        "队伍拐到书架旁，一个学生把旧教材放到脚边，腾出手发消息。“你先去上课吧，我还在这儿。”周珂抬头，佳宁守的柜台前又排满了，隔壁只剩两个人。她在排班表上给佳宁留了二十分钟，打算教她怎么收书收得快些。",
-        "午饭前，隔壁的人去接货。佳宁过去替班，接过一本条码贴纸还很新的书，扫一下，就叫了下一位。第二本也一样。等她回来，靠书架那边又停住了。周珂走过去，正赶上佳宁扫第三遍。那本书封底的条码已经磨得只剩半截。佳宁翻到印书号那一页，一位一位往电脑里敲。",
-        "店里收书最快的是阿莫。佳宁去吃饭时，他来换班，手里那把扫码枪还是没响。他索性请周珂帮他按住书页，好腾手输入号码。下一位学生看他们翻了半天，把自己的书也预先翻到那一页。周珂抬眼，见门口挂着一块她平时走过去都没细看的牌子：“旧版、无条码的书，到靠书架的柜台。”",
-        "她把那块牌子翻过来，在背面写上：“哪边空，到哪边办。”佳宁回来后，她把柜子里一把能读稍旧条码的备用扫码枪接到这边。磨得太厉害的条码仍然要手输，但有几个本来挤在书架边的人听见隔壁叫号，抱上书就过去了。下午，周珂撕掉了排班表旁那张写着“练速度”的便签。",
-        "快下班时，有位学生来退一本换过版的教材。佳宁把书翻过来，看着小票，还是问了阿莫一句该怎么退。周珂看了眼他们，一起凑过去听。"
+        "我刚接手书店的旧教材回收柜台。排到工程学书架的那位男生，把六本大部头往地下一摞，冲手机说：“你先走吧，我估计下节课也赶不上。”",
+        "我从柜台后面探出头，顺着队伍看过去。又是佳宁那个柜台。隔壁只剩两个人。我拿出排班表，在她名字旁边写了个“慢”，打算下午留二十分钟教教她。",
+        "午饭前，隔壁的人去接货。佳宁过去帮忙，抱过来一摞新版教材。嘀嘀嘀，六本就这么过去了，跟店里的快手阿莫不相上下。我连咖啡盖都没拧开。",
+        "她一回原来的柜台，又慢了。",
+        "我让全店手脚最快的阿莫接她的班。他把扫码枪举起来，放下，再举起来。没响。",
+        "“帮我按住这页。”他说。",
+        "条码磨掉半截，阿莫只好翻到书号那一页，照着那串数字，一个个往电脑里敲。敲完还得等机器吐一张新标签。我绕到学生那边，一手按着书，抬头才看见柜台上方那块牌子的正面。",
+        "“旧版、无条码，请到靠书架的柜台。”",
+        "下午我把牌子翻了个面，写上“哪边空，到哪边办”，又给佳宁换了把能读浅印条码的扫码枪。磨得只剩半截的号码，两个柜台都得手敲。",
+        "快下班，有个学生拿着上学期的教材来退。书已经换了版，佳宁叫住阿莫，问他这笔钱怎么退。",
+        "我擦掉排班表上的“慢”。二十分钟还是给她留着，旁边改成了“旧版书退款”。",
+        "“阿莫，明天教教我们俩。这个我也不太会。”"
       ],
       "overallZh": "佳宁守的柜台总排长队。店里手最快的阿莫来换班，也让周珂帮他按住书页。",
       "conceptNameZh": "基本归因错误",
       "explanationParagraphsZh": [
-        "基本归因错误是解释他人行为时容易高估个人特质、低估处境的倾向。周珂起先把长队归到佳宁手慢，后来才看见柜台收到的书不同，遇到磨损的条码连阿莫也得手输。判断手速和判断退款经验，需要各看各的证据。"
+        "基本归因错误是解释他人行为时高估个人特点、低估处境的倾向。长队容易让人断定佳宁手慢。等收到的书换了一批，连店里的快手也得逐位敲号码。"
       ],
       "moduleZh": {
-        "intro": "周珂以为佳宁收书太慢。把同一个人换到两张柜台，再看两个人在同一张柜台怎么做。",
-        "diagramTitle": "收书慢，到底卡在哪儿？",
+        "intro": "慢的是谁？",
+        "diagramTitle": "换个人，换批书",
         "diagramSteps": [
-          "从长队猜是人慢",
-          "看同一个人换个柜台",
-          "看别人遇到同样的麻烦",
-          "看到平时没留意的规定",
-          "先处理真正等候的地方"
+          "第一眼",
+          "换书",
+          "换人"
         ],
         "diagramStepNotes": [
-          "佳宁常在队长的那一边。周珂给她加了收书速度练习。",
-          "佳宁在隔壁收了两本条码完好的书，扫一下就能办完。",
-          "阿莫来换班，也遇到扫不出的书，也得翻页把书号敲进去。",
-          "门口的牌子把旧版和无条码的书都送到靠书架那边。",
-          "周珂把旧书分给两个柜台，换了扫码枪，撤掉速度练习。佳宁还会请同事帮她弄清一种复杂退款。"
+          "长队总在同一个人面前。",
+          "佳宁接手新版书，很快就扫完六本。",
+          "磨损的条码让阿莫也得手动输入。"
         ],
         "mapping": [
-          "同一个人换地方速度变了 → 个人还没变，手里的书和柜台条件却变了。",
-          "店里最快的人也得手输书号 → 同样的任务能让人看见，拖慢速度的条件对不同人都存在。"
+          "第一眼 → 长队总在同一个人面前。",
+          "换人 → 磨损的条码让阿莫也得手动输入。"
         ],
-        "boundary": "一次换岗无法证明每个人技术相同，也无法量出分流和设备各占多少影响。看清实际任务和资源后，再判断应不应该给某项操作练习。",
-        "reflection": "一位同事在群里经常回得慢，有人说他不在乎别人。你会先找哪两种观察，再判断这句话值不值得信？"
+        "boundary": "换岗提供了任务差异的线索，无法证明个人技能完全一样。退款经验要另外看。",
+        "reflection": "同事每次整理资料都慢些，判断她的能力前你想看看哪两份工作？"
       },
       "referencesZh": [
         {

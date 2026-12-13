@@ -8,82 +8,105 @@
       "fieldCode": "0911",
       "fieldTitle": "Dental studies",
       "fieldTitleZh": "牙科研究",
-      "title": "The Missing Middle Card",
-      "titleZh": "两张卡之间还缺一张",
-      "summary": "Tessa’s exhibition has just two labels: “Looks whole” and “Has a hole.” The tooth model needs a place for changes that occur before the surface breaks.",
-      "summaryZh": "展板只留了“完整”和“有洞”两栏。周艾用三幅模型图，给表面尚完整而内部已发生变化的牙留出位置。",
+      "title": "The Tooth Behind My Back",
+      "titleZh": "我把那颗牙藏到了身后",
+      "summary": "We’d already lost a tooth from our class display and it wasn’t even up yet. I knew just where it was.",
+      "summaryZh": "展板还没挂起来，我已经弄丢了上面的一颗牙。那颗牙就在我背后。",
       "storyParagraphs": [
-        "“Where does this one go?” asked the boy delivering the exhibition board. Tessa spread out two big labels, “Looks whole” and “Has a hole.” The tooth in the picture had a smooth surface and a pale patch in the cutaway view. He moved the picture back and forth between the labels.",
-        "Dr Reed, who was helping with the exhibition, brought over the full set of enlarged diagrams. They represented a process and weren’t photographs for judging an individual tooth. She asked Tessa to look at the first one. A thin film clung to the surface of the tooth. When some of the bacteria in the film encounter sugars from food, they make acids. In the next diagram, a patch just beneath the surface was paler. Minerals leave and return to the surface over time. Dr Reed said the pale area showed what happens beneath a surface when losses have been greater than gains. The outside was still intact.",
-        "Tessa wanted a photograph of a real tooth beside the middle drawing. Dr Reed leafed through some pictures with her. A pale patch in a photo could have several causes. Tessa put the photographs away and laid out the three diagrams instead. The last diagram showed the surface breaking down. Tessa set it a little farther away so a visitor wouldn’t assume every early change must reach it.",
-        "When the exhibition opened, a boy moved “With a hole” over by the width of his palm. He pointed to the diagram next to the space. “I’d leave that one in the middle.”"
+        "We’d made two pockets for our board. The one on the left said “Looks fine.” The one on the right said “Has a hole.” I got to the last picture and stopped.",
+        "Whichever pocket I chose, I’d have a fight with my sister.",
+        "“Left,” she said. “Look. The outside’s still in one piece.”",
+        "I turned it over. On the back was a cutaway of the same tooth. Just under the surface there was a pale patch.",
+        "“Right, then?”",
+        "“Where’s the hole?”",
+        "I put the card behind my back. My sister’s hand shot up. “Dr Chen! He’s hiding things again!”",
+        "Dr Chen brought over a box of bigger pictures. In one, the surface of a tooth looked as big as a playground. It had a thin film clinging to it, crowded with tiny things I’d never seen before.",
+        "“Some of those bacteria turn sugar into acid,” she said. She handed me another picture book. “Turn the pages.”",
+        "As I turned the pages, dots came out of the tooth. Others went back in. “Those dots are minerals,” Dr Chen said. “Acid can take some out. Saliva helps put them back.” In my pale patch, more had gone out than came back.",
+        "The last picture showed what could happen if the tooth kept losing minerals. The surface had broken.",
+        "“So it’ll end up on the right anyway?”",
+        "“It could stop here too.” I’d brought my card out. Dr Chen pointed to it. “Still want to lose this one?”",
+        "I shook my head.",
+        "My sister was already shifting one pocket to the right. I slid the other to the left. Between them we’d left just enough room for a tooth.",
+        "“Something’s missing,” she said.",
+        "I found some string, hung the card in the gap and gave it half a turn.",
+        "“People need to see both sides.”"
       ],
       "storyParagraphsZh": [
-        "“这张放哪儿？”送展板的孩子夹着一张图问。周艾在台上摊开两张大字卡，一张写“看起来完整”，另一张写“已经有洞”。图片里牙面平平的，切面里却白了一小块。孩子把图在两张卡之间来回挪。",
-        "带孩子们做展览的陈医生把完整一套图搬来。铺在版上的图只是放大示意，不是给真实牙齿判病用的照片。她让周艾先看图上的牙面，一层薄薄的膜贴在那里。有些住在膜里的细菌遇到食物里的糖，会产生酸。第二幅图在表层下面画了一小片变浅的地方。医生解释，如果失去的矿物长期多过补回去的，表面下会先出现变化。有的地方还保住了原来的一整面。",
-        "周艾想给中间那幅图配一张真的牙齿照片。陈医生翻给她看，照片上的浅色斑点可能有不同来历。周艾又把照片收起来，用医生那套模型图挨着排。最后一幅才画出牙面塌下去。周艾把它摆远了一点，免得来看的人以为图上每一颗牙都会走到那里。",
-        "开展时，一个男孩把“有洞”卡往右挪了半掌。他朝那张留白的图指了指。“我要把这一张留在中间。”"
+        "我们班做的展板一共有两个口袋。左边写着“看着挺好的”，右边写着“有个洞”。轮到我把最后那张图插进去，我犯了难。",
+        "放哪边，我都得跟我姐吵一架。",
+        "“左边。”姐姐说，“你看嘛，外面一点儿没破。”",
+        "我把图翻过来。背面画的是这颗牙切开以后的样子，表面底下白了一小块。",
+        "“那右边呢？”",
+        "“洞呢？”",
+        "我干脆把图往身后一藏。姐姐立刻举手：“陈医生，他又藏展品！”",
+        "陈医生带来一盒更大的图。有一张把牙面放得跟操场似的。上面粘着一层薄膜，挤满了我从来没见过的小东西。",
+        "“这些细菌里，有的吃到糖就会产酸。”她让我换一本图册往下翻。",
+        "一幅幅图上，小点从牙齿里往外跑，又有小点跑回来。“小点是矿物质。酸会让牙齿丢掉一些，口水又能帮着补回来。”陈医生说。翻到我那张发白的地方，跑出去的比回来的多。",
+        "最后一张图画的是矿物质接着流失的情形。牙面破了。",
+        "“那它迟早还得去右边呀？”",
+        "“也可能停在这儿。”陈医生指了指我刚从背后拿出来的图，“这张你舍得扔吗？”",
+        "我摇摇头。",
+        "姐姐已经在往右挪口袋了。我给她搭了把手，一个往左，一个往右，中间正好留出一颗牙的位置。",
+        "“还少了点儿什么。”她说。",
+        "我找来一截细绳，把图吊在中间，轻轻转了半圈。",
+        "“得让人家两边都能看见。”"
       ],
       "conceptName": "Dental caries as a biofilm-mediated process",
       "conceptNameZh": "龋病的生物膜过程",
       "explanationParagraphs": [
-        "Microbes can form a film on the surface of teeth. Some bacteria in that film make acids from sugars in food. Minerals can be lost and replaced over time. If losses keep exceeding gains, a change can begin beneath a surface that still looks intact. Assessing whether it is likely to progress is a separate matter."
+        "Microbes form a biofilm on teeth. Some bacteria use sugars and produce acids that can draw minerals out of a tooth. Saliva helps put minerals back. When losses outweigh gains over time, changes can occur beneath a surface that still looks intact."
       ],
       "explanationParagraphsZh": [
-        "牙面附着的微生物可形成生物膜，其中一些在利用食物中的糖时产生酸。局部矿物可以随时间流失或补回。如果流失长期多过补回，牙表面下面可先发生变化，牙面仍平整。病变会不会继续，需要另外评估。"
+        "牙面上的微生物聚在一起，形成生物膜。其中一些细菌会利用糖产酸，酸能让牙齿失去矿物质。唾液也能帮牙齿补回矿物质。一段时间里失去的多、补回的少，表面还没破，底下就可能有变化。"
       ],
       "mode": "mechanism-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
-        "intro": "外面没有洞，中间可以放什么",
-        "diagramTitle": "龋病的示意过程",
+        "intro": "卡片的两面为什么都值得看？",
+        "diagramTitle": "牙面下面",
         "diagramSteps": [
-          "一层薄膜在牙表面",
-          "其中一些细菌利用糖",
-          "酸改变局部环境",
-          "表面下可先损失矿物",
-          "持续发展时可能形成洞"
+          "从外面看",
+          "看模型剖面",
+          "再往后看"
         ],
         "diagramStepNotes": [
-          "示意图用颜色标出生物膜。",
-          "生成的酸作用在周围。",
-          "矿物会流失，也有机会补回。",
-          "外观平整不代表没有早期变化。",
-          "不是每个早期变化都一定发展到此。"
+          "表面还完整。",
+          "浅色那一处失去的矿物质比补回的多。",
+          "早期变化有可能稳定下来。持续流失也可能使牙面破损。"
         ],
         "mapping": [
-          "薄膜 → 牙面生物膜。",
-          "切面中色块 → 模型所示矿物变化。",
-          "外表缺口 → 牙体结构发生了更晚的变化。"
+          "从外面看 → 表面还完整。",
+          "再往后看 → 早期变化有可能稳定下来。持续流失也可能使牙面破损。"
         ],
-        "boundary": "颜色可有不同来历。图解说明一种过程，不能凭照片给一个人判病。",
-        "reflection": "如果一张科普图里的牙还没出现洞，你会怎样说明接下来需要另看哪些信息？"
+        "boundary": "图册演示一种可能的过程。颜色变化有不同原因，不能按图片给人诊断。",
+        "reflection": "如果要给卡片画两种不同的后续，你会怎么画？"
       },
       "module": {
-        "intro": "Make room for the middle card",
-        "diagramTitle": "One process shown in the tooth models",
+        "intro": "Why let people see both sides?",
+        "diagramTitle": "Below the surface",
         "diagramSteps": [
-          "A thin film clings to the surface",
-          "Some bacteria use sugars",
-          "Acid changes the local conditions",
-          "Mineral loss can begin below the surface",
-          "Continued loss can lead to a cavity"
+          "From outside",
+          "In the cutaway",
+          "Over time"
         ],
         "diagramStepNotes": [
-          "The colour in the model shows the film.",
-          "The acids affect the nearby surface.",
-          "Minerals can be lost and gained over time.",
-          "The outside may still look whole.",
-          "An early change need not reach this stage."
+          "The surface is intact.",
+          "The pale area has lost more minerals than it regained.",
+          "Early changes may stabilise. Continued loss can lead to a break in the surface."
         ],
         "mapping": [
-          "The thin film → Dental biofilm.",
-          "Shading in the cutaway → A model of mineral loss.",
-          "A visible opening → A later change in tooth structure."
+          "From outside → The surface is intact.",
+          "Over time → Early changes may stabilise. Continued loss can lead to a break in the surface."
         ],
-        "boundary": "Pale spots can have different causes. These illustrations explain a process. Diagnosing an individual tooth requires an examination.",
-        "reflection": "If the tooth in an educational picture still has no hole, what other information would help describe what is happening?"
+        "boundary": "These drawings show one possible process. Colour changes have different causes. A picture alone cannot diagnose a person.",
+        "reflection": "How would you draw two possible next pictures for this card?"
       }
     },
     {
@@ -93,82 +116,101 @@
       "fieldCode": "0911",
       "fieldTitle": "Dental studies",
       "fieldTitleZh": "牙科研究",
-      "title": "Which Model Tooth Touches First?",
-      "titleZh": "模型先碰到哪一颗",
-      "summary": "The model teeth click on the left before the right side closes. Owen and his partner use two strips of paper to see where the teeth touch in different positions.",
-      "summaryZh": "同样的模型牙，合上时却先在左边响一声。钟鸣和同学用纸条观察不同位置下真正接触的是哪一部分。",
+      "title": "Grandad Missed His Haircut",
+      "titleZh": "爷爷今天没去理发",
+      "summary": "I asked Grandad for ten seconds of film. The barber’s had shut by the time he put the camera away.",
+      "summaryZh": "我只请爷爷替我拍十秒钟。理发店都关了，他还蹲在那副牙前面。",
       "storyParagraphs": [
-        "The model teeth gave a small tap on the left. The right was still open. Owen thought the model they’d made for the school exhibition was broken. The other model had come from the same mould and it closed without leaving that gap. His partner was already reaching over to push the top row left.",
-        "The teacher asked them to put a thin strip of paper between the back teeth on each side of the model. They closed it gently and pulled one strip each. The right-hand strip slipped out. The one on the left stayed until they opened the model. Owen put their other model beside it. The teeth were arranged in the same positions. They’d added a small raised piece on the lower left of the first model. It was what touched first. The second model lacked that piece. When they closed it both strips stayed put.",
-        "Then they took a hinged model whose lower row could slide a little sideways. Two surfaces that were touching came apart and two others touched. The teacher asked them to draw the model in two positions, closed and still, then with the lower row moved to the side. The individual teeth still looked the same. Owen marked the contacts with dots. On the second drawing the dots were on different surfaces of the same model teeth.",
-        "When the exhibition opened, a child took a paper strip in each hand and put his eyes close to the table. “Don’t tell me. Let me hear which side makes the tap.”"
+        "That little click Grandad recorded for me took two hours.",
+        "He’d promised to film a ten-second clip for the school exhibition. All I had to do was close a giant model set of teeth on two little paper flags, one on each side. Grandad steadied the model. He had a haircut to get to.",
+        "Seven takes. Seven times the flag on the left stayed up. The little red one on the right fell out the minute I let go.",
+        "“Faulty. Ask for another one.” Grandad checked his watch.",
+        "I dug out a picture from yesterday’s rehearsal. Both flags were hanging there quite happily. I zoomed in. Then in again.",
+        "“Grandad, which way did you push it?”",
+        "His hands disappeared behind his back.",
+        "There were two little lines on the base. Yesterday they’d lined up exactly. Today the one on the lower jaw had slipped sideways a bit.",
+        "I lined them up. Click. Both flags stayed put. I slid the bottom row along its groove a little and closed the model again. Click. The teeth on the left touched first. There was still a gap on the right. Down went the red flag.",
+        "“Could you film it once more?”",
+        "No answer. Grandad had crouched down level with the table. The camera was pointing straight at the gap.",
+        "“Slowly now. A little further to the side.”",
+        "He swung round to the left. On the screen two teeth met tip to tip. As the lower row slid along, the sloping sides came into contact instead. Grandad followed them with the camera.",
+        "That evening I sent him the film. Exactly ten seconds.",
+        "He sent back a picture of his hair sticking up on one side. And on the other.",
+        "“I’ll go tomorrow.”"
       ],
       "storyParagraphsZh": [
-        "左边的模型牙轻轻“嗒”了一声，右边还张着。学校展览要让孩子看上下牙怎么合上，钟鸣觉得这套是坏的。另一副从同一个模子翻出来，合起来却没有那条缝。跟他搭档的同学已经伸手要把上排往左推。",
-        "负责展台的老师让两人把两张薄纸条夹在模型左右后牙之间。模型轻轻一合，两人各拽一张。右边那张一提就出来，左边要等模型打开才松开。钟鸣把另一副放在旁边对照。两副摆齿的位置一样，刚才那副模型在左下方加过一小块凸起，所以先在那儿接触；第二副没有那块凸起，合拢之后两条纸都留在原处。",
-        "接着两人拿出侧面本来就会滑的一个模型，让下排在里面稍微往一侧移动。原来接触的两个面分开了，另两处贴上。老师请他们先在说明牌上画出“合上停住”的位置，再画一张“往旁边移动”的位置。钟鸣在图上用小点标出接触处。两张图上的牙还是同一组，点却落到了不同表面。",
-        "开展时，一个孩子两手各捏一张纸，眼睛贴近桌面。“别告诉我，先让我听听哪边嗒一声。”"
+        "爷爷替我录的那声“嗒”，前前后后花了两个钟头。",
+        "他答应帮我给学校展览拍一段十秒钟的小片。我的任务很简单，把桌上那副大牙模型合起来，两边各咬住一面小纸旗。爷爷替我扶好模型。他赶着去理发。",
+        "拍了七遍，左边的旗子次次都能挂住。右边那面小红旗一松手就掉。",
+        "“坏了，叫他们换一副。”爷爷看看表。",
+        "我翻出昨天试拍的照片。照片上两面小旗子好端端地挂着。我把照片放大，再放大。",
+        "“爷爷，您的手往哪儿推了？”",
+        "他连忙把手藏到背后。",
+        "模型底座上有两根短线。昨天两根线对得齐齐的，今天下排那根往旁边错了一点。",
+        "我把线对齐。嗒，两面小旗都挂住了。沿着底下的槽把下排往旁边移一点，再合。嗒，左边先碰上了，右边留着条缝。红旗掉了。",
+        "“您能再拍一回吗？”",
+        "爷爷没答话。爷爷蹲了下来，镜头跟桌面一般高，正对着那条缝。",
+        "“慢一点。再往旁边走走。”",
+        "镜头转向左边。屏幕上，上下两颗牙先用尖儿碰了碰，随着下排沿槽滑动，又换成了斜面贴着斜面。爷爷跟着把镜头移了过去。",
+        "晚上我把视频发给他。十秒整。",
+        "爷爷的回信是一张照片。他脑袋上一边头发翘着，一边也翘着。",
+        "“明天再去吧。”"
       ],
       "conceptName": "Occlusion",
       "conceptNameZh": "咬合",
       "explanationParagraphs": [
-        "Occlusion concerns how the opposing teeth contact in a particular position. If the model makes contact on the left first, there may still be a gap on the right. The same teeth can meet at other surfaces as the lower row moves. Recording closed and moving positions separately shows which contact is being described."
+        "Occlusion concerns how the upper and lower teeth meet in different positions and during movement. Grandad filmed which side met first as the model closed and how contact shifted from tips to slopes as its lower row moved."
       ],
       "explanationParagraphsZh": [
-        "咬合关注上下牙在特定位置怎样接触。模型在左侧先有接触时，右侧可能还没有接上。下排移到另一位置，同一组牙也会在不同表面接触。把静止时的接触与移动中的接触分开记，才能说清观察的是哪种关系。"
+        "咬合关注上下牙在不同位置、不同运动下的接触关系。爷爷拍到了两件事，在一个位置合上时哪边先碰到，以及模型下排滑动时，接触点怎样从尖端换到斜面。"
       ],
       "mode": "mechanism-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
-        "intro": "先响的那一边",
-        "diagramTitle": "两种位置下的纸条",
+        "intro": "两次都听见“嗒”，为什么旗子会掉？",
+        "diagramTitle": "爷爷的镜头",
         "diagramSteps": [
-          "合上模型听见左侧轻响",
-          "两张纸条分别夹在左右",
-          "与无凸起的那副对照",
-          "把下排移到另一位置",
-          "在两个图上记实际接触"
+          "对齐",
+          "错开",
+          "跟着移动"
         ],
         "diagramStepNotes": [
-          "两边可在不同时间接触。",
-          "右边的纸可抽出时，左边仍夹住。",
-          "位置相同但表面接触条件不同。",
-          "原来紧贴的两处可以分开。",
-          "同一组牙的接触位置随动作而变。"
+          "这副模型合上时，两侧都能夹住纸旗。",
+          "左边先碰上，右边还留着缝。",
+          "镜头拍到同一对模型牙换了接触面。"
         ],
         "mapping": [
-          "左右两张纸 → 模型里的两处观测点。",
-          "闭合与侧移 → 不同的牙齿位置关系。",
-          "标在模型图上的点 → 对应位置下观察到的接触。"
+          "对齐 → 这副模型合上时，两侧都能夹住纸旗。",
+          "跟着移动 → 镜头拍到同一对模型牙换了接触面。"
         ],
-        "boundary": "这个模型说明位置关系，纸条不能判断真实的牙受多少力，也不是自我检查牙齿或调牙的方法。",
-        "reflection": "如果一副合拢的模型侧移后，图上的接触点变了，怎样把姿势和点分别记清？"
+        "boundary": "纸旗只用于展示模型，不能测出真实牙齿的受力，也不能用来判断疼痛原因或自行调整牙齿。",
+        "reflection": "要让两个班重拍同一个镜头，除了模型编号，还要记下什么？"
       },
       "module": {
-        "intro": "The side that clicks first",
-        "diagramTitle": "How the contact changes position",
+        "intro": "Why did a flag drop even though we heard a click?",
+        "diagramTitle": "Through Grandad’s lens",
         "diagramSteps": [
-          "Hear a small click on the left",
-          "Place a strip at each side",
-          "Compare a model without the raised piece",
-          "Slide the lower row to one side",
-          "Mark contacts on both pictures"
+          "Lines together",
+          "Lines offset",
+          "In motion"
         ],
         "diagramStepNotes": [
-          "The two sides need not touch at the same moment.",
-          "One strip slides free while the other stays put.",
-          "The tooth positions are otherwise the same.",
-          "The surfaces that touched earlier can separate.",
-          "Contacts can change without changing the model teeth."
+          "The model holds both flags when closed.",
+          "The left side meets while a gap remains on the right.",
+          "The same pair of model teeth make contact on different surfaces."
         ],
         "mapping": [
-          "Two paper strips → Two observed positions in the model.",
-          "Closing or sliding → Changing the relationship between the rows.",
-          "Dots on the drawings → Observed contacts in each position."
+          "Lines together → The model holds both flags when closed.",
+          "In motion → The same pair of model teeth make contact on different surfaces."
         ],
-        "boundary": "This model shows contact relationships. A strip cannot measure the load on an actual tooth or tell a person how to adjust one.",
-        "reflection": "When the contacts on a model move after it slides, how would you record the positions so another visitor can repeat the observation?"
+        "boundary": "Paper flags illustrate a model. They cannot measure forces on real teeth, diagnose pain or guide adjustments to teeth.",
+        "reflection": "Besides the model number, what should two classes record to repeat the same shot?"
       }
     },
     {
@@ -178,82 +220,105 @@
       "fieldCode": "0911",
       "fieldTitle": "Dental studies",
       "fieldTitleZh": "牙科研究",
-      "title": "Leave the Whole Piece in the Picture",
-      "titleZh": "别把整块都擦掉",
-      "summary": "A small grey patch on a tooth model makes Dad think an entire section is damaged. Maya puts the healthy white area back before he takes the picture.",
-      "summaryZh": "看见牙模型上一小块灰色，爸爸误以为整片积木都代表坏掉的牙。程亚最后把大片白色放回照片。",
+      "title": "Half a Tooth in One Go",
+      "titleZh": "夹走半颗牙以后",
+      "summary": "Dad thought he’d won. I couldn’t take my eyes off that enormous white block in his hand.",
+      "summaryZh": "爸爸又赢了。他手上那一大块白积木，我越看越舍不得。",
       "storyParagraphs": [
-        "“Does this whole piece come out?” Maya held the model tooth on the exhibition table. It was bigger than her hand. Dad had followed the join in the blocks and assumed the entire piece stood for damaged tooth. To Maya, the grey patch in the middle looked too small for that.",
-        "Dr Bell lifted the top block. It was an exhibition model with a lamp behind it. The first drawing showed a small change beneath a surface that was still intact. The second showed a different tooth with a small area missing. The lamp shone past the edge of the gap. In both drawings there was still a large white area that represented intact tooth structure.",
-        "Dr Bell brought out two empty trays for the drawings. He put the first in the tray labelled “Find out what has happened.” Some early changes can be held in check. The card for the other tray said “If it needs repair, keep as much healthy structure as possible.” Dr Bell said a photograph or a model can’t decide whether an individual tooth needs repair. A dentist has to examine it first. He put the second diagram against the lamp again. This time Maya noticed how much of it was still white.",
-        "Dad asked her to hold the model up so he could photograph the blocks apart. Maya put the big white piece representing the intact tooth back. She held it there while Dad moved to find a different angle."
+        "Dad’s a genius at claw machines. On his first go at the exhibition he lifted the white block with the grey spot straight out of the model tooth.",
+        "“Where’s my prize?”",
+        "“Hang on, Dad.”",
+        "A sign said to wait for the dentist to score our turn. I guarded the table. Dad joined the queue to win again.",
+        "The grey spot was the size of a grain of rice. Dad had taken out half the tooth.",
+        "I held the block up to the light. Tiny seams ran across it. One push and a little piece with the spot on it dropped into my palm.",
+        "“Dad! Look at all the extra bits you took!”",
+        "He leaned out of the queue. “What’s wrong with getting extra?”",
+        "The dentist came back with a stack of cards. “Which one did you draw?”",
+        "We looked at each other.",
+        "On the first card the surface was still whole. Two checkups six months apart showed the patch hadn’t spread. The dentist in the story had decided to keep up preventive care and check again later.",
+        "Dad looked from his big claw to the tiny one on the table. “So I don’t get a single go?”",
+        "On the second card a hole was making eating difficult. After an examination the dentist had decided to repair the tooth. The part marked for replacement on the model was much smaller than the block Dad had lifted out.",
+        "“Do the job on the card,” said the dentist. “Then we see who saved the most sound tooth structure.”",
+        "Dad stepped out of the queue and drew a card. He took the block apart and started fitting the pieces back in.",
+        "“First card,” he muttered. He was trying to put even the grey bit back.",
+        "“Give us a hand, love.”",
+        "“I thought you were good at this.”",
+        "“Only at getting things out.”"
       ],
       "storyParagraphsZh": [
-        "“这一片也拿掉？”程亚扶住展台上手掌那么大的白牙。爸爸顺着积木的接缝，以为这一整片都代表坏掉的牙。程亚看见中间那块小小的灰斑，怎么也比不出跟整片白积木一样大。",
-        "讲解员温医生把上面一块拿起。他们用的是教学模型，准备让参观的人看到光从哪一部分穿过。第一张示意图画着范围很小、表面尚完整的变化。第二张是另一颗牙，已经缺了一小块，光能从缺口边照过去。两张图旁边的大片白色都代表还完整的牙体。",
-        "温医生拿出两个空盒，请程亚暂时把图放回去。他把第一张放到“先分清发生了什么”的格子。有些早期变化可以稳定。第二格的标牌写“需要修的时候，尽量保留健康的部分”。温医生说，一张图不能代替对真实牙的检查，是否要修及修到哪里得由牙医判断。他把图放回灯下，这次程亚先看见的是那一大块仍完整的白色。",
-        "爸爸请她举起模型，想拍一张两块积木分开的照片。程亚把代表没坏的那一大片白色重新放回去。她举着它，等爸爸换个角度。"
+        "爸爸很会玩夹娃娃机。展览馆里那只夹子刚落下去，他就把模型上有灰点的那块白积木夹起来了。",
+        "“奖品呢？”",
+        "“您先别走。”我说。",
+        "展台上写着“等牙医姐姐算分”。我守在桌边，爸爸又去排队，打算再赢一次。",
+        "灰点只有一粒米大。爸爸夹走的那一块，足有半颗牙那么大。",
+        "我把积木凑到灯底下。上面有几根细得像头发的缝。拿指头轻轻一顶，带灰点的一小块就掉进了手心里。",
+        "“爸！你白拿了这么多！”",
+        "他从队伍里探出头。“多拿还有错？”",
+        "牙医姐姐回来了，拿出一叠卡。“抽的哪张？”我们面面相觑。",
+        "第一张上，牙面还没破。两次检查隔了半年，那一处没再扩大。卡上写着，医生决定继续做预防，约好时间再看。",
+        "爸爸看看手里的大夹子，又看看桌上那把小的。“一次也不用夹？”",
+        "另一张上，有个洞已经影响了吃东西。医生检查后认为要修。卡上圈出了模型里需要换掉的部分，比爸爸夹出来的小多了。",
+        "“这游戏啊，得把卡上指定的事做完，再比谁留下的好牙多。”姐姐说。",
+        "爸爸从队伍里退了出来，抽了一张卡。他把那块积木掰开，一片一片拼回去。“第一张。”他嘀咕着，连那点灰的也要放回去。",
+        "“闺女，过来扶一把。”",
+        "“你不是最会夹吗？”",
+        "“我只会往外拿呀。”"
       ],
       "conceptName": "Minimal intervention dentistry",
       "conceptNameZh": "微创牙科学",
       "explanationParagraphs": [
-        "Minimal intervention dentistry aims to preserve healthy tooth structure. It starts by finding out the stage of a change and whether it is progressing. Some early changes can be held in check. In other cases a repair may be needed. The examination and follow-up help establish the appropriate scope of care."
+        "Minimal intervention dentistry emphasises prevention and preserving healthy tooth structure. Professionals assess the stage of a change and whether it is progressing before deciding if repair is needed. When it is, they consider how much sound tissue can be retained."
       ],
       "explanationParagraphsZh": [
-        "微创牙科学关注在需要处理时尽量保留健康的牙体，同时先弄清变化的阶段和是否发展。早期变化可以稳定，其他情况下可能需要修复。需要多大范围、怎么处理，取决于牙科专业检查与持续随访。模型在这里用来理解原则。"
+        "微创牙科学重视预防和保存健康的牙体组织。先查清变化到了哪一步、是否还在发展，才好判断需不需要修复。需要修复时，还要考虑怎样尽量保留健康的部分。"
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
-        "intro": "把还完整的部分留在照片里",
-        "diagramTitle": "先了解变化，再决定范围",
+        "intro": "为什么先抽卡，再碰夹子？",
+        "diagramTitle": "同一台游戏机里的两道题",
         "diagramSteps": [
-          "发现一小块变化",
-          "观察表面是否完整",
-          "看见图中仍保存的牙体",
-          "由专业检查判断下一步",
-          "确有修复需要时保留健康组织"
+          "只看接缝",
+          "第一张卡",
+          "第二张卡"
         ],
         "diagramStepNotes": [
-          "整块模型的接缝只是展品结构。",
-          "两个示意图描绘不同牙和状态。",
-          "大部分白色仍表示完整牙体。",
-          "病变阶段和多项个体条件要核对。",
-          "保存牙体与判断疾病进展同样重要。"
+          "灰点周围的一整块都能夹起来。接缝是玩具制作者定的。",
+          "医生评估后选择继续预防和复查。",
+          "需要修复，卡上圈出的范围比大积木小。"
         ],
         "mapping": [
-          "小灰斑 → 需要进一步了解的变化。",
-          "大片白色 → 应保留的健康牙体。",
-          "两个展盘 → 分开评估病变与考虑修复范围。"
+          "只看接缝 → 灰点周围的一整块都能夹起来。接缝是玩具制作者定的。",
+          "第二张卡 → 需要修复，卡上圈出的范围比大积木小。"
         ],
-        "boundary": "展品不对应一个实际病例。真实情况和可选择的处理方式由牙科专业人员检查和判断。",
-        "reflection": "一幅图只画了一个不规则小块，为什么还要画出它旁边原本的牙体？"
+        "boundary": "游戏中的决定是虚构情境。真实的牙齿需要牙科专业检查、判断和随访，不能照灰点大小决定处理范围。",
+        "reflection": "如果分数只看最后剩多少块，哪张卡的任务可能被耽误？"
       },
       "module": {
-        "intro": "Keep the healthy part in view",
-        "diagramTitle": "Assess the change and consider how much needs treating",
+        "intro": "Why draw a card before moving the claw?",
+        "diagramTitle": "Two tasks, one machine",
         "diagramSteps": [
-          "Notice the small change",
-          "Look at whether the surface remains intact",
-          "See the intact structure around it",
-          "Have a dental professional assess the next step",
-          "If repair is needed, preserve healthy structure"
+          "Follow the seams",
+          "First card",
+          "Second card"
         ],
         "diagramStepNotes": [
-          "The join in the model is part of the exhibit.",
-          "The drawings show different teeth and conditions.",
-          "The white area represents healthy structure.",
-          "The clinical stage and individual factors matter.",
-          "The extent of a repair does not follow from the model."
+          "The whole block comes away. The toy maker chose those seams.",
+          "After assessment the dentist continues preventive care and review.",
+          "Repair is needed. The marked area is smaller than the block."
         ],
         "mapping": [
-          "The small patch → A change to assess.",
-          "The broad white area → Tooth structure to preserve.",
-          "The two exhibit trays → Separate assessment from deciding the extent of repair."
+          "Follow the seams → The whole block comes away. The toy maker chose those seams.",
+          "Second card → Repair is needed. The marked area is smaller than the block."
         ],
-        "boundary": "The models do not represent individual cases. Choosing what to do for an actual tooth requires a dental professional’s assessment.",
-        "reflection": "Why should a drawing of a damaged area still show the healthy structure that surrounds it?"
+        "boundary": "The cards describe fictional decisions. Real teeth require professional assessment and follow-up. Spot size alone cannot determine care.",
+        "reflection": "If players scored only for pieces left behind, which card’s task might go undone?"
       }
     },
     {
@@ -289,7 +354,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "问哪种解释符合眼前线索，以及哪条信息会让次序改变。",
         "diagramTitle": "两张便签什么时候换了位置",
@@ -372,7 +442,12 @@
       ],
       "mode": "mechanism-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "开始算以前，先看你手上的问题指的是哪一堆。",
         "diagramTitle": "九张红牌背后的两个分母",
@@ -455,7 +530,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "用研究说明可能得到什么，再看条件和当事人的目标怎样影响实际选择。",
         "diagramTitle": "报告和公交票怎样一起看",
@@ -538,7 +618,12 @@
       ],
       "mode": "lens-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "把三张模拟记录排成一行",
         "diagramTitle": "为什么要多看前后变化",
@@ -623,7 +708,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "新地点先问十一点还能不能说话",
         "diagramTitle": "从旧预约到新地点",
@@ -708,7 +798,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "签名前先说一遍要发生什么",
         "diagramTitle": "从点头到理解两种选择",
@@ -795,7 +890,12 @@
       ],
       "mode": "mechanism-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "先看分类前实际是哪一组，再对照分数过不过线。",
         "diagramTitle": "换一条判定线，桌上的两堆卡怎样变",
@@ -878,7 +978,12 @@
       ],
       "mode": "mechanism-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "先在同一张记录上试两条判定线，再把看到的条件变一变。",
         "diagramTitle": "放宽判断与改善证据有什么不同",
@@ -961,7 +1066,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "先问这些数跟什么比过，以及在什么范围内比过。",
         "diagramTitle": "为什么十二个一样的读数还要比",
@@ -1042,7 +1152,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "留意一小段动作哪些渐渐熟起来，哪些换了情境还要重来。",
         "diagramTitle": "最后一个琴音是怎么找回来的",
@@ -1125,7 +1240,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "比较原先预期什么，与实际发生了什么。",
         "diagramTitle": "一个地名和两次不同的试音",
@@ -1208,7 +1328,12 @@
       ],
       "mode": "concept-fable",
       "status": "approved",
-      "qualityGate": {"reviewRounds": 3, "rewriteRounds": 2, "openCritical": 0, "openMajor": 0},
+      "qualityGate": {
+        "reviewRounds": 3,
+        "rewriteRounds": 2,
+        "openCritical": 0,
+        "openMajor": 0
+      },
       "moduleZh": {
         "intro": "看一个人实际想做的事，再找身体、感受与环境分别使参与怎样容易或困难。",
         "diagramTitle": "一把椅子怎么又有人坐了",
