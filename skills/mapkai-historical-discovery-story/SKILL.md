@@ -5,6 +5,8 @@ description: Write integrated MapKAI stories for real historical people, discove
 
 # MapKAI Historical Discovery Story Writer
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. Use documented actions and the actual evidence. Never invent a witness, interior monologue or quotation to imitate the first-person samples.
+
 Use this skill for real historical people, discoveries, inventions, scientific observations, reforms, expeditions, or social movements.
 
 ## Purpose
@@ -73,7 +75,7 @@ If the story only stages one action and then jumps to explanation, it is too thi
 
 ## Paragraphing
 
-Do not output the `故事场景` body as one dense paragraph. Use 3-5 short paragraphs separated by blank lines, with each paragraph carrying one beat: opening action, friction, changed action, changed question, or final image.
+Use natural paragraphs for the documented scene, preserving the sequence of evidence and events.
 
 Do not add headings inside the story body. Paragraph breaks should improve web reading without turning the scene into notes.
 
@@ -150,7 +152,7 @@ Default reader-facing output is an integrated story, not a story plus exposed su
 一句简介
 {A concrete sentence that creates curiosity without revealing the whole abstract conclusion.}
 
-{Integrated story, normally 700-1100 Chinese characters. Start with time, place, object, and action. Show old question, evidence pressure, new action, changed question, and new understanding. Use 4-7 short paragraphs separated by blank lines unless the user explicitly requests compact single-block output. In the final paragraphs, reveal the person/event and name the field-origin meaning without adding separate "历史支撑" or "藏在里面的知识" headings.}
+{Integrated story, about 400–500 Chinese characters when the evidence fits. Start with time, place, object, and action. Show old question, evidence pressure, new action, changed question, and new understanding. Use natural paragraphs. In the final paragraphs, reveal the person/event and name the field-origin meaning without adding separate "历史支撑" or "藏在里面的知识" headings.}
 
 {Optional reflection question, only if it grows naturally from the ending.}
 

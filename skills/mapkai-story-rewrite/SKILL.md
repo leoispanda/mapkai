@@ -5,6 +5,8 @@ description: Generate or rewrite MapKAI knowledge stories and Subject Origin pag
 
 # MapKAI Story Rewrite
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. Preserve the story ID, theme and related song roles. Read the lyrics, mark the shared details in the brief, then check the revised story in both languages and compare music placements against the original release.
+
 ## Purpose
 
 Use `skills/mapkai-knowledge-router/SKILL.md` before this skill when the input may not be historical or field-origin content. This skill is the strict field-origin / historical-story writer, not the universal writer for every MapKAI knowledge type.
@@ -195,9 +197,9 @@ Default target length for a Subject Origin page is 900-1500 Chinese characters. 
 
 ## Paragraphing And Reading Rhythm
 
-Do not output a 500-800 Chinese character story body as one dense paragraph unless the user explicitly asks for a single block.
+Do not output the story body as one dense paragraph unless the user explicitly asks for a single block.
 
-Use blank lines to divide the story body into 3-5 short paragraphs. For compact outputs, use at least 2 paragraphs when the format allows it.
+Break paragraphs where the voice, action or focus changes.
 
 Each paragraph should carry one narrative job:
 
@@ -359,7 +361,7 @@ Never output internal scaffolding as story prose. These patterns are review note
 
 You may express the underlying idea only through topic-specific objects and actions. For example, instead of "旧办法并不荒唐," write what people actually did: "Naturalists pressed the leaf, wrote the name, and placed it in a cabinet." Instead of "证据自己排队," write who arranged which records, samples, marks, months, addresses, or measurements.
 
-Default body length is 500 to 800 Chinese characters for a full MapKAI knowledge story. Do not shorten to 150 to 250 Chinese characters unless the user explicitly asks for a compact teaser. A short body must still have scene, old habit, obstruction, two actions, changed question, and evidence-grown understanding. Use paragraph breaks to make the body readable; do not make readers cross the whole scene in one uninterrupted block.
+Aim for about 400–500 Chinese characters of body text for a subject story. Prefer a conversational first-person account when the narrator can credibly tell it. Preserve necessary evidence and historical attribution. Let a revealing detail or choice carry the ending.
 
 The title and summary must not reveal the abstract conclusion too early. They may create curiosity, pressure, or a concrete puzzle; they should not say "this pushed the field from X to Y" before the reader has entered the scene.
 
@@ -621,7 +623,7 @@ The one-sentence introduction must create curiosity, not reveal the full abstrac
 一句简介
 {One concrete sentence that creates curiosity without announcing the abstract conclusion.}
 
-{Integrated story, normally 700 to 1100 Chinese characters or comparable length in the selected language. Use 4-7 short paragraphs separated by blank lines. It must include scene, old understanding, tension, action, changed question, evidence-grown new understanding, a concise historically cautious anchor, and a final point of recognition naming the field or discipline. Do not use separate "故事场景", "历史支撑", or "藏在里面的知识" headings unless the user explicitly asks for the old structured format.}
+{Integrated story, about 400–500 Chinese characters for a subject story, with natural paragraphs. Let source evidence determine scope. It must include scene, old understanding, tension, action, changed question, evidence-grown new understanding, a concise historically cautious anchor, and a final point of recognition naming the field or discipline. Do not use separate "故事场景", "历史支撑", or "藏在里面的知识" headings unless the user explicitly asks for the old structured format.}
 
 {Optional final reflection question grown from the story's changed question, only if it does not weaken the ending.}
 

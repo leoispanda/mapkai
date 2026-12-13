@@ -5,6 +5,8 @@ description: Write concise, serious MapKAI allegorical stories for abstract conc
 
 # MapKAI Concept Fable Story Writer
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. Start with a human reason to act. Try a first-person voice, natural dialogue and one revealing choice. In a rewrite, preserve the original lyric connections while varying the way the story is told.
+
 Use this skill for abstract concepts, theories, and relationship-based knowledge.
 
 ## Purpose
@@ -107,8 +109,8 @@ Do not copy examples directly. Use them to calibrate judgment, narrative depth, 
 
 The `寓言故事` section should normally be longer than a quick example.
 
-- Chinese: aim for about 300-550 Chinese characters.
-- English: aim for about 180-340 words.
+- Aim for about 400–500 Chinese characters in the story body.
+- Keep the same story in idiomatic English with natural paragraph breaks.
 - Do not add length through filler, mood, or abstract explanation.
 - Add length through scene progression, repeated tension, character decisions, visible adjustments, and pattern development.
 
@@ -118,7 +120,7 @@ The concept explanation should stay concise. Add metaphor mapping, analogy bound
 
 Do not output the `寓言故事` body as one dense paragraph unless the user explicitly requests a single-block draft.
 
-Use blank lines to divide a normal concept fable into 4-7 short paragraphs.
+Group sentences by thought and speaker.
 
 Each story paragraph should carry one visible narrative job: scene entry, old rule, first friction, repeated friction, changed action, final image, or late reveal. Do not add headings inside the story body; paragraph breaks should improve reading rhythm without turning the fable into notes.
 
@@ -222,7 +224,7 @@ Run this check internally before output. Do not print the self-check unless the 
 - All required output sections are present.
 - The concept name does not appear in the title or anywhere in the story body.
 - The reveal appears immediately after the `寓言故事` under `揭示的概念`.
-- The story section is long enough to develop one small conflict, normally 300-550 Chinese characters or 180-340 English words.
+- The story section is long enough to develop one small conflict.
 - The story does not use childish tone, fairy-tale morals, cute over-personification, or academic-paper summary language.
 - The story does not add length through abstract filler such as "the structure became visible" or "the group changed its understanding."
 - The story does not list correct keywords or features instead of staging friction.
@@ -307,7 +309,7 @@ Do not let this lens replace concept accuracy or the camera test. If the fable i
 {title}
 
 寓言故事
-{A concise, complete allegorical story. Do not name the concept in the story body. Normally 300-550 Chinese characters or 180-340 English words. Use 4-6 short paragraphs separated by blank lines. Keep one believable motive, one central conflict, one natural turn, and a concrete closing action.}
+{A concise, complete allegorical story. Do not name the concept in the story body. Aim for 400–500 Chinese characters with natural paragraphs. Keep one believable motive, one central conflict, one natural turn, and a concrete closing action.}
 
 揭示的概念
 {Concept name}

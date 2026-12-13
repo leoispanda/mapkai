@@ -1,5 +1,7 @@
 # MapKAI Story Standard
 
+For current writing and review, start with [Story Factory V2.0](mapkai-story-factory-v2.md) and the [first-draft guidance](../skills/mapkai-article-production-pipeline/references/reader-first-standard.md#写第一稿). The field-level lens guidance below documents an earlier approach. The current workflow lets the material determine when a name appears and how the story ends.
+
 MapKAI stories are not explanations with decorative scenes. They are small, concrete moments that let a reader feel why a knowledge lens matters. For field-level lens stories, the preferred direction is now a grounded origin story, founder story, or classic case from the discipline.
 
 ## Quality Bar

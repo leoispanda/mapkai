@@ -5,6 +5,8 @@ description: Route MapKAI knowledge-story inputs to the correct storytelling mod
 
 # MapKAI Knowledge Skill Router
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. During routing, identify the narrator who could know what happened. Before changing a scene, distinguish lyric-specific details from a related song that shares only the discovery.
+
 Use this router before generating any MapKAI knowledge story or Subject Origin page.
 
 The goal is to select the correct storytelling mode based on the type of knowledge point. Do not force all knowledge points into one story structure.

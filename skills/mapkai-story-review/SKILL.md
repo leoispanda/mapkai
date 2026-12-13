@@ -5,6 +5,8 @@ description: Strictly review generated or rewritten MapKAI knowledge stories and
 
 # MapKAI Story Review
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. Give readers only the title and story first. Identify a moment they would retell and any point where the motive or action is hard to follow. Check the original music separately against the final bilingual text and actual story controls. A missing, reclassified or incompatible recording needs repair before release.
+
 ## Purpose
 
 Review MapKAI knowledge stories after generation or rewrite. Use `skills/mapkai-knowledge-router/SKILL.md` first when the output mode is unclear. The review must be mode-aware: a historical field-origin story, concept fable, mechanism explainer, lens story, case pattern story, and misconception correction story should not be judged by one universal structure.
@@ -72,7 +74,7 @@ No initially reasonable old method = no real discovery.
 
 Review web readability before approving publication.
 
-For a normal 500-800 Chinese character `故事场景`, the body should normally use 3-5 short paragraphs separated by blank lines. For Subject Origin pages, `起源故事` should normally use 2-4 short paragraphs, and the explanatory sections should avoid long uninterrupted blocks.
+For a regular subject story, 400–500 Chinese characters is a guide. Read for phrasing, natural pauses, continuity and pace. Avoid both dense blocks and arbitrary one-sentence paragraphs. For Subject Origin pages, `起源故事` should normally use 2-4 short paragraphs, and the explanatory sections should avoid long uninterrupted blocks.
 
 Mark `PASS / LOCAL EDIT` or `LOCAL EDIT` when the story is structurally sound but appears as one dense text wall. The fix should preserve the prose and add paragraph breaks around narrative beats:
 
@@ -330,7 +332,7 @@ Weak signs:
 - Paragraphs contain correct but unfilmable analysis that belongs in `概念解释`, not the fable body.
 - Abstract concept terms leak into the early story, such as "风险", "团队状态", "暴露", "反馈机制", "系统", "模式", "结构", "学习机制", "认知", or "激励", before the concrete scene has earned them.
 
-For generated concept fables, the `寓言故事` section should normally be about 700-1100 Chinese characters or 600-900 English words unless the user explicitly asked for compact output. Do not apply this as a mechanical word-count rule; use it as a depth signal. If the concept fable is structurally correct but too short or rushed, mark it `PASS / LOCAL EDIT` or `LOCAL EDIT` depending on severity, with the main recommendation: "expand narrative development before concept reveal."
+Judge depth by what the reader can discover through the choices and evidence. Ask for the missing connection when a scene feels rushed.
 
 Reviewer question: Did the reader follow a small world until the concept became necessary, or did the writer give a short illustrative example and then name the concept?
 
@@ -375,7 +377,7 @@ Apply this layered review to **Concept Fable Story** mode. Name the failed layer
 - Required output sections are present: story, concept reveal, explanation, metaphor mapping, analogy boundary, and reflection.
 - The concept name is not revealed in the title or early story.
 - The reveal happens near the end of the story.
-- The story section has enough space to develop a small world, normally 700-1100 Chinese characters or 600-900 English words unless compact output was requested.
+- The reader can follow the decision and what changes as a result.
 - The story avoids childish tone, fairy-tale morals, cute over-personification, academic-paper summary language, and abstract filler.
 - The story body passes the camera test: each paragraph contains something concrete a reader can see or hear.
 - The story body does not leak outline scaffolding such as "第一处麻烦", "第二次", "共同点", or "这个规矩合理" as a substitute for action.

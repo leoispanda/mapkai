@@ -2,6 +2,8 @@
 
 This file is the portable working memory for continuing MapKAI development in a new Codex or ChatGPT window. It is not a full chat transcript. It records only the information needed to continue safely.
 
+**Current subject stories · 2026-12-13.** For single stories, batches, rewrites and reviews, apply the [Story Factory defaults and music checks](docs/mapkai-story-factory-v2.md) and [two short examples](skills/mapkai-article-production-pipeline/references/short-stories.zh.md) before older instructions or installed skills. Aim for 400–500 Chinese characters in the body with a natural first-person voice where appropriate. Preserve the existing story, concept and recording IDs and the narrative connection to each song. Read the actual lyrics and compare the candidate against the verified release. Retain the reader, PDC, writer-receipt and publication checks. Updating the factory does not publish the samples.
+
 ## 1. Project Path And Files
 
 Current local repository:

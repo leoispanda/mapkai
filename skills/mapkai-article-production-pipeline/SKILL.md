@@ -5,6 +5,8 @@ description: Orchestrate one-click MapKAI article production by combining Articl
 
 # MapKAI Article Production Pipeline
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. Use the [reader standard](references/reader-first-standard.md) and [short examples](references/short-stories.zh.md) even for a resumed batch or an external writer. Keep the existing writer receipts, blind reads, transfer tasks, three PDC reviews and two revisions.
+
 ## Purpose
 
 Run MapKAI article creation as a controlled production pipeline, not as a one-shot writing task.
@@ -48,6 +50,8 @@ After this skill triggers, load skills in this order:
 Do not skip the router because the article "seems obvious." The router prevents forcing every topic into the same story form.
 
 ## Step 1: Article Context Card
+
+For a rewrite, freeze the verified release commit, original ID, field, concept, route and all theme, related and video IDs. Read each linked lyric before briefing. Record the shared discovery and specific details to preserve, giving the writer these constraints even when an older brief says to avoid the original plot. Keep an empty slot empty. Missing evidence is pending.
 
 Before writing, build a MapKAI Article Context Card. Use user-provided facts first. If information is missing, infer only from the current article or repo content and mark it as `暂定`.
 
@@ -99,7 +103,9 @@ Reject the wrong mode:
 
 ## Step 3: Generate The First Draft
 
-Use the selected writing skill's required structure.
+Brief the writer to tell a friend one memorable incident. Aim for 400–500 Chinese characters of body prose. Try first person where honest, keep the motive and causal detail, cut repeated explanations and avoid sentence-by-sentence line breaks. Let the reader notice the change. Keep the explanation short and separate. Translate naturally without length or paragraph quotas.
+
+Use the selected writing skill for factual and mode-specific checks. Let the story determine its structure.
 
 For all modes:
 
@@ -119,9 +125,7 @@ The first draft is not publish-ready. It is input for self-check and PDC.
 All MapKAI production drafts must be web-readable before PDC.
 
 - Normal story bodies should use short paragraphs separated by blank lines.
-- Historical / field-origin stories normally use 4-7 short paragraphs.
-- Concept fables normally use 4-7 short paragraphs in `寓言故事`.
-- Compact stories still need at least 2 paragraphs when the format allows it.
+- Use natural breaks for each language and story form.
 - Explanatory sections should avoid long blocks; split around about 180-220 Chinese characters when needed.
 - Each story paragraph should carry one narrative job: scene entry, old practice, friction, changed action, changed question, or final image.
 - One dense story block cannot enter publish-ready status. Send it back to writing or Rewrite Modify for paragraphing before approval.
@@ -161,6 +165,8 @@ Rewrite Modify may only modify according to the Blue Whale Rewrite Brief. It mus
 
 ## Step 6: Publish-Ready Output
 
+Before approval, record the passages in each language that preserve the connection to each recording and check the video context. Keep this evidence out of blind reads and public fields. An unresolved link or lyric conflict holds that story for repair. After the candidate build run the [release comparison and placement checks](../../docs/mapkai-story-factory-v2.md#改写时保留原曲).
+
 The final article package must include:
 
 ```text
@@ -175,7 +181,7 @@ Change Log
 Final Approval Status
 ```
 
-Use `APPROVED` only when Must Fix items are resolved. If local issues remain, use `NEEDS LOCAL EDIT`. If the story still depends on explanation, false facts, or weak mode fit, use `NEEDS FULL REWRITE`.
+Use `APPROVED` only after the Story Factory reader, accuracy, original music and professional review checks are complete and Must Fix items are resolved. If local issues remain, use `NEEDS LOCAL EDIT`. If the story still depends on explanation, false facts, or weak mode fit, use `NEEDS FULL REWRITE`.
 
 Do not include internal council notes in publishable article text.
 

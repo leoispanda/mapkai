@@ -222,37 +222,22 @@ function validateArticle(article, planned, errors, warnings) {
   if (article.conceptNameZh !== planned.concept_zh) errors.push(`${article.id} conceptNameZh does not match plan`);
   if (article.mode !== planned.mode) errors.push(`${article.id} mode does not match plan`);
 
-  const zhParagraphs = article.storyParagraphsZh?.length || 0;
-  const enParagraphs = article.storyParagraphs?.length || 0;
-  if (zhParagraphs < 5 || zhParagraphs > 7) errors.push(`${article.id} Chinese story has ${zhParagraphs} paragraphs; expected 5-7`);
-  if (enParagraphs !== zhParagraphs) errors.push(`${article.id} paragraph mismatch: zh=${zhParagraphs}, en=${enParagraphs}`);
-  if ((article.explanationParagraphsZh?.length || 0) !== (article.explanationParagraphs?.length || 0)) {
-    errors.push(`${article.id} explanation paragraph mismatch`);
-  }
   const storyBodyZh = (article.storyParagraphsZh || []).join("\n\n");
   const storyBody = (article.storyParagraphs || []).join("\n\n");
-  if (storyBodyZh.length < 650 || storyBodyZh.length > 1100) {
-    errors.push(`${article.id} Chinese story length is ${storyBodyZh.length}; expected publishable range 650-1100`);
-  } else if (storyBodyZh.length < 700 || storyBodyZh.length > 1000) {
-    warnings.push(`${article.id} Chinese story length is ${storyBodyZh.length}; preferred range 700-1000`);
-  }
-  const enWords = englishWordCount(storyBody);
-  if (enWords < 360 || enWords > 700) {
-    errors.push(`${article.id} English story word count is ${enWords}; expected publishable range 360-700`);
-  } else if (enWords < 420 || enWords > 620) {
-    warnings.push(`${article.id} English story word count is ${enWords}; preferred range 420-620`);
+  // Count body text only. Paragraph breaks and punctuation are editorial choices.
+  const zhLength = storyBodyZh.match(/[\p{L}\p{N}]/gu)?.length ?? 0;
+  if (zhLength < 400 || zhLength > 500) {
+    warnings.push(`${article.id} Chinese story body has ${zhLength} characters. Short-story guide: 400–500 (advisory).`);
   }
 
   const explanationBodyZh = (article.explanationParagraphsZh || []).join("");
   const explanationBody = (article.explanationParagraphs || []).join(" ");
-  if (explanationBodyZh.length < 80 || explanationBodyZh.length > 220) {
-    errors.push(`${article.id} Chinese explanation length is ${explanationBodyZh.length}; expected publishable range 80-220`);
-  } else if (explanationBodyZh.length < 100 || explanationBodyZh.length > 180) {
-    warnings.push(`${article.id} Chinese explanation length is ${explanationBodyZh.length}; preferred range 100-180`);
+  if (explanationBodyZh.length > 180) {
+    warnings.push(`${article.id} Chinese explanation exceeds 180 characters. Check for repeated narration.`);
   }
   const explanationWords = englishWordCount(explanationBody);
-  if (explanationWords < 45 || explanationWords > 150) {
-    warnings.push(`${article.id} English explanation word count is ${explanationWords}; preferred range 55-130`);
+  if (explanationWords > 150) {
+    warnings.push(`${article.id} English explanation exceeds 150 words. Check for repeated narration.`);
   }
 
   const forbiddenZh = containsAny(storyBodyZh, ["这说明", "这体现", "他终于明白", "她终于明白", "他们终于明白", "真正重要的是", "真正失去的不是", "答案从来不在答案里"]);
@@ -260,18 +245,10 @@ function validateArticle(article, planned, errors, warnings) {
   const forbiddenEn = containsAny(storyBody.toLowerCase(), ["this showed that", "this proved that", "finally understood", "what truly mattered was", "the real lesson was"]);
   if (forbiddenEn) errors.push(`${article.id} English story contains banned explanatory or moralising phrase: ${forbiddenEn}`);
 
-  const zhRevealIndex = storyBodyZh.indexOf(article.conceptNameZh);
-  const enRevealIndex = storyBody.toLowerCase().indexOf(article.conceptName.toLowerCase());
-  if (zhRevealIndex >= 0) errors.push(`${article.id} reveals the Chinese concept inside the story body`);
-  if (enRevealIndex >= 0) errors.push(`${article.id} reveals the English concept inside the story body`);
-  if (article.titleZh.includes(article.conceptNameZh) || article.title.toLowerCase().includes(article.conceptName.toLowerCase())) {
-    errors.push(`${article.id} title reveals the concept`);
-  }
-
   const gate = article.qualityGate || {};
   if (article.status !== "approved") errors.push(`${article.id} status is ${article.status}`);
-  if (gate.reviewRounds < 3) errors.push(`${article.id} has fewer than 3 review rounds`);
-  if (gate.rewriteRounds < 2) errors.push(`${article.id} has fewer than 2 rewrite rounds`);
+  if (!Number.isInteger(gate.reviewRounds) || gate.reviewRounds < 3) errors.push(`${article.id} has fewer than 3 recorded review rounds`);
+  if (!Number.isInteger(gate.rewriteRounds) || gate.rewriteRounds < 2) errors.push(`${article.id} has fewer than 2 recorded rewrite rounds`);
   if (gate.openCritical !== 0) errors.push(`${article.id} has open Critical issues`);
   if (gate.openMajor !== 0) errors.push(`${article.id} has open Major issues`);
 }

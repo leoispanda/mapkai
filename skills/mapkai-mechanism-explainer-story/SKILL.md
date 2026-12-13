@@ -5,6 +5,8 @@ description: Explain mathematical, statistical, computational, algorithmic, econ
 
 # MapKAI Mechanism Explainer Story Writer
 
+Follow the [project Story Factory](../../docs/mapkai-story-factory-v2.md) for short-story style and original music links before using older examples, word counts or templates. For a subject story, aim for a 400–500 character Chinese body. Tell one experience in a natural voice. Preserve the observation, comparison or calculation needed to check the discovery and keep technical follow-up separate.
+
 Use this skill for mathematical, statistical, computational, algorithmic, economic, or formula-based knowledge.
 
 ## Purpose

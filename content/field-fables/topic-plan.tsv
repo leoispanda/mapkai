@@ -1,7 +1,7 @@
 batch_id	category_code	field_code	field_title_en	field_title_zh	slot	story_id	concept_en	concept_zh	mode	story_anchor_zh	status
 batch-001	00	0011	Basic programmes and qualifications	基础课程与资格	1	0011-prerequisite-structure	Prerequisite structure	先备知识结构	concept-fable	跳过绳结基础课的年轻领航员	integrated
-batch-001	00	0011	Basic programmes and qualifications	基础课程与资格	2	0011-mastery-learning	Mastery learning	掌握学习	concept-fable	按钟声换工位却不断积错的钟表学校	integrated
-batch-001	00	0011	Basic programmes and qualifications	基础课程与资格	3	0011-transfer-of-learning	Transfer of learning	学习迁移	concept-fable	在模型河上满分却过不了真河的造桥学徒	integrated
+batch-001	00	0011	Basic programmes and qualifications	基础课程与资格	2	0011-mastery-learning	Mastery Learning	掌握学习	concept-fable	按钟声换工位却不断积错的钟表学校	integrated
+batch-001	00	0011	Basic programmes and qualifications	基础课程与资格	3	0011-transfer-of-learning	Transfer of Learning	学习迁移	concept-fable	在模型河上满分却过不了真河的造桥学徒	integrated
 batch-001	00	0021	Literacy and numeracy	读写与计算能力	1	0021-orthographic-mapping	Orthographic mapping	正字法映射	mechanism-fable	总靠猜招牌的送信人开始听见字里的声音	integrated
 batch-001	00	0021	Literacy and numeracy	读写与计算能力	2	0021-number-sense	Number sense	数感	mechanism-fable	不用逐颗数也能发现粮袋数目不对的仓库女孩	integrated
 batch-001	00	0021	Literacy and numeracy	读写与计算能力	3	0021-functional-literacy	Functional literacy	功能性读写能力	concept-fable	会背所有告示却错过渡船规则的抄写员	integrated
@@ -21,9 +21,9 @@ batch-002	01	0114	Teacher training with subject specialisation	学科专项教�
 batch-002	01	0114	Teacher training with subject specialisation	学科专项教师培养	2	0114-misconception-diagnosis	Misconception diagnosis	错误概念诊断	lens-fable	学生每次都算对却坚信更重的石头先落地	integrated
 batch-002	01	0114	Teacher training with subject specialisation	学科专项教师培养	3	0114-disciplinary-literacy	Disciplinary literacy	学科读写能力	concept-fable	同一页文字在史官和药剂师手里变成不同证据	integrated
 batch-002	02	0211	Audio-visual techniques and media production	视听技术与媒体制作	1	0211-montage	Montage	蒙太奇	concept-fable	剪辑师调换两个镜头后让同一张脸显得有罪	integrated
-batch-002	02	0211	Audio-visual techniques and media production	视听技术与媒体制作	2	0211-diegetic-sound	Diegetic and non-diegetic sound	叙事内声与叙事外声	concept-fable	剧场里一声看不见来源的钟改变整场追逐	integrated
+batch-002	02	0211	Audio-visual techniques and media production	视听技术与媒体制作	2	0211-diegetic-sound	Diegetic and nondiegetic sound	叙事内声与叙事外声	concept-fable	剧场里一声看不见来源的钟改变整场追逐	integrated
 batch-002	02	0211	Audio-visual techniques and media production	视听技术与媒体制作	3	0211-framing	Framing	取景与框架	lens-story	庆典影片边缘被裁掉的抗议队伍	integrated
-batch-002	02	0212	Fashion interior and industrial design	时尚、室内与工业设计	1	0212-affordance	Affordance	可供性	concept-fable	所有人都会推错方向的华丽门把手	integrated
+batch-002	02	0212	Fashion interior and industrial design	时尚、室内与工业设计	1	0212-affordance	Affordance	可供性（Affordance）	concept-fable	所有人都会推错方向的华丽门把手	integrated
 batch-002	02	0212	Fashion interior and industrial design	时尚、室内与工业设计	2	0212-ergonomics	Ergonomics	人体工学	concept-fable	让每位工匠都疼痛的获奖工作台	integrated
 batch-002	02	0212	Fashion interior and industrial design	时尚、室内与工业设计	3	0212-design-constraints	Design constraints	设计约束	concept-fable	只能用三种材料完成的暴风灯竞赛	integrated
 batch-002	02	0213	Fine arts	美术	1	0213-visual-hierarchy	Visual hierarchy	视觉层级	concept-fable	每个人物都同样醒目而无人知道该看哪里的壁画	integrated
