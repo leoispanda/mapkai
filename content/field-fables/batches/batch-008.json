@@ -1152,43 +1152,46 @@
       "fieldTitle": "Mathematics",
       "fieldTitleZh": "数学",
       "mode": "mechanism-explainer",
-      "titleZh": "只留一颗红星",
-      "summaryZh": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。",
+      "titleZh": "到底是哪一颗",
+      "summaryZh": "我给外甥的幼儿园搭了片星空。他却说，天上多了一颗星。",
       "storyParagraphsZh": [
-        "“开场只留一颗红星。”许曼的声音从观众席传过来。叶秋松开右手。六块星牌就在幕前，她刚又换了个顺序拉绳，红的还是有两颗。",
-        "每块星牌一面红一面白，两颗共用一根绳。拉一下，那一对就同时翻面。木工问要不要把一块拆开。梯子还在门边，观众已经坐满，叶秋得当着大家的面把梯子搬上台。",
-        "她把三对都翻回白面，仰头盯住最外头那一对。一拉，两颗一起红。再拉，两颗又一起白。她再看另外两根绳，各自管着一对，也都是这么装的。开场原本是零颗红星。无论怎么换着拉，每一下都只会多两颗或少两颗。",
-        "“那就两颗吧。”许曼拿起节目单，又指了指舞台左边。“能不能挨在一起？”叶秋顺着第一根绳看到幕边。它管的两颗分在两头。第二根管的也隔着几块牌。三对的两颗都没有挨在一起。",
-        "“左右各一颗，能做到。”她拉了第一根绳，把左右两边的星都翻成红色。许曼把节目单搁回膝盖，没有再叫木工。幕往上升，站在幕后的孩子刚好从两颗红星中间跑出来。"
+        "幼儿园演出前五分钟，外甥把我叫到一边，说有一句台词他没法说了。",
+        "“舅舅，我说我住在那颗红星星上，底下有人问哪颗，我怎么说？”",
+        "刚才试灯时，天上有两颗红星。他跟老师商量过了，开场只要一颗。老师拿着节目单坐在底下，朝我伸出一根手指。我躲在幕边，面前垂着三根细绳。我刚把头顶上六颗星都翻回了白面，红的一面朝里。",
+        "我拉了最外边那根，两头各红了一颗。再拉一下，都白了。换一根，也是拉一下多两颗，再拉一下少两颗。第三根也一样。",
+        "“那你拉快一点呢？”外甥说。",
+        "我还真拉快了。拉到绳子勒得手疼，才想起来仰头看看。每根绳都只管自己的两颗星，谁也碰不着别人的。从一颗红的都没有开始，两颗两颗地加，两颗两颗地减，留给我一晚上也拉不出一颗来。",
+        "木工师傅说，可以搬梯子上台，解开一颗，让它单独翻面。前排的家长已经举起了手机。",
+        "“那就两颗，挨在一起呢？”老师问。",
+        "我挨根看过去，三对里竟没一对是邻居。我把红的全翻回白面，单拉最外边那根给他们看。两头一边一颗，隔着半个天。",
+        "老师把节目单搁回膝盖上。幕一开，孩子们从两颗红星中间跑出来。",
+        "外甥跑到正中，说完那句台词，忽然自己加了一句。",
+        "“左边那颗是我家，右边那颗是我舅舅家。”"
       ],
       "overallZh": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。",
       "conceptNameZh": "不变量",
       "explanationParagraphsZh": [
-        "不变量是执行允许的动作时始终保留的性质。六颗星从全白开始，每次翻转都会让红星多两颗或少两颗，所以红星数一直是偶数。一颗红星不可能出现。两颗通过了奇偶这道检查，但如果每根绳负责的两颗都不相邻，光知道有两颗还不能保证它们挨在一起。"
+        "不变量是按规则怎么操作都不会变的性质。红星有几颗会变，可从全白出发，红星数一直是偶数。至于两颗能不能挨在一起，还得看绳子怎么连。"
       ],
       "moduleZh": {
-        "intro": "先看每一种允许的动作，找出它们都改变不了的性质。",
-        "diagramTitle": "每次拉绳会留下什么",
+        "intro": "为什么能有两颗，却不能只留一颗？",
+        "diagramTitle": "六颗星的翻面机关",
         "diagramSteps": [
-          "先看开场",
-          "核对每根绳",
-          "找出不变的性质",
-          "排除一颗红星",
-          "试出可达的安排"
+          "起初全白",
+          "每次动一对",
+          "再看位置"
         ],
         "diagramStepNotes": [
-          "星牌全白，红星数为零。",
-          "每根绳都只让自己那一对同时翻面。",
-          "红色的总数可以变，奇偶性始终不变。",
-          "一颗是奇数，任何拉绳顺序都到不了。",
-          "两颗通过奇偶检查。第一根绳实测能让左右各出现一颗。"
+          "零也是偶数。",
+          "每颗星只跟固定的搭档一起翻面，红星数每次加二或减二。",
+          "绳子都没连着邻居。最外一根连的是两端。"
         ],
         "mapping": [
-          "全白开场 → 起始状态。",
-          "每次增减两个 → 红星数的奇偶性保持。"
+          "起初全白 → 零也是偶数。",
+          "再看位置 → 绳子都没连着邻居。最外一根连的是两端。"
         ],
-        "boundary": "不变量给出必要条件。满足它之后，具体位置仍可能受配对方式限制。解开一颗、让它能单独翻面，就改变了允许的动作。",
-        "reflection": "四盏灯两两绑在一起，每次只能翻一对。如果初始只有一盏亮，能否只靠这些动作让灯全灭？"
+        "boundary": "偶数是必要条件，不能保证具体位置能实现。解开一颗单独翻，规则就变了。",
+        "reflection": "如果开始时已经有一对是红白各一颗，再拉绳会怎样？"
       },
       "referencesZh": [
         {
@@ -1204,43 +1207,47 @@
           "use": "支持通过归纳说明性质在所有可达状态保持；该性质不必是可达状态集合的完整刻画。"
         }
       ],
-      "title": "Just One Red Star",
-      "summary": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one.",
+      "title": "Which One?",
+      "summary": "I’d built a night sky for my nephew’s school play. He said it had one star too many.",
       "storyParagraphs": [
-        "“Just one red star for the opening,” the director called from the seats. Tess let go of the cord. The six stars hung in front of the curtain. She had tried the pulls in yet another order and still had two red ones showing.",
-        "Each star was red on one side and white on the other. Two stars shared a cord, and one pull flipped both together. The carpenter asked if he should untie one. The ladder was still by the door, and Tess would have to carry it onto the stage with the audience already watching.",
-        "She turned all three pairs back to white and looked up at the outside pair. One pull and both went red. Another and both went white. The other two cords each worked a pair the same way. They were starting with zero red stars. No matter which cord she pulled next, the number could only go up or down by two.",
-        "“Make it two, then.” The director picked up her programme and pointed to the left of the stage. “Could they be side by side?” Tess traced the first cord to the edge of the curtain. Its stars were at opposite ends. There were other stars between the ones on the second cord, too. None of the three cords worked a pair of neighbouring stars.",
-        "“One on each side I can do.” Tess pulled the first cord and the two outside stars went red. The director put the programme back on her lap and didn't call the carpenter. The curtain rose, and the children ran out between the two red stars."
+        "Five minutes before his kindergarten play, my nephew pulled me aside. There was a line he couldn’t say.",
+        "“Uncle Ben, when I say I live on that red star, what if someone asks which one?”",
+        "There’d been two red stars up there when we tested the lights. He and his teacher had agreed that there should be just one red star. From a seat out front, program in hand, she held up a single finger.",
+        "Three thin cords hung in the wings. I’d just put all six stars back the way they started, white side out, red side in.",
+        "I pulled the outside cord. A star turned red at either end. Another tug and both went white again. I tried the next cord. Two more reds on the first pull, two fewer on the next. Same thing with the third cord.",
+        "“What if you do it faster?”",
+        "So help me, I did. By the time the cords started cutting into my fingers, I’d thought to look up. Each cord flipped its own two stars. No star belonged to two cords. Start with no red stars, add two or take two away, and I could be here all night trying to get one.",
+        "The carpenter offered to bring a ladder onstage and untie one so we could flip it on its own. Parents in the front row already had their phones out.",
+        "“Two, then,” said the teacher. “Could they be side by side?”",
+        "I traced all three cords. Not one joined a pair of neighbors. I turned the reds back to white and pulled just the outside cord so they could see. One at each end, half a sky apart.",
+        "The teacher laid the program in her lap. Up went the curtain and out ran the kids between the two red stars.",
+        "My nephew stopped at center stage, delivered his line and added one of his own.",
+        "“The one on the left is my house. The one on the right is Uncle Ben’s.”"
       ],
       "overall": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one.",
       "conceptName": "Invariance",
       "explanationParagraphs": [
-        "An invariant is a property preserved by every allowed move. The stars start out all white, and each pull adds two red stars or takes two away, so the count stays even. A single red star is impossible. A count of two passes this check, but whether those two stars can be side by side still depends on which stars share a cord."
+        "An invariant is a property preserved by every allowed move. The number of red stars changes, but starting from all white it stays even. Where two reds can appear depends on the cords."
       ],
       "module": {
-        "intro": "Check every allowed move for a property they all leave unchanged.",
-        "diagramTitle": "What every pull leaves unchanged",
+        "intro": "Why can the crew give him two red stars but never one?",
+        "diagramTitle": "How the six stars turn",
         "diagramSteps": [
-          "Check the starting arrangement",
-          "Check every cord",
-          "Find what stays the same",
-          "Rule out one red star",
-          "Show a reachable arrangement"
+          "Start with white",
+          "Flip a pair",
+          "Check the positions"
         ],
         "diagramStepNotes": [
-          "All six stars are white, so there are zero red ones.",
-          "Each cord flips just its own two stars together.",
-          "The number of red stars can change, but it always stays even.",
-          "One is odd, so no sequence of pulls can get there.",
-          "Two passes the even-count check. Pulling the first cord turns one star on each side red."
+          "Zero is even.",
+          "Each star has a fixed partner. A pull adds or removes two reds.",
+          "No cord links neighbors. The outside cord links the ends."
         ],
         "mapping": [
-          "All stars showing white → The starting state.",
-          "Add or subtract two → The count keeps its parity."
+          "Start with white → Zero is even.",
+          "Check the positions → No cord links neighbors. The outside cord links the ends."
         ],
-        "boundary": "An invariant is a necessary condition. Even when it holds, the way the stars are paired can limit their positions. Untying a star so it can flip on its own would change the allowed moves.",
-        "reflection": "Four lights are tied in pairs. A move flips both lights in one pair. If just one is on to begin with, can you turn them all off using those moves?"
+        "boundary": "An even count is necessary but does not guarantee a particular arrangement. Untying a star changes the rules.",
+        "reflection": "What would happen if one pair started with a red star and a white one?"
       },
       "references": [
         {
@@ -1279,43 +1286,46 @@
       "fieldTitle": "Mathematics",
       "fieldTitleZh": "数学",
       "mode": "mechanism-explainer",
-      "titleZh": "零右边的那个空位",
-      "summaryZh": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？",
+      "titleZh": "妈妈，你尽管往小了写",
+      "summaryZh": "女儿给我出了一道题，答多少都行。她连我的答案都懒得看。",
       "storyParagraphsZh": [
-        "顾宁刚把写着“最小的正分数”的贴纸按上墙，女儿就把它揭了下来。“百分之一的左边还能放一个。”学校数学角快开门了，纸尺已经贴好，墙上只剩这么一点空位。",
-        "女儿在一张废纸上写了二百分之一。顾宁挪了挪剩下的纸，打算再画一把放大尺。女儿问：“我再找一个更小的，是不是还得贴一把？”走廊里有人已经在问什么时候可以进来。",
-        "顾宁把贴纸递回去。“先不管尺印到哪里。假设真有一张最小的，所有比零大的分数都至少和它一样大。那张上面写什么，我们先不用知道。”她从桌上捡起刚才的废纸，“把那张上的数减半呢？”",
-        "女儿低头看着自己刚写过的两个数。“分母乘二，上面的数不动。它还是比零大。”她把废纸翻过来，写上“它的一半”，贴到原标签的左边。“还是正分数，却比它小。这样它怎么会是最小的？”顾宁把空着的放大尺放回桌上。",
-        "门开了。纸尺还是从零起，第一个印出的刻度是百分之一。女儿把那张贴纸翻了个面，在背后写了句“这把尺上第一个正刻度”，正对着墙上原来那个空位贴了回去。"
+        "女儿学校办数学展，我抢了件最省心的活儿。在走廊贴一把纸尺，写几个字，能出什么错？从零到一，分成一百格。零右边第一道刻度下，我端端正正贴上了一张标签：“最小的正分数”。",
+        "“妈，你看。”女儿撕了条碎纸，在零和百分之一中间比了比，“二百分之一能不能站这儿？”",
+        "我回去翻画纸。那就画大点儿，分成两百格。",
+        "“那四百分之一呢？”",
+        "我把那卷纸往她怀里一塞：“来，你说要多长。”",
+        "她想了想，把那张标签揭了，递给我一支笔。“就算真有个最小的正分数。你把它写下来，别让我看。我肯定还能写个比它小的。”",
+        "我背过身，在上面写了个一，底下写了个一，又一口气在后面添了一长串零。回头一看，她的纸上只有四个字。",
+        "“你的一半。”",
+        "我不服：“你都不知道我写了多少。万一我写的就是最小的呢？”",
+        "她捡起那条碎纸，在上面写了百分之一，又写了个二百分之一。“不管写哪一个，分子留着，分母乘二。你写的数再小，对半分了也比零大吧？”",
+        "我把笔放下了。她手里这个也是正分数，还比我选的冠军小。换谁上场，她那张纸都管用。",
+        "走廊那头，开门的铃响了。尺子还是原来那把，第一格还是百分之一。女儿把标签翻了个面，写上“这把尺上第一个正刻度”，重新贴好。我在一旁替她按着纸角。这回，没去找更长的纸。"
       ],
       "overallZh": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？",
       "conceptNameZh": "反证法",
       "explanationParagraphsZh": [
-        "反证法先假设要证明的结论不成立，再从这个假设和已知条件推出矛盾。假设有一个最小的正分数。它的一半还是正分数，却比它小，和原先的最小性冲突。因为任何正分数取一半都成立，排除的是存在最小者这个假设。"
+        "反证法先假定要证明的结论不成立，看看会不会推出矛盾。假如存在最小的正分数，它的一半仍是正分数，却比它小。这样一来，假定的最小者就不可能存在。"
       ],
       "moduleZh": {
-        "intro": "准确说出你要暂时接受的假设，再看它会推出什么。",
-        "diagramTitle": "把「最小」这句话用到底",
+        "intro": "换一卷纸能找到最小的正分数吗？",
+        "diagramTitle": "一直能用的那张纸",
         "diagramSteps": [
-          "说清要问的范围",
-          "暂时假设存在最小者",
-          "用这个数做一个新数",
-          "指出直接矛盾",
-          "撤回假设"
+          "先承认有冠军",
+          "取一半",
+          "回头看假设"
         ],
         "diagramStepNotes": [
-          "比较的是所有大于零的有理数。",
-          "所有正分数至少都和它一样大。",
-          "取它的一半，分母乘二，仍得正分数。",
-          "同一范围里已有一个更小的数。",
-          "纸尺可以有第一道正刻度，所有正分数没有最小者。"
+          "假设有个正分数比别的正分数都小。",
+          "分子不变，分母乘二。新数比零大，比原数小。",
+          "所谓的冠军自己就能给出一个更小的对手。"
         ],
         "mapping": [
-          "先接受“有最小者” → 反证中的暂时假设。",
-          "取半以后仍合法、而且更小 → 与最小性冲突。"
+          "先承认有冠军 → 假设有个正分数比别的正分数都小。",
+          "回头看假设 → 所谓的冠军自己就能给出一个更小的对手。"
         ],
-        "boundary": "取半要得到同一范围里的数。如果尺上只允许百分之一的正整数倍，百分之一就是最小值，二百分之一不能作为反例。",
-        "reflection": "有人说有一个最大的正整数。暂时接受这句话，你能怎样构造一个仍在原范围里的数，指出矛盾？"
+        "boundary": "如果只比较这把尺上印出的正刻度，百分之一的确最小。它的一半没有印在尺上。",
+        "reflection": "在所有正整数中也能用同样的办法吗？"
       },
       "referencesZh": [
         {
@@ -1331,43 +1341,47 @@
           "use": "支持反证结构及对推理有效性的检查；正有理数最小值算例由有理数定义和次序关系独立演算，不归为教材中的历史案例。"
         }
       ],
-      "title": "The Space Next to Zero",
-      "summary": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?",
+      "title": "Go as Small as You Like, Mom",
+      "summary": "My daughter said I could pick any answer I liked. She didn’t even want to see it.",
       "storyParagraphs": [
-        "Nora had just stuck the label “Smallest Positive Fraction” on the wall when her daughter peeled it off. “There's room for another number to the left of one hundredth.” The school maths corner was about to open. The paper ruler was up, and there was barely any space left beside it.",
-        "Her daughter wrote one two-hundredth on a scrap. Nora shifted the leftover paper around and started to lay out an enlarged ruler. “If I find a smaller one again,” her daughter asked, “do we need another ruler?” Someone in the corridor was already asking when the doors would open.",
-        "Nora handed back the label. “Forget how far we can print the marks for a minute. Suppose there really is a smallest positive fraction, and every fraction greater than zero is at least as big. We don't need to know what number is on that label yet.” She picked up the scrap. “What if you take half of whatever it says?”",
-        "Her daughter looked down at the numbers she'd just written. “Double the bottom number and leave the top one alone. It's still bigger than zero.” She turned the scrap over, wrote “Half of This Fraction” and put it to the left of the label. “It's still positive, but it's smaller. So how could this one be the smallest?” Nora set the unused sheet back on the table.",
-        "The doors opened. The ruler still started at zero, with its first printed mark at one hundredth. Her daughter turned the label over, wrote “First Positive Mark on This Ruler” on the back and pressed it into the space on the wall."
+        "I’d grabbed the easiest job at the school math fair. Hang a paper ruler in the hall, write a few words. What could go wrong?",
+        "I divided the stretch from zero to one into a hundred equal parts. Under the first mark to the right of zero, I stuck a neat little label. The smallest positive fraction.",
+        "“Mom, look.” My daughter held a sliver of paper halfway between zero and one hundredth. “Could one two-hundredth go here?”",
+        "I went looking for a bigger sheet. Fine. Two hundred divisions.",
+        "“What about one four-hundredth?”",
+        "I handed her the roll of paper. “Here. You tell me how much we need.”",
+        "She peeled off my label and gave me a pen. “Say there really is a smallest positive fraction. Write it down. Don’t let me see it. I bet I can write a smaller one.”",
+        "I turned my back and wrote a one on top, a one on the bottom and as many zeros after that second one as I could fit. When I turned around, she’d written three words.",
+        "Half of yours.",
+        "“You don’t even know what I wrote. What if I picked the smallest one?”",
+        "She picked up the scrap of paper and wrote 1/100, then 1/200. “Any fraction you like. Keep the top number and double the bottom one. Even if yours is tiny, half of it is still more than zero, right?”",
+        "I put the pen down. Hers was a positive fraction too, and smaller than my champion. I could name any challenger and she’d never have to change her answer.",
+        "The bell rang for the doors to open. Same ruler. Same first tick at one hundredth. My daughter turned my label over, wrote “First positive mark on this ruler” and stuck it back up. I held down the corner for her. I was done looking for longer paper."
       ],
       "overall": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?",
       "conceptName": "Proof by contradiction",
       "explanationParagraphs": [
-        "A proof by contradiction starts by assuming the claim you want to prove is false, then derives a contradiction using that assumption and facts already known. Suppose there is a smallest positive fraction. Halving it gives another positive fraction, and the half is smaller. This contradicts the assumption for any proposed smallest fraction."
+        "A proof by contradiction assumes the opposite of the claim and derives a conflict. Suppose a smallest positive fraction existed. Half of it would be another positive fraction, smaller still, contradicting the assumption."
       ],
       "module": {
-        "intro": "Make the temporary assumption precise and see what it implies.",
-        "diagramTitle": "Follow through on the claim that it is smallest",
+        "intro": "Would a longer roll of paper settle the contest?",
+        "diagramTitle": "An answer that always works",
         "diagramSteps": [
-          "Set the range",
-          "Assume that a smallest one exists",
-          "Build another number from it",
-          "Find the contradiction",
-          "Withdraw the assumption"
+          "Allow a champion",
+          "Take half",
+          "Check the claim"
         ],
         "diagramStepNotes": [
-          "The question covers all rational numbers greater than zero.",
-          "Every positive fraction would have to be at least as large.",
-          "Halve it by doubling the denominator. The result is still a positive fraction.",
-          "A smaller number exists in the same range.",
-          "A paper ruler can have a first positive mark. The positive fractions have no smallest member."
+          "Suppose one positive fraction is smaller than every other one.",
+          "Double the denominator and keep the numerator. The result lies between zero and the original fraction.",
+          "The supposed champion produces a smaller challenger."
         ],
         "mapping": [
-          "Accept “there is a smallest one” temporarily → The assumption in the contradiction proof.",
-          "Its half is allowed and smaller → This conflicts with being smallest."
+          "Allow a champion → Suppose one positive fraction is smaller than every other one.",
+          "Check the claim → The supposed champion produces a smaller challenger."
         ],
-        "boundary": "The half must belong to the same set. If the marks have to be positive whole multiples of one hundredth, one hundredth is the minimum and one two-hundredth is outside the set.",
-        "reflection": "Suppose someone claims there is a largest positive integer. What could you make from that supposed largest integer to expose a contradiction within the same set?"
+        "boundary": "Among the printed positive marks on this ruler, one hundredth really is the smallest. Its half is not printed.",
+        "reflection": "Would the same argument work for positive whole numbers?"
       },
       "references": [
         {
@@ -1406,43 +1420,46 @@
       "fieldTitle": "Mathematics",
       "fieldTitleZh": "数学",
       "mode": "mechanism-explainer",
-      "titleZh": "还差一只扣子吗",
-      "summaryZh": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。",
+      "titleZh": "空碗响了没有",
+      "summaryZh": "我说少了一只扣子。妹妹把碗递给我，让我再晃晃。",
       "storyParagraphsZh": [
-        "秦宁趴在地上摸第五只扣子，妹妹把空碗朝她一推。“第四只刚接上。你还要扣哪儿？”五只旧篮子已经连成一排。它们是给社区衣物交换用的，不扣住的话，人一弯腰翻衣服，篮子就滑出去。",
-        "负责人推门进来说，后院还有三十五只。门口只排一条直线，边上的通道得空着。他从库房带来一只样扣，放到她手边。“库房要锁门了，一共要几只？”秦宁看了看纸上的“五个，四只”，又看了看门外刚推出来的一车篮子。",
-        "她记起最先搬进来的那只篮子。那时压根没地方接扣子。直到第二只来，她才用第一只扣子把两只扣在一起。她把手放到眼前这排的最后一只上，叫妹妹从车上拿一只添进来。",
-        "妹妹把新篮子推到队尾。秦宁扣上旧篮子和新篮子之间的那一处，别的扣子一只也没动。“刚才排里有五个，接第六个只用一只。再往后加，还是只接队尾这一处。”她说着把拇指伸到新篮子的外侧。那里现在没有邻居。",
-        "第一只摆下时还没有连接。此后每摆下一个，就和队尾多接一只扣子。秦宁朝还站在门口的负责人喊：“总共三十九只。已经用了五只，再拿三十四只。”他在关门前跑回库房。等衣物送进来，最后一只篮子刚好靠窗。妹妹把一件蓝外套展开，两只袖子一起落了进去。"
+        "小时候，我的口琴在妹妹的玩具箱里住了大半年。今天我俩去帮忙办旧衣交换会，我在心里给五个篮子各分了一只扣子，一数少了一只，张嘴就是一句：“你又给我藏哪儿了？”",
+        "妹妹看了我一眼，把空碗递过来，意思是叫我自己找。我拿起来又晃了两下，叮都没叮一声。",
+        "装衣服的篮子轻，试过一回，大家弯腰翻件外套，篮子能一路滑到门外。今天要拿小铁扣把它们连成一排，相邻的两只篮子中间扣一个，两头不接。眼前已经摆好五个篮子，歪是歪点儿，好歹没地方跑了。",
+        "“你自己看，四只扣子是不是都在？”妹妹蹲下去数。",
+        "“可咱们有五个篮子呀。”",
+        "外头又推来一车。管库房的大叔塞给我一只备用的铁扣，朝院里指了指：“一共四十个。十二点一响铃我就锁门，你们还要几个扣子？”",
+        "我把那只铁扣在掌心里敲了两下。头一个篮子搬进来时，我在干什么？",
+        "我在等第二个呀。就那么一个孤零零的，扣给谁？",
+        "我让妹妹再推一个过来。我用手里这只把它扣在第五个上，前头那四只谁也没碰。排得再长也一样，接在队尾，只多一个挨着的地方。篮子添一个，扣子添一个，篮子就一直比扣子多一个。",
+        "“三十九只！”我朝窗外喊，“算上您刚给的，我们有五只了，再拿三十四只！”",
+        "十二点铃响时，大叔抱着一把铁扣跑了回来。最后一个篮子正好排到窗下。妹妹抖开一件蓝外套，放了进去。",
+        "我举起空碗给她赔不是：“这回冤枉你了。”她接过去，贴在我耳朵边上，又使劲晃了两下。"
       ],
       "overallZh": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。",
       "conceptNameZh": "数学归纳法",
       "explanationParagraphsZh": [
-        "数学归纳法先验证最初一项，再证明任意一项若成立，下一项也成立。第一只篮子不用扣，篮子比扣子多一个。如果一排仍有这个关系，把新篮子添到队尾只需再加一只扣，两者各加一，差还是一。两步合起来覆盖任意正整数个篮子。"
+        "数学归纳法要有一个站得住的起点，还要能从任意一步推到下一步。一只篮子比零只扣子多一。只要这一排篮子比扣子多一，再添一篮一扣，下一排也保留这个差。"
       ],
       "moduleZh": {
-        "intro": "验证起点，再证明增加一个篮子的动作保留同一个关系。",
-        "diagramTitle": "从第一只算起",
+        "intro": "四十个篮子，库房要拿出多少只扣子？",
+        "diagramTitle": "从第一只接到第四十只",
         "diagramSteps": [
-          "验证起点",
-          "从任意一排出发",
-          "只加一只篮子",
-          "用同一关系接住下一排",
-          "应用到四十只"
+          "一只篮子",
+          "任意一排再加一只",
+          "算到四十只"
         ],
         "diagramStepNotes": [
-          "一只篮子，零只扣子。",
-          "暂时假设这一排的篮子数比扣子数多一。",
-          "把它放在队尾，只增加一处相邻接缝。",
-          "篮子和扣子各加一，差仍然是一。",
-          "总共三十九只扣。已经用了五只，还须取三十四只。"
+          "没有邻居，零只扣子。",
+          "只在队尾添一处连接。原来的差是一，添完仍是一。",
+          "总共三十九只扣子。已经用掉五只，还要三十四只。"
         ],
         "mapping": [
-          "第一只不用扣 → 基础情形。",
-          "从任意一排只接队尾 → 归纳步骤。"
+          "一只篮子 → 没有邻居，零只扣子。",
+          "算到四十只 → 总共三十九只扣子。已经用掉五只，还要三十四只。"
         ],
-        "boundary": "这个证明要求从一只开始，每次只加一只篮子和一只扣。如果把两头也扣成圈，或每处要两只扣，必须重新判断。",
-        "reflection": "从一张桌子开始，每往长桌的末端添一张，就只增加一个接缝。怎样证明任意张数时，接缝数都比桌子数少一？"
+        "boundary": "只算一条直排，相邻处各扣一次。仅仅验过前几只，还没有证明往后都成立。",
+        "reflection": "四十只篮子如果分成两条不相连的直排，需要多少只扣子？"
       },
       "referencesZh": [
         {
@@ -1458,43 +1475,46 @@
           "use": "支持基础情形、归纳假设、归纳步和论域覆盖；该教学资料不作为这种证明方法的历史发明来源。"
         }
       ],
-      "title": "Are We One Clip Short?",
-      "summary": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes.",
+      "title": "Give It Another Shake",
+      "summary": "I said we were a clip short. My sister handed me the bowl.",
       "storyParagraphs": [
-        "Nina got down on the floor to look for a fifth clip. Her sister pushed the empty bowl towards her. “You put the fourth one on just now. What else do you need to clip?” Five old baskets were joined in a row for the community clothes swap. Without the clips, the baskets slid away when people bent to sort through the clothes.",
-        "The organiser came in to say there were thirty-five more in the yard. They had room for one straight row and had to keep the passage beside it clear. He set a sample clip beside her. “The storeroom's about to close. How many clips will we need altogether?” Nina looked at the note that said “five baskets, four clips” and at the cart coming in with more baskets.",
-        "She remembered the first basket they'd carried in. There had been nowhere to put a clip then. She had used the first clip only when the second basket came. Nina put a hand on the last basket in line and asked her sister to bring another from the cart.",
-        "Her sister pushed the new basket up to the end of the row. Nina clipped its side to its new neighbour and left every old clip in place. “We had five, then used one clip to add the sixth. As the row gets longer, this is still the only new join.” She put her thumb on the outside of the new basket. There was still no neighbour on that side.",
-        "When the first basket went down, there was nothing to connect it to. Each of the next thirty-nine would add one clip between the new basket and the end of the row. Nina called to the organiser at the door. “Thirty-nine altogether. We've used five, so bring thirty-four more.” He ran to the storeroom before it closed. By the time the clothes came in, the last basket was under the window. Nina's sister shook out a blue coat, and both sleeves fell into it."
+        "Once, when we were little, my harmonica spent six months in my sister’s toy box. Today at the clothes swap I’d mentally handed out a clip to each of five baskets. When I came up one short, the first thing out of my mouth was “Where’d you hide it this time?”",
+        "She gave me a look and handed me the empty bowl. I shook it twice. Not so much as a clink.",
+        "We were helping out at the neighborhood clothes swap. The baskets were so light that last time, somebody digging for a coat had sent one skidding out the door. Today we were clipping them together in a row. One metal clip between neighbors, nothing at either end. Five baskets sat in a crooked line at our feet.",
+        "“Count them,” she said, crouching down. “All four clips are here.”",
+        "“But we’ve got five baskets.”",
+        "Another cartload came across the yard. The man with the storeroom keys handed me a spare clip. “Forty baskets altogether. I’m locking up when the noon bell rings. How many more clips do you need?”",
+        "I tapped the clip against my palm. What had I been doing when we brought in the first basket?",
+        "Waiting for the second one. What was I going to clip a lone basket to?",
+        "My sister slid another basket into place. I clipped it to the fifth one. The first four clips could stay put. However long the row got, adding a basket at the end made just one new join. One more basket, one more clip. The baskets would always be one ahead.",
+        "“Thirty-nine!” I called out the window. “With that spare you gave me, we’ve got five. Bring us thirty-four more!”",
+        "The noon bell rang as he came running back with the clips. The last basket came right up to the window. My sister shook out a blue coat and dropped it in.",
+        "I held out the empty bowl. “Sorry I accused you.” She took it, held it up to my ear, and gave it two very good shakes."
       ],
       "overall": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes.",
       "conceptName": "Mathematical induction",
       "explanationParagraphs": [
-        "Mathematical induction verifies a starting case and proves that if an arbitrary case holds, the next one holds too. One basket takes zero clips, so there is one more basket than clip. If that difference holds for any given row, joining a new basket to the end adds one basket and one clip, keeping the difference at one. Those two steps cover every positive whole number of baskets."
+        "Mathematical induction needs a starting case and a step that works at any stage. One basket outnumbers zero clips by one. If a row has one more basket than clips, adding one of each keeps the difference at one."
       ],
       "module": {
-        "intro": "Check the start, then show that adding a basket preserves the same relationship.",
-        "diagramTitle": "Start counting from the first basket",
+        "intro": "How many clips does the storeroom need to supply?",
+        "diagramTitle": "From the first basket to the fortieth",
         "diagramSteps": [
-          "Verify the starting case",
-          "Take any row built this way",
-          "Add a single basket",
-          "Carry the relationship to the next row",
-          "Apply the rule to forty baskets"
+          "One basket",
+          "Extend any row",
+          "Reach forty"
         ],
         "diagramStepNotes": [
-          "One basket needs zero clips.",
-          "Suppose it has one more basket than clip.",
-          "Putting it at the end creates just one new join.",
-          "There is one more of each, so their difference is still one.",
-          "The whole row needs thirty-nine clips. Five have been used and thirty-four more are needed."
+          "It has no neighbor, so it needs no clip.",
+          "There is one new join at the end. A lead of one stays a lead of one.",
+          "Thirty-nine clips in total. With five in place, thirty-four more are needed."
         ],
         "mapping": [
-          "One basket needs no clip → The base case.",
-          "Extend any row at the end → The induction step."
+          "One basket → It has no neighbor, so it needs no clip.",
+          "Reach forty → Thirty-nine clips in total. With five in place, thirty-four more are needed."
         ],
-        "boundary": "The proof assumes one initial basket and that each addition requires exactly one new clip. Joining both ends into a loop or using two clips per join changes the problem.",
-        "reflection": "Start with one table. Each table added to the end of the row creates one new seam. How would you prove that the number of seams is always one less than the number of tables?"
+        "boundary": "This covers one straight row with one clip per join. Checking a few lengths alone cannot establish the rule.",
+        "reflection": "How many clips would forty baskets need in two separate straight rows?"
       },
       "references": [
         {
@@ -1661,58 +1681,66 @@
       "fieldCode": "0542",
       "fieldTitle": "Statistics",
       "fieldTitleZh": "统计学",
-      "title": "The Blue Beanbags in the Drawer",
-      "titleZh": "抽屉里的蓝沙包",
-      "summary": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
-      "summaryZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
+      "title": "He Never Even Got Out of the Truck",
+      "titleZh": "师傅连车都没下",
+      "summary": "The man who fixes our scales pulled up, and I ran over to tell him he’d worked a miracle.",
+      "summaryZh": "修秤的师傅刚把车停到门口，我跑过去说：“您可真神了。”",
       "storyParagraphs": [
-        "The last beanbag bounced off the rim. Amy fished the only one she'd got in out of the bucket. “Can I have another go?” The school fair opened in half an hour. Ten children helping on the stall had just thrown eight bags each, averaging four hits. Jo had circled the three names with just one hit apiece.",
-        "She took a blue beanbag from the drawer. One of the volunteers had sewn a cloth loop onto the side to make it easier to hold. Jo meant to give the new bags to the three she'd circled. The teacher beside her had tipped the old ones back into their basket. “Before we see if the loops help,” she said, “let's see how they throw with the same bags again.”",
-        "Jo put the blue bag back. The three children stood behind the same tape line and each threw eight more times. Amy got four in. The other two got three and two. Jo added a column to the sheet. The three had averaged one on their first go and three on their second, a little closer to the original average of four for all ten children.",
-        "Jo rested her hand on the drawer handle. If she'd put the blue bags out, that second column might have looked like a case for the loops. But she'd picked the children who'd got the fewest in on that one round, when several throws had clipped the rim and bounced out. Next time they tested the loops, she said, they could draw lots among children with similar starting scores and let one group throw again with the plain bags.",
-        "Someone outside asked what a turn cost. Amy spread the old beanbags out across the table and counted eight from left to right. She nudged the last one farther in so it wouldn't fall."
+        "I run a little vegetable market in a children’s play town. The kids take turns behind the stalls. Potatoes do the briskest trade and start the most arguments. Yesterday a boy weighed the same potato three times and came back demanding a refund.",
+        "This morning I went round all twenty scales with a one-kilogram weight. The first readings averaged exactly a thousand grams. I put red tags on the three that read lowest and arranged for a repair truck at three.",
+        "Ten minutes before three I decided to rehearse my demonstration. The scales were right where I’d left them. Nobody had adjusted anything. I tried the same weight again.",
+        "This morning I’d got 994, 995 and 996 grams, an average of 995. Now, in the same order, I got 999, 1,000 and 995. Average, 998.",
+        "Nobody had changed a wire. The average was up three grams.",
+        "I passed my sheet through the truck window. He grinned. “Ten minutes earlier and I’d have got the credit, right?”",
+        "I laughed and said yes. “How’d you come to pick those three?” he asked.",
+        "“They were the lowest ones this morning.”",
+        "Then I remembered weighing twice on one scale that morning. The readings were two grams apart. By picking the lowest, I was especially likely to catch a scale on a low swing. It might not swing that way next time. Mind you, the last one had gone down another gram.",
+        "He’d be passing again tomorrow. I waved him on and left all three tags in place. No potatoes at those three stalls until we’d checked the scales again tomorrow.",
+        "“Remember,” he called out the window, “if they’re any better tomorrow, I was here today!”"
       ],
       "storyParagraphsZh": [
-        "最后一个沙包弹到桶外。乐乐从纸桶里捞出自己唯一投中的那只。“还能再来一次吗？”离学校义卖开场还有半小时。十个来帮忙的孩子刚各投了八次，平均进四个。阿青在三个都只进了一个的名字旁画了圈。",
-        "她从抽屉里摸出一只蓝沙包。志愿者在边上缝了个布耳，想让孩子好拿，她本想给圈里的三个人换上。旁边的老师已经把桶里的沙包倒回筐里。“要看布耳有没有用，”老师说，“先看看他们不换袋子会投成什么样。”",
-        "阿青把蓝沙包放回抽屉。三个孩子还是站在原来的胶带线后，各投八次。乐乐进了四个，另外两个分别进了三个和两个。阿青在纸上添了一列。三个孩子头一轮平均进一个，第二轮平均进三个，离原来十个人的四个近了一些。",
-        "她的手放在抽屉把上。要是刚才把蓝沙包装进筐，纸上的第二列也许会让人觉得是布耳帮的忙。可当初挑的正是那一轮投得最少的三个，头一轮有几次擦着桶沿弹出去，偏到另一边就可能进。阿青说，下次真要试布耳，就把首轮成绩类似的人抽签分到两组，留一组再用原样的袋子。",
-        "门外有人来问几块钱投一轮。乐乐把旧沙包在桌上排成一行，从左到右数了八个。她把第八个往里拨了一点，免得它掉下去。"
+        "我在儿童乐园上班，管着一座迷你菜市场。小摊主一天换好几拨，最忙的是称土豆的，最容易吵架的也是他们。昨天有个孩子抱着同一个土豆称了三回，回来要我退钱。",
+        "今天早上我索性把市场里的秤查了个遍。拿同一只一公斤的砝码，挨台称过去。按每台头一回的读数算，二十台平均正好一千克。我给读数最低的三台挂了红签，约了下午三点的维修车。",
+        "离三点还有十分钟，我想把三台秤的毛病演示给师傅看，先自己排练了一回。三台秤留在原处，谁都没调过。我拿同一只砝码，又挨个称了一遍。",
+        "早上三台分别是994、995、996克，平均995克。现在依次是999、1000、995克，平均998克。",
+        "一根线都没换，平均就涨了三克。",
+        "我把纸递进车窗。师傅看乐了：“我要是早来十分钟，这功劳算我的吧？”",
+        "我笑着说能。他问：“你怎么偏偏挑的这三台？”",
+        "“就数它们早上称得最轻呀。”",
+        "说完我想起，早上有台秤我碰巧称过两回，数字就差了两克。我只挑最低的，恰好往下跳的那一下，最容易被我逮住。再称时，它可未必还往下跳。偏偏最后那台从996克掉到995克，比早上还轻了一克。",
+        "师傅说他明天还路过。我让他先走，三张红签一张也没摘。明早还得再称，先不让那三个摊子卖土豆了。",
+        "“别忘了，”他开着车窗冲我喊，“明天要是又好点了，算我今天来过！”"
       ],
       "conceptName": "Regression to the mean",
       "conceptNameZh": "均值回归",
       "explanationParagraphs": [
-        "With comparable measurements that vary from one occasion to the next, a group selected for extreme results on the first attempt often averages a less extreme result next time. This is regression to the mean. Jo selected the three lowest first scores, and their average rose from one to three with the same bags. Other influences, such as getting used to the throw, could also contribute. To test the loops, randomly divide children with comparable first scores into two groups and let both throw again, with one group still using the plain bags."
+        "Regression to the mean can occur when we select extreme first measurements. With random variation and imperfect agreement between readings, the group average tends to be less extreme on retesting. An increase alone tells us little about the effect of a repair."
       ],
       "explanationParagraphsZh": [
-        "当同类测量含有会变动的成分，而且前后两次的结果并不完全对应时，按第一次的极端值选出来的人，下一次的平均成绩往往没那么极端。这叫均值回归。阿青只选了首轮最低的三个。他们重投时没换沙包，平均也从一个到了三个。熟悉投法等因素也可能影响第二轮。要检验布耳有没有帮助，可以把首轮成绩类似的人随机分组，一组试新袋，一组也重投但仍用旧袋。"
+        "按第一次的极端读数挑出一组，若读数有随机波动、两次并不完全对应，复测时这一组的平均值往往没那么极端。这叫均值回归。三台秤的平均读数回升，单凭这一点看不出维修有没有用。"
       ],
       "mode": "mechanism-explainer",
       "status": "approved",
       "overallZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
       "moduleZh": {
-        "intro": "特别低的一轮里，可能既有能力差异，也有这一次才碰上的不顺。",
-        "diagramTitle": "蓝沙包还没上桌，成绩怎么变了",
+        "intro": "师傅还没动手，平均读数怎么就变了？",
+        "diagramTitle": "三张红签是怎么挑出来的",
         "diagramSteps": [
-          "记下完整的首轮情况",
-          "按极端初值选人",
-          "原样再量一次",
-          "对照首轮与第二轮",
-          "给新办法留一个公平比较"
+          "先挑最低的",
+          "原样重称",
+          "看单台"
         ],
         "diagramStepNotes": [
-          "十个孩子各投八次。第一轮平均进四个。",
-          "阿青圈出的三个都只进了一个。他们是这一轮最低的。",
-          "还是原线、原来的沙包，每人再投八次。",
-          "4、3、2 平均为 3，比首轮的 1 更靠近全班首轮的 4。",
-          "同样按首轮条件选人，两组都再投，一组继续用旧袋。"
+          "二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
+          "三台平均998克，更接近原来二十台的平均数。",
+          "第三台从996克降到995克，方向正好相反。"
         ],
         "mapping": [
-          "圈出的三个名字 → 选择带极端波动的初测结果。",
-          "关着的抽屉 → 平均成绩变动时，新沙包还没有用上。"
+          "先挑最低的 → 二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
+          "看单台 → 第三台从996克降到995克，方向正好相反。"
         ],
-        "boundary": "这是群体期望的倾向，个体后来仍可能更差。一次原样复测只能展示不换袋也会变，区分练熟、状态和偶然波动要靠更多可比证据。",
-        "reflection": "一项骑行技巧课只收第一趟最慢的人。课后大多变快了。你会怎样判断多少变化来自课程，怎样设计一个公平比较？"
+        "boundary": "这是平均趋势。一次复测不能排除环境变化、设备偏差等原因，也不能认定秤合格。",
+        "reflection": "只把首轮最低的秤送修，回来读数升了。还需要什么对照？"
       },
       "referencesZh": [
         {
@@ -1730,28 +1758,24 @@
       ],
       "overall": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
       "module": {
-        "intro": "An unusually low round can reflect both differences in skill and a run of bad luck that needn't repeat.",
-        "diagramTitle": "What changed while the blue bags were still in the drawer?",
+        "intro": "How did the average change before the repairman got to work?",
+        "diagramTitle": "Who got a red tag?",
         "diagramSteps": [
-          "Record the whole first round",
-          "Select the extreme starting scores",
-          "Measure again with the same setup",
-          "Compare the first and second rounds",
-          "Give the new idea a fair comparison"
+          "Pick the lowest",
+          "Repeat unchanged",
+          "Check one scale"
         ],
         "diagramStepNotes": [
-          "Each of ten children throws eight times. The average is four hits.",
-          "Each of the three children Jo circles has one hit, the lowest result that round.",
-          "Each child takes eight more throws from the same line with plain bags.",
-          "Scores of four, three and two average three. That's closer to the first-round overall average of four than the group's original one was.",
-          "Choose groups by the same first-round rule. Both throw again, with one group keeping the old bags."
+          "Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
+          "The three now averaged 998 g, nearer the original overall mean.",
+          "The third reading fell from 996 g to 995 g."
         ],
         "mapping": [
-          "The three circled names → Selection based on extreme starting measurements.",
-          "The shut drawer → The average changed before the new bags were used."
+          "Pick the lowest → Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
+          "Check one scale → The third reading fell from 996 g to 995 g."
         ],
-        "boundary": "This is a tendency in the average, and an individual may do worse next time. One repeat shows scores can change with the same bags. It takes more comparable evidence to separate practice, day-to-day conditions and chance variation.",
-        "reflection": "A cycling skills class only admits the riders with the slowest first runs. Most ride faster afterward. How would you judge the effect of the class, and what would make a fair comparison?"
+        "boundary": "This is an average tendency. A single retest cannot rule out changes in conditions or persistent faults, or certify accuracy.",
+        "reflection": "If only the lowest scales get repairs and later read higher, what comparison would help?"
       },
       "references": [
         {

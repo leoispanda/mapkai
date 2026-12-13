@@ -7,31 +7,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0011",
     "fieldTitle": "Basic programmes and qualifications",
     "fieldTitleZh": "基础课程与资格",
-    "title": "The First Stitch Never Formed",
-    "titleZh": "第一针没落下",
-    "summary": "Nora runs the sewing machine and finds only a row of holes. One step in setting it up has always been done by her classmate.",
-    "summaryZh": "周荃明明踩下踏板，帆布上却只留下了一排针孔。原来有一步，练习时一直由同桌替她做。",
+    "title": "Is There a Door on the Back of the Lighthouse?",
+    "titleZh": "灯塔背面有门吗",
+    "summary": "I’d promised my sister I’d take a look. I’d be sailing right past it. How hard could that be?",
+    "summaryZh": "出发前，我跟妹妹打了包票。绕灯塔一圈，顺便替她看一眼，多大的事儿。",
     "storyParagraphs": [
-      "Nora placed two cut pieces of canvas together, ready to sew the bottom of her sister’s lunch bag. She pressed the pedal, and the needle moved up and down through the fabric. When she stopped, the pieces still came apart easily. All the needle had left behind was a row of tiny holes.",
-      "The instructor lifted a little cover under the needle. Nora leaned over. There was usually a tiny spool of thread down there. Today the round compartment was empty. The needle had carried its thread all that way with no thread underneath to catch it.",
-      "During earlier practice, Nora had measured the fabric, cut the pieces and guided them through the machine. Tess, who shared the machine with her, had always wound the bobbin, fitted it into place and brought the lower thread up through the needle plate. By the time Nora took over, the machine was already ready to sew. She had never completed that step herself.",
-      "“Try it on a scrap first,” the instructor said. Nora looked at the clock. An hour till closing. Nora put away the outer pocket she had planned to add and used several scraps of fabric to practise fitting the little spool, or bobbin. The first time, she could not pull up the lower thread. The second time, both threads gathered into a knot beneath the fabric. After fitting the bobbin again, she finally produced a continuous row of stitches on both sides of the cloth.",
-      "She returned to the bag and threaded the machine again from the beginning. When the bottom seam was finished, she pulled the two pieces of canvas in opposite directions. They no longer came apart. The next day, her sister placed a lunch box inside and ran her hand down the smooth side. “What happened to the pocket?” she asked. Nora fastened the bag for her. “I’ll add one to the next bag.”"
+      "My little sister was halfway through a drawing of the lighthouse when she came to find me. “Is there a door on the side that faces the sea, too?”",
+      "“I’ll have a look for you tomorrow.”",
+      "It was going to be my first time sailing round the lighthouse on my own. Before I set out, our instructor held up my chart for the whole class to see. I’d marked the shallows, every turn, even which rocks would disappear at high tide.",
+      "Less than half an hour later he had that chart spread out again. “Show me how far you got, Ji Heng.”",
+      "I put a finger on the chart, barely a finger’s width from the dock. At the red buoy a crosswind had filled the sail. The knot I’d tied on my own was wet now, and as soon as the rope came under strain, it started to slip. I was drifting towards the very shallows I’d drawn. I still had room to turn back. I made it to the dock, thoroughly embarrassed.",
+      "I dug out my knot card. Three ticks in the box marked “Pass”, all in his handwriting. Back on the boat he took the same wet rope, tied it to the same cleat and gave it a good hard tug. It held. I tried twice. Both times the end crept out.",
+      "“Where did you earn those three ticks?” he asked.",
+      "Sitting in a classroom, with the same piece of dry rope three times in a row. Out on the water, I’d always had my nose in the chart. My partner took care of the ropes. This was the first time I’d had to tie that knot aboard.",
+      "That spring, while everyone else made plans, I spent four weeks on the dock. Wet rope, dry rope, a pull from a different angle. Then all over again in thick gloves.",
+      "On my second try I took in some of the sail well before the red buoy. The knot held. I made it round the lighthouse and back in one piece. I’d passed.",
+      "I wrapped my old card round the rolled-up chart and tied the lot with a bit of rope. It took my sister ages to undo it.",
+      "“Well? Was there a door?”",
+      "Oh, no. I’d been watching the knot."
     ],
     "storyParagraphsZh": [
-      "周荃把给妹妹做饭袋的两片帆布叠在一起，准备缝袋底。她踩下踏板，针一路穿过帆布。她松开踏板，一看，两片布仍能轻易分开，只留下了一排小孔。",
-      "老师掀开针板下的小盖子。周荃探过头去。平常这里坐着一个绕满线的小轴，今天那个圆槽是空的。上面那根线跟着针走了半天，也没有底线能把它扣住。",
-      "过去练习时，她负责量尺寸、裁布和控制走线，同桌的小越每次都先把底线绕在线轴上，装进机器，再把线头引上来。周荃接手时，机器已经能缝，她从没独自做过这一步。",
-      "老师让她在碎布上先试一针。墙上的钟离关门只剩一个小时。周荃收起原本要加在外侧的小口袋，拿几块碎布练习装这个小线轴，也就是梭芯。第一次，底线拉不出来；第二次，两根线在布背面挤成一团。重新装过以后，她终于缝出一排正反两面都连贯的针脚。",
-      "她换回饭袋，从空机开始重新穿线。底边缝完后，她用双手向两侧拉了拉，两片帆布没有再分开。第二天，妹妹把饭盒放进袋里，摸了摸空着的外侧：“口袋呢？”周荃替她扣好袋口：“下一只再加。”"
+      "妹妹画灯塔，画到一半，跑来问我：“朝着海的那一面也有门吗？”",
+      "“明天哥替你绕过去看。”",
+      "第二天是我第一次单独驾帆船去绕灯塔。出发前教练举着我的航线图给全班看。哪儿有浅滩，什么时候转向，连潮水涨起来能淹掉哪块石头，我都标得清清楚楚。",
+      "不到半个钟头，教练又把那张图摊开了。“季衡，你指给我看看，到哪儿了？”",
+      "我伸出手指，在离码头不到一指宽的地方停了下来。刚到红浮标，一阵横风把帆扯得鼓起来，我独自出航时系的那个结，浸了水，一吃力就往外滑。船开始朝我亲手画的那片浅滩偏过去。幸好还隔着一段水面，来得及掉头。我灰溜溜地回了码头。",
+      "我把打结那张小卡翻出来。“打结合格”那一栏，三个对勾都是教练亲手打的。回到船上，他用那根湿绳在原来的缆桩上打了个结，使劲一拉，纹丝不动。换我来，连试两回，绳头都往外溜。",
+      "“这三个对勾，是在哪儿打的？”他问。",
+      "那天我坐在教室里，拿同一根干绳打了三回。后来两个人一起出航，我忙着看图，绳子一直归搭档管。这是我头一次得自己在船上打那个结。",
+      "那年春天，全班都在约着去哪儿玩，我留在码头跟绳子过了四个星期。干的、湿的，换着方向拉，后来还得戴着厚手套来一遍。补考那天，没到红浮标我就先收小了帆。绳结稳稳当当。我绕过灯塔，平安回来，总算考过了。",
+      "我把小卡裹在卷好的航线图外头，用一截绳子扎好。妹妹接过去，拆了半天。",
+      "“哥，门呢？”",
+      "糟了。我光顾着看那个结了。"
     ],
     "conceptName": "Prerequisite structure",
     "conceptNameZh": "先备知识结构",
     "explanationParagraphs": [
-      "A complete skill often depends on small prerequisite actions that are easy to overlook. Nora already knew how to cut fabric and guide it through the machine, but she could not sew independently until she learned how to fit the bobbin and bring up the lower thread."
+      "Some skills depend on others. Ji Heng could read a chart, but sailing alone also called for a knot that held under load on a wet rope. The pattern of what you need to be able to do first is called a prerequisite structure."
     ],
     "explanationParagraphsZh": [
-      "完整技能里常藏着不起眼的前置动作。周荃原本会裁布和控制走线，却缺少安装梭芯并带出底线这一步，补上后才真正完成了独立缝合。"
+      "一件复杂的事，往往得靠几样本领一起做成。季衡早就会看图，独自出航时还得能把湿绳系牢。像这样，先得会什么、才能接着做什么，叫先备知识结构。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -42,52 +57,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Independent work includes the setup someone else used to do.",
-      "diagramTitle": "Without a bobbin, the needle leaves holes but no seam",
+      "intro": "Two people could bring the boat home. What did Ji Heng need to do on his own?",
+      "diagramTitle": "Three ticks earned in a classroom",
       "diagramSteps": [
-        "Notice the row of holes",
-        "Find who used to prepare the machine",
-        "Practise the small step on scraps",
-        "Return to the whole bag",
-        "Check what she can do on her own"
+        "Sailing together",
+        "Back on the boat",
+        "Out alone again"
       ],
       "diagramStepNotes": [
-        "The two pieces pull apart even though the needle went through both.",
-        "Her classmate used to wind and fit the bobbin, then bring up the lower thread.",
-        "First the thread will not come up, then it tangles. Nora keeps trying on scrap cloth.",
-        "She starts with an empty machine, stitches the bottom and pulls the seam to check it.",
-        "The lunch bag is finished. The pocket can wait. The prerequisite now works inside the whole task."
+        "Ji Heng read the chart. His partner handled the ropes.",
+        "The instructor’s knot held. Both of Ji Heng’s attempts with the same rope slipped.",
+        "He’d practised under different conditions and shortened sail earlier on the second trip."
       ],
       "mapping": [
-        "Find who used to prepare the machine → Her classmate used to wind and fit the bobbin, then bring up the lower thread.",
-        "Return to the whole bag → She starts with an empty machine, stitches the bottom and pulls the seam to check it."
+        "Sailing together → Ji Heng read the chart. His partner handled the ropes.",
+        "Out alone again → He’d practised under different conditions and shortened sail earlier on the second trip."
       ],
-      "boundary": "The bobbin is a prerequisite for this task on this machine. A task may have several workable methods, and one finished product does not establish mastery of every foundation.",
-      "reflection": "A teammate always sets up the video project for you. What would you try first in an empty project?"
+      "boundary": "Wind and sail handling also mattered. Tying the knot was one part of the task.",
+      "reflection": "A partner always sets up your exhibition stand. What would you try before going solo?"
     },
     "moduleZh": {
-      "intro": "能独自做好一件事，也包括原先由别人完成的准备。",
-      "diagramTitle": "没有底线，针走过去也缝不住",
+      "intro": "以前两个人能把船开回来。季衡一个人要补上哪一手？",
+      "diagramTitle": "三个钩都打在了教室里",
       "diagramSteps": [
-        "发现一排针孔",
-        "找出原来由谁准备",
-        "把小动作单独练",
-        "回到整个饭袋",
-        "确认这次能自己做"
+        "一起出航",
+        "换到船上",
+        "独自再试"
       ],
       "diagramStepNotes": [
-        "两片布一拉就分开，缝袋底的动作没有产生缝线。",
-        "同桌以前总先绕好梭芯、装进去，把底线引出来。",
-        "第一次拉不出线，第二次线打结，她在碎布上接着试。",
-        "她从空机开始，重新穿线，缝完用双手拉一拉接缝。",
-        "饭袋做好，外袋留到下一只。先备技能要能在整件事里独立用上。"
+        "季衡看图，搭档照管绳子。",
+        "同一根湿绳，教练系得住，季衡连着两次没系住。",
+        "几周里他变着条件练，复试时还提早收小了帆。"
       ],
       "mapping": [
-        "找出原来由谁准备 → 同桌以前总先绕好梭芯、装进去，把底线引出来。",
-        "回到整个饭袋 → 她从空机开始，重新穿线，缝完用双手拉一拉接缝。"
+        "一起出航 → 季衡看图，搭档照管绳子。",
+        "独自再试 → 几周里他变着条件练，复试时还提早收小了帆。"
       ],
-      "boundary": "梭芯是这台机器在这项任务中的前置条件。同一学习目标还可能有其他做法，不能只凭一次成品判定每项基础都已掌握。",
-      "reflection": "视频组员一直替你建好项目。换成空白项目，你会先独立试哪一步？"
+      "boundary": "这一趟的成功还跟风况和操帆有关。会系湿绳只是其中一项本领。",
+      "reflection": "一直由同伴布置展台，换你独自参展，最想提前试哪一步？"
     },
     "referencesZh": [
       {
@@ -130,10 +137,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "Nora placed two cut pieces of canvas together, ready to sew the bottom of her sister’s lunch bag. She pressed the pedal, and the needle moved up and down through the fabric. When she stopped, the pieces still came apart easily. All the needle had left behind was a row of tiny holes.\n\nThe instructor lifted a little cover under the needle. Nora leaned over. There was usually a tiny spool of thread down there. Today the round compartment was empty. The needle had carried its thread all that way with no thread underneath to catch it.\n\nDuring earlier practice, Nora had measured the fabric, cut the pieces and guided them through the machine. Tess, who shared the machine with her, had always wound the bobbin, fitted it into place and brought the lower thread up through the needle plate. By the time Nora took over, the machine was already ready to sew. She had never completed that step herself.\n\n“Try it on a scrap first,” the instructor said. Nora looked at the clock. An hour till closing. Nora put away the outer pocket she had planned to add and used several scraps of fabric to practise fitting the little spool, or bobbin. The first time, she could not pull up the lower thread. The second time, both threads gathered into a knot beneath the fabric. After fitting the bobbin again, she finally produced a continuous row of stitches on both sides of the cloth.\n\nShe returned to the bag and threaded the machine again from the beginning. When the bottom seam was finished, she pulled the two pieces of canvas in opposite directions. They no longer came apart. The next day, her sister placed a lunch box inside and ran her hand down the smooth side. “What happened to the pocket?” she asked. Nora fastened the bag for her. “I’ll add one to the next bag.”",
-    "storyBodyZh": "周荃把给妹妹做饭袋的两片帆布叠在一起，准备缝袋底。她踩下踏板，针一路穿过帆布。她松开踏板，一看，两片布仍能轻易分开，只留下了一排小孔。\n\n老师掀开针板下的小盖子。周荃探过头去。平常这里坐着一个绕满线的小轴，今天那个圆槽是空的。上面那根线跟着针走了半天，也没有底线能把它扣住。\n\n过去练习时，她负责量尺寸、裁布和控制走线，同桌的小越每次都先把底线绕在线轴上，装进机器，再把线头引上来。周荃接手时，机器已经能缝，她从没独自做过这一步。\n\n老师让她在碎布上先试一针。墙上的钟离关门只剩一个小时。周荃收起原本要加在外侧的小口袋，拿几块碎布练习装这个小线轴，也就是梭芯。第一次，底线拉不出来；第二次，两根线在布背面挤成一团。重新装过以后，她终于缝出一排正反两面都连贯的针脚。\n\n她换回饭袋，从空机开始重新穿线。底边缝完后，她用双手向两侧拉了拉，两片帆布没有再分开。第二天，妹妹把饭盒放进袋里，摸了摸空着的外侧：“口袋呢？”周荃替她扣好袋口：“下一只再加。”",
-    "explanation": "A complete skill often depends on small prerequisite actions that are easy to overlook. Nora already knew how to cut fabric and guide it through the machine, but she could not sew independently until she learned how to fit the bobbin and bring up the lower thread.",
-    "explanationZh": "完整技能里常藏着不起眼的前置动作。周荃原本会裁布和控制走线，却缺少安装梭芯并带出底线这一步，补上后才真正完成了独立缝合。"
+    "storyBody": "My little sister was halfway through a drawing of the lighthouse when she came to find me. “Is there a door on the side that faces the sea, too?”\n\n“I’ll have a look for you tomorrow.”\n\nIt was going to be my first time sailing round the lighthouse on my own. Before I set out, our instructor held up my chart for the whole class to see. I’d marked the shallows, every turn, even which rocks would disappear at high tide.\n\nLess than half an hour later he had that chart spread out again. “Show me how far you got, Ji Heng.”\n\nI put a finger on the chart, barely a finger’s width from the dock. At the red buoy a crosswind had filled the sail. The knot I’d tied on my own was wet now, and as soon as the rope came under strain, it started to slip. I was drifting towards the very shallows I’d drawn. I still had room to turn back. I made it to the dock, thoroughly embarrassed.\n\nI dug out my knot card. Three ticks in the box marked “Pass”, all in his handwriting. Back on the boat he took the same wet rope, tied it to the same cleat and gave it a good hard tug. It held. I tried twice. Both times the end crept out.\n\n“Where did you earn those three ticks?” he asked.\n\nSitting in a classroom, with the same piece of dry rope three times in a row. Out on the water, I’d always had my nose in the chart. My partner took care of the ropes. This was the first time I’d had to tie that knot aboard.\n\nThat spring, while everyone else made plans, I spent four weeks on the dock. Wet rope, dry rope, a pull from a different angle. Then all over again in thick gloves.\n\nOn my second try I took in some of the sail well before the red buoy. The knot held. I made it round the lighthouse and back in one piece. I’d passed.\n\nI wrapped my old card round the rolled-up chart and tied the lot with a bit of rope. It took my sister ages to undo it.\n\n“Well? Was there a door?”\n\nOh, no. I’d been watching the knot.",
+    "storyBodyZh": "妹妹画灯塔，画到一半，跑来问我：“朝着海的那一面也有门吗？”\n\n“明天哥替你绕过去看。”\n\n第二天是我第一次单独驾帆船去绕灯塔。出发前教练举着我的航线图给全班看。哪儿有浅滩，什么时候转向，连潮水涨起来能淹掉哪块石头，我都标得清清楚楚。\n\n不到半个钟头，教练又把那张图摊开了。“季衡，你指给我看看，到哪儿了？”\n\n我伸出手指，在离码头不到一指宽的地方停了下来。刚到红浮标，一阵横风把帆扯得鼓起来，我独自出航时系的那个结，浸了水，一吃力就往外滑。船开始朝我亲手画的那片浅滩偏过去。幸好还隔着一段水面，来得及掉头。我灰溜溜地回了码头。\n\n我把打结那张小卡翻出来。“打结合格”那一栏，三个对勾都是教练亲手打的。回到船上，他用那根湿绳在原来的缆桩上打了个结，使劲一拉，纹丝不动。换我来，连试两回，绳头都往外溜。\n\n“这三个对勾，是在哪儿打的？”他问。\n\n那天我坐在教室里，拿同一根干绳打了三回。后来两个人一起出航，我忙着看图，绳子一直归搭档管。这是我头一次得自己在船上打那个结。\n\n那年春天，全班都在约着去哪儿玩，我留在码头跟绳子过了四个星期。干的、湿的，换着方向拉，后来还得戴着厚手套来一遍。补考那天，没到红浮标我就先收小了帆。绳结稳稳当当。我绕过灯塔，平安回来，总算考过了。\n\n我把小卡裹在卷好的航线图外头，用一截绳子扎好。妹妹接过去，拆了半天。\n\n“哥，门呢？”\n\n糟了。我光顾着看那个结了。",
+    "explanation": "Some skills depend on others. Ji Heng could read a chart, but sailing alone also called for a knot that held under load on a wet rope. The pattern of what you need to be able to do first is called a prerequisite structure.",
+    "explanationZh": "一件复杂的事，往往得靠几样本领一起做成。季衡早就会看图，独自出航时还得能把湿绳系牢。像这样，先得会什么、才能接着做什么，叫先备知识结构。"
   },
   {
     "id": "0011-mastery-learning",
@@ -257,33 +264,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0011",
     "fieldTitle": "Basic programmes and qualifications",
     "fieldTitleZh": "基础课程与资格",
-    "title": "When the Timer Rang",
-    "titleZh": "计时器响了",
-    "summary": "The timer goes off as it always did. In a new bakery, Kate has to work out when the dough and butter are actually ready.",
-    "summaryZh": "计时器和从前一样响，第一盘点心却漏了油。罗茵得在新厨房重新判断什么时候能擀。",
+    "title": "Don’t Write That Down",
+    "titleZh": "姐，别记了",
+    "summary": "On my first morning working for my sister, I had a very awkward phone call to make to the café across the street.",
+    "summaryZh": "第一天给姐姐的面包房帮忙，我就得给对街的咖啡馆打个很难开口的电话。",
     "storyParagraphs": [
-      "On Kate’s first day at a new bakery, she needed to prepare two trays of laminated pastries before opening time. As usual, she chilled the dough wrapped around the butter for twenty minutes. Once the first tray went into the oven, however, butter leaked from the edges onto the baking tray, and the thin layers did not separate as they normally did.",
-      "Back at the bench for the second tray, Kate pushed up her sleeves. She could feel the heat of the oven on her bare arms. At her old bakery the rolling bench stood in a cool prep room. The dough had felt firmer there even before she put it in the fridge.",
-      "A second portion from the same batch remained. After twenty minutes of chilling, Kate pulled its tray partway out from the middle shelf of the fridge. She gently lifted one corner of the dough. The outside had cooled, but the butter visible at the edge still shifted beneath her finger and left a soft bulge.",
-      "She did not return the tray to the workbench. She pushed it back onto the middle shelf of the fridge and closed the door. When the bakery opened, the top display shelf remained empty because of the delay. After waiting longer, Kate pulled the tray to the cabinet door again. This time, the dough and the butter inside bent together. The butter neither slid towards the edge nor felt so hard that it forced cracks into the dough.",
-      "When the second tray came out, Kate broke a pastry in half. The thin layers had opened up. The shop assistant straightened the price card in the empty space and Kate lined up the warm pastries behind it.",
-      "The next day, the timer rang again after twenty minutes. Kate silenced it, opened the fridge and pulled the tray towards the door to examine it. The butter was still shifting at the edge, so she pushed the tray back onto the middle shelf and closed the door again."
+      "It took my sister three months to talk me into leaving my hotel job to make croissants at her new bakery. I told her I had the pastry chef’s secret on my phone. She leaned over to look. All she saw was a timer set for twenty minutes.",
+      "“I’m paying you for this?”",
+      "That first morning, I had my doubts too. Thirty-six croissants sat in a puddle of butter. I tore one open. The layers were stuck together.",
+      "“You can call the café and tell them we’re going to be late,” my sister said. Only yesterday I’d promised them the whole order before opening time.",
+      "I was about to ask if she’d skimped on the butter when the timer went off. The next batch had been in the fridge for twenty minutes. I opened the fridge. The milkman squeezed past me again, asking for room. He’d had that door open several times already.",
+      "At the hotel I’d had a lovely cool room just for rolling pastry. Here, if I turned round too fast, I could catch my elbow on the oven.",
+      "I remembered how the chef always lifted a corner of the dough and bent it a little. At the hotel, after twenty minutes, the dough and butter would bend together. I tried it now. The dough was quite firm, but the butter bulged out at the edge.",
+      "I slid the tray back in and called the café. “Don’t clear too much space on the counter. The first delivery’s going to be… one small box.”",
+      "When the two finally bent together I took out a small portion to roll and left the rest in the fridge. I split open a croissant from that first little batch. There they were, those fine, separate layers. The rest of the order went over after opening time.",
+      "Next morning, twenty minutes in, I lifted a corner. Butter still a bit soft. Seven minutes later it felt just right.",
+      "My sister got out her phone. “Let me get this down. Twenty-seven.”",
+      "I put her phone aside and slipped her hand under a corner of the dough.",
+      "“Here. Let me show you the secret.”"
     ],
     "storyParagraphsZh": [
-      "罗茵换到新面包房的第一天，要在开门前做出两盘起酥点心。她照旧把包好黄油的面团冷藏二十分钟，可第一盘进炉后，黄油从边缘渗到烤盘上，薄层也没有像往常那样分开。",
-      "她回来准备第二盘，挽起袖子。手臂一靠近长台，就觉出烤炉的热气。在旧店，擀面台设在凉快的准备间，面团放进冷柜前摸起来就比今天硬挺。",
-      "同一批面团还剩下第二份。冷藏二十分钟后，罗茵把托盘从冷柜中层拉到门边，轻轻抬起面团的一角。外面的面团已经变凉，边缘露出的黄油却仍会随着手指挤动，留下一道柔软的鼓痕。",
-      "她没有把托盘放回工作台，而是重新推到冷柜中层，关上柜门。开门营业时，展示架最上面因此空了一格。又等了一阵，她再次把托盘拉到门边：这回面团弯起时，里面的黄油跟着一起弯，没有从边缘滑动，也没有硬得顶出裂纹。",
-      "第二盘出炉，罗茵掰开一只点心。里头的薄层分开了。店员伸手把空格里的价签扶正，她把还温热的点心一只只排进去。",
-      "第二天，计时器又在二十分钟时响起。罗茵关掉铃声，打开冷柜，把托盘拉到门边看了看；黄油仍会在边缘滑动，她便把托盘推回中层，再次关上柜门。"
+      "我姐开面包房，花了三个月才说动我从酒店辞职，来给她做羊角包。我告诉她，酒店的师傅有个秘方，写在我手机里。她凑过来看，屏幕上只有一个二十分钟的倒计时。",
+      "“这也值得我请你？”",
+      "头天早晨，我也觉得她亏了。第一盘三十六只羊角包，底下汪着一摊黄油。掰开一只，里面的薄层全粘住了。",
+      "“你给对街咖啡馆打个电话吧，咱们怕是要迟了。”姐姐说。昨天我还拍着胸脯跟人家说，开门以前，保证送到。",
+      "我正想问她是不是买了便宜黄油，第二份面团在冷柜里也放满了二十分钟。闹铃响了。我拉开冷柜，送牛奶的小伙子又挤进来，喊我让让。他这一早晨已经开了好几次柜门。",
+      "酒店里有个凉丝丝的房间专门给我擀面。姐姐这儿，我一转身，胳膊肘都能碰到烤炉。",
+      "我忽然想起师傅每次从冷柜里取出面团，都要拎起一角，弯一弯。在酒店，二十分钟一到，面皮和黄油总是一起弯下去。我也试了试。面皮还挺结实，黄油却一下子从边上鼓出来。",
+      "我把面团推了回去，给对街打电话：“您先别把架子腾那么大，头一趟……就一小盒。”",
+      "等两样东西能一块儿弯了，我才取一小块出来擀，其余的留在冷柜里。头一小炉烤好，掰开一只，薄薄的一层层又回来了。剩下的过了开门时间才送到。",
+      "第二天，二十分钟到了，我掀起一角，黄油还有点软。又等了七分钟，才刚刚好。",
+      "姐姐拿出手机：“我记一下，二十七。”",
+      "我把她的手机搁到一边，拉着她的手托住面团的一角。",
+      "“来，秘方在这儿。”"
     ],
     "conceptName": "Transfer of Learning",
     "conceptNameZh": "学习迁移",
     "explanationParagraphs": [
-      "At the old shop, twenty minutes usually left the butter and dough supple enough to bend together. Knowing which feel to look for in the new kitchen is transfer of learning. The leaky tray alone couldn’t tell Kate the cause. Feeling the second portion gave her a reason to chill it a little longer."
+      "Using what you learned in one setting to help you in another is called transfer of learning. At the hotel, twenty minutes usually gave the butter and dough a similar feel. In the new kitchen, the chef’s way of bending a corner travelled better than the number."
     ],
     "explanationParagraphsZh": [
-      "在旧店，二十分钟后黄油和面团差不多一样软，擀开时能一起弯。罗茵把这个判断带到了新店，这就是学习迁移。看到第一盘漏油，她还不能断定原因；摸过第二份面团，她才有理由让它再冷藏一会儿。"
+      "把在一个地方学到的本领用到新地方，叫学习迁移。酒店的二十分钟到了，面皮和黄油通常正好能一起弯。换了厨房，师傅掀起面团一角的那个动作，比钟上的数字更管用。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -294,52 +315,44 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "Carry a judgment to a new setting and check it against the conditions there.",
-      "diagramTitle": "The timer stays, but the kitchen changes the judgment",
+      "intro": "One sister reached for her phone. The other guided her hand under the dough.",
+      "diagramTitle": "Same hands, different kitchens",
       "diagramSteps": [
-        "Bring the old timing into the new kitchen",
-        "Notice what changed",
-        "Check for the familiar feel",
-        "Adapt to what the test shows",
-        "Check the actual state next time"
+        "At the hotel",
+        "In the small bakery",
+        "Another morning"
       ],
       "diagramStepNotes": [
-        "She still chills the dough for twenty minutes. The first tray leaks butter and the layers do not separate.",
-        "The new worktop is near the oven, and the dough starts out softer.",
-        "The outside is cool, but the butter at the edge still shifts when pressed.",
-        "She returns the tray to the fridge until the dough and butter bend together.",
-        "The second tray has layers. The next day, the alarm still prompts an inspection."
+        "In the cool prep room, the timer and the feel of the dough usually agreed.",
+        "When the timer rang, the dough felt firm but the butter bulged at the edge.",
+        "It took seven more minutes that day before the two bent together."
       ],
       "mapping": [
-        "Notice what changed → The new worktop is near the oven, and the dough starts out softer.",
-        "Adapt to what the test shows → She returns the tray to the fridge until the dough and butter bend together."
+        "At the hotel → In the cool prep room, the timer and the feel of the dough usually agreed.",
+        "Another morning → It took seven more minutes that day before the two bent together."
       ],
-      "boundary": "The first tray alone cannot identify the cause of the leak. The useful knowledge is how to recognise readiness. Twenty minutes came from the old setting.",
-      "reflection": "You move a plant to a sunnier window. What part of your old three-day watering routine is worth transferring?"
+      "boundary": "Several things could have made the first batch leak. Seven extra minutes was a choice for one morning.",
+      "reflection": "You move a plant you used to water weekly to a sunnier balcony. How would you decide when to water it?"
     },
     "moduleZh": {
-      "intro": "把学到的判断带到新环境，再用现在的条件检验它。",
-      "diagramTitle": "铃照响，判断跟着厨房变",
+      "intro": "姐姐想记下一个时间。妹妹却把她的手放到了面团底下。",
+      "diagramTitle": "同一双手，两间厨房",
       "diagramSteps": [
-        "旧时间带到新厨房",
-        "留意不同的条件",
-        "按熟悉的手感检查",
-        "按结果改做法",
-        "下一次仍看实际状态"
+        "在酒店",
+        "换到小店",
+        "再试一回"
       ],
       "diagramStepNotes": [
-        "罗茵仍冷藏二十分钟。第一盘却漏了油，薄层没有分开。",
-        "新台面挨着烤炉，进冷柜前的面团比旧店软。",
-        "二十分钟后外层变凉，边缘的黄油却仍会被挤动。",
-        "她把托盘推回冷柜，等黄油和面团能一起弯再用。",
-        "第二盘出了层次。次日铃响，她也先检查再决定。"
+        "凉快的准备间里，二十分钟和合适的手感经常同时出现。",
+        "闹铃响了，面皮还结实，黄油却一挤就鼓出来。",
+        "第二天又多等了七分钟。决定动手的是两样东西弯起来的样子。"
       ],
       "mapping": [
-        "留意不同的条件 → 新台面挨着烤炉，进冷柜前的面团比旧店软。",
-        "按结果改做法 → 她把托盘推回冷柜，等黄油和面团能一起弯再用。"
+        "在酒店 → 凉快的准备间里，二十分钟和合适的手感经常同时出现。",
+        "再试一回 → 第二天又多等了七分钟。决定动手的是两样东西弯起来的样子。"
       ],
-      "boundary": "第一盘的结果本身无法验证漏油的唯一原因。可带走的是检验手感和适应条件的判断，二十分钟属于旧环境下的经验。",
-      "reflection": "把一盆植物搬到窗边后，原来每三天浇一次的经验里，哪一部分值得带过去？"
+      "boundary": "头一盘漏油可能有好几个原因。多等七分钟也只是那天的选择。",
+      "reflection": "换了个日照更长的阳台，原来每周浇一次水的花，你会怎么判断该不该浇？"
     },
     "references": [
       {
@@ -362,10 +375,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "collection": "field-core-fables",
-    "storyBody": "On Kate’s first day at a new bakery, she needed to prepare two trays of laminated pastries before opening time. As usual, she chilled the dough wrapped around the butter for twenty minutes. Once the first tray went into the oven, however, butter leaked from the edges onto the baking tray, and the thin layers did not separate as they normally did.\n\nBack at the bench for the second tray, Kate pushed up her sleeves. She could feel the heat of the oven on her bare arms. At her old bakery the rolling bench stood in a cool prep room. The dough had felt firmer there even before she put it in the fridge.\n\nA second portion from the same batch remained. After twenty minutes of chilling, Kate pulled its tray partway out from the middle shelf of the fridge. She gently lifted one corner of the dough. The outside had cooled, but the butter visible at the edge still shifted beneath her finger and left a soft bulge.\n\nShe did not return the tray to the workbench. She pushed it back onto the middle shelf of the fridge and closed the door. When the bakery opened, the top display shelf remained empty because of the delay. After waiting longer, Kate pulled the tray to the cabinet door again. This time, the dough and the butter inside bent together. The butter neither slid towards the edge nor felt so hard that it forced cracks into the dough.\n\nWhen the second tray came out, Kate broke a pastry in half. The thin layers had opened up. The shop assistant straightened the price card in the empty space and Kate lined up the warm pastries behind it.\n\nThe next day, the timer rang again after twenty minutes. Kate silenced it, opened the fridge and pulled the tray towards the door to examine it. The butter was still shifting at the edge, so she pushed the tray back onto the middle shelf and closed the door again.",
-    "storyBodyZh": "罗茵换到新面包房的第一天，要在开门前做出两盘起酥点心。她照旧把包好黄油的面团冷藏二十分钟，可第一盘进炉后，黄油从边缘渗到烤盘上，薄层也没有像往常那样分开。\n\n她回来准备第二盘，挽起袖子。手臂一靠近长台，就觉出烤炉的热气。在旧店，擀面台设在凉快的准备间，面团放进冷柜前摸起来就比今天硬挺。\n\n同一批面团还剩下第二份。冷藏二十分钟后，罗茵把托盘从冷柜中层拉到门边，轻轻抬起面团的一角。外面的面团已经变凉，边缘露出的黄油却仍会随着手指挤动，留下一道柔软的鼓痕。\n\n她没有把托盘放回工作台，而是重新推到冷柜中层，关上柜门。开门营业时，展示架最上面因此空了一格。又等了一阵，她再次把托盘拉到门边：这回面团弯起时，里面的黄油跟着一起弯，没有从边缘滑动，也没有硬得顶出裂纹。\n\n第二盘出炉，罗茵掰开一只点心。里头的薄层分开了。店员伸手把空格里的价签扶正，她把还温热的点心一只只排进去。\n\n第二天，计时器又在二十分钟时响起。罗茵关掉铃声，打开冷柜，把托盘拉到门边看了看；黄油仍会在边缘滑动，她便把托盘推回中层，再次关上柜门。",
-    "explanation": "At the old shop, twenty minutes usually left the butter and dough supple enough to bend together. Knowing which feel to look for in the new kitchen is transfer of learning. The leaky tray alone couldn’t tell Kate the cause. Feeling the second portion gave her a reason to chill it a little longer.",
-    "explanationZh": "在旧店，二十分钟后黄油和面团差不多一样软，擀开时能一起弯。罗茵把这个判断带到了新店，这就是学习迁移。看到第一盘漏油，她还不能断定原因；摸过第二份面团，她才有理由让它再冷藏一会儿。"
+    "storyBody": "It took my sister three months to talk me into leaving my hotel job to make croissants at her new bakery. I told her I had the pastry chef’s secret on my phone. She leaned over to look. All she saw was a timer set for twenty minutes.\n\n“I’m paying you for this?”\n\nThat first morning, I had my doubts too. Thirty-six croissants sat in a puddle of butter. I tore one open. The layers were stuck together.\n\n“You can call the café and tell them we’re going to be late,” my sister said. Only yesterday I’d promised them the whole order before opening time.\n\nI was about to ask if she’d skimped on the butter when the timer went off. The next batch had been in the fridge for twenty minutes. I opened the fridge. The milkman squeezed past me again, asking for room. He’d had that door open several times already.\n\nAt the hotel I’d had a lovely cool room just for rolling pastry. Here, if I turned round too fast, I could catch my elbow on the oven.\n\nI remembered how the chef always lifted a corner of the dough and bent it a little. At the hotel, after twenty minutes, the dough and butter would bend together. I tried it now. The dough was quite firm, but the butter bulged out at the edge.\n\nI slid the tray back in and called the café. “Don’t clear too much space on the counter. The first delivery’s going to be… one small box.”\n\nWhen the two finally bent together I took out a small portion to roll and left the rest in the fridge. I split open a croissant from that first little batch. There they were, those fine, separate layers. The rest of the order went over after opening time.\n\nNext morning, twenty minutes in, I lifted a corner. Butter still a bit soft. Seven minutes later it felt just right.\n\nMy sister got out her phone. “Let me get this down. Twenty-seven.”\n\nI put her phone aside and slipped her hand under a corner of the dough.\n\n“Here. Let me show you the secret.”",
+    "storyBodyZh": "我姐开面包房，花了三个月才说动我从酒店辞职，来给她做羊角包。我告诉她，酒店的师傅有个秘方，写在我手机里。她凑过来看，屏幕上只有一个二十分钟的倒计时。\n\n“这也值得我请你？”\n\n头天早晨，我也觉得她亏了。第一盘三十六只羊角包，底下汪着一摊黄油。掰开一只，里面的薄层全粘住了。\n\n“你给对街咖啡馆打个电话吧，咱们怕是要迟了。”姐姐说。昨天我还拍着胸脯跟人家说，开门以前，保证送到。\n\n我正想问她是不是买了便宜黄油，第二份面团在冷柜里也放满了二十分钟。闹铃响了。我拉开冷柜，送牛奶的小伙子又挤进来，喊我让让。他这一早晨已经开了好几次柜门。\n\n酒店里有个凉丝丝的房间专门给我擀面。姐姐这儿，我一转身，胳膊肘都能碰到烤炉。\n\n我忽然想起师傅每次从冷柜里取出面团，都要拎起一角，弯一弯。在酒店，二十分钟一到，面皮和黄油总是一起弯下去。我也试了试。面皮还挺结实，黄油却一下子从边上鼓出来。\n\n我把面团推了回去，给对街打电话：“您先别把架子腾那么大，头一趟……就一小盒。”\n\n等两样东西能一块儿弯了，我才取一小块出来擀，其余的留在冷柜里。头一小炉烤好，掰开一只，薄薄的一层层又回来了。剩下的过了开门时间才送到。\n\n第二天，二十分钟到了，我掀起一角，黄油还有点软。又等了七分钟，才刚刚好。\n\n姐姐拿出手机：“我记一下，二十七。”\n\n我把她的手机搁到一边，拉着她的手托住面团的一角。\n\n“来，秘方在这儿。”",
+    "explanation": "Using what you learned in one setting to help you in another is called transfer of learning. At the hotel, twenty minutes usually gave the butter and dough a similar feel. In the new kitchen, the chef’s way of bending a corner travelled better than the number.",
+    "explanationZh": "把在一个地方学到的本领用到新地方，叫学习迁移。酒店的二十分钟到了，面皮和黄油通常正好能一起弯。换了厨房，师傅掀起面团一角的那个动作，比钟上的数字更管用。"
   },
   {
     "id": "0021-orthographic-mapping",
@@ -3104,99 +3117,91 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0211",
     "fieldTitle": "Audio-visual techniques and media production",
     "fieldTitleZh": "视听技术与媒体制作",
-    "title": "Bag Twenty-Seven",
-    "titleZh": "二十七号袋",
-    "summary": "The shop is already locked, then the clerk opens it again. Alex has to let viewers see two matching numbers sooner.",
-    "summaryZh": "门已经打烊落锁，短片里的店员却又去开门。阿澈得让观众早一点看清两个二十七。",
+    "title": "Roll Your Eyes Again",
+    "titleZh": "再翻一次白眼",
+    "summary": "My sister agreed to be in my forty-second film. She had one small request.",
+    "summaryZh": "姐姐答应客串四十秒的短片，只提了一个小小的要求。",
     "storyParagraphs": [
-      "“She just locked it. Why’s she opening it again?”",
-      "The film club had just finished watching the short. It had no dialogue. Alex turned his chair. “The bag’s for the courier. You see her hand it over later.”",
-      "“I got it when I saw the bag. The door was already open by then.”",
-      "Alex dragged the video back and watched it again. On screen, Maya flipped the sign to CLOSED and locked the door. The second hand of the wall clock ticked on. Maya glanced outside, turned back and unlocked the door. Only then did the bag marked 27 appear on the counter.",
-      "The film was due at six. There was no time to shoot anything else. Alex scrolled through the footage and found the courier’s phone among the thumbnails. The camera was inside the shop. Outside the glass door, the courier held up his phone. It read “Pickup 27”. Alex had left that shot out of the first cut.",
-      "He moved the shot of the bag ahead of the unlocking and cut straight to the phone. Then came the same close-up he’d used before. Maya looked outside, her mouth still.",
-      "Alex asked a student who’d just walked in to watch. He said nothing about the plot. “I got twenty-seven from the bag,” the student said. “The phone was gone before I could read it.”",
-      "Alex went back to the original phone footage. The courier had held the phone still long enough for the number to sit on screen. But the film was already at the time limit. If this shot stayed longer, something else had to go.",
-      "His cursor hovered over the clock. It was his favourite shot in the film. The second hand moved in little jerks. It made the shop feel as if it had finally gone quiet. He cut the clock shot shorter. Now “Pickup 27” could stay on screen long enough to read.",
-      "Another student arrived who hadn’t seen the film. Alex handed her the headphones without telling her the plot. This time, “Pickup 27” came right after the 27 on the bag. There was that same look from Maya. Then she turned and unlocked the door. As the screen went dark, she took the headphones off.",
-      "“The bag and the phone both said twenty-seven. She opened the door to give him that bag.”",
-      "“She looks a bit fed up,” the student added. “Maybe she wants to go home.”",
-      "Someone beside her leaned in to study the frozen close-up. “I thought she was checking the number.”",
-      "Alex looked at the corner of his screen. It was 5:58. He clicked submit. Behind him, the others were still talking about the look on Maya’s face."
+      "My sister runs a bakery. Before she agreed to play herself in my film, she made me promise to make her look friendly. Her regulars would be watching.",
+      "The first time I showed it at film club, everybody loved her eye roll.",
+      "“What eye roll?” she said.",
+      "On screen, she flipped the sign to CLOSED and locked up. The second hand on the wall clock ticked away. A delivery rider stood outside. She glanced up at him, turned back and unlocked the door.",
+      "“Guy wants bread after closing? I'd be annoyed too,” someone said.",
+      "“He's here for order twenty-seven!” My sister dragged the slider forward to the numbered paper bag on the counter. “See?”",
+      "Everybody smiled politely. I was the only one in the club who knew the rider had held up his phone. I'd made him do it a dozen times because of the glare on the glass. And then I'd left the whole thing out.",
+      "I recut it. First the bag on the counter, then the rider's phone behind the glass. My sister looks up and turns the key. I found someone who hadn't seen it yet. “What's he showing her?” he asked.",
+      "Forty seconds was the limit. It hurt to cut even a second of that lovely ticking clock, but I needed the time to let PICKUP 27 linger on the screen.",
+      "Two more people came in. Both got it. Twenty-seven on the bag, twenty-seven on the phone. She was letting him in to pick up the order.",
+      "“Your sister looks exhausted, though.”",
+      "“I think she's checking the numbers.”",
+      "On the way home my sister asked which take of her looking up I'd ended up using.",
+      "“The one where you rolled your eyes.”"
     ],
     "storyParagraphsZh": [
-      "“都锁了，怎么又开？”",
-      "电影社里，那段没对白的短片刚放完。阿澈转过椅子：“那个袋子是给骑手的。后面有拍到。”",
-      "“看见袋子就懂了。可那会儿门早开了。”",
-      "阿澈拖回去看了一遍。画面里，小岚翻过“打烊”的牌子，落了锁。墙上的秒针走了一格又一格。小岚朝门外看一眼，回头开锁。到了这儿，柜台上那个写着 27 的袋子才第一次出现。",
-      "离六点交片只剩一会儿，来不及再拍。阿澈翻了几页素材，在一排缩略图里找到骑手的手机。镜头从店里拍出去，骑手把手机举在玻璃门外。亮起的屏上写着“取餐 27”。这段他拍了，第一版却没放进去。",
-      "他把柜台上的袋子剪到开锁前，紧接上手机。小岚的脸还是原来那一段。她往外看，嘴角没动。",
-      "阿澈请刚进门的同学看了一遍，没提剧情。那人说：“我看清袋子是二十七号。手机上写的什么，一闪就没了。”",
-      "阿澈把手机那段原片往后拖。骑手举着手机没动，数字能稳稳地留在屏上。可片子已经到了限长，再留这一段，就得从别处减。",
-      "他的鼠标停在墙钟那一格。整部片子他最喜欢这一处，秒针一顿一顿的，像店里终于静下来。他把片中那段钟剪短，留出的时间刚好够看清手机上的字。",
-      "又来了一位没看过片子的同学，阿澈把耳机递给她，一句没介绍。这次，袋上的 27 刚过去，手机上的“取餐 27”就出现了。还是那一眼。小岚回身拧开锁。片尾画面一暗，她就把耳机摘下来。",
-      "“袋子和手机都是二十七。她回去开门，是给人拿那袋东西。”",
-      "“我觉得她挺烦的，想下班了。”她又说。",
-      "旁边的同学凑过去看那张定格的脸：“我倒觉得她是在看号码。”",
-      "阿澈看了眼电脑右上角，五点五十八分。他点了提交。身后两个人还在聊小岚那一眼。"
+      "我姐开面包店。答应在我的短片里演自己之前，她再三叮嘱，拍得亲切点，店里的熟客都会看。",
+      "第一次放给电影社的同学看，大家都夸她白眼翻得好。",
+      "“我什么时候翻白眼了？”她问。",
+      "片里她翻过打烊的牌子，锁门。墙上的秒针走了好几格。门外站着个骑手，她抬眼看他，转身又去开锁。",
+      "“人家都关店了，他还来买面包，换我也烦。”同学说。",
+      "“他是来拿二十七号的呀。”我姐把进度条往后拖，指着柜台上印着号码的纸袋，“看！”",
+      "大家一脸客气。电影社里只有我一个人知道，那个骑手在门口还举过手机。当时玻璃反光，我让他来来回回举了十几次，最后居然没把这段剪进去。",
+      "我重新排了一下。先看柜台上的纸袋，再看骑手隔着玻璃举起的手机。姐姐抬眼，开锁。给没见过这片子的人一看，他说：“他给她看了个什么？”",
+      "四十秒，一秒都不能超。我忍痛剪短墙上那根拍得特别漂亮的秒针，让手机上的“取餐 27”多停了一会儿。",
+      "又来了两个同学。看完都说，袋子上是二十七，手机上也是，开门让骑手取餐呗。",
+      "“不过你姐好像累坏了。”",
+      "“她在对号码吧？”",
+      "回家路上我姐问，刚才那一眼，后来换的是第几条？",
+      "“就你翻白眼那条。”"
     ],
     "conceptName": "Montage",
     "conceptNameZh": "蒙太奇",
     "explanationParagraphs": [
-      "Alex put the bag number and the pickup screen next to each other before the door opened. When Maya reached for the lock, viewers could already connect the courier with the bag. In the broad sense, montage uses the choice, order and length of shots to build meaning between images. The same close-up can still leave viewers with different ideas about how Maya feels."
+      "Montage lets viewers infer relationships between shots. Showing the bag and then holding on the phone long enough to read its number lets viewers make the match before the door opens."
     ],
     "explanationParagraphsZh": [
-      "阿澈把袋号和取餐号并排剪进开锁之前。观众看到同一个数字，就能在小岚打开门时把骑手和那只袋子联系起来。广义的蒙太奇指通过镜头的组合、顺序和时长，让观众从不同画面之间读出关系。同一张脸仍容得下不同的心情猜测。"
+      "蒙太奇能让观众从镜头之间读出关系。纸袋和手机上的号码先后出现，第二个号码又停得够久，观众才有机会在开锁之前把它们对上。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "观众在什么时候看清两样东西的关系，会影响他怎样理解接下来的动作。",
-      "diagramTitle": "开门之前，先让观众看到两个二十七",
+      "intro": "同一眼神，接在什么后面？",
+      "diagramTitle": "面包店门口的四十秒",
       "diagramSteps": [
-        "动作已经发生，观众才看到袋子",
-        "找一段拍过却没剪进去的画面",
-        "把袋号和取餐号放在行动之前",
-        "让画面停到有人读得清",
-        "用另一位观众核对剪辑效果"
+        "先锁门",
+        "对号码",
+        "再开锁"
       ],
       "diagramStepNotes": [
-        "看初剪的人懂了袋子给谁，却来不及用它解释为什么开门。",
-        "阿澈在素材里找到玻璃门外的手机屏幕。",
-        "观众在同一段里看见袋子上的 27 和手机上的取餐 27。",
-        "第二次试看片只看清袋号，阿澈剪短喜欢的墙钟，让出手机读数时间。",
-        "她把两个号码连在一起，认出开门的原因；脸上的心情仍有两种读法。"
+        "只见骑手站在门外，观众猜他来晚了。",
+        "柜台的袋子和门外的手机先后亮出同一个号码。",
+        "看得清两个号码，才有取餐的线索。"
       ],
       "mapping": [
-        "找一段拍过却没剪进去的画面 → 阿澈在素材里找到玻璃门外的手机屏幕。",
-        "让画面停到有人读得清 → 第二次试看片只看清袋号，阿澈剪短喜欢的墙钟，让出手机读数时间。"
+        "先锁门 → 只见骑手站在门外，观众猜他来晚了。",
+        "再开锁 → 看得清两个号码，才有取餐的线索。"
       ],
-      "boundary": "组合、顺序和时长能让观众看见事情之间的关系。同一面部表情经剪接重新读懂，仍不能证明人物的内心。",
-      "reflection": "观众晚一步才看清角色手里的钥匙。改剪时你会核对放在哪里、放多久？"
+      "boundary": "观众可以同意开门是为了交餐，仍然对姐姐的心情各有猜测。",
+      "reflection": "你拍到两个人隔窗挥手，怎样剪才不会让观众误会他们在互相告别？"
     },
     "module": {
-      "intro": "When viewers recognise the connection between two shots affects how they understand the action that follows.",
-      "diagramTitle": "Show both twenty-sevens before the door opens",
+      "intro": "What comes just before that glance?",
+      "diagramTitle": "Forty seconds at the bakery",
       "diagramSteps": [
-        "The bag appears after the action it explains",
-        "Find an existing piece of footage",
-        "Put the matching numbers before the action",
-        "Hold the shot long enough to read",
-        "Check the effect with a fresh viewer"
+        "Closing time",
+        "The match",
+        "The key turns"
       ],
       "diagramStepNotes": [
-        "The first viewer knows who the bag is for only after the door has opened.",
-        "Alex finds the rider’s phone outside the glass door in footage that hasn’t been used.",
-        "The viewer can see 27 on the bag and order 27 on the phone.",
-        "A test viewer misses the number on the phone. Alex trims the clock shot to give the phone more time.",
-        "She connects the two numbers and understands the reopening. Viewers still disagree about the character’s expression."
+        "A rider outside a locked door looks like a late customer.",
+        "Two shots show the same number on opposite sides of the glass.",
+        "A readable second number gives viewers a reason for a pickup."
       ],
       "mapping": [
-        "Find an existing piece of footage → Alex finds the rider’s phone outside the glass door in footage that hasn’t been used.",
-        "Hold the shot long enough to read → A test viewer misses the number on the phone. Alex trims the clock shot to give the phone more time."
+        "Closing time → A rider outside a locked door looks like a late customer.",
+        "The key turns → A readable second number gives viewers a reason for a pickup."
       ],
-      "boundary": "Shot combination, order and duration can make a relationship legible. Reading a face in a new context still does not establish what someone was thinking.",
-      "reflection": "Viewers see a character’s key too late. What would you check about where the shot goes and how long it stays?"
+      "boundary": "Viewers can agree on the pickup and still disagree about the baker’s mood.",
+      "reflection": "Two people wave through different windows. How might an edit accidentally make them look like they're saying goodbye to each other?"
     },
     "referencesZh": [
       {
@@ -3233,10 +3238,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "“She just locked it. Why’s she opening it again?”\n\nThe film club had just finished watching the short. It had no dialogue. Alex turned his chair. “The bag’s for the courier. You see her hand it over later.”\n\n“I got it when I saw the bag. The door was already open by then.”\n\nAlex dragged the video back and watched it again. On screen, Maya flipped the sign to CLOSED and locked the door. The second hand of the wall clock ticked on. Maya glanced outside, turned back and unlocked the door. Only then did the bag marked 27 appear on the counter.\n\nThe film was due at six. There was no time to shoot anything else. Alex scrolled through the footage and found the courier’s phone among the thumbnails. The camera was inside the shop. Outside the glass door, the courier held up his phone. It read “Pickup 27”. Alex had left that shot out of the first cut.\n\nHe moved the shot of the bag ahead of the unlocking and cut straight to the phone. Then came the same close-up he’d used before. Maya looked outside, her mouth still.\n\nAlex asked a student who’d just walked in to watch. He said nothing about the plot. “I got twenty-seven from the bag,” the student said. “The phone was gone before I could read it.”\n\nAlex went back to the original phone footage. The courier had held the phone still long enough for the number to sit on screen. But the film was already at the time limit. If this shot stayed longer, something else had to go.\n\nHis cursor hovered over the clock. It was his favourite shot in the film. The second hand moved in little jerks. It made the shop feel as if it had finally gone quiet. He cut the clock shot shorter. Now “Pickup 27” could stay on screen long enough to read.\n\nAnother student arrived who hadn’t seen the film. Alex handed her the headphones without telling her the plot. This time, “Pickup 27” came right after the 27 on the bag. There was that same look from Maya. Then she turned and unlocked the door. As the screen went dark, she took the headphones off.\n\n“The bag and the phone both said twenty-seven. She opened the door to give him that bag.”\n\n“She looks a bit fed up,” the student added. “Maybe she wants to go home.”\n\nSomeone beside her leaned in to study the frozen close-up. “I thought she was checking the number.”\n\nAlex looked at the corner of his screen. It was 5:58. He clicked submit. Behind him, the others were still talking about the look on Maya’s face.",
-    "storyBodyZh": "“都锁了，怎么又开？”\n\n电影社里，那段没对白的短片刚放完。阿澈转过椅子：“那个袋子是给骑手的。后面有拍到。”\n\n“看见袋子就懂了。可那会儿门早开了。”\n\n阿澈拖回去看了一遍。画面里，小岚翻过“打烊”的牌子，落了锁。墙上的秒针走了一格又一格。小岚朝门外看一眼，回头开锁。到了这儿，柜台上那个写着 27 的袋子才第一次出现。\n\n离六点交片只剩一会儿，来不及再拍。阿澈翻了几页素材，在一排缩略图里找到骑手的手机。镜头从店里拍出去，骑手把手机举在玻璃门外。亮起的屏上写着“取餐 27”。这段他拍了，第一版却没放进去。\n\n他把柜台上的袋子剪到开锁前，紧接上手机。小岚的脸还是原来那一段。她往外看，嘴角没动。\n\n阿澈请刚进门的同学看了一遍，没提剧情。那人说：“我看清袋子是二十七号。手机上写的什么，一闪就没了。”\n\n阿澈把手机那段原片往后拖。骑手举着手机没动，数字能稳稳地留在屏上。可片子已经到了限长，再留这一段，就得从别处减。\n\n他的鼠标停在墙钟那一格。整部片子他最喜欢这一处，秒针一顿一顿的，像店里终于静下来。他把片中那段钟剪短，留出的时间刚好够看清手机上的字。\n\n又来了一位没看过片子的同学，阿澈把耳机递给她，一句没介绍。这次，袋上的 27 刚过去，手机上的“取餐 27”就出现了。还是那一眼。小岚回身拧开锁。片尾画面一暗，她就把耳机摘下来。\n\n“袋子和手机都是二十七。她回去开门，是给人拿那袋东西。”\n\n“我觉得她挺烦的，想下班了。”她又说。\n\n旁边的同学凑过去看那张定格的脸：“我倒觉得她是在看号码。”\n\n阿澈看了眼电脑右上角，五点五十八分。他点了提交。身后两个人还在聊小岚那一眼。",
-    "explanation": "Alex put the bag number and the pickup screen next to each other before the door opened. When Maya reached for the lock, viewers could already connect the courier with the bag. In the broad sense, montage uses the choice, order and length of shots to build meaning between images. The same close-up can still leave viewers with different ideas about how Maya feels.",
-    "explanationZh": "阿澈把袋号和取餐号并排剪进开锁之前。观众看到同一个数字，就能在小岚打开门时把骑手和那只袋子联系起来。广义的蒙太奇指通过镜头的组合、顺序和时长，让观众从不同画面之间读出关系。同一张脸仍容得下不同的心情猜测。"
+    "storyBody": "My sister runs a bakery. Before she agreed to play herself in my film, she made me promise to make her look friendly. Her regulars would be watching.\n\nThe first time I showed it at film club, everybody loved her eye roll.\n\n“What eye roll?” she said.\n\nOn screen, she flipped the sign to CLOSED and locked up. The second hand on the wall clock ticked away. A delivery rider stood outside. She glanced up at him, turned back and unlocked the door.\n\n“Guy wants bread after closing? I'd be annoyed too,” someone said.\n\n“He's here for order twenty-seven!” My sister dragged the slider forward to the numbered paper bag on the counter. “See?”\n\nEverybody smiled politely. I was the only one in the club who knew the rider had held up his phone. I'd made him do it a dozen times because of the glare on the glass. And then I'd left the whole thing out.\n\nI recut it. First the bag on the counter, then the rider's phone behind the glass. My sister looks up and turns the key. I found someone who hadn't seen it yet. “What's he showing her?” he asked.\n\nForty seconds was the limit. It hurt to cut even a second of that lovely ticking clock, but I needed the time to let PICKUP 27 linger on the screen.\n\nTwo more people came in. Both got it. Twenty-seven on the bag, twenty-seven on the phone. She was letting him in to pick up the order.\n\n“Your sister looks exhausted, though.”\n\n“I think she's checking the numbers.”\n\nOn the way home my sister asked which take of her looking up I'd ended up using.\n\n“The one where you rolled your eyes.”",
+    "storyBodyZh": "我姐开面包店。答应在我的短片里演自己之前，她再三叮嘱，拍得亲切点，店里的熟客都会看。\n\n第一次放给电影社的同学看，大家都夸她白眼翻得好。\n\n“我什么时候翻白眼了？”她问。\n\n片里她翻过打烊的牌子，锁门。墙上的秒针走了好几格。门外站着个骑手，她抬眼看他，转身又去开锁。\n\n“人家都关店了，他还来买面包，换我也烦。”同学说。\n\n“他是来拿二十七号的呀。”我姐把进度条往后拖，指着柜台上印着号码的纸袋，“看！”\n\n大家一脸客气。电影社里只有我一个人知道，那个骑手在门口还举过手机。当时玻璃反光，我让他来来回回举了十几次，最后居然没把这段剪进去。\n\n我重新排了一下。先看柜台上的纸袋，再看骑手隔着玻璃举起的手机。姐姐抬眼，开锁。给没见过这片子的人一看，他说：“他给她看了个什么？”\n\n四十秒，一秒都不能超。我忍痛剪短墙上那根拍得特别漂亮的秒针，让手机上的“取餐 27”多停了一会儿。\n\n又来了两个同学。看完都说，袋子上是二十七，手机上也是，开门让骑手取餐呗。\n\n“不过你姐好像累坏了。”\n\n“她在对号码吧？”\n\n回家路上我姐问，刚才那一眼，后来换的是第几条？\n\n“就你翻白眼那条。”",
+    "explanation": "Montage lets viewers infer relationships between shots. Showing the bag and then holding on the phone long enough to read its number lets viewers make the match before the door opens.",
+    "explanationZh": "蒙太奇能让观众从镜头之间读出关系。纸袋和手机上的号码先后出现，第二个号码又停得够久，观众才有机会在开锁之前把它们对上。"
   },
   {
     "id": "0211-diegetic-sound",
@@ -3245,101 +3250,85 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0211",
     "fieldTitle": "Audio-visual techniques and media production",
     "fieldTitleZh": "视听技术与媒体制作",
-    "title": "Four Notes Around the Corner",
-    "titleZh": "街角之后的四个音",
-    "summary": "The character is already outside, but the piano still sounds close. Sophie gives the same four notes two different roles.",
-    "summaryZh": "人走到了街上，琴声还像在她耳边。宁佳把同一段四音录音放进了两个不同的位置。",
+    "title": "Who Wheeled the Piano Outside?",
+    "titleZh": "谁把钢琴推上街了",
+    "summary": "After watching our graduation film, Dad had a question about moving a piano.",
+    "summaryZh": "我爸看完毕业短片，想打听一下那架钢琴是怎么搬的。",
     "storyParagraphs": [
-      "“Is she wearing headphones?”",
-      "Sophie paused the video. Nora was frozen at the edge of the pavement, her ears uncovered.",
-      "“We didn’t shoot her with headphones.”",
-      "“But she’s already out on the street and the piano’s still right beside her.”",
-      "Sophie had until seven to send the mix to the editor. She went back to the rehearsal-room shot in their graduation film.",
-      "The shot showed the piano keys as someone played four notes in the rehearsal room. The film cut to the corridor, with Nora walking towards the closed rehearsal-room door. She stopped at the door. This close, she could make out the four notes a little better, though they were still muffled behind the door. She didn’t knock. She turned and walked towards the lobby.",
-      "Sophie let the film run. Nora stepped outside the theatre and the four notes were still clear. A few steps later, the theatre sign was out of view.",
-      "Daniel, the director, tapped four times on the desk. “I want to keep those notes. We just heard them in the rehearsal room. People will recognise them in the credits.”",
-      "“We can bring them back.” Sophie stopped the video just before the theatre’s street door swung shut. “Let’s hear the door first.”",
-      "She went back to the corridor. As Nora walked away from the closed rehearsal-room door, her footsteps covered the piano. She pushed open the street door and traffic rushed in. The street door clicked shut behind her. In this mix, the piano had faded out. A car went by and its sound faded. For the next few seconds, there was only street noise. Daniel rested his fingers on the desk. He didn’t tap.",
-      "Nora rounded the corner and the shot widened. Sophie put the same recording here. The street was still audible. Four clear notes carried into the credits. Nora was farther away now, and this time the piano stayed just as clear.",
-      "At 6:50, they asked someone who hadn’t seen the earlier cut to listen. When the credits ended, Sophie asked, “What did you hear in that bit?”",
-      "“At first it was behind the door. Those four notes after she turns the corner sound like the music for the ending.”",
-      "Daniel tapped four times on the desk. “Let the car go by first. That works.”",
-      "At 6:57, Sophie sent the sound file to the editor."
+      "I asked Dad to be the first to see our graduation film. I even had tissues ready. The goodbye that never quite happened had made our director cry. Dad had a question.",
+      "“Honey, did the pianist go out into the street with her?”",
+      "I did the sound. At the end, a girl walks past a rehearsal room in a theater. We see two hands play four notes on a piano. Cut to the girl. She leans toward the crack in the door. The same four notes sound a little muffled now. She listens, raises a hand to knock, then lets it fall.",
+      "She passes the box office, pushes through the outside door and crosses the road. Those four notes follow her, clear as a bell. The farther she goes, the more Dad wants to know if the piano's on wheels.",
+      "Our director wouldn't give up the music at the end. “Even when she's gone, I want to hear it one more time.”",
+      "I put on my headphones and gradually faded the piano down over the hallway scene.",
+      "As the girl walks away, the piano gets fainter through the wall. By the box office, the click of her heels on the tiles drowns it out. A bus pulls up outside. The theater door clicks shut.",
+      "The director reached for the pause button. “Wait for the bus to go,” I said.",
+      "The engine dies away. Just wind and tires at the crossing. She rounds the corner. The shot widens. I bring back the very same recording, four notes ringing clear. The light turns green and she walks out of frame with the crowd. The music stays through the credits.",
+      "“Who wrote the closing music?” Dad asked after the new cut. “Sounds a lot like that bit she heard at the door.”",
+      "He hummed the four notes to himself as he hunted for the remote."
     ],
     "storyParagraphsZh": [
-      "“她戴耳机了吗？”",
-      "宁佳按下暂停。屏幕上的小榆停在人行道边，耳朵露在外面。",
-      "“这场没拍耳机。”",
-      "“可她都走到街上了，琴还跟在旁边。”",
-      "七点前，宁佳得把混好的声音交给剪辑同学。她把毕业短片拖回排练室那一镜。",
-      "排练室里，镜头拍着琴键，有人弹了四个音。镜头切出去，小榆正沿走廊走过来。排练室的门关着。她走到门前停住，四个音比刚才容易听清一点，隔着门还是闷闷的。她没敲门，转身向大厅走去。",
-      "宁佳让画面继续。小榆走出剧场，四个音还是那么清楚。再走几步，连剧场的招牌都看不见了。",
-      "导演周澈在桌上跟着敲了四下。“我想留住这四个音。刚才在琴房听过，片尾一响还能认出来。”",
-      "“可以让它回来。”宁佳把画面停在剧场外门快要合上的地方，“先给这扇门留点声音。”",
-      "她重做走廊那一段。小榆从排练室门前走开，脚步盖过了琴。她推开外门，车声涌进来。外门在她身后扣上，这一版已经听不见楼里的琴。一辆车驶过，声音渐渐远了。剩下的几秒只有街声。周澈把手指搁在桌上，没再敲。",
-      "小榆拐过街角，镜头拉远。宁佳把原来那段录音放在这里。车声还在。四个音清清楚楚地落下来，一直接到片尾的字。小榆已经走远了，这一回琴声没跟着退下去。",
-      "六点五十分，他们叫一位没看过旧版的朋友来听。片尾过后，宁佳先问：“刚才那段听见什么了？”",
-      "“前头那段在门里面。后来拐过去了，那四个音又回来，像片尾的音乐。”",
-      "周澈在桌上轻敲四下。“让车先过去，这样行。”",
-      "六点五十七分，宁佳把声音文件交了出去。"
+      "我邀请爸爸当我们毕业短片的第一位观众，特地备了包纸巾。最后那场没说出口的告别，连导演自己都看哭了。我爸倒好。",
+      "“闺女，那个弹钢琴的，后来是不是也上街了？”",
+      "我在片子里负责声音。故事最后，女孩在剧场里走过一间琴房。我们先拍到两只手在琴键上弹了四个音，再切到她。她凑近门缝，那四个音隔着门板有点闷。她听了一会儿，抬手想敲门，最后还是把手放下了。",
+      "她经过售票窗口，推开外门，走到马路对面。那四个音一路清清楚楚地跟着她。女孩子走得越远，我爸越想看看钢琴底下是不是装了轮子。",
+      "导演不肯删掉结尾的琴声。他说：“她都走了，我还想再听一次。”",
+      "我戴上耳机，把走廊那段的琴声一点点往下调。",
+      "女孩离开门口时，琴声隔着墙，越来越轻。经过售票窗口，鞋跟敲在地砖上，听不清琴了。一辆公交车在外头靠站，剧场大门咔哒一声关上。",
+      "导演伸手过来要按暂停。我拦住他：“等车走了再听。”",
+      "车开远了。路口有风，轮胎碾过地面。女孩拐过街角，镜头拉远。还是刚才那段录音，四个音清清楚楚地响起来。绿灯亮了，她跟着人群走出画面，琴声一直留到字幕出来。",
+      "我爸听完新版，问：“片尾曲谁写的？跟她在琴房门口听到的那几下真像。”",
+      "他一边找遥控器，一边把那四个音哼了一遍。"
     ],
     "conceptName": "Diegetic and nondiegetic sound",
     "conceptNameZh": "叙事内声与叙事外声",
     "explanationParagraphs": [
-      "At the start of the short, the piano is playing in a rehearsal room that exists in the story. It is diegetic sound even when the piano is offscreen. Over the credits, the same recording serves as music for the audience. In this short, two doors, receding footsteps and a stretch of street sound help the audience hear the returning notes as part of the closing music. Other films can use different cues or leave room for both readings."
+      "Sound from the world of the story is diegetic. The girl can still hear the piano when we no longer see the keys. The same recording returns as a score for the audience, a use called non-diegetic sound."
     ],
     "explanationParagraphsZh": [
-      "短片开头，琴声来自剧情里那间排练室。就算镜头不带到钢琴，只要琴声仍来自故事世界，它就属于叙事内声。到了片尾，同一段录音成了放给观众听的配乐。在这部短片里，两扇门、越来越远的脚步和一段只有街声的时间，让人听出这一次的琴声是片尾配乐。其他影片也可以用不同的线索，或有意把两种听法都留下来。"
+      "来自故事世界的声音叫叙事内声，琴键出了画面，女孩仍能听到隔门的演奏。片尾，同一段录音成了专给观众听的配乐，属于叙事外声。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "同一次录音，能在故事世界里有来处，也能在片尾作为配乐出现。",
-      "diagramTitle": "把楼里的琴留在楼里，再让同一段录音回来",
+      "intro": "四个音，谁听得见？",
+      "diagramTitle": "琴房到街口",
       "diagramSteps": [
-        "先交代琴声从哪里来",
-        "旧混音让声音像跟着人物",
-        "在两扇门之间听见声音变远",
-        "同一段录音回来时换了作用",
-        "问第一次看片的人听见了什么"
+        "门缝旁",
+        "剧场外",
+        "画面拉远"
       ],
       "diagramStepNotes": [
-        "琴键出现在排练室。小榆靠近关上的室门时，琴声较清楚但仍闷。",
-        "她已经到了街上，琴还那么近，朋友以为她戴耳机。",
-        "脚步盖过了琴，剧场外门扣上。车驶过后只剩几秒街声。",
-        "她过街角后，四个音清楚地接到片尾，也没有随距离退远。",
-        "朋友听出前段琴在门里，后面听起来像片尾音乐。"
+        "镜头移到女孩，琴声隔着门变闷。",
+        "脚步和街声接过来，演奏听不见了。",
+        "琴声重新响起，女孩消失，旋律还在。"
       ],
       "mapping": [
-        "旧混音让声音像跟着人物 → 她已经到了街上，琴还那么近，朋友以为她戴耳机。",
-        "同一段录音回来时换了作用 → 她过街角后，四个音清楚地接到片尾，也没有随距离退远。"
+        "门缝旁 → 镜头移到女孩，琴声隔着门变闷。",
+        "画面拉远 → 琴声重新响起，女孩消失，旋律还在。"
       ],
-      "boundary": "声源可以在画外仍属于故事世界。隔门、距离和街声留白只是此片给出的线索，其他影片也可故意保留两种听法。",
-      "reflection": "窗外游行和字幕里都想用同一段鼓点，你会怎么帮助观众听出两次的关系？"
+      "boundary": "这些是这部短片提供的线索。听不见声源或看不见演奏者，都不能单独定性。",
+      "reflection": "画面只拍着厨房，隔壁有人听球赛。解说声算哪一种？"
     },
     "module": {
-      "intro": "The same recording can have a source inside the story, then serve as music for the audience.",
-      "diagramTitle": "Let the rehearsal-room piano fall away, then bring back the same recording",
+      "intro": "Who gets to hear the four notes?",
+      "diagramTitle": "From rehearsal room to street",
       "diagramSteps": [
-        "Establish where the piano is playing",
-        "The first mix makes the sound seem to follow her",
-        "Let the sound recede between two doors",
-        "Bring back the same recording in a new role",
-        "Ask a fresh viewer what they heard"
+        "At the door",
+        "Outside",
+        "A wider shot"
       ],
       "diagramStepNotes": [
-        "We see the keys in the rehearsal room. As Nora nears the closed door, the mix lets the viewer hear the notes more clearly, though still muffled.",
-        "She is already outside, but the piano still sounds close. A friend thinks she has headphones.",
-        "Footsteps cover the piano. The street door clicks shut, and after a car passes there is only street sound.",
-        "After the corner the four notes stay clear across the transition into the credits.",
-        "The viewer hears the first piano behind the door and the later notes as closing music."
+        "The girl comes into view and the piano sounds muffled.",
+        "Footsteps and street noise take over.",
+        "The notes return and outlast the girl on screen."
       ],
       "mapping": [
-        "The first mix makes the sound seem to follow her → She is already outside, but the piano still sounds close. A friend thinks she has headphones.",
-        "Bring back the same recording in a new role → After the corner the four notes stay clear across the transition into the credits."
+        "At the door → The girl comes into view and the piano sounds muffled.",
+        "A wider shot → The notes return and outlast the girl on screen."
       ],
-      "boundary": "An offscreen source can still belong to the story world. Doors, distance and a beat of street sound are clues in this film. Another film can leave both readings open.",
-      "reflection": "The same drums are heard at an unseen parade and again under the titles. How would you help the audience hear how the two uses differ?"
+      "boundary": "Other films may deliberately leave the source ambiguous. The pianist being off screen settles nothing on its own.",
+      "reflection": "We see a kitchen and hear a sports broadcast from the next room. How would you classify it?"
     },
     "referencesZh": [
       {
@@ -3388,10 +3377,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "“Is she wearing headphones?”\n\nSophie paused the video. Nora was frozen at the edge of the pavement, her ears uncovered.\n\n“We didn’t shoot her with headphones.”\n\n“But she’s already out on the street and the piano’s still right beside her.”\n\nSophie had until seven to send the mix to the editor. She went back to the rehearsal-room shot in their graduation film.\n\nThe shot showed the piano keys as someone played four notes in the rehearsal room. The film cut to the corridor, with Nora walking towards the closed rehearsal-room door. She stopped at the door. This close, she could make out the four notes a little better, though they were still muffled behind the door. She didn’t knock. She turned and walked towards the lobby.\n\nSophie let the film run. Nora stepped outside the theatre and the four notes were still clear. A few steps later, the theatre sign was out of view.\n\nDaniel, the director, tapped four times on the desk. “I want to keep those notes. We just heard them in the rehearsal room. People will recognise them in the credits.”\n\n“We can bring them back.” Sophie stopped the video just before the theatre’s street door swung shut. “Let’s hear the door first.”\n\nShe went back to the corridor. As Nora walked away from the closed rehearsal-room door, her footsteps covered the piano. She pushed open the street door and traffic rushed in. The street door clicked shut behind her. In this mix, the piano had faded out. A car went by and its sound faded. For the next few seconds, there was only street noise. Daniel rested his fingers on the desk. He didn’t tap.\n\nNora rounded the corner and the shot widened. Sophie put the same recording here. The street was still audible. Four clear notes carried into the credits. Nora was farther away now, and this time the piano stayed just as clear.\n\nAt 6:50, they asked someone who hadn’t seen the earlier cut to listen. When the credits ended, Sophie asked, “What did you hear in that bit?”\n\n“At first it was behind the door. Those four notes after she turns the corner sound like the music for the ending.”\n\nDaniel tapped four times on the desk. “Let the car go by first. That works.”\n\nAt 6:57, Sophie sent the sound file to the editor.",
-    "storyBodyZh": "“她戴耳机了吗？”\n\n宁佳按下暂停。屏幕上的小榆停在人行道边，耳朵露在外面。\n\n“这场没拍耳机。”\n\n“可她都走到街上了，琴还跟在旁边。”\n\n七点前，宁佳得把混好的声音交给剪辑同学。她把毕业短片拖回排练室那一镜。\n\n排练室里，镜头拍着琴键，有人弹了四个音。镜头切出去，小榆正沿走廊走过来。排练室的门关着。她走到门前停住，四个音比刚才容易听清一点，隔着门还是闷闷的。她没敲门，转身向大厅走去。\n\n宁佳让画面继续。小榆走出剧场，四个音还是那么清楚。再走几步，连剧场的招牌都看不见了。\n\n导演周澈在桌上跟着敲了四下。“我想留住这四个音。刚才在琴房听过，片尾一响还能认出来。”\n\n“可以让它回来。”宁佳把画面停在剧场外门快要合上的地方，“先给这扇门留点声音。”\n\n她重做走廊那一段。小榆从排练室门前走开，脚步盖过了琴。她推开外门，车声涌进来。外门在她身后扣上，这一版已经听不见楼里的琴。一辆车驶过，声音渐渐远了。剩下的几秒只有街声。周澈把手指搁在桌上，没再敲。\n\n小榆拐过街角，镜头拉远。宁佳把原来那段录音放在这里。车声还在。四个音清清楚楚地落下来，一直接到片尾的字。小榆已经走远了，这一回琴声没跟着退下去。\n\n六点五十分，他们叫一位没看过旧版的朋友来听。片尾过后，宁佳先问：“刚才那段听见什么了？”\n\n“前头那段在门里面。后来拐过去了，那四个音又回来，像片尾的音乐。”\n\n周澈在桌上轻敲四下。“让车先过去，这样行。”\n\n六点五十七分，宁佳把声音文件交了出去。",
-    "explanation": "At the start of the short, the piano is playing in a rehearsal room that exists in the story. It is diegetic sound even when the piano is offscreen. Over the credits, the same recording serves as music for the audience. In this short, two doors, receding footsteps and a stretch of street sound help the audience hear the returning notes as part of the closing music. Other films can use different cues or leave room for both readings.",
-    "explanationZh": "短片开头，琴声来自剧情里那间排练室。就算镜头不带到钢琴，只要琴声仍来自故事世界，它就属于叙事内声。到了片尾，同一段录音成了放给观众听的配乐。在这部短片里，两扇门、越来越远的脚步和一段只有街声的时间，让人听出这一次的琴声是片尾配乐。其他影片也可以用不同的线索，或有意把两种听法都留下来。"
+    "storyBody": "I asked Dad to be the first to see our graduation film. I even had tissues ready. The goodbye that never quite happened had made our director cry. Dad had a question.\n\n“Honey, did the pianist go out into the street with her?”\n\nI did the sound. At the end, a girl walks past a rehearsal room in a theater. We see two hands play four notes on a piano. Cut to the girl. She leans toward the crack in the door. The same four notes sound a little muffled now. She listens, raises a hand to knock, then lets it fall.\n\nShe passes the box office, pushes through the outside door and crosses the road. Those four notes follow her, clear as a bell. The farther she goes, the more Dad wants to know if the piano's on wheels.\n\nOur director wouldn't give up the music at the end. “Even when she's gone, I want to hear it one more time.”\n\nI put on my headphones and gradually faded the piano down over the hallway scene.\n\nAs the girl walks away, the piano gets fainter through the wall. By the box office, the click of her heels on the tiles drowns it out. A bus pulls up outside. The theater door clicks shut.\n\nThe director reached for the pause button. “Wait for the bus to go,” I said.\n\nThe engine dies away. Just wind and tires at the crossing. She rounds the corner. The shot widens. I bring back the very same recording, four notes ringing clear. The light turns green and she walks out of frame with the crowd. The music stays through the credits.\n\n“Who wrote the closing music?” Dad asked after the new cut. “Sounds a lot like that bit she heard at the door.”\n\nHe hummed the four notes to himself as he hunted for the remote.",
+    "storyBodyZh": "我邀请爸爸当我们毕业短片的第一位观众，特地备了包纸巾。最后那场没说出口的告别，连导演自己都看哭了。我爸倒好。\n\n“闺女，那个弹钢琴的，后来是不是也上街了？”\n\n我在片子里负责声音。故事最后，女孩在剧场里走过一间琴房。我们先拍到两只手在琴键上弹了四个音，再切到她。她凑近门缝，那四个音隔着门板有点闷。她听了一会儿，抬手想敲门，最后还是把手放下了。\n\n她经过售票窗口，推开外门，走到马路对面。那四个音一路清清楚楚地跟着她。女孩子走得越远，我爸越想看看钢琴底下是不是装了轮子。\n\n导演不肯删掉结尾的琴声。他说：“她都走了，我还想再听一次。”\n\n我戴上耳机，把走廊那段的琴声一点点往下调。\n\n女孩离开门口时，琴声隔着墙，越来越轻。经过售票窗口，鞋跟敲在地砖上，听不清琴了。一辆公交车在外头靠站，剧场大门咔哒一声关上。\n\n导演伸手过来要按暂停。我拦住他：“等车走了再听。”\n\n车开远了。路口有风，轮胎碾过地面。女孩拐过街角，镜头拉远。还是刚才那段录音，四个音清清楚楚地响起来。绿灯亮了，她跟着人群走出画面，琴声一直留到字幕出来。\n\n我爸听完新版，问：“片尾曲谁写的？跟她在琴房门口听到的那几下真像。”\n\n他一边找遥控器，一边把那四个音哼了一遍。",
+    "explanation": "Sound from the world of the story is diegetic. The girl can still hear the piano when we no longer see the keys. The same recording returns as a score for the audience, a use called non-diegetic sound.",
+    "explanationZh": "来自故事世界的声音叫叙事内声，琴键出了画面，女孩仍能听到隔门的演奏。片尾，同一段录音成了专给观众听的配乐，属于叙事外声。"
   },
   {
     "id": "0211-framing",
@@ -3540,95 +3529,89 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0212",
     "fieldTitle": "Fashion interior and industrial design",
     "fieldTitleZh": "时尚、室内与工业设计",
-    "title": "The Green Pull Loop",
-    "titleZh": "那只绿色拉环",
-    "summary": "Nora follows the green arrow and still can’t open the display panel. Then Ben sees how she lifts her bag of prints.",
-    "summaryZh": "小然明明照着绿箭头拉，展板还是打不开。陆遥看她拎起装画的布袋，发现了另一种抓法。",
+    "title": "How Big an Arrow Do You Need?",
+    "titleZh": "箭头还要多大",
+    "summary": "Anna brought six prints to the show. By opening time she insisted there was a seventh piece.",
+    "summaryZh": "小然只带了六张版画来参展。开幕时，她坚持说还有第七件作品。",
     "storyParagraphs": [
-      "“Pull it outwards.” Ben pointed to the arrow he’d just stuck on.",
-      "“I am.” Nora tried again. Her fingertips slipped off the flat latch handle. The display panel stayed folded against the cart.",
-      "The print exhibition opened at ten. Nora had six prints to hang. The panel next to hers already had four up, and all six of hers were still at her feet. Ben had tried the latch yesterday and flipped it open easily. After watching Nora fumble with it today, he figured she hadn’t found the right spot, so he’d cut an arrow out of green tape.",
-      "May came to steady the cart. Nora stepped aside and pointed at the arrow. May tried to get her thumb under the handle, with her forefinger on top. She switched hands and managed to pinch the very edge.",
-      "“I know which way to pull. I can barely get hold of it.”",
-      "Someone came past with a cart full of frames. Nora crouched and slipped the six prints into a cloth bag to keep them out from under the wheels. She hooked three fingers through a strap and hung the bag from the cart handle.",
-      "Ben watched the bag swing once or twice, then looked down at the latch handle.",
-      "He found a length of green webbing in the toolbox, slipped it through the hole at the end of the latch handle and made a loop.",
-      "Nora put three fingers through it and pulled. The latch released.",
-      "“You try, May.” Nora snapped the latch shut and held the cart. May hooked a few fingers through the loop and gave it a tug. The latch opened.",
-      "They unfolded the panel. Nora lifted down her bag and hung the prints one by one. The first was crooked. May stood a little way back and showed her which corner to lift.",
-      "They took the prints down that evening. Nora folded the panel against the cart, secured the latch and gave the panel a push. It held firm. The green loop was still sticking out. She tucked it into a clip on the side so it wouldn’t snag on a frame along the way."
+      "Fifteen minutes till the ten o'clock opening. All six of Anna's prints were still lined up on the floor. The people in the next booth were taking their group photo.",
+      "Her folding display board was latched to a cart. You had to pull a flat tab out to release it. I braced the cart while she fumbled with the latch, then cut an arrow out of green tape and stuck it beside the tab.",
+      "“Pull out.”",
+      "“I know which way to pull.” Her fingers slipped again. I was wondering if the arrow was too small when she tucked her hands behind her back.",
+      "“Show me.”",
+      "I pinched the tab between two fingers and it popped open. She fastened it again and tried it my way. The tab was so thin that by the time her fingers met, all she had hold of was air.",
+      "Another cart was coming up behind us. She scooped the prints into a tote, hooked three fingers through the handle and lifted all six at once.",
+      "“Hang on. Can I see that bag?”",
+      "I found a piece of webbing the width of the handle, threaded it through the hole in the tab and made a loop. I loosened the hook inside a little, closed the latch and gave the board a good shake. It held.",
+      "I pushed the loop aside. “How about now?” She pinched the tab. Still slippery. She slipped three fingers through the loop and gave a little tug. Pop! She latched it and opened it again. “Now I won't have to wait for you when we pack up,” she said with a grin.",
+      "With all six prints finally up, I went to peel off the green arrow, now flecked with ink. Anna stopped me.",
+      "“Exhibit seven. You're the artist. Give it a name.”",
+      "I gave it some thought. “I Know Which Way to Pull.”"
     ],
     "storyParagraphsZh": [
-      "“往外拉。”陆遥指了指他刚贴的箭头。",
-      "“我就是往外呀。”小然又试了一次。指尖从扁扁的扣柄上滑开，展板还扣在车上。",
-      "十点开版画展，小然负责挂六张画。隔壁的展板已经挂到第四张，她的六张还排在脚边。陆遥昨天试过这个扣子，伸手一扳就开了。刚刚看小然摸了半天，他以为她没找对地方，剪了个绿箭头贴在旁边。",
-      "周姨过来扶车。小然让出位置，指了指箭头。周姨把拇指往扣柄底下探，食指压在上面。她换了只手，才捏住一点边。",
-      "“我知道该往哪儿拉。就这么一点，捏不牢。”",
-      "有人推着一车画框经过。小然蹲下，把六张画收进布袋，免得被轮子轧着。她用三根手指勾起提带，把袋子挂到车把上。",
-      "陆遥看着布袋晃了两下，低头又看了看扣柄。",
-      "他从工具盒里找出一截绿色织带，从扣柄末端的小孔穿过去，做成一个拉环。",
-      "小然把三根手指伸进去，往外一拉。展板上的扣子松开了。",
-      "“周姨，你试试。”小然把扣子重新扣上，这回轮到她扶车。周姨把几根手指勾进环里，一拉，扣子开了。",
-      "两人把展板展开。小然取下布袋，一张张往上挂。第一张有点歪，周姨隔着半步给她比了比。",
-      "傍晚两人收画。小然把展板折回车上，扣好扣子，推了推板子。没晃。绿环还翘在外面，她把它塞进车侧的小夹子，免得路上挂住画框。"
+      "离十点开展还有一刻钟。小然的六张版画一张也没挂起来，全在地上排着。隔壁展位已经开始拍合影了。",
+      "折叠展板扣在推车上，得先把一个扁扣往外拉。我替她扶着车，见她摸来摸去，撕了截绿胶带，剪成箭头贴在扣子边上。",
+      "“往外拉。”",
+      "“我知道往哪儿拉。”她的指尖又滑了下来。我琢磨是不是箭头太小，她把手往身后一背。",
+      "“你拉给我看。”",
+      "我用两个指头一捏，开了。她把扣子合回去，照着我的样子再试。扣柄薄薄的一片，她的手指捏到一起，只夹住了空气。",
+      "身后一辆车推过来。她赶紧把画装进布袋，三根手指一勾，六张画都提起来了。",
+      "“等一下，”我说，“能借我看看你的袋子吗？”",
+      "我找了截跟提手一样宽的织带，穿过扣柄上的小孔，做了个环，又把里面的钩子稍微放松了点。扣上，使劲晃了晃展板，没开。",
+      "我把带子拨到一旁，问小然：“现在呢？”她捏了捏扣柄，还是打滑。换成把三根手指勾进环里，往外一带，啪，开了。她把扣子合上又拉开，咧嘴一笑：“下午撤展，不用等你了。”",
+      "六张版画终于都挂上了。我伸手去揭那支沾了点油墨的绿箭头。小然拦着不让。",
+      "“第七件作品，作者是你。起个名吧。”",
+      "我想了想：“《我知道往哪儿拉》。”"
     ],
     "conceptName": "Affordance",
     "conceptNameZh": "可供性（Affordance）",
     "explanationParagraphs": [
-      "The green arrow tells you which way to pull. The green loop gives your fingers something to hook onto. In design, an affordance is something a person can actually do with an object. Ben could open the latch with a pinch. Nora and May could pull it open once they had a loop to hook their fingers through."
+      "An affordance is an action an object makes possible for a particular person. The green arrow shows which way to pull. The loop gives Anna something she can hook three fingers through."
     ],
     "explanationParagraphsZh": [
-      "绿箭头告诉人往哪儿拉，绿环让手指有地方勾住。设计里的可供性，讲的是一件东西对眼前这个人来说，实际能怎么用。同一只扣子，陆遥两指一捏就能扳开，小然和周姨用几根手指勾住环才拉得动。"
+      "可供性说的是眼前这个人实际能用一样东西做什么。绿箭头提示拉的方向，织带环让小然能用三根手指勾着拉。知道怎么拉和手能拉动是两回事。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "小然明明照着绿箭头拉，展板还是打不开。陆遥看她拎起装画的布袋，发现了另一种抓法。",
-      "diagramTitle": "从看见箭头到真正拉得动",
+      "intro": "同一个扁扣，两双手",
+      "diagramTitle": "怎么拉开展板？",
       "diagramSteps": [
-        "同一个扣子，有人扳得开",
-        "箭头把方向说清",
-        "从布袋发现另一种抓法",
-        "让几根手指能勾住",
-        "检查收车时还能扣牢"
+        "指方向",
+        "捏薄片",
+        "勾住环"
       ],
       "diagramStepNotes": [
-        "陆遥昨天一扳就开。小然和周姨用指尖却捏不牢扁扣柄。",
-        "两人知道该往外拉，手还是抓不牢。",
-        "小然用三根手指勾住提带，就能把布袋拎起来。",
-        "陆遥在扣柄原有的小孔穿上织带，做成拉环。小然和周姨分别试开。",
-        "小然折回展板，扣上后推一推，再把拉环夹好，免得它挂住画框。"
+        "小然看懂了箭头。",
+        "同伴能捏住，小然的手指却总打滑。",
+        "调过松紧后再试，薄片仍滑，拉环却能用。"
       ],
       "mapping": [
-        "绿箭头 → 提示往外拉。",
-        "织带环 → 多了用几根手指勾拉的办法。"
+        "指方向 → 小然看懂了箭头。",
+        "勾住环 → 调过松紧后再试，薄片仍滑，拉环却能用。"
       ],
-      "boundary": "拉环让小然和周姨能换一种抓法，也多了一个可能挂住画框的地方。其他人能不能用、运输时能不能扣牢，都得按实际条件检查。",
-      "reflection": "旋钮上的箭头已经很清楚，戴厚手套的人还是转不动。你准备先看他操作的哪一步？"
+      "boundary": "换一位使用者或戴上手套，结果可能不同。加拉环后还要检查运输时会不会勾到别处。",
+      "reflection": "瓶盖标出拧开的方向，家里人还是打不开，你想先看哪一下？"
     },
     "module": {
-      "intro": "Nora follows the green arrow and still can’t open the display panel. Then Ben sees how she lifts her bag of prints.",
-      "diagramTitle": "From seeing the arrow to being able to pull",
+      "intro": "One latch, two pairs of hands",
+      "diagramTitle": "Opening the board",
       "diagramSteps": [
-        "Same latch, different hands",
-        "The arrow clarifies the direction",
-        "The cloth bag suggests a different grip",
-        "Give several fingers something to hook",
-        "Check the latch still holds for transport"
+        "Direction",
+        "Pinch",
+        "Hook"
       ],
       "diagramStepNotes": [
-        "Ben opened it easily the day before. Nora and May can barely pinch the flat handle.",
-        "Nora and May know which way to pull, but still struggle to get a grip.",
-        "Nora can lift the bag by hooking three fingers through the strap.",
-        "Ben threads webbing through the hole already in the handle. Nora and May both try the new loop.",
-        "Nora folds the panel, closes the latch and gives the panel a push. She clips the loop away so it won’t snag on a frame."
+        "Anna understands the arrow.",
+        "A tab her friend can pinch slips through her fingers.",
+        "Even after the adjustment the tab slips. The loop gives her a grip."
       ],
       "mapping": [
-        "Green arrow → A cue to pull outwards.",
-        "Webbing loop → A grip that lets several fingers share the pull."
+        "Direction → Anna understands the arrow.",
+        "Hook → Even after the adjustment the tab slips. The loop gives her a grip."
       ],
-      "boundary": "The loop gives Nora and May another way to grip, and it can catch on a frame. Check that the latch holds in transport and that the loop works for the people who will use it.",
-      "reflection": "The arrow on a knob is clear, but someone wearing thick gloves still can’t turn it. What part of their attempt would you watch first?"
+      "boundary": "Results may differ for someone else or for a person wearing gloves. A new loop might also snag in transit.",
+      "reflection": "Someone knows which way to turn a jar lid but still can't open it. What would you watch for?"
     },
     "referencesZh": [
       {
@@ -3677,10 +3660,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "“Pull it outwards.” Ben pointed to the arrow he’d just stuck on.\n\n“I am.” Nora tried again. Her fingertips slipped off the flat latch handle. The display panel stayed folded against the cart.\n\nThe print exhibition opened at ten. Nora had six prints to hang. The panel next to hers already had four up, and all six of hers were still at her feet. Ben had tried the latch yesterday and flipped it open easily. After watching Nora fumble with it today, he figured she hadn’t found the right spot, so he’d cut an arrow out of green tape.\n\nMay came to steady the cart. Nora stepped aside and pointed at the arrow. May tried to get her thumb under the handle, with her forefinger on top. She switched hands and managed to pinch the very edge.\n\n“I know which way to pull. I can barely get hold of it.”\n\nSomeone came past with a cart full of frames. Nora crouched and slipped the six prints into a cloth bag to keep them out from under the wheels. She hooked three fingers through a strap and hung the bag from the cart handle.\n\nBen watched the bag swing once or twice, then looked down at the latch handle.\n\nHe found a length of green webbing in the toolbox, slipped it through the hole at the end of the latch handle and made a loop.\n\nNora put three fingers through it and pulled. The latch released.\n\n“You try, May.” Nora snapped the latch shut and held the cart. May hooked a few fingers through the loop and gave it a tug. The latch opened.\n\nThey unfolded the panel. Nora lifted down her bag and hung the prints one by one. The first was crooked. May stood a little way back and showed her which corner to lift.\n\nThey took the prints down that evening. Nora folded the panel against the cart, secured the latch and gave the panel a push. It held firm. The green loop was still sticking out. She tucked it into a clip on the side so it wouldn’t snag on a frame along the way.",
-    "storyBodyZh": "“往外拉。”陆遥指了指他刚贴的箭头。\n\n“我就是往外呀。”小然又试了一次。指尖从扁扁的扣柄上滑开，展板还扣在车上。\n\n十点开版画展，小然负责挂六张画。隔壁的展板已经挂到第四张，她的六张还排在脚边。陆遥昨天试过这个扣子，伸手一扳就开了。刚刚看小然摸了半天，他以为她没找对地方，剪了个绿箭头贴在旁边。\n\n周姨过来扶车。小然让出位置，指了指箭头。周姨把拇指往扣柄底下探，食指压在上面。她换了只手，才捏住一点边。\n\n“我知道该往哪儿拉。就这么一点，捏不牢。”\n\n有人推着一车画框经过。小然蹲下，把六张画收进布袋，免得被轮子轧着。她用三根手指勾起提带，把袋子挂到车把上。\n\n陆遥看着布袋晃了两下，低头又看了看扣柄。\n\n他从工具盒里找出一截绿色织带，从扣柄末端的小孔穿过去，做成一个拉环。\n\n小然把三根手指伸进去，往外一拉。展板上的扣子松开了。\n\n“周姨，你试试。”小然把扣子重新扣上，这回轮到她扶车。周姨把几根手指勾进环里，一拉，扣子开了。\n\n两人把展板展开。小然取下布袋，一张张往上挂。第一张有点歪，周姨隔着半步给她比了比。\n\n傍晚两人收画。小然把展板折回车上，扣好扣子，推了推板子。没晃。绿环还翘在外面，她把它塞进车侧的小夹子，免得路上挂住画框。",
-    "explanation": "The green arrow tells you which way to pull. The green loop gives your fingers something to hook onto. In design, an affordance is something a person can actually do with an object. Ben could open the latch with a pinch. Nora and May could pull it open once they had a loop to hook their fingers through.",
-    "explanationZh": "绿箭头告诉人往哪儿拉，绿环让手指有地方勾住。设计里的可供性，讲的是一件东西对眼前这个人来说，实际能怎么用。同一只扣子，陆遥两指一捏就能扳开，小然和周姨用几根手指勾住环才拉得动。"
+    "storyBody": "Fifteen minutes till the ten o'clock opening. All six of Anna's prints were still lined up on the floor. The people in the next booth were taking their group photo.\n\nHer folding display board was latched to a cart. You had to pull a flat tab out to release it. I braced the cart while she fumbled with the latch, then cut an arrow out of green tape and stuck it beside the tab.\n\n“Pull out.”\n\n“I know which way to pull.” Her fingers slipped again. I was wondering if the arrow was too small when she tucked her hands behind her back.\n\n“Show me.”\n\nI pinched the tab between two fingers and it popped open. She fastened it again and tried it my way. The tab was so thin that by the time her fingers met, all she had hold of was air.\n\nAnother cart was coming up behind us. She scooped the prints into a tote, hooked three fingers through the handle and lifted all six at once.\n\n“Hang on. Can I see that bag?”\n\nI found a piece of webbing the width of the handle, threaded it through the hole in the tab and made a loop. I loosened the hook inside a little, closed the latch and gave the board a good shake. It held.\n\nI pushed the loop aside. “How about now?” She pinched the tab. Still slippery. She slipped three fingers through the loop and gave a little tug. Pop! She latched it and opened it again. “Now I won't have to wait for you when we pack up,” she said with a grin.\n\nWith all six prints finally up, I went to peel off the green arrow, now flecked with ink. Anna stopped me.\n\n“Exhibit seven. You're the artist. Give it a name.”\n\nI gave it some thought. “I Know Which Way to Pull.”",
+    "storyBodyZh": "离十点开展还有一刻钟。小然的六张版画一张也没挂起来，全在地上排着。隔壁展位已经开始拍合影了。\n\n折叠展板扣在推车上，得先把一个扁扣往外拉。我替她扶着车，见她摸来摸去，撕了截绿胶带，剪成箭头贴在扣子边上。\n\n“往外拉。”\n\n“我知道往哪儿拉。”她的指尖又滑了下来。我琢磨是不是箭头太小，她把手往身后一背。\n\n“你拉给我看。”\n\n我用两个指头一捏，开了。她把扣子合回去，照着我的样子再试。扣柄薄薄的一片，她的手指捏到一起，只夹住了空气。\n\n身后一辆车推过来。她赶紧把画装进布袋，三根手指一勾，六张画都提起来了。\n\n“等一下，”我说，“能借我看看你的袋子吗？”\n\n我找了截跟提手一样宽的织带，穿过扣柄上的小孔，做了个环，又把里面的钩子稍微放松了点。扣上，使劲晃了晃展板，没开。\n\n我把带子拨到一旁，问小然：“现在呢？”她捏了捏扣柄，还是打滑。换成把三根手指勾进环里，往外一带，啪，开了。她把扣子合上又拉开，咧嘴一笑：“下午撤展，不用等你了。”\n\n六张版画终于都挂上了。我伸手去揭那支沾了点油墨的绿箭头。小然拦着不让。\n\n“第七件作品，作者是你。起个名吧。”\n\n我想了想：“《我知道往哪儿拉》。”",
+    "explanation": "An affordance is an action an object makes possible for a particular person. The green arrow shows which way to pull. The loop gives Anna something she can hook three fingers through.",
+    "explanationZh": "可供性说的是眼前这个人实际能用一样东西做什么。绿箭头提示拉的方向，织带环让小然能用三根手指勾着拉。知道怎么拉和手能拉动是两回事。"
   },
   {
     "id": "0212-ergonomics",
@@ -3689,91 +3672,88 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0212",
     "fieldTitle": "Fashion interior and industrial design",
     "fieldTitleZh": "时尚、室内与工业设计",
-    "title": "The Snaps Before Four",
-    "titleZh": "四点前的按扣",
-    "summary": "Hand pliers are handy for a repair. With twenty-four jackets due by four, Claire needs both hands to close them and has none left to steady the cloth.",
-    "summaryZh": "手钳补一颗扣子很顺手。四点前要压完二十四件夹克，乔岚却开始用两只手捏钳柄，布也跟着跑了。",
+    "title": "Lend Me a Hand",
+    "titleZh": "借我一只手",
+    "summary": "The driver came for the costumes. He hadn't counted on helping me put snaps on them.",
+    "summaryZh": "司机来接演出服，没料到我会请他留下来给衣服钉扣子。",
     "storyParagraphs": [
-      "The snap clicked. Claire opened the pliers and found she’d set it beside the chalk mark.",
-      "She pried it off and dropped it into the metal tray. It was the third one in there. That morning the jackets had gone so quickly she hadn’t even bothered to move the tray within reach.",
-      "Twenty-four stage jackets had to go on the truck at four, eight snaps to a jacket. The dies in the pliers were tight. Snaps from the same box closed perfectly on scrap cloth. But after several jackets in a row the base of her right thumb grew hot. She needed her left hand for the last squeeze. With both hands on the pliers, the cloth she’d been steadying could shift.",
-      "She stepped outside for a few minutes before lunch. The first snaps after the break landed right on their marks. Halfway down the next jacket she caught her left hand creeping back onto the handle.",
-      "Claire laid the jacket flat. In the corner stood the bench press they used for eyelets. She opened the drawer under the press and found the pair of dies for these snaps. It cost her ten minutes or so to fit them and run a test. She set a few snaps in scrap, did them up and gave them a tug. The caps sat straight and the cloth was intact.",
-      "The press had a long lever. Claire lined up the chalk mark, moved her fingers clear and brought the lever down. After each press she could steady the cloth again and go straight to the next chalk mark.",
-      "When the truck started beeping downstairs, she was fastening the last jacket. She worked her way from collar to hem and found a loose snap halfway down. She replaced it before sliding the jacket into its bag.",
-      "The driver wheeled away the rack and asked if the press was coming too. Claire picked up the pliers and put them in the touring repair kit.",
-      "“If one comes off backstage, these are just right.”"
+      "“Could you lend me a hand?”",
+      "The driver from the theater was passing my workbench. I asked him to hold down the hem of a jacket. “What's your left hand doing?” he asked.",
+      "My left hand was helping my right squeeze the pliers.",
+      "That morning a coworker had warned me that twenty-four stage jackets with eight snaps apiece would keep me busy. “How hard can it be?” I'd said. “Click, click, click.”",
+      "At first I held the fabric with my left hand, squeezed with my right and landed each snap right on its chalk dot. Then the base of my thumb started to burn. My knuckles went white. My left hand went to help. The fabric slipped and the snap went crooked.",
+      "I went outside and shook my hand out. The next few went on straight and quick. Soon my left hand was back on the pliers. Ping went the tin. Another snap I'd had to take out.",
+      "The driver had scenery to load. On his way out he pointed to the corner. “Could that help?”",
+      "Nine jackets left. Seventy-two snaps. An hour till the four o'clock pickup. I looked where he was pointing. There was the little press we used to crimp metal rings round holes in fabric. It had a lovely long lever.",
+      "It took me a good ten minutes to change the fittings to match these snaps. I tried a few on a scrap of fabric, fastened them and tugged. The snaps held and the cloth didn’t rip.",
+      "This time I lined up the chalk dot and moved my left hand well to the side to steady the fabric. With my right I pushed the lever down. Click. My left hand was still holding the fabric, ready to slide the next dot into place.",
+      "Just before loading, I did up the last jacket from top to bottom and replaced one loose snap. The driver picked up the pliers. “Still want these?”",
+      "“Yes!” I opened the repair kit that traveled with the show. “What if we lose one halfway through a performance?”"
     ],
     "storyParagraphsZh": [
-      "那颗扣子响了一声。乔岚松开钳子，才发现它压在粉笔点旁边。",
-      "她顺手把拆下来的扣子扔进铁盘。盘里已经响过两回了。早上她一件接一件做，连盘子都没挪到手边。",
-      "二十四件舞台夹克，四点要装车。每件八颗。乔岚把粉笔点重新找出来。钳口没松，拿同一盒扣子在碎布上试，扣好后合得严实。可一口气连做几件，她右手虎口一热，最后那一下就得用左手也帮着捏。两只手都上了钳柄，原本扶着的布也容易跑。",
-      "吃饭前她出去站了几分钟。回来，头几颗又落得很准。下一件做到一半，她发现左手又在往钳柄上搭。",
-      "乔岚把夹克放平，抬头看见角落里那台平时打鸡眼扣的台式压机。她翻开机台下的抽屉，找出配这款按扣的一对模具。她花了十来分钟换模，在碎布上压了几颗，扣起来，再扯一扯。扣面没歪，布也没被咬破。",
-      "压机的手柄长。乔岚先摆好粉笔点，把手指挪开，再压下去。压完一颗，她的手还能接着扶布，去找下一个粉笔点。",
-      "到楼下响起倒车声时，她正在扣最后一件夹克。她从领口查到下摆。中间有一颗松，她换掉才把衣服装袋。",
-      "司机推走衣架，问要不要把压机也带去。乔岚拿起桌上那把手钳，塞进随车的补衣箱。",
-      "“后台要是掉一颗，用这个正好。”"
+      "“师傅，能不能借我一只手？”",
+      "来接演出服的司机正好路过，我请他帮我按住夹克下摆。他挺好奇：“你那只左手呢？”",
+      "我的左手正跟右手一块儿使劲捏钳子。",
+      "早上同事说，二十四件演出夹克，每件八颗按扣，够我忙的。我还说：“不就嘁哩喀嚓捏几下的事嘛。”",
+      "起先左手扶布，右手一捏，咔，正好落在粉笔点上。做到后来右手虎口发热，指节捏得发白，左手忍不住去帮忙。布一滑，扣子就歪。",
+      "我出去甩了甩手。回来头几颗又准又快，没过多久，左手又摸上了钳柄。叮，铁盘里又多了一颗拆下来的扣子。",
+      "司机得去装布景，临走朝墙角指了指：“那个能帮你吗？”还剩九件，七十二颗扣子，离四点装车还有一个钟头。我顺着他指的方向，看见墙角桌上那台压机，平常拿它给布孔镶金属圈。压头上连着一根长长的把手。",
+      "我花了十几分钟装上配这款按扣的模具，先在碎布上试了几颗，扣好扯一扯。扣得牢，布也没破。",
+      "这回我把粉笔点对准，左手退到一旁扶住布，右手把长柄往下一压。咔。左手还扶着布，顺势把下一个点送了过去。",
+      "临装车前，我把最后一件夹克从头扣了一遍，换掉一颗松的。司机拎起手钳问：“这东西还要吗？”",
+      "“要！”我拉开随车的补衣箱，“万一演到一半掉一颗呢？”"
     ],
     "conceptName": "Ergonomics",
     "conceptNameZh": "人体工学",
     "explanationParagraphs": [
-      "Pliers are handy for a single repair. Almost two hundred snaps make a different job. Repeated squeezing, lining up the pieces and holding the cloth all affect how the work feels and how it turns out. Ergonomics looks at how people, tools and tasks fit together. A long lever changed how Claire applied force. She still needed to test the setup and check the finished snaps."
+      "Ergonomics looks at how people, tools and tasks fit together. Repeated squeezing pulled the left hand off the fabric. With the long lever the right hand could press down while the left kept the fabric steady."
     ],
     "explanationParagraphsZh": [
-      "手钳适合随车修一颗扣子。这一批要压近两百颗，反复捏紧、定位和扶布会一起影响体力和成品。人体工学看人、工具和工作怎样配合，也看同一种工具放到不同工作量里会怎样。台式压机把反复捏紧改成长杆下压，装模试压和逐颗检查仍有用。"
+      "人体工学研究人、工具和工作怎样配合。反复捏钳子时，左手被叫去帮忙，布就容易滑。长柄压机让右手改用下压，左手能一直管着布。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "overallZh": "一件夹克做得顺手，二十四件连着做却会改变用力、扶布和定位之间的关系。",
     "overall": "A tool that feels right for one jacket can change how someone grips, steadies and aligns the cloth over twenty-four.",
     "moduleZh": {
-      "intro": "手钳补一颗扣子很顺手。四点前要压完二十四件夹克，乔岚却开始用两只手捏钳柄，布也跟着跑了。",
-      "diagramTitle": "换一种使力方式，完成同一批按扣",
+      "intro": "单修一颗和连装一百九十二颗",
+      "diagramTitle": "左手去了哪里？",
       "diagramSteps": [
-        "同一个动作重复近两百次",
-        "累到要用第二只手",
-        "短休后又出现同样的困难",
-        "用长杆下压替代反复捏紧",
-        "检查批量成品，也保留随身手钳"
+        "起初",
+        "重复用力",
+        "换工具"
       ],
       "diagramStepNotes": [
-        "二十四件夹克，每件八颗按扣。",
-        "乔岚得两手捏钳柄，原本扶住的布就容易偏。",
-        "刚回来几颗压得准，继续做，左手又搭上钳柄。",
-        "她换模并试压，正式做时仍逐颗定位、压合。",
-        "最后一件仍查出一颗松扣。台式压机留在工作室，手钳随车补单颗。"
+        "左手扶布，右手捏钳柄。",
+        "歇过一阵，左手又跑去帮忙捏钳子。",
+        "花时间换模试布，长柄让左手能留在布边。"
       ],
       "mapping": [
-        "短钳柄和连续压扣 → 同样的用力在批量工作里积累。",
-        "台式压机的长杆 → 换一种使力方式，仍然留出定位和检查。"
+        "起初 → 左手扶布，右手捏钳柄。",
+        "换工具 → 花时间换模试布，长柄让左手能留在布边。"
       ],
-      "boundary": "这次换工具改变了重复用力，也改变了定位和扶布的方式。休息、速度和检查都可能影响结果，短短半天不能估计长期效果。",
-      "reflection": "贴一个瓶子和贴一百个瓶子，什么时候值得花时间做一个定位夹具？"
+      "boundary": "休息、速度和检查都会影响成品，半天的试用无法预言长期效果。",
+      "reflection": "在家削一个苹果和在食堂削一筐，挑工具时你会看哪里？"
     },
     "module": {
-      "intro": "Hand pliers are handy for a repair. With twenty-four jackets due by four, Claire needs both hands to close them and has none left to steady the cloth.",
-      "diagramTitle": "Change how force is applied across the same batch",
+      "intro": "One repair or 192 snaps?",
+      "diagramTitle": "Where did the left hand go?",
       "diagramSteps": [
-        "Repeat the same action nearly two hundred times",
-        "Fatigue draws in a second hand",
-        "The difficulty returns after a short break",
-        "Use a long lever instead of repeated squeezing",
-        "Check the batch and keep the pliers for repairs"
+        "At first",
+        "After repeated squeezes",
+        "A different tool"
       ],
       "diagramStepNotes": [
-        "Twenty-four jackets each need eight snaps.",
-        "Claire needs both hands to squeeze the pliers, so the cloth is easier to shift.",
-        "The first snaps go in straight. Partway through the next jacket, her left hand goes back onto the handle.",
-        "She fits and tests the dies, then still lines up and presses each snap.",
-        "The last jacket still has one loose snap. The press stays in the workshop and the pliers go in the touring kit for individual repairs."
+        "One hand steadies the cloth while the other squeezes.",
+        "Even after a break the left hand goes back to helping with the pliers.",
+        "Setup takes time. The lever lets the left hand stay with the fabric."
       ],
       "mapping": [
-        "Short plier handles and a long batch → The same gripping effort accumulates.",
-        "The long lever on a bench press → A different way to apply force while keeping alignment and checks."
+        "At first → One hand steadies the cloth while the other squeezes.",
+        "A different tool → Setup takes time. The lever lets the left hand stay with the fabric."
       ],
-      "boundary": "The press changed repeated force and the way Claire positioned and held the cloth. Rest, pace and inspection may also have contributed. A single afternoon says little about long-term outcomes.",
-      "reflection": "When would it be worth taking time to make a jig for putting labels on one hundred bottles?"
+      "boundary": "Breaks, pace and inspection also affect results. Half a day tells us little about long-term effects.",
+      "reflection": "What would you look for in a peeler for a single apple at home and a crate of apples in a cafeteria?"
     },
     "referencesZh": [
       {
@@ -3822,10 +3802,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The snap clicked. Claire opened the pliers and found she’d set it beside the chalk mark.\n\nShe pried it off and dropped it into the metal tray. It was the third one in there. That morning the jackets had gone so quickly she hadn’t even bothered to move the tray within reach.\n\nTwenty-four stage jackets had to go on the truck at four, eight snaps to a jacket. The dies in the pliers were tight. Snaps from the same box closed perfectly on scrap cloth. But after several jackets in a row the base of her right thumb grew hot. She needed her left hand for the last squeeze. With both hands on the pliers, the cloth she’d been steadying could shift.\n\nShe stepped outside for a few minutes before lunch. The first snaps after the break landed right on their marks. Halfway down the next jacket she caught her left hand creeping back onto the handle.\n\nClaire laid the jacket flat. In the corner stood the bench press they used for eyelets. She opened the drawer under the press and found the pair of dies for these snaps. It cost her ten minutes or so to fit them and run a test. She set a few snaps in scrap, did them up and gave them a tug. The caps sat straight and the cloth was intact.\n\nThe press had a long lever. Claire lined up the chalk mark, moved her fingers clear and brought the lever down. After each press she could steady the cloth again and go straight to the next chalk mark.\n\nWhen the truck started beeping downstairs, she was fastening the last jacket. She worked her way from collar to hem and found a loose snap halfway down. She replaced it before sliding the jacket into its bag.\n\nThe driver wheeled away the rack and asked if the press was coming too. Claire picked up the pliers and put them in the touring repair kit.\n\n“If one comes off backstage, these are just right.”",
-    "storyBodyZh": "那颗扣子响了一声。乔岚松开钳子，才发现它压在粉笔点旁边。\n\n她顺手把拆下来的扣子扔进铁盘。盘里已经响过两回了。早上她一件接一件做，连盘子都没挪到手边。\n\n二十四件舞台夹克，四点要装车。每件八颗。乔岚把粉笔点重新找出来。钳口没松，拿同一盒扣子在碎布上试，扣好后合得严实。可一口气连做几件，她右手虎口一热，最后那一下就得用左手也帮着捏。两只手都上了钳柄，原本扶着的布也容易跑。\n\n吃饭前她出去站了几分钟。回来，头几颗又落得很准。下一件做到一半，她发现左手又在往钳柄上搭。\n\n乔岚把夹克放平，抬头看见角落里那台平时打鸡眼扣的台式压机。她翻开机台下的抽屉，找出配这款按扣的一对模具。她花了十来分钟换模，在碎布上压了几颗，扣起来，再扯一扯。扣面没歪，布也没被咬破。\n\n压机的手柄长。乔岚先摆好粉笔点，把手指挪开，再压下去。压完一颗，她的手还能接着扶布，去找下一个粉笔点。\n\n到楼下响起倒车声时，她正在扣最后一件夹克。她从领口查到下摆。中间有一颗松，她换掉才把衣服装袋。\n\n司机推走衣架，问要不要把压机也带去。乔岚拿起桌上那把手钳，塞进随车的补衣箱。\n\n“后台要是掉一颗，用这个正好。”",
-    "explanation": "Pliers are handy for a single repair. Almost two hundred snaps make a different job. Repeated squeezing, lining up the pieces and holding the cloth all affect how the work feels and how it turns out. Ergonomics looks at how people, tools and tasks fit together. A long lever changed how Claire applied force. She still needed to test the setup and check the finished snaps.",
-    "explanationZh": "手钳适合随车修一颗扣子。这一批要压近两百颗，反复捏紧、定位和扶布会一起影响体力和成品。人体工学看人、工具和工作怎样配合，也看同一种工具放到不同工作量里会怎样。台式压机把反复捏紧改成长杆下压，装模试压和逐颗检查仍有用。"
+    "storyBody": "“Could you lend me a hand?”\n\nThe driver from the theater was passing my workbench. I asked him to hold down the hem of a jacket. “What's your left hand doing?” he asked.\n\nMy left hand was helping my right squeeze the pliers.\n\nThat morning a coworker had warned me that twenty-four stage jackets with eight snaps apiece would keep me busy. “How hard can it be?” I'd said. “Click, click, click.”\n\nAt first I held the fabric with my left hand, squeezed with my right and landed each snap right on its chalk dot. Then the base of my thumb started to burn. My knuckles went white. My left hand went to help. The fabric slipped and the snap went crooked.\n\nI went outside and shook my hand out. The next few went on straight and quick. Soon my left hand was back on the pliers. Ping went the tin. Another snap I'd had to take out.\n\nThe driver had scenery to load. On his way out he pointed to the corner. “Could that help?”\n\nNine jackets left. Seventy-two snaps. An hour till the four o'clock pickup. I looked where he was pointing. There was the little press we used to crimp metal rings round holes in fabric. It had a lovely long lever.\n\nIt took me a good ten minutes to change the fittings to match these snaps. I tried a few on a scrap of fabric, fastened them and tugged. The snaps held and the cloth didn’t rip.\n\nThis time I lined up the chalk dot and moved my left hand well to the side to steady the fabric. With my right I pushed the lever down. Click. My left hand was still holding the fabric, ready to slide the next dot into place.\n\nJust before loading, I did up the last jacket from top to bottom and replaced one loose snap. The driver picked up the pliers. “Still want these?”\n\n“Yes!” I opened the repair kit that traveled with the show. “What if we lose one halfway through a performance?”",
+    "storyBodyZh": "“师傅，能不能借我一只手？”\n\n来接演出服的司机正好路过，我请他帮我按住夹克下摆。他挺好奇：“你那只左手呢？”\n\n我的左手正跟右手一块儿使劲捏钳子。\n\n早上同事说，二十四件演出夹克，每件八颗按扣，够我忙的。我还说：“不就嘁哩喀嚓捏几下的事嘛。”\n\n起先左手扶布，右手一捏，咔，正好落在粉笔点上。做到后来右手虎口发热，指节捏得发白，左手忍不住去帮忙。布一滑，扣子就歪。\n\n我出去甩了甩手。回来头几颗又准又快，没过多久，左手又摸上了钳柄。叮，铁盘里又多了一颗拆下来的扣子。\n\n司机得去装布景，临走朝墙角指了指：“那个能帮你吗？”还剩九件，七十二颗扣子，离四点装车还有一个钟头。我顺着他指的方向，看见墙角桌上那台压机，平常拿它给布孔镶金属圈。压头上连着一根长长的把手。\n\n我花了十几分钟装上配这款按扣的模具，先在碎布上试了几颗，扣好扯一扯。扣得牢，布也没破。\n\n这回我把粉笔点对准，左手退到一旁扶住布，右手把长柄往下一压。咔。左手还扶着布，顺势把下一个点送了过去。\n\n临装车前，我把最后一件夹克从头扣了一遍，换掉一颗松的。司机拎起手钳问：“这东西还要吗？”\n\n“要！”我拉开随车的补衣箱，“万一演到一半掉一颗呢？”",
+    "explanation": "Ergonomics looks at how people, tools and tasks fit together. Repeated squeezing pulled the left hand off the fabric. With the long lever the right hand could press down while the left kept the fabric steady.",
+    "explanationZh": "人体工学研究人、工具和工作怎样配合。反复捏钳子时，左手被叫去帮忙，布就容易滑。长柄压机让右手改用下压，左手能一直管着布。"
   },
   {
     "id": "0212-design-constraints",
@@ -3834,93 +3814,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0212",
     "fieldTitle": "Fashion interior and industrial design",
     "fieldTitleZh": "时尚、室内与工业设计",
-    "title": "The Arch Before Loading",
-    "titleZh": "装车前的拱门",
-    "summary": "The arch won’t go into the van, and making it narrower makes the puppets bump ears. Nina traces the instruction to make it in one piece.",
-    "summaryZh": "拱门装不进面包车，缩窄又让两个木偶撞了耳朵。岑宁找到了写下“整块”那句话的人。",
+    "title": "The Rabbits Object",
+    "titleZh": "兔子不肯剪耳朵",
+    "summary": "I made a joke in rehearsal. The next morning two rabbits came looking for me.",
+    "summaryZh": "我在排练时开了句玩笑，第二天，两只兔子就找上了门。",
     "storyParagraphs": [
-      "The carpenter held the paper template up to the back of the van while Nina reached for it from inside. As soon as one side went in, the other caught on the door frame. They tried a different angle. Wooden strips braced the paper so it would hold the shape of the arch, and it wouldn’t bend.",
-      "“We start loading a little after four,” he said. “Give me a drawing I can build.”",
-      "Nina had already tried narrowing the arch. At rehearsal the night before, two puppets had poked their heads out from either side and knocked long ears in the new opening. She’d put the width back. The rear doors had just 118 centimetres of clearance at their narrowest point. The arch had to span 2.4 metres onstage.",
-      "She went back to the rehearsal room. “When did we decide the top had to be one piece?”",
-      "“I remember saying I didn’t want people to see the seams,” the director said. “Why?”",
-      "Nina looked down at the drawing. The pencilled words *one piece* were in her own handwriting. She cut the small paper mock-up on her desk into three and taped it together from behind. A join cut right across the pattern. She found a piece of cloth, drew the pattern on it in one sweep and draped it over the paper. The director let go of the cloth and took two steps back towards the front row.",
-      "“This rolls up, right?”",
-      "By afternoon the posts had gone into the van lengthways and all three curved pieces had been through the door separately. Nina was about to put away her tape measure when the performers came to try the setup. They kept turning the curved pieces over to work out what went where. Nineteen minutes. At the next venue they had fifteen between acts.",
-      "Nina crouched and stuck big numbers to the backs of the three pieces. She asked them to roll the fabric back up and try the full setup again from the way everything would come out of the van. This time it took thirteen minutes, with the feet of the set inside the marked aisle line. She noted which parts they’d need first at the next stop and asked the crew to load those last.",
-      "The carpenter pushed the roll of cloth a little farther in. The doors latched. On the drawing in Nina’s hands, the arch was as wide as ever."
+      "I walked into rehearsal and two rabbits lunged at me, one from either side.",
+      "“We hear you're planning to cut off our ears.”",
+      "It was my first time designing a set for a puppet show. We needed an arch 2.4 meters across. The back door of the van narrowed to just 1.18 meters. The carpenter and I had tried every angle with a full-size paper pattern stiffened with strips of wood. No luck.",
+      "Last night I'd tried narrowing the arch. When the rabbits poked their heads through together, their ears collided with a slap. I'd made a little joke. Now here they were to take it up with me.",
+      "The two puppeteers perched a rabbit on each of my shoulders and marched me over to the director. “Does the top of the arch have to be one piece?” I asked.",
+      "“Says who? All I said was that even from the front row, I didn't want to see a seam.”",
+      "I turned the drawing over. ONE PIECE. Beautiful handwriting. Mine.",
+      "I cut my scale model into three pieces, put them back together and stretched one piece of patterned fabric over the top. The pattern ran right across. The carpenter made the real thing. All three sections fit through the van door separately. The posts went in lengthwise. The fabric rolled up.",
+      "But the puppeteers spent ages figuring out which ends went together. From unloading to a finished arch took nineteen minutes. At the next venue we'd have fifteen. I put big numbers on the backs of the sections and asked them to try again, starting with unloading. Thirteen minutes. The director tried a few seats in the front row and couldn’t spot a seam. The rabbits popped their heads through side by side, with room between their ears.",
+      "Before we left I tapped on the window of the cast van. “Any more complaints?” Four long ears rose slowly into view.",
+      "“All present and accounted for.”"
     ],
     "storyParagraphsZh": [
-      "木工把纸样举到面包车尾门前。岑宁在车里接，左边进来一点，右边就顶住了。他们又转了一次。为了保住拱的形状，纸样背后钉着木条，没法弯。",
-      "“四点多就得往里装。”木工说，“你给我一张能做的图。”",
-      "岑宁试过把拱门缩窄。昨晚排练，木偶从两边探出头，长耳朵在新门框里撞了个正着。她只好把开口改回来。车门最窄的地方只有一米一八，舞台上那道拱却要横跨两米四。",
-      "她回排练厅问导演：“咱们什么时候定的，拱顶非得用一整块板？”",
-      "“我只记得说别让人看见接缝。怎么了？”",
-      "岑宁低头看图。铅笔写的“整块”是她自己的字。她拿起剪刀，把桌上那份小纸样剪成三段，用胶带从背后接起来。正面一道缝横在花纹中间，很显眼。她又找了张布，把连续的图案画在布上，罩住纸样。导演松开布角，往第一排退了两步。",
-      "“这个能卷起来吧？”",
-      "到下午，两根侧柱能顺着车厢送进去，三段拱梁也分别试过了车门。岑宁刚想收卷尺，两名演员就来试搭。他们把几块弧梁翻来覆去，找了半天才接对。十九分钟。下一站只给十五分钟换场。",
-      "岑宁蹲下，在三段梁的背面贴上大号数字。她请两人把布套也卷回去，照下一站卸出来的样子，从头再搭一遍。这回十三分钟，底座也在通道线里。她在装车单上写下卸车先用的几件，叫他们最后再塞进去。",
-      "关门前，木工把卷好的布往里推了一截。车门扣上。岑宁手里的图上，那道拱还是原来那么宽。"
+      "我刚进排练厅，两只兔子就一左一右地扑上来。",
+      "“听说你要剪我们的耳朵？”",
+      "这是我第一次给木偶剧做布景。台上那道拱门得有两米四宽，装布景的面包车尾门最窄的地方才一米一八。木工跟我抱着一块钉了木条的大纸样，横着竖着试了半天，怎么都塞不进去。",
+      "昨晚我试着把门缩窄，两只兔子同时从门里探头，耳朵啪地撞在了一起。我随口开了句玩笑，今早她俩就来兴师问罪了。",
+      "两名演员把兔子一左一右架在我肩上，押着我去找导演：“拱顶非得用一整块板吗？”",
+      "“谁说的？我只说过，坐第一排也别看见当中有条缝。”",
+      "我把图纸翻过来。“整块”两个字，写得真漂亮。我的字。",
+      "我把小纸样剪成三段，拼好，拿一整幅画着花纹的布蒙在外头。花纹从左到右连成一气。木工照这个办法做出来，三段梁分别过了车门，立柱顺着车厢一送就进去了，花布卷成了一卷。",
+      "可两名演员从卸车到搭好拱门，光是辨认哪两头能接上就折腾了好久，总共十九分钟。下一站换场只给十五分钟。我在三段梁背后标上大号数字，请她们从卸车开始重新试。十三分钟。导演坐在第一排，左右挪了几个座位也没找到接缝。两只兔子并排探出脑袋，耳朵中间还有空当。",
+      "开车前，我敲了敲演员那辆车的窗户：“还有意见吗？”车窗里慢慢竖起四只长耳朵。",
+      "“报告，一只也没剪。”"
     ],
     "conceptName": "Design constraints",
     "conceptNameZh": "设计约束",
     "explanationParagraphs": [
-      "Door clearance, the marked aisle and a two-person, fifteen-minute changeover all need to be checked on the actual set. A continuous-looking arch was a design requirement. A single piece of board was Nina’s first way of meeting it. Tracing each requirement back to its source showed where she had room to work. Thirteen minutes was one repeat trial. A new crew or venue would merit another check."
+      "Design constraints are conditions a solution has to meet. The arch must fit through the van door, go up in fifteen minutes and show no seam. A single piece was the designer’s first idea for making it work."
     ],
     "explanationParagraphsZh": [
-      "车门的净宽、通道线和两人十五分钟的换场时间，都要在实物上核对。观众要看到连贯的拱门，这是一项设计要求。用整块板做拱顶，是岑宁先想到的实现办法。把要求追到它的来源，才看得出哪里有余地。十三分钟是一次复测结果，换团队或场地还要重新检查。"
+      "设计约束划出了方案必须满足的条件。车门要过得去，十五分钟内要搭完，观众还不能看见接缝。做成整块只是设计者先想到的办法。"
     ],
     "mode": "concept-fable",
     "status": "approved",
     "overallZh": "一整块板是岑宁原来选的做法。能装车、搭得快、从台下看连贯，才是方案得经得住的检验。",
     "overall": "A one-piece top was Nina’s first design. The set still had to fit the van, go up in time and read as one arch from the audience.",
     "moduleZh": {
-      "intro": "拱门装不进面包车，缩窄又让两个木偶撞了耳朵。岑宁找到了写下“整块”那句话的人。",
-      "diagramTitle": "把真实约束和旧做法分开",
+      "intro": "兔耳、车门，还有十五分钟",
+      "diagramTitle": "拱门要通过哪些考验？",
       "diagramSteps": [
-        "量出车门和舞台的条件",
-        "追问为什么要一整块",
-        "分开承重构件和连续图案",
-        "用试搭找出真正费时的地方",
-        "标顺序并按现场条件复试"
+        "排练",
+        "装车",
+        "换场"
       ],
       "diagramStepNotes": [
-        "车门净宽一米一八。拱门缩窄后，两个木偶在开口碰了耳朵。",
-        "导演要观众看不见接缝。写下“整块”的人是岑宁。",
-        "两根侧柱沿车厢送入，三段拱梁分别过门。连贯的图案放在可卷的布套上。",
-        "两人第一次花了十九分钟，慢在翻找构件顺序。",
-        "贴上大号数字后，两人十三分钟搭好，底座留在通道线内。先用的构件最后装车。"
+        "缩窄后两只兔子没法一起探头。",
+        "分段能进车，整幅布能遮缝。",
+        "标号后，两名演员这次用了十三分钟，导演又从第一排检查外观。"
       ],
       "mapping": [
-        "车门净宽和换场时间 → 可测试的硬条件。",
-        "连续图案 → 舞台效果，可以有不同做法。"
+        "排练 → 缩窄后两只兔子没法一起探头。",
+        "换场 → 标号后，两名演员这次用了十三分钟，导演又从第一排检查外观。"
       ],
-      "boundary": "实测尺寸和场地要求要核对。设计要求也应问清来源和理由。一次十三分钟试搭只能说明这两人在这次条件下做到了。",
-      "reflection": "摊位货架要穿过窄门，同时保留陈列宽度。你打算量哪些尺寸、试哪些动作？"
+      "boundary": "换场地、换车或换搭台人，都可能需要重新测试。",
+      "reflection": "想给出租屋做书桌，哪些条件非满足不可？喜欢的造型可以怎么改？"
     },
     "module": {
-      "intro": "The arch won’t go into the van, and making it narrower makes the puppets bump ears. Nina traces the instruction to make it in one piece.",
-      "diagramTitle": "Separate fixed constraints from an earlier design choice",
+      "intro": "Rabbit ears, a van door and fifteen minutes",
+      "diagramTitle": "Putting the arch to the test",
       "diagramSteps": [
-        "Check the van and stage dimensions",
-        "Ask why the top had to be one piece",
-        "Separate the frame from the continuous pattern",
-        "See what actually slows the setup",
-        "Label the pieces and run the test again"
+        "Rehearsal",
+        "Loading",
+        "Scene change"
       ],
       "diagramStepNotes": [
-        "The van door is 118 centimetres wide at its narrowest. When the arch is narrowed, the puppets’ ears collide.",
-        "The director wants an uninterrupted view from the audience. “One piece” came from Nina’s own drawing.",
-        "Two posts travel lengthways and three sections fit through the door separately. The continuous pattern goes on a rollable fabric cover.",
-        "The first two-person trial takes nineteen minutes because the performers keep turning the sections over to find their order.",
-        "With big numbers the pair finish in thirteen minutes and stay within the aisle line. The first parts needed are loaded last."
+        "A narrower opening leaves too little room for both rabbits.",
+        "Sections fit through the van door. One fabric cover hides the joins.",
+        "With numbers the pair finish in thirteen minutes on this attempt. The director checks the view from the front row."
       ],
       "mapping": [
-        "Door clearance and changeover time → Constraints that can be tested.",
-        "Continuous pattern → A stage effect that can be achieved in different ways."
+        "Rehearsal → A narrower opening leaves too little room for both rabbits.",
+        "Scene change → With numbers the pair finish in thirteen minutes on this attempt. The director checks the view from the front row."
       ],
-      "boundary": "Confirm measured clearances and venue requirements, and trace design requirements to their purpose. One thirteen-minute trial tells you what this pair achieved under those conditions.",
-      "reflection": "A market shelf has to go through a narrow door and retain its display width. What would you measure and what would you test?"
+      "boundary": "A different venue, vehicle or crew might call for another trial.",
+      "reflection": "Which conditions must a desk in a rented room meet? Which parts of your favorite design could change?"
     },
     "referencesZh": [
       {
@@ -3969,10 +3943,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "collection": "field-core-fables",
-    "storyBody": "The carpenter held the paper template up to the back of the van while Nina reached for it from inside. As soon as one side went in, the other caught on the door frame. They tried a different angle. Wooden strips braced the paper so it would hold the shape of the arch, and it wouldn’t bend.\n\n“We start loading a little after four,” he said. “Give me a drawing I can build.”\n\nNina had already tried narrowing the arch. At rehearsal the night before, two puppets had poked their heads out from either side and knocked long ears in the new opening. She’d put the width back. The rear doors had just 118 centimetres of clearance at their narrowest point. The arch had to span 2.4 metres onstage.\n\nShe went back to the rehearsal room. “When did we decide the top had to be one piece?”\n\n“I remember saying I didn’t want people to see the seams,” the director said. “Why?”\n\nNina looked down at the drawing. The pencilled words *one piece* were in her own handwriting. She cut the small paper mock-up on her desk into three and taped it together from behind. A join cut right across the pattern. She found a piece of cloth, drew the pattern on it in one sweep and draped it over the paper. The director let go of the cloth and took two steps back towards the front row.\n\n“This rolls up, right?”\n\nBy afternoon the posts had gone into the van lengthways and all three curved pieces had been through the door separately. Nina was about to put away her tape measure when the performers came to try the setup. They kept turning the curved pieces over to work out what went where. Nineteen minutes. At the next venue they had fifteen between acts.\n\nNina crouched and stuck big numbers to the backs of the three pieces. She asked them to roll the fabric back up and try the full setup again from the way everything would come out of the van. This time it took thirteen minutes, with the feet of the set inside the marked aisle line. She noted which parts they’d need first at the next stop and asked the crew to load those last.\n\nThe carpenter pushed the roll of cloth a little farther in. The doors latched. On the drawing in Nina’s hands, the arch was as wide as ever.",
-    "storyBodyZh": "木工把纸样举到面包车尾门前。岑宁在车里接，左边进来一点，右边就顶住了。他们又转了一次。为了保住拱的形状，纸样背后钉着木条，没法弯。\n\n“四点多就得往里装。”木工说，“你给我一张能做的图。”\n\n岑宁试过把拱门缩窄。昨晚排练，木偶从两边探出头，长耳朵在新门框里撞了个正着。她只好把开口改回来。车门最窄的地方只有一米一八，舞台上那道拱却要横跨两米四。\n\n她回排练厅问导演：“咱们什么时候定的，拱顶非得用一整块板？”\n\n“我只记得说别让人看见接缝。怎么了？”\n\n岑宁低头看图。铅笔写的“整块”是她自己的字。她拿起剪刀，把桌上那份小纸样剪成三段，用胶带从背后接起来。正面一道缝横在花纹中间，很显眼。她又找了张布，把连续的图案画在布上，罩住纸样。导演松开布角，往第一排退了两步。\n\n“这个能卷起来吧？”\n\n到下午，两根侧柱能顺着车厢送进去，三段拱梁也分别试过了车门。岑宁刚想收卷尺，两名演员就来试搭。他们把几块弧梁翻来覆去，找了半天才接对。十九分钟。下一站只给十五分钟换场。\n\n岑宁蹲下，在三段梁的背面贴上大号数字。她请两人把布套也卷回去，照下一站卸出来的样子，从头再搭一遍。这回十三分钟，底座也在通道线里。她在装车单上写下卸车先用的几件，叫他们最后再塞进去。\n\n关门前，木工把卷好的布往里推了一截。车门扣上。岑宁手里的图上，那道拱还是原来那么宽。",
-    "explanation": "Door clearance, the marked aisle and a two-person, fifteen-minute changeover all need to be checked on the actual set. A continuous-looking arch was a design requirement. A single piece of board was Nina’s first way of meeting it. Tracing each requirement back to its source showed where she had room to work. Thirteen minutes was one repeat trial. A new crew or venue would merit another check.",
-    "explanationZh": "车门的净宽、通道线和两人十五分钟的换场时间，都要在实物上核对。观众要看到连贯的拱门，这是一项设计要求。用整块板做拱顶，是岑宁先想到的实现办法。把要求追到它的来源，才看得出哪里有余地。十三分钟是一次复测结果，换团队或场地还要重新检查。"
+    "storyBody": "I walked into rehearsal and two rabbits lunged at me, one from either side.\n\n“We hear you're planning to cut off our ears.”\n\nIt was my first time designing a set for a puppet show. We needed an arch 2.4 meters across. The back door of the van narrowed to just 1.18 meters. The carpenter and I had tried every angle with a full-size paper pattern stiffened with strips of wood. No luck.\n\nLast night I'd tried narrowing the arch. When the rabbits poked their heads through together, their ears collided with a slap. I'd made a little joke. Now here they were to take it up with me.\n\nThe two puppeteers perched a rabbit on each of my shoulders and marched me over to the director. “Does the top of the arch have to be one piece?” I asked.\n\n“Says who? All I said was that even from the front row, I didn't want to see a seam.”\n\nI turned the drawing over. ONE PIECE. Beautiful handwriting. Mine.\n\nI cut my scale model into three pieces, put them back together and stretched one piece of patterned fabric over the top. The pattern ran right across. The carpenter made the real thing. All three sections fit through the van door separately. The posts went in lengthwise. The fabric rolled up.\n\nBut the puppeteers spent ages figuring out which ends went together. From unloading to a finished arch took nineteen minutes. At the next venue we'd have fifteen. I put big numbers on the backs of the sections and asked them to try again, starting with unloading. Thirteen minutes. The director tried a few seats in the front row and couldn’t spot a seam. The rabbits popped their heads through side by side, with room between their ears.\n\nBefore we left I tapped on the window of the cast van. “Any more complaints?” Four long ears rose slowly into view.\n\n“All present and accounted for.”",
+    "storyBodyZh": "我刚进排练厅，两只兔子就一左一右地扑上来。\n\n“听说你要剪我们的耳朵？”\n\n这是我第一次给木偶剧做布景。台上那道拱门得有两米四宽，装布景的面包车尾门最窄的地方才一米一八。木工跟我抱着一块钉了木条的大纸样，横着竖着试了半天，怎么都塞不进去。\n\n昨晚我试着把门缩窄，两只兔子同时从门里探头，耳朵啪地撞在了一起。我随口开了句玩笑，今早她俩就来兴师问罪了。\n\n两名演员把兔子一左一右架在我肩上，押着我去找导演：“拱顶非得用一整块板吗？”\n\n“谁说的？我只说过，坐第一排也别看见当中有条缝。”\n\n我把图纸翻过来。“整块”两个字，写得真漂亮。我的字。\n\n我把小纸样剪成三段，拼好，拿一整幅画着花纹的布蒙在外头。花纹从左到右连成一气。木工照这个办法做出来，三段梁分别过了车门，立柱顺着车厢一送就进去了，花布卷成了一卷。\n\n可两名演员从卸车到搭好拱门，光是辨认哪两头能接上就折腾了好久，总共十九分钟。下一站换场只给十五分钟。我在三段梁背后标上大号数字，请她们从卸车开始重新试。十三分钟。导演坐在第一排，左右挪了几个座位也没找到接缝。两只兔子并排探出脑袋，耳朵中间还有空当。\n\n开车前，我敲了敲演员那辆车的窗户：“还有意见吗？”车窗里慢慢竖起四只长耳朵。\n\n“报告，一只也没剪。”",
+    "explanation": "Design constraints are conditions a solution has to meet. The arch must fit through the van door, go up in fifteen minutes and show no seam. A single piece was the designer’s first idea for making it work.",
+    "explanationZh": "设计约束划出了方案必须满足的条件。车门要过得去，十五分钟内要搭完，观众还不能看见接缝。做成整块只是设计者先想到的办法。"
   },
   {
     "id": "0213-visual-hierarchy",
@@ -10096,42 +10070,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Finance banking and insurance",
     "fieldTitleZh": "金融、银行与保险",
     "mode": "mechanism-explainer",
-    "title": "Two Vests at the Beach",
-    "summary": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts.",
+    "title": "Two Vests by the Sea",
+    "summary": "The man at the ice cream stand watched me peel off my blue vest. Underneath, to his surprise, was a red one.",
     "storyParagraphs": [
-      "Leah got to the beach and found the pedal boat shed shut. The owner stuck his head out to say it was too windy to send the boats out. She pulled off her staff vest. Underneath was another one, with the kayak shop’s name across it. She reached for her phone to ask if she could start her afternoon shift early. The message beat her to it. “Don’t come over. We’ve brought all the boats in.”",
-      "On Saturdays she worked at one stand in the morning and the other in the afternoon. They didn’t get quite the same customers. Last Saturday all the pedal boats had gone out by midmorning, while at the kayak shop she’d had time to sit and eat lunch. Today the waves washed right up the ramp both shops used. The owners locked up separately. A whole day’s pay was gone.",
-      "The indoor pool had asked if she could put away the floats on Saturdays. It meant twenty more minutes on the road, and the beach regulars tipped better. She’d said no. On her way home she called to ask if she could take one pool shift a week. Once both places confirmed the rota, she swapped her morning shift for the pool job and kept her afternoons at the kayak shop.",
-      "The following Saturday was windy again. Leah had just pulled a blue float out of the pool when the kayak shop sent a message: no boats that day. She’d still need a few more shifts for the bike light she’d been saving for. This time she’d lost the afternoon, and she’d still be paid for the morning. She slid the float into its rack and pushed open the changing-room door. Inside she could hear the kids blow-drying their hair."
+      "I used to change jobs at noon every Saturday just by taking off a vest.",
+      "Mornings I rented out pedal boats in a blue vest. Afternoons I worked at the kayak shop at the other end of the pier, in red. Both paid for the hours I actually worked, plus whatever tips I made. I barely had time to eat a sandwich between shifts, so I wore the red one underneath.",
+      "The first time the man at the ice cream stand saw me change, he laughed. “Take off one more and do you work for me?”",
+      "I thought I’d picked my jobs pretty well. A slow day at one shop could be a great day at the other. One Saturday we rented out just two kayaks all afternoon, but every pedal boat had gone out that morning. The tips alone paid for two days of lunches.",
+      "The following Saturday I’d barely got to the pier when my boss waved me away.",
+      "“Go home. Too windy to take the boats out.”",
+      "I pulled off my blue vest. I was about to call the kayak shop and ask if I could start early when my phone rang.",
+      "“Don’t come in this afternoon.”",
+      "I stood there watching wave after wave wash up the ramp both shops used to launch their boats.",
+      "I looked down at the red vest I was wearing and the blue one in my hand. I went home with two uniforms and a day’s pay of exactly zero.",
+      "Later I traded the morning shift for a job putting away kickboards at the indoor pool. It added twenty minutes to the round trip, and nobody tipped. I could still make the kayak shift.",
+      "On my first day the wind picked up again. I was sliding the last blue kickboard onto the rack when the kayak shop texted to cancel my shift. This time I’d already earned the morning’s pay.",
+      "A few days ago the man at the ice cream stand actually asked if I’d like to work for him this summer.",
+      "I used to have just one question. How much an hour?",
+      "This time I asked, “Are you open when it’s windy?”"
     ],
     "overall": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts.",
     "conceptName": "Diversification",
     "explanationParagraphs": [
-      "Diversification depends on how exposures behave together. The two shops attract different customers, but a rough sea can close both because they use the same ramp. An indoor pool and a kayak shop respond differently to that particular disruption, so holding both jobs reduces Leah’s exposure to it. Other scenarios can still affect both sources at once."
+      "How much diversification reduces risk depends on what could hurt several sources of income at once. The shops had different customers, but a strong wind closed them both. With a shift indoors, that particular wind cost half a day’s pay."
     ],
     "module": {
-      "intro": "Ask what keeps each source of income going and what can stop them both at once.",
-      "diagramTitle": "What could stop both paychecks?",
+      "intro": "How much of a Saturday’s pay could survive a change in the weather?",
+      "diagramTitle": "Two shifts, one ramp",
       "diagramSteps": [
-        "Look at each shop’s customers",
-        "Find what the shops share",
-        "See a shared loss",
-        "Replace one source",
-        "Compare under the same disruption"
+        "Different customers",
+        "A shared risk",
+        "A different morning"
       ],
       "diagramStepNotes": [
-        "Pedal boats and kayaks aren’t always busy at the same time.",
-        "Both use the same ramp and need suitable conditions on the water.",
-        "The waves reach the ramp, both shifts are called off, and Leah loses a full day’s pay.",
-        "She trades the morning beach shift for one at the pool, accepting the longer trip and fewer tips.",
-        "When the wind returns, the kayak shift stops and the morning pool shift still pays."
+        "Tips from the pedal boats could make up for a slow afternoon at the kayak shop.",
+        "Both shops used the same ramp. Both shifts vanished.",
+        "The pool took longer to get to but stayed open on a windy day."
       ],
       "mapping": [
-        "Two different staff vests and one ramp → Separate sources can depend on the same condition.",
-        "Pool and kayak shifts → They respond differently to this one type of disruption."
+        "Different customers → Tips from the pedal boats could make up for a slow afternoon at the kayak shop.",
+        "A different morning → The pool took longer to get to but stayed open on a windy day."
       ],
-      "boundary": "One weekend helps identify one shared risk. The pool can close too. In an investment portfolio, the weights of each holding, how returns move together, and shocks that reach the entire market all matter. A count of fund names or one day’s prices tells you little about overall risk.",
-      "reflection": "A group keeps backup files on two computers locked in the same office. A lock repair makes both copies unavailable. What new backup would address that problem, and what risk might both copies still share?"
+      "boundary": "A pool can close too. One windy day reveals one shared risk. Overall risk also depends on the share of income from each job and how earnings tend to change together.",
+      "reflection": "Both your weekend jobs depend on big trade fairs. What would you ask a third employer?"
     },
     "references": [
       {
@@ -10154,41 +10135,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       }
     ],
     "titleZh": "海边的两件背心",
-    "summaryZh": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。",
+    "summaryZh": "卖冰淇淋的大叔看我脱了蓝背心，里面居然还套着一件红的。",
     "storyParagraphsZh": [
-      "韩青赶到海边，脚踏船棚子关着。老板从里头探出头，说风太大，今天不开船。韩青脱了工作背心。里面还有一件，印着另一头那家皮划艇店的名字。她拿起手机，想问下午那班能不能早点去。屏幕先亮了。“别过来了，今天的船全拖回来了。”",
-      "她星期六上午在这家，下午在那家。来划船的人不大一样。上周脚踏船一早就租完了，皮划艇那班却闲得能坐着吃完午饭。今天浪一直推到两家共用的下水坡上。两店各自上了锁，她少了整天的工钱。本来这天赚的还要留一部分买车灯。",
-      "上周室内游泳馆问她要不要星期六来收泳板。那里来回多走二十分钟，海边熟客给的小费也多，她原本回绝了。这天回家时她又给泳馆打电话，商量能否每周去一班。两边都确认了下周排班，她把上午那班换到泳馆，下午还去带皮划艇。",
-      "下个星期六又刮风。韩青刚从泳池里捞起一块蓝色泳板，皮划艇老板发来停航的消息。车灯还得再攒几班。这回没了下午，上午这半天还算数。她把泳板插进架子，推开更衣室的门，里头是孩子们吹头发的声音。"
+      "以前每到星期六中午，我只要脱掉一件背心，就算换了份工作。",
+      "上午我帮人出租脚踏船，穿蓝背心。下午去码头另一头的皮划艇店，穿红的。两家都按实际干的钟点付钱，客人还会给些小费。两班之间只够我啃个三明治，我索性把红的穿在里面。",
+      "卖冰淇淋的大叔头一回见我换班，笑着问：“再脱一件，是不是就该来我这儿上班了？”",
+      "我一直觉得自己挺会挑工作。两家店的生意有好有坏，倒也能互相补一补。有个星期六，下午只租出去两条皮划艇，好在上午脚踏船全租光了，光是小费就够我吃两天午饭。",
+      "隔了一个星期，我刚到海边，老板就冲我摆手。",
+      "“回去吧，今天风太大，不开船了。”",
+      "我脱下蓝背心，正准备给皮划艇店打电话，问问能不能早点过去，手机先响了。",
+      "“下午也别来了。”",
+      "我站在码头上，看着海浪一阵阵漫过两家店平时给船下水用的那条斜坡。",
+      "我低头看看身上的红背心，又看看手里的蓝背心。那天，我带着两件工作服回了家，一分钱也没挣着。",
+      "后来，我把星期六上午的工作换到了室内游泳馆，帮忙收拾浮板。来回得多花二十分钟，也没人给小费。好在收工早，下午还能赶去皮划艇店。",
+      "头一回去上班，外头又刮起了大风。",
+      "收到皮划艇店取消下午班次的短信时，我正把最后一块蓝色浮板放回架子上。上午这半天，算是挣着了。",
+      "前几天，卖冰淇淋的大叔还真来问我，暑假愿不愿意去他那儿帮忙。",
+      "搁以前，我肯定先问一小时给多少钱。",
+      "这次我先问了句：“叔，刮大风的时候，您还出摊吗？”"
     ],
     "overallZh": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。",
     "conceptNameZh": "分散化",
     "explanationParagraphsZh": [
-      "分散化要看不同来源在同一种变化下会不会一起受影响。两家店的客人不完全一样，却都要用同一个下水坡。一场风就能让两份收入同时停掉。泳馆和皮划艇店受海况影响不同，放在一起能减轻这一种风险。比较多种情形，才知道还有哪些风险会同时发生。"
+      "分散化能不能降低风险，要看几份收入会在什么情况下同时受影响。两家船店的客流有时能互补，遇上大风却得一起关门。换到室内泳馆，至少这阵风只吹走了半天工钱。"
     ],
     "moduleZh": {
-      "intro": "把注意力放在每份收入凭什么继续，以及它们在哪些条件下会一起消失。",
-      "diagramTitle": "两份收入有几个停工原因",
+      "intro": "两份工作顶不顶得住一次坏天气？",
+      "diagramTitle": "两班工作，一条下水坡",
       "diagramSteps": [
-        "先看各自的客流",
-        "找到共同依赖",
-        "看一次同时减少",
-        "换掉一部分来源",
-        "到相同变化再比较"
+        "客人不同",
+        "风吹过来",
+        "换掉一班"
       ],
       "diagramStepNotes": [
-        "脚踏船和皮划艇不总在同一天忙，普通客流变化不一定同步。",
-        "两家都用同一个下水坡，两位老板也都得等海况合适。",
-        "风浪淹到下水坡，两班同时取消，少了整天的工钱。",
-        "上午改在泳馆工作，下午继续去皮划艇店，接受更远的路和少一些小费。",
-        "又起风时，下午的海上班取消，上午的泳馆工资仍然拿得到。"
+        "上午脚踏船的小费能补贴下午的冷清。",
+        "两家店共用下水坡，两班工钱一起落空。",
+        "泳馆那班要多赶路，风大时却还能照常上班。"
       ],
       "mapping": [
-        "两件不同的背心、同一个下水坡 → 名义上分开的来源仍可能暴露在同一风险下。",
-        "泳馆和皮划艇店 → 对这个冲击的反应有差别。"
+        "客人不同 → 上午脚踏船的小费能补贴下午的冷清。",
+        "换掉一班 → 泳馆那班要多赶路，风大时却还能照常上班。"
       ],
-      "boundary": "这个周末只帮助识别一种共同风险。泳馆也可能停业。股票组合还要看各自权重、收益的联动和可能共同受影响的市场变化。单看名字多少或一次涨跌不足以判断总体风险。",
-      "reflection": "小组把备用文件放在两台电脑上。两台电脑都锁在同一间办公室，门锁维修的时候都拿不到。再加什么备份能针对这个问题？它还可能有哪种共同风险？"
+      "boundary": "泳馆也可能停业。一次刮风只能看出一种共同风险，算总风险还得看每份收入占多少、平时怎样一起变。",
+      "reflection": "两份兼职都只在周末的大展会上有活儿，你会问第三家雇主什么？"
     },
     "referencesZh": [
       {
@@ -10221,10 +10210,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "reviewRecord": "review/module-batches/social-business-mixed-10-pdc-review.md"
     },
     "collection": "field-core-fables",
-    "storyBody": "Leah got to the beach and found the pedal boat shed shut. The owner stuck his head out to say it was too windy to send the boats out. She pulled off her staff vest. Underneath was another one, with the kayak shop’s name across it. She reached for her phone to ask if she could start her afternoon shift early. The message beat her to it. “Don’t come over. We’ve brought all the boats in.”\n\nOn Saturdays she worked at one stand in the morning and the other in the afternoon. They didn’t get quite the same customers. Last Saturday all the pedal boats had gone out by midmorning, while at the kayak shop she’d had time to sit and eat lunch. Today the waves washed right up the ramp both shops used. The owners locked up separately. A whole day’s pay was gone.\n\nThe indoor pool had asked if she could put away the floats on Saturdays. It meant twenty more minutes on the road, and the beach regulars tipped better. She’d said no. On her way home she called to ask if she could take one pool shift a week. Once both places confirmed the rota, she swapped her morning shift for the pool job and kept her afternoons at the kayak shop.\n\nThe following Saturday was windy again. Leah had just pulled a blue float out of the pool when the kayak shop sent a message: no boats that day. She’d still need a few more shifts for the bike light she’d been saving for. This time she’d lost the afternoon, and she’d still be paid for the morning. She slid the float into its rack and pushed open the changing-room door. Inside she could hear the kids blow-drying their hair.",
-    "storyBodyZh": "韩青赶到海边，脚踏船棚子关着。老板从里头探出头，说风太大，今天不开船。韩青脱了工作背心。里面还有一件，印着另一头那家皮划艇店的名字。她拿起手机，想问下午那班能不能早点去。屏幕先亮了。“别过来了，今天的船全拖回来了。”\n\n她星期六上午在这家，下午在那家。来划船的人不大一样。上周脚踏船一早就租完了，皮划艇那班却闲得能坐着吃完午饭。今天浪一直推到两家共用的下水坡上。两店各自上了锁，她少了整天的工钱。本来这天赚的还要留一部分买车灯。\n\n上周室内游泳馆问她要不要星期六来收泳板。那里来回多走二十分钟，海边熟客给的小费也多，她原本回绝了。这天回家时她又给泳馆打电话，商量能否每周去一班。两边都确认了下周排班，她把上午那班换到泳馆，下午还去带皮划艇。\n\n下个星期六又刮风。韩青刚从泳池里捞起一块蓝色泳板，皮划艇老板发来停航的消息。车灯还得再攒几班。这回没了下午，上午这半天还算数。她把泳板插进架子，推开更衣室的门，里头是孩子们吹头发的声音。",
-    "explanation": "Diversification depends on how exposures behave together. The two shops attract different customers, but a rough sea can close both because they use the same ramp. An indoor pool and a kayak shop respond differently to that particular disruption, so holding both jobs reduces Leah’s exposure to it. Other scenarios can still affect both sources at once.",
-    "explanationZh": "分散化要看不同来源在同一种变化下会不会一起受影响。两家店的客人不完全一样，却都要用同一个下水坡。一场风就能让两份收入同时停掉。泳馆和皮划艇店受海况影响不同，放在一起能减轻这一种风险。比较多种情形，才知道还有哪些风险会同时发生。"
+    "storyBody": "I used to change jobs at noon every Saturday just by taking off a vest.\n\nMornings I rented out pedal boats in a blue vest. Afternoons I worked at the kayak shop at the other end of the pier, in red. Both paid for the hours I actually worked, plus whatever tips I made. I barely had time to eat a sandwich between shifts, so I wore the red one underneath.\n\nThe first time the man at the ice cream stand saw me change, he laughed. “Take off one more and do you work for me?”\n\nI thought I’d picked my jobs pretty well. A slow day at one shop could be a great day at the other. One Saturday we rented out just two kayaks all afternoon, but every pedal boat had gone out that morning. The tips alone paid for two days of lunches.\n\nThe following Saturday I’d barely got to the pier when my boss waved me away.\n\n“Go home. Too windy to take the boats out.”\n\nI pulled off my blue vest. I was about to call the kayak shop and ask if I could start early when my phone rang.\n\n“Don’t come in this afternoon.”\n\nI stood there watching wave after wave wash up the ramp both shops used to launch their boats.\n\nI looked down at the red vest I was wearing and the blue one in my hand. I went home with two uniforms and a day’s pay of exactly zero.\n\nLater I traded the morning shift for a job putting away kickboards at the indoor pool. It added twenty minutes to the round trip, and nobody tipped. I could still make the kayak shift.\n\nOn my first day the wind picked up again. I was sliding the last blue kickboard onto the rack when the kayak shop texted to cancel my shift. This time I’d already earned the morning’s pay.\n\nA few days ago the man at the ice cream stand actually asked if I’d like to work for him this summer.\n\nI used to have just one question. How much an hour?\n\nThis time I asked, “Are you open when it’s windy?”",
+    "storyBodyZh": "以前每到星期六中午，我只要脱掉一件背心，就算换了份工作。\n\n上午我帮人出租脚踏船，穿蓝背心。下午去码头另一头的皮划艇店，穿红的。两家都按实际干的钟点付钱，客人还会给些小费。两班之间只够我啃个三明治，我索性把红的穿在里面。\n\n卖冰淇淋的大叔头一回见我换班，笑着问：“再脱一件，是不是就该来我这儿上班了？”\n\n我一直觉得自己挺会挑工作。两家店的生意有好有坏，倒也能互相补一补。有个星期六，下午只租出去两条皮划艇，好在上午脚踏船全租光了，光是小费就够我吃两天午饭。\n\n隔了一个星期，我刚到海边，老板就冲我摆手。\n\n“回去吧，今天风太大，不开船了。”\n\n我脱下蓝背心，正准备给皮划艇店打电话，问问能不能早点过去，手机先响了。\n\n“下午也别来了。”\n\n我站在码头上，看着海浪一阵阵漫过两家店平时给船下水用的那条斜坡。\n\n我低头看看身上的红背心，又看看手里的蓝背心。那天，我带着两件工作服回了家，一分钱也没挣着。\n\n后来，我把星期六上午的工作换到了室内游泳馆，帮忙收拾浮板。来回得多花二十分钟，也没人给小费。好在收工早，下午还能赶去皮划艇店。\n\n头一回去上班，外头又刮起了大风。\n\n收到皮划艇店取消下午班次的短信时，我正把最后一块蓝色浮板放回架子上。上午这半天，算是挣着了。\n\n前几天，卖冰淇淋的大叔还真来问我，暑假愿不愿意去他那儿帮忙。\n\n搁以前，我肯定先问一小时给多少钱。\n\n这次我先问了句：“叔，刮大风的时候，您还出摊吗？”",
+    "explanation": "How much diversification reduces risk depends on what could hurt several sources of income at once. The shops had different customers, but a strong wind closed them both. With a shift indoors, that particular wind cost half a day’s pay.",
+    "explanationZh": "分散化能不能降低风险，要看几份收入会在什么情况下同时受影响。两家船店的客流有时能互补，遇上大风却得一起关门。换到室内泳馆，至少这阵风只吹走了半天工钱。"
   },
   {
     "id": "0412-moral-hazard",
@@ -15491,43 +15480,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mathematics",
     "fieldTitleZh": "数学",
     "mode": "mechanism-explainer",
-    "titleZh": "只留一颗红星",
-    "summaryZh": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。",
+    "titleZh": "到底是哪一颗",
+    "summaryZh": "我给外甥的幼儿园搭了片星空。他却说，天上多了一颗星。",
     "storyParagraphsZh": [
-      "“开场只留一颗红星。”许曼的声音从观众席传过来。叶秋松开右手。六块星牌就在幕前，她刚又换了个顺序拉绳，红的还是有两颗。",
-      "每块星牌一面红一面白，两颗共用一根绳。拉一下，那一对就同时翻面。木工问要不要把一块拆开。梯子还在门边，观众已经坐满，叶秋得当着大家的面把梯子搬上台。",
-      "她把三对都翻回白面，仰头盯住最外头那一对。一拉，两颗一起红。再拉，两颗又一起白。她再看另外两根绳，各自管着一对，也都是这么装的。开场原本是零颗红星。无论怎么换着拉，每一下都只会多两颗或少两颗。",
-      "“那就两颗吧。”许曼拿起节目单，又指了指舞台左边。“能不能挨在一起？”叶秋顺着第一根绳看到幕边。它管的两颗分在两头。第二根管的也隔着几块牌。三对的两颗都没有挨在一起。",
-      "“左右各一颗，能做到。”她拉了第一根绳，把左右两边的星都翻成红色。许曼把节目单搁回膝盖，没有再叫木工。幕往上升，站在幕后的孩子刚好从两颗红星中间跑出来。"
+      "幼儿园演出前五分钟，外甥把我叫到一边，说有一句台词他没法说了。",
+      "“舅舅，我说我住在那颗红星星上，底下有人问哪颗，我怎么说？”",
+      "刚才试灯时，天上有两颗红星。他跟老师商量过了，开场只要一颗。老师拿着节目单坐在底下，朝我伸出一根手指。我躲在幕边，面前垂着三根细绳。我刚把头顶上六颗星都翻回了白面，红的一面朝里。",
+      "我拉了最外边那根，两头各红了一颗。再拉一下，都白了。换一根，也是拉一下多两颗，再拉一下少两颗。第三根也一样。",
+      "“那你拉快一点呢？”外甥说。",
+      "我还真拉快了。拉到绳子勒得手疼，才想起来仰头看看。每根绳都只管自己的两颗星，谁也碰不着别人的。从一颗红的都没有开始，两颗两颗地加，两颗两颗地减，留给我一晚上也拉不出一颗来。",
+      "木工师傅说，可以搬梯子上台，解开一颗，让它单独翻面。前排的家长已经举起了手机。",
+      "“那就两颗，挨在一起呢？”老师问。",
+      "我挨根看过去，三对里竟没一对是邻居。我把红的全翻回白面，单拉最外边那根给他们看。两头一边一颗，隔着半个天。",
+      "老师把节目单搁回膝盖上。幕一开，孩子们从两颗红星中间跑出来。",
+      "外甥跑到正中，说完那句台词，忽然自己加了一句。",
+      "“左边那颗是我家，右边那颗是我舅舅家。”"
     ],
     "overallZh": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。",
     "conceptNameZh": "不变量",
     "explanationParagraphsZh": [
-      "不变量是执行允许的动作时始终保留的性质。六颗星从全白开始，每次翻转都会让红星多两颗或少两颗，所以红星数一直是偶数。一颗红星不可能出现。两颗通过了奇偶这道检查，但如果每根绳负责的两颗都不相邻，光知道有两颗还不能保证它们挨在一起。"
+      "不变量是按规则怎么操作都不会变的性质。红星有几颗会变，可从全白出发，红星数一直是偶数。至于两颗能不能挨在一起，还得看绳子怎么连。"
     ],
     "moduleZh": {
-      "intro": "先看每一种允许的动作，找出它们都改变不了的性质。",
-      "diagramTitle": "每次拉绳会留下什么",
+      "intro": "为什么能有两颗，却不能只留一颗？",
+      "diagramTitle": "六颗星的翻面机关",
       "diagramSteps": [
-        "先看开场",
-        "核对每根绳",
-        "找出不变的性质",
-        "排除一颗红星",
-        "试出可达的安排"
+        "起初全白",
+        "每次动一对",
+        "再看位置"
       ],
       "diagramStepNotes": [
-        "星牌全白，红星数为零。",
-        "每根绳都只让自己那一对同时翻面。",
-        "红色的总数可以变，奇偶性始终不变。",
-        "一颗是奇数，任何拉绳顺序都到不了。",
-        "两颗通过奇偶检查。第一根绳实测能让左右各出现一颗。"
+        "零也是偶数。",
+        "每颗星只跟固定的搭档一起翻面，红星数每次加二或减二。",
+        "绳子都没连着邻居。最外一根连的是两端。"
       ],
       "mapping": [
-        "全白开场 → 起始状态。",
-        "每次增减两个 → 红星数的奇偶性保持。"
+        "起初全白 → 零也是偶数。",
+        "再看位置 → 绳子都没连着邻居。最外一根连的是两端。"
       ],
-      "boundary": "不变量给出必要条件。满足它之后，具体位置仍可能受配对方式限制。解开一颗、让它能单独翻面，就改变了允许的动作。",
-      "reflection": "四盏灯两两绑在一起，每次只能翻一对。如果初始只有一盏亮，能否只靠这些动作让灯全灭？"
+      "boundary": "偶数是必要条件，不能保证具体位置能实现。解开一颗单独翻，规则就变了。",
+      "reflection": "如果开始时已经有一对是红白各一颗，再拉绳会怎样？"
     },
     "referencesZh": [
       {
@@ -15543,43 +15535,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持通过归纳说明性质在所有可达状态保持；该性质不必是可达状态集合的完整刻画。"
       }
     ],
-    "title": "Just One Red Star",
-    "summary": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one.",
+    "title": "Which One?",
+    "summary": "I’d built a night sky for my nephew’s school play. He said it had one star too many.",
     "storyParagraphs": [
-      "“Just one red star for the opening,” the director called from the seats. Tess let go of the cord. The six stars hung in front of the curtain. She had tried the pulls in yet another order and still had two red ones showing.",
-      "Each star was red on one side and white on the other. Two stars shared a cord, and one pull flipped both together. The carpenter asked if he should untie one. The ladder was still by the door, and Tess would have to carry it onto the stage with the audience already watching.",
-      "She turned all three pairs back to white and looked up at the outside pair. One pull and both went red. Another and both went white. The other two cords each worked a pair the same way. They were starting with zero red stars. No matter which cord she pulled next, the number could only go up or down by two.",
-      "“Make it two, then.” The director picked up her programme and pointed to the left of the stage. “Could they be side by side?” Tess traced the first cord to the edge of the curtain. Its stars were at opposite ends. There were other stars between the ones on the second cord, too. None of the three cords worked a pair of neighbouring stars.",
-      "“One on each side I can do.” Tess pulled the first cord and the two outside stars went red. The director put the programme back on her lap and didn't call the carpenter. The curtain rose, and the children ran out between the two red stars."
+      "Five minutes before his kindergarten play, my nephew pulled me aside. There was a line he couldn’t say.",
+      "“Uncle Ben, when I say I live on that red star, what if someone asks which one?”",
+      "There’d been two red stars up there when we tested the lights. He and his teacher had agreed that there should be just one red star. From a seat out front, program in hand, she held up a single finger.",
+      "Three thin cords hung in the wings. I’d just put all six stars back the way they started, white side out, red side in.",
+      "I pulled the outside cord. A star turned red at either end. Another tug and both went white again. I tried the next cord. Two more reds on the first pull, two fewer on the next. Same thing with the third cord.",
+      "“What if you do it faster?”",
+      "So help me, I did. By the time the cords started cutting into my fingers, I’d thought to look up. Each cord flipped its own two stars. No star belonged to two cords. Start with no red stars, add two or take two away, and I could be here all night trying to get one.",
+      "The carpenter offered to bring a ladder onstage and untie one so we could flip it on its own. Parents in the front row already had their phones out.",
+      "“Two, then,” said the teacher. “Could they be side by side?”",
+      "I traced all three cords. Not one joined a pair of neighbors. I turned the reds back to white and pulled just the outside cord so they could see. One at each end, half a sky apart.",
+      "The teacher laid the program in her lap. Up went the curtain and out ran the kids between the two red stars.",
+      "My nephew stopped at center stage, delivered his line and added one of his own.",
+      "“The one on the left is my house. The one on the right is Uncle Ben’s.”"
     ],
     "overall": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one.",
     "conceptName": "Invariance",
     "explanationParagraphs": [
-      "An invariant is a property preserved by every allowed move. The stars start out all white, and each pull adds two red stars or takes two away, so the count stays even. A single red star is impossible. A count of two passes this check, but whether those two stars can be side by side still depends on which stars share a cord."
+      "An invariant is a property preserved by every allowed move. The number of red stars changes, but starting from all white it stays even. Where two reds can appear depends on the cords."
     ],
     "module": {
-      "intro": "Check every allowed move for a property they all leave unchanged.",
-      "diagramTitle": "What every pull leaves unchanged",
+      "intro": "Why can the crew give him two red stars but never one?",
+      "diagramTitle": "How the six stars turn",
       "diagramSteps": [
-        "Check the starting arrangement",
-        "Check every cord",
-        "Find what stays the same",
-        "Rule out one red star",
-        "Show a reachable arrangement"
+        "Start with white",
+        "Flip a pair",
+        "Check the positions"
       ],
       "diagramStepNotes": [
-        "All six stars are white, so there are zero red ones.",
-        "Each cord flips just its own two stars together.",
-        "The number of red stars can change, but it always stays even.",
-        "One is odd, so no sequence of pulls can get there.",
-        "Two passes the even-count check. Pulling the first cord turns one star on each side red."
+        "Zero is even.",
+        "Each star has a fixed partner. A pull adds or removes two reds.",
+        "No cord links neighbors. The outside cord links the ends."
       ],
       "mapping": [
-        "All stars showing white → The starting state.",
-        "Add or subtract two → The count keeps its parity."
+        "Start with white → Zero is even.",
+        "Check the positions → No cord links neighbors. The outside cord links the ends."
       ],
-      "boundary": "An invariant is a necessary condition. Even when it holds, the way the stars are paired can limit their positions. Untying a star so it can flip on its own would change the allowed moves.",
-      "reflection": "Four lights are tied in pairs. A move flips both lights in one pair. If just one is on to begin with, can you turn them all off using those moves?"
+      "boundary": "An even count is necessary but does not guarantee a particular arrangement. Untying a star changes the rules.",
+      "reflection": "What would happen if one pair started with a red star and a white one?"
     },
     "references": [
       {
@@ -15610,10 +15606,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "“Just one red star for the opening,” the director called from the seats. Tess let go of the cord. The six stars hung in front of the curtain. She had tried the pulls in yet another order and still had two red ones showing.\n\nEach star was red on one side and white on the other. Two stars shared a cord, and one pull flipped both together. The carpenter asked if he should untie one. The ladder was still by the door, and Tess would have to carry it onto the stage with the audience already watching.\n\nShe turned all three pairs back to white and looked up at the outside pair. One pull and both went red. Another and both went white. The other two cords each worked a pair the same way. They were starting with zero red stars. No matter which cord she pulled next, the number could only go up or down by two.\n\n“Make it two, then.” The director picked up her programme and pointed to the left of the stage. “Could they be side by side?” Tess traced the first cord to the edge of the curtain. Its stars were at opposite ends. There were other stars between the ones on the second cord, too. None of the three cords worked a pair of neighbouring stars.\n\n“One on each side I can do.” Tess pulled the first cord and the two outside stars went red. The director put the programme back on her lap and didn't call the carpenter. The curtain rose, and the children ran out between the two red stars.",
-    "storyBodyZh": "“开场只留一颗红星。”许曼的声音从观众席传过来。叶秋松开右手。六块星牌就在幕前，她刚又换了个顺序拉绳，红的还是有两颗。\n\n每块星牌一面红一面白，两颗共用一根绳。拉一下，那一对就同时翻面。木工问要不要把一块拆开。梯子还在门边，观众已经坐满，叶秋得当着大家的面把梯子搬上台。\n\n她把三对都翻回白面，仰头盯住最外头那一对。一拉，两颗一起红。再拉，两颗又一起白。她再看另外两根绳，各自管着一对，也都是这么装的。开场原本是零颗红星。无论怎么换着拉，每一下都只会多两颗或少两颗。\n\n“那就两颗吧。”许曼拿起节目单，又指了指舞台左边。“能不能挨在一起？”叶秋顺着第一根绳看到幕边。它管的两颗分在两头。第二根管的也隔着几块牌。三对的两颗都没有挨在一起。\n\n“左右各一颗，能做到。”她拉了第一根绳，把左右两边的星都翻成红色。许曼把节目单搁回膝盖，没有再叫木工。幕往上升，站在幕后的孩子刚好从两颗红星中间跑出来。",
-    "explanation": "An invariant is a property preserved by every allowed move. The stars start out all white, and each pull adds two red stars or takes two away, so the count stays even. A single red star is impossible. A count of two passes this check, but whether those two stars can be side by side still depends on which stars share a cord.",
-    "explanationZh": "不变量是执行允许的动作时始终保留的性质。六颗星从全白开始，每次翻转都会让红星多两颗或少两颗，所以红星数一直是偶数。一颗红星不可能出现。两颗通过了奇偶这道检查，但如果每根绳负责的两颗都不相邻，光知道有两颗还不能保证它们挨在一起。"
+    "storyBody": "Five minutes before his kindergarten play, my nephew pulled me aside. There was a line he couldn’t say.\n\n“Uncle Ben, when I say I live on that red star, what if someone asks which one?”\n\nThere’d been two red stars up there when we tested the lights. He and his teacher had agreed that there should be just one red star. From a seat out front, program in hand, she held up a single finger.\n\nThree thin cords hung in the wings. I’d just put all six stars back the way they started, white side out, red side in.\n\nI pulled the outside cord. A star turned red at either end. Another tug and both went white again. I tried the next cord. Two more reds on the first pull, two fewer on the next. Same thing with the third cord.\n\n“What if you do it faster?”\n\nSo help me, I did. By the time the cords started cutting into my fingers, I’d thought to look up. Each cord flipped its own two stars. No star belonged to two cords. Start with no red stars, add two or take two away, and I could be here all night trying to get one.\n\nThe carpenter offered to bring a ladder onstage and untie one so we could flip it on its own. Parents in the front row already had their phones out.\n\n“Two, then,” said the teacher. “Could they be side by side?”\n\nI traced all three cords. Not one joined a pair of neighbors. I turned the reds back to white and pulled just the outside cord so they could see. One at each end, half a sky apart.\n\nThe teacher laid the program in her lap. Up went the curtain and out ran the kids between the two red stars.\n\nMy nephew stopped at center stage, delivered his line and added one of his own.\n\n“The one on the left is my house. The one on the right is Uncle Ben’s.”",
+    "storyBodyZh": "幼儿园演出前五分钟，外甥把我叫到一边，说有一句台词他没法说了。\n\n“舅舅，我说我住在那颗红星星上，底下有人问哪颗，我怎么说？”\n\n刚才试灯时，天上有两颗红星。他跟老师商量过了，开场只要一颗。老师拿着节目单坐在底下，朝我伸出一根手指。我躲在幕边，面前垂着三根细绳。我刚把头顶上六颗星都翻回了白面，红的一面朝里。\n\n我拉了最外边那根，两头各红了一颗。再拉一下，都白了。换一根，也是拉一下多两颗，再拉一下少两颗。第三根也一样。\n\n“那你拉快一点呢？”外甥说。\n\n我还真拉快了。拉到绳子勒得手疼，才想起来仰头看看。每根绳都只管自己的两颗星，谁也碰不着别人的。从一颗红的都没有开始，两颗两颗地加，两颗两颗地减，留给我一晚上也拉不出一颗来。\n\n木工师傅说，可以搬梯子上台，解开一颗，让它单独翻面。前排的家长已经举起了手机。\n\n“那就两颗，挨在一起呢？”老师问。\n\n我挨根看过去，三对里竟没一对是邻居。我把红的全翻回白面，单拉最外边那根给他们看。两头一边一颗，隔着半个天。\n\n老师把节目单搁回膝盖上。幕一开，孩子们从两颗红星中间跑出来。\n\n外甥跑到正中，说完那句台词，忽然自己加了一句。\n\n“左边那颗是我家，右边那颗是我舅舅家。”",
+    "explanation": "An invariant is a property preserved by every allowed move. The number of red stars changes, but starting from all white it stays even. Where two reds can appear depends on the cords.",
+    "explanationZh": "不变量是按规则怎么操作都不会变的性质。红星有几颗会变，可从全白出发，红星数一直是偶数。至于两颗能不能挨在一起，还得看绳子怎么连。"
   },
   {
     "id": "0541-proof-by-contradiction",
@@ -15623,43 +15619,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mathematics",
     "fieldTitleZh": "数学",
     "mode": "mechanism-explainer",
-    "titleZh": "零右边的那个空位",
-    "summaryZh": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？",
+    "titleZh": "妈妈，你尽管往小了写",
+    "summaryZh": "女儿给我出了一道题，答多少都行。她连我的答案都懒得看。",
     "storyParagraphsZh": [
-      "顾宁刚把写着“最小的正分数”的贴纸按上墙，女儿就把它揭了下来。“百分之一的左边还能放一个。”学校数学角快开门了，纸尺已经贴好，墙上只剩这么一点空位。",
-      "女儿在一张废纸上写了二百分之一。顾宁挪了挪剩下的纸，打算再画一把放大尺。女儿问：“我再找一个更小的，是不是还得贴一把？”走廊里有人已经在问什么时候可以进来。",
-      "顾宁把贴纸递回去。“先不管尺印到哪里。假设真有一张最小的，所有比零大的分数都至少和它一样大。那张上面写什么，我们先不用知道。”她从桌上捡起刚才的废纸，“把那张上的数减半呢？”",
-      "女儿低头看着自己刚写过的两个数。“分母乘二，上面的数不动。它还是比零大。”她把废纸翻过来，写上“它的一半”，贴到原标签的左边。“还是正分数，却比它小。这样它怎么会是最小的？”顾宁把空着的放大尺放回桌上。",
-      "门开了。纸尺还是从零起，第一个印出的刻度是百分之一。女儿把那张贴纸翻了个面，在背后写了句“这把尺上第一个正刻度”，正对着墙上原来那个空位贴了回去。"
+      "女儿学校办数学展，我抢了件最省心的活儿。在走廊贴一把纸尺，写几个字，能出什么错？从零到一，分成一百格。零右边第一道刻度下，我端端正正贴上了一张标签：“最小的正分数”。",
+      "“妈，你看。”女儿撕了条碎纸，在零和百分之一中间比了比，“二百分之一能不能站这儿？”",
+      "我回去翻画纸。那就画大点儿，分成两百格。",
+      "“那四百分之一呢？”",
+      "我把那卷纸往她怀里一塞：“来，你说要多长。”",
+      "她想了想，把那张标签揭了，递给我一支笔。“就算真有个最小的正分数。你把它写下来，别让我看。我肯定还能写个比它小的。”",
+      "我背过身，在上面写了个一，底下写了个一，又一口气在后面添了一长串零。回头一看，她的纸上只有四个字。",
+      "“你的一半。”",
+      "我不服：“你都不知道我写了多少。万一我写的就是最小的呢？”",
+      "她捡起那条碎纸，在上面写了百分之一，又写了个二百分之一。“不管写哪一个，分子留着，分母乘二。你写的数再小，对半分了也比零大吧？”",
+      "我把笔放下了。她手里这个也是正分数，还比我选的冠军小。换谁上场，她那张纸都管用。",
+      "走廊那头，开门的铃响了。尺子还是原来那把，第一格还是百分之一。女儿把标签翻了个面，写上“这把尺上第一个正刻度”，重新贴好。我在一旁替她按着纸角。这回，没去找更长的纸。"
     ],
     "overallZh": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？",
     "conceptNameZh": "反证法",
     "explanationParagraphsZh": [
-      "反证法先假设要证明的结论不成立，再从这个假设和已知条件推出矛盾。假设有一个最小的正分数。它的一半还是正分数，却比它小，和原先的最小性冲突。因为任何正分数取一半都成立，排除的是存在最小者这个假设。"
+      "反证法先假定要证明的结论不成立，看看会不会推出矛盾。假如存在最小的正分数，它的一半仍是正分数，却比它小。这样一来，假定的最小者就不可能存在。"
     ],
     "moduleZh": {
-      "intro": "准确说出你要暂时接受的假设，再看它会推出什么。",
-      "diagramTitle": "把「最小」这句话用到底",
+      "intro": "换一卷纸能找到最小的正分数吗？",
+      "diagramTitle": "一直能用的那张纸",
       "diagramSteps": [
-        "说清要问的范围",
-        "暂时假设存在最小者",
-        "用这个数做一个新数",
-        "指出直接矛盾",
-        "撤回假设"
+        "先承认有冠军",
+        "取一半",
+        "回头看假设"
       ],
       "diagramStepNotes": [
-        "比较的是所有大于零的有理数。",
-        "所有正分数至少都和它一样大。",
-        "取它的一半，分母乘二，仍得正分数。",
-        "同一范围里已有一个更小的数。",
-        "纸尺可以有第一道正刻度，所有正分数没有最小者。"
+        "假设有个正分数比别的正分数都小。",
+        "分子不变，分母乘二。新数比零大，比原数小。",
+        "所谓的冠军自己就能给出一个更小的对手。"
       ],
       "mapping": [
-        "先接受“有最小者” → 反证中的暂时假设。",
-        "取半以后仍合法、而且更小 → 与最小性冲突。"
+        "先承认有冠军 → 假设有个正分数比别的正分数都小。",
+        "回头看假设 → 所谓的冠军自己就能给出一个更小的对手。"
       ],
-      "boundary": "取半要得到同一范围里的数。如果尺上只允许百分之一的正整数倍，百分之一就是最小值，二百分之一不能作为反例。",
-      "reflection": "有人说有一个最大的正整数。暂时接受这句话，你能怎样构造一个仍在原范围里的数，指出矛盾？"
+      "boundary": "如果只比较这把尺上印出的正刻度，百分之一的确最小。它的一半没有印在尺上。",
+      "reflection": "在所有正整数中也能用同样的办法吗？"
     },
     "referencesZh": [
       {
@@ -15675,43 +15674,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持反证结构及对推理有效性的检查；正有理数最小值算例由有理数定义和次序关系独立演算，不归为教材中的历史案例。"
       }
     ],
-    "title": "The Space Next to Zero",
-    "summary": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?",
+    "title": "Go as Small as You Like, Mom",
+    "summary": "My daughter said I could pick any answer I liked. She didn’t even want to see it.",
     "storyParagraphs": [
-      "Nora had just stuck the label “Smallest Positive Fraction” on the wall when her daughter peeled it off. “There's room for another number to the left of one hundredth.” The school maths corner was about to open. The paper ruler was up, and there was barely any space left beside it.",
-      "Her daughter wrote one two-hundredth on a scrap. Nora shifted the leftover paper around and started to lay out an enlarged ruler. “If I find a smaller one again,” her daughter asked, “do we need another ruler?” Someone in the corridor was already asking when the doors would open.",
-      "Nora handed back the label. “Forget how far we can print the marks for a minute. Suppose there really is a smallest positive fraction, and every fraction greater than zero is at least as big. We don't need to know what number is on that label yet.” She picked up the scrap. “What if you take half of whatever it says?”",
-      "Her daughter looked down at the numbers she'd just written. “Double the bottom number and leave the top one alone. It's still bigger than zero.” She turned the scrap over, wrote “Half of This Fraction” and put it to the left of the label. “It's still positive, but it's smaller. So how could this one be the smallest?” Nora set the unused sheet back on the table.",
-      "The doors opened. The ruler still started at zero, with its first printed mark at one hundredth. Her daughter turned the label over, wrote “First Positive Mark on This Ruler” on the back and pressed it into the space on the wall."
+      "I’d grabbed the easiest job at the school math fair. Hang a paper ruler in the hall, write a few words. What could go wrong?",
+      "I divided the stretch from zero to one into a hundred equal parts. Under the first mark to the right of zero, I stuck a neat little label. The smallest positive fraction.",
+      "“Mom, look.” My daughter held a sliver of paper halfway between zero and one hundredth. “Could one two-hundredth go here?”",
+      "I went looking for a bigger sheet. Fine. Two hundred divisions.",
+      "“What about one four-hundredth?”",
+      "I handed her the roll of paper. “Here. You tell me how much we need.”",
+      "She peeled off my label and gave me a pen. “Say there really is a smallest positive fraction. Write it down. Don’t let me see it. I bet I can write a smaller one.”",
+      "I turned my back and wrote a one on top, a one on the bottom and as many zeros after that second one as I could fit. When I turned around, she’d written three words.",
+      "Half of yours.",
+      "“You don’t even know what I wrote. What if I picked the smallest one?”",
+      "She picked up the scrap of paper and wrote 1/100, then 1/200. “Any fraction you like. Keep the top number and double the bottom one. Even if yours is tiny, half of it is still more than zero, right?”",
+      "I put the pen down. Hers was a positive fraction too, and smaller than my champion. I could name any challenger and she’d never have to change her answer.",
+      "The bell rang for the doors to open. Same ruler. Same first tick at one hundredth. My daughter turned my label over, wrote “First positive mark on this ruler” and stuck it back up. I held down the corner for her. I was done looking for longer paper."
     ],
     "overall": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?",
     "conceptName": "Proof by contradiction",
     "explanationParagraphs": [
-      "A proof by contradiction starts by assuming the claim you want to prove is false, then derives a contradiction using that assumption and facts already known. Suppose there is a smallest positive fraction. Halving it gives another positive fraction, and the half is smaller. This contradicts the assumption for any proposed smallest fraction."
+      "A proof by contradiction assumes the opposite of the claim and derives a conflict. Suppose a smallest positive fraction existed. Half of it would be another positive fraction, smaller still, contradicting the assumption."
     ],
     "module": {
-      "intro": "Make the temporary assumption precise and see what it implies.",
-      "diagramTitle": "Follow through on the claim that it is smallest",
+      "intro": "Would a longer roll of paper settle the contest?",
+      "diagramTitle": "An answer that always works",
       "diagramSteps": [
-        "Set the range",
-        "Assume that a smallest one exists",
-        "Build another number from it",
-        "Find the contradiction",
-        "Withdraw the assumption"
+        "Allow a champion",
+        "Take half",
+        "Check the claim"
       ],
       "diagramStepNotes": [
-        "The question covers all rational numbers greater than zero.",
-        "Every positive fraction would have to be at least as large.",
-        "Halve it by doubling the denominator. The result is still a positive fraction.",
-        "A smaller number exists in the same range.",
-        "A paper ruler can have a first positive mark. The positive fractions have no smallest member."
+        "Suppose one positive fraction is smaller than every other one.",
+        "Double the denominator and keep the numerator. The result lies between zero and the original fraction.",
+        "The supposed champion produces a smaller challenger."
       ],
       "mapping": [
-        "Accept “there is a smallest one” temporarily → The assumption in the contradiction proof.",
-        "Its half is allowed and smaller → This conflicts with being smallest."
+        "Allow a champion → Suppose one positive fraction is smaller than every other one.",
+        "Check the claim → The supposed champion produces a smaller challenger."
       ],
-      "boundary": "The half must belong to the same set. If the marks have to be positive whole multiples of one hundredth, one hundredth is the minimum and one two-hundredth is outside the set.",
-      "reflection": "Suppose someone claims there is a largest positive integer. What could you make from that supposed largest integer to expose a contradiction within the same set?"
+      "boundary": "Among the printed positive marks on this ruler, one hundredth really is the smallest. Its half is not printed.",
+      "reflection": "Would the same argument work for positive whole numbers?"
     },
     "references": [
       {
@@ -15742,10 +15745,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Nora had just stuck the label “Smallest Positive Fraction” on the wall when her daughter peeled it off. “There's room for another number to the left of one hundredth.” The school maths corner was about to open. The paper ruler was up, and there was barely any space left beside it.\n\nHer daughter wrote one two-hundredth on a scrap. Nora shifted the leftover paper around and started to lay out an enlarged ruler. “If I find a smaller one again,” her daughter asked, “do we need another ruler?” Someone in the corridor was already asking when the doors would open.\n\nNora handed back the label. “Forget how far we can print the marks for a minute. Suppose there really is a smallest positive fraction, and every fraction greater than zero is at least as big. We don't need to know what number is on that label yet.” She picked up the scrap. “What if you take half of whatever it says?”\n\nHer daughter looked down at the numbers she'd just written. “Double the bottom number and leave the top one alone. It's still bigger than zero.” She turned the scrap over, wrote “Half of This Fraction” and put it to the left of the label. “It's still positive, but it's smaller. So how could this one be the smallest?” Nora set the unused sheet back on the table.\n\nThe doors opened. The ruler still started at zero, with its first printed mark at one hundredth. Her daughter turned the label over, wrote “First Positive Mark on This Ruler” on the back and pressed it into the space on the wall.",
-    "storyBodyZh": "顾宁刚把写着“最小的正分数”的贴纸按上墙，女儿就把它揭了下来。“百分之一的左边还能放一个。”学校数学角快开门了，纸尺已经贴好，墙上只剩这么一点空位。\n\n女儿在一张废纸上写了二百分之一。顾宁挪了挪剩下的纸，打算再画一把放大尺。女儿问：“我再找一个更小的，是不是还得贴一把？”走廊里有人已经在问什么时候可以进来。\n\n顾宁把贴纸递回去。“先不管尺印到哪里。假设真有一张最小的，所有比零大的分数都至少和它一样大。那张上面写什么，我们先不用知道。”她从桌上捡起刚才的废纸，“把那张上的数减半呢？”\n\n女儿低头看着自己刚写过的两个数。“分母乘二，上面的数不动。它还是比零大。”她把废纸翻过来，写上“它的一半”，贴到原标签的左边。“还是正分数，却比它小。这样它怎么会是最小的？”顾宁把空着的放大尺放回桌上。\n\n门开了。纸尺还是从零起，第一个印出的刻度是百分之一。女儿把那张贴纸翻了个面，在背后写了句“这把尺上第一个正刻度”，正对着墙上原来那个空位贴了回去。",
-    "explanation": "A proof by contradiction starts by assuming the claim you want to prove is false, then derives a contradiction using that assumption and facts already known. Suppose there is a smallest positive fraction. Halving it gives another positive fraction, and the half is smaller. This contradicts the assumption for any proposed smallest fraction.",
-    "explanationZh": "反证法先假设要证明的结论不成立，再从这个假设和已知条件推出矛盾。假设有一个最小的正分数。它的一半还是正分数，却比它小，和原先的最小性冲突。因为任何正分数取一半都成立，排除的是存在最小者这个假设。"
+    "storyBody": "I’d grabbed the easiest job at the school math fair. Hang a paper ruler in the hall, write a few words. What could go wrong?\n\nI divided the stretch from zero to one into a hundred equal parts. Under the first mark to the right of zero, I stuck a neat little label. The smallest positive fraction.\n\n“Mom, look.” My daughter held a sliver of paper halfway between zero and one hundredth. “Could one two-hundredth go here?”\n\nI went looking for a bigger sheet. Fine. Two hundred divisions.\n\n“What about one four-hundredth?”\n\nI handed her the roll of paper. “Here. You tell me how much we need.”\n\nShe peeled off my label and gave me a pen. “Say there really is a smallest positive fraction. Write it down. Don’t let me see it. I bet I can write a smaller one.”\n\nI turned my back and wrote a one on top, a one on the bottom and as many zeros after that second one as I could fit. When I turned around, she’d written three words.\n\nHalf of yours.\n\n“You don’t even know what I wrote. What if I picked the smallest one?”\n\nShe picked up the scrap of paper and wrote 1/100, then 1/200. “Any fraction you like. Keep the top number and double the bottom one. Even if yours is tiny, half of it is still more than zero, right?”\n\nI put the pen down. Hers was a positive fraction too, and smaller than my champion. I could name any challenger and she’d never have to change her answer.\n\nThe bell rang for the doors to open. Same ruler. Same first tick at one hundredth. My daughter turned my label over, wrote “First positive mark on this ruler” and stuck it back up. I held down the corner for her. I was done looking for longer paper.",
+    "storyBodyZh": "女儿学校办数学展，我抢了件最省心的活儿。在走廊贴一把纸尺，写几个字，能出什么错？从零到一，分成一百格。零右边第一道刻度下，我端端正正贴上了一张标签：“最小的正分数”。\n\n“妈，你看。”女儿撕了条碎纸，在零和百分之一中间比了比，“二百分之一能不能站这儿？”\n\n我回去翻画纸。那就画大点儿，分成两百格。\n\n“那四百分之一呢？”\n\n我把那卷纸往她怀里一塞：“来，你说要多长。”\n\n她想了想，把那张标签揭了，递给我一支笔。“就算真有个最小的正分数。你把它写下来，别让我看。我肯定还能写个比它小的。”\n\n我背过身，在上面写了个一，底下写了个一，又一口气在后面添了一长串零。回头一看，她的纸上只有四个字。\n\n“你的一半。”\n\n我不服：“你都不知道我写了多少。万一我写的就是最小的呢？”\n\n她捡起那条碎纸，在上面写了百分之一，又写了个二百分之一。“不管写哪一个，分子留着，分母乘二。你写的数再小，对半分了也比零大吧？”\n\n我把笔放下了。她手里这个也是正分数，还比我选的冠军小。换谁上场，她那张纸都管用。\n\n走廊那头，开门的铃响了。尺子还是原来那把，第一格还是百分之一。女儿把标签翻了个面，写上“这把尺上第一个正刻度”，重新贴好。我在一旁替她按着纸角。这回，没去找更长的纸。",
+    "explanation": "A proof by contradiction assumes the opposite of the claim and derives a conflict. Suppose a smallest positive fraction existed. Half of it would be another positive fraction, smaller still, contradicting the assumption.",
+    "explanationZh": "反证法先假定要证明的结论不成立，看看会不会推出矛盾。假如存在最小的正分数，它的一半仍是正分数，却比它小。这样一来，假定的最小者就不可能存在。"
   },
   {
     "id": "0541-mathematical-induction",
@@ -15755,43 +15758,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Mathematics",
     "fieldTitleZh": "数学",
     "mode": "mechanism-explainer",
-    "titleZh": "还差一只扣子吗",
-    "summaryZh": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。",
+    "titleZh": "空碗响了没有",
+    "summaryZh": "我说少了一只扣子。妹妹把碗递给我，让我再晃晃。",
     "storyParagraphsZh": [
-      "秦宁趴在地上摸第五只扣子，妹妹把空碗朝她一推。“第四只刚接上。你还要扣哪儿？”五只旧篮子已经连成一排。它们是给社区衣物交换用的，不扣住的话，人一弯腰翻衣服，篮子就滑出去。",
-      "负责人推门进来说，后院还有三十五只。门口只排一条直线，边上的通道得空着。他从库房带来一只样扣，放到她手边。“库房要锁门了，一共要几只？”秦宁看了看纸上的“五个，四只”，又看了看门外刚推出来的一车篮子。",
-      "她记起最先搬进来的那只篮子。那时压根没地方接扣子。直到第二只来，她才用第一只扣子把两只扣在一起。她把手放到眼前这排的最后一只上，叫妹妹从车上拿一只添进来。",
-      "妹妹把新篮子推到队尾。秦宁扣上旧篮子和新篮子之间的那一处，别的扣子一只也没动。“刚才排里有五个，接第六个只用一只。再往后加，还是只接队尾这一处。”她说着把拇指伸到新篮子的外侧。那里现在没有邻居。",
-      "第一只摆下时还没有连接。此后每摆下一个，就和队尾多接一只扣子。秦宁朝还站在门口的负责人喊：“总共三十九只。已经用了五只，再拿三十四只。”他在关门前跑回库房。等衣物送进来，最后一只篮子刚好靠窗。妹妹把一件蓝外套展开，两只袖子一起落了进去。"
+      "小时候，我的口琴在妹妹的玩具箱里住了大半年。今天我俩去帮忙办旧衣交换会，我在心里给五个篮子各分了一只扣子，一数少了一只，张嘴就是一句：“你又给我藏哪儿了？”",
+      "妹妹看了我一眼，把空碗递过来，意思是叫我自己找。我拿起来又晃了两下，叮都没叮一声。",
+      "装衣服的篮子轻，试过一回，大家弯腰翻件外套，篮子能一路滑到门外。今天要拿小铁扣把它们连成一排，相邻的两只篮子中间扣一个，两头不接。眼前已经摆好五个篮子，歪是歪点儿，好歹没地方跑了。",
+      "“你自己看，四只扣子是不是都在？”妹妹蹲下去数。",
+      "“可咱们有五个篮子呀。”",
+      "外头又推来一车。管库房的大叔塞给我一只备用的铁扣，朝院里指了指：“一共四十个。十二点一响铃我就锁门，你们还要几个扣子？”",
+      "我把那只铁扣在掌心里敲了两下。头一个篮子搬进来时，我在干什么？",
+      "我在等第二个呀。就那么一个孤零零的，扣给谁？",
+      "我让妹妹再推一个过来。我用手里这只把它扣在第五个上，前头那四只谁也没碰。排得再长也一样，接在队尾，只多一个挨着的地方。篮子添一个，扣子添一个，篮子就一直比扣子多一个。",
+      "“三十九只！”我朝窗外喊，“算上您刚给的，我们有五只了，再拿三十四只！”",
+      "十二点铃响时，大叔抱着一把铁扣跑了回来。最后一个篮子正好排到窗下。妹妹抖开一件蓝外套，放了进去。",
+      "我举起空碗给她赔不是：“这回冤枉你了。”她接过去，贴在我耳朵边上，又使劲晃了两下。"
     ],
     "overallZh": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。",
     "conceptNameZh": "数学归纳法",
     "explanationParagraphsZh": [
-      "数学归纳法先验证最初一项，再证明任意一项若成立，下一项也成立。第一只篮子不用扣，篮子比扣子多一个。如果一排仍有这个关系，把新篮子添到队尾只需再加一只扣，两者各加一，差还是一。两步合起来覆盖任意正整数个篮子。"
+      "数学归纳法要有一个站得住的起点，还要能从任意一步推到下一步。一只篮子比零只扣子多一。只要这一排篮子比扣子多一，再添一篮一扣，下一排也保留这个差。"
     ],
     "moduleZh": {
-      "intro": "验证起点，再证明增加一个篮子的动作保留同一个关系。",
-      "diagramTitle": "从第一只算起",
+      "intro": "四十个篮子，库房要拿出多少只扣子？",
+      "diagramTitle": "从第一只接到第四十只",
       "diagramSteps": [
-        "验证起点",
-        "从任意一排出发",
-        "只加一只篮子",
-        "用同一关系接住下一排",
-        "应用到四十只"
+        "一只篮子",
+        "任意一排再加一只",
+        "算到四十只"
       ],
       "diagramStepNotes": [
-        "一只篮子，零只扣子。",
-        "暂时假设这一排的篮子数比扣子数多一。",
-        "把它放在队尾，只增加一处相邻接缝。",
-        "篮子和扣子各加一，差仍然是一。",
-        "总共三十九只扣。已经用了五只，还须取三十四只。"
+        "没有邻居，零只扣子。",
+        "只在队尾添一处连接。原来的差是一，添完仍是一。",
+        "总共三十九只扣子。已经用掉五只，还要三十四只。"
       ],
       "mapping": [
-        "第一只不用扣 → 基础情形。",
-        "从任意一排只接队尾 → 归纳步骤。"
+        "一只篮子 → 没有邻居，零只扣子。",
+        "算到四十只 → 总共三十九只扣子。已经用掉五只，还要三十四只。"
       ],
-      "boundary": "这个证明要求从一只开始，每次只加一只篮子和一只扣。如果把两头也扣成圈，或每处要两只扣，必须重新判断。",
-      "reflection": "从一张桌子开始，每往长桌的末端添一张，就只增加一个接缝。怎样证明任意张数时，接缝数都比桌子数少一？"
+      "boundary": "只算一条直排，相邻处各扣一次。仅仅验过前几只，还没有证明往后都成立。",
+      "reflection": "四十只篮子如果分成两条不相连的直排，需要多少只扣子？"
     },
     "referencesZh": [
       {
@@ -15807,43 +15813,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持基础情形、归纳假设、归纳步和论域覆盖；该教学资料不作为这种证明方法的历史发明来源。"
       }
     ],
-    "title": "Are We One Clip Short?",
-    "summary": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes.",
+    "title": "Give It Another Shake",
+    "summary": "I said we were a clip short. My sister handed me the bowl.",
     "storyParagraphs": [
-      "Nina got down on the floor to look for a fifth clip. Her sister pushed the empty bowl towards her. “You put the fourth one on just now. What else do you need to clip?” Five old baskets were joined in a row for the community clothes swap. Without the clips, the baskets slid away when people bent to sort through the clothes.",
-      "The organiser came in to say there were thirty-five more in the yard. They had room for one straight row and had to keep the passage beside it clear. He set a sample clip beside her. “The storeroom's about to close. How many clips will we need altogether?” Nina looked at the note that said “five baskets, four clips” and at the cart coming in with more baskets.",
-      "She remembered the first basket they'd carried in. There had been nowhere to put a clip then. She had used the first clip only when the second basket came. Nina put a hand on the last basket in line and asked her sister to bring another from the cart.",
-      "Her sister pushed the new basket up to the end of the row. Nina clipped its side to its new neighbour and left every old clip in place. “We had five, then used one clip to add the sixth. As the row gets longer, this is still the only new join.” She put her thumb on the outside of the new basket. There was still no neighbour on that side.",
-      "When the first basket went down, there was nothing to connect it to. Each of the next thirty-nine would add one clip between the new basket and the end of the row. Nina called to the organiser at the door. “Thirty-nine altogether. We've used five, so bring thirty-four more.” He ran to the storeroom before it closed. By the time the clothes came in, the last basket was under the window. Nina's sister shook out a blue coat, and both sleeves fell into it."
+      "Once, when we were little, my harmonica spent six months in my sister’s toy box. Today at the clothes swap I’d mentally handed out a clip to each of five baskets. When I came up one short, the first thing out of my mouth was “Where’d you hide it this time?”",
+      "She gave me a look and handed me the empty bowl. I shook it twice. Not so much as a clink.",
+      "We were helping out at the neighborhood clothes swap. The baskets were so light that last time, somebody digging for a coat had sent one skidding out the door. Today we were clipping them together in a row. One metal clip between neighbors, nothing at either end. Five baskets sat in a crooked line at our feet.",
+      "“Count them,” she said, crouching down. “All four clips are here.”",
+      "“But we’ve got five baskets.”",
+      "Another cartload came across the yard. The man with the storeroom keys handed me a spare clip. “Forty baskets altogether. I’m locking up when the noon bell rings. How many more clips do you need?”",
+      "I tapped the clip against my palm. What had I been doing when we brought in the first basket?",
+      "Waiting for the second one. What was I going to clip a lone basket to?",
+      "My sister slid another basket into place. I clipped it to the fifth one. The first four clips could stay put. However long the row got, adding a basket at the end made just one new join. One more basket, one more clip. The baskets would always be one ahead.",
+      "“Thirty-nine!” I called out the window. “With that spare you gave me, we’ve got five. Bring us thirty-four more!”",
+      "The noon bell rang as he came running back with the clips. The last basket came right up to the window. My sister shook out a blue coat and dropped it in.",
+      "I held out the empty bowl. “Sorry I accused you.” She took it, held it up to my ear, and gave it two very good shakes."
     ],
     "overall": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes.",
     "conceptName": "Mathematical induction",
     "explanationParagraphs": [
-      "Mathematical induction verifies a starting case and proves that if an arbitrary case holds, the next one holds too. One basket takes zero clips, so there is one more basket than clip. If that difference holds for any given row, joining a new basket to the end adds one basket and one clip, keeping the difference at one. Those two steps cover every positive whole number of baskets."
+      "Mathematical induction needs a starting case and a step that works at any stage. One basket outnumbers zero clips by one. If a row has one more basket than clips, adding one of each keeps the difference at one."
     ],
     "module": {
-      "intro": "Check the start, then show that adding a basket preserves the same relationship.",
-      "diagramTitle": "Start counting from the first basket",
+      "intro": "How many clips does the storeroom need to supply?",
+      "diagramTitle": "From the first basket to the fortieth",
       "diagramSteps": [
-        "Verify the starting case",
-        "Take any row built this way",
-        "Add a single basket",
-        "Carry the relationship to the next row",
-        "Apply the rule to forty baskets"
+        "One basket",
+        "Extend any row",
+        "Reach forty"
       ],
       "diagramStepNotes": [
-        "One basket needs zero clips.",
-        "Suppose it has one more basket than clip.",
-        "Putting it at the end creates just one new join.",
-        "There is one more of each, so their difference is still one.",
-        "The whole row needs thirty-nine clips. Five have been used and thirty-four more are needed."
+        "It has no neighbor, so it needs no clip.",
+        "There is one new join at the end. A lead of one stays a lead of one.",
+        "Thirty-nine clips in total. With five in place, thirty-four more are needed."
       ],
       "mapping": [
-        "One basket needs no clip → The base case.",
-        "Extend any row at the end → The induction step."
+        "One basket → It has no neighbor, so it needs no clip.",
+        "Reach forty → Thirty-nine clips in total. With five in place, thirty-four more are needed."
       ],
-      "boundary": "The proof assumes one initial basket and that each addition requires exactly one new clip. Joining both ends into a loop or using two clips per join changes the problem.",
-      "reflection": "Start with one table. Each table added to the end of the row creates one new seam. How would you prove that the number of seams is always one less than the number of tables?"
+      "boundary": "This covers one straight row with one clip per join. Checking a few lengths alone cannot establish the rule.",
+      "reflection": "How many clips would forty baskets need in two separate straight rows?"
     },
     "references": [
       {
@@ -15874,10 +15883,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Nina got down on the floor to look for a fifth clip. Her sister pushed the empty bowl towards her. “You put the fourth one on just now. What else do you need to clip?” Five old baskets were joined in a row for the community clothes swap. Without the clips, the baskets slid away when people bent to sort through the clothes.\n\nThe organiser came in to say there were thirty-five more in the yard. They had room for one straight row and had to keep the passage beside it clear. He set a sample clip beside her. “The storeroom's about to close. How many clips will we need altogether?” Nina looked at the note that said “five baskets, four clips” and at the cart coming in with more baskets.\n\nShe remembered the first basket they'd carried in. There had been nowhere to put a clip then. She had used the first clip only when the second basket came. Nina put a hand on the last basket in line and asked her sister to bring another from the cart.\n\nHer sister pushed the new basket up to the end of the row. Nina clipped its side to its new neighbour and left every old clip in place. “We had five, then used one clip to add the sixth. As the row gets longer, this is still the only new join.” She put her thumb on the outside of the new basket. There was still no neighbour on that side.\n\nWhen the first basket went down, there was nothing to connect it to. Each of the next thirty-nine would add one clip between the new basket and the end of the row. Nina called to the organiser at the door. “Thirty-nine altogether. We've used five, so bring thirty-four more.” He ran to the storeroom before it closed. By the time the clothes came in, the last basket was under the window. Nina's sister shook out a blue coat, and both sleeves fell into it.",
-    "storyBodyZh": "秦宁趴在地上摸第五只扣子，妹妹把空碗朝她一推。“第四只刚接上。你还要扣哪儿？”五只旧篮子已经连成一排。它们是给社区衣物交换用的，不扣住的话，人一弯腰翻衣服，篮子就滑出去。\n\n负责人推门进来说，后院还有三十五只。门口只排一条直线，边上的通道得空着。他从库房带来一只样扣，放到她手边。“库房要锁门了，一共要几只？”秦宁看了看纸上的“五个，四只”，又看了看门外刚推出来的一车篮子。\n\n她记起最先搬进来的那只篮子。那时压根没地方接扣子。直到第二只来，她才用第一只扣子把两只扣在一起。她把手放到眼前这排的最后一只上，叫妹妹从车上拿一只添进来。\n\n妹妹把新篮子推到队尾。秦宁扣上旧篮子和新篮子之间的那一处，别的扣子一只也没动。“刚才排里有五个，接第六个只用一只。再往后加，还是只接队尾这一处。”她说着把拇指伸到新篮子的外侧。那里现在没有邻居。\n\n第一只摆下时还没有连接。此后每摆下一个，就和队尾多接一只扣子。秦宁朝还站在门口的负责人喊：“总共三十九只。已经用了五只，再拿三十四只。”他在关门前跑回库房。等衣物送进来，最后一只篮子刚好靠窗。妹妹把一件蓝外套展开，两只袖子一起落了进去。",
-    "explanation": "Mathematical induction verifies a starting case and proves that if an arbitrary case holds, the next one holds too. One basket takes zero clips, so there is one more basket than clip. If that difference holds for any given row, joining a new basket to the end adds one basket and one clip, keeping the difference at one. Those two steps cover every positive whole number of baskets.",
-    "explanationZh": "数学归纳法先验证最初一项，再证明任意一项若成立，下一项也成立。第一只篮子不用扣，篮子比扣子多一个。如果一排仍有这个关系，把新篮子添到队尾只需再加一只扣，两者各加一，差还是一。两步合起来覆盖任意正整数个篮子。"
+    "storyBody": "Once, when we were little, my harmonica spent six months in my sister’s toy box. Today at the clothes swap I’d mentally handed out a clip to each of five baskets. When I came up one short, the first thing out of my mouth was “Where’d you hide it this time?”\n\nShe gave me a look and handed me the empty bowl. I shook it twice. Not so much as a clink.\n\nWe were helping out at the neighborhood clothes swap. The baskets were so light that last time, somebody digging for a coat had sent one skidding out the door. Today we were clipping them together in a row. One metal clip between neighbors, nothing at either end. Five baskets sat in a crooked line at our feet.\n\n“Count them,” she said, crouching down. “All four clips are here.”\n\n“But we’ve got five baskets.”\n\nAnother cartload came across the yard. The man with the storeroom keys handed me a spare clip. “Forty baskets altogether. I’m locking up when the noon bell rings. How many more clips do you need?”\n\nI tapped the clip against my palm. What had I been doing when we brought in the first basket?\n\nWaiting for the second one. What was I going to clip a lone basket to?\n\nMy sister slid another basket into place. I clipped it to the fifth one. The first four clips could stay put. However long the row got, adding a basket at the end made just one new join. One more basket, one more clip. The baskets would always be one ahead.\n\n“Thirty-nine!” I called out the window. “With that spare you gave me, we’ve got five. Bring us thirty-four more!”\n\nThe noon bell rang as he came running back with the clips. The last basket came right up to the window. My sister shook out a blue coat and dropped it in.\n\nI held out the empty bowl. “Sorry I accused you.” She took it, held it up to my ear, and gave it two very good shakes.",
+    "storyBodyZh": "小时候，我的口琴在妹妹的玩具箱里住了大半年。今天我俩去帮忙办旧衣交换会，我在心里给五个篮子各分了一只扣子，一数少了一只，张嘴就是一句：“你又给我藏哪儿了？”\n\n妹妹看了我一眼，把空碗递过来，意思是叫我自己找。我拿起来又晃了两下，叮都没叮一声。\n\n装衣服的篮子轻，试过一回，大家弯腰翻件外套，篮子能一路滑到门外。今天要拿小铁扣把它们连成一排，相邻的两只篮子中间扣一个，两头不接。眼前已经摆好五个篮子，歪是歪点儿，好歹没地方跑了。\n\n“你自己看，四只扣子是不是都在？”妹妹蹲下去数。\n\n“可咱们有五个篮子呀。”\n\n外头又推来一车。管库房的大叔塞给我一只备用的铁扣，朝院里指了指：“一共四十个。十二点一响铃我就锁门，你们还要几个扣子？”\n\n我把那只铁扣在掌心里敲了两下。头一个篮子搬进来时，我在干什么？\n\n我在等第二个呀。就那么一个孤零零的，扣给谁？\n\n我让妹妹再推一个过来。我用手里这只把它扣在第五个上，前头那四只谁也没碰。排得再长也一样，接在队尾，只多一个挨着的地方。篮子添一个，扣子添一个，篮子就一直比扣子多一个。\n\n“三十九只！”我朝窗外喊，“算上您刚给的，我们有五只了，再拿三十四只！”\n\n十二点铃响时，大叔抱着一把铁扣跑了回来。最后一个篮子正好排到窗下。妹妹抖开一件蓝外套，放了进去。\n\n我举起空碗给她赔不是：“这回冤枉你了。”她接过去，贴在我耳朵边上，又使劲晃了两下。",
+    "explanation": "Mathematical induction needs a starting case and a step that works at any stage. One basket outnumbers zero clips by one. If a row has one more basket than clips, adding one of each keeps the difference at one.",
+    "explanationZh": "数学归纳法要有一个站得住的起点，还要能从任意一步推到下一步。一只篮子比零只扣子多一。只要这一排篮子比扣子多一，再添一篮一扣，下一排也保留这个差。"
   },
   {
     "id": "0542-sampling-bias",
@@ -16020,58 +16029,66 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0542",
     "fieldTitle": "Statistics",
     "fieldTitleZh": "统计学",
-    "title": "The Blue Beanbags in the Drawer",
-    "titleZh": "抽屉里的蓝沙包",
-    "summary": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
-    "summaryZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
+    "title": "He Never Even Got Out of the Truck",
+    "titleZh": "师傅连车都没下",
+    "summary": "The man who fixes our scales pulled up, and I ran over to tell him he’d worked a miracle.",
+    "summaryZh": "修秤的师傅刚把车停到门口，我跑过去说：“您可真神了。”",
     "storyParagraphs": [
-      "The last beanbag bounced off the rim. Amy fished the only one she'd got in out of the bucket. “Can I have another go?” The school fair opened in half an hour. Ten children helping on the stall had just thrown eight bags each, averaging four hits. Jo had circled the three names with just one hit apiece.",
-      "She took a blue beanbag from the drawer. One of the volunteers had sewn a cloth loop onto the side to make it easier to hold. Jo meant to give the new bags to the three she'd circled. The teacher beside her had tipped the old ones back into their basket. “Before we see if the loops help,” she said, “let's see how they throw with the same bags again.”",
-      "Jo put the blue bag back. The three children stood behind the same tape line and each threw eight more times. Amy got four in. The other two got three and two. Jo added a column to the sheet. The three had averaged one on their first go and three on their second, a little closer to the original average of four for all ten children.",
-      "Jo rested her hand on the drawer handle. If she'd put the blue bags out, that second column might have looked like a case for the loops. But she'd picked the children who'd got the fewest in on that one round, when several throws had clipped the rim and bounced out. Next time they tested the loops, she said, they could draw lots among children with similar starting scores and let one group throw again with the plain bags.",
-      "Someone outside asked what a turn cost. Amy spread the old beanbags out across the table and counted eight from left to right. She nudged the last one farther in so it wouldn't fall."
+      "I run a little vegetable market in a children’s play town. The kids take turns behind the stalls. Potatoes do the briskest trade and start the most arguments. Yesterday a boy weighed the same potato three times and came back demanding a refund.",
+      "This morning I went round all twenty scales with a one-kilogram weight. The first readings averaged exactly a thousand grams. I put red tags on the three that read lowest and arranged for a repair truck at three.",
+      "Ten minutes before three I decided to rehearse my demonstration. The scales were right where I’d left them. Nobody had adjusted anything. I tried the same weight again.",
+      "This morning I’d got 994, 995 and 996 grams, an average of 995. Now, in the same order, I got 999, 1,000 and 995. Average, 998.",
+      "Nobody had changed a wire. The average was up three grams.",
+      "I passed my sheet through the truck window. He grinned. “Ten minutes earlier and I’d have got the credit, right?”",
+      "I laughed and said yes. “How’d you come to pick those three?” he asked.",
+      "“They were the lowest ones this morning.”",
+      "Then I remembered weighing twice on one scale that morning. The readings were two grams apart. By picking the lowest, I was especially likely to catch a scale on a low swing. It might not swing that way next time. Mind you, the last one had gone down another gram.",
+      "He’d be passing again tomorrow. I waved him on and left all three tags in place. No potatoes at those three stalls until we’d checked the scales again tomorrow.",
+      "“Remember,” he called out the window, “if they’re any better tomorrow, I was here today!”"
     ],
     "storyParagraphsZh": [
-      "最后一个沙包弹到桶外。乐乐从纸桶里捞出自己唯一投中的那只。“还能再来一次吗？”离学校义卖开场还有半小时。十个来帮忙的孩子刚各投了八次，平均进四个。阿青在三个都只进了一个的名字旁画了圈。",
-      "她从抽屉里摸出一只蓝沙包。志愿者在边上缝了个布耳，想让孩子好拿，她本想给圈里的三个人换上。旁边的老师已经把桶里的沙包倒回筐里。“要看布耳有没有用，”老师说，“先看看他们不换袋子会投成什么样。”",
-      "阿青把蓝沙包放回抽屉。三个孩子还是站在原来的胶带线后，各投八次。乐乐进了四个，另外两个分别进了三个和两个。阿青在纸上添了一列。三个孩子头一轮平均进一个，第二轮平均进三个，离原来十个人的四个近了一些。",
-      "她的手放在抽屉把上。要是刚才把蓝沙包装进筐，纸上的第二列也许会让人觉得是布耳帮的忙。可当初挑的正是那一轮投得最少的三个，头一轮有几次擦着桶沿弹出去，偏到另一边就可能进。阿青说，下次真要试布耳，就把首轮成绩类似的人抽签分到两组，留一组再用原样的袋子。",
-      "门外有人来问几块钱投一轮。乐乐把旧沙包在桌上排成一行，从左到右数了八个。她把第八个往里拨了一点，免得它掉下去。"
+      "我在儿童乐园上班，管着一座迷你菜市场。小摊主一天换好几拨，最忙的是称土豆的，最容易吵架的也是他们。昨天有个孩子抱着同一个土豆称了三回，回来要我退钱。",
+      "今天早上我索性把市场里的秤查了个遍。拿同一只一公斤的砝码，挨台称过去。按每台头一回的读数算，二十台平均正好一千克。我给读数最低的三台挂了红签，约了下午三点的维修车。",
+      "离三点还有十分钟，我想把三台秤的毛病演示给师傅看，先自己排练了一回。三台秤留在原处，谁都没调过。我拿同一只砝码，又挨个称了一遍。",
+      "早上三台分别是994、995、996克，平均995克。现在依次是999、1000、995克，平均998克。",
+      "一根线都没换，平均就涨了三克。",
+      "我把纸递进车窗。师傅看乐了：“我要是早来十分钟，这功劳算我的吧？”",
+      "我笑着说能。他问：“你怎么偏偏挑的这三台？”",
+      "“就数它们早上称得最轻呀。”",
+      "说完我想起，早上有台秤我碰巧称过两回，数字就差了两克。我只挑最低的，恰好往下跳的那一下，最容易被我逮住。再称时，它可未必还往下跳。偏偏最后那台从996克掉到995克，比早上还轻了一克。",
+      "师傅说他明天还路过。我让他先走，三张红签一张也没摘。明早还得再称，先不让那三个摊子卖土豆了。",
+      "“别忘了，”他开着车窗冲我喊，“明天要是又好点了，算我今天来过！”"
     ],
     "conceptName": "Regression to the mean",
     "conceptNameZh": "均值回归",
     "explanationParagraphs": [
-      "With comparable measurements that vary from one occasion to the next, a group selected for extreme results on the first attempt often averages a less extreme result next time. This is regression to the mean. Jo selected the three lowest first scores, and their average rose from one to three with the same bags. Other influences, such as getting used to the throw, could also contribute. To test the loops, randomly divide children with comparable first scores into two groups and let both throw again, with one group still using the plain bags."
+      "Regression to the mean can occur when we select extreme first measurements. With random variation and imperfect agreement between readings, the group average tends to be less extreme on retesting. An increase alone tells us little about the effect of a repair."
     ],
     "explanationParagraphsZh": [
-      "当同类测量含有会变动的成分，而且前后两次的结果并不完全对应时，按第一次的极端值选出来的人，下一次的平均成绩往往没那么极端。这叫均值回归。阿青只选了首轮最低的三个。他们重投时没换沙包，平均也从一个到了三个。熟悉投法等因素也可能影响第二轮。要检验布耳有没有帮助，可以把首轮成绩类似的人随机分组，一组试新袋，一组也重投但仍用旧袋。"
+      "按第一次的极端读数挑出一组，若读数有随机波动、两次并不完全对应，复测时这一组的平均值往往没那么极端。这叫均值回归。三台秤的平均读数回升，单凭这一点看不出维修有没有用。"
     ],
     "mode": "mechanism-explainer",
     "status": "approved",
     "overallZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
     "moduleZh": {
-      "intro": "特别低的一轮里，可能既有能力差异，也有这一次才碰上的不顺。",
-      "diagramTitle": "蓝沙包还没上桌，成绩怎么变了",
+      "intro": "师傅还没动手，平均读数怎么就变了？",
+      "diagramTitle": "三张红签是怎么挑出来的",
       "diagramSteps": [
-        "记下完整的首轮情况",
-        "按极端初值选人",
-        "原样再量一次",
-        "对照首轮与第二轮",
-        "给新办法留一个公平比较"
+        "先挑最低的",
+        "原样重称",
+        "看单台"
       ],
       "diagramStepNotes": [
-        "十个孩子各投八次。第一轮平均进四个。",
-        "阿青圈出的三个都只进了一个。他们是这一轮最低的。",
-        "还是原线、原来的沙包，每人再投八次。",
-        "4、3、2 平均为 3，比首轮的 1 更靠近全班首轮的 4。",
-        "同样按首轮条件选人，两组都再投，一组继续用旧袋。"
+        "二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
+        "三台平均998克，更接近原来二十台的平均数。",
+        "第三台从996克降到995克，方向正好相反。"
       ],
       "mapping": [
-        "圈出的三个名字 → 选择带极端波动的初测结果。",
-        "关着的抽屉 → 平均成绩变动时，新沙包还没有用上。"
+        "先挑最低的 → 二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
+        "看单台 → 第三台从996克降到995克，方向正好相反。"
       ],
-      "boundary": "这是群体期望的倾向，个体后来仍可能更差。一次原样复测只能展示不换袋也会变，区分练熟、状态和偶然波动要靠更多可比证据。",
-      "reflection": "一项骑行技巧课只收第一趟最慢的人。课后大多变快了。你会怎样判断多少变化来自课程，怎样设计一个公平比较？"
+      "boundary": "这是平均趋势。一次复测不能排除环境变化、设备偏差等原因，也不能认定秤合格。",
+      "reflection": "只把首轮最低的秤送修，回来读数升了。还需要什么对照？"
     },
     "referencesZh": [
       {
@@ -16089,28 +16106,24 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "overall": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
     "module": {
-      "intro": "An unusually low round can reflect both differences in skill and a run of bad luck that needn't repeat.",
-      "diagramTitle": "What changed while the blue bags were still in the drawer?",
+      "intro": "How did the average change before the repairman got to work?",
+      "diagramTitle": "Who got a red tag?",
       "diagramSteps": [
-        "Record the whole first round",
-        "Select the extreme starting scores",
-        "Measure again with the same setup",
-        "Compare the first and second rounds",
-        "Give the new idea a fair comparison"
+        "Pick the lowest",
+        "Repeat unchanged",
+        "Check one scale"
       ],
       "diagramStepNotes": [
-        "Each of ten children throws eight times. The average is four hits.",
-        "Each of the three children Jo circles has one hit, the lowest result that round.",
-        "Each child takes eight more throws from the same line with plain bags.",
-        "Scores of four, three and two average three. That's closer to the first-round overall average of four than the group's original one was.",
-        "Choose groups by the same first-round rule. Both throw again, with one group keeping the old bags."
+        "Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
+        "The three now averaged 998 g, nearer the original overall mean.",
+        "The third reading fell from 996 g to 995 g."
       ],
       "mapping": [
-        "The three circled names → Selection based on extreme starting measurements.",
-        "The shut drawer → The average changed before the new bags were used."
+        "Pick the lowest → Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
+        "Check one scale → The third reading fell from 996 g to 995 g."
       ],
-      "boundary": "This is a tendency in the average, and an individual may do worse next time. One repeat shows scores can change with the same bags. It takes more comparable evidence to separate practice, day-to-day conditions and chance variation.",
-      "reflection": "A cycling skills class only admits the riders with the slowest first runs. Most ride faster afterward. How would you judge the effect of the class, and what would make a fair comparison?"
+      "boundary": "This is an average tendency. A single retest cannot rule out changes in conditions or persistent faults, or certify accuracy.",
+      "reflection": "If only the lowest scales get repairs and later read higher, what comparison would help?"
     },
     "references": [
       {
@@ -16142,10 +16155,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "One local editor applying13perspectives; four actual ordinaryChatGPT writer stages are separately evidenced."
     },
     "collection": "field-core-fables",
-    "storyBody": "The last beanbag bounced off the rim. Amy fished the only one she'd got in out of the bucket. “Can I have another go?” The school fair opened in half an hour. Ten children helping on the stall had just thrown eight bags each, averaging four hits. Jo had circled the three names with just one hit apiece.\n\nShe took a blue beanbag from the drawer. One of the volunteers had sewn a cloth loop onto the side to make it easier to hold. Jo meant to give the new bags to the three she'd circled. The teacher beside her had tipped the old ones back into their basket. “Before we see if the loops help,” she said, “let's see how they throw with the same bags again.”\n\nJo put the blue bag back. The three children stood behind the same tape line and each threw eight more times. Amy got four in. The other two got three and two. Jo added a column to the sheet. The three had averaged one on their first go and three on their second, a little closer to the original average of four for all ten children.\n\nJo rested her hand on the drawer handle. If she'd put the blue bags out, that second column might have looked like a case for the loops. But she'd picked the children who'd got the fewest in on that one round, when several throws had clipped the rim and bounced out. Next time they tested the loops, she said, they could draw lots among children with similar starting scores and let one group throw again with the plain bags.\n\nSomeone outside asked what a turn cost. Amy spread the old beanbags out across the table and counted eight from left to right. She nudged the last one farther in so it wouldn't fall.",
-    "storyBodyZh": "最后一个沙包弹到桶外。乐乐从纸桶里捞出自己唯一投中的那只。“还能再来一次吗？”离学校义卖开场还有半小时。十个来帮忙的孩子刚各投了八次，平均进四个。阿青在三个都只进了一个的名字旁画了圈。\n\n她从抽屉里摸出一只蓝沙包。志愿者在边上缝了个布耳，想让孩子好拿，她本想给圈里的三个人换上。旁边的老师已经把桶里的沙包倒回筐里。“要看布耳有没有用，”老师说，“先看看他们不换袋子会投成什么样。”\n\n阿青把蓝沙包放回抽屉。三个孩子还是站在原来的胶带线后，各投八次。乐乐进了四个，另外两个分别进了三个和两个。阿青在纸上添了一列。三个孩子头一轮平均进一个，第二轮平均进三个，离原来十个人的四个近了一些。\n\n她的手放在抽屉把上。要是刚才把蓝沙包装进筐，纸上的第二列也许会让人觉得是布耳帮的忙。可当初挑的正是那一轮投得最少的三个，头一轮有几次擦着桶沿弹出去，偏到另一边就可能进。阿青说，下次真要试布耳，就把首轮成绩类似的人抽签分到两组，留一组再用原样的袋子。\n\n门外有人来问几块钱投一轮。乐乐把旧沙包在桌上排成一行，从左到右数了八个。她把第八个往里拨了一点，免得它掉下去。",
-    "explanation": "With comparable measurements that vary from one occasion to the next, a group selected for extreme results on the first attempt often averages a less extreme result next time. This is regression to the mean. Jo selected the three lowest first scores, and their average rose from one to three with the same bags. Other influences, such as getting used to the throw, could also contribute. To test the loops, randomly divide children with comparable first scores into two groups and let both throw again, with one group still using the plain bags.",
-    "explanationZh": "当同类测量含有会变动的成分，而且前后两次的结果并不完全对应时，按第一次的极端值选出来的人，下一次的平均成绩往往没那么极端。这叫均值回归。阿青只选了首轮最低的三个。他们重投时没换沙包，平均也从一个到了三个。熟悉投法等因素也可能影响第二轮。要检验布耳有没有帮助，可以把首轮成绩类似的人随机分组，一组试新袋，一组也重投但仍用旧袋。"
+    "storyBody": "I run a little vegetable market in a children’s play town. The kids take turns behind the stalls. Potatoes do the briskest trade and start the most arguments. Yesterday a boy weighed the same potato three times and came back demanding a refund.\n\nThis morning I went round all twenty scales with a one-kilogram weight. The first readings averaged exactly a thousand grams. I put red tags on the three that read lowest and arranged for a repair truck at three.\n\nTen minutes before three I decided to rehearse my demonstration. The scales were right where I’d left them. Nobody had adjusted anything. I tried the same weight again.\n\nThis morning I’d got 994, 995 and 996 grams, an average of 995. Now, in the same order, I got 999, 1,000 and 995. Average, 998.\n\nNobody had changed a wire. The average was up three grams.\n\nI passed my sheet through the truck window. He grinned. “Ten minutes earlier and I’d have got the credit, right?”\n\nI laughed and said yes. “How’d you come to pick those three?” he asked.\n\n“They were the lowest ones this morning.”\n\nThen I remembered weighing twice on one scale that morning. The readings were two grams apart. By picking the lowest, I was especially likely to catch a scale on a low swing. It might not swing that way next time. Mind you, the last one had gone down another gram.\n\nHe’d be passing again tomorrow. I waved him on and left all three tags in place. No potatoes at those three stalls until we’d checked the scales again tomorrow.\n\n“Remember,” he called out the window, “if they’re any better tomorrow, I was here today!”",
+    "storyBodyZh": "我在儿童乐园上班，管着一座迷你菜市场。小摊主一天换好几拨，最忙的是称土豆的，最容易吵架的也是他们。昨天有个孩子抱着同一个土豆称了三回，回来要我退钱。\n\n今天早上我索性把市场里的秤查了个遍。拿同一只一公斤的砝码，挨台称过去。按每台头一回的读数算，二十台平均正好一千克。我给读数最低的三台挂了红签，约了下午三点的维修车。\n\n离三点还有十分钟，我想把三台秤的毛病演示给师傅看，先自己排练了一回。三台秤留在原处，谁都没调过。我拿同一只砝码，又挨个称了一遍。\n\n早上三台分别是994、995、996克，平均995克。现在依次是999、1000、995克，平均998克。\n\n一根线都没换，平均就涨了三克。\n\n我把纸递进车窗。师傅看乐了：“我要是早来十分钟，这功劳算我的吧？”\n\n我笑着说能。他问：“你怎么偏偏挑的这三台？”\n\n“就数它们早上称得最轻呀。”\n\n说完我想起，早上有台秤我碰巧称过两回，数字就差了两克。我只挑最低的，恰好往下跳的那一下，最容易被我逮住。再称时，它可未必还往下跳。偏偏最后那台从996克掉到995克，比早上还轻了一克。\n\n师傅说他明天还路过。我让他先走，三张红签一张也没摘。明早还得再称，先不让那三个摊子卖土豆了。\n\n“别忘了，”他开着车窗冲我喊，“明天要是又好点了，算我今天来过！”",
+    "explanation": "Regression to the mean can occur when we select extreme first measurements. With random variation and imperfect agreement between readings, the group average tends to be less extreme on retesting. An increase alone tells us little about the effect of a repair.",
+    "explanationZh": "按第一次的极端读数挑出一组，若读数有随机波动、两次并不完全对应，复测时这一组的平均值往往没那么极端。这叫均值回归。三台秤的平均读数回升，单凭这一点看不出维修有没有用。"
   },
   {
     "id": "0542-bayesian-updating",
@@ -19683,42 +19696,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Motor vehicles ships and aircraft",
     "fieldTitleZh": "机动车、船舶与航空器",
     "mode": "mechanism-explainer",
-    "titleZh": "大屏停了，火车还在走",
-    "summaryZh": "大屏停在蓝站，车已经到了橙站。桌下备用平板还亮着，孩子们却看不见。",
+    "titleZh": "爸爸只露了一只手",
+    "summaryZh": "一个小男孩来博物馆当报站员，他爸爸拍了好久，只拍到他张着嘴。",
     "storyParagraphsZh": [
-      "小火车已经到了橙色的站台，屏幕上却还写着“蓝站”。车站馆的桌面模型才试跑到第二圈。几名先来试看的孩子等在栏杆外，麦宁答应他们看屏幕也能知道火车钻到哪儿。她刚按下大屏的暂停键，想看看备用的小平板能不能接上。平板明明还亮着，橙站的名字却没出现在观众面前。",
-      "她蹲到桌下，发现平板上已经写着“橙站”。小平板也能收到站名，可桌板挡住了。观众平时只看前面的大屏。大屏停在蓝站的时候，桌下这块屏幕亮着也没人能看见。",
-      "麦宁找来支架，先把大屏熄掉，把平板摆到栏杆前，从孩子们站的地方看了一眼。这次看得清。她请同事再跑一圈。过了蓝站，两人又停用大屏，站在栏杆边等。平板依次显示“橙站”和“绿站”，火车正好经过那两个颜色的台子。看见这两个站名，他们才把平板留在支架上。",
-      "两块屏幕的站名仍从桌角同一块面板发来。麦宁把这点告诉接班的人，约好闭馆后再查面板停了时会怎样。开门后，一个小孩站在蓝站前追问：“它钻到哪儿了？”麦宁指了指栏杆边的小屏幕。"
+      "那天，我帮一个小男孩录了段视频，给他奶奶看。他爸爸也在镜头里，不过只露了一只手。",
+      "我在火车博物馆上班。馆里有辆小火车，绕着一座假山跑。小朋友可以轮流拿话筒报站。蓝站和绿站就在眼前，只有橙站藏在山背后，得看头顶的大屏幕。",
+      "轮到他时，他爸爸早就举好了手机。",
+      "“蓝站到了！请下车的旅客……”",
+      "小火车拐进山后，我站在山背后的过道上，明明看着它停在橙站。小男孩深吸一口气，嘴张着，半天没出声。大屏幕上还写着“蓝站”。",
+      "我绕回孩子们这边，钻到摆模型的桌子底下，找出备用的小平板。好好的，上面写着“橙站”。",
+      "小男孩也蹲了下来。“阿姨，话筒的线够长吗？”",
+      "“怎么，你想钻进来报站啊？”",
+      "我找了个架子，把平板摆在栏杆边，关掉大屏，蹲在他旁边看小火车又跑了一圈。“橙站。”我俩同时念了出来。车头从山后钻出来，在眼前的绿站停下。平板上也换成了“绿站”。",
+      "他问我两块屏幕的字都是哪儿来的。我指指桌上的小灰盒子。“它把站名同时发给两块屏幕。”",
+      "“那它要是坏了，两块都不知道了？”",
+      "我点点头。他拽了拽他爸的衣角：“你去山那边，看见火车到了橙站就举手。”",
+      "他爸逗他：“你自己怎么不去？”",
+      "“我得在这儿上班呀！”",
+      "他爸爸把手机交给了我。小火车拐过弯，过了一会儿，山顶上冒出一只手。",
+      "“橙站到了！橙站到了！”",
+      "他扭头朝山那边喊，忘了把话筒放下。",
+      "“爸！我看见啦！你不用跳那么高！”"
     ],
     "overallZh": "大屏停在蓝站，车已经到了橙站。桌下备用平板还亮着，孩子们却看不见。",
     "conceptNameZh": "安全冗余",
     "explanationParagraphsZh": [
-      "冗余是同一项功能有多条可用路径，使其中一条失效时还能由另一条继续。在展馆里，功能是让观众知道小火车在哪一站。平板收到正确的字样，但摆在桌底完成不了这件事。摆到栏杆前，并在大屏停用时核对后续站名，才表明它能接手这次问题。两屏仍共用站名面板，面板停了可能同时受影响。"
+      "给同一个任务多留一条能接手的路，是安全冗余的思路。小屏放到孩子看得见的地方，才能接替大屏。要是发站名的盒子坏了，就得另找消息来源，比如让爸爸亲眼看看。"
     ],
     "moduleZh": {
-      "intro": "先说清人需要得到什么，再检查其中一个部件停用时能不能继续做到。",
-      "diagramTitle": "备用屏亮了以后还要看什么",
+      "intro": "报站员最关心的是，火车一到站，自己能不能知道。",
+      "diagramTitle": "从孩子站的地方看",
       "diagramSteps": [
-        "定下需要的功能",
-        "停用主显示",
-        "看备用实际送到哪儿",
-        "把它摆到观众看得到处",
-        "复测并查共同依赖"
+        "桌下的平板",
+        "栏杆边的平板",
+        "山背后的爸爸"
       ],
       "diagramStepNotes": [
-        "观众能看清火车当前站名，尤其是在被模型挡住的时候。",
-        "大屏留在蓝站，火车已到橙站。",
-        "备用有对的站名，但被桌板挡住。",
-        "用支架把平板摆到栏杆前，从观众的位置看。",
-        "大屏停用后确认平板更新了橙站和绿站；两屏仍共用站名面板。"
+        "站名到了，孩子却看不见。",
+        "关掉大屏，站在孩子身边仍能读到橙站和绿站。",
+        "两块屏幕都要等同一个盒子发消息。爸爸能直接看到火车。"
       ],
       "mapping": [
-        "观众实际看到正确站名 → 被保护的功能。",
-        "两块屏幕各可显示，同用一块面板 → 有条件的冗余和共同依赖。"
+        "桌下的平板 → 站名到了，孩子却看不见。",
+        "山背后的爸爸 → 两块屏幕都要等同一个盒子发消息。爸爸能直接看到火车。"
       ],
-      "boundary": "这次只验证了一个显示发生问题时另一个能继续。两块屏幕共用站名来源，来源停用时可能都无法更新。",
-      "reflection": "图书馆夜间桌面展览有两盏灯，都接同一个排插。要确认去掉一盏后牌子还能读，你会观察什么？这能判断排插没电时牌子还能读吗？"
+      "boundary": "这次只验证了主屏关闭时小屏还能用。爸爸的手势也得有人看得见才有用。",
+      "reflection": "两个提醒都设在同一部手机上。要是没电了，还有什么能叫醒你？"
     },
     "referencesZh": [
       {
@@ -19734,42 +19757,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持关注共同原因敏感性、功能和物理分离路径、故障隔离、检测与恢复，并通过分析和测试核对这些能力；不据此声称本虚构演示的路径已完全独立或给出任何量化失效概率。"
       }
     ],
-    "title": "The Screen Stopped. The Train Didn’t.",
-    "summary": "The big screen still says Blue Station. The little train is at Orange, and the spare screen is lit where nobody can see it.",
+    "title": "All You Can See of Dad Is One Hand",
+    "summary": "A little boy took the microphone at the railway museum. His dad kept filming, waiting for him to say something.",
     "storyParagraphs": [
-      "The little train was already at the orange platform, but the screen still said “Blue Station.” The model at the railway museum was only on its second test lap. A few children who’d come in for a preview waited behind the rail. Max had promised they could use the display to follow the train after it went out of sight. He’d just pressed pause on the main screen to see whether the spare tablet could take over. Its screen was still lit, but none of the visitors could see the orange station name.",
-      "He crouched down. The tablet under the table already said “Orange Station.” It had received the name, but the tabletop hid it from view. Normally the visitors looked at the big screen at the front. When that display got stuck on Blue Station, the lit screen under the table did them no good.",
-      "Max found a stand. He turned the main screen off, put the tablet by the rail and looked from where the children stood. He could read it there. He asked his colleague to run another lap. Once the train passed Blue Station, they took the main screen out of use again and waited at the rail. Orange came up on the tablet, then Green, as the train passed those platforms. Only then did they leave the tablet on its stand.",
-      "Both screens still got the names from the same panel at the corner of the table. Max told the next volunteer. They agreed to run another check after closing to see what happened if the panel stopped. When the doors opened, a child at the Blue Station asked, “Where did it go?” Max pointed to the little screen by the rail."
+      "I once made a video for a little boy to show his grandma. His dad’s in it too, though all you can see of him is one hand.",
+      "I work at a railway museum. We have a model train that runs round a mountain, and the children take turns announcing the stops. Blue and Green are right in front of you. Orange is round the back. For that one you have to watch the big screen overhead.",
+      "By the time it was his turn his dad already had his phone up.",
+      "“Blue Station! Passengers getting off here, please…”",
+      "The train rounded the bend. From the aisle behind the mountain I could see it pull up at Orange. The boy took a deep breath. His mouth stayed open. Nothing came out. The big screen still said Blue.",
+      "I came round to the children’s side and ducked under the model railway table to find the spare tablet. Working perfectly. There was Orange.",
+      "The boy crouched down too. “Excuse me. Is the cord on this microphone long enough?”",
+      "“What, you want to get under here with me?”",
+      "I found a stand, put the tablet by the rail, switched off the big screen and crouched beside him for another lap. “Orange,” we read aloud together. The engine came out from behind the mountain and stopped at Green, right in front of us. Green, said the tablet.",
+      "He asked where the words on the two screens came from. I pointed to a little grey box on the table. “It sends the names to both screens at once.”",
+      "“So if that breaks, neither of them will know?”",
+      "I nodded. He tugged on his dad’s shirt. “Go round the back. When you see the train get to Orange, put your hand up.”",
+      "“Why don’t you go?” his dad teased.",
+      "“I’ve got a job to do!”",
+      "His dad handed me the phone. The train went round the bend. A moment later a hand popped up over the mountain.",
+      "“Orange Station! Orange Station!”",
+      "He turned to shout across the mountain, forgetting he still had the microphone to his mouth.",
+      "“Dad! I can see you! You don’t have to jump that high!”"
     ],
     "overall": "The big screen still says Blue Station. The little train is at Orange, and the spare screen is lit where nobody can see it.",
     "conceptName": "Safety redundancy",
     "explanationParagraphs": [
-      "Redundancy means having more than one usable way to deliver a function, so one can carry on if another fails. At the museum the function is letting visitors see which station the train is at. The tablet under the table receives the right name but visitors cannot see it. Once it is by the rail, they check actual station names after the main display is taken out of use. Both screens still depend on the same station panel."
+      "Redundancy means having another way to do the same job if one way fails. The small screen could take over once the children could see it. If the box sending the names failed, they’d need another source, like Dad watching the train."
     ],
     "module": {
-      "intro": "Start with what the visitor needs and see whether it is still available when one part drops out.",
-      "diagramTitle": "What to check once the spare screen is lit",
+      "intro": "What matters to the announcer is knowing when the train arrives.",
+      "diagramTitle": "From a child’s eye level",
       "diagramSteps": [
-        "Name the function",
-        "Take the main display out of use",
-        "See who gets the spare display",
-        "Put it where visitors can see it",
-        "Repeat and note what the displays share"
+        "Under the table",
+        "By the rail",
+        "Behind the mountain"
       ],
       "diagramStepNotes": [
-        "Visitors need to read the current station name, even when the train is out of sight.",
-        "The main display still says Blue when the train reaches Orange.",
-        "The tablet shows the right station but the table hides it.",
-        "Use a stand by the rail and look from a visitor’s position.",
-        "Confirm that Orange and Green appear with the main display out of use. The screens still get names from one panel."
+        "The name reached the tablet but never reached the boy.",
+        "With the main screen off, both readers could see Orange and Green.",
+        "The two screens shared a source. Dad could watch the train directly."
       ],
       "mapping": [
-        "Visitors seeing the right station name → The function the spare needs to deliver.",
-        "Two displays with one station panel → Redundancy in display with a shared dependency."
+        "Under the table → The name reached the tablet but never reached the boy.",
+        "Behind the mountain → The two screens shared a source. Dad could watch the train directly."
       ],
-      "boundary": "The trial shows the spare can work when the main display is out of use. Both displays may still stop updating if the shared source of station names stops.",
-      "reflection": "A library exhibit uses two lamps connected to one power strip. What would you actually check to confirm that the signs are readable after one lamp is switched off? Would that show the signs stay readable if the power strip fails?"
+      "boundary": "They tested the tablet with the main screen off. Even a hand signal only works if someone can see it.",
+      "reflection": "You set two alarms on one phone. What could wake you if the battery ran out?"
     },
     "references": [
       {
@@ -19801,10 +19834,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Main editor applying13 perspectives; two collaborating read-only reviewers; four actual ordinary ChatGPT Extra High stages."
     },
     "collection": "field-core-fables",
-    "storyBody": "The little train was already at the orange platform, but the screen still said “Blue Station.” The model at the railway museum was only on its second test lap. A few children who’d come in for a preview waited behind the rail. Max had promised they could use the display to follow the train after it went out of sight. He’d just pressed pause on the main screen to see whether the spare tablet could take over. Its screen was still lit, but none of the visitors could see the orange station name.\n\nHe crouched down. The tablet under the table already said “Orange Station.” It had received the name, but the tabletop hid it from view. Normally the visitors looked at the big screen at the front. When that display got stuck on Blue Station, the lit screen under the table did them no good.\n\nMax found a stand. He turned the main screen off, put the tablet by the rail and looked from where the children stood. He could read it there. He asked his colleague to run another lap. Once the train passed Blue Station, they took the main screen out of use again and waited at the rail. Orange came up on the tablet, then Green, as the train passed those platforms. Only then did they leave the tablet on its stand.\n\nBoth screens still got the names from the same panel at the corner of the table. Max told the next volunteer. They agreed to run another check after closing to see what happened if the panel stopped. When the doors opened, a child at the Blue Station asked, “Where did it go?” Max pointed to the little screen by the rail.",
-    "storyBodyZh": "小火车已经到了橙色的站台，屏幕上却还写着“蓝站”。车站馆的桌面模型才试跑到第二圈。几名先来试看的孩子等在栏杆外，麦宁答应他们看屏幕也能知道火车钻到哪儿。她刚按下大屏的暂停键，想看看备用的小平板能不能接上。平板明明还亮着，橙站的名字却没出现在观众面前。\n\n她蹲到桌下，发现平板上已经写着“橙站”。小平板也能收到站名，可桌板挡住了。观众平时只看前面的大屏。大屏停在蓝站的时候，桌下这块屏幕亮着也没人能看见。\n\n麦宁找来支架，先把大屏熄掉，把平板摆到栏杆前，从孩子们站的地方看了一眼。这次看得清。她请同事再跑一圈。过了蓝站，两人又停用大屏，站在栏杆边等。平板依次显示“橙站”和“绿站”，火车正好经过那两个颜色的台子。看见这两个站名，他们才把平板留在支架上。\n\n两块屏幕的站名仍从桌角同一块面板发来。麦宁把这点告诉接班的人，约好闭馆后再查面板停了时会怎样。开门后，一个小孩站在蓝站前追问：“它钻到哪儿了？”麦宁指了指栏杆边的小屏幕。",
-    "explanation": "Redundancy means having more than one usable way to deliver a function, so one can carry on if another fails. At the museum the function is letting visitors see which station the train is at. The tablet under the table receives the right name but visitors cannot see it. Once it is by the rail, they check actual station names after the main display is taken out of use. Both screens still depend on the same station panel.",
-    "explanationZh": "冗余是同一项功能有多条可用路径，使其中一条失效时还能由另一条继续。在展馆里，功能是让观众知道小火车在哪一站。平板收到正确的字样，但摆在桌底完成不了这件事。摆到栏杆前，并在大屏停用时核对后续站名，才表明它能接手这次问题。两屏仍共用站名面板，面板停了可能同时受影响。"
+    "storyBody": "I once made a video for a little boy to show his grandma. His dad’s in it too, though all you can see of him is one hand.\n\nI work at a railway museum. We have a model train that runs round a mountain, and the children take turns announcing the stops. Blue and Green are right in front of you. Orange is round the back. For that one you have to watch the big screen overhead.\n\nBy the time it was his turn his dad already had his phone up.\n\n“Blue Station! Passengers getting off here, please…”\n\nThe train rounded the bend. From the aisle behind the mountain I could see it pull up at Orange. The boy took a deep breath. His mouth stayed open. Nothing came out. The big screen still said Blue.\n\nI came round to the children’s side and ducked under the model railway table to find the spare tablet. Working perfectly. There was Orange.\n\nThe boy crouched down too. “Excuse me. Is the cord on this microphone long enough?”\n\n“What, you want to get under here with me?”\n\nI found a stand, put the tablet by the rail, switched off the big screen and crouched beside him for another lap. “Orange,” we read aloud together. The engine came out from behind the mountain and stopped at Green, right in front of us. Green, said the tablet.\n\nHe asked where the words on the two screens came from. I pointed to a little grey box on the table. “It sends the names to both screens at once.”\n\n“So if that breaks, neither of them will know?”\n\nI nodded. He tugged on his dad’s shirt. “Go round the back. When you see the train get to Orange, put your hand up.”\n\n“Why don’t you go?” his dad teased.\n\n“I’ve got a job to do!”\n\nHis dad handed me the phone. The train went round the bend. A moment later a hand popped up over the mountain.\n\n“Orange Station! Orange Station!”\n\nHe turned to shout across the mountain, forgetting he still had the microphone to his mouth.\n\n“Dad! I can see you! You don’t have to jump that high!”",
+    "storyBodyZh": "那天，我帮一个小男孩录了段视频，给他奶奶看。他爸爸也在镜头里，不过只露了一只手。\n\n我在火车博物馆上班。馆里有辆小火车，绕着一座假山跑。小朋友可以轮流拿话筒报站。蓝站和绿站就在眼前，只有橙站藏在山背后，得看头顶的大屏幕。\n\n轮到他时，他爸爸早就举好了手机。\n\n“蓝站到了！请下车的旅客……”\n\n小火车拐进山后，我站在山背后的过道上，明明看着它停在橙站。小男孩深吸一口气，嘴张着，半天没出声。大屏幕上还写着“蓝站”。\n\n我绕回孩子们这边，钻到摆模型的桌子底下，找出备用的小平板。好好的，上面写着“橙站”。\n\n小男孩也蹲了下来。“阿姨，话筒的线够长吗？”\n\n“怎么，你想钻进来报站啊？”\n\n我找了个架子，把平板摆在栏杆边，关掉大屏，蹲在他旁边看小火车又跑了一圈。“橙站。”我俩同时念了出来。车头从山后钻出来，在眼前的绿站停下。平板上也换成了“绿站”。\n\n他问我两块屏幕的字都是哪儿来的。我指指桌上的小灰盒子。“它把站名同时发给两块屏幕。”\n\n“那它要是坏了，两块都不知道了？”\n\n我点点头。他拽了拽他爸的衣角：“你去山那边，看见火车到了橙站就举手。”\n\n他爸逗他：“你自己怎么不去？”\n\n“我得在这儿上班呀！”\n\n他爸爸把手机交给了我。小火车拐过弯，过了一会儿，山顶上冒出一只手。\n\n“橙站到了！橙站到了！”\n\n他扭头朝山那边喊，忘了把话筒放下。\n\n“爸！我看见啦！你不用跳那么高！”",
+    "explanation": "Redundancy means having another way to do the same job if one way fails. The small screen could take over once the children could see it. If the box sending the names failed, they’d need another source, like Dad watching the train.",
+    "explanationZh": "给同一个任务多留一条能接手的路，是安全冗余的思路。小屏放到孩子看得见的地方，才能接替大屏。要是发站名的盒子坏了，就得另找消息来源，比如让爸爸亲眼看看。"
   },
   {
     "id": "0721-thermal-processing",

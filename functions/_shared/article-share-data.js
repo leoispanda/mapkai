@@ -112,12 +112,12 @@ export default {
   },
   "/concept-fables/0011-prerequisite-structure": {
     "zh": {
-      "title": "第一针没落下",
-      "description": "周荃明明踩下踏板，帆布上却只留下了一排针孔。原来有一步，练习时一直由同桌替她做。"
+      "title": "灯塔背面有门吗",
+      "description": "出发前，我跟妹妹打了包票。绕灯塔一圈，顺便替她看一眼，多大的事儿。"
     },
     "en": {
-      "title": "The First Stitch Never Formed",
-      "description": "Nora runs the sewing machine and finds only a row of holes. One step in setting it up has always been done by her classmate."
+      "title": "Is There a Door on the Back of the Lighthouse?",
+      "description": "I’d promised my sister I’d take a look. I’d be sailing right past it. How hard could that be?"
     }
   },
   "/concept-fables/0011-mastery-learning": {
@@ -132,12 +132,12 @@ export default {
   },
   "/concept-fables/0011-transfer-of-learning": {
     "zh": {
-      "title": "计时器响了",
-      "description": "计时器和从前一样响，第一盘点心却漏了油。罗茵得在新厨房重新判断什么时候能擀。"
+      "title": "姐，别记了",
+      "description": "第一天给姐姐的面包房帮忙，我就得给对街的咖啡馆打个很难开口的电话。"
     },
     "en": {
-      "title": "When the Timer Rang",
-      "description": "The timer goes off as it always did. In a new bakery, Kate has to work out when the dough and butter are actually ready."
+      "title": "Don’t Write That Down",
+      "description": "On my first morning working for my sister, I had a very awkward phone call to make to the café across the street."
     }
   },
   "/concept-fables/0021-orthographic-mapping": {
@@ -322,22 +322,22 @@ export default {
   },
   "/concept-fables/0211-montage": {
     "zh": {
-      "title": "二十七号袋",
-      "description": "门已经打烊落锁，短片里的店员却又去开门。阿澈得让观众早一点看清两个二十七。"
+      "title": "再翻一次白眼",
+      "description": "姐姐答应客串四十秒的短片，只提了一个小小的要求。"
     },
     "en": {
-      "title": "Bag Twenty-Seven",
-      "description": "The shop is already locked, then the clerk opens it again. Alex has to let viewers see two matching numbers sooner."
+      "title": "Roll Your Eyes Again",
+      "description": "My sister agreed to be in my forty-second film. She had one small request."
     }
   },
   "/concept-fables/0211-diegetic-sound": {
     "zh": {
-      "title": "街角之后的四个音",
-      "description": "人走到了街上，琴声还像在她耳边。宁佳把同一段四音录音放进了两个不同的位置。"
+      "title": "谁把钢琴推上街了",
+      "description": "我爸看完毕业短片，想打听一下那架钢琴是怎么搬的。"
     },
     "en": {
-      "title": "Four Notes Around the Corner",
-      "description": "The character is already outside, but the piano still sounds close. Sophie gives the same four notes two different roles."
+      "title": "Who Wheeled the Piano Outside?",
+      "description": "After watching our graduation film, Dad had a question about moving a piano."
     }
   },
   "/concept-fables/0211-framing": {
@@ -352,32 +352,32 @@ export default {
   },
   "/concept-fables/0212-affordance": {
     "zh": {
-      "title": "那只绿色拉环",
-      "description": "小然明明照着绿箭头拉，展板还是打不开。陆遥看她拎起装画的布袋，发现了另一种抓法。"
+      "title": "箭头还要多大",
+      "description": "小然只带了六张版画来参展。开幕时，她坚持说还有第七件作品。"
     },
     "en": {
-      "title": "The Green Pull Loop",
-      "description": "Nora follows the green arrow and still can’t open the display panel. Then Ben sees how she lifts her bag of prints."
+      "title": "How Big an Arrow Do You Need?",
+      "description": "Anna brought six prints to the show. By opening time she insisted there was a seventh piece."
     }
   },
   "/concept-fables/0212-ergonomics": {
     "zh": {
-      "title": "四点前的按扣",
-      "description": "手钳补一颗扣子很顺手。四点前要压完二十四件夹克，乔岚却开始用两只手捏钳柄，布也跟着跑了。"
+      "title": "借我一只手",
+      "description": "司机来接演出服，没料到我会请他留下来给衣服钉扣子。"
     },
     "en": {
-      "title": "The Snaps Before Four",
-      "description": "Hand pliers are handy for a repair. With twenty-four jackets due by four, Claire needs both hands to close them and has none left to steady the cloth."
+      "title": "Lend Me a Hand",
+      "description": "The driver came for the costumes. He hadn't counted on helping me put snaps on them."
     }
   },
   "/concept-fables/0212-design-constraints": {
     "zh": {
-      "title": "装车前的拱门",
-      "description": "拱门装不进面包车，缩窄又让两个木偶撞了耳朵。岑宁找到了写下“整块”那句话的人。"
+      "title": "兔子不肯剪耳朵",
+      "description": "我在排练时开了句玩笑，第二天，两只兔子就找上了门。"
     },
     "en": {
-      "title": "The Arch Before Loading",
-      "description": "The arch won’t go into the van, and making it narrower makes the puppets bump ears. Nina traces the instruction to make it in one piece."
+      "title": "The Rabbits Object",
+      "description": "I made a joke in rehearsal. The next morning two rabbits came looking for me."
     }
   },
   "/concept-fables/0213-visual-hierarchy": {
@@ -843,11 +843,11 @@ export default {
   "/concept-fables/0412-diversification": {
     "zh": {
       "title": "海边的两件背心",
-      "description": "韩青在海边上两份班，连工作背心都叠着穿。浪一直推到同一个下水坡，两位老板都取消了她的班。"
+      "description": "卖冰淇淋的大叔看我脱了蓝背心，里面居然还套着一件红的。"
     },
     "en": {
-      "title": "Two Vests at the Beach",
-      "description": "Leah has two beach jobs and wears one staff vest over the other. When the waves reach the boat ramp, both owners call off her shifts."
+      "title": "Two Vests by the Sea",
+      "description": "The man at the ice cream stand watched me peel off my blue vest. Underneath, to his surprise, was a red one."
     }
   },
   "/concept-fables/0412-moral-hazard": {
@@ -1252,32 +1252,32 @@ export default {
   },
   "/concept-fables/0541-invariance": {
     "zh": {
-      "title": "只留一颗红星",
-      "description": "幕就要升了。六颗星两两一起翻，导演却只想留一颗红星。"
+      "title": "到底是哪一颗",
+      "description": "我给外甥的幼儿园搭了片星空。他却说，天上多了一颗星。"
     },
     "en": {
-      "title": "Just One Red Star",
-      "description": "The curtain is about to rise. The stars flip in pairs, but the director wants a single red one."
+      "title": "Which One?",
+      "description": "I’d built a night sky for my nephew’s school play. He said it had one star too many."
     }
   },
   "/concept-fables/0541-proof-by-contradiction": {
     "zh": {
-      "title": "零右边的那个空位",
-      "description": "纸尺的第一道正刻度印好了。女儿却问，既然还有分数能写得更靠近零，墙上该贴哪一张？"
+      "title": "妈妈，你尽管往小了写",
+      "description": "女儿给我出了一道题，答多少都行。她连我的答案都懒得看。"
     },
     "en": {
-      "title": "The Space Next to Zero",
-      "description": "The first positive mark is already printed on the ruler. Her daughter can write a fraction even closer to zero, so what should go on the wall?"
+      "title": "Go as Small as You Like, Mom",
+      "description": "My daughter said I could pick any answer I liked. She didn’t even want to see it."
     }
   },
   "/concept-fables/0541-mathematical-induction": {
     "zh": {
-      "title": "还差一只扣子吗",
-      "description": "五只篮子刚接好，后院还有三十五只。库房锁门前，秦宁得算出还要拿几只扣子。"
+      "title": "空碗响了没有",
+      "description": "我说少了一只扣子。妹妹把碗递给我，让我再晃晃。"
     },
     "en": {
-      "title": "Are We One Clip Short?",
-      "description": "Five baskets are joined and thirty-five more wait outside. Nina has to know how many clips to get before the storeroom closes."
+      "title": "Give It Another Shake",
+      "description": "I said we were a clip short. My sister handed me the bowl."
     }
   },
   "/concept-fables/0542-sampling-bias": {
@@ -1292,12 +1292,12 @@ export default {
   },
   "/concept-fables/0542-regression-to-the-mean": {
     "zh": {
-      "title": "抽屉里的蓝沙包",
-      "description": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。"
+      "title": "师傅连车都没下",
+      "description": "修秤的师傅刚把车停到门口，我跑过去说：“您可真神了。”"
     },
     "en": {
-      "title": "The Blue Beanbags in the Drawer",
-      "description": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer."
+      "title": "He Never Even Got Out of the Truck",
+      "description": "The man who fixes our scales pulled up, and I ran over to tell him he’d worked a miracle."
     }
   },
   "/concept-fables/0542-bayesian-updating": {
@@ -1572,12 +1572,12 @@ export default {
   },
   "/concept-fables/0716-redundancy": {
     "zh": {
-      "title": "大屏停了，火车还在走",
-      "description": "大屏停在蓝站，车已经到了橙站。桌下备用平板还亮着，孩子们却看不见。"
+      "title": "爸爸只露了一只手",
+      "description": "一个小男孩来博物馆当报站员，他爸爸拍了好久，只拍到他张着嘴。"
     },
     "en": {
-      "title": "The Screen Stopped. The Train Didn’t.",
-      "description": "The big screen still says Blue Station. The little train is at Orange, and the spare screen is lit where nobody can see it."
+      "title": "All You Can See of Dad Is One Hand",
+      "description": "A little boy took the microphone at the railway museum. His dad kept filming, waiting for him to say something."
     }
   },
   "/concept-fables/0721-thermal-processing": {

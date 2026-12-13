@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.464";
+const appVersion = "0.1.465";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -584,7 +584,7 @@ const uiText = {
     exploreNoResponses: "No choices recorded for these situations.",
     exploreRelated: "Browse the related field",
     exploreBrowse: "Choose what to read next",
-    exploreStructureStory: "Read The First Stitch Never Formed",
+    exploreStructureStory: "Read Is There a Door on the Back of the Lighthouse?",
     exploreSkip: "Skip this situation",
     explorePromptIntro: "These are my choices from one Explore round on MapKAI.",
     explorePromptRequest: "Discuss one or two of the recorded choices and suggest a different approach I could try.",
@@ -1213,7 +1213,7 @@ const uiText = {
     exploreNoResponses: "这组情境暂无选择记录。",
     exploreRelated: "浏览相关领域",
     exploreBrowse: "选择下一篇想读的内容",
-    exploreStructureStory: "阅读《第一针没落下》",
+    exploreStructureStory: "阅读《灯塔背面有门吗》",
     exploreSkip: "跳过此情境",
     explorePromptIntro: "这些是我在 MapKAI 的本轮情境选择。",
     explorePromptRequest: "请讨论其中一两项实际选择，再建议一个我下次可以试试的做法。",
@@ -19198,8 +19198,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《海图夹里的免修卡》创作：季衡沿着正确的海图航行，却发现湿绳受力时滑脱。他重新练习，让路线与基础能力一起经得起风。",
-        "en": "A song for The Exemption Card in the Chart Folder: Ji Heng learns to secure a wet rope under load so his charted route can be followed."
+        "zh": "故事主题曲，配合《灯塔背面有门吗》阅读。",
+        "en": "Theme song for “Is There a Door on the Back of the Lighthouse?”"
       },
       "style": {
         "zh": "故事主题曲 · 待听审",
@@ -19240,8 +19240,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《计时器响了以后》创作。烘焙师换了厨房：旧经验需要随环境调整。",
-        "en": "A story-theme song for After the Timer Rang. Carry reasons and notice changed conditions rather than repeat a timetable."
+        "zh": "故事主题曲，配合《姐，别记了》阅读。",
+        "en": "Theme song for “Don’t Write That Down”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -19775,8 +19775,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《二十七号袋》创作。",
-        "en": "A story-theme song for Bag No. 27."
+        "zh": "故事主题曲，配合《再翻一次白眼》阅读。",
+        "en": "Theme song for “Roll Your Eyes Again”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -19817,8 +19817,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《街角之后的四个音》创作。",
-        "en": "A story-theme song for The Four Notes After the Street Corner."
+        "zh": "故事主题曲，配合《谁把钢琴推上街了》阅读。",
+        "en": "Theme song for “Who Wheeled the Piano Outside?”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -19838,8 +19838,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《那只绿色拉环》创作。",
-        "en": "A story-theme song for The Green Pull Loop."
+        "zh": "故事主题曲，配合《箭头还要多大》阅读。",
+        "en": "Theme song for “How Big an Arrow Do You Need?”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -19901,8 +19901,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 1:42 · Listening review pending"
       },
       "core": {
-        "zh": "根据《四点前的按扣》创作。",
-        "en": "A story-theme song for The Snaps Before Four."
+        "zh": "故事主题曲，配合《借我一只手》阅读。",
+        "en": "Theme song for “Lend Me a Hand”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20176,8 +20176,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《海边的两件背心》创作。",
-        "en": "A story-theme song for Two Vests at the Beach."
+        "zh": "故事主题曲，配合《海边的两件背心》阅读。",
+        "en": "Theme song for “Two Vests by the Sea”"
       },
       "style": {
         "zh": "独立流行 · 清音吉他 · 原始歌词",
@@ -21639,8 +21639,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:18 · Listening review pending"
       },
       "core": {
-        "zh": "根据《大屏停了，火车还在走》创作。",
-        "en": "A story-theme song for The Screen Stopped. The Train Didn’t.."
+        "zh": "故事主题曲，配合《爸爸只露了一只手》阅读。",
+        "en": "Theme song for “All You Can See of Dad Is One Hand”"
       },
       "style": {
         "zh": "嘟喔普 · 原始歌词",
@@ -22113,8 +22113,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《红签下的第二行数字》创作。",
-        "en": "A story-theme song for The Second Row beneath the Red Tags."
+        "zh": "故事主题曲，配合《师傅连车都没下》阅读。",
+        "en": "Theme song for “He Never Even Got Out of the Truck”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -22134,8 +22134,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《只留一颗红星》创作。",
-        "en": "A story-theme song for Just One Red Star."
+        "zh": "故事主题曲，配合《到底是哪一颗》阅读。",
+        "en": "Theme song for “Which One?”"
       },
       "style": {
         "zh": "原声剧场民谣 · 原始歌词",
@@ -22155,8 +22155,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《还差一只扣子吗》创作。",
-        "en": "A story-theme song for Are We One Clip Short?."
+        "zh": "故事主题曲，配合《空碗响了没有》阅读。",
+        "en": "Theme song for “Give It Another Shake”"
       },
       "style": {
         "zh": "原声民谣流行 · 原始歌词",
@@ -22176,8 +22176,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《零右边的那个空位》创作。",
-        "en": "A story-theme song for The Space Next to Zero."
+        "zh": "故事主题曲，配合《妈妈，你尽管往小了写》阅读。",
+        "en": "Theme song for “Go as Small as You Like, Mom”"
       },
       "style": {
         "zh": "亲密钢琴抒情曲 · 原始歌词",
@@ -27406,7 +27406,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.464").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.465").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
