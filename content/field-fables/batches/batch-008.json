@@ -9,42 +9,47 @@
       "fieldTitle": "Chemistry",
       "fieldTitleZh": "化学",
       "mode": "mechanism-explainer",
-      "titleZh": "停在八和十六",
-      "summaryZh": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。",
+      "titleZh": "弟弟说，有东西眨眼睛",
+      "summaryZh": "科学馆里那块黑得像半夜的屏幕，在我俩手里停了。偏偏这时，后面排队的人越来越多。",
       "storyParagraphsZh": [
-        "“是不是卡住了？”弟弟按住科学馆的屏幕。蓝点八个，黄点十六个，数字半天没动。他俩排了很久，身后又有人在等。许夏摸到屏幕下的“重新开始”，想把他带回开头那一幕。那时二十四个点全是蓝的，数字跳得很快。",
-        "弟弟没让她按。“刚才这个点闪了。”同一张画面里，点可以从蓝变黄，也可以从黄变蓝。旁边还有个慢放键。许夏退开半步，让他自己按。",
-        "一个蓝点变黄，接着又一个。两个黄点也变蓝了。每个变过颜色的点外面都暂时留一道白圈。弟弟用指尖跟着圈数了一遍。画面走完一格，蓝点少了两个，又从黄点那儿添了两个。黄点也一样，添了两个，少了两个。",
-        "他让下一格也慢慢放完。白圈换了地方，数字还是八和十六。身后的人问轮到她了吗。弟弟从椅子上滑下来，把椅子往她那边推了推。“它还在跑，”他说，“慢一点你就能看见。”"
+        "“不是我弄坏的。”弟弟把两只手往背后一藏，连椅背也不敢扶了。",
+        "我们在科学馆的化学展厅排了大半天队，才轮上玩这块深蓝色的大屏幕。刚开始，二十四个蓝点挤在一个白框框里，角上写着“蓝点能变黄，黄点能变蓝。框里的点不许进出”。我一按开始，蓝点接二连三变黄，底下画点数的两条细线，蓝的往下掉，黄的往上蹿。",
+        "忽然，两条线一起走平了。蓝的停在八，黄的停在十六。等了半天，八，十六。还是八，十六。",
+        "身后有人问：“还要多久？”",
+        "我赶紧去按“重来”。弟弟忽然从背后抽出一只手，一把盖住按钮。",
+        "“刚才有个点朝我眨眼睛。”",
+        "旁边还有个慢放键。弟弟伸出食指，按了一下。",
+        "框里一个蓝点变黄，外头亮起一道小白圈。又一个。还没等我开口，两个黄点也变蓝了。屏幕走完一格，数字跳出来，八，十六。",
+        "“我来管蓝的。”他说，“我这边走了两个，从你那边来了两个。”",
+        "“我管黄的。先来了两个，又走了两个。”",
+        "我俩把下一格也慢慢放完。这次有几个白圈亮在了别的点上。两条线呢？一高一低，谁也没动。",
+        "后面的小姑娘踮着脚，想从我们中间看看出了什么事。弟弟从椅子上滑下来，把椅子推给她。",
+        "“没坏，”他说，“你让它慢一点，就看得见它在忙了。”"
       ],
       "overallZh": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。",
       "conceptNameZh": "化学平衡",
       "explanationParagraphsZh": [
-        "化学平衡是可逆反应的一种动态状态。在封闭体系、条件保持不变时，平衡下正向与逆向反应速率相同，宏观组成保持稳定。展项把蓝点和黄点的互相转化放慢给人看。平衡时每格各换两颗，两种颜色的总数仍分别是八和十六。两边相等的是转化速率，各有多少颗可以不同。"
+        "在封闭体系、条件不变时，可逆反应达到化学平衡，正逆两向的反应速率相同，宏观组成保持稳定。点数可以一个多一个少，颜色还在双向转换。"
       ],
       "moduleZh": {
-        "intro": "看见组成停在同一组数字后，再看两边是否还在转化。",
-        "diagramTitle": "为什么八和十六依然在动",
+        "intro": "屏幕上的两条线走平，什么还在变？",
+        "diagramTitle": "慢放一格看两边",
         "diagramSteps": [
-          "同一体系里有两种状态",
-          "起初两边的转化量不同",
-          "总数变化变小",
-          "放慢并分别数两种方向",
-          "相抵后组成保持稳定"
+          "开始",
+          "变色",
+          "结束"
         ],
         "diagramStepNotes": [
-          "全部二十四颗粒子都在屏幕同一体系内，蓝可以变黄，黄也可以变蓝。",
-          "开始全是蓝点，蓝能变黄，黄还很少，逆向事件少。",
-          "黄点多起来后，逆向转化也多了。展项后来停留在八蓝、十六黄。",
-          "放慢后，一格展示两个蓝变黄和两个黄变蓝。两种方向都在发生。",
-          "同一段时间内，蓝的减少量和增加量相抵。黄也一样。"
+          "八个蓝点，十六个黄点。",
+          "同一格内两个蓝点变黄，两个黄点变蓝。",
+          "两边各有进出，各自数量没变。下一格白圈换了位置。"
         ],
         "mapping": [
-          "点的颜色 → 教学模型中可逆反应的两种化学状态。",
-          "一格内分方向记数 → 在相同的时间里比较正向与逆向转化速率。"
+          "开始 → 八个蓝点，十六个黄点。",
+          "结束 → 两边各有进出，各自数量没变。下一格白圈换了位置。"
         ],
-        "boundary": "屏幕用固定步数画出理想平衡。真实体系中的单次事件可能涨落，观察的是宏观组成和平均速率。只看到数字不变，还要核对是否有物质进出以及反应是否仍在发生。",
-        "reflection": "若保持同样条件，左边有五十颗、右边有五颗，每分钟仍各有一颗换到对面，你能从中判断出什么？"
+        "boundary": "固定步数是演示的简化。真实微观事件有涨落，需看平均速率和体系条件。总量不变不能单独证明平衡。",
+        "reflection": "若每秒有三个蓝点变黄，一个黄点变蓝，哪条线会升高？"
       },
       "referencesZh": [
         {
@@ -74,42 +79,48 @@
           "science-mechanism-mixed-14-pdc-b-edit-pass3-evidence.json"
         ]
       },
-      "title": "Still at Eight and Sixteen",
-      "summary": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other.",
+      "title": "My Brother Saw It Blink",
+      "summary": "The midnight-blue screen at the science museum froze on our turn. The line behind us kept growing.",
       "storyParagraphs": [
-        "“Is it stuck?” Emma’s brother had his finger on the museum screen. Eight blue dots, sixteen yellow. The numbers hadn’t changed in ages. They’d queued for a long time, and someone was already waiting behind them. Emma reached for Reset so he could go back to the beginning, when all twenty-four dots were blue and the numbers changed quickly.",
-        "Her brother stopped her. “That one just flashed.” A dot could turn from blue to yellow or from yellow to blue, right there on the same screen. There was a button to slow the display down. Emma stepped back and let him press it.",
-        "One blue dot turned yellow, then another. Two yellow dots turned blue as well. A white ring lingered around every dot that changed colour. He counted the rings with his finger. By the end of the step the blue side had lost two dots and gained two from the yellow side. Yellow had gained two and lost two as well.",
-        "He let the next step play slowly too. The rings appeared in different places. The numbers still read eight and sixteen. The person behind them asked if it was her turn. He slid off the chair and pushed it towards her. “It’s still going,” he said. “Slow it down and you can see.”"
+        "“I didn’t break it.” My brother tucked both hands behind his back. He wouldn’t even touch the chair.",
+        "We’d waited ages in the chemistry gallery to play with the big blue screen. At first twenty-four blue dots crowded inside a white box. In one corner, “Blue can turn yellow. Yellow can turn blue. No dots in or out.”",
+        "I pressed Start. One blue dot after another turned yellow. Below them two thin lines tracked the counts. Blue fell, yellow shot up.",
+        "Suddenly both went flat. Blue at eight, yellow at sixteen. We waited. Eight, sixteen. Still eight, sixteen.",
+        "“How much longer?” somebody behind us asked.",
+        "I reached for Restart. Out came one of my brother’s hands, straight over the button.",
+        "“A dot just blinked at me.”",
+        "There was a Slow Motion button beside it. My brother pressed it.",
+        "One blue dot turned yellow. A little white ring flashed around it. Then another. Before I could say anything, two yellow dots turned blue. One step finished. Up came the counts. Eight, sixteen.",
+        "“I’ve got blue,” my brother said. “Two went away and two came over from your side.”",
+        "“I’ve got yellow. Two came in and two went away.”",
+        "We let another step play in slow motion. Sure enough, some white rings lit up on different dots. The two lines? One high, one low. Neither had budged.",
+        "The girl behind us stood on tiptoe to see what the trouble was. My brother slid off the chair and pushed it her way.",
+        "“It’s working,” he said. “Slow it down and you’ll see how busy it is.”"
       ],
       "overall": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other.",
       "conceptName": "Chemical equilibrium",
       "explanationParagraphs": [
-        "Chemical equilibrium is a dynamic state of a reversible reaction. In a closed system under fixed conditions, the forward and reverse reactions occur at the same rate and the overall composition stays steady. The display slows down a model in which blue and yellow dots change into each other. At equilibrium two dots change each way per step, leaving eight blue dots and sixteen yellow. It is the rates that are equal. The amounts can differ."
+        "At chemical equilibrium in a closed system under constant conditions, forward and reverse rates match and the overall composition stays steady. The two counts may differ while conversion continues both ways."
       ],
       "module": {
-        "intro": "When the overall counts stop changing, check whether changes are still happening in both directions.",
-        "diagramTitle": "Why eight and sixteen stay put",
+        "intro": "What changes beneath two flat lines?",
+        "diagramTitle": "One slow step",
         "diagramSteps": [
-          "Two states in the same system",
-          "The two rates start out unequal",
-          "The net change becomes smaller",
-          "Slow it down and count both ways",
-          "The changes cancel out"
+          "Start",
+          "Change",
+          "Finish"
         ],
         "diagramStepNotes": [
-          "All twenty-four dots stay in the model. Blue can turn yellow, and yellow can turn blue.",
-          "At first, all the dots are blue. Blue can turn yellow, but there are few yellow dots to change back.",
-          "As more yellow dots appear, more can change back. The display later settles at eight blue and sixteen yellow.",
-          "With the display slowed down, one step shows two changing each way. Both processes are still active.",
-          "Over the same interval, blue gains as many as it loses. So does yellow."
+          "Eight blue dots and sixteen yellow.",
+          "Two blue dots turn yellow and two yellow dots turn blue in the same step.",
+          "Each color gains as many as it loses. The next step highlights different dots."
         ],
         "mapping": [
-          "The colour of a dot → One of two chemical states in the model.",
-          "Count each change in the same step → Compare the forward and reverse rates over the same time."
+          "Start → Eight blue dots and sixteen yellow.",
+          "Finish → Each color gains as many as it loses. The next step highlights different dots."
         ],
-        "boundary": "The animation uses regular steps to portray an ideal equilibrium. Individual events can fluctuate in a real system, so look at average rates and overall composition. Steady counts on their own also leave open other explanations, such as material flowing in and out.",
-        "reflection": "Under fixed conditions there are fifty units on the left and five on the right, and one changes in each direction every minute. What does that tell you?"
+        "boundary": "Fixed counts per step simplify the display. Real events fluctuate. Check average rates and conditions. Unchanging totals alone cannot prove equilibrium.",
+        "reflection": "If three blue dots turned yellow and one yellow turned blue each second, which line would climb?"
       },
       "references": [
         {
@@ -135,42 +146,47 @@
       "fieldTitle": "Chemistry",
       "fieldTitleZh": "化学",
       "mode": "mechanism-explainer",
-      "titleZh": "明明在下面",
-      "summaryZh": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。",
+      "titleZh": "谷底明明在下面",
+      "summaryZh": "我敢跟同桌打赌，屏幕上那个小红点，闭着眼睛都能滚到谷底去。",
       "storyParagraphsZh": [
-        "接珠子的铁盒搁在活动桌下面，弹珠却第三次滚回林芸手里。弟弟把头探到桌下，敲了一下空盒。“明明在下面呀。”再过十分钟，他就要给同学演示这条轨道。",
-        "林芸没再发射。她把手指从发射台沿着轨道往前滑，滑到中段不得不抬起手腕。那一段先往上拱，珠子每次都差一点才到顶。弟弟从材料箱里翻出一段矮一些的坡，换进轨道中段的卡槽。发射台没挪，桌下的铁盒也没挪。",
-        "发射杆上贴着一小段胶带。林芸用同一颗珠子试了两回，两回都把杆拉到胶带线。装高坡时，弹珠爬高一截又滑回手边。换上矮坡，珠子翻过去，桌下立刻响了一声。",
-        "这回弟弟挑了高坡，把发射杆再往后拉一点。珠子刚翻过顶部就加速往下，敲得铁盒一震。第一排同学进来的时候，他没急着拿盒子给人看。他把发射杆推回胶带线上，把两截坡摆在桌边。“你挑一截。咱们猜盒子这回响不响。”"
+        "同桌的拇指按在秒表上。我把手指头放在教室屏幕上的红点旁边。",
+        "“走！”",
+        "红点往前一蹿，慢了，又慢了，最后一溜烟滚回我手指头跟前。",
+        "同桌说：“它还挺认人，又来找你了。”",
+        "我又点了一次。红点又回来了。",
+        "怪了。老师让我们替红点找一条去谷底的路，起点明明比谷底高一大截。我顺着那条黑线描过去，手腕不知不觉抬了起来。两头中间，横着一道高高的山脊。",
+        "我把上坡那段放大。红点每回都在快到顶的地方往回滑。既然这么认人，换条路试试？",
+        "我拿起笔，在原先那条路边上又画一条。从同一个起点出发，绕过最高那一段，从一个矮些的口子穿过去，沿着山背一路往下，落在原来那个谷底。",
+        "老师点开一组十个红点，有快有慢，头一个就是刚才那个。同桌按了按秒表：“看哪边先到五个。”",
+        "十个一起出发。先走原来的路，再换新路。每个红点出发时的速度都和前一次一样。跑得最快的五个，两回都过得去。高路上，另外五个全滑了回来。换到新路，十个里有八个翻了过去。那个老爱来找我的，也在里面。",
+        "同桌摁停秒表。一样是凑齐五个红点，这次新路用的时间短得多。",
+        "“你偷偷把谷底挪近了？”同桌问。",
+        "我把两张图往一块儿一叠。两头全合上了。中间，我的手指头刚好从那两道高低不同的山脊中间穿过去。"
       ],
       "overallZh": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。",
       "conceptNameZh": "活化能",
       "explanationParagraphsZh": [
-        "活化能是反应沿某条路径达到过渡状态所需跨过的能量门槛。轨道的起点和终点保持原位，换上矮坡后，以同样的方式发射的珠子才过得去。在化学里，产物比反应物能量低，也可能隔着很高的门槛。催化剂能提供门槛更低的反应路径，同一个反应的焓变不因此改变。"
+        "活化能可以想成沿一条反应路径要跨过的能量门槛。产物所在的能量位置较低，途中仍可能要先上坡。催化剂能提供门槛较低的路径，同一反应的焓变保持不变。"
       ],
       "moduleZh": {
-        "intro": "分别看起点到终点的能量差，以及起点到途中最高点的门槛。",
-        "diagramTitle": "铁盒一样低，坡还得先过去",
+        "intro": "两头都没挪，为什么更多红点能过去？",
+        "diagramTitle": "两道山口",
         "diagramSteps": [
-          "找出起点和终点",
-          "找中间的最高点",
-          "让两次发射处于同样条件",
-          "换成门槛较低的路径",
-          "用原路径再比一次"
+          "起点",
+          "中间",
+          "终点"
         ],
         "diagramStepNotes": [
-          "桌上的发射台和下方的铁盒保持原位。反应图也先标出反应物和产物。",
-          "中途先上坡，从起点到最高点这段对应活化能。",
-          "同一颗弹珠从同一胶带记号发射，装高坡时过不去。",
-          "矮坡版本越得过去，起点和终点并未改动。催化的相似处在于给出另一条门槛较低的路径。",
-          "装回高坡，给珠子更多起始能量也能过去。对给定反应路径，升温改变的是粒子能量的分布。"
+          "同一批红点，每个点两次出发的速度相同。",
+          "低山口让一些原先会滑回来的红点也能通过。",
+          "谷底的位置没变，这次第五个点较早到达。"
         ],
         "mapping": [
-          "发射台到铁盒的落差 → 单看反应物与产物的能量差。",
-          "发射台到坡顶的上升 → 单条反应路径的活化能。"
+          "起点 → 同一批红点，每个点两次出发的速度相同。",
+          "终点 → 谷底的位置没变，这次第五个点较早到达。"
         ],
-        "boundary": "珠子只有一次发射，化学体系里许多粒子有不同的能量，碰撞的方向也可能重要。这个模型不从坡高推算真实反应速率，也不靠反应焓判断自发性。",
-        "reflection": "两条反应路径的起点和终点相同，最高点却不同。仅有起终点的能量差，能判断什么，还缺什么？"
+        "boundary": "轨道只比喻门槛。真实反应还涉及粒子能量分布和相遇方向等，不能靠轨道计时求反应速率。",
+        "reflection": "若两条反应路径只在中间的最高处不同，能说终点能量也随之改变吗？"
       },
       "referencesZh": [
         {
@@ -199,42 +215,47 @@
           "science-mechanism-mixed-14-pdc-b-edit-pass2-evidence.json"
         ]
       },
-      "title": "But It’s Down There",
-      "summary": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings.",
+      "title": "But the Valley’s Down There",
+      "summary": "I’d bet my desk partner the red dot on our classroom screen could make it to the valley with its eyes closed.",
       "storyParagraphs": [
-        "The tin box sat below the activity table, but the marble rolled back into Grace’s hand for the third time. Her brother put his head under the table and tapped the empty tin. “But it’s down there.” In ten minutes he was supposed to show the track to his class.",
-        "Grace didn’t launch it again. She ran a finger along the track from the start until she had to lift her wrist. In the middle it rose, and the marble had fallen just short of the top on every run. Her brother found a lower rise in the supply box and clipped it into the middle of the track. The launcher stayed where it was. So did the tin below the table.",
-        "There was a strip of tape on the launcher. Grace used the same marble for both runs and pulled the handle back to the tape each time. With the higher rise in place, the marble climbed partway and slid back to her hand. When they fitted the lower one, the marble cleared it and there was a clink under the table.",
-        "This time he picked the higher rise and pulled the handle back a little farther. The marble just cleared the top, then picked up speed and rattled the tin. When the first classmates came in, he didn’t reach down to show them the box. He set the handle back at the tape and put both rises on the table. “Pick one. Do you think the tin will ring?”"
+        "My partner’s thumb hovered over the stopwatch. I set my finger beside the red dot on the screen.",
+        "“Go!”",
+        "The dot shot forward, slowed, slowed some more, then came racing back to my fingertip.",
+        "“It likes you,” my partner said. “It came back.”",
+        "I tapped again. Back it came.",
+        "Our teacher had asked us to find a way down to the valley. The starting point was miles above it. I traced the black line and felt my wrist lift. Between the two ends ran a high ridge.",
+        "I zoomed in. Every time, just short of the top, the dot rolled back. Maybe my little friend needed another route.",
+        "I drew one beside the first. Same start. Around the highest part of the ridge, through a lower pass, then down the other side into the very same valley.",
+        "Our teacher called up ten dots, some fast, some slow. The first was my old friend. My partner set the watch to zero. “Let’s time how long it takes five to get there.”",
+        "All ten set off together. First the old route, then the new one. Each dot started at the same speed as on its first run. The five fastest made it both ways. The other five rolled back on the high route. Eight out of ten made it over the lower pass, my little friend among them.",
+        "My partner stopped his watch. In this test five dots reached the valley much sooner on the new route.",
+        "“Did you move the valley closer?” my partner asked.",
+        "I laid one drawing over the other. The ends matched perfectly. In the middle, there was just room to run a finger between the two ridges."
       ],
       "overall": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings.",
       "conceptName": "Activation energy",
       "explanationParagraphs": [
-        "Activation energy is the energy barrier from the reactants to the transition state for a given reaction path. The track keeps its start and finish in the same places. Fitting the lower rise lets the same launch get the marble over. A chemical reaction can end at a lower energy and still have a high barrier. A catalyst can provide a lower-barrier route while leaving the reaction’s overall enthalpy change unchanged."
+        "Activation energy can be pictured as an energy barrier on a reaction path. Even lower-energy products may lie beyond a climb. A catalyst can offer a lower-barrier route while the enthalpy change of the reaction stays the same."
       ],
       "module": {
-        "intro": "Compare the overall energy change with the energy needed to reach the highest point along the path.",
-        "diagramTitle": "Same low finish, a different rise",
+        "intro": "Why did more dots get through with both ends fixed?",
+        "diagramTitle": "Two passes",
         "diagramSteps": [
-          "Find the start and finish",
-          "Find the highest point",
-          "Keep the launch the same",
-          "Try a path with a lower barrier",
-          "Return to the first path"
+          "Start",
+          "Middle",
+          "End"
         ],
         "diagramStepNotes": [
-          "The launcher and tin stay where they were. A reaction diagram likewise marks the energies of reactants and products.",
-          "The track rises first. The climb from the start to its highest point stands for activation energy.",
-          "The same marble starts at the same tape mark. It fails to clear the higher rise.",
-          "It clears the lower rise without changing the start or finish. A catalyst can similarly offer another route with a lower activation barrier.",
-          "On the original path, a stronger launch can also work. For a given chemical pathway, heating changes the range of particle energies."
+          "Each dot starts both runs at the same speed.",
+          "The lower pass lets some dots through that would have rolled back.",
+          "The valley stays put. In this test the fifth dot arrives sooner."
         ],
         "mapping": [
-          "Drop from launcher to tin → The difference between the energies of the reactants and products.",
-          "Climb from launcher to the top of the rise → The activation energy along one reaction path."
+          "Start → Each dot starts both runs at the same speed.",
+          "End → The valley stays put. In this test the fifth dot arrives sooner."
         ],
-        "boundary": "A single marble stands in for a system with many particles at different energies. Collision orientation can matter too. The track does not predict actual reaction rates, and the reaction’s enthalpy change alone does not determine spontaneity.",
-        "reflection": "Two reaction paths have the same endpoints but different peak heights. What can you tell from the endpoints alone, and what else would you need to compare?"
+        "boundary": "The track illustrates a barrier. Real reactions involve distributions of energy and factors such as encounter orientation. The timer cannot measure a chemical rate.",
+        "reflection": "If only the highest points of two routes differ, must the energy at the finish change too?"
       },
       "references": [
         {
@@ -260,42 +281,47 @@
       "fieldTitle": "Chemistry",
       "fieldTitleZh": "化学",
       "mode": "mechanism-explainer",
-      "titleZh": "还有一对翅膀",
-      "summaryZh": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。",
+      "titleZh": "最后一只蝴蝶",
+      "summaryZh": "我催姐姐快点儿送翅膀来。她刚找到一整箱，我又改了主意。",
       "storyParagraphsZh": [
-        "周梨给六个小纸袋都贴好了名字。再过五分钟，来做蝴蝶牌的孩子就要进门。她端着两盘零件走到秤边，想看看要不要回库房再找一点。秤只记零件的重量，沉底扣那盘四十克，轻翅膀那盘二十四克。“翅膀少了。”她给正在库房的同事发了条消息。",
-        "桌角立着一只做好的蝴蝶。周梨翻到背面，压着两片翅膀的是一枚底扣。底扣每枚八克，四十克其实只有五枚。翅膀每片两克，二十四克倒有十二片。她拣出一枚底扣、两片翅膀，放进第一个袋。后面的袋子照样装。",
-        "到第五个袋，她的手指碰到空盘底。另一只盘里还有一左一右两片，第六只要用的翅膀都在。手机亮了，同事发来一张纸盒的照片，里面都是翅膀。周梨回道：“这盘不用补。底扣还差一枚。”",
-        "第一个孩子推门进来时，同事从楼梯口赶回来，把底扣往桌上一放。周梨没再上秤。她把底扣放进最后一只袋，跟那对翅膀碰了一下，小纸袋里咔哒一声。"
+        "社区的手工课，今天做蝴蝶胸牌。六个小朋友，六只纸袋。我把名字一个个写上去，唯独最后那个“苗”字，写得特别大。妹妹头一回报名，怕我把她漏了。",
+        "我的大姐在楼上库房等消息。我把两盘零件拿去称，扣掉盘子，底扣四十克，翅膀才二十四克。",
+        "“快送点翅膀下来。”",
+        "消息发出去，我把做好的样品翻过来。咦，每枚底扣上有两个小槽。一左一右，各插进去一片翅膀。",
+        "我拎起一片翅膀往秤上一搁，两克。二十四克，够十二片。我把左翅、右翅各摆一排，正好各六片。再往秤上放一枚底扣，八克。四十克，怎么才五枚呀。",
+        "我把一枚底扣、两片翅膀装进第一只袋。再来一枚，两片。第五只装完，手往盘子里一探，指尖碰到凉冰冰的盘底。",
+        "只剩小苗的袋子了。我把一左一右两片翅膀放进去，拿起来一晃，一点声音都没有。手机亮了。姐姐发来的照片里，一大箱子全是翅膀。",
+        "“翅膀不缺。帮我拿一枚底扣，就一枚！”",
+        "“找着了，在小抽屉里！”",
+        "门一开，六个小朋友挤进来。姐姐从楼梯上赶下来，把一枚底扣往写着“苗”的那只袋里一放。嗒。",
+        "妹妹伸出手：“我的呢？”",
+        "我把最后那只袋子递给她。她摇一摇，又摇一摇，咔嗒，咔嗒。",
+        "“我也有！”她把袋子贴到耳朵旁边，跟身旁的小朋友说，“你听，我的跟你的一样响。”"
       ],
       "overallZh": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。",
       "conceptNameZh": "化学计量",
       "explanationParagraphsZh": [
-        "化学计量用配平方程中的系数，确定反应物消耗和产物形成的比例。系数比的是粒子数或物质的量。给定质量时，先用各自的摩尔质量换成摩尔数，再按系数比较哪种反应物先用完。蝴蝶每只用一个底扣和两片翅膀。四十克底扣有五枚，二十四克翅膀有十二片。按每只所需份数计算，两盘分别够做五只和六只，底扣限制了起初能做的数量。"
+        "化学计量用配平方程中的系数比较粒子数或物质的量。给定质量时，先用各自的摩尔质量换算摩尔数，再按系数看谁先用完。蝴蝶把这两步换成了数零件和配套。"
       ],
       "moduleZh": {
-        "intro": "先把重量换成可用的份数，再按一组需要多少来算。",
-        "diagramTitle": "第六只蝴蝶究竟少什么",
+        "intro": "为什么较重的一盘反而先空？",
+        "diagramTitle": "六个纸袋里的配比",
         "diagramSteps": [
-          "称出各自的重量",
-          "换算有多少份",
-          "确认每组的比例",
-          "比较各自够做几组",
-          "算出理论数量与剩余"
+          "翅膀",
+          "底扣",
+          "配套"
         ],
         "diagramStepNotes": [
-          "底扣总重四十克，翅膀二十四克。只比较克数会把轻的翅膀看成不够。",
-          "各自除以单件重量，分别是五枚和十二片。化学中的对应操作是用质量除以摩尔质量。",
-          "每只蝴蝶都需要一枚底扣和两片翅膀。反应中对应的是配平方程给出的系数比。",
-          "底扣能配五只，翅膀能配六只。每种材料可配出的组数要分开算。",
-          "起初最多配五套，底扣用完，翅膀剩两片。补一枚底扣后才够六套。"
+          "二十四克，每片两克，左右各六片。",
+          "四十克，每枚八克，只有五枚。",
+          "一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
         ],
         "mapping": [
-          "每件零件的重量 → 同样质量下，不同物质的摩尔数可以不同。",
-          "每只用一枚和两片 → 配平方程的系数告诉我们消耗的物质的量比例。"
+          "翅膀 → 二十四克，每片两克，左右各六片。",
+          "配套 → 一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
         ],
-        "boundary": "这里按固定配比数出的是理论上限。真实化学反应可能因未反应完全、其他反应或收集损失，实际取得的产物更少。",
-        "reflection": "在虚构反应 A + 2 B → C 中，起初有 5 mol A 和 12 mol B。按方程完全反应，最多有多少 C？哪一种会剩？"
+        "boundary": "固定配比给出理论上限。真实化学反应可能没进行完全，也可能有副反应或收集损失。",
+        "reflection": "如果原来有七枚底扣和十二片左右各半的翅膀，先用完哪一种？"
       },
       "referencesZh": [
         {
@@ -311,42 +337,47 @@
           "use": "支持限制反应物约束理论产量，并区分理论量与实际收得量；过量反应物可在理想计算中剩余。"
         }
       ],
-      "title": "One Pair of Wings Left",
-      "summary": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing.",
+      "title": "The Last Butterfly",
+      "summary": "I texted my sister to hurry up with more wings. She’d just found a whole box when I changed my mind.",
       "storyParagraphs": [
-        "Leah had put names on six little paper bags. The children were due in five minutes to make their butterfly badges. She took both trays of parts to the scale to see whether she should ask for more. The scale showed just the weight of the parts. The heavy backings came to forty grams, the light wings to twenty-four. “Could you find more wings?” she texted her colleague in the storeroom.",
-        "A finished butterfly stood at the corner of the table. Leah turned it over. One backing held two wings in place. A backing weighed eight grams, so forty grams gave her just five. Each wing weighed two grams, so twenty-four grams gave her twelve. She put one backing and two wings in the first bag and went on packing the others the same way.",
-        "Her fingers touched the bottom of the tray at bag five. The other tray still held one left wing and one right wing, all the wings she needed for the sixth butterfly. Her phone lit up with a picture from her colleague: a box full of wings. Leah wrote back, “We’re fine for wings. One more backing, please.”",
-        "The first child pushed the door open just as her colleague made it back from the stairs and set a backing on the table. Leah didn’t take it to the scale. She slipped it into the last bag. It tapped the pair of wings with a little click."
+        "Butterfly badges at the community craft class today. Six children, six paper bags. I wrote the names one by one. The last, Mia, in extra big letters. My little sister’s very first class. She was afraid I’d leave her out.",
+        "My big sister was waiting upstairs in the storeroom. I weighed both trays of parts. Minus the trays, forty grams of backs and just twenty-four grams of wings.",
+        "“More wings down here, please. Quick!”",
+        "Message sent. I turned the sample butterfly over. Two slots in each back. One wing on the left and one on the right.",
+        "I set a wing on the scale. Two grams. Twenty-four grams made twelve wings. I sorted them into lefts and rights. Six of each. A single back? Eight grams. How could forty grams be just five backs?",
+        "One back and two wings in the first bag. Another back, another pair. Fifth bag done. I reached out and my fingertips met cold metal at the bottom of the tray.",
+        "Only Mia’s bag left. I slipped in a left wing and a right wing. Gave the bag a shake. Not a sound. My phone lit up. A picture from upstairs of a whole box of wings.",
+        "“Plenty of wings. One more back, please. Just one!”",
+        "“Found one in the little drawer!”",
+        "The door opened. Six children crowded in. My big sister came down the stairs and slipped one back into the bag marked Mia. Click.",
+        "Mia held out both hands. “Where’s mine?”",
+        "I passed her the last bag. She shook it once. Twice. Click, click.",
+        "“I’ve got one too!” She held it to her ear and turned to the child beside her. “Listen! Mine sounds just like yours.”"
       ],
       "overall": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing.",
       "conceptName": "Stoichiometry",
       "explanationParagraphs": [
-        "Reaction stoichiometry uses the coefficients of a balanced equation to determine the proportions of reactants consumed and products formed. The coefficients give ratios of particles or moles. If the starting amounts are given by mass, first divide by the molar masses, then use the coefficients to find which reactant would run out first. Each butterfly needs one backing and two wings. Forty grams gives five backings and twenty-four grams gives twelve wings. The supplies can make five and six sets respectively, so the backings limit how many complete sets Leah can make at first."
+        "Stoichiometry uses coefficients in a balanced equation to compare particle counts or amounts in moles. Convert masses to moles using each substance’s molar mass, then compare with the required ratios. The badges model these steps with pieces and sets."
       ],
       "module": {
-        "intro": "Convert the weights to available amounts, then check how much of each you need per set.",
-        "diagramTitle": "What the sixth butterfly is missing",
+        "intro": "Why did the heavier tray run out first?",
+        "diagramTitle": "Six bags and a ratio",
         "diagramSteps": [
-          "Weigh the two supplies",
-          "Convert mass into counts",
-          "Check the ratio for each set",
-          "Compare how many sets each supply allows",
-          "Find the maximum and what remains"
+          "Wings",
+          "Backs",
+          "Match"
         ],
         "diagramStepNotes": [
-          "The backings weigh forty grams and the wings twenty-four. Looking at grams alone makes the wings seem scarce.",
-          "Dividing by the weight per piece gives five backings and twelve wings. In chemistry, divide mass by molar mass to get moles.",
-          "One butterfly needs one backing and two wings. In chemistry, the balanced equation gives the ratio.",
-          "The backings allow five sets and the wings six. Work out each limit separately.",
-          "Five full sets use up the backings and leave two wings. One more backing makes a sixth set possible."
+          "Twenty-four grams at two grams each. Six lefts and six rights.",
+          "Forty grams at eight grams each. Just five.",
+          "One back per pair of wings. At most five butterflies, with two wings left over."
         ],
         "mapping": [
-          "Weight per piece → Equal masses of different substances can represent different numbers of moles.",
-          "One backing and two wings → The ratios of amounts consumed come from the balanced equation."
+          "Wings → Twenty-four grams at two grams each. Six lefts and six rights.",
+          "Match → One back per pair of wings. At most five butterflies, with two wings left over."
         ],
-        "boundary": "The fixed ratio gives a theoretical maximum. An actual chemical reaction may yield less product because it is incomplete, other reactions take place, or some product is lost during collection.",
-        "reflection": "A made-up reaction is A + 2 B → C. It starts with 5 mol of A and 12 mol of B. If it runs as far as the equation allows, how much C can form and what remains?"
+        "boundary": "Fixed ratios give a theoretical limit. Incomplete reaction, side reactions or collection losses can reduce actual yield.",
+        "reflection": "With seven backs and six matched pairs of wings, which part would run out first?"
       },
       "references": [
         {
@@ -385,43 +416,47 @@
       "fieldTitle": "Earth sciences",
       "fieldTitleZh": "地球科学",
       "mode": "mechanism-explainer",
-      "titleZh": "第二幕还冒烟吗",
-      "summaryZh": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。",
+      "titleZh": "第二声铃响的时候",
+      "summaryZh": "弟弟好不容易争到一个角色。排练到一半，我才告诉他，第二幕可能轮不到他了。",
       "storyParagraphsZh": [
-        "“我现在举烟吗？”弟弟把纸烟举到了灯前。林禾赶紧拉低他的手。礼堂门口已经有人探头。他刚给第一幕举过烟，现在险些又让第二幕的山冒了烟。",
-        "这是学校开放日的影子戏。第一张图画着海底和大陆，第二张画着两块大陆。两图各有一对朝中间指的箭头。林禾原先用的是同一排火山，图一换，弟弟听见铃响就照样举烟。",
-        "她翻过第一张教学图，背面画着地下的样子。海底那块板往大陆下方斜着沉，地震点也从海沟附近一路标到内陆更深的地方。图上还画了沉下去的板片释放的水。水促使上方一部分岩石熔化，岩浆可能再往上走。弟弟照图压低海底那端，把纸烟移到了陆地这一头。",
-        "轮到第二幕，他在桌下找那条往下走的纸片。林禾给他看另一张侧面图。地下画的是两边大陆抵住、挤短、叠厚。这一幕没有画第一幕那段正在下沉的海底板片。林禾叠起两张棕纸，剪出一排高峰。弟弟把刚伸向纸烟的手挪开，扶住了棕纸底下那一层。",
-        "台下坐满了人。第二道铃声响起，两个箭头和第一幕一样朝中间移。墙上的山升了起来。弟弟一直扶着山脚，纸烟躺在他空出来的椅子上。"
+        "弟弟用白纸剪了一缕烟。第一幕演完，刚把它放下，转眼又举到了灯前。我赶紧抓住他的袖口。",
+        "“还没响铃呢！”",
+        "弟弟委屈得很。学校影子戏，一共两幕，他只管听铃举烟。两张地图上都是两个箭头脑袋对着脑袋往中间挤。我昨天还把他那把小椅子往灯旁边挪，说好两回都要冒烟的。",
+        "可我刚把第一张教学图翻了个面。背后的图，把地底下也画出来了。",
+        "海底的板块斜着弯下去，钻到大陆底下。沉下去的板片放出水，让它上方地幔中的一些岩石更容易熔化。要是岩浆再往上升，陆地这一头就可能长出一排火山。",
+        "我拉着弟弟重新排了一回。我把一张蓝纸的边往下压，弟弟在图上找到了地底下那块会熔化的地方，手往上一比，烟得往海岸线里头挪一挪。灯一开，墙上那缕白烟袅袅升起来。",
+        "第二张图翻过来，他蹲下去找那截往下弯的蓝纸。",
+        "这一回，两边都是大陆。图上没有刚才那截下沉的海底板片。两边的大陆抵住，地壳挤短了，叠厚了，高高的山脉抬了起来。",
+        "弟弟把那缕烟搁在小椅子上。",
+        "“那我第二幕干吗呢？”",
+        "我把两张棕纸叠起来，剪出一长溜山峰，刚举到灯前，山脚就垮了。",
+        "弟弟伸出两只手，一边一只，替我托住。",
+        "晚上，第二声铃响。墙上的两个箭头照样往中间挤，山一点一点升起来。弟弟稳稳当当托着山脚，一直站到谢幕。椅子上，那张剪纸连动也没动。"
       ],
       "overallZh": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。",
       "conceptNameZh": "板块构造",
       "explanationParagraphsZh": [
-        "板块构造研究地球坚硬外层如何分成相对运动的板块。相向运动有不同结果。海洋板片俯冲时释放的水等流体能促使上方地幔局部熔化，生成的岩浆可能上升并供给陆侧火山。大陆与大陆碰撞时，地壳可以缩短、增厚并抬升成山。箭头要配合岩石圈类型和地下证据才能解释地貌。"
+        "板块构造研究地球坚硬外层分成的板块及其相对运动。两块板相向而行，海洋板片俯冲和两块大陆碰撞，地下的样子可以大不相同。"
       ],
       "moduleZh": {
-        "intro": "一对相向箭头只能告诉你两侧正在靠近。侧面图里还能看出发生了哪一种相遇。",
-        "diagramTitle": "纸烟该留在哪一幕",
+        "intro": "两声铃里箭头相同，为什么影子变了？",
+        "diagramTitle": "把地图翻过来",
         "diagramSteps": [
-          "看两侧如何运动",
-          "分清相遇的岩石圈",
-          "顺着俯冲证据往下看",
-          "比较大陆碰撞",
-          "按不同机制画出结果"
+          "海底板片",
+          "纸烟",
+          "棕纸山脉"
         ],
         "diagramStepNotes": [
-          "两张图的箭头都朝中间，表示板块相向移动。",
-          "第一幕一侧是海底，第二幕两边都是大陆。",
-          "第一幕的地震点向陆地下方加深，海洋板片下沉释放流体，有助于上方岩石局部熔化。",
-          "第二幕示意大陆相挤，地壳变短变厚，没有给出第一幕的海洋板片俯冲条件。",
-          "第一幕纸烟到陆侧，第二幕两张棕纸叠起成山。"
+          "在第一张图里，它斜着沉到大陆下方。",
+          "板片释放的水能促使上方地幔局部熔化，岩浆可能上升并供给火山。",
+          "第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
         ],
         "mapping": [
-          "箭头相同 → 只有相对运动这一项相同。",
-          "侧面图中的板片与地震点 → 解释板块怎样相遇所需的线索。"
+          "海底板片 → 在第一张图里，它斜着沉到大陆下方。",
+          "棕纸山脉 → 第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
         ],
-        "boundary": "这里是两张理想化的剖面。真实碰撞区可能保存较早俯冲的痕迹，也可能有其他成因的岩浆活动。纸片和箭头不表示板块在液体上行驶。",
-        "reflection": "有一张相向运动的地图只标了几座高山。还想查到哪些现象，才决定地下是否有正在俯冲的海洋板片？"
+        "boundary": "两幅图是简化剖面。真实碰撞区可能留有较早俯冲的痕迹，也可能因其他过程出现岩浆活动。",
+        "reflection": "如果只给你一对朝向彼此的箭头，画山之前还想知道地下有什么？"
       },
       "referencesZh": [
         {
@@ -437,43 +472,47 @@
           "use": "支持洋中脊形成新海洋岩石圈，以及俯冲板片释放流体、促使上方地幔局部熔融并使岩浆可能上升；不把教学图当具体地点完整历史。"
         }
       ],
-      "title": "Does It Smoke in Scene Two?",
-      "summary": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene.",
+      "title": "At the Second Bell",
+      "summary": "My little brother had finally landed a part in our play. Halfway through rehearsal I had to tell him he might be out of the second scene.",
       "storyParagraphs": [
-        "“Do I lift the smoke now?” Her brother held the paper plume in front of the lamp. Maya quickly lowered his hand. People were already peering through the hall door. He’d put smoke over the first scene and was about to do the same for the second.",
-        "This was their shadow play for the school open day. One map showed an ocean floor meeting a continent. The other showed two continents. Both had a pair of arrows pointing inwards. Maya had planned to use the same strip of volcanoes twice. Whenever the bell rang, her brother would lift the smoke.",
-        "She turned over the first teaching map. The drawing on the back showed what lay below the surface. The plate beneath the ocean bent down under the continent, and the dots marking earthquakes got deeper from the trench towards the interior. The diagram showed water released by the sinking plate. It helped some of the rock above melt. The magma could then rise. Her brother lowered the end with the ocean floor and moved his plume to the land side.",
-        "For scene two he reached under the table for the strip that dipped. Maya showed him the other side view. The two continental edges were squeezed together, shortening and thickening. This scene had no picture of an ocean plate actively sinking like the one in the first scene. Maya stacked two sheets of brown paper and cut a row of high peaks. Her brother’s hand stopped halfway to the smoke. He held the bottom sheet of the mountains steady instead.",
-        "The seats filled up. At the second bell, the arrows slid towards each other just as they had in the first scene. The mountains rose on the wall. Her brother kept his hands at the foot of the range. The plume lay on his empty chair."
+        "He’d barely put down his paper plume of smoke after the first scene when he held it up to the lamp again. I caught him by the cuff.",
+        "“The bell hasn’t gone yet!”",
+        "Poor kid. Two scenes in our school shadow play and his one job was to raise the smoke at the bell. Both maps showed two arrows pointing toward each other. Just yesterday I’d moved his chair closer to the lamp. Smoke both times, I’d promised.",
+        "Then I turned over the first teaching chart. On the back was a view underground.",
+        "The oceanic plate bent down under the continent. Water released by the sinking plate made it easier for some rock in the mantle above to melt. If the magma rose it could feed a row of volcanoes inland.",
+        "We tried scene one again. I bent an edge of blue paper down. My brother found the patch of melting rock on the chart and traced upward. He moved the smoke a little inland. On went the light. A plume curled up the wall.",
+        "I turned over the second chart. He crouched down to look for the bend in the blue paper.",
+        "Two continents this time. No sinking piece of ocean plate on this chart. The continents pressed together. The crust shortened and thickened. High mountains rose.",
+        "My brother laid the smoke on his chair.",
+        "“What do I do in scene two?”",
+        "I doubled up some brown paper and cut out a long range of peaks. The moment I held it to the lamp, the base buckled.",
+        "My brother reached out both hands and caught it, one at either end.",
+        "That evening the second bell rang. The same arrows moved together on the wall. Slowly the mountains rose. My brother held the mountains steady until the curtain call. The smoke on his empty chair hadn’t moved an inch."
       ],
       "overall": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene.",
       "conceptName": "Plate tectonics",
       "explanationParagraphs": [
-        "Plate tectonics explains how pieces of Earth’s rigid outer shell move relative to one another. Plates can converge in different ways. Fluids released from a descending oceanic plate can help melt some of the mantle above it, producing magma that may rise and feed volcanoes inland. When two continents collide, their crust can shorten, thicken and rise into mountains. The arrows make sense alongside the type of lithosphere and evidence from below the surface."
+        "Plate tectonics studies the plates of Earth’s rigid outer shell and their relative motion. Plates moving together can look very different underground in oceanic subduction and continental collision."
       ],
       "module": {
-        "intro": "Inward arrows show that two sides are approaching. A side view can reveal what kind of encounter it is.",
-        "diagramTitle": "Which Scene Gets the Paper Smoke?",
+        "intro": "Why did the shadows change while the arrows stayed the same?",
+        "diagramTitle": "Turn the maps over",
         "diagramSteps": [
-          "Read the relative motion",
-          "Check which plates are meeting",
-          "Follow the evidence for subduction",
-          "Compare colliding continents",
-          "Draw what each process can produce"
+          "Oceanic plate",
+          "Paper smoke",
+          "Brown peaks"
         ],
         "diagramStepNotes": [
-          "In both scenes, the inward arrows show that the plates are moving towards each other.",
-          "The first shows ocean floor meeting a continent, and the second shows two continents meeting.",
-          "Earthquakes in the first scene deepen inland. Fluids from the descending oceanic plate can help melt rock above it.",
-          "Continental crust shortens and thickens in the second scene. It does not show the same active oceanic subduction as the first.",
-          "Maya puts the plume inland in the first scene and stacks brown paper for mountains in the second."
+          "In the first view it sinks beneath a continent.",
+          "Water released by the slab can promote partial melting in the overlying mantle. Rising magma may supply volcanoes.",
+          "Two continents collide in the second view. The crust shortens and thickens as mountains rise."
         ],
         "mapping": [
-          "Identical arrows → One feature in common: the relative motion.",
-          "The dipping slab and earthquake dots → Clues to how the plates are meeting."
+          "Oceanic plate → In the first view it sinks beneath a continent.",
+          "Brown peaks → Two continents collide in the second view. The crust shortens and thickens as mountains rise."
         ],
-        "boundary": "These are simplified cross-sections. A real collision zone can preserve traces of older subduction and can have magma from other causes. The paper strips do not depict plates moving over liquid.",
-        "reflection": "A map shows inward arrows and a high mountain range. What other clues would you look for before deciding whether an oceanic plate is actively descending beneath it?"
+        "boundary": "These are simplified cross sections. Real collision zones may preserve traces of older subduction or show magmatism from other processes.",
+        "reflection": "Given only two arrows pointing toward each other, what underground details would help you draw the mountains?"
       },
       "references": [
         {
@@ -512,43 +551,48 @@
       "fieldTitle": "Earth sciences",
       "fieldTitleZh": "地球科学",
       "mode": "mechanism-explainer",
-      "titleZh": "两声之间",
-      "summaryZh": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。",
+      "titleZh": "贝壳的那一声",
+      "summaryZh": "我替博物馆录了一段讲解。最想录进去的那一声，妈妈说她也不知道放在哪儿。",
       "storyParagraphsZh": [
-        "“等一下。”女儿把话筒从嘴边放下来，“这些贝壳才三十七岁？”梁秋按停录音。博物馆五点关门，她答应今天把这段新导览录完。",
-        "玻璃下摆着一根切开的岩芯，像半截长石柱。盒沿印着“三十七点六米深”。梁秋指给女儿看，数字是钻孔里取出贝壳那段的位置。展柜另一头，第二个钻孔也有一排贝壳，标签上的位置更深。女儿正要问那排是不是更老，梁秋把两份只属于第一盒的报告拿了过来。",
-        "第一盒的岩层一直保持着上下顺序。贝壳那层的下方和上方，各有一道当初落在那里的火山灰。实验室用灰里随喷发形成的矿物测年。下方的灰约在一千二百四十万年前落下，上方约在一千一百八十万年前。每个数都有约十万年的不确定度。梁秋把两个年龄念了一遍。女儿拿起那张纸看了一会儿，问：“两道灰，隔了六十万年？”",
-        "“用报告上那两个估计值相减，是六十万。”梁秋说。女儿在录音里敲了一下桌面。她们约好一秒代表十万年，等了六秒，又敲一下。玻璃下面，两道灰纹中间还隔着一排薄层。女儿把手指悬在桌上，问要不要替贝壳另敲一下。梁秋说，只知道含贝壳这层沉积在两次落灰之间，现有的数还不够让她把那一声放准。至于第二盒，也得先找它自己的时间线索。",
-        "广播请参观的人往门口走。女儿把合在一起的录音倒回两声敲击那里。第一声响了。录音里还能听见她们等第二声时，有人在展柜前慢慢走了几步。"
+        "“大家好，今天来看这排贝壳，它们今年三十七岁……”",
+        "妈妈肩膀一抖，把录音停了。她点点玻璃底下的标签。我一着急，还漏了好几个字。",
+        "“三十七点六米深。”",
+        "展柜里的石头细细长长，像一根劈开的柱子。妈妈说这叫岩芯，贝壳那段是从地下三十七点六米深的地方取出来的。这个数字只管它埋得有多深。",
+        "“那它们几岁了？”",
+        "贝壳那一层下面有道灰白的细纹。贝壳上方，还有一道。那是从前火山喷发，火山灰落在这里留下的。上下的顺序还跟当初一样。",
+        "妈妈给我看实验室的报告。科学家测出了两层灰里一些矿物的年龄。这些矿物是在各自那场喷发里形成的。下面那层，约一千二百四十万年前。上面那层，约一千一百八十万年前。两个数，都可能差上十万年左右。",
+        "我拿两个估计数一减，两场灰，隔了大约六十万年。",
+        "“妈，咱们给它们配个声音吧。”",
+        "我和妈妈说好，一秒钟算十万年。重新开录，我在木桌上敲了一下，盯着秒针。过了六秒，再敲一下。",
+        "我还想把贝壳那层也录进去。我把手指悬在桌上，问妈妈：“贝壳那层沉下来的时候，该在哪儿敲？”",
+        "“得在两声中间。光凭这两道灰，放在哪一秒，妈妈也不知道。”",
+        "广播里响起闭馆的音乐。我把录音倒回去听了听。第一声和第二声之间，能听见有人穿着皮鞋，从这头走到那头。",
+        "我把那六秒钟，原样留给了贝壳。"
       ],
       "overallZh": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。",
       "conceptNameZh": "深时",
       "explanationParagraphsZh": [
-        "深时是远超个人一生和文字历史的地质时间。保持原有顺序的地层给出先后，适合的数值定年给出带不确定度的时间参照。故事中的两层原位火山灰分别约为一千二百四十万年和一千一百八十万年前，夹住了中间贝壳层沉积的时间。它们的估计值相差六十万年，贝壳层本身的沉积时长仍然未知。"
+        "深时指远超个人一生和文字历史的地质时间。保持原序的岩层能告诉我们先后，适合测年的矿物能给出带不确定度的时间参照。埋得多深本身不能当年龄。"
       ],
       "moduleZh": {
-        "intro": "钻孔深度能找到样品。要把它放进漫长的地质时间，需要另外的线索。",
-        "diagramTitle": "为什么只录了两次敲击",
+        "intro": "贝壳层沉积的时间，能缩到多窄？",
+        "diagramTitle": "两声敲击之间",
         "diagramSteps": [
-          "把深度当作位置",
-          "检查岩层的原有顺序",
-          "给两场落灰安排时间",
-          "用声音缩放时间间隔",
-          "让贝壳留在两声之间"
+          "第一声",
+          "第二声",
+          "留白"
         ],
         "diagramStepNotes": [
-          "三十七点六米在第一孔里定位样品，另一孔更深不等于更老。",
-          "第一盒由下到上是下灰、贝壳层、上灰，灰层仍在原处。",
-          "适合测年的火山矿物给出两个年龄估计，每个约有十万年不确定度。",
-          "按中心值相减是六十万年。每十万年设为一秒，两声隔六秒。",
-          "贝壳层夹在两次落灰之间，现有测年没给出它的精确位置或沉积时长。"
+          "下方的灰约在一千二百四十万年前落下。",
+          "上方的灰约在一千一百八十万年前落下。两估计相差约六十万年。",
+          "贝壳层在其间沉积，不能据此推算它本身花了多久。"
         ],
         "mapping": [
-          "盒沿数字 → 样品在某个钻孔的位置。",
-          "两声敲击 → 两个有测年依据的早晚参照。"
+          "第一声 → 下方的灰约在一千二百四十万年前落下。",
+          "留白 → 贝壳层在其间沉积，不能据此推算它本身花了多久。"
         ],
-        "boundary": "例子与数值为虚构。若灰层被搬动、所测矿物比喷发更老或在之后失去原来的计时记录，两次测年未必能代表两场落灰。沉积速度也可变化或中断。",
-        "reflection": "另一展柜里，化石层上方有一道可靠测年的火山灰，下方还没有数值年龄。关于化石层沉积时间，你能说到哪里？"
+        "boundary": "示例中两次估计各有约十万年不确定度。要先确认灰层没有搬移，所测矿物能代表喷发时间。",
+        "reflection": "另一处贝壳埋得更深，还需要哪些证据才能比较沉积年代？"
       },
       "referencesZh": [
         {
@@ -564,43 +608,48 @@
           "use": "支持半衰期、矿物时钟及用可定年层为沉积事件提供时间边界；本篇年龄为假设数值。"
         }
       ],
-      "title": "Between Two Taps",
-      "summary": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder.",
+      "title": "A Tap for the Shells",
+      "summary": "I recorded a museum guide. The sound I most wanted to put in was the one Mom couldn’t place.",
       "storyParagraphs": [
-        "“Wait.” Her daughter lowered the microphone. “These shells are only thirty-seven years old?” Anna stopped the recording. The museum closed at five. She’d promised to finish the new audio guide that day.",
-        "Under the glass lay a split core, half a long cylinder of stone. The rim of the box read “Depth: 37.6 metres.” Anna pointed it out. That number marked where the part with the shells had come from in the borehole. At the other end of the case, a second borehole had yielded a row of shells at a greater depth. Her daughter was about to ask if those were older. Anna brought over two reports that belonged to the first box alone.",
-        "The layers in the first box were still in their original order. Above and below the shell bed lay two bands of volcanic ash, each where it had originally fallen. The lab had dated minerals in the ash that formed in the eruptions. It put the lower ash fall at about 12.4 million years ago and the upper one at about 11.8 million. Each estimate had an uncertainty of about 100,000 years. Anna read the ages out loud. Her daughter considered them for a moment. “Six hundred thousand years between the two falls?”",
-        "“If you subtract the estimates on the reports, yes,” Anna said. Her daughter tapped the table for the recording. They’d agreed that one second would stand for 100,000 years. They waited six seconds and tapped again. In the case, a row of thin beds lay between the two stripes of ash. Her daughter held a finger over the table and asked if they should give the shells a tap of their own. Anna said they could only place the layer that held the shells between the ash falls. The dates couldn't tell them exactly where to put another tap. For the second box, they’d need clues to its own age.",
-        "The announcement asked visitors to make their way to the doors. Her daughter wound the new recording back to the taps. There was the first one. In the wait for the second, she could hear someone taking a few slow steps past the case."
+        "“Welcome! Today we’re looking at a row of shells. They’re thirty-seven years old…”",
+        "Mom’s shoulders shook. She stopped the recording and tapped the label beneath the glass. In my hurry I’d missed a few things.",
+        "“Thirty-seven point six meters down.”",
+        "The long narrow rock in the case looked like a pillar split in half. Mom called it a core. The part with the shells came from 37.6 meters underground. That number told us how deep it was buried.",
+        "“How old are they, then?”",
+        "A thin gray streak ran below the shell bed. Another above. Volcanic ash that had fallen here long ago. The layers were still in their original order.",
+        "Mom showed me a lab report. Scientists had dated minerals in each ash layer. Those minerals formed during the eruptions. Below the shells, about 12.4 million years ago. Above them, about 11.8 million. Each date had an uncertainty of about a hundred thousand years.",
+        "I subtracted one estimate from the other. About six hundred thousand years between the two ash falls.",
+        "“Mom, can we put that into sound?”",
+        "We agreed a second would stand for a hundred thousand years. Recording again, I tapped the wooden table once and watched the second hand. Six seconds later I tapped again.",
+        "I wanted a sound for the shell bed too. I held my finger over the wood. “Where do I tap to show when that layer was laid down?”",
+        "“Between the other two. Those dates can’t tell us which second.”",
+        "The closing music came on. I played back the recording. Between the first tap and the second I could hear someone in leather shoes walking from one end of the case to the other.",
+        "I saved those six seconds just as they were for the shells."
       ],
       "overall": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder.",
       "conceptName": "Deep time",
       "explanationParagraphs": [
-        "Deep time extends far beyond a human lifetime or the written record. Layers in their original order show what happened first. Suitable numerical dating places some events in time, with uncertainty. In this example, ash deposited about 12.4 and 11.8 million years ago brackets when the shell bed accumulated. The central estimates are 600,000 years apart. The duration of the shell bed itself is still unknown."
+        "Deep time is geological time far beyond a human lifetime or written history. Undisturbed layers establish order. Suitable minerals provide numerical ages with uncertainty. Depth alone cannot give an age."
       ],
       "module": {
-        "intro": "The depth locates a sample in one borehole. Putting it in deep time takes other clues.",
-        "diagramTitle": "Why the Recording Has Just Two Taps",
+        "intro": "How closely can we place the shell bed in time?",
+        "diagramTitle": "Between two taps",
         "diagramSteps": [
-          "Use depth to locate the sample",
-          "Check the original order of layers",
-          "Give the two ash falls ages",
-          "Scale the interval into sound",
-          "Leave the shells between the taps"
+          "First",
+          "Second",
+          "Pause"
         ],
         "diagramStepNotes": [
-          "The 37.6-metre mark locates this sample. Greater depth in another borehole does not establish an older age.",
-          "The first box has lower ash, a shell bed and upper ash, with both ash beds in place.",
-          "Minerals suitable for dating give two age estimates, each with about 100,000 years of uncertainty.",
-          "The central estimates differ by 600,000 years. At 100,000 years a second, the taps are six seconds apart.",
-          "The shell bed accumulated between the falls. The lab results do not give its exact age or duration."
+          "The lower ash fell about 12.4 million years ago.",
+          "The upper ash fell about 11.8 million years ago. The estimates differ by about 600,000 years.",
+          "The shell bed accumulated in between. The dates do not give its duration."
         ],
         "mapping": [
-          "The number on the box rim → Where a sample was in one borehole.",
-          "The two taps → Two events whose ages the lab can estimate."
+          "First → The lower ash fell about 12.4 million years ago.",
+          "Pause → The shell bed accumulated in between. The dates do not give its duration."
         ],
-        "boundary": "The scene and dates are fictional. Ash can be moved, and a mineral can predate an eruption or lose its record of the original date. Sediment can also accumulate at uneven rates or stop accumulating altogether.",
-        "reflection": "In a different case a reliably dated ash bed lies above a fossil bed, with no numerical age for the rock below it. What can you say about when the fossil bed accumulated?"
+        "boundary": "Each fictional estimate has about 100,000 years of uncertainty. Check that the ash stayed in place and the dated minerals represent the eruptions.",
+        "reflection": "Another shell bed lies deeper elsewhere. What evidence would you need to compare their ages?"
       },
       "references": [
         {
@@ -641,43 +690,46 @@
       "fieldTitle": "Earth sciences",
       "fieldTitleZh": "地球科学",
       "mode": "mechanism-explainer",
-      "titleZh": "门口又有砂了",
-      "summaryZh": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。",
+      "titleZh": "才画好，怎么就不算了",
+      "summaryZh": "我给河边的一把砂画了张图。老师只把托盘歪了一下，图就不对了。",
       "storyParagraphsZh": [
-        "陈和从后门缺角的台阶前，扫起第三小堆砂。他把砂倒进一个纸袋，拿给正趴在地上量台阶的外公。“咱们把这些倒回去，压实了，能补上吗？”外公把量尺递给他，要他先记下宽度。",
-        "石材店的柜台上有一块断开的砂岩。店主把它转过来，断面上还能看见一粒粒的砂。陈和撕开自己袋口的一小段，把里面的砂倒在掌心，一斜手就散了。店主又把砂岩往上抬了一寸。颗粒跟着整块石头一起起来。",
-        "“这块以前也有这么松的时候？”陈和问。店主在柜台上比了个高低。砂埋在下面，上面越堆越多，颗粒慢慢挤得更紧。地下水里的矿物还会在粒缝里沉下来，把砂粒粘在一起。陈和用小指按了按掌心的砂，挪开指头，那里只留下一个浅窝。",
-        "外公去前头核对台阶的尺寸。陈和留在柜台边，看中一小块白色的石头。他问，大理岩的颗粒是不是小得看不见。店主翻给他看一张放大的对照图。左边的石灰岩成分是方解石，右边的大理岩还是方解石，晶粒却长成了挨得很紧的一片。这对标本讲的是石灰岩在地下受热等作用后，晶体在固态里重新长过。柜台上那块白石头在变的时候没有先化成一汪液体。",
-        "外公把尺寸单折好，带陈和走回家。过几天新台阶装上了。陈和照样把旧院子扫了一遍，仍扫出一点砂。他把小铲倾到花盆旁，听它轻轻响了一下，低头看见新台阶的面上也全是细粒，脚踩上去，哪一粒都没跟着鞋走。"
+        "“就在河边挑一样东西画下来，告诉大家它以后可能变成什么。”",
+        "别的同学还趴在水桶边上找。我把手伸进小河边的浅水里，一捧细砂，顺着指缝哗啦啦溜下去，给我留了小半把。",
+        "我在纸上点了一堆小点，画根箭头，写上“砂岩”。我把笔往耳朵上一夹：“画完了！”",
+        "老师把我那半把砂倒进托盘，又放上一块砂岩。他把托盘轻轻一斜，砂哗啦滑了一大片，砂岩咚的一声，整块滑了下来。",
+        "“你能让它们也这么站在一块儿吗？”",
+        "我用拇指把小砂堆往下摁了又摁。手指一拿走，只多了一个浅浅的坑。",
+        "老师把砂岩递给我。我拿放大镜一看，一粒粒的砂，跟手上沾的差不多。我把石头横过来，竖起来，它们却跟着石头一块儿走。",
+        "“假如那些砂没被河水再带走，留在这儿，一层层埋下去呢？你把这段也画上。”老师说。",
+        "小河把砂留在这里。后来也许又有一层落下来，一层压一层，底下的颗粒慢慢挤紧了。水流过颗粒之间的缝隙，里面溶着的东西还可能慢慢结成矿物，像一座座小桥，把两头接牢。",
+        "我拿回那张纸，在箭头旁边添了好几层砂，又换了支细得不能再细的笔，在小点中间一座一座地搭桥。",
+        "同桌从桶边回来，问我：“刚才谁说自己画完了？”",
+        "我正忙着把箭头往旁边挪。原来那点空儿，连两层砂都画不下。"
       ],
       "overallZh": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。",
       "conceptNameZh": "岩石循环",
       "explanationParagraphsZh": [
-        "岩石循环有多条转化路径。松散的砂埋藏后可被压实，水中析出的矿物也能把砂粒胶结起来，形成砂岩。石灰岩可在没有熔融时发生重结晶，变成大理岩。岩石如果熔融，熔体随后冷却固结，则是另一条形成火成岩的路径。岩石能走哪条路取决于它经历的环境。"
+        "岩石循环有多条路径。砂埋藏后可以压实，水中析出的矿物能胶结颗粒，形成砂岩。岩石也可以在固态中发生变质，或熔融后冷却形成火成岩。"
       ],
       "moduleZh": {
-        "intro": "岩石的成分和颗粒告诉你一些事。识别它怎样形成，还要问颗粒经历了什么。",
-        "diagramTitle": "从一掌心的砂到几种石头",
+        "intro": "散开的砂，怎样才能跟着一块石头走？",
+        "diagramTitle": "给箭头加上过程",
         "diagramSteps": [
-          "并排看松砂与砂岩",
-          "看埋藏怎样挤紧砂粒",
-          "找出粘住砂粒的矿物",
-          "比较另一条固态路径",
-          "给熔融留出另一条路"
+          "沉积",
+          "压实",
+          "胶结"
         ],
         "diagramStepNotes": [
-          "松砂斜手就散，砂岩断面也见砂粒，却能整块抬起。",
-          "砂层上继续堆积物质，下面的砂粒渐渐靠得更近。",
-          "地下水留下的矿物可以填到粒缝里，把砂粒连在一起。",
-          "石灰岩等在适当条件下可在固态重结晶，大理岩是一个例子。",
-          "岩石只有达到了熔融条件才进入熔体路径，冷却固结可形成火成岩。"
+          "水流把砂留在河边。",
+          "后来的沉积层压在上面，砂粒靠得更近。",
+          "矿物在颗粒间生长，把相邻的砂粒接合。"
         ],
         "mapping": [
-          "掌心一按只留浅窝 → 临时挤紧还不足以把砂变成所见砂岩。",
-          "对照图里长在一起的方解石 → 变质可以在固态中改变晶体结构。"
+          "沉积 → 水流把砂留在河边。",
+          "胶结 → 矿物在颗粒间生长，把相邻的砂粒接合。"
         ],
-        "boundary": "台阶可以风化掉粒，院里的砂也可能来自其他地方。本故事没有鉴定纸袋里的砂。沉积物也可能在胶结前被侵蚀搬走。",
-        "reflection": "一块旧砂岩露在屋外，渐渐掉了几粒砂。接下来若遇到河水搬运，或一直埋在地下，可能走上哪些不同路径？"
+        "boundary": "砂也可能被水流再次搬走。手指按出的小坑不能说明砂岩已经形成。",
+        "reflection": "如果砂岩后来又风化成砂粒，它们接下来可能有哪些去处？"
       },
       "referencesZh": [
         {
@@ -693,43 +745,46 @@
           "use": "仅使用Week 12的Rocks and Minerals内容，支持三类岩石、多条转化路线与无唯一固定起点，也支持快速冷却的熔岩可形成火山玻璃；不采用该页面其他教学章节。"
         }
       ],
-      "title": "Sand by the Door Again",
-      "summary": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together.",
+      "title": "I Thought I Was Finished",
+      "summary": "I made a drawing about a handful of river sand. All my teacher did was tilt a tray and suddenly my drawing didn’t work.",
       "storyParagraphs": [
-        "Caleb swept up a third little pile of sand by the chipped back step. He tipped it into a paper bag and took it to Grandpa, who was on the ground measuring the step. “Could we pour this back and press it into the corner?” Grandpa handed him the tape measure and asked him to write down the width first.",
-        "There was a broken slab of sandstone on the stone shop’s counter. The owner turned it so Caleb could see individual grains on the broken face. Caleb tore open a corner of his bag and tipped some sand into his palm. It scattered when he tilted his hand. The owner lifted the slab an inch. All the grains went up with it.",
-        "“Was this ever as loose as mine?” Caleb asked. The owner held one hand above the other. When sand is buried, more material piles up on top and the grains get pressed closer together. Groundwater can also leave minerals in the gaps. Those minerals bind the grains. Caleb pressed the sand in his palm with his little finger. When he took it away, there was only a shallow dent.",
-        "Grandpa went to check the measurements at the front desk. Caleb stayed at the counter, looking at a small white stone. Could marble have grains too small for him to see? The owner turned over a card with two enlarged pictures. The limestone on the left was made of calcite. So was the marble on the right, but its crystals had grown tightly together. The paired samples showed what can happen as heat and other conditions underground cause the calcite crystals to reorganize while the rock stays solid. The white stone on the counter hadn’t been a pool of liquid first.",
-        "Grandpa folded the order slip and walked home with Caleb. A few days later the new step went in. Caleb swept the yard as usual and found a little more sand. He tipped the dustpan beside a flowerpot and heard it patter. The face of the new step was full of tiny grains too. He put his foot down on it. None came away on his shoe."
+        "“Choose something you find right here beside the stream. Draw it and tell us what might happen to it.”",
+        "The others were still hunting around in a bucket. I reached into the shallows and scooped up some fine sand. It ran through my fingers like water. Half a handful left.",
+        "On my paper I drew a pile of dots, added an arrow and wrote “Sandstone.” Pencil behind my ear. “Finished!”",
+        "My teacher tipped my sand into a tray and laid a piece of sandstone beside it. One gentle tilt. Loose sand slid down in a sheet. The sandstone slid down in one solid clunk.",
+        "“Can you make your grains stick together like that?”",
+        "I pressed my thumb into the pile again and again. Thumb up. Just a little hollow.",
+        "He handed me the sandstone. With a magnifying glass I could see individual grains a lot like the ones stuck to my hand. I held the rock sideways, then upright. The grains went with it.",
+        "“Suppose the stream doesn’t carry that sand away,” he said. “Suppose it stays here and gets buried, layer by layer? Put that part in too.”",
+        "The stream had dropped sand here. Another layer might settle on top. More layers could press the bottom grains closer together. Dissolved material in the water moving through the gaps could slowly form minerals like little bridges joining grains.",
+        "I took my picture back. Beside the arrow I drew layers of sand. Then I found the finest pen I could and started building little bridges between the dots, one by one.",
+        "My friend came back from the bucket. “Who said they were finished?”",
+        "I was busy moving my arrow over. I hadn’t even left room for two layers of sand."
       ],
       "overall": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together.",
       "conceptName": "Rock cycle",
       "explanationParagraphs": [
-        "The rock cycle has several routes. Loose sand can compact after burial and become sandstone when minerals precipitate from water and cement the grains. Limestone can recrystallise into marble while staying solid. Rock that melts can take a different route, forming igneous rock as its melt cools and solidifies. Which route a rock takes depends on the conditions it encounters."
+        "The rock cycle has many routes. Buried sand can compact and minerals can cement its grains into sandstone. Other rocks can change in the solid state by metamorphism. A melt can cool to form igneous rock."
       ],
       "module": {
-        "intro": "Composition and texture can tell you part of a rock’s story. How it formed also depends on what happened to the grains.",
-        "diagramTitle": "From a Handful of Sand to Different Kinds of Rock",
+        "intro": "How could loose grains come to move as one rock?",
+        "diagramTitle": "Put processes beside the arrow",
         "diagramSteps": [
-          "Compare loose sand and sandstone",
-          "See how burial presses grains closer",
-          "Find what binds the grains",
-          "Follow another route in solid rock",
-          "Keep a separate route for melting"
+          "Deposition",
+          "Compaction",
+          "Cementation"
         ],
         "diagramStepNotes": [
-          "Loose sand scatters, but the slab lifts as a single piece with grains still visible on its broken face.",
-          "More material piles up on the sand and presses the grains closer together.",
-          "Minerals left by groundwater can fill spaces and bind adjacent grains.",
-          "Under suitable conditions calcite crystals in limestone can grow and interlock while the rock stays solid, forming marble.",
-          "Only when conditions allow melting does material enter the melt route. It can form igneous rock after cooling and solidifying."
+          "The stream leaves sand behind.",
+          "Later layers press down and grains move closer together.",
+          "Minerals grow between grains and join them."
         ],
         "mapping": [
-          "Pressing a dent into sand → Packing grains together does not reproduce the process that formed the slab.",
-          "Interlocking calcite crystals in the picture → Metamorphism can change texture in solid rock."
+          "Deposition → The stream leaves sand behind.",
+          "Cementation → Minerals grow between grains and join them."
         ],
-        "boundary": "Steps can lose grains as they weather, but sand in a yard can come from several places. The story does not trace the grains Caleb swept up. Sediment can also be moved again before it becomes rock.",
-        "reflection": "An outdoor sandstone block sheds a few grains over time. How might those grains take different paths if running water carries them away or if they stay buried?"
+        "boundary": "Water might carry sand away again. A thumbprint cannot show that sandstone has formed.",
+        "reflection": "If sandstone weathers back into grains, where might those grains go next?"
       },
       "references": [
         {
@@ -768,43 +823,49 @@
       "fieldTitle": "Physics",
       "fieldTitleZh": "物理学",
       "mode": "mechanism-explainer",
-      "titleZh": "月亮怎么变重了",
-      "summaryZh": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。",
+      "titleZh": "谁在月亮里藏东西了",
+      "summaryZh": "排练时我用一只手，就能把月亮摇上天。到了晚上，两只手一起上，它才爬到半空。",
       "storyParagraphsZh": [
-        "“月亮卡住了吗？”弟弟从幕布下面探头。夏宁停下手摇柄，纸月亮刚好升到后台那道红线。下午同一个月亮，她一只手就能摇上去。现在手腕发酸，离晚上开场只剩一轮排练。弟弟已经把照月亮的灯架搬来了。",
-        "她把月亮降到原来的木箱上，请弟弟照刚才的节奏再从木箱摇到红线。她蹲在下面，一听见绳子在转角发出细细的嘶声，就用手电照了过去。小片毡布是下午试演后才塞进去的，为的是免得绳子直接擦木边。现在绳子被它挤得紧紧的。",
-        "弟弟摇到红线，夏宁等绳子停稳才去摸。就在绳子擦过的地方，毡布温温的，别处的摸起来凉些。弟弟说：“刚才得使好大劲，月亮也没升高一点。”夏宁把毡布移到旁边，给绳子留出空隙。再试一遍，还是那个月亮，从木箱起，到红线停，弟弟用一只手就摇完了。",
-        "弟弟收起手电，摸了摸刚才那片温过的毡布。他这边多花出去的力气，没有让月亮比平时升得更高。他沿着绳子的弯处看去。多给出去的那些能量，有一部分让绳子和毡布暖了起来。",
-        "晚上灯灭到第二幕，夏宁在最后一圈放慢了一点。纸月亮的边沿刚过红线，弟弟的灯就亮了。"
+        "我使上两只手摇，月亮才升到一半。",
+        "“你是不是又把饼干藏在月亮里了？”",
+        "弟弟把灯搁到木箱上，举起两只手：“你自己看！”",
+        "木偶戏的小舞台背后，圆圆的纸月亮有个口袋。上回收完戏，我从里头倒出来三块夹心饼干。这回我好不容易把它摇到红线，放回箱顶，伸手一摸，空的。",
+        "“你来摇。跟我一样，慢慢来。”",
+        "弟弟摇着手柄，我从布景后头听见一阵细细的嘶嘶声。拿手电一照，墙背后的绳子拐了个弯，正蹭着一小片灰毡子。",
+        "那是下午排练完我加上去的，想让绳子别老擦着木头边儿。这下好，绳子挤在毡子底下，拖过来一寸，嘶一声。",
+        "月亮到了红线，我等绳子停稳，让弟弟把手指头放在刚才磨过的地方。",
+        "“怎么是温的？”",
+        "我也摸摸。挨着的另一头就凉些。",
+        "我把毡子往边上挪开一点。绳子不再挤着它，木头边也还遮着。弟弟照刚才的速度，又让月亮从木箱顶上走一趟。还是那个月亮，摇了同样多的圈，停在同一道红线上。弟弟一只手就把它摇到了。",
+        "“刚才我那么使劲儿，月亮也没多走一步。”",
+        "他拿灯照了照那片毡子，忽然笑起来。“这下知道了。刚才我使的劲儿，有一部分拿来给毡子取暖啦。”",
+        "开场了。摇完最后一圈，我把月亮停在红线上。弟弟的灯一亮，观众席里有人小声说，好圆啊。",
+        "等这一幕演完，弟弟把灯一放，从自己的衣兜里掏出两块饼干，分了我一块。"
       ],
       "overallZh": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。",
       "conceptNameZh": "能量守恒",
       "explanationParagraphsZh": [
-        "月亮和地球组成的系统，重力势能的增加只取决于月亮的质量和升高的距离。两次提升相同，绳子却与毡布摩擦得更多时，手柄需要更多做功。部分能量增加了绳子和毡布的内能，随后也会以热传给周围。把操作者、装置、地球和周围一起计入，总能量守恒。摸到一处升温能追查一条能量去路，还量不出全部能量的分配。"
+        "能量守恒指把装置、操作者、地球和周围一起计入，总能量不变。同一轮纸月亮升高相同距离，重力势能增加相同。绳子摩擦更大时，摇手柄多做的功，有一部分使绳子和毡子的内能增加。"
       ],
       "moduleZh": {
-        "intro": "追查同样的提升为什么需要不同的输入。",
-        "diagramTitle": "纸月亮和发温的毡布",
+        "intro": "两次都停在红线，多使的劲儿去了哪儿？",
+        "diagramTitle": "木箱到红线",
         "diagramSteps": [
-          "固定提升条件",
-          "找到多余阻力",
-          "查找另一条能量去路",
-          "改变接触再试",
-          "扩大能量账的范围"
+          "同样的提升",
+          "额外的摩擦",
+          "少了摩擦"
         ],
         "diagramStepNotes": [
-          "同一个月亮，都从木箱升到红线。",
-          "拉绳被新塞的毡布挤住，经过转角时发出细响。",
-          "贴绳子的位置发温，绳和毡布的内能增加。",
-          "移开毡布后，弟弟单手也能把月亮摇到原高。",
-          "提升、部件升温和后来传到环境的能量都可入账。"
+          "同一个月亮，起点和终点相同。",
+          "绳子挤着毡子，摇起来更费劲，接触处发温。",
+          "手柄转同样多圈，更轻松就到了红线。"
         ],
         "mapping": [
-          "同一质量和高度差 → 两次重力势能增量相同。",
-          "额外的摩擦和局部升温 → 一部分输入转化为部件内能。"
+          "同样的提升 → 同一个月亮，起点和终点相同。",
+          "少了摩擦 → 手柄转同样多圈，更轻松就到了红线。"
         ],
-        "boundary": "若只圈住月亮，能量能通过拉绳从外部传入。若要定量归因，还需量输入和热量的去向，单凭发温不能结清整本能量账。",
-        "reflection": "两个搅拌器转了同样多圈，其中一个发热更多。看见相同的转数，能判断这两次用了相同的能量吗？还要测什么？"
+        "boundary": "局部发温只能提示一条能量去路。要算清各部分，还要量输入的功和传给外界的能量等。",
+        "reflection": "若只看纸月亮升了多高，能比较两次摇手柄的人各做了多少功吗？"
       },
       "referencesZh": [
         {
@@ -820,43 +881,49 @@
           "use": "支持热与功作为跨边界能量传递，以及内能变化与能量传递之间的关系；不把热量Q写成系统储存的一种能量。"
         }
       ],
-      "title": "Has the Moon Got Heavier?",
-      "summary": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt.",
+      "title": "Who Hid Something in the Moon?",
+      "summary": "At rehearsal I could crank the moon up with one hand. That evening I was using both hands and it was barely halfway up.",
       "storyParagraphs": [
-        "“Is the moon stuck?” her brother asked, poking his head under the curtain. Nina stopped turning the handle. The paper moon had just reached the red mark backstage. She’d raised the same moon one-handed that afternoon. Now her wrist ached, with one run-through left before the show. Her brother had already brought over the light that would shine on it.",
-        "She lowered the moon onto its crate and asked him to crank it back to the mark at the same pace she had. From below she heard a faint hiss where the cord turned a corner and shone her torch there. Someone had wedged in a felt pad after the afternoon rehearsal to keep the cord from rubbing directly against the wooden edge. Now the pad was pressing hard against the cord.",
-        "Once her brother reached the red mark and the cord stopped, Nina touched the felt. It was warm just where the cord passed over it and cooler everywhere else. “I had to push much harder,” he said. “It didn’t go any higher.” Nina moved the felt aside to give the cord room. They tried again with the same moon, starting on the crate and stopping at the red mark. He turned the handle with one hand.",
-        "Her brother put away the torch and touched the patch of felt that had warmed up. The extra effort hadn’t raised the moon any higher. Some of the energy from his hand had gone into warming the cord and felt where they rubbed.",
-        "When the stage went dark for the second scene that night, Nina slowed the last turn. Just as the edge of the paper moon passed the red mark, her brother’s light came on."
+        "I had both hands on the crank and the moon was only halfway up.",
+        "“Did you hide your cookies in the moon again?”",
+        "My brother set his lamp on the crate and held up both hands. “Look for yourself!”",
+        "Our puppet theater’s round paper moon had a pocket on the back. After the last show I’d shaken out three sandwich cookies. This time I struggled up to the red mark, lowered the moon back to the crate and felt inside. Empty.",
+        "“You try. Nice and slow, like I did.”",
+        "My brother turned the handle. I heard a fine hiss behind the scenery. In the beam of my flashlight I could see the cord turning a corner, rubbing against a little patch of gray felt.",
+        "I’d put it there after rehearsal to keep the cord off the wooden edge. Now the cord was squeezed tight against it. An inch of cord, a hiss. Another inch, another hiss.",
+        "When the moon reached the red mark I waited for the cord to stop and had my brother touch the spot where it had rubbed.",
+        "“How come it’s warm?”",
+        "I felt it too. The other end of the felt was cooler.",
+        "I shifted the felt a little. It still covered the wooden edge but no longer pinched the cord. My brother started the moon up from the crate again at the same pace. Same moon, same number of turns, same red mark. He got it there with one hand.",
+        "“All that extra work before, and the moon didn’t go an inch higher.”",
+        "He shone the lamp on the felt and grinned. “Some of that work went into warming the felt too.”",
+        "Showtime. I finished the last turn and stopped the moon at the red mark. My brother switched on the light. Out in the audience somebody whispered, “So round!”",
+        "When the scene ended my brother set his lamp down, took two cookies out of his own pocket and gave me one."
       ],
       "overall": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt.",
       "conceptName": "Conservation of energy",
       "explanationParagraphs": [
-        "The gain in gravitational potential energy of the moon and Earth depends on the moon’s mass and rise in height. Those stayed the same. With more friction between the cord and felt, the hand did more work, and some energy increased their internal energy before transferring as heat to the surroundings. Total energy is conserved when the operator, equipment, Earth and surroundings are all included. Feeling one warm patch identifies a possible destination for some of the energy, without measuring the entire energy balance."
+        "Conservation of energy means the total stays constant when the operator, apparatus, Earth and surroundings are all included. Raising the same moon by the same height gives the same increase in gravitational potential energy. Some extra work with greater friction increases the internal energy of cord and felt."
       ],
       "module": {
-        "intro": "Follow the extra input when two lifts produce the same rise in height.",
-        "diagramTitle": "The paper moon and the warm felt",
+        "intro": "Both lifts end at the red mark. Where does extra work go?",
+        "diagramTitle": "Crate to red mark",
         "diagramSteps": [
-          "Keep the lift comparable",
-          "Find the extra resistance",
-          "Follow another energy transfer",
-          "Change the contact and repeat",
-          "Widen the energy balance"
+          "Same lift",
+          "Extra friction",
+          "Less friction"
         ],
         "diagramStepNotes": [
-          "The same moon starts at the crate and stops at the red mark both times.",
-          "The new felt squeezes against the cord and the contact makes a faint hiss.",
-          "The spot next to the cord warms. The cord and felt gain internal energy.",
-          "With the felt moved aside, her brother reaches the same mark with one hand.",
-          "Track the rise, the warming of parts and the energy that later reaches the surroundings."
+          "Same moon, same endpoints.",
+          "The cord presses against the felt. Cranking takes more effort and the contact area warms.",
+          "The same number of turns gets the moon there more easily."
         ],
         "mapping": [
-          "Same mass and rise → The same gain in gravitational potential energy.",
-          "More friction and local warming → Some input increases the internal energy of the parts."
+          "Same lift → Same moon, same endpoints.",
+          "Less friction → The same number of turns gets the moon there more easily."
         ],
-        "boundary": "If the moon is the entire system you choose, energy can enter across the boundary through the pull of the cord. Quantifying every destination takes more than noticing that one part warms up.",
-        "reflection": "Two mixers make the same number of turns, and one warms up more. Can the turn count tell you whether the energy input was equal? What else would you measure?"
+        "boundary": "A warm spot hints at one transfer. A complete accounting requires measurements of work input, energy passed to the surroundings and more.",
+        "reflection": "Could you compare the work done on the two lifts from the height alone?"
       },
       "references": [
         {
@@ -896,43 +963,49 @@
       "fieldTitle": "Physics",
       "fieldTitleZh": "物理学",
       "mode": "mechanism-explainer",
-      "titleZh": "冰箱背后的热风",
-      "summaryZh": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。",
+      "titleZh": "把最后一句倒过来唱",
+      "summaryZh": "姐姐能把合唱团的歌倒过来唱。我弟想让一盆水也试试。",
       "storyParagraphsZh": [
-        "“下一首唱完就来喝，先别放冰。”合唱团的林姐把空杯放在叶岚的桌角。叶岚刚冲好一壶薄荷茶，茶还温着。她想了想，把不锈钢茶壶放进一盆凉水，让水贴到壶身一大半，茶一滴也不会洒出来。",
-        "弟弟怕茶凉得太快，把手背贴到盆沿。过了一会儿，茶壶比先前凉，盆里的水也没刚倒的时候凉了。叶岚捞起壶，给他一支厨房温度计。“水这边暖了一点，茶这边冷了一点。”弟弟看着盆问：“那盆里的这点热，还能自己回到茶里吗？”",
-        "她把壶放回盆里，两人从温过的水开始再等一会儿。盆里的水还是比茶凉。温度计在盆里往上走了一小格，在茶里往下走了一小格。弟弟把空杯往旁边挪了挪。他听见合唱的人已经在唱最后一遍副歌，茶却还没有凉透。",
-        "叶岚把小壶拿进后台的冰箱。弟弟跟进去，还没替她扶门，就听见冰箱嗡嗡响。机器背后有一股暖风，吹到他刚伸出去的胳膊上。叶岚把门关紧。“茶会再凉一点。机器用着电，把热往这间暖屋里送。”弟弟去拿托盘，绕开了暖风口。",
-        "林姐来拿杯子时，叶岚提起冰箱里的茶壶。她倒了半杯。林姐抿了一口，把副歌哼完的那一拍留在嘴边，然后才说：“这样正好。”"
+        "“下一首唱完就来喝，别加冰啊。”",
+        "姐姐把杯子往桌上一搁，跑回合唱队去了。我刚泡好一壶薄荷茶，壶身还温着。弟弟探头看看门外：“放心，这首歌可长了，最后那一句，她连音符倒过来都能唱。”",
+        "我把不锈钢茶壶坐进一盆凉水，水正好没到壶身一半高。唱到第二段，弟弟把手伸到盆边，叫我过去。",
+        "“水暖了。”",
+        "茶壶倒是凉了些。弟弟跟我要了支温度计，往盆里一放，又去量茶。盆里的水还是比茶凉。",
+        "“咱们再等等。”他把温度计举到眼睛跟前，“刚才是茶把热给了水。水还比茶凉，自己能不能把这点儿热还给茶？”",
+        "屋里的人把副歌又唱了一遍。我俩又量了一回。凉水暖了点儿，茶凉了点儿，还是茶热。",
+        "眼看就到最后一段了，我把茶壶拿进后台的小冰箱。弟弟帮我关上门，手没缩回来，冰箱背后一股暖风，擦着他的胳膊吹了过去。",
+        "“冰箱里头冷，屋子里热，它倒能从冷地方往热地方送？”",
+        "“听见里面嗡嗡响了吧？机器得用电，才能把里面的热往暖屋里搬。”",
+        "指挥又把最后一段排了好几遍。最后一个和弦还没散，姐姐已经跑到桌边。我给她倒了半杯，她抿了一口，把尾音接着哼完。",
+        "“这样正好。”",
+        "弟弟把杯子给她推近一点。",
+        "“姐，最后一句，倒着来一回。”",
+        "姐姐把最后那个音又哼了一遍，顺着往回，一路唱到句子开头。"
       ],
       "overallZh": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。",
       "conceptNameZh": "熵",
       "explanationParagraphsZh": [
-        "热量从较热的茶自发流向较凉的水。两边交换同一份能量，冷的一边熵增加的幅度大于热的一边熵减少的幅度。若茶、水和容器合在一起可近似看作孤立整体，这个过程的总熵会增加。冰箱靠外部做功，把热带到比内部暖的房间。考察冰箱这种过程时，机器、用电和房间也要进入分析。"
+        "熵能帮助判断过程自发发生的方向。热从温茶传到凉水，同一小份热量使较凉一侧增加的熵，大于较热一侧减少的熵。把茶、水和容器近似看成孤立整体时，总熵增加。"
       ],
       "moduleZh": {
-        "intro": "借茶壶看热的自发流向，再用冰箱验证反方向需要什么条件。",
-        "diagramTitle": "茶壶向水盆放热，冰箱向房间放热",
+        "intro": "为什么冰箱能把热送到较暖的房间？",
+        "diagramTitle": "两次降温",
         "diagramSteps": [
-          "先辨两边温度",
-          "跟踪同一份热",
-          "比较冷热两边的熵变",
-          "再看相反方向",
-          "把冰箱和房间算进去"
+          "水盆",
+          "再等一会儿",
+          "冰箱"
         ],
         "diagramStepNotes": [
-          "温茶壶接触较凉的盆水。",
-          "一边降温，另一边升温。",
-          "对同一小份热量，绝对温度较低的一边熵变幅度较大。",
-          "若两边都不与外界交换能量，热不会从较凉的水自发回到较热的茶。",
-          "冰箱用电，把热从较冷内部送到较暖房间。"
+          "茶比水热，茶降温，水升温。",
+          "只要水仍较凉，热就不会自发地从水净流回茶里。",
+          "机器需要外界做功。看整体变化还得计入机器、供电和房间。"
         ],
         "mapping": [
-          "温茶与盆水 → 热能够从较热一侧自发传向较冷一侧。",
-          "冰箱背后的暖风 → 得把做功和向环境放热一起考虑。"
+          "水盆 → 茶比水热，茶降温，水升温。",
+          "冰箱 → 机器需要外界做功。看整体变化还得计入机器、供电和房间。"
         ],
-        "boundary": "只有温度近似不变时，才可直接用 ΔS = Q/T 估计这一边的熵变，其中 T 是开尔文温度。现实茶壶也和空气交换能量，几次读数不能量出整体熵变化。",
-        "reflection": "凉汤放进运转的冰箱会继续降温。一块更凉的瓷垫也能让它变凉。两种情况下，热分别去哪里？哪一种需要外部做功？"
+        "boundary": "温度近似恒定时可用 ΔS ≈ Q/T 估计一侧熵变，T 用开尔文温度。几次读数不足以算清所有熵变，容器还和空气交换能量。",
+        "reflection": "若房间里的小冰箱一直开着门，判断房间的变化还得把哪些能量算进去？"
       },
       "referencesZh": [
         {
@@ -948,43 +1021,48 @@
           "use": "支持熵的统计解释与第二定律方向；不把日常整洁程度直接当作热力学熵。"
         }
       ],
-      "title": "The Warm Air Behind the Fridge",
-      "summary": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again.",
+      "title": "Sing the Last Line Backwards",
+      "summary": "My sister could sing the choir’s music backwards. My brother wanted to see if a bowl of water could do it too.",
       "storyParagraphs": [
-        "“I’ll be back after the next song. No ice, please.” One of the singers left her empty cup at the corner of Ellen’s table. Ellen had just made a jug of mint tea. It was still warm. She set the stainless steel jug in a basin of cool water that reached halfway up its sides. None of the water would spill in.",
-        "Her brother thought the tea might cool too much and checked the basin with the back of his hand. A little later, the jug was cooler and the water in the basin was less cool than when Ellen poured it. She lifted the jug and gave him a kitchen thermometer. “The water’s warmed up a little, and the tea’s cooled a little.” He looked down at the basin. “Could the warmth go back to the tea by itself?”",
-        "She set the jug back in the basin and they waited a little longer, starting with water that had already warmed. It was still cooler than the tea. The thermometer climbed a notch in the basin and fell a notch in the tea. Her brother moved the empty cup aside. The choir had reached the last chorus, and the tea still felt lukewarm.",
-        "Ellen took the small jug to the backstage fridge. As her brother reached to hold the door, he heard the motor humming. Warm air from behind the fridge brushed his arm. Ellen closed the door. “The tea will cool a bit more. The fridge uses electricity to move heat out into this warmer room.” He went for a tray, keeping his arm out of the stream of warm air.",
-        "When the singer came for her cup, Ellen took out the jug and poured her half a cup. The singer took a sip, hummed the last beat of the chorus, then said, “That’s just right.”"
+        "“After the next song. No ice, please.”",
+        "My sister set her cup on the table and ran back to the choir. I’d just made a jug of mint tea. Still warm. My brother looked out the door. “Don’t worry. This song’s really long. She can even sing the notes in the last line backwards.”",
+        "I stood the steel jug in a bowl of cool water halfway up its side. By the second verse my brother had his hand on the bowl.",
+        "“It’s warmer.”",
+        "The jug felt cooler. He borrowed my thermometer and checked the water, then the tea. The water was still cooler than the tea.",
+        "“Let’s give it a minute.” He held the thermometer up to his eyes. “The tea gave the water some heat. Can the water give that heat back all by itself while it’s still cooler?”",
+        "The choir sang the chorus again. We checked. The water had warmed a little more. The tea had cooled another notch, but it was still warmer than the water.",
+        "Last verse coming up. I put the jug in the little fridge backstage. My brother shut the door. Before he could draw back his arm, warm air from behind the fridge brushed against it.",
+        "“Cold in there and warm out here. How come the fridge can send heat from cold to warm?”",
+        "“Hear that hum? It takes electricity to move heat from inside the fridge out into the warmer room.”",
+        "The conductor ran them through the last verse a few more times. The final chord still hung in the air as my sister ran over. I poured her half a cup. She took a sip and hummed the last note to herself.",
+        "“Just right.”",
+        "My brother nudged her cup closer. “Last line, please. Backwards.”",
+        "She hummed that last note again and sang her way back to the beginning of the line."
       ],
       "overall": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again.",
       "conceptName": "Entropy",
       "explanationParagraphs": [
-        "Heat flows spontaneously from the warmer tea to the cooler water. For the same energy transferred, the cooler side gains more entropy than the warmer side loses. When the tea, water and containers can be treated together as isolated, their total entropy rises. A refrigerator takes work from outside to move heat into a room warmer than its interior. The refrigerator, its energy input and the room all belong in the wider account."
+        "Entropy helps identify the direction of spontaneous change. A little heat transferred from warm tea to cooler water increases the cooler side’s entropy more than it decreases the warmer side’s. If the tea, water and container are treated as approximately isolated together, total entropy increases."
       ],
       "module": {
-        "intro": "Follow the spontaneous transfer from the tea first, then ask what the fridge needs to move heat the other way.",
-        "diagramTitle": "Heat from the tea to the basin, and from the fridge to the room",
+        "intro": "How can the fridge move heat into a warmer room?",
+        "diagramTitle": "Two ways to cool",
         "diagramSteps": [
-          "Compare the temperatures",
-          "Follow the energy transferred",
-          "Compare the two entropy changes",
-          "Consider the reverse transfer",
-          "Include the fridge and room"
+          "Bowl",
+          "Wait",
+          "Fridge"
         ],
         "diagramStepNotes": [
-          "The warm jug touches the cooler basin water.",
-          "One side cools as the other warms.",
-          "For the same small transfer, the side at lower absolute temperature has a larger change in entropy.",
-          "If the two sides are otherwise isolated, the heat cannot flow spontaneously back to the warmer tea.",
-          "The fridge uses electricity to move heat from its cooler interior to the warmer room."
+          "The tea starts warmer. The tea cools and the water warms.",
+          "While the water stays cooler, there is no spontaneous net heat flow back from water to tea.",
+          "The machine needs external work. Include the machine, power supply and room when considering the whole process."
         ],
         "mapping": [
-          "Warm tea and cooler water → Spontaneous heat transfer from warmer to cooler.",
-          "Warm air behind the fridge → Include the work input and heat released to the room."
+          "Bowl → The tea starts warmer. The tea cools and the water warms.",
+          "Fridge → The machine needs external work. Include the machine, power supply and room when considering the whole process."
         ],
-        "boundary": "Use ΔS = Q/T for a side that stays at approximately the same absolute temperature T in kelvins. A real jug also exchanges energy with the room. A few temperature readings cannot quantify the overall entropy change.",
-        "reflection": "A bowl of soup cools further in a running fridge. A cooler ceramic tray can also cool it. Where does heat go in each case, and which one needs work from outside?"
+        "boundary": "At nearly constant temperature, ΔS ≈ Q/T estimates the entropy change on one side, with T in kelvins. A few readings miss transfers such as those to the air.",
+        "reflection": "If a fridge door stays open, which energy transfers matter when considering the room as a whole?"
       },
       "references": [
         {
@@ -1025,42 +1103,50 @@
       "fieldTitle": "Physics",
       "fieldTitleZh": "物理学",
       "mode": "mechanism-explainer",
-      "titleZh": "贴纸朝哪边",
-      "summaryZh": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？",
+      "titleZh": "两支箭头在吵架",
+      "summaryZh": "我手上只剩一张白色的箭头贴纸。屏幕上的小球一换颜色，我就得把贴纸掉个头。",
       "storyParagraphsZh": [
-        "顾言按下演示键，屏幕上的蓝球旁立刻冒出一支向左的箭头。她握着才裁好的白色箭头贴纸。刚才她按黄色的小球，箭头还指右。五分钟后这台模拟器要给开放日的参观者用，她只剩一张贴纸标白圈的电场方向。",
-        "屏幕上，造成电场的几颗电荷固定在原来的位置。白圈里只放进一颗测试球，一次换一种。顾言把黄色的拖回来。它的电荷是正一微库仑，力表显示向右两格。另一颗标正二，还是向右，变成四格。蓝球标负一，力表变回两格，指向左。白圈和周围那几颗固定的电荷始终没挪过。",
-        "顾言拿起贴纸，想起背面还有同事帮她写的一行小字：“取这个位置上正电球受力的方向。”她终于把贴纸贴成向右。蓝球留在白圈里，屏幕上的力箭头仍然向左。两支箭头同时在，她把手从重置键旁拿开了。",
-        "第一位来的孩子把手指移到屏幕另一头的小白圈。“这里也朝右？”顾言把正一那颗让给她。小球放进新位置时，力表朝斜上方亮了两格。孩子瞧一眼右箭头的贴纸，说：“那张只管刚才那个圈。”"
+        "科学馆开门前，组长交给我最后一件事。把一支白粉笔似的箭头贴在一号白圈旁边，标出那里的电场方向。",
+        "这有什么难的。我把黄球拖到白圈里，旁边测力的箭头啪地亮起来，指向右。",
+        "我揭起贴纸一角，顺手换颗蓝球。啪，向左。",
+        "“等一下，”我问组长，“贴纸还有吗？”",
+        "组长已经去门口迎第一批小朋友了。我手里这张，还粘在大拇指头上。",
+        "我把蓝球拖出去。屏幕里那几颗产生电场的电荷，都固定在老地方，小白圈也没挪窝。",
+        "小球上印着电荷量，单位是微库仑。黄球是“＋1”。我再放一回，箭头向右两格。换上“＋2”，向右四格。再换蓝色的“－1”，两格，朝左。",
+        "我把贴纸在手心里翻过来，背面是组长那笔我再熟悉不过的字。",
+        "“电场往哪儿指，看放在这里的正电球受力往哪儿。”",
+        "正一，向右。正二，也向右。",
+        "我一指头把贴纸摁了下去。向右。蓝球还在圈里，表示它受力的箭头还是向左。",
+        "第一个跑过来的小女孩笑了：“它俩吵架啦。”",
+        "我指指蓝球：“它带的是负电。换颗正的，箭头就和好啦。”",
+        "她把手指往屏幕另一头挪，那儿还有个空白圈。“那边也往右吗？”",
+        "我先把蓝球拖回屏幕下方的盒子，把那颗小黄球交给她。她把球往新圈里一搁，亮了两格，这回斜斜地指向右上方。",
+        "她转头冲门口喊：“姐姐，贴纸还有吗？”"
       ],
       "overallZh": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？",
       "conceptNameZh": "场概念",
       "explanationParagraphsZh": [
-        "电场描述某个位置上每单位正电荷会受到怎样的电力。白圈处的电场向右。两颗正电球受力向右，电荷加倍时力也加倍。负电球受力向左。以右为正，力读数除以测试电荷，三次得到同样的向右结果。换到另一个位置，电场的大小和方向需要重新判断。"
+        "电场描述某个位置上每单位正电荷会受到的电力。白贴纸标的是电场方向，屏幕上的箭头表示测试球受力。正电球受力与电场同向，负电球受力相反。"
       ],
       "moduleZh": {
-        "intro": "把一个位置的电场，与不同测试球受到的力分开看。",
-        "diagramTitle": "同一个白圈，两支相反的箭头",
+        "intro": "两支箭头指向相反，哪一支应该改？",
+        "diagramTitle": "一号白圈里的三次读数",
         "diagramSteps": [
-          "固定电荷源和测试位置",
-          "用正电荷读方向",
-          "用两倍正电荷比较",
-          "换负电球核对",
-          "到另一个位置重新读"
+          "正一",
+          "正二",
+          "负一"
         ],
         "diagramStepNotes": [
-          "周围的电荷和白圈的位置都没动。",
-          "正一微库仑的测试球受力向右两格。",
-          "正二仍向右，读数变成四格。",
-          "负一受力向左两格，把带符号的力读数除以带符号的电荷，得到同一个向右的场。",
-          "同一颗正电球在另一个白圈受力向斜上方，原贴纸仍只标原位。"
+          "一微库仑正电荷，受力向右两格。",
+          "正电荷加倍，力也加倍，向右四格。",
+          "力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
         ],
         "mapping": [
-          "白色贴纸 → 某个位置上的电场方向。",
-          "跟着测试球变化的箭头 → 这颗球受到的外部电力。"
+          "正一 → 一微库仑正电荷，受力向右两格。",
+          "负一 → 力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
         ],
-        "boundary": "用 E = F/q 推断外部电场时，测试电荷 q 不为零，而且小到基本不改变产生电场的电荷分布。力表的格数只是这台演示的相对量，贴纸也不预测球的运动轨迹。",
-        "reflection": "某位置上，正一测试电荷受力向上三格。同一场里换成负二的测试球，力指哪边、有几格？原地电场箭头怎么办？"
+        "boundary": "用 E = F/q 推断外电场时，测试电荷非零，且对场源的影响可忽略。力表格数是示意，箭头不代表运动轨迹。",
+        "reflection": "二号白圈里正一受力斜向右上方，若只换成负一，力会指向哪里？"
       },
       "referencesZh": [
         {
@@ -1076,42 +1162,50 @@
           "use": "支持场线作为电场的绘图表示而非物质线或粒子轨迹；静态图本身不测传播速度。"
         }
       ],
-      "title": "Which Way Should the Sticker Point?",
-      "summary": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?",
+      "title": "Two Arrows Having a Fight",
+      "summary": "I had one white arrow sticker left. Every time I changed the color of the ball on the screen I had to turn the sticker around.",
       "storyParagraphs": [
-        "Ava tapped the demo button and an arrow pointing left appeared on the blue ball. She was holding the white arrow sticker she’d just cut out. When she’d tested the yellow ball, the arrow had pointed right. In five minutes the open day visitors would have this simulator to themselves. She had one sticker to mark the electric field at the white circle.",
-        "On the screen, the charges creating the field stayed in place. Only one test ball went into the white circle at a time. Ava dragged the yellow one back in. It carried a charge of plus one microcoulomb, and the force gauge showed two marks to the right. With plus two, the gauge still pointed right but showed four marks. The blue ball was minus one. The gauge was back to two marks, pointing left. Neither the circle nor the charges around it had moved.",
-        "Ava picked up the sticker. On the back her colleague had printed one short line: “Use the force direction for a positive charge here.” Ava stuck the arrow down pointing right. The blue ball was still in the circle and the force arrow on the screen still pointed left. She left both arrows where they were and took her finger off Reset.",
-        "The first visitor pointed to a smaller white circle across the screen. “Is it right over here too?” Ava gave her the plus-one ball. At the new spot the gauge lit up two marks pointing diagonally upward. The girl looked at the sticker. “That one only goes with the other circle.”"
+        "One last job before the science museum opened. Put a chalk-white arrow beside circle one to show the direction of the electric field there.",
+        "Easy. I dragged a yellow ball into the white circle. The force arrow lit up, pointing right.",
+        "I peeled up one corner of the sticker and tried a blue ball. Left.",
+        "“Hang on,” I called to our team leader. “Any more stickers?”",
+        "She’d already gone to the door to meet the first visitors. The only sticker I had was stuck to my thumb.",
+        "I dragged the blue ball out. The charges producing the field were all fixed in their usual places. The white circle hadn’t moved either.",
+        "The balls were labeled with their charges in microcoulombs. Yellow was +1. I tried again. Two marks to the right. With +2, four marks to the right. Back to blue, −1. Two marks left.",
+        "I turned the sticker over in my hand. On the backing, one line in our team leader’s familiar handwriting.",
+        "“For the field direction, use the way a positive ball would be pushed here.”",
+        "Plus one, right. Plus two, right again.",
+        "I pressed my sticker down. Right. Blue was still in the circle and its force arrow still pointed left.",
+        "The first girl to run over laughed. “They’re having a fight!”",
+        "“Blue’s negative,” I said. “Try a positive one and the arrows will make up.”",
+        "She pointed to an empty circle at the far end of the screen. “Right over there too?”",
+        "I dragged blue back to the tray at the bottom of the screen and gave her a turn with the little yellow ball. She put it in the new circle. Two marks, this time pointing up and to the right.",
+        "She called across to the door. “Any more stickers?”"
       ],
       "overall": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?",
       "conceptName": "Field concept",
       "explanationParagraphs": [
-        "The electric field at a point gives the electric force per unit positive charge. At the first circle it points right. The positive balls feel a rightward force, and doubling the charge doubles the force. The negative ball feels a leftward force. With right taken as positive, dividing the signed force reading by the signed charge gives the same rightward field in all three trials. At a different spot, the field’s strength and direction need to be checked again."
+        "The electric field describes electric force per unit positive charge at a position. The white sticker shows the field. The screen arrow shows the force on a test ball. A positive charge feels force along the field and a negative one in the opposite direction."
       ],
       "module": {
-        "intro": "Separate the field at a location from the forces on different test balls.",
-        "diagramTitle": "One circle, two opposite arrows",
+        "intro": "Which arrow needs changing when they point opposite ways?",
+        "diagramTitle": "Three readings in circle one",
         "diagramSteps": [
-          "Keep sources and test location fixed",
-          "Read direction with a positive charge",
-          "Try twice the positive charge",
-          "Check with a negative charge",
-          "Test again at a different point"
+          "Plus one",
+          "Plus two",
+          "Minus one"
         ],
         "diagramStepNotes": [
-          "The surrounding charges stay put, as does the white circle.",
-          "Plus one microcoulomb gives two marks of force to the right.",
-          "Plus two still points right and gives four marks.",
-          "Minus one gives two marks left. Dividing the signed force reading by the signed charge gives the same rightward field.",
-          "The same positive ball shows diagonally upward force at a different circle. The sticker still applies only at the first one."
+          "A positive microcoulomb feels two marks of force to the right.",
+          "Doubling the positive charge doubles the force. Four marks right.",
+          "Two marks left. Dividing signed force by signed charge still gives a field to the right."
         ],
         "mapping": [
-          "White sticker → The field direction at a particular point.",
-          "Arrow that changes with the ball → The external electric force on that ball."
+          "Plus one → A positive microcoulomb feels two marks of force to the right.",
+          "Minus one → Two marks left. Dividing signed force by signed charge still gives a field to the right."
         ],
-        "boundary": "When using E = F/q to infer the external field, the test charge q must be nonzero and small enough to leave the source distribution essentially unchanged. The gauge marks are relative units in this exhibit. The sticker does not predict the ball’s path.",
-        "reflection": "At one point, a plus-one test charge feels three marks of force upward. With the field unchanged, what force would a minus-two ball feel, and what happens to the field arrow at the point?"
+        "boundary": "Using E = F/q for an external field requires a nonzero test charge with negligible effect on the sources. The gauge uses relative units. Arrows do not trace motion.",
+        "reflection": "In circle two the positive unit charge feels a force diagonally up and right. Where would the force point on a negative unit charge?"
       },
       "references": [
         {

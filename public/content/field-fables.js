@@ -14078,43 +14078,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Environmental sciences",
     "fieldTitleZh": "环境科学",
     "mode": "lens-fable",
-    "titleZh": "雨水到了门口",
-    "summaryZh": "一场雨让林芸看见了那块要填平的花地正在做什么。",
+    "titleZh": "借我支粉笔，再借我只鞋",
+    "summaryZh": "爸爸来学校接我的时候，顺手跟老师借了支粉笔。他打算用它把我家果园里最长的一排花划掉。",
     "storyParagraphsZh": [
-      "“等一下，纸箱提起来。”林芸接住车上最后一箱绘本。图书馆门前有一道水，正从卸货车开过的那片砖上往下跑。林芸以为它会漫到门边，就把箱子抬高了些。水快到门前时，却顺着一道缺口拐进了花地。",
-      "这就是下周要填平的花地。每逢捐书日，推车都要从外面绕过去，两箱书叠高了，转弯还得有人扶一下。铺平了就能直着走。林芸已经在图纸上签过字。",
-      "她把绘本送进去，又回来看。细草之间积了一洼水，没再往门口走。等她拆完三箱书出来，土边的水印还在，水已经退到草根下面。她想起去年铺过砖的另一个入口。那边的雨水一直跨过台阶下的便道，没地方拐。管理员一会儿要去拖那道脚印，又叫她留几张擦鞋的纸。",
-      "第二天施工的人来量地方，林芸请他推一次满车。他沿墙推车试了试。墙边够宽，推车到了门前只得慢一点转弯。他俩让图纸上的新路贴着墙走，在门前接上原来的砖路。低处的花地和进水的缺口都能留着。下次捐书依然得多拐一回，林芸答应去外面接车。",
-      "再遇到下雨，林芸扶着纸箱陪车拐进来。一名来还书的孩子撑着伞从旁边过，停在门前把伞收拢。一缕水从他的鞋尖前跑过，又栽进了草里。"
+      "爸爸刚买了辆拖车，苹果一箱一箱往上摞，一趟能顶从前两趟。可一到果园门口，车头拐过去了，后轮还在树篱底下打转。",
+      "他在篱笆边的石板上画了条长长的粉笔线。“等这排篱笆清了，咱们就能拐进来了。”",
+      "树篱开着一串串白花。我蹲在旁边看一只蜜蜂，它从篱笆上飞起来，一头扎进了苹果花。",
+      "“这些花都清了，明年谁给你结苹果？”",
+      "爸爸笑了：“你知道它住在这儿？”",
+      "我还真不知道。",
+      "我去找姑姑。去年春天，她带果园班的小朋友做了个小试验。两组苹果花开得差不多，朵数一样，全套着袋子。她备了两把软刷子，一把带着合适的花粉，另一把是干净的。每组用一把，打开袋口，每朵轻轻碰一下，再套回去。",
+      "姑姑带我去看记录。花粉那组，有更多花底下鼓起了小苹果。我问姑姑：“你知道那些蜜蜂打哪儿来的吗？”",
+      "她也不知道。",
+      "我回去找爸爸借粉笔。爸爸摊开图纸，把拖车拐弯时轮子得走的那条弧线也画上去。量来量去，真要挪开的，只有门边那一小截。",
+      "我拿鞋底去蹭爸爸那条长线。蹭到一半，脚都酸了。“爸，再借我只鞋。”",
+      "爸爸把大皮鞋往地上一踩。我俩一人擦一头，最后重新画了道短的。",
+      "等门边那几株挪到果园另一头，爸爸把空拖车开进来。轮子过了小豁口。他熄了火，剩下的那截长篱笆还在嗡嗡响。"
     ],
     "overallZh": "一场雨让林芸看见了那块要填平的花地正在做什么。",
     "conceptNameZh": "生态系统服务",
     "explanationParagraphsZh": [
-      "生态系统服务是人从自然过程获得的好处。故事里，车道来水能通过缺口流入低处。花地先让一部分水停下来，土壤再让水慢慢下渗，门前少了一股横过便道的水。林芸看见的不只是草和花，也有一项让来还书的人受益的雨水调节服务。"
+      "生态系统服务是人从自然过程中获得的好处。访花昆虫可能在花间传递合适的花粉，帮助果树结实，果农也能从中受益。"
     ],
     "moduleZh": {
-      "intro": "从一缕雨水走的路，看一块花地怎样帮到进出图书馆的人。",
-      "diagramTitle": "顺着门前的水往下看",
+      "intro": "为什么挪树篱以前多量了一回？",
+      "diagramTitle": "拖车经过果园",
       "diagramSteps": [
-        "看雨从哪里来",
-        "看水在哪儿转弯",
-        "看花地让水停了多久",
-        "问谁从中受益",
-        "把作用和代价一起考虑"
+        "看花",
+        "看记录",
+        "留空间"
       ],
       "diagramStepNotes": [
-        "水沿着车停过的铺面流向图书馆门口。",
-        "来水经过缺口流进下凹的花地。",
-        "水暂时积在草茎间，随后渗入土里。",
-        "还书的人经过的门前少了一股横过通道的水。",
-        "保留低处和进水口，搬书小车仍要绕一次。"
+        "有蜜蜂从树篱飞到苹果花上。",
+        "相似的花同样处理，得到合适花粉的那组有更多花开始结果。",
+        "重新量过转弯范围，留住大部分开花的树篱。"
       ],
       "mapping": [
-        "水印低下去 → 花地临时留水、土壤允许下渗。",
-        "孩子在门前收伞 → 这项调节有具体使用者。"
+        "看花 → 有蜜蜂从树篱飞到苹果花上。",
+        "留空间 → 重新量过转弯范围，留住大部分开花的树篱。"
       ],
-      "boundary": "一次下雨只能看清部分水走了哪条路。蓄水多少、强降雨会不会溢出来，还要看斜度、入流、地面和土壤状况。生态系统服务也无需都换算成钱。",
-      "reflection": "车站要把一排树换成更多单车位。你会去哪儿、在什么时候观察，才能说明哪些人会失去什么？"
+      "boundary": "试验显示花粉可能带来的好处，没查明蜜蜂在哪里安家，也没测到这排树篱对收成的贡献。",
+      "reflection": "若想了解树篱与访花昆虫的关系，明年可以补哪些观察？"
     },
     "referencesZh": [
       {
@@ -14130,43 +14134,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持通过授粉实验、距离和收益估算来研究森林与作物授粉服务的比较思路；原研究咖啡中的具体数值不移植到本篇虚构果园。"
       }
     ],
-    "title": "The Rain at the Library Door",
-    "summary": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing.",
+    "title": "Can I Borrow Your Chalk? And a Shoe?",
+    "summary": "When Dad picked me up at school he borrowed a piece of chalk from my teacher. He was about to cross out the longest row of flowers in our orchard.",
     "storyParagraphs": [
-      "“Wait. Lift the box.” Gail caught the last carton of picture books as it came off the van. A ribbon of water was running down the paving where the van had pulled in. She raised the box a little higher, expecting the water to spread across the entrance. Just before the door, it turned through a gap and into the flower bed.",
-      "This was the bed due to be filled in next week. On book donation days, the cart had to go around it. Stack two cartons high and somebody had to steady the load at the bend. Paving the bed would give them a straight run. Gail had already signed the plan.",
-      "She brought the books inside and went back to look. A shallow pool had gathered among the grass stems, short of the door. By the time she’d unpacked three boxes, the water had sunk below the grass, leaving a mark along the edge of the soil. She thought of the other entrance, paved the year before. There, rainwater ran right across the path at the foot of the steps. The caretaker was due to mop away the wet footprints and asked her to leave out a few more paper towels.",
-      "The next morning the contractor came to measure up. Gail asked him to try a full cart. There was enough room along the wall, though he had to slow down at the turn. They redrew the new path along the wall to join the existing paving at the door. The low bed and the gap where the water came in could stay. Gail offered to meet the van next time and help with the turn.",
-      "The next time it rained, Gail steadied the cartons as the cart came round. A child returning books walked by under an umbrella and paused at the door to fold it. In front of his shoes, a thin stream ran past and dipped into the grass."
+      "Dad’s new trailer could carry twice as many boxes of apples as the old one. But at the orchard gate the front got around the corner and the back wheel caught in the hedge.",
+      "Dad drew a long chalk line on the paving beside it. “Clear this row and we can make the turn.”",
+      "The hedge was full of white flowers. I crouched to watch a bee rise out of it and dive straight into an apple blossom.",
+      "“Get rid of these flowers and who’s going to help you grow apples next year?”",
+      "Dad grinned. “Do you know if it lives here?”",
+      "Actually, I didn’t.",
+      "I went to find my aunt. Last spring she’d helped the orchard class try something. Two sets of similar apple blossoms under bags, the same number in each. Two soft brushes, one carrying suitable pollen and one clean. One brush per group. She’d opened the bags, touched each flower lightly and put the bags back.",
+      "She showed me the records. More flowers in the pollen group had started swelling into little apples. “Do you know where the bees come from?” I asked.",
+      "She didn’t either.",
+      "I went back for Dad’s chalk. He spread out the plan and drew the curve the wheels needed to follow. We measured twice. Only a short stretch of hedge by the gate was in the way.",
+      "I started rubbing out the chalk line with my shoe. Halfway along, my foot ached. “Dad, can I borrow a shoe too?”",
+      "Down came his big boot. We rubbed from opposite ends and drew a much shorter line.",
+      "Once those few bushes were moved to the far end of the orchard, Dad drove the empty trailer in. The wheel cleared the gap. He switched off the engine. The rest of the hedge kept humming."
     ],
     "overall": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing.",
     "conceptName": "Ecosystem services",
     "explanationParagraphs": [
-      "Ecosystem services are benefits people receive from ecological processes. In the story, runoff can reach the low bed through an opening. The bed holds some of it long enough to soak into the soil, so less of that flow crosses the path to the door. People returning books benefit from the way the soil and plants help manage stormwater."
+      "Ecosystem services are benefits people receive from natural processes. Visiting insects can carry suitable pollen between flowers, helping fruit set and benefiting growers."
     ],
     "module": {
-      "intro": "Follow a ribbon of rainwater to see how a planted hollow helps people use the library entrance.",
-      "diagramTitle": "Follow the water to the door",
+      "intro": "Why measure again before moving the hedge?",
+      "diagramTitle": "A trailer in the orchard",
       "diagramSteps": [
-        "Find where the flow starts",
-        "Watch where it turns",
-        "See what happens in the bed",
-        "Identify who benefits",
-        "Weigh the benefit and the trade-off"
+        "Watch",
+        "Compare",
+        "Make room"
       ],
       "diagramStepNotes": [
-        "Water runs down the hard paving where the van pulled in.",
-        "The water reaches the planted hollow through an opening.",
-        "Water collects among the stems and gradually soaks into the soil.",
-        "A flow that might cross the path is diverted before people reach the door.",
-        "Keeping the hollow and its inlet means the book cart still has to turn."
+        "A bee moves from hedge flowers to an apple blossom.",
+        "With similar flowers treated alike, more started fruit in the group that received suitable pollen.",
+        "Measuring the turn again leaves most of the flowering hedge in place."
       ],
       "mapping": [
-        "The falling water mark gives a clue that the bed holds water temporarily and lets it infiltrate.",
-        "The child folding an umbrella at the door makes the beneficiary visible."
+        "Watch → A bee moves from hedge flowers to an apple blossom.",
+        "Make room → Measuring the turn again leaves most of the flowering hedge in place."
       ],
-      "boundary": "One rainstorm shows where part of the runoff went. The slope, inlet, surface and soil condition affect how much a bed can hold and when it overflows. A benefit can matter without being given a price.",
-      "reflection": "A station wants to replace a row of trees with more bike parking. Where and when would you observe the site to find out who might lose a benefit, and what benefit it is?"
+      "boundary": "The trial shows a possible benefit of pollen. It cannot locate the bees’ nests or measure this hedge’s contribution to the harvest.",
+      "reflection": "What could you observe next year to learn more about the hedge and flower visitors?"
     },
     "references": [
       {
@@ -14197,10 +14205,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "“Wait. Lift the box.” Gail caught the last carton of picture books as it came off the van. A ribbon of water was running down the paving where the van had pulled in. She raised the box a little higher, expecting the water to spread across the entrance. Just before the door, it turned through a gap and into the flower bed.\n\nThis was the bed due to be filled in next week. On book donation days, the cart had to go around it. Stack two cartons high and somebody had to steady the load at the bend. Paving the bed would give them a straight run. Gail had already signed the plan.\n\nShe brought the books inside and went back to look. A shallow pool had gathered among the grass stems, short of the door. By the time she’d unpacked three boxes, the water had sunk below the grass, leaving a mark along the edge of the soil. She thought of the other entrance, paved the year before. There, rainwater ran right across the path at the foot of the steps. The caretaker was due to mop away the wet footprints and asked her to leave out a few more paper towels.\n\nThe next morning the contractor came to measure up. Gail asked him to try a full cart. There was enough room along the wall, though he had to slow down at the turn. They redrew the new path along the wall to join the existing paving at the door. The low bed and the gap where the water came in could stay. Gail offered to meet the van next time and help with the turn.\n\nThe next time it rained, Gail steadied the cartons as the cart came round. A child returning books walked by under an umbrella and paused at the door to fold it. In front of his shoes, a thin stream ran past and dipped into the grass.",
-    "storyBodyZh": "“等一下，纸箱提起来。”林芸接住车上最后一箱绘本。图书馆门前有一道水，正从卸货车开过的那片砖上往下跑。林芸以为它会漫到门边，就把箱子抬高了些。水快到门前时，却顺着一道缺口拐进了花地。\n\n这就是下周要填平的花地。每逢捐书日，推车都要从外面绕过去，两箱书叠高了，转弯还得有人扶一下。铺平了就能直着走。林芸已经在图纸上签过字。\n\n她把绘本送进去，又回来看。细草之间积了一洼水，没再往门口走。等她拆完三箱书出来，土边的水印还在，水已经退到草根下面。她想起去年铺过砖的另一个入口。那边的雨水一直跨过台阶下的便道，没地方拐。管理员一会儿要去拖那道脚印，又叫她留几张擦鞋的纸。\n\n第二天施工的人来量地方，林芸请他推一次满车。他沿墙推车试了试。墙边够宽，推车到了门前只得慢一点转弯。他俩让图纸上的新路贴着墙走，在门前接上原来的砖路。低处的花地和进水的缺口都能留着。下次捐书依然得多拐一回，林芸答应去外面接车。\n\n再遇到下雨，林芸扶着纸箱陪车拐进来。一名来还书的孩子撑着伞从旁边过，停在门前把伞收拢。一缕水从他的鞋尖前跑过，又栽进了草里。",
-    "explanation": "Ecosystem services are benefits people receive from ecological processes. In the story, runoff can reach the low bed through an opening. The bed holds some of it long enough to soak into the soil, so less of that flow crosses the path to the door. People returning books benefit from the way the soil and plants help manage stormwater.",
-    "explanationZh": "生态系统服务是人从自然过程获得的好处。故事里，车道来水能通过缺口流入低处。花地先让一部分水停下来，土壤再让水慢慢下渗，门前少了一股横过便道的水。林芸看见的不只是草和花，也有一项让来还书的人受益的雨水调节服务。"
+    "storyBody": "Dad’s new trailer could carry twice as many boxes of apples as the old one. But at the orchard gate the front got around the corner and the back wheel caught in the hedge.\n\nDad drew a long chalk line on the paving beside it. “Clear this row and we can make the turn.”\n\nThe hedge was full of white flowers. I crouched to watch a bee rise out of it and dive straight into an apple blossom.\n\n“Get rid of these flowers and who’s going to help you grow apples next year?”\n\nDad grinned. “Do you know if it lives here?”\n\nActually, I didn’t.\n\nI went to find my aunt. Last spring she’d helped the orchard class try something. Two sets of similar apple blossoms under bags, the same number in each. Two soft brushes, one carrying suitable pollen and one clean. One brush per group. She’d opened the bags, touched each flower lightly and put the bags back.\n\nShe showed me the records. More flowers in the pollen group had started swelling into little apples. “Do you know where the bees come from?” I asked.\n\nShe didn’t either.\n\nI went back for Dad’s chalk. He spread out the plan and drew the curve the wheels needed to follow. We measured twice. Only a short stretch of hedge by the gate was in the way.\n\nI started rubbing out the chalk line with my shoe. Halfway along, my foot ached. “Dad, can I borrow a shoe too?”\n\nDown came his big boot. We rubbed from opposite ends and drew a much shorter line.\n\nOnce those few bushes were moved to the far end of the orchard, Dad drove the empty trailer in. The wheel cleared the gap. He switched off the engine. The rest of the hedge kept humming.",
+    "storyBodyZh": "爸爸刚买了辆拖车，苹果一箱一箱往上摞，一趟能顶从前两趟。可一到果园门口，车头拐过去了，后轮还在树篱底下打转。\n\n他在篱笆边的石板上画了条长长的粉笔线。“等这排篱笆清了，咱们就能拐进来了。”\n\n树篱开着一串串白花。我蹲在旁边看一只蜜蜂，它从篱笆上飞起来，一头扎进了苹果花。\n\n“这些花都清了，明年谁给你结苹果？”\n\n爸爸笑了：“你知道它住在这儿？”\n\n我还真不知道。\n\n我去找姑姑。去年春天，她带果园班的小朋友做了个小试验。两组苹果花开得差不多，朵数一样，全套着袋子。她备了两把软刷子，一把带着合适的花粉，另一把是干净的。每组用一把，打开袋口，每朵轻轻碰一下，再套回去。\n\n姑姑带我去看记录。花粉那组，有更多花底下鼓起了小苹果。我问姑姑：“你知道那些蜜蜂打哪儿来的吗？”\n\n她也不知道。\n\n我回去找爸爸借粉笔。爸爸摊开图纸，把拖车拐弯时轮子得走的那条弧线也画上去。量来量去，真要挪开的，只有门边那一小截。\n\n我拿鞋底去蹭爸爸那条长线。蹭到一半，脚都酸了。“爸，再借我只鞋。”\n\n爸爸把大皮鞋往地上一踩。我俩一人擦一头，最后重新画了道短的。\n\n等门边那几株挪到果园另一头，爸爸把空拖车开进来。轮子过了小豁口。他熄了火，剩下的那截长篱笆还在嗡嗡响。",
+    "explanation": "Ecosystem services are benefits people receive from natural processes. Visiting insects can carry suitable pollen between flowers, helping fruit set and benefiting growers.",
+    "explanationZh": "生态系统服务是人从自然过程中获得的好处。访花昆虫可能在花间传递合适的花粉，帮助果树结实，果农也能从中受益。"
   },
   {
     "id": "0521-tragedy-of-the-commons",
@@ -14210,43 +14218,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Environmental sciences",
     "fieldTitleZh": "环境科学",
     "mode": "concept-fable",
-    "titleZh": "最后一桶还差一截",
-    "summaryZh": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？",
+    "titleZh": "水声停得正好",
+    "summaryZh": "隔壁秦姨下班晚。我在菜地里不看表，光听她打水，就知道差不多该收工了。",
     "storyParagraphsZh": [
-      "秦姨把桶往龙头底下送，里面只响了一声。她又拧了两圈，什么也没有。陈默刚浇完正结瓜的那一畦，壶里还剩一点。他把壶递过去。秦姨掂了掂：“我新栽的那排还得再找点水。”",
-      "菜园六户共用一个雨水箱。连着几天没下雨，约好的送水车每天往箱里补六十升。以前一户八升就够。热起来以后，陈默每次都多打四升。他到得早，水箱开盖时总还有水，便以为其他人够用。秦姨今天出门晚，到了才知道一点也没留住。",
-      "第二天吃午饭，有人在水箱旁把大家这几天写的数念出来。水箱见底前的几天，六户每天各取十二升，一天就是七十二。送进来的只有六十。陈默想起前几天水箱上那条湿印，难怪每天都低一点。他那几棵最怕晒的菜喝到了水，晚上有没有水留给秦姨，却得看大家一共取走了多少。",
-      "他们约好试一周。一户一天先取九升，需要多拿的提前跟其他人说，谁用完都在白板上记一笔。陈默还想浇匀两畦，水壶提到走道上才决定把剩下的一点留给刚结瓜的几棵。每天送来六十，六户照约定总共取五十四。白板上的余水开始往回涨。",
-      "星期五，秦姨下班来得还是最晚。陈默正收软管，从边上听见水敲着她的空桶，声音一点点往上走。"
+      "秦姨的壶是铁皮的，空壶接水，头几下咚咚响。等水快满的时候，我听着，简直像有人在吹口琴。",
+      "有一天我蹲在番茄架底下，听见咚的一声，没了。",
+      "秦姨把龙头来回拧了两圈，转头问我：“还有水没？”我把自己的壶递过去。她提起来晃了晃：“我那些小苗，光这点哪够呀。”",
+      "我们六家菜地隔着篱笆，共用一个雨水箱。连着不下雨，每天有车来补六十升水。天凉时，一家八升也够。最近热得番茄都打蔫儿，我每回都拿十二升的壶灌得满满的。",
+      "“留点儿啊。”秦姨碰见我时总这么说。每天我来得早，打完一壶，箱里总还有好大一截。那截水一天比一天浅，我倒是没在意。",
+      "第二天，大家把这几天打水的数往白板上一写，我才看清楚。水箱见底前那几天，六家谁也没少打，一家一满壶，一天七十二升。送水车送来六十，剩下的十二升，天天得从老底子里掏。",
+      "我们给每家壶身上都画了道九升的线。每家每天先打到这条线，写到白板上。先试一星期，谁家实在不够，提前说一声，六家一起商量剩下的怎么分。",
+      "轮到我，小番茄还在太阳底下晃。我看看水壶，水刚碰着线，把龙头拧上了。",
+      "接下来每天，白板上六个九，加起来五十四。到星期天，箱子上的水位也往上爬了一截。秦姨又来得最晚。",
+      "咚，咚，水声越来越细。我蹲在番茄架后面，心里默数，快到那把口琴该响的时候，水声停了。",
+      "“九升！”我冲隔壁喊。",
+      "秦姨提着壶，从篱笆那头探出个脑袋：“你偷看啦？”"
     ],
     "overallZh": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？",
     "conceptNameZh": "公地悲剧",
     "explanationParagraphsZh": [
-      "公地悲剧描述一种风险：一个人的额外取用给自己带来直接好处，但资源减少的代价由大家承担。水箱每天补六十升，六户各取十二升便会取走七十二升，旧存量每天少十二升。后来大家照约定各用九升，一天总共五十四升，才留下六升。公开记录和为例外留出口能帮助共享者把规则用起来。"
+      "公地悲剧描述一种风险。多打的水立刻浇到了自家的菜，存水减少的代价却由大家承担。六户一起约定取水量，才把总数降到每天补水量以下。"
     ],
     "moduleZh": {
-      "intro": "每户多拿的一点合起来，比共享水箱一天补进来的还多。",
-      "diagramTitle": "一桶水是怎么见底的",
+      "intro": "为什么天天有人送水，秦姨的壶却空了？",
+      "diagramTitle": "水箱的一天",
       "diagramSteps": [
-        "看补进来的量",
-        "把个人用量加起来",
-        "看谁承受亏空",
-        "约定可观察的做法",
-        "用实际结果再算"
+        "补进来",
+        "各取十二",
+        "各取九"
       ],
       "diagramStepNotes": [
-        "菜园每天收到六十升补水。",
-        "六户各拿十二升，共七十二升。",
-        "存水每天少十二升，来得晚的人可能接不到。",
-        "每户先用九升，额外取用先问，实用量写在白板。",
-        "照约定总共取五十四升，每天能留下六升。"
+        "不下雨的这几天，每天送来六十升。",
+        "共取七十二升，每天还要动用十二升存水。",
+        "共取五十四升，每天能存下六升。"
       ],
       "mapping": [
-        "多出的四升 → 先得到好处的是自己的菜。",
-        "余水每天少十二升 → 晚来者先看到大家要承担的后果。"
+        "补进来 → 不下雨的这几天，每天送来六十升。",
+        "各取九 → 共取五十四升，每天能存下六升。"
       ],
-      "boundary": "水源会变化，不同菜地也可能需要不同用量。固定上限能不能用，取决于实际补水、取用和参与者愿不愿继续遵守。共同使用有多种可行的治理方式。",
-      "reflection": "几户人共用一个水池，冬天水位上涨，夏天总有人回家前把自己的桶装满。怎样看它是否正在见底，什么约定适合先试？"
+      "boundary": "补水量、各家需要和实际执行都会影响结果。共同使用的资源可以有多种管理办法。",
+      "reflection": "若有一家多取三升，其余五家仍各用九升，这一天还剩多少新水？"
     },
     "referencesZh": [
       {
@@ -14262,43 +14273,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持公共池资源存在成功与失败的多种治理方式，因此共用不等于无规则开放取用，过度使用也并非不可避免。"
       }
     ],
-    "title": "The Last Bucket Comes Up Short",
-    "summary": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?",
+    "title": "Right on Cue",
+    "summary": "My neighbor June gets home late. In the garden I never need a watch. When I hear her filling her can, it’s almost time to go.",
     "storyParagraphs": [
-      "Nora pushed her bucket under the tap. Something dripped once. She turned it twice more and nothing came out. Matt had just watered the plants that were setting fruit and had a little left in his can. He handed it to her. Nora lifted it to feel the weight. “I’ll still need to find more for that new row.”",
-      "Six plots shared a rainwater tank. It hadn’t rained for days, and they’d arranged for a delivery to top up the tank by sixty litres a day. Eight litres per plot used to be enough. In the heat Matt had been taking an extra four each time. He came early and there was always water when he opened the lid. He’d assumed there was enough for everyone else. Nora came late today and found there was none to draw.",
-      "At lunchtime the next day, someone read out the numbers people had written by the tank. In the days before Nora found the tank empty, all six plots had taken twelve litres apiece: seventy-two a day, with only sixty coming in. Matt remembered the damp mark on the side of the tank, lower each day. The extra water had reached his sunniest plants. What was left by evening for Nora depended on what everyone had taken from the tank by then.",
-      "They agreed to try a week at nine litres a plot, to ask before taking extra and to write down what they actually used. Matt wanted to water both beds evenly. He stopped on the path and saved the last bit for the plants just setting fruit. The delivery brought sixty each day and the six plots stuck to fifty-four altogether. The amount left on the board started to climb again.",
-      "On Friday Nora still came last, after work. Matt was coiling the hose nearby. He heard water hitting her empty bucket, the sound rising as it filled."
+      "June’s watering can is tin. Water hits the empty bottom with a deep bong, bong. Near the top it sounds to me like somebody playing the harmonica.",
+      "One afternoon, down among the tomatoes, I heard one bong. Silence.",
+      "June tried the tap twice. “Got any water left?” I passed her my can. She gave it a shake. “That won’t do for my seedlings.”",
+      "Six families garden along the fence. One shared rain tank. During the dry spell a truck brought us sixty liters a day. Eight liters per family used to be enough. Now it was hot enough to make my tomatoes droop. I filled my twelve-liter can to the brim every time.",
+      "“Save me some,” June always said. I came early every day. Plenty left after my one can. I hadn’t paid much attention to the waterline edging down day by day.",
+      "Next day we wrote our amounts on a board. In the days before the tank ran dry, every family had been taking a full can. Seventy-two liters a day. Sixty from the truck. The other twelve came out of what we’d saved up, day after day.",
+      "We marked every can at nine liters. One fill to the mark each day, put it on the board. Try for a week. Anyone needing more could ask ahead. All six families would decide how to share what was left.",
+      "My turn. The little tomatoes hung in the sun. I shut off the tap just as the water touched the line.",
+      "Each day six nines on the board made fifty-four. By Sunday the water level in the tank had climbed a little. June came last again.",
+      "Bong, bong. Up went the note. I counted to myself behind the tomato vines. Just before it reached harmonica pitch the water stopped.",
+      "“Nine liters!” I called.",
+      "June’s head popped up over the fence. “Were you peeking?”"
     ],
     "overall": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?",
     "conceptName": "Tragedy of the commons",
     "explanationParagraphs": [
-      "The tragedy of the commons is a risk when each person gets the immediate benefit of taking more and the loss of the shared stock is spread across users. The garden receives 60 litres a day. Six plots taking 12 each draw 72, depleting stored water by 12 a day. When the gardeners actually follow the nine-litre agreement, they take 54 and leave six litres to carry over. A shared record and a way to ask for exceptions help put the agreement into practice."
+      "The tragedy of the commons describes a risk. Extra water helps one gardener’s plants immediately while everyone shares the cost of drawing down the tank. An agreement brings total use below daily supply."
     ],
     "module": {
-      "intro": "Six small increases in use add up to more than the shared tank receives each day.",
-      "diagramTitle": "How the shared tank ran low",
+      "intro": "How can the truck come every day and still leave June’s can empty?",
+      "diagramTitle": "One day at the tank",
       "diagramSteps": [
-        "Check what comes in",
-        "Add up individual use",
-        "See who bears the depletion",
-        "Agree on a checkable rule",
-        "Recalculate from actual use"
+        "In",
+        "Twelve each",
+        "Nine each"
       ],
       "diagramStepNotes": [
-        "The tank receives sixty litres a day.",
-        "Six plots taking twelve litres each draw seventy-two.",
-        "The tank loses twelve litres a day. Later users may get nothing.",
-        "Each plot takes nine litres, asks about extra use and records what it took.",
-        "While the gardeners stick to fifty-four litres, six litres carry over each day."
+        "Sixty liters arrive daily during the dry spell.",
+        "Six households take seventy-two liters. Twelve come out of reserves.",
+        "Together they take fifty-four. Six can go into reserve."
       ],
       "mapping": [
-        "The extra four litres immediately benefit the person who takes them.",
-        "Losing twelve litres of stock a day first becomes obvious to the people arriving late."
+        "In → Sixty liters arrive daily during the dry spell.",
+        "Nine each → Together they take fifty-four. Six can go into reserve."
       ],
-      "boundary": "Supplies can change and plots can have different needs. Whether a fixed limit works depends on actual inflow, use and continued participation. Groups can govern shared resources in several ways.",
-      "reflection": "Several households share a pool of rainwater. The level rises in winter, but through summer people fill their containers before leaving. How would you see whether supplies are dwindling, and what agreement would you try first?"
+      "boundary": "Supply, needs and actual use can change. Shared resources can be managed in many ways.",
+      "reflection": "If one family took three extra liters and the other five stayed at nine, how much of that day’s delivery would remain?"
     },
     "references": [
       {
@@ -14329,10 +14343,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Nora pushed her bucket under the tap. Something dripped once. She turned it twice more and nothing came out. Matt had just watered the plants that were setting fruit and had a little left in his can. He handed it to her. Nora lifted it to feel the weight. “I’ll still need to find more for that new row.”\n\nSix plots shared a rainwater tank. It hadn’t rained for days, and they’d arranged for a delivery to top up the tank by sixty litres a day. Eight litres per plot used to be enough. In the heat Matt had been taking an extra four each time. He came early and there was always water when he opened the lid. He’d assumed there was enough for everyone else. Nora came late today and found there was none to draw.\n\nAt lunchtime the next day, someone read out the numbers people had written by the tank. In the days before Nora found the tank empty, all six plots had taken twelve litres apiece: seventy-two a day, with only sixty coming in. Matt remembered the damp mark on the side of the tank, lower each day. The extra water had reached his sunniest plants. What was left by evening for Nora depended on what everyone had taken from the tank by then.\n\nThey agreed to try a week at nine litres a plot, to ask before taking extra and to write down what they actually used. Matt wanted to water both beds evenly. He stopped on the path and saved the last bit for the plants just setting fruit. The delivery brought sixty each day and the six plots stuck to fifty-four altogether. The amount left on the board started to climb again.\n\nOn Friday Nora still came last, after work. Matt was coiling the hose nearby. He heard water hitting her empty bucket, the sound rising as it filled.",
-    "storyBodyZh": "秦姨把桶往龙头底下送，里面只响了一声。她又拧了两圈，什么也没有。陈默刚浇完正结瓜的那一畦，壶里还剩一点。他把壶递过去。秦姨掂了掂：“我新栽的那排还得再找点水。”\n\n菜园六户共用一个雨水箱。连着几天没下雨，约好的送水车每天往箱里补六十升。以前一户八升就够。热起来以后，陈默每次都多打四升。他到得早，水箱开盖时总还有水，便以为其他人够用。秦姨今天出门晚，到了才知道一点也没留住。\n\n第二天吃午饭，有人在水箱旁把大家这几天写的数念出来。水箱见底前的几天，六户每天各取十二升，一天就是七十二。送进来的只有六十。陈默想起前几天水箱上那条湿印，难怪每天都低一点。他那几棵最怕晒的菜喝到了水，晚上有没有水留给秦姨，却得看大家一共取走了多少。\n\n他们约好试一周。一户一天先取九升，需要多拿的提前跟其他人说，谁用完都在白板上记一笔。陈默还想浇匀两畦，水壶提到走道上才决定把剩下的一点留给刚结瓜的几棵。每天送来六十，六户照约定总共取五十四。白板上的余水开始往回涨。\n\n星期五，秦姨下班来得还是最晚。陈默正收软管，从边上听见水敲着她的空桶，声音一点点往上走。",
-    "explanation": "The tragedy of the commons is a risk when each person gets the immediate benefit of taking more and the loss of the shared stock is spread across users. The garden receives 60 litres a day. Six plots taking 12 each draw 72, depleting stored water by 12 a day. When the gardeners actually follow the nine-litre agreement, they take 54 and leave six litres to carry over. A shared record and a way to ask for exceptions help put the agreement into practice.",
-    "explanationZh": "公地悲剧描述一种风险：一个人的额外取用给自己带来直接好处，但资源减少的代价由大家承担。水箱每天补六十升，六户各取十二升便会取走七十二升，旧存量每天少十二升。后来大家照约定各用九升，一天总共五十四升，才留下六升。公开记录和为例外留出口能帮助共享者把规则用起来。"
+    "storyBody": "June’s watering can is tin. Water hits the empty bottom with a deep bong, bong. Near the top it sounds to me like somebody playing the harmonica.\n\nOne afternoon, down among the tomatoes, I heard one bong. Silence.\n\nJune tried the tap twice. “Got any water left?” I passed her my can. She gave it a shake. “That won’t do for my seedlings.”\n\nSix families garden along the fence. One shared rain tank. During the dry spell a truck brought us sixty liters a day. Eight liters per family used to be enough. Now it was hot enough to make my tomatoes droop. I filled my twelve-liter can to the brim every time.\n\n“Save me some,” June always said. I came early every day. Plenty left after my one can. I hadn’t paid much attention to the waterline edging down day by day.\n\nNext day we wrote our amounts on a board. In the days before the tank ran dry, every family had been taking a full can. Seventy-two liters a day. Sixty from the truck. The other twelve came out of what we’d saved up, day after day.\n\nWe marked every can at nine liters. One fill to the mark each day, put it on the board. Try for a week. Anyone needing more could ask ahead. All six families would decide how to share what was left.\n\nMy turn. The little tomatoes hung in the sun. I shut off the tap just as the water touched the line.\n\nEach day six nines on the board made fifty-four. By Sunday the water level in the tank had climbed a little. June came last again.\n\nBong, bong. Up went the note. I counted to myself behind the tomato vines. Just before it reached harmonica pitch the water stopped.\n\n“Nine liters!” I called.\n\nJune’s head popped up over the fence. “Were you peeking?”",
+    "storyBodyZh": "秦姨的壶是铁皮的，空壶接水，头几下咚咚响。等水快满的时候，我听着，简直像有人在吹口琴。\n\n有一天我蹲在番茄架底下，听见咚的一声，没了。\n\n秦姨把龙头来回拧了两圈，转头问我：“还有水没？”我把自己的壶递过去。她提起来晃了晃：“我那些小苗，光这点哪够呀。”\n\n我们六家菜地隔着篱笆，共用一个雨水箱。连着不下雨，每天有车来补六十升水。天凉时，一家八升也够。最近热得番茄都打蔫儿，我每回都拿十二升的壶灌得满满的。\n\n“留点儿啊。”秦姨碰见我时总这么说。每天我来得早，打完一壶，箱里总还有好大一截。那截水一天比一天浅，我倒是没在意。\n\n第二天，大家把这几天打水的数往白板上一写，我才看清楚。水箱见底前那几天，六家谁也没少打，一家一满壶，一天七十二升。送水车送来六十，剩下的十二升，天天得从老底子里掏。\n\n我们给每家壶身上都画了道九升的线。每家每天先打到这条线，写到白板上。先试一星期，谁家实在不够，提前说一声，六家一起商量剩下的怎么分。\n\n轮到我，小番茄还在太阳底下晃。我看看水壶，水刚碰着线，把龙头拧上了。\n\n接下来每天，白板上六个九，加起来五十四。到星期天，箱子上的水位也往上爬了一截。秦姨又来得最晚。\n\n咚，咚，水声越来越细。我蹲在番茄架后面，心里默数，快到那把口琴该响的时候，水声停了。\n\n“九升！”我冲隔壁喊。\n\n秦姨提着壶，从篱笆那头探出个脑袋：“你偷看啦？”",
+    "explanation": "The tragedy of the commons describes a risk. Extra water helps one gardener’s plants immediately while everyone shares the cost of drawing down the tank. An agreement brings total use below daily supply.",
+    "explanationZh": "公地悲剧描述一种风险。多打的水立刻浇到了自家的菜，存水减少的代价却由大家承担。六户一起约定取水量，才把总数降到每天补水量以下。"
   },
   {
     "id": "0521-ecological-resilience",
@@ -14342,43 +14356,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Environmental sciences",
     "fieldTitleZh": "环境科学",
     "mode": "mechanism-explainer",
-    "titleZh": "绳子两边的草地",
-    "summaryZh": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？",
+    "titleZh": "你说春天就能拆的",
+    "summaryZh": "春天到了，我抱着排球来找姐姐。她把一根白绳卷回胳膊上，转头就走。",
     "storyParagraphsZh": [
-      "“这边也能踩了吗？”女孩抱着排球问。秦蓉刚把靠墙那块草地上的绳子收好。隔着石板路，另一条绳子还挂着，底下却露着土。女孩看了看日程表：“我们等了一个冬天了。”",
-      "去年秋天，两个班取球都抄近路。靠墙这块被踩薄了，还能看见一片压倒的草。另一块常有人站着等，后来只剩几簇。学校让两边同时歇着，取球改走石板路。停用后，秦蓉在两处最薄的地方都补过草种。她原以为春天就能一起拉下绳子。",
-      "星期二下午，她在门廊等雨小一些。靠墙那边，大部分雨水顺着草根渗进土里，流到石板边的只有几滴。另一边，水提着泥顺两道浅沟往下跑。天晴后，秦蓉在石阶边扫起一小堆泥，里面还有没扎根的草苗。每次雨过去，白绳里面最秃的地方又多露出一点。",
-      "管理员没让她整块再撒一次。他们先在一角补回流失的表土，用能透水的垫子护住松土，再补草。整个春季训练只有靠墙的一块能用，两个班得轮着上。几场雨后，垫子边已经钻了一圈草，旁边没护住的一片还留着两道细沟。管理员叫秦蓉等新草再长一阵，先别把试的那一角算进场地。",
-      "又到取球的时候，女孩沿石板路跑过去。她路过白绳，瞥见里面一点绿，把已经抬起来要跨绳的脚收了回去。"
+      "“那边那条呢？”",
+      "姐姐走得好快。我抱着球去追她，提醒她，开学时候说好了，草长回来就能拆绳。两个班不用再挤一块场地。",
+      "“你说春天就能拆的。我们等了一个冬天！”",
+      "她往旁边一让，给我腾出走廊底下那块干地方。啪，啪，两颗大雨点落到我刚才站的地方。",
+      "去年秋天，我们取球都从草地上抄近路。墙边那块踩得扁扁的，草根倒还连成片，石板路对面那块，还常有人站着等，快踩成光板了。后来两边一起围上白绳，谁也没再踩。姐姐跟管理员还两边都补过草种。",
+      "等到这场雨下来，我才看清两块地差在哪儿。",
+      "墙脚下，草已经长回一大片。水大半钻进草根底下去了。另一边，泥水顺着两道浅沟往下跑。雨一小，我从台阶边捡起几棵草苗，细根上还沾着泥。下一场雨一来，原先长苗的地方，土就露得更多了。",
+      "管理员和姐姐在那块地的一角补回一小片土，撒上草种，又铺了张能透水的垫子护着。几场雨过去，垫子边上齐齐地冒出一圈绿，旁边两道沟还光着。“是垫子的功劳？”我问。姐姐摇摇头：“土也补了，种子也撒了，哪分得清。”",
+      "这学期两个班还得轮流用墙边那块地。我们班的球又飞出去了，我一脚跨到白绳上方，低头看见那一圈刚冒头的绿。",
+      "我把脚缩回来，冲姐姐喊：“帮我占住场子！”",
+      "我沿着石板路跑了好大一圈，捡起排球，抱着它原路跑回来。"
     ],
     "overallZh": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？",
     "conceptNameZh": "生态韧性与临界点",
     "explanationParagraphsZh": [
-      "生态韧性关心一个生态系统受扰动后能保住多少维持自身的结构、功能和关系。踩踏停止后，仍有草根和表土的一块可以补上缺口。更秃的一块下雨就丢泥，草苗难留下，下一场雨又更容易冲走裸露的土。这种相互加强的过程可以让系统难以回到原状。故事中的小试验只显示局部开始改变，还不足以辨认一个精确临界点。"
+      "生态韧性关心受扰动后能保住多少维持自身的结构和功能。草根、表土留得住，草地有机会恢复。土越裸露，雨越容易冲走土和幼苗，留下更多裸地。这样的循环可能让恢复变难。"
     ],
     "moduleZh": {
-      "intro": "草地能不能再长满，要看停用以后还有哪些条件能让新草留下来。",
-      "diagramTitle": "停踩之后的两块草地",
+      "intro": "停踩和补种都做了，为什么只拆一根绳？",
+      "diagramTitle": "两种雨后景象",
       "diagramSteps": [
-        "撤掉同一个外部压力",
-        "看一开始还保留什么",
-        "跟着一场雨看两边",
-        "先改变反馈的一环",
-        "分清早期变化和恢复"
+        "墙边",
+        "对面",
+        "护住一角"
       ],
       "diagramStepNotes": [
-        "学校让两边同时休息，取球改走石板路。",
-        "一处草变薄但根还在，另一处大半是裸土。",
-        "一块能护土，另一块露土让雨水带走泥和草苗。",
-        "小角补表土并护住松土，再给草一个扎根机会。",
-        "几场雨后小角出现新草，别处的沟还在。"
+        "还留着成片草根。雨水渗下，草慢慢长回。",
+        "土和幼苗反复被冲走，新草不易扎下根。",
+        "透水的垫子护住松土，边缘已有一圈新草。"
       ],
       "mapping": [
-        "草根和表土仍在 → 停踩以后可继续支持新草。",
-        "冲走的泥和苗 → 少草使下一次更容易流失。"
+        "墙边 → 还留着成片草根。雨水渗下，草慢慢长回。",
+        "护住一角 → 透水的垫子护住松土，边缘已有一圈新草。"
       ],
-      "boundary": "真实地点的反应还受土质、坡度、天气和更新来源影响。两块地的一次比较不能独自证明一定跨过了临界点、不能复原或已全部恢复。",
-      "reflection": "海滨步道改线后，两处沙丘都不用再承受踩踏，只有一处很快长回了草。接下来会看什么，怎样小范围验证？"
+      "boundary": "局部变化无法证明已跨过精确临界点，也不能说明全场已恢复。土质、坡度和天气都可能影响结果。",
+      "reflection": "想知道垫子边的草能不能留住，后续几场雨后要看什么？"
     },
     "referencesZh": [
       {
@@ -14394,43 +14410,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持扰动中维持核心功能、结构、身份和反馈，以及多状态、吸引域与阈值等概念；同时支持不能仅凭短期未恢复认定精确不可逆临界点。"
       }
     ],
-    "title": "The Lawn on Either Side of the Rope",
-    "summary": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?",
+    "title": "You Said We’d Take It Down in Spring",
+    "summary": "Spring at last. Volleyball under my arm, I went looking for my sister. She wound one white rope around her elbow and walked away.",
     "storyParagraphs": [
-      "“Can we step on this side too?” a girl asked, hugging a volleyball. Ruth had just taken up the rope around the lawn by the wall. Across the paved path the other rope was still up, with bare soil showing beneath it. The girl looked at the practice schedule. “We waited all winter.”",
-      "Last autumn both classes had cut across the lawns to fetch balls. The patch by the wall had thinned, but there was still a mat of flattened grass. Pupils often stood waiting on the other patch, until it had only a few tufts left. The school rested both at the same time and sent everyone along the paved path. After closing them, Ruth added seed to the thinnest areas on both sides. She’d expected to take down both ropes in spring.",
-      "On Tuesday afternoon she waited on the porch for the rain to ease. On the wall side the water soaked in around the grass roots. Only a few drops reached the paving. Across the path, two shallow channels carried muddy water downhill. Later Ruth swept up a little heap of mud by the steps and found tiny grass seedlings in it, without a foothold. After every rain, the barest bit inside the white rope seemed a little bigger.",
-      "The caretaker asked her to hold off on reseeding the whole patch. In one corner they replaced the lost topsoil, covered the loose ground with a mat that let water through and sowed more grass. Only the lawn by the wall was open for spring practice, so the classes had to take turns. After a few rains, a fringe of grass had come up by the mat. Two little channels still marked the untreated ground beside it. The caretaker wanted to give the new grass time before adding the trial corner to the playing area.",
-      "When it was time to fetch the balls again, the girl ran down the paved path. As she passed the white rope she caught sight of a little green inside. She drew back the foot she’d raised to step over."
+      "“What about the other one?”",
+      "I ran after my sister, clutching the ball. We’d agreed the ropes could come down when the grass grew back. Two classes wouldn’t have to share one patch of lawn anymore.",
+      "“You said spring! We’ve waited all winter!”",
+      "She stepped aside to make room for me under the porch. Two fat drops of rain hit the spot where I’d stood.",
+      "Last fall we’d cut across both lawns to fetch our balls. By the wall we’d flattened the grass but the roots still held together. Across the stone path we’d stood around waiting for turns too. Nearly bare. Both lawns got roped off. We’d stayed away. My sister and the groundskeeper had scattered seed on both.",
+      "Now the rain was showing me the difference.",
+      "By the wall the grass had filled in. Most of the rain soaked in around the roots. Across the path muddy water ran downhill in two little grooves. When the rain eased I picked up a few seedlings by the steps. Mud still clung to their tiny roots. The next rain left even more ground bare where they’d been.",
+      "In one corner my sister and the groundskeeper replaced some soil, sowed grass and covered the spot with a mat that let rain through. A few showers later a fringe of green came up along the mat. The grooves beside it were still bare. “Was it the mat?” I asked. “Hard to tell,” my sister said. “New soil and seeds too.”",
+      "We still took turns on the lawn by the wall. Our ball flew out again. I had one foot up over the rope when I looked down and saw that green fringe.",
+      "I pulled my foot back. “Save our spot!”",
+      "I ran the long way around on the stone path, scooped up my ball and carried it back the same way."
     ],
     "overall": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?",
     "conceptName": "Ecological resilience and tipping points",
     "explanationParagraphs": [
-      "Ecological resilience concerns how much disturbance a system can absorb while keeping the structures, functions and relationships that sustain it. Once trampling stops, the patch with grass roots and topsoil can fill in. On the barer patch, rain carries away soil and seedlings, leaving more exposed ground for the next storm to erode. This feedback can make a return to the former state harder. The corner trial shows an early local change. It cannot locate a precise tipping point."
+      "Ecological resilience concerns how much of the structure and function sustaining a system survives disturbance. Roots and soil help grass recover. More bare soil can mean more soil and seedlings wash away, leaving even more ground bare. That cycle can hinder recovery."
     ],
     "module": {
-      "intro": "Whether the grass can fill in again depends on which conditions for regrowth remain after the trampling stops.",
-      "diagramTitle": "Two lawns after the foot traffic stops",
+      "intro": "Why remove just one rope after resting and reseeding both lawns?",
+      "diagramTitle": "Two views after rain",
       "diagramSteps": [
-        "Remove the same pressure",
-        "Compare what each patch retains",
-        "Follow a rainstorm on both sides",
-        "Change one part of the feedback",
-        "Distinguish an early response from recovery"
+        "By the wall",
+        "Across the path",
+        "One protected corner"
       ],
       "diagramStepNotes": [
-        "The school rests both lawns and sends pupils along the paving.",
-        "Roots remain on one patch, while the other is mostly bare.",
-        "One patch holds soil in place. The other loses soil and seedlings in runoff.",
-        "They replace and protect the topsoil in one corner before sowing again.",
-        "New grass appears by the mat while channels remain on the untreated ground."
+        "Roots remained. Rain soaked in. Grass returned.",
+        "Repeated loss of soil and seedlings made establishment harder.",
+        "A permeable mat held loose soil. A fringe of green appeared."
       ],
       "mapping": [
-        "Remaining roots and topsoil can support regrowth once trampling stops.",
-        "Washed-off soil and seedlings show how sparse cover can leave the patch more exposed next time."
+        "By the wall → Roots remained. Rain soaked in. Grass returned.",
+        "One protected corner → A permeable mat held loose soil. A fringe of green appeared."
       ],
-      "boundary": "Responses also depend on soil, slope, weather and sources of regrowth. A comparison of two patches cannot by itself prove a threshold was crossed, recovery impossible or recovery complete.",
-      "reflection": "Foot traffic is diverted away from two dunes, but grass returns quickly to only one. What would you look for next, and what small comparison could help test your explanation?"
+      "boundary": "Local changes cannot establish a precise tipping point or prove full recovery. Soil, slope and weather can all affect results.",
+      "reflection": "What would you look for after more rain to see whether the new grass holds on?"
     },
     "references": [
       {
@@ -14461,10 +14479,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "“Can we step on this side too?” a girl asked, hugging a volleyball. Ruth had just taken up the rope around the lawn by the wall. Across the paved path the other rope was still up, with bare soil showing beneath it. The girl looked at the practice schedule. “We waited all winter.”\n\nLast autumn both classes had cut across the lawns to fetch balls. The patch by the wall had thinned, but there was still a mat of flattened grass. Pupils often stood waiting on the other patch, until it had only a few tufts left. The school rested both at the same time and sent everyone along the paved path. After closing them, Ruth added seed to the thinnest areas on both sides. She’d expected to take down both ropes in spring.\n\nOn Tuesday afternoon she waited on the porch for the rain to ease. On the wall side the water soaked in around the grass roots. Only a few drops reached the paving. Across the path, two shallow channels carried muddy water downhill. Later Ruth swept up a little heap of mud by the steps and found tiny grass seedlings in it, without a foothold. After every rain, the barest bit inside the white rope seemed a little bigger.\n\nThe caretaker asked her to hold off on reseeding the whole patch. In one corner they replaced the lost topsoil, covered the loose ground with a mat that let water through and sowed more grass. Only the lawn by the wall was open for spring practice, so the classes had to take turns. After a few rains, a fringe of grass had come up by the mat. Two little channels still marked the untreated ground beside it. The caretaker wanted to give the new grass time before adding the trial corner to the playing area.\n\nWhen it was time to fetch the balls again, the girl ran down the paved path. As she passed the white rope she caught sight of a little green inside. She drew back the foot she’d raised to step over.",
-    "storyBodyZh": "“这边也能踩了吗？”女孩抱着排球问。秦蓉刚把靠墙那块草地上的绳子收好。隔着石板路，另一条绳子还挂着，底下却露着土。女孩看了看日程表：“我们等了一个冬天了。”\n\n去年秋天，两个班取球都抄近路。靠墙这块被踩薄了，还能看见一片压倒的草。另一块常有人站着等，后来只剩几簇。学校让两边同时歇着，取球改走石板路。停用后，秦蓉在两处最薄的地方都补过草种。她原以为春天就能一起拉下绳子。\n\n星期二下午，她在门廊等雨小一些。靠墙那边，大部分雨水顺着草根渗进土里，流到石板边的只有几滴。另一边，水提着泥顺两道浅沟往下跑。天晴后，秦蓉在石阶边扫起一小堆泥，里面还有没扎根的草苗。每次雨过去，白绳里面最秃的地方又多露出一点。\n\n管理员没让她整块再撒一次。他们先在一角补回流失的表土，用能透水的垫子护住松土，再补草。整个春季训练只有靠墙的一块能用，两个班得轮着上。几场雨后，垫子边已经钻了一圈草，旁边没护住的一片还留着两道细沟。管理员叫秦蓉等新草再长一阵，先别把试的那一角算进场地。\n\n又到取球的时候，女孩沿石板路跑过去。她路过白绳，瞥见里面一点绿，把已经抬起来要跨绳的脚收了回去。",
-    "explanation": "Ecological resilience concerns how much disturbance a system can absorb while keeping the structures, functions and relationships that sustain it. Once trampling stops, the patch with grass roots and topsoil can fill in. On the barer patch, rain carries away soil and seedlings, leaving more exposed ground for the next storm to erode. This feedback can make a return to the former state harder. The corner trial shows an early local change. It cannot locate a precise tipping point.",
-    "explanationZh": "生态韧性关心一个生态系统受扰动后能保住多少维持自身的结构、功能和关系。踩踏停止后，仍有草根和表土的一块可以补上缺口。更秃的一块下雨就丢泥，草苗难留下，下一场雨又更容易冲走裸露的土。这种相互加强的过程可以让系统难以回到原状。故事中的小试验只显示局部开始改变，还不足以辨认一个精确临界点。"
+    "storyBody": "“What about the other one?”\n\nI ran after my sister, clutching the ball. We’d agreed the ropes could come down when the grass grew back. Two classes wouldn’t have to share one patch of lawn anymore.\n\n“You said spring! We’ve waited all winter!”\n\nShe stepped aside to make room for me under the porch. Two fat drops of rain hit the spot where I’d stood.\n\nLast fall we’d cut across both lawns to fetch our balls. By the wall we’d flattened the grass but the roots still held together. Across the stone path we’d stood around waiting for turns too. Nearly bare. Both lawns got roped off. We’d stayed away. My sister and the groundskeeper had scattered seed on both.\n\nNow the rain was showing me the difference.\n\nBy the wall the grass had filled in. Most of the rain soaked in around the roots. Across the path muddy water ran downhill in two little grooves. When the rain eased I picked up a few seedlings by the steps. Mud still clung to their tiny roots. The next rain left even more ground bare where they’d been.\n\nIn one corner my sister and the groundskeeper replaced some soil, sowed grass and covered the spot with a mat that let rain through. A few showers later a fringe of green came up along the mat. The grooves beside it were still bare. “Was it the mat?” I asked. “Hard to tell,” my sister said. “New soil and seeds too.”\n\nWe still took turns on the lawn by the wall. Our ball flew out again. I had one foot up over the rope when I looked down and saw that green fringe.\n\nI pulled my foot back. “Save our spot!”\n\nI ran the long way around on the stone path, scooped up my ball and carried it back the same way.",
+    "storyBodyZh": "“那边那条呢？”\n\n姐姐走得好快。我抱着球去追她，提醒她，开学时候说好了，草长回来就能拆绳。两个班不用再挤一块场地。\n\n“你说春天就能拆的。我们等了一个冬天！”\n\n她往旁边一让，给我腾出走廊底下那块干地方。啪，啪，两颗大雨点落到我刚才站的地方。\n\n去年秋天，我们取球都从草地上抄近路。墙边那块踩得扁扁的，草根倒还连成片，石板路对面那块，还常有人站着等，快踩成光板了。后来两边一起围上白绳，谁也没再踩。姐姐跟管理员还两边都补过草种。\n\n等到这场雨下来，我才看清两块地差在哪儿。\n\n墙脚下，草已经长回一大片。水大半钻进草根底下去了。另一边，泥水顺着两道浅沟往下跑。雨一小，我从台阶边捡起几棵草苗，细根上还沾着泥。下一场雨一来，原先长苗的地方，土就露得更多了。\n\n管理员和姐姐在那块地的一角补回一小片土，撒上草种，又铺了张能透水的垫子护着。几场雨过去，垫子边上齐齐地冒出一圈绿，旁边两道沟还光着。“是垫子的功劳？”我问。姐姐摇摇头：“土也补了，种子也撒了，哪分得清。”\n\n这学期两个班还得轮流用墙边那块地。我们班的球又飞出去了，我一脚跨到白绳上方，低头看见那一圈刚冒头的绿。\n\n我把脚缩回来，冲姐姐喊：“帮我占住场子！”\n\n我沿着石板路跑了好大一圈，捡起排球，抱着它原路跑回来。",
+    "explanation": "Ecological resilience concerns how much of the structure and function sustaining a system survives disturbance. Roots and soil help grass recover. More bare soil can mean more soil and seedlings wash away, leaving even more ground bare. That cycle can hinder recovery.",
+    "explanationZh": "生态韧性关心受扰动后能保住多少维持自身的结构和功能。草根、表土留得住，草地有机会恢复。土越裸露，雨越容易冲走土和幼苗，留下更多裸地。这样的循环可能让恢复变难。"
   },
   {
     "id": "0522-carrying-capacity",
@@ -14474,42 +14492,48 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Natural environments and wildlife",
     "fieldTitleZh": "自然环境与野生生物",
     "mode": "mechanism-explainer",
-    "titleZh": "九十只的牌子",
-    "summaryZh": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？",
+    "titleZh": "我不肯盖那个章",
+    "summaryZh": "观鸟台上，接连三个星期天都有人数到九十只左右。今天刚好九十，我却把那张写着九十的牌子翻了个身。",
     "storyParagraphsZh": [
-      "观鸟台的牌子刚送来，蓝墨水还蹭手。唐沐把它立到栏杆边。最上面一行写着「芦湾能养活九十只水鸟」。过去三个星期日，志愿者数到的都是九十只上下。她和老师说好了，下周让孩子们用手里的计数器验一验。",
-      "同事老周举着本子从桥边回来。「今天也是九十上下。不过十来只从浅滩飞出去了，我在桥头又见一群从外面飞进来。」他把两拨鸟记在同一页。一只鸟从栏杆前掠过，唐沐摸了摸牌子上还没干的九字。总数差不多，来这里找吃的却未必一直是同一群。",
-      "星期日学校来时，水线已经往后退了。上回满是涟漪的地方，露着一片干泥。唐沐和孩子们分段数了一圈，还是约九十只。站在最前面的女孩放下计数器，指了指泥边。「原先那边也有一排。它们现在都在那道弯里。」那是湾里仅剩的一片浅水。好几只鸟在那里拨水草，有一只找了一阵，转头飞出了湾。",
-      "有孩子问那张牌还能不能用。唐沐把它从栏杆上取下来。「先写今天点数时看见多少只。等水少的时候多看几回，看它们还能不能在这里找到够吃的。」女孩想给下回来的同学留个记号，便从本子上撕了一张纸，沿着栏杆缝往外望，把蓝色一笔一笔涂到那道弯里。"
+      "老师说，今天我来给观鸟台的新牌子盖章。盖上一个蓝脚印，以后大家就知道这数字是我们班的小小点鸟员核过的了。",
+      "我把新牌子立到栏杆旁。哎呀，蓝墨水还没干，蹭了我一拇指。",
+      "“芦湾能养活九十只白鹭。”牌子上这么写。老师给我看过前三周拍的照片和点数记录，接连三个星期天，每回都数到九十只上下。我赶紧拿起计数器。",
+      "桥上那头，周伯伯冲我挥手。他看见十来只从湾里飞了出去，刚在本子上画完，桥那头又飞进来另一群。",
+      "等全班到齐，我们沿着栏杆分段数了一圈，加起来，九十只。",
+      "我拿起印章，正要往下盖，忽然瞧见上星期的照片里有一排鸟站在水里，今天那儿却露出一长溜干泥。",
+      "“老师，上星期这儿还有水呀。”",
+      "往前看，水鸟大半都挤在一道弯里。有一只在泥巴里东找西找，扇扇翅膀，越过我们头顶，飞出去了。",
+      "“九十只，我能作证。”我拿手指盖住了“能养活”这三个字，“可这个呢？”",
+      "我把牌子翻了个身，在背面写上“星期天早上，这回数到大约九十只”。",
+      "“下星期呢？”老师问。",
+      "我从本子上扯了张纸，照着那道弯把有水的地方涂蓝，想等下回来看看，水退到哪儿，鸟又到哪儿去找吃的。",
+      "“下星期得给我留一页。我想看看那道弯里还挤不挤。”",
+      "我在今天的九十旁边，端端正正盖了个蓝脚印。"
     ],
     "overallZh": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？",
     "conceptNameZh": "环境承载力",
     "explanationParagraphsZh": [
-      "环境承载力是一定条件下，环境长期能支持的一个种群的数量。当食物或巢位不足，鸟越多，每只平均能分到的资源就可能越少，繁殖或存活也会受影响。芦湾三次都约有九十只，同时仍有鸟进出。即使水退后还能数到九十，能觅食的浅水变少也值得跟踪。长期支持量要靠资源、繁殖、死亡和迁移等证据判断。"
+      "环境承载力是一定条件下环境能够长期支持的种群数量。多次数到九十只左右，可能同时有鸟飞进飞出。浅水变少，能供觅食的地方也可能改变。"
     ],
     "moduleZh": {
-      "intro": "数出来的数量、每只鸟得到的资源、环境能长期支持的数量，回答的是不同的问题。",
-      "diagramTitle": "九十只还能说明什么",
+      "intro": "今天能点清的数，和以后能养活的数差在哪儿？",
+      "diagramTitle": "芦湾的蓝脚印",
       "diagramSteps": [
-        "记录当时的鸟数",
-        "看总数下面的进出",
-        "比较资源的变化",
-        "把资源接到长期维持",
-        "把牌上的话缩到证据范围"
+        "数到",
+        "流动",
+        "再看"
       ],
       "diagramStepNotes": [
-        "三次观鸟得到的都是九十只上下。",
-        "有鸟飞走，也有鸟从别处飞来，计数仍相近。",
-        "水退后，原本能找吃的浅水只剩下湾里一段。",
-        "继续看食物、巢位和种群进出繁殖，判断环境是否仍能支持这么多鸟。",
-        "唐沐保留见到的只数，约孩子一起追踪觅食处。"
+        "几次观察的白鹭数量接近九十。",
+        "有的白鹭飞出湾外，另一群从桥头飞进来。",
+        "跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
       ],
       "mapping": [
-        "三次约九十只 → 记录的是到场数量，可能包含大量更替。",
-        "浅水退到一处 → 先验证原来获取的食物是否成了限制条件。"
+        "数到 → 几次观察的白鹭数量接近九十。",
+        "再看 → 跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
       ],
-      "boundary": "简化的逻辑斯蒂模型可用一个固定承载力表示一组条件。季节变化可能改变承载力；短暂的平线也可能来自进出抵消、季节或计数误差。",
-      "reflection": "一处公园池塘三周都见到四十只同类鸟，而常见觅食岸边被洪水淹了。你会跟踪什么，才能判断四十只是否仍能在这里长期生活？"
+      "boundary": "承载力可能随环境改变。短期总数稳定还可能与迁移、季节或计数误差有关。",
+      "reflection": "若下周仍是九十只，哪些新记录能帮助判断这里长期够不够它们觅食？"
     },
     "referencesZh": [
       {
@@ -14539,42 +14563,48 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "science-mechanism-mixed-14-pdc-b-edit-pass4-evidence.json"
       ]
     },
-    "title": "A Sign for Ninety Birds",
-    "summary": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?",
+    "title": "I Wouldn’t Stamp It",
+    "summary": "Three Sunday counts close to ninety. Today we got exactly ninety and I turned the sign with the ninety on it around.",
     "storyParagraphs": [
-      "The new sign still left blue ink on Tess’s fingers. She propped it against the railing at the bird hide. The top line read “The marsh can support ninety birds.” Volunteers had counted around ninety on each of the last three Sundays. When the school group came the following week, she’d promised the children could check the sign with their own tally counters.",
-      "Joe came back from the bridge with his notebook held open. “Around ninety today too. But a dozen left the shallows, and I saw another group come in from outside.” He’d written both groups on the same page. A bird flew low past the railing. Tess brushed a finger over the number on the sign. The same count could include different birds coming here to feed.",
-      "By the time the school arrived on Sunday, the waterline had receded. The patch where there had been ripples was dry mud. Tess and the children each counted a section and still came up with about ninety. The girl closest to the water put down her counter. “There used to be a whole row over there. They’re all round that bend now.” It held the last patch of shallow water. Several birds were pushing through weeds there. One searched for a while, then turned and flew out of the bay.",
-      "A boy asked if they could still use the sign. Tess lifted it off the railing. “Let’s write down how many were there when we counted. We’ll come back a few times while the water’s low and see if there’s still enough for them to eat.” The girl tore a page out of her notebook so the next group would know where to look. Peering between the rails, she coloured in the bend, a line of blue at a time."
+      "My teacher said I could stamp the new sign at the bird lookout. One blue bird track to show that our class of junior bird counters had checked the number.",
+      "I set the sign beside the rail. Oops. Wet blue ink all over my thumb.",
+      "“Ninety little egrets can live here in Reed Bay.” That’s what it said. My teacher had shown me the last three weeks of photos and counts. Close to ninety every Sunday. I picked up my clicker.",
+      "Ben waved from the bridge. He’d seen a dozen egrets fly out of the bay. He’d barely marked them in his book when another flock came in past the bridge.",
+      "Once the class arrived we split the shore into sections and counted. Ninety in all.",
+      "Stamp poised, I noticed a row of birds standing in water in last week’s photo. A long stretch of dry mud there today.",
+      "“There was water here last week!”",
+      "Most of the birds were crowded around a single bend. One poked in the mud for a while, flapped up over our heads and flew out of the bay.",
+      "“I can vouch for ninety.” I covered the words “can live here” with my thumb. “What about this bit?”",
+      "I turned the sign around. On the back I wrote, “About ninety birds counted here this Sunday morning.”",
+      "“Next Sunday?” my teacher asked.",
+      "I tore out a page and shaded the bend blue wherever there was still water. Next time I wanted to see where the water went and where the birds found food.",
+      "“Save me another page for next Sunday. I want to see if that bend’s still crowded.”",
+      "Right beside today’s ninety I stamped a neat little blue bird track."
     ],
     "overall": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?",
     "conceptName": "Carrying capacity",
     "explanationParagraphs": [
-      "Carrying capacity is the population size an environment can sustain over time under given conditions. If food or nesting sites are limited, more birds can mean fewer resources per bird, affecting survival or reproduction. At the marsh, groups fly in and out even when the count stays near ninety. The shallows then shrink while the count remains much the same. Learning what the marsh can support takes more evidence about resources, births, deaths and movement."
+      "Carrying capacity is the population size an environment can support over time under given conditions. Counts near ninety can coincide with birds entering and leaving. Less shallow water may change feeding opportunities."
     ],
     "module": {
-      "intro": "A head count tells you how many birds are there. What they can find to eat helps tell you how many the marsh could support over time.",
-      "diagramTitle": "What can a count of ninety tell us?",
+      "intro": "What can today’s count tell us about future support?",
+      "diagramTitle": "A blue track at Reed Bay",
       "diagramSteps": [
-        "Record the birds present",
-        "Look at movement behind the count",
-        "Check what resources have changed",
-        "Connect resources to long-term support",
-        "Match the sign to the evidence"
+        "Count",
+        "Movement",
+        "Return"
       ],
       "diagramStepNotes": [
-        "Three visits give counts of roughly ninety.",
-        "Birds can come and go without much change in the total.",
-        "After the water drops, shallow feeding areas are confined to one bend.",
-        "Keep checking food, nesting, births, deaths and movements before estimating a sustained population.",
-        "Tess keeps the count and invites the children to track the feeding area over time."
+        "Several visits give counts near ninety little egrets.",
+        "Birds leave the bay while another flock arrives.",
+        "Track shallow water, food, arrivals, departures, breeding and survival."
       ],
       "mapping": [
-        "Three counts near ninety → These are observations of birds present, with possible turnover between counts.",
-        "Only one shallow bend remains → Test whether access to food is now limiting."
+        "Count → Several visits give counts near ninety little egrets.",
+        "Return → Track shallow water, food, arrivals, departures, breeding and survival."
       ],
-      "boundary": "A simple logistic model uses a fixed carrying capacity for a given set of conditions. Seasonal change can shift it. Similar counts over a short period could also reflect birds coming and going, seasonal timing, or counting error.",
-      "reflection": "You see forty birds of one species at a park pond for three weeks, but their usual feeding bank is flooded. What would you track to judge whether the pond can still support forty over time?"
+      "boundary": "Capacity can change with conditions. Short-term stability could also reflect migration, season or counting errors.",
+      "reflection": "If next Sunday brings another ninety, what records would help assess long-term feeding opportunities?"
     },
     "references": [
       {
@@ -14592,10 +14622,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "status": "approved",
     "collection": "field-core-fables",
-    "storyBody": "The new sign still left blue ink on Tess’s fingers. She propped it against the railing at the bird hide. The top line read “The marsh can support ninety birds.” Volunteers had counted around ninety on each of the last three Sundays. When the school group came the following week, she’d promised the children could check the sign with their own tally counters.\n\nJoe came back from the bridge with his notebook held open. “Around ninety today too. But a dozen left the shallows, and I saw another group come in from outside.” He’d written both groups on the same page. A bird flew low past the railing. Tess brushed a finger over the number on the sign. The same count could include different birds coming here to feed.\n\nBy the time the school arrived on Sunday, the waterline had receded. The patch where there had been ripples was dry mud. Tess and the children each counted a section and still came up with about ninety. The girl closest to the water put down her counter. “There used to be a whole row over there. They’re all round that bend now.” It held the last patch of shallow water. Several birds were pushing through weeds there. One searched for a while, then turned and flew out of the bay.\n\nA boy asked if they could still use the sign. Tess lifted it off the railing. “Let’s write down how many were there when we counted. We’ll come back a few times while the water’s low and see if there’s still enough for them to eat.” The girl tore a page out of her notebook so the next group would know where to look. Peering between the rails, she coloured in the bend, a line of blue at a time.",
-    "storyBodyZh": "观鸟台的牌子刚送来，蓝墨水还蹭手。唐沐把它立到栏杆边。最上面一行写着「芦湾能养活九十只水鸟」。过去三个星期日，志愿者数到的都是九十只上下。她和老师说好了，下周让孩子们用手里的计数器验一验。\n\n同事老周举着本子从桥边回来。「今天也是九十上下。不过十来只从浅滩飞出去了，我在桥头又见一群从外面飞进来。」他把两拨鸟记在同一页。一只鸟从栏杆前掠过，唐沐摸了摸牌子上还没干的九字。总数差不多，来这里找吃的却未必一直是同一群。\n\n星期日学校来时，水线已经往后退了。上回满是涟漪的地方，露着一片干泥。唐沐和孩子们分段数了一圈，还是约九十只。站在最前面的女孩放下计数器，指了指泥边。「原先那边也有一排。它们现在都在那道弯里。」那是湾里仅剩的一片浅水。好几只鸟在那里拨水草，有一只找了一阵，转头飞出了湾。\n\n有孩子问那张牌还能不能用。唐沐把它从栏杆上取下来。「先写今天点数时看见多少只。等水少的时候多看几回，看它们还能不能在这里找到够吃的。」女孩想给下回来的同学留个记号，便从本子上撕了一张纸，沿着栏杆缝往外望，把蓝色一笔一笔涂到那道弯里。",
-    "explanation": "Carrying capacity is the population size an environment can sustain over time under given conditions. If food or nesting sites are limited, more birds can mean fewer resources per bird, affecting survival or reproduction. At the marsh, groups fly in and out even when the count stays near ninety. The shallows then shrink while the count remains much the same. Learning what the marsh can support takes more evidence about resources, births, deaths and movement.",
-    "explanationZh": "环境承载力是一定条件下，环境长期能支持的一个种群的数量。当食物或巢位不足，鸟越多，每只平均能分到的资源就可能越少，繁殖或存活也会受影响。芦湾三次都约有九十只，同时仍有鸟进出。即使水退后还能数到九十，能觅食的浅水变少也值得跟踪。长期支持量要靠资源、繁殖、死亡和迁移等证据判断。"
+    "storyBody": "My teacher said I could stamp the new sign at the bird lookout. One blue bird track to show that our class of junior bird counters had checked the number.\n\nI set the sign beside the rail. Oops. Wet blue ink all over my thumb.\n\n“Ninety little egrets can live here in Reed Bay.” That’s what it said. My teacher had shown me the last three weeks of photos and counts. Close to ninety every Sunday. I picked up my clicker.\n\nBen waved from the bridge. He’d seen a dozen egrets fly out of the bay. He’d barely marked them in his book when another flock came in past the bridge.\n\nOnce the class arrived we split the shore into sections and counted. Ninety in all.\n\nStamp poised, I noticed a row of birds standing in water in last week’s photo. A long stretch of dry mud there today.\n\n“There was water here last week!”\n\nMost of the birds were crowded around a single bend. One poked in the mud for a while, flapped up over our heads and flew out of the bay.\n\n“I can vouch for ninety.” I covered the words “can live here” with my thumb. “What about this bit?”\n\nI turned the sign around. On the back I wrote, “About ninety birds counted here this Sunday morning.”\n\n“Next Sunday?” my teacher asked.\n\nI tore out a page and shaded the bend blue wherever there was still water. Next time I wanted to see where the water went and where the birds found food.\n\n“Save me another page for next Sunday. I want to see if that bend’s still crowded.”\n\nRight beside today’s ninety I stamped a neat little blue bird track.",
+    "storyBodyZh": "老师说，今天我来给观鸟台的新牌子盖章。盖上一个蓝脚印，以后大家就知道这数字是我们班的小小点鸟员核过的了。\n\n我把新牌子立到栏杆旁。哎呀，蓝墨水还没干，蹭了我一拇指。\n\n“芦湾能养活九十只白鹭。”牌子上这么写。老师给我看过前三周拍的照片和点数记录，接连三个星期天，每回都数到九十只上下。我赶紧拿起计数器。\n\n桥上那头，周伯伯冲我挥手。他看见十来只从湾里飞了出去，刚在本子上画完，桥那头又飞进来另一群。\n\n等全班到齐，我们沿着栏杆分段数了一圈，加起来，九十只。\n\n我拿起印章，正要往下盖，忽然瞧见上星期的照片里有一排鸟站在水里，今天那儿却露出一长溜干泥。\n\n“老师，上星期这儿还有水呀。”\n\n往前看，水鸟大半都挤在一道弯里。有一只在泥巴里东找西找，扇扇翅膀，越过我们头顶，飞出去了。\n\n“九十只，我能作证。”我拿手指盖住了“能养活”这三个字，“可这个呢？”\n\n我把牌子翻了个身，在背面写上“星期天早上，这回数到大约九十只”。\n\n“下星期呢？”老师问。\n\n我从本子上扯了张纸，照着那道弯把有水的地方涂蓝，想等下回来看看，水退到哪儿，鸟又到哪儿去找吃的。\n\n“下星期得给我留一页。我想看看那道弯里还挤不挤。”\n\n我在今天的九十旁边，端端正正盖了个蓝脚印。",
+    "explanation": "Carrying capacity is the population size an environment can support over time under given conditions. Counts near ninety can coincide with birds entering and leaving. Less shallow water may change feeding opportunities.",
+    "explanationZh": "环境承载力是一定条件下环境能够长期支持的种群数量。多次数到九十只左右，可能同时有鸟飞进飞出。浅水变少，能供觅食的地方也可能改变。"
   },
   {
     "id": "0522-trophic-cascade",
@@ -14605,42 +14635,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Natural environments and wildlife",
     "fieldTitleZh": "自然环境与野生生物",
     "mode": "mechanism-explainer",
-    "titleZh": "洞少的那排",
-    "summaryZh": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。",
+    "titleZh": "谁把字缝住了",
+    "summaryZh": "弟弟说，有人把苗圃的展签缝在网罩上了。他想借我一把剪刀，把字救出来。",
     "storyParagraphsZh": [
-      "「这里写的什么？」林岑的弟弟歪着头看展签。几根蛛丝正横在字前。他本来想找毛虫，蹲了半天却只数到两条。苗圃还有半小时开门。林岑已经拿起扫灰的小刷子，弟弟指着网罩里完整的叶片问：「这边怎么连洞也少？」",
-      "五天前苗圃学校组做了一个小比较。六个网罩各放了同样多的同种幼苗和食叶毛虫，遮光和浇水也一样。靠门和靠窗都放了两种罩，一种蜘蛛多些，一种少些。林岑把每个罩里几张叶片的旧照片调出来。弟弟认出那片带斑点的大叶子，抬头找了找，斑点旁的叶缘还是整的。",
-      "蜘蛛较少的一个罩里，叶子缺了一截，几条毛虫正在啃。蜘蛛多的几个罩里，剩下的毛虫少些，和五天前的照片比，原来那些叶片缺掉的面积也小些。林岑打开定时摄像头拍到的一段。画面里一只蜘蛛扑向毛虫。弟弟等视频重新播了一遍，又弯腰从网罩外看了看刚才那片叶子。",
-      "林岑把刷子放回去。她要把被蛛丝挡住的展签挪到架子外侧，弟弟先接过去，让她腾出一只手拿放大镜。门开时，两排都留在架上。第一个进来的女孩说她只看见蜘蛛。弟弟把放大镜转了半圈，镜片里，叶背的绿虫正往亮处爬。"
+      "“这里写着，蜘……蛛……爱吃……叶子？”",
+      "弟弟歪着脑袋，几根亮晶晶的蛛丝正好从展签的字上穿过去。我举起小刷子，他却抓住了我的胳膊。",
+      "“要是它爱吃叶子，怎么这边的叶子都好好的？”",
+      "这个罩里蜘蛛多。最靠近我们的那片大叶子有颗小斑点，斑点旁边的叶缘一点没缺。弟弟喜欢的绿毛虫倒是找了半天，才找出两条。",
+      "我把上周一的照片调给他看。苗圃那天刚摆上六个网罩。每个罩里的小苗一样多，同一种。放进去的毛虫也一样多。一样的光，一样的水。三个罩里蜘蛛多些，另三个少些。门边、窗边，两种都放了。",
+      "才过五天，斑点还在，叶子还是那么圆。弟弟跑到蜘蛛少的那个罩前一看，好几条绿毛虫趴在叶子上嚼。一片叶子已经缺了好大一口。",
+      "我们把六个罩里的叶子和旧照片一一对过，连叶背都没放过。蜘蛛多的几个罩里，数到的毛虫少，新添的缺口合起来也小。",
+      "“等等，我给你看个好玩的。”",
+      "我按下录像。画面里一只蜘蛛往前一扑，逮住了一条绿毛虫。",
+      "弟弟让我再播一次。看完，他把我的小刷子放回去，把展签改夹在架子外边。那行字这下看清楚了。",
+      "“蜘蛛和爱吃叶子的毛虫”。",
+      "头一个进来的女孩说她只看见蜘蛛。弟弟扭过放大镜给她看。斑点叶子的背后，一条绿毛虫正慢慢爬到亮处。"
     ],
     "overallZh": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。",
     "conceptNameZh": "营养级联",
     "explanationParagraphsZh": [
-      "营养级联是一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛直接捕食毛虫，毛虫直接吃叶，蜘蛛因而可能间接减少叶片损失。故事的六个小罩是虚构比较。起始幼苗和毛虫相近，连续照片、观察到的捕食和毛虫余量共同支持这条解释。"
+      "营养级联指一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛捕食毛虫，毛虫吃叶。蜘蛛较多时，毛虫减少，叶片也可能因此少受损。"
     ],
     "moduleZh": {
-      "intro": "跟着谁吃谁看两步。吃叶的虫少了，变化才传到叶片。",
-      "diagramTitle": "从蜘蛛到叶片",
+      "intro": "小斑点旁的叶缘为什么还很完整？",
+      "diagramTitle": "把三层接起来",
       "diagramSteps": [
-        "先看到叶片差异",
-        "核对起点和摆放",
-        "核对中间一层",
-        "回到同一批叶片",
-        "保留眼前可见的线索"
+        "蜘蛛",
+        "毛虫",
+        "叶片"
       ],
       "diagramStepNotes": [
-        "有蜘蛛的那排标签难读，叶上的缺口反而少。",
-        "两组初始幼苗毛虫一样多，同样遮光浇水，位置交错。",
-        "蜘蛛较多的罩里剩下的毛虫较少，镜头里有蜘蛛捕食。",
-        "旧照片认得出叶片，比较相同叶子前后损失。",
-        "挪开展签，两排和叶背的虫都能继续观察。"
+        "六个网罩分两种，蜘蛛起始数量不同。",
+        "起初各罩数量相同，五天后蜘蛛多的罩里剩下的较少，录像也拍到捕食。",
+        "对照原来的照片，这些罩里的叶片新损失较少。"
       ],
       "mapping": [
-        "蜘蛛→毛虫 → 捕食把第一层的变化传到第二层。",
-        "毛虫→叶片 → 中间层的取食改变植物承受的损失。"
+        "蜘蛛 → 六个网罩分两种，蜘蛛起始数量不同。",
+        "叶片 → 对照原来的照片，这些罩里的叶片新损失较少。"
       ],
-      "boundary": "小规模观察还有未测差异。更复杂的食物网中，其他捕食者、替代食物和季节都可能改写级联的方向或强度。",
-      "reflection": "浅池里有鱼捕食吃藻的小动物。鱼变少后，要看哪些变化才能判断影响有没有传到藻类一层？"
+      "boundary": "六个罩还可能有未测差异。捕食者、替代食物和季节都可能影响真实食物网里的结果。",
+      "reflection": "如果毛虫变少，叶片却被另一种虫吃掉更多，还能只靠这三层解释吗？"
     },
     "referencesZh": [
       {
@@ -14656,42 +14690,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持捕食者移除可改变群落关系的早期实验思路；不据此宣称所有生态系统都会出现同样层数或方向的响应。"
       }
     ],
-    "title": "The Row with Fewer Holes",
-    "summary": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check.",
+    "title": "Who Sewed the Words Together?",
+    "summary": "My brother wanted scissors to rescue the nursery sign. Somebody had sewn it to the mesh.",
     "storyParagraphs": [
-      "“What does that say?” Claire’s brother tilted his head to read the sign. Strands from a web stretched across the letters. He’d been looking for caterpillars for ages and had counted only two. The nursery would open in half an hour. Claire had already picked up her little dusting brush when he pointed at the leaves under the mesh. “How come there aren’t as many holes on this side either?”",
-      "Five days earlier the nursery’s school group had set up a small comparison. Each of six enclosures started with the same number of seedlings of the same kind and the same number of leaf-eating caterpillars, with matching shade and watering. There were enclosures with more spiders and with fewer spiders near both the door and the window. Claire opened the older photos of a few leaves from each one. Her brother recognised a large spotted leaf. He looked up and found the edge next to the spots intact.",
-      "In one of the enclosures with fewer spiders, pieces were missing from leaves and caterpillars were chewing around the edges. Fewer caterpillars were left in the enclosures with more spiders. Comparing photos of the same leaves from five days before showed that those enclosures had also lost less leaf area. Claire pulled up a recording from the camera. A spider pounced on a caterpillar. Her brother waited for the clip to play again, then bent to look at the spotted leaf from outside the mesh.",
-      "Claire put the brush down. Her brother took the card from her to clip it onto the outside of the rack, freeing her hand for a magnifier. Both groups were still on the rack when the doors opened. The first girl in said all she could see was a spider. Claire’s brother turned the magnifier half a turn. In the glass, a green caterpillar was crawling out from under a leaf toward the light."
+      "“Spiders… eat… leaves?”",
+      "My brother tipped his head. Shiny strands of web ran across the words on the sign. I raised my little brush and he grabbed my arm.",
+      "“If they eat leaves, how come these look so good?”",
+      "This cage had plenty of spiders. The big leaf nearest us had a little spot and a perfect edge right beside it. My brother had to look for ages to find just two of his favorite green caterpillars.",
+      "I brought up last Monday’s pictures. The nursery had set out six mesh cages that day. Same number and kind of seedlings in each. Same starting number of caterpillars. Same light, same water. Three cages had more spiders and three had fewer. Both kinds stood near the door and near the window.",
+      "Five days later, same spot, same round edge. My brother ran to a cage with fewer spiders. Caterpillars munching away. A great bite out of one leaf.",
+      "We checked the leaves in all six cages against the old pictures, looking underneath too. Where there were more spiders we counted fewer caterpillars and saw less new damage.",
+      "“Wait. Watch this.”",
+      "I started the video. A spider pounced and caught a green caterpillar.",
+      "My brother made me play it again. He put my brush away and clipped the sign to the outside of the stand. Now we could read the whole thing.",
+      "“Spiders and the caterpillars that eat leaves.”",
+      "The first girl through the door said all she could see was spiders. My brother turned the magnifying glass for her. From under the spotted leaf a green caterpillar crawled slowly into the light."
     ],
     "overall": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check.",
     "conceptName": "Trophic cascade",
     "explanationParagraphs": [
-      "A trophic cascade occurs when a change at one level of a food web reaches another through a level in between. Spiders prey on caterpillars, and caterpillars eat leaves, so spiders may indirectly reduce leaf damage. The six fictional enclosures started with comparable seedlings and caterpillars. The photographs, observed feeding and remaining caterpillars together support that explanation."
+      "A trophic cascade is an effect that travels through a feeding relationship to another level. Spiders eat caterpillars and caterpillars eat leaves. More spiders may indirectly reduce leaf damage through fewer caterpillars."
     ],
     "module": {
-      "intro": "Follow two feeding links. Changes in leaf eaters can pass on to the leaves themselves.",
-      "diagramTitle": "From spiders to leaves",
+      "intro": "Why was the edge beside the spot still intact?",
+      "diagramTitle": "Three levels",
       "diagramSteps": [
-        "Notice the difference in leaves",
-        "Compare the starting conditions",
-        "Check the middle link",
-        "Go back to the same leaves",
-        "Keep what you can observe"
+        "Spiders",
+        "Caterpillars",
+        "Leaves"
       ],
       "diagramStepNotes": [
-        "Silk obscures the signs in one row, but fewer pieces of leaf are missing there.",
-        "The two groups start with equal numbers of seedlings and caterpillars, get matching shade and water, and use both shelf positions.",
-        "Fewer caterpillars remain where there are more spiders, and a camera records predation.",
-        "Photos tie each set of leaves to its earlier condition.",
-        "Move the label so visitors can compare both rows and look under the leaves."
+        "Six cages start with different numbers of spiders in two groups.",
+        "Equal at first, fewer remain after five days in cages with more spiders. Video also shows predation.",
+        "Photographs show less new loss in those cages."
       ],
       "mapping": [
-        "Spiders to caterpillars → Predation transmits the first change to the next level.",
-        "Caterpillars to leaves → Feeding by the middle level changes how much leaf area is lost."
+        "Spiders → Six cages start with different numbers of spiders in two groups.",
+        "Leaves → Photographs show less new loss in those cages."
       ],
-      "boundary": "A small comparison cannot rule out every other difference. In a larger food web, other predators, alternative food and seasonal change can affect the direction or strength of a cascade.",
-      "reflection": "Fish in a shallow pond eat small algae grazers. If fish numbers fall, what changes would you check to see whether the effect reached the algae?"
+      "boundary": "Six cages may differ in unmeasured ways. Other predators, alternative foods and seasons can alter the outcome.",
+      "reflection": "If another insect ate more leaves as caterpillars declined, could three levels alone explain the result?"
     },
     "references": [
       {
@@ -14724,10 +14762,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "“What does that say?” Claire’s brother tilted his head to read the sign. Strands from a web stretched across the letters. He’d been looking for caterpillars for ages and had counted only two. The nursery would open in half an hour. Claire had already picked up her little dusting brush when he pointed at the leaves under the mesh. “How come there aren’t as many holes on this side either?”\n\nFive days earlier the nursery’s school group had set up a small comparison. Each of six enclosures started with the same number of seedlings of the same kind and the same number of leaf-eating caterpillars, with matching shade and watering. There were enclosures with more spiders and with fewer spiders near both the door and the window. Claire opened the older photos of a few leaves from each one. Her brother recognised a large spotted leaf. He looked up and found the edge next to the spots intact.\n\nIn one of the enclosures with fewer spiders, pieces were missing from leaves and caterpillars were chewing around the edges. Fewer caterpillars were left in the enclosures with more spiders. Comparing photos of the same leaves from five days before showed that those enclosures had also lost less leaf area. Claire pulled up a recording from the camera. A spider pounced on a caterpillar. Her brother waited for the clip to play again, then bent to look at the spotted leaf from outside the mesh.\n\nClaire put the brush down. Her brother took the card from her to clip it onto the outside of the rack, freeing her hand for a magnifier. Both groups were still on the rack when the doors opened. The first girl in said all she could see was a spider. Claire’s brother turned the magnifier half a turn. In the glass, a green caterpillar was crawling out from under a leaf toward the light.",
-    "storyBodyZh": "「这里写的什么？」林岑的弟弟歪着头看展签。几根蛛丝正横在字前。他本来想找毛虫，蹲了半天却只数到两条。苗圃还有半小时开门。林岑已经拿起扫灰的小刷子，弟弟指着网罩里完整的叶片问：「这边怎么连洞也少？」\n\n五天前苗圃学校组做了一个小比较。六个网罩各放了同样多的同种幼苗和食叶毛虫，遮光和浇水也一样。靠门和靠窗都放了两种罩，一种蜘蛛多些，一种少些。林岑把每个罩里几张叶片的旧照片调出来。弟弟认出那片带斑点的大叶子，抬头找了找，斑点旁的叶缘还是整的。\n\n蜘蛛较少的一个罩里，叶子缺了一截，几条毛虫正在啃。蜘蛛多的几个罩里，剩下的毛虫少些，和五天前的照片比，原来那些叶片缺掉的面积也小些。林岑打开定时摄像头拍到的一段。画面里一只蜘蛛扑向毛虫。弟弟等视频重新播了一遍，又弯腰从网罩外看了看刚才那片叶子。\n\n林岑把刷子放回去。她要把被蛛丝挡住的展签挪到架子外侧，弟弟先接过去，让她腾出一只手拿放大镜。门开时，两排都留在架上。第一个进来的女孩说她只看见蜘蛛。弟弟把放大镜转了半圈，镜片里，叶背的绿虫正往亮处爬。",
-    "explanation": "A trophic cascade occurs when a change at one level of a food web reaches another through a level in between. Spiders prey on caterpillars, and caterpillars eat leaves, so spiders may indirectly reduce leaf damage. The six fictional enclosures started with comparable seedlings and caterpillars. The photographs, observed feeding and remaining caterpillars together support that explanation.",
-    "explanationZh": "营养级联是一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛直接捕食毛虫，毛虫直接吃叶，蜘蛛因而可能间接减少叶片损失。故事的六个小罩是虚构比较。起始幼苗和毛虫相近，连续照片、观察到的捕食和毛虫余量共同支持这条解释。"
+    "storyBody": "“Spiders… eat… leaves?”\n\nMy brother tipped his head. Shiny strands of web ran across the words on the sign. I raised my little brush and he grabbed my arm.\n\n“If they eat leaves, how come these look so good?”\n\nThis cage had plenty of spiders. The big leaf nearest us had a little spot and a perfect edge right beside it. My brother had to look for ages to find just two of his favorite green caterpillars.\n\nI brought up last Monday’s pictures. The nursery had set out six mesh cages that day. Same number and kind of seedlings in each. Same starting number of caterpillars. Same light, same water. Three cages had more spiders and three had fewer. Both kinds stood near the door and near the window.\n\nFive days later, same spot, same round edge. My brother ran to a cage with fewer spiders. Caterpillars munching away. A great bite out of one leaf.\n\nWe checked the leaves in all six cages against the old pictures, looking underneath too. Where there were more spiders we counted fewer caterpillars and saw less new damage.\n\n“Wait. Watch this.”\n\nI started the video. A spider pounced and caught a green caterpillar.\n\nMy brother made me play it again. He put my brush away and clipped the sign to the outside of the stand. Now we could read the whole thing.\n\n“Spiders and the caterpillars that eat leaves.”\n\nThe first girl through the door said all she could see was spiders. My brother turned the magnifying glass for her. From under the spotted leaf a green caterpillar crawled slowly into the light.",
+    "storyBodyZh": "“这里写着，蜘……蛛……爱吃……叶子？”\n\n弟弟歪着脑袋，几根亮晶晶的蛛丝正好从展签的字上穿过去。我举起小刷子，他却抓住了我的胳膊。\n\n“要是它爱吃叶子，怎么这边的叶子都好好的？”\n\n这个罩里蜘蛛多。最靠近我们的那片大叶子有颗小斑点，斑点旁边的叶缘一点没缺。弟弟喜欢的绿毛虫倒是找了半天，才找出两条。\n\n我把上周一的照片调给他看。苗圃那天刚摆上六个网罩。每个罩里的小苗一样多，同一种。放进去的毛虫也一样多。一样的光，一样的水。三个罩里蜘蛛多些，另三个少些。门边、窗边，两种都放了。\n\n才过五天，斑点还在，叶子还是那么圆。弟弟跑到蜘蛛少的那个罩前一看，好几条绿毛虫趴在叶子上嚼。一片叶子已经缺了好大一口。\n\n我们把六个罩里的叶子和旧照片一一对过，连叶背都没放过。蜘蛛多的几个罩里，数到的毛虫少，新添的缺口合起来也小。\n\n“等等，我给你看个好玩的。”\n\n我按下录像。画面里一只蜘蛛往前一扑，逮住了一条绿毛虫。\n\n弟弟让我再播一次。看完，他把我的小刷子放回去，把展签改夹在架子外边。那行字这下看清楚了。\n\n“蜘蛛和爱吃叶子的毛虫”。\n\n头一个进来的女孩说她只看见蜘蛛。弟弟扭过放大镜给她看。斑点叶子的背后，一条绿毛虫正慢慢爬到亮处。",
+    "explanation": "A trophic cascade is an effect that travels through a feeding relationship to another level. Spiders eat caterpillars and caterpillars eat leaves. More spiders may indirectly reduce leaf damage through fewer caterpillars.",
+    "explanationZh": "营养级联指一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛捕食毛虫，毛虫吃叶。蜘蛛较多时，毛虫减少，叶片也可能因此少受损。"
   },
   {
     "id": "0522-habitat-fragmentation",
@@ -14737,43 +14775,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Natural environments and wildlife",
     "fieldTitleZh": "自然环境与野生生物",
     "mode": "lens-fable",
-    "titleZh": "花地没有变小",
-    "summaryZh": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。",
+    "titleZh": "两条路，谁走哪条",
+    "summaryZh": "邻居周阿姨说，去温室那条路，她要自己走。我的女儿捏着绿色铅笔，说她也要画一条。",
     "storyParagraphsZh": [
-      "「这一段我自己来。」邻居把孟岚的手从轮椅扶手上轻轻推开，试着滚过工人临时铺好的平板。旧路下雨就积水，她有一回前轮陷进车辙，差点从椅子上滑下去。这回，板子只响了一声，轮椅就到了另一头。",
-      "正式的路要沿着原来的花边铺四十米，通到温室。孟岚拿着图去找在温室门口等她的小姑娘。小姑娘正蹲在一片低草前，看两只潮虫从叶子下面钻过去。「这些都要没了吗？」",
-      "工人说占了多少就补种多少。他们原打算把补种的都放到温室边，那里方便浇水。孟岚沿着地上的桩走回去，才看见这头的花丛和温室边的花丛，原本有一条低草带连在一起。照图一铺，从她站的这里到姑娘蹲的那里，中间四十米没有叶子可以躲。图上的两块花地加起来还是一样大。孟岚蹲下，把手指放进斑驳的叶影里，潮虫正沿着碰在一起的叶子往前。",
-      "他们重新拉了一道线。平整的路仍有三米宽，旁边用一块空地补出一条从头连到尾的草带，打算补的其余花草还种在温室边。小姑娘问潮虫是不是就能回来了。孟岚给她留了两个能蹲下看的地方，一个在近端，一个在温室门边。「先等这条带上的叶子挨到一起。到时候，两头都来看看。见到一只，就顺着叶子看它往哪儿走。」",
-      "路开放那天，邻居没喊孟岚，自己推过来了。小姑娘跟着她走到温室，回头瞧了瞧。草带里的苗刚立起来，还没能遮住土。她记清了两个观察点，说雨后再来。"
+      "工人给去温室的路临时铺了一段平板。我走过去想帮周阿姨推轮椅，她抬抬手：“这一段我自己来。”",
+      "两个小轮子先过去，板子响了一声。再一转大轮子，周阿姨已经到了我女儿身边。下雨天，这段路上最深的那道车辙，曾经让她等人来帮忙等了好一阵。",
+      "“以后全铺这么平。”我把图纸摊给她看，“一直铺到温室门口，三米宽。”",
+      "女儿蹲在板子旁边问：“那它们怎么走？”",
+      "她撩起两片挨在一起的叶子。底下两只小潮虫正沿着叶影往前钻。",
+      "花工说，铺路占掉多少花草，就在温室旁边补足多少。图上加起来，绿地一分没少。",
+      "我陪女儿顺着那排木桩走过去，走了四十米。旧路旁有一条低草带，连着两头的花丛。路一拓宽，四十米长的草带就会整个儿压到路面底下。要是全补到温室那头，留在这边的潮虫，走多远才有下一片叶子能躲？",
+      "女儿从书包里掏出一支绿铅笔，贴着新路画了一条线。那儿正好有块空地。",
+      "工人把空地量过，三米宽的平路照铺，从补种的花草里匀出一些，在路旁种成长条，把两头的老花丛接上。其余的仍补到温室边。",
+      "开门那天，周阿姨自己转着轮子，一路到了温室。女儿蹲下来一瞧，新种的叶子之间还露着土。",
+      "她在图上画了两个绿圈，路头一个，路尾一个。笔尖又顺着中间那条绿线慢慢走了一遍。“等叶子长到能手拉手了，”她说，“咱们再来看看谁走这条路。”"
     ],
     "overallZh": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。",
     "conceptNameZh": "栖息地破碎化",
     "explanationParagraphsZh": [
-      "栖息地破碎化会把原本连续的生境切成更小或更隔离的斑块。补回同样面积可以保住总量，配置不同仍会改变动物往来的连续遮蔽、路线与边缘。故事把部分植物沿路补成连接带，又保留了三米宽的无障碍路。连接带对潮虫实际能起多大作用，还要等植物长起来后观察。"
+      "栖息地破碎化会使原来相连的生境变得隔离。把花草原样补足在另一头，总面积相同，中间四十米仍可能缺少连续遮蔽。"
     ],
     "moduleZh": {
-      "intro": "哪儿还有花草、它们之间隔着什么，要和总面积一起看。",
-      "diagramTitle": "面积一样，路还连着吗？",
+      "intro": "保留三米宽的路，还能怎样安排补种？",
+      "diagramTitle": "图纸上的两条线",
       "diagramSteps": [
-        "先守住要解决的问题",
-        "把原本的连接显出来",
-        "比较面积与间隔",
-        "把一部分补种放到连接处",
-        "等能观察到用途再判断"
+        "原先",
+        "拓宽",
+        "重画"
       ],
       "diagramStepNotes": [
-        "旧路会卡轮，平整路线能让邻居自己到温室。",
-        "低草从近端的花丛一直长到温室边。",
-        "一样多的花草全种在一端，原先的连接上仍会留下四十米空段。",
-        "预留三米道路，把部分植物沿路连起来。",
-        "两端都有观察点，小苗还没长成，暂时无法判断是否跨过。"
+        "低草带把两头花丛连起来。",
+        "若集中在温室边补种，旧草带整段会变成路面。",
+        "沿路另种一条相接的绿带，剩下的在温室边补足。"
       ],
       "mapping": [
-        "面积相同的图纸 → 总量相同仍可能对应完全不同的分布。",
-        "连续的草带 → 为需要低处遮蔽的动物提供一条可检验的新路线。"
+        "原先 → 低草带把两头花丛连起来。",
+        "重画 → 沿路另种一条相接的绿带，剩下的在温室边补足。"
       ],
-      "boundary": "真实效果要看目标物种、宽度、微环境与周边路线。看到两端都有动物并不能证明同一个体已经穿越。",
-      "reflection": "两段溪边林隔着一排停车位。若补种计划都种回同样多的树，你会如何比较哪种更便于林下小动物往来？还要观察什么？"
+      "boundary": "连通作用取决于物种、宽度、微环境和其他路线。两端都有潮虫不能证明同一只已经走完全程。",
+      "reflection": "想知道小动物能否利用新绿带，除了看两头还可以观察哪里？"
     },
     "referencesZh": [
       {
@@ -14789,43 +14829,45 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持在特定实验条件下研究连通性和廊道效应；不据此宣称任何廊道对所有物种都保证有效。"
       }
     ],
-    "title": "The Beds Looked Just as Big",
-    "summary": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear.",
+    "title": "Two Paths. Who Takes Which?",
+    "summary": "Our neighbor Jo wanted to get to the greenhouse under her own steam. My daughter wanted to draw a second path in green pencil.",
     "storyParagraphs": [
-      "“I’ll try this stretch myself.” Rose’s neighbour gently pushed Rose’s hand off the wheelchair handle and rolled onto the flat boards the builders had put down. Rain filled a rut in the old path. Once a front wheel had dropped into it and she’d nearly slid out of the chair. This time the boards gave one small creak and she was across.",
-      "The permanent path would follow forty metres of the old planting along the way to the greenhouse. Rose took the plan over to a girl who was waiting for her there. The girl crouched beside the low plants, watching two woodlice disappear under a leaf. “Is this all going?”",
-      "The builder said they would replace every square metre of planting they took up. They’d planned to put all the replacement plants by the greenhouse, within easy reach of the tap. Rose followed the stakes back and saw that a low strip of vegetation linked the bed at this end to the one by the greenhouse. Under the new plan, forty metres between them would offer no leaves to shelter under. The two beds would add up to the same area on the plan. Rose put a finger in the mottled shade and watched a woodlouse walk under two leaves that touched.",
-      "They ran another string line. The level path would still be three metres wide. They’d use some open ground alongside it to plant a continuous strip, with the rest of the replacement plants going by the greenhouse. The girl asked whether the woodlice would come back. Rose pointed out two places for the girl to crouch and watch, one at the near end and one beside the greenhouse. “Let the leaves grow until they touch. Then we can look at both ends. If we spot one, we can watch where it goes along the strip.”",
-      "On opening day Rose’s neighbour rolled along the path without calling for help. The girl followed her to the greenhouse and looked back. Plants were standing up in the strip, but you could still see the soil between them. She made sure she knew where both lookout spots were and said she’d come back after rain."
+      "The crew had laid a temporary board across part of the path to the greenhouse. I went to help Jo with her wheelchair. She held up a hand. “I’ve got this.”",
+      "The little front wheels rolled across. One clunk. Another turn of the big wheels and Jo was beside my daughter. Once after rain she’d waited ages for help getting out of the deep rut here.",
+      "“Soon it’ll all be this smooth.” I opened the plan. “Three meters wide all the way to the greenhouse door.”",
+      "My daughter crouched by the board. “How will they get there?”",
+      "She lifted two leaves that touched. A pair of woodlice were scurrying along in the shade underneath.",
+      "The gardener said they’d replace every bit of planting lost to the path with new planting beside the greenhouse. On paper we wouldn’t lose any green space.",
+      "My daughter and I followed the stakes. Forty meters. A low grassy strip beside the old path connected the flower beds. Widening the path would cover the whole forty meters of grass. If all the replacement plants went at the far end, how far would a woodlouse here have to travel to find cover again?",
+      "My daughter dug a green pencil out of her bag and drew a line beside the pavement. An empty strip of land lay right there.",
+      "The crew measured it. They could keep the full three meters and use some of the plants to make a strip connecting the old beds. The rest would still go beside the greenhouse.",
+      "On opening day Jo wheeled herself all the way to the door. My daughter crouched down. Bare soil still showed between the new leaves.",
+      "She drew two green circles on the plan, one at each end. Her pencil tip slowly traced the whole green line between them. “When the leaves get big enough to hold hands,” she said, “let’s come back and see who takes this path.”"
     ],
     "overall": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear.",
     "conceptName": "Habitat fragmentation",
     "explanationParagraphs": [
-      "Fragmentation divides continuous habitat into smaller or more isolated patches. Replacing the same amount of habitat keeps the area on paper, but a different arrangement can change cover, movement routes and edges. In the story some planting goes alongside the accessible path as a continuous strip. How much this helps woodlice remains to be seen once it has grown in."
+      "Habitat fragmentation can isolate areas that were connected. Replacing all the plants at one end preserves total area but can leave forty meters without continuous cover."
     ],
     "module": {
-      "intro": "As well as counting the area, look at where the plants go and what lies between them.",
-      "diagramTitle": "The same area: is there still a way through?",
+      "intro": "How could the planting change while keeping the full three-meter path?",
+      "diagramTitle": "Two lines on the plan",
       "diagramSteps": [
-        "Keep the access goal in view",
-        "Find the connection in the original layout",
-        "Compare area and the gap",
-        "Put some replacement planting along the connection",
-        "Judge use once there is something to observe"
+        "Before",
+        "Widen",
+        "Redraw"
       ],
       "diagramStepNotes": [
-        "The old rut catches wheels. A level path lets Rose’s neighbour reach the greenhouse on her own.",
-        "The low cover connects the near bed and the greenhouse bed.",
-        "The same total area next to the greenhouse still leaves forty uncovered metres on the original connection.",
-        "A three-metre path stays open beside the new strip of plants.",
-        "Keep observation spots at both ends and wait for the plants to grow in before drawing conclusions."
+        "Low grass links the flower beds.",
+        "Planting only at the greenhouse replaces the area but leaves pavement along the old link.",
+        "Grow a strip alongside the path and put the rest near the greenhouse."
       ],
       "mapping": [
-        "Equal areas on a plan → Matching totals can conceal a different arrangement.",
-        "Continuous low planting → A new route worth checking for animals that move under cover."
+        "Before → Low grass links the flower beds.",
+        "Redraw → Grow a strip alongside the path and put the rest near the greenhouse."
       ],
-      "boundary": "Effects depend on the species, width, microclimate and surrounding routes. Seeing animals at both ends does not show that the same animal crossed.",
-      "reflection": "A row of parking spaces separates two wooded strips along a creek. Two plans replace the same number of trees. How would you compare which layout better supports small animals moving under cover, and what would you observe?"
+      "boundary": "Connectivity depends on species, width, local conditions and other routes. Woodlice at both ends cannot prove one crossed the whole strip.",
+      "reflection": "Where else besides the ends would you look for animals using the new planting?"
     },
     "references": [
       {
@@ -14858,10 +14900,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "“I’ll try this stretch myself.” Rose’s neighbour gently pushed Rose’s hand off the wheelchair handle and rolled onto the flat boards the builders had put down. Rain filled a rut in the old path. Once a front wheel had dropped into it and she’d nearly slid out of the chair. This time the boards gave one small creak and she was across.\n\nThe permanent path would follow forty metres of the old planting along the way to the greenhouse. Rose took the plan over to a girl who was waiting for her there. The girl crouched beside the low plants, watching two woodlice disappear under a leaf. “Is this all going?”\n\nThe builder said they would replace every square metre of planting they took up. They’d planned to put all the replacement plants by the greenhouse, within easy reach of the tap. Rose followed the stakes back and saw that a low strip of vegetation linked the bed at this end to the one by the greenhouse. Under the new plan, forty metres between them would offer no leaves to shelter under. The two beds would add up to the same area on the plan. Rose put a finger in the mottled shade and watched a woodlouse walk under two leaves that touched.\n\nThey ran another string line. The level path would still be three metres wide. They’d use some open ground alongside it to plant a continuous strip, with the rest of the replacement plants going by the greenhouse. The girl asked whether the woodlice would come back. Rose pointed out two places for the girl to crouch and watch, one at the near end and one beside the greenhouse. “Let the leaves grow until they touch. Then we can look at both ends. If we spot one, we can watch where it goes along the strip.”\n\nOn opening day Rose’s neighbour rolled along the path without calling for help. The girl followed her to the greenhouse and looked back. Plants were standing up in the strip, but you could still see the soil between them. She made sure she knew where both lookout spots were and said she’d come back after rain.",
-    "storyBodyZh": "「这一段我自己来。」邻居把孟岚的手从轮椅扶手上轻轻推开，试着滚过工人临时铺好的平板。旧路下雨就积水，她有一回前轮陷进车辙，差点从椅子上滑下去。这回，板子只响了一声，轮椅就到了另一头。\n\n正式的路要沿着原来的花边铺四十米，通到温室。孟岚拿着图去找在温室门口等她的小姑娘。小姑娘正蹲在一片低草前，看两只潮虫从叶子下面钻过去。「这些都要没了吗？」\n\n工人说占了多少就补种多少。他们原打算把补种的都放到温室边，那里方便浇水。孟岚沿着地上的桩走回去，才看见这头的花丛和温室边的花丛，原本有一条低草带连在一起。照图一铺，从她站的这里到姑娘蹲的那里，中间四十米没有叶子可以躲。图上的两块花地加起来还是一样大。孟岚蹲下，把手指放进斑驳的叶影里，潮虫正沿着碰在一起的叶子往前。\n\n他们重新拉了一道线。平整的路仍有三米宽，旁边用一块空地补出一条从头连到尾的草带，打算补的其余花草还种在温室边。小姑娘问潮虫是不是就能回来了。孟岚给她留了两个能蹲下看的地方，一个在近端，一个在温室门边。「先等这条带上的叶子挨到一起。到时候，两头都来看看。见到一只，就顺着叶子看它往哪儿走。」\n\n路开放那天，邻居没喊孟岚，自己推过来了。小姑娘跟着她走到温室，回头瞧了瞧。草带里的苗刚立起来，还没能遮住土。她记清了两个观察点，说雨后再来。",
-    "explanation": "Fragmentation divides continuous habitat into smaller or more isolated patches. Replacing the same amount of habitat keeps the area on paper, but a different arrangement can change cover, movement routes and edges. In the story some planting goes alongside the accessible path as a continuous strip. How much this helps woodlice remains to be seen once it has grown in.",
-    "explanationZh": "栖息地破碎化会把原本连续的生境切成更小或更隔离的斑块。补回同样面积可以保住总量，配置不同仍会改变动物往来的连续遮蔽、路线与边缘。故事把部分植物沿路补成连接带，又保留了三米宽的无障碍路。连接带对潮虫实际能起多大作用，还要等植物长起来后观察。"
+    "storyBody": "The crew had laid a temporary board across part of the path to the greenhouse. I went to help Jo with her wheelchair. She held up a hand. “I’ve got this.”\n\nThe little front wheels rolled across. One clunk. Another turn of the big wheels and Jo was beside my daughter. Once after rain she’d waited ages for help getting out of the deep rut here.\n\n“Soon it’ll all be this smooth.” I opened the plan. “Three meters wide all the way to the greenhouse door.”\n\nMy daughter crouched by the board. “How will they get there?”\n\nShe lifted two leaves that touched. A pair of woodlice were scurrying along in the shade underneath.\n\nThe gardener said they’d replace every bit of planting lost to the path with new planting beside the greenhouse. On paper we wouldn’t lose any green space.\n\nMy daughter and I followed the stakes. Forty meters. A low grassy strip beside the old path connected the flower beds. Widening the path would cover the whole forty meters of grass. If all the replacement plants went at the far end, how far would a woodlouse here have to travel to find cover again?\n\nMy daughter dug a green pencil out of her bag and drew a line beside the pavement. An empty strip of land lay right there.\n\nThe crew measured it. They could keep the full three meters and use some of the plants to make a strip connecting the old beds. The rest would still go beside the greenhouse.\n\nOn opening day Jo wheeled herself all the way to the door. My daughter crouched down. Bare soil still showed between the new leaves.\n\nShe drew two green circles on the plan, one at each end. Her pencil tip slowly traced the whole green line between them. “When the leaves get big enough to hold hands,” she said, “let’s come back and see who takes this path.”",
+    "storyBodyZh": "工人给去温室的路临时铺了一段平板。我走过去想帮周阿姨推轮椅，她抬抬手：“这一段我自己来。”\n\n两个小轮子先过去，板子响了一声。再一转大轮子，周阿姨已经到了我女儿身边。下雨天，这段路上最深的那道车辙，曾经让她等人来帮忙等了好一阵。\n\n“以后全铺这么平。”我把图纸摊给她看，“一直铺到温室门口，三米宽。”\n\n女儿蹲在板子旁边问：“那它们怎么走？”\n\n她撩起两片挨在一起的叶子。底下两只小潮虫正沿着叶影往前钻。\n\n花工说，铺路占掉多少花草，就在温室旁边补足多少。图上加起来，绿地一分没少。\n\n我陪女儿顺着那排木桩走过去，走了四十米。旧路旁有一条低草带，连着两头的花丛。路一拓宽，四十米长的草带就会整个儿压到路面底下。要是全补到温室那头，留在这边的潮虫，走多远才有下一片叶子能躲？\n\n女儿从书包里掏出一支绿铅笔，贴着新路画了一条线。那儿正好有块空地。\n\n工人把空地量过，三米宽的平路照铺，从补种的花草里匀出一些，在路旁种成长条，把两头的老花丛接上。其余的仍补到温室边。\n\n开门那天，周阿姨自己转着轮子，一路到了温室。女儿蹲下来一瞧，新种的叶子之间还露着土。\n\n她在图上画了两个绿圈，路头一个，路尾一个。笔尖又顺着中间那条绿线慢慢走了一遍。“等叶子长到能手拉手了，”她说，“咱们再来看看谁走这条路。”",
+    "explanation": "Habitat fragmentation can isolate areas that were connected. Replacing all the plants at one end preserves total area but can leave forty meters without continuous cover.",
+    "explanationZh": "栖息地破碎化会使原来相连的生境变得隔离。把花草原样补足在另一头，总面积相同，中间四十米仍可能缺少连续遮蔽。"
   },
   {
     "id": "0531-chemical-equilibrium",
@@ -14871,42 +14913,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Chemistry",
     "fieldTitleZh": "化学",
     "mode": "mechanism-explainer",
-    "titleZh": "停在八和十六",
-    "summaryZh": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。",
+    "titleZh": "弟弟说，有东西眨眼睛",
+    "summaryZh": "科学馆里那块黑得像半夜的屏幕，在我俩手里停了。偏偏这时，后面排队的人越来越多。",
     "storyParagraphsZh": [
-      "“是不是卡住了？”弟弟按住科学馆的屏幕。蓝点八个，黄点十六个，数字半天没动。他俩排了很久，身后又有人在等。许夏摸到屏幕下的“重新开始”，想把他带回开头那一幕。那时二十四个点全是蓝的，数字跳得很快。",
-      "弟弟没让她按。“刚才这个点闪了。”同一张画面里，点可以从蓝变黄，也可以从黄变蓝。旁边还有个慢放键。许夏退开半步，让他自己按。",
-      "一个蓝点变黄，接着又一个。两个黄点也变蓝了。每个变过颜色的点外面都暂时留一道白圈。弟弟用指尖跟着圈数了一遍。画面走完一格，蓝点少了两个，又从黄点那儿添了两个。黄点也一样，添了两个，少了两个。",
-      "他让下一格也慢慢放完。白圈换了地方，数字还是八和十六。身后的人问轮到她了吗。弟弟从椅子上滑下来，把椅子往她那边推了推。“它还在跑，”他说，“慢一点你就能看见。”"
+      "“不是我弄坏的。”弟弟把两只手往背后一藏，连椅背也不敢扶了。",
+      "我们在科学馆的化学展厅排了大半天队，才轮上玩这块深蓝色的大屏幕。刚开始，二十四个蓝点挤在一个白框框里，角上写着“蓝点能变黄，黄点能变蓝。框里的点不许进出”。我一按开始，蓝点接二连三变黄，底下画点数的两条细线，蓝的往下掉，黄的往上蹿。",
+      "忽然，两条线一起走平了。蓝的停在八，黄的停在十六。等了半天，八，十六。还是八，十六。",
+      "身后有人问：“还要多久？”",
+      "我赶紧去按“重来”。弟弟忽然从背后抽出一只手，一把盖住按钮。",
+      "“刚才有个点朝我眨眼睛。”",
+      "旁边还有个慢放键。弟弟伸出食指，按了一下。",
+      "框里一个蓝点变黄，外头亮起一道小白圈。又一个。还没等我开口，两个黄点也变蓝了。屏幕走完一格，数字跳出来，八，十六。",
+      "“我来管蓝的。”他说，“我这边走了两个，从你那边来了两个。”",
+      "“我管黄的。先来了两个，又走了两个。”",
+      "我俩把下一格也慢慢放完。这次有几个白圈亮在了别的点上。两条线呢？一高一低，谁也没动。",
+      "后面的小姑娘踮着脚，想从我们中间看看出了什么事。弟弟从椅子上滑下来，把椅子推给她。",
+      "“没坏，”他说，“你让它慢一点，就看得见它在忙了。”"
     ],
     "overallZh": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。",
     "conceptNameZh": "化学平衡",
     "explanationParagraphsZh": [
-      "化学平衡是可逆反应的一种动态状态。在封闭体系、条件保持不变时，平衡下正向与逆向反应速率相同，宏观组成保持稳定。展项把蓝点和黄点的互相转化放慢给人看。平衡时每格各换两颗，两种颜色的总数仍分别是八和十六。两边相等的是转化速率，各有多少颗可以不同。"
+      "在封闭体系、条件不变时，可逆反应达到化学平衡，正逆两向的反应速率相同，宏观组成保持稳定。点数可以一个多一个少，颜色还在双向转换。"
     ],
     "moduleZh": {
-      "intro": "看见组成停在同一组数字后，再看两边是否还在转化。",
-      "diagramTitle": "为什么八和十六依然在动",
+      "intro": "屏幕上的两条线走平，什么还在变？",
+      "diagramTitle": "慢放一格看两边",
       "diagramSteps": [
-        "同一体系里有两种状态",
-        "起初两边的转化量不同",
-        "总数变化变小",
-        "放慢并分别数两种方向",
-        "相抵后组成保持稳定"
+        "开始",
+        "变色",
+        "结束"
       ],
       "diagramStepNotes": [
-        "全部二十四颗粒子都在屏幕同一体系内，蓝可以变黄，黄也可以变蓝。",
-        "开始全是蓝点，蓝能变黄，黄还很少，逆向事件少。",
-        "黄点多起来后，逆向转化也多了。展项后来停留在八蓝、十六黄。",
-        "放慢后，一格展示两个蓝变黄和两个黄变蓝。两种方向都在发生。",
-        "同一段时间内，蓝的减少量和增加量相抵。黄也一样。"
+        "八个蓝点，十六个黄点。",
+        "同一格内两个蓝点变黄，两个黄点变蓝。",
+        "两边各有进出，各自数量没变。下一格白圈换了位置。"
       ],
       "mapping": [
-        "点的颜色 → 教学模型中可逆反应的两种化学状态。",
-        "一格内分方向记数 → 在相同的时间里比较正向与逆向转化速率。"
+        "开始 → 八个蓝点，十六个黄点。",
+        "结束 → 两边各有进出，各自数量没变。下一格白圈换了位置。"
       ],
-      "boundary": "屏幕用固定步数画出理想平衡。真实体系中的单次事件可能涨落，观察的是宏观组成和平均速率。只看到数字不变，还要核对是否有物质进出以及反应是否仍在发生。",
-      "reflection": "若保持同样条件，左边有五十颗、右边有五颗，每分钟仍各有一颗换到对面，你能从中判断出什么？"
+      "boundary": "固定步数是演示的简化。真实微观事件有涨落，需看平均速率和体系条件。总量不变不能单独证明平衡。",
+      "reflection": "若每秒有三个蓝点变黄，一个黄点变蓝，哪条线会升高？"
     },
     "referencesZh": [
       {
@@ -14936,42 +14983,48 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "science-mechanism-mixed-14-pdc-b-edit-pass3-evidence.json"
       ]
     },
-    "title": "Still at Eight and Sixteen",
-    "summary": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other.",
+    "title": "My Brother Saw It Blink",
+    "summary": "The midnight-blue screen at the science museum froze on our turn. The line behind us kept growing.",
     "storyParagraphs": [
-      "“Is it stuck?” Emma’s brother had his finger on the museum screen. Eight blue dots, sixteen yellow. The numbers hadn’t changed in ages. They’d queued for a long time, and someone was already waiting behind them. Emma reached for Reset so he could go back to the beginning, when all twenty-four dots were blue and the numbers changed quickly.",
-      "Her brother stopped her. “That one just flashed.” A dot could turn from blue to yellow or from yellow to blue, right there on the same screen. There was a button to slow the display down. Emma stepped back and let him press it.",
-      "One blue dot turned yellow, then another. Two yellow dots turned blue as well. A white ring lingered around every dot that changed colour. He counted the rings with his finger. By the end of the step the blue side had lost two dots and gained two from the yellow side. Yellow had gained two and lost two as well.",
-      "He let the next step play slowly too. The rings appeared in different places. The numbers still read eight and sixteen. The person behind them asked if it was her turn. He slid off the chair and pushed it towards her. “It’s still going,” he said. “Slow it down and you can see.”"
+      "“I didn’t break it.” My brother tucked both hands behind his back. He wouldn’t even touch the chair.",
+      "We’d waited ages in the chemistry gallery to play with the big blue screen. At first twenty-four blue dots crowded inside a white box. In one corner, “Blue can turn yellow. Yellow can turn blue. No dots in or out.”",
+      "I pressed Start. One blue dot after another turned yellow. Below them two thin lines tracked the counts. Blue fell, yellow shot up.",
+      "Suddenly both went flat. Blue at eight, yellow at sixteen. We waited. Eight, sixteen. Still eight, sixteen.",
+      "“How much longer?” somebody behind us asked.",
+      "I reached for Restart. Out came one of my brother’s hands, straight over the button.",
+      "“A dot just blinked at me.”",
+      "There was a Slow Motion button beside it. My brother pressed it.",
+      "One blue dot turned yellow. A little white ring flashed around it. Then another. Before I could say anything, two yellow dots turned blue. One step finished. Up came the counts. Eight, sixteen.",
+      "“I’ve got blue,” my brother said. “Two went away and two came over from your side.”",
+      "“I’ve got yellow. Two came in and two went away.”",
+      "We let another step play in slow motion. Sure enough, some white rings lit up on different dots. The two lines? One high, one low. Neither had budged.",
+      "The girl behind us stood on tiptoe to see what the trouble was. My brother slid off the chair and pushed it her way.",
+      "“It’s working,” he said. “Slow it down and you’ll see how busy it is.”"
     ],
     "overall": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other.",
     "conceptName": "Chemical equilibrium",
     "explanationParagraphs": [
-      "Chemical equilibrium is a dynamic state of a reversible reaction. In a closed system under fixed conditions, the forward and reverse reactions occur at the same rate and the overall composition stays steady. The display slows down a model in which blue and yellow dots change into each other. At equilibrium two dots change each way per step, leaving eight blue dots and sixteen yellow. It is the rates that are equal. The amounts can differ."
+      "At chemical equilibrium in a closed system under constant conditions, forward and reverse rates match and the overall composition stays steady. The two counts may differ while conversion continues both ways."
     ],
     "module": {
-      "intro": "When the overall counts stop changing, check whether changes are still happening in both directions.",
-      "diagramTitle": "Why eight and sixteen stay put",
+      "intro": "What changes beneath two flat lines?",
+      "diagramTitle": "One slow step",
       "diagramSteps": [
-        "Two states in the same system",
-        "The two rates start out unequal",
-        "The net change becomes smaller",
-        "Slow it down and count both ways",
-        "The changes cancel out"
+        "Start",
+        "Change",
+        "Finish"
       ],
       "diagramStepNotes": [
-        "All twenty-four dots stay in the model. Blue can turn yellow, and yellow can turn blue.",
-        "At first, all the dots are blue. Blue can turn yellow, but there are few yellow dots to change back.",
-        "As more yellow dots appear, more can change back. The display later settles at eight blue and sixteen yellow.",
-        "With the display slowed down, one step shows two changing each way. Both processes are still active.",
-        "Over the same interval, blue gains as many as it loses. So does yellow."
+        "Eight blue dots and sixteen yellow.",
+        "Two blue dots turn yellow and two yellow dots turn blue in the same step.",
+        "Each color gains as many as it loses. The next step highlights different dots."
       ],
       "mapping": [
-        "The colour of a dot → One of two chemical states in the model.",
-        "Count each change in the same step → Compare the forward and reverse rates over the same time."
+        "Start → Eight blue dots and sixteen yellow.",
+        "Finish → Each color gains as many as it loses. The next step highlights different dots."
       ],
-      "boundary": "The animation uses regular steps to portray an ideal equilibrium. Individual events can fluctuate in a real system, so look at average rates and overall composition. Steady counts on their own also leave open other explanations, such as material flowing in and out.",
-      "reflection": "Under fixed conditions there are fifty units on the left and five on the right, and one changes in each direction every minute. What does that tell you?"
+      "boundary": "Fixed counts per step simplify the display. Real events fluctuate. Check average rates and conditions. Unchanging totals alone cannot prove equilibrium.",
+      "reflection": "If three blue dots turned yellow and one yellow turned blue each second, which line would climb?"
     },
     "references": [
       {
@@ -14989,10 +15042,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "status": "approved",
     "collection": "field-core-fables",
-    "storyBody": "“Is it stuck?” Emma’s brother had his finger on the museum screen. Eight blue dots, sixteen yellow. The numbers hadn’t changed in ages. They’d queued for a long time, and someone was already waiting behind them. Emma reached for Reset so he could go back to the beginning, when all twenty-four dots were blue and the numbers changed quickly.\n\nHer brother stopped her. “That one just flashed.” A dot could turn from blue to yellow or from yellow to blue, right there on the same screen. There was a button to slow the display down. Emma stepped back and let him press it.\n\nOne blue dot turned yellow, then another. Two yellow dots turned blue as well. A white ring lingered around every dot that changed colour. He counted the rings with his finger. By the end of the step the blue side had lost two dots and gained two from the yellow side. Yellow had gained two and lost two as well.\n\nHe let the next step play slowly too. The rings appeared in different places. The numbers still read eight and sixteen. The person behind them asked if it was her turn. He slid off the chair and pushed it towards her. “It’s still going,” he said. “Slow it down and you can see.”",
-    "storyBodyZh": "“是不是卡住了？”弟弟按住科学馆的屏幕。蓝点八个，黄点十六个，数字半天没动。他俩排了很久，身后又有人在等。许夏摸到屏幕下的“重新开始”，想把他带回开头那一幕。那时二十四个点全是蓝的，数字跳得很快。\n\n弟弟没让她按。“刚才这个点闪了。”同一张画面里，点可以从蓝变黄，也可以从黄变蓝。旁边还有个慢放键。许夏退开半步，让他自己按。\n\n一个蓝点变黄，接着又一个。两个黄点也变蓝了。每个变过颜色的点外面都暂时留一道白圈。弟弟用指尖跟着圈数了一遍。画面走完一格，蓝点少了两个，又从黄点那儿添了两个。黄点也一样，添了两个，少了两个。\n\n他让下一格也慢慢放完。白圈换了地方，数字还是八和十六。身后的人问轮到她了吗。弟弟从椅子上滑下来，把椅子往她那边推了推。“它还在跑，”他说，“慢一点你就能看见。”",
-    "explanation": "Chemical equilibrium is a dynamic state of a reversible reaction. In a closed system under fixed conditions, the forward and reverse reactions occur at the same rate and the overall composition stays steady. The display slows down a model in which blue and yellow dots change into each other. At equilibrium two dots change each way per step, leaving eight blue dots and sixteen yellow. It is the rates that are equal. The amounts can differ.",
-    "explanationZh": "化学平衡是可逆反应的一种动态状态。在封闭体系、条件保持不变时，平衡下正向与逆向反应速率相同，宏观组成保持稳定。展项把蓝点和黄点的互相转化放慢给人看。平衡时每格各换两颗，两种颜色的总数仍分别是八和十六。两边相等的是转化速率，各有多少颗可以不同。"
+    "storyBody": "“I didn’t break it.” My brother tucked both hands behind his back. He wouldn’t even touch the chair.\n\nWe’d waited ages in the chemistry gallery to play with the big blue screen. At first twenty-four blue dots crowded inside a white box. In one corner, “Blue can turn yellow. Yellow can turn blue. No dots in or out.”\n\nI pressed Start. One blue dot after another turned yellow. Below them two thin lines tracked the counts. Blue fell, yellow shot up.\n\nSuddenly both went flat. Blue at eight, yellow at sixteen. We waited. Eight, sixteen. Still eight, sixteen.\n\n“How much longer?” somebody behind us asked.\n\nI reached for Restart. Out came one of my brother’s hands, straight over the button.\n\n“A dot just blinked at me.”\n\nThere was a Slow Motion button beside it. My brother pressed it.\n\nOne blue dot turned yellow. A little white ring flashed around it. Then another. Before I could say anything, two yellow dots turned blue. One step finished. Up came the counts. Eight, sixteen.\n\n“I’ve got blue,” my brother said. “Two went away and two came over from your side.”\n\n“I’ve got yellow. Two came in and two went away.”\n\nWe let another step play in slow motion. Sure enough, some white rings lit up on different dots. The two lines? One high, one low. Neither had budged.\n\nThe girl behind us stood on tiptoe to see what the trouble was. My brother slid off the chair and pushed it her way.\n\n“It’s working,” he said. “Slow it down and you’ll see how busy it is.”",
+    "storyBodyZh": "“不是我弄坏的。”弟弟把两只手往背后一藏，连椅背也不敢扶了。\n\n我们在科学馆的化学展厅排了大半天队，才轮上玩这块深蓝色的大屏幕。刚开始，二十四个蓝点挤在一个白框框里，角上写着“蓝点能变黄，黄点能变蓝。框里的点不许进出”。我一按开始，蓝点接二连三变黄，底下画点数的两条细线，蓝的往下掉，黄的往上蹿。\n\n忽然，两条线一起走平了。蓝的停在八，黄的停在十六。等了半天，八，十六。还是八，十六。\n\n身后有人问：“还要多久？”\n\n我赶紧去按“重来”。弟弟忽然从背后抽出一只手，一把盖住按钮。\n\n“刚才有个点朝我眨眼睛。”\n\n旁边还有个慢放键。弟弟伸出食指，按了一下。\n\n框里一个蓝点变黄，外头亮起一道小白圈。又一个。还没等我开口，两个黄点也变蓝了。屏幕走完一格，数字跳出来，八，十六。\n\n“我来管蓝的。”他说，“我这边走了两个，从你那边来了两个。”\n\n“我管黄的。先来了两个，又走了两个。”\n\n我俩把下一格也慢慢放完。这次有几个白圈亮在了别的点上。两条线呢？一高一低，谁也没动。\n\n后面的小姑娘踮着脚，想从我们中间看看出了什么事。弟弟从椅子上滑下来，把椅子推给她。\n\n“没坏，”他说，“你让它慢一点，就看得见它在忙了。”",
+    "explanation": "At chemical equilibrium in a closed system under constant conditions, forward and reverse rates match and the overall composition stays steady. The two counts may differ while conversion continues both ways.",
+    "explanationZh": "在封闭体系、条件不变时，可逆反应达到化学平衡，正逆两向的反应速率相同，宏观组成保持稳定。点数可以一个多一个少，颜色还在双向转换。"
   },
   {
     "id": "0531-activation-energy",
@@ -15002,42 +15055,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Chemistry",
     "fieldTitleZh": "化学",
     "mode": "mechanism-explainer",
-    "titleZh": "明明在下面",
-    "summaryZh": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。",
+    "titleZh": "谷底明明在下面",
+    "summaryZh": "我敢跟同桌打赌，屏幕上那个小红点，闭着眼睛都能滚到谷底去。",
     "storyParagraphsZh": [
-      "接珠子的铁盒搁在活动桌下面，弹珠却第三次滚回林芸手里。弟弟把头探到桌下，敲了一下空盒。“明明在下面呀。”再过十分钟，他就要给同学演示这条轨道。",
-      "林芸没再发射。她把手指从发射台沿着轨道往前滑，滑到中段不得不抬起手腕。那一段先往上拱，珠子每次都差一点才到顶。弟弟从材料箱里翻出一段矮一些的坡，换进轨道中段的卡槽。发射台没挪，桌下的铁盒也没挪。",
-      "发射杆上贴着一小段胶带。林芸用同一颗珠子试了两回，两回都把杆拉到胶带线。装高坡时，弹珠爬高一截又滑回手边。换上矮坡，珠子翻过去，桌下立刻响了一声。",
-      "这回弟弟挑了高坡，把发射杆再往后拉一点。珠子刚翻过顶部就加速往下，敲得铁盒一震。第一排同学进来的时候，他没急着拿盒子给人看。他把发射杆推回胶带线上，把两截坡摆在桌边。“你挑一截。咱们猜盒子这回响不响。”"
+      "同桌的拇指按在秒表上。我把手指头放在教室屏幕上的红点旁边。",
+      "“走！”",
+      "红点往前一蹿，慢了，又慢了，最后一溜烟滚回我手指头跟前。",
+      "同桌说：“它还挺认人，又来找你了。”",
+      "我又点了一次。红点又回来了。",
+      "怪了。老师让我们替红点找一条去谷底的路，起点明明比谷底高一大截。我顺着那条黑线描过去，手腕不知不觉抬了起来。两头中间，横着一道高高的山脊。",
+      "我把上坡那段放大。红点每回都在快到顶的地方往回滑。既然这么认人，换条路试试？",
+      "我拿起笔，在原先那条路边上又画一条。从同一个起点出发，绕过最高那一段，从一个矮些的口子穿过去，沿着山背一路往下，落在原来那个谷底。",
+      "老师点开一组十个红点，有快有慢，头一个就是刚才那个。同桌按了按秒表：“看哪边先到五个。”",
+      "十个一起出发。先走原来的路，再换新路。每个红点出发时的速度都和前一次一样。跑得最快的五个，两回都过得去。高路上，另外五个全滑了回来。换到新路，十个里有八个翻了过去。那个老爱来找我的，也在里面。",
+      "同桌摁停秒表。一样是凑齐五个红点，这次新路用的时间短得多。",
+      "“你偷偷把谷底挪近了？”同桌问。",
+      "我把两张图往一块儿一叠。两头全合上了。中间，我的手指头刚好从那两道高低不同的山脊中间穿过去。"
     ],
     "overallZh": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。",
     "conceptNameZh": "活化能",
     "explanationParagraphsZh": [
-      "活化能是反应沿某条路径达到过渡状态所需跨过的能量门槛。轨道的起点和终点保持原位，换上矮坡后，以同样的方式发射的珠子才过得去。在化学里，产物比反应物能量低，也可能隔着很高的门槛。催化剂能提供门槛更低的反应路径，同一个反应的焓变不因此改变。"
+      "活化能可以想成沿一条反应路径要跨过的能量门槛。产物所在的能量位置较低，途中仍可能要先上坡。催化剂能提供门槛较低的路径，同一反应的焓变保持不变。"
     ],
     "moduleZh": {
-      "intro": "分别看起点到终点的能量差，以及起点到途中最高点的门槛。",
-      "diagramTitle": "铁盒一样低，坡还得先过去",
+      "intro": "两头都没挪，为什么更多红点能过去？",
+      "diagramTitle": "两道山口",
       "diagramSteps": [
-        "找出起点和终点",
-        "找中间的最高点",
-        "让两次发射处于同样条件",
-        "换成门槛较低的路径",
-        "用原路径再比一次"
+        "起点",
+        "中间",
+        "终点"
       ],
       "diagramStepNotes": [
-        "桌上的发射台和下方的铁盒保持原位。反应图也先标出反应物和产物。",
-        "中途先上坡，从起点到最高点这段对应活化能。",
-        "同一颗弹珠从同一胶带记号发射，装高坡时过不去。",
-        "矮坡版本越得过去，起点和终点并未改动。催化的相似处在于给出另一条门槛较低的路径。",
-        "装回高坡，给珠子更多起始能量也能过去。对给定反应路径，升温改变的是粒子能量的分布。"
+        "同一批红点，每个点两次出发的速度相同。",
+        "低山口让一些原先会滑回来的红点也能通过。",
+        "谷底的位置没变，这次第五个点较早到达。"
       ],
       "mapping": [
-        "发射台到铁盒的落差 → 单看反应物与产物的能量差。",
-        "发射台到坡顶的上升 → 单条反应路径的活化能。"
+        "起点 → 同一批红点，每个点两次出发的速度相同。",
+        "终点 → 谷底的位置没变，这次第五个点较早到达。"
       ],
-      "boundary": "珠子只有一次发射，化学体系里许多粒子有不同的能量，碰撞的方向也可能重要。这个模型不从坡高推算真实反应速率，也不靠反应焓判断自发性。",
-      "reflection": "两条反应路径的起点和终点相同，最高点却不同。仅有起终点的能量差，能判断什么，还缺什么？"
+      "boundary": "轨道只比喻门槛。真实反应还涉及粒子能量分布和相遇方向等，不能靠轨道计时求反应速率。",
+      "reflection": "若两条反应路径只在中间的最高处不同，能说终点能量也随之改变吗？"
     },
     "referencesZh": [
       {
@@ -15066,42 +15124,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "science-mechanism-mixed-14-pdc-b-edit-pass2-evidence.json"
       ]
     },
-    "title": "But It’s Down There",
-    "summary": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings.",
+    "title": "But the Valley’s Down There",
+    "summary": "I’d bet my desk partner the red dot on our classroom screen could make it to the valley with its eyes closed.",
     "storyParagraphs": [
-      "The tin box sat below the activity table, but the marble rolled back into Grace’s hand for the third time. Her brother put his head under the table and tapped the empty tin. “But it’s down there.” In ten minutes he was supposed to show the track to his class.",
-      "Grace didn’t launch it again. She ran a finger along the track from the start until she had to lift her wrist. In the middle it rose, and the marble had fallen just short of the top on every run. Her brother found a lower rise in the supply box and clipped it into the middle of the track. The launcher stayed where it was. So did the tin below the table.",
-      "There was a strip of tape on the launcher. Grace used the same marble for both runs and pulled the handle back to the tape each time. With the higher rise in place, the marble climbed partway and slid back to her hand. When they fitted the lower one, the marble cleared it and there was a clink under the table.",
-      "This time he picked the higher rise and pulled the handle back a little farther. The marble just cleared the top, then picked up speed and rattled the tin. When the first classmates came in, he didn’t reach down to show them the box. He set the handle back at the tape and put both rises on the table. “Pick one. Do you think the tin will ring?”"
+      "My partner’s thumb hovered over the stopwatch. I set my finger beside the red dot on the screen.",
+      "“Go!”",
+      "The dot shot forward, slowed, slowed some more, then came racing back to my fingertip.",
+      "“It likes you,” my partner said. “It came back.”",
+      "I tapped again. Back it came.",
+      "Our teacher had asked us to find a way down to the valley. The starting point was miles above it. I traced the black line and felt my wrist lift. Between the two ends ran a high ridge.",
+      "I zoomed in. Every time, just short of the top, the dot rolled back. Maybe my little friend needed another route.",
+      "I drew one beside the first. Same start. Around the highest part of the ridge, through a lower pass, then down the other side into the very same valley.",
+      "Our teacher called up ten dots, some fast, some slow. The first was my old friend. My partner set the watch to zero. “Let’s time how long it takes five to get there.”",
+      "All ten set off together. First the old route, then the new one. Each dot started at the same speed as on its first run. The five fastest made it both ways. The other five rolled back on the high route. Eight out of ten made it over the lower pass, my little friend among them.",
+      "My partner stopped his watch. In this test five dots reached the valley much sooner on the new route.",
+      "“Did you move the valley closer?” my partner asked.",
+      "I laid one drawing over the other. The ends matched perfectly. In the middle, there was just room to run a finger between the two ridges."
     ],
     "overall": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings.",
     "conceptName": "Activation energy",
     "explanationParagraphs": [
-      "Activation energy is the energy barrier from the reactants to the transition state for a given reaction path. The track keeps its start and finish in the same places. Fitting the lower rise lets the same launch get the marble over. A chemical reaction can end at a lower energy and still have a high barrier. A catalyst can provide a lower-barrier route while leaving the reaction’s overall enthalpy change unchanged."
+      "Activation energy can be pictured as an energy barrier on a reaction path. Even lower-energy products may lie beyond a climb. A catalyst can offer a lower-barrier route while the enthalpy change of the reaction stays the same."
     ],
     "module": {
-      "intro": "Compare the overall energy change with the energy needed to reach the highest point along the path.",
-      "diagramTitle": "Same low finish, a different rise",
+      "intro": "Why did more dots get through with both ends fixed?",
+      "diagramTitle": "Two passes",
       "diagramSteps": [
-        "Find the start and finish",
-        "Find the highest point",
-        "Keep the launch the same",
-        "Try a path with a lower barrier",
-        "Return to the first path"
+        "Start",
+        "Middle",
+        "End"
       ],
       "diagramStepNotes": [
-        "The launcher and tin stay where they were. A reaction diagram likewise marks the energies of reactants and products.",
-        "The track rises first. The climb from the start to its highest point stands for activation energy.",
-        "The same marble starts at the same tape mark. It fails to clear the higher rise.",
-        "It clears the lower rise without changing the start or finish. A catalyst can similarly offer another route with a lower activation barrier.",
-        "On the original path, a stronger launch can also work. For a given chemical pathway, heating changes the range of particle energies."
+        "Each dot starts both runs at the same speed.",
+        "The lower pass lets some dots through that would have rolled back.",
+        "The valley stays put. In this test the fifth dot arrives sooner."
       ],
       "mapping": [
-        "Drop from launcher to tin → The difference between the energies of the reactants and products.",
-        "Climb from launcher to the top of the rise → The activation energy along one reaction path."
+        "Start → Each dot starts both runs at the same speed.",
+        "End → The valley stays put. In this test the fifth dot arrives sooner."
       ],
-      "boundary": "A single marble stands in for a system with many particles at different energies. Collision orientation can matter too. The track does not predict actual reaction rates, and the reaction’s enthalpy change alone does not determine spontaneity.",
-      "reflection": "Two reaction paths have the same endpoints but different peak heights. What can you tell from the endpoints alone, and what else would you need to compare?"
+      "boundary": "The track illustrates a barrier. Real reactions involve distributions of energy and factors such as encounter orientation. The timer cannot measure a chemical rate.",
+      "reflection": "If only the highest points of two routes differ, must the energy at the finish change too?"
     },
     "references": [
       {
@@ -15119,10 +15182,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "status": "approved",
     "collection": "field-core-fables",
-    "storyBody": "The tin box sat below the activity table, but the marble rolled back into Grace’s hand for the third time. Her brother put his head under the table and tapped the empty tin. “But it’s down there.” In ten minutes he was supposed to show the track to his class.\n\nGrace didn’t launch it again. She ran a finger along the track from the start until she had to lift her wrist. In the middle it rose, and the marble had fallen just short of the top on every run. Her brother found a lower rise in the supply box and clipped it into the middle of the track. The launcher stayed where it was. So did the tin below the table.\n\nThere was a strip of tape on the launcher. Grace used the same marble for both runs and pulled the handle back to the tape each time. With the higher rise in place, the marble climbed partway and slid back to her hand. When they fitted the lower one, the marble cleared it and there was a clink under the table.\n\nThis time he picked the higher rise and pulled the handle back a little farther. The marble just cleared the top, then picked up speed and rattled the tin. When the first classmates came in, he didn’t reach down to show them the box. He set the handle back at the tape and put both rises on the table. “Pick one. Do you think the tin will ring?”",
-    "storyBodyZh": "接珠子的铁盒搁在活动桌下面，弹珠却第三次滚回林芸手里。弟弟把头探到桌下，敲了一下空盒。“明明在下面呀。”再过十分钟，他就要给同学演示这条轨道。\n\n林芸没再发射。她把手指从发射台沿着轨道往前滑，滑到中段不得不抬起手腕。那一段先往上拱，珠子每次都差一点才到顶。弟弟从材料箱里翻出一段矮一些的坡，换进轨道中段的卡槽。发射台没挪，桌下的铁盒也没挪。\n\n发射杆上贴着一小段胶带。林芸用同一颗珠子试了两回，两回都把杆拉到胶带线。装高坡时，弹珠爬高一截又滑回手边。换上矮坡，珠子翻过去，桌下立刻响了一声。\n\n这回弟弟挑了高坡，把发射杆再往后拉一点。珠子刚翻过顶部就加速往下，敲得铁盒一震。第一排同学进来的时候，他没急着拿盒子给人看。他把发射杆推回胶带线上，把两截坡摆在桌边。“你挑一截。咱们猜盒子这回响不响。”",
-    "explanation": "Activation energy is the energy barrier from the reactants to the transition state for a given reaction path. The track keeps its start and finish in the same places. Fitting the lower rise lets the same launch get the marble over. A chemical reaction can end at a lower energy and still have a high barrier. A catalyst can provide a lower-barrier route while leaving the reaction’s overall enthalpy change unchanged.",
-    "explanationZh": "活化能是反应沿某条路径达到过渡状态所需跨过的能量门槛。轨道的起点和终点保持原位，换上矮坡后，以同样的方式发射的珠子才过得去。在化学里，产物比反应物能量低，也可能隔着很高的门槛。催化剂能提供门槛更低的反应路径，同一个反应的焓变不因此改变。"
+    "storyBody": "My partner’s thumb hovered over the stopwatch. I set my finger beside the red dot on the screen.\n\n“Go!”\n\nThe dot shot forward, slowed, slowed some more, then came racing back to my fingertip.\n\n“It likes you,” my partner said. “It came back.”\n\nI tapped again. Back it came.\n\nOur teacher had asked us to find a way down to the valley. The starting point was miles above it. I traced the black line and felt my wrist lift. Between the two ends ran a high ridge.\n\nI zoomed in. Every time, just short of the top, the dot rolled back. Maybe my little friend needed another route.\n\nI drew one beside the first. Same start. Around the highest part of the ridge, through a lower pass, then down the other side into the very same valley.\n\nOur teacher called up ten dots, some fast, some slow. The first was my old friend. My partner set the watch to zero. “Let’s time how long it takes five to get there.”\n\nAll ten set off together. First the old route, then the new one. Each dot started at the same speed as on its first run. The five fastest made it both ways. The other five rolled back on the high route. Eight out of ten made it over the lower pass, my little friend among them.\n\nMy partner stopped his watch. In this test five dots reached the valley much sooner on the new route.\n\n“Did you move the valley closer?” my partner asked.\n\nI laid one drawing over the other. The ends matched perfectly. In the middle, there was just room to run a finger between the two ridges.",
+    "storyBodyZh": "同桌的拇指按在秒表上。我把手指头放在教室屏幕上的红点旁边。\n\n“走！”\n\n红点往前一蹿，慢了，又慢了，最后一溜烟滚回我手指头跟前。\n\n同桌说：“它还挺认人，又来找你了。”\n\n我又点了一次。红点又回来了。\n\n怪了。老师让我们替红点找一条去谷底的路，起点明明比谷底高一大截。我顺着那条黑线描过去，手腕不知不觉抬了起来。两头中间，横着一道高高的山脊。\n\n我把上坡那段放大。红点每回都在快到顶的地方往回滑。既然这么认人，换条路试试？\n\n我拿起笔，在原先那条路边上又画一条。从同一个起点出发，绕过最高那一段，从一个矮些的口子穿过去，沿着山背一路往下，落在原来那个谷底。\n\n老师点开一组十个红点，有快有慢，头一个就是刚才那个。同桌按了按秒表：“看哪边先到五个。”\n\n十个一起出发。先走原来的路，再换新路。每个红点出发时的速度都和前一次一样。跑得最快的五个，两回都过得去。高路上，另外五个全滑了回来。换到新路，十个里有八个翻了过去。那个老爱来找我的，也在里面。\n\n同桌摁停秒表。一样是凑齐五个红点，这次新路用的时间短得多。\n\n“你偷偷把谷底挪近了？”同桌问。\n\n我把两张图往一块儿一叠。两头全合上了。中间，我的手指头刚好从那两道高低不同的山脊中间穿过去。",
+    "explanation": "Activation energy can be pictured as an energy barrier on a reaction path. Even lower-energy products may lie beyond a climb. A catalyst can offer a lower-barrier route while the enthalpy change of the reaction stays the same.",
+    "explanationZh": "活化能可以想成沿一条反应路径要跨过的能量门槛。产物所在的能量位置较低，途中仍可能要先上坡。催化剂能提供门槛较低的路径，同一反应的焓变保持不变。"
   },
   {
     "id": "0531-stoichiometry",
@@ -15132,42 +15195,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Chemistry",
     "fieldTitleZh": "化学",
     "mode": "mechanism-explainer",
-    "titleZh": "还有一对翅膀",
-    "summaryZh": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。",
+    "titleZh": "最后一只蝴蝶",
+    "summaryZh": "我催姐姐快点儿送翅膀来。她刚找到一整箱，我又改了主意。",
     "storyParagraphsZh": [
-      "周梨给六个小纸袋都贴好了名字。再过五分钟，来做蝴蝶牌的孩子就要进门。她端着两盘零件走到秤边，想看看要不要回库房再找一点。秤只记零件的重量，沉底扣那盘四十克，轻翅膀那盘二十四克。“翅膀少了。”她给正在库房的同事发了条消息。",
-      "桌角立着一只做好的蝴蝶。周梨翻到背面，压着两片翅膀的是一枚底扣。底扣每枚八克，四十克其实只有五枚。翅膀每片两克，二十四克倒有十二片。她拣出一枚底扣、两片翅膀，放进第一个袋。后面的袋子照样装。",
-      "到第五个袋，她的手指碰到空盘底。另一只盘里还有一左一右两片，第六只要用的翅膀都在。手机亮了，同事发来一张纸盒的照片，里面都是翅膀。周梨回道：“这盘不用补。底扣还差一枚。”",
-      "第一个孩子推门进来时，同事从楼梯口赶回来，把底扣往桌上一放。周梨没再上秤。她把底扣放进最后一只袋，跟那对翅膀碰了一下，小纸袋里咔哒一声。"
+      "社区的手工课，今天做蝴蝶胸牌。六个小朋友，六只纸袋。我把名字一个个写上去，唯独最后那个“苗”字，写得特别大。妹妹头一回报名，怕我把她漏了。",
+      "我的大姐在楼上库房等消息。我把两盘零件拿去称，扣掉盘子，底扣四十克，翅膀才二十四克。",
+      "“快送点翅膀下来。”",
+      "消息发出去，我把做好的样品翻过来。咦，每枚底扣上有两个小槽。一左一右，各插进去一片翅膀。",
+      "我拎起一片翅膀往秤上一搁，两克。二十四克，够十二片。我把左翅、右翅各摆一排，正好各六片。再往秤上放一枚底扣，八克。四十克，怎么才五枚呀。",
+      "我把一枚底扣、两片翅膀装进第一只袋。再来一枚，两片。第五只装完，手往盘子里一探，指尖碰到凉冰冰的盘底。",
+      "只剩小苗的袋子了。我把一左一右两片翅膀放进去，拿起来一晃，一点声音都没有。手机亮了。姐姐发来的照片里，一大箱子全是翅膀。",
+      "“翅膀不缺。帮我拿一枚底扣，就一枚！”",
+      "“找着了，在小抽屉里！”",
+      "门一开，六个小朋友挤进来。姐姐从楼梯上赶下来，把一枚底扣往写着“苗”的那只袋里一放。嗒。",
+      "妹妹伸出手：“我的呢？”",
+      "我把最后那只袋子递给她。她摇一摇，又摇一摇，咔嗒，咔嗒。",
+      "“我也有！”她把袋子贴到耳朵旁边，跟身旁的小朋友说，“你听，我的跟你的一样响。”"
     ],
     "overallZh": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。",
     "conceptNameZh": "化学计量",
     "explanationParagraphsZh": [
-      "化学计量用配平方程中的系数，确定反应物消耗和产物形成的比例。系数比的是粒子数或物质的量。给定质量时，先用各自的摩尔质量换成摩尔数，再按系数比较哪种反应物先用完。蝴蝶每只用一个底扣和两片翅膀。四十克底扣有五枚，二十四克翅膀有十二片。按每只所需份数计算，两盘分别够做五只和六只，底扣限制了起初能做的数量。"
+      "化学计量用配平方程中的系数比较粒子数或物质的量。给定质量时，先用各自的摩尔质量换算摩尔数，再按系数看谁先用完。蝴蝶把这两步换成了数零件和配套。"
     ],
     "moduleZh": {
-      "intro": "先把重量换成可用的份数，再按一组需要多少来算。",
-      "diagramTitle": "第六只蝴蝶究竟少什么",
+      "intro": "为什么较重的一盘反而先空？",
+      "diagramTitle": "六个纸袋里的配比",
       "diagramSteps": [
-        "称出各自的重量",
-        "换算有多少份",
-        "确认每组的比例",
-        "比较各自够做几组",
-        "算出理论数量与剩余"
+        "翅膀",
+        "底扣",
+        "配套"
       ],
       "diagramStepNotes": [
-        "底扣总重四十克，翅膀二十四克。只比较克数会把轻的翅膀看成不够。",
-        "各自除以单件重量，分别是五枚和十二片。化学中的对应操作是用质量除以摩尔质量。",
-        "每只蝴蝶都需要一枚底扣和两片翅膀。反应中对应的是配平方程给出的系数比。",
-        "底扣能配五只，翅膀能配六只。每种材料可配出的组数要分开算。",
-        "起初最多配五套，底扣用完，翅膀剩两片。补一枚底扣后才够六套。"
+        "二十四克，每片两克，左右各六片。",
+        "四十克，每枚八克，只有五枚。",
+        "一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
       ],
       "mapping": [
-        "每件零件的重量 → 同样质量下，不同物质的摩尔数可以不同。",
-        "每只用一枚和两片 → 配平方程的系数告诉我们消耗的物质的量比例。"
+        "翅膀 → 二十四克，每片两克，左右各六片。",
+        "配套 → 一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
       ],
-      "boundary": "这里按固定配比数出的是理论上限。真实化学反应可能因未反应完全、其他反应或收集损失，实际取得的产物更少。",
-      "reflection": "在虚构反应 A + 2 B → C 中，起初有 5 mol A 和 12 mol B。按方程完全反应，最多有多少 C？哪一种会剩？"
+      "boundary": "固定配比给出理论上限。真实化学反应可能没进行完全，也可能有副反应或收集损失。",
+      "reflection": "如果原来有七枚底扣和十二片左右各半的翅膀，先用完哪一种？"
     },
     "referencesZh": [
       {
@@ -15183,42 +15251,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持限制反应物约束理论产量，并区分理论量与实际收得量；过量反应物可在理想计算中剩余。"
       }
     ],
-    "title": "One Pair of Wings Left",
-    "summary": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing.",
+    "title": "The Last Butterfly",
+    "summary": "I texted my sister to hurry up with more wings. She’d just found a whole box when I changed my mind.",
     "storyParagraphs": [
-      "Leah had put names on six little paper bags. The children were due in five minutes to make their butterfly badges. She took both trays of parts to the scale to see whether she should ask for more. The scale showed just the weight of the parts. The heavy backings came to forty grams, the light wings to twenty-four. “Could you find more wings?” she texted her colleague in the storeroom.",
-      "A finished butterfly stood at the corner of the table. Leah turned it over. One backing held two wings in place. A backing weighed eight grams, so forty grams gave her just five. Each wing weighed two grams, so twenty-four grams gave her twelve. She put one backing and two wings in the first bag and went on packing the others the same way.",
-      "Her fingers touched the bottom of the tray at bag five. The other tray still held one left wing and one right wing, all the wings she needed for the sixth butterfly. Her phone lit up with a picture from her colleague: a box full of wings. Leah wrote back, “We’re fine for wings. One more backing, please.”",
-      "The first child pushed the door open just as her colleague made it back from the stairs and set a backing on the table. Leah didn’t take it to the scale. She slipped it into the last bag. It tapped the pair of wings with a little click."
+      "Butterfly badges at the community craft class today. Six children, six paper bags. I wrote the names one by one. The last, Mia, in extra big letters. My little sister’s very first class. She was afraid I’d leave her out.",
+      "My big sister was waiting upstairs in the storeroom. I weighed both trays of parts. Minus the trays, forty grams of backs and just twenty-four grams of wings.",
+      "“More wings down here, please. Quick!”",
+      "Message sent. I turned the sample butterfly over. Two slots in each back. One wing on the left and one on the right.",
+      "I set a wing on the scale. Two grams. Twenty-four grams made twelve wings. I sorted them into lefts and rights. Six of each. A single back? Eight grams. How could forty grams be just five backs?",
+      "One back and two wings in the first bag. Another back, another pair. Fifth bag done. I reached out and my fingertips met cold metal at the bottom of the tray.",
+      "Only Mia’s bag left. I slipped in a left wing and a right wing. Gave the bag a shake. Not a sound. My phone lit up. A picture from upstairs of a whole box of wings.",
+      "“Plenty of wings. One more back, please. Just one!”",
+      "“Found one in the little drawer!”",
+      "The door opened. Six children crowded in. My big sister came down the stairs and slipped one back into the bag marked Mia. Click.",
+      "Mia held out both hands. “Where’s mine?”",
+      "I passed her the last bag. She shook it once. Twice. Click, click.",
+      "“I’ve got one too!” She held it to her ear and turned to the child beside her. “Listen! Mine sounds just like yours.”"
     ],
     "overall": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing.",
     "conceptName": "Stoichiometry",
     "explanationParagraphs": [
-      "Reaction stoichiometry uses the coefficients of a balanced equation to determine the proportions of reactants consumed and products formed. The coefficients give ratios of particles or moles. If the starting amounts are given by mass, first divide by the molar masses, then use the coefficients to find which reactant would run out first. Each butterfly needs one backing and two wings. Forty grams gives five backings and twenty-four grams gives twelve wings. The supplies can make five and six sets respectively, so the backings limit how many complete sets Leah can make at first."
+      "Stoichiometry uses coefficients in a balanced equation to compare particle counts or amounts in moles. Convert masses to moles using each substance’s molar mass, then compare with the required ratios. The badges model these steps with pieces and sets."
     ],
     "module": {
-      "intro": "Convert the weights to available amounts, then check how much of each you need per set.",
-      "diagramTitle": "What the sixth butterfly is missing",
+      "intro": "Why did the heavier tray run out first?",
+      "diagramTitle": "Six bags and a ratio",
       "diagramSteps": [
-        "Weigh the two supplies",
-        "Convert mass into counts",
-        "Check the ratio for each set",
-        "Compare how many sets each supply allows",
-        "Find the maximum and what remains"
+        "Wings",
+        "Backs",
+        "Match"
       ],
       "diagramStepNotes": [
-        "The backings weigh forty grams and the wings twenty-four. Looking at grams alone makes the wings seem scarce.",
-        "Dividing by the weight per piece gives five backings and twelve wings. In chemistry, divide mass by molar mass to get moles.",
-        "One butterfly needs one backing and two wings. In chemistry, the balanced equation gives the ratio.",
-        "The backings allow five sets and the wings six. Work out each limit separately.",
-        "Five full sets use up the backings and leave two wings. One more backing makes a sixth set possible."
+        "Twenty-four grams at two grams each. Six lefts and six rights.",
+        "Forty grams at eight grams each. Just five.",
+        "One back per pair of wings. At most five butterflies, with two wings left over."
       ],
       "mapping": [
-        "Weight per piece → Equal masses of different substances can represent different numbers of moles.",
-        "One backing and two wings → The ratios of amounts consumed come from the balanced equation."
+        "Wings → Twenty-four grams at two grams each. Six lefts and six rights.",
+        "Match → One back per pair of wings. At most five butterflies, with two wings left over."
       ],
-      "boundary": "The fixed ratio gives a theoretical maximum. An actual chemical reaction may yield less product because it is incomplete, other reactions take place, or some product is lost during collection.",
-      "reflection": "A made-up reaction is A + 2 B → C. It starts with 5 mol of A and 12 mol of B. If it runs as far as the equation allows, how much C can form and what remains?"
+      "boundary": "Fixed ratios give a theoretical limit. Incomplete reaction, side reactions or collection losses can reduce actual yield.",
+      "reflection": "With seven backs and six matched pairs of wings, which part would run out first?"
     },
     "references": [
       {
@@ -15249,10 +15322,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Leah had put names on six little paper bags. The children were due in five minutes to make their butterfly badges. She took both trays of parts to the scale to see whether she should ask for more. The scale showed just the weight of the parts. The heavy backings came to forty grams, the light wings to twenty-four. “Could you find more wings?” she texted her colleague in the storeroom.\n\nA finished butterfly stood at the corner of the table. Leah turned it over. One backing held two wings in place. A backing weighed eight grams, so forty grams gave her just five. Each wing weighed two grams, so twenty-four grams gave her twelve. She put one backing and two wings in the first bag and went on packing the others the same way.\n\nHer fingers touched the bottom of the tray at bag five. The other tray still held one left wing and one right wing, all the wings she needed for the sixth butterfly. Her phone lit up with a picture from her colleague: a box full of wings. Leah wrote back, “We’re fine for wings. One more backing, please.”\n\nThe first child pushed the door open just as her colleague made it back from the stairs and set a backing on the table. Leah didn’t take it to the scale. She slipped it into the last bag. It tapped the pair of wings with a little click.",
-    "storyBodyZh": "周梨给六个小纸袋都贴好了名字。再过五分钟，来做蝴蝶牌的孩子就要进门。她端着两盘零件走到秤边，想看看要不要回库房再找一点。秤只记零件的重量，沉底扣那盘四十克，轻翅膀那盘二十四克。“翅膀少了。”她给正在库房的同事发了条消息。\n\n桌角立着一只做好的蝴蝶。周梨翻到背面，压着两片翅膀的是一枚底扣。底扣每枚八克，四十克其实只有五枚。翅膀每片两克，二十四克倒有十二片。她拣出一枚底扣、两片翅膀，放进第一个袋。后面的袋子照样装。\n\n到第五个袋，她的手指碰到空盘底。另一只盘里还有一左一右两片，第六只要用的翅膀都在。手机亮了，同事发来一张纸盒的照片，里面都是翅膀。周梨回道：“这盘不用补。底扣还差一枚。”\n\n第一个孩子推门进来时，同事从楼梯口赶回来，把底扣往桌上一放。周梨没再上秤。她把底扣放进最后一只袋，跟那对翅膀碰了一下，小纸袋里咔哒一声。",
-    "explanation": "Reaction stoichiometry uses the coefficients of a balanced equation to determine the proportions of reactants consumed and products formed. The coefficients give ratios of particles or moles. If the starting amounts are given by mass, first divide by the molar masses, then use the coefficients to find which reactant would run out first. Each butterfly needs one backing and two wings. Forty grams gives five backings and twenty-four grams gives twelve wings. The supplies can make five and six sets respectively, so the backings limit how many complete sets Leah can make at first.",
-    "explanationZh": "化学计量用配平方程中的系数，确定反应物消耗和产物形成的比例。系数比的是粒子数或物质的量。给定质量时，先用各自的摩尔质量换成摩尔数，再按系数比较哪种反应物先用完。蝴蝶每只用一个底扣和两片翅膀。四十克底扣有五枚，二十四克翅膀有十二片。按每只所需份数计算，两盘分别够做五只和六只，底扣限制了起初能做的数量。"
+    "storyBody": "Butterfly badges at the community craft class today. Six children, six paper bags. I wrote the names one by one. The last, Mia, in extra big letters. My little sister’s very first class. She was afraid I’d leave her out.\n\nMy big sister was waiting upstairs in the storeroom. I weighed both trays of parts. Minus the trays, forty grams of backs and just twenty-four grams of wings.\n\n“More wings down here, please. Quick!”\n\nMessage sent. I turned the sample butterfly over. Two slots in each back. One wing on the left and one on the right.\n\nI set a wing on the scale. Two grams. Twenty-four grams made twelve wings. I sorted them into lefts and rights. Six of each. A single back? Eight grams. How could forty grams be just five backs?\n\nOne back and two wings in the first bag. Another back, another pair. Fifth bag done. I reached out and my fingertips met cold metal at the bottom of the tray.\n\nOnly Mia’s bag left. I slipped in a left wing and a right wing. Gave the bag a shake. Not a sound. My phone lit up. A picture from upstairs of a whole box of wings.\n\n“Plenty of wings. One more back, please. Just one!”\n\n“Found one in the little drawer!”\n\nThe door opened. Six children crowded in. My big sister came down the stairs and slipped one back into the bag marked Mia. Click.\n\nMia held out both hands. “Where’s mine?”\n\nI passed her the last bag. She shook it once. Twice. Click, click.\n\n“I’ve got one too!” She held it to her ear and turned to the child beside her. “Listen! Mine sounds just like yours.”",
+    "storyBodyZh": "社区的手工课，今天做蝴蝶胸牌。六个小朋友，六只纸袋。我把名字一个个写上去，唯独最后那个“苗”字，写得特别大。妹妹头一回报名，怕我把她漏了。\n\n我的大姐在楼上库房等消息。我把两盘零件拿去称，扣掉盘子，底扣四十克，翅膀才二十四克。\n\n“快送点翅膀下来。”\n\n消息发出去，我把做好的样品翻过来。咦，每枚底扣上有两个小槽。一左一右，各插进去一片翅膀。\n\n我拎起一片翅膀往秤上一搁，两克。二十四克，够十二片。我把左翅、右翅各摆一排，正好各六片。再往秤上放一枚底扣，八克。四十克，怎么才五枚呀。\n\n我把一枚底扣、两片翅膀装进第一只袋。再来一枚，两片。第五只装完，手往盘子里一探，指尖碰到凉冰冰的盘底。\n\n只剩小苗的袋子了。我把一左一右两片翅膀放进去，拿起来一晃，一点声音都没有。手机亮了。姐姐发来的照片里，一大箱子全是翅膀。\n\n“翅膀不缺。帮我拿一枚底扣，就一枚！”\n\n“找着了，在小抽屉里！”\n\n门一开，六个小朋友挤进来。姐姐从楼梯上赶下来，把一枚底扣往写着“苗”的那只袋里一放。嗒。\n\n妹妹伸出手：“我的呢？”\n\n我把最后那只袋子递给她。她摇一摇，又摇一摇，咔嗒，咔嗒。\n\n“我也有！”她把袋子贴到耳朵旁边，跟身旁的小朋友说，“你听，我的跟你的一样响。”",
+    "explanation": "Stoichiometry uses coefficients in a balanced equation to compare particle counts or amounts in moles. Convert masses to moles using each substance’s molar mass, then compare with the required ratios. The badges model these steps with pieces and sets.",
+    "explanationZh": "化学计量用配平方程中的系数比较粒子数或物质的量。给定质量时，先用各自的摩尔质量换算摩尔数，再按系数看谁先用完。蝴蝶把这两步换成了数零件和配套。"
   },
   {
     "id": "0532-plate-tectonics",
@@ -15262,43 +15335,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Earth sciences",
     "fieldTitleZh": "地球科学",
     "mode": "mechanism-explainer",
-    "titleZh": "第二幕还冒烟吗",
-    "summaryZh": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。",
+    "titleZh": "第二声铃响的时候",
+    "summaryZh": "弟弟好不容易争到一个角色。排练到一半，我才告诉他，第二幕可能轮不到他了。",
     "storyParagraphsZh": [
-      "“我现在举烟吗？”弟弟把纸烟举到了灯前。林禾赶紧拉低他的手。礼堂门口已经有人探头。他刚给第一幕举过烟，现在险些又让第二幕的山冒了烟。",
-      "这是学校开放日的影子戏。第一张图画着海底和大陆，第二张画着两块大陆。两图各有一对朝中间指的箭头。林禾原先用的是同一排火山，图一换，弟弟听见铃响就照样举烟。",
-      "她翻过第一张教学图，背面画着地下的样子。海底那块板往大陆下方斜着沉，地震点也从海沟附近一路标到内陆更深的地方。图上还画了沉下去的板片释放的水。水促使上方一部分岩石熔化，岩浆可能再往上走。弟弟照图压低海底那端，把纸烟移到了陆地这一头。",
-      "轮到第二幕，他在桌下找那条往下走的纸片。林禾给他看另一张侧面图。地下画的是两边大陆抵住、挤短、叠厚。这一幕没有画第一幕那段正在下沉的海底板片。林禾叠起两张棕纸，剪出一排高峰。弟弟把刚伸向纸烟的手挪开，扶住了棕纸底下那一层。",
-      "台下坐满了人。第二道铃声响起，两个箭头和第一幕一样朝中间移。墙上的山升了起来。弟弟一直扶着山脚，纸烟躺在他空出来的椅子上。"
+      "弟弟用白纸剪了一缕烟。第一幕演完，刚把它放下，转眼又举到了灯前。我赶紧抓住他的袖口。",
+      "“还没响铃呢！”",
+      "弟弟委屈得很。学校影子戏，一共两幕，他只管听铃举烟。两张地图上都是两个箭头脑袋对着脑袋往中间挤。我昨天还把他那把小椅子往灯旁边挪，说好两回都要冒烟的。",
+      "可我刚把第一张教学图翻了个面。背后的图，把地底下也画出来了。",
+      "海底的板块斜着弯下去，钻到大陆底下。沉下去的板片放出水，让它上方地幔中的一些岩石更容易熔化。要是岩浆再往上升，陆地这一头就可能长出一排火山。",
+      "我拉着弟弟重新排了一回。我把一张蓝纸的边往下压，弟弟在图上找到了地底下那块会熔化的地方，手往上一比，烟得往海岸线里头挪一挪。灯一开，墙上那缕白烟袅袅升起来。",
+      "第二张图翻过来，他蹲下去找那截往下弯的蓝纸。",
+      "这一回，两边都是大陆。图上没有刚才那截下沉的海底板片。两边的大陆抵住，地壳挤短了，叠厚了，高高的山脉抬了起来。",
+      "弟弟把那缕烟搁在小椅子上。",
+      "“那我第二幕干吗呢？”",
+      "我把两张棕纸叠起来，剪出一长溜山峰，刚举到灯前，山脚就垮了。",
+      "弟弟伸出两只手，一边一只，替我托住。",
+      "晚上，第二声铃响。墙上的两个箭头照样往中间挤，山一点一点升起来。弟弟稳稳当当托着山脚，一直站到谢幕。椅子上，那张剪纸连动也没动。"
     ],
     "overallZh": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。",
     "conceptNameZh": "板块构造",
     "explanationParagraphsZh": [
-      "板块构造研究地球坚硬外层如何分成相对运动的板块。相向运动有不同结果。海洋板片俯冲时释放的水等流体能促使上方地幔局部熔化，生成的岩浆可能上升并供给陆侧火山。大陆与大陆碰撞时，地壳可以缩短、增厚并抬升成山。箭头要配合岩石圈类型和地下证据才能解释地貌。"
+      "板块构造研究地球坚硬外层分成的板块及其相对运动。两块板相向而行，海洋板片俯冲和两块大陆碰撞，地下的样子可以大不相同。"
     ],
     "moduleZh": {
-      "intro": "一对相向箭头只能告诉你两侧正在靠近。侧面图里还能看出发生了哪一种相遇。",
-      "diagramTitle": "纸烟该留在哪一幕",
+      "intro": "两声铃里箭头相同，为什么影子变了？",
+      "diagramTitle": "把地图翻过来",
       "diagramSteps": [
-        "看两侧如何运动",
-        "分清相遇的岩石圈",
-        "顺着俯冲证据往下看",
-        "比较大陆碰撞",
-        "按不同机制画出结果"
+        "海底板片",
+        "纸烟",
+        "棕纸山脉"
       ],
       "diagramStepNotes": [
-        "两张图的箭头都朝中间，表示板块相向移动。",
-        "第一幕一侧是海底，第二幕两边都是大陆。",
-        "第一幕的地震点向陆地下方加深，海洋板片下沉释放流体，有助于上方岩石局部熔化。",
-        "第二幕示意大陆相挤，地壳变短变厚，没有给出第一幕的海洋板片俯冲条件。",
-        "第一幕纸烟到陆侧，第二幕两张棕纸叠起成山。"
+        "在第一张图里，它斜着沉到大陆下方。",
+        "板片释放的水能促使上方地幔局部熔化，岩浆可能上升并供给火山。",
+        "第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
       ],
       "mapping": [
-        "箭头相同 → 只有相对运动这一项相同。",
-        "侧面图中的板片与地震点 → 解释板块怎样相遇所需的线索。"
+        "海底板片 → 在第一张图里，它斜着沉到大陆下方。",
+        "棕纸山脉 → 第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
       ],
-      "boundary": "这里是两张理想化的剖面。真实碰撞区可能保存较早俯冲的痕迹，也可能有其他成因的岩浆活动。纸片和箭头不表示板块在液体上行驶。",
-      "reflection": "有一张相向运动的地图只标了几座高山。还想查到哪些现象，才决定地下是否有正在俯冲的海洋板片？"
+      "boundary": "两幅图是简化剖面。真实碰撞区可能留有较早俯冲的痕迹，也可能因其他过程出现岩浆活动。",
+      "reflection": "如果只给你一对朝向彼此的箭头，画山之前还想知道地下有什么？"
     },
     "referencesZh": [
       {
@@ -15314,43 +15391,47 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持洋中脊形成新海洋岩石圈，以及俯冲板片释放流体、促使上方地幔局部熔融并使岩浆可能上升；不把教学图当具体地点完整历史。"
       }
     ],
-    "title": "Does It Smoke in Scene Two?",
-    "summary": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene.",
+    "title": "At the Second Bell",
+    "summary": "My little brother had finally landed a part in our play. Halfway through rehearsal I had to tell him he might be out of the second scene.",
     "storyParagraphs": [
-      "“Do I lift the smoke now?” Her brother held the paper plume in front of the lamp. Maya quickly lowered his hand. People were already peering through the hall door. He’d put smoke over the first scene and was about to do the same for the second.",
-      "This was their shadow play for the school open day. One map showed an ocean floor meeting a continent. The other showed two continents. Both had a pair of arrows pointing inwards. Maya had planned to use the same strip of volcanoes twice. Whenever the bell rang, her brother would lift the smoke.",
-      "She turned over the first teaching map. The drawing on the back showed what lay below the surface. The plate beneath the ocean bent down under the continent, and the dots marking earthquakes got deeper from the trench towards the interior. The diagram showed water released by the sinking plate. It helped some of the rock above melt. The magma could then rise. Her brother lowered the end with the ocean floor and moved his plume to the land side.",
-      "For scene two he reached under the table for the strip that dipped. Maya showed him the other side view. The two continental edges were squeezed together, shortening and thickening. This scene had no picture of an ocean plate actively sinking like the one in the first scene. Maya stacked two sheets of brown paper and cut a row of high peaks. Her brother’s hand stopped halfway to the smoke. He held the bottom sheet of the mountains steady instead.",
-      "The seats filled up. At the second bell, the arrows slid towards each other just as they had in the first scene. The mountains rose on the wall. Her brother kept his hands at the foot of the range. The plume lay on his empty chair."
+      "He’d barely put down his paper plume of smoke after the first scene when he held it up to the lamp again. I caught him by the cuff.",
+      "“The bell hasn’t gone yet!”",
+      "Poor kid. Two scenes in our school shadow play and his one job was to raise the smoke at the bell. Both maps showed two arrows pointing toward each other. Just yesterday I’d moved his chair closer to the lamp. Smoke both times, I’d promised.",
+      "Then I turned over the first teaching chart. On the back was a view underground.",
+      "The oceanic plate bent down under the continent. Water released by the sinking plate made it easier for some rock in the mantle above to melt. If the magma rose it could feed a row of volcanoes inland.",
+      "We tried scene one again. I bent an edge of blue paper down. My brother found the patch of melting rock on the chart and traced upward. He moved the smoke a little inland. On went the light. A plume curled up the wall.",
+      "I turned over the second chart. He crouched down to look for the bend in the blue paper.",
+      "Two continents this time. No sinking piece of ocean plate on this chart. The continents pressed together. The crust shortened and thickened. High mountains rose.",
+      "My brother laid the smoke on his chair.",
+      "“What do I do in scene two?”",
+      "I doubled up some brown paper and cut out a long range of peaks. The moment I held it to the lamp, the base buckled.",
+      "My brother reached out both hands and caught it, one at either end.",
+      "That evening the second bell rang. The same arrows moved together on the wall. Slowly the mountains rose. My brother held the mountains steady until the curtain call. The smoke on his empty chair hadn’t moved an inch."
     ],
     "overall": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene.",
     "conceptName": "Plate tectonics",
     "explanationParagraphs": [
-      "Plate tectonics explains how pieces of Earth’s rigid outer shell move relative to one another. Plates can converge in different ways. Fluids released from a descending oceanic plate can help melt some of the mantle above it, producing magma that may rise and feed volcanoes inland. When two continents collide, their crust can shorten, thicken and rise into mountains. The arrows make sense alongside the type of lithosphere and evidence from below the surface."
+      "Plate tectonics studies the plates of Earth’s rigid outer shell and their relative motion. Plates moving together can look very different underground in oceanic subduction and continental collision."
     ],
     "module": {
-      "intro": "Inward arrows show that two sides are approaching. A side view can reveal what kind of encounter it is.",
-      "diagramTitle": "Which Scene Gets the Paper Smoke?",
+      "intro": "Why did the shadows change while the arrows stayed the same?",
+      "diagramTitle": "Turn the maps over",
       "diagramSteps": [
-        "Read the relative motion",
-        "Check which plates are meeting",
-        "Follow the evidence for subduction",
-        "Compare colliding continents",
-        "Draw what each process can produce"
+        "Oceanic plate",
+        "Paper smoke",
+        "Brown peaks"
       ],
       "diagramStepNotes": [
-        "In both scenes, the inward arrows show that the plates are moving towards each other.",
-        "The first shows ocean floor meeting a continent, and the second shows two continents meeting.",
-        "Earthquakes in the first scene deepen inland. Fluids from the descending oceanic plate can help melt rock above it.",
-        "Continental crust shortens and thickens in the second scene. It does not show the same active oceanic subduction as the first.",
-        "Maya puts the plume inland in the first scene and stacks brown paper for mountains in the second."
+        "In the first view it sinks beneath a continent.",
+        "Water released by the slab can promote partial melting in the overlying mantle. Rising magma may supply volcanoes.",
+        "Two continents collide in the second view. The crust shortens and thickens as mountains rise."
       ],
       "mapping": [
-        "Identical arrows → One feature in common: the relative motion.",
-        "The dipping slab and earthquake dots → Clues to how the plates are meeting."
+        "Oceanic plate → In the first view it sinks beneath a continent.",
+        "Brown peaks → Two continents collide in the second view. The crust shortens and thickens as mountains rise."
       ],
-      "boundary": "These are simplified cross-sections. A real collision zone can preserve traces of older subduction and can have magma from other causes. The paper strips do not depict plates moving over liquid.",
-      "reflection": "A map shows inward arrows and a high mountain range. What other clues would you look for before deciding whether an oceanic plate is actively descending beneath it?"
+      "boundary": "These are simplified cross sections. Real collision zones may preserve traces of older subduction or show magmatism from other processes.",
+      "reflection": "Given only two arrows pointing toward each other, what underground details would help you draw the mountains?"
     },
     "references": [
       {
@@ -15381,10 +15462,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "“Do I lift the smoke now?” Her brother held the paper plume in front of the lamp. Maya quickly lowered his hand. People were already peering through the hall door. He’d put smoke over the first scene and was about to do the same for the second.\n\nThis was their shadow play for the school open day. One map showed an ocean floor meeting a continent. The other showed two continents. Both had a pair of arrows pointing inwards. Maya had planned to use the same strip of volcanoes twice. Whenever the bell rang, her brother would lift the smoke.\n\nShe turned over the first teaching map. The drawing on the back showed what lay below the surface. The plate beneath the ocean bent down under the continent, and the dots marking earthquakes got deeper from the trench towards the interior. The diagram showed water released by the sinking plate. It helped some of the rock above melt. The magma could then rise. Her brother lowered the end with the ocean floor and moved his plume to the land side.\n\nFor scene two he reached under the table for the strip that dipped. Maya showed him the other side view. The two continental edges were squeezed together, shortening and thickening. This scene had no picture of an ocean plate actively sinking like the one in the first scene. Maya stacked two sheets of brown paper and cut a row of high peaks. Her brother’s hand stopped halfway to the smoke. He held the bottom sheet of the mountains steady instead.\n\nThe seats filled up. At the second bell, the arrows slid towards each other just as they had in the first scene. The mountains rose on the wall. Her brother kept his hands at the foot of the range. The plume lay on his empty chair.",
-    "storyBodyZh": "“我现在举烟吗？”弟弟把纸烟举到了灯前。林禾赶紧拉低他的手。礼堂门口已经有人探头。他刚给第一幕举过烟，现在险些又让第二幕的山冒了烟。\n\n这是学校开放日的影子戏。第一张图画着海底和大陆，第二张画着两块大陆。两图各有一对朝中间指的箭头。林禾原先用的是同一排火山，图一换，弟弟听见铃响就照样举烟。\n\n她翻过第一张教学图，背面画着地下的样子。海底那块板往大陆下方斜着沉，地震点也从海沟附近一路标到内陆更深的地方。图上还画了沉下去的板片释放的水。水促使上方一部分岩石熔化，岩浆可能再往上走。弟弟照图压低海底那端，把纸烟移到了陆地这一头。\n\n轮到第二幕，他在桌下找那条往下走的纸片。林禾给他看另一张侧面图。地下画的是两边大陆抵住、挤短、叠厚。这一幕没有画第一幕那段正在下沉的海底板片。林禾叠起两张棕纸，剪出一排高峰。弟弟把刚伸向纸烟的手挪开，扶住了棕纸底下那一层。\n\n台下坐满了人。第二道铃声响起，两个箭头和第一幕一样朝中间移。墙上的山升了起来。弟弟一直扶着山脚，纸烟躺在他空出来的椅子上。",
-    "explanation": "Plate tectonics explains how pieces of Earth’s rigid outer shell move relative to one another. Plates can converge in different ways. Fluids released from a descending oceanic plate can help melt some of the mantle above it, producing magma that may rise and feed volcanoes inland. When two continents collide, their crust can shorten, thicken and rise into mountains. The arrows make sense alongside the type of lithosphere and evidence from below the surface.",
-    "explanationZh": "板块构造研究地球坚硬外层如何分成相对运动的板块。相向运动有不同结果。海洋板片俯冲时释放的水等流体能促使上方地幔局部熔化，生成的岩浆可能上升并供给陆侧火山。大陆与大陆碰撞时，地壳可以缩短、增厚并抬升成山。箭头要配合岩石圈类型和地下证据才能解释地貌。"
+    "storyBody": "He’d barely put down his paper plume of smoke after the first scene when he held it up to the lamp again. I caught him by the cuff.\n\n“The bell hasn’t gone yet!”\n\nPoor kid. Two scenes in our school shadow play and his one job was to raise the smoke at the bell. Both maps showed two arrows pointing toward each other. Just yesterday I’d moved his chair closer to the lamp. Smoke both times, I’d promised.\n\nThen I turned over the first teaching chart. On the back was a view underground.\n\nThe oceanic plate bent down under the continent. Water released by the sinking plate made it easier for some rock in the mantle above to melt. If the magma rose it could feed a row of volcanoes inland.\n\nWe tried scene one again. I bent an edge of blue paper down. My brother found the patch of melting rock on the chart and traced upward. He moved the smoke a little inland. On went the light. A plume curled up the wall.\n\nI turned over the second chart. He crouched down to look for the bend in the blue paper.\n\nTwo continents this time. No sinking piece of ocean plate on this chart. The continents pressed together. The crust shortened and thickened. High mountains rose.\n\nMy brother laid the smoke on his chair.\n\n“What do I do in scene two?”\n\nI doubled up some brown paper and cut out a long range of peaks. The moment I held it to the lamp, the base buckled.\n\nMy brother reached out both hands and caught it, one at either end.\n\nThat evening the second bell rang. The same arrows moved together on the wall. Slowly the mountains rose. My brother held the mountains steady until the curtain call. The smoke on his empty chair hadn’t moved an inch.",
+    "storyBodyZh": "弟弟用白纸剪了一缕烟。第一幕演完，刚把它放下，转眼又举到了灯前。我赶紧抓住他的袖口。\n\n“还没响铃呢！”\n\n弟弟委屈得很。学校影子戏，一共两幕，他只管听铃举烟。两张地图上都是两个箭头脑袋对着脑袋往中间挤。我昨天还把他那把小椅子往灯旁边挪，说好两回都要冒烟的。\n\n可我刚把第一张教学图翻了个面。背后的图，把地底下也画出来了。\n\n海底的板块斜着弯下去，钻到大陆底下。沉下去的板片放出水，让它上方地幔中的一些岩石更容易熔化。要是岩浆再往上升，陆地这一头就可能长出一排火山。\n\n我拉着弟弟重新排了一回。我把一张蓝纸的边往下压，弟弟在图上找到了地底下那块会熔化的地方，手往上一比，烟得往海岸线里头挪一挪。灯一开，墙上那缕白烟袅袅升起来。\n\n第二张图翻过来，他蹲下去找那截往下弯的蓝纸。\n\n这一回，两边都是大陆。图上没有刚才那截下沉的海底板片。两边的大陆抵住，地壳挤短了，叠厚了，高高的山脉抬了起来。\n\n弟弟把那缕烟搁在小椅子上。\n\n“那我第二幕干吗呢？”\n\n我把两张棕纸叠起来，剪出一长溜山峰，刚举到灯前，山脚就垮了。\n\n弟弟伸出两只手，一边一只，替我托住。\n\n晚上，第二声铃响。墙上的两个箭头照样往中间挤，山一点一点升起来。弟弟稳稳当当托着山脚，一直站到谢幕。椅子上，那张剪纸连动也没动。",
+    "explanation": "Plate tectonics studies the plates of Earth’s rigid outer shell and their relative motion. Plates moving together can look very different underground in oceanic subduction and continental collision.",
+    "explanationZh": "板块构造研究地球坚硬外层分成的板块及其相对运动。两块板相向而行，海洋板片俯冲和两块大陆碰撞，地下的样子可以大不相同。"
   },
   {
     "id": "0532-deep-time",
@@ -15394,43 +15475,48 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Earth sciences",
     "fieldTitleZh": "地球科学",
     "mode": "mechanism-explainer",
-    "titleZh": "两声之间",
-    "summaryZh": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。",
+    "titleZh": "贝壳的那一声",
+    "summaryZh": "我替博物馆录了一段讲解。最想录进去的那一声，妈妈说她也不知道放在哪儿。",
     "storyParagraphsZh": [
-      "“等一下。”女儿把话筒从嘴边放下来，“这些贝壳才三十七岁？”梁秋按停录音。博物馆五点关门，她答应今天把这段新导览录完。",
-      "玻璃下摆着一根切开的岩芯，像半截长石柱。盒沿印着“三十七点六米深”。梁秋指给女儿看，数字是钻孔里取出贝壳那段的位置。展柜另一头，第二个钻孔也有一排贝壳，标签上的位置更深。女儿正要问那排是不是更老，梁秋把两份只属于第一盒的报告拿了过来。",
-      "第一盒的岩层一直保持着上下顺序。贝壳那层的下方和上方，各有一道当初落在那里的火山灰。实验室用灰里随喷发形成的矿物测年。下方的灰约在一千二百四十万年前落下，上方约在一千一百八十万年前。每个数都有约十万年的不确定度。梁秋把两个年龄念了一遍。女儿拿起那张纸看了一会儿，问：“两道灰，隔了六十万年？”",
-      "“用报告上那两个估计值相减，是六十万。”梁秋说。女儿在录音里敲了一下桌面。她们约好一秒代表十万年，等了六秒，又敲一下。玻璃下面，两道灰纹中间还隔着一排薄层。女儿把手指悬在桌上，问要不要替贝壳另敲一下。梁秋说，只知道含贝壳这层沉积在两次落灰之间，现有的数还不够让她把那一声放准。至于第二盒，也得先找它自己的时间线索。",
-      "广播请参观的人往门口走。女儿把合在一起的录音倒回两声敲击那里。第一声响了。录音里还能听见她们等第二声时，有人在展柜前慢慢走了几步。"
+      "“大家好，今天来看这排贝壳，它们今年三十七岁……”",
+      "妈妈肩膀一抖，把录音停了。她点点玻璃底下的标签。我一着急，还漏了好几个字。",
+      "“三十七点六米深。”",
+      "展柜里的石头细细长长，像一根劈开的柱子。妈妈说这叫岩芯，贝壳那段是从地下三十七点六米深的地方取出来的。这个数字只管它埋得有多深。",
+      "“那它们几岁了？”",
+      "贝壳那一层下面有道灰白的细纹。贝壳上方，还有一道。那是从前火山喷发，火山灰落在这里留下的。上下的顺序还跟当初一样。",
+      "妈妈给我看实验室的报告。科学家测出了两层灰里一些矿物的年龄。这些矿物是在各自那场喷发里形成的。下面那层，约一千二百四十万年前。上面那层，约一千一百八十万年前。两个数，都可能差上十万年左右。",
+      "我拿两个估计数一减，两场灰，隔了大约六十万年。",
+      "“妈，咱们给它们配个声音吧。”",
+      "我和妈妈说好，一秒钟算十万年。重新开录，我在木桌上敲了一下，盯着秒针。过了六秒，再敲一下。",
+      "我还想把贝壳那层也录进去。我把手指悬在桌上，问妈妈：“贝壳那层沉下来的时候，该在哪儿敲？”",
+      "“得在两声中间。光凭这两道灰，放在哪一秒，妈妈也不知道。”",
+      "广播里响起闭馆的音乐。我把录音倒回去听了听。第一声和第二声之间，能听见有人穿着皮鞋，从这头走到那头。",
+      "我把那六秒钟，原样留给了贝壳。"
     ],
     "overallZh": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。",
     "conceptNameZh": "深时",
     "explanationParagraphsZh": [
-      "深时是远超个人一生和文字历史的地质时间。保持原有顺序的地层给出先后，适合的数值定年给出带不确定度的时间参照。故事中的两层原位火山灰分别约为一千二百四十万年和一千一百八十万年前，夹住了中间贝壳层沉积的时间。它们的估计值相差六十万年，贝壳层本身的沉积时长仍然未知。"
+      "深时指远超个人一生和文字历史的地质时间。保持原序的岩层能告诉我们先后，适合测年的矿物能给出带不确定度的时间参照。埋得多深本身不能当年龄。"
     ],
     "moduleZh": {
-      "intro": "钻孔深度能找到样品。要把它放进漫长的地质时间，需要另外的线索。",
-      "diagramTitle": "为什么只录了两次敲击",
+      "intro": "贝壳层沉积的时间，能缩到多窄？",
+      "diagramTitle": "两声敲击之间",
       "diagramSteps": [
-        "把深度当作位置",
-        "检查岩层的原有顺序",
-        "给两场落灰安排时间",
-        "用声音缩放时间间隔",
-        "让贝壳留在两声之间"
+        "第一声",
+        "第二声",
+        "留白"
       ],
       "diagramStepNotes": [
-        "三十七点六米在第一孔里定位样品，另一孔更深不等于更老。",
-        "第一盒由下到上是下灰、贝壳层、上灰，灰层仍在原处。",
-        "适合测年的火山矿物给出两个年龄估计，每个约有十万年不确定度。",
-        "按中心值相减是六十万年。每十万年设为一秒，两声隔六秒。",
-        "贝壳层夹在两次落灰之间，现有测年没给出它的精确位置或沉积时长。"
+        "下方的灰约在一千二百四十万年前落下。",
+        "上方的灰约在一千一百八十万年前落下。两估计相差约六十万年。",
+        "贝壳层在其间沉积，不能据此推算它本身花了多久。"
       ],
       "mapping": [
-        "盒沿数字 → 样品在某个钻孔的位置。",
-        "两声敲击 → 两个有测年依据的早晚参照。"
+        "第一声 → 下方的灰约在一千二百四十万年前落下。",
+        "留白 → 贝壳层在其间沉积，不能据此推算它本身花了多久。"
       ],
-      "boundary": "例子与数值为虚构。若灰层被搬动、所测矿物比喷发更老或在之后失去原来的计时记录，两次测年未必能代表两场落灰。沉积速度也可变化或中断。",
-      "reflection": "另一展柜里，化石层上方有一道可靠测年的火山灰，下方还没有数值年龄。关于化石层沉积时间，你能说到哪里？"
+      "boundary": "示例中两次估计各有约十万年不确定度。要先确认灰层没有搬移，所测矿物能代表喷发时间。",
+      "reflection": "另一处贝壳埋得更深，还需要哪些证据才能比较沉积年代？"
     },
     "referencesZh": [
       {
@@ -15446,43 +15532,48 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持半衰期、矿物时钟及用可定年层为沉积事件提供时间边界；本篇年龄为假设数值。"
       }
     ],
-    "title": "Between Two Taps",
-    "summary": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder.",
+    "title": "A Tap for the Shells",
+    "summary": "I recorded a museum guide. The sound I most wanted to put in was the one Mom couldn’t place.",
     "storyParagraphs": [
-      "“Wait.” Her daughter lowered the microphone. “These shells are only thirty-seven years old?” Anna stopped the recording. The museum closed at five. She’d promised to finish the new audio guide that day.",
-      "Under the glass lay a split core, half a long cylinder of stone. The rim of the box read “Depth: 37.6 metres.” Anna pointed it out. That number marked where the part with the shells had come from in the borehole. At the other end of the case, a second borehole had yielded a row of shells at a greater depth. Her daughter was about to ask if those were older. Anna brought over two reports that belonged to the first box alone.",
-      "The layers in the first box were still in their original order. Above and below the shell bed lay two bands of volcanic ash, each where it had originally fallen. The lab had dated minerals in the ash that formed in the eruptions. It put the lower ash fall at about 12.4 million years ago and the upper one at about 11.8 million. Each estimate had an uncertainty of about 100,000 years. Anna read the ages out loud. Her daughter considered them for a moment. “Six hundred thousand years between the two falls?”",
-      "“If you subtract the estimates on the reports, yes,” Anna said. Her daughter tapped the table for the recording. They’d agreed that one second would stand for 100,000 years. They waited six seconds and tapped again. In the case, a row of thin beds lay between the two stripes of ash. Her daughter held a finger over the table and asked if they should give the shells a tap of their own. Anna said they could only place the layer that held the shells between the ash falls. The dates couldn't tell them exactly where to put another tap. For the second box, they’d need clues to its own age.",
-      "The announcement asked visitors to make their way to the doors. Her daughter wound the new recording back to the taps. There was the first one. In the wait for the second, she could hear someone taking a few slow steps past the case."
+      "“Welcome! Today we’re looking at a row of shells. They’re thirty-seven years old…”",
+      "Mom’s shoulders shook. She stopped the recording and tapped the label beneath the glass. In my hurry I’d missed a few things.",
+      "“Thirty-seven point six meters down.”",
+      "The long narrow rock in the case looked like a pillar split in half. Mom called it a core. The part with the shells came from 37.6 meters underground. That number told us how deep it was buried.",
+      "“How old are they, then?”",
+      "A thin gray streak ran below the shell bed. Another above. Volcanic ash that had fallen here long ago. The layers were still in their original order.",
+      "Mom showed me a lab report. Scientists had dated minerals in each ash layer. Those minerals formed during the eruptions. Below the shells, about 12.4 million years ago. Above them, about 11.8 million. Each date had an uncertainty of about a hundred thousand years.",
+      "I subtracted one estimate from the other. About six hundred thousand years between the two ash falls.",
+      "“Mom, can we put that into sound?”",
+      "We agreed a second would stand for a hundred thousand years. Recording again, I tapped the wooden table once and watched the second hand. Six seconds later I tapped again.",
+      "I wanted a sound for the shell bed too. I held my finger over the wood. “Where do I tap to show when that layer was laid down?”",
+      "“Between the other two. Those dates can’t tell us which second.”",
+      "The closing music came on. I played back the recording. Between the first tap and the second I could hear someone in leather shoes walking from one end of the case to the other.",
+      "I saved those six seconds just as they were for the shells."
     ],
     "overall": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder.",
     "conceptName": "Deep time",
     "explanationParagraphs": [
-      "Deep time extends far beyond a human lifetime or the written record. Layers in their original order show what happened first. Suitable numerical dating places some events in time, with uncertainty. In this example, ash deposited about 12.4 and 11.8 million years ago brackets when the shell bed accumulated. The central estimates are 600,000 years apart. The duration of the shell bed itself is still unknown."
+      "Deep time is geological time far beyond a human lifetime or written history. Undisturbed layers establish order. Suitable minerals provide numerical ages with uncertainty. Depth alone cannot give an age."
     ],
     "module": {
-      "intro": "The depth locates a sample in one borehole. Putting it in deep time takes other clues.",
-      "diagramTitle": "Why the Recording Has Just Two Taps",
+      "intro": "How closely can we place the shell bed in time?",
+      "diagramTitle": "Between two taps",
       "diagramSteps": [
-        "Use depth to locate the sample",
-        "Check the original order of layers",
-        "Give the two ash falls ages",
-        "Scale the interval into sound",
-        "Leave the shells between the taps"
+        "First",
+        "Second",
+        "Pause"
       ],
       "diagramStepNotes": [
-        "The 37.6-metre mark locates this sample. Greater depth in another borehole does not establish an older age.",
-        "The first box has lower ash, a shell bed and upper ash, with both ash beds in place.",
-        "Minerals suitable for dating give two age estimates, each with about 100,000 years of uncertainty.",
-        "The central estimates differ by 600,000 years. At 100,000 years a second, the taps are six seconds apart.",
-        "The shell bed accumulated between the falls. The lab results do not give its exact age or duration."
+        "The lower ash fell about 12.4 million years ago.",
+        "The upper ash fell about 11.8 million years ago. The estimates differ by about 600,000 years.",
+        "The shell bed accumulated in between. The dates do not give its duration."
       ],
       "mapping": [
-        "The number on the box rim → Where a sample was in one borehole.",
-        "The two taps → Two events whose ages the lab can estimate."
+        "First → The lower ash fell about 12.4 million years ago.",
+        "Pause → The shell bed accumulated in between. The dates do not give its duration."
       ],
-      "boundary": "The scene and dates are fictional. Ash can be moved, and a mineral can predate an eruption or lose its record of the original date. Sediment can also accumulate at uneven rates or stop accumulating altogether.",
-      "reflection": "In a different case a reliably dated ash bed lies above a fossil bed, with no numerical age for the rock below it. What can you say about when the fossil bed accumulated?"
+      "boundary": "Each fictional estimate has about 100,000 years of uncertainty. Check that the ash stayed in place and the dated minerals represent the eruptions.",
+      "reflection": "Another shell bed lies deeper elsewhere. What evidence would you need to compare their ages?"
     },
     "references": [
       {
@@ -15515,10 +15606,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "“Wait.” Her daughter lowered the microphone. “These shells are only thirty-seven years old?” Anna stopped the recording. The museum closed at five. She’d promised to finish the new audio guide that day.\n\nUnder the glass lay a split core, half a long cylinder of stone. The rim of the box read “Depth: 37.6 metres.” Anna pointed it out. That number marked where the part with the shells had come from in the borehole. At the other end of the case, a second borehole had yielded a row of shells at a greater depth. Her daughter was about to ask if those were older. Anna brought over two reports that belonged to the first box alone.\n\nThe layers in the first box were still in their original order. Above and below the shell bed lay two bands of volcanic ash, each where it had originally fallen. The lab had dated minerals in the ash that formed in the eruptions. It put the lower ash fall at about 12.4 million years ago and the upper one at about 11.8 million. Each estimate had an uncertainty of about 100,000 years. Anna read the ages out loud. Her daughter considered them for a moment. “Six hundred thousand years between the two falls?”\n\n“If you subtract the estimates on the reports, yes,” Anna said. Her daughter tapped the table for the recording. They’d agreed that one second would stand for 100,000 years. They waited six seconds and tapped again. In the case, a row of thin beds lay between the two stripes of ash. Her daughter held a finger over the table and asked if they should give the shells a tap of their own. Anna said they could only place the layer that held the shells between the ash falls. The dates couldn't tell them exactly where to put another tap. For the second box, they’d need clues to its own age.\n\nThe announcement asked visitors to make their way to the doors. Her daughter wound the new recording back to the taps. There was the first one. In the wait for the second, she could hear someone taking a few slow steps past the case.",
-    "storyBodyZh": "“等一下。”女儿把话筒从嘴边放下来，“这些贝壳才三十七岁？”梁秋按停录音。博物馆五点关门，她答应今天把这段新导览录完。\n\n玻璃下摆着一根切开的岩芯，像半截长石柱。盒沿印着“三十七点六米深”。梁秋指给女儿看，数字是钻孔里取出贝壳那段的位置。展柜另一头，第二个钻孔也有一排贝壳，标签上的位置更深。女儿正要问那排是不是更老，梁秋把两份只属于第一盒的报告拿了过来。\n\n第一盒的岩层一直保持着上下顺序。贝壳那层的下方和上方，各有一道当初落在那里的火山灰。实验室用灰里随喷发形成的矿物测年。下方的灰约在一千二百四十万年前落下，上方约在一千一百八十万年前。每个数都有约十万年的不确定度。梁秋把两个年龄念了一遍。女儿拿起那张纸看了一会儿，问：“两道灰，隔了六十万年？”\n\n“用报告上那两个估计值相减，是六十万。”梁秋说。女儿在录音里敲了一下桌面。她们约好一秒代表十万年，等了六秒，又敲一下。玻璃下面，两道灰纹中间还隔着一排薄层。女儿把手指悬在桌上，问要不要替贝壳另敲一下。梁秋说，只知道含贝壳这层沉积在两次落灰之间，现有的数还不够让她把那一声放准。至于第二盒，也得先找它自己的时间线索。\n\n广播请参观的人往门口走。女儿把合在一起的录音倒回两声敲击那里。第一声响了。录音里还能听见她们等第二声时，有人在展柜前慢慢走了几步。",
-    "explanation": "Deep time extends far beyond a human lifetime or the written record. Layers in their original order show what happened first. Suitable numerical dating places some events in time, with uncertainty. In this example, ash deposited about 12.4 and 11.8 million years ago brackets when the shell bed accumulated. The central estimates are 600,000 years apart. The duration of the shell bed itself is still unknown.",
-    "explanationZh": "深时是远超个人一生和文字历史的地质时间。保持原有顺序的地层给出先后，适合的数值定年给出带不确定度的时间参照。故事中的两层原位火山灰分别约为一千二百四十万年和一千一百八十万年前，夹住了中间贝壳层沉积的时间。它们的估计值相差六十万年，贝壳层本身的沉积时长仍然未知。"
+    "storyBody": "“Welcome! Today we’re looking at a row of shells. They’re thirty-seven years old…”\n\nMom’s shoulders shook. She stopped the recording and tapped the label beneath the glass. In my hurry I’d missed a few things.\n\n“Thirty-seven point six meters down.”\n\nThe long narrow rock in the case looked like a pillar split in half. Mom called it a core. The part with the shells came from 37.6 meters underground. That number told us how deep it was buried.\n\n“How old are they, then?”\n\nA thin gray streak ran below the shell bed. Another above. Volcanic ash that had fallen here long ago. The layers were still in their original order.\n\nMom showed me a lab report. Scientists had dated minerals in each ash layer. Those minerals formed during the eruptions. Below the shells, about 12.4 million years ago. Above them, about 11.8 million. Each date had an uncertainty of about a hundred thousand years.\n\nI subtracted one estimate from the other. About six hundred thousand years between the two ash falls.\n\n“Mom, can we put that into sound?”\n\nWe agreed a second would stand for a hundred thousand years. Recording again, I tapped the wooden table once and watched the second hand. Six seconds later I tapped again.\n\nI wanted a sound for the shell bed too. I held my finger over the wood. “Where do I tap to show when that layer was laid down?”\n\n“Between the other two. Those dates can’t tell us which second.”\n\nThe closing music came on. I played back the recording. Between the first tap and the second I could hear someone in leather shoes walking from one end of the case to the other.\n\nI saved those six seconds just as they were for the shells.",
+    "storyBodyZh": "“大家好，今天来看这排贝壳，它们今年三十七岁……”\n\n妈妈肩膀一抖，把录音停了。她点点玻璃底下的标签。我一着急，还漏了好几个字。\n\n“三十七点六米深。”\n\n展柜里的石头细细长长，像一根劈开的柱子。妈妈说这叫岩芯，贝壳那段是从地下三十七点六米深的地方取出来的。这个数字只管它埋得有多深。\n\n“那它们几岁了？”\n\n贝壳那一层下面有道灰白的细纹。贝壳上方，还有一道。那是从前火山喷发，火山灰落在这里留下的。上下的顺序还跟当初一样。\n\n妈妈给我看实验室的报告。科学家测出了两层灰里一些矿物的年龄。这些矿物是在各自那场喷发里形成的。下面那层，约一千二百四十万年前。上面那层，约一千一百八十万年前。两个数，都可能差上十万年左右。\n\n我拿两个估计数一减，两场灰，隔了大约六十万年。\n\n“妈，咱们给它们配个声音吧。”\n\n我和妈妈说好，一秒钟算十万年。重新开录，我在木桌上敲了一下，盯着秒针。过了六秒，再敲一下。\n\n我还想把贝壳那层也录进去。我把手指悬在桌上，问妈妈：“贝壳那层沉下来的时候，该在哪儿敲？”\n\n“得在两声中间。光凭这两道灰，放在哪一秒，妈妈也不知道。”\n\n广播里响起闭馆的音乐。我把录音倒回去听了听。第一声和第二声之间，能听见有人穿着皮鞋，从这头走到那头。\n\n我把那六秒钟，原样留给了贝壳。",
+    "explanation": "Deep time is geological time far beyond a human lifetime or written history. Undisturbed layers establish order. Suitable minerals provide numerical ages with uncertainty. Depth alone cannot give an age.",
+    "explanationZh": "深时指远超个人一生和文字历史的地质时间。保持原序的岩层能告诉我们先后，适合测年的矿物能给出带不确定度的时间参照。埋得多深本身不能当年龄。"
   },
   {
     "id": "0532-rock-cycle",
@@ -15528,43 +15619,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Earth sciences",
     "fieldTitleZh": "地球科学",
     "mode": "mechanism-explainer",
-    "titleZh": "门口又有砂了",
-    "summaryZh": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。",
+    "titleZh": "才画好，怎么就不算了",
+    "summaryZh": "我给河边的一把砂画了张图。老师只把托盘歪了一下，图就不对了。",
     "storyParagraphsZh": [
-      "陈和从后门缺角的台阶前，扫起第三小堆砂。他把砂倒进一个纸袋，拿给正趴在地上量台阶的外公。“咱们把这些倒回去，压实了，能补上吗？”外公把量尺递给他，要他先记下宽度。",
-      "石材店的柜台上有一块断开的砂岩。店主把它转过来，断面上还能看见一粒粒的砂。陈和撕开自己袋口的一小段，把里面的砂倒在掌心，一斜手就散了。店主又把砂岩往上抬了一寸。颗粒跟着整块石头一起起来。",
-      "“这块以前也有这么松的时候？”陈和问。店主在柜台上比了个高低。砂埋在下面，上面越堆越多，颗粒慢慢挤得更紧。地下水里的矿物还会在粒缝里沉下来，把砂粒粘在一起。陈和用小指按了按掌心的砂，挪开指头，那里只留下一个浅窝。",
-      "外公去前头核对台阶的尺寸。陈和留在柜台边，看中一小块白色的石头。他问，大理岩的颗粒是不是小得看不见。店主翻给他看一张放大的对照图。左边的石灰岩成分是方解石，右边的大理岩还是方解石，晶粒却长成了挨得很紧的一片。这对标本讲的是石灰岩在地下受热等作用后，晶体在固态里重新长过。柜台上那块白石头在变的时候没有先化成一汪液体。",
-      "外公把尺寸单折好，带陈和走回家。过几天新台阶装上了。陈和照样把旧院子扫了一遍，仍扫出一点砂。他把小铲倾到花盆旁，听它轻轻响了一下，低头看见新台阶的面上也全是细粒，脚踩上去，哪一粒都没跟着鞋走。"
+      "“就在河边挑一样东西画下来，告诉大家它以后可能变成什么。”",
+      "别的同学还趴在水桶边上找。我把手伸进小河边的浅水里，一捧细砂，顺着指缝哗啦啦溜下去，给我留了小半把。",
+      "我在纸上点了一堆小点，画根箭头，写上“砂岩”。我把笔往耳朵上一夹：“画完了！”",
+      "老师把我那半把砂倒进托盘，又放上一块砂岩。他把托盘轻轻一斜，砂哗啦滑了一大片，砂岩咚的一声，整块滑了下来。",
+      "“你能让它们也这么站在一块儿吗？”",
+      "我用拇指把小砂堆往下摁了又摁。手指一拿走，只多了一个浅浅的坑。",
+      "老师把砂岩递给我。我拿放大镜一看，一粒粒的砂，跟手上沾的差不多。我把石头横过来，竖起来，它们却跟着石头一块儿走。",
+      "“假如那些砂没被河水再带走，留在这儿，一层层埋下去呢？你把这段也画上。”老师说。",
+      "小河把砂留在这里。后来也许又有一层落下来，一层压一层，底下的颗粒慢慢挤紧了。水流过颗粒之间的缝隙，里面溶着的东西还可能慢慢结成矿物，像一座座小桥，把两头接牢。",
+      "我拿回那张纸，在箭头旁边添了好几层砂，又换了支细得不能再细的笔，在小点中间一座一座地搭桥。",
+      "同桌从桶边回来，问我：“刚才谁说自己画完了？”",
+      "我正忙着把箭头往旁边挪。原来那点空儿，连两层砂都画不下。"
     ],
     "overallZh": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。",
     "conceptNameZh": "岩石循环",
     "explanationParagraphsZh": [
-      "岩石循环有多条转化路径。松散的砂埋藏后可被压实，水中析出的矿物也能把砂粒胶结起来，形成砂岩。石灰岩可在没有熔融时发生重结晶，变成大理岩。岩石如果熔融，熔体随后冷却固结，则是另一条形成火成岩的路径。岩石能走哪条路取决于它经历的环境。"
+      "岩石循环有多条路径。砂埋藏后可以压实，水中析出的矿物能胶结颗粒，形成砂岩。岩石也可以在固态中发生变质，或熔融后冷却形成火成岩。"
     ],
     "moduleZh": {
-      "intro": "岩石的成分和颗粒告诉你一些事。识别它怎样形成，还要问颗粒经历了什么。",
-      "diagramTitle": "从一掌心的砂到几种石头",
+      "intro": "散开的砂，怎样才能跟着一块石头走？",
+      "diagramTitle": "给箭头加上过程",
       "diagramSteps": [
-        "并排看松砂与砂岩",
-        "看埋藏怎样挤紧砂粒",
-        "找出粘住砂粒的矿物",
-        "比较另一条固态路径",
-        "给熔融留出另一条路"
+        "沉积",
+        "压实",
+        "胶结"
       ],
       "diagramStepNotes": [
-        "松砂斜手就散，砂岩断面也见砂粒，却能整块抬起。",
-        "砂层上继续堆积物质，下面的砂粒渐渐靠得更近。",
-        "地下水留下的矿物可以填到粒缝里，把砂粒连在一起。",
-        "石灰岩等在适当条件下可在固态重结晶，大理岩是一个例子。",
-        "岩石只有达到了熔融条件才进入熔体路径，冷却固结可形成火成岩。"
+        "水流把砂留在河边。",
+        "后来的沉积层压在上面，砂粒靠得更近。",
+        "矿物在颗粒间生长，把相邻的砂粒接合。"
       ],
       "mapping": [
-        "掌心一按只留浅窝 → 临时挤紧还不足以把砂变成所见砂岩。",
-        "对照图里长在一起的方解石 → 变质可以在固态中改变晶体结构。"
+        "沉积 → 水流把砂留在河边。",
+        "胶结 → 矿物在颗粒间生长，把相邻的砂粒接合。"
       ],
-      "boundary": "台阶可以风化掉粒，院里的砂也可能来自其他地方。本故事没有鉴定纸袋里的砂。沉积物也可能在胶结前被侵蚀搬走。",
-      "reflection": "一块旧砂岩露在屋外，渐渐掉了几粒砂。接下来若遇到河水搬运，或一直埋在地下，可能走上哪些不同路径？"
+      "boundary": "砂也可能被水流再次搬走。手指按出的小坑不能说明砂岩已经形成。",
+      "reflection": "如果砂岩后来又风化成砂粒，它们接下来可能有哪些去处？"
     },
     "referencesZh": [
       {
@@ -15580,43 +15674,46 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "仅使用Week 12的Rocks and Minerals内容，支持三类岩石、多条转化路线与无唯一固定起点，也支持快速冷却的熔岩可形成火山玻璃；不采用该页面其他教学章节。"
       }
     ],
-    "title": "Sand by the Door Again",
-    "summary": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together.",
+    "title": "I Thought I Was Finished",
+    "summary": "I made a drawing about a handful of river sand. All my teacher did was tilt a tray and suddenly my drawing didn’t work.",
     "storyParagraphs": [
-      "Caleb swept up a third little pile of sand by the chipped back step. He tipped it into a paper bag and took it to Grandpa, who was on the ground measuring the step. “Could we pour this back and press it into the corner?” Grandpa handed him the tape measure and asked him to write down the width first.",
-      "There was a broken slab of sandstone on the stone shop’s counter. The owner turned it so Caleb could see individual grains on the broken face. Caleb tore open a corner of his bag and tipped some sand into his palm. It scattered when he tilted his hand. The owner lifted the slab an inch. All the grains went up with it.",
-      "“Was this ever as loose as mine?” Caleb asked. The owner held one hand above the other. When sand is buried, more material piles up on top and the grains get pressed closer together. Groundwater can also leave minerals in the gaps. Those minerals bind the grains. Caleb pressed the sand in his palm with his little finger. When he took it away, there was only a shallow dent.",
-      "Grandpa went to check the measurements at the front desk. Caleb stayed at the counter, looking at a small white stone. Could marble have grains too small for him to see? The owner turned over a card with two enlarged pictures. The limestone on the left was made of calcite. So was the marble on the right, but its crystals had grown tightly together. The paired samples showed what can happen as heat and other conditions underground cause the calcite crystals to reorganize while the rock stays solid. The white stone on the counter hadn’t been a pool of liquid first.",
-      "Grandpa folded the order slip and walked home with Caleb. A few days later the new step went in. Caleb swept the yard as usual and found a little more sand. He tipped the dustpan beside a flowerpot and heard it patter. The face of the new step was full of tiny grains too. He put his foot down on it. None came away on his shoe."
+      "“Choose something you find right here beside the stream. Draw it and tell us what might happen to it.”",
+      "The others were still hunting around in a bucket. I reached into the shallows and scooped up some fine sand. It ran through my fingers like water. Half a handful left.",
+      "On my paper I drew a pile of dots, added an arrow and wrote “Sandstone.” Pencil behind my ear. “Finished!”",
+      "My teacher tipped my sand into a tray and laid a piece of sandstone beside it. One gentle tilt. Loose sand slid down in a sheet. The sandstone slid down in one solid clunk.",
+      "“Can you make your grains stick together like that?”",
+      "I pressed my thumb into the pile again and again. Thumb up. Just a little hollow.",
+      "He handed me the sandstone. With a magnifying glass I could see individual grains a lot like the ones stuck to my hand. I held the rock sideways, then upright. The grains went with it.",
+      "“Suppose the stream doesn’t carry that sand away,” he said. “Suppose it stays here and gets buried, layer by layer? Put that part in too.”",
+      "The stream had dropped sand here. Another layer might settle on top. More layers could press the bottom grains closer together. Dissolved material in the water moving through the gaps could slowly form minerals like little bridges joining grains.",
+      "I took my picture back. Beside the arrow I drew layers of sand. Then I found the finest pen I could and started building little bridges between the dots, one by one.",
+      "My friend came back from the bucket. “Who said they were finished?”",
+      "I was busy moving my arrow over. I hadn’t even left room for two layers of sand."
     ],
     "overall": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together.",
     "conceptName": "Rock cycle",
     "explanationParagraphs": [
-      "The rock cycle has several routes. Loose sand can compact after burial and become sandstone when minerals precipitate from water and cement the grains. Limestone can recrystallise into marble while staying solid. Rock that melts can take a different route, forming igneous rock as its melt cools and solidifies. Which route a rock takes depends on the conditions it encounters."
+      "The rock cycle has many routes. Buried sand can compact and minerals can cement its grains into sandstone. Other rocks can change in the solid state by metamorphism. A melt can cool to form igneous rock."
     ],
     "module": {
-      "intro": "Composition and texture can tell you part of a rock’s story. How it formed also depends on what happened to the grains.",
-      "diagramTitle": "From a Handful of Sand to Different Kinds of Rock",
+      "intro": "How could loose grains come to move as one rock?",
+      "diagramTitle": "Put processes beside the arrow",
       "diagramSteps": [
-        "Compare loose sand and sandstone",
-        "See how burial presses grains closer",
-        "Find what binds the grains",
-        "Follow another route in solid rock",
-        "Keep a separate route for melting"
+        "Deposition",
+        "Compaction",
+        "Cementation"
       ],
       "diagramStepNotes": [
-        "Loose sand scatters, but the slab lifts as a single piece with grains still visible on its broken face.",
-        "More material piles up on the sand and presses the grains closer together.",
-        "Minerals left by groundwater can fill spaces and bind adjacent grains.",
-        "Under suitable conditions calcite crystals in limestone can grow and interlock while the rock stays solid, forming marble.",
-        "Only when conditions allow melting does material enter the melt route. It can form igneous rock after cooling and solidifying."
+        "The stream leaves sand behind.",
+        "Later layers press down and grains move closer together.",
+        "Minerals grow between grains and join them."
       ],
       "mapping": [
-        "Pressing a dent into sand → Packing grains together does not reproduce the process that formed the slab.",
-        "Interlocking calcite crystals in the picture → Metamorphism can change texture in solid rock."
+        "Deposition → The stream leaves sand behind.",
+        "Cementation → Minerals grow between grains and join them."
       ],
-      "boundary": "Steps can lose grains as they weather, but sand in a yard can come from several places. The story does not trace the grains Caleb swept up. Sediment can also be moved again before it becomes rock.",
-      "reflection": "An outdoor sandstone block sheds a few grains over time. How might those grains take different paths if running water carries them away or if they stay buried?"
+      "boundary": "Water might carry sand away again. A thumbprint cannot show that sandstone has formed.",
+      "reflection": "If sandstone weathers back into grains, where might those grains go next?"
     },
     "references": [
       {
@@ -15647,10 +15744,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "Caleb swept up a third little pile of sand by the chipped back step. He tipped it into a paper bag and took it to Grandpa, who was on the ground measuring the step. “Could we pour this back and press it into the corner?” Grandpa handed him the tape measure and asked him to write down the width first.\n\nThere was a broken slab of sandstone on the stone shop’s counter. The owner turned it so Caleb could see individual grains on the broken face. Caleb tore open a corner of his bag and tipped some sand into his palm. It scattered when he tilted his hand. The owner lifted the slab an inch. All the grains went up with it.\n\n“Was this ever as loose as mine?” Caleb asked. The owner held one hand above the other. When sand is buried, more material piles up on top and the grains get pressed closer together. Groundwater can also leave minerals in the gaps. Those minerals bind the grains. Caleb pressed the sand in his palm with his little finger. When he took it away, there was only a shallow dent.\n\nGrandpa went to check the measurements at the front desk. Caleb stayed at the counter, looking at a small white stone. Could marble have grains too small for him to see? The owner turned over a card with two enlarged pictures. The limestone on the left was made of calcite. So was the marble on the right, but its crystals had grown tightly together. The paired samples showed what can happen as heat and other conditions underground cause the calcite crystals to reorganize while the rock stays solid. The white stone on the counter hadn’t been a pool of liquid first.\n\nGrandpa folded the order slip and walked home with Caleb. A few days later the new step went in. Caleb swept the yard as usual and found a little more sand. He tipped the dustpan beside a flowerpot and heard it patter. The face of the new step was full of tiny grains too. He put his foot down on it. None came away on his shoe.",
-    "storyBodyZh": "陈和从后门缺角的台阶前，扫起第三小堆砂。他把砂倒进一个纸袋，拿给正趴在地上量台阶的外公。“咱们把这些倒回去，压实了，能补上吗？”外公把量尺递给他，要他先记下宽度。\n\n石材店的柜台上有一块断开的砂岩。店主把它转过来，断面上还能看见一粒粒的砂。陈和撕开自己袋口的一小段，把里面的砂倒在掌心，一斜手就散了。店主又把砂岩往上抬了一寸。颗粒跟着整块石头一起起来。\n\n“这块以前也有这么松的时候？”陈和问。店主在柜台上比了个高低。砂埋在下面，上面越堆越多，颗粒慢慢挤得更紧。地下水里的矿物还会在粒缝里沉下来，把砂粒粘在一起。陈和用小指按了按掌心的砂，挪开指头，那里只留下一个浅窝。\n\n外公去前头核对台阶的尺寸。陈和留在柜台边，看中一小块白色的石头。他问，大理岩的颗粒是不是小得看不见。店主翻给他看一张放大的对照图。左边的石灰岩成分是方解石，右边的大理岩还是方解石，晶粒却长成了挨得很紧的一片。这对标本讲的是石灰岩在地下受热等作用后，晶体在固态里重新长过。柜台上那块白石头在变的时候没有先化成一汪液体。\n\n外公把尺寸单折好，带陈和走回家。过几天新台阶装上了。陈和照样把旧院子扫了一遍，仍扫出一点砂。他把小铲倾到花盆旁，听它轻轻响了一下，低头看见新台阶的面上也全是细粒，脚踩上去，哪一粒都没跟着鞋走。",
-    "explanation": "The rock cycle has several routes. Loose sand can compact after burial and become sandstone when minerals precipitate from water and cement the grains. Limestone can recrystallise into marble while staying solid. Rock that melts can take a different route, forming igneous rock as its melt cools and solidifies. Which route a rock takes depends on the conditions it encounters.",
-    "explanationZh": "岩石循环有多条转化路径。松散的砂埋藏后可被压实，水中析出的矿物也能把砂粒胶结起来，形成砂岩。石灰岩可在没有熔融时发生重结晶，变成大理岩。岩石如果熔融，熔体随后冷却固结，则是另一条形成火成岩的路径。岩石能走哪条路取决于它经历的环境。"
+    "storyBody": "“Choose something you find right here beside the stream. Draw it and tell us what might happen to it.”\n\nThe others were still hunting around in a bucket. I reached into the shallows and scooped up some fine sand. It ran through my fingers like water. Half a handful left.\n\nOn my paper I drew a pile of dots, added an arrow and wrote “Sandstone.” Pencil behind my ear. “Finished!”\n\nMy teacher tipped my sand into a tray and laid a piece of sandstone beside it. One gentle tilt. Loose sand slid down in a sheet. The sandstone slid down in one solid clunk.\n\n“Can you make your grains stick together like that?”\n\nI pressed my thumb into the pile again and again. Thumb up. Just a little hollow.\n\nHe handed me the sandstone. With a magnifying glass I could see individual grains a lot like the ones stuck to my hand. I held the rock sideways, then upright. The grains went with it.\n\n“Suppose the stream doesn’t carry that sand away,” he said. “Suppose it stays here and gets buried, layer by layer? Put that part in too.”\n\nThe stream had dropped sand here. Another layer might settle on top. More layers could press the bottom grains closer together. Dissolved material in the water moving through the gaps could slowly form minerals like little bridges joining grains.\n\nI took my picture back. Beside the arrow I drew layers of sand. Then I found the finest pen I could and started building little bridges between the dots, one by one.\n\nMy friend came back from the bucket. “Who said they were finished?”\n\nI was busy moving my arrow over. I hadn’t even left room for two layers of sand.",
+    "storyBodyZh": "“就在河边挑一样东西画下来，告诉大家它以后可能变成什么。”\n\n别的同学还趴在水桶边上找。我把手伸进小河边的浅水里，一捧细砂，顺着指缝哗啦啦溜下去，给我留了小半把。\n\n我在纸上点了一堆小点，画根箭头，写上“砂岩”。我把笔往耳朵上一夹：“画完了！”\n\n老师把我那半把砂倒进托盘，又放上一块砂岩。他把托盘轻轻一斜，砂哗啦滑了一大片，砂岩咚的一声，整块滑了下来。\n\n“你能让它们也这么站在一块儿吗？”\n\n我用拇指把小砂堆往下摁了又摁。手指一拿走，只多了一个浅浅的坑。\n\n老师把砂岩递给我。我拿放大镜一看，一粒粒的砂，跟手上沾的差不多。我把石头横过来，竖起来，它们却跟着石头一块儿走。\n\n“假如那些砂没被河水再带走，留在这儿，一层层埋下去呢？你把这段也画上。”老师说。\n\n小河把砂留在这里。后来也许又有一层落下来，一层压一层，底下的颗粒慢慢挤紧了。水流过颗粒之间的缝隙，里面溶着的东西还可能慢慢结成矿物，像一座座小桥，把两头接牢。\n\n我拿回那张纸，在箭头旁边添了好几层砂，又换了支细得不能再细的笔，在小点中间一座一座地搭桥。\n\n同桌从桶边回来，问我：“刚才谁说自己画完了？”\n\n我正忙着把箭头往旁边挪。原来那点空儿，连两层砂都画不下。",
+    "explanation": "The rock cycle has many routes. Buried sand can compact and minerals can cement its grains into sandstone. Other rocks can change in the solid state by metamorphism. A melt can cool to form igneous rock.",
+    "explanationZh": "岩石循环有多条路径。砂埋藏后可以压实，水中析出的矿物能胶结颗粒，形成砂岩。岩石也可以在固态中发生变质，或熔融后冷却形成火成岩。"
   },
   {
     "id": "0533-conservation-of-energy",
@@ -15660,43 +15757,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Physics",
     "fieldTitleZh": "物理学",
     "mode": "mechanism-explainer",
-    "titleZh": "月亮怎么变重了",
-    "summaryZh": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。",
+    "titleZh": "谁在月亮里藏东西了",
+    "summaryZh": "排练时我用一只手，就能把月亮摇上天。到了晚上，两只手一起上，它才爬到半空。",
     "storyParagraphsZh": [
-      "“月亮卡住了吗？”弟弟从幕布下面探头。夏宁停下手摇柄，纸月亮刚好升到后台那道红线。下午同一个月亮，她一只手就能摇上去。现在手腕发酸，离晚上开场只剩一轮排练。弟弟已经把照月亮的灯架搬来了。",
-      "她把月亮降到原来的木箱上，请弟弟照刚才的节奏再从木箱摇到红线。她蹲在下面，一听见绳子在转角发出细细的嘶声，就用手电照了过去。小片毡布是下午试演后才塞进去的，为的是免得绳子直接擦木边。现在绳子被它挤得紧紧的。",
-      "弟弟摇到红线，夏宁等绳子停稳才去摸。就在绳子擦过的地方，毡布温温的，别处的摸起来凉些。弟弟说：“刚才得使好大劲，月亮也没升高一点。”夏宁把毡布移到旁边，给绳子留出空隙。再试一遍，还是那个月亮，从木箱起，到红线停，弟弟用一只手就摇完了。",
-      "弟弟收起手电，摸了摸刚才那片温过的毡布。他这边多花出去的力气，没有让月亮比平时升得更高。他沿着绳子的弯处看去。多给出去的那些能量，有一部分让绳子和毡布暖了起来。",
-      "晚上灯灭到第二幕，夏宁在最后一圈放慢了一点。纸月亮的边沿刚过红线，弟弟的灯就亮了。"
+      "我使上两只手摇，月亮才升到一半。",
+      "“你是不是又把饼干藏在月亮里了？”",
+      "弟弟把灯搁到木箱上，举起两只手：“你自己看！”",
+      "木偶戏的小舞台背后，圆圆的纸月亮有个口袋。上回收完戏，我从里头倒出来三块夹心饼干。这回我好不容易把它摇到红线，放回箱顶，伸手一摸，空的。",
+      "“你来摇。跟我一样，慢慢来。”",
+      "弟弟摇着手柄，我从布景后头听见一阵细细的嘶嘶声。拿手电一照，墙背后的绳子拐了个弯，正蹭着一小片灰毡子。",
+      "那是下午排练完我加上去的，想让绳子别老擦着木头边儿。这下好，绳子挤在毡子底下，拖过来一寸，嘶一声。",
+      "月亮到了红线，我等绳子停稳，让弟弟把手指头放在刚才磨过的地方。",
+      "“怎么是温的？”",
+      "我也摸摸。挨着的另一头就凉些。",
+      "我把毡子往边上挪开一点。绳子不再挤着它，木头边也还遮着。弟弟照刚才的速度，又让月亮从木箱顶上走一趟。还是那个月亮，摇了同样多的圈，停在同一道红线上。弟弟一只手就把它摇到了。",
+      "“刚才我那么使劲儿，月亮也没多走一步。”",
+      "他拿灯照了照那片毡子，忽然笑起来。“这下知道了。刚才我使的劲儿，有一部分拿来给毡子取暖啦。”",
+      "开场了。摇完最后一圈，我把月亮停在红线上。弟弟的灯一亮，观众席里有人小声说，好圆啊。",
+      "等这一幕演完，弟弟把灯一放，从自己的衣兜里掏出两块饼干，分了我一块。"
     ],
     "overallZh": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。",
     "conceptNameZh": "能量守恒",
     "explanationParagraphsZh": [
-      "月亮和地球组成的系统，重力势能的增加只取决于月亮的质量和升高的距离。两次提升相同，绳子却与毡布摩擦得更多时，手柄需要更多做功。部分能量增加了绳子和毡布的内能，随后也会以热传给周围。把操作者、装置、地球和周围一起计入，总能量守恒。摸到一处升温能追查一条能量去路，还量不出全部能量的分配。"
+      "能量守恒指把装置、操作者、地球和周围一起计入，总能量不变。同一轮纸月亮升高相同距离，重力势能增加相同。绳子摩擦更大时，摇手柄多做的功，有一部分使绳子和毡子的内能增加。"
     ],
     "moduleZh": {
-      "intro": "追查同样的提升为什么需要不同的输入。",
-      "diagramTitle": "纸月亮和发温的毡布",
+      "intro": "两次都停在红线，多使的劲儿去了哪儿？",
+      "diagramTitle": "木箱到红线",
       "diagramSteps": [
-        "固定提升条件",
-        "找到多余阻力",
-        "查找另一条能量去路",
-        "改变接触再试",
-        "扩大能量账的范围"
+        "同样的提升",
+        "额外的摩擦",
+        "少了摩擦"
       ],
       "diagramStepNotes": [
-        "同一个月亮，都从木箱升到红线。",
-        "拉绳被新塞的毡布挤住，经过转角时发出细响。",
-        "贴绳子的位置发温，绳和毡布的内能增加。",
-        "移开毡布后，弟弟单手也能把月亮摇到原高。",
-        "提升、部件升温和后来传到环境的能量都可入账。"
+        "同一个月亮，起点和终点相同。",
+        "绳子挤着毡子，摇起来更费劲，接触处发温。",
+        "手柄转同样多圈，更轻松就到了红线。"
       ],
       "mapping": [
-        "同一质量和高度差 → 两次重力势能增量相同。",
-        "额外的摩擦和局部升温 → 一部分输入转化为部件内能。"
+        "同样的提升 → 同一个月亮，起点和终点相同。",
+        "少了摩擦 → 手柄转同样多圈，更轻松就到了红线。"
       ],
-      "boundary": "若只圈住月亮，能量能通过拉绳从外部传入。若要定量归因，还需量输入和热量的去向，单凭发温不能结清整本能量账。",
-      "reflection": "两个搅拌器转了同样多圈，其中一个发热更多。看见相同的转数，能判断这两次用了相同的能量吗？还要测什么？"
+      "boundary": "局部发温只能提示一条能量去路。要算清各部分，还要量输入的功和传给外界的能量等。",
+      "reflection": "若只看纸月亮升了多高，能比较两次摇手柄的人各做了多少功吗？"
     },
     "referencesZh": [
       {
@@ -15712,43 +15815,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持热与功作为跨边界能量传递，以及内能变化与能量传递之间的关系；不把热量Q写成系统储存的一种能量。"
       }
     ],
-    "title": "Has the Moon Got Heavier?",
-    "summary": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt.",
+    "title": "Who Hid Something in the Moon?",
+    "summary": "At rehearsal I could crank the moon up with one hand. That evening I was using both hands and it was barely halfway up.",
     "storyParagraphs": [
-      "“Is the moon stuck?” her brother asked, poking his head under the curtain. Nina stopped turning the handle. The paper moon had just reached the red mark backstage. She’d raised the same moon one-handed that afternoon. Now her wrist ached, with one run-through left before the show. Her brother had already brought over the light that would shine on it.",
-      "She lowered the moon onto its crate and asked him to crank it back to the mark at the same pace she had. From below she heard a faint hiss where the cord turned a corner and shone her torch there. Someone had wedged in a felt pad after the afternoon rehearsal to keep the cord from rubbing directly against the wooden edge. Now the pad was pressing hard against the cord.",
-      "Once her brother reached the red mark and the cord stopped, Nina touched the felt. It was warm just where the cord passed over it and cooler everywhere else. “I had to push much harder,” he said. “It didn’t go any higher.” Nina moved the felt aside to give the cord room. They tried again with the same moon, starting on the crate and stopping at the red mark. He turned the handle with one hand.",
-      "Her brother put away the torch and touched the patch of felt that had warmed up. The extra effort hadn’t raised the moon any higher. Some of the energy from his hand had gone into warming the cord and felt where they rubbed.",
-      "When the stage went dark for the second scene that night, Nina slowed the last turn. Just as the edge of the paper moon passed the red mark, her brother’s light came on."
+      "I had both hands on the crank and the moon was only halfway up.",
+      "“Did you hide your cookies in the moon again?”",
+      "My brother set his lamp on the crate and held up both hands. “Look for yourself!”",
+      "Our puppet theater’s round paper moon had a pocket on the back. After the last show I’d shaken out three sandwich cookies. This time I struggled up to the red mark, lowered the moon back to the crate and felt inside. Empty.",
+      "“You try. Nice and slow, like I did.”",
+      "My brother turned the handle. I heard a fine hiss behind the scenery. In the beam of my flashlight I could see the cord turning a corner, rubbing against a little patch of gray felt.",
+      "I’d put it there after rehearsal to keep the cord off the wooden edge. Now the cord was squeezed tight against it. An inch of cord, a hiss. Another inch, another hiss.",
+      "When the moon reached the red mark I waited for the cord to stop and had my brother touch the spot where it had rubbed.",
+      "“How come it’s warm?”",
+      "I felt it too. The other end of the felt was cooler.",
+      "I shifted the felt a little. It still covered the wooden edge but no longer pinched the cord. My brother started the moon up from the crate again at the same pace. Same moon, same number of turns, same red mark. He got it there with one hand.",
+      "“All that extra work before, and the moon didn’t go an inch higher.”",
+      "He shone the lamp on the felt and grinned. “Some of that work went into warming the felt too.”",
+      "Showtime. I finished the last turn and stopped the moon at the red mark. My brother switched on the light. Out in the audience somebody whispered, “So round!”",
+      "When the scene ended my brother set his lamp down, took two cookies out of his own pocket and gave me one."
     ],
     "overall": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt.",
     "conceptName": "Conservation of energy",
     "explanationParagraphs": [
-      "The gain in gravitational potential energy of the moon and Earth depends on the moon’s mass and rise in height. Those stayed the same. With more friction between the cord and felt, the hand did more work, and some energy increased their internal energy before transferring as heat to the surroundings. Total energy is conserved when the operator, equipment, Earth and surroundings are all included. Feeling one warm patch identifies a possible destination for some of the energy, without measuring the entire energy balance."
+      "Conservation of energy means the total stays constant when the operator, apparatus, Earth and surroundings are all included. Raising the same moon by the same height gives the same increase in gravitational potential energy. Some extra work with greater friction increases the internal energy of cord and felt."
     ],
     "module": {
-      "intro": "Follow the extra input when two lifts produce the same rise in height.",
-      "diagramTitle": "The paper moon and the warm felt",
+      "intro": "Both lifts end at the red mark. Where does extra work go?",
+      "diagramTitle": "Crate to red mark",
       "diagramSteps": [
-        "Keep the lift comparable",
-        "Find the extra resistance",
-        "Follow another energy transfer",
-        "Change the contact and repeat",
-        "Widen the energy balance"
+        "Same lift",
+        "Extra friction",
+        "Less friction"
       ],
       "diagramStepNotes": [
-        "The same moon starts at the crate and stops at the red mark both times.",
-        "The new felt squeezes against the cord and the contact makes a faint hiss.",
-        "The spot next to the cord warms. The cord and felt gain internal energy.",
-        "With the felt moved aside, her brother reaches the same mark with one hand.",
-        "Track the rise, the warming of parts and the energy that later reaches the surroundings."
+        "Same moon, same endpoints.",
+        "The cord presses against the felt. Cranking takes more effort and the contact area warms.",
+        "The same number of turns gets the moon there more easily."
       ],
       "mapping": [
-        "Same mass and rise → The same gain in gravitational potential energy.",
-        "More friction and local warming → Some input increases the internal energy of the parts."
+        "Same lift → Same moon, same endpoints.",
+        "Less friction → The same number of turns gets the moon there more easily."
       ],
-      "boundary": "If the moon is the entire system you choose, energy can enter across the boundary through the pull of the cord. Quantifying every destination takes more than noticing that one part warms up.",
-      "reflection": "Two mixers make the same number of turns, and one warms up more. Can the turn count tell you whether the energy input was equal? What else would you measure?"
+      "boundary": "A warm spot hints at one transfer. A complete accounting requires measurements of work input, energy passed to the surroundings and more.",
+      "reflection": "Could you compare the work done on the two lifts from the height alone?"
     },
     "references": [
       {
@@ -15780,10 +15889,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       ]
     },
     "collection": "field-core-fables",
-    "storyBody": "“Is the moon stuck?” her brother asked, poking his head under the curtain. Nina stopped turning the handle. The paper moon had just reached the red mark backstage. She’d raised the same moon one-handed that afternoon. Now her wrist ached, with one run-through left before the show. Her brother had already brought over the light that would shine on it.\n\nShe lowered the moon onto its crate and asked him to crank it back to the mark at the same pace she had. From below she heard a faint hiss where the cord turned a corner and shone her torch there. Someone had wedged in a felt pad after the afternoon rehearsal to keep the cord from rubbing directly against the wooden edge. Now the pad was pressing hard against the cord.\n\nOnce her brother reached the red mark and the cord stopped, Nina touched the felt. It was warm just where the cord passed over it and cooler everywhere else. “I had to push much harder,” he said. “It didn’t go any higher.” Nina moved the felt aside to give the cord room. They tried again with the same moon, starting on the crate and stopping at the red mark. He turned the handle with one hand.\n\nHer brother put away the torch and touched the patch of felt that had warmed up. The extra effort hadn’t raised the moon any higher. Some of the energy from his hand had gone into warming the cord and felt where they rubbed.\n\nWhen the stage went dark for the second scene that night, Nina slowed the last turn. Just as the edge of the paper moon passed the red mark, her brother’s light came on.",
-    "storyBodyZh": "“月亮卡住了吗？”弟弟从幕布下面探头。夏宁停下手摇柄，纸月亮刚好升到后台那道红线。下午同一个月亮，她一只手就能摇上去。现在手腕发酸，离晚上开场只剩一轮排练。弟弟已经把照月亮的灯架搬来了。\n\n她把月亮降到原来的木箱上，请弟弟照刚才的节奏再从木箱摇到红线。她蹲在下面，一听见绳子在转角发出细细的嘶声，就用手电照了过去。小片毡布是下午试演后才塞进去的，为的是免得绳子直接擦木边。现在绳子被它挤得紧紧的。\n\n弟弟摇到红线，夏宁等绳子停稳才去摸。就在绳子擦过的地方，毡布温温的，别处的摸起来凉些。弟弟说：“刚才得使好大劲，月亮也没升高一点。”夏宁把毡布移到旁边，给绳子留出空隙。再试一遍，还是那个月亮，从木箱起，到红线停，弟弟用一只手就摇完了。\n\n弟弟收起手电，摸了摸刚才那片温过的毡布。他这边多花出去的力气，没有让月亮比平时升得更高。他沿着绳子的弯处看去。多给出去的那些能量，有一部分让绳子和毡布暖了起来。\n\n晚上灯灭到第二幕，夏宁在最后一圈放慢了一点。纸月亮的边沿刚过红线，弟弟的灯就亮了。",
-    "explanation": "The gain in gravitational potential energy of the moon and Earth depends on the moon’s mass and rise in height. Those stayed the same. With more friction between the cord and felt, the hand did more work, and some energy increased their internal energy before transferring as heat to the surroundings. Total energy is conserved when the operator, equipment, Earth and surroundings are all included. Feeling one warm patch identifies a possible destination for some of the energy, without measuring the entire energy balance.",
-    "explanationZh": "月亮和地球组成的系统，重力势能的增加只取决于月亮的质量和升高的距离。两次提升相同，绳子却与毡布摩擦得更多时，手柄需要更多做功。部分能量增加了绳子和毡布的内能，随后也会以热传给周围。把操作者、装置、地球和周围一起计入，总能量守恒。摸到一处升温能追查一条能量去路，还量不出全部能量的分配。"
+    "storyBody": "I had both hands on the crank and the moon was only halfway up.\n\n“Did you hide your cookies in the moon again?”\n\nMy brother set his lamp on the crate and held up both hands. “Look for yourself!”\n\nOur puppet theater’s round paper moon had a pocket on the back. After the last show I’d shaken out three sandwich cookies. This time I struggled up to the red mark, lowered the moon back to the crate and felt inside. Empty.\n\n“You try. Nice and slow, like I did.”\n\nMy brother turned the handle. I heard a fine hiss behind the scenery. In the beam of my flashlight I could see the cord turning a corner, rubbing against a little patch of gray felt.\n\nI’d put it there after rehearsal to keep the cord off the wooden edge. Now the cord was squeezed tight against it. An inch of cord, a hiss. Another inch, another hiss.\n\nWhen the moon reached the red mark I waited for the cord to stop and had my brother touch the spot where it had rubbed.\n\n“How come it’s warm?”\n\nI felt it too. The other end of the felt was cooler.\n\nI shifted the felt a little. It still covered the wooden edge but no longer pinched the cord. My brother started the moon up from the crate again at the same pace. Same moon, same number of turns, same red mark. He got it there with one hand.\n\n“All that extra work before, and the moon didn’t go an inch higher.”\n\nHe shone the lamp on the felt and grinned. “Some of that work went into warming the felt too.”\n\nShowtime. I finished the last turn and stopped the moon at the red mark. My brother switched on the light. Out in the audience somebody whispered, “So round!”\n\nWhen the scene ended my brother set his lamp down, took two cookies out of his own pocket and gave me one.",
+    "storyBodyZh": "我使上两只手摇，月亮才升到一半。\n\n“你是不是又把饼干藏在月亮里了？”\n\n弟弟把灯搁到木箱上，举起两只手：“你自己看！”\n\n木偶戏的小舞台背后，圆圆的纸月亮有个口袋。上回收完戏，我从里头倒出来三块夹心饼干。这回我好不容易把它摇到红线，放回箱顶，伸手一摸，空的。\n\n“你来摇。跟我一样，慢慢来。”\n\n弟弟摇着手柄，我从布景后头听见一阵细细的嘶嘶声。拿手电一照，墙背后的绳子拐了个弯，正蹭着一小片灰毡子。\n\n那是下午排练完我加上去的，想让绳子别老擦着木头边儿。这下好，绳子挤在毡子底下，拖过来一寸，嘶一声。\n\n月亮到了红线，我等绳子停稳，让弟弟把手指头放在刚才磨过的地方。\n\n“怎么是温的？”\n\n我也摸摸。挨着的另一头就凉些。\n\n我把毡子往边上挪开一点。绳子不再挤着它，木头边也还遮着。弟弟照刚才的速度，又让月亮从木箱顶上走一趟。还是那个月亮，摇了同样多的圈，停在同一道红线上。弟弟一只手就把它摇到了。\n\n“刚才我那么使劲儿，月亮也没多走一步。”\n\n他拿灯照了照那片毡子，忽然笑起来。“这下知道了。刚才我使的劲儿，有一部分拿来给毡子取暖啦。”\n\n开场了。摇完最后一圈，我把月亮停在红线上。弟弟的灯一亮，观众席里有人小声说，好圆啊。\n\n等这一幕演完，弟弟把灯一放，从自己的衣兜里掏出两块饼干，分了我一块。",
+    "explanation": "Conservation of energy means the total stays constant when the operator, apparatus, Earth and surroundings are all included. Raising the same moon by the same height gives the same increase in gravitational potential energy. Some extra work with greater friction increases the internal energy of cord and felt.",
+    "explanationZh": "能量守恒指把装置、操作者、地球和周围一起计入，总能量不变。同一轮纸月亮升高相同距离，重力势能增加相同。绳子摩擦更大时，摇手柄多做的功，有一部分使绳子和毡子的内能增加。"
   },
   {
     "id": "0533-entropy",
@@ -15793,43 +15902,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Physics",
     "fieldTitleZh": "物理学",
     "mode": "mechanism-explainer",
-    "titleZh": "冰箱背后的热风",
-    "summaryZh": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。",
+    "titleZh": "把最后一句倒过来唱",
+    "summaryZh": "姐姐能把合唱团的歌倒过来唱。我弟想让一盆水也试试。",
     "storyParagraphsZh": [
-      "“下一首唱完就来喝，先别放冰。”合唱团的林姐把空杯放在叶岚的桌角。叶岚刚冲好一壶薄荷茶，茶还温着。她想了想，把不锈钢茶壶放进一盆凉水，让水贴到壶身一大半，茶一滴也不会洒出来。",
-      "弟弟怕茶凉得太快，把手背贴到盆沿。过了一会儿，茶壶比先前凉，盆里的水也没刚倒的时候凉了。叶岚捞起壶，给他一支厨房温度计。“水这边暖了一点，茶这边冷了一点。”弟弟看着盆问：“那盆里的这点热，还能自己回到茶里吗？”",
-      "她把壶放回盆里，两人从温过的水开始再等一会儿。盆里的水还是比茶凉。温度计在盆里往上走了一小格，在茶里往下走了一小格。弟弟把空杯往旁边挪了挪。他听见合唱的人已经在唱最后一遍副歌，茶却还没有凉透。",
-      "叶岚把小壶拿进后台的冰箱。弟弟跟进去，还没替她扶门，就听见冰箱嗡嗡响。机器背后有一股暖风，吹到他刚伸出去的胳膊上。叶岚把门关紧。“茶会再凉一点。机器用着电，把热往这间暖屋里送。”弟弟去拿托盘，绕开了暖风口。",
-      "林姐来拿杯子时，叶岚提起冰箱里的茶壶。她倒了半杯。林姐抿了一口，把副歌哼完的那一拍留在嘴边，然后才说：“这样正好。”"
+      "“下一首唱完就来喝，别加冰啊。”",
+      "姐姐把杯子往桌上一搁，跑回合唱队去了。我刚泡好一壶薄荷茶，壶身还温着。弟弟探头看看门外：“放心，这首歌可长了，最后那一句，她连音符倒过来都能唱。”",
+      "我把不锈钢茶壶坐进一盆凉水，水正好没到壶身一半高。唱到第二段，弟弟把手伸到盆边，叫我过去。",
+      "“水暖了。”",
+      "茶壶倒是凉了些。弟弟跟我要了支温度计，往盆里一放，又去量茶。盆里的水还是比茶凉。",
+      "“咱们再等等。”他把温度计举到眼睛跟前，“刚才是茶把热给了水。水还比茶凉，自己能不能把这点儿热还给茶？”",
+      "屋里的人把副歌又唱了一遍。我俩又量了一回。凉水暖了点儿，茶凉了点儿，还是茶热。",
+      "眼看就到最后一段了，我把茶壶拿进后台的小冰箱。弟弟帮我关上门，手没缩回来，冰箱背后一股暖风，擦着他的胳膊吹了过去。",
+      "“冰箱里头冷，屋子里热，它倒能从冷地方往热地方送？”",
+      "“听见里面嗡嗡响了吧？机器得用电，才能把里面的热往暖屋里搬。”",
+      "指挥又把最后一段排了好几遍。最后一个和弦还没散，姐姐已经跑到桌边。我给她倒了半杯，她抿了一口，把尾音接着哼完。",
+      "“这样正好。”",
+      "弟弟把杯子给她推近一点。",
+      "“姐，最后一句，倒着来一回。”",
+      "姐姐把最后那个音又哼了一遍，顺着往回，一路唱到句子开头。"
     ],
     "overallZh": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。",
     "conceptNameZh": "熵",
     "explanationParagraphsZh": [
-      "热量从较热的茶自发流向较凉的水。两边交换同一份能量，冷的一边熵增加的幅度大于热的一边熵减少的幅度。若茶、水和容器合在一起可近似看作孤立整体，这个过程的总熵会增加。冰箱靠外部做功，把热带到比内部暖的房间。考察冰箱这种过程时，机器、用电和房间也要进入分析。"
+      "熵能帮助判断过程自发发生的方向。热从温茶传到凉水，同一小份热量使较凉一侧增加的熵，大于较热一侧减少的熵。把茶、水和容器近似看成孤立整体时，总熵增加。"
     ],
     "moduleZh": {
-      "intro": "借茶壶看热的自发流向，再用冰箱验证反方向需要什么条件。",
-      "diagramTitle": "茶壶向水盆放热，冰箱向房间放热",
+      "intro": "为什么冰箱能把热送到较暖的房间？",
+      "diagramTitle": "两次降温",
       "diagramSteps": [
-        "先辨两边温度",
-        "跟踪同一份热",
-        "比较冷热两边的熵变",
-        "再看相反方向",
-        "把冰箱和房间算进去"
+        "水盆",
+        "再等一会儿",
+        "冰箱"
       ],
       "diagramStepNotes": [
-        "温茶壶接触较凉的盆水。",
-        "一边降温，另一边升温。",
-        "对同一小份热量，绝对温度较低的一边熵变幅度较大。",
-        "若两边都不与外界交换能量，热不会从较凉的水自发回到较热的茶。",
-        "冰箱用电，把热从较冷内部送到较暖房间。"
+        "茶比水热，茶降温，水升温。",
+        "只要水仍较凉，热就不会自发地从水净流回茶里。",
+        "机器需要外界做功。看整体变化还得计入机器、供电和房间。"
       ],
       "mapping": [
-        "温茶与盆水 → 热能够从较热一侧自发传向较冷一侧。",
-        "冰箱背后的暖风 → 得把做功和向环境放热一起考虑。"
+        "水盆 → 茶比水热，茶降温，水升温。",
+        "冰箱 → 机器需要外界做功。看整体变化还得计入机器、供电和房间。"
       ],
-      "boundary": "只有温度近似不变时，才可直接用 ΔS = Q/T 估计这一边的熵变，其中 T 是开尔文温度。现实茶壶也和空气交换能量，几次读数不能量出整体熵变化。",
-      "reflection": "凉汤放进运转的冰箱会继续降温。一块更凉的瓷垫也能让它变凉。两种情况下，热分别去哪里？哪一种需要外部做功？"
+      "boundary": "温度近似恒定时可用 ΔS ≈ Q/T 估计一侧熵变，T 用开尔文温度。几次读数不足以算清所有熵变，容器还和空气交换能量。",
+      "reflection": "若房间里的小冰箱一直开着门，判断房间的变化还得把哪些能量算进去？"
     },
     "referencesZh": [
       {
@@ -15845,43 +15960,48 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持熵的统计解释与第二定律方向；不把日常整洁程度直接当作热力学熵。"
       }
     ],
-    "title": "The Warm Air Behind the Fridge",
-    "summary": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again.",
+    "title": "Sing the Last Line Backwards",
+    "summary": "My sister could sing the choir’s music backwards. My brother wanted to see if a bowl of water could do it too.",
     "storyParagraphs": [
-      "“I’ll be back after the next song. No ice, please.” One of the singers left her empty cup at the corner of Ellen’s table. Ellen had just made a jug of mint tea. It was still warm. She set the stainless steel jug in a basin of cool water that reached halfway up its sides. None of the water would spill in.",
-      "Her brother thought the tea might cool too much and checked the basin with the back of his hand. A little later, the jug was cooler and the water in the basin was less cool than when Ellen poured it. She lifted the jug and gave him a kitchen thermometer. “The water’s warmed up a little, and the tea’s cooled a little.” He looked down at the basin. “Could the warmth go back to the tea by itself?”",
-      "She set the jug back in the basin and they waited a little longer, starting with water that had already warmed. It was still cooler than the tea. The thermometer climbed a notch in the basin and fell a notch in the tea. Her brother moved the empty cup aside. The choir had reached the last chorus, and the tea still felt lukewarm.",
-      "Ellen took the small jug to the backstage fridge. As her brother reached to hold the door, he heard the motor humming. Warm air from behind the fridge brushed his arm. Ellen closed the door. “The tea will cool a bit more. The fridge uses electricity to move heat out into this warmer room.” He went for a tray, keeping his arm out of the stream of warm air.",
-      "When the singer came for her cup, Ellen took out the jug and poured her half a cup. The singer took a sip, hummed the last beat of the chorus, then said, “That’s just right.”"
+      "“After the next song. No ice, please.”",
+      "My sister set her cup on the table and ran back to the choir. I’d just made a jug of mint tea. Still warm. My brother looked out the door. “Don’t worry. This song’s really long. She can even sing the notes in the last line backwards.”",
+      "I stood the steel jug in a bowl of cool water halfway up its side. By the second verse my brother had his hand on the bowl.",
+      "“It’s warmer.”",
+      "The jug felt cooler. He borrowed my thermometer and checked the water, then the tea. The water was still cooler than the tea.",
+      "“Let’s give it a minute.” He held the thermometer up to his eyes. “The tea gave the water some heat. Can the water give that heat back all by itself while it’s still cooler?”",
+      "The choir sang the chorus again. We checked. The water had warmed a little more. The tea had cooled another notch, but it was still warmer than the water.",
+      "Last verse coming up. I put the jug in the little fridge backstage. My brother shut the door. Before he could draw back his arm, warm air from behind the fridge brushed against it.",
+      "“Cold in there and warm out here. How come the fridge can send heat from cold to warm?”",
+      "“Hear that hum? It takes electricity to move heat from inside the fridge out into the warmer room.”",
+      "The conductor ran them through the last verse a few more times. The final chord still hung in the air as my sister ran over. I poured her half a cup. She took a sip and hummed the last note to herself.",
+      "“Just right.”",
+      "My brother nudged her cup closer. “Last line, please. Backwards.”",
+      "She hummed that last note again and sang her way back to the beginning of the line."
     ],
     "overall": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again.",
     "conceptName": "Entropy",
     "explanationParagraphs": [
-      "Heat flows spontaneously from the warmer tea to the cooler water. For the same energy transferred, the cooler side gains more entropy than the warmer side loses. When the tea, water and containers can be treated together as isolated, their total entropy rises. A refrigerator takes work from outside to move heat into a room warmer than its interior. The refrigerator, its energy input and the room all belong in the wider account."
+      "Entropy helps identify the direction of spontaneous change. A little heat transferred from warm tea to cooler water increases the cooler side’s entropy more than it decreases the warmer side’s. If the tea, water and container are treated as approximately isolated together, total entropy increases."
     ],
     "module": {
-      "intro": "Follow the spontaneous transfer from the tea first, then ask what the fridge needs to move heat the other way.",
-      "diagramTitle": "Heat from the tea to the basin, and from the fridge to the room",
+      "intro": "How can the fridge move heat into a warmer room?",
+      "diagramTitle": "Two ways to cool",
       "diagramSteps": [
-        "Compare the temperatures",
-        "Follow the energy transferred",
-        "Compare the two entropy changes",
-        "Consider the reverse transfer",
-        "Include the fridge and room"
+        "Bowl",
+        "Wait",
+        "Fridge"
       ],
       "diagramStepNotes": [
-        "The warm jug touches the cooler basin water.",
-        "One side cools as the other warms.",
-        "For the same small transfer, the side at lower absolute temperature has a larger change in entropy.",
-        "If the two sides are otherwise isolated, the heat cannot flow spontaneously back to the warmer tea.",
-        "The fridge uses electricity to move heat from its cooler interior to the warmer room."
+        "The tea starts warmer. The tea cools and the water warms.",
+        "While the water stays cooler, there is no spontaneous net heat flow back from water to tea.",
+        "The machine needs external work. Include the machine, power supply and room when considering the whole process."
       ],
       "mapping": [
-        "Warm tea and cooler water → Spontaneous heat transfer from warmer to cooler.",
-        "Warm air behind the fridge → Include the work input and heat released to the room."
+        "Bowl → The tea starts warmer. The tea cools and the water warms.",
+        "Fridge → The machine needs external work. Include the machine, power supply and room when considering the whole process."
       ],
-      "boundary": "Use ΔS = Q/T for a side that stays at approximately the same absolute temperature T in kelvins. A real jug also exchanges energy with the room. A few temperature readings cannot quantify the overall entropy change.",
-      "reflection": "A bowl of soup cools further in a running fridge. A cooler ceramic tray can also cool it. Where does heat go in each case, and which one needs work from outside?"
+      "boundary": "At nearly constant temperature, ΔS ≈ Q/T estimates the entropy change on one side, with T in kelvins. A few readings miss transfers such as those to the air.",
+      "reflection": "If a fridge door stays open, which energy transfers matter when considering the room as a whole?"
     },
     "references": [
       {
@@ -15914,10 +16034,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "“I’ll be back after the next song. No ice, please.” One of the singers left her empty cup at the corner of Ellen’s table. Ellen had just made a jug of mint tea. It was still warm. She set the stainless steel jug in a basin of cool water that reached halfway up its sides. None of the water would spill in.\n\nHer brother thought the tea might cool too much and checked the basin with the back of his hand. A little later, the jug was cooler and the water in the basin was less cool than when Ellen poured it. She lifted the jug and gave him a kitchen thermometer. “The water’s warmed up a little, and the tea’s cooled a little.” He looked down at the basin. “Could the warmth go back to the tea by itself?”\n\nShe set the jug back in the basin and they waited a little longer, starting with water that had already warmed. It was still cooler than the tea. The thermometer climbed a notch in the basin and fell a notch in the tea. Her brother moved the empty cup aside. The choir had reached the last chorus, and the tea still felt lukewarm.\n\nEllen took the small jug to the backstage fridge. As her brother reached to hold the door, he heard the motor humming. Warm air from behind the fridge brushed his arm. Ellen closed the door. “The tea will cool a bit more. The fridge uses electricity to move heat out into this warmer room.” He went for a tray, keeping his arm out of the stream of warm air.\n\nWhen the singer came for her cup, Ellen took out the jug and poured her half a cup. The singer took a sip, hummed the last beat of the chorus, then said, “That’s just right.”",
-    "storyBodyZh": "“下一首唱完就来喝，先别放冰。”合唱团的林姐把空杯放在叶岚的桌角。叶岚刚冲好一壶薄荷茶，茶还温着。她想了想，把不锈钢茶壶放进一盆凉水，让水贴到壶身一大半，茶一滴也不会洒出来。\n\n弟弟怕茶凉得太快，把手背贴到盆沿。过了一会儿，茶壶比先前凉，盆里的水也没刚倒的时候凉了。叶岚捞起壶，给他一支厨房温度计。“水这边暖了一点，茶这边冷了一点。”弟弟看着盆问：“那盆里的这点热，还能自己回到茶里吗？”\n\n她把壶放回盆里，两人从温过的水开始再等一会儿。盆里的水还是比茶凉。温度计在盆里往上走了一小格，在茶里往下走了一小格。弟弟把空杯往旁边挪了挪。他听见合唱的人已经在唱最后一遍副歌，茶却还没有凉透。\n\n叶岚把小壶拿进后台的冰箱。弟弟跟进去，还没替她扶门，就听见冰箱嗡嗡响。机器背后有一股暖风，吹到他刚伸出去的胳膊上。叶岚把门关紧。“茶会再凉一点。机器用着电，把热往这间暖屋里送。”弟弟去拿托盘，绕开了暖风口。\n\n林姐来拿杯子时，叶岚提起冰箱里的茶壶。她倒了半杯。林姐抿了一口，把副歌哼完的那一拍留在嘴边，然后才说：“这样正好。”",
-    "explanation": "Heat flows spontaneously from the warmer tea to the cooler water. For the same energy transferred, the cooler side gains more entropy than the warmer side loses. When the tea, water and containers can be treated together as isolated, their total entropy rises. A refrigerator takes work from outside to move heat into a room warmer than its interior. The refrigerator, its energy input and the room all belong in the wider account.",
-    "explanationZh": "热量从较热的茶自发流向较凉的水。两边交换同一份能量，冷的一边熵增加的幅度大于热的一边熵减少的幅度。若茶、水和容器合在一起可近似看作孤立整体，这个过程的总熵会增加。冰箱靠外部做功，把热带到比内部暖的房间。考察冰箱这种过程时，机器、用电和房间也要进入分析。"
+    "storyBody": "“After the next song. No ice, please.”\n\nMy sister set her cup on the table and ran back to the choir. I’d just made a jug of mint tea. Still warm. My brother looked out the door. “Don’t worry. This song’s really long. She can even sing the notes in the last line backwards.”\n\nI stood the steel jug in a bowl of cool water halfway up its side. By the second verse my brother had his hand on the bowl.\n\n“It’s warmer.”\n\nThe jug felt cooler. He borrowed my thermometer and checked the water, then the tea. The water was still cooler than the tea.\n\n“Let’s give it a minute.” He held the thermometer up to his eyes. “The tea gave the water some heat. Can the water give that heat back all by itself while it’s still cooler?”\n\nThe choir sang the chorus again. We checked. The water had warmed a little more. The tea had cooled another notch, but it was still warmer than the water.\n\nLast verse coming up. I put the jug in the little fridge backstage. My brother shut the door. Before he could draw back his arm, warm air from behind the fridge brushed against it.\n\n“Cold in there and warm out here. How come the fridge can send heat from cold to warm?”\n\n“Hear that hum? It takes electricity to move heat from inside the fridge out into the warmer room.”\n\nThe conductor ran them through the last verse a few more times. The final chord still hung in the air as my sister ran over. I poured her half a cup. She took a sip and hummed the last note to herself.\n\n“Just right.”\n\nMy brother nudged her cup closer. “Last line, please. Backwards.”\n\nShe hummed that last note again and sang her way back to the beginning of the line.",
+    "storyBodyZh": "“下一首唱完就来喝，别加冰啊。”\n\n姐姐把杯子往桌上一搁，跑回合唱队去了。我刚泡好一壶薄荷茶，壶身还温着。弟弟探头看看门外：“放心，这首歌可长了，最后那一句，她连音符倒过来都能唱。”\n\n我把不锈钢茶壶坐进一盆凉水，水正好没到壶身一半高。唱到第二段，弟弟把手伸到盆边，叫我过去。\n\n“水暖了。”\n\n茶壶倒是凉了些。弟弟跟我要了支温度计，往盆里一放，又去量茶。盆里的水还是比茶凉。\n\n“咱们再等等。”他把温度计举到眼睛跟前，“刚才是茶把热给了水。水还比茶凉，自己能不能把这点儿热还给茶？”\n\n屋里的人把副歌又唱了一遍。我俩又量了一回。凉水暖了点儿，茶凉了点儿，还是茶热。\n\n眼看就到最后一段了，我把茶壶拿进后台的小冰箱。弟弟帮我关上门，手没缩回来，冰箱背后一股暖风，擦着他的胳膊吹了过去。\n\n“冰箱里头冷，屋子里热，它倒能从冷地方往热地方送？”\n\n“听见里面嗡嗡响了吧？机器得用电，才能把里面的热往暖屋里搬。”\n\n指挥又把最后一段排了好几遍。最后一个和弦还没散，姐姐已经跑到桌边。我给她倒了半杯，她抿了一口，把尾音接着哼完。\n\n“这样正好。”\n\n弟弟把杯子给她推近一点。\n\n“姐，最后一句，倒着来一回。”\n\n姐姐把最后那个音又哼了一遍，顺着往回，一路唱到句子开头。",
+    "explanation": "Entropy helps identify the direction of spontaneous change. A little heat transferred from warm tea to cooler water increases the cooler side’s entropy more than it decreases the warmer side’s. If the tea, water and container are treated as approximately isolated together, total entropy increases.",
+    "explanationZh": "熵能帮助判断过程自发发生的方向。热从温茶传到凉水，同一小份热量使较凉一侧增加的熵，大于较热一侧减少的熵。把茶、水和容器近似看成孤立整体时，总熵增加。"
   },
   {
     "id": "0533-field-concept",
@@ -15927,42 +16047,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldTitle": "Physics",
     "fieldTitleZh": "物理学",
     "mode": "mechanism-explainer",
-    "titleZh": "贴纸朝哪边",
-    "summaryZh": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？",
+    "titleZh": "两支箭头在吵架",
+    "summaryZh": "我手上只剩一张白色的箭头贴纸。屏幕上的小球一换颜色，我就得把贴纸掉个头。",
     "storyParagraphsZh": [
-      "顾言按下演示键，屏幕上的蓝球旁立刻冒出一支向左的箭头。她握着才裁好的白色箭头贴纸。刚才她按黄色的小球，箭头还指右。五分钟后这台模拟器要给开放日的参观者用，她只剩一张贴纸标白圈的电场方向。",
-      "屏幕上，造成电场的几颗电荷固定在原来的位置。白圈里只放进一颗测试球，一次换一种。顾言把黄色的拖回来。它的电荷是正一微库仑，力表显示向右两格。另一颗标正二，还是向右，变成四格。蓝球标负一，力表变回两格，指向左。白圈和周围那几颗固定的电荷始终没挪过。",
-      "顾言拿起贴纸，想起背面还有同事帮她写的一行小字：“取这个位置上正电球受力的方向。”她终于把贴纸贴成向右。蓝球留在白圈里，屏幕上的力箭头仍然向左。两支箭头同时在，她把手从重置键旁拿开了。",
-      "第一位来的孩子把手指移到屏幕另一头的小白圈。“这里也朝右？”顾言把正一那颗让给她。小球放进新位置时，力表朝斜上方亮了两格。孩子瞧一眼右箭头的贴纸，说：“那张只管刚才那个圈。”"
+      "科学馆开门前，组长交给我最后一件事。把一支白粉笔似的箭头贴在一号白圈旁边，标出那里的电场方向。",
+      "这有什么难的。我把黄球拖到白圈里，旁边测力的箭头啪地亮起来，指向右。",
+      "我揭起贴纸一角，顺手换颗蓝球。啪，向左。",
+      "“等一下，”我问组长，“贴纸还有吗？”",
+      "组长已经去门口迎第一批小朋友了。我手里这张，还粘在大拇指头上。",
+      "我把蓝球拖出去。屏幕里那几颗产生电场的电荷，都固定在老地方，小白圈也没挪窝。",
+      "小球上印着电荷量，单位是微库仑。黄球是“＋1”。我再放一回，箭头向右两格。换上“＋2”，向右四格。再换蓝色的“－1”，两格，朝左。",
+      "我把贴纸在手心里翻过来，背面是组长那笔我再熟悉不过的字。",
+      "“电场往哪儿指，看放在这里的正电球受力往哪儿。”",
+      "正一，向右。正二，也向右。",
+      "我一指头把贴纸摁了下去。向右。蓝球还在圈里，表示它受力的箭头还是向左。",
+      "第一个跑过来的小女孩笑了：“它俩吵架啦。”",
+      "我指指蓝球：“它带的是负电。换颗正的，箭头就和好啦。”",
+      "她把手指往屏幕另一头挪，那儿还有个空白圈。“那边也往右吗？”",
+      "我先把蓝球拖回屏幕下方的盒子，把那颗小黄球交给她。她把球往新圈里一搁，亮了两格，这回斜斜地指向右上方。",
+      "她转头冲门口喊：“姐姐，贴纸还有吗？”"
     ],
     "overallZh": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？",
     "conceptNameZh": "场概念",
     "explanationParagraphsZh": [
-      "电场描述某个位置上每单位正电荷会受到怎样的电力。白圈处的电场向右。两颗正电球受力向右，电荷加倍时力也加倍。负电球受力向左。以右为正，力读数除以测试电荷，三次得到同样的向右结果。换到另一个位置，电场的大小和方向需要重新判断。"
+      "电场描述某个位置上每单位正电荷会受到的电力。白贴纸标的是电场方向，屏幕上的箭头表示测试球受力。正电球受力与电场同向，负电球受力相反。"
     ],
     "moduleZh": {
-      "intro": "把一个位置的电场，与不同测试球受到的力分开看。",
-      "diagramTitle": "同一个白圈，两支相反的箭头",
+      "intro": "两支箭头指向相反，哪一支应该改？",
+      "diagramTitle": "一号白圈里的三次读数",
       "diagramSteps": [
-        "固定电荷源和测试位置",
-        "用正电荷读方向",
-        "用两倍正电荷比较",
-        "换负电球核对",
-        "到另一个位置重新读"
+        "正一",
+        "正二",
+        "负一"
       ],
       "diagramStepNotes": [
-        "周围的电荷和白圈的位置都没动。",
-        "正一微库仑的测试球受力向右两格。",
-        "正二仍向右，读数变成四格。",
-        "负一受力向左两格，把带符号的力读数除以带符号的电荷，得到同一个向右的场。",
-        "同一颗正电球在另一个白圈受力向斜上方，原贴纸仍只标原位。"
+        "一微库仑正电荷，受力向右两格。",
+        "正电荷加倍，力也加倍，向右四格。",
+        "力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
       ],
       "mapping": [
-        "白色贴纸 → 某个位置上的电场方向。",
-        "跟着测试球变化的箭头 → 这颗球受到的外部电力。"
+        "正一 → 一微库仑正电荷，受力向右两格。",
+        "负一 → 力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
       ],
-      "boundary": "用 E = F/q 推断外部电场时，测试电荷 q 不为零，而且小到基本不改变产生电场的电荷分布。力表的格数只是这台演示的相对量，贴纸也不预测球的运动轨迹。",
-      "reflection": "某位置上，正一测试电荷受力向上三格。同一场里换成负二的测试球，力指哪边、有几格？原地电场箭头怎么办？"
+      "boundary": "用 E = F/q 推断外电场时，测试电荷非零，且对场源的影响可忽略。力表格数是示意，箭头不代表运动轨迹。",
+      "reflection": "二号白圈里正一受力斜向右上方，若只换成负一，力会指向哪里？"
     },
     "referencesZh": [
       {
@@ -15978,42 +16106,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "use": "支持场线作为电场的绘图表示而非物质线或粒子轨迹；静态图本身不测传播速度。"
       }
     ],
-    "title": "Which Way Should the Sticker Point?",
-    "summary": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?",
+    "title": "Two Arrows Having a Fight",
+    "summary": "I had one white arrow sticker left. Every time I changed the color of the ball on the screen I had to turn the sticker around.",
     "storyParagraphs": [
-      "Ava tapped the demo button and an arrow pointing left appeared on the blue ball. She was holding the white arrow sticker she’d just cut out. When she’d tested the yellow ball, the arrow had pointed right. In five minutes the open day visitors would have this simulator to themselves. She had one sticker to mark the electric field at the white circle.",
-      "On the screen, the charges creating the field stayed in place. Only one test ball went into the white circle at a time. Ava dragged the yellow one back in. It carried a charge of plus one microcoulomb, and the force gauge showed two marks to the right. With plus two, the gauge still pointed right but showed four marks. The blue ball was minus one. The gauge was back to two marks, pointing left. Neither the circle nor the charges around it had moved.",
-      "Ava picked up the sticker. On the back her colleague had printed one short line: “Use the force direction for a positive charge here.” Ava stuck the arrow down pointing right. The blue ball was still in the circle and the force arrow on the screen still pointed left. She left both arrows where they were and took her finger off Reset.",
-      "The first visitor pointed to a smaller white circle across the screen. “Is it right over here too?” Ava gave her the plus-one ball. At the new spot the gauge lit up two marks pointing diagonally upward. The girl looked at the sticker. “That one only goes with the other circle.”"
+      "One last job before the science museum opened. Put a chalk-white arrow beside circle one to show the direction of the electric field there.",
+      "Easy. I dragged a yellow ball into the white circle. The force arrow lit up, pointing right.",
+      "I peeled up one corner of the sticker and tried a blue ball. Left.",
+      "“Hang on,” I called to our team leader. “Any more stickers?”",
+      "She’d already gone to the door to meet the first visitors. The only sticker I had was stuck to my thumb.",
+      "I dragged the blue ball out. The charges producing the field were all fixed in their usual places. The white circle hadn’t moved either.",
+      "The balls were labeled with their charges in microcoulombs. Yellow was +1. I tried again. Two marks to the right. With +2, four marks to the right. Back to blue, −1. Two marks left.",
+      "I turned the sticker over in my hand. On the backing, one line in our team leader’s familiar handwriting.",
+      "“For the field direction, use the way a positive ball would be pushed here.”",
+      "Plus one, right. Plus two, right again.",
+      "I pressed my sticker down. Right. Blue was still in the circle and its force arrow still pointed left.",
+      "The first girl to run over laughed. “They’re having a fight!”",
+      "“Blue’s negative,” I said. “Try a positive one and the arrows will make up.”",
+      "She pointed to an empty circle at the far end of the screen. “Right over there too?”",
+      "I dragged blue back to the tray at the bottom of the screen and gave her a turn with the little yellow ball. She put it in the new circle. Two marks, this time pointing up and to the right.",
+      "She called across to the door. “Any more stickers?”"
     ],
     "overall": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?",
     "conceptName": "Field concept",
     "explanationParagraphs": [
-      "The electric field at a point gives the electric force per unit positive charge. At the first circle it points right. The positive balls feel a rightward force, and doubling the charge doubles the force. The negative ball feels a leftward force. With right taken as positive, dividing the signed force reading by the signed charge gives the same rightward field in all three trials. At a different spot, the field’s strength and direction need to be checked again."
+      "The electric field describes electric force per unit positive charge at a position. The white sticker shows the field. The screen arrow shows the force on a test ball. A positive charge feels force along the field and a negative one in the opposite direction."
     ],
     "module": {
-      "intro": "Separate the field at a location from the forces on different test balls.",
-      "diagramTitle": "One circle, two opposite arrows",
+      "intro": "Which arrow needs changing when they point opposite ways?",
+      "diagramTitle": "Three readings in circle one",
       "diagramSteps": [
-        "Keep sources and test location fixed",
-        "Read direction with a positive charge",
-        "Try twice the positive charge",
-        "Check with a negative charge",
-        "Test again at a different point"
+        "Plus one",
+        "Plus two",
+        "Minus one"
       ],
       "diagramStepNotes": [
-        "The surrounding charges stay put, as does the white circle.",
-        "Plus one microcoulomb gives two marks of force to the right.",
-        "Plus two still points right and gives four marks.",
-        "Minus one gives two marks left. Dividing the signed force reading by the signed charge gives the same rightward field.",
-        "The same positive ball shows diagonally upward force at a different circle. The sticker still applies only at the first one."
+        "A positive microcoulomb feels two marks of force to the right.",
+        "Doubling the positive charge doubles the force. Four marks right.",
+        "Two marks left. Dividing signed force by signed charge still gives a field to the right."
       ],
       "mapping": [
-        "White sticker → The field direction at a particular point.",
-        "Arrow that changes with the ball → The external electric force on that ball."
+        "Plus one → A positive microcoulomb feels two marks of force to the right.",
+        "Minus one → Two marks left. Dividing signed force by signed charge still gives a field to the right."
       ],
-      "boundary": "When using E = F/q to infer the external field, the test charge q must be nonzero and small enough to leave the source distribution essentially unchanged. The gauge marks are relative units in this exhibit. The sticker does not predict the ball’s path.",
-      "reflection": "At one point, a plus-one test charge feels three marks of force upward. With the field unchanged, what force would a minus-two ball feel, and what happens to the field arrow at the point?"
+      "boundary": "Using E = F/q for an external field requires a nonzero test charge with negligible effect on the sources. The gauge uses relative units. Arrows do not trace motion.",
+      "reflection": "In circle two the positive unit charge feels a force diagonally up and right. Where would the force point on a negative unit charge?"
     },
     "references": [
       {
@@ -16046,10 +16182,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "execution": "Actual local bilingual edits by one editor using13perspectives; no13independentcalls claimed."
     },
     "collection": "field-core-fables",
-    "storyBody": "Ava tapped the demo button and an arrow pointing left appeared on the blue ball. She was holding the white arrow sticker she’d just cut out. When she’d tested the yellow ball, the arrow had pointed right. In five minutes the open day visitors would have this simulator to themselves. She had one sticker to mark the electric field at the white circle.\n\nOn the screen, the charges creating the field stayed in place. Only one test ball went into the white circle at a time. Ava dragged the yellow one back in. It carried a charge of plus one microcoulomb, and the force gauge showed two marks to the right. With plus two, the gauge still pointed right but showed four marks. The blue ball was minus one. The gauge was back to two marks, pointing left. Neither the circle nor the charges around it had moved.\n\nAva picked up the sticker. On the back her colleague had printed one short line: “Use the force direction for a positive charge here.” Ava stuck the arrow down pointing right. The blue ball was still in the circle and the force arrow on the screen still pointed left. She left both arrows where they were and took her finger off Reset.\n\nThe first visitor pointed to a smaller white circle across the screen. “Is it right over here too?” Ava gave her the plus-one ball. At the new spot the gauge lit up two marks pointing diagonally upward. The girl looked at the sticker. “That one only goes with the other circle.”",
-    "storyBodyZh": "顾言按下演示键，屏幕上的蓝球旁立刻冒出一支向左的箭头。她握着才裁好的白色箭头贴纸。刚才她按黄色的小球，箭头还指右。五分钟后这台模拟器要给开放日的参观者用，她只剩一张贴纸标白圈的电场方向。\n\n屏幕上，造成电场的几颗电荷固定在原来的位置。白圈里只放进一颗测试球，一次换一种。顾言把黄色的拖回来。它的电荷是正一微库仑，力表显示向右两格。另一颗标正二，还是向右，变成四格。蓝球标负一，力表变回两格，指向左。白圈和周围那几颗固定的电荷始终没挪过。\n\n顾言拿起贴纸，想起背面还有同事帮她写的一行小字：“取这个位置上正电球受力的方向。”她终于把贴纸贴成向右。蓝球留在白圈里，屏幕上的力箭头仍然向左。两支箭头同时在，她把手从重置键旁拿开了。\n\n第一位来的孩子把手指移到屏幕另一头的小白圈。“这里也朝右？”顾言把正一那颗让给她。小球放进新位置时，力表朝斜上方亮了两格。孩子瞧一眼右箭头的贴纸，说：“那张只管刚才那个圈。”",
-    "explanation": "The electric field at a point gives the electric force per unit positive charge. At the first circle it points right. The positive balls feel a rightward force, and doubling the charge doubles the force. The negative ball feels a leftward force. With right taken as positive, dividing the signed force reading by the signed charge gives the same rightward field in all three trials. At a different spot, the field’s strength and direction need to be checked again.",
-    "explanationZh": "电场描述某个位置上每单位正电荷会受到怎样的电力。白圈处的电场向右。两颗正电球受力向右，电荷加倍时力也加倍。负电球受力向左。以右为正，力读数除以测试电荷，三次得到同样的向右结果。换到另一个位置，电场的大小和方向需要重新判断。"
+    "storyBody": "One last job before the science museum opened. Put a chalk-white arrow beside circle one to show the direction of the electric field there.\n\nEasy. I dragged a yellow ball into the white circle. The force arrow lit up, pointing right.\n\nI peeled up one corner of the sticker and tried a blue ball. Left.\n\n“Hang on,” I called to our team leader. “Any more stickers?”\n\nShe’d already gone to the door to meet the first visitors. The only sticker I had was stuck to my thumb.\n\nI dragged the blue ball out. The charges producing the field were all fixed in their usual places. The white circle hadn’t moved either.\n\nThe balls were labeled with their charges in microcoulombs. Yellow was +1. I tried again. Two marks to the right. With +2, four marks to the right. Back to blue, −1. Two marks left.\n\nI turned the sticker over in my hand. On the backing, one line in our team leader’s familiar handwriting.\n\n“For the field direction, use the way a positive ball would be pushed here.”\n\nPlus one, right. Plus two, right again.\n\nI pressed my sticker down. Right. Blue was still in the circle and its force arrow still pointed left.\n\nThe first girl to run over laughed. “They’re having a fight!”\n\n“Blue’s negative,” I said. “Try a positive one and the arrows will make up.”\n\nShe pointed to an empty circle at the far end of the screen. “Right over there too?”\n\nI dragged blue back to the tray at the bottom of the screen and gave her a turn with the little yellow ball. She put it in the new circle. Two marks, this time pointing up and to the right.\n\nShe called across to the door. “Any more stickers?”",
+    "storyBodyZh": "科学馆开门前，组长交给我最后一件事。把一支白粉笔似的箭头贴在一号白圈旁边，标出那里的电场方向。\n\n这有什么难的。我把黄球拖到白圈里，旁边测力的箭头啪地亮起来，指向右。\n\n我揭起贴纸一角，顺手换颗蓝球。啪，向左。\n\n“等一下，”我问组长，“贴纸还有吗？”\n\n组长已经去门口迎第一批小朋友了。我手里这张，还粘在大拇指头上。\n\n我把蓝球拖出去。屏幕里那几颗产生电场的电荷，都固定在老地方，小白圈也没挪窝。\n\n小球上印着电荷量，单位是微库仑。黄球是“＋1”。我再放一回，箭头向右两格。换上“＋2”，向右四格。再换蓝色的“－1”，两格，朝左。\n\n我把贴纸在手心里翻过来，背面是组长那笔我再熟悉不过的字。\n\n“电场往哪儿指，看放在这里的正电球受力往哪儿。”\n\n正一，向右。正二，也向右。\n\n我一指头把贴纸摁了下去。向右。蓝球还在圈里，表示它受力的箭头还是向左。\n\n第一个跑过来的小女孩笑了：“它俩吵架啦。”\n\n我指指蓝球：“它带的是负电。换颗正的，箭头就和好啦。”\n\n她把手指往屏幕另一头挪，那儿还有个空白圈。“那边也往右吗？”\n\n我先把蓝球拖回屏幕下方的盒子，把那颗小黄球交给她。她把球往新圈里一搁，亮了两格，这回斜斜地指向右上方。\n\n她转头冲门口喊：“姐姐，贴纸还有吗？”",
+    "explanation": "The electric field describes electric force per unit positive charge at a position. The white sticker shows the field. The screen arrow shows the force on a test ball. A positive charge feels force along the field and a negative one in the opposite direction.",
+    "explanationZh": "电场描述某个位置上每单位正电荷会受到的电力。白贴纸标的是电场方向，屏幕上的箭头表示测试球受力。正电球受力与电场同向，负电球受力相反。"
   },
   {
     "id": "0541-invariance",
@@ -28066,31 +28202,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0923",
     "fieldTitle": "Social work and counselling",
     "fieldTitleZh": "社会工作与咨询",
-    "title": "Maya’s Empty Place at the Table",
-    "titleZh": "桌边空着的那个位置",
-    "summary": "Jo has sent the start time twice. When Maya gets to the library, the other prints are hanging above the sink again.",
-    "summaryZh": "阿乔已经发过两次开始时间。周宁进门时，别人印好的画又挂起来了。",
+    "title": "The Whale Missed the Bus Again",
+    "titleZh": "鲸鱼又没赶上",
+    "summary": "Three sketches of a whale. Three meetings of the library print club. I hadn’t managed to print so much as a tail.",
+    "summaryZh": "我画了三次鲸鱼。图书馆的版画课上了三回，我连鲸鱼尾巴都没印出来。",
     "storyParagraphs": [
-      "By the time Maya came in, the prints were hanging over the sink. Her own card was still blank. Jo had saved her a place at the library print club and had sent her the start time twice. “Do you get those messages?” Maya unlocked her phone. Jo could see both of them above a photo of the new bus timetable.",
-      "Maya picked up her little brother from his after-school group. She stayed with him until her mother got home from work. The bus she used to catch to the library had been taken off the timetable. The next one got her there at five past five. The group inked the blocks at quarter to five.",
-      "Maya and Jo spread the club times and the bus times out next to each other. Maya’s aunt could take her brother home on some Tuesdays, depending on her shift. She couldn’t help the following week. Jo asked the group if they could cut paper first and wait until ten past five to open the ink. Two members had to rearrange how they shared the paper cutter. Maya offered to send through her sketch before she got on the bus, so the materials for her print could be set aside.",
-      "The next Tuesday, Maya took the same bus. She walked in as Jo took the lid off the ink. Her sketch was clipped above the blocks. She pulled down the paper they’d cut for her and chose a colour while the others finished their sheets."
+      "Jo moved two pegs along the drying line to make room for me. Fish, prawns, crabs, all freshly printed. The ink was still wet. My whale was still in pencil.",
+      "Jo held up a roller she’d already washed. “We only do one run per session. Remember, we start printing at a quarter to five.”",
+      "“I remembered.” I showed her my phone. Two reminders, one last week and one yesterday. Below them a photo of the new bus timetable.",
+      "On Tuesdays after school I collect my little brother and stay with him till Mum gets home. I used to be able to catch the four o’clock bus as soon as she came in. That line on the new timetable was empty.",
+      "“What time does the next one get here?”",
+      "“Five past five at the library.”",
+      "We both looked up at the clock. Six minutes past. One minute to take my coat off.",
+      "“I could ask my aunt to pick him up?”",
+      "I sent a message. The reply came straight back. Late shift next Tuesday. The week after, yes.",
+      "Jo went out for a minute too. “What if we swap things round?” she asked when she got back.",
+      "Normally we inked the blocks first and trimmed the edges of the paper afterwards. If they cut paper first and started inking at ten past five I could be there. The two people sharing the cutter would take turns going first. How big a sheet did I need?",
+      "“I’ll send the sketch and the size before I get on the bus. If it’s running late I’ll let you know.”",
+      "Next Tuesday I picked up my brother as usual and caught the same bus. Five past five, I pushed the library door open.",
+      "Jo was setting out the clean rollers. My paper was cut to size. The two pegs were still waiting.",
+      "At ten past five I reached for the blue and chose the widest roller.",
+      "Someone at the table edged away. “Just mind where that whale swings its tail.”"
     ],
     "storyParagraphsZh": [
-      "周宁进门时，印好的画已经挂在水槽上方，她那张纸还空着。阿乔一直给她留着图书馆版画小组的位置，已经把开始时间发给她两次了。“消息收到了吗？”周宁打开手机。两条消息都在，下面还有一张新公交时刻表的照片。",
-      "放学后周宁要去托管班接弟弟，陪他等妈妈下班回家。她原先去图书馆坐的那班车撤掉了。下一班到图书馆是五点零五分，小组四点四十五分就要给版上墨。",
-      "两人把版画小组的安排和公交时刻摆在一块。有几个周二，姨妈下班早就能接弟弟，下周她却排不开。阿乔问小组的人，能不能先裁纸，等到五点十分再开墨。两个共用裁纸机的人要重排一下。周宁说她可以在上车前先把自己的草图发过来，请大家留出她要用的纸。",
-      "下个周二，周宁还是坐的那班车。她进门时，阿乔刚把墨盒的盖子打开。她的草图夹在版画台上方。她拿下大家帮她裁好的纸，趁大家还在剪各自的纸，先挑了一个颜色。"
+      "阿乔挪开晾画绳上的两只夹子，给我腾出个位置。旁边的鱼、虾、螃蟹都印好了，墨还没干。我那张鲸鱼还是铅笔画。",
+      "阿乔给我看了眼已经洗干净的滚筒。“咱们每回只印这一轮，下次四点四十五开印，别忘啦。”",
+      "“我没忘。”我把手机给她看。两条提醒，一条上周，一条昨天。底下还有一张新公交时刻表。",
+      "星期二，放学以后我得接弟弟，陪他等到妈妈回家。妈妈一到家，我原来就能赶上四点那班车。新时刻表上，那一行空了。",
+      "“下一班到图书馆是几点？”",
+      "“五点零五，到图书馆门口。”",
+      "我俩同时抬头看钟，五点零六。脱件外套，正好一分钟。",
+      "“要不我问问姨妈能不能帮忙接？”",
+      "我刚发过去，她就回了消息。下周二她上晚班。再下一周，倒是可以。",
+      "阿乔也出去了一趟，回来问我：“那咱们换个顺序呢？”",
+      "平时大家来了就上墨，印完再裁纸边。如果进门先裁纸，五点十分再开墨，我就赶得上。共用裁纸机的两个人愿意轮流先裁，可我的纸要裁多大？",
+      "“上车前我就把草图和尺寸发给你。要是车晚了，我也提前跟你们说。”",
+      "下个星期二，还是我接弟弟，还是那班车。五点零五，我推开图书馆的门。",
+      "阿乔把洗净的滚筒摆到桌上，纸已经按我画的大小裁好，绳子上那两个夹子还空着。",
+      "五点十分，我伸手去拿蓝墨，挑了把最宽的滚筒。",
+      "桌边有人往回一缩：“先说好啊，你那条鲸鱼，尾巴可别甩到我这儿来。”"
     ],
     "conceptName": "Ecological systems perspective",
     "conceptNameZh": "生态系统视角",
     "explanationParagraphs": [
-      "An ecological systems perspective looks at how the settings around a person affect one another. Maya waits with her brother until her mother gets home. Once the bus timetable changes, she gets to the library at five past five even when she leaves on time. The print club inks its blocks at quarter to five. Those arrangements together leave her missing the first print.",
-      "The club prepares paper before inking, so Maya can still travel on the same bus and join the first print. She sends her sketch ahead so they have her materials ready. Help from her aunt is another option on the days her aunt’s shift allows it."
+      "An ecological systems perspective looks at people in interacting environments. Family responsibilities, a withdrawn bus and a single print run combine to keep the artist from joining in. Changing the club’s sequence lets her leave home at the same time and still participate."
     ],
     "explanationParagraphsZh": [
-      "生态系统视角把人放在相互影响的生活环境中理解。周宁要陪弟弟等妈妈下班。原先那班车撤掉以后，她按时出门也要五点零五分才到。小组四点四十五分开墨，三件事接在一起，她每次都错过开印。",
-      "调一下小组的先后，把裁纸放前面，给仍坐同一班车的周宁留出参加第一次印刷的机会。周宁也把草图提前发出来，让小组能留好材料。姨妈有时能帮忙，班次又会决定哪天能这样做。"
+      "生态系统视角把人放在相互影响的生活环境中理解。姐姐要等妈妈回家，原来的车又撤了，图书馆还只有一轮开印。三件事接在一起，记得再牢也赶不上。改变小组顺序，她就能用原来的时间出门。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28101,56 +28259,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "顺着她从托管班到版画桌边的路，把几个时刻放到一起。",
-      "diagramTitle": "为什么记得时间还是赶不上",
+      "intro": "把几张时间表放在一起。",
+      "diagramTitle": "鲸鱼怎样赶上开印",
       "diagramSteps": [
-        "找出放学后的安排",
-        "核对公交和小组时刻",
-        "在能调整的位置重新排",
-        "边做边看条件有没有变"
+        "家庭",
+        "交通",
+        "小组"
       ],
       "diagramStepNotes": [
-        "周宁先陪弟弟，等妈妈下班才能走。",
-        "新班次到图书馆是五点零五分，原来的上墨时间是四点四十五分。",
-        "小组先裁纸，十过五点再开墨。周宁提前发草图，大家能留出纸。",
-        "这一次她仍坐同一班车，进门时刚好开墨。姨妈能不能帮忙要看具体周二。"
+        "放学接弟弟，等妈妈回来。姨妈的班次也影响谁能帮忙。",
+        "撤掉原来的车后，下一班到图书馆已是五点零五。",
+        "先裁纸，五点十分再上墨。她提前发草图和尺寸，伙伴调整裁纸次序。"
       ],
       "mapping": [
-        "照看弟弟与家里工作时间 → 家庭安排。",
-        "公交时刻变化 → 社区服务改变能做到的事。",
-        "小组开始顺序与草图 → 团体和个人都能调整的行动。"
+        "家庭 → 放学接弟弟，等妈妈回来。姨妈的班次也影响谁能帮忙。",
+        "小组 → 先裁纸，五点十分再上墨。她提前发草图和尺寸，伙伴调整裁纸次序。"
       ],
-      "boundary": "这个调整让周宁赶上了所写的一次活动。路线、家庭安排和其他成员的需要还会变，继续核对这些条件比一次到场更有信息。",
-      "reflection": "一个合唱团的成员常赶不上开头。她的轮班时间、接送的人和练习顺序可能都有关。怎样问清这些因素是怎样连起来的？哪些地方可以和她一起商量？"
+      "boundary": "这里只看到一次配合成功。班次、家里安排和其他成员的需要还会改变。",
+      "reflection": "如果裁纸机下周要借给别的组，还有哪些安排可以一起商量？"
     },
     "module": {
-      "intro": "Follow Maya from her brother’s after-school group to the print table and line up the times.",
-      "diagramTitle": "Why remembering the start time is only part of getting there",
+      "intro": "Lay the timetables side by side.",
+      "diagramTitle": "Getting the whale to print",
       "diagramSteps": [
-        "Check the after-school arrangements",
-        "Put the bus and club times together",
-        "Change the part the club and Maya can change",
-        "See what happens and keep checking conditions"
+        "Family",
+        "Transport",
+        "Club"
       ],
       "diagramStepNotes": [
-        "Maya stays with her brother until their mother gets home.",
-        "The next bus gets Maya to the library after the club inks the blocks.",
-        "The club cuts paper first and opens the ink at ten past five. Maya sends her sketch ahead.",
-        "She takes the same bus and joins the printing. Her aunt’s availability still depends on her shift."
+        "Collecting a brother means waiting for Mum. An aunt’s shifts affect when she can help.",
+        "The next bus after the cancelled service arrives at 5.05.",
+        "Cut first and ink at 5.10. A sketch and dimensions sent ahead let other members adjust their turns."
       ],
       "mapping": [
-        "Her brother’s care and the family’s shifts → What Maya can do before leaving.",
-        "A change in the bus timetable → A change in the options available to get there.",
-        "Club schedule and the sketch → Actions the group and Maya can take together."
+        "Family → Collecting a brother means waiting for Mum. An aunt’s shifts affect when she can help.",
+        "Club → Cut first and ink at 5.10. A sketch and dimensions sent ahead let other members adjust their turns."
       ],
-      "boundary": "The new sequence works for this visit. Bus times, family arrangements and other members’ needs can change, so the conditions matter when assessing the change over time.",
-      "reflection": "A choir member often misses the first song. Her shift, her ride and the rehearsal order may all matter. What could you ask to see how they fit together, and which arrangements could the choir and the member discuss?"
+      "boundary": "One successful meeting illustrates a possibility. Routes, family schedules and other members’ needs can change.",
+      "reflection": "If another group needs the cutter next week, what arrangements could everyone revisit?"
     },
     "collection": "field-core-fables",
-    "storyBody": "By the time Maya came in, the prints were hanging over the sink. Her own card was still blank. Jo had saved her a place at the library print club and had sent her the start time twice. “Do you get those messages?” Maya unlocked her phone. Jo could see both of them above a photo of the new bus timetable.\n\nMaya picked up her little brother from his after-school group. She stayed with him until her mother got home from work. The bus she used to catch to the library had been taken off the timetable. The next one got her there at five past five. The group inked the blocks at quarter to five.\n\nMaya and Jo spread the club times and the bus times out next to each other. Maya’s aunt could take her brother home on some Tuesdays, depending on her shift. She couldn’t help the following week. Jo asked the group if they could cut paper first and wait until ten past five to open the ink. Two members had to rearrange how they shared the paper cutter. Maya offered to send through her sketch before she got on the bus, so the materials for her print could be set aside.\n\nThe next Tuesday, Maya took the same bus. She walked in as Jo took the lid off the ink. Her sketch was clipped above the blocks. She pulled down the paper they’d cut for her and chose a colour while the others finished their sheets.",
-    "storyBodyZh": "周宁进门时，印好的画已经挂在水槽上方，她那张纸还空着。阿乔一直给她留着图书馆版画小组的位置，已经把开始时间发给她两次了。“消息收到了吗？”周宁打开手机。两条消息都在，下面还有一张新公交时刻表的照片。\n\n放学后周宁要去托管班接弟弟，陪他等妈妈下班回家。她原先去图书馆坐的那班车撤掉了。下一班到图书馆是五点零五分，小组四点四十五分就要给版上墨。\n\n两人把版画小组的安排和公交时刻摆在一块。有几个周二，姨妈下班早就能接弟弟，下周她却排不开。阿乔问小组的人，能不能先裁纸，等到五点十分再开墨。两个共用裁纸机的人要重排一下。周宁说她可以在上车前先把自己的草图发过来，请大家留出她要用的纸。\n\n下个周二，周宁还是坐的那班车。她进门时，阿乔刚把墨盒的盖子打开。她的草图夹在版画台上方。她拿下大家帮她裁好的纸，趁大家还在剪各自的纸，先挑了一个颜色。",
-    "explanation": "An ecological systems perspective looks at how the settings around a person affect one another. Maya waits with her brother until her mother gets home. Once the bus timetable changes, she gets to the library at five past five even when she leaves on time. The print club inks its blocks at quarter to five. Those arrangements together leave her missing the first print.\n\nThe club prepares paper before inking, so Maya can still travel on the same bus and join the first print. She sends her sketch ahead so they have her materials ready. Help from her aunt is another option on the days her aunt’s shift allows it.",
-    "explanationZh": "生态系统视角把人放在相互影响的生活环境中理解。周宁要陪弟弟等妈妈下班。原先那班车撤掉以后，她按时出门也要五点零五分才到。小组四点四十五分开墨，三件事接在一起，她每次都错过开印。\n\n调一下小组的先后，把裁纸放前面，给仍坐同一班车的周宁留出参加第一次印刷的机会。周宁也把草图提前发出来，让小组能留好材料。姨妈有时能帮忙，班次又会决定哪天能这样做。"
+    "storyBody": "Jo moved two pegs along the drying line to make room for me. Fish, prawns, crabs, all freshly printed. The ink was still wet. My whale was still in pencil.\n\nJo held up a roller she’d already washed. “We only do one run per session. Remember, we start printing at a quarter to five.”\n\n“I remembered.” I showed her my phone. Two reminders, one last week and one yesterday. Below them a photo of the new bus timetable.\n\nOn Tuesdays after school I collect my little brother and stay with him till Mum gets home. I used to be able to catch the four o’clock bus as soon as she came in. That line on the new timetable was empty.\n\n“What time does the next one get here?”\n\n“Five past five at the library.”\n\nWe both looked up at the clock. Six minutes past. One minute to take my coat off.\n\n“I could ask my aunt to pick him up?”\n\nI sent a message. The reply came straight back. Late shift next Tuesday. The week after, yes.\n\nJo went out for a minute too. “What if we swap things round?” she asked when she got back.\n\nNormally we inked the blocks first and trimmed the edges of the paper afterwards. If they cut paper first and started inking at ten past five I could be there. The two people sharing the cutter would take turns going first. How big a sheet did I need?\n\n“I’ll send the sketch and the size before I get on the bus. If it’s running late I’ll let you know.”\n\nNext Tuesday I picked up my brother as usual and caught the same bus. Five past five, I pushed the library door open.\n\nJo was setting out the clean rollers. My paper was cut to size. The two pegs were still waiting.\n\nAt ten past five I reached for the blue and chose the widest roller.\n\nSomeone at the table edged away. “Just mind where that whale swings its tail.”",
+    "storyBodyZh": "阿乔挪开晾画绳上的两只夹子，给我腾出个位置。旁边的鱼、虾、螃蟹都印好了，墨还没干。我那张鲸鱼还是铅笔画。\n\n阿乔给我看了眼已经洗干净的滚筒。“咱们每回只印这一轮，下次四点四十五开印，别忘啦。”\n\n“我没忘。”我把手机给她看。两条提醒，一条上周，一条昨天。底下还有一张新公交时刻表。\n\n星期二，放学以后我得接弟弟，陪他等到妈妈回家。妈妈一到家，我原来就能赶上四点那班车。新时刻表上，那一行空了。\n\n“下一班到图书馆是几点？”\n\n“五点零五，到图书馆门口。”\n\n我俩同时抬头看钟，五点零六。脱件外套，正好一分钟。\n\n“要不我问问姨妈能不能帮忙接？”\n\n我刚发过去，她就回了消息。下周二她上晚班。再下一周，倒是可以。\n\n阿乔也出去了一趟，回来问我：“那咱们换个顺序呢？”\n\n平时大家来了就上墨，印完再裁纸边。如果进门先裁纸，五点十分再开墨，我就赶得上。共用裁纸机的两个人愿意轮流先裁，可我的纸要裁多大？\n\n“上车前我就把草图和尺寸发给你。要是车晚了，我也提前跟你们说。”\n\n下个星期二，还是我接弟弟，还是那班车。五点零五，我推开图书馆的门。\n\n阿乔把洗净的滚筒摆到桌上，纸已经按我画的大小裁好，绳子上那两个夹子还空着。\n\n五点十分，我伸手去拿蓝墨，挑了把最宽的滚筒。\n\n桌边有人往回一缩：“先说好啊，你那条鲸鱼，尾巴可别甩到我这儿来。”",
+    "explanation": "An ecological systems perspective looks at people in interacting environments. Family responsibilities, a withdrawn bus and a single print run combine to keep the artist from joining in. Changing the club’s sequence lets her leave home at the same time and still participate.",
+    "explanationZh": "生态系统视角把人放在相互影响的生活环境中理解。姐姐要等妈妈回家，原来的车又撤了，图书馆还只有一轮开印。三件事接在一起，记得再牢也赶不上。改变小组顺序，她就能用原来的时间出门。"
   },
   {
     "id": "0923-therapeutic-alliance",
@@ -28159,31 +28311,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0923",
     "fieldTitle": "Social work and counselling",
     "fieldTitleZh": "社会工作与咨询",
-    "title": "The Fold He Came For",
-    "titleZh": "他是来改裤脚的",
-    "summary": "Another row of fabric strips is ready and Mo misses his third slot. When he comes back, he wants the trousers he brought in.",
-    "summaryZh": "又一排练习布摆好了，莫林第三次却没来。他回来是想拿那条一直没改好的裤子。",
+    "title": "Could You Stop a Minute?",
+    "titleZh": "您能先停一下吗",
+    "summary": "Two sessions at the community sewing table, two lots of straight lines. On my third visit all I wanted was to take my trousers home.",
+    "summaryZh": "我在社区缝补桌前练了两回直线。第三回，我只想拿了裤子走人。我那条裤子倒是回回都在。",
     "storyParagraphs": [
-      "Nell had set out a fresh row of fabric strips for Mo to practise on. It was their third slot at the community centre sewing table. Mo’s chair stayed empty. Near closing time Nell lifted the pair of trousers he’d left under it. The pins were still in both cuffs.",
-      "Mo came back just as she was putting the trousers into a bag. “I need these for my niece’s concert.” Nell asked about practising a longer seam first. He put his hand on the bag. “I wasn’t sure when we’d get to these. I thought I had to finish all that other sewing before I could ask.”",
-      "Nell pulled the bag back onto the table. “I should have asked what you came in to do.” Mo wanted to know where to put the fold so he could turn up the trousers himself afterwards. They had twenty minutes left. They agreed to practise the fold once on a scrap and check one cuff together before the table closed. “Tell me if I go past what you want to do today,” Nell said.",
-      "When Nell started to move a pin, Mo asked her to stop. He showed her where he wanted the bottom of the trousers to sit. Nell waited while he put the pin in there himself. He chose another short slot before Saturday. On the outside of the bag he wrote the word “Hem.”"
+      "My third sewing session was well under way and I was still at home. My niece rang to ask me to sit in the front row on Saturday.",
+      "“Don’t wear those trousers, Uncle. You’ll stand up to clap and step on the hems again.”",
+      "I hung up and hurried to the community centre. Twenty minutes left. Sue was packing my trousers into their bag. The pins in both hems were still exactly where they’d been on the first day.",
+      "“Where’ve you been? I cut some strips so you could try stitching a longer line.”",
+      "I put a hand on the bag.",
+      "“I’ve just come for my trousers.” I paused. “How many of those strips do I have to do before it’s my trousers’ turn?”",
+      "Sue put the bag down. The last two times she’d asked if I understood and I’d nodded. Maybe she thought I liked doing straight lines.",
+      "“Which bit do you most want to learn today?” she asked. “I should have asked that the first time.”",
+      "I only wanted to know where to fold up the hems. I could do the sewing myself.",
+      "Sue picked up a scrap. “Try a fold on this, then we’ll look at one trouser leg together. Twenty minutes should do it. How does that sound?”",
+      "This time I nodded and said, “Yes. Just one leg will do.”",
+      "“If I go off on a tangent, stop me.”",
+      "After we’d folded the scrap I tried the trousers on in the changing room. She reached to move a pin.",
+      "“Could you stop a minute? I think I’d like them longer. I need to see how they look standing up.”",
+      "She really did take her hand away. I stood in front of the mirror and checked the length I wanted. After changing back I moved the pin myself. At home I sewed both hems along the folds.",
+      "On Saturday my niece came out for her curtain call and saw me at once.",
+      "Front row, standing up, clapping."
     ],
     "storyParagraphsZh": [
-      "苏宁在桌上给莫林摆好一排新的布条。这是他们在社区中心缝补桌上约的第三次。椅子一直空着。快收桌时，苏宁拿起他留下的裤子。两只裤脚上的针还扎在原处。",
-      "莫林回来时，她刚把裤子装进袋里。“我得穿着它去看侄女演出。”苏宁问要不要先练一遍长线。莫林把手搭到袋口上。“我也不知道几时轮得到这条裤子。以为前面那些都得学完才好问。”",
-      "苏宁把袋子又放回桌面：“我应该先问你是来做什么的。”莫林只想知道裤脚的折线放在哪儿，回去好自己缝。离收桌还有二十分钟，他们说好先拿废布折一次，再一起看一只裤脚。苏宁说：“要是我讲到你今天用不着的地方，你可以叫我停一下。”",
-      "苏宁伸手要换一根针的位置时，莫林请她先停一下。他指给她看裤子想留到哪里。苏宁等他自己把那根针插好。他选了星期六之前还能用的短时段，在袋子外面写了两个字：“裤脚”。"
+      "第三回缝补课开了半天，我还在家。侄女打电话来，叫我星期六坐前排。",
+      "“别穿那条裤子，舅舅。你站起来鼓掌又要踩裤脚。”",
+      "我挂了电话，赶到社区中心。缝补课只剩二十分钟，苏老师正把我的裤子往袋子里装。两只裤脚上那几根别针，还停在头一天的位置。",
+      "“今天怎么没来？我给你裁了几根布条，直线可以练长一点。”",
+      "我把手按在袋口上。",
+      "“我就是来拿裤子的。”我停了一会儿，又问，“您那几根布条，我得练多久才能轮到这条裤子？”",
+      "苏老师把袋子放下来。前两次她问我听懂了没有，我都点了头。她大概以为我挺爱练那个的。",
+      "“你今天最想先学会哪一步？”她说，“这个我头一回就该问。”",
+      "我只想知道裤脚该往上折到哪儿。折好以后，我自己会缝。",
+      "苏老师捡起一块零头布。“那咱们先在这上头折一次，再一起看一只裤脚。二十分钟，来得及。你看行吗？”",
+      "这次我点了点头。“对，先看一只就够了。”",
+      "“要是我又讲远了，你叫我停一停。”",
+      "折好零头布，我去试衣间换上那条裤子。她伸手要换一根别针的位置。",
+      "“您能先停一下吗？我想多留一点，站起来看才知道。”",
+      "她当真把手收了回去。我站到镜子前，比了比想留的长度。换下裤子，我自己把那一根针挪了过去。回到家，照着那条线把两个裤脚都缝好了。",
+      "星期六，侄女谢幕出来，一眼就看见了我。",
+      "我在第一排，站着鼓掌。"
     ],
     "conceptName": "Therapeutic alliance",
     "conceptNameZh": "治疗联盟",
     "explanationParagraphs": [
-      "The therapeutic alliance refers to collaboration in care around shared goals, agreed tasks and a relationship with enough trust and respect to raise concerns. The sewing table illustrates those three parts. Nell set out drills and Mo wanted to know how to turn up his trousers before the concert. His nods left the actual goal and tasks unresolved.",
-      "Nell acknowledges that she needed to ask and they agree on a fold on scrap and a check of one cuff in the time they have. When Mo asks Nell to stop, she waits and lets him show what he wants. He can bring his own view back into the work."
+      "A therapeutic alliance usually involves agreement on goals and tasks plus a bond of trust and respect that lets difficulties be voiced. The sewing table is an everyday analogy. Understanding straight stitching didn’t settle what the learner wanted. When Sue actually stops, they can check the length he prefers."
     ],
     "explanationParagraphsZh": [
-      "治疗联盟通常指实际照护中的三方面合作。双方对目标有共识，同意用哪些任务去达成它，还有足够的信任和尊重来说明遇到的问题。缝补桌是一个日常类比。苏宁原来安排练直线，莫林其实想在演出前弄清怎么改裤脚。他一直点头，目标和任务还没有谈拢。",
-      "苏宁承认自己应该先问，并和他按剩余时间约定拿废布折一次、一起看一只裤脚。莫林请她停一停，苏宁真的等他。这让他能继续提出自己的需要。"
+      "治疗联盟通常涉及双方对目标和任务有共识，并建立足以说出困难的信任与尊重。缝补桌只是日常类比。叔叔听懂了怎样缝直线，却一直没说他最想学什么。老师真的停下手，两人才有机会照他希望的长度继续试。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28194,56 +28370,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "目标、要做的事、能不能开口提意见，各在什么时候变了？",
-      "diagramTitle": "缝补桌上怎么重新谈妥",
+      "intro": "前后两次点头，谈清了哪些事？",
+      "diagramTitle": "一起确定怎么改裤脚",
       "diagramSteps": [
-        "从空椅子看见合作停住",
-        "把自己真正要做的事说明白",
-        "按目标约好一段能做完的任务",
-        "尊重对方中途说停"
+        "目标",
+        "任务",
+        "联结"
       ],
       "diagramStepNotes": [
-        "练习布已经摆好，莫林却没来第三次。",
-        "苏宁承认还没问清。莫林想为周六的演出改裤脚。",
-        "二十分钟里先用废布做一个折，再一起看一只裤脚。",
-        "莫林说想把针放另一处，苏宁等他自己调整。他另外选了下一次时间。"
+        "演出前弄清裤脚要折到哪里。",
+        "在零头布上折一次，再一起看一只裤脚。",
+        "可以说停，对方也愿意等，才能说出还想多留一点。"
       ],
       "mapping": [
-        "演出前会自己改裤脚 → 共同说清的目标。",
-        "废布上的一个折和一只裤脚 → 和目标相连、双方同意的任务。",
-        "请停下来也能得到回应 → 信任和尊重看得见的表现。"
+        "目标 → 演出前弄清裤脚要折到哪里。",
+        "联结 → 可以说停，对方也愿意等，才能说出还想多留一点。"
       ],
-      "boundary": "故事用日常协作说明三方面。专业照护还需要相应能力、证据、知情同意与边界，合作本身无法保证结果。",
-      "reflection": "一位图书馆工作人员帮读者做家庭相册，读者以为得先学完整的排版课才好提自己的请求。聊一聊怎样重订目标和任务，另举一个能看出对方敢提出异议的细节。"
+      "boundary": "专业照护还需要相应能力、证据、知情同意和边界。合作本身无法保证结果。",
+      "reflection": "两个人都同意要学会一件事，却总在练不同的步骤，可以怎样重新谈？"
     },
     "module": {
-      "intro": "Watch how the goal, the task and permission to speak up change.",
-      "diagramTitle": "Getting back to work at the sewing table",
+      "intro": "What has been agreed by the second nod?",
+      "diagramTitle": "Deciding on a hem together",
       "diagramSteps": [
-        "Notice that their work has stalled",
-        "Say what each person thought the meeting was for",
-        "Agree on a task that fits the goal",
-        "Make room to speak up while doing it"
+        "Goal",
+        "Task",
+        "Bond"
       ],
       "diagramStepNotes": [
-        "Nell has more practice strips ready and Mo misses the slot.",
-        "Mo wants to turn up the trousers before Saturday. Nell acknowledges she should have asked.",
-        "They have twenty minutes and agree to practise a fold once and check one cuff.",
-        "Mo asks her to pause and shows where he wants the hem. She waits and he chooses another short slot."
+        "Learn where to fold the hems before the performance.",
+        "Practise one fold on a scrap and check one trouser leg together.",
+        "Being able to ask for a pause and finding a willing listener lets him ask for a little more length."
       ],
       "mapping": [
-        "Turn up the trousers for the concert → Shared goal.",
-        "A fold on scrap and one cuff → Agreed task that serves the goal.",
-        "Being able to ask Nell to stop → Trust and respect shown in the work."
+        "Goal → Learn where to fold the hems before the performance.",
+        "Bond → Being able to ask for a pause and finding a willing listener lets him ask for a little more length."
       ],
-      "boundary": "The sewing example illustrates the relationship. In professional care, collaboration works alongside competent practice, evidence, informed consent and boundaries. It does not guarantee an outcome.",
-      "reflection": "A library worker is helping someone make a family album. The person thinks they must first finish a whole course in page layout before asking for the help they need. How could they agree on the goal and a task? What would show that the person feels able to disagree?"
+      "boundary": "Professional care also requires competence, evidence, informed consent and boundaries. Cooperation alone cannot guarantee an outcome.",
+      "reflection": "Two people agree on a skill to learn but keep practising different steps. What might they revisit?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Nell had set out a fresh row of fabric strips for Mo to practise on. It was their third slot at the community centre sewing table. Mo’s chair stayed empty. Near closing time Nell lifted the pair of trousers he’d left under it. The pins were still in both cuffs.\n\nMo came back just as she was putting the trousers into a bag. “I need these for my niece’s concert.” Nell asked about practising a longer seam first. He put his hand on the bag. “I wasn’t sure when we’d get to these. I thought I had to finish all that other sewing before I could ask.”\n\nNell pulled the bag back onto the table. “I should have asked what you came in to do.” Mo wanted to know where to put the fold so he could turn up the trousers himself afterwards. They had twenty minutes left. They agreed to practise the fold once on a scrap and check one cuff together before the table closed. “Tell me if I go past what you want to do today,” Nell said.\n\nWhen Nell started to move a pin, Mo asked her to stop. He showed her where he wanted the bottom of the trousers to sit. Nell waited while he put the pin in there himself. He chose another short slot before Saturday. On the outside of the bag he wrote the word “Hem.”",
-    "storyBodyZh": "苏宁在桌上给莫林摆好一排新的布条。这是他们在社区中心缝补桌上约的第三次。椅子一直空着。快收桌时，苏宁拿起他留下的裤子。两只裤脚上的针还扎在原处。\n\n莫林回来时，她刚把裤子装进袋里。“我得穿着它去看侄女演出。”苏宁问要不要先练一遍长线。莫林把手搭到袋口上。“我也不知道几时轮得到这条裤子。以为前面那些都得学完才好问。”\n\n苏宁把袋子又放回桌面：“我应该先问你是来做什么的。”莫林只想知道裤脚的折线放在哪儿，回去好自己缝。离收桌还有二十分钟，他们说好先拿废布折一次，再一起看一只裤脚。苏宁说：“要是我讲到你今天用不着的地方，你可以叫我停一下。”\n\n苏宁伸手要换一根针的位置时，莫林请她先停一下。他指给她看裤子想留到哪里。苏宁等他自己把那根针插好。他选了星期六之前还能用的短时段，在袋子外面写了两个字：“裤脚”。",
-    "explanation": "The therapeutic alliance refers to collaboration in care around shared goals, agreed tasks and a relationship with enough trust and respect to raise concerns. The sewing table illustrates those three parts. Nell set out drills and Mo wanted to know how to turn up his trousers before the concert. His nods left the actual goal and tasks unresolved.\n\nNell acknowledges that she needed to ask and they agree on a fold on scrap and a check of one cuff in the time they have. When Mo asks Nell to stop, she waits and lets him show what he wants. He can bring his own view back into the work.",
-    "explanationZh": "治疗联盟通常指实际照护中的三方面合作。双方对目标有共识，同意用哪些任务去达成它，还有足够的信任和尊重来说明遇到的问题。缝补桌是一个日常类比。苏宁原来安排练直线，莫林其实想在演出前弄清怎么改裤脚。他一直点头，目标和任务还没有谈拢。\n\n苏宁承认自己应该先问，并和他按剩余时间约定拿废布折一次、一起看一只裤脚。莫林请她停一停，苏宁真的等他。这让他能继续提出自己的需要。"
+    "storyBody": "My third sewing session was well under way and I was still at home. My niece rang to ask me to sit in the front row on Saturday.\n\n“Don’t wear those trousers, Uncle. You’ll stand up to clap and step on the hems again.”\n\nI hung up and hurried to the community centre. Twenty minutes left. Sue was packing my trousers into their bag. The pins in both hems were still exactly where they’d been on the first day.\n\n“Where’ve you been? I cut some strips so you could try stitching a longer line.”\n\nI put a hand on the bag.\n\n“I’ve just come for my trousers.” I paused. “How many of those strips do I have to do before it’s my trousers’ turn?”\n\nSue put the bag down. The last two times she’d asked if I understood and I’d nodded. Maybe she thought I liked doing straight lines.\n\n“Which bit do you most want to learn today?” she asked. “I should have asked that the first time.”\n\nI only wanted to know where to fold up the hems. I could do the sewing myself.\n\nSue picked up a scrap. “Try a fold on this, then we’ll look at one trouser leg together. Twenty minutes should do it. How does that sound?”\n\nThis time I nodded and said, “Yes. Just one leg will do.”\n\n“If I go off on a tangent, stop me.”\n\nAfter we’d folded the scrap I tried the trousers on in the changing room. She reached to move a pin.\n\n“Could you stop a minute? I think I’d like them longer. I need to see how they look standing up.”\n\nShe really did take her hand away. I stood in front of the mirror and checked the length I wanted. After changing back I moved the pin myself. At home I sewed both hems along the folds.\n\nOn Saturday my niece came out for her curtain call and saw me at once.\n\nFront row, standing up, clapping.",
+    "storyBodyZh": "第三回缝补课开了半天，我还在家。侄女打电话来，叫我星期六坐前排。\n\n“别穿那条裤子，舅舅。你站起来鼓掌又要踩裤脚。”\n\n我挂了电话，赶到社区中心。缝补课只剩二十分钟，苏老师正把我的裤子往袋子里装。两只裤脚上那几根别针，还停在头一天的位置。\n\n“今天怎么没来？我给你裁了几根布条，直线可以练长一点。”\n\n我把手按在袋口上。\n\n“我就是来拿裤子的。”我停了一会儿，又问，“您那几根布条，我得练多久才能轮到这条裤子？”\n\n苏老师把袋子放下来。前两次她问我听懂了没有，我都点了头。她大概以为我挺爱练那个的。\n\n“你今天最想先学会哪一步？”她说，“这个我头一回就该问。”\n\n我只想知道裤脚该往上折到哪儿。折好以后，我自己会缝。\n\n苏老师捡起一块零头布。“那咱们先在这上头折一次，再一起看一只裤脚。二十分钟，来得及。你看行吗？”\n\n这次我点了点头。“对，先看一只就够了。”\n\n“要是我又讲远了，你叫我停一停。”\n\n折好零头布，我去试衣间换上那条裤子。她伸手要换一根别针的位置。\n\n“您能先停一下吗？我想多留一点，站起来看才知道。”\n\n她当真把手收了回去。我站到镜子前，比了比想留的长度。换下裤子，我自己把那一根针挪了过去。回到家，照着那条线把两个裤脚都缝好了。\n\n星期六，侄女谢幕出来，一眼就看见了我。\n\n我在第一排，站着鼓掌。",
+    "explanation": "A therapeutic alliance usually involves agreement on goals and tasks plus a bond of trust and respect that lets difficulties be voiced. The sewing table is an everyday analogy. Understanding straight stitching didn’t settle what the learner wanted. When Sue actually stops, they can check the length he prefers.",
+    "explanationZh": "治疗联盟通常涉及双方对目标和任务有共识，并建立足以说出困难的信任与尊重。缝补桌只是日常类比。叔叔听懂了怎样缝直线，却一直没说他最想学什么。老师真的停下手，两人才有机会照他希望的长度继续试。"
   },
   {
     "id": "0923-motivational-interviewing",
@@ -28252,31 +28422,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "0923",
     "fieldTitle": "Social work and counselling",
     "fieldTitleZh": "社会工作与咨询",
-    "title": "After the Bakery",
-    "titleZh": "买完面包以后",
-    "summary": "A neighbour offers Alex a seven o’clock slot at the garden. Alex wants to grow beans with his daughter and wants to keep Saturday breakfast with her.",
-    "summaryZh": "邻居把周六七点的菜地值班表递过来。任凯想种豆子，也想和女儿好好吃顿早饭。",
+    "title": "After We Buy the Bread",
+    "titleZh": "给豆子搭的架子",
+    "summary": "My daughter had collected seven sticks for the beans to climb. The seed packet had sat unopened in my drawer for three weeks.",
+    "summaryZh": "我女儿已经攒了七根棍子，要给豆子搭架子。那包豆种在我抽屉里躺了三个星期，连个口都没拆。",
     "storyParagraphs": [
-      "“You can put your name down for seven.” Alex’s neighbour had brought the Saturday garden list to his door. Alex could smell toast behind him. Saturday breakfast with his daughter was the time he least wanted to give up. He’d also left the bean seeds unopened in the drawer for three weeks. He told the neighbour he’d think about it and handed the pen back.",
-      "When he went to collect the gate key, the garden volunteer, Mara, asked whether he wanted to talk about what he’d like to do with his plot. He said he didn’t want another thing that had to happen early. Then he told her his daughter had been saving sticks for the beans. “You want to keep breakfast,” Mara said, “and you’d like to do something with the beans together.” She waited. Alex rolled the key across his palm.",
-      "He remembered a Saturday when the two of them had walked down to the garden after the bakery. They’d stayed just long enough for his daughter to find a worm in the tray. “I could try that walk once,” he said. He asked when the gate would be open, and Mara showed him the times. He picked up the key and left the seven o’clock box empty.",
-      "The next Saturday he and his daughter walked into the garden with a bag of bread still warm through the paper. He put the seeds on the bench and asked which part she wanted to look at first."
+      "“One short for seven on Saturday morning. Can you do it, Ren?”",
+      "My neighbour was at the door with the volunteer rota for the community garden. I’d just taken the pen when my daughter shouted from the kitchen. “Dad! The toast!”",
+      "“Let me think about it.” I handed the pen back and went to rescue two slices of bread.",
+      "Later, when I went for my garden key, Mara was there. She was a volunteer and had heard I’d had a little plot for three weeks without touching it.",
+      "“Feel like talking about what you’d like to do with that patch?”",
+      "“I don’t want another early start on Saturday,” I said. “My daughter has school, I’ve got work. Saturday’s the one day we can take all the time we want over breakfast.”",
+      "Mara waited.",
+      "“But she’s got seven sticks already. Dragged the longest one all the way home from the park. She wants to plant beans with me. I’d like to be there when the first one comes up.”",
+      "“You’d miss that long breakfast. And you want to use those sticks with her.”",
+      "I turned the key over in my hand.",
+      "One morning we’d bought bread on the corner and come back by way of the garden. Less than ten minutes there. My daughter found a worm under an empty flowerpot and crouched down to watch it disappear into the soil. All the way home she wanted to know if it would be there next Saturday.",
+      "“I’d like to do that walk again. If we came after buying the bread, would the gate still be open?”",
+      "Mara showed me the opening times. Open till five.",
+      "The rota was right beside them. I left seven o’clock blank.",
+      "It was nearly nine on Saturday when we walked into the garden, my daughter with the bread, me with the seeds. I could feel the warmth of our breakfast through the bag. I put the seeds on the bench and asked my daughter what she wanted to see first.",
+      "“Dad, where’s that flowerpot?”"
     ],
     "storyParagraphsZh": [
-      "“你可以签早上七点那一栏。”邻居把周六的菜地值班表拿到任凯家门口，身后已经闻得到烤面包的味道。周六和女儿一起吃早饭，是他最舍不得省掉的时间。可抽屉里的豆种也放了三个星期，还没拆。他说再想想，把笔还了回去。",
-      "去拿大门钥匙时，菜地志愿者玛拉问他想不想聊聊自己想怎么用那一小块地。任凯说他不想再多一件非得起早做的事。接着又说，女儿已经攒了几根棍子，要给豆子插架。“早饭你想照常吃，豆子也想跟她一起种。”玛拉说完等了等。任凯把钥匙在手心里翻了个面。",
-      "他想起有一次和女儿买完面包走去菜地。待的时间不长，正好够她在托盘里发现一条蚯蚓。“可以先试着走这一趟。”他问几点开门，玛拉把时段给他看。任凯拿了钥匙，把七点那一栏留空了。",
-      "下个周六，两人带着面包走进菜地。隔着纸袋还能摸到余温。任凯把种子搁到长椅上，问女儿想先去看哪儿。"
+      "“星期六早上七点还缺个人，老任，你来？”",
+      "邻居拿着菜地的自愿值班表，站在我家门口。我正接过笔，女儿从厨房里喊：“爸，面包烤糊了！”",
+      "“我再想想。”我把笔推了回去，赶去给女儿救那两片面包。",
+      "后来我去菜地拿钥匙，玛拉也在。她是那儿的志愿者，听说我领了一小块地，三星期没动过。",
+      "“想聊聊你打算怎么用那块地吗？”",
+      "“我不想连星期六也得早起。”我说，“平常女儿上学，我上班，能一起慢慢吃顿早饭，就那一天。”",
+      "玛拉等着我往下说。",
+      "“可是她已经捡了七根棍子了。最长那根是从公园一路拖回来的。她想跟我种豆子。我也想陪她看第一颗豆子冒出芽来。”",
+      "“你舍不得那顿早饭。也想陪她把那些棍子用起来。”",
+      "我把钥匙在手心里翻了个面。",
+      "有一回，我们去街角买面包，回来绕到菜地，统共也没待上十分钟。女儿在空花盆底下找到一条蚯蚓，蹲着看它钻进土里。路上她还问我，下星期六那条蚯蚓在不在。",
+      "“我倒想再走一回。买完面包再来，你们还开着门吗？”",
+      "玛拉把开放时间指给我看，一直开到下午五点。",
+      "那张值班表就在旁边。七点那一格，我没填。",
+      "星期六快九点，女儿拎着面包，我揣着豆种，一起进了菜地。隔着纸袋，面包还是热的。我把豆种和早餐搁在长凳上，问她先去看什么。",
+      "“爸，咱们上回那个花盆呢？”"
     ],
     "conceptName": "Motivational interviewing",
     "conceptNameZh": "动机式访谈",
     "explanationParagraphs": [
-      "Motivational interviewing is a collaborative conversation with a direction. It makes room to explore mixed feelings and hear the person’s own reasons for change. Alex wants time in the garden and wants to keep having Saturday breakfast with his daughter. Mara asks if he wants to talk and reflects both of the things he values.",
-      "Alex remembers visiting the garden after the bakery and suggests trying that walk once. Mara answers his question about opening times, and he leaves the seven o’clock slot open. Whether and how he goes again stays his decision."
+      "Motivational interviewing is a collaborative, purposeful conversation that explores ambivalence and draws out a person’s own reasons for change. In this everyday illustration Mara asks permission, listens to both priorities and gives Ren time to find his own step."
     ],
     "explanationParagraphsZh": [
-      "动机式访谈是一种有方向的合作对话，帮助人说出自己的犹豫和改变理由。任凯准备种豆子，也舍不得周六的早餐。玛拉先问他愿不愿意聊，再把两件他都珍惜的事说回给他听。",
-      "任凯自己想起买完面包顺路去菜地的那一次，并提出先走一趟。玛拉在被问及时提供开门时间，七点的班仍可以不报。下一次做不做、怎样做，都可以由他再考虑。"
+      "动机式访谈是一种有方向的合作对话，帮助人说出自己的犹豫和改变的理由。故事借日常安排作例子。玛拉先征求同意，听见慢早餐和种豆子两件事都重要，再留出时间让老任自己想试哪一步。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28287,56 +28479,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "把他两边都舍不得的事情说完整，再看他愿意试什么。",
-      "diagramTitle": "从七点的值班表到自己想去的一次",
+      "intro": "谁想出了买完面包再来？",
+      "diagramTitle": "菜园门口的对话",
       "diagramSteps": [
-        "听到别人提出一个时间",
-        "先问他愿不愿意聊",
-        "把他在意的两件事都说出来",
-        "由他选下一步并补所需信息"
+        "问意愿",
+        "听两面",
+        "由本人提出"
       ],
       "diagramStepNotes": [
-        "邻居推荐七点，任凯先把笔还了回去。",
-        "玛拉询问他愿不愿意聊怎样用菜地。",
-        "他想和女儿吃早饭，也想和她一起种豆子。",
-        "他选择买完面包后走一趟。玛拉给他看开门时段，早班栏还是空的。"
+        "愿不愿意聊聊想怎么用那块地？",
+        "他珍惜周六的早餐，也想陪女儿看豆子发芽。",
+        "想起短短一次绕路，他决定再试。玛拉在被问时提供开放时间。"
       ],
       "mapping": [
-        "说出早饭和种豆子 → 看清当事人顾虑与愿望。",
-        "想起自己做过的顺路一趟 → 从自己的经历找可能的办法。",
-        "由他决定试一次 → 保留选择权和改主意的空间。"
+        "问意愿 → 愿不愿意聊聊想怎么用那块地？",
+        "由本人提出 → 想起短短一次绕路，他决定再试。玛拉在被问时提供开放时间。"
       ],
-      "boundary": "这是日常计划对话。别人能不能去还受开门时段、时间和资源影响。走过一次也只说明这次走得成。",
-      "reflection": "朋友想多参加社区读书会，又不想放弃每周唯一一晚的家庭聚餐。怎样听出他两边在意的是什么？如果他自己想试一件事，谁来定、还可以保留什么？"
+      "boundary": "日常谈话只呈现部分特点。选择也受时间、资源和开放安排影响。走过一次不能保证今后坚持。",
+      "reflection": "如果他这次仍不想去，怎样回应能让他保留继续考虑的空间？"
     },
     "module": {
-      "intro": "Hear both things he cares about before asking what he might want to try.",
-      "diagramTitle": "From a suggested slot to a plan Alex chooses",
+      "intro": "Whose idea is the walk after buying bread?",
+      "diagramTitle": "Talking at the garden gate",
       "diagramSteps": [
-        "Hear the suggested time",
-        "Check whether Alex wants to talk",
-        "Reflect what matters on both sides",
-        "Let him choose a next step and ask for information"
+        "Ask",
+        "Hear both sides",
+        "Elicit a step"
       ],
       "diagramStepNotes": [
-        "The neighbour suggests seven and Alex hands the pen back.",
-        "Mara asks whether he wants to talk about what he wants from the plot.",
-        "He values having breakfast with his daughter and growing beans with her.",
-        "He chooses one walk after the bakery. Mara shows him when the gate is open. The early slot stays empty."
+        "Would he like to talk about the plot?",
+        "He values slow breakfasts and wants to see beans sprout with his daughter.",
+        "Recalling a short detour, he wants to try it again. Mara provides opening times when asked."
       ],
       "mapping": [
-        "Breakfast and beans → Values and reasons on both sides of the choice.",
-        "Remembering a walk that fitted → Finding options in the person’s own experience.",
-        "Choosing to try once → Keeping control over how to proceed."
+        "Ask → Would he like to talk about the plot?",
+        "Elicit a step → Recalling a short detour, he wants to try it again. Mara provides opening times when asked."
       ],
-      "boundary": "The example is about an everyday plan. Opening hours, time and other resources matter too. One visit shows what was possible that morning.",
-      "reflection": "A friend wants to join a community book group more often and also wants to keep their only family dinner of the week. How could you hear what matters on both sides? If they decide to try something, who chooses it and what can stay open?"
+      "boundary": "The scene illustrates only part of the approach. Time, resources and access shape choices. One visit cannot predict a lasting habit.",
+      "reflection": "If he still didn’t want to visit, how might a response leave the choice open?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“You can put your name down for seven.” Alex’s neighbour had brought the Saturday garden list to his door. Alex could smell toast behind him. Saturday breakfast with his daughter was the time he least wanted to give up. He’d also left the bean seeds unopened in the drawer for three weeks. He told the neighbour he’d think about it and handed the pen back.\n\nWhen he went to collect the gate key, the garden volunteer, Mara, asked whether he wanted to talk about what he’d like to do with his plot. He said he didn’t want another thing that had to happen early. Then he told her his daughter had been saving sticks for the beans. “You want to keep breakfast,” Mara said, “and you’d like to do something with the beans together.” She waited. Alex rolled the key across his palm.\n\nHe remembered a Saturday when the two of them had walked down to the garden after the bakery. They’d stayed just long enough for his daughter to find a worm in the tray. “I could try that walk once,” he said. He asked when the gate would be open, and Mara showed him the times. He picked up the key and left the seven o’clock box empty.\n\nThe next Saturday he and his daughter walked into the garden with a bag of bread still warm through the paper. He put the seeds on the bench and asked which part she wanted to look at first.",
-    "storyBodyZh": "“你可以签早上七点那一栏。”邻居把周六的菜地值班表拿到任凯家门口，身后已经闻得到烤面包的味道。周六和女儿一起吃早饭，是他最舍不得省掉的时间。可抽屉里的豆种也放了三个星期，还没拆。他说再想想，把笔还了回去。\n\n去拿大门钥匙时，菜地志愿者玛拉问他想不想聊聊自己想怎么用那一小块地。任凯说他不想再多一件非得起早做的事。接着又说，女儿已经攒了几根棍子，要给豆子插架。“早饭你想照常吃，豆子也想跟她一起种。”玛拉说完等了等。任凯把钥匙在手心里翻了个面。\n\n他想起有一次和女儿买完面包走去菜地。待的时间不长，正好够她在托盘里发现一条蚯蚓。“可以先试着走这一趟。”他问几点开门，玛拉把时段给他看。任凯拿了钥匙，把七点那一栏留空了。\n\n下个周六，两人带着面包走进菜地。隔着纸袋还能摸到余温。任凯把种子搁到长椅上，问女儿想先去看哪儿。",
-    "explanation": "Motivational interviewing is a collaborative conversation with a direction. It makes room to explore mixed feelings and hear the person’s own reasons for change. Alex wants time in the garden and wants to keep having Saturday breakfast with his daughter. Mara asks if he wants to talk and reflects both of the things he values.\n\nAlex remembers visiting the garden after the bakery and suggests trying that walk once. Mara answers his question about opening times, and he leaves the seven o’clock slot open. Whether and how he goes again stays his decision.",
-    "explanationZh": "动机式访谈是一种有方向的合作对话，帮助人说出自己的犹豫和改变理由。任凯准备种豆子，也舍不得周六的早餐。玛拉先问他愿不愿意聊，再把两件他都珍惜的事说回给他听。\n\n任凯自己想起买完面包顺路去菜地的那一次，并提出先走一趟。玛拉在被问及时提供开门时间，七点的班仍可以不报。下一次做不做、怎样做，都可以由他再考虑。"
+    "storyBody": "“One short for seven on Saturday morning. Can you do it, Ren?”\n\nMy neighbour was at the door with the volunteer rota for the community garden. I’d just taken the pen when my daughter shouted from the kitchen. “Dad! The toast!”\n\n“Let me think about it.” I handed the pen back and went to rescue two slices of bread.\n\nLater, when I went for my garden key, Mara was there. She was a volunteer and had heard I’d had a little plot for three weeks without touching it.\n\n“Feel like talking about what you’d like to do with that patch?”\n\n“I don’t want another early start on Saturday,” I said. “My daughter has school, I’ve got work. Saturday’s the one day we can take all the time we want over breakfast.”\n\nMara waited.\n\n“But she’s got seven sticks already. Dragged the longest one all the way home from the park. She wants to plant beans with me. I’d like to be there when the first one comes up.”\n\n“You’d miss that long breakfast. And you want to use those sticks with her.”\n\nI turned the key over in my hand.\n\nOne morning we’d bought bread on the corner and come back by way of the garden. Less than ten minutes there. My daughter found a worm under an empty flowerpot and crouched down to watch it disappear into the soil. All the way home she wanted to know if it would be there next Saturday.\n\n“I’d like to do that walk again. If we came after buying the bread, would the gate still be open?”\n\nMara showed me the opening times. Open till five.\n\nThe rota was right beside them. I left seven o’clock blank.\n\nIt was nearly nine on Saturday when we walked into the garden, my daughter with the bread, me with the seeds. I could feel the warmth of our breakfast through the bag. I put the seeds on the bench and asked my daughter what she wanted to see first.\n\n“Dad, where’s that flowerpot?”",
+    "storyBodyZh": "“星期六早上七点还缺个人，老任，你来？”\n\n邻居拿着菜地的自愿值班表，站在我家门口。我正接过笔，女儿从厨房里喊：“爸，面包烤糊了！”\n\n“我再想想。”我把笔推了回去，赶去给女儿救那两片面包。\n\n后来我去菜地拿钥匙，玛拉也在。她是那儿的志愿者，听说我领了一小块地，三星期没动过。\n\n“想聊聊你打算怎么用那块地吗？”\n\n“我不想连星期六也得早起。”我说，“平常女儿上学，我上班，能一起慢慢吃顿早饭，就那一天。”\n\n玛拉等着我往下说。\n\n“可是她已经捡了七根棍子了。最长那根是从公园一路拖回来的。她想跟我种豆子。我也想陪她看第一颗豆子冒出芽来。”\n\n“你舍不得那顿早饭。也想陪她把那些棍子用起来。”\n\n我把钥匙在手心里翻了个面。\n\n有一回，我们去街角买面包，回来绕到菜地，统共也没待上十分钟。女儿在空花盆底下找到一条蚯蚓，蹲着看它钻进土里。路上她还问我，下星期六那条蚯蚓在不在。\n\n“我倒想再走一回。买完面包再来，你们还开着门吗？”\n\n玛拉把开放时间指给我看，一直开到下午五点。\n\n那张值班表就在旁边。七点那一格，我没填。\n\n星期六快九点，女儿拎着面包，我揣着豆种，一起进了菜地。隔着纸袋，面包还是热的。我把豆种和早餐搁在长凳上，问她先去看什么。\n\n“爸，咱们上回那个花盆呢？”",
+    "explanation": "Motivational interviewing is a collaborative, purposeful conversation that explores ambivalence and draws out a person’s own reasons for change. In this everyday illustration Mara asks permission, listens to both priorities and gives Ren time to find his own step.",
+    "explanationZh": "动机式访谈是一种有方向的合作对话，帮助人说出自己的犹豫和改变的理由。故事借日常安排作例子。玛拉先征求同意，听见慢早餐和种豆子两件事都重要，再留出时间让老任自己想试哪一步。"
   },
   {
     "id": "1011-invisible-labour",
@@ -28345,29 +28531,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1011",
     "fieldTitle": "Domestic services",
     "fieldTitleZh": "家政服务",
-    "title": "The Friday Gran Came to Stay",
-    "titleZh": "外婆来住的那个周五",
-    "summary": "Adam remembers carrying Gran’s bag. When she has no way through the front door, he sees the work of checking her plans and making sure she can get in.",
-    "summaryZh": "阿哲记得自己背过外婆的书袋，却直到外婆被楼门拦住才发现，提前问几点到、备门卡也有人一直在做。",
+    "title": "Which Hour Did the Calls Go In?",
+    "titleZh": "电话算在哪一小时里",
+    "summary": "Mrs Zhou paid me for six hours a week. Ironing, dishes, cleaning. When I took time off she rang to ask how everything had managed to happen at once.",
+    "summaryZh": "周太太付我一星期六个小时的工钱。熨衬衫，洗碗，打扫。那天她问，怎么我一请假，家里就什么都赶在了一起。",
     "storyParagraphs": [
-      "“The entry card isn’t here,” Gran said from downstairs. Adam dropped the two clean towels on a chair and went to find the key. Last time Gran stayed, he’d carried her book bag up two flights of stairs twice. He was ready to do it again. He hadn’t thought about how she’d get through the front door.",
-      "The hook where the card belonged was empty. Adam found a spare key in the second drawer and noticed the light flickering as he went out. He brought Gran up, put the key back and asked Lena whether he should leave one out for tomorrow. Lena was checking which gate Gran needed at the bus station for the trip home.",
-      "At dinner he wrote “sheets” and “two towels” on the kitchen board. Lena added a few more jobs: find out when Gran is coming, choose a working card, leave it where she can find it, and check that she has tried it. Adam noticed that Lena had been the one telling him what he needed to do next all along. Being ready had taken work that hadn't had a name on the board yet.",
-      "He took the whole job of getting ready for Gran on the next visit. On Friday Lena heard him asking what time Gran would arrive and whether she could try her own card at the entrance that day. She stayed where she was and poured herself a cup of hot water."
+      "“I went to meet the school bus and that’s just when both plumbers turned up,” Mrs Zhou said on the phone. “Locked door. Neither of them got in.”",
+      "I was on the bus to my sister’s with the shopping at my feet. Another message came in from the chemist. A prescription was waiting for collection.",
+      "It was my first full week off. My sister needed me.",
+      "Normally I did six hours a week at the house. Four o’clock, shirts pressed, dishes put away, tick the timesheet, off I went.",
+      "Five minutes to the stop. On the way I’d ring the plumber. At the stop I’d check what time the children’s bus was due that week. Early finish at school? Move the plumber back a bit.",
+      "She had to meet the children. Nobody home to open the door. Those two times could never clash.",
+      "Halfway home the plumber rang back. I’d send her the new time. Then there was the chemist. And the washing machine filter. When did that last get cleaned?",
+      "It all went into a little notebook.",
+      "That evening during my week off Mrs Zhou rang again. The washing machine had spilled water all over the floor.",
+      "“Funny,” she said. “Normally nothing goes wrong.”",
+      "When I went back to work I opened the notebook on the table. She read it from end to end and added a line to the timesheet. “Bookings and phone calls.” Paid by the hour from now on.",
+      "She took over the school dates and made sure her husband had a spare key. After washing the filter she put a ring round next Tuesday, just as I used to.",
+      "That day I wrote the appointment in my notebook and logged the time I’d spent on the call. On the bus my phone stayed quiet in my bag.",
+      "I found a window seat. Three stops along, I remembered you can see the river from here."
     ],
     "storyParagraphsZh": [
-      "“门卡没在这儿。”外婆在楼下说。阿哲把刚洗好的两条毛巾扔到椅背，跑去找钥匙。上次外婆来住，他两次把书袋背上楼，这回也在等着干这件事，没想到走到楼门前还有一步。",
-      "挂门卡的钩子空着。阿哲在第二个抽屉摸出备用钥匙，经过门口又看到灯在闪。等他下楼把外婆接上来，钥匙挂回去，才问林珂明天要不要给她留一把。林珂正在跟外婆确认回程那班车在车站的哪个门发车。",
-      "吃饭时，他把换床单和两条毛巾写到白板上。林珂在下面添了几项：提前问几点到，选一张能用的门卡，留在外婆找得到的地方，再看看她试过没有。阿哲发现从头到尾，叫他换走哪个东西的人一直是林珂。白板上那些准备工作都留下了用处，却没留名字。",
-      "隔周他接下了迎接外婆那一块。再到周五，林珂听见他在客厅打电话，先问几点，然后叫外婆当天用自己的卡试开一次楼门。她没过去接那只手机，给自己倒了杯刚烧好的水。"
+      "“我去接校车，偏偏两个水管工都在那时候来了。”周太太在电话里说，“门锁着，谁都没进去。”",
+      "我在去妹妹家的公交车上。脚边放着买好的菜。手机里又跳出药房的消息，有一份续配的药还等着人取。",
+      "这是我头一回请整星期的假。妹妹那边需要我。",
+      "平时我在这家做家务，一星期六小时。下午四点，衣服熨好，碗碟收进柜子，工时单上勾一勾，走人。",
+      "从周家到车站五分钟。路上给水管工打个电话，到了车站，看看孩子的校车这星期几点到。要是学校临时提早放学，就把上门时间往后挪。",
+      "她要去接孩子，家里没人开门。这两个钟点可不能撞一块儿。",
+      "车到半路，水管工回了话，我再把新时间发给她。还有药房。还有洗衣机的滤网，上次是哪天洗的来着？",
+      "我都写在一本小本子上。",
+      "我请假的那天晚上，周太太又给我来电话。洗衣机的水淌了一地。",
+      "“奇怪了，”她说，“平常什么事也没有啊。”",
+      "我回来上工，把小本子摊到了桌上。她从头翻到尾，在工时单上加了一行，“约时间、回电话”。这些事以后也按钟点给钱。",
+      "校车的日子她自己记，备用钥匙交了一把给她先生。她洗完滤网，照我的样子，在下周二画了个圈。",
+      "那天我把约好的钟点写进本子，记好这通电话的工时，才上了车。手机在袋子里一动没动。",
+      "我给自己找了个靠窗的座位。坐过三站，才想起来，原来这一段能看见河。"
     ],
     "conceptName": "Invisible labour",
     "conceptNameZh": "隐形劳动",
     "explanationParagraphs": [
-      "A household’s less visible work includes noticing needs early, finding options, making choices and following up. Someone has to know when Gran arrives, find an entry card, get it to her and check that it works. Handing over an entire job includes doing it and remembering what will be needed next."
+      "Invisible labour includes anticipating needs, considering options, deciding and following up. Pressed shirts and clean dishes get ticks. Few people see the calls and checks that keep a school pickup from clashing with a plumbing visit."
     ],
     "explanationParagraphsZh": [
-      "家务的隐形劳动包括提前注意需求、拿出备选、作决定和随后确认。外婆能进楼，要有人提前知道她什么时候到、选好门卡、交给她并核对是否好用。把整件事交到负责的人手上，既包括现场动手，也包括记得下一步。"
+      "隐形劳动包括提前察觉需求、比较可选办法、作决定并跟进。衬衫和碗碟做完能打勾，接校车和约水管工两件事没有撞车，却很少有人看见当中的电话和确认。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28378,60 +28584,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "门卡之前还有多少件事",
-      "diagramTitle": "外婆进门需要什么",
+      "intro": "工时单原来漏掉了什么？",
+      "diagramTitle": "门能准时打开以前",
       "diagramSteps": [
-        "接到楼下电话",
-        "用备用钥匙接上来",
-        "看见出发和回程的准备",
-        "写下完整的责任",
-        "再到周五先问并核对门卡"
+        "留意",
+        "协调",
+        "分担"
       ],
       "diagramStepNotes": [
-        "搬行李前还得进楼。",
-        "眼下处理了遗漏。",
-        "也要查到达及随后的需要。",
-        "不只写已经做完的动作。",
-        "下一次由一个人从头跟进。"
+        "学校是否早放学，家里几点没人？",
+        "把上门时间往后挪，等回复，再通知家人。",
+        "把协调计入工时，家人接手校车日程、钥匙和后续提醒。"
       ],
       "mapping": [
-        "换床单与毛巾 → 看得见的动作。",
-        "问时间与试门卡 → 提前准备和事后确认。",
-        "接下一整项 → 分配完整责任。"
+        "留意 → 学校是否早放学，家里几点没人？",
+        "分担 → 把协调计入工时，家人接手校车日程、钥匙和后续提醒。"
       ],
-      "boundary": "这个家庭的一晚说明一些工作怎样被忽略，不给每个人的劳动定量，也不能从一次观察概括家庭分工。",
-      "reflection": "如果朋友说办聚会只要把菜端上桌，你还会检查哪几项是谁在准备和跟进？"
+      "boundary": "这是一个家庭和一位家政工作者的安排。一次混乱不能量出所有人的劳动，也不能推断家家相同。",
+      "reflection": "下次有人说会负责一次聚餐，除了做饭，还要一起说清哪些准备和确认由谁接手？"
     },
     "module": {
-      "intro": "What happened before the front door opened",
-      "diagramTitle": "Getting ready for Gran",
+      "intro": "What was missing from the timesheet?",
+      "diagramTitle": "Before anyone opens the door",
       "diagramSteps": [
-        "Take a call from downstairs",
-        "Find the spare key and let Gran in",
-        "Notice the arrival and return arrangements",
-        "Write down the tasks end to end",
-        "Ask about timing and the card next Friday"
+        "Notice",
+        "Coordinate",
+        "Share"
       ],
       "diagramStepNotes": [
-        "Gran has to get into the building before anyone carries her bag.",
-        "The spare fixes today’s problem.",
-        "Other arrangements need someone to keep track.",
-        "Write down the planning as well as the visible tasks.",
-        "One person follows through on the next visit."
+        "Does school finish early? When will the house be empty?",
+        "Move the appointment, wait for a reply and notify the family.",
+        "Pay for planning time. The family takes on school dates, keys and reminders."
       ],
       "mapping": [
-        "Sheets and towels → Visible tasks.",
-        "Timing and testing the card → Anticipation and follow-up.",
-        "Taking over the whole arrival job → Giving someone responsibility end to end."
+        "Notice → Does school finish early? When will the house be empty?",
+        "Share → Pay for planning time. The family takes on school dates, keys and reminders."
       ],
-      "boundary": "One household can show how some work goes unnoticed. This story does not compare the total labour done by each person or every family.",
-      "reflection": "If a friend says hosting dinner is just bringing food to the table, what other jobs need someone to notice, plan and follow up?"
+      "boundary": "One household’s disrupted week can’t quantify everyone’s work or describe other households.",
+      "reflection": "When someone takes charge of a family meal, what planning and follow-up might need an owner besides the cooking?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“The entry card isn’t here,” Gran said from downstairs. Adam dropped the two clean towels on a chair and went to find the key. Last time Gran stayed, he’d carried her book bag up two flights of stairs twice. He was ready to do it again. He hadn’t thought about how she’d get through the front door.\n\nThe hook where the card belonged was empty. Adam found a spare key in the second drawer and noticed the light flickering as he went out. He brought Gran up, put the key back and asked Lena whether he should leave one out for tomorrow. Lena was checking which gate Gran needed at the bus station for the trip home.\n\nAt dinner he wrote “sheets” and “two towels” on the kitchen board. Lena added a few more jobs: find out when Gran is coming, choose a working card, leave it where she can find it, and check that she has tried it. Adam noticed that Lena had been the one telling him what he needed to do next all along. Being ready had taken work that hadn't had a name on the board yet.\n\nHe took the whole job of getting ready for Gran on the next visit. On Friday Lena heard him asking what time Gran would arrive and whether she could try her own card at the entrance that day. She stayed where she was and poured herself a cup of hot water.",
-    "storyBodyZh": "“门卡没在这儿。”外婆在楼下说。阿哲把刚洗好的两条毛巾扔到椅背，跑去找钥匙。上次外婆来住，他两次把书袋背上楼，这回也在等着干这件事，没想到走到楼门前还有一步。\n\n挂门卡的钩子空着。阿哲在第二个抽屉摸出备用钥匙，经过门口又看到灯在闪。等他下楼把外婆接上来，钥匙挂回去，才问林珂明天要不要给她留一把。林珂正在跟外婆确认回程那班车在车站的哪个门发车。\n\n吃饭时，他把换床单和两条毛巾写到白板上。林珂在下面添了几项：提前问几点到，选一张能用的门卡，留在外婆找得到的地方，再看看她试过没有。阿哲发现从头到尾，叫他换走哪个东西的人一直是林珂。白板上那些准备工作都留下了用处，却没留名字。\n\n隔周他接下了迎接外婆那一块。再到周五，林珂听见他在客厅打电话，先问几点，然后叫外婆当天用自己的卡试开一次楼门。她没过去接那只手机，给自己倒了杯刚烧好的水。",
-    "explanation": "A household’s less visible work includes noticing needs early, finding options, making choices and following up. Someone has to know when Gran arrives, find an entry card, get it to her and check that it works. Handing over an entire job includes doing it and remembering what will be needed next.",
-    "explanationZh": "家务的隐形劳动包括提前注意需求、拿出备选、作决定和随后确认。外婆能进楼，要有人提前知道她什么时候到、选好门卡、交给她并核对是否好用。把整件事交到负责的人手上，既包括现场动手，也包括记得下一步。"
+    "storyBody": "“I went to meet the school bus and that’s just when both plumbers turned up,” Mrs Zhou said on the phone. “Locked door. Neither of them got in.”\n\nI was on the bus to my sister’s with the shopping at my feet. Another message came in from the chemist. A prescription was waiting for collection.\n\nIt was my first full week off. My sister needed me.\n\nNormally I did six hours a week at the house. Four o’clock, shirts pressed, dishes put away, tick the timesheet, off I went.\n\nFive minutes to the stop. On the way I’d ring the plumber. At the stop I’d check what time the children’s bus was due that week. Early finish at school? Move the plumber back a bit.\n\nShe had to meet the children. Nobody home to open the door. Those two times could never clash.\n\nHalfway home the plumber rang back. I’d send her the new time. Then there was the chemist. And the washing machine filter. When did that last get cleaned?\n\nIt all went into a little notebook.\n\nThat evening during my week off Mrs Zhou rang again. The washing machine had spilled water all over the floor.\n\n“Funny,” she said. “Normally nothing goes wrong.”\n\nWhen I went back to work I opened the notebook on the table. She read it from end to end and added a line to the timesheet. “Bookings and phone calls.” Paid by the hour from now on.\n\nShe took over the school dates and made sure her husband had a spare key. After washing the filter she put a ring round next Tuesday, just as I used to.\n\nThat day I wrote the appointment in my notebook and logged the time I’d spent on the call. On the bus my phone stayed quiet in my bag.\n\nI found a window seat. Three stops along, I remembered you can see the river from here.",
+    "storyBodyZh": "“我去接校车，偏偏两个水管工都在那时候来了。”周太太在电话里说，“门锁着，谁都没进去。”\n\n我在去妹妹家的公交车上。脚边放着买好的菜。手机里又跳出药房的消息，有一份续配的药还等着人取。\n\n这是我头一回请整星期的假。妹妹那边需要我。\n\n平时我在这家做家务，一星期六小时。下午四点，衣服熨好，碗碟收进柜子，工时单上勾一勾，走人。\n\n从周家到车站五分钟。路上给水管工打个电话，到了车站，看看孩子的校车这星期几点到。要是学校临时提早放学，就把上门时间往后挪。\n\n她要去接孩子，家里没人开门。这两个钟点可不能撞一块儿。\n\n车到半路，水管工回了话，我再把新时间发给她。还有药房。还有洗衣机的滤网，上次是哪天洗的来着？\n\n我都写在一本小本子上。\n\n我请假的那天晚上，周太太又给我来电话。洗衣机的水淌了一地。\n\n“奇怪了，”她说，“平常什么事也没有啊。”\n\n我回来上工，把小本子摊到了桌上。她从头翻到尾，在工时单上加了一行，“约时间、回电话”。这些事以后也按钟点给钱。\n\n校车的日子她自己记，备用钥匙交了一把给她先生。她洗完滤网，照我的样子，在下周二画了个圈。\n\n那天我把约好的钟点写进本子，记好这通电话的工时，才上了车。手机在袋子里一动没动。\n\n我给自己找了个靠窗的座位。坐过三站，才想起来，原来这一段能看见河。",
+    "explanation": "Invisible labour includes anticipating needs, considering options, deciding and following up. Pressed shirts and clean dishes get ticks. Few people see the calls and checks that keep a school pickup from clashing with a plumbing visit.",
+    "explanationZh": "隐形劳动包括提前察觉需求、比较可选办法、作决定并跟进。衬衫和碗碟做完能打勾，接校车和约水管工两件事没有撞车，却很少有人看见当中的电话和确认。"
   },
   {
     "id": "1011-standardisation-personalisation",
@@ -28440,29 +28636,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1011",
     "fieldTitle": "Domestic services",
     "fieldTitleZh": "家政服务",
-    "title": "Three Handles Facing Out",
-    "titleZh": "三只开口朝外的杯子",
-    "summary": "Both households use the same checklist. Mei keeps the shared washing and drying steps and lets Edie choose a way to reach her cups easily.",
-    "summaryZh": "两户人家用同一张检查单。江姨伸手碰到高杯后，宋梅保留共用的清洗步骤，把三只小杯放到江姨选的位置。",
+    "title": "Listen to Tomorrow Morning",
+    "titleZh": "你听听明天早上",
+    "summary": "I put Mrs Jiang’s cups away and ticked off the job. “Stay a minute,” she said. “I want you to hear tomorrow morning.”",
+    "summaryZh": "我给江姨收好三只杯子，照例在检查单上打了个勾。她问我：“你等会儿再走，听听明天早上是什么动静。”",
     "storyParagraphs": [
-      "Edie’s hand brushed a tall cup. It clattered against the shelf and she pulled her fingers back. Mei was on her second kitchen visit. Both households used the same checklist. Edie pointed to the smaller cup at the back. “My hands aren’t as strong first thing. I want to reach straight for the handle.”",
-      "Both checklists said to wash and dry the cups before they went in the cupboard. Mei still did that at Edie’s. Edie could choose the shelf and which way she wanted the handles to face. She tried Edie’s three cups on the easiest shelf to reach, with all the handles facing out. Edie reached for one and nearly knocked a second cup to the floor. Mei caught it just in time.",
-      "They moved the tall cups that Edie rarely used and left a gap between the three shorter ones. Mei left the shared checklist as it was. On Edie’s booking she wrote down the shelf she’d chosen, the direction of the handles and the spacing. When Tara took the next visit, she read the note and put the dry cups back that way.",
-      "Edie reached up and caught the handle. The other cups stayed quiet. She used her free hand to get the tea."
+      "Mrs Jiang stood in the kitchen with a tea caddy in one hand and reached into the cupboard with the other.",
+      "Clink.",
+      "She drew her hand back. “Hear that? When I wake up for my tea, the whole family wakes up with me.”",
+      "Tall cups beside short ones. The little cup with the handle she wanted was at the back. She didn’t have much strength in her hand first thing. By the time her fingers passed between the tall cups the rims were already knocking together.",
+      "“Shall I put the short ones in front?”",
+      "“Let’s see.”",
+      "I moved the short cups to the front and turned all three handles outwards. When she took the first cup the back of her hand tipped a tall one behind it. I caught it.",
+      "“Last time I used that one was New Year,” she said. “Let it sleep another six months.”",
+      "We moved the tall ones to a different shelf and set three small cups on the shelf she chose. Handles out, half a hand’s width between them. She tried twice and nodded.",
+      "I looked after two kitchens with the same checklist. Cups washed, dried and back in the cupboard. I nearly drew a handle underneath. Then I remembered that next door the tall cups for guests always went in front.",
+      "“Shall I leave Tess a drawing for tomorrow morning?”",
+      "Mrs Jiang held the tea caddy up to the second shelf. “Yes. And leave a space for this.”",
+      "On Mrs Jiang’s booking I wrote “Second shelf, half a hand apart” and drew three handles facing out.",
+      "Tess came in next morning. She used my drawing to put the cups away. Tea caddy in hand, Mrs Jiang asked her to stay a minute too.",
+      "That evening I asked Tess, “Well? Any clink?”",
+      "“Nothing,” she said. “She called her son in specially so he could hear her do it again.”"
     ],
     "storyParagraphsZh": [
-      "江姨伸手碰到高杯，听见它在柜里当啷一声，就把手收了回来。宋梅在第二户收拾厨房，两家原本用一张检查单。江姨指了指靠里的小杯。“早上手没那么有劲，我想抬手就抓住把儿。”",
-      "两家检查单都要把杯子洗净晾干再收进柜里。这一条在江姨家照做，杯柄朝哪边、放哪一层可以单独调。她试着把第二家那三只杯子放在最容易够到的那层，三个杯柄一起朝外。江姨拿第一个，手刚一伸碰倒了后面的空杯，宋梅趁杯没落地把它接住。",
-      "她们移走后面不常用的高杯，三只矮杯各留了半掌宽。宋梅没改两家共用的检查单，在江姨的预约下面加了她选的那一层、三个杯柄和杯与杯之间的空位。第二天换小陶来，她看一眼纸，把晾干的三只按这个位置放好。",
-      "江姨一抬手抓住杯柄，旁边两只一点没响。她用另一只手拿了茶叶。"
+      "江姨站在厨房里，一手拿着茶叶罐，一手朝柜子里伸。",
+      "当啷。",
+      "她把手收了回来。“听见了吧？我每天早上喝茶，家里人都得跟我一起醒。”",
+      "高杯挨着矮杯。她要拿的那只带把儿的矮杯在里头。早上她手上没什么劲，手指穿过两个高杯，还没够着把儿，杯口已经碰上了。",
+      "“要不我把矮的都放外头？”",
+      "“试试。”",
+      "我把三个杯柄一齐转朝外。我把矮杯往前排了排。江姨伸手去拿第一只，手背把后面的高杯碰得一歪。我赶紧接住。",
+      "“这只高的，上回用还是过年。”江姨说，“叫它再睡半年吧。”",
+      "我们把高杯移到另一层，三只矮杯放在她挑的那层上，杯柄朝外，彼此空出半掌宽。她试过两回，点点头。",
+      "我给两户人家收拾厨房，用的都是同一张检查单。杯子洗净、晾干、放回柜里。我刚要在下面画个杯柄，想起隔壁那家总要把给客人用的高杯放在最外头。",
+      "“给明早的小陶也留张图，行吗？”",
+      "江姨拿茶叶罐在第二层比了一下。“好。记得给它留块地方。”",
+      "我在江姨这户的预约栏里写下“第二层，隔半掌宽”，画上三个朝外的杯柄。",
+      "第二天早上换小陶来。她看着我那幅画把杯子收好。江姨拿着茶叶罐，又叫她等会儿再走。",
+      "那天晚上，我问小陶：“后来呢？响了吗？”",
+      "“没响。”她说，“她还特地把儿子叫进来，拿给他听了一遍。”"
     ],
     "conceptName": "Standardisation and personalisation in service",
     "conceptNameZh": "服务标准化与个性化",
     "explanationParagraphs": [
-      "A common service standard keeps basic steps consistent when someone else takes over. Individual preferences affect the parts that can vary. Here the cups get washed and dried under the shared checklist, while Edie and Mei try different shelf positions, handle directions and spacing. Edie’s note carries that choice over to the next visit."
+      "Standardisation keeps shared service requirements consistent across shifts. Personalisation adjusts the flexible parts to the person using them. Both households want clean, dry cups put away. Mrs Jiang tries out the arrangement on her own shelf."
     ],
     "explanationParagraphsZh": [
-      "服务的共用标准能让换人后还做到可靠的一致。个性化把可变的安排交给使用者的日常偏好。清洗与干燥都照检查单完成，而杯的层高、间距、朝向由宋梅和江姨一起试。这项偏好写在该户预约，下一班仍能执行。"
+      "服务标准化让换人后仍能稳定做到共同要求。个性化让可调部分适合具体使用者。两家都要洗净、晾干再收杯子，江姨那一层的朝向和间距则是她自己试出来的。"
     ],
     "mode": "case-fable",
     "status": "approved",
@@ -28473,60 +28693,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "共用的一张单，每家的摆法",
-      "diagramTitle": "杯子洗净后放到谁需要的位置",
+      "intro": "哪里照单做，哪里听本人？",
+      "diagramTitle": "两户厨房的杯子",
       "diagramSteps": [
-        "听见高杯在架上响",
-        "照共用单洗净晾干",
-        "试杯柄朝外和更好够的层",
-        "留出杯间空位",
-        "交给下一班并让江姨再试"
+        "共用检查单",
+        "一起试",
+        "单独交班"
       ],
       "diagramStepNotes": [
-        "使用中的问题比布置照片更直接。",
-        "两户按同一基础动作。",
-        "先按江姨的偏好试。",
-        "够到时不会碰旁边的杯。",
-        "下次服务仍能延续这个摆法。"
+        "洗净、晾干、归柜，两家都要做。",
+        "把少用的高杯移开，矮杯留出手能伸进去的距离。",
+        "只在江姨这户的预约里记下层高、间距和杯柄方向。"
       ],
       "mapping": [
-        "共用检查单 → 底层服务标准。",
-        "个别预约备注 → 记录谁的哪项偏好。",
-        "拿到杯柄没发出撞击 → 可观察结果。"
+        "共用检查单 → 洗净、晾干、归柜，两家都要做。",
+        "单独交班 → 只在江姨这户的预约里记下层高、间距和杯柄方向。"
       ],
-      "boundary": "适合一位使用者的摆法不能自动用于他人。若条件发生变化，应问清需求并重新试。",
-      "reflection": "同一份窗边收拾清单用在两家，一个人常看窗外，一个人练琴怕眩光，哪部分要保持，哪部分应问本人？"
+      "boundary": "一户的偏好不能直接套给另一户。使用者的习惯和情况变了，也需要重新询问和试用。",
+      "reflection": "如果隔壁搬了新柜子，哪些要求还在，哪些位置要再商量？"
     },
     "module": {
-      "intro": "The same checklist, a different shelf arrangement",
-      "diagramTitle": "Put clean cups where their owner can use them",
+      "intro": "Where does the checklist end and personal choice begin?",
+      "diagramTitle": "Cups in two kitchens",
       "diagramSteps": [
-        "Hear a tall cup clatter",
-        "Wash and dry under the common checklist",
-        "Try a reachable shelf and outward handles",
-        "Leave space between the cups",
-        "Tell the next worker and try it again"
+        "Common checklist",
+        "Try together",
+        "Individual handover"
       ],
       "diagramStepNotes": [
-        "The problem appears during use.",
-        "Both households get the same basic steps.",
-        "Edie’s preference guides the first trial.",
-        "One cup can move without hitting the others.",
-        "The next visit can keep the arrangement."
+        "Wash, dry and put away in both homes.",
+        "Move seldom-used tall cups and leave room for a hand between the shorter ones.",
+        "Note the shelf, spacing and handle direction on Mrs Jiang’s booking."
       ],
       "mapping": [
-        "The shared checklist → Common service standard.",
-        "The note on Edie’s booking → Personal preference.",
-        "Taking a cup quietly → Observable result."
+        "Common checklist → Wash, dry and put away in both homes.",
+        "Individual handover → Note the shelf, spacing and handle direction on Mrs Jiang’s booking."
       ],
-      "boundary": "A shelf arrangement that suits one person may not suit somebody else. If conditions change, ask again and see what works.",
-      "reflection": "What would you keep and what would you ask about if one person used a window seat to look outside and another had a piano there where glare was a problem?"
+      "boundary": "Another household may prefer a different arrangement. Revisit preferences when habits or circumstances change.",
+      "reflection": "If the neighbours install new cupboards, what stays on the checklist and what might need another conversation?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Edie’s hand brushed a tall cup. It clattered against the shelf and she pulled her fingers back. Mei was on her second kitchen visit. Both households used the same checklist. Edie pointed to the smaller cup at the back. “My hands aren’t as strong first thing. I want to reach straight for the handle.”\n\nBoth checklists said to wash and dry the cups before they went in the cupboard. Mei still did that at Edie’s. Edie could choose the shelf and which way she wanted the handles to face. She tried Edie’s three cups on the easiest shelf to reach, with all the handles facing out. Edie reached for one and nearly knocked a second cup to the floor. Mei caught it just in time.\n\nThey moved the tall cups that Edie rarely used and left a gap between the three shorter ones. Mei left the shared checklist as it was. On Edie’s booking she wrote down the shelf she’d chosen, the direction of the handles and the spacing. When Tara took the next visit, she read the note and put the dry cups back that way.\n\nEdie reached up and caught the handle. The other cups stayed quiet. She used her free hand to get the tea.",
-    "storyBodyZh": "江姨伸手碰到高杯，听见它在柜里当啷一声，就把手收了回来。宋梅在第二户收拾厨房，两家原本用一张检查单。江姨指了指靠里的小杯。“早上手没那么有劲，我想抬手就抓住把儿。”\n\n两家检查单都要把杯子洗净晾干再收进柜里。这一条在江姨家照做，杯柄朝哪边、放哪一层可以单独调。她试着把第二家那三只杯子放在最容易够到的那层，三个杯柄一起朝外。江姨拿第一个，手刚一伸碰倒了后面的空杯，宋梅趁杯没落地把它接住。\n\n她们移走后面不常用的高杯，三只矮杯各留了半掌宽。宋梅没改两家共用的检查单，在江姨的预约下面加了她选的那一层、三个杯柄和杯与杯之间的空位。第二天换小陶来，她看一眼纸，把晾干的三只按这个位置放好。\n\n江姨一抬手抓住杯柄，旁边两只一点没响。她用另一只手拿了茶叶。",
-    "explanation": "A common service standard keeps basic steps consistent when someone else takes over. Individual preferences affect the parts that can vary. Here the cups get washed and dried under the shared checklist, while Edie and Mei try different shelf positions, handle directions and spacing. Edie’s note carries that choice over to the next visit.",
-    "explanationZh": "服务的共用标准能让换人后还做到可靠的一致。个性化把可变的安排交给使用者的日常偏好。清洗与干燥都照检查单完成，而杯的层高、间距、朝向由宋梅和江姨一起试。这项偏好写在该户预约，下一班仍能执行。"
+    "storyBody": "Mrs Jiang stood in the kitchen with a tea caddy in one hand and reached into the cupboard with the other.\n\nClink.\n\nShe drew her hand back. “Hear that? When I wake up for my tea, the whole family wakes up with me.”\n\nTall cups beside short ones. The little cup with the handle she wanted was at the back. She didn’t have much strength in her hand first thing. By the time her fingers passed between the tall cups the rims were already knocking together.\n\n“Shall I put the short ones in front?”\n\n“Let’s see.”\n\nI moved the short cups to the front and turned all three handles outwards. When she took the first cup the back of her hand tipped a tall one behind it. I caught it.\n\n“Last time I used that one was New Year,” she said. “Let it sleep another six months.”\n\nWe moved the tall ones to a different shelf and set three small cups on the shelf she chose. Handles out, half a hand’s width between them. She tried twice and nodded.\n\nI looked after two kitchens with the same checklist. Cups washed, dried and back in the cupboard. I nearly drew a handle underneath. Then I remembered that next door the tall cups for guests always went in front.\n\n“Shall I leave Tess a drawing for tomorrow morning?”\n\nMrs Jiang held the tea caddy up to the second shelf. “Yes. And leave a space for this.”\n\nOn Mrs Jiang’s booking I wrote “Second shelf, half a hand apart” and drew three handles facing out.\n\nTess came in next morning. She used my drawing to put the cups away. Tea caddy in hand, Mrs Jiang asked her to stay a minute too.\n\nThat evening I asked Tess, “Well? Any clink?”\n\n“Nothing,” she said. “She called her son in specially so he could hear her do it again.”",
+    "storyBodyZh": "江姨站在厨房里，一手拿着茶叶罐，一手朝柜子里伸。\n\n当啷。\n\n她把手收了回来。“听见了吧？我每天早上喝茶，家里人都得跟我一起醒。”\n\n高杯挨着矮杯。她要拿的那只带把儿的矮杯在里头。早上她手上没什么劲，手指穿过两个高杯，还没够着把儿，杯口已经碰上了。\n\n“要不我把矮的都放外头？”\n\n“试试。”\n\n我把三个杯柄一齐转朝外。我把矮杯往前排了排。江姨伸手去拿第一只，手背把后面的高杯碰得一歪。我赶紧接住。\n\n“这只高的，上回用还是过年。”江姨说，“叫它再睡半年吧。”\n\n我们把高杯移到另一层，三只矮杯放在她挑的那层上，杯柄朝外，彼此空出半掌宽。她试过两回，点点头。\n\n我给两户人家收拾厨房，用的都是同一张检查单。杯子洗净、晾干、放回柜里。我刚要在下面画个杯柄，想起隔壁那家总要把给客人用的高杯放在最外头。\n\n“给明早的小陶也留张图，行吗？”\n\n江姨拿茶叶罐在第二层比了一下。“好。记得给它留块地方。”\n\n我在江姨这户的预约栏里写下“第二层，隔半掌宽”，画上三个朝外的杯柄。\n\n第二天早上换小陶来。她看着我那幅画把杯子收好。江姨拿着茶叶罐，又叫她等会儿再走。\n\n那天晚上，我问小陶：“后来呢？响了吗？”\n\n“没响。”她说，“她还特地把儿子叫进来，拿给他听了一遍。”",
+    "explanation": "Standardisation keeps shared service requirements consistent across shifts. Personalisation adjusts the flexible parts to the person using them. Both households want clean, dry cups put away. Mrs Jiang tries out the arrangement on her own shelf.",
+    "explanationZh": "服务标准化让换人后仍能稳定做到共同要求。个性化让可调部分适合具体使用者。两家都要洗净、晾干再收杯子，江姨那一层的朝向和间距则是她自己试出来的。"
   },
   {
     "id": "1011-cross-contamination",
@@ -28535,29 +28745,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1011",
     "fieldTitle": "Domestic services",
     "fieldTitleZh": "家政服务",
-    "title": "The Blue Line on the White Plate",
-    "titleZh": "白盘上那道蓝线",
-    "summary": "The cloth still looks white. A blue line on a clean-looking display plate makes Ellie trace what the cloth touched before it reached the plate.",
-    "summaryZh": "布还白着，白盘上却有一道蓝线。周琪用两只都没碰过印花台的展示盘做对照，找到颜色怎么绕了过来。",
+    "title": "Who Painted the Blue Rim?",
+    "titleZh": "谁给盘子画了蓝边",
+    "summary": "We were taking pictures of plain white display plates. Everyone chose the one with the blue line.",
+    "summaryZh": "我们要拍的是一套纯白的陈列盘。照片放大，同学们倒一致选中了那只蓝边的。",
     "storyParagraphs": [
-      "Against the black cloth, a blue curve showed on the rim of the white plate. Max had wiped it with a cloth from the printing table. The cloth still looked white in his hand. The housekeeping class was about to open its demonstration of how to set up two work areas. “Hold it a second,” Ellie said. “Where was that cloth used before?”",
-      "Ellie went back to the other table. A printed sheet had been there while the blue ink was still damp. Moving it left a small mark on the corner Max remembered wiping with the cloth. She took two unused display plates from the same stack. She wiped one with a cloth that had never been on the printing table, and the other with the cloth Max had brought over. Neither plate touched the print or the printing table. The one wiped with the clean cloth was still white. The other showed a second blue line.",
-      "Max turned the plate around. From the other side the camera might miss it, but the colour had already gone from the table to the rim. Ellie left that cloth by the print table and put a fresh one beside the black backdrop. She showed the next student which cloth belonged at which table.",
-      "By the time the class came in, the white plates were lined up. The one with the blue line stood on its own at the end. When two students leaned in, Max lifted the corner of the cloth that still looked white."
+      "“That one’s lovely. How did you paint such a fine line?”",
+      "I looked at the camera screen. Against the black cloth on the display table a fine curve of blue showed along the rim of a white plate.",
+      "I knew I’d picked a stack of plain white ones. Props for the home economics open day. We didn’t put food on them and we certainly weren’t allowed to paint them.",
+      "I picked up my white dusting cloth to give it another wipe.",
+      "Jo stopped my hand. “Hang on. Were you at the other table a minute ago?”",
+      "“Borrowed a cloth. Used it to dust the plates.”",
+      "“Do anything else?”",
+      "Then I remembered. The printing group had just lifted a sheet of blue patterned paper. A little wet colour had rubbed off on the corner of the table. I’d given it a quick wipe for them.",
+      "The cloth in my hand still looked white.",
+      "Jo set two more plates from the stack on the black backdrop. She got a fresh cloth from the cupboard for one and handed me the other plate to wipe with the cloth I’d used before.",
+      "We each wiped once round a rim and set the plates side by side. Hers was bright white. Mine had another little arc of blue.",
+      "“Neither of these plates went anywhere near the printing table.”",
+      "Jo pointed at the cloth in my hand.",
+      "Almost opening time. I returned the borrowed cloth to the printing table and kept a fresh one just for our table. I set out the white plates again and stood the blue-rimmed one at the front with everyone’s favourite picture behind it.",
+      "The first visitor bent down, took a closer look at the photograph and asked, “What kind of pen makes a blue line that thin?”",
+      "I took him over to the printing table and pointed at the old dusting cloth. It still looked white."
     ],
     "storyParagraphsZh": [
-      "白盘到了黑布上，沿口露出一弯蓝。陆宇刚从旁边的印花桌拿布擦过它，布在手里看着还是白的。家政课开门就要展示两张工作台怎么布置，周琪问：“别再擦。刚才那块布在哪儿用过？”",
-      "周琪低头看另一张桌，上面刚摆过一张未干的蓝色印花纸，移走时蹭下一点印在桌角，正是陆宇先前用那块布擦过的地方。她从同一叠白盘里抽两只展示模型，用之前没碰过印花纸的布擦一只，再用刚从另一张桌带来的布擦另一只。两只都没接触印花纸或印花桌。用干净布擦过的盘还是白的，另一只又出了蓝线。",
-      "陆宇把盘掉了个方向。换个角度拍照，线可能看不太清，可它已经从桌面绕到盘边。周琪把这块布留在印花台，拿了新布放到黑色台边。她给新到的同学看了一下两个台，示意各自用哪一块。",
-      "学生进来时，白盘已经一只只排好，最边上却立着那只蓝线盘。陆宇看见有两人凑近，先把那个看着还是白的布角举了起来。"
+      "“这只好看。蓝线怎么画得这么细？”",
+      "我把相机凑到眼前。展台上铺了黑布，白盘子沿口，果然绕着一道弯弯的蓝线。",
+      "可我明明挑的是一摞白盘。给家政课开放日用的陈列模型，不盛菜，也不许我们在上面画画。",
+      "我拿起刚才那块白抹布，打算再擦一下。",
+      "周琪一把按住我的手。“等会儿。你刚才是不是去过隔壁桌？”",
+      "“借了块布，回来给盘子擦灰。”",
+      "“还干吗了？”",
+      "我想起来了。印花组刚把一张蓝色花纸拿走，桌角蹭了点湿颜色。我顺手帮他们擦了一把。",
+      "可我手里这块布，看着还是白的。",
+      "周琪从那摞白盘里抽出两只，搁在黑布上。她新拿了块白布负责擦一只，另一只交给我，叫我用刚才那块布擦。",
+      "我俩各沿着盘口抹了一圈。两只盘子并排摆着。她那一只白得晃眼，我这只沿口，又多了小半圈蓝。",
+      "“这两只盘子谁也没去过印花桌啊。”我说。",
+      "周琪指了指我手里那块布。",
+      "开放日快开始了。我把借来的布还回印花桌，给黑布这张桌子单留了一块新的。重新排好白盘，我把那只蓝边的立在最前面，背后夹了张大家都喜欢的照片。",
+      "第一个进门的同学弯下腰看，又把照片凑近了点。他问：“这么细的蓝线，你用什么笔画的？”",
+      "我领他走到印花桌，指了指那块看着还挺白的旧抹布。"
     ],
     "conceptName": "Cross-contamination",
     "conceptNameZh": "交叉污染",
     "explanationParagraphs": [
-      "Cross-contamination means an unwanted substance transfers from one object, area or surface to another. A cloth or tool can carry the substance without looking different. The exhibit uses colour to show the contact path and keeps the two tables’ cloths apart."
+      "Cross-contamination is the unwanted transfer of material from one place to another. The display plates never touch the printing table. A cloth touches the table corner and then a plate rim. Comparing two plates reveals the indirect route."
     ],
     "explanationParagraphsZh": [
-      "交叉污染指不想要的东西从一个区域、对象或表面转到另一个。搬过去的东西可以只是织物或工具，表面看起来一样。这个展台用颜色让接触路径可见，换用各工作台自己的布后，能把路径断在工作台之间。"
+      "交叉污染指不希望出现的物质从一处转到另一处。陈列盘没碰过印花桌，抹布却先后接触了桌角和盘沿。两只样盘的对照让这条绕路显了形。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -28568,60 +28802,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "蓝线走过哪两处",
-      "diagramTitle": "从印花台到白盘的接触路径",
+      "intro": "只追那一点蓝色。",
+      "diagramTitle": "盘边的颜色到过哪儿",
       "diagramSteps": [
-        "印花纸在印花台留下一点颜色",
-        "白布擦到同一个桌角",
-        "白布被带去擦盘",
-        "用干净布和带来的布做对照",
-        "各区用品不混用"
+        "印花桌",
+        "陈列盘",
+        "分开使用"
       ],
       "diagramStepNotes": [
-        "这是展品用的少量可见颜料。",
-        "布面肉眼看起来仍白。",
-        "两个展品未直接碰印花纸。",
-        "仅用过印花台的布留下蓝线。",
-        "观察让两个区域的工具分开。"
+        "花纸留下湿颜色，白抹布擦过桌角。",
+        "旧布擦过的盘沿有蓝弧，新布擦过的没有看见蓝色。",
+        "两张工作台各用自己的布，减少这条路径上的转移。"
       ],
       "mapping": [
-        "桌角与盘边 → 两个区域。",
-        "白布 → 接触带来的中间媒介。",
-        "蓝线 → 能观察到的转移。"
+        "印花桌 → 花纸留下湿颜色，白抹布擦过桌角。",
+        "分开使用 → 两张工作台各用自己的布，减少这条路径上的转移。"
       ],
-      "boundary": "颜料可展示转移，但没有颜色并不能证明不存在污染。实际卫生管理还要按目标和环境另行判断。",
-      "reflection": "一把手工课的刷子每次都带去两个台面，怎样找出哪一步让原本空白的材料也沾上颜色？"
+      "boundary": "这里仅用颜料示意接触路径。看不见颜色不能证明没有污染。实际卫生管理要按具体对象和环境另作判断。",
+      "reflection": "如果还共用一把尺子，想判断颜色会不会跟着它走，你先观察哪几处接触？"
     },
     "module": {
-      "intro": "Follow the blue line",
-      "diagramTitle": "From a printed sheet to the clean-looking plate",
+      "intro": "Follow the blue colour.",
+      "diagramTitle": "The journey to the rim",
       "diagramSteps": [
-        "Leave a trace of blue on the printing table",
-        "Wipe the marked corner",
-        "Carry the cloth to the display plate",
-        "Compare it with an unused cloth",
-        "Use separate cloths for the two work areas"
+        "Printing table",
+        "Display plates",
+        "Separate use"
       ],
       "diagramStepNotes": [
-        "The demonstration uses visible colour.",
-        "The cloth seems white by eye.",
-        "The plate has not touched the printed sheet.",
-        "Only the cloth from the printing table leaves a line.",
-        "The transfer route is removed."
+        "Wet colour is left on the corner. A white cloth wipes it.",
+        "A blue arc appears with the used cloth. No blue is visible with the fresh one.",
+        "Keeping a cloth at each table reduces transfer along that route."
       ],
       "mapping": [
-        "Table corner and rim → Two surfaces.",
-        "Cloth → An intermediate carrier.",
-        "Blue mark → An observable trace of transfer."
+        "Printing table → Wet colour is left on the corner. A white cloth wipes it.",
+        "Separate use → Keeping a cloth at each table reduces transfer along that route."
       ],
-      "boundary": "Colour can make a transfer visible. An absence of colour does not establish that a surface has no contamination. Actual hygiene controls depend on what is being managed.",
-      "reflection": "If a brush gets used at two craft tables, what comparison might reveal why a blank sheet picks up colour?"
+      "boundary": "Paint illustrates contact only. A lack of visible colour cannot establish absence of contamination. Actual hygiene decisions depend on the material and setting.",
+      "reflection": "If the tables share a ruler, which contacts would you look at to see whether colour might travel with it?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Against the black cloth, a blue curve showed on the rim of the white plate. Max had wiped it with a cloth from the printing table. The cloth still looked white in his hand. The housekeeping class was about to open its demonstration of how to set up two work areas. “Hold it a second,” Ellie said. “Where was that cloth used before?”\n\nEllie went back to the other table. A printed sheet had been there while the blue ink was still damp. Moving it left a small mark on the corner Max remembered wiping with the cloth. She took two unused display plates from the same stack. She wiped one with a cloth that had never been on the printing table, and the other with the cloth Max had brought over. Neither plate touched the print or the printing table. The one wiped with the clean cloth was still white. The other showed a second blue line.\n\nMax turned the plate around. From the other side the camera might miss it, but the colour had already gone from the table to the rim. Ellie left that cloth by the print table and put a fresh one beside the black backdrop. She showed the next student which cloth belonged at which table.\n\nBy the time the class came in, the white plates were lined up. The one with the blue line stood on its own at the end. When two students leaned in, Max lifted the corner of the cloth that still looked white.",
-    "storyBodyZh": "白盘到了黑布上，沿口露出一弯蓝。陆宇刚从旁边的印花桌拿布擦过它，布在手里看着还是白的。家政课开门就要展示两张工作台怎么布置，周琪问：“别再擦。刚才那块布在哪儿用过？”\n\n周琪低头看另一张桌，上面刚摆过一张未干的蓝色印花纸，移走时蹭下一点印在桌角，正是陆宇先前用那块布擦过的地方。她从同一叠白盘里抽两只展示模型，用之前没碰过印花纸的布擦一只，再用刚从另一张桌带来的布擦另一只。两只都没接触印花纸或印花桌。用干净布擦过的盘还是白的，另一只又出了蓝线。\n\n陆宇把盘掉了个方向。换个角度拍照，线可能看不太清，可它已经从桌面绕到盘边。周琪把这块布留在印花台，拿了新布放到黑色台边。她给新到的同学看了一下两个台，示意各自用哪一块。\n\n学生进来时，白盘已经一只只排好，最边上却立着那只蓝线盘。陆宇看见有两人凑近，先把那个看着还是白的布角举了起来。",
-    "explanation": "Cross-contamination means an unwanted substance transfers from one object, area or surface to another. A cloth or tool can carry the substance without looking different. The exhibit uses colour to show the contact path and keeps the two tables’ cloths apart.",
-    "explanationZh": "交叉污染指不想要的东西从一个区域、对象或表面转到另一个。搬过去的东西可以只是织物或工具，表面看起来一样。这个展台用颜色让接触路径可见，换用各工作台自己的布后，能把路径断在工作台之间。"
+    "storyBody": "“That one’s lovely. How did you paint such a fine line?”\n\nI looked at the camera screen. Against the black cloth on the display table a fine curve of blue showed along the rim of a white plate.\n\nI knew I’d picked a stack of plain white ones. Props for the home economics open day. We didn’t put food on them and we certainly weren’t allowed to paint them.\n\nI picked up my white dusting cloth to give it another wipe.\n\nJo stopped my hand. “Hang on. Were you at the other table a minute ago?”\n\n“Borrowed a cloth. Used it to dust the plates.”\n\n“Do anything else?”\n\nThen I remembered. The printing group had just lifted a sheet of blue patterned paper. A little wet colour had rubbed off on the corner of the table. I’d given it a quick wipe for them.\n\nThe cloth in my hand still looked white.\n\nJo set two more plates from the stack on the black backdrop. She got a fresh cloth from the cupboard for one and handed me the other plate to wipe with the cloth I’d used before.\n\nWe each wiped once round a rim and set the plates side by side. Hers was bright white. Mine had another little arc of blue.\n\n“Neither of these plates went anywhere near the printing table.”\n\nJo pointed at the cloth in my hand.\n\nAlmost opening time. I returned the borrowed cloth to the printing table and kept a fresh one just for our table. I set out the white plates again and stood the blue-rimmed one at the front with everyone’s favourite picture behind it.\n\nThe first visitor bent down, took a closer look at the photograph and asked, “What kind of pen makes a blue line that thin?”\n\nI took him over to the printing table and pointed at the old dusting cloth. It still looked white.",
+    "storyBodyZh": "“这只好看。蓝线怎么画得这么细？”\n\n我把相机凑到眼前。展台上铺了黑布，白盘子沿口，果然绕着一道弯弯的蓝线。\n\n可我明明挑的是一摞白盘。给家政课开放日用的陈列模型，不盛菜，也不许我们在上面画画。\n\n我拿起刚才那块白抹布，打算再擦一下。\n\n周琪一把按住我的手。“等会儿。你刚才是不是去过隔壁桌？”\n\n“借了块布，回来给盘子擦灰。”\n\n“还干吗了？”\n\n我想起来了。印花组刚把一张蓝色花纸拿走，桌角蹭了点湿颜色。我顺手帮他们擦了一把。\n\n可我手里这块布，看着还是白的。\n\n周琪从那摞白盘里抽出两只，搁在黑布上。她新拿了块白布负责擦一只，另一只交给我，叫我用刚才那块布擦。\n\n我俩各沿着盘口抹了一圈。两只盘子并排摆着。她那一只白得晃眼，我这只沿口，又多了小半圈蓝。\n\n“这两只盘子谁也没去过印花桌啊。”我说。\n\n周琪指了指我手里那块布。\n\n开放日快开始了。我把借来的布还回印花桌，给黑布这张桌子单留了一块新的。重新排好白盘，我把那只蓝边的立在最前面，背后夹了张大家都喜欢的照片。\n\n第一个进门的同学弯下腰看，又把照片凑近了点。他问：“这么细的蓝线，你用什么笔画的？”\n\n我领他走到印花桌，指了指那块看着还挺白的旧抹布。",
+    "explanation": "Cross-contamination is the unwanted transfer of material from one place to another. The display plates never touch the printing table. A cloth touches the table corner and then a plate rim. Comparing two plates reveals the indirect route.",
+    "explanationZh": "交叉污染指不希望出现的物质从一处转到另一处。陈列盘没碰过印花桌，抹布却先后接触了桌角和盘沿。两只样盘的对照让这条绕路显了形。"
   },
   {
     "id": "1012-hair-and-skin-structure",
@@ -28630,29 +28854,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1012",
     "fieldTitle": "Hair and beauty services",
     "fieldTitleZh": "美发与美容服务",
-    "title": "Which End Is New?",
-    "titleZh": "新长的是哪一头",
-    "summary": "The hair at Elise’s forehead has grown. She looks at the split end caught in her hair tie and wonders whether waiting will make it close too.",
-    "summaryZh": "额前的头发又长了一截。齐漫望着橡皮筋上挂住的分叉发梢，不知道等一等会不会也合起来。",
+    "title": "When Will the Two Ends Grow Together?",
+    "titleZh": "它们俩什么时候才能长回去",
+    "summary": "Half an hour to our group picture and I was caught by a single hair. When I finally freed it from the elastic I found it had two tails.",
+    "summaryZh": "合照还有半个钟头，我被自己的一根头发拽住了。好不容易把它从橡皮筋里解下来，才发现它有两条尾巴。",
     "storyParagraphs": [
-      "Elise stopped halfway through the last loop of her hair tie. It had caught again. When she worked it loose she saw a single end split into two little forks. The community photograph was that afternoon. In the mirror the shorter hair at her forehead, trimmed a while ago, had grown again. If she waited, would the split end grow together too?",
-      "At the salon Elise laid the end of the still-attached strand on a dark cloth. Fran pointed to the little gap between the ends. New hair comes from a follicle in the skin. The part outside the scalp is a fibre that has already formed. The far end came out of the scalp first, and has travelled farthest as new length appeared nearer the skin. The two forks on the cloth wouldn’t close like a scrape on a hand.",
-      "Elise wanted to keep her length that day, so she didn’t get it cut. Fran brought a clip that opened wider and let her try it out. At the mirror Elise shifted the clip and tucked the roughest ends inside. They no longer caught on her fingers. When she loosened the clip to look, the end of the hair was still split.",
-      "Her friend messaged to say the last two people were still missing from the photograph. Elise clipped her hair back, put the hair tie in her pocket and went out to find her place in the back row."
+      "“Look, Auntie Fran, they’re still joined up. What if I wait a month?”",
+      "I laid the hair across her black apron. Near the end one fine hair split into two even finer ones.",
+      "She put down her sewing and pushed up her reading glasses. “Wait for what?”",
+      "“For them to grow back together.”",
+      "I’d come to borrow a clip before our group picture. On the last turn round my ponytail the elastic had caught on this split end. I could barely get it off. I’d had my fringe trimmed just last month and here it was almost in my eyes again. Surely all that growth in a month could fill a gap this small?",
+      "“How short did we cut it?”",
+      "I held a finger against my forehead.",
+      "She slipped a length of white thread through a buttonhole in her black apron. Pinching it from behind, she slowly fed it through. The end slid past the button and went all the way down to her pocket.",
+      "“Where’s the bit that’s just come through?”",
+      "I pinched the thread right at the buttonhole.",
+      "Hair grows from the end near the scalp too, she said. The follicle in the skin produces the hair. The part you can see is a fibre already formed. A small scratch on your hand can heal. A split in that fibre can’t grow back together on its own. As this hair grows the split just travels further out.",
+      "I laid the tip on her black apron again. A little frayed, like her thread.",
+      "“Trim it?”",
+      "“I’ll decide after the photo. Could I borrow that wide clip?”",
+      "Clip it up, run my finger over it. No snag. Open it again and it still felt rough. Both little tails were there.",
+      "A friend came looking for me. Last one missing from the picture. I snapped the clip shut and joined the back row.",
+      "My friend took her place beside me and leaned over. “You’ve got a hair sticking out at the back.”",
+      "“I know,” I said. “Look closely. Two little points.”"
     ],
     "storyParagraphsZh": [
-      "齐漫扎头发，手停在最后一圈。橡皮筋又挂到一根发梢，她往回解，才看见那一丝分出两根小叉。社区合照就在下午。她把镜子往额前推，那里前阵子理短过的头发已经长了一截。她想，再等些日子，发梢会不会也长回一起。",
-      "齐漫在美发室把那根还连着的发梢放到一块深色的布上，冯姨指了指两叉中间的小缝。从头皮里长出新发的是皮肤里的毛囊。露在外面的部分是已经长好的纤维。发梢原本也从头皮那端长出来，只是这根纤维长了很久，最早出来的一段到了最远的地方。再长一截，添在靠皮肤的这端。眼前那两只叉不会像手上的小刮痕那样合上。",
-      "齐漫说她今天想保留原来的长度，先不剪。冯姨拿来一只开合宽些的发夹，让她自己试试能不能夹得住。齐漫在镜前换了一个位置，把粗糙一点的那截夹在里面。摸起来不再挂指头。她又松开发夹来看，那根发梢还是分着叉。",
-      "朋友发消息说合照还差两个人。齐漫把发尾夹回去，揣起那只总挂头发的橡皮筋，出门去站最后一排。"
+      "“冯姨，你看，它俩还连着呢。要不我再等一个月？”",
+      "我把那根头发搭在冯姨的黑围裙上。靠近发梢的地方，一根细细的头发，分成了两根更细的。",
+      "冯姨停下手里的针线，把老花镜往上推了推。“等什么？”",
+      "“等它俩长回去呀。”",
+      "合照前我来找她借发夹。刚才扎马尾，最后绕一圈，橡皮筋挂住这根分叉的头发，怎么也摘不下来。我额前的头发上个月刚理过，这会儿又要遮眼睛了。一个月能长那么多，补这么条小缝，还不够吗？",
+      "“上个月理到哪儿？”",
+      "我拿手指在额头上比了比。",
+      "她把一截白线穿过黑围裙的扣眼，捏住背面，慢慢往外送。线头越过那颗扣子，一路往下，碰到了她的口袋。",
+      "“你看，新出来的那点儿，在哪一头？”",
+      "我捏住了扣眼边上的线。",
+      "她说，头发也是从靠头皮的那一头长出来的。皮肤里的毛囊能长出头发，露在外面的那一截已经是长好的纤维。手上的小刮痕会慢慢愈合。发梢这两条叉自己长不回一起。这根再长一截，分叉也只会跟着往外走。",
+      "我把发梢放回黑围裙上。还真像她那根线头，有点毛。",
+      "“剪吗？”",
+      "“今天先不剪，照完相再说。借我那个宽发夹吧。”",
+      "夹上，摸一摸，不挂手了。松开一摸，还是有点毛。两根小尾巴都在。",
+      "朋友来催我，说合照就差我一个。我把夹子扣好，走出去站进最后一排。",
+      "朋友挨着我站好，侧过头来，小声说：“你脑袋后面有根头发翘出来了。”",
+      "“我知道。”我说，“仔细看，是两个尖儿。”"
     ],
     "conceptName": "Hair and skin structure",
     "conceptNameZh": "毛发与皮肤结构",
     "explanationParagraphs": [
-      "Hair forms in a follicle in the skin. The hair shaft above the skin is a fibre made of hardened, non-living cells. Its ends are the oldest part and have often had more wear from handling and rubbing. Hair length increases as new fibre grows from the follicle end. The shaft itself cannot heal in the way living skin can."
+      "Hair is produced by follicles in the skin. The exposed shaft consists of keratinised cells. The tip is an older part of the remaining fibre, with more time for contact and friction. A split there cannot heal like living skin."
     ],
     "explanationParagraphsZh": [
-      "头发由皮肤内有活细胞的毛囊生成。已经露在皮肤外的叫毛干，是此前长出来的角化纤维。发梢是这根纤维最早长出的部分，接触、摩擦等经历会改变发梢的状态。头发继续变长是从毛囊那一端有新发长出。毛干本身没有像活的皮肤那样的愈合过程。"
+      "头发由皮肤里的毛囊生成。露在外面的毛干由角化的细胞构成。发梢是这根纤维现存部分里较早形成的一端。它经历过更长时间的接触和摩擦，分叉后没有活皮肤那样的愈合过程。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -28663,58 +28915,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先分清皮肤里长新发的地方，与已经长出来的发丝。",
-      "diagramTitle": "头发哪里长，发梢哪里分开",
+      "intro": "看看穿过扣眼的线。",
+      "diagramTitle": "新长出来的是哪一端",
       "diagramSteps": [
-        "看见发梢分叉",
-        "辨认靠头皮的部分",
-        "找到长新发的地方",
-        "比较触感与发梢本身",
-        "按需要选择眼前的安排"
+        "扣眼旁",
+        "远处的线头",
+        "夹住的发梢"
       ],
       "diagramStepNotes": [
-        "橡皮筋挂着的是露在外面的毛干末端。",
-        "额前头发比原先长，有新的长度从头皮那端出现。",
-        "毛囊位于皮肤内，毛干在其中形成。",
-        "用发夹暂时不挂指头，但放开看到的分叉仍在。",
-        "齐漫想保留长度，选择用发夹去参加合照。"
+        "线从这里露出来，像头发从靠近头皮的一端长出。",
+        "新的一截出来，原先的末端被推得更远。",
+        "发夹改变了摆放方式。松开后，分叉仍然看得见。"
       ],
       "mapping": [
-        "毛囊与毛干 → 形成新发的结构和已经长出的纤维。",
-        "触感变化与未合拢的小叉 → 外观和使用感变化不能当作纤维愈合。"
+        "扣眼旁 → 线从这里露出来，像头发从靠近头皮的一端长出。",
+        "夹住的发梢 → 发夹改变了摆放方式。松开后，分叉仍然看得见。"
       ],
-      "boundary": "这里解释头发生长与外露纤维，不能根据一处发梢推测头皮是否有病。若有皮肤症状，需由合适的专业人士评估。",
-      "reflection": "同一捋发靠头皮一端又长了，原有发梢仍有分叉，理顺后用手摸又更滑了。哪些是新生、触感变化和纤维修复？如何分清这三件事？"
+      "boundary": "穿线只演示位置变化。无法从一个分叉判断头皮是否有病，有皮肤症状时应请合适的专业人士评估。",
+      "reflection": "两个月前剪齐的发梢如今离头皮远了，新增的长度在哪里形成？"
     },
     "module": {
-      "intro": "Distinguish the place in the skin that makes hair from the strand that has already formed.",
-      "diagramTitle": "Where hair grows and where its end splits",
+      "intro": "Watch the thread pass through the buttonhole.",
+      "diagramTitle": "Where is the new length?",
       "diagramSteps": [
-        "Find the split end",
-        "Look at the part near the scalp",
-        "Find where new hair forms",
-        "Compare feel and structure",
-        "Choose what to do for today"
+        "Beside the buttonhole",
+        "At the far tip",
+        "Under the clip"
       ],
       "diagramStepNotes": [
-        "The hair tie catches at the end of the shaft outside the skin.",
-        "The shorter hair has lengthened from the scalp end.",
-        "New fibre forms in a follicle in the skin.",
-        "The clip keeps the end from catching, but the split still shows when she loosens it.",
-        "Elise wants to keep her length, so she uses the clip for the picture."
+        "Thread appears here, like hair emerging at the scalp end.",
+        "More length emerges and the original end moves further out.",
+        "The clip changes how the strand sits. Release it and the split remains."
       ],
       "mapping": [
-        "Follicle and shaft → Where hair forms, and the fibre already made.",
-        "A smoother feel and the visible fork → Feel or appearance can change without biological healing."
+        "Beside the buttonhole → Thread appears here, like hair emerging at the scalp end.",
+        "Under the clip → The clip changes how the strand sits. Release it and the split remains."
       ],
-      "boundary": "This explains normal growth and the exposed fibre. A split end alone does not tell you about the condition of a person’s scalp.",
-      "reflection": "Hair grows longer near the scalp, but the old end still has a visible split. After it is arranged it feels smoother. What observations concern growth, feel and repair of the fibre? How would you tell them apart?"
+      "boundary": "The thread only illustrates movement. A split end alone cannot diagnose scalp disease. Skin symptoms call for appropriate professional assessment.",
+      "reflection": "If a trimmed end now sits further from the scalp, where did the extra length form?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Elise stopped halfway through the last loop of her hair tie. It had caught again. When she worked it loose she saw a single end split into two little forks. The community photograph was that afternoon. In the mirror the shorter hair at her forehead, trimmed a while ago, had grown again. If she waited, would the split end grow together too?\n\nAt the salon Elise laid the end of the still-attached strand on a dark cloth. Fran pointed to the little gap between the ends. New hair comes from a follicle in the skin. The part outside the scalp is a fibre that has already formed. The far end came out of the scalp first, and has travelled farthest as new length appeared nearer the skin. The two forks on the cloth wouldn’t close like a scrape on a hand.\n\nElise wanted to keep her length that day, so she didn’t get it cut. Fran brought a clip that opened wider and let her try it out. At the mirror Elise shifted the clip and tucked the roughest ends inside. They no longer caught on her fingers. When she loosened the clip to look, the end of the hair was still split.\n\nHer friend messaged to say the last two people were still missing from the photograph. Elise clipped her hair back, put the hair tie in her pocket and went out to find her place in the back row.",
-    "storyBodyZh": "齐漫扎头发，手停在最后一圈。橡皮筋又挂到一根发梢，她往回解，才看见那一丝分出两根小叉。社区合照就在下午。她把镜子往额前推，那里前阵子理短过的头发已经长了一截。她想，再等些日子，发梢会不会也长回一起。\n\n齐漫在美发室把那根还连着的发梢放到一块深色的布上，冯姨指了指两叉中间的小缝。从头皮里长出新发的是皮肤里的毛囊。露在外面的部分是已经长好的纤维。发梢原本也从头皮那端长出来，只是这根纤维长了很久，最早出来的一段到了最远的地方。再长一截，添在靠皮肤的这端。眼前那两只叉不会像手上的小刮痕那样合上。\n\n齐漫说她今天想保留原来的长度，先不剪。冯姨拿来一只开合宽些的发夹，让她自己试试能不能夹得住。齐漫在镜前换了一个位置，把粗糙一点的那截夹在里面。摸起来不再挂指头。她又松开发夹来看，那根发梢还是分着叉。\n\n朋友发消息说合照还差两个人。齐漫把发尾夹回去，揣起那只总挂头发的橡皮筋，出门去站最后一排。",
-    "explanation": "Hair forms in a follicle in the skin. The hair shaft above the skin is a fibre made of hardened, non-living cells. Its ends are the oldest part and have often had more wear from handling and rubbing. Hair length increases as new fibre grows from the follicle end. The shaft itself cannot heal in the way living skin can.",
-    "explanationZh": "头发由皮肤内有活细胞的毛囊生成。已经露在皮肤外的叫毛干，是此前长出来的角化纤维。发梢是这根纤维最早长出的部分，接触、摩擦等经历会改变发梢的状态。头发继续变长是从毛囊那一端有新发长出。毛干本身没有像活的皮肤那样的愈合过程。"
+    "storyBody": "“Look, Auntie Fran, they’re still joined up. What if I wait a month?”\n\nI laid the hair across her black apron. Near the end one fine hair split into two even finer ones.\n\nShe put down her sewing and pushed up her reading glasses. “Wait for what?”\n\n“For them to grow back together.”\n\nI’d come to borrow a clip before our group picture. On the last turn round my ponytail the elastic had caught on this split end. I could barely get it off. I’d had my fringe trimmed just last month and here it was almost in my eyes again. Surely all that growth in a month could fill a gap this small?\n\n“How short did we cut it?”\n\nI held a finger against my forehead.\n\nShe slipped a length of white thread through a buttonhole in her black apron. Pinching it from behind, she slowly fed it through. The end slid past the button and went all the way down to her pocket.\n\n“Where’s the bit that’s just come through?”\n\nI pinched the thread right at the buttonhole.\n\nHair grows from the end near the scalp too, she said. The follicle in the skin produces the hair. The part you can see is a fibre already formed. A small scratch on your hand can heal. A split in that fibre can’t grow back together on its own. As this hair grows the split just travels further out.\n\nI laid the tip on her black apron again. A little frayed, like her thread.\n\n“Trim it?”\n\n“I’ll decide after the photo. Could I borrow that wide clip?”\n\nClip it up, run my finger over it. No snag. Open it again and it still felt rough. Both little tails were there.\n\nA friend came looking for me. Last one missing from the picture. I snapped the clip shut and joined the back row.\n\nMy friend took her place beside me and leaned over. “You’ve got a hair sticking out at the back.”\n\n“I know,” I said. “Look closely. Two little points.”",
+    "storyBodyZh": "“冯姨，你看，它俩还连着呢。要不我再等一个月？”\n\n我把那根头发搭在冯姨的黑围裙上。靠近发梢的地方，一根细细的头发，分成了两根更细的。\n\n冯姨停下手里的针线，把老花镜往上推了推。“等什么？”\n\n“等它俩长回去呀。”\n\n合照前我来找她借发夹。刚才扎马尾，最后绕一圈，橡皮筋挂住这根分叉的头发，怎么也摘不下来。我额前的头发上个月刚理过，这会儿又要遮眼睛了。一个月能长那么多，补这么条小缝，还不够吗？\n\n“上个月理到哪儿？”\n\n我拿手指在额头上比了比。\n\n她把一截白线穿过黑围裙的扣眼，捏住背面，慢慢往外送。线头越过那颗扣子，一路往下，碰到了她的口袋。\n\n“你看，新出来的那点儿，在哪一头？”\n\n我捏住了扣眼边上的线。\n\n她说，头发也是从靠头皮的那一头长出来的。皮肤里的毛囊能长出头发，露在外面的那一截已经是长好的纤维。手上的小刮痕会慢慢愈合。发梢这两条叉自己长不回一起。这根再长一截，分叉也只会跟着往外走。\n\n我把发梢放回黑围裙上。还真像她那根线头，有点毛。\n\n“剪吗？”\n\n“今天先不剪，照完相再说。借我那个宽发夹吧。”\n\n夹上，摸一摸，不挂手了。松开一摸，还是有点毛。两根小尾巴都在。\n\n朋友来催我，说合照就差我一个。我把夹子扣好，走出去站进最后一排。\n\n朋友挨着我站好，侧过头来，小声说：“你脑袋后面有根头发翘出来了。”\n\n“我知道。”我说，“仔细看，是两个尖儿。”",
+    "explanation": "Hair is produced by follicles in the skin. The exposed shaft consists of keratinised cells. The tip is an older part of the remaining fibre, with more time for contact and friction. A split there cannot heal like living skin.",
+    "explanationZh": "头发由皮肤里的毛囊生成。露在外面的毛干由角化的细胞构成。发梢是这根纤维现存部分里较早形成的一端。它经历过更长时间的接触和摩擦，分叉后没有活皮肤那样的愈合过程。"
   },
   {
     "id": "1012-colour-chemistry",
@@ -28723,29 +28967,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1012",
     "fieldTitle": "Hair and beauty services",
     "fieldTitleZh": "美发与美容服务",
-    "title": "Both Swatches Said Silver Grey",
-    "titleZh": "两束都写了银灰",
-    "summary": "Both swatches say “silver grey.” Under the photograph lamp one looks warmer and the other cooler.",
-    "summaryZh": "两束头发共用一张“银灰”标签，在摄影灯下却一束偏暖，一束偏冷。",
+    "title": "Two Kinds of Silver Grey",
+    "titleZh": "银灰怎么有两个",
+    "summary": "The director sent me for the silver-grey wig. I pulled two samples out of the bag. One warm, one cool. Both silver grey.",
+    "summaryZh": "导演请我去服装间拿银灰色那顶假发。我从样品袋里摸出两束，一冷一暖，两束都叫银灰。",
     "storyParagraphs": [
-      "The community theatre had two wigs with matching swatches and needed one for a poster made to look like an old film still. Jade was matching swatches to a sign marked silver grey. She pulled two different greys out of the same bag. Under the lamp they’d use for the photograph, the one in her left hand looked a little orange while the one in her right was cooler. The bag had one label. “Silver grey.”",
-      "Hannah from the costume room recognised the sample numbers and brought out their earlier photographs. The cooler swatch had started out light. The warmer swatch had been coloured red in the middle before. The earlier treatment and starting colour had both been hidden behind one label.",
-      "Hannah gave Jade two matching sheets of thin grey paper. Jade laid one over a blue card and one over orange. The grey paper hadn’t changed, but the colour showing through it made the sheets look different. Hannah pointed back to the swatches. The orange cast in the hair took more explaining than another sheet of paper. During oxidation, natural hair pigment can lighten, and some permanent colours also form new pigment through oxidation. Earlier colour and the condition of the fibre can affect the result. The pictures and labels weren’t enough to say which change accounted for how much.",
-      "Jade didn’t put the two swatches back in one bag. She made separate tags for starting colour, any earlier colour and how each looked in the light they’d use. At the shoot the director chose the wig that matched the cooler swatch. They kept the warmer wig to try with the next set of costumes."
+      "“The silver-grey one, quick! The lights are up.”",
+      "I reached into the paper bag marked SILVER GREY and pulled out two locks of hair. Each had a number matching one of the two human-hair wigs on the stand.",
+      "Our theatre group was shooting an old-style film poster. The title was printed in silver grey. The director wanted the wig that went with it.",
+      "I held the two samples side by side under the same studio light. A little orange in the one on my left. The other looked cool, like a window on a grey day.",
+      "“Hannah, has somebody put these in the wrong bag?”",
+      "Hannah from wardrobe recognised the numbers and found photos taken before the last colour treatment. The cool one had started out light. The warmer one had once been dyed red through the middle.",
+      "She handed me two identical pieces of thin grey tissue. “Lay them on these posters.”",
+      "Blue sky on one, an orange rooftop on the other. The sky and the roof showed faintly through the tissue. I swapped the pieces over and the cool one turned warm.",
+      "“So with the wigs we’re just seeing the colour underneath?”",
+      "“If only it were that simple.” Hannah laid the old photos beside the samples.",
+      "Natural pigment in hair can lighten through oxidation. In some permanent dyes, oxidation also turns ingredients into new coloured molecules. Earlier treatments can affect the result. From the photos alone neither of us could tell which step accounted for that orange tint.",
+      "Before the shoot we held the two samples against the title. The director picked the cooler wig.",
+      "Back in the wardrobe room I found two paper bags and put a sample in each. Beside each number I wrote the starting shade, previous colour and what I’d seen under the light.",
+      "Hannah came over. I was still writing.",
+      "“What else is there?”",
+      "“Which light.”"
     ],
     "storyParagraphsZh": [
-      "社区戏社的两顶假发都备有对照发束，要从中挑一顶做旧电影海报。杨芝对着银灰色的标题牌找样片，却从同一只纸袋里抽出两束不一样的灰。她把它们举到合影要用的灯前。左手这束有点橙调，右手那束冷一些。袋上只有一张小签：“银灰”。",
-      "服装间的韩姐认出编号，把两束处理前的照片找了出来。冷的那束原本已经是浅色。暖的那束中段，以前染过偏红。原来染过什么和一开始是什么底色，在见到照片前都藏在同一张银灰签下面。",
-      "韩姐拿两张一样的浅灰薄纸，让杨芝一张铺蓝底，一张铺橙底。灰纸没变，底色透过来，颜色就显得不同。韩姐再指回发束。图上的橙调不是贴一层灰纸就能解释完。头发里的天然色素可能在氧化中变浅，某些永久染色产生的新色素也来自氧化反应。先前染过的颜色和纤维状态不同，也会让这两束显出不同。她们眼前只有对照照片和说明，不能从中说是哪一步差了多少。",
-      "杨芝没再把两束塞回同一只袋。她分别写了起始底色、以前染过什么和现在灯下的颜色。开拍时，导演拿起了和冷灰发束配套的那顶假发。另一顶偏暖的先留下，等下一组衣服到齐再试。"
+      "“银灰那顶，快！灯都架好了。”",
+      "我伸手去拿写着“银灰”的纸袋。里面摸出两束样发，一束一个号，分别配着架上两顶真人发做的假发。",
+      "戏社今天拍老电影海报，标题印成了银灰色。导演叫我挑一顶跟标题配得上的。",
+      "我把两束并排放到同一盏拍照灯下。左手这束有点橙，右手那束凉飕飕的，像阴天的窗玻璃。",
+      "“韩姐，这袋子是不是有人装错了？”",
+      "管服装的韩姐认出编号，翻出了上次处理前的照片。凉飕飕那束，本来就浅。偏橙的那束，中间一截以前染过红色。",
+      "她把两张一模一样的浅灰薄纸递给我。“铺在这两张海报上看看。”",
+      "一张海报上印着蓝天，另一张印着橙色的屋顶。我把灰纸盖上去，底下的颜色透出来。换个位置，凉飕飕的那张纸也变暖了。",
+      "“那头发就是把底下的颜色透出来了？”",
+      "“光是这样，倒省事了。”韩姐说。",
+      "她把旧照片和样发排在一起。头发里原有的色素，经过氧化可能变浅。有些永久染发剂里的成分经过氧化，还会生成新的有色分子。发丝以前受过怎样的处理也有影响。眼下只看这两张照片，谁也说不准哪一步让它偏了橙。",
+      "开拍前，我们把两束都贴到标题牌旁，导演挑了偏冷那顶。",
+      "我回到服装间，找出两个纸袋，把两束样发分开装好。起初的底色，以前染过什么，灯下看着什么样，我一一写在编号旁边。",
+      "韩姐走过来，看我还在低头写。",
+      "“又写什么？”",
+      "“哪一盏灯。”"
     ],
     "conceptName": "Colour theory and oxidation",
     "conceptNameZh": "色彩理论与氧化过程",
     "explanationParagraphs": [
-      "Visible hair colour depends on existing pigment, earlier colouring, fibre condition and the light. Oxidation can lighten natural pigment. Some permanent colours also form new colour through oxidation. The same target shade can look different when the starting points differ. The layers of paper only show how what lies underneath affects what we see; colour change in hair also involves actual chemistry."
+      "Visible hair colour depends on existing pigment, earlier colouring, fibre condition and lighting. Oxidation can lighten natural melanin. In some permanent dyes it also helps form new coloured molecules. A shared target shade can yield different results."
     ],
     "explanationParagraphsZh": [
-      "看到的发色会受原有色素、过去染过的颜色、纤维本身的状态和照明影响。氧化可以让天然色素变浅，某些永久染色中新色素的生成也用到氧化。不同底色的两束即使标签上的目标色相同，最后的颜色也可能不同。纸片叠放只演示底色能改变肉眼所见，头发的颜色变化还有实际化学过程。"
+      "发色受原有色素、过去染过的颜色、纤维状态和光线影响。氧化能让天然黑色素变浅。某些永久染发剂里的成分也借氧化等反应形成新的有色分子。同名目标色未必产生一样的结果。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -28756,58 +29024,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先问颜色从哪里来，再用同一盏灯看两束实际是什么样。",
-      "diagramTitle": "两束银灰为什么看起来不同",
+      "intro": "两束都贴着银灰的标签。",
+      "diagramTitle": "看清它们还有哪些不同",
       "diagramSteps": [
-        "用同一束光对照",
-        "找回原先底色",
-        "看看之前染过什么",
-        "区分视觉现象和化学变化",
-        "为两束各保留记录"
+        "底色",
+        "纸片",
+        "发束"
       ],
       "diagramStepNotes": [
-        "样片之一偏暖，另一个偏冷。",
-        "照片显示较冷的一束原本就浅。",
-        "较暖的一束中段以前染过红色。",
-        "灰薄纸能显出底下颜色，真正的发色还涉及原色素变化及新色的形成。",
-        "两束分别写明过去记录和灯下结果。"
+        "冷灰的样发起初较浅，偏暖那束有染红的经历。",
+        "同一张薄纸换了衬底，看到的颜色也变。这个示范只讲底色。",
+        "发色还会经历实际化学变化。比较时要记下起点、已知处理和光线。"
       ],
       "mapping": [
-        "起始底色和旧处理 → 可能改变最终发色的条件。",
-        "同一灯下的真实发束 → 可比的外观观察。"
+        "底色 → 冷灰的样发起初较浅，偏暖那束有染红的经历。",
+        "发束 → 发色还会经历实际化学变化。比较时要记下起点、已知处理和光线。"
       ],
-      "boundary": "同名颜色和照片都不能给出效果保证，纸片也不提供发色变换方法。纤维的旧处理与个体差异需要具体评估。",
-      "reflection": "两个旧表演发束同为灰色标签，原底一个浅、一个暖且较深，在同一灯下仍显示不同。还要查看哪些记录和条件？能凭名称或单张照片保证之后一样吗？"
+      "boundary": "照片与标签不足以确定每种因素的作用或保证结果。纸片演示也不能当作染发方法。",
+      "reflection": "同一束样发在窗边和台上看起来不同，怎样分开考察光线与过去处理的影响？"
     },
     "module": {
-      "intro": "Check what colour was already present, and compare the results under the same light.",
-      "diagramTitle": "Why the two silver greys look different",
+      "intro": "Both labels say silver grey.",
+      "diagramTitle": "What else differs?",
       "diagramSteps": [
-        "Compare under one lamp",
-        "Find the starting colour",
-        "Check earlier colour",
-        "Separate appearance from chemistry",
-        "Keep separate records"
+        "Starting point",
+        "Paper",
+        "Hair"
       ],
       "diagramStepNotes": [
-        "One swatch looks warm while the other looks cooler.",
-        "The earlier photos show the cooler swatch started light.",
-        "The middle of the warmer swatch had been coloured red before.",
-        "The grey paper lets a base colour show through. Hair also changes when old pigment changes or new colour forms.",
-        "Tag each swatch with its own colour history and appearance."
+        "One lock was light. Part of the warmer lock had been dyed red.",
+        "Moving tissue to another background changes its appearance. This illustrates the background alone.",
+        "Chemical changes also matter. Record starting shades, known treatments and lighting."
       ],
       "mapping": [
-        "Starting colour and earlier treatment → Factors that can change the result.",
-        "Both samples under one lamp → A comparable view of appearance."
+        "Starting point → One lock was light. Part of the warmer lock had been dyed red.",
+        "Hair → Chemical changes also matter. Record starting shades, known treatments and lighting."
       ],
-      "boundary": "A shade name or a single picture cannot guarantee a result. The paper comparison does not describe how to colour hair, and individual history and fibre condition still need to be considered.",
-      "reflection": "Two old performance swatches say grey. One started light and the other had a darker, warmer base. They still differ under the same lamp. What records and conditions would you check? Can a name or single picture guarantee a future match?"
+      "boundary": "Photos and labels cannot separate each factor’s effect or guarantee a result. The tissue example offers no colouring procedure.",
+      "reflection": "If one lock looks different by the window and on stage, how could you separate lighting from its treatment history?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The community theatre had two wigs with matching swatches and needed one for a poster made to look like an old film still. Jade was matching swatches to a sign marked silver grey. She pulled two different greys out of the same bag. Under the lamp they’d use for the photograph, the one in her left hand looked a little orange while the one in her right was cooler. The bag had one label. “Silver grey.”\n\nHannah from the costume room recognised the sample numbers and brought out their earlier photographs. The cooler swatch had started out light. The warmer swatch had been coloured red in the middle before. The earlier treatment and starting colour had both been hidden behind one label.\n\nHannah gave Jade two matching sheets of thin grey paper. Jade laid one over a blue card and one over orange. The grey paper hadn’t changed, but the colour showing through it made the sheets look different. Hannah pointed back to the swatches. The orange cast in the hair took more explaining than another sheet of paper. During oxidation, natural hair pigment can lighten, and some permanent colours also form new pigment through oxidation. Earlier colour and the condition of the fibre can affect the result. The pictures and labels weren’t enough to say which change accounted for how much.\n\nJade didn’t put the two swatches back in one bag. She made separate tags for starting colour, any earlier colour and how each looked in the light they’d use. At the shoot the director chose the wig that matched the cooler swatch. They kept the warmer wig to try with the next set of costumes.",
-    "storyBodyZh": "社区戏社的两顶假发都备有对照发束，要从中挑一顶做旧电影海报。杨芝对着银灰色的标题牌找样片，却从同一只纸袋里抽出两束不一样的灰。她把它们举到合影要用的灯前。左手这束有点橙调，右手那束冷一些。袋上只有一张小签：“银灰”。\n\n服装间的韩姐认出编号，把两束处理前的照片找了出来。冷的那束原本已经是浅色。暖的那束中段，以前染过偏红。原来染过什么和一开始是什么底色，在见到照片前都藏在同一张银灰签下面。\n\n韩姐拿两张一样的浅灰薄纸，让杨芝一张铺蓝底，一张铺橙底。灰纸没变，底色透过来，颜色就显得不同。韩姐再指回发束。图上的橙调不是贴一层灰纸就能解释完。头发里的天然色素可能在氧化中变浅，某些永久染色产生的新色素也来自氧化反应。先前染过的颜色和纤维状态不同，也会让这两束显出不同。她们眼前只有对照照片和说明，不能从中说是哪一步差了多少。\n\n杨芝没再把两束塞回同一只袋。她分别写了起始底色、以前染过什么和现在灯下的颜色。开拍时，导演拿起了和冷灰发束配套的那顶假发。另一顶偏暖的先留下，等下一组衣服到齐再试。",
-    "explanation": "Visible hair colour depends on existing pigment, earlier colouring, fibre condition and the light. Oxidation can lighten natural pigment. Some permanent colours also form new colour through oxidation. The same target shade can look different when the starting points differ. The layers of paper only show how what lies underneath affects what we see; colour change in hair also involves actual chemistry.",
-    "explanationZh": "看到的发色会受原有色素、过去染过的颜色、纤维本身的状态和照明影响。氧化可以让天然色素变浅，某些永久染色中新色素的生成也用到氧化。不同底色的两束即使标签上的目标色相同，最后的颜色也可能不同。纸片叠放只演示底色能改变肉眼所见，头发的颜色变化还有实际化学过程。"
+    "storyBody": "“The silver-grey one, quick! The lights are up.”\n\nI reached into the paper bag marked SILVER GREY and pulled out two locks of hair. Each had a number matching one of the two human-hair wigs on the stand.\n\nOur theatre group was shooting an old-style film poster. The title was printed in silver grey. The director wanted the wig that went with it.\n\nI held the two samples side by side under the same studio light. A little orange in the one on my left. The other looked cool, like a window on a grey day.\n\n“Hannah, has somebody put these in the wrong bag?”\n\nHannah from wardrobe recognised the numbers and found photos taken before the last colour treatment. The cool one had started out light. The warmer one had once been dyed red through the middle.\n\nShe handed me two identical pieces of thin grey tissue. “Lay them on these posters.”\n\nBlue sky on one, an orange rooftop on the other. The sky and the roof showed faintly through the tissue. I swapped the pieces over and the cool one turned warm.\n\n“So with the wigs we’re just seeing the colour underneath?”\n\n“If only it were that simple.” Hannah laid the old photos beside the samples.\n\nNatural pigment in hair can lighten through oxidation. In some permanent dyes, oxidation also turns ingredients into new coloured molecules. Earlier treatments can affect the result. From the photos alone neither of us could tell which step accounted for that orange tint.\n\nBefore the shoot we held the two samples against the title. The director picked the cooler wig.\n\nBack in the wardrobe room I found two paper bags and put a sample in each. Beside each number I wrote the starting shade, previous colour and what I’d seen under the light.\n\nHannah came over. I was still writing.\n\n“What else is there?”\n\n“Which light.”",
+    "storyBodyZh": "“银灰那顶，快！灯都架好了。”\n\n我伸手去拿写着“银灰”的纸袋。里面摸出两束样发，一束一个号，分别配着架上两顶真人发做的假发。\n\n戏社今天拍老电影海报，标题印成了银灰色。导演叫我挑一顶跟标题配得上的。\n\n我把两束并排放到同一盏拍照灯下。左手这束有点橙，右手那束凉飕飕的，像阴天的窗玻璃。\n\n“韩姐，这袋子是不是有人装错了？”\n\n管服装的韩姐认出编号，翻出了上次处理前的照片。凉飕飕那束，本来就浅。偏橙的那束，中间一截以前染过红色。\n\n她把两张一模一样的浅灰薄纸递给我。“铺在这两张海报上看看。”\n\n一张海报上印着蓝天，另一张印着橙色的屋顶。我把灰纸盖上去，底下的颜色透出来。换个位置，凉飕飕的那张纸也变暖了。\n\n“那头发就是把底下的颜色透出来了？”\n\n“光是这样，倒省事了。”韩姐说。\n\n她把旧照片和样发排在一起。头发里原有的色素，经过氧化可能变浅。有些永久染发剂里的成分经过氧化，还会生成新的有色分子。发丝以前受过怎样的处理也有影响。眼下只看这两张照片，谁也说不准哪一步让它偏了橙。\n\n开拍前，我们把两束都贴到标题牌旁，导演挑了偏冷那顶。\n\n我回到服装间，找出两个纸袋，把两束样发分开装好。起初的底色，以前染过什么，灯下看着什么样，我一一写在编号旁边。\n\n韩姐走过来，看我还在低头写。\n\n“又写什么？”\n\n“哪一盏灯。”",
+    "explanation": "Visible hair colour depends on existing pigment, earlier colouring, fibre condition and lighting. Oxidation can lighten natural melanin. In some permanent dyes it also helps form new coloured molecules. A shared target shade can yield different results.",
+    "explanationZh": "发色受原有色素、过去染过的颜色、纤维状态和光线影响。氧化能让天然黑色素变浅。某些永久染发剂里的成分也借氧化等反应形成新的有色分子。同名目标色未必产生一样的结果。"
   },
   {
     "id": "1012-ethical-consultation",
@@ -28816,29 +29076,54 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1012",
     "fieldTitle": "Hair and beauty services",
     "fieldTitleZh": "美发与美容服务",
-    "title": "Put Those Photos Away for a Minute",
-    "titleZh": "把那几张照片先收起来",
-    "summary": "Mira came in to smooth a stray eyebrow. A few retouched sample photographs make her look for other things to change.",
-    "summaryZh": "赵敏原来只想梳一下眉尾。看到几张修过的示范照，她不知不觉开始在镜子里数还有哪里不像。",
+    "title": "Could We Clear the Mirror?",
+    "titleZh": "请把镜子空出来",
+    "summary": "I went in to smooth a tuft at the end of one eyebrow. That night, turning my face this way and that, I nearly forgot what I’d gone in for.",
+    "summaryZh": "我只是想让右边眉毛翘起来的那一小撮服帖一点。那天晚上，我却对着手机，把脸往左转了又往右转，差点忘了起初只想梳梳眉毛。",
     "storyParagraphs": [
-      "Before the community orchestra had its photograph taken, Mira asked if someone could help smooth a stray bit of eyebrow. Retouched samples stood by the mirror. The person at the desk mentioned a photo package and added a few possible services to the sheet. Mira caught herself looking in the mirror for all the other ways she didn’t match the pictures.",
-      "Cass glanced at the sheet. She moved the examples to the edge of the table and asked Mira what she’d wanted to see in the group photograph. Mira liked her usual eyebrow shape. She just wanted the end to stay down. Cass put a brow comb in front of her. She could borrow it free, go straight to the photograph without doing anything, or take the sheet away and think about the other options.",
-      "Mira asked whether changing more would make her look like the sample. Cass turned the picture so she could see it, explained it had been retouched and said she couldn’t promise that result. She left Mira’s brows alone. Mira looked in the mirror in ordinary light, borrowed the comb and smoothed down the end herself.",
-      "After the photograph she brought the comb back. Only one thing was left on the sheet. “Borrowed a brow comb.” Before opening the editing tools on her phone, she sent the group picture to the person who always stood next to her at rehearsal."
+      "When our wedding photographs arrived, my favourite was the one by the window. Half my face in the light, half in shadow. Beside me my husband was laughing so hard his eyes were nearly shut.",
+      "Just a little tuft sticking up at the end of my right eyebrow. We had a family dinner on Saturday. I went to the salon downstairs to ask if someone could smooth it down.",
+      "A row of sample photos hung by the mirror. A strip of light ran across the glass. The woman at the desk pointed to a spot on my face and drew a circle on the paper diagram.",
+      "“We could do this too. And here.”",
+      "Facing the mirror, I counted the circles around the eyes on the sheet and matched each one to a spot on my face.",
+      "That night the screen of my phone shone white. I turned my face left and right, scrolled through a dozen pictures and suddenly didn’t want to show anybody a single one.",
+      "Next time I went in, a woman called Cece was there. She slid the paper across to me. Which of these things did I want?",
+      "“I don’t know any more.”",
+      "She moved the sample photos aside. “What did you want before you first came in?”",
+      "I touched the tail of my right eyebrow.",
+      "“There’s a bit that sticks up. I like the shape I’ve got.”",
+      "She said the sample photos had been edited. She couldn’t promise those results. She showed me the price of each item.",
+      "“Everything on the list is optional. No charge to borrow a brow brush. You can leave things as they are too. Take the sheet home if you want time to think.”",
+      "I crossed off the extras, borrowed the brush and smoothed down the one little tuft myself.",
+      "I’d brought the wedding photo in my bag so she could point out anything else that needed changing.",
+      "I propped it by the mirror and turned my face. Half in the light, half in shadow. There I was, just as I’d been by the window.",
+      "“Cece, look. I’m laughing at him. He’s got tears running down his face.”"
     ],
     "storyParagraphsZh": [
-      "给社区乐团拍合照前，赵敏去问能不能把乱掉的眉梢梳整齐一点。化妆台边摆着几张修过的示范照。负责前台的人说今天正好有拍照套餐，顺手在预约纸上加了几项候选。赵敏竟也开始从镜子里数还有哪里不像照片。",
-      "茜茜看了一眼预约纸，把示范照收到桌沿，问她最初想在照片上看起来怎样。赵敏想了想，说她喜欢自己原来那条眉形，只不想格外翘。茜茜把一把眉梳推到她面前，解释单借眉梳不收费，不做任何处理也能按时去拍。纸上其它几项不是必选，赵敏也可以把纸带回去慢慢想。",
-      "赵敏问改完会不会看着像示范照。茜茜把那张图转给她，说它修过，不能拿它来许诺效果。她没有动赵敏的眉毛。赵敏先把镜子拉到普通灯光里看了几眼，随后只借了那把梳子，自己梳了一下翘起来的一端。",
-      "拍完照，她把梳子还给茜茜。预约纸最后只写了一项：“借眉梳”。她没有点开手机上的修图工具，先把合照传给了排练时站她身边的人。"
+      "结婚照送到家那天，我最喜欢的是窗边那张。光只照亮了我半边脸，另外半边留在影子里。我先生站在我旁边，笑得只剩两道眼缝。",
+      "就是右边眉尾翘了一点。周六还有一场家宴，我去楼下问了问，能不能帮我梳顺。",
+      "镜子边上挂着一排示范照，灯光在镜子上划出一道白。接待我的人拿了支笔，指一处，在纸上的脸旁画个圈。",
+      "“这里也能修。还有这儿。”",
+      "我对着镜子，把纸上眼睛周围那几个圈，往自己脸上一一对过去。",
+      "那天晚上，手机屏幕亮得发白。我把脸转向左边，又转向右边，翻了十几张照片，忽然一张也不想给人看了。",
+      "再去的时候，换了个叫茜茜的姑娘。她把纸推到我面前，问哪些是我自己想做的。",
+      "“我也不知道了。”",
+      "她把示范照收到一边。“第一次来以前，您本来想做什么？”",
+      "我摸了摸右边的眉尾。",
+      "“有个地方翘着。眉毛的样子我挺喜欢的。”",
+      "她说，示范照修过，不能照着它许诺效果。她把每项的价钱指给我看。“这些项目都随您自己选。借眉梳免费。什么都不做也行。这张纸您可以带回去慢慢想。”",
+      "我拿过笔，把多出来的几项一一划掉。只借了把梳子，自己梳了一下。",
+      "包里那张结婚照，我本来想拿来给她挑挑还有哪儿要改。",
+      "我把照片靠在镜子旁边，侧过脸。光一半，影子一半，还是那天窗边的我。",
+      "“茜茜，你看，我在笑他呢。他都笑出眼泪来了。”"
     ],
     "conceptName": "Ethical consultation and body image",
     "conceptNameZh": "伦理咨询与身体意象",
     "explanationParagraphs": [
-      "An ethical consultation starts with what the person wants. It describes choices, possible results, limits and costs, and leaves room for a decision they can genuinely make. Cass points out that the sample was edited and cannot promise a matching result. Mira can try one small change, leave things as they are or take more time. The only thing she agrees to is borrowing a comb."
+      "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. Clearing the mirror gives the visitor room to say what she wants."
     ],
     "explanationParagraphsZh": [
-      "伦理咨询先弄清来访者自己要什么，再如实说明可选做法、预期、局限和代价，让决定从本人出发。茜茜指出示范照修过，不能对照承诺同样的脸。她让赵敏可以先试自己愿意的一个小变化，也有不做或晚点再决定的选择。最后接受的只有借用眉梳。"
+      "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。把纸上多出来的圈拿开，也给了她重新说出自己想法的机会。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28849,58 +29134,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先问本人想实现什么，再说明每一项可以选也可以不选。",
-      "diagramTitle": "从照片与套餐回到赵敏的选择",
+      "intro": "她起初想要什么？",
+      "diagramTitle": "镜子边上的三次选择",
       "diagramSteps": [
-        "听最初来做什么",
-        "辨明示范图是什么",
-        "把额外选项分开",
-        "说清可推后或不做",
-        "按本人愿意的范围来"
+        "说明愿望",
+        "听清选项",
+        "自主决定"
       ],
       "diagramStepNotes": [
-        "她想梳顺一端，同时保留原来眉形。",
-        "示范照片修过，不能保证得到同样效果。",
-        "额外候选是套餐的一部分，不能因为出现在纸上就算本人同意。",
-        "茜茜说明借用、现在不做、带回去想这些选择。",
-        "赵敏自己试可去掉的小变化，预约纸只记借眉梳。"
+        "喜欢原来的眉形，想理顺一小撮。",
+        "可以借眉梳，也可以暂时不做，先了解收费和限制。",
+        "划掉额外项目，只做自己愿意的小调整。"
       ],
       "mapping": [
-        "示范照与普通光线的镜子 → 判断效果时应说明图像有什么差别。",
-        "纸上只剩借眉梳 → 选择和同意的实际范围。"
+        "说明愿望 → 喜欢原来的眉形，想理顺一小撮。",
+        "自主决定 → 划掉额外项目，只做自己愿意的小调整。"
       ],
-      "boundary": "美容咨询不对身体意象下诊断，也不承诺完美或用销售压力替当事人下决定。",
-      "reflection": "客人原本只想在照片前把眉尾梳齐，却见滤镜样片和额外套餐。怎样核实本人偏好，把效果如实讲清，并保留先不做或以后决定的选择？"
+      "boundary": "日常美容咨询不能诊断身体意象方面的问题。应避免销售压力、完美承诺和未经同意的操作。",
+      "reflection": "如果她仍然犹豫，怎样给她时间和空间，避免把犹豫当成同意？"
     },
     "module": {
-      "intro": "Find out what the person wants, then make the choices and the option to say no clear.",
-      "diagramTitle": "From the package to Mira’s actual choice",
+      "intro": "What did she come for?",
+      "diagramTitle": "Three choices by the mirror",
       "diagramSteps": [
-        "Listen to the original goal",
-        "Be open about the example",
-        "Separate extra options",
-        "Leave room to decline or wait",
-        "Stay within what the person chose"
+        "Express a wish",
+        "Understand the options",
+        "Choose freely"
       ],
       "diagramStepNotes": [
-        "Mira wants to smooth one end and keep her usual eyebrow shape.",
-        "The photograph was retouched and cannot guarantee a matching result.",
-        "Extra services are suggestions. Being printed on the sheet does not make them agreed.",
-        "Cass says she can borrow, leave things alone or take the sheet away and think.",
-        "Mira tries the small change herself. The sheet records only the borrowed comb."
+        "She likes her brow shape and wants to smooth a tuft.",
+        "Borrow a brush, do nothing today or take time to weigh the prices and limitations.",
+        "She crosses out extras and makes only the small change she wants."
       ],
       "mapping": [
-        "Retouched sample and mirror in ordinary light → Be clear about how pictures and appearance can differ.",
-        "Only the borrowed comb left on the sheet → The actual scope of agreement."
+        "Express a wish → She likes her brow shape and wants to smooth a tuft.",
+        "Choose freely → She crosses out extras and makes only the small change she wants."
       ],
-      "boundary": "A beauty consultation cannot diagnose body image concerns or promise a perfect result. The customer needs room to decline or consider the choices without pressure.",
-      "reflection": "A customer came in to smooth one brow before a photograph and then sees filtered examples and suggestions for a package. How would you find out what they want, explain what results are realistic and leave room for declining or deciding later?"
+      "boundary": "An everyday beauty consultation cannot diagnose body image concerns. Avoid sales pressure, promises of perfection and actions without consent.",
+      "reflection": "If she is unsure, how could the consultant allow time without treating hesitation as agreement?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Before the community orchestra had its photograph taken, Mira asked if someone could help smooth a stray bit of eyebrow. Retouched samples stood by the mirror. The person at the desk mentioned a photo package and added a few possible services to the sheet. Mira caught herself looking in the mirror for all the other ways she didn’t match the pictures.\n\nCass glanced at the sheet. She moved the examples to the edge of the table and asked Mira what she’d wanted to see in the group photograph. Mira liked her usual eyebrow shape. She just wanted the end to stay down. Cass put a brow comb in front of her. She could borrow it free, go straight to the photograph without doing anything, or take the sheet away and think about the other options.\n\nMira asked whether changing more would make her look like the sample. Cass turned the picture so she could see it, explained it had been retouched and said she couldn’t promise that result. She left Mira’s brows alone. Mira looked in the mirror in ordinary light, borrowed the comb and smoothed down the end herself.\n\nAfter the photograph she brought the comb back. Only one thing was left on the sheet. “Borrowed a brow comb.” Before opening the editing tools on her phone, she sent the group picture to the person who always stood next to her at rehearsal.",
-    "storyBodyZh": "给社区乐团拍合照前，赵敏去问能不能把乱掉的眉梢梳整齐一点。化妆台边摆着几张修过的示范照。负责前台的人说今天正好有拍照套餐，顺手在预约纸上加了几项候选。赵敏竟也开始从镜子里数还有哪里不像照片。\n\n茜茜看了一眼预约纸，把示范照收到桌沿，问她最初想在照片上看起来怎样。赵敏想了想，说她喜欢自己原来那条眉形，只不想格外翘。茜茜把一把眉梳推到她面前，解释单借眉梳不收费，不做任何处理也能按时去拍。纸上其它几项不是必选，赵敏也可以把纸带回去慢慢想。\n\n赵敏问改完会不会看着像示范照。茜茜把那张图转给她，说它修过，不能拿它来许诺效果。她没有动赵敏的眉毛。赵敏先把镜子拉到普通灯光里看了几眼，随后只借了那把梳子，自己梳了一下翘起来的一端。\n\n拍完照，她把梳子还给茜茜。预约纸最后只写了一项：“借眉梳”。她没有点开手机上的修图工具，先把合照传给了排练时站她身边的人。",
-    "explanation": "An ethical consultation starts with what the person wants. It describes choices, possible results, limits and costs, and leaves room for a decision they can genuinely make. Cass points out that the sample was edited and cannot promise a matching result. Mira can try one small change, leave things as they are or take more time. The only thing she agrees to is borrowing a comb.",
-    "explanationZh": "伦理咨询先弄清来访者自己要什么，再如实说明可选做法、预期、局限和代价，让决定从本人出发。茜茜指出示范照修过，不能对照承诺同样的脸。她让赵敏可以先试自己愿意的一个小变化，也有不做或晚点再决定的选择。最后接受的只有借用眉梳。"
+    "storyBody": "When our wedding photographs arrived, my favourite was the one by the window. Half my face in the light, half in shadow. Beside me my husband was laughing so hard his eyes were nearly shut.\n\nJust a little tuft sticking up at the end of my right eyebrow. We had a family dinner on Saturday. I went to the salon downstairs to ask if someone could smooth it down.\n\nA row of sample photos hung by the mirror. A strip of light ran across the glass. The woman at the desk pointed to a spot on my face and drew a circle on the paper diagram.\n\n“We could do this too. And here.”\n\nFacing the mirror, I counted the circles around the eyes on the sheet and matched each one to a spot on my face.\n\nThat night the screen of my phone shone white. I turned my face left and right, scrolled through a dozen pictures and suddenly didn’t want to show anybody a single one.\n\nNext time I went in, a woman called Cece was there. She slid the paper across to me. Which of these things did I want?\n\n“I don’t know any more.”\n\nShe moved the sample photos aside. “What did you want before you first came in?”\n\nI touched the tail of my right eyebrow.\n\n“There’s a bit that sticks up. I like the shape I’ve got.”\n\nShe said the sample photos had been edited. She couldn’t promise those results. She showed me the price of each item.\n\n“Everything on the list is optional. No charge to borrow a brow brush. You can leave things as they are too. Take the sheet home if you want time to think.”\n\nI crossed off the extras, borrowed the brush and smoothed down the one little tuft myself.\n\nI’d brought the wedding photo in my bag so she could point out anything else that needed changing.\n\nI propped it by the mirror and turned my face. Half in the light, half in shadow. There I was, just as I’d been by the window.\n\n“Cece, look. I’m laughing at him. He’s got tears running down his face.”",
+    "storyBodyZh": "结婚照送到家那天，我最喜欢的是窗边那张。光只照亮了我半边脸，另外半边留在影子里。我先生站在我旁边，笑得只剩两道眼缝。\n\n就是右边眉尾翘了一点。周六还有一场家宴，我去楼下问了问，能不能帮我梳顺。\n\n镜子边上挂着一排示范照，灯光在镜子上划出一道白。接待我的人拿了支笔，指一处，在纸上的脸旁画个圈。\n\n“这里也能修。还有这儿。”\n\n我对着镜子，把纸上眼睛周围那几个圈，往自己脸上一一对过去。\n\n那天晚上，手机屏幕亮得发白。我把脸转向左边，又转向右边，翻了十几张照片，忽然一张也不想给人看了。\n\n再去的时候，换了个叫茜茜的姑娘。她把纸推到我面前，问哪些是我自己想做的。\n\n“我也不知道了。”\n\n她把示范照收到一边。“第一次来以前，您本来想做什么？”\n\n我摸了摸右边的眉尾。\n\n“有个地方翘着。眉毛的样子我挺喜欢的。”\n\n她说，示范照修过，不能照着它许诺效果。她把每项的价钱指给我看。“这些项目都随您自己选。借眉梳免费。什么都不做也行。这张纸您可以带回去慢慢想。”\n\n我拿过笔，把多出来的几项一一划掉。只借了把梳子，自己梳了一下。\n\n包里那张结婚照，我本来想拿来给她挑挑还有哪儿要改。\n\n我把照片靠在镜子旁边，侧过脸。光一半，影子一半，还是那天窗边的我。\n\n“茜茜，你看，我在笑他呢。他都笑出眼泪来了。”",
+    "explanation": "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. Clearing the mirror gives the visitor room to say what she wants.",
+    "explanationZh": "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。把纸上多出来的圈拿开，也给了她重新说出自己想法的机会。"
   },
   {
     "id": "1013-service-dominant-logic",
@@ -28909,29 +29186,54 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1013",
     "fieldTitle": "Hotel restaurants and catering",
     "fieldTitleZh": "酒店、餐厅与餐饮服务",
-    "title": "The Road Went Under a Teacup",
-    "titleZh": "那条路从茶杯底下过",
-    "summary": "The afternoon-tea stand covers half an old photograph. The school route the sisters want to show their granddaughter stops at the teacups.",
-    "summaryZh": "下午茶的三层架挡住半张旧照片。两姐妹要讲给外孙女听的上学路，就停在茶杯前。",
+    "title": "Can the First Song Wait?",
+    "titleZh": "第一支曲子，能等等吗",
+    "summary": "The first course came back exactly as it had gone out. The violinist was on his second tune and the woman still had both hands tucked between her knees.",
+    "summaryZh": "那天夜里，头盘送出去是什么样，端回来还是什么样。小提琴已经拉到第二首，那位女士两只手还夹在膝盖里。",
     "storyParagraphs": [
-      "“Could we take the cake stand away for a minute?” Libby had just set up afternoon tea. Two sisters by the window pushed an old photo of the station into the middle of the table. Someone in the photo was cycling over a bridge. You could only see one end of it. The younger sister pointed towards the other end and hit a foot of the stand.",
-      "Libby lifted the stand and asked what they wanted to do with the table. The sisters had grown up near the station and moved away separately. Their granddaughter had brought a sketchbook to draw the route they took to school. The younger sister remembered the shop signs. The older knew which way the photos had been taken. There wasn’t room to lay them out, and each sister was telling a different part of the story across the teacups. The girl’s first line stopped at the bridge.",
-      "Libby checked that nobody had booked the next table and pushed it up to theirs. She moved the lamp away from the menu and put the tea at one end. That let them lay the photos out from the station to the school. It meant one fewer table for people coming in. She left the tea and cakes where the family could reach them, and asked her colleague to wait for a pause before bringing more hot tea.",
-      "The older sister held down the album. The bridge hadn’t been as high as that, she said. The younger one turned the photo halfway around and pointed out the shop where they bought paper after school. Their granddaughter drew a line through the space they made. Her pencil went past the bottom of her cup. “Did you go this way when it rained too?”"
+      "That rainy evening water ran off the hems of their coats onto the floor. I’d barely hung them up when the violinist started his first tune beside their table.",
+      "Our dinner for two began with a cold plate. The chef had carved two fine slices of pear into little boats and nestled them together.",
+      "When I took the plate back to the kitchen the boats were still side by side.",
+      "“They didn’t want it?”",
+      "I was puzzled too. The woman said her hands were frozen. She’d been warming them between her knees since she sat down. Her husband kept checking his watch. Finally he asked for the bill.",
+      "“The sitter could only stay with the kids for two hours. We’ve spent most of that getting here.”",
+      "They were waiting for their car by the door. When the chef heard her hands were still cold he asked if they’d like something hot while they waited. They nodded and he brought two bowls of soup.",
+      "The woman put both hands round her bowl. “If only we’d had this as we came in.”",
+      "Two spoonfuls and their car was there.",
+      "In autumn the rain came back. A different couple arrived soaked. I brought dry towels and almost signalled to the kitchen. I lowered my hand.",
+      "“What would you like first?”",
+      "“Just somewhere warm to sit for a bit. We’ve still got so much to talk about.”",
+      "They chose a little table by the radiator at the window. Would they like the violinist to come over now? Both shook their heads.",
+      "I moved the cutlery aside to make room for a pair of elbows. He drew his chair closer. She leaned in.",
+      "“Where had we got to when we ran under the bridge?”",
+      "They ordered soup. Steam misted the window. Across the room the violinist caught my eye. I shook my head too.",
+      "He went to another table first. For these two, the first song could wait till the end of the story."
     ],
     "storyParagraphsZh": [
-      "“三层架能先拿开吗？”林茹刚摆好下午茶。坐窗边的两姐妹把一张旧车站的照片推到桌中央。照片里有人骑车过桥，桥头只看得见半边。妹妹指着另一边，手指撞上了架子的一只脚。",
-      "林茹把架子端起来，问他们今天准备怎么用这张桌。两姐妹小时候住在车站旁，后来分头搬走。外孙女带了本画图纸，想画她们走过的上学路。妹妹认得各家招牌，姐姐分得清照片里的拍摄方向。照片一张挨一张摆不开，两人隔着茶杯又各说各的，孩子的第一条线才画到桥边。",
-      "林茹问过隔壁的空桌没人预约，把它跟这一桌并上。她把灯从餐牌边移过来，又把茶集中在一头，好让照片从火车站排到学校。这下短时间内少了一张能接新客的桌。她把茶和点心留在他们够得着的地方，请同事等他们想停下来，再把热茶续上。",
-      "姐姐压住相册，说桥不用画那么高。妹妹把照片转了半圈，指给孩子看，桥头有家店，放学总去买纸。外孙女沿她们空出来的地方画出一条线，手经过自己茶杯底下。“那遇见下雨，也走这边？”"
+      "下雨那晚，客人一进门，衣角上的水就顺着衣架往下淌。我刚给他们挂好外套，小提琴手已经在他们桌旁拉起了第一支曲子。",
+      "餐厅的双人晚餐，第一道是冷盘。厨师特地把两片薄薄的梨削成了小船，靠在一起。",
+      "端回厨房的时候，两只小船还挨得好好的。",
+      "“客人不要了？”",
+      "我也纳闷。那位女士说手冻僵了。坐下以后，两只手就一直夹在膝盖里。她先生看了好几次表，最后叫我拿账单来。",
+      "“保姆只能替我们看两个钟头孩子。这么点时间，路上就耗了大半。”",
+      "两人在门口等车。厨师听说她手还冷，问他们要不要趁等车喝口热的。两人点头，他就端了两碗热汤到门口。女士用两只手捧住碗，说：“刚到的时候要是有这个就好了。”",
+      "她喝了两口，车已经到了。",
+      "入秋，又一场雨。门边又来了一对浑身湿透的客人。我先递上干毛巾，伸手刚想给厨房打个手势，又把手收了回来。",
+      "“二位想先来点什么？”",
+      "“暖和的地方，能坐一会儿就好。我们还有一肚子话没说完。”",
+      "他们自己挑了窗边一张靠暖气的小桌。我问要不要现在请琴手过去，他们一起摇头。",
+      "我把餐具挪开些，给两只胳膊肘腾地方。先生把椅子往前挪了挪。女士挨近了，接着说：“刚才跑到桥下，讲到哪儿了？”",
+      "他们点了热汤。热气在窗玻璃上蒙起一层薄雾。",
+      "琴手隔着半个屋子看我。我也摇了摇头。",
+      "他先去了另一桌。这一桌的第一支曲子，得等他们把这段话说完。"
     ],
     "conceptName": "Service-dominant logic",
     "conceptNameZh": "服务主导逻辑",
     "explanationParagraphs": [
-      "Service-dominant logic asks how value comes about in a particular situation. The restaurant can offer cakes, tables, light and the judgment of its staff. The family brings a purpose, photographs, memories and a way to draw them together. The visit becomes valuable for that family through what they are able to do with all of these resources."
+      "Service-dominant logic looks at value in use. The restaurant contributes food, warm seats and a musician. Guests bring their own time limits, circumstances and intentions. How those resources come together shapes what the meal means to them."
     ],
     "explanationParagraphsZh": [
-      "服务主导逻辑把价值放到具体的使用情境里看。餐厅能提供点心、桌子、灯和服务人员的判断；客人带着自己的目的、旧照片、记忆和画画的办法来。几样东西一起用上，才办成这次聚会最在意的事。餐厅能提供产生价值的条件，具体价值由人怎样使用这些条件而形成。"
+      "服务主导逻辑把价值放到具体的使用情境里理解。餐厅有菜品、暖和的座位和乐手，客人带来自己的时间安排、心情和打算。两边一起用好这些条件，才知道这顿饭对客人有什么用。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -28942,60 +29244,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先问人来到这里想办成哪件事，看看各自能带来什么。",
-      "diagramTitle": "一桌下午茶怎样让一条老路画出来",
+      "intro": "同一场雨，客人想先做什么？",
+      "diagramTitle": "先听听客人的安排",
       "diagramSteps": [
-        "看到按现成布置做不成的事",
-        "问顾客要用这次相聚做什么",
-        "认清两边各有的东西",
-        "商量怎么一起用",
-        "从实际使用看结果"
+        "第一桌",
+        "再问一回",
+        "一起安排"
       ],
       "diagramStepNotes": [
-        "三层架和茶杯使照片排不开，孩子的第一条线停在桥边。",
-        "两姐妹想让外孙女画出自己小时候走的路。",
-        "家人有照片和不同记忆，餐厅有桌、灯、茶和能安排时间的人。",
-        "腾出平面给照片，茶放到一边，等家人在讲述中停下来再添茶。",
-        "两姐妹的线索拼起来，外孙女把桥边没接上的路画了过去。"
+        "留给两个人的时间快用完了。冷盘和琴声没帮上忙，汤来得太晚。",
+        "另一对想找个暖和的地方把话说完，自己选了座位。",
+        "餐厅挪出空间、错开琴声，客人决定什么时候点汤。"
       ],
       "mapping": [
-        "茶桌、灯与添茶安排 → 餐厅贡献的资源与技能。",
-        "老照片、记忆和速写本 → 家人在情境里带来的资源。",
-        "一起画出上学路 → 在使用中产生的具体价值。"
+        "第一桌 → 留给两个人的时间快用完了。冷盘和琴声没帮上忙，汤来得太晚。",
+        "一起安排 → 餐厅挪出空间、错开琴声，客人决定什么时候点汤。"
       ],
-      "boundary": "一桌客人体验到的价值取决于他们的目的和所处情境，无法直接替别的顾客判断。空间、人员与时间仍有限，和顾客一起调整也要照顾其他人的预约、服务与基本要求。",
-      "reflection": "一个家庭想在旅馆休息厅给过生日的人录一段老邻居讲的话。只订到一张桌后，家庭和负责休息厅的人各能带来什么？哪两件事需要一起决定？"
+      "boundary": "不同客人未必看重同样的事。调整要顾及其他预约，以及时间、人手和场地的限制。",
+      "reflection": "如果客人最期待那首曲子，却只剩十分钟，餐厅还要问清哪些情况？"
     },
     "module": {
-      "intro": "Find out what someone has come to do and what each person brings to it.",
-      "diagramTitle": "How afternoon tea made room for an old route",
+      "intro": "After the rain, what should come first?",
+      "diagramTitle": "Listen before arranging the evening",
       "diagramSteps": [
-        "Notice what the standard arrangement blocks",
-        "Ask what the guests want to do together",
-        "See what each party can contribute",
-        "Work out how to use those resources together",
-        "Look at what the guests can now do"
+        "First table",
+        "Ask again",
+        "Arrange together"
       ],
       "diagramStepNotes": [
-        "The stand and cups leave no room to lay out the photos. The sketch stops at the bridge.",
-        "The sisters want their granddaughter to draw the route they took to school.",
-        "The family has photographs and different memories. The restaurant has tables, light, tea and staff who can time the service.",
-        "Move the tea to one end, make room for the album and refill the pot at a pause.",
-        "Their two accounts come together and the granddaughter draws the road beyond the bridge."
+        "Time together is running out. The cold plate and music miss the need. Soup comes too late.",
+        "The next couple want warmth and time to finish talking. They choose their table.",
+        "Staff make space and delay the music. The couple decide when to order soup."
       ],
       "mapping": [
-        "Tables, lamp and timing the tea → Resources and skills the restaurant provides.",
-        "Photographs, memories and the sketchbook → Resources the family brings.",
-        "Drawing the school route together → Value that comes from the actual use."
+        "First table → Time together is running out. The cold plate and music miss the need. Soup comes too late.",
+        "Arrange together → Staff make space and delay the music. The couple decide when to order soup."
       ],
-      "boundary": "What this family values depends on their purpose and situation. Another table may need something different. Space, staff and time remain limited, and changes still have to fit the needs and existing bookings of other guests.",
-      "reflection": "A family wants to record an old neighbour’s story for someone’s birthday in a hotel lounge. Once they have a table, what can the family and the lounge staff each contribute? What would they need to decide together?"
+      "boundary": "Guests value different things. Changes also have to respect other bookings, time, staffing and space.",
+      "reflection": "If guests have ten minutes left and came especially for a song, what else might the staff ask?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“Could we take the cake stand away for a minute?” Libby had just set up afternoon tea. Two sisters by the window pushed an old photo of the station into the middle of the table. Someone in the photo was cycling over a bridge. You could only see one end of it. The younger sister pointed towards the other end and hit a foot of the stand.\n\nLibby lifted the stand and asked what they wanted to do with the table. The sisters had grown up near the station and moved away separately. Their granddaughter had brought a sketchbook to draw the route they took to school. The younger sister remembered the shop signs. The older knew which way the photos had been taken. There wasn’t room to lay them out, and each sister was telling a different part of the story across the teacups. The girl’s first line stopped at the bridge.\n\nLibby checked that nobody had booked the next table and pushed it up to theirs. She moved the lamp away from the menu and put the tea at one end. That let them lay the photos out from the station to the school. It meant one fewer table for people coming in. She left the tea and cakes where the family could reach them, and asked her colleague to wait for a pause before bringing more hot tea.\n\nThe older sister held down the album. The bridge hadn’t been as high as that, she said. The younger one turned the photo halfway around and pointed out the shop where they bought paper after school. Their granddaughter drew a line through the space they made. Her pencil went past the bottom of her cup. “Did you go this way when it rained too?”",
-    "storyBodyZh": "“三层架能先拿开吗？”林茹刚摆好下午茶。坐窗边的两姐妹把一张旧车站的照片推到桌中央。照片里有人骑车过桥，桥头只看得见半边。妹妹指着另一边，手指撞上了架子的一只脚。\n\n林茹把架子端起来，问他们今天准备怎么用这张桌。两姐妹小时候住在车站旁，后来分头搬走。外孙女带了本画图纸，想画她们走过的上学路。妹妹认得各家招牌，姐姐分得清照片里的拍摄方向。照片一张挨一张摆不开，两人隔着茶杯又各说各的，孩子的第一条线才画到桥边。\n\n林茹问过隔壁的空桌没人预约，把它跟这一桌并上。她把灯从餐牌边移过来，又把茶集中在一头，好让照片从火车站排到学校。这下短时间内少了一张能接新客的桌。她把茶和点心留在他们够得着的地方，请同事等他们想停下来，再把热茶续上。\n\n姐姐压住相册，说桥不用画那么高。妹妹把照片转了半圈，指给孩子看，桥头有家店，放学总去买纸。外孙女沿她们空出来的地方画出一条线，手经过自己茶杯底下。“那遇见下雨，也走这边？”",
-    "explanation": "Service-dominant logic asks how value comes about in a particular situation. The restaurant can offer cakes, tables, light and the judgment of its staff. The family brings a purpose, photographs, memories and a way to draw them together. The visit becomes valuable for that family through what they are able to do with all of these resources.",
-    "explanationZh": "服务主导逻辑把价值放到具体的使用情境里看。餐厅能提供点心、桌子、灯和服务人员的判断；客人带着自己的目的、旧照片、记忆和画画的办法来。几样东西一起用上，才办成这次聚会最在意的事。餐厅能提供产生价值的条件，具体价值由人怎样使用这些条件而形成。"
+    "storyBody": "That rainy evening water ran off the hems of their coats onto the floor. I’d barely hung them up when the violinist started his first tune beside their table.\n\nOur dinner for two began with a cold plate. The chef had carved two fine slices of pear into little boats and nestled them together.\n\nWhen I took the plate back to the kitchen the boats were still side by side.\n\n“They didn’t want it?”\n\nI was puzzled too. The woman said her hands were frozen. She’d been warming them between her knees since she sat down. Her husband kept checking his watch. Finally he asked for the bill.\n\n“The sitter could only stay with the kids for two hours. We’ve spent most of that getting here.”\n\nThey were waiting for their car by the door. When the chef heard her hands were still cold he asked if they’d like something hot while they waited. They nodded and he brought two bowls of soup.\n\nThe woman put both hands round her bowl. “If only we’d had this as we came in.”\n\nTwo spoonfuls and their car was there.\n\nIn autumn the rain came back. A different couple arrived soaked. I brought dry towels and almost signalled to the kitchen. I lowered my hand.\n\n“What would you like first?”\n\n“Just somewhere warm to sit for a bit. We’ve still got so much to talk about.”\n\nThey chose a little table by the radiator at the window. Would they like the violinist to come over now? Both shook their heads.\n\nI moved the cutlery aside to make room for a pair of elbows. He drew his chair closer. She leaned in.\n\n“Where had we got to when we ran under the bridge?”\n\nThey ordered soup. Steam misted the window. Across the room the violinist caught my eye. I shook my head too.\n\nHe went to another table first. For these two, the first song could wait till the end of the story.",
+    "storyBodyZh": "下雨那晚，客人一进门，衣角上的水就顺着衣架往下淌。我刚给他们挂好外套，小提琴手已经在他们桌旁拉起了第一支曲子。\n\n餐厅的双人晚餐，第一道是冷盘。厨师特地把两片薄薄的梨削成了小船，靠在一起。\n\n端回厨房的时候，两只小船还挨得好好的。\n\n“客人不要了？”\n\n我也纳闷。那位女士说手冻僵了。坐下以后，两只手就一直夹在膝盖里。她先生看了好几次表，最后叫我拿账单来。\n\n“保姆只能替我们看两个钟头孩子。这么点时间，路上就耗了大半。”\n\n两人在门口等车。厨师听说她手还冷，问他们要不要趁等车喝口热的。两人点头，他就端了两碗热汤到门口。女士用两只手捧住碗，说：“刚到的时候要是有这个就好了。”\n\n她喝了两口，车已经到了。\n\n入秋，又一场雨。门边又来了一对浑身湿透的客人。我先递上干毛巾，伸手刚想给厨房打个手势，又把手收了回来。\n\n“二位想先来点什么？”\n\n“暖和的地方，能坐一会儿就好。我们还有一肚子话没说完。”\n\n他们自己挑了窗边一张靠暖气的小桌。我问要不要现在请琴手过去，他们一起摇头。\n\n我把餐具挪开些，给两只胳膊肘腾地方。先生把椅子往前挪了挪。女士挨近了，接着说：“刚才跑到桥下，讲到哪儿了？”\n\n他们点了热汤。热气在窗玻璃上蒙起一层薄雾。\n\n琴手隔着半个屋子看我。我也摇了摇头。\n\n他先去了另一桌。这一桌的第一支曲子，得等他们把这段话说完。",
+    "explanation": "Service-dominant logic looks at value in use. The restaurant contributes food, warm seats and a musician. Guests bring their own time limits, circumstances and intentions. How those resources come together shapes what the meal means to them.",
+    "explanationZh": "服务主导逻辑把价值放到具体的使用情境里理解。餐厅有菜品、暖和的座位和乐手，客人带来自己的时间安排、心情和打算。两边一起用好这些条件，才知道这顿饭对客人有什么用。"
   },
   {
     "id": "1013-service-recovery-paradox",
@@ -29004,29 +29296,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1013",
     "fieldTitle": "Hotel restaurants and catering",
     "fieldTitleZh": "酒店、餐厅与餐饮服务",
-    "title": "The Scarf Missing from the Bag",
-    "titleZh": "衣袋里少了条围巾",
-    "summary": "Helen needs her own scarf back before the show. She rates the recovery above her last trouble-free collection. The manager adds a check anyway.",
-    "summaryZh": "陈茵拿错的围巾要赶在演出前找回来。那次取件的满意分比上回顺利拿件还高，经理却仍补了一道核对。",
+    "title": "Five Stars on a Five-Minute Promise",
+    "titleZh": "围巾拿错那天，我给了五分",
+    "summary": "Last time it took less than a minute to collect my things. I gave the hotel four out of five. Today the manager handed me a mustard-yellow scarf.",
+    "summaryZh": "上次从这家旅馆取衣物，前后不到一分钟，我给了四分。今天，经理拿了一条土黄色的围巾给我。",
     "storyParagraphs": [
-      "The bag looked like hers. The mustard-coloured scarf inside wasn’t. Helen put the bag back on the hotel desk just as her phone reminded her it was nearly time to leave. She’d stayed with the band here more than once. Usually she left what she needed for the show at the desk and collected it on her way out. Tonight was the first performance, and she wanted the blue scarf she’d knitted herself.",
-      "The duty manager set the bag to one side. “I’m sorry. We gave you the wrong one. What’s the latest you can get yours?” He offered to send it to the theatre if they found it. Helen couldn’t step out of rehearsal to collect it. She’d rather wait ten minutes. He noted her claim number, asked a colleague to look through the rack and promised an update in five minutes.",
-      "Five minutes later he came back with news. The visible digits on another bag looked much the same, but the last one was different. The bags had been put in each other’s slots. When a colleague brought out the blue scarf, Helen checked the full number with her and wrapped it around her neck in front of the mirror. Last time her collection went smoothly and she gave it four out of five on the feedback card. This time she marked five on the same line. “I could wait because I knew someone was looking for it and when I’d hear from you.”",
-      "The next morning a colleague asked if they should keep the card to show new staff. The manager said yes and asked her to add who would check the full numbers before handing over bags. Two people had to stop what they were doing to find the scarf. They still needed to keep bags from going into the wrong slots."
+      "“Mine’s blue.”",
+      "I laid the bag back on the hotel counter. My phone lit up with a reminder from the tour manager. The orchestra bus was leaving in ten minutes.",
+      "We’d stayed here several times. Tonight was our first performance of the season. I’d knitted myself a blue scarf and counted the stitches three times before casting off. I barely dared handle the yellow one in case I marked somebody else’s scarf.",
+      "The manager took the bag. “I’m sorry. We gave you the wrong one. When do you need it by?”",
+      "He offered to have mine delivered to the theatre when they found it. I couldn’t come out in the middle of rehearsal. I’d wait here ten minutes.",
+      "“Five minutes. I’ll be back to tell you how we’re doing.”",
+      "He copied down my ticket number and sent a colleague to check the shelves.",
+      "First minute, I looked at my phone four times. Third minute, the tour manager waved from behind the bus window. Fifth minute, the hotel manager was back. Empty-handed.",
+      "“Two bags in each other’s slots. The tags had folded over at the last digit. That’s the only digit that’s different. We’ve put the yellow scarf back. My colleague’s bringing yours.”",
+      "I put my phone away and signalled to the bus. Almost there.",
+      "When my scarf arrived we checked the whole number together. I wound it twice round my neck in front of the mirror, felt for the extra little knot at the edge and made the bus with a minute to spare.",
+      "Back at the hotel that night I scanned the card to rate the collection service. Out of five. Last time I’d walked in, picked up my things and left. Four.",
+      "This time I tapped five and added a line. “Five minutes on the dot. My scarf wasn’t back yet. The person who’d promised to come back was.”",
+      "Next day the woman at the desk recognised me. “The manager wants to show new staff your rating,” she said.",
+      "She turned a bag round so I could see the whole tag.",
+      "“And he wants every one of us to read to the end and double-check that last digit.”"
     ],
     "storyParagraphsZh": [
-      "衣袋看着一个样，里面却是土黄色的围巾。陈茵把袋子放回旅馆前台，手机正跳出出发提醒。她和乐团住过这儿几次，平时把稍后要穿的衣物放前台，回来拿了就走。今晚第一场演出，她想用那条亲手织的蓝围巾。",
-      "值班经理把收到的袋子放到一边。“抱歉，我们交错了。你最晚几点要拿到？”他提议找到后可以送到剧场，陈茵说排练中没法出来接，宁可等十分钟。他记下陈茵手里的领取号，叫同事去看保管架，又约好五分钟过来告诉她进展。",
-      "五分钟后，值班经理回来报了消息。另一只衣袋露在外面的几位数字很像，后面一位不同，两只放串了格子。陈茵等到同事拿来蓝围巾，先和她核过完整号码，再自己对着镜子围好。上一次住这儿，她在同一个取件满意栏给了四分，这回在前台留了五分。“以前顺顺当当的。今天我等得住，因为知道有人在管、几点来跟我说。”",
-      "早班同事看了分数，问要不要保留这张表给新员工看。经理说好，又请她把实际交件前谁核号码写到后面。前台从打电话到找件耽误了两个人，空架那一格仍得想办法少放错。"
+      "“我那条是蓝的。”",
+      "我把衣袋搁回前台。手机跳出一条发车提醒，乐团的车还有十分钟就走了。",
+      "乐团在这家旅馆住过好几次了。今晚是这一季的首演。我给自己织了条蓝围巾，收针的时候还数了三遍。这条土黄色的，别说戴，拿在手里我都怕把人家的弄脏了。",
+      "经理把袋子接过去。“对不起，我们拿错了。您最晚几点要？”",
+      "他提议找到就给我送到剧场。我说排练中间出不来，想在这里等十分钟。",
+      "“好。五分钟，我回来告诉您找得怎么样。”",
+      "他抄走我手里的领取号，叫了一位同事去看保管架。",
+      "头一分钟，我把手机看了四回。第三分钟，领队在车里隔着玻璃朝我招手。第五分钟，经理回来了，手上空空的。",
+      "“两个袋子放串了格子。号牌最后一位折进去了，两个号偏偏只差这一位。黄围巾已经放回去了，我同事正拿您的过来。”",
+      "我把手机收回口袋，隔着玻璃冲领队比了个“马上就来”。",
+      "围巾拿来，我们把号码从头到尾对了一遍。我对着穿衣镜把围巾绕了两圈，摸到边上那颗多出来的小线结，跑上车。还剩一分钟。",
+      "晚上回到旅馆，我扫了取件满意度那张小卡。满分五分。上次我拿了就走，顺顺当当，给了四分。",
+      "这回我点了五。在下面写了句，“五分钟一到，东西还没拿回来，答应我的人先回来了。”",
+      "第二天，前台那位同事认出我，笑着说：“经理让我们把您那张评分留给新同事看。”",
+      "她把一只衣袋转了个面，号码条全露出来了。",
+      "“还让我们从头对到尾，多看一眼最后那个数。”"
     ],
     "conceptName": "Service recovery paradox",
     "conceptNameZh": "服务补救悖论",
     "explanationParagraphs": [
-      "The service recovery paradox describes cases where satisfaction after a well-handled failure exceeds satisfaction after service without a failure. Helen had a choice and knew when she would get an update, and her own scarf came back in time. Her rating supplies one example. It does not wipe away the work or waiting, and other failures and guests can turn out differently."
+      "The service recovery paradox occurs when satisfaction after a well-handled failure exceeds satisfaction with smooth service. The manager acknowledges the mistake, offers a choice and returns with news at the promised time. The scarf arrives in time. The customer especially remembers the update."
     ],
     "explanationParagraphsZh": [
-      "服务补救悖论指某些情况下，服务失误后获妥当补救的顾客，满意度反而比服务顺利完成时更高。陈茵先得到承认和选择，又按约听到进展，取件仍赶得及。这张评分是一次对照的例子。它没有抹掉等候和寻找的成本，也不能代表不同失误或其他客人的反应。"
+      "服务补救悖论指某些顾客在服务失误得到妥善补救后，满意度反而比一切顺利时更高。经理承认错误，给出选择，约好五分钟就回来说明进度。围巾及时找回，客人尤其记住了那次准时的回话。"
     ],
     "mode": "case-fable",
     "status": "approved",
@@ -29037,60 +29353,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "比较的是补救后的满意度和顺利完成时的满意度。",
-      "diagramTitle": "为何这次拿错了，评分却更高",
+      "intro": "看同一位客人的同一项评分。",
+      "diagramTitle": "五分钟的约定",
       "diagramSteps": [
-        "确认失误和顾客眼下的目标",
-        "认领责任并明确沟通时间",
-        "按时回来并交还正确物件",
-        "对照同一评价项目",
-        "把补救和预防都留在流程里"
+        "上一次",
+        "这一次",
+        "再次评分"
       ],
       "diagramStepNotes": [
-        "交出的围巾不对，陈茵得赶在演出前拿到自己的。",
-        "值班经理道歉、询问最晚时限，给她能选择的处理方式。",
-        "五分钟后有进展，最终对上完整号码。",
-        "此前顺利取件是四分，这次补救后是五分。",
-        "查找占了两人的时间，下一回仍要在交件前核对号码。"
+        "取件顺利，五分里给了四分。",
+        "拿错围巾，补救及时，顾客赶上了车。",
+        "同一取件满意栏，这次五分。前台还得改进核号。"
       ],
       "mapping": [
-        "此前四分 → 未出现取件失误的比较。",
-        "找到物件并及时沟通 → 对这次失误的补救。",
-        "同一项五分 → 这个顾客的较高满意度，不是长期承诺。"
+        "上一次 → 取件顺利，五分里给了四分。",
+        "再次评分 → 同一取件满意栏，这次五分。前台还得改进核号。"
       ],
-      "boundary": "这两次是同一顾客的虚构记录，无法排除其他情境影响。对失误更严重或损失无法追回的情况，补救未必能把满意度拉回原水平；较高满意度也不能推出复购或口碑一定提高。",
-      "reflection": "一家会议中心送来的白板迟了十分钟，工作人员迅速补上并一直告知进展，还有一组客人因为设备没到错过了不能延长的时段。哪些结果可以比较，怎样才知道是否出现补救悖论？"
+      "boundary": "两次虚构记录无法排除其他影响。严重或不可挽回的失误可能无法补救。高分也不证明一定会再来或推荐。",
+      "reflection": "若围巾找到时车已开走，同样的五分钟回话还能说明什么，不能说明什么？"
     },
     "module": {
-      "intro": "Compare satisfaction after the recovery with satisfaction after service that went smoothly.",
-      "diagramTitle": "Why a mistaken handover gets a higher rating",
+      "intro": "Compare one guest’s ratings of the same service.",
+      "diagramTitle": "A five-minute promise",
       "diagramSteps": [
-        "Identify the mistake and the immediate goal",
-        "Take responsibility and agree on an update",
-        "Return with news and fix the handover",
-        "Compare the same rating",
-        "Learn from the recovery and fix the source"
+        "Earlier stay",
+        "This stay",
+        "New rating"
       ],
       "diagramStepNotes": [
-        "The scarf is wrong and Helen needs her own before the show.",
-        "The manager apologises, checks her deadline and offers workable options.",
-        "He updates her at five minutes and the team checks the full number before handing back the scarf.",
-        "The earlier collection was trouble-free and rated four. After this recovery Helen gives it five.",
-        "Finding the scarf took two people. Add a check before the next handover."
+        "Routine collection earns four out of five.",
+        "The wrong scarf is handed over. Timely recovery lets the guest catch the bus.",
+        "Five for collection this time. The desk still needs better number checks."
       ],
       "mapping": [
-        "Earlier four → A comparison with service without a failure.",
-        "Update and return of the scarf → Recovery from the actual failure.",
-        "Five on the same line → A higher satisfaction rating from this guest."
+        "Earlier stay → Routine collection earns four out of five.",
+        "New rating → Five for collection this time. The desk still needs better number checks."
       ],
-      "boundary": "These are fictional ratings from two visits by one guest. Other things may differ between the visits. A serious or irreversible failure may leave satisfaction below the normal level, and greater reported satisfaction does not establish a change in loyalty or recommendations.",
-      "reflection": "A meeting centre delivers a whiteboard ten minutes late, then fixes the problem and keeps the organiser informed. Another group misses part of a session it cannot extend. What could you compare to find out whether either recovery led to the paradox?"
+      "boundary": "Two fictional ratings cannot rule out other influences. Severe or irreversible losses may resist recovery. High satisfaction cannot establish repeat business or recommendations.",
+      "reflection": "If the bus had left, what would the timely update still tell us, and what would remain unknown?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The bag looked like hers. The mustard-coloured scarf inside wasn’t. Helen put the bag back on the hotel desk just as her phone reminded her it was nearly time to leave. She’d stayed with the band here more than once. Usually she left what she needed for the show at the desk and collected it on her way out. Tonight was the first performance, and she wanted the blue scarf she’d knitted herself.\n\nThe duty manager set the bag to one side. “I’m sorry. We gave you the wrong one. What’s the latest you can get yours?” He offered to send it to the theatre if they found it. Helen couldn’t step out of rehearsal to collect it. She’d rather wait ten minutes. He noted her claim number, asked a colleague to look through the rack and promised an update in five minutes.\n\nFive minutes later he came back with news. The visible digits on another bag looked much the same, but the last one was different. The bags had been put in each other’s slots. When a colleague brought out the blue scarf, Helen checked the full number with her and wrapped it around her neck in front of the mirror. Last time her collection went smoothly and she gave it four out of five on the feedback card. This time she marked five on the same line. “I could wait because I knew someone was looking for it and when I’d hear from you.”\n\nThe next morning a colleague asked if they should keep the card to show new staff. The manager said yes and asked her to add who would check the full numbers before handing over bags. Two people had to stop what they were doing to find the scarf. They still needed to keep bags from going into the wrong slots.",
-    "storyBodyZh": "衣袋看着一个样，里面却是土黄色的围巾。陈茵把袋子放回旅馆前台，手机正跳出出发提醒。她和乐团住过这儿几次，平时把稍后要穿的衣物放前台，回来拿了就走。今晚第一场演出，她想用那条亲手织的蓝围巾。\n\n值班经理把收到的袋子放到一边。“抱歉，我们交错了。你最晚几点要拿到？”他提议找到后可以送到剧场，陈茵说排练中没法出来接，宁可等十分钟。他记下陈茵手里的领取号，叫同事去看保管架，又约好五分钟过来告诉她进展。\n\n五分钟后，值班经理回来报了消息。另一只衣袋露在外面的几位数字很像，后面一位不同，两只放串了格子。陈茵等到同事拿来蓝围巾，先和她核过完整号码，再自己对着镜子围好。上一次住这儿，她在同一个取件满意栏给了四分，这回在前台留了五分。“以前顺顺当当的。今天我等得住，因为知道有人在管、几点来跟我说。”\n\n早班同事看了分数，问要不要保留这张表给新员工看。经理说好，又请她把实际交件前谁核号码写到后面。前台从打电话到找件耽误了两个人，空架那一格仍得想办法少放错。",
-    "explanation": "The service recovery paradox describes cases where satisfaction after a well-handled failure exceeds satisfaction after service without a failure. Helen had a choice and knew when she would get an update, and her own scarf came back in time. Her rating supplies one example. It does not wipe away the work or waiting, and other failures and guests can turn out differently.",
-    "explanationZh": "服务补救悖论指某些情况下，服务失误后获妥当补救的顾客，满意度反而比服务顺利完成时更高。陈茵先得到承认和选择，又按约听到进展，取件仍赶得及。这张评分是一次对照的例子。它没有抹掉等候和寻找的成本，也不能代表不同失误或其他客人的反应。"
+    "storyBody": "“Mine’s blue.”\n\nI laid the bag back on the hotel counter. My phone lit up with a reminder from the tour manager. The orchestra bus was leaving in ten minutes.\n\nWe’d stayed here several times. Tonight was our first performance of the season. I’d knitted myself a blue scarf and counted the stitches three times before casting off. I barely dared handle the yellow one in case I marked somebody else’s scarf.\n\nThe manager took the bag. “I’m sorry. We gave you the wrong one. When do you need it by?”\n\nHe offered to have mine delivered to the theatre when they found it. I couldn’t come out in the middle of rehearsal. I’d wait here ten minutes.\n\n“Five minutes. I’ll be back to tell you how we’re doing.”\n\nHe copied down my ticket number and sent a colleague to check the shelves.\n\nFirst minute, I looked at my phone four times. Third minute, the tour manager waved from behind the bus window. Fifth minute, the hotel manager was back. Empty-handed.\n\n“Two bags in each other’s slots. The tags had folded over at the last digit. That’s the only digit that’s different. We’ve put the yellow scarf back. My colleague’s bringing yours.”\n\nI put my phone away and signalled to the bus. Almost there.\n\nWhen my scarf arrived we checked the whole number together. I wound it twice round my neck in front of the mirror, felt for the extra little knot at the edge and made the bus with a minute to spare.\n\nBack at the hotel that night I scanned the card to rate the collection service. Out of five. Last time I’d walked in, picked up my things and left. Four.\n\nThis time I tapped five and added a line. “Five minutes on the dot. My scarf wasn’t back yet. The person who’d promised to come back was.”\n\nNext day the woman at the desk recognised me. “The manager wants to show new staff your rating,” she said.\n\nShe turned a bag round so I could see the whole tag.\n\n“And he wants every one of us to read to the end and double-check that last digit.”",
+    "storyBodyZh": "“我那条是蓝的。”\n\n我把衣袋搁回前台。手机跳出一条发车提醒，乐团的车还有十分钟就走了。\n\n乐团在这家旅馆住过好几次了。今晚是这一季的首演。我给自己织了条蓝围巾，收针的时候还数了三遍。这条土黄色的，别说戴，拿在手里我都怕把人家的弄脏了。\n\n经理把袋子接过去。“对不起，我们拿错了。您最晚几点要？”\n\n他提议找到就给我送到剧场。我说排练中间出不来，想在这里等十分钟。\n\n“好。五分钟，我回来告诉您找得怎么样。”\n\n他抄走我手里的领取号，叫了一位同事去看保管架。\n\n头一分钟，我把手机看了四回。第三分钟，领队在车里隔着玻璃朝我招手。第五分钟，经理回来了，手上空空的。\n\n“两个袋子放串了格子。号牌最后一位折进去了，两个号偏偏只差这一位。黄围巾已经放回去了，我同事正拿您的过来。”\n\n我把手机收回口袋，隔着玻璃冲领队比了个“马上就来”。\n\n围巾拿来，我们把号码从头到尾对了一遍。我对着穿衣镜把围巾绕了两圈，摸到边上那颗多出来的小线结，跑上车。还剩一分钟。\n\n晚上回到旅馆，我扫了取件满意度那张小卡。满分五分。上次我拿了就走，顺顺当当，给了四分。\n\n这回我点了五。在下面写了句，“五分钟一到，东西还没拿回来，答应我的人先回来了。”\n\n第二天，前台那位同事认出我，笑着说：“经理让我们把您那张评分留给新同事看。”\n\n她把一只衣袋转了个面，号码条全露出来了。\n\n“还让我们从头对到尾，多看一眼最后那个数。”",
+    "explanation": "The service recovery paradox occurs when satisfaction after a well-handled failure exceeds satisfaction with smooth service. The manager acknowledges the mistake, offers a choice and returns with news at the promised time. The scarf arrives in time. The customer especially remembers the update.",
+    "explanationZh": "服务补救悖论指某些顾客在服务失误得到妥善补救后，满意度反而比一切顺利时更高。经理承认错误，给出选择，约好五分钟就回来说明进度。围巾及时找回，客人尤其记住了那次准时的回话。"
   },
   {
     "id": "1013-revenue-management",
@@ -29099,29 +29405,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1013",
     "fieldTitle": "Hotel restaurants and catering",
     "fieldTitleZh": "酒店、餐厅与餐饮服务",
-    "title": "Hold the Five O’Clock Table?",
-    "titleZh": "五点那桌留不留",
-    "summary": "A caller will book the last five o’clock table now. Nell checks the show-day numbers and keeps the table open. The actual result will have to wait.",
-    "summaryZh": "最后一张五点桌有人肯提前订。唐盈看了演出日的记录，留了桌，还有一种结果要等到五点才会知道。",
+    "title": "Four Chairs at Five",
+    "titleZh": "五点，四把椅子",
+    "summary": "The phone rang beside the till. One table for four left by the window. Should I save it for people coming back from the show?",
+    "summaryZh": "收银机旁边，电话又响了。窗边最后一张四人桌，我正拿不准该不该把它留给看戏回来的人。",
     "storyParagraphs": [
-      "“Could you let me know before lunch?” The caller wanted the last table for four at five. Nell was on the morning shift at the hotel café. She looked out at the quay with the bookings open in front of her. There was a little show finishing there that afternoon. Sometimes people came by afterwards to ask for a table. The board by the door listed the prices for the same tea for four: 120 for an advance booking or 180 on the day. The caller could confirm the booking now.",
-      "Nell checked the previous Saturdays. On three of four recent show days, somebody had wanted the five o’clock table at the walk-in price. The other time nobody asked. On days without a show it happened once in four. On those few figures, holding the table for showgoers would bring in 180 three times in four and nothing the other time. That averaged 135. On a regular Saturday her estimate was only 45. The 120 on offer was definite, and the caller might not come back. She held the table on the show day. When someone rang in advance for the next regular Saturday, she took the booking.",
-      "There was a downpour after the performance. Nell watched through the window as five o’clock came and went. No one took the table. The caller had booked somewhere else. She put a zero beside the earlier estimate of 135.",
-      "On the regular Saturday the four guests arrived on time. Nell turned over the picture of the empty table in her folder. She kept both records to look at the next time the phone rang."
+      "“Could you let me know before lunch? If I can book it I’ll pay now.”",
+      "Tea for four this Saturday at five. We had one table left by the window. The sign by the till said 120 yuan in advance, 180 at the door. Same pot of tea, same four sets of cakes.",
+      "I put the phone down. Through the window I could see the crew putting up a stage on the quay. Sometimes as the show let out people would stop at our door. Any tables at five?",
+      "I checked the last four Saturdays with a show. Each time we’d held that table for walk-ins. Three times we’d sold it at 180. Once it had stood empty.",
+      "Three lots of 180 and a zero. An average of 135 over the four Saturdays.",
+      "Fifteen more than the 120 on the phone. I rested the point of my pen on the zero. Had it rained that day? We hadn’t kept a record.",
+      "After a long think I called her back. No advance booking left at five. She said that was all right. She’d try the place up the street.",
+      "Saturday, just as the show let out, rain rattled against the glass.",
+      "The quay emptied in a hurry. I changed the water in the flowers by the window and waited till five. No calls. I waited a little longer. Same flowers. Not one of the four chairs had moved.",
+      "Beside my estimate of 135 I wrote what the table actually made. Zero.",
+      "No show next Saturday. Another call, another four people wanting tea at five.",
+      "I turned to four Saturdays without a show when we’d held the table for walk-ins too. One sale at 180 and three empty tables. Forty-five on average.",
+      "“I can book you in,” I said.",
+      "At five that Saturday four coats hung by the door.",
+      "I kept both pages in the book."
     ],
     "storyParagraphsZh": [
-      "“能不能午饭前告诉我？”电话那头有人想订下午五点的最后一张四人桌。唐盈值的是旅馆茶餐厅上午班，拿着订位本从窗边往外看。码头上的小演出那天下午散场，散场后路过的客人有时会来问。同样的四人茶点，门口价牌写着提前订一百二十元，当天来一百八十元。眼前这一单现在就能确认。",
-      "唐盈翻前几个周六的记录。遇着演出，有三个周六在五点前有客人愿按当天的价订那一档，另一次没人问。没有演出时，四次只有一次。按这点记录估，留演出那天的桌，四回收三回一百八十、空一回，平均是一百三十五；普通周六这样留只估到四十五。电话里是确定的一百二十元，可不一定还会再来。她给演出日先留了桌，另一个普通周六有电话要订时，她接受了早订。",
-      "演出那天散场后下了场快雨。五点过了，唐盈隔着玻璃往外看，还是没人来订那张桌。早订电话挂了以后，对方去订了另一家。她把原先那笔一百三十五旁边写了一个零。",
-      "普通周六，预约的四个人按时来了。唐盈把记录夹里那张空桌的照片翻到后面，两边都留着，下一回再有人打来电话时能一起看。"
+      "“能在午饭前给我个准话吗？要是能订，我现在就付钱。”",
+      "她要订这个星期六下午五点，四个人吃茶点。窗边还有最后一桌。收银机旁的价牌写着，提前订一百二十元，当天到店一百八十元。同一壶茶，同样四份点心。",
+      "我把电话搁回去。从窗边望下去，工人正在码头上搭戏台。赶上散场，有时会有人走到店门口问，五点还有位子吗？",
+      "我翻到前四个有演出的星期六。五点那桌都留给了临时上门的客人。其中三次，五点这最后一桌都卖到了一百八十。剩下一次，空着。",
+      "三回一百八十，加一个零，四个周六平均下来，一回一百三十五。",
+      "比电话里的一百二十多十五。我把笔尖点在那个零上。那一天下没下雨，订位本上没记。",
+      "我想了半天，回电话告诉她，五点那桌不接早订了。她说没关系，往街上另一家问问。",
+      "星期六，戏刚散，雨点噼里啪啦敲在玻璃上。",
+      "码头上的人一下跑空了。我给窗边的花换了水，等到五点。电话没响。又等了会儿，花还是那瓶花，四把椅子一把也没动过。",
+      "我在估出来的一百三十五旁边，写下今天实收的数。零。",
+      "下周六没有戏。又有人打来电话，还是四个人，还是要五点。",
+      "我翻到前四个没有演出、也留桌等散客的星期六。四回里，只卖出一回一百八十，另外三回都空着。摊到每一回，四十五。",
+      "“能订。”我说。",
+      "那天下午五点，门边的衣架上，多了四件外套。",
+      "我把这两页都夹回订位本里。"
     ],
     "conceptName": "Revenue management",
     "conceptNameZh": "收益管理",
     "explanationParagraphs": [
-      "Revenue management weighs when to accept or hold a booking when capacity is limited, demand varies and an unused time slot cannot be sold later. A booking now brings in 120. The simple show-day estimate is three sales at 180 and one empty table, averaging 135. The ordinary-day estimate is 45. An estimate helps compare choices without telling Nell which outcome she’ll get today."
+      "Revenue management weighs an available booking against uncertain later demand for limited capacity that expires. Here the comparison covers only expected revenue for one table at five. An advance booking brings 120 yuan. The estimate for waiting depends on the show."
     ],
     "explanationParagraphsZh": [
-      "收益管理在容量有限、需求随时间变化、过期的时段不能补卖时，比较何时接单和留位。眼前能确认一百二十元。按简化的演出日记录，四次有三次卖一百八十、另一次空着，平均一百三十五。平常日估四次只卖出一次，平均是四十五。估算能指导取舍，却不能告诉唐盈这次一定会发生哪一种结果。"
+      "收益管理要在容量有限、需求不确定、时段过后无法补卖时，权衡现在接单和留位等待。这里仅比较五点一桌的预计营业收入。提前订能收一百二十元。留到当天，历史估算随有没有演出而变化。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -29132,60 +29460,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先看剩下的是哪一段时间的容量，再把可能空着的次数也算进去。",
-      "diagramTitle": "接下早订，还是把五点桌留一会儿",
+      "intro": "把空桌的零也算进去。",
+      "diagramTitle": "四把椅子，两类周六",
       "diagramSteps": [
-        "固定比较的桌和时段",
-        "确认现在的订单",
-        "把高价和空位都算进去",
-        "按条件比较两个选择",
-        "记下实际，更新估算"
+        "有演出",
+        "没演出",
+        "实际结果"
       ],
       "diagramStepNotes": [
-        "剩的是同一张四人桌的五点档，错过这段就不能补售。",
-        "按公开的早订条件，可以收到一百二十元。",
-        "演出日预计三次收一百八十、一次收零，普通日四次只收一次。",
-        "估算一百三十五、四十五，分别与已能确认的一百二十元比较。",
-        "演出日下雨没卖出，记收入零。普通日早订按时入座，记录都留下。"
+        "三次一百八十、一次空桌，四次平均一百三十五。",
+        "一次一百八十、三次空桌，四次平均四十五。",
+        "这次演出日下雨，留桌实收零。普通周六接了早订。"
       ],
       "mapping": [
-        "五点最后一张桌 → 会到期的有限容量。",
-        "早订一百二十 → 眼下可确认的收入。",
-        "三次收一百八十，一次空 → 保留容量的估算，包含没有成交。"
+        "有演出 → 三次一百八十、一次空桌，四次平均一百三十五。",
+        "实际结果 → 这次演出日下雨，留桌实收零。普通周六接了早订。"
       ],
-      "boundary": "这里只算该时段的预计营业收入，样本很少。实际决策还需核查成本、取消、天气和活动条件、顾客能理解的价格规则，以及服务与可用容量。较高估算仍可能碰到空桌。",
-      "reflection": "一家旅馆只有一间下午的会议室，确定的早订价是 70 元，临时到店价是 120。普通日约四回有一回来人，培训日约四回有三回来。你会怎么比较两种日子的选择？"
+      "boundary": "样本很少，估计收入不保证成交。还要考虑天气、取消、成本、容量和顾客能理解的价格规则。",
+      "reflection": "若四个相似周六只卖出两回当天价，平均收入是多少？和早订比呢？"
     },
     "module": {
-      "intro": "Identify the capacity that will expire and include the chance of leaving it unused.",
-      "diagramTitle": "Take an early booking or hold the last table",
+      "intro": "Count empty tables as zero.",
+      "diagramTitle": "Four chairs, two kinds of Saturday",
       "diagramSteps": [
-        "Define the capacity and the time slot",
-        "Check what can be booked now",
-        "Include both payment and no sale",
-        "Compare the choices under each set of conditions",
-        "Record what happens"
+        "Show days",
+        "Ordinary days",
+        "Actual outcomes"
       ],
       "diagramStepNotes": [
-        "The café has one table for four at five. The slot cannot be sold once it passes.",
-        "The published advance price brings in a confirmed 120.",
-        "On show days three of four recent cases brought demand at 180. On ordinary days it was one in four.",
-        "Compare estimates of 135 on a show day and 45 on an ordinary day with a confirmed 120.",
-        "The rainy show day brings in zero. The ordinary booking arrives. Keep both records for the next estimate."
+        "Three sales at 180 and one empty table average 135.",
+        "One sale at 180 and three empty tables average 45.",
+        "The rainy show day brings zero. The ordinary Saturday gets an advance booking."
       ],
       "mapping": [
-        "The last table for four at five → A limited time slot that expires.",
-        "120 in advance → A sale the café can confirm now.",
-        "Three chances at 180 and one empty table → An estimate that accounts for holding space and failing to sell it."
+        "Show days → Three sales at 180 and one empty table average 135.",
+        "Actual outcomes → The rainy show day brings zero. The ordinary Saturday gets an advance booking."
       ],
-      "boundary": "The figures cover expected revenue per slot and use very few observations. Real choices also need to account for costs, cancellations, weather and events, clear pricing rules and the service the business can deliver. A higher estimate can still produce an empty table.",
-      "reflection": "A hotel has one afternoon meeting room left. An early booking brings a confirmed 70. Late arrivals would pay 120 and come about once in four ordinary days and three times in four on training days. How would you compare the choice on the two kinds of day?"
+      "boundary": "These tiny samples cannot guarantee a sale. Weather, cancellations, costs, capacity and clear pricing rules also matter.",
+      "reflection": "If walk-ins paid the same-day price twice in four similar cases, what would the average be? How would it compare with booking ahead?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“Could you let me know before lunch?” The caller wanted the last table for four at five. Nell was on the morning shift at the hotel café. She looked out at the quay with the bookings open in front of her. There was a little show finishing there that afternoon. Sometimes people came by afterwards to ask for a table. The board by the door listed the prices for the same tea for four: 120 for an advance booking or 180 on the day. The caller could confirm the booking now.\n\nNell checked the previous Saturdays. On three of four recent show days, somebody had wanted the five o’clock table at the walk-in price. The other time nobody asked. On days without a show it happened once in four. On those few figures, holding the table for showgoers would bring in 180 three times in four and nothing the other time. That averaged 135. On a regular Saturday her estimate was only 45. The 120 on offer was definite, and the caller might not come back. She held the table on the show day. When someone rang in advance for the next regular Saturday, she took the booking.\n\nThere was a downpour after the performance. Nell watched through the window as five o’clock came and went. No one took the table. The caller had booked somewhere else. She put a zero beside the earlier estimate of 135.\n\nOn the regular Saturday the four guests arrived on time. Nell turned over the picture of the empty table in her folder. She kept both records to look at the next time the phone rang.",
-    "storyBodyZh": "“能不能午饭前告诉我？”电话那头有人想订下午五点的最后一张四人桌。唐盈值的是旅馆茶餐厅上午班，拿着订位本从窗边往外看。码头上的小演出那天下午散场，散场后路过的客人有时会来问。同样的四人茶点，门口价牌写着提前订一百二十元，当天来一百八十元。眼前这一单现在就能确认。\n\n唐盈翻前几个周六的记录。遇着演出，有三个周六在五点前有客人愿按当天的价订那一档，另一次没人问。没有演出时，四次只有一次。按这点记录估，留演出那天的桌，四回收三回一百八十、空一回，平均是一百三十五；普通周六这样留只估到四十五。电话里是确定的一百二十元，可不一定还会再来。她给演出日先留了桌，另一个普通周六有电话要订时，她接受了早订。\n\n演出那天散场后下了场快雨。五点过了，唐盈隔着玻璃往外看，还是没人来订那张桌。早订电话挂了以后，对方去订了另一家。她把原先那笔一百三十五旁边写了一个零。\n\n普通周六，预约的四个人按时来了。唐盈把记录夹里那张空桌的照片翻到后面，两边都留着，下一回再有人打来电话时能一起看。",
-    "explanation": "Revenue management weighs when to accept or hold a booking when capacity is limited, demand varies and an unused time slot cannot be sold later. A booking now brings in 120. The simple show-day estimate is three sales at 180 and one empty table, averaging 135. The ordinary-day estimate is 45. An estimate helps compare choices without telling Nell which outcome she’ll get today.",
-    "explanationZh": "收益管理在容量有限、需求随时间变化、过期的时段不能补卖时，比较何时接单和留位。眼前能确认一百二十元。按简化的演出日记录，四次有三次卖一百八十、另一次空着，平均一百三十五。平常日估四次只卖出一次，平均是四十五。估算能指导取舍，却不能告诉唐盈这次一定会发生哪一种结果。"
+    "storyBody": "“Could you let me know before lunch? If I can book it I’ll pay now.”\n\nTea for four this Saturday at five. We had one table left by the window. The sign by the till said 120 yuan in advance, 180 at the door. Same pot of tea, same four sets of cakes.\n\nI put the phone down. Through the window I could see the crew putting up a stage on the quay. Sometimes as the show let out people would stop at our door. Any tables at five?\n\nI checked the last four Saturdays with a show. Each time we’d held that table for walk-ins. Three times we’d sold it at 180. Once it had stood empty.\n\nThree lots of 180 and a zero. An average of 135 over the four Saturdays.\n\nFifteen more than the 120 on the phone. I rested the point of my pen on the zero. Had it rained that day? We hadn’t kept a record.\n\nAfter a long think I called her back. No advance booking left at five. She said that was all right. She’d try the place up the street.\n\nSaturday, just as the show let out, rain rattled against the glass.\n\nThe quay emptied in a hurry. I changed the water in the flowers by the window and waited till five. No calls. I waited a little longer. Same flowers. Not one of the four chairs had moved.\n\nBeside my estimate of 135 I wrote what the table actually made. Zero.\n\nNo show next Saturday. Another call, another four people wanting tea at five.\n\nI turned to four Saturdays without a show when we’d held the table for walk-ins too. One sale at 180 and three empty tables. Forty-five on average.\n\n“I can book you in,” I said.\n\nAt five that Saturday four coats hung by the door.\n\nI kept both pages in the book.",
+    "storyBodyZh": "“能在午饭前给我个准话吗？要是能订，我现在就付钱。”\n\n她要订这个星期六下午五点，四个人吃茶点。窗边还有最后一桌。收银机旁的价牌写着，提前订一百二十元，当天到店一百八十元。同一壶茶，同样四份点心。\n\n我把电话搁回去。从窗边望下去，工人正在码头上搭戏台。赶上散场，有时会有人走到店门口问，五点还有位子吗？\n\n我翻到前四个有演出的星期六。五点那桌都留给了临时上门的客人。其中三次，五点这最后一桌都卖到了一百八十。剩下一次，空着。\n\n三回一百八十，加一个零，四个周六平均下来，一回一百三十五。\n\n比电话里的一百二十多十五。我把笔尖点在那个零上。那一天下没下雨，订位本上没记。\n\n我想了半天，回电话告诉她，五点那桌不接早订了。她说没关系，往街上另一家问问。\n\n星期六，戏刚散，雨点噼里啪啦敲在玻璃上。\n\n码头上的人一下跑空了。我给窗边的花换了水，等到五点。电话没响。又等了会儿，花还是那瓶花，四把椅子一把也没动过。\n\n我在估出来的一百三十五旁边，写下今天实收的数。零。\n\n下周六没有戏。又有人打来电话，还是四个人，还是要五点。\n\n我翻到前四个没有演出、也留桌等散客的星期六。四回里，只卖出一回一百八十，另外三回都空着。摊到每一回，四十五。\n\n“能订。”我说。\n\n那天下午五点，门边的衣架上，多了四件外套。\n\n我把这两页都夹回订位本里。",
+    "explanation": "Revenue management weighs an available booking against uncertain later demand for limited capacity that expires. Here the comparison covers only expected revenue for one table at five. An advance booking brings 120 yuan. The estimate for waiting depends on the show.",
+    "explanationZh": "收益管理要在容量有限、需求不确定、时段过后无法补卖时，权衡现在接单和留位等待。这里仅比较五点一桌的预计营业收入。提前订能收一百二十元。留到当天，历史估算随有没有演出而变化。"
   },
   {
     "id": "1014-progressive-overload",
@@ -29194,31 +29512,60 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1014",
     "fieldTitle": "Sports",
     "fieldTitleZh": "体育",
-    "title": "The Tape Line Moved Again",
-    "titleZh": "胶带线又往后移了",
-    "summary": "Rory wants to stand farther from the bowl each week. At the far line his red beanbag stops short.",
-    "summaryZh": "小陶每周都想离筐更远一点。到了最远那道线，沙包在筐前停住了。",
+    "title": "Don’t Pick It Up Yet",
+    "titleZh": "别急着捡",
+    "summary": "My sister had her sack open, ready to fetch the red beanbag from its usual spot on the grass. This time she’d have to look somewhere else.",
+    "summaryZh": "妹妹在场边张开袋子，等着捡我扔短了的红沙包。这回，她可得往别处找了。",
     "storyParagraphs": [
-      "The red beanbag landed on its corner and stopped short of the bowl. Rory’s sister had already moved his name back one line on the park club board. He was about to send her back for it. He’d promised to move farther from the bowl every week and he’d just reached the far line. From the near line, putting a beanbag in the bowl had started to feel easy.",
-      "Ed gave him the red bag again. “Want to see what the middle line feels like?” Rory took a step towards the same bowl and tried from there. He watched one bag catch the rim and the next land inside. Two of his five went in. At the far line only one had gone in.",
-      "The next Saturday Rory nearly moved his name before he picked up a bag. He remembered the pile in front of the bowl and played from the middle line again. His sister started to walk forwards to fetch one, then stopped because it had dropped in. Four out of five went in that day. When he came back the following week, he used the same bowl and the same line and got four again.",
-      "Before they put the bowl away, he pulled the tape up and pressed it down a little farther away. His sister reached for his name on the board. “Where this time?” He pointed to the new strip of tape. “Here. Let’s see how this goes.”"
+      "Every Saturday at the park, before I even touch a beanbag, I look for my name on the board.",
+      "Three lines on the board, three strips of tape on the ground. Hang your name by the line you throw from. My little sister looks after the names. She also fetches my beanbags.",
+      "I could get them in from the nearest line with my eyes shut. Almost. I told her I’d move back every week.",
+      "One space at a time seemed slow. I talked her into moving my name straight to the furthest line.",
+      "Of my first four throws, just one went in. The fifth, a red one, came down on its corner and flopped onto the grass just short of the basket. My sister fished one out and picked up four off the grass.",
+      "“This is no fun,” I said.",
+      "“Keeps me busy,” she said.",
+      "Wes, who ran the game, took the red bag from her arms and handed it back. “Try the middle line?”",
+      "I stepped up to the middle line. The red one clipped the rim and fell out. Two of the next four went in. I asked my sister to move my name back to the middle. I’d start there next week.",
+      "Next Saturday I went to move my name again. My sister called me back. “Weren’t you going to try the middle one again?”",
+      "Oh, right.",
+      "Five throws, same basket. Time for the red one. At the side my sister crouched down and held the sack wide open.",
+      "“Don’t pick it up yet!”",
+      "She was still pointing at the patch of grass in front of the basket when the red bag dropped neatly in. Four out of five.",
+      "A week later, same middle line. Four again.",
+      "Before Wes packed up, I had a word with him. Together we peeled up the middle strip and moved it back half the length of my shoe.",
+      "My sister reached for my name. “Where to this time?”",
+      "“Hang on.”",
+      "I took the red beanbag and stood on my new line.",
+      "“Let me try one.”"
     ],
     "storyParagraphsZh": [
-      "红沙包尖儿先着地，停在筐前面一点。妹妹已经把公园小组板上小陶的名字往回挪了一格。他差点让她放回去。他说好了每周都要站得离筐远一些，今天刚挪到最远那道线。从近线投的时候，沙包进筐已经挺容易了。",
-      "老魏把红沙包递回去：“想不想试试中间那条？”小陶朝原来的筐走近一步，从那儿投。一个沙包擦着筐沿掉了下来，下一个进了筐。五个里进了两个。站最远那条线时，五个只进了一个。",
-      "下个周六再来，他差点还没拿沙包就先去挪名字，又想起上回落在筐前的那一堆。这次他还是站中线。妹妹刚想上前捡一个沙包，就停下了，沙包落在筐里。那天五个进了四个。下周再来，还是这条线和这个筐，他又投进了四个。",
-      "收筐以前，他把胶带揭起来，往后一点又贴下去。妹妹伸手去挪板上他的名字。“这回去哪儿？”他指给她看新贴的那一截：“这儿。先试试。”"
+      "每个星期六，我一到公园，沙包都没摸着，就先去看板上自己的名字。",
+      "板上三道线，地上也贴着三道胶带。你在哪条线投，就把名字挂到哪一格。妹妹管挂名字，顺便替我捡沙包。",
+      "我从最近那条线投，几乎闭着眼都能进筐。我跟她说好，以后每星期都往后挪。",
+      "我嫌只挪一格太慢，央她一口气把我的名字挂到了最远那格。",
+      "头四个沙包，进了一个。第五只红的，尖儿先着地，啪，趴在筐前头。妹妹从筐里捞一个，又在草地上捡了四个，抱了回来。",
+      "“这有什么意思嘛。”我说。",
+      "“我倒挺忙的。”她说。",
+      "管摊的老魏从她怀里拿出红的，递给我。“试试中间那条？”",
+      "我往前走到中线。红的擦着筐沿掉下来了，后面四个倒有两个进了筐。我请妹妹把名字挪回中间那格，约好下回再从这儿投。",
+      "下星期，我又想去挪名字。妹妹把我叫住。“你不是要再试试中间那条吗？”",
+      "也是。",
+      "还是五个，还是那只筐。轮到红的了。妹妹在场边蹲下来，把装沙包的袋子张得老大。",
+      "“别急着捡！”",
+      "妹妹还指着上回落地的那块草皮呢。红沙包稳稳落在筐里。五个，我进了四个。",
+      "又过一个星期，还是中线，还是四个。",
+      "赶在老魏收筐前，我跟他商量了一下。我们把中间那条胶带往后挪了半只鞋那么远。",
+      "妹妹伸手去摘我的名字。“这回去哪儿？”",
+      "“你等等。”",
+      "我把那个红沙包拿回来，在新线上站好。“让我先试一个。”"
     ],
     "conceptName": "Progressive overload",
     "conceptNameZh": "渐进超负荷",
     "explanationParagraphs": [
-      "Progressive overload means gradually increasing training demands as a person adapts, allowing for recovery and the quality of the movement. Rory’s game illustrates the smaller idea of increasing a challenge in steps. At the far line only one of five bags goes in. At the middle line he starts with two and later gets four on two separate visits using the same bowl. That is the evidence he uses to try a small change in distance.",
-      "The game shows performance on this particular task. Keeping most of the conditions the same makes it easier to see how someone is doing at the current challenge before deciding whether to increase it."
+      "Progressive overload involves raising training demands in planned steps as a person adapts, allowing for recovery and sound movement. The beanbag game illustrates one part. Watch performance under comparable conditions before deciding whether to increase the challenge."
     ],
     "explanationParagraphsZh": [
-      "渐进超负荷指随适应的变化有计划地增加训练要求，并给恢复和动作质量留空间。本篇用投沙包说明其中的逐步加挑战。站到远线时小陶五个只进一个。在同一个筐与中线处，他起初进两个，后来两次进四个。这给他现有难度下比较稳定的线索，才决定试一小截更远的线。",
-      "投进更多是这项小游戏里的表现变化。逐步加难度可以只改一个与目标相干的条件，等新的表现有了依据，再商量接下来要不要变。"
+      "渐进超负荷指人逐渐适应已有训练后，再有计划地增加要求，给动作质量和恢复留出余地。投沙包只演示其中一步。选一个能看出变化的条件，在相近的情况下多看几次，再决定要不要加一点难度。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -29229,56 +29576,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "看他站在哪一条线，以及在同一条线上重复看到的结果。",
-      "diagramTitle": "挑战可以一步一步加",
+      "intro": "名字还挂在中间，胶带为什么动了？",
+      "diagramTitle": "三个星期六的沙包记录",
       "diagramSteps": [
-        "远线落短",
-        "换中线、筐保持原样",
-        "同一处再试几回",
-        "决定要不要再退一点"
+        "从远线退回",
+        "再投两回",
+        "挪半只鞋"
       ],
       "diagramStepNotes": [
-        "离筐最远时五投一中，进筐还不稳定。",
-        "五个进两个，至少有几次能够对准。",
-        "后面两次是同一线、同一个筐，各进四个。",
-        "挪一小截再试，先看新的结果。"
+        "远线五个只进一个。换到中线，五个进了两个。",
+        "还是同一个筐，同一条线。后来两个周六都是五个进四个。",
+        "两次表现相近，可以试一个小变化，看看动作还稳不稳。"
       ],
       "mapping": [
-        "胶带线的位置 → 这项任务的难度。",
-        "同样条件下反复投中的记录 → 在这个难度上做到什么。",
-        "一小截新的位置 → 依已有表现增加的一点要求。"
+        "从远线退回 → 远线五个只进一个。换到中线，五个进了两个。",
+        "挪半只鞋 → 两次表现相近，可以试一个小变化，看看动作还稳不稳。"
       ],
-      "boundary": "沙包游戏示意如何按可观察表现逐步加难度。实际体能训练还取决于目标、动作、个人状况与恢复，需要按人和活动判断。",
-      "reflection": "桌上滚珠游戏有大小不同的目标圈。一个人两回都能进大圈。怎样下一次只改一点挑战，并知道要不要暂时保留新难度？"
+      "boundary": "小游戏里的命中数不能决定体能训练的分量。具体安排要考虑目标、动作、个人状况与恢复。",
+      "reflection": "如果换了个大筐，连着两次投得准还能说明原来那条线容易了吗？"
     },
     "module": {
-      "intro": "Track the line he uses and what happens when he uses that line again.",
-      "diagramTitle": "A challenge can grow one step at a time",
+      "intro": "Why move the tape while the name stays in the middle?",
+      "diagramTitle": "Three Saturdays of throws",
       "diagramSteps": [
-        "Watch bags fall short from the far line",
-        "Use the middle line and the same bowl",
-        "Repeat with the same setup",
-        "Decide whether to move a little farther away"
+        "Back from the far line",
+        "Two more turns",
+        "Half a shoe back"
       ],
       "diagramStepNotes": [
-        "Rory gets one bag in out of five from the far line.",
-        "He gets two in out of five from the middle line the first time.",
-        "He gets four in on each of two later visits under the same conditions.",
-        "He moves a small amount and sees how the next round goes."
+        "One out of five from the far line. Two out of five from the middle.",
+        "Same basket, same line. Four out of five on each of the next two Saturdays.",
+        "With two similar results, try a small change and see if the throw stays steady."
       ],
       "mapping": [
-        "Position of the tape → Difficulty of this particular task.",
-        "Repeated results under the same conditions → How Rory is doing at the current difficulty.",
-        "A short move back → One modest change in the demand."
+        "Back from the far line → One out of five from the far line. Two out of five from the middle.",
+        "Half a shoe back → With two similar results, try a small change and see if the throw stays steady."
       ],
-      "boundary": "The beanbag example is about an observable increase in game difficulty. Physical training loads depend on the person, the activity, the movement and recovery.",
-      "reflection": "A tabletop marble game has targets with different-sized rings. Someone reaches the largest ring on two visits. What small change in difficulty could they try, and what would help them decide whether to stay with it for a while?"
+      "boundary": "Scores in a game cannot set a training load. Goals, movement, individual circumstances and recovery all matter.",
+      "reflection": "Would two good scores with a bigger basket show that the original throw had become easy?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The red beanbag landed on its corner and stopped short of the bowl. Rory’s sister had already moved his name back one line on the park club board. He was about to send her back for it. He’d promised to move farther from the bowl every week and he’d just reached the far line. From the near line, putting a beanbag in the bowl had started to feel easy.\n\nEd gave him the red bag again. “Want to see what the middle line feels like?” Rory took a step towards the same bowl and tried from there. He watched one bag catch the rim and the next land inside. Two of his five went in. At the far line only one had gone in.\n\nThe next Saturday Rory nearly moved his name before he picked up a bag. He remembered the pile in front of the bowl and played from the middle line again. His sister started to walk forwards to fetch one, then stopped because it had dropped in. Four out of five went in that day. When he came back the following week, he used the same bowl and the same line and got four again.\n\nBefore they put the bowl away, he pulled the tape up and pressed it down a little farther away. His sister reached for his name on the board. “Where this time?” He pointed to the new strip of tape. “Here. Let’s see how this goes.”",
-    "storyBodyZh": "红沙包尖儿先着地，停在筐前面一点。妹妹已经把公园小组板上小陶的名字往回挪了一格。他差点让她放回去。他说好了每周都要站得离筐远一些，今天刚挪到最远那道线。从近线投的时候，沙包进筐已经挺容易了。\n\n老魏把红沙包递回去：“想不想试试中间那条？”小陶朝原来的筐走近一步，从那儿投。一个沙包擦着筐沿掉了下来，下一个进了筐。五个里进了两个。站最远那条线时，五个只进了一个。\n\n下个周六再来，他差点还没拿沙包就先去挪名字，又想起上回落在筐前的那一堆。这次他还是站中线。妹妹刚想上前捡一个沙包，就停下了，沙包落在筐里。那天五个进了四个。下周再来，还是这条线和这个筐，他又投进了四个。\n\n收筐以前，他把胶带揭起来，往后一点又贴下去。妹妹伸手去挪板上他的名字。“这回去哪儿？”他指给她看新贴的那一截：“这儿。先试试。”",
-    "explanation": "Progressive overload means gradually increasing training demands as a person adapts, allowing for recovery and the quality of the movement. Rory’s game illustrates the smaller idea of increasing a challenge in steps. At the far line only one of five bags goes in. At the middle line he starts with two and later gets four on two separate visits using the same bowl. That is the evidence he uses to try a small change in distance.\n\nThe game shows performance on this particular task. Keeping most of the conditions the same makes it easier to see how someone is doing at the current challenge before deciding whether to increase it.",
-    "explanationZh": "渐进超负荷指随适应的变化有计划地增加训练要求，并给恢复和动作质量留空间。本篇用投沙包说明其中的逐步加挑战。站到远线时小陶五个只进一个。在同一个筐与中线处，他起初进两个，后来两次进四个。这给他现有难度下比较稳定的线索，才决定试一小截更远的线。\n\n投进更多是这项小游戏里的表现变化。逐步加难度可以只改一个与目标相干的条件，等新的表现有了依据，再商量接下来要不要变。"
+    "storyBody": "Every Saturday at the park, before I even touch a beanbag, I look for my name on the board.\n\nThree lines on the board, three strips of tape on the ground. Hang your name by the line you throw from. My little sister looks after the names. She also fetches my beanbags.\n\nI could get them in from the nearest line with my eyes shut. Almost. I told her I’d move back every week.\n\nOne space at a time seemed slow. I talked her into moving my name straight to the furthest line.\n\nOf my first four throws, just one went in. The fifth, a red one, came down on its corner and flopped onto the grass just short of the basket. My sister fished one out and picked up four off the grass.\n\n“This is no fun,” I said.\n\n“Keeps me busy,” she said.\n\nWes, who ran the game, took the red bag from her arms and handed it back. “Try the middle line?”\n\nI stepped up to the middle line. The red one clipped the rim and fell out. Two of the next four went in. I asked my sister to move my name back to the middle. I’d start there next week.\n\nNext Saturday I went to move my name again. My sister called me back. “Weren’t you going to try the middle one again?”\n\nOh, right.\n\nFive throws, same basket. Time for the red one. At the side my sister crouched down and held the sack wide open.\n\n“Don’t pick it up yet!”\n\nShe was still pointing at the patch of grass in front of the basket when the red bag dropped neatly in. Four out of five.\n\nA week later, same middle line. Four again.\n\nBefore Wes packed up, I had a word with him. Together we peeled up the middle strip and moved it back half the length of my shoe.\n\nMy sister reached for my name. “Where to this time?”\n\n“Hang on.”\n\nI took the red beanbag and stood on my new line.\n\n“Let me try one.”",
+    "storyBodyZh": "每个星期六，我一到公园，沙包都没摸着，就先去看板上自己的名字。\n\n板上三道线，地上也贴着三道胶带。你在哪条线投，就把名字挂到哪一格。妹妹管挂名字，顺便替我捡沙包。\n\n我从最近那条线投，几乎闭着眼都能进筐。我跟她说好，以后每星期都往后挪。\n\n我嫌只挪一格太慢，央她一口气把我的名字挂到了最远那格。\n\n头四个沙包，进了一个。第五只红的，尖儿先着地，啪，趴在筐前头。妹妹从筐里捞一个，又在草地上捡了四个，抱了回来。\n\n“这有什么意思嘛。”我说。\n\n“我倒挺忙的。”她说。\n\n管摊的老魏从她怀里拿出红的，递给我。“试试中间那条？”\n\n我往前走到中线。红的擦着筐沿掉下来了，后面四个倒有两个进了筐。我请妹妹把名字挪回中间那格，约好下回再从这儿投。\n\n下星期，我又想去挪名字。妹妹把我叫住。“你不是要再试试中间那条吗？”\n\n也是。\n\n还是五个，还是那只筐。轮到红的了。妹妹在场边蹲下来，把装沙包的袋子张得老大。\n\n“别急着捡！”\n\n妹妹还指着上回落地的那块草皮呢。红沙包稳稳落在筐里。五个，我进了四个。\n\n又过一个星期，还是中线，还是四个。\n\n赶在老魏收筐前，我跟他商量了一下。我们把中间那条胶带往后挪了半只鞋那么远。\n\n妹妹伸手去摘我的名字。“这回去哪儿？”\n\n“你等等。”\n\n我把那个红沙包拿回来，在新线上站好。“让我先试一个。”",
+    "explanation": "Progressive overload involves raising training demands in planned steps as a person adapts, allowing for recovery and sound movement. The beanbag game illustrates one part. Watch performance under comparable conditions before deciding whether to increase the challenge.",
+    "explanationZh": "渐进超负荷指人逐渐适应已有训练后，再有计划地增加要求，给动作质量和恢复留出余地。投沙包只演示其中一步。选一个能看出变化的条件，在相近的情况下多看几次，再决定要不要加一点难度。"
   },
   {
     "id": "1014-periodisation",
@@ -29287,31 +29628,58 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1014",
     "fieldTitle": "Sports",
     "fieldTitleZh": "体育",
-    "title": "The Saturday They Were Saving For",
-    "titleZh": "留给那个周六",
-    "summary": "Nina has already drawn four more boxes for singles scores. A tap of paddles reminds her that the open-day match is doubles.",
-    "summaryZh": "黎澄已经画好四个单打比分空格。阿里的球拍碰上她的球拍，提醒他们开放日要打的是双打。",
+    "title": "Whose Ball Is It?",
+    "titleZh": "下一个球归谁",
+    "summary": "I drew four boxes on the calendar by the table for our singles scores. As I finished the fourth one Ali put his bat down on the page.",
+    "summaryZh": "我给球台边的日历添了四格，预备记单打比分。画到第四格，阿里把球拍搁到了纸上。",
     "storyParagraphs": [
-      "“Is it your ball or mine?” Eli went after Nina’s return and bumped his paddle against hers. The community centre’s open day was a month away. They’d agreed to play doubles, and the card for the event said the partners had to alternate. Above the table was a row of Saturday singles scores. Nina had already drawn another four boxes.",
-      "They took the calendar off the wall. Nina left the first slots for controlling the ball, since Eli still sent his returns too far across the table. They used the middle slots to play in pairs and check the order as they went. The last slot was shorter. They would confirm who served first and where each partner waited, then put the equipment in the hall.",
-      "Before their last doubles practice, the centre rang. The table wouldn’t be free. A friend offered a table that afternoon, but only two of them would be able to get there. Nina checked when all four could come, crossed out an extra singles game in the following week and gave that slot to the pairs. They kept the short check before the open day.",
-      "At the match, Eli picked up his paddle and watched Nina return the ball. There was room for him to step in on the next shot. At the side of the table, Nina’s pencil lay across the old score sheet in its box."
+      "The ball came over. Ali lunged for it. So did I.",
+      "Clack.",
+      "Our bats hit each other. Between us the ball took a leisurely second bounce.",
+      "We were practising for the table tennis doubles at our community centre’s open day. The rules card was perfectly clear. Partners take turns hitting the ball.",
+      "“Whose turn was that, then?”",
+      "Ali thought for a while. “Which of us hit the one before?”",
+      "Neither of us could remember.",
+      "Four Saturdays left to practise. I’d drawn the usual box for each one to keep track of our singles scores. Ali laid his bat across the fourth box.",
+      "“After four more matches like that, will you know whose ball comes next?”",
+      "I drew a star on the fifth Saturday. OPEN DAY. DOUBLES. Together we went back over the first four boxes.",
+      "First Saturday, keep the ball on the table. Ali’s returns often landed on the windowsill. On the second and third Saturdays we’d get our opponents in too. Play a shot and move aside so your partner has a place to go.",
+      "We kept the fourth Saturday free for our monthly tradition, a friendly singles contest between the four of us. The day before open day a quick check would do. Who serves first? Where does the partner wait? Put the bats away early.",
+      "On the third Saturday we lost the room for our last four-person practice. A friend could lend us a table that afternoon. Only Ali and I could make it.",
+      "I put my pencil on the star and worked backwards. All four of us could make next week’s singles contest. I asked around. Everyone was happy to switch.",
+      "I rubbed out SINGLES and wrote DOUBLES. I left the short session after it untouched.",
+      "On open day Ali returned the ball, stepped aside and left me a space. Back came the ball.",
+      "I stepped forward.",
+      "Beside the table my pencil lay across the calendar. Still no scores.",
+      "I knew whose turn it was."
     ],
     "storyParagraphsZh": [
-      "“这球你接还是我接？”阿里上去接球时，自己的拍子碰到了黎澄的拍子。离社区中心开放日还有一个月。他俩答应打一场双打，比赛卡上写着搭档要轮流接球。球台上方是一排周六单打比分。黎澄已经又画好四个空格。",
-      "他们把日历从墙上拿下来。最前面几次还是留着练控球，阿里回过来的球时常飞到桌外。中间几次两两配对，边打边确认顺序。最后一次少留些时间，确认谁先发球、搭档等在哪里，再把器材摆到礼堂去。",
-      "最后一次双打练习前，中心打来电话，说那次球台腾不出来。朋友说下午能借一张台，不过这次只有两个人去得了。黎澄问过四个人都有空的时间，把下一周临时加的单打赛划掉，把那个时间留给两对搭档。开放日前那次短一点的检查还照常做。",
-      "打到双打那场时，阿里拿着球拍，看黎澄把球回过去。他旁边留着空，他能往前一步接下一球。球台侧边，黎澄的铅笔还横在盒子里的旧比分表上。"
+      "球过来了。阿里扑上去，我也扑上去。",
+      "啪。",
+      "两块球拍碰到一块儿。球在我俩中间，轻轻松松地弹了第二下。",
+      "我俩正为社区中心开放日的乒乓球双打赛做准备。比赛卡上写得明明白白，同一边的搭档轮流回球。",
+      "“那，刚才该谁接？”",
+      "阿里想了半天，问我：“上一板是谁打的？”",
+      "谁也不记得。",
+      "开放日前还能练四个周六。我照例给这四天各画了个空格，预备记我跟阿里的单打比分。阿里把球拍压在了第四格上：“打完这四场，你能记得下一球归谁吗？”",
+      "我在第五个周六画了颗星，写上“开放日，双打”。前面那四格，我俩重新排。",
+      "头一个周六专练回球。阿里的球常常飞到窗台上去。第二、第三个周六约上对手，四个人一起练。打完一板，自己先让开，给搭档腾个位置。",
+      "第四个周六，照旧留给我们四个每月一次的单打友谊赛。开放日前一天，只留一小会儿。谁先发球，搭档站哪儿，对一遍，早点收拍。",
+      "到了第三个周六，原定最后一次四人练习，场地却没借到。朋友说下午能借给我们一张台。那天下午却只有我和阿里能去。",
+      "我拿铅笔从星星那格往回找。下周那场单打赛，四个人都能来。我挨个问过一遍，大家都答应改。",
+      "我把单打两个字擦掉，改成了“双打”。后头那次短练习没动。",
+      "开放日，阿里把球回了过去，侧身让出一块空地方。对面的球又来了。",
+      "我往前迈了一步。",
+      "球台旁边，我那支铅笔还横在没记过一场比分的日历上。",
+      "下一个球，我知道归谁。"
     ],
     "conceptName": "Periodisation",
     "conceptNameZh": "周期化训练",
     "explanationParagraphs": [
-      "Periodisation organises the focus, demands and recovery in different phases around a performance goal. This month of doubles preparation illustrates the planning part. The club starts with returning the ball, spends the middle sessions working on alternation in pairs, and finishes with a shorter check of the serving order and positions.",
-      "When the table is unavailable, the club moves the doubles practice to a time when all four can come and keeps the final short check. Each phase has a job, and the calendar can change while they keep preparing for what the open day calls for."
+      "Periodisation divides the run-up to a goal into phases, planning the focus, demands and recovery for each. Singles offer little practice in moving aside for a partner. When the room falls through, the pair change the calendar to protect that practice."
     ],
     "explanationParagraphsZh": [
-      "周期化训练根据目标日期安排不同阶段的重点、练习要求和恢复。这个故事用一个月的双打准备演示时间安排。先练回球，再用完整搭档练轮流接球。临近周六正式上场，只用一次短时段确认发球和等球的位置。",
-      "场地取消后，小组重新选四个人都能来的时候，保留双打练习及最后的短检查。日历说明每段准备要完成什么，也允许情况变化时重排，重点仍是开放日实际需要的能力。"
+      "周期化训练把准备时间分成几段，围绕目标日期安排各段的重点、练习要求和恢复。搭档们想在开放日轮流接好球，光打单打不容易练到这一点。借不到场地，日历也跟着改。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29322,56 +29690,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "把要上场的周六放在最后，再往前看每段时间最适合准备什么。",
-      "diagramTitle": "为一次双打倒排练习",
+      "intro": "从画星星的那天往回看。",
+      "diagramTitle": "哪一场能换，哪一场得留",
       "diagramSteps": [
-        "定下开放日的双打任务",
-        "前段练回球",
-        "用搭档练习并检查顺序",
-        "改掉冲突场次，保留最后的短检查"
+        "开头",
+        "中间",
+        "临近上场"
       ],
       "diagramStepNotes": [
-        "比赛卡要求轮流接球，平常的单打比分答不出下一拍是谁。",
-        "先解决球常回不到台面的问题。",
-        "安排两对都能参加的练习，把轮次和落位放进一次实际对打。",
-        "球台临时没了，用下一周可用的时段代替。上场前确认发球和位置。"
+        "先练控制回球，免得球老是飞到窗台上。",
+        "四个人练回球后让位。少了一次，就把四人都有空的单打赛改成双打练习。",
+        "留一小会儿核对发球和站位，早点收拍休息。"
       ],
       "mapping": [
-        "一个不能随练习改掉的日期 → 安排各段的锚点。",
-        "先回球、再双打、最后短检查 → 按阶段排不同的准备任务。",
-        "场地取消后重排 → 让计划跟着实际资源变化。"
+        "开头 → 先练控制回球，免得球老是飞到窗台上。",
+        "临近上场 → 留一小会儿核对发球和站位，早点收拍休息。"
       ],
-      "boundary": "这里只演示练习内容怎样随着日期和条件安排。真实训练还需要考虑负荷、恢复、能力特点和实际反应，计划因活动及人而异。",
-      "reflection": "学校的趣味接力赛还有一个月。组员接棒常常搞错，两周后又有一周场地不能用。你可以怎样在赛前几个阶段分配练习内容？怎样知道需要调整？"
+      "boundary": "日历只是一个例子。实际训练还要看负荷、恢复、能力和反应，无法从一场球认定哪种计划最好。",
+      "reflection": "如果只有两个人能来，哪些内容照样能练，哪些还需要另约时间？"
     },
     "module": {
-      "intro": "Put the doubles match on the calendar, then work back through what the players need before it.",
-      "diagramTitle": "Preparing for one doubles match",
+      "intro": "Work backwards from the star.",
+      "diagramTitle": "What can move and what needs to stay?",
       "diagramSteps": [
-        "Identify what the match requires",
-        "Use the first sessions for returns",
-        "Practise alternating as pairs",
-        "Rebook when the table is unavailable and keep the last check"
+        "Early on",
+        "In the middle",
+        "Close to the event"
       ],
       "diagramStepNotes": [
-        "The event requires alternating shots. The singles score sheet does not check that.",
-        "Early sessions address returns that often go off the table.",
-        "Both pairs play together and check who goes next and where to stand.",
-        "The practice moves to a slot all four can attend. The final shorter check stays in place."
+        "Control the return so the ball stays off the windowsill.",
+        "Practise stepping aside in a group of four. Replace the cancelled session by using the singles slot when everyone can come.",
+        "Keep a short check of serves and positions. Put the bats away early and rest."
       ],
       "mapping": [
-        "A fixed match date → A point to plan the preceding phases around.",
-        "Returns, pairs and short final check → Different purposes at different stages.",
-        "A lost table slot → Change the plan as conditions change."
+        "Early on → Control the return so the ball stays off the windowsill.",
+        "Close to the event → Keep a short check of serves and positions. Put the bats away early and rest."
       ],
-      "boundary": "The example illustrates organising the content of practice. Planning an actual training programme also takes account of workload, recovery, individual abilities and how people respond.",
-      "reflection": "A school fun relay is a month away. The group often fumbles the baton exchange, and the hall will be unavailable one week. How could they sequence what to practise before the event? What might tell them to change their plan?"
+      "boundary": "This calendar is one example. Load, recovery, ability and actual responses matter. One game cannot establish the best schedule.",
+      "reflection": "With only two players present, what could they still rehearse and what would need another date?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“Is it your ball or mine?” Eli went after Nina’s return and bumped his paddle against hers. The community centre’s open day was a month away. They’d agreed to play doubles, and the card for the event said the partners had to alternate. Above the table was a row of Saturday singles scores. Nina had already drawn another four boxes.\n\nThey took the calendar off the wall. Nina left the first slots for controlling the ball, since Eli still sent his returns too far across the table. They used the middle slots to play in pairs and check the order as they went. The last slot was shorter. They would confirm who served first and where each partner waited, then put the equipment in the hall.\n\nBefore their last doubles practice, the centre rang. The table wouldn’t be free. A friend offered a table that afternoon, but only two of them would be able to get there. Nina checked when all four could come, crossed out an extra singles game in the following week and gave that slot to the pairs. They kept the short check before the open day.\n\nAt the match, Eli picked up his paddle and watched Nina return the ball. There was room for him to step in on the next shot. At the side of the table, Nina’s pencil lay across the old score sheet in its box.",
-    "storyBodyZh": "“这球你接还是我接？”阿里上去接球时，自己的拍子碰到了黎澄的拍子。离社区中心开放日还有一个月。他俩答应打一场双打，比赛卡上写着搭档要轮流接球。球台上方是一排周六单打比分。黎澄已经又画好四个空格。\n\n他们把日历从墙上拿下来。最前面几次还是留着练控球，阿里回过来的球时常飞到桌外。中间几次两两配对，边打边确认顺序。最后一次少留些时间，确认谁先发球、搭档等在哪里，再把器材摆到礼堂去。\n\n最后一次双打练习前，中心打来电话，说那次球台腾不出来。朋友说下午能借一张台，不过这次只有两个人去得了。黎澄问过四个人都有空的时间，把下一周临时加的单打赛划掉，把那个时间留给两对搭档。开放日前那次短一点的检查还照常做。\n\n打到双打那场时，阿里拿着球拍，看黎澄把球回过去。他旁边留着空，他能往前一步接下一球。球台侧边，黎澄的铅笔还横在盒子里的旧比分表上。",
-    "explanation": "Periodisation organises the focus, demands and recovery in different phases around a performance goal. This month of doubles preparation illustrates the planning part. The club starts with returning the ball, spends the middle sessions working on alternation in pairs, and finishes with a shorter check of the serving order and positions.\n\nWhen the table is unavailable, the club moves the doubles practice to a time when all four can come and keeps the final short check. Each phase has a job, and the calendar can change while they keep preparing for what the open day calls for.",
-    "explanationZh": "周期化训练根据目标日期安排不同阶段的重点、练习要求和恢复。这个故事用一个月的双打准备演示时间安排。先练回球，再用完整搭档练轮流接球。临近周六正式上场，只用一次短时段确认发球和等球的位置。\n\n场地取消后，小组重新选四个人都能来的时候，保留双打练习及最后的短检查。日历说明每段准备要完成什么，也允许情况变化时重排，重点仍是开放日实际需要的能力。"
+    "storyBody": "The ball came over. Ali lunged for it. So did I.\n\nClack.\n\nOur bats hit each other. Between us the ball took a leisurely second bounce.\n\nWe were practising for the table tennis doubles at our community centre’s open day. The rules card was perfectly clear. Partners take turns hitting the ball.\n\n“Whose turn was that, then?”\n\nAli thought for a while. “Which of us hit the one before?”\n\nNeither of us could remember.\n\nFour Saturdays left to practise. I’d drawn the usual box for each one to keep track of our singles scores. Ali laid his bat across the fourth box.\n\n“After four more matches like that, will you know whose ball comes next?”\n\nI drew a star on the fifth Saturday. OPEN DAY. DOUBLES. Together we went back over the first four boxes.\n\nFirst Saturday, keep the ball on the table. Ali’s returns often landed on the windowsill. On the second and third Saturdays we’d get our opponents in too. Play a shot and move aside so your partner has a place to go.\n\nWe kept the fourth Saturday free for our monthly tradition, a friendly singles contest between the four of us. The day before open day a quick check would do. Who serves first? Where does the partner wait? Put the bats away early.\n\nOn the third Saturday we lost the room for our last four-person practice. A friend could lend us a table that afternoon. Only Ali and I could make it.\n\nI put my pencil on the star and worked backwards. All four of us could make next week’s singles contest. I asked around. Everyone was happy to switch.\n\nI rubbed out SINGLES and wrote DOUBLES. I left the short session after it untouched.\n\nOn open day Ali returned the ball, stepped aside and left me a space. Back came the ball.\n\nI stepped forward.\n\nBeside the table my pencil lay across the calendar. Still no scores.\n\nI knew whose turn it was.",
+    "storyBodyZh": "球过来了。阿里扑上去，我也扑上去。\n\n啪。\n\n两块球拍碰到一块儿。球在我俩中间，轻轻松松地弹了第二下。\n\n我俩正为社区中心开放日的乒乓球双打赛做准备。比赛卡上写得明明白白，同一边的搭档轮流回球。\n\n“那，刚才该谁接？”\n\n阿里想了半天，问我：“上一板是谁打的？”\n\n谁也不记得。\n\n开放日前还能练四个周六。我照例给这四天各画了个空格，预备记我跟阿里的单打比分。阿里把球拍压在了第四格上：“打完这四场，你能记得下一球归谁吗？”\n\n我在第五个周六画了颗星，写上“开放日，双打”。前面那四格，我俩重新排。\n\n头一个周六专练回球。阿里的球常常飞到窗台上去。第二、第三个周六约上对手，四个人一起练。打完一板，自己先让开，给搭档腾个位置。\n\n第四个周六，照旧留给我们四个每月一次的单打友谊赛。开放日前一天，只留一小会儿。谁先发球，搭档站哪儿，对一遍，早点收拍。\n\n到了第三个周六，原定最后一次四人练习，场地却没借到。朋友说下午能借给我们一张台。那天下午却只有我和阿里能去。\n\n我拿铅笔从星星那格往回找。下周那场单打赛，四个人都能来。我挨个问过一遍，大家都答应改。\n\n我把单打两个字擦掉，改成了“双打”。后头那次短练习没动。\n\n开放日，阿里把球回了过去，侧身让出一块空地方。对面的球又来了。\n\n我往前迈了一步。\n\n球台旁边，我那支铅笔还横在没记过一场比分的日历上。\n\n下一个球，我知道归谁。",
+    "explanation": "Periodisation divides the run-up to a goal into phases, planning the focus, demands and recovery for each. Singles offer little practice in moving aside for a partner. When the room falls through, the pair change the calendar to protect that practice.",
+    "explanationZh": "周期化训练把准备时间分成几段，围绕目标日期安排各段的重点、练习要求和恢复。搭档们想在开放日轮流接好球，光打单打不容易练到这一点。借不到场地，日历也跟着改。"
   },
   {
     "id": "1014-constraints-led-approach",
@@ -29380,31 +29742,59 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1014",
     "fieldTitle": "Sports",
     "fieldTitleZh": "体育",
-    "title": "The Gap Was On the Other Side",
-    "titleZh": "空当换了一边",
-    "summary": "Leo follows the tape by his shoe and the foam ball hits a blocker. This time the other gate is open.",
-    "summaryZh": "小宋照着脚边的胶带滚球，泡沫球却撞上了挡板。两扇门里，这次空着的是另一扇。",
+    "title": "Why Did the Ball Come Back?",
+    "titleZh": "这回球怎么又回来了",
+    "summary": "All week I’d rolled a ball along the arrow on the floor. When Mae came to watch, it rolled right back to my toes.",
+    "summaryZh": "一星期里，我顺着地上的箭头滚了几十次球。等梅教练过来看，球却原路滚回了我的鞋尖。",
     "storyParagraphs": [
-      "The foam ball hit the blocker with a little thump. Leo stared at the right-hand gate. There was a strip of tape beside his shoe that pointed straight at it. He’d been using that line all week. The visitors’ game was in an hour, and this time a helper had covered the gate while Leo got ready.",
-      "Mae picked up the strip that pointed right and kept the two gates in place. Before each roll, her helper could choose where to put the blocker. The game still gave a point for rolling the foam ball through either gate. Leo set his feet and went right again. The helper put a hand on the top of the blocker. Leo looked up and saw the gap on the left before he let go of the next ball.",
-      "On the next round the right gate was open again. Leo asked if he could move to the other end of the starting line. He tried the roll from there and had room for the ball to go through without touching the blocker. Mae asked what he’d seen that made him move. He pointed at the space between the edge of the blocker and the gate.",
-      "The first visitor got to choose where to put the blocker. She left the left gate open. Leo waited a moment, then sent the ball that way. The piece of tape lay in a curl in Mae’s palm."
+      "“I wasn’t trying to pass it to myself.”",
+      "The foam ball hit the board with a soft thud and rolled slowly back. I looked down. Right against the toe of my shoe.",
+      "Two little gates on the floor. One left, one right. It was open day. Mae, our coach, wanted me to show people how to play in a few minutes. One point for either gate. Stand anywhere behind the line.",
+      "All week I’d practised the right gate. I’d made an arrow out of tape by my feet. Follow the arrow and I almost always scored.",
+      "But this time the helper set a long board between me and the gates, right across my usual route.",
+      "“Should I make another arrow for the left?”",
+      "Mae crouched down, peeled up the tape and curled it in her palm.",
+      "“You pick where the board goes each round,” she told the helper.",
+      "Once the board was down I sent the ball to the right as usual. Thud. Back it came.",
+      "The helper reached to move the board. I asked her to leave it a moment.",
+      "From where I stood I could see daylight past the left edge of the board. There was the left gate, with a strip of floor leading to it. I rolled the ball that way. Right through the left gate.",
+      "Next round the board went a little to the left. I could see half the right gate. I took a few steps along the line and peered round the board.",
+      "“Mae, can I roll from this end?”",
+      "“Try it.”",
+      "I brought the ball over. It rolled past the edge of the board and through the right gate.",
+      "“What did you see that made you move?”",
+      "I pointed past the board. “Over there I could only see half the gate. From here I could see a path right to it, wider than the ball.”",
+      "Our first visitor arrived. She set the board in front of the right gate. “Your turn.”",
+      "I held the ball, waited till she’d moved her hand and rolled it to the left.",
+      "Mae opened her hand. The tape had curled up into a tiny snail."
     ],
     "storyParagraphsZh": [
-      "泡沫球扑一声撞上了挡板。小宋还盯着右边那扇门。他鞋边贴着一条正指着右门的胶带，这星期一直照着它滚。再过一个小时就给来参观的人开游戏了。这一回，他还没出手，助手就把右门给挡了。",
-      "梅教练揭下指向右门的那条胶带，把两扇门都留着。每回滚球以前，助手可以选挡板放在哪儿。泡沫球进任意一扇门还是得一分。小宋站好，又朝右边滚了一回。助手的手还搭在挡板上。小宋准备再滚之前抬眼看，发现左边有空当。",
-      "再下一轮，右门又开着了。小宋问能不能挪到发球线另一头。他从那儿试了一球，球可以不蹭挡板就过去。梅教练问他看见了什么才挪过去。他指着挡板边沿到门之间那段空地。",
-      "第一位游客可以自己选挡板放在哪儿。她把左门留空了。小宋等了一下，把球朝那边送了过去。揭下来的胶带还卷在梅教练手心里。"
+      "“我又没打算把球传给自己。”",
+      "泡沫球撞上挡板，扑一声，慢悠悠地滚了回来。我低头一看。好家伙，还正好贴着我的鞋尖。",
+      "地上两扇小门，一左一右。今天是开放日，梅教练要我一会儿给大家演示怎么玩。进哪一扇都算一分。站哪儿都行，脚别过发球线。这星期我专练右边那扇，拿胶带在脚边贴了支箭头，顺着箭头滚，十有八九能进。",
+      "可刚才，帮忙的姐姐把一块长挡板横在了我跟小门之间，正好挡住了我的老路线。",
+      "“那我再贴一支，指左边？”",
+      "梅教练蹲下来，把那条胶带揭了，卷在手心里。",
+      "她跟帮忙的姐姐说：“每一轮都由你来选，挡板摆在哪儿。”",
+      "挡板放好，我抱起球，照旧朝右边送。扑。它又回来了。",
+      "姐姐伸手要把挡板搬走。我叫她先别动。",
+      "从我这儿看过去，挡板左边露着一条亮缝，能看见左门，还有一截地板。球往那边一滚，骨碌碌，从左门穿了过去。",
+      "换一轮，挡板往左搬了搬。右门露出一半。我沿着发球线挪了几步，探头看了看。“梅教练，我能从这头滚吗？”",
+      "“试试。”",
+      "我把球也拿过来。它贴着板边滚进了右门。",
+      "“你看见什么才挪的？”",
+      "我指指挡板右边。“刚才那儿只能看见半个门。站到这头，通到门口的那条道就比球还宽了。”",
+      "这时第一个来玩的小姑娘到了。她把挡板往右门前一摆。“现在你滚呀。”",
+      "我把球抱在怀里，等她把手拿开，才往左边送。",
+      "梅教练摊开手。胶带已经卷成了一只小蜗牛。"
     ],
     "conceptName": "Constraints-led approach",
     "conceptNameZh": "限制导向训练",
     "explanationParagraphs": [
-      "A constraints-led approach changes features of a task or its environment so the learner has to use relevant information to find an action. Leo has rehearsed aiming along a fixed strip of tape. When the right gate is covered, that route fails. Mae keeps the two gates and the scoring rule and lets the blocker move, so Leo looks at the gap before deciding where to roll.",
-      "The blocker changes the available route in practice and in the visitors’ game. Mae still asks what Leo saw, prompting him to connect his choice with the information available at the time."
+      "In a constraints-led approach, a change to the task or setting invites someone to find a movement that fits what they see. Mae keeps the gates and scoring rule. The board can move, so the player looks for a clear route before each roll."
     ],
     "explanationParagraphsZh": [
-      "限制导向训练通过改变任务或环境中的条件，让学习者根据实际看到的信息寻找动作。小宋照着固定箭头练过，拦住右门以后，原来的滚球方向就失效了。教练保留两扇门和得分规则，让挡板的位置可以变，小宋就得看空当再决定从哪儿滚球。",
-      "练习中的挡板和参观者游戏里的挡板作用相同。它们都会改变哪条路线通得过。教练还问小宋看见了什么，使他有机会把动作和当时的信息联系起来。"
+      "限制导向训练会改变任务或环境中的某个条件，让人根据现场线索寻找合适的动作。梅教练保留了两扇门和得分规则，改变了挡板的位置。每次滚球前，孩子得先看看哪边有路。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29415,56 +29805,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "看哪个条件变了，再看小宋用哪条线索决定怎么滚球。",
-      "diagramTitle": "从照着箭头滚球，到看空当选择路线",
+      "intro": "地上没有箭头了，球往哪儿滚？",
+      "diagramTitle": "挡板两边的路",
       "diagramSteps": [
-        "照固定指向出手",
-        "让挡板的位置可以变",
-        "用空当决定从哪里滚",
-        "遇到新对手再看一次"
+        "看原来的方向",
+        "找另一条路",
+        "试着换位置"
       ],
       "diagramStepNotes": [
-        "过去练的一直是右门。彩排右门被挡，照旧滚球就撞板。",
-        "两扇门都能得分，助手在每轮之前选挡板的位置。",
-        "小宋看准门和挡板之间的空余，也能从发球线另一头试滚。",
-        "游客把左门留空，小宋看见后把球送过去。"
+        "挡板横在老路上，照旧往右滚，球就撞回来。",
+        "从板子左边能看见通往左门的地板，球可以从那里穿过去。",
+        "右门露出一半时，沿线走几步，能看见一条比球宽的路。"
       ],
       "mapping": [
-        "固定箭头 → 提前给了一条解法。",
-        "可移动挡板和开放的门 → 保留真实游戏里会变的信息。",
-        "发球位置、滚球方向 → 学习者根据当时信息作出的选择。"
+        "看原来的方向 → 挡板横在老路上，照旧往右滚，球就撞回来。",
+        "试着换位置 → 右门露出一半时，沿线走几步，能看见一条比球宽的路。"
       ],
-      "boundary": "这个小游戏只展示用相关线索改变选择。改变条件要能保留目标情境里的关键信息，还要给学习者适合的难度和必要反馈。",
-      "reflection": "桌上滚球游戏里，每轮会换一个挡板的位置。怎样布置练习可以让人学会看哪个通道空着？怎样观察他遇到新摆法时也能根据空当作决定？"
+      "boundary": "变化得和要玩的游戏有关。还要让难度合适，给学习者尝试和听取反馈的机会。",
+      "reflection": "如果只换地上箭头的颜色，孩子会需要重新判断球能从哪儿过去吗？"
     },
     "module": {
-      "intro": "Find the condition that changed and see what Leo looks at before making a choice.",
-      "diagramTitle": "From a fixed arrow to choosing an open route",
+      "intro": "With the arrow gone, where should the ball go?",
+      "diagramTitle": "Routes around the board",
       "diagramSteps": [
-        "Follow the fixed direction",
-        "Make the blocker’s position variable",
-        "Choose a route using the gap",
-        "Try again when a new player sets the blocker"
+        "Check the old line",
+        "Find another path",
+        "Change position"
       ],
       "diagramStepNotes": [
-        "The rehearsal blocks the right gate that Leo has been aiming for all week.",
-        "Either gate still scores a point. The helper chooses where to put the blocker before each round.",
-        "Leo notices the space at the gate and tries rolling from another point on the starting line.",
-        "The visitor leaves the left gate open and Leo rolls that way."
+        "The board blocks the usual route. A roll to the right comes straight back.",
+        "A strip of floor leads past the left edge to the left gate. The ball can roll through.",
+        "When only half the right gate shows, a few steps along the line reveal a route wider than the ball."
       ],
       "mapping": [
-        "Fixed tape arrow → A route selected in advance.",
-        "Moveable blocker and gates → Information the game actually gives the player.",
-        "Where and which way to roll → Choices the learner makes in response."
+        "Check the old line → The board blocks the usual route. A roll to the right comes straight back.",
+        "Change position → When only half the right gate shows, a few steps along the line reveal a route wider than the ball."
       ],
-      "boundary": "The demonstration shows a relevant cue changing a choice. Practice conditions need to preserve information that matters in the game and allow for suitable challenge and feedback.",
-      "reflection": "In a tabletop rolling game a blocker moves to a new position before each turn. How could practice help players notice the open route? What would show that someone can use the cue with a new layout?"
+      "boundary": "The change should preserve cues that matter in the game. Learners also need suitable difficulty, opportunities to try and feedback.",
+      "reflection": "Would changing just the colour of the arrow make the player look again for a clear route?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The foam ball hit the blocker with a little thump. Leo stared at the right-hand gate. There was a strip of tape beside his shoe that pointed straight at it. He’d been using that line all week. The visitors’ game was in an hour, and this time a helper had covered the gate while Leo got ready.\n\nMae picked up the strip that pointed right and kept the two gates in place. Before each roll, her helper could choose where to put the blocker. The game still gave a point for rolling the foam ball through either gate. Leo set his feet and went right again. The helper put a hand on the top of the blocker. Leo looked up and saw the gap on the left before he let go of the next ball.\n\nOn the next round the right gate was open again. Leo asked if he could move to the other end of the starting line. He tried the roll from there and had room for the ball to go through without touching the blocker. Mae asked what he’d seen that made him move. He pointed at the space between the edge of the blocker and the gate.\n\nThe first visitor got to choose where to put the blocker. She left the left gate open. Leo waited a moment, then sent the ball that way. The piece of tape lay in a curl in Mae’s palm.",
-    "storyBodyZh": "泡沫球扑一声撞上了挡板。小宋还盯着右边那扇门。他鞋边贴着一条正指着右门的胶带，这星期一直照着它滚。再过一个小时就给来参观的人开游戏了。这一回，他还没出手，助手就把右门给挡了。\n\n梅教练揭下指向右门的那条胶带，把两扇门都留着。每回滚球以前，助手可以选挡板放在哪儿。泡沫球进任意一扇门还是得一分。小宋站好，又朝右边滚了一回。助手的手还搭在挡板上。小宋准备再滚之前抬眼看，发现左边有空当。\n\n再下一轮，右门又开着了。小宋问能不能挪到发球线另一头。他从那儿试了一球，球可以不蹭挡板就过去。梅教练问他看见了什么才挪过去。他指着挡板边沿到门之间那段空地。\n\n第一位游客可以自己选挡板放在哪儿。她把左门留空了。小宋等了一下，把球朝那边送了过去。揭下来的胶带还卷在梅教练手心里。",
-    "explanation": "A constraints-led approach changes features of a task or its environment so the learner has to use relevant information to find an action. Leo has rehearsed aiming along a fixed strip of tape. When the right gate is covered, that route fails. Mae keeps the two gates and the scoring rule and lets the blocker move, so Leo looks at the gap before deciding where to roll.\n\nThe blocker changes the available route in practice and in the visitors’ game. Mae still asks what Leo saw, prompting him to connect his choice with the information available at the time.",
-    "explanationZh": "限制导向训练通过改变任务或环境中的条件，让学习者根据实际看到的信息寻找动作。小宋照着固定箭头练过，拦住右门以后，原来的滚球方向就失效了。教练保留两扇门和得分规则，让挡板的位置可以变，小宋就得看空当再决定从哪儿滚球。\n\n练习中的挡板和参观者游戏里的挡板作用相同。它们都会改变哪条路线通得过。教练还问小宋看见了什么，使他有机会把动作和当时的信息联系起来。"
+    "storyBody": "“I wasn’t trying to pass it to myself.”\n\nThe foam ball hit the board with a soft thud and rolled slowly back. I looked down. Right against the toe of my shoe.\n\nTwo little gates on the floor. One left, one right. It was open day. Mae, our coach, wanted me to show people how to play in a few minutes. One point for either gate. Stand anywhere behind the line.\n\nAll week I’d practised the right gate. I’d made an arrow out of tape by my feet. Follow the arrow and I almost always scored.\n\nBut this time the helper set a long board between me and the gates, right across my usual route.\n\n“Should I make another arrow for the left?”\n\nMae crouched down, peeled up the tape and curled it in her palm.\n\n“You pick where the board goes each round,” she told the helper.\n\nOnce the board was down I sent the ball to the right as usual. Thud. Back it came.\n\nThe helper reached to move the board. I asked her to leave it a moment.\n\nFrom where I stood I could see daylight past the left edge of the board. There was the left gate, with a strip of floor leading to it. I rolled the ball that way. Right through the left gate.\n\nNext round the board went a little to the left. I could see half the right gate. I took a few steps along the line and peered round the board.\n\n“Mae, can I roll from this end?”\n\n“Try it.”\n\nI brought the ball over. It rolled past the edge of the board and through the right gate.\n\n“What did you see that made you move?”\n\nI pointed past the board. “Over there I could only see half the gate. From here I could see a path right to it, wider than the ball.”\n\nOur first visitor arrived. She set the board in front of the right gate. “Your turn.”\n\nI held the ball, waited till she’d moved her hand and rolled it to the left.\n\nMae opened her hand. The tape had curled up into a tiny snail.",
+    "storyBodyZh": "“我又没打算把球传给自己。”\n\n泡沫球撞上挡板，扑一声，慢悠悠地滚了回来。我低头一看。好家伙，还正好贴着我的鞋尖。\n\n地上两扇小门，一左一右。今天是开放日，梅教练要我一会儿给大家演示怎么玩。进哪一扇都算一分。站哪儿都行，脚别过发球线。这星期我专练右边那扇，拿胶带在脚边贴了支箭头，顺着箭头滚，十有八九能进。\n\n可刚才，帮忙的姐姐把一块长挡板横在了我跟小门之间，正好挡住了我的老路线。\n\n“那我再贴一支，指左边？”\n\n梅教练蹲下来，把那条胶带揭了，卷在手心里。\n\n她跟帮忙的姐姐说：“每一轮都由你来选，挡板摆在哪儿。”\n\n挡板放好，我抱起球，照旧朝右边送。扑。它又回来了。\n\n姐姐伸手要把挡板搬走。我叫她先别动。\n\n从我这儿看过去，挡板左边露着一条亮缝，能看见左门，还有一截地板。球往那边一滚，骨碌碌，从左门穿了过去。\n\n换一轮，挡板往左搬了搬。右门露出一半。我沿着发球线挪了几步，探头看了看。“梅教练，我能从这头滚吗？”\n\n“试试。”\n\n我把球也拿过来。它贴着板边滚进了右门。\n\n“你看见什么才挪的？”\n\n我指指挡板右边。“刚才那儿只能看见半个门。站到这头，通到门口的那条道就比球还宽了。”\n\n这时第一个来玩的小姑娘到了。她把挡板往右门前一摆。“现在你滚呀。”\n\n我把球抱在怀里，等她把手拿开，才往左边送。\n\n梅教练摊开手。胶带已经卷成了一只小蜗牛。",
+    "explanation": "In a constraints-led approach, a change to the task or setting invites someone to find a movement that fits what they see. Mae keeps the gates and scoring rule. The board can move, so the player looks for a clear route before each roll.",
+    "explanationZh": "限制导向训练会改变任务或环境中的某个条件，让人根据现场线索寻找合适的动作。梅教练保留了两扇门和得分规则，改变了挡板的位置。每次滚球前，孩子得先看看哪边有路。"
   },
   {
     "id": "1015-tourism-carrying-capacity",
@@ -29473,29 +29857,57 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1015",
     "fieldTitle": "Travel tourism and leisure",
     "fieldTitleZh": "旅行、旅游与休闲",
-    "title": "There Were Still Tickets Today",
-    "titleZh": "今天明明还有票",
-    "summary": "The park has sixty tickets left today. At the path to the window for watching birds, Gail has already put up a rope.",
-    "summaryZh": "公园今天还有六十张票。可孩子要去的看鸟窗前，赵姐已经拉上了绳。",
+    "title": "But There Are Sixty Tickets Left",
+    "titleZh": "还有六十张票呢",
+    "summary": "Mum had two tickets and the board said the park had sixty more for sale. Someone had just tied a rope across the path to the bird window.",
+    "summaryZh": "妈妈手里有两张票，牌子上说今天还卖六十张。去看鸟的那条小路，却刚刚拦上了一根绳。",
     "storyParagraphs": [
-      "“What can you see through the window now?” The child had two park tickets in his hand. He wanted to see the bird that dived for fish in the river. Gail was putting a rope across the little path to the bird window. The board back at the entrance said there were sixty tickets left.",
-      "On a dry day the year before, some visitors went to the old pump house and some went along the river. Both paths were open. It had just rained. The wider riverside path was closed for now and everyone was asking for the same window. People at the back of the queue stepped onto the wet grass and left a line of muddy prints. Two residents with shopping bags had to wait for a way through.",
-      "Gail noted where people were waiting at the busiest point, where they’d stepped onto the grass and how long residents had to wait. The park could still sell tickets for the day, but there was no more room to wait on this path without standing on the grass. She paused entry to the bird path and brought out the time cards they usually used for small school groups. She’d let a few people in at a time. She pointed anyone who didn’t want to wait towards the old pump house to see the bird photographs and asked a colleague to check whether a queue was forming there instead.",
-      "The child and his mum went to the pump house first and came back later. Gail waited for someone with a shopping bag to come out along the path before she unhooked the rope. At the window, the child asked his mum if the bird that had just flown past was the one with the pointed beak from the photograph."
+      "I could see it whenever I closed my eyes.",
+      "A flash of blue across the glass. A pointed beak shooting into the water like an arrow.",
+      "“Come on,” said Mum.",
+      "I opened my eyes. A ranger had just put up a rope at the head of the queue for the bird window by the river.",
+      "“But we’ve got tickets!” I pointed to the two in Mum’s hand. The board at the park gate said there were still sixty left today.",
+      "The ranger beckoned. “Step back a little. Look over there.”",
+      "It had poured last night. The wide path to the river was closed and everyone going to see the birds had squeezed onto this narrow one. People at the back had to step onto wet grass. I followed the muddy footprints with my eyes. At the far end a woman stood perfectly still with her shopping.",
+      "“Is she in the queue too?”",
+      "“She’s trying to get home.” The ranger asked the people in line to move aside and the woman squeezed through.",
+      "The ranger marked where the queue ended, how far the footprints went into the grass and how long the woman had waited. She handed out cards. A few people for each time slot. We were to come back at the time on ours.",
+      "“Where can we go now?”",
+      "She pointed to the old pump house.",
+      "There was a bird there too, in a picture behind glass. I leaned in for a long look. Blue back, pointed beak. The little fish underneath hadn’t had time to get away.",
+      "At the time on our card we went back to the rope with a few other people. This time we all fitted on the path. Nobody had to stand on the grass. The woman had taken her shopping home and was coming back with an empty basket.",
+      "She passed. The rope came up.",
+      "I got to the window and was about to ask Mum how long we’d have to wait when a bit of blue flashed across the glass.",
+      "One glimpse of that beak and it was gone.",
+      "“Mum! Could it be the one in the pump house picture? The very same point on the beak!”"
     ],
     "storyParagraphsZh": [
-      "“现在窗里能看见什么？”孩子抓着两张公园票，想看河上那只会俯冲抓鱼的鸟。赵姐正给去看鸟窗的小道系一根绳。入口的小牌子写着，今天还有六十张票。",
-      "去年晴天，来的人有的去旧泵房，有的到河边，两条路都能走。今天刚下过雨，河边的大路暂时不通，来的人一下都问同一扇窗。队尾有人退到湿草上，昨天没脚印的地方多了一排泥印。旁边借这条路回家的两个人，也得提着菜站在原地等。",
-      "赵姐在小道这一段记下人最多时的等候位置、泥印和居民过不去的时间。全天公园还有余票，小道这会儿却已经放不下等候的人，除非再往草上站。她先暂停这一段，拿出本来供学校小团用的时段牌，隔一阵才放一小组去窗前。另给不想等的人指了去旧泵房看河鸟照片的路，留同事照看有没有把队伍挤到那边。",
-      "孩子和妈妈先去了泵房。晚一点他们又回来。两人进去前，赵姐等一个拎菜的人从小道上走出来，才解开绳。孩子摸着窗台问妈妈，照片里那只鸟嘴尖尖的，窗外刚飞过的会不会就是它。"
+      "我把眼睛闭上，就能看见它。",
+      "蓝光从玻璃前头一闪，一张尖尖的嘴，箭头一样往水里扎。",
+      "“走吧。”妈妈说。",
+      "我睁开眼睛。去河边观鸟窗的队伍前面，工作人员刚拉起一根绳。",
+      "“可是我们有票！”我指着妈妈手里的两张。公园大门口明明还写着，今天还有六十张票。",
+      "工作人员朝我招手。“先往后退一点，你看那边。”",
+      "昨晚下了一场大雨。通河边的大路封了，来看鸟的人全挤在这条小路上。排到最后的人只好踩到湿草里。沿着鞋印望过去，一位拎着菜的阿姨站在对面，一动也不动。",
+      "“她也在排队吗？”",
+      "“她想回家。”工作人员侧身招呼排队的人让了让，那位阿姨才挤过来。",
+      "工作人员记下队伍排到哪儿，脚印伸进草地多远，阿姨等了多久。她给大家发了小卡片，每几个人一个时间，到点再来。",
+      "“现在上哪儿去呢？”我问。",
+      "她指给我看旧泵房。",
+      "泵房里也有一只鸟，在玻璃框里的照片上。我趴过去看了半天。蓝背，尖嘴，底下那条小鱼还没来得及逃。",
+      "到了卡片上的时间，我们跟另外几个人回到绳子边。这回，大家都站得下，谁也没踩到草地。那个阿姨已经把菜送回家，正拎着空篮子往外走。",
+      "她一过，绳子就解开了。",
+      "我扑到窗台上，刚想问妈妈要站多久，玻璃外面闪过一道蓝。",
+      "那张嘴，只来得及看一眼。",
+      "“妈！会不会就是泵房里拍的那一只？连嘴尖儿都一样！”"
     ],
     "conceptName": "Tourism carrying capacity",
     "conceptNameZh": "旅游承载力",
     "explanationParagraphs": [
-      "Tourism carrying capacity is about what amount and kinds of use can take place while the desired conditions and experience are maintained. The park still has tickets, but after rain visitors gather on one small path, blocking residents and trampling wet grass. A decision about the actual path and time can address those effects by pausing entry, offering a different place or using smaller groups."
+      "Tourism carrying capacity asks how much use and what activities a place can accommodate at a given time while protecting the environment, residents’ lives and visitors’ experience. Tickets left for the whole park tell us little about this one wet path."
     ],
     "explanationParagraphsZh": [
-      "旅游承载力关心在某个地点和时段，可以容纳哪种、多少使用，同时维持想保护的条件和体验。今天全园还有票，但雨后只有一条路通看鸟窗，挤满的队伍挡住居民，也踩到湿草。按小道的实际情况暂缓进入，让来的人选不同地点或时段，比只看全天总票数更贴近问题。"
+      "旅游承载力关心一个地方在某个时段能容纳多少人、哪些活动，同时照顾环境、居民生活和游客体验。全园当天的余票数，回答不了雨后这条小路还能让多少人一起去看鸟。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29506,58 +29918,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先写清想维持的条件，再看人实际在哪、什么时候聚在一起。",
-      "diagramTitle": "为什么有票还要暂停一条路",
+      "intro": "买了票，为什么还要等？",
+      "diagramTitle": "小路上的三种线索",
       "diagramSteps": [
-        "确认需要维持什么",
-        "对照开放地点",
-        "记下出现的变化",
-        "按地点和时段应对",
-        "看别处是否出现积压"
+        "路面",
+        "过路人",
+        "观鸟人"
       ],
       "diagramStepNotes": [
-        "保住湿草边，让居民和游客能经过，同时让人有机会在窗前看鸟。",
-        "大路暂时不通，人向同一条小道集中。",
-        "留下多少排队空间，草上有脚印，居民等多久。",
-        "小道暂缓，安排小组分时；泵房也是可选活动。",
-        "同事看泵房有无队伍，晚一点再核小道是否留出路。"
+        "大路封闭。人群挤到小路上，鞋印一直伸进湿草地。",
+        "队伍拦住了回家的居民。等候时间也值得记下来。",
+        "按卡片上的时间分小组回来，人能站在路上，也能给别人让路。"
       ],
       "mapping": [
-        "票房的余票 → 全园全天的数量。",
-        "小道脚印、等待与通行 → 此处此时的承载条件。"
+        "路面 → 大路封闭。人群挤到小路上，鞋印一直伸进湿草地。",
+        "观鸟人 → 按卡片上的时间分小组回来，人能站在路上，也能给别人让路。"
       ],
-      "boundary": "今天的地点、时段和雨后状态改变了可接待的使用。另一个日子，或活动、人群分布和可达空间变了，应按当地新记录重新判断。",
-      "reflection": "街区艺术节全日未满额，雨后观众都挤同一狭廊，旁通的居民路线被挡，边上潮土被压。你希望维持什么？怎样分流、暂缓，并看别处是否积压？"
+      "boundary": "路况、活动和人群分布变了，要按新情况再判断。六十张是公园的余票，不能当作小路的限额。",
+      "reflection": "大路重开后，你会再到哪儿看一看，才考虑改变分组办法？"
     },
     "module": {
-      "intro": "Name the conditions you want to maintain and check where and when people actually gather.",
-      "diagramTitle": "Why the path can pause while the park still has tickets",
+      "intro": "Why wait with a ticket in hand?",
+      "diagramTitle": "Three clues on the path",
       "diagramSteps": [
-        "Name the conditions that matter",
-        "Check what places are open",
-        "Record what is changing",
-        "Respond by place and time",
-        "Keep track of other places"
+        "Ground",
+        "Neighbours",
+        "Birdwatchers"
       ],
       "diagramStepNotes": [
-        "Protect the wet edge, allow passage and give people a chance to see the birds.",
-        "The wider path is closed, so visitors gather at one window.",
-        "Look at the waiting space, footprints and the wait for people passing through.",
-        "Pause the small path, offer timed groups and point out the pump house.",
-        "Check whether lines build up at the pump house and whether there is space on the path again."
+        "The wide route is closed. People spill off the narrow path, leaving footprints in the wet grass.",
+        "The queue blocks someone going home. Her wait is worth recording too.",
+        "Returning in timed groups gives visitors room to stay on the path and let others pass."
       ],
       "mapping": [
-        "Tickets left at the entrance → A number for the whole park and day.",
-        "Trampling, waiting and the way through → Conditions at one site and hour."
+        "Ground → The wide route is closed. People spill off the narrow path, leaving footprints in the wet grass.",
+        "Birdwatchers → Returning in timed groups gives visitors room to stay on the path and let others pass."
       ],
-      "boundary": "The weather, open space, timing and types of use can change. Decide again if the observation or desired conditions change; the story’s daily ticket figure is not a lasting limit for a particular path.",
-      "reflection": "A street arts festival has places left overall. After rain, crowds fill one narrow corridor, block the residents’ passage and tread on wet ground. What conditions would you maintain? What would you monitor when pausing or redirecting people?"
+      "boundary": "Reassess as routes, activities and the distribution of visitors change. Sixty is the number of tickets left for the park. The path needs its own assessment.",
+      "reflection": "When the wide route reopens, what would you check before changing the groups again?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“What can you see through the window now?” The child had two park tickets in his hand. He wanted to see the bird that dived for fish in the river. Gail was putting a rope across the little path to the bird window. The board back at the entrance said there were sixty tickets left.\n\nOn a dry day the year before, some visitors went to the old pump house and some went along the river. Both paths were open. It had just rained. The wider riverside path was closed for now and everyone was asking for the same window. People at the back of the queue stepped onto the wet grass and left a line of muddy prints. Two residents with shopping bags had to wait for a way through.\n\nGail noted where people were waiting at the busiest point, where they’d stepped onto the grass and how long residents had to wait. The park could still sell tickets for the day, but there was no more room to wait on this path without standing on the grass. She paused entry to the bird path and brought out the time cards they usually used for small school groups. She’d let a few people in at a time. She pointed anyone who didn’t want to wait towards the old pump house to see the bird photographs and asked a colleague to check whether a queue was forming there instead.\n\nThe child and his mum went to the pump house first and came back later. Gail waited for someone with a shopping bag to come out along the path before she unhooked the rope. At the window, the child asked his mum if the bird that had just flown past was the one with the pointed beak from the photograph.",
-    "storyBodyZh": "“现在窗里能看见什么？”孩子抓着两张公园票，想看河上那只会俯冲抓鱼的鸟。赵姐正给去看鸟窗的小道系一根绳。入口的小牌子写着，今天还有六十张票。\n\n去年晴天，来的人有的去旧泵房，有的到河边，两条路都能走。今天刚下过雨，河边的大路暂时不通，来的人一下都问同一扇窗。队尾有人退到湿草上，昨天没脚印的地方多了一排泥印。旁边借这条路回家的两个人，也得提着菜站在原地等。\n\n赵姐在小道这一段记下人最多时的等候位置、泥印和居民过不去的时间。全天公园还有余票，小道这会儿却已经放不下等候的人，除非再往草上站。她先暂停这一段，拿出本来供学校小团用的时段牌，隔一阵才放一小组去窗前。另给不想等的人指了去旧泵房看河鸟照片的路，留同事照看有没有把队伍挤到那边。\n\n孩子和妈妈先去了泵房。晚一点他们又回来。两人进去前，赵姐等一个拎菜的人从小道上走出来，才解开绳。孩子摸着窗台问妈妈，照片里那只鸟嘴尖尖的，窗外刚飞过的会不会就是它。",
-    "explanation": "Tourism carrying capacity is about what amount and kinds of use can take place while the desired conditions and experience are maintained. The park still has tickets, but after rain visitors gather on one small path, blocking residents and trampling wet grass. A decision about the actual path and time can address those effects by pausing entry, offering a different place or using smaller groups.",
-    "explanationZh": "旅游承载力关心在某个地点和时段，可以容纳哪种、多少使用，同时维持想保护的条件和体验。今天全园还有票，但雨后只有一条路通看鸟窗，挤满的队伍挡住居民，也踩到湿草。按小道的实际情况暂缓进入，让来的人选不同地点或时段，比只看全天总票数更贴近问题。"
+    "storyBody": "I could see it whenever I closed my eyes.\n\nA flash of blue across the glass. A pointed beak shooting into the water like an arrow.\n\n“Come on,” said Mum.\n\nI opened my eyes. A ranger had just put up a rope at the head of the queue for the bird window by the river.\n\n“But we’ve got tickets!” I pointed to the two in Mum’s hand. The board at the park gate said there were still sixty left today.\n\nThe ranger beckoned. “Step back a little. Look over there.”\n\nIt had poured last night. The wide path to the river was closed and everyone going to see the birds had squeezed onto this narrow one. People at the back had to step onto wet grass. I followed the muddy footprints with my eyes. At the far end a woman stood perfectly still with her shopping.\n\n“Is she in the queue too?”\n\n“She’s trying to get home.” The ranger asked the people in line to move aside and the woman squeezed through.\n\nThe ranger marked where the queue ended, how far the footprints went into the grass and how long the woman had waited. She handed out cards. A few people for each time slot. We were to come back at the time on ours.\n\n“Where can we go now?”\n\nShe pointed to the old pump house.\n\nThere was a bird there too, in a picture behind glass. I leaned in for a long look. Blue back, pointed beak. The little fish underneath hadn’t had time to get away.\n\nAt the time on our card we went back to the rope with a few other people. This time we all fitted on the path. Nobody had to stand on the grass. The woman had taken her shopping home and was coming back with an empty basket.\n\nShe passed. The rope came up.\n\nI got to the window and was about to ask Mum how long we’d have to wait when a bit of blue flashed across the glass.\n\nOne glimpse of that beak and it was gone.\n\n“Mum! Could it be the one in the pump house picture? The very same point on the beak!”",
+    "storyBodyZh": "我把眼睛闭上，就能看见它。\n\n蓝光从玻璃前头一闪，一张尖尖的嘴，箭头一样往水里扎。\n\n“走吧。”妈妈说。\n\n我睁开眼睛。去河边观鸟窗的队伍前面，工作人员刚拉起一根绳。\n\n“可是我们有票！”我指着妈妈手里的两张。公园大门口明明还写着，今天还有六十张票。\n\n工作人员朝我招手。“先往后退一点，你看那边。”\n\n昨晚下了一场大雨。通河边的大路封了，来看鸟的人全挤在这条小路上。排到最后的人只好踩到湿草里。沿着鞋印望过去，一位拎着菜的阿姨站在对面，一动也不动。\n\n“她也在排队吗？”\n\n“她想回家。”工作人员侧身招呼排队的人让了让，那位阿姨才挤过来。\n\n工作人员记下队伍排到哪儿，脚印伸进草地多远，阿姨等了多久。她给大家发了小卡片，每几个人一个时间，到点再来。\n\n“现在上哪儿去呢？”我问。\n\n她指给我看旧泵房。\n\n泵房里也有一只鸟，在玻璃框里的照片上。我趴过去看了半天。蓝背，尖嘴，底下那条小鱼还没来得及逃。\n\n到了卡片上的时间，我们跟另外几个人回到绳子边。这回，大家都站得下，谁也没踩到草地。那个阿姨已经把菜送回家，正拎着空篮子往外走。\n\n她一过，绳子就解开了。\n\n我扑到窗台上，刚想问妈妈要站多久，玻璃外面闪过一道蓝。\n\n那张嘴，只来得及看一眼。\n\n“妈！会不会就是泵房里拍的那一只？连嘴尖儿都一样！”",
+    "explanation": "Tourism carrying capacity asks how much use and what activities a place can accommodate at a given time while protecting the environment, residents’ lives and visitors’ experience. Tickets left for the whole park tell us little about this one wet path.",
+    "explanationZh": "旅游承载力关心一个地方在某个时段能容纳多少人、哪些活动，同时照顾环境、居民生活和游客体验。全园当天的余票数，回答不了雨后这条小路还能让多少人一起去看鸟。"
   },
   {
     "id": "1015-experience-economy",
@@ -29566,29 +29970,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1015",
     "fieldTitle": "Travel tourism and leisure",
     "fieldTitleZh": "旅行、旅游与休闲",
-    "title": "The Ticket That Came Out Crooked",
-    "titleZh": "那张票印歪了",
-    "summary": "Every souvenir ticket carries the same station. Alfie wants one for the place his nan used to get off the train.",
-    "summaryZh": "每张纪念票都印着同一个站名。小木想印的，却是外婆小时候下车的那一站。",
+    "title": "Pass Me the Crooked One",
+    "titleZh": "给我那只歪的",
+    "summary": "Two cups in our cupboard. Gold lettering on one. A low, crooked handle on the other. My daughter always asks for the second one.",
+    "summaryZh": "橱柜里两只茶杯，一只印了金字，一只把手安得低，还歪到了一边。女儿每回都要后面那只。",
     "storyParagraphs": [
-      "At the old railway station each visitor got a printed ticket to take home. All the gold souvenir tickets carried the same station name. Alfie looked at his and said that wasn’t the stop his nan remembered. He pulled an old timetable from his pocket. She’d stuck a marker beside the name.",
-      "Ruth, the attendant, was just about to take a box of ready-printed tickets to the exit. Alfie asked if they could print one for Nan’s stop. She brought them to the worktable and stayed with them as they picked out the wooden letters for the name. Nan found the letters and Alfie put them in order. Ruth asked where he wanted the blank card and helped print the line. Alfie pointed to a spot a little askew, and the last letter came out lower than the first.",
-      "Alfie stared at it. Nan said she could still read it. That was the stop where she’d got off when she was his age. She showed him the time on the old schedule and told him whom she used to go and see when she got there. Alfie tucked the crooked ticket into the timetable. Ruth didn’t need to fetch him one with a straight line.",
-      "Ruth talked to the shop about giving people a choice. Anyone with a train to catch could still pick up a ticket straight away. Anyone who wanted to make one could book a short slot, with someone from the counter there to help. They wouldn’t turn out a whole box of tickets in the same time. When they closed on Sunday, a mother and daughter were still at the window with an old timetable of their own, trying to agree how to say the name."
+      "Forty people watched a lump of wet clay grow into a cup on my wheel. By the exit forty souvenir cups stood in a row, each stamped in gold.",
+      "I had a little clay left in my hand. I was about to finish when a small hand went up.",
+      "“Dad, could I try that clay you’re holding?”",
+      "My daughter. She’d come with her mother to watch me give a demonstration at the old pottery.",
+      "I put the last lump on the wheel and held it steady. She cupped her hands round the clay. Once it looked roughly like a cup she wanted to give it a handle. It hung a little low, off to one side. Her mother marked the base so we’d know it after firing.",
+      "When I looked up the next group was crowding the door.",
+      "“Let’s give them a go too,” said my colleague.",
+      "He gave everyone a lump of clay and a seat at the table to pinch a cup by hand. To save time I held up my daughter’s cup. “Tilt the handle a little to the left. Like this.”",
+      "When the last row stood up I looked down at the table. A whole table of handles, all leaning to the left at exactly the same angle.",
+      "Later the pottery dropped one demonstration a day to make time for visitors to try things their own way. Some wanted a turn. Some preferred to sit and watch. We put up a drying shelf in the corner. The first cup on it had two handles like a pair of ears.",
+      "Some people left with just the clay under their nails. Some put their names down and came back for fired cups.",
+      "That first day my daughter took home her souvenir cup stamped in gold. When the crooked cup came out of the kiln, she put the two side by side in the cupboard. Two years went by.",
+      "At breakfast one morning I took out the one with gold lettering.",
+      "“Pass me the crooked one,” she said.",
+      "“Even the outside of the handle’s got a little chip now.”",
+      "“Right here.” She rested her thumb on the low handle. “That’s where I like it.”",
+      "The gold cup still hasn’t held a drop.",
+      "I filled the crooked one to the brim with tea."
     ],
     "storyParagraphsZh": [
-      "老车站给参观的人印一张票带回家。金字纪念票都印着同一个站名。小木拿到自己的一张，说外婆记得的可不是上面那个站。他从口袋里抽出外婆带来的旧车次表，地名贴着她做的小记号。",
-      "印票员方岚刚要把盒里印好的票送去出口，听小木问能不能把外婆那站印出来。她让他们到桌边，在她照看下从木活字里挑出地名用的字。外婆从木块里找字，小木把它们顺起来。方岚问他空白卡要放在哪儿，帮他把那行字印上去。小木指定的位置有点歪，出来的地名最后一个字比第一个低。",
-      "小木先是愣住，外婆说还认得出来，正是她小时候下车那个站。她指给小木看旧车次表上的出发时刻，又讲下车后去见谁。小木把歪字的那张放进旧车次表里，没有要方岚再取一张字齐的。",
-      "方岚跟店里商量，赶车的人照样可以拿一张现成的票，想拼地名的人下一场可约一小段时间，她得从柜台匀出人在桌边照看。原来一盒印完就走，现在同样的时间做不了那么多份。周日打烊，一对母女坐在窗边，拿着自己的旧时刻表，还在争那个站名怎么念。"
+      "四十个人围着我，看一团湿泥在转盘上慢慢长成一只杯子。出口那边，四十只印着金字的纪念杯，已经排好了队。",
+      "我手里还剩一小团泥。正准备收工，人堆里伸出一只手。",
+      "“爸爸，我能试试你手里那团泥吗？”",
+      "我女儿。她跟妈妈来看我给老窑场做演示。",
+      "我把剩下的泥放上去，扶着转盘。她两手往泥里一合。等杯子有了个大概的样子，她又要给它安把手。把手低了一截，歪到了一边。妈妈在杯底做了个记号，等烧好再来认。等我抬头，下一场的人已经挤到门口了。",
+      "“下一场，也让大家试试吧。”同事说。",
+      "他给每人分了团泥，请大家在桌边捏小杯子。为赶时间，我举起女儿的杯子。“把手往左歪一点，像这样。”",
+      "最后一排人一站起来，我就看见满桌子的杯把手，齐刷刷地往左歪。",
+      "后来窑场把每天的演示减了一场，专门留了段时间让人自己想怎么做。有人愿意试，有人只想坐着看。角落里添了个晾泥坯的架子，头一个摆上去的杯子长了两只耳朵。有人走的时候，只带走指甲缝里一点泥。有人写上名字，过些日子再来领烧好的杯子。",
+      "女儿当天只领到了那只印金字的纪念杯。等歪杯子也烧好了，她把两只杯子并排摆进橱柜。两年过去了。",
+      "有天吃早饭，我从柜子里拿出那只印金字的杯子。",
+      "“给我那只歪的。”她说。",
+      "“把手外边都磕了一小点了。”",
+      "“就这儿。”她把拇指往那个偏低的把手上一搭。“我最喜欢搁这儿。”",
+      "金字杯到现在还没盛过一滴水。",
+      "歪的那只，我给她倒了满满一杯茶。"
     ],
     "conceptName": "Experience economy",
     "conceptNameZh": "体验经济",
     "explanationParagraphs": [
-      "The experience economy looks at the value visitors can find in what they do, as well as what they take home. Here, a ready-made ticket is one option. Nan and Alfie can also choose a stop from their own timetable and help set its name. The ticket matters to them because of what they did and remembered together. Ruth can make that possible with space and help. She cannot guarantee the same memory for everyone."
+      "The experience economy looks at what happens to someone during a visit and the value it holds for them. The pottery can offer time, clay and a shelf, with the choice to watch, make something or come back for a cup. Every time the daughter drinks tea she can feel the handle she placed herself."
     ],
     "explanationParagraphsZh": [
-      "体验经济关注到访者经历的活动可以带来怎样的价值。现成票可以留作纪念，在老车站也可以让来访者拿着自己的旧时刻表挑地名、参与排字，在共同做的过程中把票变成与自己经历相关的东西。方岚能安排选择、材料和有人看顾的时间，不会因此知道每个人会怎样记这一次。"
+      "体验经济关注人在一次活动中经历了什么，以及这段经历对他有什么价值。窑场可以留出时间，备好泥和架子，让来访者选看演示、自己捏或过些天再来领杯子。女儿每次喝茶，还能摸到自己当年安的把手。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29599,58 +30029,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "问参与者愿意做什么，然后把工具和时间留给那一种选择。",
-      "diagramTitle": "纪念票怎样变成这家人的票",
+      "intro": "为什么两只杯子里，只有一只盛过茶？",
+      "diagramTitle": "歪到左边的把手",
       "diagramSteps": [
-        "先看看现成的票",
-        "听他们带来的记忆",
-        "给参与的人留出位置",
-        "让物件带回这次经历",
-        "为两种来访方式留出选择"
+        "女儿自己试",
+        "下一场照着做",
+        "留出时间"
       ],
       "diagramStepNotes": [
-        "每人都有一张印齐的纪念票。",
-        "外婆记得的站和她带来的旧表有关。",
-        "印票员留时间、指导操作，祖孙选字。",
-        "小木保留的就是那张稍歪的票，他夹在旧时刻表里。",
-        "赶时间仍可直接领；愿意参与的可约短时段。"
+        "把手安得低，她的拇指搁在上面刚好。",
+        "大家按示范往左歪，杯子看起来很像，做选择的机会却少了。",
+        "有人看，有人捏，有人回来领。各人可以挑自己喜欢的参与方式。"
       ],
       "mapping": [
-        "准备好的普通票 → 可直接带走的纪念物。",
-        "选地名、共同排字和听外婆讲故事 → 实际参与赋予的体验。"
+        "女儿自己试 → 把手安得低，她的拇指搁在上面刚好。",
+        "留出时间 → 有人看，有人捏，有人回来领。各人可以挑自己喜欢的参与方式。"
       ],
-      "boundary": "可以让人选、提供指导并保留时间，这不保证每个人都会留下同样的记忆，也不要求每个人都动手。",
-      "reflection": "老磨坊原来摆现成纪念品，来访家庭想用旧图挑一个亲人经常工作的房间做纪念贴。怎样保留旁观与选择、支持自愿参与？时间和人力花在哪里？能保证每人留下同样记忆吗？"
+      "boundary": "提供材料和指导不能保证每个人都留下同样的记忆。坐着看也可能有特别的收获。",
+      "reflection": "如果你只想在旁边看，窑场可以给你什么选择？"
     },
     "module": {
-      "intro": "Make room for what visitors want to do, with the time and support they need.",
-      "diagramTitle": "How the ticket became personal",
+      "intro": "Why has only one cup held tea?",
+      "diagramTitle": "The handle that leans left",
       "diagramSteps": [
-        "Look at the ready-made ticket",
-        "Hear what the family brings",
-        "Let them take part if they choose",
-        "Keep what comes out of the experience",
-        "Keep both options available"
+        "Her own try",
+        "The next group",
+        "More time"
       ],
       "diagramStepNotes": [
-        "Everyone can pick up the same finished ticket.",
-        "Nan and Alfie bring their own timetable and a story about a different stop.",
-        "Ruth gives them time to choose and set out letters and helps with printing.",
-        "Alfie takes the crooked one and tucks it into their timetable.",
-        "Visitors can take the ready-made ticket or book a short time to make one."
+        "The low handle suits her thumb.",
+        "Everyone copies the same tilt. The cups look alike and visitors have little say in the shape.",
+        "People can watch, work the clay or return for a piece. They choose how to take part."
       ],
       "mapping": [
-        "A ticket ready to take home → A physical souvenir.",
-        "Choosing, doing and remembering together → Value in the experience around the object."
+        "Her own try → The low handle suits her thumb.",
+        "More time → People can watch, work the clay or return for a piece. They choose how to take part."
       ],
-      "boundary": "A venue can offer materials, time and assistance while leaving people free to watch. Different visitors may remember or value different things.",
-      "reflection": "An old mill sells ready-made souvenirs. A family wants to choose a room from an old plan, where a relative worked, and make its own label. How could the staff support participation without requiring it, and what time or staff trade-off might that have? Would everyone take home the same memory?"
+      "boundary": "Materials and guidance cannot guarantee the same memory for everyone. Watching can be special too.",
+      "reflection": "If you wanted to watch, what choices could the pottery offer you?"
     },
     "collection": "field-core-fables",
-    "storyBody": "At the old railway station each visitor got a printed ticket to take home. All the gold souvenir tickets carried the same station name. Alfie looked at his and said that wasn’t the stop his nan remembered. He pulled an old timetable from his pocket. She’d stuck a marker beside the name.\n\nRuth, the attendant, was just about to take a box of ready-printed tickets to the exit. Alfie asked if they could print one for Nan’s stop. She brought them to the worktable and stayed with them as they picked out the wooden letters for the name. Nan found the letters and Alfie put them in order. Ruth asked where he wanted the blank card and helped print the line. Alfie pointed to a spot a little askew, and the last letter came out lower than the first.\n\nAlfie stared at it. Nan said she could still read it. That was the stop where she’d got off when she was his age. She showed him the time on the old schedule and told him whom she used to go and see when she got there. Alfie tucked the crooked ticket into the timetable. Ruth didn’t need to fetch him one with a straight line.\n\nRuth talked to the shop about giving people a choice. Anyone with a train to catch could still pick up a ticket straight away. Anyone who wanted to make one could book a short slot, with someone from the counter there to help. They wouldn’t turn out a whole box of tickets in the same time. When they closed on Sunday, a mother and daughter were still at the window with an old timetable of their own, trying to agree how to say the name.",
-    "storyBodyZh": "老车站给参观的人印一张票带回家。金字纪念票都印着同一个站名。小木拿到自己的一张，说外婆记得的可不是上面那个站。他从口袋里抽出外婆带来的旧车次表，地名贴着她做的小记号。\n\n印票员方岚刚要把盒里印好的票送去出口，听小木问能不能把外婆那站印出来。她让他们到桌边，在她照看下从木活字里挑出地名用的字。外婆从木块里找字，小木把它们顺起来。方岚问他空白卡要放在哪儿，帮他把那行字印上去。小木指定的位置有点歪，出来的地名最后一个字比第一个低。\n\n小木先是愣住，外婆说还认得出来，正是她小时候下车那个站。她指给小木看旧车次表上的出发时刻，又讲下车后去见谁。小木把歪字的那张放进旧车次表里，没有要方岚再取一张字齐的。\n\n方岚跟店里商量，赶车的人照样可以拿一张现成的票，想拼地名的人下一场可约一小段时间，她得从柜台匀出人在桌边照看。原来一盒印完就走，现在同样的时间做不了那么多份。周日打烊，一对母女坐在窗边，拿着自己的旧时刻表，还在争那个站名怎么念。",
-    "explanation": "The experience economy looks at the value visitors can find in what they do, as well as what they take home. Here, a ready-made ticket is one option. Nan and Alfie can also choose a stop from their own timetable and help set its name. The ticket matters to them because of what they did and remembered together. Ruth can make that possible with space and help. She cannot guarantee the same memory for everyone.",
-    "explanationZh": "体验经济关注到访者经历的活动可以带来怎样的价值。现成票可以留作纪念，在老车站也可以让来访者拿着自己的旧时刻表挑地名、参与排字，在共同做的过程中把票变成与自己经历相关的东西。方岚能安排选择、材料和有人看顾的时间，不会因此知道每个人会怎样记这一次。"
+    "storyBody": "Forty people watched a lump of wet clay grow into a cup on my wheel. By the exit forty souvenir cups stood in a row, each stamped in gold.\n\nI had a little clay left in my hand. I was about to finish when a small hand went up.\n\n“Dad, could I try that clay you’re holding?”\n\nMy daughter. She’d come with her mother to watch me give a demonstration at the old pottery.\n\nI put the last lump on the wheel and held it steady. She cupped her hands round the clay. Once it looked roughly like a cup she wanted to give it a handle. It hung a little low, off to one side. Her mother marked the base so we’d know it after firing.\n\nWhen I looked up the next group was crowding the door.\n\n“Let’s give them a go too,” said my colleague.\n\nHe gave everyone a lump of clay and a seat at the table to pinch a cup by hand. To save time I held up my daughter’s cup. “Tilt the handle a little to the left. Like this.”\n\nWhen the last row stood up I looked down at the table. A whole table of handles, all leaning to the left at exactly the same angle.\n\nLater the pottery dropped one demonstration a day to make time for visitors to try things their own way. Some wanted a turn. Some preferred to sit and watch. We put up a drying shelf in the corner. The first cup on it had two handles like a pair of ears.\n\nSome people left with just the clay under their nails. Some put their names down and came back for fired cups.\n\nThat first day my daughter took home her souvenir cup stamped in gold. When the crooked cup came out of the kiln, she put the two side by side in the cupboard. Two years went by.\n\nAt breakfast one morning I took out the one with gold lettering.\n\n“Pass me the crooked one,” she said.\n\n“Even the outside of the handle’s got a little chip now.”\n\n“Right here.” She rested her thumb on the low handle. “That’s where I like it.”\n\nThe gold cup still hasn’t held a drop.\n\nI filled the crooked one to the brim with tea.",
+    "storyBodyZh": "四十个人围着我，看一团湿泥在转盘上慢慢长成一只杯子。出口那边，四十只印着金字的纪念杯，已经排好了队。\n\n我手里还剩一小团泥。正准备收工，人堆里伸出一只手。\n\n“爸爸，我能试试你手里那团泥吗？”\n\n我女儿。她跟妈妈来看我给老窑场做演示。\n\n我把剩下的泥放上去，扶着转盘。她两手往泥里一合。等杯子有了个大概的样子，她又要给它安把手。把手低了一截，歪到了一边。妈妈在杯底做了个记号，等烧好再来认。等我抬头，下一场的人已经挤到门口了。\n\n“下一场，也让大家试试吧。”同事说。\n\n他给每人分了团泥，请大家在桌边捏小杯子。为赶时间，我举起女儿的杯子。“把手往左歪一点，像这样。”\n\n最后一排人一站起来，我就看见满桌子的杯把手，齐刷刷地往左歪。\n\n后来窑场把每天的演示减了一场，专门留了段时间让人自己想怎么做。有人愿意试，有人只想坐着看。角落里添了个晾泥坯的架子，头一个摆上去的杯子长了两只耳朵。有人走的时候，只带走指甲缝里一点泥。有人写上名字，过些日子再来领烧好的杯子。\n\n女儿当天只领到了那只印金字的纪念杯。等歪杯子也烧好了，她把两只杯子并排摆进橱柜。两年过去了。\n\n有天吃早饭，我从柜子里拿出那只印金字的杯子。\n\n“给我那只歪的。”她说。\n\n“把手外边都磕了一小点了。”\n\n“就这儿。”她把拇指往那个偏低的把手上一搭。“我最喜欢搁这儿。”\n\n金字杯到现在还没盛过一滴水。\n\n歪的那只，我给她倒了满满一杯茶。",
+    "explanation": "The experience economy looks at what happens to someone during a visit and the value it holds for them. The pottery can offer time, clay and a shelf, with the choice to watch, make something or come back for a cup. Every time the daughter drinks tea she can feel the handle she placed herself.",
+    "explanationZh": "体验经济关注人在一次活动中经历了什么，以及这段经历对他有什么价值。窑场可以留出时间，备好泥和架子，让来访者选看演示、自己捏或过些天再来领杯子。女儿每次喝茶，还能摸到自己当年安的把手。"
   },
   {
     "id": "1015-tourism-leakage",
@@ -29659,29 +30081,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1015",
     "fieldTitle": "Travel tourism and leisure",
     "fieldTitleZh": "旅行、旅游与休闲",
-    "title": "The Receipt Had the Village Name on It",
-    "titleZh": "账单印着村子的名字",
-    "summary": "A visitor pays one hundred euros for a walk and gets a receipt bearing the village name. Sam looks at the payments and finds another outgoing cost in the booklet sleeve.",
-    "summaryZh": "游客付了一百元，票据印着山谷村。小邱把收款拆开核对，发现纸封套里还有一笔会离村的款。",
+    "title": "Which Bowl Do You Hear?",
+    "titleZh": "听见哪只碗在响",
+    "summary": "A ferryful of visitors came into the harbour. I counted a hundred coins to trace part of one guest’s bill. Nalo pointed at the bowl. Where was the money for his fish?",
+    "summaryZh": "港口来了一船客人。我从一份旅费里挑出一百块，换成一百枚硬币。纳洛指着碗问，鱼钱在哪儿？",
     "storyParagraphs": [
-      "Everyone who took the valley village walk got a hundred-euro receipt. The organiser asked Sam to put them on the noticeboard. He said people could add up the visits and see how much the village had earned. That evening the owner of the village shop that packed the guidebooks brought over a delivery note. The walk had finished, but payment for the sleeves hadn’t come through.",
-      "Sam took a hundred-euro walking pass to the accounts desk. The booking site based away from the village kept ten euros. A printer in the next town got twenty for the booklets. The local guide earned forty, and thirty was due to the village shop for the sleeves. That made a hundred. The shop was still waiting for its thirty, so Sam marked it as due. She asked if all thirty would stay in the village once it was paid. The shop owner brought one sleeve over from his counter.",
-      "He pointed to the strip of paper along the edge. For each sleeve, five of his thirty euros went to an outside paper supplier. It was a payment out of the same thirty, not more money from the visitor. Beside the shop, Sam wrote that twenty-five would stay in the village at this step once the bill and the five-euro payment had both gone through. They hadn’t followed later purchases or what the owner did with that balance.",
-      "The total ticket price stayed at the top of the noticeboard. Sam left room beneath it for arrows showing where each payment went first and which one paid for something from outside later. The shop owner came to check his own bill and pointed at a line. “Next time we could ask the village paper shop if they stock that weight.”"
+      "Nalo took off his wet cap and hung it by the door to dry. He watched me count money into a glass bowl. At a hundred coins he asked, “Isa, which one’s mine?”",
+      "I looked out at the quay. His fish were still on ice. He hadn’t sold a single one.",
+      "That summer I was putting on a tourism exhibition for the island. The hotel sold a package that included a ferry ticket, a room and a fish dinner. I picked out a hundred from one guest’s bill as an example. I wanted people to hear what a hundred coins landing on the island sounded like.",
+      "“You’ve got me there. I’ll check the bill tomorrow.”",
+      "Next day I took Nalo to see the cook. The hotel showed us where that hundred went. Ten to an off-island booking site. Twenty towards the rent on equipment from the mainland. Forty for a local cook who lived in the harbour square. Thirty set aside for fish.",
+      "“Have you ever bought my fish?” Nalo asked.",
+      "The cook shook his head. He’d always bought from the mainland. Next time he’d try Nalo’s catch.",
+      "When my summer job ended they took my name off the office door. I carried two bowls to the town hall. One marked STAYS HERE. One marked LEAVES THE ISLAND.",
+      "Nalo came too. He slid his first bill for fish under the wooden bowl marked STAYS HERE. Thirty, still to be paid. I found the new hotel bill that went with it. The other three amounts were unchanged.",
+      "Thirty into the glass bowl for the website and the equipment. Forty into the wooden bowl for the cook. I was about to tip in all the fish money too when Nalo stopped me.",
+      "“The ice for these fish costs me five. That goes to the mainland.”",
+      "Five into the glass bowl. The remaining twenty-five went into the wooden one, coin by coin. That made thirty-five going out and sixty-five staying here.",
+      "The last coin landed in the wooden bowl with a soft knock.",
+      "Nalo smiled. “Heard that one.”"
     ],
     "storyParagraphsZh": [
-      "来山谷村徒步的人都拿一张百元小票。村口办展示报，主办人请小邱把票据贴到墙上。他说，只要把来过的人加起来，大家就知道村里赚了多少。晚上一个本地装画册的店主把送货单递回来。路走完了，买画册封套的钱却还没收到。",
-      "小邱拿一份百元步行团通票问账房。外地预订网站留了十元，邻镇印厂的图册款是二十。核到的还有本地导览员报酬四十，本地装封套的小店应收三十。正好一百。这三十元小店还在等。他们把它按已约定该付的款记着。小邱问，小店收到以后是不是都留在村里，店主从柜台拿来一只封套。",
-      "店主指出压边的一小条纸。做这一只的材料里，有五元付给村外的纸商。三十元本地店铺名下的钱里，这五元是下一步又要付出去的，不能再加出一笔游客消费。小邱在这三十旁边另写一行，应收、应付都结清以后，五元向外，二十五元在这一步留在店里。至于店里以后怎么用这笔余额，她还没查。",
-      "展报贴上去时，票面总额还在最上面。小邱在下面留下来钱先到哪儿和后来又有一笔往外付的线。店主来对自己的结账单，指着其中一条说：“下回可以问问村里那家纸铺有没有这种厚度。”"
+      "纳洛摘下湿帽子，挂在门边晾。他看我往玻璃碗里数钱，等我数完一百枚，问：“伊莎，哪一枚是我的？”",
+      "我朝码头上看了一眼。他的鱼还搁在冰上，一条也没卖出去。",
+      "那年夏天，我替小岛办旅游展。旅店卖的套票包船票、住宿和一顿鱼饭。我从一张套票的费用里挑出一百块，拿一百枚硬币作数，想让大家听听钱落到岛上的声音。",
+      "“你问倒我了。明天我就去查账单。”",
+      "第二天，我带纳洛去旅店问厨师。旅店把这一百块的去向列给我们看。外地订票网站拿十块，分摊岛外设备租金二十块。住在港口广场的本地厨师拿四十。还有三十，是旅店留给买鱼的钱。",
+      "“你们买过我的鱼吗？”纳洛问。",
+      "厨师摇头，说从前都是跟岛外的人买。新一批，他想试试纳洛的。",
+      "等我那份暑期差事做完，办公室的人把门口写着我名字的小牌子摘了。我抱着两只碗去了镇上的会场。一只写“留在岛上”，另一只写“去了岛外”。",
+      "纳洛也来了。他把头一张供鱼的账单压在“留在岛上”那只木碗底下。三十块，还等着结。我翻出和这单鱼配套的新账单，其余三笔跟上回一样。",
+      "网站和设备那三十枚进了玻璃碗。厨师那四十枚进了木碗。我刚要把鱼钱也全拨进木碗，纳洛拦住我。",
+      "“这批鱼用的冰，得付岛外五块。”",
+      "我把五枚拨到玻璃碗里，剩下的二十五枚一枚一枚往木碗里放。算上这笔，岛外三十五，岛上六十五。",
+      "木碗里最后一枚，叩的一声。",
+      "纳洛笑了。“这回我可听见了。”"
     ],
     "conceptName": "Tourism leakage",
     "conceptNameZh": "旅游收入外流",
     "explanationParagraphs": [
-      "Tourism revenue leakage is the part of visitor spending that flows outside the destination through arrangements such as bookings and suppliers elsewhere. Take the village as the boundary. From one payment, ten euros go to an outside platform, twenty to the printer outside the village, forty to the local guide and thirty is due to the local shop. The shop then pays five of its thirty to an outside supplier. At this traced stage, the estimate is sixty-five staying locally and thirty-five going out."
+      "Tourism leakage occurs when some visitor spending flows outside the destination through bookings, hired equipment or supplies, for instance. Isa traces a hundred from one package and uses the island as her boundary. Even the local fisher owes part of his payment for ice from elsewhere."
     ],
     "explanationParagraphsZh": [
-      "旅游收入外流是游客支出中，有一部分通过外地预订、供应、所有权等渠道流到目的地之外。故事把村作为边界，按一张票的已核分配算：十元平台、二十元外地印刷，本地四十元导览与三十元封套款。封套店拿到三十后，还要付外地纸商五元。按已查到的这一轮，本地留存估为六十五元，流出三十五元。"
+      "旅游收入外流指游客花的钱有一部分通过预订平台、外购设备或材料等流到目的地以外。伊莎只跟踪一张套票里的一百块，以小岛为界。纳洛在岛上卖鱼，鱼钱里还有一笔冰钱要付到岛外。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -29692,58 +30134,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先确认什么算在本地，再跟同一笔钱的去向。",
-      "diagramTitle": "村名在票上，钱到哪里",
+      "intro": "跟着一百枚硬币走一遍。",
+      "diagramTitle": "木碗里有多少",
       "diagramSteps": [
-        "圈出村的边界",
-        "查出去的第一笔款",
-        "查本地收到或应收",
-        "跟到本地店的外购",
-        "算本轮已核的分账"
+        "先分七十枚",
+        "再看鱼钱",
+        "合起来"
       ],
       "diagramStepNotes": [
-        "按山谷村边界，追一张百元通票。",
-        "外地平台十元，外地印厂二十元。",
-        "本地导览员四十元，本地店应收三十元。",
-        "店铺三十里面的五元付外地纸商。",
-        "已核外付三十五，预计本地留存六十五，尚未跟踪以后消费。"
+        "网站十枚、设备二十枚去岛外。岛上的厨师得四十枚。",
+        "岛上渔民应收三十枚，其中五枚要付给岛外的供冰人，留下二十五枚。",
+        "木碗里四十加二十五，岛上留六十五。玻璃碗里三十加五，岛外得三十五。"
       ],
       "mapping": [
-        "百元通票 → 游客支出总额。",
-        "平台、印厂和店铺再付的款 → 按这一边界已经查到的流出。"
+        "先分七十枚 → 网站十枚、设备二十枚去岛外。岛上的厨师得四十枚。",
+        "合起来 → 木碗里四十加二十五，岛上留六十五。玻璃碗里三十加五，岛外得三十五。"
       ],
-      "boundary": "账内含一笔已约定尚待支付的费用，数字为逐笔教学估计。这一轮余额不是村内净收益，也不代表每户获得相同份额或已经算出长期循环。",
-      "reflection": "游客付 100，外地平台和供应商先拿 30，70 给本地。当中本地店再付 8 给外地材料商。这时已追踪的外付和本地余额怎么算，不重复数？能将其等同于均分、净利润或长期收益吗？"
+      "boundary": "鱼钱仍待结算。数字只估算查到的这一轮款项，不能当作净利润、每户所得或整季旅游收入。",
+      "reflection": "如果厨师还要从这四十块里付给岛外菜商六块，两只碗里各有多少？"
     },
     "module": {
-      "intro": "Set a local boundary and follow each part of the same payment.",
-      "diagramTitle": "The village is on the receipt. Where does the money go?",
+      "intro": "Follow the hundred coins.",
+      "diagramTitle": "How many in the wooden bowl?",
       "diagramSteps": [
-        "Set the boundary at the village",
-        "Trace the first payments outside",
-        "Trace what is received or due locally",
-        "Follow supplier spending",
-        "Tally the part checked so far"
+        "First seventy",
+        "Fish money",
+        "Totals"
       ],
       "diagramStepNotes": [
-        "The account follows one hundred-euro walking pass.",
-        "Ten goes to the booking site outside the village, twenty to the outside printer.",
-        "The guide earns forty and the shop is due thirty.",
-        "Five of the shop’s thirty goes to a paper supplier outside the village.",
-        "Thirty-five goes outside and sixty-five stays at this step, before later spending."
+        "Ten for the website and twenty for the equipment leave the island. Forty go to the local cook.",
+        "The island fisher is due thirty. Five go to the ice supplier on the mainland, leaving twenty-five.",
+        "Forty plus twenty-five leaves sixty-five in the wooden bowl. Thirty plus five sends thirty-five to the glass bowl."
       ],
       "mapping": [
-        "One hundred on the receipt → The visitor’s total spending.",
-        "The platform, printer and shop’s outside paper cost → Known payments outside the chosen boundary."
+        "First seventy → Ten for the website and twenty for the equipment leave the island. Forty go to the local cook.",
+        "Totals → Forty plus twenty-five leaves sixty-five in the wooden bowl. Thirty plus five sends thirty-five to the glass bowl."
       ],
-      "boundary": "The example includes a payment still due as agreed. The amount staying at this stage is not a measure of local profit, how much each household gets or longer-term effects.",
-      "reflection": "A visitor pays 100. Thirty goes to an outside platform and supplier and seventy goes to local firms. One local firm then spends eight of that seventy on supplies outside. What are the amounts outside and remaining at the traced stage? Can they show net profit, equal benefits or long-term effects?"
+      "boundary": "The fish bill is outstanding. This estimate covers only the payments traced so far. It cannot tell us net profit, each household’s share or the season’s total income.",
+      "reflection": "If the cook owes six of the forty to an off-island greengrocer, how many coins would each bowl hold?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Everyone who took the valley village walk got a hundred-euro receipt. The organiser asked Sam to put them on the noticeboard. He said people could add up the visits and see how much the village had earned. That evening the owner of the village shop that packed the guidebooks brought over a delivery note. The walk had finished, but payment for the sleeves hadn’t come through.\n\nSam took a hundred-euro walking pass to the accounts desk. The booking site based away from the village kept ten euros. A printer in the next town got twenty for the booklets. The local guide earned forty, and thirty was due to the village shop for the sleeves. That made a hundred. The shop was still waiting for its thirty, so Sam marked it as due. She asked if all thirty would stay in the village once it was paid. The shop owner brought one sleeve over from his counter.\n\nHe pointed to the strip of paper along the edge. For each sleeve, five of his thirty euros went to an outside paper supplier. It was a payment out of the same thirty, not more money from the visitor. Beside the shop, Sam wrote that twenty-five would stay in the village at this step once the bill and the five-euro payment had both gone through. They hadn’t followed later purchases or what the owner did with that balance.\n\nThe total ticket price stayed at the top of the noticeboard. Sam left room beneath it for arrows showing where each payment went first and which one paid for something from outside later. The shop owner came to check his own bill and pointed at a line. “Next time we could ask the village paper shop if they stock that weight.”",
-    "storyBodyZh": "来山谷村徒步的人都拿一张百元小票。村口办展示报，主办人请小邱把票据贴到墙上。他说，只要把来过的人加起来，大家就知道村里赚了多少。晚上一个本地装画册的店主把送货单递回来。路走完了，买画册封套的钱却还没收到。\n\n小邱拿一份百元步行团通票问账房。外地预订网站留了十元，邻镇印厂的图册款是二十。核到的还有本地导览员报酬四十，本地装封套的小店应收三十。正好一百。这三十元小店还在等。他们把它按已约定该付的款记着。小邱问，小店收到以后是不是都留在村里，店主从柜台拿来一只封套。\n\n店主指出压边的一小条纸。做这一只的材料里，有五元付给村外的纸商。三十元本地店铺名下的钱里，这五元是下一步又要付出去的，不能再加出一笔游客消费。小邱在这三十旁边另写一行，应收、应付都结清以后，五元向外，二十五元在这一步留在店里。至于店里以后怎么用这笔余额，她还没查。\n\n展报贴上去时，票面总额还在最上面。小邱在下面留下来钱先到哪儿和后来又有一笔往外付的线。店主来对自己的结账单，指着其中一条说：“下回可以问问村里那家纸铺有没有这种厚度。”",
-    "explanation": "Tourism revenue leakage is the part of visitor spending that flows outside the destination through arrangements such as bookings and suppliers elsewhere. Take the village as the boundary. From one payment, ten euros go to an outside platform, twenty to the printer outside the village, forty to the local guide and thirty is due to the local shop. The shop then pays five of its thirty to an outside supplier. At this traced stage, the estimate is sixty-five staying locally and thirty-five going out.",
-    "explanationZh": "旅游收入外流是游客支出中，有一部分通过外地预订、供应、所有权等渠道流到目的地之外。故事把村作为边界，按一张票的已核分配算：十元平台、二十元外地印刷，本地四十元导览与三十元封套款。封套店拿到三十后，还要付外地纸商五元。按已查到的这一轮，本地留存估为六十五元，流出三十五元。"
+    "storyBody": "Nalo took off his wet cap and hung it by the door to dry. He watched me count money into a glass bowl. At a hundred coins he asked, “Isa, which one’s mine?”\n\nI looked out at the quay. His fish were still on ice. He hadn’t sold a single one.\n\nThat summer I was putting on a tourism exhibition for the island. The hotel sold a package that included a ferry ticket, a room and a fish dinner. I picked out a hundred from one guest’s bill as an example. I wanted people to hear what a hundred coins landing on the island sounded like.\n\n“You’ve got me there. I’ll check the bill tomorrow.”\n\nNext day I took Nalo to see the cook. The hotel showed us where that hundred went. Ten to an off-island booking site. Twenty towards the rent on equipment from the mainland. Forty for a local cook who lived in the harbour square. Thirty set aside for fish.\n\n“Have you ever bought my fish?” Nalo asked.\n\nThe cook shook his head. He’d always bought from the mainland. Next time he’d try Nalo’s catch.\n\nWhen my summer job ended they took my name off the office door. I carried two bowls to the town hall. One marked STAYS HERE. One marked LEAVES THE ISLAND.\n\nNalo came too. He slid his first bill for fish under the wooden bowl marked STAYS HERE. Thirty, still to be paid. I found the new hotel bill that went with it. The other three amounts were unchanged.\n\nThirty into the glass bowl for the website and the equipment. Forty into the wooden bowl for the cook. I was about to tip in all the fish money too when Nalo stopped me.\n\n“The ice for these fish costs me five. That goes to the mainland.”\n\nFive into the glass bowl. The remaining twenty-five went into the wooden one, coin by coin. That made thirty-five going out and sixty-five staying here.\n\nThe last coin landed in the wooden bowl with a soft knock.\n\nNalo smiled. “Heard that one.”",
+    "storyBodyZh": "纳洛摘下湿帽子，挂在门边晾。他看我往玻璃碗里数钱，等我数完一百枚，问：“伊莎，哪一枚是我的？”\n\n我朝码头上看了一眼。他的鱼还搁在冰上，一条也没卖出去。\n\n那年夏天，我替小岛办旅游展。旅店卖的套票包船票、住宿和一顿鱼饭。我从一张套票的费用里挑出一百块，拿一百枚硬币作数，想让大家听听钱落到岛上的声音。\n\n“你问倒我了。明天我就去查账单。”\n\n第二天，我带纳洛去旅店问厨师。旅店把这一百块的去向列给我们看。外地订票网站拿十块，分摊岛外设备租金二十块。住在港口广场的本地厨师拿四十。还有三十，是旅店留给买鱼的钱。\n\n“你们买过我的鱼吗？”纳洛问。\n\n厨师摇头，说从前都是跟岛外的人买。新一批，他想试试纳洛的。\n\n等我那份暑期差事做完，办公室的人把门口写着我名字的小牌子摘了。我抱着两只碗去了镇上的会场。一只写“留在岛上”，另一只写“去了岛外”。\n\n纳洛也来了。他把头一张供鱼的账单压在“留在岛上”那只木碗底下。三十块，还等着结。我翻出和这单鱼配套的新账单，其余三笔跟上回一样。\n\n网站和设备那三十枚进了玻璃碗。厨师那四十枚进了木碗。我刚要把鱼钱也全拨进木碗，纳洛拦住我。\n\n“这批鱼用的冰，得付岛外五块。”\n\n我把五枚拨到玻璃碗里，剩下的二十五枚一枚一枚往木碗里放。算上这笔，岛外三十五，岛上六十五。\n\n木碗里最后一枚，叩的一声。\n\n纳洛笑了。“这回我可听见了。”",
+    "explanation": "Tourism leakage occurs when some visitor spending flows outside the destination through bookings, hired equipment or supplies, for instance. Isa traces a hundred from one package and uses the island as her boundary. Even the local fisher owes part of his payment for ice from elsewhere.",
+    "explanationZh": "旅游收入外流指游客花的钱有一部分通过预订平台、外购设备或材料等流到目的地以外。伊莎只跟踪一张套票里的一百块，以小岛为界。纳洛在岛上卖鱼，鱼钱里还有一笔冰钱要付到岛外。"
   },
   {
     "id": "1021-sanitation-service-chain",
@@ -29752,29 +30186,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1021",
     "fieldTitle": "Community sanitation",
     "fieldTitleZh": "社区环境卫生",
-    "title": "The Photo Stopped at the Door",
-    "titleZh": "照片只拍到门口",
-    "summary": "The green door has fresh paint. May is ready to post “Open all day” until she sees why last week’s service stopped beyond that doorway.",
-    "summaryZh": "市集的绿门刚刷好。梁雪准备贴“全天开放”，却发现过去暂停使用的原因在门外还没有接上的服务。",
+    "title": "One More Picture, Please",
+    "titleZh": "请您再拍一张",
+    "summary": "I knew those white tiles in the morning paper. A couple of steps to the side and the picture would have included my truck.",
+    "summaryZh": "早报上那排雪白的瓷砖，我认得。往旁边再多拍两步，就能拍到我的车。",
     "storyParagraphs": [
-      "The child put his finger on the new green door. “You go in there. Where does everything else go?” May was making the public toilet signs for Saturday’s market. Her picture showed clean tiles and a freshly painted door. She had already printed “Open all day.”",
-      "The volunteer helping with the signs brought over the old one. It had said “Open all day” the previous Saturday too, but visitors who arrived after lunch found the toilets closed. They had to walk back to the crossroads for directions to the other site. May checked the organiser’s sheet. The entrance had been signed off. The lines for collection and receipt at the treatment site were blank. May asked the cleaner and learned the time for collection had come, but there was no arrangement for anybody to receive it further along.",
-      "May made the picture of the green door smaller. She left room beside it for the record of where things went. She and the organiser looked for the collection schedule, the receiving site’s acknowledgement and the record that would show treatment was complete. They had no completed chain for the previous weekend. Only the entrance had been signed off for Saturday so far. They marked the opening time as awaiting confirmation and booked another available location in case they needed it.",
-      "On Saturday the market asked her to put the sign up. The organiser could now show an agreed collection arrangement and the receiving site’s confirmation. They had written down which record to collect after the service. She put the green door in the first box and left the directions to the other site underneath. A child asked her to crouch down. There ought to be a line, he said, to the part they couldn't see in the photo."
+      "The minute the mayor cut the ribbon the photographer asked me to move my truck a little further away.",
+      "“It spoils the picture.”",
+      "You could see your face in the floor of those new public toilets. I drove the truck that emptied the tanks.",
+      "At ten that night my phone rang. The tank out back was nearly full. Hardly anyone left where they’d taken the photographs. I drove round to the yard, signed the handover with the attendant and set off through the rain for the river bend.",
+      "The nearest ditch was five minutes away. The treatment plant that could take my load was on the far side of the bend.",
+      "Last month a tanker had overturned up ahead. The spill ran along that ditch all the way to the village well. That picture got plenty of space in the paper.",
+      "Round the bend, the barrier was still down. I rang the plant office.",
+      "“Room for me tonight?”",
+      "I dreaded hearing “Come back in the morning.” I had another trip to make.",
+      "A light came on. The guard raised the barrier and waved through the rain. “Room for you! Come in.” I was still asking about my second trip when our dispatcher rang back. A place had agreed to take that load too.",
+      "By daybreak I was back with an empty truck. Yesterday’s photographer was crouching at the entrance waiting for the light.",
+      "I showed him the receipt from the plant.",
+      "“Job done?” he asked.",
+      "“My trip’s done. For what happens after treatment you’ll need the rest of the records from the plant.”",
+      "He picked up his camera. “Where is it?”",
+      "I helped him put the bag in his car. “One more picture, please. From out there.”",
+      "I started the engine. “Follow me. It’s a fair way past the river bend.”"
     ],
     "storyParagraphsZh": [
-      "小孩把手指按在新刷的绿门上。“从这儿进去，那出来的东西去哪儿？”梁雪赶着替周六市集做开放指示，照片里只看见白瓷砖和新门，她已经把“全天开放”印好了。",
-      "帮她贴指示的人捧着上个月那块旧牌。上周也挂过“全天开放”，午后人到了才发现暂停使用，只好回到路口去看备选地点。梁雪去看组织者当天留下的单，入口开放一栏已经有人签，上门接收和处理方签收两栏还是空白。她问清洁员，才知道那天已经到上门时间，外面的接收点却没有人安排。",
-      "梁雪把那张绿门照片缩小了一点，旁边留地方放接收记录。她和负责人一起找收运安排、接收方签收和处理结果的登记。上次没有办完，这周目前也只签了入口，另外几步还要对方确认。她保留开放时间暂待确认，预订另一个开放的地点作备选。",
-      "周六，市集请她贴说明。负责人补齐了收运安排和接收方的确认，写好了服务结束后要收回哪份记录。她把绿门放进第一格，把备选地点也留在指示下面。孩子要她蹲下来，说边上还应该画一条线，接到照片没有拍到的地方。"
+      "市长一剪断红绸，记者就让我把车挪远点。",
+      "“拍进去不好看。”",
+      "这排新公厕，地砖亮得能照见人影。我呢，开的是清运车。",
+      "晚上十点，电话响了。公厕后头的储罐快满了。白天拍照的地方没什么人了，我把车开到后院，跟值班的人办完交接，顶着雨往河湾那头赶。",
+      "离这儿最近的沟，开车五分钟。能接我这车的处理厂，还在河湾那头。",
+      "上个月有辆清运车在前头翻了。洒出来的污水顺沟流下去，一直流到村里那口井边。那天的照片，报上倒是登得挺大。",
+      "过了弯，厂门口的栏杆还没抬。我给值班室打电话。",
+      "“今晚还有地方接吗？”",
+      "我最怕的是，他们只给我一句“明早再来”。我得回去再跑一趟呢。",
+      "灯亮了。门卫升起栏杆，隔着雨冲我招手。“有地方，进来吧！”我还在问第二趟的事，调度就回了电话，说也给那趟约好了接收的地方。",
+      "天快亮了，我开着空车回到公厕。昨天那个记者正蹲在门口，等一束好看的晨光。",
+      "我给他看了看厂里的接收单。",
+      "“这样就算完了？”他问。",
+      "“我这趟是完了。处理完了送到哪儿，您还得找厂里要后面的记录。”",
+      "他拎着相机站起来。“那厂在哪儿？”",
+      "我替他把相机包搁到他的小车里。“请您再拍一张，拍那边的。”",
+      "我发动了车。“跟着我。过了河湾，还得再走一段呢。”"
     ],
     "conceptName": "Sanitation service chain",
     "conceptNameZh": "环境卫生服务链",
     "explanationParagraphs": [
-      "A sanitation service chain covers capture, containment, collection or transport, handling and the final outcome. A clean entrance does not settle whether the next organisation can take over. Evidence that an arrangement exists is different from confirmation that the material reached its destination and the service was completed."
+      "The sanitation service chain extends from using a facility through collection, containment, transport, receipt, treatment and final destination. A receipt can document where this load was delivered. Later stages need records from those taking over."
     ],
     "explanationParagraphsZh": [
-      "环境卫生服务链涵盖收集、暂存、清运、接收并妥善处理与最终去向。入口干净、设施可开门，仍要确认后续由谁接手。一个上游签名不等于已完成后续工作，安排和实际完成也须按不同记录核实。"
+      "环境卫生服务链从使用设施开始，还包括收集、暂存、清运、接收、处理和最终去向。司机交出的接收单能说明这趟车送到了哪里。后面几步还要看接手单位的记录。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -29785,60 +30245,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "绿门之后还有谁接手",
-      "diagramTitle": "从设施开放到最终处理",
+      "intro": "照片里少了哪段路？",
+      "diagramTitle": "从瓷砖到河湾外",
       "diagramSteps": [
-        "看确认的入口",
-        "查暂存与清运安排",
-        "核接收方的确认",
-        "预计何处收回完成凭据",
-        "保留备选直到安排明确"
+        "公厕",
+        "清运",
+        "处理与去向"
       ],
       "diagramStepNotes": [
-        "照片只能看到使用端。",
-        "上次清运环节没有衔接。",
-        "谁接收要由两头确认。",
-        "实际结束另有一份记录。",
-        "当日人仍要知道去哪儿。"
+        "入口干净，后院的储罐仍会满。",
+        "有人能到得了现场，负责运走，也要有地方能接收。",
+        "接收单只记到交接。其余环节另有责任和记录。"
       ],
       "mapping": [
-        "刷好的绿门 → 服务接触端。",
-        "收运及签收单 → 后续责任转交。",
-        "处理结束的记录 → 实际完成的证据。"
+        "公厕 → 入口干净，后院的储罐仍会满。",
+        "处理与去向 → 接收单只记到交接。其余环节另有责任和记录。"
       ],
-      "boundary": "这幅图说明服务责任与记录，不涉及实际处理设备或流程。不同设施有不同收运与处理安排。",
-      "reflection": "如果活动现场只展示了一个干净入口，下一步要找哪种凭据才能知道后续服务已接上？"
+      "boundary": "故事说明服务和责任的衔接。各地设施和安排不同，不能凭照片或单张收据认定全程完成。",
+      "reflection": "如果记者只能再采访一个人，你想让他问谁、查什么？"
     },
     "module": {
-      "intro": "Who takes over after the green door?",
-      "diagramTitle": "Follow the service all the way through",
+      "intro": "Which journey is missing from the photograph?",
+      "diagramTitle": "Beyond the river bend",
       "diagramSteps": [
-        "See that the entrance is signed off",
-        "Check containment and collection arrangements",
-        "Check who receives the material",
-        "Identify the record of actual completion",
-        "Keep an alternative available"
+        "Public toilets",
+        "Transport",
+        "Treatment and destination"
       ],
       "diagramStepNotes": [
-        "The photograph only shows the user’s end.",
-        "The previous collection handover was missing.",
-        "Confirm that the planned receiver expects it.",
-        "Actual completion gets a record of its own.",
-        "Visitors still need a clear destination on the day."
+        "A clean entrance can still have a filling tank behind it.",
+        "A crew needs access and a destination able to accept the load.",
+        "A receipt records a handover. Later stages have their own responsibilities and records."
       ],
       "mapping": [
-        "The painted door → Where users enter the service.",
-        "Collection and receipt records → The handover of responsibility.",
-        "The record of completion → Evidence of what actually happened."
+        "Public toilets → A clean entrance can still have a filling tank behind it.",
+        "Treatment and destination → A receipt records a handover. Later stages have their own responsibilities and records."
       ],
-      "boundary": "The story concerns responsibility and records. Different facilities have different transport and treatment arrangements.",
-      "reflection": "What evidence would tell you the next stage was covered if an event offered only a photo of a clean entrance?"
+      "boundary": "This story follows service responsibilities. Arrangements vary and no single photograph or receipt establishes completion.",
+      "reflection": "If the photographer could interview one more person, whom would you choose and what evidence would you ask for?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The child put his finger on the new green door. “You go in there. Where does everything else go?” May was making the public toilet signs for Saturday’s market. Her picture showed clean tiles and a freshly painted door. She had already printed “Open all day.”\n\nThe volunteer helping with the signs brought over the old one. It had said “Open all day” the previous Saturday too, but visitors who arrived after lunch found the toilets closed. They had to walk back to the crossroads for directions to the other site. May checked the organiser’s sheet. The entrance had been signed off. The lines for collection and receipt at the treatment site were blank. May asked the cleaner and learned the time for collection had come, but there was no arrangement for anybody to receive it further along.\n\nMay made the picture of the green door smaller. She left room beside it for the record of where things went. She and the organiser looked for the collection schedule, the receiving site’s acknowledgement and the record that would show treatment was complete. They had no completed chain for the previous weekend. Only the entrance had been signed off for Saturday so far. They marked the opening time as awaiting confirmation and booked another available location in case they needed it.\n\nOn Saturday the market asked her to put the sign up. The organiser could now show an agreed collection arrangement and the receiving site’s confirmation. They had written down which record to collect after the service. She put the green door in the first box and left the directions to the other site underneath. A child asked her to crouch down. There ought to be a line, he said, to the part they couldn't see in the photo.",
-    "storyBodyZh": "小孩把手指按在新刷的绿门上。“从这儿进去，那出来的东西去哪儿？”梁雪赶着替周六市集做开放指示，照片里只看见白瓷砖和新门，她已经把“全天开放”印好了。\n\n帮她贴指示的人捧着上个月那块旧牌。上周也挂过“全天开放”，午后人到了才发现暂停使用，只好回到路口去看备选地点。梁雪去看组织者当天留下的单，入口开放一栏已经有人签，上门接收和处理方签收两栏还是空白。她问清洁员，才知道那天已经到上门时间，外面的接收点却没有人安排。\n\n梁雪把那张绿门照片缩小了一点，旁边留地方放接收记录。她和负责人一起找收运安排、接收方签收和处理结果的登记。上次没有办完，这周目前也只签了入口，另外几步还要对方确认。她保留开放时间暂待确认，预订另一个开放的地点作备选。\n\n周六，市集请她贴说明。负责人补齐了收运安排和接收方的确认，写好了服务结束后要收回哪份记录。她把绿门放进第一格，把备选地点也留在指示下面。孩子要她蹲下来，说边上还应该画一条线，接到照片没有拍到的地方。",
-    "explanation": "A sanitation service chain covers capture, containment, collection or transport, handling and the final outcome. A clean entrance does not settle whether the next organisation can take over. Evidence that an arrangement exists is different from confirmation that the material reached its destination and the service was completed.",
-    "explanationZh": "环境卫生服务链涵盖收集、暂存、清运、接收并妥善处理与最终去向。入口干净、设施可开门，仍要确认后续由谁接手。一个上游签名不等于已完成后续工作，安排和实际完成也须按不同记录核实。"
+    "storyBody": "The minute the mayor cut the ribbon the photographer asked me to move my truck a little further away.\n\n“It spoils the picture.”\n\nYou could see your face in the floor of those new public toilets. I drove the truck that emptied the tanks.\n\nAt ten that night my phone rang. The tank out back was nearly full. Hardly anyone left where they’d taken the photographs. I drove round to the yard, signed the handover with the attendant and set off through the rain for the river bend.\n\nThe nearest ditch was five minutes away. The treatment plant that could take my load was on the far side of the bend.\n\nLast month a tanker had overturned up ahead. The spill ran along that ditch all the way to the village well. That picture got plenty of space in the paper.\n\nRound the bend, the barrier was still down. I rang the plant office.\n\n“Room for me tonight?”\n\nI dreaded hearing “Come back in the morning.” I had another trip to make.\n\nA light came on. The guard raised the barrier and waved through the rain. “Room for you! Come in.” I was still asking about my second trip when our dispatcher rang back. A place had agreed to take that load too.\n\nBy daybreak I was back with an empty truck. Yesterday’s photographer was crouching at the entrance waiting for the light.\n\nI showed him the receipt from the plant.\n\n“Job done?” he asked.\n\n“My trip’s done. For what happens after treatment you’ll need the rest of the records from the plant.”\n\nHe picked up his camera. “Where is it?”\n\nI helped him put the bag in his car. “One more picture, please. From out there.”\n\nI started the engine. “Follow me. It’s a fair way past the river bend.”",
+    "storyBodyZh": "市长一剪断红绸，记者就让我把车挪远点。\n\n“拍进去不好看。”\n\n这排新公厕，地砖亮得能照见人影。我呢，开的是清运车。\n\n晚上十点，电话响了。公厕后头的储罐快满了。白天拍照的地方没什么人了，我把车开到后院，跟值班的人办完交接，顶着雨往河湾那头赶。\n\n离这儿最近的沟，开车五分钟。能接我这车的处理厂，还在河湾那头。\n\n上个月有辆清运车在前头翻了。洒出来的污水顺沟流下去，一直流到村里那口井边。那天的照片，报上倒是登得挺大。\n\n过了弯，厂门口的栏杆还没抬。我给值班室打电话。\n\n“今晚还有地方接吗？”\n\n我最怕的是，他们只给我一句“明早再来”。我得回去再跑一趟呢。\n\n灯亮了。门卫升起栏杆，隔着雨冲我招手。“有地方，进来吧！”我还在问第二趟的事，调度就回了电话，说也给那趟约好了接收的地方。\n\n天快亮了，我开着空车回到公厕。昨天那个记者正蹲在门口，等一束好看的晨光。\n\n我给他看了看厂里的接收单。\n\n“这样就算完了？”他问。\n\n“我这趟是完了。处理完了送到哪儿，您还得找厂里要后面的记录。”\n\n他拎着相机站起来。“那厂在哪儿？”\n\n我替他把相机包搁到他的小车里。“请您再拍一张，拍那边的。”\n\n我发动了车。“跟着我。过了河湾，还得再走一段呢。”",
+    "explanation": "The sanitation service chain extends from using a facility through collection, containment, transport, receipt, treatment and final destination. A receipt can document where this load was delivered. Later stages need records from those taking over.",
+    "explanationZh": "环境卫生服务链从使用设施开始，还包括收集、暂存、清运、接收、处理和最终去向。司机交出的接收单能说明这趟车送到了哪里。后面几步还要看接手单位的记录。"
   },
   {
     "id": "1021-wash-behaviour-change",
@@ -29847,29 +30297,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1021",
     "fieldTitle": "Community sanitation",
     "fieldTitleZh": "社区环境卫生",
-    "title": "There Was Soap Behind the Door",
-    "titleZh": "门后有一块肥皂",
-    "summary": "Children can read the handwashing poster and still go straight to lunch. May follows their route and looks at what it takes to stop.",
-    "summaryZh": "孩子会念吃饭前洗手的画，却跟队走过水池。杨真看看肥皂放哪儿、队伍怎样走，再观察同一组人。",
+    "title": "Who Rounded the Corners?",
+    "titleZh": "谁把肥皂的角磨圆了",
+    "summary": "We weighed the soap twice. The number stayed the same. Every child who came to supper knew the right answer.",
+    "summaryZh": "我们把那块肥皂称了两遍。秤上的数字没变，来吃晚饭的孩子倒是一个都没答错。",
     "storyParagraphs": [
-      "“Wash your hands before lunch.” A child read every word on the poster and kept walking with the line. The lunch bell had just rung. May marked five who stopped at the sink and eight who went straight through the other entrance. The picture on the poster was only a week old.",
-      "She walked the route with the children. The sink stood beside the equipment cupboard, and the soap was behind that door. The teacher with the key was leading the line, so she couldn’t stop and open it for each child. Another child came up to the sink, then turned back. He thought his class would go round the corner while he was waiting.",
-      "They put a box of soap beside the sink and marked the turn from the usual route. The teacher let the end of the line pause nearby before going into lunch. The next group waited until they'd moved on. The same class arrived first the next day. The teacher waited another two minutes by the turn. From the same spot May counted only those thirteen children again, and ten stopped to wash. Both the soap and the waiting routine had changed, so the notes couldn’t show which one mattered more.",
-      "Three days later May went to the corner again. She counted the soap that was left and saw three people still waiting at the sink. The child who knew the whole sign had put his bag against the wall and was waiting his turn. May showed the lunch teacher the half-empty soap box."
+      "“What do we do before we eat?”",
+      "“Wash our hands!”",
+      "“With what?”",
+      "“Soap!”",
+      "May was furthest away and loudest of all. She ran back to the kitchen door and pointed to the bar of soap on the poster.",
+      "Square corners on the poster. Square corners in the cupboard too. The bar weighed exactly what it had weighed last week. I couldn’t believe it. I weighed it again.",
+      "I helped at the community kitchen. That evening May and I walked home together after supper. Carrying a bowl of rice for her grandmother, she pointed to a dripping tap at the end of the lane.",
+      "“You want us to run all the way here before we eat?”",
+      "I looked back. I couldn’t even see the poster from there.",
+      "“Where’s the soap?”",
+      "“You put it somewhere really safe.” She hugged the bowl closer. “Locked up.”",
+      "Next week we moved the tap to the door everyone used to enter the kitchen. Someone put up a soap dish at waist height. May stood on tiptoe. We lowered it until she could reach with both feet flat on the ground.",
+      "Neighbours took turns checking for water and soap before meals and again when the last group came in. They topped up what was running low.",
+      "One morning I arrived early with the vegetables. There was May at the door, both hands in a lather. She blew a bubble my way.",
+      "I put down the vegetables and reached for the cupboard key to get my little scale. Then I put the key away.",
+      "Four rounded corners on the soap. Two wet footprints on the floor.",
+      "Nobody had asked her what to do before a meal."
     ],
     "storyParagraphsZh": [
-      "“吃饭前洗手。”一个孩子把画上的字全念了出来，脚却跟着队伍一直往食堂走。开饭铃响过，杨真正拿着小本子数，五个在水池前停下洗手，八个从另一头直接进了门。上星期贴的那幅画还很新。",
-      "她跟着孩子的步子走了一趟。水池在器材间旁边，肥皂还锁在里面。拿钥匙的老师正带队，她顾不上停下来给每个孩子开门。另一个孩子走近水池，又折回自己那队，怕等会轮到时队尾已经拐过去了。",
-      "他们把一盒肥皂移到水池旁，换个亮面标原路线的转角。老师让进食堂前的最后一段队伍在附近停一停，下一个队等前面走开再进。第二天同样是这个班先到，老师多等了两分钟。杨真在原来的位置只数这十三个孩子，这次有十个停下来洗手。肥皂和等队的做法这回一起变了，她没有从这些数里挑一种当作唯一原因。",
-      "过了三天，杨真又到转角等。她数完剩下的肥皂，又看见水池还排了三人。那个会背提示的孩子已经把书包靠到墙边，正在排队。杨真把空了一半的肥皂盒拿给老师看。"
+      "“吃饭前要干什么？”",
+      "“洗手！”",
+      "“用什么洗？”",
+      "“肥皂！”",
+      "最后那个“皂”字，站得最远的小禾喊得最响。她还跑回厨房门边，指给我看墙上画的那块肥皂。",
+      "墙上那块是方的。柜子里的那块也是方的。上星期我拿来时多重，今天还多重。我不信，又称了一遍。",
+      "我在社区厨房帮忙。那天晚饭后，我跟小禾顺路回家。她怀里抱着给奶奶的饭，走到巷子那头，指指一只滴水的龙头。",
+      "“吃饭前，你让我们跑这儿来？”",
+      "我从这里往回望，厨房门口那张画已经小得看不见了。",
+      "“肥皂呢？”",
+      "“您替我们收得可好了。”她把饭碗往怀里拢了拢，“锁上啦。”",
+      "第二个星期，大伙儿把水龙头挪到进厨房必经的门边。有人把肥皂盒装在自己腰那么高。小禾站到跟前，踮踮脚。我们把盒子又往下挪了一截，直到她站稳了也能拿到。",
+      "邻居们轮着看，开饭前查一回，最后一拨人进门时再瞧一眼，缺了就补。",
+      "有天早上，我提早来送菜。小禾在门边搓得两手都是泡泡，吹了一只给我。",
+      "我放下菜，想去柜子里取那把小秤。刚掏出钥匙，又收了回去。",
+      "肥皂还在盒子里，四个角都圆了。地上有两个小小的湿脚印。",
+      "谁也没问她吃饭前要干什么。"
     ],
     "conceptName": "WASH behaviour change",
     "conceptNameZh": "水、环境卫生与个人卫生行为改变",
     "explanationParagraphs": [
-      "Hygiene behaviour depends on knowledge, access to equipment and supplies, and everyday routines. A sign can remind people what to do. Reachable soap and time to stop make it possible to act. When two things change together, a small observation describes the combined change."
+      "Hygiene behaviour depends on knowledge as well as daily routines, supplies, access and habits. May already knew the answer. Now she could reach water on her way in and take the soap with both feet on the ground. Neighbours checked supplies."
     ],
     "explanationParagraphsZh": [
-      "卫生行为同时受知识、设施、用品和日常路线影响。提示语可以让人记住该做什么，而把肥皂放在能取到的地方、在队伍里留时间才让人更容易停下来。两项改动一起实施，观察只能描述共同发生的变化。"
+      "卫生行为既和知道什么有关，也受日常路线、用品、设施和习惯的影响。小禾早就知道答案。现在走到厨房门边就能用水，站稳了也能拿到肥皂。邻居还轮流检查供应。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29880,60 +30356,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "会背提示以后还能不能停",
-      "diagramTitle": "从食堂门口回到水池",
+      "intro": "墙上画的肥皂和柜子里的，有什么共同之处？",
+      "diagramTitle": "一块肥皂走过的路",
       "diagramSteps": [
-        "看五人停下、八人走过",
-        "跟着队伍找锁住的肥皂",
-        "让肥皂可取并留出时间",
-        "同位置再次观察十三人",
-        "看情况是否持续并补充用品"
+        "在柜子里",
+        "到门边",
+        "再来时"
       ],
       "diagramStepNotes": [
-        "会复述提示的人也可能不停。",
-        "伸手和排队都受现场条件限制。",
-        "用品与过程一起改变。",
-        "十人停下，未分开两项的效果。",
-        "一次更多人停下不等于持续养成或健康改变。"
+        "龙头远，肥皂还锁着。",
+        "进厨房就经过，肥皂盒在孩子伸手够得着的高度。",
+        "看见小禾搓出泡沫，肥皂角也磨圆了。"
       ],
       "mapping": [
-        "画上的字 → 指示行为。",
-        "锁住的用品和离开的队伍 → 行动障碍。",
-        "再次统计停下的人 → 描述现场变化。"
+        "在柜子里 → 龙头远，肥皂还锁着。",
+        "再来时 → 看见小禾搓出泡沫，肥皂角也磨圆了。"
       ],
-      "boundary": "案例观察停留与洗手举动，没有测洗手质量或健康结果。人数与同一班的对照也不能分离习惯、时间和多项调整。",
-      "reflection": "如果图书室里大家口头会说应归还材料却来不及做，你会先在路上看什么？"
+      "boundary": "几样条件一起改变，分不清每一项的影响。肥皂磨圆和一次观察都不足以证明每个人的习惯或健康结果。",
+      "reflection": "要知道最后一拨来吃饭的人能否用上水和肥皂，什么时候去看合适？"
     },
     "module": {
-      "intro": "Can the children stop where they need to?",
-      "diagramTitle": "Follow the route to lunch",
+      "intro": "What did the soap on the poster and the soap in the cupboard have in common?",
+      "diagramTitle": "One bar of soap",
       "diagramSteps": [
-        "See five stop and eight walk past",
-        "Follow the route and find the soap locked away",
-        "Make soap available and leave time to stop",
-        "Observe the same group again",
-        "See if it continues and check supplies"
+        "In the cupboard",
+        "By the kitchen",
+        "A later visit"
       ],
       "diagramStepNotes": [
-        "Even children who know the sign may keep walking.",
-        "There are practical barriers along the route.",
-        "Access and the waiting routine both change.",
-        "Ten stop. The change cannot be assigned to just one feature.",
-        "One observation does not establish a lasting habit or a health outcome."
+        "A distant tap and a locked door.",
+        "On the usual route, at a height children can reach.",
+        "May has both hands in a lather. The corners of the soap are round."
       ],
       "mapping": [
-        "The words on the sign → A reminder.",
-        "A cupboard and a moving line → Barriers to taking action.",
-        "Counting who stops → An observed behaviour."
+        "In the cupboard → A distant tap and a locked door.",
+        "A later visit → May has both hands in a lather. The corners of the soap are round."
       ],
-      "boundary": "This teaching example observes behaviour without measuring the quality of washing or any health effect. The small comparison cannot isolate each change.",
-      "reflection": "If library users know they are meant to return materials but seldom do, what would you see if you followed their actual route?"
+      "boundary": "Several conditions changed together. Neither worn soap nor a single observation establishes everyone’s habits or health outcomes.",
+      "reflection": "When would you check whether the last group at supper also has water and soap?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“Wash your hands before lunch.” A child read every word on the poster and kept walking with the line. The lunch bell had just rung. May marked five who stopped at the sink and eight who went straight through the other entrance. The picture on the poster was only a week old.\n\nShe walked the route with the children. The sink stood beside the equipment cupboard, and the soap was behind that door. The teacher with the key was leading the line, so she couldn’t stop and open it for each child. Another child came up to the sink, then turned back. He thought his class would go round the corner while he was waiting.\n\nThey put a box of soap beside the sink and marked the turn from the usual route. The teacher let the end of the line pause nearby before going into lunch. The next group waited until they'd moved on. The same class arrived first the next day. The teacher waited another two minutes by the turn. From the same spot May counted only those thirteen children again, and ten stopped to wash. Both the soap and the waiting routine had changed, so the notes couldn’t show which one mattered more.\n\nThree days later May went to the corner again. She counted the soap that was left and saw three people still waiting at the sink. The child who knew the whole sign had put his bag against the wall and was waiting his turn. May showed the lunch teacher the half-empty soap box.",
-    "storyBodyZh": "“吃饭前洗手。”一个孩子把画上的字全念了出来，脚却跟着队伍一直往食堂走。开饭铃响过，杨真正拿着小本子数，五个在水池前停下洗手，八个从另一头直接进了门。上星期贴的那幅画还很新。\n\n她跟着孩子的步子走了一趟。水池在器材间旁边，肥皂还锁在里面。拿钥匙的老师正带队，她顾不上停下来给每个孩子开门。另一个孩子走近水池，又折回自己那队，怕等会轮到时队尾已经拐过去了。\n\n他们把一盒肥皂移到水池旁，换个亮面标原路线的转角。老师让进食堂前的最后一段队伍在附近停一停，下一个队等前面走开再进。第二天同样是这个班先到，老师多等了两分钟。杨真在原来的位置只数这十三个孩子，这次有十个停下来洗手。肥皂和等队的做法这回一起变了，她没有从这些数里挑一种当作唯一原因。\n\n过了三天，杨真又到转角等。她数完剩下的肥皂，又看见水池还排了三人。那个会背提示的孩子已经把书包靠到墙边，正在排队。杨真把空了一半的肥皂盒拿给老师看。",
-    "explanation": "Hygiene behaviour depends on knowledge, access to equipment and supplies, and everyday routines. A sign can remind people what to do. Reachable soap and time to stop make it possible to act. When two things change together, a small observation describes the combined change.",
-    "explanationZh": "卫生行为同时受知识、设施、用品和日常路线影响。提示语可以让人记住该做什么，而把肥皂放在能取到的地方、在队伍里留时间才让人更容易停下来。两项改动一起实施，观察只能描述共同发生的变化。"
+    "storyBody": "“What do we do before we eat?”\n\n“Wash our hands!”\n\n“With what?”\n\n“Soap!”\n\nMay was furthest away and loudest of all. She ran back to the kitchen door and pointed to the bar of soap on the poster.\n\nSquare corners on the poster. Square corners in the cupboard too. The bar weighed exactly what it had weighed last week. I couldn’t believe it. I weighed it again.\n\nI helped at the community kitchen. That evening May and I walked home together after supper. Carrying a bowl of rice for her grandmother, she pointed to a dripping tap at the end of the lane.\n\n“You want us to run all the way here before we eat?”\n\nI looked back. I couldn’t even see the poster from there.\n\n“Where’s the soap?”\n\n“You put it somewhere really safe.” She hugged the bowl closer. “Locked up.”\n\nNext week we moved the tap to the door everyone used to enter the kitchen. Someone put up a soap dish at waist height. May stood on tiptoe. We lowered it until she could reach with both feet flat on the ground.\n\nNeighbours took turns checking for water and soap before meals and again when the last group came in. They topped up what was running low.\n\nOne morning I arrived early with the vegetables. There was May at the door, both hands in a lather. She blew a bubble my way.\n\nI put down the vegetables and reached for the cupboard key to get my little scale. Then I put the key away.\n\nFour rounded corners on the soap. Two wet footprints on the floor.\n\nNobody had asked her what to do before a meal.",
+    "storyBodyZh": "“吃饭前要干什么？”\n\n“洗手！”\n\n“用什么洗？”\n\n“肥皂！”\n\n最后那个“皂”字，站得最远的小禾喊得最响。她还跑回厨房门边，指给我看墙上画的那块肥皂。\n\n墙上那块是方的。柜子里的那块也是方的。上星期我拿来时多重，今天还多重。我不信，又称了一遍。\n\n我在社区厨房帮忙。那天晚饭后，我跟小禾顺路回家。她怀里抱着给奶奶的饭，走到巷子那头，指指一只滴水的龙头。\n\n“吃饭前，你让我们跑这儿来？”\n\n我从这里往回望，厨房门口那张画已经小得看不见了。\n\n“肥皂呢？”\n\n“您替我们收得可好了。”她把饭碗往怀里拢了拢，“锁上啦。”\n\n第二个星期，大伙儿把水龙头挪到进厨房必经的门边。有人把肥皂盒装在自己腰那么高。小禾站到跟前，踮踮脚。我们把盒子又往下挪了一截，直到她站稳了也能拿到。\n\n邻居们轮着看，开饭前查一回，最后一拨人进门时再瞧一眼，缺了就补。\n\n有天早上，我提早来送菜。小禾在门边搓得两手都是泡泡，吹了一只给我。\n\n我放下菜，想去柜子里取那把小秤。刚掏出钥匙，又收了回去。\n\n肥皂还在盒子里，四个角都圆了。地上有两个小小的湿脚印。\n\n谁也没问她吃饭前要干什么。",
+    "explanation": "Hygiene behaviour depends on knowledge as well as daily routines, supplies, access and habits. May already knew the answer. Now she could reach water on her way in and take the soap with both feet on the ground. Neighbours checked supplies.",
+    "explanationZh": "卫生行为既和知道什么有关，也受日常路线、用品、设施和习惯的影响。小禾早就知道答案。现在走到厨房门边就能用水，站稳了也能拿到肥皂。邻居还轮流检查供应。"
   },
   {
     "id": "1021-wastewater-surveillance",
@@ -29942,29 +30408,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1021",
     "fieldTitle": "Community sanitation",
     "fieldTitleZh": "社区环境卫生",
-    "title": "The Line Covered Half the Town",
-    "titleZh": "那条线只有一半的城",
-    "summary": "A boy asks about houses beyond the blue line. Sam checks what the fictional wastewater readings cover before writing about a rising number.",
-    "summaryZh": "图上第二周数值比第一周高。男孩指着地图边上没接入的一片屋子，陆思重新检查这条线可以代表哪里。",
+    "title": "How Many People Shall I Write?",
+    "titleZh": "这里要写几个人",
+    "summary": "The mayor gave me a blank card bigger than my hand. Big numbers too, he said. Think of the people in the back row.",
+    "summaryZh": "市长给我的空白卡片比我的手还大。他说，数字也得写大一点，后排才看得见。",
     "storyParagraphs": [
-      "“Would my house be on that line?” The boy put a hand on the map’s western corner. At the bridge museum, Sam was using a fictional town to show how to read wastewater data. She’d just typed “The number went up across the town.” The boy flattened the transparent map. Under it a row of houses stood just beyond the blue line.",
-      "All the numbers in the teaching set were already on paper. Sam put the first and second weeks beside each other. The area connected to the marked outlet had stayed the same, and the second reading for the same marker was higher. For the next two weeks the sheet said “no record.” She crossed out “the whole town” and ended the line at week two, leaving the other spaces empty.",
-      "The designer wondered how many households they could put against the highest dot. Sam followed the blue lines around the map and watched them meet at the same spot. The readings combined contributions and could not tell her what any one household had added. School holidays had started, so the same connected area might contain a different number of people. A separate map showed that one new street wasn’t connected.",
-      "Sam put up a shorter label. “For the area with records, the result in week two was higher than in week one.” When the boy came back, he flattened the western corner again. A little card now said “These homes aren’t in the data.” He ran his finger from the houses he’d pointed to toward the nearest blue line."
+      "It had rained for days in North District. A line was climbing the white wall at town hall. This morning the end of it had finally climbed out of reach.",
+      "The mayor held out a big card. “Imani, give us a number.”",
+      "I left the pen where it was.",
+      "The chart showed the weekly public wastewater figures for North District. Wastewater from about a thousand homes came together there. In small type up the side it said “Relative level of a viral signal in wastewater.” I laid the previous weeks side by side, checked that they covered the same streets in the north, noted missing days and marked the heaviest rain.",
+      "“The line is going up,” I said. “I’ve marked the wet days. This graph alone can’t tell us how much the rain mattered.”",
+      "“So how many people are sick?”",
+      "“The scale doesn’t count people. And we can’t split the line back into households.” I picked up the pen and pointed. “Which bit of this is my house?”",
+      "The mayor leaned in for a look, then took two steps back.",
+      "“No use for my card, then?”",
+      "I thought of the clinic down the road. Last time things got busy the woman on the phone had missed lunch. I called the local clinics about the change over the past few weeks and asked what they were seeing.",
+      "A week later the clinic rang back. More people had come in. They’d already had a few days to sort out cover for the phone.",
+      "When I got back to town hall the card was still blank. The mayor was pinning a little flag to the chart.",
+      "“Give me the pin,” I said. “I’ll do it.”",
+      "“Done.” He stepped aside.",
+      "The flag was beside that week’s point. On it he’d written the date of my first call."
     ],
     "storyParagraphsZh": [
-      "“我家也在这条线上吗？”男孩把手放到透明地图的西边。桥头博物馆用虚构城镇的管网图做展览，陆思刚打出一句“全城数值上升”。男孩压平地图的一角，透明纸下有一串房子，蓝线从它们旁边绕走了。",
-      "这是一组教学数据，所有数字都已经在纸上。陆思把第一周和第二周的图挨着看。接入共同管口的一片地方不变，同一种标记在第二周的数高一些。她又翻后两周的页，分别标着“没有记录”。她拿笔划掉“全城”，让曲线只到第二周，两格留空。",
-      "设计师问能不能在最高的点旁边写有多少户她认识。陆思把整片蓝线沿着地图动了一圈，汇到同一个点。这些数是合在一起的，没法拆成哪个家庭出了多少。学校那周放假，接入范围相同也不保证在这儿的人一样多。另一份地图还标着新街道没有接入。",
-      "她在展墙写了一个短一点的说明：“有记录的这部分，第二周数值比第一周高。”男孩再过来时，先把西边掀起的一角按回去。旁边新摆的卡上写着“这里不在这条数据线里”。他用手指从自己刚才指的那片房子，走到离它最近的蓝线。"
+      "北区连着下了几天雨。市政厅的白墙上，有一条往上爬的线。今天早上，它终于爬过了我站着能碰到的地方。",
+      "市长把一张大卡片递给我。“伊玛妮，给大家写个数吧。”",
+      "我没接笔。",
+      "这条线画的是北区每周公布的污水监测结果。大约一千户人家的污水汇到了一起。图旁印着一行小字，“污水中某种病毒信号的相对水平”。我把前几周的图挨着铺开，看清每周覆盖的都是北区那片街道，缺了哪几天，再给雨特别大的日子做上记号。",
+      "“这一头是往上走了。雨天我也标了，光看这张图，还说不准雨有多大影响。”我说。",
+      "“所以有多少人生病？”",
+      "“这条线记的不是人数。也拆不回一户一户。”我拿起笔在墙上指了一下。“这里头，哪一小截是我家的？”",
+      "市长往前凑了凑，又往后退了两步。",
+      "“那我这张卡没用了？”",
+      "我想起街尾那家诊所。上次忙起来，接电话的姑娘连中午饭都没来得及吃。我给附近几家诊所打了电话，说起北区这几周的变化，请他们也留意各自那边的情况。",
+      "一个星期后，街尾打来电话。来看病的人多了。他们听过电话，早几天便把接电话的班排好了。",
+      "我回到市政厅，那张卡还白着。市长正往曲线上别一面小旗子。",
+      "“别针给我吧。”我说，“我来。”",
+      "“不用。”他往旁边一站。",
+      "小旗子别在那一周的线旁。旗面上，是我第一次打电话的日期。"
     ],
     "conceptName": "Wastewater surveillance",
     "conceptNameZh": "污水监测",
     "explanationParagraphs": [
-      "Public wastewater data combines signals to help track trends. Its interpretation depends on the contributing area, the time and measure being compared, and any missing readings. An aggregate cannot identify individuals or give an exact count. Even the same connected area may have a changing population."
+      "Public wastewater surveillance data can draw attention to community trends. Imani checks coverage, timing and gaps and marks heavy rain. She shares the news with clinics and listens to their observations. The line gives no direct count of sick residents."
     ],
     "explanationParagraphsZh": [
-      "公开污水监测用汇总信号帮助看社区趋势。要核对数据来自哪些连接范围、是否是同一时期和同一指标、以及哪些点缺失。汇总信号不能当人数或个体身份，连接范围一样也不能保证当时在其中的人完全相同。"
+      "公开的污水监测数据可以帮助人们留意社区整体趋势。伊玛妮先核对曲线覆盖的范围、时间和缺口，也标出大雨。她把这条消息带给诊所，随后再听诊所的观察。曲线的高低没有直接给出患病人数。"
     ],
     "mode": "lens-fable",
     "status": "approved",
@@ -29975,60 +30463,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "地图上哪些房子在数据里",
-      "diagramTitle": "先看范围，再看两周变化",
+      "intro": "空着的是人数，旗上写的是什么？",
+      "diagramTitle": "两条消息的先后",
       "diagramSteps": [
-        "发现地图边上的屋子",
-        "沿线看汇总范围",
-        "比较同指标的两周",
-        "留下没有记录的位置",
-        "用文字写出证据覆盖边界"
+        "北区",
+        "曲线",
+        "诊所"
       ],
       "diagramStepNotes": [
-        "模型示意有一部分未接入。",
-        "许多来源共同贡献一个结果。",
-        "第二周较第一周高。",
-        "没有记录不等于零。",
-        "不能标出一个家庭或者解释变大的原因。"
+        "约一千户的汇总结果。覆盖范围和人群要分开看。",
+        "同一指标在几周里的变化值得再了解。",
+        "一周后有诊所说就诊增加，提供了另一个角度的观察。"
       ],
       "mapping": [
-        "蓝线 → 汇总信号覆盖范围。",
-        "高点 → 有记录的该期总体测量。",
-        "留白 → 未观察，不是零。"
+        "北区 → 约一千户的汇总结果。覆盖范围和人群要分开看。",
+        "诊所 → 一周后有诊所说就诊增加，提供了另一个角度的观察。"
       ],
-      "boundary": "展品使用预先写好的虚构零散数据。真实公共监测需要专业处理和其他来源的验证，不能从一个高点确定每户、每类或真实患病率。",
-      "reflection": "如果公共图上的一个点只统计部分街区，还有几个日期缺测，你会怎样给这张图写一句没有误导的说明？"
+      "boundary": "图和情节为虚构。汇总信号不能识别个人，诊所就诊数也不能直接代表全区患病人数，更不能据此认定原因。",
+      "reflection": "如果隔壁街区只有一天的图，和北区的几周记录能回答同一个问题吗？"
     },
     "module": {
-      "intro": "Which homes are included in the chart?",
-      "diagramTitle": "Check the map before comparing readings",
+      "intro": "What belongs on the flag when the number stays blank?",
+      "diagramTitle": "Two observations in time",
       "diagramSteps": [
-        "Notice the houses beyond the line",
-        "Follow the contributing area",
-        "Compare the same marker in two weeks",
-        "Leave missing observations blank",
-        "Explain what the label covers"
+        "North District",
+        "The line",
+        "The clinic"
       ],
       "diagramStepNotes": [
-        "Some homes on the fictional map are not connected.",
-        "Many contributions reach one area-wide measure.",
-        "Week two is higher than week one.",
-        "No observation does not mean zero.",
-        "One reading cannot identify households or establish a cause."
+        "The figure covers about a thousand homes. The people present may vary.",
+        "Change over several weeks in the same indicator warrants attention.",
+        "A week later one clinic reports more visits, another view of events."
       ],
       "mapping": [
-        "Blue lines → Which areas contribute to the signal.",
-        "A high point → A recorded aggregate reading.",
-        "The gap in the chart → No observed value."
+        "North District → The figure covers about a thousand homes. The people present may vary.",
+        "The clinic → A week later one clinic reports more visits, another view of events."
       ],
-      "boundary": "The exhibit uses a prepared fictional dataset. Interpreting actual public data requires expertise and other records. A single high point does not establish who is affected or the exact rate.",
-      "reflection": "If a public line chart leaves out streets and misses several dates, how would you write its caption without misleading visitors?"
+      "boundary": "The chart and events are fictional. Aggregate figures cannot identify individuals. Clinic visits cannot establish illness counts across the district or what caused a change.",
+      "reflection": "Would a single day’s figure for a neighbouring area answer the same question as several weeks in the north?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“Would my house be on that line?” The boy put a hand on the map’s western corner. At the bridge museum, Sam was using a fictional town to show how to read wastewater data. She’d just typed “The number went up across the town.” The boy flattened the transparent map. Under it a row of houses stood just beyond the blue line.\n\nAll the numbers in the teaching set were already on paper. Sam put the first and second weeks beside each other. The area connected to the marked outlet had stayed the same, and the second reading for the same marker was higher. For the next two weeks the sheet said “no record.” She crossed out “the whole town” and ended the line at week two, leaving the other spaces empty.\n\nThe designer wondered how many households they could put against the highest dot. Sam followed the blue lines around the map and watched them meet at the same spot. The readings combined contributions and could not tell her what any one household had added. School holidays had started, so the same connected area might contain a different number of people. A separate map showed that one new street wasn’t connected.\n\nSam put up a shorter label. “For the area with records, the result in week two was higher than in week one.” When the boy came back, he flattened the western corner again. A little card now said “These homes aren’t in the data.” He ran his finger from the houses he’d pointed to toward the nearest blue line.",
-    "storyBodyZh": "“我家也在这条线上吗？”男孩把手放到透明地图的西边。桥头博物馆用虚构城镇的管网图做展览，陆思刚打出一句“全城数值上升”。男孩压平地图的一角，透明纸下有一串房子，蓝线从它们旁边绕走了。\n\n这是一组教学数据，所有数字都已经在纸上。陆思把第一周和第二周的图挨着看。接入共同管口的一片地方不变，同一种标记在第二周的数高一些。她又翻后两周的页，分别标着“没有记录”。她拿笔划掉“全城”，让曲线只到第二周，两格留空。\n\n设计师问能不能在最高的点旁边写有多少户她认识。陆思把整片蓝线沿着地图动了一圈，汇到同一个点。这些数是合在一起的，没法拆成哪个家庭出了多少。学校那周放假，接入范围相同也不保证在这儿的人一样多。另一份地图还标着新街道没有接入。\n\n她在展墙写了一个短一点的说明：“有记录的这部分，第二周数值比第一周高。”男孩再过来时，先把西边掀起的一角按回去。旁边新摆的卡上写着“这里不在这条数据线里”。他用手指从自己刚才指的那片房子，走到离它最近的蓝线。",
-    "explanation": "Public wastewater data combines signals to help track trends. Its interpretation depends on the contributing area, the time and measure being compared, and any missing readings. An aggregate cannot identify individuals or give an exact count. Even the same connected area may have a changing population.",
-    "explanationZh": "公开污水监测用汇总信号帮助看社区趋势。要核对数据来自哪些连接范围、是否是同一时期和同一指标、以及哪些点缺失。汇总信号不能当人数或个体身份，连接范围一样也不能保证当时在其中的人完全相同。"
+    "storyBody": "It had rained for days in North District. A line was climbing the white wall at town hall. This morning the end of it had finally climbed out of reach.\n\nThe mayor held out a big card. “Imani, give us a number.”\n\nI left the pen where it was.\n\nThe chart showed the weekly public wastewater figures for North District. Wastewater from about a thousand homes came together there. In small type up the side it said “Relative level of a viral signal in wastewater.” I laid the previous weeks side by side, checked that they covered the same streets in the north, noted missing days and marked the heaviest rain.\n\n“The line is going up,” I said. “I’ve marked the wet days. This graph alone can’t tell us how much the rain mattered.”\n\n“So how many people are sick?”\n\n“The scale doesn’t count people. And we can’t split the line back into households.” I picked up the pen and pointed. “Which bit of this is my house?”\n\nThe mayor leaned in for a look, then took two steps back.\n\n“No use for my card, then?”\n\nI thought of the clinic down the road. Last time things got busy the woman on the phone had missed lunch. I called the local clinics about the change over the past few weeks and asked what they were seeing.\n\nA week later the clinic rang back. More people had come in. They’d already had a few days to sort out cover for the phone.\n\nWhen I got back to town hall the card was still blank. The mayor was pinning a little flag to the chart.\n\n“Give me the pin,” I said. “I’ll do it.”\n\n“Done.” He stepped aside.\n\nThe flag was beside that week’s point. On it he’d written the date of my first call.",
+    "storyBodyZh": "北区连着下了几天雨。市政厅的白墙上，有一条往上爬的线。今天早上，它终于爬过了我站着能碰到的地方。\n\n市长把一张大卡片递给我。“伊玛妮，给大家写个数吧。”\n\n我没接笔。\n\n这条线画的是北区每周公布的污水监测结果。大约一千户人家的污水汇到了一起。图旁印着一行小字，“污水中某种病毒信号的相对水平”。我把前几周的图挨着铺开，看清每周覆盖的都是北区那片街道，缺了哪几天，再给雨特别大的日子做上记号。\n\n“这一头是往上走了。雨天我也标了，光看这张图，还说不准雨有多大影响。”我说。\n\n“所以有多少人生病？”\n\n“这条线记的不是人数。也拆不回一户一户。”我拿起笔在墙上指了一下。“这里头，哪一小截是我家的？”\n\n市长往前凑了凑，又往后退了两步。\n\n“那我这张卡没用了？”\n\n我想起街尾那家诊所。上次忙起来，接电话的姑娘连中午饭都没来得及吃。我给附近几家诊所打了电话，说起北区这几周的变化，请他们也留意各自那边的情况。\n\n一个星期后，街尾打来电话。来看病的人多了。他们听过电话，早几天便把接电话的班排好了。\n\n我回到市政厅，那张卡还白着。市长正往曲线上别一面小旗子。\n\n“别针给我吧。”我说，“我来。”\n\n“不用。”他往旁边一站。\n\n小旗子别在那一周的线旁。旗面上，是我第一次打电话的日期。",
+    "explanation": "Public wastewater surveillance data can draw attention to community trends. Imani checks coverage, timing and gaps and marks heavy rain. She shares the news with clinics and listens to their observations. The line gives no direct count of sick residents.",
+    "explanationZh": "公开的污水监测数据可以帮助人们留意社区整体趋势。伊玛妮先核对曲线覆盖的范围、时间和缺口，也标出大雨。她把这条消息带给诊所，随后再听诊所的观察。曲线的高低没有直接给出患病人数。"
   },
   {
     "id": "1022-hierarchy-of-controls",
@@ -30037,29 +30515,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1022",
     "fieldTitle": "Occupational health and safety",
     "fieldTitleZh": "职业健康与安全",
-    "title": "The Streamer Beside the Worktable",
-    "titleZh": "工作台旁边的飘带",
-    "summary": "A book trolley catches the welcome streamer before the story festival opens. Before the next trip, Ada needs room for the trolley and a place for the sign.",
-    "summaryZh": "故事节还没开，送书车就勾歪了欢迎纸带。再过一趟前，许琴得给推车和招牌都找到地方。",
+    "title": "Don’t Give Me a Third Hand",
+    "titleZh": "别给我画第三只手",
+    "summary": "I’d just drawn Mum a hand on my floor plan when I remembered she already had two.",
+    "summaryZh": "布置活动室那天，我在图纸上给妈妈画了一只手，才想起来她已经有两只了。",
     "storyParagraphs": [
-      "The trolley pulled the welcome sign crooked. The story festival opened in the morning. One streamer bearing the lettering hung among a row of paper strips. The corner of the trolley had put a sharp crease in it. Ada crouched to unhook it. She had wanted first-time volunteers to spot this table right from the entrance.",
-      "“Go a little slower on the next trip,” she told the teenager delivering the booklets. He was soon back with two boxes. He slowed down and kept an eye on the box sliding forward. The corner of the trolley still brushed the next streamer. Ada asked him to wait before making a third trip.",
-      "The decorator was reluctant to lose the whole row of colored paper. Ada stood at the entrance with him. From there they could see the entire panel behind the table. They took down the streamers that hung into the aisle, cut them into blocks of color, and fixed them flat to the panel with the letters. The assembled lettering would have to be laid out again. The decorator took off the scarf he had already put on.",
-      "They put the same two boxes on the same trolley and took it past the worktable along the same route. Ada could read “Welcome” from the entrance. As the boy went by, there was just a strip of empty space between the trolley corner and the table. In the morning, a volunteer who had never been there before walked straight to the table and helped the teenager with a box."
+      "Our school was holding a second-hand book sale. Mum offered to help on one condition. “Keep me off the coffee stand. I can barely carry my own cup without spilling it.”",
+      "I drew her on the plan. Books under her left arm, cup in her right hand, walking from the door to the long table by the window where we’d collect the books.",
+      "“What’s that?” She pointed at her feet.",
+      "“The projector needs power. That’s where the cable runs.”",
+      "In my brightest orange I drew a sign beside the cable. Mind your step.",
+      "Mum laughed. “Can you look down there for me?”",
+      "I quickly sketched a hand holding the books out to one side to give her a better view. As I finished the fifth finger something struck me as odd.",
+      "My brother leaned over and counted for me. “One, two, three.”",
+      "“Fine. We’ll tell people carrying books to go round.”",
+      "“Which way?”",
+      "My pencil set off from the door, went round a table and crashed into a row of chairs. Round the other end, straight into the coffee queue.",
+      "Eraser crumbs everywhere.",
+      "Mum pulled a second plan out of the scrap pile. “Did anybody say the projector had to go on this side?”",
+      "I drew the little projector table against the opposite wall. From the door to the book table you wouldn’t have to step over a single cable.",
+      "My brother pointed to the first plan. “Keeping this?”",
+      "“I am.” Mum took it. “First time in my life I’ve seen myself with three hands. Tomorrow before we open, let’s take some books and try that walk.”"
     ],
     "storyParagraphsZh": [
-      "手推车把“欢迎”拖歪了。故事节明早开门，那条印着欢迎词的长纸带从桌边垂下来，给车角勾出一道尖尖的折痕。许琴蹲下来，把纸带从车角摘掉。她原本就想让第一次来的志愿者从门口认出这张桌子。",
-      "“下一趟慢一点。”她对送册子的少年说。不一会儿他又推着两箱书回来了。他放慢了，眼睛盯着正往前滑的纸盒。车角还是擦到了旁边另一条纸带。许琴把第三趟先拦了下来。",
-      "布置员舍不得整排色纸。许琴跟他站到门边，从那里能看见工作台后的整块背板。两人把垂进过道的纸带一条条拆下，剪成色块，和字一起贴平在背板上。拼好的字要重排一遍，布置员把已经戴上的围巾取了下来。",
-      "他们用同一辆车装上刚才那两箱书，照原路推过工作台。许琴站在门边看得见“欢迎”。少年从她面前经过时，车角和工作台之间只剩一条空缝。第二天，一个从没来过的志愿者进门就找到了桌子，还帮少年接过了一箱书。"
+      "学校要办旧书市集。我妈答应来帮忙。她只提了一个要求：“别把我排在卖咖啡那儿。我连端自己的杯子都怕洒。”",
+      "我把她画在平面图上。左手抱书，右手端杯，从门口走到窗边那张收旧书的长桌。",
+      "“这是什么？”她点点脚下。",
+      "“放幻灯片的机器要用电。线从这儿过。”",
+      "我用最亮的橙色在线旁画了一块牌子。小心脚下。",
+      "妈妈笑了。“你倒替我往下看看。”",
+      "我赶紧给她画了只手，从旁边托一下那摞书，好让她低头看看。刚描完第五根手指，才发现有哪儿不对。",
+      "弟弟趴过来，掰着手指替我数。“一，二，三。”",
+      "“那就写，抱书的人得绕道。”我说。",
+      "“要绕去哪儿？”",
+      "我拿笔从门口划出去，绕过桌子，撞在一排椅子上。再绕那头，正好挤进领咖啡的队伍。",
+      "橡皮屑落了一桌子。",
+      "妈妈从废纸堆里抽出第二张图。“那台放照片的机器，有人规定它非得在这边吗？”",
+      "我把放投影仪的那张小桌画到了另一面墙边。门口到旧书桌之间，连一条线都不用跨。",
+      "弟弟指着头一张图问：“这张还要吗？”",
+      "“留着。”我妈伸手把它拿走了。“长这么大，头一回见自己有三只手。明天开门前，咱俩抱着书去走一趟。”"
     ],
     "conceptName": "Hierarchy of controls",
     "conceptNameZh": "控制层级",
     "explanationParagraphs": [
-      "The hierarchy of controls ranks measures by how directly they generally reduce exposure. First consider removing the hazard, then replacing it with a less hazardous material or process, or using engineering controls to put a barrier between people and the hazard. Administrative controls change how people work through things like procedures, reminders or training. Personal protective equipment protects workers who are still exposed. The trolley could still catch paper after slowing down. Taking down the streamers that hung into the aisle removed that particular snag along the route."
+      "The hierarchy of controls compares how measures reduce exposure to a hazard. A sign relies on each person seeing and following it. The second plan removes the cable crossing from the walking route. Options addressing the source usually get first consideration."
     ],
     "explanationParagraphsZh": [
-      "控制层级按措施通常能多直接地减少暴露来排序。优先考虑消除危险源，其次用危害较小的东西或做法替代，再考虑用工程措施把人与危险隔开。管理措施靠流程、提醒和培训改变做法，个人防护用品保护仍然暴露的人。许琴发现，放慢车速仍可能擦到纸带。把飘到过道里的纸带拆掉，就消除了这一路段上车角勾住纸带的机会。"
+      "控制层级比较不同措施怎样减少人接触危险的机会。提醒牌要靠每个路过的人看见并照做。第二张图改变了布置，使通道里不再出现那处跨线的位置。讨论时通常优先考虑能从源头解决的办法。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30070,60 +30572,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先说清要控制哪一种接触，再看哪种措施能直接改变它。",
-      "diagramTitle": "看见纸带怎样被勾住，再改布置",
+      "intro": "有人抱着一摞书走进来，哪张图还需要他低头？",
+      "diagramTitle": "两张图和五类选择",
       "diagramSteps": [
-        "认清接触在哪里发生",
-        "看提醒能改变什么",
-        "把危险源和原本的用途分开",
-        "移走会被勾住的纸带",
-        "在原来的用法下核对"
+        "消除或替代",
+        "工程措施",
+        "管理措施和个人防护"
       ],
       "diagramStepNotes": [
-        "纸带垂进过道，车角勾住长条，欢迎词歪了。",
-        "少年减了速，纸带仍在车角经过的地方。",
-        "志愿者要一眼认出桌子，字和颜色可以贴到背板。",
-        "拆下悬垂的长条，把剪好的色纸贴平。",
-        "同一辆车、两箱书和同一条路，车边空出来，门口仍读得到字。"
+        "能否取消这一处危险，或换成危害较小的选择？",
+        "能否通过空间或设施把人与危险隔开？",
+        "提醒、流程和培训靠人落实。个人防护用品由人穿戴。"
       ],
       "mapping": [
-        "提醒减速 → 管理措施，效果取决于个人怎样推车。",
-        "拆掉过道里的垂带 → 消除这一路段上能被车勾住的纸带。",
-        "照原路线推车 → 核对接触机会和原来的用途。"
+        "消除或替代 → 能否取消这一处危险，或换成危害较小的选择？",
+        "管理措施和个人防护 → 提醒、流程和培训靠人落实。个人防护用品由人穿戴。"
       ],
-      "boundary": "控制层级表达一般的优先顺序。现场可同时采用多种措施，并核查改动后的新风险。移走纸带只解决这一处勾挂，仍需照看推车经过时的其他接触。",
-      "reflection": "办公室发材料时，排队的人老是碰到放在通道里的宣传架。团队可以在地上加一条提醒线，也可以把资料平铺到壁龛里的台面上。哪一个方案直接改变了接触机会？你会怎样确认来人仍能找到资料？"
+      "boundary": "这是纸面比较。实际场所要让使用者参与评估，核查改动后的新问题，必要时结合多种措施。",
+      "reflection": "假如咖啡队排到了门口，两张图都还要检查什么？"
     },
     "module": {
-      "intro": "Identify the contact that creates the risk and ask which measure can change it directly.",
-      "diagramTitle": "See how the streamer gets caught and change the layout",
+      "intro": "Which drawing still needs the person carrying books to look down?",
+      "diagramTitle": "Two plans and five choices",
       "diagramSteps": [
-        "Find where the contact happens",
-        "See what a reminder changes",
-        "Keep the purpose in view",
-        "Remove the part that can catch",
-        "Check it under the original conditions"
+        "Elimination or substitution",
+        "Engineering controls",
+        "Administrative controls and personal protection"
       ],
       "diagramStepNotes": [
-        "The streamer hangs into the aisle. The trolley catches it and pulls the letters crooked.",
-        "The boy slows down. The streamer still hangs where the trolley passes.",
-        "Volunteers need to spot the table. The colors and letters can go on the panel.",
-        "Take down the streamers in the aisle and put the paper flat on the panel.",
-        "The same trolley and two boxes pass along the same route. The gap is clear and the sign is visible."
+        "Could the hazard be removed or replaced with a less hazardous alternative?",
+        "Could the space or equipment separate people from the hazard?",
+        "Signs, procedures and training rely on people acting. Personal protective equipment is worn."
       ],
       "mapping": [
-        "A reminder to slow down → An administrative control that depends on how the person pushes the trolley.",
-        "Taking the hanging streamers out of the aisle → Eliminating the source of that snag.",
-        "Repeating the original delivery → Checking both contact and the original purpose."
+        "Elimination or substitution → Could the hazard be removed or replaced with a less hazardous alternative?",
+        "Administrative controls and personal protection → Signs, procedures and training rely on people acting. Personal protective equipment is worn."
       ],
-      "boundary": "The hierarchy gives a general order of preference. A workplace can combine controls and check whether a change brings new risks. Removing the streamers solves this particular snag, and people still need to account for other contacts along the route.",
-      "reflection": "People joining a queue for office handouts keep bumping a brochure stand in the aisle. Staff could mark a caution line or put the handouts on a counter in an alcove. Which change directly alters the chance of contact, and how would you check whether visitors can still find the handouts?"
+      "boundary": "This is a paper exercise. Actual changes need assessment with users, checks for new problems and sometimes several measures together.",
+      "reflection": "If the coffee queue reached the door, what would you check on both plans?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The trolley pulled the welcome sign crooked. The story festival opened in the morning. One streamer bearing the lettering hung among a row of paper strips. The corner of the trolley had put a sharp crease in it. Ada crouched to unhook it. She had wanted first-time volunteers to spot this table right from the entrance.\n\n“Go a little slower on the next trip,” she told the teenager delivering the booklets. He was soon back with two boxes. He slowed down and kept an eye on the box sliding forward. The corner of the trolley still brushed the next streamer. Ada asked him to wait before making a third trip.\n\nThe decorator was reluctant to lose the whole row of colored paper. Ada stood at the entrance with him. From there they could see the entire panel behind the table. They took down the streamers that hung into the aisle, cut them into blocks of color, and fixed them flat to the panel with the letters. The assembled lettering would have to be laid out again. The decorator took off the scarf he had already put on.\n\nThey put the same two boxes on the same trolley and took it past the worktable along the same route. Ada could read “Welcome” from the entrance. As the boy went by, there was just a strip of empty space between the trolley corner and the table. In the morning, a volunteer who had never been there before walked straight to the table and helped the teenager with a box.",
-    "storyBodyZh": "手推车把“欢迎”拖歪了。故事节明早开门，那条印着欢迎词的长纸带从桌边垂下来，给车角勾出一道尖尖的折痕。许琴蹲下来，把纸带从车角摘掉。她原本就想让第一次来的志愿者从门口认出这张桌子。\n\n“下一趟慢一点。”她对送册子的少年说。不一会儿他又推着两箱书回来了。他放慢了，眼睛盯着正往前滑的纸盒。车角还是擦到了旁边另一条纸带。许琴把第三趟先拦了下来。\n\n布置员舍不得整排色纸。许琴跟他站到门边，从那里能看见工作台后的整块背板。两人把垂进过道的纸带一条条拆下，剪成色块，和字一起贴平在背板上。拼好的字要重排一遍，布置员把已经戴上的围巾取了下来。\n\n他们用同一辆车装上刚才那两箱书，照原路推过工作台。许琴站在门边看得见“欢迎”。少年从她面前经过时，车角和工作台之间只剩一条空缝。第二天，一个从没来过的志愿者进门就找到了桌子，还帮少年接过了一箱书。",
-    "explanation": "The hierarchy of controls ranks measures by how directly they generally reduce exposure. First consider removing the hazard, then replacing it with a less hazardous material or process, or using engineering controls to put a barrier between people and the hazard. Administrative controls change how people work through things like procedures, reminders or training. Personal protective equipment protects workers who are still exposed. The trolley could still catch paper after slowing down. Taking down the streamers that hung into the aisle removed that particular snag along the route.",
-    "explanationZh": "控制层级按措施通常能多直接地减少暴露来排序。优先考虑消除危险源，其次用危害较小的东西或做法替代，再考虑用工程措施把人与危险隔开。管理措施靠流程、提醒和培训改变做法，个人防护用品保护仍然暴露的人。许琴发现，放慢车速仍可能擦到纸带。把飘到过道里的纸带拆掉，就消除了这一路段上车角勾住纸带的机会。"
+    "storyBody": "Our school was holding a second-hand book sale. Mum offered to help on one condition. “Keep me off the coffee stand. I can barely carry my own cup without spilling it.”\n\nI drew her on the plan. Books under her left arm, cup in her right hand, walking from the door to the long table by the window where we’d collect the books.\n\n“What’s that?” She pointed at her feet.\n\n“The projector needs power. That’s where the cable runs.”\n\nIn my brightest orange I drew a sign beside the cable. Mind your step.\n\nMum laughed. “Can you look down there for me?”\n\nI quickly sketched a hand holding the books out to one side to give her a better view. As I finished the fifth finger something struck me as odd.\n\nMy brother leaned over and counted for me. “One, two, three.”\n\n“Fine. We’ll tell people carrying books to go round.”\n\n“Which way?”\n\nMy pencil set off from the door, went round a table and crashed into a row of chairs. Round the other end, straight into the coffee queue.\n\nEraser crumbs everywhere.\n\nMum pulled a second plan out of the scrap pile. “Did anybody say the projector had to go on this side?”\n\nI drew the little projector table against the opposite wall. From the door to the book table you wouldn’t have to step over a single cable.\n\nMy brother pointed to the first plan. “Keeping this?”\n\n“I am.” Mum took it. “First time in my life I’ve seen myself with three hands. Tomorrow before we open, let’s take some books and try that walk.”",
+    "storyBodyZh": "学校要办旧书市集。我妈答应来帮忙。她只提了一个要求：“别把我排在卖咖啡那儿。我连端自己的杯子都怕洒。”\n\n我把她画在平面图上。左手抱书，右手端杯，从门口走到窗边那张收旧书的长桌。\n\n“这是什么？”她点点脚下。\n\n“放幻灯片的机器要用电。线从这儿过。”\n\n我用最亮的橙色在线旁画了一块牌子。小心脚下。\n\n妈妈笑了。“你倒替我往下看看。”\n\n我赶紧给她画了只手，从旁边托一下那摞书，好让她低头看看。刚描完第五根手指，才发现有哪儿不对。\n\n弟弟趴过来，掰着手指替我数。“一，二，三。”\n\n“那就写，抱书的人得绕道。”我说。\n\n“要绕去哪儿？”\n\n我拿笔从门口划出去，绕过桌子，撞在一排椅子上。再绕那头，正好挤进领咖啡的队伍。\n\n橡皮屑落了一桌子。\n\n妈妈从废纸堆里抽出第二张图。“那台放照片的机器，有人规定它非得在这边吗？”\n\n我把放投影仪的那张小桌画到了另一面墙边。门口到旧书桌之间，连一条线都不用跨。\n\n弟弟指着头一张图问：“这张还要吗？”\n\n“留着。”我妈伸手把它拿走了。“长这么大，头一回见自己有三只手。明天开门前，咱俩抱着书去走一趟。”",
+    "explanation": "The hierarchy of controls compares how measures reduce exposure to a hazard. A sign relies on each person seeing and following it. The second plan removes the cable crossing from the walking route. Options addressing the source usually get first consideration.",
+    "explanationZh": "控制层级比较不同措施怎样减少人接触危险的机会。提醒牌要靠每个路过的人看见并照做。第二张图改变了布置，使通道里不再出现那处跨线的位置。讨论时通常优先考虑能从源头解决的办法。"
   },
   {
     "id": "1022-swiss-cheese-model",
@@ -30132,29 +30624,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1022",
     "fieldTitle": "Occupational health and safety",
     "fieldTitleZh": "职业健康与安全",
-    "title": "The Puddle Around the Corner",
-    "titleZh": "拐角那块水",
-    "summary": "Two books slide to the end of a box on the turn. Grace finds the warning sign after she walks around the open door.",
-    "summaryZh": "拐角前，书在箱里滑了一下。徐晶绕到敞开的门后，才看见那张该在转弯前看见的牌。",
+    "title": "The Fifth Red String",
+    "titleZh": "第五根红线",
+    "summary": "The factory manager sent me for a ball of red string. When I got back there was already a name in red on the board.",
+    "summaryZh": "厂长叫我去找一卷红线。我回来时，白板上已经写了一个红色的名字。",
     "storyParagraphs": [
-      "The trolley was already moving slowly. Two books still slid to one end of the box. A wheel slipped as Grace turned. She steadied the trolley and looked down at the little puddle. She walked around the open door and saw the “Wet floor ahead” sign. All she'd seen on the way in was the other side of the door.",
-      "Her coworker brought a cloth, hoping to dry the floor before the next load arrived. Grace wheeled the trolley back a little. That morning the umbrella stand had been moved to the top of a short set of steps down the hall to make room for a library-card sign-up. She watched a visitor carry a dripping umbrella toward it, leaving wet spots from the entrance to the turn. The mat that used to catch drips at the entrance was now propping up a wobbly leg of the sign-up table.",
-      "They couldn't take down the table. The line already reached the entrance. The two of them cleared a spot for umbrellas by the door, returned the mat to the entrance to the hall, and took the sign off the door to hang it where people could see it before the turn. They wiped up the wet spots that were already there. The books would be a few minutes late. Grace asked a coworker to tell the people waiting for them.",
-      "The door was still open. The next visitor put away their umbrella just inside and left dark shoe prints on the mat. As Grace walked on, she saw a single drop fall from someone's sleeve. She wiped it up, then followed the usual route with the person bringing the next load of books. This time they both saw the sign before they reached the turn."
+      "At two in the morning the packing line stopped. Our workmate went to get his hand seen to. The shift leader wrote his name on the whiteboard and circled it in red.",
+      "“I was on with him,” I said. “Can I walk you through the night?”",
+      "The light beside the gate had been out for a while. The gate itself should have kept people back. That night it hadn’t. For each thing we mentioned the manager cut a length of red string and tied it to the matching place on the plan.",
+      "Next day the gate was repaired. A colleague reviewing the records pointed at a line. “It says closed all the way through. How come?”",
+      "Through the window we could see the gate open. The display still read Closed.",
+      "Up went the third string.",
+      "“Yesterday’s checklist?”",
+      "I went looking. My signature was there. I’d signed off the bottom few boxes with the ones above, before anyone had checked them.",
+      "I cut the fourth string myself.",
+      "I started to hand the scissors back and hesitated. “Have you asked why I was in such a rush to sign?”",
+      "Above the checklist was the clock that told us when we’d miss the bonus. Nobody wanted to lose those last few minutes. The manager had put up that clock himself.",
+      "He took the scissors from my hand and tied the fifth string.",
+      "After that, a few minutes either way made no difference to our bonus. We had time set aside for checks. One by one the strings came down as each item was checked again. The day the new light passed its check, I put the last string in the drawer.",
+      "Our workmate came back for his mug and looked up at the board.",
+      "“Why’s my name still there?”",
+      "“Look closer.”",
+      "The circle was gone. The board read “Joe, we washed your mug.” Underneath were the signatures of the entire night shift."
     ],
     "storyParagraphsZh": [
-      "推车已经慢了，两本书还是在盒子里滑到了同一头。徐晶在拐角扶稳车，一低头才看见那一小摊水。她绕到敞开的门后，才看见那张“前方地湿”的纸牌。推车过来时，她只能看见门板的另一面。",
-      "馆里的同事拿来擦地布，想赶在下一车书来前把地擦好。徐晶把车往回推了一点。早上为了给来办读书证的人腾地方，门口的伞架搬到了走廊里，一段台阶上面。她看着一个来办证的人提着滴水的伞往那边走，从入口到拐角留了几点湿印。走廊入口原来有块吸水垫，早上被人拿去垫登记桌晃动的桌脚了。",
-      "那天不能把登记桌撤掉，队伍已经排到了门口。两个人在门边腾出一块放伞的位置，把吸水垫放回走廊入口，又把提醒牌从门上取下来，挂到还没拐弯就能看到的地方。地上已经有的几处水也得擦掉。搬书得迟几分钟，徐晶托同事去跟等书的人说一声。",
-      "门仍然开着。下一个来办证的人进门就收了伞，鞋底的水在垫子上留了几个黑印。再往里走时，徐晶看见又有人从袖口落了一滴水。她把水擦了，再和推书的人一起沿原路走。这次两个人还没到拐角，就都看见了那张提醒牌。"
+      "凌晨两点，包装线停了。受伤的工友去看手，领班在白板上写下他的名字，画了个红圈。",
+      "“那天跟他一班的是我。”我说，“我能从头讲一遍吗？”",
+      "门旁边的灯早就不亮了。该挡住人的门，那一晚也没能挡住。我们每说到一处，厂长就剪一截红线，系在图上相应的位置。",
+      "第二天，门修好了。来复核的同事指着记录问：“这里一直写着关好，怎么回事？”",
+      "我们隔着窗子看。门明明开着，屏上却还写着“已关”。",
+      "第三根红线挂了上去。",
+      "“昨天那张检查单呢？”",
+      "我低头去翻。签名在，字还是我的。最底下几格，明明没等核过，我就跟着上头那几格一起签了。",
+      "我给自己剪了第四根。",
+      "剪刀递回去一半，我又缩了手。“您问过我为什么赶着签吗？”",
+      "墙上那只报奖金截止时间的钟，就在检查单正上方。我们谁都不肯耽误最后那几分钟。那只钟也是厂长亲手挂的。",
+      "他从我手里接过剪刀，自己挂上了第五根。",
+      "后来，发不发奖金，不再看那几分钟，核对的人也有了专门的时间。图上的红线陆续摘掉了。每一处都有人重新核过。新灯也通过复核那天，我把最后一根收回抽屉。",
+      "工友回来拿杯子，抬头看看白板。",
+      "“这上面怎么还有我的名字？”",
+      "“你仔细看。”",
+      "红圈早擦了。白板上写着“老周，杯子洗好了”。下面是我们整个夜班的签名。"
     ],
     "conceptName": "Swiss cheese model",
     "conceptNameZh": "瑞士奶酪模型",
     "explanationParagraphs": [
-      "The Swiss cheese model pictures each layer of protection as a slice with holes. Any layer can miss some cases, and its gaps can change with the conditions. Storing umbrellas near the entrance limits where wet ones drip. The mat catches water carried in, and the sign gives people an earlier warning. The library had several gaps on the same rainy day, and the trolley met a puddle at the turn. After the layers were restored, someone still needed to notice and wipe up the next drop."
+      "The Swiss cheese model pictures layers of protection as slices with holes. When several gaps coincide at one moment, a problem can pass through several layers. Time pressure on the packing line also affected how much confidence to place in the checks."
     ],
     "explanationParagraphsZh": [
-      "瑞士奶酪模型把每一层防护比作一片有孔的奶酪。某一层只能挡住部分情形，现场的变化还会让缺口出现、移位或暂时消失。放伞处原本能缩短湿伞经过的路，垫子接鞋底或伞尖带进来的水，提醒牌让人及早留意。馆里在同一个雨天遇到几处缺口，书车到了拐角才碰见水。恢复不同层的作用之后，新的水滴仍需有人发现和处理。"
+      "瑞士奶酪模型用带孔的奶酪片比喻几层防护。每一层都可能有缺口，几个缺口在某个时刻刚好碰到一起，问题就可能穿过几层。包装线上的时间压力还能影响检查的可靠性。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30165,60 +30683,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "沿着一次事件的路径，找哪些防护原本应该在哪一步起作用。",
-      "diagramTitle": "那摊水怎样到了拐角",
+      "intro": "红圈里只有一个名字，图上为什么有五根红线？",
+      "diagramTitle": "那个夜班",
       "diagramSteps": [
-        "从险些出事的地方往回找",
-        "看水怎样进来",
-        "找这条路上失去作用的防护",
-        "恢复各层的作用",
-        "在相同条件下看哪些地方还会漏"
+        "工作环境",
+        "显示和核对",
+        "共同条件"
       ],
       "diagramStepNotes": [
-        "书滑向箱的一头，徐晶稳住车才看见水。",
-        "伞架搬远了，湿伞在走廊留下水点。",
-        "垫子移作别用，敞开的门把提醒牌藏在了另一面。",
-        "入口腾出放伞处，垫子归位，提示放到转弯前，积水擦掉。",
-        "下雨时有人收伞、垫子接住鞋底的水，提醒牌看得见，仍有一滴袖口的水要擦。"
+        "门边的灯和门都没有发挥原有作用。",
+        "现场和记录不一致，签名单也没能反映核对的实际情况。",
+        "奖金时间的压力影响了大家能留多少时间核对。"
       ],
       "mapping": [
-        "放伞处、吸水垫和提醒牌 → 承担不同作用的防护。",
-        "借走垫子、迁走伞架、牌子藏到门后 → 同一时段露出的缺口。",
-        "书车滑动 → 几处缺口凑到一起后显现的后果。"
+        "工作环境 → 门边的灯和门都没有发挥原有作用。",
+        "共同条件 → 奖金时间的压力影响了大家能留多少时间核对。"
       ],
-      "boundary": "同一场布置改变了多个防护条件，不能把各层当成一定互不影响。模型帮助查找脱漏可能怎样叠加，事故成因和各层的实际作用还要靠现场证据核对。",
-      "reflection": "手工展把几张外观相似的作品运到两层展厅。一张作品错放时，你会去看哪些原本能在不同环节发现错误的办法？两张都从同一份旧名单抄来的核对表有什么共同缺口？"
+      "boundary": "这是虚构的复盘。各层可能相互影响。每一处的实际作用和事故原因都要另据现场证据调查。",
+      "reflection": "如果只让最后签字的人重签一次，哪些问题仍然没有答案？"
     },
     "module": {
-      "intro": "Follow an event back through the places where something could have stopped it.",
-      "diagramTitle": "How the puddle reached the turn",
+      "intro": "One name in a circle. Why five strings?",
+      "diagramTitle": "That night shift",
       "diagramSteps": [
-        "Start with what nearly happened",
-        "Follow the water back",
-        "Find the protections that missed it",
-        "Restore the roles of the different layers",
-        "Check under the same conditions"
+        "Workplace",
+        "Indications and checks",
+        "Shared conditions"
       ],
       "diagramStepNotes": [
-        "The books slide. Grace steadies the trolley and sees the puddle.",
-        "The umbrella stand has moved and a wet umbrella leaves a trail along the hall.",
-        "The mat is being used elsewhere. The open door hides the sign.",
-        "Put umbrella storage and the mat at the entrance. Make the sign visible before the turn and wipe up existing water.",
-        "It is still raining. The mat catches water, the sign is visible, and a drop from a sleeve still needs to be wiped up."
+        "The light and the gate both fell short of their intended roles.",
+        "The record and the scene disagreed. The signature didn’t reflect the checks actually completed.",
+        "The bonus deadline affected the time available for checking."
       ],
       "mapping": [
-        "Umbrella storage, mat and sign → Protections that each do different work.",
-        "Mat borrowed, umbrella stand moved and sign hidden → Gaps present at the same time.",
-        "Trolley sliding at the turn → The visible effect when the gaps line up."
+        "Workplace → The light and the gate both fell short of their intended roles.",
+        "Shared conditions → The bonus deadline affected the time available for checking."
       ],
-      "boundary": "One change to the layout affected several protections, so do not assume the layers are independent. The model helps find how gaps may combine. Evidence from the event is needed to establish what actually happened and how each layer performed.",
-      "reflection": "A makers’ exhibition sends several similar-looking pieces to two floors. When a piece goes to the wrong display, what checks could have caught the error at different points? What weakness do two checklists share if both were copied from the same outdated list?"
+      "boundary": "This review is fictional. Layers can influence one another. Determining the role of each condition and the cause of an incident requires evidence from the scene.",
+      "reflection": "If the last person to sign simply signed again, which questions would remain open?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The trolley was already moving slowly. Two books still slid to one end of the box. A wheel slipped as Grace turned. She steadied the trolley and looked down at the little puddle. She walked around the open door and saw the “Wet floor ahead” sign. All she'd seen on the way in was the other side of the door.\n\nHer coworker brought a cloth, hoping to dry the floor before the next load arrived. Grace wheeled the trolley back a little. That morning the umbrella stand had been moved to the top of a short set of steps down the hall to make room for a library-card sign-up. She watched a visitor carry a dripping umbrella toward it, leaving wet spots from the entrance to the turn. The mat that used to catch drips at the entrance was now propping up a wobbly leg of the sign-up table.\n\nThey couldn't take down the table. The line already reached the entrance. The two of them cleared a spot for umbrellas by the door, returned the mat to the entrance to the hall, and took the sign off the door to hang it where people could see it before the turn. They wiped up the wet spots that were already there. The books would be a few minutes late. Grace asked a coworker to tell the people waiting for them.\n\nThe door was still open. The next visitor put away their umbrella just inside and left dark shoe prints on the mat. As Grace walked on, she saw a single drop fall from someone's sleeve. She wiped it up, then followed the usual route with the person bringing the next load of books. This time they both saw the sign before they reached the turn.",
-    "storyBodyZh": "推车已经慢了，两本书还是在盒子里滑到了同一头。徐晶在拐角扶稳车，一低头才看见那一小摊水。她绕到敞开的门后，才看见那张“前方地湿”的纸牌。推车过来时，她只能看见门板的另一面。\n\n馆里的同事拿来擦地布，想赶在下一车书来前把地擦好。徐晶把车往回推了一点。早上为了给来办读书证的人腾地方，门口的伞架搬到了走廊里，一段台阶上面。她看着一个来办证的人提着滴水的伞往那边走，从入口到拐角留了几点湿印。走廊入口原来有块吸水垫，早上被人拿去垫登记桌晃动的桌脚了。\n\n那天不能把登记桌撤掉，队伍已经排到了门口。两个人在门边腾出一块放伞的位置，把吸水垫放回走廊入口，又把提醒牌从门上取下来，挂到还没拐弯就能看到的地方。地上已经有的几处水也得擦掉。搬书得迟几分钟，徐晶托同事去跟等书的人说一声。\n\n门仍然开着。下一个来办证的人进门就收了伞，鞋底的水在垫子上留了几个黑印。再往里走时，徐晶看见又有人从袖口落了一滴水。她把水擦了，再和推书的人一起沿原路走。这次两个人还没到拐角，就都看见了那张提醒牌。",
-    "explanation": "The Swiss cheese model pictures each layer of protection as a slice with holes. Any layer can miss some cases, and its gaps can change with the conditions. Storing umbrellas near the entrance limits where wet ones drip. The mat catches water carried in, and the sign gives people an earlier warning. The library had several gaps on the same rainy day, and the trolley met a puddle at the turn. After the layers were restored, someone still needed to notice and wipe up the next drop.",
-    "explanationZh": "瑞士奶酪模型把每一层防护比作一片有孔的奶酪。某一层只能挡住部分情形，现场的变化还会让缺口出现、移位或暂时消失。放伞处原本能缩短湿伞经过的路，垫子接鞋底或伞尖带进来的水，提醒牌让人及早留意。馆里在同一个雨天遇到几处缺口，书车到了拐角才碰见水。恢复不同层的作用之后，新的水滴仍需有人发现和处理。"
+    "storyBody": "At two in the morning the packing line stopped. Our workmate went to get his hand seen to. The shift leader wrote his name on the whiteboard and circled it in red.\n\n“I was on with him,” I said. “Can I walk you through the night?”\n\nThe light beside the gate had been out for a while. The gate itself should have kept people back. That night it hadn’t. For each thing we mentioned the manager cut a length of red string and tied it to the matching place on the plan.\n\nNext day the gate was repaired. A colleague reviewing the records pointed at a line. “It says closed all the way through. How come?”\n\nThrough the window we could see the gate open. The display still read Closed.\n\nUp went the third string.\n\n“Yesterday’s checklist?”\n\nI went looking. My signature was there. I’d signed off the bottom few boxes with the ones above, before anyone had checked them.\n\nI cut the fourth string myself.\n\nI started to hand the scissors back and hesitated. “Have you asked why I was in such a rush to sign?”\n\nAbove the checklist was the clock that told us when we’d miss the bonus. Nobody wanted to lose those last few minutes. The manager had put up that clock himself.\n\nHe took the scissors from my hand and tied the fifth string.\n\nAfter that, a few minutes either way made no difference to our bonus. We had time set aside for checks. One by one the strings came down as each item was checked again. The day the new light passed its check, I put the last string in the drawer.\n\nOur workmate came back for his mug and looked up at the board.\n\n“Why’s my name still there?”\n\n“Look closer.”\n\nThe circle was gone. The board read “Joe, we washed your mug.” Underneath were the signatures of the entire night shift.",
+    "storyBodyZh": "凌晨两点，包装线停了。受伤的工友去看手，领班在白板上写下他的名字，画了个红圈。\n\n“那天跟他一班的是我。”我说，“我能从头讲一遍吗？”\n\n门旁边的灯早就不亮了。该挡住人的门，那一晚也没能挡住。我们每说到一处，厂长就剪一截红线，系在图上相应的位置。\n\n第二天，门修好了。来复核的同事指着记录问：“这里一直写着关好，怎么回事？”\n\n我们隔着窗子看。门明明开着，屏上却还写着“已关”。\n\n第三根红线挂了上去。\n\n“昨天那张检查单呢？”\n\n我低头去翻。签名在，字还是我的。最底下几格，明明没等核过，我就跟着上头那几格一起签了。\n\n我给自己剪了第四根。\n\n剪刀递回去一半，我又缩了手。“您问过我为什么赶着签吗？”\n\n墙上那只报奖金截止时间的钟，就在检查单正上方。我们谁都不肯耽误最后那几分钟。那只钟也是厂长亲手挂的。\n\n他从我手里接过剪刀，自己挂上了第五根。\n\n后来，发不发奖金，不再看那几分钟，核对的人也有了专门的时间。图上的红线陆续摘掉了。每一处都有人重新核过。新灯也通过复核那天，我把最后一根收回抽屉。\n\n工友回来拿杯子，抬头看看白板。\n\n“这上面怎么还有我的名字？”\n\n“你仔细看。”\n\n红圈早擦了。白板上写着“老周，杯子洗好了”。下面是我们整个夜班的签名。",
+    "explanation": "The Swiss cheese model pictures layers of protection as slices with holes. When several gaps coincide at one moment, a problem can pass through several layers. Time pressure on the packing line also affected how much confidence to place in the checks.",
+    "explanationZh": "瑞士奶酪模型用带孔的奶酪片比喻几层防护。每一层都可能有缺口，几个缺口在某个时刻刚好碰到一起，问题就可能穿过几层。包装线上的时间压力还能影响检查的可靠性。"
   },
   {
     "id": "1022-normalisation-of-deviance",
@@ -30227,29 +30735,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1022",
     "fieldTitle": "Occupational health and safety",
     "fieldTitleZh": "职业健康与安全",
-    "title": "The Box Without a Tag",
-    "titleZh": "没标的那个箱子",
-    "summary": "Nina was told a box without a tag by the back door was empty. She tugs. The rim crumples, and the box stays where it is.",
-    "summaryZh": "后门的箱子没挂标牌，带她的人说这就是空箱。梁可拉了一下，纸边皱了，箱子还在原地。",
+    "title": "Nine Minutes Past Eight",
+    "titleZh": "八点零九分",
+    "summary": "I kept the ferry’s departure log for seven years. The day I most wanted to hide it, we were only nine minutes late.",
+    "summaryZh": "我给渡船记了七年的开船时间。最想把那本簿子藏起来的一天，船只晚了九分钟。",
     "storyParagraphs": [
-      "Nina did what she'd been shown yesterday. She got her fingers under the rim of the box and tugged. The box stayed put. The cardboard under her fingers crumpled. Through the gap she could see a neat bundle of new booklets. But the box by the back door had no tag, and the person who'd shown her around had said those boxes were empty.",
-      "He heard the noise and came over to steady the lid. He remembered the first box that had gone without a tag. It was a Friday, and everyone was hurrying to close up. Two people had looked inside, seen that the box was empty, and left it by the back door. The next day it went out with the other empty cartons. Over the next few Fridays, the untagged boxes went out just as smoothly. Later, someone pointed to a box at the door and asked if anyone had looked. Someone else pocketed their keys. “They've been empty every time.” Neither lifted the lid. After that, new volunteers got the same line Nina had heard yesterday.",
-      "The person coming for the print order had changed the pickup time last night. Someone moved the full box over to the door first and left the tag at the binding table. Nina was supposed to open the community room. She handed her keys to a coworker and stayed to check the boxes by the door one by one. The one with the crumpled rim would have to be replaced.",
-      "They made one spot for empties and another for orders awaiting pickup. Both kinds of tags went on the shelf at the back door. At handover Nina walked through with the person taking over and said to pause over any box without a tag until someone had checked where it belonged. The following week Nina showed a new volunteer around for the first time. They came across a box without a tag. Nina already had her hand out when the volunteer asked, “Has anybody looked inside?” She drew her hand back."
+      "The first time we skipped those ten minutes it was to leave at eight on the dot.",
+      "The quay was packed with people on their way to the early shift. By the time the lifeboat test was due we had one minute left. “Go now,” I said. “We’ll do it when we get back.”",
+      "The sea was glass. We made it across the strait without a hitch and home again. Nobody mentioned the ten minutes.",
+      "The second time I left off the bit about doing it later.",
+      "The office sent a thank-you letter for our punctual mornings. I pinned it above the log. By autumn we were signing the Tested box at dawn. The lifeboat hung above the deck, bright with paint and perfectly still.",
+      "One day a new deckhand brought me a note. A latch would barely move.",
+      "I folded the note and tucked it into the logbook. “There and back yesterday, no trouble.”",
+      "“Did we use it yesterday?” He looked up at the boat. I was busy filling in today’s departure time and let his question go.",
+      "On a rainy day after we’d docked, the test finally went ahead. The latch stuck.",
+      "The deckhand held out his hand. I found the note in my log and passed it to him. He smoothed it out on the windowsill, a little at a time.",
+      "The next trip had to wait.",
+      "One morning later on, the crew had the test back on the timetable. I watched the empty boat come back and checked the record before I signed the Tested box.",
+      "As we pulled away the office rang. “What time today?”",
+      "“Nine past eight.”",
+      "“Late?”",
+      "I entered our departure time in my neatest hand. Then I finally took down the thank-you letter."
     ],
     "storyParagraphsZh": [
-      "梁可照着昨天学的，抓住箱口往后一带。箱子没起来，手下那条纸边倒皱了。她隔着缝看见，里面是扎得整整齐齐的一摞新册子。可是后门边的箱子没挂牌，昨天带她来的人说，这种算空箱。",
-      "那人听到声音，过来帮她按住箱盖。他记得第一次少挂牌，那是一个赶着收工的周五。两个人当面看过箱子是空的，就把它留在后门，第二天照样被收走了。接着几个周五，没挂牌的也都顺利收走了。后来有人指着门边的箱子问看过没有，另一个把钥匙往口袋里一揣，说：“前几回都空的。”两个人谁也没去掀盖子。再有人来帮忙，听到的就是梁可昨天听到的那一句。",
-      "昨晚来拿印件的人改了时间，有人先把装满册子的箱子挪到门边，牌还留在装订台上。梁可原本赶着去开社区活动室。她把钥匙交给同事，跟着留下来把门边的箱子挨个查了，皱了边的那个得另换一个。",
-      "他们给空箱和待领箱各腾出一块地方，把两种牌都放到后门的架上。交班时，梁可带着替班的人走了一趟，说门边碰上没挂牌的先停下来，等看过再放到该去的地方。下一周，梁可第一次带新人。两人见到一个没挂标牌的箱子，她已经伸出手，听见对方问：“有人看过里面吗？”她把手收了回来。"
+      "头一回省掉那十分钟，是为了赶八点整。",
+      "码头上挤满了赶早班的人。轮到试那条救生艇，离八点只剩一分钟。我说：“今天先走，回来补。”",
+      "海面像铺了层玻璃。我们顺顺当当开到对岸，又顺顺当当回了家。那十分钟，谁也没提。",
+      "第二回我连“回来补”都没说。",
+      "办公室送来一封感谢信，夸早班准点。我把它贴在登记簿上方。到了秋天，天刚亮，旁边那格“已试”就能签好名字。甲板上头，救生艇漆得锃亮，一动没动。",
+      "有一天，新来的小伙子递给我一张纸条，说有个扣子几乎动不了。",
+      "我把纸折了折，夹进登记簿。“昨天来回都好好的。”",
+      "“昨天用着它了吗？”他抬头看那条艇。我忙着填今天的出发时间，没搭腔。",
+      "下雨那天，靠了岸，船上总算安排了一次试验。那只扣子果然卡住了。",
+      "小伙子走到我跟前，摊开手。我从登记簿里翻出纸条，交给他。他在窗台上一点一点把纸抹平。",
+      "下一班没走。",
+      "后来一个早上，船员把试验重新排进了班表。我等着看空艇回来，核过记录，才在“已试”那一格签了字。",
+      "船一离岸，办公室就打来了电话：“今天几点？”",
+      "“八点零九。”",
+      "“晚了？”",
+      "我把开船时间一笔一画填进格子。头顶那封感谢信，终于让我给摘下来了。"
     ],
     "conceptName": "Normalization of deviance",
     "conceptNameZh": "偏差正常化",
     "explanationParagraphs": [
-      "Normalization of deviance is the gradual acceptance of a departure that the group once treated as an exception. The first untagged box had been checked and went out as usual. After a few uneventful Fridays, earlier outcomes gave people a reason to skip the next check. That became the practice they taught newcomers. When the pickup time changed, a full box looked just like the untagged empties. A new volunteer’s question brought attention back to the contents of the box in front of them."
+      "Normalisation of deviance occurs when a group gradually accepts a departure from its usual standards as routine. A promise to catch up gives way to signing early. Punctual trips and safe returns become reasons to continue, even though a crossing without using the little boat reveals little about its condition."
     ],
     "explanationParagraphsZh": [
-      "偏差正常化指一项原先被视为例外的偏离被群体逐步当成常规。印刷室第一次漏挂牌时，有人确认是空箱，东西也顺利收走了。几次过后，上回顺利成了这回也可以省掉核对的理由，甚至传给新人。取件时间改变后，一个装满的箱子碰巧看起来和那些空箱一样。后来有人问“看过里面吗”，把大家的注意力重新拉回眼前的箱子。"
+      "偏差正常化指一群人逐渐把原来才会破例做的事当作惯例。头一回还说要补，后来连签字都提前了。准时和顺利回家成了他们继续这么做的理由，没用过那条艇的日子却说不出艇的状况。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30260,60 +30792,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "从新手学到的那条规矩，往回看它怎样成了大家的默认做法。",
-      "diagramTitle": "空箱的临时省略怎样变成习惯",
+      "intro": "哪件事在变，哪条船一直没动？",
+      "diagramTitle": "登记簿上的三个早晨",
       "diagramSteps": [
-        "找当初省略的那一次",
-        "看什么让例外一再沿用",
-        "听代班和新人学的是哪一条",
-        "找外部条件改变后出现的结果",
-        "让正确的判断有地方落脚"
+        "一次例外",
+        "成了习惯",
+        "重新分开"
       ],
       "diagramStepNotes": [
-        "收工前确认过箱子是空的，但没挂牌。",
-        "几次没贴牌的箱子都收走了，没人再去开盖。",
-        "口头交代变成无牌等于空箱。",
-        "取件改时，满箱先到了后门，梁可一拉就捏皱箱边。",
-        "空箱和待领箱分开，牌在手边；新人开口问是否已查。"
+        "说回来再补，那天没人再提。",
+        "准点获表扬，签字挪到了天刚亮。",
+        "把实际完成的记录和出发时间分开写。"
       ],
       "mapping": [
-        "确认过的空箱少一块牌 → 一次可见的例外。",
-        "前几次都空的 → 用过去的结果代替当下核对的理由。",
-        "无牌先问是否检查 → 交接中的纠偏信号。"
+        "一次例外 → 说回来再补，那天没人再提。",
+        "重新分开 → 把实际完成的记录和出发时间分开写。"
       ],
-      "boundary": "一次偏离只说明发生过例外。判断是否常规化，还要看一段时间里大家怎样处理、解释和交接。经过检查后正式修改规则，可以留下改动理由、适用条件和复查依据。",
-      "reflection": "合唱团本来要跟每位新人确认周末的排练室。几次教室没变，老成员渐渐直接说“照旧”；这周学校临时借走了那个房间。你会问什么来判断这是一次漏通知还是一项被逐步省掉的核对？"
+      "boundary": "一次例外不足以说明整个群体已经习惯。正式评估后修改规则也不同于未经核查就反复偏离。",
+      "reflection": "要判断学校里临时改过一次的安排是不是成了惯例，你会找谁核对哪些日期？"
     },
     "module": {
-      "intro": "Start with the practice a newcomer learns and trace how the group came to expect it.",
-      "diagramTitle": "How leaving off a tag became routine",
+      "intro": "What changed while one boat hung still?",
+      "diagramTitle": "Three mornings in a log",
       "diagramSteps": [
-        "Find the first time someone skipped the step",
-        "See why it happened again",
-        "Listen to what new people are taught",
-        "Notice what changes the outcome",
-        "Make the intended check easier to do"
+        "An exception",
+        "A habit",
+        "Separate records"
       ],
       "diagramStepNotes": [
-        "The box was checked at closing but left without an empty tag.",
-        "Untagged boxes went out without incident. Eventually nobody checked the lid.",
-        "The instruction becomes “a box without a tag is empty.”",
-        "The pickup time changes and a full box reaches the door first. Nina crumples its rim when she tugs.",
-        "Give the boxes separate spots and keep tags nearby. A newcomer asks whether anyone has looked."
+        "A promise to catch up goes unmentioned after the trip.",
+        "Punctuality wins praise and signatures move to dawn.",
+        "Record actual completion and departure as distinct events."
       ],
       "mapping": [
-        "A verified empty left without a tag → The visible first exception.",
-        "“They’ve been empty every time” → Past outcomes taking the place of a new check.",
-        "Ask whether the box has been checked → A way to interrupt the routine at handover."
+        "An exception → A promise to catch up goes unmentioned after the trip.",
+        "Separate records → Record actual completion and departure as distinct events."
       ],
-      "boundary": "One departure tells you that an exception occurred. To establish a pattern, look at how people act, explain the change and pass it on over time. A formal revision after review can record why a rule changed, when the new rule applies, and how to check it.",
-      "reflection": "Choir members used to confirm the weekend rehearsal room with every newcomer. After several weeks in the same room, they just say “the usual place.” This week the school needs that room. What would you ask to find out whether there was a one-off missed message or a check the choir gradually stopped doing?"
+      "boundary": "A single exception doesn’t establish a group habit. Formally reviewing and changing a rule differs from repeated departures without review.",
+      "reflection": "To find out whether a temporary change at school became routine, which dates would you check and with whom?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Nina did what she'd been shown yesterday. She got her fingers under the rim of the box and tugged. The box stayed put. The cardboard under her fingers crumpled. Through the gap she could see a neat bundle of new booklets. But the box by the back door had no tag, and the person who'd shown her around had said those boxes were empty.\n\nHe heard the noise and came over to steady the lid. He remembered the first box that had gone without a tag. It was a Friday, and everyone was hurrying to close up. Two people had looked inside, seen that the box was empty, and left it by the back door. The next day it went out with the other empty cartons. Over the next few Fridays, the untagged boxes went out just as smoothly. Later, someone pointed to a box at the door and asked if anyone had looked. Someone else pocketed their keys. “They've been empty every time.” Neither lifted the lid. After that, new volunteers got the same line Nina had heard yesterday.\n\nThe person coming for the print order had changed the pickup time last night. Someone moved the full box over to the door first and left the tag at the binding table. Nina was supposed to open the community room. She handed her keys to a coworker and stayed to check the boxes by the door one by one. The one with the crumpled rim would have to be replaced.\n\nThey made one spot for empties and another for orders awaiting pickup. Both kinds of tags went on the shelf at the back door. At handover Nina walked through with the person taking over and said to pause over any box without a tag until someone had checked where it belonged. The following week Nina showed a new volunteer around for the first time. They came across a box without a tag. Nina already had her hand out when the volunteer asked, “Has anybody looked inside?” She drew her hand back.",
-    "storyBodyZh": "梁可照着昨天学的，抓住箱口往后一带。箱子没起来，手下那条纸边倒皱了。她隔着缝看见，里面是扎得整整齐齐的一摞新册子。可是后门边的箱子没挂牌，昨天带她来的人说，这种算空箱。\n\n那人听到声音，过来帮她按住箱盖。他记得第一次少挂牌，那是一个赶着收工的周五。两个人当面看过箱子是空的，就把它留在后门，第二天照样被收走了。接着几个周五，没挂牌的也都顺利收走了。后来有人指着门边的箱子问看过没有，另一个把钥匙往口袋里一揣，说：“前几回都空的。”两个人谁也没去掀盖子。再有人来帮忙，听到的就是梁可昨天听到的那一句。\n\n昨晚来拿印件的人改了时间，有人先把装满册子的箱子挪到门边，牌还留在装订台上。梁可原本赶着去开社区活动室。她把钥匙交给同事，跟着留下来把门边的箱子挨个查了，皱了边的那个得另换一个。\n\n他们给空箱和待领箱各腾出一块地方，把两种牌都放到后门的架上。交班时，梁可带着替班的人走了一趟，说门边碰上没挂牌的先停下来，等看过再放到该去的地方。下一周，梁可第一次带新人。两人见到一个没挂标牌的箱子，她已经伸出手，听见对方问：“有人看过里面吗？”她把手收了回来。",
-    "explanation": "Normalization of deviance is the gradual acceptance of a departure that the group once treated as an exception. The first untagged box had been checked and went out as usual. After a few uneventful Fridays, earlier outcomes gave people a reason to skip the next check. That became the practice they taught newcomers. When the pickup time changed, a full box looked just like the untagged empties. A new volunteer’s question brought attention back to the contents of the box in front of them.",
-    "explanationZh": "偏差正常化指一项原先被视为例外的偏离被群体逐步当成常规。印刷室第一次漏挂牌时，有人确认是空箱，东西也顺利收走了。几次过后，上回顺利成了这回也可以省掉核对的理由，甚至传给新人。取件时间改变后，一个装满的箱子碰巧看起来和那些空箱一样。后来有人问“看过里面吗”，把大家的注意力重新拉回眼前的箱子。"
+    "storyBody": "The first time we skipped those ten minutes it was to leave at eight on the dot.\n\nThe quay was packed with people on their way to the early shift. By the time the lifeboat test was due we had one minute left. “Go now,” I said. “We’ll do it when we get back.”\n\nThe sea was glass. We made it across the strait without a hitch and home again. Nobody mentioned the ten minutes.\n\nThe second time I left off the bit about doing it later.\n\nThe office sent a thank-you letter for our punctual mornings. I pinned it above the log. By autumn we were signing the Tested box at dawn. The lifeboat hung above the deck, bright with paint and perfectly still.\n\nOne day a new deckhand brought me a note. A latch would barely move.\n\nI folded the note and tucked it into the logbook. “There and back yesterday, no trouble.”\n\n“Did we use it yesterday?” He looked up at the boat. I was busy filling in today’s departure time and let his question go.\n\nOn a rainy day after we’d docked, the test finally went ahead. The latch stuck.\n\nThe deckhand held out his hand. I found the note in my log and passed it to him. He smoothed it out on the windowsill, a little at a time.\n\nThe next trip had to wait.\n\nOne morning later on, the crew had the test back on the timetable. I watched the empty boat come back and checked the record before I signed the Tested box.\n\nAs we pulled away the office rang. “What time today?”\n\n“Nine past eight.”\n\n“Late?”\n\nI entered our departure time in my neatest hand. Then I finally took down the thank-you letter.",
+    "storyBodyZh": "头一回省掉那十分钟，是为了赶八点整。\n\n码头上挤满了赶早班的人。轮到试那条救生艇，离八点只剩一分钟。我说：“今天先走，回来补。”\n\n海面像铺了层玻璃。我们顺顺当当开到对岸，又顺顺当当回了家。那十分钟，谁也没提。\n\n第二回我连“回来补”都没说。\n\n办公室送来一封感谢信，夸早班准点。我把它贴在登记簿上方。到了秋天，天刚亮，旁边那格“已试”就能签好名字。甲板上头，救生艇漆得锃亮，一动没动。\n\n有一天，新来的小伙子递给我一张纸条，说有个扣子几乎动不了。\n\n我把纸折了折，夹进登记簿。“昨天来回都好好的。”\n\n“昨天用着它了吗？”他抬头看那条艇。我忙着填今天的出发时间，没搭腔。\n\n下雨那天，靠了岸，船上总算安排了一次试验。那只扣子果然卡住了。\n\n小伙子走到我跟前，摊开手。我从登记簿里翻出纸条，交给他。他在窗台上一点一点把纸抹平。\n\n下一班没走。\n\n后来一个早上，船员把试验重新排进了班表。我等着看空艇回来，核过记录，才在“已试”那一格签了字。\n\n船一离岸，办公室就打来了电话：“今天几点？”\n\n“八点零九。”\n\n“晚了？”\n\n我把开船时间一笔一画填进格子。头顶那封感谢信，终于让我给摘下来了。",
+    "explanation": "Normalisation of deviance occurs when a group gradually accepts a departure from its usual standards as routine. A promise to catch up gives way to signing early. Punctual trips and safe returns become reasons to continue, even though a crossing without using the little boat reveals little about its condition.",
+    "explanationZh": "偏差正常化指一群人逐渐把原来才会破例做的事当作惯例。头一回还说要补，后来连签字都提前了。准时和顺利回家成了他们继续这么做的理由，没用过那条艇的日子却说不出艇的状况。"
   },
   {
     "id": "1031-deterrence",
@@ -30322,31 +30844,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1031",
     "fieldTitle": "Military and defence",
     "fieldTitleZh": "军事与国防",
-    "title": "The Star That Stayed Where It Was",
-    "titleZh": "留在原处的星星",
-    "summary": "The yellow star is within easy reach. Theo puts out two fingers at the library tile table.",
-    "summaryZh": "黄星星就在小陶够得着的地方。图书馆拼片桌上，他伸出了两个手指。",
+    "title": "Open the Other Letter",
+    "titleZh": "还得拆第二封",
+    "summary": "In ten years of running messages between two market towns I’d never seen both seals on one sheet of paper. Now I had two such sheets.",
+    "summaryZh": "我替河两岸的镇议会跑了十年腿。头一回见两家肯把印盖在同一张纸上，还一连盖了两张。",
     "storyParagraphs": [
-      "Theo could just reach the yellow star with two fingers. It was the only one that would fit at the top of his picture. The players at the library tile table took turns picking a shape from the shared tray. Theo’s turn was next. The star was already in Asha’s picture, close to the edge.",
-      "He’d seen what happened a few minutes before, when a visitor picked up a square that was already in a picture. At the start Bea had read the rule out to everyone. A piece moved from somebody else’s picture would go straight back, and the move would use up a turn. Bea put the square back and moved the turn marker on, just as she’d said.",
-      "“Couldn’t you just move it first?” the boy on Theo’s other side asked. Theo could see the star was loose. “She’d put it back,” he said. “Then I’d have used my turn.” He pulled his hand in and fished a yellow triangle out of the tray.",
-      "Asha bent over to see what he’d done. Where he’d meant to put a star was the sail of a little boat. At the end of the game he had room to show her the rest."
+      "The wagons had blocked the bridge.",
+      "The first cart from each bank had stopped in the middle. Last year the towns had divided up the stalls on the bridge. Now each side feared that if it gave way the other would claim the whole middle row.",
+      "I squeezed through. A peach twig caught my trousers. The woman with the peaches knew me.",
+      "“Good timing! Unless you’ve got something to tell me I’m driving straight through.”",
+      "I untied the blue ribbon and drew out the first letter. Both councils had agreed. If either side pushed through, both would close the fair for the day.",
+      "She lowered the reins she’d just lifted.",
+      "“A wasted trip and I lose my peaches too?”",
+      "“Who said anything about taking your peaches?”",
+      "“If I turn back now and the best stalls are gone by tomorrow, shall I sell the lot from your house?”",
+      "That’s when I remembered the other letter.",
+      "She ran a finger over each of the two red seals. Turn the wagons back today and the market opens tomorrow. Everyone keeps their stall.",
+      "She handed it back. “Quick, show him too.”",
+      "The man opposite read it, held it high and nodded to us.",
+      "She led the line back to her bank. I ran back to mine and asked our drivers to clear the bridge too.",
+      "Next morning the market bell rang early. Her old wooden nameplate peeped out from under a basket. With one hand ringing the bell she held out a peach to me with the other.",
+      "“Still want to sell them from my house?”",
+      "“Eat it right here. This spot’s mine today. Mind the juice.”"
     ],
     "storyParagraphsZh": [
-      "小陶伸两根手指就能捏到那颗黄星星。刚好该放在他的图最上面。图书馆的拼片桌上，大家轮流从共用的托盘里选一块。下一轮就是他。那颗星已经摆在阿莎的图上，离边上很近。",
-      "刚才有个参观的人拿了别人图上的方块。开局时贝拉给大家读过规则，从别人图上拿下来的拼片马上归位，动手的人这一轮就用完了。贝拉照她说的把方块放回去，又把轮到谁的牌子挪给下一个人。",
-      "“你不能先挪过来吗？”坐在小陶另一边的男孩问。小陶看得见，那颗星没粘住。“她会放回去。”他说，“那我这一轮就用完了。”他收回手，从盘里翻出一块黄三角。",
-      "阿莎凑过来看他摆了什么。原本想放星星的地方，现在是小船的帆。游戏结束时，他腾出一块空地方，把整张图转给她看。"
+      "赶集的车把桥堵死了。",
+      "两边的第一辆车都停在桥心。集市摆在桥面上，摊位去年就分好了。可谁也怕一让，最当中的那排好摊位就全归了对岸。",
+      "我挤到车头，裤脚让筐里露出来的桃枝勾住了。桃子摊的婶婶认得我。",
+      "“来得好！没别的说法，我可就赶着车过去了。”",
+      "我解开蓝带，抽出第一封信。两镇议会一起定的。哪一边硬挤过去，今天两头都收市。",
+      "婶婶听完，刚刚抬起来的缰绳又搁下了。",
+      "“白跑一天，还得赔上这车桃子？”",
+      "“谁说要收您的桃子？”",
+      "“那我倒回去，明早再来，好地方都让别人占了，这一车我搁你家卖？”",
+      "我这才想起手里还有一封。",
+      "婶婶把信拿过去，挨个摸了摸底下两枚红印。这一封说，今天各自退回去，明天照旧开市。谁家的摊位，还是谁家的。",
+      "她把信递给我。“快，也给对面那个看看。”",
+      "那人看完，把信举得高高的，冲我们点点头。",
+      "婶婶带着后面的车退回她那一岸。我跑回自己那头，也请大伙儿把桥让了出来。",
+      "第二天，集市那口钟响得比平时早。桃筐下面，露出半块写着她姓氏的旧木牌。婶婶一手扯着钟绳，一手把个桃子递给我。",
+      "“还上我家卖去？”我问。",
+      "“就这儿吃。今天这块儿归我。小心，汁儿多。”"
     ],
     "conceptName": "Deterrence",
     "conceptNameZh": "威慑",
     "explanationParagraphs": [
-      "Deterrence describes how the expectation of a consequence can lead someone to forgo an action they might otherwise take. Theo can reach the star and sees it is loose. Hearing the rule and watching the square go back give him a reason to expect that taking the star would use up his turn. He picks a piece from the tray instead.",
-      "The fact that the star stays put leaves several explanations open. Theo reaches for it and says out loud what he expects to happen. Those details show the consequence entering his decision."
+      "Deterrence occurs when an expected consequence leads someone to forgo an action they might otherwise take. The peach seller lowered her reins on hearing the market could close. Turning back also depended on believing she could keep her stall."
     ],
     "explanationParagraphsZh": [
-      "威慑描述对后果的预期如何使人放弃原本可能做的事。小陶够得着星星，也看见星星是松动的。开局时的规则和方块刚被放回的经过，都让他相信挪走星星会白费这一轮。于是他在托盘里另找了一块。",
-      "只看见星星留在原处，可以有很多解释。小陶自己说出了会发生什么，也伸手够过星星。这两处线索让我们知道规则的后果进入了他的考虑。"
+      "威慑是让人预料到某个后果，从而放弃本来可能做的事。听到硬挤会让集市关门，婶婶放下了缰绳。她还得相信退回去不会丢掉摊位，才肯把车往回赶。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30357,56 +30903,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "沿着小陶手指的动作，看看他怎么作出这次选择。",
-      "diagramTitle": "星星为什么留在原处",
+      "intro": "第一封信让她停下来，第二封又帮了什么忙？",
+      "diagramTitle": "桥上的两封信",
       "diagramSteps": [
-        "想把星星放进自己的图",
-        "听过规则，也见过它执行",
-        "预料星星会回去，还会用完一轮",
-        "从公用盘里另选一块"
+        "想往前走",
+        "放下缰绳",
+        "肯退回去"
       ],
       "diagramStepNotes": [
-        "他已经够到了阿莎图边上的星星。",
-        "贝拉把另一人取走的方块放了回去，把轮次移交给下一人。",
-        "小陶向旁边的人说出了他预期的两个结果。",
-        "他用黄三角拼出了小船的帆。"
+        "怕让出桥心就丢掉去年的摊位。",
+        "两镇都要收市，往前赶也卖不成桃子。",
+        "两枚印和对岸的回应，让她更相信明天还能来。"
       ],
       "mapping": [
-        "伸手够得到 → 他有这个选项。",
-        "公布的规则及实际执行 → 他对后果的判断有依据。",
-        "把手收回来去找三角形 → 他改变的选择。"
+        "想往前走 → 怕让出桥心就丢掉去年的摊位。",
+        "肯退回去 → 两枚印和对岸的回应，让她更相信明天还能来。"
       ],
-      "boundary": "图书馆的拼片例子只说明一种可能的选择原因。人也会因兴趣、习惯和对他人的考虑放弃某个选项，单凭某事没发生很难确定原因。",
-      "reflection": "棋盘活动里，有位孩子看过主持人按规则处理越格摆放。同伴后来没有越格，你还需要听到或看见什么，才知道规则的后果和他的选择有关？"
+      "boundary": "只看到车停着，不能直接断定是什么原因。她原先怎么打算、听信后说了什么，提供了更多线索。",
+      "reflection": "如果两岸的车早已打算回家，能说第一封信让它们改变了主意吗？"
     },
     "module": {
-      "intro": "Follow Theo’s hand and see how he comes to make his choice.",
-      "diagramTitle": "Why the star stays put",
+      "intro": "If the first letter stopped her, what did the second do?",
+      "diagramTitle": "Two letters on a bridge",
       "diagramSteps": [
-        "Want the star for his picture",
-        "Hear the rule and see it applied",
-        "Expect the star to go back and lose the turn",
-        "Choose a shape from the shared tray"
+        "Ready to move",
+        "Lower the reins",
+        "Turn back"
       ],
       "diagramStepNotes": [
-        "The star is within reach at the edge of Asha’s picture.",
-        "Bea returns a square another player picked up and passes the turn marker.",
-        "Theo tells the boy beside him what he thinks would happen.",
-        "The yellow triangle becomes a little boat’s sail."
+        "She fears that giving way will cost her last year’s stall.",
+        "If both markets close, pressing on won’t sell her peaches.",
+        "Two seals and a response from the other bank lend credibility to tomorrow’s promise."
       ],
       "mapping": [
-        "A loose star within reach → An available action.",
-        "A stated rule applied in front of him → A reason to expect the consequence.",
-        "Withdrawing his hand and taking a triangle → A change in choice."
+        "Ready to move → She fears that giving way will cost her last year’s stall.",
+        "Turn back → Two seals and a response from the other bank lend credibility to tomorrow’s promise."
       ],
-      "boundary": "The tile game shows one possible reason for a choice. Interest, habit and concern for others can also lead someone to leave an option alone. An event failing to happen by itself gives little evidence of the cause.",
-      "reflection": "At a board game table a child has seen the host apply a rule about moving out of a marked space. A player later stays within their space. What else could you hear or observe to tell whether the rule’s consequence entered their choice?"
+      "boundary": "A stationary cart alone cannot reveal why it stopped. Her earlier intention and what she said afterwards offer more evidence.",
+      "reflection": "If the wagons already planned to go home, could we credit the first letter with changing their minds?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Theo could just reach the yellow star with two fingers. It was the only one that would fit at the top of his picture. The players at the library tile table took turns picking a shape from the shared tray. Theo’s turn was next. The star was already in Asha’s picture, close to the edge.\n\nHe’d seen what happened a few minutes before, when a visitor picked up a square that was already in a picture. At the start Bea had read the rule out to everyone. A piece moved from somebody else’s picture would go straight back, and the move would use up a turn. Bea put the square back and moved the turn marker on, just as she’d said.\n\n“Couldn’t you just move it first?” the boy on Theo’s other side asked. Theo could see the star was loose. “She’d put it back,” he said. “Then I’d have used my turn.” He pulled his hand in and fished a yellow triangle out of the tray.\n\nAsha bent over to see what he’d done. Where he’d meant to put a star was the sail of a little boat. At the end of the game he had room to show her the rest.",
-    "storyBodyZh": "小陶伸两根手指就能捏到那颗黄星星。刚好该放在他的图最上面。图书馆的拼片桌上，大家轮流从共用的托盘里选一块。下一轮就是他。那颗星已经摆在阿莎的图上，离边上很近。\n\n刚才有个参观的人拿了别人图上的方块。开局时贝拉给大家读过规则，从别人图上拿下来的拼片马上归位，动手的人这一轮就用完了。贝拉照她说的把方块放回去，又把轮到谁的牌子挪给下一个人。\n\n“你不能先挪过来吗？”坐在小陶另一边的男孩问。小陶看得见，那颗星没粘住。“她会放回去。”他说，“那我这一轮就用完了。”他收回手，从盘里翻出一块黄三角。\n\n阿莎凑过来看他摆了什么。原本想放星星的地方，现在是小船的帆。游戏结束时，他腾出一块空地方，把整张图转给她看。",
-    "explanation": "Deterrence describes how the expectation of a consequence can lead someone to forgo an action they might otherwise take. Theo can reach the star and sees it is loose. Hearing the rule and watching the square go back give him a reason to expect that taking the star would use up his turn. He picks a piece from the tray instead.\n\nThe fact that the star stays put leaves several explanations open. Theo reaches for it and says out loud what he expects to happen. Those details show the consequence entering his decision.",
-    "explanationZh": "威慑描述对后果的预期如何使人放弃原本可能做的事。小陶够得着星星，也看见星星是松动的。开局时的规则和方块刚被放回的经过，都让他相信挪走星星会白费这一轮。于是他在托盘里另找了一块。\n\n只看见星星留在原处，可以有很多解释。小陶自己说出了会发生什么，也伸手够过星星。这两处线索让我们知道规则的后果进入了他的考虑。"
+    "storyBody": "The wagons had blocked the bridge.\n\nThe first cart from each bank had stopped in the middle. Last year the towns had divided up the stalls on the bridge. Now each side feared that if it gave way the other would claim the whole middle row.\n\nI squeezed through. A peach twig caught my trousers. The woman with the peaches knew me.\n\n“Good timing! Unless you’ve got something to tell me I’m driving straight through.”\n\nI untied the blue ribbon and drew out the first letter. Both councils had agreed. If either side pushed through, both would close the fair for the day.\n\nShe lowered the reins she’d just lifted.\n\n“A wasted trip and I lose my peaches too?”\n\n“Who said anything about taking your peaches?”\n\n“If I turn back now and the best stalls are gone by tomorrow, shall I sell the lot from your house?”\n\nThat’s when I remembered the other letter.\n\nShe ran a finger over each of the two red seals. Turn the wagons back today and the market opens tomorrow. Everyone keeps their stall.\n\nShe handed it back. “Quick, show him too.”\n\nThe man opposite read it, held it high and nodded to us.\n\nShe led the line back to her bank. I ran back to mine and asked our drivers to clear the bridge too.\n\nNext morning the market bell rang early. Her old wooden nameplate peeped out from under a basket. With one hand ringing the bell she held out a peach to me with the other.\n\n“Still want to sell them from my house?”\n\n“Eat it right here. This spot’s mine today. Mind the juice.”",
+    "storyBodyZh": "赶集的车把桥堵死了。\n\n两边的第一辆车都停在桥心。集市摆在桥面上，摊位去年就分好了。可谁也怕一让，最当中的那排好摊位就全归了对岸。\n\n我挤到车头，裤脚让筐里露出来的桃枝勾住了。桃子摊的婶婶认得我。\n\n“来得好！没别的说法，我可就赶着车过去了。”\n\n我解开蓝带，抽出第一封信。两镇议会一起定的。哪一边硬挤过去，今天两头都收市。\n\n婶婶听完，刚刚抬起来的缰绳又搁下了。\n\n“白跑一天，还得赔上这车桃子？”\n\n“谁说要收您的桃子？”\n\n“那我倒回去，明早再来，好地方都让别人占了，这一车我搁你家卖？”\n\n我这才想起手里还有一封。\n\n婶婶把信拿过去，挨个摸了摸底下两枚红印。这一封说，今天各自退回去，明天照旧开市。谁家的摊位，还是谁家的。\n\n她把信递给我。“快，也给对面那个看看。”\n\n那人看完，把信举得高高的，冲我们点点头。\n\n婶婶带着后面的车退回她那一岸。我跑回自己那头，也请大伙儿把桥让了出来。\n\n第二天，集市那口钟响得比平时早。桃筐下面，露出半块写着她姓氏的旧木牌。婶婶一手扯着钟绳，一手把个桃子递给我。\n\n“还上我家卖去？”我问。\n\n“就这儿吃。今天这块儿归我。小心，汁儿多。”",
+    "explanation": "Deterrence occurs when an expected consequence leads someone to forgo an action they might otherwise take. The peach seller lowered her reins on hearing the market could close. Turning back also depended on believing she could keep her stall.",
+    "explanationZh": "威慑是让人预料到某个后果，从而放弃本来可能做的事。听到硬挤会让集市关门，婶婶放下了缰绳。她还得相信退回去不会丢掉摊位，才肯把车往回赶。"
   },
   {
     "id": "1031-ooda-loop",
@@ -30415,31 +30955,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1031",
     "fieldTitle": "Military and defence",
     "fieldTitleZh": "军事与国防",
-    "title": "The Line That Wasn’t for Tickets",
-    "titleZh": "那不是买票的队",
-    "summary": "A second check-in desk opens, and the museum line barely moves. Mona walks up to the front to find out what people are waiting for.",
-    "summaryZh": "第二个验票台已经开了，博物馆门口的队伍却几乎没动。莫娜绕到队伍前面才知道大家在等什么。",
+    "title": "Who’s the Band Waiting For?",
+    "titleZh": "铜管乐队还在等谁",
+    "summary": "I’d borrowed forty extra chairs for the brass band concert. Just before we were due to start I wanted to hide every one.",
+    "summaryZh": "我给铜管乐队多借了四十张椅子。开场前，我恨不得把它们全藏起来。",
     "storyParagraphs": [
-      "The second check-in desk was open. No one had moved three steps. Mona looked across the museum entrance and saw the line reach the carpet where the next tour group usually gathered. On Saturday mornings a queue like this normally meant visitors were waiting for someone to check their tickets. Mona had already called a colleague to the other desk.",
-      "She walked around the people instead of waving again. The woman at the front held a ticket away from the scanner. “I’ve already checked in. I’m just waiting for a map.” The woman behind her wanted a map too. Mona stood where they’d joined the line. From there the ticket stand hid the little label above the stack of maps. People had been queuing at the desk for two different things.",
-      "Mona took the stack to the coat rack and wrote “Take a Map” on a sheet of card. Then she went back to the entrance to see where the next group went. They found the maps and left the check-in queue. A man coming out with his coat had to stop and wait for someone reading one.",
-      "Mona moved the card and the maps to the wide side of the entrance. The man with the coat went straight out while the next group found the maps farther from the rack. Mona stayed at the entrance for one more group, to see what they did."
+      "I booked the town band’s concerts. Last June we couldn’t have squeezed another folding chair into the square. This June at three o’clock there were twenty-six people in the band and three in the audience. One asleep, two looking for the toilets.",
+      "“Gone off brass, I suppose.” After a word with the conductor I scratched out three on the programme and wrote four. An extra hour might bring in a few more people.",
+      "My sister ran in out of the rain, umbrella still up.",
+      "“Why are you fiddling with the programme? The other end of the bridge is packed!”",
+      "Water had come over the footbridge. It had closed that morning. Visitors stood under umbrellas across the river looking at our empty chairs.",
+      "We put signs at both ends of the road bridge and drew arrows along the way to the square. People began arriving in twos and threes.",
+      "Back at the square I’d barely started taking my coat off when a woman in a wheelchair stopped short at the kerb, looking at my arrow.",
+      "“Did you draw that?”",
+      "I nodded.",
+      "“Come with me.”",
+      "I walked back with her. From beside the sign my fat arrow pointed straight at a high step. The level crossing point was further to the right.",
+      "She held the board while I turned the arrow. I watched her roll round on the level path and straight into the front row.",
+      "At four the first trumpet sounded.",
+      "My sister patted the seat beside her. I took my pencil out of my pocket and stayed on my feet.",
+      "“Lend me your umbrella. I want to see if I can spot the sign at the bridge from under it.”"
     ],
     "storyParagraphsZh": [
-      "第二个验票台已经开了。队伍几乎没往前走。莫娜从博物馆入口望过去，队尾已经到了下一组参观的人集合的地毯上。平常周六早上排成这样，是因为游客等着验票。她已经叫了一位同事去另一个台子。",
-      "她没再招手，绕到队伍前面去看。前面那位女士把票从机器边上拿开：“我验过票了，现在就等张地图。”后面那位也想拿地图。莫娜走到她们排进队伍的位置。从那里看过去，验票的架子把地图上方的小标签挡住了。原来大家在同一队里等的是两件事。",
-      "莫娜把地图搬到挂衣架旁，找张卡片写了“自取地图”。她又站回门口，看看下一组人往哪边走。大家找到了地图，离开了验票的队。一个拿了大衣往外走的人却得停下来，等看地图的人让出个位置。",
-      "莫娜把地图和牌子再挪到大厅较宽的一侧。下一批人找得着地图，刚才那人也能拿着大衣顺着路走出去。她在入口又等一组，想看看他们会怎么走。"
+      "我负责给镇上的铜管乐队排演出。去年六月，广场上连张折叠椅都挤不进去。今年到了三点，乐队有二十六个人，台下有三个。一个在打瞌睡，两个在找厕所。",
+      "“大家不爱听了吧。”我跟指挥商量了一下，在节目表上把三点划掉，改成四点。晚一小时，总能多等几个人。",
+      "我妹妹从雨里跑来，连伞都没收。",
+      "“你怎么还有心思在这儿改表？桥那头站满了人！”",
+      "河水漫上了木桥。早上桥一封，外地来的观众都堵在那边，举着伞，隔着河看我们这边的空椅子。",
+      "我和妹妹到公路桥两头立了路牌，沿路画上通往广场的箭头。没多久，观众三三两两地来了。",
+      "走回广场，我刚想把大衣脱下来，一位坐轮椅的女士停在路沿前，正朝我的箭头看。",
+      "“是你画的？”",
+      "我点点头。",
+      "“那你跟我来。”",
+      "我跟着她往回走。站在路牌前往前看，那个粗箭头，正正好好指向一截高台阶。平缓的过街处还要往右去一段。",
+      "她替我扶着纸板，我把箭头转过去。我看着她沿平路绕过来，顺顺当当地到了第一排。",
+      "四点，头一把小号响了。",
+      "妹妹坐在我借来的椅子上，拍拍身边的空位。我从口袋里掏出铅笔，没坐下。",
+      "“伞借我。我去桥头看看，打着伞能不能看见那块牌子。”"
     ],
     "conceptName": "OODA loop",
     "conceptNameZh": "观察、判断、决策与行动循环",
     "explanationParagraphs": [
-      "OODA stands for observe, orient, decide and act. In the orientation step, new information can change how someone understands the situation. Mona first takes the line to mean that people are waiting for their tickets to be checked. She hears from the visitors at the front and tries their sightline, putting together another reason for the queue.",
-      "She decides to make the maps self-serve and puts them by the coat rack. What happens after the move gives her something new to observe. Visitors find the maps and then someone gets held up at the coat rack. That leads to another decision and another check."
+      "The OODA loop links observing, orienting, deciding and acting. Empty chairs suggested a loss of interest. News from across the river changed the organiser’s interpretation. Putting up signs revealed another problem from a visitor’s position."
     ],
     "explanationParagraphsZh": [
-      "OODA 是观察、判断情势、决定、行动的循环。观察给人新的线索。判断情势时，人会根据线索调整对眼前情况的理解。莫娜起初以为队伍只是在等验票。听了队首游客的话，再站到排队的位置，她发现了另一个原因。",
-      "她决定让地图自取，把地图和牌子放到挂衣区。行动后的情况又成了下一次观察的材料。人们找得到地图，但有人被挡在挂衣架旁。这个发现引出另一次调整和查看。"
+      "观察、判断、决策与行动可以接成一个反复更新的循环，常用英文缩写 OODA 表示。空椅子让人猜观众失去了兴趣。桥那头的消息让主办人重新判断。立了牌子，又从观众的位置看到了新的问题。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -30450,56 +31010,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "看看莫娜每次行动前知道什么，行动后又去看了什么。",
-      "diagramTitle": "两次调整中，行动怎样引出下一次观察",
+      "intro": "为什么铅笔还不能收起来？",
+      "diagramTitle": "先看广场，再走回桥头",
       "diagramSteps": [
-        "看到队伍仍然很长",
-        "发现不少人还在等地图",
-        "决定让地图自取并挪到挂衣区",
-        "观察挂衣区的拥挤，再试较宽处"
+        "看到空位",
+        "看见另一岸",
+        "跟着观众走"
       ],
       "diagramStepNotes": [
-        "多开一个验票台，队伍还是伸到了集合地毯。",
-        "莫娜听见两位游客的需求，也从排队处看见牌子被挡。",
-        "下一批人找到了地图，离开验票的队。",
-        "看地图的人堵在挂衣架边，下一次调整后，莫娜留下来继续观察。"
+        "猜大家不爱听了，把开场往后挪。",
+        "观众在等，桥却封了。标出绕路的方向。",
+        "箭头指错位置，转向平路，再看能否通行。"
       ],
       "mapping": [
-        "队伍、游客的话和看不见的标签 → 可以观察的线索。",
-        "验票和领地图原来共用一个队伍 → 根据线索改变对现场的认识。",
-        "先搬到挂衣区，后换到较宽处 → 决定、行动，再从结果得到线索。"
+        "看到空位 → 猜大家不爱听了，把开场往后挪。",
+        "跟着观众走 → 箭头指错位置，转向平路，再看能否通行。"
       ],
-      "boundary": "这个循环能帮助人根据新情况调整判断。一次观察有遗漏，改动也可能造成新问题，所以每次结果只支持接下来的判断。",
-      "reflection": "社团活动开始前，材料桌常排长队。多摆几盒纸后队伍依旧很长。你会先找什么线索？试着改一处安排后，你怎样知道发生了什么变化？"
+      "boundary": "一次结果只能提供新的线索。人来了和每个人都能顺利到达，还隔着一些要查的事。",
+      "reflection": "假如桥头的牌子也转好了，还有人没找到广场，你会先去哪里看？"
     },
     "module": {
-      "intro": "Track what Mona knows before each move and what she goes back to see.",
-      "diagramTitle": "How one action leads to the next observation",
+      "intro": "Why keep the pencil out?",
+      "diagramTitle": "From the square to the bridge and back",
       "diagramSteps": [
-        "Notice the line is still long",
-        "Realise some people are waiting for maps",
-        "Decide to put self-serve maps by the coats",
-        "See the crowding and try the wider side"
+        "Empty chairs",
+        "Another bank",
+        "Walk with a visitor"
       ],
       "diagramStepNotes": [
-        "The second check-in desk is open and the line still reaches the tour carpet.",
-        "Two visitors explain what they want, and Mona sees the label is obscured from their place in line.",
-        "The next group finds the maps and leaves the check-in line.",
-        "Someone reading a map blocks the coat area. After the second move, Mona stays to observe again."
+        "Guess tastes have changed. Delay the concert.",
+        "People are waiting at a closed bridge. Mark the detour.",
+        "An arrow points to a step. Turn it towards the level path and watch again."
       ],
       "mapping": [
-        "The line, the visitors’ replies and the hidden label → Information she can observe.",
-        "Two needs served by one queue → A changed understanding of the entrance.",
-        "Moving the maps and checking what follows → A decision and action that supply feedback."
+        "Empty chairs → Guess tastes have changed. Delay the concert.",
+        "Walk with a visitor → An arrow points to a step. Turn it towards the level path and watch again."
       ],
-      "boundary": "The loop helps someone revise a judgment as conditions change. An observation can miss important information, and an action can cause another problem. Each result informs the next judgment.",
-      "reflection": "The supplies table at a community craft session has a long line. Putting out more boxes of paper has made little difference. What would help you work out why? What would you check after trying a change?"
+      "boundary": "Each outcome supplies further evidence. Some people arriving doesn’t establish that everyone can get through.",
+      "reflection": "If people still miss the square after the sign is turned, where would you look first?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The second check-in desk was open. No one had moved three steps. Mona looked across the museum entrance and saw the line reach the carpet where the next tour group usually gathered. On Saturday mornings a queue like this normally meant visitors were waiting for someone to check their tickets. Mona had already called a colleague to the other desk.\n\nShe walked around the people instead of waving again. The woman at the front held a ticket away from the scanner. “I’ve already checked in. I’m just waiting for a map.” The woman behind her wanted a map too. Mona stood where they’d joined the line. From there the ticket stand hid the little label above the stack of maps. People had been queuing at the desk for two different things.\n\nMona took the stack to the coat rack and wrote “Take a Map” on a sheet of card. Then she went back to the entrance to see where the next group went. They found the maps and left the check-in queue. A man coming out with his coat had to stop and wait for someone reading one.\n\nMona moved the card and the maps to the wide side of the entrance. The man with the coat went straight out while the next group found the maps farther from the rack. Mona stayed at the entrance for one more group, to see what they did.",
-    "storyBodyZh": "第二个验票台已经开了。队伍几乎没往前走。莫娜从博物馆入口望过去，队尾已经到了下一组参观的人集合的地毯上。平常周六早上排成这样，是因为游客等着验票。她已经叫了一位同事去另一个台子。\n\n她没再招手，绕到队伍前面去看。前面那位女士把票从机器边上拿开：“我验过票了，现在就等张地图。”后面那位也想拿地图。莫娜走到她们排进队伍的位置。从那里看过去，验票的架子把地图上方的小标签挡住了。原来大家在同一队里等的是两件事。\n\n莫娜把地图搬到挂衣架旁，找张卡片写了“自取地图”。她又站回门口，看看下一组人往哪边走。大家找到了地图，离开了验票的队。一个拿了大衣往外走的人却得停下来，等看地图的人让出个位置。\n\n莫娜把地图和牌子再挪到大厅较宽的一侧。下一批人找得着地图，刚才那人也能拿着大衣顺着路走出去。她在入口又等一组，想看看他们会怎么走。",
-    "explanation": "OODA stands for observe, orient, decide and act. In the orientation step, new information can change how someone understands the situation. Mona first takes the line to mean that people are waiting for their tickets to be checked. She hears from the visitors at the front and tries their sightline, putting together another reason for the queue.\n\nShe decides to make the maps self-serve and puts them by the coat rack. What happens after the move gives her something new to observe. Visitors find the maps and then someone gets held up at the coat rack. That leads to another decision and another check.",
-    "explanationZh": "OODA 是观察、判断情势、决定、行动的循环。观察给人新的线索。判断情势时，人会根据线索调整对眼前情况的理解。莫娜起初以为队伍只是在等验票。听了队首游客的话，再站到排队的位置，她发现了另一个原因。\n\n她决定让地图自取，把地图和牌子放到挂衣区。行动后的情况又成了下一次观察的材料。人们找得到地图，但有人被挡在挂衣架旁。这个发现引出另一次调整和查看。"
+    "storyBody": "I booked the town band’s concerts. Last June we couldn’t have squeezed another folding chair into the square. This June at three o’clock there were twenty-six people in the band and three in the audience. One asleep, two looking for the toilets.\n\n“Gone off brass, I suppose.” After a word with the conductor I scratched out three on the programme and wrote four. An extra hour might bring in a few more people.\n\nMy sister ran in out of the rain, umbrella still up.\n\n“Why are you fiddling with the programme? The other end of the bridge is packed!”\n\nWater had come over the footbridge. It had closed that morning. Visitors stood under umbrellas across the river looking at our empty chairs.\n\nWe put signs at both ends of the road bridge and drew arrows along the way to the square. People began arriving in twos and threes.\n\nBack at the square I’d barely started taking my coat off when a woman in a wheelchair stopped short at the kerb, looking at my arrow.\n\n“Did you draw that?”\n\nI nodded.\n\n“Come with me.”\n\nI walked back with her. From beside the sign my fat arrow pointed straight at a high step. The level crossing point was further to the right.\n\nShe held the board while I turned the arrow. I watched her roll round on the level path and straight into the front row.\n\nAt four the first trumpet sounded.\n\nMy sister patted the seat beside her. I took my pencil out of my pocket and stayed on my feet.\n\n“Lend me your umbrella. I want to see if I can spot the sign at the bridge from under it.”",
+    "storyBodyZh": "我负责给镇上的铜管乐队排演出。去年六月，广场上连张折叠椅都挤不进去。今年到了三点，乐队有二十六个人，台下有三个。一个在打瞌睡，两个在找厕所。\n\n“大家不爱听了吧。”我跟指挥商量了一下，在节目表上把三点划掉，改成四点。晚一小时，总能多等几个人。\n\n我妹妹从雨里跑来，连伞都没收。\n\n“你怎么还有心思在这儿改表？桥那头站满了人！”\n\n河水漫上了木桥。早上桥一封，外地来的观众都堵在那边，举着伞，隔着河看我们这边的空椅子。\n\n我和妹妹到公路桥两头立了路牌，沿路画上通往广场的箭头。没多久，观众三三两两地来了。\n\n走回广场，我刚想把大衣脱下来，一位坐轮椅的女士停在路沿前，正朝我的箭头看。\n\n“是你画的？”\n\n我点点头。\n\n“那你跟我来。”\n\n我跟着她往回走。站在路牌前往前看，那个粗箭头，正正好好指向一截高台阶。平缓的过街处还要往右去一段。\n\n她替我扶着纸板，我把箭头转过去。我看着她沿平路绕过来，顺顺当当地到了第一排。\n\n四点，头一把小号响了。\n\n妹妹坐在我借来的椅子上，拍拍身边的空位。我从口袋里掏出铅笔，没坐下。\n\n“伞借我。我去桥头看看，打着伞能不能看见那块牌子。”",
+    "explanation": "The OODA loop links observing, orienting, deciding and acting. Empty chairs suggested a loss of interest. News from across the river changed the organiser’s interpretation. Putting up signs revealed another problem from a visitor’s position.",
+    "explanationZh": "观察、判断、决策与行动可以接成一个反复更新的循环，常用英文缩写 OODA 表示。空椅子让人猜观众失去了兴趣。桥那头的消息让主办人重新判断。立了牌子，又从观众的位置看到了新的问题。"
   },
   {
     "id": "1031-civilian-control",
@@ -30508,31 +31062,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1031",
     "fieldTitle": "Military and defence",
     "fieldTitleZh": "军事与国防",
-    "title": "Two Boxes on the Route Form",
-    "titleZh": "路线表上的两格签名",
-    "summary": "The fair has saved a space for the library van. Alex has the key in her hand, and there is a route form to sign.",
-    "summaryZh": "集市已经给借书车留了位置。顾言手里拿着钥匙，路线表却还有一格等人签名。",
+    "title": "My Stamp Was One Size Smaller",
+    "titleZh": "我的印小了一圈",
+    "summary": "The river had fallen. I thought I was one stamp away from leaving when the clerk snapped the case shut.",
+    "summaryZh": "河水退了。我以为盖完这枚印就能走，书记员却把盒子扣上了。",
     "storyParagraphs": [
-      "Alex had the library van key in her hand when the message from the fair came through. They’d saved her a place beside the main tent. There was money for one extra Saturday that month. She could already picture opening the side door and putting a rack of books on the grass.",
-      "On the route form, the money was marked for people who had trouble getting to the main library. The town council had given its library committee responsibility for approving the service and its budget. Alex drew up two options for that Saturday: one stop at the fair, or two smaller neighbourhood stops where residents had asked for the van. At the committee’s public meeting she explained why parking beside one street would take longer and which stop could serve the people who’d asked. She said the fair would be easier for the crew.",
-      "The committee heard from residents and voted to use the extra Saturday for the neighbourhood stops. It entered the purpose and the budget into the meeting record. Alex suggested a better order for the stops so there’d be time to bring the book rack out at each. She asked a colleague to check the opening times of the rooms across from them before she confirmed the route.",
-      "On Saturday a reader brought a borrowed book straight to the van. Later Alex put the stops and the return count into the sheet for the next committee meeting. The approved purpose went in the first box on the form, with the committee’s signature. She wrote the timings in the second box and signed there herself."
+      "The clerk turned over the order I’d signed and slid it back across the desk. “General, where’s your stamp?”",
+      "I took a brass stamp out of my coat pocket.",
+      "“That’s the small one,” she said.",
+      "“I know. The big one is right by your hand.”",
+      "Snap. She closed the case.",
+      "The river had just fallen. Mud covered the docks. Several sacks of grain in the storehouse were soaked. Town rules let me close a damaged storehouse temporarily. I’d done that. Then, before the council even met, I’d signed a temporary tax order to pay for clearing the docks in a hurry.",
+      "I thought I’d saved half a day. By the time I came for the town seal, wet grain was still shut inside and I hadn’t raised a penny.",
+      "“When did the town council give you the power to tax us?” she asked.",
+      "I took back the order. It had no effect.",
+      "That afternoon I brought a map to the council chamber. Where the river had risen, where the grain carts were stuck, what I feared would happen next. I spoke for a long time. The chair heard me out before passing the map along.",
+      "The council decided to reopen the docks first. The chair signed a decision setting out the task and how much public money we could spend. No new tax.",
+      "I still had a question. Even with the docks clear, what about the wet grain? The clerk recorded my concern. The council asked the storekeeper to report on the damage that day. I was due back in the morning to report on the docks.",
+      "I laid my list beside the decision. Everyone coming down to the docks with me, one name per line.",
+      "“May I borrow your desk?”",
+      "I took out my little stamp and pressed it onto the crew roster. The clerk put the town seal back in its case.",
+      "Snap.",
+      "This time I was already at the door with my crew."
     ],
     "storyParagraphsZh": [
-      "顾言拿起流动借书车的钥匙，正好收到集市那边的消息。主帐篷旁给她留了个停车位。本月的经费还能多跑一个星期六。她已经能想出打开侧门、把书架摆到草地上的样子。",
-      "路线表上写着，这笔钱是给不方便到总馆的人增加服务的。镇议会把批准服务项目和预算的责任交给了图书馆委员会。顾言把集市的停靠点和另外两个居民提议的小站都画了出来。委员会开公开会议时，她说清哪条街停车要准备得久一些，哪些居民可以就近来借。她也说过，集市那处对同事更方便。",
-      "委员会听了居民意见，投票决定把增加的那个周六留给两处居民点。用途和预算都写进了会议纪要。顾言改了两站的先后，让车在每处都有时间把书架推出来。她先让同事核对街对面可以借来等候的房间几点开门，再把路线定下来。",
-      "周六，有位读者直接把书还到车上。后来顾言把停靠地点和还书数写进交给下次会议的表格。批准的用途和委员会的签字在第一格。她把自己排的时刻填进第二格，在那里签了名。"
+      "书记员把我签的命令翻了个面，推回桌子这边。“将军，您的印呢？”",
+      "我从大衣口袋里掏出一枚铜印。",
+      "“这枚小。”她说。",
+      "“我知道。大的就在您手边。”",
+      "她啪的一声扣上了盒盖。",
+      "河水刚退。码头上全是淤泥，粮仓里有几袋米已经湿透。按镇里的规定，我能暂时关闭受灾的仓库。我下令先关了仓门。没等议会开会，又签了一道临时征税的命令，打算用这笔钱请人赶快清理码头。",
+      "我以为自己抢回了半天。可等我拿着那张纸去盖镇印，湿粮还闷在仓里，钱也一分收不上来。",
+      "“镇议会什么时候同意您收税了？”她问。",
+      "我把那张没能生效的税令收了回去。",
+      "午后我带着一张图去了议事厅。水涨到哪儿，粮车堵在哪儿，照这样下去我最怕发生什么。我说了很久，主席听到最后，才把图转给旁边的人。",
+      "议会决定先让码头恢复通行。主席在纸上签了字，写明了任务和能动用的公款数目。没有那笔新税。",
+      "我还有顾虑。码头清出来，仓里的湿粮怎么办？书记员把这句话也记了下来。议会另请粮仓主管当天回报受损情况，约好明早听我报告码头的进展。",
+      "我接过那份决定，把自己的名单铺在旁边。谁跟我到码头去，一人一行。",
+      "“借您桌子用一下。”",
+      "我掏出那枚小印，端端正正盖在出勤名单下头。书记员把大印收回盒子。",
+      "啪。",
+      "这一回，我已经带着人走到门口了。"
     ],
     "conceptName": "Civilian control of the military",
     "conceptNameZh": "文官统制",
     "explanationParagraphs": [
-      "In a democracy, lawful civilian authorities direct and oversee the armed forces. Officials and bodies with legal authority are responsible for public objectives, authorisations and resources. Military professionals offer advice, carry out lawful decisions within their authority and answer for their work through oversight.",
-      "The library service illustrates the division of responsibilities. Alex explains the constraints of the stops and the appeal of the fair for the crew. The committee, acting under authority delegated by the council, approves the use of the extra day and its budget at a public meeting. Alex works out the order and times within that approval and reports what the service did."
+      "In democratic government, civilian control places armed forces under lawful civilian direction and oversight. The general reports conditions and raises concerns. The council with authority over public decisions sets the task and budget. The general assigns people and reports back."
     ],
     "explanationParagraphsZh": [
-      "在民主制度里，军队依法受文职权力机构领导和监督。有关公共目标、授权和资源的决定，要由有法定权力的文职机构负责。军队专业人员提供意见，在授权范围内落实合法决定，并就执行情况向监督机构负责。",
-      "故事用图书馆服务演示职责的划分。顾言先说明各站的现实条件，也说出集市对车组的便利。镇议会授权的委员会在公开会议上批准增开的用途和预算。顾言在批准范围内决定先后、时刻，把实际服务结果交回委员会。"
+      "在民主制度中，文官统制要求军队依法接受文职机构的领导和监督。故事里的将军可以报告判断、提出顾虑，依法负责公共决策的议会确定任务和经费。将军据此安排人员，再报告进展。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30543,56 +31121,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "路线表上的两格签名各管一件事。看看谁为哪件事负责。",
-      "diagramTitle": "谁定公共用途，谁负责落实",
+      "intro": "为什么同一枚小印，盖在一张纸上不行，盖在另一张却正合适？",
+      "diagramTitle": "镇里的两枚印",
       "diagramSteps": [
-        "工作人员提出方案与可行性",
-        "有授权的委员会听取意见并批准用途",
-        "负责人在授权内排出时刻和顺序",
-        "把服务结果交回委员会"
+        "洪水退后",
+        "议会听取意见",
+        "小印落下"
       ],
       "diagramStepNotes": [
-        "顾言带来集市和两个居民点的方案，说明停车条件和服务对象。",
-        "委员会听居民的意见，批准这笔经费用于两个居民点，并留下会议纪要。",
-        "顾言调整停靠先后，核对两站等候场地的开门时间。",
-        "她记录停靠地点和还书数，交给下次会议。"
+        "将军能按镇规暂时关闭受灾的仓库，没有自行征税的权力。",
+        "确定公共任务和经费，还请主管回报受损情况。",
+        "将军签出勤名单，按决定做事，次日回报。"
       ],
       "mapping": [
-        "经授权的图书馆委员会 → 批准公共用途与预算，并监督结果。",
-        "借书车负责人 → 提供专业意见，按批准用途落实具体安排。",
-        "公开会议纪要与服务记录 → 供事后核对决定和结果。"
+        "洪水退后 → 将军能按镇规暂时关闭受灾的仓库，没有自行征税的权力。",
+        "小印落下 → 将军签出勤名单，按决定做事，次日回报。"
       ],
-      "boundary": "借书车的审批只是职责关系的类比。各地的具体法定授权和监督途径由其制度决定。",
-      "reflection": "公共博物馆只够多开一个周日。主管机构授权理事会决定经费用途。在设立无障碍参观时段和扩大普通预约量之间，理事会与熟悉展厅的工作人员各负责哪些决定和记录？"
+      "boundary": "这是虚构城镇的职责安排。现实中谁有哪项权限、怎样监督，要看当地制度和法律。",
+      "reflection": "如果清理所需的钱超出批准的数目，谁能提出变动，谁该决定？"
     },
     "module": {
-      "intro": "Look at the two boxes on the form and what each person answers for.",
-      "diagramTitle": "Who approves the public purpose and who carries it out?",
+      "intro": "Why does the small stamp belong on one sheet but not the other?",
+      "diagramTitle": "Two seals in a town",
       "diagramSteps": [
-        "Staff put forward options and explain what is feasible",
-        "The authorised committee listens and approves the purpose",
-        "The service lead sets times and the order within that approval",
-        "The committee receives a record of what happened"
+        "After the flood",
+        "Council meeting",
+        "Small stamp"
       ],
       "diagramStepNotes": [
-        "Alex offers the fair and both neighbourhood stops, along with parking and service considerations.",
-        "The committee hears residents, approves the two stops for the extra day and records its decision.",
-        "Alex sets the route order and checks when the waiting rooms open.",
-        "She supplies the stops and return count for the next meeting."
+        "The general may temporarily close a damaged storehouse under local rules but has no authority to impose a tax.",
+        "The council sets a task and budget and asks the storekeeper for a damage report.",
+        "The general signs the roster, carries out the decision and must report back."
       ],
       "mapping": [
-        "Authorised library committee → Responsibility for public purpose, budget and oversight.",
-        "The van’s service lead → Practical advice and choices within the approved purpose.",
-        "Meeting minutes and service records → Information that makes the decision and results traceable."
+        "After the flood → The general may temporarily close a damaged storehouse under local rules but has no authority to impose a tax.",
+        "Small stamp → The general signs the roster, carries out the decision and must report back."
       ],
-      "boundary": "The library van illustrates a division of decision-making responsibilities. The legal authority and oversight processes in any country depend on its institutions.",
-      "reflection": "A public museum can afford to open one extra Sunday. The museum’s governing body has authorised its board to decide how to use the money. If the options are an accessible visit slot and more general bookings, which decisions and records belong to the board and which to the staff who know the galleries?"
+      "boundary": "This town is fictional. Actual powers and oversight depend on the applicable laws and institutions.",
+      "reflection": "If the work costs more than the authorised amount, who could request a change and who should decide?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Alex had the library van key in her hand when the message from the fair came through. They’d saved her a place beside the main tent. There was money for one extra Saturday that month. She could already picture opening the side door and putting a rack of books on the grass.\n\nOn the route form, the money was marked for people who had trouble getting to the main library. The town council had given its library committee responsibility for approving the service and its budget. Alex drew up two options for that Saturday: one stop at the fair, or two smaller neighbourhood stops where residents had asked for the van. At the committee’s public meeting she explained why parking beside one street would take longer and which stop could serve the people who’d asked. She said the fair would be easier for the crew.\n\nThe committee heard from residents and voted to use the extra Saturday for the neighbourhood stops. It entered the purpose and the budget into the meeting record. Alex suggested a better order for the stops so there’d be time to bring the book rack out at each. She asked a colleague to check the opening times of the rooms across from them before she confirmed the route.\n\nOn Saturday a reader brought a borrowed book straight to the van. Later Alex put the stops and the return count into the sheet for the next committee meeting. The approved purpose went in the first box on the form, with the committee’s signature. She wrote the timings in the second box and signed there herself.",
-    "storyBodyZh": "顾言拿起流动借书车的钥匙，正好收到集市那边的消息。主帐篷旁给她留了个停车位。本月的经费还能多跑一个星期六。她已经能想出打开侧门、把书架摆到草地上的样子。\n\n路线表上写着，这笔钱是给不方便到总馆的人增加服务的。镇议会把批准服务项目和预算的责任交给了图书馆委员会。顾言把集市的停靠点和另外两个居民提议的小站都画了出来。委员会开公开会议时，她说清哪条街停车要准备得久一些，哪些居民可以就近来借。她也说过，集市那处对同事更方便。\n\n委员会听了居民意见，投票决定把增加的那个周六留给两处居民点。用途和预算都写进了会议纪要。顾言改了两站的先后，让车在每处都有时间把书架推出来。她先让同事核对街对面可以借来等候的房间几点开门，再把路线定下来。\n\n周六，有位读者直接把书还到车上。后来顾言把停靠地点和还书数写进交给下次会议的表格。批准的用途和委员会的签字在第一格。她把自己排的时刻填进第二格，在那里签了名。",
-    "explanation": "In a democracy, lawful civilian authorities direct and oversee the armed forces. Officials and bodies with legal authority are responsible for public objectives, authorisations and resources. Military professionals offer advice, carry out lawful decisions within their authority and answer for their work through oversight.\n\nThe library service illustrates the division of responsibilities. Alex explains the constraints of the stops and the appeal of the fair for the crew. The committee, acting under authority delegated by the council, approves the use of the extra day and its budget at a public meeting. Alex works out the order and times within that approval and reports what the service did.",
-    "explanationZh": "在民主制度里，军队依法受文职权力机构领导和监督。有关公共目标、授权和资源的决定，要由有法定权力的文职机构负责。军队专业人员提供意见，在授权范围内落实合法决定，并就执行情况向监督机构负责。\n\n故事用图书馆服务演示职责的划分。顾言先说明各站的现实条件，也说出集市对车组的便利。镇议会授权的委员会在公开会议上批准增开的用途和预算。顾言在批准范围内决定先后、时刻，把实际服务结果交回委员会。"
+    "storyBody": "The clerk turned over the order I’d signed and slid it back across the desk. “General, where’s your stamp?”\n\nI took a brass stamp out of my coat pocket.\n\n“That’s the small one,” she said.\n\n“I know. The big one is right by your hand.”\n\nSnap. She closed the case.\n\nThe river had just fallen. Mud covered the docks. Several sacks of grain in the storehouse were soaked. Town rules let me close a damaged storehouse temporarily. I’d done that. Then, before the council even met, I’d signed a temporary tax order to pay for clearing the docks in a hurry.\n\nI thought I’d saved half a day. By the time I came for the town seal, wet grain was still shut inside and I hadn’t raised a penny.\n\n“When did the town council give you the power to tax us?” she asked.\n\nI took back the order. It had no effect.\n\nThat afternoon I brought a map to the council chamber. Where the river had risen, where the grain carts were stuck, what I feared would happen next. I spoke for a long time. The chair heard me out before passing the map along.\n\nThe council decided to reopen the docks first. The chair signed a decision setting out the task and how much public money we could spend. No new tax.\n\nI still had a question. Even with the docks clear, what about the wet grain? The clerk recorded my concern. The council asked the storekeeper to report on the damage that day. I was due back in the morning to report on the docks.\n\nI laid my list beside the decision. Everyone coming down to the docks with me, one name per line.\n\n“May I borrow your desk?”\n\nI took out my little stamp and pressed it onto the crew roster. The clerk put the town seal back in its case.\n\nSnap.\n\nThis time I was already at the door with my crew.",
+    "storyBodyZh": "书记员把我签的命令翻了个面，推回桌子这边。“将军，您的印呢？”\n\n我从大衣口袋里掏出一枚铜印。\n\n“这枚小。”她说。\n\n“我知道。大的就在您手边。”\n\n她啪的一声扣上了盒盖。\n\n河水刚退。码头上全是淤泥，粮仓里有几袋米已经湿透。按镇里的规定，我能暂时关闭受灾的仓库。我下令先关了仓门。没等议会开会，又签了一道临时征税的命令，打算用这笔钱请人赶快清理码头。\n\n我以为自己抢回了半天。可等我拿着那张纸去盖镇印，湿粮还闷在仓里，钱也一分收不上来。\n\n“镇议会什么时候同意您收税了？”她问。\n\n我把那张没能生效的税令收了回去。\n\n午后我带着一张图去了议事厅。水涨到哪儿，粮车堵在哪儿，照这样下去我最怕发生什么。我说了很久，主席听到最后，才把图转给旁边的人。\n\n议会决定先让码头恢复通行。主席在纸上签了字，写明了任务和能动用的公款数目。没有那笔新税。\n\n我还有顾虑。码头清出来，仓里的湿粮怎么办？书记员把这句话也记了下来。议会另请粮仓主管当天回报受损情况，约好明早听我报告码头的进展。\n\n我接过那份决定，把自己的名单铺在旁边。谁跟我到码头去，一人一行。\n\n“借您桌子用一下。”\n\n我掏出那枚小印，端端正正盖在出勤名单下头。书记员把大印收回盒子。\n\n啪。\n\n这一回，我已经带着人走到门口了。",
+    "explanation": "In democratic government, civilian control places armed forces under lawful civilian direction and oversight. The general reports conditions and raises concerns. The council with authority over public decisions sets the task and budget. The general assigns people and reports back.",
+    "explanationZh": "在民主制度中，文官统制要求军队依法接受文职机构的领导和监督。故事里的将军可以报告判断、提出顾虑，依法负责公共决策的议会确定任务和经费。将军据此安排人员，再报告进展。"
   },
   {
     "id": "1032-situational-crime-prevention",
@@ -30601,29 +31173,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1032",
     "fieldTitle": "Protection of persons and property",
     "fieldTitleZh": "人身与财产保护",
-    "title": "The Third One Is Mine",
-    "titleZh": "第三把才是我的",
-    "summary": "The black umbrellas all look alike. The sign asks people to take their own, but the owner has to open one to look for her mark.",
-    "summaryZh": "黑伞看着都一样。戏院门上写着要拿自己的那把，就连伞主人也得撑开才找得到标记。",
+    "title": "I Left My Old Bike at the Station",
+    "titleZh": "我把旧自行车留在了车站",
+    "summary": "She was still winding the strap of her helmet round her fingers. Outside, the last few bikes were gone.",
+    "summaryZh": "她两只手还捏着头盔带子。窗外最后几辆车已经被骑走了。",
     "storyParagraphs": [
-      "It was still raining when the film let out. Rose saw someone open a black umbrella and turn right back around. “Mine has a star sticker.” The two other black umbrellas looked just the same. The door already said to take your own. The people behind her couldn’t tell which one was theirs either.",
-      "Someone had reported an umbrella missing the week before. This time one person opened theirs at home and found they’d taken another one. That umbrella came back. A different one was still missing, and nobody knew where it had gone. Rose tried putting out two-part tags at the cinema. Anyone who wanted could put half on a handle and keep the other half, then match the numbers on the way out. She asked a few people to walk through. Stopping close to read the numbers blocked the way, so she made them bigger and kept the pickup to the wider part by the wall.",
-      "After the next rainy screening, the cinema had heard of no new mix-ups. The reading room nearby had a report of a missing umbrella, though. Rose recorded the observations separately. She would ask both places to record what happened on comparable rainy days and look at the older notes each had, to see whether the difference lasted. Reports told them what someone had brought to their attention, and Rose still didn’t know what had happened to the umbrella that hadn’t come back.",
-      "Next time the visitor with the star sticker held up her half of the tag for a friend. “It’s the third one again, but I know which one’s mine this time.” Rose watched her take it, with room for the others to pass along the wall."
+      "The last train had left and she was still standing in the hall.",
+      "“I know I parked it here.” Another turn of the helmet strap round her finger.",
+      "After we filed the report I went back to the office and took down the station plan. My signature was in the bottom corner. I’d chosen the site for last year’s new racks.",
+      "Next morning I took a stool to the entrance and asked riders where they usually left their bikes.",
+      "By the kiosk, several said, pointing to its big window. The woman inside leaned out. “People come past here day and night.”",
+      "We tried a row of racks there. On a rainy evening I sat in the kiosk and watched water running off the saddles.",
+      "The next month we got fewer reports of missing bikes. I took the figures to the station manager. I wanted another stretch of space by the window.",
+      "“Come and have a look first.”",
+      "A man on a tricycle was backing up. With every rack full the back wheels stuck out into the aisle. He couldn’t get past.",
+      "We took out a few racks to make a wider path.",
+      "I went back to the drawing. The manager handed me another sheet. Over the same month reports of missing bikes had gone up at the next stop.",
+      "“Have we just moved the problem?”",
+      "“Too early to tell. Keep both stations on the sheet. Keep counting.”",
+      "The woman with the helmet strap called. Her bike was still missing. She’d be taking the bus for a while.",
+      "That night I left my old bike by the window and took the last train home.",
+      "At dawn it was still there. So was last night’s rain on the seat."
     ],
     "storyParagraphsZh": [
-      "散场时雨还在下，何悦看见一名观众撑开黑伞又折回来。“我这把贴着星星。”屋里另外两把黑伞也长得一样。门上的纸已经写了拿自己的那把，等在她身后的人也认不出该拿哪一把。",
-      "上星期有人报丢过一把，至今没找到。这回是另一把，有人在家打开才发现带错，又送了回来。何悦先在影院试了两联号码牌，愿意用的人给伞柄挂一联，另一联揣走，散场时对上号码再拿。她请人从门里往外试着走，发现凑近数字的人会挡住过道，就把数字写大，把领伞的地方留在宽一些的墙边。",
-      "下一次雨天散场后，影院那场没听说有人拿错。隔壁读书屋却也接到一件伞丢了的回报。何悦先把两件事分开记，打算请两边以后都在相近的雨天活动记一记，再看各自原来存下的记录，看看差异是否持续。记录的是有人报来的情况，不给还没找回的伞添一个猜来的去向。",
-      "贴着星星的观众下次来时，把号牌的另一联举给朋友看。“这回还是第三把，但我自己认得出来了。”何悦看她拿了伞，后面的人也能从墙边走过去。"
+      "末班车走了，她还站在大厅里。",
+      "“我记得就停在这儿。”她把头盔的带子往手指上绕了一圈，又绕一圈。",
+      "陪她登记完丢车的事，我回办公室摘下那张车站平面图。右下角签着我的名字。去年添的那排车架，位置就是我挑的。",
+      "第二天，我搬了把凳子去车站门口，逢骑车来的就问，平时把车搁哪儿。",
+      "报亭旁边，几个人都指了指那面大玻璃窗。报亭阿姨也探出头来。“这儿白天晚上都有人经过。”",
+      "我们在那儿试摆了一排车架。下雨的晚上，我坐在报亭里，能看见一条条雨水顺着车座往下淌。",
+      "第二个月，站里收到的失车报告少了。我拿着报表去找站长，想把窗边再空出来一截。",
+      "“你先出来看看。”",
+      "一个骑三轮车的大伯正倒着往外退。自行车一停满，后轮就伸到过道里，他过不去。",
+      "新车架少摆了几个，把过道让宽了一截。",
+      "我回去改图。站长又递来一张表。同一个月，隔壁站的报失倒多了。",
+      "“咱们把麻烦挪过去了？”",
+      "“还不知道。两边都留着，接着数。”",
+      "头一晚绕着头盔带子的姑娘打来电话。车还没找到，她说她先搭一阵公交。",
+      "那晚我把自己的旧车停在窗边，坐末班车回家。",
+      "第二天清早，它还在。车座上也还有昨晚那场雨。"
     ],
     "conceptName": "Situational crime prevention",
     "conceptNameZh": "情境犯罪预防",
     "explanationParagraphs": [
-      "Situational crime prevention looks at how a problem is linked to a setting and what changes might reduce opportunities for it. In this example the cinema simply makes similar belongings easier to tell apart and keeps pickup accessible. A report of something lost or taken by mistake does not establish a theft. Comparing reports under similar conditions and at nearby places helps check whether a change lasts."
+      "Situational crime prevention considers how everyday settings and arrangements affect opportunities for particular incidents. The station asked riders about parking and tried a different location. Access for other users matters alongside loss reports."
     ],
     "explanationParagraphsZh": [
-      "情境犯罪预防先看某项问题与日常环境和使用安排怎样相连，再改变条件来减少发生机会。影院故事只观察易混淆的随身物品，并以号牌和可通行的领取区支持物归原主。报丢或拿错的记录不等同于证实盗窃。之后还要对照附近地点、相近时间和使用条件，才能判断是否持续改善。"
+      "情境犯罪预防关注日常环境和使用安排怎样影响某类事件发生的机会。车站听取骑车人的意见，试着改变停放位置。除了跟踪两站报失，还要看新位置是否方便大家经过。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30634,58 +31230,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先把报来的具体情况看清，再让正常使用的人更容易做对。",
-      "diagramTitle": "散场以后怎样更容易认出自己的伞",
+      "intro": "一张看着不错的报表，为什么还要再夹一张？",
+      "diagramTitle": "窗边的雨",
       "diagramSteps": [
-        "发现反复混淆的物品",
-        "区分已知和未知",
-        "设计简单的取回核对",
-        "试用时兼顾过道",
-        "和其它场次地点一起观察"
+        "问使用者",
+        "看看过道",
+        "保留两站记录"
       ],
       "diagramStepNotes": [
-        "三把黑伞放在一起，门上的字没有让它们更好辨认。",
-        "一把已知误取又送回，另一把还没查到去向。",
-        "可以在伞柄上挂一联号码，自己留同号的一联。",
-        "把字写大，把领取点留在宽一些的墙边。",
-        "分别记两处的雨天回报，继续看相似场次。"
+        "听听平时把车停在哪里，试用报亭旁的场地。",
+        "停满车再看，三轮车过不去。于是留出更宽的通道。",
+        "一边报失少，一边多，接着比较相近时段和停车量。"
       ],
       "mapping": [
-        "重复的伞架情况 → 适合从环境和日常流程核查的具体问题。",
-        "号牌和留出的过道 → 让正常取回清晰、通行容易。"
+        "问使用者 → 听听平时把车停在哪里，试用报亭旁的场地。",
+        "保留两站记录 → 一边报失少，一边多，接着比较相近时段和停车量。"
       ],
-      "boundary": "已收到的回报不是所有事件，也不能单凭少报推断防护效果或邻处发生了转移。小小变化也要听使用者是否觉得容易可用。",
-      "reflection": "活动室同色雨衣常拿错。怎样让人容易核对自己的衣服，不挡过道也不需要盘问？怎样比较之后的相近场次和旁边地点？少报能否单独证明总问题下降？"
+      "boundary": "报失未必都是盗窃，也未必涵盖所有事件。两站的变化不能单独证明改动有效或问题转移。",
+      "reflection": "第二个月恰好一站客流下降，你还会补看哪些记录？"
     },
     "module": {
-      "intro": "Start with what people reported and make it easier for ordinary users to do the right thing.",
-      "diagramTitle": "Helping people recognise their umbrella after the film",
+      "intro": "Why keep a second sheet beside the encouraging one?",
+      "diagramTitle": "Rain by the kiosk",
       "diagramSteps": [
-        "Identify what gets confused",
-        "Separate what is known from what is missing",
-        "Give people a way to match belongings",
-        "Try it with the path in use",
-        "Check other days and places too"
+        "Ask riders",
+        "Check the aisle",
+        "Keep both stations"
       ],
       "diagramStepNotes": [
-        "Three black umbrellas look the same, even with a notice on the door.",
-        "One mistake was corrected. A different umbrella’s whereabouts are unknown.",
-        "People can keep half a numbered tag and put the matching half on their umbrella.",
-        "Larger numbers and a wider pickup spot keep people moving.",
-        "Record comparable rainy sessions and reports at the reading room as well."
+        "Learn where people park and try the space by the kiosk.",
+        "With racks full a tricycle cannot pass. More room is needed.",
+        "Reports fall at one and rise at the other. Compare similar periods and numbers of parked bikes."
       ],
       "mapping": [
-        "What happens regularly at the rack → A specific setting to examine.",
-        "A visible matching tag and room to pass → Easier pickup for ordinary users."
+        "Ask riders → Learn where people park and try the space by the kiosk.",
+        "Keep both stations → Reports fall at one and rise at the other. Compare similar periods and numbers of parked bikes."
       ],
-      "boundary": "Reports capture only what people mention. Fewer reports alone do not establish that the overall problem declined or moved. Observe how the arrangement works for the people using it.",
-      "reflection": "People often take the wrong raincoat in a shared activity room because they look alike. How could you make pickup easier without questioning people or blocking passage? How would you compare similar sessions and a nearby location? Do fewer reports alone show that the total problem declined?"
+      "boundary": "Reports of missing bikes may include losses other than theft and omit some incidents. These changes alone cannot prove success or displacement.",
+      "reflection": "If one station also had fewer visitors that month, what other records would you want?"
     },
     "collection": "field-core-fables",
-    "storyBody": "It was still raining when the film let out. Rose saw someone open a black umbrella and turn right back around. “Mine has a star sticker.” The two other black umbrellas looked just the same. The door already said to take your own. The people behind her couldn’t tell which one was theirs either.\n\nSomeone had reported an umbrella missing the week before. This time one person opened theirs at home and found they’d taken another one. That umbrella came back. A different one was still missing, and nobody knew where it had gone. Rose tried putting out two-part tags at the cinema. Anyone who wanted could put half on a handle and keep the other half, then match the numbers on the way out. She asked a few people to walk through. Stopping close to read the numbers blocked the way, so she made them bigger and kept the pickup to the wider part by the wall.\n\nAfter the next rainy screening, the cinema had heard of no new mix-ups. The reading room nearby had a report of a missing umbrella, though. Rose recorded the observations separately. She would ask both places to record what happened on comparable rainy days and look at the older notes each had, to see whether the difference lasted. Reports told them what someone had brought to their attention, and Rose still didn’t know what had happened to the umbrella that hadn’t come back.\n\nNext time the visitor with the star sticker held up her half of the tag for a friend. “It’s the third one again, but I know which one’s mine this time.” Rose watched her take it, with room for the others to pass along the wall.",
-    "storyBodyZh": "散场时雨还在下，何悦看见一名观众撑开黑伞又折回来。“我这把贴着星星。”屋里另外两把黑伞也长得一样。门上的纸已经写了拿自己的那把，等在她身后的人也认不出该拿哪一把。\n\n上星期有人报丢过一把，至今没找到。这回是另一把，有人在家打开才发现带错，又送了回来。何悦先在影院试了两联号码牌，愿意用的人给伞柄挂一联，另一联揣走，散场时对上号码再拿。她请人从门里往外试着走，发现凑近数字的人会挡住过道，就把数字写大，把领伞的地方留在宽一些的墙边。\n\n下一次雨天散场后，影院那场没听说有人拿错。隔壁读书屋却也接到一件伞丢了的回报。何悦先把两件事分开记，打算请两边以后都在相近的雨天活动记一记，再看各自原来存下的记录，看看差异是否持续。记录的是有人报来的情况，不给还没找回的伞添一个猜来的去向。\n\n贴着星星的观众下次来时，把号牌的另一联举给朋友看。“这回还是第三把，但我自己认得出来了。”何悦看她拿了伞，后面的人也能从墙边走过去。",
-    "explanation": "Situational crime prevention looks at how a problem is linked to a setting and what changes might reduce opportunities for it. In this example the cinema simply makes similar belongings easier to tell apart and keeps pickup accessible. A report of something lost or taken by mistake does not establish a theft. Comparing reports under similar conditions and at nearby places helps check whether a change lasts.",
-    "explanationZh": "情境犯罪预防先看某项问题与日常环境和使用安排怎样相连，再改变条件来减少发生机会。影院故事只观察易混淆的随身物品，并以号牌和可通行的领取区支持物归原主。报丢或拿错的记录不等同于证实盗窃。之后还要对照附近地点、相近时间和使用条件，才能判断是否持续改善。"
+    "storyBody": "The last train had left and she was still standing in the hall.\n\n“I know I parked it here.” Another turn of the helmet strap round her finger.\n\nAfter we filed the report I went back to the office and took down the station plan. My signature was in the bottom corner. I’d chosen the site for last year’s new racks.\n\nNext morning I took a stool to the entrance and asked riders where they usually left their bikes.\n\nBy the kiosk, several said, pointing to its big window. The woman inside leaned out. “People come past here day and night.”\n\nWe tried a row of racks there. On a rainy evening I sat in the kiosk and watched water running off the saddles.\n\nThe next month we got fewer reports of missing bikes. I took the figures to the station manager. I wanted another stretch of space by the window.\n\n“Come and have a look first.”\n\nA man on a tricycle was backing up. With every rack full the back wheels stuck out into the aisle. He couldn’t get past.\n\nWe took out a few racks to make a wider path.\n\nI went back to the drawing. The manager handed me another sheet. Over the same month reports of missing bikes had gone up at the next stop.\n\n“Have we just moved the problem?”\n\n“Too early to tell. Keep both stations on the sheet. Keep counting.”\n\nThe woman with the helmet strap called. Her bike was still missing. She’d be taking the bus for a while.\n\nThat night I left my old bike by the window and took the last train home.\n\nAt dawn it was still there. So was last night’s rain on the seat.",
+    "storyBodyZh": "末班车走了，她还站在大厅里。\n\n“我记得就停在这儿。”她把头盔的带子往手指上绕了一圈，又绕一圈。\n\n陪她登记完丢车的事，我回办公室摘下那张车站平面图。右下角签着我的名字。去年添的那排车架，位置就是我挑的。\n\n第二天，我搬了把凳子去车站门口，逢骑车来的就问，平时把车搁哪儿。\n\n报亭旁边，几个人都指了指那面大玻璃窗。报亭阿姨也探出头来。“这儿白天晚上都有人经过。”\n\n我们在那儿试摆了一排车架。下雨的晚上，我坐在报亭里，能看见一条条雨水顺着车座往下淌。\n\n第二个月，站里收到的失车报告少了。我拿着报表去找站长，想把窗边再空出来一截。\n\n“你先出来看看。”\n\n一个骑三轮车的大伯正倒着往外退。自行车一停满，后轮就伸到过道里，他过不去。\n\n新车架少摆了几个，把过道让宽了一截。\n\n我回去改图。站长又递来一张表。同一个月，隔壁站的报失倒多了。\n\n“咱们把麻烦挪过去了？”\n\n“还不知道。两边都留着，接着数。”\n\n头一晚绕着头盔带子的姑娘打来电话。车还没找到，她说她先搭一阵公交。\n\n那晚我把自己的旧车停在窗边，坐末班车回家。\n\n第二天清早，它还在。车座上也还有昨晚那场雨。",
+    "explanation": "Situational crime prevention considers how everyday settings and arrangements affect opportunities for particular incidents. The station asked riders about parking and tried a different location. Access for other users matters alongside loss reports.",
+    "explanationZh": "情境犯罪预防关注日常环境和使用安排怎样影响某类事件发生的机会。车站听取骑车人的意见，试着改变停放位置。除了跟踪两站报失，还要看新位置是否方便大家经过。"
   },
   {
     "id": "1032-layered-security",
@@ -30694,29 +31282,55 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1032",
     "fieldTitle": "Protection of persons and property",
     "fieldTitleZh": "人身与财产保护",
-    "title": "Which Table Gets the Paper Boat?",
-    "titleZh": "纸船停在第几张桌",
-    "summary": "The boat’s box and tray did their jobs. The register has a tick. The display table is still empty.",
-    "summaryZh": "盒子没压坏，托盘也没滑。清点表已经打过钩，小纸船却还没到展桌。",
+    "title": "Three Ticks and No Boat",
+    "titleZh": "三个人都打了勾",
+    "summary": "The boat hadn’t arrived. The three people delivering it had. They lined up to show me their ticks.",
+    "summaryZh": "船没到。送船的人倒到了三个，站成一排给我看他们的勾。",
     "storyParagraphs": [
-      "The museum’s little paper boat was going upstairs. Three exhibition volunteers said their parts were ready. Dot had a box around it, Rob had a tray with sides and Lee was waiting near the door with an inventory sheet. They agreed to make one trip with a folded practice boat first.",
-      "Upstairs, the practice boat was still sitting snugly in its box and the box was still on the tray. Lee saw the tray arrive but didn’t know which table the boat was meant to go to. Both crews used one sheet with a box marked “Delivered.” Rob thought that meant it had got upstairs. The people waiting at the display thought it meant they’d received it at the table. The boat was still waiting, but the sheet already had a tick.",
-      "Dot called them over to the empty display table. The box had kept the boat from getting crushed and the tray had kept the box from sliding off. Both had done their job. The people had given one tick two meanings. Another lid wasn’t going to fix that. She asked them to mark “Received” only when the person at the table had matched the practice boat there with the entry on the sheet. They walked it through again. This time the last person matched the boat at the table to its entry.",
-      "Before opening, the exhibit boat came up and the person at the table checked its name. Dot brought the practice boat up too, so children could draw around it at another table."
+      "Grandma’s paper boat was going into a display case. First we folded a trial boat from scrap paper to see what would need extra care on the trip upstairs.",
+      "I was taking delivery at the exhibition table. Unpacking at three. Five past and there wasn’t a corner of paper in sight.",
+      "“Packed it.” Kim showed me her tick. She’d measured the bow and found a box with a lid that cleared the sail.",
+      "“Delivered it.” Ben had a tick too. He’d used a tray with a rim. The box hadn’t slid an inch going round the corner.",
+      "“Received it.” Stan had the biggest tick of all.",
+      "“Where’s the boat?”",
+      "Three heads turned towards the door.",
+      "I ran out. Boat in box. Box on tray. Tray on the long table beside the upstairs entrance. Sail standing proud.",
+      "“Another box round the outside?” Kim offered.",
+      "I started back towards the case with the box. Halfway there I stopped. “Stan, where did you put your tick?”",
+      "“At the door. When something comes through the door I tick it off.”",
+      "I’d been waiting beside the case for somebody to hand it to me.",
+      "On the form we split Received into two boxes. Upstairs entrance and Exhibition table. We ran the trial boat through again. Stan brought it all the way to me before I ticked the second box.",
+      "At four Grandma came upstairs behind her boat.",
+      "“I’m only ticking half!” Stan called from the door, pen in the air.",
+      "He brought me the tray. I checked the name on the exhibit label and ticked the other half.",
+      "I gave Grandma the little boat that had made the trip twice. She said she’d never seen such a welcoming committee for one little boat."
     ],
     "storyParagraphsZh": [
-      "布展的小纸船要到楼上，展馆三位志愿者都说自己那一项好了。小琴已经给船准备了合适的盒，黄华推着有边的托盘，石民去门边等清点表。他们约好先拿纸片折的一只样船走一遍。",
-      "到楼上时，样船稳稳地在盒里，盒子还在托盘上。石民在门边看到托盘过来，却不知道这只船应该到哪张桌。两个组同用一张写着“已送到”的单。黄华以为到了楼上就能记上去，楼上的人以为那一栏是收到了桌上才填。样船于是还在等，石民的登记表上却已经有了一个钩。",
-      "小琴叫大家走到空着的新展桌前。盒子让纸船没有压到，托盘让盒子没有滑掉，两样都做好了。登记那一步还有两个不同的意思，给盒子再加一个盖也对不上。她请他们只在台边接到样船、对上标记之后才填“已接”。她请负责运送和收件的两个人再走一轮。收件的人在展桌边拿到船，对上了单上的名字。",
-      "开放前他们再把要展出的那只送来，接到的人在桌边确认了名字。小琴把船头朝上的样船也带了上来，给参观的孩子在另一张桌上画它的轮廓。"
+      "奶奶折的那只纸船要进展柜。为这事，我们先拿一张废纸折了只样船，打算从楼下送到二楼，看看哪儿得格外当心。",
+      "我在二楼展桌前接货。约好三点开箱。三点零五，桌上连个纸角都没有。",
+      "“我装了。”小琴把表上的勾指给我看。她量着船头找的盒子，盖好也压不着帆。",
+      "“我送了。”大黄也有一个勾。他特地拿了个有边的托盘，拐弯的时候，盒子一点儿没滑。",
+      "“我收了。”石头的勾最大。",
+      "“那船呢？”",
+      "三个人一齐转向门口。",
+      "我跑出去一看。船在盒子里，盒子在托盘上，托盘在二楼门边的长桌上。船帆挺得好好的。",
+      "“要不，外头再套个盒子？”小琴问。",
+      "我抱着盒子往展柜那头走。走到一半，想起来问：“石头，你在哪儿打的勾？”",
+      "“门口呀。东西进门，我就打。”",
+      "可我在展柜旁边等的是有人把它交到我手上。",
+      "我们在表上把“收到”两个字展开，写成“进了二楼”和“展桌接到”，后头各留一格。样船重跑一趟，石头一直把它送到展桌，我才勾上第二格。",
+      "四点，奶奶自己跟着她那只船上楼来了。",
+      "石头站在门口，举着笔喊：“我只勾一半啊！”",
+      "他把托盘端到我面前。我接过来，对过展签上的名字，勾完剩下那一半。",
+      "我把走过两趟的样船搁到奶奶手里。奶奶说她头一回见这么多人给一只船接风。"
     ],
     "conceptName": "Layered security",
     "conceptNameZh": "分层防护",
     "explanationParagraphs": [
-      "Layered protection gives different safeguards different jobs. The box keeps the thin paper from being crushed. The tray keeps the box steady. The handover check confirms that the intended person gets the right object. In the trial, one tick meant two different things. Another lid could not fix that. Using a practice boat lets the volunteers check how the safeguards work together."
+      "Layered protection uses several measures to address different problems. A lid needs to clear the sail, a box needs to stay on its tray and the boat needs to reach the exhibitor. An extra box won’t clear up where receipt takes place."
     ],
     "explanationParagraphsZh": [
-      "分层防护用不同措施处理同一件事的不同风险。盒子保护薄纸，托盘稳住盒子，交接记录确认正确的物件到达该到的人手里。纸船的试运说明，分开完成这些事还要确认它们能连起来。打钩的意思大家不一样，空展桌是发现问题的线索。加一层同样的包装，不能解决这里的交接。"
+      "分层防护让几种措施分别照顾不同的问题。盒盖别压到帆，托盘上的盒子别滑，纸船还要送到接展的人手里。最后一步没约好在哪里算收到，再多套一只盒子也帮不上忙。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30727,58 +31341,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "说清每一层的作用，也看后一层什么时候接手。",
-      "diagramTitle": "纸船从准备桌到展桌的防护",
+      "intro": "桌子空着，勾倒是一个不少。",
+      "diagramTitle": "顺着样船走",
       "diagramSteps": [
-        "确定物件要到哪里",
-        "核对包装与托盘的工作",
-        "用样船走一次完整路线",
-        "找出交接记录的不一致",
-        "到达后由接手人对照"
+        "盒子",
+        "托盘",
+        "交接"
       ],
       "diagramStepNotes": [
-        "样船只是用来试。要到楼上的指定桌。",
-        "盒子护薄纸不受压，托盘稳住盒子。",
-        "样船到楼上，桌上却没有收到。",
-        "“已送到”被两组当成不同的事。",
-        "让在展桌接到正确物件的人在单上确认。"
+        "给帆留够高度。",
+        "有边，转弯时盒子没滑。",
+        "到楼上和展桌接到分开记，接收的人核对名字。"
       ],
       "mapping": [
-        "盒子与托盘 → 不同的物理防护。",
-        "清点和接收确认 → 把物件送到正确地点、同时核对的后续环节。"
+        "盒子 → 给帆留够高度。",
+        "交接 → 到楼上和展桌接到分开记，接收的人核对名字。"
       ],
-      "boundary": "一次样船演示验证的是当时的工作流程。须重新核对改变的场地和物件；几层相互依赖的地方会使单项完成不等于整体完成。",
-      "reflection": "社区图书搬展，展示卡有硬托和封套，但新位置的负责人没确认收到。不同层各做什么，怎样在普通空白样卡上核对完整交接？增加同类盒子能解决吗？"
+      "boundary": "样船只走过这条路线。换场地或换展品还得再试，尤其要看几层措施在哪里互相依赖。",
+      "reflection": "假如换成两件外形一样的展品，怎样知道每一件到了该去的展桌？"
     },
     "module": {
-      "intro": "Name what each measure does, then see how one person’s job hands over to the next.",
-      "diagramTitle": "Protecting the boat on the way to its display",
+      "intro": "An empty table. Every box ticked.",
+      "diagramTitle": "Follow the trial boat",
       "diagramSteps": [
-        "Name the destination",
-        "Check the box and tray",
-        "Try the whole handover with a practice boat",
-        "Find the mismatch in the record",
-        "Have the receiver match it at the table"
+        "Box",
+        "Tray",
+        "Handover"
       ],
       "diagramStepNotes": [
-        "The practice boat has a particular table upstairs.",
-        "The box protects the paper. The tray keeps the box steady.",
-        "The boat gets upstairs without arriving at the table.",
-        "Two teams mean different things by “delivered.”",
-        "The person at the table checks the boat against the entry and records receipt."
+        "Space above the sail.",
+        "The rim keeps the box in place on the turn.",
+        "Arrival upstairs and receipt at the display table are recorded separately. The recipient checks the name."
       ],
       "mapping": [
-        "Box and tray → Different kinds of physical protection.",
-        "Inventory and a checked handover → Keeping track of the object through to receipt."
+        "Box → Space above the sail.",
+        "Handover → Arrival upstairs and receipt at the display table are recorded separately. The recipient checks the name."
       ],
-      "boundary": "One practice run checks the arrangement at that time. A change to the place or object may need another check. Having every part report success does not prove they worked together.",
-      "reflection": "A community book exhibition has a sleeve and a rigid tray for a display card, but the person at the new table has not confirmed that it arrived. What does each layer do? How could you check the full handover with a blank sample card? Would another similar box be enough?"
+      "boundary": "The trial covered one journey. Other venues and objects need their own checks, especially where measures depend on one another.",
+      "reflection": "With two similar exhibits, what would tell you each reached the right table?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The museum’s little paper boat was going upstairs. Three exhibition volunteers said their parts were ready. Dot had a box around it, Rob had a tray with sides and Lee was waiting near the door with an inventory sheet. They agreed to make one trip with a folded practice boat first.\n\nUpstairs, the practice boat was still sitting snugly in its box and the box was still on the tray. Lee saw the tray arrive but didn’t know which table the boat was meant to go to. Both crews used one sheet with a box marked “Delivered.” Rob thought that meant it had got upstairs. The people waiting at the display thought it meant they’d received it at the table. The boat was still waiting, but the sheet already had a tick.\n\nDot called them over to the empty display table. The box had kept the boat from getting crushed and the tray had kept the box from sliding off. Both had done their job. The people had given one tick two meanings. Another lid wasn’t going to fix that. She asked them to mark “Received” only when the person at the table had matched the practice boat there with the entry on the sheet. They walked it through again. This time the last person matched the boat at the table to its entry.\n\nBefore opening, the exhibit boat came up and the person at the table checked its name. Dot brought the practice boat up too, so children could draw around it at another table.",
-    "storyBodyZh": "布展的小纸船要到楼上，展馆三位志愿者都说自己那一项好了。小琴已经给船准备了合适的盒，黄华推着有边的托盘，石民去门边等清点表。他们约好先拿纸片折的一只样船走一遍。\n\n到楼上时，样船稳稳地在盒里，盒子还在托盘上。石民在门边看到托盘过来，却不知道这只船应该到哪张桌。两个组同用一张写着“已送到”的单。黄华以为到了楼上就能记上去，楼上的人以为那一栏是收到了桌上才填。样船于是还在等，石民的登记表上却已经有了一个钩。\n\n小琴叫大家走到空着的新展桌前。盒子让纸船没有压到，托盘让盒子没有滑掉，两样都做好了。登记那一步还有两个不同的意思，给盒子再加一个盖也对不上。她请他们只在台边接到样船、对上标记之后才填“已接”。她请负责运送和收件的两个人再走一轮。收件的人在展桌边拿到船，对上了单上的名字。\n\n开放前他们再把要展出的那只送来，接到的人在桌边确认了名字。小琴把船头朝上的样船也带了上来，给参观的孩子在另一张桌上画它的轮廓。",
-    "explanation": "Layered protection gives different safeguards different jobs. The box keeps the thin paper from being crushed. The tray keeps the box steady. The handover check confirms that the intended person gets the right object. In the trial, one tick meant two different things. Another lid could not fix that. Using a practice boat lets the volunteers check how the safeguards work together.",
-    "explanationZh": "分层防护用不同措施处理同一件事的不同风险。盒子保护薄纸，托盘稳住盒子，交接记录确认正确的物件到达该到的人手里。纸船的试运说明，分开完成这些事还要确认它们能连起来。打钩的意思大家不一样，空展桌是发现问题的线索。加一层同样的包装，不能解决这里的交接。"
+    "storyBody": "Grandma’s paper boat was going into a display case. First we folded a trial boat from scrap paper to see what would need extra care on the trip upstairs.\n\nI was taking delivery at the exhibition table. Unpacking at three. Five past and there wasn’t a corner of paper in sight.\n\n“Packed it.” Kim showed me her tick. She’d measured the bow and found a box with a lid that cleared the sail.\n\n“Delivered it.” Ben had a tick too. He’d used a tray with a rim. The box hadn’t slid an inch going round the corner.\n\n“Received it.” Stan had the biggest tick of all.\n\n“Where’s the boat?”\n\nThree heads turned towards the door.\n\nI ran out. Boat in box. Box on tray. Tray on the long table beside the upstairs entrance. Sail standing proud.\n\n“Another box round the outside?” Kim offered.\n\nI started back towards the case with the box. Halfway there I stopped. “Stan, where did you put your tick?”\n\n“At the door. When something comes through the door I tick it off.”\n\nI’d been waiting beside the case for somebody to hand it to me.\n\nOn the form we split Received into two boxes. Upstairs entrance and Exhibition table. We ran the trial boat through again. Stan brought it all the way to me before I ticked the second box.\n\nAt four Grandma came upstairs behind her boat.\n\n“I’m only ticking half!” Stan called from the door, pen in the air.\n\nHe brought me the tray. I checked the name on the exhibit label and ticked the other half.\n\nI gave Grandma the little boat that had made the trip twice. She said she’d never seen such a welcoming committee for one little boat.",
+    "storyBodyZh": "奶奶折的那只纸船要进展柜。为这事，我们先拿一张废纸折了只样船，打算从楼下送到二楼，看看哪儿得格外当心。\n\n我在二楼展桌前接货。约好三点开箱。三点零五，桌上连个纸角都没有。\n\n“我装了。”小琴把表上的勾指给我看。她量着船头找的盒子，盖好也压不着帆。\n\n“我送了。”大黄也有一个勾。他特地拿了个有边的托盘，拐弯的时候，盒子一点儿没滑。\n\n“我收了。”石头的勾最大。\n\n“那船呢？”\n\n三个人一齐转向门口。\n\n我跑出去一看。船在盒子里，盒子在托盘上，托盘在二楼门边的长桌上。船帆挺得好好的。\n\n“要不，外头再套个盒子？”小琴问。\n\n我抱着盒子往展柜那头走。走到一半，想起来问：“石头，你在哪儿打的勾？”\n\n“门口呀。东西进门，我就打。”\n\n可我在展柜旁边等的是有人把它交到我手上。\n\n我们在表上把“收到”两个字展开，写成“进了二楼”和“展桌接到”，后头各留一格。样船重跑一趟，石头一直把它送到展桌，我才勾上第二格。\n\n四点，奶奶自己跟着她那只船上楼来了。\n\n石头站在门口，举着笔喊：“我只勾一半啊！”\n\n他把托盘端到我面前。我接过来，对过展签上的名字，勾完剩下那一半。\n\n我把走过两趟的样船搁到奶奶手里。奶奶说她头一回见这么多人给一只船接风。",
+    "explanation": "Layered protection uses several measures to address different problems. A lid needs to clear the sail, a box needs to stay on its tray and the boat needs to reach the exhibitor. An extra box won’t clear up where receipt takes place.",
+    "explanationZh": "分层防护让几种措施分别照顾不同的问题。盒盖别压到帆，托盘上的盒子别滑，纸船还要送到接展的人手里。最后一步没约好在哪里算收到，再多套一只盒子也帮不上忙。"
   },
   {
     "id": "1032-de-escalation",
@@ -30787,29 +31393,65 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1032",
     "fieldTitle": "Protection of persons and property",
     "fieldTitleZh": "人身与财产保护",
-    "title": "Which Room Was on the Booking?",
-    "titleZh": "预约条上是哪间房",
-    "summary": "Two booking slips say seven and both people think they have the same table. Lena starts by asking what each needs to do.",
-    "summaryZh": "两张预约都是七点，两个人都以为是眼前这张桌。梁音先听他们急着做什么。",
+    "title": "Say That Again, Slowly",
+    "titleZh": "请您再念慢一点",
+    "summary": "I’d held the rail for twenty minutes. Only then did I notice how cold it was.",
+    "summaryZh": "我握了半天扶手，到那一刻才觉得，原来它是凉的。",
     "storyParagraphs": [
-      "“I booked this table.” One of the players held his booking slip up high. The other person held up a slip too. Their voices were loud enough that someone returning a box of games stopped in the doorway. Lena caught half a sentence and realised they were both talking about seven o’clock.",
-      "Lena moved the returns box to another table and pointed people towards it. She came back and lowered her voice. “I’ll look at both slips. Could we take one at a time while I check?” The chess player had to leave at half past seven and hadn’t set up his game yet. The other kept saying he’d booked the big table. Lena asked if he needed seats for six or if it was something else. He said he just needed to unfold his map.",
-      "Lena looked up the bookings by their names and found two different rooms. Both slips said seven, with no room printed on either. The small room was booked for the map group. Before asking anyone to move, she went to see whether its counter would fit the map. Then she showed them the room plan and asked if they’d like to try. The chess player nodded. The other man lowered his slip once he knew he could open the map in the small room.",
-      "After closing, Lena asked the person who made the forms to put the room on each booking slip. She pinned the two slips they’d been arguing over beside the forms. “Same time slot. Next time let’s make it clear where to go.”"
+      "“Zhou Cheng,” I said.",
+      "She wrote his name in Chinese and turned the paper round for me to see.",
+      "“Wrong last character!”",
+      "“Which one do you mean?”",
+      "“The one in the word for success!”",
+      "Someone behind me wanted me to move along. I’d driven straight in from out of town and still had streetlights swimming in front of my eyes. My brother said my visit was booked. Dad had changed wards. All I had to do was ask at the hospital.",
+      "I’d asked three times. With all the noise she’d even heard Zou instead of Zhou at first.",
+      "“Wait by the wall, please.”",
+      "“I’ve been waiting there twenty minutes!”",
+      "My own voice startled me.",
+      "The receptionist moved a sign out from between us and stepped back a little. Her voice went quiet. I stopped to listen.",
+      "“You’re worried you’ll miss visiting time. Is that right?”",
+      "I nodded. One hand still gripped the rail.",
+      "“I’ll call the ward again. Do you have a visitor card with his name on it?”",
+      "I freed my other hand and searched my coat. There it was, folded in quarters between two parking slips.",
+      "She took me to the side of the desk, checked my booking and ID and smoothed out the card. Her finger followed the name as she quietly read each character back to me.",
+      "“Zhou. Cheng. Right?”",
+      "The call went through. A nurse confirmed where Dad was. With my agreement the receptionist transferred the call to the phone next to me.",
+      "“You’ve got time. Twenty minutes of visiting left,” the nurse said.",
+      "“Could you say the floor again, slowly?” I asked.",
+      "I took the receiver and tucked it under my chin. She passed me a pen and I wrote the floor on the back of the card. As I finished, I realised I’d let go of the rail.",
+      "A cold stripe still ran across my palm."
     ],
     "storyParagraphsZh": [
-      "“我订的就是这张桌。”一位棋友把预约条抬得很高。旁边的人也举起一张，声音大到归还棋盒的人停在了门口。梁音听完半句才知道，他们说的都是七点。",
-      "梁音把归还盒移到另一张桌，指给后来的人看。她回到这两位旁边，声音低下来。“我会把两张都看一下。能不能先一位讲，另一位等我核完再说？”有个人说他七点半得走，棋还没摆。另一个还在说他订的是大桌。梁音问他，大桌是为了坐六个人还是什么。他说只是得铺开那张地图。",
-      "梁音问过两个人的预约名字，找到了两个房间的记录。两张纸都印着七点，却没印房间名。小教室已经留给地图那组。梁音还没开口让人移过去，先去看小教室的长桌能不能摊下对方带来的地图。回来后她把两间房的平面图摊开，问愿不愿试。棋友点了头，另一人听到地图也能铺开，才把自己的预约条放低。",
-      "关门以后，梁音让印预约条的同事在上面都写明房间。她把刚才挤在一块的两张贴在旁边。“同一个时间，下一回请先让大家看见去哪儿。”"
+      "“周成。”我说。",
+      "她在纸上写下“周诚”，转过来给我看。",
+      "“不是那个诚！”",
+      "“哪个？”",
+      "“成功的成！”",
+      "身后有人催我让一让。我刚从城外开车赶过来，路灯照得眼睛发花。弟弟说探视约好了，爸爸已经换了病区，我到医院一问就知道了。",
+      "我问了三遍。大厅里那么吵，刚才她还把我爸的姓听成了邹。",
+      "“您先到墙边等。”",
+      "“我就在这儿等了二十分钟了！”",
+      "我的声音大得自己都吓了一跳。",
+      "接待员把挡在我俩中间的立牌挪开，往后退了半步。她的声音低了下去，我只好也停下来听。",
+      "“您怕赶不上今天的探视，对吗？”",
+      "我点点头。一只手还死死攥着栏杆。",
+      "“我再给病区打一次电话。您有写着名字的预约卡吗？”",
+      "我腾出另一只手去翻大衣口袋。卡片夹在两张停车票里，折成了四折。",
+      "她带我挪到柜台侧面，核过预约和我的证件，把卡摊平。手指从姓划到名，一个字一个字轻轻念给我听。",
+      "“周，成。对吗？”",
+      "电话接通了。护士确认了爸爸现在在哪儿。接待员问过我，把电话转到旁边的接听位。",
+      "“还来得及，探视还有二十分钟。”护士说。",
+      "“那楼层，您再说慢一点。”我说。",
+      "我接住话筒，用肩夹住，接过她递来的笔，在卡片背面一笔一画记下楼层。写到最后一笔，我才发现左手已经松开了。",
+      "掌心里还留着一道冰凉的印子。"
     ],
     "conceptName": "De-escalation",
     "conceptNameZh": "降级冲突",
     "explanationParagraphs": [
-      "De-escalation lowers the pressures that are making a disagreement grow so people can express needs, check facts and decide what to do next. Lena opens a way through the doorway and takes the bookings one at a time. She discovers that one player needs to start soon and the other only needs somewhere to spread a map. After she checks the spaces and the records, both can agree to an arrangement."
+      "De-escalation can begin by reducing confusion and pressure. The receptionist recognises a fear of missing visiting time, shifts the sign and leaves space to speak. The visitor card lets them verify the name and ask about the main concern."
     ],
     "explanationParagraphsZh": [
-      "降级冲突是减少争执继续升高的条件，使当事人有空间表达需求、核对信息和选择下一步。梁音让还游戏的人另走一边，让两位先轮流讲，才发现一方赶时间，另一方需要摊地图。她核对具体预约和场地后，两边自己同意各自安排。"
+      "降级冲突可以从减少误会和压力开始。接待员听出对方怕错过时间，挪开立牌，留出说话的空间。双方有机会借预约卡核对姓名，再把最担心的事情问清楚。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30820,58 +31462,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "先让人能说清楚着急什么，再拿到两边都能实际用的选项。",
-      "diagramTitle": "七点的两张预约怎么分开",
+      "intro": "哪一句话过后，大厅里的声音才低了下来？",
+      "diagramTitle": "从听错到听清",
       "diagramSteps": [
-        "留出安静的谈话位置",
-        "请双方依次说",
-        "问真正要用桌做什么",
-        "核对记录和可用空间",
-        "把容易弄错的一栏补上"
+        "越喊越急",
+        "听顾虑",
+        "核对信息"
       ],
       "diagramStepNotes": [
-        "归还棋盒的人可以到别处，把门口留给进出。",
-        "梁音不抢着解释，两张都看。",
-        "一个要赶时间下棋，另一个得摊开地图。",
-        "找出对应两个房间，确认地图有地方打开再提出。",
-        "预约条以后印上房间，而不仅是时刻。"
+        "同音字和背后的催促让误会越积越多。",
+        "接待员先确认对方担心的探视时间。",
+        "到一旁核实预约和姓名，听清楼层与剩余时间。"
       ],
       "mapping": [
-        "降低声音、依次听 → 给双方一个能说清楚的机会。",
-        "能放地图的空间和及时开始的桌 → 用真正的需求提出可选安排。"
+        "越喊越急 → 同音字和背后的催促让误会越积越多。",
+        "核对信息 → 到一旁核实预约和姓名，听清楼层与剩余时间。"
       ],
-      "boundary": "这是普通的预约分歧。相同沟通不能保证每个争执都按同一方式解决。在别的场合要依实际条件和角色来决定责任。",
-      "reflection": "两组都拿到六点预约，来到同一张工作台。一组急着填一份登记就走，另一组需要能铺开资料。怎样先了解各自要什么、核对两个可行地点，再改善哪张表？"
+      "boundary": "这是一次普通的探视误会。相同说法未必适用所有争执，身份和隐私仍要按各处规定处理。",
+      "reflection": "如果大厅很安静，两个人却拿着不同时间的预约单，什么问题值得先问？"
     },
     "module": {
-      "intro": "Make it easier for people to say what they need, then check which choices are actually available.",
-      "diagramTitle": "How the seven o’clock bookings got sorted out",
+      "intro": "After which question did the conversation get quieter?",
+      "diagramTitle": "From a misheard name to a clear reply",
       "diagramSteps": [
-        "Leave room for people to pass and speak",
-        "Hear both sides in turn",
-        "Ask what the space is needed for",
-        "Check the records and the rooms",
-        "Fix what caused the confusion"
+        "Rising voices",
+        "Hear the concern",
+        "Check the facts"
       ],
       "diagramStepNotes": [
-        "Game returns move to another table, away from the discussion.",
-        "Lena lowers her voice and looks at both slips.",
-        "One player is on a tight schedule. The other needs space for a map.",
-        "Two rooms are booked. Lena makes sure the map will fit before suggesting a move.",
-        "Add the room to the time on the booking slip."
+        "Similar sounds and people pressing from behind add to the confusion.",
+        "The receptionist asks about the fear of missing visiting time.",
+        "They verify the booking and name to one side and clarify the floor and time remaining."
       ],
       "mapping": [
-        "Lower voice and turn-taking → An opening for people to be heard.",
-        "Spaces that fit the actual requests → Practical choices the people can agree to."
+        "Rising voices → Similar sounds and people pressing from behind add to the confusion.",
+        "Check the facts → They verify the booking and name to one side and clarify the floor and time remaining."
       ],
-      "boundary": "This is an ordinary scheduling dispute. One successful conversation does not tell us how a different conflict will unfold, or which response is appropriate there.",
-      "reflection": "Two groups arrive at one worktable with bookings that say six. One needs to complete a form and leave; the other needs room to spread out some papers. How would you learn what they need, check two workable places and improve the form for next time?"
+      "boundary": "This is an ordinary misunderstanding about a visit. One approach won’t fit every disagreement. Local requirements for identity and privacy still apply.",
+      "reflection": "If a quiet reception desk had two different appointment times in writing, what would you ask first?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“I booked this table.” One of the players held his booking slip up high. The other person held up a slip too. Their voices were loud enough that someone returning a box of games stopped in the doorway. Lena caught half a sentence and realised they were both talking about seven o’clock.\n\nLena moved the returns box to another table and pointed people towards it. She came back and lowered her voice. “I’ll look at both slips. Could we take one at a time while I check?” The chess player had to leave at half past seven and hadn’t set up his game yet. The other kept saying he’d booked the big table. Lena asked if he needed seats for six or if it was something else. He said he just needed to unfold his map.\n\nLena looked up the bookings by their names and found two different rooms. Both slips said seven, with no room printed on either. The small room was booked for the map group. Before asking anyone to move, she went to see whether its counter would fit the map. Then she showed them the room plan and asked if they’d like to try. The chess player nodded. The other man lowered his slip once he knew he could open the map in the small room.\n\nAfter closing, Lena asked the person who made the forms to put the room on each booking slip. She pinned the two slips they’d been arguing over beside the forms. “Same time slot. Next time let’s make it clear where to go.”",
-    "storyBodyZh": "“我订的就是这张桌。”一位棋友把预约条抬得很高。旁边的人也举起一张，声音大到归还棋盒的人停在了门口。梁音听完半句才知道，他们说的都是七点。\n\n梁音把归还盒移到另一张桌，指给后来的人看。她回到这两位旁边，声音低下来。“我会把两张都看一下。能不能先一位讲，另一位等我核完再说？”有个人说他七点半得走，棋还没摆。另一个还在说他订的是大桌。梁音问他，大桌是为了坐六个人还是什么。他说只是得铺开那张地图。\n\n梁音问过两个人的预约名字，找到了两个房间的记录。两张纸都印着七点，却没印房间名。小教室已经留给地图那组。梁音还没开口让人移过去，先去看小教室的长桌能不能摊下对方带来的地图。回来后她把两间房的平面图摊开，问愿不愿试。棋友点了头，另一人听到地图也能铺开，才把自己的预约条放低。\n\n关门以后，梁音让印预约条的同事在上面都写明房间。她把刚才挤在一块的两张贴在旁边。“同一个时间，下一回请先让大家看见去哪儿。”",
-    "explanation": "De-escalation lowers the pressures that are making a disagreement grow so people can express needs, check facts and decide what to do next. Lena opens a way through the doorway and takes the bookings one at a time. She discovers that one player needs to start soon and the other only needs somewhere to spread a map. After she checks the spaces and the records, both can agree to an arrangement.",
-    "explanationZh": "降级冲突是减少争执继续升高的条件，使当事人有空间表达需求、核对信息和选择下一步。梁音让还游戏的人另走一边，让两位先轮流讲，才发现一方赶时间，另一方需要摊地图。她核对具体预约和场地后，两边自己同意各自安排。"
+    "storyBody": "“Zhou Cheng,” I said.\n\nShe wrote his name in Chinese and turned the paper round for me to see.\n\n“Wrong last character!”\n\n“Which one do you mean?”\n\n“The one in the word for success!”\n\nSomeone behind me wanted me to move along. I’d driven straight in from out of town and still had streetlights swimming in front of my eyes. My brother said my visit was booked. Dad had changed wards. All I had to do was ask at the hospital.\n\nI’d asked three times. With all the noise she’d even heard Zou instead of Zhou at first.\n\n“Wait by the wall, please.”\n\n“I’ve been waiting there twenty minutes!”\n\nMy own voice startled me.\n\nThe receptionist moved a sign out from between us and stepped back a little. Her voice went quiet. I stopped to listen.\n\n“You’re worried you’ll miss visiting time. Is that right?”\n\nI nodded. One hand still gripped the rail.\n\n“I’ll call the ward again. Do you have a visitor card with his name on it?”\n\nI freed my other hand and searched my coat. There it was, folded in quarters between two parking slips.\n\nShe took me to the side of the desk, checked my booking and ID and smoothed out the card. Her finger followed the name as she quietly read each character back to me.\n\n“Zhou. Cheng. Right?”\n\nThe call went through. A nurse confirmed where Dad was. With my agreement the receptionist transferred the call to the phone next to me.\n\n“You’ve got time. Twenty minutes of visiting left,” the nurse said.\n\n“Could you say the floor again, slowly?” I asked.\n\nI took the receiver and tucked it under my chin. She passed me a pen and I wrote the floor on the back of the card. As I finished, I realised I’d let go of the rail.\n\nA cold stripe still ran across my palm.",
+    "storyBodyZh": "“周成。”我说。\n\n她在纸上写下“周诚”，转过来给我看。\n\n“不是那个诚！”\n\n“哪个？”\n\n“成功的成！”\n\n身后有人催我让一让。我刚从城外开车赶过来，路灯照得眼睛发花。弟弟说探视约好了，爸爸已经换了病区，我到医院一问就知道了。\n\n我问了三遍。大厅里那么吵，刚才她还把我爸的姓听成了邹。\n\n“您先到墙边等。”\n\n“我就在这儿等了二十分钟了！”\n\n我的声音大得自己都吓了一跳。\n\n接待员把挡在我俩中间的立牌挪开，往后退了半步。她的声音低了下去，我只好也停下来听。\n\n“您怕赶不上今天的探视，对吗？”\n\n我点点头。一只手还死死攥着栏杆。\n\n“我再给病区打一次电话。您有写着名字的预约卡吗？”\n\n我腾出另一只手去翻大衣口袋。卡片夹在两张停车票里，折成了四折。\n\n她带我挪到柜台侧面，核过预约和我的证件，把卡摊平。手指从姓划到名，一个字一个字轻轻念给我听。\n\n“周，成。对吗？”\n\n电话接通了。护士确认了爸爸现在在哪儿。接待员问过我，把电话转到旁边的接听位。\n\n“还来得及，探视还有二十分钟。”护士说。\n\n“那楼层，您再说慢一点。”我说。\n\n我接住话筒，用肩夹住，接过她递来的笔，在卡片背面一笔一画记下楼层。写到最后一笔，我才发现左手已经松开了。\n\n掌心里还留着一道冰凉的印子。",
+    "explanation": "De-escalation can begin by reducing confusion and pressure. The receptionist recognises a fear of missing visiting time, shifts the sign and leaves space to speak. The visitor card lets them verify the name and ask about the main concern.",
+    "explanationZh": "降级冲突可以从减少误会和压力开始。接待员听出对方怕错过时间，挪开立牌，留出说话的空间。双方有机会借预约卡核对姓名，再把最担心的事情问清楚。"
   },
   {
     "id": "1041-induced-demand",
@@ -30880,29 +31514,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1041",
     "fieldTitle": "Transport services",
     "fieldTitleZh": "运输服务",
-    "title": "The Ten Minutes We Got Back",
-    "titleZh": "空出来的十分钟",
-    "summary": "A new lane gets Lucy to Grandad’s ten minutes early, and she adds a Thursday visit. Months later she sees several different reasons why more cars are showing up.",
-    "summaryZh": "桥头新车道通了，周雪提早十分钟到外公家，又添了星期四的一趟。几个月后再排队，她发现车流里有几类不同的改变。",
+    "title": "Sis, Look Left",
+    "titleZh": "姐，你往左看",
+    "summary": "The new lane saved me twenty minutes on day one. By the second year my sister and I were playing rock, paper, scissors through two windows.",
+    "summaryZh": "大桥多了一条车道。头一天，我白捡了二十分钟。第二年，我跟我姐隔着两扇车窗玩起了猜拳。",
     "storyParagraphs": [
-      "Grandad was still folding the newspaper he put under the soup container when Lucy called through the door. She was ten minutes early. The new lane by the bridge had just opened. Normally she brought dinner on Wednesday and left him to heat the rest. As she ladled the soup, he asked, “Could we have it hot tomorrow, too?”",
-      "Three months later, on her Thursday dinner trip, she waited through two changes of the lights just before the bridge. Marge from the shop was ahead of her, with the turn signal on. She used to take another route to buy flowers at the market. Now she turned here too. Lucy also saw a neighbour who had usually waited until after rush hour. He’d said he was trying an earlier trip now that the bridge approach had opened up.",
-      "At a community meeting, the transport officer brought two sets of counts taken on comparable days. In the same evening window, the first week’s queues had moved faster. Three months later, more cars came through and on some days people again waited through two lights. The transport officer pointed out that the supermarket across the bridge had opened in the meantime. Lucy wrote her name, Marge’s and the neighbour’s on different parts of her notepad. Some people had changed their route or hour. She actually made an extra trip. There were other drivers they’d never asked. A queue coming back couldn’t tell them how many journeys were new.",
-      "At home she opened her calendar. She’d added Thursday dinners and now she’d arrive five minutes later than she’d first planned. When she rang Grandad, she asked him to put the ladle out."
+      "The bridge across the bay opened a fourth lane. The first drive over from work took me twenty minutes. It used to take forty.",
+      "Friday. My sister’s birthday. I was at her kitchen table before the ribs were even done.",
+      "“Come for dinner every Wednesday,” she said, sliding the ribs my way.",
+      "I really did start driving across for dinner every Wednesday. Before that I never even crossed on Wednesdays. I worked from home.",
+      "With the bridge so quick I switched my dance class from seven to five thirty. My neighbour used to take the bus over. Now he drove too. Several colleagues who’d gone round by the northern bridge were coming back.",
+      "Further out across the bay whole rows of new houses lit up at night.",
+      "By autumn of the second year a board at the bridge said more cars crossed each day than before. It didn’t say how many drivers had switched bridges and how many, like me, were making an extra trip for ribs. Queues in all four lanes.",
+      "Wednesday again. I’d hitched a ride with my neighbour for dinner. A bus shuddered to a stop on our right. The woman at the window even yawned like my sister.",
+      "I rang her.",
+      "“Sis, look left.”",
+      "She pressed her face to the glass and laughed. I held up two fingers like scissors.",
+      "She made a fist.",
+      "“The ribs are mine,” she said.",
+      "Seven minutes later we hadn’t moved. She raised her fist again.",
+      "I spread my hand flat against the glass."
     ],
     "storyParagraphsZh": [
-      "外公还在折垫饭盒的报纸，周雪已经从门外问汤放哪儿了。桥头新加的车道刚开，她今天早到了十分钟。平时她只在星期三来送饭，其余的留外公自己热。舀汤时外公问：“那明天也能喝热的？”",
-      "过了三个月，周雪星期四送饭，在靠近桥头的路口又等了两轮灯。店里的许姨在前面打着转向灯。以前她去市场买花从另一条路走，现在也往这儿拐。周雪还在车外看见邻居的车，他先前会等过了晚高峰才回去，这周说桥开大了，试着提早一点走。",
-      "社区开会那天，交通员拿出两组相同日子的路口计数。他们用同一个傍晚时段比较，开通第一周等得短，三个月后车流多了，有些日子又得等两轮灯。交通员说桥对面那家超市也是最近开的。周雪把邻居、许姨和自己的名字随手写到不同的位置。有人只是换了路线和时间，她却实际多了一趟，有些车怎么来的他们没有问过。队重新出现不等于又多出同样多的新出行。",
-      "她回到家，打开才添了星期四的日程，把到门口的时间再往后挪五分钟。给外公打电话时，她叫他先把舀汤的勺找出来。"
+      "过海湾那座桥开了第四条车道。头一天，我从公司过去，只开了二十分钟。往常得四十分钟。",
+      "那天是星期五，我姐过生日。排骨还没炖好，我已经坐在她家饭桌边上了。",
+      "“以后每个星期三都来吃吧。”她把排骨往我这边推。",
+      "我真就每个星期三都开车过桥吃饭。以前星期三，我压根不过桥。那天我在家办公。",
+      "桥上快了，我还把原来拖到七点才去上的舞蹈课，换到了五点半。邻居原来坐公交过桥，现在也改成自己开车了。从前绕北桥的几个同事也回来了。",
+      "后来，海湾那头的新房子一排排亮起灯来。",
+      "第二年秋天，桥边的牌子说每天过桥的车比从前多了。那上头没写，有几辆车算是改了道，又有几辆像我，忽然多吃了一顿排骨。四条车道，哪条都在排队。",
+      "又是星期三。我搭邻居的车去吃排骨。公交车晃晃悠悠停在右边。靠窗那个人，怎么连打哈欠都像我姐？",
+      "我拨了个电话。",
+      "“姐，你往左看。”",
+      "她贴到玻璃上，笑得张大了嘴。我隔着车窗，冲她伸出两根手指。",
+      "她出了个石头。",
+      "“今天的排骨归我。”她说。",
+      "七分钟过去，我们都没有挪过地方。她又举起拳头。",
+      "我把手掌摊开，贴在玻璃上。"
     ],
     "conceptName": "Induced demand",
     "conceptNameZh": "诱发需求",
     "explanationParagraphs": [
-      "Induced demand describes how lower travel costs can encourage additional trips. Traffic on one road can also grow when people switch routes or time of travel, or when something else changes. Lucy makes a new trip. Two other drivers change their route or hour. A count at one junction can’t tell how many new trips the whole network gained."
+      "Induced demand can occur when lower travel costs, including time, encourage additional journeys. Wednesday dinner really does add a trip. A change of hour, route or travel mode also changes traffic on one bridge."
     ],
     "explanationParagraphsZh": [
-      "诱发需求描述较低的出行成本可能鼓励更多的出行。眼前公路流量增长也可能由改道、错开时段或其他变化带来。周雪亲身多跑一趟，邻居和许姨改的是时间和路。要判断整个网络多了多少出行，还需核对更多路段、时段和额外变化。"
+      "诱发需求指路上花费的时间等成本下降以后，人们可能增加出行。每周三多去吃一顿排骨，确实多跑了一趟。有人只是换了时段、路线或交通方式。桥上多出来的车，得分清是怎么来的。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -30913,60 +31569,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "那十分钟让谁出门了",
-      "diagramTitle": "同一个路口，几类改变",
+      "intro": "四条车道都在排队，哪一趟是从前没有的？",
+      "diagramTitle": "四十分钟变二十分钟以后",
       "diagramSteps": [
-        "新增车道后第一次早到",
-        "周雪多排一趟星期四",
-        "另外两位改变路线或时间",
-        "同窗口再次计数",
-        "保留超市开业等可能解释"
+        "多出一趟",
+        "换了走法",
+        "两年间"
       ],
       "diagramStepNotes": [
-        "眼下的时间成本下降。",
-        "原先没有的出行来到这条路。",
-        "部分车辆原本也在路上。",
-        "计数显示这一地点这个时段更多车。",
-        "未逐辆查出变化原因。"
+        "星期三原本不过桥，现在去姐姐家吃饭。",
+        "舞蹈课提前，邻居从公交换开车，同事从北桥绕回来。",
+        "远处也有新房子。要看更大范围的出行变化。"
       ],
       "mapping": [
-        "提前十分钟 → 一次出行成本下降的体验。",
-        "多送一次饭 → 新增加的出行。",
-        "灯口总车数 → 一段时间的路段流量。"
+        "多出一趟 → 星期三原本不过桥，现在去姐姐家吃饭。",
+        "两年间 → 远处也有新房子。要看更大范围的出行变化。"
       ],
-      "boundary": "这个虚构观察无法隔离扩宽和沿线其他变化。短期、长期和整体网络的影响需要分别核实。",
-      "reflection": "如果一条自行车道修宽后更多人来，你会怎样区分换道和新多跑一趟？"
+      "boundary": "一座桥的车流量不足以说明整个城市新增多少趟出行，也无法单独算出扩建造成的影响。",
+      "reflection": "如果北桥的车少了，还要核对什么才能判断两个桥合起来的变化？"
     },
     "module": {
-      "intro": "What did the extra ten minutes change?",
-      "diagramTitle": "Separate the ways this road got busier",
+      "intro": "Four queues. Which trip used to be missing?",
+      "diagramTitle": "After forty minutes became twenty",
       "diagramSteps": [
-        "Arrive earlier after the lane opens",
-        "Add a Thursday trip",
-        "Notice other drivers change routes or hours",
-        "Count at the same time again",
-        "Check what else changed nearby"
+        "Extra journey",
+        "Different choices",
+        "Over time"
       ],
       "diagramStepNotes": [
-        "The immediate cost in time falls.",
-        "Lucy makes a trip she hadn’t made before.",
-        "Some of the vehicles would have made trips anyway.",
-        "The junction is busier in the same window.",
-        "The new supermarket may also affect travel."
+        "No crossing on Wednesdays before. Now a trip for ribs.",
+        "Dance class moves earlier, a neighbour switches from bus to car and colleagues return from the northern bridge.",
+        "New homes open further out. A larger area matters when comparing travel."
       ],
       "mapping": [
-        "Ten minutes saved → A lower cost in travel time.",
-        "An extra dinner visit → A new journey.",
-        "Cars counted at the lights → Traffic on one route at one time."
+        "Extra journey → No crossing on Wednesdays before. Now a trip for ribs.",
+        "Over time → New homes open further out. A larger area matters when comparing travel."
       ],
-      "boundary": "The fictional count cannot isolate widening from other changes. The short- and long-term effects, and changes across the network, require separate evidence.",
-      "reflection": "How would you tell apart people using a wider cycle path instead of another road and people making an extra trip?"
+      "boundary": "Traffic on one bridge cannot establish the change in trips across a city or isolate the effect of the expansion.",
+      "reflection": "If traffic on the northern bridge fell, what else would help compare the two bridges together?"
     },
     "collection": "field-core-fables",
-    "storyBody": "Grandad was still folding the newspaper he put under the soup container when Lucy called through the door. She was ten minutes early. The new lane by the bridge had just opened. Normally she brought dinner on Wednesday and left him to heat the rest. As she ladled the soup, he asked, “Could we have it hot tomorrow, too?”\n\nThree months later, on her Thursday dinner trip, she waited through two changes of the lights just before the bridge. Marge from the shop was ahead of her, with the turn signal on. She used to take another route to buy flowers at the market. Now she turned here too. Lucy also saw a neighbour who had usually waited until after rush hour. He’d said he was trying an earlier trip now that the bridge approach had opened up.\n\nAt a community meeting, the transport officer brought two sets of counts taken on comparable days. In the same evening window, the first week’s queues had moved faster. Three months later, more cars came through and on some days people again waited through two lights. The transport officer pointed out that the supermarket across the bridge had opened in the meantime. Lucy wrote her name, Marge’s and the neighbour’s on different parts of her notepad. Some people had changed their route or hour. She actually made an extra trip. There were other drivers they’d never asked. A queue coming back couldn’t tell them how many journeys were new.\n\nAt home she opened her calendar. She’d added Thursday dinners and now she’d arrive five minutes later than she’d first planned. When she rang Grandad, she asked him to put the ladle out.",
-    "storyBodyZh": "外公还在折垫饭盒的报纸，周雪已经从门外问汤放哪儿了。桥头新加的车道刚开，她今天早到了十分钟。平时她只在星期三来送饭，其余的留外公自己热。舀汤时外公问：“那明天也能喝热的？”\n\n过了三个月，周雪星期四送饭，在靠近桥头的路口又等了两轮灯。店里的许姨在前面打着转向灯。以前她去市场买花从另一条路走，现在也往这儿拐。周雪还在车外看见邻居的车，他先前会等过了晚高峰才回去，这周说桥开大了，试着提早一点走。\n\n社区开会那天，交通员拿出两组相同日子的路口计数。他们用同一个傍晚时段比较，开通第一周等得短，三个月后车流多了，有些日子又得等两轮灯。交通员说桥对面那家超市也是最近开的。周雪把邻居、许姨和自己的名字随手写到不同的位置。有人只是换了路线和时间，她却实际多了一趟，有些车怎么来的他们没有问过。队重新出现不等于又多出同样多的新出行。\n\n她回到家，打开才添了星期四的日程，把到门口的时间再往后挪五分钟。给外公打电话时，她叫他先把舀汤的勺找出来。",
-    "explanation": "Induced demand describes how lower travel costs can encourage additional trips. Traffic on one road can also grow when people switch routes or time of travel, or when something else changes. Lucy makes a new trip. Two other drivers change their route or hour. A count at one junction can’t tell how many new trips the whole network gained.",
-    "explanationZh": "诱发需求描述较低的出行成本可能鼓励更多的出行。眼前公路流量增长也可能由改道、错开时段或其他变化带来。周雪亲身多跑一趟，邻居和许姨改的是时间和路。要判断整个网络多了多少出行，还需核对更多路段、时段和额外变化。"
+    "storyBody": "The bridge across the bay opened a fourth lane. The first drive over from work took me twenty minutes. It used to take forty.\n\nFriday. My sister’s birthday. I was at her kitchen table before the ribs were even done.\n\n“Come for dinner every Wednesday,” she said, sliding the ribs my way.\n\nI really did start driving across for dinner every Wednesday. Before that I never even crossed on Wednesdays. I worked from home.\n\nWith the bridge so quick I switched my dance class from seven to five thirty. My neighbour used to take the bus over. Now he drove too. Several colleagues who’d gone round by the northern bridge were coming back.\n\nFurther out across the bay whole rows of new houses lit up at night.\n\nBy autumn of the second year a board at the bridge said more cars crossed each day than before. It didn’t say how many drivers had switched bridges and how many, like me, were making an extra trip for ribs. Queues in all four lanes.\n\nWednesday again. I’d hitched a ride with my neighbour for dinner. A bus shuddered to a stop on our right. The woman at the window even yawned like my sister.\n\nI rang her.\n\n“Sis, look left.”\n\nShe pressed her face to the glass and laughed. I held up two fingers like scissors.\n\nShe made a fist.\n\n“The ribs are mine,” she said.\n\nSeven minutes later we hadn’t moved. She raised her fist again.\n\nI spread my hand flat against the glass.",
+    "storyBodyZh": "过海湾那座桥开了第四条车道。头一天，我从公司过去，只开了二十分钟。往常得四十分钟。\n\n那天是星期五，我姐过生日。排骨还没炖好，我已经坐在她家饭桌边上了。\n\n“以后每个星期三都来吃吧。”她把排骨往我这边推。\n\n我真就每个星期三都开车过桥吃饭。以前星期三，我压根不过桥。那天我在家办公。\n\n桥上快了，我还把原来拖到七点才去上的舞蹈课，换到了五点半。邻居原来坐公交过桥，现在也改成自己开车了。从前绕北桥的几个同事也回来了。\n\n后来，海湾那头的新房子一排排亮起灯来。\n\n第二年秋天，桥边的牌子说每天过桥的车比从前多了。那上头没写，有几辆车算是改了道，又有几辆像我，忽然多吃了一顿排骨。四条车道，哪条都在排队。\n\n又是星期三。我搭邻居的车去吃排骨。公交车晃晃悠悠停在右边。靠窗那个人，怎么连打哈欠都像我姐？\n\n我拨了个电话。\n\n“姐，你往左看。”\n\n她贴到玻璃上，笑得张大了嘴。我隔着车窗，冲她伸出两根手指。\n\n她出了个石头。\n\n“今天的排骨归我。”她说。\n\n七分钟过去，我们都没有挪过地方。她又举起拳头。\n\n我把手掌摊开，贴在玻璃上。",
+    "explanation": "Induced demand can occur when lower travel costs, including time, encourage additional journeys. Wednesday dinner really does add a trip. A change of hour, route or travel mode also changes traffic on one bridge.",
+    "explanationZh": "诱发需求指路上花费的时间等成本下降以后，人们可能增加出行。每周三多去吃一顿排骨，确实多跑了一趟。有人只是换了时段、路线或交通方式。桥上多出来的车，得分清是怎么来的。"
   },
   {
     "id": "1041-network-topology",
@@ -30975,29 +31621,61 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1041",
     "fieldTitle": "Transport services",
     "fieldTitleZh": "运输服务",
-    "title": "When the Round Peg Comes Out",
-    "titleZh": "过不了圆点怎么办",
-    "summary": "Three toy routes can reach the library. One round clip comes out and the children discover that all three depended on the same station.",
-    "summaryZh": "三条线都能到图书馆。圆夹一拿走，孩子们发现看着各走各的三列车，都要经过同一个站。",
+    "title": "How Many Tickets Across the Bay?",
+    "titleZh": "过海湾，得买几张票",
+    "summary": "My ticket took me just far enough to join another queue.",
+    "summaryZh": "我的车票能把我送到下一支队伍后面。",
     "storyParagraphs": [
-      "The library was a few centimetres away and none of the three toy trains could reach it. Hana held the round clip from the middle of the transit map in her hand. The five clips left on the table each stood for a station. That morning the children had argued about whose train could deliver a book fastest. Now they pulled their three cords this way and that. None got through.",
-      "The round clip wasn’t the one nearest the library. Hana straightened the cords. The east and west stations already had lines to the northern one, but every route to the little stop by the library still passed through the centre. There was no connection from north straight to that stop. On another map she connected the north station directly to the stop by the library. Two children removed the central clip from this one too. From east or west they could use an old line to reach the north station, then take the new one. The trip took a little longer, but the books arrived.",
-      "A boy tried adding another stretch of track to the original map. Hana had him remove the round clip again. Both stretches still met at the missing station and the train still stopped. He took the new cord and clipped one end to the north station, the other to the small stop.",
-      "On the last run the girl who always picked the fastest train put her book on another one. She tapped the north station twice. “I’m going around this way.”"
+      "After work I always looked up at the map over the gate. As long as that big dot in the middle was lit I could change trains, get to the ward on the west side and have supper with Dad before his night shift.",
+      "That day rain got into Central. The dot went grey.",
+      "“The blue line?” I asked.",
+      "A station worker traced the blue line with a finger. All the way to Central. Yellow? Central again.",
+      "“The trains are still running in the west.” I pointed to the far side of the map.",
+      "“Yes. Over here too.”",
+      "We stood there looking at that grey dot. Trains on both sides. No way across.",
+      "A relief bus took me to the north end of the bay. I got off and joined another long queue. The next driver shook his head at my ticket.",
+      "“That one ends here.”",
+      "By the time I reached the ward Dad was grabbing a bite during the shift change. Cold supper and an apple.",
+      "“Did you have to go through customs today?”",
+      "Later the city joined up some routes round the bay. I could take a train to North and change to a bus along the shore straight into the west side. A green line appeared above the gate. One ticket all the way.",
+      "Another storm. Central went grey again. Green stayed green.",
+      "We went the long way round. I sat there with two hot dinners on my knees, watching the time. My phone buzzed.",
+      "“Still queuing for a ticket?”",
+      "The doors opened on the west side. I sent him a photo of my ticket.",
+      "“Just one?”",
+      "“Yep.”",
+      "“Keep a hand free, then. I’ve washed you two apples.”",
+      "This time Dad’s glasses steamed up as soon as I opened the food."
     ],
     "storyParagraphsZh": [
-      "图书馆就差几厘米，可三列小火车都过不去了。贺宁把交通展地图中间的圆夹捏在手里，桌上还剩五个夹子，每个都是一座站。孩子们早上还在争哪队送书最快。现在他们把三条绳拉来拉去，火车一列都到不了。",
-      "圆夹不是最靠近书馆的地方。贺宁把三个绳圈拉直，才看见东、西两站各有一根线通到北站，但到馆边小站的最后一段都要经过中央，北站没有直通那一站。她又拿出一张新的图，把北站直接连到馆边小站。两个孩子把中央的夹子再拿掉，这回能沿原来的线各自到北站，再用新线过来。多走一段，却确实送得到。",
-      "一个男孩又想照原样多架一段同色小铁轨。贺宁让他在同一张图上把中间圆夹再取一次，让他自己看会怎样。两根铁轨仍要到原夹位置，最后还是停住。他把新添的绳子一头夹在北站，另一头夹在馆边小站。",
-      "最后一轮，那个原来总挑快火车的女孩把书放到另一列车上。她手指在北边的小站点了两下。“我从这儿绕。”"
+      "下班时，我习惯抬头看看闸机上那幅图。只要中间的大圆点还亮着，我就能换一趟车，赶到西岸病房，陪在那儿值夜班的爸爸吃晚饭。",
+      "那天，雨水灌进中央站。那个圆点灰了。",
+      "“走蓝线呢？”我问。",
+      "工作人员拿手指顺着蓝线走，一直走到中央。再沿黄线走，还是中央。",
+      "“西岸的车还在开呀。”我指着图的另一头。",
+      "“是。咱们这头也开。”",
+      "我们俩隔着一个灰点站了半天。两头都有车，我过不去。",
+      "临时大巴把我送到湾北。一下车，前面又是一支长队。我掏出车票，司机摇摇头。",
+      "“这张只到这儿。”",
+      "我赶到病房时，爸爸正趁换班的空当，就着凉了的饭啃一只苹果。",
+      "“你们那儿到我这儿，今天算出国吗？”",
+      "后来城里把湾边几段路接了起来。从我这边坐火车到北站，换一班沿海湾开的公交车，能直接进西岸。闸机上方多了一条绿线。上车下车，一张票。",
+      "再有一回大雨，中央站又灰了。绿线还亮着。",
+      "车子兜了好大一个弯。我把两盒热饭搁在膝上，生怕赶不上。手机在兜里震了两下。",
+      "“还在排队买票？”",
+      "到了西岸，车门开了。我把那张票拍给他看。",
+      "“一张？”他很快回过来。",
+      "“是啊。”",
+      "“那就腾出一只手来。给你洗了俩苹果。”",
+      "这回饭盒一打开，爸爸的眼镜上就起了一层白雾。"
     ],
     "conceptName": "Transport network topology",
     "conceptNameZh": "运输网络拓扑",
     "explanationParagraphs": [
-      "A transport network’s topology describes which places connect and which routes share a node. In the model, taking away the centre interrupts three routes at once. The direct link from north to the library stop is a genuine alternative to going through the centre. Real journeys also depend on service frequency, capacity and travel time."
+      "Transport network topology concerns connections between places and the nodes routes share. Both the blue and yellow lines depend on Central. The green line links North to the west side without going through that node."
     ],
     "explanationParagraphsZh": [
-      "运输网络的拓扑说明哪些地方彼此相连，哪些路线要经过同一个节点。在模型里，中央停用切断三列车的共同下一步。北站加到馆边小站的路径才绕过中央。在真实网络，地图上连通还需考虑班次、容量与时间，不能由一根线直接推出服务稳定。"
+      "运输网络拓扑关注哪些点之间有连接，哪些路径共享同一个节点。蓝线和黄线都经过中央站，中央站停用就少了共同的换乘点。绿线把北站和西岸直接接起来，绕过了那个点。"
     ],
     "mode": "mechanism-fable",
     "status": "approved",
@@ -31008,60 +31686,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "找一条不经过圆夹的路",
-      "diagramTitle": "先去掉中间站，再看哪里还能通",
+      "intro": "两边的车都在开，怎么会过不去？",
+      "diagramTitle": "从家到西岸",
       "diagramSteps": [
-        "看三队正常送书",
-        "移去中央圆夹",
-        "沿已有连线核查共同路径",
-        "试北站到馆边的直接连接",
-        "比较一个平行但仍进中央的路线"
+        "蓝线和黄线",
+        "临时大巴",
+        "沿湾绿线"
       ],
       "diagramStepNotes": [
-        "正常时看起来各有路。",
-        "移除这个节点后都停下。",
-        "到北站有路，前往书馆却共用中央。",
-        "经新线仍能送达，但多绕一段。",
-        "独立替代路线与重复线不等效。"
+        "两条都要经过中央站。",
+        "人在湾北还要排队另买票，接上了路，时间也用掉了。",
+        "从北站换乘绕行，票也能接着用。"
       ],
       "mapping": [
-        "各色夹子 → 各个站点。",
-        "绳子 → 站点之间可通行的连接。",
-        "中央夹子 → 多条路线共用的节点。"
+        "蓝线和黄线 → 两条都要经过中央站。",
+        "沿湾绿线 → 从北站换乘绕行，票也能接着用。"
       ],
-      "boundary": "桌面只测中央不可用时，这几组起终点在图上是否连通。它不能测现实客流、承载能力或其他同时中断。",
-      "reflection": "如果两条小路最后都在同一个门口汇合，那扇门关了，你会怎样确认所谓的第二条路能否出去？"
+      "boundary": "图上连得通，还要看班次、运行时间、余量和票务安排。这个例子只看了中央站这一处中断。",
+      "reflection": "如果绿线也得进中央站换车，那天它还能帮上同样的忙吗？"
     },
     "module": {
-      "intro": "Can a train get around the round clip?",
-      "diagramTitle": "Remove the centre and trace the routes",
+      "intro": "How could both sides have trains running yet no through journey?",
+      "diagramTitle": "Across the bay",
       "diagramSteps": [
-        "Run the trains on the normal map",
-        "Remove the central clip",
-        "Trace where the routes were shared",
-        "Test the direct connection from north",
-        "Compare a second track into the same centre"
+        "Blue and yellow",
+        "Relief buses",
+        "Green line"
       ],
       "diagramStepNotes": [
-        "At first all three can deliver a book.",
-        "They all stop when that node goes.",
-        "Existing lines can reach north, but not the library after the outage.",
-        "A different connection restores that route, with a longer trip.",
-        "A duplicate into the same station does not bypass it."
+        "Both require a change at Central.",
+        "Another queue for another ticket at the north end costs time even when a route exists.",
+        "A change at North bypasses Central and the same ticket works throughout."
       ],
       "mapping": [
-        "Clips → Stations.",
-        "Cords → Links between them.",
-        "The round clip → A common node on several paths."
+        "Blue and yellow → Both require a change at Central.",
+        "Green line → A change at North bypasses Central and the same ticket works throughout."
       ],
-      "boundary": "The demonstration checks whether certain routes still connect after one closure. It does not measure real demand, travel time or multiple disruptions.",
-      "reflection": "If two paths lead to one gate, how would you check whether either one is a usable alternative when that gate closes?"
+      "boundary": "A line on a map cannot establish frequency, journey time, spare capacity or ticket arrangements. This example considers a disruption at one station.",
+      "reflection": "If the green route also required a change at Central, would it have helped in the same way?"
     },
     "collection": "field-core-fables",
-    "storyBody": "The library was a few centimetres away and none of the three toy trains could reach it. Hana held the round clip from the middle of the transit map in her hand. The five clips left on the table each stood for a station. That morning the children had argued about whose train could deliver a book fastest. Now they pulled their three cords this way and that. None got through.\n\nThe round clip wasn’t the one nearest the library. Hana straightened the cords. The east and west stations already had lines to the northern one, but every route to the little stop by the library still passed through the centre. There was no connection from north straight to that stop. On another map she connected the north station directly to the stop by the library. Two children removed the central clip from this one too. From east or west they could use an old line to reach the north station, then take the new one. The trip took a little longer, but the books arrived.\n\nA boy tried adding another stretch of track to the original map. Hana had him remove the round clip again. Both stretches still met at the missing station and the train still stopped. He took the new cord and clipped one end to the north station, the other to the small stop.\n\nOn the last run the girl who always picked the fastest train put her book on another one. She tapped the north station twice. “I’m going around this way.”",
-    "storyBodyZh": "图书馆就差几厘米，可三列小火车都过不去了。贺宁把交通展地图中间的圆夹捏在手里，桌上还剩五个夹子，每个都是一座站。孩子们早上还在争哪队送书最快。现在他们把三条绳拉来拉去，火车一列都到不了。\n\n圆夹不是最靠近书馆的地方。贺宁把三个绳圈拉直，才看见东、西两站各有一根线通到北站，但到馆边小站的最后一段都要经过中央，北站没有直通那一站。她又拿出一张新的图，把北站直接连到馆边小站。两个孩子把中央的夹子再拿掉，这回能沿原来的线各自到北站，再用新线过来。多走一段，却确实送得到。\n\n一个男孩又想照原样多架一段同色小铁轨。贺宁让他在同一张图上把中间圆夹再取一次，让他自己看会怎样。两根铁轨仍要到原夹位置，最后还是停住。他把新添的绳子一头夹在北站，另一头夹在馆边小站。\n\n最后一轮，那个原来总挑快火车的女孩把书放到另一列车上。她手指在北边的小站点了两下。“我从这儿绕。”",
-    "explanation": "A transport network’s topology describes which places connect and which routes share a node. In the model, taking away the centre interrupts three routes at once. The direct link from north to the library stop is a genuine alternative to going through the centre. Real journeys also depend on service frequency, capacity and travel time.",
-    "explanationZh": "运输网络的拓扑说明哪些地方彼此相连，哪些路线要经过同一个节点。在模型里，中央停用切断三列车的共同下一步。北站加到馆边小站的路径才绕过中央。在真实网络，地图上连通还需考虑班次、容量与时间，不能由一根线直接推出服务稳定。"
+    "storyBody": "After work I always looked up at the map over the gate. As long as that big dot in the middle was lit I could change trains, get to the ward on the west side and have supper with Dad before his night shift.\n\nThat day rain got into Central. The dot went grey.\n\n“The blue line?” I asked.\n\nA station worker traced the blue line with a finger. All the way to Central. Yellow? Central again.\n\n“The trains are still running in the west.” I pointed to the far side of the map.\n\n“Yes. Over here too.”\n\nWe stood there looking at that grey dot. Trains on both sides. No way across.\n\nA relief bus took me to the north end of the bay. I got off and joined another long queue. The next driver shook his head at my ticket.\n\n“That one ends here.”\n\nBy the time I reached the ward Dad was grabbing a bite during the shift change. Cold supper and an apple.\n\n“Did you have to go through customs today?”\n\nLater the city joined up some routes round the bay. I could take a train to North and change to a bus along the shore straight into the west side. A green line appeared above the gate. One ticket all the way.\n\nAnother storm. Central went grey again. Green stayed green.\n\nWe went the long way round. I sat there with two hot dinners on my knees, watching the time. My phone buzzed.\n\n“Still queuing for a ticket?”\n\nThe doors opened on the west side. I sent him a photo of my ticket.\n\n“Just one?”\n\n“Yep.”\n\n“Keep a hand free, then. I’ve washed you two apples.”\n\nThis time Dad’s glasses steamed up as soon as I opened the food.",
+    "storyBodyZh": "下班时，我习惯抬头看看闸机上那幅图。只要中间的大圆点还亮着，我就能换一趟车，赶到西岸病房，陪在那儿值夜班的爸爸吃晚饭。\n\n那天，雨水灌进中央站。那个圆点灰了。\n\n“走蓝线呢？”我问。\n\n工作人员拿手指顺着蓝线走，一直走到中央。再沿黄线走，还是中央。\n\n“西岸的车还在开呀。”我指着图的另一头。\n\n“是。咱们这头也开。”\n\n我们俩隔着一个灰点站了半天。两头都有车，我过不去。\n\n临时大巴把我送到湾北。一下车，前面又是一支长队。我掏出车票，司机摇摇头。\n\n“这张只到这儿。”\n\n我赶到病房时，爸爸正趁换班的空当，就着凉了的饭啃一只苹果。\n\n“你们那儿到我这儿，今天算出国吗？”\n\n后来城里把湾边几段路接了起来。从我这边坐火车到北站，换一班沿海湾开的公交车，能直接进西岸。闸机上方多了一条绿线。上车下车，一张票。\n\n再有一回大雨，中央站又灰了。绿线还亮着。\n\n车子兜了好大一个弯。我把两盒热饭搁在膝上，生怕赶不上。手机在兜里震了两下。\n\n“还在排队买票？”\n\n到了西岸，车门开了。我把那张票拍给他看。\n\n“一张？”他很快回过来。\n\n“是啊。”\n\n“那就腾出一只手来。给你洗了俩苹果。”\n\n这回饭盒一打开，爸爸的眼镜上就起了一层白雾。",
+    "explanation": "Transport network topology concerns connections between places and the nodes routes share. Both the blue and yellow lines depend on Central. The green line links North to the west side without going through that node.",
+    "explanationZh": "运输网络拓扑关注哪些点之间有连接，哪些路径共享同一个节点。蓝线和黄线都经过中央站，中央站停用就少了共同的换乘点。绿线把北站和西岸直接接起来，绕过了那个点。"
   },
   {
     "id": "1041-last-mile-integration",
@@ -31070,29 +31738,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "fieldCode": "1041",
     "fieldTitle": "Transport services",
     "fieldTitleZh": "运输服务",
-    "title": "How Long After the Train?",
-    "titleZh": "下车以后还有多久",
-    "summary": "Alice sends the orchestra a screenshot of her train arrival. The teacher asks whether that means the station or the rehearsal room.",
-    "summaryZh": "许佳把火车到站时间截图发给乐团，排练老师却问她答应的是到站还是到教室。",
+    "title": "The Platform or the Room?",
+    "titleZh": "你说的是站台，还是排练室",
+    "summary": "I sent our conductor my arrival time. When she turned the key, two music stands and I were still across the river.",
+    "summaryZh": "我给团长发了个到达时间。她把钥匙插进门锁的时候，我和两副谱架还在河的这头。",
     "storyParagraphs": [
-      "“Thirty minutes.” Alice sent the rehearsal group a screenshot of the train’s arrival time. Two borrowed music stands were wedged by her feet. She promised she’d be there before they opened up. The teacher with the key asked, “To the station or to the room?”",
-      "Across the street from the station, Alice saw the school shuttle pull away. The next one was in forty-five minutes. A riverside walk looked quicker, but part of it was a flight of steps. Alice had two stands clipped together and had already had to put them down to open the heavy door at the station. Water dripped from the awning. She checked the address again.",
-      "Before the following week’s rehearsal, the organiser asked Alice which train she planned to take. Alice had come out on the east side, while the shuttle picked people up on the west. The organiser checked both sides, then put the route from the west exit to the shuttle on the hall’s page and marked the sloping walking route separately from the steps. They also pushed rehearsal back ten minutes to allow time for that connection.",
-      "On rehearsal day Alice followed the note from the west exit and caught the shuttle. The organiser was turning the key as the bus pulled up beside the rehearsal room. Alice passed over the stands and replied to her own screenshot. “This time, the room.”"
+      "“6.12. I’ll be there when you unlock the door.”",
+      "I had two borrowed music stands wedged between my knees on the train. I freed one hand to send the time to our conductor.",
+      "“The platform or the room?” she wrote back.",
+      "I laughed. Picky.",
+      "At 6.12 the train pulled in, right on time. I hugged the stands to my chest and followed the crowd out of the east exit. Across the river a little window above the rehearsal room was already lit.",
+      "Outside the station I couldn’t find so much as a bus stop.",
+      "By the time I got round to the west exit the shuttle was showing me two red tail lights.",
+      "I walked. The riverside steps shone with rain. At the top a heavy door opened outwards. I was holding it with my elbow when one of the stands sprang open.",
+      "A hand reached out and caught it. The conductor still had her keys in the other hand. The clock inside said 6.42. Rehearsal had started twelve minutes ago.",
+      "“The platform,” I panted. “That’s where I was at 6.12.”",
+      "Next week her map had a circle round the west exit. From the shuttle stop it showed a slope round the steps. She moved rehearsal back ten minutes.",
+      "Off the train at 6.12 again. Outside the west exit I caught the bus.",
+      "I walked up the slope and there she was at the door. 6.38. Half a turn of the key. I passed the stands across the sill.",
+      "I scrolled back to her question from last week.",
+      "Two words this time.",
+      "“The room.”"
     ],
     "storyParagraphsZh": [
-      "“三十分钟。”许佳把火车到站时间截给排练的人看，两只借来的谱架已经挤在脚边。她答应赶在开门前到。负责开门的老师问：“你到的是火车站，还是教室？”",
-      "下车过街以后，她才看见傍晚去学校的接驳车刚走。下一班四十五分钟后。地图上沿河走比等车快，前面却有一段台阶。她手里两只谱架夹在一起，放到地上才能抬车站那扇重门。雨从屋沿滴下来，她重新看了看会场地址。",
-      "为下周的排练，负责人先问她打算坐哪一班火车，再核对接驳车停在车站哪一侧。许佳上次从东出口出来，还得绕回西侧才能到接驳站。负责人问过以后，在会场网站上写明西出口到接驳车的路线，另标出步行时有坡的一段和有台阶的一段。接下来的排练晚十分钟开，给走这条接驳路线的人留时间。",
-      "排练那天，许佳照指示从西出口走，赶上靠那边的车。车停到教室旁时，负责人正转钥匙。许佳把谱架递过去，重新点开那条截图，在下面写了一句：“这回是教室。”"
+      "“六点十二。你一开门，我准到。”",
+      "火车上，两副借来的谱架夹在我膝盖中间。我腾出一只手，把时间发给了团长。",
+      "她回了句：“站台，还是排练室？”",
+      "我还笑她抠字眼儿。",
+      "六点十二分，火车一分不差地进了站。我抱着谱架，跟着前面的人一路走到东门。河对岸，排练室楼上的小窗已经亮了。",
+      "站外头，连公交站牌都没有。",
+      "等我绕到西门，接驳车刚好把两盏红尾灯留给我。",
+      "我决定走过去。河边的台阶叫雨淋得亮晶晶的。上完台阶还有一扇往外拉的重门。我拿胳膊肘撑着门，手里一副谱架散了开来。",
+      "门里伸出一只手，替我接住了。团长还握着那串钥匙。门里的钟指着六点四十二，排练已经开始了十二分钟。",
+      "“六点十二，我到的是站台。”我喘着气说。",
+      "第二个星期，团长发来的小地图上，西门被圈了起来。从接驳车下车的地方，还多了一条绕开台阶的斜坡。她把排练往后挪了十分钟。",
+      "还是六点十二分下火车。这回，我赶上了西门外的接驳车。",
+      "下了车，顺着斜坡走上去，她正等在门口。六点三十八。钥匙转了半圈。门开了，我把两副谱架从门槛上递过去。",
+      "翻到上个星期，团长那句问话还在。",
+      "这次，我回了三个字。",
+      "“排练室。”"
     ],
     "conceptName": "Last-mile and intermodal integration",
     "conceptNameZh": "最后一公里与多式联运",
     "explanationParagraphs": [
-      "Intermodal integration joins the start, the main ride, transfers and the final leg into one trip. Time on a train doesn’t include finding the right exit, waiting for another service or reaching the actual destination. Information, timings and usable routes need to fit together."
+      "Multimodal transport links the train, shuttle and walking legs of the trip. The last mile is the final stretch to the destination, whatever its exact length. Both trains arrived at 6.12. Getting the stands through the door took longer."
     ],
     "explanationParagraphsZh": [
-      "多式联运把起点、主程、换乘和最后一段放在同一次出行里。火车在途时间没有包含找出口、等接驳或从下车点进会场。要让人用得上，信息、车次和实际可走的路要接得上。"
+      "多式联运要把火车、接驳车和步行的各段接起来看。最后一公里指接近目的地的那一段，并不一定刚好一公里。列车两次都是六点十二分到，进排练室的时间却要另算。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -31103,59 +31795,49 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "火车到站不是排练教室",
-      "diagramTitle": "算整段路，核每一处能否接上",
+      "intro": "团长为什么问的是两个地方？",
+      "diagramTitle": "从站台到谱架过门",
       "diagramSteps": [
-        "先看三十分钟的火车",
-        "发现换乘错过",
-        "查东西出口与停靠点",
-        "公布步行和接驳方案",
-        "按实际到教室时间复试"
+        "头一周",
+        "下一周",
+        "排练时间"
       ],
       "diagramStepNotes": [
-        "车辆行驶时间只覆盖主程。",
-        "等下一班也算整段时间。",
-        "从东边出来需要额外绕路。",
-        "把有坡和有台阶的路线写清。",
-        "开门安排留了连接时间。"
+        "走错出口，错过车。六点四十二到门口，比六点半晚十二分钟。",
+        "西门赶上车，下车走斜坡。六点三十八到门口。",
+        "往后挪十分钟变成六点四十，到门口还剩两分钟。"
       ],
       "mapping": [
-        "火车到站时间 → 主程时刻。",
-        "等车、找出口和走路 → 接近目的地的环节。",
-        "教室开门 → 旅程实际用途能够开始。"
+        "头一周 → 走错出口，错过车。六点四十二到门口，比六点半晚十二分钟。",
+        "排练时间 → 往后挪十分钟变成六点四十，到门口还剩两分钟。"
       ],
-      "boundary": "场景核对的是一条路、一个时段与两件随身物。其他人的行动需求与车况要单独检查。",
-      "reflection": "如果朋友说坐地铁只要二十分钟，你要记哪些时间来判断多久能到他的门口？"
+      "boundary": "这两次既换了路线又改了排练时间。不能保证带别的乐器、换个班次或错过接驳还能赶上。",
+      "reflection": "想知道再错过一班车会怎样，你还要找哪两个时刻？"
     },
     "module": {
-      "intro": "Getting to the room",
-      "diagramTitle": "Check the trip beyond the main ride",
+      "intro": "Why did the conductor ask about two places?",
+      "diagramTitle": "From the platform to the threshold",
       "diagramSteps": [
-        "See the thirty-minute train journey",
-        "Miss the shuttle",
-        "Check both exits and its stop",
-        "Explain the available routes",
-        "Compare the actual room arrival"
+        "First week",
+        "Next week",
+        "Rehearsal time"
       ],
       "diagramStepNotes": [
-        "On-board time describes one part of the trip.",
-        "Waiting counts in total travel time.",
-        "Leaving through the east exit means going back around.",
-        "Show the sloping route separately from the steps.",
-        "Allow time to make the connection before rehearsal."
+        "Wrong exit, missed shuttle. Arrival at 6.42, twelve minutes after the 6.30 start.",
+        "West exit, shuttle and slope. Arrival at the door at 6.38.",
+        "Ten minutes later means a 6.40 start. Two minutes to spare at the door."
       ],
       "mapping": [
-        "The train’s arrival time → Timing of the main ride.",
-        "Waiting, exits and walking → Connections and the last part.",
-        "The unlocked rehearsal room → The activity the travel serves."
+        "First week → Wrong exit, missed shuttle. Arrival at 6.42, twelve minutes after the 6.30 start.",
+        "Rehearsal time → Ten minutes later means a 6.40 start. Two minutes to spare at the door."
       ],
-      "boundary": "This story checks one route, time and set of carried items. Other people, travel conditions and trips require their own checks.",
-      "reflection": "If a friend says it takes twenty minutes by metro, what other times would you record to know when you can actually be at their door?"
+      "boundary": "The route and the rehearsal time both changed. Another instrument, a different service or a missed shuttle could change the result.",
+      "reflection": "Which times would you look up to see what happens if the next shuttle is missed?"
     },
     "collection": "field-core-fables",
-    "storyBody": "“Thirty minutes.” Alice sent the rehearsal group a screenshot of the train’s arrival time. Two borrowed music stands were wedged by her feet. She promised she’d be there before they opened up. The teacher with the key asked, “To the station or to the room?”\n\nAcross the street from the station, Alice saw the school shuttle pull away. The next one was in forty-five minutes. A riverside walk looked quicker, but part of it was a flight of steps. Alice had two stands clipped together and had already had to put them down to open the heavy door at the station. Water dripped from the awning. She checked the address again.\n\nBefore the following week’s rehearsal, the organiser asked Alice which train she planned to take. Alice had come out on the east side, while the shuttle picked people up on the west. The organiser checked both sides, then put the route from the west exit to the shuttle on the hall’s page and marked the sloping walking route separately from the steps. They also pushed rehearsal back ten minutes to allow time for that connection.\n\nOn rehearsal day Alice followed the note from the west exit and caught the shuttle. The organiser was turning the key as the bus pulled up beside the rehearsal room. Alice passed over the stands and replied to her own screenshot. “This time, the room.”",
-    "storyBodyZh": "“三十分钟。”许佳把火车到站时间截给排练的人看，两只借来的谱架已经挤在脚边。她答应赶在开门前到。负责开门的老师问：“你到的是火车站，还是教室？”\n\n下车过街以后，她才看见傍晚去学校的接驳车刚走。下一班四十五分钟后。地图上沿河走比等车快，前面却有一段台阶。她手里两只谱架夹在一起，放到地上才能抬车站那扇重门。雨从屋沿滴下来，她重新看了看会场地址。\n\n为下周的排练，负责人先问她打算坐哪一班火车，再核对接驳车停在车站哪一侧。许佳上次从东出口出来，还得绕回西侧才能到接驳站。负责人问过以后，在会场网站上写明西出口到接驳车的路线，另标出步行时有坡的一段和有台阶的一段。接下来的排练晚十分钟开，给走这条接驳路线的人留时间。\n\n排练那天，许佳照指示从西出口走，赶上靠那边的车。车停到教室旁时，负责人正转钥匙。许佳把谱架递过去，重新点开那条截图，在下面写了一句：“这回是教室。”",
-    "explanation": "Intermodal integration joins the start, the main ride, transfers and the final leg into one trip. Time on a train doesn’t include finding the right exit, waiting for another service or reaching the actual destination. Information, timings and usable routes need to fit together.",
-    "explanationZh": "多式联运把起点、主程、换乘和最后一段放在同一次出行里。火车在途时间没有包含找出口、等接驳或从下车点进会场。要让人用得上，信息、车次和实际可走的路要接得上。"
+    "storyBody": "“6.12. I’ll be there when you unlock the door.”\n\nI had two borrowed music stands wedged between my knees on the train. I freed one hand to send the time to our conductor.\n\n“The platform or the room?” she wrote back.\n\nI laughed. Picky.\n\nAt 6.12 the train pulled in, right on time. I hugged the stands to my chest and followed the crowd out of the east exit. Across the river a little window above the rehearsal room was already lit.\n\nOutside the station I couldn’t find so much as a bus stop.\n\nBy the time I got round to the west exit the shuttle was showing me two red tail lights.\n\nI walked. The riverside steps shone with rain. At the top a heavy door opened outwards. I was holding it with my elbow when one of the stands sprang open.\n\nA hand reached out and caught it. The conductor still had her keys in the other hand. The clock inside said 6.42. Rehearsal had started twelve minutes ago.\n\n“The platform,” I panted. “That’s where I was at 6.12.”\n\nNext week her map had a circle round the west exit. From the shuttle stop it showed a slope round the steps. She moved rehearsal back ten minutes.\n\nOff the train at 6.12 again. Outside the west exit I caught the bus.\n\nI walked up the slope and there she was at the door. 6.38. Half a turn of the key. I passed the stands across the sill.\n\nI scrolled back to her question from last week.\n\nTwo words this time.\n\n“The room.”",
+    "storyBodyZh": "“六点十二。你一开门，我准到。”\n\n火车上，两副借来的谱架夹在我膝盖中间。我腾出一只手，把时间发给了团长。\n\n她回了句：“站台，还是排练室？”\n\n我还笑她抠字眼儿。\n\n六点十二分，火车一分不差地进了站。我抱着谱架，跟着前面的人一路走到东门。河对岸，排练室楼上的小窗已经亮了。\n\n站外头，连公交站牌都没有。\n\n等我绕到西门，接驳车刚好把两盏红尾灯留给我。\n\n我决定走过去。河边的台阶叫雨淋得亮晶晶的。上完台阶还有一扇往外拉的重门。我拿胳膊肘撑着门，手里一副谱架散了开来。\n\n门里伸出一只手，替我接住了。团长还握着那串钥匙。门里的钟指着六点四十二，排练已经开始了十二分钟。\n\n“六点十二，我到的是站台。”我喘着气说。\n\n第二个星期，团长发来的小地图上，西门被圈了起来。从接驳车下车的地方，还多了一条绕开台阶的斜坡。她把排练往后挪了十分钟。\n\n还是六点十二分下火车。这回，我赶上了西门外的接驳车。\n\n下了车，顺着斜坡走上去，她正等在门口。六点三十八。钥匙转了半圈。门开了，我把两副谱架从门槛上递过去。\n\n翻到上个星期，团长那句问话还在。\n\n这次，我回了三个字。\n\n“排练室。”",
+    "explanation": "Multimodal transport links the train, shuttle and walking legs of the trip. The last mile is the final stretch to the destination, whatever its exact length. Both trains arrived at 6.12. Getting the stands through the door took longer.",
+    "explanationZh": "多式联运要把火车、接驳车和步行的各段接起来看。最后一公里指接近目的地的那一段，并不一定刚好一公里。列车两次都是六点十二分到，进排练室的时间却要另算。"
   }
 ];

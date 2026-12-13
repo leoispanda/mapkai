@@ -1310,43 +1310,47 @@
       "fieldTitle": "Environmental sciences",
       "fieldTitleZh": "环境科学",
       "mode": "lens-fable",
-      "titleZh": "雨水到了门口",
-      "summaryZh": "一场雨让林芸看见了那块要填平的花地正在做什么。",
+      "titleZh": "借我支粉笔，再借我只鞋",
+      "summaryZh": "爸爸来学校接我的时候，顺手跟老师借了支粉笔。他打算用它把我家果园里最长的一排花划掉。",
       "storyParagraphsZh": [
-        "“等一下，纸箱提起来。”林芸接住车上最后一箱绘本。图书馆门前有一道水，正从卸货车开过的那片砖上往下跑。林芸以为它会漫到门边，就把箱子抬高了些。水快到门前时，却顺着一道缺口拐进了花地。",
-        "这就是下周要填平的花地。每逢捐书日，推车都要从外面绕过去，两箱书叠高了，转弯还得有人扶一下。铺平了就能直着走。林芸已经在图纸上签过字。",
-        "她把绘本送进去，又回来看。细草之间积了一洼水，没再往门口走。等她拆完三箱书出来，土边的水印还在，水已经退到草根下面。她想起去年铺过砖的另一个入口。那边的雨水一直跨过台阶下的便道，没地方拐。管理员一会儿要去拖那道脚印，又叫她留几张擦鞋的纸。",
-        "第二天施工的人来量地方，林芸请他推一次满车。他沿墙推车试了试。墙边够宽，推车到了门前只得慢一点转弯。他俩让图纸上的新路贴着墙走，在门前接上原来的砖路。低处的花地和进水的缺口都能留着。下次捐书依然得多拐一回，林芸答应去外面接车。",
-        "再遇到下雨，林芸扶着纸箱陪车拐进来。一名来还书的孩子撑着伞从旁边过，停在门前把伞收拢。一缕水从他的鞋尖前跑过，又栽进了草里。"
+        "爸爸刚买了辆拖车，苹果一箱一箱往上摞，一趟能顶从前两趟。可一到果园门口，车头拐过去了，后轮还在树篱底下打转。",
+        "他在篱笆边的石板上画了条长长的粉笔线。“等这排篱笆清了，咱们就能拐进来了。”",
+        "树篱开着一串串白花。我蹲在旁边看一只蜜蜂，它从篱笆上飞起来，一头扎进了苹果花。",
+        "“这些花都清了，明年谁给你结苹果？”",
+        "爸爸笑了：“你知道它住在这儿？”",
+        "我还真不知道。",
+        "我去找姑姑。去年春天，她带果园班的小朋友做了个小试验。两组苹果花开得差不多，朵数一样，全套着袋子。她备了两把软刷子，一把带着合适的花粉，另一把是干净的。每组用一把，打开袋口，每朵轻轻碰一下，再套回去。",
+        "姑姑带我去看记录。花粉那组，有更多花底下鼓起了小苹果。我问姑姑：“你知道那些蜜蜂打哪儿来的吗？”",
+        "她也不知道。",
+        "我回去找爸爸借粉笔。爸爸摊开图纸，把拖车拐弯时轮子得走的那条弧线也画上去。量来量去，真要挪开的，只有门边那一小截。",
+        "我拿鞋底去蹭爸爸那条长线。蹭到一半，脚都酸了。“爸，再借我只鞋。”",
+        "爸爸把大皮鞋往地上一踩。我俩一人擦一头，最后重新画了道短的。",
+        "等门边那几株挪到果园另一头，爸爸把空拖车开进来。轮子过了小豁口。他熄了火，剩下的那截长篱笆还在嗡嗡响。"
       ],
       "overallZh": "一场雨让林芸看见了那块要填平的花地正在做什么。",
       "conceptNameZh": "生态系统服务",
       "explanationParagraphsZh": [
-        "生态系统服务是人从自然过程获得的好处。故事里，车道来水能通过缺口流入低处。花地先让一部分水停下来，土壤再让水慢慢下渗，门前少了一股横过便道的水。林芸看见的不只是草和花，也有一项让来还书的人受益的雨水调节服务。"
+        "生态系统服务是人从自然过程中获得的好处。访花昆虫可能在花间传递合适的花粉，帮助果树结实，果农也能从中受益。"
       ],
       "moduleZh": {
-        "intro": "从一缕雨水走的路，看一块花地怎样帮到进出图书馆的人。",
-        "diagramTitle": "顺着门前的水往下看",
+        "intro": "为什么挪树篱以前多量了一回？",
+        "diagramTitle": "拖车经过果园",
         "diagramSteps": [
-          "看雨从哪里来",
-          "看水在哪儿转弯",
-          "看花地让水停了多久",
-          "问谁从中受益",
-          "把作用和代价一起考虑"
+          "看花",
+          "看记录",
+          "留空间"
         ],
         "diagramStepNotes": [
-          "水沿着车停过的铺面流向图书馆门口。",
-          "来水经过缺口流进下凹的花地。",
-          "水暂时积在草茎间，随后渗入土里。",
-          "还书的人经过的门前少了一股横过通道的水。",
-          "保留低处和进水口，搬书小车仍要绕一次。"
+          "有蜜蜂从树篱飞到苹果花上。",
+          "相似的花同样处理，得到合适花粉的那组有更多花开始结果。",
+          "重新量过转弯范围，留住大部分开花的树篱。"
         ],
         "mapping": [
-          "水印低下去 → 花地临时留水、土壤允许下渗。",
-          "孩子在门前收伞 → 这项调节有具体使用者。"
+          "看花 → 有蜜蜂从树篱飞到苹果花上。",
+          "留空间 → 重新量过转弯范围，留住大部分开花的树篱。"
         ],
-        "boundary": "一次下雨只能看清部分水走了哪条路。蓄水多少、强降雨会不会溢出来，还要看斜度、入流、地面和土壤状况。生态系统服务也无需都换算成钱。",
-        "reflection": "车站要把一排树换成更多单车位。你会去哪儿、在什么时候观察，才能说明哪些人会失去什么？"
+        "boundary": "试验显示花粉可能带来的好处，没查明蜜蜂在哪里安家，也没测到这排树篱对收成的贡献。",
+        "reflection": "若想了解树篱与访花昆虫的关系，明年可以补哪些观察？"
       },
       "referencesZh": [
         {
@@ -1362,43 +1366,47 @@
           "use": "支持通过授粉实验、距离和收益估算来研究森林与作物授粉服务的比较思路；原研究咖啡中的具体数值不移植到本篇虚构果园。"
         }
       ],
-      "title": "The Rain at the Library Door",
-      "summary": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing.",
+      "title": "Can I Borrow Your Chalk? And a Shoe?",
+      "summary": "When Dad picked me up at school he borrowed a piece of chalk from my teacher. He was about to cross out the longest row of flowers in our orchard.",
       "storyParagraphs": [
-        "“Wait. Lift the box.” Gail caught the last carton of picture books as it came off the van. A ribbon of water was running down the paving where the van had pulled in. She raised the box a little higher, expecting the water to spread across the entrance. Just before the door, it turned through a gap and into the flower bed.",
-        "This was the bed due to be filled in next week. On book donation days, the cart had to go around it. Stack two cartons high and somebody had to steady the load at the bend. Paving the bed would give them a straight run. Gail had already signed the plan.",
-        "She brought the books inside and went back to look. A shallow pool had gathered among the grass stems, short of the door. By the time she’d unpacked three boxes, the water had sunk below the grass, leaving a mark along the edge of the soil. She thought of the other entrance, paved the year before. There, rainwater ran right across the path at the foot of the steps. The caretaker was due to mop away the wet footprints and asked her to leave out a few more paper towels.",
-        "The next morning the contractor came to measure up. Gail asked him to try a full cart. There was enough room along the wall, though he had to slow down at the turn. They redrew the new path along the wall to join the existing paving at the door. The low bed and the gap where the water came in could stay. Gail offered to meet the van next time and help with the turn.",
-        "The next time it rained, Gail steadied the cartons as the cart came round. A child returning books walked by under an umbrella and paused at the door to fold it. In front of his shoes, a thin stream ran past and dipped into the grass."
+        "Dad’s new trailer could carry twice as many boxes of apples as the old one. But at the orchard gate the front got around the corner and the back wheel caught in the hedge.",
+        "Dad drew a long chalk line on the paving beside it. “Clear this row and we can make the turn.”",
+        "The hedge was full of white flowers. I crouched to watch a bee rise out of it and dive straight into an apple blossom.",
+        "“Get rid of these flowers and who’s going to help you grow apples next year?”",
+        "Dad grinned. “Do you know if it lives here?”",
+        "Actually, I didn’t.",
+        "I went to find my aunt. Last spring she’d helped the orchard class try something. Two sets of similar apple blossoms under bags, the same number in each. Two soft brushes, one carrying suitable pollen and one clean. One brush per group. She’d opened the bags, touched each flower lightly and put the bags back.",
+        "She showed me the records. More flowers in the pollen group had started swelling into little apples. “Do you know where the bees come from?” I asked.",
+        "She didn’t either.",
+        "I went back for Dad’s chalk. He spread out the plan and drew the curve the wheels needed to follow. We measured twice. Only a short stretch of hedge by the gate was in the way.",
+        "I started rubbing out the chalk line with my shoe. Halfway along, my foot ached. “Dad, can I borrow a shoe too?”",
+        "Down came his big boot. We rubbed from opposite ends and drew a much shorter line.",
+        "Once those few bushes were moved to the far end of the orchard, Dad drove the empty trailer in. The wheel cleared the gap. He switched off the engine. The rest of the hedge kept humming."
       ],
       "overall": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing.",
       "conceptName": "Ecosystem services",
       "explanationParagraphs": [
-        "Ecosystem services are benefits people receive from ecological processes. In the story, runoff can reach the low bed through an opening. The bed holds some of it long enough to soak into the soil, so less of that flow crosses the path to the door. People returning books benefit from the way the soil and plants help manage stormwater."
+        "Ecosystem services are benefits people receive from natural processes. Visiting insects can carry suitable pollen between flowers, helping fruit set and benefiting growers."
       ],
       "module": {
-        "intro": "Follow a ribbon of rainwater to see how a planted hollow helps people use the library entrance.",
-        "diagramTitle": "Follow the water to the door",
+        "intro": "Why measure again before moving the hedge?",
+        "diagramTitle": "A trailer in the orchard",
         "diagramSteps": [
-          "Find where the flow starts",
-          "Watch where it turns",
-          "See what happens in the bed",
-          "Identify who benefits",
-          "Weigh the benefit and the trade-off"
+          "Watch",
+          "Compare",
+          "Make room"
         ],
         "diagramStepNotes": [
-          "Water runs down the hard paving where the van pulled in.",
-          "The water reaches the planted hollow through an opening.",
-          "Water collects among the stems and gradually soaks into the soil.",
-          "A flow that might cross the path is diverted before people reach the door.",
-          "Keeping the hollow and its inlet means the book cart still has to turn."
+          "A bee moves from hedge flowers to an apple blossom.",
+          "With similar flowers treated alike, more started fruit in the group that received suitable pollen.",
+          "Measuring the turn again leaves most of the flowering hedge in place."
         ],
         "mapping": [
-          "The falling water mark gives a clue that the bed holds water temporarily and lets it infiltrate.",
-          "The child folding an umbrella at the door makes the beneficiary visible."
+          "Watch → A bee moves from hedge flowers to an apple blossom.",
+          "Make room → Measuring the turn again leaves most of the flowering hedge in place."
         ],
-        "boundary": "One rainstorm shows where part of the runoff went. The slope, inlet, surface and soil condition affect how much a bed can hold and when it overflows. A benefit can matter without being given a price.",
-        "reflection": "A station wants to replace a row of trees with more bike parking. Where and when would you observe the site to find out who might lose a benefit, and what benefit it is?"
+        "boundary": "The trial shows a possible benefit of pollen. It cannot locate the bees’ nests or measure this hedge’s contribution to the harvest.",
+        "reflection": "What could you observe next year to learn more about the hedge and flower visitors?"
       },
       "references": [
         {
@@ -1437,43 +1445,46 @@
       "fieldTitle": "Environmental sciences",
       "fieldTitleZh": "环境科学",
       "mode": "concept-fable",
-      "titleZh": "最后一桶还差一截",
-      "summaryZh": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？",
+      "titleZh": "水声停得正好",
+      "summaryZh": "隔壁秦姨下班晚。我在菜地里不看表，光听她打水，就知道差不多该收工了。",
       "storyParagraphsZh": [
-        "秦姨把桶往龙头底下送，里面只响了一声。她又拧了两圈，什么也没有。陈默刚浇完正结瓜的那一畦，壶里还剩一点。他把壶递过去。秦姨掂了掂：“我新栽的那排还得再找点水。”",
-        "菜园六户共用一个雨水箱。连着几天没下雨，约好的送水车每天往箱里补六十升。以前一户八升就够。热起来以后，陈默每次都多打四升。他到得早，水箱开盖时总还有水，便以为其他人够用。秦姨今天出门晚，到了才知道一点也没留住。",
-        "第二天吃午饭，有人在水箱旁把大家这几天写的数念出来。水箱见底前的几天，六户每天各取十二升，一天就是七十二。送进来的只有六十。陈默想起前几天水箱上那条湿印，难怪每天都低一点。他那几棵最怕晒的菜喝到了水，晚上有没有水留给秦姨，却得看大家一共取走了多少。",
-        "他们约好试一周。一户一天先取九升，需要多拿的提前跟其他人说，谁用完都在白板上记一笔。陈默还想浇匀两畦，水壶提到走道上才决定把剩下的一点留给刚结瓜的几棵。每天送来六十，六户照约定总共取五十四。白板上的余水开始往回涨。",
-        "星期五，秦姨下班来得还是最晚。陈默正收软管，从边上听见水敲着她的空桶，声音一点点往上走。"
+        "秦姨的壶是铁皮的，空壶接水，头几下咚咚响。等水快满的时候，我听着，简直像有人在吹口琴。",
+        "有一天我蹲在番茄架底下，听见咚的一声，没了。",
+        "秦姨把龙头来回拧了两圈，转头问我：“还有水没？”我把自己的壶递过去。她提起来晃了晃：“我那些小苗，光这点哪够呀。”",
+        "我们六家菜地隔着篱笆，共用一个雨水箱。连着不下雨，每天有车来补六十升水。天凉时，一家八升也够。最近热得番茄都打蔫儿，我每回都拿十二升的壶灌得满满的。",
+        "“留点儿啊。”秦姨碰见我时总这么说。每天我来得早，打完一壶，箱里总还有好大一截。那截水一天比一天浅，我倒是没在意。",
+        "第二天，大家把这几天打水的数往白板上一写，我才看清楚。水箱见底前那几天，六家谁也没少打，一家一满壶，一天七十二升。送水车送来六十，剩下的十二升，天天得从老底子里掏。",
+        "我们给每家壶身上都画了道九升的线。每家每天先打到这条线，写到白板上。先试一星期，谁家实在不够，提前说一声，六家一起商量剩下的怎么分。",
+        "轮到我，小番茄还在太阳底下晃。我看看水壶，水刚碰着线，把龙头拧上了。",
+        "接下来每天，白板上六个九，加起来五十四。到星期天，箱子上的水位也往上爬了一截。秦姨又来得最晚。",
+        "咚，咚，水声越来越细。我蹲在番茄架后面，心里默数，快到那把口琴该响的时候，水声停了。",
+        "“九升！”我冲隔壁喊。",
+        "秦姨提着壶，从篱笆那头探出个脑袋：“你偷看啦？”"
       ],
       "overallZh": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？",
       "conceptNameZh": "公地悲剧",
       "explanationParagraphsZh": [
-        "公地悲剧描述一种风险：一个人的额外取用给自己带来直接好处，但资源减少的代价由大家承担。水箱每天补六十升，六户各取十二升便会取走七十二升，旧存量每天少十二升。后来大家照约定各用九升，一天总共五十四升，才留下六升。公开记录和为例外留出口能帮助共享者把规则用起来。"
+        "公地悲剧描述一种风险。多打的水立刻浇到了自家的菜，存水减少的代价却由大家承担。六户一起约定取水量，才把总数降到每天补水量以下。"
       ],
       "moduleZh": {
-        "intro": "每户多拿的一点合起来，比共享水箱一天补进来的还多。",
-        "diagramTitle": "一桶水是怎么见底的",
+        "intro": "为什么天天有人送水，秦姨的壶却空了？",
+        "diagramTitle": "水箱的一天",
         "diagramSteps": [
-          "看补进来的量",
-          "把个人用量加起来",
-          "看谁承受亏空",
-          "约定可观察的做法",
-          "用实际结果再算"
+          "补进来",
+          "各取十二",
+          "各取九"
         ],
         "diagramStepNotes": [
-          "菜园每天收到六十升补水。",
-          "六户各拿十二升，共七十二升。",
-          "存水每天少十二升，来得晚的人可能接不到。",
-          "每户先用九升，额外取用先问，实用量写在白板。",
-          "照约定总共取五十四升，每天能留下六升。"
+          "不下雨的这几天，每天送来六十升。",
+          "共取七十二升，每天还要动用十二升存水。",
+          "共取五十四升，每天能存下六升。"
         ],
         "mapping": [
-          "多出的四升 → 先得到好处的是自己的菜。",
-          "余水每天少十二升 → 晚来者先看到大家要承担的后果。"
+          "补进来 → 不下雨的这几天，每天送来六十升。",
+          "各取九 → 共取五十四升，每天能存下六升。"
         ],
-        "boundary": "水源会变化，不同菜地也可能需要不同用量。固定上限能不能用，取决于实际补水、取用和参与者愿不愿继续遵守。共同使用有多种可行的治理方式。",
-        "reflection": "几户人共用一个水池，冬天水位上涨，夏天总有人回家前把自己的桶装满。怎样看它是否正在见底，什么约定适合先试？"
+        "boundary": "补水量、各家需要和实际执行都会影响结果。共同使用的资源可以有多种管理办法。",
+        "reflection": "若有一家多取三升，其余五家仍各用九升，这一天还剩多少新水？"
       },
       "referencesZh": [
         {
@@ -1489,43 +1500,46 @@
           "use": "支持公共池资源存在成功与失败的多种治理方式，因此共用不等于无规则开放取用，过度使用也并非不可避免。"
         }
       ],
-      "title": "The Last Bucket Comes Up Short",
-      "summary": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?",
+      "title": "Right on Cue",
+      "summary": "My neighbor June gets home late. In the garden I never need a watch. When I hear her filling her can, it’s almost time to go.",
       "storyParagraphs": [
-        "Nora pushed her bucket under the tap. Something dripped once. She turned it twice more and nothing came out. Matt had just watered the plants that were setting fruit and had a little left in his can. He handed it to her. Nora lifted it to feel the weight. “I’ll still need to find more for that new row.”",
-        "Six plots shared a rainwater tank. It hadn’t rained for days, and they’d arranged for a delivery to top up the tank by sixty litres a day. Eight litres per plot used to be enough. In the heat Matt had been taking an extra four each time. He came early and there was always water when he opened the lid. He’d assumed there was enough for everyone else. Nora came late today and found there was none to draw.",
-        "At lunchtime the next day, someone read out the numbers people had written by the tank. In the days before Nora found the tank empty, all six plots had taken twelve litres apiece: seventy-two a day, with only sixty coming in. Matt remembered the damp mark on the side of the tank, lower each day. The extra water had reached his sunniest plants. What was left by evening for Nora depended on what everyone had taken from the tank by then.",
-        "They agreed to try a week at nine litres a plot, to ask before taking extra and to write down what they actually used. Matt wanted to water both beds evenly. He stopped on the path and saved the last bit for the plants just setting fruit. The delivery brought sixty each day and the six plots stuck to fifty-four altogether. The amount left on the board started to climb again.",
-        "On Friday Nora still came last, after work. Matt was coiling the hose nearby. He heard water hitting her empty bucket, the sound rising as it filled."
+        "June’s watering can is tin. Water hits the empty bottom with a deep bong, bong. Near the top it sounds to me like somebody playing the harmonica.",
+        "One afternoon, down among the tomatoes, I heard one bong. Silence.",
+        "June tried the tap twice. “Got any water left?” I passed her my can. She gave it a shake. “That won’t do for my seedlings.”",
+        "Six families garden along the fence. One shared rain tank. During the dry spell a truck brought us sixty liters a day. Eight liters per family used to be enough. Now it was hot enough to make my tomatoes droop. I filled my twelve-liter can to the brim every time.",
+        "“Save me some,” June always said. I came early every day. Plenty left after my one can. I hadn’t paid much attention to the waterline edging down day by day.",
+        "Next day we wrote our amounts on a board. In the days before the tank ran dry, every family had been taking a full can. Seventy-two liters a day. Sixty from the truck. The other twelve came out of what we’d saved up, day after day.",
+        "We marked every can at nine liters. One fill to the mark each day, put it on the board. Try for a week. Anyone needing more could ask ahead. All six families would decide how to share what was left.",
+        "My turn. The little tomatoes hung in the sun. I shut off the tap just as the water touched the line.",
+        "Each day six nines on the board made fifty-four. By Sunday the water level in the tank had climbed a little. June came last again.",
+        "Bong, bong. Up went the note. I counted to myself behind the tomato vines. Just before it reached harmonica pitch the water stopped.",
+        "“Nine liters!” I called.",
+        "June’s head popped up over the fence. “Were you peeking?”"
       ],
       "overall": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?",
       "conceptName": "Tragedy of the commons",
       "explanationParagraphs": [
-        "The tragedy of the commons is a risk when each person gets the immediate benefit of taking more and the loss of the shared stock is spread across users. The garden receives 60 litres a day. Six plots taking 12 each draw 72, depleting stored water by 12 a day. When the gardeners actually follow the nine-litre agreement, they take 54 and leave six litres to carry over. A shared record and a way to ask for exceptions help put the agreement into practice."
+        "The tragedy of the commons describes a risk. Extra water helps one gardener’s plants immediately while everyone shares the cost of drawing down the tank. An agreement brings total use below daily supply."
       ],
       "module": {
-        "intro": "Six small increases in use add up to more than the shared tank receives each day.",
-        "diagramTitle": "How the shared tank ran low",
+        "intro": "How can the truck come every day and still leave June’s can empty?",
+        "diagramTitle": "One day at the tank",
         "diagramSteps": [
-          "Check what comes in",
-          "Add up individual use",
-          "See who bears the depletion",
-          "Agree on a checkable rule",
-          "Recalculate from actual use"
+          "In",
+          "Twelve each",
+          "Nine each"
         ],
         "diagramStepNotes": [
-          "The tank receives sixty litres a day.",
-          "Six plots taking twelve litres each draw seventy-two.",
-          "The tank loses twelve litres a day. Later users may get nothing.",
-          "Each plot takes nine litres, asks about extra use and records what it took.",
-          "While the gardeners stick to fifty-four litres, six litres carry over each day."
+          "Sixty liters arrive daily during the dry spell.",
+          "Six households take seventy-two liters. Twelve come out of reserves.",
+          "Together they take fifty-four. Six can go into reserve."
         ],
         "mapping": [
-          "The extra four litres immediately benefit the person who takes them.",
-          "Losing twelve litres of stock a day first becomes obvious to the people arriving late."
+          "In → Sixty liters arrive daily during the dry spell.",
+          "Nine each → Together they take fifty-four. Six can go into reserve."
         ],
-        "boundary": "Supplies can change and plots can have different needs. Whether a fixed limit works depends on actual inflow, use and continued participation. Groups can govern shared resources in several ways.",
-        "reflection": "Several households share a pool of rainwater. The level rises in winter, but through summer people fill their containers before leaving. How would you see whether supplies are dwindling, and what agreement would you try first?"
+        "boundary": "Supply, needs and actual use can change. Shared resources can be managed in many ways.",
+        "reflection": "If one family took three extra liters and the other five stayed at nine, how much of that day’s delivery would remain?"
       },
       "references": [
         {
@@ -1564,43 +1578,45 @@
       "fieldTitle": "Environmental sciences",
       "fieldTitleZh": "环境科学",
       "mode": "mechanism-explainer",
-      "titleZh": "绳子两边的草地",
-      "summaryZh": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？",
+      "titleZh": "你说春天就能拆的",
+      "summaryZh": "春天到了，我抱着排球来找姐姐。她把一根白绳卷回胳膊上，转头就走。",
       "storyParagraphsZh": [
-        "“这边也能踩了吗？”女孩抱着排球问。秦蓉刚把靠墙那块草地上的绳子收好。隔着石板路，另一条绳子还挂着，底下却露着土。女孩看了看日程表：“我们等了一个冬天了。”",
-        "去年秋天，两个班取球都抄近路。靠墙这块被踩薄了，还能看见一片压倒的草。另一块常有人站着等，后来只剩几簇。学校让两边同时歇着，取球改走石板路。停用后，秦蓉在两处最薄的地方都补过草种。她原以为春天就能一起拉下绳子。",
-        "星期二下午，她在门廊等雨小一些。靠墙那边，大部分雨水顺着草根渗进土里，流到石板边的只有几滴。另一边，水提着泥顺两道浅沟往下跑。天晴后，秦蓉在石阶边扫起一小堆泥，里面还有没扎根的草苗。每次雨过去，白绳里面最秃的地方又多露出一点。",
-        "管理员没让她整块再撒一次。他们先在一角补回流失的表土，用能透水的垫子护住松土，再补草。整个春季训练只有靠墙的一块能用，两个班得轮着上。几场雨后，垫子边已经钻了一圈草，旁边没护住的一片还留着两道细沟。管理员叫秦蓉等新草再长一阵，先别把试的那一角算进场地。",
-        "又到取球的时候，女孩沿石板路跑过去。她路过白绳，瞥见里面一点绿，把已经抬起来要跨绳的脚收了回去。"
+        "“那边那条呢？”",
+        "姐姐走得好快。我抱着球去追她，提醒她，开学时候说好了，草长回来就能拆绳。两个班不用再挤一块场地。",
+        "“你说春天就能拆的。我们等了一个冬天！”",
+        "她往旁边一让，给我腾出走廊底下那块干地方。啪，啪，两颗大雨点落到我刚才站的地方。",
+        "去年秋天，我们取球都从草地上抄近路。墙边那块踩得扁扁的，草根倒还连成片，石板路对面那块，还常有人站着等，快踩成光板了。后来两边一起围上白绳，谁也没再踩。姐姐跟管理员还两边都补过草种。",
+        "等到这场雨下来，我才看清两块地差在哪儿。",
+        "墙脚下，草已经长回一大片。水大半钻进草根底下去了。另一边，泥水顺着两道浅沟往下跑。雨一小，我从台阶边捡起几棵草苗，细根上还沾着泥。下一场雨一来，原先长苗的地方，土就露得更多了。",
+        "管理员和姐姐在那块地的一角补回一小片土，撒上草种，又铺了张能透水的垫子护着。几场雨过去，垫子边上齐齐地冒出一圈绿，旁边两道沟还光着。“是垫子的功劳？”我问。姐姐摇摇头：“土也补了，种子也撒了，哪分得清。”",
+        "这学期两个班还得轮流用墙边那块地。我们班的球又飞出去了，我一脚跨到白绳上方，低头看见那一圈刚冒头的绿。",
+        "我把脚缩回来，冲姐姐喊：“帮我占住场子！”",
+        "我沿着石板路跑了好大一圈，捡起排球，抱着它原路跑回来。"
       ],
       "overallZh": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？",
       "conceptNameZh": "生态韧性与临界点",
       "explanationParagraphsZh": [
-        "生态韧性关心一个生态系统受扰动后能保住多少维持自身的结构、功能和关系。踩踏停止后，仍有草根和表土的一块可以补上缺口。更秃的一块下雨就丢泥，草苗难留下，下一场雨又更容易冲走裸露的土。这种相互加强的过程可以让系统难以回到原状。故事中的小试验只显示局部开始改变，还不足以辨认一个精确临界点。"
+        "生态韧性关心受扰动后能保住多少维持自身的结构和功能。草根、表土留得住，草地有机会恢复。土越裸露，雨越容易冲走土和幼苗，留下更多裸地。这样的循环可能让恢复变难。"
       ],
       "moduleZh": {
-        "intro": "草地能不能再长满，要看停用以后还有哪些条件能让新草留下来。",
-        "diagramTitle": "停踩之后的两块草地",
+        "intro": "停踩和补种都做了，为什么只拆一根绳？",
+        "diagramTitle": "两种雨后景象",
         "diagramSteps": [
-          "撤掉同一个外部压力",
-          "看一开始还保留什么",
-          "跟着一场雨看两边",
-          "先改变反馈的一环",
-          "分清早期变化和恢复"
+          "墙边",
+          "对面",
+          "护住一角"
         ],
         "diagramStepNotes": [
-          "学校让两边同时休息，取球改走石板路。",
-          "一处草变薄但根还在，另一处大半是裸土。",
-          "一块能护土，另一块露土让雨水带走泥和草苗。",
-          "小角补表土并护住松土，再给草一个扎根机会。",
-          "几场雨后小角出现新草，别处的沟还在。"
+          "还留着成片草根。雨水渗下，草慢慢长回。",
+          "土和幼苗反复被冲走，新草不易扎下根。",
+          "透水的垫子护住松土，边缘已有一圈新草。"
         ],
         "mapping": [
-          "草根和表土仍在 → 停踩以后可继续支持新草。",
-          "冲走的泥和苗 → 少草使下一次更容易流失。"
+          "墙边 → 还留着成片草根。雨水渗下，草慢慢长回。",
+          "护住一角 → 透水的垫子护住松土，边缘已有一圈新草。"
         ],
-        "boundary": "真实地点的反应还受土质、坡度、天气和更新来源影响。两块地的一次比较不能独自证明一定跨过了临界点、不能复原或已全部恢复。",
-        "reflection": "海滨步道改线后，两处沙丘都不用再承受踩踏，只有一处很快长回了草。接下来会看什么，怎样小范围验证？"
+        "boundary": "局部变化无法证明已跨过精确临界点，也不能说明全场已恢复。土质、坡度和天气都可能影响结果。",
+        "reflection": "想知道垫子边的草能不能留住，后续几场雨后要看什么？"
       },
       "referencesZh": [
         {
@@ -1616,43 +1632,45 @@
           "use": "支持扰动中维持核心功能、结构、身份和反馈，以及多状态、吸引域与阈值等概念；同时支持不能仅凭短期未恢复认定精确不可逆临界点。"
         }
       ],
-      "title": "The Lawn on Either Side of the Rope",
-      "summary": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?",
+      "title": "You Said We’d Take It Down in Spring",
+      "summary": "Spring at last. Volleyball under my arm, I went looking for my sister. She wound one white rope around her elbow and walked away.",
       "storyParagraphs": [
-        "“Can we step on this side too?” a girl asked, hugging a volleyball. Ruth had just taken up the rope around the lawn by the wall. Across the paved path the other rope was still up, with bare soil showing beneath it. The girl looked at the practice schedule. “We waited all winter.”",
-        "Last autumn both classes had cut across the lawns to fetch balls. The patch by the wall had thinned, but there was still a mat of flattened grass. Pupils often stood waiting on the other patch, until it had only a few tufts left. The school rested both at the same time and sent everyone along the paved path. After closing them, Ruth added seed to the thinnest areas on both sides. She’d expected to take down both ropes in spring.",
-        "On Tuesday afternoon she waited on the porch for the rain to ease. On the wall side the water soaked in around the grass roots. Only a few drops reached the paving. Across the path, two shallow channels carried muddy water downhill. Later Ruth swept up a little heap of mud by the steps and found tiny grass seedlings in it, without a foothold. After every rain, the barest bit inside the white rope seemed a little bigger.",
-        "The caretaker asked her to hold off on reseeding the whole patch. In one corner they replaced the lost topsoil, covered the loose ground with a mat that let water through and sowed more grass. Only the lawn by the wall was open for spring practice, so the classes had to take turns. After a few rains, a fringe of grass had come up by the mat. Two little channels still marked the untreated ground beside it. The caretaker wanted to give the new grass time before adding the trial corner to the playing area.",
-        "When it was time to fetch the balls again, the girl ran down the paved path. As she passed the white rope she caught sight of a little green inside. She drew back the foot she’d raised to step over."
+        "“What about the other one?”",
+        "I ran after my sister, clutching the ball. We’d agreed the ropes could come down when the grass grew back. Two classes wouldn’t have to share one patch of lawn anymore.",
+        "“You said spring! We’ve waited all winter!”",
+        "She stepped aside to make room for me under the porch. Two fat drops of rain hit the spot where I’d stood.",
+        "Last fall we’d cut across both lawns to fetch our balls. By the wall we’d flattened the grass but the roots still held together. Across the stone path we’d stood around waiting for turns too. Nearly bare. Both lawns got roped off. We’d stayed away. My sister and the groundskeeper had scattered seed on both.",
+        "Now the rain was showing me the difference.",
+        "By the wall the grass had filled in. Most of the rain soaked in around the roots. Across the path muddy water ran downhill in two little grooves. When the rain eased I picked up a few seedlings by the steps. Mud still clung to their tiny roots. The next rain left even more ground bare where they’d been.",
+        "In one corner my sister and the groundskeeper replaced some soil, sowed grass and covered the spot with a mat that let rain through. A few showers later a fringe of green came up along the mat. The grooves beside it were still bare. “Was it the mat?” I asked. “Hard to tell,” my sister said. “New soil and seeds too.”",
+        "We still took turns on the lawn by the wall. Our ball flew out again. I had one foot up over the rope when I looked down and saw that green fringe.",
+        "I pulled my foot back. “Save our spot!”",
+        "I ran the long way around on the stone path, scooped up my ball and carried it back the same way."
       ],
       "overall": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?",
       "conceptName": "Ecological resilience and tipping points",
       "explanationParagraphs": [
-        "Ecological resilience concerns how much disturbance a system can absorb while keeping the structures, functions and relationships that sustain it. Once trampling stops, the patch with grass roots and topsoil can fill in. On the barer patch, rain carries away soil and seedlings, leaving more exposed ground for the next storm to erode. This feedback can make a return to the former state harder. The corner trial shows an early local change. It cannot locate a precise tipping point."
+        "Ecological resilience concerns how much of the structure and function sustaining a system survives disturbance. Roots and soil help grass recover. More bare soil can mean more soil and seedlings wash away, leaving even more ground bare. That cycle can hinder recovery."
       ],
       "module": {
-        "intro": "Whether the grass can fill in again depends on which conditions for regrowth remain after the trampling stops.",
-        "diagramTitle": "Two lawns after the foot traffic stops",
+        "intro": "Why remove just one rope after resting and reseeding both lawns?",
+        "diagramTitle": "Two views after rain",
         "diagramSteps": [
-          "Remove the same pressure",
-          "Compare what each patch retains",
-          "Follow a rainstorm on both sides",
-          "Change one part of the feedback",
-          "Distinguish an early response from recovery"
+          "By the wall",
+          "Across the path",
+          "One protected corner"
         ],
         "diagramStepNotes": [
-          "The school rests both lawns and sends pupils along the paving.",
-          "Roots remain on one patch, while the other is mostly bare.",
-          "One patch holds soil in place. The other loses soil and seedlings in runoff.",
-          "They replace and protect the topsoil in one corner before sowing again.",
-          "New grass appears by the mat while channels remain on the untreated ground."
+          "Roots remained. Rain soaked in. Grass returned.",
+          "Repeated loss of soil and seedlings made establishment harder.",
+          "A permeable mat held loose soil. A fringe of green appeared."
         ],
         "mapping": [
-          "Remaining roots and topsoil can support regrowth once trampling stops.",
-          "Washed-off soil and seedlings show how sparse cover can leave the patch more exposed next time."
+          "By the wall → Roots remained. Rain soaked in. Grass returned.",
+          "One protected corner → A permeable mat held loose soil. A fringe of green appeared."
         ],
-        "boundary": "Responses also depend on soil, slope, weather and sources of regrowth. A comparison of two patches cannot by itself prove a threshold was crossed, recovery impossible or recovery complete.",
-        "reflection": "Foot traffic is diverted away from two dunes, but grass returns quickly to only one. What would you look for next, and what small comparison could help test your explanation?"
+        "boundary": "Local changes cannot establish a precise tipping point or prove full recovery. Soil, slope and weather can all affect results.",
+        "reflection": "What would you look for after more rain to see whether the new grass holds on?"
       },
       "references": [
         {
@@ -1691,42 +1709,48 @@
       "fieldTitle": "Natural environments and wildlife",
       "fieldTitleZh": "自然环境与野生生物",
       "mode": "mechanism-explainer",
-      "titleZh": "九十只的牌子",
-      "summaryZh": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？",
+      "titleZh": "我不肯盖那个章",
+      "summaryZh": "观鸟台上，接连三个星期天都有人数到九十只左右。今天刚好九十，我却把那张写着九十的牌子翻了个身。",
       "storyParagraphsZh": [
-        "观鸟台的牌子刚送来，蓝墨水还蹭手。唐沐把它立到栏杆边。最上面一行写着「芦湾能养活九十只水鸟」。过去三个星期日，志愿者数到的都是九十只上下。她和老师说好了，下周让孩子们用手里的计数器验一验。",
-        "同事老周举着本子从桥边回来。「今天也是九十上下。不过十来只从浅滩飞出去了，我在桥头又见一群从外面飞进来。」他把两拨鸟记在同一页。一只鸟从栏杆前掠过，唐沐摸了摸牌子上还没干的九字。总数差不多，来这里找吃的却未必一直是同一群。",
-        "星期日学校来时，水线已经往后退了。上回满是涟漪的地方，露着一片干泥。唐沐和孩子们分段数了一圈，还是约九十只。站在最前面的女孩放下计数器，指了指泥边。「原先那边也有一排。它们现在都在那道弯里。」那是湾里仅剩的一片浅水。好几只鸟在那里拨水草，有一只找了一阵，转头飞出了湾。",
-        "有孩子问那张牌还能不能用。唐沐把它从栏杆上取下来。「先写今天点数时看见多少只。等水少的时候多看几回，看它们还能不能在这里找到够吃的。」女孩想给下回来的同学留个记号，便从本子上撕了一张纸，沿着栏杆缝往外望，把蓝色一笔一笔涂到那道弯里。"
+        "老师说，今天我来给观鸟台的新牌子盖章。盖上一个蓝脚印，以后大家就知道这数字是我们班的小小点鸟员核过的了。",
+        "我把新牌子立到栏杆旁。哎呀，蓝墨水还没干，蹭了我一拇指。",
+        "“芦湾能养活九十只白鹭。”牌子上这么写。老师给我看过前三周拍的照片和点数记录，接连三个星期天，每回都数到九十只上下。我赶紧拿起计数器。",
+        "桥上那头，周伯伯冲我挥手。他看见十来只从湾里飞了出去，刚在本子上画完，桥那头又飞进来另一群。",
+        "等全班到齐，我们沿着栏杆分段数了一圈，加起来，九十只。",
+        "我拿起印章，正要往下盖，忽然瞧见上星期的照片里有一排鸟站在水里，今天那儿却露出一长溜干泥。",
+        "“老师，上星期这儿还有水呀。”",
+        "往前看，水鸟大半都挤在一道弯里。有一只在泥巴里东找西找，扇扇翅膀，越过我们头顶，飞出去了。",
+        "“九十只，我能作证。”我拿手指盖住了“能养活”这三个字，“可这个呢？”",
+        "我把牌子翻了个身，在背面写上“星期天早上，这回数到大约九十只”。",
+        "“下星期呢？”老师问。",
+        "我从本子上扯了张纸，照着那道弯把有水的地方涂蓝，想等下回来看看，水退到哪儿，鸟又到哪儿去找吃的。",
+        "“下星期得给我留一页。我想看看那道弯里还挤不挤。”",
+        "我在今天的九十旁边，端端正正盖了个蓝脚印。"
       ],
       "overallZh": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？",
       "conceptNameZh": "环境承载力",
       "explanationParagraphsZh": [
-        "环境承载力是一定条件下，环境长期能支持的一个种群的数量。当食物或巢位不足，鸟越多，每只平均能分到的资源就可能越少，繁殖或存活也会受影响。芦湾三次都约有九十只，同时仍有鸟进出。即使水退后还能数到九十，能觅食的浅水变少也值得跟踪。长期支持量要靠资源、繁殖、死亡和迁移等证据判断。"
+        "环境承载力是一定条件下环境能够长期支持的种群数量。多次数到九十只左右，可能同时有鸟飞进飞出。浅水变少，能供觅食的地方也可能改变。"
       ],
       "moduleZh": {
-        "intro": "数出来的数量、每只鸟得到的资源、环境能长期支持的数量，回答的是不同的问题。",
-        "diagramTitle": "九十只还能说明什么",
+        "intro": "今天能点清的数，和以后能养活的数差在哪儿？",
+        "diagramTitle": "芦湾的蓝脚印",
         "diagramSteps": [
-          "记录当时的鸟数",
-          "看总数下面的进出",
-          "比较资源的变化",
-          "把资源接到长期维持",
-          "把牌上的话缩到证据范围"
+          "数到",
+          "流动",
+          "再看"
         ],
         "diagramStepNotes": [
-          "三次观鸟得到的都是九十只上下。",
-          "有鸟飞走，也有鸟从别处飞来，计数仍相近。",
-          "水退后，原本能找吃的浅水只剩下湾里一段。",
-          "继续看食物、巢位和种群进出繁殖，判断环境是否仍能支持这么多鸟。",
-          "唐沐保留见到的只数，约孩子一起追踪觅食处。"
+          "几次观察的白鹭数量接近九十。",
+          "有的白鹭飞出湾外，另一群从桥头飞进来。",
+          "跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
         ],
         "mapping": [
-          "三次约九十只 → 记录的是到场数量，可能包含大量更替。",
-          "浅水退到一处 → 先验证原来获取的食物是否成了限制条件。"
+          "数到 → 几次观察的白鹭数量接近九十。",
+          "再看 → 跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
         ],
-        "boundary": "简化的逻辑斯蒂模型可用一个固定承载力表示一组条件。季节变化可能改变承载力；短暂的平线也可能来自进出抵消、季节或计数误差。",
-        "reflection": "一处公园池塘三周都见到四十只同类鸟，而常见觅食岸边被洪水淹了。你会跟踪什么，才能判断四十只是否仍能在这里长期生活？"
+        "boundary": "承载力可能随环境改变。短期总数稳定还可能与迁移、季节或计数误差有关。",
+        "reflection": "若下周仍是九十只，哪些新记录能帮助判断这里长期够不够它们觅食？"
       },
       "referencesZh": [
         {
@@ -1756,42 +1780,48 @@
           "science-mechanism-mixed-14-pdc-b-edit-pass4-evidence.json"
         ]
       },
-      "title": "A Sign for Ninety Birds",
-      "summary": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?",
+      "title": "I Wouldn’t Stamp It",
+      "summary": "Three Sunday counts close to ninety. Today we got exactly ninety and I turned the sign with the ninety on it around.",
       "storyParagraphs": [
-        "The new sign still left blue ink on Tess’s fingers. She propped it against the railing at the bird hide. The top line read “The marsh can support ninety birds.” Volunteers had counted around ninety on each of the last three Sundays. When the school group came the following week, she’d promised the children could check the sign with their own tally counters.",
-        "Joe came back from the bridge with his notebook held open. “Around ninety today too. But a dozen left the shallows, and I saw another group come in from outside.” He’d written both groups on the same page. A bird flew low past the railing. Tess brushed a finger over the number on the sign. The same count could include different birds coming here to feed.",
-        "By the time the school arrived on Sunday, the waterline had receded. The patch where there had been ripples was dry mud. Tess and the children each counted a section and still came up with about ninety. The girl closest to the water put down her counter. “There used to be a whole row over there. They’re all round that bend now.” It held the last patch of shallow water. Several birds were pushing through weeds there. One searched for a while, then turned and flew out of the bay.",
-        "A boy asked if they could still use the sign. Tess lifted it off the railing. “Let’s write down how many were there when we counted. We’ll come back a few times while the water’s low and see if there’s still enough for them to eat.” The girl tore a page out of her notebook so the next group would know where to look. Peering between the rails, she coloured in the bend, a line of blue at a time."
+        "My teacher said I could stamp the new sign at the bird lookout. One blue bird track to show that our class of junior bird counters had checked the number.",
+        "I set the sign beside the rail. Oops. Wet blue ink all over my thumb.",
+        "“Ninety little egrets can live here in Reed Bay.” That’s what it said. My teacher had shown me the last three weeks of photos and counts. Close to ninety every Sunday. I picked up my clicker.",
+        "Ben waved from the bridge. He’d seen a dozen egrets fly out of the bay. He’d barely marked them in his book when another flock came in past the bridge.",
+        "Once the class arrived we split the shore into sections and counted. Ninety in all.",
+        "Stamp poised, I noticed a row of birds standing in water in last week’s photo. A long stretch of dry mud there today.",
+        "“There was water here last week!”",
+        "Most of the birds were crowded around a single bend. One poked in the mud for a while, flapped up over our heads and flew out of the bay.",
+        "“I can vouch for ninety.” I covered the words “can live here” with my thumb. “What about this bit?”",
+        "I turned the sign around. On the back I wrote, “About ninety birds counted here this Sunday morning.”",
+        "“Next Sunday?” my teacher asked.",
+        "I tore out a page and shaded the bend blue wherever there was still water. Next time I wanted to see where the water went and where the birds found food.",
+        "“Save me another page for next Sunday. I want to see if that bend’s still crowded.”",
+        "Right beside today’s ninety I stamped a neat little blue bird track."
       ],
       "overall": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?",
       "conceptName": "Carrying capacity",
       "explanationParagraphs": [
-        "Carrying capacity is the population size an environment can sustain over time under given conditions. If food or nesting sites are limited, more birds can mean fewer resources per bird, affecting survival or reproduction. At the marsh, groups fly in and out even when the count stays near ninety. The shallows then shrink while the count remains much the same. Learning what the marsh can support takes more evidence about resources, births, deaths and movement."
+        "Carrying capacity is the population size an environment can support over time under given conditions. Counts near ninety can coincide with birds entering and leaving. Less shallow water may change feeding opportunities."
       ],
       "module": {
-        "intro": "A head count tells you how many birds are there. What they can find to eat helps tell you how many the marsh could support over time.",
-        "diagramTitle": "What can a count of ninety tell us?",
+        "intro": "What can today’s count tell us about future support?",
+        "diagramTitle": "A blue track at Reed Bay",
         "diagramSteps": [
-          "Record the birds present",
-          "Look at movement behind the count",
-          "Check what resources have changed",
-          "Connect resources to long-term support",
-          "Match the sign to the evidence"
+          "Count",
+          "Movement",
+          "Return"
         ],
         "diagramStepNotes": [
-          "Three visits give counts of roughly ninety.",
-          "Birds can come and go without much change in the total.",
-          "After the water drops, shallow feeding areas are confined to one bend.",
-          "Keep checking food, nesting, births, deaths and movements before estimating a sustained population.",
-          "Tess keeps the count and invites the children to track the feeding area over time."
+          "Several visits give counts near ninety little egrets.",
+          "Birds leave the bay while another flock arrives.",
+          "Track shallow water, food, arrivals, departures, breeding and survival."
         ],
         "mapping": [
-          "Three counts near ninety → These are observations of birds present, with possible turnover between counts.",
-          "Only one shallow bend remains → Test whether access to food is now limiting."
+          "Count → Several visits give counts near ninety little egrets.",
+          "Return → Track shallow water, food, arrivals, departures, breeding and survival."
         ],
-        "boundary": "A simple logistic model uses a fixed carrying capacity for a given set of conditions. Seasonal change can shift it. Similar counts over a short period could also reflect birds coming and going, seasonal timing, or counting error.",
-        "reflection": "You see forty birds of one species at a park pond for three weeks, but their usual feeding bank is flooded. What would you track to judge whether the pond can still support forty over time?"
+        "boundary": "Capacity can change with conditions. Short-term stability could also reflect migration, season or counting errors.",
+        "reflection": "If next Sunday brings another ninety, what records would help assess long-term feeding opportunities?"
       },
       "references": [
         {
@@ -1817,42 +1847,46 @@
       "fieldTitle": "Natural environments and wildlife",
       "fieldTitleZh": "自然环境与野生生物",
       "mode": "mechanism-explainer",
-      "titleZh": "洞少的那排",
-      "summaryZh": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。",
+      "titleZh": "谁把字缝住了",
+      "summaryZh": "弟弟说，有人把苗圃的展签缝在网罩上了。他想借我一把剪刀，把字救出来。",
       "storyParagraphsZh": [
-        "「这里写的什么？」林岑的弟弟歪着头看展签。几根蛛丝正横在字前。他本来想找毛虫，蹲了半天却只数到两条。苗圃还有半小时开门。林岑已经拿起扫灰的小刷子，弟弟指着网罩里完整的叶片问：「这边怎么连洞也少？」",
-        "五天前苗圃学校组做了一个小比较。六个网罩各放了同样多的同种幼苗和食叶毛虫，遮光和浇水也一样。靠门和靠窗都放了两种罩，一种蜘蛛多些，一种少些。林岑把每个罩里几张叶片的旧照片调出来。弟弟认出那片带斑点的大叶子，抬头找了找，斑点旁的叶缘还是整的。",
-        "蜘蛛较少的一个罩里，叶子缺了一截，几条毛虫正在啃。蜘蛛多的几个罩里，剩下的毛虫少些，和五天前的照片比，原来那些叶片缺掉的面积也小些。林岑打开定时摄像头拍到的一段。画面里一只蜘蛛扑向毛虫。弟弟等视频重新播了一遍，又弯腰从网罩外看了看刚才那片叶子。",
-        "林岑把刷子放回去。她要把被蛛丝挡住的展签挪到架子外侧，弟弟先接过去，让她腾出一只手拿放大镜。门开时，两排都留在架上。第一个进来的女孩说她只看见蜘蛛。弟弟把放大镜转了半圈，镜片里，叶背的绿虫正往亮处爬。"
+        "“这里写着，蜘……蛛……爱吃……叶子？”",
+        "弟弟歪着脑袋，几根亮晶晶的蛛丝正好从展签的字上穿过去。我举起小刷子，他却抓住了我的胳膊。",
+        "“要是它爱吃叶子，怎么这边的叶子都好好的？”",
+        "这个罩里蜘蛛多。最靠近我们的那片大叶子有颗小斑点，斑点旁边的叶缘一点没缺。弟弟喜欢的绿毛虫倒是找了半天，才找出两条。",
+        "我把上周一的照片调给他看。苗圃那天刚摆上六个网罩。每个罩里的小苗一样多，同一种。放进去的毛虫也一样多。一样的光，一样的水。三个罩里蜘蛛多些，另三个少些。门边、窗边，两种都放了。",
+        "才过五天，斑点还在，叶子还是那么圆。弟弟跑到蜘蛛少的那个罩前一看，好几条绿毛虫趴在叶子上嚼。一片叶子已经缺了好大一口。",
+        "我们把六个罩里的叶子和旧照片一一对过，连叶背都没放过。蜘蛛多的几个罩里，数到的毛虫少，新添的缺口合起来也小。",
+        "“等等，我给你看个好玩的。”",
+        "我按下录像。画面里一只蜘蛛往前一扑，逮住了一条绿毛虫。",
+        "弟弟让我再播一次。看完，他把我的小刷子放回去，把展签改夹在架子外边。那行字这下看清楚了。",
+        "“蜘蛛和爱吃叶子的毛虫”。",
+        "头一个进来的女孩说她只看见蜘蛛。弟弟扭过放大镜给她看。斑点叶子的背后，一条绿毛虫正慢慢爬到亮处。"
       ],
       "overallZh": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。",
       "conceptNameZh": "营养级联",
       "explanationParagraphsZh": [
-        "营养级联是一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛直接捕食毛虫，毛虫直接吃叶，蜘蛛因而可能间接减少叶片损失。故事的六个小罩是虚构比较。起始幼苗和毛虫相近，连续照片、观察到的捕食和毛虫余量共同支持这条解释。"
+        "营养级联指一个摄食层级的变化，经过中间层级影响到更远的一层。蜘蛛捕食毛虫，毛虫吃叶。蜘蛛较多时，毛虫减少，叶片也可能因此少受损。"
       ],
       "moduleZh": {
-        "intro": "跟着谁吃谁看两步。吃叶的虫少了，变化才传到叶片。",
-        "diagramTitle": "从蜘蛛到叶片",
+        "intro": "小斑点旁的叶缘为什么还很完整？",
+        "diagramTitle": "把三层接起来",
         "diagramSteps": [
-          "先看到叶片差异",
-          "核对起点和摆放",
-          "核对中间一层",
-          "回到同一批叶片",
-          "保留眼前可见的线索"
+          "蜘蛛",
+          "毛虫",
+          "叶片"
         ],
         "diagramStepNotes": [
-          "有蜘蛛的那排标签难读，叶上的缺口反而少。",
-          "两组初始幼苗毛虫一样多，同样遮光浇水，位置交错。",
-          "蜘蛛较多的罩里剩下的毛虫较少，镜头里有蜘蛛捕食。",
-          "旧照片认得出叶片，比较相同叶子前后损失。",
-          "挪开展签，两排和叶背的虫都能继续观察。"
+          "六个网罩分两种，蜘蛛起始数量不同。",
+          "起初各罩数量相同，五天后蜘蛛多的罩里剩下的较少，录像也拍到捕食。",
+          "对照原来的照片，这些罩里的叶片新损失较少。"
         ],
         "mapping": [
-          "蜘蛛→毛虫 → 捕食把第一层的变化传到第二层。",
-          "毛虫→叶片 → 中间层的取食改变植物承受的损失。"
+          "蜘蛛 → 六个网罩分两种，蜘蛛起始数量不同。",
+          "叶片 → 对照原来的照片，这些罩里的叶片新损失较少。"
         ],
-        "boundary": "小规模观察还有未测差异。更复杂的食物网中，其他捕食者、替代食物和季节都可能改写级联的方向或强度。",
-        "reflection": "浅池里有鱼捕食吃藻的小动物。鱼变少后，要看哪些变化才能判断影响有没有传到藻类一层？"
+        "boundary": "六个罩还可能有未测差异。捕食者、替代食物和季节都可能影响真实食物网里的结果。",
+        "reflection": "如果毛虫变少，叶片却被另一种虫吃掉更多，还能只靠这三层解释吗？"
       },
       "referencesZh": [
         {
@@ -1868,42 +1902,46 @@
           "use": "支持捕食者移除可改变群落关系的早期实验思路；不据此宣称所有生态系统都会出现同样层数或方向的响应。"
         }
       ],
-      "title": "The Row with Fewer Holes",
-      "summary": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check.",
+      "title": "Who Sewed the Words Together?",
+      "summary": "My brother wanted scissors to rescue the nursery sign. Somebody had sewn it to the mesh.",
       "storyParagraphs": [
-        "“What does that say?” Claire’s brother tilted his head to read the sign. Strands from a web stretched across the letters. He’d been looking for caterpillars for ages and had counted only two. The nursery would open in half an hour. Claire had already picked up her little dusting brush when he pointed at the leaves under the mesh. “How come there aren’t as many holes on this side either?”",
-        "Five days earlier the nursery’s school group had set up a small comparison. Each of six enclosures started with the same number of seedlings of the same kind and the same number of leaf-eating caterpillars, with matching shade and watering. There were enclosures with more spiders and with fewer spiders near both the door and the window. Claire opened the older photos of a few leaves from each one. Her brother recognised a large spotted leaf. He looked up and found the edge next to the spots intact.",
-        "In one of the enclosures with fewer spiders, pieces were missing from leaves and caterpillars were chewing around the edges. Fewer caterpillars were left in the enclosures with more spiders. Comparing photos of the same leaves from five days before showed that those enclosures had also lost less leaf area. Claire pulled up a recording from the camera. A spider pounced on a caterpillar. Her brother waited for the clip to play again, then bent to look at the spotted leaf from outside the mesh.",
-        "Claire put the brush down. Her brother took the card from her to clip it onto the outside of the rack, freeing her hand for a magnifier. Both groups were still on the rack when the doors opened. The first girl in said all she could see was a spider. Claire’s brother turned the magnifier half a turn. In the glass, a green caterpillar was crawling out from under a leaf toward the light."
+        "“Spiders… eat… leaves?”",
+        "My brother tipped his head. Shiny strands of web ran across the words on the sign. I raised my little brush and he grabbed my arm.",
+        "“If they eat leaves, how come these look so good?”",
+        "This cage had plenty of spiders. The big leaf nearest us had a little spot and a perfect edge right beside it. My brother had to look for ages to find just two of his favorite green caterpillars.",
+        "I brought up last Monday’s pictures. The nursery had set out six mesh cages that day. Same number and kind of seedlings in each. Same starting number of caterpillars. Same light, same water. Three cages had more spiders and three had fewer. Both kinds stood near the door and near the window.",
+        "Five days later, same spot, same round edge. My brother ran to a cage with fewer spiders. Caterpillars munching away. A great bite out of one leaf.",
+        "We checked the leaves in all six cages against the old pictures, looking underneath too. Where there were more spiders we counted fewer caterpillars and saw less new damage.",
+        "“Wait. Watch this.”",
+        "I started the video. A spider pounced and caught a green caterpillar.",
+        "My brother made me play it again. He put my brush away and clipped the sign to the outside of the stand. Now we could read the whole thing.",
+        "“Spiders and the caterpillars that eat leaves.”",
+        "The first girl through the door said all she could see was spiders. My brother turned the magnifying glass for her. From under the spotted leaf a green caterpillar crawled slowly into the light."
       ],
       "overall": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check.",
       "conceptName": "Trophic cascade",
       "explanationParagraphs": [
-        "A trophic cascade occurs when a change at one level of a food web reaches another through a level in between. Spiders prey on caterpillars, and caterpillars eat leaves, so spiders may indirectly reduce leaf damage. The six fictional enclosures started with comparable seedlings and caterpillars. The photographs, observed feeding and remaining caterpillars together support that explanation."
+        "A trophic cascade is an effect that travels through a feeding relationship to another level. Spiders eat caterpillars and caterpillars eat leaves. More spiders may indirectly reduce leaf damage through fewer caterpillars."
       ],
       "module": {
-        "intro": "Follow two feeding links. Changes in leaf eaters can pass on to the leaves themselves.",
-        "diagramTitle": "From spiders to leaves",
+        "intro": "Why was the edge beside the spot still intact?",
+        "diagramTitle": "Three levels",
         "diagramSteps": [
-          "Notice the difference in leaves",
-          "Compare the starting conditions",
-          "Check the middle link",
-          "Go back to the same leaves",
-          "Keep what you can observe"
+          "Spiders",
+          "Caterpillars",
+          "Leaves"
         ],
         "diagramStepNotes": [
-          "Silk obscures the signs in one row, but fewer pieces of leaf are missing there.",
-          "The two groups start with equal numbers of seedlings and caterpillars, get matching shade and water, and use both shelf positions.",
-          "Fewer caterpillars remain where there are more spiders, and a camera records predation.",
-          "Photos tie each set of leaves to its earlier condition.",
-          "Move the label so visitors can compare both rows and look under the leaves."
+          "Six cages start with different numbers of spiders in two groups.",
+          "Equal at first, fewer remain after five days in cages with more spiders. Video also shows predation.",
+          "Photographs show less new loss in those cages."
         ],
         "mapping": [
-          "Spiders to caterpillars → Predation transmits the first change to the next level.",
-          "Caterpillars to leaves → Feeding by the middle level changes how much leaf area is lost."
+          "Spiders → Six cages start with different numbers of spiders in two groups.",
+          "Leaves → Photographs show less new loss in those cages."
         ],
-        "boundary": "A small comparison cannot rule out every other difference. In a larger food web, other predators, alternative food and seasonal change can affect the direction or strength of a cascade.",
-        "reflection": "Fish in a shallow pond eat small algae grazers. If fish numbers fall, what changes would you check to see whether the effect reached the algae?"
+        "boundary": "Six cages may differ in unmeasured ways. Other predators, alternative foods and seasons can alter the outcome.",
+        "reflection": "If another insect ate more leaves as caterpillars declined, could three levels alone explain the result?"
       },
       "references": [
         {
@@ -1944,43 +1982,45 @@
       "fieldTitle": "Natural environments and wildlife",
       "fieldTitleZh": "自然环境与野生生物",
       "mode": "lens-fable",
-      "titleZh": "花地没有变小",
-      "summaryZh": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。",
+      "titleZh": "两条路，谁走哪条",
+      "summaryZh": "邻居周阿姨说，去温室那条路，她要自己走。我的女儿捏着绿色铅笔，说她也要画一条。",
       "storyParagraphsZh": [
-        "「这一段我自己来。」邻居把孟岚的手从轮椅扶手上轻轻推开，试着滚过工人临时铺好的平板。旧路下雨就积水，她有一回前轮陷进车辙，差点从椅子上滑下去。这回，板子只响了一声，轮椅就到了另一头。",
-        "正式的路要沿着原来的花边铺四十米，通到温室。孟岚拿着图去找在温室门口等她的小姑娘。小姑娘正蹲在一片低草前，看两只潮虫从叶子下面钻过去。「这些都要没了吗？」",
-        "工人说占了多少就补种多少。他们原打算把补种的都放到温室边，那里方便浇水。孟岚沿着地上的桩走回去，才看见这头的花丛和温室边的花丛，原本有一条低草带连在一起。照图一铺，从她站的这里到姑娘蹲的那里，中间四十米没有叶子可以躲。图上的两块花地加起来还是一样大。孟岚蹲下，把手指放进斑驳的叶影里，潮虫正沿着碰在一起的叶子往前。",
-        "他们重新拉了一道线。平整的路仍有三米宽，旁边用一块空地补出一条从头连到尾的草带，打算补的其余花草还种在温室边。小姑娘问潮虫是不是就能回来了。孟岚给她留了两个能蹲下看的地方，一个在近端，一个在温室门边。「先等这条带上的叶子挨到一起。到时候，两头都来看看。见到一只，就顺着叶子看它往哪儿走。」",
-        "路开放那天，邻居没喊孟岚，自己推过来了。小姑娘跟着她走到温室，回头瞧了瞧。草带里的苗刚立起来，还没能遮住土。她记清了两个观察点，说雨后再来。"
+        "工人给去温室的路临时铺了一段平板。我走过去想帮周阿姨推轮椅，她抬抬手：“这一段我自己来。”",
+        "两个小轮子先过去，板子响了一声。再一转大轮子，周阿姨已经到了我女儿身边。下雨天，这段路上最深的那道车辙，曾经让她等人来帮忙等了好一阵。",
+        "“以后全铺这么平。”我把图纸摊给她看，“一直铺到温室门口，三米宽。”",
+        "女儿蹲在板子旁边问：“那它们怎么走？”",
+        "她撩起两片挨在一起的叶子。底下两只小潮虫正沿着叶影往前钻。",
+        "花工说，铺路占掉多少花草，就在温室旁边补足多少。图上加起来，绿地一分没少。",
+        "我陪女儿顺着那排木桩走过去，走了四十米。旧路旁有一条低草带，连着两头的花丛。路一拓宽，四十米长的草带就会整个儿压到路面底下。要是全补到温室那头，留在这边的潮虫，走多远才有下一片叶子能躲？",
+        "女儿从书包里掏出一支绿铅笔，贴着新路画了一条线。那儿正好有块空地。",
+        "工人把空地量过，三米宽的平路照铺，从补种的花草里匀出一些，在路旁种成长条，把两头的老花丛接上。其余的仍补到温室边。",
+        "开门那天，周阿姨自己转着轮子，一路到了温室。女儿蹲下来一瞧，新种的叶子之间还露着土。",
+        "她在图上画了两个绿圈，路头一个，路尾一个。笔尖又顺着中间那条绿线慢慢走了一遍。“等叶子长到能手拉手了，”她说，“咱们再来看看谁走这条路。”"
       ],
       "overallZh": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。",
       "conceptNameZh": "栖息地破碎化",
       "explanationParagraphsZh": [
-        "栖息地破碎化会把原本连续的生境切成更小或更隔离的斑块。补回同样面积可以保住总量，配置不同仍会改变动物往来的连续遮蔽、路线与边缘。故事把部分植物沿路补成连接带，又保留了三米宽的无障碍路。连接带对潮虫实际能起多大作用，还要等植物长起来后观察。"
+        "栖息地破碎化会使原来相连的生境变得隔离。把花草原样补足在另一头，总面积相同，中间四十米仍可能缺少连续遮蔽。"
       ],
       "moduleZh": {
-        "intro": "哪儿还有花草、它们之间隔着什么，要和总面积一起看。",
-        "diagramTitle": "面积一样，路还连着吗？",
+        "intro": "保留三米宽的路，还能怎样安排补种？",
+        "diagramTitle": "图纸上的两条线",
         "diagramSteps": [
-          "先守住要解决的问题",
-          "把原本的连接显出来",
-          "比较面积与间隔",
-          "把一部分补种放到连接处",
-          "等能观察到用途再判断"
+          "原先",
+          "拓宽",
+          "重画"
         ],
         "diagramStepNotes": [
-          "旧路会卡轮，平整路线能让邻居自己到温室。",
-          "低草从近端的花丛一直长到温室边。",
-          "一样多的花草全种在一端，原先的连接上仍会留下四十米空段。",
-          "预留三米道路，把部分植物沿路连起来。",
-          "两端都有观察点，小苗还没长成，暂时无法判断是否跨过。"
+          "低草带把两头花丛连起来。",
+          "若集中在温室边补种，旧草带整段会变成路面。",
+          "沿路另种一条相接的绿带，剩下的在温室边补足。"
         ],
         "mapping": [
-          "面积相同的图纸 → 总量相同仍可能对应完全不同的分布。",
-          "连续的草带 → 为需要低处遮蔽的动物提供一条可检验的新路线。"
+          "原先 → 低草带把两头花丛连起来。",
+          "重画 → 沿路另种一条相接的绿带，剩下的在温室边补足。"
         ],
-        "boundary": "真实效果要看目标物种、宽度、微环境与周边路线。看到两端都有动物并不能证明同一个体已经穿越。",
-        "reflection": "两段溪边林隔着一排停车位。若补种计划都种回同样多的树，你会如何比较哪种更便于林下小动物往来？还要观察什么？"
+        "boundary": "连通作用取决于物种、宽度、微环境和其他路线。两端都有潮虫不能证明同一只已经走完全程。",
+        "reflection": "想知道小动物能否利用新绿带，除了看两头还可以观察哪里？"
       },
       "referencesZh": [
         {
@@ -1996,43 +2036,45 @@
           "use": "支持在特定实验条件下研究连通性和廊道效应；不据此宣称任何廊道对所有物种都保证有效。"
         }
       ],
-      "title": "The Beds Looked Just as Big",
-      "summary": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear.",
+      "title": "Two Paths. Who Takes Which?",
+      "summary": "Our neighbor Jo wanted to get to the greenhouse under her own steam. My daughter wanted to draw a second path in green pencil.",
       "storyParagraphs": [
-        "“I’ll try this stretch myself.” Rose’s neighbour gently pushed Rose’s hand off the wheelchair handle and rolled onto the flat boards the builders had put down. Rain filled a rut in the old path. Once a front wheel had dropped into it and she’d nearly slid out of the chair. This time the boards gave one small creak and she was across.",
-        "The permanent path would follow forty metres of the old planting along the way to the greenhouse. Rose took the plan over to a girl who was waiting for her there. The girl crouched beside the low plants, watching two woodlice disappear under a leaf. “Is this all going?”",
-        "The builder said they would replace every square metre of planting they took up. They’d planned to put all the replacement plants by the greenhouse, within easy reach of the tap. Rose followed the stakes back and saw that a low strip of vegetation linked the bed at this end to the one by the greenhouse. Under the new plan, forty metres between them would offer no leaves to shelter under. The two beds would add up to the same area on the plan. Rose put a finger in the mottled shade and watched a woodlouse walk under two leaves that touched.",
-        "They ran another string line. The level path would still be three metres wide. They’d use some open ground alongside it to plant a continuous strip, with the rest of the replacement plants going by the greenhouse. The girl asked whether the woodlice would come back. Rose pointed out two places for the girl to crouch and watch, one at the near end and one beside the greenhouse. “Let the leaves grow until they touch. Then we can look at both ends. If we spot one, we can watch where it goes along the strip.”",
-        "On opening day Rose’s neighbour rolled along the path without calling for help. The girl followed her to the greenhouse and looked back. Plants were standing up in the strip, but you could still see the soil between them. She made sure she knew where both lookout spots were and said she’d come back after rain."
+        "The crew had laid a temporary board across part of the path to the greenhouse. I went to help Jo with her wheelchair. She held up a hand. “I’ve got this.”",
+        "The little front wheels rolled across. One clunk. Another turn of the big wheels and Jo was beside my daughter. Once after rain she’d waited ages for help getting out of the deep rut here.",
+        "“Soon it’ll all be this smooth.” I opened the plan. “Three meters wide all the way to the greenhouse door.”",
+        "My daughter crouched by the board. “How will they get there?”",
+        "She lifted two leaves that touched. A pair of woodlice were scurrying along in the shade underneath.",
+        "The gardener said they’d replace every bit of planting lost to the path with new planting beside the greenhouse. On paper we wouldn’t lose any green space.",
+        "My daughter and I followed the stakes. Forty meters. A low grassy strip beside the old path connected the flower beds. Widening the path would cover the whole forty meters of grass. If all the replacement plants went at the far end, how far would a woodlouse here have to travel to find cover again?",
+        "My daughter dug a green pencil out of her bag and drew a line beside the pavement. An empty strip of land lay right there.",
+        "The crew measured it. They could keep the full three meters and use some of the plants to make a strip connecting the old beds. The rest would still go beside the greenhouse.",
+        "On opening day Jo wheeled herself all the way to the door. My daughter crouched down. Bare soil still showed between the new leaves.",
+        "She drew two green circles on the plan, one at each end. Her pencil tip slowly traced the whole green line between them. “When the leaves get big enough to hold hands,” she said, “let’s come back and see who takes this path.”"
       ],
       "overall": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear.",
       "conceptName": "Habitat fragmentation",
       "explanationParagraphs": [
-        "Fragmentation divides continuous habitat into smaller or more isolated patches. Replacing the same amount of habitat keeps the area on paper, but a different arrangement can change cover, movement routes and edges. In the story some planting goes alongside the accessible path as a continuous strip. How much this helps woodlice remains to be seen once it has grown in."
+        "Habitat fragmentation can isolate areas that were connected. Replacing all the plants at one end preserves total area but can leave forty meters without continuous cover."
       ],
       "module": {
-        "intro": "As well as counting the area, look at where the plants go and what lies between them.",
-        "diagramTitle": "The same area: is there still a way through?",
+        "intro": "How could the planting change while keeping the full three-meter path?",
+        "diagramTitle": "Two lines on the plan",
         "diagramSteps": [
-          "Keep the access goal in view",
-          "Find the connection in the original layout",
-          "Compare area and the gap",
-          "Put some replacement planting along the connection",
-          "Judge use once there is something to observe"
+          "Before",
+          "Widen",
+          "Redraw"
         ],
         "diagramStepNotes": [
-          "The old rut catches wheels. A level path lets Rose’s neighbour reach the greenhouse on her own.",
-          "The low cover connects the near bed and the greenhouse bed.",
-          "The same total area next to the greenhouse still leaves forty uncovered metres on the original connection.",
-          "A three-metre path stays open beside the new strip of plants.",
-          "Keep observation spots at both ends and wait for the plants to grow in before drawing conclusions."
+          "Low grass links the flower beds.",
+          "Planting only at the greenhouse replaces the area but leaves pavement along the old link.",
+          "Grow a strip alongside the path and put the rest near the greenhouse."
         ],
         "mapping": [
-          "Equal areas on a plan → Matching totals can conceal a different arrangement.",
-          "Continuous low planting → A new route worth checking for animals that move under cover."
+          "Before → Low grass links the flower beds.",
+          "Redraw → Grow a strip alongside the path and put the rest near the greenhouse."
         ],
-        "boundary": "Effects depend on the species, width, microclimate and surrounding routes. Seeing animals at both ends does not show that the same animal crossed.",
-        "reflection": "A row of parking spaces separates two wooded strips along a creek. Two plans replace the same number of trees. How would you compare which layout better supports small animals moving under cover, and what would you observe?"
+        "boundary": "Connectivity depends on species, width, local conditions and other routes. Woodlice at both ends cannot prove one crossed the whole strip.",
+        "reflection": "Where else besides the ends would you look for animals using the new planting?"
       },
       "references": [
         {

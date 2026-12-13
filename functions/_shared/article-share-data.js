@@ -1102,152 +1102,152 @@ export default {
   },
   "/concept-fables/0521-ecosystem-services": {
     "zh": {
-      "title": "雨水到了门口",
-      "description": "一场雨让林芸看见了那块要填平的花地正在做什么。"
+      "title": "借我支粉笔，再借我只鞋",
+      "description": "爸爸来学校接我的时候，顺手跟老师借了支粉笔。他打算用它把我家果园里最长的一排花划掉。"
     },
     "en": {
-      "title": "The Rain at the Library Door",
-      "description": "Just before the library fills in a flower bed, rain shows Gail what the bed has been doing."
+      "title": "Can I Borrow Your Chalk? And a Shoe?",
+      "description": "When Dad picked me up at school he borrowed a piece of chalk from my teacher. He was about to cross out the longest row of flowers in our orchard."
     }
   },
   "/concept-fables/0521-tragedy-of-the-commons": {
     "zh": {
-      "title": "最后一桶还差一截",
-      "description": "菜园水箱一天还是补六十升。为什么晚来的人连一桶也接不到？"
+      "title": "水声停得正好",
+      "description": "隔壁秦姨下班晚。我在菜地里不看表，光听她打水，就知道差不多该收工了。"
     },
     "en": {
-      "title": "The Last Bucket Comes Up Short",
-      "description": "The garden tank still gets sixty litres a day. How does the last gardener end up with none?"
+      "title": "Right on Cue",
+      "description": "My neighbor June gets home late. In the garden I never need a watch. When I hear her filling her can, it’s almost time to go."
     }
   },
   "/concept-fables/0521-ecological-resilience": {
     "zh": {
-      "title": "绳子两边的草地",
-      "description": "事情过去一个冬天，两块草地都没人踩。为什么只有一边能收起绳子？"
+      "title": "你说春天就能拆的",
+      "description": "春天到了，我抱着排球来找姐姐。她把一根白绳卷回胳膊上，转头就走。"
     },
     "en": {
-      "title": "The Lawn on Either Side of the Rope",
-      "description": "Both lawns have been closed all winter. Why can Ruth take down the rope on only one side?"
+      "title": "You Said We’d Take It Down in Spring",
+      "description": "Spring at last. Volleyball under my arm, I went looking for my sister. She wound one white rope around her elbow and walked away."
     }
   },
   "/concept-fables/0522-carrying-capacity": {
     "zh": {
-      "title": "九十只的牌子",
-      "description": "每次去芦湾都数到九十只上下。学校要来观鸟，唐沐能把这写成湿地长期养得活的鸟数吗？"
+      "title": "我不肯盖那个章",
+      "description": "观鸟台上，接连三个星期天都有人数到九十只左右。今天刚好九十，我却把那张写着九十的牌子翻了个身。"
     },
     "en": {
-      "title": "A Sign for Ninety Birds",
-      "description": "Every count at the marsh comes in at about ninety. Can Tess put that number on a school sign as what the marsh can support long-term?"
+      "title": "I Wouldn’t Stamp It",
+      "description": "Three Sunday counts close to ninety. Today we got exactly ninety and I turned the sign with the ninety on it around."
     }
   },
   "/concept-fables/0522-trophic-cascade": {
     "zh": {
-      "title": "洞少的那排",
-      "description": "蜘蛛多的罩，毛虫难找，叶上的洞也少。弟弟想看清展签，先从旧照片里认出一片叶子。"
+      "title": "谁把字缝住了",
+      "description": "弟弟说，有人把苗圃的展签缝在网罩上了。他想借我一把剪刀，把字救出来。"
     },
     "en": {
-      "title": "The Row with Fewer Holes",
-      "description": "The enclosure with more spiders also has fewer caterpillars and fewer holes in the leaves. An old photograph gives Claire’s brother a leaf to check."
+      "title": "Who Sewed the Words Together?",
+      "description": "My brother wanted scissors to rescue the nursery sign. Somebody had sewn it to the mesh."
     }
   },
   "/concept-fables/0522-habitat-fragmentation": {
     "zh": {
-      "title": "花地没有变小",
-      "description": "新路让轮椅能平稳通行，花草也承诺原量补回。温室之间原有的一条低草带却可能从图上消失。"
+      "title": "两条路，谁走哪条",
+      "description": "邻居周阿姨说，去温室那条路，她要自己走。我的女儿捏着绿色铅笔，说她也要画一条。"
     },
     "en": {
-      "title": "The Beds Looked Just as Big",
-      "description": "A new path makes the greenhouse accessible and the builders will replace all the planting. The long strip that once joined the beds could still disappear."
+      "title": "Two Paths. Who Takes Which?",
+      "description": "Our neighbor Jo wanted to get to the greenhouse under her own steam. My daughter wanted to draw a second path in green pencil."
     }
   },
   "/concept-fables/0531-chemical-equilibrium": {
     "zh": {
-      "title": "停在八和十六",
-      "description": "数字停在八和十六，弟弟却看见一个点闪了。放慢之后，两种颜色仍然在互相转化。"
+      "title": "弟弟说，有东西眨眼睛",
+      "description": "科学馆里那块黑得像半夜的屏幕，在我俩手里停了。偏偏这时，后面排队的人越来越多。"
     },
     "en": {
-      "title": "Still at Eight and Sixteen",
-      "description": "The counter stays at eight and sixteen, but a dot flashes. In slow motion, the two colours are still turning into each other."
+      "title": "My Brother Saw It Blink",
+      "description": "The midnight-blue screen at the science museum froze on our turn. The line behind us kept growing."
     }
   },
   "/concept-fables/0531-activation-energy": {
     "zh": {
-      "title": "明明在下面",
-      "description": "铁盒明明在发射台下方，弹珠却接连滚了回来。换掉中间那截坡，盒子终于响了。"
+      "title": "谷底明明在下面",
+      "description": "我敢跟同桌打赌，屏幕上那个小红点，闭着眼睛都能滚到谷底去。"
     },
     "en": {
-      "title": "But It’s Down There",
-      "description": "The tin sits below the launcher, yet the marble keeps rolling back. Change the rise in the middle and the tin finally rings."
+      "title": "But the Valley’s Down There",
+      "description": "I’d bet my desk partner the red dot on our classroom screen could make it to the valley with its eyes closed."
     }
   },
   "/concept-fables/0531-stoichiometry": {
     "zh": {
-      "title": "还有一对翅膀",
-      "description": "做六只蝴蝶牌，周梨先按重量判断哪盘零件不够。第五袋装完，她才发现猜错了。"
+      "title": "最后一只蝴蝶",
+      "description": "我催姐姐快点儿送翅膀来。她刚找到一整箱，我又改了主意。"
     },
     "en": {
-      "title": "One Pair of Wings Left",
-      "description": "Leah has six bags to fill with butterfly badge parts. Going by weight, she asks for the wrong thing."
+      "title": "The Last Butterfly",
+      "description": "I texted my sister to hurry up with more wings. She’d just found a whole box when I changed my mind."
     }
   },
   "/concept-fables/0532-plate-tectonics": {
     "zh": {
-      "title": "第二幕还冒烟吗",
-      "description": "两张地图上都有朝中间的箭头，林禾却只在第一幕举起了纸烟。"
+      "title": "第二声铃响的时候",
+      "description": "弟弟好不容易争到一个角色。排练到一半，我才告诉他，第二幕可能轮不到他了。"
     },
     "en": {
-      "title": "Does It Smoke in Scene Two?",
-      "description": "Both maps have arrows pointing inwards. Maya saves the paper smoke for the first scene."
+      "title": "At the Second Bell",
+      "description": "My little brother had finally landed a part in our play. Halfway through rehearsal I had to tell him he might be out of the second scene."
     }
   },
   "/concept-fables/0532-deep-time": {
     "zh": {
-      "title": "两声之间",
-      "description": "两道落灰留下了参照，能给贝壳定出大致年代，却没法在录音里替它放准第三声敲击。"
+      "title": "贝壳的那一声",
+      "description": "我替博物馆录了一段讲解。最想录进去的那一声，妈妈说她也不知道放在哪儿。"
     },
     "en": {
-      "title": "Between Two Taps",
-      "description": "Two ash falls give Anna an age range for a fossil bed. Placing a third tap is harder."
+      "title": "A Tap for the Shells",
+      "description": "I recorded a museum guide. The sound I most wanted to put in was the one Mom couldn’t place."
     }
   },
   "/concept-fables/0532-rock-cycle": {
     "zh": {
-      "title": "门口又有砂了",
-      "description": "陈和想把扫来的砂压回缺角。石材店里，他先看到了能整块抬起的砂。"
+      "title": "才画好，怎么就不算了",
+      "description": "我给河边的一把砂画了张图。老师只把托盘歪了一下，图就不对了。"
     },
     "en": {
-      "title": "Sand by the Door Again",
-      "description": "Caleb wants to press swept-up sand into a chipped step. At the stone shop he finds a slab whose grains lift together."
+      "title": "I Thought I Was Finished",
+      "description": "I made a drawing about a handful of river sand. All my teacher did was tilt a tray and suddenly my drawing didn’t work."
     }
   },
   "/concept-fables/0533-conservation-of-energy": {
     "zh": {
-      "title": "月亮怎么变重了",
-      "description": "同一个纸月亮，两次都升到红线，摇起来却轻重不同。夏宁沿拉绳找到了一小片发温的毡布。"
+      "title": "谁在月亮里藏东西了",
+      "description": "排练时我用一只手，就能把月亮摇上天。到了晚上，两只手一起上，它才爬到半空。"
     },
     "en": {
-      "title": "Has the Moon Got Heavier?",
-      "description": "The same paper moon reaches the red mark twice, but one lift takes much more effort. Nina follows the cord to a warm patch of felt."
+      "title": "Who Hid Something in the Moon?",
+      "description": "At rehearsal I could crank the moon up with one hand. That evening I was using both hands and it was barely halfway up."
     }
   },
   "/concept-fables/0533-entropy": {
     "zh": {
-      "title": "冰箱背后的热风",
-      "description": "一盆水接走了茶的热，能不能让它自己把热还回去？叶岚和弟弟又看了一次温度计。"
+      "title": "把最后一句倒过来唱",
+      "description": "姐姐能把合唱团的歌倒过来唱。我弟想让一盆水也试试。"
     },
     "en": {
-      "title": "The Warm Air Behind the Fridge",
-      "description": "The water in the basin takes heat from the tea. Can that heat move back into the warmer tea on its own? Ellen and her brother check again."
+      "title": "Sing the Last Line Backwards",
+      "description": "My sister could sing the choir’s music backwards. My brother wanted to see if a bowl of water could do it too."
     }
   },
   "/concept-fables/0533-field-concept": {
     "zh": {
-      "title": "贴纸朝哪边",
-      "description": "同一个位置，换一颗球，力箭头就掉了个头。顾言只剩一张贴纸，该把那里的电场标成哪边？"
+      "title": "两支箭头在吵架",
+      "description": "我手上只剩一张白色的箭头贴纸。屏幕上的小球一换颜色，我就得把贴纸掉个头。"
     },
     "en": {
-      "title": "Which Way Should the Sticker Point?",
-      "description": "A different test ball makes the force arrow flip at the same spot. Ava has just one sticker for the field. Which way should it point?"
+      "title": "Two Arrows Having a Fight",
+      "description": "I had one white arrow sticker left. Every time I changed the color of the ball on the screen I had to turn the sticker around."
     }
   },
   "/concept-fables/0541-invariance": {
@@ -2182,332 +2182,332 @@ export default {
   },
   "/concept-fables/0923-ecological-systems-perspective": {
     "zh": {
-      "title": "桌边空着的那个位置",
-      "description": "阿乔已经发过两次开始时间。周宁进门时，别人印好的画又挂起来了。"
+      "title": "鲸鱼又没赶上",
+      "description": "我画了三次鲸鱼。图书馆的版画课上了三回，我连鲸鱼尾巴都没印出来。"
     },
     "en": {
-      "title": "Maya’s Empty Place at the Table",
-      "description": "Jo has sent the start time twice. When Maya gets to the library, the other prints are hanging above the sink again."
+      "title": "The Whale Missed the Bus Again",
+      "description": "Three sketches of a whale. Three meetings of the library print club. I hadn’t managed to print so much as a tail."
     }
   },
   "/concept-fables/0923-therapeutic-alliance": {
     "zh": {
-      "title": "他是来改裤脚的",
-      "description": "又一排练习布摆好了，莫林第三次却没来。他回来是想拿那条一直没改好的裤子。"
+      "title": "您能先停一下吗",
+      "description": "我在社区缝补桌前练了两回直线。第三回，我只想拿了裤子走人。我那条裤子倒是回回都在。"
     },
     "en": {
-      "title": "The Fold He Came For",
-      "description": "Another row of fabric strips is ready and Mo misses his third slot. When he comes back, he wants the trousers he brought in."
+      "title": "Could You Stop a Minute?",
+      "description": "Two sessions at the community sewing table, two lots of straight lines. On my third visit all I wanted was to take my trousers home."
     }
   },
   "/concept-fables/0923-motivational-interviewing": {
     "zh": {
-      "title": "买完面包以后",
-      "description": "邻居把周六七点的菜地值班表递过来。任凯想种豆子，也想和女儿好好吃顿早饭。"
+      "title": "给豆子搭的架子",
+      "description": "我女儿已经攒了七根棍子，要给豆子搭架子。那包豆种在我抽屉里躺了三个星期，连个口都没拆。"
     },
     "en": {
-      "title": "After the Bakery",
-      "description": "A neighbour offers Alex a seven o’clock slot at the garden. Alex wants to grow beans with his daughter and wants to keep Saturday breakfast with her."
+      "title": "After We Buy the Bread",
+      "description": "My daughter had collected seven sticks for the beans to climb. The seed packet had sat unopened in my drawer for three weeks."
     }
   },
   "/concept-fables/1011-invisible-labour": {
     "zh": {
-      "title": "外婆来住的那个周五",
-      "description": "阿哲记得自己背过外婆的书袋，却直到外婆被楼门拦住才发现，提前问几点到、备门卡也有人一直在做。"
+      "title": "电话算在哪一小时里",
+      "description": "周太太付我一星期六个小时的工钱。熨衬衫，洗碗，打扫。那天她问，怎么我一请假，家里就什么都赶在了一起。"
     },
     "en": {
-      "title": "The Friday Gran Came to Stay",
-      "description": "Adam remembers carrying Gran’s bag. When she has no way through the front door, he sees the work of checking her plans and making sure she can get in."
+      "title": "Which Hour Did the Calls Go In?",
+      "description": "Mrs Zhou paid me for six hours a week. Ironing, dishes, cleaning. When I took time off she rang to ask how everything had managed to happen at once."
     }
   },
   "/concept-fables/1011-standardisation-personalisation": {
     "zh": {
-      "title": "三只开口朝外的杯子",
-      "description": "两户人家用同一张检查单。江姨伸手碰到高杯后，宋梅保留共用的清洗步骤，把三只小杯放到江姨选的位置。"
+      "title": "你听听明天早上",
+      "description": "我给江姨收好三只杯子，照例在检查单上打了个勾。她问我：“你等会儿再走，听听明天早上是什么动静。”"
     },
     "en": {
-      "title": "Three Handles Facing Out",
-      "description": "Both households use the same checklist. Mei keeps the shared washing and drying steps and lets Edie choose a way to reach her cups easily."
+      "title": "Listen to Tomorrow Morning",
+      "description": "I put Mrs Jiang’s cups away and ticked off the job. “Stay a minute,” she said. “I want you to hear tomorrow morning.”"
     }
   },
   "/concept-fables/1011-cross-contamination": {
     "zh": {
-      "title": "白盘上那道蓝线",
-      "description": "布还白着，白盘上却有一道蓝线。周琪用两只都没碰过印花台的展示盘做对照，找到颜色怎么绕了过来。"
+      "title": "谁给盘子画了蓝边",
+      "description": "我们要拍的是一套纯白的陈列盘。照片放大，同学们倒一致选中了那只蓝边的。"
     },
     "en": {
-      "title": "The Blue Line on the White Plate",
-      "description": "The cloth still looks white. A blue line on a clean-looking display plate makes Ellie trace what the cloth touched before it reached the plate."
+      "title": "Who Painted the Blue Rim?",
+      "description": "We were taking pictures of plain white display plates. Everyone chose the one with the blue line."
     }
   },
   "/concept-fables/1012-hair-and-skin-structure": {
     "zh": {
-      "title": "新长的是哪一头",
-      "description": "额前的头发又长了一截。齐漫望着橡皮筋上挂住的分叉发梢，不知道等一等会不会也合起来。"
+      "title": "它们俩什么时候才能长回去",
+      "description": "合照还有半个钟头，我被自己的一根头发拽住了。好不容易把它从橡皮筋里解下来，才发现它有两条尾巴。"
     },
     "en": {
-      "title": "Which End Is New?",
-      "description": "The hair at Elise’s forehead has grown. She looks at the split end caught in her hair tie and wonders whether waiting will make it close too."
+      "title": "When Will the Two Ends Grow Together?",
+      "description": "Half an hour to our group picture and I was caught by a single hair. When I finally freed it from the elastic I found it had two tails."
     }
   },
   "/concept-fables/1012-colour-chemistry": {
     "zh": {
-      "title": "两束都写了银灰",
-      "description": "两束头发共用一张“银灰”标签，在摄影灯下却一束偏暖，一束偏冷。"
+      "title": "银灰怎么有两个",
+      "description": "导演请我去服装间拿银灰色那顶假发。我从样品袋里摸出两束，一冷一暖，两束都叫银灰。"
     },
     "en": {
-      "title": "Both Swatches Said Silver Grey",
-      "description": "Both swatches say “silver grey.” Under the photograph lamp one looks warmer and the other cooler."
+      "title": "Two Kinds of Silver Grey",
+      "description": "The director sent me for the silver-grey wig. I pulled two samples out of the bag. One warm, one cool. Both silver grey."
     }
   },
   "/concept-fables/1012-ethical-consultation": {
     "zh": {
-      "title": "把那几张照片先收起来",
-      "description": "赵敏原来只想梳一下眉尾。看到几张修过的示范照，她不知不觉开始在镜子里数还有哪里不像。"
+      "title": "请把镜子空出来",
+      "description": "我只是想让右边眉毛翘起来的那一小撮服帖一点。那天晚上，我却对着手机，把脸往左转了又往右转，差点忘了起初只想梳梳眉毛。"
     },
     "en": {
-      "title": "Put Those Photos Away for a Minute",
-      "description": "Mira came in to smooth a stray eyebrow. A few retouched sample photographs make her look for other things to change."
+      "title": "Could We Clear the Mirror?",
+      "description": "I went in to smooth a tuft at the end of one eyebrow. That night, turning my face this way and that, I nearly forgot what I’d gone in for."
     }
   },
   "/concept-fables/1013-service-dominant-logic": {
     "zh": {
-      "title": "那条路从茶杯底下过",
-      "description": "下午茶的三层架挡住半张旧照片。两姐妹要讲给外孙女听的上学路，就停在茶杯前。"
+      "title": "第一支曲子，能等等吗",
+      "description": "那天夜里，头盘送出去是什么样，端回来还是什么样。小提琴已经拉到第二首，那位女士两只手还夹在膝盖里。"
     },
     "en": {
-      "title": "The Road Went Under a Teacup",
-      "description": "The afternoon-tea stand covers half an old photograph. The school route the sisters want to show their granddaughter stops at the teacups."
+      "title": "Can the First Song Wait?",
+      "description": "The first course came back exactly as it had gone out. The violinist was on his second tune and the woman still had both hands tucked between her knees."
     }
   },
   "/concept-fables/1013-service-recovery-paradox": {
     "zh": {
-      "title": "衣袋里少了条围巾",
-      "description": "陈茵拿错的围巾要赶在演出前找回来。那次取件的满意分比上回顺利拿件还高，经理却仍补了一道核对。"
+      "title": "围巾拿错那天，我给了五分",
+      "description": "上次从这家旅馆取衣物，前后不到一分钟，我给了四分。今天，经理拿了一条土黄色的围巾给我。"
     },
     "en": {
-      "title": "The Scarf Missing from the Bag",
-      "description": "Helen needs her own scarf back before the show. She rates the recovery above her last trouble-free collection. The manager adds a check anyway."
+      "title": "Five Stars on a Five-Minute Promise",
+      "description": "Last time it took less than a minute to collect my things. I gave the hotel four out of five. Today the manager handed me a mustard-yellow scarf."
     }
   },
   "/concept-fables/1013-revenue-management": {
     "zh": {
-      "title": "五点那桌留不留",
-      "description": "最后一张五点桌有人肯提前订。唐盈看了演出日的记录，留了桌，还有一种结果要等到五点才会知道。"
+      "title": "五点，四把椅子",
+      "description": "收银机旁边，电话又响了。窗边最后一张四人桌，我正拿不准该不该把它留给看戏回来的人。"
     },
     "en": {
-      "title": "Hold the Five O’Clock Table?",
-      "description": "A caller will book the last five o’clock table now. Nell checks the show-day numbers and keeps the table open. The actual result will have to wait."
+      "title": "Four Chairs at Five",
+      "description": "The phone rang beside the till. One table for four left by the window. Should I save it for people coming back from the show?"
     }
   },
   "/concept-fables/1014-progressive-overload": {
     "zh": {
-      "title": "胶带线又往后移了",
-      "description": "小陶每周都想离筐更远一点。到了最远那道线，沙包在筐前停住了。"
+      "title": "别急着捡",
+      "description": "妹妹在场边张开袋子，等着捡我扔短了的红沙包。这回，她可得往别处找了。"
     },
     "en": {
-      "title": "The Tape Line Moved Again",
-      "description": "Rory wants to stand farther from the bowl each week. At the far line his red beanbag stops short."
+      "title": "Don’t Pick It Up Yet",
+      "description": "My sister had her sack open, ready to fetch the red beanbag from its usual spot on the grass. This time she’d have to look somewhere else."
     }
   },
   "/concept-fables/1014-periodisation": {
     "zh": {
-      "title": "留给那个周六",
-      "description": "黎澄已经画好四个单打比分空格。阿里的球拍碰上她的球拍，提醒他们开放日要打的是双打。"
+      "title": "下一个球归谁",
+      "description": "我给球台边的日历添了四格，预备记单打比分。画到第四格，阿里把球拍搁到了纸上。"
     },
     "en": {
-      "title": "The Saturday They Were Saving For",
-      "description": "Nina has already drawn four more boxes for singles scores. A tap of paddles reminds her that the open-day match is doubles."
+      "title": "Whose Ball Is It?",
+      "description": "I drew four boxes on the calendar by the table for our singles scores. As I finished the fourth one Ali put his bat down on the page."
     }
   },
   "/concept-fables/1014-constraints-led-approach": {
     "zh": {
-      "title": "空当换了一边",
-      "description": "小宋照着脚边的胶带滚球，泡沫球却撞上了挡板。两扇门里，这次空着的是另一扇。"
+      "title": "这回球怎么又回来了",
+      "description": "一星期里，我顺着地上的箭头滚了几十次球。等梅教练过来看，球却原路滚回了我的鞋尖。"
     },
     "en": {
-      "title": "The Gap Was On the Other Side",
-      "description": "Leo follows the tape by his shoe and the foam ball hits a blocker. This time the other gate is open."
+      "title": "Why Did the Ball Come Back?",
+      "description": "All week I’d rolled a ball along the arrow on the floor. When Mae came to watch, it rolled right back to my toes."
     }
   },
   "/concept-fables/1015-tourism-carrying-capacity": {
     "zh": {
-      "title": "今天明明还有票",
-      "description": "公园今天还有六十张票。可孩子要去的看鸟窗前，赵姐已经拉上了绳。"
+      "title": "还有六十张票呢",
+      "description": "妈妈手里有两张票，牌子上说今天还卖六十张。去看鸟的那条小路，却刚刚拦上了一根绳。"
     },
     "en": {
-      "title": "There Were Still Tickets Today",
-      "description": "The park has sixty tickets left today. At the path to the window for watching birds, Gail has already put up a rope."
+      "title": "But There Are Sixty Tickets Left",
+      "description": "Mum had two tickets and the board said the park had sixty more for sale. Someone had just tied a rope across the path to the bird window."
     }
   },
   "/concept-fables/1015-experience-economy": {
     "zh": {
-      "title": "那张票印歪了",
-      "description": "每张纪念票都印着同一个站名。小木想印的，却是外婆小时候下车的那一站。"
+      "title": "给我那只歪的",
+      "description": "橱柜里两只茶杯，一只印了金字，一只把手安得低，还歪到了一边。女儿每回都要后面那只。"
     },
     "en": {
-      "title": "The Ticket That Came Out Crooked",
-      "description": "Every souvenir ticket carries the same station. Alfie wants one for the place his nan used to get off the train."
+      "title": "Pass Me the Crooked One",
+      "description": "Two cups in our cupboard. Gold lettering on one. A low, crooked handle on the other. My daughter always asks for the second one."
     }
   },
   "/concept-fables/1015-tourism-leakage": {
     "zh": {
-      "title": "账单印着村子的名字",
-      "description": "游客付了一百元，票据印着山谷村。小邱把收款拆开核对，发现纸封套里还有一笔会离村的款。"
+      "title": "听见哪只碗在响",
+      "description": "港口来了一船客人。我从一份旅费里挑出一百块，换成一百枚硬币。纳洛指着碗问，鱼钱在哪儿？"
     },
     "en": {
-      "title": "The Receipt Had the Village Name on It",
-      "description": "A visitor pays one hundred euros for a walk and gets a receipt bearing the village name. Sam looks at the payments and finds another outgoing cost in the booklet sleeve."
+      "title": "Which Bowl Do You Hear?",
+      "description": "A ferryful of visitors came into the harbour. I counted a hundred coins to trace part of one guest’s bill. Nalo pointed at the bowl. Where was the money for his fish?"
     }
   },
   "/concept-fables/1021-sanitation-service-chain": {
     "zh": {
-      "title": "照片只拍到门口",
-      "description": "市集的绿门刚刷好。梁雪准备贴“全天开放”，却发现过去暂停使用的原因在门外还没有接上的服务。"
+      "title": "请您再拍一张",
+      "description": "早报上那排雪白的瓷砖，我认得。往旁边再多拍两步，就能拍到我的车。"
     },
     "en": {
-      "title": "The Photo Stopped at the Door",
-      "description": "The green door has fresh paint. May is ready to post “Open all day” until she sees why last week’s service stopped beyond that doorway."
+      "title": "One More Picture, Please",
+      "description": "I knew those white tiles in the morning paper. A couple of steps to the side and the picture would have included my truck."
     }
   },
   "/concept-fables/1021-wash-behaviour-change": {
     "zh": {
-      "title": "门后有一块肥皂",
-      "description": "孩子会念吃饭前洗手的画，却跟队走过水池。杨真看看肥皂放哪儿、队伍怎样走，再观察同一组人。"
+      "title": "谁把肥皂的角磨圆了",
+      "description": "我们把那块肥皂称了两遍。秤上的数字没变，来吃晚饭的孩子倒是一个都没答错。"
     },
     "en": {
-      "title": "There Was Soap Behind the Door",
-      "description": "Children can read the handwashing poster and still go straight to lunch. May follows their route and looks at what it takes to stop."
+      "title": "Who Rounded the Corners?",
+      "description": "We weighed the soap twice. The number stayed the same. Every child who came to supper knew the right answer."
     }
   },
   "/concept-fables/1021-wastewater-surveillance": {
     "zh": {
-      "title": "那条线只有一半的城",
-      "description": "图上第二周数值比第一周高。男孩指着地图边上没接入的一片屋子，陆思重新检查这条线可以代表哪里。"
+      "title": "这里要写几个人",
+      "description": "市长给我的空白卡片比我的手还大。他说，数字也得写大一点，后排才看得见。"
     },
     "en": {
-      "title": "The Line Covered Half the Town",
-      "description": "A boy asks about houses beyond the blue line. Sam checks what the fictional wastewater readings cover before writing about a rising number."
+      "title": "How Many People Shall I Write?",
+      "description": "The mayor gave me a blank card bigger than my hand. Big numbers too, he said. Think of the people in the back row."
     }
   },
   "/concept-fables/1022-hierarchy-of-controls": {
     "zh": {
-      "title": "工作台旁边的飘带",
-      "description": "故事节还没开，送书车就勾歪了欢迎纸带。再过一趟前，许琴得给推车和招牌都找到地方。"
+      "title": "别给我画第三只手",
+      "description": "布置活动室那天，我在图纸上给妈妈画了一只手，才想起来她已经有两只了。"
     },
     "en": {
-      "title": "The Streamer Beside the Worktable",
-      "description": "A book trolley catches the welcome streamer before the story festival opens. Before the next trip, Ada needs room for the trolley and a place for the sign."
+      "title": "Don’t Give Me a Third Hand",
+      "description": "I’d just drawn Mum a hand on my floor plan when I remembered she already had two."
     }
   },
   "/concept-fables/1022-swiss-cheese-model": {
     "zh": {
-      "title": "拐角那块水",
-      "description": "拐角前，书在箱里滑了一下。徐晶绕到敞开的门后，才看见那张该在转弯前看见的牌。"
+      "title": "第五根红线",
+      "description": "厂长叫我去找一卷红线。我回来时，白板上已经写了一个红色的名字。"
     },
     "en": {
-      "title": "The Puddle Around the Corner",
-      "description": "Two books slide to the end of a box on the turn. Grace finds the warning sign after she walks around the open door."
+      "title": "The Fifth Red String",
+      "description": "The factory manager sent me for a ball of red string. When I got back there was already a name in red on the board."
     }
   },
   "/concept-fables/1022-normalisation-of-deviance": {
     "zh": {
-      "title": "没标的那个箱子",
-      "description": "后门的箱子没挂标牌，带她的人说这就是空箱。梁可拉了一下，纸边皱了，箱子还在原地。"
+      "title": "八点零九分",
+      "description": "我给渡船记了七年的开船时间。最想把那本簿子藏起来的一天，船只晚了九分钟。"
     },
     "en": {
-      "title": "The Box Without a Tag",
-      "description": "Nina was told a box without a tag by the back door was empty. She tugs. The rim crumples, and the box stays where it is."
+      "title": "Nine Minutes Past Eight",
+      "description": "I kept the ferry’s departure log for seven years. The day I most wanted to hide it, we were only nine minutes late."
     }
   },
   "/concept-fables/1031-deterrence": {
     "zh": {
-      "title": "留在原处的星星",
-      "description": "黄星星就在小陶够得着的地方。图书馆拼片桌上，他伸出了两个手指。"
+      "title": "还得拆第二封",
+      "description": "我替河两岸的镇议会跑了十年腿。头一回见两家肯把印盖在同一张纸上，还一连盖了两张。"
     },
     "en": {
-      "title": "The Star That Stayed Where It Was",
-      "description": "The yellow star is within easy reach. Theo puts out two fingers at the library tile table."
+      "title": "Open the Other Letter",
+      "description": "In ten years of running messages between two market towns I’d never seen both seals on one sheet of paper. Now I had two such sheets."
     }
   },
   "/concept-fables/1031-ooda-loop": {
     "zh": {
-      "title": "那不是买票的队",
-      "description": "第二个验票台已经开了，博物馆门口的队伍却几乎没动。莫娜绕到队伍前面才知道大家在等什么。"
+      "title": "铜管乐队还在等谁",
+      "description": "我给铜管乐队多借了四十张椅子。开场前，我恨不得把它们全藏起来。"
     },
     "en": {
-      "title": "The Line That Wasn’t for Tickets",
-      "description": "A second check-in desk opens, and the museum line barely moves. Mona walks up to the front to find out what people are waiting for."
+      "title": "Who’s the Band Waiting For?",
+      "description": "I’d borrowed forty extra chairs for the brass band concert. Just before we were due to start I wanted to hide every one."
     }
   },
   "/concept-fables/1031-civilian-control": {
     "zh": {
-      "title": "路线表上的两格签名",
-      "description": "集市已经给借书车留了位置。顾言手里拿着钥匙，路线表却还有一格等人签名。"
+      "title": "我的印小了一圈",
+      "description": "河水退了。我以为盖完这枚印就能走，书记员却把盒子扣上了。"
     },
     "en": {
-      "title": "Two Boxes on the Route Form",
-      "description": "The fair has saved a space for the library van. Alex has the key in her hand, and there is a route form to sign."
+      "title": "My Stamp Was One Size Smaller",
+      "description": "The river had fallen. I thought I was one stamp away from leaving when the clerk snapped the case shut."
     }
   },
   "/concept-fables/1032-situational-crime-prevention": {
     "zh": {
-      "title": "第三把才是我的",
-      "description": "黑伞看着都一样。戏院门上写着要拿自己的那把，就连伞主人也得撑开才找得到标记。"
+      "title": "我把旧自行车留在了车站",
+      "description": "她两只手还捏着头盔带子。窗外最后几辆车已经被骑走了。"
     },
     "en": {
-      "title": "The Third One Is Mine",
-      "description": "The black umbrellas all look alike. The sign asks people to take their own, but the owner has to open one to look for her mark."
+      "title": "I Left My Old Bike at the Station",
+      "description": "She was still winding the strap of her helmet round her fingers. Outside, the last few bikes were gone."
     }
   },
   "/concept-fables/1032-layered-security": {
     "zh": {
-      "title": "纸船停在第几张桌",
-      "description": "盒子没压坏，托盘也没滑。清点表已经打过钩，小纸船却还没到展桌。"
+      "title": "三个人都打了勾",
+      "description": "船没到。送船的人倒到了三个，站成一排给我看他们的勾。"
     },
     "en": {
-      "title": "Which Table Gets the Paper Boat?",
-      "description": "The boat’s box and tray did their jobs. The register has a tick. The display table is still empty."
+      "title": "Three Ticks and No Boat",
+      "description": "The boat hadn’t arrived. The three people delivering it had. They lined up to show me their ticks."
     }
   },
   "/concept-fables/1032-de-escalation": {
     "zh": {
-      "title": "预约条上是哪间房",
-      "description": "两张预约都是七点，两个人都以为是眼前这张桌。梁音先听他们急着做什么。"
+      "title": "请您再念慢一点",
+      "description": "我握了半天扶手，到那一刻才觉得，原来它是凉的。"
     },
     "en": {
-      "title": "Which Room Was on the Booking?",
-      "description": "Two booking slips say seven and both people think they have the same table. Lena starts by asking what each needs to do."
+      "title": "Say That Again, Slowly",
+      "description": "I’d held the rail for twenty minutes. Only then did I notice how cold it was."
     }
   },
   "/concept-fables/1041-induced-demand": {
     "zh": {
-      "title": "空出来的十分钟",
-      "description": "桥头新车道通了，周雪提早十分钟到外公家，又添了星期四的一趟。几个月后再排队，她发现车流里有几类不同的改变。"
+      "title": "姐，你往左看",
+      "description": "大桥多了一条车道。头一天，我白捡了二十分钟。第二年，我跟我姐隔着两扇车窗玩起了猜拳。"
     },
     "en": {
-      "title": "The Ten Minutes We Got Back",
-      "description": "A new lane gets Lucy to Grandad’s ten minutes early, and she adds a Thursday visit. Months later she sees several different reasons why more cars are showing up."
+      "title": "Sis, Look Left",
+      "description": "The new lane saved me twenty minutes on day one. By the second year my sister and I were playing rock, paper, scissors through two windows."
     }
   },
   "/concept-fables/1041-network-topology": {
     "zh": {
-      "title": "过不了圆点怎么办",
-      "description": "三条线都能到图书馆。圆夹一拿走，孩子们发现看着各走各的三列车，都要经过同一个站。"
+      "title": "过海湾，得买几张票",
+      "description": "我的车票能把我送到下一支队伍后面。"
     },
     "en": {
-      "title": "When the Round Peg Comes Out",
-      "description": "Three toy routes can reach the library. One round clip comes out and the children discover that all three depended on the same station."
+      "title": "How Many Tickets Across the Bay?",
+      "description": "My ticket took me just far enough to join another queue."
     }
   },
   "/concept-fables/1041-last-mile-integration": {
     "zh": {
-      "title": "下车以后还有多久",
-      "description": "许佳把火车到站时间截图发给乐团，排练老师却问她答应的是到站还是到教室。"
+      "title": "你说的是站台，还是排练室",
+      "description": "我给团长发了个到达时间。她把钥匙插进门锁的时候，我和两副谱架还在河的这头。"
     },
     "en": {
-      "title": "How Long After the Train?",
-      "description": "Alice sends the orchestra a screenshot of her train arrival. The teacher asks whether that means the station or the rehearsal room."
+      "title": "The Platform or the Room?",
+      "description": "I sent our conductor my arrival time. When she turned the key, two music stands and I were still across the river."
     }
   }
 };
