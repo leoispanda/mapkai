@@ -328,29 +328,63 @@
       "fieldCode": "0912",
       "fieldTitle": "Medicine",
       "fieldTitleZh": "医学",
-      "title": "Three Hands in the Back Row",
-      "titleZh": "最后一排有三只手",
-      "summary": "Cara thinks about the student’s hearing first. Then she turns the page and sees three raised hands on the seating plan.",
-      "summaryZh": "最后一排有人听不清问题，陈葵先想到他的听力。翻到背面，座位图上却有三个人举过手。",
+      "title": "My Patient Had One Line",
+      "titleZh": "我的病人只说了一句话",
+      "summary": "My brother got one line to play a patient. I got a pad of yellow notes and couldn’t bring myself to throw one away.",
+      "summaryZh": "弟弟领到一句台词就当上了病人。我领到一沓黄便签，一张也没敢扔。",
       "storyParagraphs": [
-        "“Would you like a handout?” The volunteer slid a sheet across the table. The paper case at the medical school’s open day began with one line. “I sit in the back row and sometimes can’t hear the questions.” Cara looked at three empty lines underneath. On the first she wrote, “Something about his own hearing.” She hadn’t expected one sentence to take up a whole side.",
-        "On the back was a sketch of a classroom with six rows. The student sat at the back. Two people beside him had also raised their hands and asked the teacher to repeat a question. He hadn’t noticed the same thing when talking to someone at the library. Cara reached for her eraser. The instructor put a hand on the sheet. “Keep it for now. Which explanation would you ask about first?”",
-        "Cara took two sticky notes. On one she kept the suggestion about his hearing. On the other she wrote the distance from the teacher and possible noise in the room. What happened if the same teacher spoke as usual in the same room and the student moved closer? The instructor handed out the next sheet. From the front row, the student had said things sounded clearer. That made Cara want to ask about the seat and the room first. It couldn’t tell her how much distance, background sound or his own hearing each had to do with it.",
-        "The queue at the table was growing. Cara moved the classroom note to the top without throwing the first one away. In the last box on the practice case she wrote what had made her switch the order of the notes. She left the diagnosis blank."
+        "My brother sat in the back row and cupped a hand behind his ear.",
+        "“Back here I often can’t hear the teacher’s questions.”",
+        "I waited for the rest.",
+        "He flipped over the slip of paper in his hand. Blank. “That’s my lot, sis. Your turn.”",
+        "At the medical school open day he’d drawn the part of a patient. I’d been given a white coat big enough for two of me and a pad of sticky notes.",
+        "I wrote “Maybe his hearing has changed.” Before I could stick it on his chart a student handed me a photo.",
+        "“His class. The teacher just asked who had trouble hearing.”",
+        "Three hands in the back row.",
+        "“Where were those three sitting?” I asked.",
+        "She pointed at the picture. I felt my face go hot. All in the back row, of course.",
+        "“Could it be the distance from the teacher and noise in the room?” I filled a second note.",
+        "I was about to screw up the first when my brother said, “How do you know my hearing’s fine?”",
+        "Fair point. I stuck them up side by side. “What if you sit closer to the front with the same teacher?”",
+        "The student nodded. Only then did my brother fish a second slip out of his pocket. He picked up his bag and moved up a few rows.",
+        "“Much better.”",
+        "I moved the note about the room and his seat up a space. My brother looked at the one underneath.",
+        "“Keeping that one?”",
+        "“Yep. Next I want to know how well you hear people in other places.”",
+        "His hand went to his pocket again.",
+        "I watched it.",
+        "“Honestly, that’s all.” He turned both pockets inside out for me."
       ],
       "storyParagraphsZh": [
-        "“要一份讲义吗？”志愿者把纸往桌上一滑。医学院开放日的纸上病例只有一句：“我坐在最后一排，常听不清问题。”陈葵看着后面空着的三条线，第一条先写了“也许是他听力有变化”。她没想到有人把一句话单独印了一面。",
-        "翻到背面，一张画了六排座位的小图。学生坐最后一排，他左右还有两个人也举过手，请老师重复。他在图书馆和人说话，却没有碰到同样的事。陈葵拿起橡皮，差点把第一条擦了。老师把纸按住了：“先留着。什么解释变得更值得往下问？”",
-        "陈葵拿来两张便签。一张写个人听力，另一张写最后一排离讲台远，加上房间里可能有杂音。她问，如果请同一个老师在同一间教室用平常声音讲话，他挪到前排后听得怎样？老师才把下一张纸发下来。换到前排，学生说听起来清楚些。这让陈葵想先问座位和房间，却还不能单独说明隔得远、背景声，或者学生自己的听力各起了多大作用。",
-        "排到这个摊位的人开始变多。陈葵把教室那张便签挪到最上头，没有把原先那张扔掉。在这份模拟病例的最后一格，她没有填病名，只写下哪个线索让两张纸换了位置。"
+        "弟弟坐在最后一排，往耳朵后头拢了一只手。",
+        "“我坐在这儿，老听不清老师的问题。”",
+        "我等着他往下说。",
+        "他把手里的纸条一翻，背面空空的。“就这么多。姐，该你了。”",
+        "医学院开放日，弟弟领到一张扮病人的纸条。我领到一件大得能把我装两次的白大褂，还有一沓黄便签。",
+        "我写下“可能是听力有变化”，刚想把便签贴到他的病例上，负责带我们的学姐递来一张照片。",
+        "“这张是他那节课拍的。老师问，刚才谁没听清？”",
+        "最后一排举着三只手。",
+        "我又问了一句：“他们三个坐哪儿？”",
+        "学姐指指照片。我脸一下红了。都在最后一排呀。",
+        "“会不会是离老师太远，教室里又吵？”我写了第二张。",
+        "我正要揉掉第一张，弟弟忽然问：“你怎么知道我耳朵就一定好？”",
+        "也是。我把两张便签并排贴好。又问：“上同一个老师的课，换到前面听呢？”",
+        "学姐点点头，弟弟这才从口袋里掏出第二张纸条，拎起书包往前挪了几排。",
+        "“好多了。”",
+        "我把写着座位和教室的那张往上挪了一格。弟弟看了看下面那张。",
+        "“这张留着？”",
+        "“留着。下回我还得问问你，在别的地方听人讲话怎么样。”",
+        "他伸手又去摸口袋。",
+        "我盯着他的手。",
+        "“真没了。”他翻出两只空口袋给我看。"
       ],
       "conceptName": "Differential diagnosis",
       "conceptNameZh": "鉴别诊断",
       "explanationParagraphs": [
-        "A differential diagnosis is a set of possible explanations that can be reconsidered as more evidence comes in. In the paper exercise, a change in the student’s hearing was one possibility to explore. Classmates struggling to hear in the same row and clearer sound from the front made the seat and room worth asking about earlier. The order changed while both notes stayed on the table."
+        "Differential diagnosis involves considering several explanations, changing their priority as evidence arrives and deciding what to investigate next. Several pupils in one row had trouble and a move to the front helped. Seating and room conditions deserve a closer look. Individual hearing remains an open question."
       ],
       "explanationParagraphsZh": [
-        "鉴别诊断是在证据还不完整时考虑几种可能解释，根据新信息调整判断的先后与下一步。在纸上练习里，“他自己听力有变化”是一条线索待核的解释。发现同排也有人没听清、到前排又听得清时，环境和座位变得更值得查。解释的先后变了，两张便签仍都能留下。"
+        "鉴别诊断要在资料有限时提出几种可能，随着新信息调整判断，再想下一步需要查什么。同排好几个人听不清，换到前面又好些，座位和教室的情况就值得先问。个人听力怎样仍需另查。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -361,52 +395,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "问哪种解释符合眼前线索，以及哪条信息会让次序改变。",
-        "diagramTitle": "两张便签什么时候换了位置",
+        "intro": "第二张便签为什么能往上挪？",
+        "diagramTitle": "弟弟口袋里的两句话",
         "diagramSteps": [
-          "写下起始问题",
-          "提出可能解释",
-          "找不同情境的线索",
-          "用新线索排一下顺序",
-          "标清还不确定什么"
+          "坐在后面听不清",
+          "同排三只手",
+          "挪到前排"
         ],
         "diagramStepNotes": [
-          "虚构学生说坐最后一排时常听不清。",
-          "同时保留个人听力与距离、环境声等可能。",
-          "后排另外两人也请老师重复，该学生坐前排听得更清楚。",
-          "先去了解座位和教室的条件，同时保留个人因素。",
-          "未分清距离和环境声的作用，也没有对虚构学生下诊断。"
+          "个人听力是一个可能。课堂环境也可能有影响。",
+          "同一个位置上，别人也遇到了困难。",
+          "这次能听清些，接着可以去了解别的场合。"
         ],
         "mapping": [
-          "两张写着不同解释的便签 → 并行保留的可能性。",
-          "座位与其它同学的新信息 → 可让解释重新排序的线索。"
+          "坐在后面听不清 → 个人听力是一个可能。课堂环境也可能有影响。",
+          "挪到前排 → 这次能听清些，接着可以去了解别的场合。"
         ],
-        "boundary": "线索只支持下一步问什么；真实的鉴别诊断还要由临床人员在实际情境下评估，并考虑漏掉重要解释的后果。",
-        "reflection": "一名虚构学生戴着眼镜坐在投影教室后排，说看不清。后排也有别人看不清，他读纸本没有这个困难。你会保留哪几种解释，想用什么对照分辨？这些信息够给他下诊断吗？"
+        "boundary": "这是模拟练习。真实诊断还需临床评估，也要考虑漏掉重要情况的后果。",
+        "reflection": "要是教室外的谈话也常听不清，你会把哪个问题提到前面？"
       },
       "module": {
-        "intro": "Ask which explanations fit the clues and what information would change their order.",
-        "diagramTitle": "When the two notes swap places",
+        "intro": "Why move the second note up?",
+        "diagramTitle": "Two lines from a pocket",
         "diagramSteps": [
-          "Start with the problem",
-          "List possible explanations",
-          "Find clues in other settings",
-          "Update the order",
-          "Keep track of what remains uncertain"
+          "Trouble at the back",
+          "Three hands",
+          "Move forward"
         ],
         "diagramStepNotes": [
-          "The fictional student struggles to hear questions from the back row.",
-          "Keep his own hearing in mind alongside distance and room noise.",
-          "Two neighbours also ask the teacher to repeat things, and he can hear more clearly from the front.",
-          "Ask about the seat and room first, while keeping hearing in mind.",
-          "The exercise cannot isolate the sound conditions or settle a diagnosis."
+          "Personal hearing and the classroom setting could both matter.",
+          "Other people in the same row had trouble too.",
+          "Hearing was easier here. Asking about other settings could help."
         ],
         "mapping": [
-          "Two notes with possible explanations → Alternatives held open.",
-          "Clues from other seats and other people → Evidence that can change the order."
+          "Trouble at the back → Personal hearing and the classroom setting could both matter.",
+          "Move forward → Hearing was easier here. Asking about other settings could help."
         ],
-        "boundary": "These clues help choose the next question. A real differential diagnosis requires clinical assessment in context, including which important explanations would be costly to miss.",
-        "reflection": "A fictional student with glasses cannot read the projected image from the back row. Other people in that row have the same problem, and the student can read printed handouts. What explanations would you keep open, and what comparison would help distinguish them? Is there enough for a diagnosis?"
+        "boundary": "This is a simulation. Real diagnosis requires clinical assessment, including the consequences of missing something important.",
+        "reflection": "If conversations outside class were often hard to hear too, what would you move up the list?"
       }
     },
     {
@@ -416,29 +442,59 @@
       "fieldCode": "0912",
       "fieldTitle": "Medicine",
       "fieldTitleZh": "医学",
-      "title": "She Counted Two Red Piles",
-      "titleZh": "她数了两堆红牌",
-      "summary": "The sign says the game finds nine out of ten marked cards. Lea wants to know how many of the red cards really have a mark.",
-      "summaryZh": "牌架说十张标记牌能筛中九张。叶可拿到的是红牌，想知道其中到底有多少真有记号。",
+      "title": "He Handed Me the White Card",
+      "titleZh": "他把那张白牌递给了我",
+      "summary": "I had nine red cards with stars on the back. My little brother insisted I take ten more.",
+      "summaryZh": "我明明挑中了九张带星星的红牌，弟弟偏说，还有十张也得算我的。",
       "storyParagraphs": [
-        "There was a card game at the health exhibition. Lea drew a red card and the volunteer asked how many red cards she thought really had a mark hidden on the back. The sign above the rack said, “Finds nine out of ten marked cards.” Lea wrote ninety percent and took her red card up to get it stamped.",
-        "The volunteer brought over a box with two layers. He said all thousand cards had already gone through the game and showed Lea how they’d been grouped to begin with. The ten cards on top really did have a mark. Nine went in the red tray and one was missed. The lower layer held 990 cards without a mark. Ten of those went in the red tray too. Lea counted the two red piles together. There were nineteen cards, and only nine had the mark. Nine divided by nineteen was less than half.",
-        "She read the sign again. Starting with the ten marked cards, the game picked out nine. To find the share of the red cards that really had a mark, she had to start with all nineteen that went into the red tray. She crossed out ninety percent and wrote “9 of 19.”",
-        "When the next visitor showed up for a stamp, Lea slid the box over. “Which layer would you count first?” The visitor reached for the bigger one underneath."
+        "One more stamp and I’d get a glow-in-the-dark wristband.",
+        "The last game was Find the Stars. On the table was a wooden box with two drawers. A sign on top said, “For every ten cards with stars, our machine finds nine and paints them red.”",
+        "A volunteer pointed to the thousand cards it had just sorted. What fraction of the red ones had a star on the back?",
+        "“Ninety per cent!” I held out my stamp book.",
+        "My little brother grinned from behind the table. He’d been helping all morning. I should have picked another stall.",
+        "He opened the top drawer. Ten cards, each with a star on the back. He turned them over. Nine red, one white.",
+        "“See?”",
+        "He slid the nine reds towards me and opened the bottom drawer. Nine hundred and ninety cards. Not a star among them.",
+        "“What have those got to do with me?”",
+        "He turned them over in little batches and picked out ten red ones. He stacked them on top of my nine.",
+        "“These are yours too.”",
+        "I shuffled all nineteen twice and fanned them out, red side up. I couldn’t tell which had stars.",
+        "“Ask me again.”",
+        "“How many of the red cards have stars?”",
+        "“Nine out of nineteen. Less than half!”",
+        "The volunteer stamped my book. My brother slipped the band round my wrist and kept a firm grip on the clasp.",
+        "“My turn. Of the ten cards with stars, how many are red?”",
+        "I looked down at my fan of reds and back up at him.",
+        "He turned the white card over and handed it to me, star side up."
       ],
       "storyParagraphsZh": [
-        "健康展有个纸牌游戏。叶可抽到一张红牌，志愿者问，她觉得红牌里有多少真的在背面藏着记号。牌架上有一行大字：“十张标记牌，能找出九张。”她顺手把答案写成九成，然后举着红牌去找志愿者盖章。",
-        "志愿者推来一个有两层的盒子，说这一千张都已经按游戏规则筛过一遍。他掀开两层，给叶可看最初的分组。上层这十张背面真有记号，九张进红盘，还有一张没被挑中。下层九百九十张都没记号，里面也有十张进红盘。叶可把两堆红牌放在一块儿数，总共十九张，只有九张真有记号。她在纸上写下九除以十九，算出来不到一半。",
-        "她把牌架上那一行读了一遍。从有记号的十张出发，筛中九张。要回答手上红牌里有多少真的带记号，得从两层里进红盘的十九张数起。她划掉表上的九成，旁边写了「九张／十九张」。",
-        "下一位来盖章时，叶可把盒子推过去：“你想先数哪一层？”那人把手伸向底下大一点的那层。"
+        "还差一枚章，我就能去领那条夜里会发光的手环。",
+        "最后一关叫“找星星”。桌上有个两层的木盒。盒盖上贴着一张红纸，写着“十张有星星的牌，机器能挑出九张，涂成红色”。",
+        "志愿者指了指刚筛完的一千张牌，叫我猜，红牌背面有星星的占多少。",
+        "“九成！”我把盖章本往前一送。",
+        "坐在桌子后面的弟弟笑了。他在这儿当了一上午的小帮手。早知道就不来这一摊了。",
+        "他拉开上层，十张牌背面都有星星，翻过来九红一白。",
+        "“看吧。”我说。",
+        "他把九张红的全推给我，又拉开下层。九百九十张，背面一颗星都没有。",
+        "“这里面跟我有什么关系？”",
+        "他把一小叠一小叠的牌翻过来，挑出十张正面红的，摞在我那九张上头。",
+        "“这些也归你呀。”",
+        "我把十九张牌洗了两遍，正面朝上，摊成一把扇子。好家伙，还真看不出哪张有星星。",
+        "“再问我一次。”我说。",
+        "“红牌里，有星星的占多少？”",
+        "“十九张里九张。还不到一半呢。”",
+        "志愿者笑着盖了章。弟弟把手环往我手腕上一套，捏着搭扣不撒手。",
+        "“姐，现在轮到我问了。十张星星牌里，红的占多少？”",
+        "我看看自己手里那把红的，又看看他。",
+        "他把刚才那张白牌翻过来，星星朝上，递给了我。"
       ],
       "conceptName": "Base-rate reasoning in diagnosis",
       "conceptNameZh": "诊断中的基础率推理",
       "explanationParagraphs": [
-        "A base rate is the share of the group that has the condition of interest before screening. When asking how many positive results are true positives, the denominator includes every positive result. In the game ten of a thousand cards had a real mark, and nine were flagged. Ten of the remaining 990 were flagged too. Among the red cards, the share with a real mark is 9 out of 19, or about 47%."
+        "A base rate is the proportion with the target feature before screening. Only ten of a thousand cards had stars. The machine marked nine of those red, along with ten cards without stars. Starting with red cards changes the denominator to nineteen."
       ],
       "explanationParagraphsZh": [
-        "筛查前的基础率是目标情况在被筛群体中原本的比例。要算筛查阳性的人中有多少确实符合目标，分母包含真阳性与假阳性。这里一千张牌中原有十张真带记号，九张被筛中。其余九百九十张中有十张被误报为红。红牌中确实有记号的比例是 9/19，约 47%。"
+        "基础率是筛选前目标在整群中的比例。这里有星的牌只占一千张里的十张。机器涂红了其中九张，也误涂了十张无星牌。只拿红牌来问，分母就得换成十九张。"
       ],
       "mode": "mechanism-fable",
       "status": "approved",
@@ -449,52 +505,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "开始算以前，先看你手上的问题指的是哪一堆。",
-        "diagramTitle": "九张红牌背后的两个分母",
+        "intro": "弟弟最后递回的白牌，应该算进哪道题？",
+        "diagramTitle": "两种数法",
         "diagramSteps": [
-          "看原来的两组",
-          "数有记号样本里的红",
-          "数没记号却报红的牌",
-          "合并两堆红牌",
-          "用问题要求的分母"
+          "先找星",
+          "再看红",
+          "从红猜星"
         ],
         "diagramStepNotes": [
-          "一千张中，十张真有记号，其他九百九十张没有。",
-          "十张真正有记号的牌中，九张进红盘。",
-          "九百九十张没记号的也有十张进红盘。",
-          "全部红牌共十九张。",
-          "从红牌出发，真的有记号是九除以十九。"
+          "十张有星牌，九张红。九除以十是九成。",
+          "九张有星，十张无星。一共十九张红牌。",
+          "十九张里九张有星，约占百分之四十七。"
         ],
         "mapping": [
-          "9/10 → 真有记号的牌中能被筛中的比例。",
-          "9/19 → 被筛中的牌里确实有记号的比例。"
+          "先找星 → 十张有星牌，九张红。九除以十是九成。",
+          "从红猜星 → 十九张里九张有星，约占百分之四十七。"
         ],
-        "boundary": "牌数是虚构教学值。同一筛选规则下，底层群体的目标比例改变时，筛中以后真的有目标的比例也会改变。游戏不用来解读个人的真实检查。",
-        "reflection": "一千张新游戏卡原有二十张真标记，其中十八张筛为红；剩下九百八十张没有记号，其中十张也报红。红牌里真的有记号占多少？为什么不是 90%，可以据此判断个人诊断吗？"
+        "boundary": "游戏用的是虚构数字。即使筛选规则的检出率和误报率相同，换一批基础率不同的牌，红牌中带星的比例也会变。不能用这里的数判断个人检查结果。",
+        "reflection": "假如其他牌都不变，又放进十张带星的牌，其中九张涂红，红牌里有星的比例会怎样变？"
       },
       "module": {
-        "intro": "Before you calculate, find the pile you are asking about.",
-        "diagramTitle": "Nine marked cards and two different denominators",
+        "intro": "Which question needs the white card?",
+        "diagramTitle": "Two ways to count",
         "diagramSteps": [
-          "Count the two starting groups",
-          "Count red cards with a mark",
-          "Count red cards without a mark",
-          "Put the two red piles together",
-          "Use the denominator for your question"
+          "Start with stars",
+          "Find all the reds",
+          "Start with red"
         ],
         "diagramStepNotes": [
-          "Of 1,000 cards, 10 really have a mark and 990 do not.",
-          "Nine of the ten marked cards go in the red tray.",
-          "Ten unmarked cards go in the red tray too.",
-          "That makes nineteen red results in all.",
-          "Starting with the red tray gives nine marked cards out of nineteen."
+          "Nine of the ten starred cards are red. That’s 90%.",
+          "Nine with stars plus ten without makes nineteen.",
+          "Nine of the nineteen red cards have stars, about 47%."
         ],
         "mapping": [
-          "9/10 → The share of truly marked cards the game flags.",
-          "9/19 → The share of flagged cards that really have the mark."
+          "Start with stars → Nine of the ten starred cards are red. That’s 90%.",
+          "Start with red → Nine of the nineteen red cards have stars, about 47%."
         ],
-        "boundary": "These are invented teaching counts. With the same detection rates, a different base rate changes the share of true results among those flagged. This game does not interpret real tests for individuals.",
-        "reflection": "Of 1,000 cards, twenty really have a mark. Eighteen of those are flagged red. Ten of the 980 unmarked cards are flagged too. What share of red cards really have a mark? Why isn’t it 90%, and could the game settle an individual diagnosis?"
+        "boundary": "These numbers are fictional. Even with the same true-positive and false-positive rates, a different base rate changes the share of red cards with stars. The game cannot interpret an individual medical result.",
+        "reflection": "Add ten more starred cards, nine of them red, keeping everything else unchanged. How does the share of red cards with stars change?"
       }
     },
     {
@@ -504,29 +552,55 @@
       "fieldCode": "0912",
       "fieldTitle": "Medicine",
       "fieldTitleZh": "医学",
-      "title": "The Twenty Minutes Missing from the Study",
-      "titleZh": "报告里没有二十分钟",
-      "summary": "In the study, video saved some clinic trips. Mr King wants to reach the school gate in time to pick up his grandson.",
-      "summaryZh": "研究里，视频让一些人少跑一趟诊所。石叔关心的是能不能按时到学校接外孙。",
+      "title": "When Grandad Gets Here",
+      "titleZh": "外公来的时候",
+      "summary": "Dr Lin hoped to save me a trip to the clinic. I wanted to save my grandson twenty minutes at the school gate.",
+      "summaryZh": "林医生想帮我少跑一趟门诊。我想省的是外孙在校门口等我的那二十分钟。",
       "storyParagraphs": [
-        "Two bus tickets stuck out of Mr King’s pocket. Dr Lane said the clinic was discussing which routine follow-ups might take place over video. In one study summary she’d brought to discuss, some participants using video made fewer trips to the clinic. Mr King laid his tickets on the desk. “It’s twenty minutes at the school gate I’m trying to save.”",
-        "He normally picked up his grandson after the appointment. He had to change buses outside the clinic, and if he missed the connection he’d have to wait another twenty minutes. Video sounded convenient. At home the flatmates shared one tablet and he had nowhere with a door he could close for a private conversation. “Were the people in your study in the same boat?” he asked.",
-        "Dr Lane opened the study again. Participants had to be able to join reliably and have somewhere private to talk. The study counted trips saved; it hadn’t asked who made it to the school gate on time. She said he could still have this routine review at the clinic and they could change the time. If he later found a suitable device and place to talk, they could discuss video again.",
-        "Mr King took out the note with the time school let out and chose an earlier slot at the clinic. He would still take two buses, without having to rush for the last connection that would get him there in time. Before he left, he tucked the new appointment slip inside his old bus tickets, folded them and put them back in his pocket."
+        "My grandson drew me a map for school pickup. There’s only one gate. He drew it three times.",
+        "First picture, a crowd of stick figures. Second picture, four left. Third picture, one. Underneath, in uneven letters, “When Grandad gets here.”",
+        "I took the map along to ask Dr Lin about the time of my next visit.",
+        "“Maybe we can save you the bus ride altogether.” She slid a report across the desk. Some people who’d had routine follow-ups by video had saved a trip to the clinic.",
+        "Fine by me. “Do you have your own device for video calls at home?” she asked.",
+        "“Sure. I use my roommate’s tablet. Only he likes to lean over and watch. You ask one question and you’ll get three answers out of him.”",
+        "“Could you close a door and speak in private?”",
+        "We share a room. That left the bathroom.",
+        "“Were the people in your report in the same boat?”",
+        "She went back to the start. To join the study you needed a reliable video connection and somewhere private to talk.",
+        "I got the map out.",
+        "“Leaving here I always catch the first bus. I miss my connection by two minutes and it’s twenty till the next one. Did they count that?”",
+        "She checked. “Just trips saved.”",
+        "She looked through my notes. Coming to the clinic would still work for my next visit. We put the timetable between us and moved the appointment up half an hour.",
+        "Next time I got the earlier bus. When the school gate opened I could see my grandson up on tiptoe, searching the crowd.",
+        "I held his map above my head and waved the crowd of stick figures at him.",
+        "“Picture one!” came a shout from inside."
       ],
       "storyParagraphsZh": [
-        "石叔口袋里露着两张公交票。林医生说，社区正在商量哪些常规复诊可以改用视频。在她拿来讨论的一份研究摘要里，有些参加者选视频后少跑了一趟门诊。石叔把票往桌上一放。“我想省的是晚到学校门口那二十分钟。”",
-        "他平常看完诊就去接外孙。诊室出来要换一趟车，没赶上就得再等二十分钟。视频听说方便，可他住的地方只有一台和室友共用的平板，也没有能关上门说话的地方。他说完才问：“你们那张表里，参加的人也都是这样吗？”",
-        "林医生重新打开报告，发现参加者得能稳定接视频，也得有能私下谈话的地方。研究看的是少跑多少趟，没有问到了校门会不会晚。她说这一回例行复诊可以照旧在诊室做，能换的还有预约时间；以后找到合适的设备和场地，也能再和诊所商量视频。",
-        "石叔拿出写着放学时间的小纸，选了一个早一点的诊室时段。他还是得坐两段车，只是不用追着最后一班转车。走前，他把新预约单夹在两张旧车票中间，折好装回口袋。"
+        "外孙给我画了张接他放学的地图。学校只有一扇大门，他画了三遍。",
+        "第一幅，门口一大群小人。第二幅，还剩四个。第三幅，只剩一个，底下歪歪扭扭写着“外公来的时候”。",
+        "我把这张纸揣进兜，去跟林医生商量下次复诊的时间。",
+        "“有个办法，可能连车都不用坐了。”她把一份报告推过来。有人用视频做例行复诊，少跑了一趟门诊。",
+        "我说好呀。她又问我，家里有自己的设备接视频吗？",
+        "“能。老曹那台平板我也用。就是他爱凑过来看，您说一句，他能在旁边替我答三句。”",
+        "“能关上门单独聊吗？”",
+        "我跟老曹合住一间屋。能关上门的地方只剩厕所。",
+        "我问她：“报告里那些人，跟我一样吗？”",
+        "她翻回头找了找。要参加这项研究，先得能稳定接通视频，还得有能私下说话的地方。",
+        "我把画拿了出来。",
+        "“我从您这儿出去，头一趟车准赶得上。第二趟差两分钟，下一班得等二十分钟。您那报告里，有没有算过这个？”",
+        "她低头核了核。“只数了少跑几趟。”",
+        "她看过我的记录，说下回照旧来诊室也合适。我们对着时刻表，把预约往前挪了半个钟头。",
+        "下次复诊那天，我赶上了早一班车。放学铃一响，大门一开，外孙挤在人堆里，踮着脚往外找。",
+        "我赶紧把他的画举过头顶，照着第一幅那群小人，晃了晃。",
+        "“第一张！”有人在里面喊。"
       ],
       "conceptName": "Evidence-based medicine",
       "conceptNameZh": "循证医学",
       "explanationParagraphs": [
-        "Evidence-based medicine combines the best available research with professional judgement and with the person’s priorities and circumstances. A study about trips saved covered people who could join a video call reliably and in private. Dr Lane considered which arrangements were appropriate for this routine review, and Mr King explained when the bus connection mattered. They chose an earlier clinic slot."
+        "Evidence-based medicine brings the best available research together with clinical expertise and the person’s circumstances and priorities. The report counted trips. Grandad counted minutes. Checking eligibility and the needs of this visit helped them choose a time together."
       ],
       "explanationParagraphsZh": [
-        "循证医学把最好的可用研究证据、临床专业判断和当事人的目标及实际情况一起用于决策。研究里省了多少趟路，得看入选的人都具备什么条件，以及研究测的结果是否就是眼前在意的结果。林医生判断这次仍能在诊室做，石叔指出他最在意换车时间。两人据此选了早一点的诊室时段。"
+        "循证医学把最好的可用研究证据、临床判断和当事人的目标与处境放在一起考虑。报告数的是少跑几趟，外公数的是几分钟。医生核实了参与条件和本次复诊的需要，两人才一起挑了新时间。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -537,52 +611,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "用研究说明可能得到什么，再看条件和当事人的目标怎样影响实际选择。",
-        "diagramTitle": "报告和公交票怎样一起看",
+        "intro": "有了报告，为什么还要摊开时刻表？",
+        "diagramTitle": "外公的第三幅画",
         "diagramSteps": [
-          "先看研究的问题",
-          "核查是谁参加",
-          "听当事人的目标",
-          "讨论合理选项",
-          "约定眼前真的可行的一项"
+          "研究看了谁",
+          "这次能怎样安排",
+          "外公想要什么"
         ],
         "diagramStepNotes": [
-          "研究里部分视频参加者少跑了诊所。",
-          "受试者能稳定接入，也有私下谈话的场所。",
-          "石叔想赶上能按时到学校的一班换乘车，家中没有合适的视频条件。",
-          "林医生确认例行复诊仍可在诊室做，也可更改预约时段。",
-          "当前选早一点的诊室时段，视频以后有条件再议。"
+          "有稳定的视频连接和私下交谈的地方。",
+          "医生看过记录，确认仍可以来诊室。",
+          "赶上换乘的车，在孩子一出门时就见到他。"
         ],
         "mapping": [
-          "报告给出的出行变化 → 群体研究证据。",
-          "临床上允许的安排与当事人的公交和隐私条件 → 证据应用时要结合的因素。"
+          "研究看了谁 → 有稳定的视频连接和私下交谈的地方。",
+          "外公想要什么 → 赶上换乘的车，在孩子一出门时就见到他。"
         ],
-        "boundary": "故事只讨论一次无专门处置的例行预约安排。研究平均值不能单独回答不同实施条件或不同结果的问题，患者的优先目标也不会改变研究实际测到的东西。",
-        "reflection": "另一份例行会面研究要求参加者都有安静地点接视频。有人平时只能在通勤途中过问，想在回家照看孩子之前完成。专业人员和当事人还要分别核对什么？只凭该研究的平均结果能作决定吗？"
+        "boundary": "这是虚构的例行预约。研究没有测量接孩子的时间，也不能据此为别人决定复诊方式。",
+        "reflection": "如果外公有了单独的房间，决定之前还要问哪些事？"
       },
       "module": {
-        "intro": "Read what the study actually measured, then check whether its conditions and outcomes fit the decision.",
-        "diagramTitle": "Reading the study alongside the bus tickets",
+        "intro": "Why open a timetable as well as a report?",
+        "diagramTitle": "Grandad’s third picture",
         "diagramSteps": [
-          "Ask what the study measured",
-          "Check who took part",
-          "Hear what the person wants",
-          "Discuss feasible options",
-          "Choose an arrangement together"
+          "Who was studied?",
+          "What would work here?",
+          "What mattered to Grandad?"
         ],
         "diagramStepNotes": [
-          "Some people using video made fewer trips to the clinic.",
-          "Participants needed reliable video access and somewhere private to talk.",
-          "Mr King wants a bus connection that gets him to school on time and has no suitable private place at home for video.",
-          "Dr Lane confirms the routine review can still take place in the clinic and its time can change.",
-          "For now they choose an earlier clinic visit. Conditions for video can be discussed again."
+          "Participants had a reliable connection and a private place to talk.",
+          "After reviewing the notes the doctor confirmed that an in-person visit remained an option.",
+          "Making the connection and being there when the gate opened."
         ],
         "mapping": [
-          "Trips saved in the report → Research evidence from a particular group.",
-          "Clinical options, the bus timetable and privacy → Factors in applying it to one person."
+          "Who was studied? → Participants had a reliable connection and a private place to talk.",
+          "What mattered to Grandad? → Making the connection and being there when the gate opened."
         ],
-        "boundary": "The story concerns scheduling a routine appointment. A study average cannot settle a different outcome or tell how an option will work in conditions it did not cover.",
-        "reflection": "A study of routine video appointments enrolled people with a quiet place to take a call. A person could usually join only in transit and wants the appointment finished before caring for a child. What else should the clinician and the person each check? Would the average finding alone settle the decision?"
+        "boundary": "This routine appointment and study are fictional. The report didn’t measure pickup times or decide how anyone else should receive care.",
+        "reflection": "If Grandad had a private room, what else might you ask before making a decision?"
       }
     },
     {
@@ -592,29 +658,63 @@
       "fieldCode": "0913",
       "fieldTitle": "Nursing and midwifery",
       "fieldTitleZh": "护理与助产",
-      "title": "The Three Bowls on the Cards",
-      "titleZh": "纸上的三只小碗",
-      "summary": "The mannequin says it’s fine. Ava’s sister is about to put the green sticker on the board when three observations make her look again.",
-      "summaryZh": "假人说“都好”，赵悦的妹妹已经要贴上完成。三张先后记录让她看出模拟病人的表现还在变化。",
+      "title": "Our Three-Minute Patient",
+      "titleZh": "三分钟的病人",
+      "summary": "My sister spent a whole shift deciding what to do with a green sticker. Our shift lasted three minutes.",
+      "summaryZh": "三分钟的晚班交完了，妹妹手里还捏着一张“完成”。",
       "storyParagraphs": [
-        "“I’m fine.” It was the third time the mannequin had said it. Ava’s little sister had already peeled up the corner of the green “Done” sticker. At the nursing school open day each group had three minutes at the simulation bed. The next child was waiting outside the curtain.",
-        "The nurse running the demonstration pointed to a picture beside the bed. “Look again. Has anyone touched the soup in this last bowl?” Ava’s sister let go of the sticker. She took three cards out from behind the board. All showed the same fictional patient. The cards were marked morning, midday and evening. The soup was finished in the morning, half left at midday and untouched in the evening. In the morning the patient spoke first as the nurse arrived. Later the patient only spoke when asked. Any one of those cards on its own could have passed without notice.",
-        "Ava laid the cards beside the bed in order and asked what else had changed. The instructor put the sticker to one side. She asked the next group to describe the observations in order to the nurse supervising the simulation and say which part they’d seen for themselves. They didn't yet know the cause and couldn't name a condition from a set of cards.",
-        "Ava’s sister put the sticker back where it had been. She moved the bowls into a row. “Would I still see what changed if the first one was missing?”"
+        "The man in bed was sleeping peacefully. My little sister leaned in and shouted into his ear. “Feeling any better?”",
+        "“All good.”",
+        "“Did you eat lunch?”",
+        "“All good.”",
+        "“Can you say anything else?”",
+        "“All good.”",
+        "She lifted the blanket. A label on the sole of his foot read “Teaching equipment, No. 7.”",
+        "It was open day at the nursing school. We had three minutes to play the evening nurses and tell the next shift what we’d seen. My sister peeled a green Done sticker off its backing.",
+        "“He’s fine. Doesn’t talk much.”",
+        "There was a prop bowl by the bed, full to the brim. I started to pick it up. My sister stopped me.",
+        "“Leave that. He had plenty to say this morning.”",
+        "She found the card from the morning shift. It showed an empty bowl. Underneath, a note saying he’d greeted the nurse by asking if he could have that soup again tomorrow.",
+        "On the lunch card half the soup was left. He’d said he liked it when someone asked him.",
+        "“Has he had any of this bowl?” she asked.",
+        "The nurse running the activity showed us a photo from when supper arrived. My sister checked against the rim. The level looked exactly the same.",
+        "Our replacements came in. She slid both cards to the left and pointed at the bowl.",
+        "“Those two are someone else’s notes. This time the bowl still looked full to us. The morning card says he started a conversation. Since we got here he’s only said ‘All good’ three times.”",
+        "“What’s wrong with him?”",
+        "My sister looked at me. I didn’t know either.",
+        "She put the green sticker down and made room beside her.",
+        "“Let’s tell the nurse together. I want to ask if they changed the soup at supper.”"
       ],
       "storyParagraphsZh": [
-        "“都好。”假人第三次这样说。赵悦的妹妹已经把绿贴纸揭开一角，上面写着“完成”。护理学院给这张模拟病床留了三分钟，下一个预约的小孩正等在床帘外。",
-        "带活动的护士指了指床边那张纸卡。“再看看，最后这碗汤喝过吗？”妹妹松开了绿贴纸。她从纸板背面抽出三张卡，都是同一个虚构病人。三张分别记着早、中、晚的场景。早上那碗汤喝完了，中午剩一半，晚上一口没碰。早上的病人先同护士说话，后两次要等人问才答。每张卡单独拿出来，都不像一个确定的警报。",
-        "赵悦把卡从前到后摆在床边，问假人现在还有什么不同。老师把“完成”这一步挪开，请下一轮同学按先后复述给这个模拟病人的带教护士，也说清哪一次是他们亲眼看见的。还不知道变化是谁造成的，也不能从卡片给这个病人起一个病名。",
-        "妹妹把绿贴纸放回原来的地方，又把三只小碗挪成一排。这次她问：“如果少了第一只，我还能看见是怎么变的吗？”"
+        "病床上的叔叔睡得好好的，妹妹凑到他耳朵旁边，大声问：“您好点儿没有？”",
+        "“都好。”",
+        "“午饭吃了吗？”",
+        "“都好。”",
+        "“您会说别的吗？”",
+        "“都好。”",
+        "妹妹掀开被子。叔叔的脚底板上贴着一张标签，写着“教学用具，七号”。",
+        "这是护理学院开放日。我们有三分钟，扮演晚班护士，把看到的事讲给下一班听。妹妹揭开绿贴纸就要往记录本上贴。",
+        "“病人挺好，就是不爱说话。”",
+        "床头摆着一只道具碗，装得满满的。我正要端起来，妹妹拦住了我。",
+        "“先别收。这位叔叔早上可爱说话了。”",
+        "她找出早班留下的那张卡。上面画着一只空碗，下面写着，病人一见人来就问，明天还能喝这个汤吗？",
+        "午班的卡上，汤剩了一半。有人问他好不好喝，他才说了句好喝。",
+        "“现在这碗，真是一口没动？”妹妹问。",
+        "带教护士翻出送餐时的照片。妹妹贴着碗沿比了一下，汤面看着还在同一个地方。",
+        "下一班的小朋友进来了。妹妹把两张卡往左一推，指着床头那碗汤。",
+        "“前两次是别人写的。这次我们看见，汤还这么满。还有，卡上说他先开口问过。我们来了以后，他只回答了三句‘都好’。”",
+        "“那他怎么了？”",
+        "妹妹看看我。我也不知道。",
+        "她把绿贴纸放回桌上，往旁边挪了个位置。",
+        "“咱们一起跟护士老师说一遍吧。我还想问问，晚饭换汤了吗？”"
       ],
       "conceptName": "Early warning through clinical observation",
       "conceptNameZh": "临床观察与早期预警",
       "explanationParagraphs": [
-        "Early observation compares a person’s baseline, later changes, and evidence from different sources. An individual sign can be ambiguous. Putting what was observed, when it occurred and what remains uncertain on the same timeline helps the person responsible for reviewing the situation."
+        "Clinical observation and early recognition of change involve comparing someone’s current state with their earlier condition. A timeline distinguishing previous notes from direct observations gives the person responsible for assessment something to check."
       ],
       "explanationParagraphsZh": [
-        "早期观察需要结合同一人的先前状态、随后变化和不同来源的证据。有些信号单独看并不明确，把出现时间、实际见到的现象以及还不知道的部分写在同一条时间线上，可供负责评估的人复核。"
+        "临床观察和早期预警需要留意一个人相对原先有什么变化。把不同时间的表现放在一起，分清哪些是前一班记的、哪些是自己看到的，才能让负责评估的人复核。"
       ],
       "mode": "lens-fable",
       "status": "approved",
@@ -625,54 +725,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "把三张模拟记录排成一行",
-        "diagramTitle": "为什么要多看前后变化",
+        "intro": "拿掉第一只碗，还能看见什么？",
+        "diagramTitle": "三个班次的汤",
         "diagramSteps": [
-          "听见假人的答复",
-          "找到三张不同时段的记录",
-          "对照进食与互动的过去和现在",
-          "按先后复述观察",
-          "保留下一步待核实事项"
+          "早班记录",
+          "午班记录",
+          "晚班所见"
         ],
         "diagramStepNotes": [
-          "重复的话只是单项信息。",
-          "三张对应同一个虚构病人。",
-          "持续变化比孤立结果多提供线索。",
-          "说明不同记录来源。",
-          "模拟观察不自行推出病名。"
+          "空碗。病人先问明天有没有。",
+          "剩一半。有人问，他才说好喝。",
+          "汤面看着没变。问了三个问题，都听到同一句话。"
         ],
         "mapping": [
-          "三只小碗 → 同一现象在三个时段的记录。",
-          "当面听到的话 → 此刻的单条观察。",
-          "给带教护士的复述 → 带时间和来源交接。"
+          "早班记录 → 空碗。病人先问明天有没有。",
+          "晚班所见 → 汤面看着没变。问了三个问题，都听到同一句话。"
         ],
-        "boundary": "示范只用于理解观察连续性，没有临床评分、阈值或具体处置指引。",
-        "reflection": "如果三条记录中漏了午间一次，你会怎样把变化与不确定写给下一位观察者？"
+        "boundary": "这是模拟情境，单凭这些细节说不出原因。真实情况需要专业评估，故事不提供评分或处置建议。",
+        "reflection": "把三张卡打乱，哪一条时间信息最值得补回去？"
       },
       "module": {
-        "intro": "Line up the three simulation cards",
-        "diagramTitle": "Why changes over time matter",
+        "intro": "What would be lost without the first bowl?",
+        "diagramTitle": "Soup across three shifts",
         "diagramSteps": [
-          "Hear the mannequin answer",
-          "Find three observations at different times",
-          "Compare food and conversation across them",
-          "Describe the observations in order",
-          "Leave the cause open for review"
+          "Morning note",
+          "Lunch note",
+          "Evening observation"
         ],
         "diagramStepNotes": [
-          "A repeated answer is one piece of evidence.",
-          "The three cards refer to the same fictional person.",
-          "Change over time adds a clue.",
-          "Say what you personally observed and what was recorded.",
-          "The simulation does not establish a diagnosis."
+          "An empty bowl. The patient asks about tomorrow.",
+          "Half left. He says he likes it when asked.",
+          "The level looks unchanged. Three different questions get the same reply."
         ],
         "mapping": [
-          "Three soup bowls → A series of observations.",
-          "What the mannequin says now → One observation at the current time.",
-          "The report to the nurse → A chronological handover with sources."
+          "Morning note → An empty bowl. The patient asks about tomorrow.",
+          "Evening observation → The level looks unchanged. Three different questions get the same reply."
         ],
-        "boundary": "The simulation illustrates observation over time. Its examples do not define clinical thresholds or action for a patient.",
-        "reflection": "If the middle observation was missing, how would you explain what had changed and what you still did not know?"
+        "boundary": "These simulated observations cannot establish a cause. Real situations require professional assessment. The story gives no scoring or treatment advice.",
+        "reflection": "If you shuffled the cards, which detail about timing would you want restored first?"
       }
     },
     {
@@ -682,29 +772,55 @@
       "fieldCode": "0913",
       "fieldTitle": "Nursing and midwifery",
       "fieldTitleZh": "护理与助产",
-      "title": "No Need to Start Over",
-      "titleZh": "不用从头说那一天",
-      "summary": "Helen is ready to read her explanation all over again. The new clinic has the time she agreed to and first asks whether she can still speak privately.",
-      "summaryZh": "彭瑛本想把整张纸上的解释再读一遍。新地点接过预约时先问十一点还能不能接电话，她只需要回答眼下的问题。",
+      "title": "My Turn to Ask",
+      "titleZh": "第七遍，轮到我问了",
+      "summary": "Mum had told her story six times on the day she was going home. At the lift she turned round.",
+      "summaryZh": "出院那天，我妈把自己的事讲了六遍。到了电梯口，她突然转过身来。",
       "storyParagraphs": [
-        "Helen had filled a sheet of paper with what she needed to explain. “After work I can take a call. My lunch break would work too, once I’m outside.” The clinic was moving next week’s routine appointment to another site. The last time someone new took over, she’d read out the whole thing and still ended up with a time that clashed with work.",
-        "Before she left, a staff member asked her to look at the details the new clinic would see. Helen pointed to a line. “It says I’m free in the afternoon. I swapped shifts and can’t do that now. At eleven I can step outside to take the call.” She was happy to share when she could take a call. The other details about her job could stay with her.",
-        "They updated the time together. The staff member checked who could see the note and asked the receiving team to schedule eleven and check when they called that Helen could still talk privately. The new clinic replied that it now held the booking and would check before asking Helen to share anything else.",
-        "The following week, the new clinic rang at eleven. The first thing they asked was whether she still had time and a quiet place to speak. Helen curled her sheet of paper up in her hand. “That one I can answer.”"
+        "The lift doors opened. Mum pressed a hand down on the arm of her wheelchair. “Wait.”",
+        "“There’s one more page for the red folder,” she said.",
+        "I held the button. The car was downstairs. Six patients were due home before the road closed. Only Mum’s green Ready to Leave square was left on the nurses’ board. I had the red folder under my arm.",
+        "“Which page?”",
+        "“The one that won’t be ready for a couple of days. Who’s going to read it for me?”",
+        "I turned to the last page. “Call when result arrives.” A blank line. Further in, there was the old list from last week.",
+        "I let go of the button. The nurse wheeled Mum back. We spread the papers across a desk and the calls began. Replace the list, check it through, find out who would review the result and who would phone. When we got to the journey home I pointed to her address.",
+        "“Two flights of stairs.”",
+        "Mum sighed. She’d been through all this six times today.",
+        "“On the seventh go, I get to ask,” she said. “I just want to sleep in my own bed. Who can I call when I get there?”",
+        "The nurse showed her the page with a name and a number. Mum read them aloud and circled the name.",
+        "By the time the stairs were sorted the road had closed. Mum stayed one more night. Someone couldn’t get in for the next shift. The nurse who’d helped us with the calls covered for them and lost a day off.",
+        "Next morning, before we’d even set out, the person who came for Mum said, “I know about the stairs.”",
+        "Two days later the phone rang. As she listened to the result, Mum tapped the circle on the page.",
+        "Three weeks later there were two more pages in the red folder. Five teams had signed beside the jobs they’d taken on. Mum threaded white cord through the old pages and the new.",
+        "“Still want a seventh go at telling your story?”",
+        "“Oh, yes. I want to tell them what time I woke up after that first night back in my bed.”"
       ],
       "storyParagraphsZh": [
-        "彭瑛已经把那段话写满了一张纸。“我下了班才能接电话。午休也行，得等我走到外面。”社区诊室要把她下周的例行会面换到另一个点。上次换人，她照纸从头念了一遍，后来约的时间还是撞了班。",
-        "离开前，工作人员请彭瑛重新看了一遍下次预约纸上可以共享的内容。彭瑛指了指一行字。“这里写着下午有空。我那天和人换了班，下午现在不行了。十一点我能出去接电话。”她愿意把可接电话的时段告诉新地点，其他工作细节不用跟过去。",
-        "两人把纸上旧时段改了。工作人员在转预约的时候确认谁能看见说明，请接手的人按十一点重新预约，到了再确认谈话是否方便。新诊室收到后回了两句，预约现在由他们负责，缺的资料要等彭瑛同意后再核对。",
-        "下周等到十一点，新地点打来了电话，先问现在方便说话吗。彭瑛把准备好的一长串解释在手里卷了起来。“这一句我能答。”"
+        "电梯门一开，妈妈把手往轮椅扶手上一按。“等等。”",
+        "“红夹子里，还有一张呢？”",
+        "我按着电梯按钮。车在楼下等。今天有六位病人要赶在封路前回家。白板上就剩妈妈那一格还挂着待出发的绿牌。红文件夹就在我胳膊底下。",
+        "“哪张啊？”",
+        "“过两天才出来的那张。谁替我看？”",
+        "我翻到最后一页。“结果出来后联系。”后面留着一道短横线。再往前翻，夹的还是上星期那张旧清单。",
+        "我松开按钮，护士推着妈妈掉了头。红夹子往桌上一摊，电话一个接一个打了出去。换清单，核对，问清谁看结果、谁来打电话。讲到送她回家，我指指地址那一栏。",
+        "“还有两段楼梯。”",
+        "妈妈叹了口气。今天，这些事她已经讲了六遍。",
+        "“第七遍，该我问你们了。”她说，“我就想回自己床上睡个觉。回去以后有事，我能找谁？”",
+        "护士把写着名字和电话的那一页翻给她看。妈妈从头念了一遍，拿笔在名字旁边打了个圈。",
+        "等楼梯那头也安排好，路封了。妈妈又住了一晚。封路后，有人赶不来接班。陪我们打电话的护士顶了班，少休了一天。",
+        "第二天，还没出发，来接她的人就说：“上楼的事我知道了。”",
+        "又过了两天，电话响了。妈妈一边听结果，一边点了点纸上那个圈。",
+        "三个星期后，红夹子里多了两页纸。五个小组都在自己接手的地方签了名。妈妈用白绳把新纸旧纸穿在一起。",
+        "“以后还讲不讲第七遍？”",
+        "“讲呀。我要跟他们讲讲，我那天一觉睡到了几点。”"
       ],
       "conceptName": "Continuity of care",
       "conceptNameZh": "照护连续性",
       "explanationParagraphs": [
-        "Continuity of care requires that information relevant to the next step, responsibility for it and the person’s priorities reach the right team. The receiving team confirms that it has taken over and checks whether the plan is still current. Only the information needed for that contact is shared."
+        "Continuity of care depends on passing on relevant information, accepting responsibility for next steps and checking the plan against the person’s priorities. Mum wanted to sleep in her own bed. That meant accounting for the stairs, the pending result and someone she could call."
       ],
       "explanationParagraphsZh": [
-        "照护连续性需要与下一步有关的信息、接手责任和当事人的目标一起转到正确的人。接手方确认并检查旧安排是否仍适用，照护对象也知道由谁继续。交接仅包括此次需要的信息。"
+        "照护连续性要求接手的人拿到相关的信息，知道谁负责接下来的事，并和当事人核对安排能否落实。妈妈想回自己的床上睡觉。要做到这一点，楼梯、联系人的电话和还没出来的结果都得有人接。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -715,54 +831,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "新地点先问十一点还能不能说话",
-        "diagramTitle": "从旧预约到新地点",
+        "intro": "红夹子里那一页还没到，今天能先做什么？",
+        "diagramTitle": "电梯口停下来的几分钟",
         "diagramSteps": [
-          "发现现有时段过期",
-          "与本人改正新时段",
-          "确认可共享的必要信息",
-          "接手方回确认",
-          "实际通话先问是否仍方便"
+          "旧清单",
+          "待回结果",
+          "两段楼梯"
         ],
         "diagramStepNotes": [
-          "旧纸上的下午已不适用。",
-          "她说十一点可私下接电话。",
-          "排班私事无需共享。",
-          "新地点接下这一次预约。",
-          "实际情况还能在开头确认。"
+          "核对并换成适用的那份。",
+          "说清谁负责查看，谁来联系，妈妈有问题能打给谁。",
+          "出发前由接手的人确认知道这件事。"
         ],
         "mapping": [
-          "改写到十一点 → 共享当前计划。",
-          "接手回复 → 确认谁对下一步负责。",
-          "先问能否说话 → 交接后验证情况。"
+          "旧清单 → 核对并换成适用的那份。",
+          "两段楼梯 → 出发前由接手的人确认知道这件事。"
         ],
-        "boundary": "此例只涉及例行会面。不同交接的责任、可共享信息和工具需按服务规定与当事人情况确认。",
-        "reflection": "假如临时换了地点又改变了联系方式，哪两件事该在交接时确认？"
+        "boundary": "这是虚构的交接情境。信息共享范围、出院安排和责任分配须依实际需要和服务规定确认，签名本身不能代替落实。",
+        "reflection": "如果原来的联系人换班了，接下来要和谁核实哪件事？"
       },
       "module": {
-        "intro": "The first question at eleven",
-        "diagramTitle": "Following a routine appointment to a new clinic",
+        "intro": "What could be settled before the missing page arrived?",
+        "diagramTitle": "A pause at the lift",
         "diagramSteps": [
-          "See that the old time is out of date",
-          "Confirm a new one with Helen",
-          "Share details needed for this call",
-          "Get an acknowledgement from the new clinic",
-          "Check the timing in the actual call"
+          "Old list",
+          "Pending result",
+          "Two flights"
         ],
         "diagramStepNotes": [
-          "The afternoon no longer works.",
-          "Helen picks a private moment at eleven.",
-          "Details beyond the booking stay with Helen.",
-          "The new site confirms it holds the appointment.",
-          "Conditions still need a quick check."
+          "Check which list applies and replace the old copy.",
+          "Establish who will review it, who will call and whom Mum can reach.",
+          "Before departure, the person taking over acknowledges the stairs."
         ],
         "mapping": [
-          "The changed time → Handover of a current plan.",
-          "The receiving clinic’s acknowledgement → Confirmed responsibility for the next step.",
-          "Checking on the call → Making sure the arrangement still works."
+          "Old list → Check which list applies and replace the old copy.",
+          "Two flights → Before departure, the person taking over acknowledges the stairs."
         ],
-        "boundary": "The example concerns a routine appointment. What each service can share and who takes responsibility depend on the setting and the person’s circumstances.",
-        "reflection": "If an appointment changed places just as the contact details changed, what would the two teams have to confirm?"
+        "boundary": "This handover is fictional. Sharing information, planning discharge and assigning responsibility depend on individual needs and service rules. Signatures alone cannot ensure follow-through.",
+        "reflection": "If the contact person went off shift, what would you confirm and with whom?"
       }
     },
     {
@@ -772,29 +878,61 @@
       "fieldCode": "0913",
       "fieldTitle": "Nursing and midwifery",
       "fieldTitleZh": "护理与助产",
-      "title": "Leave the Signature Line Blank",
-      "titleZh": "先把签名栏空着",
-      "summary": "Amy has taken the cap off the pen when the clinic worker asks Mum what she expects from a phone appointment. She thinks the call is only a reminder before a visit.",
-      "summaryZh": "梁茵已经准备替妈妈填预约单。工作人员请妈妈复述电话会面是什么，这才发现原来她以为之后还要坐车去一趟。",
+      "title": "Mum Nodded Twice",
+      "titleZh": "妈妈点了两次头",
+      "summary": "The first time I held out my pen. The second time I put the cap back on.",
+      "summaryZh": "第一次点头的时候，我把笔递了过去。第二次，我替她把笔帽扣上了。",
       "storyParagraphs": [
-        "By the time Mum nodded, Amy had taken the cap off the pen. The community clinic had asked them to choose between a phone call and a visit for the next routine appointment. The staff member left the pen where it was and turned to Mum. “What do you picture happening at a phone appointment?”",
-        "“You’d ring me to say when to come in,” Mum said. “Then I’d take the bus.” Amy put the pen down. The staff member explained that this particular appointment could happen on the call or at the clinic. A call saved a journey. Coming in meant setting aside time for the bus. Mum said she usually took calls in the shop, then remembered that other people would hear. The staff member asked her how the two options sounded now.",
-        "Mum said there would be a plumber making noise at home that day. She didn't want to take the call outside where the neighbours could hear. Could she still choose later if she didn't sign today? The staff member said Mum could leave the form unsigned and ask about available times tomorrow. Mum told her what had clicked. “If I choose the phone, that’s the appointment. I don’t need to make the trip afterwards.”",
-        "On the way out, Mum folded the paper and put it in her bag. The signature line was blank. “I'll call tomorrow,” she told Amy. “I know which journey I’m willing to make now.”"
+        "“Your next routine visit. Phone or in person?” Mum nodded. “Phone sounds good.”",
+        "I whipped the cap off my pen. One signature and I could save half a day’s leave next time.",
+        "The woman at the desk turned the form towards Mum. “Where were you thinking of taking the call?”",
+        "“On the bus would be fine. Just tell me what day to come. Speak slowly, though. I’ll have to find a pen.”",
+        "My hand stopped in mid-air.",
+        "The woman pointed to a line on the form. “That phone call would be the whole appointment. No need to come in that day.”",
+        "“We wouldn’t even see each other?”",
+        "“For this visit you can choose. If you’d like to come in, we can book that too.”",
+        "Mum turned to me. “You said it’d save you half a day off work?”",
+        "I felt my face warm up. She hadn’t even taken the pen and I’d already edited my shift calendar.",
+        "I put my phone away. “Would you like to come in?”",
+        "“Last time I couldn’t catch something, I made a sign with my hand and the doctor wrote it down for me. Where’s he going to write it over the phone?”",
+        "The woman asked if Mum would prefer the bus trip or wanted to find out what help was available if she missed something on a call. Mum wanted to ask about both and check the bus times at home.",
+        "“Can I leave the boxes blank today?”",
+        "“Yes. Check with us tomorrow about which times are still open.”",
+        "“If we speak on the phone, that counts as the visit. If I want to sit here and talk, I book a visit here. Have I got that right?”",
+        "“Yes,” said the woman. Mum nodded a second time.",
+        "I put the cap back on.",
+        "“Shall I call for you tomorrow, Mum?”",
+        "“No thanks.” She folded the unsigned form. “I want to ask if I can have the important bits in writing too.”"
       ],
       "storyParagraphsZh": [
-        "妈妈点头那一下，梁茵已经把笔拔开了。社区诊所请她们选下次例行会面用电话还是到场。工作人员没有去接笔，先朝妈妈看了一眼。“你想象中的电话会面，是怎么回事？”",
-        "妈妈说：“你们来电告诉我哪天到，我就再坐车过来。”梁茵把笔轻轻放下。工作人员换了一句，解释这次指定的例行会面可以在电话里完成，也可以在现场谈。电话省一趟车，现场要预留路上时间。妈妈先说自己常在临街小店里接电话，又想起来那儿有人听得见。工作人员请她把两个选择再说一遍。",
-        "妈妈说，她家里那天有人来修水管，出去接又不想让邻居听见。她问了一句，不今天在这张纸上签，以后还能再选吗？工作人员说可以先不签，两种方式的空余时段明天还可以问。妈妈说了她现在听懂的地方：“选电话的话，这一回就不用再坐车去了。”",
-        "回去前，妈妈把纸折好放进袋里，签名栏还是空的。她对梁茵说：“明天我回个电话。我想清楚哪一段路是愿意走的了。”"
+        "“下回例行见面，电话里谈还是来一趟？”妈妈点点头，说：“电话好。”",
+        "我立刻拔掉笔帽。只要签了字，下回我就能少请半天假。",
+        "窗口里的姑娘却把表转了个方向，问妈妈：“阿姨，您打算在哪儿接这个电话？”",
+        "“车上也行。告诉我几号来就行。你们打慢一点儿，我得找支笔。”",
+        "我的笔停在半空。",
+        "姑娘指了指表上那一行。“这个电话就把下回见面要说的事都谈完了。那天您就不用再来了。”",
+        "“连面也不见？”",
+        "“这一回可以选。您想来，咱们也能约到这里。”",
+        "妈妈回过头看我。“你不是说能省半天假吗？”",
+        "我有点儿难为情。她连笔都还没接，我已经在手机上改好排班了。",
+        "我把手机收起来。“您想见面谈？”",
+        "“上回我没听清，拿手比画了一下，医生就在纸上写给我了。打电话，他往哪儿写？”",
+        "姑娘问她，更愿意坐车过来，还是先问问电话里没听清时能怎么帮忙。妈妈说两样都想问清楚，回家还要看看班车时间。",
+        "“今天不勾行吗？”",
+        "“行。明天再问还有哪些时间。”",
+        "“电话谈完，这趟就算见过了。想坐在这儿谈，就得约到这儿。对吧？”",
+        "“对。”姑娘说。妈妈点了第二次头。",
+        "我把笔帽扣上。",
+        "“妈，明天我帮你打？”",
+        "“不用。”她把那张没签字的表折好。“我要自己问，要紧的那几句话，能不能也写下来给我？”"
       ],
       "conceptName": "Informed consent and shared decision-making",
       "conceptNameZh": "知情同意与共同决策",
       "explanationParagraphs": [
-        "Informed consent and shared decisions require understanding the options, their implications and what matters to the person choosing. A person’s own description can reveal a misunderstanding and give staff a chance to clarify. The time and freedom to consider the options are part of the choice."
+        "Informed consent and shared decision making require attention to the person’s understanding and preferences. Asking Mum to describe the call uncovered her assumption that it would simply announce a date. Once she understood both options she still had questions of her own."
       ],
       "explanationParagraphsZh": [
-        "知情同意和共同决策需要当事人理解相关选择、可能的代价与自己的偏好。用自己的话复述可以发现沟通错位，工作人员再澄清。知道可以暂不决定，与知道有几种选择一样重要。"
+        "知情同意和共同决策需要知道本人理解了什么，愿意怎样选择。让妈妈讲讲电话会面是什么样，才发现她以为只是接个通知。了解两种安排后，她还有自己的问题要问。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -805,54 +943,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "签名前先说一遍要发生什么",
-        "diagramTitle": "从点头到理解两种选择",
+        "intro": "两次点头，妈妈分别听懂了什么？",
+        "diagramTitle": "还空着的方框",
         "diagramSteps": [
-          "准备填选择单",
-          "听到她把电话理解成提醒",
-          "澄清本次两种方式",
-          "让她自己复述",
-          "留出时间考虑"
+          "原来的意思",
+          "核实选择",
+          "她的顾虑"
         ],
         "diagramStepNotes": [
-          "点头不一定说明听懂选项。",
-          "预期还要去诊室。",
-          "电话和到场的时间、隐私取舍不同。",
-          "表明这一次电话能完成会面。",
-          "当事人可先不签和再查时段。"
+          "电话通知日期，之后仍去诊所。",
+          "这次可以在电话中谈完，也可以约到现场。",
+          "听漏时如何求助，来一趟是否方便，都要问清楚。"
         ],
         "mapping": [
-          "笔已经打开 → 接近确认的时点。",
-          "她自己的复述 → 检查理解是否一致。",
-          "没有签名 → 给本人留出考虑的空间。"
+          "原来的意思 → 电话通知日期，之后仍去诊所。",
+          "她的顾虑 → 听漏时如何求助，来一趟是否方便，都要问清楚。"
         ],
-        "boundary": "例子仅是预约形式。真实医疗同意的条件、可选时间和说明范围须按当事人及该次服务具体核对。",
-        "reflection": "如果一个人点头但复述的是另一种方案，你会先重新说明什么？"
+        "boundary": "这里只讨论一次可选择形式的例行预约。真实的医疗同意涉及哪些选择、风险和考虑时间，要结合实际情况。",
+        "reflection": "如果妈妈决定当面谈，你会怎么确认她最在意的事得到了回应？"
       },
       "module": {
-        "intro": "Listen before filling in the form",
-        "diagramTitle": "From a nod to understanding both choices",
+        "intro": "What did Mum understand each time she nodded?",
+        "diagramTitle": "An empty box",
         "diagramSteps": [
-          "Get ready to complete the form",
-          "Hear what Mum thinks the call means",
-          "Explain both ways to meet",
-          "Ask her to put it in her own words",
-          "Give her time to decide"
+          "Initial expectation",
+          "Actual choice",
+          "Her priorities"
         ],
         "diagramStepNotes": [
-          "A nod alone does not establish understanding.",
-          "Mum expects to travel afterwards.",
-          "Privacy and travel differ across options.",
-          "She explains that the call itself completes this appointment.",
-          "She can leave the line blank and check times later."
+          "The call gives a date for a later trip.",
+          "This appointment could take place by phone or in person.",
+          "She wants to know about help if she misses a word and the practicalities of travel."
         ],
         "mapping": [
-          "The pen cap is off → A decision is about to be recorded.",
-          "Mum’s own description → A check of what she understood.",
-          "The unsigned form → Time to make her own decision."
+          "Initial expectation → The call gives a date for a later trip.",
+          "Her priorities → She wants to know about help if she misses a word and the practicalities of travel."
         ],
-        "boundary": "The scene concerns appointment arrangements. What constitutes valid consent in a particular care setting depends on the person and the decision involved.",
-        "reflection": "If someone nods but repeats back a different choice, what would you make clear before recording a decision?"
+        "boundary": "This is a choice of format for one routine visit. Options, risks and time to consider actual medical decisions depend on the circumstances.",
+        "reflection": "If Mum chose to come in, how could you check that her main concern had been heard?"
       }
     },
     {
@@ -862,31 +990,55 @@
       "fieldCode": "0914",
       "fieldTitle": "Medical diagnostic and treatment technology",
       "fieldTitleZh": "医学诊断与治疗技术",
-      "title": "The Two Piles on the Table",
-      "titleZh": "桌上的两摞卡片",
-      "summary": "The scanner is looking for creases, and it flags a postcard with a blue line printed on it. Since Ava lowered the cut-off, the pile beside Sam has grown.",
-      "summaryZh": "扫描仪要找的是折痕，却把一条印上去的蓝线也标了出来。许宁把判定线往下移后，桌上的一摞卡越堆越高。",
+      "title": "The Sixteenth or the Eighteenth?",
+      "titleZh": "十六号还是十八号",
+      "summary": "It took Tom one second to turn thirteen postcards into eight. I wanted the other five back.",
+      "summaryZh": "小林把十三张明信片变成八张，只花了一秒。我却想把那五张再要回来。",
       "storyParagraphs": [
-        "“There’s no crease on this one.” Sam tilted the postcard under the desk lamp. The blue line on it was part of the drawing. The scanner had sent it to the pile to be looked at again. Ava had just tried a lower threshold to catch more real creases. The pile next to Sam’s hand had grown.",
-        "Ava had set aside twenty old postcards for the trial. She and Sam had checked the originals under the lamp and written down which ten had a crease and which ten didn’t. The scanner gave each card a score. A card scoring at or above the line went into the pile for checking. At the lower line it flagged nine creased cards out of ten. It also flagged four uncreased cards, leaving just six of the ten clean ones in the other pile.",
-        "She slid the line higher on the same scores. This time it flagged seven of the ten creased cards, and nine of the ten uncreased cards stayed out of the checking pile. Sam reached into the pile the scanner had passed and found the three missed cards. On one of them a crease ran right across the date.",
-        "Two more volunteers said they could help check postcards at the workshop. Ava put the line back down. She wanted to find more of the creases and they now had time for the extra checks. Sam found a blank label for the growing pile. He wrote “Take a closer look.”"
+        "“Thirteen more?” Tom clapped his magnifying glass down on the table. “My eyes are going to cross.”",
+        "We were helping the post office with a weekend exhibition. First we scanned the old postcards. If the machine suspected a crease, we got the original out to check we’d copied the writing across it correctly.",
+        "The higher the score, the more likely the machine thought it had found a crease. Tom dragged a line up the screen. We only had to check cards above the line. Thirteen became eight.",
+        "“Five fewer!” He picked up his tea.",
+        "I took his cup. He was going to need his fingers.",
+        "“Those last twenty were my test cards.”",
+        "I opened a list I’d already checked with the postmaster. Ten creased, ten smooth. With the line down low the machine had caught nine of the creased ones. It had also sent us four smooth ones. No wonder Tom was tired.",
+        "And now? Just one smooth card in the eight.",
+        "“What’s wrong with that?”",
+        "“How many creased ones are still out there?”",
+        "Tom counted on his fingers. “Three?”",
+        "We dug out the three we’d missed. On the oldest, someone had written “I’ll meet you at the station.” Was that a 16 or an 18? A crease ran straight through the second digit.",
+        "Two volunteers came over from the stamp table to ask if we needed a hand.",
+        "Tom dragged the line back down and took his tea from me.",
+        "“How’s your eyesight?”",
+        "One of them tilted the card under the lamp and pointed to a little loop peeping out below the crease.",
+        "“See the other loop up top? Eighteenth. Turn up on the sixteenth and you’d spend two days at the station.”"
       ],
       "storyParagraphsZh": [
-        "“这张没有折痕呀。”小林把明信片斜到台灯下面。蓝线是画里本来就有的。扫描仪把它分到了要再看的那一摞。许宁刚把判定线往下移了点，想多找出一些真有折痕的。小林手边那一摞倒是越堆越高了。",
-        "许宁留了二十张旧明信片做试验。两人事先在灯下检查过原件，记下来哪十张有折痕，哪十张没有。扫描仪给每张卡打一个分，到了判定线就要再看。线低的时候，有折痕的十张里标出了九张；没折痕的也标出四张，只有六张留在另一摞。",
-        "她还用这批分数，把线往上移了一点。有折痕的十张标出七张，没折痕的十张里，有九张留在不用再看的那摞。小林伸手去翻机器放过去的卡，找出了三张漏掉的。一道折痕正压在日期上面。",
-        "又有两个志愿者说可以来帮着看卡。许宁把线放回低的位置，先尽量找折痕，大家也有工夫复看多出来的卡。小林给那一摞找了个空标签，写上“再看一眼”。"
+        "“又来十三张？”小林把放大镜往桌上一扣。“我眼睛都快看成斗鸡眼了。”",
+        "周六我们替邮局做展览。旧明信片要先扫进电脑，机器觉得哪张可能有折痕，我们就把原件找出来复看，免得把折痕上的字抄错。",
+        "分数越高，机器越怀疑有折痕。小林把屏幕上的横线往上一拖。线以上才用人看。十三张立刻变成八张。",
+        "“省了五张！”他端起了茶杯。",
+        "我接过他的杯子，给他腾出手来算一笔账。",
+        "“刚才那二十张，是我留着试机器的。”",
+        "我翻开早就跟邮局老师对过的清单。十张真有折痕，十张没有。线还在下面的时候，有折痕的抓到了九张，没折痕的也叫进来四张。难怪他累。",
+        "现在呢？八张里头，只有一张没折痕。",
+        "“这不是挺好吗？”",
+        "“那真有折痕的，外头还剩几张？”",
+        "小林掰了掰指头。“三张？”",
+        "我们一起把漏掉的三张翻出来。最旧的那张上，有人写着“我在车站等你”。日期写的是16号还是18号？一道折痕，正好横在第二个数字上。",
+        "隔壁两位志愿者收好邮票过来问，还有没有活儿。",
+        "小林把线拖了回去，把茶杯从我手里接过去。",
+        "“你们俩，眼神好不好？”",
+        "其中一位把片子往灯下一侧，指着折痕下面露出的半个小圈。",
+        "“你看上头，还有一个。十八号。十六号去，得在车站多等两天。”"
       ],
       "conceptName": "Sensitivity and specificity",
       "conceptNameZh": "敏感度与特异度",
       "explanationParagraphs": [
-        "Sensitivity is the share of items that really have the target feature that the test correctly flags. Specificity is the share of items without the feature that it correctly leaves out. The lower cut-off flags nine of ten creased cards and leaves out six of ten uncreased cards. That gives 90 percent sensitivity and 60 percent specificity. At the higher cut-off, sensitivity is 70 percent and specificity is 90 percent on the same scores.",
-        "Both measures start with groups whose actual status is known. The share of flagged cards that really have creases starts with the checking pile, which contains both kinds of flagged cards. How common the feature is in the batch can change that share."
+        "Sensitivity asks what share of creased cards the machine finds. Specificity asks what share of smooth cards it correctly leaves alone. Raising the line cuts the review pile while moving these measures in opposite directions."
       ],
       "explanationParagraphsZh": [
-        "敏感度是实际有目标特征的样本中，被正确标出的比例。特异度是实际没有目标特征的样本中，被正确排除的比例。线低时，十张有折痕的标出九张，敏感度是 90%；十张没折痕的留下六张，特异度是 60%。在同一批分数上抬高线，敏感度变成 70%，特异度变成 90%。",
-        "这两项都从已知有或没有目标特征的组开始算。若从标出的卡开始，问其中有多少真有折痕，还要把两类被标出的卡合起来看。真实使用场景里，目标特征有多常见也会影响这个比例。"
+        "敏感度从有折痕的牌中数，找对了多少。特异度从没折痕的牌中数，正确放过了多少。抬高线，复看的张数少了，两项比例却往不同方向变。"
       ],
       "mode": "mechanism-fable",
       "status": "approved",
@@ -897,50 +1049,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "先看分类前实际是哪一组，再对照分数过不过线。",
-        "diagramTitle": "换一条判定线，桌上的两堆卡怎样变",
+        "intro": "十三张变八张，省掉了什么？",
+        "diagramTitle": "同样二十张明信片",
         "diagramSteps": [
-          "先核对二十张卡的真实情况",
-          "数低线找对的两类卡",
-          "在同样分数上抬高线",
-          "按漏掉和多查的代价选线"
+          "线在低处",
+          "线在高处",
+          "看人手"
         ],
         "diagramStepNotes": [
-          "原件中十张有折痕，十张没有。",
-          "九张有折痕的被标出，六张没折痕的被正确放过。",
-          "七张有折痕的被标出，九张没折痕的被正确放过。",
-          "多找到两张有折痕的，会多核查三张正常卡。"
+          "有折痕找对九张，敏感度90%。没折痕放过六张，特异度60%。",
+          "有折痕找对七张，敏感度70%。没折痕放过九张，特异度90%。",
+          "人手多了，小林愿意多看几张，少漏掉折痕。"
         ],
         "mapping": [
-          "实际有折痕的一组 → 敏感度的分母。",
-          "实际没折痕的一组 → 特异度的分母。",
-          "复看一摞里的卡 → 两类标记结果都在里面。"
+          "线在低处 → 有折痕找对九张，敏感度90%。没折痕放过六张，特异度60%。",
+          "看人手 → 人手多了，小林愿意多看几张，少漏掉折痕。"
         ],
-        "boundary": "这是同一批参考卡在两条线上的表现。新的卡片样式、折痕类型及样本构成需要另外检查，选择哪条线也得考虑两类错误的后果。",
-        "reflection": "一台旧书分类机在十本破损书中找对八本，在十本完好的书中正确放过九本。哪项是敏感度，哪项是特异度？改变判定线时，你还会检查什么？"
+        "boundary": "这里已知每张的实际情况。问被挑出来的卡里多少真有折痕，分母又要换成所有挑出来的卡。",
+        "reflection": "如果只让小林看八张，他要多漏掉几张带折痕的卡？"
       },
       "module": {
-        "intro": "Start with what each card really is, and then see whether its score crosses the line.",
-        "diagramTitle": "How the two piles change with the cut-off",
+        "intro": "What did we lose by going from thirteen to eight?",
+        "diagramTitle": "Same twenty postcards",
         "diagramSteps": [
-          "Check which cards really have creases",
-          "Count both correct groups at the lower line",
-          "Raise the line on the same scores",
-          "Choose with both consequences in view"
+          "Lower line",
+          "Higher line",
+          "Extra hands"
         ],
         "diagramStepNotes": [
-          "Inspection found ten cards with creases and ten without.",
-          "Nine creased cards are flagged and six uncreased cards are correctly left out.",
-          "Seven creased cards are flagged and nine uncreased cards are correctly left out.",
-          "Finding two more creased cards comes with checking three more uncreased cards."
+          "Nine of ten creased cards found, 90% sensitivity. Six of ten smooth cards left alone, 60% specificity.",
+          "Seven of ten creased cards found, 70% sensitivity. Nine of ten smooth cards left alone, 90% specificity.",
+          "Tom can check more cards and miss fewer creases."
         ],
         "mapping": [
-          "All the creased cards → The denominator for sensitivity.",
-          "All the uncreased cards → The denominator for specificity.",
-          "The pile for a closer look → Contains flagged cards of both kinds."
+          "Lower line → Nine of ten creased cards found, 90% sensitivity. Six of ten smooth cards left alone, 60% specificity.",
+          "Extra hands → Tom can check more cards and miss fewer creases."
         ],
-        "boundary": "These figures are for the reference cards in the exercise. Other card designs, kinds of creases and mixes of cards call for their own checks. The choice of cut-off also depends on the consequences of each type of error.",
-        "reflection": "An old-book sorter catches eight of ten damaged books and correctly lets nine of ten undamaged books pass. Which number is sensitivity and which is specificity? What else would you check before changing the cut-off?"
+        "boundary": "The true condition of each card is known here. Asking how many flagged cards really have creases would use all flagged cards as the denominator.",
+        "reflection": "If Tom can check just eight, how many additional creased cards will he miss?"
       }
     },
     {
@@ -950,31 +1096,53 @@
       "fieldCode": "0914",
       "fieldTitle": "Medical diagnostic and treatment technology",
       "fieldTitleZh": "医学诊断与治疗技术",
-      "title": "The Shape Behind the Glass",
-      "titleZh": "玻璃后面的鸟",
-      "summary": "Nell presses “bird” before the volunteer finishes asking. The shape that made her press the button was a reflection on the glass.",
-      "summaryZh": "志愿者还没问完，周雯已经按了“有鸟”。掀开玻璃一看，翅膀的形状从灯上来。",
+      "title": "The Bird That Grew on a Lamp",
+      "titleZh": "一只长在灯上的鸟",
+      "summary": "The card was gone. The wing was still there. The volunteer was trying not to laugh as he waited for me to turn round.",
+      "summaryZh": "卡片抽走了，翅膀还在。志愿者忍着笑，等我自己回头看。",
       "storyParagraphs": [
-        "Nell saw a wing on the glass. She pressed the button before the volunteer had even finished asking. When he lifted the practice card clear of the glass there was no bird on it. The curve of the lamp shade had reflected right over the space where a wing might be.",
-        "The volunteer brought out the exhibition pack. Six cards had birds and six were blank. Nell couldn’t tell which were which. She wrote down whether she saw a clear wing, a possible wing or no wing on each card. “Does a possible count?” she asked. “Keep it on the sheet. We can try it both ways.”",
-        "The volunteer moved the lamp so its reflection no longer crossed the space where the cards appeared. He shuffled the pack and kept the answers to himself until Nell had looked again. Then they read the two sheets with the answer key. On the first sheet, counting the possibles caught more birds and flagged more blanks. They counted only clear wings on both sheets to compare the two runs under the same rule. Nell had spotted more birds the second time and flagged fewer blanks. She went back to one she'd marked “possible” before and pointed to the tip of a feather she could now see.",
-        "The volunteer had wanted the lamp there to light the sign. Nell moved the sign instead. When the first child pressed the button, he showed her which line he thought was the wing."
+        "I can spot a single feather through glass. Yet somehow I’d made a mistake about a wing as big as my hand.",
+        "The volunteer took out the practice card. Nothing behind the glass. Half a wing still hanging there.",
+        "I turned round. Lampshade.",
+        "Next came twelve cards, six with birds and six blank. I asked him to leave the lamp alone for now and give me some paper. For each card I wrote down the number in the corner and a verdict. Saw it clearly. Maybe. Nothing.",
+        "“Do maybes count?” I asked.",
+        "“What do you think?”",
+        "He covered the answers, moved the lamp away and shuffled the cards. Only when I’d finished a second sheet did he show me the key.",
+        "Counting just the clear sightings in round one, I’d found three birds and called two blanks birds as well. If I counted my maybes too, I’d found five birds.",
+        "I was about to claim my prize when he drew circles round two more blanks I’d mistaken for birds.",
+        "“Let’s stick to the old rule. Clear sightings only.” I checked my second sheet.",
+        "Five birds. Just one false alarm.",
+        "I asked to see card seven again. I’d written “maybe” the first time. Right where the reflection had been I could make out the tips of three tiny feathers.",
+        "The volunteer looked at the instructions, now in the dark, and reached for the lamp.",
+        "“No, no. Leave it to me!”",
+        "I carried the sign over to the light. On my way back I stopped at the pile of cards.",
+        "“Got any I haven’t seen yet?”"
       ],
       "storyParagraphsZh": [
-        "周雯在玻璃上看见一个翅膀的形状，志愿者话还没问完，她就按了“有”。对方把练习卡举起来给她看，上面没有鸟。灯罩的弧线刚好反在可能出现翅膀的地方。",
-        "志愿者拿来展览用的那摞卡。六张有鸟，六张是空白，周雯事先不知道哪张是哪张。她给每张写下“看清翅膀”“好像看见”或“没看见”。“好像看见也算有鸟吗？”她问。志愿者说：“先记着，等会儿两种都算一遍。”",
-        "志愿者挪了一下灯，反光不再挡着卡片出现的地方。他把卡重新打乱，等周雯再看一遍才拿出答案。两人用答案核了两张记录。第一张把“好像看见”的也算进去，能找到更多有鸟的卡，也会多报几张空白卡。比较两轮时，他们都只数看清翅膀的。第二轮认出的鸟更多，也少报了几张空白卡。她翻出一张刚才只写“好像看见”的卡，指了指现在能认出来的一点羽毛尖。",
-        "志愿者原本想留着那盏灯照说明牌，周雯干脆把牌子也挪过去了。第一个孩子按下按钮，回头给她指他看见了哪道翅膀的线。"
+        "我眼尖，能隔着玻璃认出一根羽毛。偏偏这只鸟，翅膀有巴掌大，我居然认错了。",
+        "志愿者把练习卡抽走。玻璃后面空了，那半边翅膀还在。",
+        "我一回头，是灯罩。",
+        "接下来有十二张卡，六张有鸟，六张空白。我央求他先别动灯，给我张纸。每翻一张，我就照卡片右下角的编号记一笔。看清了，好像有，没看见。",
+        "“好像有，算不算？”我问。",
+        "“你说呢？”",
+        "他捂住答案，挪开了灯，又把卡洗了一遍。等我把第二轮也记完，他才把答案单掀开。",
+        "头一轮，只算看清的，我找出了三只鸟，还把两张空白认成了鸟。把“好像有”也算进去，我一下找到了五只。",
+        "我刚想讨奖品，他在两张误认的空白旁边，又圈出两张误认的空白。",
+        "“那还是照老规矩，只算看清的。”我往第二张纸上一瞧。",
+        "这回，我找出了五只鸟，只认错一张空白。",
+        "我让他把七号卡拿回来。第一轮我写的“好像有”，就在那道灯影底下，露出了三根小小的羽毛尖儿。",
+        "志愿者看看暗下来的说明牌，伸手又去够灯。",
+        "“别别别，您歇着！”",
+        "我抱起说明牌，送到灯底下。回来时路过那摞卡片，又停住了。",
+        "“还有没给我看过的吗？”"
       ],
       "conceptName": "Signal detection",
       "conceptNameZh": "信号检测",
       "explanationParagraphs": [
-        "Signal detection separates discriminability, how well the evidence lets someone tell signal from background, from the decision criterion, how much evidence they require to say it is there. On the first sheet, counting possible wings picks up more bird cards and flags more blanks.",
-        "Moving the lamp changes what Nell can see. Using the same stricter rule for both runs, she spots more bird cards and makes fewer false calls on blanks after the lamp moves. That comparison suggests glare was part of what made the cards hard to tell apart."
+        "Signal detection distinguishes sensitivity to a signal from the decision criterion. Counting a maybe changes the rule for reporting a bird. Moving the lamp changes the evidence visible to the viewer. To compare rounds, use the same rule."
       ],
       "explanationParagraphsZh": [
-        "信号检测把两个问题分开。一个是辨别力，也就是手上的证据能让人把有鸟和没鸟分得多开。另一个是判定标准，也就是看到多像才按“有”。第一张记录上，把“好像看见”也算作有，可能多找出真鸟，空白卡的误报也会多。",
-        "把灯挪开改变了周雯能看到的证据。两轮采用同样的严格标准，挪灯后她认出的鸟更多，对空白卡误按更少。这个对照支持反光会妨碍这里的辨别。"
+        "信号检测把辨别力和判定标准分开。把“好像有”也算进去，改变了肯报出有鸟的门槛。移开灯，改变了眼前能看见的东西。对照两轮时应采用同一种计分办法。"
       ],
       "mode": "mechanism-fable",
       "status": "approved",
@@ -985,50 +1153,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "先在同一张记录上试两条判定线，再把看到的条件变一变。",
-        "diagramTitle": "放宽判断与改善证据有什么不同",
+        "intro": "同样找出五只鸟，误报一样多吗？",
+        "diagramTitle": "一盏灯和两张纸",
         "diagramSteps": [
-          "记录看得有多清楚",
-          "用同一轮记录试两种标准",
-          "挪灯后按原标准再看",
-          "对照有鸟和无鸟的结果"
+          "第一轮，只算看清的",
+          "同一轮，加上好像有的",
+          "移灯后，只算看清的"
         ],
         "diagramStepNotes": [
-          "事先不知道哪六张有鸟，只记下看到的程度。",
-          "算上“好像看见”，有鸟和空白两类里被标出的都会增多。",
-          "挪灯使反光离开卡片区域，然后仍只数清晰的翅膀。",
-          "第二轮有鸟的命中更多，空白误报更少。"
+          "找对三张，误报两张。",
+          "找对五张，误报四张。",
+          "找对五张，误报一张。"
         ],
         "mapping": [
-          "卡上的鸟与灯罩反光 → 目标与会混淆的背景。",
-          "只算清楚或也算像 → 两种判定标准。",
-          "挪开灯光反射 → 改变手上的证据。"
+          "第一轮，只算看清的 → 找对三张，误报两张。",
+          "移灯后，只算看清的 → 找对五张，误报一张。"
         ],
-        "boundary": "这是一组很小的展览试验，重复看也可能有练习影响。要判断效果能否维持，还需用其他卡和读者对照命中、漏报、误报和正确排除。",
-        "reflection": "在窗边读一张藏有小星星的画时，窗玻璃也反出星形。什么变化只是让你更容易说“有星星”？怎样改变你能看到的证据，再比较有没有少认错？"
+        "boundary": "这次结果符合反光会妨碍辨认的猜想。用过的卡再看一遍，也可能认得更熟。",
+        "reflection": "如果还能请一组新同学来，你会怎样安排两种灯光的先后？"
       },
       "module": {
-        "intro": "Try different rules on the same observations, then change what the reader can see.",
-        "diagramTitle": "Changing the rule or changing the evidence",
+        "intro": "Five birds twice. Were the false alarms the same?",
+        "diagramTitle": "One lamp, two sheets",
         "diagramSteps": [
-          "Record how distinct the wing looks",
-          "Apply two rules to the same set of observations",
-          "Move the lamp and repeat under the same rule",
-          "Check the results for bird cards and blanks"
+          "First round, clear only",
+          "Same round, include maybes",
+          "Lamp moved, clear only"
         ],
         "diagramStepNotes": [
-          "Without the answer key, Nell notes a clear wing, a possible one or none.",
-          "Counting possible wings finds some more birds and adds false calls.",
-          "The lamp moves the reflection away from the cards. The comparison still counts only clear wings.",
-          "More bird cards are identified the second time and fewer blank cards are flagged."
+          "Three hits and two false alarms.",
+          "Five hits and four false alarms.",
+          "Five hits and one false alarm."
         ],
         "mapping": [
-          "Bird shape and lamp reflection → Signal and background that can be confused.",
-          "Count only clear wings or include possibles → Different decision criteria.",
-          "Move the reflection → Change the evidence available to the observer."
+          "First round, clear only → Three hits and two false alarms.",
+          "Lamp moved, clear only → Five hits and one false alarm."
         ],
-        "boundary": "The exhibition trial is small and practice may have helped on the second run. Wider checks can repeat the comparison with other cards and readers, recording hits, missed signals, false alarms and correct rejections.",
-        "reflection": "A drawing includes hidden stars, and the window beside it reflects some star shapes too. What would simply make you more willing to say there is a star? How could you change the evidence and check whether you make fewer mistakes?"
+        "boundary": "The result fits the idea that glare made birds harder to distinguish. Familiarity with the cards could also have helped.",
+        "reflection": "With a fresh group of visitors, how could you vary the order of the lighting conditions?"
       }
     },
     {
@@ -1038,31 +1200,57 @@
       "fieldCode": "0914",
       "fieldTitle": "Medical diagnostic and treatment technology",
       "fieldTitleZh": "医学诊断与治疗技术",
-      "title": "Twelve Readings in a Row",
-      "titleZh": "十二个一样的读数",
-      "summary": "The brass cat reads 102 grams on twelve scales. Ezra reaches for the stickers and Mia asks what the cat actually weighs.",
-      "summaryZh": "铜猫挨个上了十二台秤，屏上全是 102 克。钱宇刚要贴“已检查”，小莫问它原本有多重。",
+      "title": "How Much Does This Cat Weigh?",
+      "titleZh": "请问这只猫多重",
+      "summary": "Twelve scales said 102 grams. The cat kept quiet.",
+      "summaryZh": "十二台秤都叫它一百零二克。猫自己一句话也没说。",
       "storyParagraphs": [
-        "Ezra carried a brass cat down the row of scales, one by one. The first screen said 102 grams. So did the last. They were setting up a weighing table for the science fair. He had twelve green labels in his hand and he was about to put one on each scale.",
-        "“How much is the cat meant to weigh?” Mia asked. Ezra looked underneath. It had a number from the display case, and there was nothing beside it about weight. The scales had all been set against the same old one in the storeroom. Ezra put the stickers down. They took the scales to the university lab instead.",
-        "The technician put a reference weight on the first scale. Its certificate showed how it was linked to the standard for mass and how closely its value was known. It weighed 100 grams to within a small uncertainty, and the screen gave 102. The others showed a similar offset. With another reference weight, two scales gave different readings when the lab repeated the same comparison. The technician saved the original readings from all twelve.",
-        "The lab adjusted the ten stable scales and compared them again with the reference weights across the range needed for the workshop. The report kept the before and after readings, along with the conditions and uncertainty. The two erratic scales stayed behind. On the day of the fair, Ezra put the brass cat between the original and new readings, with two places on the table still empty."
+        "Three days before the science fair I weighed a brass cat twelve times.",
+        "First table to last. Twelve digital scales and twelve readings of 102 grams. I slapped a dozen green Passed stickers against my palm.",
+        "“Done!”",
+        "Mo turned the cat upside down. “What does it actually weigh?”",
+        "I read out the four digits engraved on its tummy. Mo shook her head. “That’s the number the museum gave it.”",
+        "Something came back to me. Last year we’d adjusted all twelve scales to agree with the old one in the storeroom. What if that one read a little high?",
+        "At the university lab a technician brought out a reference weight. It had a number too, but this one matched a certificate. There was its measured mass, very close to a hundred grams, and the uncertainty of the measurement. She showed us how the value could be traced back to a recognised mass standard.",
+        "She put it on the first scale.",
+        "102 grams.",
+        "Much the same on several more. I picked up a pencil to subtract two from every number in my column.",
+        "“Leave those.” She gave me a different weight and had me weigh it several times in a fresh column.",
+        "Two scales wandered up and down with the very same weight.",
+        "Those two stayed at the lab. After adjusting the other ten she checked them again at several points across the range we’d use at the fair.",
+        "Back in the hall Mo asked for a sticker.",
+        "“For which scale?”",
+        "“For the cat. Twelve weigh-ins and he never complained.”",
+        "I put him on a scale we’d just brought back. The display read 100 grams. Mo leaned in.",
+        "“Thirteen weigh-ins,” I said. “He’s lost weight.”"
       ],
       "storyParagraphsZh": [
-        "钱宇抱着一只铜猫，挨个在电子秤上放一放。第一台显示 102 克，最后一台也是。他们在为科学展布置称重台。十二张绿贴纸已经攥在他手里，正要一台贴一张。",
-        "“铜猫本来有多少克？”小莫问。钱宇翻过来看，下面只有展柜里的编号。十二台秤以前都调到和库房那台旧秤一致。他把贴纸放下来，跟小莫一起把秤送去大学实验室。",
-        "技术员拿出一个参考砝码放在第一台秤上。证书写明这枚砝码怎么和公认的质量标准联系起来，也写着它测得有多准。砝码的质量约是 100 克，不确定度很小，屏上却是 102。后面几台也偏得差不多。换另一枚参考砝码，在相同条件下重复比对，有两台读数变来变去。技术员把十二台原来读到的数字都保留下来。",
-        "实验室调了十台读数稳定的秤，又用参考砝码在活动要用的量程内做了比对。报告里有调整前和调整后的两列读数，还有比对条件和不确定度。两台读数不稳的留在实验室。开展那天，钱宇把铜猫摆到新旧两列读数之间，展台还空着两个位置。"
+        "离科学展还有三天，我给一只铜猫称了十二次体重。",
+        "从第一张桌子称到最后一张。十二台电子秤，十二个一百零二克。我把一打绿色合格贴纸往手心一拍。",
+        "“收工！”",
+        "小莫把铜猫翻了个身。“它到底多重？”",
+        "猫肚皮上刻着四个数字。我念了一遍。小莫摇头：“那是它的借展编号。”",
+        "我忽然想起来，去年布展时，我们把这十二台秤全照着库房那台老秤调过。老秤要是也多算了一点儿呢？",
+        "大学实验室的老师拿来一枚砝码。它也有个编号，不过这回，号码能对上一份证书。上面记着这枚砝码的质量，接近一百克，还有测量的不确定度。老师指给我们看，这个数怎么一步一步追到公认的质量标准。",
+        "老师把砝码放了上去。",
+        "一百零二克。",
+        "后面好几台也是。我拿起笔，想把记录纸上那一列数字都减掉二。",
+        "“留着。”老师换了一枚砝码，让我反复称几次，再记一列。",
+        "这回，有两台秤称同一枚砝码，一会儿多，一会儿少。",
+        "那两台留在了实验室。其余十台调好以后，老师又选了几个展览要用到的重量，挨个儿比了一回。",
+        "回到展厅，小莫跟我要走一张绿贴纸。",
+        "“给哪台秤？”",
+        "“给猫。”他说，“它都上了十二回秤，一句也没抱怨。”",
+        "我把猫放上刚搬回来的秤。这回屏幕上亮起了100克。小莫凑过来看。",
+        "“第十三回了。”我说，“这回它倒是轻了。”"
       ],
       "conceptName": "Measurement calibration",
       "conceptNameZh": "测量校准",
       "explanationParagraphs": [
-        "Calibration relates what an instrument indicates to values from a traceable reference under specified conditions, with their measurement uncertainties. The twelve scales may agree because they share a bias inherited from one reference. Comparing a certified weight of about 100 grams with the 102-gram readings shows a difference of about two grams at that point.",
-        "The comparison shows the relationship and an adjustment changes how the scale reads. The lab records the indications before any changes, then compares the adjusted scales again and saves the results. The scales giving erratic readings remain in the lab."
+        "Calibration relates instrument indications to reference values under specified conditions, with their uncertainties. Adjustment changes the instrument’s behaviour. Keep the original observations and check again after adjustment."
       ],
       "explanationParagraphsZh": [
-        "测量校准在规定条件下，把仪器示值和可溯源参照提供的量值建立关系，同时说明测量不确定度。十二台秤一起读 102 克，可能继承了同一台参照秤的偏差。用质量约 100 克、结果有证书和不确定度的砝码比对，才知道在这个点多台秤多读了约 2 克。",
-        "比对发现示值与参考值的关系，调节则改变秤的示值行为。实验室先留下原读数，又保存调整后各点的对比结果。读数不稳的两台暂时留在实验室。"
+        "测量校准在给定条件下，比较仪器示值和参照提供的量值，说明两者的关系及不确定度。调节会改变仪器的表现。先保留原始记录，调节后还要再比对。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -1073,50 +1261,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "先问这些数跟什么比过，以及在什么范围内比过。",
-        "diagramTitle": "为什么十二个一样的读数还要比",
+        "intro": "十二台秤都同意，为什么还要请砝码出场？",
+        "diagramTitle": "猫肚子底下的编号",
         "diagramSteps": [
-          "发现多个秤显示同一数字",
-          "找到大家沿用的旧参照",
-          "用可溯源砝码对比",
-          "保存调整前后记录"
+          "共同来历",
+          "独立参照",
+          "多点再查"
         ],
         "diagramStepNotes": [
-          "铜猫过了十二台秤，结果都约是 102 克。",
-          "这些秤照同一台旧秤调过，读数一致无法证实参照自身可靠。",
-          "约 100 克的参考砝码比出共同偏差，复测另一个点也查出不稳的设备。",
-          "记下参照、条件和不确定度，适合的秤调整后重新比对。"
+          "十二台都照老秤调过，有可能一起偏。",
+          "用可溯源的参考砝码比，几台秤在约一百克处多读了约两克。",
+          "反复比对，两台不稳的留下。其余十台调过后又在所用范围内复查。"
         ],
         "mapping": [
-          "彼此读数一致 → 描述仪器之间的一致性。",
-          "砝码证书与记录 → 给量值建立可追溯的参照关系。",
-          "先比对、再调节和比对 → 保留前后证据。"
+          "共同来历 → 十二台都照老秤调过，有可能一起偏。",
+          "多点再查 → 反复比对，两台不稳的留下。其余十台调过后又在所用范围内复查。"
         ],
-        "boundary": "校准关系适用于相应条件与评估范围。长期使用会有漂移或磨损，重查安排应当结合用途、风险及使用记录。",
-        "reflection": "三把尺子量样品时都读一样长，但它们是照同一把旧尺抄刻度的。你想用什么独立参照检查？如果只在一个长度上比过，还不知道什么？"
+        "boundary": "一个点的差不能拿去改整张表。换范围、时间或环境，原来的结果是否适用要重新考虑。",
+        "reflection": "要是十二台只拿同一个玩具互相比，仍然答不出哪一个问题？"
       },
       "module": {
-        "intro": "Ask what the readings were compared with, under what conditions and over what range.",
-        "diagramTitle": "What twelve matching readings can tell you",
+        "intro": "If all twelve agree, why bring in a reference weight?",
+        "diagramTitle": "The number under the cat",
         "diagramSteps": [
-          "Notice that the scales agree",
-          "Find the reference they share",
-          "Compare with traceable weights",
-          "Keep the readings before and after adjustment"
+          "Common history",
+          "Independent comparison",
+          "Repeat at several points"
         ],
         "diagramStepNotes": [
-          "Every scale showed 102 grams for the brass cat.",
-          "They had all been set against the same storeroom scale.",
-          "The certified 100-gram weight reveals a shared difference. Repeated comparisons at another weight identify unstable readings.",
-          "The lab keeps the conditions, uncertainty and pre-adjustment readings, then compares suitable scales again after adjustment."
+          "All twelve were adjusted to the same old scale and could share a bias.",
+          "With a traceable reference near 100 grams, several scales read about two grams high at that point.",
+          "Two unstable scales stay behind. The other ten are adjusted and checked across the range of use."
         ],
         "mapping": [
-          "Agreement between scales → How consistent they are with one another.",
-          "Reference certificate and records → A connection to a recognised measurement standard.",
-          "Compare, adjust and compare again → Evidence from before and after the change."
+          "Common history → All twelve were adjusted to the same old scale and could share a bias.",
+          "Repeat at several points → Two unstable scales stay behind. The other ten are adjusted and checked across the range of use."
         ],
-        "boundary": "The calibration applies to its stated conditions and range. Drift or wear can change readings later. The reason for using the scales and their history help determine when to check again.",
-        "reflection": "Three rulers give the same reading and their marks were copied from one old ruler. What independent reference could you compare them with? What would a check at just one length still leave open?"
+        "boundary": "A difference at one point cannot correct a whole table. A change of range, time or environment calls for a fresh look at whether the comparison applies.",
+        "reflection": "What question stays open if twelve scales are compared only with one another using the same toy?"
       }
     },
     {
@@ -1126,29 +1308,55 @@
       "fieldCode": "0915",
       "fieldTitle": "Therapy and rehabilitation",
       "fieldTitleZh": "治疗与康复",
-      "title": "The Last Note Was Wrong Again",
-      "titleZh": "最后那个音又弹错了",
-      "summary": "Nell keeps missing one note in the tune her uncle used to hum. When the stickers go away, can she still find the key?",
-      "summaryZh": "梁欣总在舅舅爱哼的歌里弹错一个音。等蓝圆点不见了，她才知道自己还记不记得那只琴键。",
+      "title": "Two Bars on the Back Seat",
+      "titleZh": "车后座上的两个小节",
+      "summary": "My uncle had been teaching me a tune for eight years. After three weeks of practice I dared play just two bars.",
+      "summaryZh": "舅舅教了我八年的歌，我整整练了三个星期，只敢弹两小节。",
       "storyParagraphs": [
-        "Nell wanted to play the song her uncle used to hum when he cycled her to school. There were blue dots on the keyboard in the activity room to tell her where to go. For the third time she landed on the same wrong note. Someone was already waiting outside to use the keyboard. Nell got up and let them have the bench.",
-        "Her friend played the old recording up to the place she’d got stuck. Nell wrote the two bars on the back of a birthday card covered in balloons and stopped the recording after the last note. When her hand slid a key too far to the right, the sound was like a sudden knock at the door. She tried more slowly. When the last note matched the recording, she knew which key her hand needed to stop on.",
-        "Over several visits she played just those two bars. Once she got them right twice and slid a key too far on the third go. The next time she came back to the same keyboard, a cleaner had peeled the dots off. Nell paused once in the middle, but the last note matched the recording. Her friend asked her to try a different song. Her hand stopped in the air again. She picked up the birthday card. She wanted to be sure of these two bars first.",
-        "When her uncle came in that afternoon, Nell didn’t play the whole song. He opened his birthday card, listened to those two bars and hummed the line that came next."
+        "On his birthday I asked my uncle to sit behind me at the keyboard.",
+        "“How come you’re in front?”",
+        "“Your turn on the back seat.”",
+        "For eight years he’d cycled me to school. I rode on the back. Going uphill he hummed a tune with a little jump up at the end of the phrase. “Ding-a-ling!” His bicycle bell, he called it.",
+        "Mum dug out an old recording. My first afternoon in the music room I put blue dots on the keys. I followed them, but every time the bell was due my finger landed one key too far over.",
+        "On the third try a friend who knew the recording knocked. “Are you ever going to get that bike moving?”",
+        "I gave up the stool.",
+        "His birthday card had two rows of balloons. Under them I wrote out the two bars I kept getting wrong. Each afternoon before the next player arrived I’d wind back the recording, listen to a bit and play a bit. If it sounded wrong I’d wind it back again.",
+        "One day the dots were gone. The woman who’d cleaned the keyboard offered to look for them.",
+        "I studied that row of identical white keys. My right hand came down. Two bars. The last note rang out just like the recording.",
+        "“Now do Happy Birthday!” someone called from the door.",
+        "I put my hand back on the keys. It stayed there.",
+        "Behind me on his birthday, my uncle opened his card and saw the balloons. “What are you playing me?”",
+        "Instead of answering, I played my two bars.",
+        "As the last note died away I heard the next line, as familiar as ever, hummed from behind me.",
+        "I stuck my feet straight out in front.",
+        "This was where we used to go downhill."
       ],
       "storyParagraphsZh": [
-        "梁欣想给舅舅弹他以前骑车送她上学时哼的歌。活动室的电子琴上贴了几张蓝圆点，她把它们当路标。她第三次弹到同一个错音时，门外已经有人等着用琴。她只好先让出琴凳。",
-        "同学把旧录音放到她卡住的地方。梁欣把那两小节记在一张画满气球的生日卡背后，听到最后一个音就停下来。手往右多滑了一格的时候，声音像突然有人敲门。她慢一点再弹，听到最后一个音和录音一样，才知道手该停在哪一键。",
-        "她分几次只弹这两小节。有一次弹对了两遍，第三遍又滑过一格。后来回到同一台琴，蓝圆点被清洁的人撕了。她中间停了一次，最后一个音却正好对上旧录音。朋友要她顺手接到另一首，刚才熟起来的手指又停在半空。梁欣还是拿起那张生日卡，打算先把这一小段弹稳。",
-        "舅舅来的那天下午，梁欣没有弹整首。他拆开生日卡，听着这两小节，自己把紧挨着的下一句哼了出来。"
+        "舅舅生日那天，我请他在琴凳后面坐好。",
+        "“你怎么坐前面？”",
+        "“轮到你坐后座了。”",
+        "整整八年，他骑车送我上学，我坐后座。一路上坡，他就哼一首歌，哼到最后一个音，总要往上拐一下。“叮铃！”舅舅管这叫“自行车铃”。",
+        "我找妈妈要来一段旧录音。头一天去活动室练琴，我在琴键上贴了几个蓝点。照着点弹，一到该响铃的地方，手指就老往旁边那个键上落。",
+        "第三回，陪我听过录音的同学在门外敲门。“你那辆车怎么还不开走呀？”",
+        "我赶紧让出琴凳。",
+        "生日卡上印了两排气球。我把弹错的那两小节记在气球底下，每天放学回来，趁下一位还没到，把录音倒回去听一小段，弹一小段。听着不对，再倒回去。",
+        "有天下午，蓝点全没了。活动室的阿姨说擦琴的时候顺手揭了，问要不要替我找找。",
+        "我看看那排一模一样的白键。右手落下去，弹了两小节。最后那个音，跟录音里一模一样。",
+        "“再来个生日快乐！”门口有人起哄。",
+        "我把手放回琴键上，半天没动。",
+        "这会儿，坐在我身后的舅舅拆开卡片，看见那排气球，问：“你要弹什么？”",
+        "我没说话，把那两小节弹给他听。",
+        "最后一个音刚落下，背后就响起了我熟悉的下一句。",
+        "我把脚往前一蹬。",
+        "以前，这儿正好下坡。"
       ],
       "conceptName": "Neuroplasticity",
       "conceptNameZh": "神经可塑性",
       "explanationParagraphs": [
-        "Neuroplasticity is the nervous system’s capacity to change in structure or function with experience. We can observe learning in everyday skills, but a change in performance does not tell us exactly what changed in the nervous system. Nell can play the note she worked on without the dots, and a different song still stops her. What carries over depends on the task and setting."
+        "Neuroplasticity is the nervous system’s capacity for structural or functional change with experience. Playing the practised bars without the dots is visible evidence of learning. The same fluency may not carry over to another tune."
       ],
       "explanationParagraphsZh": [
-        "神经可塑性是神经系统随经验发生结构或功能变化的能力。练会一项技能是可在生活中观察到的学习，但仅凭表现不能看出神经系统具体改变了什么。梁欣在多次回到同一台琴后，不靠圆点也能弹出练过的音，还不能顺手换到另一首。学到的东西会受任务和环境影响。"
+        "神经可塑性是神经系统随着经验发生结构或功能变化的能力。蓝点揭走，练过的两小节仍能弹出来，这让我们看见学习留下的变化。换首曲子，熟练的那点手感就未必够用。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -1159,52 +1367,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "留意一小段动作哪些渐渐熟起来，哪些换了情境还要重来。",
-        "diagramTitle": "最后一个琴音是怎么找回来的",
+        "intro": "蓝点没了，还能听见哪一声铃？",
+        "diagramTitle": "一段上坡路",
         "diagramSteps": [
-          "找到出错的位置",
-          "把一小段与录音对照",
-          "比较几次弹奏",
-          "去掉琴键上的提示",
-          "看看会不会用到另一首"
+          "头几次",
+          "过些天",
+          "换一首"
         ],
         "diagramStepNotes": [
-          "老按错的音在两小节末尾。",
-          "慢一点弹，和旧录音听到的一样才知道按对。",
-          "有一次弹对两遍，下一遍仍会滑过去。",
-          "回到同一台琴，在没有蓝圆点时也弹对一次。",
-          "另一首仍会卡住，所以先弹已经能认出的那一段。"
+          "看着蓝点，手指也会弹偏。",
+          "反复对照录音，不看蓝点也弹得出那一小段。",
+          "有人点唱生日歌，手在琴键上停了下来。"
         ],
         "mapping": [
-          "重复弹奏并核对听到的音 → 在相同动作上继续学习所得到的反馈。",
-          "熟的一段和不同的一首 → 已观察到的学习及迁移边界。"
+          "头几次 → 看着蓝点，手指也会弹偏。",
+          "换一首 → 有人点唱生日歌，手在琴键上停了下来。"
         ],
-        "boundary": "这是一个日常学习例子。弹得出来不告诉我们神经回路准确发生了什么变化，也不能据此推任何人的临床恢复或完整练习安排。",
-        "reflection": "一个刺绣课学员反复做同一针脚并对照纸样。隔周不用示意图还能做，换图案仍出错。观察说明什么？还有什么不能从这一次推出？"
+        "boundary": "日常表现不能显示脑内哪里具体发生了什么变化，也不能据此推断临床恢复情况。",
+        "reflection": "隔一周请她再弹，和请她换一台琴弹，分别能多知道什么？"
       },
       "module": {
-        "intro": "Look for what gets more familiar and what still takes work when the task changes.",
-        "diagramTitle": "How Nell found the last note",
+        "intro": "Which bell still rings when the blue dots go?",
+        "diagramTitle": "A ride uphill",
         "diagramSteps": [
-          "Find the note that keeps going wrong",
-          "Compare two bars with the recording",
-          "Notice what varies across tries",
-          "See what happens without the dots",
-          "Try a different task"
+          "First attempts",
+          "Later",
+          "Another tune"
         ],
         "diagramStepNotes": [
-          "The recurring wrong note comes at the end of two bars.",
-          "Slowing down and comparing with the recording lets Nell hear when she has the right note.",
-          "She gets it right twice once, and misses it on the third go.",
-          "She finds it on the same keyboard after the stickers have been removed.",
-          "Her hand still stops in a different song, so she plays the little passage she knows."
+          "Even with the dots a finger lands on the wrong key.",
+          "Repeated comparisons with a recording help the player manage a short passage without the dots.",
+          "When someone asks for a birthday song the hand stops."
         ],
         "mapping": [
-          "Repeat a short passage and compare what you hear → Feedback on a specific skill.",
-          "A known passage and a different song → Learning observed so far and the limits of transfer."
+          "First attempts → Even with the dots a finger lands on the wrong key.",
+          "Another tune → When someone asks for a birthday song the hand stops."
         ],
-        "boundary": "This is a story about everyday learning. A correct note alone does not reveal what changed in a neural circuit or predict anyone’s clinical recovery.",
-        "reflection": "A learner repeats an embroidery stitch while comparing it against a paper example. A week later they can do it without the diagram but still make mistakes in a different pattern. What has the learner shown? What is still unknown?"
+        "boundary": "Everyday performance cannot tell us exactly what changed in a brain or predict a clinical recovery.",
+        "reflection": "What could you learn by hearing the tune a week later? What about hearing it on another keyboard?"
       }
     },
     {
@@ -1214,29 +1414,59 @@
       "fieldCode": "0915",
       "fieldTitle": "Therapy and rehabilitation",
       "fieldTitleZh": "治疗与康复",
-      "title": "Just One Place Name",
-      "titleZh": "广播只报了一个地名",
-      "summary": "Louis thinks he’ll forget his words as soon as he hears himself in the headphones. There are three place names in the opening. He agrees to try one.",
-      "summaryZh": "小邹怕一听到耳机里自己的声音就忘词。开场有三个地名，他只答应试一个。",
+      "title": "North Playing Field",
+      "titleZh": "北操场，三个字",
+      "summary": "I put my name down at school radio. I had the shortest job on the rota.",
+      "summaryZh": "我在广播社报了个名。整张值班表里，我的活儿最少。",
       "storyParagraphs": [
-        "The radio club’s opening was meant to cover events at all three school fields. The host nudged the microphone towards Louis and asked if he’d like to put his name on the list. At a show last time, he’d lost his place in the first sentence and someone in the back row had laughed. He thought that as soon as he heard himself through the headphones, he’d forget the next words again.",
-        "When the club finished, Liv handed him the water bottle he’d left on the desk. The opening had other readers lined up. If Louis wanted, he could try just one place name. Nothing would go out on air; he would only hear it in his own headphones. He thought about it and agreed to try. First he wrote a guess. “When I hear myself, I’ll forget the last two words.” He did pause midway. He looked at his sheet and said the last two words.",
-        "At the next sound check, Liv asked if he’d like two classmates he knew to sit at the back. Louis said yes and kept the same place name. He was still nervous with people listening, but he didn’t lose the last two words. Afterwards he looked back at the prediction and added, “Heart still racing. Got the whole name out.” He gave Liv the other two names to read.",
-        "When the broadcast went out, Louis read the first place name. Liv took the paper. Before he turned his microphone off, he glanced at the rota. There was just one place name below his own. It was the one he’d said."
+        "“Could I just do this one?” I put my finger on North Playing Field.",
+        "Anna from the radio club laid out the three places we had to announce at the start of sports day, one strip of paper each. “Sure. I’ll do the other two.”",
+        "At the school show I’d got as far as the first half of “welcome” and forgotten every word after that. Someone in the back laughed. Ever since then, hearing my own voice in headphones made me sure the next words would run away.",
+        "Just the two of us were left in the studio. “Want a go?” Anna asked. “Only you’ll hear it.”",
+        "I checked twice that the broadcast switch was off.",
+        "She passed me the headphones. I opened my mouth and “North” came straight back into my ears.",
+        "I waited a moment.",
+        "“Playing Field.”",
+        "I put a tick beside the line I’d written before I started. Anna leaned over. “What did you write?”",
+        "“I thought I’d get to North and lose the next two words.”",
+        "Two friends from the club came in for their badges. I called them back. “Can you listen to three words for me?”",
+        "They sat in a row. For two people I ate lunch with every day they made quite a crowd.",
+        "I got all three words out. My hand was still shaking. The pen went straight through my tick.",
+        "On sports day Anna slid all three strips across the desk.",
+        "“Same split?”",
+        "“Same split.”",
+        "“North Playing Field,” I said into the microphone.",
+        "As Anna read the second name I turned my strip over, peeked at her through the hole and wrote underneath it.",
+        "“On air to the whole school. Not one word ran away.”"
       ],
       "storyParagraphsZh": [
-        "广播社的开场本来要把三个操场的活动全念一遍。主持人把话筒朝小邹那边推了推，问他愿不愿意在名单上加个名字。上次演出他在第一句丢了词，后排有人笑。只要耳机里又听到自己，他觉得下一句也会马上想不起来。",
-        "活动结束，志愿者阿岚把小邹落下的水壶递给他。开场本来就另有人念，小邹今天要是愿意，可以只试说一个地名，话筒不会把声音送出去，只有自己能在耳机里听见。他想了想，同意试一次。临说前，他写下自己的猜想：“听到自己，我会忘掉最后两个字。”他说到中间真的停了一下，看着手上的纸，还是把那两个字念出来了。",
-        "下次试音，阿岚问他要不要让两位熟悉的同学坐在台后。小邹答应了，仍只挑同一个地名。有人听的时候他还是紧张，但这次没把最后两个字丢掉。读完他看了看先前那句预测，在下面写了“心跳还快，名字念全”。至于三个地名连念，他把剩下两张交给了阿岚。",
-        "广播响起来时，小邹报了第一个地名。阿岚接过纸。他在关掉话筒前又看了一眼排班表。自己的名字下面只写了一个地名，正是他说的那个。"
+        "“我能不能就说这个？”我按住纸上的“北操场”。",
+        "广播社的阿岚把运动会开场要报的三处场地摊在我面前，一处一张。“行啊。剩下的两个地方我来。”",
+        "上回文艺汇演，我举着话筒，才说了个“欢”，后面一个字都想不起来了。后排有人在笑。打那以后，一听见耳机里自己的声音，我就觉得接下来的字准会跑。",
+        "那天广播室里只剩下我们两个。阿岚问：“要不要先试试？就你一个人听。”",
+        "我先看了两遍，播出开关确实关着。",
+        "她把耳机递给我。一开口，那个“北”就绕回来钻进了我耳朵里。",
+        "我等了一下。",
+        "“操场。”",
+        "我在开口前写的那行字旁边打了个勾。阿岚凑过来看。“你刚才写了什么？”",
+        "“我以为说完一个北，剩下的两个字就没了。”",
+        "社里两个熟人正好来取校徽。我叫住他们：“帮个忙，听我念三个字。”",
+        "他俩坐成一排。平时天天一块儿吃饭的人，这会儿看起来怪多的。",
+        "我把“北操场”完整地念了一遍，手还在抖。笔尖把刚才那个勾戳了个洞。",
+        "到了正式播音那天，阿岚把三张纸都推过来。",
+        "“还照原来分吗？”",
+        "“照旧。”",
+        "我朝话筒里说：“北操场。”",
+        "阿岚接着报第二处。我把纸条翻过来，透过那个小洞看了一眼阿岚，又在下面补了一行字。",
+        "“开着全校广播。一个字也没跑。”"
       ],
       "conceptName": "Graded exposure",
       "conceptNameZh": "分级暴露",
       "explanationParagraphs": [
-        "Graded exposure involves approaching situations that differ in difficulty and learning from what actually happens instead of relying only on what was feared. In this radio club example Louis chooses to say the same place name first into his own headphones and later with two classmates there. He is still nervous and gets the last two words out both times. That experience can change what he expects in those settings without telling him what will happen with any audience or task."
+        "Graded exposure distinguishes situations of different difficulty and pays attention to what actually happens compared with what someone predicts. The speaker expected to lose two words on hearing the first. Saying the same short name to different audiences supplied new evidence."
       ],
       "explanationParagraphsZh": [
-        "分级暴露有关的是分开不同难度的情境，观察担心发生的事实际有没有发生，并从中更新预期。在这个广播社例子里，小邹自愿说同一个地名，先只听自己的耳机，再有两个熟悉同学旁听。他还是紧张，但两次都把最后两个字念出来。新的证据出自那个具体情境，不能直接推到所有听众或任务。"
+        "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。小邹怕听见自己的声音，后两个字就跑掉了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -1247,52 +1477,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "比较原先预期什么，与实际发生了什么。",
-        "diagramTitle": "一个地名和两次不同的试音",
+        "intro": "手还在抖，那个勾记下了什么？",
+        "diagramTitle": "他选的三个字",
         "diagramSteps": [
-          "写下担心发生的事",
-          "同意一个具体任务",
-          "看第一次实际发生什么",
-          "看多两位听众时怎样",
-          "保留自己选择的范围"
+          "耳机里",
+          "两位同学",
+          "播出"
         ],
         "diagramStepNotes": [
-          "小邹怕听见自己的声音时忘掉最后两个字。",
-          "他愿意试同一个地名，第一次不对外播放。",
-          "他停了一下，看纸后念全。",
-          "有熟悉同学听时也紧张，但没有忘掉那两个字。",
-          "正式开场只念商量好的一项，其余由同伴念。"
+          "听见自己念“北”，隔一会儿还能接上“操场”。",
+          "听众多了，手也在抖。三个字还是念完了。",
+          "按自己选的分工念一个地名，另两处仍由阿岚报。"
         ],
         "mapping": [
-          "写下的原先猜想与实际结果 → 能用来调整预期的证据。",
-          "不同人数与自己同意的一项 → 具体难度与主动参与。"
+          "耳机里 → 听见自己念“北”，隔一会儿还能接上“操场”。",
+          "播出 → 按自己选的分工念一个地名，另两处仍由阿岚报。"
         ],
-        "boundary": "故事写的是广播社，没有把紧张是否消失当成判断。在真实的临床情境中是否采用分级暴露、如何处理风险与范围，需要专业评估，不由比喻给出。",
-        "reflection": "学校戏剧里有人怕上台一定忘词；自愿在空台说同一句，再愿意让两个熟面孔旁听，虽紧张但说完。哪些新证据能更新原先猜想？能确认面对观众也一样吗？"
+        "boundary": "只知道他在这些场合做到了什么。广播社的经历不能代替临床评估或作为治疗安排。",
+        "reflection": "如果改成读陌生人名，之前哪一条经验仍有用，哪一条还得问他？"
       },
       "module": {
-        "intro": "Compare what the person expected with what actually happened.",
-        "diagramTitle": "One place name at two different sound checks",
+        "intro": "What did the tick record while his hand was still shaking?",
+        "diagramTitle": "Three words he chose",
         "diagramSteps": [
-          "Name what might go wrong",
-          "Choose one task to try",
-          "Check what happened the first time",
-          "See what changes with listeners",
-          "Keep the agreed scope"
+          "Headphones",
+          "Two friends",
+          "On air"
         ],
         "diagramStepNotes": [
-          "Louis expects to forget the last two words when he hears himself.",
-          "He agrees to say one place name without putting his voice on air.",
-          "He pauses, looks at the sheet and gets the words out.",
-          "With familiar classmates there, he still feels nervous and finishes the name.",
-          "For the broadcast he reads just the part he chose and someone else reads the rest."
+          "He hears “North,” pauses and still says “Playing Field.”",
+          "More listeners and a shaky hand. All three words come out.",
+          "He sticks to one name by choice. Anna reads the other two."
         ],
         "mapping": [
-          "The written prediction and what happened → Evidence for updating an expectation.",
-          "A different audience and one chosen task → Conditions with different demands."
+          "Headphones → He hears “North,” pauses and still says “Playing Field.”",
+          "On air → He sticks to one name by choice. Anna reads the other two."
         ],
-        "boundary": "This is an everyday radio club story. It does not evaluate the suitability of exposure therapy or show how to carry it out. A real clinical decision requires professional assessment of the person and risks.",
-        "reflection": "Someone in a school play predicts they will forget their line on stage. They volunteer to say it on an empty stage, then in front of two people they know. They are still nervous and say it in full. What new evidence could change their expectation? Can they expect precisely the same result with an audience?"
+        "boundary": "We know only what happened in these settings. A radio club story cannot substitute for clinical assessment or a treatment plan.",
+        "reflection": "If the task changed to reading unfamiliar names, which experience might help and what would you ask him?"
       }
     },
     {
@@ -1302,29 +1524,51 @@
       "fieldCode": "0915",
       "fieldTitle": "Therapy and rehabilitation",
       "fieldTitleZh": "治疗与康复",
-      "title": "The Third Chair Stayed Empty",
-      "titleZh": "第三把椅子一直空着",
-      "summary": "Jean sends her music back. When Beth brings it round again, Jean is checking the last bus.",
-      "summaryZh": "安姨把歌谱退回来了。等林婉把歌谱送回去，才看见她正查末班车。",
+      "title": "Who Said You Could Put My Chair Away?",
+      "titleZh": "谁让你把我的椅子收了",
+      "summary": "The third chair in the choir had been empty for two weeks. I’d just folded it up when someone called my name.",
+      "summaryZh": "合唱团的第三把椅子空了两个星期。我刚把它折起来，门口就有人叫我的名字。",
       "storyParagraphs": [
-        "The third chair at the neighbourhood choir had been empty for two weeks. Jean asked a friend to return her music. Her voice tired easily, she said, and she worried everyone would hear her running out of breath. The organiser, Beth, remembered that Jean had finished the opening of the same song while seated with her singing partner.",
-        "When Beth brought the music back to Jean’s door, Jean was looking up the evening bus on her phone. She used to get a lift at the end, but her friend now worked a different shift. If Jean stayed for the final song, she’d miss the last bus home. Beth asked if Jean could still get there for the opening, how long she could comfortably sing and whether it would help to sit where she could hear her partner. Jean could make the opening and would have to leave early. She also cared whether people thought she couldn’t sing a line.",
-        "She kept the music. She wanted to come back, hand out copies and sing some familiar lines if she felt up to it. Beth held two seats together for her and her partner and put the choir piece near the start. To make room, two singers moved their solo work back and stayed a little longer.",
-        "The next week they got to the familiar opening. The third music stand was turned to page one. Jean sang a few lines, finished handing out the copies and wrapped her scarf round her neck before the final run. At the door she turned back. “Save me the same chair next time. I can still make the bus.”"
+        "“Ann! You’re back?”",
+        "“Just returning the music.” She pushed the score into my hands and looked at the clock.",
+        "Two weeks earlier she’d told me she tired easily if she sang for long. I’d found cover for her solo and saved her seat for the chorus. Now even the music was coming back.",
+        "“I never said I wanted to stop singing.” She pointed beside the third chair. “Last time my singing partner Joe sat there. If I needed a breath halfway through he could carry on. This week he’s picking up his grandson. I keep thinking everyone will hear me trying to catch my breath.”",
+        "“Joe’s back next week.”",
+        "She looked at the clock again.",
+        "So did I. Forty minutes of rehearsal left.",
+        "“Must go.” She tugged at her scarf. “Last bus in ten minutes. The friend who drove me home works nights now.”",
+        "I stood there with her music. The opening chorus she knew best was the last thing we’d practise tonight.",
+        "I asked everyone about a change. Next week, with Joe back, we’d start with that chorus. Solo practice would come later, so both soloists would have to stay late. They agreed. I phoned Ann.",
+        "Next week she was back in the third chair. She sang a few lines, paused for breath and Joe carried on. She handed out spare scores to the latecomers and wound her scarf round her neck before the final run.",
+        "Out of habit I reached for the chair.",
+        "“Who said you could put that away?”",
+        "She lifted her chin at me from the door.",
+        "“I’m sitting there next week. If Joe’s on school pickup, will you sit next to me?”"
       ],
       "storyParagraphsZh": [
-        "社区合唱团的第三把椅子空了两周。安姨请别人把谱子送回来，说自己嗓子容易累，还怕唱到一半全组都听着她喘气。管排练的林婉还记得，上次同一首歌，安姨在搭档旁边坐着的时候却唱完了开头。",
-        "林婉把谱放到安姨家门口，发现她正拿手机查晚班公交。以前散场后有同伴捎她回去，那人换了班，安姨现在得自己赶末班车。合唱团唱到最后一轮，她就没车回家。林婉先问，是不是开场还能赶得上，唱到什么时候容易累，要不要给她留一个能自己听清搭档的位子。安姨说，开头她能来，晚了要先走。她还在意大家以为她一句也唱不出来。",
-        "她把谱留下，说愿意回来做发谱的活，愿意唱时再接几个自己熟的句子。林婉给她和搭档留相邻的位置，把全体唱的那首排到前面。为腾出这段时间，原先排在开头的两段独唱练习挪到了后面，得请另外两个人多留一会儿。",
-        "第二周轮到熟的开头，第三个谱架翻到了第一页。安姨唱了几句，发完谱子，最后一轮之前就开始绕围巾。走到门口她回头说：“下次给我留同一把椅子。我还能赶上车。”"
+        "“安姨，您肯回来啦？”",
+        "“我来还谱子的。”她把谱塞给我，转头去看墙上的钟。",
+        "两个星期前她跟我说，唱久了累。我给她找了个独唱替补，还特地给她留了合唱的位置。没想到谱子也退回来了。",
+        "“我又没说不想唱。”她指指第三把椅子旁边那个位置，“上回我搭档老周坐这儿，我唱到半道上歇一口，他就能接过去。这礼拜他去接孙子了。我总怕大家听着我一个人喘气。”",
+        "“老周下礼拜就回来了呀。”",
+        "她又看了一眼钟。",
+        "我跟着看。排练还有四十分钟呢。",
+        "“我得走了。”她拉了拉围巾，“再过十分钟就没车了。原来送我回家的小陈改上夜班啦。”",
+        "我手里还拿着谱。整场演出里她最拿手的那段开场合唱，今晚偏偏排在最后练。",
+        "我找大家商量了一回。下星期老周回来，先唱她最熟的开头。独唱挪到后面练，两位独唱演员都得晚点儿走。他俩都说行。我又拨通了安姨的电话。",
+        "下星期，安姨坐回第三把椅子。唱了几句，她停下来歇气，老周接着唱。她把剩下的谱分给迟到的人，最后一轮还没开始，就绕上围巾。",
+        "我习惯性地伸手去收椅子。",
+        "“谁让你收了？”",
+        "她在门口冲我扬了扬下巴。",
+        "“我下个星期还坐那儿呢。老周要去接孙子，换你坐我旁边，行吧？”"
       ],
       "conceptName": "Biopsychosocial model",
       "conceptNameZh": "生物心理社会模型",
       "explanationParagraphs": [
-        "The biopsychosocial model considers how bodily conditions, thoughts and feelings, and the social and physical environment relate to health and function. Jean’s voice gets tired and she worries others will hear her struggling. Her lift home is no longer available and the last bus leaves before the end. With a seat beside her partner and the opening moved earlier, she can take part in some of the rehearsal. That does not establish that her voice has changed."
+        "The biopsychosocial model considers how physical state, thoughts and feelings, and social conditions interact. Ann tired when singing and worried people could hear her catching her breath. A partner could carry the line, but she also needed a ride home."
       ],
       "explanationParagraphsZh": [
-        "生物心理社会模型从身体状态、想法与感受、环境与社会条件的联系去理解健康和功能。安姨唱久会累，也担心被团里人听出喘气。同时送她回去的人换班，排练结尾已经晚于她能搭的末班车。保留搭档和调换排练顺序后，她愿意回来做一部分活动，身体上的疲劳并没有因此被证明改变。"
+        "生物心理社会模型把身体状况、想法感受和身边的条件联系起来理解。唱久了会累，歇气又怕别人听见。搭档能接唱，自己还要有车回家。排练顺序一改，这几件事才有了凑到一起的可能。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -1335,52 +1579,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "看一个人实际想做的事，再找身体、感受与环境分别使参与怎样容易或困难。",
-        "diagramTitle": "一把椅子怎么又有人坐了",
+        "intro": "只替安姨找个独唱替补，还少想了什么？",
+        "diagramTitle": "第三把椅子",
         "diagramSteps": [
-          "发现原有活动中断",
-          "听身体的实际感受",
-          "问当事人在意什么",
-          "查遇到的环境限制",
-          "用回来的活动查变化"
+          "唱多久",
+          "和谁唱",
+          "怎么回家"
         ],
         "diagramStepNotes": [
-          "合唱团少了安姨，她把谱子送回来。",
-          "她说唱久嗓子会累。",
-          "她怕别人听到喘气，也在意大家怎么理解她。",
-          "接送没了，末班车让她无法留到最后。",
-          "搭档的座位与靠前的合唱让她回来唱几句，发完谱子赶车。"
+          "唱了几句，她仍要停下来歇气。",
+          "有人接着唱，她愿意回来唱会儿开头。",
+          "开场合唱提前练，就赶得上末班车。"
         ],
         "mapping": [
-          "嗓音疲劳、担心、交通变化 → 身体、心理与社会环境的相关信息。",
-          "参与唱几句与发谱 → 功能结果可以在实际活动里观察。"
+          "唱多久 → 唱了几句，她仍要停下来歇气。",
+          "怎么回家 → 开场合唱提前练，就赶得上末班车。"
         ],
-        "boundary": "一次能回来不能证明某一方面是唯一原因，也不能诊断疲劳原因。视情境变化，三个方面的重要性会变，不要求每项都同样影响。",
-        "reflection": "社区舞蹈课的一位参加者容易腿累、怕跟不上他人，送他回家的车现在早走。三方面分别会影响什么？怎样用参与变化来观察，能否只凭一次回来断定原因？"
+        "boundary": "回来一次不能说明疲劳原因或身体状况已经改变。每个人受这些因素影响的程度也不同。",
+        "reflection": "如果下个月末班车再提前十分钟，你会先问安姨哪件事？"
       },
       "module": {
-        "intro": "Start with what the person wants to do, then notice bodily, personal and environmental factors that affect it.",
-        "diagramTitle": "How the third chair was filled again",
+        "intro": "What did finding a substitute for Ann’s solo leave out?",
+        "diagramTitle": "The third chair",
         "diagramSteps": [
-          "Notice a change in participation",
-          "Hear what happens physically",
-          "Ask what matters to the person",
-          "Check the surroundings and arrangements",
-          "Observe participation after changes"
+          "How long?",
+          "With whom?",
+          "Getting home"
         ],
         "diagramStepNotes": [
-          "Jean returns her music and stops attending.",
-          "Her voice gets tired when she sings for a while.",
-          "She worries about people hearing her struggle or thinking she cannot sing.",
-          "She loses her lift home and the last bus leaves before the end.",
-          "She joins familiar lines, helps with the music and catches her bus."
+          "She still pauses for breath after a few lines.",
+          "With a partner to carry on she is willing to sing the opening.",
+          "Practising that part early lets her catch the last bus."
         ],
         "mapping": [
-          "Tired voice, worry and the changed journey home → Bodily, psychological and social or environmental information.",
-          "Singing a few lines and helping with the music → Participation in an actual activity."
+          "How long? → She still pauses for breath after a few lines.",
+          "Getting home → Practising that part early lets her catch the last bus."
         ],
-        "boundary": "A return on one occasion does not establish a single cause or explain the tired voice. The importance of the different factors can vary with the person and situation.",
-        "reflection": "A community dance participant’s legs tire, they worry about keeping up, and the person who used to give them a lift now leaves early. How might those three things affect participation? What would you observe if they came back, and would one return settle the cause?"
+        "boundary": "One return cannot explain the fatigue or establish a change in her physical condition. These influences vary from person to person.",
+        "reflection": "If the last bus moved ten minutes earlier, what would you ask Ann first?"
       }
     }
   ]

@@ -458,42 +458,45 @@
       "mode": "mechanism-explainer",
       "conceptName": "Natural selection",
       "conceptNameZh": "自然选择",
-      "titleZh": "十二粒那条线",
-      "summaryZh": "八株纸植物全活到结籽。顾乐给两只纸盒画下同一条线，下一代的种子却没平着落到线边。",
+      "titleZh": "别给我那四颗",
+      "summaryZh": "连最后一颗糖弟弟都肯分我一半。这回他分我四颗，我一颗也没要。",
       "storyParagraphsZh": [
-        "顾乐在纸盒上画了两条线，每只盒子一条，都在第十二粒木珠的高度。学校开放日还有一刻钟，她和堂弟要给来的人演一轮纸上花园。桌上有二十四粒木珠。八株纸植物已经排好，一边四株叶上画了厚厚的蜡层，另一边四株的蜡层薄。",
-        "堂弟翻到“干春天”。卡片第一行说，八株都能活到结籽。顾乐看了看她画的线。“那下一排也还是一半一半。”说着她就把两只盒子挪到一块儿。",
-        "堂弟念卡片的下一行：“厚蜡叶每株结四粒。薄蜡叶每株结两粒。”木珠就是模型里的种子。顾乐沿着桌边一株一株地分，在每株厚蜡叶下面摆四粒，在每株薄蜡叶下面摆两粒。等她伸手去取两只盒子，两堆已经看得出不一样大了。",
-        "规则很简单。每粒木珠都能长成一株，叶子跟自己的亲本同型。顾乐把厚蜡叶的十六粒倒进盒子，珠子越过了线。另一盒是八粒。堂弟用纸苗替下木珠，原先一样长的两排，现在一排顶两排长。",
-        "第一家来参观的人走到桌边时，顾乐还没来得及换盒子。她把规则卡往前推了推。一个女孩摸着纸盒上那道线问：“只有这边结得多？”顾乐把第一排的八株植物重新推对齐，把“干春天”那张卡留在她手边。“翻这一张试试。”"
+        "我跟弟弟从来什么都平分。连给学校开放日做道具，二十四颗木珠，我俩都先分成两份。",
+        "纸花园里有八棵苗。弟弟画的四棵，叶子上画着厚厚一层蜡。我画的四棵，蜡层薄得几乎看不出来。木珠就是它们将来结的种子。",
+        "我俩糊了两个细长的纸盒，正面开道窄窗，能看见木珠一颗摞一颗。各放十二颗，在齐平的地方画道铅笔线。倒出来，弟弟翻开第一张季节卡。",
+        "“干旱的春天。八棵全活到了结籽的时候。”",
+        "我把两个盒子靠在一起：“那还一人十二呗。”",
+        "“等等，底下还有。”",
+        "叶子蜡层厚的，一棵结四颗。薄的，一棵只结两颗。我往自己那几棵底下一放，嘿，手里多出四颗。弟弟那边最后一棵，底下空空的。",
+        "我把多的四颗推给他。",
+        "十六颗，哗啦，越过他的铅笔线。八颗，哒哒哒，离我的线还老远。",
+        "卡片上说，每颗种子都长成一棵新苗，叶上的蜡层跟原来那棵一样。弟弟照着盒里的珠子，一颗摆一棵纸苗。原来那八棵叶子一点儿没变，新苗里，他那一排正好顶我两排。",
+        "弟弟瞄了瞄我的短队，从他那盒里头数出四颗：“要不，还给你？”",
+        "“别动！”我把原来的八棵苗重新排好，朝门口跑来的小女孩招招手，“来，翻一张。你猜这个春天，两边能不能正好到这条线？”"
       ],
       "overallZh": "八株纸植物全活到结籽。顾乐给两只纸盒画下同一条线，下一代的种子却没平着落到线边。",
       "explanationParagraphsZh": [
-        "自然选择使某些可遗传的特征在特定环境的种群中越来越常见。干春天的模型里，两类亲本全活到繁殖，可厚蜡叶每株留下四粒种子，薄蜡叶每株留下两粒。每粒都长成和亲本同型的新株，厚蜡叶便从原来的四株占八株，变成十六株占二十四株。成年植株没有改变叶型，变的是下一代里两种叶型的比例。"
+        "自然选择可以通过留下后代的差异，改变下一代中可遗传特征的比例。八棵亲本全活到结籽，叶型也没变，厚蜡叶却在新苗中占了更多。"
       ],
       "moduleZh": {
-        "intro": "看哪一类给下一代留下更多可遗传的后代。",
-        "diagramTitle": "从同样多的亲本到不一样的下一排",
+        "intro": "两个盒子上的线为什么都画在十二颗？",
+        "diagramTitle": "纸花园的一代",
         "diagramSteps": [
-          "两类叶型本来都有",
-          "按这一轮的环境看结果",
-          "数两边的繁殖贡献",
-          "让每粒种子接到下一代",
-          "比较两代的比例"
+          "开始",
+          "结籽",
+          "新苗"
         ],
         "diagramStepNotes": [
-          "厚蜡叶和薄蜡叶起初各四株。",
-          "干春天的卡片规定八株都活到结籽。",
-          "四株厚蜡叶留下十六粒，四株薄蜡叶留下八粒。",
-          "模型里每粒都长成和亲本同型的新株。",
-          "厚蜡叶从二分之一变成二十四株里的十六株。"
+          "四棵厚蜡叶，四棵薄蜡叶，各占一半。",
+          "干春天的卡片规定每棵分别结四颗、两颗，合起来十六颗和八颗。",
+          "种子都长成和亲本同型的苗。二十四棵中有十六棵厚蜡叶，占三分之二。"
         ],
         "mapping": [
-          "八株都活着 → 成活相同也会有不同的繁殖贡献。",
-          "十二粒那条线 → 看出一半一半的预期和实际种子数不同。"
+          "开始 → 四棵厚蜡叶，四棵薄蜡叶，各占一半。",
+          "新苗 → 种子都长成和亲本同型的苗。二十四棵中有十六棵厚蜡叶，占三分之二。"
         ],
-        "boundary": "卡片里的数是虚构模型的规则。物种、环境和后代存活情况改变时，比例也可能有不同走向。",
-        "reflection": "如果雨季卡写两种叶型每株各留下三粒种子，从四株对四株开局，下一排会怎样？"
+        "boundary": "虚构卡片把遗传和存活简化了。换了环境或幼苗成活情况，结果可能不同。",
+        "reflection": "若厚蜡叶的种子只有一半长成新苗，薄蜡叶的全部长成，两排会怎样？"
       },
       "referencesZh": [
         {
@@ -509,42 +512,45 @@
           "use": "提供环境相关差异捕食的真实研究及谨慎观察的例子；不验证本篇新场景的数量、遗传假定或结局。"
         }
       ],
-      "title": "The Twelve-Bead Line",
-      "summary": "All eight paper plants survive to make seeds. Lucy marks the same line on both boxes, but the next generation doesn’t come out even.",
+      "title": "Keep Those Four",
+      "summary": "My brother will split the last piece of candy with me. This time he offered me four whole beads and I wouldn’t take one.",
       "storyParagraphs": [
-        "Lucy drew a line on each box at the height of twelve wooden beads. School open day started in fifteen minutes, and she and her cousin were going to show visitors one round of their paper garden. Twenty-four beads lay beside eight paper plants. Four had a thick coat of wax drawn on their leaves. The other four had a thinner coat.",
-        "Her cousin turned over “Dry Spring.” The first line said all eight plants survived long enough to make seeds. Lucy looked at the lines she’d drawn. “Then the next row’ll be half and half too.” She moved the boxes together.",
-        "Her cousin read the next line. “Four seeds from each plant with thick wax. Two from each plant with thin wax.” The beads were seeds in the model. Lucy went along the table one plant at a time, leaving a little square of beads by each thick-wax plant and just a pair by each thin-wax plant. By the time she reached for the boxes, she could see the piles were different sizes.",
-        "The rules were simple. Every bead grew into a plant with leaves of its parent’s type. Lucy tipped the sixteen thick-wax beads into one box and watched them rise past the line. The other box got eight. Her cousin laid out paper seedlings for the beads. The rows that had been the same length now looked like one short row and another twice as long.",
-        "The first family came over before Lucy had time to change the boxes. She nudged the rule card towards them. A girl put a finger on the line. “This side makes more seeds?” Lucy squared up the first eight plants and left the Dry Spring card beside the girl’s hand. “Try that one.”"
+        "We split everything down the middle. Even the props we were making for the school open house. Twenty-four wooden beads, twelve apiece.",
+        "Eight plants in our paper garden. My brother had drawn a thick coat of wax on the leaves of his four. On mine you could barely see it. The beads would be their seeds.",
+        "We made two tall cardboard boxes, each with a slit down the front so we could watch the beads stack up. Twelve in each. We drew pencil lines at the same height, tipped the beads out and turned over the first season card.",
+        "“Dry spring,” my brother read. “All eight plants live long enough to make seeds.”",
+        "I stood the boxes side by side. “Twelve each, then.”",
+        "“Hang on. There’s more.”",
+        "Four seeds apiece for the thick wax plants. Just two apiece for the thin. I laid mine under my plants. Four left over in my hand. My brother’s last plant had none.",
+        "I pushed my extra four across.",
+        "Sixteen beads rattled past his pencil line. Eight settled a long way below mine.",
+        "Every seed grew into a plant with the same wax coating as its parent, the card said. My brother laid out one paper seedling for each bead in the boxes. The original eight plants looked just the same. In the new generation, his row stretched twice as far as mine.",
+        "He glanced at my short row and counted out four beads from his box. “Want these back?”",
+        "“Leave them!” I lined up the original eight plants and waved to a little girl running in the door. “Turn over a card. Think both lots will reach the line this spring?”"
       ],
       "overall": "All eight paper plants survive to make seeds. Lucy marks the same line on both boxes, but the next generation doesn’t come out even.",
       "explanationParagraphs": [
-        "In a given environment, natural selection can make inherited traits more common in a population. All eight parents in the Dry Spring model survive to reproduce, but each thick-wax plant leaves four seeds and each thin-wax plant leaves two. Every seed becomes a plant of its parent’s type, taking the thick-wax type from four out of eight plants to sixteen out of twenty-four. The mature plants keep their leaf types. What changes is the mix in the following generation."
+        "Natural selection can change how common an inherited trait is when different types leave different numbers of offspring. All eight parents survive to make seeds, yet thick wax becomes more common in their offspring."
       ],
       "module": {
-        "intro": "Look at how much each inherited type contributes to the next generation.",
-        "diagramTitle": "From equal numbers of parents to uneven rows",
+        "intro": "Why did both pencil lines mark twelve beads?",
+        "diagramTitle": "One generation in the garden",
         "diagramSteps": [
-          "Start with two existing types",
-          "Check the conditions for this round",
-          "Count the seeds from each group",
-          "Follow the seeds into the next generation",
-          "Compare the two generations"
+          "Start",
+          "Seeds",
+          "Seedlings"
         ],
         "diagramStepNotes": [
-          "There are four thick-wax and four thin-wax plants.",
-          "Under the Dry Spring rule, all eight live long enough to make seeds.",
-          "Four thick-wax plants leave sixteen seeds, and four thin-wax plants leave eight.",
-          "Each seed becomes a new plant of its parent’s type.",
-          "Thick-wax plants go from one-half of the parents to sixteen out of twenty-four of their offspring."
+          "Four thick coatings, four thin. Half of each.",
+          "In the card’s dry spring each thick-coated plant makes four seeds, each thin-coated plant two. Sixteen and eight in all.",
+          "All inherit the parent type. Sixteen of twenty-four have thick wax, now two thirds."
         ],
         "mapping": [
-          "All eight survive → Equal survival can go with unequal reproductive success.",
-          "The twelve-bead line → The expectation of an even split can be checked against the seed count."
+          "Start → Four thick coatings, four thin. Half of each.",
+          "Seedlings → All inherit the parent type. Sixteen of twenty-four have thick wax, now two thirds."
         ],
-        "boundary": "The numbers come from a fictional model. A different species, environment or pattern of offspring survival could produce a different outcome.",
-        "reflection": "If a rainy-season card gives every plant three seeds, what would the next row look like starting with four plants of each type?"
+        "boundary": "The fictional card simplifies inheritance and survival. Conditions and seedling survival can change the outcome.",
+        "reflection": "If only half the thick-coated plants’ seeds grew and every other seed grew, how would the rows compare?"
       },
       "references": [
         {
@@ -587,42 +593,47 @@
       "mode": "mechanism-explainer",
       "conceptName": "Homeostasis",
       "conceptNameZh": "稳态",
-      "titleZh": "蓝灯还亮着",
-      "summaryZh": "透明人形抖得比刚才轻了，代表冷风的蓝灯却一直没灭。",
+      "titleZh": "你把冬天关了",
+      "summaryZh": "我跑去叫爸爸拍合照。等我回来，科技馆里那个跟我一起打哆嗦的人，就快不动了。",
       "storyParagraphsZh": [
-        "小岑刚按下科技馆的“冷风”键，透明人形的肩膀就抖了起来。妹妹扔下一句“我叫爸爸也来看”，跑到隔壁展台。她回来时，肩膀只剩一点颤动了。",
-        "“你关了冷风？”她问。小岑抬头看。那盏代表外面持续有冷风的蓝灯还亮着。他伸手要按“重来”，手停在空中。展台侧边有一张小图，两条线分别标着屋里的空气和模型体内的温度。刚才他只顾看肩膀，没留意体内那条线先掉下去，现在已经往回爬了一截。",
-        "小岑把刚才的一段调出来，和妹妹一起看。体温掉得最多的时候，模型里的肌肉抖得最厉害。在放大的皮肤图上，小血管也收得更细，靠近皮肤的血流少了。肌肉多产些热，皮肤散出去的热少一点。里头的温度开始回升。",
-        "他们把画面切回现在。空气温度那条线一直没变，里头的温度已经快回到平常范围。小血管松开了一些，肩膀还在轻颤。屏幕上的产热和保温响应都比刚才低，仍比按键前高一点。",
-        "爸爸终于走了过来。妹妹把原先让给他的那个按钮指了指：“先别按。我想再看看它能回去多远。”"
+        "哥哥按下蓝色的“冷风”键，玻璃后面那个透明人的两只肩膀，立刻一上一下抖起来。",
+        "我也抖。我俩越抖越像，哥哥笑得直不起腰。我跑去隔壁展台拉爸爸：“快来，给我们拍个合照！”",
+        "等我先跑回来，那双肩膀却只剩一点点动静。",
+        "“你怎么把冬天关了！”",
+        "哥哥往上一指。“冷风”两个字底下的蓝灯还亮着。屏幕上的小箭头，呼呼往里吹。",
+        "他正要按“重来”，手指忽然拐了个弯，点在旁边一条细线上。",
+        "“你走的时候，这条线还在往下掉。”",
+        "那条线画的是透明人身体里面的温度。我把刚才那段倒回去看了一遍。模型里头的温度降到最低时，肩膀抖得最凶。旁边还有一小块放大的皮肤，底下红红的小血管，也缩得细细的。",
+        "我把解说声音开大。模型里，肌肉抖得越厉害，产的热也越多。流过皮肤的血少了些，从皮肤散出去的热也少了些。",
+        "再切回现在，里头的温度已经快爬回平常那一带了。肩膀抖得轻了，刚才细成线的血管也松开了一点。旁边画空气温度那条线，从头到尾，平平的一道。",
+        "爸爸终于到了，伸手就要按“重来”。",
+        "我一把拉住他：“等一下呀。”",
+        "他把手收回去，改掏手机：“不拍啦？”",
+        "“一会儿拍。”我指着那条快爬回去的线，“你猜，它还能往上爬多远？”"
       ],
       "overallZh": "透明人形抖得比刚才轻了，代表冷风的蓝灯却一直没灭。",
       "explanationParagraphsZh": [
-        "稳态是身体把重要的内部条件维持在一定范围。在展台的体温模型中，温度下降引起更强的肌肉颤动和皮肤血管收缩。前者增加产热，后者减少散热，内部温度回升。回升后的温度又会影响身体接下来怎么响应。离平常范围越近，这次调节的幅度越小。这是负反馈。"
+        "稳态是把体内的重要条件维持在一定范围内。展台里体温下降，引起的反应又把体温往回推。温度回升，调节的力度也跟着变小，这叫负反馈。"
       ],
       "moduleZh": {
-        "intro": "外界条件持续，身体的响应仍会随内部状态改变。",
-        "diagramTitle": "为什么蓝灯还亮，肩膀已经不太抖",
+        "intro": "蓝灯没灭，肩膀怎么慢下来了？",
+        "diagramTitle": "从两条温度线看变化",
         "diagramSteps": [
-          "冷风使内部温度下降",
-          "温度变化带来更强响应",
-          "身体少丢热，也多造些热",
-          "内部温度往回走",
-          "响应随新温度更新"
+          "变冷",
+          "调节",
+          "回升"
         ],
         "diagramStepNotes": [
-          "模型里先后出现蓝灯和向下走的温度线。",
-          "肌肉更用力地抖，皮肤小血管收得更细。",
-          "肌肉有更多产热活动，靠近皮肤的血流减少。",
-          "展台回放能看见温度从低点开始回升。",
-          "外面还冷，调节的程度已降低，仍比按键前高。"
+          "模型内部的温度线向下走。",
+          "肌肉颤动多产热，皮肤的小血管收缩帮助减少散热。",
+          "内部温度接近平常范围，颤动和血管收缩减弱，冷风仍在吹。"
         ],
         "mapping": [
-          "内部温度线 → 身体要调节的量。",
-          "肩膀颤动和皮肤小血管 → 改变产热与散热的两种反应。"
+          "变冷 → 模型内部的温度线向下走。",
+          "回升 → 内部温度接近平常范围，颤动和血管收缩减弱，冷风仍在吹。"
         ],
-        "boundary": "展台简化了真实的调节过程。有限时段的回升没有显示长期结果，调节能力也有范围。",
-        "reflection": "烤箱门留了一条小缝，温控系统启动加热。只要缝没合上，加热就一定保持最强吗？你会再看哪条数据？"
+        "boundary": "模型省去了许多过程。短时间回升不能预言接下来会怎样，调节能力也有范围。",
+        "reflection": "若只能看见肩膀不再抖，能判定冷风关了吗？还想看什么？"
       },
       "referencesZh": [
         {
@@ -638,42 +649,47 @@
           "use": "支持动态内部稳定、相互作用的回路及反馈/前馈区别；不提供本篇虚构情境的临床阈值或治疗建议。"
         }
       ],
-      "title": "The Blue Light Was Still On",
-      "summary": "The clear plastic figure has nearly stopped shaking, but the light for the cold air hasn’t gone out.",
+      "title": "You Turned Winter Off",
+      "summary": "I ran to get Dad to take our picture. By the time I came back, my shivering partner at the science museum was barely moving.",
       "storyParagraphs": [
-        "Max pressed “Cold Air” at the science museum, and the clear plastic figure’s shoulders began to shake. “I’ll get Dad,” his sister said, and ran to the next exhibit. By the time she came back, the shoulders were barely trembling.",
-        "“Did you turn the cold off?” she asked. Max looked up. The blue light still showed a steady stream of cold air outside. He reached for Reset and stopped. The little graph beside the figure showed two temperatures, the surrounding air and the inside of the model. He’d been looking at the shoulders and had missed the line for the inside dipping. It had already climbed partway back up.",
-        "Max pulled up a replay to watch with his sister. When the temperature had dropped furthest, the model’s muscles had been shaking hardest. In the blown-up picture of the skin, the tiny blood vessels had narrowed, and less blood went near the surface. The muscles made more heat, and less escaped through the skin. The temperature inside started to rise again.",
-        "They switched back to the live display. The air temperature hadn’t changed. The temperature inside was nearly back in its usual range. The vessels had opened up a little, and the shoulders still trembled. Both responses were weaker than before, though a little stronger than they had been before Max touched the button.",
-        "Dad finally came over. Max’s sister pointed to the button she’d been saving for him. “Wait a second before you press it. I want to see how far back it goes.”"
+        "My brother pressed the blue Cold Wind button. Behind the glass a see-through man started shaking both shoulders.",
+        "I shook mine too. We got so good at it my brother doubled over laughing. I ran across to the next exhibit to get Dad. “Quick! Take our picture!”",
+        "I raced back ahead of him. The shoulders were barely twitching.",
+        "“You turned winter off!”",
+        "My brother pointed up. The blue light under Cold Wind was still on. Little arrows on the screen kept blowing in.",
+        "He reached for Reset. His finger took a sudden turn and landed on a thin line beside it.",
+        "“When you left, this line was still going down.”",
+        "It showed the temperature inside the model. I ran the replay. When the model’s inside temperature was lowest, the shoulders shook hardest. In a magnified view of the skin, little red blood vessels had narrowed to threads.",
+        "I turned up the sound. In the model, stronger shivers meant the muscles made more heat. Less blood was flowing through the skin, so less heat escaped.",
+        "Back to the live picture. The inside temperature had almost climbed back to its usual range. The shivers had eased and the little vessels had opened up a bit. The air temperature line beside it ran flat all the way across.",
+        "Dad finally arrived. His hand went straight for Reset.",
+        "“Wait!” I caught his arm.",
+        "He drew his hand back and reached for his phone. “No picture?”",
+        "“In a minute.” I pointed to the rising line. “How much farther do you think it’ll climb?”"
       ],
       "overall": "The clear plastic figure has nearly stopped shaking, but the light for the cold air hasn’t gone out.",
       "explanationParagraphs": [
-        "Homeostasis keeps important internal conditions within a range. In the museum’s model, a drop in internal temperature triggers stronger shivering and narrows blood vessels near the skin. Shivering produces more heat, and less heat escapes at the skin. As the temperature rises, its new value affects the next response. The model reduces its response as the temperature approaches its usual range. This is negative feedback."
+        "Homeostasis keeps important internal conditions within a range. A drop in the model’s internal temperature triggers responses that bring it back up. As it recovers, the responses ease. This is negative feedback."
       ],
       "module": {
-        "intro": "As internal conditions change, the response can change while the disturbance continues.",
-        "diagramTitle": "Why the shoulders shake less while the blue light stays on",
+        "intro": "Why do the shivers ease with the blue light still on?",
+        "diagramTitle": "Two temperature lines",
         "diagramSteps": [
-          "Cold air lowers the internal temperature",
-          "The lower temperature triggers a stronger response",
-          "Make more heat and lose less",
-          "The temperature inside rises again",
-          "The response updates"
+          "Cooling",
+          "Response",
+          "Recovery"
         ],
         "diagramStepNotes": [
-          "The blue light comes on, and the temperature line dips.",
-          "Muscles shake more, and vessels near the skin narrow.",
-          "The muscles produce more heat and less blood flows near the skin.",
-          "The replay shows the line climbing from its low point.",
-          "It stays cold outside, and both responses are weaker than at the low point but still stronger than before the button press."
+          "The internal temperature falls.",
+          "Shivering muscles generate extra heat. Narrower skin vessels help reduce heat loss.",
+          "As the internal temperature approaches its usual range, both responses ease. The wind continues."
         ],
         "mapping": [
-          "The inside temperature line → The variable being regulated.",
-          "Shivering and vessels near the skin → Two ways to change heat production and heat loss."
+          "Cooling → The internal temperature falls.",
+          "Recovery → As the internal temperature approaches its usual range, both responses ease. The wind continues."
         ],
-        "boundary": "The display simplifies real regulation. A brief recovery does not establish a long-term outcome, and regulatory responses have limits.",
-        "reflection": "An oven door is left ajar and the temperature controller turns on the heat. As long as the door is ajar, must heating stay at full power? What other reading would you check?"
+        "boundary": "The model leaves out many processes. Regulation has limits and a brief recovery cannot predict what happens next.",
+        "reflection": "If all you could see were still shoulders, could you conclude the wind had stopped? What else would you check?"
       },
       "references": [
         {
@@ -714,43 +730,46 @@
       "fieldTitle": "Biology",
       "fieldTitleZh": "生物学",
       "mode": "mechanism-explainer",
-      "titleZh": "那支箭头指哪一排",
-      "summaryZh": "门上的箭头说暖一点能多长四厘米。孟乔的弟弟刚好想挪一盆浅绿叶的苗。",
+      "titleZh": "四厘米跑哪儿去了",
+      "summaryZh": "我把大箭头贴上花房门以后，弟弟就举着一根竹签，问了个让我想把箭头揭下来的问题。",
       "storyParagraphsZh": [
-        "孟乔刚把一支写着“暖一点，多长四厘米”的纸箭头贴到花房门上，弟弟就举着竹签问：“是这排，还是那排？”门里有深绿叶和浅绿叶的苗，月底要给学校开放日看。孟乔忙着用手压平胶带：“两排都是。”",
-        "弟弟蹲在暖台边，用竹签比了比一盆浅绿叶的苗。他想把自己的那盆挪到暖窗台上，看看会不会长到窗横档。他又问了一遍：“浅的也多四厘米？”孟乔把记录本拿过来。这回她没先翻到最后算平均数的一页。",
-        "深色苗是从同一株植株上剪枝长出来的，浅色苗则都剪自另一品种的同一株。每种苗里面，遗传背景相同。她给每种都放了两组，每组六盆，一组在常温，另一组在稍暖的台面。各组用同样的灯和浇水安排。她量的是两个星期里新长出的高度。深绿叶的在常温平均长了十厘米，暖处十六厘米。浅绿叶的常温是八厘米，暖处是十厘米。",
-        "把两种混在一起，常温平均九厘米，暖一点是十三厘米。门上写的四厘米算得没错。孟乔把记录本移到两排苗中间，用手指给弟弟看深色苗那一栏，多长了六厘米。再看浅色苗那一栏，只多长了两厘米。",
-        "有人推门进来。弟弟从孟乔手里拿过笔，在浅苗那一排旁边写了个“+2”。他把竹签架在手背上，沿着记号量了量：“我那盆现在还差好几厘米。先挪过去，两周后我自己量一次。”"
+        "我给花房做了支绿纸箭头，从门把手一直指到玻璃顶上。上面写着“暖一点，多长四厘米”。",
+        "弟弟抱着一盆浅绿叶的苗站到箭头底下：“我这盆，能长到窗横档那儿吗？”",
+        "他拿竹签往叶子旁边一比，离横档差了十四厘米。",
+        "我记得浅绿苗在较凉的台子上，两星期平均长八厘米，就顺嘴算了起来：“挪到暖台，再多四厘米……”",
+        "“十二。还差两厘米。”",
+        "我低头去翻记录。本上只抄了每组六盆的平均数，连四厘米也翻没了。",
+        "花房里两种苗。深绿叶的，枝条都从同一棵母株上剪下来。浅绿叶的，来自另一个品种的同一棵母株。两张摆花的台子，一张凉，一张暖。每种苗十二盆，两个台子各摆六盆，同样的灯，同样浇水。",
+        "两个星期下来，深绿叶的在凉台平均长了十厘米，暖台十六，差六厘米。浅绿叶的呢？凉台八，暖台十。弟弟拿铅笔在浅绿苗那排写了个“平均多二”。",
+        "“那你门上的四，是哪一排？”",
+        "我翻到最后一页。两种放在一起算，凉台平均长九厘米，暖台十三厘米。那个四，得把两排合在一起才找得着。",
+        "我又剪了张绿纸，把门上的箭头换成两支。深绿叶，平均多长六厘米。浅绿叶，平均多长两厘米。弟弟把竹签插在自己的花盆里，就着最高一片叶子的位置画了道墨线。",
+        "“这盆能长多少，下星期先看看。”他把尺收进书包，“我自己来量。”"
       ],
       "overallZh": "门上的箭头说暖一点能多长四厘米。孟乔的弟弟刚好想挪一盆浅绿叶的苗。",
       "conceptNameZh": "基因与环境交互",
       "explanationParagraphsZh": [
-        "基因与环境交互指同一种环境变化对不同基因型的影响不一样。在这个虚构教学例子中，深绿叶两组平均长十和十六厘米，差六厘米。浅绿叶两组是八和十厘米，差两厘米。四厘米是两种苗等量合并后的平均变化。两种苗的高低排序没有反过来，反应幅度却明显不同。"
+        "同一种环境变化对不同基因型的影响不一样，叫基因与环境交互。这里比较两个品种在较暖和较凉时的平均生长量，单位是厘米。"
       ],
       "moduleZh": {
-        "intro": "分开比较每一种苗在两个环境里的表现。",
-        "diagramTitle": "把一支大箭头拆成两条",
+        "intro": "两个品种都多长了，为什么箭头要分开？",
+        "diagramTitle": "两周里平均多长多少",
         "diagramSteps": [
-          "先看门上的平均值",
-          "把同种苗放回同一行",
-          "算深绿叶暖处多长多少",
-          "算浅绿叶暖处多长多少",
-          "把两个变化摆在一起"
+          "深绿苗",
+          "浅绿苗",
+          "等量合并"
         ],
         "diagramStepNotes": [
-          "等量合并时，平均生长量从九厘米到十三厘米。",
-          "每种都包括一组常温和一组暖处，比较两周的增量。",
-          "十六减十，所得是六厘米。",
-          "十减八，所得是两厘米。",
-          "两条变化线倾斜程度不一样。"
+          "从十厘米到十六厘米，相差六厘米。",
+          "从八厘米到十厘米，相差两厘米。",
+          "每个品种在两边各有六盆。两组均值九厘米和十三厘米，相差四厘米。"
         ],
         "mapping": [
-          "深绿叶和浅绿叶两行 → 两种遗传背景各自对应的观察。",
-          "同一行的两列 → 一种苗在两个环境中的平均生长差。"
+          "深绿苗 → 从十厘米到十六厘米，相差六厘米。",
+          "等量合并 → 每个品种在两边各有六盆。两组均值九厘米和十三厘米，相差四厘米。"
         ],
-        "boundary": "这是虚构的教学均值。真实比较要看结果变异和其他环境差异，单盆的未来高度仍需要观察。",
-        "reflection": "如果两种苗分别从十长到十四、八长到十二，它们有不同的平均高度。这组数还显示了环境响应不同吗？"
+        "boundary": "例子中的数字是虚构均值。真实比较还要看各盆的差异和其他环境条件，无法凭均值保证单盆高度。",
+        "reflection": "若两个品种原本高矮不同，变暖后都多长三厘米，这组数据还显示反应幅度不同吗？"
       },
       "referencesZh": [
         {
@@ -766,43 +785,47 @@
           "use": "支持统计交互依赖所选测量尺度，并提醒统计交互不能直接等同于已证实的具体分子机制。"
         }
       ],
-      "title": "Which Row Does the Arrow Point To?",
-      "summary": "The arrow on the greenhouse door promises four more centimetres of growth. June’s brother is about to move his own pale-leaved plant to a warmer spot.",
+      "title": "Where Did Four Centimeters Go?",
+      "summary": "I’d just put up the big arrow on the greenhouse door when my brother turned up with a bamboo stick and a question that made me want to take it down.",
       "storyParagraphs": [
-        "June had just stuck a paper arrow marked “A little warmer, four centimetres more” to the greenhouse door when her brother held up a bamboo marker. “This row or that one?” There were dark- and pale-leaved seedlings inside, ready for the school open day at the end of the month. June was still smoothing the tape down. “Both rows.”",
-        "Her brother crouched beside the warm bench and held his marker against a pale-leaved plant. He wanted to move his own pot to the warm windowsill and see if it would reach the crossbar. “The pale ones grow four more too?” he asked. June brought over her notebook. This time she didn’t turn straight to the averages at the back.",
-        "She’d grown all the dark-leaved plants from cuttings of one plant, and all the pale-leaved plants from cuttings of another variety. The plants within each group shared the same genetic background. June had put each variety in two groups of six pots, one at room temperature and one on a slightly warmer bench. They had the same lighting and watering schedule. She’d measured the height they added over two weeks. The dark-leaved plants added ten centimetres on average at room temperature and sixteen on the warm bench. The pale ones added eight and ten.",
-        "Put both varieties together and the average went from nine to thirteen centimetres. The four on the door was right. June moved her notebook between the rows and ran a finger across the first line for her brother. The dark plants had added six more centimetres in the warmer spot. She moved her hand down a line. The pale ones had added only two more.",
-        "Someone pushed the door open. June’s brother took the pen from her and wrote “+2” beside the pale row. He rested the bamboo marker against his hand and measured from the mark he’d made. “Mine still has a few centimetres to go. I’ll move it and measure again in two weeks.”"
+        "My green paper arrow stretched from the door handle up to the glass roof. “A little warmer, four extra centimeters.”",
+        "My brother stood beneath it holding a pot of pale green leaves. “Will mine get up to the window bar?”",
+        "He held the stick beside the leaves. Fourteen centimeters to go.",
+        "I remembered the pale plants grew an average of eight centimeters in two weeks on the cool bench. “Move it to the warm bench and add four…”",
+        "“Twelve. Still two short.”",
+        "I checked my notebook. All I’d copied were averages for groups of six. Even the four centimeters had gone missing.",
+        "We had two kinds of plants. The dark green ones had all grown from cuttings of one parent plant. The pale ones came from a single plant of another variety. Two benches for the pots, one cool and one warm. Twelve pots of each kind. Six on the cool bench, six on the warm one. Same light, same water.",
+        "Over two weeks the dark plants averaged ten centimeters of growth on the cool bench and sixteen on the warm one. Six extra. The pale ones? Eight on the cool bench. Ten on the warm one. My brother penciled “Two extra on average” beside the pale row.",
+        "“Which row got the four on your arrow?”",
+        "I turned to the last page. With both kinds together the cool bench averaged nine, the warm one thirteen. The four only showed up when I counted both rows together.",
+        "I cut more green paper and put up two arrows. Dark leaves, six extra centimeters on average. Pale leaves, two extra.",
+        "My brother set the bamboo stick in his pot. He drew a line level with the highest leaf.",
+        "“Let’s see how this one’s doing next week.” He put the ruler in his bag. “I’ll measure it myself.”"
       ],
       "overall": "The arrow on the greenhouse door promises four more centimetres of growth. June’s brother is about to move his own pale-leaved plant to a warmer spot.",
       "conceptName": "Gene-environment interaction",
       "explanationParagraphs": [
-        "A gene–environment interaction occurs when genotypes respond differently to the same change in environment. In this fictional example the dark-leaved variety adds ten and sixteen centimetres on average, a difference of six. The pale-leaved variety adds eight and ten, a difference of two. Pooling equal groups gives an average change of four centimetres. The varieties stay in the same order, but the size of their response differs."
+        "A gene–environment interaction occurs when the same environmental change has different effects on different genotypes. Here the comparison uses average growth in centimeters for two varieties under cooler and warmer conditions."
       ],
       "module": {
-        "intro": "Compare how each variety grows in both environments.",
-        "diagramTitle": "Unpack the single arrow",
+        "intro": "Both grow more. Why use two arrows?",
+        "diagramTitle": "Average extra growth in two weeks",
         "diagramSteps": [
-          "Start with the pooled average",
-          "Put each variety on its own row",
-          "Check the dark-leaved variety",
-          "Check the pale-leaved variety",
-          "Compare the two responses"
+          "Dark leaves",
+          "Pale leaves",
+          "Equal groups combined"
         ],
         "diagramStepNotes": [
-          "With equal groups, average growth rises from nine to thirteen centimetres.",
-          "Each has a room-temperature group and a warmer group measured over two weeks.",
-          "Sixteen minus ten gives six centimetres.",
-          "Ten minus eight gives two centimetres.",
-          "Lines connecting the results for each variety would have different slopes."
+          "From ten centimeters to sixteen, a difference of six.",
+          "From eight to ten, a difference of two.",
+          "Six pots of each type per bench. The two averages are nine and thirteen, a difference of four."
         ],
         "mapping": [
-          "The dark and pale rows → Observations grouped by genetic background.",
-          "Two columns in one row → Average growth for that variety in the two environments."
+          "Dark leaves → From ten centimeters to sixteen, a difference of six.",
+          "Equal groups combined → Six pots of each type per bench. The two averages are nine and thirteen, a difference of four."
         ],
-        "boundary": "These are invented teaching averages. With real plants, check variation and other differences between settings. A single plant’s future height is still something to observe.",
-        "reflection": "If one variety goes from ten to fourteen and the other from eight to twelve, they finish at different average heights. Do the figures also show different responses to the environment?"
+        "boundary": "These are fictional averages. Real comparisons consider variation among pots and other environmental differences. One plant may differ from the average.",
+        "reflection": "Suppose both varieties grow three extra centimeters in warmth from different starting heights. Would the responses differ on this scale?"
       },
       "references": [
         {
@@ -841,43 +864,47 @@
       "fieldTitle": "Biochemistry",
       "fieldTitleZh": "生物化学",
       "mode": "mechanism-explainer",
-      "titleZh": "糖勺还在盘里",
-      "summaryZh": "可可比昨天甜了一点，糖勺却还干干净净。许苒翻过奶盒，发现发生变化的是牛奶原有的糖。",
+      "titleZh": "我替糖勺作证",
+      "summaryZh": "电影院里还没开灯，小鱼先在我手里那杯可可里尝出了一件怪事。",
       "storyParagraphsZh": [
-        "放映厅还没开门，小鱼已经喝了一口可可。“今天多放了糖？”许苒尝了尝，确实甜一点。可这锅里只有牛奶和纯可可粉，糖勺还干干净净地搁在小碟上。",
-        "她把奶盒从纸堆里捡出来。正面写着“无乳糖”。叔叔拿来昨晚用过的那个空盒。两盒都是原味，许苒翻到背面，新盒上还写着“未添加糖”。",
-        "“那我尝到的是什么？”她问。叔叔指着配料旁那行小字，说这盒奶用乳糖酶处理过。乳糖本来就在奶里。加工时，乳糖酶让乳糖更快地分解成葡萄糖和半乳糖。拆出来的葡萄糖和半乳糖，尝起来比原先的乳糖甜。",
-        "小鱼从桌边拿起两张连着的电影票，沿齿孔撕开，手又伸向下一对。“就像叔叔能在检票口一直撕？”叔叔点了点头。“乳糖酶帮一颗乳糖拆开，两颗小糖离开，它就能接下一颗。”",
-        "门外有人来问可可好了吗。许苒舀了半杯，让小鱼再尝一次。她这回连看都没看糖罐，说：“就这样。”许苒把那摞杯子拉到锅边，先盛了两杯出去。"
+        "“你今天偷放了几勺糖？”",
+        "小鱼捧着杯子暖手，舔了舔上嘴唇。我掀开昨天收工时盖的那张纸巾。糖勺还好好地躺在小碟子里，干干净净。",
+        "我在小电影院帮舅舅卖热可可。晚场还有十分钟才放人进来，我另拿个小杯子，盛了一点尝尝。奇怪，一样的纯可可粉，一样多的牛奶，凭我记得的味道，今天这锅还真甜些。",
+        "小鱼指指奶盒：“它自己放的？”",
+        "我把今天的盒子和昨晚的空盒摆到一起。两盒都是原味，今天的正面多了三个字，无乳糖。翻到背面，印着“未添加糖”。",
+        "舅舅把手电筒往小字上一照，照出一行我没留意过的字：“经乳糖酶处理。”",
+        "“牛奶里本来就有乳糖。”舅舅说，“奶厂用乳糖酶帮忙，让乳糖更快拆成两种小糖，葡萄糖和半乳糖。这两种凑在一块儿，尝起来能比原来的乳糖甜。”",
+        "小鱼顺手从一叠旧票里拿起两张连着的电影票，沿着齿孔一撕，两张分开了。她把手伸向下一对票。",
+        "“撕完一对，还能撕下一对？”",
+        "“能啊。”舅舅说，“两种小糖离开，乳糖酶就腾出空，再接着帮下一颗乳糖的忙。”",
+        "有人笃笃敲了两下玻璃。我问小鱼：“你那杯还要不要加糖？”",
+        "“就这样，刚好。”",
+        "我又倒了两杯，朝门外招招手。小鱼赶紧把那张小纸巾盖回去，让糖勺接着睡。"
       ],
       "overallZh": "可可比昨天甜了一点，糖勺却还干干净净。许苒翻过奶盒，发现发生变化的是牛奶原有的糖。",
       "conceptNameZh": "酶催化",
       "explanationParagraphsZh": [
-        "酶催化提供能量门槛更低的反应路径，使反应更快。乳糖酶和乳糖短暂结合，帮助乳糖与水反应，形成葡萄糖和半乳糖。产物离开后，仍然有效的乳糖酶可以再参加下一轮。两种产物合在一起，比原来的乳糖尝着更甜。牛奶可以因此变甜，即使配方没有另加糖。"
+        "酶催化用能量门槛更低的反应路径，加快反应。乳糖酶帮助乳糖与水反应，形成葡萄糖和半乳糖。它们一起尝起来可能比原先的乳糖甜。"
       ],
       "moduleZh": {
-        "intro": "乳糖酶帮乳糖更快分解，反应后还能接着处理下一颗。",
-        "diagramTitle": "从一颗乳糖到两种糖",
+        "intro": "糖勺没动，杯子里发生了什么变化？",
+        "diagramTitle": "奶盒背后的小字",
         "diagramSteps": [
-          "先看用的是什么奶",
-          "乳糖在酶上短暂停留",
-          "分解更快",
-          "产物离开",
-          "接着处理下一颗"
+          "本来就有",
+          "在奶厂",
+          "下一轮"
         ],
         "diagramStepNotes": [
-          "牛奶原来就有乳糖。故事里的奶盒标明经过乳糖酶处理。",
-          "酶的活性部位暂时接住乳糖。",
-          "乳糖与水反应的能量门槛降低，更快形成两种小糖。",
-          "葡萄糖和半乳糖从酶上离开，舌头尝到的甜味也可能变了。",
-          "只要乳糖酶仍有效、还有乳糖，一颗酶可以反复参加反应。"
+          "牛奶里本来含乳糖。",
+          "乳糖与乳糖酶短暂结合，分解过程加快。",
+          "两种小糖离开后，仍然有效的乳糖酶能再帮下一颗乳糖反应。"
         ],
         "mapping": [
-          "连在一起的戏票 → 一颗乳糖分解后产生两种糖。",
-          "可以继续撕票的手 → 仍有效的酶可以参加下一轮反应。"
+          "本来就有 → 牛奶里本来含乳糖。",
+          "下一轮 → 两种小糖离开后，仍然有效的乳糖酶能再帮下一颗乳糖反应。"
         ],
-        "boundary": "撕票只帮助想象反复做同一件事。乳糖分解需要水，是化学反应。酶改变反应速度，平衡位置仍由反应本身和条件决定。判断不同奶盒有无加糖，要看各自的配料或标示，不能单靠甜味。",
-        "reflection": "同一份奶，有人说“尝着更甜，所以一定加了糖”。你会怎样用包装信息和乳糖分解后的两种产物来核对？"
+        "boundary": "撕票只比喻反复帮忙。酶改变反应速度，在相同条件下不改变平衡位置。有没有另加糖要查标签。",
+        "reflection": "若饮品尝起来甜些，要区分原有的糖变化与另加糖，能查哪些信息？"
       },
       "referencesZh": [
         {
@@ -891,45 +918,55 @@
           "citation": "EMBL-EBI. (n.d.). Protein-ligand interactions. Foundations of protein structure. EMBL-EBI Training.",
           "url": "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/protein-dynamics-interactions-and-modifications/protein-ligand-interactions/",
           "use": "支持活性位点并非被动容器，催化基团的空间安排与局部化学环境参与反应；某些失去催化能力的突变体仍能结合底物，不能把结合等同催化。"
+        },
+        {
+          "id": "uf-ifas-fs170-milk",
+          "citation": "University of Florida IFAS Extension. Shopping for Health: Milk. FSHN11-09/FS170.",
+          "url": "https://ask.ifas.ufl.edu/publication/FS170",
+          "use": "支持乳糖酶处理使牛奶里的乳糖分解，尝起来可能更甜。"
         }
       ],
-      "title": "The Spoon Was Still Clean",
-      "summary": "The cocoa tastes sweeter than yesterday, but the sugar spoon is still clean. Eve turns over the carton and finds a clue in the sugar that was already in the milk.",
+      "title": "The Sugar Spoon Has a Witness",
+      "summary": "The movie theater was still dark when May tasted something funny in her cocoa.",
       "storyParagraphs": [
-        "The cinema doors weren’t open yet, but Nell had already taken a sip of cocoa. “Did you put more sugar in today?” Eve tried it. It did taste a little sweeter. She’d put only milk and unsweetened cocoa in the pot, and the sugar spoon was still clean in its saucer.",
-        "She pulled the milk carton out of the recycling. The front said lactose-free. Her uncle brought out the empty carton from the night before. Both were plain. On the back of the new one, Eve found the words “no added sugar.”",
-        "“Then what am I tasting?” she asked. Her uncle pointed to the small print beside the ingredients. This milk had been treated with lactase. Before treatment, the milk contained a sugar called lactose. During processing, lactase sped up the breakdown of lactose into glucose and galactose. Together those smaller sugars tasted sweeter than the lactose they came from.",
-        "Nell picked up two cinema tickets still joined at the edge, tore them apart and reached for the next pair. “Like you can keep tearing tickets at the door?” Her uncle nodded. “Lactase helps split one lactose molecule. The two sugars leave and it’s free to take another.”",
-        "Someone outside asked if the cocoa was ready. Eve poured half a cup and let Nell taste it again. This time Nell didn’t even look at the sugar jar. “It’s good like this.” Eve pulled the stack of cups over to the pot and filled the first two."
+        "“How many spoonfuls did you sneak in today?”",
+        "May warmed her hands on the cup and licked her upper lip. I lifted the napkin I’d laid over the sugar spoon at closing time yesterday. There it was on its little dish. Spotless.",
+        "I help my uncle sell hot cocoa at the movie theater. Ten minutes till we let the evening crowd in. I poured a little into a fresh cup. Same plain cocoa powder, same amount of milk. Tonight’s batch did taste sweeter than I remembered.",
+        "May pointed at the milk carton. “Did it add its own sugar?”",
+        "I stood today’s carton beside last night’s empty one. Both plain milk. Today’s had two extra words on the front. Lactose free. On the back, “No added sugar.”",
+        "Uncle shone his flashlight on a line of small print I’d missed. “Treated with lactase.”",
+        "“Milk has its own sugar, lactose,” he said. “At the dairy they use lactase to help split lactose faster into two smaller sugars, glucose and galactose. Together they can taste sweeter than the lactose they came from.”",
+        "May picked up a pair of old movie tickets still joined together. She tore along the dotted line and reached across for the next pair.",
+        "“Once you’ve torn one pair you can do the next?”",
+        "“Exactly. The two little sugars move off and the lactase is free to help with another bit of lactose.”",
+        "Two knocks on the glass. I asked May, “Want any sugar in yours?”",
+        "“It’s good the way it is.”",
+        "I filled two more cups and waved the crowd in. May tucked the little paper blanket back over the spoon and let it sleep."
       ],
       "overall": "The cocoa tastes sweeter than yesterday, but the sugar spoon is still clean. Eve turns over the carton and finds a clue in the sugar that was already in the milk.",
       "conceptName": "Enzyme catalysis",
       "explanationParagraphs": [
-        "An enzyme provides a reaction pathway with a lower energy barrier, making the reaction faster. Lactase briefly binds lactose and helps it react with water to form glucose and galactose. After the products leave, the active enzyme can take part in another round. Together, the two products taste sweeter than the lactose they came from, so milk can taste sweeter without added sugar."
+        "An enzyme speeds a reaction by providing a route with a lower energy barrier. Lactase helps lactose react with water to form glucose and galactose. Together they may taste sweeter than the original lactose."
       ],
       "module": {
-        "intro": "Lactase speeds up the breakdown of lactose and can take another molecule after releasing the products.",
-        "diagramTitle": "From lactose to two smaller sugars",
+        "intro": "What changed in the cup while the spoon stayed clean?",
+        "diagramTitle": "Small print on a milk carton",
         "diagramSteps": [
-          "Check the milk carton",
-          "Lactose binds briefly",
-          "The reaction runs faster",
-          "The products leave",
-          "Another molecule can bind"
+          "Already there",
+          "At the dairy",
+          "Next round"
         ],
         "diagramStepNotes": [
-          "Milk contains lactose to start with. The carton in the story says it was treated with lactase.",
-          "Lactose binds at the enzyme’s active site.",
-          "The enzyme lowers the barrier to lactose reacting with water, so the two smaller sugars form faster.",
-          "Glucose and galactose leave the enzyme. The resulting milk may taste sweeter.",
-          "The enzyme can work again while it remains active and lactose is available."
+          "Milk naturally contains lactose.",
+          "Lactose binds briefly to lactase. The reaction runs faster.",
+          "After the sugars leave, active lactase can help another lactose molecule react."
         ],
         "mapping": [
-          "A joined pair of tickets → One lactose molecule yields two different sugars.",
-          "Hands ready for the next pair → An active enzyme can take part in another cycle."
+          "Already there → Milk naturally contains lactose.",
+          "Next round → After the sugars leave, active lactase can help another lactose molecule react."
         ],
-        "boundary": "Ticket tearing illustrates repeated action. Lactose reacts with water, and enzymes change how fast a reaction approaches equilibrium. Sweetness alone cannot tell you whether another carton contains added sugar.",
-        "reflection": "Someone says a sweeter milk must contain added sugar. How could the label and the two products of lactose breakdown help you check the claim?"
+        "boundary": "Ticket tearing illustrates repeated use only. An enzyme changes the rate without shifting equilibrium under the same conditions. Check the label for added sugar.",
+        "reflection": "What evidence might distinguish a change in existing sugars from added sugar in a sweeter drink?"
       },
       "references": [
         {
@@ -943,6 +980,12 @@
           "citation": "EMBL-EBI. (n.d.). Protein-ligand interactions. Foundations of protein structure. EMBL-EBI Training.",
           "url": "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/protein-dynamics-interactions-and-modifications/protein-ligand-interactions/",
           "use": "Supports the idea that an active site is not a passive container and that the spatial arrangement of catalytic groups and the local chemical environment participate in catalysis; some variants can retain substrate binding while losing catalytic ability, so binding should not be equated with catalysis."
+        },
+        {
+          "id": "uf-ifas-fs170-milk",
+          "citation": "University of Florida IFAS Extension. Shopping for Health: Milk. FSHN11-09/FS170.",
+          "url": "https://ask.ifas.ufl.edu/publication/FS170",
+          "use": "Explains why lactose digestion by lactase may give milk a sweeter taste."
         }
       ],
       "status": "approved",
@@ -968,43 +1011,47 @@
       "fieldTitle": "Biochemistry",
       "fieldTitleZh": "生物化学",
       "mode": "mechanism-explainer",
-      "titleZh": "一道尖，一圈水",
-      "summaryZh": "同一盒蛋白打出来的两盆泡沫，一盆还立着小尖，另一盆已经是一圈水。",
+      "titleZh": "你一半，我一半",
+      "summaryZh": "妈妈的生日派上，我想挤一圈玫瑰。我多打了一会儿，蛋清里倒冒出一汪水。",
       "storyParagraphsZh": [
-        "唐雪把勺子伸进盆里，舀到的蛋白像一团湿纸屑。盆边还围着一圈水。刚才她和姐姐范珂把同一盒蛋白分在两只盆里，都打出了光滑的小尖。她看了眼姐姐那盆，觉得小尖还能打得再挺一点，想再多打几下，好在柠檬派上挤出一圈有棱的花。",
-        "范珂从厨房那头过来，用勺背在唐雪的盆里抹了一下。白块散开，底下露出水。她拿起自己那盆的勺子给唐雪看。勺尖上的白泡沫还站着，细细的一撮。",
-        "“明明是一盒倒出来的。”唐雪说。范珂把盆转了一点，让她看空气泡留下的小孔。“原来蛋白里的许多蛋白质是折起来的。我们一边往里打空气，它们一边舒展开些，贴在气泡外面。打到刚才就够了。再往下打，它们会抱成团，原来留在泡沫里的水也就漏出来了。”",
-        "两只派皮都烤好了，馅也填了。唐雪看了一眼墙上的钟，没去开新的蛋白。范珂那盆刚好够铺两只派，可挤不了原先想的两圈花。她从纸盒里抽出两把干净的勺子，问姐姐：“要不你左边，我右边？”",
-        "派上桌时，她们没挤那两圈花，只用勺子各抹出一道浅痕。表弟伸手想给自己切一块，停下来问她们：“从哪边切才不把这条弄断？”唐雪把刀递过去，让他就从中间切。"
+        "妈妈生日，我跟姐姐一人认领一只柠檬派。她说，比比谁挤的玫瑰好看。",
+        "一盒蛋清，倒进两只盆里，一人一半。两把打蛋器提起来，底下各挂着一个亮亮的小尖儿。",
+        "姐姐收手了。我想花瓣再尖一点，没停。",
+        "我光顾着盯盆边那道花纹，连泡沫什么时候没了光泽都没看见。再一提，小尖儿没了。我换勺子往盆里一舀，舀到好几团像湿棉花一样的白块。盆边还围着一圈水。",
+        "姐姐把她那盆歪给我看。小尖儿还在，打蛋器划出来的细纹也还在。",
+        "“我跟你用的明明是一盒。”",
+        "我拿勺背抹开一团白块，底下一汪水。",
+        "姐姐说，蛋清里的好多蛋白质原本折叠起来。打进去空气，其中一些就舒展开一点，围住气泡，把空气留在盆里。打得太久，它们挤成紧紧的团，原来留在泡沫里的水分就容易漏出来。",
+        "第二盒还没拆。可妈妈马上要到家了。姐姐拿她那盆在两只派上方比画了一下：“薄薄铺一层，够。”",
+        "我拿了两把勺子，一把给她。我们把她那盆泡沫分到两只填好馅的派上。两只派肩并着肩。姐姐从两只派挨着的地方起笔，在左边画了个圆弧，勺尖往下一收，拖出一条尖尾巴。我拿右边那只照着画，方向刚好跟她相反。最后一起送进烤箱烤熟。",
+        "晚上妈妈把两只派挨近了看：“哎呀，一颗心。我要从哪儿切才不把它切断呀？”",
+        "“就从正中间。”我说。",
+        "两只派一分开，我跟姐姐一人端走半颗心，先给妈妈各切一块。"
       ],
       "overallZh": "同一盒蛋白打出来的两盆泡沫，一盆还立着小尖，另一盆已经是一圈水。",
       "conceptNameZh": "蛋白质结构与功能",
       "explanationParagraphsZh": [
-        "蛋白质的形状会影响它与周围物质怎样接触，从而影响它能做什么。打进空气时，蛋白中的一些蛋白质部分展开，聚在气泡表面，帮助气泡留在泡沫里。打得过久，蛋白质会过度聚集，泡沫容易变粗，液体也会析出来。这里改变的是蛋白质的折叠与聚集状态，氨基酸的排列顺序可以保持原样。"
+        "蛋白质的结构会影响它能做什么。打进空气时，蛋清中的一些蛋白质部分展开，在气泡表面形成薄膜。打得过久，蛋白质过度聚集，液体容易析出。"
       ],
       "moduleZh": {
-        "intro": "打蛋时，蛋白质的结构和它们彼此的排列会变，泡沫也会随之变化。",
-        "diagramTitle": "同样的蛋白，气泡留得住吗",
+        "intro": "同一盒蛋清，怎么一盆还能留住尖儿，一盆只剩白块？",
+        "diagramTitle": "两把打蛋器",
         "diagramSteps": [
-          "空气被打进蛋白",
-          "部分蛋白质舒展开",
-          "泡沫结构能托住空气",
-          "继续打，蛋白质聚成块",
-          "可用的泡沫决定怎么上桌"
+          "刚开始",
+          "停下来",
+          "继续打"
         ],
         "diagramStepNotes": [
-          "刚开始能看到大气泡，液体也开始起沫。",
-          "搅打使部分蛋白质改变形状。",
-          "蛋白质在气泡表面排开，舀起来能立住小尖。",
-          "白块与液体分开，起初光滑的泡沫失去状态。",
-          "姐姐那盆还够把馅盖住，两人改用勺背铺开。"
+          "两盆蛋清来自同一个盒子。",
+          "气泡被薄膜围住，泡沫能维持小尖儿的形状。",
+          "另一盆过度聚集，出现白块和水圈。"
         ],
         "mapping": [
-          "能立住的白尖 → 还留得住气泡的蛋白泡沫。",
-          "粗白块和一圈液体 → 过度聚集之后的泡沫状态变了。"
+          "刚开始 → 两盆蛋清来自同一个盒子。",
+          "继续打 → 另一盆过度聚集，出现白块和水圈。"
         ],
-        "boundary": "泡沫只是蛋白质用途的一个例子。蛋白质之间的差别、空气和配方都会影响表现，不能只凭外观确认某一个蛋白质的细部结构。",
-        "reflection": "透明蛋清受热后变白，并能成块。假定其中蛋白质的氨基酸顺序没有改变，还能用什么变化解释眼前的差别？"
+        "boundary": "折叠和聚集状态能改变，氨基酸的排列顺序可以保持原样。外观无法确定某种蛋白质的具体结构。",
+        "reflection": "若两盆配料也不同，还能只靠这次比较判定是时间长短造成的吗？"
       },
       "referencesZh": [
         {
@@ -1018,45 +1065,62 @@
           "citation": "RCSB Protein Data Bank. (n.d.). Protein Hierarchical Structure. PDB-101: Guide to Understanding PDB Data.",
           "url": "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/protein-hierarchical-structure",
           "use": "支持结构层级、功能接触面及多链组装；明确指出某些蛋白区域本来无固定折叠，因此不能把所有功能蛋白画成僵硬单一形状。"
+        },
+        {
+          "id": "purdue-egg-foam",
+          "citation": "Purdue University Extension. 4-H Food Science. Egg-Based Dessert – Pavlova.",
+          "url": "https://www.extension.purdue.edu/4-H/_docs/volunteer/resources-and-development/healthy-living/food-science/egg-based-dessert---pavlova.pdf#page=2",
+          "use": "用于说明打发时蛋清蛋白质的结构变化、对气泡的稳定作用以及可能的析水。"
+        },
+        {
+          "id": "uw-egg-beating",
+          "citation": "University of Wisconsin Extension. Avian Bowl Material (2013), p. 15.",
+          "url": "https://columbia.extension.wisc.edu/files/2010/10/2013-Avian-Bowl-Material.pdf#page=15",
+          "use": "用于说明过度打发可能使蛋清结块。"
         }
       ],
-      "title": "A Peak and a Ring of Water",
-      "summary": "Two bowls started with the same carton of egg whites. One still holds a peak. The other has a ring of liquid around the edge.",
+      "title": "Half for You, Half for Me",
+      "summary": "I wanted a ring of roses on Mom’s birthday pie. I beat my egg whites a little longer and got a puddle.",
       "storyParagraphs": [
-        "Daisy dipped her spoon in and came up with something like a wad of wet paper. A ring of liquid had gathered at the edge of the bowl. A moment earlier she and her sister Fran had split one carton of egg whites between two bowls and whipped both to smooth peaks. Daisy had looked over at Fran’s bowl and thought the little peaks could stand a bit taller. She’d kept beating her own so she could pipe sharper petals around the lemon pies.",
-        "Fran came over and dragged the back of a spoon through Daisy’s bowl. The white clumps parted and a little liquid showed through. Then she lifted a spoon from her own bowl. A fine point of white foam was still sitting on its tip.",
-        "“But it all came out of one carton,” Daisy said. Fran turned the bowl so Daisy could see the little holes the air bubbles had left. “A lot of the proteins in the whites start out folded up. When we whip air in, those proteins open up a bit and gather around the bubbles. We'd done enough. Keep beating and they bunch up, so the liquid that was trapped in the foam starts to drain out.”",
-        "Both pie shells were baked and filled. Daisy checked the clock and left the new carton closed. Fran’s foam would cover two pies, though there wasn’t enough to pipe a border round each one. Daisy pulled two clean spoons from the box. “Want to take the left one? I’ll do the right.”",
-        "By the time the pies reached the table, instead of flowers the pies had two shallow arcs from the spoons. Their cousin reached to cut himself a slice, then stopped. “Which side can I cut without spoiling that line?” Daisy handed him the knife. “Right through the middle.”"
+        "One lemon pie apiece for Mom’s birthday. My sister challenged me to see who could pipe the prettier roses.",
+        "One carton of egg whites, two bowls. Half each. When we lifted our beaters, a little glossy peak hung from each one.",
+        "My sister stopped. I wanted sharper petals. I kept going.",
+        "I was so busy watching the pattern around the bowl that I missed the moment the shine went out of the foam. Up came the beaters. No peak. I dipped in a spoon and came up with white clumps like soggy cotton. A ring of liquid ran around the bowl.",
+        "My sister tilted her bowl toward me. Her peak was still there. Even the lines from the beaters were still there.",
+        "“But we used the same carton.”",
+        "I smeared one white lump with the back of my spoon. More liquid underneath.",
+        "My sister said many proteins in egg whites start out folded up. When we beat air in, some unfold a bit and gather around the bubbles, holding air in the foam. Beat too long and the proteins clump together tightly. Liquid can start to seep out.",
+        "The second carton sat unopened. Mom would be home any minute. My sister held her bowl over the two pies. “Enough for a thin layer on both.”",
+        "I handed her a spoon and took another. We shared her foam between the two filled pies.",
+        "Side by side. Starting where the pies touched, she drew an arc on the left, pulling the tip of the spoon down into a point. I copied her on the right, the other way around. Into the oven together to bake.",
+        "That evening Mom nudged the pies close. “A heart! Where do I cut without breaking it?”",
+        "“Right through the middle,” I said.",
+        "We slid them apart. My sister and I each carried off half a heart to cut Mom a slice."
       ],
       "overall": "Two bowls started with the same carton of egg whites. One still holds a peak. The other has a ring of liquid around the edge.",
       "conceptName": "Protein structure and function",
       "explanationParagraphs": [
-        "A protein’s shape affects how it interacts with its surroundings and what it can do. Whipping introduces air. Some egg-white proteins partly unfold and gather at bubble surfaces, helping the foam hold those bubbles. When beating goes too far, the proteins can clump excessively and liquid can seep out. The protein folding and interactions change while the amino acid sequence can stay the same."
+        "A protein’s structure affects its function. As air is beaten in, some egg white proteins unfold partly and form films at bubble surfaces. Excessive aggregation with prolonged beating can let liquid drain away."
       ],
       "module": {
-        "intro": "Whipping changes the shapes and interactions of proteins, which changes how well the foam holds together.",
-        "diagramTitle": "Same egg whites, different foam",
+        "intro": "Why does only one bowl of whites from the same carton hold a peak?",
+        "diagramTitle": "Two beaters",
         "diagramSteps": [
-          "Air enters the whites",
-          "Some proteins partly unfold",
-          "The foam holds air",
-          "More beating can cause clumping",
-          "The remaining foam changes the plan"
+          "Start",
+          "Stop",
+          "Keep beating"
         ],
         "diagramStepNotes": [
-          "Large bubbles appear and the liquid starts to foam.",
-          "Whipping changes the shapes of some proteins in the whites.",
-          "Proteins gather around the bubbles. A spoonful can keep its peak.",
-          "The smooth foam grows grainy and starts to let liquid seep out.",
-          "Fran’s foam covers the pies. The sisters spread it with spoons."
+          "The two portions come from the same carton.",
+          "Films help hold bubbles in place. A peak keeps its shape.",
+          "Excessive aggregation in the other bowl leaves clumps and a ring of liquid."
         ],
         "mapping": [
-          "A peak that stands → A protein foam still able to hold its bubbles.",
-          "Clumps and a ring of liquid → The foam has changed after excessive aggregation."
+          "Start → The two portions come from the same carton.",
+          "Keep beating → Excessive aggregation in the other bowl leaves clumps and a ring of liquid."
         ],
-        "boundary": "Foam is one example of a protein function. The proteins involved, the amount of air and the recipe all affect the result. Appearance cannot identify the detailed structure of an individual protein.",
-        "reflection": "Clear egg white turns white and sets when heated. If the amino acid sequence has stayed the same, what sort of change could still explain what you see?"
+        "boundary": "Folding and aggregation can change while the amino acid sequence stays the same. Appearance cannot identify the precise structure of one protein.",
+        "reflection": "If the bowls also contained different ingredients, could you attribute the difference to beating time alone?"
       },
       "references": [
         {
@@ -1070,6 +1134,18 @@
           "citation": "RCSB Protein Data Bank. (n.d.). Protein Hierarchical Structure. PDB-101: Guide to Understanding PDB Data.",
           "url": "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/protein-hierarchical-structure",
           "use": "Supports structural hierarchy, functional contact surfaces, and multichain assembly; it also notes that some protein regions are intrinsically not fixed in one folded structure, so functional proteins should not all be depicted as rigid single shapes."
+        },
+        {
+          "id": "purdue-egg-foam",
+          "citation": "Purdue University Extension. 4-H Food Science. Egg-Based Dessert – Pavlova.",
+          "url": "https://www.extension.purdue.edu/4-H/_docs/volunteer/resources-and-development/healthy-living/food-science/egg-based-dessert---pavlova.pdf#page=2",
+          "use": "Supports partial unfolding and stabilization of air bubbles by egg white proteins and possible water loss."
+        },
+        {
+          "id": "uw-egg-beating",
+          "citation": "University of Wisconsin Extension. Avian Bowl Material (2013), p. 15.",
+          "url": "https://columbia.extension.wisc.edu/files/2010/10/2013-Avian-Bowl-Material.pdf#page=15",
+          "use": "Notes clumping as a possible result of overbeating egg whites."
         }
       ],
       "status": "approved",
@@ -1095,43 +1171,49 @@
       "fieldTitle": "Biochemistry",
       "fieldTitleZh": "生物化学",
       "mode": "mechanism-explainer",
-      "titleZh": "谁让第一只轮子慢下来",
-      "summaryZh": "出票机的送纸轮越来越慢，电池还没换，程棠拿掉几张成品票，轮子却又转起来了。",
+      "titleZh": "妹妹也要一张",
+      "summaryZh": "我连备用电池都带来了。游园会刚开门，出票机就慢得像在打瞌睡。",
       "storyParagraphsZh": [
-        "小禾刚拿来备用电池，程棠就朝她伸手：“先等一下。”游园会的出票机又慢了。四个孩子排在桌前，程棠按着开关，第一只送纸轮还是隔一会儿才动一下。",
-        "她们做的是一台木头模型。白纸进机，先盖一颗蓝星，再裁下来，落到另一头的托盘里。小禾搬机器过来前，试出了十几张票，走得太急，全留在盘里。她伸手取了几张，发给队首的孩子。送纸轮比刚才连着多转了几下。",
-        "程棠没碰开关，也没动纸盒，只把最后几张蓝票从托盘提出来。这回白纸送得顺了。她抓起一叠试印过的蓝票，再放回托盘。盘子往下一沉，底下一根细杆翘起来，推着小挡片贴上第一只轮子。轮子还能动，只是慢了。",
-        "“你爸昨天装的这个？”小禾问。程棠点头。她爸加这根杆，就是想让盘里还有一堆票的时候，机器慢点吐新票。票被领走，盘子变轻，挡片就往回退，白纸又进得快一些。盘里已经印好的票不会因为轮子停顿就少掉一张，还得有人来领。",
-        "排在最前面的孩子问能不能替妹妹多领一张。小禾把手里的电池搁回桌角，又从托盘里抽了一张。印蓝星的纸还有点卷，孩子用两个大拇指把它按平了。"
+        "排头的小男孩踮起脚尖往里看。",
+        "“还要等多久呀？”",
+        "我摸摸口袋里的备用电池，跟小禾对了个眼色。她爸给我俩做的这台木头出票机，早上试过，啪嗒啪嗒，快得我俩差点没接住。她爸临走说：“盘子里有票，慢点儿也不用管。”",
+        "左边的纸卷一松手就往回卷。白纸从左边进去，盖一颗蓝星，裁下来，落到右边的木盘里。",
+        "现在小禾的手指头一直按在开关上，头一只送纸轮却一抽一抽地转。等半天，好不容易吐出一张，纸边还打着卷儿。",
+        "“要不，先发早上那叠？”",
+        "我从盘里抽出三张，给排在前头的三个孩子一人一张。小禾的手指头没动，轮子却快了点儿。",
+        "我把盘里的票全捧起来。嗖，白纸直往里跑。我赶紧把整叠试印的蓝星票搁回去。",
+        "轮子又慢了。",
+        "我蹲到桌边一看，装满票的木盘往下一沉，底下一根细杆的另一头就翘起来，推着一块小挡片，贴上第一只送纸轮。轮子慢了，倒没停。我再一捧，挡片松开，轮子立刻快起来。没等我把这摞放下，盘里又落了一张新票。",
+        "“原来你爸说的不用管，就是这个呀。”我把试印的那叠搁在桌角，电池往口袋深处一塞。",
+        "小男孩还站在原地，一只手藏在背后。",
+        "“我妹妹也排队了。能不能再给一张？”",
+        "他把那只手伸出来。小妹妹的手正紧紧攥着他的一根指头。",
+        "我把新印出来的那张票从盘里拿起来，交给哥哥。他用两个大拇指把卷起来的纸角一点一点按平。"
       ],
       "overallZh": "出票机的送纸轮越来越慢，电池还没换，程棠拿掉几张成品票，轮子却又转起来了。",
       "conceptNameZh": "反馈抑制",
       "explanationParagraphsZh": [
-        "反馈抑制是末端产物对上游步骤的抑制。细胞中，一条代谢途径的末端产物积累时，可能结合并抑制上游某个酶，减少继续生成产物的速度。产物被使用、浓度下降后，抑制可能解除或减弱。出票机用托盘的重量和送纸轮演示这层因果关系，细胞里的调节靠分子间的相互作用。"
+        "反馈抑制是末端产物积累后，让前面的某个步骤慢下来。细胞里，某些代谢途径的末端产物可以结合并抑制上游的酶，产物减少时抑制也可能减弱。"
       ],
       "moduleZh": {
-        "intro": "成品已经够多时，它能让开始那一步放慢。这就是反馈抑制的一种思路。",
-        "diagramTitle": "出口怎么影响入口",
+        "intro": "为什么领票的人会影响送纸的轮子？",
+        "diagramTitle": "从末端托盘回到第一只轮子",
         "diagramSteps": [
-          "纸进入出票机",
-          "成品留在托盘",
-          "上游步骤变慢",
-          "成品被领走",
-          "抑制减弱"
+          "越积越多",
+          "前面放慢",
+          "取走票"
         ],
         "diagramStepNotes": [
-          "第一只轮子负责送纸，后面才盖章裁开。",
-          "试印过的蓝票还在末端，托盘渐重。",
-          "托盘下沉，杆子带着挡片压住第一只轮子。",
-          "拿走蓝票，托盘的负担变轻。",
-          "挡片退开，送纸轮又快一些，可以继续补票。"
+          "做好的票压低托盘，带动细杆。",
+          "挡片贴上送纸轮，纸进得慢，新票也出得慢。",
+          "托盘变轻，挡片松开，轮子又快起来。"
         ],
         "mapping": [
-          "托盘里的成品票 → 途径最后生成、又能影响上游的产物。",
-          "挡片压住第一只轮子 → 某个上游酶受到抑制，随后产物做得更慢。"
+          "越积越多 → 做好的票压低托盘，带动细杆。",
+          "取走票 → 托盘变轻，挡片松开，轮子又快起来。"
         ],
-        "boundary": "积累的产物不会因入口变慢而立刻消失，产物还得被使用、移走或进一步转化。机器让人看得见因果，不能由此推定某种真实的酶必然调节自己或具有特定结合位点。",
-        "reflection": "一个模型显示末端产物增多时，入口反应逐渐变慢。如果想判断机器般的“刹车”而不是酶逐渐失效，你会寻找哪种可逆变化？"
+        "boundary": "细胞用分子相互作用实现调节。减慢新产物生成，不会让已经有的产物立刻消失。",
+        "reflection": "如果票盘还满着，却没人来领，光让机器慢下来能把盘子清空吗？"
       },
       "referencesZh": [
         {
@@ -1147,43 +1229,49 @@
           "use": "原始研究摘要支持大肠杆菌苏氨酸脱氨酶受终产物L-异亮氨酸抑制，且突变体的反馈敏感性可不同；本次读到摘要，未读全文，不作数值或位点结构断言。"
         }
       ],
-      "title": "What Slowed the First Roller?",
-      "summary": "The ticket machine’s feeder slows. Tess takes a few finished tickets out, and it picks up before anyone changes the battery.",
+      "title": "One for My Sister",
+      "summary": "I’d even brought a spare battery. The fair had barely opened and our ticket machine was falling asleep.",
       "storyParagraphs": [
-        "Liv had just brought a spare battery when Tess put out her hand. “Hang on.” The school fair’s ticket machine had slowed again. Four children were in front of the table. Tess held the switch down, but the first feed roller still turned only in short bursts.",
-        "It was a little wooden model they’d made. A strip of white paper went in, picked up a blue star from the stamp, and was cut into tickets that fell into a tray at the other end. Liv had printed a dozen or so while testing it. In her rush to bring the machine over, she’d left them all in the tray. She lifted out a few and handed them to the children at the front. The roller ran a little longer this time.",
-        "Tess left the switch and the paper alone. She lifted the last few blue tickets out of the tray, and the paper fed through smoothly. She picked up a stack of test tickets and set it back in the tray. The tray sank. A slender rod underneath tipped up and pressed a little flap against the first roller. The roller could still turn, but it turned more slowly.",
-        "“Is that what your dad fitted yesterday?” Liv asked. Tess nodded. He’d put it in so the machine would make new tickets more slowly while there were plenty in the tray. As people took tickets, the tray got lighter, the flap drew back and the paper fed in faster again. The tickets already in the tray stayed there until somebody took them.",
-        "The boy at the front asked if he could have one for his sister. Liv put the spare battery back on the corner of the table and pulled another ticket from the tray. The paper around the blue star was still curling. He pressed it flat with both thumbs."
+        "The first boy in line stood on tiptoe to peer inside.",
+        "“How much longer?”",
+        "I felt the spare battery in my pocket and caught Jo’s eye. The little wooden ticket press her dad had made was so fast this morning we could hardly keep up. On his way out he’d said, “If there are tickets in the tray, don’t worry about it slowing down.”",
+        "The paper curled back on itself the minute you let go of the roll. White paper in on the left. A blue star stamped on it. A quick cut and down into the wooden tray on the right.",
+        "Now Jo had her finger firmly on the switch but the first wheel tugged at the paper in little bursts. After ages a ticket came out with the corners curling up.",
+        "“How about we give out the ones from this morning?”",
+        "I took three from the tray and passed them to the first three children. Jo’s finger hadn’t moved. The wheel picked up speed a little.",
+        "I lifted the whole stack out. Whoosh. In went the paper. I put the stack of blue stars back.",
+        "The wheel slowed down.",
+        "I crouched beside the table. The full tray sank. One end of a little rod underneath tipped up, nudging a flap against the first wheel. It slowed but kept turning. I picked up the stack again. The flap swung back and the wheel sped up. Before I could put the pile down another ticket landed in the tray.",
+        "“So that’s what your dad meant.” I set the stack aside and pushed the battery deep into my pocket.",
+        "The boy at the front was still there, one hand behind his back.",
+        "“My little sister’s in line too. Could I get one more?”",
+        "He brought his hand around. A much smaller hand had a tight grip on one finger.",
+        "I lifted the fresh ticket from the tray and handed it to him. He pressed the curling corners flat with both thumbs."
       ],
       "overall": "The ticket machine’s feeder slows. Tess takes a few finished tickets out, and it picks up before anyone changes the battery.",
       "conceptName": "Feedback inhibition",
       "explanationParagraphs": [
-        "In feedback inhibition, an end product inhibits an earlier step in the pathway that produced it. As the product accumulates, it can bind to an upstream enzyme and slow further production. As the product is used and its concentration falls, the inhibition can ease. The tray and the roller make that relationship visible in the ticket machine. In cells it depends on interactions between molecules."
+        "In feedback inhibition, accumulating end product slows an earlier step. In some cellular pathways the end product can bind to and inhibit an upstream enzyme. As the product is used, inhibition can ease."
       ],
       "module": {
-        "intro": "When a pathway has plenty of its end product, the product can slow an earlier step. That is the idea behind feedback inhibition.",
-        "diagramTitle": "How the output affects the input",
+        "intro": "Why does collecting tickets affect the paper feed?",
+        "diagramTitle": "From the tray back to the first wheel",
         "diagramSteps": [
-          "Paper enters the machine",
-          "Finished tickets collect",
-          "An earlier step slows",
-          "People take finished tickets",
-          "The brake eases"
+          "Build up",
+          "Slow down",
+          "Collect"
         ],
         "diagramStepNotes": [
-          "The first roller feeds the paper. Stamping and cutting come later.",
-          "The test tickets stay in the output tray, making it heavier.",
-          "The tray sinks and a rod presses a flap against the first roller.",
-          "With fewer tickets in it, the tray gets lighter.",
-          "The flap comes away and the roller can feed paper faster again."
+          "Finished tickets weigh down the tray, moving the rod.",
+          "The flap touches the feed wheel. Paper moves more slowly and fewer new tickets come out.",
+          "The tray gets lighter, the flap retreats and the wheel speeds up."
         ],
         "mapping": [
-          "Tickets in the tray → The end product that can affect an earlier step.",
-          "The flap pressing on the first roller → An earlier enzyme is inhibited, slowing the formation of more product."
+          "Build up → Finished tickets weigh down the tray, moving the rod.",
+          "Collect → The tray gets lighter, the flap retreats and the wheel speeds up."
         ],
-        "boundary": "Slowing production does not remove existing product. The product still has to be used, removed or transformed. The machine illustrates the loop without specifying how any particular enzyme is regulated.",
-        "reflection": "A model’s first reaction slows as its end product accumulates. What reversible change would help distinguish feedback inhibition from an enzyme gradually losing activity?"
+        "boundary": "Cells use molecular interactions. Slowing production cannot make existing product disappear.",
+        "reflection": "If nobody collects tickets, can slowing the press empty a full tray?"
       },
       "references": [
         {

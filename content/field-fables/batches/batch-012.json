@@ -396,42 +396,46 @@
       "fieldTitle": "Horticulture",
       "fieldTitleZh": "园艺",
       "mode": "mechanism-explainer",
-      "titleZh": "两棵树都叫红玉",
-      "summaryZh": "方瑶想找一棵表弟够得着的苹果树。果园里两棵高矮不同，挂牌却都写着红玉。",
+      "titleZh": "爷爷要我拍低一点",
+      "summaryZh": "今年春天，我一共给爷爷拍了十七张照片。第十八张，他终于说拍对了。",
       "storyParagraphsZh": [
-        "果园开放前，方瑶替表弟试了一下。她踮脚去够高树上垂下来的果子，指头擦过最下面一片叶子。再往前几步，矮树上的苹果却刚到她的肩。她回到桌边拿起地图，发现两棵树都标着“红玉”。",
-        "她去问爷爷是不是把挂牌拿重了。爷爷从桌底找出苗圃留的两个吊牌。每个都印了两行字，上头写红玉，下头的名字却不相同。他指了指两棵树近地面的一条旧痕。那是不同来源的两段树当初接在一起的地方。",
-        "“所以这个矮的也是红玉？”方瑶指了指果子上方的枝梢。爷爷说，两棵能结果的上半部都来自红玉，那一段叫接穗。下半部带着根，叫砧木。两个吊牌的第二行写的就是两个不同的砧木。两株同岁，也种在同一排。爷爷指着矮树的吊牌说，苗圃选的是一种能让树长得较矮的砧木。",
-        "方瑶在两个“红玉”旁分别写上“高”和“矮”，又给矮的那棵补了一道从小门进来的路线。中午表弟跟地图走到树下。他把手往上一托，刚好接住最低的一只苹果。“这次不用抱我了。”"
+        "爷爷去姑姑家小住的时候，留下一盆刚嫁接的苹果树。走的时候，他坐在门口的小板凳上，仔仔细细对我说：“上面那根红玉枝，一发芽，你就拍给我看。”",
+        "今天早上我去浇水，窗台上多了一片小绿叶，高高的，已经过了窗框那条横线。",
+        "“爷爷，咱们那根小树枝长得可快啦！”",
+        "我从左边拍，右边拍，又把镜头凑到叶片底下拍。拍到第十七张，连叶子上的小细毛都拍出来了。爷爷发来的语音还是那句：“往下拍一点。”",
+        "我把花盆抱到窗前，太阳一照，墙上投出两个影子。奇怪，一根细枝怎么有两个影子？",
+        "我捏住最高的那片叶子，顺着叶柄往下找。细细的青条贴着树干一直往下，经过那道接缝，还没到头。再往下一点，才找到它从树干上钻出来的地方。",
+        "“缝底下那段带根的，叫砧木。这根高的是它自己发的。”爷爷在电话里说。",
+        "爷爷接上去的那段，叫接穗。我们要找的红玉枝到哪儿去了？",
+        "我又从那道缝往上摸，一路摸到梢头。最末端，藏着一点小小的绿，像绿铅笔刚在树皮上点了一下。",
+        "第十八张，我往后退了一大步。花盆、接缝、长得飞快的新枝，还有那个几乎看不见的小绿点，全装进去了。",
+        "爷爷这回一眼就找着了。他把照片发了回来，圈了一个小圈。",
+        "“看，就是它。明天还站在这儿拍，咱俩看它能长多大。”"
       ],
       "overallZh": "方瑶想找一棵表弟够得着的苹果树。果园里两棵高矮不同，挂牌却都写着红玉。",
       "conceptNameZh": "嫁接与繁殖",
       "explanationParagraphsZh": [
-        "嫁接果树的上部和带根的下部可以来自不同植株。接穗是主要长成上部和结该品种果实的部分，砧木提供根系，会影响长势和树体大小。两棵树的接穗同为红玉，砧木不同，因此都可以结红玉苹果，植株却有不同大小。"
+        "嫁接让两段来自不同植株的部分连在一起。带根的一段叫砧木，上面接来的枝段叫接穗。要认一根新梢从哪一段发出，可以沿着它找到起点。"
       ],
       "moduleZh": {
-        "intro": "看同一个果实名字时，别漏了苗圃标签上另一个名字。",
-        "diagramTitle": "两行字分别指果树的哪一部分",
+        "intro": "最高的叶子和小绿点，哪一个长在红玉枝上？",
+        "diagramTitle": "一盆树，两处新绿",
         "diagramSteps": [
-          "对照两处牌子",
-          "看标签的第一行",
-          "辨认接穗和砧木",
-          "对比不同的第二行",
-          "用长势区别指路"
+          "认接口",
+          "跟着叶子",
+          "再看枝梢"
         ],
         "diagramStepNotes": [
-          "一棵高一棵矮，都写红玉。",
-          "第一行写的是形成结果上部的品种。",
-          "旧痕上方主要是接穗，下方带根的是砧木。",
-          "标签的第二行是不同砧木，矮树的砧木会限制长势。",
-          "同一种苹果也可从较矮的树上够到，图上分别标高矮。"
+          "树干上的接缝标着两段相接的位置。",
+          "长梢从接口下方长出，属于砧木。",
+          "小芽在接口上方那段红玉接穗上。"
         ],
         "mapping": [
-          "标签的上行 → 接穗的果实品种。",
-          "标签的下行 → 砧木来源及其长势影响。"
+          "认接口 → 树干上的接缝标着两段相接的位置。",
+          "再看枝梢 → 小芽在接口上方那段红玉接穗上。"
         ],
-        "boundary": "砧木是影响树体大小的因素之一。年龄、管理和环境也会改变树的高矮，单看高度无法确定上面是什么品种。",
-        "reflection": "同一个梨品种的两株树同龄同地但用的根不同。要问果实是哪种、长势可能有什么差别，分别核对标签哪一部分？能只凭高矮判断品种吗？"
+        "boundary": "接穗萌芽只是观察到的一步。单看一张照片无法确认嫁接能否长期成活，枝条高矮也不足以辨别品种。",
+        "reflection": "如果长梢弯过接口上方才长出叶片，应该看叶子多高还是看哪里？"
       },
       "referencesZh": [
         {
@@ -447,42 +451,47 @@
           "use": "支持接穗作为来源植株的遗传复制部分、愈合组织进一步形成维管连接，以及接穗可能在嫁接连接尚未建立时先出现萌芽、砧木自身也可能萌蘖；本篇只借用这些形态、连接和判断边界，不采用来源中的刀口、温湿度、时间或成活率作为操作建议，也不凭照片确认内部维管连续。"
         }
       ],
-      "title": "Both Trees Say “Jonathan”",
-      "summary": "Bea wants to find an apple tree her cousin can reach. The orchard has two trees of different heights with the same name on the sign.",
+      "title": "A Little Lower, Please",
+      "summary": "I sent Grandpa seventeen pictures of the apple tree. On the eighteenth try I finally got it right.",
       "storyParagraphs": [
-        "Before the orchard opened, Bea tried something out for her cousin. She went up on her toes under the tall tree. Her fingers brushed the lowest leaf. A few steps away, there were apples on the short tree at shoulder height. Back at the table, she checked her map. Both trees were marked “Jonathan.”",
-        "She asked Grandad if he’d put out two of the same sign. He found the original nursery tags under the table. Both had “Jonathan” on the top line, but the names underneath differed. He pointed out an old seam near the ground on each tree. It was where two parts from different apple trees had been joined.",
-        "“So the short one really is Jonathan?” Bea pointed to the branches holding the fruit. Grandad said the upper part of both trees that made the apples came from Jonathan. That part was called the scion. The lower part with the roots was called the rootstock. The second lines on the tags named two different rootstocks. The trees were the same age and stood in the same row. Grandad pointed to the short tree’s tag. “The nursery chose a dwarfing rootstock for this one. It tends to keep the tree smaller.”",
-        "Bea wrote “tall” and “short” beside the two names, then added a path from the little gate to the short tree. At lunchtime her cousin followed the map and reached up. His hand came right up under the lowest apple. “You don’t have to lift me this time.”"
+        "When Grandpa went to stay with my aunt, he left me a newly grafted apple tree in a pot. Before he left he sat down on the doorstep to give me my instructions. “That little Jonathan apple twig on top. As soon as you see a bud opening on it, send me a picture.”",
+        "This morning when I went to water the tree there was a green leaf way up above the crossbar of the window.",
+        "“Grandpa, our twig’s growing like crazy!”",
+        "I took pictures from the left, the right, even from under the leaf. By number seventeen you could see the tiny hairs on the leaf. The same voice message kept coming back.",
+        "“A bit lower down.”",
+        "I held the pot up to the window. In the sunlight two shadows fell across the wall. How could one little twig make two shadows?",
+        "I held the highest leaf still and followed its stem down. The green shoot ran close alongside the trunk, right past the join and farther down. A little lower I found the spot where it came out of the trunk.",
+        "“The part with the roots below the join is the rootstock,” Grandpa said over the phone. “That tall shoot’s one of its own.”",
+        "The bit Grandpa had grafted on was called the scion. Where was our Jonathan twig?",
+        "I started at the join and went up this time, all the way to the tip. There was a speck of green as small as a dot from a colored pencil.",
+        "For number eighteen I took a big step back. The pot, the join, the runaway shoot, the tiny green speck. All in the picture.",
+        "Grandpa spotted it right away. He sent the picture back with one little circle.",
+        "“There it is. Same spot tomorrow. Let’s see how big it gets.”"
       ],
       "overall": "Bea wants to find an apple tree her cousin can reach. The orchard has two trees of different heights with the same name on the sign.",
       "conceptName": "Grafting and propagation",
       "explanationParagraphs": [
-        "A grafted fruit tree can have an upper part and a rooted lower part from different plants. The scion forms most of the upper part and carries the fruit variety. The rootstock provides the roots and can influence how big the tree grows. Both trees have Jonathan scions and can bear Jonathan apples, while their different rootstocks affect their size."
+        "Grafting joins parts from different plants. The rooted portion is the rootstock. The piece added above is the scion. Trace a new shoot to its starting point to find which part produced it."
       ],
       "module": {
-        "intro": "The two lines on the nursery tag tell you about different parts of the tree.",
-        "diagramTitle": "What do the two lines on the tag name?",
+        "intro": "Which bit of green belongs to the Jonathan twig?",
+        "diagramTitle": "Two spots of green in one pot",
         "diagramSteps": [
-          "Compare the trees and signs",
-          "Read the first line",
-          "Locate the scion and rootstock",
-          "Compare the second lines",
-          "Mark the difference on the map"
+          "Locate the join",
+          "Follow the leaf",
+          "Check the tip"
         ],
         "diagramStepNotes": [
-          "The tall and short trees both say Jonathan.",
-          "The first line names the variety that makes the fruit.",
-          "The old seam marks the join between the upper piece and the rooted lower piece.",
-          "The trees have different rootstocks. One keeps the tree smaller.",
-          "Visitors can reach apples of the same variety on the shorter tree."
+          "The mark on the trunk shows where the parts meet.",
+          "The long shoot starts below the join, on the rootstock.",
+          "The tiny bud is on the Jonathan scion above the join."
         ],
         "mapping": [
-          "Top line → Variety of the scion, which bears the fruit.",
-          "Bottom line → Rootstock, which can affect vigour and size."
+          "Locate the join → The mark on the trunk shows where the parts meet.",
+          "Check the tip → The tiny bud is on the Jonathan scion above the join."
         ],
-        "boundary": "Rootstock is one influence on tree size. Age, care and growing conditions also matter, so the height alone cannot tell you the fruit variety.",
-        "reflection": "Two pear trees with the same fruit variety grow in the same place and are the same age, but have different roots. Which parts of the tags would you check for the fruit variety and for likely differences in vigour? Can you tell the variety from height alone?"
+        "boundary": "One photograph of a bud cannot establish long-term graft success. Height alone cannot identify the variety.",
+        "reflection": "If a long shoot arches over the join before putting out leaves, where would you look to identify it?"
       },
       "references": [
         {
@@ -522,42 +531,46 @@
       "fieldTitle": "Horticulture",
       "fieldTitleZh": "园艺",
       "mode": "mechanism-explainer",
-      "titleZh": "左边还湿，右边干了",
-      "summaryZh": "两盆花摆在图书馆门的两边，看着对称。傍晚往土上一摸，一边湿，另一边干了。",
+      "titleZh": "往旁边挪三步",
+      "summaryZh": "拍合照的时候，全班数我最矮。我只能站在图书馆门口那排大花盆旁边。",
       "storyParagraphsZh": [
-        "图书馆门口的两盆花是照着大厅照片摆的，一边一盆，正好对称。傍晚，夏豆要把水壶带回值班室，听见姐姐杨玲叫他等一下。杨玲把手指探到两盆的土面。左边还湿，右边已经干得泛白。",
-        "夏豆说他从同一只壶里给两边都浇过。第二天读书会还要用这个门，杨玲想弄明白是不是摆法出了差别。她挑的是同一批、同样盆和土的两盆。隔天一早，两人给两盆各浇同样多的水，把各自从什么时候晒到太阳记下来。",
-        "午后两点，左边已经钻到屋檐的影子里。右边靠砖墙，太阳照到晚一些，手伸过去还能摸到墙是暖的。夏豆来拿水壶，两边的土又是一湿一干。次日杨玲把两盆换位，一早又各浇同样多。这一次，先干的还是砖墙边那盆。她在小本上只记了两件看得见的事，那侧日照久些，土面也早干些。砖墙和阳光各起多大作用，她还说不准。",
-        "下一场读书会前，杨玲把两盆花都挪到下午能遮阴的位置。门口不再对称，给看书的人倒多了一点站着等朋友的地方。夏豆蹲下来，把那只水壶沿墙往里推了推，让出一条路。"
+        "校刊要登我班读书会的合照。周一先试拍，摄影社的大哥哥说：“笑一笑，别皱鼻子。”",
+        "我也不想皱。门口的风把我的刘海吹得直挠鼻尖。",
+        "姐姐正给图书馆的盆花画摆放图，一排在门边，一排靠玻璃窗。我跑到玻璃那头让她找个夹子。才走三步，头发老老实实地垂下来了。这里还挺热。",
+        "“怪不得。”姐姐蹲下来给我看两排花边上各放的一只小盆，玻璃窗边那只，表土干得发白。门边那只，土还是黑的，手一碰沾上一点。",
+        "可我早上明明看着她拿同一个杯子，给这两盆各浇一满杯。盆一样大，土一样，花也是同一批。",
+        "我在图上画了几个箭头，告诉她风往哪儿吹。姐姐照着我的样子，在门口和窗边各挂了一小条红丝带。",
+        "接连几个下午，门边那条丝带动得多，台阶上的影子也先到门口。玻璃窗前的石板上，有一块亮晃晃的太阳，下午四点了还赖在那儿。",
+        "等两只小盆的表土都干了，我把它们的位置对调，第二天一早再各浇一满杯。放学再看，玻璃窗边那盆土面又先干了。我只摸了最上头一层，底下还潮不潮呢？",
+        "周五正式照相前，姐姐把窗前那排大花盆挪到阴凉处，玻璃窗边空出一块石板。两边晒到的太阳不一样，吹到的风也不一样。到底哪样让土干得快些，我俩没分出来。",
+        "她把那张整整齐齐的图往胳膊底下一夹。",
+        "她指指窗边垂着的红丝带：“去吧，那边这会儿没风。”",
+        "我往旁边挪三步。这回笑的时候，鼻子是我自己皱的。"
       ],
       "overallZh": "两盆花摆在图书馆门的两边，看着对称。傍晚往土上一摸，一边湿，另一边干了。",
       "conceptNameZh": "微气候",
       "explanationParagraphsZh": [
-        "微气候是很小范围里的气候条件，哪怕在同一个院子，遮阴、围墙、通风、湿度和温度也可能不同。图书馆门口的两盆花换过位置，仍是砖墙旁先干。在这几天的观察中，砖墙一侧日照较久、土面变干较快。日照和墙面等条件一起变化，不能看一次对比就给它们分别定出作用。"
+        "微气候是小范围内的气候条件。门口和窗边离得近，日晒和风也能不同。换过两盆花的位置以后，仍是玻璃窗边的土表先干。"
       ],
       "moduleZh": {
-        "intro": "同一院子里，记录两处在同一时段各会发生什么。",
-        "diagramTitle": "图书馆门边的两处小环境",
+        "intro": "三步之内，哪些变化看得见？",
+        "diagramTitle": "两条红丝带",
         "diagramSteps": [
-          "发现土的差别",
-          "让比较条件接近",
-          "记录两边的日照",
-          "让两盆交换位置",
-          "按观察结果重摆"
+          "门口",
+          "玻璃窗前",
+          "对调小盆"
         ],
         "diagramStepNotes": [
-          "离得很近，同一时刻一盆土偏干，另一盆偏湿。",
-          "同批同盆同土，给相同的水量。",
-          "一边较早进影子，砖墙一侧继续受日照。",
-          "交换后继续同样浇水，仍是砖墙位置先干。",
-          "两盆放到下午能遮阴的位置，门口放弃对称。"
+          "丝带动得多，台阶上的影子先到这里。",
+          "下午阳光停留得久，丝带动得少。",
+          "相似的花盆和土，同量浇水，先干的土面仍在窗边。"
         ],
         "mapping": [
-          "屋檐、砖墙和日照 → 影响小范围环境的条件。",
-          "换盆不换位置差异 → 这几次观察中，差异更跟位置走。"
+          "门口 → 丝带动得多，台阶上的影子先到这里。",
+          "对调小盆 → 相似的花盆和土，同量浇水，先干的土面仍在窗边。"
         ],
-        "boundary": "测试只覆盖这几天和这两个位置。风、温度和水分也可能随季节变化。对照能说明位置差异，但未单独拆出每个因素。",
-        "reflection": "学校入口放着同批两盆花，一侧下午常干，另一侧慢。怎样判断是位置造成的差异，还是盆本身不同？两侧日照和风都不一样，能否仅凭这些观察认定唯一原因？"
+        "boundary": "记录限于这几个下午。日照和风等同时有差别，还分不清每个因素的影响。",
+        "reflection": "若冬天太阳照进门里，哪些观察值得重做？"
       },
       "referencesZh": [
         {
@@ -573,42 +586,45 @@
           "use": "支持地区气候背景与园内小尺度差异并存，并支持通过建筑、遮阴、风口、地形和季节变化观察局部条件；本篇只借用位置评估逻辑，不提供现实防霜、灌溉参数、病害诊断或合规设计。"
         }
       ],
-      "title": "Still Damp on the Left",
-      "summary": "There’s one pot on either side of the library door. By evening one still feels damp and the other is dry.",
+      "title": "Three Steps to the Side",
+      "summary": "Shortest in the class, I got the spot beside the big pots outside the library.",
       "storyParagraphs": [
-        "The pots outside the library had been set out to match the photo in the hall. One on each side, perfectly even. Towards evening Noah was about to take the watering can back to the desk when his sister Rosa called him over. She brushed her fingers over the two soil surfaces. The left one was still damp. The right was dry and pale.",
-        "Noah said he’d watered them both from the same can. The book group was due the next day, and Rosa wanted to know whether the position made a difference. She’d picked the pots from one delivery. They matched, right down to the pot and the soil. Next morning they gave each the same amount of water and noted when the two sides were in sun.",
-        "At two, the left pot was under the shadow of the eaves. Sun stayed longer on the brick side, and the wall still felt warm to the touch. When Noah came for the watering can, one pot felt damp and the other dry again. The next day Rosa swapped the pots and watered them equally again that morning. The pot by the bricks still dried out first. She wrote down two things she could see for herself: that side got sun for longer and the soil surface dried sooner. She couldn’t yet say how much the wall and the sun each contributed.",
-        "Before the next book group, Rosa moved both pots to where they’d be in the shade in the afternoon. The doorway wasn’t symmetrical any more, but there was a little more room for readers to wait for a friend. Noah crouched and slid the watering can in against the wall to leave a way through."
+        "Our book club was getting a group photo for the school paper. At Monday’s practice shoot the boy from the camera club called, “Smile! Quit scrunching up your nose!”",
+        "I was trying. The breeze by the door kept blowing my bangs across the tip of my nose.",
+        "My sister was drawing a plan for the library flowers. One row by the door, one by the glass. I went over to the window to ask her for a hair clip. Three steps and my hair hung perfectly still. Warm here too.",
+        "“No wonder.” She showed me the two little pots, one at the end of each row. The soil by the glass was pale and dry on top. By the door it was dark. A little stuck to my finger.",
+        "I’d seen her give each one a full cup of water that morning. Same size pots, same soil, flowers from the same batch.",
+        "I drew arrows on her plan to show which way the breeze went. She hung a short red ribbon in each spot.",
+        "For several afternoons the ribbon at the door danced more. The shadow on the steps reached the door first too. By the window one bright patch of sunlight was still hanging around on the paving stones at four.",
+        "When the soil surface in both little pots was dry, I swapped them around. In the morning each got a cup of water. After school I checked. The soil surface by the glass was the first to dry again. I’d only felt the top. Was it still damp underneath?",
+        "Before Friday’s photo my sister moved the row of big pots by the window into the shade. That left a space by the glass. We still couldn’t tell how much was down to the sun and how much to the breeze.",
+        "She tucked her neat plan under her arm. She pointed to the ribbon hanging limp by the window. “Go on. No wind there just now.”",
+        "I took three steps to the side. This time I scrunched up my nose on purpose."
       ],
       "overall": "There’s one pot on either side of the library door. By evening one still feels damp and the other is dry.",
       "conceptName": "Microclimate",
       "explanationParagraphs": [
-        "A microclimate is the set of climate conditions in a small area. Shade, walls and moving air can make nearby spots differ in light, temperature or moisture. At the library, the pot by the bricks dries first even after they swap the pots. That spot gets longer sun and dries sooner on the observed days. Several things differ about the two spots, so the comparison doesn’t show how much each one contributes."
+        "A microclimate is the climate of a small area. Even a door and a nearby window can differ in sunshine and wind. After the pots changed places the soil surface still dried first by the glass."
       ],
       "module": {
-        "intro": "Look at both spots at the same time and see what each one does throughout the day.",
-        "diagramTitle": "Two small climates by the library door",
+        "intro": "What changes in three steps?",
+        "diagramTitle": "Two red ribbons",
         "diagramSteps": [
-          "Notice the contrast in the soil",
-          "Make the pots comparable",
-          "Watch the light on both sides",
-          "Swap the pots",
-          "Arrange them using what you saw"
+          "Door",
+          "Window",
+          "Swap pots"
         ],
         "diagramStepNotes": [
-          "The pots sit a few steps apart, but at the same time one feels damp and the other dry.",
-          "The plants, pots and soil match, and each gets the same amount of water.",
-          "One side goes into shade earlier. The sun stays longer by the bricks.",
-          "Water again after swapping. The pot by the brick wall dries first again.",
-          "Move both to afternoon shade, giving up the symmetrical display."
+          "The ribbon moves more. Shade reaches the steps here first.",
+          "Sunlight stays longer in the afternoon and the ribbon moves less.",
+          "With similar pots and soil and equal watering, the surface still dries first by the window."
         ],
         "mapping": [
-          "Eaves, bricks and sunlight → Features that shape a small local climate.",
-          "Same pattern after the swap → The difference follows the location over the days observed."
+          "Door → The ribbon moves more. Shade reaches the steps here first.",
+          "Swap pots → With similar pots and soil and equal watering, the surface still dries first by the window."
         ],
-        "boundary": "This compares two places on a few days. Wind, heat and moisture may change over the seasons. The trial shows a location difference without isolating the effect of every factor.",
-        "reflection": "Two plants from the same batch sit by a school entrance. The pot on one side often dries by afternoon; the other takes longer. How could you check that the difference follows the location? Sun and wind both differ. Can you tell from this alone which is the only cause?"
+        "boundary": "The observations cover a few afternoons. Several conditions vary at once, so their individual effects remain uncertain.",
+        "reflection": "If winter sun reaches inside the door, which observations would you repeat?"
       },
       "references": [
         {
@@ -647,29 +663,45 @@
       "fieldCode": "0812",
       "fieldTitle": "Horticulture",
       "fieldTitleZh": "园艺",
-      "title": "The Poster Beat the Blossom",
-      "titleZh": "花还没开，海报先到了",
-      "summary": "Last year the magnolia already had open flowers on this date. This year the poster arrives to a tree full of closed buds.",
-      "summaryZh": "去年的这一天已经有玉兰开了。今年海报到了，窗外还是合着花苞。",
+      "title": "Snow on April Twelfth",
+      "titleZh": "四月十二，梨花下雪",
+      "summary": "Granddad had drawn two heavy lines under April twelfth. That was the day the bees came to work.",
+      "summaryZh": "爷爷在四月十二底下画了两道粗线。那是蜜蜂来上班的日子。",
       "storyParagraphs": [
-        "The spring poster arrived at the reading room while the magnolia was still covered in swollen buds. Ella unfolded the poster on the steps. There was a blank frame for a photograph of the tree outside. She’d tagged the same tree last year, and on this date there were already open flowers when she came to photograph it.",
-        "“We could use last year’s picture,” said June, who was on the desk. Ella wanted the children coming to make bookmarks to match the photograph to what was outside the window. When she had time on her way home, she went to look at the same tagged tree. If the petals were apart and she could see the middle, she wrote “yes.” If she saw only closed buds, she wrote “no.”",
-        "Monday was no. Tuesday was no too. On Wednesday she left early without looking and kept that box blank. When she came out of the side door on Thursday, a single magnolia flower had opened wide enough to see the middle. She took the photograph and noted that she’d seen one on Thursday.",
-        "They hung the poster low enough for the children to find the same branch from the window. One asked when it had opened. Ella pointed to Tuesday and Thursday. “None on Tuesday. One when I looked on Thursday. I wasn’t here on Wednesday, so I can’t say there wasn’t one then.” She tucked the two dated notes into the calendar. Next year she knew which days were worth going out to look before getting the poster ready."
+        "The driver jumped down from his truck. “Still getting snow around here?”",
+        "I bent to pick a flake off his trouser leg. Thin and white, almost see-through. A pear petal.",
+        "Granddad had marked the hive delivery on the calendar long ago. April twelfth. But we’d had a warm start to spring and half the orchard had been white in March. When the hives arrived the early rows had nearly finished flowering.",
+        "A frost came through just as the tiny pears were forming. That fall we counted the extra empty fruit boxes in the shed. I asked how many we could blame on the frost. “No way to tell,” Granddad said, stacking the boxes. After a while he asked, “How about we leave April twelfth blank next year?”",
+        "I kept the calendar and bought a notebook.",
+        "Next spring I’d head to the orchard after school. I tagged one tree of each kind of pear. Swollen buds got a note. First flower open wide enough to see the center, another note. Full bloom, one more.",
+        "On Tuesday the first tree had nothing but buds. Wednesday I had rehearsal and got home late. Thursday there was one open flower on the branch by the tag.",
+        "“Opened Wednesday?” Granddad asked. I shook my head. How could I tell when I hadn’t looked? Under Thursday I wrote “First one I’ve seen.” I left Wednesday blank.",
+        "This time Granddad and the beekeeper planned two deliveries to suit the early and late rows. At night we listened for frost in the forecast.",
+        "Beside the new calendar I pinned up April from the old one. Above the date I added a line in pencil.",
+        "“The day it snowed pear petals.”",
+        "Just below it, April twelfth in Granddad’s handwriting. I could still read every letter."
       ],
       "storyParagraphsZh": [
-        "阅览室的春花海报送来时，白玉兰还是一树鼓起来的花苞。许葭在台阶上把海报展开。上头留了一个空框，等她把院子那棵树的照片贴进去。去年挂牌的就是这同一棵树，日历上同一天，她来拍时枝头已经有花开了。",
-        "值班的沈姨问：“那就贴去年那张？”许葭想让今年来做书签的孩子自己把窗外的树和照片配起来。她下班前有空就绕过去看，每次都找挂牌的这一棵。花瓣张开、看得见花心，就在小样上填「有」；只有合着的花苞，就填「没有」。",
-        "周一是「没有」，周二也是。周三她走得早，没看，留了一格空。周四她从侧门出来，树上多了一朵能看见花心的玉兰。她拿相机拍了，又在台阶上记下周四看到一朵。",
-        "海报挂到低一点的地方，让孩子贴着窗沿就能找到同一根枝条。他们问花是什么时候开的。许葭指了指周二和周四：“周二还没开，周四我才看到。周三我没来，不能说它那天没开。”她把今年的两张记录夹进小日历。明年备海报时，她知道哪几天值得先到窗外看一眼。"
+        "那天，司机从卡车上跳下来，问我：“你们这儿还下雪啊？”",
+        "我弯腰从他裤腿上拈下一片。薄薄的，白得透亮。梨花瓣。",
+        "爷爷早把运蜂箱的日子写在挂历上，四月十二。可这一年开春暖得早，三月里，半个园子已经白了。蜂箱到了，早开那几排的梨花都快落完了。",
+        "枝头刚结出小小的梨，又来了一场霜。等到秋天，我跟爷爷在仓库里数多出来的空果箱，我问爷爷有几箱怪那场霜。他把空箱摞起来：“这可分不出来。”过了一会儿，他问我：“明年的四月十二，先空着好不好？”",
+        "我把那张旧挂历留了下来，另外买了个小本子。",
+        "第二年春天，我放了学就往梨园跑。几种梨树，各挑一棵挂了牌。花苞鼓起来了，记一笔。第一朵花张开，能看见花心，也记一笔。开满树，再记一笔。",
+        "头一棵，星期二去看，还都是花苞。星期三排练，回家晚了。星期四，挨着挂牌的那根枝条上，开了一朵。",
+        "“星期三开的？”爷爷问。我摇摇头。星期三没看，哪说得准。我在星期四那栏写下“头一次看见”，星期三那格空着。",
+        "这回，爷爷跟养蜂人商量好了，照着几排梨树开花的早晚，蜂箱分两趟来。夜里我俩还一块儿听霜冻预报。",
+        "新挂历贴上墙，我又在旁边钉上旧历的四月那页。我在那行日子上头用铅笔添了几个小字。",
+        "“那天下的是梨花雪。”",
+        "底下，爷爷写的“四月十二”，还看得清清楚楚。"
       ],
       "conceptName": "Phenology",
       "conceptNameZh": "物候学",
       "explanationParagraphs": [
-        "Phenology studies recurring events such as flowering or leafing and how their timing varies with seasons, conditions and years. Ella follows the same tree with one definition of an open flower and records yes or no on actual visits. No open flowers on Tuesday and a flower on Thursday put the opening between those visits. Wednesday was a missed visit, so there is no observation for it."
+        "Phenology studies when recurring events such as flowering happen and how timing varies with seasons, conditions and years. Repeated observations of one tree using the same definition narrow down the time of first bloom."
       ],
       "explanationParagraphsZh": [
-        "物候学关注开花、发叶等重复发生的生命事件怎样随季节、环境和年份变化。许葭用同一棵树和一个统一的“已开放”标准，在每一次实际去看的日子记录有或没有。周二没有、周四第一次见到，说明开放发生在这两次观察之间；周三没去观察，不能写成没有。"
+        "物候学关注开花等生命事件在什么时候发生，怎样随季节、环境和年份变化。对同一棵树，用同样的标准反复观察，能缩小第一次开花的时间范围。"
       ],
       "mode": "lens-fable",
       "status": "approved",
@@ -680,52 +712,44 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "给一个会重复出现的变化下个看得见的定义，再记你何时真的看到它。",
-        "diagramTitle": "一朵花是什么时候开的",
+        "intro": "第一朵梨花，能记在星期几？",
+        "diagramTitle": "梨园本子上的三格",
         "diagramSteps": [
-          "认准同一棵树",
-          "约定「已开」怎么看",
-          "记录每一次访问",
-          "把遗漏日期留空",
-          "用相邻记录夹定范围"
+          "星期二",
+          "星期三",
+          "星期四"
         ],
         "diagramStepNotes": [
-          "同一棵挂牌树，可与去年日历上的记录比较。",
-          "花瓣打开并能看到花心，才记有开放花朵。",
-          "周一和周二只见花苞，周四见到开放。",
-          "周三没有巡视，留格而不能填无。",
-          "开放发生在周二观察和周四观察之间，精确时点未知。"
+          "看过，只有花苞。",
+          "没有观察，不能填写没开花。",
+          "第一次见到张开并能看见花心的花，记下观察时间。"
         ],
         "mapping": [
-          "花瓣打开可见花心 → 可重复观察的物候阶段。",
-          "最后一次无与第一次有 → 开放时点的观察范围。"
+          "星期二 → 看过，只有花苞。",
+          "星期四 → 第一次见到张开并能看见花心的花，记下观察时间。"
         ],
-        "boundary": "只有访问过才知道当时有没有花。单株的一年或两年不证明变化原因，也不能概括到其他株或其他地点。",
-        "reflection": "同一株挂牌灌木，周一检查时没有花，周二没去，周三看到一朵；去年同日也有花。应怎样记开放范围？知道精确哪天或为什么变化吗？"
+        "boundary": "只能把开花时间缩到两次观察之间。一年的记录无法确定开花、霜冻和收成之间各有什么影响。",
+        "reflection": "若早开的树和晚开的树混在一栏，明年回头看时会少了什么？"
       },
       "module": {
-        "intro": "Choose an event you can recognise and keep track of the times when you actually go to look.",
-        "diagramTitle": "When did one flower open?",
+        "intro": "Which day belongs in the notebook?",
+        "diagramTitle": "Three entries in a pear orchard",
         "diagramSteps": [
-          "Find the same tree",
-          "Agree what counts as open",
-          "Record what each visit shows",
-          "Leave missed visits blank",
-          "Use the last no and the first yes"
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
         ],
         "diagramStepNotes": [
-          "A tag identifies the tree so observations can be compared with the previous year.",
-          "If the petals are apart and the centre is visible, the flower counts as open.",
-          "There are only buds on Monday and Tuesday. Thursday brings the first flower Ella sees.",
-          "Nobody checked on Wednesday, so it remains unknown.",
-          "Opening falls between the Tuesday and Thursday visits. The exact time is not known."
+          "Checked. Buds only.",
+          "No visit. That cannot count as no flowers.",
+          "First sighting of an open flower with the center visible. Record the observation."
         ],
         "mapping": [
-          "Petals open with the middle visible → A recognisable stage in the plant’s life cycle.",
-          "The last no and first yes → Bounds on when the first opening occurred."
+          "Tuesday → Checked. Buds only.",
+          "Thursday → First sighting of an open flower with the center visible. Record the observation."
         ],
-        "boundary": "An observation tells you what was present at the time of the visit. One tree over one or two years does not explain the reason for a change or tell you what happened to other trees.",
-        "reflection": "A tagged shrub has no open flowers when you visit on Monday. You miss Tuesday and see one on Wednesday. Last year there was also a flower on that date. What interval should you record for opening? Can you infer the exact day or the reason for a change?"
+        "boundary": "The flower opened sometime between visits. A single season cannot establish the separate effects of bloom timing and frost on harvest.",
+        "reflection": "What would be lost if the early and late trees shared a single record?"
       }
     },
     {
@@ -736,42 +760,46 @@
       "fieldTitle": "Forestry",
       "fieldTitleZh": "林业",
       "mode": "mechanism-explainer",
-      "titleZh": "第九条板凳先别写名字",
-      "summaryZh": "林地记着会长十二份，小杰先留了九张板凳卡。翻到下一行，才看见有些树也会自然死去。",
+      "titleZh": "奶奶的长凳去哪儿了",
+      "summaryZh": "我给奶奶画了棵树，底下有条长凳。晚上拿给她看的时候，长凳已经搬了家。",
       "storyParagraphsZh": [
-        "周末活动的桌面上排着九张板凳卡。小杰在第九张旁边画了一棵树，奶奶每次到模型公园都喜欢选树下的座位。这个游戏里，每做一张凳子用一块木料牌。模拟林地的记录说，期初活树共有一百份木材体积，这一期估计长出十二份。他推出来九个小木块：“那还多三份呢。”",
-        "许岑掀开写着十二的翻页。底下还有一行，估计有些树会自然死去，活树的木材体积要少四份。小杰在写着「长出来的」那一栏摆了十二个木块，再取走四个。新增的活木材只剩八份。若从原有一百份再加这八份，给九张凳子各用一份，期末账上就只剩九十九份了。",
-        "“以后每一期都拿八份？”小杰已经在第九张卡上画好了奶奶的树。许岑让他翻到下一页，那里还有幼树的图。哪一些能长到补上老树的位置、下一期还能长多少，卡片都写着待查。就眼前这一期的估算，八份只够让活树总量与期初一样。",
-        "小杰把板凳卡分开。前八张排到公园地图旁边，第九张夹进下一期的透明袋，等新的调查卡回来再拿出来。他把袋子翻了个面，奶奶喜欢的那棵树朝外。"
+        "奶奶到公园里散步，走一小段就要找长凳。挑长凳也有讲究。树荫要盖得到肩膀，脚下最好晒点太阳。找到满意的，她就摘下红帽子，往旁边一放。",
+        "星期天玩纸上公园，我沿着小路排了九张长凳卡。第九张我画得特别慢，画上树，添了只鸟，再把一顶红帽子画在凳子上。",
+        "公园边有片纸做的林子。姐姐在林边摆下一堆一样大的小木块。开局时，林里活树的木材体积相当于一百块。小卡上写着，今年估计能长十二块。游戏规定，做一条凳子要从活树里拿一块。我一口气往篮子里数了九块。",
+        "“还有三块呢。”",
+        "姐姐把小卡下面折起来的一截掀开。还有一行字，今年有的树会自然死掉，得从活树里头扣掉四块。",
+        "我把十二块往桌上一摆，拨走四块，只剩八块。要是九条凳子都做，一百加八减九，林子里的活木头就只剩九十九块了。",
+        "“拿八块，林子里就还剩一百。那今年做八条，明年再做八条？”",
+        "姐姐翻到明年那页，一排细细的小树苗，底下全是问号。哪些树苗能长起来，老树还能长多少，得等下一回调查才好估计。",
+        "我把八张卡沿着小路排好。第九张，装进了写着“等新消息”的透明袋。",
+        "晚上我给奶奶看我的公园。她拿指头在地图上走了一圈，停在袋子跟前。",
+        "“奶奶，你再等等。”",
+        "“我就在这儿等。”她指着自己的红帽子，“这儿正好能晒着脚。”"
       ],
       "overallZh": "林地记着会长十二份，小杰先留了九张板凳卡。翻到下一行，才看见有些树也会自然死去。",
       "conceptNameZh": "可持续采伐量",
       "explanationParagraphsZh": [
-        "同一个时期内，活木材存量等于期初，加毛生长，减自然死亡，再减取走的数量。游戏里 12−4＝8 是净增加量，取 9 后期末是 99。可持续供给要看多个时期，还要核对幼树能否补上、现有林木的大小和年龄结构以及未来变动。保持一期体积不变只是这个简化账目里的一项检查。"
+        "判断可持续采伐量，先看林子能补回多少活木材，再看这种供给能否长期维持。纸上公园这一期，生长量还得扣掉自然死亡造成的损失。"
       ],
       "moduleZh": {
-        "intro": "看活树多出来的量时，把同一时期少掉的量也算进去。",
-        "diagramTitle": "第九张板凳用掉了什么",
+        "intro": "九张长凳卡，为什么先收起一张？",
+        "diagramTitle": "活树里的木材体积",
         "diagramSteps": [
-          "写下期初的活木材",
-          "计入预计生长",
-          "扣去从活树中损失的量",
-          "再减准备取走的量",
-          "核对下一期可能补进什么"
+          "开局",
+          "今年",
+          "取用"
         ],
         "diagramStepNotes": [
-          "模型林地开始时有一百份。",
-          "新增预期是十二份，还未扣死亡。",
-          "预计自然死亡四份，净增长八份。",
-          "取走九份，期末账上是九十九。",
-          "下一期的生长和幼树补充仍需调查，板凳卡先留。"
+          "活树的木材相当于一百块。",
+          "预计生长十二块，扣掉自然死亡的四块，净增八块。",
+          "取九块剩九十九，取八块才回到一百。"
         ],
         "mapping": [
-          "十二份新增减四份自然死亡 → 净增长。",
-          "净增长再减九份取出 → 这期活木材存量的变化。"
+          "开局 → 活树的木材相当于一百块。",
+          "取用 → 取九块剩九十九，取八块才回到一百。"
         ],
-        "boundary": "游戏里的八份是一期估算出的净增长。即便取同样数量使存量暂时持平，也不能推出持续供给足够或生态条件可以维持。",
-        "reflection": "模型林地期初活木材 60 份，预计长 9 份，自然死去 3 份，做模型家具取走 7 份。期末是多少？只把取量减到 6 能证明以后一直这样可行吗？"
+        "boundary": "一期持平还不能保证长期供给和生态状况。以后生长量、年龄结构和幼树能否接替都要再看。",
+        "reflection": "若下一期只新长十块，仍因自然死亡少四块，再取八块会怎样？"
       },
       "referencesZh": [
         {
@@ -781,42 +809,46 @@
           "use": "支持区分毛生长、死亡与净增长，并支持把持续生产能力与再生更新、林分结构等长期条件联系起来；本篇只借用这些森林清查口径与长期供给原则，不把100、12、4、9、99等虚构教学数字称为Iowa报告数据，也不据此给出现实采伐量。"
         }
       ],
-      "title": "Leave the Ninth Bench for Now",
-      "summary": "The woodland is due to grow twelve units, and Leo has nine bench cards. Then he turns the page and sees how much live wood may be lost.",
+      "title": "Where Did Grandma’s Bench Go?",
+      "summary": "I drew Grandma a tree with a bench underneath. By the time I showed it to her that evening, the bench had moved.",
       "storyParagraphs": [
-        "Nine bench cards stood in a row at the weekend activity. Leo drew a tree on the ninth card. Whenever his grandmother came to the model park, she picked a seat under a tree. In the game it took one block of wood to make a bench. The model woodland’s records showed a hundred units of wood in living trees at the start, and predicted another twelve units of growth this period. Leo pushed nine blocks towards the shop. “That leaves three.”",
-        "Estelle lifted the flap with the twelve on it. Underneath, the card said they expected to lose four units of live wood when some trees died naturally. Leo put twelve blocks in the column for new growth, then took four away. That left a net gain of eight units. Start with a hundred, add those eight and use nine for the benches, and the ledger would end at ninety-nine.",
-        "“Can we take eight every time, then?” Leo had finished drawing the tree on the ninth card. Estelle showed him the next page, where young trees were marked. The cards didn’t yet say which would grow big enough to replace the older trees, or how much the woodland would grow next period. With this estimate, taking eight only kept the amount of live wood level for this one period.",
-        "Leo split the bench cards. He set the first eight next to the park map and clipped the ninth into the clear pocket, ready for the next set of survey cards. He turned the pocket over so his grandmother’s tree faced out."
+        "Grandma can’t go far in the park without looking for a bench. She’s choosy too. Shade on her shoulders, sun on her feet if she can get it. When she finds a good one she takes off her red hat and sets it beside her.",
+        "On Sunday I laid out nine bench cards along a path in our paper park game. I took my time with number nine. Drew a tree, added a bird, put a red hat on the seat.",
+        "Beside the park was a paper forest. My sister set out a pile of identical little blocks. At the start, the volume of wood in the living trees came to a hundred blocks. The little card said we could expect twelve more to grow this year. The rules called for one block from living trees per bench. I counted nine into a basket.",
+        "“Three left over.”",
+        "My sister lifted a flap at the bottom of the card. Another line. Some trees would die naturally this year, costing us four blocks of living wood.",
+        "I lined up twelve blocks and pushed four away. Only eight left. Make all nine benches and we’d have a hundred plus eight minus nine. Ninety-nine blocks left in the living trees.",
+        "“Take eight and we’d still have a hundred. Eight benches this year then, and eight next year?”",
+        "She turned to next year’s page. A row of skinny saplings with question marks underneath. Which would make it? How much would the older trees grow? We’d need another survey to get an idea.",
+        "I lined up eight cards along the path. Number nine went into a clear sleeve marked Waiting for News.",
+        "That night Grandma took a walk around the map with one finger. She stopped at the sleeve.",
+        "“You’ll have to wait a bit, Grandma.”",
+        "“I’ll wait right here.” She pointed to her red hat. “Perfect spot to get some sun on my feet.”"
       ],
       "overall": "The woodland is due to grow twelve units, and Leo has nine bench cards. Then he turns the page and sees how much live wood may be lost.",
       "conceptName": "Sustainable yield",
       "explanationParagraphs": [
-        "For the same period, the live wood left is the starting amount plus gross growth, less natural mortality and the amount removed. In the game 12 minus 4 gives a net gain of 8. Removing 9 leaves 99. A sustainable yield depends on more than one period and also on regeneration, the ages and sizes of trees, and how conditions change. Keeping the same volume for a single period is only one check in this simplified account."
+        "Sustainable yield asks how much living wood a forest can replace and whether that supply can continue. In the paper park, natural losses reduce the growth available this period."
       ],
       "module": {
-        "intro": "Count what the woodland loses in the same period as what it grows.",
-        "diagramTitle": "What the ninth bench would use",
+        "intro": "Why put one of nine bench cards away?",
+        "diagramTitle": "Volume in living trees",
         "diagramSteps": [
-          "Record the live wood at the start",
-          "Add expected growth",
-          "Subtract what dies naturally",
-          "Subtract what would be removed",
-          "Check future growth and young trees"
+          "Start",
+          "This year",
+          "Take"
         ],
         "diagramStepNotes": [
-          "The model starts with 100 units.",
-          "Twelve units of new wood are expected, before losses.",
-          "Natural mortality takes four units out of the live stock. Net growth is eight.",
-          "Removing nine leaves 99 at the end of the period.",
-          "The next period needs another check of growth and young trees. Hold the bench card."
+          "The living trees contain a hundred blocks’ worth of wood.",
+          "Twelve blocks of expected growth less four lost to natural mortality gives eight net.",
+          "Taking nine leaves ninety-nine. Taking eight returns the total to a hundred."
         ],
         "mapping": [
-          "Twelve units of growth less four that die → Net growth.",
-          "Net growth less nine removed → The change in live wood this period."
+          "Start → The living trees contain a hundred blocks’ worth of wood.",
+          "Take → Taking nine leaves ninety-nine. Taking eight returns the total to a hundred."
         ],
-        "boundary": "Eight units is an estimate for this one period. Taking exactly that amount would keep the amount of live wood level in the game. It would not establish a sustainable long-term yield or protection of other ecological conditions.",
-        "reflection": "A model woodland starts with 60 units of live wood. It is expected to grow 9 and lose 3 naturally, and 7 units are used for model furniture. How much is left? Would taking 6 instead show that this amount can be taken forever?"
+        "boundary": "A steady volume for one period guarantees neither future supply nor ecological condition. Future growth, age structure and the next generation of trees matter.",
+        "reflection": "If next period brings ten blocks of growth and four of natural loss, what happens if the park takes eight?"
       },
       "references": [
         {
@@ -851,42 +883,44 @@
       "fieldTitle": "Forestry",
       "fieldTitleZh": "林业",
       "mode": "mechanism-explainer",
-      "titleZh": "木桩还在，草地小了",
-      "summaryZh": "旧地图写着“开阔草地”。沈禾站在同一根木桩下举起取景框，一半都是灌木。",
+      "titleZh": "谁把我的草地搬走了",
+      "summaryZh": "我带学生来写生的时候，明明在这里钉过一根木桩。现在木桩还在，草地呢？",
       "storyParagraphsZh": [
-        "孩子们要画一整片草地，沈禾先从步道过去试一遍。旧地图写着“开阔草地”。她到了木桩旁，举起取景框。一半框进去的是灌木，剩下一半只有树枝下面很小一片草。",
-        "下午她从柜子里取出几摞照片。那一小块地多年前停了割草。自然教室每到春末都在木桩边朝同一个方向拍一张。最早那张，木桩后面是连成片的矮草。往后两年，边上多了几个带叶的小枝。照片旁的记录把旧草和新出现的灌木分开写，不是把草的高度量高了。",
-        "一些灌木继续长大，旁边出现了几株小树。还有几株早期出现过的小木本，在后几张里找不到。以前亮着的地面现在有一大片在枝叶下，仍成片的矮草多在边沿和亮处。只看今年的框，她会以为草比往年高了。把照片铺成一排，她才看出地块里留下的植物已经和早先不一样。",
-        "沈禾把画大面积草地的路线挪到还开阔的坡上。两队原本一起出发，现在要多走一段路。她也没拔掉旧木桩，给带队的人留下一小叠照片，请他们年年回到这个角度看。第二天有孩子把取景框贴到木桩上，指给沈禾看一小块亮处。“原来我们还看得到一点。”"
+        "“老师，您再往左边找一找？”",
+        "我又往左边走了几步。学生们抱着画板站在小路上，等着我找一块能画满一张纸的草地。",
+        "不用找了。我蹲下去，从一丛灌木底下摸到那根木桩。桩顶刻了个歪歪扭扭的“草”字，当年我第一届学生刻的。",
+        "我先带他们去前面的小坡认路，那里还开阔，下午就去那儿画。趁午休回到自然教室，我翻出十年前那张照片。木桩后面，矮矮的草一片连一片，连个能躲猫猫的地方都没有。",
+        "从这儿不再割草那年起，每到春末，教室总有人架着相机，站在木桩旁边往同一个方向拍。",
+        "我沿着长桌一路铺过去。",
+        "起初，草地边上多了几根小枝条。记录里说，是新冒出来的灌木。再过去一张，灌木长高了，旁边有几棵小树。我把其中一棵圈起来，往后找到第三张，再也认不出它来了。是没长起来，还是被挡住了？另几棵我倒是年年都能找到，树冠慢慢撑开，地上阴凉的地方也大了。草还看得见，多在枝叶漏下阳光的地方。",
+        "我把带队卡上“画草地”的箭头往小坡那头挪了挪，又在老地方写了一笔：“木桩留着，来年拍照。”下午我带了几张照片上坡。画完以后，有几个孩子非要跟我回去看看照片里那根木桩。",
+        "一个孩子低头找了半天，忽然把背上的画板摘了下来。",
+        "“老师，我知道要画多大的纸了。”他拿两只手比画出一个小方块。阳光底下，刚够框住一小片草。"
       ],
       "overallZh": "旧地图写着“开阔草地”。沈禾站在同一根木桩下举起取景框，一半都是灌木。",
       "conceptNameZh": "生态演替",
       "explanationParagraphsZh": [
-        "生态演替是同一片地方的生物群落随时间改变。旧地块停止割草后，照片与记录里陆续出现过去未记到的灌木和小树。有的留下长大，增加了枝叶下的阴影，低矮的草本后来更多集中在亮处。变化体现在有哪些成员和它们长在哪里。只看一年植株比较高，不能得到同样的结论。"
+        "生态演替是一个地方的生物群落随时间发生变化。草地上陆续出现灌木和小树。有的树冠长开，阴影变大，原来的矮草后来多在向阳的空隙里看见。"
       ],
       "moduleZh": {
-        "intro": "在同一个点、同一个季节比，留意有哪些植物增多或减少。",
-        "diagramTitle": "同一取景框里的植物怎样换了",
+        "intro": "同一根木桩旁，十年间多了哪些邻居？",
+        "diagramTitle": "春末的照片",
         "diagramSteps": [
-          "认准木桩旁的位置",
-          "对齐同季节旧图",
-          "找开始出现的新植物",
-          "比较枝叶下和亮处",
-          "留下位置继续观察"
+          "早期",
+          "后来",
+          "现在"
         ],
         "diagramStepNotes": [
-          "固定拍照点相同，视线仍朝同一个方向。",
-          "春末的照片让跨年比较少受常见季节差异影响。",
-          "在过去的矮草边，后来有灌木与小树。",
-          "近年的阴处草本少些，开阔的边沿仍能看到它们。",
-          "草地绘画活动另找地方，木桩用于回来看变化。"
+          "木桩旁有一大片矮草。",
+          "记录里出现灌木和小树，有的能年年认出来，有的后来难找。",
+          "枝叶遮住更多地面，明亮的地方还能看到小片草地。"
         ],
         "mapping": [
-          "同一地块、固定角度与季节 → 可相互对照的长期观察。",
-          "灌木小树和草本在不同位置增减 → 群落组成与分布的改变。"
+          "早期 → 木桩旁有一大片矮草。",
+          "现在 → 枝叶遮住更多地面，明亮的地方还能看到小片草地。"
         ],
-        "boundary": "这些记录支持这一地点正在改变，不能确信最后一定成树林。后来的扰动、土壤和水分、新植物来源及管理也可能改变方向。",
-        "reflection": "一个停用旧操场，十年历次相同月份的记录从低矮草本、边缘新灌木，到中部出现小树、阴处有更少草。怎样区分草长高和群落组成改变？能断定最后会变成同一种地貌吗？"
+        "boundary": "照片只支持这里的变化。将来会不会成林还受扰动、水分、种子来源和管理影响。",
+        "reflection": "如果下一年又开始割草，再过几年你会在同一角度比较什么？"
       },
       "referencesZh": [
         {
@@ -902,42 +936,45 @@
           "use": "支持气候和扰动会影响植物建立，存活者、再生、种子传播和树冠遮阴都可能改变群落路径，并支持地点历史影响后续变化；本篇只借用这些一般作用关系，不移用美国西南物种或火间隔，也不据此断言所有演替通向森林。"
         }
       ],
-      "title": "The Post Is Still Here",
-      "summary": "The old map says “Open Meadow.” Jo holds up a viewfinder at the same marker post. Half of it is shrubs.",
+      "title": "Who Moved My Meadow?",
+      "summary": "I’d put a stake in the ground where my class used to sketch. The stake was still there. Where was the meadow?",
       "storyParagraphs": [
-        "The children were going to draw a whole meadow, so Jo took a walk there ahead of the class. The old map said “Open Meadow.” At the marker post she held up the cardboard viewfinder. Half the frame was full of shrubs. In the other half there was only a little grass under the branches.",
-        "That afternoon she pulled bundles of photographs out of a cupboard. Mowing in that patch had stopped years ago. Every year in late spring the nature class had taken one picture from beside the post, facing the same way. In the oldest there was a stretch of short grass behind the post. A couple of years on, little leafy stems appeared at the edge. The notes listed grass and newly recorded shrubs separately.",
-        "Some of the shrubs grew larger, and a few young trees appeared alongside them. Some small woody plants that were in the early pictures were missing from later ones. Branches now shaded much of the ground that used to be bright. Patches of short grass were mostly at the edges or in the light. The viewfinder alone might have made her think the grass had just grown tall. With the photographs in a row, she could see that different plants were now growing in the same patch.",
-        "Jo moved the meadow drawing activity to a slope that was still open. The two groups would have a longer walk. She left the old post in place and kept a stack of pictures for the guides to use when they came back to the same spot next year. The next day a child held the viewfinder beside the post and showed Jo a patch of light. “There’s still a little bit we can see.”"
+        "“Try a little to the left, Miss.”",
+        "I went a little farther left. My students stood on the trail with their drawing boards, waiting for me to find enough grass to fill a page.",
+        "I could stop looking. Under a shrub I felt the old wooden stake. A wobbly G for Grass carved in the top by my very first class.",
+        "I took the students to see the open slope farther up the trail. We’d draw there that afternoon. Over lunch in the nature classroom I found a photo from ten years ago. A sweep of low grass beyond the stake. Nowhere to hide in a game of hide-and-seek.",
+        "Since the mowing stopped, someone from the classroom had taken a photograph every year in late spring. Same spot beside the stake, camera pointing the same way.",
+        "I worked my way down a long table laying them out.",
+        "At first a few twigs appeared at the edge. New shrubs, the notes said. One picture along, the shrubs stood taller and a few small trees had appeared. I circled one. Three photos later I couldn’t pick it out anymore. Had it died, or was it hidden? I could follow a few of the others year by year. Their crowns spread, casting wider patches of shade. Grass still showed, mostly where sunlight came through.",
+        "I shifted the Meadow Sketch arrow on our trail card up to the slope. At the old spot I wrote, “Leave stake here for next year’s photo.”",
+        "I took a few pictures along to the slope that afternoon. After drawing, a few children insisted on going back to see the stake in the photos.",
+        "One boy studied the ground, then slipped his drawing board off his back.",
+        "“I know how big my paper needs to be.” He made a little square with his hands. Just enough to frame one patch of grass in the sun."
       ],
       "overall": "The old map says “Open Meadow.” Jo holds up a viewfinder at the same marker post. Half of it is shrubs.",
       "conceptName": "Ecological succession",
       "explanationParagraphs": [
-        "Ecological succession is change in the living community at a place over time. After mowing stopped, records began to show shrubs and young trees that had not appeared in the early meadow pictures. Some survived and grew, adding shade, and more of the short grass was found in the brighter gaps. The change concerns which plants are there and where they grow. An unusually tall patch of grass in one year would not show the same thing."
+        "Ecological succession is change in the community living in a place over time. Shrubs and young trees appeared in the meadow. As some crowns spread and shade expanded, low grasses showed mostly in sunny gaps."
       ],
       "module": {
-        "intro": "Return in the same season and look for changes in which plants are present.",
-        "diagramTitle": "What changed in the same frame?",
+        "intro": "Which neighbors arrived beside the stake?",
+        "diagramTitle": "Late spring photographs",
         "diagramSteps": [
-          "Find the same marker",
-          "Line up pictures from the same season",
-          "Look for new plants",
-          "Compare shade and open ground",
-          "Return to the old spot again"
+          "Early",
+          "Later",
+          "Now"
         ],
         "diagramStepNotes": [
-          "The camera points the same way at the same place.",
-          "Late-spring photographs limit differences that come only from the season.",
-          "Shrubs and young trees appear where only low plants had been noted before.",
-          "Later pictures show more shade, with short grass in gaps and at the edges.",
-          "The drawing moves to an open slope, and the marker stays for future comparisons."
+          "Low grass covers much of the ground.",
+          "Records show shrubs and young trees. Some can be followed year after year, others become hard to find.",
+          "Wider shade covers the ground. Patches of grass remain in the light."
         ],
         "mapping": [
-          "Same season, angle and place → Observations that can be compared over years.",
-          "Changes in which plants grow and where → Changes in the community."
+          "Early → Low grass covers much of the ground.",
+          "Now → Wider shade covers the ground. Patches of grass remain in the light."
         ],
-        "boundary": "The records show change at this site. They cannot establish that it will end up as forest. Later disturbances, water, soil, seed sources and management can all affect what comes next.",
-        "reflection": "Records of an unused playing field from the same month over ten years show short grass first, then shrubs at the edges, then small trees and less grass in the shade. How would you tell apart taller grass and a changing plant community? Could you predict one inevitable end state?"
+        "boundary": "The photos describe one site. Future disturbance, water, seed sources and management can all influence whether it becomes woodland.",
+        "reflection": "If mowing resumed next year, what would you compare from this same angle in a few years?"
       },
       "references": [
         {
@@ -977,42 +1014,47 @@
       "fieldTitle": "Forestry",
       "fieldTitleZh": "林业",
       "mode": "mechanism-explainer",
-      "titleZh": "把绿色那张也留下",
-      "summaryZh": "照片一张黑、一张绿。小禾觉得一定来自两处地方，直到他去看背面的调查编号。",
+      "titleZh": "松鼠让了个位",
+      "summaryZh": "我给爸爸留了三张林火后的照片。他一件外套还没挂好，我就把最绿的那张翻了过来。",
       "storyParagraphsZh": [
-        "林火过去以后，自然教育馆办了一面照片墙。林宁先摆了一张，照片里地上是黑的，低处只剩些短梗。小禾的爸爸正把外套挂起来。小禾从旁边的信封又抽出一张，里面有贴地的绿叶。“这一张拍的是火没到的地方吧？”",
-        "馆员把两张照片翻过来。它们都是事后同一天拍的，背面的调查点编号也落在这一次林火测绘出的范围里。林宁又找出该点火后的调查记录。只看相片，绿色也有可能是后来长的。记录说，这里有一小片原来的低矮植物没有烧到。",
-        "林宁又从调查图里找了第三张。高处一些树冠还绿着，但同一地点火前、火后的照片摆到一起，地面原有的叶层和几种矮植物少了。小禾正要把这一张和绿色那张叠在一起，看到对照照片才又分开。馆员告诉他，最黑的那张有没有特别热，光看黑色说不出来。",
-        "这一页本来还有地方贴小禾画的松鼠。最后他把松鼠放到另一面墙上，原地留下三张照片。他给它们各写了一张小签，告诉来的人这三处在同一片范围里，并不全长一个样。爸爸过来看时，他先把绿色那张翻给爸爸看。"
+        "我跟自然馆的姐姐一起布置照片墙。她让我挑一张照片，讲讲山里那场火过后，地上成了什么样子。",
+        "我挑了张黑乎乎的，地上只剩些短梗。旁边刚好能贴上我画的松鼠。",
+        "信封底下还有一张，满地绿叶，长得贴着地皮。我把它递回去：“这张放错了吧？根本不在那场火的范围里。”",
+        "“翻过来看看。”",
+        "背面有一张小地图。我把两张照片并排一搁，同一天拍的。代表拍照地点的小圆点，跟黑照片背面的小圆点一样，都在调查员画出的那场林火的范围里。",
+        "“那就是后来又长出来的！”",
+        "姐姐把调查记录摊给我。白纸黑字记着，这儿有一小片低矮的老植物，火没烧到，还留着。",
+        "我又从信封里捞出一张绿的，绿在树梢。我正想把两张绿的叠起来，姐姐把树梢那张抽出来，给它配了张火前在原地拍的旧照。两张里的树梢都绿着。可往下看，火前满地的落叶和好几种小草，火后明显少了。",
+        "“那黑的那张，是不是烧得最烫？”",
+        "“只凭颜色，哪看得出有多烫？”",
+        "一张照片哪装得下这三处地面？我抱着松鼠去对面墙上给它找了个地方，用小夹子把两张绿的都夹到黑的旁边。",
+        "爸爸进来，外套在挂钩上滑了两回。我等不及了，先把贴地长着绿叶的那张翻了个身。",
+        "“爸，您先看这个小圆点。”"
       ],
       "overallZh": "照片一张黑、一张绿。小禾觉得一定来自两处地方，直到他去看背面的调查编号。",
       "conceptNameZh": "火生态学",
       "explanationParagraphsZh": [
-        "火生态学研究火与生物和环境的关系。一次火在同一测绘范围内也会留下不同变化。有的原有植被小斑块没烧，有的绿色树冠下面出现了植物或地表层改变。火的强度讲的是燃烧时的能量释放；生态影响程度看生物与环境改了多少。火后的单张照片不足以度量当时的热或代表整个地方。"
+        "火生态学研究火与生物和环境的关系。同一次林火的测绘范围里，有的植物没烧到，有的地方树冠仍绿，地面却已不同。燃烧时释放能量的快慢与事后生态变化的大小是不同问题。"
       ],
       "moduleZh": {
-        "intro": "先把同一次火的位置对上，再逐点看哪一层、哪些生物变了。",
-        "diagramTitle": "同一片林火里的三张照片",
+        "intro": "照片的背面和调查记录各补上什么？",
+        "diagramTitle": "一张黑，两张绿",
         "diagramSteps": [
-          "核对拍摄时间",
-          "对上地点编号",
-          "看黑地能说明什么",
-          "对照绿叶和火前记录",
-          "用几处一起讲"
+          "看地图",
+          "查记录",
+          "比旧照"
         ],
         "diagramStepNotes": [
-          "三张都用于比较同一次林火。",
-          "不同调查点都在这次火测绘出的范围内。",
-          "黑地和短梗让人看见火后的外表变化。",
-          "一处原有低矮植被未烧，另一处上部树冠绿、地面和矮植物却变了。",
-          "三张并列才能呈现区域内有不同结果。"
+          "三个拍照地点都在同一次林火的测绘范围里。",
+          "贴地的绿叶里，有一小片原来的植物没烧到。",
+          "另一处树冠仍绿，下方落叶和部分小草却变少了。"
         ],
         "mapping": [
-          "黑地或绿叶的位置 → 一处火后的观察线索。",
-          "前后记录和不同调查点 → 观察生态影响的依据。"
+          "看地图 → 三个拍照地点都在同一次林火的测绘范围里。",
+          "比旧照 → 另一处树冠仍绿，下方落叶和部分小草却变少了。"
         ],
-        "boundary": "测绘范围里可以含未烧的小斑块。靠一张照片不能认定绿色来自原有植被还是新长，也不能推算燃烧时的热或说明整个范围的恢复情况。",
-        "reflection": "博物馆看同一次林火范围的三处调查照片：一处低矮植物仍绿，一处黑地，一处上绿下变。怎样说明差异？最黑照片能单独判断当时的热释放或代表整个区域吗？"
+        "boundary": "单张照片无法分别确认幸存与新长，也不能推算燃烧强度或代表整片地方的恢复情况。",
+        "reflection": "若明年同一处又多了些绿叶，要比较哪些资料才能知道发生了什么变化？"
       },
       "referencesZh": [
         {
@@ -1028,42 +1070,47 @@
           "use": "支持火的作用会随植被、天气和地形而变化，并支持长期火情势包含频率、季节、范围、强度和严重度等特征；本篇不把Yosemite特定林型经验推广到所有生态系统，也不把有火或无火简单写成普遍好坏。"
         }
       ],
-      "title": "Keep the Green Picture Too",
-      "summary": "One photograph shows black ground and another shows green leaves. Finn turns them over and checks where each was taken.",
+      "title": "The Squirrel Makes Room",
+      "summary": "I had three pictures of the wildfire’s aftermath to show Dad. Before he’d even hung up his coat I’d turned the greenest one over.",
       "storyParagraphs": [
-        "After the wildfire the nature centre made a photo wall. Lily laid out the first picture. The ground was black, with short stalks near the bottom. Finn’s dad was hanging up his coat. Finn took another picture from an envelope. It showed green leaves close to the ground. “This one’s from where the fire didn’t reach, right?”",
-        "The guide turned the two pictures over. They’d been taken on the same day after the fire, and the survey locations on their backs both fell inside the mapped boundary of that fire. Lily found the notes for the green patch. They said some of the plants that had been there before the fire had remained unburned. The colour alone could have been new growth.",
-        "Lily found a third photograph. Some of the tree crowns were still green. In the before-and-after pictures from that spot, some of the old leaf litter and a few kinds of low plants were gone. Finn had started to stack it with the green picture, then put the two apart again. The guide said they couldn’t tell how much heat the blackest spot had seen just by looking at its colour.",
-        "There had been space on that page for the squirrel Finn had drawn. He put the squirrel on another wall and left room for all three photographs. He made a small label for each to show how the same fire area could look different from place to place. When his dad came over, Finn turned the green one over to show him first."
+        "I was helping a guide at the nature center put up a photo wall. She asked me to pick a picture to show what the ground looked like after the fire in the hills.",
+        "I chose a black one. Just a few short stalks sticking up. Room beside it for my drawing of a squirrel.",
+        "At the bottom of the envelope was a picture full of little green leaves hugging the ground. I handed it back. “Wrong envelope. This place must be outside the fire area.”",
+        "“Turn it over.”",
+        "A tiny map on the back. I put the pictures side by side. Same date. The dot marking the photo spot was inside the line the survey team had drawn around the fire. So was the dot on the black picture.",
+        "“Then it must’ve grown back!”",
+        "The guide showed me the field notes. Right there in writing. A small patch of the original low plants had escaped the fire.",
+        "I fished out another green picture. Green up in the treetops this time. I was about to stack the green pictures when the guide took the one with the trees and paired it with a photo taken there before the fire. Green treetops in both. But down below, a lot less leaf litter and fewer of several little plants than before the fire.",
+        "“Was it hottest where the black picture was taken?”",
+        "“How could we tell that just from the color?”",
+        "How could one photo show all three patches of ground? I found a place on the opposite wall for my squirrel and clipped both green pictures up beside the black one.",
+        "Dad came in. His coat slipped off the hook twice. I couldn’t wait. I flipped over the picture of the little green leaves.",
+        "“Dad, look at this dot first.”"
       ],
       "overall": "One photograph shows black ground and another shows green leaves. Finn turns them over and checks where each was taken.",
       "conceptName": "Fire ecology",
       "explanationParagraphs": [
-        "Fire ecology studies how fire relates to living things and their surroundings. One fire can leave different effects at different points inside the mapped area. Some low plants can remain unburned. Elsewhere green crowns can remain above a changed forest floor. Fire intensity concerns energy released during burning. Ecological severity concerns how much the living community and environment changed. An after photograph alone cannot measure the heat or speak for the entire area."
+        "Fire ecology studies relationships between fire, living things and their environment. Within one fire perimeter, some plants may remain unburned and other ground layers may change under green crowns. The rate of energy release during burning and the degree of ecological change are separate questions."
       ],
       "module": {
-        "intro": "Match the records to the same fire, then check what changed at each point and at each level.",
-        "diagramTitle": "Three photographs from one fire area",
+        "intro": "What do the map and field notes add?",
+        "diagramTitle": "One black picture, two green ones",
         "diagramSteps": [
-          "Check when the photographs were taken",
-          "Match the survey locations",
-          "Describe the dark ground",
-          "Compare the green parts with earlier records",
-          "Show the sites together"
+          "Map",
+          "Notes",
+          "Earlier photo"
         ],
         "diagramStepNotes": [
-          "The photographs are being compared after the same fire.",
-          "The different survey points are all in its mapped area.",
-          "Black ground and short stalks show part of the aftermath.",
-          "One site had an unburned patch. Another kept green crowns above ground where some plants and litter had gone.",
-          "Keeping all three makes the variation from place to place visible."
+          "All three photo points sit inside one mapped fire perimeter.",
+          "A small patch of the original low plants escaped burning.",
+          "Elsewhere the crowns stayed green but leaf litter and some low plants declined."
         ],
         "mapping": [
-          "Dark ground or green leaves at one place → A visible clue about the aftermath.",
-          "Records from before and after at different points → Evidence about different ecological effects."
+          "Map → All three photo points sit inside one mapped fire perimeter.",
+          "Earlier photo → Elsewhere the crowns stayed green but leaf litter and some low plants declined."
         ],
-        "boundary": "A mapped area can include unburned patches. One picture cannot show whether green plants survived or grew later, how much heat was released, or how the whole area is recovering.",
-        "reflection": "At a museum, three photographs from the same mapped fire show green low plants at one point, black ground at another, and green crowns with changes beneath at a third. How would you explain the differences? Can the darkest picture tell you the heat released or speak for the whole area?"
+        "boundary": "One photograph cannot distinguish survival from new growth, measure fire intensity or describe recovery across the whole site.",
+        "reflection": "If more green leaves appear here next year, what records would help explain the change?"
       },
       "references": [
         {
@@ -1103,43 +1150,49 @@
       "fieldTitle": "Fisheries",
       "fieldTitleZh": "渔业",
       "mode": "mechanism-explainer",
-      "titleZh": "“每回都拿二十五格？”",
-      "summaryZh": "配音说每一轮都能取走二十五格，小成却把模型湖的起点拨到二十格。照拿以后，湖就没回到原样。",
+      "titleZh": "这下轮到我说了吗",
+      "summaryZh": "我求了杜姐姐半天，想在自然馆的录音里说句话。她只许我按按钮。",
       "storyParagraphsZh": [
-        "扬声器里响了半句：“每回都可以——”杜宁伸手按了停。小成贴着自然馆的触摸屏，把模型湖里开头的鱼量拨到二十格。“就这么多，也给我拿二十五格？”展台明天就开放，别的声音都录完了，只有这句他们刚才还觉得说得顺口。",
-        "屏幕上的鱼用重量格算，模型假定这个湖能容下最多一百格。鱼少的时候，能生出新鱼的也少。快到一百格时，食物和空间就紧了。两头自然增加的都不如中间多。小成把开头的鱼量拨到曲线最高点所对应的五十格。他先让模型跑一轮，鱼量从五十加到七十五。再从湖里取走二十五格，屏上的数就回到五十。他又按这个顺序试了一轮，还是回到五十。杜宁录音时试的就是这个起点。",
-        "小成重新开了一局，这回从二十格开始。湖里这一轮只多了十六格。再取同样的二十五格，剩的比开始还少，只有十一格。杜宁自己另开一局，把初始鱼量拨到八十格。屏幕上的鱼还是只多了十六格。这个模型里，二十五格是补回能力刚好到最高的时候才有的净增量，取同一个数并不总能回到原来的状态。",
-        "杜宁删掉了录好的那句，把三个起点都留在屏幕上。小成就坐在她旁边，把试到的三个数一个个念进了话筒。念到二十五，他拍拍屏上那格五十。“从这儿开始。”"
+        "录音棚里最后一段声音，是我亲手给掐断的。",
+        "“每一轮你都可以从湖里拿走二十五格——”",
+        "红灯灭了。杜姐姐从话筒后面探出脑袋：“你又怎么啦？”",
+        "“我这儿一共才二十格鱼。二十五格从哪儿来？”",
+        "她摘下耳机过来看。明天开门，会有好多孩子来玩这座屏幕上的湖。屏幕用一格一格表示鱼的总重量。这个游戏里，湖最多能养一百格。每轮先把鱼长大、新添的和自然死去的一起算过，再让人取鱼。",
+        "她把起点拨到五十格。湖里多了二十五格，到了七十五。拿走二十五，回到五十。再玩一遍，还是五十。她刚才就是照这个录的。",
+        "我把起点拨回二十。鱼少，能生小鱼的也少。这次只添了十六格。这倒是够我拿走二十五格了。可再看湖里，只剩十一格。",
+        "“要是开头鱼特别多呢？”",
+        "八十格。湖里地方挤，吃的也紧张。多出来的又是十六格。再扣掉二十五，剩七十一。",
+        "我在话筒旁边摆了三张纸条，二十、五十、八十。杜姐姐看了看屏幕上那道画着“每轮净增加多少”的曲线。最高的地方，正对着中间的五十。",
+        "她戴好耳机，手往红按钮上一搭。我正准备出去，她反倒把话筒推了过来。",
+        "“你来说。”",
+        "这回红灯一直亮着。我把三个起点全念了一遍。“拿走二十五格，还想让湖里正好剩下这一轮开始时那么多？”我用手指按住中间那张。",
+        "“得从这儿开始。”",
+        "杜姐姐指了指话筒。我赶快补了一句：“从五十格！”"
       ],
       "overallZh": "配音说每一轮都能取走二十五格，小成却把模型湖的起点拨到二十格。照拿以后，湖就没回到原样。",
       "conceptNameZh": "最大可持续产量",
       "explanationParagraphsZh": [
-        "最大可持续产量是特定条件下种群长期能支撑的最高平均移除量。这个简化模型先计算一轮自然净增，再取走一部分。五十格时净增达到二十五格，取走二十五格恰好回到五十。起点换成二十格时净增只有十六格，取走二十五格后比原来更少。"
+        "最大可持续产量指在给定条件下，种群能长期支持的最高平均产量。游戏曲线在五十格处达到顶点。从五十格起，每轮自然净增二十五格，取走二十五格又回到原点。"
       ],
       "moduleZh": {
-        "intro": "先问模型从哪里开始，再把长出的数量与取走的数量分开看。",
-        "diagramTitle": "同样取走二十五格，湖里会剩什么",
+        "intro": "换个起点，还能每轮回到原位吗？",
+        "diagramTitle": "先让湖里发生变化，再取二十五格",
         "diagramSteps": [
-          "设定开始的鱼量",
-          "查看自然净增",
-          "在中间起点试取走二十五",
-          "在另一个起点重复",
-          "知道这个峰值能说明什么"
+          "二十格",
+          "五十格",
+          "八十格"
         ],
         "diagramStepNotes": [
-          "重量用格表示，模型的容量固定为一百格。",
-          "三组起点二十、五十、八十，对应净增十六、二十五、十六。",
-          "50＋25－25＝50，同样条件下可走回原状态。",
-          "20＋16－25＝11，取走超过当期净增，存量下降。",
-          "它在当前模型中成立。现实的存量、增长与环境仍要另作评估。"
+          "增加十六到三十六，取完剩十一。",
+          "增加二十五到七十五，取完剩五十。",
+          "增加十六到九十六，取完剩七十一。"
         ],
         "mapping": [
-          "重量格 → 模型中的种群生物量单位。",
-          "自然净增 → 不移除时一轮里的增减合计。",
-          "曲线的最高点 → 这个简化模型中净增最大的状态。"
+          "二十格 → 增加十六到三十六，取完剩十一。",
+          "八十格 → 增加十六到九十六，取完剩七十一。"
         ],
-        "boundary": "三次试验按模型里的固定环境和顺序运行，数值不是实地评估或一年配额。在真实管理中，要结合当前种群状态、预测不确定性、其他生态影响与管理目标。",
-        "reflection": "模拟池把重量写成 30、60、90 三种起点，三者这一轮分别净增 12、18、12。一直宣传“每次取十八”会带来什么误解？你还想知道模型里的什么？"
+        "boundary": "模型把环境和顺序固定。真实决策还要评估当前种群、环境、不确定性和其他生态影响，不能照搬游戏数字定配额。",
+        "reflection": "若从二十格开始只取十六格，这一轮结束时有多少？"
       },
       "referencesZh": [
         {
@@ -1155,43 +1208,49 @@
           "use": "支持区分MSY等长期参照与实际年度捕捞限制，并说明科学不确定性、管理不确定性和缓冲会进入年度控制；本篇只借用‘参照不等于操作承诺’的逻辑，不把美国程序描述成世界统一的法定做法。"
         }
       ],
-      "title": "“Twenty-Five Every Time?”",
-      "summary": "The recording says visitors can take twenty-five units every round. Ben changes the starting amount and can’t get the lake back to where it began.",
+      "title": "Can I Talk Now?",
+      "summary": "I begged Dee to let me say something on the nature museum recording. All she let me do was work the buttons.",
       "storyParagraphs": [
-        "“You can take this much every—” Meg reached over and stopped the recording. Ben was standing close to the museum touchscreen. He’d moved the starting amount in the model lake down to twenty units. “Can I still take twenty-five if there’s only this much?” The display was opening the next day. They’d recorded everything else. Until then, they’d both thought that line sounded fine.",
-        "The touchscreen measured fish in units of weight, and the model assumed the lake could support up to a hundred units. When there were few fish, there were fewer fish to produce young. Near a hundred, food and space ran short. The net gain was smaller at both ends than in the middle. Ben moved the starting point to fifty, the amount at which the curve showed the largest gain. After one round of growth it went from fifty to seventy-five. Then he removed twenty-five and it dropped back to fifty. He tried the same steps again and got back to fifty once more. This was the starting point Meg had tried before making the recording.",
-        "Ben started a new round from twenty. The lake gained only sixteen. Removing twenty-five left eleven, fewer than the lake had started with. Meg started a separate round from eighty. That time the lake also gained just sixteen. Twenty-five was the biggest net gain in the model. The same removal wouldn’t leave the lake where it started at every setting.",
-        "Meg deleted the line and left all three starting points on screen. Ben sat next to her and read the three results into the microphone, one by one. When he said “twenty-five,” he tapped the starting value of fifty on the display. “Starting here.”"
+        "I cut off the very last line in the recording booth myself.",
+        "“Every round you can take twenty-five bars of fish out of the lake and—”",
+        "Out went the red light. Dee peered around the microphone. “What is it now?”",
+        "“I’ve only got twenty bars of fish. Where am I going to find twenty-five?”",
+        "She took off her headphones and came over. When the museum opened tomorrow, kids would get to play with the lake on the screen. Little bars showed the total weight of fish. The lake could support a hundred bars in this game. Each round counted growth, new fish and natural deaths first. Then you took some out.",
+        "She moved the starting mark to fifty. Another twenty-five made seventy-five. Take out twenty-five and back to fifty. Another round, same result. That was what she’d recorded.",
+        "I put the mark back at twenty. Fewer fish to have baby fish. Only sixteen more this time. Enough for me to take twenty-five after all. I looked back at the lake. Only eleven left.",
+        "“What if you start with loads of fish?”",
+        "Eighty. Crowded, with food in short supply. Again just sixteen more. Subtract twenty-five and there were seventy-one left.",
+        "I lined up three slips of paper beside the microphone. Twenty, fifty, eighty. Dee looked at the curve on the screen showing how much the lake gained each round. The peak lined up with fifty in the middle.",
+        "She put her headphones on and reached for the red button. I was almost out the door when she swung the microphone around.",
+        "“Your turn.”",
+        "The red light stayed on. I read all three starting numbers aloud. “Want to take twenty-five and finish the round with exactly as much as you started with?” I pointed to the middle slip.",
+        "“Only if you start right here.”",
+        "Dee pointed at the microphone. I added in a hurry, “At fifty!”"
       ],
       "overall": "The recording says visitors can take twenty-five units every round. Ben changes the starting amount and can’t get the lake back to where it began.",
       "conceptName": "Maximum sustainable yield",
       "explanationParagraphs": [
-        "Maximum sustainable yield is the greatest average removal a stock can sustain over the long term under specified conditions. This simple model works out net growth for the round before anything is removed. Starting at fifty, it gains twenty-five and removing twenty-five returns it to fifty. Starting at twenty, it gains just sixteen and removing twenty-five reduces the stock."
+        "Maximum sustainable yield is the greatest average harvest a population can support over the long term under given conditions. This game’s growth curve peaks at fifty bars. A net gain of twenty-five and a harvest of twenty-five return it to fifty each round."
       ],
       "module": {
-        "intro": "Check where the model starts, and keep net growth separate from what is taken out.",
-        "diagramTitle": "What’s left after taking twenty-five units?",
+        "intro": "Do other starting levels return to their marks?",
+        "diagramTitle": "Natural change first, then take twenty-five bars",
         "diagramSteps": [
-          "Set the starting amount",
-          "Check the net gain",
-          "Remove twenty-five from the middle setup",
-          "Use the same removal from a different start",
-          "Use the peak within its scope"
+          "Twenty",
+          "Fifty",
+          "Eighty"
         ],
         "diagramStepNotes": [
-          "The model measures fish in weight units and fixes the lake’s capacity at one hundred.",
-          "Starting amounts of twenty, fifty and eighty give net gains of sixteen, twenty-five and sixteen.",
-          "50 + 25 − 25 = 50. Under the same conditions, the stock returns to where it began.",
-          "20 + 16 − 25 = 11. More was taken than the stock gained, so it shrank.",
-          "The peak belongs to the model. A real stock, its growth and its environment still have to be assessed."
+          "Gain sixteen to reach thirty-six. Eleven remain.",
+          "Gain twenty-five to reach seventy-five. Fifty remain.",
+          "Gain sixteen to reach ninety-six. Seventy-one remain."
         ],
         "mapping": [
-          "Weight units → The biomass of fish in the model.",
-          "Net gain → Growth after losses over one model round, before removal.",
-          "Peak of the curve → The state with the highest net gain in this simple model."
+          "Twenty → Gain sixteen to reach thirty-six. Eleven remain.",
+          "Eighty → Gain sixteen to reach ninety-six. Seventy-one remain."
         ],
-        "boundary": "The runs use the model’s fixed conditions and order of events. These figures are for understanding a reference point, and real decisions must account for stock status, uncertainty, effects on the wider ecosystem and management objectives.",
-        "reflection": "A pond model starts at 30, 60 or 90 weight units. In one round, the respective gains are 12, 18 and 12. What would be misleading about a sign that simply said “Take eighteen every time”? What else would you want to know about the model?"
+        "boundary": "The game fixes conditions and event order. Real decisions consider population status, environment, uncertainty and ecological impacts. Game numbers cannot set a quota.",
+        "reflection": "What remains after one round starting at twenty and taking only sixteen?"
       },
       "references": [
         {
@@ -1232,43 +1291,45 @@
       "fieldTitle": "Fisheries",
       "fieldTitleZh": "渔业",
       "mode": "concept-fable",
-      "titleZh": "小鱼没有上岸",
-      "summaryZh": "两张秤台照看着像差不多的一天，姚文却在底下翻出一条没有上岸的小鱼。",
+      "titleZh": "签名那一行",
+      "summaryZh": "厨房里一群人等着我报新价钱。我却跟大厨看了半天一条我们压根不买的小鱼。",
       "storyParagraphsZh": [
-        "海港展把两张秤台照片排在一起。志愿者把纸角扶平，姚文看见底下还压了一张。那条小鱼只有人手那么长，在船舷边的水里刚露了个背。两份说明今天要定了。姚文原先写的是，两条船带回了重量相近的同种目标鱼，差不多的一天。",
-        "她看了随船观察记录，才知道小鱼从哪儿来。左边那条船的观察员记了这尾鱼。它是随目标鱼一起被捕到的，放回海时还能游。那一页就到那里，它后来活没活，没有记录。右边那条船，展览拿到的只有岸上目标鱼的重量，没有海上的观察资料。两张秤台照片上看不出的事情，不能写成没发生。",
-        "隔壁的展墙上，一张放大的照片里，海鸟嘴里叼着同种小鱼。姚文本来要把两张秤台照排成一条等宽的窄边，摄影师正准备裁字卡。这下她请他把两张照片移开一点，在正中留出小鱼的位置。左边写下有一尾误捕的小鱼被放回、后续不明，右边写没有收到海上观察资料。当天要重裁两张字卡，旧标题也放不回原处了。",
-        "开门后，一个孩子在小鱼下面认了半天。妈妈问他去哪儿了。他走到隔壁展墙，指着海鸟嘴里那点银色。“这也是那种鱼。”"
+        "我替海边的小饭馆订鱼。每到星期五，厨师们就把下个星期的菜单排好，拿着铅笔在办公室门口等我。",
+        "这个星期，一个个都等着听好消息。两条船靠了岸，同一种鱼，送来差不多重。新来那条，价钱低些。",
+        "我把笔搁在新合同旁边，正想叫他们进来，桌上有一页纸滑了下去。",
+        "船上观察员的记录。新来的船除了我们要的鱼，还意外捞到过几种别的。旁边附了张照片，有一条银亮亮的小鱼，跟我的手掌差不多长。记录上写，放回海里时，它还会游。",
+        "“那就游回家了呗。”一个厨师从我肩膀上看了一眼。",
+        "我也想知道。可翻过去，纸背是空的。回头再查老供货那条船，我这里只有上岸过秤的单子。有没有碰上别的小鱼，单子上一个字也没写。",
+        "“怎么还不报数？”大厨已经举着铅笔站在我面前了。",
+        "我把那页纸铺在新合同上。两份报价好比，可一边有船上的记录，一边没有，怎么比它们还捞上来些什么？“下周还照老价钱算吧。”我留了原来的订单，两边都发了信，请他们找找同一个月的随船记录，有没有放回去以后再追踪过的消息。签名那一行先空着。",
+        "午饭忙完，我去擦餐厅墙上的海鸟照片。大厨过来，拿铅笔尖指指鸟嘴里露出来的那半截银色，又念了念照片下头的鱼名。",
+        "我凑过去：“这不就是上午照片上那种鱼吗？”",
+        "“咱们不点这道菜，”大厨说，“它点。”"
       ],
       "overallZh": "两张秤台照看着像差不多的一天，姚文却在底下翻出一条没有上岸的小鱼。",
       "conceptNameZh": "兼捕与生态系统渔业",
       "explanationParagraphsZh": [
-        "兼捕包括捕捞时意外捕获的非目标生物。上岸称重只看到了记录的一部分，误捕后放回的个体也可能受伤或死亡。生态系统视角还会问这些生物与食物、栖息地和其他使用者有什么关系。故事中的记录足以显示该问的问题，无法用两趟船给总体影响排名。"
+        "捕捞时意外捕获的非目标生物可能成为兼捕。放回海里时还会游，后来是否存活仍要另查。从生态系统看，这些生物还可能是别的动物的食物。"
       ],
       "moduleZh": {
-        "intro": "别让码头的称重成为唯一的画面。",
-        "diagramTitle": "秤台照之外还有什么",
+        "intro": "上岸的重量一样，还有什么值得问？",
+        "diagramTitle": "餐馆里的三份材料",
         "diagramSteps": [
-          "确认码头记录的范围",
-          "加入有的海上证据",
-          "给未知留位置",
-          "看它在海里还有什么作用",
-          "只写证据能支持的结论"
+          "报价",
+          "随船记录",
+          "海鸟照片"
         ],
         "diagramStepNotes": [
-          "两条船上岸的是同种目标鱼，重量相近。",
-          "左边随船记录写下一尾非目标鱼被误捕并放回。",
-          "放回时能游，之后如何未记录；右边没有拿到海上资料。",
-          "展墙上的海鸟以这种小鱼为食。",
-          "记下误捕和两种空缺，无法直接给总体影响排次序。"
+          "能比较购买同种鱼的费用。",
+          "一条船有意外捕获和放回的记录，另一条船缺少这部分资料。",
+          "同种小鱼也是海鸟的食物。"
         ],
         "mapping": [
-          "秤台照 → 已上岸的目标鱼记录。",
-          "随船观察 → 可补充记录未上岸的捕获。",
-          "海鸟食物照片 → 目标鱼之外的生态联系。"
+          "报价 → 能比较购买同种鱼的费用。",
+          "海鸟照片 → 同种小鱼也是海鸟的食物。"
         ],
-        "boundary": "有一次误捕并不能估计发生频率，空白也不能作零。比较实际影响要看观察覆盖、对象和条件是否可比，并考虑能否取得放回后及生态关系的证据。",
-        "reflection": "两份海洋展档案的目标鱼重量一样，其中一份记有被意外捕到的非目标生物。另一份海上记录尚未交给展馆，你会怎样准确写图注？还要找哪些证据才可能比较？"
+        "boundary": "一次观察估不出兼捕频率，空白不能记成零。比较影响要看观察覆盖、对象和条件是否相近。",
+        "reflection": "如果两船都有记录，一条船只记过一趟，另一条记了一整年，能直接比总数吗？"
       },
       "referencesZh": [
         {
@@ -1290,43 +1351,46 @@
           "use": "支持渔业判断需要考虑物种相互作用、环境与栖息地、人类活动、多重压力及其取舍；本篇只借用这一更广视角说明为什么目标上岸量不足以代表全部影响，不把一次记录扩充写成完整生态系统模型，也不据此给出现实配额或唯一归因。"
         }
       ],
-      "title": "The Little Fish Never Reached the Quay",
-      "summary": "The two pictures at the quay look like much the same day. Then Joan finds a photograph of a fish that never came ashore.",
+      "title": "The Signature Line",
+      "summary": "The whole kitchen was waiting for a price. The chef and I were busy looking at a little fish we never buy.",
       "storyParagraphs": [
-        "The harbour exhibition had two photos of the weighing station side by side. A volunteer straightened a corner, and Joan found another picture underneath. The fish was barely as long as a hand. All she could see was its back in the water alongside the boat. Joan needed to finish both captions that day. Both boats had landed about the same weight of the same target fish. “Two very similar trips,” she’d written.",
-        "She checked the onboard records to find out where the little fish came from. An observer on the boat on the left had made a note of it. It came up with the fish the crew were after and was still able to swim when it was put back. The note ended there. Nobody had recorded whether it lived afterwards. For the boat on the right, the exhibition had only the weight of the target fish on the quay. It had no observations from the trip. The photos of the scales couldn’t tell her what had or hadn’t happened at sea.",
-        "On the next exhibition wall there was a close-up of a seabird with the same kind of small fish in its beak. Joan had meant to keep a narrow, even border around the two photos of the scales. The photographer was about to trim the cards. She asked him to move the two photos apart and leave space for the little fish in the middle. On the left she recorded the incidental catch, the return to the water and the unknown outcome. On the right she said the exhibition hadn’t received any onboard observations. Both cards would have to be cut again, and the old heading no longer fitted.",
-        "After opening, a child stood under the photo for a long time. His mum asked where he was going. He walked to the next wall, pointed to a flash of silver in the bird’s beak and said, “That’s the same kind of fish.”"
+        "I order the fish for our seaside restaurant. Every Friday the cooks plan next week’s meals and gather outside my office, pencils ready.",
+        "This Friday they were expecting good news. Two boats had come in with about the same weight of the same kind of fish. The new supplier’s quote was lower.",
+        "I laid my pen beside the contract. Just as I was about to call everyone in, a sheet of paper slid off my desk.",
+        "Notes from an observer on the new boat. Several other kinds of creatures had been caught by accident along with the fish we wanted. In a photo beside the notes was a little silver fish as long as my hand. Still swimming when released, the record said.",
+        "“So it swam home,” said a cook reading over my shoulder.",
+        "I wanted to know too. I turned the page over. Blank. I checked the records for our regular boat. I had the weigh slips from the dock. Not a word about any little fish.",
+        "“What’s the price?” The chef stood in front of me, pencil up.",
+        "I spread the observer’s notes across the contract. Easy enough to compare the quotes. How could I compare what else the boats caught with a record from just one of them?",
+        "“Use the old price for next week.” We kept our usual order for now. I wrote to both suppliers asking for records from the same month and any follow-up on animals released. I left the signature line blank.",
+        "After lunch I was dusting the photograph of a seabird on the dining room wall. The chef pointed his pencil at a bit of silver showing in its beak, then read the name of the fish in the caption.",
+        "“Same kind of fish as in that picture this morning?” I asked.",
+        "He looked at me. “We never order it. He does.”"
       ],
       "overall": "The two pictures at the quay look like much the same day. Then Joan finds a photograph of a fish that never came ashore.",
       "conceptName": "Bycatch and ecosystem-based fisheries",
       "explanationParagraphs": [
-        "Bycatch includes animals caught incidentally when crews are fishing for something else. Weighing the fish brought ashore captures only part of what happened. Even animals that enter the water alive can be injured or die later. An ecosystem view also asks how those animals fit into food webs, habitats and human uses. Two boat records can raise those questions without supplying a ranking."
+        "Bycatch can include animals unintentionally caught while fishing for something else. Swimming away at release leaves later survival uncertain. An ecosystem approach also asks which animals depend on these creatures for food."
       ],
       "module": {
-        "intro": "A weight at the quay tells only part of the story.",
-        "diagramTitle": "What the weighing station can’t show",
+        "intro": "What can equal landed weights leave out?",
+        "diagramTitle": "Three clues in a restaurant",
         "diagramSteps": [
-          "Check the scope of the landing records",
-          "Add the evidence from the trip",
-          "Record what remains unknown",
-          "Look for a wider role",
-          "Keep the conclusion within the evidence"
+          "Quote",
+          "Observer notes",
+          "Bird photograph"
         ],
         "diagramStepNotes": [
-          "The boats brought back similar weights of the same target species.",
-          "An observer recorded one small non-target fish caught and returned to the water.",
-          "The fish could swim when returned, but nobody recorded its later fate. The other trip has no onboard data in the exhibition.",
-          "The next panel shows a seabird eating the same kind of small fish.",
-          "Record the incident and the gaps. The two records cannot establish a ranking of overall effects."
+          "Compare prices for the fish on the menu.",
+          "One boat has records of accidental catch and release. Equivalent records are missing for the other.",
+          "That kind of fish also feeds seabirds."
         ],
         "mapping": [
-          "Photos at the quay → Records of target fish landed.",
-          "Onboard observations → Evidence about catch that may never reach the dock.",
-          "Seabird photo → A food-web link beyond the target species."
+          "Quote → Compare prices for the fish on the menu.",
+          "Bird photograph → That kind of fish also feeds seabirds."
         ],
-        "boundary": "One observation cannot establish an overall rate, and an empty log cannot be treated as zero. Comparisons need comparable observation coverage, species and conditions, plus evidence about what happens after release and how ecological links may be affected.",
-        "reflection": "Two fishing records show the same weight of target fish. One lists an animal that was caught incidentally. For the other, the museum hasn’t received any onboard notes. What can the captions say now, and what evidence would be needed to compare the trips?"
+        "boundary": "One sighting cannot establish a rate. Missing data cannot count as zero. Comparisons need similar coverage, subjects and conditions.",
+        "reflection": "If one boat had records for a single trip and the other for a whole year, could you compare raw totals?"
       },
       "references": [
         {
@@ -1372,43 +1436,48 @@
       "fieldTitle": "Fisheries",
       "fieldTitleZh": "渔业",
       "mode": "concept-fable",
-      "titleZh": "最后一班谁来等",
-      "summaryZh": "登记窗口要关了，最后一批船还没回。新办法该让谁留下，渔业站要和两个组织一起定。",
+      "titleZh": "你到家没有",
+      "summaryZh": "我跟弟弟在同一个渔港上班。他连续三天没赶上我的那扇窗户。",
       "storyParagraphsZh": [
-        "“这格写零，还是空着？”林悦拿着渔港的回港登记本，码头管理员都在收外套了。半小时后还有几条船回来。有人昨天也没赶上登记，下船时只把没盖章的单子塞进衣袋。月底要把记下来的上岸量整理出来，少一张单就不知道那条船带了多少回来。",
-        "地方渔业站要试行新的登记办法。早回港的渔船组想把人员都放在白天忙的两小时，常晚回的那组希望晚一些还能当面递交。林悦把两组回岸的时段分别写在两块纸板上，递给来开会的人圈。“这回定下来，要你们一起签。”试点说明写得很清楚。只限这个月的登记点和开放时段，由渔业站和两组的代表共同定。",
-        "没人愿意把早班撤掉。他们把两块纸板并在一起，留下白天本来就排队的时段，在几个常有晚船回来的日子加一段晚班，登记点还设在上岸用的那扇门边。两组代表和渔业站的人都同意并签了字。两边都要找人留下轮值，渔业站负责发出新安排、派人值守并整理记录。月底三方还得再坐一次，把回岸名单和交到的单子对起来，看看哪些时段仍有人没交上，再共同决定要不要换。",
-        "晚班第一天，年轻船员走到原来总是关着门的窗口，把上岸单从衣袋里拿出来。这回林悦还在。她让他把单子边角摊平，盖完章才问：“你明天也差不多这个点？”"
+        "上个月底，弟弟从船上下来时，我刚把登记窗口关上。他隔着玻璃，把折成小方块的单子朝我晃了晃，又塞回上衣口袋。",
+        "等我追到码头，他已经骑车走了。",
+        "登记本上对应的那格还空着。“写个零？”新来的同事问。",
+        "“哪知道呢。”我说，“他今天带了多少鱼回来，全在他口袋里。”",
+        "那张单子，等到第二天他专程跑来补交，我才填上。",
+        "那几天，渔业站正好请人来商量下个月的登记试点。早回来的那组船不愿把白天的班往后挪。那两小时人最多，常常队伍一直排到门外。弟弟他们那组希望晚饭以后还能交单。",
+        "我把两组回港时间摊在桌上。站长拿着笔，迟迟没签。",
+        "“怎么，您也不答应？”",
+        "“等着你们俩哪。”站长指指两组船员的代表。按试点约定，下个月在哪儿收单、什么时候开窗，得三方一起定。",
+        "最后，窗口留在上岸那扇门边。白天最忙的班照旧，常有晚船的几个晚上加班。两组都排人来帮忙，站里发通知、派人值班、整理单子。两位代表和站长点了头，一起在新表上签了字，约好月底再拿回港名单挨个儿对单子，看要不要改。",
+        "晚班头一天，弟弟发来一句：“你到家没有？”",
+        "我开了灯，把窗口的小玻璃往上一推。",
+        "他站在窗口外面笑，把今天的单子从上衣口袋里掏出来，递到我手心里。纸又折了好几道。我把边角抹平，往上一盖章。",
+        "“还以为今晚又得揣回家。”"
       ],
       "overallZh": "登记窗口要关了，最后一批船还没回。新办法该让谁留下，渔业站要和两个组织一起定。",
       "conceptNameZh": "渔业共同管理",
       "explanationParagraphsZh": [
-        "渔业共同管理让主管部门和资源使用者在约定范围里共同决定，也共同承担实施和复核的事。这个试点只共同定当月登记点与时段。三方要同意安排，再把岗位、发布和核对记录分给能办的人。月底还由原来的三方一起看数据、讨论是否改动。"
+        "渔业共同管理让主管部门和资源使用者在约定范围内分享决定权，分担实施和复核工作。试点把当月登记点与时段交给三方一起定。"
       ],
       "moduleZh": {
-        "intro": "先看哪些决定真是一起作的，再看作完以后谁负责。",
-        "diagramTitle": "从共同定轮值到一起复查",
+        "intro": "谁能在晚班表上签字，月底谁来改？",
+        "diagramTitle": "回港单的三个时刻",
         "diagramSteps": [
-          "明确可共同决定的范围",
-          "拿出各组实际碰到的问题",
-          "三方定下试行办法",
-          "分好实施工作",
-          "回来共看结果"
+          "商量",
+          "执行",
+          "复核"
         ],
         "diagramStepNotes": [
-          "这一月的试点只涉及渔获上岸登记的点位和时间。",
-          "早回有排队，晚回时窗口已经关上。",
-          "保留早班，在常有晚归船的几个日子加一段晚班，一起签字。",
-          "两方组织帮忙轮值，渔业站公布、安排值班并整理记录。",
-          "把回岸名单与收到的单子对上，三方共同决定是否调整。"
+          "渔业站、早班组和晚班组代表一起看回港时段，同意后签字。",
+          "船员分组轮值，站里发布安排、值班、整理登记。",
+          "月底三方把回港名单和登记单对起来，再决定是否调整。"
         ],
         "mapping": [
-          "三方签字 → 有限范围内共同决定，不止征询意见。",
-          "轮值、发布和记录 → 分别承担试行的职责。",
-          "回岸名单与上岸单 → 复核缺报需要的不同记录。"
+          "商量 → 渔业站、早班组和晚班组代表一起看回港时段，同意后签字。",
+          "复核 → 月底三方把回港名单和登记单对起来，再决定是否调整。"
         ],
-        "boundary": "各地的代表范围、正式权限、执行职责和不一致时的处理方式都可能不同。这里讲的是一个经约定的登记试点，收上一张单只能说明当晚有一人办成，不能证明整体缺报已经解决。",
-        "reflection": "湖边试点请渔民帮忙记录巡查，但何时复核和怎样用记录都由办公室自行决定。如果希望让使用者一起决定其中一件事，应明确哪些范围、职责和复核依据？"
+        "boundary": "只收到一张单，无法断定缺报问题已经解决。共同决定的范围和具体职责因地而异。",
+        "reflection": "若晚班只由一组船员帮着收单，能证明他们有权决定时段吗？"
       },
       "referencesZh": [
         {
@@ -1424,43 +1493,48 @@
           "use": "支持共同管理中的角色、数据收集与解释、决策实施和评估职责需要相互匹配，并支持不同伙伴和问题尺度下的分享安排并非固定比例；本篇只展示一个授权边界决定，明确协助采数本身不等于获得完整管理权。"
         }
       ],
-      "title": "Who Will Wait for the Last Boats?",
-      "summary": "The reporting desk is about to close and the last boats are still out. The fisheries office and two groups have to agree who will keep it open.",
+      "title": "Home Yet?",
+      "summary": "My brother and I work in the same fishing harbor. Three days in a row he missed my window.",
       "storyParagraphs": [
-        "“Do I put zero here or leave it blank?” Elise was holding the harbour log. The quay attendants were already putting their coats on. There were boats due back in half an hour. One crew had missed the desk the day before too. They’d tucked the unstamped form into a jacket pocket and gone home. When it came time to tally the month’s landings, a missing form meant they wouldn’t know how much that boat had brought back.",
-        "The local fisheries office wanted to try a new reporting arrangement. Boats that got back early wanted both attendants at the desk for the busiest two hours in the afternoon. The group that often came in late wanted a chance to hand in their forms too. Elise marked both groups’ return times on pieces of card and passed them around the meeting. “You’ll both have to sign before we go ahead.” The trial agreement was clear. For this month, the office and the two groups’ representatives would decide the reporting point and hours together.",
-        "Nobody wanted to lose the early shift. They laid the two cards side by side. They kept the busy afternoon hours, added a later period on days more boats arrived late and kept the desk by the door the crews used when they came ashore. Both representatives and the office agreed and signed. Each group would find people to help with the shifts. The office would announce the hours, staff the desk and keep the records together. At the end of the month all three parties would check the list of returning boats against the forms that had come in, then jointly decide whether to change the hours again.",
-        "On the first late shift a young crew member came up to the window that was usually closed by then. He pulled the landing form out of his pocket. This time Elise was still there. She asked him to flatten the corners, stamped the form and said, “About the same time tomorrow?”"
+        "At the end of last month my brother came off his boat just as I closed the registration window. He waved a form folded into a tiny square at me through the glass and slipped it back into his jacket.",
+        "By the time I reached the dock he’d cycled away.",
+        "His space in the register was still empty. “Put a zero?” asked my new colleague.",
+        "“How would I know? The weight of his catch is in his pocket.”",
+        "I filled it in the next day, after he made a special trip back with the form.",
+        "That week the fisheries office was meeting with the crews to plan a trial for the coming month. The early boats wanted to keep the daytime shift. A line formed out the door those two hours. My brother’s group wanted to hand in their forms after supper too.",
+        "I laid both groups’ arrival times on the table. The head of the office sat holding his pen.",
+        "“You don’t like it either?”",
+        "“I’m waiting for you two.” He nodded at the two crew representatives. The trial agreement said the location and hours for the month were for all three to decide together.",
+        "The window stayed by the landing gate. We kept the busy hours and added a later shift on days when boats often came in late. Both groups put people on the rota. The office would post the hours, staff the window and file the forms. Both representatives and the head of the office agreed and signed the new schedule. At month’s end they’d match the forms against the arrivals together and decide what to change.",
+        "First late shift, a message from my brother. “Home yet?”",
+        "I switched on the light and pushed up the little pane.",
+        "There he was grinning at me. He pulled today’s form out of his jacket and put it in my hand. Folded half a dozen times again. I smoothed the corners and stamped it.",
+        "“Thought I’d have to take it home again.”"
       ],
       "overall": "The reporting desk is about to close and the last boats are still out. The fisheries office and two groups have to agree who will keep it open.",
       "conceptName": "Fisheries co-management",
       "explanationParagraphs": [
-        "Fisheries co-management shares decisions and responsibilities between public authorities and resource users within an agreed scope. Here the trial shares the choice of reporting hours and location for one month. The partners also divide the work of running the trial and meet again to judge whether the arrangement should change."
+        "Fisheries co-management shares agreed decisions between public authorities and resource users, with roles in implementation and review. Here the three parties decide the registration location and hours for one month."
       ],
       "module": {
-        "intro": "Ask which decision the partners actually share and who will do the work afterwards.",
-        "diagramTitle": "Agreeing on the reporting shift and checking the result",
+        "intro": "Who signs the schedule and who can change it?",
+        "diagramTitle": "Three moments in the life of a form",
         "diagramSteps": [
-          "Set the scope of the shared decision",
-          "Bring the groups’ needs to the table",
-          "Agree and sign",
-          "Divide the work",
-          "Review the outcome together"
+          "Agree",
+          "Carry out",
+          "Review"
         ],
         "diagramStepNotes": [
-          "The one-month trial covers only the landing-report desk and hours.",
-          "Early arrivals have queues. Later arrivals find the desk closed.",
-          "Keep the earlier desk hours and add a later period on some days. All three parties sign.",
-          "The groups help with shifts. The office announces the plan, staffs the desk and compiles the records.",
-          "Match returning boats to their forms, then decide jointly whether anything needs to change."
+          "The office and both crew groups compare arrivals. All three representatives sign.",
+          "Crews share shifts. The office posts the schedule, staffs the window and files forms.",
+          "At month’s end all three compare arrivals with submissions and reconsider the schedule."
         ],
         "mapping": [
-          "Three signatures → Shared authority over a specific decision.",
-          "Staffing, publication and records → Separate responsibilities within the joint trial.",
-          "Returning boats and forms received → Two records needed to identify missed reports."
+          "Agree → The office and both crew groups compare arrivals. All three representatives sign.",
+          "Review → At month’s end all three compare arrivals with submissions and reconsider the schedule."
         ],
-        "boundary": "Who is represented, who has authority and how disagreements are handled differ across fisheries. This example covers a reporting trial. One form received after hours shows that one crew could use it, and the month-end comparison is still needed.",
-        "reflection": "A lakeside trial asks fishers to help record observations, but the office sets the review and decides how to use the notes. If the parties wanted to share one of those decisions, what scope, responsibilities and evidence would they need to agree on?"
+        "boundary": "One accepted form cannot prove missing reports are resolved. Powers and duties differ across arrangements.",
+        "reflection": "If a crew group helps collect forms, does that alone give it authority to set the hours?"
       },
       "references": [
         {
@@ -1500,43 +1574,44 @@
       "fieldTitle": "Veterinary",
       "fieldTitleZh": "兽医学",
       "mode": "concept-fable",
-      "titleZh": "池塘边那条路",
-      "summaryZh": "长椅放在围栏边，孩子看得到羊，大人也能歇一歇。顺路走一遍，顾遥发现还要给别的东西留地方。",
+      "titleZh": "小羊也想静一静",
+      "summaryZh": "我在地图上给外婆画了颗星。等弟弟拍了两下手，我就想把星擦掉了。",
       "storyParagraphsZh": [
-        "“座位能不能摆这儿？”贝姨把童车停在山羊围栏旁的转角。她答应和顾遥一起走一遍社区农场的开放日路线。孩子已经问了两遍能不能下来自己走。顾遥在图上给长椅标了个位置。孩子要看羊，贝姨就能在这里坐一会儿。",
-        "照护员正在篱笆另一边。两只羊从他身边走过，钻进棚后的小院。“我们平常让那一头清静一点，羊想躲开的时候有地方去。”顾遥图上的队伍正排在进小院那截路旁边。她把长椅的记号往前挪，先画到了池塘边。",
-        "阵雨过后，园地维护员带他们过去看。贝姨把童车停在拐角。积水横在小路上，想绕开只能踩那截干些的塘岸。维护员指了指裸土里刚冒出来的几棵苗。他正想让这段塘岸重新长出一层草和野花。绕水去长椅的人，脚下正是那些嫩苗。",
-        "大家又回去看路线图。贝姨沿着图比划了一下，正门进院那条路是干的，椅子可以摆到那里。大家来坐就不用经过湿的塘岸，也不用在山羊的小院旁排队。院门比较窄，顾遥把每组人数减了些，又把池塘边那一段从当天路线里去掉。到长椅得多走几步。",
-        "开门以后，贝姨帮着给人指去院里的门。孩子自己一路走到椅子边，隔着篱笆看见有只羊转过角，钻到棚后不见了。"
+        "农场开放日之前，外婆答应推着弟弟，陪我去试走一趟。我替她选的长椅位置，就在山羊围栏外面。她能歇脚，弟弟能看羊。我在地图上画了一颗大大的星。",
+        "照护员说：“要不要等羊走过来，再画一回？”",
+        "两只小羊从草棚底下钻出来，沿着篱笆走到转角，拐进棚后的小院，再也没出来。",
+        "“它们想清静，就往那儿躲。”照护员说。",
+        "我把画给外婆的地图和照护员的小本子并排摆好。长椅旁就是看羊的队伍，一排队，正好堵在转角。刚才弟弟一看见羊，就在我旁边啪啪拍了两下手。",
+        "把星挪到池塘边，怎么样？",
+        "一场雨停了，我们推着车去看。水正横在小路中间。外婆要绕到岸边那段干地上去，园丁蹲下身叫我们瞧。车轮跟前，一棵细细的小苗才露出两片叶子。园丁等着这些草和野花把光秃秃的塘岸盖起来。",
+        "外婆、照护员、园丁都凑到我的图跟前。正门到前院那条路是干的，长椅能搁在院里。我们把队伍也挪进来，开放日先不走塘边。“多走几步我没问题。”外婆说，“可那个门那么窄，推着车怎么排队？”我们又把每组的人数减了几个。",
+        "开门那天，外婆跟着头一小组，推着车顺顺当当过了门。坐到长椅上，隔着草地还看得见那个转角。弟弟指着篱笆后面叫：“羊呢？”",
+        "有只羊的尾巴在转角一闪，就不见了。弟弟把两只小手合在一起，这一回，他轻轻地拍了一下。"
       ],
       "overallZh": "长椅放在围栏边，孩子看得到羊，大人也能歇一歇。顺路走一遍，顾遥发现还要给别的东西留地方。",
       "conceptNameZh": "同一健康",
       "explanationParagraphsZh": [
-        "同一健康（One Health）把人的健康、动物的健康与福利、植物和周围生态放在一起考虑。开放路线决定人在哪儿走、在哪儿停，也会改变山羊能不能安静地退开，以及池边新长的植物会不会被踩到。",
-        "贝姨带着童车走了一遍，照护员说明山羊怎么使用小院，园地维护员指出塘岸正在恢复。几个人一起看图，才找到干处的长椅位置，也看见了多走几步、减少每组人数的代价。"
+        "同一健康把人、动物、植物和周围生态的健康联系起来考虑。一次改路线，会改变人能不能休息、山羊能不能安静退开，也会影响塘岸植被恢复。"
       ],
       "moduleZh": {
-        "intro": "在同一张图上找出人的路线、羊能退到的地方和长着嫩苗的塘岸。",
-        "diagramTitle": "一张路线图上的三个需要",
+        "intro": "把几个人的地图和观察放在一起，能多看见什么？",
+        "diagramTitle": "三个长椅位置",
         "diagramSteps": [
-          "试走长椅旁的路线",
-          "看山羊怎么退开",
-          "雨后去池塘边看看",
-          "找一个同时顾到三边的位置"
+          "羊栏边",
+          "池塘边",
+          "前院"
         ],
         "diagramStepNotes": [
-          "想休息的家庭需要一条推童车也能走到长椅的路。",
-          "围栏边的队伍会挨着山羊退到安静小院的通道。",
-          "人要绕开横在路上的积水，就会踩到正在恢复的塘岸。",
-          "把长椅挪到院里，保留安静的角落和新长的植物，每组少接待一些人。"
+          "外婆能歇脚，排队的人却会靠近山羊退回小院的转角。",
+          "雨水拦路，绕行可能压到嫩苗。",
+          "干路避开塘岸和羊栏，外婆多走几步，每组少进几个人。"
         ],
         "mapping": [
-          "童车和长椅 → 访客如何走到能休息的地方。",
-          "山羊退到棚后 → 动物能否自行离开人多的区域。",
-          "绕开积水的脚印经过嫩苗 → 人的选择会影响塘岸恢复。"
+          "羊栏边 → 外婆能歇脚，排队的人却会靠近山羊退回小院的转角。",
+          "前院 → 干路避开塘岸和羊栏，外婆多走几步，每组少进几个人。"
         ],
-        "boundary": "这次试走说明路线会同时影响人、动物和植物。不同天气、人流或场地条件下，要请了解各方面情况的人重新看一遍。",
-        "reflection": "一个小公园想在草地旁加一条观鸟步道。附近有人散步，有动物在安静时来喝水，也有一块刚开始恢复的草地。画新路线前，你会和谁一起确认哪些情况？"
+        "boundary": "一次试走只说明当时的情况。天气、人流或场地变化后，各方还得一起复核。",
+        "reflection": "如果开门那天前院也积了水，应该请谁一起重看路线？"
       },
       "referencesZh": [
         {
@@ -1552,43 +1627,44 @@
           "use": "支持从系统层面共同预防健康风险，并把人的健康与动物、植物和环境条件联系起来，同时保留不同专业的职责与专长；本篇不把网页所述2022–2026计划期冒称为最新政策，也不据此提供现实审批、医疗、防疫或环境工程方案。"
         }
       ],
-      "title": "The Route by the Pond",
-      "summary": "A bench by the pen would let adults rest while their children watched the goats. Trying the route shows Lena what else needs room.",
+      "title": "Goats Need a Quiet Corner Too",
+      "summary": "I drew Grandma a star on the map. Two claps from my little brother and I was ready to rub it out.",
       "storyParagraphs": [
-        "“Could we put the seat here?” Bea parked the pushchair at the corner by the goat pen. She’d agreed to try out the community farm’s open-day route with Lena. Her little boy had already asked twice to get out and walk. Lena marked the place for a bench on the map. Bea could sit there while he had a look at the goats.",
-        "The goat keeper was on the other side of the fence. Two goats walked past him and slipped into the little yard behind the shed. “We keep that end quiet so they can get away when they want,” he said. The queue on Lena’s map was right beside the way into that yard. She pencilled the bench farther along, near the pond.",
-        "The gardener took them to see that part after a shower. Bea stopped the pushchair at the bend. There was a puddle across the path, and the dry bit went around it over the bank. The gardener pointed out the shoots pushing through the bare soil. He was trying to get that stretch of the bank to grow back. People skirting the puddle would step right across the shoots to get to Lena’s bench.",
-        "Back at the map, Bea traced the dry path from the main door into the courtyard. The bench could go there. Families could reach it without passing the wet bank or waiting beside the goats’ quiet yard. The courtyard gate was narrower, so Lena booked fewer families at a time and took the pond stretch off that day’s route. The route to the bench would be longer.",
-        "When they opened, Bea helped point out the courtyard gate. Her boy walked all the way to the bench. Through the fence, he watched a goat turn the corner towards the shed and disappear."
+        "Grandma agreed to try out my route for the farm open day with my little brother in his stroller. I’d picked a spot for a bench right outside the goat pen. She could rest. He could watch the goats. One great big star.",
+        "The keeper said, “Want to see where the goats go before you finish that map?”",
+        "Two little goats came out from under the shed roof, followed the fence around a corner and disappeared into a yard behind the shed.",
+        "“That’s where they go for some peace,” the keeper told us.",
+        "I laid Grandma’s map beside the keeper’s notebook. Visitors would line up beside the bench to see the goats, right by that corner. Just now, the minute my brother saw the goats, he’d clapped his hands twice beside me.",
+        "What if I moved the star to the pond?",
+        "A shower ended and we wheeled over. Water lay right across the path. Grandma was about to steer onto the dry bank when the gardener knelt and called us over. Two tiny leaves had opened right in front of the wheel. The gardener was counting on grasses and wildflowers to cover the bare bank.",
+        "Grandma, the keeper and the gardener leaned over my map. The path from the main gate to the front yard was dry. The bench could go there. We could bring the line inside and skip the pond on opening day. “I can walk a little farther,” Grandma said. “But how will we get a line of strollers through that narrow gate?” We made each group a little smaller.",
+        "On opening day Grandma wheeled through the gate with the first small group, no trouble. We could still see the corner across the grass from the bench. My brother called, “Goats?”",
+        "A tail flicked around the corner and vanished. My brother put his little hands together. One very quiet clap."
       ],
       "overall": "A bench by the pen would let adults rest while their children watched the goats. Trying the route shows Lena what else needs room.",
       "conceptName": "One Health",
       "explanationParagraphs": [
-        "One Health considers the health and welfare of people, animals, plants and the environments they share. A visitor route changes where people walk and rest. It can also change the quiet space the goats can use and whether new plants are stepped on at the pond.",
-        "Bea tries the route with a pushchair, the keeper explains how the goats use the yard, and the gardener points out a bank that is growing back. Looking at the same map helps them find a dry approach to the bench and see the cost of the new route. It is longer and can take fewer families at a time."
+        "One Health considers connections among people, animals, plants and the surrounding ecosystem. Changing a route affects visitors’ rest, goats’ access to quiet and recovery of plants along the bank."
       ],
       "module": {
-        "intro": "Use one map to follow the visitors, the goats’ route into their quiet yard and the new shoots at the pond.",
-        "diagramTitle": "Three needs on one visitor route",
+        "intro": "What do the different maps and observations reveal together?",
+        "diagramTitle": "Three places to sit",
         "diagramSteps": [
-          "Try the approach to the bench",
-          "See where the goats can retreat",
-          "Look at the pond path after rain",
-          "Find a route that accounts for all three"
+          "Goat pen",
+          "Pond",
+          "Front yard"
         ],
         "diagramStepNotes": [
-          "Families need a place to sit that they can reach with a pushchair.",
-          "The proposed queue sits beside the goats’ way into the quiet yard.",
-          "Going round the puddle would take people across shoots growing on the bank.",
-          "The courtyard keeps waiting visitors away from both the bank and the quiet yard. The group has to be smaller."
+          "Grandma could rest. The line would gather by the goats’ retreat.",
+          "Visitors avoiding a puddle could crush new plants.",
+          "A dry path avoids both spots. Grandma walks farther and groups shrink."
         ],
         "mapping": [
-          "Pushchair and bench → How visitors reach somewhere to rest.",
-          "Goats heading behind the shed → Animals’ opportunity to move away from crowds.",
-          "Shoots on the detour around the puddle → How a visitor route can affect a recovering bank."
+          "Goat pen → Grandma could rest. The line would gather by the goats’ retreat.",
+          "Front yard → A dry path avoids both spots. Grandma walks farther and groups shrink."
         ],
-        "boundary": "The walk-through shows how choices at this site can affect visitors, animals and plants together. Different weather, crowds or site conditions can call for a fresh look from the people who understand them.",
-        "reflection": "A small park wants to add a birdwatching path. People walk nearby, animals use a quiet watering spot and a patch of grass is growing back. Who would you talk to and what would you check before drawing the route?"
+        "boundary": "One trial walk covers particular conditions. Weather, crowds or site changes call for another look together.",
+        "reflection": "If the front yard flooded on opening day, who could help reconsider the route?"
       },
       "references": [
         {
@@ -1628,42 +1704,45 @@
       "fieldTitle": "Veterinary",
       "fieldTitleZh": "兽医学",
       "mode": "mechanism-explainer",
-      "titleZh": "红片停在哪儿",
-      "summaryZh": "两块演示板都是八张蓝卡、两张白卡。小林拿着红片，想看看两块板上是不是都能走到同一个地方。",
+      "titleZh": "那张白的归我",
+      "summaryZh": "姐姐说我赢了。我低头去看自己的兔子，咦，连爪子尖儿都没变蓝。",
       "storyParagraphsZh": [
-        "“我都数了两遍，一样多。”小林把兽医学院开放日的两块演示板推到桌边。每块板上都是八张蓝色动物卡、两张白色动物卡。季岚给了他一枚红片。“你猜红片在两块板上都能走到另一张白卡吗？”",
-        "季岚先在两块板子的一张白卡上各放了一个红色标记，那是游戏里假想感染开始的地方。蓝卡代表有免疫的动物。在这个游戏里，它们自己不会被感染，红片也不能从它们那里再传下去。两张卡之间的线代表接触。红片只能沿画出来的线走，遇到蓝卡就停。",
-        "小林在第一块板上找到了一条直连两张白卡的线，就把手里的红片推过去。换到第二块板，他从起点出发，碰到了一张蓝卡。他再试试沿着板边走的那条，也碰上了蓝卡。去另一张白卡的几条岔路他都看过了，怎么走都得先遇上蓝卡。",
-        "姐姐过来看他怎么停下了。小林朝板的那头一指：“你看，那张还是白的。”那张卡还是有可能被感染，只是这一轮没有一条能让红片过去的路。他把两块板都推给姐姐，两个起点的红色标记还留在原处。"
+        "兽医学院开放日，姐姐拉我玩了个游戏。桌上两块板，一块给我，一块给她。每块上面十只纸做的小动物，八只蓝的，两只白的。",
+        "“我保这一只。”我把指头摁在离我最近的白兔身上。姐姐也挑了她板上同一个位置的白兔。",
+        "两块板上，另一张白卡都画着个红点。就当是那只小动物先感染了。我拿起一枚小红片。从红点出发，姐姐的兔子会碰上它吗？",
+        "有线相连的动物才有接触。红片只能顺着线走。规则写着，蓝色的动物有免疫力，红片一碰见蓝卡就得停。白卡上的动物都有可能被感染。",
+        "我一眼望见一条线，直通姐姐的白兔。哧溜，红片滑到兔子身上。轮到她了。",
+        "她把红片拿回去，才顺着我的板子滑了一小截，就撞上蓝卡。退回来，换一条，还是蓝卡。我帮她把边角上那条绕来绕去的线也找出来了。又是蓝的。",
+        "姐姐把红片摊给我：“你赢了。”",
+        "“那我的白兔现在也算蓝的了吗？”",
+        "她让我自己看看。白耳朵，白尾巴，连爪子尖儿都是白的。只要红片过得来，它照旧会被传上。可这块板上，去它那儿的每一条路，都有蓝卡挡着。",
+        "我把红片放回桌子中间，两块板一转，推到刚来的小朋友面前。",
+        "“这回，你要哪只白兔？”"
       ],
       "overallZh": "两块演示板都是八张蓝卡、两张白卡。小林拿着红片，想看看两块板上是不是都能走到同一个地方。",
       "conceptNameZh": "群体免疫",
       "explanationParagraphsZh": [
-        "群体免疫能给仍然易感的个体带来间接保护。游戏设定蓝卡在这轮完全阻断传播，白卡起初仍易感。两块板上的比例相同，红色起点也都放在一张原先易感的白卡上。差别是接触线怎样连。第一块板可以直接到另一张白卡，第二块板的每条路线都先碰到蓝卡。",
-        "第二块板那张没被红片碰到的白卡仍是易感的。它从周围阻断的路线得到了间接保护。现实中的接触比图上更多样，受到保护的程度也会变。"
+        "群体免疫能给仍然易感的个体带来间接保护。两块板上都有八张蓝卡，接触关系却不同。红片没碰到的白兔依然易感，得到保护的原因在周围的连接。"
       ],
       "moduleZh": {
-        "intro": "数过蓝卡之后，把两张白卡之间画出的线也看一遍。",
-        "diagramTitle": "为什么一样多的蓝卡会有不同的结果",
+        "intro": "蓝卡一样多，两只白兔的遭遇为什么不同？",
+        "diagramTitle": "两块游戏板",
         "diagramSteps": [
-          "在两块板上找相同数量的蓝卡和白卡",
-          "各在同样的起点放上红色标记",
-          "沿第一块板的线走到另一张白卡",
-          "在第二块板的蓝卡前停下"
+          "起点",
+          "第一块",
+          "第二块"
         ],
         "diagramStepNotes": [
-          "两块板各有十张卡，八张在这轮游戏里完全阻断传播。",
-          "每块板有一张原先易感的白卡成为假想感染起点，另一张仍易感。",
-          "两个白点直接相连，红片可以走到另一头。",
-          "从起点去另一张白卡的画出路线都会先碰到蓝卡，那张白卡仍易感。"
+          "每块板都有十张卡。红点标在一张白卡上。",
+          "两张白卡直接相连，红片到达白兔。",
+          "每条可走的路上都有蓝卡，红片被挡住。"
         ],
         "mapping": [
-          "蓝卡 → 本轮能阻断传播的假设免疫。",
-          "连线 → 游戏中考虑的接触。",
-          "另一张白卡未被红片到达 → 路线受阻带来的间接保护。"
+          "起点 → 每块板都有十张卡。红点标在一张白卡上。",
+          "第二块 → 每条可走的路上都有蓝卡，红片被挡住。"
         ],
-        "boundary": "游戏只看画出的线路，蓝卡按规则全程阻断传播。现实中，免疫对传播的作用和接触方式各不相同，图上的八成是例子里的数字。",
-        "reflection": "另一个棋盘游戏里，两组蓝卡和白卡一样多。甲组两张白卡之间没有直线，中间只有蓝卡。乙组两张白卡紧挨着并有线相连。按本篇规则，为什么接触不同会改变另一张白卡有机会被红片碰到？"
+        "boundary": "游戏规定蓝卡完全阻断传播。现实中免疫作用和接触方式各异，八成只是图里的例子。",
+        "reflection": "白兔这轮没碰到红片，能说明它自己获得了免疫力吗？"
       },
       "referencesZh": [
         {
@@ -1673,42 +1752,45 @@
           "use": "支持接种覆盖与有效群体免疫的区分，以及不同疫苗对感染、症状、传播和病原排出的作用可能不同。免疫需求还与流行病学和易感动物分布有关；本篇借用一般概念，不把80%当真实阈值或提供具体兽医处置建议。"
         }
       ],
-      "title": "Where the Red Counter Stops",
-      "summary": "The demonstration boards each have eight blue cards and two white ones. Sam wants to know whether the red counter can get to the other white card on both boards.",
+      "title": "I’ll Take That White One",
+      "summary": "My sister said I’d won. I looked at my rabbit. Not a speck of blue, even on the tips of its toes.",
       "storyParagraphs": [
-        "“I counted those twice. They’re the same.” Sam held both of the vet school’s demonstration boards against the edge of the table. On each board he’d counted eight blue animal cards and two white ones. Ruth gave him a red counter. “Do you think it’ll reach the other white card on both boards?”",
-        "Ruth left a red marker on one of the white cards on each board. That marked the animal where the pretend infection started. In this game the blue cards stood for animals whose immunity prevented the pretend infection from reaching them or passing through them. A line between two cards was a contact. The rules let red move along the drawn lines to any white card it could reach without crossing blue.",
-        "Sam found the line straight from the first white card to the other, and moved his counter along it. He started again on the second board. A blue card was in the way. He tried the line that went round the edge of the board and met another blue card. He checked each branch to the far white card. They all met a blue card first.",
-        "His sister came to see why he’d stopped. He pointed across the table. “That one’s still white.” It could still get the pretend infection, and in this round there was no path for red to get there. He slid both boards over to his sister but left the two starting markers in place."
+        "At the vet school open house my sister talked me into a game. Two boards, one each. Ten paper animals on each board. Eight blue, two white.",
+        "“I’ll look after this one.” I put my finger on the white rabbit closest to me. My sister chose the rabbit in the same spot on her board.",
+        "The other white card on each board had a red dot. That animal was where an imaginary infection started. I picked up a red counter. Starting at the dot, could it reach my sister’s rabbit?",
+        "A line between animals meant they had contact. Red could only follow the lines. In this game the blue animals were immune. Hit a blue card and red had to stop. Every white animal could catch the infection.",
+        "I spotted a line straight to my sister’s white rabbit. Whoosh. Right onto the rabbit. Her turn.",
+        "She took the counter. She’d barely started along a line on my board when she hit blue. Back to the start, another line, another blue. I even helped her find the twisty line around the edge. Blue again.",
+        "She handed me the counter. “You win.”",
+        "“Does that make my white rabbit blue now?”",
+        "She told me to look. White ears, white tail, white right down to the toes. If red could reach it, the rabbit could still catch the infection. But on this board every road to it had a blue card in the way.",
+        "I set the counter in the middle of the table, turned the boards around and slid them over to a kid who’d just arrived.",
+        "“Which white rabbit do you want?”"
       ],
       "overall": "The demonstration boards each have eight blue cards and two white ones. Sam wants to know whether the red counter can get to the other white card on both boards.",
       "conceptName": "Herd immunity",
       "explanationParagraphs": [
-        "Herd immunity can provide indirect protection for individuals who are still susceptible. The blue cards in the game completely block spread for that round, and the white cards start out susceptible. Each board has the same proportion of blue cards and a pretend infection starts on one previously susceptible card. A direct line reaches the other white card on the first board. On the second board, every drawn route to it meets a blue card first.",
-        "The other white card on the second board is still susceptible. It benefits from the routes being blocked around it. Actual contacts are more varied than the drawing, and the degree of protection can vary too."
+        "Herd immunity can give indirect protection to individuals who remain susceptible. The boards have the same number of blue cards but different contacts. The white rabbit that avoids red is still susceptible. Its protection comes from the connections around it."
       ],
       "module": {
-        "intro": "Count the blue cards, then follow the lines between the white ones.",
-        "diagramTitle": "The same number of blue cards, with different routes",
+        "intro": "Same blue count, different outcomes for the rabbits. Why?",
+        "diagramTitle": "Two game boards",
         "diagramSteps": [
-          "Count the cards on each board",
-          "Mark one starting white card on each",
-          "Follow the direct line on the first board",
-          "Stop at the blue cards on the second board"
+          "Start",
+          "First board",
+          "Second board"
         ],
         "diagramStepNotes": [
-          "Each board has ten cards, eight that block spread completely under the game’s rules.",
-          "One previously susceptible card becomes the pretend starting case and the other white card remains susceptible.",
-          "A line joins the two white cards directly and the red counter reaches the other end.",
-          "Every drawn route to the other white card meets a blue card first. The white card remains susceptible."
+          "Each board has ten cards. A red dot marks one white card.",
+          "The two white cards connect directly. Red reaches the rabbit.",
+          "Every possible path meets a blue card, so red stops."
         ],
         "mapping": [
-          "Blue card → Assumed immunity that blocks spread for this round.",
-          "Drawn line → A contact the game considers.",
-          "White card the counter cannot reach → Indirect protection from the blocked routes."
+          "Start → Each board has ten cards. A red dot marks one white card.",
+          "Second board → Every possible path meets a blue card, so red stops."
         ],
-        "boundary": "The blue cards block spread throughout the game, and the drawing shows all the contacts the game uses. The degree to which immunity blocks spread and the contacts that occur vary in real groups. Eight out of ten is the proportion in this example.",
-        "reflection": "Two more boards have the same number of blue and white cards. One has the white cards linked through a blue card, and the other has a line directly between them. Under the game’s rules, why do these arrangements give the other white card different chances of being reached?"
+        "boundary": "The game makes blue cards completely block transmission. Actual immunity and contacts vary. Eight out of ten is an example, not a threshold.",
+        "reflection": "If the white rabbit never meets red this round, does it have immunity of its own?"
       },
       "references": [
         {
@@ -1743,42 +1825,45 @@
       "fieldTitle": "Veterinary",
       "fieldTitleZh": "兽医学",
       "mode": "concept-fable",
-      "titleZh": "两场探访之间",
-      "summaryZh": "兔舍周六要重新开放。有一个空格就在两场探访之间，孩子想把名字填进去。",
+      "titleZh": "谁的名字也没写",
+      "summaryZh": "我手里的铅笔，差点儿跟一个小男孩的铅笔碰了头。",
       "storyParagraphsZh": [
-        "“这个空格能写我的名字吗？”小男孩指着收容中心门口的探访表。苏岑答应他，周六就可以再来看看兔舍了。他记得那只灰耳朵的兔子。它这会儿就坐在浅浅的水碟旁边。表上那个空格是苏岑特意留下的。",
-        "这一周前几天，照护员小琴分几次去看过兔舍。饲料、饮水都照常，有能遮住身子的休息处，上次健康检查的记录也没有发现问题。志愿者试走路线时，小琴和苏岑看见灰耳朵那只在人进走廊时一动不动。有一回走廊安静，它在水碟旁也是这么坐着。另一次它先停下来，再钻进遮蔽处，等走廊没人了才出来。还有一只在有人和没人时都伏在原处。苏岑把这些动作也记到照护记录里。",
-        "苏岑打电话给几家人，给他们换一天。她把探访改成小组，中间留出安静的空档。周六的志愿者得重新分班。这会儿，苏岑指给孩子看，下一组还有位置。孩子把指着空格的手收了回来。",
-        "第一组人离开后，苏岑坐到能看见遮蔽处的位置。先露出来的是一双灰耳朵。兔子走出来，到了水碟旁边。另一只还待在原来趴的地方。她把各自做了什么记下来，看看兔子怎样用这段安静的时间。下一场前那一格仍空着。"
+        "“这格给我留着的吧？”",
+        "小男孩踮起脚，铅笔尖停在周六的探访表上。前面一格有人，后面一格也有人，正当中，空出一行。",
+        "他记得那只灰耳朵的兔子。这会儿，它还坐在浅浅的水碟边上，像个灰绒线团。",
+        "我的铅笔悬在他旁边。我正想告诉他，这格谁也不给。",
+        "这星期，我跟照护员小琴去看过好几回。兔子吃喝照常，角落里有个木头小屋，想躲随时能进去。上次查身体也没发现问题。",
+        "有几回走廊里有人经过，灰耳朵坐得一动不动。有一回走廊里一个人也没有，我从远处看，它坐在水碟边，还是一动不动。",
+        "后来志愿者一大群来试走。灰耳朵先坐了一会儿，忽然一扭身，钻进了小木屋。等人都散了，它才露面。另一只兔子从头到尾趴在老地方。",
+        "我已经给几家人打过电话，把探访改成小组来，两组之间，空一格。“得给它留点儿没人的时候。”我指了指灰耳朵。小男孩想了想，把名字写在了下一组。",
+        "周六，第一组刚走，我就悄悄把本子翻到新的一页。",
+        "先探出来的是两只灰耳朵。它一路蹦到水碟边坐好。另一只兔子呢？这一回，它也选了原来趴的那个地方。",
+        "“第一组走后，灰耳朵从小屋出来，坐到水碟边。”我写完，又把另一只兔子趴着的位置画了下来。下一页也画了两个格子，给它们一人一格。门口那张表，正当中那一行，还是谁的名字也没写。"
       ],
       "overallZh": "兔舍周六要重新开放。有一个空格就在两场探访之间，孩子想把名字填进去。",
       "conceptNameZh": "动物福利五域模型",
       "explanationParagraphsZh": [
-        "动物福利的五域模型先看营养、物理环境、健康与行为互动四方面的证据，结合起来推断动物可能有怎样的精神体验。这里兔子有平常的食物和水，有遮蔽处，例行体检记录也没有发现异常。苏岑再看同一只兔子在走廊安静和有人时各做什么，以及不同兔子在相似情境中的反应。",
-        "安静时和有人时都可能看到一只兔子一动不动，这个动作能够有几种解释。留出间隔给兔子多一些机会选择留在遮蔽处或出来，苏岑继续观察各自怎样利用这段时间。"
+        "动物福利五域模型先看营养、物理环境、健康、行为互动四方面的证据，再谨慎推测第五方面，也就是动物可能的精神体验。坐着不动这一种表现，得放回具体情境看。"
       ],
       "moduleZh": {
-        "intro": "把食物、环境、健康和几次行为观察放在一起，再判断动物可能经历了什么。",
-        "diagramTitle": "探访前后，怎样读兔舍里的线索",
+        "intro": "走廊里有人和没人时，灰耳朵都做过什么？",
+        "diagramTitle": "兔舍里的观察",
         "diagramSteps": [
-          "看原来的照护记录",
-          "观察不同情境与不同个体",
-          "在预约表上留出空档",
-          "继续看兔子怎样用这段时间"
+          "日常条件",
+          "行为互动",
+          "可能的体验"
         ],
         "diagramStepNotes": [
-          "食物和水照常，有遮蔽处，最近的检查没有发现问题。",
-          "一只在人来时停住，也曾在安静时静坐。另一只多次待在原处。",
-          "人少一些，两场之间不排访客。周末要改一些预约和班次。",
-          "灰耳兔从里面出来，另一只待在原处。下一场前仍保留空档。"
+          "进食饮水照常，有木屋可躲，上次检查未发现异常。",
+          "灰耳朵有时静坐，有时躲起来，另一只兔子反应又不同。",
+          "给兔子留出能自行选择活动的时间，观察它们各自怎样利用。"
         ],
         "mapping": [
-          "食物、饮水、遮蔽处与健康记录 → 了解基本条件。",
-          "是否停住、出入遮蔽处或留在原处 → 行为与情境的线索。",
-          "合看这些材料 → 谨慎推断第五域的精神状态。"
+          "日常条件 → 进食饮水照常，有木屋可躲，上次检查未发现异常。",
+          "可能的体验 → 给兔子留出能自行选择活动的时间，观察它们各自怎样利用。"
         ],
-        "boundary": "精神状态来自对多种证据的谨慎判断。相同姿势可能出现在不同情境，动物也会有个体差异。长期的变化和健康疑问需要分别继续评估。",
-        "reflection": "一只收容所里的狗在访客来到时一直趴着。除了这个姿势，哪些证据可以帮助照护人员理解它的状态？如果给它更多选择，之后会看什么？"
+        "boundary": "同一姿势可能有不同含义。精神状态不能直接从姿势读出，长期变化和健康疑问需要进一步评估。",
+        "reflection": "若灰耳朵下次一直留在小屋里，还想了解哪些条件和记录？"
       },
       "referencesZh": [
         {
@@ -1794,42 +1879,46 @@
           "use": "支持以前四领域的条件与互动作为结构化证据入口，综合推断第五精神状态，并说明该框架可用于不同物种的福利思考；本篇保留网页未核出版日期为n.d.，不把网站图示或开发内容当作新的验证量表，也不使用通用评分。"
         }
       ],
-      "title": "Between Two Visits",
-      "summary": "The rabbit room reopens on Saturday. One slot on the sheet is empty, and a boy wants to put his name in it.",
+      "title": "Nobody’s Name",
+      "summary": "My pencil nearly bumped into a little boy’s pencil over the visiting list at the rabbit shelter.",
       "storyParagraphs": [
-        "“Can I put my name in that one?” A boy was pointing to a gap on the shelter’s visitor sheet. Kate had told him they’d be able to look into the rabbit room again this Saturday. The rabbit he knew by its grey ears was sitting there now, beside a shallow dish of water. The gap on the sheet had been Kate’s idea.",
-        "Earlier that week the keeper, June, had been looking at the room at different times for several days. Food and water were as usual, the rabbits had sheltered places to rest, and the last health check had raised no concerns. During the volunteers’ trial visits, June and Kate saw the grey-eared rabbit stop moving as people came into the corridor. On one quiet visit it had been just as still beside the water. Another time it stopped, went into cover and came out once the corridor emptied. A second rabbit carried on resting in the same spot when people came and went. Kate added those observations to the notes on the room and the rabbits’ care.",
-        "Kate rang a few families and offered them another date. She set up smaller visits with quiet breaks in between. The volunteers would have to split the Saturday shift. Now Kate showed the boy where the next group still had a place. He took his finger off the gap.",
-        "After the first group left, Kate sat where she could see the covered area. The grey ears came out first, then the rabbit walked over to the dish. The other rabbit stayed where it was. Kate wrote down what each did. She could watch what they did with the quiet time, and she kept the gap before the next visit empty."
+        "“You saved that spot for me, right?”",
+        "He stood on tiptoe, pencil poised over Saturday’s list. A name in the slot above, another in the slot below. A blank line in between.",
+        "He remembered the rabbit with gray ears. There he was by the shallow water dish, sitting like a ball of gray yarn.",
+        "My pencil hovered beside his. How could I tell him nobody was getting that spot?",
+        "Earlier that week Kay, the keeper, and I had looked in several times. The rabbits were eating and drinking as usual. A little wooden house stood in the corner for cover. Nothing unusual at their last checkup.",
+        "Several times when people came down the corridor, Gray Ears sat perfectly still. Once when the corridor was empty I watched from a distance. There he sat by the dish, just as still.",
+        "Then a crowd of volunteers came to try out the tour. Gray Ears sat for a moment, spun around and disappeared into the little house. He only came out when everybody had gone. The other rabbit lay in the same place the whole time.",
+        "I’d called several families and changed the bookings to smaller groups with an empty slot between visits. “Let’s give him some time with nobody here.” I pointed to Gray Ears.",
+        "The boy thought it over and put his name down for the next group.",
+        "On Saturday, as soon as the first group left, I quietly turned to a fresh page in my notebook.",
+        "Out came two gray ears. He hopped over to the water dish and sat down. The other rabbit? Resting in his usual spot again today.",
+        "“First group gone. Gray Ears came out of the house and sat by the dish.” I sketched where the other rabbit was lying. On the next page I drew two boxes, one for each rabbit. On the list by the door, that line in the middle still had nobody’s name on it."
       ],
       "overall": "The rabbit room reopens on Saturday. One slot on the sheet is empty, and a boy wants to put his name in it.",
       "conceptName": "Five Domains model of animal welfare",
       "explanationParagraphs": [
-        "The Five Domains model brings together evidence about nutrition, physical environment, health and behavioural interactions to infer what an animal might be experiencing in the fifth domain, mental state. The rabbits have their usual food and water, places to shelter and no recent health concern on the record. Kate also compares what the same rabbit does while the corridor is quiet or busy, and sees how another rabbit behaves in similar conditions.",
-        "A rabbit can be still when it is quiet or when people approach, so the same posture can have different meanings. The breaks give the rabbits more opportunity to choose when to emerge or stay under cover. Kate watches what each animal does with the quiet time."
+        "The Five Domains Model uses evidence about nutrition, physical environment, health and behavioral interactions to make careful inferences about the fifth domain, mental state. Sitting still needs context."
       ],
       "module": {
-        "intro": "Read the food, surroundings and health records with observations of what the rabbits do.",
-        "diagramTitle": "What the shelter can observe around a visit",
+        "intro": "What did Gray Ears do with and without visitors?",
+        "diagramTitle": "Observations at the shelter",
         "diagramSteps": [
-          "Check what the care records already show",
-          "Watch different animals and situations",
-          "Make a break in the visitor schedule",
-          "Keep observing during the break"
+          "Conditions",
+          "Interactions",
+          "Possible experience"
         ],
         "diagramStepNotes": [
-          "Food and water are as usual, cover is available and the last health check raised no concerns.",
-          "One rabbit pauses around people and has also sat still in quiet. Another stays where it is in both situations.",
-          "Smaller groups and empty slots give quieter periods and mean fewer Saturday appointments.",
-          "One rabbit comes out and another stays put. The shelter keeps the next gap in the schedule."
+          "Usual food and water intake, a wooden shelter and no issues noted at the last checkup.",
+          "Gray Ears sometimes sits still and sometimes hides. The other rabbit responds differently.",
+          "Quiet gaps give the rabbits choices. Observe how each uses the time."
         ],
         "mapping": [
-          "Food, water, cover and health records → Evidence about basic conditions.",
-          "When rabbits stay put, move under cover or come out → Behaviour in context.",
-          "Consider all of the evidence together → Cautious inference about mental state."
+          "Conditions → Usual food and water intake, a wooden shelter and no issues noted at the last checkup.",
+          "Possible experience → Quiet gaps give the rabbits choices. Observe how each uses the time."
         ],
-        "boundary": "Mental state is inferred from several kinds of evidence. A posture can occur under different conditions, and animals can respond differently. Persistent changes and any health concerns need their own assessment.",
-        "reflection": "A shelter dog stays lying down when visitors arrive. What evidence besides its posture might help staff understand its experience? What would you look for after giving it more choice about where to be?"
+        "boundary": "One posture can mean different things. Mental state requires cautious inference. Long-term changes and health questions need further assessment.",
+        "reflection": "If Gray Ears stayed inside the shelter next time, what else would you want to know?"
       },
       "references": [
         {

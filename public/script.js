@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.468";
+const appVersion = "0.1.469";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -19992,8 +19992,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《黄色格先别清掉》创作。黄色待核实格：疑问可以先提出，答案仍要查证。",
-        "en": "A story-theme song for Leave the Yellow Cell Until It Is Checked. An unresolved question can be visible and welcome while a final answer still needs checking."
+        "zh": "故事主题曲，配合《这格先留黄的》阅读。",
+        "en": "Theme song for “Leave That One Yellow”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20097,8 +20097,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《发票后面的六十天卡》创作。",
-        "en": "A story-theme song for The Sixty-Day Card Behind the Invoice."
+        "zh": "故事主题曲，配合《四点半，还有人肯付钱》阅读。",
+        "en": "Theme song for “Someone Would Pay for Four Thirty”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20118,8 +20118,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《四点前要发出去》创作。",
-        "en": "A story-theme song for It Has to Go Out Before Four."
+        "zh": "故事主题曲，配合《我去取那两个箱子》阅读。",
+        "en": "Theme song for “I’ll Pick Up Both Boxes”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20139,8 +20139,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《下个月的两条裙子》创作。",
-        "en": "A story-theme song for Two Dresses for Later."
+        "zh": "故事主题曲，配合《剧院等着我的星期三》阅读。",
+        "en": "Theme song for “A Wednesday for the Prince”"
       },
       "style": {
         "zh": "原声流行 · 轻摇摆 · 原始歌词",
@@ -20160,8 +20160,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《空出来的两个车架》创作。",
-        "en": "A story-theme song for The Two Empty Bike Racks."
+        "zh": "故事主题曲，配合《他又来试车铃了》阅读。",
+        "en": "Theme song for “I Know That Bell”"
       },
       "style": {
         "zh": "根源流行 · 原声吉他 · 原始歌词",
@@ -20202,8 +20202,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《箱子没跟来》创作。",
-        "en": "A story-theme song for The Case Stayed Behind."
+        "zh": "故事主题曲，配合《巧克力那一盘》阅读。",
+        "en": "Theme song for “The Chocolate Plate”"
       },
       "style": {
         "zh": "蓝调民谣 · 滑棒吉他 · 原始歌词",
@@ -20223,8 +20223,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《明年的银幕》创作。",
-        "en": "A story-theme song for A Screen for Next Year."
+        "zh": "故事主题曲，配合《周姨，你等等我》阅读。",
+        "en": "Theme song for “Wait for Me, Mrs Zhou”"
       },
       "style": {
         "zh": "电影感钢琴民谣 · 原始歌词",
@@ -20244,8 +20244,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《过不了门的戏台》创作。",
-        "en": "A story-theme song for The Stage That Wouldn’t Fit."
+        "zh": "故事主题曲，配合《木偶先进去的》阅读。",
+        "en": "Theme song for “The Fox Got In First”"
       },
       "style": {
         "zh": "原声民谣摇滚 · 原始歌词",
@@ -20265,8 +20265,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《洗小了一截的袋子》创作。",
-        "en": "A story-theme song for The Bag That Came Back Smaller."
+        "zh": "故事主题曲，配合《袋子进了洗衣机以后》阅读。",
+        "en": "Theme song for “After One Wash”"
       },
       "style": {
         "zh": "灵魂乐风格室内流行 · 原始歌词",
@@ -20286,8 +20286,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《最后一包试烘豆》创作。",
-        "en": "A story-theme song for The Last Bag of Sample Beans."
+        "zh": "故事主题曲，配合《榆树那一格空着》阅读。",
+        "en": "Theme song for “Elm’s Empty Space”"
       },
       "style": {
         "zh": "小编制爵士民谣 · 原始歌词",
@@ -20307,8 +20307,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《别让十八个人出门》创作。",
-        "en": "A story-theme song for Eighteen People, Still at Work."
+        "zh": "故事主题曲，配合《她少了半边肩膀》阅读。",
+        "en": "Theme song for “Half a Shoulder Missing”"
       },
       "style": {
         "zh": "明亮的室内灵魂乐 · 原始歌词",
@@ -20328,8 +20328,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《先回哪一条》创作。",
-        "en": "A story-theme song for Which One First?."
+        "zh": "故事主题曲，配合《还有二十分钟开唱》阅读。",
+        "en": "Theme song for “Twenty Minutes to Sing”"
       },
       "style": {
         "zh": "民谣灵魂乐 · 钢琴 · 原始歌词",
@@ -20349,8 +20349,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《二维码还早了一天》创作。",
-        "en": "A story-theme song for A Day Too Early for the QR Code."
+        "zh": "故事主题曲，配合《再扫一次，也到不了明天》阅读。",
+        "en": "Theme song for “Another Scan Won’t Make It Monday”"
       },
       "style": {
         "zh": "原声流行 · 电钢琴 · 原始歌词",
@@ -20882,8 +20882,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《院子两边》创作。小气候｜同一个院子，隔几步的花盆就遇上不同的阳光与风",
-        "en": "A story-theme song for Two Sides of the Courtyard. Nearby spots can experience different sun and airflow at the same time because their immediate surroundings differ."
+        "zh": "故事主题曲，配合《往旁边挪三步》阅读。",
+        "en": "Theme song for “Three Steps to the Side”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20903,8 +20903,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《日历没有迟到》创作。",
-        "en": "A story-theme song for The Calendar Was Not Late."
+        "zh": "故事主题曲，配合《四月十二，梨花下雪》阅读。",
+        "en": "Theme song for “Snow on April Twelfth”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -20924,8 +20924,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《照片里的最高枝》创作。",
-        "en": "A story-theme song for The Tallest Shoot in the Photograph."
+        "zh": "故事主题曲，配合《爷爷要我拍低一点》阅读。",
+        "en": "Theme song for “A Little Lower, Please”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -21688,8 +21688,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《第七次从头说起》创作。",
-        "en": "A story-theme song for Beginning Again for the Seventh Time."
+        "zh": "故事主题曲，配合《第七遍，轮到我问了》阅读。",
+        "en": "Theme song for “My Turn to Ask”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -22863,8 +22863,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 1:58 · Listening review pending"
       },
       "core": {
-        "zh": "根据《旧观察点的新树影》创作。",
-        "en": "A story-theme song for New Shadows at the Old Stop."
+        "zh": "故事主题曲，配合《谁把我的草地搬走了》阅读。",
+        "en": "Theme song for “Who Moved My Meadow?”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -22930,8 +22930,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《一条永远不让他独自走的路》创作。",
-        "en": "A story-theme song for The Route He Was Never Allowed to Travel Alone."
+        "zh": "故事主题曲，配合《把水烧上吧》阅读。",
+        "en": "Theme song for “Put the Kettle On”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -22951,8 +22951,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《每次哭声都换一个人》创作。",
-        "en": "A story-theme song for A Different Person for Every Cry."
+        "zh": "故事主题曲，配合《我知道哪只是他的杯子》阅读。",
+        "en": "Theme song for “I Knew Which Cup Was His”"
       },
       "style": {
         "zh": "音乐剧钢琴独唱 · 原始歌词",
@@ -22972,8 +22972,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《只有“需要帮助的人”才走的门》创作。",
-        "en": "A story-theme song for The Door Reserved for People Who Needed Help."
+        "zh": "故事主题曲，配合《欢迎大家，我还在后门》阅读。",
+        "en": "Theme song for “Welcome, Everyone. I’m Round the Back.”"
       },
       "style": {
         "zh": "原声流行 · 一句戏剧式高音 · 原始歌词",
@@ -22993,8 +22993,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《窗边新贴了张纸》创作。",
-        "en": "A story-theme song for A New Sign by the Window."
+        "zh": "故事主题曲，配合《我们只补这三种》阅读。",
+        "en": "Theme song for “We Mend These Three”"
       },
       "style": {
         "zh": "室内乐配乐 · 原始歌词",
@@ -23016,8 +23016,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《签字栏上的便签》创作。",
-        "en": "A story-theme song for The Note on the Signature Line."
+        "zh": "故事主题曲，配合《签名那一行》阅读。",
+        "en": "Theme song for “The Signature Line”"
       },
       "style": {
         "zh": "故事主题曲 · 原始歌词",
@@ -23039,8 +23039,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《那支箭头指哪一排》创作。",
-        "en": "A story-theme song for Which Row Does the Arrow Point To?."
+        "zh": "故事主题曲，配合《四厘米跑哪儿去了》阅读。",
+        "en": "Theme song for “Where Did Four Centimeters Go?”"
       },
       "style": {
         "zh": "轻快独立流行 · 原始歌词",
@@ -23060,8 +23060,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《蓝灯还亮着》创作。",
-        "en": "A story-theme song for The Blue Light Was Still On."
+        "zh": "故事主题曲，配合《你把冬天关了》阅读。",
+        "en": "Theme song for “You Turned Winter Off”"
       },
       "style": {
         "zh": "柔和合成器民谣 · 原始歌词",
@@ -23081,8 +23081,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《十二粒那条线》创作。",
-        "en": "A story-theme song for The Twelve-Bead Line."
+        "zh": "故事主题曲，配合《别给我那四颗》阅读。",
+        "en": "Theme song for “Keep Those Four”"
       },
       "style": {
         "zh": "原声民谣 · 原始歌词",
@@ -23102,8 +23102,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《糖勺还在盘里》创作。",
-        "en": "A story-theme song for The Spoon Was Still Clean."
+        "zh": "故事主题曲，配合《我替糖勺作证》阅读。",
+        "en": "Theme song for “The Sugar Spoon Has a Witness”"
       },
       "style": {
         "zh": "咖啡馆灵魂乐 · 原始歌词",
@@ -23123,8 +23123,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《谁让第一只轮子慢下来》创作。",
-        "en": "A story-theme song for What Slowed the First Roller?."
+        "zh": "故事主题曲，配合《妹妹也要一张》阅读。",
+        "en": "Theme song for “One for My Sister”"
       },
       "style": {
         "zh": "原声流行 · 原始歌词",
@@ -23144,8 +23144,8 @@ const categoryGroupSongEditions = {
         "en": "English · Original · 2:00 · Listening review pending"
       },
       "core": {
-        "zh": "根据《一道尖，一圈水》创作。",
-        "en": "A story-theme song for A Peak and a Ring of Water."
+        "zh": "故事主题曲，配合《你一半，我一半》阅读。",
+        "en": "Theme song for “Half for You, Half for Me”"
       },
       "style": {
         "zh": "柔和钢琴流行 · 原始歌词",
@@ -27536,7 +27536,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.468").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.469").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

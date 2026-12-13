@@ -9,43 +9,52 @@
       "fieldTitle": "Management and administration",
       "fieldTitleZh": "管理与行政",
       "mode": "concept-fable",
-      "title": "The Bag That Came Back Smaller",
-      "summary": "The bags arrive in time for the bookshop fair. After one wash, a regular can no longer fit her art book inside.",
+      "title": "After One Wash",
+      "summary": "At the bookshop door I saw June clutching a big art book and a bag. She’d managed to get one corner of the book inside.",
       "storyParagraphs": [
-        "The bookshop fair had only just ended when a regular came back with a canvas bag. She got one corner of an art book in, but the other caught on the opening. “I carried this book home in it that day. I’ve only washed the bag once.”",
-        "Joe, the shop owner, had hired Leah to order five hundred bags bearing the shop’s name. They still had to fit that art book after a wash. Leah had tried the first sample herself. It fit exactly. The supplier needed that sample back for Friday’s print run so the printer could match the colour. Leah asked for a second one to wash. It could arrive on Saturday, the supplier said, but someone else would get Friday’s slot. She brought up Joe’s number and let her finger hover. The balance of her fee was due on delivery, and any extra days of chasing the order were on her time. The little white tag said “Machine wash”. She sent the sample back.",
-        "The bags arrived on time. Joe counted the boxes, opened one, and tried the book in a bag. It fit, so he signed for the order and paid Leah. Now the customer left her washed bag on the counter, and Joe gave her a paper one. That afternoon he washed and dried a bag from the stock as directed. The same art book caught at the opening of this bag, too.",
-        "Leah came back to pack away the bags they hadn’t given out. Joe pointed at a stack of paper bags under the counter. “If you’d told me we hadn’t washed one, I’d have used these.” Leah flattened the top canvas bag. “I was worried we’d lose the print slot and I’d have to wait for the money. I thought the label would be enough.”",
-        "The replacements would take an extra week. Joe ordered another sample and paid Leah separately for washing it. She brought the washed and dried bag to the shop. Joe tried the large art book in it himself before confirming the order. When the new bags came in, the customer brought hers back to exchange. Joe reached for a copy of the book and handed it to her. This time it slid all the way to the bottom."
+        "I was passing the bookshop when I heard June calling from the doorway to Joe behind the counter.",
+        "“I carried it home in this very bag.” She put one corner of the art book in and slid it down at an angle. The other corner caught at the opening.",
+        "“I only washed it once.”",
+        "Joe looked up and saw me. “Lin, could you come in a minute?”",
+        "He’d asked me to order five hundred bags. Shop name printed on them. After a wash the bag still had to fit that big art book in June’s hands. When the first sample arrived I’d tried the book myself. Perfect fit.",
+        "“Was yours this tight after you washed it?” Joe asked me.",
+        "I took the bag and tried sliding the book in sideways too. Stuck.",
+        "“I never washed it.”",
+        "The printer had called. Friday was our slot. They needed the sample back unwashed to match the colour. Could I get another one to wash? Yes, on Saturday. By then Friday would go to someone else.",
+        "I’d found Joe’s name on my phone, meaning to ask if he’d mind waiting another week.",
+        "I got paid when the bags arrived. Another week of errands wouldn’t earn me a penny more. In the corner of the bag was a little white label. MACHINE WASHABLE.",
+        "I never made the call. I sent the sample back.",
+        "On delivery day Joe had tried the book in a bag in front of me. All he could see was that it fit a brand-new one. He signed and paid me.",
+        "Now he crouched down and brought a great bundle of paper bags out from under the counter. “If I’d known you hadn’t washed it I’d have used these for now.”",
+        "For the customers who wanted an exchange, he planned a fresh order. He bought a wider sample and paid me separately to wash it. Next day I brought it in dry. He put the book in himself before giving me the go-ahead.",
+        "The new bags took an extra week. When they came June brought hers in to swap. She turned the book at an angle out of habit.",
+        "“Try it straight this time.”",
+        "Thump. The book hit the bottom. She took both straps in one hand. Her other hand was finally free to push the door open."
       ],
       "overall": "The bags arrive in time for the bookshop fair. After one wash, a regular can no longer fit her art book inside.",
       "conceptName": "Principal-agent problem",
       "explanationParagraphs": [
-        "A principal–agent problem can arise when one person makes decisions for another and they know different things, bear different costs or value different outcomes. Joe needed a bag that still fit the book after a wash. Waiting for the test would first cost Leah time and delay her final payment, while Joe had no way to tell at delivery whether a sample had been washed. Paying for the test and getting to see its result brought their arrangement closer to what the shop needed. It still took time and money."
+        "A principal–agent problem can arise when someone makes decisions on another’s behalf. Joe wants a bag that fits after washing. Waiting to test it costs Lin time and delays payment. Trying a new bag on delivery doesn’t reveal whether Lin washed the sample."
       ],
       "module": {
-        "intro": "Joe handed Leah the order and with it some choices he wouldn’t be there to see.",
-        "diagramTitle": "Two Ways to Check a Bag Order",
+        "intro": "Both tried the book. Why did it still catch?",
+        "diagramTitle": "Who pays for the test?",
         "diagramSteps": [
-          "Delegate the purchase",
-          "Send the sample back unwashed",
-          "Check what arrives",
-          "Find the hidden gap",
-          "Make the wash test part of the job"
+          "Owner",
+          "Buyer",
+          "Reorder"
         ],
         "diagramStepNotes": [
-          "Joe leaves the sample choice and the order to Leah and agrees to pay the balance on delivery.",
-          "Waiting for another bag means losing the print slot, so Leah relies on the wash label.",
-          "The dry bag fits the book, but that tells Joe nothing about its size after washing.",
-          "A washed bag comes back too small, and a second wash test gives the shop a reason to pause distribution.",
-          "Joe pays for an extra sample and the testing time, then tries the book before confirming the replacement."
+          "Joe needs a fit after washing but checks a new bag on delivery.",
+          "Waiting for another sample loses the print slot and delays pay without increasing it.",
+          "Joe pays separately for washing and tries the dried sample before committing."
         ],
         "mapping": [
-          "Delivery releases the final payment → the agent bears the immediate cost of delay and extra work.",
-          "Trying a washed sample at the shop → the principal can check the condition that matters to him."
+          "Owner → Joe needs a fit after washing but checks a new bag on delivery.",
+          "Reorder → Joe pays separately for washing and tries the dried sample before committing."
         ],
-        "boundary": "A successful test on one sample can’t guarantee an entire batch or every wash setting. Checking, gathering evidence and allowing time all cost something.",
-        "reflection": "You ask someone to order reusable tablecloths for a family event, but you can only check the colour on delivery. What would you agree to check earlier, and how would you give them time to do it?"
+        "boundary": "Verification costs time and money. One successful sample can’t guarantee a whole batch under every washing method.",
+        "reflection": "If payment still waited for delivery, how could Joe see which tests had been done before placing the order?"
       },
       "references": [
         {
@@ -61,43 +70,52 @@
           "use": "Supports the official scientific background on unobserved actions, differing interests, incentive design, and limits of risk sharing."
         }
       ],
-      "titleZh": "洗小了一截的袋子",
-      "summaryZh": "布袋在市集前准时到货。客人洗过一回，才发现装不下那本画册了。",
+      "titleZh": "袋子进了洗衣机以后",
+      "summaryZh": "我在书店门口看见江姐抱着一本大画册。书袋也在她怀里，只装进了书的一只角。",
       "storyParagraphsZh": [
-        "书店的市集刚过，江姐就提着布袋回来了。她把画册的一角往里塞，另一角顶在袋口。“那天就是用它装回家的。我只洗了一回。”",
-        "这批袋子是店主乔宁请林屿代订的。五百只，印书店的名字，还得洗过以后照样装下这本画册。第一只样袋送来的时候，林屿亲手试过，正合适。供应商要在星期五开印，把这只样袋收回去对颜色。林屿问能不能再发一只来洗。对方说周六才有，要等的话，星期五的位置就排给另一家。她翻出乔宁的电话，手指在号码上停了一下。她的尾款到货才结，前面多跑几天也还是原来的钱。袋子里那张小白签写着“可机洗”。她把样袋寄了回去。",
-        "货按期到了。乔宁点完送来的箱子，打开一箱，拿画册试了一个，大小合适。她签收，给林屿结了款。现在江姐把洗过的袋子留在柜台上，乔宁给她换了只纸袋。下午她挑了一只库存里的布袋，按标签洗完晾干。原来刚好能穿过袋口的那本画册，这次也卡住了。",
-        "林屿回来帮她收起没发完的袋子。乔宁指着柜台下一整捆纸袋：“你要是告诉我还没洗，我就先用这些。”林屿把最上面一只布袋压平。“那天我怕没赶上印刷，钱也得再等。我以为洗标够了。”",
-        "补发得晚一周。乔宁多买了一只样袋，也把洗样的工钱单独算给林屿。林屿把洗过、晾干的样袋带到店里，乔宁当面用那本大画册试了试，才确认补订。等新袋到了，江姐把洗小的那只带来换。乔宁抽出一本画册递给她。这回，书落到了袋底。"
+        "江姐站在书店门口，朝柜台后面的乔老板喊。我正好路过。",
+        "“上回明明是拿它装回家的。”她把画册的一只角塞进去，再斜着往下一送。另一头，卡在袋口。",
+        "“就洗了一回呀。”",
+        "乔老板抬头看见我。“小林，进来一趟。”",
+        "五百只袋子，他托我订的。袋上印店名，洗过以后还得放得下江姐手里这本大画册。头一只样袋送来的时候，我亲手拿画册试了。正正好。",
+        "乔老板问我：“你那只洗过以后也这么紧吗？”",
+        "我顺手接过袋子，也想把书斜着往里送。卡住了。",
+        "“我没洗。”",
+        "那天厂里来电话，周五轮到我们印，样袋得原样送回去对颜色，不能下水。我问能不能多给一只让我洗。能，周六才有。周五的空当可就得让给别人。",
+        "我在手机里找到乔老板的名字，想问问他愿不愿再等一周。",
+        "我接这单的工钱，袋子到了才能拿。再跑一个星期也多拿不到一分。样袋角落里缝着一张小白签，“可机洗”。",
+        "我没拨那个号，把袋子寄了回去。",
+        "交货那天，乔老板当着我的面拿画册试了一只，合适。他只看得出新袋子装得下，签字付了钱。",
+        "现在他蹲下去，从柜台底下掏出一大捆纸袋。“你告诉我没洗过，我就先用这个。”",
+        "给要换袋子的客人补订时，他多买了一只宽些的样袋，另付我试洗的工钱。第二天我把晾干的样袋送过去。他亲手放进画册，才叫我下单。",
+        "多等了一个星期，新袋子到了。江姐拿旧的来换。她又把画册斜了过来。",
+        "“这回您直着试试。”",
+        "咚，书落了底。她一手拎着两根提带，另一只手总算空出来推门了。"
       ],
       "overallZh": "布袋在市集前准时到货。客人洗过一回，才发现装不下那本画册了。",
       "conceptNameZh": "委托代理问题",
       "explanationParagraphsZh": [
-        "委托代理问题出现在一方替另一方做决定，而双方承担的成本、看重的结果或掌握的信息有差别的时候。乔宁要的是洗过还能装书的袋子。等测试的时间和尾款压力先落在林屿身上，乔宁验收时又看不出样袋洗过没有。下一批单独付测试费、让店主核对测试结果，减少了这处错位。多花的时间和费用仍要算进订单。"
+        "委托代理问题可能出现在一个人替另一个人作决定时。店主要洗后能装书的袋子，代订人等测试要多花时间，还得晚拿工钱。店主验收新袋子，又看不出样品洗过没有。"
       ],
       "moduleZh": {
-        "intro": "乔宁把选袋交给林屿，也把一部分她看不见的决定交了出去。",
-        "diagramTitle": "一只布袋的两种验收",
+        "intro": "两个人都试过装书，为什么还会卡住？",
+        "diagramTitle": "谁承担试洗的成本",
         "diagramSteps": [
-          "把采购交给林屿",
-          "样袋没有洗",
-          "货到了，验不到那一步",
-          "旧袋发出去才暴露问题",
-          "把洗样算进工钱和交付"
+          "店主",
+          "代订人",
+          "补订"
         ],
         "diagramStepNotes": [
-          "店主乔宁交出选样和下单的权力，约定到货付尾款。",
-          "等第二只样袋会错过印刷，林屿依据洗标直接寄回原样。",
-          "到货时干袋能装书，验收并未验证洗后尺寸。",
-          "客人洗后放不进书，店主拿库存袋复试并且暂停发袋。",
-          "书店多买样袋、另付测试工钱，乔宁亲手试过才签补订。"
+          "要求洗过还能装书，交货时只能当场试新袋子。",
+          "等第二只样袋会错过印刷，推迟收款，报酬却不增加。",
+          "店主另付试洗费，亲手试晾干的样袋，再决定是否下单。"
         ],
         "mapping": [
-          "按期签收就结尾款 → 代理人先承担延时和额外跑动的代价。",
-          "现场试洗过的样袋 → 委托人终于能验收她真正关心的条件。"
+          "店主 → 要求洗过还能装书，交货时只能当场试新袋子。",
+          "补订 → 店主另付试洗费，亲手试晾干的样袋，再决定是否下单。"
         ],
-        "boundary": "一次合格的样品测试不能保证整批和每种洗法都合格。核查、证据和工期都有成本。",
-        "reflection": "你请人买一批供亲子活动反复用的桌布，只能当场看到颜色。哪项验收应提前约定，怎么让负责人有时间去做？"
+        "boundary": "核查需要时间和费用。一个样品装得下，不能保证整批袋子或每一种洗法都合格。",
+        "reflection": "如果还是到货才付款，怎样让店主下单前就知道哪些测试做过了？"
       },
       "referencesZh": [
         {
@@ -136,43 +154,50 @@
       "fieldTitle": "Management and administration",
       "fieldTitleZh": "管理与行政",
       "mode": "concept-fable",
-      "title": "The Third Caption",
-      "summary": "The kitchen door is still shut, but the caption already says “He’s back.” Ellie and Max both see it and exchange a look.",
+      "title": "Leave That One Yellow",
+      "summary": "A truckload of small tables was due to go out on Thursday. The table in the drawing was shorter than the one on the order.",
       "storyParagraphs": [
-        "Ellie saw the third caption pop up. On screen, the kitchen door was still shut. “He’s back,” the caption already said. She tapped Max on the arm. He nodded. Neither put a hand up.",
-        "At the last preview at the community cinema, Ellie had said one caption came up early. Lou, who ran the screenings, asked someone to go back and find it. They went back twice and missed it both times. Everyone was waiting to lock up. “Could we pin it down before we bring it up next time?” someone asked. Lou glanced up at the clock. “Yes, let’s do that.”",
-        "After this preview Ellie asked Max why he hadn’t said anything. “I couldn’t say exactly when it was either,” he said. “Soon as I speak up, everyone has to stop and look for it.” By the time they left, that cut of the film was with the projection team. The following evening, a boy in the front row read the same caption and turned toward the door before it opened. After the film, his mum asked Ellie whether they’d shown the wrong version. Several other lines had come up too soon as well.",
-        "There was another screening on Saturday. Lou asked everyone to come in early and go through the same cut. “After a viewer asked about the captions last night, Ellie told me she and Max had both noticed it here. I was trying to save time and I ended up telling you to hold back.” She got a sheet of paper. People could call out the scene when they noticed something. Someone would write it down and they’d check together once the scene ended. When they got to the kitchen Ellie said, “The door’s still shut.” Max added, “It happens on the stairs too.” They went back and listened for when the actors spoke. The film had a replacement opening, but the captions were still timed to the old one. Lou sent the examples to the caption editor and checked the corrected version before the audience saw it.",
-        "A week later, a new volunteer sat beside Ellie. Two minutes in, he whispered that a caption seemed to be missing half a sentence. Ellie raised her hand to catch Lou’s eye. Lou noted the line and let the scene finish. When the lights came up, the volunteer went to the projection desk himself to say what he’d seen."
+        "“You knew we had two heights for this table?”",
+        "Thursday morning in the office. My manager had a sheet of paper in each hand. I nodded.",
+        "“How long have you known?”",
+        "“Since Monday.”",
+        "Two files, one small table, one product code. Sixty centimetres on the drawing. Seventy on the new file from purchasing. I’d tucked the file away in my notes, waiting for somebody to confirm the change before I spoke up.",
+        "Last time I’d questioned a measurement on a drawing, everyone had scrambled to check it. Turned out I’d mixed up length and width. In front of everyone my manager said, “Next time wait till you know for sure.”",
+        "Three days had gone by this time. The design team was still drawing to sixty. Shipping had planned the truck for sixty too. Three layers would just fit.",
+        "The warehouse had just called. They’d measured the actual tables. No room for a third layer.",
+        "My manager was quiet for a long time. She laid the sheets side by side.",
+        "“I’m the one who told you to wait till you knew.” She opened our shared spreadsheet and coloured the height cell yellow. “Sixty or seventy?”",
+        "She added two lines. Purchasing to find the order by Friday morning. My name, with a check at the warehouse due by closing time today. The truck would wait.",
+        "My tape said seventy. On Friday purchasing brought the confirmed change order. Seventy too. We fixed the drawing. Shipping went down to two layers and booked another trip. My manager turned the cell white and left the order number beside the height.",
+        "Just as she was closing her laptop the woman who printed the labels came over. “Does the shipping date on here need changing too? I’m not sure.”",
+        "She looked at our manager, one finger on a label. My manager slid her chair towards mine to make room.",
+        "She opened the colour menu and hovered over a little square of yellow.",
+        "“Which cell?”"
       ],
       "overall": "The kitchen door is still shut, but the caption already says “He’s back.” Ellie and Max both see it and exchange a look.",
       "conceptName": "Psychological safety",
       "explanationParagraphs": [
-        "Team psychological safety is a shared expectation about how others will respond when you raise a question, admit uncertainty or flag a possible mistake. Ellie and Max both stay quiet when they feel they have to prove a problem before speaking. Lou later takes their concerns seriously and makes time to check them, and a new volunteer comes forward himself. The team still checks the captions just as carefully. What changes is the pressure people feel about speaking up."
+        "Team psychological safety concerns a shared expectation of how others will respond when someone takes an interpersonal risk such as raising a doubt. Public criticism once led a worker to keep conflicting measurements private. The manager now makes room for a question before arranging verification."
       ],
       "module": {
-        "intro": "Two volunteers spot the same problem. What happens when the cinema changes how it responds to a question?",
-        "diagramTitle": "From Staying Quiet to Speaking Up",
+        "intro": "What do yellow and white mean?",
+        "diagramTitle": "A place to raise a doubt",
         "diagramSteps": [
-          "Remember what happened last time",
-          "Spot a problem and leave it unsaid",
-          "See what the audience gets",
-          "Take the concern and check it",
-          "See who speaks the next time"
+          "Private wait",
+          "Public yellow",
+          "White after checking"
         ],
         "diagramStepNotes": [
-          "The team had trouble finding one line before closing and agreed to ask for a precise report next time.",
-          "Two volunteers expect to hold everyone up if they speak before they can prove it.",
-          "The version goes out, and a boy reads the words before the actor says them.",
-          "Lou asks for the scene, takes notes and waits for a pause to check and correct the timing.",
-          "A new volunteer flags a possible problem and comes to the desk to describe it himself."
+          "Fear of being wrong leaves two heights in circulation for three days.",
+          "The manager acknowledges the earlier instruction and assigns checks with deadlines.",
+          "The goods match the change order. Drawing and loading plans change, with a source kept on file."
         ],
         "mapping": [
-          "A shared glance and no raised hands → members expect speaking up to cause trouble for the group.",
-          "Note the scene and review it together → an unconfirmed concern can lead to a proper check."
+          "Private wait → Fear of being wrong leaves two heights in circulation for three days.",
+          "White after checking → The goods match the change order. Drawing and loading plans change, with a source kept on file."
         ],
-        "boundary": "One person speaking candidly once can’t establish that the whole team feels safe. Watch what happens later when different people bring bad news or disagree.",
-        "reflection": "Two newcomers hear the backing track fall out of time with the singers, but only talk about it in private. How could the team’s response affect who speaks earlier at the next rehearsal?"
+        "boundary": "Questions still need checking. One person speaking up cannot establish team-wide safety. Watch how different people are treated when they bring bad news over time.",
+        "reflection": "If the next concern turns out to be a false alarm, how might the manager’s response affect future reports?"
       },
       "references": [
         {
@@ -188,43 +213,50 @@
           "use": "Supports the researcher’s discussion of fear of speaking up, invitation and response, and the distinction between psychological safety and accountability."
         }
       ],
-      "titleZh": "第三行字幕",
-      "summaryZh": "厨房的门还关着，字幕已经写出“他回来了”。小岑和阿衡都看见了，却只交换了一个眼神。",
+      "titleZh": "这格先留黄的",
+      "summaryZh": "周四，门口等着发走一车小桌子。图纸上那张桌子，却比采购单上的矮了一截。",
       "storyParagraphsZh": [
-        "小岑看见第三行字幕冒出来。画面里，厨房的门还关着。“他回来了”，屏幕上已经写好了。她拍了一下坐在旁边的阿衡，阿衡点点头。两个人都没举手。",
-        "上次在社区影院试片，小岑说有句字幕早了。管放映的梁雪让人倒回去，倒了两次没找着。同事们在等着关门，有人问：“下次能不能找准了再说？”梁雪看一眼墙上的钟：“好，下次就这么办。”",
-        "这回试完，小岑看阿衡收起手机，就问他怎么没说。“我也说不准是哪一秒，”他说，“一开口他们又得全停下来找。”两个人走出影院时，那版片子已经送到放映室。第二天晚上，前排一个男孩读着同一句字幕，提前扭头去看门。他妈妈看完电影来问小岑，后面有几句也走在画面前头，是不是放错了版本。",
-        "周六还有一场。梁雪叫大家早一点来，把这版再过一遍。“昨晚那位观众一问，小岑才跟我说，原来你们试片时就看见了。我上回怕耽误大家，结果叫你们先别说。”她拿了张纸，叫大家只管先报看到哪一幕，有人记一下，等这一段完了再一起找。刚放到厨房，小岑说“门还没开”，阿衡接了一句：“后面楼梯上也有。”放完一段，他们倒回去对着演员开口的地方看。给这版换过片头，字幕还按旧片头的时长往下走。梁雪把那几处一起发给做字幕的人，修好的版本过了一遍才放给观众看。",
-        "再下一周，新来的志愿者坐到小岑身边。才看了两分钟，他小声说有句字幕看着像缺了半句。小岑朝梁雪举了举手。梁雪记下是哪句，示意大家先看完这一段。灯一亮，那位志愿者自己走到放映台边去说他刚才看见了什么。"
+        "“你知道这桌子有两个高度？”",
+        "周四一早，办公室里，主管捏着两张纸问我。我点了点头。",
+        "“知道多久了？”",
+        "“从星期一。”",
+        "两份文件写的是同一张小桌子，同一个货号。图纸上写着六十厘米，采购那边的新文件上写着七十。我把新文件存进自己的笔记，想等谁先证实改过，我再开口。",
+        "上回我说图纸上的尺寸不对，大家忙了半天，才发现是我自己把长宽看反了。主管当众说：“下回等你弄准了再说。”",
+        "这回三天过去，画图的还在照六十往下画。发货组也按六十排了车厢，三层，刚刚好。",
+        "仓库刚来电话。按实物一量，货厢里搁不下第三层。",
+        "主管半天没出声。她把两张纸并排摊在工作台上。",
+        "“上回叫你们等弄准了再说的人是我。”她打开大家都能看的表格，在高度那一格涂上黄色，写下“六十还是七十？”",
+        "她在旁边加了两行。采购部，周五上午查到原单。我的名字，下班前去仓库一起核对实物。没查清前，车先不发。",
+        "尺子上是七十。周五，采购带来确认过的改单，也是七十。我们改了图纸，发货改成两层，另约一趟车。主管把那格改回白色，七十旁边留着改单的编号。",
+        "正要合电脑，负责印标签的同事走过来。“这上头的发货日期，是不是也要改？我还没弄准。”",
+        "她看着主管，手指还压在那张标签上。主管朝我挪了挪椅子，给她让出个位置。",
+        "主管点开颜色盘，鼠标停在那一小块黄色上。",
+        "“来，哪一格？”"
       ],
       "overallZh": "厨房的门还关着，字幕已经写出“他回来了”。小岑和阿衡都看见了，却只交换了一个眼神。",
       "conceptNameZh": "心理安全感",
       "explanationParagraphsZh": [
-        "团队心理安全感来自成员对彼此反应的共同预期：我提出疑问、承认不确定或提醒可能有错，会受到怎样的对待？原先连不确定的问题都得先证明，小岑和阿衡便一起沉默。梁雪后来接住疑问、安排核实，新志愿者也有机会主动来讲。核对字幕的标准一直在，改变的是人们开口需要承担的压力。"
+        "团队心理安全感来自成员对彼此反应的共同预期。还没有把握时，提出疑问会被怎样对待？原先报错一次便受当众责备，接下来看到两份文件互相矛盾也只敢私存。主管允许先把问题放到明处，再安排核实。"
       ],
       "moduleZh": {
-        "intro": "两个志愿者都发现同一个问题。看看影院的回应怎样改变了他们何时开口。",
-        "diagramTitle": "从没举手到主动走来",
+        "intro": "黄色和白色各表示什么？",
+        "diagramTitle": "让疑问有地方放",
         "diagramSteps": [
-          "记住上一次的回应",
-          "两个人看见，谁也没提",
-          "观众碰到同一问题",
-          "先接下疑问，再一起核对",
-          "看下一次谁会开口"
+          "私下等",
+          "公开标黄",
+          "查清再转白"
         ],
         "diagramStepNotes": [
-          "上次找字幕耽误了关门，团队同意先查准才提。",
-          "两位志愿者怕打断全场，把问题留到试片后。",
-          "片子按计划放了，前排男孩先读到演员还没说的话。",
-          "梁雪让大家报场景，段落结束才回看并修正错开的时间。",
-          "新志愿者提出还没核实的问题，灯亮以后自己走来说明。"
+          "怕再说错，两个高度跟着不同文件走了三天。",
+          "主管承认原来的要求让人不敢开口，写明谁在什么时候核查。",
+          "实物和改单一致，改图和装车计划，保留出处。"
         ],
         "mapping": [
-          "彼此点头却没举手 → 成员预期一开口就会给大家添麻烦。",
-          "先记场景再复看 → 未证实的提醒也能进入核实过程。"
+          "私下等 → 怕再说错，两个高度跟着不同文件走了三天。",
+          "查清再转白 → 实物和改单一致，改图和装车计划，保留出处。"
         ],
-        "boundary": "一次坦诚发言不能证明整个团队已经形成心理安全感。还要看不同的人日后提出坏消息或异议时，团队怎样回应。",
-        "reflection": "排练结束前，两个新人都听见伴奏和人声没对齐，却只私下互问。谁会在下一次更早说出来，取决于团队怎样回应？"
+        "boundary": "鼓励提出疑问仍需核查。一次开口不能说明全队都放心，还要看以后不同的人说出坏消息时得到怎样的回应。",
+        "reflection": "如果下一条提醒查完发现没有错，主管怎么回应可能影响大家以后是否还愿意说？"
       },
       "referencesZh": [
         {
@@ -265,42 +297,47 @@
       "mode": "concept-fable",
       "conceptName": "Dynamic capabilities",
       "conceptNameZh": "动态能力",
-      "titleZh": "过不了门的戏台",
-      "summaryZh": "大戏台卡在图书馆门口。就算拆开了能进，演出前的四十分钟也来不及重新搭。",
+      "titleZh": "木偶先进去的",
+      "summaryZh": "图书馆门开得不能再大了，戏台只进去了一半。门那头，小狐狸已经跟人握上手了。",
       "storyParagraphsZh": [
-        "岑宁和唐可把木偶戏台抬到图书馆门口。一头进去了，另一头顶着门框，怎么斜都进不去。馆员告诉她，另外两个分馆的门只比这儿宽一点。演出前能用场地的时间，也只有四十分钟。岑宁望了望戏台上装好的一排挂钩。把它拆开再装，两个人要一个半小时。",
-        "他们回仓库卸车时，唐可问：“上个月问小场地的，是不是也有好几个？”岑宁把几封没排进去的邮件调出来。有人问活动室，有人问阅览角，开出的都是他们以前没接过的小场地。唐可提议先拿排练室闲下来的薄木板试个样。下周的排练少排一回，他们也先不答应图书馆。",
-        "第一回搭好，岑宁蹲到小观众的高度，从侧面看见一排演员的鞋。两个人又加了侧帘，给木板和帘子编了次序，喊从没装过的两位同事试。岑宁给仓库的门卡上两块木板，留出最窄的那个分馆门宽。两个人把箱子抬过来，从拆箱到台搭好，半个小时。她这才给图书馆回信，接下那三场。",
-        "演完，轻台分成两箱放在靠门的货架上，大木台照常去礼堂。岑宁每月留出半小时，让接演出的人带来新询问，让装台的人讲上回哪里费劲，再看看仓库哪些东西能拿来试。第二个月，会上摆了两封问露天演出的来信。几个人带轻台去院子试，一阵风把侧帘拍到人脸上。“这才两家问，别忙着买新架子。”他们把试搭和问题记下来，下个月再看看有没有人来问。",
-        "再接到一封分馆来信时，岑宁在回信里先问了门的宽度。演出那天，图书馆一开门，两名演员一人拎一只箱子走了进去。里面靠墙摆着两排小矮凳。等孩子们进来时，台已经搭起来了。"
+        "图书馆里，一个孩子伸手跟小狐狸握了握手。小狐狸很有礼貌，冲他鞠了个躬。",
+        "汤姆把小狐狸从手上摘下来，隔着半扇门跟我说：“咱俩也鞠个躬吧。今天只能演这么多了。”",
+        "我们来给三家分馆试场地。木偶戏台卡在第一家的门口，汤姆的手背都贴上了门框。我们只好先把台子搁下，掏出狐狸哄孩子。拆了再装得一个半小时，图书馆只能给我们四十分钟。",
+        "回到仓库，我翻了翻上个月没接的来信。活动室、阅览角，还有一家问能不能到自家客厅演。我们从来只进过大礼堂。",
+        "汤姆抽出两块薄木板。“少排练一回，试试？”",
+        "头一次试新台，我在侧面蹲到孩子那么高。小狐狸鞠躬，汤姆的两只球鞋也在底下鞠躬。",
+        "我们加上侧帘，给零件编好号，装进两只箱子。仓库门口临时挡上两块板，留出最窄的那家分馆的门宽。",
+        "两位没装过台的同事一人提了只箱子进去。半小时，帘子挂好了，球鞋也看不见了。三场演出我全接了。",
+        "大戏台照常去礼堂。每个月，我们把新来信念给装台的人听，他们讲上回哪里费劲。碰上问得多的新场地，大家就在仓库找材料试一回。",
+        "有两家问露天演出。我们把轻台搬到院子里，风一吹，侧帘糊了汤姆一脸。“才两家问，别急着买新架子。”我们记下风掀帘子的事，留到下个月再议。",
+        "当初卡过戏台的分馆又来约下一场，说换了间屋。我先问了门有多宽。",
+        "演出那天，汤姆顺顺当当进了门，放下两只箱子，伸手和等在里面的孩子握了握。",
+        "“另一只手呢？”孩子问。",
+        "汤姆从外衣口袋里慢慢掏出一对尖耳朵。"
       ],
       "overallZh": "大戏台卡在图书馆门口。就算拆开了能进，演出前的四十分钟也来不及重新搭。",
       "explanationParagraphsZh": [
-        "动态能力指组织能根据环境和需求的变化，发现值得回应的机会，投入资源试出可行做法，并调整已有的人、工具或工作方式。两箱轻台和搭台顺序，让剧团以后能做小场地的演出。定期对照新询问、搭台经验和库存的办法，则让剧团能继续判断下一种需求要不要试、该改哪一处。搭出一座台和不断判断何时要换一种做法，是两种不同的能力。"
+        "动态能力指组织能发现环境中的变化，决定把资源投到哪里，再调整已有的人、工具和工作方式。轻台让剧团能进小场地。把来信、装台经验和可用材料放在一起看，又帮助他们判断下一种需求是否值得试。"
       ],
       "moduleZh": {
-        "intro": "一次进不去的演出，促使剧团想清楚以后怎样判断和准备不同场地。",
-        "diagramTitle": "从卡住的旧戏台到常用的新做法",
+        "intro": "同一支剧团，怎样接住新的演出邀请？",
+        "diagramTitle": "从小门到院子",
         "diagramSteps": [
-          "把堵在门口的事和新需求放在一起",
-          "拿现有资源做一回试样",
-          "查另一批人能否做成",
-          "把试成的做法留下来",
-          "持续找下一处要改的地方"
+          "发现",
+          "投入",
+          "调整"
         ],
         "diagramStepNotes": [
-          "同类询问反复出现，大台在四十分钟内进不去、搭不好。",
-          "抽出一场排练和几片轻木板，先观察小观众会看到什么。",
-          "给部件编号，让没搭过的两人从进门开始计时，验证能在四十分钟内搭好。",
-          "小台有固定箱位，大台继续用于大场地，接单先问入口宽度。",
-          "每月看询问、现场反馈和库存。露天试搭失败，需求还少，暂时不买新架。"
+          "来信里不止一次出现小场地。大台过不了门，也来不及重装。",
+          "拿出一次排练和两块薄板，试出半小时能装好的轻台。",
+          "保留礼堂大台，定期评估新请求。试过院子，再决定暂缓买架子。"
         ],
         "mapping": [
-          "把轻台变成谁来都能搭的两箱器材 → 形成小场地的日常演出能力。",
-          "新询问、搭台反馈和库存一起看 → 帮团队继续判断该不该改变原有能力。"
+          "发现 → 来信里不止一次出现小场地。大台过不了门，也来不及重装。",
+          "调整 → 保留礼堂大台，定期评估新请求。试过院子，再决定暂缓买架子。"
         ],
-        "boundary": "一次成功试演或例行开会不足以说明已有动态能力。还要看这种安排日后能否帮助组织识别新需求，作出投入和调整的选择。",
-        "reflection": "社区厨房以前只做堂食，几户人开始问能不能送餐。什么做法能让厨房判断是临时帮一把还是该长期改变？"
+        "boundary": "一次试演或例会不能证明长期有这种能力。还要看往后能否持续识别变化并调整。",
+        "reflection": "如果很多学校想在走廊看戏，剧团可以请谁带来哪些信息，再决定试什么？"
       },
       "referencesZh": [
         {
@@ -316,42 +353,48 @@
           "use": "支持企业层面的感知、抓住机会和重构及其组织基础；三者不是固定流程或成功保证。"
         }
       ],
-      "title": "The Stage That Wouldn’t Fit",
-      "summary": "The big puppet stage gets stuck in the library doorway. Even in pieces, it would take longer to put up than the forty minutes they’ve been given.",
+      "title": "The Fox Got In First",
+      "summary": "The library door was wide open and our puppet stage was still only halfway through it. On the other side the fox was already shaking hands.",
       "storyParagraphs": [
-        "Nina and Tom carried the puppet stage up to the library door. One end went through. The other hit the frame, and no amount of turning would get it in. The librarian told Nina that the other two branches had doors only a little wider. The company would get forty minutes in the room before each show. Nina looked at the row of hooks already fitted along the top. It would take two people an hour and a half to take the stage apart and put it back together.",
-        "When they unloaded the van at the store, Tom asked, “Didn’t we get a few requests for smaller rooms last month?” Nina pulled up the emails they hadn’t found space for. There were requests for an activity room and a reading corner, the kinds of little venues they’d never agreed to play. Tom suggested trying the spare lightweight boards from the rehearsal room. They gave up one rehearsal slot and still made no promise to the library.",
-        "On the first try, Nina crouched to the height of a child in the audience. From the side she could see a row of shoes. They added a side curtain, numbered the boards and curtains, and asked two cast members who hadn’t seen the build to try. Nina used two boards to narrow the store door to the width of the narrowest branch entrance. The two cast members carried the boxes through. It took them half an hour from opening the boxes to having the stage ready. Only then did Nina write back and take the three bookings.",
-        "After the shows, the lighter stage stayed in two boxes on the shelf near the door. The big stage still went out to halls. Each month Nina set aside half an hour for the person taking bookings to bring in new enquiries and the setup crew to tell her what had been awkward last time. Then they’d see what they could try with what they already had. In the second month there were two requests for outdoor shows. They tried the lighter stage in the yard. A gust slapped the side curtain across an actor’s face. “We’ve only had two requests so far. Let’s hold off on a new frame.” They kept the notes to look at next month if more requests came in.",
-        "When another branch got in touch, the first thing Nina asked for was the door width. On the day of the show, the library opened its doors and two cast members walked in with a box each. Two rows of low stools waited against the wall. The stage was ready by the time the children came in."
+        "Inside the library a child reached out to shake hands with our little fox. The fox politely bowed.",
+        "Tom slipped the puppet off his hand and spoke to me through half a doorway. “We might as well take a bow too. That’s about all the show they’re getting today.”",
+        "We were checking out three library branches. Our stage had wedged in the very first doorway, the back of Tom’s hand against the frame. We’d set it down and got the fox out to entertain the child. Taking it apart and putting it up again took an hour and a half. The library could give us forty minutes.",
+        "Back at the store I opened the requests we’d turned down last month. Activity rooms, reading corners, even a family sitting room. We’d only ever played big halls.",
+        "Tom pulled out two light boards. “Skip a rehearsal and give it a go?”",
+        "On our first run with the new stage I crouched at child height off to one side. Out came the fox. Tom’s trainers were taking a bow right along with the fox.",
+        "We added side curtains, numbered the pieces and packed them into two boxes. We narrowed the storeroom doorway with boards until it matched the smallest library door.",
+        "Two crew members who’d never built this stage carried a box each through the gap. Half an hour later the curtain was up. No trainers in sight. I took all three bookings.",
+        "The big stage still went to the halls. Every month we read new requests to the crew and heard what had given them trouble. If the same kind of place kept coming up we looked around the store for things to try.",
+        "Two people asked for outdoor shows. We took the light stage into the yard. A gust slapped the side curtain across Tom’s face.",
+        "“Only two enquiries. Let’s hold off on a new frame.” We made a note about the wind for next month.",
+        "The branch where we’d got stuck called for another show in a different room. First I asked about the width of the door.",
+        "That day Tom walked straight in, put down the two boxes and shook hands with a child waiting inside.",
+        "“What about the other hand?” the child asked.",
+        "Slowly, out of Tom’s coat pocket came two pointed ears."
       ],
       "overall": "The big puppet stage gets stuck in the library doorway. Even in pieces, it would take longer to put up than the forty minutes they’ve been given.",
       "explanationParagraphs": [
-        "Dynamic capabilities help an organisation notice changes worth responding to, invest in a workable response and rearrange its resources or routines as conditions change. Two boxes and a setup sequence give the company a way to play small venues from then on. Looking at requests, setup problems and spare materials together gives it a way to decide what to try next. Building a stage and being able to decide when and how to change the way you work are different abilities."
+        "Dynamic capabilities let an organisation notice change, choose where to commit resources and adapt its people, tools or routines. The light stage makes small shows possible. Reviewing requests, crew experience and spare materials together helps the company decide which new opportunities to try next."
       ],
       "module": {
-        "intro": "One stage that won’t fit makes the company rethink how it prepares for different venues.",
-        "diagramTitle": "From a Blocked Door to a New Way of Working",
+        "intro": "How can the same company take new kinds of bookings?",
+        "diagramTitle": "From a small doorway to the yard",
         "diagramSteps": [
-          "Link the awkward job to a pattern",
-          "Test with what’s available",
-          "See if a different crew can do it",
-          "Keep what works in use",
-          "Decide what to try next"
+          "Notice",
+          "Commit",
+          "Adapt"
         ],
         "diagramStepNotes": [
-          "Requests for small venues keep coming in, and the large stage can’t be brought in and set up in forty minutes.",
-          "The company gives up a rehearsal slot, uses spare boards and checks what a child can see from the side.",
-          "They number the parts and time two new hands from the doorway to the finished setup.",
-          "The boxes have a place on the shelf, the big stage still goes to halls, and bookings start with the door width.",
-          "The company reviews requests, setup feedback and stock each month. The outdoor test goes badly, and two requests don’t justify a new frame yet."
+          "Small venues keep asking. The big stage won’t fit or go up in time.",
+          "One rehearsal and two boards yield a stage the crew can put up in half an hour.",
+          "Keep the hall stage. Review new enquiries regularly. Test outdoors and hold off on buying a frame."
         ],
         "mapping": [
-          "Two boxes any trained pair can set up → the company gains an everyday ability to play small venues.",
-          "Requests, crew experience and stock reviewed together → the company can decide whether to change how it works again."
+          "Notice → Small venues keep asking. The big stage won’t fit or go up in time.",
+          "Adapt → Keep the hall stage. Review new enquiries regularly. Test outdoors and hold off on buying a frame."
         ],
-        "boundary": "One successful trial or a regular meeting is too little to show dynamic capabilities. Look for whether the arrangements help the organisation identify further changes and actually decide what to invest in and alter.",
-        "reflection": "A community kitchen has always served meals on site. A few households now ask about delivery. How might the kitchen work out whether to help on an ad hoc basis or make a lasting change?"
+        "boundary": "One experiment or meeting is insufficient evidence. Look for an ongoing ability to sense change and act on it.",
+        "reflection": "If schools keep requesting corridor shows, who might bring useful information and what could the crew test?"
       },
       "references": [
         {
@@ -394,42 +437,49 @@
       "mode": "concept-fable",
       "conceptName": "Segmentation, targeting, and positioning",
       "conceptNameZh": "细分、目标选择与定位",
-      "titleZh": "别让十八个人出门",
-      "summaryZh": "办公室要更新十八张头像。林乔只有一个助理，周二早上还有人想租棚拍三套造型。",
+      "titleZh": "她少了半边肩膀",
+      "summaryZh": "照片上的人只剩一边肩膀，旁边倒多了一只小孩的手。照片下面，办公室主任问我周二上午有没有空。",
       "storyParagraphsZh": [
-        "照片上，办公室主任被裁掉了半边肩膀，旁边还留下孩子的一只手。林乔盯着那只手看了几秒，才打开配在照片下面的邮件。「我们周五换网站，有十八个人得重拍。能不能别让他们挨个请假去你那儿？」",
-        "这两个月来找林乔拍肖像的，有人第一句就问多久能拿到，有人想慢慢试几套衣服。公司客户常问的是能不能拍得齐整一点，少耽误上班。今天十一点有个姑娘来拍求职照，赶在下午面试前拿走就好。还有一位舞蹈老师想订周二上午，在棚里拍三套造型。林乔只有一个助理，周二早上她们俩只能去一处。",
-        "她把周二上午留给公司，试着给舞蹈老师改约周末。「周末我要上课，我再问问吧。」林乔听着电话那头挂了，才给办公室回邮件：「我把灯搬过来。每个人来会议室几分钟，拍完就回去。十八张照片用同一面背景，周四交齐。」",
-        "办公室主任有过另一份报价。那间棚便宜些，但十八个人都要过去。她问清楚会议室只占一上午，开始给同事排时间。周二轮到她自己，她把手里的电话递给门边的同事，走进去拍了照片。",
-        "周四，林乔把照片交齐。第二天办公室主任点开新网页，右下角没有了孩子那只手。她往下一滑，一眼就找到了周二替她接电话的小周。"
+        "“能把这只手修掉吗？”",
+        "我把照片放大。办公室主任半边肩膀已经裁掉了，一只小孩的手还紧紧抓着另外半边。那张照片贴在公司的介绍页上。往下一翻，有人在海边，有人在别人的婚礼上。",
+        "我问她有没有原图。",
+        "“算了，周五新网站上线，十八个人都得重拍。周二上午行吗？能不能别让他们挨个请假去你那儿？”",
+        "电话才挂，工作室的门就开了。来拍求职照的姑娘还在喘气。“十二点能拿到吗？”",
+        "“能。”我说，“外套挂这儿。”",
+        "来我这儿拍照的，有人赶时间，有的公司怕员工排队误事。还有位舞蹈老师，问我能不能留周二一整个上午给她换三套衣服，慢慢试。今天正好要给她回话。",
+        "我只有一个助理，一套灯。周二上午，只能去一处。",
+        "我打算把周二留给那家公司，问舞蹈老师周六行不行。",
+        "“周六上课呀。那我再问问别人。”",
+        "办公室主任说另一家影棚便宜些，可十八个人都得出门。我说：“给我借一上午会议室。灯和背景我带来，每个人离开座位几分钟。周四交给你十八张，排在一起正好是一套。”",
+        "她当场订了周二上午。",
+        "那天，主任是第一个。她把电话递给门边的克莱尔。坐下，咔嚓，回去接着说。",
+        "周四交片。周五早上，她发来新网站。两边肩膀总算都在了。",
+        "她还用红笔圈出了一个人。在她下面两排，克莱尔也坐在那面浅灰色的背景前。",
+        "“那天替我接电话的人，你拍得最好。”"
       ],
       "overallZh": "办公室要更新十八张头像。林乔只有一个助理，周二早上还有人想租棚拍三套造型。",
       "explanationParagraphsZh": [
-        "细分是看顾客分别在意什么。林乔发现有的顾客赶时间，有的想多试几种造型，公司客户则想少耽误上班，又要照片放在一起协调。目标选择是把有限的时间先留给哪一类人。定位是让这类顾客知道为何要选你：跟让十八个人分头去棚里相比，林乔能上门拍出一整套风格一致的照片。"
+        "细分是看顾客分别在意什么。目标选择是把有限的时间留给哪类人。定位要说清楚，这类顾客为什么会在几种服务里选你。摄影师能把灯带进办公室，拍出一套整齐的照片，员工只需短暂离开座位。"
       ],
       "moduleZh": {
-        "intro": "同样来拍肖像，顾客想解决的事可以很不一样。",
-        "diagramTitle": "同一个周二上午，先给谁",
+        "intro": "一套灯，周二早上用在哪儿？",
+        "diagramTitle": "十八张照片怎么拍",
         "diagramSteps": [
-          "听顾客先问什么",
-          "找出不同需要",
-          "把时间给一类人",
-          "说清这对他们有什么用",
-          "在现场把话兑现"
+          "细分",
+          "目标选择",
+          "定位"
         ],
         "diagramStepNotes": [
-          "求职者赶在面试前拿照片；舞蹈老师想换三套衣服；公司想少耽误同事上班。",
-          "快取、慢慢试造型、统一拍摄，分别对应不同的使用情境。",
-          "一个助理只能跟一场。周二上午给公司，舞蹈老师便去问了别家。",
-          "跟更便宜的棚拍相比，上门拍摄少了十八趟来回，网站照片也能用同一背景。",
-          "员工轮流进会议室，周四交齐，周五新网页就用上了照片。"
+          "求职照赶时间，舞蹈老师想换造型，办公室怕耽误上班。",
+          "把周二上午留给办公室，也可能失去舞蹈老师的订单。",
+          "一次上门，同一背景。比起便宜的影棚，省去十八趟出门。"
         ],
         "mapping": [
-          "两个月的不同询问 → 按顾客在意的事细分。",
-          "周二的资源安排与上门承诺 → 选择目标，并让目标顾客知道为什么值得选。"
+          "细分 → 求职照赶时间，舞蹈老师想换造型，办公室怕耽误上班。",
+          "定位 → 一次上门，同一背景。比起便宜的影棚，省去十八趟出门。"
         ],
-        "boundary": "一单成交说明这次服务和这家公司的需要匹配。其他公司是否也看重上门、这类客户多不多、服务是否赚钱，要继续观察。",
-        "reflection": "周末做蛋糕的人收到三类询问，有人下午办生日急着取，有人要和孩子一起装饰，有人给办公室订二十份。她只有一台烤箱，周六上午先做哪种，怎样说明自己的做法？"
+        "boundary": "只知道这一次服务合适。类似顾客多不多、上门是否合算，还需继续看。",
+        "reflection": "若优先为舞蹈老师服务，摄影师会怎样安排和介绍这半天？"
       },
       "referencesZh": [
         {
@@ -445,42 +495,50 @@
           "use": "支持细分、目标选择与定位之间的联系，以及面向目标顾客、相对替代方案建立可信价值位置；不证明虚构案例效果或理论首创。"
         }
       ],
-      "title": "Eighteen People, Still at Work",
-      "summary": "An office needs eighteen new portraits. Jo has one assistant, and a dance teacher wants the studio on Tuesday morning too.",
+      "title": "Half a Shoulder Missing",
+      "summary": "The woman in the photo had lost half a shoulder and gained a child’s hand. She wanted to know if I was free Tuesday morning.",
       "storyParagraphs": [
-        "The office manager had lost half a shoulder in the crop, but a child’s hand was still there beside her. Jo stared at the hand for a few seconds before opening the email below the photo. “Our new site goes up on Friday. Eighteen people need new photos. Is there a way to do this without sending them all out to your studio?”",
-        "Over the past two months, some people had asked how soon they could get a portrait. Others wanted time to try on a few outfits. Offices usually asked for matching photos with as little time off the job as possible. A woman was coming in at eleven that morning for a headshot she could take to her afternoon interview. A dance teacher wanted the studio on Tuesday morning for three different looks. Jo had one assistant, and the two of them could spend Tuesday morning in only one place.",
-        "She saved Tuesday morning for the office and offered the dance teacher a weekend slot. “I teach at weekends. I’ll try somewhere else.” The call ended. Jo wrote back to the office. “I can bring the lights over. Each person comes into the meeting room for a few minutes, then goes straight back. Everyone gets the same background, and I’ll have all eighteen photos to you on Thursday.”",
-        "The manager had another offer from a cheaper studio, but all eighteen people would have to go there. Once she knew Jo needed the meeting room for only a morning, she started giving people times. When her own turn came on Tuesday, she handed the office phone to a colleague by the door and went in to have her picture taken.",
-        "Jo sent the full set on Thursday. The next day, the office manager opened the new site. The child’s hand was gone from the corner of her photo. She scrolled down and spotted Claire, who’d covered the phone for her."
+        "“Could you edit that hand out?”",
+        "I enlarged the picture. Half the office manager’s shoulder had been cropped away. A child’s hand still held tight to the other one. This was the company’s staff page. Lower down I saw a beach and somebody else’s wedding.",
+        "I asked if she had the original.",
+        "“Forget it. The new website goes up on Friday. All eighteen of us need fresh pictures. Can you do Tuesday morning? Could you save everybody taking time off to come to you?”",
+        "I’d barely hung up when the studio door opened. The young woman who needed a job application photo was out of breath. “Can I have it by noon?”",
+        "“Yes. Hang your coat here.”",
+        "Some customers needed speed. Offices worried about staff queuing when they should be working. Then there was the dance teacher who wanted to spend the whole of Tuesday morning trying three outfits. I owed her an answer today.",
+        "One assistant. One set of lights. We could only be in one place on Tuesday morning.",
+        "I decided to offer Tuesday to the office and asked the dancer about Saturday.",
+        "“I teach Saturdays. I’ll try somebody else.”",
+        "The manager had a cheaper quote from another studio. But all eighteen would have to go there.",
+        "“Lend me your meeting room for one morning,” I said. “I’ll bring the light and a backdrop. A few minutes away from each desk. By Thursday you’ll have eighteen pictures that look like they belong together.”",
+        "She booked Tuesday morning on the spot.",
+        "The manager went first. She handed her phone to Claire by the door. Sat down, click, and back to her call.",
+        "I sent the pictures on Thursday. Friday morning she sent me the new page. Both shoulders present and correct.",
+        "She’d drawn a little red circle two rows below her. Claire, against the same pale grey backdrop.",
+        "“Best picture of the lot. The one who took my call.”"
       ],
       "overall": "An office needs eighteen new portraits. Jo has one assistant, and a dance teacher wants the studio on Tuesday morning too.",
       "explanationParagraphs": [
-        "Segmentation means looking for meaningful differences in what customers want. Some of Jo’s customers need a photo quickly, some want time to try different looks, and offices need a consistent set with as little time away from work as possible. Targeting means deciding which group to prioritize with limited resources. Positioning gives that group a reason to choose the offer: Jo can make a matching set on-site instead of sending eighteen people to a studio."
+        "Segmentation identifies different customer needs. Targeting selects whom to serve with limited resources. Positioning explains why those people might choose this offer over another. Bringing the studio to the office gives the staff a matching set with only minutes away from work."
       ],
       "module": {
-        "intro": "People can book a portrait for very different reasons.",
-        "diagramTitle": "Who Gets Tuesday Morning?",
+        "intro": "One set of lights, one Tuesday morning.",
+        "diagramTitle": "Eighteen portraits",
         "diagramSteps": [
-          "Listen to what people ask first",
-          "Distinguish the different needs",
-          "Give the time to one group",
-          "State why the offer suits them",
-          "Deliver what was promised"
+          "Segment",
+          "Target",
+          "Position"
         ],
         "diagramStepNotes": [
-          "The job seeker needs hers before an interview. The dance teacher wants three outfits. The office wants little time away from work.",
-          "Quick turnaround, room to experiment and consistency on-site matter in different situations.",
-          "Jo’s one assistant can cover one shoot. Tuesday morning goes to the office, and the teacher will look elsewhere.",
-          "The studio alternative is cheaper. An on-site shoot saves eighteen trips and gives the staff photos a matching backdrop.",
-          "Employees take turns in the meeting room. The whole set arrives on Thursday and goes on the site Friday."
+          "A job seeker needs speed. A dancer wants changes of clothes. An office wants little disruption.",
+          "Reserve Tuesday morning for the office and risk losing the dancer.",
+          "One visit, one backdrop. The cheaper studio means eighteen trips out."
         ],
         "mapping": [
-          "Two months of differing requests → Group customers by what matters to them.",
-          "Tuesday’s schedule and the on-site offer → Choose a target and give that group a reason to choose you."
+          "Segment → A job seeker needs speed. A dancer wants changes of clothes. An office wants little disruption.",
+          "Position → One visit, one backdrop. The cheaper studio means eighteen trips out."
         ],
-        "boundary": "This booking shows the offer suited one office. It leaves open how many other offices value on-site work and whether the service is profitable.",
-        "reflection": "A baker hears from people who need a cake this afternoon, parents who want to decorate one with their children and an office that wants twenty portions. With one oven, who could the baker serve on Saturday morning, and what would make the offer clear?"
+        "boundary": "One good match can’t establish the size of the market or whether travel pays for itself.",
+        "reflection": "If the photographer chose dancers first, how could she organise and describe that morning?"
       },
       "references": [
         {
@@ -529,44 +587,47 @@
       "fieldTitle": "Marketing and advertising",
       "fieldTitleZh": "市场营销与广告",
       "mode": "concept-fable",
-      "title": "Half an Hour Next Wednesday",
-      "summary": "The wheels on both repair stands spin straight. Then Ben sees a rider book a half-hour with a card, taking a slot the shop could have charged for.",
+      "title": "Someone Would Pay for Four Thirty",
+      "summary": "Six euros between two quotes for the same back wheel. I stayed a little longer at the dearer shop to see who’d get half past four on Wednesday.",
       "storyParagraphs": [
-        "Ben pushed his bike to the curb and spun the back wheel. Before it made a full turn, the rim brushed a brake pad. He needed the bike for work on Monday. Both shops on the corner could rebuild the wheel by Saturday. The wheels they’d just finished spun straight in both shops.",
-        "At €78, one shop charged six euros more. The mechanic showed Ben a blank service card. “Sixty days. If the wheel goes out of true on your usual commute, we’ll adjust it once for free. Ring this number to book.” Ben didn’t say yes. The last time he’d taken the bike back, he’d waited through his whole lunch break without getting it looked at.",
-        "A rider came in and handed over an identical card. The mechanic turned to next Wednesday and gave her half past four. Then someone phoned for a price on a wheel adjustment and asked for the same time. The mechanic glanced at his diary. “Eighteen euros. Half past four’s just gone. Can you do five?” He clipped the card beside the half-past-four entry.",
-        "That shop kept one slot open each week for riders coming back with a card. The mechanic gave wheels a final check before handing them over. Of the last ten rebuilds, one had come back for an adjustment. The shop next door did rush jobs and skipped that last check. Its owner looked through his diary. Four of his last ten rebuilds had come back. He’d thought about including an adjustment too. Four half-hours he could have sold would cost him more than charging six euros extra for each of the ten jobs. He kept his quote at €72, with any later adjustment charged separately.",
-        "Ben hadn’t seen those records. He’d seen the mechanic give the rider with the card the half-past-four slot and offer five to the caller willing to pay €18. He went back to the first shop and asked the mechanic to put the expiry date on his card.",
-        "When Ben picked up the bike on Saturday, the mechanic added the wheel number. Ben dialled the number on the card. The phone rang behind the counter. He hung up and slipped the card into his bike bag."
+        "The rain caught up with my back wheel as I pushed the bike into the first shop. One turn, one wobble, one scrape. I needed that bike for work on Monday.",
+        "Both shops on the corner could rebuild the wheel by Saturday. Each had a freshly rebuilt wheel by the door. I gave them a spin. Both ran true. What I wanted to know was how they’d run a month from now.",
+        "The shop that took rush jobs charged seventy-two euros. Come back for an adjustment and you paid again. The other charged seventy-eight and gave you a card. If the wheel went out of true within sixty days of ordinary commuting, one adjustment was free.",
+        "“How do I get an appointment? Last time I spent my whole lunch break waiting and never got a turn.”",
+        "The fitter turned his book round. He saved half an hour every week for a return on a card. Just then a woman wheeled her bike in and pulled out one of those cards.",
+        "“Next Wednesday, half past four?”",
+        "She nodded. He clipped her card to the line. The phone rang. Someone else wanted to pay eighteen euros for a wheel adjustment. Half past four on Wednesday. Could they come at five instead, he asked.",
+        "Once I’d seen what he did with the paying customer I left my bike there.",
+        "On Saturday the fitter filled out a two-part card in blue ink. He filed his copy by the till.",
+        "I only learnt the numbers later, talking to both fitters. The shop with the cards gave each rebuild an extra check. One of the last ten wheels had come back for an adjustment. The cheaper shop did one less check on its rush jobs. Four out of ten had come back.",
+        "I asked the owner who did the seventy-two-euro rush jobs why he didn’t give out cards.",
+        "“Six more euros on ten wheels, that’s sixty. Four visits, half an hour each. In a busy week, if I could have sold all four slots, that’s seventy-two. I can’t give that away.”",
+        "My copy’s still in my coat pocket, with a number to ring. If I ever need it, I hope there’s half an hour for me too."
       ],
       "overall": "The wheels on both repair stands spin straight. Then Ben sees a rider book a half-hour with a card, taking a slot the shop could have charged for.",
       "conceptName": "Signaling",
       "explanationParagraphs": [
-        "Before paying, Ben cannot see how a wheel will hold up after weeks of commuting. One free adjustment within sixty days has practical value and may also signal quality. A shop that sees frequent returns gives up more work to honour it. Using the last ten rebuilds as a rough guide, and assuming each free visit displaces an €18 job, one return would cost €18 in forgone sales. Four would cost €72, more than the €60 extra from adding €6 to ten quotes."
+        "Signalling can help a buyer assess quality that’s hard to observe before purchase. A free adjustment is useful in itself. If honouring the promise takes more billable time at a shop with frequent returns, the card may also convey information about quality."
       ],
       "module": {
-        "intro": "Ben can observe what a shop is willing to commit to, even though he cannot see how the wheel will hold up.",
-        "diagramTitle": "The Slot Behind the Card",
+        "intro": "Suppose each return takes a slot otherwise worth €18.",
+        "diagramTitle": "Offering cards on ten wheels",
         "diagramSteps": [
-          "Notice what is hard to see",
-          "Put the promise in writing",
-          "Watch the shop honour it",
-          "Compare the cost of the same promise",
-          "Use the clue with care"
+          "Premium",
+          "One return",
+          "Four returns"
         ],
         "diagramStepNotes": [
-          "Both newly rebuilt wheels look straight. Ben cares about what happens after weeks of commuting.",
-          "The card offers one free adjustment within sixty days and gives a number to book it.",
-          "A card holder gets half past four, a slot the shop could have sold for €18.",
-          "With one return or four among ten rebuilds, the shops would give up €18 or €72 in saleable time.",
-          "Ben sees a card honoured and checks his own expiry date and phone number. He has not seen the workshops’ records."
+          "Six euros extra per wheel brings in sixty.",
+          "One half-hour appointment is worth eighteen.",
+          "Four half-hour appointments are worth seventy-two, more than the extra sixty."
         ],
         "mapping": [
-          "A booking diary and working phone number → An observable commitment.",
-          "More wheels returning means more free slots → The cost of the same signal can differ across sellers."
+          "Premium → Six euros extra per wheel brings in sixty.",
+          "Four returns → Four half-hour appointments are worth seventy-two, more than the extra sixty."
         ],
-        "boundary": "Ten recent jobs are a small sample, and the time might not always have sold. A warranty can have value without proving quality. If it is easy to evade or just as cheap to offer at either shop, it tells the buyer less.",
-        "reflection": "Two shops can repair a backpack in a day. One will restitch it at no charge if the seam opens within a month. What could show that the promise carries weight, and which shop might find it harder to keep?"
+        "boundary": "Ten wheels are a small sample. Slots may go unsold. Unenforceable promises or similar costs weaken the signal. Neither the card nor the price guarantees quality.",
+        "reflection": "If there are always spare appointments, how much might the promise tell you?"
       },
       "references": [
         {
@@ -582,44 +643,47 @@
           "use": "Supports the author’s retrospective discussion of unobservable traits, observable actions, type-related differences in cost or net benefit, and the limits of signaling."
         }
       ],
-      "titleZh": "下周三那半小时",
-      "summaryZh": "两家店架上的车轮都转得很直。程墨看到有人递出一张卡，把原本能收费的半小时订走了。",
+      "titleZh": "四点半，还有人肯付钱",
+      "summaryZh": "两家车店，修好手里的后轮只差六欧元。我在贵的那家多站了一会儿，想看看谁能约到星期三下午四点半。",
       "storyParagraphsZh": [
-        "程墨把车推到路边，转了转后轮。还没转满一圈，轮圈就蹭了一下刹车片。他周一还得骑它去上班。街口两家车店都能重新编好这个轮子，周六就取车。柜台旁刚修好的轮子转起来也都不晃。",
-        "报价七十八欧元的那家贵六块。技师给他看了张空白卡。「六十天里你照常通勤，车轮要是又偏了，我们免费校一次。按这个号码约。」程墨没急着答应。上次他把车推回店里，等到午休结束也没轮上。",
-        "一个骑车来的姑娘把同样的卡递到柜台。技师翻到下周三，说四点半就能来。紧接着有人打电话来问校轮多少钱，也想约四点半。技师看了眼预约簿：「十八欧。四点半刚约掉，你能五点来吗？」他把那张卡夹在四点半那一行。",
-        "那家店每周先留一格给持卡回来的人。技师交车前会再检查一遍，最近十只重新编过的轮子，有一只回来校过。隔壁店接的是急单，交得快，少一次复查。老板翻了翻自己的簿子，最近十只里有四只回来。他也考虑过包一次校轮。四个原本能收费的半小时，比十单各多收六欧元还贵。他还是把报价写成七十二欧元，回来再调另付。",
-        "程墨没看过两家这些记录。他只看见技师把下周三四点半留给持卡的姑娘，把愿意付十八欧元的人约在五点。他回到第一家，让技师把到期日写在卡上。",
-        "周六取车时，技师填上了轮组号。程墨照着卡上的电话回拨了一声，柜台那头响了起来。他挂了电话，把卡塞进车包。"
+        "我把自行车推进第一家店，雨点刚好追到后轮上。车轮一转，歪一下，蹭一声。周一还得靠它上班。",
+        "街口两家店都说，重新编好，周六取车。门口各有一只刚编好的轮子。我伸手拨了拨，一样稳。我想知道的是，再骑上一个月呢？",
+        "接急单的那家收七十二欧元，以后再调得另付。另一家收七十八，给张小卡。六十天里正常通勤，车轮要是又偏了，免费调一次。",
+        "“怎么约？我上回把午休全搭进去，也没等着。”",
+        "师傅把预约簿转过来。每星期给持卡的人留半小时。话音刚落，一个姑娘推着车进来，掏出同样的卡。",
+        "“下周三四点半，行吗？”",
+        "姑娘点头。师傅把卡夹在那一行。紧接着一通电话进来，有人要付十八欧元调轮子，也想约四点半。师傅只好问他五点行不行。",
+        "我那天等着看完师傅怎么排那个付钱的客人，就把车留下了。",
+        "到了周六，师傅用蓝笔填好两联卡，留下一联夹在收银机旁。",
+        "后来我跟两家师傅聊起这半小时。开卡的这家交车前多查一遍，最近重编的十只轮子，有一只回来调过。另一家接急单，少一次复查，十只里回来四只。",
+        "我问那家接急单的老板：“你怎么不给张卡呢？”",
+        "“十只轮子，每只多收六块，一共六十。四次回调，每次占半小时。要是正忙，四个时段都能另接活，那就值七十二块。我可舍不得白送。”",
+        "那张蓝字卡我还收在外衣口袋里。卡上印着个电话。我只盼真要拨的时候，还能有那么半小时。"
       ],
       "overallZh": "两家店架上的车轮都转得很直。程墨看到有人递出一张卡，把原本能收费的半小时订走了。",
       "conceptNameZh": "信号传递",
       "explanationParagraphsZh": [
-        "顾客下单前，看不出车轮几周后还稳不稳。六十天内免费校一次是一项实际服务，也可能传递质量信息。店里若经常得返工，同样的承诺就要占去更多工位。故事将十单当作粗略估算，假定每次免费回调原本都可收十八欧元。一家若回来一次，占去十八欧元。另一家若回来四次，占去七十二欧元，超过十单合计多收的六十欧元。"
+        "信号传递可以帮助买家判断下单时不易看见的质量。免费回调本身有用。如果返工较多的店兑现承诺要占用更多可收费的时间，同一张卡还可能传递质量信息。"
       ],
       "moduleZh": {
-        "intro": "顾客看不到以后的车轮，可以观察店家愿意承担什么。",
-        "diagramTitle": "一张卡占掉哪个工位",
+        "intro": "假定每个回调时段都能另收十八欧元。",
+        "diagramTitle": "给十只轮子都配卡",
         "diagramSteps": [
-          "当下看不出以后",
-          "把承诺写到卡上",
-          "看一次真实兑现",
-          "比较承担承诺的代价",
-          "带着有限线索做选择"
+          "加价",
+          "回调一次",
+          "回调四次"
         ],
         "diagramStepNotes": [
-          "两家刚修好的轮子都转得直。程墨在意的是通勤几周以后。",
-          "六十天内若再次偏轮，按卡预约免费校一次。",
-          "持卡顾客拿到四点半。同一个时段本可以接十八欧元的活。",
-          "按近期十单估一回和四回，回调占去的工位价值分别为十八和七十二欧元。",
-          "程墨没见过两家账，只见到一回承诺兑现，并核对了自己卡的日期和电话。"
+          "每只多收六欧元，十只多收六十。",
+          "占用一个三十分钟的预约，按一次十八欧元估算。",
+          "四个三十分钟的预约合计七十二，超过多收的六十。"
         ],
         "mapping": [
-          "预约簿和可用电话 → 顾客可以核对的承诺。",
-          "回来的轮子越多，少收钱的半小时越多 → 同一信号由不同的店承担，代价可能不同。"
+          "加价 → 每只多收六欧元，十只多收六十。",
+          "回调四次 → 四个三十分钟的预约合计七十二，超过多收的六十。"
         ],
-        "boundary": "旧记录样本小，工位也未必总能卖出去。售后利于买家，但买贵了或拿到一张卡，都无法保证质量。条款难兑现或两家成本相近时，卡传递的质量信息会变少。",
-        "reflection": "两家修书包的店都能当天交货，一家承诺缝线一个月内开裂就免费重缝。顾客怎样知道这项承诺有分量？对哪家店来说，这句话可能更难兑现？"
+        "boundary": "十只样本很小，空档未必卖得掉。若承诺难兑现或两家成本差不多，信号就弱。卡片和高价都不能保证质量。",
+        "reflection": "如果店里随时都有空档，赠一次回调还能传达多少信息？"
       },
       "referencesZh": [
         {
@@ -657,81 +721,99 @@
       "fieldCode": "0414",
       "fieldTitle": "Marketing and advertising",
       "fieldTitleZh": "市场营销与广告",
-      "title": "The Last Bag of Sample Beans",
-      "titleZh": "最后一包试烘豆",
-      "summary": "Elm Café bought plenty of coffee last year. It is sampling another roaster’s beans, and the van is about to leave. Does the €18 tasting service go in?",
-      "summaryZh": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？",
+      "title": "Elm’s Empty Space",
+      "titleZh": "榆树那一格空着",
+      "summary": "One hand on the van door, the driver waited for the last box of coffee. Joan had her hand on the lid.",
+      "summaryZh": "司机一只手扶着车门，等我把最后一盒咖啡豆递过去。乔安却把手按在了盒子上。",
       "storyParagraphs": [
-        "The driver had lifted the van door. One box in the warehouse was still open. “Does the one for Elm go in?” asked Alice. The sample beans were packed. The service sheet beside them came to eighteen euros, including the beans and a visit to adjust the café’s machine.",
-        "Elm Café had been a big customer last year. That morning its owner had called to say the house beans tasted bitter in a latte and another roaster had already sent samples. Alice showed Joan last year’s order sheet. “Look how much they bought. What’s eighteen euros?”",
-        "Elm chose a supplier around this time each year. Joan worked out what renewing for the coming year would be worth. She took off roasting, delivery and the other costs of keeping Elm supplied, then put the money she’d expect to keep over the year into today’s terms. If Elm renewed, she reckoned it was worth about a hundred euros. She and Alice compared notes on a few recent customers and picked a rough starting figure: among ten cafés in Elm’s position that were already trying someone else’s beans, about five might stay with the usual service.",
-        "“How many extra renewals would we get if we sent samples and helped with the machine?” Joan asked. Alice thought perhaps two more, perhaps only one. Joan pulled the eighteen-euro sheet closer. Two extra renewals would bring in two hundred euros for ten kits, so twenty euros per kit, just above the cost of eighteen. One extra renewal would bring in only ten euros per kit. The kits would lose money at that rate.",
-        "She asked the driver to take Elm’s box. Before sending more, she wanted to compare renewals among similar cafés offered the samples and a machine setup visit and cafés on the usual service. Elm’s owner texted back that she could try the beans at three on Thursday. The space in the van where Elm’s usual weekly order went was still empty. The driver slid the little box in and shut the door."
+        "“Taking Elm’s or not?”",
+        "The driver had lifted the back door. I held out the box of freshly roasted samples. Joan put a hand on the lid. “Let’s work it out first.”",
+        "Elm Café chose a supplier around this time every year. That morning the owner had called. Our beans tasted bitter in milk. A rival’s sample was already sitting beside the till.",
+        "“Look how much they bought last year!” I dug a stack of orders out from under the packing bench. The service slip put our cost for a sample and a visit to tune their machine at just eighteen euros.",
+        "Joan opened a fresh page.",
+        "“If they stay another year, how much do we keep?”",
+        "I took off the usual costs of roasting and delivery and worked out what next year’s contribution was worth in today’s money. About a hundred euros.",
+        "I reached for the box. Her hand was still there.",
+        "“Take ten cafés like Elm, all trying somebody else’s beans. With our usual service how many do you reckon would stay?”",
+        "“Going by the last few, maybe five.”",
+        "“And if we send each one a box and tune their machines?”",
+        "“Seven?” I looked at the eighteen-euro slip. “Could be six.”",
+        "I scribbled on her fresh page. “Ten visits and samples cost a hundred and eighty. Keep two extra cafés and we gain two hundred. If it’s only one, we’re out eighty.”",
+        "A whistle from the van.",
+        "Joan slid the box over. “Try Elm first. Next time we get a group like that, let’s try it with some of them and see how many more renew than with our usual service.”",
+        "As I taped the box shut my phone buzzed. Elm’s reply. “Come for a tasting at three on Thursday.”",
+        "The van had a space for Elm’s order every week. This week it was still empty.",
+        "The driver slid the little box in and shut the door."
       ],
       "storyParagraphsZh": [
-        "司机已经把后门抬了起来，仓库里还剩一只没封口的纸盒。小袁问乔安：「榆树那包放不放？」新烘的豆子装好了，旁边压着一张十八欧元的服务单，算上豆子和上门调咖啡机的时间。",
-        "榆树咖啡馆是去年的大客户。那天早上店主打电话来，说拿现在这款豆做奶咖总嫌苦，另一家供货商已经送了样品。小袁把去年的采购单拿给乔安：「去年他们买了这么多，十八块还舍不得？」",
-        "榆树每年这时候选一次供货商。乔安把这一轮续订能留下的钱算了算。卖豆的钱扣掉烘焙、送货这些开销，再把未来一年能留下的钱折成今天的数，榆树如果续订，估计能留一百欧元。两人对了一下最近遇到的几家店，先拿个大致的数来算：十家像榆树这样已经在试别家豆的老客户，如果照常服务，估计五家会续订。",
-        "「试豆加上调机器，你觉得能多留几家？」乔安问。小袁说兴许能多留两家，也可能就一家。乔安把十八欧元的单子拉近。如果能多留两家，十份试喝多带来的就是两百欧元，平均一份二十，刚比十八多一点。要是只能多留一家，平均一份就十欧元，十八块收不回来。",
-        "她让司机先带上榆树这一盒。其他几家先不送，等有了合适的对照，再看看收过试豆和调机服务的店，与照常服务的店，分别续了几家。榆树的店主只回了一条消息，说周四下午三点可以试豆。原来每周放榆树订单的那块地方还空着。司机把小纸盒往里推了推，关上车门。"
+        "“榆树的，带不带？”",
+        "司机已经抬起后车门。我正要递过去那盒试烘豆，乔安一把按住盒盖。“先算一下。”",
+        "榆树咖啡馆每年这时候挑供货商。早上老板打电话来说，我们的豆子碰上牛奶就发苦。别人家的样品，已经放在他收银机边上了。",
+        "“去年他们买了咱们多少呀！”我从装货台底下翻出一摞旧订单。送一次试烘豆，外加上门调咖啡机，服务单上总共才十八欧元。",
+        "乔安翻开一张新纸。",
+        "“他们要是再跟咱们订一年，能给咱们留下多少？”",
+        "我扣掉烘焙、送货这些日常开销，把往后一年能留下的钱折成今天的数，差不多一百欧元。",
+        "我伸手去拿盒子。她还按着。",
+        "“十家跟榆树差不多、都在试别人家豆子的店，照旧服务，你猜能留几家？”",
+        "“照前几回的情形，估计五家。”",
+        "“每家都送去这么一盒，再调调机器呢？”",
+        "“七家？”我看看那张十八欧的单子。“也可能六家。”",
+        "我拿笔在新纸上划拉了几下。“十份服务要一百八十。多留两家，多回来两百。可要是只多留一家，咱们就得倒贴八十。”",
+        "车门那边响起一声口哨。",
+        "乔安把盒子推给我。“这家先试。下回遇上差不多的店，挑一部分试，看看比照常服务的那批到底能多留几家。”",
+        "我把盒盖封好，手机响了。榆树回了消息。“周四下午三点，过来试吧。”",
+        "车里有一格，每星期都是留给榆树的。这星期还空着。",
+        "司机把那只小盒子往里推了推，关上车门。"
       ],
       "conceptName": "Customer lifetime value",
       "conceptNameZh": "客户终身价值",
       "explanationParagraphs": [
-        "Customer lifetime value estimates the future net contribution of a customer relationship in today’s money. This example looks at just the next year. A renewal worth €100 with a one-in-two chance gives an expected €50. If the tasting service raises that chance to seven in ten, the expected €70 less the €18 paid now gives €52, just €2 more than before. If the service adds only one renewal per ten offers, each offer adds only €10 before its cost."
+        "Customer lifetime value estimates the present value of future net contributions from a customer relationship. Here the horizon is just one year. A renewal is worth an estimated €100. Whether to spend €18 today also depends on how much the service changes renewal chances."
       ],
       "explanationParagraphsZh": [
-        "客户终身价值估算客户关系未来能带来的净贡献，并折成今天的金额。这次只看下一轮续订的一年。续订一家值一百欧元，按五成把握，现有服务对应的预期贡献是五十欧元。若试喝服务能把续订机会提高到七成，七十欧元减去今天的十八，还剩五十二，比原估计多两欧元。多留一家而非两家时，每份服务的预期增量只有十欧元。"
+        "客户终身价值估算客户关系未来能带来的净贡献，并折成今天的金额。这里仅看下一年。榆树若续订，估计值一百欧元。决定今天多花十八欧元，还要比较送与不送能多留住多少顾客。"
       ],
       "overall": "Elm Café bought plenty of coffee last year. It is sampling another roaster’s beans, and the van is about to leave. Does the €18 tasting service go in?",
       "overallZh": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？",
       "module": {
-        "intro": "Compare the extra future contribution a service might bring with what it costs today.",
-        "diagramTitle": "How Many Extra Renewals Would Cover €18?",
+        "intro": "Consider ten similar cafés.",
+        "diagramTitle": "How many extra renewals?",
         "diagramSteps": [
-          "Pick the year to assess",
-          "Work out what one renewal is worth",
-          "Estimate renewals with the usual service",
-          "Count the extra renewals the offer could bring",
-          "Subtract the cost and watch what happens"
+          "Usual service",
+          "Two extra",
+          "One extra"
         ],
         "diagramStepNotes": [
-          "Elm chooses its supplier annually, so Joan looks at the next renewal year.",
-          "After regular costs and allowing for when the money comes in, a renewal is worth about €100 today.",
-          "The rough estimate is five renewals per ten comparable cafés, or €50 of expected contribution each.",
-          "Two extra renewals are worth €20 per kit on average. One extra renewal is worth €10 per kit.",
-          "Each kit costs €18 now. Two extra renewals leave a small surplus, and Elm has only agreed to taste the beans."
+          "Five of ten might stay. Expected contribution averages €50 per café.",
+          "Seven of ten would mean €70 on average. Less €18 leaves €52, up €2.",
+          "Six of ten would mean €60. Less €18 leaves €42, down €8."
         ],
         "mapping": [
-          "Future sales less the costs of serving the account, discounted to today → A comparable value for one renewal.",
-          "Change in expected renewals → The extra contribution a retention offer may bring."
+          "Usual service → Five of ten might stay. Expected contribution averages €50 per café.",
+          "One extra → Six of ten would mean €60. Less €18 leaves €42, down €8."
         ],
-        "boundary": "This estimate covers one year and the costs and contributions in the example. Past purchases can help identify comparable customers. One tasting or renewal cannot tell the roaster how much the service changes renewal rates.",
-        "reflection": "A printer expects four of ten similar customers to renew. Each renewal would contribute €150 in today’s money next year. A €20 proofing service per customer might retain one extra customer. Would it pay on these assumptions, and what change would make you reconsider?"
+        "boundary": "This is a one-year estimate based on assumptions. Past orders, one tasting or a single renewal cannot measure the service’s effect.",
+        "reflection": "If two groups have very different histories of changing suppliers, what might go wrong in a direct comparison?"
       },
       "moduleZh": {
-        "intro": "看这次服务能给未来多带来什么，再和今天要花的钱比。",
-        "diagramTitle": "十八欧元值不值，先算它多留几家",
+        "intro": "先按十家情况相近的店来算。",
+        "diagramTitle": "多留几家才够",
         "diagramSteps": [
-          "先定计算的这一年",
-          "算续订一家能留下多少",
-          "估原本会留几家",
-          "只算服务多带来的续订",
-          "扣成本，再等真实结果"
+          "照常服务",
+          "多留两家",
+          "只多留一家"
         ],
         "diagramStepNotes": [
-          "榆树正值每年的选供应商时间，先看下一轮续订。",
-          "扣掉给客户供货的日常成本，折成今天，若续订约值一百欧元。",
-          "相近的十家，按平常服务粗估五家续订，平均每家预期贡献五十。",
-          "如果增加两家，平均每盒多二十欧元。如果只增加一家，平均只多十欧元。",
-          "每盒现在花十八。多留两家才有小幅正值，榆树答应的是试豆，尚未下单。"
+          "估计十家留五家，平均每家预期贡献五十欧元。",
+          "十家留七家，平均七十。扣掉每家十八，还剩五十二，比原来多二。",
+          "十家留六家，平均六十。扣掉十八，剩四十二，比原来少八。"
         ],
         "mapping": [
-          "未来毛收入减履约成本并折成现值 → 续订给生意带来的可比金额。",
-          "服务后与原本的续订差额 → 留客开支能增加的预期贡献。"
+          "照常服务 → 估计十家留五家，平均每家预期贡献五十欧元。",
+          "只多留一家 → 十家留六家，平均六十。扣掉十八，剩四十二，比原来少八。"
         ],
-        "boundary": "这是个一年期估算，只含题里的净贡献和花费。过去采购帮助挑选可比较的客户，无法直接算出这次服务的效果。一次试喝或续订也不足以验证续订概率变了多少。",
-        "reflection": "一家打印店估计相近的十位老客户平常有四位会续订。若续订，下一年折到今天的净贡献是一百五十欧元。每人送二十欧元的校样服务，估计能额外留一位。按这些假设值不值？什么时候会改变判断？"
+        "boundary": "这是基于假设的一年估算。旧订单、一次试喝或一家续约都不能证明这项服务提高了多少续约机会。",
+        "reflection": "两组店以前选供货商的习惯差很远，直接比较续约率会有什么问题？"
       },
       "mode": "mechanism-explainer",
       "status": "approved",
@@ -766,43 +848,52 @@
       "fieldTitle": "Secretarial and office work",
       "fieldTitleZh": "秘书与办公室工作",
       "mode": "mechanism-explainer",
-      "title": "Which One First?",
-      "summary": "The step-free entrance won't open, someone can't see the sign-up list, and two more requests come in with twenty minutes to spare.",
+      "title": "Twenty Minutes to Sing",
+      "summary": "The woman on the phone said every booking was gone. On my mobile I had a photo from someone who’d pressed the side door button three times.",
       "storyParagraphs": [
-        "At eight forty Mrs Green sent a photo of the side entrance. “Pressed it three times. It won’t open.” She used a wheelchair and the main entrance had steps. Lucy was zooming in on the door button when the phone rang.",
-        "“The booking list’s empty. There’s nothing there!” It was Helen, who’d signed up for the nine o’clock singing session. She’d followed the link in her confirmation email. Meanwhile someone asked again for a receipt they needed next week, and the host wanted to change “solo” to “lead vocal” on the opening slide.",
-        "Lucy covered the mouthpiece and called over to Jo, who was testing the microphone. The building manager confirmed the side door could be opened manually from inside. Jo took her radio and went over. Lucy forwarded the booking link to the colleague who managed the list and asked him to check the system. She took yesterday’s printout from the drawer and slipped it under her clipboard.",
-        "Her colleague sent a screenshot showing last night’s bookings and read out a name added that morning. Lucy sent Helen a different link. The phone went quiet for a moment. “There it is. I can see my name.” Lucy carried on checking people in against the live list her colleague had just checked, asked the host to change the two words on his own slide and set the receipt aside to send before lunch.",
-        "At two minutes to nine Jo called in. “Mrs Green’s through. I’ll stay by the side door a little longer.” Lucy set the song sheets on a low table by the aisle and left a sign pointing people to check-in. Mrs Green passed with a sheet already in her hand."
+        "Twenty minutes to our choir taster session and I already had a hand over the mouthpiece.",
+        "“Jo, side door first!”",
+        "Jo was testing the microphone on stage. “Who’s here?”",
+        "“Mrs Green! The caretaker says it opens from inside.”",
+        "She’d just sent a picture from the ramp. Several tries at the button and the side door was still shut. Her wheelchair couldn’t get up the front steps.",
+        "Helen was still shouting down the phone. “Really! Nobody’s there!”",
+        "She’d followed the link in her booking email. A blank list. She said she’d signed up that morning. I asked her to stay on the line and sent the link to Sam, who handled bookings.",
+        "“How many names can you still see at your end?”",
+        "The host leaned over the desk. Could I change “solo singer” to “lead singer” on the opening slide? Somebody put a request for a receipt in front of me too. Expenses due next week.",
+        "I put the request by my cup and promised the receipt by noon. The host went to change the slide himself. I pulled yesterday’s printout from the drawer and clipped it to a board.",
+        "If those names really were gone, where would I find this morning’s bookings?",
+        "Sam sent a message. “All of yesterday’s are here. Today’s too. Helen, right?”",
+        "He gave me a fresh link. I sent it to Helen. The line went quiet.",
+        "“Oh. I’m first on the list.”",
+        "I put the paper back in the drawer and used the live list Sam had checked. As I signed people in, Jo’s voice came over the radio. “Pushed the door open from inside. Mrs Green’s in. I’ll stay here a bit.”",
+        "The caretaker messaged to say he’d take over at the door before Jo came back. When I looked up, Mrs Green was rolling down the aisle with a song sheet open on her lap.",
+        "“Am I in time?” she asked.",
+        "As the last few people signed in, the host raised a hand. I heard the first “Ah” right beside me."
       ],
       "overall": "The step-free entrance won't open, someone can't see the sign-up list, and two more requests come in with twenty minutes to spare.",
       "conceptName": "Information triage",
       "explanationParagraphs": [
-        "Information triage directs limited time and staff according to urgency, impact and what is verified. Lucy sends someone to help the person waiting outside, asks a colleague to check the booking system and gets a paper list ready. The receipt can wait until later. Checking the system and trying a different link show that the alleged loss of all bookings is a problem with one visitor’s access, so the desk can keep using its normal list."
+        "Information triage directs limited time and people according to urgency, impact and available evidence. Someone is already waiting outside. A report that all bookings are lost needs checking. Once Sam finds the records and Helen sees her name, the desk can update the plan."
       ],
       "module": {
-        "intro": "Act on the immediate access problem while someone checks the claim that could affect many more people.",
-        "diagramTitle": "How to use the next twenty minutes",
+        "intro": "Which tasks can run together?",
+        "diagramTitle": "Twenty minutes before singing",
         "diagramSteps": [
-          "Identify the immediate impact",
-          "Send help to the door",
-          "Check the broader claim",
-          "Give the others an owner or a time",
-          "Update the response"
+          "Send help",
+          "Verify in parallel",
+          "Delegate or defer"
         ],
         "diagramStepNotes": [
-          "Mrs Green is already at the side door and cannot use the steps at the front.",
-          "The building manager confirms Jo can open it manually from inside.",
-          "A colleague finds existing and recent bookings while the paper backup stays at hand.",
-          "The host can edit the slide, and Lucy sets aside time before lunch for the receipt.",
-          "A different link works for Helen, while Jo waits for more arrivals at the side door."
+          "Jo opens the side door and stays for other arrivals.",
+          "Sam checks live bookings. The desk prepares a paper backup and resumes online check-in once the fresh link works.",
+          "The host edits the slide. A receipt needed next week is promised by noon."
         ],
         "mapping": [
-          "Photo of the door → An immediate barrier a colleague can check in person.",
-          "Backup printout → A reversible precaution while the claim is still being checked."
+          "Send help → Jo opens the side door and stays for other arrivals.",
+          "Delegate or defer → The host edits the slide. A receipt needed next week is promised by noon."
         ],
-        "boundary": "The priority would change if checks also found records missing for many people. A loud or quiet message alone gives little evidence of its impact.",
-        "reflection": "Before opening you hear that the accessible lift is out and get a screenshot showing ten bookings missing. Who would handle each, and what would make either one more urgent?"
+        "boundary": "Another blank page might have a different cause. Confirmed missing records would call for new priorities based on scale and time remaining.",
+        "reflection": "If the printout misses today’s bookings, who could investigate while someone else checks people in?"
       },
       "references": [
         {
@@ -818,43 +909,52 @@
           "use": "Supports professional incident-response practices involving initial classification, prioritization, supplementary information, verification, and handoff; it is not treated as the single historical origin of information triage."
         }
       ],
-      "titleZh": "先回哪一条",
-      "summaryZh": "侧门打不开，报名表有人看不见，另外还有两条消息。离合唱课开始只剩二十分钟。",
+      "titleZh": "还有二十分钟开唱",
+      "summaryZh": "电话里的人说，报名名单全空了。我的手机上还有一张照片。侧门外，有人按了三遍按钮。",
       "storyParagraphsZh": [
-        "八点四十，何姨发来一张侧门的照片。“按了三遍。门没开。”她坐轮椅，正门有台阶。林晓把那张照片放大，刚看清照片里的开门钮，一通电话进来了。",
-        "“报名表空了，一条都没有！”电话那头是来参加九点合唱体验课的韩姐。她用的是报名确认邮件里的链接。与此同时，还有人催下周报销要用的收据。主持人也发来消息，问开场投影片上能不能把“独唱”改成“领唱”。",
-        "林晓用手捂住话筒，叫正在试麦的小乔先去侧门。楼里的管理员确认那扇门可以从里面手动打开，小乔带着自己的对讲机跑过去。林晓把报名链接转给管名单的同事，请他先查后台。她把昨天导出的纸名单从抽屉里拿出来，先搁在夹板下面。",
-        "同事发来截图，昨晚的报名还在，又念出今早刚添的一条。林晓把另一个入口发给韩姐。电话里静了一会儿：“有了。我看见自己的名字了。”林晓继续用刚核过的在线名单签到，请主持人自己在投影片上改两个字，把收据留到午饭前发。",
-        "九点差两分，小乔的对讲机响了：“何姨进来了。我先在侧门再等一会儿。”林晓把歌纸摆到通道边上一张矮桌，只留了张纸写着“签到往里走”。何姨经过，手里已经多了一张。"
+        "离合唱体验课还有二十分钟，我的手已经捂在听筒上了。",
+        "“乔，先去侧门！”",
+        "乔正在台上试麦，隔着半个礼堂喊：“谁来了？”",
+        "“格林太太！管理员说从里面推就能开。”",
+        "她刚从坡道发来照片，按了好几次按钮，侧门没开。正门有台阶，她的轮椅上不来。",
+        "电话那头，海伦还在喊：“真的！一个人都没有！”",
+        "她点开报名邮件里的链接，名单一片空白。她说今天早上才报上名。我请她先别挂，转手把链接发给管报名的山姆。",
+        "“你帮我看看，后台还剩多少人？”",
+        "主持人凑过来，让我把第一张投影片的“独唱”改成“领唱”。又有人送来张单子，催着开收据，下星期报销用。",
+        "我把单子搁到茶杯边，约好中午前开收据。主持人自己去改投影片。我翻出抽屉里昨天下班前印的名单，夹上板子。",
+        "万一真没了，今天早上才报的名，该上哪儿去找？",
+        "山姆发来一条消息。“昨天的人都在。今天早上的也在。海伦，对吧？”",
+        "他给我换了一条链接。我发给海伦。电话那边一下安静了。",
+        "“哦，第一行就是我。”",
+        "我把纸名单放回抽屉，照着核对过的在线名单给人签到。对讲机里，乔的声音传过来。“门我从里面推开了，格林太太进来了。我先在这儿待一会儿。”",
+        "管理员回我，等他过去接手，乔再回礼堂。抬眼，格林太太正沿过道过来，膝上已经摊开了一张歌纸。",
+        "“我来得及吧？”她说。",
+        "最后几个人签完到，主持人举起手。第一声“啊”，就是从我身旁唱出来的。"
       ],
       "overallZh": "侧门打不开，报名表有人看不见，另外还有两条消息。离合唱课开始只剩二十分钟。",
       "conceptNameZh": "信息分诊",
       "explanationParagraphsZh": [
-        "信息分流是有限人手下按时限、实际影响和证据安排不同动作。林晓没有把先来的消息都依次做完。她让同事处理有照片、在门外等人的问题，请管理员检查报名后台并准备备用名单。收据的时限较远，能记下以后再做。核验后，全面丢失报名的说法变成一位参与者的访问问题，安排也随之调整。"
+        "信息分诊是在时间和人手有限时，按时限、实际影响和现有证据分配行动。侧门外已经有人在等，整份名单丢失还需验证。后台查到记录，海伦也看见了名字，原来的应急安排就能更新。"
       ],
       "moduleZh": {
-        "intro": "先把能现场确认的到场问题交给离门近的人，同时尽快验证影响可能更大的消息。",
-        "diagramTitle": "二十分钟内怎么分配人手",
+        "intro": "哪些事能分头做？",
+        "diagramTitle": "开唱前二十分钟",
         "diagramSteps": [
-          "辨别即将受影响的人",
-          "派人现场处理",
-          "验证更大范围的说法",
-          "把暂缓的事项排上时间",
-          "按结果更新安排"
+          "先派人",
+          "同时核对",
+          "分出去或稍后做"
         ],
         "diagramStepNotes": [
-          "何姨已经在侧门等，正门的台阶拦住轮椅。",
-          "管理员确认可以从屋内开门，小乔过去。",
-          "同事从后台找到新旧名单，备用表暂留在夹板下。",
-          "主持人能自己改字，收据午饭前再发。",
-          "韩姐换入口就看到报名；小乔继续在侧门等后来者。"
+          "乔去侧门接格林太太，留在门口等后来的人。",
+          "山姆查实时记录，前台备好纸名单。新链接可用后，继续在线签到。",
+          "主持人自己改字。下周才用的收据约好中午前开。"
         ],
         "mapping": [
-          "门口照片 → 可即时确认的到场障碍。",
-          "备用纸名单 → 报名系统仍待查时的可逆准备。"
+          "先派人 → 乔去侧门接格林太太，留在门口等后来的人。",
+          "分出去或稍后做 → 主持人自己改字。下周才用的收据约好中午前开。"
         ],
-        "boundary": "别用这次结果忽视类似消息。如果核对也发现多人的记录缺失，优先顺序应随影响范围和剩余时间变化。",
-        "reflection": "开馆前有人报告无障碍电梯失灵，又收到一张显示十人预约消失的截图。分别交给谁，如何确定哪件事需要升级？"
+        "boundary": "类似消息未必每次都是链接问题。若多人的记录确实缺失，就要按影响和剩余时间重排工作。",
+        "reflection": "如果纸名单漏了今天新报名的几个人，谁适合接着查，谁能先帮大家签到？"
       },
       "referencesZh": [
         {
@@ -893,42 +993,51 @@
       "fieldTitle": "Secretarial and office work",
       "fieldTitleZh": "秘书与办公室工作",
       "mode": "mechanism-explainer",
-      "title": "A Day Too Early for the QR Code",
-      "summary": "A book group visitor can’t open the QR code Rosa printed. The newest draft, the approved replacement and the form in force today are three different sheets.",
+      "title": "Another Scan Won’t Make It Monday",
+      "summary": "The book club visitor had filled in her form. Two scans of the code I’d printed and still the page said it wasn’t open yet.",
       "storyParagraphs": [
-        "“I’ve filled it in. Do I have to scan this too?” the first book group visitor asked. She’d tried the QR code twice. Her phone only said that the page wasn’t open yet. Last night Rosa had searched the shared drive for “visitor form.” This sheet had come up first. She’d printed twenty copies and even enlarged the code a little.",
-        "Two more people had filled it in and were waiting by the desk. Rosa turned the sheet over. At the bottom of the second page it said “Draft 4.” She didn’t make the three write everything again. She opened the front desk’s “Use this form today” page. Version 2 was still current, and it was all on paper. Below it, version 3 was approved for nine on Monday, when the check-in page would go live. The draft she’d printed used the same code, but people were still revising its instructions.",
-        "Rosa put version 2 back on the clipboard. She set the three forms aside together, copied the visitor numbers, names and arrival times into the day’s register and noted which sheets they came from. The first visitor asked whether she should try her phone again. Someone upstairs was already getting the books out. Rosa put the cap back on her pen. “You can go up.”",
-        "At nine on Monday, when the check-in page went live, the desks on both floors put version 3 on their clipboards. Rosa pinned the “Use this form today” page in her browser. A visitor scanned the code and a box for his name appeared. A message pinged from upstairs. “We’ve switched over too.”"
+        "“Shall I move my book and try again?”",
+        "Our first visitor gathered up the novel she’d laid open on the desk. She pointed her phone at the code. Beep.",
+        "“Page not open yet.”",
+        "Upstairs the opening applause had started. She looked at the visitor form she’d filled in. “Can I still go in today?”",
+        "Last night I’d searched the shared drive for “visitor registration”. I’d heard we were switching to scans, so I’d gone straight for the first result with a code. I’d even made it a little bigger before printing twenty copies.",
+        "I slipped her completed form off the clipboard and turned it over. Bottom right, on the back. DRAFT FOUR.",
+        "Oh no. Two more visitors had finished theirs.",
+        "I opened the page our manager kept up to date for reception. “Use this form today.” There was Version Two, paper only. Below it was Version Three, approved to take effect at nine on Monday morning. That was when the scan page would open. My Version Four used the same code. People were still editing the instructions.",
+        "It was Sunday.",
+        "I took the seventeen unused drafts off the desk and put Two back on the clipboard. I collected the three completed drafts separately. I copied each name, visitor number and arrival time into the day’s register, noting which sheet each entry came from.",
+        "The woman still had her phone up, book in her other hand. “One more try?”",
+        "“Go on upstairs,” I said.",
+        "At nine on Monday the page went live. The upstairs desk and I switched to Three together. I pinned “Use this form today” to the top of my browser.",
+        "A young man took out his phone. Beep.",
+        "He typed his name on the screen, tucked his book under his arm and went upstairs.",
+        "A message appeared at the bottom of my screen.",
+        "“Ours works too.”"
       ],
       "overall": "A book group visitor can’t open the QR code Rosa printed. The newest draft, the approved replacement and the form in force today are three different sheets.",
       "conceptName": "Record version control",
       "explanationParagraphs": [
-        "Version control lets people see which document is a draft, which has been approved and when the approved version comes into force. Rosa prints a draft whose QR code cannot work yet. The official page identifies the current paper form, and she keeps a trace of where the earlier entries came from. Both desks switch together when the approved replacement takes effect."
+        "Record version control tracks a document’s status, effective date and authorised access point. A shared drive may show a working draft. An approved update may still be waiting to take effect. Reception checks the designated page and notes the sources of entries already made."
       ],
       "module": {
-        "intro": "Approval and effective date tell the desk which form it can use now.",
-        "diagramTitle": "Which form is in force today?",
+        "intro": "Read the version number alongside the effective time.",
+        "diagramTitle": "Which sheet belongs on the clipboard?",
         "diagramSteps": [
-          "Spot the wrong form",
-          "Check the official page",
-          "Reconcile existing entries",
-          "Switch at the effective time",
-          "Make the right form easy to find"
+          "Four",
+          "Two",
+          "Three"
         ],
         "diagramStepNotes": [
-          "The first visitors cannot open the QR page and the footer says Draft 4.",
-          "Version 2 is current and the approved version 3 starts Monday at nine.",
-          "Rosa moves the necessary details into the valid register and records where they came from.",
-          "Both desks put out version 3 when its live sign-in page opens.",
-          "Rosa pins the official page and the upstairs desk confirms the switch."
+          "A working draft. The instructions are still changing.",
+          "Paper remains current on Sunday. Staff transfer entries and record their sources.",
+          "Approved for Monday at nine, when the scan page and both desks switch together."
         ],
         "mapping": [
-          "Versions 3 and 4 share a code → The code itself cannot establish approval.",
-          "Source sheets and a correction trail → Later users can see how the entries got into the valid record."
+          "Four → A working draft. The instructions are still changing.",
+          "Three → Approved for Monday at nine, when the scan page and both desks switch together."
         ],
-        "boundary": "The institution’s rules and the sensitivity of the information determine what is retained and who can see it. A new version may also depend on a related process going live.",
-        "reflection": "A club has an approved lending form for next month and a newer draft with an extra field. Which form should it use tonight, and how should it deal with forms already signed in error?"
+        "boundary": "Activation may depend on other processes. Retention and access should follow organisational rules and the sensitivity of the records.",
+        "reflection": "If nine arrives before the scan page is ready, who could confirm the fallback procedure?"
       },
       "references": [
         {
@@ -944,42 +1053,51 @@
           "use": "Supports conceptual reference on superseded status, version relationships, and historical traceability; the document is historical and no longer current, so it is not treated as present-day law or certification requirements."
         }
       ],
-      "titleZh": "二维码还早了一天",
-      "summaryZh": "读书会来客扫不出罗茵刚印的码。共享盘里最新的版本、已批准的版本和今天能用的版本各是不同的一张。",
+      "titleZh": "再扫一次，也到不了明天",
+      "summaryZh": "读书会的客人已经填好了表。她拿手机扫了两次。屏幕上都说，页面还没开放。",
       "storyParagraphsZh": [
-        "“我填完了。这个也要扫吗？”读书会的第一位来客问。她已经对着二维码试了两回。屏幕上只有一行小字，说页面还没开放。罗茵昨晚在共享盘搜“访客登记”，第一个结果就是这张。她印了二十张，还调整了一下扫码区的大小。",
-        "后面两位也填完了，正站在桌边等。罗茵把表翻过来，看见第二页下面印着“草稿四”。她没叫三个人先重写，打开主管给前台留的“现在用哪张”。那一栏仍放着第二版，只在纸上登记。下面列着第三版，标着“已批准，尚未生效”，周一九点随扫码页面一起启用。她印的第四版有同一个码，却还在请同事改说明。",
-        "罗茵先把第二版放回夹板。三张误用的表她一张张收好，把访客编号、姓名和到场时间转入当天的登记册，旁边记下原表的来处。第一位来客问她还要不要再试手机。楼上有人把书拿了出来，罗茵把笔帽扣上，说：“您上去吧。”",
-        "周一九点，系统的扫码页开放，两层前台才把夹板一起换成第三版。罗茵顺手把网页里那个“现在用哪张”的入口钉到浏览器顶端。一位来客刚扫完，屏幕上跳出名字一栏。她听见楼上传来同事的消息声：“这边也换好了。”"
+        "“我把书拿开，再扫一次？”",
+        "第一位来客把桌上摊开的小说抱回怀里，举着手机，对准二维码，嘀。",
+        "“页面尚未开放。”",
+        "楼上已经响起读书会的开场掌声。她看看早就填好的访客表：“那我今天还能进去吗？”",
+        "昨天晚上，我在共享盘里搜了“访客登记”。自从听说要改扫码登记，我就认准了第一条带码的结果。我嫌它不够大，还特地放大了一点，印了二十张。",
+        "我把她填好的表从夹板上抽下来，翻了个面。背面右下角印着“草稿四”。",
+        "糟了。第二个、第三个客人也已经填好了。",
+        "我打开主管专给前台更新的网页，“今天用哪张”。那一栏放着第二版，只在纸上登记。下面还有个第三版，已批准，周一早上九点生效。扫码页面到那时才开。我印的第四版用的也是这个码，旁边的说明还没改完呢。",
+        "今天星期天。",
+        "我先把那十七张没填的草稿撤下柜台，给夹板换回第二版。填好的三张另外收好。姓名、访客号、到场时间，我一一抄进当天的登记簿，旁边记下各自是哪张表转来的。",
+        "那位女士还举着手机，另一只手抱着书。“我再试试？”",
+        "“您上楼吧！”我说。",
+        "周一早上九点，扫码页面开了。我和楼上的同事一起换上第三版。我把“今天用哪张”钉在浏览器顶端。",
+        "一个男生拿起手机。嘀。",
+        "他在屏幕上写下自己的名字，把书夹到胳膊底下，上楼去了。",
+        "电脑右下角跳出一条消息。",
+        "“我们这儿也能扫了。”"
       ],
       "overallZh": "读书会来客扫不出罗茵刚印的码。共享盘里最新的版本、已批准的版本和今天能用的版本各是不同的一张。",
       "conceptNameZh": "记录版本控制",
       "explanationParagraphsZh": [
-        "版本控制记录文件状态、允许使用的时点和取用位置。罗茵印的是协作草稿，二维码本来还没启用。她从受控入口取回仍在用的纸表，把已经填写的记录关联回原表。下一版到生效点才同步启用，前台后来能从明确的入口取到正在使用的表。"
+        "记录版本控制要标明文件处在哪个阶段、从何时开始用、到哪里取。共享盘能搜到草稿，批准过的新版也可能没到启用时间。前台根据指定入口选当天生效的表，并记下已填记录的来源。"
       ],
       "moduleZh": {
-        "intro": "看批准状态和启用时间，才能决定现在该把哪张表给来客。",
-        "diagramTitle": "今天该用哪张",
+        "intro": "把版本号和生效时间放到一起看。",
+        "diagramTitle": "夹板上该放哪一张",
         "diagramSteps": [
-          "发现用错的表",
-          "核对发布入口",
-          "修正已形成的记录",
-          "按时切换",
-          "让后来者拿对表"
+          "第四版",
+          "第二版",
+          "第三版"
         ],
         "diagramStepNotes": [
-          "首批来客扫不开码，表尾写着草稿四。",
-          "版本二当前生效，版本三已批准但周一九点才生效。",
-          "三张误用表转入有效登记并留下原件关联。",
-          "线上扫码页面开放时，两处一起把三版放上夹板。",
-          "固定住当前受控入口，楼上回复换用完成。"
+          "协作草稿，说明仍在修改。",
+          "周日仍用纸表，误填的记录转入登记簿并注明出处。",
+          "已经批准，周一九点扫码页开放时，两处前台一起启用。"
         ],
         "mapping": [
-          "版本三与版本四共用一个码 → 看二维码无法辨别批准状态。",
-          "原表和更正记录关联 → 以后看得出每条信息是如何进入有效记录的。"
+          "第四版 → 协作草稿，说明仍在修改。",
+          "第三版 → 已经批准，周一九点扫码页开放时，两处前台一起启用。"
         ],
-        "boundary": "留存哪些资料、允许谁访问，应按机构规定和实际敏感程度处理。新版本还可能依赖其他流程同步就绪。",
-        "reflection": "社团的新版借用协议已批、下月启用，最新草稿多了一栏。今晚借出的设备该用哪张，已经签错的怎么留记录？"
+        "boundary": "启用还会依赖其他流程就绪。原始记录由谁保管、保留多久和谁能看，要按机构规定和资料敏感程度处理。",
+        "reflection": "如果时间到了，扫码页还没开，前台应向谁核实备用办法？"
       },
       "referencesZh": [
         {
@@ -1018,43 +1136,50 @@
       "fieldTitle": "Secretarial and office work",
       "fieldTitleZh": "秘书与办公室工作",
       "mode": "concept-fable",
-      "title": "Two Boxes to Pick Up",
-      "summary": "Gail has fifty minutes to change a line about a speaker, get six signatures and make the printer’s delivery cutoff.",
+      "title": "I’ll Pick Up Both Boxes",
+      "summary": "One line to change in the handbook, on a badge and on the sign-in sheet. Next morning at seven I was hauling two boxes of handbooks from the print shop.",
       "storyParagraphs": [
-        "The printer’s van left at eight the next morning. If Gail uploaded the files by four, it would drop two boxes of programmes at the training room. At ten past three she’d just opened the upload page when the speaker sent a message. “I’ve moved departments. Could you change the line under my name?”",
-        "Gail changed it on the programme, the badges and the sign-in sheet. The green change form still had six blank boxes. The office always had six people sign it in order. Last time a room changed, one of those six had remembered that new direction signs were needed. Gail took the form to the content lead and the front desk, and they checked the files they used. The venue lead and caterer signed quickly. Next came the technician, who was doing a sound check in the hall and couldn’t reply.",
-        "Gail pulled the technician’s sheet out of the folder. It only said when to turn on each microphone. The speaker’s name wasn’t on it. The finance quote went by head count. She put both sheets back. When the technician returned, the first thing he asked was, “Has the stage time changed too?” Gail shook her head. The last box was signed at three fifty-three. She clicked Upload. Eight to ten minutes, the screen said. After four the printer phoned. “We can print it. You’ve missed the van, though.”",
-        "At seven the next morning Gail collected both boxes from the shop. The tram entrance was packed. She had to set one box down by her foot before pushing the other one inside.",
-        "Before the next session a participant corrected the name they’d signed up with. The new green form asked what else would change. Gail circled the badge and the sign-in sheet. One person checked the spelling, another checked the list, and the print files cleared by three thirty-one. She kept the old room-change form nearby. If they moved rooms again, they’d still need whoever made the signs."
+        "At seven I had one foot on the tram and one on the pavement. I set one box of handbooks at my feet and shoved the other inside. The doorway was packed.",
+        "It began at ten past three the afternoon before.",
+        "The printer had just called. “Finish the upload by four and the eight o’clock van can take them to your training room tomorrow.” I’d barely opened the upload page when the speaker emailed.",
+        "“I’ve changed departments. Could you fix the line under my name?”",
+        "I changed the department in the handbook, on the badge and on the sign-in sheet. Then I looked down at the green change form. Six boxes. Six people had to sign in order.",
+        "When we moved rooms last time, one of those six had remembered the signs at the school gate.",
+        "The editor and the front desk soon checked their files. The people handling the room and food signed too. Just the sound technician and the accountant left. The technician was running a sound check in the hall. No answer.",
+        "I pulled up a chair beside the phone and looked at the sound sheet. Which microphone to switch on and when. It didn’t even have the speaker’s name. The quote in the finance file went by headcount.",
+        "First thing the sound technician asked on coming back was, “Has the time changed too?”",
+        "I shook my head.",
+        "Last signature, 3.53. Click to upload. Estimated time remaining, eight to ten minutes.",
+        "After four the printer rang. “We can print. You’ve missed the van, though. Can you pick the boxes up yourself?”",
+        "A month later, as we prepared for the next session, a participant spotted a spelling mistake in her name. The office had changed the rules. Checks now depended on which materials were affected. A new line on the green form asked, “What else changes?”",
+        "I circled badge and sign-in sheet. The editor checked the badge with me. Reception checked the list. I wrote myself a note. “Room change? Check signs at gate.” I started the upload at 3.31 with nearly half an hour to spare.",
+        "This time the printer replied before four.",
+        "“Eight tomorrow morning, straight to the training room?”"
       ],
       "overall": "Gail has fifty minutes to change a line about a speaker, get six signatures and make the printer’s delivery cutoff.",
       "conceptName": "Coordination cost",
       "explanationParagraphs": [
-        "Coordination has costs in time, communication and rework. Moving a session can affect many people and materials, including the direction signs. Changing the speaker’s department affects only three documents, but waiting on six people makes Gail miss the van. Identifying the affected materials lets the team choose who needs to check each change and still involve more people when dependencies make that worthwhile."
+        "Coordination cost includes the time, communication and rework needed to align interdependent tasks. Moving rooms affects signs. Changing a department touches only three documents but the team waits for six approvals in order. With upload time still needed, staff miss delivery."
       ],
       "module": {
-        "intro": "Let the effects of the change determine who needs to check it.",
-        "diagramTitle": "What else changes when one line changes?",
+        "intro": "Who needs to check which change?",
+        "diagramTitle": "Trace the effects",
         "diagramSteps": [
-          "Find every copy of the line",
-          "Remember why wider checks exist",
-          "Check what the other teams use",
-          "Track the cost of waiting",
-          "Match the next review to the impact"
+          "Earlier process",
+          "Cost",
+          "Revised process"
         ],
         "diagramStepNotes": [
-          "Gail updates the programme, badges and sign-in list.",
-          "On a prior room change someone caught a need for new signs.",
-          "The sound sheet and quote do not use the speaker’s details.",
-          "Seven minutes remain but uploading takes at least eight.",
-          "The name correction goes to two people; a room change still includes the signage team."
+          "Even when sound and pricing are unchanged, all six sign in sequence.",
+          "At 3.53 seven minutes remain. The upload needs at least eight, so pickup replaces delivery.",
+          "The office routes checks by impact. For a corrected name the editor checks the badge and reception checks the sign-in list."
         ],
         "mapping": [
-          "Six sequential approvals → One unavailable reviewer can hold up the whole process.",
-          "Does a material use the changed field? → Evidence for choosing relevant reviewers."
+          "Earlier process → Even when sound and pricing are unchanged, all six sign in sequence.",
+          "Revised process → The office routes checks by impact. For a corrected name the editor checks the badge and reception checks the sign-in list."
         ],
-        "boundary": "Required approvals and safety checks still apply. If the effects are uncertain, find the dependencies before narrowing the review.",
-        "reflection": "A film screening changes its subtitle and later moves its start time. What would each change affect, and who needs to know?"
+        "boundary": "Required approvals and safety checks still apply. When effects are unclear, ask the relevant people. The number of letters changed is a poor guide.",
+        "reflection": "If one digit changes in a room number, whose work might change with it?"
       },
       "references": [
         {
@@ -1070,43 +1195,50 @@
           "use": "Supports process-design reasoning that compares coordination mechanisms based on task and resource dependencies; a single case is not treated as a universal causal law."
         }
       ],
-      "titleZh": "箱子要自己来取",
-      "summaryZh": "离送印还有五十分钟，李芸得改一行讲师信息。绿色单还要六人签完，印厂的车可不等人。",
+      "titleZh": "我去取那两个箱子",
+      "summaryZh": "手册、胸牌、签到页，改的都是同一行。第二天早上七点，我却要自己去印厂抱两箱手册。",
       "storyParagraphsZh": [
-        "印厂的车明早八点发。如果四点前把文件传完，明早这两箱手册就能送到培训教室。三点十分，李芸刚把上传页面打开，讲师发来一句：“我换部门了，名字下面那一行麻烦改一下。”",
-        "李芸换掉手册、胸牌和签到页上的那一行。绿色变更单上却还有六个空格，办公室一直让六个岗位按顺序签。上回换教室，全靠六个人里有人记得提醒做指路牌。李芸拿着绿单去找内容和前台，两边分别核了自己用的文件。场地和餐饮很快签了，下一格要等技术。技术正在礼堂试音，回不了消息。",
-        "李芸把这次用的技术表从文件夹里抽出来。上头只写着几点开哪支麦克风，找不到讲师的名字。财务用的报价也是按人数算的。她把这两张放回去。技术同事回来一看，问的第一句是：“上台时间也改了？”李芸摇头。最后一格签齐时三点五十三。她点上传，页面显示还要八到十分钟。四点过后印厂打来电话：“能印。明早那个车，您赶不上了。”",
-        "第二天七点，李芸在店里抱起两个箱子。电车门口站满了人，她只好先把一个箱子放到脚边，再把另一个往里推。",
-        "下一场培训有位来听课的人说报名时写错了姓名。新绿单上有一栏问哪里会跟着变，李芸圈了胸牌和签到页。有人核拼写，有人核名单，打印包三点三十一就验完了。她把上次那张“换教室”的旧单留在一旁，下回若再搬教室，还得找做指路牌的人。"
+        "早上七点，我一只脚踩进电车，另一只脚还在人行道上。我把一箱手册搁到脚边，把另一箱往里推。车门口站满了人。",
+        "事情得从昨天下午三点十分说起。",
+        "印厂刚来电话：“四点前传完，明早八点那趟车给您送到培训教室。”我刚打开上传页，讲师发来一封邮件。",
+        "“我调部门了，名字底下那一行，帮我改一下。”",
+        "我换好手册、胸牌和签到页上的部门，低头看那张绿色的变更单。六个格子，得找六个岗位按顺序签。",
+        "上回临时换教室，全靠其中一个人想起来，校门口的指路牌也得改。",
+        "编辑和前台很快就对好了文件。场地、餐饮也都签了。还剩技术和财务。技术在礼堂试音，电话没人接。",
+        "我拖了把椅子坐在电话旁边，翻着技术那张表。几点钟，开哪支麦克风。上头连讲师的名字都没有。财务那份报价，也只按人数算钱。",
+        "等技术回来，头一句就问：“上台时间也改了？”",
+        "我摇头。",
+        "最后一个签完，三点五十三。点上传。估计还需八到十分钟。",
+        "四点过后，印厂打来电话。“能印。明早那趟车可赶不上啦。您能自己来取吗？”",
+        "一个月后筹备下一场培训，有位学员说自己报名时把名字写错了一个字。办公室改了规矩，按受影响的材料找人核对。新绿单上多了一栏，“改了这里，还有哪儿跟着变？”",
+        "我圈出胸牌和签到页，编辑跟我对好胸牌，前台核完签到页。我往新单子边上记了句“换教室要查校门口的牌子”。三点三十一，给上传留了快半小时。",
+        "这一次，印厂的回信赶在四点前到了。",
+        "“明早八点，送到培训教室？”"
       ],
       "overallZh": "离送印还有五十分钟，李芸得改一行讲师信息。绿色单还要六人签完，印厂的车可不等人。",
       "conceptNameZh": "协调成本",
       "explanationParagraphsZh": [
-        "协调成本是把互相依赖的工作对齐时花掉的时间、沟通和返工。换教室会牵动指路牌等多处，要多人核对。改讲师部门只影响三份纸面材料，六人顺序签反而让送印错过配送。用实际受影响的材料决定谁核对，可以节省等待，同时保留大改动需要的协调。"
+        "协调成本是让互相依赖的工作对得上所花的时间、沟通和返工。换教室会牵动指路牌。改部门只影响三份纸面材料，却得等六岗依次签完。上传也要时间，最后只好自己去取货。"
       ],
       "moduleZh": {
-        "intro": "找出一项改动会影响哪些材料和人，据此安排复核。",
-        "diagramTitle": "一行字改完之后",
+        "intro": "同一张绿单，哪些人真的要核对？",
+        "diagramTitle": "把改动追到具体材料",
         "diagramSteps": [
-          "找出同一行出现的地方",
-          "记录为什么曾让多人核对",
-          "对照真实依赖",
-          "看等待的实际代价",
-          "按影响安排下次确认"
+          "先前",
+          "代价",
+          "后来"
         ],
         "diagramStepNotes": [
-          "手册、胸牌、签到页都得换。",
-          "上次搬教室时，及时发现要重做指路牌。",
-          "本次的设备表和报价中没有讲师名。",
-          "签齐已三点五十三，来不及做上传校验。",
-          "名字只需相关两方核对，换教室仍叫上路牌等相关方。"
+          "即使技术表和报价不变，也按顺序等所有人签。",
+          "三点五十三分还剩七分钟，上传至少八分钟，没赶上配送。",
+          "办公室按影响安排核对。改学员姓名，编辑看胸牌，前台看签到页。"
         ],
         "mapping": [
-          "六格依次签 → 一个无人响应的格会推迟后面的步骤。",
-          "材料是否引用改动字段 → 选择相关核对者的证据。"
+          "先前 → 即使技术表和报价不变，也按顺序等所有人签。",
+          "后来 → 办公室按影响安排核对。改学员姓名，编辑看胸牌，前台看签到页。"
         ],
-        "boundary": "仍须执行组织要求的审批和安全核对。影响不明确时，应查清依赖并找有关的人，不能凭表面改动字数决定。",
-        "reflection": "展映活动改了副标题，后来又把开始时间推迟。两次各要核对什么，哪些人必须知道？"
+        "boundary": "机构要求的审批和必要的安全核对仍要执行。影响不明时要找相关人查清，不能只看改了几个字。",
+        "reflection": "如果教室号码只改了一位数字，哪些人的工作可能要跟着变？"
       },
       "referencesZh": [
         {
