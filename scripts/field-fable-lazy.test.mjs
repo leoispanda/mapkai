@@ -63,12 +63,13 @@ function reader() {
   Object.assign(ctx, {
     escapeHtml: String, resetCategorySongModules: blank, refreshCategorySongModules: blank,
     getConceptFableDetailMetaText: blank, renderStoryDetailHeader: String, renderKnowledgeCrossLinks: blank,
-    renderConceptFableModule: blank, renderSubjectPractice: blank, renderStoryMusic: blank, renderStoryMusicVideo: blank,
+    renderSubjectPractice: blank, renderStoryMusic: blank, renderStoryMusicVideo: blank,
     renderSiblingConceptFables: blank, renderStoryRatingPanel: blank, renderStoryNavigation: blank,
     loadStoryRatingForArticle(id) { ratings.push(id); }, normalizeRoute: String,
   });
   ctx.document.getElementById = id => id === 'conceptFableReader' ? target : null;
   vm.runInContext(source.slice(source.indexOf('const fieldFableRequests ='), source.indexOf('function renderStoryMap()')), ctx);
+  vm.runInContext(source.slice(source.indexOf('function renderConceptFableModule('), source.indexOf('const storyThemeSongIds =')), ctx);
   function open(id, lang = 'en') {
     ctx.window.location.pathname = '/concept-fables/' + id;
     vm.runInContext('currentLanguage = ' + JSON.stringify(lang), ctx);
@@ -143,4 +144,29 @@ test('HTTP errors, mismatched revisions and wrong articles allow a fresh retry',
   requests.at(-1).resolve(response(payload));
   await pending;
   assert.ok(target.innerHTML.includes(first.storyParagraphsZh[0]));
+});
+
+test('the story reader displays the complete learning material in both languages', async () => {
+  const { ctx, target } = reader();
+  for (const lang of ['en', 'zh']) {
+    vm.runInContext('currentLanguage = ' + JSON.stringify(lang), ctx);
+    const suffix = lang === 'zh' ? 'Zh' : '';
+    for (const { id } of originals) {
+      const { article } = body(id);
+      ctx.window.location.pathname = '/concept-fables/' + id;
+      ctx.renderConceptFableDetail(id, article);
+      const html = target.innerHTML;
+      const m = article['module' + suffix];
+      const refs = article['references' + suffix];
+      assert.ok(html.includes('class="concept-module-diagram"'), id);
+      assert.equal(html.split('class="concept-module-step-number"').length - 1, m.diagramSteps.length, id);
+      assert.ok(html.includes('class="concept-module-mapping"'), id);
+      assert.ok(html.includes('class="concept-module-boundary-grid"'), id);
+      assert.ok(html.includes('class="concept-module-references"'), id);
+      for (const value of [m.intro, m.diagramTitle, ...m.diagramSteps, ...m.diagramStepNotes,
+        ...m.mapping, m.boundary, m.reflection, ...refs.flatMap(r => [r.citation, r.url, r.use])]) {
+        assert.ok(value.trim() && html.includes(value), id + ' ' + lang + ' missing ' + value);
+      }
+    }
+  }
 });

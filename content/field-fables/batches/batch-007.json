@@ -35,20 +35,25 @@
       ],
       "module": {
         "intro": "Who can move the line?",
-        "diagramTitle": "One measure for both sides",
+        "diagramTitle": "What authority is needed to widen a walkway?",
         "diagramSteps": [
-          "Published rule",
-          "Independent review",
-          "At the sale"
+          "Find the rule in force",
+          "Distinguish reasons from powers",
+          "Check exceptions",
+          "Seek independent review",
+          "Decide again and apply the rule"
         ],
         "diagramStepNotes": [
-          "This town requires 1.8 metres. A written order can temporarily increase the width in specified circumstances.",
-          "No special order covers Saturday. The reviewer removes the demand and sends the plan back for reconsideration.",
-          "The four tables are approved. Legs and boxes must still stay clear of the lane."
+          "Check how much space the town’s published rule requires stalls to leave.",
+          "Past crowding explains the concern. Changing the standard requires authority.",
+          "Works or major events can justify a temporary order. Check whether one covers this sale.",
+          "The town’s separate review office can examine the basis for the demand and set it aside if unsupported.",
+          "The permits desk reconsiders the plan. Even after approval the sellers must keep the walkway clear."
         ],
         "mapping": [
-          "Published rule → This town requires 1.8 metres. A written order can temporarily increase the width in specified circumstances.",
-          "At the sale → The four tables are approved. Legs and boxes must still stay clear of the lane."
+          "Ordinary requirement → The first line leaves 1.8 metres and the officer moves it another 40 centimetres",
+          "Missing authority → There is a photo of a crowd but no written order for Saturday",
+          "A duty for sellers → The parent and daughter move the table and boxes after the officer spots a leg over the line"
         ],
         "boundary": "This fictional process illustrates one part of the rule of law. Powers, exceptions and procedures vary. Review alone cannot ensure every rule is just.",
         "reflection": "If a temporary order existed, what would tell you whether it covered this sale?"
@@ -93,20 +98,25 @@
       ],
       "moduleZh": {
         "intro": "谁能移动这条线？",
-        "diagramTitle": "两次用同一把尺",
+        "diagramTitle": "临时加宽通道要有什么依据",
         "diagramSteps": [
-          "公开规则",
+          "找到现行规则",
+          "区分理由与权限",
+          "核查例外",
           "独立复核",
-          "现场执行"
+          "重新决定并执行"
         ],
         "diagramStepNotes": [
-          "小镇要求留一米八，特定情形可用书面决定临时加宽。",
-          "查不到周六适用的特别决定，复核室撤掉重画要求，交回窗口重审。",
-          "获批摆四张桌子，桌脚和箱子仍要留在线内。"
+          "先看小镇公布的要求，明确摊位本来要留多宽。",
+          "过去的拥堵解释了担忧，能否改变标准还要找授权。",
+          "遇到施工或大型活动可有临时决定，还得确认决定是否覆盖这次义卖。",
+          "镇里由独立于许可窗口的复核室查明依据，撤销缺少依据的要求。",
+          "许可窗口按适用规则重审，获批后摆桌也得守住通道。"
         ],
         "mapping": [
-          "公开规则 → 小镇要求留一米八，特定情形可用书面决定临时加宽。",
-          "现场执行 → 获批摆四张桌子，桌脚和箱子仍要留在线内。"
+          "一般要求 → 原线离路边一米八，许可员向里挪了四十厘米",
+          "缺少特别依据 → 找到了堵路照片，却没有这个周六的书面决定",
+          "规则也约束摊主 → 许可员指出桌脚越线，两人把桌子和书箱挪了回去"
         ],
         "boundary": "虚构小镇只示范了法治的一环。不同地方的权限、例外和程序有别。能复核也不保证每条规则都公正。",
         "reflection": "假如临时决定确实存在，怎样查它是否适用于这次义卖？"
@@ -177,22 +187,27 @@
       ],
       "moduleZh": {
         "intro": "比较两案中真正影响决定的事实。",
-        "diagramTitle": "那一行字改变了什么",
+        "diagramTitle": "同一条判例规则为什么有两种结果",
         "diagramSteps": [
-          "先看约束力",
-          "再看约定",
-          "核对条件"
+          "先查约束力",
+          "提取规则",
+          "找出关键差别",
+          "逐项核对条件",
+          "据此得出裁定"
         ],
         "diagramStepNotes": [
-          "故事里的小额法庭遇到同一法律问题，须遵循本地上诉法院的规则。",
-          "背面只允许更换装回去封不严的泵口软管，上限二十五欧元。",
-          "照片、旧管和维修记录支持无法密封，收费十八欧元。"
+          "故事里的小额法庭遇到同一法律问题，要遵循本地上诉法院确立的规则。",
+          "维修单要求事先同意，装上零件本身不能代替顾客的同意。",
+          "旧案没有事先同意，新案维修单背面有附条件的授权。",
+          "看更换的是哪根管、是否封不严、金额是否超出约定。",
+          "旧案店家没拿到同意，新案的授权涵盖这项维修，因而收费结果不同。"
         ],
         "mapping": [
-          "先看约束力 → 故事里的小额法庭遇到同一法律问题，须遵循本地上诉法院的规则。",
-          "核对条件 → 照片、旧管和维修记录支持无法密封，收费十八欧元。"
+          "容易误认的相同点 → 两个顾客都没接到事先询问的电话",
+          "条件有证据 → 旧管裂口与拆机照片相合，记录写明封不严",
+          "金额在约定内 → 签字确认的上限是二十五欧元，实际收费十八欧元"
         ],
-        "boundary": "虚构案件只展示一种关系。旧案能约束、仅供参考或不适用，取决于法院层级、管辖范围、法律问题和关键事实。签名也不能自动使任何收费成立。",
+        "boundary": "这里用的是虚构案件。旧案有多大约束力，要看法院层级、管辖范围、法律问题和关键事实。签过名也要看具体同意了什么。",
         "reflection": "如果修理店换的是另一处软管，原来的授权能直接回答收费问题吗？"
       },
       "referencesZh": [
@@ -236,22 +251,27 @@
       ],
       "module": {
         "intro": "Compare the facts that matter to the decision.",
-        "diagramTitle": "The line beside the signature",
+        "diagramTitle": "How one precedent leads to two outcomes",
         "diagramSteps": [
-          "Authority",
-          "Terms",
-          "Evidence"
+          "Check whether it binds",
+          "Identify the rule",
+          "Find the material difference",
+          "Check each condition",
+          "Apply the same rule"
         ],
         "diagramStepNotes": [
-          "This fictional small claims court must follow the local appeals court’s rule on the same legal question.",
-          "The authorisation covers a pump hose that won’t seal on refitting, up to €25.",
-          "The photo, hose and repair notes support the failure to seal. The charge is €18."
+          "In this story the small claims court must follow the local appeals court on the same legal question.",
+          "The repair slip requires prior agreement. Fitting a part cannot supply that agreement by itself.",
+          "The earlier case lacked consent. The new slip carries conditional permission on the back.",
+          "Identify the hose, the reason it needed replacement and the price limit.",
+          "The first shop lacked consent. The second repair falls within the customer’s advance permission, so the charge stands."
         ],
         "mapping": [
-          "Authority → This fictional small claims court must follow the local appeals court’s rule on the same legal question.",
-          "Evidence → The photo, hose and repair notes support the failure to seal. The charge is €18."
+          "A misleading similarity → Neither customer received a call asking first",
+          "Evidence of the condition → The split matches the repair photo and the notes record a failed seal",
+          "The price limit → The signed limit is €25 and the bill is €18"
         ],
-        "boundary": "Whether an earlier decision binds, persuades or is inapplicable depends on hierarchy, jurisdiction, legal questions and material facts. A signature alone needn’t justify every charge.",
+        "boundary": "These cases are fictional. The force of a precedent depends on the courts involved, jurisdiction, legal questions and material facts. Even with a signature, check what the customer agreed to.",
         "reflection": "If the shop replaced a different hose, would this authorisation settle the issue?"
       },
       "references": [
@@ -331,20 +351,25 @@
       ],
       "moduleZh": {
         "intro": "把店家的主张和能查到的时间放在一起。",
-        "diagramTitle": "裂口何时出现",
+        "diagramTitle": "裂口的时间不明，索赔怎样判",
         "diagramSteps": [
-          "出租前",
-          "三小时后",
-          "第二天"
+          "明确待证事实",
+          "确定谁负举证责任",
+          "确定证明标准",
+          "比较各段证据",
+          "分清裁定与事实"
         ],
         "diagramStepNotes": [
-          "照片只有正面，试开机没有检查后脚。",
-          "小票记下归还时间，当场没开箱。",
-          "照片证实有裂口。最后使用者和次晨发现都是线索，仍未说服听证员。"
+          "店家要证明的是后脚在出租的三个小时里裂了。",
+          "这场听证由要求赔偿的店家拿出证据并说服听证员。",
+          "要让听证员相信，租期内裂开的可能性大于其他时间裂开的可能性。",
+          "最后使用和次日发现都是线索，出租前和归还时后脚的状态仍不清楚。",
+          "证据没有达到标准，索赔被驳回，裂口形成的时刻依旧未知。"
         ],
         "mapping": [
-          "出租前 → 照片只有正面，试开机没有检查后脚。",
-          "第二天 → 照片证实有裂口。最后使用者和次晨发现都是线索，仍未说服听证员。"
+          "争议时段 → 周五晚六点十分租出，九点十分归还",
+          "照片的盲区 → 出租前只拍到正面，后脚照片拍于次日",
+          "缺少交接检查 → 店员归还时把硬箱放上架，没开箱"
         ],
         "boundary": "现实中的责任和标准随司法辖区、案件和具体争点变化。充分连贯的间接证据也可能证明事实。",
         "reflection": "假如多一张归还时的后脚照片，能缩小哪段时间的疑问？"
@@ -391,20 +416,25 @@
       ],
       "module": {
         "intro": "Compare the claim with what each moment reveals.",
-        "diagramTitle": "When did the crack appear?",
+        "diagramTitle": "How a claim can fail while the timing stays unknown",
         "diagramSteps": [
-          "Before hire",
-          "Three hours later",
-          "Next morning"
+          "Define the disputed fact",
+          "Assign the burden",
+          "Set the standard",
+          "Weigh the timeline",
+          "Ruling and remaining doubt"
         ],
         "diagramStepNotes": [
-          "The photo shows the front. A power check leaves the back feet unexamined.",
-          "A receipt records return. Nobody opens the case then.",
-          "The photo shows a crack. Last use and next-day discovery carry weight but don’t persuade this officer."
+          "The shop claims the rear foot cracked during the three-hour rental.",
+          "In this hearing the shop seeking payment must present evidence and persuade the officer.",
+          "The officer must find the damage more likely to have occurred during the rental than outside those three hours.",
+          "Last use and discovery the next morning carry weight. The condition of the foot before and immediately after rental remains unknown.",
+          "The evidence falls short, so the claim fails. The time of damage remains open."
         ],
         "mapping": [
-          "Before hire → The photo shows the front. A power check leaves the back feet unexamined.",
-          "Next morning → The photo shows a crack. Last use and next-day discovery carry weight but don’t persuade this officer."
+          "Disputed interval → The projector went out at 6.10 and came back at 9.10 on Friday evening",
+          "A blind spot → The earlier photo shows only the front. The rear foot appears in a photo the next day",
+          "A missing check → The employee shelved the returned case unopened"
         ],
         "boundary": "This hearing is fictional. Burdens and standards vary by jurisdiction, type of case and particular issue. A chain of indirect evidence may be sufficient.",
         "reflection": "How could a photo of the rear foot taken at return narrow the uncertainty about timing?"
@@ -480,20 +510,25 @@
       ],
       "moduleZh": {
         "intro": "两个盒子上的线为什么都画在十二颗？",
-        "diagramTitle": "纸花园的一代",
+        "diagramTitle": "八棵都活着，下一代的比例怎么变了",
         "diagramSteps": [
-          "开始",
-          "结籽",
-          "新苗"
+          "起点有差异",
+          "干旱时的繁殖差异",
+          "合计后代数",
+          "性状传给后代",
+          "比较两代比例"
         ],
         "diagramStepNotes": [
-          "四棵厚蜡叶，四棵薄蜡叶，各占一半。",
-          "干春天的卡片规定每棵分别结四颗、两颗，合起来十六颗和八颗。",
-          "种子都长成和亲本同型的苗。二十四棵中有十六棵厚蜡叶，占三分之二。"
+          "八棵亲本中厚蜡叶和薄蜡叶各四棵，原本各占一半。",
+          "干旱春天里两种都能结籽，厚蜡叶每棵结四颗，薄蜡叶每棵结两颗。",
+          "厚蜡叶一组结十六颗，薄蜡叶一组结八颗。",
+          "卡片规定每颗种子都成苗，新苗的蜡层厚薄跟亲本相同。",
+          "厚蜡叶在新苗中占二十四分之十六，也就是三分之二。"
         ],
         "mapping": [
-          "开始 → 四棵厚蜡叶，四棵薄蜡叶，各占一半。",
-          "新苗 → 种子都长成和亲本同型的苗。二十四棵中有十六棵厚蜡叶，占三分之二。"
+          "平分的参照 → 两个盒子装到十二颗的位置都有铅笔线",
+          "成活相同 → 季节卡写着八棵都活到结籽",
+          "种群发生变化 → 原来八棵叶子没变，新苗里厚蜡叶那排是另一排的两倍长"
         ],
         "boundary": "虚构卡片把遗传和存活简化了。换了环境或幼苗成活情况，结果可能不同。",
         "reflection": "若厚蜡叶的种子只有一半长成新苗，薄蜡叶的全部长成，两排会怎样？"
@@ -534,23 +569,28 @@
       ],
       "module": {
         "intro": "Why did both pencil lines mark twelve beads?",
-        "diagramTitle": "One generation in the garden",
+        "diagramTitle": "How the next generation changes when all eight parents survive",
         "diagramSteps": [
-          "Start",
-          "Seeds",
-          "Seedlings"
+          "Initial variation",
+          "Different seed output",
+          "Count the offspring",
+          "Pass on the trait",
+          "Compare generations"
         ],
         "diagramStepNotes": [
-          "Four thick coatings, four thin. Half of each.",
-          "In the card’s dry spring each thick-coated plant makes four seeds, each thin-coated plant two. Sixteen and eight in all.",
-          "All inherit the parent type. Sixteen of twenty-four have thick wax, now two thirds."
+          "Four parents have thick wax coatings and four have thin ones. Each type starts at one half.",
+          "In the dry spring both types reproduce. Each thick-coated plant makes four seeds and each thin-coated plant makes two.",
+          "The thick-coated group produces sixteen seeds and the thin-coated group eight.",
+          "The card says every seed grows and each seedling inherits its parent’s coating.",
+          "Thick coatings now account for sixteen of the twenty-four seedlings, or two thirds."
         ],
         "mapping": [
-          "Start → Four thick coatings, four thin. Half of each.",
-          "Seedlings → All inherit the parent type. Sixteen of twenty-four have thick wax, now two thirds."
+          "A reference for equal shares → Both boxes have a pencil mark at twelve beads",
+          "Equal survival → The season card says all eight plants live to set seed",
+          "Population change → The original leaves stay the same while one new row is twice as long as the other"
         ],
         "boundary": "The fictional card simplifies inheritance and survival. Conditions and seedling survival can change the outcome.",
-        "reflection": "If only half the thick-coated plants’ seeds grew and every other seed grew, how would the rows compare?"
+        "reflection": "If half the seeds from thick-coated plants sprouted and all the seeds from thin-coated plants sprouted, how would the rows compare?"
       },
       "references": [
         {
@@ -617,20 +657,25 @@
       ],
       "moduleZh": {
         "intro": "蓝灯没灭，肩膀怎么慢下来了？",
-        "diagramTitle": "从两条温度线看变化",
+        "diagramTitle": "冷风还在，发抖为什么会减弱",
         "diagramSteps": [
-          "变冷",
-          "调节",
-          "回升"
+          "区分内外温度",
+          "偏离平常范围",
+          "增加产热",
+          "减少散热",
+          "体温接近平常范围后放缓"
         ],
         "diagramStepNotes": [
-          "模型内部的温度线向下走。",
-          "肌肉颤动多产热，皮肤的小血管收缩帮助减少散热。",
-          "内部温度接近平常范围，颤动和血管收缩减弱，冷风仍在吹。"
+          "空气温度是外部条件，模型要维持的是体内温度。",
+          "冷风使身体散热，内部温度下降，调节反应增强。",
+          "肌肉发抖时产生更多热，帮助补回散失的热量。",
+          "皮肤血管收窄，流向皮肤的血减少，带到体表散失的热也减少。",
+          "体内温度回升，偏离程度变小，发抖减轻，皮肤血管也稍稍放松。"
         ],
         "mapping": [
-          "变冷 → 模型内部的温度线向下走。",
-          "回升 → 内部温度接近平常范围，颤动和血管收缩减弱，冷风仍在吹。"
+          "外部条件仍在 → 冷风蓝灯亮着，空气温度线一直平着",
+          "反应最强时 → 回放里体内温度最低时，肩膀抖得最凶",
+          "逐渐恢复 → 爸爸到场前，体内温度线已靠近平常范围"
         ],
         "boundary": "模型省去了许多过程。短时间回升不能预言接下来会怎样，调节能力也有范围。",
         "reflection": "若只能看见肩膀不再抖，能判定冷风关了吗？还想看什么？"
@@ -673,20 +718,25 @@
       ],
       "module": {
         "intro": "Why do the shivers ease with the blue light still on?",
-        "diagramTitle": "Two temperature lines",
+        "diagramTitle": "Why shivering eases while the cold wind continues",
         "diagramSteps": [
-          "Cooling",
-          "Response",
-          "Recovery"
+          "Separate two temperatures",
+          "A drop from the usual range",
+          "Produce more heat",
+          "Lose less heat",
+          "Negative feedback"
         ],
         "diagramStepNotes": [
-          "The internal temperature falls.",
-          "Shivering muscles generate extra heat. Narrower skin vessels help reduce heat loss.",
-          "As the internal temperature approaches its usual range, both responses ease. The wind continues."
+          "Air temperature is an outside condition. The model regulates the temperature inside the body.",
+          "Cold air draws heat away. As internal temperature falls, the response grows stronger.",
+          "Shivering muscles generate extra heat to help replace what was lost.",
+          "Narrower skin vessels reduce blood flow near the surface, allowing less heat to escape.",
+          "As internal temperature approaches its usual range, the smaller gap calls for less shivering and skin vessels relax a little."
         ],
         "mapping": [
-          "Cooling → The internal temperature falls.",
-          "Recovery → As the internal temperature approaches its usual range, both responses ease. The wind continues."
+          "A continuing disturbance → The blue light stays on and the air temperature line stays flat",
+          "Peak response → On replay the strongest shaking coincides with the lowest internal temperature",
+          "Recovery → The inside temperature line is nearly back to its usual range before Dad arrives"
         ],
         "boundary": "The model leaves out many processes. Regulation has limits and a brief recovery cannot predict what happens next.",
         "reflection": "If all you could see were still shoulders, could you conclude the wind had stopped? What else would you check?"
@@ -753,20 +803,25 @@
       ],
       "moduleZh": {
         "intro": "两个品种都多长了，为什么箭头要分开？",
-        "diagramTitle": "两周里平均多长多少",
+        "diagramTitle": "为什么同一次升温要画两支箭头",
         "diagramSteps": [
-          "深绿苗",
-          "浅绿苗",
-          "等量合并"
+          "分别比较两种苗",
+          "比较深绿苗",
+          "比较浅绿苗",
+          "比较反应幅度",
+          "辨别合并均值"
         ],
         "diagramStepNotes": [
-          "从十厘米到十六厘米，相差六厘米。",
-          "从八厘米到十厘米，相差两厘米。",
-          "每个品种在两边各有六盆。两组均值九厘米和十三厘米，相差四厘米。"
+          "同一品种的苗都从一棵母株扦插而来，凉台暖台各六盆，比较两周的平均生长量。",
+          "凉台长十厘米，暖台长十六厘米，平均多长六厘米。",
+          "凉台长八厘米，暖台长十厘米，平均多长两厘米。",
+          "分别比较两台上的平均生长量，两个品种的增幅相差四厘米，显示品种和温度的交互。",
+          "两种合算从九到十三，平均多长四厘米。这个四代表整体增幅，碰巧与两组增幅之差相同。"
         ],
         "mapping": [
-          "深绿苗 → 从十厘米到十六厘米，相差六厘米。",
-          "等量合并 → 每个品种在两边各有六盆。两组均值九厘米和十三厘米，相差四厘米。"
+          "比较条件 → 两张台子的灯光、浇水相同",
+          "合并会掩盖差别 → 原来一支箭头写四厘米，分开后写六和二",
+          "个体仍需实测 → 弟弟在竹签上标出这一盆最高的叶子"
         ],
         "boundary": "例子中的数字是虚构均值。真实比较还要看各盆的差异和其他环境条件，无法凭均值保证单盆高度。",
         "reflection": "若两个品种原本高矮不同，变暖后都多长三厘米，这组数据还显示反应幅度不同吗？"
@@ -809,20 +864,25 @@
       ],
       "module": {
         "intro": "Both grow more. Why use two arrows?",
-        "diagramTitle": "Average extra growth in two weeks",
+        "diagramTitle": "Why warming calls for two arrows",
         "diagramSteps": [
+          "Compare like plants",
           "Dark leaves",
           "Pale leaves",
-          "Equal groups combined"
+          "Compare responses",
+          "Read the pooled result"
         ],
         "diagramStepNotes": [
-          "From ten centimeters to sixteen, a difference of six.",
-          "From eight to ten, a difference of two.",
-          "Six pots of each type per bench. The two averages are nine and thirteen, a difference of four."
+          "Each variety comes from cuttings of one parent plant. For each variety, compare mean growth over two weeks in six pots per bench.",
+          "Average growth rises from 10 cm on the cool bench to 16 cm on the warm one, a gain of 6 cm.",
+          "Average growth rises from 8 to 10 cm, a gain of 2 cm.",
+          "The gains differ by 4 cm. The size of the response to warmth depends on the variety.",
+          "Overall growth rises from 9 to 13 cm. This average gain of 4 cm happens to equal the gap between the two responses."
         ],
         "mapping": [
-          "Dark leaves → From ten centimeters to sixteen, a difference of six.",
-          "Equal groups combined → Six pots of each type per bench. The two averages are nine and thirteen, a difference of four."
+          "Comparable conditions → Both benches get the same light and water",
+          "A hidden difference → The original arrow says four. The new arrows say six and two",
+          "Individual variation → The brother marks the highest leaf of his own plant on a stick"
         ],
         "boundary": "These are fictional averages. Real comparisons consider variation among pots and other environmental differences. One plant may differ from the average.",
         "reflection": "Suppose both varieties grow three extra centimeters in warmth from different starting heights. Would the responses differ on this scale?"
@@ -887,21 +947,26 @@
         "酶催化用能量门槛更低的反应路径，加快反应。乳糖酶帮助乳糖与水反应，形成葡萄糖和半乳糖。它们一起尝起来可能比原先的乳糖甜。"
       ],
       "moduleZh": {
-        "intro": "糖勺没动，杯子里发生了什么变化？",
-        "diagramTitle": "奶盒背后的小字",
+        "intro": "糖勺没动，牛奶在奶厂经历了什么？",
+        "diagramTitle": "为什么没加糖也能尝出更多甜味",
         "diagramSteps": [
-          "本来就有",
-          "在奶厂",
-          "下一轮"
+          "找到反应物",
+          "酶与乳糖结合",
+          "降低能量门槛",
+          "产物释放",
+          "联系味觉"
         ],
         "diagramStepNotes": [
-          "牛奶里本来含乳糖。",
-          "乳糖与乳糖酶短暂结合，分解过程加快。",
-          "两种小糖离开后，仍然有效的乳糖酶能再帮下一颗乳糖反应。"
+          "牛奶本来含有乳糖，处理时还有水参与。",
+          "乳糖能在乳糖酶上适合它的位置结合。",
+          "酶提供一条较容易发生的反应路径，加快乳糖的水解。",
+          "一分子乳糖与水反应，形成葡萄糖和半乳糖。产物离开，酶还能继续作用。",
+          "这两种糖一起尝起来可能更甜，即使制作者没多加一勺糖。"
         ],
         "mapping": [
-          "本来就有 → 牛奶里本来含乳糖。",
-          "下一轮 → 两种小糖离开后，仍然有效的乳糖酶能再帮下一颗乳糖反应。"
+          "味道的线索 → 两次用同样的可可粉和奶量，今天却尝着甜些",
+          "处理的证据 → 牛奶盒注明“经乳糖酶处理”和“未添加糖”",
+          "反复使用的比喻 → 小鱼撕开一对连票，又伸手去拿下一对"
         ],
         "boundary": "撕票只比喻反复帮忙。酶改变反应速度，在相同条件下不改变平衡位置。有没有另加糖要查标签。",
         "reflection": "若饮品尝起来甜些，要区分原有的糖变化与另加糖，能查哪些信息？"
@@ -949,21 +1014,26 @@
         "An enzyme speeds a reaction by providing a route with a lower energy barrier. Lactase helps lactose react with water to form glucose and galactose. Together they may taste sweeter than the original lactose."
       ],
       "module": {
-        "intro": "What changed in the cup while the spoon stayed clean?",
-        "diagramTitle": "Small print on a milk carton",
+        "intro": "What happened to the milk at the dairy while the sugar spoon stayed clean?",
+        "diagramTitle": "How milk can taste sweeter without added sugar",
         "diagramSteps": [
-          "Already there",
-          "At the dairy",
-          "Next round"
+          "Identify the ingredients",
+          "Bind the sugar",
+          "Lower the barrier",
+          "Release the products",
+          "Connect to taste"
         ],
         "diagramStepNotes": [
-          "Milk naturally contains lactose.",
-          "Lactose binds briefly to lactase. The reaction runs faster.",
-          "After the sugars leave, active lactase can help another lactose molecule react."
+          "Milk already contains lactose and the water that takes part in the reaction.",
+          "Lactose can bind at a suitable site on the enzyme lactase.",
+          "The enzyme provides a route requiring less activation energy, speeding up the reaction with water.",
+          "A lactose molecule reacts with water to form glucose and galactose. They leave the enzyme free to act again.",
+          "Together these sugars can taste sweeter even without another spoonful of sugar."
         ],
         "mapping": [
-          "Already there → Milk naturally contains lactose.",
-          "Next round → After the sugars leave, active lactase can help another lactose molecule react."
+          "A sensory clue → The cocoa powder and amount of milk match yesterday’s, yet today’s batch tastes sweeter",
+          "Evidence of treatment → The carton says “Treated with lactase” and “No added sugar”",
+          "Repeated use → May tears one pair of tickets apart and reaches for another"
         ],
         "boundary": "Ticket tearing illustrates repeated use only. An enzyme changes the rate without shifting equilibrium under the same conditions. Check the label for added sugar.",
         "reflection": "What evidence might distinguish a change in existing sugars from added sugar in a sweeter drink?"
@@ -1035,20 +1105,25 @@
       ],
       "moduleZh": {
         "intro": "同一盒蛋清，怎么一盆还能留住尖儿，一盆只剩白块？",
-        "diagramTitle": "两把打蛋器",
+        "diagramTitle": "蛋清怎样托住气泡，又为什么渗水",
         "diagramSteps": [
-          "刚开始",
-          "停下来",
-          "继续打"
+          "原有结构",
+          "打入空气",
+          "形成薄膜",
+          "聚集过度",
+          "功能改变"
         ],
         "diagramStepNotes": [
-          "两盆蛋清来自同一个盒子。",
-          "气泡被薄膜围住，泡沫能维持小尖儿的形状。",
-          "另一盆过度聚集，出现白块和水圈。"
+          "蛋清里的许多蛋白质起初处于折叠状态。",
+          "搅打产生大量气泡，一些蛋白质在空气和液体交界处部分展开。",
+          "蛋白质在气泡周围彼此连接，帮助泡沫留住空气，托住小尖儿。",
+          "继续搅打，蛋白质可能抱得过紧，形成较大的团块。",
+          "液体容易从泡沫中分离出来，泡沫难以保持细致的花纹。"
         ],
         "mapping": [
-          "刚开始 → 两盆蛋清来自同一个盒子。",
-          "继续打 → 另一盆过度聚集，出现白块和水圈。"
+          "起点相同 → 两盆蛋清平分自同一盒",
+          "动作分开 → 打蛋器都挂起亮尖时，姐姐停手，另一盆接着打",
+          "状态对照 → 姐姐盆里还有细纹，另一盆边上围着一圈液体"
         ],
         "boundary": "折叠和聚集状态能改变，氨基酸的排列顺序可以保持原样。外观无法确定某种蛋白质的具体结构。",
         "reflection": "若两盆配料也不同，还能只靠这次比较判定是时间长短造成的吗？"
@@ -1104,20 +1179,25 @@
       ],
       "module": {
         "intro": "Why does only one bowl of whites from the same carton hold a peak?",
-        "diagramTitle": "Two beaters",
+        "diagramTitle": "How egg whites hold bubbles and start to leak",
         "diagramSteps": [
-          "Start",
-          "Stop",
-          "Keep beating"
+          "Starting structure",
+          "Beat in air",
+          "Form a film",
+          "Clump too tightly",
+          "A change in function"
         ],
         "diagramStepNotes": [
-          "The two portions come from the same carton.",
-          "Films help hold bubbles in place. A peak keeps its shape.",
-          "Excessive aggregation in the other bowl leaves clumps and a ring of liquid."
+          "Many proteins in egg white begin in a folded shape.",
+          "Whisking creates bubbles. Some proteins unfold partly where air meets liquid.",
+          "Proteins link up around bubbles, helping the foam hold air and support a peak.",
+          "Further beating can draw proteins into large, tight clumps.",
+          "Liquid can separate from the foam, making fine patterns hard to hold."
         ],
         "mapping": [
-          "Start → The two portions come from the same carton.",
-          "Keep beating → Excessive aggregation in the other bowl leaves clumps and a ring of liquid."
+          "Same starting material → The two bowls share one carton equally",
+          "Different treatment → Both beaters show glossy peaks when the older sister stops and the narrator keeps going",
+          "Contrasting results → One bowl holds fine ridges and the other has a ring of liquid"
         ],
         "boundary": "Folding and aggregation can change while the amino acid sequence stays the same. Appearance cannot identify the precise structure of one protein.",
         "reflection": "If the bowls also contained different ingredients, could you attribute the difference to beating time alone?"
@@ -1197,23 +1277,28 @@
       ],
       "moduleZh": {
         "intro": "为什么领票的人会影响送纸的轮子？",
-        "diagramTitle": "从末端托盘回到第一只轮子",
+        "diagramTitle": "末端的产物怎样让开头慢下来",
         "diagramSteps": [
-          "越积越多",
-          "前面放慢",
-          "取走票"
+          "先后相连",
+          "末端积累",
+          "反馈到上游",
+          "放慢生成",
+          "产物减少，抑制减弱"
         ],
         "diagramStepNotes": [
-          "做好的票压低托盘，带动细杆。",
-          "挡片贴上送纸轮，纸进得慢，新票也出得慢。",
-          "托盘变轻，挡片松开，轮子又快起来。"
+          "代谢途径里，前一步的产物可以供后一步使用。",
+          "当制成的速度超过消耗的速度，末端产物逐渐增多。",
+          "在某些途径中，末端产物能与前面某种酶结合，降低它的活性。",
+          "上游供应变少，后续步骤能得到的原料减少，新产物生成也会慢下来。",
+          "随着产物被消耗，抑制可以减弱，上游反应又能加快。"
         ],
         "mapping": [
-          "越积越多 → 做好的票压低托盘，带动细杆。",
-          "取走票 → 托盘变轻，挡片松开，轮子又快起来。"
+          "产物积累的比喻 → 蓝星票越堆越多，木盘沉下去",
+          "上游受抑 → 细杆顶起挡片，最先送纸的轮子转慢",
+          "抑制可解除 → 捧起整叠票时，开关没动，轮子却快了"
         ],
         "boundary": "细胞用分子相互作用实现调节。减慢新产物生成，不会让已经有的产物立刻消失。",
-        "reflection": "如果票盘还满着，却没人来领，光让机器慢下来能把盘子清空吗？"
+        "reflection": "如果把送纸速度固定下来，票盘里的票增减时，机器的反应会和故事里有什么不同？"
       },
       "referencesZh": [
         {
@@ -1255,23 +1340,28 @@
       ],
       "module": {
         "intro": "Why does collecting tickets affect the paper feed?",
-        "diagramTitle": "From the tray back to the first wheel",
+        "diagramTitle": "How the last product slows an early step",
         "diagramSteps": [
-          "Build up",
-          "Slow down",
-          "Collect"
+          "Linked reactions",
+          "Product builds up",
+          "Feedback to an enzyme",
+          "Production slows",
+          "Inhibition eases"
         ],
         "diagramStepNotes": [
-          "Finished tickets weigh down the tray, moving the rod.",
-          "The flap touches the feed wheel. Paper moves more slowly and fewer new tickets come out.",
-          "The tray gets lighter, the flap retreats and the wheel speeds up."
+          "In a metabolic pathway, one reaction can supply material for the next.",
+          "When production outpaces use, the amount of the end product rises.",
+          "In some pathways the end product can bind to an enzyme earlier in the sequence and reduce its activity.",
+          "With less material coming from upstream, later steps can make new product more slowly.",
+          "As the product is used up, inhibition can weaken and the earlier reaction can speed up again."
         ],
         "mapping": [
-          "Build up → Finished tickets weigh down the tray, moving the rod.",
-          "Collect → The tray gets lighter, the flap retreats and the wheel speeds up."
+          "Buildup in the model → The wooden tray sinks under a stack of blue-star tickets",
+          "An early step slows → The rod pushes a flap against the first feed wheel",
+          "A reversible effect → Lifting the stack speeds up the wheel without touching the switch"
         ],
         "boundary": "Cells use molecular interactions. Slowing production cannot make existing product disappear.",
-        "reflection": "If nobody collects tickets, can slowing the press empty a full tray?"
+        "reflection": "If the paper feed ran at a fixed speed, how would the press respond differently as tickets built up or were collected?"
       },
       "references": [
         {
@@ -1334,20 +1424,25 @@
       ],
       "moduleZh": {
         "intro": "为什么挪树篱以前多量了一回？",
-        "diagramTitle": "拖车经过果园",
+        "diagramTitle": "从一朵花到果农的收成",
         "diagramSteps": [
-          "看花",
-          "看记录",
-          "留空间"
+          "辨认自然过程",
+          "找出起作用的条件",
+          "比较有无花粉",
+          "果农得到什么",
+          "还有什么待查"
         ],
         "diagramStepNotes": [
-          "有蜜蜂从树篱飞到苹果花上。",
-          "相似的花同样处理，得到合适花粉的那组有更多花开始结果。",
-          "重新量过转弯范围，留住大部分开花的树篱。"
+          "昆虫访花时可能把花粉从一朵花带到另一朵花。",
+          "合适的花粉到达苹果花后，有机会帮助受精和结果。",
+          "两组相似的花都套袋、轻刷，只给其中一组带去合适的花粉。",
+          "更多花开始结果，有望增加果农能采收的苹果。",
+          "树篱可能为昆虫提供花源，要估计它对收成的贡献，还得再观察。"
         ],
         "mapping": [
-          "看花 → 有蜜蜂从树篱飞到苹果花上。",
-          "留空间 → 重新量过转弯范围，留住大部分开花的树篱。"
+          "访花线索 → 一只蜜蜂从树篱白花飞向苹果花",
+          "试验结果 → 带花粉的刷子碰过的那组，更多花下鼓起了小苹果",
+          "取舍的依据 → 量过轮子转弯的弧线，门边只需挪几株"
         ],
         "boundary": "试验显示花粉可能带来的好处，没查明蜜蜂在哪里安家，也没测到这排树篱对收成的贡献。",
         "reflection": "若想了解树篱与访花昆虫的关系，明年可以补哪些观察？"
@@ -1390,20 +1485,25 @@
       ],
       "module": {
         "intro": "Why measure again before moving the hedge?",
-        "diagramTitle": "A trailer in the orchard",
+        "diagramTitle": "From a flower visit to a grower’s harvest",
         "diagramSteps": [
-          "Watch",
-          "Compare",
-          "Make room"
+          "A natural process",
+          "A necessary link",
+          "Compare pollen delivery",
+          "Trace the benefit",
+          "Keep track of uncertainty"
         ],
         "diagramStepNotes": [
-          "A bee moves from hedge flowers to an apple blossom.",
-          "With similar flowers treated alike, more started fruit in the group that received suitable pollen.",
-          "Measuring the turn again leaves most of the flowering hedge in place."
+          "Insects visiting flowers may carry pollen from one bloom to the next.",
+          "Suitable pollen reaching an apple flower can help fertilization and fruit formation.",
+          "Two similar groups are bagged and brushed gently. Only one brush carries suitable pollen.",
+          "More flowers starting to form fruit can mean more apples for the grower to harvest.",
+          "The hedge may provide flowers for insects. Its contribution to the crop still needs study."
         ],
         "mapping": [
-          "Watch → A bee moves from hedge flowers to an apple blossom.",
-          "Make room → Measuring the turn again leaves most of the flowering hedge in place."
+          "A clue from a visit → A bee flies from the hedge to an apple blossom",
+          "Trial result → More tiny apples form in the group touched with the pollen brush",
+          "A practical choice → Measuring the wheel’s turning path shows only a few bushes near the gate need moving"
         ],
         "boundary": "The trial shows a possible benefit of pollen. It cannot locate the bees’ nests or measure this hedge’s contribution to the harvest.",
         "reflection": "What could you observe next year to learn more about the hedge and flower visitors?"
@@ -1468,20 +1568,25 @@
       ],
       "moduleZh": {
         "intro": "为什么天天有人送水，秦姨的壶却空了？",
-        "diagramTitle": "水箱的一天",
+        "diagramTitle": "六家各打一壶，水位为什么天天降",
         "diagramSteps": [
-          "补进来",
-          "各取十二",
-          "各取九"
+          "查看共用的存水",
+          "比较收益和代价",
+          "合计每天用量",
+          "约定并记录",
+          "检验新的收支"
         ],
         "diagramStepNotes": [
-          "不下雨的这几天，每天送来六十升。",
-          "共取七十二升，每天还要动用十二升存水。",
-          "共取五十四升，每天能存下六升。"
+          "水箱由六家共用，今天取出的水会影响下一家和明天的余量。",
+          "多取一升能多浇自家的菜，存水减少却要大家一起承担。",
+          "每家十二升，六家共取七十二升。每天只补六十升，存水净少十二升。",
+          "每家先取九升，在白板上登记，有额外需要提前商量。",
+          "六家共取五十四升，比补给少六升。没有别的损耗时，存水就能回升。"
         ],
         "mapping": [
-          "补进来 → 不下雨的这几天，每天送来六十升。",
-          "各取九 → 共取五十四升，每天能存下六升。"
+          "先取者的视角 → 早到的人打满一壶后总能看见余水",
+          "共同代价 → 秦姨最后来，铁皮壶只响了一声",
+          "执行的迹象 → 白板上每天六个九，到周日水位升了一截"
         ],
         "boundary": "补水量、各家需要和实际执行都会影响结果。共同使用的资源可以有多种管理办法。",
         "reflection": "若有一家多取三升，其余五家仍各用九升，这一天还剩多少新水？"
@@ -1523,20 +1628,25 @@
       ],
       "module": {
         "intro": "How can the truck come every day and still leave June’s can empty?",
-        "diagramTitle": "One day at the tank",
+        "diagramTitle": "What six full cans do to a shared tank",
         "diagramSteps": [
-          "In",
-          "Twelve each",
-          "Nine each"
+          "One shared tank",
+          "Who gains and who pays",
+          "Add up withdrawals",
+          "Agree and record",
+          "Check the new balance"
         ],
         "diagramStepNotes": [
-          "Sixty liters arrive daily during the dry spell.",
-          "Six households take seventy-two liters. Twelve come out of reserves.",
-          "Together they take fifty-four. Six can go into reserve."
+          "Six families draw on the same water. Each withdrawal affects the next family and tomorrow’s supply.",
+          "An extra liter helps one garden while the loss of stored water falls on everyone.",
+          "Six lots of twelve make 72 liters. With 60 delivered each day, reserves fall by 12.",
+          "Start with nine liters per family, log each fill and discuss extra needs in advance.",
+          "Six lots of nine make 54 liters. That leaves six liters a day to rebuild reserves if there are no other losses."
         ],
         "mapping": [
-          "In → Sixty liters arrive daily during the dry spell.",
-          "Nine each → Together they take fifty-four. Six can go into reserve."
+          "An early user’s view → There is always water visible after the first full can",
+          "A shared cost → June comes last and hears just one hollow note",
+          "Evidence of follow-through → Six nines appear on the board each day and the tank level rises by Sunday"
         ],
         "boundary": "Supply, needs and actual use can change. Shared resources can be managed in many ways.",
         "reflection": "If one family took three extra liters and the other five stayed at nine, how much of that day’s delivery would remain?"
@@ -1600,20 +1710,25 @@
       ],
       "moduleZh": {
         "intro": "停踩和补种都做了，为什么只拆一根绳？",
-        "diagramTitle": "两种雨后景象",
+        "diagramTitle": "同样停踩补种，草地为什么恢复得不一样",
         "diagramSteps": [
-          "墙边",
-          "对面",
-          "护住一角"
+          "看扰动留下什么",
+          "根系留得住",
+          "裸地易流失",
+          "损失会反复放大",
+          "观察恢复能否持续"
         ],
         "diagramStepNotes": [
-          "还留着成片草根。雨水渗下，草慢慢长回。",
-          "土和幼苗反复被冲走，新草不易扎下根。",
-          "透水的垫子护住松土，边缘已有一圈新草。"
+          "踩扁以后，根还连着和土已裸露，留下的恢复条件不同。",
+          "草根有助于稳住表土，雨水能渗入，草有机会重新长密。",
+          "雨水沿地面冲走泥土和幼苗，留下更多裸地。",
+          "下一场雨又沿裸地冲刷。这样的循环强到一定程度，单靠停踩可能难以恢复。",
+          "补土、撒种和铺垫后，继续看新苗能否挺过几场雨、裸地能否缩小。"
         ],
         "mapping": [
-          "墙边 → 还留着成片草根。雨水渗下，草慢慢长回。",
-          "护住一角 → 透水的垫子护住松土，边缘已有一圈新草。"
+          "相近的休养安排 → 两边都拉上白绳，也都补过种",
+          "流失的证据 → 台阶边捡到的幼苗根上还沾着泥",
+          "局部恢复 → 垫子旁冒出一圈绿，旁边两道沟仍光着"
         ],
         "boundary": "局部变化无法证明已跨过精确临界点，也不能说明全场已恢复。土质、坡度和天气都可能影响结果。",
         "reflection": "想知道垫子边的草能不能留住，后续几场雨后要看什么？"
@@ -1654,20 +1769,25 @@
       ],
       "module": {
         "intro": "Why remove just one rope after resting and reseeding both lawns?",
-        "diagramTitle": "Two views after rain",
+        "diagramTitle": "Why two resting lawns recover differently",
         "diagramSteps": [
-          "By the wall",
-          "Across the path",
-          "One protected corner"
+          "What survives trampling",
+          "Roots remain",
+          "Exposed ground erodes",
+          "Loss reinforces itself",
+          "Check for lasting recovery"
         ],
         "diagramStepNotes": [
-          "Roots remained. Rain soaked in. Grass returned.",
-          "Repeated loss of soil and seedlings made establishment harder.",
-          "A permeable mat held loose soil. A fringe of green appeared."
+          "Flattened grass with connected roots starts recovery differently from bare soil.",
+          "Roots help hold topsoil in place. Rain can soak in and grass has a chance to fill out again.",
+          "Running water carries soil and seedlings away, exposing more ground.",
+          "The next shower washes over the newly bare ground. If this cycle becomes strong enough, rest alone may no longer restore the lawn.",
+          "After soil, seed and a mat are added, watch whether seedlings survive later rain and bare patches shrink."
         ],
         "mapping": [
-          "By the wall → Roots remained. Rain soaked in. Grass returned.",
-          "One protected corner → A permeable mat held loose soil. A fringe of green appeared."
+          "Similar treatment → Both lawns were roped off and reseeded",
+          "Evidence of loss → Uprooted seedlings by the steps have mud on their roots",
+          "Partial recovery → New green appears by the mat while two grooves beside it stay bare"
         ],
         "boundary": "Local changes cannot establish a precise tipping point or prove full recovery. Soil, slope and weather can all affect results.",
         "reflection": "What would you look for after more rain to see whether the new grass holds on?"
@@ -1734,20 +1854,25 @@
       ],
       "moduleZh": {
         "intro": "今天能点清的数，和以后能养活的数差在哪儿？",
-        "diagramTitle": "芦湾的蓝脚印",
+        "diagramTitle": "数到九十只，能否说芦湾养得活九十只",
         "diagramSteps": [
-          "数到",
-          "流动",
-          "再看"
+          "先限定计数",
+          "分清数量和去留",
+          "找长期限制",
+          "观察条件变化",
+          "跨时间比较"
         ],
         "diagramStepNotes": [
-          "几次观察的白鹭数量接近九十。",
-          "有的白鹭飞出湾外，另一群从桥头飞进来。",
-          "跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
+          "某天早上的分段点数，记录的是当时在场的鸟。",
+          "有鸟飞出又有鸟飞进，总数相近时也可能换了不少个体。",
+          "能支持多少鸟，取决于可用食物、觅食空间等条件能否持续。",
+          "浅水退去后，鸟能找食的地方可能缩小或转移。",
+          "连续记录水面、食物和鸟群进出，再评估当地能长期支持的数量。"
         ],
         "mapping": [
-          "数到 → 几次观察的白鹭数量接近九十。",
-          "再看 → 跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
+          "重复观察 → 前三个星期天都数到九十只上下",
+          "数量背后的流动 → 桥上刚记完飞出去的十来只，又见一群飞进来",
+          "环境在变 → 上周站着鸟的浅水已成干泥，许多鸟挤到一道弯里"
         ],
         "boundary": "承载力可能随环境改变。短期总数稳定还可能与迁移、季节或计数误差有关。",
         "reflection": "若下周仍是九十只，哪些新记录能帮助判断这里长期够不够它们觅食？"
@@ -1805,20 +1930,25 @@
       ],
       "module": {
         "intro": "What can today’s count tell us about future support?",
-        "diagramTitle": "A blue track at Reed Bay",
+        "diagramTitle": "Can a bay that holds ninety egrets today sustain them?",
         "diagramSteps": [
-          "Count",
-          "Movement",
-          "Return"
+          "Define the count",
+          "Allow for turnover",
+          "Find long-term limits",
+          "Watch conditions change",
+          "Compare over time"
         ],
         "diagramStepNotes": [
-          "Several visits give counts near ninety little egrets.",
-          "Birds leave the bay while another flock arrives.",
-          "Track shallow water, food, arrivals, departures, breeding and survival."
+          "Counting along sections of shore one morning estimates the birds present then.",
+          "Arrivals can replace departures while the total stays much the same.",
+          "The number the bay can support depends on continuing access to resources such as food and feeding space.",
+          "As shallow water recedes, feeding places can shrink or move.",
+          "Track water, food and movements together before estimating how many birds the bay can sustain."
         ],
         "mapping": [
-          "Count → Several visits give counts near ninety little egrets.",
-          "Return → Track shallow water, food, arrivals, departures, breeding and survival."
+          "Repeated observations → Counts on three previous Sundays were close to ninety",
+          "Movement behind the total → A dozen leave by the bridge and another flock comes in",
+          "Changing habitat → Last week’s shallows are dry mud and many birds crowd into one bend"
         ],
         "boundary": "Capacity can change with conditions. Short-term stability could also reflect migration, season or counting errors.",
         "reflection": "If next Sunday brings another ninety, what records would help assess long-term feeding opportunities?"
@@ -1870,20 +2000,25 @@
       ],
       "moduleZh": {
         "intro": "小斑点旁的叶缘为什么还很完整？",
-        "diagramTitle": "把三层接起来",
+        "diagramTitle": "蜘蛛怎样间接护住一片叶子",
         "diagramSteps": [
-          "蜘蛛",
-          "毛虫",
-          "叶片"
+          "辨清谁吃谁",
+          "建立可比起点",
+          "看中间一层",
+          "再看叶片",
+          "核对整条联系"
         ],
         "diagramStepNotes": [
-          "六个网罩分两种，蜘蛛起始数量不同。",
-          "起初各罩数量相同，五天后蜘蛛多的罩里剩下的较少，录像也拍到捕食。",
-          "对照原来的照片，这些罩里的叶片新损失较少。"
+          "毛虫吃叶子，蜘蛛捕食毛虫，三层靠取食连在一起。",
+          "各罩放入同样的苗和同样多的毛虫，分组改变蜘蛛数量。",
+          "捕食会减少取食的毛虫，蜘蛛较多的罩里可能剩下更少毛虫。",
+          "啃叶的毛虫少了，叶子新损失的面积也可能变小。",
+          "同时比较毛虫数和叶片损失，再用录像查捕食这一步是否发生过。"
         ],
         "mapping": [
-          "蜘蛛 → 六个网罩分两种，蜘蛛起始数量不同。",
-          "叶片 → 对照原来的照片，这些罩里的叶片新损失较少。"
+          "直接作用 → 画面里一只蜘蛛扑住了绿毛虫",
+          "平衡摆放位置 → 门边和窗边都有蜘蛛多和蜘蛛少的罩",
+          "间接影响 → 五天后蜘蛛多的罩里毛虫较少，新缺口加起来也较小"
         ],
         "boundary": "六个罩还可能有未测差异。捕食者、替代食物和季节都可能影响真实食物网里的结果。",
         "reflection": "如果毛虫变少，叶片却被另一种虫吃掉更多，还能只靠这三层解释吗？"
@@ -1925,20 +2060,25 @@
       ],
       "module": {
         "intro": "Why was the edge beside the spot still intact?",
-        "diagramTitle": "Three levels",
+        "diagramTitle": "How spiders can protect leaves indirectly",
         "diagramSteps": [
-          "Spiders",
-          "Caterpillars",
-          "Leaves"
+          "Trace the feeding links",
+          "Match the starting conditions",
+          "Check the middle level",
+          "Check the leaves",
+          "Examine the whole chain"
         ],
         "diagramStepNotes": [
-          "Six cages start with different numbers of spiders in two groups.",
-          "Equal at first, fewer remain after five days in cages with more spiders. Video also shows predation.",
-          "Photographs show less new loss in those cages."
+          "Caterpillars eat leaves and spiders eat caterpillars. Feeding connects all three levels.",
+          "Use the same seedlings and initial number of caterpillars in each cage while varying spider numbers.",
+          "Predation can reduce the number of feeding caterpillars. Cages with more spiders may have fewer caterpillars left.",
+          "With fewer caterpillars feeding, less leaf area may be lost.",
+          "Compare caterpillar counts and leaf loss together, then check the video for actual predation."
         ],
         "mapping": [
-          "Spiders → Six cages start with different numbers of spiders in two groups.",
-          "Leaves → Photographs show less new loss in those cages."
+          "A direct effect → A spider pounces on a green caterpillar on camera",
+          "Balancing location → Both spider groups have cages near the door and the window",
+          "An indirect effect → After five days the cages with more spiders have fewer caterpillars and smaller total losses of leaf area"
         ],
         "boundary": "Six cages may differ in unmeasured ways. Other predators, alternative foods and seasons can alter the outcome.",
         "reflection": "If another insect ate more leaves as caterpillars declined, could three levels alone explain the result?"
@@ -2004,20 +2144,25 @@
       ],
       "moduleZh": {
         "intro": "保留三米宽的路，还能怎样安排补种？",
-        "diagramTitle": "图纸上的两条线",
+        "diagramTitle": "绿地面积没少，为什么还要画一条线",
         "diagramSteps": [
-          "原先",
-          "拓宽",
-          "重画"
+          "找原来的连接",
+          "辨认阻隔",
+          "区分面积和位置",
+          "把补种分开安排",
+          "检验实际通行"
         ],
         "diagramStepNotes": [
-          "低草带把两头花丛连起来。",
-          "若集中在温室边补种，旧草带整段会变成路面。",
-          "沿路另种一条相接的绿带，剩下的在温室边补足。"
+          "路旁低草带给两端花丛之间的小动物提供连续遮蔽。",
+          "拓宽路面可能切断这段遮蔽，让依赖叶下环境的动物更难移动。",
+          "把植物全补在一头可以补足面积，中间却还隔着四十米。",
+          "保留三米宽的平路，沿旁边空地补出连接两端的绿带。",
+          "叶子长密后还要查沿途的空隙，观察小动物是否利用这段路线。"
         ],
         "mapping": [
-          "原先 → 低草带把两头花丛连起来。",
-          "重画 → 沿路另种一条相接的绿带，剩下的在温室边补足。"
+          "叶下的活动 → 两只潮虫沿着相接的叶影往前钻",
+          "图上的缺口 → 沿木桩走四十米，正好走完将被覆盖的草带",
+          "两种进展 → 周阿姨已能自己到达温室，新叶之间仍露着土"
         ],
         "boundary": "连通作用取决于物种、宽度、微环境和其他路线。两端都有潮虫不能证明同一只已经走完全程。",
         "reflection": "想知道小动物能否利用新绿带，除了看两头还可以观察哪里？"
@@ -2058,20 +2203,25 @@
       ],
       "module": {
         "intro": "How could the planting change while keeping the full three-meter path?",
-        "diagramTitle": "Two lines on the plan",
+        "diagramTitle": "Why the location of replacement planting matters",
         "diagramSteps": [
-          "Before",
-          "Widen",
-          "Redraw"
+          "Find the original link",
+          "Identify a barrier",
+          "Separate area from location",
+          "Divide the planting",
+          "Test actual use"
         ],
         "diagramStepNotes": [
-          "Low grass links the flower beds.",
-          "Planting only at the greenhouse replaces the area but leaves pavement along the old link.",
-          "Grow a strip alongside the path and put the rest near the greenhouse."
+          "A low strip of grass shelters small animals moving between the flower beds.",
+          "Wider paving could break that cover and make travel harder for animals that depend on conditions under leaves.",
+          "Replacing all the planting at one end restores the area but leaves a forty-meter gap.",
+          "Keep the three-meter path and use adjacent space for a planted strip joining the old beds.",
+          "As leaves spread, check for gaps along the way and watch whether animals use the new route."
         ],
         "mapping": [
-          "Before → Low grass links the flower beds.",
-          "Redraw → Grow a strip alongside the path and put the rest near the greenhouse."
+          "Life under the leaves → Two woodlice move along the shade under touching leaves",
+          "A gap on the plan → Walking the stakes traces all forty meters of grass that paving would cover",
+          "Different stages of progress → Jo reaches the greenhouse on her own while soil still shows between new leaves"
         ],
         "boundary": "Connectivity depends on species, width, local conditions and other routes. Woodlice at both ends cannot prove one crossed the whole strip.",
         "reflection": "Where else besides the ends would you look for animals using the new planting?"

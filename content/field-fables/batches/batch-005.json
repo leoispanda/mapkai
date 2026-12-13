@@ -56,40 +56,50 @@
       "overallZh": "小满来修爷爷的收音机，等着开门的人却都来找她要钥匙。",
       "module": {
         "intro": "How did this become a job?",
-        "diagramTitle": "From favor to rota",
+        "diagramTitle": "How a favor becomes a job",
         "diagramSteps": [
-          "Once",
-          "Expected",
-          "Change"
+          "A convenient start",
+          "Repeated requests",
+          "Public recognition",
+          "A real obligation",
+          "Changing the routine"
         ],
         "diagramStepNotes": [
-          "An early arrival picks up the key.",
-          "Messages, door notice and reception all point to Nell.",
-          "The door and the desk use the same rota. People know whom to ask."
+          "Nell arrives early, so picking up the key on her way in is easy.",
+          "Repeated questions about opening time make Nell the person everyone turns to.",
+          "A name on a door tells even strangers whom to wait for.",
+          "Once others plan around her, she has to make time for the job.",
+          "A rota takes effect when people use it where they ask for help and collect the key."
         ],
         "mapping": [
-          "Once → An early arrival picks up the key.",
-          "Change → The door and the desk use the same rota. People know whom to ask."
+          "An accepted role → The man with the fan reads the notice and asks for Nell",
+          "A cost to the helper → The last radio repair ticket goes while she sets out chairs",
+          "A habit that persists → Anne lists three helpers in her notebook, yet reception still saves the key for Nell"
         ],
         "boundary": "Shared practices can change who is responsible. The lock still needs a key and the repairer still has limited time.",
         "reflection": "If everyone expects the same student to take notes, what practices keep that expectation in place?"
       },
       "moduleZh": {
         "intro": "怎么就成了开门的人？",
-        "diagramTitle": "从捎钥匙到排班",
+        "diagramTitle": "一次帮忙怎样变成固定职责",
         "diagramSteps": [
-          "顺手",
-          "默认",
-          "改动"
+          "顺手帮忙",
+          "反复托付",
+          "写成惯例",
+          "形成约束",
+          "改变做法"
         ],
         "diagramStepNotes": [
-          "来得早，帮忙取一次钥匙。",
-          "群里问她，门上找她，传达室给她留钥匙。",
-          "门上和传达室用同一张轮值表，大家才知道这回找谁。"
+          "起初小满到得早，顺路取钥匙只是一件方便的事。",
+          "大家反复问她几点开门，渐渐把她当成该找的人。",
+          "名字贴出来，陌生人也知道该等谁。",
+          "旁人按惯例安排行动，当事人就得为这份期待腾出时间。",
+          "把轮值表送到大家实际找人和取钥匙的地方，新分工才运转起来。"
         ],
         "mapping": [
-          "顺手 → 来得早，帮忙取一次钥匙。",
-          "改动 → 门上和传达室用同一张轮值表，大家才知道这回找谁。"
+          "角色被认可 → 抱电扇的大叔照着门上的名字找小满",
+          "职责的代价 → 摆好椅子，最后一个维修号已发完",
+          "惯例有惯性 → 安姨本上已有三个人，传达室还照旧给小满留钥匙"
         ],
         "boundary": "共同做法能改变谁负责开门。门锁仍要用钥匙，能修的收音机仍然有限。",
         "reflection": "大家都以为同一个同学该负责记笔记，哪些做法在维持这个分工？"
@@ -188,40 +198,50 @@
       "overallZh": "在花市待久了，许岚一眼就知道哪桶该先搬。到婚礼花店，司机一催，她的手还是照旧伸出去。",
       "module": {
         "intro": "A hand quicker than a tag",
-        "diagramTitle": "Two buckets of white peonies",
+        "diagramTitle": "How a flower stall trains the eye and the hand",
         "diagramSteps": [
-          "At the market",
-          "At the van",
-          "At the counter"
+          "What matters at the stall",
+          "Daily practice",
+          "A habit travels",
+          "A different deadline",
+          "Using the skill afresh"
         ],
         "diagramStepNotes": [
-          "Open blooms come forward to sell that day.",
-          "Her hand still goes for open blooms despite the order for buds.",
-          "A table needed at noon calls for the old skill again."
+          "Open flowers may shed petals soon, so they need to sell first.",
+          "Judging a flower head and reaching for a bucket become one familiar move.",
+          "The sight of open blooms can prompt that move even after instructions change.",
+          "What counts now is how the flowers will look on the table. The first delivery may need time to open.",
+          "Ask when the meal starts, then judge which flowers will be ready."
         ],
         "mapping": [
-          "At the market → Open blooms come forward to sell that day.",
-          "At the counter → A table needed at noon calls for the old skill again."
+          "Learning a habit → Her uncle taught her to move open flowers to the aisle every morning",
+          "An old response → At the driver’s call she reaches for full blooms despite the order for buds",
+          "A new cue → Hearing the meal starts at noon, she feels two open peonies before wrapping them"
         ],
         "boundary": "One mix-up could be a simple lapse. The history at the stall and the repeated response in another setting matter here.",
         "reflection": "Which instincts from a family restaurant might need adjusting in a school cafeteria?"
       },
       "moduleZh": {
         "intro": "手比纸条快了一步",
-        "diagramTitle": "两桶白芍药",
+        "diagramTitle": "花市里练出的眼力怎样影响送花",
         "diagramSteps": [
-          "在花市",
-          "赶着装车",
-          "先问时间"
+          "先看花市的需要",
+          "反复练习",
+          "换店仍会照旧挑",
+          "任务换了",
+          "旧本领有新用法"
         ],
         "diagramStepNotes": [
-          "开得足，今天就得往前摆。",
-          "明知送花苞，手仍去够盛开的那桶。",
-          "中午就要用花，过去挑开花的本领又派上用场。"
+          "花开足了容易掉瓣，在批发摊得赶紧卖。",
+          "日复一日挑花，把辨认花头和先提哪桶连在一起。",
+          "熟悉的花一出现，手可能抢在新指令前行动。",
+          "婚庆用花看摆桌时的状态，先出发的有时还得慢慢开。",
+          "先问何时上桌，再凭眼力选开得正好的花。"
         ],
         "mapping": [
-          "在花市 → 开得足，今天就得往前摆。",
-          "先问时间 → 中午就要用花，过去挑开花的本领又派上用场。"
+          "惯习的来处 → 叔叔每天清早教她把盛开的花挪到过道口",
+          "判断的延续 → 明知明天婚礼送花苞，司机一喊又提起盛开的那桶",
+          "新的判断线索 → 听说十二点就吃饭，她摸过两朵盛开的芍药才包好"
         ],
         "boundary": "一次拿错可能只是疏忽。这里还有长期的共同做法和换场合后反复出现的反应。",
         "reflection": "从家里的饭馆去学校食堂工作，有哪些熟悉的判断可能需要调整？"
@@ -320,40 +340,50 @@
       "overallZh": "韩舟说十分钟回来，林曼却替他照看了快半小时。下午他再递牌，赵齐没接。",
       "module": {
         "intro": "A little sign in blue pen",
-        "diagramTitle": "What makes ten minutes count?",
+        "diagramTitle": "How market neighbors keep one another on time",
         "diagramSteps": [
-          "Delay",
-          "Responses",
-          "A new turn"
+          "A shared expectation",
+          "A broken promise",
+          "Neighbors respond",
+          "A timely reminder",
+          "Roles reverse"
         ],
         "diagramStepNotes": [
-          "A neighbor waits nearly half an hour and loses a customer.",
-          "One seller declines a favor and another suggests checking the return time.",
-          "The late returner now checks the time before taking a sign."
+          "Sellers plan their errands around the minutes written on a sign.",
+          "A late return costs the helper time with a customer.",
+          "A witness can decline the next favor, showing that future help depends on keeping promises.",
+          "Agreeing on a deadline before taking the sign gives both sides a time to check.",
+          "When the latecomer starts checking times for others, the practice spreads."
         ],
         "mapping": [
-          "Delay → A neighbor waits nearly half an hour and loses a customer.",
-          "A new turn → The late returner now checks the time before taking a sign."
+          "A missed deadline → The sign says ten minutes and Mara waits nearly half an hour",
+          "An informal penalty → Joe would rather wait for someone else than ask Ben for help",
+          "A promise kept → Ben agrees to return before 11.40 and gets back at 11.39"
         ],
         "boundary": "Upholding a custom and judging its fairness are separate questions. An emergency may call for a different arrangement.",
         "reflection": "What reminders might keep a cleanup rota going while allowing for unexpected problems?"
       },
       "moduleZh": {
         "intro": "一块蓝字小牌",
-        "diagramTitle": "十分钟怎样才算数？",
+        "diagramTitle": "一排摊主如何维持守时的约定",
         "diagramSteps": [
-          "耽搁",
-          "邻摊回应",
-          "轮到别人"
+          "共同预期",
+          "失约有代价",
+          "旁人表态",
+          "提前提醒",
+          "换位后沿用"
         ],
         "diagramStepNotes": [
-          "代看摊位的人等了近半小时，错过自己的顾客。",
-          "有人拒绝再帮，有人提醒先对好时间。",
-          "曾经迟归的人接牌之前，也先看了看表。"
+          "邻摊照牌上的分钟数安排自己的事。",
+          "迟归的人占用了帮忙者原本留给顾客的时间。",
+          "知情的邻居可以拒绝下一次请求，表明守约影响今后能否互助。",
+          "接牌前问清最迟几点回来，双方就有了可核对的约定。",
+          "曾经迟归的人也开始替别人核对时间，惯例得到延续。"
         ],
         "mapping": [
-          "耽搁 → 代看摊位的人等了近半小时，错过自己的顾客。",
-          "轮到别人 → 曾经迟归的人接牌之前，也先看了看表。"
+          "约定落空 → 牌上写十分钟，小曼等了近半小时",
+          "非正式约束 → 老赵宁可自己等人，也没再找韩舟搭手",
+          "守约可见 → 答应十一点四十前回来，韩舟十一点三十九就到了"
         ],
         "boundary": "维持一种惯例和评价它是否合理是两个问题。遇到急事还需要另行商量。",
         "reflection": "轮流收拾活动室时，哪些提醒能让大家记得，也给临时有事的人留点余地？"
@@ -454,40 +484,50 @@
       "overallZh": "姨妈已经到了路口。视频是真的，可转发的人怎么知道天花板塌了？",
       "module": {
         "intro": "What did the voice say?",
-        "diagramTitle": "What can run now?",
+        "diagramTitle": "What a fourteen-second clip can establish",
         "diagramSteps": [
-          "Trace",
-          "Check the present",
-          "Update"
+          "Separate the claims",
+          "Find the original",
+          "Check the view",
+          "Report in stages",
+          "Give the source and time"
         ],
         "diagramStepNotes": [
-          "Check time, place, exact words and the filmer’s view.",
-          "A colleague confirms the evacuation and the exit-only entrance.",
-          "Name the source of the inspection findings and the time limit."
+          "Falling dust, a collapse, injuries and access each call for evidence.",
+          "Check the time, landmarks and actual words against the caption.",
+          "Ask what the person filming could see before treating her as a witness to any particular claim.",
+          "Publish confirmed access information while checking the other claims.",
+          "An update should say who inspected the site and how current the information is."
         ],
         "mapping": [
-          "Trace → Check time, place, exact words and the filmer’s view.",
-          "Update → Name the source of the inspection findings and the time limit."
+          "A change in meaning → Nine seconds in, the voice asks whether something collapsed",
+          "A limited view → The woman by the escalator couldn’t see the ceiling",
+          "A separate observation → A colleague at the north entrance confirms evacuation is still under way and people can only leave"
         ],
         "boundary": "The mall and event are fictional. Having no reports of injuries differs from establishing that nobody was hurt.",
         "reflection": "A crowd cheers and a caption says a record fell. What evidence would you seek before reporting it?"
       },
       "moduleZh": {
         "intro": "第九秒到底说了什么？",
-        "diagramTitle": "先发哪些事",
+        "diagramTitle": "十四秒视频能证实哪几件事",
         "diagramSteps": [
-          "追原片",
-          "核当下",
-          "再更新"
+          "拆开说法",
+          "追到原片",
+          "查观察范围",
+          "分项报道",
+          "标明出处和时限"
         ],
         "diagramStepNotes": [
-          "查时间地点、听清原话，问拍摄者亲眼所见。",
-          "到场同事确认疏散仍在继续，北门只出不进。",
-          "注明检查结果来自谁、截至什么时候。"
+          "落灰、坍塌、受伤和出入口状态各需要证据。",
+          "用时间信息、地标和原声核对转发者的描述。",
+          "先问拍摄者当时看得见什么，再判断她能证实哪一项。",
+          "现场能够确认的通行情况可以先发，其余说法留待核查。",
+          "补报检查结果时，保留检查部门和消息截至的时间。"
         ],
         "mapping": [
-          "追原片 → 查时间地点、听清原话，问拍摄者亲眼所见。",
-          "再更新 → 注明检查结果来自谁、截至什么时候。"
+          "措辞改变含义 → 第九秒喊的是“是不是塌了”",
+          "目击有局限 → 拍摄者站在扶梯边，看不到上方的天花板",
+          "独立现场信息 → 同事从北门来电，确认还在疏散、只出不进"
         ],
         "boundary": "故事中的商场和事件均为虚构。没接到伤情报告和确定无人受伤是不同的说法。",
         "reflection": "看台上传来一阵欢呼，字幕说打破了纪录。发消息前你还要找哪些证据？"
@@ -559,20 +599,25 @@
       ],
       "module": {
         "intro": "Where does the extra card come from?",
-        "diagramTitle": "Three weeks on the front page",
+        "diagramTitle": "How the last bus earns a place on the agenda",
         "diagramSteps": [
-          "An empty stop",
-          "The late bus",
-          "The route map"
+          "Initial priorities",
+          "Repeated prominence",
+          "Personal relevance",
+          "A shift in attention",
+          "Different opinions"
         ],
         "diagramStepNotes": [
-          "The owner turns the page to find the crossword.",
-          "A request to finish early prompts a closer look at the notes on the rota.",
-          "With the map beside the cards, the owner adds a question about the bus."
+          "Knowing about a problem need not put it on the list for public discussion.",
+          "Several front pages about one subject give readers more chances to notice it.",
+          "A request at work and a route map bring a familiar difficulty into focus.",
+          "The bus earns a share of the limited time for questions.",
+          "People who want the same subject discussed can favor different solutions."
         ],
         "mapping": [
-          "An empty stop → The owner turns the page to find the crossword.",
-          "The route map → With the map beside the cards, the owner adds a question about the bus."
+          "The first choices → The first two cards cover the clinic sign and a flooded pothole",
+          "A visible cue → Tracing the front-page map to the café brings the owner’s finger to the cards",
+          "Different proposals → The baker wants another bus and the café owner wants the last departure fifteen minutes later"
         ],
         "boundary": "Experience and conversation also affect attention. One meeting can’t measure the effect of the newspaper.",
         "reflection": "Two people both rank rent first on a survey. What else would tell you whether they want the same change?"
@@ -613,20 +658,25 @@
       ],
       "moduleZh": {
         "intro": "第三张卡从哪里来？",
-        "diagramTitle": "同一件事，三次上头版",
+        "diagramTitle": "末班车怎样挤进提问清单",
         "diagramSteps": [
-          "空车站",
-          "夜班车",
-          "路线图"
+          "原有排序",
+          "反复突出",
+          "联系亲身经历",
+          "优先次序变化",
+          "关注和立场分开"
         ],
         "diagramStepNotes": [
-          "看到熟悉的街角，店主翻过去找填字游戏。",
-          "同事想早走，店主第一次细看搭车记录。",
-          "报纸挨着问题卡，店主决定去问末班车。"
+          "人们知道一件事，也可能没把它列为要讨论的问题。",
+          "连续几周把同一话题放在头版，增加读者注意它的机会。",
+          "工作中的请求和路线图让店主重新打量熟悉的难处。",
+          "有限的提问机会里，公交也占了一席。",
+          "都想讨论同一件事的人，可以主张不同办法。"
         ],
         "mapping": [
-          "空车站 → 看到熟悉的街角，店主翻过去找填字游戏。",
-          "路线图 → 报纸挨着问题卡，店主决定去问末班车。"
+          "起初的选择 → 前两张卡只问诊所路标和后巷积水",
+          "显眼的线索 → 店主沿头版路线图找到自家店，指尖碰到问题卡",
+          "方案分歧 → 面包店老板想加班车，店主想把末班车推迟十五分钟"
         ],
         "boundary": "亲身经历和交谈也会影响关注什么。一次会议不能量出报道起了多大作用。",
         "reflection": "两个人都把房租写在问卷第一位，你还要问什么才知道他们是否赞成同一个方案？"
@@ -717,40 +767,50 @@
       "overallZh": "报修单说“已完成”。金阿姨把记者的手往暖气片下面带了带。",
       "module": {
         "intro": "Check what the midday report can cover.",
-        "diagramTitle": "Three views of one building",
+        "diagramTitle": "Heat restored to the pipe or to the living room?",
         "diagramSteps": [
-          "Equipment",
-          "Tickets",
-          "Residents"
+          "Define the claim",
+          "Read the repair notes",
+          "Compare independent evidence",
+          "Explain the difference",
+          "Limit the headline"
         ],
         "diagramStepNotes": [
-          "By ten thirty the main pipe had normal pressure and water temperature.",
-          "Seven were open. A ticket can be closed without a visit inside the flat.",
-          "Upstairs a radiator was hot. Mrs Jin’s room still felt cold to her and the reporter felt the cold lower part of her radiator."
+          "Ask where, when and by what measure the heat was back.",
+          "Check what work a closed ticket actually covers.",
+          "Gauges describe the pipe. A visit and residents’ accounts tell us about conditions indoors.",
+          "The main can be working while a flat remains cold. The cause still needs checking.",
+          "Identify the repair and say when a resident still reported feeling cold."
         ],
         "mapping": [
-          "Equipment → By ten thirty the main pipe had normal pressure and water temperature.",
-          "Residents → Upstairs a radiator was hot. Mrs Jin’s room still felt cold to her and the reporter felt the cold lower part of her radiator."
+          "Scope of measurement → The 10.30 readings show normal water temperature and pressure but give no room temperature",
+          "A gap in the list → Mrs Jin is missing from the seven open tickets although the repair crew never entered her flat",
+          "Different experiences → Upstairs a man has shed a jumper while Mrs Jin still has her coat buttoned up"
         ],
         "boundary": "Reprints of one list share a source. A few visits can’t establish how many homes are affected.",
         "reflection": "A shuttle left on time but a passenger says it was late. Which intervals would you check separately?"
       },
       "moduleZh": {
         "intro": "把中午的消息分开核对。",
-        "diagramTitle": "同一栋楼里的三个观察点",
+        "diagramTitle": "供暖恢复了，暖的是管道还是客厅",
         "diagramSteps": [
-          "设备",
-          "工单",
-          "住户"
+          "限定问题",
+          "追查记录",
+          "换个角度核对",
+          "解释差异",
+          "按证据下结论"
         ],
         "diagramStepNotes": [
-          "十点半主管道的水温和压力已正常。",
-          "七张未结。已结单的住户也可能没等到人进屋看。",
-          "楼上的暖气热了，金阿姨说屋里还冷，记者摸到暖气下方是凉的。"
+          "给“恢复”补上地点、时间和衡量标准。",
+          "工单是否结案，要对着维修人员实际完成的工作看。",
+          "仪表记录管内情况，入户观察和住户描述补上室内感受。",
+          "主管道恢复时，个别住户家里可能仍然冷，原因要另查。",
+          "写清哪个环节已恢复，保留仍有人喊冷的事实和时间。"
         ],
         "mapping": [
-          "设备 → 十点半主管道的水温和压力已正常。",
-          "住户 → 楼上的暖气热了，金阿姨说屋里还冷，记者摸到暖气下方是凉的。"
+          "测量范围 → 十点半水温和压力正常，表上没有金阿姨家的室温",
+          "记录缺口 → 七张未结工单中没有这户，维修备注却写着未入户",
+          "住户差异 → 楼上已经脱掉一件毛衣，金阿姨还扣紧棉衣"
         ],
         "boundary": "转引同一张表不算独立核实。少数住户的情况也推不出全楼受影响的户数。",
         "reflection": "班车准点出车，乘客却说迟到了。你会把哪几段时间分别查清？"
@@ -846,40 +906,50 @@
       "overallZh": "一张旧合照已经有了展签。顾夏在背面发现一行铅笔字，顺着它翻出了一本被拆开的样稿。",
       "module": {
         "intro": "What does page twelve let the curator say?",
-        "diagramTitle": "Where the photograph has been",
+        "diagramTitle": "How a photograph’s history changes its label",
         "diagramSteps": [
-          "Training centre",
-          "Family album",
-          "Display"
+          "Identify the source",
+          "Trace the setting",
+          "Check the original position",
+          "Read neighboring records",
+          "Keep the later history"
         ],
         "diagramStepNotes": [
-          "The space, caption and photo opposite support the identification.",
-          "The donor recalls how her family picked out the prints to keep.",
-          "The label identifies the class. The catalogue records the donor’s account."
+          "Who wrote a note and when affects how much weight it deserves.",
+          "The donor’s account points to records once kept with the print.",
+          "A page reference, mounting corners and a caption suggest how the picture was used.",
+          "The facing page and exam schedule distinguish training from qualification.",
+          "Record both the training centre’s drafts and the family album in the catalogue."
         ],
         "mapping": [
-          "Training centre → The space, caption and photo opposite support the identification.",
-          "Display → The label identifies the class. The catalogue records the donor’s account."
+          "Unknown authorship → The words “First women drivers” in blue ink have no signature",
+          "An original link → The pencil note leads to page twelve, where the picture fits the four corners",
+          "Evidence of training → The woman holding her hat also appears at a practice wheel opposite"
         ],
         "boundary": "Who wrote in blue and who went on to drive are still open questions. Leave uncertain links marked as such.",
         "reflection": "A letter moved from a company file to an employee’s scrapbook. What would you want to record about both settings?"
       },
       "moduleZh": {
         "intro": "翻到第十二页，展签能写到哪一步？",
-        "diagramTitle": "这张合影到过哪里",
+        "diagramTitle": "照片的来历怎样改变展签",
         "diagramSteps": [
-          "培训中心",
-          "家庭相册",
-          "展柜"
+          "辨认记录来源",
+          "追查形成背景",
+          "核对原有位置",
+          "结合相邻材料",
+          "保留流转经历"
         ],
         "diagramStepNotes": [
-          "样稿的空位、图注和对页照片相互印证。",
-          "捐赠人讲述一家人怎样挑出照片另存。",
-          "展签标明培训班，目录另记捐赠人的说法。"
+          "背面的字由谁写、何时写，决定它能支持多强的说法。",
+          "通过捐赠人的讲述，找到照片曾与哪些材料放在一起。",
+          "页码、纸角和图注彼此吻合，提供照片原来用途的线索。",
+          "对页和考试安排帮助区分参加培训和取得驾驶资格。",
+          "把培训中心的样稿和家庭相册两段经历一同记进目录。"
         ],
         "mapping": [
-          "培训中心 → 样稿的空位、图注和对页照片相互印证。",
-          "展柜 → 展签标明培训班，目录另记捐赠人的说法。"
+          "来源未明 → 蓝字称“第一批女司机”，没留署名",
+          "原有联系 → 铅笔字指向第十二页，照片大小正合四个纸角",
+          "身份的证据 → 捧帽子的女子也出现在对页的练习方向盘后"
         ],
         "boundary": "蓝字是谁写的、谁考过上路了，都还要查。材料残缺时，无法确定的联系应保留疑问。",
         "reflection": "同一封信先在公司案卷里，后来进了员工家里的剪贴簿。哪些关系值得一起记下？"
@@ -972,40 +1042,50 @@
       "overallZh": "小提琴还在蓝盒里，琴弓却不见了。孩子们等车去演出，晓琴沿着几条旧记录找的是哪一根？",
       "module": {
         "intro": "How can the assistant collect a complete set?",
-        "diagramTitle": "From the record to the instrument",
+        "diagramTitle": "What a loan record needs to tell you",
         "diagramSteps": [
-          "Where to look",
-          "Which set",
-          "Permission"
+          "Identify each item",
+          "Give a location",
+          "Link the parts",
+          "Check permissions",
+          "Keep copies in step"
         ],
         "diagramStepNotes": [
-          "The blue case is in the upstairs cupboard.",
-          "Check the seven on the handle and the eighteen on the bow.",
-          "Check the loan rules. Update both records and add a name and date."
+          "Separate numbers keep the violin identifiable even when its bow changes.",
+          "A case color and a cupboard help the next person find it.",
+          "Record which bow currently goes with the violin and update that link after a swap or repair.",
+          "A bow that plays well may have to stay at school.",
+          "Update both records with a date, a name and a reminder of when to check again."
         ],
         "mapping": [
-          "Where to look → The blue case is in the upstairs cupboard.",
-          "Permission → Check the loan rules. Update both records and add a name and date."
+          "Stale information → The card says Bow 12 but the slot is empty",
+          "A use restriction → The red band means school use only. Bow 18 can travel",
+          "Finding and checking → The assistant follows the list to the blue case and matches 7 on the handle with 18 on the bow"
         ],
         "boundary": "The useful fields depend on the task. Even a detailed record needs to match the equipment and current permissions.",
         "reflection": "A club swaps the lens on a camera before lending it to another school. Which records might need to change?"
       },
       "moduleZh": {
         "intro": "新助教怎么拿齐一套？",
-        "diagramTitle": "照着记录找实物",
+        "diagramTitle": "一套借用记录要回答哪些问题",
         "diagramSteps": [
-          "去哪儿",
-          "拿哪套",
-          "能否带走"
+          "辨认物件",
+          "标明位置",
+          "写清配套关系",
+          "区分使用权限",
+          "保持记录一致"
         ],
         "diagramStepNotes": [
-          "楼上柜子里有只蓝琴盒。",
-          "核对提手上的七和弓上的十八。",
-          "查过外借许可，更新两份记录，写上日期和经手人。"
+          "给琴和弓各自的编号，换了配件仍能认出原来的琴。",
+          "颜色和柜子的位置让接手的人找得到实物。",
+          "把琴和此刻配用的弓连起来，送修或替换时更新。",
+          "找到能拉的弓，还得确认这次演出能不能带走。",
+          "同步更新各处记录，留下日期、经手人和下次核对的时机。"
         ],
         "mapping": [
-          "去哪儿 → 楼上柜子里有只蓝琴盒。",
-          "能否带走 → 查过外借许可，更新两份记录，写上日期和经手人。"
+          "过期信息 → 盒卡写十二号弓，槽里却空了",
+          "使用限制 → 红带子的弓只限校内，十八号可以外带",
+          "查找与核对 → 新助教按共享表找到蓝盒，再对提手上的七和弓上的十八"
         ],
         "boundary": "记什么取决于用途。信息再详细，也要与实物和当前许可相符。",
         "reflection": "社团把相机镜头换掉了，周末要借给别的学校，哪些记录可能需要改？"
@@ -1102,41 +1182,51 @@
       "overall": "All three night-school teachers are named in full. The woman buttoning a child’s coat in the photograph is harder to introduce in the recording.",
       "overallZh": "夜校的三位老师都有全名。照片里那个人蹲在门口替孩子系外套，录音稿却不知道该怎么叫她。",
       "module": {
-        "intro": "Each trace supports a different part of the recording.",
-        "diagramTitle": "What can the guide say?",
+        "intro": "Where did the same name turn up twice?",
+        "diagramTitle": "Why the person caring for children is missing from the roll",
         "diagramSteps": [
-          "Forms",
-          "Memory",
-          "Key book"
+          "Ask what records were for",
+          "Locate the gap",
+          "Follow another trace",
+          "Check a recollection",
+          "Leave questions open"
         ],
         "diagramStepNotes": [
-          "Teachers, students and milk appear. There’s no field for a carer’s name.",
-          "A mother remembers Sister Qin and a green crayon.",
-          "The name occurs in one loan and return. Her full name and later duties remain uncertain."
+          "A class roll and an account book answer different questions. Their purposes shape what gets written down.",
+          "When no form asks who cared for the children, the work can go unrecorded.",
+          "An object in a photograph suggests looking for a record of who collected keys.",
+          "Compare the name a witness remembers with a written entry from the time.",
+          "A familiar name, a full identity and a daily duty each need their own evidence."
         ],
         "mapping": [
-          "Forms → Teachers, students and milk appear. There’s no field for a carer’s name.",
-          "Key book → The name occurs in one loan and return. Her full name and later duties remain uncertain."
+          "Selective records → The milk bottles can be counted but there is no space to name the carer",
+          "A firsthand memory → A former student remembers Sister Qin giving her son a green crayon",
+          "A limit on frequency → Only one Tuesday entry names Sister Qin as the person who took the keys"
         ],
         "boundary": "Gaps may arise when records are made, kept or opened to the public. Absence from a list can’t prove someone was absent, and a few traces can’t supply a whole life story.",
         "reflection": "An old theatre programme lists only the actors. Where might you look for the stage crew?"
       },
       "moduleZh": {
-        "intro": "同一个人，在几种记录里留下了不同的痕迹。",
-        "diagramTitle": "录音里可以说什么",
+        "intro": "同一个称呼，在哪两处留下了痕迹？",
+        "diagramTitle": "为什么名册里找不到照看孩子的人",
         "diagramSteps": [
-          "表格",
-          "回忆",
-          "钥匙本"
+          "先看记录用途",
+          "找出空白",
+          "寻找别的痕迹",
+          "核对口述",
+          "保留未知"
         ],
         "diagramStepNotes": [
-          "有师生姓名和牛奶开销，没有照看孩子者的姓名栏。",
-          "一位母亲记得“小琴姐”和那支绿蜡笔。",
-          "同一称呼对应一次借还。全名和往后开门的次数仍不清楚。"
+          "名册和账本各有要回答的问题，决定哪些人和事会被写进来。",
+          "照看的工作没有对应栏目，翻遍表格也可能看不见做事的人。",
+          "照片里的物件提示可以去查谁领过钥匙。",
+          "把亲历者记得的称呼与当时留下的文字对照。",
+          "讲出有人记得的细节，分清称呼、全名和每日职责各有多少依据。"
         ],
         "mapping": [
-          "表格 → 有师生姓名和牛奶开销，没有照看孩子者的姓名栏。",
-          "钥匙本 → 同一称呼对应一次借还。全名和往后开门的次数仍不清楚。"
+          "选择性记录 → 牛奶瓶数查得到，谁看孩子却无栏可填",
+          "口述补充 → 老学员记得小琴姐递给儿子一支绿蜡笔",
+          "证据的限度 → 只有一个周二写明钥匙交给小琴姐"
         ],
         "boundary": "记录、保存或公开时都可能留下空缺。没记下不能证明没人做过，零星线索也补不齐一生。",
         "reflection": "一册老戏单只列演员。想找到搭台的人，可以从哪几种线索查起？"
@@ -1244,40 +1334,50 @@
       "overallZh": "银行里多了六百欧元，苏宁拿出奖金信封。妹妹翻开合同，在同一笔进账下记了两行。",
       "module": {
         "intro": "Consider just the loan and purchase.",
-        "diagramTitle": "What goes with the extra four thousand?",
+        "diagramTitle": "How two transactions balance in the books",
         "diagramSteps": [
-          "Loan received",
-          "Kiln purchased",
-          "Together"
+          "Identify the transaction",
+          "Record the loan",
+          "Record the purchase",
+          "Check the totals",
+          "Work out profit separately"
         ],
         "diagramStepNotes": [
-          "Debit cash at bank 12,000. Credit loan payable 12,000.",
-          "Debit equipment 8,000. Credit cash at bank 8,000.",
-          "Cash rises by 4,000, equipment by 8,000 and debt by 12,000."
+          "Money from a loan comes with an obligation to repay.",
+          "Debit the bank account 12,000 and credit the loan payable 12,000. Assets and liabilities both rise.",
+          "Debit equipment 8,000 and credit the bank account 8,000. One asset replaces another.",
+          "Debits and credits each total 20,000. Cash is up 4,000 and equipment is up 8,000.",
+          "Neither entry creates a profit on the sale. Compare sales revenue with the related costs and expenses."
         ],
         "mapping": [
-          "Loan received → Debit cash at bank 12,000. Credit loan payable 12,000.",
-          "Together → Cash rises by 4,000, equipment by 8,000 and debt by 12,000."
+          "Source of funds → The payment details name the bank as sender",
+          "Outstanding debt → The shop still owes 12,000 after spending 8,000 on the kiln",
+          "Evidence of profit → The sisters fetch the weekend sales slips and bills before calculating the bonus"
         ],
         "boundary": "The totals can still balance if both amounts are wrong, the accounts are wrong or a transaction is omitted entirely.",
         "reflection": "If the shop repays 1,000 of loan principal from its bank account, which two accounts change and how?"
       },
       "moduleZh": {
         "intro": "只把贷款和买窑这两笔合起来看。",
-        "diagramTitle": "四千块的另一面",
+        "diagramTitle": "两笔交易怎样在账上配平",
         "diagramSteps": [
-          "贷款到账",
-          "付钱买窑",
-          "两笔合看"
+          "先辨交易",
+          "记入借款",
+          "记入购置",
+          "核对两边",
+          "另算利润"
         ],
         "diagramStepNotes": [
-          "借记银行存款一万二，贷记贷款负债一万二。",
-          "借记设备八千，贷记银行存款八千。",
-          "存款多四千，设备多八千，贷款负债多一万二。"
+          "同样是银行进账，借款会带来偿还义务。",
+          "借记银行存款一万二，贷记银行借款一万二。资产和负债一起增加。",
+          "借记设备八千，贷记银行存款八千。两种资产一增一减。",
+          "两笔合计借方两万，贷方也两万。存款净增四千，另有八千设备。",
+          "这两笔本身没有产生销售利润。展销会的收入和相关成本费用得另算。"
         ],
         "mapping": [
-          "贷款到账 → 借记银行存款一万二，贷记贷款负债一万二。",
-          "两笔合看 → 存款多四千，设备多八千，贷款负债多一万二。"
+          "款项性质 → 进账详情显示付款方是银行",
+          "债务余额 → 买窑花掉八千后，店里仍欠银行一万二",
+          "盈利证据 → 姐妹俩翻出周末销售小票和成本单才算奖金"
         ],
         "boundary": "即使借贷平衡，也可能两个金额一起记错、用错账户或整笔漏记。",
         "reflection": "用店里的存款还掉一千块贷款本金，哪两个账户会怎样变？"
@@ -1375,40 +1475,50 @@
       "overallZh": "六百欧元已经到账，防尘布下还有两条裙子没改。小满在等答复，好定下七月的两个星期三。",
       "module": {
         "intro": "Separate completion from payments.",
-        "diagramTitle": "June’s work",
+        "diagramTitle": "Which entries belong in June?",
         "diagramSteps": [
-          "Dresses",
-          "Costume",
-          "Together"
+          "Set the cutoff",
+          "Split the advance",
+          "Count money due in",
+          "Count wages owed",
+          "Total these jobs"
         ],
         "diagramStepNotes": [
-          "One delivered, €200 earned. July and August work remains.",
-          "Already collected. The €100 revenue and €60 for Beth’s work belong in June, with both payments in July.",
-          "June revenue on these jobs is €300, or €240 after this labour cost. Net cash inflow in June is €600."
+          "Check which alterations were complete by the end of June.",
+          "Each dress costs €200 to alter. The shop has earned €200 and owes work worth the other €400.",
+          "The costume has been delivered. Record €100 in June revenue and a receivable.",
+          "The zip work is done. The €60 owed to Beth is a June expense.",
+          "June revenue of €300 less the stated wages leaves €240 on these entries."
         ],
         "mapping": [
-          "Dresses → One delivered, €200 earned. July and August work remains.",
-          "Together → June revenue on these jobs is €300, or €240 after this labour cost. Net cash inflow in June is €600."
+          "Cash received → The phone shows a single €600 payment at month’s end",
+          "Work owed → Neither dress under the dust sheet has had a single stitch of work",
+          "Timing → The customer took the costume home at the weekend. Both payment and Beth’s wages wait until July"
         ],
         "boundary": "Full profit needs all relevant revenues and expenses. Meeting payment dates depends on available cash and other commitments.",
         "reflection": "When the €100 arrives in July, what changes? Should the shop record the revenue again?"
       },
       "moduleZh": {
         "intro": "把交活和收付款分开记。",
-        "diagramTitle": "六月做完多少",
+        "diagramTitle": "六月的账该放进哪几笔",
         "diagramSteps": [
-          "裙子",
-          "演出服",
-          "合看"
+          "划定期间",
+          "拆开预收款",
+          "计入应收款",
+          "计入应付工钱",
+          "汇总当月业务"
         ],
         "diagramStepNotes": [
-          "交了一条，收入两百欧元。七月和八月的还没动。",
-          "已经取走，一百欧元收入和六十欧元工钱都计入六月，七月才收付。",
-          "这几单六月收入三百，扣掉该笔工钱还有两百四十。六月现金净流入六百。"
+          "逐件看六月底以前完成了哪些改衣工作。",
+          "三条裙子各两百欧元。已交的一条算收入，另四百先记为欠顾客的服务。",
+          "演出服已交付，一百欧元算六月收入，同时记下顾客欠款。",
+          "换拉链的活已做完，应付的六十欧元算六月费用。",
+          "这几笔收入三百，减去列出的工钱，六月留下两百四十欧元。"
         ],
         "mapping": [
-          "裙子 → 交了一条，收入两百欧元。七月和八月的还没动。",
-          "合看 → 这几单六月收入三百，扣掉该笔工钱还有两百四十。六月现金净流入六百。"
+          "现金流入 → 月底手机上显示一笔六百欧元",
+          "尚未履约 → 防尘布下的两条裙子一针没动",
+          "收入与费用的归期 → 演出服周末取走，顾客付款和贝丝领工钱都在七月"
         ],
         "boundary": "这里只算列出的业务。完整利润还要查其他收支，按时付款还要看可用现金和付款承诺。",
         "reflection": "下月收到演出服那一百欧元时，哪一项会变，收入还要再记吗？"
@@ -1481,20 +1591,25 @@
       ],
       "module": {
         "intro": "Compare one rented bike for one day.",
-        "diagramTitle": "Who bears the four euros?",
+        "diagramTitle": "Who bears a four-euro rental tax?",
         "diagramSteps": [
-          "Before",
-          "Now",
-          "Difference"
+          "Set the baseline",
+          "Trace the payment",
+          "Watch both sides adjust",
+          "Count the buyer’s share",
+          "Count the seller’s share"
         ],
         "diagramStepNotes": [
-          "The customer paid ten. The stand received ten.",
-          "The customer pays twelve. The stand remits four and keeps eight before other costs.",
-          "Two more paid and two less retained add up to four."
+          "Before the tax a rider paid €10 per bike per day and the stand kept €10.",
+          "The stand pays €4 to the town for each day rented. Its remaining receipts depend on the rental price.",
+          "Some riders leave at €14. A seller still charging €10 may offer fewer bikes.",
+          "At the new price of €12 the rider pays €2 more than before.",
+          "The stand keeps €12 less €4, or €8. Its €2 loss and the rider’s €2 increase account for the tax."
         ],
         "mapping": [
-          "Before → The customer paid ten. The stand received ten.",
-          "Difference → Two more paid and two less retained add up to four."
+          "An alternative for buyers → The father sees the €14 tag and takes his son across the bridge",
+          "A change in supply → Joe keeps €6 after tax and later puts out one fewer row",
+          "Who sends the money → The rental operator puts €4 in the tax compartment"
         ],
         "boundary": "The equal split is specific to these numbers. In a competitive market, other things equal, the side less able to adjust quantity to price changes typically bears more. Lost rentals have separate effects.",
         "reflection": "When Joe kept the price at ten, how did each side compare with before on one rental?"
@@ -1535,20 +1650,25 @@
       ],
       "moduleZh": {
         "intro": "只看租出的一辆车、一天。",
-        "diagramTitle": "四欧元由谁承担",
+        "diagramTitle": "四欧元的税由谁承担",
         "diagramSteps": [
-          "以前",
-          "现在",
-          "对照"
+          "定下比较起点",
+          "看缴税方式",
+          "看双方反应",
+          "算顾客多付多少",
+          "算摊主少留多少"
         ],
         "diagramStepNotes": [
-          "顾客付十，摊主收十。",
-          "顾客付十二，摊主缴四，留八，其他成本还没扣。",
-          "顾客多付二，摊主少收二，两边合起来四。"
+          "收税前，一辆车租一天，顾客付十欧元，摊主收十欧元。",
+          "摊主每出租一天交四欧元，留下多少还取决于租价。",
+          "涨到十四有人改去别处租，仍收十欧元的摊主也会少摆车。",
+          "租价调到十二欧元后，顾客比原来多付两欧元。",
+          "十二减四还剩八，摊主比从前少收两欧元。两边合计承担四欧元。"
         ],
         "mapping": [
-          "以前 → 顾客付十，摊主收十。",
-          "对照 → 顾客多付二，摊主少收二，两边合起来四。"
+          "顾客能换选择 → 男孩爸爸翻过十四欧元的价牌，带他过了桥",
+          "供给会调整 → 老乔交税后每辆只留六欧元，后来少摆一排",
+          "实际缴税人 → 摊主把四欧元拨进钱柜里的缴税格"
         ],
         "boundary": "各承担一半是本例结果。其他条件相近的竞争市场上，较难调整购买或供给的一边通常承担更多。少租出去的车还要另算影响。",
         "reflection": "老乔还收十欧元的时候，他租出去一辆，谁比原来少了多少钱？"
@@ -1635,40 +1755,50 @@
       "overallZh": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。",
       "module": {
         "intro": "Turn to one page of the calendar.",
-        "diagramTitle": "Money available on rent day",
+        "diagramTitle": "Comparing two gifts on rent day",
         "diagramSteps": [
-          "Take it now",
-          "Wait a year",
-          "Pay the hall"
+          "Pick a common date",
+          "Check the terms",
+          "Add interest",
+          "Compare on rent day",
+          "Check the hour"
         ],
         "diagramStepNotes": [
-          "At 4% for a year, €400 earns €16, making €416.",
-          "The sponsor pays €410 on the morning rent is due.",
-          "Rent is €415. The first option leaves €1. The second falls €5 short."
+          "The group needs €415 before noon in one year. Compare what it can use by then.",
+          "If left untouched for a year, today’s €400 qualifies for the fixed 4% offer.",
+          "Four percent of €400 is €16. With no fees the group gets €416 back.",
+          "Waiting for the gift brings €410 on the same day, €6 less than the deposit pays out.",
+          "The deposit is available that morning and covers rent with €1 left. The later gift would leave a €5 gap."
         ],
         "mapping": [
-          "Take it now → At 4% for a year, €400 earns €16, making €416.",
-          "Pay the hall → Rent is €415. The first option leaves €1. The second falls €5 short."
+          "Purpose of the money → Mrs Zhou can enter the small hall directly from the street",
+          "Time available → The group can set aside the whole gift for next year’s rent",
+          "A check on the figures → After paying the rent that morning the group has €1 left"
         ],
         "boundary": "This offer is fictional. Net rates, fees, payment reliability, earlier needs and maturity dates can change the comparison.",
         "reflection": "If the deposit only became available that evening, what else would you need to check?"
       },
       "moduleZh": {
         "intro": "把日历翻到同一页。",
-        "diagramTitle": "交租日的两笔数",
+        "diagramTitle": "把两笔赞助换算到交租日",
         "diagramSteps": [
-          "今天拿",
-          "等一年",
-          "交租"
+          "确定比较日期",
+          "核对存款条件",
+          "算出本息",
+          "比较同日金额",
+          "对准付款时刻"
         ],
         "diagramStepNotes": [
-          "四百欧元存一年，按百分之四算有十六欧元利息，合计四百一十六。",
-          "交租那天上午才拿，四百一十欧元。",
-          "租金四百一十五。前者余一，后者差五。"
+          "要在一年后的中午前付四百一十五欧元，先看那天能用多少钱。",
+          "若整年不用这笔钱，今天的四百欧元可以按固定年利率百分之四存满一年。",
+          "利息是四百乘以百分之四，得十六欧元。没有手续费，到期共四百一十六。",
+          "直接等到那天只能拿四百一十欧元，比存款本息少六欧元。",
+          "存款早上到账，交完租金余一欧元。等赞助到账的方案则差五欧元。"
         ],
         "mapping": [
-          "今天拿 → 四百欧元存一年，按百分之四算有十六欧元利息，合计四百一十六。",
-          "交租 → 租金四百一十五。前者余一，后者差五。"
+          "实际目标 → 周姨能从街上直接进小厅",
+          "资金可用期 → 小组确认整笔钱可以留给明年的场租",
+          "检验结果 → 交租当天上午付款后还剩一欧元"
         ],
         "boundary": "这是虚构报价。实际到手利率、费用和支付可靠性都会改变比较。提前要用钱或到期太迟也会影响选择。",
         "reflection": "如果存款在交租当天傍晚才能取，为什么还要再看一次付款安排？"
@@ -1744,20 +1874,25 @@
       ],
       "module": {
         "intro": "How much of a Saturday’s pay could survive a change in the weather?",
-        "diagramTitle": "Two shifts, one ramp",
+        "diagramTitle": "When can two paychecks disappear together?",
         "diagramSteps": [
-          "Different customers",
-          "A shared risk",
-          "A different morning"
+          "Separate the earnings",
+          "Compare ordinary swings",
+          "Find shared risks",
+          "Reduce weather exposure",
+          "Weigh the trade-off"
         ],
         "diagramStepNotes": [
-          "Tips from the pedal boats could make up for a slow afternoon at the kayak shop.",
-          "Both shops used the same ramp. Both shifts vanished.",
-          "The pool took longer to get to but stayed open on a windy day."
+          "Pay depends on hours actually worked, so losing a shift costs the pay for those hours.",
+          "A good morning at one shop can cushion a slow afternoon at the other.",
+          "Both shops launch boats on the same ramp. High winds can cancel both shifts.",
+          "Moving the morning job indoors can preserve some pay when afternoon boats stay ashore.",
+          "Compare the risk of losing both shifts with the extra travel and tips forgone."
         ],
         "mapping": [
-          "Different customers → Tips from the pedal boats could make up for a slow afternoon at the kayak shop.",
-          "A different morning → The pool took longer to get to but stayed open on a windy day."
+          "Offsetting swings → Only two kayaks go out but every pedal boat rents",
+          "Shared exposure → Waves sweep over the shared ramp. Both shifts are cancelled and the day’s pay is zero.",
+          "Diversification → The cancellation text arrives as the last kickboard goes back on the pool shelf"
         ],
         "boundary": "A pool can close too. One windy day reveals one shared risk. Overall risk also depends on the share of income from each job and how earnings tend to change together.",
         "reflection": "Both your weekend jobs depend on big trade fairs. What would you ask a third employer?"
@@ -1809,20 +1944,25 @@
       ],
       "moduleZh": {
         "intro": "两份工作顶不顶得住一次坏天气？",
-        "diagramTitle": "两班工作，一条下水坡",
+        "diagramTitle": "两份收入会在什么时候一起落空",
         "diagramSteps": [
-          "客人不同",
-          "风吹过来",
-          "换掉一班"
+          "拆开收入来源",
+          "看平常的起伏",
+          "寻找共同风险",
+          "减少对天气的依赖",
+          "权衡代价"
         ],
         "diagramStepNotes": [
-          "上午脚踏船的小费能补贴下午的冷清。",
-          "两家店共用下水坡，两班工钱一起落空。",
-          "泳馆那班要多赶路，风大时却还能照常上班。"
+          "按实际工时领钱，哪班停了，哪班的工钱就没了。",
+          "两家店的客流有时一旺一淡，合起来能抵消部分波动。",
+          "都靠同一处下水，遇上大风，两班可能一起取消。",
+          "把早班移到室内，下午停船时仍可能保住早班的收入。",
+          "比较收入一同减少的机会，也要算上少收的小费和多花的路程。"
         ],
         "mapping": [
-          "客人不同 → 上午脚踏船的小费能补贴下午的冷清。",
-          "换掉一班 → 泳馆那班要多赶路，风大时却还能照常上班。"
+          "收入互补 → 皮划艇只租出两条，脚踏船却全部租光",
+          "共同冲击 → 海浪漫过共用斜坡，两班都取消，当天收入为零",
+          "风险分散 → 取消下午班的短信到时，泳馆最后一块浮板已归架"
         ],
         "boundary": "泳馆也可能停业。一次刮风只能看出一种共同风险，算总风险还得看每份收入占多少、平时怎样一起变。",
         "reflection": "两份兼职都只在周末的大展会上有活儿，你会问第三家雇主什么？"
@@ -1895,20 +2035,25 @@
       ],
       "module": {
         "intro": "What entered her calculation at the door?",
-        "diagramTitle": "One fewer trip",
+        "diagramTitle": "How splitting a repair bill changes a choice",
         "diagramSteps": [
-          "Before",
-          "After",
-          "This time"
+          "Count the extra effort",
+          "Share the loss",
+          "Check what is visible",
+          "Weigh the shortcut",
+          "Follow the costs"
         ],
         "diagramStepNotes": [
-          "Borrowers covered all repairs. She always fastened the case.",
-          "She covers a fifth. The kitchen records loans but can’t see how equipment is carried out.",
-          "The kitchen pays €40 and she pays €10. She also waits twenty minutes and loses a customer."
+          "Carrying the case takes both hands and leaves a second trip for the batter.",
+          "With the kitchen covering 80% of repairs, less of a potential bill falls on the borrower.",
+          "The kitchen shares the cost but cannot see how people carry the iron out.",
+          "The borrower gets all the convenience of one trip and pays only a fifth of any repair. Skipping the case becomes more tempting.",
+          "Both parties pay for repairs. Waiting and lost customers add costs beyond the bill."
         ],
         "mapping": [
-          "Before → Borrowers covered all repairs. She always fastened the case.",
-          "This time → The kitchen pays €40 and she pays €10. She also waits twenty minutes and loses a customer."
+          "Earlier behavior → When borrowers paid in full, the seller always fastened both latches",
+          "A hidden choice → Will logs the number in the back room while the iron goes into a shopping bag",
+          "A cost beyond repairs → The girl who wanted chocolate has left for her bus by the time the spare arrives"
         ],
         "boundary": "One accident can’t establish a higher accident rate. Sharing losses may widen access. Consider use, precautions and lost service together.",
         "reflection": "If many borrowers keep using cases, how could you check whether the rule changed other people’s choices?"
@@ -1956,20 +2101,25 @@
       ],
       "moduleZh": {
         "intro": "想想她站在箱子前时算了什么。",
-        "diagramTitle": "少跑一趟的决定",
+        "diagramTitle": "维修费的分法怎样改变出门时的选择",
         "diagramSteps": [
-          "以前",
-          "后来",
-          "这一次"
+          "列出防护成本",
+          "分摊损失",
+          "看谁能观察",
+          "重新权衡",
+          "追踪后果"
         ],
         "diagramStepNotes": [
-          "借用人承担全部修理费，搬运前总会扣好箱子。",
-          "借用人承担两成，里屋只记借还，搬法看不见。",
-          "修理费五十欧元，厨房出四十，她出十。她还等了二十分钟，错过一位顾客。"
+          "用硬箱要双手搬炉子，拿面糊就得多跑一趟。",
+          "厨房承担八成修理费，借用人自己承担的潜在损失变小。",
+          "厨房负责分担，却看不见借用人搬运时有没有用箱子。",
+          "省一趟楼梯的好处全归自己，损坏的费用只付两成，省掉防护更有吸引力。",
+          "维修账单分给双方，还有等候和失去顾客的损失。"
         ],
         "mapping": [
-          "以前 → 借用人承担全部修理费，搬运前总会扣好箱子。",
-          "这一次 → 修理费五十欧元，厨房出四十，她出十。她还等了二十分钟，错过一位顾客。"
+          "原先的选择 → 自己付全款时，两个搭扣次次扣好",
+          "隐蔽的行动 → 老吴在里屋记编号，摊主用购物袋装了炉子",
+          "账单以外 → 备用炉到时，点巧克力酱的女孩已经去赶车了"
         ],
         "boundary": "一次事故不能说明事故率上升。保障也可能让更多人愿意借用。要同时看使用机会、防护和服务损失。",
         "reflection": "如果许多人照常带箱子，怎样查出规则有没有影响其他人的选择？"

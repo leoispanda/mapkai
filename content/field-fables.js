@@ -58,40 +58,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "Two people could bring the boat home. What did Ji Heng need to do on his own?",
-      "diagramTitle": "Three ticks earned in a classroom",
+      "diagramTitle": "What has to be in place to sail alone?",
       "diagramSteps": [
-        "Sailing together",
-        "Back on the boat",
-        "Out alone again"
+        "Set the goal",
+        "Separate the skills",
+        "Check the setting",
+        "Locate the gap",
+        "Put skills together"
       ],
       "diagramStepNotes": [
-        "Ji Heng read the chart. His partner handled the ropes.",
-        "The instructor’s knot held. Both of Ji Heng’s attempts with the same rope slipped.",
-        "He’d practised under different conditions and shortened sail earlier on the second trip."
+        "Round the lighthouse and return without a partner to take over.",
+        "A chart locates the shallows. Handling sails and ropes helps keep the boat on course.",
+        "Three ticks record only the classroom test with a dry rope.",
+        "Trying the same wet rope aboard reveals a skill that still needs work.",
+        "After practice under varied conditions, try the whole passage again."
       ],
       "mapping": [
-        "Sailing together → Ji Heng read the chart. His partner handled the ropes.",
-        "Out alone again → He’d practised under different conditions and shortened sail earlier on the second trip."
+        "A gap hidden by teamwork → While Ji Heng studied the chart, his partner handled the ropes.",
+        "An isolated check → The instructor’s knot held. The end crept out on both of Ji Heng’s attempts.",
+        "Combined performance → On the second trip the knot held and he took in sail well before the red buoy."
       ],
       "boundary": "Wind and sail handling also mattered. Tying the knot was one part of the task.",
       "reflection": "A partner always sets up your exhibition stand. What would you try before going solo?"
     },
     "moduleZh": {
       "intro": "以前两个人能把船开回来。季衡一个人要补上哪一手？",
-      "diagramTitle": "三个钩都打在了教室里",
+      "diagramTitle": "从独自出航倒推先要会什么",
       "diagramSteps": [
-        "一起出航",
-        "换到船上",
-        "独自再试"
+        "明确目标",
+        "拆开本领",
+        "查练习条件",
+        "找薄弱处",
+        "合起来再试"
       ],
       "diagramStepNotes": [
-        "季衡看图，搭档照管绳子。",
-        "同一根湿绳，教练系得住，季衡连着两次没系住。",
-        "几周里他变着条件练，复试时还提早收小了帆。"
+        "一个人绕过灯塔再回港，全程都要自己应付。",
+        "看图能找到浅滩，管好帆和绳才能照路线走。",
+        "三个对勾只记录了在教室里用干绳打结的表现。",
+        "换到船上用同一根湿绳试，才能看出哪一手还欠火候。",
+        "变换条件练熟后，在出航时连同其他本领一起用。"
       ],
       "mapping": [
-        "一起出航 → 季衡看图，搭档照管绳子。",
-        "独自再试 → 几周里他变着条件练，复试时还提早收小了帆。"
+        "分工遮住的缺口 → 以往季衡一低头看图，绳子就归搭档了。",
+        "单项检验 → 教练一拉绳结没动，季衡两次都让绳头滑了出来。",
+        "综合运用 → 复试绳结稳了，他还没到红浮标就收小了帆。"
       ],
       "boundary": "这一趟的成功还跟风况和操帆有关。会系湿绳只是其中一项本领。",
       "reflection": "一直由同伴布置展台，换你独自参展，最想提前试哪一步？"
@@ -203,40 +213,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "The bell told them when to swap. What would earn A-Lan a lesson in swans?",
-      "diagramTitle": "Why Mei wanted two more shots",
+      "diagramTitle": "What counts as a reliable espresso pour?",
       "diagramSteps": [
-        "Set a target",
-        "Find the snag",
-        "Come back to it"
+        "Set a clear standard",
+        "Observe the gap",
+        "Choose a focus",
+        "Adapt the practice",
+        "Repeat the test"
       ],
       "diagramStepNotes": [
-        "Two even shots within the time range, then two more after doing something else.",
-        "The first drops kept coming from the right. The tape reminded A-Lan to check her wrist and elbow as she pressed.",
-        "She returned to the machine on her own. Both shots met the original standard."
+        "Even flow in 26 to 30 seconds, with two good shots in a row on each of two turns.",
+        "The timer shows speed. The first drops suggest where to look next.",
+        "Compare pours on the same machine and inspect the pressed coffee for a dip.",
+        "Use tape as a cue to level the wrist and allow time to adjust the stance.",
+        "After another task, meet the original standard independently before moving on."
       ],
       "mapping": [
-        "Set a target → Two even shots within the time range, then two more after doing something else.",
-        "Come back to it → She returned to the machine on her own. Both shots met the original standard."
+        "Turns and mastery → The bell rang after one good shot. On A-Lan’s next turn the timing varied wildly.",
+        "Targeted feedback → Mei drew attention to the first drops on the right, where the coffee bed dipped.",
+        "Later use → Saturday’s first order took 28.4 seconds, with two fine streams side by side."
       ],
       "boundary": "The café devised this test for one espresso. Handling several orders in a rush takes other skills too.",
       "reflection": "When is a piano accompaniment ready? If the left hand keeps falling behind, how would you practise and test it again?"
     },
     "moduleZh": {
       "intro": "铃响了该换人，什么时候才轮得到学天鹅？",
-      "diagramTitle": "梅姐为什么还要两杯",
+      "diagramTitle": "怎样知道这杯浓缩做稳了",
       "diagramSteps": [
-        "先约好",
-        "找到偏差",
-        "隔一会儿再做"
+        "先定过关条件",
+        "观察差距",
+        "找出练习重点",
+        "按需要调整",
+        "照原标准重试"
       ],
       "diagramStepNotes": [
-        "连续两杯出得匀、时间合格，做过别的事回来还得再做两杯。",
-        "右边总先滴。白胶带提醒阿岚留心压粉时手腕和胳膊肘的位置。",
-        "她自己回到机器前，后两杯也达到了原先的标准。"
+        "两边流得匀，用时二十六到三十秒，前后两轮各连做对两杯。",
+        "秒表能看出快慢，先从哪边滴还能提示该往哪儿查。",
+        "比较同机出液和粉面高低，先查压粉的动作。",
+        "用白胶带提醒手腕放平，再给自己时间调整站姿。",
+        "中间做点别的事，回来独自做成第二轮再学下一项。"
       ],
       "mapping": [
-        "先约好 → 连续两杯出得匀、时间合格，做过别的事回来还得再做两杯。",
-        "隔一会儿再做 → 她自己回到机器前，后两杯也达到了原先的标准。"
+        "轮班与掌握 → 第一杯合格时铃响了，再轮到阿岚却忽快忽慢。",
+        "针对性反馈 → 梅姐让她看底下，右边连着两次先滴，低头一看，压过的粉面右边也低。",
+        "换时再现 → 星期六第一张单，两条咖啡线一起落下，用了二十八点四秒。"
       ],
       "boundary": "这是店里给这一款咖啡定的考法。过了这一关，忙时同时照顾好几张单子还得另练。",
       "reflection": "学一段钢琴伴奏，怎样才算练熟了？要是左手总慢半拍，你会怎么练、怎么再试？"
@@ -259,6 +279,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "citation": "Kulik, C.-L. C., Kulik, J. A., & Bangert-Drowns, R. L. (1990). Effectiveness of Mastery Learning Programs: A Meta-Analysis. Review of Educational Research, 60(2), 265–299.",
         "url": "https://doi.org/10.3102/00346543060002265",
         "use": "Meta-analysis of 108 controlled evaluations; reports generally positive but variable effects, increased time on task, and possible completion-rate costs in self-paced college programs."
+      }
+    ],
+    "referencesZh": [
+      {
+        "id": "bloom-1968",
+        "citation": "Bloom, B. S. (1968). Learning for Mastery. Evaluation Comment, 1(2), 1–12.",
+        "url": "https://eric.ed.gov/?id=ED053419",
+        "use": "掌握学习如何把学习所需的时间和教学条件纳入考虑。"
+      },
+      {
+        "id": "bloom-1984",
+        "citation": "Bloom, B. S. (1984). The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring. Educational Researcher, 13(6), 4–16.",
+        "url": "https://doi.org/10.3102/0013189X013006004",
+        "use": "辅导、纠正性反馈和练习时间怎样影响学习。"
+      },
+      {
+        "id": "kulik-kulik-bangert-drowns-1990",
+        "citation": "Kulik, C.-L. C., Kulik, J. A., & Bangert-Drowns, R. L. (1990). Effectiveness of Mastery Learning Programs: A Meta-Analysis. Review of Educational Research, 60(2), 265–299.",
+        "url": "https://doi.org/10.3102/00346543060002265",
+        "use": "对多项掌握学习研究的分析，说明效果及所需时间会有差异。"
       }
     ],
     "collection": "field-core-fables",
@@ -325,41 +365,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "One sister reached for her phone. The other guided her hand under the dough.",
-      "diagramTitle": "Same hands, different kitchens",
+      "intro": "My sister wanted to write down a time. I guided her hand under the dough.",
+      "diagramTitle": "What travels from one kitchen to another?",
       "diagramSteps": [
-        "At the hotel",
-        "In the small bakery",
-        "Another morning"
+        "Recall the routine",
+        "Notice new conditions",
+        "Find a useful cue",
+        "Adapt the routine",
+        "Check the result"
       ],
       "diagramStepNotes": [
-        "In the cool prep room, the timer and the feel of the dough usually agreed.",
-        "When the timer rang, the dough felt firm but the butter bulged at the edge.",
-        "It took seven more minutes that day before the two bent together."
+        "In the old prep room, dough and butter usually bent together when the timer rang.",
+        "An oven nearby and a fridge opened often can change what the same wait delivers.",
+        "Lift a corner to see how the dough and butter bend together.",
+        "Wait for a similar bend, then roll a small portion first.",
+        "Look inside for layers and judge readiness afresh the next day."
       ],
       "mapping": [
-        "At the hotel → In the cool prep room, the timer and the feel of the dough usually agreed.",
-        "Another morning → It took seven more minutes that day before the two bent together."
+        "A routine falls short → Thirty-six croissants timed by phone sat in a puddle of butter.",
+        "A revealing contrast → The dough was firm while butter bulged at the edge.",
+        "A skill worth passing on → Instead of memorising twenty-seven minutes, the next baker learns how to check the dough by touch."
       ],
       "boundary": "Several things could have made the first batch leak. Seven extra minutes was a choice for one morning.",
       "reflection": "You move a plant you used to water weekly to a sunnier balcony. How would you decide when to water it?"
     },
     "moduleZh": {
-      "intro": "姐姐想记下一个时间。妹妹却把她的手放到了面团底下。",
-      "diagramTitle": "同一双手，两间厨房",
+      "intro": "姐姐想记下一个时间，我却把她的手放到了面团底下。",
+      "diagramTitle": "换个厨房，哪些经验还管用",
       "diagramSteps": [
-        "在酒店",
-        "换到小店",
-        "再试一回"
+        "回看老办法",
+        "辨别新条件",
+        "提取判断依据",
+        "调整做法",
+        "核查结果"
       ],
       "diagramStepNotes": [
-        "凉快的准备间里，二十分钟和合适的手感经常同时出现。",
-        "闹铃响了，面皮还结实，黄油却一挤就鼓出来。",
-        "第二天又多等了七分钟。决定动手的是两样东西弯起来的样子。"
+        "在原来的准备间，闹铃响时面皮和黄油通常能一起弯。",
+        "烤炉近，柜门常开，等得一样久也可能得到不同手感。",
+        "掀起面团一角，直接看面皮和黄油弯起来是否协调。",
+        "先等到两样能一起弯，再小批取出试擀。",
+        "掰开看层次，隔天再按实际状态决定何时动手。"
       ],
       "mapping": [
-        "在酒店 → 凉快的准备间里，二十分钟和合适的手感经常同时出现。",
-        "再试一回 → 第二天又多等了七分钟。决定动手的是两样东西弯起来的样子。"
+        "旧经验失灵 → 照手机倒计时做的三十六只羊角包，底下汪着油。",
+        "关键线索 → 面皮还很结实，黄油却从边上鼓出来。",
+        "迁移的本领 → 姐姐要记二十七分钟，我拉她的手托住面团。"
       ],
       "boundary": "头一盘漏油可能有好几个原因。多等七分钟也只是那天的选择。",
       "reflection": "换了个日照更长的阳台，原来每周浇一次水的花，你会怎么判断该不该浇？"
@@ -382,6 +432,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
         "citation": "Perkins, D. N., & Salomon, G. (1992). Transfer of Learning. International Encyclopedia of Education, 2nd ed. Pergamon Press.",
         "url": "https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf",
         "use": "Explains positive/negative, near/far transfer and teaching strategies that connect contexts."
+      }
+    ],
+    "referencesZh": [
+      {
+        "id": "barnett-ceci-2002",
+        "citation": "Barnett, S. M., & Ceci, S. J. (2002). When and Where Do We Apply What We Learn? A Taxonomy for Far Transfer. Psychological Bulletin, 128(4), 612–637.",
+        "url": "https://doi.org/10.1037/0033-2909.128.4.612",
+        "use": "从学习内容和应用情境的变化理解迁移距离。"
+      },
+      {
+        "id": "bransford-schwartz-1999",
+        "citation": "Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, 24, 61–100.",
+        "url": "https://doi.org/10.3102/0091732X024001061",
+        "use": "迁移还包括为以后学习新知识做准备。"
+      },
+      {
+        "id": "perkins-salomon-1992",
+        "citation": "Perkins, D. N., & Salomon, G. (1992). Transfer of Learning. International Encyclopedia of Education, 2nd ed. Pergamon Press.",
+        "url": "https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf",
+        "use": "正负迁移、远近迁移和帮助学生联系不同情境的教学策略。"
       }
     ],
     "collection": "field-core-fables",
@@ -447,40 +517,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "How did a word she knew so well become a different one in the bakery window?",
-      "diagramTitle": "From knowing the sound to recognizing the word",
+      "diagramTitle": "Linking the sound of cash to its spelling",
       "diagramSteps": [
-        "Guessing",
-        "Following the sounds",
-        "Meeting it again"
+        "Recall the meaning",
+        "Hear the parts",
+        "Match the spelling",
+        "Blend and connect",
+        "Recognise it again"
       ],
       "diagramStepNotes": [
-        "Cash and card both start with ca. Guessing the rest cost her a trip to the cash machine.",
-        "Three sounds match c, a and sh. The last two letters represent a single sound.",
-        "After several encounters, she read cash before she could lift her hand."
+        "Start with what the familiar spoken word cash means.",
+        "Say the word slowly and listen for three sounds in sequence.",
+        "Line them up with c, a and sh. The last two letters represent one sound.",
+        "Put the sounds together and recognise the word the shop assistant used for money.",
+        "Repeated encounters help the spelling bring its sound and meaning to mind more quickly."
       ],
       "mapping": [
-        "Guessing → Cash and card both start with ca. Guessing the rest cost her a trip to the cash machine.",
-        "Meeting it again → After several encounters, she read cash before she could lift her hand."
+        "A guess from partial cues → The reader supplied rd after ca and waited with a card in hand.",
+        "A sound and a letter group → The teacher circled sh as the reader made the little shushing sound.",
+        "Rapid recall → At the market the assistant’s voice came to mind before the reader could trace a letter."
       ],
       "boundary": "This was one familiar word. Unfamiliar words and difficult handwriting might still slow her down.",
       "reflection": "How could you find out which letters go together in a word you can say but can’t read yet?"
     },
     "moduleZh": {
       "intro": "听得懂的词，为什么写在店门口却读成了另一个？",
-      "diagramTitle": "从听懂到一眼认出",
+      "diagramTitle": "把听得懂的 cash 和眼前的字连起来",
       "diagramSteps": [
-        "只看开头",
-        "边指边读",
-        "又见到它"
+        "唤起词义",
+        "听出各个音",
+        "对准拼写",
+        "连起来认读",
+        "遇见就再认"
       ],
       "diagramStepNotes": [
-        "cash 和 card 都以 ca 开头，猜后半截让她白跑了一趟。",
-        "熟悉的三个音分别对上 c、a 和 sh，最后两个字母合起来表示一个音。",
-        "一路上反复认读，到周五不必抬手就读出了 cash。"
+        "先想起听到 cash 时就明白的意思。",
+        "慢慢说这个词，分清开头、中间和末尾的三个音。",
+        "依次找到 c、a、sh，最后两个字母合起来写一个音。",
+        "把音连成一个词，再和店员说的“现金”联系起来。",
+        "多次从字形想起读音和意思，认这个词渐渐快起来。"
       ],
       "mapping": [
-        "只看开头 → cash 和 card 都以 ca 开头，猜后半截让她白跑了一趟。",
-        "又见到它 → 一路上反复认读，到周五不必抬手就读出了 cash。"
+        "只看开头的风险 → 扫到 ca 就补上 rd，拿着卡一直等刷卡机。",
+        "音和字母组的对应 → 读到像叫人安静的气声，老师把 sh 圈在一起。",
+        "快速提取 → 夜市那块牌子前，手还没抬，耳边已响起店员的声音。"
       ],
       "boundary": "这里只说她练过的这个词。新词或潦草的手写字可能还得仔细辨认。",
       "reflection": "遇到一个会说却不认得的英文词，你会怎样找出哪几个字母一起表示一个音？"
@@ -593,41 +673,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "module": {
-      "intro": "From a few rows away, the pile looked just about right.",
-      "diagramTitle": "Four marks on the wall",
+      "intro": "The pile looks just about right. What needs checking before signing for it?",
+      "diagramTitle": "Counting in ones, fives and rows of ten",
       "diagramSteps": [
         "Find the gap",
-        "Make rows",
-        "Check again"
+        "Think in rows",
+        "Check in smaller groups",
+        "Spot the shortfall",
+        "Rebuild the total"
       ],
       "diagramStepNotes": [
-        "The order called for 120 sacks. Eighty were ready, leaving forty to find.",
-        "Two groups of five made a row of ten. Only a complete row earned a mark.",
-        "The four marks accounted for forty sacks. Len checked the whole load one sack at a time on the hill."
+        "Subtract the eighty ready sacks from 120 to get forty still needed.",
+        "At ten per row, forty sacks make four rows.",
+        "Split each row into two fives, counting sacks filled with rice.",
+        "Five plus four makes nine. One more sack earns the last mark.",
+        "Add four rows to eight. Twelve tens make 120."
       ],
       "mapping": [
-        "Find the gap → The order called for 120 sacks. Eighty were ready, leaving forty to find.",
-        "Check again → The four marks accounted for forty sacks. Len checked the whole load one sack at a time on the hill."
+        "Limits of an estimate → The pile looked right until Dad offered the pen for a signature.",
+        "What counts as one → The plump sack went flat in a hug. It held no rice.",
+        "Two ways to check → The four marks tracked forty extra sacks. Len checked the entire load one sack at a time."
       ],
       "boundary": "An empty sack can fool a quick count. Knowing how many sacks contain rice still tells us little about their weight.",
       "reflection": "You want sixty dumplings and have four trays that usually hold twelve each. What would you check before making more?"
     },
     "moduleZh": {
-      "intro": "隔着几排看，鼓鼓囊囊的袋子可真不少。",
-      "diagramTitle": "墙上的四道记号",
+      "intro": "墙边这堆看着刚够，为什么还不能签字？",
+      "diagramTitle": "一袋、五袋和一排之间怎么换算",
       "diagramSteps": [
-        "看还差多少",
-        "用小组凑整排",
-        "再数一遍"
+        "找差额",
+        "换成整排",
+        "拆小核对",
+        "认出还差几袋",
+        "合回总数"
       ],
       "diagramStepNotes": [
-        "一百二十减八十，还得找四十袋。",
-        "每两个五袋凑成十袋，凑齐了才画一道。",
-        "四道记号对应四十袋米。到了山上，老许又逐袋点了一次。"
+        "一百二十袋减去已备好的八十袋，还缺四十袋。",
+        "十袋一排，四十袋可以看成四排。",
+        "每排分成两个五袋的小堆，核实装了米才算。",
+        "最后两堆五加四只有九，离画一道还差一袋。",
+        "四排添到八排上，十二个十就是一百二十。"
       ],
       "mapping": [
-        "看还差多少 → 一百二十减八十，还得找四十袋。",
-        "再数一遍 → 四道记号对应四十袋米。到了山上，老许又逐袋点了一次。"
+        "估数的限度 → 墙边那堆看着刚够，爸爸递笔时孩子却缩了手。",
+        "计数单位 → 鼓囊囊的袋子一抱就瘪，不能算进米袋里。",
+        "两种点法互查 → 墙上四道记号记新增的四十袋，老许逐袋数全船的米。"
       ],
       "boundary": "袋数只表示件数。空袋不能算成米，米有多重也得另称。",
       "reflection": "一家人要包六十只饺子，已有四盘，每盘通常十二只。你会先看哪儿，再决定还要包几只？"
@@ -753,40 +843,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "He had a photo of the time and place. How did he end up in the wrong room?",
-      "diagramTitle": "Two lines, two arrangements",
+      "diagramTitle": "Which line applies to today’s book club?",
       "diagramSteps": [
-        "Most Thursdays",
-        "Thursday the third",
-        "At Hall B"
+        "Define the task",
+        "Find the usual entry",
+        "Read the condition",
+        "Select the whole entry",
+        "Verify on arrival"
       ],
       "diagramStepNotes": [
-        "Six in Hall A was the usual plan.",
-        "The first Thursday of the month had its own entry. Seven in Hall B.",
-        "The sign on the door and the group checking names confirmed the meeting."
+        "Getting to the meeting means matching a particular date with its time and room.",
+        "The first line gives six on Thursdays in Hall A.",
+        "Another line gives a different arrangement for the first Thursday of each month.",
+        "Thursday the third qualifies, so both details change to seven in Hall B.",
+        "Check the event name and what the group is doing against the invitation."
       ],
       "mapping": [
-        "Most Thursdays → Six in Hall A was the usual plan.",
-        "At Hall B → The sign on the door and the group checking names confirmed the meeting."
+        "Missing information → Dad’s photo stopped at the words Hall A.",
+        "A clue on the spot → After an hour of dancing, nobody had taken out a book.",
+        "Using the rule again → For next week Dad chose Hall A again and arranged to meet his friend half an hour early."
       ],
       "boundary": "A poster gives the planned schedule. Last-minute changes still need checking.",
       "reflection": "Your ticket lists separate times for the last bus on weekdays and holidays. What else do you need to know?"
     },
     "moduleZh": {
       "intro": "爸爸仔细拍下了时间和地点，怎么还会走错？",
-      "diagramTitle": "两行字，两种安排",
+      "diagramTitle": "哪一行才管今天的读书会",
       "diagramSteps": [
-        "一般的周四",
-        "三号是周四",
-        "到了乙厅"
+        "确定要办的事",
+        "找通常安排",
+        "读全条件",
+        "按日期选整行",
+        "到场核实"
       ],
       "diagramStepNotes": [
-        "通常是晚六点，甲厅。",
-        "这是当月第一个周四，要连着读下面那行的晚七点、乙厅。",
-        "门上的活动名称和里面的点名声对上了。"
+        "要赴约，得把这一次的日期、时间和地点对起来。",
+        "周四晚六点在甲厅，是海报上先看到的那一行。",
+        "下面还写着每月第一个周四另有安排。",
+        "三号恰好是头一个周四，时间和厅号一起换成晚七点、乙厅。",
+        "查看活动名称和正在做的事，确认找到了约好的那一场。"
       ],
       "mapping": [
-        "一般的周四 → 通常是晚六点，甲厅。",
-        "到了乙厅 → 门上的活动名称和里面的点名声对上了。"
+        "信息缺失 → 爸爸的照片到“甲厅”就截住了。",
+        "现实提醒 → 大家跳了一小时舞，始终没人掏书。",
+        "重新应用 → 给老张约下周见面时，爸爸又选回甲厅，特意早到半小时。"
       ],
       "boundary": "海报告诉人预定的安排。临时改动还得看当天的消息。",
       "reflection": "票上同时写着平日和假日的末班车时间，你还要查哪件事？"
@@ -903,42 +1003,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "Did a frown mean it was time to explain the bowl again?",
-      "diagramTitle": "Two ways of judging a tour",
+      "diagramTitle": "How can a guide tell when to move on?",
       "diagramSteps": [
-        "Reading faces",
-        "Testing an idea",
-        "Acting on the answers"
+        "Set two goals",
+        "Question the assumption",
+        "Ask for evidence",
+        "Check other causes",
+        "Adjust the plan"
       ],
       "diagramStepNotes": [
-        "Extra explanations ate up the time for the workshop.",
-        "She set a stopping time and asked for choices. One visitor had been struggling with glare.",
-        "Visitors could pick neighbouring pieces, so she skipped another example."
+        "Help visitors identify neighbouring pieces and leave time for them to try the workshop.",
+        "Treating every frown as confusion can eat up the tour with extra explanations.",
+        "Have visitors point to the piece they would try next and say why.",
+        "Look from the visitor’s position to distinguish poor visibility from a gap in understanding.",
+        "When everyone can pick neighbours, skip the second example and leave on time."
       ],
       "mapping": [
-        "Reading faces → Extra explanations ate up the time for the workshop.",
-        "Acting on the answers → Visitors could pick neighbouring pieces, so she skipped another example."
+        "Cost of the old habit → Two bowls took forty minutes and six pairs of gloves went back in the drawer.",
+        "A prompt to self → The badge reminded the guide to ask first and stop at 10:40.",
+        "Evidence of understanding → The girl said Three and Five had lain side by side, then fitted them together in her gloves."
       ],
-      "boundary": "One good choice tells her little about whether she has explained the other steps well.",
+      "boundary": "Pointing out neighbours suggests this step made sense. Other parts of the explanation still need their own checks.",
       "reflection": "When showing someone how to use a camera, how would you decide when to hand it over?"
     },
     "moduleZh": {
       "intro": "有人皱眉，她该把刚才的话再讲一遍吗？",
-      "diagramTitle": "两次带团，两个判断",
+      "diagramTitle": "讲解员怎样判断该继续还是停下来",
       "diagramSteps": [
-        "凭表情猜",
-        "先试一问",
-        "根据回答调整"
+        "设好双重目标",
+        "检查自己的判断",
+        "换个检查办法",
+        "排查其他原因",
+        "按结果调整"
       ],
       "diagramStepNotes": [
-        "游客一皱眉就加讲，留给体验的时间没了。",
-        "限时之前先听游客怎样选。有人皱眉是因为玻璃反光。",
-        "大家能找出相邻的碎片，她就略过第二个例子。"
+        "让游客能挑相邻的碎片，也给动手体验留下时间。",
+        "把皱眉当成没听懂，可能会把时间全花在重讲上。",
+        "请游客自己指出下一块要试的碎片，说说理由。",
+        "走到游客的位置看看，区分看不清和听不明白。",
+        "大家都能找对相邻的两块，就省去第二个例子，按时出发。"
       ],
       "mapping": [
-        "凭表情猜 → 游客一皱眉就加讲，留给体验的时间没了。",
-        "根据回答调整 → 大家能找出相邻的碎片，她就略过第二个例子。"
+        "上回的代价 → 四十分钟只看了两只碗，六双手套全进了抽屉。",
+        "给自己的提醒 → 胸牌背面写着先问人家，十点四十停讲。",
+        "学会的线索 → 小姑娘说三号和五号原来挨着，戴上手套又把它们拼拢了。"
       ],
-      "boundary": "选对这两块，只能看出这一点讲清了。别的步骤还要另外检查。",
+      "boundary": "指出相邻碎片是听懂这一步的线索。别的步骤掌握到哪儿，还要分别检查。",
       "reflection": "帮朋友学用新相机时，你怎么知道可以把相机交给他了？"
     },
     "referencesZh": [
@@ -1052,40 +1162,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "Why reach for the microphone when her palms were still sweating?",
-      "diagramTitle": "I’ll do this one",
+      "diagramTitle": "How she came to believe she could finish",
       "diagramSteps": [
-        "Interrupted",
-        "Two experiences",
-        "Another noise"
+        "Name the doubt",
+        "Find evidence of success",
+        "Try the difficult part",
+        "Revise the expectation",
+        "Act while nervous"
       ],
       "diagramStepNotes": [
-        "Reading alone went smoothly, but she doubted she could finish after an interruption in public.",
-        "She completed a live announcement, then tried starting over in practice.",
-        "In a full station on Friday she paused and started again."
+        "She trusted her reading but doubted she could recover from an interruption in public.",
+        "Even with one traveller listening, finishing a live announcement alone gave her new evidence.",
+        "Arrange an interruption to find out what she can do after losing her place.",
+        "Having started over successfully gives her reason to expect she can handle a similar noise.",
+        "Volunteer in a crowded station and use the rehearsed response when interrupted."
       ],
       "mapping": [
-        "Interrupted → Reading alone went smoothly, but she doubted she could finish after an interruption in public.",
-        "Another noise → In a full station on Friday she paused and started again."
+        "Confidence depends on context → She never missed a word in practice but polished the timetable to avoid the microphone.",
+        "Success through her own action → After the desk thump she lost her place, began again and reached the platform number.",
+        "Pressure remains → After announcing the platform change she had to wipe sweat off the handle."
       ],
       "boundary": "Feeling able to finish tells her little about the accuracy of the message. She still checked the train and platform.",
       "reflection": "What interruption would worry you most during a presentation? What experience would make you feel able to continue?"
     },
     "moduleZh": {
       "intro": "紧张得手心出汗，她为什么还敢去抢话筒？",
-      "diagramTitle": "这条我来",
+      "diagramTitle": "从怕接话筒到觉得自己能播完",
       "diagramSteps": [
-        "被打断",
-        "有过两次经验",
-        "再有响声"
+        "说清担心的事",
+        "找到成功经验",
+        "试最怕的情形",
+        "更新判断",
+        "带着紧张行动"
       ],
       "diagramStepNotes": [
-        "在练习室里很顺，一到现场却怕自己又接不上。",
-        "深夜独自播完，又在练习时试过从头再来。",
-        "周五的车站挤满了人。她停了一停，重新开口。"
+        "对顺着稿子读有把握，对当众被打断后能否接着读却没底。",
+        "哪怕只有一位旅客，独自播完一次也给了她新的依据。",
+        "请人故意打断，试试丢了行还能怎样念完。",
+        "练过从头再来，她有理由相信自己能应付类似的响声。",
+        "面对人群主动接下话筒，遇到干扰再用试过的办法从头播。"
       ],
       "mapping": [
-        "被打断 → 在练习室里很顺，一到现场却怕自己又接不上。",
-        "再有响声 → 周五的车站挤满了人。她停了一停，重新开口。"
+        "信心有情境 → 练习室里从没丢过字，组长一递话筒她却去擦时刻表。",
+        "亲手办到 → 桌子一响她又丢了行，这回从头念到了站台号。",
+        "仍有压力 → 播完换站台的消息，话筒柄上全是汗。"
       ],
       "boundary": "敢播完和消息准确是两件事。每回她仍要核对车次和站台。",
       "reflection": "独自讲解时你最担心哪次意外？哪种经历会让你觉得自己能接着讲？"
@@ -1201,40 +1321,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "module": {
       "intro": "Where were the seven seconds that mattered most in a nineteen-minute job?",
-      "diagramTitle": "An eight-centimetre line",
+      "diagramTitle": "Focusing practice on the last eight centimetres",
       "diagramSteps": [
-        "Find the difficulty",
-        "Make feedback immediate",
-        "Return to the garment"
+        "Locate the difficulty",
+        "Shrink the practice unit",
+        "Seek precise feedback",
+        "Compare attempts",
+        "Return to the whole task"
       ],
       "diagramStepNotes": [
-        "She spent about seven seconds on the troublesome section of each skirt.",
-        "Frank pointed out her left hand. She adjusted her grip and speed and compared each seam with the ripple.",
-        "Four flat samples later, the zip lay flat on the skirt too. The hem still needed work."
+        "Check how flat the end of the zip lies. A skirt sewn faster may still have the same fault.",
+        "Use scraps of the same fabric to repeat a section of the same length.",
+        "Watch the left hand before the needle finishes to identify a movement worth changing.",
+        "Adjust grip and speed and compare each new seam with the old ripple.",
+        "After several flat samples, make a complete skirt and inspect both the practised section and the rest."
       ],
       "mapping": [
-        "Find the difficulty → She spent about seven seconds on the troublesome section of each skirt.",
-        "Return to the garment → Four flat samples later, the zip lay flat on the skirt too. The hem still needed work."
+        "Practice opportunities → Nearly forty minutes on two skirts allowed just fourteen seconds on the difficult part.",
+        "Feedback kept for later → The ripple came back one speed higher. That scrap stayed under her needle box.",
+        "Scope of improvement → The zip lay flat at the test, while one corner of the hem still curled up."
       ],
       "boundary": "Success on a section doesn’t guarantee a perfect garment. One ranking tells us little about long-term gains.",
       "reflection": "If you always stumble over the same part of a talk, which few seconds would you ask a friend to listen to closely?"
     },
     "moduleZh": {
       "intro": "十九分钟的活儿里，最需要练的是哪七秒？",
-      "diagramTitle": "八厘米的红线",
+      "diagramTitle": "把练习时间用到拉链末尾那八厘米",
       "diagramSteps": [
-        "找出难处",
-        "让反馈跟上动作",
-        "放回整件"
+        "定位难处",
+        "缩小练习单位",
+        "听取具体反馈",
+        "比较每次结果",
+        "回到完整任务"
       ],
       "diagramStepNotes": [
-        "每条裙子末尾只练到七秒左右。",
-        "师傅提醒她看左手。放松、调速之后，缝一块就同原来的波纹比一比。",
-        "四块碎布缝平后再做整条，拉链平了，裙摆还有问题。"
+        "用平不平来检查拉链末尾，整条裙子做得快也可能在这儿出错。",
+        "把同样的布裁成小块，反复缝同样长的一段。",
+        "观察针还没走完时左手在做什么，找出可以试改的动作。",
+        "变换扶布的力度和速度，把新缝线同原来的波纹比较。",
+        "连续几块缝平后再做整条，分别检查练过的部位和其他地方。"
       ],
       "mapping": [
-        "找出难处 → 每条裙子末尾只练到七秒左右。",
-        "放回整件 → 四块碎布缝平后再做整条，拉链平了，裙摆还有问题。"
+        "练习机会 → 做两条裙子将近四十分钟，难处只轮到十四秒。",
+        "留下反馈 → 调快一档就冒出小波浪，那块碎布被留在针线盒底下。",
+        "效果的范围 → 考试时拉链底下平了，裙摆还有个角翘着。"
       ],
       "boundary": "一段缝得好不保证整件没问题。一次名次也难说明练法的长期效果。",
       "reflection": "练演讲总在同一处卡住，下一轮你想让同伴专门听哪几秒？"
@@ -1340,43 +1470,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "明明窄了两厘米，书架怎么还得停下来？",
-      "diagramTitle": "铅笔尖走了一回",
+      "diagramTitle": "两厘米的余量为什么解释不了转弯",
       "diagramSteps": [
-        "量好尺寸",
-        "照原来的走",
-        "换个时机"
+        "说出原来的想法",
+        "碰到反例",
+        "让路径看得见",
+        "重建判断",
+        "用新判断试验"
       ],
       "diagramStepNotes": [
-        "门宽八十厘米，书架窄端七十八厘米。",
-        "在同一比例的图上试，后角经过的点穿进了墙里。",
-        "先多送进去一截再慢慢转，后角能绕开墙。现场也留了缝。"
+        "只比较门宽和书架窄端，就会预期窄两厘米足够通过。",
+        "前端进得去，后角却逼近对墙。单看门宽漏掉了什么？",
+        "按同一比例做模型，逐点记下后角转动时经过的地方。",
+        "既要容得下前端，也要给后角转弯留出空间，转向时机也会影响路线。",
+        "在图上把转弯推迟一点，按比例换回现场再检查间隙。"
       ],
       "mapping": [
-        "量好尺寸 → 门宽八十厘米，书架窄端七十八厘米。",
-        "换个时机 → 先多送进去一截再慢慢转，后角能绕开墙。现场也留了缝。"
+        "原有依据 → 卷尺量出门宽八十厘米，书架窄端七十八厘米。",
+        "引导观察 → 老师让她每挪一次就点一下，第三个点已经穿墙。",
+        "从图到实物 → 前端到蓝胶带才拐，后角和墙之间一直有道细缝。"
       ],
       "boundary": "模型只帮助找到一种可能的路线。实际走法还要看现场余量和搬运者的空间。",
-      "reflection": "同桌认为阴影一定跟物体一样大。你打算怎样让他试一试？"
+      "reflection": "同桌认为阴影一定跟物体一样大。怎样让他先试一试，再说说原来的想法变了没有？"
     },
     "module": {
       "intro": "How could two spare centimetres disappear?",
-      "diagramTitle": "The trip the pencil made",
+      "diagramTitle": "Why two spare centimetres cannot explain a turn",
       "diagramSteps": [
-        "Measure",
-        "Repeat the first move",
-        "Turn a little later"
+        "State the initial idea",
+        "Meet a counterexample",
+        "Make the path visible",
+        "Revise the idea",
+        "Test the revision"
       ],
       "diagramStepNotes": [
-        "An eighty-centimetre doorway and a seventy-eight-centimetre end.",
-        "On a scale drawing, the dots tracing the back corner went through the wall.",
-        "Moving further in before turning cleared the wall on paper. There was room on site too."
+        "Comparing the doorway with the narrow end suggests that two spare centimetres will suffice.",
+        "The front fits but the back corner approaches the opposite wall. What did that comparison miss?",
+        "Use a model drawn to one scale and mark successive positions of the back corner.",
+        "The front needs room to enter and the back needs room to swing. When the turn begins affects that path.",
+        "Try a later turn on paper, scale the distance back up and check the gap on site."
       ],
       "mapping": [
-        "Measure → An eighty-centimetre doorway and a seventy-eight-centimetre end.",
-        "Turn a little later → Moving further in before turning cleared the wall on paper. There was room on site too."
+        "Initial evidence → The tape showed an eighty-centimetre doorway and a seventy-eight-centimetre end.",
+        "Guided observation → The teacher asked for a dot after each move. Dot three went through the wall.",
+        "From model to object → They turned at the blue tape and a thin gap remained beside the back corner."
       ],
       "boundary": "A model suggests a possible route. Real clearances and space for the people moving the bookcase still matter.",
-      "reflection": "Your classmate thinks a shadow is always the size of the object. What could you let them try?"
+      "reflection": "A classmate thinks a shadow is always the size of the object. What could they try and then explain about their original idea?"
     },
     "referencesZh": [
       {
@@ -1477,40 +1617,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "红签上的字一直没变，切开两块泥能多知道什么？",
-      "diagramTitle": "四点以前的两次试验",
+      "diagramTitle": "从看见裂口到决定下一次怎么接",
       "diagramSteps": [
-        "照旧做",
-        "看着做",
-        "改变下一步"
+        "明确要查的地方",
+        "取得过程证据",
+        "给出可试的改法",
+        "再取证据",
+        "用结果做决定"
       ],
       "diagramStepNotes": [
-        "外面已经抹平，切开却有缝。",
-        "老师示范一面，小禾接着做另一面，再切开，缝短了。",
-        "她愿意迟一窑，给重接的地方留出时间慢慢干。"
+        "红签指出杯把根部，反复抹平外面却看不到接头里面。",
+        "用剩泥照旧接一次，切开试样看看两面有没有贴实。",
+        "根据里面的缝，老师示范划纹和刷泥浆，把另一面交给学生。",
+        "把新试样切开，对比缝隙还剩多长。",
+        "缝变短值得再试，小禾选择重接并留足晾干时间。"
       ],
       "mapping": [
-        "照旧做 → 外面已经抹平，切开却有缝。",
-        "改变下一步 → 她愿意迟一窑，给重接的地方留出时间慢慢干。"
+        "只有结果的局限 → 加厚杯把、多按一会儿，换来的红签还是那几个字。",
+        "反馈进入练习 → 老师刷了一面，把刷子递到小禾手里。",
+        "学习者的选择 → 三点五十五还赶得上交杯，她却取下了杯把。"
       ],
       "boundary": "试样只能帮助决定下一步。旧杯为何开裂和新杯烧得怎样都要另外查。",
       "reflection": "学生算对了一道分数题，你听到怎样的解释会决定换一道题再看看？"
     },
     "module": {
       "intro": "The tags all said the same thing. What else could a cut through two scraps tell them?",
-      "diagramTitle": "Two tests before four",
+      "diagramTitle": "From a visible crack to a decision about the next join",
       "diagramSteps": [
-        "The usual way",
-        "Another attempt",
-        "A new decision"
+        "Focus the question",
+        "Gather evidence in progress",
+        "Offer a change to try",
+        "Check again",
+        "Use the result"
       ],
       "diagramStepNotes": [
-        "The surface looked smooth. Inside, a gap remained.",
-        "The teacher demonstrated on one surface. Hannah prepared the other. The gap was shorter this time.",
-        "She let the mug miss a firing so the new join could dry slowly."
+        "The tag locates the crack at the handle. Smoothing the surface hides what happens inside.",
+        "Repeat the join with spare clay and cut through it to check contact.",
+        "The gap prompts a demonstration of scoring and applying slip. The learner takes the other side.",
+        "Cut the second sample and compare the length of the gap.",
+        "A shorter gap makes another try worthwhile. Hannah chooses to redo the join and allow drying time."
       ],
       "mapping": [
-        "The usual way → The surface looked smooth. Inside, a gap remained.",
-        "A new decision → She let the mug miss a firing so the new join could dry slowly."
+        "Limits of a verdict → A thicker handle and longer pressing still earned the same message on the tag.",
+        "Feedback put to work → The teacher coated one side and handed Hannah the brush.",
+        "A learner’s decision → At 3:55 she could still submit the mug. She took off the handle."
       ],
       "boundary": "The sample suggested what to try next. It couldn’t settle what cracked the old mugs or predict the result of the next firing.",
       "reflection": "A pupil gets a fraction problem right. What explanation might prompt you to offer another problem?"
@@ -1636,40 +1786,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "七件事倒着都能背，为什么还漏了一件？",
-      "diagramTitle": "电话打来，手指留下",
+      "diagramTitle": "七件事都会背，进度放在哪里",
       "diagramSteps": [
-        "第一天",
-        "第二天",
-        "再次被打断"
+        "分清两件事",
+        "遇到打断",
+        "把进度留在纸上",
+        "标出暂停点",
+        "回来接着做"
       ],
       "diagramStepNotes": [
-        "换茶签，抱胸牌，接线这件事断在半道上。",
-        "做完一件划掉一件，没划的那行还在。",
-        "手指留在接线那行。电话结束就能接下去。"
+        "记得任务清单，还要知道此刻哪些已完、哪些待办。",
+        "回答问题、换标签和摆胸牌都要用到有限的注意和记忆。",
+        "完成一项就划掉一行，待办项目继续看得见。",
+        "电话占住注意时，用手指在卡片上留个位置。",
+        "从没划掉的那行继续，看到结果再划掉。"
       ],
       "mapping": [
-        "第一天 → 换茶签，抱胸牌，接线这件事断在半道上。",
-        "再次被打断 → 手指留在接线那行。电话结束就能接下去。"
+        "熟记的限度 → 八点一刻就能倒背，客人坐下时线还盘在桌底。",
+        "外部记录 → 开门、转好箭头后，卡片上少了两行待办。",
+        "恢复线索 → 司机问完停车地点，食指还按着“接投影”。"
       ],
       "boundary": "第二天他也熟悉了工作。不能只凭这两个早晨算出卡片帮了多大忙。",
       "reflection": "做饭时接到电话，你会怎样记住自己到底放没放过盐？"
     },
     "module": {
       "intro": "He could recite the list backwards. How did he still miss a job?",
-      "diagramTitle": "A call comes in, a finger stays put",
+      "diagramTitle": "Where can you keep track of seven jobs?",
       "diagramSteps": [
-        "Day one",
-        "Day two",
-        "Interrupted again"
+        "Separate two demands",
+        "Meet an interruption",
+        "Put progress on paper",
+        "Mark the pause",
+        "Resume and verify"
       ],
       "diagramStepNotes": [
-        "Changing a label and collecting badges displaced the job of connecting the projector.",
-        "He crossed off jobs as he finished. The open line stayed visible.",
-        "His finger marked the cable job until the call ended."
+        "Recalling the jobs is one task. Keeping track of what remains is another.",
+        "Answers, labels and badges compete for limited attention and working memory.",
+        "Cross off each finished job so the unfinished ones remain visible.",
+        "While the call takes attention, a finger can hold the place on the card.",
+        "Return to the open line and check the result before crossing it off."
       ],
       "mapping": [
-        "Day one → Changing a label and collecting badges displaced the job of connecting the projector.",
-        "Interrupted again → His finger marked the cable job until the call ended."
+        "Limits of recall → He could recite the list backwards by 8:15. The cable was still coiled when visitors sat down.",
+        "An external record → Opening the door and turning the arrow cleared two lines on the card.",
+        "A cue to resume → When the driver had his parking directions, a finger still marked the projector job."
       ],
       "boundary": "He also knew the work better on day two. The two mornings alone can’t measure the effect of the card.",
       "reflection": "If the phone rang while you were cooking, how would you keep track of whether you’d put the salt in?"
@@ -1775,40 +1935,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "昨天那么准点的一班车，为什么没送到蛋糕？",
-      "diagramTitle": "小熊在等车",
+      "diagramTitle": "孩子怎样在开公交的游戏里发明车票标记",
       "diagramSteps": [
-        "老师开车",
-        "孩子开车",
-        "再坐一次"
+        "让孩子定目标",
+        "遇上真实的游戏难题",
+        "从角色里发问",
+        "创造共同标记",
+        "在下一趟检验"
       ],
       "diagramStepNotes": [
-        "站点、上下车都照本子来，沐沐没来得及下来。",
-        "有了两条线，乘客却分不清车。",
-        "凭票上的树找车头的树。蛋糕到了小熊身边。"
+        "送蛋糕到公园，孩子要自己安排车和乘客。",
+        "两条路线共用空白票，有座的车未必去想去的地方。",
+        "老师当乘客，请小司机想想怎样凭票认车。",
+        "孩子给车头画不同图案，再把对应图案画到票上。",
+        "乘客能凭图案选对车，司机也给蛋糕下车的时间。"
       ],
       "mapping": [
-        "老师开车 → 站点、上下车都照本子来，沐沐没来得及下来。",
-        "再坐一次 → 凭票上的树找车头的树。蛋糕到了小熊身边。"
+        "成人包办时遗漏的事 → 头一趟准点跑完，沐沐还抱着蛋糕没下车。",
+        "游戏给出的反馈 → 送生日蛋糕的乘客碰上了拿听诊器的小医生。",
+        "孩子接续同伴的办法 → 司机给车头挂树，小医生想到票上也得画树。"
       ],
       "boundary": "成人可以准备材料、发问和提供帮助。能用图案认车，和能认站名里的字仍是两回事。",
       "reflection": "如果一车开到公园后还要开到海边，两位小司机会想怎么告诉乘客？"
     },
     "module": {
       "intro": "Why did a perfectly punctual bus fail to deliver a cake?",
-      "diagramTitle": "Bear is waiting",
+      "diagramTitle": "How a pretend bus service gained picture tickets",
       "diagramSteps": [
-        "The teacher drives",
-        "Children drive",
-        "Try again"
+        "Leave room for a goal",
+        "Let a problem arise",
+        "Ask from inside the game",
+        "Make a shared sign",
+        "Test the next journey"
       ],
       "diagramStepNotes": [
-        "Every stop is planned. Mia can’t get off in time.",
-        "There are two routes and a passenger can’t tell them apart.",
-        "Match the tree on the ticket to the tree on the bus. The cake reaches Bear."
+        "The children need to organise a ride to get a birthday cake to the park.",
+        "With two routes and blank tickets, the bus with a free seat may go the wrong way.",
+        "As a passenger, the teacher asks how a ticket could help someone choose.",
+        "The children draw different pictures for the buses and copy the matching picture onto a ticket.",
+        "The passenger can choose by picture and the driver leaves time for the cake to get off."
       ],
       "mapping": [
-        "The teacher drives → Every stop is planned. Mia can’t get off in time.",
-        "Try again → Match the tree on the ticket to the tree on the bus. The cake reaches Bear."
+        "What the adult script missed → The first bus kept time but Mia was still holding the cake at the terminus.",
+        "Feedback from play → The birthday cake met a little doctor with a stethoscope.",
+        "Building on a peer’s idea → A driver hung up a tree. The doctor thought the ticket needed a tree too."
       ],
       "boundary": "Adults can supply materials, ask questions and offer help. Reading a picture sign doesn’t establish that a child can read the words on it.",
       "reflection": "If one bus continued to the beach after the park, how might the drivers tell passengers?"
@@ -1928,40 +2098,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "窗外那么大，怎么看出两个人留意的是同一小截红线？",
-      "diagramTitle": "这回谁拉了谁",
+      "diagramTitle": "怎样确认我们都留意到同一样东西",
       "diagramSteps": [
-        "转椅子",
-        "走到窗前",
-        "星期五"
+        "发出邀请",
+        "跟随指向",
+        "给出回应",
+        "交换发起人",
+        "相互确认"
       ],
       "diagramStepNotes": [
-        "老师想让小默看图，错过了他指的东西。",
-        "小默拉老师去看麻雀，拿图和真鸟相配。",
-        "老师先拉袖子，小默挪动图卡，又回应老师的手势。"
+        "拉袖子或指向窗外，可以请另一个人留心某个东西。",
+        "靠近、蹲下，沿对方手指的方向找，弄清他想分享什么。",
+        "把图卡放到实物旁，让同伴看见自己找到了什么。",
+        "下一次由老师先招呼，孩子也能顺着老师的指向找。",
+        "在图上和窗外来回指，等对方点头或回应，缩小误会的可能。"
       ],
       "mapping": [
-        "转椅子 → 老师想让小默看图，错过了他指的东西。",
-        "星期五 → 老师先拉袖子，小默挪动图卡，又回应老师的手势。"
+        "错过邀请 → 小默一直指窗外，老师却把小椅子转了半圈。",
+        "共享对象 → 老师喊出“鸟”，小默把鸟的图卡贴到玻璃上。",
+        "精确对齐 → 线团卡又挪了半寸，正好挨到红线头旁边。"
       ],
       "boundary": "共同注意可以用动作建立。一次说出三个词，不能说明以后都能独立使用。",
       "reflection": "隔着玻璃看到一缸小鱼，你怎么知道孩子想让你看的是哪一条？"
     },
     "module": {
       "intro": "How could two people tell they meant the same tiny length of red thread?",
-      "diagramTitle": "Whose turn to tug?",
+      "diagramTitle": "How do we know we mean the same thing?",
       "diagramSteps": [
-        "Turn the chair",
-        "Move closer",
-        "On Friday"
+        "Invite attention",
+        "Follow the gesture",
+        "Show a response",
+        "Trade roles",
+        "Confirm together"
       ],
       "diagramStepNotes": [
-        "The teacher wanted Sam to look at the card and missed his gesture.",
-        "Sam showed the teacher the sparrow and matched it to the picture.",
-        "The teacher tugged first. Sam moved the card and responded to the teacher’s gesture."
+        "A tug on a sleeve or a point out of the window can invite someone to notice something.",
+        "Come closer, crouch and look along the pointing finger to find the intended object.",
+        "Placing a picture beside the real object shows the partner what was found.",
+        "Next time the teacher can initiate and the child can follow the gesture.",
+        "Point between picture and object and look for a nod or another response to reduce ambiguity."
       ],
       "mapping": [
-        "Turn the chair → The teacher wanted Sam to look at the card and missed his gesture.",
-        "On Friday → The teacher tugged first. Sam moved the card and responded to the teacher’s gesture."
+        "A missed invitation → Sam kept pointing outside as the teacher turned his chair away.",
+        "A shared focus → The teacher called out “A bird!” and Sam put the bird picture on the glass.",
+        "A precise match → He moved the thread card half an inch to sit beside the red end."
       ],
       "boundary": "Gestures can establish joint attention. Saying three words once doesn’t establish lasting independent use.",
       "reflection": "At an aquarium, how could you tell which fish a child wants you to see?"
@@ -2063,40 +2243,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "三角形收回去了，老师还做了哪些准备？",
-      "diagramTitle": "从一片叶子到两个孔",
+      "diagramTitle": "孩子的追问怎么变成下一堂课",
       "diagramSteps": [
-        "问题留下了",
-        "做个小排水口",
-        "明天接着试"
+        "留意持续的兴趣",
+        "设计可行的活动",
+        "让孩子作比较",
+        "按新问题重排",
+        "留下下一次试验"
       ],
       "diagramStepNotes": [
-        "雨停后，小满还想知道叶子底下能不能流水。",
-        "同样多的水，同样长的时间，看看留缝和敞开的差别。",
-        "换成两个孔的盘，在同一个盘里先开一孔，再开两孔。"
+        "雨停后仍在追问叶子底下能否流水，值得腾出时间来查。",
+        "老师把排水口和叶子换成浅盘上的孔和圆片，让水量看得见。",
+        "水量和时间相同，比较留缝与敞开时杯里接到了多少。",
+        "孩子问起第二个洞，老师准备双孔盘，比较开一个孔和两个孔。",
+        "孩子提出一个孔留缝、一个孔敞开，新的摆法还要实际试过。"
       ],
       "mapping": [
-        "问题留下了 → 雨停后，小满还想知道叶子底下能不能流水。",
-        "明天接着试 → 换成两个孔的盘，在同一个盘里先开一孔，再开两孔。"
+        "兴趣延续 → 第二天粉笔河画好了，昨天的叶子变成手里的塑料片。",
+        "教师的准备 → 午睡时老师给盘子开孔，架在透明杯上。",
+        "孩子继续设计 → 周五他斜搭圆片，把空杯推到老师面前。"
       ],
       "boundary": "老师仍需选择可行的办法。杯中水量只说明当时这个模型的情况。",
       "reflection": "要接着试最后那个摆法，你会留下哪一次的结果跟它比？"
     },
     "module": {
       "intro": "What planning went on after the triangles went away?",
-      "diagramTitle": "From a leaf to two holes",
+      "diagramTitle": "How a child’s question shapes the next lesson",
       "diagramSteps": [
-        "An idea persists",
-        "Make a tiny drain",
-        "Continue tomorrow"
+        "Notice lasting curiosity",
+        "Design a workable activity",
+        "Invite comparison",
+        "Replan around the next question",
+        "Keep the inquiry open"
       ],
       "diagramStepNotes": [
-        "Could water still get under a leaf once it covered the drain?",
-        "Compare a gap with an open hole using the same amount of water and time.",
-        "Use one new tray for both trials, with one hole open and then two."
+        "A question about water under a leaf persists after the rain and earns time on the plan.",
+        "A tray with a hole, a disc and a clear cup stand in for the drain and leaf and make the water visible.",
+        "Use equal amounts of water and equal times to compare a gap with a fully open hole.",
+        "A second hole prompts a new tray for comparing one opening with two.",
+        "The child proposes one partly covered hole and one open hole. The result still needs testing."
       ],
       "mapping": [
-        "An idea persists → Could water still get under a leaf once it covered the drain?",
-        "Continue tomorrow → Use one new tray for both trials, with one hole open and then two."
+        "Sustained interest → Next day a plastic disc became yesterday’s leaf at the end of a chalk river.",
+        "Teacher preparation → During the nap the teacher made a hole and set the tray over a clear cup.",
+        "The child takes the lead → On Friday the child tilted the disc over one hole and offered the teacher an empty cup."
       ],
       "boundary": "The teacher still has to design a workable activity. The cups only show what happened in this model under these conditions.",
       "reflection": "Which earlier result would you keep for comparison with the child’s last arrangement?"
@@ -2222,40 +2412,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "哪一道更让老师拿不准？",
-      "diagramTitle": "把尺子铺到地上",
+      "diagramTitle": "老师怎样从一架梯子看出两种量法",
       "diagramSteps": [
-        "五根横档",
-        "三厘米",
-        "四小步"
+        "留意过程痕迹",
+        "听孩子解释",
+        "追问答对的题",
+        "设计有针对性的体验",
+        "改变起点再观察"
       ],
       "diagramStepNotes": [
-        "从零数到四，一共能数出五道线。",
-        "从零起量，读末端这个办法刚好管用。",
-        "走过一段才算一步，五道线之间有四段。"
+        "作业边上的涂画可能记着孩子的算法。",
+        "请他边指边数，弄清他把什么当成一厘米。",
+        "同一个孩子也可能换一种办法，起点在零时，直接读末端刻度刚好答对。",
+        "从一道线走到下一道才算一步，分清刻线和间隔。",
+        "让丝带从二开始，看孩子会不会数间隔，再听他怎么解释。"
       ],
       "mapping": [
-        "五根横档 → 从零数到四，一共能数出五道线。",
-        "四小步 → 走过一段才算一步，五道线之间有四段。"
+        "察觉线索 → 五根梯档和尺上五道刻线一一对上。",
+        "修正推断 → 瑞安解释“三”只看右端，老师的笔停在对勾上。",
+        "新证据 → 从二到六画了四个小弧，画法的理由还得问他。"
       ],
       "boundary": "从二到六也画出四段，是新线索。还得听听孩子怎样解释，才知道他为什么这样画。",
       "reflection": "如果他说二到六是四厘米，你还想听他讲哪一步？"
     },
     "module": {
       "intro": "Which answer gave the teacher pause?",
-      "diagramTitle": "A ruler underfoot",
+      "diagramTitle": "How a ladder revealed two ways to measure",
       "diagramSteps": [
-        "Five rungs",
-        "Three centimetres",
-        "Four steps"
+        "Notice traces of thinking",
+        "Listen to the explanation",
+        "Probe a correct answer",
+        "Design a revealing experience",
+        "Vary the starting point"
       ],
       "diagramStepNotes": [
-        "From zero through four there are five marks.",
-        "Reading the end works here because the ribbon starts at zero.",
-        "Each step spans a gap. Five marks enclose four gaps."
+        "Marks in a margin may record a child’s method.",
+        "Ask the child to point and count to show what counts as a centimetre.",
+        "The same child may switch methods. Reading the end works when the start is zero.",
+        "Walking from one mark to the next distinguishes a step from a line.",
+        "Begin at two, watch for counting gaps and ask for an explanation."
       ],
       "mapping": [
-        "Five rungs → From zero through four there are five marks.",
-        "Four steps → Each step spans a gap. Five marks enclose four gaps."
+        "A clue worth noticing → Five ladder rungs matched five ruler marks.",
+        "Revising an inference → Ryan read three straight off the end. The teacher’s pen paused over the tick.",
+        "Fresh evidence → Four arcs ran from two to six. His reason for drawing them was still worth asking."
       ],
       "boundary": "Four arcs from two to six are another clue. Ryan’s explanation would tell us why he drew them.",
       "reflection": "If Ryan says the ribbon from two to six is four centimetres long, what would you ask him to show you?"
@@ -2365,40 +2565,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "箭头能指路，怎么还会挡路？",
-      "diagramTitle": "一起挑一条路",
+      "diagramTitle": "如何让两个人都能提议和核对路线",
       "diagramSteps": [
-        "高处的图",
-        "放到桌上",
-        "让开一指宽"
+        "定共同目标",
+        "找到参与障碍",
+        "调整共用材料",
+        "边用边修",
+        "检验参与机会"
       ],
       "diagramStepNotes": [
-        "小禾指的地方，另一只手够不着。",
-        "沿同一根细绳，两人都能核对台阶。",
-        "箭头放在路旁，下面的坡道露了出来。下一组也用得上。"
+        "两个人一起找出没有台阶的路，都要能提出改法。",
+        "各有一张图，也可能没法指认同一个拐角。",
+        "把大图放到两人都够得着的地方，让眼睛和手指沿同一条路查。",
+        "标记若盖住坡道，就把箭头移到路旁，保留触摸的通道。",
+        "看两人能否一起修订路线，下一组也能否接着用。"
       ],
       "mapping": [
-        "高处的图 → 小禾指的地方，另一只手够不着。",
-        "让开一指宽 → 箭头放在路旁，下面的坡道露了出来。下一组也用得上。"
+        "够得着吗 → 轮椅挪近了，手指还是碰不到墙上箭头的尾巴。",
+        "同一处证据 → 一人沿细绳摸到短杠，小禾俯身也看到了台阶。",
+        "共同完成 → 一人摸到拐弯处，另一人落笔，两人又去试走了坡道。"
       ],
       "boundary": "共用材料可以和个人辅助一起用。图上找到路，还要到现场试走，确认开门时间。",
       "reflection": "如果下一组有人分不清红蓝箭头，你想请他们一起试试什么？"
     },
     "module": {
       "intro": "How could a direction arrow get in the way?",
-      "diagramTitle": "Choosing a route together",
+      "diagramTitle": "How can both pupils propose and check a route?",
       "diagramSteps": [
-        "On the wall",
-        "On a low table",
-        "A finger’s width to one side"
+        "Share the goal",
+        "Identify a barrier",
+        "Adjust shared materials",
+        "Revise during use",
+        "Check participation"
       ],
       "diagramStepNotes": [
-        "The corner Sophie indicated was out of reach.",
-        "Both pupils could follow the same cord and check the steps.",
-        "Moving the arrows exposed the ramp. The next pair could do it too."
+        "Find a step-free route together, with both pupils able to suggest changes.",
+        "Separate maps can leave two people unsure they mean the same corner.",
+        "Place the big map within reach so eyes and fingers can follow the same path.",
+        "When an arrow covers the ramp, move it beside the route to keep the tactile path clear.",
+        "See whether both pupils can revise the route and another pair can use the arrangement."
       ],
       "mapping": [
-        "On the wall → The corner Sophie indicated was out of reach.",
-        "A finger’s width to one side → Moving the arrows exposed the ramp. The next pair could do it too."
+        "Within reach? → Even with the wheelchair closer, the tail of the arrow was out of reach.",
+        "Shared evidence → One pupil felt the short bars along the cord. Sophie leaned down and saw the steps too.",
+        "Joint work → One traced the turns, the other marked them, and both tried the ramp in person."
       ],
       "boundary": "Shared materials can work alongside personal aids. A route on paper still calls for a visit and a check of opening hours.",
       "reflection": "If someone in the next pair can’t tell red arrows from blue, what could you try together?"
@@ -2502,41 +2712,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "新来的女孩凭什么能帮小诚？",
-      "diagramTitle": "从铃声到换好课",
+      "intro": "门上那几张图，怎么让新同学帮上了小诚？",
+      "diagramTitle": "让换课的三路人各有地方走",
       "diagramSteps": [
-        "看走法",
-        "改地方",
-        "练先后"
+        "一起走一遍",
+        "减少交叉",
+        "定出发信号",
+        "让提示留在现场",
+        "排练并修正"
       ],
       "diagramStepNotes": [
-        "画、杯子和小板都得过门口。",
-        "画架靠了墙，小板分到桌边。",
-        "本桌送画的回来，前桌也用完水池，才端杯子走。门上还有图可看。"
+        "看三种任务在哪里撞到一起，找出只靠跑得快解决不了的拥堵。",
+        "挪画架、把小板放在桌边，减少必须经过门口的趟数。",
+        "本桌送画的已返回，前桌也用完水池，才轮到端杯子的走。",
+        "把路线和顺序画在门上，忘了或刚来的人也能查。",
+        "用空杯试走，让同伴指出漏看的信号，再看换课时能否照做。"
       ],
       "mapping": [
-        "看走法 → 画、杯子和小板都得过门口。",
-        "练先后 → 本桌送画的回来，前桌也用完水池，才端杯子走。门上还有图可看。"
+        "追求速度的局限 → 挑了两个最快的孩子，后面还是排满了端水杯的人。",
+        "学生参与设计 → 老师退到空墙边，小悠想到把画架放在那里。",
+        "常规可传递 → 新同学展平纸角，帮昨天请假的小诚找到画架。"
       ],
       "boundary": "换一间教室，原来的安排可能又会挡路。要看大家实际怎么走，再试再改。",
       "reflection": "如果今天只能用后门，哪几个人需要重新走一遍？"
     },
     "module": {
-      "intro": "How could a newcomer help Ben?",
-      "diagramTitle": "From the bell to maths",
+      "intro": "How did the pictures on the door help a newcomer guide Ben?",
+      "diagramTitle": "Giving three groups room to change lessons",
       "diagramSteps": [
-        "Watch the traffic",
-        "Move materials",
-        "Rehearse the order"
+        "Walk the routes together",
+        "Reduce crossings",
+        "Define a signal to go",
+        "Leave visible reminders",
+        "Rehearse and refine"
       ],
       "diagramStepNotes": [
-        "Paintings, cups and boards all came through one doorway.",
-        "The rack went against the wall and the boards went to the tables.",
-        "Wait for your painters to return and for the previous table to finish at the sink. Pictures on the door offer a reminder."
+        "See where three jobs collide and why choosing faster runners leaves the bottleneck in place.",
+        "Move the rack and keep boards by each table to cut trips through the doorway.",
+        "Carry cups once this table’s artwork carriers are back and the previous table has finished at the sink.",
+        "Pictures on the door show the route and order to newcomers and anyone who forgets.",
+        "Walk with empty cups, invite corrections and check the routine during a real changeover."
       ],
       "mapping": [
-        "Watch the traffic → Paintings, cups and boards all came through one doorway.",
-        "Rehearse the order → Wait for your painters to return and for the previous table to finish at the sink. Pictures on the door offer a reminder."
+        "Limits of speed → Even the two fastest pupils had a queue of cups behind them.",
+        "Pupil involvement → When the teacher backed up to a blank wall, a pupil saw room for the rack.",
+        "A routine others can use → The newcomer flattened a curled corner and helped Ben find the rack after his absence."
       ],
       "boundary": "In a different room the same plan could get in the way. Watch what people actually do and adjust.",
       "reflection": "If only the back door were available today, who would need to walk their routes again?"
@@ -2652,40 +2872,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "直接挪太阳，和递过去一张小纸条，差在哪儿？",
-      "diagramTitle": "开灯前的几秒钟",
+      "diagramTitle": "把光被挡住这件事教给猜反方向的学生",
       "diagramSteps": [
-        "先说理由",
-        "留住猜测",
-        "换边再试"
+        "听清原来的解释",
+        "选择合适的演示",
+        "让预测留在原处",
+        "解释看到的差异",
+        "换个方向检验"
       ],
       "diagramStepNotes": [
-        "小舟觉得影子会伸向光源。",
-        "纸条放在灯这一边，开灯后还亮着。木杆另一边有了影子。",
-        "这次灯在右边，小舟把纸条推向左边。"
+        "学生说影子要去找太阳，难处在光源和影子的相对位置。",
+        "用灯当太阳、木杆当遮挡物，在白纸上看清明暗。",
+        "开灯前放纸条标记猜想，开灯后比较哪里亮、哪里暗。",
+        "沿光的方向找到木杆，再看木杆挡掉直射光的那一侧。",
+        "把灯移到另一侧再猜，最后回到日晷图上找太阳。"
       ],
       "mapping": [
-        "先说理由 → 小舟觉得影子会伸向光源。",
-        "换边再试 → 这次灯在右边，小舟把纸条推向左边。"
+        "背熟仍会想岔 → 讲解词背了一星期，黄太阳却反复被贴到影子那边。",
+        "让理解显出来 → 纸条从头亮到尾，学生比画光路的手指停在木杆上。",
+        "换图也会用 → 日晷图上的影子往右，学生把太阳按在左边。"
       ],
       "boundary": "这个演示检查的是影子方向。用日晷读时间还要核对摆放、方位和刻度。",
       "reflection": "想知道小舟能不能自己判断，下一回你会把灯放在哪儿？"
     },
     "module": {
       "intro": "What could a scrap of paper do that moving the sun couldn’t?",
-      "diagramTitle": "A moment before the light comes on",
+      "diagramTitle": "Teaching shadow direction through a pupil’s prediction",
       "diagramSteps": [
-        "Listen",
-        "Mark a prediction",
-        "Change sides"
+        "Hear the original idea",
+        "Choose a demonstration",
+        "Preserve a prediction",
+        "Explain the difference",
+        "Vary the direction"
       ],
       "diagramStepNotes": [
-        "The shadow seems to reach for the light.",
-        "The paper stays bright on the lamp side. A shadow appears beyond the peg.",
-        "With the lamp on the right, the pupil puts the slip on the left."
+        "A shadow that reaches for the sun suggests confusion about their relative positions.",
+        "Use a lamp for the sun, a peg to block light and white paper to reveal the contrast.",
+        "Place a slip before switching on the lamp, then compare the predicted spot with the dark area.",
+        "Trace the light to the peg and locate the area beyond it where direct light is blocked.",
+        "Move the lamp to the other side, predict again and return to the sundial picture."
       ],
       "mapping": [
-        "Listen → The shadow seems to reach for the light.",
-        "Change sides → With the lamp on the right, the pupil puts the slip on the left."
+        "Recall alongside confusion → After a week rehearsing the talk, the pupil still put the paper sun on the shadow side.",
+        "Thinking made visible → The slip stayed bright. A finger tracing the light stopped at the peg.",
+        "Applying it to a picture → With the drawn shadow pointing right, the pupil pressed the sun on the left."
       ],
       "boundary": "This tests shadow direction. Telling time with a sundial also depends on placement, orientation and markings.",
       "reflection": "Where would you put the lamp next to see if the pupil can work it out independently?"
@@ -2804,40 +3034,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "苹果旁边那句话，有哪半句可以留下？",
-      "diagramTitle": "一张纸的两种落法",
+      "diagramTitle": "从“拉得更用力”能推出“一定先到”吗",
       "diagramSteps": [
-        "听一声",
-        "换形状",
-        "回到两只球"
+        "拆开预测和理由",
+        "检查证据够不够",
+        "用反例缩小问题",
+        "补上遗漏的质量",
+        "说明怎样复查"
       ],
       "diagramStepNotes": [
-        "一声闷响不足以判定两个球谁先落地。",
-        "同一张纸，揉成团以后落得快，重量没变。空气的影响值得查。",
-        "如果要拍，得同时看清放手和着地。还要考虑画面能分辨多小的时间差。"
+        "先分清对重力大小的判断，和对落地先后的推断。",
+        "只听见一声，无法分辨两个球是否同时着地。",
+        "同一张纸换个形状，下落就有变化，得把空气的影响算进去。",
+        "在同一地点，质量加倍，重力也加倍。忽略空气阻力时，下落加速度相同。",
+        "比较同高静止释放的球，要查放手和着地的时刻，还得看录像能分多细。"
       ],
       "mapping": [
-        "听一声 → 一声闷响不足以判定两个球谁先落地。",
-        "回到两只球 → 如果要拍，得同时看清放手和着地。还要考虑画面能分辨多小的时间差。"
+        "留下合理部分 → 老师同意保留“地球拉重球更用力”。",
+        "发现遗漏条件 → 纸团拆开连一个角都没少，下落却比平纸快。",
+        "判断变得谨慎 → 孩子划掉“一定”，要求慢动作从手一直拍到垫子。"
       ],
       "boundary": "纸的演示没测出球的先后。空气阻力可以忽略是模型条件，要另行判断是否适用。",
       "reflection": "如果同桌只背出了那句话，你还想换个什么问题听她讲理由？"
     },
     "module": {
       "intro": "Which half of the prediction can stay?",
-      "diagramTitle": "One sheet, two falls",
+      "diagramTitle": "Does a stronger pull guarantee an earlier landing?",
       "diagramSteps": [
-        "A thump",
-        "Change the shape",
-        "Back to the balls"
+        "Separate prediction from reason",
+        "Check the evidence",
+        "Narrow the question",
+        "Account for mass",
+        "Plan a better check"
       ],
       "diagramStepNotes": [
-        "One sound doesn’t settle the order of arrival.",
-        "The crumpled sheet falls faster at the same weight. The effect of air deserves attention.",
-        "A video would need to show both release and landing. How small a time difference could it resolve?"
+        "Distinguish a claim about the size of gravity’s pull from a claim about arrival order.",
+        "One thud cannot resolve whether the two balls landed together.",
+        "Changing the shape of one sheet changes its fall, bringing the effect of air into view.",
+        "At the same place twice the mass means twice the gravitational force. With negligible air resistance the acceleration is the same.",
+        "For balls released from rest at the same height, check both release and impact times and the timing detail a video can resolve."
       ],
       "mapping": [
-        "A thump → One sound doesn’t settle the order of arrival.",
-        "Back to the balls → A video would need to show both release and landing. How small a time difference could it resolve?"
+        "A sound part of the idea → The teacher accepted that Earth pulls harder on the heavier ball.",
+        "A missing condition → The sheet had every corner intact but fell faster crumpled than flat.",
+        "A more cautious judgement → The pupil crossed out the certainty and wanted slow motion from hand to mat."
       ],
       "boundary": "The paper test didn’t time the balls. Whether air resistance can be ignored in a particular case is a separate question.",
       "reflection": "If a classmate can repeat the rule, what else could you ask to hear the reasoning behind it?"
@@ -2960,41 +3200,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "删掉一个“把”，还得一起删掉什么？",
-      "diagramTitle": "三份纸各自说到了哪儿",
+      "intro": "“工厂把河染红了”，哪份材料能证明这句话？",
+      "diagramTitle": "三份史料能撑起怎样的标题",
       "diagramSteps": [
-        "旧信",
-        "表格",
-        "罚单"
+        "找出标题的主张",
+        "辨别信中语气",
+        "核查检测范围",
+        "读准处罚事由",
+        "按证据改写"
       ],
       "diagramStepNotes": [
-        "有人说看见红水，对起因只说怀疑。",
-        "同一河湾的色度比早前高，表里没有颜色名称和来源。",
-        "列明申报迟了。污染并非这张单子所列的处罚事由。"
+        "说工厂把河染红，得有材料能把这家工厂和变色原因连起来。",
+        "把写信人声称看见的景象，与他对来由的怀疑分开。",
+        "对齐地点和时间，查清色度这个指标能回答什么。",
+        "厂名说明受罚对象，下一行才说明为什么受罚。",
+        "把所见归给来信者，原因留作下次采访要查的问题。"
       ],
       "mapping": [
-        "旧信 → 有人说看见红水，对起因只说怀疑。",
-        "罚单 → 列明申报迟了。污染并非这张单子所列的处罚事由。"
+        "出处与可信度 → 信上有日期，却没署名，也没交代怀疑的根据。",
+        "测量的限度 → 雨后表里只列出一个河湾，色度较高，却没写颜色名称。",
+        "证据与措辞 → 罚单写的是逾期申报，标题改成《雨后的河》。"
       ],
       "boundary": "证据还不够，不能把猜测写成事实。这也无法替工厂排除嫌疑。",
       "reflection": "想让下一期多写一句，你会找哪份新材料，希望它能说明什么？"
     },
     "module": {
-      "intro": "What else disappears when the verb changes?",
-      "diagramTitle": "Three different records",
+      "intro": "Which record could establish that the factory turned the river red?",
+      "diagramTitle": "What headline can three records support?",
       "diagramSteps": [
-        "Letter",
-        "Test table",
-        "Notice"
+        "Identify the claim",
+        "Read the writer’s language",
+        "Check the measurements",
+        "Read the grounds for the fine",
+        "Write within the evidence"
       ],
       "diagramStepNotes": [
-        "Someone reports seeing red water and suspects a cause.",
-        "A higher colour reading at the bend specifies neither the hue nor the source.",
-        "The fine concerns late filing. It records no finding of pollution."
+        "A headline blaming the factory needs evidence linking this factory to the change in colour.",
+        "Separate a report of what the writer saw from a suspicion about its cause.",
+        "Match place and time and ask what the colour reading can establish.",
+        "The name identifies the recipient. The next line gives the reason.",
+        "Attribute the observation to the letter and keep the cause open for further reporting."
       ],
       "mapping": [
-        "Letter → Someone reports seeing red water and suspects a cause.",
-        "Notice → The fine concerns late filing. It records no finding of pollution."
+        "Source and credibility → The dated letter had no signature and gave no basis for its suspicion.",
+        "Limits of measurement → The only site listed after the storm had a higher reading with no hue specified.",
+        "Evidence and wording → The fine cited late filing. The new headline read “After the Storm.”"
       ],
       "boundary": "The available evidence cannot establish responsibility. It cannot clear the factory either.",
       "reflection": "What new document would you seek for the next issue, and what could it tell you?"
@@ -3106,43 +3356,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "同一眼神，接在什么后面？",
-      "diagramTitle": "面包店门口的四十秒",
+      "diagramTitle": "怎样让观众从两镜之间认出一笔订单",
       "diagramSteps": [
-        "先锁门",
-        "对号码",
-        "再开锁"
+        "找出已有联想",
+        "选择相连的细节",
+        "安排先后",
+        "分配辨认时间",
+        "请新观众试读"
       ],
       "diagramStepNotes": [
-        "只见骑手站在门外，观众猜他来晚了。",
-        "柜台的袋子和门外的手机先后亮出同一个号码。",
-        "看得清两个号码，才有取餐的线索。"
+        "打烊、等待、门外来人连起来，容易让人想到迟来的顾客。",
+        "找出纸袋和手机上可以相互印证的号码。",
+        "先给袋子，再看手机，让观众在抬眼开锁之前有机会对号。",
+        "在总片长不变时，缩短别处，给手机多留一点时间。",
+        "听他们怎样解释开门，再分清哪些理解仍有分歧。"
       ],
       "mapping": [
-        "先锁门 → 只见骑手站在门外，观众猜他来晚了。",
-        "再开锁 → 看得清两个号码，才有取餐的线索。"
+        "剪掉的关系 → 骑手举过十几次手机，初版里一次都没有。",
+        "画面可读性 → 新观众问举的是什么，剪辑者就让秒针少走了几格。",
+        "推断的范围 → 两人都认出取餐二十七号，一个猜累了，一个猜在核对。"
       ],
       "boundary": "观众可以同意开门是为了交餐，仍然对姐姐的心情各有猜测。",
-      "reflection": "你拍到两个人隔窗挥手，怎样剪才不会让观众误会他们在互相告别？"
+      "reflection": "你拍到两个人隔着不同的窗户挥手，怎样剪可能让观众以为他们在互相告别？"
     },
     "module": {
       "intro": "What comes just before that glance?",
-      "diagramTitle": "Forty seconds at the bakery",
+      "diagramTitle": "How two shots can identify an order",
       "diagramSteps": [
-        "Closing time",
-        "The match",
-        "The key turns"
+        "Identify the first inference",
+        "Choose connecting details",
+        "Order the shots",
+        "Allow reading time",
+        "Try a fresh audience"
       ],
       "diagramStepNotes": [
-        "A rider outside a locked door looks like a late customer.",
-        "Two shots show the same number on opposite sides of the glass.",
-        "A readable second number gives viewers a reason for a pickup."
+        "Closing time, a wait and a visitor outside can suggest a late customer.",
+        "Find a number on the bag that can be matched to the phone.",
+        "Show the bag before the screen so viewers can make the link before the glance and the unlock.",
+        "With the running time fixed, shorten another shot to hold the screen longer.",
+        "Ask why the door opened and listen for details viewers still interpret differently."
       ],
       "mapping": [
-        "Closing time → A rider outside a locked door looks like a late customer.",
-        "The key turns → A readable second number gives viewers a reason for a pickup."
+        "A missing connection → The rider raised the phone over ten times, yet the first cut never showed it.",
+        "Readability → A viewer asked what the rider held up. The editor borrowed time from the clock shot.",
+        "Limits of inference → Both viewers identified pickup 27. One saw exhaustion, the other a check of the number."
       ],
       "boundary": "Viewers can agree on the pickup and still disagree about the baker’s mood.",
-      "reflection": "Two people wave through different windows. How might an edit accidentally make them look like they're saying goodbye to each other?"
+      "reflection": "Two people wave through different windows. How might an edit make them look as though they are saying goodbye to each other?"
     },
     "referencesZh": [
       {
@@ -3233,42 +3493,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "moduleZh": {
       "intro": "四个音，谁听得见？",
-      "diagramTitle": "琴房到街口",
+      "diagramTitle": "同一段钢琴录音怎样换了身份",
       "diagramSteps": [
-        "门缝旁",
-        "剧场外",
-        "画面拉远"
+        "找故事里的声源",
+        "判断人物能听见什么",
+        "听空间变化",
+        "辨认新的用途",
+        "结合多条线索判断"
       ],
       "diagramStepNotes": [
-        "镜头移到女孩，琴声隔着门变闷。",
-        "脚步和街声接过来，演奏听不见了。",
-        "琴声重新响起，女孩消失，旋律还在。"
+        "先看琴键上的手，确认有人正在剧场里演奏。",
+        "镜头离开钢琴，隔门的音色和女孩的停留仍把声音连回琴房。",
+        "女孩走远，琴声变轻，脚步和街声接替它。",
+        "旋律在街角清楚地重现，画面没有再给出街上的演奏者。",
+        "琴声跟到字幕，更适合听成给观众的配乐。"
       ],
       "mapping": [
-        "门缝旁 → 镜头移到女孩，琴声隔着门变闷。",
-        "画面拉远 → 琴声重新响起，女孩消失，旋律还在。"
+        "叙事内声 → 女孩凑近门缝听了一会儿，抬手又没敲门。",
+        "声源混淆 → 初版四个音始终清楚，爸爸猜钢琴也上街了。",
+        "叙事外声 → 女孩已经走出画面，爸爸这次问的是片尾曲谁写的。"
       ],
-      "boundary": "这些是这部短片提供的线索。听不见声源或看不见演奏者，都不能单独定性。",
+      "boundary": "这部短片让人从距离、人物反应和剪辑里判断。只凭演奏者没入画，还分不清声音属于哪一类。",
       "reflection": "画面只拍着厨房，隔壁有人听球赛。解说声算哪一种？"
     },
     "module": {
       "intro": "Who gets to hear the four notes?",
-      "diagramTitle": "From rehearsal room to street",
+      "diagramTitle": "How the same piano recording changes roles",
       "diagramSteps": [
-        "At the door",
-        "Outside",
-        "A wider shot"
+        "Locate a source in the story",
+        "Ask what the character can hear",
+        "Follow the acoustics",
+        "Notice a different use",
+        "Weigh several clues"
       ],
       "diagramStepNotes": [
-        "The girl comes into view and the piano sounds muffled.",
-        "Footsteps and street noise take over.",
-        "The notes return and outlast the girl on screen."
+        "Hands at the keys establish a performance inside the theatre.",
+        "Even off screen, the piano is linked to the room by its muffled tone and the girl’s pause.",
+        "The music fades with distance and gives way to footsteps and street noise.",
+        "The tune returns clearly at the corner with no new performer established in the street.",
+        "As the music continues into the credits, it makes sense as a score for the audience."
       ],
       "mapping": [
-        "At the door → The girl comes into view and the piano sounds muffled.",
-        "A wider shot → The notes return and outlast the girl on screen."
+        "Diegetic sound → The girl listened at the crack in the door and raised a hand without knocking.",
+        "An ambiguous source → Four equally clear notes all the way outside made Dad wonder if the piano went too.",
+        "Non-diegetic sound → After the girl left the frame, Dad asked who wrote the closing music."
       ],
-      "boundary": "Other films may deliberately leave the source ambiguous. The pianist being off screen settles nothing on its own.",
+      "boundary": "Distance, reactions and editing help us judge this film. An off-screen pianist alone leaves the question open.",
       "reflection": "We see a kitchen and hear a sports broadcast from the next room. How would you classify it?"
     },
     "referencesZh": [
@@ -3368,40 +3638,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Where does each hand end up?",
-      "diagramTitle": "Two hands in the same second",
+      "diagramTitle": "How framing changes where a hand seems to be going",
       "diagramSteps": [
-        "Close-up",
-        "Wide view",
-        "Side view"
+        "Identify the puzzle",
+        "Check the edge",
+        "Compare coverage and scale",
+        "Cross-check an angle",
+        "Review at viewing size"
       ],
       "diagramStepNotes": [
-        "The second hand leaves the frame before it stops.",
-        "The screwdrivers are present but nearly invisible at normal size.",
-        "The lid and table edge are visible together. We can follow both tools all the way to the hand."
+        "Seeing only the start of a reach, viewers may assume its target is the prominent box.",
+        "Find where the hand leaves the picture and ask which part of the movement is missing.",
+        "A wide view includes the table but can make small tools hard to distinguish.",
+        "Match recordings by the same sound and use the side view to follow the sliding tools.",
+        "Seeing where the tools stop gives viewers evidence to reconsider how the two hands worked together."
       ],
       "mapping": [
-        "Close-up → The second hand leaves the frame before it stops.",
-        "Side view → The lid and table edge are visible together. We can follow both tools all the way to the hand."
+        "Outside the frame → The apprentice’s hand left the close-up beside the box.",
+        "Cost of scale → At normal size the screwdrivers in the corner shot looked like strands of hair.",
+        "End of the movement → The side view reveals two screwdrivers meeting the hand at the edge as the lid is held down."
       ],
       "boundary": "Seeing the action more clearly can correct a misunderstanding without settling everything about a person's motives.",
       "reflection": "A photo shows someone pushing out of a line. What might be just outside the frame?"
     },
     "moduleZh": {
       "intro": "手伸向哪里，最后又停在哪里？",
-      "diagramTitle": "同一秒里的两只手",
+      "diagramTitle": "画框怎样改变一只手的去向",
       "diagramSteps": [
-        "近景",
-        "全桌",
-        "侧面"
+        "找出观众的疑问",
+        "检查画框边缘",
+        "比较范围与大小",
+        "换角度核对",
+        "按播放大小复看"
       ],
       "diagramStepNotes": [
-        "第二只手还没停住，就越过了画框。",
-        "相机拍到了螺丝刀，正常播放时却很难辨认。",
-        "箱盖和桌沿都看得见，观众能跟着两把螺丝刀一路看到手背。"
+        "只见伸手的开头，观众会从框内最显眼的箱子猜动作的目的。",
+        "找出手从哪儿出画，想想还缺哪段动作才能判断。",
+        "全景收进整张桌子，却可能把关键的小工具缩得难以辨认。",
+        "按同一声响对齐两段录像，用侧面画面追踪滑动的工具。",
+        "观众能跟到工具停下的位置，才有依据重新解释两只手的配合。"
       ],
       "mapping": [
-        "近景 → 第二只手还没停住，就越过了画框。",
-        "侧面 → 箱盖和桌沿都看得见，观众能跟着两把螺丝刀一路看到手背。"
+        "画框外的信息 → 徒弟的手刚到箱子旁边就出了特写。",
+        "尺度的代价 → 墙角那段一缩回原大，螺丝刀细得像头发。",
+        "动作落点 → 侧面看得见两把螺丝刀在桌沿撞上手背，另一只手正按盖子。"
       ],
       "boundary": "看清动作经过可以修正误解，几秒画面仍不足以确认一个人的全部动机。",
       "reflection": "如果一张照片只拍到有人挤出队伍，画面边缘以外还可能有什么？"
@@ -3503,41 +3783,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "mode": "concept-fable",
     "status": "approved",
     "moduleZh": {
-      "intro": "同一个扁扣，两双手",
-      "diagramTitle": "怎么拉开展板？",
+      "intro": "同一个扁扣，怎么一人能拉开，另一人总打滑？",
+      "diagramTitle": "从看懂箭头到真正拉开扁扣",
       "diagramSteps": [
-        "指方向",
-        "捏薄片",
-        "勾住环"
+        "分开提示和动作",
+        "观察人与物的配合",
+        "寻找可用动作",
+        "改变可抓的部分",
+        "在相同松紧下比较"
       ],
       "diagramStepNotes": [
-        "小然看懂了箭头。",
-        "同伴能捏住，小然的手指却总打滑。",
-        "调过松紧后再试，薄片仍滑，拉环却能用。"
+        "箭头能告诉人往哪边拉，手还得能抓住扣柄。",
+        "同样的薄片，有人能捏紧，有人一捏就滑。",
+        "从已经能做成的事里，找出手指能稳定施力的方式。",
+        "加个织带环，让手指可以勾进去拉。",
+        "把带子拨开试薄片，再用拉环，观察谁能独立开合。"
       ],
       "mapping": [
-        "指方向 → 小然看懂了箭头。",
-        "勾住环 → 调过松紧后再试，薄片仍滑，拉环却能用。"
+        "方向提示 → 小然说知道往哪儿拉，指尖还是滑了下来。",
+        "已有能力 → 三根手指勾住布袋提手，她一下提起六张画。",
+        "新的动作可能 → 扣子调松后捏薄片仍滑，勾住织带却能连开两次。"
       ],
       "boundary": "换一位使用者或戴上手套，结果可能不同。加拉环后还要检查运输时会不会勾到别处。",
       "reflection": "瓶盖标出拧开的方向，家里人还是打不开，你想先看哪一下？"
     },
     "module": {
-      "intro": "One latch, two pairs of hands",
-      "diagramTitle": "Opening the board",
+      "intro": "Why can one person open a latch that slips through another’s fingers?",
+      "diagramTitle": "From reading an arrow to opening a latch",
       "diagramSteps": [
-        "Direction",
-        "Pinch",
-        "Hook"
+        "Separate cue and action",
+        "Observe the fit",
+        "Look for an available movement",
+        "Change the grip surface",
+        "Compare at one tension"
       ],
       "diagramStepNotes": [
-        "Anna understands the arrow.",
-        "A tab her friend can pinch slips through her fingers.",
-        "Even after the adjustment the tab slips. The loop gives her a grip."
+        "An arrow shows which way to pull. The hand still needs a grip on the latch.",
+        "One person pinches the thin tab firmly. It slips from another’s fingers.",
+        "An action that already works can reveal how the fingers can exert a steady pull.",
+        "A fabric loop makes it possible to hook fingers through and pull.",
+        "Move the loop aside to test the tab, then try the loop and observe independent use."
       ],
       "mapping": [
-        "Direction → Anna understands the arrow.",
-        "Hook → Even after the adjustment the tab slips. The loop gives her a grip."
+        "Direction cue → Anna knew which way to pull even as her fingertips slipped.",
+        "Existing ability → Three fingers hooked through a bag handle lifted six prints at once.",
+        "A new affordance → After the adjustment the tab still slipped. With the loop she opened the latch twice."
       ],
       "boundary": "Results may differ for someone else or for a person wearing gloves. A new loop might also snag in transit.",
       "reflection": "Someone knows which way to turn a jar lid but still can't open it. What would you watch for?"
@@ -3645,43 +3935,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "一件夹克做得顺手，二十四件连着做却会改变用力、扶布和定位之间的关系。",
     "overall": "A tool that feels right for one jacket can change how someone grips, steadies and aligns the cloth over twenty-four.",
     "moduleZh": {
-      "intro": "单修一颗和连装一百九十二颗",
-      "diagramTitle": "左手去了哪里？",
+      "intro": "修一颗按扣挺顺手，连装一百九十二颗会怎样？",
+      "diagramTitle": "一把手钳怎样改变两只手的分工",
       "diagramSteps": [
-        "起初",
-        "重复用力",
-        "换工具"
+        "看整批任务",
+        "观察分工变化",
+        "比较前后表现",
+        "尝试另一种用力",
+        "把代价和结果一起看"
       ],
       "diagramStepNotes": [
-        "左手扶布，右手捏钳柄。",
-        "歇过一阵，左手又跑去帮忙捏钳子。",
-        "花时间换模试布，长柄让左手能留在布边。"
+        "每件八颗，二十四件要重复一百九十二次，单次好用还得经得住反复。",
+        "右手捏钳、左手扶布，一旦左手去帮忙，布就少了一处支撑。",
+        "休息后暂时对准，过一阵又打滑，值得重新考虑工具。",
+        "长柄让右手改用下压，左手能一直扶着布边。",
+        "换模耗时，还需试布、检查成品，再决定批量与零修各用哪件工具。"
       ],
       "mapping": [
-        "起初 → 左手扶布，右手捏钳柄。",
-        "换工具 → 花时间换模试布，长柄让左手能留在布边。"
+        "工作量 → 考虑要不要换工具时，九件夹克还差七十二颗按扣。",
+        "工具与动作 → 虎口发热时两手都去捏钳子，司机只好帮忙按下摆。",
+        "任务有别 → 最后一件用压机做完，手钳仍进了随车补衣箱。"
       ],
-      "boundary": "休息、速度和检查都会影响成品，半天的试用无法预言长期效果。",
+      "boundary": "休息、速度和检查都会影响成品，这一次试用无法预言长期效果。",
       "reflection": "在家削一个苹果和在食堂削一筐，挑工具时你会看哪里？"
     },
     "module": {
-      "intro": "One repair or 192 snaps?",
-      "diagramTitle": "Where did the left hand go?",
+      "intro": "One snap is easy to fix. How will the same tool handle 192?",
+      "diagramTitle": "How one tool changes the work of two hands",
       "diagramSteps": [
-        "At first",
-        "After repeated squeezes",
-        "A different tool"
+        "Consider the full job",
+        "Watch the division of labour",
+        "Compare over time",
+        "Change how force is applied",
+        "Weigh costs and results"
       ],
       "diagramStepNotes": [
-        "One hand steadies the cloth while the other squeezes.",
-        "Even after a break the left hand goes back to helping with the pliers.",
-        "Setup takes time. The lever lets the left hand stay with the fabric."
+        "Eight snaps on each of twenty-four jackets means 192 repetitions. A single easy squeeze tells only part of the story.",
+        "When the left hand helps squeeze, the fabric loses its support.",
+        "A break restores accuracy briefly. Repeated slipping suggests trying a different tool.",
+        "Pressing down on a long lever leaves the other hand free to steady the cloth.",
+        "Allow for fitting, samples and final checks when choosing tools for batches and repairs."
       ],
       "mapping": [
-        "At first → One hand steadies the cloth while the other squeezes.",
-        "A different tool → Setup takes time. The lever lets the left hand stay with the fabric."
+        "Workload → At the decision point, nine jackets still needed seventy-two snaps.",
+        "Fit between tool and movement → With both hands on the pliers, the worker borrowed the driver’s hand for the hem.",
+        "Different demands → The press finished the batch. The pliers still travelled in the repair kit."
       ],
-      "boundary": "Breaks, pace and inspection also affect results. Half a day tells us little about long-term effects.",
+      "boundary": "Breaks, pace and inspection also affect results. One short trial tells us little about long-term effects.",
       "reflection": "What would you look for in a peeler for a single apple at home and a crate of apples in a cafeteria?"
     },
     "referencesZh": [
@@ -3786,41 +4086,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "一整块板是岑宁原来选的做法。能装车、搭得快、从台下看连贯，才是方案得经得住的检验。",
     "overall": "A one-piece top was Nina’s first design. The set still had to fit the van, go up in time and read as one arch from the audience.",
     "moduleZh": {
-      "intro": "兔耳、车门，还有十五分钟",
-      "diagramTitle": "拱门要通过哪些考验？",
+      "intro": "兔耳朵不能撞，拱门要装进车，还有哪一条不能漏？",
+      "diagramTitle": "怎样把必须做到的事和可换的做法分开",
       "diagramSteps": [
-        "排练",
-        "装车",
-        "换场"
+        "列出硬条件",
+        "查清条件来源",
+        "改变结构",
+        "实测遗漏的限制",
+        "改过再逐项检查"
       ],
       "diagramStepNotes": [
-        "缩窄后两只兔子没法一起探头。",
-        "分段能进车，整幅布能遮缝。",
-        "标号后，两名演员这次用了十三分钟，导演又从第一排检查外观。"
+        "容得下两只兔子，装得进车，十五分钟内搭好，第一排看不见缝。",
+        "问导演要什么效果，确认整块板只是实现效果的一种想法。",
+        "梁分段运输，外面覆整幅花布，分别照顾通行和外观。",
+        "从卸车开始计时，找出认接头花掉的时间。",
+        "标号后重测时间，换座看接缝，再让两只兔子同时探头。"
       ],
       "mapping": [
-        "排练 → 缩窄后两只兔子没法一起探头。",
-        "换场 → 标号后，两名演员这次用了十三分钟，导演又从第一排检查外观。"
+        "约束冲突 → 缩窄门洞，两对兔耳朵就撞到一起。",
+        "自加的限制 → 图纸上的“整块”是设计者自己的笔迹。",
+        "一次验证 → 同两名演员先用十九分钟，标号后这次用十三分钟。"
       ],
       "boundary": "换场地、换车或换搭台人，都可能需要重新测试。",
       "reflection": "想给出租屋做书桌，哪些条件非满足不可？喜欢的造型可以怎么改？"
     },
     "module": {
-      "intro": "Rabbit ears, a van door and fifteen minutes",
-      "diagramTitle": "Putting the arch to the test",
+      "intro": "Keep the ears apart and get the arch into the van. What else has to work?",
+      "diagramTitle": "Which requirements are fixed and which ideas can change?",
       "diagramSteps": [
-        "Rehearsal",
-        "Loading",
-        "Scene change"
+        "List the conditions",
+        "Check their source",
+        "Change the structure",
+        "Test the overlooked limit",
+        "Recheck each condition"
       ],
       "diagramStepNotes": [
-        "A narrower opening leaves too little room for both rabbits.",
-        "Sections fit through the van door. One fabric cover hides the joins.",
-        "With numbers the pair finish in thirteen minutes on this attempt. The director checks the view from the front row."
+        "Fit both rabbits, fit the van, assemble within fifteen minutes and hide joins from the front row.",
+        "Ask about the intended effect. A single board is one possible way to achieve it.",
+        "Separate beams fit through the door. One patterned cover keeps the surface continuous.",
+        "Time the work from unloading and notice how long matching the ends takes.",
+        "Number the sections, time another build, inspect from several seats and try both rabbits."
       ],
       "mapping": [
-        "Rehearsal → A narrower opening leaves too little room for both rabbits.",
-        "Scene change → With numbers the pair finish in thirteen minutes on this attempt. The director checks the view from the front row."
+        "Competing requirements → Narrowing the opening made two pairs of ears collide.",
+        "A self-imposed limit → The designer recognised the handwriting on the one-piece requirement.",
+        "One timed trial → The same actors took nineteen minutes at first and thirteen on the numbered attempt."
       ],
       "boundary": "A different venue, vehicle or crew might call for another trial.",
       "reflection": "Which conditions must a desk in a rented room meet? Which parts of your favorite design could change?"
@@ -3928,40 +4238,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Spotting seven-thirty is only the first step. Finding the floor on that same row completes the search.",
     "moduleZh": {
       "intro": "目光从七点半移到哪儿？",
-      "diagramTitle": "入口板上的两种读法",
+      "diagramTitle": "怎样让目光从时间走到正确的楼层",
       "diagramSteps": [
-        "先看时间",
-        "接着读串",
-        "顺着一行读"
+        "先问读者要找什么",
+        "突出起点",
+        "靠近相关信息",
+        "拉开无关信息",
+        "从使用位置复看"
       ],
       "diagramStepNotes": [
-        "粗体让七点半先被看见。",
-        "两格的楼层靠得近，容易选错。",
-        "时间、讲座名和楼层放在一起，换楼层时也留在同一行。"
+        "从开场时间找到讲座地点，眼睛需要一条连续的阅读路线。",
+        "加粗数字能让时间先跳出来，接着看哪儿还靠排列。",
+        "把同场的时间、名称和楼层放在同一行，方便顺着读。",
+        "场次之间多留空，降低远处看不清细线时读串的机会。",
+        "站回验票台读几行，再换一张楼层卡试试。"
       ],
       "mapping": [
-        "先看时间 → 粗体让七点半先被看见。",
-        "顺着一行读 → 时间、讲座名和楼层放在一起，换楼层时也留在同一行。"
+        "突出却未分组 → 七点半很显眼，旁边两场的楼层却挨在一起。",
+        "观看距离 → 从验票台看，二楼和三楼之间的格线几乎消失。",
+        "更新后的检验 → 换厅后，黄帽子看了板子，把两根手指改成三根。"
       ],
       "boundary": "找开场时间和找艺术家照片是不同的任务，合用的排列取决于来看的人想做什么。",
       "reflection": "看一张比赛日程，你怎样确认开赛时间和场地没有读串？"
     },
     "module": {
       "intro": "Where does your eye go after 7:30?",
-      "diagramTitle": "Reading the board",
+      "diagramTitle": "Leading the eye from time to the right floor",
       "diagramSteps": [
-        "A starting point",
-        "A wrong turn",
-        "A path across"
+        "Identify the reader’s task",
+        "Emphasise the entry point",
+        "Group related details",
+        "Separate other entries",
+        "Return to the viewing point"
       ],
       "diagramStepNotes": [
-        "The bold time stands out.",
-        "Nearby numbers belong to different talks.",
-        "Time, title and floor share a row even after the room changes."
+        "Finding a talk by time requires a clear path from the start time to the location.",
+        "Bold numbers make the time easy to spot. Arrangement guides the next glance.",
+        "Keep the time, title and floor of one talk close on a single row.",
+        "Extra space between talks helps when fine rules disappear at a distance.",
+        "Read several rows from the ticket desk and try changing a floor card."
       ],
       "mapping": [
-        "A starting point → The bold time stands out.",
-        "A path across → Time, title and floor share a row even after the room changes."
+        "Emphasis without grouping → 7:30 stood out beside two neighbouring floor numbers.",
+        "Viewing distance → From the desk the line between floors two and three almost disappeared.",
+        "A test after an update → After the room change the visitor in the yellow hat checked the board and raised a third finger."
       ],
       "boundary": "Looking for a time and looking for an artist’s portrait are different tasks. An effective layout depends on who needs what.",
       "reflection": "How would you check whether the start time on a sports schedule belongs to the right court?"
@@ -4083,41 +4403,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "看清腿和椅子，有时只需要看清它们之间那一小块纸是什么形。",
     "overall": "Seeing where the leg ends and the chair begins can depend on the shape of one small patch of paper.",
     "moduleZh": {
-      "intro": "同一弯月牙勾出两道边",
-      "diagramTitle": "门口看见的舞者",
+      "intro": "鞋带刻得更清楚了，脚为什么还像粘在椅子上？",
+      "diagramTitle": "一道空隙怎样画出两条轮廓",
       "diagramSteps": [
-        "走远一点",
-        "试一弯白",
-        "控制形状"
+        "从远处看整体",
+        "找共用的边",
+        "试空隙的大小",
+        "把选择做进木版",
+        "退回观看距离"
       ],
       "diagramStepNotes": [
-        "鞋带很细，鞋跟与椅腿却连成一条。",
-        "空隙的一边属于鞋跟，另一边属于椅子。",
-        "胳膊下白块太大，外套也跟着缺了一角。"
+        "大块黑形粘在一起，细小鞋带仍难说明哪一截是脚。",
+        "把鞋跟与椅腿之间的空隙当作一个形状，沿两边分别看。",
+        "细月牙能分出两道轮廓，另一处太大的白块却会削掉外套。",
+        "让选定的小块低于上墨的表面，印出来就露出纸色。",
+        "挂起印样，从门口再看鞋跟与椅腿、衣角与椅背是否分得开。"
       ],
       "mapping": [
-        "走远一点 → 鞋带很细，鞋跟与椅腿却连成一条。",
-        "控制形状 → 胳膊下白块太大，外套也跟着缺了一角。"
+        "正形混在一起 → 妹妹把鞋带的蝴蝶结认成了椅子上的装饰。",
+        "负形改变邻边 → 手臂下的大块白让腰缺了角，换成小三角才保住衣形。",
+        "空隙的颜色 → 脚跟下面那道弯透出的是纸本来的米白。"
       ],
       "boundary": "负空间不一定是白色。还要在实际观看的距离和大小下检查。",
       "reflection": "设计一只叼着树枝的鸟的剪影，哪几处空隙能让人看清树枝？"
     },
     "module": {
-      "intro": "Two edges from one crescent",
-      "diagramTitle": "A dancer seen from the doorway",
+      "intro": "The laces look clearer. Why does the foot still seem stuck to the chair?",
+      "diagramTitle": "How one gap can draw two outlines",
       "diagramSteps": [
         "Step back",
-        "Try a crescent",
-        "Watch the shape"
+        "Find the shared edges",
+        "Vary the size",
+        "Transfer the choice to the block",
+        "Step back again"
       ],
       "diagramStepNotes": [
-        "The laces are there but the heel meets the chair leg.",
-        "One side outlines the heel, the other the chair.",
-        "Too much space under the arm takes a bite out of the coat."
+        "When large dark shapes merge, even a detailed lace may fail to identify the foot.",
+        "Treat the gap between heel and chair leg as a shape and trace its two sides.",
+        "A narrow crescent separates two outlines. A large patch elsewhere cuts into the coat.",
+        "Lower the chosen areas beneath the inked surface so the paper colour shows through.",
+        "From the doorway, check the heel against the chair leg and the hem against the chair back."
       ],
       "mapping": [
-        "Step back → The laces are there but the heel meets the chair leg.",
-        "Watch the shape → Too much space under the arm takes a bite out of the coat."
+        "Positive shapes merging → The dancer mistook the bow on her shoe for decoration on the chair.",
+        "Negative space reshaping an edge → A large patch took a bite out of the waist. A small triangle preserved the coat.",
+        "Colour of the gap → The curve under the heel showed the original cream of the paper."
       ],
       "boundary": "Negative space can be any color. Check the image at the size and distance people will actually see.",
       "reflection": "In a silhouette of a bird carrying a twig, which gaps could make the twig easier to see?"
@@ -4226,41 +4556,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "书让读者挑选翻页的时间，站台屏让观众随时加入。一条蓝线在两处要承担不同的任务。",
     "overall": "A book lets you decide when to turn the page. A platform screen lets you join at any point. The blue line has a different job in each.",
     "moduleZh": {
-      "intro": "翻书的人和等车的人",
-      "diagramTitle": "同一根蓝线",
+      "intro": "在家看得见的三朵花，到站台上怎么找不着了？",
+      "diagramTitle": "折页书上好用的线索，搬到站台怎样变",
       "diagramSteps": [
-        "在手里",
-        "隔着铁轨",
-        "从中间看"
+        "分析原来的观看方式",
+        "找出新限制",
+        "调整细节大小",
+        "重排时间和顺序",
+        "换入口再试"
       ],
       "diagramStepNotes": [
-        "读者可以停下、凑近，再翻页。",
-        "小花看不清，画面会自己翻过去。",
-        "放大的壶和首尾相接的蓝线让人容易接着看。"
+        "读者能自己翻页、靠近细节、在喜欢的地方停下。",
+        "站台隔着铁轨，画面会自己换，路人随时可能抬头。",
+        "把水壶放大，保留远看能辨认的轮廓，把小花留给书。",
+        "让蓝线连着走、首尾相接，从中间看也能继续追。",
+        "两个人从不同画面看起，检查都能否跟着线找到海。"
       ],
       "mapping": [
-        "在手里 → 读者可以停下、凑近，再翻页。",
-        "从中间看 → 放大的壶和首尾相接的蓝线让人容易接着看。"
+        "读者控制节奏 → 爸爸在书里凑近水壶，一朵朵数花。",
+        "媒介与现场 → 站台上三朵花糊成一个灰点，楼梯已经换上来。",
+        "多个观看起点 → 二十四秒的一圈，爸爸从屋顶看，画家从水壶看。"
       ],
       "boundary": "可暂停的近距离屏幕又有不同的条件。循环也未必适合需要严格顺序的作品。",
       "reflection": "把报纸里的连环画搬到商场外墙，你会先站在哪儿看？"
     },
     "module": {
-      "intro": "Reading a book and waiting for a train",
-      "diagramTitle": "One blue line",
+      "intro": "What happened to the three flowers Dad could see so clearly at home?",
+      "diagramTitle": "What changes when a foldout book moves to a station screen?",
       "diagramSteps": [
-        "In your hands",
-        "Across the tracks",
-        "Halfway through"
+        "Study the original encounter",
+        "Find the new constraints",
+        "Adjust the scale",
+        "Rework the sequence",
+        "Try different entry points"
       ],
       "diagramStepNotes": [
-        "Stop, lean closer and turn the page at will.",
-        "The flowers blur and the page changes on its own.",
-        "A large kettle and a continuous line help a newcomer follow along."
+        "Readers can turn pages, lean closer and linger over favourite details.",
+        "Across two tracks the pictures advance by themselves. A passer-by may look up at any moment.",
+        "Enlarge the kettle for recognition at a distance and leave the tiny flowers in the book.",
+        "A continuous blue line looping back to its start gives late arrivals a path to follow.",
+        "Start at different pictures and check whether both viewers can follow the line to the sea."
       ],
       "mapping": [
-        "In your hands → Stop, lean closer and turn the page at will.",
-        "Halfway through → A large kettle and a continuous line help a newcomer follow along."
+        "Reader control → Dad leaned into the book to count the flowers one by one.",
+        "Medium and setting → On the platform three flowers blurred into one grey dot as the stairs appeared.",
+        "Multiple starting points → In the twenty-four-second loop Dad began at the roof and the artist at the kettle."
       ],
       "boundary": "A nearby screen with playback controls offers different possibilities. Some works need a fixed sequence.",
       "reflection": "Where would you stand to test a comic strip adapted for a shopping center wall?"
@@ -4365,41 +4705,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "知道推子从哪儿起步，和听懂这一次该什么时候动，是两种相互补充的本领。",
     "overall": "Knowing where to start the fader and hearing when to move it are two skills that work together.",
     "moduleZh": {
-      "intro": "刻度记下来了，什么时候推？",
-      "diagramTitle": "同一句话再听一遍",
+      "intro": "推子平时停在哪儿可以记下来，什么时候该动呢？",
+      "diagramTitle": "为什么记住推子刻度还会漏字",
       "diagramSteps": [
-        "照着表",
-        "换位置听",
-        "回到台前"
+        "写下固定部分",
+        "观察熟手示范",
+        "对照自己的尝试",
+        "跟着现场变化试",
+        "换条件再听"
       ],
       "diagramStepNotes": [
-        "开对了话筒，还是漏了字。",
-        "比较两遍录音，能听出人声何时被盖住。",
-        "转头幅度不一样，推子的动作也跟着变。"
+        "话筒编号和常用刻度可以记成表，演员每次怎么转身却会变。",
+        "到观众席听一句话如何穿过琴声，留意响度有没有突变。",
+        "并排听两遍录音，找出哪一个字开始被盖住。",
+        "听话音相对弦乐的变化，随转头幅度调整时机和分量。",
+        "联排的琴声更响，得再判断熟悉的动作是否合用。"
       ],
       "mapping": [
-        "照着表 → 开对了话筒，还是漏了字。",
-        "回到台前 → 转头幅度不一样，推子的动作也跟着变。"
+        "规则的空白 → 刻度描过红，突然推大音量还是把第三排吓了一跳。",
+        "听出来的分寸 → 肩膀动了，人声仍在琴声上头，这次手先等了等。",
+        "继续学习 → 下一句漏了个“你”，笔记改成约老师去第三排听。"
       ],
       "boundary": "练好一句还可能漏掉下一句。表格、示范和练习都派得上用场。",
       "reflection": "有人很会在合唱里跟上邻座的换气。除了看谱，你还想跟他一起做什么？"
     },
     "module": {
-      "intro": "When does the hand move?",
-      "diagramTitle": "Listening again",
+      "intro": "You can write down where the fader rests. How do you know when to move it?",
+      "diagramTitle": "Why a fader setting can still cost a word",
       "diagramSteps": [
-        "The cue sheet",
-        "A different seat",
-        "Back at the board"
+        "Record the stable parts",
+        "Observe skilled work",
+        "Compare attempts",
+        "Respond to the room",
+        "Listen under changed conditions"
       ],
       "diagramStepNotes": [
-        "The right mic comes on and some words still get lost.",
-        "Comparing recordings reveals where the voice slips away.",
-        "A smaller turn calls for a different response."
+        "A list can capture mic numbers and usual settings. An actor’s turn varies.",
+        "Listen from the seats for words carrying over the violin without a sudden jump.",
+        "Play the recordings side by side to locate the first syllable lost under the music.",
+        "Use the balance of voice and strings to judge when and how far to move the fader as the actor turns.",
+        "Louder strings at rehearsal call for another judgement about the same line."
       ],
       "mapping": [
-        "The cue sheet → The right mic comes on and some words still get lost.",
-        "Back at the board → A smaller turn calls for a different response."
+        "What the notes missed → Red marks on the scale didn’t prevent a sudden burst that startled the third row.",
+        "Judgement by ear → A shoulder moved, but the voice still carried. The hand waited.",
+        "Further learning → After missing another word, the learner made a note to listen from the third row with the teacher."
       ],
       "boundary": "Getting one line right leaves more to learn. Notes, demonstrations and practice can all help.",
       "reflection": "A singer is good at matching a neighbor’s breathing in a choir. What could you do together beyond reading the score?"
@@ -4508,41 +4858,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "尖角让片材弹开、发白。宽一点的弧面和可以解开的接缝，却适合从侧面围上那盏灯。",
     "overall": "Sharp corners spring open and whiten. A broad curve and a seam that opens suit a shade fitted from the side.",
     "moduleZh": {
-      "intro": "折一下，弯一下",
-      "diagramTitle": "从六角到圆弧",
+      "intro": "同一张片材，折出尖角和围成一圈有什么不同？",
+      "diagramTitle": "一张片材能围成什么样的灯罩",
       "diagramSteps": [
-        "尖折",
-        "缓弯",
-        "合拢"
+        "先看安装条件",
+        "试局部折叠",
+        "换一种变形",
+        "把回弹算进去",
+        "用实物检验"
       ],
       "diagramStepNotes": [
-        "角会弹开，用力压又留下白痕。",
-        "弧面透光均匀，松手会摊平。",
-        "调整插槽后，接缝能在侧面开合。"
+        "灯和吊线留在原处，灯罩得能从侧面围上去。",
+        "轻折会回弹，压出尖角又在透光时显出白痕。",
+        "让片材缓缓弯成弧面，观察光是否均匀。",
+        "松手后会摊平，接缝就要能扣住两边，还能解开。",
+        "调整插口后，在原支架上检查能否保持形状、重新开合。"
       ],
       "mapping": [
-        "尖折 → 角会弹开，用力压又留下白痕。",
-        "合拢 → 调整插槽后，接缝能在侧面开合。"
+        "模型的盲点 → 封成圈的模型能套在桌上的纸筒外，却没法从侧面装到灯上。",
+        "材料反馈 → 六处折痕像粉笔线，同批边料弯成筒却透光均匀。",
+        "使用条件 → 老周松开手，灯罩仍立着，手还能绕到背后解开接缝。"
       ],
       "boundary": "这是场馆核准的特定片材和灯具。更换材料或使用条件，需要重新确认适用性。",
       "reflection": "用同一种纸做一只可收起的笔筒，你会先试哪些动作？"
     },
     "module": {
-      "intro": "Folding and curving",
-      "diagramTitle": "From corners to a curve",
+      "intro": "What changes when the same sheet is sharply folded or gently curved?",
+      "diagramTitle": "What kind of shade can this sheet form?",
       "diagramSteps": [
-        "Fold",
-        "Curve",
-        "Close"
+        "Start with the fitting",
+        "Try a sharp fold",
+        "Try a gradual bend",
+        "Allow for springback",
+        "Test the actual fit"
       ],
       "diagramStepNotes": [
-        "The corner springs back or takes a white crease.",
-        "The bend lights evenly but opens out when released.",
-        "Moving a slot lets the seam close and reopen from the side."
+        "The lamp and cable stay in place, so the shade must wrap around from the side.",
+        "A light fold springs back. A firm crease leaves a white mark in the light.",
+        "Curve the sheet gently and check how evenly light passes through.",
+        "Since the sheet flattens on release, the seam needs to hold the edges and still reopen.",
+        "After shifting a slot, check the shape and the opening on the existing support."
       ],
       "mapping": [
-        "Fold → The corner springs back or takes a white crease.",
-        "Close → Moving a slot lets the seam close and reopen from the side."
+        "A model’s blind spot → A closed ring slipped over a cardboard tube on the table but could not wrap around the hanging lamp.",
+        "Material feedback → Six creases looked like chalk. A curved offcut lit evenly.",
+        "Conditions of use → Tom let go. The shade stayed on the ring and he could reach behind it to open the seam."
       ],
       "boundary": "The venue had approved this sheet for these lamps. Different materials or conditions need their own checks.",
       "reflection": "If you wanted a collapsible pencil cup made of paper, what would you try with the paper first?"
@@ -4651,41 +5011,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "膝上的拇指灰让叶欣改了样书，翘起的页角和课后松掉的一针又给了她新的检验。",
     "overall": "A thumb smudge tells Eva what to change first. Curling corners and a loose stitch give her the next things to check.",
     "moduleZh": {
-      "intro": "一本写生簿的几次回访",
-      "diagramTitle": "下次改哪里？",
+      "intro": "朋友的拇指为什么非得压在鞋店门口？",
+      "diagramTitle": "让每次试用决定下一版改哪里",
       "diagramSteps": [
-        "试画",
-        "再翻",
-        "带回课堂"
+        "重现使用情境",
+        "针对问题修改",
+        "复试并观察新问题",
+        "让下一版接受同样的试用",
+        "延长观察时间"
       ],
       "diagramStepNotes": [
-        "膝上合拢，先给封面多留活动的余地。",
-        "纸角挂手，挪缝线，加护纸。",
-        "一根线变松，约好三次课后再看。"
+        "从工作台换到膝上，观察拇指一直按着书页的原因。",
+        "先改书背的布宽，让硬封面多一点转动余地。",
+        "拿开手检查能否摊平，再翻页发现纸角会勾手。",
+        "挪缝线、加护纸后，在膝上翻页作画，两个问题都查。",
+        "把久用才出现的变化标出来，约好下次回看。"
       ],
       "mapping": [
-        "试画 → 膝上合拢，先给封面多留活动的余地。",
-        "带回课堂 → 一根线变松，约好三次课后再看。"
+        "使用痕迹 → 鞋店门口的大指印来自一直按住书页的拇指。",
+        "批量前的验证 → 第一本灰皮书不合拢也没挂手，才接着装另十七本。",
+        "新一轮问题 → 旧书里一根线变松，纸条约定再上三次课来查。"
       ],
       "boundary": "缝线和护纸一起变过，不能分清各自的贡献。一册书也不能代表整批寿命。",
       "reflection": "一只手缝背包第一天很好背，一周后肩带起皱。你会带着什么问题再试？"
     },
     "module": {
-      "intro": "Several visits from one sketchbook",
-      "diagramTitle": "What to change next",
+      "intro": "Why did a thumb have to stay on the drawing of the shoe shop?",
+      "diagramTitle": "Let each trial guide the next version",
       "diagramSteps": [
-        "Draw",
-        "Turn pages",
-        "Use in class"
+        "Recreate the setting",
+        "Target the fault",
+        "Retest and look further",
+        "Give the revision the same trial",
+        "Observe longer"
       ],
       "diagramStepNotes": [
-        "A book closes on a lap. Give the covers room to move.",
-        "Corners catch. Move stitches and add a guard.",
-        "A thread loosens. Check again in three classes."
+        "Move from bench to lap to see why a thumb stays on the page.",
+        "Narrow the spine cloth to give the stiff covers more room to turn.",
+        "Lift the hand to check that the book stays open. Turning pages reveals corners that catch.",
+        "After moving stitches and adding a guard, turn pages and sketch on a lap to check both faults.",
+        "Mark changes that emerge with wear and agree when to look again."
       ],
       "mapping": [
-        "Draw → A book closes on a lap. Give the covers room to move.",
-        "Use in class → A thread loosens. Check again in three classes."
+        "A trace of use → The thumbprint outside the shoe shop came from holding the pages down.",
+        "A check before production → The first grey copy stayed open without catching before the other seventeen were bound.",
+        "A new question → One thread loosened in a used book. A slip marked it for review after three more classes."
       ],
       "boundary": "Stitches and guards changed together. Their individual effects are uncertain. One copy can't establish durability across the batch.",
       "reflection": "A handmade backpack is comfortable on day one. A week later a strap puckers. What would you test next?"
@@ -4790,41 +5160,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "节律同步指两套反复的节律在相互影响下，逐渐维持一定的时间关系。右脚两拍一下，低鼓四拍一下，对齐时每隔一次右脚落地就能碰上低鼓。转身后还能边走边调整回来，比偶然撞在一起更有说服力。"
     ],
     "module": {
-      "intro": "Listen for the gap",
-      "diagramTitle": "Which taps meet the drum?",
+      "intro": "Two heel taps in four beats. Which one should meet the low drum?",
+      "diagramTitle": "How every other right heel tap can meet the low drum",
       "diagramSteps": [
-        "Count",
-        "Adjust",
-        "Recover"
+        "Count the rhythms separately",
+        "Identify shared beats",
+        "Listen for drift",
+        "Adjust timing",
+        "Check recovery"
       ],
       "diagramStepNotes": [
-        "The drum accents one and five. The heel taps on one, three and five.",
-        "The heel comes a little sooner. The drummer allows a little time.",
-        "The drum holds steady after the turn. Over successive rounds the heel meets every low beat again."
+        "In four beats the right heel lands on one and three. The low drum sounds on one.",
+        "Count to eight. A heel tap should meet each low accent on one and five.",
+        "The drum sounds before the heel. A widening gap means the timing relationship is changing.",
+        "The dancer steps a little earlier and the drummer waits a little. Listen for the gap to narrow.",
+        "After a turn pulls the sounds apart, listen for a lasting match over several rounds."
       ],
       "mapping": [
-        "Count → The drum accents one and five. The heel taps on one, three and five.",
-        "Recover → The drum holds steady after the turn. Over successive rounds the heel meets every low beat again."
+        "Solo versus ensemble → Separate metronome checks left the pair arguing over who rushed.",
+        "Mutual adjustment → Each watched the other’s movement until the two sounds merged on the downbeat.",
+        "One-way following → After the turn the brother held a steady beat while the dancer caught up and stayed with him to the end."
       ],
       "boundary": "One rhythm can follow the other or both can adjust. Matching beats tell us little about the performers’ relationship.",
       "reflection": "Two people turn a long skipping rope. How could you tell whether they are settling into a shared rhythm?"
     },
     "moduleZh": {
-      "intro": "听听那声咚嗒",
-      "diagramTitle": "一、三、五，哪下碰上鼓？",
+      "intro": "四拍里有两声鞋跟响，哪一声要对上低鼓？",
+      "diagramTitle": "右脚两拍一下，怎样跟四拍一下的低鼓合上",
       "diagramSteps": [
-        "各有节奏",
-        "听着调整",
-        "转身打乱"
+        "分开数两种节律",
+        "确定相遇点",
+        "听出偏差",
+        "调整时间",
+        "看受扰后能否恢复"
       ],
       "diagramStepNotes": [
-        "低鼓在第一、五拍响，右脚在第一、三、五拍响。",
-        "鞋跟略早些，鼓稍等一等，两声越来越近。",
-        "鼓稳住，舞步接着调整，后面几轮的低鼓都对上了鞋跟。"
+        "四拍里右脚在第一、三拍落地，低鼓只在第一拍响。",
+        "连数八拍，低鼓在一、五拍，各碰上一次右脚就合拍。",
+        "先听见鼓再听见鞋跟，两声越离越远，说明相对落点在变。",
+        "舞步提早一点，鼓也稍等一点，听两声能否靠拢。",
+        "转身拉开间隔，再看接下来几轮能否持续对齐。"
       ],
       "mapping": [
-        "各有节奏 → 低鼓在第一、五拍响，右脚在第一、三、五拍响。",
-        "转身打乱 → 鼓稳住，舞步接着调整，后面几轮的低鼓都对上了鞋跟。"
+        "个人与合奏 → 各自跟过节拍器，两个人仍为谁抢拍争论。",
+        "双方调节 → 一个看敲鼓的手，一个看落地的脚，几轮后只听见一声。",
+        "单向跟随 → 转身后哥哥稳住鼓，舞者用几步追上，直到最后一轮。"
       ],
       "boundary": "同步可以是单向跟随，也可以是双方调节。光听落点不能判断两个人感情好不好。",
       "reflection": "两个人一快一慢地摇绳，怎样看出他们逐渐合拍了？"
@@ -4929,40 +5309,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The first three strikes teach you when to expect the fourth. Move that same sound to the catch, and the phrase comes to rest in a new place.",
     "moduleZh": {
       "intro": "等的到底是哪一下？",
-      "diagramTitle": "木块第四声",
+      "diagramTitle": "同样一声敲击怎样让悬念落地",
       "diagramSteps": [
-        "先有规律",
-        "试着拿掉",
-        "跟着动作"
+        "建立规律",
+        "形成预期",
+        "听见冲突",
+        "推迟落点",
+        "找到解决"
       ],
       "diagramStepNotes": [
-        "三次脚落地都伴着同样的声音。",
-        "第八拍过去，两人已经落下，敲击者还在等。",
-        "接腕时敲，听到的落点和眼前的动作重新合上。"
+        "三次第八拍都把木块声和脚落地连在一起。",
+        "再看到舞者走入光里，听者可能提前等着熟悉的那一下。",
+        "第四次若照旧敲，声音像是到了终点，接人的手却还没到。",
+        "让第八拍过去，预期的声音暂时缺席，等待感就有机会延续。",
+        "手腕被接住时再敲，让声音的收束和眼前的转折重合。"
       ],
       "mapping": [
-        "先有规律 → 三次脚落地都伴着同样的声音。",
-        "跟着动作 → 接腕时敲，听到的落点和眼前的动作重新合上。"
+        "提前解决 → 导演听见木块声就松了口气，台上还隔着一段距离。",
+        "期待持续 → 试着省去末一下，连演奏者自己都在等。",
+        "跟动作找时机 → 改到第十拍仍能看见手间的光，最后改看手腕。"
       ],
       "boundary": "不同听众熟悉的节奏和线索各异，未必期待同一拍。",
       "reflection": "如果前三次就各不相同，第四下延迟还会有一样的效果吗？"
     },
     "module": {
       "intro": "What are we waiting for?",
-      "diagramTitle": "The fourth knock",
+      "diagramTitle": "How a familiar knock can bring release",
       "diagramSteps": [
-        "Establish",
-        "Omit",
-        "Watch"
+        "Establish a pattern",
+        "Build expectation",
+        "Hear a conflict",
+        "Delay the arrival",
+        "Find a resolution"
       ],
       "diagramStepNotes": [
-        "The same sound accompanies three landings.",
-        "The dancers are down and the player is still waiting for the sound.",
-        "A knock on the catch brings the musical arrival and the movement together."
+        "Three times a woodblock knock coincides with feet landing on beat eight.",
+        "As the dancer enters the light again, listeners may anticipate the familiar knock.",
+        "On the fourth pass a knock on eight suggests arrival while the hands are still apart.",
+        "Let beat eight pass. The missing sound can prolong the sense of waiting.",
+        "A knock as the wrist is caught lets the musical arrival coincide with the turning point on stage."
       ],
       "mapping": [
-        "Establish → The same sound accompanies three landings.",
-        "Watch → A knock on the catch brings the musical arrival and the movement together."
+        "Early release → The director relaxed at the knock while a gap still separated the dancers.",
+        "Expectation persists → When the last knock was omitted, even the player waited for it.",
+        "A cue in the movement → Light still showed between the hands on ten. The player chose to watch the wrist."
       ],
       "boundary": "Listeners with different musical experience may expect different cues.",
       "reflection": "What happens to the delayed fourth knock if the first three are all different?"
@@ -5071,41 +5461,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "录音里，小提琴拖着长音，大提琴却先断了。三个人试过把手势做大，后来得听见对方怎样收。",
     "overall": "The violin is still playing when the cello drops out of the recording. A bigger signal does not help the trio hear how each part is ending.",
     "moduleZh": {
-      "intro": "该看肩膀，还是听同伴？",
-      "diagramTitle": "三把弓的收尾",
+      "intro": "肩膀一抬就收弓，为什么长音反而孤零零的？",
+      "diagramTitle": "三把弓先后停下，怎样托住同一句旋律",
       "diagramSteps": [
-        "手势有歧义",
-        "互相听",
-        "重录"
+        "先听共同目标",
+        "辨别动作含义",
+        "听低音作预判",
+        "让同伴接着回应",
+        "从整句检验"
       ],
       "diagramStepNotes": [
-        "换弓或预告收尾，都被读成了立刻收弓。",
-        "中提琴听低音，大提琴听中提琴的变化。",
-        "低音多留一点，另外两人跟着调整。"
+        "小提琴的长音需要下面的声部托住，三个人得知道要托到哪儿。",
+        "抬肩可能是换弓或预告，单看动作容易把收尾时间猜早。",
+        "大提琴低音还稳，中提琴就多拉一截，再渐渐放轻。",
+        "中提琴开始变轻，大提琴才收住低音。中提琴继续托着小提琴。",
+        "低音延长时，另外两人也稍作调整，回放听三个声部怎样先后收束。"
       ],
       "mapping": [
-        "手势有歧义 → 换弓或预告收尾，都被读成了立刻收弓。",
-        "重录 → 低音多留一点，另外两人跟着调整。"
+        "信号误读 → 小提琴想用大动作提醒准备，两人看见就松了弓。",
+        "彼此倾听 → 莫林留意低音还在，阿慎听见中提琴转轻才收。",
+        "共同结果 → 最后十秒先退低音，再退中提琴，长音最后落下。"
       ],
       "boundary": "有的乐句本来就该齐停。目标、编排和能否听清同伴都会影响做法。",
       "reflection": "两个人合读一首诗，如果一个人多换了口气，另一个该留意什么？"
     },
     "module": {
-      "intro": "A shoulder and three bows",
-      "diagramTitle": "Bringing a phrase home",
+      "intro": "Why did releasing at the lift of a shoulder leave the long note so exposed?",
+      "diagramTitle": "How three separate endings can sustain one phrase",
       "diagramSteps": [
-        "Ambiguous cue",
-        "Listen",
-        "Record again"
+        "Hear the shared aim",
+        "Interpret a movement",
+        "Anticipate from the bass",
+        "Respond in turn",
+        "Check the whole phrase"
       ],
       "diagramStepNotes": [
-        "A bow change and a warning both look like instructions to stop.",
-        "Viola follows bass. Cello listens for the viola to soften.",
-        "A longer bass note changes what both other players do."
+        "The long violin note needs support from below. The players need a sense of how long to sustain it.",
+        "A raised shoulder might mean a bow change or advance warning. Either can look like an early cutoff.",
+        "While the cello holds steady, the viola plays on a little and then begins to soften.",
+        "The cello releases on hearing the viola soften. The viola keeps supporting the violin.",
+        "When the bass lasts longer, both other players adjust. Playback reveals the order of release."
       ],
       "mapping": [
-        "Ambiguous cue → A bow change and a warning both look like instructions to stop.",
-        "Record again → A longer bass note changes what both other players do."
+        "Misread signal → The violinist made a bigger gesture to give warning. Both partners released immediately.",
+        "Mutual listening → Ruth listened for the bass to hold and Ben waited for the viola to soften.",
+        "Shared outcome → In the final ten seconds the bass ended first, then the viola, then the long violin note."
       ],
       "boundary": "Other phrases need everyone to stop together. The goal, arrangement and ability to hear one another matter.",
       "reflection": "If two people are reading a poem together and one takes an extra breath, what could the other listen for?"
@@ -5215,41 +5615,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "艾米端着盘子进大厅。长桌的一头明明还空着，外公却把她叫住了。",
     "overall": "Emma brings a stack of plates into the hall. There’s plenty of room at one end of the long table, but Grandpa calls her back.",
     "moduleZh": {
-      "intro": "谁也没坐的那一头",
-      "diagramTitle": "同一张桌子",
+      "intro": "桌子那头明明空着，为什么不能先放盘子？",
+      "diagramTitle": "一张长桌什么时候有了特别的用法",
       "diagramSteps": [
-        "下午",
-        "追思礼",
-        "晚餐"
+        "看日常用途",
+        "标出仪式范围",
+        "从限制看界线",
+        "看大家如何回应",
+        "识别转换时刻"
       ],
       "diagramStepNotes": [
-        "掉漆的桌角可以用来写作业。",
-        "大家把整张桌子留给仪式，餐具在门口等。",
-        "照片收起，白布折好，盘子上桌。"
+        "先看人们平时能把什么放上桌，怎样使用空处。",
+        "铺白布、摆照片，把整张桌子暂时划出来供追思礼使用。",
+        "即使有空位，餐具也得等一等，才能看出哪些用途被暂时排除。",
+        "有人提醒，有人接着示意，送汤的人也按同一约定行事。",
+        "祈祷结束、照片和白布收起，餐具又能上桌。"
       ],
       "mapping": [
-        "下午 → 掉漆的桌角可以用来写作业。",
-        "晚餐 → 照片收起，白布折好，盘子上桌。"
+        "日常生活 → 掉漆的桌角上还写过算术。",
+        "特别划出的范围 → 照片离桌角很远，外公仍请艾米把盘子放门口。",
+        "共同维护 → 艾米指向小推车，送汤的人放好汤也低头祈祷。"
       ],
       "boundary": "这里的世俗是日常用途，并无贬义。故事里的仪式是虚构的，其他共同体会有不同的界线。",
       "reflection": "怎样从参与者的说法和行动，看出一块布何时受到特殊对待？"
     },
     "module": {
-      "intro": "The empty end",
-      "diagramTitle": "One table",
+      "intro": "Why did the plates have to wait when one end of the table was empty?",
+      "diagramTitle": "When does an ordinary table have a special use?",
       "diagramSteps": [
-        "Afternoon",
-        "Memorial",
-        "Supper"
+        "Observe everyday use",
+        "Mark the ritual space",
+        "Look for restrictions",
+        "Watch the shared response",
+        "Identify the transition"
       ],
       "diagramStepNotes": [
-        "The chipped end is a place for homework.",
-        "People keep the entire table for the service and leave dinner by the door.",
-        "The pictures and cloth come off. The plates go on."
+        "Notice what people normally put on the table and how they use an empty place.",
+        "The cloth and photographs help set the whole table apart for remembrance.",
+        "Even unused space is kept clear of dinnerware, revealing which uses are temporarily excluded.",
+        "One person reminds another, who passes the cue along. The person with the soup follows it too.",
+        "After prayer the pictures and cloth come off and dinnerware returns."
       ],
       "mapping": [
-        "Afternoon → The chipped end is a place for homework.",
-        "Supper → The pictures and cloth come off. The plates go on."
+        "Everyday life → The chipped corner had served as a desk for arithmetic.",
+        "Extent of the sacred space → The photographs were far from the corner, yet Granddad asked Amy to leave the plates by the door.",
+        "A shared practice → Amy pointed to the cart. The volunteer set down the soup and joined the prayer."
       ],
       "boundary": "Profane here means everyday, without a moral judgment. This fictional service illustrates one community’s practice. Others may draw different boundaries.",
       "reflection": "Whose words and actions might help you tell when a piece of cloth is set apart?"
@@ -5372,43 +5782,53 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "堂区的卡片上写着「彼此等候」。三个人赶不上开饭，玛尔塔和托马斯各有一个办法。",
     "overall": "A card in the parish hall says “Wait for one another.” Three people will miss the start of dinner, and Marta and Thomas have different ideas about what to do.",
     "moduleZh": {
-      "intro": "留了汤，还缺什么？",
-      "diagramTitle": "从卡片读回整段话",
+      "intro": "三份汤都留好了，为什么还要有人晚点吃？",
+      "diagramTitle": "从“彼此等候”到长桌旁的三个座位",
       "diagramSteps": [
-        "眼前",
-        "原文",
-        "应用"
+        "说清眼前的难题",
+        "把短句放回经文",
+        "理解当时的关切",
+        "比较两种处境",
+        "选择具体回应"
       ],
       "diagramStepNotes": [
-        "孩子在等，志愿者收摊晚。",
-        "保罗批评当时聚会中的分裂和羞辱。",
-        "堂区便饭时留座，也有人等着同吃。"
+        "孩子已经饿了，晚归的志愿者也需要有人一起吃饭。",
+        "读《哥林多前书》十一章里保罗谈主的晚餐的段落。",
+        "有人抢先吃喝，有人挨饿受辱，聚会中的分裂值得留心。",
+        "堂区便饭与经文中的主的晚餐场合不同，仍可追问谁被留在共同用餐之外。",
+        "让孩子先吃，同时给志愿者留座，安排人等他们同桌吃。"
       ],
       "mapping": [
-        "眼前 → 孩子在等，志愿者收摊晚。",
-        "应用 → 堂区便饭时留座，也有人等着同吃。"
+        "生活里的疑问 → 上周汤留好了，三人却站在水池边吃。",
+        "阅读方向改变 → 托马斯原想找孩子先吃的依据，却读到了保罗对羞辱他人的责问。",
+        "一种当下的诠释 → 三碗汤从锅边回到大厅，旁边还有一碗没动过的。"
       ],
-      "boundary": "故事中的普通便饭和保罗所谈的主的晚餐有不同的礼仪意义。留座是人物在此处的一种理解和做法。",
+      "boundary": "故事里的堂区便饭是日常聚餐，保罗讨论的是主的晚餐。留座是人物在此处的一种理解和做法。",
       "reflection": "面对同一句经文，另一个堂区会先问清哪些情况？"
     },
     "module": {
-      "intro": "What else could they save?",
-      "diagramTitle": "Reading around the line",
+      "intro": "Three portions of soup are waiting. Why would someone wait to eat too?",
+      "diagramTitle": "From waiting for one another to three seats at the table",
       "diagramSteps": [
-        "Today",
-        "The passage",
-        "Application"
+        "Name the present question",
+        "Read the line in context",
+        "Identify the original concern",
+        "Compare the settings",
+        "Choose a local response"
       ],
       "diagramStepNotes": [
-        "Children are waiting and volunteers are late.",
-        "Paul confronts division and humiliation at a gathering.",
-        "At supper, seats and company are waiting for the volunteers."
+        "Children are hungry and volunteers returning late need company at supper too.",
+        "Read the words alongside Paul’s account of the Lord’s Supper in 1 Corinthians 11.",
+        "Some eat ahead of others who go hungry and face humiliation. Division in the gathering matters.",
+        "The parish meal is a different occasion from the Lord’s Supper. Who still risks being left out of eating together?",
+        "Feed the children, keep places for the volunteers and have someone wait to eat with them."
       ],
       "mapping": [
-        "Today → Children are waiting and volunteers are late.",
-        "Application → At supper, seats and company are waiting for the volunteers."
+        "A question from experience → Last week three portions waited, but the volunteers ate standing by the sink.",
+        "Reading changes direction → Thomas sought permission for children to start and encountered Paul’s challenge about humiliation.",
+        "One interpretation in practice → Three bowls moved from beside the pots to the hall. An untouched fourth waited nearby."
       ],
-      "boundary": "The fictional parish supper has a different liturgical significance from the Lord’s Supper in the passage. Saving seats is one interpretation in these circumstances.",
+      "boundary": "The fictional gathering is an ordinary meal. Paul is discussing the Lord’s Supper. Saving seats is one interpretation in these circumstances.",
       "reflection": "What might another parish ask about its own circumstances before applying this passage?"
     },
     "referencesZh": [
@@ -5529,41 +5949,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "洪水退了，邻居送来一袋热早饭。小真和姨妈都很感激，可她们还有一个问题没想通。",
     "overall": "The water has gone down and a neighbor brings a bag of hot breakfast. Jane and her aunt are grateful, and there’s a question they still can’t answer.",
     "moduleZh": {
-      "intro": "墙上的水线",
-      "diagramTitle": "一般的理由与具体的遭遇",
+      "intro": "邻居送来了早饭，这份善意能回答墙上水线留下的问题吗？",
+      "diagramTitle": "自然规律的价值能解释这一次洪水吗",
       "diagramSteps": [
-        "提问",
-        "尝试回答",
-        "继续追问"
+        "提出难题",
+        "考察一种理由",
+        "提出另一种解释",
+        "用个别情形追问",
+        "辨明尚缺的论证"
       ],
       "diagramStepNotes": [
-        "既然知道、能够阻止又关爱人，为何容许洪水？",
-        "有规律的世界有其价值，规律运行也可能带来伤害。",
-        "如果只在这一次干预，那些规律的价值还在吗？"
+        "若神全善、全知、全能，为何容许本可预见和阻止的苦难？",
+        "灾后互助值得珍惜，但还得问没有这场水能否一样互助。",
+        "自然规律稳定使人能预见后果、采取行动，规律运行也可能带来伤害。",
+        "假如只拦住这一次洪水，规律带来的好处是否仍能保留？",
+        "说明一般的好处之后，还需解释它为何足以容许这一次伤害。"
       ],
       "mapping": [
-        "提问 → 既然知道、能够阻止又关爱人，为何容许洪水？",
-        "继续追问 → 如果只在这一次干预，那些规律的价值还在吗？"
+        "检验必要性 → 前年没发水，街坊也帮过姨妈。",
+        "规律的价值 → 知道水往低处流，才知道在哪里挡水。",
+        "问题仍在 → 面对高过肩膀的水印，姨妈说不知道为何这次没拦。"
       ],
       "boundary": "提出神实际的理由，比说明神与恶在逻辑上可能共存要求更多。灾后的善意本身无法证实这些理由。",
       "reflection": "从一段苦难中找到意义，与知道它为何发生，分别需要什么依据？"
     },
     "module": {
-      "intro": "The line on the wall",
-      "diagramTitle": "A general reason and a particular loss",
+      "intro": "Neighbours brought breakfast. Can that kindness explain the high water mark on the wall?",
+      "diagramTitle": "Can the value of natural regularity explain this flood?",
       "diagramSteps": [
-        "Ask",
-        "Propose",
-        "Question"
+        "State the puzzle",
+        "Examine one reason",
+        "Consider another explanation",
+        "Test the particular case",
+        "Identify the missing argument"
       ],
       "diagramStepNotes": [
-        "Why allow a flood that a loving God could foresee and stop?",
-        "Regularity in nature has value even when its workings cause harm.",
-        "Could one intervention leave the value of those regularities intact?"
+        "Why would a wholly good, all-knowing and all-powerful God allow suffering that could be foreseen and prevented?",
+        "Care after a disaster matters. Could neighbours have shown the same care without the flood?",
+        "Stable natural patterns let people anticipate events and act, even when those patterns can also bring harm.",
+        "Could the benefits of regularity survive an intervention on this one occasion?",
+        "A general benefit still needs a case for why it would justify allowing this particular harm."
       ],
       "mapping": [
-        "Ask → Why allow a flood that a loving God could foresee and stop?",
-        "Question → Could one intervention leave the value of those regularities intact?"
+        "Testing necessity → The neighbours helped two years earlier without a flood.",
+        "Value of regularity → Knowing water runs downhill helps people decide where to block it.",
+        "An open question → Beside a mark higher than the child’s shoulder, the aunt admitted she didn’t know why this flood went unchecked."
       ],
       "boundary": "Identifying God’s actual reasons requires more than showing that God and evil could logically coexist. Kindness after a disaster does not establish those reasons.",
       "reflection": "How might the evidence for finding meaning in suffering differ from evidence for why it happened?"
@@ -5664,41 +6094,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "史料批判会追问每个说法最初从哪里来、当事人能看到什么。网站和纪念册都得追到同一份采访。发放单另有来历，能帮忙核对送货地点，却没有记录仓库里是否有人看诊。"
     ],
     "module": {
-      "intro": "How far does the evidence reach?",
-      "diagramTitle": "A label traced back",
+      "intro": "If people collected bandages at the door, does that establish that patients were treated inside?",
+      "diagramTitle": "How many independent witnesses lie behind several records?",
       "diagramSteps": [
-        "Follow the citation",
-        "Hear the account",
-        "Check another source"
+        "Define the claim",
+        "Trace the source",
+        "Limit the testimony",
+        "Seek an independent check",
+        "Report each finding separately"
       ],
       "diagramStepNotes": [
-        "The website cites the booklet, which cites the interview.",
-        "A man describes collecting supplies at the door.",
-        "The warehouse was the listed address for gauze."
+        "Receiving supplies, handing them out at a door and treating patients inside are distinct claims.",
+        "Trace the website and booklet back to their sources and group claims that depend on the same account.",
+        "Check when the interview took place and how far the witness actually went.",
+        "Use the contemporary supply record for the destination and note which activities it never describes.",
+        "Attribute records and memories precisely and seek more witnesses for what happened inside."
       ],
       "mapping": [
-        "Follow the citation → The website cites the booklet, which cites the interview.",
-        "Check another source → The warehouse was the listed address for gauze."
+        "Dependent accounts → The site copied the booklet. The booklet cited just one interview recorded over a decade after the flood.",
+        "Limits of a witness → The interviewee collected bandages and hot water at the door and went home.",
+        "Another kind of evidence → The list gave the warehouse as the destination for gauze. The photograph still shows only darkness inside."
       ],
       "boundary": "The fictional museum's material can neither establish nor rule out a clinic. Any patient register would need its own checks of origin and date.",
       "reflection": "Which details about an opening ceremony could a group photograph help establish? What would need another source?"
     },
     "moduleZh": {
-      "intro": "写在门外，问到门里",
-      "diagramTitle": "一句说明的来历",
+      "intro": "仓库门口领过绷带，能说明里面给人看过病吗？",
+      "diagramTitle": "几份材料背后有几个独立的见证",
       "diagramSteps": [
-        "追到原话",
-        "听清范围",
-        "另找材料"
+        "明确待证的说法",
+        "追到最早出处",
+        "限定见证范围",
+        "找独立记录核查",
+        "分别写出把握"
       ],
       "diagramStepNotes": [
-        "网站引纪念册，纪念册引采访。",
-        "排队的人讲了自己在门口领到的东西。",
-        "纱布的收货地址也指向仓库。"
+        "仓库收到物资、门口发过东西、里面有人看诊，是三件不同的事。",
+        "沿网页、纪念册和脚注往回查，合并依赖同一来源的说法。",
+        "核对采访时间，听当事人说到过哪里、亲眼见过什么。",
+        "用当年发放单查收货地点，也留意单上没有记录哪些活动。",
+        "把记录和回忆各自支持的内容写清，门里发生的事继续找证人。"
       ],
       "mapping": [
-        "追到原话 → 网站引纪念册，纪念册引采访。",
-        "另找材料 → 纱布的收货地址也指向仓库。"
+        "来源依赖 → 网页抄自纪念册，脚注只通向一次事后十多年的采访。",
+        "见证的终点 → 受访者在门口领了绷带和热水就回家了。",
+        "另一种证据 → 发放单列出纱布的去向是仓库，照片却看不清门内。"
       ],
       "boundary": "这个虚构展馆的材料还不能证实或排除仓库曾有诊所。若找到接诊记录，也要核实它的出处和适用时间。",
       "reflection": "一张开幕合影能帮助你核实哪些事，哪些事得另找材料？"
@@ -5796,41 +6236,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "地层学利用土层之间的关系判断先后。这根柱子的坑截断了白石子路，坑里的黑土又是后来填回去的。碗可能早就有了，碎片却在铺路以后才埋到这里。"
     ],
     "module": {
-      "intro": "Where the gravel stops",
-      "diagramTitle": "Events in the garden",
+      "intro": "Could a piece of a bowl older than the path have been buried there later?",
+      "diagramTitle": "Reading the order of burial from a break in a path",
       "diagramSteps": [
-        "Path",
-        "Hole",
-        "Fill"
+        "Trace a layer",
+        "Recognise the later cut",
+        "Place the fill",
+        "Locate the find in its deposit",
+        "Separate the dates"
       ],
       "diagramStepNotes": [
-        "White gravel lines up on either side of the dark soil.",
-        "A posthole cuts through the path.",
-        "Dark soil containing the piece fills the hole."
+        "Compare the height and material on both sides to identify a once continuous gravel path.",
+        "The path must have existed before a posthole could cut through it.",
+        "Dark soil went into the gap after the hole was dug and the post stood in it.",
+        "A piece in the fill can lie lower than the path yet arrive there later.",
+        "Making, breaking and burying the bowl by the post may belong to different times."
       ],
       "mapping": [
-        "Path → White gravel lines up on either side of the dark soil.",
-        "Fill → Dark soil containing the piece fills the hole."
+        "Misleading depth → The child first planned to search beneath the gravel for the fish’s tail.",
+        "Stratigraphic relationship → The gravel stopped at the post. Dark soil extended from that break down to the fish’s head.",
+        "History of the object → The bowl was already years old when the path was laid. Gran couldn’t date its breakage."
       ],
       "boundary": "Depth can help in undisturbed deposits. Later cuts and fills have boundaries of their own. These relationships alone give no calendar year.",
       "reflection": "A water pipe was put beneath an existing paved yard. How could you compare the age of the pavement with that of the soil around the pipe?"
     },
     "moduleZh": {
-      "intro": "一条石子路在柱子旁断开",
-      "diagramTitle": "排出院子里的先后",
+      "intro": "碗比石子路老，碎片会不会比路更晚才埋进来？",
+      "diagramTitle": "怎样从路面的缺口读出埋藏先后",
       "diagramSteps": [
-        "铺路",
-        "挖坑",
-        "填土"
+        "找连续的一层",
+        "认出后来的切口",
+        "再排回填",
+        "把发现放回土层",
+        "分开几种年代"
       ],
       "diagramStepNotes": [
-        "黑土两侧都有同一高度的白石子。",
-        "柱坑截断了这段路。",
-        "带着瓷片的黑土填进坑里。"
+        "对照两边的高度和材料，辨认原来相连的白石子路。",
+        "要挖成截断路面的柱坑，得先有这段路。",
+        "坑挖好、柱子立起后，黑土才填进缺口。",
+        "瓷片在回填的黑土里，埋得比路低也能比铺路更晚才到这里。",
+        "做碗、打碎和埋到柱边可以发生在不同时间。"
       ],
       "mapping": [
-        "铺路 → 黑土两侧都有同一高度的白石子。",
-        "填土 → 带着瓷片的黑土填进坑里。"
+        "深度的误导 → 孩子一开始要沿着石子下面那层土找鱼尾巴。",
+        "地层关系 → 白石子排到柱子旁就断了，黑土从缺口伸到鱼头。",
+        "器物的历史 → 铺路时面碗已用了几年，外婆却记不清打碎的年份。"
       ],
       "boundary": "完整沉积的深浅可以帮助排序。遇到挖坑和回填，要辨认它们的边界。这里排不出确切年份。",
       "reflection": "铺过地砖的院子里后来埋过水管。你怎样判断管旁的土和地砖谁先到？"
@@ -5932,41 +6382,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "老林喜欢朝大街开门。三十多年后，来店里打气的人都知道该往侧巷找那扇绿门。",
     "overall": "Frank had his heart set on a door onto the main street. More than thirty years later, anyone stopping in for air knows to look for the green door in the alley.",
     "moduleZh": {
-      "intro": "铁盒里的第二张图",
-      "diagramTitle": "门为什么开在巷子里？",
+      "intro": "为什么铁盒里有两张房东签过字的图纸？",
+      "diagramTitle": "侧门怎样从临时选择变成了老习惯",
       "diagramSteps": [
-        "两张图",
-        "六个星期",
-        "三十年后"
+        "还原当时的选项",
+        "看事件的时机",
+        "追踪最初选择",
+        "识别后续投入",
+        "区分两次决定"
       ],
       "diagramStepNotes": [
-        "房东同意了两个方案，店主原先更喜欢临街的门。",
-        "路封了，货和租金都等不得。",
-        "挂架和过道让临街开门更费事。"
+        "用获批图纸确认侧巷和临街两种入口当年都可行。",
+        "封路恰逢开张，货要到、租金开始算，等路通的代价很高。",
+        "先走巷子解决卸货难题，也让客人熟悉了这条路。",
+        "临街墙面装上挂架后，再改门就得拆架、腾过道。",
+        "当年的时机影响起步，今天的改造成本又影响要不要换路。"
       ],
       "mapping": [
-        "两张图 → 房东同意了两个方案，店主原先更喜欢临街的门。",
-        "三十年后 → 挂架和过道让临街开门更费事。"
+        "确有别的可能 → 父亲曾和木匠在临街墙上标出开门位置。",
+        "偶然的先后 → 开张前两天才挖路，图纸上留下“先走巷子”。",
+        "路径依赖 → 三十年后两个报价里，给绿门添缓坡便宜得多。"
       ],
       "boundary": "故事中的两张图支持另一种开头的可能性，无法保证假如没修路，三十年后店面就会怎样。",
       "reflection": "查一所学校为什么有两个校区，哪些当年的方案能帮助你判断别的做法是否可行？"
     },
     "module": {
-      "intro": "Two plans in a tin",
-      "diagramTitle": "Why the alley?",
+      "intro": "Why were there two plans signed by the landlord in the tin?",
+      "diagramTitle": "How a temporary side entrance became a lasting habit",
       "diagramSteps": [
-        "Alternatives",
-        "Six weeks",
-        "Thirty years later"
+        "Reconstruct the options",
+        "Examine the timing",
+        "Trace the first choice",
+        "Identify later investments",
+        "Distinguish two decisions"
       ],
       "diagramStepNotes": [
-        "The landlord signed both plans. Dad preferred the street.",
-        "The sidewalk closed just as deliveries and rent came due.",
-        "Racks and the need for an aisle make a new entrance costly."
+        "Signed plans show that both alley and street entrances were feasible then.",
+        "The street closed just before opening. With stock and rent due, waiting was costly.",
+        "Using the alley solved the delivery problem and let customers learn the route.",
+        "Racks along the street wall would have to come down to make a door and aisle.",
+        "Timing shaped the initial choice. Later conversion costs influenced the choice to keep it."
       ],
       "mapping": [
-        "Alternatives → The landlord signed both plans. Dad preferred the street.",
-        "Thirty years later → Racks and the need for an aisle make a new entrance costly."
+        "A genuine alternative → Dad and the carpenter had marked out a street entrance on the wall.",
+        "Contingent timing → Roadworks began two days before opening. The plan acquired a note to use the alley for now.",
+        "Path dependence → Thirty years later a ramp at the green door was the cheaper quote by far."
       ],
       "boundary": "The plans in this fictional story support a different possible start. They cannot establish how the shop would look decades later without the roadworks.",
       "reflection": "What records might help you decide whether a school with two campuses could once have stayed on one site?"
@@ -6074,40 +6534,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The outdoor film is about to start. Mia reaches for a jacket draped over a chair, and the boy beside it asks what will happen to his seat if he gets up.",
     "moduleZh": {
       "intro": "三件外套，两次改主意",
-      "diagramTitle": "哪种离开还算有座？",
+      "diagramTitle": "在留座的规矩和具体判断之间往返",
       "diagramSteps": [
-        "先定规则",
-        "个案改规则",
-        "规则再看个案"
+        "从个案提炼原则",
+        "用新例子检验",
+        "调整原则",
+        "反过来审视自己的判断",
+        "取得暂时一致"
       ],
       "diagramStepNotes": [
-        "椅子上要坐着人，免得留给没来的人。",
-        "去洗手间的人和接她的人，回来还应有座。",
-        "妹妹和邻居的朋友都还没到。"
+        "替没来的人占着空椅子会挡住别人，于是先定人坐着才算有主。",
+        "已到场的人暂时离开也丢座，与放映员认为公平的做法有冲突。",
+        "把已经入座又短暂离开，和从未到场区分开。",
+        "同样还没到，给妹妹的例外能否也给邻居的朋友？",
+        "按同一理由处理这两张椅子，将来遇到新情况仍能重议。"
       ],
       "mapping": [
-        "先定规则 → 椅子上要坐着人，免得留给没来的人。",
-        "规则再看个案 → 妹妹和邻居的朋友都还没到。"
+        "原则的由来 → 上月留出的半排座位快散场还空着。",
+        "改变规矩的反例 → 外婆去洗手间，接她的男孩也得暂时离座。",
+        "规矩改变判断 → 放映员看见邻居腿上的外套，收回了替妹妹占座的那件。"
       ],
       "boundary": "考虑更多例子、事实和理论，结论仍可能调整。这里展示了其中一次往返。",
       "reflection": "如果第一排专为看不清幕布的人留出，你会怎样重新考虑这些座位？"
     },
     "module": {
       "intro": "Three jackets and two changes of mind",
-      "diagramTitle": "Who keeps a seat?",
+      "diagramTitle": "Testing a seating rule against individual judgments",
       "diagramSteps": [
-        "A rule",
-        "A case revises the rule",
-        "The rule revises a case"
+        "Draw a principle from a case",
+        "Test a new case",
+        "Revise the principle",
+        "Reconsider a personal judgement",
+        "Reach provisional agreement"
       ],
       "diagramStepNotes": [
-        "Require someone in the chair to avoid holding empty seats.",
-        "Gran and her grandson should be able to step out briefly.",
-        "Neither the sister nor the neighbor's friend has arrived."
+        "Reserving empty chairs for absent friends blocks others. Start by counting only occupied chairs.",
+        "Losing a seat during a brief absence conflicts with the projectionist’s sense of fairness.",
+        "Distinguish stepping away after taking a seat from having yet to arrive.",
+        "Could the exception for a sister also apply to the neighbour’s friend who hasn’t arrived?",
+        "Use the same reason for both chairs while staying open to new circumstances."
       ],
       "mapping": [
-        "A rule → Require someone in the chair to avoid holding empty seats.",
-        "The rule revises a case → Neither the sister nor the neighbor's friend has arrived."
+        "Origin of the rule → Half a row reserved last month was still empty near the credits.",
+        "A case that changed the rule → Gran needed the bathroom and the boy going to meet her would have to leave his chair too.",
+        "A rule that changed a judgement → Seeing the neighbour’s jacket in his lap, the projectionist removed the one saving a seat for her sister."
       ],
       "boundary": "Further cases, facts and theories may change the result. This story illustrates one exchange between a rule and particular judgments.",
       "reflection": "How might reserving the front row for people who have trouble seeing the screen change your judgment?"
@@ -6214,41 +6684,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "两个人都把茶杯搁在桌边。猫从窗帘后面蹿出来以后，妈妈只叫其中一个人以后别再收借来的东西。",
     "overall": "Both players leave their tea at the edge of the table. After the cat shoots out from behind the curtain, Mum trusts only one of them to look after borrowed things.",
     "moduleZh": {
-      "intro": "同一扇门前的两辆车",
-      "diagramTitle": "夸奖落在谁身上？",
+      "intro": "主任说一个人更细心，门前的合照能告诉他什么？",
+      "diagramTitle": "如果把过门的顺序换一换，谁会挨夸",
       "diagramSteps": [
-        "事前",
-        "经过",
-        "事后"
+        "还原事前信息",
+        "比较可控做法",
+        "找出结果的分岔",
+        "把位置交换来问",
+        "区分两种判断"
       ],
       "diagramStepNotes": [
-        "两人都检查过绑带，门口看着也平整。",
-        "一辆车通过，另一辆车歪斜，撞坏了箱子。",
-        "一个人得了夸奖，另一个被调了岗。"
+        "两辆车先前都经过看似平整的门口，事后才找到松动的螺丝。",
+        "看装载、绑带和检查动作有哪些相似，哪些还无法核实。",
+        "硬币定了先后，压条在后车经过时翘起，损失只落在一边。",
+        "设想两个人操作相近却换了结果，称赞和责备会跟着换吗？",
+        "箱子受损需要处理，当时的选择是否更粗心得另外论证。"
       ],
       "mapping": [
-        "事前 → 两人都检查过绑带，门口看着也平整。",
-        "事后 → 一个人得了夸奖，另一个被调了岗。"
+        "相近的预防 → 两人都扎好两根带子，拽过又晃过。",
+        "结果性运气 → 后车倾斜时绑带还好好的，展板一角却撞上了箱子。",
+        "评价的变化 → 主任承认若换个顺序，大概就轮到阿杰挨夸。"
       ],
       "boundary": "照片不能排除所有操作差别。假如有人早就知道危险，判断会不同。后果应占多大分量仍有争论。",
       "reflection": "遇到一次侥幸没造成损失的疏忽，你会怎样评估当时的选择？"
     },
     "module": {
-      "intro": "Two carts at one door",
-      "diagramTitle": "Who gets the praise?",
+      "intro": "One worker was praised for greater care. What could the photo at the doorway tell the supervisor?",
+      "diagramTitle": "Who would get the praise if the carts changed order?",
       "diagramSteps": [
-        "Beforehand",
-        "Passage",
-        "Afterward"
+        "Recover prior knowledge",
+        "Compare controllable actions",
+        "Locate the split in outcomes",
+        "Swap the positions in thought",
+        "Separate two judgements"
       ],
       "diagramStepNotes": [
-        "Both check the straps. The threshold looks flat.",
-        "One cart clears it. The other tips and damages the case.",
-        "One worker earns praise. The other changes duties."
+        "Both carts had crossed a flat-looking threshold. The loose screw emerged afterwards.",
+        "Check similarities in loading, straps and tests and ask what remains unverified.",
+        "A coin set the order. The strip lifted under the second cart and only one crossing caused damage.",
+        "Would praise and blame follow the outcome if the workers acted similarly but traded places?",
+        "A damaged case needs attention. Calling one earlier choice less careful takes further argument."
       ],
       "mapping": [
-        "Beforehand → Both check the straps. The threshold looks flat.",
-        "Afterward → One worker earns praise. The other changes duties."
+        "Similar precautions → Both workers fastened two straps, tugged and shook the load.",
+        "Resultant luck → The second cart tipped with its straps intact and a panel corner hit the case.",
+        "A shifting verdict → The manager admitted that reversing the order might have earned Jay the praise."
       ],
       "boundary": "A photo cannot rule out every difference in handling. Prior knowledge of the danger would matter. Philosophers disagree about how far consequences should affect blame.",
       "reflection": "How would you judge a careless choice that happened to cause no damage?"
@@ -6360,40 +6840,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Two routes to one label",
-      "diagramTitle": "Does kiln two follow?",
+      "diagramTitle": "Writing “Kiln Two” twice. Which argument holds?",
       "diagramSteps": [
-        "Mark",
-        "Counterexample",
-        "Batch"
+        "State the direction",
+        "Test the converse",
+        "Find a premise about membership",
+        "Check the form",
+        "Check the premises"
       ],
       "diagramStepNotes": [
-        "Every piece from kiln two has a square.",
-        "A cup from kiln one has a square too.",
-        "The code puts the bowl in a batch fired entirely in kiln two."
+        "Every piece from kiln two in this display bears a white square. The kiln predicts the mark.",
+        "One marked piece from another kiln defeats the claim that a square guarantees kiln two.",
+        "Compare the bowl’s code with the register to check whether it belongs to Tuesday’s batch.",
+        "If the whole batch went into kiln two and this bowl belongs to it, both premises cannot be true with a false conclusion.",
+        "Verify the code and the firing record. Validity with true premises gives a sound argument."
       ],
       "mapping": [
-        "Mark → Every piece from kiln two has a square.",
-        "Batch → The code puts the bowl in a batch fired entirely in kiln two."
+        "Counterexample → A cup from kiln one carried a square for photography.",
+        "Evidence of membership → The tiny code near the base matched Tuesday’s entry.",
+        "Conclusion and grounds → The boy guessed two from his lucky number. The teacher still invited him to open the register."
       ],
       "boundary": "The code and record still need checking. A true conclusion by itself cannot guarantee sound reasoning.",
       "reflection": "Every club member has a library card. Does every library card holder have to be a club member?"
     },
     "moduleZh": {
       "intro": "同一张标签的两个理由",
-      "diagramTitle": "能从这里推到二号窑吗？",
+      "diagramTitle": "两次都写二号窑，哪一次理由站得住",
       "diagramSteps": [
-        "看印记",
-        "找反例",
-        "查批次"
+        "写清条件方向",
+        "检验倒过来的说法",
+        "改找能归类的前提",
+        "检查推理形式",
+        "再查前提真假"
       ],
       "diagramStepNotes": [
-        "二号窑的作品都有方块。",
-        "一号窑的杯子也有方块。",
-        "这只碗归入了整批都进二号窑的那一批。"
+        "这次二号窑的作品都有白方块。这条规则从窑号推出记号。",
+        "找一件有方块却出自别处的作品，就能推翻反向保证。",
+        "把碗底批号和登记册比对，确定这只碗是否属于周二那批。",
+        "若整批都进二号窑，碗也属于这批，两个前提都真时结论不可能错。",
+        "核准批号和整批窑号，推理有效且前提都真，论证才健全。"
       ],
       "mapping": [
-        "看印记 → 二号窑的作品都有方块。",
-        "查批次 → 这只碗归入了整批都进二号窑的那一批。"
+        "反例 → 一号窑的杯子也有白方块，因为要拍照。",
+        "归类依据 → 靠近碗底的小字与星期二那页的批号一致。",
+        "结论和理由 → 男孩靠幸运数字也猜中了二号，老师却还要请他翻登记册。"
       ],
       "boundary": "批号和记录本身仍要查准。结论碰巧为真，无法保证当初的理由成立。",
       "reflection": "所有社员都有借书证，有借书证的人就一定是社员吗？"
@@ -6499,44 +6989,54 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "一张湿海报，让米娅听懂了“还得晾”",
     "overall": "A wet poster helps Mia make sense of the words for “still needs to dry”",
     "moduleZh": {
-      "intro": "从黑墨听到蓝漆",
-      "diagramTitle": "哪一段听懂了？",
+      "intro": "从黑墨换到蓝漆，哪几个词又听见了？",
+      "diagramTitle": "听懂“还不行”以后，怎样猜出 drogen",
       "diagramSteps": [
-        "熟悉的开头",
-        "看老师的手",
-        "换件东西"
+        "从熟词起步",
+        "用行动筛选猜测",
+        "从新场景找共同点",
+        "留意表达变化",
+        "在类似情境试用"
       ],
       "diagramStepNotes": [
-        "Nog niet 是“还不行”。",
-        "湿墨不能叠，纸放进晾架。",
-        "新漆和布袋也得晾，原来的句尾又有了用处。"
+        "Nog niet 提示现在还不能做某件事，到底哪件事还不清楚。",
+        "老师让下一张继续印，却把湿海报放上架，暂停的可能是叠放。",
+        "黑墨和蓝漆还湿，两句话末尾都出现 drogen，晾干这个猜测更可信。",
+        "说墨和漆时都听见了 moet。用 ze 指两张海报时，后面听见的是 moeten。",
+        "面对两只刚印好的布袋，借用说两张海报时听到的那一句。"
       ],
       "mapping": [
-        "熟悉的开头 → Nog niet 是“还不行”。",
-        "换件东西 → 新漆和布袋也得晾，原来的句尾又有了用处。"
+        "可懂的起点 → 学员能用荷兰语说出七张黑色海报。",
+        "情境给出的线索 → 试印纸背面蹭上了半个黑字。",
+        "对方的回应 → 学员还没来得及指墨，同桌就转身去找晾架了。"
       ],
       "boundary": "一次互动里，话语、动作和环境都在帮忙。说得出这一句还不能证明已经掌握整套语法。",
-      "reflection": "在国外乘车时，你听懂过哪些从站名和开门动作猜出来的提醒？"
+      "reflection": "在陌生城市坐车时，站名和开门动作能帮你猜出广播里的哪种提醒？"
     },
     "module": {
-      "intro": "From black ink to blue paint",
-      "diagramTitle": "Finding a meaning",
+      "intro": "From black ink to blue paint, which words came up again?",
+      "diagramTitle": "From understanding Nog niet to guessing drogen",
       "diagramSteps": [
-        "A familiar beginning",
-        "A gesture",
-        "A new object"
+        "Start with familiar words",
+        "Test guesses against actions",
+        "Compare situations",
+        "Notice a change in form",
+        "Try a similar situation"
       ],
       "diagramStepNotes": [
-        "Nog niet means not yet.",
-        "Wet sheets go onto the rack before stacking.",
-        "Paint and printed bags need time to dry as well."
+        "Nog niet means not yet. Which action has to wait is still unclear.",
+        "The teacher invites more printing but racks the wet poster. Stacking may be what has to wait.",
+        "Black ink and blue paint are both wet. Hearing drogen at the end of both sentences strengthens the guess that it means to dry.",
+        "The teacher uses moet with ink or paint and moeten after ze referring to two posters.",
+        "Two newly printed bags invite the phrase used for two posters."
       ],
       "mapping": [
-        "A familiar beginning → Nog niet means not yet.",
-        "A new object → Paint and printed bags need time to dry as well."
+        "A foothold in Dutch → The learner could already report seven black posters.",
+        "A clue in the setting → Half a black letter had rubbed onto the back of a spoiled print.",
+        "Response to the message → Before the learner could point to the ink, the classmate was already heading for the rack."
       ],
       "boundary": "Words, actions and surroundings all help. Using one expression successfully does not establish command of the grammar.",
-      "reflection": "On a journey abroad, how might stops and doors opening help you interpret announcements?"
+      "reflection": "Riding through an unfamiliar city, what announcements could you interpret from stop names and the doors opening?"
     },
     "referencesZh": [
       {
@@ -6634,41 +7134,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "周然写过 go、goed 和 went。为什么有了正确的那一个，电话里还是会跑出旧说法？",
     "overall": "Rose has written go, goed and went. Why does the old form still come out on the phone after she gets it right on paper?",
     "moduleZh": {
-      "intro": "交班本后面的草稿",
-      "diagramTitle": "同一件事的几种写法",
+      "intro": "交班本已经誊清，为什么还要留下写错的那张？",
+      "diagramTitle": "从几张草稿看学习者怎样试用过去时",
       "diagramSteps": [
-        "先记下来",
-        "试着套规则",
-        "换到电话里"
+        "收集较早的说法",
+        "比较规则动词",
+        "由错误推测规则",
+        "跟踪例外的学习",
+        "比较任务和时间"
       ],
       "diagramStepNotes": [
-        "早期的草稿用 go 讲过去的事。",
-        "照着 called 写出了非标准的 goed。",
-        "写过正确的 went，仓促回答时又用了 go。"
+        "在讲过去的事情时观察 go 和 call 原来怎样出现。",
+        "从 call 到 called，能看出学习者开始用词尾表示过去。",
+        "非标准写法 goed 提示同一条规则可能被扩大到例外。",
+        "看到 went 的示范后，再找独立写出 went 的例子。",
+        "安静写字和仓促开口时的用法可能并存，留下原话继续看。"
       ],
       "mapping": [
-        "先记下来 → 早期的草稿用 go 讲过去的事。",
-        "换到电话里 → 写过正确的 went，仓促回答时又用了 go。"
+        "推测的依据 → 早期 Guest call 后来写成了 Guest called twice。",
+        "规则的限度 → 艾玛在正式交班本上写的是 He went upstairs。",
+        "情境差异 → 前台安静时写对了 went，早上六点四十二被叫醒却说了 go。"
       ],
       "boundary": "一次口误不代表退步。不同时间、不同任务中的材料能让人看得更清楚。",
       "reflection": "一个同学写作文和即兴回答时，用过去时有什么不同？还需要看什么例子？"
     },
     "module": {
-      "intro": "The draft behind the log",
-      "diagramTitle": "One event, different forms",
+      "intro": "The official log is correct. Why keep the draft with the mistake?",
+      "diagramTitle": "What successive drafts reveal about learning the past tense",
       "diagramSteps": [
-        "An early attempt",
-        "Trying a pattern",
-        "A phone call"
+        "Collect early forms",
+        "Compare a regular verb",
+        "Infer a possible rule from an error",
+        "Follow the exception",
+        "Compare tasks and dates"
       ],
       "diagramStepNotes": [
-        "Go describes a past event.",
-        "Called suggests the nonstandard form goed.",
-        "Even after writing went the speaker uses go in a quick reply."
+        "Look at how go and call first appeared in accounts of past events.",
+        "The move from call to called suggests the learner is marking past time with an ending.",
+        "The nonstandard goed suggests extending that pattern to an exception.",
+        "After a model of went, look for a later independent use of went.",
+        "Prepared writing and hurried speech may show different forms at the same stage. Keep the original words."
       ],
       "mapping": [
-        "An early attempt → Go describes a past event.",
-        "A phone call → Even after writing went the speaker uses go in a quick reply."
+        "Evidence for a hypothesis → An early “Guest call” became “Guest called twice.”",
+        "A limit to the rule → Emma wrote “He went upstairs” in the official log.",
+        "Variation by context → The learner wrote went at a quiet desk but said go when woken at 6:42."
       ],
       "boundary": "A single slip cannot establish regression. Samples across tasks and dates help reveal patterns.",
       "reflection": "How could you compare past-tense use in prepared writing and spontaneous answers?"
@@ -6767,41 +7277,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "注意假说提出，有意识地注意到语言输入中的某个形式，可能是学习它的重要一步。第一次听到的是黄油没买，重听才发现别人说 didn’t buy，自己却写 didn’t bought。发现差异后，还可能在别的动词上用错。"
     ],
     "module": {
-      "intro": "After getting the message",
-      "diagramTitle": "The word before butter",
+      "intro": "After understanding the message on the first play, what was the listener waiting to hear?",
+      "diagramTitle": "Listening for “buy” after “didn’t”",
       "diagramSteps": [
-        "Meaning",
-        "Form",
-        "Another encounter"
+        "Get the message",
+        "Question your own wording",
+        "Focus on form",
+        "Compare more examples",
+        "Watch later use"
       ],
       "diagramStepNotes": [
-        "Butter is still needed.",
-        "The recording has buy after didn’t where the draft has bought.",
-        "The learner catches took and later drove and revises each."
+        "The first listen establishes that butter is missing. The verb form may pass unnoticed.",
+        "The draft with didn’t bought gives the listener a reason to check the recording.",
+        "Listen for the word before butter and hear how didn’t buy differs from the draft.",
+        "With didn’t bring and didn’t find, the learner notices the same use of the base form.",
+        "After saying took or typing drove, can the learner catch the mismatch and restore the base form?"
       ],
       "mapping": [
-        "Meaning → Butter is still needed.",
-        "Another encounter → The learner catches took and later drove and revises each."
+        "Meaning already understood → The listener knew the butter was missing on the first play and replayed the message to check the verb.",
+        "A noticed difference → The learner deleted bought and typed buy.",
+        "Independent repair → A month later the writer corrected the message to didn’t drive without replaying the recording."
       ],
       "boundary": "This episode illustrates noticing and self-correction. It cannot establish that conscious awareness is required for every kind of learning.",
       "reflection": "What small part of a familiar phrase in another language might you compare with your own wording?"
     },
     "moduleZh": {
-      "intro": "听懂消息以后",
-      "diagramTitle": "黄油前面的那个词",
+      "intro": "头一遍就听懂了，后面几遍在听什么？",
+      "diagramTitle": "听懂黄油没买，怎样又听见了 buy",
       "diagramSteps": [
-        "意思",
-        "形式",
-        "再遇见"
+        "先接收意思",
+        "用自己的句子发问",
+        "把注意力移到形式",
+        "找别的例子检验",
+        "留心自己再用时的反应"
       ],
       "diagramStepNotes": [
-        "黄油还缺。",
-        "didn’t 后面听见的是 buy，和草稿里的 bought 不同。",
-        "说到 took、写到 drove 时，能回头改正。"
+        "头一遍就知道黄油还缺，动词的具体形式可能没留下来。",
+        "草稿里出现 didn’t bought，值得回头核对录音。",
+        "重听时专等 butter 前那个词，听出 didn’t buy 和草稿的差别。",
+        "对照 didn’t bring 和 didn’t find，留意这几个动词都用了原形。",
+        "说出 took、写下 drove 之后能否觉察并改回原形？"
       ],
       "mapping": [
-        "意思 → 黄油还缺。",
-        "再遇见 → 说到 took、写到 drove 时，能回头改正。"
+        "意思已经懂了 → 第一次就听懂黄油没买，重放才是为了听清动词。",
+        "差异被注意到 → 备忘里删掉了 bought，换上 buy。",
+        "后来独自修正 → 一个月后改成 didn’t drive，没再去翻那条语音。"
       ],
       "boundary": "一次经历可以展示注意和自我修正，无法证明所有学习都离不开明确的意识。",
       "reflection": "重听一句已经懂的外语时，你会挑哪一小段和自己说的比一比？"
@@ -6915,41 +7435,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Lucy can see her red umbrella behind the glass. When she calls it by another name, the teacher reaches for it.",
     "overallZh": "同一把红伞就在玻璃后面。宁宁换了个叫法，老师这才伸手。",
     "module": {
-      "intro": "One red umbrella, two names",
-      "diagramTitle": "At the window",
+      "intro": "The boy handed in a blue umbrella. How did the same word help recover the red one?",
+      "diagramTitle": "How one umbrella can have different names",
       "diagramSteps": [
-        "At home",
-        "At school",
-        "Another color"
+        "Hold the object fixed",
+        "Compare familiar conventions",
+        "Learn from shared use",
+        "Test the word’s range",
+        "Separate category from individual"
       ],
       "diagramStepNotes": [
-        "Grandma hears sǎn and knows where to look.",
-        "The teacher hears umbrella and reaches for one.",
-        "Blue, red and black can all go by that name."
+        "The red umbrella stays behind the glass while the words and listeners change.",
+        "At home sǎn sends Grandma to the cupboard. At school the same sound may draw a blank.",
+        "A boy says umbrella while handing in a blue one and the teacher accepts it.",
+        "Try the new word for the red one and ask whether it also applies to a black one.",
+        "The shared word identifies a kind of thing. Colour and pointing help choose a particular one."
       ],
       "mapping": [
-        "At home → Grandma hears sǎn and knows where to look.",
-        "Another color → Blue, red and black can all go by that name."
+        "Sound and meaning → Hearing sǎn more loudly, the teacher still reached for the schoolbag.",
+        "Another convention → On hearing umbrella the teacher reached towards both and asked which one.",
+        "Beyond the first example → Dad’s black umbrella could take the same name."
       ],
       "boundary": "Words in different languages may overlap only partly. Some words also imitate sounds.",
       "reflection": "If you invent a nickname for a household object, how might a visitor come to understand it?"
     },
     "moduleZh": {
-      "intro": "一把红伞，两种说法",
-      "diagramTitle": "窗前换了个词",
+      "intro": "男孩交的是蓝伞，怎么学来的词也能拿回红伞？",
+      "diagramTitle": "同一把伞为什么能有不同的名字",
       "diagramSteps": [
-        "在家",
-        "在学校",
-        "换颜色"
+        "固定指的东西",
+        "比较熟悉的约定",
+        "从共同使用中找词",
+        "检验词的范围",
+        "区分类别和个体"
       ],
       "diagramStepNotes": [
-        "说“伞”，奶奶知道去哪儿找。",
-        "说 umbrella，老师转身去拿伞。",
-        "蓝的、红的、黑的都能这样叫。"
+        "红伞一直在玻璃后面，变的是说法和听话的人。",
+        "家里一说“伞”就能让奶奶想到柜子，学校里这声音未必管用。",
+        "男孩交蓝伞时说了 umbrella，老师随即接过来。",
+        "把听来的词用在红伞上，再问黑伞能否也这样叫。",
+        "共享的词先指向一类东西，加上颜色或指点才找准眼前这一把。"
       ],
       "mapping": [
-        "在家 → 说“伞”，奶奶知道去哪儿找。",
-        "换颜色 → 蓝的、红的、黑的都能这样叫。"
+        "声音和意思的联系 → “伞”喊得更响，老师仍伸手来接书包。",
+        "另一种约定 → 听到 umbrella，老师把手伸向两把伞，问要哪一把。",
+        "超出最初样本 → 爸爸的黑伞也可以叫 umbrella。"
       ],
       "boundary": "不同语言的词义范围可能只部分重合。有些词还模仿声音，给人额外提示。",
       "reflection": "给家里常用的东西起个昵称，新来的客人怎样才知道你指什么？"
@@ -7054,41 +7584,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The seat in the front row stays empty. The same concert sounds rather different from out in the corridor.",
     "overallZh": "第一排的座位一直空着。从走廊听这段演出，却是另一回事。",
     "module": {
-      "intro": "Two answers in a hallway",
-      "diagramTitle": "Who hears what?",
+      "intro": "Why didn’t Lily hear either of Sam’s replies?",
+      "diagramTitle": "How a reply first reaches the reader as silence",
       "diagramSteps": [
-        "Lily",
-        "Sam",
-        "A connection"
+        "Choose a starting perspective",
+        "Limit the available information",
+        "Revisit the same moment",
+        "Compare what each knows",
+        "Bring the accounts together"
       ],
       "diagramStepNotes": [
-        "She calls twice and hears nothing back.",
-        "He finds the bow and hears a reply over the headset.",
-        "Seeing Lily’s bare ears, he calls down the hall."
+        "Follow Lily looking for the bow. Readers hear what reaches her position.",
+        "No answer comes from the wings. Both the bow’s location and the response remain hidden.",
+        "Go back thirty seconds and see the hallway through Sam’s eyes and hear his headset.",
+        "Readers now know someone answered on the headset and Lily heard nothing. His mistaken assumption comes into view.",
+        "A shout down the hall and the bow held to the light let the two compare experiences."
       ],
       "mapping": [
-        "Lily → She calls twice and hears nothing back.",
-        "A connection → Seeing Lily’s bare ears, he calls down the hall."
+        "Lily’s earshot → She called twice while the previous piece was nearly over.",
+        "What Sam heard → He pressed the button, gave his location and heard an acknowledgement.",
+        "A change in understanding → Remembering her bare ears, he released the button and called directly to her."
       ],
       "boundary": "The narrator and the character whose perceptions guide us may differ. Other stories tell readers more than any character knows.",
       "reflection": "If you knew where the bow was from the first line, who would you worry about?"
     },
     "moduleZh": {
-      "intro": "走廊里的两次回答",
-      "diagramTitle": "谁听到了什么？",
+      "intro": "小严说回了两遍，为什么林静没听见他的回答？",
+      "diagramTitle": "同一声回答，为什么先读成沉默",
       "diagramSteps": [
-        "林静",
-        "小严",
-        "信息接上"
+        "选定感受的起点",
+        "限制可知信息",
+        "回到同一时刻",
+        "比较两份所知",
+        "让信息重新相遇"
       ],
       "diagramStepNotes": [
-        "喊过两次，没有听到回应。",
-        "琴弓找到了，耳机里也有人回答。",
-        "看见林静没戴耳机，小严改用嗓子喊。"
+        "先跟着林静找琴弓，读者只能听到她所在位置的声音。",
+        "侧台没有传来回答，琴弓的下落和对方做了什么都暂时未知。",
+        "把时间拨回半分钟前，让读者跟着小严看走廊、听耳机。",
+        "读者知道耳机里有人答复，也知道林静没听见，能察觉小严的误会。",
+        "走廊里的呼喊和灯下的琴弓，让两个人终于对上了彼此的经历。"
       ],
       "mapping": [
-        "林静 → 喊过两次，没有听到回应。",
-        "信息接上 → 看见林静没戴耳机，小严改用嗓子喊。"
+        "林静的听觉范围 → 她喊过两次，前一首曲子已经快结束。",
+        "小严的听觉范围 → 按下按钮报了位置，耳机里有人说“收到”。",
+        "误会的转折 → 小严想起她两只耳朵都空着，松开按钮直接喊她。"
       ],
       "boundary": "讲述者和故事中当下提供感受的人可以不同。也有叙述会直接告诉读者更多信息。",
       "reflection": "如果一开头就让你知道琴弓在哪儿，你会替谁着急？"
@@ -7189,41 +7729,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Aunt Helen says the same thing twice. Sophie puts away the mop, and Ellie ends up with a wet paper bag.",
     "overallZh": "姨妈两次说了同一句话。表姐收起拖把，小芮的纸袋却湿了。",
     "module": {
-      "intro": "The same words in the hall",
-      "diagramTitle": "Words and tasks",
+      "intro": "The same remark put the mop away and brought the paper bag down. What did each listener understand?",
+      "diagramTitle": "How the same remark about mopping can mean two things",
       "diagramSteps": [
-        "A mop",
-        "A bag",
-        "Glue"
+        "Identify the statement",
+        "Use the preceding question",
+        "Consider the action in progress",
+        "Compare concerns",
+        "Check the intended request"
       ],
       "diagramStepNotes": [
-        "The cousin asks whether more cleaning is needed.",
-        "The aunt wants the paper kept off the wet tiles.",
-        "When the doorbell rings, a question checks what she wants."
+        "Both remarks report that the hall floor has just been mopped.",
+        "In answer to a question about more mopping, the remark suggests the job is done.",
+        "As a paper bag approaches the tiles, the same words could warn of dampness.",
+        "One person worries about damp paper, the other about mud. A freshly mopped floor can be both clean and wet.",
+        "When a later remark might be asking for help, offer the interpretation for confirmation."
       ],
       "mapping": [
-        "A mop → The cousin asks whether more cleaning is needed.",
-        "Glue → When the doorbell rings, a question checks what she wants."
+        "Question as context → The cousin returned the mop to the balcony after asking.",
+        "A missed warning → The listener let go confidently and a wet ring appeared around the bag.",
+        "Clarification → When the aunt mentioned glue on her hands, the child asked if she wanted the door answered."
       ],
       "boundary": "Words and actions can suggest more than one reasonable interpretation. A direct question helps when a wrong guess would matter.",
       "reflection": "If someone mentions the draft by a window, when might you ask before closing it?"
     },
     "moduleZh": {
-      "intro": "门厅里同一句话",
-      "diagramTitle": "听见话，也看身边的事",
+      "intro": "听见同一句话，表姐收了拖把，孩子放下纸袋。两人各听出了什么？",
+      "diagramTitle": "一句“地刚拖过”怎样传出两种意思",
       "diagramSteps": [
-        "拖把",
-        "纸袋",
-        "胶水"
+        "辨认说出的事",
+        "联系前一句话",
+        "换到眼前的动作",
+        "比较双方想到的后果",
+        "用追问核对意图"
       ],
       "diagramStepNotes": [
-        "表姐问还要不要拖。",
-        "姨妈想劝人换个地方搁。",
-        "门铃响了，这回先问清是不是要去开门。"
+        "两次谈到的都是门厅的地面刚刚拖过。",
+        "有人问是否还要拖，听到已经拖过，就能推想这项活做完了。",
+        "看到纸袋正要落地，说话人可能借同一句话提醒地还湿。",
+        "一个担心湿纸，一个担心泥点，干净和潮湿都能从刚拖过想到。",
+        "接下来的话也可能在请人帮忙，先把猜测说出来让对方确认。"
       ],
       "mapping": [
-        "拖把 → 表姐问还要不要拖。",
-        "胶水 → 门铃响了，这回先问清是不是要去开门。"
+        "由问题定含义 → 表姐问完就把拖把送回阳台。",
+        "提醒落空 → 听者放心地松手，袋底却湿了一圈。",
+        "主动澄清 → 姨妈说手上都是胶水，孩子问是不是要去开门。"
       ],
       "boundary": "话语和动作能给人线索，仍可能有多种合理解释。误会代价高时，最好说清楚或问一句。",
       "reflection": "有人说“窗边风好大”，什么情况下你会先问是否要关窗？"
@@ -7324,40 +7874,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。",
     "module": {
       "intro": "Ninety free minutes",
-      "diagramTitle": "Without the signs",
+      "diagramTitle": "What does free machine time cost in lost opportunities?",
       "diagramSteps": [
-        "Time",
-        "Choice",
-        "Value lost"
+        "Set the time limit",
+        "List feasible combinations",
+        "Identify the choice made",
+        "Find the best alternative",
+        "Value the missed benefit"
       ],
       "diagramStepNotes": [
-        "Any one job fits in ninety minutes. No pair does.",
-        "The joint would come next, in time for Monday’s test.",
-        "The books are here but the real joint must wait until Wednesday."
+        "Maintenance starts in ninety minutes. With the workshop closed at the weekend, this is the last chance before Monday.",
+        "Each job fits on its own. Every pair exceeds the time available.",
+        "With volunteers ready to install the signs, the designer chooses them first.",
+        "Without the signs the designer would cut the joint. The lamp adds nothing further to the comparison.",
+        "The real joint would allow a Monday trial with sample books. The value of that lost opportunity matters."
       ],
       "mapping": [
-        "Time → Any one job fits in ninety minutes. No pair does.",
-        "Value lost → The books are here but the real joint must wait until Wednesday."
+        "Scarce time → The signs needed 65 minutes, the joint 72 and the lamp 80.",
+        "Benefit chosen → On Saturday the older reader used the new signs to find the restroom unaided.",
+        "Opportunity cost → The client packed the books away. A decision possible on Monday now had to wait two days."
       ],
       "boundary": "The value depends on the person and the timing. A delay that loses none of the benefit would change the comparison.",
       "reflection": "With one evening and several invitations, which declined invitation would you use for comparison?"
     },
     "moduleZh": {
       "intro": "免费的九十分钟",
-      "diagramTitle": "如果不做牌子",
+      "diagramTitle": "免费用机器，放弃的机会值在哪里",
       "diagramSteps": [
-        "先看时间",
-        "再看选择",
-        "看放弃的好处"
+        "划定可用时间",
+        "列出可行组合",
+        "确定实际选择",
+        "找最好的替代",
+        "辨认放弃的好处"
       ],
       "diagramStepNotes": [
-        "九十分钟，一次只能完成三件中的一件。",
-        "不做牌子，设计者会做接头，赶在周一试架。",
-        "样书带来了，接头却得等到周三才能试。"
+        "九十分钟后停机，周末不开，赶在周一前只有这次机会。",
+        "三份图单做都够时间，任何两件相加都超时。",
+        "眼下能赶上志愿者一起安装，设计者选择先做指路牌。",
+        "假如不做牌子，设计者会选接头，所以不用再把灯的价值加上。",
+        "有了真接头，周一就能拿样书试架。失去这次测试的价值才要计入比较。"
       ],
       "mapping": [
-        "先看时间 → 九十分钟，一次只能完成三件中的一件。",
-        "看放弃的好处 → 样书带来了，接头却得等到周三才能试。"
+        "资源稀缺 → 指路牌六十五分钟，接头七十二分钟，床头灯八十分钟。",
+        "选择的收益 → 周六老读者摸着新牌自己找到了洗手间。",
+        "机会成本 → 客户收回样书，原本能在周一敲定的接头要再等两天。"
       ],
       "boundary": "机会成本因人和时机而异。如果推迟测试没损失任何好处，这部分价值也会不同。",
       "reflection": "一晚只能去一个地方。你推掉的几项安排中，哪一项值得拿来比较？"
@@ -7436,21 +7996,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Marginal analysis compares what changes with one extra step. For the first €100 order, subtract €55 for supplies, €20 for labor and €20 in forgone net brownie earnings. That's €5 ahead. The second order displaces nothing but adds €30 for rush delivery, leaving the restaurant €5 behind."
     ],
     "module": {
-      "intro": "Ten more lunches",
-      "diagramTitle": "Two offers of €100",
+      "intro": "Another ten lunches. Why does the first calculation no longer fit?",
+      "diagramTitle": "How the same €100 can mean €5 more or €5 less",
       "diagramSteps": [
-        "Before noon",
-        "After noon",
-        "Compare"
+        "Reset the comparison",
+        "Count the common changes",
+        "What would the first replace?",
+        "What does the second add?",
+        "Exclude unchanged costs"
       ],
       "diagramStepNotes": [
-        "Lunches leave €25 against €20 for brownies in the same oven slot.",
-        "The oven would be empty. Delivery adds €30.",
-        "The second batch costs €105 against €100 in revenue."
+        "For each new order, ask what would happen now if the restaurant declined it.",
+        "From €100 subtract €55 for food and boxes and €20 for extra labour. That leaves €25 so far.",
+        "Brownies in that slot would net €20. Choosing lunches adds only €5.",
+        "The oven would be idle, but express delivery adds €30. Take that from €25 and the change is minus €5.",
+        "The same rent is due either way, so it leaves the comparison unchanged."
       ],
       "mapping": [
-        "Before noon → Lunches leave €25 against €20 for brownies in the same oven slot.",
-        "Compare → The second batch costs €105 against €100 in revenue."
+        "Limited capacity → Only one more tray fits before noon.",
+        "Changed baseline → The brownie order was already declined when the second caller rang. Its €20 cannot be deducted twice.",
+        "Changing the terms → The worker suggested tomorrow, when a produce delivery was due anyway."
       ],
       "boundary": "Today’s rent is unchanged. Any extra space costs caused by a new order would count.",
       "reflection": "If the second caller could wait for normal delivery and nothing else changed, how would the comparison turn out?"
@@ -7495,21 +8060,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "边际分析只比较再做这一步会改变什么。第一单收入一百欧，减去食材和餐盒五十五、人工二十、放弃的布朗尼净收益二十，比不接多五欧。第二单多了三十欧快送费，不挤掉别的单，接了反而少五欧。"
     ],
     "moduleZh": {
-      "intro": "再来十份",
-      "diagramTitle": "两次一百欧的差别",
+      "intro": "又来十份午饭，为什么不能照着第一单算？",
+      "diagramTitle": "同样一百欧，为什么多五欧会变成少五欧",
       "diagramSteps": [
-        "午前",
-        "午后",
-        "比较"
+        "重新划定比较对象",
+        "先算共同变化",
+        "查第一单挤掉什么",
+        "查第二单新增什么",
+        "排除不变的项目"
       ],
       "diagramStepNotes": [
-        "烤箱只能二选一，午饭净留二十五，布朗尼净留二十。",
-        "烤箱空着，补货却得额外付三十。",
-        "第二单共花一百零五，比收入多五欧。"
+        "每接一单，都要同此刻不接单会发生的事相比。",
+        "收入一百欧，食材和餐盒五十五欧，额外人工二十欧，先剩二十五欧。",
+        "同一时段还能烤净留二十欧的布朗尼，改做午饭只多留五欧。",
+        "烤箱本会空着，却要额外花三十欧快送，二十五减三十是负五。",
+        "接不接第二单都要付相同房租，它不会改变这次比较。"
       ],
       "mapping": [
-        "午前 → 烤箱只能二选一，午饭净留二十五，布朗尼净留二十。",
-        "比较 → 第二单共花一百零五，比收入多五欧。"
+        "时段有限 → 中午前烤箱只够再烤一盘东西。",
+        "基准改变 → 第二通电话打来，隔壁那单已经回绝，不能再扣一回二十欧。",
+        "改变条件 → 店员改问能否明天取，明早送菜车本来就来。"
       ],
       "boundary": "今天的房租不会因接单改变。若新订单会带来额外场地费，也该计入。",
       "reflection": "假如第二单可以等到正常送货，其他条件不变，结果会怎样？"
@@ -7603,42 +8173,52 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。",
     "module": {
       "intro": "The yard is free. What about upstairs?",
-      "diagramTitle": "Two sets of accounts",
+      "diagramTitle": "Where did the cost of the rent-free yard go?",
       "diagramSteps": [
-        "Classes",
-        "Upstairs",
-        "Fridays"
+        "Start with the transaction",
+        "Identify an affected outsider",
+        "Trace the effect",
+        "Ask who pays",
+        "Observe a change of venue"
       ],
       "diagramStepNotes": [
-        "Free space allows lower fees and full classes.",
-        "Headphones remove the music but leave the stamping. Three booth rentals cost €36.",
-        "Indoor classes cost rent and the interpreter can work at home."
+        "The teacher saves rent, students pay lower fees and classes fill quickly.",
+        "An interpreter upstairs needs to hear calls clearly and takes no part in the lessons.",
+        "Headphones remove the music while vibrations from stamping can still disturb calls.",
+        "The resident rents a quiet booth at personal expense. That cost is missing from the dance class accounts.",
+        "Friday moves indoors, rent and fees change and the interpreter can work at home."
       ],
       "mapping": [
-        "Classes → Free space allows lower fees and full classes.",
-        "Fridays → Indoor classes cost rent and the interpreter can work at home."
+        "Benefits to both parties → Fees fell from €12 to €6 and the teacher added a Friday class.",
+        "Third-party expense → The shared office charged €12 on three occasions, a total of €36.",
+        "Effects of adjustment → At €9 two students asked about switching days. Upstairs the calls were completed at home."
       ],
-      "boundary": "The receipts don't measure all harms. The price change may affect enrollment and other days still bring footfalls.",
+      "boundary": "The receipt doesn’t measure all harms. Two people want to change classes after the price rises. Footsteps continue on other days.",
       "reflection": "When a shop stays open later, who besides the owner and customers might pay a cost?"
     },
     "moduleZh": {
       "intro": "院子免租，楼上的人呢？",
-      "diagramTitle": "两份账",
+      "diagramTitle": "院子免租，哪笔成本落到了课外",
       "diagramSteps": [
-        "开课",
-        "楼上",
-        "周五"
+        "先看交易双方",
+        "找到受影响的旁人",
+        "辨认影响途径",
+        "查找谁在承担",
+        "换地点再观察"
       ],
       "diagramStepNotes": [
-        "院子免租，收费降低，报名的人多了。",
-        "音乐停了，脚步声还在。住户三次租工位，付了三十六欧。",
-        "课搬进室内，老师付房租，住户能在家接电话。"
+        "老师少付房租，学员少交学费，课程很快报满。",
+        "楼上的口译员没参加课程，工作却需要听清电话。",
+        "耳机隔开了音乐，跺脚传来的震动仍会干扰通话。",
+        "住户自费租隔音间，这部分成本没进舞蹈课双方的账。",
+        "周五课改到室内，老师重新付租，学员付费改变，住户能在家工作。"
       ],
       "mapping": [
-        "开课 → 院子免租，收费降低，报名的人多了。",
-        "周五 → 课搬进室内，老师付房租，住户能在家接电话。"
+        "受益的双方 → 学费从十二欧降到六欧，老师又加开周五班。",
+        "第三方的支出 → 收据来自共享办公室，三次各十二欧，合计三十六欧。",
+        "调整的影响 → 周五涨到九欧，有两人想换班，楼上的电话在家接完了。"
       ],
-      "boundary": "收据不能衡量所有人的损失。涨价会影响报名，其他日期仍有脚步声。",
+      "boundary": "这一张收据不能衡量所有人的损失。涨价后有两人想换班，其他日子仍有脚步声。",
       "reflection": "一家店延长营业，除店主和顾客以外，还有谁可能付出代价？"
     },
     "references": [
@@ -7736,40 +8316,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "校门口来了五个穿黄背心的家长，路还是封不了。两个说“差一个再叫我”的人，究竟该等谁先答应？",
     "module": {
       "intro": "Six names and six ticks",
-      "diagramTitle": "Twenty minutes outside school",
+      "diagramTitle": "Why two offers to be sixth can still leave a gap",
       "diagramSteps": [
-        "Shared benefit",
-        "Hesitation",
-        "Commitment"
+        "Find the threshold and shared benefit",
+        "Distinguish motives for waiting",
+        "Trace the interaction",
+        "Show firm commitments early",
+        "See which concern eases"
       ],
       "diagramStepNotes": [
-        "Even families off duty can use the closed street.",
-        "Two people would each be the sixth. The fifth confirms too late.",
-        "Seeing five firm names helps the sixth arrange a shift swap in time."
+        "Six volunteers are needed for a closure. Families who do not volunteer can use the street too.",
+        "One person would rather save time. Another fears swapping shifts for a turnout that falls short.",
+        "If both wait until only one spot remains, others see too few commitments.",
+        "Separate names from firm confirmations and set a deadline that allows a shift swap.",
+        "Five firm names reassure the parent worried about a wasted swap. The incentive to leave work to others may remain."
       ],
       "mapping": [
-        "Shared benefit → Even families off duty can use the closed street.",
-        "Commitment → Seeing five firm names helps the sixth arrange a shift swap in time."
+        "Below threshold → Five adults were present and the barriers stayed against the wall.",
+        "Conditional cooperation → At 7:30 the fifth tick went up. The mother called to say she’d swapped shifts.",
+        "Shared benefit → The father who hadn’t volunteered walked through the closed stretch with his daughter."
       ],
       "boundary": "A board cannot create available volunteers or remove every incentive to let others do the work.",
       "reflection": "When organizing a building cleanup, how could you distinguish a shortage of time from hesitation to be first?"
     },
     "moduleZh": {
       "intro": "六个名字，六个钩",
-      "diagramTitle": "校门口的二十分钟",
+      "diagramTitle": "为什么两个人都愿当第六名，还会缺人",
       "diagramSteps": [
-        "共同好处",
-        "迟疑",
-        "确认"
+        "看共同收益和门槛",
+        "辨认两种等待",
+        "看等待怎样相互影响",
+        "让承诺及时可见",
+        "观察哪种顾虑缓解了"
       ],
       "diagramStepNotes": [
-        "没值班的家庭也可以走无车路段。",
-        "两个人都只肯当第六名，第五名确定时已太迟。",
-        "知道已有五人答应，最后一人赶在前一天换好班。"
+        "六人到岗才能封路，没站岗的家庭也可以通行。",
+        "有人想省下自己的时间，也有人怕提前换班仍凑不够人。",
+        "两个人都等到只差一人，其他人就看不到足够的承诺。",
+        "区分报名和确定出席，把截止时间定在还来得及换班的时候。",
+        "已有五人确定，担心白换班的人就能决定。等别人出力的动机仍可能存在。"
       ],
       "mapping": [
-        "共同好处 → 没值班的家庭也可以走无车路段。",
-        "确认 → 知道已有五人答应，最后一人赶在前一天换好班。"
+        "门槛未达 → 五个大人到了，路障却仍靠在墙边。",
+        "有条件的合作 → 七点半，第五个钩出现，妈妈来电说已换好班。",
+        "共享收益 → 没站岗的爸爸也牵着女儿走过了封闭路段。"
       ],
       "boundary": "公开确认无法增加有空的人数，也不会消除所有等别人出力的动机。",
       "reflection": "组织一次楼道大扫除，怎样分辨没人有空和大家都在等别人先报名？"
@@ -7869,41 +8459,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "It is still well before five, but the festival programmes are stuck outside the square. Nora has a permit, and the manager has a reason to keep the barrier down.",
     "overallZh": "还不到下午五点，节目单却被拦在广场外。林素手里有证，管广场的人也有不抬栏杆的理由。",
     "module": {
-      "intro": "Two questions on one pass",
-      "diagramTitle": "Who can change what?",
+      "intro": "If the pass is good for forty more minutes, must the east gate let the van through?",
+      "diagramTitle": "Who sets the deadline, picks the gate and settles a dispute?",
       "diagramSteps": [
-        "Council",
-        "Square management",
-        "Independent review"
+        "Identify the rule maker",
+        "Locate discretion in practice",
+        "Separate the decisions",
+        "Check the limits independently",
+        "Preserve the division of roles"
       ],
       "diagramStepNotes": [
-        "Sets the cutoff at five.",
-        "Chooses a safe entrance based on crowding.",
-        "Hears both sides and reverses the early ban under the rules."
+        "In this town the council sets delivery hours and authorises changes of entrance when queues form.",
+        "The square’s managers assess the crowd to decide which entrance can take a vehicle.",
+        "Closing the east gate for now differs from ending all deliveries early.",
+        "The independent appeals desk hears both sides and reverses the order that exceeds the manager’s authority.",
+        "Once the early ban is lifted, the managers still choose the gate."
       ],
       "mapping": [
-        "Council → Sets the cutoff at five.",
-        "Independent review → Hears both sides and reverses the early ban under the rules."
+        "Basis in the rule → The pass said five. At the east gate the phone showed 4:20.",
+        "Scope of review → The reviewer cancelled the early cutoff without granting entry through the east gate.",
+        "Discretion in practice → The manager contacted the west gate and a lane opened once the crowd passed."
       ],
       "boundary": "This is a simplified fictional example. Real institutions differ in how they distribute powers and handle emergencies.",
       "reflection": "In this town, who should consider a permanent change to the cutoff for every festival?"
     },
     "moduleZh": {
-      "intro": "同一张通行证上的两件事",
-      "diagramTitle": "谁能改变什么？",
+      "intro": "通行证还能用四十分钟，就一定能从东门进吗？",
+      "diagramTitle": "谁定截止时间，谁选入口，谁裁决争议",
       "diagramSteps": [
-        "市议会",
-        "广场管理处",
-        "独立复核处"
+        "找制定规则的机构",
+        "看执行者的裁量",
+        "把争议拆开",
+        "独立审查权限",
+        "保留原来的分工"
       ],
       "diagramStepNotes": [
-        "规定送货到五点。",
-        "按现场情况选择能安全进车的门。",
-        "听取双方意见，依权限划分撤销提前停送的决定。"
+        "在这个小镇，市议会规定送货时限，也写明排队时可以改入口。",
+        "广场管理处根据现场人流判断哪个入口适合进车。",
+        "东门此刻不能进，与全场提前停送是两项不同的决定。",
+        "复核处听取双方意见，对照授权撤销超出权限的禁令。",
+        "提前停送的禁令撤了，现场仍由管理处选择入口。"
       ],
       "mapping": [
-        "市议会 → 规定送货到五点。",
-        "独立复核处 → 听取双方意见，依权限划分撤销提前停送的决定。"
+        "规则的依据 → 通行证印着五点，在东口出示时才四点二十。",
+        "复核的范围 → 值班员撤销提前停送，却没有答应货车从东门进。",
+        "执行仍有选择 → 老顾联系西门，等人群过去后才隔出车道。"
       ],
       "boundary": "这是简化的虚构情境。实际制度中的分权、复核和应急权限因地而异。",
       "reflection": "假如想把所有音乐节的送货时限永久提前，按故事里的分工该找谁？"
@@ -7998,41 +8598,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Every Wednesday, June pushes Mrs. Ward two extra streets to get to the car. The street is clean, and everyone has moved their car. The town still has her five-minute question to answer.",
     "overallZh": "每逢周三，小梅得推周姨多走两条街去坐车。街扫得干净，车也都挪了。镇上为什么还得回答她那句“能不能停五分钟”？",
     "module": {
-      "intro": "The street is already clean",
-      "diagramTitle": "A sign and five minutes",
+      "intro": "The street is already clean. Why does the neighbor still question the town’s right to make him move his car?",
+      "diagramTitle": "Does compliance mean people accept the authority?",
       "diagramSteps": [
-        "Compliance",
-        "Challenge",
-        "Trial"
+        "Observe compliance",
+        "Identify results",
+        "Compare burdens",
+        "Examine reasons and procedures",
+        "Keep two questions open"
       ],
       "diagramStepNotes": [
-        "The neighbor moves his car while questioning the rule.",
-        "Nora explains the pickup problem. The town explains traffic at the corner.",
-        "The notice gives reasons, an application route and an appeal. The early hour remains unpopular."
+        "Ask why the neighbour moved his car to distinguish fear of a penalty from acceptance of authority.",
+        "A clean street shows part of the job was done. Who still bears the inconvenience?",
+        "The same parking restriction can weigh more heavily on someone in a wheelchair with a fixed appointment.",
+        "Can officials explain the timing? Can residents object, apply for exceptions and request review?",
+        "Ask both whether people recognise the authority and what could justify its exercise."
       ],
       "mapping": [
-        "Compliance → The neighbor moves his car while questioning the rule.",
-        "Trial → The notice gives reasons, an application route and an appeal. The early hour remains unpopular."
+        "Motive for compliance → The neighbour moved his car for fear of towing.",
+        "Reasons put to the test → Nora proposed a later sweep outside her home. An official used the map to explain traffic at the corner.",
+        "A lingering objection → The neighbour said he knew the corner but still thought six was too early."
       ],
       "boundary": "An explanation and one exception cannot establish legitimacy by themselves. Authority, rights and the distribution of burdens still matter.",
       "reflection": "Could you disagree with a particular decision and still accept the decision maker’s right to make it?"
     },
     "moduleZh": {
-      "intro": "街扫完了，为什么还不能停？",
-      "diagramTitle": "一块牌子和五分钟",
+      "intro": "街已经扫干净了，邻居为什么还在问镇上凭什么让他挪车？",
+      "diagramTitle": "人们照做了，权力就得到认可了吗",
       "diagramSteps": [
-        "服从",
-        "质询",
-        "试行"
+        "观察服从",
+        "辨别成效",
+        "听取不同负担",
+        "检查理由和程序",
+        "保留两层追问"
       ],
       "diagramStepNotes": [
-        "邻居挪了车，也对规定有意见。",
-        "周姨说明照护接送的困难，负责人说明转角的车流。",
-        "通知写明理由、申请和复核办法，仍有人嫌太早。"
+        "先看邻居是否挪车，再听他为何照做，分清害怕处罚与认可权力。",
+        "街道已经扫干净，可以说明部分工作做成了，还有谁承担不便？",
+        "相同的停车限制，对必须定时出门、坐轮椅的人影响可能更大。",
+        "看负责人能否说明时段安排，居民能否提出异议、申请和复核。",
+        "人们是否承认这项权力，与它有哪些正当理由，都还值得单独判断。"
       ],
       "mapping": [
-        "服从 → 邻居挪了车，也对规定有意见。",
-        "试行 → 通知写明理由、申请和复核办法，仍有人嫌太早。"
+        "服从的动机 → 邻居说挪车是怕车被拖走。",
+        "对理由的检验 → 周姨提出晚扫家门口，负责人用路线图说明转角车流。",
+        "仍有异议 → 邻居说他知道那个弯，仍觉得六点太早。"
       ],
       "boundary": "说明理由与允许一次例外，不能独自证明规则正当。还要看权力来源、权利和负担的分配。",
       "reflection": "有人不同意某项决定的内容，还可能承认作决定的人有权这样做吗？"
@@ -8146,40 +8756,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "梅若答应大家按同一张表选人。听出熟人的声音后，她发现自己多了一条只对他有利的标准。",
     "module": {
       "intro": "Why did a four-point gap feel smaller as soon as she wrote something down?",
-      "diagramTitle": "When did the sixth criterion appear?",
+      "diagramTitle": "Why did a four-point gap prompt a sixth criterion?",
       "diagramSteps": [
-        "The promise",
-        "The uncomfortable gap",
-        "Reverse the scores"
+        "Identify the commitment",
+        "Locate the conflict",
+        "Notice a comforting explanation",
+        "Reverse the scores in thought",
+        "Change the process and reflect"
       ],
       "diagramStepNotes": [
-        "Use the same five criteria even if you recognize a singer.",
-        "Only after her student fell four points short did she add familiarity with her cues. She even hoped the other singer would slip up.",
-        "Would she still want an extra criterion if her student had the higher score?"
+        "The conductor values fairness and promised the same five criteria even for a familiar voice.",
+        "Her pupil scored lower, yet she wants him to get the only second audition.",
+        "Adding the advantage of knowing her cues makes the preferred choice feel easier to defend.",
+        "Would she still want the extra criterion if her pupil had the higher score?",
+        "Remove the extra criterion, arrange the same passage with another judge and reconsider the fairness of adding a slot."
       ],
       "mapping": [
-        "The promise → Use the same five criteria even if you recognize a singer.",
-        "Reverse the scores → Would she still want an extra criterion if her student had the higher score?"
+        "Conflict between promise and action → The bold line promised the same five criteria for everyone. The score sheet gained another.",
+        "Seeking support → She hoped the other singer would miss just one note to vindicate her choice.",
+        "A change in conduct → She gave up twenty minutes of practice and handed the scoring to another conductor."
       ],
       "boundary": "Knowing a conductor’s cues might well save time. Here we can hear her thoughts. A single explanation rarely tells us someone else’s motives.",
       "reflection": "Was making room for the second audition itself a favour? Would she have given up twenty minutes for a stranger?"
     },
     "moduleZh": {
       "intro": "那四分的差距，为什么写下一句话就顺眼多了？",
-      "diagramTitle": "第六项是什么时候冒出来的",
+      "diagramTitle": "面对四分的差距，指挥为什么想添第六项",
       "diagramSteps": [
-        "事先的承诺",
-        "心里的疙瘩",
-        "换个位置想"
+        "找出在意的承诺",
+        "看冲突怎么出现",
+        "留意减轻不适的解释",
+        "反过来检验理由",
+        "改变做法再判断"
       ],
       "diagramStepNotes": [
-        "认出谁都按同样五项来选。",
-        "学生落后四分，她才补上“熟悉我的手势”，还盼着另一位唱错。",
-        "假如学生拿了高分，她还会想加这一项吗？"
+        "指挥想公正选人，答应认出演唱者也按同样五项评分。",
+        "熟悉的学生分数较低，她却已经想把唯一的复试机会给他。",
+        "补上熟悉手势的好处，偏爱的选择似乎更说得过去。",
+        "假设学生分数领先，再问自己是否仍会坚持添这一项。",
+        "撤掉临时标准，安排同段复试和另一个评委，同时检视多给的机会是否公平。"
       ],
       "mapping": [
-        "事先的承诺 → 认出谁都按同样五项来选。",
-        "换个位置想 → 假如学生拿了高分，她还会想加这一项吗？"
+        "想法与行动冲突 → 招募邮件承诺人人都按相同的五项评分，评分表上却多了一项。",
+        "寻找支持 → 指挥盼着二十三号哪怕唱错一个音，好证明自己没选错。",
+        "调整行为 → 她腾出自己的二十分钟，复试打分的笔交给隔壁团的指挥。"
       ],
       "boundary": "熟悉指挥手势也许真能节省时间。这里能听见她的心里话，平常很难只凭一句解释判断别人的动机。",
       "reflection": "临时多给学生一次复试，算不算偏心？如果十七号是一位陌生人，你觉得她会腾出那二十分钟吗？"
@@ -8255,21 +8875,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Operant conditioning concerns how the consequences of an action affect how often it happens later. Putting the gear away and plugging in batteries on time earned access to the studio light. More on-time shifts are consistent with positive reinforcement."
     ],
     "module": {
-      "intro": "Remembering the batteries",
-      "diagramTitle": "A moon and a closing sheet",
+      "intro": "The reminder stayed the same. Why were the batteries plugged in on time more often?",
+      "diagramTitle": "Did ten minutes with the blue light change the closing routine?",
       "diagramSteps": [
-        "Before",
-        "New arrangement",
-        "After"
+        "Choose an observable action",
+        "Establish a baseline",
+        "Specify the consequence",
+        "Compare later frequency",
+        "Interpret reinforcement cautiously"
       ],
       "diagramStepNotes": [
-        "The batteries were plugged in on time on three of eight shifts.",
-        "Finishing everything by 9:50 earns ten minutes with the light.",
-        "Seven of the next eight shifts show batteries in on time."
+        "On each shift check whether every used battery is plugged in by 9:50.",
+        "Use eight evening shifts before the new arrangement for comparison.",
+        "Plugging in the batteries and putting everything away on time earns ten minutes with the blue light.",
+        "Across another eight shifts, on-time charging rose from three occasions to seven.",
+        "If adding the lighting session made the behaviour more frequent, it functioned as positive reinforcement."
       ],
       "mapping": [
-        "Before → The batteries were plugged in on time on three of eight shifts.",
-        "After → Seven of the next eight shifts show batteries in on time."
+        "An existing reminder → The writer of the reminder had once left two used batteries at the bottom of the cart.",
+        "A contingent outcome → A jammed stand delayed the last battery by two minutes. The light stayed off.",
+        "A change in the routine → Later, as the camera came off the cart, a hand reached for the first battery."
       ],
       "boundary": "A reward counts as reinforcement if it increases the behavior. These numbers alone cannot rule out practice or a lighter workload.",
       "reflection": "How could you tell whether praise changed what somebody did the next time?"
@@ -8310,21 +8935,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "操作性条件作用关注一个行为之后的结果怎样改变这个行为往后出现的频率。按时收好器材、插上电池，随后得到试灯机会。后来按时插电池的次数多了，符合正强化可能起作用的情形。"
     ],
     "moduleZh": {
-      "intro": "为什么这回记得了？",
-      "diagramTitle": "月亮和收工单",
+      "intro": "提醒纸没换，按时插好电池的次数怎么多了？",
+      "diagramTitle": "蓝灯的十分钟有没有改变收工习惯",
       "diagramSteps": [
-        "以前",
-        "新约定",
-        "以后"
+        "选一个能记录的行为",
+        "先看原来的频率",
+        "明确行为之后的结果",
+        "比较后来的频率",
+        "谨慎解释强化"
       ],
       "diagramStepNotes": [
-        "八班有三次按时插好用过的电池。",
-        "九点五十前收好器材、插上电池，就能用十分钟蓝灯。",
-        "接下来八班有七次按时插好。"
+        "每班看用过的电池是否都在九点五十前插好。",
+        "用规则改变前八个晚班的记录作比较。",
+        "按时插好电池并收齐器材，就能多得到十分钟试蓝灯的机会。",
+        "接下来同样八个晚班，按时插好电池从三回增加到七回。",
+        "如果新增的试灯机会使该行为以后更常出现，就起了正强化作用。"
       ],
       "mapping": [
-        "以前 → 八班有三次按时插好用过的电池。",
-        "以后 → 接下来八班有七次按时插好。"
+        "提醒原本就有 → 写提醒纸的人自己也曾把两块用过的电池留在车底。",
+        "后果有条件 → 那晚背景架卡住了，电池晚插了两分钟，蓝灯没亮。",
+        "行为改变的细节 → 后来卸下相机，手就摸到了第一块电池。"
       ],
       "boundary": "奖励是否起到强化作用要看后来行为的变化。两组数字不能排除熟练程度、当晚工作量等其他因素。",
       "reflection": "一个人得了夸奖，怎样才知道夸奖有没有改变他下回的做法？"
@@ -8390,20 +9020,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who is slow?",
-      "diagramTitle": "Change the person or the books",
+      "diagramTitle": "Can the same long queue tell us who is slow?",
       "diagramSteps": [
-        "First impression",
-        "Other books",
-        "Other clerk"
+        "Identify the first attribution",
+        "Change the task for one person",
+        "Give the old task to another person",
+        "Examine work allocation",
+        "Narrow the judgement"
       ],
       "diagramStepNotes": [
-        "The line keeps forming at Nina's counter.",
-        "Nina flies through six newer copies.",
-        "Max has to enter a worn code by hand."
+        "A queue at the same counter day after day makes it tempting to blame the clerk’s speed.",
+        "Check whether the same clerk stays slow with newer editions before generalising across situations.",
+        "Ask a fast clerk to process worn codes and see whether the difficulty recurs.",
+        "The sign funnels old editions and missing barcodes to one desk. Typing numbers and waiting for labels take time.",
+        "Separate scanning conditions from experience with refunds and target help where there is evidence of a need."
       ],
       "mapping": [
-        "First impression → The line keeps forming at Nina's counter.",
-        "Other clerk → Max has to enter a worn code by hand."
+        "A leap from observation to trait → The queue reached the engineering shelves and the supervisor wrote “slow” beside Nina’s name.",
+        "Contrasting evidence → Nina scanned six newer books in moments. Max had to type an old book’s number digit by digit.",
+        "Changing the situation → The new sign sent students to either free counter. Badly worn codes still needed manual entry at both."
       ],
       "boundary": "Switching counters reveals a difference in tasks. It can't establish identical skills. Refund experience needs its own evidence.",
       "reflection": "What assignments would you compare before deciding a colleague was slow at organizing records?"
@@ -8445,20 +9080,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "慢的是谁？",
-      "diagramTitle": "换个人，换批书",
+      "diagramTitle": "排队总在同一边，能说明谁手慢吗",
       "diagramSteps": [
-        "第一眼",
-        "换书",
-        "换人"
+        "辨认最初归因",
+        "让同一个人换任务",
+        "让另一人接原任务",
+        "找出任务分配的影响",
+        "修正判断的范围"
       ],
       "diagramStepNotes": [
-        "长队总在同一个人面前。",
-        "佳宁接手新版书，很快就扫完六本。",
-        "磨损的条码让阿莫也得手动输入。"
+        "看到同一柜台反复排长队，容易把速度归到那位店员身上。",
+        "看她处理新版教材时是否仍然慢，检查个人判断能否跨场景成立。",
+        "请快手处理磨损条码，观察同样的困难会不会重现。",
+        "指示牌把旧版和无条码的书集中到一处，手敲号码、等标签都要时间。",
+        "把扫码处境和旧版退款经验分开，只针对有依据的难处安排帮助。"
       ],
       "mapping": [
-        "第一眼 → 长队总在同一个人面前。",
-        "换人 → 磨损的条码让阿莫也得手动输入。"
+        "从现象跳到特点 → 看到队伍一直排到工程学书架，主管在佳宁名字旁写了“慢”。",
+        "对照证据 → 佳宁很快扫完六本新版书，阿莫却得对着旧书逐位敲号。",
+        "改变处境 → 新牌子让学生哪边空去哪边，磨损严重的书两边都要手输。"
       ],
       "boundary": "换岗提供了任务差异的线索，无法证明个人技能完全一样。退款经验要另外看。",
       "reflection": "同事每次整理资料都慢些，判断她的能力前你想看看哪两份工作？"
@@ -8548,40 +9188,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "小满来修爷爷的收音机，等着开门的人却都来找她要钥匙。",
     "module": {
       "intro": "How did this become a job?",
-      "diagramTitle": "From favor to rota",
+      "diagramTitle": "How a favor becomes a job",
       "diagramSteps": [
-        "Once",
-        "Expected",
-        "Change"
+        "A convenient start",
+        "Repeated requests",
+        "Public recognition",
+        "A real obligation",
+        "Changing the routine"
       ],
       "diagramStepNotes": [
-        "An early arrival picks up the key.",
-        "Messages, door notice and reception all point to Nell.",
-        "The door and the desk use the same rota. People know whom to ask."
+        "Nell arrives early, so picking up the key on her way in is easy.",
+        "Repeated questions about opening time make Nell the person everyone turns to.",
+        "A name on a door tells even strangers whom to wait for.",
+        "Once others plan around her, she has to make time for the job.",
+        "A rota takes effect when people use it where they ask for help and collect the key."
       ],
       "mapping": [
-        "Once → An early arrival picks up the key.",
-        "Change → The door and the desk use the same rota. People know whom to ask."
+        "An accepted role → The man with the fan reads the notice and asks for Nell",
+        "A cost to the helper → The last radio repair ticket goes while she sets out chairs",
+        "A habit that persists → Anne lists three helpers in her notebook, yet reception still saves the key for Nell"
       ],
       "boundary": "Shared practices can change who is responsible. The lock still needs a key and the repairer still has limited time.",
       "reflection": "If everyone expects the same student to take notes, what practices keep that expectation in place?"
     },
     "moduleZh": {
       "intro": "怎么就成了开门的人？",
-      "diagramTitle": "从捎钥匙到排班",
+      "diagramTitle": "一次帮忙怎样变成固定职责",
       "diagramSteps": [
-        "顺手",
-        "默认",
-        "改动"
+        "顺手帮忙",
+        "反复托付",
+        "写成惯例",
+        "形成约束",
+        "改变做法"
       ],
       "diagramStepNotes": [
-        "来得早，帮忙取一次钥匙。",
-        "群里问她，门上找她，传达室给她留钥匙。",
-        "门上和传达室用同一张轮值表，大家才知道这回找谁。"
+        "起初小满到得早，顺路取钥匙只是一件方便的事。",
+        "大家反复问她几点开门，渐渐把她当成该找的人。",
+        "名字贴出来，陌生人也知道该等谁。",
+        "旁人按惯例安排行动，当事人就得为这份期待腾出时间。",
+        "把轮值表送到大家实际找人和取钥匙的地方，新分工才运转起来。"
       ],
       "mapping": [
-        "顺手 → 来得早，帮忙取一次钥匙。",
-        "改动 → 门上和传达室用同一张轮值表，大家才知道这回找谁。"
+        "角色被认可 → 抱电扇的大叔照着门上的名字找小满",
+        "职责的代价 → 摆好椅子，最后一个维修号已发完",
+        "惯例有惯性 → 安姨本上已有三个人，传达室还照旧给小满留钥匙"
       ],
       "boundary": "共同做法能改变谁负责开门。门锁仍要用钥匙，能修的收音机仍然有限。",
       "reflection": "大家都以为同一个同学该负责记笔记，哪些做法在维持这个分工？"
@@ -8685,40 +9335,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "在花市待久了，许岚一眼就知道哪桶该先搬。到婚礼花店，司机一催，她的手还是照旧伸出去。",
     "module": {
       "intro": "A hand quicker than a tag",
-      "diagramTitle": "Two buckets of white peonies",
+      "diagramTitle": "How a flower stall trains the eye and the hand",
       "diagramSteps": [
-        "At the market",
-        "At the van",
-        "At the counter"
+        "What matters at the stall",
+        "Daily practice",
+        "A habit travels",
+        "A different deadline",
+        "Using the skill afresh"
       ],
       "diagramStepNotes": [
-        "Open blooms come forward to sell that day.",
-        "Her hand still goes for open blooms despite the order for buds.",
-        "A table needed at noon calls for the old skill again."
+        "Open flowers may shed petals soon, so they need to sell first.",
+        "Judging a flower head and reaching for a bucket become one familiar move.",
+        "The sight of open blooms can prompt that move even after instructions change.",
+        "What counts now is how the flowers will look on the table. The first delivery may need time to open.",
+        "Ask when the meal starts, then judge which flowers will be ready."
       ],
       "mapping": [
-        "At the market → Open blooms come forward to sell that day.",
-        "At the counter → A table needed at noon calls for the old skill again."
+        "Learning a habit → Her uncle taught her to move open flowers to the aisle every morning",
+        "An old response → At the driver’s call she reaches for full blooms despite the order for buds",
+        "A new cue → Hearing the meal starts at noon, she feels two open peonies before wrapping them"
       ],
       "boundary": "One mix-up could be a simple lapse. The history at the stall and the repeated response in another setting matter here.",
       "reflection": "Which instincts from a family restaurant might need adjusting in a school cafeteria?"
     },
     "moduleZh": {
       "intro": "手比纸条快了一步",
-      "diagramTitle": "两桶白芍药",
+      "diagramTitle": "花市里练出的眼力怎样影响送花",
       "diagramSteps": [
-        "在花市",
-        "赶着装车",
-        "先问时间"
+        "先看花市的需要",
+        "反复练习",
+        "换店仍会照旧挑",
+        "任务换了",
+        "旧本领有新用法"
       ],
       "diagramStepNotes": [
-        "开得足，今天就得往前摆。",
-        "明知送花苞，手仍去够盛开的那桶。",
-        "中午就要用花，过去挑开花的本领又派上用场。"
+        "花开足了容易掉瓣，在批发摊得赶紧卖。",
+        "日复一日挑花，把辨认花头和先提哪桶连在一起。",
+        "熟悉的花一出现，手可能抢在新指令前行动。",
+        "婚庆用花看摆桌时的状态，先出发的有时还得慢慢开。",
+        "先问何时上桌，再凭眼力选开得正好的花。"
       ],
       "mapping": [
-        "在花市 → 开得足，今天就得往前摆。",
-        "先问时间 → 中午就要用花，过去挑开花的本领又派上用场。"
+        "惯习的来处 → 叔叔每天清早教她把盛开的花挪到过道口",
+        "判断的延续 → 明知明天婚礼送花苞，司机一喊又提起盛开的那桶",
+        "新的判断线索 → 听说十二点就吃饭，她摸过两朵盛开的芍药才包好"
       ],
       "boundary": "一次拿错可能只是疏忽。这里还有长期的共同做法和换场合后反复出现的反应。",
       "reflection": "从家里的饭馆去学校食堂工作，有哪些熟悉的判断可能需要调整？"
@@ -8822,40 +9482,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "韩舟说十分钟回来，林曼却替他照看了快半小时。下午他再递牌，赵齐没接。",
     "module": {
       "intro": "A little sign in blue pen",
-      "diagramTitle": "What makes ten minutes count?",
+      "diagramTitle": "How market neighbors keep one another on time",
       "diagramSteps": [
-        "Delay",
-        "Responses",
-        "A new turn"
+        "A shared expectation",
+        "A broken promise",
+        "Neighbors respond",
+        "A timely reminder",
+        "Roles reverse"
       ],
       "diagramStepNotes": [
-        "A neighbor waits nearly half an hour and loses a customer.",
-        "One seller declines a favor and another suggests checking the return time.",
-        "The late returner now checks the time before taking a sign."
+        "Sellers plan their errands around the minutes written on a sign.",
+        "A late return costs the helper time with a customer.",
+        "A witness can decline the next favor, showing that future help depends on keeping promises.",
+        "Agreeing on a deadline before taking the sign gives both sides a time to check.",
+        "When the latecomer starts checking times for others, the practice spreads."
       ],
       "mapping": [
-        "Delay → A neighbor waits nearly half an hour and loses a customer.",
-        "A new turn → The late returner now checks the time before taking a sign."
+        "A missed deadline → The sign says ten minutes and Mara waits nearly half an hour",
+        "An informal penalty → Joe would rather wait for someone else than ask Ben for help",
+        "A promise kept → Ben agrees to return before 11.40 and gets back at 11.39"
       ],
       "boundary": "Upholding a custom and judging its fairness are separate questions. An emergency may call for a different arrangement.",
       "reflection": "What reminders might keep a cleanup rota going while allowing for unexpected problems?"
     },
     "moduleZh": {
       "intro": "一块蓝字小牌",
-      "diagramTitle": "十分钟怎样才算数？",
+      "diagramTitle": "一排摊主如何维持守时的约定",
       "diagramSteps": [
-        "耽搁",
-        "邻摊回应",
-        "轮到别人"
+        "共同预期",
+        "失约有代价",
+        "旁人表态",
+        "提前提醒",
+        "换位后沿用"
       ],
       "diagramStepNotes": [
-        "代看摊位的人等了近半小时，错过自己的顾客。",
-        "有人拒绝再帮，有人提醒先对好时间。",
-        "曾经迟归的人接牌之前，也先看了看表。"
+        "邻摊照牌上的分钟数安排自己的事。",
+        "迟归的人占用了帮忙者原本留给顾客的时间。",
+        "知情的邻居可以拒绝下一次请求，表明守约影响今后能否互助。",
+        "接牌前问清最迟几点回来，双方就有了可核对的约定。",
+        "曾经迟归的人也开始替别人核对时间，惯例得到延续。"
       ],
       "mapping": [
-        "耽搁 → 代看摊位的人等了近半小时，错过自己的顾客。",
-        "轮到别人 → 曾经迟归的人接牌之前，也先看了看表。"
+        "约定落空 → 牌上写十分钟，小曼等了近半小时",
+        "非正式约束 → 老赵宁可自己等人，也没再找韩舟搭手",
+        "守约可见 → 答应十一点四十前回来，韩舟十一点三十九就到了"
       ],
       "boundary": "维持一种惯例和评价它是否合理是两个问题。遇到急事还需要另行商量。",
       "reflection": "轮流收拾活动室时，哪些提醒能让大家记得，也给临时有事的人留点余地？"
@@ -8961,40 +9631,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "姨妈已经到了路口。视频是真的，可转发的人怎么知道天花板塌了？",
     "module": {
       "intro": "What did the voice say?",
-      "diagramTitle": "What can run now?",
+      "diagramTitle": "What a fourteen-second clip can establish",
       "diagramSteps": [
-        "Trace",
-        "Check the present",
-        "Update"
+        "Separate the claims",
+        "Find the original",
+        "Check the view",
+        "Report in stages",
+        "Give the source and time"
       ],
       "diagramStepNotes": [
-        "Check time, place, exact words and the filmer’s view.",
-        "A colleague confirms the evacuation and the exit-only entrance.",
-        "Name the source of the inspection findings and the time limit."
+        "Falling dust, a collapse, injuries and access each call for evidence.",
+        "Check the time, landmarks and actual words against the caption.",
+        "Ask what the person filming could see before treating her as a witness to any particular claim.",
+        "Publish confirmed access information while checking the other claims.",
+        "An update should say who inspected the site and how current the information is."
       ],
       "mapping": [
-        "Trace → Check time, place, exact words and the filmer’s view.",
-        "Update → Name the source of the inspection findings and the time limit."
+        "A change in meaning → Nine seconds in, the voice asks whether something collapsed",
+        "A limited view → The woman by the escalator couldn’t see the ceiling",
+        "A separate observation → A colleague at the north entrance confirms evacuation is still under way and people can only leave"
       ],
       "boundary": "The mall and event are fictional. Having no reports of injuries differs from establishing that nobody was hurt.",
       "reflection": "A crowd cheers and a caption says a record fell. What evidence would you seek before reporting it?"
     },
     "moduleZh": {
       "intro": "第九秒到底说了什么？",
-      "diagramTitle": "先发哪些事",
+      "diagramTitle": "十四秒视频能证实哪几件事",
       "diagramSteps": [
-        "追原片",
-        "核当下",
-        "再更新"
+        "拆开说法",
+        "追到原片",
+        "查观察范围",
+        "分项报道",
+        "标明出处和时限"
       ],
       "diagramStepNotes": [
-        "查时间地点、听清原话，问拍摄者亲眼所见。",
-        "到场同事确认疏散仍在继续，北门只出不进。",
-        "注明检查结果来自谁、截至什么时候。"
+        "落灰、坍塌、受伤和出入口状态各需要证据。",
+        "用时间信息、地标和原声核对转发者的描述。",
+        "先问拍摄者当时看得见什么，再判断她能证实哪一项。",
+        "现场能够确认的通行情况可以先发，其余说法留待核查。",
+        "补报检查结果时，保留检查部门和消息截至的时间。"
       ],
       "mapping": [
-        "追原片 → 查时间地点、听清原话，问拍摄者亲眼所见。",
-        "再更新 → 注明检查结果来自谁、截至什么时候。"
+        "措辞改变含义 → 第九秒喊的是“是不是塌了”",
+        "目击有局限 → 拍摄者站在扶梯边，看不到上方的天花板",
+        "独立现场信息 → 同事从北门来电，确认还在疏散、只出不进"
       ],
       "boundary": "故事中的商场和事件均为虚构。没接到伤情报告和确定无人受伤是不同的说法。",
       "reflection": "看台上传来一阵欢呼，字幕说打破了纪录。发消息前你还要找哪些证据？"
@@ -9071,20 +9751,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Where does the extra card come from?",
-      "diagramTitle": "Three weeks on the front page",
+      "diagramTitle": "How the last bus earns a place on the agenda",
       "diagramSteps": [
-        "An empty stop",
-        "The late bus",
-        "The route map"
+        "Initial priorities",
+        "Repeated prominence",
+        "Personal relevance",
+        "A shift in attention",
+        "Different opinions"
       ],
       "diagramStepNotes": [
-        "The owner turns the page to find the crossword.",
-        "A request to finish early prompts a closer look at the notes on the rota.",
-        "With the map beside the cards, the owner adds a question about the bus."
+        "Knowing about a problem need not put it on the list for public discussion.",
+        "Several front pages about one subject give readers more chances to notice it.",
+        "A request at work and a route map bring a familiar difficulty into focus.",
+        "The bus earns a share of the limited time for questions.",
+        "People who want the same subject discussed can favor different solutions."
       ],
       "mapping": [
-        "An empty stop → The owner turns the page to find the crossword.",
-        "The route map → With the map beside the cards, the owner adds a question about the bus."
+        "The first choices → The first two cards cover the clinic sign and a flooded pothole",
+        "A visible cue → Tracing the front-page map to the café brings the owner’s finger to the cards",
+        "Different proposals → The baker wants another bus and the café owner wants the last departure fifteen minutes later"
       ],
       "boundary": "Experience and conversation also affect attention. One meeting can’t measure the effect of the newspaper.",
       "reflection": "Two people both rank rent first on a survey. What else would tell you whether they want the same change?"
@@ -9125,20 +9810,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "第三张卡从哪里来？",
-      "diagramTitle": "同一件事，三次上头版",
+      "diagramTitle": "末班车怎样挤进提问清单",
       "diagramSteps": [
-        "空车站",
-        "夜班车",
-        "路线图"
+        "原有排序",
+        "反复突出",
+        "联系亲身经历",
+        "优先次序变化",
+        "关注和立场分开"
       ],
       "diagramStepNotes": [
-        "看到熟悉的街角，店主翻过去找填字游戏。",
-        "同事想早走，店主第一次细看搭车记录。",
-        "报纸挨着问题卡，店主决定去问末班车。"
+        "人们知道一件事，也可能没把它列为要讨论的问题。",
+        "连续几周把同一话题放在头版，增加读者注意它的机会。",
+        "工作中的请求和路线图让店主重新打量熟悉的难处。",
+        "有限的提问机会里，公交也占了一席。",
+        "都想讨论同一件事的人，可以主张不同办法。"
       ],
       "mapping": [
-        "空车站 → 看到熟悉的街角，店主翻过去找填字游戏。",
-        "路线图 → 报纸挨着问题卡，店主决定去问末班车。"
+        "起初的选择 → 前两张卡只问诊所路标和后巷积水",
+        "显眼的线索 → 店主沿头版路线图找到自家店，指尖碰到问题卡",
+        "方案分歧 → 面包店老板想加班车，店主想把末班车推迟十五分钟"
       ],
       "boundary": "亲身经历和交谈也会影响关注什么。一次会议不能量出报道起了多大作用。",
       "reflection": "两个人都把房租写在问卷第一位，你还要问什么才知道他们是否赞成同一个方案？"
@@ -9234,40 +9924,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "报修单说“已完成”。金阿姨把记者的手往暖气片下面带了带。",
     "module": {
       "intro": "Check what the midday report can cover.",
-      "diagramTitle": "Three views of one building",
+      "diagramTitle": "Heat restored to the pipe or to the living room?",
       "diagramSteps": [
-        "Equipment",
-        "Tickets",
-        "Residents"
+        "Define the claim",
+        "Read the repair notes",
+        "Compare independent evidence",
+        "Explain the difference",
+        "Limit the headline"
       ],
       "diagramStepNotes": [
-        "By ten thirty the main pipe had normal pressure and water temperature.",
-        "Seven were open. A ticket can be closed without a visit inside the flat.",
-        "Upstairs a radiator was hot. Mrs Jin’s room still felt cold to her and the reporter felt the cold lower part of her radiator."
+        "Ask where, when and by what measure the heat was back.",
+        "Check what work a closed ticket actually covers.",
+        "Gauges describe the pipe. A visit and residents’ accounts tell us about conditions indoors.",
+        "The main can be working while a flat remains cold. The cause still needs checking.",
+        "Identify the repair and say when a resident still reported feeling cold."
       ],
       "mapping": [
-        "Equipment → By ten thirty the main pipe had normal pressure and water temperature.",
-        "Residents → Upstairs a radiator was hot. Mrs Jin’s room still felt cold to her and the reporter felt the cold lower part of her radiator."
+        "Scope of measurement → The 10.30 readings show normal water temperature and pressure but give no room temperature",
+        "A gap in the list → Mrs Jin is missing from the seven open tickets although the repair crew never entered her flat",
+        "Different experiences → Upstairs a man has shed a jumper while Mrs Jin still has her coat buttoned up"
       ],
       "boundary": "Reprints of one list share a source. A few visits can’t establish how many homes are affected.",
       "reflection": "A shuttle left on time but a passenger says it was late. Which intervals would you check separately?"
     },
     "moduleZh": {
       "intro": "把中午的消息分开核对。",
-      "diagramTitle": "同一栋楼里的三个观察点",
+      "diagramTitle": "供暖恢复了，暖的是管道还是客厅",
       "diagramSteps": [
-        "设备",
-        "工单",
-        "住户"
+        "限定问题",
+        "追查记录",
+        "换个角度核对",
+        "解释差异",
+        "按证据下结论"
       ],
       "diagramStepNotes": [
-        "十点半主管道的水温和压力已正常。",
-        "七张未结。已结单的住户也可能没等到人进屋看。",
-        "楼上的暖气热了，金阿姨说屋里还冷，记者摸到暖气下方是凉的。"
+        "给“恢复”补上地点、时间和衡量标准。",
+        "工单是否结案，要对着维修人员实际完成的工作看。",
+        "仪表记录管内情况，入户观察和住户描述补上室内感受。",
+        "主管道恢复时，个别住户家里可能仍然冷，原因要另查。",
+        "写清哪个环节已恢复，保留仍有人喊冷的事实和时间。"
       ],
       "mapping": [
-        "设备 → 十点半主管道的水温和压力已正常。",
-        "住户 → 楼上的暖气热了，金阿姨说屋里还冷，记者摸到暖气下方是凉的。"
+        "测量范围 → 十点半水温和压力正常，表上没有金阿姨家的室温",
+        "记录缺口 → 七张未结工单中没有这户，维修备注却写着未入户",
+        "住户差异 → 楼上已经脱掉一件毛衣，金阿姨还扣紧棉衣"
       ],
       "boundary": "转引同一张表不算独立核实。少数住户的情况也推不出全楼受影响的户数。",
       "reflection": "班车准点出车，乘客却说迟到了。你会把哪几段时间分别查清？"
@@ -9368,40 +10068,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "一张旧合照已经有了展签。顾夏在背面发现一行铅笔字，顺着它翻出了一本被拆开的样稿。",
     "module": {
       "intro": "What does page twelve let the curator say?",
-      "diagramTitle": "Where the photograph has been",
+      "diagramTitle": "How a photograph’s history changes its label",
       "diagramSteps": [
-        "Training centre",
-        "Family album",
-        "Display"
+        "Identify the source",
+        "Trace the setting",
+        "Check the original position",
+        "Read neighboring records",
+        "Keep the later history"
       ],
       "diagramStepNotes": [
-        "The space, caption and photo opposite support the identification.",
-        "The donor recalls how her family picked out the prints to keep.",
-        "The label identifies the class. The catalogue records the donor’s account."
+        "Who wrote a note and when affects how much weight it deserves.",
+        "The donor’s account points to records once kept with the print.",
+        "A page reference, mounting corners and a caption suggest how the picture was used.",
+        "The facing page and exam schedule distinguish training from qualification.",
+        "Record both the training centre’s drafts and the family album in the catalogue."
       ],
       "mapping": [
-        "Training centre → The space, caption and photo opposite support the identification.",
-        "Display → The label identifies the class. The catalogue records the donor’s account."
+        "Unknown authorship → The words “First women drivers” in blue ink have no signature",
+        "An original link → The pencil note leads to page twelve, where the picture fits the four corners",
+        "Evidence of training → The woman holding her hat also appears at a practice wheel opposite"
       ],
       "boundary": "Who wrote in blue and who went on to drive are still open questions. Leave uncertain links marked as such.",
       "reflection": "A letter moved from a company file to an employee’s scrapbook. What would you want to record about both settings?"
     },
     "moduleZh": {
       "intro": "翻到第十二页，展签能写到哪一步？",
-      "diagramTitle": "这张合影到过哪里",
+      "diagramTitle": "照片的来历怎样改变展签",
       "diagramSteps": [
-        "培训中心",
-        "家庭相册",
-        "展柜"
+        "辨认记录来源",
+        "追查形成背景",
+        "核对原有位置",
+        "结合相邻材料",
+        "保留流转经历"
       ],
       "diagramStepNotes": [
-        "样稿的空位、图注和对页照片相互印证。",
-        "捐赠人讲述一家人怎样挑出照片另存。",
-        "展签标明培训班，目录另记捐赠人的说法。"
+        "背面的字由谁写、何时写，决定它能支持多强的说法。",
+        "通过捐赠人的讲述，找到照片曾与哪些材料放在一起。",
+        "页码、纸角和图注彼此吻合，提供照片原来用途的线索。",
+        "对页和考试安排帮助区分参加培训和取得驾驶资格。",
+        "把培训中心的样稿和家庭相册两段经历一同记进目录。"
       ],
       "mapping": [
-        "培训中心 → 样稿的空位、图注和对页照片相互印证。",
-        "展柜 → 展签标明培训班，目录另记捐赠人的说法。"
+        "来源未明 → 蓝字称“第一批女司机”，没留署名",
+        "原有联系 → 铅笔字指向第十二页，照片大小正合四个纸角",
+        "身份的证据 → 捧帽子的女子也出现在对页的练习方向盘后"
       ],
       "boundary": "蓝字是谁写的、谁考过上路了，都还要查。材料残缺时，无法确定的联系应保留疑问。",
       "reflection": "同一封信先在公司案卷里，后来进了员工家里的剪贴簿。哪些关系值得一起记下？"
@@ -9499,40 +10209,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "小提琴还在蓝盒里，琴弓却不见了。孩子们等车去演出，晓琴沿着几条旧记录找的是哪一根？",
     "module": {
       "intro": "How can the assistant collect a complete set?",
-      "diagramTitle": "From the record to the instrument",
+      "diagramTitle": "What a loan record needs to tell you",
       "diagramSteps": [
-        "Where to look",
-        "Which set",
-        "Permission"
+        "Identify each item",
+        "Give a location",
+        "Link the parts",
+        "Check permissions",
+        "Keep copies in step"
       ],
       "diagramStepNotes": [
-        "The blue case is in the upstairs cupboard.",
-        "Check the seven on the handle and the eighteen on the bow.",
-        "Check the loan rules. Update both records and add a name and date."
+        "Separate numbers keep the violin identifiable even when its bow changes.",
+        "A case color and a cupboard help the next person find it.",
+        "Record which bow currently goes with the violin and update that link after a swap or repair.",
+        "A bow that plays well may have to stay at school.",
+        "Update both records with a date, a name and a reminder of when to check again."
       ],
       "mapping": [
-        "Where to look → The blue case is in the upstairs cupboard.",
-        "Permission → Check the loan rules. Update both records and add a name and date."
+        "Stale information → The card says Bow 12 but the slot is empty",
+        "A use restriction → The red band means school use only. Bow 18 can travel",
+        "Finding and checking → The assistant follows the list to the blue case and matches 7 on the handle with 18 on the bow"
       ],
       "boundary": "The useful fields depend on the task. Even a detailed record needs to match the equipment and current permissions.",
       "reflection": "A club swaps the lens on a camera before lending it to another school. Which records might need to change?"
     },
     "moduleZh": {
       "intro": "新助教怎么拿齐一套？",
-      "diagramTitle": "照着记录找实物",
+      "diagramTitle": "一套借用记录要回答哪些问题",
       "diagramSteps": [
-        "去哪儿",
-        "拿哪套",
-        "能否带走"
+        "辨认物件",
+        "标明位置",
+        "写清配套关系",
+        "区分使用权限",
+        "保持记录一致"
       ],
       "diagramStepNotes": [
-        "楼上柜子里有只蓝琴盒。",
-        "核对提手上的七和弓上的十八。",
-        "查过外借许可，更新两份记录，写上日期和经手人。"
+        "给琴和弓各自的编号，换了配件仍能认出原来的琴。",
+        "颜色和柜子的位置让接手的人找得到实物。",
+        "把琴和此刻配用的弓连起来，送修或替换时更新。",
+        "找到能拉的弓，还得确认这次演出能不能带走。",
+        "同步更新各处记录，留下日期、经手人和下次核对的时机。"
       ],
       "mapping": [
-        "去哪儿 → 楼上柜子里有只蓝琴盒。",
-        "能否带走 → 查过外借许可，更新两份记录，写上日期和经手人。"
+        "过期信息 → 盒卡写十二号弓，槽里却空了",
+        "使用限制 → 红带子的弓只限校内，十八号可以外带",
+        "查找与核对 → 新助教按共享表找到蓝盒，再对提手上的七和弓上的十八"
       ],
       "boundary": "记什么取决于用途。信息再详细，也要与实物和当前许可相符。",
       "reflection": "社团把相机镜头换掉了，周末要借给别的学校，哪些记录可能需要改？"
@@ -9634,41 +10354,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "All three night-school teachers are named in full. The woman buttoning a child’s coat in the photograph is harder to introduce in the recording.",
     "overallZh": "夜校的三位老师都有全名。照片里那个人蹲在门口替孩子系外套，录音稿却不知道该怎么叫她。",
     "module": {
-      "intro": "Each trace supports a different part of the recording.",
-      "diagramTitle": "What can the guide say?",
+      "intro": "Where did the same name turn up twice?",
+      "diagramTitle": "Why the person caring for children is missing from the roll",
       "diagramSteps": [
-        "Forms",
-        "Memory",
-        "Key book"
+        "Ask what records were for",
+        "Locate the gap",
+        "Follow another trace",
+        "Check a recollection",
+        "Leave questions open"
       ],
       "diagramStepNotes": [
-        "Teachers, students and milk appear. There’s no field for a carer’s name.",
-        "A mother remembers Sister Qin and a green crayon.",
-        "The name occurs in one loan and return. Her full name and later duties remain uncertain."
+        "A class roll and an account book answer different questions. Their purposes shape what gets written down.",
+        "When no form asks who cared for the children, the work can go unrecorded.",
+        "An object in a photograph suggests looking for a record of who collected keys.",
+        "Compare the name a witness remembers with a written entry from the time.",
+        "A familiar name, a full identity and a daily duty each need their own evidence."
       ],
       "mapping": [
-        "Forms → Teachers, students and milk appear. There’s no field for a carer’s name.",
-        "Key book → The name occurs in one loan and return. Her full name and later duties remain uncertain."
+        "Selective records → The milk bottles can be counted but there is no space to name the carer",
+        "A firsthand memory → A former student remembers Sister Qin giving her son a green crayon",
+        "A limit on frequency → Only one Tuesday entry names Sister Qin as the person who took the keys"
       ],
       "boundary": "Gaps may arise when records are made, kept or opened to the public. Absence from a list can’t prove someone was absent, and a few traces can’t supply a whole life story.",
       "reflection": "An old theatre programme lists only the actors. Where might you look for the stage crew?"
     },
     "moduleZh": {
-      "intro": "同一个人，在几种记录里留下了不同的痕迹。",
-      "diagramTitle": "录音里可以说什么",
+      "intro": "同一个称呼，在哪两处留下了痕迹？",
+      "diagramTitle": "为什么名册里找不到照看孩子的人",
       "diagramSteps": [
-        "表格",
-        "回忆",
-        "钥匙本"
+        "先看记录用途",
+        "找出空白",
+        "寻找别的痕迹",
+        "核对口述",
+        "保留未知"
       ],
       "diagramStepNotes": [
-        "有师生姓名和牛奶开销，没有照看孩子者的姓名栏。",
-        "一位母亲记得“小琴姐”和那支绿蜡笔。",
-        "同一称呼对应一次借还。全名和往后开门的次数仍不清楚。"
+        "名册和账本各有要回答的问题，决定哪些人和事会被写进来。",
+        "照看的工作没有对应栏目，翻遍表格也可能看不见做事的人。",
+        "照片里的物件提示可以去查谁领过钥匙。",
+        "把亲历者记得的称呼与当时留下的文字对照。",
+        "讲出有人记得的细节，分清称呼、全名和每日职责各有多少依据。"
       ],
       "mapping": [
-        "表格 → 有师生姓名和牛奶开销，没有照看孩子者的姓名栏。",
-        "钥匙本 → 同一称呼对应一次借还。全名和往后开门的次数仍不清楚。"
+        "选择性记录 → 牛奶瓶数查得到，谁看孩子却无栏可填",
+        "口述补充 → 老学员记得小琴姐递给儿子一支绿蜡笔",
+        "证据的限度 → 只有一个周二写明钥匙交给小琴姐"
       ],
       "boundary": "记录、保存或公开时都可能留下空缺。没记下不能证明没人做过，零星线索也补不齐一生。",
       "reflection": "一册老戏单只列演员。想找到搭台的人，可以从哪几种线索查起？"
@@ -9781,40 +10511,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "银行里多了六百欧元，苏宁拿出奖金信封。妹妹翻开合同，在同一笔进账下记了两行。",
     "module": {
       "intro": "Consider just the loan and purchase.",
-      "diagramTitle": "What goes with the extra four thousand?",
+      "diagramTitle": "How two transactions balance in the books",
       "diagramSteps": [
-        "Loan received",
-        "Kiln purchased",
-        "Together"
+        "Identify the transaction",
+        "Record the loan",
+        "Record the purchase",
+        "Check the totals",
+        "Work out profit separately"
       ],
       "diagramStepNotes": [
-        "Debit cash at bank 12,000. Credit loan payable 12,000.",
-        "Debit equipment 8,000. Credit cash at bank 8,000.",
-        "Cash rises by 4,000, equipment by 8,000 and debt by 12,000."
+        "Money from a loan comes with an obligation to repay.",
+        "Debit the bank account 12,000 and credit the loan payable 12,000. Assets and liabilities both rise.",
+        "Debit equipment 8,000 and credit the bank account 8,000. One asset replaces another.",
+        "Debits and credits each total 20,000. Cash is up 4,000 and equipment is up 8,000.",
+        "Neither entry creates a profit on the sale. Compare sales revenue with the related costs and expenses."
       ],
       "mapping": [
-        "Loan received → Debit cash at bank 12,000. Credit loan payable 12,000.",
-        "Together → Cash rises by 4,000, equipment by 8,000 and debt by 12,000."
+        "Source of funds → The payment details name the bank as sender",
+        "Outstanding debt → The shop still owes 12,000 after spending 8,000 on the kiln",
+        "Evidence of profit → The sisters fetch the weekend sales slips and bills before calculating the bonus"
       ],
       "boundary": "The totals can still balance if both amounts are wrong, the accounts are wrong or a transaction is omitted entirely.",
       "reflection": "If the shop repays 1,000 of loan principal from its bank account, which two accounts change and how?"
     },
     "moduleZh": {
       "intro": "只把贷款和买窑这两笔合起来看。",
-      "diagramTitle": "四千块的另一面",
+      "diagramTitle": "两笔交易怎样在账上配平",
       "diagramSteps": [
-        "贷款到账",
-        "付钱买窑",
-        "两笔合看"
+        "先辨交易",
+        "记入借款",
+        "记入购置",
+        "核对两边",
+        "另算利润"
       ],
       "diagramStepNotes": [
-        "借记银行存款一万二，贷记贷款负债一万二。",
-        "借记设备八千，贷记银行存款八千。",
-        "存款多四千，设备多八千，贷款负债多一万二。"
+        "同样是银行进账，借款会带来偿还义务。",
+        "借记银行存款一万二，贷记银行借款一万二。资产和负债一起增加。",
+        "借记设备八千，贷记银行存款八千。两种资产一增一减。",
+        "两笔合计借方两万，贷方也两万。存款净增四千，另有八千设备。",
+        "这两笔本身没有产生销售利润。展销会的收入和相关成本费用得另算。"
       ],
       "mapping": [
-        "贷款到账 → 借记银行存款一万二，贷记贷款负债一万二。",
-        "两笔合看 → 存款多四千，设备多八千，贷款负债多一万二。"
+        "款项性质 → 进账详情显示付款方是银行",
+        "债务余额 → 买窑花掉八千后，店里仍欠银行一万二",
+        "盈利证据 → 姐妹俩翻出周末销售小票和成本单才算奖金"
       ],
       "boundary": "即使借贷平衡，也可能两个金额一起记错、用错账户或整笔漏记。",
       "reflection": "用店里的存款还掉一千块贷款本金，哪两个账户会怎样变？"
@@ -9917,40 +10657,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "六百欧元已经到账，防尘布下还有两条裙子没改。小满在等答复，好定下七月的两个星期三。",
     "module": {
       "intro": "Separate completion from payments.",
-      "diagramTitle": "June’s work",
+      "diagramTitle": "Which entries belong in June?",
       "diagramSteps": [
-        "Dresses",
-        "Costume",
-        "Together"
+        "Set the cutoff",
+        "Split the advance",
+        "Count money due in",
+        "Count wages owed",
+        "Total these jobs"
       ],
       "diagramStepNotes": [
-        "One delivered, €200 earned. July and August work remains.",
-        "Already collected. The €100 revenue and €60 for Beth’s work belong in June, with both payments in July.",
-        "June revenue on these jobs is €300, or €240 after this labour cost. Net cash inflow in June is €600."
+        "Check which alterations were complete by the end of June.",
+        "Each dress costs €200 to alter. The shop has earned €200 and owes work worth the other €400.",
+        "The costume has been delivered. Record €100 in June revenue and a receivable.",
+        "The zip work is done. The €60 owed to Beth is a June expense.",
+        "June revenue of €300 less the stated wages leaves €240 on these entries."
       ],
       "mapping": [
-        "Dresses → One delivered, €200 earned. July and August work remains.",
-        "Together → June revenue on these jobs is €300, or €240 after this labour cost. Net cash inflow in June is €600."
+        "Cash received → The phone shows a single €600 payment at month’s end",
+        "Work owed → Neither dress under the dust sheet has had a single stitch of work",
+        "Timing → The customer took the costume home at the weekend. Both payment and Beth’s wages wait until July"
       ],
       "boundary": "Full profit needs all relevant revenues and expenses. Meeting payment dates depends on available cash and other commitments.",
       "reflection": "When the €100 arrives in July, what changes? Should the shop record the revenue again?"
     },
     "moduleZh": {
       "intro": "把交活和收付款分开记。",
-      "diagramTitle": "六月做完多少",
+      "diagramTitle": "六月的账该放进哪几笔",
       "diagramSteps": [
-        "裙子",
-        "演出服",
-        "合看"
+        "划定期间",
+        "拆开预收款",
+        "计入应收款",
+        "计入应付工钱",
+        "汇总当月业务"
       ],
       "diagramStepNotes": [
-        "交了一条，收入两百欧元。七月和八月的还没动。",
-        "已经取走，一百欧元收入和六十欧元工钱都计入六月，七月才收付。",
-        "这几单六月收入三百，扣掉该笔工钱还有两百四十。六月现金净流入六百。"
+        "逐件看六月底以前完成了哪些改衣工作。",
+        "三条裙子各两百欧元。已交的一条算收入，另四百先记为欠顾客的服务。",
+        "演出服已交付，一百欧元算六月收入，同时记下顾客欠款。",
+        "换拉链的活已做完，应付的六十欧元算六月费用。",
+        "这几笔收入三百，减去列出的工钱，六月留下两百四十欧元。"
       ],
       "mapping": [
-        "裙子 → 交了一条，收入两百欧元。七月和八月的还没动。",
-        "合看 → 这几单六月收入三百，扣掉该笔工钱还有两百四十。六月现金净流入六百。"
+        "现金流入 → 月底手机上显示一笔六百欧元",
+        "尚未履约 → 防尘布下的两条裙子一针没动",
+        "收入与费用的归期 → 演出服周末取走，顾客付款和贝丝领工钱都在七月"
       ],
       "boundary": "这里只算列出的业务。完整利润还要查其他收支，按时付款还要看可用现金和付款承诺。",
       "reflection": "下月收到演出服那一百欧元时，哪一项会变，收入还要再记吗？"
@@ -10028,20 +10778,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Compare one rented bike for one day.",
-      "diagramTitle": "Who bears the four euros?",
+      "diagramTitle": "Who bears a four-euro rental tax?",
       "diagramSteps": [
-        "Before",
-        "Now",
-        "Difference"
+        "Set the baseline",
+        "Trace the payment",
+        "Watch both sides adjust",
+        "Count the buyer’s share",
+        "Count the seller’s share"
       ],
       "diagramStepNotes": [
-        "The customer paid ten. The stand received ten.",
-        "The customer pays twelve. The stand remits four and keeps eight before other costs.",
-        "Two more paid and two less retained add up to four."
+        "Before the tax a rider paid €10 per bike per day and the stand kept €10.",
+        "The stand pays €4 to the town for each day rented. Its remaining receipts depend on the rental price.",
+        "Some riders leave at €14. A seller still charging €10 may offer fewer bikes.",
+        "At the new price of €12 the rider pays €2 more than before.",
+        "The stand keeps €12 less €4, or €8. Its €2 loss and the rider’s €2 increase account for the tax."
       ],
       "mapping": [
-        "Before → The customer paid ten. The stand received ten.",
-        "Difference → Two more paid and two less retained add up to four."
+        "An alternative for buyers → The father sees the €14 tag and takes his son across the bridge",
+        "A change in supply → Joe keeps €6 after tax and later puts out one fewer row",
+        "Who sends the money → The rental operator puts €4 in the tax compartment"
       ],
       "boundary": "The equal split is specific to these numbers. In a competitive market, other things equal, the side less able to adjust quantity to price changes typically bears more. Lost rentals have separate effects.",
       "reflection": "When Joe kept the price at ten, how did each side compare with before on one rental?"
@@ -10082,20 +10837,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "只看租出的一辆车、一天。",
-      "diagramTitle": "四欧元由谁承担",
+      "diagramTitle": "四欧元的税由谁承担",
       "diagramSteps": [
-        "以前",
-        "现在",
-        "对照"
+        "定下比较起点",
+        "看缴税方式",
+        "看双方反应",
+        "算顾客多付多少",
+        "算摊主少留多少"
       ],
       "diagramStepNotes": [
-        "顾客付十，摊主收十。",
-        "顾客付十二，摊主缴四，留八，其他成本还没扣。",
-        "顾客多付二，摊主少收二，两边合起来四。"
+        "收税前，一辆车租一天，顾客付十欧元，摊主收十欧元。",
+        "摊主每出租一天交四欧元，留下多少还取决于租价。",
+        "涨到十四有人改去别处租，仍收十欧元的摊主也会少摆车。",
+        "租价调到十二欧元后，顾客比原来多付两欧元。",
+        "十二减四还剩八，摊主比从前少收两欧元。两边合计承担四欧元。"
       ],
       "mapping": [
-        "以前 → 顾客付十，摊主收十。",
-        "对照 → 顾客多付二，摊主少收二，两边合起来四。"
+        "顾客能换选择 → 男孩爸爸翻过十四欧元的价牌，带他过了桥",
+        "供给会调整 → 老乔交税后每辆只留六欧元，后来少摆一排",
+        "实际缴税人 → 摊主把四欧元拨进钱柜里的缴税格"
       ],
       "boundary": "各承担一半是本例结果。其他条件相近的竞争市场上，较难调整购买或供给的一边通常承担更多。少租出去的车还要另算影响。",
       "reflection": "老乔还收十欧元的时候，他租出去一辆，谁比原来少了多少钱？"
@@ -10187,40 +10947,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "电影已经开场，周姨却被两级台阶挡在了门外。林杏要给下一次放映找一间轮椅能进的厅。",
     "module": {
       "intro": "Turn to one page of the calendar.",
-      "diagramTitle": "Money available on rent day",
+      "diagramTitle": "Comparing two gifts on rent day",
       "diagramSteps": [
-        "Take it now",
-        "Wait a year",
-        "Pay the hall"
+        "Pick a common date",
+        "Check the terms",
+        "Add interest",
+        "Compare on rent day",
+        "Check the hour"
       ],
       "diagramStepNotes": [
-        "At 4% for a year, €400 earns €16, making €416.",
-        "The sponsor pays €410 on the morning rent is due.",
-        "Rent is €415. The first option leaves €1. The second falls €5 short."
+        "The group needs €415 before noon in one year. Compare what it can use by then.",
+        "If left untouched for a year, today’s €400 qualifies for the fixed 4% offer.",
+        "Four percent of €400 is €16. With no fees the group gets €416 back.",
+        "Waiting for the gift brings €410 on the same day, €6 less than the deposit pays out.",
+        "The deposit is available that morning and covers rent with €1 left. The later gift would leave a €5 gap."
       ],
       "mapping": [
-        "Take it now → At 4% for a year, €400 earns €16, making €416.",
-        "Pay the hall → Rent is €415. The first option leaves €1. The second falls €5 short."
+        "Purpose of the money → Mrs Zhou can enter the small hall directly from the street",
+        "Time available → The group can set aside the whole gift for next year’s rent",
+        "A check on the figures → After paying the rent that morning the group has €1 left"
       ],
       "boundary": "This offer is fictional. Net rates, fees, payment reliability, earlier needs and maturity dates can change the comparison.",
       "reflection": "If the deposit only became available that evening, what else would you need to check?"
     },
     "moduleZh": {
       "intro": "把日历翻到同一页。",
-      "diagramTitle": "交租日的两笔数",
+      "diagramTitle": "把两笔赞助换算到交租日",
       "diagramSteps": [
-        "今天拿",
-        "等一年",
-        "交租"
+        "确定比较日期",
+        "核对存款条件",
+        "算出本息",
+        "比较同日金额",
+        "对准付款时刻"
       ],
       "diagramStepNotes": [
-        "四百欧元存一年，按百分之四算有十六欧元利息，合计四百一十六。",
-        "交租那天上午才拿，四百一十欧元。",
-        "租金四百一十五。前者余一，后者差五。"
+        "要在一年后的中午前付四百一十五欧元，先看那天能用多少钱。",
+        "若整年不用这笔钱，今天的四百欧元可以按固定年利率百分之四存满一年。",
+        "利息是四百乘以百分之四，得十六欧元。没有手续费，到期共四百一十六。",
+        "直接等到那天只能拿四百一十欧元，比存款本息少六欧元。",
+        "存款早上到账，交完租金余一欧元。等赞助到账的方案则差五欧元。"
       ],
       "mapping": [
-        "今天拿 → 四百欧元存一年，按百分之四算有十六欧元利息，合计四百一十六。",
-        "交租 → 租金四百一十五。前者余一，后者差五。"
+        "实际目标 → 周姨能从街上直接进小厅",
+        "资金可用期 → 小组确认整笔钱可以留给明年的场租",
+        "检验结果 → 交租当天上午付款后还剩一欧元"
       ],
       "boundary": "这是虚构报价。实际到手利率、费用和支付可靠性都会改变比较。提前要用钱或到期太迟也会影响选择。",
       "reflection": "如果存款在交租当天傍晚才能取，为什么还要再看一次付款安排？"
@@ -10301,20 +11071,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How much of a Saturday’s pay could survive a change in the weather?",
-      "diagramTitle": "Two shifts, one ramp",
+      "diagramTitle": "When can two paychecks disappear together?",
       "diagramSteps": [
-        "Different customers",
-        "A shared risk",
-        "A different morning"
+        "Separate the earnings",
+        "Compare ordinary swings",
+        "Find shared risks",
+        "Reduce weather exposure",
+        "Weigh the trade-off"
       ],
       "diagramStepNotes": [
-        "Tips from the pedal boats could make up for a slow afternoon at the kayak shop.",
-        "Both shops used the same ramp. Both shifts vanished.",
-        "The pool took longer to get to but stayed open on a windy day."
+        "Pay depends on hours actually worked, so losing a shift costs the pay for those hours.",
+        "A good morning at one shop can cushion a slow afternoon at the other.",
+        "Both shops launch boats on the same ramp. High winds can cancel both shifts.",
+        "Moving the morning job indoors can preserve some pay when afternoon boats stay ashore.",
+        "Compare the risk of losing both shifts with the extra travel and tips forgone."
       ],
       "mapping": [
-        "Different customers → Tips from the pedal boats could make up for a slow afternoon at the kayak shop.",
-        "A different morning → The pool took longer to get to but stayed open on a windy day."
+        "Offsetting swings → Only two kayaks go out but every pedal boat rents",
+        "Shared exposure → Waves sweep over the shared ramp. Both shifts are cancelled and the day’s pay is zero.",
+        "Diversification → The cancellation text arrives as the last kickboard goes back on the pool shelf"
       ],
       "boundary": "A pool can close too. One windy day reveals one shared risk. Overall risk also depends on the share of income from each job and how earnings tend to change together.",
       "reflection": "Both your weekend jobs depend on big trade fairs. What would you ask a third employer?"
@@ -10366,20 +11141,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两份工作顶不顶得住一次坏天气？",
-      "diagramTitle": "两班工作，一条下水坡",
+      "diagramTitle": "两份收入会在什么时候一起落空",
       "diagramSteps": [
-        "客人不同",
-        "风吹过来",
-        "换掉一班"
+        "拆开收入来源",
+        "看平常的起伏",
+        "寻找共同风险",
+        "减少对天气的依赖",
+        "权衡代价"
       ],
       "diagramStepNotes": [
-        "上午脚踏船的小费能补贴下午的冷清。",
-        "两家店共用下水坡，两班工钱一起落空。",
-        "泳馆那班要多赶路，风大时却还能照常上班。"
+        "按实际工时领钱，哪班停了，哪班的工钱就没了。",
+        "两家店的客流有时一旺一淡，合起来能抵消部分波动。",
+        "都靠同一处下水，遇上大风，两班可能一起取消。",
+        "把早班移到室内，下午停船时仍可能保住早班的收入。",
+        "比较收入一同减少的机会，也要算上少收的小费和多花的路程。"
       ],
       "mapping": [
-        "客人不同 → 上午脚踏船的小费能补贴下午的冷清。",
-        "换掉一班 → 泳馆那班要多赶路，风大时却还能照常上班。"
+        "收入互补 → 皮划艇只租出两条，脚踏船却全部租光",
+        "共同冲击 → 海浪漫过共用斜坡，两班都取消，当天收入为零",
+        "风险分散 → 取消下午班的短信到时，泳馆最后一块浮板已归架"
       ],
       "boundary": "泳馆也可能停业。一次刮风只能看出一种共同风险，算总风险还得看每份收入占多少、平时怎样一起变。",
       "reflection": "两份兼职都只在周末的大展会上有活儿，你会问第三家雇主什么？"
@@ -10457,20 +11237,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What entered her calculation at the door?",
-      "diagramTitle": "One fewer trip",
+      "diagramTitle": "How splitting a repair bill changes a choice",
       "diagramSteps": [
-        "Before",
-        "After",
-        "This time"
+        "Count the extra effort",
+        "Share the loss",
+        "Check what is visible",
+        "Weigh the shortcut",
+        "Follow the costs"
       ],
       "diagramStepNotes": [
-        "Borrowers covered all repairs. She always fastened the case.",
-        "She covers a fifth. The kitchen records loans but can’t see how equipment is carried out.",
-        "The kitchen pays €40 and she pays €10. She also waits twenty minutes and loses a customer."
+        "Carrying the case takes both hands and leaves a second trip for the batter.",
+        "With the kitchen covering 80% of repairs, less of a potential bill falls on the borrower.",
+        "The kitchen shares the cost but cannot see how people carry the iron out.",
+        "The borrower gets all the convenience of one trip and pays only a fifth of any repair. Skipping the case becomes more tempting.",
+        "Both parties pay for repairs. Waiting and lost customers add costs beyond the bill."
       ],
       "mapping": [
-        "Before → Borrowers covered all repairs. She always fastened the case.",
-        "This time → The kitchen pays €40 and she pays €10. She also waits twenty minutes and loses a customer."
+        "Earlier behavior → When borrowers paid in full, the seller always fastened both latches",
+        "A hidden choice → Will logs the number in the back room while the iron goes into a shopping bag",
+        "A cost beyond repairs → The girl who wanted chocolate has left for her bus by the time the spare arrives"
       ],
       "boundary": "One accident can’t establish a higher accident rate. Sharing losses may widen access. Consider use, precautions and lost service together.",
       "reflection": "If many borrowers keep using cases, how could you check whether the rule changed other people’s choices?"
@@ -10518,20 +11303,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "想想她站在箱子前时算了什么。",
-      "diagramTitle": "少跑一趟的决定",
+      "diagramTitle": "维修费的分法怎样改变出门时的选择",
       "diagramSteps": [
-        "以前",
-        "后来",
-        "这一次"
+        "列出防护成本",
+        "分摊损失",
+        "看谁能观察",
+        "重新权衡",
+        "追踪后果"
       ],
       "diagramStepNotes": [
-        "借用人承担全部修理费，搬运前总会扣好箱子。",
-        "借用人承担两成，里屋只记借还，搬法看不见。",
-        "修理费五十欧元，厨房出四十，她出十。她还等了二十分钟，错过一位顾客。"
+        "用硬箱要双手搬炉子，拿面糊就得多跑一趟。",
+        "厨房承担八成修理费，借用人自己承担的潜在损失变小。",
+        "厨房负责分担，却看不见借用人搬运时有没有用箱子。",
+        "省一趟楼梯的好处全归自己，损坏的费用只付两成，省掉防护更有吸引力。",
+        "维修账单分给双方，还有等候和失去顾客的损失。"
       ],
       "mapping": [
-        "以前 → 借用人承担全部修理费，搬运前总会扣好箱子。",
-        "这一次 → 修理费五十欧元，厨房出四十，她出十。她还等了二十分钟，错过一位顾客。"
+        "原先的选择 → 自己付全款时，两个搭扣次次扣好",
+        "隐蔽的行动 → 老吴在里屋记编号，摊主用购物袋装了炉子",
+        "账单以外 → 备用炉到时，点巧克力酱的女孩已经去赶车了"
       ],
       "boundary": "一次事故不能说明事故率上升。保障也可能让更多人愿意借用。要同时看使用机会、防护和服务损失。",
       "reflection": "如果许多人照常带箱子，怎样查出规则有没有影响其他人的选择？"
@@ -10607,20 +11397,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Both tried the book. Why did it still catch?",
-      "diagramTitle": "Who pays for the test?",
+      "diagramTitle": "Why a washing test gets skipped",
       "diagramSteps": [
-        "Owner",
-        "Buyer",
-        "Reorder"
+        "Define the job",
+        "Locate the information gap",
+        "Compare incentives",
+        "Identify the missing test",
+        "Change the arrangement"
       ],
       "diagramStepNotes": [
-        "Joe needs a fit after washing but checks a new bag on delivery.",
-        "Waiting for another sample loses the print slot and delays pay without increasing it.",
-        "Joe pays separately for washing and tries the dried sample before committing."
+        "The owner wants a bag that will still fit the art book after washing.",
+        "The person placing the order knows how the sample was tested. At delivery the owner can only see how a new bag fits.",
+        "Waiting for another sample gives the owner more assurance but delays the agent’s pay by a week.",
+        "A machine-washable label says little about whether the washed bag will be wide enough.",
+        "Pay separately for the wash and let the owner try the dry sample before ordering."
       ],
       "mapping": [
-        "Owner → Joe needs a fit after washing but checks a new bag on delivery.",
-        "Reorder → Joe pays separately for washing and tries the dried sample before committing."
+        "Delegation → Joe asks Lin to order five hundred bags",
+        "Conflicting interests → The Friday printing slot comes before the next sample is available on Saturday",
+        "A hidden choice revealed → When June’s washed bag catches the book, Lin admits skipping the wash"
       ],
       "boundary": "Verification costs time and money. One successful sample can’t guarantee a whole batch under every washing method.",
       "reflection": "If payment still waited for delivery, how could Joe see which tests had been done before placing the order?"
@@ -10668,20 +11463,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两个人都试过装书，为什么还会卡住？",
-      "diagramTitle": "谁承担试洗的成本",
+      "diagramTitle": "代订人为什么会跳过试洗",
       "diagramSteps": [
-        "店主",
-        "代订人",
-        "补订"
+        "说清委托目标",
+        "看谁掌握过程",
+        "比较两人的得失",
+        "辨认省掉的检查",
+        "重新安排验收"
       ],
       "diagramStepNotes": [
-        "要求洗过还能装书，交货时只能当场试新袋子。",
-        "等第二只样袋会错过印刷，推迟收款，报酬却不增加。",
-        "店主另付试洗费，亲手试晾干的样袋，再决定是否下单。"
+        "店主要的是洗过还装得下大画册的袋子。",
+        "代订人知道样袋怎样试过，店主收货时只能看见新袋的表现。",
+        "等新样品能让店主多一分把握，却让按交货领钱的人多等一周。",
+        "能机洗和洗后尺寸合适是两项要求，标签只能回答其中一项。",
+        "另付试洗费，把干样袋交给店主亲自验证，再决定是否下单。"
       ],
       "mapping": [
-        "店主 → 要求洗过还能装书，交货时只能当场试新袋子。",
-        "补订 → 店主另付试洗费，亲手试晾干的样袋，再决定是否下单。"
+        "授权范围 → 乔老板把五百只袋子的订购交给小林",
+        "利益差异 → 周五印刷和周六拿新样品只能选一个",
+        "隐情显现 → 江姐洗过的袋子卡住书角，小林才说没洗过样袋"
       ],
       "boundary": "核查需要时间和费用。一个样品装得下，不能保证整批袋子或每一种洗法都合格。",
       "reflection": "如果还是到货才付款，怎样让店主下单前就知道哪些测试做过了？"
@@ -10755,20 +11555,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What do yellow and white mean?",
-      "diagramTitle": "A place to raise a doubt",
+      "diagramTitle": "How one rebuke affects the next warning",
       "diagramSteps": [
-        "Private wait",
-        "Public yellow",
-        "White after checking"
+        "Remember the response",
+        "Keep doubts private",
+        "Delay a shared decision",
+        "Make uncertainty visible",
+        "Build expectations through action"
       ],
       "diagramStepNotes": [
-        "Fear of being wrong leaves two heights in circulation for three days.",
-        "The manager acknowledges the earlier instruction and assigns checks with deadlines.",
-        "The goods match the change order. Drawing and loading plans change, with a source kept on file."
+        "Public criticism can make a mistaken report feel personally costly.",
+        "While evidence is incomplete, silence may seem the safer choice.",
+        "Colleagues who cannot see the discrepancy keep planning around a questionable number.",
+        "Flag a conflict before expecting the person reporting it to know the answer.",
+        "Agree on who checks what and by when, then make room for the next person with a concern."
       ],
       "mapping": [
-        "Private wait → Fear of being wrong leaves two heights in circulation for three days.",
-        "White after checking → The goods match the change order. Drawing and loading plans change, with a source kept on file."
+        "A social cost → After criticism for mixing up length and width, the worker keeps a new file private for three days",
+        "Joint verification → The warehouse measurement and purchase order both say 70 cm",
+        "Another voice → The manager makes room for a colleague who has a question about a label"
       ],
       "boundary": "Questions still need checking. One person speaking up cannot establish team-wide safety. Watch how different people are treated when they bring bad news over time.",
       "reflection": "If the next concern turns out to be a false alarm, how might the manager’s response affect future reports?"
@@ -10814,20 +11619,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "黄色和白色各表示什么？",
-      "diagramTitle": "让疑问有地方放",
+      "diagramTitle": "一句责备怎样影响下一次提醒",
       "diagramSteps": [
-        "私下等",
-        "公开标黄",
-        "查清再转白"
+        "记住上次的回应",
+        "把疑问留给自己",
+        "耽误共同判断",
+        "给疑问留位置",
+        "用回应建立预期"
       ],
       "diagramStepNotes": [
-        "怕再说错，两个高度跟着不同文件走了三天。",
-        "主管承认原来的要求让人不敢开口，写明谁在什么时候核查。",
-        "实物和改单一致，改图和装车计划，保留出处。"
+        "当众受责备，会让人预料报错有代价。",
+        "证据还不齐时，保持沉默可能显得更稳妥。",
+        "其他人看不到冲突，继续用可能有误的数字安排工作。",
+        "先把分歧标出来，允许提出问题的人暂时没有答案。",
+        "约定谁来核查、何时回复，并认真听下一位同事的提醒。"
       ],
       "mapping": [
-        "私下等 → 怕再说错，两个高度跟着不同文件走了三天。",
-        "查清再转白 → 实物和改单一致，改图和装车计划，保留出处。"
+        "人际顾虑 → 上次弄混长宽被批评，这次新文件藏了三天",
+        "共同核查 → 仓库实测与采购变更单都指向七十厘米",
+        "下一次开口 → 印标签的同事说还拿不准，主管挪椅子让她坐近"
       ],
       "boundary": "鼓励提出疑问仍需核查。一次开口不能说明全队都放心，还要看以后不同的人说出坏消息时得到怎样的回应。",
       "reflection": "如果下一条提醒查完发现没有错，主管怎么回应可能影响大家以后是否还愿意说？"
@@ -10900,20 +11710,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "同一支剧团，怎样接住新的演出邀请？",
-      "diagramTitle": "从小门到院子",
+      "diagramTitle": "剧团怎样学会接小场地的戏",
       "diagramSteps": [
-        "发现",
-        "投入",
-        "调整"
+        "识别反复出现的需求",
+        "选择投入",
+        "调整人手和工具",
+        "检验能否按时开演",
+        "持续收集反馈"
       ],
       "diagramStepNotes": [
-        "来信里不止一次出现小场地。大台过不了门，也来不及重装。",
-        "拿出一次排练和两块薄板，试出半小时能装好的轻台。",
-        "保留礼堂大台，定期评估新请求。试过院子，再决定暂缓买架子。"
+        "把被拒的邀请放在一起看，能发现旧舞台挡住了哪些机会。",
+        "让出一次排练的时间，先验证轻舞台能否解决共同难题。",
+        "拆成可携带的部件，加侧帘、编号码，让其他人也能搭。",
+        "同时核对门宽、装台时间和孩子坐下后看到的画面。",
+        "定期对照新邀请和演出困难，决定何时再改、何时等更多信息。"
       ],
       "mapping": [
-        "发现 → 来信里不止一次出现小场地。大台过不了门，也来不及重装。",
-        "调整 → 保留礼堂大台，定期评估新请求。试过院子，再决定暂缓买架子。"
+        "需求线索 → 活动室、阅读角甚至客厅都曾来问",
+        "试验的价值 → 从孩子的高度看，汤姆的鞋跟着狐狸一起鞠躬",
+        "克制投入 → 院里一阵风掀起侧帘，只有两封询问，剧团暂缓做新架子"
       ],
       "boundary": "一次试演或例会不能证明长期有这种能力。还要看往后能否持续识别变化并调整。",
       "reflection": "如果很多学校想在走廊看戏，剧团可以请谁带来哪些信息，再决定试什么？"
@@ -10957,20 +11772,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How can the same company take new kinds of bookings?",
-      "diagramTitle": "From a small doorway to the yard",
+      "diagramTitle": "How a company learns to play smaller rooms",
       "diagramSteps": [
-        "Notice",
-        "Commit",
-        "Adapt"
+        "Spot recurring demand",
+        "Choose a commitment",
+        "Rework tools and roles",
+        "Test the setup",
+        "Keep learning"
       ],
       "diagramStepNotes": [
-        "Small venues keep asking. The big stage won’t fit or go up in time.",
-        "One rehearsal and two boards yield a stage the crew can put up in half an hour.",
-        "Keep the hall stage. Review new enquiries regularly. Test outdoors and hold off on buying a frame."
+        "Review declined invitations together to see which opportunities the old stage rules out.",
+        "Trade a rehearsal for a trial of a lightweight stage that might fit several venues.",
+        "Portable parts, side curtains and numbers let more crew members put the stage together.",
+        "Check doorway width, setup time and the view from a child’s seat.",
+        "Review new requests alongside practical difficulties each month to decide what to change and when to wait."
       ],
       "mapping": [
-        "Notice → Small venues keep asking. The big stage won’t fit or go up in time.",
-        "Adapt → Keep the hall stage. Review new enquiries regularly. Test outdoors and hold off on buying a frame."
+        "A pattern in requests → Activity rooms, reading corners and even a living room have asked for shows",
+        "What a trial reveals → At child height Tom’s trainers bow with the fox",
+        "A reason to wait → Wind lifts the curtain in the yard. With only two enquiries, a new frame can wait"
       ],
       "boundary": "One experiment or meeting is insufficient evidence. Look for an ongoing ability to sense change and act on it.",
       "reflection": "If schools keep requesting corridor shows, who might bring useful information and what could the crew test?"
@@ -11047,20 +11867,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "一套灯，周二早上用在哪儿？",
-      "diagramTitle": "十八张照片怎么拍",
+      "diagramTitle": "只有一套灯，周二早上优先为谁拍照",
       "diagramSteps": [
-        "细分",
-        "目标选择",
-        "定位"
+        "按需要分组",
+        "找出稀缺资源",
+        "选择优先对象",
+        "说清选择理由",
+        "用实际选择检验"
       ],
       "diagramStepNotes": [
-        "求职照赶时间，舞蹈老师想换造型，办公室怕耽误上班。",
-        "把周二上午留给办公室，也可能失去舞蹈老师的订单。",
-        "一次上门，同一背景。比起便宜的影棚，省去十八趟出门。"
+        "有人赶截止日期，有人想慢慢试装，也有人最怕员工排队。",
+        "一个助手和一套灯，同一早晨只能服务一个地点。",
+        "把周二留给办公室，就要承受失去另一笔预约的可能。",
+        "把摄影棚搬到会议室，员工只短暂离岗，还能交付风格统一的头像。",
+        "看顾客愿不愿为节省的时间放弃更低的报价。"
       ],
       "mapping": [
-        "细分 → 求职照赶时间，舞蹈老师想换造型，办公室怕耽误上班。",
-        "定位 → 一次上门，同一背景。比起便宜的影棚，省去十八趟出门。"
+        "细分线索 → 求职者中午要照片，舞蹈老师想换三套衣服",
+        "取舍的代价 → 舞蹈老师周六有课，只好另找摄影师",
+        "服务兑现 → 经理拍完就能接回电话，周五网页上的背景一致"
       ],
       "boundary": "只知道这一次服务合适。类似顾客多不多、上门是否合算，还需继续看。",
       "reflection": "若优先为舞蹈老师服务，摄影师会怎样安排和介绍这半天？"
@@ -11106,20 +11931,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "One set of lights, one Tuesday morning.",
-      "diagramTitle": "Eighteen portraits",
+      "diagramTitle": "One set of lights, two competing bookings",
       "diagramSteps": [
-        "Segment",
-        "Target",
-        "Position"
+        "Group by need",
+        "Identify the limit",
+        "Pick a priority",
+        "Offer a clear reason",
+        "Look for a real choice"
       ],
       "diagramStepNotes": [
-        "A job seeker needs speed. A dancer wants changes of clothes. An office wants little disruption.",
-        "Reserve Tuesday morning for the office and risk losing the dancer.",
-        "One visit, one backdrop. The cheaper studio means eighteen trips out."
+        "Some people need speed, some want time to try outfits and others want staff to avoid queues.",
+        "One assistant and one set of lights can cover one location that morning.",
+        "Giving Tuesday to the office means risking another booking.",
+        "A meeting room becomes a studio so staff can get matching portraits with short breaks from work.",
+        "See whether the customer will give up a lower price for the time saved."
       ],
       "mapping": [
-        "Segment → A job seeker needs speed. A dancer wants changes of clothes. An office wants little disruption.",
-        "Position → One visit, one backdrop. The cheaper studio means eighteen trips out."
+        "Different priorities → The job applicant needs a picture by noon. The dance teacher wants to try three outfits",
+        "A trade-off → The dancer teaches on Saturdays and looks elsewhere",
+        "Delivery → The manager returns to her call and Friday’s staff page shows a consistent backdrop"
       ],
       "boundary": "One good match can’t establish the size of the market or whether travel pays for itself.",
       "reflection": "If the photographer chose dancers first, how could she organise and describe that morning?"
@@ -11200,20 +12030,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Suppose each return takes a slot otherwise worth €18.",
-      "diagramTitle": "Offering cards on ten wheels",
+      "diagramTitle": "What a free adjustment can tell a buyer",
       "diagramSteps": [
-        "Premium",
-        "One return",
-        "Four returns"
+        "Find the hidden difference",
+        "Check the promise",
+        "Count the premium",
+        "Compare the cost of honoring it",
+        "Assess the signal"
       ],
       "diagramStepNotes": [
-        "Six euros extra per wheel brings in sixty.",
-        "One half-hour appointment is worth eighteen.",
-        "Four half-hour appointments are worth seventy-two, more than the extra sixty."
+        "Two freshly rebuilt wheels run true. How soon each needs attention is hard to see.",
+        "One free adjustment within sixty days of ordinary commuting has value if riders can book it.",
+        "Charging €78 instead of €72 adds €6 per wheel, or €60 on ten rebuilds.",
+        "If every slot could sell for €18, one return takes €18 of appointment time and four take €72.",
+        "If frequent returns eat up the premium, shops with more returns have a harder time offering the same promise. That can give buyers a clue."
       ],
       "mapping": [
-        "Premium → Six euros extra per wheel brings in sixty.",
-        "Four returns → Four half-hour appointments are worth seventy-two, more than the extra sixty."
+        "A difficult comparison → Both display wheels spin smoothly",
+        "Credibility → The fitter saves 4.30 for the cardholder and asks the paying customer about five",
+        "Evidence of different costs → Of ten recent rebuilds at each shop, one came back to the shop offering free adjustments and four to the shop taking rush jobs"
       ],
       "boundary": "Ten wheels are a small sample. Slots may go unsold. Unenforceable promises or similar costs weaken the signal. Neither the card nor the price guarantees quality.",
       "reflection": "If there are always spare appointments, how much might the promise tell you?"
@@ -11256,20 +12091,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "假定每个回调时段都能另收十八欧元。",
-      "diagramTitle": "给十只轮子都配卡",
+      "diagramTitle": "免费回调为什么可能透露质量",
       "diagramSteps": [
-        "加价",
-        "回调一次",
-        "回调四次"
+        "找出看不见的差别",
+        "衡量承诺价值",
+        "估算多收的金额",
+        "比较兑现成本",
+        "判断信号强弱"
       ],
       "diagramStepNotes": [
-        "每只多收六欧元，十只多收六十。",
-        "占用一个三十分钟的预约，按一次十八欧元估算。",
-        "四个三十分钟的预约合计七十二，超过多收的六十。"
+        "新轮子都转得稳，过些日子要不要调还看不出来。",
+        "正常通勤六十天内免费调一次，能约到时间才用得上。",
+        "若从七十二欧元改收七十八欧元，每只多收六欧元，十只一共多收六十欧元。",
+        "假如每个时段都能另卖十八欧元，一次回调占去十八，四次就占去七十二。",
+        "回调多的店若难靠加价补回成本，兑现同样承诺就更难，买家能据此多作一层判断。"
       ],
       "mapping": [
-        "加价 → 每只多收六欧元，十只多收六十。",
-        "回调四次 → 四个三十分钟的预约合计七十二，超过多收的六十。"
+        "眼下难分辨 → 两家店门口刚编好的轮子转起来一样稳",
+        "承诺可信度 → 师傅把四点半留给持卡人，请付费顾客改约五点",
+        "成本差异的线索 → 最近各十只轮子中，提供免费回调的店回来一只，接急单的店回来四只"
       ],
       "boundary": "十只样本很小，空档未必卖得掉。若承诺难兑现或两家成本差不多，信号就弱。卡片和高价都不能保证质量。",
       "reflection": "如果店里随时都有空档，赠一次回调还能传达多少信息？"
@@ -11371,40 +12211,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？",
     "module": {
       "intro": "Consider ten similar cafés.",
-      "diagramTitle": "How many extra renewals?",
+      "diagramTitle": "What is one extra renewal worth?",
       "diagramSteps": [
-        "Usual service",
-        "Two extra",
-        "One extra"
+        "Value a renewal",
+        "Estimate the baseline",
+        "Count only the gain",
+        "Deduct all extra costs",
+        "Test the estimates"
       ],
       "diagramStepNotes": [
-        "Five of ten might stay. Expected contribution averages €50 per café.",
-        "Seven of ten would mean €70 on average. Less €18 leaves €52, up €2.",
-        "Six of ten would mean €60. Less €18 leaves €42, down €8."
+        "Subtract roasting and delivery costs from the coming year’s orders and convert the contribution to today’s money. Each renewal is worth about €100.",
+        "With usual service, about five of ten similar cafés might stay.",
+        "Keeping seven adds two renewals worth €200. Keeping six adds only €100.",
+        "Ten visits at €18 cost €180. The first estimate leaves a €20 gain and the second an €80 loss.",
+        "Compare later renewals among similar cafés receiving the two kinds of service."
       ],
       "mapping": [
-        "Usual service → Five of ten might stay. Expected contribution averages €50 per café.",
-        "One extra → Six of ten would mean €60. Less €18 leaves €42, down €8."
+        "Past and future → Despite a stack of old orders, Elm is trying a rival’s beans",
+        "Extra cost → The sample and machine adjustment cost €18 together",
+        "An open outcome → Thursday’s tasting is booked but Elm’s weekly space in the van is empty"
       ],
       "boundary": "This is a one-year estimate based on assumptions. Past orders, one tasting or a single renewal cannot measure the service’s effect.",
       "reflection": "If two groups have very different histories of changing suppliers, what might go wrong in a direct comparison?"
     },
     "moduleZh": {
       "intro": "先按十家情况相近的店来算。",
-      "diagramTitle": "多留几家才够",
+      "diagramTitle": "多留一家咖啡馆值多少钱",
       "diagramSteps": [
-        "照常服务",
-        "多留两家",
-        "只多留一家"
+        "估算续约贡献",
+        "估计原有续约",
+        "只算新增部分",
+        "扣除全部投入",
+        "用比较修正估计"
       ],
       "diagramStepNotes": [
-        "估计十家留五家，平均每家预期贡献五十欧元。",
-        "十家留七家，平均七十。扣掉每家十八，还剩五十二，比原来多二。",
-        "十家留六家，平均六十。扣掉十八，剩四十二，比原来少八。"
+        "从未来一年的订单扣掉烘焙和配送成本，折到今天，每家续约约值一百欧元。",
+        "十家相似的店照常服务，估计已有五家会留下。",
+        "若加强服务留住七家，新增两家值两百欧元。留住六家就只多一百。",
+        "十家各花十八欧元，总共一百八十。前一种估计净多二十，后一种净少八十。",
+        "让情况相近的店分别接受两种服务，比较之后各有多少家续约。"
       ],
       "mapping": [
-        "照常服务 → 估计十家留五家，平均每家预期贡献五十欧元。",
-        "只多留一家 → 十家留六家，平均六十。扣掉十八，剩四十二，比原来少八。"
+        "过去与未来 → 旧订单厚厚一摞，榆树今年却在试别家的豆子",
+        "额外投入 → 试烘豆和上门调机合计十八欧元",
+        "尚待观察 → 约好周四试喝，车里每周放订单的格子还空着"
       ],
       "boundary": "这是基于假设的一年估算。旧订单、一次试喝或一家续约都不能证明这项服务提高了多少续约机会。",
       "reflection": "两组店以前选供货商的习惯差很远，直接比较续约率会有什么问题？"
@@ -11476,20 +12326,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Which tasks can run together?",
-      "diagramTitle": "Twenty minutes before singing",
+      "diagramTitle": "Which message needs action before the first note?",
       "diagramSteps": [
-        "Send help",
-        "Verify in parallel",
-        "Delegate or defer"
+        "Identify immediate harm",
+        "Check the possible scale",
+        "Match people to tasks",
+        "Make time for other work",
+        "Revise the plan"
       ],
       "diagramStepNotes": [
-        "Jo opens the side door and stays for other arrivals.",
-        "Sam checks live bookings. The desk prepares a paper backup and resumes online check-in once the fresh link works.",
-        "The host edits the slide. A receipt needed next week is promised by noon."
+        "A visitor cannot get in. Each minute of delay raises the chance of missing the start.",
+        "A blank page calls for a check of how many bookings remain in the system.",
+        "One person goes to the door, the booking specialist checks the list and the desk stays on the call.",
+        "Hand off what someone else can do and give a deadline for work that can wait.",
+        "Once both the booking desk and the caller confirm the records, use the checked live list."
       ],
       "mapping": [
-        "Send help → Jo opens the side door and stays for other arrivals.",
-        "Delegate or defer → The host edits the slide. A receipt needed next week is promised by noon."
+        "A known barrier → Mrs Green sends a photo from the ramp after several tries at the door button",
+        "A gap in the backup → Yesterday’s printout misses Helen’s morning booking",
+        "Two checks → Sam finds the name and Helen sees it through the new link"
       ],
       "boundary": "Another blank page might have a different cause. Confirmed missing records would call for new priorities based on scale and time remaining.",
       "reflection": "If the printout misses today’s bookings, who could investigate while someone else checks people in?"
@@ -11537,20 +12392,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "哪些事能分头做？",
-      "diagramTitle": "开唱前二十分钟",
+      "diagramTitle": "开场前的消息该先处理哪一条",
       "diagramSteps": [
-        "先派人",
-        "同时核对",
-        "分出去或稍后做"
+        "识别已经发生的影响",
+        "核查可能扩大的影响",
+        "按能力分工",
+        "安排可以等的事",
+        "根据新消息调整"
       ],
       "diagramStepNotes": [
-        "乔去侧门接格林太太，留在门口等后来的人。",
-        "山姆查实时记录，前台备好纸名单。新链接可用后，继续在线签到。",
-        "主持人自己改字。下周才用的收据约好中午前开。"
+        "门外有人进不来，等待每多一分钟，错过开场的可能就更大。",
+        "链接一片空白，先查后台还有多少报名记录。",
+        "能到门边的人先接人，管理报名的人查名单，前台继续照应来电。",
+        "能交给别人做的当场交接，可以晚办的说好完成时间。",
+        "后台和报名者都确认后，用核过的现行名单签到。"
       ],
       "mapping": [
-        "先派人 → 乔去侧门接格林太太，留在门口等后来的人。",
-        "分出去或稍后做 → 主持人自己改字。下周才用的收据约好中午前开。"
+        "明确受阻 → 格林太太发来坡道旁的照片，按钮按了几次门都没开",
+        "备用资料有缺口 → 昨天的打印名单没有今天早上报名的海伦",
+        "双向核实 → 山姆找到了名字，海伦打开新链接也看到了自己"
       ],
       "boundary": "类似消息未必每次都是链接问题。若多人的记录确实缺失，就要按影响和剩余时间重排工作。",
       "reflection": "如果纸名单漏了今天新报名的几个人，谁适合接着查，谁能先帮大家签到？"
@@ -11625,20 +12485,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Read the version number alongside the effective time.",
-      "diagramTitle": "Which sheet belongs on the clipboard?",
+      "diagramTitle": "Which form applies today?",
       "diagramSteps": [
-        "Four",
-        "Two",
-        "Three"
+        "Find the official copy",
+        "Read the status",
+        "Check the start time",
+        "Keep the source of each entry",
+        "Switch together"
       ],
       "diagramStepNotes": [
-        "A working draft. The instructions are still changing.",
-        "Paper remains current on Sunday. Staff transfer entries and record their sources.",
-        "Approved for Monday at nine, when the scan page and both desks switch together."
+        "Check the page maintained for reception. Search results can include drafts.",
+        "The number tracks revisions. Approval tells you whether a version is cleared for use as planned.",
+        "Compare the date and hour of use with the scheduled switch.",
+        "When a wrong form has been used, carry the valid details into the register and note where they came from.",
+        "At the agreed time check that the supporting page works and change forms at both desks."
       ],
       "mapping": [
-        "Four → A working draft. The instructions are still changing.",
-        "Three → Approved for Monday at nine, when the scan page and both desks switch together."
+        "Draft status → The back of Version Four reveals it is still a draft",
+        "Effective date → Paper Version Two applies on Sunday. Version Three starts at nine on Monday",
+        "Traceable entries → Names, visitor numbers and times from three forms each have a source note"
       ],
       "boundary": "Activation may depend on other processes. Retention and access should follow organisational rules and the sensitivity of the records.",
       "reflection": "If nine arrives before the scan page is ready, who could confirm the fallback procedure?"
@@ -11685,20 +12550,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "把版本号和生效时间放到一起看。",
-      "diagramTitle": "夹板上该放哪一张",
+      "diagramTitle": "今天到底该用第几版表格",
       "diagramSteps": [
-        "第四版",
-        "第二版",
-        "第三版"
+        "认准发布处",
+        "区分所处阶段",
+        "核对生效时刻",
+        "注明原始记录",
+        "同步切换"
       ],
       "diagramStepNotes": [
-        "协作草稿，说明仍在修改。",
-        "周日仍用纸表，误填的记录转入登记簿并注明出处。",
-        "已经批准，周一九点扫码页开放时，两处前台一起启用。"
+        "从负责更新的入口查当前要求，搜索结果可能夹着草稿。",
+        "版本号标示修改次序，批准状态说明能否按计划启用。",
+        "把使用当天的时间与规定的切换时间相对照。",
+        "遇到误填的表，把有效信息转入当天登记簿并注明出处。",
+        "到了约定时间，还要确认配套页面可用，各处再一起换表。"
       ],
       "mapping": [
-        "第四版 → 协作草稿，说明仍在修改。",
-        "第三版 → 已经批准，周一九点扫码页开放时，两处前台一起启用。"
+        "草稿标志 → 翻到背面才看见第四版还在起草",
+        "日期的作用 → 星期日仍用纸质第二版，第三版周一九点才启用",
+        "记录可追溯 → 三份误填表上的姓名、编号和时间转录后都注明了来源"
       ],
       "boundary": "启用还会依赖其他流程就绪。原始记录由谁保管、保留多久和谁能看，要按机构规定和资料敏感程度处理。",
       "reflection": "如果时间到了，扫码页还没开，前台应向谁核实备用办法？"
@@ -11772,20 +12642,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who needs to check which change?",
-      "diagramTitle": "Trace the effects",
+      "diagramTitle": "How six signatures cost a delivery slot",
       "diagramSteps": [
-        "Earlier process",
-        "Cost",
-        "Revised process"
+        "Trace the change",
+        "Keep useful checks",
+        "Count waiting time",
+        "Work back from the deadline",
+        "Fit checks to the change"
       ],
       "diagramStepNotes": [
-        "Even when sound and pricing are unchanged, all six sign in sequence.",
-        "At 3.53 seven minutes remain. The upload needs at least eight, so pickup replaces delivery.",
-        "The office routes checks by impact. For a corrected name the editor checks the badge and reception checks the sign-in list."
+        "Find where the edited detail appears and whose work depends on it.",
+        "People with related duties can catch changes a single editor might overlook.",
+        "With signatures in sequence, one unavailable person can hold up every step that follows.",
+        "An upload that can take ten minutes needs that time reserved before the four o’clock cutoff.",
+        "Ask what else changes and have the people responsible verify the affected materials."
       ],
       "mapping": [
-        "Earlier process → Even when sound and pricing are unchanged, all six sign in sequence.",
-        "Revised process → The office routes checks by impact. For a corrected name the editor checks the badge and reception checks the sign-in list."
+        "Useful coordination → A room change once prompted someone to check the signs at the school gate",
+        "An unnecessary wait → The department never appears on the sound sheet, yet everyone waits for the technician",
+        "Cost of delay → Signing ends at 3.53. The eight-to-ten-minute upload misses the van and two boxes travel by tram"
       ],
       "boundary": "Required approvals and safety checks still apply. When effects are unclear, ask the relevant people. The number of letters changed is a poor guide.",
       "reflection": "If one digit changes in a room number, whose work might change with it?"
@@ -11831,20 +12706,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "同一张绿单，哪些人真的要核对？",
-      "diagramTitle": "把改动追到具体材料",
+      "diagramTitle": "六个签名怎样挤掉送货时间",
       "diagramSteps": [
-        "先前",
-        "代价",
-        "后来"
+        "追踪改动范围",
+        "保留必要核对",
+        "算上等待",
+        "倒推最迟时间",
+        "让核对随任务改变"
       ],
       "diagramStepNotes": [
-        "即使技术表和报价不变，也按顺序等所有人签。",
-        "三点五十三分还剩七分钟，上传至少八分钟，没赶上配送。",
-        "办公室按影响安排核对。改学员姓名，编辑看胸牌，前台看签到页。"
+        "看改掉的内容还出现在哪些文件里，谁的工作会跟着变。",
+        "相互依赖的岗位一起查，能防止改了一处漏了另一处。",
+        "每个人都得按顺序签字，暂时联系不上的人也会拖住后续工作。",
+        "上传可能花十分钟，四点要传完，就得为上传留出这十分钟。",
+        "先问还会影响什么，再安排经手人核对受影响的材料。"
       ],
       "mapping": [
-        "先前 → 即使技术表和报价不变，也按顺序等所有人签。",
-        "后来 → 办公室按影响安排核对。改学员姓名，编辑看胸牌，前台看签到页。"
+        "有用的协调 → 上次换教室，有人想起校门口的指示牌",
+        "多余的等待 → 部门名不在音响单上，大家却在等调音师",
+        "等待的后果 → 三点五十三才签完，上传需八到十分钟，次日得自己搬两箱手册"
       ],
       "boundary": "机构要求的审批和必要的安全核对仍要执行。影响不明时要找相关人查清，不能只看改了几个字。",
       "reflection": "如果教室号码只改了一位数字，哪些人的工作可能要跟着变？"
@@ -11939,40 +12819,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。",
     "module": {
       "intro": "Check who asked for the missing sizes.",
-      "diagramTitle": "A blue four and three calls",
+      "diagramTitle": "How to calculate a quarter’s inventory turnover",
       "diagramSteps": [
-        "Last quarter",
-        "Two-week trial",
-        "New order"
+        "Match the period",
+        "Use the same valuation",
+        "Calculate the ratio",
+        "Notice what is missing",
+        "Check each size"
       ],
       "diagramStepNotes": [
-        "48,000 divided by 12,000 gives about four turns.",
-        "Two sizes ran out for two days. Three shops called. One bought elsewhere.",
-        "Keep fortnightly deliveries, carry more of those sizes and keep checking shortages."
+        "Use the cost of goods sold and average inventory for the same quarter.",
+        "Measure both at cost so the selling markup does not inflate turnover.",
+        "€48,000 divided by €12,000 gives four. The cost of sales equals four times average stock.",
+        "Less inventory can raise the ratio, but a sale lost to a stockout never enters the sales figures.",
+        "Read turnover alongside days out of stock and unfilled requests before changing an order."
       ],
       "mapping": [
-        "Last quarter → 48,000 divided by 12,000 gives about four turns.",
-        "New order → Keep fortnightly deliveries, carry more of those sizes and keep checking shortages."
+        "Money tied up in stock → Smaller deliveries free an entire row of Mira’s shelves",
+        "Limited substitutes → The next bin is full but the discs are one size too large",
+        "Unrecorded demand → Three shops called. Mira wrote ‘Bought elsewhere’ beside Hugh’s entry."
       ],
       "boundary": "Average inventory is an estimate. Two weeks and a quarter aren’t directly comparable. Faster turnover alone proves neither higher profit nor more reliable supply.",
       "reflection": "Some sizes sit untouched while others run out. What could one turnover figure for the entire range hide?"
     },
     "moduleZh": {
       "intro": "架子空出来以后，再看看谁来问过。",
-      "diagramTitle": "蓝色的四和三通电话",
+      "diagramTitle": "一个季度的库存周转率怎样算",
       "diagramSteps": [
-        "上一季",
-        "试行两周",
-        "新订单"
+        "选同一期间",
+        "统一计价",
+        "求出倍数",
+        "看数字会漏掉什么",
+        "按品种补查"
       ],
       "diagramStepNotes": [
-        "四万八千除以一万二千，周转约四次。",
-        "两种规格缺了两天，三家来问，一家已去别处买。",
-        "维持两周一送，常用的两种多留几盒，继续核对缺货。"
+        "用上季度卖出货物的成本，配上那个季度的平均库存。",
+        "两边都按进货成本算，避免把售价中的加价也当作周转。",
+        "四万八千除以一万二千，销售成本相当于平均库存的四倍。",
+        "减少库存可能提高比率，但缺货时没做成的生意不会进销售记录。",
+        "把缺货天数、未满足的询问和周转率放在一起，决定哪些尺寸需要多订。"
       ],
       "mapping": [
-        "上一季 → 四万八千除以一万二千，周转约四次。",
-        "新订单 → 维持两周一送，常用的两种多留几盒，继续核对缺货。"
+        "存货占用 → 改小批量送货后，米拉腾出一排架子",
+        "品种不能互换 → 隔壁格子明明有货，尺寸却大了一号",
+        "遗漏的需求 → 三家来电问货，米拉在老何那行记下“别家买了”"
       ],
       "boundary": "平均库存是估算。两周和一季不能直接比，周转加快也不能单独证明赚钱更多或交货更可靠。",
       "reflection": "同一排货里，有的尺寸落灰，有的常缺，光看整排的周转率会漏掉什么？"
@@ -12044,20 +12934,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Compare sales with orders.",
-      "diagramTitle": "Eight extra on the truck",
+      "diagramTitle": "Why selling four extra boxes adds eight to the next order",
       "diagramSteps": [
-        "Sales",
-        "Stock target",
-        "Order"
+        "Set the baseline",
+        "Update the forecast",
+        "Raise the target",
+        "Subtract stock on hand",
+        "Compare the swings"
       ],
       "diagramStepNotes": [
-        "A rise from 20 to 24 brings the two-week average to 22.",
-        "Two weeks of sales now means 44 instead of 40.",
-        "With 16 left, order 28. Replace 24 sales and add four to stock."
+        "At twenty sales a week, two weeks of stock means forty boxes after delivery.",
+        "Sales of twenty and twenty-four average twenty-two boxes a week.",
+        "Two weeks at that rate raises desired stock from forty to forty-four.",
+        "Selling twenty-four leaves sixteen. Reaching forty-four now takes an order of twenty-eight.",
+        "Four extra sales plus four extra boxes of desired stock add eight to the warehouse order."
       ],
       "mapping": [
-        "Sales → A rise from 20 to 24 brings the two-week average to 22.",
-        "Order → With 16 left, order 28. Replace 24 sales and add four to stock."
+        "Customer demand → Two counts of the receipts confirm twenty-four sales",
+        "The stock increase → Forty fit on the regular shelf and four sit on the spare rack",
+        "What the warehouse sees → Sales fall from twenty-four to twenty as orders fall from twenty-eight to twenty"
       ],
       "boundary": "This assumes no backlog and full delivery on Monday. Different forecasts or delivery schedules may change the effect. Sharing sales helps explain the order.",
       "reflection": "If 24 sold but the shop still wanted only 40 after delivery, how many should it order?"
@@ -12106,20 +13001,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "把实卖和订货分成两列。",
-      "diagramTitle": "货车上的八盒从哪来",
+      "diagramTitle": "多卖四盒，为什么要多订八盒",
       "diagramSteps": [
-        "实卖",
-        "备货",
-        "下单"
+        "确定平日基准",
+        "更新销量预测",
+        "提高备货目标",
+        "扣除剩余库存",
+        "比较两种波动"
       ],
       "diagramStepNotes": [
-        "每周二十变成二十四。最近两周平均每周二十二。",
-        "要留两周用量，目标从四十变成四十四。",
-        "剩十六，补二十八。二十四补实卖，四盒垫高库存。"
+        "每周卖二十盒，留两周用量，收货后就该有四十盒。",
+        "近两周卖二十和二十四盒，平均每周二十二盒。",
+        "按新的周均数备两周，从四十提高到四十四盒。",
+        "这周卖出二十四，剩十六。要补到四十四，得订二十八盒。",
+        "销量比平时多四盒，备货目标又多四盒，上游订单合计多八盒。"
       ],
       "mapping": [
-        "实卖 → 每周二十变成二十四。最近两周平均每周二十二。",
-        "下单 → 剩十六，补二十八。二十四补实卖，四盒垫高库存。"
+        "实卖的凭据 → 小票数了两次，实卖二十四盒",
+        "库存的增量 → 原架装满四十盒，备用架还放四盒",
+        "上游看到的变化 → 实卖从二十四回到二十，订货从二十八回到二十"
       ],
       "boundary": "这里假定没有欠货、周一一次到齐。换预测办法和交期，放大的幅度也会变。分享销量能帮仓库看懂订单。",
       "reflection": "如果卖了二十四盒，店里仍只想备到四十，应该订几盒？"
@@ -12216,41 +13116,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve.",
     "overallZh": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。",
     "module": {
-      "intro": "Two empty stools and only one taker for the pair.",
-      "diagramTitle": "Two prices for a day pass",
+      "intro": "Why can’t both friends buy the same ticket at the same price?",
+      "diagramTitle": "Why one day pass costs five euros more than the other",
       "diagramSteps": [
-        "Compare access",
-        "Group prices",
-        "Attendance"
+        "Compare the service",
+        "Check the costs",
+        "Consider alternatives",
+        "Set prices by group",
+        "Keep the groups separate"
       ],
       "diagramStepNotes": [
-        "Same hours, benches, tools and cost to serve.",
-        "Students pay seven euros, other visitors twelve. The desk checks eligibility.",
-        "New students come. One would-be visitor takes a lamp home."
+        "Check the hours, seats and tools each ticket covers.",
+        "The two visitors cost the same to host, so the €5 difference needs another explanation.",
+        "Students can queue at school. Some regulars would still come at a higher price.",
+        "The workshop sets its own prices and tests €7 for students and €12 for others.",
+        "Name and student card checks limit the use of discounted passes by other people."
       ],
       "mapping": [
-        "Compare access → Same hours, benches, tools and cost to serve.",
-        "Attendance → New students come. One would-be visitor takes a lamp home."
+        "Equal access → Ellen offers both visitors a whole day with the same tools",
+        "A limit on sharing → A graduate who returned the student card cannot use a friend’s discount",
+        "Demand response → Three classmates visit for the first time while the other stool by the door stays empty"
       ],
       "boundary": "Status doesn’t reveal each person’s willingness to pay. Profit also depends on volumes, costs, verification time and lost customers.",
       "reflection": "If the cheaper ticket only lasted two hours, would a price gap alone lead to the same conclusion?"
     },
     "moduleZh": {
-      "intro": "同样一天，两把凳子只坐满一把。",
-      "diagramTitle": "一张通行证的两个价钱",
+      "intro": "同样能待上一整天，为什么两个人买不到同价的票？",
+      "diagramTitle": "两张全天票为什么差五欧元",
       "diagramSteps": [
-        "比较服务",
-        "分组定价",
-        "看看谁来"
+        "核对买到的服务",
+        "排查成本差异",
+        "识别不同需求",
+        "按身份定价",
+        "维持分组"
       ],
       "diagramStepNotes": [
-        "都能用一天，桌子和工具相同，接待成本也一样。",
-        "学生七欧元，其他人十二，进门核对身份。",
-        "有学生愿意试，原想一起来的人把灯拎回了家。"
+        "先比较使用时长、可选座位和工具，看看两张票给的权利是否相同。",
+        "接待两人的成本相同，五欧元价差另有来源。",
+        "学生有机会回学校排队，有些常客愿意出更高的价钱。",
+        "能自己定价的工坊用学生身份分组，试行七欧元和十二欧元两档。",
+        "入场查名字和证件，限制别人借学生身份使用低价票。"
       ],
       "mapping": [
-        "比较服务 → 都能用一天，桌子和工具相同，接待成本也一样。",
-        "看看谁来 → 有学生愿意试，原想一起来的人把灯拎回了家。"
+        "同等服务 → 艾琳说两张票都能待一整天，工具随便用",
+        "低价票的限制 → 毕业交回学生证后，朋友代买也过不了查验",
+        "需求反应 → 三名同学初次到场，门边另一把凳子却空着"
       ],
       "boundary": "身份不能说明每个人愿付多少。判断利润还要查票量、成本、查验用时和流失的顾客。",
       "reflection": "如果便宜的票只能用两小时，还能光凭票价不同作同样判断吗？"
@@ -12319,20 +13229,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Follow the card around the bench.",
-      "diagramTitle": "Learning at the long bench",
+      "diagramTitle": "How one leak becomes shared workshop knowledge",
       "diagramSteps": [
-        "Try together",
-        "Record together",
-        "Keep improving"
+        "Gather around a problem",
+        "Ask a better question",
+        "Observe together",
+        "Capture the discovery",
+        "Let others improve it"
       ],
       "diagramStepNotes": [
-        "Use an old log entry to reproduce the fingering and watch both sides.",
-        "Sketch the leak and make room for notes about the change of fingering and when to call for help.",
-        "Someone adds a follow-up box. The former beginner helps the next trainee."
+        "Regular meetings let a repairer bring a difficult instrument to colleagues who have seen similar faults.",
+        "A drawing of two notes suggests playing the transition to reproduce a fault a single key check misses.",
+        "One person repeats the fingering as another watches for light from a different angle. Together they can explain the puff of air.",
+        "Draw the fault in the log and leave space on a repair card for students to name both notes.",
+        "Colleagues add follow-up checks. A learner becomes a partner for the next trainee."
       ],
       "mapping": [
-        "Try together → Use an old log entry to reproduce the fingering and watch both sides.",
-        "Keep improving → Someone adds a follow-up box. The former beginner helps the next trainee."
+        "Shared practice → Woodwind repairers gather at the long bench on Tuesdays",
+        "A newcomer contributes → One week into the job, the repairer designs a card",
+        "Knowledge in use → When a trainee gets a good note first time, someone offers to watch the other side"
       ],
       "boundary": "One favour or a notebook alone is weak evidence. Look for repeated use, discussion and revision.",
       "reflection": "A new baker learns how to judge a rise. What would show that colleagues later learned from her too?"
@@ -12377,20 +13292,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "看看卡片先后经过谁的手。",
-      "diagramTitle": "长桌边学会的事",
+      "diagramTitle": "一次漏光，怎样让大家都学到一招",
       "diagramSteps": [
-        "一起试",
-        "一起记",
-        "接着改"
+        "围绕共同难题",
+        "借旧例提问",
+        "一起观察",
+        "把经验存下来",
+        "让使用者接着改"
       ],
       "diagramStepNotes": [
-        "从维修簿里找到线索，照学生的指法操作，两边一起看。",
-        "画下漏光时刻，卡上留位置记录换音和需要帮忙的时机。",
-        "同事添回访栏，原来的新手也能陪下一位试。"
+        "几位维修师定期聚在一起，能拿眼前的疑难请教做过类似活的人。",
+        "把前人画下的两个音带回这次试吹，试着重现单独按键查不到的毛病。",
+        "一人重做换音动作，另一人换角度看漏光，两种视角合在一起解释气声。",
+        "在维修簿里添图，报修卡上给学生留出写两个音的位置。",
+        "同事补上回访，学过这招的人又陪下一名新手试。"
       ],
       "mapping": [
-        "一起试 → 从维修簿里找到线索，照学生的指法操作，两边一起看。",
-        "接着改 → 同事添回访栏，原来的新手也能陪下一位试。"
+        "共同实践 → 周二修木管的人都聚到长桌边",
+        "新手贡献 → 刚来一周的维修员画出了报修卡",
+        "经验在流动 → 实习生第一次试吹正常，身旁已有人愿意帮看另一侧"
       ],
       "boundary": "一次援手或一本簿子不足以说明有这样的共同体。办法要持续使用、交流和修订。",
       "reflection": "新来的面包师学到一个判断发酵的办法。怎样看出以后同事也从她身上学到了东西？"
@@ -12466,20 +13386,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Follow the tray along two routes.",
-      "diagramTitle": "Who takes over?",
+      "diagramTitle": "Who acts first on a return?",
       "diagramSteps": [
-        "Routine return",
-        "Today’s run",
-        "Exception"
+        "Identify who can decide",
+        "Spot exceptions",
+        "Set the sequence",
+        "Check the cutoff",
+        "Report the stage reached"
       ],
       "diagramStepNotes": [
-        "For sealed goods up to €50 with complete proof, the counter checks and approves first.",
-        "If Bea logs it by 2.30, accounts can include it at three.",
-        "Damaged goods or returns over €50 go on the review shelf for a manager."
+        "The counter can approve ordinary returns up to €50 with a seal intact and complete paperwork.",
+        "Damaged goods or items above the limit go to the review shelf for a manager’s decision.",
+        "For ordinary returns the counter approves first. The stockroom can then log the item.",
+        "Only items logged by 2.30 make the three o’clock run. An eligible return can still miss it.",
+        "Tell the customer whether the item is approved, logged or queued for a refund."
       ],
       "mapping": [
-        "Routine return → For sealed goods up to €50 with complete proof, the counter checks and approves first.",
-        "Exception → Damaged goods or returns over €50 go on the review shelf for a manager."
+        "Authority left unused → The €49 sheets qualify but the green button sits untouched for nearly half an hour",
+        "The missing handoff → The photo of the seal comes back on the tray while Bea waits for approval",
+        "An exception → Bea takes the chipped €65 vase to the review shelf"
       ],
       "boundary": "These are shop rules. Clear roles still require information, access and help with exceptions. Queued refunds may not have reached customers yet.",
       "reflection": "A handover says only “Follow up refund.” What else does the next person need to know?"
@@ -12527,20 +13452,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "同一只托盘，两条不同的路。",
-      "diagramTitle": "谁先接手",
+      "diagramTitle": "退款流程里谁先接手",
       "diagramSteps": [
-        "普通件",
-        "当天批次",
-        "例外件"
+        "认清决定权",
+        "判断是否例外",
+        "排好交接顺序",
+        "对准批次截止时间",
+        "确认进到哪一步"
       ],
       "diagramStepNotes": [
-        "五十欧元以内，未拆封、凭证齐全，柜台先核准。",
-        "贝娅两点半前登记，财务可排进三点的退款批次。",
-        "破损或超过五十欧元，先放待判架，由主管决定。"
+        "五十欧元以内、未拆封、凭证齐全的普通退货可以由柜台批准。",
+        "破损或超额的货物要放到待判架，由主管决定。",
+        "普通退货由柜台先批，仓库看到批准才能接着登记。",
+        "两点半前登记好的才能进三点那批。满足退货条件也可能赶不上。",
+        "向顾客说明已批准、已登记还是已排进退款队列。"
       ],
       "mapping": [
-        "普通件 → 五十欧元以内，未拆封、凭证齐全，柜台先核准。",
-        "例外件 → 破损或超过五十欧元，先放待判架，由主管决定。"
+        "权限和操作脱节 → 四十九欧元的床单符合条件，绿键却亮了近半小时",
+        "等错了信号 → 封条照片跟着托盘回来，贝娅还在等批准",
+        "例外路径 → 六十五欧元的花瓶缺了口，贝娅把它送到待判架"
       ],
       "boundary": "这些是店内约定。分工明确还需要信息、系统权限和能处理例外的人。入列也不保证已到账。",
       "reflection": "换班时只留一句“跟进退款”，接班的人还要知道哪些事？"
@@ -12614,20 +13544,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "The thickness feels familiar. Why has the fold changed?",
-      "diagramTitle": "Turning the layout",
+      "diagramTitle": "How to find a clean fold on unfamiliar card",
       "diagramSteps": [
-        "Routine",
-        "Small test",
-        "Full sample"
+        "Notice a mismatch",
+        "Suggest a test",
+        "Compare one sheet",
+        "Revise the layout",
+        "Test the finished job"
       ],
       "diagramStepNotes": [
-        "The old layout leaves a white line on new stock. More pressure doesn’t solve it.",
-        "Two pieces of one sheet are folded lengthwise and across. The crosswise fold works better.",
-        "The card stands. Each sheet fits one fewer name and pickup moves back fifteen minutes."
+        "Paper of similar thickness cracks and springs back when folded on the old layout.",
+        "The fold may now run across the fibers. A fold along the grain might behave differently.",
+        "Fold pieces lengthwise and across the same sheet. Compare whitening and springback.",
+        "Turn the layout ninety degrees to follow the grain. At four names per sheet instead of five, forty cards take two extra sheets.",
+        "Print one whole card and check that it stands unsupported and reads clearly from a distance."
       ],
       "mapping": [
-        "Routine → The old layout leaves a white line on new stock. More pressure doesn’t solve it.",
-        "Full sample → The card stands. Each sheet fits one fewer name and pickup moves back fifteen minutes."
+        "Limits of routine → Pressing harder on a scrap makes the white line worse",
+        "A clue to the principle → Under the light, fibers on the old stock follow its fold",
+        "A practical check → The customer can still read her mother’s upright card from the doorway"
       ],
       "boundary": "This test covers one batch and design. Other stock needs checking. The old layout may still suit the original stock.",
       "reflection": "For a larger place card, what would you check before choosing a layout?"
@@ -12672,20 +13607,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "纸厚差不多，折痕为什么变了？",
-      "diagramTitle": "把桌牌转过来",
+      "diagramTitle": "换了卡纸，怎样找回平整的折痕",
       "diagramSteps": [
-        "旧办法",
-        "小试验",
-        "验整张"
+        "发现旧办法失灵",
+        "提出可检验的解释",
+        "同纸比较",
+        "调整整版",
+        "回到实际用途"
       ],
       "diagramStepNotes": [
-        "换纸后原版面折口发白，更用力压也没解决。",
-        "同一张纸取两块，一块沿长边折，一块横折。横折更顺。",
-        "转版后桌牌站稳，每张纸少排一个名字，取货推迟一刻钟。"
+        "纸厚相近，按老版面压折却会发白、回弹。",
+        "折线与纸张纤维的相对方向可能变了，值得试试顺纹折。",
+        "取同一张纸，分别沿长边和横向折，比较白痕与回弹。",
+        "版面转九十度使折线顺纹，每张纸从五个名字减到四个，四十人就要多用两张纸。",
+        "印一张完整桌牌，松手后检查能否站稳、从远处看清。"
       ],
       "mapping": [
-        "旧办法 → 换纸后原版面折口发白，更用力压也没解决。",
-        "验整张 → 转版后桌牌站稳，每张纸少排一个名字，取货推迟一刻钟。"
+        "熟练动作的局限 → 在废边上加力，白线反而更显眼",
+        "原理的线索 → 灯下旧纸的细纹顺着原折线走",
+        "实际检验 → 来客一直退到门口，母亲的名字还立得端正"
       ],
       "boundary": "只验证了这批纸和这个版面。换材料要复查，旧纸仍可沿用原办法。",
       "reflection": "做了一批更大的桌牌，要检查哪些条件才能决定用哪一版？"
@@ -12758,20 +13698,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who can move the line?",
-      "diagramTitle": "One measure for both sides",
+      "diagramTitle": "What authority is needed to widen a walkway?",
       "diagramSteps": [
-        "Published rule",
-        "Independent review",
-        "At the sale"
+        "Find the rule in force",
+        "Distinguish reasons from powers",
+        "Check exceptions",
+        "Seek independent review",
+        "Decide again and apply the rule"
       ],
       "diagramStepNotes": [
-        "This town requires 1.8 metres. A written order can temporarily increase the width in specified circumstances.",
-        "No special order covers Saturday. The reviewer removes the demand and sends the plan back for reconsideration.",
-        "The four tables are approved. Legs and boxes must still stay clear of the lane."
+        "Check how much space the town’s published rule requires stalls to leave.",
+        "Past crowding explains the concern. Changing the standard requires authority.",
+        "Works or major events can justify a temporary order. Check whether one covers this sale.",
+        "The town’s separate review office can examine the basis for the demand and set it aside if unsupported.",
+        "The permits desk reconsiders the plan. Even after approval the sellers must keep the walkway clear."
       ],
       "mapping": [
-        "Published rule → This town requires 1.8 metres. A written order can temporarily increase the width in specified circumstances.",
-        "At the sale → The four tables are approved. Legs and boxes must still stay clear of the lane."
+        "Ordinary requirement → The first line leaves 1.8 metres and the officer moves it another 40 centimetres",
+        "Missing authority → There is a photo of a crowd but no written order for Saturday",
+        "A duty for sellers → The parent and daughter move the table and boxes after the officer spots a leg over the line"
       ],
       "boundary": "This fictional process illustrates one part of the rule of law. Powers, exceptions and procedures vary. Review alone cannot ensure every rule is just.",
       "reflection": "If a temporary order existed, what would tell you whether it covered this sale?"
@@ -12816,20 +13761,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "谁能移动这条线？",
-      "diagramTitle": "两次用同一把尺",
+      "diagramTitle": "临时加宽通道要有什么依据",
       "diagramSteps": [
-        "公开规则",
+        "找到现行规则",
+        "区分理由与权限",
+        "核查例外",
         "独立复核",
-        "现场执行"
+        "重新决定并执行"
       ],
       "diagramStepNotes": [
-        "小镇要求留一米八，特定情形可用书面决定临时加宽。",
-        "查不到周六适用的特别决定，复核室撤掉重画要求，交回窗口重审。",
-        "获批摆四张桌子，桌脚和箱子仍要留在线内。"
+        "先看小镇公布的要求，明确摊位本来要留多宽。",
+        "过去的拥堵解释了担忧，能否改变标准还要找授权。",
+        "遇到施工或大型活动可有临时决定，还得确认决定是否覆盖这次义卖。",
+        "镇里由独立于许可窗口的复核室查明依据，撤销缺少依据的要求。",
+        "许可窗口按适用规则重审，获批后摆桌也得守住通道。"
       ],
       "mapping": [
-        "公开规则 → 小镇要求留一米八，特定情形可用书面决定临时加宽。",
-        "现场执行 → 获批摆四张桌子，桌脚和箱子仍要留在线内。"
+        "一般要求 → 原线离路边一米八，许可员向里挪了四十厘米",
+        "缺少特别依据 → 找到了堵路照片，却没有这个周六的书面决定",
+        "规则也约束摊主 → 许可员指出桌脚越线，两人把桌子和书箱挪了回去"
       ],
       "boundary": "虚构小镇只示范了法治的一环。不同地方的权限、例外和程序有别。能复核也不保证每条规则都公正。",
       "reflection": "假如临时决定确实存在，怎样查它是否适用于这次义卖？"
@@ -12905,22 +13855,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "比较两案中真正影响决定的事实。",
-      "diagramTitle": "那一行字改变了什么",
+      "diagramTitle": "同一条判例规则为什么有两种结果",
       "diagramSteps": [
-        "先看约束力",
-        "再看约定",
-        "核对条件"
+        "先查约束力",
+        "提取规则",
+        "找出关键差别",
+        "逐项核对条件",
+        "据此得出裁定"
       ],
       "diagramStepNotes": [
-        "故事里的小额法庭遇到同一法律问题，须遵循本地上诉法院的规则。",
-        "背面只允许更换装回去封不严的泵口软管，上限二十五欧元。",
-        "照片、旧管和维修记录支持无法密封，收费十八欧元。"
+        "故事里的小额法庭遇到同一法律问题，要遵循本地上诉法院确立的规则。",
+        "维修单要求事先同意，装上零件本身不能代替顾客的同意。",
+        "旧案没有事先同意，新案维修单背面有附条件的授权。",
+        "看更换的是哪根管、是否封不严、金额是否超出约定。",
+        "旧案店家没拿到同意，新案的授权涵盖这项维修，因而收费结果不同。"
       ],
       "mapping": [
-        "先看约束力 → 故事里的小额法庭遇到同一法律问题，须遵循本地上诉法院的规则。",
-        "核对条件 → 照片、旧管和维修记录支持无法密封，收费十八欧元。"
+        "容易误认的相同点 → 两个顾客都没接到事先询问的电话",
+        "条件有证据 → 旧管裂口与拆机照片相合，记录写明封不严",
+        "金额在约定内 → 签字确认的上限是二十五欧元，实际收费十八欧元"
       ],
-      "boundary": "虚构案件只展示一种关系。旧案能约束、仅供参考或不适用，取决于法院层级、管辖范围、法律问题和关键事实。签名也不能自动使任何收费成立。",
+      "boundary": "这里用的是虚构案件。旧案有多大约束力，要看法院层级、管辖范围、法律问题和关键事实。签过名也要看具体同意了什么。",
       "reflection": "如果修理店换的是另一处软管，原来的授权能直接回答收费问题吗？"
     },
     "referencesZh": [
@@ -12964,22 +13919,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Compare the facts that matter to the decision.",
-      "diagramTitle": "The line beside the signature",
+      "diagramTitle": "How one precedent leads to two outcomes",
       "diagramSteps": [
-        "Authority",
-        "Terms",
-        "Evidence"
+        "Check whether it binds",
+        "Identify the rule",
+        "Find the material difference",
+        "Check each condition",
+        "Apply the same rule"
       ],
       "diagramStepNotes": [
-        "This fictional small claims court must follow the local appeals court’s rule on the same legal question.",
-        "The authorisation covers a pump hose that won’t seal on refitting, up to €25.",
-        "The photo, hose and repair notes support the failure to seal. The charge is €18."
+        "In this story the small claims court must follow the local appeals court on the same legal question.",
+        "The repair slip requires prior agreement. Fitting a part cannot supply that agreement by itself.",
+        "The earlier case lacked consent. The new slip carries conditional permission on the back.",
+        "Identify the hose, the reason it needed replacement and the price limit.",
+        "The first shop lacked consent. The second repair falls within the customer’s advance permission, so the charge stands."
       ],
       "mapping": [
-        "Authority → This fictional small claims court must follow the local appeals court’s rule on the same legal question.",
-        "Evidence → The photo, hose and repair notes support the failure to seal. The charge is €18."
+        "A misleading similarity → Neither customer received a call asking first",
+        "Evidence of the condition → The split matches the repair photo and the notes record a failed seal",
+        "The price limit → The signed limit is €25 and the bill is €18"
       ],
-      "boundary": "Whether an earlier decision binds, persuades or is inapplicable depends on hierarchy, jurisdiction, legal questions and material facts. A signature alone needn’t justify every charge.",
+      "boundary": "These cases are fictional. The force of a precedent depends on the courts involved, jurisdiction, legal questions and material facts. Even with a signature, check what the customer agreed to.",
       "reflection": "If the shop replaced a different hose, would this authorisation settle the issue?"
     },
     "references": [
@@ -13064,20 +14024,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "把店家的主张和能查到的时间放在一起。",
-      "diagramTitle": "裂口何时出现",
+      "diagramTitle": "裂口的时间不明，索赔怎样判",
       "diagramSteps": [
-        "出租前",
-        "三小时后",
-        "第二天"
+        "明确待证事实",
+        "确定谁负举证责任",
+        "确定证明标准",
+        "比较各段证据",
+        "分清裁定与事实"
       ],
       "diagramStepNotes": [
-        "照片只有正面，试开机没有检查后脚。",
-        "小票记下归还时间，当场没开箱。",
-        "照片证实有裂口。最后使用者和次晨发现都是线索，仍未说服听证员。"
+        "店家要证明的是后脚在出租的三个小时里裂了。",
+        "这场听证由要求赔偿的店家拿出证据并说服听证员。",
+        "要让听证员相信，租期内裂开的可能性大于其他时间裂开的可能性。",
+        "最后使用和次日发现都是线索，出租前和归还时后脚的状态仍不清楚。",
+        "证据没有达到标准，索赔被驳回，裂口形成的时刻依旧未知。"
       ],
       "mapping": [
-        "出租前 → 照片只有正面，试开机没有检查后脚。",
-        "第二天 → 照片证实有裂口。最后使用者和次晨发现都是线索，仍未说服听证员。"
+        "争议时段 → 周五晚六点十分租出，九点十分归还",
+        "照片的盲区 → 出租前只拍到正面，后脚照片拍于次日",
+        "缺少交接检查 → 店员归还时把硬箱放上架，没开箱"
       ],
       "boundary": "现实中的责任和标准随司法辖区、案件和具体争点变化。充分连贯的间接证据也可能证明事实。",
       "reflection": "假如多一张归还时的后脚照片，能缩小哪段时间的疑问？"
@@ -13124,20 +14089,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Compare the claim with what each moment reveals.",
-      "diagramTitle": "When did the crack appear?",
+      "diagramTitle": "How a claim can fail while the timing stays unknown",
       "diagramSteps": [
-        "Before hire",
-        "Three hours later",
-        "Next morning"
+        "Define the disputed fact",
+        "Assign the burden",
+        "Set the standard",
+        "Weigh the timeline",
+        "Ruling and remaining doubt"
       ],
       "diagramStepNotes": [
-        "The photo shows the front. A power check leaves the back feet unexamined.",
-        "A receipt records return. Nobody opens the case then.",
-        "The photo shows a crack. Last use and next-day discovery carry weight but don’t persuade this officer."
+        "The shop claims the rear foot cracked during the three-hour rental.",
+        "In this hearing the shop seeking payment must present evidence and persuade the officer.",
+        "The officer must find the damage more likely to have occurred during the rental than outside those three hours.",
+        "Last use and discovery the next morning carry weight. The condition of the foot before and immediately after rental remains unknown.",
+        "The evidence falls short, so the claim fails. The time of damage remains open."
       ],
       "mapping": [
-        "Before hire → The photo shows the front. A power check leaves the back feet unexamined.",
-        "Next morning → The photo shows a crack. Last use and next-day discovery carry weight but don’t persuade this officer."
+        "Disputed interval → The projector went out at 6.10 and came back at 9.10 on Friday evening",
+        "A blind spot → The earlier photo shows only the front. The rear foot appears in a photo the next day",
+        "A missing check → The employee shelved the returned case unopened"
       ],
       "boundary": "This hearing is fictional. Burdens and standards vary by jurisdiction, type of case and particular issue. A chain of indirect evidence may be sufficient.",
       "reflection": "How could a photo of the rear foot taken at return narrow the uncertainty about timing?"
@@ -13218,20 +14188,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两个盒子上的线为什么都画在十二颗？",
-      "diagramTitle": "纸花园的一代",
+      "diagramTitle": "八棵都活着，下一代的比例怎么变了",
       "diagramSteps": [
-        "开始",
-        "结籽",
-        "新苗"
+        "起点有差异",
+        "干旱时的繁殖差异",
+        "合计后代数",
+        "性状传给后代",
+        "比较两代比例"
       ],
       "diagramStepNotes": [
-        "四棵厚蜡叶，四棵薄蜡叶，各占一半。",
-        "干春天的卡片规定每棵分别结四颗、两颗，合起来十六颗和八颗。",
-        "种子都长成和亲本同型的苗。二十四棵中有十六棵厚蜡叶，占三分之二。"
+        "八棵亲本中厚蜡叶和薄蜡叶各四棵，原本各占一半。",
+        "干旱春天里两种都能结籽，厚蜡叶每棵结四颗，薄蜡叶每棵结两颗。",
+        "厚蜡叶一组结十六颗，薄蜡叶一组结八颗。",
+        "卡片规定每颗种子都成苗，新苗的蜡层厚薄跟亲本相同。",
+        "厚蜡叶在新苗中占二十四分之十六，也就是三分之二。"
       ],
       "mapping": [
-        "开始 → 四棵厚蜡叶，四棵薄蜡叶，各占一半。",
-        "新苗 → 种子都长成和亲本同型的苗。二十四棵中有十六棵厚蜡叶，占三分之二。"
+        "平分的参照 → 两个盒子装到十二颗的位置都有铅笔线",
+        "成活相同 → 季节卡写着八棵都活到结籽",
+        "种群发生变化 → 原来八棵叶子没变，新苗里厚蜡叶那排是另一排的两倍长"
       ],
       "boundary": "虚构卡片把遗传和存活简化了。换了环境或幼苗成活情况，结果可能不同。",
       "reflection": "若厚蜡叶的种子只有一半长成新苗，薄蜡叶的全部长成，两排会怎样？"
@@ -13272,23 +14247,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why did both pencil lines mark twelve beads?",
-      "diagramTitle": "One generation in the garden",
+      "diagramTitle": "How the next generation changes when all eight parents survive",
       "diagramSteps": [
-        "Start",
-        "Seeds",
-        "Seedlings"
+        "Initial variation",
+        "Different seed output",
+        "Count the offspring",
+        "Pass on the trait",
+        "Compare generations"
       ],
       "diagramStepNotes": [
-        "Four thick coatings, four thin. Half of each.",
-        "In the card’s dry spring each thick-coated plant makes four seeds, each thin-coated plant two. Sixteen and eight in all.",
-        "All inherit the parent type. Sixteen of twenty-four have thick wax, now two thirds."
+        "Four parents have thick wax coatings and four have thin ones. Each type starts at one half.",
+        "In the dry spring both types reproduce. Each thick-coated plant makes four seeds and each thin-coated plant makes two.",
+        "The thick-coated group produces sixteen seeds and the thin-coated group eight.",
+        "The card says every seed grows and each seedling inherits its parent’s coating.",
+        "Thick coatings now account for sixteen of the twenty-four seedlings, or two thirds."
       ],
       "mapping": [
-        "Start → Four thick coatings, four thin. Half of each.",
-        "Seedlings → All inherit the parent type. Sixteen of twenty-four have thick wax, now two thirds."
+        "A reference for equal shares → Both boxes have a pencil mark at twelve beads",
+        "Equal survival → The season card says all eight plants live to set seed",
+        "Population change → The original leaves stay the same while one new row is twice as long as the other"
       ],
       "boundary": "The fictional card simplifies inheritance and survival. Conditions and seedling survival can change the outcome.",
-      "reflection": "If only half the thick-coated plants’ seeds grew and every other seed grew, how would the rows compare?"
+      "reflection": "If half the seeds from thick-coated plants sprouted and all the seeds from thin-coated plants sprouted, how would the rows compare?"
     },
     "references": [
       {
@@ -13360,20 +14340,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "蓝灯没灭，肩膀怎么慢下来了？",
-      "diagramTitle": "从两条温度线看变化",
+      "diagramTitle": "冷风还在，发抖为什么会减弱",
       "diagramSteps": [
-        "变冷",
-        "调节",
-        "回升"
+        "区分内外温度",
+        "偏离平常范围",
+        "增加产热",
+        "减少散热",
+        "体温接近平常范围后放缓"
       ],
       "diagramStepNotes": [
-        "模型内部的温度线向下走。",
-        "肌肉颤动多产热，皮肤的小血管收缩帮助减少散热。",
-        "内部温度接近平常范围，颤动和血管收缩减弱，冷风仍在吹。"
+        "空气温度是外部条件，模型要维持的是体内温度。",
+        "冷风使身体散热，内部温度下降，调节反应增强。",
+        "肌肉发抖时产生更多热，帮助补回散失的热量。",
+        "皮肤血管收窄，流向皮肤的血减少，带到体表散失的热也减少。",
+        "体内温度回升，偏离程度变小，发抖减轻，皮肤血管也稍稍放松。"
       ],
       "mapping": [
-        "变冷 → 模型内部的温度线向下走。",
-        "回升 → 内部温度接近平常范围，颤动和血管收缩减弱，冷风仍在吹。"
+        "外部条件仍在 → 冷风蓝灯亮着，空气温度线一直平着",
+        "反应最强时 → 回放里体内温度最低时，肩膀抖得最凶",
+        "逐渐恢复 → 爸爸到场前，体内温度线已靠近平常范围"
       ],
       "boundary": "模型省去了许多过程。短时间回升不能预言接下来会怎样，调节能力也有范围。",
       "reflection": "若只能看见肩膀不再抖，能判定冷风关了吗？还想看什么？"
@@ -13416,20 +14401,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why do the shivers ease with the blue light still on?",
-      "diagramTitle": "Two temperature lines",
+      "diagramTitle": "Why shivering eases while the cold wind continues",
       "diagramSteps": [
-        "Cooling",
-        "Response",
-        "Recovery"
+        "Separate two temperatures",
+        "A drop from the usual range",
+        "Produce more heat",
+        "Lose less heat",
+        "Negative feedback"
       ],
       "diagramStepNotes": [
-        "The internal temperature falls.",
-        "Shivering muscles generate extra heat. Narrower skin vessels help reduce heat loss.",
-        "As the internal temperature approaches its usual range, both responses ease. The wind continues."
+        "Air temperature is an outside condition. The model regulates the temperature inside the body.",
+        "Cold air draws heat away. As internal temperature falls, the response grows stronger.",
+        "Shivering muscles generate extra heat to help replace what was lost.",
+        "Narrower skin vessels reduce blood flow near the surface, allowing less heat to escape.",
+        "As internal temperature approaches its usual range, the smaller gap calls for less shivering and skin vessels relax a little."
       ],
       "mapping": [
-        "Cooling → The internal temperature falls.",
-        "Recovery → As the internal temperature approaches its usual range, both responses ease. The wind continues."
+        "A continuing disturbance → The blue light stays on and the air temperature line stays flat",
+        "Peak response → On replay the strongest shaking coincides with the lowest internal temperature",
+        "Recovery → The inside temperature line is nearly back to its usual range before Dad arrives"
       ],
       "boundary": "The model leaves out many processes. Regulation has limits and a brief recovery cannot predict what happens next.",
       "reflection": "If all you could see were still shoulders, could you conclude the wind had stopped? What else would you check?"
@@ -13501,20 +14491,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两个品种都多长了，为什么箭头要分开？",
-      "diagramTitle": "两周里平均多长多少",
+      "diagramTitle": "为什么同一次升温要画两支箭头",
       "diagramSteps": [
-        "深绿苗",
-        "浅绿苗",
-        "等量合并"
+        "分别比较两种苗",
+        "比较深绿苗",
+        "比较浅绿苗",
+        "比较反应幅度",
+        "辨别合并均值"
       ],
       "diagramStepNotes": [
-        "从十厘米到十六厘米，相差六厘米。",
-        "从八厘米到十厘米，相差两厘米。",
-        "每个品种在两边各有六盆。两组均值九厘米和十三厘米，相差四厘米。"
+        "同一品种的苗都从一棵母株扦插而来，凉台暖台各六盆，比较两周的平均生长量。",
+        "凉台长十厘米，暖台长十六厘米，平均多长六厘米。",
+        "凉台长八厘米，暖台长十厘米，平均多长两厘米。",
+        "分别比较两台上的平均生长量，两个品种的增幅相差四厘米，显示品种和温度的交互。",
+        "两种合算从九到十三，平均多长四厘米。这个四代表整体增幅，碰巧与两组增幅之差相同。"
       ],
       "mapping": [
-        "深绿苗 → 从十厘米到十六厘米，相差六厘米。",
-        "等量合并 → 每个品种在两边各有六盆。两组均值九厘米和十三厘米，相差四厘米。"
+        "比较条件 → 两张台子的灯光、浇水相同",
+        "合并会掩盖差别 → 原来一支箭头写四厘米，分开后写六和二",
+        "个体仍需实测 → 弟弟在竹签上标出这一盆最高的叶子"
       ],
       "boundary": "例子中的数字是虚构均值。真实比较还要看各盆的差异和其他环境条件，无法凭均值保证单盆高度。",
       "reflection": "若两个品种原本高矮不同，变暖后都多长三厘米，这组数据还显示反应幅度不同吗？"
@@ -13557,20 +14552,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Both grow more. Why use two arrows?",
-      "diagramTitle": "Average extra growth in two weeks",
+      "diagramTitle": "Why warming calls for two arrows",
       "diagramSteps": [
+        "Compare like plants",
         "Dark leaves",
         "Pale leaves",
-        "Equal groups combined"
+        "Compare responses",
+        "Read the pooled result"
       ],
       "diagramStepNotes": [
-        "From ten centimeters to sixteen, a difference of six.",
-        "From eight to ten, a difference of two.",
-        "Six pots of each type per bench. The two averages are nine and thirteen, a difference of four."
+        "Each variety comes from cuttings of one parent plant. For each variety, compare mean growth over two weeks in six pots per bench.",
+        "Average growth rises from 10 cm on the cool bench to 16 cm on the warm one, a gain of 6 cm.",
+        "Average growth rises from 8 to 10 cm, a gain of 2 cm.",
+        "The gains differ by 4 cm. The size of the response to warmth depends on the variety.",
+        "Overall growth rises from 9 to 13 cm. This average gain of 4 cm happens to equal the gap between the two responses."
       ],
       "mapping": [
-        "Dark leaves → From ten centimeters to sixteen, a difference of six.",
-        "Equal groups combined → Six pots of each type per bench. The two averages are nine and thirteen, a difference of four."
+        "Comparable conditions → Both benches get the same light and water",
+        "A hidden difference → The original arrow says four. The new arrows say six and two",
+        "Individual variation → The brother marks the highest leaf of his own plant on a stick"
       ],
       "boundary": "These are fictional averages. Real comparisons consider variation among pots and other environmental differences. One plant may differ from the average.",
       "reflection": "Suppose both varieties grow three extra centimeters in warmth from different starting heights. Would the responses differ on this scale?"
@@ -13640,21 +14640,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "酶催化用能量门槛更低的反应路径，加快反应。乳糖酶帮助乳糖与水反应，形成葡萄糖和半乳糖。它们一起尝起来可能比原先的乳糖甜。"
     ],
     "moduleZh": {
-      "intro": "糖勺没动，杯子里发生了什么变化？",
-      "diagramTitle": "奶盒背后的小字",
+      "intro": "糖勺没动，牛奶在奶厂经历了什么？",
+      "diagramTitle": "为什么没加糖也能尝出更多甜味",
       "diagramSteps": [
-        "本来就有",
-        "在奶厂",
-        "下一轮"
+        "找到反应物",
+        "酶与乳糖结合",
+        "降低能量门槛",
+        "产物释放",
+        "联系味觉"
       ],
       "diagramStepNotes": [
-        "牛奶里本来含乳糖。",
-        "乳糖与乳糖酶短暂结合，分解过程加快。",
-        "两种小糖离开后，仍然有效的乳糖酶能再帮下一颗乳糖反应。"
+        "牛奶本来含有乳糖，处理时还有水参与。",
+        "乳糖能在乳糖酶上适合它的位置结合。",
+        "酶提供一条较容易发生的反应路径，加快乳糖的水解。",
+        "一分子乳糖与水反应，形成葡萄糖和半乳糖。产物离开，酶还能继续作用。",
+        "这两种糖一起尝起来可能更甜，即使制作者没多加一勺糖。"
       ],
       "mapping": [
-        "本来就有 → 牛奶里本来含乳糖。",
-        "下一轮 → 两种小糖离开后，仍然有效的乳糖酶能再帮下一颗乳糖反应。"
+        "味道的线索 → 两次用同样的可可粉和奶量，今天却尝着甜些",
+        "处理的证据 → 牛奶盒注明“经乳糖酶处理”和“未添加糖”",
+        "反复使用的比喻 → 小鱼撕开一对连票，又伸手去拿下一对"
       ],
       "boundary": "撕票只比喻反复帮忙。酶改变反应速度，在相同条件下不改变平衡位置。有没有另加糖要查标签。",
       "reflection": "若饮品尝起来甜些，要区分原有的糖变化与另加糖，能查哪些信息？"
@@ -13702,21 +14707,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "An enzyme speeds a reaction by providing a route with a lower energy barrier. Lactase helps lactose react with water to form glucose and galactose. Together they may taste sweeter than the original lactose."
     ],
     "module": {
-      "intro": "What changed in the cup while the spoon stayed clean?",
-      "diagramTitle": "Small print on a milk carton",
+      "intro": "What happened to the milk at the dairy while the sugar spoon stayed clean?",
+      "diagramTitle": "How milk can taste sweeter without added sugar",
       "diagramSteps": [
-        "Already there",
-        "At the dairy",
-        "Next round"
+        "Identify the ingredients",
+        "Bind the sugar",
+        "Lower the barrier",
+        "Release the products",
+        "Connect to taste"
       ],
       "diagramStepNotes": [
-        "Milk naturally contains lactose.",
-        "Lactose binds briefly to lactase. The reaction runs faster.",
-        "After the sugars leave, active lactase can help another lactose molecule react."
+        "Milk already contains lactose and the water that takes part in the reaction.",
+        "Lactose can bind at a suitable site on the enzyme lactase.",
+        "The enzyme provides a route requiring less activation energy, speeding up the reaction with water.",
+        "A lactose molecule reacts with water to form glucose and galactose. They leave the enzyme free to act again.",
+        "Together these sugars can taste sweeter even without another spoonful of sugar."
       ],
       "mapping": [
-        "Already there → Milk naturally contains lactose.",
-        "Next round → After the sugars leave, active lactase can help another lactose molecule react."
+        "A sensory clue → The cocoa powder and amount of milk match yesterday’s, yet today’s batch tastes sweeter",
+        "Evidence of treatment → The carton says “Treated with lactase” and “No added sugar”",
+        "Repeated use → May tears one pair of tickets apart and reaches for another"
       ],
       "boundary": "Ticket tearing illustrates repeated use only. An enzyme changes the rate without shifting equilibrium under the same conditions. Check the label for added sugar.",
       "reflection": "What evidence might distinguish a change in existing sugars from added sugar in a sweeter drink?"
@@ -13793,20 +14803,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "同一盒蛋清，怎么一盆还能留住尖儿，一盆只剩白块？",
-      "diagramTitle": "两把打蛋器",
+      "diagramTitle": "蛋清怎样托住气泡，又为什么渗水",
       "diagramSteps": [
-        "刚开始",
-        "停下来",
-        "继续打"
+        "原有结构",
+        "打入空气",
+        "形成薄膜",
+        "聚集过度",
+        "功能改变"
       ],
       "diagramStepNotes": [
-        "两盆蛋清来自同一个盒子。",
-        "气泡被薄膜围住，泡沫能维持小尖儿的形状。",
-        "另一盆过度聚集，出现白块和水圈。"
+        "蛋清里的许多蛋白质起初处于折叠状态。",
+        "搅打产生大量气泡，一些蛋白质在空气和液体交界处部分展开。",
+        "蛋白质在气泡周围彼此连接，帮助泡沫留住空气，托住小尖儿。",
+        "继续搅打，蛋白质可能抱得过紧，形成较大的团块。",
+        "液体容易从泡沫中分离出来，泡沫难以保持细致的花纹。"
       ],
       "mapping": [
-        "刚开始 → 两盆蛋清来自同一个盒子。",
-        "继续打 → 另一盆过度聚集，出现白块和水圈。"
+        "起点相同 → 两盆蛋清平分自同一盒",
+        "动作分开 → 打蛋器都挂起亮尖时，姐姐停手，另一盆接着打",
+        "状态对照 → 姐姐盆里还有细纹，另一盆边上围着一圈液体"
       ],
       "boundary": "折叠和聚集状态能改变，氨基酸的排列顺序可以保持原样。外观无法确定某种蛋白质的具体结构。",
       "reflection": "若两盆配料也不同，还能只靠这次比较判定是时间长短造成的吗？"
@@ -13862,20 +14877,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why does only one bowl of whites from the same carton hold a peak?",
-      "diagramTitle": "Two beaters",
+      "diagramTitle": "How egg whites hold bubbles and start to leak",
       "diagramSteps": [
-        "Start",
-        "Stop",
-        "Keep beating"
+        "Starting structure",
+        "Beat in air",
+        "Form a film",
+        "Clump too tightly",
+        "A change in function"
       ],
       "diagramStepNotes": [
-        "The two portions come from the same carton.",
-        "Films help hold bubbles in place. A peak keeps its shape.",
-        "Excessive aggregation in the other bowl leaves clumps and a ring of liquid."
+        "Many proteins in egg white begin in a folded shape.",
+        "Whisking creates bubbles. Some proteins unfold partly where air meets liquid.",
+        "Proteins link up around bubbles, helping the foam hold air and support a peak.",
+        "Further beating can draw proteins into large, tight clumps.",
+        "Liquid can separate from the foam, making fine patterns hard to hold."
       ],
       "mapping": [
-        "Start → The two portions come from the same carton.",
-        "Keep beating → Excessive aggregation in the other bowl leaves clumps and a ring of liquid."
+        "Same starting material → The two bowls share one carton equally",
+        "Different treatment → Both beaters show glossy peaks when the older sister stops and the narrator keeps going",
+        "Contrasting results → One bowl holds fine ridges and the other has a ring of liquid"
       ],
       "boundary": "Folding and aggregation can change while the amino acid sequence stays the same. Appearance cannot identify the precise structure of one protein.",
       "reflection": "If the bowls also contained different ingredients, could you attribute the difference to beating time alone?"
@@ -13960,23 +14980,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么领票的人会影响送纸的轮子？",
-      "diagramTitle": "从末端托盘回到第一只轮子",
+      "diagramTitle": "末端的产物怎样让开头慢下来",
       "diagramSteps": [
-        "越积越多",
-        "前面放慢",
-        "取走票"
+        "先后相连",
+        "末端积累",
+        "反馈到上游",
+        "放慢生成",
+        "产物减少，抑制减弱"
       ],
       "diagramStepNotes": [
-        "做好的票压低托盘，带动细杆。",
-        "挡片贴上送纸轮，纸进得慢，新票也出得慢。",
-        "托盘变轻，挡片松开，轮子又快起来。"
+        "代谢途径里，前一步的产物可以供后一步使用。",
+        "当制成的速度超过消耗的速度，末端产物逐渐增多。",
+        "在某些途径中，末端产物能与前面某种酶结合，降低它的活性。",
+        "上游供应变少，后续步骤能得到的原料减少，新产物生成也会慢下来。",
+        "随着产物被消耗，抑制可以减弱，上游反应又能加快。"
       ],
       "mapping": [
-        "越积越多 → 做好的票压低托盘，带动细杆。",
-        "取走票 → 托盘变轻，挡片松开，轮子又快起来。"
+        "产物积累的比喻 → 蓝星票越堆越多，木盘沉下去",
+        "上游受抑 → 细杆顶起挡片，最先送纸的轮子转慢",
+        "抑制可解除 → 捧起整叠票时，开关没动，轮子却快了"
       ],
       "boundary": "细胞用分子相互作用实现调节。减慢新产物生成，不会让已经有的产物立刻消失。",
-      "reflection": "如果票盘还满着，却没人来领，光让机器慢下来能把盘子清空吗？"
+      "reflection": "如果把送纸速度固定下来，票盘里的票增减时，机器的反应会和故事里有什么不同？"
     },
     "referencesZh": [
       {
@@ -14018,23 +15043,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why does collecting tickets affect the paper feed?",
-      "diagramTitle": "From the tray back to the first wheel",
+      "diagramTitle": "How the last product slows an early step",
       "diagramSteps": [
-        "Build up",
-        "Slow down",
-        "Collect"
+        "Linked reactions",
+        "Product builds up",
+        "Feedback to an enzyme",
+        "Production slows",
+        "Inhibition eases"
       ],
       "diagramStepNotes": [
-        "Finished tickets weigh down the tray, moving the rod.",
-        "The flap touches the feed wheel. Paper moves more slowly and fewer new tickets come out.",
-        "The tray gets lighter, the flap retreats and the wheel speeds up."
+        "In a metabolic pathway, one reaction can supply material for the next.",
+        "When production outpaces use, the amount of the end product rises.",
+        "In some pathways the end product can bind to an enzyme earlier in the sequence and reduce its activity.",
+        "With less material coming from upstream, later steps can make new product more slowly.",
+        "As the product is used up, inhibition can weaken and the earlier reaction can speed up again."
       ],
       "mapping": [
-        "Build up → Finished tickets weigh down the tray, moving the rod.",
-        "Collect → The tray gets lighter, the flap retreats and the wheel speeds up."
+        "Buildup in the model → The wooden tray sinks under a stack of blue-star tickets",
+        "An early step slows → The rod pushes a flap against the first feed wheel",
+        "A reversible effect → Lifting the stack speeds up the wheel without touching the switch"
       ],
       "boundary": "Cells use molecular interactions. Slowing production cannot make existing product disappear.",
-      "reflection": "If nobody collects tickets, can slowing the press empty a full tray?"
+      "reflection": "If the paper feed ran at a fixed speed, how would the press respond differently as tickets built up or were collected?"
     },
     "references": [
       {
@@ -14102,20 +15132,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么挪树篱以前多量了一回？",
-      "diagramTitle": "拖车经过果园",
+      "diagramTitle": "从一朵花到果农的收成",
       "diagramSteps": [
-        "看花",
-        "看记录",
-        "留空间"
+        "辨认自然过程",
+        "找出起作用的条件",
+        "比较有无花粉",
+        "果农得到什么",
+        "还有什么待查"
       ],
       "diagramStepNotes": [
-        "有蜜蜂从树篱飞到苹果花上。",
-        "相似的花同样处理，得到合适花粉的那组有更多花开始结果。",
-        "重新量过转弯范围，留住大部分开花的树篱。"
+        "昆虫访花时可能把花粉从一朵花带到另一朵花。",
+        "合适的花粉到达苹果花后，有机会帮助受精和结果。",
+        "两组相似的花都套袋、轻刷，只给其中一组带去合适的花粉。",
+        "更多花开始结果，有望增加果农能采收的苹果。",
+        "树篱可能为昆虫提供花源，要估计它对收成的贡献，还得再观察。"
       ],
       "mapping": [
-        "看花 → 有蜜蜂从树篱飞到苹果花上。",
-        "留空间 → 重新量过转弯范围，留住大部分开花的树篱。"
+        "访花线索 → 一只蜜蜂从树篱白花飞向苹果花",
+        "试验结果 → 带花粉的刷子碰过的那组，更多花下鼓起了小苹果",
+        "取舍的依据 → 量过轮子转弯的弧线，门边只需挪几株"
       ],
       "boundary": "试验显示花粉可能带来的好处，没查明蜜蜂在哪里安家，也没测到这排树篱对收成的贡献。",
       "reflection": "若想了解树篱与访花昆虫的关系，明年可以补哪些观察？"
@@ -14158,20 +15193,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why measure again before moving the hedge?",
-      "diagramTitle": "A trailer in the orchard",
+      "diagramTitle": "From a flower visit to a grower’s harvest",
       "diagramSteps": [
-        "Watch",
-        "Compare",
-        "Make room"
+        "A natural process",
+        "A necessary link",
+        "Compare pollen delivery",
+        "Trace the benefit",
+        "Keep track of uncertainty"
       ],
       "diagramStepNotes": [
-        "A bee moves from hedge flowers to an apple blossom.",
-        "With similar flowers treated alike, more started fruit in the group that received suitable pollen.",
-        "Measuring the turn again leaves most of the flowering hedge in place."
+        "Insects visiting flowers may carry pollen from one bloom to the next.",
+        "Suitable pollen reaching an apple flower can help fertilization and fruit formation.",
+        "Two similar groups are bagged and brushed gently. Only one brush carries suitable pollen.",
+        "More flowers starting to form fruit can mean more apples for the grower to harvest.",
+        "The hedge may provide flowers for insects. Its contribution to the crop still needs study."
       ],
       "mapping": [
-        "Watch → A bee moves from hedge flowers to an apple blossom.",
-        "Make room → Measuring the turn again leaves most of the flowering hedge in place."
+        "A clue from a visit → A bee flies from the hedge to an apple blossom",
+        "Trial result → More tiny apples form in the group touched with the pollen brush",
+        "A practical choice → Measuring the wheel’s turning path shows only a few bushes near the gate need moving"
       ],
       "boundary": "The trial shows a possible benefit of pollen. It cannot locate the bees’ nests or measure this hedge’s contribution to the harvest.",
       "reflection": "What could you observe next year to learn more about the hedge and flower visitors?"
@@ -14241,20 +15281,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么天天有人送水，秦姨的壶却空了？",
-      "diagramTitle": "水箱的一天",
+      "diagramTitle": "六家各打一壶，水位为什么天天降",
       "diagramSteps": [
-        "补进来",
-        "各取十二",
-        "各取九"
+        "查看共用的存水",
+        "比较收益和代价",
+        "合计每天用量",
+        "约定并记录",
+        "检验新的收支"
       ],
       "diagramStepNotes": [
-        "不下雨的这几天，每天送来六十升。",
-        "共取七十二升，每天还要动用十二升存水。",
-        "共取五十四升，每天能存下六升。"
+        "水箱由六家共用，今天取出的水会影响下一家和明天的余量。",
+        "多取一升能多浇自家的菜，存水减少却要大家一起承担。",
+        "每家十二升，六家共取七十二升。每天只补六十升，存水净少十二升。",
+        "每家先取九升，在白板上登记，有额外需要提前商量。",
+        "六家共取五十四升，比补给少六升。没有别的损耗时，存水就能回升。"
       ],
       "mapping": [
-        "补进来 → 不下雨的这几天，每天送来六十升。",
-        "各取九 → 共取五十四升，每天能存下六升。"
+        "先取者的视角 → 早到的人打满一壶后总能看见余水",
+        "共同代价 → 秦姨最后来，铁皮壶只响了一声",
+        "执行的迹象 → 白板上每天六个九，到周日水位升了一截"
       ],
       "boundary": "补水量、各家需要和实际执行都会影响结果。共同使用的资源可以有多种管理办法。",
       "reflection": "若有一家多取三升，其余五家仍各用九升，这一天还剩多少新水？"
@@ -14296,20 +15341,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How can the truck come every day and still leave June’s can empty?",
-      "diagramTitle": "One day at the tank",
+      "diagramTitle": "What six full cans do to a shared tank",
       "diagramSteps": [
-        "In",
-        "Twelve each",
-        "Nine each"
+        "One shared tank",
+        "Who gains and who pays",
+        "Add up withdrawals",
+        "Agree and record",
+        "Check the new balance"
       ],
       "diagramStepNotes": [
-        "Sixty liters arrive daily during the dry spell.",
-        "Six households take seventy-two liters. Twelve come out of reserves.",
-        "Together they take fifty-four. Six can go into reserve."
+        "Six families draw on the same water. Each withdrawal affects the next family and tomorrow’s supply.",
+        "An extra liter helps one garden while the loss of stored water falls on everyone.",
+        "Six lots of twelve make 72 liters. With 60 delivered each day, reserves fall by 12.",
+        "Start with nine liters per family, log each fill and discuss extra needs in advance.",
+        "Six lots of nine make 54 liters. That leaves six liters a day to rebuild reserves if there are no other losses."
       ],
       "mapping": [
-        "In → Sixty liters arrive daily during the dry spell.",
-        "Nine each → Together they take fifty-four. Six can go into reserve."
+        "An early user’s view → There is always water visible after the first full can",
+        "A shared cost → June comes last and hears just one hollow note",
+        "Evidence of follow-through → Six nines appear on the board each day and the tank level rises by Sunday"
       ],
       "boundary": "Supply, needs and actual use can change. Shared resources can be managed in many ways.",
       "reflection": "If one family took three extra liters and the other five stayed at nine, how much of that day’s delivery would remain?"
@@ -14378,20 +15428,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "停踩和补种都做了，为什么只拆一根绳？",
-      "diagramTitle": "两种雨后景象",
+      "diagramTitle": "同样停踩补种，草地为什么恢复得不一样",
       "diagramSteps": [
-        "墙边",
-        "对面",
-        "护住一角"
+        "看扰动留下什么",
+        "根系留得住",
+        "裸地易流失",
+        "损失会反复放大",
+        "观察恢复能否持续"
       ],
       "diagramStepNotes": [
-        "还留着成片草根。雨水渗下，草慢慢长回。",
-        "土和幼苗反复被冲走，新草不易扎下根。",
-        "透水的垫子护住松土，边缘已有一圈新草。"
+        "踩扁以后，根还连着和土已裸露，留下的恢复条件不同。",
+        "草根有助于稳住表土，雨水能渗入，草有机会重新长密。",
+        "雨水沿地面冲走泥土和幼苗，留下更多裸地。",
+        "下一场雨又沿裸地冲刷。这样的循环强到一定程度，单靠停踩可能难以恢复。",
+        "补土、撒种和铺垫后，继续看新苗能否挺过几场雨、裸地能否缩小。"
       ],
       "mapping": [
-        "墙边 → 还留着成片草根。雨水渗下，草慢慢长回。",
-        "护住一角 → 透水的垫子护住松土，边缘已有一圈新草。"
+        "相近的休养安排 → 两边都拉上白绳，也都补过种",
+        "流失的证据 → 台阶边捡到的幼苗根上还沾着泥",
+        "局部恢复 → 垫子旁冒出一圈绿，旁边两道沟仍光着"
       ],
       "boundary": "局部变化无法证明已跨过精确临界点，也不能说明全场已恢复。土质、坡度和天气都可能影响结果。",
       "reflection": "想知道垫子边的草能不能留住，后续几场雨后要看什么？"
@@ -14432,20 +15487,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why remove just one rope after resting and reseeding both lawns?",
-      "diagramTitle": "Two views after rain",
+      "diagramTitle": "Why two resting lawns recover differently",
       "diagramSteps": [
-        "By the wall",
-        "Across the path",
-        "One protected corner"
+        "What survives trampling",
+        "Roots remain",
+        "Exposed ground erodes",
+        "Loss reinforces itself",
+        "Check for lasting recovery"
       ],
       "diagramStepNotes": [
-        "Roots remained. Rain soaked in. Grass returned.",
-        "Repeated loss of soil and seedlings made establishment harder.",
-        "A permeable mat held loose soil. A fringe of green appeared."
+        "Flattened grass with connected roots starts recovery differently from bare soil.",
+        "Roots help hold topsoil in place. Rain can soak in and grass has a chance to fill out again.",
+        "Running water carries soil and seedlings away, exposing more ground.",
+        "The next shower washes over the newly bare ground. If this cycle becomes strong enough, rest alone may no longer restore the lawn.",
+        "After soil, seed and a mat are added, watch whether seedlings survive later rain and bare patches shrink."
       ],
       "mapping": [
-        "By the wall → Roots remained. Rain soaked in. Grass returned.",
-        "One protected corner → A permeable mat held loose soil. A fringe of green appeared."
+        "Similar treatment → Both lawns were roped off and reseeded",
+        "Evidence of loss → Uprooted seedlings by the steps have mud on their roots",
+        "Partial recovery → New green appears by the mat while two grooves beside it stay bare"
       ],
       "boundary": "Local changes cannot establish a precise tipping point or prove full recovery. Soil, slope and weather can all affect results.",
       "reflection": "What would you look for after more rain to see whether the new grass holds on?"
@@ -14517,20 +15577,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "今天能点清的数，和以后能养活的数差在哪儿？",
-      "diagramTitle": "芦湾的蓝脚印",
+      "diagramTitle": "数到九十只，能否说芦湾养得活九十只",
       "diagramSteps": [
-        "数到",
-        "流动",
-        "再看"
+        "先限定计数",
+        "分清数量和去留",
+        "找长期限制",
+        "观察条件变化",
+        "跨时间比较"
       ],
       "diagramStepNotes": [
-        "几次观察的白鹭数量接近九十。",
-        "有的白鹭飞出湾外，另一群从桥头飞进来。",
-        "跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
+        "某天早上的分段点数，记录的是当时在场的鸟。",
+        "有鸟飞出又有鸟飞进，总数相近时也可能换了不少个体。",
+        "能支持多少鸟，取决于可用食物、觅食空间等条件能否持续。",
+        "浅水退去后，鸟能找食的地方可能缩小或转移。",
+        "连续记录水面、食物和鸟群进出，再评估当地能长期支持的数量。"
       ],
       "mapping": [
-        "数到 → 几次观察的白鹭数量接近九十。",
-        "再看 → 跟踪浅水面积、食物、迁入迁出、繁殖和存活情况。"
+        "重复观察 → 前三个星期天都数到九十只上下",
+        "数量背后的流动 → 桥上刚记完飞出去的十来只，又见一群飞进来",
+        "环境在变 → 上周站着鸟的浅水已成干泥，许多鸟挤到一道弯里"
       ],
       "boundary": "承载力可能随环境改变。短期总数稳定还可能与迁移、季节或计数误差有关。",
       "reflection": "若下周仍是九十只，哪些新记录能帮助判断这里长期够不够它们觅食？"
@@ -14588,20 +15653,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What can today’s count tell us about future support?",
-      "diagramTitle": "A blue track at Reed Bay",
+      "diagramTitle": "Can a bay that holds ninety egrets today sustain them?",
       "diagramSteps": [
-        "Count",
-        "Movement",
-        "Return"
+        "Define the count",
+        "Allow for turnover",
+        "Find long-term limits",
+        "Watch conditions change",
+        "Compare over time"
       ],
       "diagramStepNotes": [
-        "Several visits give counts near ninety little egrets.",
-        "Birds leave the bay while another flock arrives.",
-        "Track shallow water, food, arrivals, departures, breeding and survival."
+        "Counting along sections of shore one morning estimates the birds present then.",
+        "Arrivals can replace departures while the total stays much the same.",
+        "The number the bay can support depends on continuing access to resources such as food and feeding space.",
+        "As shallow water recedes, feeding places can shrink or move.",
+        "Track water, food and movements together before estimating how many birds the bay can sustain."
       ],
       "mapping": [
-        "Count → Several visits give counts near ninety little egrets.",
-        "Return → Track shallow water, food, arrivals, departures, breeding and survival."
+        "Repeated observations → Counts on three previous Sundays were close to ninety",
+        "Movement behind the total → A dozen leave by the bridge and another flock comes in",
+        "Changing habitat → Last week’s shallows are dry mud and many birds crowd into one bend"
       ],
       "boundary": "Capacity can change with conditions. Short-term stability could also reflect migration, season or counting errors.",
       "reflection": "If next Sunday brings another ninety, what records would help assess long-term feeding opportunities?"
@@ -14658,20 +15728,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "小斑点旁的叶缘为什么还很完整？",
-      "diagramTitle": "把三层接起来",
+      "diagramTitle": "蜘蛛怎样间接护住一片叶子",
       "diagramSteps": [
-        "蜘蛛",
-        "毛虫",
-        "叶片"
+        "辨清谁吃谁",
+        "建立可比起点",
+        "看中间一层",
+        "再看叶片",
+        "核对整条联系"
       ],
       "diagramStepNotes": [
-        "六个网罩分两种，蜘蛛起始数量不同。",
-        "起初各罩数量相同，五天后蜘蛛多的罩里剩下的较少，录像也拍到捕食。",
-        "对照原来的照片，这些罩里的叶片新损失较少。"
+        "毛虫吃叶子，蜘蛛捕食毛虫，三层靠取食连在一起。",
+        "各罩放入同样的苗和同样多的毛虫，分组改变蜘蛛数量。",
+        "捕食会减少取食的毛虫，蜘蛛较多的罩里可能剩下更少毛虫。",
+        "啃叶的毛虫少了，叶子新损失的面积也可能变小。",
+        "同时比较毛虫数和叶片损失，再用录像查捕食这一步是否发生过。"
       ],
       "mapping": [
-        "蜘蛛 → 六个网罩分两种，蜘蛛起始数量不同。",
-        "叶片 → 对照原来的照片，这些罩里的叶片新损失较少。"
+        "直接作用 → 画面里一只蜘蛛扑住了绿毛虫",
+        "平衡摆放位置 → 门边和窗边都有蜘蛛多和蜘蛛少的罩",
+        "间接影响 → 五天后蜘蛛多的罩里毛虫较少，新缺口加起来也较小"
       ],
       "boundary": "六个罩还可能有未测差异。捕食者、替代食物和季节都可能影响真实食物网里的结果。",
       "reflection": "如果毛虫变少，叶片却被另一种虫吃掉更多，还能只靠这三层解释吗？"
@@ -14713,20 +15788,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why was the edge beside the spot still intact?",
-      "diagramTitle": "Three levels",
+      "diagramTitle": "How spiders can protect leaves indirectly",
       "diagramSteps": [
-        "Spiders",
-        "Caterpillars",
-        "Leaves"
+        "Trace the feeding links",
+        "Match the starting conditions",
+        "Check the middle level",
+        "Check the leaves",
+        "Examine the whole chain"
       ],
       "diagramStepNotes": [
-        "Six cages start with different numbers of spiders in two groups.",
-        "Equal at first, fewer remain after five days in cages with more spiders. Video also shows predation.",
-        "Photographs show less new loss in those cages."
+        "Caterpillars eat leaves and spiders eat caterpillars. Feeding connects all three levels.",
+        "Use the same seedlings and initial number of caterpillars in each cage while varying spider numbers.",
+        "Predation can reduce the number of feeding caterpillars. Cages with more spiders may have fewer caterpillars left.",
+        "With fewer caterpillars feeding, less leaf area may be lost.",
+        "Compare caterpillar counts and leaf loss together, then check the video for actual predation."
       ],
       "mapping": [
-        "Spiders → Six cages start with different numbers of spiders in two groups.",
-        "Leaves → Photographs show less new loss in those cages."
+        "A direct effect → A spider pounces on a green caterpillar on camera",
+        "Balancing location → Both spider groups have cages near the door and the window",
+        "An indirect effect → After five days the cages with more spiders have fewer caterpillars and smaller total losses of leaf area"
       ],
       "boundary": "Six cages may differ in unmeasured ways. Other predators, alternative foods and seasons can alter the outcome.",
       "reflection": "If another insect ate more leaves as caterpillars declined, could three levels alone explain the result?"
@@ -14797,20 +15877,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "保留三米宽的路，还能怎样安排补种？",
-      "diagramTitle": "图纸上的两条线",
+      "diagramTitle": "绿地面积没少，为什么还要画一条线",
       "diagramSteps": [
-        "原先",
-        "拓宽",
-        "重画"
+        "找原来的连接",
+        "辨认阻隔",
+        "区分面积和位置",
+        "把补种分开安排",
+        "检验实际通行"
       ],
       "diagramStepNotes": [
-        "低草带把两头花丛连起来。",
-        "若集中在温室边补种，旧草带整段会变成路面。",
-        "沿路另种一条相接的绿带，剩下的在温室边补足。"
+        "路旁低草带给两端花丛之间的小动物提供连续遮蔽。",
+        "拓宽路面可能切断这段遮蔽，让依赖叶下环境的动物更难移动。",
+        "把植物全补在一头可以补足面积，中间却还隔着四十米。",
+        "保留三米宽的平路，沿旁边空地补出连接两端的绿带。",
+        "叶子长密后还要查沿途的空隙，观察小动物是否利用这段路线。"
       ],
       "mapping": [
-        "原先 → 低草带把两头花丛连起来。",
-        "重画 → 沿路另种一条相接的绿带，剩下的在温室边补足。"
+        "叶下的活动 → 两只潮虫沿着相接的叶影往前钻",
+        "图上的缺口 → 沿木桩走四十米，正好走完将被覆盖的草带",
+        "两种进展 → 周阿姨已能自己到达温室，新叶之间仍露着土"
       ],
       "boundary": "连通作用取决于物种、宽度、微环境和其他路线。两端都有潮虫不能证明同一只已经走完全程。",
       "reflection": "想知道小动物能否利用新绿带，除了看两头还可以观察哪里？"
@@ -14851,20 +15936,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How could the planting change while keeping the full three-meter path?",
-      "diagramTitle": "Two lines on the plan",
+      "diagramTitle": "Why the location of replacement planting matters",
       "diagramSteps": [
-        "Before",
-        "Widen",
-        "Redraw"
+        "Find the original link",
+        "Identify a barrier",
+        "Separate area from location",
+        "Divide the planting",
+        "Test actual use"
       ],
       "diagramStepNotes": [
-        "Low grass links the flower beds.",
-        "Planting only at the greenhouse replaces the area but leaves pavement along the old link.",
-        "Grow a strip alongside the path and put the rest near the greenhouse."
+        "A low strip of grass shelters small animals moving between the flower beds.",
+        "Wider paving could break that cover and make travel harder for animals that depend on conditions under leaves.",
+        "Replacing all the planting at one end restores the area but leaves a forty-meter gap.",
+        "Keep the three-meter path and use adjacent space for a planted strip joining the old beds.",
+        "As leaves spread, check for gaps along the way and watch whether animals use the new route."
       ],
       "mapping": [
-        "Before → Low grass links the flower beds.",
-        "Redraw → Grow a strip alongside the path and put the rest near the greenhouse."
+        "Life under the leaves → Two woodlice move along the shade under touching leaves",
+        "A gap on the plan → Walking the stakes traces all forty meters of grass that paving would cover",
+        "Different stages of progress → Jo reaches the greenhouse on her own while soil still shows between new leaves"
       ],
       "boundary": "Connectivity depends on species, width, local conditions and other routes. Woodlice at both ends cannot prove one crossed the whole strip.",
       "reflection": "Where else besides the ends would you look for animals using the new planting?"
@@ -14937,22 +16027,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "屏幕上的两条线走平，什么还在变？",
-      "diagramTitle": "慢放一格看两边",
+      "diagramTitle": "两条线走平时，框里发生了什么",
       "diagramSteps": [
-        "开始",
-        "变色",
-        "结束"
+        "划定体系",
+        "看净变化",
+        "分开数两个方向",
+        "分清速率与数量",
+        "认识动态平衡"
       ],
       "diagramStepNotes": [
-        "八个蓝点，十六个黄点。",
-        "同一格内两个蓝点变黄，两个黄点变蓝。",
-        "两边各有进出，各自数量没变。下一格白圈换了位置。"
+        "二十四个点留在框内，每个点可以在蓝黄两色之间转换。",
+        "开头蓝变黄比黄变蓝多，蓝线下降，黄线上升。",
+        "慢放一步，两个蓝点转黄，两个黄点转蓝。每种颜色失去的和得到的一样多。",
+        "相同时间内两向转换一样快，蓝点可以只有八个，黄点却有十六个。",
+        "封闭体系条件不变时，持续的双向反应可以使宏观组成保持稳定。"
       ],
       "mapping": [
-        "开始 → 八个蓝点，十六个黄点。",
-        "结束 → 两边各有进出，各自数量没变。下一格白圈换了位置。"
+        "交换受限 → 白框角上的规则不许点进出",
+        "微观活动 → 慢放下一步，白圈又在新的位置闪亮",
+        "宏观稳定 → 每步结束，计数仍是八和十六"
       ],
-      "boundary": "固定步数是演示的简化。真实微观事件有涨落，需看平均速率和体系条件。总量不变不能单独证明平衡。",
+      "boundary": "每一步结束，点数都恰好相同，这是演示的简化。真实微观事件有涨落，需看平均速率和体系条件。总量不变不能单独证明平衡。",
       "reflection": "若每秒有三个蓝点变黄，一个黄点变蓝，哪条线会升高？"
     },
     "referencesZh": [
@@ -15008,22 +16103,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What changes beneath two flat lines?",
-      "diagramTitle": "One slow step",
+      "diagramTitle": "What happens beneath two flat lines?",
       "diagramSteps": [
-        "Start",
-        "Change",
-        "Finish"
+        "Define the system",
+        "Follow the net change",
+        "Count both directions",
+        "Distinguish rates from amounts",
+        "Recognize dynamic equilibrium"
       ],
       "diagramStepNotes": [
-        "Eight blue dots and sixteen yellow.",
-        "Two blue dots turn yellow and two yellow dots turn blue in the same step.",
-        "Each color gains as many as it loses. The next step highlights different dots."
+        "All twenty-four dots stay in the box. Each can change between blue and yellow.",
+        "More dots turn yellow than turn blue at first, so blue falls and yellow rises.",
+        "In one slow step two blues turn yellow and two yellows turn blue. Each color gains as many as it loses.",
+        "Equal rates of change in opposite directions are compatible with eight blue dots and sixteen yellow ones.",
+        "In a closed system under constant conditions, continuing reactions in both directions can maintain a steady overall composition."
       ],
       "mapping": [
-        "Start → Eight blue dots and sixteen yellow.",
-        "Finish → Each color gains as many as it loses. The next step highlights different dots."
+        "A closed boundary → The rule in the corner bars dots from entering or leaving",
+        "Activity beneath the count → White rings flash in new places on the next step",
+        "Stable composition → The counts at the end of each step remain eight and sixteen"
       ],
-      "boundary": "Fixed counts per step simplify the display. Real events fluctuate. Check average rates and conditions. Unchanging totals alone cannot prove equilibrium.",
+      "boundary": "In the display the counts match exactly at the end of each step. Real events fluctuate. Check average rates and conditions. Unchanging totals alone cannot prove equilibrium.",
       "reflection": "If three blue dots turned yellow and one yellow turned blue each second, which line would climb?"
     },
     "references": [
@@ -15079,20 +16179,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两头都没挪，为什么更多红点能过去？",
-      "diagramTitle": "两道山口",
+      "diagramTitle": "终点更低，途中为什么仍有门槛",
       "diagramSteps": [
-        "起点",
-        "中间",
-        "终点"
+        "比较起点和终点",
+        "找途中最高处",
+        "同一路线也有差别",
+        "换一条较低的路",
+        "区分速率和焓变"
       ],
       "diagramStepNotes": [
-        "同一批红点，每个点两次出发的速度相同。",
-        "低山口让一些原先会滑回来的红点也能通过。",
-        "谷底的位置没变，这次第五个点较早到达。"
+        "谷底低于出发处，只说明最终位置更低。",
+        "从起点到必须越过的山脊还要上升一段，这段差距比喻活化能。",
+        "起步能量不足的点会在山脊前退回，较快的点能越过。",
+        "催化剂能提供能量门槛较低的反应路径，使更多粒子有机会反应。",
+        "门槛降低可以加快反应。反应起点和终点相同，焓变也就相同。"
       ],
       "mapping": [
-        "起点 → 同一批红点，每个点两次出发的速度相同。",
-        "终点 → 谷底的位置没变，这次第五个点较早到达。"
+        "门槛的影响 → 十个红点走高路有五个越过山脊，走低路有八个",
+        "可比的测试 → 十个点重跑，每个点沿用自己头一次的出发速度",
+        "结果分两面 → 新路上第五个点更早进谷，两张图的两端却完全重合"
       ],
       "boundary": "轨道只比喻门槛。真实反应还涉及粒子能量分布和相遇方向等，不能靠轨道计时求反应速率。",
       "reflection": "若两条反应路径只在中间的最高处不同，能说终点能量也随之改变吗？"
@@ -15148,20 +16253,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why did more dots get through with both ends fixed?",
-      "diagramTitle": "Two passes",
+      "diagramTitle": "Why a downhill destination can still have a barrier",
       "diagramSteps": [
-        "Start",
-        "Middle",
-        "End"
+        "Compare the endpoints",
+        "Find the peak",
+        "Compare the travelers",
+        "Find a lower pass",
+        "Separate speed from enthalpy"
       ],
       "diagramStepNotes": [
-        "Each dot starts both runs at the same speed.",
-        "The lower pass lets some dots through that would have rolled back.",
-        "The valley stays put. In this test the fifth dot arrives sooner."
+        "A valley below the start tells us only that the final position is lower.",
+        "The rise from the starting point to the ridge that must be crossed represents the activation barrier.",
+        "Dots with too little starting energy turn back before the crest while faster dots can cross.",
+        "A catalyst can offer a pathway with a lower energy barrier, giving more particles the chance to react.",
+        "A lower barrier can speed the reaction. The enthalpy change between the same initial and final states stays the same."
       ],
       "mapping": [
-        "Start → Each dot starts both runs at the same speed.",
-        "End → The valley stays put. In this test the fifth dot arrives sooner."
+        "Effect of the barrier → Five of ten dots clear the high ridge and eight clear the lower pass",
+        "A fair comparison → Each of the ten dots starts its second run at its original speed",
+        "Two outcomes → The fifth dot arrives sooner on the new route while the endpoints coincide on the drawings"
       ],
       "boundary": "The track illustrates a barrier. Real reactions involve distributions of energy and factors such as encounter orientation. The timer cannot measure a chemical rate.",
       "reflection": "If only the highest points of two routes differ, must the energy at the finish change too?"
@@ -15219,20 +16329,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么较重的一盘反而先空？",
-      "diagramTitle": "六个纸袋里的配比",
+      "diagramTitle": "先把克数换成能配出的套数",
       "diagramSteps": [
-        "翅膀",
-        "底扣",
-        "配套"
+        "读清配比",
+        "把质量换成数量",
+        "分别计算能配几套",
+        "找出限制项",
+        "核对剩余"
       ],
       "diagramStepNotes": [
-        "二十四克，每片两克，左右各六片。",
-        "四十克，每枚八克，只有五枚。",
-        "一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
+        "每只蝴蝶需要一枚底扣和左右翅膀各一片。反应所需的量比看配平方程的系数。",
+        "总质量除以单件质量得到件数。化学中质量除以摩尔质量得到物质的量。",
+        "四十克除以八克得五枚底扣。二十四克除以两克得十二片翅膀，左右配出六对。",
+        "按各自所需的比例比较，可配套数少的一方先用尽。这里最多做五只。",
+        "五只用掉五枚底扣和十片翅膀，还剩一对翅膀，补一枚底扣才够第六只。"
       ],
       "mapping": [
-        "翅膀 → 二十四克，每片两克，左右各六片。",
-        "配套 → 一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
+        "配比依据 → 样品背后有左右两个插槽",
+        "质量容易误导 → 较重的底扣盘先空，起初却催着楼上送翅膀",
+        "短缺得到验证 → 姐姐往小苗的袋子里只补了一枚底扣"
       ],
       "boundary": "固定配比给出理论上限。真实化学反应可能没进行完全，也可能有副反应或收集损失。",
       "reflection": "如果原来有七枚底扣和十二片左右各半的翅膀，先用完哪一种？"
@@ -15275,20 +16390,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why did the heavier tray run out first?",
-      "diagramTitle": "Six bags and a ratio",
+      "diagramTitle": "From grams of parts to complete butterflies",
       "diagramSteps": [
-        "Wings",
-        "Backs",
-        "Match"
+        "Read the ratio",
+        "Convert mass to amount",
+        "Count possible sets",
+        "Find the limiting part",
+        "Account for leftovers"
       ],
       "diagramStepNotes": [
-        "Twenty-four grams at two grams each. Six lefts and six rights.",
-        "Forty grams at eight grams each. Just five.",
-        "One back per pair of wings. At most five butterflies, with two wings left over."
+        "Each butterfly needs one back, one left wing and one right wing. In chemistry the coefficients of a balanced equation give the mole ratios.",
+        "Divide mass by the mass of one part to count pieces. In chemistry, dividing mass by molar mass gives moles.",
+        "Forty grams divided by eight gives five backs. Twenty-four grams divided by two gives twelve wings, enough for six matched pairs.",
+        "The smaller number of possible sets determines the upper limit. Five backs make at most five badges.",
+        "Five badges use five backs and ten wings. One pair of wings remains and needs a back for the sixth badge."
       ],
       "mapping": [
-        "Wings → Twenty-four grams at two grams each. Six lefts and six rights.",
-        "Match → One back per pair of wings. At most five butterflies, with two wings left over."
+        "Required ratio → The sample has one slot for each wing",
+        "Misleading weight → The heavier tray of backs empties first despite the early call for wings",
+        "A check on the shortage → The older sister adds just one back to Mia’s bag"
       ],
       "boundary": "Fixed ratios give a theoretical limit. Incomplete reaction, side reactions or collection losses can reduce actual yield.",
       "reflection": "With seven backs and six matched pairs of wings, which part would run out first?"
@@ -15359,20 +16479,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两声铃里箭头相同，为什么影子变了？",
-      "diagramTitle": "把地图翻过来",
+      "diagramTitle": "相向运动的板块，地下有哪两种情形",
       "diagramSteps": [
-        "海底板片",
-        "纸烟",
-        "棕纸山脉"
+        "先读箭头",
+        "海洋板片俯冲",
+        "俯冲与火山",
+        "大陆相撞",
+        "碰撞与山脉"
       ],
       "diagramStepNotes": [
-        "在第一张图里，它斜着沉到大陆下方。",
-        "板片释放的水能促使上方地幔局部熔化，岩浆可能上升并供给火山。",
-        "第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
+        "两幅图都表示板块相互靠近，还要看相接的是什么板块。",
+        "第一幅里，海洋板片向下弯，沉到大陆之下。",
+        "下沉板片释放的水使上方地幔岩石更易部分熔融，岩浆上升可能在内陆形成火山带。",
+        "第二幅里，两侧大陆相互挤压，地壳在水平方向缩短、厚度增加。",
+        "增厚的地壳可以隆起形成高山。只凭相向的箭头，难以预判会出现哪种景象。"
       ],
       "mapping": [
-        "海底板片 → 在第一张图里，它斜着沉到大陆下方。",
-        "棕纸山脉 → 第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
+        "同样的表面信息 → 两幕的地图都是两支箭头迎面靠近",
+        "熔融区的位置 → 弟弟把纸烟从海岸线往内陆挪了一点",
+        "另一种结果 → 第二声铃响时两手托起山峰，纸烟留在椅上"
       ],
       "boundary": "两幅图是简化剖面。真实碰撞区可能留有较早俯冲的痕迹，也可能因其他过程出现岩浆活动。",
       "reflection": "如果只给你一对朝向彼此的箭头，画山之前还想知道地下有什么？"
@@ -15415,20 +16540,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why did the shadows change while the arrows stayed the same?",
-      "diagramTitle": "Turn the maps over",
+      "diagramTitle": "Two ways plates can meet beneath the surface",
       "diagramSteps": [
-        "Oceanic plate",
-        "Paper smoke",
-        "Brown peaks"
+        "Read the arrows",
+        "Oceanic subduction",
+        "Subduction and volcanoes",
+        "Continental collision",
+        "Collision and mountains"
       ],
       "diagramStepNotes": [
-        "In the first view it sinks beneath a continent.",
-        "Water released by the slab can promote partial melting in the overlying mantle. Rising magma may supply volcanoes.",
-        "Two continents collide in the second view. The crust shortens and thickens as mountains rise."
+        "Both pictures show plates moving together. Their composition and the cross section matter too.",
+        "In the first picture an oceanic slab bends down and sinks beneath a continent.",
+        "Water released by the slab helps mantle rock above it melt in part. Rising magma may feed volcanoes inland.",
+        "In the second picture two continents press together, shortening the crust horizontally and making it thicker.",
+        "Thickened crust can rise into high mountains. The converging arrows alone cannot predict the scene."
       ],
       "mapping": [
-        "Oceanic plate → In the first view it sinks beneath a continent.",
-        "Brown peaks → Two continents collide in the second view. The crust shortens and thickens as mountains rise."
+        "Same surface clue → Arrows point toward each other on both maps",
+        "Position of melting → The boy shifts the paper smoke a little inland from the coast",
+        "A different outcome → At the second bell both hands hold up the peaks while the smoke stays on the chair"
       ],
       "boundary": "These are simplified cross sections. Real collision zones may preserve traces of older subduction or show magmatism from other processes.",
       "reflection": "Given only two arrows pointing toward each other, what underground details would help you draw the mountains?"
@@ -15500,20 +16630,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "贝壳层沉积的时间，能缩到多窄？",
-      "diagramTitle": "两声敲击之间",
+      "diagramTitle": "两层火山灰怎样给贝壳层划出时间范围",
       "diagramSteps": [
-        "第一声",
-        "第二声",
-        "留白"
+        "分清深度与年代",
+        "确认先后",
+        "给上下两层定年",
+        "估算间隔",
+        "保留时间范围"
       ],
       "diagramStepNotes": [
-        "下方的灰约在一千二百四十万年前落下。",
-        "上方的灰约在一千一百八十万年前落下。两估计相差约六十万年。",
-        "贝壳层在其间沉积，不能据此推算它本身花了多久。"
+        "三十七点六米说明取样位置，沉积速度未知，不能直接换成年数。",
+        "地层保存原序，贝壳层晚于下面的火山灰，早于上面的一层。",
+        "测定喷发时形成的矿物，得出下层约一千二百四十万年前、上层约一千一百八十万年前。",
+        "两次喷发年代的估计值相差约六十万年，每个估计各有约十万年不确定度。",
+        "贝壳层沉积于两次落灰之间，现有证据无法指定具体时刻。"
       ],
       "mapping": [
-        "第一声 → 下方的灰约在一千二百四十万年前落下。",
-        "留白 → 贝壳层在其间沉积，不能据此推算它本身花了多久。"
+        "取样线索 → 岩芯标签上的数字后面跟着米",
+        "时间参照 → 一排贝壳上下各有一条薄灰带",
+        "尺度转换 → 十万年压成一秒，两声敲击相隔六秒"
       ],
       "boundary": "示例中两次估计各有约十万年不确定度。要先确认灰层没有搬移，所测矿物能代表喷发时间。",
       "reflection": "另一处贝壳埋得更深，还需要哪些证据才能比较沉积年代？"
@@ -15557,20 +16692,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How closely can we place the shell bed in time?",
-      "diagramTitle": "Between two taps",
+      "diagramTitle": "How two ash layers bracket a shell bed in time",
       "diagramSteps": [
-        "First",
-        "Second",
-        "Pause"
+        "Separate depth from age",
+        "Establish the order",
+        "Date the surrounding layers",
+        "Estimate the interval",
+        "Keep the time window"
       ],
       "diagramStepNotes": [
-        "The lower ash fell about 12.4 million years ago.",
-        "The upper ash fell about 11.8 million years ago. The estimates differ by about 600,000 years.",
-        "The shell bed accumulated in between. The dates do not give its duration."
+        "The depth of 37.6 meters locates the sample. Without a deposition history it cannot give an age.",
+        "In this undisturbed sequence the shell bed formed after the lower ash and before the upper ash.",
+        "Minerals formed during the eruptions place the lower ash at about 12.4 million years ago and the upper at about 11.8 million.",
+        "The dates differ by about 600,000 years. Each has an uncertainty of roughly 100,000 years.",
+        "The shells were deposited between the ash falls. The dates do not pinpoint the moment."
       ],
       "mapping": [
-        "First → The lower ash fell about 12.4 million years ago.",
-        "Pause → The shell bed accumulated in between. The dates do not give its duration."
+        "A location clue → The number on the core label carries a unit of meters",
+        "Time markers → Thin bands of ash lie above and below the shells",
+        "A change of scale → At one second per 100,000 years the taps fall six seconds apart"
       ],
       "boundary": "Each fictional estimate has about 100,000 years of uncertainty. Check that the ash stayed in place and the dated minerals represent the eruptions.",
       "reflection": "Another shell bed lies deeper elsewhere. What evidence would you need to compare their ages?"
@@ -15642,20 +16782,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "散开的砂，怎样才能跟着一块石头走？",
-      "diagramTitle": "给箭头加上过程",
+      "diagramTitle": "从散砂到砂岩，箭头中间还缺什么",
       "diagramSteps": [
         "沉积",
+        "埋藏",
         "压实",
-        "胶结"
+        "胶结",
+        "继续循环"
       ],
       "diagramStepNotes": [
-        "水流把砂留在河边。",
-        "后来的沉积层压在上面，砂粒靠得更近。",
-        "矿物在颗粒间生长，把相邻的砂粒接合。"
+        "水流搬来的砂粒在溪边沉下来，若留在原处，就有机会被下一层覆盖。",
+        "上方的沉积物逐层增多，下层砂粒承受的压力可能随之增大。",
+        "砂粒重新排列，靠得更近，颗粒之间的空隙逐渐缩小。",
+        "孔隙水中的溶解物质可以析出矿物，像小桥一样把砂粒连接起来。",
+        "砂粒固结成砂岩后，若又露出地表并风化，可能再次成为松散颗粒。"
       ],
       "mapping": [
-        "沉积 → 水流把砂留在河边。",
-        "胶结 → 矿物在颗粒间生长，把相邻的砂粒接合。"
+        "松散与固结 → 托盘一斜，砂散开滑走，砂岩却整块滑下",
+        "短暂挤压的局限 → 手指松开，只在砂堆里留下一个小坑",
+        "连接的图示 → 学生用最细的笔在小点之间一座座画桥"
       ],
       "boundary": "砂也可能被水流再次搬走。手指按出的小坑不能说明砂岩已经形成。",
       "reflection": "如果砂岩后来又风化成砂粒，它们接下来可能有哪些去处？"
@@ -15697,20 +16842,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How could loose grains come to move as one rock?",
-      "diagramTitle": "Put processes beside the arrow",
+      "diagramTitle": "What belongs between loose sand and sandstone?",
       "diagramSteps": [
         "Deposition",
+        "Burial",
         "Compaction",
-        "Cementation"
+        "Cementation",
+        "Further change"
       ],
       "diagramStepNotes": [
-        "The stream leaves sand behind.",
-        "Later layers press down and grains move closer together.",
-        "Minerals grow between grains and join them."
+        "A stream drops grains of sand. If they stay in place, later sediment may cover them.",
+        "Layers accumulate above the sand and can increase pressure on the lower grains.",
+        "Grains rearrange and pack closer together, reducing the spaces between them.",
+        "Dissolved material in water between the grains can form minerals that bridge the gaps and bind grains together.",
+        "After sand becomes sandstone, exposure and weathering may turn the rock into loose grains again."
       ],
       "mapping": [
-        "Deposition → The stream leaves sand behind.",
-        "Cementation → Minerals grow between grains and join them."
+        "Loose and solid → On the tilted tray sand spreads out and sandstone slides in one piece",
+        "Brief pressure → The thumb leaves a small hollow in the sand",
+        "A drawing of cementation → The student uses a fine pen to build bridges between the dots"
       ],
       "boundary": "Water might carry sand away again. A thumbprint cannot show that sandstone has formed.",
       "reflection": "If sandstone weathers back into grains, where might those grains go next?"
@@ -15783,20 +16933,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两次都停在红线，多使的劲儿去了哪儿？",
-      "diagramTitle": "木箱到红线",
+      "diagramTitle": "纸月亮升得一样高，多做的功去了哪儿",
       "diagramSteps": [
-        "同样的提升",
-        "额外的摩擦",
-        "少了摩擦"
+        "选好比较对象",
+        "固定提升高度",
+        "比较输入的功",
+        "追踪摩擦生热",
+        "核对总能量"
       ],
       "diagramStepNotes": [
-        "同一个月亮，起点和终点相同。",
-        "绳子挤着毡子，摇起来更费劲，接触处发温。",
-        "手柄转同样多圈，更轻松就到了红线。"
+        "把操作者、装置、地球和周围一起考虑，追踪能量如何转移和转化。",
+        "同一轮月亮从同一箱顶升到红线，两次重力势能的增加量相同。",
+        "手柄转过同样多圈，若一路要用更大的力转动，操作者做的功就更多。",
+        "绳子和毡子相互摩擦，部分机械能转成它们的内能，接触处发温。",
+        "把操作者消耗的能量与重力势能、装置内能和周围能量的变化一起核对，总能量守恒。"
       ],
       "mapping": [
-        "同样的提升 → 同一个月亮，起点和终点相同。",
-        "少了摩擦 → 手柄转同样多圈，更轻松就到了红线。"
+        "排查载荷变化 → 月亮背后的口袋里没有饼干",
+        "摩擦线索 → 绳子滑过时有细响，摩擦处比毡子另一头暖",
+        "条件对照 → 挪开一点毡子，同样速度和圈数，一只手就能摇到红线"
       ],
       "boundary": "局部发温只能提示一条能量去路。要算清各部分，还要量输入的功和传给外界的能量等。",
       "reflection": "若只看纸月亮升了多高，能比较两次摇手柄的人各做了多少功吗？"
@@ -15841,20 +16996,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Both lifts end at the red mark. Where does extra work go?",
-      "diagramTitle": "Crate to red mark",
+      "diagramTitle": "Where does the extra work of lifting the moon go?",
       "diagramSteps": [
-        "Same lift",
-        "Extra friction",
-        "Less friction"
+        "Set the scope",
+        "Match the height",
+        "Compare work input",
+        "Follow friction",
+        "Balance the account"
       ],
       "diagramStepNotes": [
-        "Same moon, same endpoints.",
-        "The cord presses against the felt. Cranking takes more effort and the contact area warms.",
-        "The same number of turns gets the moon there more easily."
+        "Include the operator, mechanism, Earth and surroundings to trace how energy moves and changes form.",
+        "The same moon goes from the same crate to the red mark. Its gain in gravitational potential energy is the same on both lifts.",
+        "With the same number of turns, a greater turning effort throughout means more work done at the handle.",
+        "Rubbing transfers some mechanical energy into internal energy of the cord and felt. The contact region warms.",
+        "Count the energy used by the operator alongside changes in gravitational potential energy, internal energy and the surroundings. The total stays constant."
       ],
       "mapping": [
-        "Same lift → Same moon, same endpoints.",
-        "Less friction → The same number of turns gets the moon there more easily."
+        "Checking the load → The moon’s pocket contains no cookies",
+        "Evidence of rubbing → The cord hisses and the contact patch feels warmer than the far end of the felt",
+        "A controlled change → After a slight shift of the felt one hand suffices at the same pace and turn count"
       ],
       "boundary": "A warm spot hints at one transfer. A complete accounting requires measurements of work input, energy passed to the surroundings and more.",
       "reflection": "Could you compare the work done on the two lifts from the height alone?"
@@ -15928,22 +17088,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么冰箱能把热送到较暖的房间？",
-      "diagramTitle": "两次降温",
+      "diagramTitle": "温茶、凉水和冰箱里的热往哪儿走",
       "diagramSteps": [
-        "水盆",
-        "再等一会儿",
-        "冰箱"
+        "找出温差",
+        "估计两侧的熵变",
+        "合计熵变",
+        "解释自发方向",
+        "加入外界做功"
       ],
       "diagramStepNotes": [
-        "茶比水热，茶降温，水升温。",
-        "只要水仍较凉，热就不会自发地从水净流回茶里。",
-        "机器需要外界做功。看整体变化还得计入机器、供电和房间。"
+        "茶比水热，隔着钢壶传热，净热流自然从茶流向水。",
+        "在短短一瞬间，把各自的温度近似看作不变。用同一小份热量分别除以两侧的绝对温度，估计两侧熵变的大小。",
+        "较凉一侧增加的熵大于较热一侧减少的熵。忽略与外界的交换时，整体的熵增加。",
+        "若同样的热量单独反向传回，孤立整体的熵就会减少，这样的过程不会自行发生。",
+        "冰箱靠电能把热从冷处送向暖处，判断总变化要把冰箱和周围也算进去。"
       ],
       "mapping": [
-        "水盆 → 茶比水热，茶降温，水升温。",
-        "冰箱 → 机器需要外界做功。看整体变化还得计入机器、供电和房间。"
+        "温度次序 → 水已经暖了些，温度计仍显示它比茶凉",
+        "变化方向 → 又唱一遍副歌，水温再升，茶温再降",
+        "额外能量 → 小冰箱发出嗡声，后面吹来暖风"
       ],
-      "boundary": "温度近似恒定时可用 ΔS ≈ Q/T 估计一侧熵变，T 用开尔文温度。几次读数不足以算清所有熵变，容器还和空气交换能量。",
+      "boundary": "短时间内一侧温度近似不变时，可用 ΔS ≈ Q/T 估计它的熵变。T 用开尔文温度，吸热时 Q 为正，放热时为负。壶还会和空气交换热量，只凭几次读数算不清整个过程。",
       "reflection": "若房间里的小冰箱一直开着门，判断房间的变化还得把哪些能量算进去？"
     },
     "referencesZh": [
@@ -15985,22 +17150,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How can the fridge move heat into a warmer room?",
-      "diagramTitle": "Two ways to cool",
+      "diagramTitle": "Which way does heat flow in the bowl and the fridge?",
       "diagramSteps": [
-        "Bowl",
-        "Wait",
-        "Fridge"
+        "Locate the temperature gap",
+        "Estimate each entropy change",
+        "Add the entropy changes",
+        "Explain the direction",
+        "Include external work"
       ],
       "diagramStepNotes": [
-        "The tea starts warmer. The tea cools and the water warms.",
-        "While the water stays cooler, there is no spontaneous net heat flow back from water to tea.",
-        "The machine needs external work. Include the machine, power supply and room when considering the whole process."
+        "Tea is hotter than the water. Heat flows spontaneously through the steel jug from tea to water overall.",
+        "Over a brief interval treat each temperature as nearly constant. Divide a small amount of heat by each side’s absolute temperature to estimate the size of its entropy change.",
+        "The cooler side gains more entropy than the warmer side loses. With outside exchanges neglected, total entropy rises.",
+        "Reversing only that heat transfer would reduce the entropy of an isolated whole, so it cannot happen spontaneously.",
+        "The fridge uses electricity to move heat from cold to warm. The full account includes the machine and its surroundings."
       ],
       "mapping": [
-        "Bowl → The tea starts warmer. The tea cools and the water warms.",
-        "Fridge → The machine needs external work. Include the machine, power supply and room when considering the whole process."
+        "Temperature order → The water feels warmer yet the thermometer still puts it below the tea",
+        "Direction of change → Over another chorus the water warms further and the tea cools",
+        "An external input → The little fridge hums and warm air comes from behind it"
       ],
-      "boundary": "At nearly constant temperature, ΔS ≈ Q/T estimates the entropy change on one side, with T in kelvins. A few readings miss transfers such as those to the air.",
+      "boundary": "At nearly constant temperature, ΔS ≈ Q/T estimates the entropy change on one side. Use kelvins for T and count heat Q as positive when absorbed and negative when released. The jug also exchanges heat with the air, so a few readings cannot account for the whole process.",
       "reflection": "If a fridge door stays open, which energy transfers matter when considering the room as a whole?"
     },
     "references": [
@@ -16074,23 +17244,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两支箭头指向相反，哪一支应该改？",
-      "diagramTitle": "一号白圈里的三次读数",
+      "diagramTitle": "电场箭头和受力箭头各指什么",
       "diagramSteps": [
-        "正一",
-        "正二",
-        "负一"
+        "固定位置和场源",
+        "用正电荷定方向",
+        "改变电荷量",
+        "改变正负号",
+        "换位置再测"
       ],
       "diagramStepNotes": [
-        "一微库仑正电荷，受力向右两格。",
-        "正电荷加倍，力也加倍，向右四格。",
-        "力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
+        "产生电场的电荷保持不动，先在同一白圈比较几个测试球。",
+        "电场方向取正电荷在这里受电力的方向。正一微库仑向右受力两格，电场就向右。",
+        "在同一外电场里，电力大小与电荷量的绝对值成正比。正二微库仑受力四格。",
+        "负电荷受力与电场反向。负一微库仑的力向左两格，场仍向右。",
+        "电场随位置可能变化，另一白圈的方向要从当地的受力重新判断。"
       ],
       "mapping": [
-        "正一 → 一微库仑正电荷，受力向右两格。",
-        "负一 → 力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
+        "场源不变 → 移走蓝球后，产生场的电荷仍在原处",
+        "同一处两种箭头 → 白贴纸向右，蓝球的受力箭头向左",
+        "空间差异 → 黄球换到远处白圈后，受力两格，斜向右上方"
       ],
       "boundary": "用 E = F/q 推断外电场时，测试电荷非零，且对场源的影响可忽略。力表格数是示意，箭头不代表运动轨迹。",
-      "reflection": "二号白圈里正一受力斜向右上方，若只换成负一，力会指向哪里？"
+      "reflection": "二号白圈里，带正一微库仑电荷的小球受力斜向右上方。换成负一微库仑的小球，力会指向哪里？"
     },
     "referencesZh": [
       {
@@ -16133,23 +17308,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Which arrow needs changing when they point opposite ways?",
-      "diagramTitle": "Three readings in circle one",
+      "diagramTitle": "What do the field arrow and force arrow show?",
       "diagramSteps": [
-        "Plus one",
-        "Plus two",
-        "Minus one"
+        "Fix the point and the sources",
+        "Use a positive charge",
+        "Change the magnitude",
+        "Change the sign",
+        "Probe another point"
       ],
       "diagramStepNotes": [
-        "A positive microcoulomb feels two marks of force to the right.",
-        "Doubling the positive charge doubles the force. Four marks right.",
-        "Two marks left. Dividing signed force by signed charge still gives a field to the right."
+        "Keep the source charges still and compare test balls in the same circle.",
+        "The field points along the electric force on a positive charge. A charge of +1 microcoulomb feels two marks to the right, so the field points right.",
+        "In the same external field, force magnitude scales with the absolute charge. At +2 microcoulombs the force measures four marks.",
+        "A negative charge feels a force opposite to the field. At −1 microcoulomb the force points two marks left while the field still points right.",
+        "The field may vary with position. Use the local force to infer the direction in a new circle."
       ],
       "mapping": [
-        "Plus one → A positive microcoulomb feels two marks of force to the right.",
-        "Minus one → Two marks left. Dividing signed force by signed charge still gives a field to the right."
+        "Unchanged sources → The charges producing the field stay put when the blue ball leaves",
+        "Two arrows at one point → The white sticker points right and the blue ball’s force points left",
+        "Variation across space → In the distant circle the yellow ball feels two marks diagonally up and right"
       ],
       "boundary": "Using E = F/q for an external field requires a nonzero test charge with negligible effect on the sources. The gauge uses relative units. Arrows do not trace motion.",
-      "reflection": "In circle two the positive unit charge feels a force diagonally up and right. Where would the force point on a negative unit charge?"
+      "reflection": "At the second circle a +1 μC ball feels a force up and to the right. Which way would the force point on a −1 μC ball?"
     },
     "references": [
       {
@@ -16218,20 +17398,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么能有两颗，却不能只留一颗？",
-      "diagramTitle": "六颗星的翻面机关",
+      "diagramTitle": "三根绳怎样限制红星的数目和位置",
       "diagramSteps": [
-        "起初全白",
-        "每次动一对",
-        "再看位置"
+        "写下起点",
+        "看一次操作",
+        "找出不变的性质",
+        "排除不可能的目标",
+        "再查位置限制"
       ],
       "diagramStepNotes": [
-        "零也是偶数。",
-        "每颗星只跟固定的搭档一起翻面，红星数每次加二或减二。",
-        "绳子都没连着邻居。最外一根连的是两端。"
+        "六颗星最初都露白面，红星数是零，属于偶数。",
+        "一根绳只翻自己那一对星星，其他两对保持原样。",
+        "同一对从全白出发，始终同色。每次拉绳使红星总数增加或减少两颗，奇偶性不变。",
+        "无论拉多少次，偶数一直是偶数，所以留不下一颗红星。",
+        "恰好两颗红星时，它们一定由同一根绳控制。要挨在一起，还得有绳连着相邻两颗。"
       ],
       "mapping": [
-        "起初全白 → 零也是偶数。",
-        "再看位置 → 绳子都没连着邻居。最外一根连的是两端。"
+        "规则的关键 → 三根绳各管一对，没有星星归两根绳管",
+        "改变规则的办法 → 木工提出解开一颗，让它单独翻面",
+        "偶数仍有局限 → 逐根查看才发现，没有一根绳连着邻居"
       ],
       "boundary": "偶数是必要条件，不能保证具体位置能实现。解开一颗单独翻，规则就变了。",
       "reflection": "如果开始时已经有一对是红白各一颗，再拉绳会怎样？"
@@ -16274,20 +17459,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why can the crew give him two red stars but never one?",
-      "diagramTitle": "How the six stars turn",
+      "diagramTitle": "How three cords restrict the number and position of red stars",
       "diagramSteps": [
-        "Start with white",
-        "Flip a pair",
-        "Check the positions"
+        "Set the starting state",
+        "Inspect one move",
+        "Find what stays fixed",
+        "Rule out the target",
+        "Check position too"
       ],
       "diagramStepNotes": [
-        "Zero is even.",
-        "Each star has a fixed partner. A pull adds or removes two reds.",
-        "No cord links neighbors. The outside cord links the ends."
+        "All six stars show white, so the red count starts at zero, an even number.",
+        "Each cord flips only its own pair and leaves the other two pairs alone.",
+        "Starting white together, both stars in a pair always match. Each pull adds or removes two reds, preserving parity.",
+        "Any sequence of pulls leaves an even number of reds, so a single red star is impossible.",
+        "Exactly two reds must share one cord. Getting them side by side would require a cord joining neighbors."
       ],
       "mapping": [
-        "Start with white → Zero is even.",
-        "Check the positions → No cord links neighbors. The outside cord links the ends."
+        "The crucial rule → Each cord controls its own pair with no overlap",
+        "A change of rules → The carpenter offers to untie one star so it can turn alone",
+        "The limit of evenness → Tracing all three cords reveals that none joins adjacent stars"
       ],
       "boundary": "An even count is necessary but does not guarantee a particular arrangement. Untying a star changes the rules.",
       "reflection": "What would happen if one pair started with a red star and a white one?"
@@ -16357,20 +17547,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "换一卷纸能找到最小的正分数吗？",
-      "diagramTitle": "一直能用的那张纸",
+      "diagramTitle": "假设找到了最小的正分数，会怎样",
       "diagramSteps": [
-        "先承认有冠军",
-        "取一半",
-        "回头看假设"
+        "明确讨论范围",
+        "暂时承认相反说法",
+        "造出另一个候选数",
+        "检查矛盾",
+        "否定原假设"
       ],
       "diagramStepNotes": [
-        "假设有个正分数比别的正分数都小。",
-        "分子不变，分母乘二。新数比零大，比原数小。",
-        "所谓的冠军自己就能给出一个更小的对手。"
+        "要在所有正分数中找最小的一个，候选数可以落在两道刻度之间。",
+        "假设真有一个最小的正分数，把它写成分子、分母都为正整数的分数。",
+        "保留分子，把分母乘二，就得到原数的一半。",
+        "这一半仍大于零，是正分数，又严格小于假定的最小者。",
+        "最小者不能同时还有更小的同类，因此所有正分数中没有最小的一个。"
       ],
       "mapping": [
-        "先承认有冠军 → 假设有个正分数比别的正分数都小。",
-        "回头看假设 → 所谓的冠军自己就能给出一个更小的对手。"
+        "有限刻度的局限 → 百分之一和零之间还能放下二百分之一",
+        "适用于任意候选数 → 妈妈背过身写，女儿连数都没看就写下“你的一半”",
+        "修正结论范围 → 标签改成这把尺上第一个正刻度"
       ],
       "boundary": "如果只比较这把尺上印出的正刻度，百分之一的确最小。它的一半没有印在尺上。",
       "reflection": "在所有正整数中也能用同样的办法吗？"
@@ -16413,20 +17608,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Would a longer roll of paper settle the contest?",
-      "diagramTitle": "An answer that always works",
+      "diagramTitle": "What if a smallest positive fraction existed?",
       "diagramSteps": [
-        "Allow a champion",
-        "Take half",
-        "Check the claim"
+        "Define the set",
+        "Assume the opposite",
+        "Construct a candidate",
+        "Check the contradiction",
+        "Reject the assumption"
       ],
       "diagramStepNotes": [
-        "Suppose one positive fraction is smaller than every other one.",
-        "Double the denominator and keep the numerator. The result lies between zero and the original fraction.",
-        "The supposed champion produces a smaller challenger."
+        "Consider all positive fractions, including those between the printed marks.",
+        "Suppose there is a smallest positive fraction. Write it with a positive whole number above and below the bar.",
+        "Keep the numerator and double the denominator to obtain half the original fraction.",
+        "The new fraction is still positive, yet it is strictly smaller than the supposed minimum.",
+        "A minimum cannot have a smaller member in the same set. There is no smallest positive fraction."
       ],
       "mapping": [
-        "Allow a champion → Suppose one positive fraction is smaller than every other one.",
-        "Check the claim → The supposed champion produces a smaller challenger."
+        "Limits of a scale → One two-hundredth fits between zero and one hundredth",
+        "A general construction → Mom hides the number and her daughter can still write “Half of yours”",
+        "A narrower claim → The new label says it is the first positive mark on this ruler"
       ],
       "boundary": "Among the printed positive marks on this ruler, one hundredth really is the smallest. Its half is not printed.",
       "reflection": "Would the same argument work for positive whole numbers?"
@@ -16495,21 +17695,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "数学归纳法要有一个站得住的起点，还要能从任意一步推到下一步。一只篮子比零只扣子多一。只要这一排篮子比扣子多一，再添一篮一扣，下一排也保留这个差。"
     ],
     "moduleZh": {
-      "intro": "四十个篮子，库房要拿出多少只扣子？",
-      "diagramTitle": "从第一只接到第四十只",
+      "intro": "四十个篮子一共要几只扣子，手上有五只还差几只？",
+      "diagramTitle": "一排篮子为什么总比扣子多一个",
       "diagramSteps": [
-        "一只篮子",
-        "任意一排再加一只",
-        "算到四十只"
+        "固定连接办法",
+        "验证起点",
+        "假设某一步成立",
+        "推出下一步",
+        "推广到任意长度"
       ],
       "diagramStepNotes": [
-        "没有邻居，零只扣子。",
-        "只在队尾添一处连接。原来的差是一，添完仍是一。",
-        "总共三十九只扣子。已经用掉五只，还要三十四只。"
+        "只排一条直线，相邻两篮之间扣一次，首尾不接。",
+        "只有一个篮子时没有相邻处，零只扣子正好少一个。",
+        "任取一个正整数 n，假设 n 个篮子排好用了 n−1 只扣子。",
+        "末尾再接一个篮子，只多一处连接。原来的 n−1 只加一只，正好是 n 只。",
+        "起点成立，每一步都能推出下一步，所以四十个篮子也只需三十九只扣子。"
       ],
       "mapping": [
-        "一只篮子 → 没有邻居，零只扣子。",
-        "算到四十只 → 总共三十九只扣子。已经用掉五只，还要三十四只。"
+        "起点的证据 → 第一个篮子搬来时，还得等第二个才有地方扣",
+        "归纳步骤的示范 → 第六篮接上第五篮，前面四只扣子原封不动",
+        "扣除已有数量 → 算上备用扣已有五只，还要三十四只"
       ],
       "boundary": "只算一条直排，相邻处各扣一次。仅仅验过前几只，还没有证明往后都成立。",
       "reflection": "四十只篮子如果分成两条不相连的直排，需要多少只扣子？"
@@ -16550,21 +17755,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Mathematical induction needs a starting case and a step that works at any stage. One basket outnumbers zero clips by one. If a row has one more basket than clips, adding one of each keeps the difference at one."
     ],
     "module": {
-      "intro": "How many clips does the storeroom need to supply?",
-      "diagramTitle": "From the first basket to the fortieth",
+      "intro": "How many clips do forty baskets need in all, and how many more after the five already on hand?",
+      "diagramTitle": "Why a row always needs one fewer clip than baskets",
       "diagramSteps": [
-        "One basket",
-        "Extend any row",
-        "Reach forty"
+        "Fix the arrangement",
+        "Check the base case",
+        "Assume a case",
+        "Prove the next case",
+        "Extend the rule"
       ],
       "diagramStepNotes": [
-        "It has no neighbor, so it needs no clip.",
-        "There is one new join at the end. A lead of one stays a lead of one.",
-        "Thirty-nine clips in total. With five in place, thirty-four more are needed."
+        "Make one straight row with a clip between each pair of neighbors and no join across the ends.",
+        "One basket has no neighbor, so zero clips is exactly one fewer.",
+        "For any positive whole number n, suppose a row of n baskets takes n−1 clips.",
+        "Adding a basket at the end creates one new join. The n−1 clips plus one give n clips for n+1 baskets.",
+        "The first case holds and every case leads to the next. Forty baskets therefore need thirty-nine clips."
       ],
       "mapping": [
-        "One basket → It has no neighbor, so it needs no clip.",
-        "Reach forty → Thirty-nine clips in total. With five in place, thirty-four more are needed."
+        "Starting point → The first basket has to wait for the second before anything can be clipped",
+        "An example of the step → The sixth basket joins the fifth without disturbing the first four clips",
+        "Subtract what is on hand → Five clips including the spare leave thirty-four to fetch"
       ],
       "boundary": "This covers one straight row with one clip per join. Checking a few lengths alone cannot establish the rule.",
       "reflection": "How many clips would forty baskets need in two separate straight rows?"
@@ -16633,20 +17843,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "那行红字里的八成，究竟是谁的八成？",
-      "diagramTitle": "两次投票，一份出车名单",
+      "diagramTitle": "八成赞成，为什么还差一票",
       "diagramSteps": [
-        "六点收票",
-        "把票箱留到七点",
-        "合起来再数"
+        "明确要问谁",
+        "检查谁能参加",
+        "限定原比例",
+        "对照漏掉的一组",
+        "按规则重新判断"
       ],
       "diagramStepNotes": [
-        "早组二十人，十六票同意，占八成。",
-        "晚组二十人，四票同意，占两成。",
-        "全员回答相同问题。四十人里二十票同意，占一半。"
+        "发车时间关系到全团四十人，早晚两组都应该有机会投票。",
+        "六点收票，刚散场的早组容易投，七点排练的人可能还没下班。",
+        "先收到的二十票中十六票赞成，八成只描述这批投票人。",
+        "晚组回答同一个问题，二十人只有四人同意。到场的时间和能否提前出发可能有关。",
+        "两组合计四十票，二十票赞成，刚好一半。要过半还差一票。"
       ],
       "mapping": [
-        "六点收票 → 早组二十人，十六票同意，占八成。",
-        "合起来再数 → 全员回答相同问题。四十人里二十票同意，占一半。"
+        "选择的痕迹 → 领票簿上二十个签名全来自早组",
+        "时间与意愿相关 → 背大提琴的团员六点半还要在药店交班",
+        "结果影响决定 → 陈澜揭下通知，重新订了七点的车"
       ],
       "boundary": "漏问不等于反对。即便人人都收到票，仍要留意哪些人没答。",
       "reflection": "改成在乐团群里投票，你会先核对哪两份名单？"
@@ -16687,20 +17902,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who exactly made up that eighty percent?",
-      "diagramTitle": "Two rounds and one passenger list",
+      "diagramTitle": "Why 80% in favor still leaves the vote one short",
       "diagramSteps": [
-        "At six",
-        "At seven",
-        "Count everyone"
+        "Define the group",
+        "Check who can take part",
+        "Limit the first percentage",
+        "Compare the missed group",
+        "Apply the rule again"
       ],
       "diagramStepNotes": [
-        "Sixteen out of twenty early players said yes, or 80%.",
-        "Four out of twenty late players said yes, or 20%.",
-        "Everyone answered the same question. Twenty out of forty agreed, or 50%."
+        "Departure affects all forty musicians. Both rehearsal groups need a chance to vote.",
+        "Collecting votes at six catches the early group just as it leaves. Some seven o’clock players may still be at work.",
+        "Sixteen of twenty voted yes. Eighty percent describes those first voters.",
+        "Only four of the twenty late players agree to the same change. Rehearsal time may be linked to being free for an earlier bus.",
+        "Twenty of forty votes are in favor, exactly half and one short of a majority."
       ],
       "mapping": [
-        "At six → Sixteen out of twenty early players said yes, or 80%.",
-        "Count everyone → Everyone answered the same question. Twenty out of forty agreed, or 50%."
+        "Selection in the records → All twenty ballot signatures belong to the early group",
+        "Timing and preference → The cellist is still handing over at the pharmacy at six thirty",
+        "A changed decision → Claire takes down the notice and books the seven o’clock bus"
       ],
       "boundary": "A missing vote is not a no. Even when everyone gets a ballot, check who did not respond.",
       "reflection": "If voting moved to a group chat, which two lists would you compare first?"
@@ -16791,20 +18011,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
     "moduleZh": {
       "intro": "师傅还没动手，平均读数怎么就变了？",
-      "diagramTitle": "三张红签是怎么挑出来的",
+      "diagramTitle": "没修过的三台秤，平均数为何回升",
       "diagramSteps": [
-        "先挑最低的",
-        "原样重称",
-        "看单台"
+        "分清读数的来源",
+        "按首次数值筛选",
+        "复测同一组",
+        "比较组平均",
+        "判断变化的含义"
       ],
       "diagramStepNotes": [
-        "二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
-        "三台平均998克，更接近原来二十台的平均数。",
-        "第三台从996克降到995克，方向正好相反。"
+        "一次读数既会受秤本身偏差的影响，也可能碰上临时波动。",
+        "专挑最低的三台，更容易挑到第一次恰好往下波动的秤。",
+        "下一次还称同一件东西，读数未必又恰好往下跳。",
+        "二十台初次平均一千克，选出的三台平均九百九十五克，复测平均九百九十八克，更接近整体平均。",
+        "只挑首次读数最低的几台，即使没有维修，组平均也可能回升。要判断维修效果还需可比的对照。"
       ],
       "mapping": [
-        "先挑最低的 → 二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
-        "看单台 → 第三台从996克降到995克，方向正好相反。"
+        "波动的线索 → 同一台秤早上连称两次，差了两克",
+        "没有维修介入 → 维修车还没到，三台秤原地复测，没有调过",
+        "个体可以反向变化 → 最后一台从九百九十六克降到九百九十五克"
       ],
       "boundary": "这是平均趋势。一次复测不能排除环境变化、设备偏差等原因，也不能认定秤合格。",
       "reflection": "只把首轮最低的秤送修，回来读数升了。还需要什么对照？"
@@ -16826,20 +18051,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
     "module": {
       "intro": "How did the average change before the repairman got to work?",
-      "diagramTitle": "Who got a red tag?",
+      "diagramTitle": "Why the average reading rises before any repairs",
       "diagramSteps": [
-        "Pick the lowest",
-        "Repeat unchanged",
-        "Check one scale"
+        "Separate sources of variation",
+        "Select by the first result",
+        "Retest the same group",
+        "Compare averages",
+        "Interpret the change"
       ],
       "diagramStepNotes": [
-        "Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
-        "The three now averaged 998 g, nearer the original overall mean.",
-        "The third reading fell from 996 g to 995 g."
+        "A reading may reflect a lasting bias in a scale as well as a temporary fluctuation.",
+        "Picking the three lowest readings makes it especially likely that some were caught on a downward swing.",
+        "Even with the same weight, that downward fluctuation need not repeat.",
+        "All twenty scales initially averaged 1,000 g. The selected three went from 995 g to 998 g on average, closer to the overall mean.",
+        "When the lowest readings determine which scales to retest, the group average can rise without repairs. Assessing a repair would need a comparable group."
       ],
       "mapping": [
-        "Pick the lowest → Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
-        "Check one scale → The third reading fell from 996 g to 995 g."
+        "Evidence of variation → Two morning readings on one scale differed by two grams",
+        "No intervention → The three scales stayed in place untouched for a retest before the truck arrived",
+        "An individual exception → The last scale dropped from 996 g to 995 g"
       ],
       "boundary": "This is an average tendency. A single retest cannot rule out changes in conditions or persistent faults, or certify accuracy.",
       "reflection": "If only the lowest scales get repairs and later read higher, what comparison would help?"
@@ -16908,21 +18138,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "贝叶斯更新是根据新线索调整原来的概率。随手抽到一把，来自楼上的机会是四分之一。看到蓝胶带后，十把符合线索的椅子里有五把来自楼上，机会就升到二分之一。"
     ],
     "moduleZh": {
-      "intro": "楼上更常见蓝胶带，这把椅子就更可能来自楼上吗？",
-      "diagramTitle": "看见蓝胶带前后",
+      "intro": "看到了蓝胶带，这把椅子来自楼上的可能性就比楼下大了吗？",
+      "diagramTitle": "一圈蓝胶带怎样把三比一变成平手",
       "diagramSteps": [
-        "抽签时",
-        "看见蓝带",
-        "重新比较"
+        "算原来的机会",
+        "比较线索出现的比例",
+        "结合两批的大小",
+        "缩小比较范围",
+        "更新判断"
       ],
       "diagramStepNotes": [
-        "四十把里楼上十把，楼下三十把。",
-        "楼上有一半缠蓝带，楼下只有六分之一。换成把数，各是五把。",
-        "只看十把缠蓝带的椅子，两个来源各占一半。"
+        "四十把椅子等可能地抽到一把，楼下三十把，楼上十把，原先楼下占四分之三。",
+        "楼上十把有五把缠蓝带，楼下三十把也有五把。蓝带在楼上那批更常见。",
+        "楼上十把乘二分之一，楼下三十把乘六分之一，各有五把符合线索。",
+        "已看见蓝带，候选只剩这十把。楼上和楼下各占五把。",
+        "来自楼上的概率由四分之一升到二分之一，仍然无法单凭蓝带断定归属。"
       ],
       "mapping": [
-        "抽签时 → 四十把里楼上十把，楼下三十把。",
-        "重新比较 → 只看十把缠蓝带的椅子，两个来源各占一半。"
+        "起点公平 → 四十把椅子打乱后，志愿者抽签分座位",
+        "证据可查 → 弟弟一早就在借条上分两处记下缠蓝带的数量",
+        "条件改变 → 椅脚胶带翘起来，姐姐遮住借条上的十和三十，重新数有蓝带的椅子"
       ],
       "boundary": "每把椅子被抽中的机会相同，胶带也没换过。反复看同一条胶带不会增加独立证据。",
       "reflection": "如果发现椅子没缠蓝胶带，来自楼上的机会是多少？"
@@ -16962,21 +18197,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Bayesian updating revises an initial probability in light of evidence. A randomly drawn chair has a one-in-four chance of coming from upstairs. Once we see blue tape, five of the ten matching chairs are from upstairs, raising the chance to one in two."
     ],
     "module": {
-      "intro": "Blue tape is more common upstairs. Is this taped chair more likely to come from upstairs?",
-      "diagramTitle": "Before and after the blue tape",
+      "intro": "With blue tape in view, is upstairs now more likely than downstairs?",
+      "diagramTitle": "How blue tape turns three-to-one odds into a tie",
       "diagramSteps": [
-        "Draw a seat",
-        "Check the tape",
-        "Compare again"
+        "Start with the original chances",
+        "Compare clue frequencies",
+        "Account for group size",
+        "Narrow the comparison",
+        "Update the estimate"
       ],
       "diagramStepNotes": [
-        "Ten of forty chairs came from upstairs, thirty from downstairs.",
-        "Half upstairs and one sixth downstairs have tape. That makes five from each room.",
-        "Each room supplied half the ten matching chairs."
+        "All forty chairs have an equal chance of selection. Thirty are from downstairs and ten from upstairs, giving downstairs a three-in-four chance.",
+        "Five of ten upstairs chairs have blue tape and five of thirty downstairs chairs do. The tape is more common upstairs.",
+        "Ten times one half upstairs and thirty times one sixth downstairs both give five matching chairs.",
+        "Seeing blue tape leaves ten possible chairs. Five come from each room.",
+        "The chance of upstairs rises from one quarter to one half. The tape alone leaves the two rooms equally likely."
       ],
       "mapping": [
-        "Draw a seat → Ten of forty chairs came from upstairs, thirty from downstairs.",
-        "Compare again → Each room supplied half the ten matching chairs."
+        "Equal selection → The volunteers draw lots after all forty chairs are mixed up",
+        "Documented evidence → The brother records the taped counts for each room on the loan sheet",
+        "A new condition → When a loose end reveals tape on the leg, the sister covers the original totals and counts only taped chairs"
       ],
       "boundary": "This assumes equal chances of selection and unchanged tape. Looking again at the same tape adds no independent evidence.",
       "reflection": "If the chair had no blue tape, what would be the chance it came from upstairs?"
@@ -17069,20 +18309,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。",
     "moduleZh": {
       "intro": "屏幕上已经是六点半，暖气里呢？",
-      "diagramTitle": "两个时间从哪里来",
+      "diagramTitle": "从手势到设备执行",
       "diagramSteps": [
-        "沿用改闹钟的经验",
-        "看两个框",
-        "再查设备"
+        "带入经验",
+        "看见变化",
+        "分清两份计划",
+        "传给设备",
+        "核实执行"
       ],
       "diagramStepNotes": [
-        "一松手，手机上已经显示新时间。",
-        "草稿是六点半，设备的计划仍是七点。",
-        "这次发送后，设备确认收到，第二个框跟着变了。"
+        "熟悉的操作会让人预想接下来的结果。",
+        "时间跟着手指移动，屏幕立即给出反馈。",
+        "草稿显示想做的改动，设备仍按已收到的计划运行。",
+        "点发送后，等待设备回报接受了哪个时间。",
+        "到点再观察暖气，检验自己的新理解。"
       ],
       "mapping": [
-        "沿用改闹钟的经验 → 一松手，手机上已经显示新时间。",
-        "再查设备 → 这次发送后，设备确认收到，第二个框跟着变了。"
+        "经验迁移 → 平时改手机闹钟，松手就管用。",
+        "预期落空 → 六点四十暖气片冰凉，七点管子才响。",
+        "心智模型修正 → 周日那次，等第二个框也变成六点半才去睡。"
       ],
       "boundary": "有些应用会自动保存。设备接受计划与实际升温也要分开看。",
       "reflection": "改了共享日历里的时间，同伴怎么知道自己看见的是新安排？"
@@ -17104,20 +18349,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times.",
     "module": {
       "intro": "The phone says six thirty. What about the heater?",
-      "diagramTitle": "Where the two times come from",
+      "diagramTitle": "From a gesture to a working schedule",
       "diagramSteps": [
-        "Expect an instant save",
-        "Read both boxes",
-        "Check the device"
+        "Past experience",
+        "Visible feedback",
+        "Two schedules",
+        "Send the change",
+        "Check the outcome"
       ],
       "diagramStepNotes": [
-        "The display changes as soon as the finger lifts.",
-        "The draft says six thirty. The heater still says seven.",
-        "After the change is sent, the heater acknowledges it and the second box updates."
+        "Familiar controls suggest what will happen next.",
+        "The displayed time moves with the finger.",
+        "The draft shows the proposed change. The heater follows its last accepted schedule.",
+        "Wait for the heater to report which time it accepted.",
+        "Watch what the heater does at the new time to test that expectation."
       ],
       "mapping": [
-        "Expect an instant save → The display changes as soon as the finger lifts.",
-        "Check the device → After the change is sent, the heater acknowledges it and the second box updates."
+        "Borrowed expectation → Releasing a finger sets the phone alarm.",
+        "Surprise → The radiator was cold at 6:40. The pipes stirred at seven.",
+        "Revised mental model → For Sunday, the narrator waits for 6:30 to appear in the second box before going to bed."
       ],
       "boundary": "Some apps save automatically. Receiving a schedule and actually warming a room are separate events.",
       "reflection": "After a shared calendar changes, how could a friend check that their copy is current?"
@@ -17224,20 +18474,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。",
     "moduleZh": {
       "intro": "两份海报同名，怎样找对要印的那一张？",
-      "diagramTitle": "到达海报的两条路",
+      "diagramTitle": "文件路径怎样指向一份海报",
       "diagramSteps": [
-        "只看文件名",
-        "展开位置",
-        "项目归档"
+        "从根目录出发",
+        "选上层目录",
+        "沿项目分支走",
+        "核对文件",
+        "更新路径"
       ],
       "diagramStepNotes": [
-        "两个项目各有一份海报.pdf。",
-        "进行中的夜市和河畔节各有印刷文件夹，后者才有星期六的船。",
-        "从归档进入河畔节，再进印刷。原来的文件名没动。"
+        "共享盘是两条路径的共同起点。",
+        "先分清项目还在进行还是已经归档。",
+        "同名的印刷文件夹由各自的上层项目区分。",
+        "完整路径指到文件，再看内容是否合用。",
+        "移动一个文件夹，里面所有文件都换了路径前段。"
       ],
       "mapping": [
-        "只看文件名 → 两个项目各有一份海报.pdf。",
-        "项目归档 → 从归档进入河畔节，再进印刷。原来的文件名没动。"
+        "同名文件 → 搜索海报.pdf，一下跳出两个结果。",
+        "分支差异 → 夜市那张写星期天，河畔节有三只船和星期六。",
+        "路径失效 → 河畔节移进归档后，旧收藏找不到原文件。"
       ],
       "boundary": "这里的收藏按路径定位。按文件标识定位的链接可能在移动后仍然有效。",
       "reflection": "两门课的讲义都叫第一课.pdf，把整个年级挪到去年资料里，原路径要改哪一段？"
@@ -17259,20 +18514,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday.",
     "module": {
       "intro": "How do you pick the right poster when both have the same name?",
-      "diagramTitle": "Two routes to a poster",
+      "diagramTitle": "How a path locates one poster",
       "diagramSteps": [
-        "Read the name",
-        "Expand the path",
-        "Move the project"
+        "Start at the root",
+        "Pick a top folder",
+        "Follow the branch",
+        "Check the file",
+        "Revise the path"
       ],
       "diagramStepNotes": [
-        "Both projects have a Poster.pdf.",
-        "Night Market and River Festival each have a Print folder under Active. The latter holds Saturday’s boats.",
-        "Start in Archive, then River Festival, then Print. The file keeps its name."
+        "Both paths begin on the shared drive.",
+        "A project may be active or archived.",
+        "Each Print folder belongs to a different project.",
+        "Follow the full path and check that the contents suit the job.",
+        "Moving a folder changes the beginning of every path inside it."
       ],
       "mapping": [
-        "Read the name → Both projects have a Poster.pdf.",
-        "Move the project → Start in Archive, then River Festival, then Print. The file keeps its name."
+        "Duplicate names → Searching for Poster.pdf returns two hits.",
+        "Distinct branches → The Night Market poster says Sunday. River Festival shows three boats and Saturday.",
+        "Broken path → Moving River Festival to Archive breaks the saved bookmark."
       ],
       "boundary": "This bookmark stores a path. A link using a persistent file identifier might survive a move.",
       "reflection": "Two courses have a Lesson One.pdf. Which part of the paths changes when the whole grade moves to last year’s archive?"
@@ -17351,20 +18611,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。",
     "moduleZh": {
       "intro": "换一张合影要给摄影师多大的权限？",
-      "diagramTitle": "一张照片经过三双手",
+      "diagramTitle": "为一次换图划定权限",
       "diagramSteps": [
-        "摄影师替换",
-        "编辑审核",
-        "爷爷看成片"
+        "看任务",
+        "认准使用者",
+        "限定对象",
+        "限定操作",
+        "到期收回"
       ],
       "diagramStepNotes": [
-        "只开放本人在这次活动中提交的照片。",
-        "六点后替换入口关闭，新照片还留在待审列表。",
-        "活动页发布后，分享给爷爷的是页面地址。"
+        "列出完成这次工作必须做的事。",
+        "只向这张照片的提交者开放入口。",
+        "把范围收在本次活动的这一张合影上。",
+        "允许查看和替换，另由编辑审核发布。",
+        "时间一到关闭入口，已提交的文件继续保留。"
       ],
       "mapping": [
-        "摄影师替换 → 只开放本人在这次活动中提交的照片。",
-        "爷爷看成片 → 活动页发布后，分享给爷爷的是页面地址。"
+        "权限过宽 → 网站编辑连明天的节目单都能改。",
+        "职责分开 → 爷爷已经睁眼了，缩略图下却还写着等候审核。",
+        "授权到期 → 六点零一链接关了，编辑仍能核对大图。"
       ],
       "boundary": "只缩短时限，仍可能让人接触不相干的内容。还要分清对象和允许的操作。",
       "reflection": "同伴要帮你校对一份讲义，需要哪些权限，哪些可以留给你？"
@@ -17386,20 +18651,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six.",
     "module": {
       "intro": "How much access does a photographer need to swap a picture?",
-      "diagramTitle": "One picture, three people",
+      "diagramTitle": "How much access does one edit take?",
       "diagramSteps": [
-        "Photographer",
-        "Editor",
-        "Grandpa"
+        "Define the job",
+        "Identify the user",
+        "Limit the scope",
+        "Choose the actions",
+        "End access"
       ],
       "diagramStepNotes": [
-        "The link covers his own submission to this event.",
-        "The link expires at six. The replacement stays in the review queue.",
-        "Once the editor publishes, he gets a link to the public page."
+        "List what the task actually requires.",
+        "Give access only to the person who submitted the image.",
+        "Select one group photo from this event.",
+        "Allow viewing and replacement. Leave review and publication to the editor.",
+        "Close the link at the deadline and retain the submitted file."
       ],
       "mapping": [
-        "Photographer → The link covers his own submission to this event.",
-        "Grandpa → Once the editor publishes, he gets a link to the public page."
+        "Excess privileges → Site Editor would let Max change tomorrow’s program.",
+        "Separate roles → Grandpa’s eyes are open while the picture still awaits review.",
+        "Time limit → At 6:01 the link is closed. The editor can still inspect the full image."
       ],
       "boundary": "A short deadline can still leave unrelated material exposed. Check which items and which actions are available.",
       "reflection": "If a classmate will proofread one handout, what access do they need and what can stay with you?"
@@ -17512,20 +18782,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。",
     "moduleZh": {
       "intro": "搬家以后，哪些地址该改？",
-      "diagramTitle": "同一个人，四次订单",
+      "diagramTitle": "地址应该跟着哪个编号走",
       "diagramSteps": [
-        "分清两件事",
-        "按顾客编号找人",
-        "按订单保留地点"
+        "拆开含义",
+        "确定归属",
+        "关联记录",
+        "保留历史",
+        "核实缺项"
       ],
       "diagramStepNotes": [
-        "现在住哪和上次送到哪可以有不同答案。",
-        "四张订单通过C208找到同一份当前联系方式。",
-        "松街有签收单，河路有本次确认，另两趟待核。"
+        "当前联系方式和每次实际送达地点是两件事。",
+        "用顾客编号找联系方式，用订单编号找这次的去向。",
+        "订单只引用顾客编号就能查到最新电话。",
+        "搬家只改顾客卡，过去的送达地点保持原样。",
+        "每趟按凭据填写，缺少证据的留待核实。"
       ],
       "mapping": [
-        "分清两件事 → 现在住哪和上次送到哪可以有不同答案。",
-        "按订单保留地点 → 松街有签收单，河路有本次确认，另两趟待核。"
+        "重复抄写 → 四行全写松街，连临时改送的也看不出来。",
+        "共享资料 → 从上月那张订单点进C208，能查到现在的电话。",
+        "逐单核对 → 雨印签收单证明上月送松街，电话确认这次送河路。"
       ],
       "boundary": "这里假定一位顾客有一个当前联系地址，一单只送一地。重新组织表格补不出丢失的事实。",
       "reflection": "书店改了书的现价，上个月卖出时的价格该放在哪里？"
@@ -17547,20 +18822,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too.",
     "module": {
       "intro": "Which addresses change after a move?",
-      "diagramTitle": "One customer, four orders",
+      "diagramTitle": "Which key does an address belong to?",
       "diagramSteps": [
-        "Separate the facts",
-        "Look up the customer",
-        "Keep the destinations"
+        "Separate meanings",
+        "Choose the key",
+        "Link the records",
+        "Keep history",
+        "Check gaps"
       ],
       "diagramStepNotes": [
-        "Where she lives now can differ from where the stands went.",
-        "Four orders refer to C208 for current contact details.",
-        "A receipt supports Pine Street, a call confirms River Road, and two trips remain unverified."
+        "Current contact details and a delivery destination answer different questions.",
+        "The customer ID identifies contact details. The order ID identifies one destination.",
+        "An order can use the customer ID to retrieve the latest phone number.",
+        "A move changes the customer card while past destinations stay put.",
+        "Record each trip from evidence and flag unknowns for review."
       ],
       "mapping": [
-        "Separate the facts → Where she lives now can differ from where the stands went.",
-        "Keep the destinations → A receipt supports Pine Street, a call confirms River Road, and two trips remain unverified."
+        "Duplicated data → Four copies of Pine Street hide any last-minute changes.",
+        "Shared details → Last month’s order opens C208 and shows today’s phone number.",
+        "Order evidence → A rain-marked receipt supports Pine Street. A call confirms River Road today."
       ],
       "boundary": "This example assumes one current contact address per customer and one destination per order. A better table cannot recover missing facts.",
       "reflection": "If a bookstore changes today’s price, where should it keep what a customer paid last month?"
@@ -17656,22 +18936,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。",
     "moduleZh": {
       "intro": "看得见申请，为什么还不能出门？",
-      "diagramTitle": "四点这个时段归谁",
+      "diagramTitle": "三本预约簿怎样排出一个顺序",
       "diagramSteps": [
-        "一处收到申请",
-        "两处定下顺序",
-        "重新连通"
+        "收到请求",
+        "确定排单方",
+        "确认次序",
+        "依次处理",
+        "补齐记录"
       ],
       "diagramStepNotes": [
-        "有申请号，页面没收到结果，是否约成还未知。",
-        "排单方和另一处按规则存下利亚姆的申请，轮到他时四点还空着。",
-        "落单处跟上已定记录，原申请接着处理。四点已满，四点二十另约成功。"
+        "申请号让人能追查这次请求，结果可能还没定。",
+        "一处断线后，连通的两处按规则决定由谁排单。",
+        "排单方写入一行，另一处按规则记下相同记录，顺序才定。",
+        "轮到一笔时再查余位，空着才能确认预约。",
+        "断线处先补上已定顺序，再转交仍待处理的申请。"
       ],
       "mapping": [
-        "一处收到申请 → 有申请号，页面没收到结果，是否约成还未知。",
-        "重新连通 → 落单处跟上已定记录，原申请接着处理。四点已满，四点二十另约成功。"
+        "局部记录 → 一号看得见早到的申请，却不能独自留下四点。",
+        "顺序与余位 → 利亚姆先排定，轮到他时四点还有空。",
+        "结果查询 → 用原号查到四点已满，另约四点二十才拿到确认号。"
       ],
-      "boundary": "这里简化了类似 Raft 的三副本系统。除了多数，还需要选举和记录规则，以及能查到当前结果的方式。",
+      "boundary": "这是三份预约簿的简化情形。两处要按规则选出排单方、确认同一条记录，查询还要能读到最新结果。",
       "reflection": "买票页面突然没回音，订单号和出票凭证各能告诉你什么？"
     },
     "referencesZh": [
@@ -17691,22 +18976,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot.",
     "module": {
       "intro": "Why wait if the desk can see a request?",
-      "diagramTitle": "Who gets four o’clock?",
+      "diagramTitle": "How three desks agree on one order",
       "diagramSteps": [
-        "One receives a request",
-        "Two agree on order",
-        "Reconnect"
+        "Receive a request",
+        "Choose a leader",
+        "Agree on order",
+        "Apply the request",
+        "Catch up"
       ],
       "diagramStepNotes": [
-        "A request number and a missing reply leave the outcome unknown.",
-        "The leader and a second computer record Liam’s request under the rules. Four is free at his turn.",
-        "The isolated desk catches up and passes the first request on. Four is taken. A new request secures four twenty."
+        "A request number makes an attempt traceable while the outcome may still be open.",
+        "After a disconnection, the two connected desks follow the rules to choose who orders requests.",
+        "The leader writes an entry and a second desk records it in the same position under the protocol.",
+        "Check availability at that turn. Only a free slot can be booked.",
+        "The returning desk copies the agreed entries before passing on its pending request."
       ],
       "mapping": [
-        "One receives a request → A request number and a missing reply leave the outcome unknown.",
-        "Reconnect → The isolated desk catches up and passes the first request on. Four is taken. A new request secures four twenty."
+        "Local knowledge → Desk One sees the earlier request but cannot reserve four alone.",
+        "Order and availability → Liam goes first and four is still free at his turn.",
+        "Checking outcomes → The original number shows four is full. A new request secures 4:20."
       ],
-      "boundary": "This simplifies a three-replica system like Raft. A majority also needs election and log rules, plus a reliable way to read a current result.",
+      "boundary": "This example simplifies agreement among three copies. Two desks must follow the rules for choosing a leader and committing an entry. A status check also needs a current result.",
       "reflection": "If a ticket page stops responding, what do an order number and an issued ticket each tell you?"
     },
     "references": [
@@ -17780,21 +19070,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "status": "approved",
     "overallZh": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。",
     "moduleZh": {
-      "intro": "有早上的名单，为什么不整张换回去？",
-      "diagramTitle": "三件事分别由谁来管",
+      "intro": "为什么只改回三行，反倒保住了两厅的记录？",
+      "diagramTitle": "三行误记如何逐层纠正",
       "diagramSteps": [
-        "限制范围",
-        "找出哪几笔",
-        "恢复需要的部分"
+        "控制范围",
+        "发现矛盾",
+        "追查影响",
+        "独立核实",
+        "局部恢复"
       ],
       "diagramStepNotes": [
-        "北厅登记员可以记错本厅的领取情况，改不了南厅。",
-        "用改动记录对上预约票，再查琴袋和签收。",
-        "用另一个账户保管的副本核对原状态，只改回三行。"
+        "按厅分配权限，把一次误操作限制在本厅。",
+        "把屏幕上的状态和柜台实物对照。",
+        "用账号记录和票号找出需要复核的条目。",
+        "比对分开保管的副本，再查此后的签收情况。",
+        "只修正核实过的错误，留下其他有效改动。"
       ],
       "mapping": [
-        "限制范围 → 北厅登记员可以记错本厅的领取情况，改不了南厅。",
-        "恢复需要的部分 → 用另一个账户保管的副本核对原状态，只改回三行。"
+        "权限边界 → 小杜能误记北厅，动不了南厅的表。",
+        "相互印证 → 三只琴袋还在架上，三张预约票都没人签。",
+        "恢复代价 → 整表退回早晨会抹掉邻居代领两把琴的备注。"
       ],
       "boundary": "副本可能早于其他正确变动。多道措施若一起失效，层数本身并不保证能恢复。",
       "reflection": "社团误删三张照片，怎样找回它们又保住下午新传的照片？"
@@ -17815,21 +19110,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "overall": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place.",
     "module": {
-      "intro": "Why leave most of this morning’s backup alone?",
-      "diagramTitle": "Three distinct jobs",
+      "intro": "How does fixing just three entries protect the records in both halls?",
+      "diagramTitle": "Layers that help correct three entries",
       "diagramSteps": [
         "Limit the scope",
-        "Find the entries",
+        "Spot a conflict",
+        "Trace the impact",
+        "Verify independently",
         "Restore selectively"
       ],
       "diagramStepNotes": [
-        "The North clerk can make a mistake in North but cannot edit South.",
-        "Match the log with slips. Check the cases and signatures.",
-        "A copy under another account helps confirm the earlier status of the three entries."
+        "Separate hall permissions confine an editing mistake to one hall.",
+        "Compare the displayed status with the items on hand.",
+        "Match account history to ticket numbers to identify affected entries.",
+        "Check a separately held copy and look for later signatures.",
+        "Repair confirmed errors and preserve other valid changes."
       ],
       "mapping": [
-        "Limit the scope → The North clerk can make a mistake in North but cannot edit South.",
-        "Restore selectively → A copy under another account helps confirm the earlier status of the three entries."
+        "Permission boundary → Dan can make mistakes in North but cannot edit South.",
+        "Corroboration → Three cases are on the shelf and all three slips lack signatures.",
+        "Cost of rollback → A full reset to morning would erase permission for a neighbor to collect two instruments."
       ],
       "boundary": "A backup can predate valid changes. Multiple protections can also fail together, so their number alone cannot guarantee recovery.",
       "reflection": "A club lost three photos. How might it recover them while keeping this afternoon’s additions?"
@@ -17917,20 +19217,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。",
     "moduleZh": {
       "intro": "同一头蓝鲸，为什么得找三回？",
-      "diagramTitle": "谁来管理封面的地址",
+      "diagramTitle": "把变化留在找图程序里",
       "diagramSteps": [
-        "旧办法",
-        "第一次改造",
-        "再次搬家"
+        "发现重复",
+        "标明对象",
+        "约定接口",
+        "集中改动",
+        "查验调用处"
       ],
       "diagramStepNotes": [
-        "三处各自拼地址，规则一变，三处都要修。",
-        "每处都得改成报编号，另有一个程序负责查找。",
-        "改查找程序，检查售书页、聊天和新简报。"
+        "多个入口各写一遍规则，同一次变动就要修多处。",
+        "给图片一个不随地址变化的编号。",
+        "入口传入编号，查找程序负责给出可用地址。",
+        "存放规则再变，只调整编号到地址的对应办法。",
+        "从每个入口重新取图，另查早已生成的文件。"
       ],
       "mapping": [
-        "旧办法 → 三处各自拼地址，规则一变，三处都要修。",
-        "再次搬家 → 改查找程序，检查售书页、聊天和新简报。"
+        "重复依赖 → 售书页、聊天和简报同时冒出问号。",
+        "稳定编号 → 搬到另一个地区的机房后，三处照样报B17。",
+        "旧输出 → 同事点开最早那份简报，还得补发一份新的。"
       ],
       "boundary": "编号和使用方式要继续相容。旧文件里已经写死的地址可能照样失效。",
       "reflection": "如果三个页面都要算运费，哪些规则值得放在同一处？"
@@ -17952,20 +19257,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three.",
     "module": {
       "intro": "Why hunt for one whale three times?",
-      "diagramTitle": "Who manages the cover address?",
+      "diagramTitle": "One place to change image lookup",
       "diagramSteps": [
-        "Three copies",
-        "First redesign",
-        "Next move"
+        "Spot duplication",
+        "Name the image",
+        "Define the interface",
+        "Localize change",
+        "Test each caller"
       ],
       "diagramStepNotes": [
-        "Each caller builds addresses. A rule change means three fixes.",
-        "Each caller switches to an ID. One program handles lookup.",
-        "Change lookup and test the sales page, chat and a fresh report."
+        "A rule copied into several features needs several repairs each time it changes.",
+        "Give it an ID that stays put when the address changes.",
+        "Features pass the ID. The lookup program supplies a usable address.",
+        "A storage move now changes only how IDs resolve to addresses.",
+        "Retrieve the image afresh in each feature and check previously generated files separately."
       ],
       "mapping": [
-        "Three copies → Each caller builds addresses. A rule change means three fixes.",
-        "Next move → Change lookup and test the sales page, chat and a fresh report."
+        "Shared dependency → Question marks appear in sales, chat and the report.",
+        "Stable ID → All three still ask for B17 after the move to another region.",
+        "Old output → A colleague opens the original report and needs a fresh copy."
       ],
       "boundary": "The ID and calling convention must still work. An address already embedded in an old file can expire.",
       "reflection": "If three pages calculate shipping, what rules might belong in one place?"
@@ -18059,20 +19369,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。",
     "moduleZh": {
       "intro": "一杯价钱对了，三杯呢？",
-      "diagramTitle": "把门口的承诺算一遍",
+      "diagramTitle": "让一次差价成为反复可用的测试",
       "diagramSteps": [
-        "照规则算",
-        "重复与对照",
-        "修后再跑"
+        "算出预期",
+        "重现差异",
+        "改变一项",
+        "核查原因",
+        "保留测试"
       ],
       "diagramStepNotes": [
-        "三杯原价18欧，打九折该收16.20欧。",
-        "三杯收17.40欧，一杯收5.40欧。查程序才确定只折第一杯。",
-        "逐杯查看，三杯合计16.20欧。去掉优惠码恢复18欧。"
+        "按促销规则独立算出每杯和整单应收的钱。",
+        "从空车开始记录选择，让别人按原步骤重做。",
+        "只改杯数，看错误何时出现。",
+        "对照程序检查，确认折扣实际用在哪几杯。",
+        "改后核对明细和总价，以后更新再自动重跑。"
       ],
       "mapping": [
-        "照规则算 → 三杯原价18欧，打九折该收16.20欧。",
-        "修后再跑 → 逐杯查看，三杯合计16.20欧。去掉优惠码恢复18欧。"
+        "预期差距 → 三杯该收16.20欧，页面却收17.40欧。",
+        "定位线索 → 一杯恰好5.40欧，三杯也只减了0.60欧。",
+        "回归检查 → 修好后每杯都打折，删掉优惠码又回到18欧。"
       ],
       "boundary": "这几笔只能检验对应条件。换商品或叠加优惠还得另试。",
       "reflection": "买两件免运费，最值得拿哪几种数量来试？"
@@ -18094,20 +19409,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40.",
     "module": {
       "intro": "One cup costs the right amount. What about three?",
-      "diagramTitle": "Check the promise on the sign",
+      "diagramTitle": "Turn a price discrepancy into a repeatable test",
       "diagramSteps": [
-        "Work out the price",
-        "Repeat and compare",
-        "Retest"
+        "Set expectations",
+        "Reproduce the gap",
+        "Vary one input",
+        "Confirm the cause",
+        "Keep the tests"
       ],
       "diagramStepNotes": [
-        "Ten percent off €18 gives €16.20.",
-        "€17.40 for three, €5.40 for one. Inspection confirms that only the first cup got the discount.",
-        "Each cup is discounted and three cost €16.20. Removing the code restores €18."
+        "Use the offer to calculate each price and the total independently.",
+        "Start with an empty cart and record enough detail for a second person to repeat the order.",
+        "Change only the quantity to see when the mismatch appears.",
+        "Inspect which cups actually receive the discount in the code.",
+        "Check details and totals after the fix and rerun the cases on later changes."
       ],
       "mapping": [
-        "Work out the price → Ten percent off €18 gives €16.20.",
-        "Retest → Each cup is discounted and three cost €16.20. Removing the code restores €18."
+        "Mismatch → Three cups should cost €16.20. The page shows €17.40.",
+        "Diagnostic clue → One costs €5.40. Three together still save just €0.60.",
+        "Regression check → Each cup gets the discount and removing the code restores €18."
       ],
       "boundary": "These checks cover the cases tried. Other items or combined offers need separate tests.",
       "reflection": "For free shipping on two or more items, which quantities would you try?"
@@ -18216,20 +19536,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。",
     "moduleZh": {
       "intro": "十行变八十行，工作量也跟着变八倍吗？",
-      "diagramTitle": "找重号的两种算法",
+      "diagramTitle": "重号检查的工作量怎样增长",
       "diagramSteps": [
+        "确定规模",
         "逐对比较",
-        "预留位置",
-        "逐行查格"
+        "按号设格",
+        "记住首行",
+        "对比增长"
       ],
       "diagramStepNotes": [
-        "十行比较45次，八十行比较3160次。",
-        "号码限于1到100。每个格子存第一次出现的行号。",
-        "八十行查八十次。格子非空时，找到了要核对的记录。"
+        "用清单行数衡量输入大小。",
+        "每行只比后面的行，n行共比较n(n−1)/2次。",
+        "号码范围固定时，可以先给每个号码留一格。",
+        "空格记行号，遇到已有记录的格子就找到了重号。",
+        "表格备好后每行查一次，行数翻倍，查询数也翻倍。"
       ],
       "mapping": [
-        "逐对比较 → 十行比较45次，八十行比较3160次。",
-        "逐行查格 → 八十行查八十次。格子非空时，找到了要核对的记录。"
+        "成对比较 → 十行比45次，八十行要比3160次。",
+        "空间换查询 → 纸上先写好1到100，八十行只查八十次。",
+        "重号与身份 → 格里的七指回第七行，白胶布才帮人认出绿伞。"
       ],
       "boundary": "比较一次和查格一次未必同样快。格子还占空间，号码范围大时尤其要算准备成本。",
       "reflection": "只有二十件包裹，编号却有十位，还会给每个可能的编号留格吗？"
@@ -18251,20 +19576,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats.",
     "module": {
       "intro": "Does eight times the input mean eight times the work?",
-      "diagramTitle": "Two ways to find repeats",
+      "diagramTitle": "How duplicate checks scale",
       "diagramSteps": [
+        "Measure the input",
         "Compare pairs",
-        "Reserve space",
-        "Look up each line"
+        "Index by number",
+        "Store the first row",
+        "Compare growth"
       ],
       "diagramStepNotes": [
-        "Ten lines take 45 comparisons. Eighty take 3,160.",
-        "Numbers run from 1 to 100. Each square stores the first line carrying its number.",
-        "Eighty lines need eighty lookups. A filled square flags a repeat to check."
+        "Count the rows on the list.",
+        "Compare each row with later rows only. For n rows that takes n(n−1)/2 comparisons.",
+        "A fixed range lets you prepare one square per possible number.",
+        "Fill an empty square with the row number. A filled square signals a repeat.",
+        "After setup there is one lookup per row. Twice the rows mean twice the lookups."
       ],
       "mapping": [
-        "Compare pairs → Ten lines take 45 comparisons. Eighty take 3,160.",
-        "Look up each line → Eighty lines need eighty lookups. A filled square flags a repeat to check."
+        "Pair count → Ten rows need 45 comparisons. Eighty need 3,160.",
+        "Table setup → Preparing squares 1 through 100 cuts the search to 80 lookups for 80 rows.",
+        "Checking identity → The seven points to row seven. White tape identifies the green umbrella."
       ],
       "boundary": "A comparison and a lookup may take different amounts of time. Table setup and space matter, especially for large number ranges.",
       "reflection": "Would you reserve a square for every possible ten-digit code to check twenty parcels?"
@@ -18354,20 +19684,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。",
     "moduleZh": {
       "intro": "回单上的二十一公斤，离二十六公斤差在哪儿？",
-      "diagramTitle": "只盯大桶算一天",
+      "diagramTitle": "一桶柠檬水的质量收支",
       "diagramSteps": [
-        "原有加补进",
-        "进入桌面或小桶",
-        "桶底剩下"
+        "划定范围",
+        "合计可用量",
+        "清点流出",
+        "称量余量",
+        "核对平衡"
       ],
       "diagramStepNotes": [
-        "6加20，共26公斤。",
-        "送到五桌21公斤，龙头漏出1公斤。",
-        "另有4公斤还在大桶内。21加1再加4，合计26公斤。"
+        "从开摊到收摊，只追踪大桶里的饮料。",
+        "期初存量加上中途补入量。",
+        "送出的和漏出的都离开了大桶，算作流出量。",
+        "扣除容器质量，查清桶里还剩多少。",
+        "期初加流入应等于流出加期末存量。"
       ],
       "mapping": [
-        "原有加补进 → 6加20，共26公斤。",
-        "桶底剩下 → 另有4公斤还在大桶内。21加1再加4，合计26公斤。"
+        "期初与补入 → 早上6公斤，加上补的20公斤，共26公斤。",
+        "漏记的去向 → 签单合计21公斤，龙头下的小桶另接住1公斤。",
+        "期末存量 → 龙头不滴了，大桶底下却还有4公斤。"
       ],
       "boundary": "若连小桶一起算，滴漏变成内部转移，两个桶里合计还剩5公斤。",
       "reflection": "如果把五张桌上的壶也算进来，哪些量要重新分类？"
@@ -18389,20 +19724,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap.",
     "module": {
       "intro": "Where is the gap between twenty-one and twenty-six kilos?",
-      "diagramTitle": "One dispenser, one day",
+      "diagramTitle": "A mass balance for one tank of lemonade",
       "diagramSteps": [
-        "Initial amount and input",
-        "Outflows",
-        "Final amount"
+        "Set the boundary",
+        "Total the supply",
+        "Count outflows",
+        "Measure the remainder",
+        "Balance the account"
       ],
       "diagramStepNotes": [
-        "6 plus 20 makes 26 kg.",
-        "21 kg to the tables and 1 kg through the leak.",
-        "4 kg remains. The three amounts add to 26 kg."
+        "Track only the drink in the large tank from opening to closing.",
+        "Add refills to the opening stock.",
+        "Both servings and leaks cross the tank boundary.",
+        "Subtract the container’s mass to find the drink left inside.",
+        "Opening stock plus inflows should equal outflows plus closing stock."
       ],
       "mapping": [
-        "Initial amount and input → 6 plus 20 makes 26 kg.",
-        "Final amount → 4 kg remains. The three amounts add to 26 kg."
+        "Initial stock and inflow → The first 6 kg and another 20 kg make 26 kg.",
+        "Missing outflow → Receipts cover 21 kg. The pail catches another kilogram.",
+        "Closing stock → The tap stops dripping with 4 kg still in the tank."
       ],
       "boundary": "Include the pail and the leak becomes an internal transfer. The two containers hold 5 kg at the end.",
       "reflection": "Which quantities would change categories if the boundary included the serving jugs too?"
@@ -18492,22 +19832,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。",
     "moduleZh": {
       "intro": "六分钟够流出一箱水，蓝色什么时候出来？",
-      "diagramTitle": "秒表和两只白杯",
+      "diagramTitle": "一箱水的流量与一滴水的旅程",
       "diagramSteps": [
-        "流量稳定",
-        "刚过一分钟",
-        "到六分钟"
+        "量存量",
+        "估算时间",
+        "短时加色",
+        "分时取样",
+        "看时间分布"
       ],
       "diagramStepNotes": [
-        "箱内六升，每分钟进出各一升。",
-        "第一只杯里已经看得见淡蓝。",
-        "第二只杯子也泛蓝。那一小杯颜色分散着出来。"
+        "水箱里保持六升，进出流量相同。",
+        "容积除以流量，得到流过一箱水所需的时间。",
+        "短暂换成蓝水，标记同一段时间进入的水。",
+        "从出口接水，比较早晚样品的颜色。",
+        "混合让同批颜色分散离开，单一时间概括不了每一份。"
       ],
       "mapping": [
-        "流量稳定 → 箱内六升，每分钟进出各一升。",
-        "到六分钟 → 第二只杯子也泛蓝。那一小杯颜色分散着出来。"
+        "名义停留时间 → 每分钟一升，六分钟流出六升。",
+        "较早流出 → 才一分多钟，弟弟已看见出口泛蓝。",
+        "持续流出 → 六分钟接的第二杯仍带颜色。"
       ],
-      "boundary": "两杯不能告诉我们每段时间出来多少，更不能证明最后一点颜色何时离开。还需分时测量浓度和流量。",
+      "boundary": "两杯只说明两个时刻都有蓝色。沿时间连续测浓度和流量，才能估计各时段流出多少。最后一丝蓝色还能否测到，也取决于仪器灵敏度。",
       "reflection": "若要比较两个水箱各自出蓝色的早晚，怎样安排接水和测量？"
     },
     "referencesZh": [
@@ -18527,22 +19872,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel.",
     "module": {
       "intro": "Six minutes for a tankful. When will the blue arrive?",
-      "diagramTitle": "One watch and two cups",
+      "diagramTitle": "A tankful of flow and a drop’s journey",
       "diagramSteps": [
-        "Steady flow",
-        "Just past a minute",
-        "At six minutes"
+        "Measure the volume",
+        "Calculate a timescale",
+        "Add a tracer",
+        "Sample over time",
+        "Look for a spread"
       ],
       "diagramStepNotes": [
-        "Six liters inside, one liter in and out each minute.",
-        "The first white cup already shows blue.",
-        "The second cup is blue too. The color came through over time."
+        "Equal inflow and outflow keep six liters in the tank.",
+        "Divide volume by flow rate to find how long a tankful takes to pass.",
+        "A brief switch to blue water marks material entering over a short interval.",
+        "Compare the color of outlet samples taken at different times.",
+        "Mixing spreads the tracer’s departure over time. One value cannot describe every portion."
       ],
       "mapping": [
-        "Steady flow → Six liters inside, one liter in and out each minute.",
-        "At six minutes → The second cup is blue too. The color came through over time."
+        "Nominal residence time → At one liter a minute, six liters pass in six minutes.",
+        "Early arrival → A little over a minute in, the younger brother spots blue at the outlet.",
+        "Continued release → The second cup still shows blue at six minutes."
       ],
-      "boundary": "Two samples cannot reveal how much left during each interval or when the last trace left. That calls for concentration and flow measurements over time.",
+      "boundary": "Two cups show color at two times. Repeated measurements of concentration and flow help estimate how much leaves in each interval. Detecting the last traces depends on the instrument’s sensitivity.",
       "reflection": "How would you sample two tanks to compare when the color appears?"
     },
     "references": [
@@ -18614,40 +19964,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today.",
     "moduleZh": {
       "intro": "老吴又举起三根手指，这回该加热吗？",
-      "diagramTitle": "暖气的反应慢了半拍",
+      "diagramTitle": "让室温跟上目标的反馈过程",
       "diagramSteps": [
-        "比较",
-        "调整再看",
-        "环境改变"
+        "设定目标",
+        "测量偏差",
+        "调整热量",
+        "留出响应时间",
+        "再次比较"
       ],
       "diagramStepNotes": [
-        "目标21度，温度计显示18度。",
-        "调大一点，先没变化，稍后升到19度。",
-        "后门关了。21度时收小暖气，短时到22度，后来回到目标附近。"
+        "用约好的温度作比较基准。",
+        "用当前读数判断还差几度。",
+        "根据差距改变暖气输出。",
+        "房间升温有延迟，门口冷风也会改变散热。",
+        "看温度和上升趋势，必要时调小并继续观察。"
       ],
       "mapping": [
-        "比较 → 目标21度，温度计显示18度。",
-        "环境改变 → 后门关了。21度时收小暖气，短时到22度，后来回到目标附近。"
+        "目标偏差 → 老吴伸三根手指，18℃离21℃还差三度。",
+        "响应延迟 → 前奏结束还是18℃，等一会儿才到19℃。",
+        "短时超调 → 后门关严，暖气已调小，温度仍一度升到22℃。"
       ],
       "boundary": "一支温度计只能直接测到它所在的地方。暖气能力有限，也可能达不到目标。",
       "reflection": "午餐排队超过五分钟，换了取餐顺序之后，你会再量什么？"
     },
     "module": {
       "intro": "Three fingers again. More heat?",
-      "diagramTitle": "A slow response",
+      "diagramTitle": "A feedback loop for room temperature",
       "diagramSteps": [
-        "Compare",
-        "Adjust and watch",
-        "Conditions change"
+        "Set a target",
+        "Measure the gap",
+        "Adjust the heat",
+        "Allow time",
+        "Compare again"
       ],
       "diagramStepNotes": [
-        "The target is 21°C. The thermometer reads 18°C.",
-        "A small increase shows no immediate effect, then the reading reaches 19°C.",
-        "The door closes. Heat is reduced at 21°C, the reading reaches 22°C briefly, then settles near target."
+        "Choose a temperature to aim for.",
+        "Compare the current reading with the target.",
+        "Change heater output in response to the gap.",
+        "The room warms gradually. A draft also changes how much heat escapes.",
+        "Watch the reading and its trend, reducing heat when needed and checking again."
       ],
       "mapping": [
-        "Compare → The target is 21°C. The thermometer reads 18°C.",
-        "Conditions change → The door closes. Heat is reduced at 21°C, the reading reaches 22°C briefly, then settles near target."
+        "Temperature error → Frank holds up three fingers for the gap between 18°C and 21°C.",
+        "Delayed response → The room stays at 18°C through the introduction and reaches 19°C later.",
+        "Overshoot → With the door closed, the reading briefly reaches 22°C even after the heat is turned down."
       ],
       "boundary": "One thermometer measures its own location. Limited heating capacity can put the target out of reach.",
       "reflection": "A lunch line takes longer than five minutes. After changing pickup arrangements, what would you measure again?"
@@ -18741,40 +20101,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel.",
     "moduleZh": {
       "intro": "一块布和一只筛子，谁放在前面？",
-      "diagramTitle": "跟着一壶水往下走",
+      "diagramTitle": "两道工序怎样分担过滤任务",
       "diagramSteps": [
-        "只用布",
-        "只用筛子",
-        "让筛子走在前面"
+        "分辨来料",
+        "检查单道处理",
+        "先拦大件",
+        "再截细粒",
+        "核查全程"
       ],
       "diagramStepNotes": [
-        "纸叶贴住滤布，水流变细。",
-        "叶子被拦住，砂子能穿过去。",
-        "上游留住叶子，下游的布拦住砂，水继续推着轮子。"
+        "大片湿叶容易铺在布上，细砂能穿过粗孔。",
+        "单用滤布可能堵水，单用筛子会漏砂。",
+        "粗筛留住叶子，减少落在滤布上的覆盖物。",
+        "下游滤布接手含砂的水，截下细砂。",
+        "进料相同时，同时看固体留在哪儿和下游水流。"
       ],
       "mapping": [
-        "只用布 → 纸叶贴住滤布，水流变细。",
-        "让筛子走在前面 → 上游留住叶子，下游的布拦住砂，水继续推着轮子。"
+        "堵塞 → 布上贴满纸叶，上头快漫了，底下只剩一小股水。",
+        "筛孔限制 → 撤布换筛，细砂滑到轮子底下。",
+        "组合效果 → 同样多的水，加了前置筛子，铃响过第六下又响了一下。"
       ],
       "boundary": "这里只比较模型里两种固体的去向，无法据此判断水是否适合饮用。",
       "reflection": "如果纸叶的数量翻倍，先观察哪道工序？"
     },
     "module": {
       "intro": "What changes if the strainer goes first?",
-      "diagramTitle": "Follow a jug of water",
+      "diagramTitle": "How two stages share a filtering job",
       "diagramSteps": [
-        "Cloth alone",
-        "Strainer alone",
-        "Strainer before cloth"
+        "Identify the load",
+        "Test each stage",
+        "Catch large pieces",
+        "Catch fine particles",
+        "Check the whole chain"
       ],
       "diagramStepNotes": [
-        "Wet leaves block the flow.",
-        "Leaves stop, but sand gets through.",
-        "Leaves stay upstream, the cloth catches sand and the water turns the wheel."
+        "Wet leaves can cover cloth. Fine sand fits through coarse mesh.",
+        "Cloth alone can clog. A strainer alone lets sand through.",
+        "An upstream strainer keeps leaves from blanketing the cloth.",
+        "The cloth receives sandy water and retains the grains.",
+        "With equal inputs, inspect both the trapped solids and the downstream flow."
       ],
       "mapping": [
-        "Cloth alone → Wet leaves block the flow.",
-        "Strainer before cloth → Leaves stay upstream, the cloth catches sand and the water turns the wheel."
+        "Blockage → Water nearly spills above the leaf-covered cloth while only a trickle gets through.",
+        "Mesh limit → With the strainer alone, sand reaches the wheel.",
+        "Combined effect → Of two equal pours, the one with a strainer ahead of the cloth gets the bell to seven rings."
       ],
       "boundary": "This model tracks two solids. It cannot establish whether the water is safe to drink.",
       "reflection": "If the number of leaves doubled, which stage would you watch first?"
@@ -18857,20 +20227,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "第十三面旗是从哪里省出来的？",
-      "diagramTitle": "下剪子之前",
+      "diagramTitle": "在落剪前减少边角料",
       "diagramSteps": [
-        "原排法",
-        "倒转一半",
-        "同样十二面"
+        "固定产出",
+        "找出空隙",
+        "检查方向",
+        "交错排样",
+        "比较用量"
       ],
       "diagramStepNotes": [
-        "十二张纸样尖头同向，用布三米。",
-        "素布可以掉头，三角形交错，缝边仍保留。",
-        "只用两米四，多留的整布又能做旗。"
+        "保持布宽、旗数、成品尺寸和缝边相同。",
+        "尖角同向会留下重复的三角形空地。",
+        "先确认布面能否掉头使用。",
+        "尖角错开，填入相邻空隙，纸样互不重叠。",
+        "量最后一剪的位置，看省下多少可再用的整布。"
       ],
       "mapping": [
-        "原排法 → 十二张纸样尖头同向，用布三米。",
-        "同样十二面 → 只用两米四，多留的整布又能做旗。"
+        "原排法 → 十二面旗的粉笔记号落在三米处。",
+        "材料条件 → 蓝布没有方向性花纹，顺摸倒摸也一样。",
+        "源头减量 → 两米四就裁完，多出的六十厘米做了门口那面旗。"
       ],
       "boundary": "遇到有方向的花纹或绒面，倒转后可能不合要求。还要考虑重新排布花的时间。",
       "reflection": "裁带字的旗子，怎样判断这个排法还能不能用？"
@@ -18911,20 +20286,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Where did the thirteenth flag come from?",
-      "diagramTitle": "Before the first cut",
+      "diagramTitle": "Preventing scraps before the first cut",
       "diagramSteps": [
-        "All points alike",
-        "Alternate the points",
-        "Keep all twelve"
+        "Hold output constant",
+        "Find gaps",
+        "Check direction",
+        "Nest the patterns",
+        "Compare usage"
       ],
       "diagramStepNotes": [
-        "The original layout takes three meters.",
-        "The plain cloth works both ways. Seam allowances remain intact.",
-        "They fit in 2.4 meters, leaving a whole strip for another flag."
+        "Keep cloth width, flag count, dimensions and seam allowances fixed.",
+        "Points facing the same way leave repeated triangular gaps.",
+        "Make sure the cloth can be turned around.",
+        "Turn alternate pieces so their points fill gaps without overlap.",
+        "Measure the final cut to see how much intact cloth remains."
       ],
       "mapping": [
-        "All points alike → The original layout takes three meters.",
-        "Keep all twelve → They fit in 2.4 meters, leaving a whole strip for another flag."
+        "Original layout → The chalk mark for twelve flags lands at three meters.",
+        "Material constraint → The blue cloth is plain and feels the same both ways.",
+        "Waste prevention → Cutting ends at 2.4 meters. The spare 60 centimeters become the flag on the door."
       ],
       "boundary": "Directional prints or nap may rule out turning the pieces. Rearrangement also takes time.",
       "reflection": "How would you check whether this works on cloth printed with words?"
@@ -18993,21 +20373,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "生命周期评价把同样的服务放在一起比较，追踪从生产到最终处置的影响。四场相同的雪景，按这里的气候影响估算，布景用专车时高于纸景，搭道具车时却低于纸景。"
     ],
     "moduleZh": {
-      "intro": "给雪景换辆车，结论会变吗？",
-      "diagramTitle": "四场戏的温室气体排放估计",
+      "intro": "同样四场雪景，布卷搭不搭道具车，为什么会改变选择？",
+      "diagramTitle": "同样四场雪景的气候影响",
       "diagramSteps": [
-        "纸景",
-        "布景用专车",
-        "布景搭道具车"
+        "统一用途",
+        "划清范围",
+        "计入使用次数",
+        "分清运输增量",
+        "比较总量"
       ],
       "diagramStepNotes": [
-        "每场3公斤二氧化碳当量，四场共12公斤。",
-        "制作和处置共6公斤，运输再加8公斤，共14公斤。",
-        "原本就走同一路线，多载布景增加2公斤，共8公斤。"
+        "两种布景都要覆盖四场、同样大的墙面。",
+        "从原料算到处置，用二氧化碳当量合计排放。",
+        "纸景每场一张，布景制作一次供四场使用。",
+        "专车计入全程，原有班次只计多载布景的增量。",
+        "把各阶段相加，检查运输安排会不会改变选择。"
       ],
       "mapping": [
-        "纸景 → 每场3公斤二氧化碳当量，四场共12公斤。",
-        "布景搭道具车 → 原本就走同一路线，多载布景增加2公斤，共8公斤。"
+        "纸景基准 → 每张约3公斤二氧化碳当量，四张共12公斤。",
+        "专车方案 → 布景制作和处置6公斤，另跑四趟增加8公斤。",
+        "搭车方案 → 假钢琴本就要送，多载布卷只增2公斤，合计8公斤。"
       ],
       "boundary": "这是简化的气候影响估算。路线、寿命和处置方式会改变结果，用水等其他影响要另算。",
       "reflection": "若加演两场，哪些数字能沿用，哪些需要再估？"
@@ -19054,21 +20439,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Life cycle assessment compares equivalent services and traces impacts from production through final disposal. For four identical stage settings, the climate estimate puts cloth above paper with a dedicated van and below paper in the props van."
     ],
     "module": {
-      "intro": "Can a different ride change the verdict?",
-      "diagramTitle": "Estimated emissions for four shows",
+      "intro": "Why does sharing the prop van change which backdrop has the smaller climate impact?",
+      "diagramTitle": "Climate impact of four identical snow scenes",
       "diagramSteps": [
-        "Paper",
-        "Cloth with its own van",
-        "Cloth with the props"
+        "Match the service",
+        "Set the scope",
+        "Count uses",
+        "Attribute transport",
+        "Compare totals"
       ],
       "diagramStepNotes": [
-        "Three kilograms of carbon dioxide equivalent per show makes twelve.",
-        "Six for making and disposal plus eight for transport makes fourteen.",
-        "Two extra on existing routes plus six makes eight."
+        "Both options cover the same wall area for four performances.",
+        "Count emissions from materials through disposal in carbon dioxide equivalents.",
+        "Each show needs fresh paper. One cloth backdrop serves all four.",
+        "Count the whole dedicated journey or the added load on a trip already planned.",
+        "Sum the stages and see whether the travel plan changes the choice."
       ],
       "mapping": [
-        "Paper → Three kilograms of carbon dioxide equivalent per show makes twelve.",
-        "Cloth with the props → Two extra on existing routes plus six makes eight."
+        "Paper baseline → Four sheets at about 3 kg CO₂e each total 12 kg CO₂e.",
+        "Dedicated trips → Making and disposing of the cloth costs 6 kg CO₂e. Four trips add 8.",
+        "Shared trips → The prop piano travels anyway. The roll adds 2 kg CO₂e, bringing the total to 8."
       ],
       "boundary": "These are simplified climate estimates. Routes, useful life and disposal matter. Other impacts such as water use need separate assessment.",
       "reflection": "If the tour adds two shows, what needs a new estimate?"
@@ -19163,40 +20553,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
     "moduleZh": {
       "intro": "箭头什么时候会掉头？",
-      "diagramTitle": "彩排时，校园要70千瓦",
+      "diagramTitle": "校园用电怎样在这一刻配平",
       "diagramSteps": [
-        "屋顶",
-        "电池",
-        "公共电网"
+        "选定时刻",
+        "查看发电",
+        "计入电池",
+        "平衡缺口",
+        "调整时段"
       ],
       "diagramStepNotes": [
-        "云过去时，太阳能板只供40千瓦。",
-        "存电还有，输出已经到10千瓦上限。",
-        "补足余下20千瓦。冷库晚些启动，避开这次同时用电。"
+        "把同一时刻各设备需要的功率加起来。",
+        "太阳能板的实时出力会随光照变化。",
+        "可放出的功率受设备上限和剩余电量限制。",
+        "需求减去本地供电，正的差额由外部电网补上。",
+        "能等的负荷稍后启动，避免再抬高当前需求。"
       ],
       "mapping": [
-        "屋顶 → 云过去时，太阳能板只供40千瓦。",
-        "公共电网 → 补足余下20千瓦。冷库晚些启动，避开这次同时用电。"
+        "即时供需 → 场灯亮起时全校需70千瓦，云下屋顶出力40千瓦。",
+        "放电上限 → 电池还有电，已经在送最高的10千瓦。",
+        "电网补给 → 差的20千瓦从校外来，门灯没闪，箭头却转向校内。"
       ],
       "boundary": "千瓦是功率，千瓦时是电量。推迟一次用电未必减少全天用电量，电网补足差额也要有余力。",
       "reflection": "中午发电有富余，想留给晚场，除了电池容量还得看什么？"
     },
     "module": {
       "intro": "When does the arrow turn?",
-      "diagramTitle": "Campus demand at rehearsal is 70 kW",
+      "diagramTitle": "Balancing campus power at one instant",
       "diagramSteps": [
-        "Solar roof",
-        "Battery",
-        "Grid"
+        "Pick a moment",
+        "Read generation",
+        "Include storage",
+        "Cover the gap",
+        "Shift flexible demand"
       ],
       "diagramStepNotes": [
-        "Cloud cover cuts output to 40 kW.",
-        "Charge remains, but output is already at its 10 kW limit.",
-        "The grid supplies 20 kW. Cooling starts later, avoiding an extra simultaneous load."
+        "Add up the power all devices need at the same time.",
+        "Solar output changes with available light.",
+        "The battery’s power rating and remaining charge constrain delivery.",
+        "Subtract local supply from demand. The grid supplies any shortfall here.",
+        "Delaying a load that can wait avoids a further rise in current demand."
       ],
       "mapping": [
-        "Solar roof → Cloud cover cuts output to 40 kW.",
-        "Grid → The grid supplies 20 kW. Cooling starts later, avoiding an extra simultaneous load."
+        "Instant demand and supply → Campus needs 70 kW as the lights come on. Under the cloud the roof supplies 40 kW.",
+        "Discharge limit → The battery has charge left but is already delivering its maximum 10 kW.",
+        "Grid import → The missing 20 kW comes from outside. The light stays steady as the arrow turns inward."
       ],
       "boundary": "Kilowatts measure power, kilowatt-hours measure energy. Delaying use may leave daily energy unchanged. Grid support also needs available capacity.",
       "reflection": "To use midday solar energy at an evening event, what matters besides storage capacity?"
@@ -19297,20 +20697,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
     "moduleZh": {
       "intro": "电表停了，毛巾能送上楼了吗？",
-      "diagramTitle": "比较同样一筐活儿",
+      "diagramTitle": "每烘好一批毛巾用多少电",
       "diagramSteps": [
-        "起点相近",
-        "终点相同",
-        "再看代价"
+        "约定终点",
+        "配对装量",
+        "记录全程",
+        "核对成品",
+        "比较代价"
       ],
       "diagramStepNotes": [
-        "同款毛巾各十二公斤干重，洗后湿重也接近。",
-        "都按客房部的标准摸过厚边，整批收下。",
-        "新机少用约三度电，却多等十五分钟。"
+        "整批达到客房部的干燥标准才算完成。",
+        "选同款、同干重的毛巾，尽量让起始含水量相近。",
+        "按各自的毛巾程序运行，分别计量耗电和时间。",
+        "用同一标准验收厚边，返工也要计入。",
+        "在完成相同任务后比较节电量和周转时间。"
       ],
       "mapping": [
-        "起点相近 → 同款毛巾各十二公斤干重，洗后湿重也接近。",
-        "再看代价 → 新机少用约三度电，却多等十五分钟。"
+        "未完成的任务 → 快档只用4.8度电，潮湿的厚边却得回炉。",
+        "公平比较 → 两批干重各12公斤，同样脱水后湿重接近。",
+        "效率与用时 → 两批都验收通过，新机约用6度，旧机9度，新机慢15分钟。"
       ],
       "boundary": "结果限于试过的装量和程序。床单和满房周末还要分别看耗电和周转。",
       "reflection": "换一种床单再试，要让哪些条件尽量相同？"
@@ -19326,20 +20731,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
     "module": {
       "intro": "The dryer stopped. Can the towels go upstairs?",
-      "diagramTitle": "Compare equivalent loads",
+      "diagramTitle": "Energy per finished load of towels",
       "diagramSteps": [
-        "Similar starts",
-        "Same finish",
-        "Different costs"
+        "Define completion",
+        "Match loads",
+        "Measure the run",
+        "Inspect the result",
+        "Compare costs"
       ],
       "diagramStepNotes": [
-        "Identical towels, twelve kilos dry per load and similar wet weights.",
-        "Housekeeping checks the hems and accepts both full loads.",
-        "The new machine saves about three kilowatt-hours but takes fifteen minutes longer."
+        "The entire batch must meet housekeeping’s dryness standard.",
+        "Choose identical towels with equal dry mass and similar starting moisture.",
+        "Use each dryer’s towel program and record both energy and time.",
+        "Check the hems to the same standard and include any extra drying.",
+        "Compare energy savings and turnaround for equal completed work."
       ],
       "mapping": [
-        "Similar starts → Identical towels, twelve kilos dry per load and similar wet weights.",
-        "Different costs → The new machine saves about three kilowatt-hours but takes fifteen minutes longer."
+        "Unfinished work → The quick cycle uses 4.8 kWh but damp hems need another run.",
+        "Fair comparison → Each load weighs 12 kg dry and nearly the same after spinning.",
+        "Energy and time → Both pass. The new dryer uses about 6 kWh against 9 and takes 15 minutes longer."
       ],
       "boundary": "These results cover the tested loads and settings. Sheets and a fully booked weekend raise further questions about energy and throughput.",
       "reflection": "What would you keep comparable in a trial with sheets?"
@@ -19402,20 +20812,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "清洁机等到散场，够用了吗？",
-      "diagramTitle": "电池要过两道关",
+      "diagramTitle": "储能供电要过的两道关",
       "diagramSteps": [
-        "可用多少电",
-        "同时开",
-        "先后开"
+        "扣除损耗",
+        "列出负荷",
+        "检查同时输出",
+        "核算整晚用量",
+        "重排时间"
       ],
       "diagramStepNotes": [
-        "输入4度，按八成算，能供出3.2度。",
-        "两项合计2.5千瓦，超过持续输出上限2千瓦。",
-        "夜读用3度，只剩0.2度，打扫要0.5度。"
+        "充入电量乘以往返效率，估计实际能供出的电量。",
+        "分别记下每台设备的功率和使用时长。",
+        "同一时刻的功率总和不能超过电池持续输出上限。",
+        "每项功率乘时间，再将各项电量相加。",
+        "错开能降低峰值，电量不足仍需缩短使用或另找电源。"
       ],
       "mapping": [
-        "可用多少电 → 输入4度，按八成算，能供出3.2度。",
-        "先后开 → 夜读用3度，只剩0.2度，打扫要0.5度。"
+        "可用电量 → 白天充进4度，按八成算能用3.2度。",
+        "功率不足 → 灯和屏幕加上清洁机共2.5千瓦，电池只能持续供2千瓦。",
+        "电量不足 → 夜读后余0.2度，打扫要0.5度，只好等早上恢复供电。"
       ],
       "boundary": "计算假定功率稳定、当晚没有补充电源。设备实际耗电和电池可用电量要按使用条件核对。",
       "reflection": "如果灯和屏幕少开半小时，先后使用够不够？同时使用呢？"
@@ -19462,20 +20877,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Will waiting until the reading ends help?",
-      "diagramTitle": "Two limits on the battery",
+      "diagramTitle": "Two checks for a battery-powered evening",
       "diagramSteps": [
-        "Usable energy",
-        "Together",
-        "In sequence"
+        "Allow for losses",
+        "List loads",
+        "Check simultaneous power",
+        "Total the energy",
+        "Revisit timing"
       ],
       "diagramStepNotes": [
-        "Four kilowatt-hours in at 80% round-trip efficiency gives 3.2 out.",
-        "The combined 2.5 kW exceeds the continuous limit of 2 kW.",
-        "Reading uses 3 kWh, leaving 0.2. Cleaning needs 0.5."
+        "Multiply energy in by round-trip efficiency to estimate energy out.",
+        "Record each device’s power and running time.",
+        "Add overlapping loads and compare with the battery’s continuous power limit.",
+        "Multiply each load by its duration and add the results.",
+        "Staggering cuts peak power. An energy shortfall still calls for less use or another supply."
       ],
       "mapping": [
-        "Usable energy → Four kilowatt-hours in at 80% round-trip efficiency gives 3.2 out.",
-        "In sequence → Reading uses 3 kWh, leaving 0.2. Cleaning needs 0.5."
+        "Usable energy → At 80% efficiency, 4 kWh in yields 3.2 kWh out.",
+        "Power shortfall → Lighting, screen and cleaner need 2.5 kW together. The limit is 2 kW.",
+        "Energy shortfall → Reading leaves 0.2 kWh. Cleaning needs 0.5, so it waits for morning power."
       ],
       "boundary": "This assumes steady loads and no further charging that evening. Actual loads and usable energy depend on conditions.",
       "reflection": "If the reading ended half an hour earlier, could both jobs run in sequence? What about together?"
@@ -19574,20 +20994,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。",
     "moduleZh": {
       "intro": "同一棵柳树，怎么一会儿在左一会儿在右？",
-      "diagramTitle": "船头和柳树之间",
+      "diagramTitle": "看着船头修正方向",
       "diagramSteps": [
-        "看偏差",
-        "观察变化",
-        "及时修正"
+        "选定目标",
+        "判断偏差",
+        "施加修正",
+        "留意趋势",
+        "持续反馈"
       ],
       "diagramStepNotes": [
-        "柳树在右，船头需要向右转。",
-        "把舵留在原处，船头会继续转。再抬头，柳树已经到了左边。",
-        "根据剩下的偏差和转动趋势回舵，再看看风带来的变化。"
+        "用岸上固定的参照物标出要朝的方向。",
+        "参照物在船头哪一侧，说明还要往哪边转。",
+        "动舵改变转向，同时观察船头的反应。",
+        "临近目标时逐渐回舵，给尚未停下的转动留余地。",
+        "风会带来新的偏差，需要再看再调。"
       ],
       "mapping": [
-        "看偏差 → 柳树在右，船头需要向右转。",
-        "及时修正 → 根据剩下的偏差和转动趋势回舵，再看看风带来的变化。"
+        "参照方向 → 第五棵柳树下是还船的浮台。",
+        "修正过头 → 教爷爷回放时一直扳着舵，柳树从右边跑到左边。",
+        "提前回舵 → 树快到中间就松一点，船头接着转一小段刚好对准。"
       ],
       "boundary": "树只能帮忙看方向，接近浮台时还要看位置和距离。不同船的响应速度也不同。",
       "reflection": "你调整摄像头追拍移动的人，画面慢半拍会怎样？"
@@ -19603,20 +21028,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock.",
     "module": {
       "intro": "Why does the same tree keep switching sides?",
-      "diagramTitle": "Between bow and willow",
+      "diagramTitle": "Steering with feedback from the bow",
       "diagramSteps": [
-        "Notice the gap",
-        "Watch the change",
-        "Adjust in time"
+        "Pick a target",
+        "Read the error",
+        "Correct course",
+        "Watch the trend",
+        "Keep checking"
       ],
       "diagramStepNotes": [
-        "The tree is to the right of the bow.",
-        "Holding the turn takes the bow past the tree. Now the tree is on the left.",
-        "Ease off as the gap closes. Check again after a gust."
+        "Use a fixed landmark to mark the intended heading.",
+        "The side of the bow the landmark appears on tells you which way to turn.",
+        "Steer and observe how the bow responds.",
+        "Ease off near the target to allow for continued turning.",
+        "Wind can introduce a fresh error that needs another adjustment."
       ],
       "mapping": [
-        "Notice the gap → The tree is to the right of the bow.",
-        "Adjust in time → Ease off as the gap closes. Check again after a gust."
+        "Reference → The return dock lies below the fifth willow.",
+        "Overshoot → Holding the turn during Grandpa’s video lesson takes the tree from right to left.",
+        "Early correction → Easing off just before alignment lets the last bit of rotation center the tree."
       ],
       "boundary": "The tree helps with direction. Near the landing, position and distance matter too. Boats respond differently.",
       "reflection": "How might a delayed preview affect your attempts to keep a moving subject in the frame?"
@@ -19699,20 +21129,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overallZh": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。",
     "moduleZh": {
       "intro": "听不清后半句，该把什么调大？",
-      "diagramTitle": "声音从哪里来",
+      "diagramTitle": "录音里人声和风扇声的比值",
       "diagramSteps": [
-        "分清目标",
-        "调大输入",
-        "换个位置"
+        "确定信号",
+        "比较功率",
+        "看放大的作用",
+        "改变拾音位置",
+        "复听比较"
       ],
       "diagramStepNotes": [
-        "想录的是师傅的声音，干扰来自窑边的风扇。",
-        "在正常放大范围内，两者一起变响。",
-        "靠近人声，远离风扇，再听相同的话检查效果。"
+        "选定要听清的人声，把同时录下的风扇声当作噪声。",
+        "用同一时段的信号功率除以噪声功率。",
+        "在线性范围内一同放大，两者功率按相同倍数增长，比值不变。",
+        "让人声比风扇声更占优势，再调整录音电平。",
+        "保持语气和句子相近，检查句尾是否清楚、声音是否失真。"
       ],
       "mapping": [
-        "分清目标 → 想录的是师傅的声音，干扰来自窑边的风扇。",
-        "换个位置 → 靠近人声，远离风扇，再听相同的话检查效果。"
+        "被掩盖的信号 → 歪把手杯子做起来究竟怎样，第一遍只听到前半句。",
+        "共同放大 → 输入调高后，连指甲碰桌都刺耳，后半句仍听不清。",
+        "相对强弱改变 → 话筒移近师傅，风扇没关也听见了“久多了”。"
       ],
       "boundary": "试听可以判断话是否听清，不能给出精确的信噪比。录音过载还会失真。",
       "reflection": "在车站采访，什么情况下只调高话筒输入没有帮助？"
@@ -19728,20 +21163,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "overall": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird.",
     "module": {
       "intro": "What needs to be louder for the sentence to come through?",
-      "diagramTitle": "Where the sounds come from",
+      "diagramTitle": "Speech and fan noise in one recording",
       "diagramSteps": [
-        "Choose the signal",
-        "Raise the gain",
-        "Move the microphone"
+        "Identify the signal",
+        "Compare powers",
+        "Consider amplification",
+        "Change the pickup",
+        "Listen again"
       ],
       "diagramStepNotes": [
-        "Speech is wanted. The fan interferes.",
-        "Within the linear range, both get louder together.",
-        "Closer to speech and farther from the fan, try the same line again."
+        "Treat the voice as the desired signal and the fan as noise.",
+        "Divide signal power by noise power over the same interval.",
+        "With linear amplification both powers grow by the same factor. Their ratio stays constant.",
+        "Position the mic to favor speech over the fan, then set the recording level.",
+        "Use the same words and tone to check clarity and distortion."
       ],
       "mapping": [
-        "Choose the signal → Speech is wanted. The fan interferes.",
-        "Move the microphone → Closer to speech and farther from the fan, try the same line again."
+        "Masked speech → The first recording loses the ending about the crooked handle.",
+        "Shared gain → Even a fingernail on the table sounds loud, yet the last words are still lost.",
+        "Better balance → With the mic closer, the potter’s words “a lot longer than I thought” come through over the fan."
       ],
       "boundary": "Listening tests intelligibility but gives no precise ratio. Overloading the recording can introduce distortion.",
       "reflection": "During a station interview, when might more recording gain be of little help?"
@@ -19805,20 +21245,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "绿灯灭掉的那一刻，水在哪里？",
-      "diagramTitle": "观察水面",
+      "diagramTitle": "断电以后，怎样让水停下来",
       "diagramSteps": [
-        "原来的阀门",
-        "换阀再看",
-        "重新供电"
+        "选定故障",
+        "追踪后果",
+        "安排默认状态",
+        "观察余效",
+        "单独控制重启"
       ],
       "diagramStepNotes": [
-        "断电时没有关阀指令，水仍往下流。",
-        "失电时阀门关闭，管内余水落下后水面不再上升。",
-        "装置等待工作人员查看杯子并按下启动。"
+        "考虑控制盒正在倒水时突然失电。",
+        "电信号消失，高处水箱的水仍能靠重力流下来。",
+        "阀门得靠电维持开启，失电便自行关闭。",
+        "关阀后管中可能还有水，要看杯中水位是否稳定。",
+        "来电后保持等待，确认条件合适再启动。"
       ],
       "mapping": [
-        "原来的阀门 → 断电时没有关阀指令，水仍往下流。",
-        "重新供电 → 装置等待工作人员查看杯子并按下启动。"
+        "失效情境 → 绿灯已经熄灭，水却溅出了托盘。",
+        "安全状态 → 女儿数了三滴，再比水面就没往上涨。",
+        "复电后重启 → 绿灯重新亮起，爸爸换好空杯按键才继续倒水。"
       ],
       "boundary": "关闭对应的是这里的失电和溢水情境。其他故障或需要持续工作的装置，合适状态可能不同。",
       "reflection": "停电时走廊指示灯也全灭，能照搬小熊的做法吗？"
@@ -19860,20 +21305,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Where is the water when the light goes out?",
-      "diagramTitle": "Watch the waterline",
+      "diagramTitle": "Stopping the flow when power fails",
       "diagramSteps": [
-        "Original valve",
-        "Replacement",
-        "Power returns"
+        "Choose a failure",
+        "Trace the consequence",
+        "Set a default",
+        "Watch residual effects",
+        "Control the restart"
       ],
       "diagramStepNotes": [
-        "Power fails before any close command. Water keeps flowing.",
-        "The valve closes on power loss. Residual drops fall, then the level steadies.",
-        "The bear waits for a cup check and a fresh start."
+        "Consider a loss of power while the controller is dispensing water.",
+        "The electrical signal disappears while gravity still draws water from the elevated tank.",
+        "A valve that needs power to stay open closes when power fails.",
+        "Water left in the tube may still drip. Check whether the level settles.",
+        "Wait for a fresh start after power returns and conditions have been checked."
       ],
       "mapping": [
-        "Original valve → Power fails before any close command. Water keeps flowing.",
-        "Power returns → The bear waits for a cup check and a fresh start."
+        "Failure scenario → The light goes out while water splashes off the tray.",
+        "Safe state → The daughter counts three drops, then sees the level hold steady.",
+        "Deliberate restart → The green light returns. Pouring waits for Dad to replace the cup and press Start."
       ],
       "boundary": "Closing addresses this loss of power and risk of overflow. A different failure or a service that must continue may need a different state.",
       "reflection": "Would turning off be a good response to a blackout for every corridor sign?"
@@ -19943,20 +21393,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "多长了一厘米，能判定更容易拉长吗？",
-      "diagramTitle": "比较两条松紧带",
+      "diagramTitle": "拉力和伸长量怎么放在一起比",
       "diagramSteps": [
-        "看截面",
-        "看拉力",
-        "看变化比例"
+        "量初始尺寸",
+        "记录拉伸",
+        "换算工程应力",
+        "换算工程应变",
+        "对准同一条件"
       ],
       "diagramStepNotes": [
-        "同厚，宽两倍，原始截面积就是两倍。",
-        "两倍的力分到两倍的面积，每平方毫米分得一样多。",
-        "旧带1除以10，新带2除以20，都是十分之一。"
+        "记下未拉伸的截面积和两标记间的原长。",
+        "沿带子施力，配对记录拉力和标距增量。",
+        "拉力除以原始截面积，得到单位原面积承担的力。",
+        "伸长量除以标记间原长，得到伸长的比例。",
+        "在相同应力下比较应变，判断该点的拉伸表现。"
       ],
       "mapping": [
-        "看截面 → 同厚，宽两倍，原始截面积就是两倍。",
-        "看变化比例 → 旧带1除以10，新带2除以20，都是十分之一。"
+        "面积修正 → 新带同厚、宽一倍，横截面能排下两条旧带。",
+        "同一应力 → 同学给新带的拉力恰好也是两倍。",
+        "同一应变 → 旧带10厘米多1厘米，新带20厘米多2厘米，都是10%。"
       ],
       "boundary": "只比较了同一应力下的一个点。卸力后能否复原、反复戴着舒不舒服还得另看。",
       "reflection": "两根等粗的带子，标记间原长不同，怎样比较一次拉伸？"
@@ -19991,20 +21446,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Does one extra centimeter mean the new strip stretches more easily?",
-      "diagramTitle": "Two strips under tension",
+      "diagramTitle": "Putting pull and stretch on comparable scales",
       "diagramSteps": [
-        "Compare areas",
-        "Compare forces",
-        "Compare proportions"
+        "Measure first",
+        "Apply tension",
+        "Engineering stress",
+        "Engineering strain",
+        "Match conditions"
       ],
       "diagramStepNotes": [
-        "Same thickness and twice the width gives twice the original area.",
-        "Twice the pull over twice the area gives the same force per unit area.",
-        "One over ten and two over twenty both give a tenth."
+        "Record original cross-sectional area and length between marks.",
+        "Pair each axial force reading with the increase in marked length.",
+        "Divide force by original cross-sectional area.",
+        "Divide the extension by the original distance between marks.",
+        "Compare strains at equal stress to describe behavior at that point."
       ],
       "mapping": [
-        "Compare areas → Same thickness and twice the width gives twice the original area.",
-        "Compare proportions → One over ten and two over twenty both give a tenth."
+        "Area correction → The new strip has the same thickness and twice the width, doubling its area.",
+        "Equal stress → The new strip also takes twice the pull in the test.",
+        "Equal strain → One extra centimeter over ten and two over twenty both give 10%."
       ],
       "boundary": "This compares one stress level. Recovery after unloading and comfort in repeated use still need checking.",
       "reflection": "How would you compare two equally thick and equally wide strips with different distances between marks?"
@@ -20071,21 +21531,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "材料疲劳指反复受力时损伤可能逐步累积，裂纹会出现或长大。一次受力后看不出裂纹，不能据此判断它能一直重复同样的动作。"
     ],
     "moduleZh": {
-      "intro": "还能弹回来，为什么先不交货？",
-      "diagramTitle": "在同一束灯光下看弹簧",
+      "intro": "试验台上的弹簧还会回弹，为什么木人先不交货？",
+      "diagramTitle": "反复受力怎样留下损伤",
       "diagramSteps": [
-        "一次受力",
-        "一次次重复",
-        "前后观察"
+        "确定起点",
+        "限定载荷",
+        "累积循环",
+        "间隔复查",
+        "分开判断"
       ],
       "diagramStepNotes": [
-        "第一根压到规定读数后放开，没有看到裂纹。",
-        "第二根每次到相同读数再放开，隔一阵就检查。",
-        "细线出现后又变长，弹簧却还能弹回来。"
+        "记录零件来源和起初看得见的缺陷。",
+        "让每次受力达到同一读数，再卸力。",
+        "重复受力时，微小损伤可能逐步发展成裂纹。",
+        "在相近观察条件下，追踪裂纹出现和扩展。",
+        "能恢复外形和能否继续承受许多次载荷，需要不同证据。"
       ],
       "mapping": [
-        "一次受力 → 第一根压到规定读数后放开，没有看到裂纹。",
-        "前后观察 → 细线出现后又变长，弹簧却还能弹回来。"
+        "单次表现 → 第一根压到红线再松开，灯下没看见裂纹。",
+        "观察限度 → 上次没看见，这次转个角度才发现细线，具体哪一下裂的未知。",
+        "疲劳迹象 → 第二根的裂纹延长了一截，试验台上它却依然能回弹。"
       ],
       "boundary": "两根弹簧不足以推算一批零件的寿命。原有缺陷和受力条件都可能影响结果。",
       "reflection": "换一批材料，想比较反复使用时的表现，哪些条件需要相同？"
@@ -20128,21 +21593,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Material fatigue involves damage that can accumulate under repeated loading. Cracks may appear or grow. A single pull or push with no visible crack tells little about how long an item can keep repeating that motion."
     ],
     "module": {
-      "intro": "Why hold back a spring that still works?",
-      "diagramTitle": "Two springs under the lamp",
+      "intro": "If the test spring still rebounds, why keep the wooden figure back?",
+      "diagramTitle": "How repeated loads leave damage",
       "diagramSteps": [
-        "Load once",
-        "Repeat",
-        "Compare inspections"
+        "Establish a baseline",
+        "Control loading",
+        "Accumulate cycles",
+        "Inspect at intervals",
+        "Separate questions"
       ],
       "diagramStepNotes": [
-        "After one trip to the chosen force and back, the first has no visible crack.",
-        "The second reaches the same force each cycle, with inspections at intervals.",
-        "A hairline appears and grows while the spring can still return."
+        "Record the source of the parts and any visible initial flaws.",
+        "Reach the same force reading each time and release the load.",
+        "Small amounts of damage can develop into cracks under repeated loading.",
+        "Look for cracks and track their growth under comparable viewing conditions.",
+        "Recovery of shape and endurance over many future cycles require different evidence."
       ],
       "mapping": [
-        "Load once → After one trip to the chosen force and back, the first has no visible crack.",
-        "Compare inspections → A hairline appears and grows while the spring can still return."
+        "Single load → No crack is visible after the first spring reaches the red line once.",
+        "Observation limit → A fine line is visible at one angle on a later check. The exact cycle when it formed is unknown.",
+        "Fatigue sign → The second spring still rebounds as its crack grows longer."
       ],
       "boundary": "Two specimens cannot predict the life of a batch. Initial flaws and loading conditions may affect the outcome.",
       "reflection": "When comparing another batch under repeated loads, what should stay the same?"
@@ -20214,20 +21684,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两个字单看都合要求，怎么放不进同一只木座？",
-      "diagramTitle": "最宽的一对",
+      "diagramTitle": "并排装配时尺寸怎样相加",
       "diagramSteps": [
-        "先看单块",
-        "再看合宽",
-        "换一块"
+        "读出单件范围",
+        "确定配合方向",
+        "考察上限组合",
+        "核算间隙",
+        "选择匹配方式"
       ],
       "diagramStepNotes": [
-        "规定范围是39.5到40.5毫米。",
-        "两块各40.5，加起来81，比这个槽宽0.2毫米。",
-        "40.5加40，合宽80.5毫米，留下0.3毫米余量。"
+        "标称宽度加减允许偏差，给出每块牌的宽度范围。",
+        "两块并排占同一段槽，宽度必须相加。",
+        "每块都可能偏宽，最大的合宽取两个上限之和。",
+        "可用槽宽减去合宽，负数表示有干涉。",
+        "可给现有槽另配牌，批量互换则要考虑最窄的槽。"
       ],
       "mapping": [
-        "先看单块 → 规定范围是39.5到40.5毫米。",
-        "换一块 → 40.5加40，合宽80.5毫米，留下0.3毫米余量。"
+        "单件合格 → 两块都是40.5毫米，刚好在40±0.5毫米范围内。",
+        "偏差叠加 → 81毫米的合宽比80.8毫米的槽多了0.2毫米。",
+        "换件配合 → 替换一块为40毫米，两块合起来还留0.3毫米。"
       ],
       "boundary": "要保证互换，还得比较最大合宽与最小可用槽宽，并考虑松动、测量误差和所需间隙。",
       "reflection": "若每块最多宽41毫米，槽最窄82毫米，能保证滑得进去吗？"
@@ -20264,20 +21739,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why can two acceptable tiles fail to fit together?",
-      "diagramTitle": "The widest pair",
+      "diagramTitle": "Adding widths in a side-by-side fit",
       "diagramSteps": [
-        "Each tile",
-        "Combined width",
-        "Swap one"
+        "Read each tolerance",
+        "Identify shared width",
+        "Check the upper limits",
+        "Calculate clearance",
+        "Choose a fit"
       ],
       "diagramStepNotes": [
-        "The stated range is 39.5 to 40.5 mm.",
-        "Two at 40.5 total 81, exceeding this slot by 0.2 mm.",
-        "40.5 plus 40 leaves 0.3 mm of clearance."
+        "Apply the allowed variation to the nominal tile width.",
+        "Side-by-side tiles occupy the same slot, so their widths add.",
+        "Both tiles could be wide. Add their upper limits for the maximum total.",
+        "Subtract combined width from usable slot width. A negative result means interference.",
+        "Match tiles to this slot or check the narrowest slot for interchangeability across a batch."
       ],
       "mapping": [
-        "Each tile → The stated range is 39.5 to 40.5 mm.",
-        "Swap one → 40.5 plus 40 leaves 0.3 mm of clearance."
+        "Individual limits → Both tiles measure 40.5 mm, within 40 ± 0.5 mm.",
+        "Stacked variation → At 81 mm the pair exceeds the 80.8 mm slot by 0.2 mm.",
+        "Matched pair → Replacing one tile with a 40 mm tile leaves 0.3 mm clearance."
       ],
       "boundary": "Interchangeability requires checking the maximum combined width against the narrowest usable slot, plus looseness, measurement uncertainty and required clearance.",
       "reflection": "If tiles can each reach 41 mm and a slot can be as narrow as 82 mm, is sliding fit guaranteed?"
@@ -20343,20 +21823,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "回正了一次，邮差就能下船吗？",
-      "diagramTitle": "先松手，再拉线",
+      "diagramTitle": "船能自己停稳，也能按意图倾斜吗",
       "diagramSteps": [
-        "同一斜线",
-        "多等一会儿",
-        "主动试一次"
+        "统一扰动",
+        "看初始趋势",
+        "跟踪摆动",
+        "另加操纵输入",
+        "检验响应"
       ],
       "diagramStepNotes": [
-        "两只船受小幅倾斜后松开，起初都朝中间转。",
-        "第一只到点还在摇。第二只摆幅逐次减小，终于停稳。",
-        "第二只船静止后，移动小配重，船朝岸边低下去。"
+        "载荷相同，在静水中倾到同一角度再松手。",
+        "开始往中间转，说明此时有回正趋势。",
+        "连续看摆幅是否缩小，多久能停稳。",
+        "船静止后主动移动配重，改变重心位置。",
+        "看船身是否朝指定一侧倾斜到合适程度。"
       ],
       "mapping": [
-        "同一斜线 → 两只船受小幅倾斜后松开，起初都朝中间转。",
-        "主动试一次 → 第二只船静止后，移动小配重，船朝岸边低下去。"
+        "初始回正 → 两只船松手后都曾朝中间摆。",
+        "动态表现 → 到下船时第一只还在晃，第二只越摆越轻。",
+        "受控倾斜 → 拉线让铁片移向岸边，纸鞋够到了第一级台阶。"
       ],
       "boundary": "这只是模型船在这次载荷和静水中的观察。换了载荷或水况，还得再看。",
       "reflection": "遥控小车被推偏后自己回正，能说明它听得懂转弯的指令吗？"
@@ -20393,20 +21878,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Can the postman step off after one swing back?",
-      "diagramTitle": "Let go, then pull",
+      "diagramTitle": "Will the boat settle and tilt on cue?",
       "diagramSteps": [
-        "Same mark",
-        "Wait",
-        "Give an input"
+        "Match the disturbance",
+        "Watch the first motion",
+        "Track the swings",
+        "Apply a separate input",
+        "Check the response"
       ],
       "diagramStepNotes": [
-        "Both boats begin to return after a small tilt.",
-        "The first still rocks at the cue. The second’s swings shrink until it settles.",
-        "Moving a weight on the second boat at rest makes it lean toward shore."
+        "Use the same load, still water and starting tilt, then release.",
+        "Turning back toward level shows an initial tendency to right itself.",
+        "Watch whether their size decreases and how long settling takes.",
+        "Once the boat rests, shift a weight to move its center of mass.",
+        "See whether the boat leans in the intended direction by enough for the task."
       ],
       "mapping": [
-        "Same mark → Both boats begin to return after a small tilt.",
-        "Give an input → Moving a weight on the second boat at rest makes it lean toward shore."
+        "Initial return → Both boats first swing toward level.",
+        "Dynamic response → The first is still rocking at the cue. The second’s swings fade.",
+        "Controlled tilt → A pull moves the iron piece shoreward and the paper shoe reaches the first step."
       ],
       "boundary": "These observations concern models in still water under the tested loads. Other conditions may give different behavior.",
       "reflection": "If a model car straightens after a nudge, does that tell you how it responds to a steering command?"
@@ -20493,40 +21983,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "车没往前开，风也能推得动它吗？",
-      "diagramTitle": "风速和读数",
+      "diagramTitle": "风速翻倍，阻力怎样变",
       "diagramSteps": [
-        "低档",
-        "高档",
-        "调回再试"
+        "确定相对速度",
+        "保持条件",
+        "记录基准",
+        "比较倍数",
+        "重复核对"
       ],
       "diagramStepNotes": [
-        "约每秒3米，测力表约0.1牛。",
-        "约每秒6米，读数约0.4牛。",
-        "相同朝向下，指针先回到低档读数，再到高档读数。"
+        "用空气相对车身的速度，即使车停着也可能有风。",
+        "尽量保持空气密度、迎风面积和阻力系数不变。",
+        "在较低风速下等表针稳定，记下力的读数。",
+        "上述条件下，阻力比约等于相对速度比的平方。",
+        "调回低档再升档，检查读数是否重现。"
       ],
       "mapping": [
-        "低档 → 约每秒3米，测力表约0.1牛。",
-        "调回再试 → 相同朝向下，指针先回到低档读数，再到高档读数。"
+        "相对运动 → 纸车抵住小杆，车顶红旗仍被吹直。",
+        "基准读数 → 风速约每秒3米，第一个黄点贴在0.1牛附近。",
+        "平方关系 → 每秒6米时指针越过0.2牛，两次都停在约0.4牛。"
       ],
       "boundary": "车的形状和姿态可能改变阻力系数。实际行程的能耗还受坡度、滚动等因素影响。",
       "reflection": "同一辆车遇到迎面风，路上的速度还等于它相对空气的速度吗？"
     },
     "module": {
       "intro": "Can a stationary cart feel drag?",
-      "diagramTitle": "Wind speed and readings",
+      "diagramTitle": "How drag changes when airspeed doubles",
       "diagramSteps": [
-        "Low",
-        "High",
-        "Repeat"
+        "Find relative speed",
+        "Hold conditions steady",
+        "Measure a baseline",
+        "Compare ratios",
+        "Repeat the check"
       ],
       "diagramStepNotes": [
-        "About 3 m/s gives roughly 0.1 N.",
-        "About 6 m/s gives roughly 0.4 N.",
-        "The cart faces the same way. The needle returns to low and then to high."
+        "Use the speed of air relative to the cart. Even a stationary cart can feel wind.",
+        "Keep air density, frontal area and drag coefficient roughly constant.",
+        "Wait for the force reading to settle at the lower speed.",
+        "Under these conditions the drag ratio is roughly the square of the speed ratio.",
+        "Return to low speed and then high to see whether the readings recur."
       ],
       "mapping": [
-        "Low → About 3 m/s gives roughly 0.1 N.",
-        "Repeat → The cart faces the same way. The needle returns to low and then to high."
+        "Relative motion → The cart rests against the rod while the red flag streams out.",
+        "Baseline → The first yellow dot marks about 0.1 N at 3 m/s.",
+        "Square relationship → At 6 m/s the needle passes 0.2 N and settles near 0.4 N both times."
       ],
       "boundary": "Shape and orientation can change the drag coefficient. Energy use on a trip also depends on rolling resistance, slopes and other factors.",
       "reflection": "In a headwind, is road speed the same as speed relative to the air?"
@@ -20604,21 +22104,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "给同一个任务多留一条能接手的路，是安全冗余的思路。小屏放到孩子看得见的地方，才能接替大屏。要是发站名的盒子坏了，就得另找消息来源，比如让爸爸亲眼看看。"
     ],
     "moduleZh": {
-      "intro": "报站员最关心的是，火车一到站，自己能不能知道。",
-      "diagramTitle": "从孩子站的地方看",
+      "intro": "平板早就收到了站名，小报站员怎么还开不了口？",
+      "diagramTitle": "备用显示怎样把消息送到人眼前",
       "diagramSteps": [
-        "桌下的平板",
-        "栏杆边的平板",
-        "山背后的爸爸"
+        "定义任务",
+        "找出中断点",
+        "验证接替",
+        "追查共同依赖",
+        "补上独立来源"
       ],
       "diagramStepNotes": [
-        "站名到了，孩子却看不见。",
-        "关掉大屏，站在孩子身边仍能读到橙站和绿站。",
-        "两块屏幕都要等同一个盒子发消息。爸爸能直接看到火车。"
+        "报站的人要能及时知道火车停在哪儿。",
+        "区分消息没到屏幕和人看不到屏幕。",
+        "停用主屏，在实际使用位置试读备用屏。",
+        "多个显示端可能仍靠同一个消息源。",
+        "另找能直接观察到站情形并传递消息的人。"
       ],
       "mapping": [
-        "桌下的平板 → 站名到了，孩子却看不见。",
-        "山背后的爸爸 → 两块屏幕都要等同一个盒子发消息。爸爸能直接看到火车。"
+        "位置限制 → 平板早已写着橙站，却放在桌底。",
+        "备用路径 → 关掉大屏，站在栏杆旁还能从平板读到橙站和绿站。",
+        "独立观察 → 两块屏都听小灰盒子，爸爸却能在山后直接看车举手。"
       ],
       "boundary": "这次只验证了主屏关闭时小屏还能用。爸爸的手势也得有人看得见才有用。",
       "reflection": "两个提醒都设在同一部手机上。要是没电了，还有什么能叫醒你？"
@@ -20665,21 +22170,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Redundancy means having another way to do the same job if one way fails. The small screen could take over once the children could see it. If the box sending the names failed, they’d need another source, like Dad watching the train."
     ],
     "module": {
-      "intro": "What matters to the announcer is knowing when the train arrives.",
-      "diagramTitle": "From a child’s eye level",
+      "intro": "The tablet already has the station name. Why is the young announcer still silent?",
+      "diagramTitle": "Getting the station name to the announcer",
       "diagramSteps": [
-        "Under the table",
-        "By the rail",
-        "Behind the mountain"
+        "Define the task",
+        "Locate the gap",
+        "Test the backup",
+        "Check dependencies",
+        "Find another source"
       ],
       "diagramStepNotes": [
-        "The name reached the tablet but never reached the boy.",
-        "With the main screen off, both readers could see Orange and Green.",
-        "The two screens shared a source. Dad could watch the train directly."
+        "The announcer needs to know where the train stops in time to speak.",
+        "A message can fail to reach the screen or the screen can be out of sight.",
+        "Turn off the main display and read the other one from the point of use.",
+        "Several displays may still rely on a single source.",
+        "Someone who sees the arrival directly can relay it."
       ],
       "mapping": [
-        "Under the table → The name reached the tablet but never reached the boy.",
-        "Behind the mountain → The two screens shared a source. Dad could watch the train directly."
+        "Placement limit → The tablet already says Orange, but it is under the table.",
+        "Backup path → With the main screen off, Orange and Green are readable at the railing.",
+        "Independent observation → Both screens rely on the gray box. Dad sees the train behind the hill and raises a hand."
       ],
       "boundary": "They tested the tablet with the main screen off. Even a hand signal only works if someone can see it.",
       "reflection": "You set two alarms on one phone. What could wake you if the battery ran out?"
@@ -20770,40 +22280,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么壶已经热了，勺子上的酱还不肯下来？",
-      "diagramTitle": "从水浴到壶里",
+      "diagramTitle": "从水浴温度到果酱流动状态",
       "diagramSteps": [
-        "看外面",
-        "看里面",
-        "试状态"
+        "明确目标",
+        "控制起点",
+        "追踪传热",
+        "固定测点",
+        "验证效果"
       ],
       "diagramStepNotes": [
-        "水浴稳定在40摄氏度。",
-        "一壶半深处的读数只有28摄氏度，后来继续升高。",
-        "从另一壶试倒，观察到拍摄要的细线。"
+        "选定拍摄需要的流动状态作为判断依据。",
+        "用相同容器、同批冷酱和相同装量做比较。",
+        "温水通过壶壁向较冷的酱传热，内部升温需要时间。",
+        "保持探头位置不变，分清外部水温和内部读数。",
+        "用另一壶同条件的酱试倒，直接看是否形成细线。"
       ],
       "mapping": [
-        "看外面 → 水浴稳定在40摄氏度。",
-        "试状态 → 从另一壶试倒，观察到拍摄要的细线。"
+        "表里差异 → 壶壁摸着热，舀到深处的酱仍稠。",
+        "升温滞后 → 水浴稳定在40℃，半深处才28℃，随后还在升。",
+        "成品观察 → 备用盘上先落下一缕红线，欧文才赶回来拍摄。"
       ],
       "boundary": "一个测点只代表当地温度。这里的温度与试倒只服务于拍摄，不能用来判断食品安全。",
       "reflection": "换个容量更大的壶，你会重新观察什么？"
     },
     "module": {
       "intro": "What does the warm outside of the jug tell us?",
-      "diagramTitle": "From bath to sauce",
+      "diagramTitle": "From bath temperature to a ribbon of sauce",
       "diagramSteps": [
-        "Outside",
-        "Inside",
-        "Check flow"
+        "Define the goal",
+        "Match the samples",
+        "Trace heat transfer",
+        "Keep a fixed probe",
+        "Check performance"
       ],
       "diagramStepNotes": [
-        "The bath holds at 40°C.",
-        "One point halfway down one jug reads only 28°C, then continues to warm.",
-        "A trial spoonful from the other jug makes the desired ribbon."
+        "Choose the flow needed for the photograph.",
+        "Use identical jugs and equal amounts from one chilled batch.",
+        "Heat passes from warm water through the jug wall. The cooler interior takes time to warm.",
+        "Follow one point inside and distinguish its reading from the bath temperature.",
+        "Try pouring from a matching jug and look directly for a thin ribbon."
       ],
       "mapping": [
-        "Outside → The bath holds at 40°C.",
-        "Check flow → A trial spoonful from the other jug makes the desired ribbon."
+        "Surface and interior → The jug feels warm while the sauce deeper down is still thick.",
+        "Thermal lag → With the bath steady at 40°C, the probe halfway down reads 28°C and keeps rising.",
+        "Practical endpoint → A ribbon lands on the spare plate before Owen returns with the lights."
       ],
       "boundary": "One point represents only its location. These readings and the pour concern photography and cannot establish food safety.",
       "reflection": "What would you observe again if the jug held more sauce?"
@@ -20907,40 +22427,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两份酱水分一样多，饼干为什么表现不同？",
-      "diagramTitle": "从标签到小盖子",
+      "diagramTitle": "水怎样从蘸酱移到薄脆",
       "diagramSteps": [
-        "看总量",
-        "看平衡湿度",
-        "只改杯盖"
+        "比较含水量",
+        "测平衡湿度",
+        "换算活度",
+        "判断迁移方向",
+        "改变通路"
       ],
       "diagramStepNotes": [
-        "两份酱的总含水量都是22%。",
-        "同温下两份酱上方空气的湿度不同，薄脆的更低。",
-        "换成同一种酱，敞口旁的薄脆弯了，盖紧旁的还能掰响。"
+        "总含水量相同，水分活度仍可能不同。",
+        "在同一温度下分别密闭样品，等上方空气湿度稳定。",
+        "平衡相对湿度的百分数除以100，得到水分活度。",
+        "共用空气时，水分有从高活度一侧向低活度一侧迁移的趋势。",
+        "保持蘸酱和薄脆相同，用盖子隔开水汽再比口感。"
       ],
       "mapping": [
-        "看总量 → 两份酱的总含水量都是22%。",
-        "只改杯盖 → 换成同一种酱，敞口旁的薄脆弯了，盖紧旁的还能掰响。"
+        "含水量相同 → 两份酱都标22%，同袋薄脆却一片脆一片软。",
+        "活度差 → 两份酱分别为0.70和0.55，刚拆袋的薄脆更低。",
+        "水汽通路 → 隔板顶有缝，一小时后敞口杯旁的薄脆弯了，盖紧那边还能掰响。"
       ],
       "boundary": "变化速度还受包装、时间和材料影响。这里观察的是薄脆的口感。",
       "reflection": "若把酱和薄脆分别密封，原来的湿度差还能直接预测多久变软吗？"
     },
     "module": {
       "intro": "Why might two dips with equal moisture affect crackers differently?",
-      "diagramTitle": "From label to lid",
+      "diagramTitle": "How moisture moves from dip to cracker",
       "diagramSteps": [
-        "Total water",
-        "Equilibrium humidity",
-        "Change the lid"
+        "Compare moisture content",
+        "Measure at equilibrium",
+        "Find water activity",
+        "Predict direction",
+        "Change the pathway"
       ],
       "diagramStepNotes": [
-        "Each dip has 22% moisture.",
-        "The dips give different readings at the same temperature. The cracker gives a lower one.",
-        "With the same dip, a cracker bends by the open cup and snaps by the closed one."
+        "Equal total moisture can coexist with different water activities.",
+        "Seal each sample separately at the same temperature and wait for stable humidity above it.",
+        "Divide equilibrium relative humidity expressed as a percentage by 100.",
+        "With a shared air space, moisture tends to move from higher water activity toward lower activity.",
+        "Keep the dip and crackers alike and compare textures with and without a lid on the dip."
       ],
       "mapping": [
-        "Total water → Each dip has 22% moisture.",
-        "Change the lid → With the same dip, a cracker bends by the open cup and snaps by the closed one."
+        "Equal moisture → Both dips read 22% moisture, yet crackers from one bag behave differently.",
+        "Activity gap → The dips measure 0.70 and 0.55. The fresh cracker is lower still.",
+        "Vapor pathway → A gap remains over the divider. After an hour the cracker by the open cup bends. The other snaps."
       ],
       "boundary": "Packaging, time and materials influence the rate. This trial concerns texture.",
       "reflection": "If the dip and crackers were separately sealed, could the original difference alone tell you when the crackers would soften?"
@@ -21015,20 +22545,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "一下午没听见报警，记录就够了吗？",
-      "diagramTitle": "同一个门口，两辆车",
+      "diagramTitle": "监测记录、设备验证与批次放行",
       "diagramSteps": [
-        "测试包漏过",
-        "划出暂扣范围",
-        "单独核对新批次"
+        "确定危害",
+        "选择控制点",
+        "验证监测能力",
+        "界定待查批次",
+        "分别作出决定"
       ],
       "diagramStepNotes": [
-        "设备此刻的表现有问题，何时开始失效仍未知。",
-        "依本厂计划，从上一次确认正常后经过的批次先扣下，交质量人员处理。",
-        "设备复核通过后复工。新批次有自己的检查和放行记录。"
+        "按本厂分析，金属碎屑属于需要控制的显著危害。",
+        "这条线在封袋后逐包检测，记录监测结果。",
+        "按计划用已知测试包核对报警和分离是否都发生。",
+        "验证失败时，依据上次成功记录和本厂计划划定待查范围。",
+        "复核设备能否重启，再看各批次自身的处置和放行依据。"
       ],
       "mapping": [
-        "测试包漏过 → 设备此刻的表现有问题，何时开始失效仍未知。",
-        "单独核对新批次 → 设备复核通过后复工。新批次有自己的检查和放行记录。"
+        "监测疑点 → 整下午没有警报，带金属的测试包也进了普通托盘。",
+        "不确定时段 → 上次成功的记录有签名，漏报开始时间却说不准。",
+        "放行范围 → 装车前逐字核对批号，下午的货仍靠墙待查。"
       ],
       "boundary": "这里按虚构工厂的既定计划叙述。实际控制点、限值及批次处置取决于具体流程、现场计划和证据。",
       "reflection": "修好设备后，哪类证据还需要单独为旧批次寻找？"
@@ -21078,20 +22613,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What can an afternoon without alarms establish?",
-      "diagramTitle": "Two carts at one door",
+      "diagramTitle": "Monitoring, equipment checks and lot release",
       "diagramSteps": [
-        "Missed test",
-        "Identify lots to hold",
-        "Check the new lot separately"
+        "Identify the hazard",
+        "Choose a control point",
+        "Verify performance",
+        "Identify affected lots",
+        "Make separate decisions"
       ],
       "diagramStepNotes": [
-        "The equipment has just failed a check. When that began is unknown.",
-        "The plant’s plan puts lots since the last successful check on hold for the quality team.",
-        "After verification and restart the new lot has its own checks and release."
+        "This plant’s analysis identifies metal fragments as a significant hazard.",
+        "The line monitors individual packets after sealing and records the results.",
+        "A scheduled test packet checks both the alarm and diversion functions.",
+        "A failed check prompts a review of the last successful record and the plant’s hold procedure.",
+        "Verify readiness to restart and assess the disposition and release evidence for each lot."
       ],
       "mapping": [
-        "Missed test → The equipment has just failed a check. When that began is unknown.",
-        "Check the new lot separately → After verification and restart the new lot has its own checks and release."
+        "Monitoring concern → There are no alarms all afternoon. Even the marked test packet enters the ordinary tray.",
+        "Uncertain interval → The last successful check is signed, but the onset of the fault is unknown.",
+        "Scope of release → The lot number is checked before shipping. The afternoon lots still wait by the wall."
       ],
       "boundary": "This fictional plant follows its own plan. Actual control points, limits and lot decisions depend on the process, site plan and evidence.",
       "reflection": "After a repair, what evidence would still need to be gathered for earlier lots?"
@@ -21184,41 +22724,51 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Material properties depend on internal structure as well as composition. The heavier dry pad has more plastic and less empty space in the same volume. How the struts around the pores are arranged affects deformation under load."
     ],
     "moduleZh": {
-      "intro": "同一种塑料做的垫子，为什么小马站相不同？",
-      "diagramTitle": "给两只前蹄找块垫子",
+      "intro": "同一种塑料做的两块垫子，为什么只有一块让小马低了头？",
+      "diagramTitle": "同样大小的泡棉，内部差在哪儿",
       "diagramSteps": [
-        "起点相同",
-        "放上同一铁块",
-        "再请小马试"
+        "固定材料和体积",
+        "比较密度",
+        "观察孔隙",
+        "联系受力结构",
+        "测量变形"
       ],
       "diagramStepNotes": [
-        "长宽相同，厚度都是20毫米。两块干重各为12克和24克。",
-        "位置与等候时间相同。轻的剩12毫米，重的剩17毫米。",
-        "这次较重的一块受压较少，马蹄也没陷进去多少。"
+        "选配方、外形尺寸相同的干试样。",
+        "同体积下质量越大，平均密度越高。",
+        "同种塑料占的体积多，留给气孔的空间就少。",
+        "孔周的塑料筋承担载荷，分布和弯曲方式影响压缩量。",
+        "用相同载荷压在相同位置，等同样久再量厚度变化。"
       ],
       "mapping": [
-        "起点相同 → 长宽相同，厚度都是20毫米。两块干重各为12克和24克。",
-        "再请小马试 → 这次较重的一块受压较少，马蹄也没陷进去多少。"
+        "密度线索 → 两块都厚20毫米，同样大小，分别重12克和24克。",
+        "压缩量 → 放上同一铁块后，轻的压下8毫米，重的只压下3毫米。",
+        "实物检验 → 换上重垫，马鼻尖离名牌还有一指宽。"
       ],
       "boundary": "这次只比较了给定压力下的表现。孔的形状、加载方向等也有影响，抗冲击要另测。",
       "reflection": "用同一种塑料做护垫，比较运输颠簸时的缓冲效果还缺什么测试？"
     },
     "module": {
-      "intro": "Why does the same horse stand differently on pads made of the same plastic?",
-      "diagramTitle": "A pad for two front hooves",
+      "intro": "How can pads made of the same plastic leave the little horse bowing on just one of them?",
+      "diagramTitle": "What differs inside two equal-sized foam pads?",
       "diagramSteps": [
-        "Start alike",
-        "Use one block",
-        "Try the horse"
+        "Match samples",
+        "Compare density",
+        "Inspect the pores",
+        "Follow the load",
+        "Measure deformation"
       ],
       "diagramStepNotes": [
-        "Both pads are 20 mm thick and have the same dimensions. Their dry masses are 12 g and 24 g.",
-        "Same position and waiting time. The light pad measures 12 mm under load, the heavy one 17 mm.",
-        "The heavier pad compresses less in this test. The hooves sink very little."
+        "Start with dry pieces of the same dimensions and plastic formulation.",
+        "For a given volume, greater mass means higher bulk density.",
+        "More of the same plastic in that volume leaves less room for air.",
+        "The struts around pores support the load. Their arrangement and bending affect compression.",
+        "Apply the same load in the same position for equal time and compare thickness changes."
       ],
       "mapping": [
-        "Start alike → Both pads are 20 mm thick and have the same dimensions. Their dry masses are 12 g and 24 g.",
-        "Try the horse → The heavier pad compresses less in this test. The hooves sink very little."
+        "Density clue → Two equal-sized pads, both 20 mm thick, weigh 12 g and 24 g.",
+        "Compression → The same iron block compresses the lighter pad by 8 mm and the heavier one by 3 mm.",
+        "Practical check → On the heavier pad, the horse’s nose clears the name card by a finger’s width."
       ],
       "boundary": "This compares a particular load. Cell geometry and loading direction can also matter. Impact cushioning needs a different test.",
       "reflection": "What else would you test before choosing padding for a bumpy trip?"
@@ -21314,40 +22864,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "换个方向折，食谱会自己摊开吗？",
-      "diagramTitle": "同一张纸的两个方向",
+      "diagramTitle": "纸纹方向怎样影响书脊折叠",
       "diagramSteps": [
-        "剪成方片",
-        "比较折痕",
-        "改变封面方向"
+        "辨认方向",
+        "保留参照",
+        "改变折线",
+        "比较回弹",
+        "调整排版"
       ],
       "diagramStepNotes": [
-        "同一张纸裁两片，标清原来的长边。",
-        "同一本书压同样久，沿纸纹的折痕更平整。",
-        "纸样转过九十度。同样的书页能摊开，每张纸却少排一个封面。"
+        "造纸时许多纤维沿一个方向排列，形成纸纹。",
+        "从同一张纸取相同试片，标清原来的方向。",
+        "分别顺纹和横纹折叠，保持压重和时间相同。",
+        "卸去压重，看折痕是否平整、纸面是否弹起。",
+        "让书脊沿表现更好的方向，再核算每张纸能排几份。"
       ],
       "mapping": [
-        "剪成方片 → 同一张纸裁两片，标清原来的长边。",
-        "改变封面方向 → 纸样转过九十度。同样的书页能摊开，每张纸却少排一个封面。"
+        "方向标记 → 这包纸的黑箭头沿着长边。",
+        "相同压重 → 拿开同一本旧字典，顺长边的折痕平，另一道发毛回弹。",
+        "设计取舍 → 封面转九十度后书能摊开，一张纸却从排三个变成两个。"
       ],
       "boundary": "纸纹也可能沿短边。纸张厚度、湿度和表面处理都会影响折叠结果。",
       "reflection": "换一批没标箭头的封面纸，怎样先试后裁？"
     },
     "module": {
       "intro": "Can the direction of a fold help a cookbook stay open?",
-      "diagramTitle": "Two directions on one sheet",
+      "diagramTitle": "How paper grain affects a spine fold",
       "diagramSteps": [
-        "Cut two squares",
-        "Compare creases",
-        "Turn the cover"
+        "Identify grain",
+        "Keep a reference",
+        "Vary the crease",
+        "Compare springback",
+        "Adjust the layout"
       ],
       "diagramStepNotes": [
-        "Mark which way the original long edge ran.",
-        "Equal time under the same book. The fold along the grain lies flatter.",
-        "A quarter turn lets the same pages stay open but costs one cover per sheet."
+        "Many fibers align in a preferred direction as paper is made.",
+        "Cut equal samples from one sheet and mark their original orientation.",
+        "Fold along and across the grain under equal weight for equal time.",
+        "Remove the weight and inspect crease quality and how far the paper lifts.",
+        "Align the spine with the better fold and check how many covers still fit."
       ],
       "mapping": [
-        "Cut two squares → Mark which way the original long edge ran.",
-        "Turn the cover → A quarter turn lets the same pages stay open but costs one cover per sheet."
+        "Direction mark → The black arrow on this pack follows the long edge.",
+        "Equal weight and time → After the same dictionary is lifted, the long-edge crease lies flat. The other frays and springs back.",
+        "Design trade-off → A quarter turn keeps the book open but cuts the yield from three covers to two."
       ],
       "boundary": "Grain can also run along the short edge. Thickness, moisture and surface finish matter.",
       "reflection": "How would you test new cover stock with no grain arrow before cutting?"
@@ -21418,20 +22978,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "展览撤下，木架子还有下一站吗？",
-      "diagramTitle": "让旧架子换一批画",
+      "diagramTitle": "让展架接得上下一个展览",
       "diagramSteps": [
-        "问下一家",
-        "挪动横档",
-        "安排借还"
+        "寻找下次用途",
+        "识别变化",
+        "保留可拆结构",
+        "检验复用",
+        "安排回程"
       ],
       "diagramStepNotes": [
-        "墙面大小合适，画板却小一号。",
-        "可拆的连接和备用孔位让架子能够调整。",
-        "试挂、拆装、运送、检查，再约好回程。"
+        "把现有物品的尺寸和下一处的需求对起来。",
+        "分清能沿用的部分和必须调整的连接。",
+        "用可拆接头和多组孔位适应不同画板。",
+        "先试装，再拆解运输、清理、检查并重新组装。",
+        "为撤展后的零件和运输提前找好去处。"
       ],
       "mapping": [
-        "问下一家 → 墙面大小合适，画板却小一号。",
-        "安排借还 → 试挂、拆装、运送、检查，再约好回程。"
+        "适配需求 → 分馆的墙正合适，星空画板却小一号。",
+        "可调结构 → 松开螺栓，把横档移近就能挂牢小画板。",
+        "再次使用 → 送书车约了往返，星空画下面露出老划痕的鲸鱼尾巴。"
       ],
       "boundary": "能复用还有赖于实际需求和维护。要判断总体节省多少，还需比较运输、清理和制作新架子的投入。",
       "reflection": "下一家分馆愿意借，但没地方存放拆下的零件，应该提前商量什么？"
@@ -21471,20 +23036,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Where could a display go after the show?",
-      "diagramTitle": "Old frame, new pictures",
+      "diagramTitle": "Giving a display frame another exhibition",
       "diagramSteps": [
-        "Ask the next branch",
-        "Shift the crossbars",
-        "Arrange the loan"
+        "Find the next use",
+        "Identify changes",
+        "Allow disassembly",
+        "Test reuse",
+        "Plan the return"
       ],
       "diagramStepNotes": [
-        "The wall fits, but the boards are smaller.",
-        "Removable joints and spare holes allow adjustment.",
-        "Try a board, pack, transport, inspect and plan the return."
+        "Compare an existing item with what another venue needs.",
+        "Separate reusable parts from connections that need adjustment.",
+        "Removable joints and extra holes accommodate different boards.",
+        "Try the fit before packing. Clean, inspect and reassemble on arrival.",
+        "Arrange a destination for the parts and a ride after the show."
       ],
       "mapping": [
-        "Ask the next branch → The wall fits, but the boards are smaller.",
-        "Arrange the loan → Try a board, pack, transport, inspect and plan the return."
+        "Fit requirement → The branch wall fits the frame but its night-sky panels are smaller.",
+        "Adjustability → Moving the bolted rails closer holds a smaller board securely.",
+        "Second life → The book van is booked both ways. The old whale-tail scratch peeks out under a sky full of stars."
       ],
       "boundary": "Reuse still needs demand and upkeep. Net savings require comparing transport and cleaning with making a new frame.",
       "reflection": "What would you arrange if the next branch had no space for loose parts?"
@@ -21576,40 +23146,50 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "蓝纱没变，袖口怎么能过去了？",
-      "diagramTitle": "书包来拉两条蓝布",
+      "diagramTitle": "线圈怎样给袖口让出长度",
       "diagramSteps": [
-        "先对齐",
-        "挂同一书包",
-        "把布举到灯下"
+        "固定纱线",
+        "按用途取样",
+        "统一拉力",
+        "看线圈变形",
+        "卸载复查"
       ],
       "diagramStepNotes": [
-        "按袖口使用方向取同宽试片，各标出10厘米。",
-        "等同样久，第一条标记间11厘米，第二条13厘米。",
-        "第二条的线圈受力张开，取下书包又往回收。"
+        "同卷纱织出不同结构，便于比较织法。",
+        "沿袖口撑开的方向裁同宽布条，标出相同初始长度。",
+        "轮流挂上同一重物，等相同时间再量。",
+        "弯曲的线圈张开，许多小变化合成布条的伸长。",
+        "移去重物看回缩，再试袖口能否通过手掌并贴住手腕。"
       ],
       "mapping": [
-        "先对齐 → 按袖口使用方向取同宽试片，各标出10厘米。",
-        "把布举到灯下 → 第二条的线圈受力张开，取下书包又往回收。"
+        "控制载荷 → 妈妈连书包里的厚字典都不让拿出来。",
+        "结构差异 → 同样10厘米的标距，一条拉到11厘米，另一条到13厘米。",
+        "实际功能 → 换了袖口，大拇指能穿过，布又贴回手腕。"
       ],
       "boundary": "这里只比较这两种织法在给定方向和载荷下的表现。反复穿洗后的回弹要另看。",
       "reflection": "同一块布横着和竖着做袖口，怎样比较哪边更合适？"
     },
     "module": {
       "intro": "Same yarn. Why does the new cuff fit?",
-      "diagramTitle": "One bag, two blue strips",
+      "diagramTitle": "How loops give a cuff room to stretch",
       "diagramSteps": [
-        "Match the strips",
-        "Hang the same bag",
-        "Look at the loops"
+        "Hold yarn constant",
+        "Sample for use",
+        "Match the pull",
+        "Watch the loops",
+        "Check recovery"
       ],
       "diagramStepNotes": [
-        "Equal width, tested in the direction of use. Marks start 10 cm apart.",
-        "After equal time, the marks are 11 cm apart on one and 13 cm on the other.",
-        "The second strip’s loops open under load and draw in as the bag lifts."
+        "Different knits made from one roll help isolate the effect of structure.",
+        "Cut equally wide strips along the direction the cuff opens and mark equal starting lengths.",
+        "Hang the same weight for the same time from each strip.",
+        "Curved loops open under tension. Small changes across many loops extend the strip.",
+        "Lift the weight and watch the fabric draw back. Try it over the hand and around the wrist."
       ],
       "mapping": [
-        "Match the strips → Equal width, tested in the direction of use. Marks start 10 cm apart.",
-        "Look at the loops → The second strip’s loops open under load and draw in as the bag lifts."
+        "Controlled load → Mom keeps even the heavy dictionary in the schoolbag.",
+        "Structural difference → The same 10 cm gauge length reaches 11 cm in one strip and 13 cm in the other.",
+        "Working fit → Both thumbs get through and the new cuffs settle around the wrists."
       ],
       "boundary": "This comparison covers two knits under this load in this direction. Repeated wear and washing need separate checks.",
       "reflection": "How would you compare two orientations of the same fabric for a cuff?"
@@ -21680,20 +23260,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "剪口对上的叶子，缝好后还连着吗？",
-      "diagramTitle": "让绿叶绕过裙子侧面",
+      "diagramTitle": "布纹和图案各对哪条线",
       "diagramSteps": [
-        "核对朝向",
-        "折起缝份",
-        "平移再比较"
+        "找准方向线",
+        "核查平行",
+        "找到可见接缝",
+        "平移对花",
+        "裁前复核"
       ],
       "diagramStepNotes": [
-        "箭头两端到原布边的垂直距离相同。",
-        "沿缝线把纸样靠在一起，看穿起来会露出的叶柄。",
-        "挪动后片，箭头不歪，叶柄在缝线上相遇。"
+        "用原布边作基准，读取纸样的布纹箭头。",
+        "比较箭头两端到布边的垂直距离。",
+        "缝边折到里侧，穿起来相接的是两条缝线。",
+        "沿布边滑动纸样来改变图案位置，保持布纹方向。",
+        "重新描图并沿缝线折合，同时复查箭头。"
       ],
       "mapping": [
-        "核对朝向 → 箭头两端到原布边的垂直距离相同。",
-        "平移再比较 → 挪动后片，箭头不歪，叶柄在缝线上相遇。"
+        "方向偏差 → 箭头两头距布边分别为10厘米和7厘米。",
+        "裁边误导 → 裁剪边上的叶柄相连，折起缝边却一高一低。",
+        "两项兼顾 → 后片直直下移，毕业照里同一片叶子从身前绕到了身后。"
       ],
       "boundary": "这是该裙版的要求。其他设计可能有意斜裁，或允许图案错开。",
       "reflection": "格子衬衣缝上口袋之前，你会在哪条线上看格子能否接上？"
@@ -21733,20 +23318,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Will leaves aligned at cut edges still meet after sewing?",
-      "diagramTitle": "Carry the leaf around the skirt",
+      "diagramTitle": "Which lines guide grain and print matching?",
       "diagramSteps": [
-        "Check the arrow",
-        "Fold the allowances",
-        "Slide and compare"
+        "Find the reference",
+        "Check alignment",
+        "Locate the visible join",
+        "Slide the pattern",
+        "Check before cutting"
       ],
       "diagramStepNotes": [
-        "Both ends have the same perpendicular distance to the original woven edge.",
-        "Bring the seam lines together to check what will show.",
-        "Keep the arrow straight and match the stems at the stitches."
+        "Read the pattern’s grain arrow against the original woven edge.",
+        "Compare perpendicular distances from each end of the arrow to that edge.",
+        "Seam allowances turn inside. The stitching lines determine where the visible pieces meet.",
+        "Move parallel to the edge to match the print while keeping grain direction.",
+        "Trace the design again, fold on the seam lines and recheck the arrow."
       ],
       "mapping": [
-        "Check the arrow → Both ends have the same perpendicular distance to the original woven edge.",
-        "Slide and compare → Keep the arrow straight and match the stems at the stitches."
+        "Off grain → The arrow ends are 10 cm and 7 cm from the edge.",
+        "Misleading edges → The stems meet at the cut edges but sit at different heights after folding.",
+        "Both constraints → Sliding the back piece straight down lets one leaf wrap around the skirt in the graduation photo."
       ],
       "boundary": "These are the requirements for this pattern. Other designs may call for bias cuts or unmatched prints.",
       "reflection": "Where would you check the plaid before attaching a pocket to a shirt?"
@@ -21821,20 +23411,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "一箱正好十二条，能直接贴卡吗？",
-      "diagramTitle": "从幕布到洗标",
+      "diagramTitle": "从一条围裙查回原来的幕布",
       "diagramSteps": [
-        "收到旧幕布",
-        "分卷与裁剪",
-        "对到每一件"
+        "标明来源",
+        "记录拆分",
+        "跟踪加工",
+        "逐件核对",
+        "限定声明"
       ],
       "diagramStepNotes": [
-        "收条和分卷单用M7指向同一块布。",
-        "H2那卷送去裁了十二条围裙。",
-        "缝制清单写着17到28。30号先留待核对。"
+        "收料时用批号把实物和捐赠凭据接起来。",
+        "分卷时保留新卷号与原批号的联系。",
+        "裁剪单确认用途和数量，缝制清单列出成品号。",
+        "读取实物编号，沿记录回查用的是哪卷布。",
+        "只给证据接得上的成品标明来源。"
       ],
       "mapping": [
-        "收到旧幕布 → 收条和分卷单用M7指向同一块布。",
-        "对到每一件 → 缝制清单写着17到28。30号先留待核对。"
+        "批次关系 → 剧院收条写M7，分卷单把围裙用布记为H2。",
+        "数量的盲点 → 左箱正好十二条，却混进了30号，28号在右箱。",
+        "证据范围 → 核对齐17到28号才贴卡，30号还缺领料单。"
       ],
       "boundary": "单据支持记录中的用料关系。没有足够证据时，不能额外承诺环保或认证属性。",
       "reflection": "两箱同样颜色的围巾混在一起，怎样判断每条用的哪一批纱？"
@@ -21880,20 +23475,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Does a box of exactly twelve justify the label?",
-      "diagramTitle": "From curtain to care label",
+      "diagramTitle": "Tracing one apron back to a theater curtain",
       "diagramSteps": [
-        "Receive the curtain",
-        "Cut the fabric",
-        "Check each garment"
+        "Identify the source",
+        "Record the split",
+        "Follow processing",
+        "Check individual pieces",
+        "Limit the claim"
       ],
       "diagramStepNotes": [
-        "M7 links receipt and split record.",
-        "Roll H2 supplies twelve aprons.",
-        "The sewing list covers numbers 17 through 28. Number 30 remains unverified."
+        "A batch code links incoming cloth to its donation receipt.",
+        "Connect each new roll number with its parent batch.",
+        "The cutting record gives use and quantity. The sewing list gives finished item numbers.",
+        "Read the number on each apron and trace it back to a roll.",
+        "Label only the pieces whose records connect all the way back."
       ],
       "mapping": [
-        "Receive the curtain → M7 links receipt and split record.",
-        "Check each garment → The sewing list covers numbers 17 through 28. Number 30 remains unverified."
+        "Batch link → The theater receipt says M7. The split record identifies H2 as the apron roll.",
+        "Counting trap → The left box holds twelve but includes 30. Number 28 is in the right box.",
+        "Evidence limit → Numbers 17 through 28 earn the label. The cloth record for number 30 is still missing."
       ],
       "boundary": "The records support a stated material history. Environmental claims or certification need their own evidence.",
       "reflection": "Two boxes of identical scarves get mixed. What would let you identify the yarn batch for each one?"
@@ -21966,23 +23566,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "卡片背面的数字怎样改变门槛？",
-      "diagramTitle": "同样的灰卡",
+      "diagramTitle": "从处理费倒推铜的边界品位",
       "diagramSteps": [
-        "够本",
-        "八成",
-        "一半"
+        "选定单位",
+        "求回本量",
+        "倒推原含量",
+        "换算品位",
+        "比较实际品位"
       ],
       "diagramStepNotes": [
-        "处理费50枚，每公斤换10枚，要拿回5公斤。",
-        "每吨含铜6.25公斤，品位0.625%就够。姐姐的0.8%超过了它。",
-        "门槛升到1%。弟弟的石头每吨只含8公斤，少了2公斤。"
+        "只算再处理一吨已到厂石料的新增成本和收入。",
+        "处理费除以每公斤铜的收入，得到需要回收的铜量。",
+        "回本量除以回收率，得到原石至少要含的铜量。",
+        "把最低含铜量除以同单位的石料质量，写成百分数。",
+        "高于门槛有结余，低于门槛则收入不足。"
       ],
       "mapping": [
-        "够本 → 处理费50枚，每公斤换10枚，要拿回5公斤。",
-        "一半 → 门槛升到1%。弟弟的石头每吨只含8公斤，少了2公斤。"
+        "回本点 → 50枚处理费，每公斤换10枚，至少拿回5公斤。",
+        "八成回收 → 每吨含铜6.25公斤就够，门槛0.625%，姐姐的卡净赚14枚。",
+        "五成回收 → 原石得含10公斤才够，0.8%的卡只能拿回4公斤。"
       ],
       "boundary": "货已运到，厂里还有空位。这一次只算新增收支，不能拿来估算整个矿的盈亏。",
-      "reflection": "如果每公斤只能换5枚代币，姐姐的卡还能赚吗？"
+      "reflection": "每公斤只能换5枚代币时，处理费仍是50枚，回本要取出几公斤铜？姐姐那张卡还够吗？"
     },
     "referencesZh": [
       {
@@ -22018,23 +23623,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How does the back of a card change the cut-off?",
-      "diagramTitle": "Two gray cards",
+      "diagramTitle": "Working back to the copper cut-off grade",
       "diagramSteps": [
-        "Break even",
-        "Eighty percent",
-        "Half"
+        "Choose a unit",
+        "Find break-even output",
+        "Work back to content",
+        "Convert to grade",
+        "Compare grades"
       ],
       "diagramStepNotes": [
-        "A fee of 50 tokens and 10 tokens per kilo means recovering 5 kg.",
-        "6.25 kg per metric ton is a grade of 0.625%. His sister’s 0.8% clears it.",
-        "Now it takes 1%. His rock contains only 8 kg per metric ton, 2 kg short."
+        "Count the extra cost and revenue from processing one metric ton already at the plant.",
+        "Divide the fee by revenue per kilogram of recovered copper.",
+        "Divide the required output by the recovery fraction to find the minimum copper in the rock.",
+        "Divide minimum copper mass by rock mass in the same units and express as a percentage.",
+        "Above the threshold revenue exceeds cost. Below it the fee is not covered."
       ],
       "mapping": [
-        "Break even → A fee of 50 tokens and 10 tokens per kilo means recovering 5 kg.",
-        "Half → Now it takes 1%. His rock contains only 8 kg per metric ton, 2 kg short."
+        "Break-even output → A 50-token fee at 10 tokens per kilogram requires 5 kg recovered.",
+        "80% recovery → 6.25 kg in the rock suffices. The cut-off is 0.625% and the sister earns 14 tokens net.",
+        "50% recovery → 10 kg is needed in the rock. The 0.8% card yields just 4 kg."
       ],
       "boundary": "The rock is already there and the plant has space. The calculation covers the extra costs and returns of this decision only.",
-      "reflection": "If a kilo earned just 5 tokens, would his sister still make a profit?"
+      "reflection": "If each kilogram earns only 5 tokens and processing still costs 50, how much copper must come out? Would the sister’s card cover the fee?"
     },
     "references": [
       {
@@ -22093,21 +23703,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "开采活动让交易以外的人承担了一笔没有得到补偿的费用，就产生了负外部性。菜园收到了清理单，这笔钱没出现在黏土的买卖中。"
     ],
     "moduleZh": {
-      "intro": "哪张单能告诉老师，菜园花了多少钱？",
-      "diagramTitle": "从陶艺教室到菜园",
+      "intro": "陶艺课的报价和菜园的清理单，为什么要摆在一起看？",
+      "diagramTitle": "谁承担了黏土报价之外的费用",
       "diagramSteps": [
-        "看报价",
-        "查来路",
-        "找付款人"
+        "划出交易范围",
+        "追踪影响",
+        "识别成本",
+        "查清补偿",
+        "比较决策依据"
       ],
       "diagramStepNotes": [
-        "报价列出买黏土要付的钱。",
-        "核查确认了堵住出水口的泥沙从哪里来。",
-        "菜园支付了四十元，没得到补偿。"
+        "先找出谁供货、谁买货、报价包含哪些支出。",
+        "用现场证据核实开采活动怎样影响交易之外的人。",
+        "核对受影响的一方为此多付了什么。",
+        "看这笔费用由谁最终承担，有没有得到补偿。",
+        "把确认的外部损失和买卖双方看到的成本分开列出。"
       ],
       "mapping": [
-        "看报价 → 报价列出买黏土要付的钱。",
-        "找付款人 → 菜园支付了四十元，没得到补偿。"
+        "买卖双方 → 陶艺教室谈好报价，采土场送来样品。",
+        "因果依据 → 核查人员沿相通的排水沟确认了堵住桶口的泥沙来源。",
+        "外部负担 → 菜园自付四十元，报价里没有这笔清理费，也没人补给菜园。"
       ],
       "boundary": "要确认成因和负担归属。这回清理费不等于下一批黏土的额外费用。",
       "reflection": "如果采土场全额付清这笔费用，哪部分负担换了人？"
@@ -22146,21 +23761,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "A negative externality arises when extraction imposes a cost on someone outside the transaction without compensation. The garden’s cleanup bill was missing from the deal over the clay."
     ],
     "module": {
-      "intro": "Which piece of paper shows what the garden paid?",
-      "diagramTitle": "From pottery class to garden",
+      "intro": "Why compare a pottery class’s clay quote with a garden’s cleanup bill?",
+      "diagramTitle": "Who pays a cost outside the clay price?",
       "diagramSteps": [
-        "Read the quote",
-        "Trace the silt",
-        "Find the payer"
+        "Identify the transaction",
+        "Trace the effect",
+        "Identify the cost",
+        "Check compensation",
+        "Compare the accounts"
       ],
       "diagramStepNotes": [
-        "It shows what the class would pay for clay.",
-        "Investigators established where the material clogging the tap came from.",
-        "The garden spent forty yuan and received no reimbursement."
+        "List the buyer, seller and what the price covers.",
+        "Use site evidence to establish how extraction affects someone outside the sale.",
+        "Check what extra expense that party incurred.",
+        "Find who ultimately paid and whether anyone reimbursed them.",
+        "Show documented external losses alongside the costs the trading parties see."
       ],
       "mapping": [
-        "Read the quote → It shows what the class would pay for clay.",
-        "Find the payer → The garden spent forty yuan and received no reimbursement."
+        "Trading parties → The pottery class gets a quote and samples from the clay pit.",
+        "Causal evidence → Investigators trace the sediment blocking the outlet through connected drains to the pit.",
+        "External burden → The garden pays forty yuan. The quote omits the cleanup and nobody reimburses the garden."
       ],
       "boundary": "Establish cause and who bears the burden. This bill cannot tell us the extra cost of the next batch.",
       "reflection": "If the pit repaid the full bill, which burden would change hands?"
@@ -22232,20 +23852,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "印出一条红线，谁会出现在看台旁？",
-      "diagramTitle": "地图上的三处标记",
+      "diagramTitle": "一条游览路线怎样改变落石风险",
       "diagramSteps": [
-        "灰色",
-        "红线",
-        "空白"
+        "识别危险",
+        "标出不确定处",
+        "叠加路线",
+        "估计暴露",
+        "评估后果"
       ],
       "diagramStepNotes": [
-        "调查提示有落石的可能，边界还有疑问。",
-        "导览册可能改变走进这片地方的人数和停留时间。",
-        "这片地方还没调查，不能据此比较哪边风险小。"
+        "查阅勘查资料，了解哪里可能发生落石。",
+        "分清边界未定和根本没查过的区域。",
+        "对照路线和可能受影响的范围，找出需要复核的路段。",
+        "考虑导览会带来多少人，哪些地方有人停留。",
+        "结合发生可能性和人员暴露，由专业人员评估再决定开放安排。"
       ],
       "mapping": [
-        "灰色 → 调查提示有落石的可能，边界还有疑问。",
-        "空白 → 这片地方还没调查，不能据此比较哪边风险小。"
+        "边界疑问 → 去老看台的红线擦着灰区拿不准的那一截。",
+        "停留变化 → 爸爸想带外孙在旧照的位置再拍一次，别人也可能停下。",
+        "资料缺口 → 另一边留白是因为没查，导览册先撤了这段路。"
       ],
       "boundary": "一张示意图无法确定落石概率或证明路线安全。具体场地需要专业评估。",
       "reflection": "若展览改成看台上的集体合影，评估时多了哪些信息要问？"
@@ -22288,20 +23913,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who might stand by the lookout once the line appears in print?",
-      "diagramTitle": "Three parts of the map",
+      "diagramTitle": "How a visitor route can change rockfall risk",
       "diagramSteps": [
-        "Gray",
-        "Red",
-        "White"
+        "Identify the hazard",
+        "Mark uncertainty",
+        "Overlay the route",
+        "Estimate exposure",
+        "Assess consequences"
       ],
       "diagramStepNotes": [
-        "A survey indicates possible rockfall. Part of the boundary remains uncertain.",
-        "The guide could affect how many people visit and how long they stay.",
-        "No survey yet. There is too little information to compare the routes."
+        "Consult survey findings about where rockfall could occur.",
+        "Distinguish uncertain boundaries from areas still awaiting survey.",
+        "Compare the path with potentially affected ground to flag sections for review.",
+        "Consider how many visitors the guide may draw and where they might linger.",
+        "Specialists weigh likelihood, exposure and potential harm before access decisions."
       ],
       "mapping": [
-        "Gray → A survey indicates possible rockfall. Part of the boundary remains uncertain.",
-        "White → No survey yet. There is too little information to compare the routes."
+        "Boundary uncertainty → The red path skirts an uncertain stretch of the gray area near the lookout.",
+        "Changing exposure → Dad wants to recreate a photo with his grandson. Other families might stop too.",
+        "Missing evidence → The blank area is unsurveyed, so the route is left out of the guide for now."
       ],
       "boundary": "A sketch cannot establish rockfall probability or certify a route. The site needs professional assessment.",
       "reflection": "If a group photo were planned there, what else would an assessor want to know?"
@@ -22371,20 +24001,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "坐下来以后还能看见谁？",
-      "diagramTitle": "图书馆门口的两把椅子",
+      "diagramTitle": "把人的动作和视线放进平面图",
       "diagramSteps": [
-        "相遇",
-        "落座",
-        "再试"
+        "确定活动",
+        "量动态空间",
+        "换到使用高度",
+        "移开遮挡",
+        "重试并行活动"
       ],
       "diagramStepNotes": [
-        "童车和书车同时到，桌子占了两车错开的地方。",
-        "眼睛低了，介绍牌挡住了来人。",
-        "挪开障碍，坐着的人看得见，书车也能经过。"
+        "入口要同时容得下等人、通行和送书。",
+        "考虑两辆车相遇、错开时实际占用的宽度。",
+        "从坐姿和孩子的眼睛高度查看来人的方向。",
+        "分别调整挡住通道的物件和挡住视线的物件。",
+        "让人坐着等，同时观察推车能否从旁边通过。"
       ],
       "mapping": [
-        "相遇 → 童车和书车同时到，桌子占了两车错开的地方。",
-        "再试 → 挪开障碍，坐着的人看得见，书车也能经过。"
+        "会车受阻 → 双人婴儿车遇上书车，还得请大爷起身挪桌。",
+        "视线受阻 → 大爷听得出笑声，坐下却只看得见介绍牌上的书封。",
+        "现场复查 → 男孩坐着朝车站挥手，送书的人也不用再请人站起来。"
       ],
       "boundary": "这几位使用者只试了部分情况。真实设计还要听不同人群的意见，核对适用的通行和使用要求。",
       "reflection": "如果加一台还书机，谁来试、怎样试才能知道投书口是否好用？"
@@ -22425,20 +24060,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who can you see from a chair?",
-      "diagramTitle": "Two seats outside the library",
+      "diagramTitle": "Putting movement and sightlines on the plan",
       "diagramSteps": [
-        "Meet",
-        "Sit",
-        "Try again"
+        "Name the activities",
+        "Allow for movement",
+        "Change eye level",
+        "Remove obstructions",
+        "Retest shared use"
       ],
       "diagramStepNotes": [
-        "The table takes up space the stroller and book cart need to pass each other.",
-        "At a lower eye level, a sign blocks the view of arrivals.",
-        "With the obstructions moved, people can see from a seat and the cart can pass."
+        "The entrance serves people waiting, passing through and delivering books.",
+        "Consider the width two carts actually need to pass each other.",
+        "Check views toward arriving visitors from a seat and from a child’s height.",
+        "Move objects blocking travel and those blocking sightlines as separate problems.",
+        "Watch whether a cart can pass while someone stays seated."
       ],
       "mapping": [
-        "Meet → The table takes up space the stroller and book cart need to pass each other.",
-        "Try again → With the obstructions moved, people can see from a seat and the cart can pass."
+        "Passing space → A double stroller meets the book cart. The seated man has to get up so the table can move.",
+        "Blocked view → He recognizes a laugh but sees only a book cover on the sign from his seat.",
+        "Follow-up → A seated boy waves toward the bus stop and the delivery worker can pass without asking anyone to stand."
       ],
       "boundary": "These visitors tested a few situations. A real design needs input from more users and checks against applicable access requirements.",
       "reflection": "Who could test the slot on a new book return, and what would you ask them to try?"
@@ -22510,20 +24150,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "洗衣店开在哪一头，谁的日子会变？",
-      "diagramTitle": "被罩出门一趟",
+      "diagramTitle": "把日常服务放进居住街区",
       "diagramSteps": [
-        "原先",
-        "选铺",
-        "开张"
+        "追踪出行",
+        "核实需求",
+        "匹配铺面",
+        "协调相邻用途",
+        "重看实际路线"
       ],
       "diagramStepNotes": [
-        "洗大件要坐公交车，回来再买菜。",
-        "街边可进货，院里能进人，店主还要考虑排水、振动和晚上的声音。",
-        "沿着同一段小路，洗衣、取件和买菜都办好了。"
+        "从住户常走的路线找出需要另跑一趟的事。",
+        "对照多户的频率和时间，看什么服务值得引入。",
+        "同时检查步行入口、设备运输和基础设施。",
+        "安排减振和营业时间，减少对住宅的干扰。",
+        "开店后看哪些事真能顺路办完。"
       ],
       "mapping": [
-        "原先 → 洗大件要坐公交车，回来再买菜。",
-        "开张 → 沿着同一段小路，洗衣、取件和买菜都办好了。"
+        "需求差别 → 快递下班能顺路拿，大被罩却得每月两次坐车进城洗。",
+        "选址权衡 → 临街铺面能从街边送货，院里也有门，排水和减振另要花钱。",
+        "行程合并 → 等被罩洗好时，妈妈已取完快递、买好青菜。"
       ],
       "boundary": "要看不同住户的需要、价格、营业时间和店铺能否经营下去。一个家庭的经历不能代表整个街区的交通变化。",
       "reflection": "若洗衣店在大家下班前关门，谁还需要另跑一趟？"
@@ -22560,20 +24205,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who cares which end of the courtyard gets the laundry?",
-      "diagramTitle": "A trip with a duvet cover",
+      "diagramTitle": "Fitting everyday services into a residential block",
       "diagramSteps": [
-        "Before",
-        "Choose a shop",
-        "Opening day"
+        "Trace trips",
+        "Check demand",
+        "Match the premises",
+        "Coordinate neighbors",
+        "Revisit actual trips"
       ],
       "diagramStepNotes": [
-        "A bus ride for bulky washing, then a stop for vegetables.",
-        "Street deliveries and courtyard access help. Drains, vibration and evening noise also matter.",
-        "One path serves laundry, parcels and groceries."
+        "Follow residents’ usual routes to see what requires an extra journey.",
+        "Compare how often and when different households need the service.",
+        "Consider pedestrian access, equipment deliveries and utilities together.",
+        "Plan vibration control and opening hours around the homes nearby.",
+        "See which errands people can now combine."
       ],
       "mapping": [
-        "Before → A bus ride for bulky washing, then a stop for vegetables.",
-        "Opening day → One path serves laundry, parcels and groceries."
+        "Different needs → Parcel pickup fits the trip home. Washing a bulky duvet cover takes two bus trips into town each month.",
+        "Location trade-off → The street shop has delivery access and a courtyard door. Drainage and vibration control cost extra.",
+        "Combined errands → Mom collects a parcel and buys greens while the cover washes."
       ],
       "boundary": "Different households have different needs. Prices, opening hours and a viable business all matter. One family cannot tell us how traffic changed across the neighborhood.",
       "reflection": "If the laundry closed before work let out, who might need another trip?"
@@ -22636,20 +24286,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "老印刷厂能留下多少熟悉的东西？",
-      "diagramTitle": "桌子和面盆",
+      "diagramTitle": "旧厂房怎样适应新课堂",
       "diagramSteps": [
-        "留用",
-        "另配",
-        "试走"
+        "盘点现有条件",
+        "逐项匹配用途",
+        "模拟使用",
+        "核实改动范围",
+        "按新用途复核"
       ],
       "diagramStepNotes": [
-        "高窗带来光线，修好的旧桌能用来剪纸。",
-        "烘焙课有新的操作台，还需要水槽和储藏空间。",
-        "取面粉和洗面盆的人相碰，调整隔墙和水槽位置后各有路走。"
+        "记录采光、空间和可修复的物件。",
+        "对照不同课程需要的桌面、用水和储物条件。",
+        "按图走一遍上课时的路线，找出互相阻碍的动作。",
+        "由专业人员检查哪些构件能动，再调整布局。",
+        "检查改造结果，重新试走原来相撞的两条路。"
       ],
       "mapping": [
-        "留用 → 高窗带来光线，修好的旧桌能用来剪纸。",
-        "试走 → 取面粉和洗面盆的人相碰，调整隔墙和水槽位置后各有路走。"
+        "可保留的部分 → 高窗照亮房间，修过的旧长桌留给剪纸课。",
+        "新的要求 → 带墨印的桌子留在前面，揉面另用后面的新台子。",
+        "动线冲突 → 端盆撞上取面粉的人，挪过水槽才让两条路分开。"
       ],
       "boundary": "哪些构件可用、哪里能改，需要专业核查。一次走得通不能证明改造总会更省钱或环境影响更低。",
       "reflection": "若要把空教室改成排练厅，哪些条件可以沿用，哪些要重新检查？"
@@ -22689,20 +24344,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How much of the old print shop can stay?",
-      "diagramTitle": "Tables and mixing bowls",
+      "diagramTitle": "Adapting a print shop for classes",
       "diagramSteps": [
-        "Keep",
-        "Add",
-        "Rehearse"
+        "Inventory the building",
+        "Match each use",
+        "Rehearse the work",
+        "Check alterations",
+        "Review the new use"
       ],
       "diagramStepNotes": [
-        "High windows bring in light. Repaired tables serve the paper-cutting class.",
-        "Baking needs new worktops, a sink and storage.",
-        "The paths to flour and sink cross. Moving a partition and relocating the sink separate them."
+        "Note daylight, space and items that could be repaired.",
+        "Compare work surfaces, water and storage needs for different classes.",
+        "Walk through a lesson on the marked plan to find conflicting movements.",
+        "Ask specialists what can move before adjusting the layout.",
+        "Check the finished changes and repeat the routes that previously crossed."
       ],
       "mapping": [
-        "Keep → High windows bring in light. Repaired tables serve the paper-cutting class.",
-        "Rehearse → The paths to flour and sink cross. Moving a partition and relocating the sink separate them."
+        "Existing assets → High windows light the room. Restored tables serve the paper-cutting class.",
+        "New requirements → The ink-stained table stays in front. Dough gets a new worktop in back.",
+        "Crossing paths → A bowl carrier meets someone fetching flour. Moving the sink separates their routes."
       ],
       "boundary": "A professional team must check what can stay or move. A successful rehearsal cannot establish total cost or environmental savings.",
       "reflection": "If an empty classroom became a rehearsal room, what could stay and what would need checking?"
@@ -22772,21 +24432,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "荷载路径是力借着部件之间的接触或连接传下去的路线。黄点下方的梁原先碰不到粗柱，托片接上后，粗柱也能帮忙承重。"
     ],
     "moduleZh": {
-      "intro": "弟弟的手指经过了哪些地方？",
-      "diagramTitle": "三枚硬币的一条传力路线",
+      "intro": "同一根粗柱子，为什么加了托片才帮得上忙？",
+      "diagramTitle": "从桥面到桌面的荷载路径",
       "diagramSteps": [
-        "桥面到梁",
-        "梁到托片",
-        "托片到粗柱"
+        "找到受力点",
+        "追到梁上",
+        "查找断点",
+        "接通支承",
+        "反复对照"
       ],
       "diagramStepNotes": [
-        "三枚硬币压在黄点上，下面有根梁。",
-        "原先隔着缝，薄纸能穿过去。托片填上这段空隙。",
-        "一部分力能经过粗柱传到桥座和桌面。"
+        "以硬币压住的桥面位置为起点。",
+        "桥面把压力传给下方相连的梁。",
+        "柱顶若仍有间隙，这里就接不到梁传下的压力。",
+        "托片填上空隙，一部分力能沿柱子传到桥座和桌面。",
+        "固定载荷和位置，比较放回和抽掉托片时的表现。"
       ],
       "mapping": [
-        "桥面到梁 → 三枚硬币压在黄点上，下面有根梁。",
-        "托片到粗柱 → 一部分力能经过粗柱传到桥座和桌面。"
+        "受力现象 → 黄点放到第三枚硬币，桥角就往下低。",
+        "缺少接触 → 薄纸从粗柱顶穿过，弟弟在另一头抽了出来。",
+        "路径变化 → 加托片硬币停稳，抽掉又滚下，装回再次停稳。"
       ],
       "boundary": "模型里还有别的支承。单看硬币能否停住，算不出每根柱子承担多少力。",
       "reflection": "若另一根柱子也和梁接触，怎么知道各自承担了多少力？"
@@ -22822,21 +24487,26 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "A load path is a route along which force travels through contacts or connections. The beam missed the big post until the bracket bridged the gap. Then that post could share the load."
     ],
     "module": {
-      "intro": "What did the boy trace with his finger?",
-      "diagramTitle": "One route for the weight of three coins",
+      "intro": "Why does the same thick post need a bracket before it can share the load?",
+      "diagramTitle": "Tracing a load from deck to tabletop",
       "diagramSteps": [
-        "Deck to beam",
-        "Beam to bracket",
-        "Bracket to post"
+        "Locate the load",
+        "Follow the beam",
+        "Look for a gap",
+        "Complete the support",
+        "Repeat the comparison"
       ],
       "diagramStepNotes": [
-        "The coins press on the dot over a beam.",
-        "Paper once slid through the gap. The bracket fills it.",
-        "Some force can now reach the base and table through the big post."
+        "Start where the coins press on the deck.",
+        "The deck transfers force into the connected beam beneath it.",
+        "While a gap remains, the post cannot receive compression from the beam there.",
+        "A bracket fills the gap so some force can pass down the post to the base and table.",
+        "Keep the coins and position fixed while removing and replacing the bracket."
       ],
       "mapping": [
-        "Deck to beam → The coins press on the dot over a beam.",
-        "Bracket to post → Some force can now reach the base and table through the big post."
+        "Visible response → The bridge corner dips when the third coin lands on the yellow dot.",
+        "Missing contact → A sheet of paper slides above the thick post into the brother’s hand.",
+        "Changed path → The coins stay with the bracket, roll off without it and stay again when it returns."
       ],
       "boundary": "Other supports also carry weight. Whether the coins stay put cannot tell us each post’s share.",
       "reflection": "If a second post touches the beam, how could you find out how much each carries?"
@@ -22900,20 +24570,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "两个月亮才压出褶，一个月亮怎么挂不上？",
-      "diagramTitle": "同一个挂点，两次试验",
+      "diagramTitle": "同一个月亮，两种失效比值",
       "diagramSteps": [
-        "月亮",
-        "折痕",
-        "滑动"
+        "确定工作荷载",
+        "区分失效方式",
+        "记录首次迹象",
+        "计算各自比值",
+        "回到实际组合"
       ],
       "diagramStepNotes": [
-        "相当于六枚垫圈重。",
-        "备用支臂固定在试验架上，十二枚时出现折痕，比值约为2。",
-        "舞台夹子处第五枚就滑，比值约为0.83，没到一个月亮的重量。"
+        "用同一挂点的等重垫圈代表纸月亮。",
+        "支臂出现折痕与夹子发生滑动是两种不同的限制。",
+        "逐枚加重，分别观察折痕和相对位移。",
+        "用首次观察到失效时的重量除以工作重量。",
+        "核对试验支承和实际夹法，检查哪种失效先限制使用。"
       ],
       "mapping": [
-        "月亮 → 相当于六枚垫圈重。",
-        "滑动 → 舞台夹子处第五枚就滑，比值约为0.83，没到一个月亮的重量。"
+        "比较基准 → 纸月亮相当于六枚垫圈。",
+        "支臂折痕 → 试验架上的备用支臂到十二枚才起褶，比值约2。",
+        "夹子滑动 → 舞台上第五枚就让红点离开夹口，比值约0.83，月亮留在地板上。"
       ],
       "boundary": "逐枚添加只能给出近似比值。实际工程需要对各种失效和使用条件作专业核查。",
       "reflection": "把支臂改得更难折，能否据此断定夹子不会滑？"
@@ -22955,20 +24630,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why couldn’t the arm hold one moon if it took two to crease it?",
-      "diagramTitle": "One mark, two tests",
+      "diagramTitle": "One moon, two failure ratios",
       "diagramSteps": [
-        "Moon",
-        "Crease",
-        "Slip"
+        "Set the working load",
+        "Distinguish failures",
+        "Record first signs",
+        "Calculate each ratio",
+        "Return to the assembly"
       ],
       "diagramStepNotes": [
-        "The weight of six washers.",
-        "The spare arm in a rigid stand first creased at twelve. The ratio is about 2.",
-        "The stage clip slipped at five. The ratio is about 0.83, below the load of one moon."
+        "Represent the paper moon by an equal weight of washers at the same point.",
+        "A crease in the arm and slippage at the clip impose different limits.",
+        "Add one washer at a time and watch for creasing or relative movement.",
+        "Divide the load at first observed failure by the working load.",
+        "Compare the test support with the actual mounting and identify which limit comes first."
       ],
       "mapping": [
-        "Moon → The weight of six washers.",
-        "Slip → The stage clip slipped at five. The ratio is about 0.83, below the load of one moon."
+        "Reference load → The moon weighs as much as six washers.",
+        "Arm creasing → The spare arm on the stand first creases at twelve washers, a ratio of about 2.",
+        "Clip slippage → At five washers the red dot moves away from the stage clip. The ratio is about 0.83 and the moon stays on the floor."
       ],
       "boundary": "Adding whole washers gives approximate ratios. Actual engineering requires qualified assessment of conditions and possible failures.",
       "reflection": "Would a stiffer arm tell us whether the clip would slip?"
@@ -23039,20 +24719,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "门灯今年能不能挂，和步道六年花多少，为什么要分开问？",
-      "diagramTitle": "把卡翻过来",
+      "diagramTitle": "六年步道的两本账",
       "diagramSteps": [
-        "先付三十",
-        "先付四十二",
-        "再看灯"
+        "统一比较期限",
+        "看初期预算",
+        "累计后续费用",
+        "合计全期成本",
+        "分开衡量取舍"
       ],
       "diagramStepNotes": [
-        "再付六个五，步道共用六十枚。开局还剩十二枚。",
-        "再付六个二，共五十四枚。开局的筹码全部用完。",
-        "早挂灯有自己的好处，不能只靠步道的总数来决定。"
+        "两条步道都要提供六年相同服务。",
+        "先查建造费能否付清，今天还能留下多少。",
+        "把每年维持开放所需的养护费累加。",
+        "合并建设和养护，期末按游戏设定不留残值。",
+        "比较六年总支出，再考虑现在放弃的其他用途。"
       ],
       "mapping": [
-        "先付三十 → 再付六个五，步道共用六十枚。开局还剩十二枚。",
-        "再看灯 → 早挂灯有自己的好处，不能只靠步道的总数来决定。"
+        "眼下选择 → 起手42枚，选30枚的路，余下12枚正好够挂灯。",
+        "养护差距 → 每年付5枚或2枚，六年养护费相差18枚。",
+        "全期差距 → 合计60枚和54枚，妹妹选后者，门顶的钩先留下。"
       ],
       "boundary": "游戏让各年筹码等值，六年末两条路都无剩余价值。实际比较还要考虑费用时间、未来变化和服务差异。",
       "reflection": "若只比较前三年的步道支出，两张卡谁花得少？"
@@ -23094,20 +24779,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why ask about this year’s lamp and six years of path costs separately?",
-      "diagramTitle": "Turn the cards over",
+      "diagramTitle": "Two views of a six-year path budget",
       "diagramSteps": [
-        "Thirty now",
-        "Forty-two now",
-        "Check the lamp"
+        "Match the horizon",
+        "Check today’s budget",
+        "Add future costs",
+        "Total the costs",
+        "Weigh the choice"
       ],
       "diagramStepNotes": [
-        "Six payments of five bring the path to sixty. Twelve remain at the start.",
-        "Six payments of two bring it to fifty-four. Nothing remains at the start.",
-        "The value of earlier lighting is separate from the path totals."
+        "Both paths must deliver the same service for six years.",
+        "See whether construction is affordable and how much remains.",
+        "Total the yearly maintenance needed to keep each path open.",
+        "Combine construction and upkeep. The game assigns no residual value at the end.",
+        "Consider total spending alongside other uses of the money today."
       ],
       "mapping": [
-        "Thirty now → Six payments of five bring the path to sixty. Twelve remain at the start.",
-        "Check the lamp → The value of earlier lighting is separate from the path totals."
+        "Immediate choice → Of 42 tokens, a 30-token path leaves exactly 12 for a lamp.",
+        "Upkeep gap → Five versus two each year means an 18-token difference in six years of upkeep.",
+        "Full-period gap → The totals are 60 and 54. The younger sister chooses the latter and keeps the hook for later."
       ],
       "boundary": "Tokens keep their value in this game. Neither path retains value after year six. Real comparisons consider timing, uncertainty and service differences.",
       "reflection": "Which path costs less through the end of year three?"
@@ -23177,20 +24867,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "菜筐回来了，筐里带走的东西呢？",
-      "diagramTitle": "园门内外的三条线",
+      "diagramTitle": "菜园养分的去路与来路",
       "diagramSteps": [
-        "往外",
-        "园内",
-        "往里"
+        "画出范围",
+        "追踪吸收",
+        "标出外流",
+        "追踪园内归还",
+        "另记外来补充"
       ],
       "diagramStepNotes": [
-        "豆子和豆藤运走，也带走其中的养分。",
-        "老根和落叶留在园里慢慢分解。",
-        "堆肥从外面送来，是另一路补充。"
+        "把菜园边界和观察的那段时间标在图上。",
+        "根吸收的养分进入豆苗各部分。",
+        "收走的豆子和运走的豆藤把部分养分带出菜园。",
+        "留下的老根和落叶分解，一些养分又能供根吸收。",
+        "从外面运进的有机物给园里增加另一条来源。"
       ],
       "mapping": [
-        "往外 → 豆子和豆藤运走，也带走其中的养分。",
-        "往里 → 堆肥从外面送来，是另一路补充。"
+        "空筐证据 → 厨房送回筐时，豆子已经不在里面。",
+        "分解迹象 → 去年的叶子只剩细筋，旧豆根一碰就碎。",
+        "跨界输入 → 弟弟还记得冬天从园外送来的那一车堆肥。"
       ],
       "boundary": "箭头只表示可能的去向，无法说明具体有多少养分、怎样变化、多久能被吸收。",
       "reflection": "树叶若全部扫走，原来哪一段路会少一部分养分？"
@@ -23231,20 +24926,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "The basket came back. What about its contents?",
-      "diagramTitle": "Three lines at the gate",
+      "diagramTitle": "Where garden nutrients go and how they return",
       "diagramSteps": [
-        "Out",
-        "Within",
-        "In"
+        "Draw the boundary",
+        "Follow uptake",
+        "Mark exports",
+        "Follow local returns",
+        "Record outside inputs"
       ],
       "diagramStepNotes": [
-        "Harvested beans and removed vines carry nutrients away.",
-        "Old roots and leaves break down in the garden.",
-        "Compost brought through the gate is a separate input."
+        "Mark the garden limits and the period being tracked.",
+        "Nutrients absorbed by roots become part of the bean plants.",
+        "Harvested beans and vines carried away take some nutrients out of the garden.",
+        "Old roots and leaves decompose, making some nutrients available for uptake again.",
+        "Organic material brought in provides another source of nutrients."
       ],
       "mapping": [
-        "Out → Harvested beans and removed vines carry nutrients away.",
-        "In → Compost brought through the gate is a separate input."
+        "Empty basket → The kitchen sends the basket back without the beans.",
+        "Signs of decay → Veins remain in last year’s leaf. Old bean roots crumble at a touch.",
+        "External input → The younger brother remembers a winter load of compost arriving from outside."
       ],
       "boundary": "Arrows alone cannot tell us quantities, changes of form or how soon roots can use the nutrients.",
       "reflection": "If all the leaves were swept away, which route would lose some nutrients?"
@@ -23315,20 +25015,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "为什么大洞留下，小缺口倒让人蹲了半天？",
-      "diagramTitle": "三排豆子，两天照片",
+      "diagramTitle": "从新叶缺口到下一次复查",
       "diagramSteps": [
-        "对照",
-        "局部处理",
-        "复看"
+        "记录基线",
+        "辨别新损伤",
+        "判断范围",
+        "选择相称措施",
+        "复查调整"
       ],
       "diagramStepNotes": [
-        "大洞昨天就有，木箱旁两片嫩叶新添了缺口。",
-        "新缺口附近发现毛毛虫，义工移走看见的几条，孩子绕开几株。",
-        "隔天没看到新损伤，仍要继续留意。"
+        "留下能认出同一片叶子的照片，注明时间和位置。",
+        "对照旧照查看新增的缺口和可能的原因。",
+        "检查邻近植株，约定哪些新变化值得扩大行动。",
+        "先针对有变化的局部安排处理，保留其余活动。",
+        "重复观察，按是否出现新损伤决定下一步。"
       ],
       "mapping": [
-        "对照 → 大洞昨天就有，木箱旁两片嫩叶新添了缺口。",
-        "复看 → 隔天没看到新损伤，仍要继续留意。"
+        "时间证据 → 手指能穿过的大洞，昨天就已经那么大。",
+        "局部线索 → 木箱边两片嫩叶新添缺口，翻过来都看见青虫。",
+        "行动条件 → 若隔排也添新缺口就腾出那排，次日比照未见新增。"
       ],
       "boundary": "叶洞可能有多种成因。短期没变化不能证明哪项措施单独起了作用。不同场所的行动条件也不同。",
       "reflection": "若明天另一排多出新缺口，还没发现虫，你会先比较哪些记录？"
@@ -23363,20 +25068,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why leave a big hole alone and look closely at two small bites?",
-      "diagramTitle": "Three rows, two days of photos",
+      "diagramTitle": "From new leaf damage to follow-up",
       "diagramSteps": [
-        "Compare",
-        "Act locally",
-        "Check again"
+        "Set a baseline",
+        "Find new damage",
+        "Assess the extent",
+        "Match the response",
+        "Recheck and adjust"
       ],
       "diagramStepNotes": [
-        "The big hole was old. Two leaves by the box had new damage.",
-        "Caterpillars were nearby. A volunteer moved those she found. The children walked around a few plants.",
-        "No spread was visible the next day. Continue watching."
+        "Photograph recognizable leaves and record when and where they were seen.",
+        "Compare with earlier images and look for possible causes.",
+        "Inspect neighboring plants and agree on changes that would justify wider action.",
+        "Focus attention on the affected patch while keeping other activities going.",
+        "Look again for fresh damage before deciding what to do next."
       ],
       "mapping": [
-        "Compare → The big hole was old. Two leaves by the box had new damage.",
-        "Check again → No spread was visible the next day. Continue watching."
+        "Timing evidence → The hole big enough for a finger was already that large yesterday.",
+        "Local clues → Two young leaves by the box have fresh bites and caterpillars underneath.",
+        "Decision rule → Fresh damage in the next row would mean clearing it for inspection. The next day shows none."
       ],
       "boundary": "Holes have several possible causes. A brief pause in damage cannot isolate which action helped. Criteria differ across settings.",
       "reflection": "If another row had new bites tomorrow but no visible insects, what records would you compare first?"
@@ -23441,22 +25151,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "少一篮的品种，怎么赢得了下一排地？",
-      "diagramTitle": "从篮子到小碟",
+      "diagramTitle": "产量和口味怎样一起选",
       "diagramSteps": [
-        "数收成",
-        "尝味道",
-        "再试"
+        "说清用途",
+        "用同一把尺量产量",
+        "单独比较口味",
+        "按用途取舍",
+        "留下复试机会"
       ],
       "diagramStepNotes": [
-        "同一周，两排分别有四篮和五篮能进厨房。",
-        "藏起品种名，十一人里有八人选了收成四篮的那种。",
-        "冷盘优先选它。两个品种都留盆试种，再比收成和风味。"
+        "先定要做什么、需要多少。",
+        "比较相同长度的种植行在同一周收下的可用果实。",
+        "用成熟度相近的果实，遮住品种名再尝。",
+        "先看哪些品种能满足用量，再比较其他重视的性状。",
+        "保留两种材料，下一季再比表现。"
       ],
       "mapping": [
-        "数收成 → 同一周，两排分别有四篮和五篮能进厨房。",
-        "再试 → 冷盘优先选它。两个品种都留盆试种，再比收成和风味。"
+        "数量门槛 → 凉拌只需三篮，四篮和五篮都够。",
+        "盲尝偏好 → 十一票中八票给了二号，揭晓后才知道它来自四篮那排。",
+        "复种比较 → 围栏边四个花盆，每种各分两个，明年再尝再数。"
       ],
-      "boundary": "只尝过两个果子，收成也只来自两排。环境会影响两项表现，不能据此认定好吃的总是结得少。",
+      "boundary": "这回只试了两排苗，每排只尝一个果子。环境也会影响收成和味道。要判断性状能否传给后代，还得看后代的表现。",
       "reflection": "如果冷盘必须有五篮，你会怎样重看这次选择？"
     },
     "referencesZh": [
@@ -23496,22 +25211,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "How did the smaller harvest win a whole row?",
-      "diagramTitle": "From baskets to plates",
+      "diagramTitle": "Choosing for both yield and flavor",
       "diagramSteps": [
-        "Count",
-        "Taste",
-        "Retest"
+        "Define the use",
+        "Match yield measures",
+        "Test taste separately",
+        "Weight the traits",
+        "Keep a follow-up trial"
       ],
       "diagramStepNotes": [
-        "Four baskets and five fit for the kitchen in the same week.",
-        "With variety names hidden, eight of eleven tasters chose the four-basket variety.",
-        "It gets the salad row. Both varieties also get pots for another comparison of yield and flavor."
+        "Specify the dish and how much it needs.",
+        "Compare usable fruit from equal row lengths over the same harvest week.",
+        "Choose similarly ripe fruit and hide variety names during tasting.",
+        "First check which varieties meet the quantity requirement, then weigh other valued traits.",
+        "Retain both varieties to compare performance another season."
       ],
       "mapping": [
-        "Count → Four baskets and five fit for the kitchen in the same week.",
-        "Retest → It gets the salad row. Both varieties also get pots for another comparison of yield and flavor."
+        "Quantity threshold → The salad needs three baskets. Both four and five are enough.",
+        "Blind preference → Eight of eleven choose number two before learning it comes from the four-basket row.",
+        "Follow-up planting → Four pots along the fence give each variety two places for another harvest and tasting."
       ],
-      "boundary": "Two fruits and two rows offer limited evidence. Growing conditions affect both traits. Better taste needn’t mean a smaller crop.",
+      "boundary": "This trial covers two rows and one tasted fruit from each. Growing conditions affect both yield and flavor. Inheritance would require evidence from later generations.",
       "reflection": "If the salad required five baskets, how would you reconsider the choice?"
     },
     "references": [
@@ -23580,20 +25300,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "最高的叶子和小绿点，哪一个长在红玉枝上？",
-      "diagramTitle": "一盆树，两处新绿",
+      "diagramTitle": "一根新梢从嫁接口哪边长出",
       "diagramSteps": [
-        "认接口",
-        "跟着叶子",
-        "再看枝梢"
+        "找到接口",
+        "区分两段",
+        "沿新梢追踪",
+        "核对起点",
+        "记录后续"
       ],
       "diagramStepNotes": [
-        "树干上的接缝标着两段相接的位置。",
-        "长梢从接口下方长出，属于砧木。",
-        "小芽在接口上方那段红玉接穗上。"
+        "在树干上辨认两段组织相接的位置。",
+        "下方带根的是砧木，上方接入的枝段是接穗。",
+        "从叶柄沿着枝条往回找到真正冒出的地方。",
+        "根据着生位置判断是哪一段发了芽。",
+        "把接口和新梢拍进同一张照片，留作以后比较。"
       ],
       "mapping": [
-        "认接口 → 树干上的接缝标着两段相接的位置。",
-        "再看枝梢 → 小芽在接口上方那段红玉接穗上。"
+        "高度错觉 → 最高的绿叶已过窗框横线，枝条却还要向下追。",
+        "砧木萌发 → 青条贴着树干跨过接缝，起点在缝下。",
+        "接穗萌芽 → 第十八张照片里爷爷圈出的，是红玉枝梢头一点绿。"
       ],
       "boundary": "接穗萌芽只是观察到的一步。单看一张照片无法确认嫁接能否长期成活，枝条高矮也不足以辨别品种。",
       "reflection": "如果长梢弯过接口上方才长出叶片，应该看叶子多高还是看哪里？"
@@ -23636,20 +25361,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Which bit of green belongs to the Jonathan twig?",
-      "diagramTitle": "Two spots of green in one pot",
+      "diagramTitle": "Where did the shoot begin on a grafted tree?",
       "diagramSteps": [
-        "Locate the join",
-        "Follow the leaf",
-        "Check the tip"
+        "Find the union",
+        "Identify the parts",
+        "Trace the shoot",
+        "Check the origin",
+        "Record changes"
       ],
       "diagramStepNotes": [
-        "The mark on the trunk shows where the parts meet.",
-        "The long shoot starts below the join, on the rootstock.",
-        "The tiny bud is on the Jonathan scion above the join."
+        "Locate the join between the two pieces of the tree.",
+        "The rooted part below is the rootstock. The attached twig above is the scion.",
+        "Follow the leaf stalk and shoot back to the point where it emerged.",
+        "Use that point to identify which part produced the growth.",
+        "Photograph the shoot and union together for comparison over time."
       ],
       "mapping": [
-        "Locate the join → The mark on the trunk shows where the parts meet.",
-        "Check the tip → The tiny bud is on the Jonathan scion above the join."
+        "Misleading height → The highest leaf clears the window bar, but its shoot runs much farther down.",
+        "Rootstock shoot → The shoot crosses the join and starts below it.",
+        "Scion growth → On photo eighteen Grandpa circles a speck of green at the tip of the Jonathan twig."
       ],
       "boundary": "One photograph of a bud cannot establish long-term graft success. Height alone cannot identify the variety.",
       "reflection": "If a long shoot arches over the join before putting out leaves, where would you look to identify it?"
@@ -23720,20 +25450,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "三步之内，哪些变化看得见？",
-      "diagramTitle": "两条红丝带",
+      "diagramTitle": "三步之内的两种微气候",
       "diagramSteps": [
-        "门口",
-        "玻璃窗前",
-        "对调小盆"
+        "选定小地点",
+        "同步观察",
+        "统一起点",
+        "交换位置",
+        "区分结论"
       ],
       "diagramStepNotes": [
-        "丝带动得多，台阶上的影子先到这里。",
-        "下午阳光停留得久，丝带动得少。",
-        "相似的花盆和土，同量浇水，先干的土面仍在窗边。"
+        "在同一片地方选出两个可能受风、受光不同的位置。",
+        "在相近时刻比较丝带、日照和阴影的变化。",
+        "用相似的花盆、土和植株，给同样多的水。",
+        "把两盆互换，再看哪边的土表先干。",
+        "若差别跟着位置走，就再追问哪些局部条件在起作用。"
       ],
       "mapping": [
-        "门口 → 丝带动得多，台阶上的影子先到这里。",
-        "对调小盆 → 相似的花盆和土，同量浇水，先干的土面仍在窗边。"
+        "风的线索 → 门口刘海挠鼻子，红丝带也动得多。",
+        "日照差异 → 门口台阶先落进影子，窗前到四点仍有阳光。",
+        "换位结果 → 调换花盆后各浇一杯，先干的土表又在玻璃窗边。"
       ],
       "boundary": "记录限于这几个下午。日照和风等同时有差别，还分不清每个因素的影响。",
       "reflection": "若冬天太阳照进门里，哪些观察值得重做？"
@@ -23774,20 +25509,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What changes in three steps?",
-      "diagramTitle": "Two red ribbons",
+      "diagramTitle": "Two microclimates three steps apart",
       "diagramSteps": [
-        "Door",
-        "Window",
-        "Swap pots"
+        "Pick nearby sites",
+        "Observe together",
+        "Match the pots",
+        "Swap locations",
+        "Separate conclusions"
       ],
       "diagramStepNotes": [
-        "The ribbon moves more. Shade reaches the steps here first.",
-        "Sunlight stays longer in the afternoon and the ribbon moves less.",
-        "With similar pots and soil and equal watering, the surface still dries first by the window."
+        "Choose spots that may differ in wind or exposure to sunlight.",
+        "Compare ribbon movement, sunlight and shade at matching times.",
+        "Use similar pots, soil and plants with equal amounts of water.",
+        "Exchange the pots and compare where the surface dries first.",
+        "If the effect follows the site, investigate which local conditions contribute."
       ],
       "mapping": [
-        "Door → The ribbon moves more. Shade reaches the steps here first.",
-        "Swap pots → With similar pots and soil and equal watering, the surface still dries first by the window."
+        "Air movement → Hair tickles a nose by the door, where the ribbon also moves more.",
+        "Sun exposure → The steps fall into shade first. Sunlight still reaches the window at four.",
+        "Swap result → After a swap and a cup of water each, the surface by the glass dries first again."
       ],
       "boundary": "The observations cover a few afternoons. Several conditions vary at once, so their individual effects remain uncertain.",
       "reflection": "If winter sun reaches inside the door, which observations would you repeat?"
@@ -23884,44 +25624,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "第一朵梨花，能记在星期几？",
-      "diagramTitle": "梨园本子上的三格",
+      "diagramTitle": "用观察记录给开花时间画一个范围",
       "diagramSteps": [
-        "星期二",
-        "星期三",
-        "星期四"
+        "固定观察对象",
+        "定好观察标准",
+        "连续记录",
+        "夹出时间范围",
+        "据实调整安排"
       ],
       "diagramStepNotes": [
-        "看过，只有花苞。",
-        "没有观察，不能填写没开花。",
-        "第一次见到张开并能看见花心的花，记下观察时间。"
+        "给不同品种的树挂牌，分别记下每棵树的变化。",
+        "区分花苞、花心已经露出的花和满树盛开。",
+        "写明哪天看了、看见什么，把缺看的日子留空。",
+        "比较上次只见花苞和首次见花的时间，给开花划出范围。",
+        "按各排当年的开花进度协调蜂箱到园时间。"
       ],
       "mapping": [
-        "星期二 → 看过，只有花苞。",
-        "星期四 → 第一次见到张开并能看见花心的花，记下观察时间。"
+        "年份差异 → 挂历上写四月十二，那年三月半个园子已白了。",
+        "记录空缺 → 星期二还都是花苞，星期三排练没去，星期四第一次见花。",
+        "实际应用 → 爷爷和养蜂人商量按早晚分两趟运蜂箱。"
       ],
       "boundary": "只能把开花时间缩到两次观察之间。一年的记录无法确定开花、霜冻和收成之间各有什么影响。",
-      "reflection": "若早开的树和晚开的树混在一栏，明年回头看时会少了什么？"
+      "reflection": "早开和晚开的梨树若都写成同一天，明年约蜂箱时会少哪条线索？"
     },
     "module": {
       "intro": "Which day belongs in the notebook?",
-      "diagramTitle": "Three entries in a pear orchard",
+      "diagramTitle": "Bracketing the date a flower opened",
       "diagramSteps": [
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
+        "Follow the same trees",
+        "Define the stages",
+        "Record each visit",
+        "Bound the event",
+        "Adjust the schedule"
       ],
       "diagramStepNotes": [
-        "Checked. Buds only.",
-        "No visit. That cannot count as no flowers.",
-        "First sighting of an open flower with the center visible. Record the observation."
+        "Tag trees of different varieties and keep a record for each.",
+        "Distinguish swollen buds, an open flower with its center visible and full bloom.",
+        "Note what was seen and leave unobserved days blank.",
+        "Use the last buds-only visit and the first sighting of a flower to bracket opening.",
+        "Coordinate hive deliveries with bloom across the rows this season."
       ],
       "mapping": [
-        "Tuesday → Checked. Buds only.",
-        "Thursday → First sighting of an open flower with the center visible. Record the observation."
+        "Yearly variation → The calendar says April 12. That year half the orchard is white in March.",
+        "Gap in observation → Only buds on Tuesday, rehearsal on Wednesday and a first sighting on Thursday.",
+        "Practical use → Granddad and the beekeeper arrange two deliveries for earlier and later bloom."
       ],
       "boundary": "The flower opened sometime between visits. A single season cannot establish the separate effects of bloom timing and frost on harvest.",
-      "reflection": "What would be lost if the early and late trees shared a single record?"
+      "reflection": "If early and late pear trees shared one bloom date in the notebook, what clue would be lost when scheduling next year’s hives?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-012-L113-1",
+        "citation": "Why phenology?",
+        "url": "https://www.usanpn.org/about/phenology",
+        "use": "物候研究怎样描述生物随季节发生的变化。"
+      },
+      {
+        "id": "batch-012-L113-2",
+        "citation": "Nature's Notebook documentation",
+        "url": "https://www.usanpn.org/node/223",
+        "use": "如何用约定的标准记录观察日期和物候阶段。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-012-L113-1",
+        "citation": "Why phenology?",
+        "url": "https://www.usanpn.org/about/phenology",
+        "use": "The seasonal events studied in phenology."
+      },
+      {
+        "id": "batch-012-L113-2",
+        "citation": "Nature's Notebook documentation",
+        "url": "https://www.usanpn.org/node/223",
+        "use": "Consistent definitions and dated observations of seasonal stages."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The driver jumped down from his truck. “Still getting snow around here?”\n\nI bent to pick a flake off his trouser leg. Thin and white, almost see-through. A pear petal.\n\nGranddad had marked the hive delivery on the calendar long ago. April twelfth. But we’d had a warm start to spring and half the orchard had been white in March. When the hives arrived the early rows had nearly finished flowering.\n\nA frost came through just as the tiny pears were forming. That fall we counted the extra empty fruit boxes in the shed. I asked how many we could blame on the frost. “No way to tell,” Granddad said, stacking the boxes. After a while he asked, “How about we leave April twelfth blank next year?”\n\nI kept the calendar and bought a notebook.\n\nNext spring I’d head to the orchard after school. I tagged one tree of each kind of pear. Swollen buds got a note. First flower open wide enough to see the center, another note. Full bloom, one more.\n\nOn Tuesday the first tree had nothing but buds. Wednesday I had rehearsal and got home late. Thursday there was one open flower on the branch by the tag.\n\n“Opened Wednesday?” Granddad asked. I shook my head. How could I tell when I hadn’t looked? Under Thursday I wrote “First one I’ve seen.” I left Wednesday blank.\n\nThis time Granddad and the beekeeper planned two deliveries to suit the early and late rows. At night we listened for frost in the forecast.\n\nBeside the new calendar I pinned up April from the old one. Above the date I added a line in pencil.\n\n“The day it snowed pear petals.”\n\nJust below it, April twelfth in Granddad’s handwriting. I could still read every letter.",
     "storyBodyZh": "那天，司机从卡车上跳下来，问我：“你们这儿还下雪啊？”\n\n我弯腰从他裤腿上拈下一片。薄薄的，白得透亮。梨花瓣。\n\n爷爷早把运蜂箱的日子写在挂历上，四月十二。可这一年开春暖得早，三月里，半个园子已经白了。蜂箱到了，早开那几排的梨花都快落完了。\n\n枝头刚结出小小的梨，又来了一场霜。等到秋天，我跟爷爷在仓库里数多出来的空果箱，我问爷爷有几箱怪那场霜。他把空箱摞起来：“这可分不出来。”过了一会儿，他问我：“明年的四月十二，先空着好不好？”\n\n我把那张旧挂历留了下来，另外买了个小本子。\n\n第二年春天，我放了学就往梨园跑。几种梨树，各挑一棵挂了牌。花苞鼓起来了，记一笔。第一朵花张开，能看见花心，也记一笔。开满树，再记一笔。\n\n头一棵，星期二去看，还都是花苞。星期三排练，回家晚了。星期四，挨着挂牌的那根枝条上，开了一朵。\n\n“星期三开的？”爷爷问。我摇摇头。星期三没看，哪说得准。我在星期四那栏写下“头一次看见”，星期三那格空着。\n\n这回，爷爷跟养蜂人商量好了，照着几排梨树开花的早晚，蜂箱分两趟来。夜里我俩还一块儿听霜冻预报。\n\n新挂历贴上墙，我又在旁边钉上旧历的四月那页。我在那行日子上头用铅笔添了几个小字。\n\n“那天下的是梨花雪。”\n\n底下，爷爷写的“四月十二”，还看得清清楚楚。",
@@ -23959,20 +25737,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "九张长凳卡，为什么先收起一张？",
-      "diagramTitle": "活树里的木材体积",
+      "diagramTitle": "活木材存量怎样随采伐改变",
       "diagramSteps": [
-        "开局",
-        "今年",
-        "取用"
+        "定下核算对象",
+        "估计生长量",
+        "扣除自然损失",
+        "试算采伐量",
+        "复查下一期"
       ],
       "diagramStepNotes": [
-        "活树的木材相当于一百块。",
-        "预计生长十二块，扣掉自然死亡的四块，净增八块。",
-        "取九块剩九十九，取八块才回到一百。"
+        "用相同体积单位记录期初活树中的木材。",
+        "估算这段时间活树能增加多少木材。",
+        "从生长量中减去因树木死亡退出活木存量的部分。",
+        "期初存量加净增量，再减去本期取走的部分。",
+        "重新调查幼树补充和老树生长，再估计未来供给。"
       ],
       "mapping": [
-        "开局 → 活树的木材相当于一百块。",
-        "取用 → 取九块剩九十九，取八块才回到一百。"
+        "净增长 → 预计长12块，自然死亡扣掉4块，净增8块。",
+        "存量变化 → 原有100块，做九张凳子剩99块，做八张能留100块。",
+        "未来不确定 → 下一页树苗底下全是问号，红帽子那张卡先装进袋里。"
       ],
       "boundary": "一期持平还不能保证长期供给和生态状况。以后生长量、年龄结构和幼树能否接替都要再看。",
       "reflection": "若下一期只新长十块，仍因自然死亡少四块，再取八块会怎样？"
@@ -24008,20 +25791,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Why put one of nine bench cards away?",
-      "diagramTitle": "Volume in living trees",
+      "diagramTitle": "How harvest changes the stock of living wood",
       "diagramSteps": [
-        "Start",
-        "This year",
-        "Take"
+        "Define the stock",
+        "Estimate growth",
+        "Subtract natural loss",
+        "Try a harvest level",
+        "Review the next period"
       ],
       "diagramStepNotes": [
-        "The living trees contain a hundred blocks’ worth of wood.",
-        "Twelve blocks of expected growth less four lost to natural mortality gives eight net.",
-        "Taking nine leaves ninety-nine. Taking eight returns the total to a hundred."
+        "Use one volume unit for the wood in living trees at the start.",
+        "Estimate the wood added by growth during the period.",
+        "Deduct wood leaving the live stock when trees die.",
+        "Add net growth to opening stock and subtract the harvest.",
+        "Survey how young trees establish and older trees grow before forecasting supply again."
       ],
       "mapping": [
-        "Start → The living trees contain a hundred blocks’ worth of wood.",
-        "Take → Taking nine leaves ninety-nine. Taking eight returns the total to a hundred."
+        "Net growth → Twelve blocks of growth less four lost to mortality gives eight.",
+        "Stock change → Starting at 100, nine benches leave 99 blocks. Eight leave 100.",
+        "Future uncertainty → Question marks sit under the seedlings. The card with the red hat waits in a sleeve."
       ],
       "boundary": "A steady volume for one period guarantees neither future supply nor ecological condition. Future growth, age structure and the next generation of trees matter.",
       "reflection": "If next period brings ten blocks of growth and four of natural loss, what happens if the park takes eight?"
@@ -24085,20 +25873,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "同一根木桩旁，十年间多了哪些邻居？",
-      "diagramTitle": "春末的照片",
+      "diagramTitle": "固定视角怎样看见群落变化",
       "diagramSteps": [
-        "早期",
-        "后来",
-        "现在"
+        "建立参照",
+        "辨认早期群落",
+        "追踪新成员",
+        "观察环境变化",
+        "重画分布"
       ],
       "diagramStepNotes": [
-        "木桩旁有一大片矮草。",
-        "记录里出现灌木和小树，有的能年年认出来，有的后来难找。",
-        "枝叶遮住更多地面，明亮的地方还能看到小片草地。"
+        "选同一地点、视角和季节，减少照片之间无关的差异。",
+        "记录原有植物和地面覆盖情况。",
+        "逐年对照照片与记录，看哪些植物出现、留下或难以再辨认。",
+        "树冠扩大会改变地面能得到阳光的位置。",
+        "比较草、灌木和树木如今各占哪里，留下下一次观察点。"
       ],
       "mapping": [
-        "早期 → 木桩旁有一大片矮草。",
-        "现在 → 枝叶遮住更多地面，明亮的地方还能看到小片草地。"
+        "时间参照 → 停割后每到春末，都从刻着“草”的木桩旁朝同一方向拍。",
+        "生长轨迹 → 草地边先见灌木，后来小树中有几棵年年能认出来。",
+        "空间变化 → 孩子最后用两只手框住枝叶间漏光处的一小片草。"
       ],
       "boundary": "照片只支持这里的变化。将来会不会成林还受扰动、水分、种子来源和管理影响。",
       "reflection": "如果下一年又开始割草，再过几年你会在同一角度比较什么？"
@@ -24139,20 +25932,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Which neighbors arrived beside the stake?",
-      "diagramTitle": "Late spring photographs",
+      "diagramTitle": "Watching a plant community change from one spot",
       "diagramSteps": [
-        "Early",
-        "Later",
-        "Now"
+        "Set a reference",
+        "Record the baseline",
+        "Track arrivals",
+        "Watch conditions change",
+        "Map the new pattern"
       ],
       "diagramStepNotes": [
-        "Low grass covers much of the ground.",
-        "Records show shrubs and young trees. Some can be followed year after year, others become hard to find.",
-        "Wider shade covers the ground. Patches of grass remain in the light."
+        "Use the same place, camera direction and season to reduce unrelated differences.",
+        "Note the plants present and how they cover the ground.",
+        "Use annual photos and notes to see which plants appear, persist or become hard to identify.",
+        "Spreading crowns shift where sunlight reaches the ground.",
+        "Compare the present locations of grasses, shrubs and trees and keep the observation point."
       ],
       "mapping": [
-        "Early → Low grass covers much of the ground.",
-        "Now → Wider shade covers the ground. Patches of grass remain in the light."
+        "Time reference → After mowing stops, each late-spring photo faces the same way beside the marked stake.",
+        "Growth history → Shrubs appear at the edge. Several young trees can later be followed year by year.",
+        "Spatial change → A child frames a tiny patch of grass in the light between branches."
       ],
       "boundary": "The photos describe one site. Future disturbance, water, seed sources and management can all influence whether it becomes woodland.",
       "reflection": "If mowing resumed next year, what would you compare from this same angle in a few years?"
@@ -24224,20 +26022,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "照片的背面和调查记录各补上什么？",
-      "diagramTitle": "一张黑，两张绿",
+      "diagramTitle": "同一场林火留下的不同地面",
       "diagramSteps": [
-        "看地图",
-        "查记录",
-        "比旧照"
+        "定位照片",
+        "区分范围和影响",
+        "查证绿色来源",
+        "分层比较变化",
+        "保留地点差异"
       ],
       "diagramStepNotes": [
-        "三个拍照地点都在同一次林火的测绘范围里。",
-        "贴地的绿叶里，有一小片原来的植物没烧到。",
-        "另一处树冠仍绿，下方落叶和部分小草却变少了。"
+        "先用日期和地图判断各张照片代表哪一处。",
+        "同在火场边界内，局部受火情况仍可能不同。",
+        "对照现场记录，分清原有植物留存和后来长出的绿色。",
+        "在同一点比较火前火后的树冠、地表植物和落叶。",
+        "逐处描述变化，另找证据判断燃烧时的强度。"
       ],
       "mapping": [
-        "看地图 → 三个拍照地点都在同一次林火的测绘范围里。",
-        "比旧照 → 另一处树冠仍绿，下方落叶和部分小草却变少了。"
+        "空间范围 → 黑色短梗和贴地绿叶的照片同日拍摄，两个圆点都在图内。",
+        "未烧到的斑块 → 调查记录认出那一小片老植物还在。",
+        "层次差异 → 另一处树梢依然绿，旧照里地上的落叶和几种草却多得多。"
       ],
       "boundary": "单张照片无法分别确认幸存与新长，也不能推算燃烧强度或代表整片地方的恢复情况。",
       "reflection": "若明年同一处又多了些绿叶，要比较哪些资料才能知道发生了什么变化？"
@@ -24280,20 +26083,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What do the map and field notes add?",
-      "diagramTitle": "One black picture, two green ones",
+      "diagramTitle": "Different ground conditions after one fire",
       "diagramSteps": [
-        "Map",
-        "Notes",
-        "Earlier photo"
+        "Locate the images",
+        "Separate area and impact",
+        "Check the source of green",
+        "Compare layers",
+        "Preserve local differences"
       ],
       "diagramStepNotes": [
-        "All three photo points sit inside one mapped fire perimeter.",
-        "A small patch of the original low plants escaped burning.",
-        "Elsewhere the crowns stayed green but leaf litter and some low plants declined."
+        "Use dates and maps to establish which site each photograph represents.",
+        "Local effects can vary within one mapped fire perimeter.",
+        "Consult field notes to distinguish surviving plants from subsequent growth.",
+        "At the same spot, compare crowns, ground plants and litter before and after the fire.",
+        "Describe each site separately. Fire intensity needs its own evidence."
       ],
       "mapping": [
-        "Map → All three photo points sit inside one mapped fire perimeter.",
-        "Earlier photo → Elsewhere the crowns stayed green but leaf litter and some low plants declined."
+        "Spatial extent → Black stalks and low green leaves appear in photos taken the same day. Both dots lie inside the perimeter.",
+        "Unburned patch → Field notes identify original plants that escaped burning.",
+        "Different layers → Elsewhere treetops stay green, but older photos show much more litter and several kinds of grass."
       ],
       "boundary": "One photograph cannot distinguish survival from new growth, measure fire intensity or describe recovery across the whole site.",
       "reflection": "If more green leaves appear here next year, what records would help explain the change?"
@@ -24367,23 +26175,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "换个起点，还能每轮回到原位吗？",
-      "diagramTitle": "先让湖里发生变化，再取二十五格",
+      "diagramTitle": "从净增长曲线找能重复的最大收获",
       "diagramSteps": [
-        "二十格",
-        "五十格",
-        "八十格"
+        "选定起点",
+        "计算自然净增",
+        "比较不同存量",
+        "找出曲线最高点",
+        "检验能否重复"
       ],
       "diagramStepNotes": [
-        "增加十六到三十六，取完剩十一。",
-        "增加二十五到七十五，取完剩五十。",
-        "增加十六到九十六，取完剩七十一。"
+        "每轮先记鱼的总重量，用格数表示。",
+        "把生长、新增和自然死亡合起来，得到取鱼前的变化量。",
+        "鱼少时繁殖来源少，太挤时资源受限，净增量随起点改变。",
+        "在游戏的固定条件下，五十格起步带来最大的单轮净增量。",
+        "取走等于净增的量，核对下一轮能否从相同存量开始。"
       ],
       "mapping": [
-        "二十格 → 增加十六到三十六，取完剩十一。",
-        "八十格 → 增加十六到九十六，取完剩七十一。"
+        "低存量 → 20格只添16格，若取25格就剩11格。",
+        "增长峰值 → 50格长到75格，取25格又回到50格。",
+        "拥挤限制 → 80格也只添16格，同样取25格剩71格。"
       ],
       "boundary": "模型把环境和顺序固定。真实决策还要评估当前种群、环境、不确定性和其他生态影响，不能照搬游戏数字定配额。",
-      "reflection": "若从二十格开始只取十六格，这一轮结束时有多少？"
+      "reflection": "从20格开始，这轮取16格还剩多少？想把每轮的收获提高到25格，为什么得先让湖里的鱼多起来？"
     },
     "referencesZh": [
       {
@@ -24425,23 +26238,28 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Do other starting levels return to their marks?",
-      "diagramTitle": "Natural change first, then take twenty-five bars",
+      "diagramTitle": "Finding the largest repeatable yield on a growth curve",
       "diagramSteps": [
-        "Twenty",
-        "Fifty",
-        "Eighty"
+        "Choose a starting stock",
+        "Calculate net growth",
+        "Compare stock levels",
+        "Find the peak",
+        "Test repeatability"
       ],
       "diagramStepNotes": [
-        "Gain sixteen to reach thirty-six. Eleven remain.",
-        "Gain twenty-five to reach seventy-five. Fifty remain.",
-        "Gain sixteen to reach ninety-six. Seventy-one remain."
+        "Count the fish biomass in blocks at the start of a round.",
+        "Combine growth, additions and natural deaths before removing any fish.",
+        "Few fish limit reproduction. Crowding limits resources. Net growth varies with starting stock.",
+        "Under the game’s fixed conditions, a start at fifty gives the largest net gain per round.",
+        "Remove the net gain and check whether the next round starts at the same stock."
       ],
       "mapping": [
-        "Twenty → Gain sixteen to reach thirty-six. Eleven remain.",
-        "Eighty → Gain sixteen to reach ninety-six. Seventy-one remain."
+        "Low stock → 20 gains 16. Removing 25 leaves 11.",
+        "Peak growth → 50 grows to 75. Taking 25 restores 50.",
+        "Crowding → 80 also gains only 16. Taking 25 leaves 71."
       ],
       "boundary": "The game fixes conditions and event order. Real decisions consider population status, environment, uncertainty and ecological impacts. Game numbers cannot set a quota.",
-      "reflection": "What remains after one round starting at twenty and taking only sixteen?"
+      "reflection": "Starting at 20 blocks, how many remain after taking 16 this round? Why would the stock have to build up before a steady harvest of 25 could begin?"
     },
     "references": [
       {
@@ -24509,20 +26327,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "上岸的重量一样，还有什么值得问？",
-      "diagramTitle": "餐馆里的三份材料",
+      "diagramTitle": "从上岸的鱼追到海上的兼捕",
       "diagramSteps": [
-        "报价",
-        "随船记录",
-        "海鸟照片"
+        "分清捕捞对象",
+        "补上海上记录",
+        "跟踪放回结果",
+        "检查可比性",
+        "联系食物关系"
       ],
       "diagramStepNotes": [
-        "能比较购买同种鱼的费用。",
-        "一条船有意外捕获和放回的记录，另一条船缺少这部分资料。",
-        "同种小鱼也是海鸟的食物。"
+        "先确定打算捕捞的种类，再查还有哪些生物意外上了船。",
+        "查阅船上观察资料，补足码头称重单看不到的部分。",
+        "分开记录放回那一刻的情况与之后是否存活。",
+        "核对两边的作业条件、记录覆盖和观察时长。",
+        "考虑这些生物在其他动物的食物中占什么位置。"
       ],
       "mapping": [
-        "报价 → 能比较购买同种鱼的费用。",
-        "海鸟照片 → 同种小鱼也是海鸟的食物。"
+        "上岸量的局限 → 同种鱼重量差不多，老船却只有过秤单。",
+        "去向未知 → 新船照片里的小银鱼放回时还会游，纸背没有后续记录。",
+        "生态联系 → 海鸟照片下的鱼名，和船上记录里那条小鱼一样。"
       ],
       "boundary": "一次观察估不出兼捕频率，空白不能记成零。比较影响要看观察覆盖、对象和条件是否相近。",
       "reflection": "如果两船都有记录，一条船只记过一趟，另一条记了一整年，能直接比总数吗？"
@@ -24570,20 +26393,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What can equal landed weights leave out?",
-      "diagramTitle": "Three clues in a restaurant",
+      "diagramTitle": "Following a catch beyond the landing slip",
       "diagramSteps": [
-        "Quote",
-        "Observer notes",
-        "Bird photograph"
+        "Identify the target",
+        "Add at-sea records",
+        "Track release outcomes",
+        "Check comparability",
+        "Trace food relationships"
       ],
       "diagramStepNotes": [
-        "Compare prices for the fish on the menu.",
-        "One boat has records of accidental catch and release. Equivalent records are missing for the other.",
-        "That kind of fish also feeds seabirds."
+        "Determine what the crew meant to catch and what else came aboard incidentally.",
+        "Consult observers’ notes for what the dock scales miss.",
+        "Separate the condition at release from evidence of later survival.",
+        "Compare operating conditions, observation coverage and duration.",
+        "Consider the role those organisms play in other animals’ diets."
       ],
       "mapping": [
-        "Quote → Compare prices for the fish on the menu.",
-        "Bird photograph → That kind of fish also feeds seabirds."
+        "Landing limits → Similar weights of the target fish arrive, but only weighing slips are available for the regular boat.",
+        "Unknown outcome → The silver fish swims at release. The back of the new boat’s record is blank.",
+        "Food link → The caption beneath the seabird names the same fish as the observer’s record."
       ],
       "boundary": "One sighting cannot establish a rate. Missing data cannot count as zero. Comparisons need similar coverage, subjects and conditions.",
       "reflection": "If one boat had records for a single trip and the other for a whole year, could you compare raw totals?"
@@ -24662,20 +26490,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "谁能在晚班表上签字，月底谁来改？",
-      "diagramTitle": "回港单的三个时刻",
+      "diagramTitle": "从共同排班到共同复核",
       "diagramSteps": [
-        "商量",
-        "执行",
-        "复核"
+        "识别缺口",
+        "确定决定权",
+        "协商时段",
+        "分担执行",
+        "约定复核"
       ],
       "diagramStepNotes": [
-        "渔业站、早班组和晚班组代表一起看回港时段，同意后签字。",
-        "船员分组轮值，站里发布安排、值班、整理登记。",
-        "月底三方把回港名单和登记单对起来，再决定是否调整。"
+        "将回港时间和收单时段对照，区分没交单和没有渔获。",
+        "明确站里和两组使用者可以共同决定哪些事。",
+        "比较早晚回港的需要，在共同认可的地点和时段收单。",
+        "船员轮值协助，站里负责通知、值班和整理记录。",
+        "月底对照回港名单和收单情况，再共同决定是否调整。"
       ],
       "mapping": [
-        "商量 → 渔业站、早班组和晚班组代表一起看回港时段，同意后签字。",
-        "复核 → 月底三方把回港名单和登记单对起来，再决定是否调整。"
+        "漏报线索 → 弟弟单子还在口袋里，登记簿上的空格不能填零。",
+        "共享决定权 → 早班、晚班代表和站长三方都在新表上签字。",
+        "首次检验 → 晚班头一天弟弟终于交了单，还得等月底看其他船的情况。"
       ],
       "boundary": "只收到一张单，无法断定缺报问题已经解决。共同决定的范围和具体职责因地而异。",
       "reflection": "若晚班只由一组船员帮着收单，能证明他们有权决定时段吗？"
@@ -24719,20 +26552,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Who signs the schedule and who can change it?",
-      "diagramTitle": "Three moments in the life of a form",
+      "diagramTitle": "Sharing decisions from scheduling to review",
       "diagramSteps": [
-        "Agree",
-        "Carry out",
-        "Review"
+        "Identify missing reports",
+        "Define authority",
+        "Negotiate hours",
+        "Share the work",
+        "Agree on review"
       ],
       "diagramStepNotes": [
-        "The office and both crew groups compare arrivals. All three representatives sign.",
-        "Crews share shifts. The office posts the schedule, staffs the window and files forms.",
-        "At month’s end all three compare arrivals with submissions and reconsider the schedule."
+        "Compare arrivals with collection hours and distinguish a missing form from zero catch.",
+        "Specify what the office and the two user groups may decide together.",
+        "Balance early and late arrivals at a jointly agreed place and time.",
+        "Crews help in shifts. The office posts the schedule, staffs the window and organizes records.",
+        "At month’s end compare arrivals with submissions and reconsider the schedule together."
       ],
       "mapping": [
-        "Agree → The office and both crew groups compare arrivals. All three representatives sign.",
-        "Review → At month’s end all three compare arrivals with submissions and reconsider the schedule."
+        "Reporting gap → The form is still in the brother’s pocket. His blank entry cannot be called zero.",
+        "Shared authority → The early and late crew representatives and the station head all sign.",
+        "First check → The brother submits on the first evening. The full comparison still awaits month’s end."
       ],
       "boundary": "One accepted form cannot prove missing reports are resolved. Powers and duties differ across arrangements.",
       "reflection": "If a crew group helps collect forms, does that alone give it authority to set the hours?"
@@ -24801,20 +26639,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "把几个人的地图和观察放在一起，能多看见什么？",
-      "diagramTitle": "三个长椅位置",
+      "diagramTitle": "一条游园路线牵动的三种需要",
       "diagramSteps": [
-        "羊栏边",
-        "池塘边",
-        "前院"
+        "看人的活动",
+        "看动物的选择",
+        "看环境恢复",
+        "合并现场信息",
+        "共同调整"
       ],
       "diagramStepNotes": [
-        "外婆能歇脚，排队的人却会靠近山羊退回小院的转角。",
-        "雨水拦路，绕行可能压到嫩苗。",
-        "干路避开塘岸和羊栏，外婆多走几步，每组少进几个人。"
+        "沿实际路线找出游客要休息、排队和推车的地方。",
+        "观察山羊怎样从人群附近退回安静处。",
+        "雨后重走路线，查看绕行会踩到哪些新苗。",
+        "把人的路、动物通道和恢复中的岸边放进同一张图。",
+        "改动座位、路线和每组人数，再观察各方能否使用。"
       ],
       "mapping": [
-        "羊栏边 → 外婆能歇脚，排队的人却会靠近山羊退回小院的转角。",
-        "前院 → 干路避开塘岸和羊栏，外婆多走几步，每组少进几个人。"
+        "动物空间 → 篱笆转角正通往小院，长椅旁的队伍会堵住这里。",
+        "环境联系 → 池塘边小路积水，车轮前的干地刚长出两片叶。",
+        "共同取舍 → 外婆愿意多走到前院，又提醒门窄，于是每组少进几个人。"
       ],
       "boundary": "一次试走只说明当时的情况。天气、人流或场地变化后，各方还得一起复核。",
       "reflection": "如果开门那天前院也积了水，应该请谁一起重看路线？"
@@ -24854,20 +26697,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What do the different maps and observations reveal together?",
-      "diagramTitle": "Three places to sit",
+      "diagramTitle": "Three needs along one farm route",
       "diagramSteps": [
-        "Goat pen",
-        "Pond",
-        "Front yard"
+        "Observe visitors",
+        "Observe animal choice",
+        "Check habitat recovery",
+        "Combine observations",
+        "Adjust together"
       ],
       "diagramStepNotes": [
-        "Grandma could rest. The line would gather by the goats’ retreat.",
-        "Visitors avoiding a puddle could crush new plants.",
-        "A dry path avoids both spots. Grandma walks farther and groups shrink."
+        "Follow the actual route to see where people rest, line up and push a stroller.",
+        "Watch how goats leave the crowd for a quiet retreat.",
+        "Walk after rain to see where a detour might crush seedlings.",
+        "Map visitor paths, animal passages and recovering banks together.",
+        "Change seating, routes and group size, then watch how each works in use."
       ],
       "mapping": [
-        "Goat pen → Grandma could rest. The line would gather by the goats’ retreat.",
-        "Front yard → A dry path avoids both spots. Grandma walks farther and groups shrink."
+        "Animal space → The fence corner leads to the goats’ yard. A line by the bench would block it.",
+        "Environmental link → A puddle diverts wheels toward a two-leaf seedling on dry ground.",
+        "Shared trade-off → Grandma accepts the longer walk to the front yard but points out the narrow gate. Groups get smaller."
       ],
       "boundary": "One trial walk covers particular conditions. Weather, crowds or site changes call for another look together.",
       "reflection": "If the front yard flooded on opening day, who could help reconsider the route?"
@@ -24937,22 +26785,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "蓝卡一样多，两只白兔的遭遇为什么不同？",
-      "diagramTitle": "两块游戏板",
+      "diagramTitle": "相同的免疫比例，不同的间接保护",
       "diagramSteps": [
-        "起点",
-        "第一块",
-        "第二块"
+        "区分自身状态",
+        "确定接触关系",
+        "找出起点",
+        "比较能否到达",
+        "解释间接保护"
       ],
       "diagramStepNotes": [
-        "每块板都有十张卡。红点标在一张白卡上。",
-        "两张白卡直接相连，红片到达白兔。",
-        "每条可走的路上都有蓝卡，红片被挡住。"
+        "模型中蓝卡有免疫力，白卡仍然易感。",
+        "只沿卡片间已有的连线考虑接触。",
+        "从带红点的白卡开始，沿连线观察红片能走到哪里。",
+        "直接相连时红片可达，遇到蓝卡时它在这条路上停下。",
+        "若所有路径都被挡住，白兔这轮不会遇到红片，自身状态仍相同。"
       ],
       "mapping": [
-        "起点 → 每块板都有十张卡。红点标在一张白卡上。",
-        "第二块 → 每条可走的路上都有蓝卡，红片被挡住。"
+        "比例相同 → 两块板各有十张卡，其中八张蓝、两张白。",
+        "接触差异 → 姐姐板上的两张白卡之间有一条直通的线。",
+        "保护来源 → 另一块板连角落的绕路也被蓝卡挡住，兔子爪尖依然是白的。"
       ],
-      "boundary": "游戏规定蓝卡完全阻断传播。现实中免疫作用和接触方式各异，八成只是图里的例子。",
+      "boundary": "游戏里的蓝卡能完全挡住红片。现实中的免疫保护程度和接触方式各异，图中的八成不能用作通用门槛。",
       "reflection": "白兔这轮没碰到红片，能说明它自己获得了免疫力吗？"
     },
     "referencesZh": [
@@ -24985,22 +26838,27 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "Same blue count, different outcomes for the rabbits. Why?",
-      "diagramTitle": "Two game boards",
+      "diagramTitle": "Same immune share, different indirect protection",
       "diagramSteps": [
-        "Start",
-        "First board",
-        "Second board"
+        "Read the colors",
+        "Read the contacts",
+        "Locate the start",
+        "Compare reachability",
+        "Explain indirect protection"
       ],
       "diagramStepNotes": [
-        "Each board has ten cards. A red dot marks one white card.",
-        "The two white cards connect directly. Red reaches the rabbit.",
-        "Every possible path meets a blue card, so red stops."
+        "In the game blue cards are immune and white cards remain susceptible.",
+        "Only a line between two cards represents contact.",
+        "Follow the red piece from the white card bearing the red dot.",
+        "A direct link lets red reach the rabbit. A blue card stops it on that route.",
+        "When every route is blocked, the white rabbit avoids red this round while its own status stays the same."
       ],
       "mapping": [
-        "Start → Each board has ten cards. A red dot marks one white card.",
-        "Second board → Every possible path meets a blue card, so red stops."
+        "Equal shares → Each board has eight blue cards and two white ones.",
+        "Different contacts → On the sister’s board one line directly connects the two white cards.",
+        "Source of protection → Even the winding corner route meets blue on the other board. The rabbit’s paws are still white."
       ],
-      "boundary": "The game makes blue cards completely block transmission. Actual immunity and contacts vary. Eight out of ten is an example, not a threshold.",
+      "boundary": "Blue cards stop the piece completely in this game. Real protection and contact patterns vary, so the eight-in-ten example gives no universal threshold.",
       "reflection": "If the white rabbit never meets red this round, does it have immunity of its own?"
     },
     "references": [
@@ -25063,20 +26921,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "moduleZh": {
       "intro": "走廊里有人和没人时，灰耳朵都做过什么？",
-      "diagramTitle": "兔舍里的观察",
+      "diagramTitle": "从四类观察推想兔子的感受",
       "diagramSteps": [
-        "日常条件",
+        "营养",
+        "物理环境",
+        "健康",
         "行为互动",
-        "可能的体验"
+        "精神状态"
       ],
       "diagramStepNotes": [
-        "进食饮水照常，有木屋可躲，上次检查未发现异常。",
-        "灰耳朵有时静坐，有时躲起来，另一只兔子反应又不同。",
-        "给兔子留出能自行选择活动的时间，观察它们各自怎样利用。"
+        "跟平时比较进食和饮水情况。",
+        "看休息、活动和躲避的空间是否可用。",
+        "结合身体检查和之后的变化，留意可能的不适。",
+        "分别记录有人、无人和人群散去时每只兔子的选择。",
+        "综合前四方面，谨慎推想感受，调整安排后继续观察。"
       ],
       "mapping": [
-        "日常条件 → 进食饮水照常，有木屋可躲，上次检查未发现异常。",
-        "可能的体验 → 给兔子留出能自行选择活动的时间，观察它们各自怎样利用。"
+        "单一动作的局限 → 走廊有人经过或空无一人，灰耳朵都曾一动不动。",
+        "个体差异 → 一大群人试走时它钻进小屋，另一只仍趴在老地方。",
+        "复查机会 → 探访表空出一格，第一组走后能看见灰耳朵自己回到水碟边。"
       ],
       "boundary": "同一姿势可能有不同含义。精神状态不能直接从姿势读出，长期变化和健康疑问需要进一步评估。",
       "reflection": "若灰耳朵下次一直留在小屋里，还想了解哪些条件和记录？"
@@ -25118,20 +26981,25 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     ],
     "module": {
       "intro": "What did Gray Ears do with and without visitors?",
-      "diagramTitle": "Observations at the shelter",
+      "diagramTitle": "Four kinds of evidence about a rabbit’s experience",
       "diagramSteps": [
-        "Conditions",
-        "Interactions",
-        "Possible experience"
+        "Nutrition",
+        "Physical environment",
+        "Health",
+        "Behavioral interactions",
+        "Mental state"
       ],
       "diagramStepNotes": [
-        "Usual food and water intake, a wooden shelter and no issues noted at the last checkup.",
-        "Gray Ears sometimes sits still and sometimes hides. The other rabbit responds differently.",
-        "Quiet gaps give the rabbits choices. Observe how each uses the time."
+        "Compare eating and drinking with the animal’s usual pattern.",
+        "Check access to places to rest, move around and hide.",
+        "Consider examination findings and any later signs of discomfort.",
+        "Record each rabbit’s choices with people present, absent and just after they leave.",
+        "Draw cautious inferences from the first four domains and observe again after changes."
       ],
       "mapping": [
-        "Conditions → Usual food and water intake, a wooden shelter and no issues noted at the last checkup.",
-        "Possible experience → Quiet gaps give the rabbits choices. Observe how each uses the time."
+        "Ambiguous behavior → Gray Ears sits still both when people pass and when the hall is empty.",
+        "Individual differences → With a crowd present, Gray Ears retreats to the shelter. The other rabbit stays put.",
+        "Follow-up opportunity → An empty visiting slot gives time to see Gray Ears return to the water dish after the first group leaves."
       ],
       "boundary": "One posture can mean different things. Mental state requires cautious inference. Long-term changes and health questions need further assessment.",
       "reflection": "If Gray Ears stayed inside the shelter next time, what else would you want to know?"
@@ -25240,44 +27108,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "卡片的两面为什么都值得看？",
-      "diagramTitle": "牙面下面",
+      "diagramTitle": "牙面没破，里面怎么先变了",
       "diagramSteps": [
-        "从外面看",
-        "看模型剖面",
-        "再往后看"
+        "看牙面",
+        "遇到糖",
+        "矿物质流失",
+        "也能补回",
+        "看长期的差额"
       ],
       "diagramStepNotes": [
-        "表面还完整。",
-        "浅色那一处失去的矿物质比补回的多。",
-        "早期变化有可能稳定下来。持续流失也可能使牙面破损。"
+        "薄薄的生物膜里住着许多微生物。",
+        "膜里有些细菌能利用糖产酸。",
+        "酸会让部分矿物质离开牙齿。",
+        "唾液能帮助矿物质回到牙齿里。",
+        "如果长期丢得多、补得少，表面下就可能先出现变化。"
       ],
       "mapping": [
-        "从外面看 → 表面还完整。",
-        "再往后看 → 早期变化有可能稳定下来。持续流失也可能使牙面破损。"
+        "肉眼所见 → 卡片正面找不到洞",
+        "净流失 → 图册里跑出去的小点比回来的多",
+        "可能有不同走向 → 卡片挂在两个口袋之间，没把将来定死"
       ],
       "boundary": "图册演示一种可能的过程。颜色变化有不同原因，不能按图片给人诊断。",
       "reflection": "如果要给卡片画两种不同的后续，你会怎么画？"
     },
     "module": {
       "intro": "Why let people see both sides?",
-      "diagramTitle": "Below the surface",
+      "diagramTitle": "What can change beneath an intact tooth surface?",
       "diagramSteps": [
-        "From outside",
-        "In the cutaway",
-        "Over time"
+        "On the surface",
+        "Sugar arrives",
+        "Minerals leave",
+        "Minerals return",
+        "The balance over time"
       ],
       "diagramStepNotes": [
-        "The surface is intact.",
-        "The pale area has lost more minerals than it regained.",
-        "Early changes may stabilise. Continued loss can lead to a break in the surface."
+        "Many microbes live together in a thin film.",
+        "Some bacteria in the film turn sugar into acids.",
+        "Acid can draw minerals out of the tooth.",
+        "Saliva helps put some of those minerals back.",
+        "When losses keep exceeding gains, a change may first appear beneath the surface."
       ],
       "mapping": [
-        "From outside → The surface is intact.",
-        "Over time → Early changes may stabilise. Continued loss can lead to a break in the surface."
+        "Visible surface → The front of the card shows no hole.",
+        "Net loss → More dots leave the tooth than come back.",
+        "Different possible outcomes → Hanging the card between the pockets leaves its future open."
       ],
       "boundary": "These drawings show one possible process. Colour changes have different causes. A picture alone cannot diagnose a person.",
       "reflection": "How would you draw two possible next pictures for this card?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L109-1",
+        "citation": "The Tooth Decay Process",
+        "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+        "use": "牙菌斑中的产酸过程、矿物质流失和补回。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L109-1",
+        "citation": "The Tooth Decay Process",
+        "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+        "use": "How plaque acids, mineral loss and mineral replacement relate to tooth decay."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "We’d made two pockets for our board. The one on the left said “Looks fine.” The one on the right said “Has a hole.” I got to the last picture and stopped.\n\nWhichever pocket I chose, I’d have a fight with my sister.\n\n“Left,” she said. “Look. The outside’s still in one piece.”\n\nI turned it over. On the back was a cutaway of the same tooth. Just under the surface there was a pale patch.\n\n“Right, then?”\n\n“Where’s the hole?”\n\nI put the card behind my back. My sister’s hand shot up. “Dr Chen! He’s hiding things again!”\n\nDr Chen brought over a box of bigger pictures. In one, the surface of a tooth looked as big as a playground. It had a thin film clinging to it, crowded with tiny things I’d never seen before.\n\n“Some of those bacteria turn sugar into acid,” she said. She handed me another picture book. “Turn the pages.”\n\nAs I turned the pages, dots came out of the tooth. Others went back in. “Those dots are minerals,” Dr Chen said. “Acid can take some out. Saliva helps put them back.” In my pale patch, more had gone out than came back.\n\nThe last picture showed what could happen if the tooth kept losing minerals. The surface had broken.\n\n“So it’ll end up on the right anyway?”\n\n“It could stop here too.” I’d brought my card out. Dr Chen pointed to it. “Still want to lose this one?”\n\nI shook my head.\n\nMy sister was already shifting one pocket to the right. I slid the other to the left. Between them we’d left just enough room for a tooth.\n\n“Something’s missing,” she said.\n\nI found some string, hung the card in the gap and gave it half a turn.\n\n“People need to see both sides.”",
     "storyBodyZh": "我们班做的展板一共有两个口袋。左边写着“看着挺好的”，右边写着“有个洞”。轮到我把最后那张图插进去，我犯了难。\n\n放哪边，我都得跟我姐吵一架。\n\n“左边。”姐姐说，“你看嘛，外面一点儿没破。”\n\n我把图翻过来。背面画的是这颗牙切开以后的样子，表面底下白了一小块。\n\n“那右边呢？”\n\n“洞呢？”\n\n我干脆把图往身后一藏。姐姐立刻举手：“陈医生，他又藏展品！”\n\n陈医生带来一盒更大的图。有一张把牙面放得跟操场似的。上面粘着一层薄膜，挤满了我从来没见过的小东西。\n\n“这些细菌里，有的吃到糖就会产酸。”她让我换一本图册往下翻。\n\n一幅幅图上，小点从牙齿里往外跑，又有小点跑回来。“小点是矿物质。酸会让牙齿丢掉一些，口水又能帮着补回来。”陈医生说。翻到我那张发白的地方，跑出去的比回来的多。\n\n最后一张图画的是矿物质接着流失的情形。牙面破了。\n\n“那它迟早还得去右边呀？”\n\n“也可能停在这儿。”陈医生指了指我刚从背后拿出来的图，“这张你舍得扔吗？”\n\n我摇摇头。\n\n姐姐已经在往右挪口袋了。我给她搭了把手，一个往左，一个往右，中间正好留出一颗牙的位置。\n\n“还少了点儿什么。”她说。\n\n我找来一截细绳，把图吊在中间，轻轻转了半圈。\n\n“得让人家两边都能看见。”",
@@ -25349,44 +27243,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "两次都听见“嗒”，为什么旗子会掉？",
-      "diagramTitle": "爷爷的镜头",
+      "diagramTitle": "下排牙的位置怎样改变接触点",
       "diagramSteps": [
-        "对齐",
-        "错开",
+        "定起点",
+        "合上模型",
+        "只改位置",
+        "比较两侧",
         "跟着移动"
       ],
       "diagramStepNotes": [
-        "这副模型合上时，两侧都能夹住纸旗。",
-        "左边先碰上，右边还留着缝。",
-        "镜头拍到同一对模型牙换了接触面。"
+        "先用底座的两根短线标出相对位置。",
+        "两线对齐时，两侧能同时夹住纸旗。",
+        "让下排沿槽偏一点，再合一次。",
+        "左边已经碰到，右边却还留着缝。",
+        "滑动时，同一对牙的接触处也会从尖端移到斜面。"
       ],
       "mapping": [
-        "对齐 → 这副模型合上时，两侧都能夹住纸旗。",
-        "跟着移动 → 镜头拍到同一对模型牙换了接触面。"
+        "位置参照 → 昨天的照片里两根线对齐",
+        "接触先后 → 今天右边的小红旗掉了",
+        "运动中的接触 → 爷爷把镜头移到左边，拍到了两处斜面"
       ],
       "boundary": "纸旗只用于展示模型，不能测出真实牙齿的受力，也不能用来判断疼痛原因或自行调整牙齿。",
       "reflection": "要让两个班重拍同一个镜头，除了模型编号，还要记下什么？"
     },
     "module": {
       "intro": "Why did a flag drop even though we heard a click?",
-      "diagramTitle": "Through Grandad’s lens",
+      "diagramTitle": "How a shift in the lower row changes contact",
       "diagramSteps": [
-        "Lines together",
-        "Lines offset",
-        "In motion"
+        "Set a starting point",
+        "Close the model",
+        "Change one position",
+        "Compare sides",
+        "Follow the movement"
       ],
       "diagramStepNotes": [
-        "The model holds both flags when closed.",
-        "The left side meets while a gap remains on the right.",
-        "The same pair of model teeth make contact on different surfaces."
+        "Two marks show how the rows line up.",
+        "With the marks aligned, both sides can hold a flag.",
+        "Slide the lower row a little along its track and close again.",
+        "The left touches while a gap remains on the right.",
+        "As the row slides, the same teeth go from touching at their tips to meeting on their slopes."
       ],
       "mapping": [
-        "Lines together → The model holds both flags when closed.",
-        "In motion → The same pair of model teeth make contact on different surfaces."
+        "Reference position → Yesterday’s photo shows the marks aligned.",
+        "Order of contact → Today the red flag on the right falls.",
+        "Contact in motion → Grandad follows the two sloping surfaces with his camera."
       ],
       "boundary": "Paper flags illustrate a model. They cannot measure forces on real teeth, diagnose pain or guide adjustments to teeth.",
       "reflection": "Besides the model number, what should two classes record to repeat the same shot?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L111-1",
+        "citation": "Temporomandibular Disorders",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557995/?report=printable",
+        "use": "颞下颌关节问题有多方面因素，模型不能解释个人症状。"
+      },
+      {
+        "id": "batch-013-L111-2",
+        "citation": "Occlusal adjustment for TMD",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12535488/",
+        "use": "有关咬合调整的证据局限，纸旗演示不用于推断疗效。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L111-1",
+        "citation": "Temporomandibular Disorders",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557995/?report=printable",
+        "use": "Background on jaw disorders and the limits of inferring symptoms from a model."
+      },
+      {
+        "id": "batch-013-L111-2",
+        "citation": "Occlusal adjustment for TMD",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12535488/",
+        "use": "Limits of the evidence on occlusal adjustment. Paper flags cannot demonstrate treatment effects."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "That little click Grandad recorded for me took two hours.\n\nHe’d promised to film a ten-second clip for the school exhibition. All I had to do was close a giant model set of teeth on two little paper flags, one on each side. Grandad steadied the model. He had a haircut to get to.\n\nSeven takes. Seven times the flag on the left stayed up. The little red one on the right fell out the minute I let go.\n\n“Faulty. Ask for another one.” Grandad checked his watch.\n\nI dug out a picture from yesterday’s rehearsal. Both flags were hanging there quite happily. I zoomed in. Then in again.\n\n“Grandad, which way did you push it?”\n\nHis hands disappeared behind his back.\n\nThere were two little lines on the base. Yesterday they’d lined up exactly. Today the one on the lower jaw had slipped sideways a bit.\n\nI lined them up. Click. Both flags stayed put. I slid the bottom row along its groove a little and closed the model again. Click. The teeth on the left touched first. There was still a gap on the right. Down went the red flag.\n\n“Could you film it once more?”\n\nNo answer. Grandad had crouched down level with the table. The camera was pointing straight at the gap.\n\n“Slowly now. A little further to the side.”\n\nHe swung round to the left. On the screen two teeth met tip to tip. As the lower row slid along, the sloping sides came into contact instead. Grandad followed them with the camera.\n\nThat evening I sent him the film. Exactly ten seconds.\n\nHe sent back a picture of his hair sticking up on one side. And on the other.\n\n“I’ll go tomorrow.”",
     "storyBodyZh": "爷爷替我录的那声“嗒”，前前后后花了两个钟头。\n\n他答应帮我给学校展览拍一段十秒钟的小片。我的任务很简单，把桌上那副大牙模型合起来，两边各咬住一面小纸旗。爷爷替我扶好模型。他赶着去理发。\n\n拍了七遍，左边的旗子次次都能挂住。右边那面小红旗一松手就掉。\n\n“坏了，叫他们换一副。”爷爷看看表。\n\n我翻出昨天试拍的照片。照片上两面小旗子好端端地挂着。我把照片放大，再放大。\n\n“爷爷，您的手往哪儿推了？”\n\n他连忙把手藏到背后。\n\n模型底座上有两根短线。昨天两根线对得齐齐的，今天下排那根往旁边错了一点。\n\n我把线对齐。嗒，两面小旗都挂住了。沿着底下的槽把下排往旁边移一点，再合。嗒，左边先碰上了，右边留着条缝。红旗掉了。\n\n“您能再拍一回吗？”\n\n爷爷没答话。爷爷蹲了下来，镜头跟桌面一般高，正对着那条缝。\n\n“慢一点。再往旁边走走。”\n\n镜头转向左边。屏幕上，上下两颗牙先用尖儿碰了碰，随着下排沿槽滑动，又换成了斜面贴着斜面。爷爷跟着把镜头移了过去。\n\n晚上我把视频发给他。十秒整。\n\n爷爷的回信是一张照片。他脑袋上一边头发翘着，一边也翘着。\n\n“明天再去吧。”",
@@ -25462,44 +27394,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "为什么先抽卡，再碰夹子？",
-      "diagramTitle": "同一台游戏机里的两道题",
+      "diagramTitle": "先看这颗牙需要做什么",
       "diagramSteps": [
-        "只看接缝",
-        "第一张卡",
-        "第二张卡"
+        "辨认线索",
+        "看变化经过",
+        "判断是否需要修复",
+        "按需要选择",
+        "核对保留量"
       ],
       "diagramStepNotes": [
-        "灰点周围的一整块都能夹起来。接缝是玩具制作者定的。",
-        "医生评估后选择继续预防和复查。",
-        "需要修复，卡上圈出的范围比大积木小。"
+        "灰点提示有一处变化，积木的接缝只说明玩具怎么装。",
+        "检查记录补上了这处变化是否还在扩大。",
+        "两张卡都有医生的评估，各自交代了不同的任务。",
+        "一张卡安排预防和复查，另一张标出了修复范围。",
+        "在完成相应任务的前提下，再看保住了多少健康组织。"
       ],
       "mapping": [
-        "只看接缝 → 灰点周围的一整块都能夹起来。接缝是玩具制作者定的。",
-        "第二张卡 → 需要修复，卡上圈出的范围比大积木小。"
+        "工具的限制 → 大夹子一下带走半颗模型牙",
+        "随访证据 → 第一张卡记着相隔半年的两次检查",
+        "保存健康部分 → 第二张卡圈出的地方比整块积木小"
       ],
       "boundary": "游戏中的决定是虚构情境。真实的牙齿需要牙科专业检查、判断和随访，不能照灰点大小决定处理范围。",
       "reflection": "如果分数只看最后剩多少块，哪张卡的任务可能被耽误？"
     },
     "module": {
       "intro": "Why draw a card before moving the claw?",
-      "diagramTitle": "Two tasks, one machine",
+      "diagramTitle": "What does this tooth need?",
       "diagramSteps": [
-        "Follow the seams",
-        "First card",
-        "Second card"
+        "Read the clues",
+        "Look over time",
+        "Assess the need",
+        "Match the response",
+        "Check what remains"
       ],
       "diagramStepNotes": [
-        "The whole block comes away. The toy maker chose those seams.",
-        "After assessment the dentist continues preventive care and review.",
-        "Repair is needed. The marked area is smaller than the block."
+        "A spot marks a change. The seams just show how the toy fits together.",
+        "Examination records show whether the area has grown.",
+        "A dentist has assessed each case and set a different task.",
+        "One card calls for prevention and review. The other marks an area for repair.",
+        "Only after meeting that need can players compare how much healthy tissue they kept."
       ],
       "mapping": [
-        "Follow the seams → The whole block comes away. The toy maker chose those seams.",
-        "Second card → Repair is needed. The marked area is smaller than the block."
+        "Limits of the tool → The big claw lifts half the model tooth.",
+        "Follow-up evidence → The first card records two visits six months apart.",
+        "Conservation → The repair marked on the second card is smaller than the block."
       ],
       "boundary": "The cards describe fictional decisions. Real teeth require professional assessment and follow-up. Spot size alone cannot determine care.",
       "reflection": "If players scored only for pieces left behind, which card’s task might go undone?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L110-1",
+        "citation": "Minimal Intervention Dentistry",
+        "url": "https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries",
+        "use": "微创牙科学的预防和组织保存原则。"
+      },
+      {
+        "id": "batch-013-L110-2",
+        "citation": "Carious Lesions and First Restorative Treatment",
+        "url": "https://www.fdiworlddental.org/carious-lesions-and-first-restorative-treatment",
+        "use": "初次修复前需要考虑哪些病变情况。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L110-1",
+        "citation": "Minimal Intervention Dentistry",
+        "url": "https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries",
+        "use": "Prevention and preservation of tooth tissue in minimal intervention dentistry."
+      },
+      {
+        "id": "batch-013-L110-2",
+        "citation": "Carious Lesions and First Restorative Treatment",
+        "url": "https://www.fdiworlddental.org/carious-lesions-and-first-restorative-treatment",
+        "use": "Assessment of lesions in decisions about first restorations."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Dad’s a genius at claw machines. On his first go at the exhibition he lifted the white block with the grey spot straight out of the model tooth.\n\n“Where’s my prize?”\n\n“Hang on, Dad.”\n\nA sign said to wait for the dentist to score our turn. I guarded the table. Dad joined the queue to win again.\n\nThe grey spot was the size of a grain of rice. Dad had taken out half the tooth.\n\nI held the block up to the light. Tiny seams ran across it. One push and a little piece with the spot on it dropped into my palm.\n\n“Dad! Look at all the extra bits you took!”\n\nHe leaned out of the queue. “What’s wrong with getting extra?”\n\nThe dentist came back with a stack of cards. “Which one did you draw?”\n\nWe looked at each other.\n\nOn the first card the surface was still whole. Two checkups six months apart showed the patch hadn’t spread. The dentist in the story had decided to keep up preventive care and check again later.\n\nDad looked from his big claw to the tiny one on the table. “So I don’t get a single go?”\n\nOn the second card a hole was making eating difficult. After an examination the dentist had decided to repair the tooth. The part marked for replacement on the model was much smaller than the block Dad had lifted out.\n\n“Do the job on the card,” said the dentist. “Then we see who saved the most sound tooth structure.”\n\nDad stepped out of the queue and drew a card. He took the block apart and started fitting the pieces back in.\n\n“First card,” he muttered. He was trying to put even the grey bit back.\n\n“Give us a hand, love.”\n\n“I thought you were good at this.”\n\n“Only at getting things out.”",
     "storyBodyZh": "爸爸很会玩夹娃娃机。展览馆里那只夹子刚落下去，他就把模型上有灰点的那块白积木夹起来了。\n\n“奖品呢？”\n\n“您先别走。”我说。\n\n展台上写着“等牙医姐姐算分”。我守在桌边，爸爸又去排队，打算再赢一次。\n\n灰点只有一粒米大。爸爸夹走的那一块，足有半颗牙那么大。\n\n我把积木凑到灯底下。上面有几根细得像头发的缝。拿指头轻轻一顶，带灰点的一小块就掉进了手心里。\n\n“爸！你白拿了这么多！”\n\n他从队伍里探出头。“多拿还有错？”\n\n牙医姐姐回来了，拿出一叠卡。“抽的哪张？”我们面面相觑。\n\n第一张上，牙面还没破。两次检查隔了半年，那一处没再扩大。卡上写着，医生决定继续做预防，约好时间再看。\n\n爸爸看看手里的大夹子，又看看桌上那把小的。“一次也不用夹？”\n\n另一张上，有个洞已经影响了吃东西。医生检查后认为要修。卡上圈出了模型里需要换掉的部分，比爸爸夹出来的小多了。\n\n“这游戏啊，得把卡上指定的事做完，再比谁留下的好牙多。”姐姐说。\n\n爸爸从队伍里退了出来，抽了一张卡。他把那块积木掰开，一片一片拼回去。“第一张。”他嘀咕着，连那点灰的也要放回去。\n\n“闺女，过来扶一把。”\n\n“你不是最会夹吗？”\n\n“我只会往外拿呀。”",
@@ -25581,44 +27551,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "第二张便签为什么能往上挪？",
-      "diagramTitle": "弟弟口袋里的两句话",
+      "diagramTitle": "新线索怎样改变两种解释的分量",
       "diagramSteps": [
-        "坐在后面听不清",
-        "同排三只手",
-        "挪到前排"
+        "先记现象",
+        "列出可能",
+        "找共同点",
+        "换个条件",
+        "排出下一问"
       ],
       "diagramStepNotes": [
-        "个人听力是一个可能。课堂环境也可能有影响。",
-        "同一个位置上，别人也遇到了困难。",
-        "这次能听清些，接着可以去了解别的场合。"
+        "听不清发生在教室后排，原因还不知道。",
+        "个人听力、离老师的距离和教室的声音都可能有关。",
+        "同排还有人没听清，值得先看看这个位置。",
+        "同一位老师上课，换到前面后听得清了些。",
+        "环境解释往前排，个人情况还要结合别的场合再问。"
       ],
       "mapping": [
-        "坐在后面听不清 → 个人听力是一个可能。课堂环境也可能有影响。",
-        "挪到前排 → 这次能听清些，接着可以去了解别的场合。"
+        "最初的猜想 → 第一张黄便签写着听力变化",
+        "共同线索 → 照片上三只手都举在最后一排",
+        "保留其他可能 → 第二张便签上移，第一张还在"
       ],
       "boundary": "这是模拟练习。真实诊断还需临床评估，也要考虑漏掉重要情况的后果。",
       "reflection": "要是教室外的谈话也常听不清，你会把哪个问题提到前面？"
     },
     "module": {
       "intro": "Why move the second note up?",
-      "diagramTitle": "Two lines from a pocket",
+      "diagramTitle": "How a new clue changes the weight of an explanation",
       "diagramSteps": [
-        "Trouble at the back",
-        "Three hands",
-        "Move forward"
+        "Describe the difficulty",
+        "List possibilities",
+        "Find a pattern",
+        "Change one condition",
+        "Choose the next question"
       ],
       "diagramStepNotes": [
-        "Personal hearing and the classroom setting could both matter.",
-        "Other people in the same row had trouble too.",
-        "Hearing was easier here. Asking about other settings could help."
+        "It happens at the back of a classroom. The cause is still open.",
+        "Hearing, distance and classroom noise could all matter.",
+        "Others in the same row also struggle, making location worth exploring.",
+        "With the same teacher, the boy hears better nearer the front.",
+        "The room moves up the list. Hearing in other settings is still worth asking about."
       ],
       "mapping": [
-        "Trouble at the back → Personal hearing and the classroom setting could both matter.",
-        "Move forward → Hearing was easier here. Asking about other settings could help."
+        "First hypothesis → The first yellow note mentions a change in hearing.",
+        "Shared clue → All three raised hands are in the back row.",
+        "Alternatives remain → The second note moves up and the first stays in place."
       ],
       "boundary": "This is a simulation. Real diagnosis requires clinical assessment, including the consequences of missing something important.",
       "reflection": "If conversations outside class were often hard to hear too, what would you move up the list?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L112-1",
+        "citation": "The Diagnostic Process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+        "use": "诊断过程中如何比较多种假设，随着新信息修正判断。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L112-1",
+        "citation": "The Diagnostic Process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+        "use": "Comparing working hypotheses and revising judgements as information arrives."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "My brother sat in the back row and cupped a hand behind his ear.\n\n“Back here I often can’t hear the teacher’s questions.”\n\nI waited for the rest.\n\nHe flipped over the slip of paper in his hand. Blank. “That’s my lot, sis. Your turn.”\n\nAt the medical school open day he’d drawn the part of a patient. I’d been given a white coat big enough for two of me and a pad of sticky notes.\n\nI wrote “Maybe his hearing has changed.” Before I could stick it on his chart a student handed me a photo.\n\n“His class. The teacher just asked who had trouble hearing.”\n\nThree hands in the back row.\n\n“Where were those three sitting?” I asked.\n\nShe pointed at the picture. I felt my face go hot. All in the back row, of course.\n\n“Could it be the distance from the teacher and noise in the room?” I filled a second note.\n\nI was about to screw up the first when my brother said, “How do you know my hearing’s fine?”\n\nFair point. I stuck them up side by side. “What if you sit closer to the front with the same teacher?”\n\nThe student nodded. Only then did my brother fish a second slip out of his pocket. He picked up his bag and moved up a few rows.\n\n“Much better.”\n\nI moved the note about the room and his seat up a space. My brother looked at the one underneath.\n\n“Keeping that one?”\n\n“Yep. Next I want to know how well you hear people in other places.”\n\nHis hand went to his pocket again.\n\nI watched it.\n\n“Honestly, that’s all.” He turned both pockets inside out for me.",
     "storyBodyZh": "弟弟坐在最后一排，往耳朵后头拢了一只手。\n\n“我坐在这儿，老听不清老师的问题。”\n\n我等着他往下说。\n\n他把手里的纸条一翻，背面空空的。“就这么多。姐，该你了。”\n\n医学院开放日，弟弟领到一张扮病人的纸条。我领到一件大得能把我装两次的白大褂，还有一沓黄便签。\n\n我写下“可能是听力有变化”，刚想把便签贴到他的病例上，负责带我们的学姐递来一张照片。\n\n“这张是他那节课拍的。老师问，刚才谁没听清？”\n\n最后一排举着三只手。\n\n我又问了一句：“他们三个坐哪儿？”\n\n学姐指指照片。我脸一下红了。都在最后一排呀。\n\n“会不会是离老师太远，教室里又吵？”我写了第二张。\n\n我正要揉掉第一张，弟弟忽然问：“你怎么知道我耳朵就一定好？”\n\n也是。我把两张便签并排贴好。又问：“上同一个老师的课，换到前面听呢？”\n\n学姐点点头，弟弟这才从口袋里掏出第二张纸条，拎起书包往前挪了几排。\n\n“好多了。”\n\n我把写着座位和教室的那张往上挪了一格。弟弟看了看下面那张。\n\n“这张留着？”\n\n“留着。下回我还得问问你，在别的地方听人讲话怎么样。”\n\n他伸手又去摸口袋。\n\n我盯着他的手。\n\n“真没了。”他翻出两只空口袋给我看。",
@@ -25696,44 +27692,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "弟弟最后递回的白牌，应该算进哪道题？",
-      "diagramTitle": "两种数法",
+      "diagramTitle": "同样九张牌，为什么有两个答案",
       "diagramSteps": [
-        "先找星",
-        "再看红",
-        "从红猜星"
+        "看整盒",
+        "从星星出发",
+        "再看无星牌",
+        "从红色出发",
+        "换分母"
       ],
       "diagramStepNotes": [
-        "十张有星牌，九张红。九除以十是九成。",
-        "九张有星，十张无星。一共十九张红牌。",
-        "十九张里九张有星，约占百分之四十七。"
+        "一千张里只有十张带星。",
+        "十张星牌里九张红，检出比例是九成。",
+        "九百九十张无星牌里也有十张红牌。",
+        "两层的红牌合起来，一共十九张。",
+        "现在问红牌里多少带星，答案是十九分之九，约百分之四十七。"
       ],
       "mapping": [
-        "先找星 → 十张有星牌，九张红。九除以十是九成。",
-        "从红猜星 → 十九张里九张有星，约占百分之四十七。"
+        "基础率 → 翻背面才知道星星只占整盒的百分之一",
+        "误报 → 弟弟从下层添进十张牌",
+        "漏掉的那一张 → 白色星牌算进星牌总数，没算进红牌总数"
       ],
       "boundary": "游戏用的是虚构数字。即使筛选规则的检出率和误报率相同，换一批基础率不同的牌，红牌中带星的比例也会变。不能用这里的数判断个人检查结果。",
       "reflection": "假如其他牌都不变，又放进十张带星的牌，其中九张涂红，红牌里有星的比例会怎样变？"
     },
     "module": {
       "intro": "Which question needs the white card?",
-      "diagramTitle": "Two ways to count",
+      "diagramTitle": "Nine cards, two different answers",
       "diagramSteps": [
+        "Count the whole box",
         "Start with stars",
-        "Find all the reds",
-        "Start with red"
+        "Check the rest",
+        "Start with red",
+        "Change the denominator"
       ],
       "diagramStepNotes": [
-        "Nine of the ten starred cards are red. That’s 90%.",
-        "Nine with stars plus ten without makes nineteen.",
-        "Nine of the nineteen red cards have stars, about 47%."
+        "Only ten of a thousand cards have stars.",
+        "Nine of ten starred cards are red. That gives a detection rate of 90%.",
+        "Ten of the 990 cards without stars are also red.",
+        "Across both trays there are nineteen red cards.",
+        "Of those nineteen, nine have stars. That is about 47%."
       ],
       "mapping": [
-        "Start with stars → Nine of the ten starred cards are red. That’s 90%.",
-        "Start with red → Nine of the nineteen red cards have stars, about 47%."
+        "Base rate → The backs reveal that just 1% of the box has stars.",
+        "False positives → Her brother adds ten cards from the lower tray.",
+        "Missed case → The white star card belongs in the star count but not the red count."
       ],
       "boundary": "These numbers are fictional. Even with the same true-positive and false-positive rates, a different base rate changes the share of red cards with stars. The game cannot interpret an individual medical result.",
       "reflection": "Add ten more starred cards, nine of them red, keeping everything else unchanged. How does the share of red cards with stars change?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L112-1",
+        "citation": "The Diagnostic Process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+        "use": "新线索如何影响对一种可能性的判断。"
+      },
+      {
+        "id": "batch-013-L113-1",
+        "citation": "Statistical Guidance on Diagnostic Tests",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+        "use": "如何按参照结果分组，理解筛查指标各自的分母。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L112-1",
+        "citation": "The Diagnostic Process",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+        "use": "How new evidence can change a diagnostic judgement."
+      },
+      {
+        "id": "batch-013-L113-1",
+        "citation": "Statistical Guidance on Diagnostic Tests",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+        "use": "Reference groups and denominators in measures of test performance."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "One more stamp and I’d get a glow-in-the-dark wristband.\n\nThe last game was Find the Stars. On the table was a wooden box with two drawers. A sign on top said, “For every ten cards with stars, our machine finds nine and paints them red.”\n\nA volunteer pointed to the thousand cards it had just sorted. What fraction of the red ones had a star on the back?\n\n“Ninety per cent!” I held out my stamp book.\n\nMy little brother grinned from behind the table. He’d been helping all morning. I should have picked another stall.\n\nHe opened the top drawer. Ten cards, each with a star on the back. He turned them over. Nine red, one white.\n\n“See?”\n\nHe slid the nine reds towards me and opened the bottom drawer. Nine hundred and ninety cards. Not a star among them.\n\n“What have those got to do with me?”\n\nHe turned them over in little batches and picked out ten red ones. He stacked them on top of my nine.\n\n“These are yours too.”\n\nI shuffled all nineteen twice and fanned them out, red side up. I couldn’t tell which had stars.\n\n“Ask me again.”\n\n“How many of the red cards have stars?”\n\n“Nine out of nineteen. Less than half!”\n\nThe volunteer stamped my book. My brother slipped the band round my wrist and kept a firm grip on the clasp.\n\n“My turn. Of the ten cards with stars, how many are red?”\n\nI looked down at my fan of reds and back up at him.\n\nHe turned the white card over and handed it to me, star side up.",
     "storyBodyZh": "还差一枚章，我就能去领那条夜里会发光的手环。\n\n最后一关叫“找星星”。桌上有个两层的木盒。盒盖上贴着一张红纸，写着“十张有星星的牌，机器能挑出九张，涂成红色”。\n\n志愿者指了指刚筛完的一千张牌，叫我猜，红牌背面有星星的占多少。\n\n“九成！”我把盖章本往前一送。\n\n坐在桌子后面的弟弟笑了。他在这儿当了一上午的小帮手。早知道就不来这一摊了。\n\n他拉开上层，十张牌背面都有星星，翻过来九红一白。\n\n“看吧。”我说。\n\n他把九张红的全推给我，又拉开下层。九百九十张，背面一颗星都没有。\n\n“这里面跟我有什么关系？”\n\n他把一小叠一小叠的牌翻过来，挑出十张正面红的，摞在我那九张上头。\n\n“这些也归你呀。”\n\n我把十九张牌洗了两遍，正面朝上，摊成一把扇子。好家伙，还真看不出哪张有星星。\n\n“再问我一次。”我说。\n\n“红牌里，有星星的占多少？”\n\n“十九张里九张。还不到一半呢。”\n\n志愿者笑着盖了章。弟弟把手环往我手腕上一套，捏着搭扣不撒手。\n\n“姐，现在轮到我问了。十张星星牌里，红的占多少？”\n\n我看看自己手里那把红的，又看看他。\n\n他把刚才那张白牌翻过来，星星朝上，递给了我。",
@@ -25807,44 +27841,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "有了报告，为什么还要摊开时刻表？",
-      "diagramTitle": "外公的第三幅画",
+      "diagramTitle": "报告里的好处，外公用得上吗",
       "diagramSteps": [
-        "研究看了谁",
-        "这次能怎样安排",
-        "外公想要什么"
+        "说清目标",
+        "查研究结果",
+        "核对条件",
+        "结合专业判断",
+        "一起比较方案"
       ],
       "diagramStepNotes": [
-        "有稳定的视频连接和私下交谈的地方。",
-        "医生看过记录，确认仍可以来诊室。",
-        "赶上换乘的车，在孩子一出门时就见到他。"
+        "外公希望校门一开，孩子就能见到他。",
+        "报告记录了视频复诊能省下的门诊往返。",
+        "参加研究的人能私下交谈，外公住的房间却有人共用。",
+        "医生查过记录，确认下次也可以到诊室复诊。",
+        "两人把预约和班车对上，找到能赶上放学的时间。"
       ],
       "mapping": [
-        "研究看了谁 → 有稳定的视频连接和私下交谈的地方。",
-        "外公想要什么 → 赶上换乘的车，在孩子一出门时就见到他。"
+        "结果指标 → 报告数了出门几趟，没数等车几分钟",
+        "适用性 → 平板借得到，单独说话的地方难找",
+        "个人目标 → 外公终于赶上了画里的第一幅"
       ],
       "boundary": "这是虚构的例行预约。研究没有测量接孩子的时间，也不能据此为别人决定复诊方式。",
       "reflection": "如果外公有了单独的房间，决定之前还要问哪些事？"
     },
     "module": {
       "intro": "Why open a timetable as well as a report?",
-      "diagramTitle": "Grandad’s third picture",
+      "diagramTitle": "Does the benefit in the report fit Grandad’s day?",
       "diagramSteps": [
-        "Who was studied?",
-        "What would work here?",
-        "What mattered to Grandad?"
+        "Name the goal",
+        "Read the finding",
+        "Check the conditions",
+        "Add clinical judgement",
+        "Decide together"
       ],
       "diagramStepNotes": [
-        "Participants had a reliable connection and a private place to talk.",
-        "After reviewing the notes the doctor confirmed that an in-person visit remained an option.",
-        "Making the connection and being there when the gate opened."
+        "He wants to be there when the school gate opens.",
+        "The report counted clinic trips saved by video visits.",
+        "Participants could talk in private. Grandad shares his room.",
+        "The doctor checks his notes and confirms a clinic visit is still an option.",
+        "They line up the appointment with the bus connection and school pickup."
       ],
       "mapping": [
-        "Who was studied? → Participants had a reliable connection and a private place to talk.",
-        "What mattered to Grandad? → Making the connection and being there when the gate opened."
+        "Outcome measured → The report counts trips, not minutes between buses.",
+        "Applicability → He can borrow a tablet but has nowhere suitable to talk alone.",
+        "Personal goal → Grandad makes it into the first picture."
       ],
       "boundary": "This routine appointment and study are fictional. The report didn’t measure pickup times or decide how anyone else should receive care.",
       "reflection": "If Grandad had a private room, what else might you ask before making a decision?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L114-1",
+        "citation": "Evidence-based medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9190027/",
+        "use": "研究证据和专业判断怎样进入同一次决定。"
+      },
+      {
+        "id": "batch-013-L114-2",
+        "citation": "What it is and what it isn't",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2349778/",
+        "use": "证据的适用性和当事人的处境、意愿。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L114-1",
+        "citation": "Evidence-based medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9190027/",
+        "use": "Combining research evidence and clinical expertise."
+      },
+      {
+        "id": "batch-013-L114-2",
+        "citation": "What it is and what it isn't",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2349778/",
+        "use": "Applying evidence in light of individual circumstances and preferences."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "My grandson drew me a map for school pickup. There’s only one gate. He drew it three times.\n\nFirst picture, a crowd of stick figures. Second picture, four left. Third picture, one. Underneath, in uneven letters, “When Grandad gets here.”\n\nI took the map along to ask Dr Lin about the time of my next visit.\n\n“Maybe we can save you the bus ride altogether.” She slid a report across the desk. Some people who’d had routine follow-ups by video had saved a trip to the clinic.\n\nFine by me. “Do you have your own device for video calls at home?” she asked.\n\n“Sure. I use my roommate’s tablet. Only he likes to lean over and watch. You ask one question and you’ll get three answers out of him.”\n\n“Could you close a door and speak in private?”\n\nWe share a room. That left the bathroom.\n\n“Were the people in your report in the same boat?”\n\nShe went back to the start. To join the study you needed a reliable video connection and somewhere private to talk.\n\nI got the map out.\n\n“Leaving here I always catch the first bus. I miss my connection by two minutes and it’s twenty till the next one. Did they count that?”\n\nShe checked. “Just trips saved.”\n\nShe looked through my notes. Coming to the clinic would still work for my next visit. We put the timetable between us and moved the appointment up half an hour.\n\nNext time I got the earlier bus. When the school gate opened I could see my grandson up on tiptoe, searching the crowd.\n\nI held his map above my head and waved the crowd of stick figures at him.\n\n“Picture one!” came a shout from inside.",
     "storyBodyZh": "外孙给我画了张接他放学的地图。学校只有一扇大门，他画了三遍。\n\n第一幅，门口一大群小人。第二幅，还剩四个。第三幅，只剩一个，底下歪歪扭扭写着“外公来的时候”。\n\n我把这张纸揣进兜，去跟林医生商量下次复诊的时间。\n\n“有个办法，可能连车都不用坐了。”她把一份报告推过来。有人用视频做例行复诊，少跑了一趟门诊。\n\n我说好呀。她又问我，家里有自己的设备接视频吗？\n\n“能。老曹那台平板我也用。就是他爱凑过来看，您说一句，他能在旁边替我答三句。”\n\n“能关上门单独聊吗？”\n\n我跟老曹合住一间屋。能关上门的地方只剩厕所。\n\n我问她：“报告里那些人，跟我一样吗？”\n\n她翻回头找了找。要参加这项研究，先得能稳定接通视频，还得有能私下说话的地方。\n\n我把画拿了出来。\n\n“我从您这儿出去，头一趟车准赶得上。第二趟差两分钟，下一班得等二十分钟。您那报告里，有没有算过这个？”\n\n她低头核了核。“只数了少跑几趟。”\n\n她看过我的记录，说下回照旧来诊室也合适。我们对着时刻表，把预约往前挪了半个钟头。\n\n下次复诊那天，我赶上了早一班车。放学铃一响，大门一开，外孙挤在人堆里，踮着脚往外找。\n\n我赶紧把他的画举过头顶，照着第一幅那群小人，晃了晃。\n\n“第一张！”有人在里面喊。",
@@ -25926,44 +27998,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "拿掉第一只碗，还能看见什么？",
-      "diagramTitle": "三个班次的汤",
+      "diagramTitle": "把三个班次放在同一条时间线上",
       "diagramSteps": [
-        "早班记录",
-        "午班记录",
-        "晚班所见"
+        "找原先的样子",
+        "追踪变化",
+        "核实眼前所见",
+        "把两条线放一起",
+        "把疑问交给人"
       ],
       "diagramStepNotes": [
-        "空碗。病人先问明天有没有。",
-        "剩一半。有人问，他才说好喝。",
-        "汤面看着没变。问了三个问题，都听到同一句话。"
+        "早班记录里，病人喝完了汤，还主动问明天有没有。",
+        "到午班，碗里剩了一半，等人来问才开口。",
+        "再看送餐照片，晚班的汤面似乎还在原处。",
+        "碗里的汤越剩越多，回答也越来越单一。",
+        "说明记录和亲眼所见的区别，请带教护士一起复核。"
       ],
       "mapping": [
-        "早班记录 → 空碗。病人先问明天有没有。",
-        "晚班所见 → 汤面看着没变。问了三个问题，都听到同一句话。"
+        "比较起点 → 早班卡上的空碗",
+        "不确定之处 → 看着一样满，还不知道晚饭有没有换汤",
+        "交接内容 → 妹妹放下绿贴纸，说出了三个相同的回答"
       ],
       "boundary": "这是模拟情境，单凭这些细节说不出原因。真实情况需要专业评估，故事不提供评分或处置建议。",
       "reflection": "把三张卡打乱，哪一条时间信息最值得补回去？"
     },
     "module": {
       "intro": "What would be lost without the first bowl?",
-      "diagramTitle": "Soup across three shifts",
+      "diagramTitle": "What changes across three shifts?",
       "diagramSteps": [
-        "Morning note",
-        "Lunch note",
-        "Evening observation"
+        "Find a starting point",
+        "Follow the change",
+        "Check the present",
+        "Compare both patterns",
+        "Pass on the question"
       ],
       "diagramStepNotes": [
-        "An empty bowl. The patient asks about tomorrow.",
-        "Half left. He says he likes it when asked.",
-        "The level looks unchanged. Three different questions get the same reply."
+        "In the morning record the patient finishes his soup and asks for more tomorrow.",
+        "By midday half remains and he speaks only when asked.",
+        "The evening soup appears level with the delivery photo.",
+        "More soup seems to remain and the replies become less varied.",
+        "Separate earlier reports from direct observations and ask the teaching nurse to review them."
       ],
       "mapping": [
-        "Morning note → An empty bowl. The patient asks about tomorrow.",
-        "Evening observation → The level looks unchanged. Three different questions get the same reply."
+        "Baseline → The empty bowl on the morning card.",
+        "Uncertainty → Was the evening soup even the same kind?",
+        "Handover → Instead of a green sticker, the girl reports three identical replies."
       ],
       "boundary": "These simulated observations cannot establish a cause. Real situations require professional assessment. The story gives no scoring or treatment advice.",
       "reflection": "If you shuffled the cards, which detail about timing would you want restored first?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L115-1",
+        "citation": "NEWS2",
+        "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+        "use": "标准化观察和识别病情变化的背景。汤碗是虚构的课堂道具。"
+      },
+      {
+        "id": "batch-013-L115-2",
+        "citation": "National Early Warning Score",
+        "url": "https://www.england.nhs.uk/ourwork/clinical-policy/sepsis/nationalearlywarningscore/",
+        "use": "专业评估中的记录、沟通与复核。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L115-1",
+        "citation": "NEWS2",
+        "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+        "use": "Background on standardised observations and deterioration. The bowl is a fictional teaching prop."
+      },
+      {
+        "id": "batch-013-L115-2",
+        "citation": "National Early Warning Score",
+        "url": "https://www.england.nhs.uk/ourwork/clinical-policy/sepsis/nationalearlywarningscore/",
+        "use": "Recording and communicating changes for clinical review."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The man in bed was sleeping peacefully. My little sister leaned in and shouted into his ear. “Feeling any better?”\n\n“All good.”\n\n“Did you eat lunch?”\n\n“All good.”\n\n“Can you say anything else?”\n\n“All good.”\n\nShe lifted the blanket. A label on the sole of his foot read “Teaching equipment, No. 7.”\n\nIt was open day at the nursing school. We had three minutes to play the evening nurses and tell the next shift what we’d seen. My sister peeled a green Done sticker off its backing.\n\n“He’s fine. Doesn’t talk much.”\n\nThere was a prop bowl by the bed, full to the brim. I started to pick it up. My sister stopped me.\n\n“Leave that. He had plenty to say this morning.”\n\nShe found the card from the morning shift. It showed an empty bowl. Underneath, a note saying he’d greeted the nurse by asking if he could have that soup again tomorrow.\n\nOn the lunch card half the soup was left. He’d said he liked it when someone asked him.\n\n“Has he had any of this bowl?” she asked.\n\nThe nurse running the activity showed us a photo from when supper arrived. My sister checked against the rim. The level looked exactly the same.\n\nOur replacements came in. She slid both cards to the left and pointed at the bowl.\n\n“Those two are someone else’s notes. This time the bowl still looked full to us. The morning card says he started a conversation. Since we got here he’s only said ‘All good’ three times.”\n\n“What’s wrong with him?”\n\nMy sister looked at me. I didn’t know either.\n\nShe put the green sticker down and made room beside her.\n\n“Let’s tell the nurse together. I want to ask if they changed the soup at supper.”",
     "storyBodyZh": "病床上的叔叔睡得好好的，妹妹凑到他耳朵旁边，大声问：“您好点儿没有？”\n\n“都好。”\n\n“午饭吃了吗？”\n\n“都好。”\n\n“您会说别的吗？”\n\n“都好。”\n\n妹妹掀开被子。叔叔的脚底板上贴着一张标签，写着“教学用具，七号”。\n\n这是护理学院开放日。我们有三分钟，扮演晚班护士，把看到的事讲给下一班听。妹妹揭开绿贴纸就要往记录本上贴。\n\n“病人挺好，就是不爱说话。”\n\n床头摆着一只道具碗，装得满满的。我正要端起来，妹妹拦住了我。\n\n“先别收。这位叔叔早上可爱说话了。”\n\n她找出早班留下的那张卡。上面画着一只空碗，下面写着，病人一见人来就问，明天还能喝这个汤吗？\n\n午班的卡上，汤剩了一半。有人问他好不好喝，他才说了句好喝。\n\n“现在这碗，真是一口没动？”妹妹问。\n\n带教护士翻出送餐时的照片。妹妹贴着碗沿比了一下，汤面看着还在同一个地方。\n\n下一班的小朋友进来了。妹妹把两张卡往左一推，指着床头那碗汤。\n\n“前两次是别人写的。这次我们看见，汤还这么满。还有，卡上说他先开口问过。我们来了以后，他只回答了三句‘都好’。”\n\n“那他怎么了？”\n\n妹妹看看我。我也不知道。\n\n她把绿贴纸放回桌上，往旁边挪了个位置。\n\n“咱们一起跟护士老师说一遍吧。我还想问问，晚饭换汤了吗？”",
@@ -26037,44 +28147,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "红夹子里那一页还没到，今天能先做什么？",
-      "diagramTitle": "电梯口停下来的几分钟",
+      "diagramTitle": "离开病房后，谁接着办",
       "diagramSteps": [
-        "旧清单",
-        "待回结果",
-        "两段楼梯"
+        "问本人",
+        "查信息",
+        "分清责任",
+        "验证能否做到",
+        "确认接上了"
       ],
       "diagramStepNotes": [
-        "核对并换成适用的那份。",
-        "说清谁负责查看，谁来联系，妈妈有问题能打给谁。",
-        "出发前由接手的人确认知道这件事。"
+        "妈妈想回自己的床上睡，还惦记没出的结果。",
+        "把夹子里的旧清单换成核对过的那份。",
+        "结果出来谁看、谁打电话，分别落实到人。",
+        "回家要上两段楼梯，来接的人也得知道。",
+        "来人主动提到楼梯，约好的电话也打来了。"
       ],
       "mapping": [
-        "旧清单 → 核对并换成适用的那份。",
-        "两段楼梯 → 出发前由接手的人确认知道这件事。"
+        "信息连续 → 红夹子里的清单还停在上星期",
+        "责任空缺 → “结果出来后联系”后面只画了条横线",
+        "本人参与 → 妈妈自己念过电话，圈出联系人的名字"
       ],
       "boundary": "这是虚构的交接情境。信息共享范围、出院安排和责任分配须依实际需要和服务规定确认，签名本身不能代替落实。",
       "reflection": "如果原来的联系人换班了，接下来要和谁核实哪件事？"
     },
     "module": {
       "intro": "What could be settled before the missing page arrived?",
-      "diagramTitle": "A pause at the lift",
+      "diagramTitle": "Who takes over after the ward?",
       "diagramSteps": [
-        "Old list",
-        "Pending result",
-        "Two flights"
+        "Ask Mum",
+        "Check the information",
+        "Assign the work",
+        "Test the plan",
+        "Confirm the handover"
       ],
       "diagramStepNotes": [
-        "Check which list applies and replace the old copy.",
-        "Establish who will review it, who will call and whom Mum can reach.",
-        "Before departure, the person taking over acknowledges the stairs."
+        "She wants her own bed and an answer about the pending result.",
+        "Replace the old list with the verified one.",
+        "Identify who will read the result and who will call.",
+        "Getting home involves two flights of stairs. Does the person meeting her know?",
+        "The person collecting her mentions the stairs. The promised call comes through."
       ],
       "mapping": [
-        "Old list → Check which list applies and replace the old copy.",
-        "Two flights → Before departure, the person taking over acknowledges the stairs."
+        "Continuity of information → The red folder still holds last week’s list.",
+        "Gap in responsibility → A dash stands where a name should be.",
+        "Participation → Mum reads the number and circles the name herself."
       ],
       "boundary": "This handover is fictional. Sharing information, planning discharge and assigning responsibility depend on individual needs and service rules. Signatures alone cannot ensure follow-through.",
       "reflection": "If the contact person went off shift, what would you confirm and with whom?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L116-1",
+        "citation": "Communication during patient handovers",
+        "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf?sfvrsn=7a54c664_8",
+        "use": "交接时的信息传递、核实和责任衔接。"
+      },
+      {
+        "id": "batch-013-L116-2",
+        "citation": "Integrated people-centred care",
+        "url": "https://www.who.int/health-topics/integrated-people-centered-care",
+        "use": "围绕当事人的需要协调不同环节。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L116-1",
+        "citation": "Communication during patient handovers",
+        "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf?sfvrsn=7a54c664_8",
+        "use": "Sharing information, checking understanding and transferring responsibility during handovers."
+      },
+      {
+        "id": "batch-013-L116-2",
+        "citation": "Integrated people-centred care",
+        "url": "https://www.who.int/health-topics/integrated-people-centered-care",
+        "use": "Coordinating services around the person receiving care."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The lift doors opened. Mum pressed a hand down on the arm of her wheelchair. “Wait.”\n\n“There’s one more page for the red folder,” she said.\n\nI held the button. The car was downstairs. Six patients were due home before the road closed. Only Mum’s green Ready to Leave square was left on the nurses’ board. I had the red folder under my arm.\n\n“Which page?”\n\n“The one that won’t be ready for a couple of days. Who’s going to read it for me?”\n\nI turned to the last page. “Call when result arrives.” A blank line. Further in, there was the old list from last week.\n\nI let go of the button. The nurse wheeled Mum back. We spread the papers across a desk and the calls began. Replace the list, check it through, find out who would review the result and who would phone. When we got to the journey home I pointed to her address.\n\n“Two flights of stairs.”\n\nMum sighed. She’d been through all this six times today.\n\n“On the seventh go, I get to ask,” she said. “I just want to sleep in my own bed. Who can I call when I get there?”\n\nThe nurse showed her the page with a name and a number. Mum read them aloud and circled the name.\n\nBy the time the stairs were sorted the road had closed. Mum stayed one more night. Someone couldn’t get in for the next shift. The nurse who’d helped us with the calls covered for them and lost a day off.\n\nNext morning, before we’d even set out, the person who came for Mum said, “I know about the stairs.”\n\nTwo days later the phone rang. As she listened to the result, Mum tapped the circle on the page.\n\nThree weeks later there were two more pages in the red folder. Five teams had signed beside the jobs they’d taken on. Mum threaded white cord through the old pages and the new.\n\n“Still want a seventh go at telling your story?”\n\n“Oh, yes. I want to tell them what time I woke up after that first night back in my bed.”",
     "storyBodyZh": "电梯门一开，妈妈把手往轮椅扶手上一按。“等等。”\n\n“红夹子里，还有一张呢？”\n\n我按着电梯按钮。车在楼下等。今天有六位病人要赶在封路前回家。白板上就剩妈妈那一格还挂着待出发的绿牌。红文件夹就在我胳膊底下。\n\n“哪张啊？”\n\n“过两天才出来的那张。谁替我看？”\n\n我翻到最后一页。“结果出来后联系。”后面留着一道短横线。再往前翻，夹的还是上星期那张旧清单。\n\n我松开按钮，护士推着妈妈掉了头。红夹子往桌上一摊，电话一个接一个打了出去。换清单，核对，问清谁看结果、谁来打电话。讲到送她回家，我指指地址那一栏。\n\n“还有两段楼梯。”\n\n妈妈叹了口气。今天，这些事她已经讲了六遍。\n\n“第七遍，该我问你们了。”她说，“我就想回自己床上睡个觉。回去以后有事，我能找谁？”\n\n护士把写着名字和电话的那一页翻给她看。妈妈从头念了一遍，拿笔在名字旁边打了个圈。\n\n等楼梯那头也安排好，路封了。妈妈又住了一晚。封路后，有人赶不来接班。陪我们打电话的护士顶了班，少休了一天。\n\n第二天，还没出发，来接她的人就说：“上楼的事我知道了。”\n\n又过了两天，电话响了。妈妈一边听结果，一边点了点纸上那个圈。\n\n三个星期后，红夹子里多了两页纸。五个小组都在自己接手的地方签了名。妈妈用白绳把新纸旧纸穿在一起。\n\n“以后还讲不讲第七遍？”\n\n“讲呀。我要跟他们讲讲，我那天一觉睡到了几点。”",
@@ -26154,44 +28302,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "两次点头，妈妈分别听懂了什么？",
-      "diagramTitle": "还空着的方框",
+      "diagramTitle": "点了头，双方说的是同一件事吗",
       "diagramSteps": [
-        "原来的意思",
-        "核实选择",
-        "她的顾虑"
+        "听听本人的理解",
+        "找出分歧",
+        "摆出可选办法",
+        "让顾虑说出来",
+        "留给本人决定"
       ],
       "diagramStepNotes": [
-        "电话通知日期，之后仍去诊所。",
-        "这次可以在电话中谈完，也可以约到现场。",
-        "听漏时如何求助，来一趟是否方便，都要问清楚。"
+        "妈妈以为电话只用来通知到诊所的日期。",
+        "对方说的是在电话里完成这次会面。",
+        "这次也可以约好时间当面谈。",
+        "漏听一句怎么办，跑一趟方不方便，会影响选择。",
+        "先回答她的问题，再听她愿意怎么安排。"
       ],
       "mapping": [
-        "原来的意思 → 电话通知日期，之后仍去诊所。",
-        "她的顾虑 → 听漏时如何求助，来一趟是否方便，都要问清楚。"
+        "模糊信号 → 同样点头，心里想的可能不同",
+        "检验理解 → 让妈妈用自己的话讲一遍电话会面",
+        "个人取舍 → 妈妈关心听漏时怎么求助"
       ],
       "boundary": "这里只讨论一次可选择形式的例行预约。真实的医疗同意涉及哪些选择、风险和考虑时间，要结合实际情况。",
       "reflection": "如果妈妈决定当面谈，你会怎么确认她最在意的事得到了回应？"
     },
     "module": {
       "intro": "What did Mum understand each time she nodded?",
-      "diagramTitle": "An empty box",
+      "diagramTitle": "What exactly did the nod mean?",
       "diagramSteps": [
-        "Initial expectation",
-        "Actual choice",
-        "Her priorities"
+        "Hear her account",
+        "Find the gap",
+        "Lay out the options",
+        "Invite concerns",
+        "Return the decision"
       ],
       "diagramStepNotes": [
-        "The call gives a date for a later trip.",
-        "This appointment could take place by phone or in person.",
-        "She wants to know about help if she misses a word and the practicalities of travel."
+        "Mum expects a call giving her a clinic date.",
+        "The woman at the desk means the visit itself could happen by phone.",
+        "She could also book a meeting in person.",
+        "Missing a word and making a trip matter to her choice.",
+        "Answer her questions and ask which arrangement she wants."
       ],
       "mapping": [
-        "Initial expectation → The call gives a date for a later trip.",
-        "Her priorities → She wants to know about help if she misses a word and the practicalities of travel."
+        "Ambiguous signal → Two nods can mean different things.",
+        "Check understanding → Mum describes the phone visit in her own words.",
+        "Personal priority → She asks how to get help if she misses a word."
       ],
       "boundary": "This is a choice of format for one routine visit. Options, risks and time to consider actual medical decisions depend on the circumstances.",
       "reflection": "If Mum chose to come in, how could you check that her main concern had been heard?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L117-1",
+        "citation": "Informed Consent and Shared Decision Making in Obstetrics and Gynecology",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/informed-consent-and-shared-decision-making-in-obstetrics-and-gynecology",
+        "use": "理解选项和自愿选择在共同决策中的作用。"
+      },
+      {
+        "id": "batch-013-L117-2",
+        "citation": "The seven principles of decision making and consent",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent",
+        "use": "为什么同意需要持续沟通并容许当事人提出问题。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L117-1",
+        "citation": "Informed Consent and Shared Decision Making in Obstetrics and Gynecology",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/informed-consent-and-shared-decision-making-in-obstetrics-and-gynecology",
+        "use": "Understanding the options and choosing voluntarily in shared decisions."
+      },
+      {
+        "id": "batch-013-L117-2",
+        "citation": "The seven principles of decision making and consent",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent",
+        "use": "Consent as an ongoing conversation with room for questions."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Your next routine visit. Phone or in person?” Mum nodded. “Phone sounds good.”\n\nI whipped the cap off my pen. One signature and I could save half a day’s leave next time.\n\nThe woman at the desk turned the form towards Mum. “Where were you thinking of taking the call?”\n\n“On the bus would be fine. Just tell me what day to come. Speak slowly, though. I’ll have to find a pen.”\n\nMy hand stopped in mid-air.\n\nThe woman pointed to a line on the form. “That phone call would be the whole appointment. No need to come in that day.”\n\n“We wouldn’t even see each other?”\n\n“For this visit you can choose. If you’d like to come in, we can book that too.”\n\nMum turned to me. “You said it’d save you half a day off work?”\n\nI felt my face warm up. She hadn’t even taken the pen and I’d already edited my shift calendar.\n\nI put my phone away. “Would you like to come in?”\n\n“Last time I couldn’t catch something, I made a sign with my hand and the doctor wrote it down for me. Where’s he going to write it over the phone?”\n\nThe woman asked if Mum would prefer the bus trip or wanted to find out what help was available if she missed something on a call. Mum wanted to ask about both and check the bus times at home.\n\n“Can I leave the boxes blank today?”\n\n“Yes. Check with us tomorrow about which times are still open.”\n\n“If we speak on the phone, that counts as the visit. If I want to sit here and talk, I book a visit here. Have I got that right?”\n\n“Yes,” said the woman. Mum nodded a second time.\n\nI put the cap back on.\n\n“Shall I call for you tomorrow, Mum?”\n\n“No thanks.” She folded the unsigned form. “I want to ask if I can have the important bits in writing too.”",
     "storyBodyZh": "“下回例行见面，电话里谈还是来一趟？”妈妈点点头，说：“电话好。”\n\n我立刻拔掉笔帽。只要签了字，下回我就能少请半天假。\n\n窗口里的姑娘却把表转了个方向，问妈妈：“阿姨，您打算在哪儿接这个电话？”\n\n“车上也行。告诉我几号来就行。你们打慢一点儿，我得找支笔。”\n\n我的笔停在半空。\n\n姑娘指了指表上那一行。“这个电话就把下回见面要说的事都谈完了。那天您就不用再来了。”\n\n“连面也不见？”\n\n“这一回可以选。您想来，咱们也能约到这里。”\n\n妈妈回过头看我。“你不是说能省半天假吗？”\n\n我有点儿难为情。她连笔都还没接，我已经在手机上改好排班了。\n\n我把手机收起来。“您想见面谈？”\n\n“上回我没听清，拿手比画了一下，医生就在纸上写给我了。打电话，他往哪儿写？”\n\n姑娘问她，更愿意坐车过来，还是先问问电话里没听清时能怎么帮忙。妈妈说两样都想问清楚，回家还要看看班车时间。\n\n“今天不勾行吗？”\n\n“行。明天再问还有哪些时间。”\n\n“电话谈完，这趟就算见过了。想坐在这儿谈，就得约到这儿。对吧？”\n\n“对。”姑娘说。妈妈点了第二次头。\n\n我把笔帽扣上。\n\n“妈，明天我帮你打？”\n\n“不用。”她把那张没签字的表折好。“我要自己问，要紧的那几句话，能不能也写下来给我？”",
@@ -26265,44 +28451,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "十三张变八张，省掉了什么？",
-      "diagramTitle": "同样二十张明信片",
+      "diagramTitle": "筛选线升高后，哪两笔数变了",
       "diagramSteps": [
-        "线在低处",
-        "线在高处",
-        "看人手"
+        "先核底数",
+        "低线复看十三张",
+        "高线复看八张",
+        "分两组计算",
+        "比较代价"
       ],
       "diagramStepNotes": [
-        "有折痕找对九张，敏感度90%。没折痕放过六张，特异度60%。",
-        "有折痕找对七张，敏感度70%。没折痕放过九张，特异度90%。",
-        "人手多了，小林愿意多看几张，少漏掉折痕。"
+        "清单确认十张有折痕，十张没有。",
+        "九张有折痕，四张光滑。",
+        "七张有折痕，一张光滑。",
+        "敏感度从90%降到70%，特异度从60%升到90%。",
+        "少看五张的同时，多漏了两张有折痕的。"
       ],
       "mapping": [
-        "线在低处 → 有折痕找对九张，敏感度90%。没折痕放过六张，特异度60%。",
-        "看人手 → 人手多了，小林愿意多看几张，少漏掉折痕。"
+        "参照标准 → 事先和邮局老师核过的清单",
+        "漏检的后果 → 折痕横过日期，十六号和十八号难分",
+        "可用人手 → 两位志愿者来了，小林把线调回去"
       ],
       "boundary": "这里已知每张的实际情况。问被挑出来的卡里多少真有折痕，分母又要换成所有挑出来的卡。",
       "reflection": "如果只让小林看八张，他要多漏掉几张带折痕的卡？"
     },
     "module": {
       "intro": "What did we lose by going from thirteen to eight?",
-      "diagramTitle": "Same twenty postcards",
+      "diagramTitle": "What changes when the cutoff rises?",
       "diagramSteps": [
-        "Lower line",
-        "Higher line",
-        "Extra hands"
+        "Establish the truth",
+        "Low cutoff, thirteen checks",
+        "High cutoff, eight checks",
+        "Calculate by group",
+        "Weigh the cost"
       ],
       "diagramStepNotes": [
-        "Nine of ten creased cards found, 90% sensitivity. Six of ten smooth cards left alone, 60% specificity.",
-        "Seven of ten creased cards found, 70% sensitivity. Nine of ten smooth cards left alone, 90% specificity.",
-        "Tom can check more cards and miss fewer creases."
+        "The list confirms ten creased and ten smooth cards.",
+        "Nine are creased and four smooth.",
+        "Seven are creased and one smooth.",
+        "Sensitivity drops from 90% to 70%. Specificity rises from 60% to 90%.",
+        "Five fewer checks come with two extra missed creases."
       ],
       "mapping": [
-        "Lower line → Nine of ten creased cards found, 90% sensitivity. Six of ten smooth cards left alone, 60% specificity.",
-        "Extra hands → Tom can check more cards and miss fewer creases."
+        "Reference standard → The list was checked with the post office beforehand.",
+        "Cost of a miss → A crease makes the 18th look like the 16th.",
+        "Available help → Two volunteers arrive and Tom lowers the cutoff again."
       ],
       "boundary": "The true condition of each card is known here. Asking how many flagged cards really have creases would use all flagged cards as the denominator.",
       "reflection": "If Tom can check just eight, how many additional creased cards will he miss?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L113-1",
+        "citation": "Statistical Guidance on Diagnostic Tests",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+        "use": "按参照结果计算敏感度和特异度。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L113-1",
+        "citation": "Statistical Guidance on Diagnostic Tests",
+        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+        "use": "Calculating sensitivity and specificity against a reference standard."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Thirteen more?” Tom clapped his magnifying glass down on the table. “My eyes are going to cross.”\n\nWe were helping the post office with a weekend exhibition. First we scanned the old postcards. If the machine suspected a crease, we got the original out to check we’d copied the writing across it correctly.\n\nThe higher the score, the more likely the machine thought it had found a crease. Tom dragged a line up the screen. We only had to check cards above the line. Thirteen became eight.\n\n“Five fewer!” He picked up his tea.\n\nI took his cup. He was going to need his fingers.\n\n“Those last twenty were my test cards.”\n\nI opened a list I’d already checked with the postmaster. Ten creased, ten smooth. With the line down low the machine had caught nine of the creased ones. It had also sent us four smooth ones. No wonder Tom was tired.\n\nAnd now? Just one smooth card in the eight.\n\n“What’s wrong with that?”\n\n“How many creased ones are still out there?”\n\nTom counted on his fingers. “Three?”\n\nWe dug out the three we’d missed. On the oldest, someone had written “I’ll meet you at the station.” Was that a 16 or an 18? A crease ran straight through the second digit.\n\nTwo volunteers came over from the stamp table to ask if we needed a hand.\n\nTom dragged the line back down and took his tea from me.\n\n“How’s your eyesight?”\n\nOne of them tilted the card under the lamp and pointed to a little loop peeping out below the crease.\n\n“See the other loop up top? Eighteenth. Turn up on the sixteenth and you’d spend two days at the station.”",
     "storyBodyZh": "“又来十三张？”小林把放大镜往桌上一扣。“我眼睛都快看成斗鸡眼了。”\n\n周六我们替邮局做展览。旧明信片要先扫进电脑，机器觉得哪张可能有折痕，我们就把原件找出来复看，免得把折痕上的字抄错。\n\n分数越高，机器越怀疑有折痕。小林把屏幕上的横线往上一拖。线以上才用人看。十三张立刻变成八张。\n\n“省了五张！”他端起了茶杯。\n\n我接过他的杯子，给他腾出手来算一笔账。\n\n“刚才那二十张，是我留着试机器的。”\n\n我翻开早就跟邮局老师对过的清单。十张真有折痕，十张没有。线还在下面的时候，有折痕的抓到了九张，没折痕的也叫进来四张。难怪他累。\n\n现在呢？八张里头，只有一张没折痕。\n\n“这不是挺好吗？”\n\n“那真有折痕的，外头还剩几张？”\n\n小林掰了掰指头。“三张？”\n\n我们一起把漏掉的三张翻出来。最旧的那张上，有人写着“我在车站等你”。日期写的是16号还是18号？一道折痕，正好横在第二个数字上。\n\n隔壁两位志愿者收好邮票过来问，还有没有活儿。\n\n小林把线拖了回去，把茶杯从我手里接过去。\n\n“你们俩，眼神好不好？”\n\n其中一位把片子往灯下一侧，指着折痕下面露出的半个小圈。\n\n“你看上头，还有一个。十八号。十六号去，得在车站多等两天。”",
@@ -26374,44 +28586,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "同样找出五只鸟，误报一样多吗？",
-      "diagramTitle": "一盏灯和两张纸",
+      "diagramTitle": "改了报法，还是看得更清楚了",
       "diagramSteps": [
-        "第一轮，只算看清的",
-        "同一轮，加上好像有的",
-        "移灯后，只算看清的"
+        "保留原始回答",
+        "先定严格标准",
+        "只改计分",
+        "固定标准再比",
+        "检查其他原因"
       ],
       "diagramStepNotes": [
-        "找对三张，误报两张。",
-        "找对五张，误报四张。",
-        "找对五张，误报一张。"
+        "每张卡都记下看清、好像有或没看见。",
+        "有灯影时，只算看清，找对三张、误报两张。",
+        "同一张记录把“好像有”也算上，找对五张、误报四张。",
+        "移灯后仍只算看清，找对五张、误报一张。",
+        "换没见过的卡再试，减少记住旧卡的影响。"
       ],
       "mapping": [
-        "第一轮，只算看清的 → 找对三张，误报两张。",
-        "移灯后，只算看清的 → 找对五张，误报一张。"
+        "干扰 → 练习卡抽走了，玻璃上还留着半边翅膀",
+        "判定门槛 → 犹豫的答案算不算数",
+        "辨认线索 → 七号卡的三根羽毛尖原来藏在灯影下"
       ],
       "boundary": "这次结果符合反光会妨碍辨认的猜想。用过的卡再看一遍，也可能认得更熟。",
       "reflection": "如果还能请一组新同学来，你会怎样安排两种灯光的先后？"
     },
     "module": {
       "intro": "Five birds twice. Were the false alarms the same?",
-      "diagramTitle": "One lamp, two sheets",
+      "diagramTitle": "A different decision or a clearer view?",
       "diagramSteps": [
-        "First round, clear only",
-        "Same round, include maybes",
-        "Lamp moved, clear only"
+        "Keep the raw responses",
+        "Start strictly",
+        "Rescore the same sheet",
+        "Hold the rule fixed",
+        "Check other explanations"
       ],
       "diagramStepNotes": [
-        "Three hits and two false alarms.",
-        "Five hits and four false alarms.",
-        "Five hits and one false alarm."
+        "Record clear, maybe or absent for each card.",
+        "With glare, counting only clear sightings gives three hits and two false alarms.",
+        "Including maybes gives five hits and four false alarms.",
+        "After moving the lamp, clear sightings give five hits and one false alarm.",
+        "Fresh cards could reduce the effect of familiarity."
       ],
       "mapping": [
-        "First round, clear only → Three hits and two false alarms.",
-        "Lamp moved, clear only → Five hits and one false alarm."
+        "Interference → Half a wing remains after the practice card is removed.",
+        "Decision threshold → Does a maybe count?",
+        "Visual evidence → Three feather tips on card seven were under the reflection."
       ],
       "boundary": "The result fits the idea that glare made birds harder to distinguish. Familiarity with the cards could also have helped.",
       "reflection": "With a fresh group of visitors, how could you vary the order of the lighting conditions?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L118-1",
+        "citation": "Clinical Performance Assessment for Radiology Devices",
+        "url": "https://www.fda.gov/media/77642/download",
+        "use": "读图者、病例和计分条件如何影响表现评估。"
+      },
+      {
+        "id": "batch-013-L118-2",
+        "citation": "ROC analysis in medical imaging",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20821157/",
+        "use": "判定阈值与命中和误报的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L118-1",
+        "citation": "Clinical Performance Assessment for Radiology Devices",
+        "url": "https://www.fda.gov/media/77642/download",
+        "use": "The role of readers, cases and scoring conditions in performance studies."
+      },
+      {
+        "id": "batch-013-L118-2",
+        "citation": "ROC analysis in medical imaging",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20821157/",
+        "use": "How hit and false alarm rates vary with a decision threshold."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "I can spot a single feather through glass. Yet somehow I’d made a mistake about a wing as big as my hand.\n\nThe volunteer took out the practice card. Nothing behind the glass. Half a wing still hanging there.\n\nI turned round. Lampshade.\n\nNext came twelve cards, six with birds and six blank. I asked him to leave the lamp alone for now and give me some paper. For each card I wrote down the number in the corner and a verdict. Saw it clearly. Maybe. Nothing.\n\n“Do maybes count?” I asked.\n\n“What do you think?”\n\nHe covered the answers, moved the lamp away and shuffled the cards. Only when I’d finished a second sheet did he show me the key.\n\nCounting just the clear sightings in round one, I’d found three birds and called two blanks birds as well. If I counted my maybes too, I’d found five birds.\n\nI was about to claim my prize when he drew circles round two more blanks I’d mistaken for birds.\n\n“Let’s stick to the old rule. Clear sightings only.” I checked my second sheet.\n\nFive birds. Just one false alarm.\n\nI asked to see card seven again. I’d written “maybe” the first time. Right where the reflection had been I could make out the tips of three tiny feathers.\n\nThe volunteer looked at the instructions, now in the dark, and reached for the lamp.\n\n“No, no. Leave it to me!”\n\nI carried the sign over to the light. On my way back I stopped at the pile of cards.\n\n“Got any I haven’t seen yet?”",
     "storyBodyZh": "我眼尖，能隔着玻璃认出一根羽毛。偏偏这只鸟，翅膀有巴掌大，我居然认错了。\n\n志愿者把练习卡抽走。玻璃后面空了，那半边翅膀还在。\n\n我一回头，是灯罩。\n\n接下来有十二张卡，六张有鸟，六张空白。我央求他先别动灯，给我张纸。每翻一张，我就照卡片右下角的编号记一笔。看清了，好像有，没看见。\n\n“好像有，算不算？”我问。\n\n“你说呢？”\n\n他捂住答案，挪开了灯，又把卡洗了一遍。等我把第二轮也记完，他才把答案单掀开。\n\n头一轮，只算看清的，我找出了三只鸟，还把两张空白认成了鸟。把“好像有”也算进去，我一下找到了五只。\n\n我刚想讨奖品，他在两张误认的空白旁边，又圈出两张误认的空白。\n\n“那还是照老规矩，只算看清的。”我往第二张纸上一瞧。\n\n这回，我找出了五只鸟，只认错一张空白。\n\n我让他把七号卡拿回来。第一轮我写的“好像有”，就在那道灯影底下，露出了三根小小的羽毛尖儿。\n\n志愿者看看暗下来的说明牌，伸手又去够灯。\n\n“别别别，您歇着！”\n\n我抱起说明牌，送到灯底下。回来时路过那摞卡片，又停住了。\n\n“还有没给我看过的吗？”",
@@ -26487,44 +28737,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "十二台秤都同意，为什么还要请砝码出场？",
-      "diagramTitle": "猫肚子底下的编号",
+      "diagramTitle": "十二台秤一起点头，还要跟谁比",
       "diagramSteps": [
-        "共同来历",
-        "独立参照",
-        "多点再查"
+        "追问来历",
+        "引入参照",
+        "记录示值",
+        "说明把握",
+        "调后再查"
       ],
       "diagramStepNotes": [
-        "十二台都照老秤调过，有可能一起偏。",
-        "用可溯源的参考砝码比，几台秤在约一百克处多读了约两克。",
-        "反复比对，两台不稳的留下。其余十台调过后又在所用范围内复查。"
+        "全照同一台老秤调过，一致也可能一起偏。",
+        "在给定条件下，用可溯源的参考砝码比对。",
+        "约一百克处，有几台多读了约两克。",
+        "重复比对，看示值有多稳定，报告关系时交代不确定度。",
+        "调节改变了仪器，使用范围内各处还要重新比过。"
       ],
       "mapping": [
-        "共同来历 → 十二台都照老秤调过，有可能一起偏。",
-        "多点再查 → 反复比对，两台不稳的留下。其余十台调过后又在所用范围内复查。"
+        "共同偏差的可能 → 十二台秤共用一个老标准",
+        "局部结果 → 约两克的差是在这个量值附近看到的",
+        "重复性 → 两台读数不稳的秤被留下"
       ],
       "boundary": "一个点的差不能拿去改整张表。换范围、时间或环境，原来的结果是否适用要重新考虑。",
       "reflection": "要是十二台只拿同一个玩具互相比，仍然答不出哪一个问题？"
     },
     "module": {
       "intro": "If all twelve agree, why bring in a reference weight?",
-      "diagramTitle": "The number under the cat",
+      "diagramTitle": "What can twelve agreeing scales miss?",
       "diagramSteps": [
-        "Common history",
-        "Independent comparison",
-        "Repeat at several points"
+        "Trace their history",
+        "Bring in a reference",
+        "Record the readings",
+        "Describe uncertainty",
+        "Check after adjustment"
       ],
       "diagramStepNotes": [
-        "All twelve were adjusted to the same old scale and could share a bias.",
-        "With a traceable reference near 100 grams, several scales read about two grams high at that point.",
-        "Two unstable scales stay behind. The other ten are adjusted and checked across the range of use."
+        "All were set against one old scale and could share its bias.",
+        "Compare readings with traceable weights under stated conditions.",
+        "Near 100 grams, several scales read about two grams high.",
+        "Repeated comparisons help show stability. Report the relationship with its uncertainty.",
+        "Adjustment changes a scale, so compare again across the range in use."
       ],
       "mapping": [
-        "Common history → All twelve were adjusted to the same old scale and could share a bias.",
-        "Repeat at several points → Two unstable scales stay behind. The other ten are adjusted and checked across the range of use."
+        "Possible shared bias → All twelve relied on one old scale.",
+        "Local finding → The difference of about two grams was observed near one value.",
+        "Repeatability → Two scales with unstable readings stay behind."
       ],
       "boundary": "A difference at one point cannot correct a whole table. A change of range, time or environment calls for a fresh look at whether the comparison applies.",
       "reflection": "What question stays open if twelve scales are compared only with one another using the same toy?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L119-1",
+        "citation": "Metrological Traceability",
+        "url": "https://www.nist.gov/metrology/metrological-traceability",
+        "use": "测量结果如何通过有记录的校准链联系到参照。"
+      },
+      {
+        "id": "batch-013-L119-2",
+        "citation": "Measurements and Standards",
+        "url": "https://www.nist.gov/standards-measurements",
+        "use": "测量标准及不确定度的作用。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L119-1",
+        "citation": "Metrological Traceability",
+        "url": "https://www.nist.gov/metrology/metrological-traceability",
+        "use": "Relating a measurement result to a reference through documented calibrations."
+      },
+      {
+        "id": "batch-013-L119-2",
+        "citation": "Measurements and Standards",
+        "url": "https://www.nist.gov/standards-measurements",
+        "use": "The roles of measurement standards and uncertainty."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Three days before the science fair I weighed a brass cat twelve times.\n\nFirst table to last. Twelve digital scales and twelve readings of 102 grams. I slapped a dozen green Passed stickers against my palm.\n\n“Done!”\n\nMo turned the cat upside down. “What does it actually weigh?”\n\nI read out the four digits engraved on its tummy. Mo shook her head. “That’s the number the museum gave it.”\n\nSomething came back to me. Last year we’d adjusted all twelve scales to agree with the old one in the storeroom. What if that one read a little high?\n\nAt the university lab a technician brought out a reference weight. It had a number too, but this one matched a certificate. There was its measured mass, very close to a hundred grams, and the uncertainty of the measurement. She showed us how the value could be traced back to a recognised mass standard.\n\nShe put it on the first scale.\n\n102 grams.\n\nMuch the same on several more. I picked up a pencil to subtract two from every number in my column.\n\n“Leave those.” She gave me a different weight and had me weigh it several times in a fresh column.\n\nTwo scales wandered up and down with the very same weight.\n\nThose two stayed at the lab. After adjusting the other ten she checked them again at several points across the range we’d use at the fair.\n\nBack in the hall Mo asked for a sticker.\n\n“For which scale?”\n\n“For the cat. Twelve weigh-ins and he never complained.”\n\nI put him on a scale we’d just brought back. The display read 100 grams. Mo leaned in.\n\n“Thirteen weigh-ins,” I said. “He’s lost weight.”",
     "storyBodyZh": "离科学展还有三天，我给一只铜猫称了十二次体重。\n\n从第一张桌子称到最后一张。十二台电子秤，十二个一百零二克。我把一打绿色合格贴纸往手心一拍。\n\n“收工！”\n\n小莫把铜猫翻了个身。“它到底多重？”\n\n猫肚皮上刻着四个数字。我念了一遍。小莫摇头：“那是它的借展编号。”\n\n我忽然想起来，去年布展时，我们把这十二台秤全照着库房那台老秤调过。老秤要是也多算了一点儿呢？\n\n大学实验室的老师拿来一枚砝码。它也有个编号，不过这回，号码能对上一份证书。上面记着这枚砝码的质量，接近一百克，还有测量的不确定度。老师指给我们看，这个数怎么一步一步追到公认的质量标准。\n\n老师把砝码放了上去。\n\n一百零二克。\n\n后面好几台也是。我拿起笔，想把记录纸上那一列数字都减掉二。\n\n“留着。”老师换了一枚砝码，让我反复称几次，再记一列。\n\n这回，有两台秤称同一枚砝码，一会儿多，一会儿少。\n\n那两台留在了实验室。其余十台调好以后，老师又选了几个展览要用到的重量，挨个儿比了一回。\n\n回到展厅，小莫跟我要走一张绿贴纸。\n\n“给哪台秤？”\n\n“给猫。”他说，“它都上了十二回秤，一句也没抱怨。”\n\n我把猫放上刚搬回来的秤。这回屏幕上亮起了100克。小莫凑过来看。\n\n“第十三回了。”我说，“这回它倒是轻了。”",
@@ -26598,44 +28886,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "蓝点没了，还能听见哪一声铃？",
-      "diagramTitle": "一段上坡路",
+      "diagramTitle": "蓝点拿掉，手指还记得什么",
       "diagramSteps": [
-        "头几次",
-        "过些天",
-        "换一首"
+        "记下起点",
+        "得到反馈",
+        "反复修正",
+        "撤掉提示",
+        "换个任务"
       ],
       "diagramStepNotes": [
-        "看着蓝点，手指也会弹偏。",
-        "反复对照录音，不看蓝点也弹得出那一小段。",
-        "有人点唱生日歌，手在琴键上停了下来。"
+        "琴键贴着蓝点，手指仍会落错地方。",
+        "把自己弹的和录音对照，听出差别。",
+        "再弹同样两小节，试着改掉刚才的偏差。",
+        "没有蓝点还能弹出原段，说明这次学习留下了痕迹。",
+        "弹生日歌要用另一串动作，能否迁移还要看表现。"
       ],
       "mapping": [
-        "头几次 → 看着蓝点，手指也会弹偏。",
-        "换一首 → 有人点唱生日歌，手在琴键上停了下来。"
+        "外部提示 → 琴键上的蓝点",
+        "练习后的变化 → 那两小节可以不靠贴纸弹下来",
+        "迁移的限度 → 有人点歌，手停在琴键上"
       ],
       "boundary": "日常表现不能显示脑内哪里具体发生了什么变化，也不能据此推断临床恢复情况。",
-      "reflection": "隔一周请她再弹，和请她换一台琴弹，分别能多知道什么？"
+      "reflection": "隔一周再弹同一段，和换一台琴弹同一段，分别能多知道什么？"
     },
     "module": {
       "intro": "Which bell still rings when the blue dots go?",
-      "diagramTitle": "A ride uphill",
+      "diagramTitle": "What stays when the blue dots go?",
       "diagramSteps": [
-        "First attempts",
-        "Later",
-        "Another tune"
+        "Establish a baseline",
+        "Get feedback",
+        "Revise with practice",
+        "Remove the cue",
+        "Switch tasks"
       ],
       "diagramStepNotes": [
-        "Even with the dots a finger lands on the wrong key.",
-        "Repeated comparisons with a recording help the player manage a short passage without the dots.",
-        "When someone asks for a birthday song the hand stops."
+        "A finger misses its key even with the dots.",
+        "The player listens for differences from a recording.",
+        "Another attempt at the same two bars gives a chance to correct an error.",
+        "Playing the passage without dots shows a change in performance.",
+        "A birthday song needs a new sequence. Transfer is still an open question."
       ],
       "mapping": [
-        "First attempts → Even with the dots a finger lands on the wrong key.",
-        "Another tune → When someone asks for a birthday song the hand stops."
+        "External cue → Blue dots on the keys.",
+        "Learning retained → The familiar bars can be played without stickers.",
+        "Limit of transfer → A request for a different tune stops the hand."
       ],
       "boundary": "Everyday performance cannot tell us exactly what changed in a brain or predict a clinical recovery.",
       "reflection": "What could you learn by hearing the tune a week later? What about hearing it on another keyboard?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L120-1",
+        "citation": "Post-Stroke Rehabilitation",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/post-stroke-rehabilitation.pdf",
+        "use": "康复研究中练习与功能变化的背景，故事不推断康复结果。"
+      },
+      {
+        "id": "batch-013-L120-2",
+        "citation": "Principles of Neurorehabilitation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6928101/",
+        "use": "任务、重复和反馈在学习中的作用。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L120-1",
+        "citation": "Post-Stroke Rehabilitation",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/post-stroke-rehabilitation.pdf",
+        "use": "Background on practice and function in rehabilitation. The story makes no prediction of recovery."
+      },
+      {
+        "id": "batch-013-L120-2",
+        "citation": "Principles of Neurorehabilitation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6928101/",
+        "use": "Task specificity, repetition and feedback in learning."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "On his birthday I asked my uncle to sit behind me at the keyboard.\n\n“How come you’re in front?”\n\n“Your turn on the back seat.”\n\nFor eight years he’d cycled me to school. I rode on the back. Going uphill he hummed a tune with a little jump up at the end of the phrase. “Ding-a-ling!” His bicycle bell, he called it.\n\nMum dug out an old recording. My first afternoon in the music room I put blue dots on the keys. I followed them, but every time the bell was due my finger landed one key too far over.\n\nOn the third try a friend who knew the recording knocked. “Are you ever going to get that bike moving?”\n\nI gave up the stool.\n\nHis birthday card had two rows of balloons. Under them I wrote out the two bars I kept getting wrong. Each afternoon before the next player arrived I’d wind back the recording, listen to a bit and play a bit. If it sounded wrong I’d wind it back again.\n\nOne day the dots were gone. The woman who’d cleaned the keyboard offered to look for them.\n\nI studied that row of identical white keys. My right hand came down. Two bars. The last note rang out just like the recording.\n\n“Now do Happy Birthday!” someone called from the door.\n\nI put my hand back on the keys. It stayed there.\n\nBehind me on his birthday, my uncle opened his card and saw the balloons. “What are you playing me?”\n\nInstead of answering, I played my two bars.\n\nAs the last note died away I heard the next line, as familiar as ever, hummed from behind me.\n\nI stuck my feet straight out in front.\n\nThis was where we used to go downhill.",
     "storyBodyZh": "舅舅生日那天，我请他在琴凳后面坐好。\n\n“你怎么坐前面？”\n\n“轮到你坐后座了。”\n\n整整八年，他骑车送我上学，我坐后座。一路上坡，他就哼一首歌，哼到最后一个音，总要往上拐一下。“叮铃！”舅舅管这叫“自行车铃”。\n\n我找妈妈要来一段旧录音。头一天去活动室练琴，我在琴键上贴了几个蓝点。照着点弹，一到该响铃的地方，手指就老往旁边那个键上落。\n\n第三回，陪我听过录音的同学在门外敲门。“你那辆车怎么还不开走呀？”\n\n我赶紧让出琴凳。\n\n生日卡上印了两排气球。我把弹错的那两小节记在气球底下，每天放学回来，趁下一位还没到，把录音倒回去听一小段，弹一小段。听着不对，再倒回去。\n\n有天下午，蓝点全没了。活动室的阿姨说擦琴的时候顺手揭了，问要不要替我找找。\n\n我看看那排一模一样的白键。右手落下去，弹了两小节。最后那个音，跟录音里一模一样。\n\n“再来个生日快乐！”门口有人起哄。\n\n我把手放回琴键上，半天没动。\n\n这会儿，坐在我身后的舅舅拆开卡片，看见那排气球，问：“你要弹什么？”\n\n我没说话，把那两小节弹给他听。\n\n最后一个音刚落下，背后就响起了我熟悉的下一句。\n\n我把脚往前一蹬。\n\n以前，这儿正好下坡。",
@@ -26701,7 +29027,7 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "Graded exposure distinguishes situations of different difficulty and pays attention to what actually happens compared with what someone predicts. The speaker expected to lose two words on hearing the first. Saying the same short name to different audiences supplied new evidence."
     ],
     "explanationParagraphsZh": [
-      "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。小邹怕听见自己的声音，后两个字就跑掉了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
+      "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。报幕的人担心一听见自己念出第一个字，就接不上后两个了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -26713,49 +29039,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "手还在抖，那个勾记下了什么？",
-      "diagramTitle": "他选的三个字",
+      "diagramTitle": "把担心的事和实际发生的事放在一起",
       "diagramSteps": [
-        "耳机里",
-        "两位同学",
-        "播出"
+        "说出预期",
+        "先独自听",
+        "改变听众",
+        "分开看结果",
+        "自己选下一步"
       ],
       "diagramStepNotes": [
-        "听见自己念“北”，隔一会儿还能接上“操场”。",
-        "听众多了，手也在抖。三个字还是念完了。",
-        "按自己选的分工念一个地名，另两处仍由阿岚报。"
+        "报幕的人怕听见自己念出第一个字，就接不上后两个了。",
+        "停了一会儿，后面两个字还是接上了。",
+        "让两个人听，同一个地名多了一层难度。",
+        "手在抖和把地名念完可以同时发生。",
+        "这回播出一个地名，另两处仍由同伴报。"
       ],
       "mapping": [
-        "耳机里 → 听见自己念“北”，隔一会儿还能接上“操场”。",
-        "播出 → 按自己选的分工念一个地名，另两处仍由阿岚报。"
+        "具体预期 → 担心说完“北”就卡住",
+        "与预期不同的经历 → 停顿之后还有“操场”",
+        "本人选择 → 和阿岚事先分好要报的地名"
       ],
       "boundary": "只知道他在这些场合做到了什么。广播社的经历不能代替临床评估或作为治疗安排。",
       "reflection": "如果改成读陌生人名，之前哪一条经验仍有用，哪一条还得问他？"
     },
     "module": {
       "intro": "What did the tick record while his hand was still shaking?",
-      "diagramTitle": "Three words he chose",
+      "diagramTitle": "Compare the fear with what happened",
       "diagramSteps": [
-        "Headphones",
-        "Two friends",
-        "On air"
+        "Make the prediction clear",
+        "Listen alone",
+        "Change the audience",
+        "Separate the outcomes",
+        "Choose the next step"
       ],
       "diagramStepNotes": [
-        "He hears “North,” pauses and still says “Playing Field.”",
-        "More listeners and a shaky hand. All three words come out.",
-        "He sticks to one name by choice. Anna reads the other two."
+        "The speaker fears that hearing the first word will wipe out the next two.",
+        "After a pause, the rest comes back.",
+        "Two listeners add a challenge to saying the same name.",
+        "His hand can shake while he finishes all three words.",
+        "The speaker reads one name on air. Anna reads the other two."
       ],
       "mapping": [
-        "Headphones → He hears “North,” pauses and still says “Playing Field.”",
-        "On air → He sticks to one name by choice. Anna reads the other two."
+        "Specific expectation → The fear is getting stuck after “North”.",
+        "Unexpected evidence → “Playing Field” follows the pause.",
+        "Personal choice → The two speakers agree on the division of names."
       ],
       "boundary": "We know only what happened in these settings. A radio club story cannot substitute for clinical assessment or a treatment plan.",
       "reflection": "If the task changed to reading unfamiliar names, which experience might help and what would you ask him?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L121-1",
+        "citation": "Social Anxiety Disorder full guideline",
+        "url": "https://www.nice.org.uk/guidance/cg159/evidence/full-guideline-189895069",
+        "use": "专业情境中逐步面对担心的事情，故事仅作日常类比。"
+      },
+      {
+        "id": "batch-013-L121-2",
+        "citation": "Psychologically informed physical therapy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808677/",
+        "use": "协作和个人目标在分级活动中的作用。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L121-1",
+        "citation": "Social Anxiety Disorder full guideline",
+        "url": "https://www.nice.org.uk/guidance/cg159/evidence/full-guideline-189895069",
+        "use": "Graded exposure in a clinical setting. The radio club is an everyday analogy."
+      },
+      {
+        "id": "batch-013-L121-2",
+        "citation": "Psychologically informed physical therapy",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808677/",
+        "use": "Collaboration and individual goals in graded activity."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Could I just do this one?” I put my finger on North Playing Field.\n\nAnna from the radio club laid out the three places we had to announce at the start of sports day, one strip of paper each. “Sure. I’ll do the other two.”\n\nAt the school show I’d got as far as the first half of “welcome” and forgotten every word after that. Someone in the back laughed. Ever since then, hearing my own voice in headphones made me sure the next words would run away.\n\nJust the two of us were left in the studio. “Want a go?” Anna asked. “Only you’ll hear it.”\n\nI checked twice that the broadcast switch was off.\n\nShe passed me the headphones. I opened my mouth and “North” came straight back into my ears.\n\nI waited a moment.\n\n“Playing Field.”\n\nI put a tick beside the line I’d written before I started. Anna leaned over. “What did you write?”\n\n“I thought I’d get to North and lose the next two words.”\n\nTwo friends from the club came in for their badges. I called them back. “Can you listen to three words for me?”\n\nThey sat in a row. For two people I ate lunch with every day they made quite a crowd.\n\nI got all three words out. My hand was still shaking. The pen went straight through my tick.\n\nOn sports day Anna slid all three strips across the desk.\n\n“Same split?”\n\n“Same split.”\n\n“North Playing Field,” I said into the microphone.\n\nAs Anna read the second name I turned my strip over, peeked at her through the hole and wrote underneath it.\n\n“On air to the whole school. Not one word ran away.”",
     "storyBodyZh": "“我能不能就说这个？”我按住纸上的“北操场”。\n\n广播社的阿岚把运动会开场要报的三处场地摊在我面前，一处一张。“行啊。剩下的两个地方我来。”\n\n上回文艺汇演，我举着话筒，才说了个“欢”，后面一个字都想不起来了。后排有人在笑。打那以后，一听见耳机里自己的声音，我就觉得接下来的字准会跑。\n\n那天广播室里只剩下我们两个。阿岚问：“要不要先试试？就你一个人听。”\n\n我先看了两遍，播出开关确实关着。\n\n她把耳机递给我。一开口，那个“北”就绕回来钻进了我耳朵里。\n\n我等了一下。\n\n“操场。”\n\n我在开口前写的那行字旁边打了个勾。阿岚凑过来看。“你刚才写了什么？”\n\n“我以为说完一个北，剩下的两个字就没了。”\n\n社里两个熟人正好来取校徽。我叫住他们：“帮个忙，听我念三个字。”\n\n他俩坐成一排。平时天天一块儿吃饭的人，这会儿看起来怪多的。\n\n我把“北操场”完整地念了一遍，手还在抖。笔尖把刚才那个勾戳了个洞。\n\n到了正式播音那天，阿岚把三张纸都推过来。\n\n“还照原来分吗？”\n\n“照旧。”\n\n我朝话筒里说：“北操场。”\n\n阿岚接着报第二处。我把纸条翻过来，透过那个小洞看了一眼阿岚，又在下面补了一行字。\n\n“开着全校广播。一个字也没跑。”",
     "explanation": "Graded exposure distinguishes situations of different difficulty and pays attention to what actually happens compared with what someone predicts. The speaker expected to lose two words on hearing the first. Saying the same short name to different audiences supplied new evidence.",
-    "explanationZh": "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。小邹怕听见自己的声音，后两个字就跑掉了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
+    "explanationZh": "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。报幕的人担心一听见自己念出第一个字，就接不上后两个了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
   },
   {
     "id": "0915-biopsychosocial-model",
@@ -26820,44 +29184,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "只替安姨找个独唱替补，还少想了什么？",
-      "diagramTitle": "第三把椅子",
+      "diagramTitle": "想回去唱歌，还要凑齐哪些条件",
       "diagramSteps": [
-        "唱多久",
-        "和谁唱",
-        "怎么回家"
+        "从身体感受问起",
+        "听她担心什么",
+        "找能搭手的人",
+        "把时间算进去",
+        "把条件接起来"
       ],
       "diagramStepNotes": [
-        "唱了几句，她仍要停下来歇气。",
-        "有人接着唱，她愿意回来唱会儿开头。",
-        "开场合唱提前练，就赶得上末班车。"
+        "唱过几句，安姨便要停下来歇气。",
+        "停顿时，她怕别人听见自己喘气。",
+        "有人接唱，她愿意先唱开头。",
+        "练得太晚，再想来唱也会错过回家的车。",
+        "搭档回来接唱，开场合唱也提前练了，安姨能赶上车。"
       ],
       "mapping": [
-        "唱多久 → 唱了几句，她仍要停下来歇气。",
-        "怎么回家 → 开场合唱提前练，就赶得上末班车。"
+        "身体状况 → 回来唱仍要歇气",
+        "心里顾虑 → 她在意旁人能不能听见",
+        "身边支持 → 搭档接下一句，排练顺序配合车次"
       ],
       "boundary": "回来一次不能说明疲劳原因或身体状况已经改变。每个人受这些因素影响的程度也不同。",
       "reflection": "如果下个月末班车再提前十分钟，你会先问安姨哪件事？"
     },
     "module": {
       "intro": "What did finding a substitute for Ann’s solo leave out?",
-      "diagramTitle": "The third chair",
+      "diagramTitle": "What makes a return to singing possible?",
       "diagramSteps": [
-        "How long?",
-        "With whom?",
-        "Getting home"
+        "Start with the effort",
+        "Hear the worry",
+        "Find support",
+        "Check the timetable",
+        "Bring the pieces together"
       ],
       "diagramStepNotes": [
-        "She still pauses for breath after a few lines.",
-        "With a partner to carry on she is willing to sing the opening.",
-        "Practising that part early lets her catch the last bus."
+        "She needs a breath after a few lines.",
+        "She fears people will hear her breathing in the pauses.",
+        "With a partner to take over, she wants to sing the opening.",
+        "A late rehearsal would leave her without a ride home.",
+        "Her partner returns and an earlier rehearsal slot lets her catch the bus."
       ],
       "mapping": [
-        "How long? → She still pauses for breath after a few lines.",
-        "Getting home → Practising that part early lets her catch the last bus."
+        "Physical experience → She still pauses for breath on her return.",
+        "Personal concern → She cares what others can hear.",
+        "Social support → A partner covers the next line and the choir changes the order."
       ],
       "boundary": "One return cannot explain the fatigue or establish a change in her physical condition. These influences vary from person to person.",
       "reflection": "If the last bus moved ten minutes earlier, what would you ask Ann first?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-013-L122-1",
+        "citation": "The Need for a New Medical Model",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "use": "把身体、心理和社会因素放在一起理解的理论来源。"
+      },
+      {
+        "id": "batch-013-L122-2",
+        "citation": "ICF Beginner's Guide",
+        "url": "https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf",
+        "use": "功能、活动和生活环境之间的相互影响。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-013-L122-1",
+        "citation": "The Need for a New Medical Model",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "use": "Origins of the biopsychosocial model."
+      },
+      {
+        "id": "batch-013-L122-2",
+        "citation": "ICF Beginner's Guide",
+        "url": "https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf",
+        "use": "Interactions between functioning, participation and environment."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Ann! You’re back?”\n\n“Just returning the music.” She pushed the score into my hands and looked at the clock.\n\nTwo weeks earlier she’d told me she tired easily if she sang for long. I’d found cover for her solo and saved her seat for the chorus. Now even the music was coming back.\n\n“I never said I wanted to stop singing.” She pointed beside the third chair. “Last time my singing partner Joe sat there. If I needed a breath halfway through he could carry on. This week he’s picking up his grandson. I keep thinking everyone will hear me trying to catch my breath.”\n\n“Joe’s back next week.”\n\nShe looked at the clock again.\n\nSo did I. Forty minutes of rehearsal left.\n\n“Must go.” She tugged at her scarf. “Last bus in ten minutes. The friend who drove me home works nights now.”\n\nI stood there with her music. The opening chorus she knew best was the last thing we’d practise tonight.\n\nI asked everyone about a change. Next week, with Joe back, we’d start with that chorus. Solo practice would come later, so both soloists would have to stay late. They agreed. I phoned Ann.\n\nNext week she was back in the third chair. She sang a few lines, paused for breath and Joe carried on. She handed out spare scores to the latecomers and wound her scarf round her neck before the final run.\n\nOut of habit I reached for the chair.\n\n“Who said you could put that away?”\n\nShe lifted her chin at me from the door.\n\n“I’m sitting there next week. If Joe’s on school pickup, will you sit next to me?”",
     "storyBodyZh": "“安姨，您肯回来啦？”\n\n“我来还谱子的。”她把谱塞给我，转头去看墙上的钟。\n\n两个星期前她跟我说，唱久了累。我给她找了个独唱替补，还特地给她留了合唱的位置。没想到谱子也退回来了。\n\n“我又没说不想唱。”她指指第三把椅子旁边那个位置，“上回我搭档老周坐这儿，我唱到半道上歇一口，他就能接过去。这礼拜他去接孙子了。我总怕大家听着我一个人喘气。”\n\n“老周下礼拜就回来了呀。”\n\n她又看了一眼钟。\n\n我跟着看。排练还有四十分钟呢。\n\n“我得走了。”她拉了拉围巾，“再过十分钟就没车了。原来送我回家的小陈改上夜班啦。”\n\n我手里还拿着谱。整场演出里她最拿手的那段开场合唱，今晚偏偏排在最后练。\n\n我找大家商量了一回。下星期老周回来，先唱她最熟的开头。独唱挪到后面练，两位独唱演员都得晚点儿走。他俩都说行。我又拨通了安姨的电话。\n\n下星期，安姨坐回第三把椅子。唱了几句，她停下来歇气，老周接着唱。她把剩下的谱分给迟到的人，最后一轮还没开始，就绕上围巾。\n\n我习惯性地伸手去收椅子。\n\n“谁让你收了？”\n\n她在门口冲我扬了扬下巴。\n\n“我下个星期还坐那儿呢。老周要去接孙子，换你坐我旁边，行吧？”",
@@ -26935,44 +29337,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "为什么亮一点有用，再亮一点又坏了事？",
-      "diagramTitle": "后排的两个发现",
+      "diagramTitle": "找到同时满足两个条件的亮度",
       "diagramSteps": [
-        "红点",
-        "白点",
-        "两点之间"
+        "先分清两个结果",
+        "找够亮的一端",
+        "找过亮的一端",
+        "找重叠的范围",
+        "交代观察条件"
       ],
       "diagramStepNotes": [
-        "狐狸的尖耳朵看得清了。",
-        "本来要藏住的兔耳朵也能看见了。",
-        "这次排练中，后排看得见狐狸，又没提早发现兔子。"
+        "狐狸该被看见，兔子还要藏着。",
+        "后排观众认得出狐狸，预期效果才出现。",
+        "兔耳朵提前露出来，另一种结果也出现了。",
+        "留下能认出狐狸又没发现兔子的那些亮度。",
+        "这段范围来自这次舞台布置和后排的视角。"
       ],
       "mapping": [
-        "红点 → 狐狸的尖耳朵看得清了。",
-        "两点之间 → 这次排练中，后排看得见狐狸，又没提早发现兔子。"
+        "希望得到的效果 → 观众认出狐狸的尖耳朵",
+        "想避免的结果 → 白兔在出场前被发现",
+        "限定条件 → 坐在后排的人报告看到了什么"
       ],
       "boundary": "灯光只是类比。实际获益和风险受药物、所看作用和个体等因素影响，变化也未必有清楚分界。用药判断需要专业评估。",
       "reflection": "若改坐到台侧，你认为该请观众分别报告哪两件事？"
     },
     "module": {
       "intro": "Why did a little more light help at first and then spoil the scene?",
-      "diagramTitle": "Two discoveries from the back row",
+      "diagramTitle": "Which light levels meet both conditions?",
       "diagramSteps": [
-        "Red dot",
-        "White dot",
-        "Between the dots"
+        "Separate two outcomes",
+        "Find enough light",
+        "Find too much light",
+        "Locate the overlap",
+        "State the conditions"
       ],
       "diagramStepNotes": [
-        "The fox’s ears become clear.",
-        "The hidden rabbit’s ear becomes visible too.",
-        "In this rehearsal the fox is visible and the rabbit stays hidden."
+        "The fox should appear while the rabbit stays hidden.",
+        "The desired effect begins when the back row can recognise the fox.",
+        "A rabbit ear appears early, revealing the second outcome.",
+        "Keep levels where the fox is recognisable and the rabbit still unseen.",
+        "That range belongs to this stage arrangement and viewing position."
       ],
       "mapping": [
-        "Red dot → The fox’s ears become clear.",
-        "Between the dots → In this rehearsal the fox is visible and the rabbit stays hidden."
+        "Desired effect → Viewers recognise the pointed fox ears.",
+        "Unwanted effect → The rabbit is spotted before its entrance.",
+        "Observation conditions → The report comes from the back row."
       ],
       "boundary": "Lighting is an analogy. Benefits and risks depend on the drug, outcome and individual, and may have no sharp dividing lines. Medication decisions require professional assessment.",
       "reflection": "From a side seat, which two things would you ask a viewer to report separately?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L109-1",
+        "citation": "Setting and Implementing Standards for Narrow Therapeutic Index Drugs",
+        "url": "https://www.fda.gov/drugs/cder-conversations/setting-and-implementing-standards-narrow-therapeutic-index-drugs",
+        "use": "治疗范围与获益、风险之间的关系，舞台亮度只作类比。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L109-1",
+        "citation": "Setting and Implementing Standards for Narrow Therapeutic Index Drugs",
+        "url": "https://www.fda.gov/drugs/cder-conversations/setting-and-implementing-standards-narrow-therapeutic-index-drugs",
+        "use": "Therapeutic range, benefit and risk. Stage lighting is an analogy only."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Hey, Sis! Your rabbit’s got one ear longer than the other!”\n\nAll the children watching the rehearsal laughed. I couldn’t. The little fox had barely started his solo and my brother had already spotted the white rabbit behind the curtain.\n\nAfterwards I caught his sleeve. “Sit in the back again tomorrow?”\n\n“You still want me?”\n\nI needed him to help me test the opening light.\n\nHe’d kept yelling that he couldn’t see the fox. I’d turned the light up and lit the dark curtain beside it as well. The rabbit had made an entrance long before her music.\n\nI turned it back down. “Now?”\n\n“Rabbit’s gone. The fox looks like a sweet potato.”\n\nI brought the light up a little at a time.\n\n“Pointy ears! Fox!”\n\nI put a red dot beside the dial. A little brighter, still a fox. A little more and he stood up.\n\n“I can see a rabbit ear!”\n\nI added a white dot, turned the light down and brought it up to halfway between the dots. My brother ran to both ends of the back row to check. Thumbs up. “Just the fox!”\n\nThen he ran down to the front and made me walk the fox all the way across the stage.\n\nNext day the fox ran all the way to the big tree. Silence from the back. The music started. The rabbit’s ears, one longer than the other, poked out from behind the tree.\n\n“Sis!”\n\nMy heart sank.\n\n“I didn’t say anything this time, did I?”\n\nEverybody heard him.",
     "storyBodyZh": "“姐！你那只兔子耳朵一长一短！”\n\n来看彩排的孩子们都笑了。只有我笑不出来。小狐狸的独角戏刚开始，弟弟已经把藏在幕布后头的白兔认出来了。\n\n排练完，我拉住他：“明天还坐最后一排吧。”\n\n“还敢请我呀？”\n\n我想请他帮我试试开场那盏灯。\n\n刚才他一个劲儿嚷着看不清狐狸。我就把灯拧亮了，谁知道连旁边的暗幕也亮了，兔子还没等到自己的音乐就露了馅。\n\n我把灯调回去，问他：“这回呢？”\n\n“兔子没了。狐狸嘛，像块红薯。”\n\n我一点点把灯调亮。\n\n“哎，看见尖耳朵了！狐狸！”\n\n我在旋钮边点了个红点。再亮一点，还是狐狸。又亮一点，他站起来了。\n\n“看见一只兔子耳朵了！”\n\n我又点了个白点。我把灯调暗，再慢慢拧到两点中间。弟弟跑到最后一排两头各看了一遍，冲我竖起大拇指。“只看得见狐狸！”\n\n弟弟又跑到前排，非要我把狐狸从头到尾走一遍。\n\n第二天，狐狸从台口一直跑到大树底下。最后一排安安静静。等到音乐一响，兔子那对一长一短的耳朵从树后探了出来。\n\n“姐！”\n\n我心里一紧。\n\n“这回我没说吧？”\n\n全场都听见了。",
@@ -27046,44 +29474,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "一封信可以是刚到的第一封，也可以是还没走的最后一封。",
-      "diagramTitle": "桌子之外",
+      "diagramTitle": "桌上的信少了，可能去了哪里",
       "diagramSteps": [
-        "进入",
-        "分开和变化",
-        "离开"
+        "对准时刻",
+        "看进入",
+        "看去向",
+        "看状态",
+        "看是否离开"
       ],
       "diagramStepNotes": [
-        "快道第一声铃时已到四封，慢道才到一封。",
-        "侧架上的信换了位置，盖蓝戳的信换了状态。",
-        "出了门才算离开邮局。门口邮袋里还有一封在等。"
+        "在同一声铃响时比较两条通道。",
+        "快道到了四封，慢道只到一封。",
+        "一封转到侧架，离开了桌面，却还在邮局。",
+        "蓝戳改变了信的标记，数没盖戳的信时就会少一封。",
+        "邮袋还在门内，过了门才算离开整个邮局。"
       ],
       "mapping": [
-        "进入 → 快道第一声铃时已到四封，慢道才到一封。",
-        "离开 → 出了门才算离开邮局。门口邮袋里还有一封在等。"
+        "吸收的类比 → 沿通道来到桌面",
+        "分布和代谢的区别 → 信从桌面移到侧架，改变的是位置，盖戳改变状态",
+        "排泄的类比 → 跨出邮局大门"
       ],
       "boundary": "这些过程可能同时发生。信封数量和药物浓度不同，转化后的物质也可能有作用，不能据此判断用药。",
       "reflection": "如果只能多拍一处，你会挑哪儿，想弄清哪件事？"
     },
     "module": {
       "intro": "One letter could be the first to arrive or the last to go.",
-      "diagramTitle": "Beyond the desk",
+      "diagramTitle": "Where might the missing letters be?",
       "diagramSteps": [
-        "Arrivals",
-        "Movement and change",
-        "Departure"
+        "Match the time",
+        "Track arrival",
+        "Track location",
+        "Track change",
+        "Check the exit"
       ],
       "diagramStepNotes": [
-        "By the first bell four have arrived down the fast chute and one down the slow one.",
-        "A letter on a shelf has moved. A stamped letter has changed state.",
-        "Only the letter through the door has left the building. A stamped letter in the mailbag is still waiting."
+        "Compare the two chutes at the same bell.",
+        "Four letters arrive by the fast chute and one by the slow one.",
+        "A letter on the side shelf has left the desk but remains inside.",
+        "A blue stamp takes a letter out of the unstamped count.",
+        "A bag indoors still counts. Only crossing the doorway takes a letter outside."
       ],
       "mapping": [
-        "Arrivals → By the first bell four have arrived down the fast chute and one down the slow one.",
-        "Departure → Only the letter through the door has left the building. A stamped letter in the mailbag is still waiting."
+        "Absorption analogy → Arrival on the desk.",
+        "Distribution versus metabolism → Moving a letter to the side shelf changes its location. Stamping changes state.",
+        "Excretion analogy → Leaving through the post office door."
       ],
       "boundary": "These processes can overlap. Letter counts differ from drug concentrations, and transformed substances may still have effects. The analogy cannot guide medication use.",
       "reflection": "If you could photograph one other place, which would you pick and what would you hope to learn?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L110-1",
+        "citation": "Pharmacokinetics",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
+        "use": "吸收、分布、代谢、排泄和浓度随时间的变化。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L110-1",
+        "citation": "Pharmacokinetics",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
+        "use": "Absorption, distribution, metabolism, excretion and concentration over time."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Mr Postman, where are the other three? In your pockets?”\n\nMum zoomed in on her narrow upright shot. One lonely yellow envelope on the sorting table at the children’s post office.\n\nI turned out both pockets.\n\nStill suspicious. The woman running the game gave me four more letters just like the first ones. She asked Mum to get into position and take a picture at every bell.\n\nI chose the fast chute. Four yellow envelopes slid onto the sorting table together.\n\nDing! Mum caught all four.\n\nThe little postal workers got busy. One envelope went on a side shelf. Another got a blue stamp and went out the door. A third got a blue stamp and went into the mailbag by the door for the next van.\n\nDing! One unstamped yellow envelope left on the table. None of the other three in my pocket.\n\nMum studied her original photo. “That must be when I took it.”\n\n“Hang on.” The woman brought out four fresh letters. “Slow chute this time.”\n\nIt was long and full of bends. At the first bell just one yellow envelope had reached the table, still unstamped. No sign of the other three yet.\n\nMum put this first shot next to the second one from the fast chute.\n\nOne unstamped yellow envelope on the table in each picture.\n\n“Which chute did you use at the start?” she asked.\n\nI pointed at her very first photo. “How many bells had you heard?”\n\nShe turned the phone sideways and took a few steps back.\n\n“One more go. This time I’m getting you and that shelf in the picture too.”",
     "storyBodyZh": "“小邮差，剩下三封呢？塞兜里了？”\n\n妈妈放大手机里的竖照。儿童邮局的分拣桌上，孤零零一个黄信封。\n\n我翻出两个空口袋。\n\n她还不信。管邮局的姐姐又拿来四封一样的信让我投，叫妈妈站好位置，这回一听到铃就拍。\n\n我选了快道。四个黄信封哗啦一下滑上分拣桌。\n\n叮。妈妈拍到四封。\n\n小邮差们忙起来。一封放上旁边的架子，一封盖上蓝戳，送出了门。第三封也盖了蓝戳，放进门口的邮袋，等下一辆车。\n\n叮。桌上还剩一封没盖戳的黄信。那三封，一封也没进我口袋。\n\n妈妈看看第一次拍的照片。“我就是这时候拍的吧？”\n\n“您别急。”姐姐把四封换成新的，“这回走慢道。”\n\n慢道很长，转了好几个弯。第一声铃响，才有一封黄信滑到桌上，还没来得及盖戳。后头三封还没露面。\n\n妈妈把这次拍的头一张，跟刚才拍的第二张放在一起。\n\n两张照片里，桌面上都只有一封没盖戳的黄信。\n\n“你刚才走的哪条道？”妈妈问我。我也想不起来了。\n\n我拿回她最早那张照片。“您还记得那会儿响过几次铃吗？”\n\n她把手机横过来，又往后退了几步。\n\n“再来一轮。这回我把侧架和你都拍进去。”",
@@ -27155,44 +29609,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "为什么分别看，每片都透光，放到一起却黑了？",
-      "diagramTitle": "尾巴的缺口",
+      "diagramTitle": "两片都透光，叠起来为什么变暗",
       "diagramSteps": [
-        "一片",
-        "两片交叉",
-        "转动一片"
+        "分开观察",
+        "看第一片的作用",
+        "再看第二片",
+        "转到垂直",
+        "重新对齐"
       ],
       "diagramStepNotes": [
-        "两片各自单用，都看得见小鱼。",
-        "一横一竖，透过的光少，鱼和背景难以分开。",
-        "两片的透光方向越来越接近，小鱼又能看清了。"
+        "单独透过任何一片都能看见鱼。",
+        "透过它的光有了特定的偏振方向。",
+        "这一片接到的是第一片已经筛过的光。",
+        "两个透光方向成直角时，剩下的光很少。",
+        "方向逐渐接近，鱼和背景又容易分清了。"
       ],
       "mapping": [
-        "一片 → 两片各自单用，都看得见小鱼。",
-        "转动一片 → 两片的透光方向越来越接近，小鱼又能看清了。"
+        "单用结果 → 分别举起两片，小鱼都在",
+        "组合条件 → 两片上的线一横一竖",
+        "改变条件再看 → 只转动一片，鱼尾巴又出现了"
       ],
       "boundary": "偏光片只用来说明组合后的结果可能改变。实际药物是否相互影响、影响方式和程度均需依据完整记录和专业证据评估。",
       "reflection": "要把这个小戏法教给朋友，除了两片的颜色，你还得告诉他什么？"
     },
     "module": {
       "intro": "How can each filter pass light when the pair looks dark?",
-      "diagramTitle": "The nick in the tail",
+      "diagramTitle": "Why do two transparent filters darken the fish?",
       "diagramSteps": [
-        "One at a time",
-        "Crossed",
-        "Turn one"
+        "Test separately",
+        "Consider the first filter",
+        "Follow the light",
+        "Cross the axes",
+        "Bring them into line"
       ],
       "diagramStepNotes": [
         "The fish is visible through either filter alone.",
-        "With the lines at right angles, so little light gets through that the fish blends into the background.",
-        "As the axes line up, the fish becomes easier to see."
+        "Light emerging from it has a particular direction of polarisation.",
+        "The second filter receives light already selected by the first.",
+        "At right angles very little light passes through both.",
+        "As their axes align, the fish stands out from its background again."
       ],
       "mapping": [
-        "One at a time → The fish is visible through either filter alone.",
-        "Turn one → As the axes line up, the fish becomes easier to see."
+        "Individual effect → Each filter leaves the fish visible.",
+        "Combined condition → One line runs across, the other up and down.",
+        "Change one condition → Turning one filter brings the tail back."
       ],
       "boundary": "The filters illustrate how combinations can change an outcome. Real drug interactions, their mechanisms and their extent require professional assessment with full information and evidence.",
       "reflection": "Besides the colour of the filters, what would a friend need to know to perform the trick?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L111-1",
+        "citation": "Drug Interactions & Labeling",
+        "url": "https://www.fda.gov/drugs/development-resources/drug-interactions-labeling",
+        "use": "药物相互作用的类型与评估，偏光片只说明组合会改变结果。"
+      },
+      {
+        "id": "batch-014-L111-2",
+        "citation": "Examples of Drugs that Interact with CYP Enzymes and Transporter Systems",
+        "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+        "use": "涉及酶和转运体的相互作用实例。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L111-1",
+        "citation": "Drug Interactions & Labeling",
+        "url": "https://www.fda.gov/drugs/development-resources/drug-interactions-labeling",
+        "use": "Types and assessment of drug interactions. The filters illustrate only a change in a combined effect."
+      },
+      {
+        "id": "batch-014-L111-2",
+        "citation": "Examples of Drugs that Interact with CYP Enzymes and Transporter Systems",
+        "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+        "use": "Examples of interactions involving enzymes and transporters."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "There was a little nick in its tail. My brother had cut it. He insisted a crab had done it.\n\nThe day before the science fair we stuck the paper fish on the white screen of a light box. My brother bent to tie his shoe. I slid two grey polarising filters into the slots in front. When he looked up the screen looked black.\n\n“Where’s the fish?”\n\nHe got down on the floor to look. He even checked the soles of my shoes.\n\nI pulled out the front filter. Light again. There was the fish. That filter must have been too dark.\n\n“Swap them?” he said.\n\nI took out the back filter and put the suspect one in by itself. There was the fish again, right down to the little nick in its tail.\n\nBoth filters back as before. No fish.\n\nMy brother held them together against the light. Each had a short line along one edge. One horizontal, one vertical.\n\nHe held them in front of the white screen and slowly turned one, keeping the other still.\n\nA round fish belly appeared against the grey. The screen grew brighter. By the time both lines were vertical I could see the nick in the tail perfectly.\n\n“That’s our game for tomorrow,” he said.\n\nNext day we set the lines at right angles again. Our first visitor guessed we’d put black paper in the box. My brother slid the front filter a little to the left, showing just the tip of a tail.\n\nThe visitor leaned in. “What happened to that bit?”\n\nMy brother looked up at me and waited.\n\n“Crab,” I said.",
     "storyBodyZh": "那条鱼的尾巴上有个小缺口。弟弟剪的。他坚持说那是让螃蟹夹的。\n\n科学节前一天，我俩把鱼贴在灯箱白屏上，弟弟低头去系鞋带，我往前面的槽里插了两片灰色的偏光片。等弟弟抬起头，屏幕黑得什么也看不见了。\n\n“鱼呢？”\n\n他趴下去找，连我鞋底都要看一眼。\n\n我拔掉外头那一片。灯箱亮了，小鱼还在。准是这片太黑了。\n\n“换一下呢？”弟弟问。\n\n我把里头那片抽出来，单把刚才怀疑的那片插回去。小鱼照样在那儿，尾巴上还缺了一小口。\n\n两片放回原样，小鱼又没了。\n\n弟弟把它们捏在一块儿，对着灯看。两片边上各画了一条短线，一条横着，一条竖着。\n\n他把两片举到白屏前，按住一片，把另一片慢慢转过去。\n\n灰蒙蒙的屏上，先显出了小鱼圆滚滚的肚子。屏越来越亮。两条线都竖着的时候，尾巴上那一小口我也看得清清楚楚。\n\n“明天就这么玩。”弟弟说。\n\n第二天我们把两道短线摆成一横一竖。第一个客人猜黑乎乎的灯箱里放了张黑纸。弟弟沿着槽把外头那片往左推了一点儿，露出一小截鱼尾。\n\n客人凑近了看。“这儿怎么缺了一块？”\n\n弟弟抬头看我，等着我开口。\n\n“螃蟹。”我说。",
@@ -27265,44 +29757,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "第一张歪线和第二张直线中间发生了什么？",
-      "diagramTitle": "值不值得订十支",
+      "diagramTitle": "怎样看出金笔额外帮了多少忙",
       "diagramSteps": [
-        "第一次",
-        "第二次",
-        "抽签比较"
+        "先记前后差别",
+        "列出一起变的事",
+        "问一个更窄的问题",
+        "比较两组的进步",
+        "限制结论"
       ],
       "diagramStepNotes": [
-        "普通笔，椅子还在换。",
-        "换了金笔，也坐稳了，看过示范，练过一次。",
-        "两组在相同安排下进步相近，没看出金笔明显占优。"
+        "第二次写得更好，同时换了笔。",
+        "椅子稳了，看过示范，也有了第一次的经验。",
+        "其他安排相近时，用不同的笔还会差多少？",
+        "各组都跟自己的起点比，再把进步幅度放在一起。",
+        "两组进步相近，这里看不出金笔有明显的额外优势。"
       ],
       "mapping": [
-        "第一次 → 普通笔，椅子还在换。",
-        "抽签比较 → 两组在相同安排下进步相近，没看出金笔明显占优。"
+        "情境 → 普通笔那一轮还在换椅子",
+        "既往经验 → 拿金笔时已经写过一回",
+        "比较依据 → 第二次试写有了用另一种笔的同伴作对照"
       ],
       "boundary": "小组试写不能说明两种笔永远一样好，也分不出示范、椅子和练习各帮了多少忙，更不能证明任何医疗效果。",
       "reflection": "如果你最想知道示范有没有用，会让两组分别做什么？"
     },
     "module": {
       "intro": "What happened between a crooked line and a straight one?",
-      "diagramTitle": "Ten pencils on order",
+      "diagramTitle": "How much did the gold pencil add?",
       "diagramSteps": [
-        "First try",
-        "Second try",
-        "Draw lots"
+        "Notice the change",
+        "List what else changed",
+        "Narrow the question",
+        "Compare improvements",
+        "Stay within the evidence"
       ],
       "diagramStepNotes": [
-        "An ordinary pencil while a chair is being changed.",
-        "A gold pencil, steady seat, demonstration and previous attempt.",
-        "Under similar conditions both groups improved by about the same amount. The gold pencil showed no clear advantage here."
+        "The writing improved after a change of pencil.",
+        "A steady chair, a demonstration and one attempt all came with it.",
+        "With other conditions similar, would the pencil still make a difference?",
+        "Measure each group from its own starting point, then compare the gains.",
+        "Similar gains show no clear extra advantage for gold here."
       ],
       "mapping": [
-        "First try → An ordinary pencil while a chair is being changed.",
-        "Draw lots → Under similar conditions both groups improved by about the same amount. The gold pencil showed no clear advantage here."
+        "Context → The chair was being changed during the first attempt.",
+        "Experience → The writer had practised before using gold.",
+        "Comparison → Another group writes with a different pencil under similar conditions."
       ],
       "boundary": "This small exercise cannot establish permanent equivalence, isolate each contribution or demonstrate a medical effect.",
       "reflection": "If you wanted to test the demonstration itself, what would each group do?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L112-1",
+        "citation": "Placebo Effect",
+        "url": "https://www.nccih.nih.gov/health/placebo-effect",
+        "use": "期待、经验和所处情境怎样影响观察到的反应。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L112-1",
+        "citation": "Placebo Effect",
+        "url": "https://www.nccih.nih.gov/health/placebo-effect",
+        "use": "Expectations, past experience and context in observed responses."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "At Saturday handwriting club we had to draw a line from left to right inside a narrow grey lane. Stay inside the edges, the teacher said.\n\nMine crashed into the top, dived to the bottom and shot right off the paper.\n\nA salesman happened to be visiting. He picked a glittering gold pencil out of a box. Thirty dollars each. “Try this one.”\n\nOn my second sheet I went straight across. Never touched an edge.\n\nOur teacher got out an order form. “Ten places. Shall we get one for each?”\n\nMum gave my chair a little tug.\n\n“What was I doing the first time you drew that line?”\n\nShe was changing my chair. The old one was missing a pad under one leg. By my second go I was sitting still and the teacher had shown me how she drew the line.\n\n“Anything else?” Mum asked.\n\n“I’d had a practice?”\n\nThe following week ten people drew a line with an ordinary pencil. They drew lots. Five switched to gold pencils and five kept ordinary ones. All the chairs were steady. The teacher gave one demonstration for everyone and they each drew another line.\n\nShe put codes on the backs and mixed both sets together. Mum looked only at the fronts and counted how often each line went outside the lane. Then they checked the codes.\n\nThe gold group improved. So did the ordinary group. On average the two groups cut their mistakes by about the same amount.\n\nOur teacher crossed the pencils off her order. I was still wondering what had helped me most on my second go.\n\nMy hand shot up. “Next Saturday could you still save me…”\n\n“A gold one?”\n\n“The chair by the window. The one with all four pads.”",
     "storyBodyZh": "星期六，图书馆开写字课。老师让我在一条窄窄的灰道里，从左到右画一条线，笔尖不能出界。\n\n我的线一头撞在上边，又一头扎到下边，最后跑到纸外头去了。\n\n正好有人来推销铅笔。一盒金灿灿的铅笔，一支三十块。他挑了一支递给我：“试试这个。”\n\n第二张纸，我一口气画到底。连边都没碰。\n\n老师真拿出了订货单。“咱们十个位置，一人一支吧。”\n\n我妈在旁边轻轻拉了拉我的椅子。\n\n“你第一回画的时候，我在干吗？”\n\n她正给我换椅子。原来那把少了个脚垫。第二回我坐稳了，老师还在旁边画了一遍给我看。\n\n“还有呢？”妈妈问。\n\n“还有……我练过一回了？”\n\n第二周，老师让来上课的十个人先用普通笔画。接着大家抽签，五个换金笔，五个还用普通笔。椅子都摆稳了，老师当着大伙儿的面示范一次，每人再画一张。老师在纸背记好编号，把两回的画混在一起。我妈只看正面，数每张出界几次。数完才对编号。\n\n用金笔的那组进步了。用普通笔的也进步了，两组平均每人少出界的次数差不多。\n\n老师把订货单上那一行划了。我还在想，就我自己那张，是哪一招最管用？\n\n我赶快举手：“老师！下星期能不能还给我留……”\n\n“金的？”\n\n“靠窗那把。四个脚垫都在的。”",
@@ -27380,44 +29898,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "换个问题，桌上哪张纸该挪到最上头？",
-      "diagramTitle": "印刷厂在等",
+      "diagramTitle": "先看要回答什么，再挑证据",
       "diagramSteps": [
-        "转错几次",
-        "为什么没找电梯",
-        "傍晚门开不开"
+        "比较效果",
+        "检查方法",
+        "追问原因",
+        "判断能否借用",
+        "核实当前安排"
       ],
       "diagramStepNotes": [
-        "看本馆试走怎么分组、怎么计数。",
-        "访谈里有人提到楼梯符号。可以从那里查起。",
-        "便签提醒一次未能开门，下一次能推开。还需核实下周安排。"
+        "哪版图少走错路，要看可比的人怎样试走。",
+        "抽签分组，再用相同标准计数，比较才有依据。",
+        "访谈能指出哪个符号值得重看。",
+        "综述里的场地和读者跟本馆有多像？",
+        "问下周开不开门，得看值班表并向现场确认。"
       ],
       "mapping": [
-        "转错几次 → 看本馆试走怎么分组、怎么计数。",
-        "傍晚门开不开 → 便签提醒一次未能开门，下一次能推开。还需核实下周安排。"
+        "比较证据 → 本馆记录了两组走错的次数",
+        "解释线索 → 有人特意提到楼梯符号",
+        "时效 → 便签记的是上一次没推开的门"
       ],
       "boundary": "同类研究也要看有没有偏差、估计有多精确、结果是否一致、能否用于眼前的情况。一位读者的经历不能说明有多少人都这样。",
       "reflection": "要知道多少读者错过了电梯，需要再收集哪种记录？"
     },
     "module": {
       "intro": "Which paper belongs on top for each question?",
-      "diagramTitle": "The printer is waiting",
+      "diagramTitle": "Let the question guide the evidence",
       "diagramSteps": [
-        "Wrong turns",
-        "Why miss the lift?",
-        "Evening access"
+        "Compare effects",
+        "Check the method",
+        "Ask why",
+        "Check relevance",
+        "Verify current plans"
       ],
       "diagramStepNotes": [
-        "Check how the local test assigned visitors and counted mistakes.",
-        "A reader mentioned a stairs symbol. That offers a lead.",
-        "A note records a failed attempt. The next check succeeded. Next week’s schedule still needs checking."
+        "Which map causes fewer wrong turns? Look at comparable walks.",
+        "Drawing lots and counting mistakes the same way support a fair comparison.",
+        "An interview can point to a symbol worth examining.",
+        "How closely do the sites and visitors in the review resemble this library?",
+        "For next week’s opening, check the rota and confirm locally."
       ],
       "mapping": [
-        "Wrong turns → Check how the local test assigned visitors and counted mistakes.",
-        "Evening access → A note records a failed attempt. The next check succeeded. Next week’s schedule still needs checking."
+        "Comparative evidence → The library counted wrong turns in both groups.",
+        "Clue to an explanation → A reader mentioned the stairs symbol.",
+        "Timeliness → The note describes a door that failed to open on an earlier visit."
       ],
       "boundary": "Even within a study type consider bias, precision, consistency and relevance. One interview cannot estimate the proportion who had the same problem.",
       "reflection": "What record could help you estimate how often readers missed the lift?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L113-1",
+        "citation": "The GRADE approach, Part 1",
+        "url": "https://www.bmj.com/content/389/bmj-2024-081903",
+        "use": "研究设计和偏差等因素怎样影响证据的可信程度。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L113-1",
+        "citation": "The GRADE approach, Part 1",
+        "url": "https://www.bmj.com/content/389/bmj-2024-081903",
+        "use": "Study design, bias and other considerations in judging certainty of evidence."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Go ahead with these arrows?”\n\n“Yes!”\n\nI reached for the map. My elbow caught the cup and tea spread across a thick review of library studies. Pia rescued the papers underneath. She held up a soaking wet note and read it aloud.\n\n“6.10 pm. Side door locked.”\n\n“Hold the press!” I yelled into the phone.\n\nNext week the library would stay open till eight. Our new arrows led straight to that door and then upstairs.\n\nI opened the heavy report for Pia. More than a dozen libraries had tested arrows like ours.\n\nShe turned a couple of pages. “Most of these readers were turning corners on one floor. Ours have to get upstairs.”\n\nWe’d run a test here too. Our visitors drew lots at the desk. Half got maps with the new arrows, half the old maps. People with new maps took fewer wrong turns.\n\n“When did they come?”\n\nI found the sign-in sheet. Two to four in the afternoon.\n\nOne reader had also said the stairs symbol made her think she had to climb. She’d never looked for a lift. I’d have to walk her route too.\n\nI dried the note. The volunteer who’d written it said she’d tried the handle twice that day. It wouldn’t budge.\n\nAt ten past six that evening Pia and I stood outside the side door. She nodded at me. I pressed the handle and gave a gentle push.\n\nIt opened.\n\n“Will it stay open till eight every day next week?” Pia asked.\n\nI called the duty desk on the landline to ask for next week’s opening schedule. In my pocket the printer was ringing again.\n\n“On Wednesday that door shuts at six. Use the east door that evening.”\n\nI turned the print order over and drew a separate route for Wednesday. First stop, find the lift.",
     "storyBodyZh": "“箭头就印这版？”印刷厂问。\n\n“印！”\n\n我伸手去拿图。胳膊肘一碰，茶全泼在那本汇总了十几家图书馆研究的厚报告上。小皮帮我抢救底下的纸，捏起一张湿透的便签，念了一遍。\n\n“六点十分，侧门锁着。”\n\n我赶紧朝手机里喊：“先别印！”\n\n图书馆下周开放到晚上八点。新画的箭头正好把人领到那扇侧门，再从那儿上楼。\n\n我把厚报告翻给小皮看。十几家图书馆都试过这种箭头。\n\n她翻了两页。“这些人都在同一层拐弯。咱们得上楼啊。”\n\n我们馆倒也试过。来帮忙的人在服务台抽签，一半拿画了新箭头的图，一半拿旧图。拿新图的拐错弯少些。\n\n“他们几点来的？”\n\n我找出签到表。下午两点到四点。\n\n还有一位读者说，她一看到楼梯符号就以为得爬楼，压根没去找电梯。她走过的那条路，我也得重走一遍。\n\n我把便签吹干。写字的志愿者说，那天她试了两回，门把手都没压下去。\n\n傍晚六点十分，我跟小皮站在侧门外。她示意我动手。我压下把手，轻轻一推。\n\n门开了。\n\n“下周每天都能开到八点吗？”小皮问。\n\n我拿座机拨通值班室，正要问他们要下周的开门表。口袋里，印刷厂的电话又打进来了。\n\n“星期三，这扇门六点就关。那天晚上得走东门。”\n\n我把印刷单翻过来，给星期三单画了一条路。第一站，先去找电梯。",
@@ -27493,44 +30037,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "表上三样都没换，还少记了什么？",
-      "diagramTitle": "同一只蓝戳",
+      "diagramTitle": "同一只戳，换张垫纸会怎样",
       "diagramSteps": [
-        "看大字",
-        "补做比较",
-        "回到旧票"
+        "界定结果",
+        "补上遗漏",
+        "分清材料",
+        "单独换一项",
+        "区分可能和实情"
       ],
       "diagramStepNotes": [
-        "两包都写着包装用，纸的软硬却不同。",
-        "同摞票、同一只戳，垫软纸那张有半个圈发淡。",
-        "试出一种可能影响，仍不知道最早那张底下垫的是什么。"
+        "先看印圈哪一部分显得淡。",
+        "除了票和戳，下面还垫了一层纸。",
+        "正面大字相同，侧面的说明才分得清两包纸。",
+        "同摞票用同一只戳，试过软纸、裸托盘和硬纸。",
+        "重现了淡印，还得查最早那张票当时垫的是什么。"
       ],
       "mapping": [
-        "看大字 → 两包都写着包装用，纸的软硬却不同。",
-        "回到旧票 → 试出一种可能影响，仍不知道最早那张底下垫的是什么。"
+        "记录缺口 → 原先漏了垫纸",
+        "共同出现的条件 → 软垫纸配上原来的戳",
+        "证据限度 → 试盖的半个淡圈不能替旧票补出记录"
       ],
       "boundary": "玩具邮局只演示可能遗漏的一项。真实相互作用需要专业人员结合具体产品、完整记录和证据评估，不能从先后顺序推断。",
       "reflection": "除了拍下包装，你想让新登记表多留哪一栏？"
     },
     "module": {
       "intro": "Three entries match. What’s missing?",
-      "diagramTitle": "The same blue stamp",
+      "diagramTitle": "Same stamp, different backing",
       "diagramSteps": [
-        "Big print",
-        "Comparison",
-        "Earlier ticket"
+        "Describe the result",
+        "Find the missing item",
+        "Identify it precisely",
+        "Vary one thing",
+        "Separate possibility from history"
       ],
       "diagramStepNotes": [
-        "Both packs say packing paper, but one sheet is softer.",
-        "With tickets from one pile and the same stamp, the print on the soft backing came out partly faint.",
-        "One possible influence has emerged. The original backing is still unknown."
+        "Identify the faint part of the ring.",
+        "A sheet of paper lay beneath the ticket.",
+        "The fronts match. The side labels distinguish the two packs.",
+        "Keep the stamp and tickets the same. Try soft paper, a bare tray and stiff paper.",
+        "The faint mark can recur. The original backing remains unknown."
       ],
       "mapping": [
-        "Big print → Both packs say packing paper, but one sheet is softer.",
-        "Earlier ticket → One possible influence has emerged. The original backing is still unknown."
+        "Missing record → The backing sheet went unrecorded.",
+        "Combination → The old stamp meets the softer paper.",
+        "Limit of the test → A faint half circle cannot supply the missing detail from that morning."
       ],
       "boundary": "The play post office illustrates an omission. Actual interactions need professional assessment based on specific products, complete records and evidence. Timing alone cannot establish cause.",
       "reflection": "Besides photographing the packs, which field would you add to the log?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L114-1",
+        "citation": "Herb-Drug Interactions",
+        "url": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions?nav=tw",
+        "use": "草药产品与药物相互影响的可能性和证据局限。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L114-1",
+        "citation": "Herb-Drug Interactions",
+        "url": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions?nav=tw",
+        "use": "Possible interactions involving herbal products and limits of the evidence."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "By ticket number ten my blue circle was down to half a moon.\n\nI stuffed the stamp into my apron pocket and bent down to hunt for a spare. Today a blue moon got you a ride to the real one. A little hand was already reaching under the counter curtain.\n\n“Hang on,” Mum said. “Which stamp were you using this morning?”\n\n“This one. Look.”\n\nI showed her the log. Stamp one, white tickets, big blue ink pad. Nothing had changed.\n\n“I saw some paper underneath earlier. Where did that go?”\n\n“Jo put it there to keep ink off the tray.”\n\nMum sent me to ask her. Jo pulled two packs out of a bag. Both said Packing Paper. One sheet stood up by itself. The other flopped over.\n\n“Which one did you use?”\n\nShe looked at the empty waste trolley. The scraps had gone. She couldn’t remember.\n\nI took two fresh tickets from the same pile and got my stamp out of my pocket. One print with the soft sheet under the ticket, one with the ticket directly on the tray. Half the circle came out faint on the soft sheet.\n\nI tried the stiff backing too. A full circle.\n\n“What about that first faint one?” Mum asked. I shook my head. “Still don’t know what was under it.” I slipped the clear ticket under the curtain. The little hand withdrew and came straight back.\n\n“Another? Who for?”\n\n“The moon needs a return ticket.”\n\nI grinned and held up my stamp for Mum.\n\n“Move over a bit,” she said.\n\nShe was photographing the tiny print on the sides of both packs.",
     "storyBodyZh": "蓝圈盖到第十张的时候，淡得只剩半个月亮。\n\n我把邮戳往围裙口袋里一塞，弯腰去找备用的。今天开去月球的车，就凭我盖的蓝月亮上车。第一个小朋友连手都从帘子底下伸进来了。\n\n“等一下。”妈妈说，“早上用的什么戳？”\n\n“就是这只呀。您自己看。”\n\n我把登记表给她。邮戳一号，白票，大盒蓝印泥。一样没换。\n\n“刚才我看见底下还垫了张纸，哪儿去了？”\n\n“怕弄脏托盘，刚才小乔姐给垫的。”\n\n妈妈叫我问问她。小乔姐从袋里掏出两包。外面都写着“包装用”，抽出来一张能站起来，另一张软塌塌地垂着。\n\n“刚才用哪张？”\n\n她望望收废纸的空车。都推走了。她也想不起来了。\n\n我从同一摞里拿了两张新票，把原来那只戳从口袋里掏出来。垫着软纸盖一个，直接搁在托盘上盖一个。软纸上那枚蓝圈淡了半边。\n\n换硬纸又盖一个，圈儿是整的。\n\n“刚才印淡的那张呢？”我妈问。我摇头。“当时垫的是什么，还真不知道。”我把清楚的那一张从帘下递出去。那只小手缩回去，很快又伸了进来。\n\n“还要一张？给谁呀？”\n\n“月亮要买回程票。”\n\n我笑着朝妈妈举了举邮戳。\n\n“让开一点儿。”她说。\n\n她把两包纸侧边的小字拍了下来。",
@@ -27606,44 +30176,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "卡片上留白，留给谁来决定？",
-      "diagramTitle": "一起寄出这封信",
+      "diagramTitle": "一张卡片，哪些地方该帮忙",
       "diagramSteps": [
-        "先问",
-        "分着做",
-        "再商量"
+        "问意义",
+        "拆开任务",
+        "逐项商量",
+        "安排支持",
+        "下次再问"
       ],
       "diagramStepNotes": [
-        "让宋姨说出妹妹最想看见的称呼。",
-        "宋姨用熟悉的笔写小名，小林到能保留隐私的地方帮她写地址。",
-        "同事接手其他人的卡片。下次需要多少帮助，还得重新问。"
+        "宋姨盼妹妹认出自己的笔迹。",
+        "写小名和抄地址，需要的帮助不同。",
+        "让她挑想自己写的字，也说清哪部分愿意交给别人。",
+        "小林找个能保密的地方帮她，其他卡片有人接手。",
+        "时间和想法都可能变，今天的分工只管今天。"
       ],
       "mapping": [
-        "先问 → 让宋姨说出妹妹最想看见的称呼。",
-        "再商量 → 同事接手其他人的卡片。下次需要多少帮助，还得重新问。"
+        "本人目标 → 小名里那个熟悉的弯",
+        "选择权 → 宋姨拿惯用的笔，地址请人代写",
+        "隐私 → 把写地址的地方挪开"
       ],
       "boundary": "安排还要考虑资源和别人的需要。说明可选办法、征得同意并保护隐私，随本人目标和处境调整。",
       "reflection": "如果宋姨下次想自己写更多，收信时间又快到了，可以一起商量哪些选择？"
     },
     "module": {
       "intro": "Who decides what goes in that space?",
-      "diagramTitle": "Sending the card together",
+      "diagramTitle": "Where is help welcome on this card?",
       "diagramSteps": [
-        "Ask",
-        "Share the work",
-        "Ask again"
+        "Ask what matters",
+        "Separate tasks",
+        "Agree each part",
+        "Arrange support",
+        "Ask again next time"
       ],
       "diagramStepNotes": [
-        "Find out which greeting Mrs Song wants her sister to see.",
-        "She writes the nickname with a familiar pen. Lin helps with the address away from other listeners.",
-        "A colleague helps the others. Next time the amount of help may change."
+        "Mrs Song wants her sister to recognise her handwriting.",
+        "A nickname and an address call for different kinds of help.",
+        "Ask which words she wants to write and which she wants to hand over.",
+        "Lin finds a private spot while a colleague helps with other cards.",
+        "Time and preferences may change. Today’s arrangement is for today."
       ],
       "mapping": [
-        "Ask → Find out which greeting Mrs Song wants her sister to see.",
-        "Ask again → A colleague helps the others. Next time the amount of help may change."
+        "Personal aim → The familiar curve in a nickname.",
+        "Choice → She keeps her own pen and asks for help with the address.",
+        "Privacy → The address is written away from other listeners."
       ],
       "boundary": "Resources and other people’s needs matter too. Explain the options, seek consent, respect privacy and revisit arrangements as goals or circumstances change.",
       "reflection": "If Mrs Song wants to write more next time and collection is near, what options could they discuss?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L115-1",
+        "citation": "Integrated Care for Older People guidance",
+        "url": "https://www.who.int/publications/i/item/integrated-care-for-older-people-%28-icope%29-guidance-for-person-centred-assessment-and-pathways-in-primary-care",
+        "use": "以本人重视的事情为起点进行评估和协调。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L115-1",
+        "citation": "Integrated Care for Older People guidance",
+        "url": "https://www.who.int/publications/i/item/integrated-care-for-older-people-%28-icope%29-guidance-for-person-centred-assessment-and-pathways-in-primary-care",
+        "use": "Assessment and coordination around the person’s priorities."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Wishing you every happiness in your new home. How does that sound, Mrs Song? Anything to add?”\n\nI reached over and capped Lin’s pen. “Don’t put it in the envelope just yet.”\n\nMy hand had tired after writing the date. When Lin asked if I wanted help I said yes. Now the card was nearly in the post and the two words I wanted most to write were still in the palm of my hand.\n\nIt was Friday, our one post day at the centre. The basket had reached our table. Two other people were waiting for Lin.\n\nShe kept my envelope back and let the basket go on to reception.\n\n“When your sister opens this card, what would you like her to see first?”\n\nI traced two words on the table with my finger. Little Goose.\n\n“That’s what we called her when she was small. When I wrote to her I used to give the last letter a long curl. She called it her little tail.”\n\nLin turned the card round. She’d written her good wishes on the lower half. Plenty of space at the top.\n\n“Would you like to write it yourself?”\n\nI nodded. “I could still use a hand with the address. Can we move? I’d rather not read it out to the whole table.”\n\nLin asked a colleague to help the other two people and came with me to the low table by the window. I rested my arm on it, let my fingers relax and picked out my usual thick pen. She wrote the envelope. Slowly I wrote Little Goose.\n\n“Shall I remember to leave you those two words next time?”\n\nI shook my head. “Ask me again next time. I might be having such a good day I won’t even let you do the envelope.”\n\nLin said she’d take the card to reception herself once I’d read it over.\n\nShe looked down. “Where’s the tail?”\n\nI moved my thumb.\n\n“See? It curls all the way round here.”",
     "storyBodyZh": "“新家快乐，万事如意。宋姨，您听听，还有什么要添的？”\n\n我替小林把笔帽扣上。“你先别装信封。”\n\n我只写了个日期，手就累了。小林问用不用帮忙，我说用。一转眼，卡片都要寄走了。可我最想写的那两个字，还在手心里呢。\n\n今天星期五，日间照护中心一星期只寄这一次卡。收信的筐已经递到这张桌子，旁边还有两个人等着小林。\n\n她替我把信封留下，收信的筐先送去了前台。\n\n“您妹妹打开这张卡，您想让她先看见什么？”\n\n我用手指在桌上写了两个字。小雁。\n\n“她小时候就叫这个。以前我给她写信，雁字最后一笔总要多拖出去一点，拐一个弯。她说那是她的小尾巴。”\n\n小林把卡片转回来。祝福的话写在下半截，上头空得很。\n\n“您想自己写？”\n\n我点点头。“地址倒还得请你写。咱们换个地方，我不想当着这一桌人念。”\n\n她请同事先帮旁边两位，带我去窗边那张矮桌子。我把胳膊搁上去，松开手歇了歇，挑了支平常用的粗笔。她替我写信封，我慢慢写小雁。\n\n“我记着了。下回还给您留这两个字，好吗？”\n\n我摇摇头。“下回你再问问我。说不定那天手有劲，连信封都不给你写。”\n\n小林说，她等我读完，再单独送去前台。\n\n她往下看了看。“尾巴呢？”\n\n我挪开压在卡上的大拇指。\n\n“瞧，拐到这边来了。”",
@@ -27715,44 +30311,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "那两次一起坐车帮了什么忙？",
-      "diagramTitle": "一杯茶的约定",
+      "diagramTitle": "怎样让一次出行由自己决定",
       "diagramSteps": [
-        "本人的打算",
-        "一起试",
-        "重新选择"
+        "先听愿望",
+        "听具体顾虑",
+        "一起试乘",
+        "谈备用办法",
+        "留住选择"
       ],
       "diagramStepNotes": [
-        "想自己去，又担心错站和雨天出行。",
-        "选人少的班次，看报站屏，商量下雨或延误时怎么办。",
-        "这次自己去，晚点就联系姐姐。别的时候仍能改期或请人同行。"
+        "想去姐姐家，坐下就能喝杯茶。",
+        "错过站和赶上下雨，是两件不同的担心。",
+        "在人少的时候看看报站屏能帮上多少忙。",
+        "下雨可以换天，晚点可以联系姐姐，也能请人同行。",
+        "试过路线、了解可能的麻烦后，由本人决定这一次怎么走。"
       ],
       "mapping": [
-        "本人的打算 → 想自己去，又担心错站和雨天出行。",
-        "重新选择 → 这次自己去，晚点就联系姐姐。别的时候仍能改期或请人同行。"
+        "日常价值 → 想去时就能探望姐姐",
+        "需要的支持 → 有人陪着试坐了两趟",
+        "决定可以改变 → 这次独自出门，下一次仍然能另约"
       ],
       "boundary": "支持应与具体人、情境和可能后果相称，也要顾及他人。一次出行不能决定今后每一次该怎么做。",
       "reflection": "如果下一次想去不熟悉的地方，先听听本人有哪些顾虑、想要哪些支持？"
     },
     "module": {
       "intro": "What do the rides together make possible?",
-      "diagramTitle": "A cup of tea with a sister",
+      "diagramTitle": "Who gets to decide about the trip?",
       "diagramSteps": [
-        "Personal aim",
-        "Try together",
-        "Choose again"
+        "Start with the wish",
+        "Name the worries",
+        "Try the route together",
+        "Discuss alternatives",
+        "Keep the choice open"
       ],
       "diagramStepNotes": [
-        "Make the trip independently despite worries about missing a stop or travelling in rain.",
-        "Choose quiet trips, read the display and discuss rain or delays.",
-        "Travel alone this time and call when late. Changing days or asking for company remain options."
+        "A visit to a sister means being able to drop in for tea.",
+        "Missing the stop and travelling in rain are different concerns.",
+        "On the second trip the traveller tries using the display.",
+        "Change days in rain, call if delayed or ask for company.",
+        "After trying the route and discussing consequences, the traveller decides for this trip."
       ],
       "mapping": [
-        "Personal aim → Make the trip independently despite worries about missing a stop or travelling in rain.",
-        "Choose again → Travel alone this time and call when late. Changing days or asking for company remain options."
+        "Everyday value → Being able to visit when the mood strikes.",
+        "Chosen support → Someone comes along for two trial runs.",
+        "A decision can change → Going alone today leaves other options open next time."
       ],
       "boundary": "Support should reflect the person, the situation, possible consequences and others’ needs. A single journey can’t settle every future decision.",
       "reflection": "For an unfamiliar destination, what concerns and preferences for support might you ask about first?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L116-1",
+        "citation": "Dignity of risk",
+        "url": "https://www.agedcarequality.gov.au/quality-standards/dignity-risk",
+        "use": "知情选择与提供适当支持之间的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L116-1",
+        "citation": "Dignity of risk",
+        "url": "https://www.agedcarequality.gov.au/quality-standards/dignity-risk",
+        "use": "Informed choice, everyday risks and proportionate support."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Coming today? Shall I put the kettle on?”\n\nEvery day at noon my sister would ring and ask. Once I could count on being there just as her kettle clicked off. Then one rainy day I slipped on the bus step. Since then I’d waited until someone from the support centre could ride with me.\n\nI turned my bus pass over. The plastic sleeve had practically stuck to it.\n\n“Nobody free today,” I said. “Leave the kettle for now.”\n\nAfter I hung up I said it softly to my bus pass. “Put the kettle on.”\n\nRose from the support centre heard me and asked how I’d like to get there.\n\n“I’d like to go on my own again. When the bus is quiet. I’m just worried I’ll miss the stop and leave her waiting.”\n\n“Shall we try a couple of trips together? You tell me where to get off.”\n\nOn our first trip I sat by the window looking for the big tree near my sister’s. I almost missed it. Half the tree was gone. Second time I watched the screen above the door and called out the name before we got there.\n\nI saved my sister’s number in my phone. We talked about that slip too. If rain made it awkward I could change days or ask Rose to come. I wanted to try a fine day on my own.\n\nThird trip, a man with a shopping basket sat beside me. His spring onions brushed my coat all the way. The bus was running late, inching through town. Past noon and two stops to go.\n\nLeaning against the window, I rang my sister.\n\n“No hurry,” she said. “I’ll leave the front light on.”\n\nI felt for the pass in my inside pocket. I got off at the corner and looked up. A small yellow light shone across the street.\n\nI rang her again.\n\n“Put the kettle on. Set a cup out for me.”",
     "storyBodyZh": "“今天能来吗？我去烧水。”\n\n姐姐一到中午就打电话来问。过去，她家水壶嗒的一响，我人也差不多到了。自从有一回下雨，我在车门台阶上滑了一跤，去她家就一直等生活支持中心有人陪着坐车。\n\n我翻了翻车卡。透明套子都快和卡粘在一块儿了。\n\n“今天没人有空。”我说，“先不烧了。”\n\n挂了电话，我对着那张车卡，小声说了句很久没说过的话。“把水烧上吧。”\n\n中心的小罗听见了，问我想怎么去。\n\n“我还想自己坐。挑车上人少的时候。就是怕一路坐过了站，叫她白等。”\n\n“那咱俩先走两趟？你来告诉我在哪儿下。”\n\n第一趟我挨着车窗，找姐姐家附近那棵大树。原来树已经锯掉一半，我差点没认出来。第二趟我改看车门上头那块屏幕，到站前，先念出了站名。\n\n我把姐姐的号码存到手机里。我们还谈起上次滑倒的事。下雨不方便，我就改天再去，或者请小罗陪我。我说，下回天好，我想自己来。\n\n第三趟，一个提菜篮的爷爷挨着我坐下。他那袋子葱，一路蹭着我的大衣。车晚点了，在街上走走停停。十二点过去了，离姐姐家还差两站。\n\n我贴着窗给她打了个电话。\n\n“不急，”她说，“门口的灯给你开着呢。”\n\n我摸了摸大衣内袋里那张卡。到了街角那一站，我下了车，一抬头，街对面亮着一小盏黄灯。\n\n我又给姐姐打过去。\n\n“把水烧上吧。给我摆只杯子。”",
@@ -27823,44 +30445,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "修好门铃后，还剩下什么问题？",
-      "diagramTitle": "从后门绕回前门",
+      "diagramTitle": "一条正门路线怎样照顾更多人",
       "diagramSteps": [
-        "看见障碍",
-        "一起走",
-        "改常用入口"
+        "从目的地往回看",
+        "找共用的障碍",
+        "走一趟替代路线",
+        "重接入口",
+        "让不同的人试"
       ],
       "diagramStepNotes": [
-        "台阶挡住几种轮子，绕行还会遇到转身空间不足。",
-        "从使用者的角度比较后门和前门两条路线。",
-        "一条无台阶的路直达正门，书车和轮椅能并排进入。"
+        "来图书馆的人都要进大厅，有些人还得按时到场。",
+        "台阶同时拦住轮椅、书车和婴儿车。",
+        "绕到后门还要转弯，能到门口也可能转不开。",
+        "把无台阶路线接到大家都走的正门。",
+        "看各自能否通过，也看相遇时能否并行。"
       ],
       "mapping": [
-        "看见障碍 → 台阶挡住几种轮子，绕行还会遇到转身空间不足。",
-        "改常用入口 → 一条无台阶的路直达正门，书车和轮椅能并排进入。"
+        "共同用途 → 讲故事和搬书都得从门外进到馆里",
+        "完整路径 → 后门附近转身的空间也要算",
+        "多种用法 → 书车和轮椅并排走进正门"
       ],
       "boundary": "一种安排难以满足所有人的需要。还要继续听取反馈，保留必要的辅助设备和个别帮助。",
       "reflection": "如果有人能顺利到门口，却看不清大厅指示牌，还能邀请谁来试怎样的改变？"
     },
     "module": {
       "intro": "What would a working doorbell leave unresolved?",
-      "diagramTitle": "From the back to the front",
+      "diagramTitle": "One front entrance for more people",
       "diagramSteps": [
-        "Notice obstacles",
-        "Trace the routes",
-        "Change everyday access"
+        "Start at the destination",
+        "Find a shared barrier",
+        "Try the alternative",
+        "Reconnect the route",
+        "Test with different users"
       ],
       "diagramStepNotes": [
-        "Steps block different wheels. The detour offers little turning room.",
-        "Compare both entrances with people using them.",
-        "A step-free path reaches the main doors. The cart and chair can enter side by side."
+        "Everyone needs the hall. Some people need to be there on time.",
+        "Steps stop wheelchairs, book carts and pushchairs alike.",
+        "The back entrance involves a turn. Reaching the door may still leave too little room.",
+        "Take the step-free path directly to the shared main entrance.",
+        "Can each person get through? Can two pass side by side?"
       ],
       "mapping": [
-        "Notice obstacles → Steps block different wheels. The detour offers little turning room.",
-        "Change everyday access → A step-free path reaches the main doors. The cart and chair can enter side by side."
+        "Common purpose → Both the storyteller and the books need to get inside.",
+        "Whole journey → Turning space near the rear door matters too.",
+        "Multiple uses → A book cart and wheelchair enter together."
       ],
       "boundary": "No single design meets every need. Keep gathering feedback and providing assistive equipment and individual help where needed.",
       "reflection": "Someone reaches the hall easily but can’t read the signs. Who could help test changes?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L117-1",
+        "citation": "Article 2: Definitions",
+        "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html",
+        "use": "通用设计的定义及个别辅助设备的作用。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L117-1",
+        "citation": "Article 2: Definitions",
+        "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html",
+        "use": "The definition of universal design and the continuing role of assistive devices."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Welcome, everyone!”\n\nI could hear it through the wall. Whoever was testing the microphone was reading my first slide.\n\nI pressed the back doorbell again from my wheelchair. No sound.\n\nIt was new books day at the library. I was telling the first story. Steps at the front. They’d sent me round to the back to ring the bell. Beside the bins there was just room to turn round.\n\n“Excuse me. Could I get past?”\n\nI looked back. A librarian with a cart full of new books had come to a stop behind my chair. Behind her a father tried twice to get through with a pram. He ended up turning it round.\n\nIt took the librarian two calls to find someone to open the door. I went in first. Then the cart. Then the pram. By the time I reached the stage the host was already reading my first page.\n\n“We’ll get the bell fixed for next time,” the library director said afterwards.\n\n“And when it works,” I asked, “which of the three of us gets to turn round first?”\n\nI asked the father and the librarian if they’d show him the route with me. They agreed. The director squeezed past the bins behind the book cart and came round to the front with us. A wide flower bed ran alongside the steps. We traced a route along the flower bed and back. “When you renovate,” the father asked, “could we have a path here so we can all come in through the front?”\n\nThat autumn the library was renovated. On opening day I had a stack of notes on my lap again. The librarian wheeled her cart beside me.\n\nBy the flowers a new path led gently up to the front doors. No steps at all.\n\nThe doors swung wide.\n\nMy wheels and the cart’s rolled into the hall side by side. The host was picking up the microphone for a sound check.\n\n“Save the first line for me!” I called.\n\n“Welcome, everyone!”",
     "storyBodyZh": "“欢迎大家！”\n\n隔着墙都听得见。台上试麦克风的人正在念我做的第一张幻灯片。\n\n我坐在轮椅里，又按了一次后门铃。没响。\n\n今天图书馆开新书会，我讲第一个故事。正门有几级台阶，工作人员让我绕到后面，按铃。垃圾桶旁边那一小块地方，刚刚够我转个弯。\n\n身后响起一声“麻烦让让”。我扭头，管理员推着满满一车新书，停在我的椅子后头。再后头，一位爸爸推着婴儿车，试了两回，只好先把车头调了回去。\n\n管理员打了两通电话，才找到人开门。我先进去，书车和婴儿车才先后进来。等我赶到台前，主持人已经开始替我讲第一页了。\n\n“下次一定把铃修好。”散场时馆长说。\n\n“修好了，”我问，“咱们三个谁先转弯？”\n\n我问那位爸爸和管理员愿不愿意一起带馆长走一遍。他们都说好。馆长跟在书车后头，从垃圾桶旁边挤过去，又和我们来到前门。台阶旁边有一段宽宽的花坛。我们沿着花坛走了个来回。那位爸爸问：“翻修的时候，能不能从这儿铺条路，大家都走正门？”\n\n那年秋天，图书馆翻修。重新开门那天，我膝盖上又搁着一摞讲稿。管理员推着书车跟在我旁边。\n\n花坛旁边，一条平缓的新路一直通到正门，连一级台阶也没有。\n\n门往两边打开了。\n\n书车的轮子和我的轮子并排进了大厅。主持人正举起麦克风，要试试声音。\n\n“第一句留给我！”我赶紧喊。\n\n“欢迎大家！”",
@@ -27928,44 +30576,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "同一句“我就在这儿”，两次有什么不同？",
-      "diagramTitle": "从椅子到第四块地砖",
+      "diagramTitle": "孩子走远之前，先看见了谁",
       "diagramSteps": [
-        "先前",
-        "慢慢熟悉",
-        "这一天"
+        "多看几次交接",
+        "增加熟悉的机会",
+        "看他向谁靠近",
+        "看对方怎样回应",
+        "再看怎样探索"
       ],
       "diagramStepNotes": [
-        "交班时熟悉的面孔很快离开。少哭还说不清孩子安不安心。",
-        "相对稳定的早班和交接时的陪伴，让孩子有机会反复遇见熟悉的人。",
-        "乐乐伸手，有人接住。推船走远，回头还看得见那个人。"
+        "哭得少了，熟悉的大人却很快离开，单看哭声还不够。",
+        "早班相对固定，交接有一段共同陪伴的时间。",
+        "乐乐从玩具架边转回来，向熟悉的大人伸手。",
+        "有人接住这只手，孩子能得到回应。",
+        "他推着船走远，回头还看得见那个人。"
       ],
       "mapping": [
-        "先前 → 交班时熟悉的面孔很快离开。少哭还说不清孩子安不安心。",
-        "这一天 → 乐乐伸手，有人接住。推船走远，回头还看得见那个人。"
+        "可预期的陪伴 → 早上能反复见到熟面孔",
+        "主动靠近 → 乐乐主动伸手",
+        "探索中的联结 → 小船向前走，他还会往回看"
       ],
       "boundary": "场所、熟悉程度和当天的情况都会影响互动。一次哭、安静、靠近或离开都不能判定依恋类型。",
       "reflection": "如果换到一间陌生的活动室，你还想在接下来的几次见面里观察什么？"
     },
     "module": {
       "intro": "What changes between two promises to be there?",
-      "diagramTitle": "From the chair to the fourth tile",
+      "diagramTitle": "Who is there when Leo looks back?",
       "diagramSteps": [
-        "Earlier",
-        "Growing familiarity",
-        "One morning"
+        "Watch several handovers",
+        "Allow time together",
+        "Notice whom he seeks",
+        "Notice the response",
+        "Watch exploration"
       ],
       "diagramStepNotes": [
-        "A familiar face leaves quickly at handover. Less crying can’t tell us how settled Leo feels.",
-        "More consistent mornings and overlap at handover give him repeated time with familiar adults.",
-        "Leo holds out his hand and finds a response. He moves off with his boat and looks back."
+        "Less crying tells only part of the story when a familiar adult leaves quickly.",
+        "Consistent mornings and overlap give repeated contact.",
+        "Leo turns back from the toy shelf and reaches for a familiar adult.",
+        "Someone takes his outstretched hand.",
+        "He pushes the boat away and can still see that person when he turns."
       ],
       "mapping": [
-        "Earlier → A familiar face leaves quickly at handover. Less crying can’t tell us how settled Leo feels.",
-        "One morning → Leo holds out his hand and finds a response. He moves off with his boat and looks back."
+        "Predictable contact → Familiar faces recur in the morning.",
+        "Seeking contact → Leo reaches out first.",
+        "Connection during play → He looks back as the boat moves ahead."
       ],
       "boundary": "Setting, familiarity and circumstances shape interactions. No single cry, quiet spell, approach or departure identifies an attachment pattern.",
       "reflection": "In an unfamiliar playroom, what interactions might you observe across several visits?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L118-1",
+        "citation": "Infant Attachment: What We Know Now",
+        "url": "https://aspe.hhs.gov/reports/infant-attachment-what-we-know-now-0",
+        "use": "熟悉的照护者怎样回应孩子，为探索提供支持。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L118-1",
+        "citation": "Infant Attachment: What We Know Now",
+        "url": "https://aspe.hhs.gov/reports/infant-attachment-what-we-know-now-0",
+        "use": "Responsive care and a secure base for exploration."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“I’ll be right here.”\n\nOne hand already on the door, I passed the cup with the painted boat to the next person on duty. Leo watched me. Click. The door closed between us.\n\nThe nursery had just opened. Whoever was free took the early shift. I knew at a glance which cup went with which child. Leo had to look each morning to see who would be there to greet him.\n\nOver the weeks he cried less. On his record one day I wrote “Settled.”\n\nThat day he tripped by the toy shelf. Sitting on the floor, he looked at the door, then the long table, then at us. He didn’t make a sound or reach for anyone.\n\nI went straight over to check on him, crouched down and offered my hand. He picked up his little boat first. I sat with him for a while.\n\nJust before handover I looked at the word for a long time. I knew he cried less. Who would he go to when he was upset? I couldn’t put a name to that.\n\nWe shifted the rota around. I put my name beside his cup. For weeks, on every early shift, I waited for him in the chair against the wall. At handover I stayed a few minutes so he had time with both of us. Then I told him I was going.\n\nOne morning he took his toy boat over to the shelf, turned back and held out his hand to me.\n\nI laid my hand in his. He closed his fingers round my thumb.\n\n“I’ll be right here.”\n\nHe sat against my knee for a while. Then he got up and pushed his boat along the hall. Over one floor tile. Two. Three.\n\nAt the fourth he looked back.\n\nI was still in my chair.",
     "storyBodyZh": "“我就在这儿。”\n\n我一只手已经扶在门上，另一只手把画着小船的杯子递给接班的同事。乐乐望着我。咔嗒，门在我们中间关上了。\n\n那时托育点刚开，谁有空谁来接早班。哪只杯子归哪个孩子，我一眼就认得出。乐乐每天早上却得先认认，今天抱他进来的是谁。\n\n几个星期过去，他哭得少了。我给他的记录添了三个字，“适应了”。\n\n那天他在玩具架旁边绊了一跤。坐在地上，他看看门口，看看长桌，又看看我们，没出声，也没朝谁伸手。\n\n我赶紧过去看他，蹲下来，把手伸给他。他先捡起地上的小船。我就在那儿陪他坐了一会儿。\n\n那天交班前，我对着那三个字看了半天。少哭了，我知道。至于他难过的时候会去找谁，我连个名字也写不上来。\n\n我们把班表挪了挪。我在杯子旁边贴上自己的名字，连着几个星期，我上早班时都坐在靠墙那把椅子上等他。换班的时候，我多留几分钟，陪他跟下一位老师待一会儿，再告诉他我要走了。\n\n有天早上，他抱着玩具船走到玩具架边，又转回来，把手伸给我。\n\n我把手放到他手心里。他捏住了我的拇指。\n\n“我就在这儿。”\n\n他挨着我的膝盖坐了一会儿，起身，把小船推到走廊上。推过第一块地砖，第二块，第三块。\n\n到第四块，他回头看了一眼。\n\n我还坐在那把椅子上。",
@@ -28040,44 +30714,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "哪些话需要有人听见，哪些话不该公开？",
-      "diagramTitle": "白板旁的一次谈话",
+      "diagramTitle": "说出担心以后，怎样让孩子知道下一步",
       "diagramSteps": [
-        "倾听",
-        "说明",
-        "交接"
+        "给孩子选择",
+        "说明分享范围",
+        "听取意愿",
+        "交给负责人",
+        "回到孩子身边"
       ],
       "diagramStepNotes": [
-        "给孩子选择说话地点的机会，等孩子用自己的话表达。",
-        "解释必要的信息分享和接下来的安排，听听孩子希望怎样得到支持。",
-        "按中心程序联系指定人员，只传递需要知道的情况，回来回应孩子。"
+        "先问愿意在哪里谈，让孩子按自己的话说。",
+        "解释哪些情况需要告诉谁，避免许下做不到的保密承诺。",
+        "问孩子希望得到什么支持，还有什么担心。",
+        "梅姐按中心程序联系指定人员，只说明必要情况。",
+        "按约回来，回应孩子关心的安排和后续联系。"
       ],
       "mapping": [
-        "倾听 → 给孩子选择说话地点的机会，等孩子用自己的话表达。",
-        "交接 → 按中心程序联系指定人员，只传递需要知道的情况，回来回应孩子。"
+        "表达空间 → 孩子可以挑说话的地点",
+        "知情 → 梅姐预先解释接下来会找谁",
+        "持续支持 → 交给负责人后，梅姐仍回来回应"
       ],
       "boundary": "这是一段虚构对话。事实核查交给有职责的人，保护程序和紧急响应应遵循当地及机构适用要求。",
       "reflection": "如果当事人最担心以后找不到人问，回应时还需要说明什么？"
     },
     "module": {
       "intro": "Who needs to hear, and what should stay private?",
-      "diagramTitle": "A conversation by the board",
+      "diagramTitle": "What happens after a child speaks up?",
       "diagramSteps": [
-        "Listen",
-        "Explain",
-        "Follow through"
+        "Offer a choice",
+        "Explain sharing",
+        "Ask about wishes",
+        "Involve the right person",
+        "Come back"
       ],
       "diagramStepNotes": [
-        "Offer a choice of where to sit and allow the young person to speak in their own words.",
-        "Discuss necessary sharing, what happens next and the support the young person wants.",
-        "Use the centre’s procedure, share on a need-to-know basis and come back as agreed."
+        "Ask where to talk and let the child use their own words.",
+        "Say what needs to be shared and with whom. Avoid promises of absolute secrecy.",
+        "Listen for the support the child wants and any remaining worries.",
+        "The adult follows the centre’s procedure and shares only necessary details.",
+        "Return as promised to discuss the arrangements and future contact."
       ],
       "mapping": [
-        "Listen → Offer a choice of where to sit and allow the young person to speak in their own words.",
-        "Follow through → Use the centre’s procedure, share on a need-to-know basis and come back as agreed."
+        "Room to speak → The child can choose where to sit.",
+        "Understanding → The listener explains who will be contacted.",
+        "Ongoing support → Passing on the concern is followed by a return visit."
       ],
       "boundary": "This scene is fictional. Those responsible handle fact-finding. Local and organisational requirements govern safeguarding procedures and emergency responses.",
       "reflection": "If the young person worries about finding someone to ask later, what else could the adult explain?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L119-1",
+        "citation": "Safeguarding",
+        "url": "https://www.unicef.org/safeguarding",
+        "use": "孩子表达担忧和获得支持的途径。"
+      },
+      {
+        "id": "batch-014-L119-2",
+        "citation": "Policy on Safeguarding",
+        "url": "https://www.unicef.org/documents/safeguarding-policy",
+        "use": "组织中的责任分工和必要的信息分享。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L119-1",
+        "citation": "Safeguarding",
+        "url": "https://www.unicef.org/safeguarding",
+        "use": "Ways children can raise concerns and receive support."
+      },
+      {
+        "id": "batch-014-L119-2",
+        "citation": "Policy on Safeguarding",
+        "url": "https://www.unicef.org/documents/safeguarding-policy",
+        "use": "Organisational responsibilities and limits on sharing information."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Everything went on the whiteboard at our youth centre. Who’d borrowed a ball, who’d be away on Wednesday, who could help move the tables. My name was under Puzzles.\n\nAt the end of the session I took ages putting the last piece back in its box. When the others on my team had gone I called out to May.\n\nShe took the whiteboard pen from her pocket. “Want to switch teams?”\n\nI shook my head hard.\n\n“If I tell you, will you put it up there too?”\n\nShe looked at the board and put the cap back on. Where would I like to sit and talk? I pointed to the two chairs by the window. We could see the puzzle table from there. Nobody else could hear us.\n\n“There’s something that makes me feel unsafe,” I said. “Can you promise never to tell anyone?”\n\nShe slipped the pen back in her pocket.\n\n“I’ll listen. This won’t go on the whiteboard. I can’t promise to keep it just between us. If I need to ask the person who helps keep everyone safe, I’ll tell you who that is and what happens next.”\n\nI told her the bit I wanted to tell. A few times I had to stop. I didn’t know what to say next. May sat beside me and waited.\n\nThen she told me she’d speak to the centre’s safeguarding lead, the woman responsible for helping keep young people safe.\n\n“I’ll tell her what you’ve told me and what help you need. Who would you like to wait with? How would you like to hear back?”\n\n“Could Chris, the volunteer, do a puzzle with me? Could you come back and tell me yourself?”\n\nShe said yes.\n\nWhen Chris came over I opened the puzzle box again. By my second piece of blue sky, May was back. She quietly told me she’d spoken to the woman.\n\nNext time I came in they were both there. I had two questions. Who could come with me to put my bag away? And if I had more questions, who could I ask?\n\nMay walked with me to put my bag away. I stopped beside the whiteboard.\n\nMy name was still under Puzzles. Just there.",
     "storyBodyZh": "青年中心的白板上，什么都有。谁借了球，谁周三请假，谁愿意帮忙搬桌子。我的名字写在拼图组下面。\n\n活动结束，我磨磨蹭蹭地把最后一片拼图装回盒子，等同组的人都出了门，叫了一声梅姐。\n\n梅姐从口袋里抽出白板笔。“想换组啦？”\n\n我赶紧摇头。\n\n“我跟你说了，你也要写在上面吗？”\n\n她看看白板，把笔帽扣上，问我愿意坐在哪儿说。我指指窗边两把椅子。从那儿能看见拼图桌，别人听不见我们说话。\n\n“有件事，我觉得不太安全。”我说，“你能不能保证不告诉任何人？”\n\n她把白板笔收回口袋。\n\n“我会听你说。这事不会写在白板上。我不能答应谁也不说。要是需要请负责保护大家的人来帮忙，我会告诉你找谁，接下来会怎样。”\n\n我把想说的那一段说了。中间有好几次，我停下来，不知道怎么接。梅姐就坐在旁边等。\n\n后来她告诉我，要去找中心负责保护青少年的老师。“接下来，我把你刚才告诉我的和你要的帮助说给她听。你想让谁陪着等？我怎么告诉你后面的事？”\n\n“我想让志愿者小陈陪我拼一会儿。你回来当面跟我说，行吗？”\n\n她答应了。\n\n小陈过来时，我又打开那盒拼图。拼到第二片蓝天，梅姐就回来了，轻声说她已经和那位老师讲过了。\n\n下次来，梅姐和那位老师都在。我问了她们两件事，谁陪我去放书包，还有，下次我有问题，可以来找谁？\n\n梅姐陪我去放书包。经过白板，我停了一下。\n\n我的名字还在拼图组下面。只有那一处。",
@@ -28151,44 +30863,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "谁在做决定，谁在提供支持？",
-      "diagramTitle": "借线以后",
+      "diagramTitle": "让每种本事都能改变摊位的做法",
       "diagramSteps": [
-        "从长处开始",
-        "试着做",
-        "自己调整"
+        "找出长处",
+        "分配决定权",
+        "遇见真问题",
+        "用长处改办法",
+        "重新安排角色"
       ],
       "diagramStepNotes": [
-        "有人会缝，有人爱画，有人喜欢迎接客人。",
-        "学生商量时间和分工，成人在场管理材料和预算，遇到难题一起求助。",
-        "画出能补的小破口，缩短时段，由画画的伙伴把招牌介绍给来客。"
+        "有人会缝补，有人爱画画，还有人喜欢接待来客。",
+        "学生商量时间和分工，成人照看材料和预算。",
+        "有人送来的活超出本事，大家得说明能接什么。",
+        "画出三种能补的破口，招牌也能用来解释。",
+        "伙伴介绍图案，团队缩短开张时间，难题另找人请教。"
       ],
       "mapping": [
-        "从长处开始 → 有人会缝，有人爱画，有人喜欢迎接客人。",
-        "自己调整 → 画出能补的小破口，缩短时段，由画画的伙伴把招牌介绍给来客。"
+        "真实贡献 → 画画能帮顾客判断要不要排队",
+        "成人支持 → 学生能作决定，材料和预算有人照管",
+        "根据经验调整 → 碰到接不了的活，摊位重新定了范围"
       ],
       "boundary": "参与者可以换任务、退出或选择不领头。成人仍负责安全和资源，需要专门支持时另作安排。",
       "reflection": "如果下周画画的孩子不想站到桌前，他们可以怎样商量新的分工？"
     },
     "module": {
       "intro": "Who decides and who provides support?",
-      "diagramTitle": "Beyond borrowing thread",
+      "diagramTitle": "How different strengths change the stall",
       "diagramSteps": [
-        "Start with strengths",
-        "Try it",
-        "Adjust"
+        "Spot strengths",
+        "Share decisions",
+        "Meet a real problem",
+        "Use a strength",
+        "Revisit roles"
       ],
       "diagramStepNotes": [
-        "One can sew, another draws and a third enjoys welcoming people.",
-        "Young people plan hours and roles. An adult supervises resources and helps them find skilled advice.",
-        "They draw the tears they can mend, shorten their hours and let the artist explain the sign."
+        "One student sews, another draws and a third enjoys greeting people.",
+        "Students plan shifts and roles. An adult oversees materials and money.",
+        "A repair beyond their skills makes the group define what it can offer.",
+        "Drawing the three kinds of tear turns the sign into an explanation.",
+        "The artist explains the pictures, the team shortens its hours and tricky jobs prompt a request for advice."
       ],
       "mapping": [
-        "Start with strengths → One can sew, another draws and a third enjoys welcoming people.",
-        "Adjust → They draw the tears they can mend, shorten their hours and let the artist explain the sign."
+        "Contribution → Drawing helps visitors decide whether to queue.",
+        "Adult support → Students make choices with help managing resources.",
+        "Learning from experience → An unfamiliar repair changes what the stall offers."
       ],
       "boundary": "Young people can change roles, leave or decline to lead. Adults remain responsible for safety, resources and additional support when needed.",
       "reflection": "If the artist would rather stay behind the scenes next week, how might the group rearrange the work?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L120-1",
+        "citation": "Positive Youth Development",
+        "url": "https://youth.gov/youth-topics/positive-youth-development",
+        "use": "让年轻人用自己的长处参与有意义的活动。"
+      },
+      {
+        "id": "batch-014-L120-2",
+        "citation": "Key Principles",
+        "url": "https://youth.gov/youth-topics/positive-youth-development/key-principles",
+        "use": "年轻人参与决定与成人提供支持的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L120-1",
+        "citation": "Positive Youth Development",
+        "url": "https://youth.gov/youth-topics/positive-youth-development",
+        "use": "Building on strengths through meaningful youth participation."
+      },
+      {
+        "id": "batch-014-L120-2",
+        "citation": "Key Principles",
+        "url": "https://youth.gov/youth-topics/positive-youth-development/key-principles",
+        "use": "Youth involvement in decisions and supportive adult partnerships."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The rain had stopped. A boy stood outside the youth room, one hand pinching the tear where his bag handle had come away, the other measuring out a length of air.\n\n“Have you got this much thread?”\n\n“Handle come off? I’ll find someone to help.”\n\n“I can sew. I’ve promised to do two other people’s bags as well.”\n\nI looked at the empty table by the window. “We’ve got thread. Want to borrow the table too?”\n\n“I’ll ask!” He came back with two friends who wanted to try. One loved to draw and leaned on the windowsill to sketch a bag. Another said hello to everybody and moved a chair right up to the door. The three chose their opening hours and made a sign. SATURDAY BAG REPAIRS.\n\nI’d stay with them and look after the money and thread. We agreed they’d call me over for anything they didn’t know how to do.\n\nOn Saturday the very first bag landed on the table with half the zip hanging off.\n\nThey looked at one another. The boy held the zip pull between his fingers and called me over. Together we asked the owner if they could start with the little tear beside it.\n\n“We can’t mend that zip yet,” the boy said.\n\nBy closing time two bags were mended and half a box of thread was gone. The friend at the door said three hours felt a bit long. I invited the mender next door to sit with us for a bit. He showed them a few stitches on a scrap of cloth and let them try mending several kinds of small tears.\n\n“Just these next time,” said the artist. “I’ll draw them so people don’t have to queue for nothing.”\n\nSecond Saturday I brought two boxes of thread. Their friend was back at the door, setting out chairs. On the sign were a short slit, a round hole and a worn corner. Underneath were the hours they’d chosen. Two till four, an hour shorter than last week.\n\nA small child showed the boy who could sew a little hole in a bag.\n\nHe stepped back and nudged his friend. “Show him your sign.”\n\nThe artist took a pencil from behind one ear and stepped up to the table.\n\n“Look. Does your hole look a bit like number two?”",
     "storyBodyZh": "雨停了。有个男孩站在青少年活动室门外，一只手捏紧书袋提手脱开的地方，另一只手朝我比画。\n\n“有这么长的线吗？”\n\n“你要缝提手？我去找人帮你。”\n\n“我会缝。我还答应另外两个人，帮他们也补一补。”\n\n我看看窗边那张空桌。“线有。你们要不要连桌子也借去？”\n\n“我去问问！”他带来了两个想试试的朋友。一个爱画画，趴在窗台上画了只书袋。一个见谁都打招呼，干脆把椅子搬到了门口。三个人商量好开张时间，在纸牌上写了“星期六修书袋”。\n\n我留下来看着，管钱和用线，遇到不会的活，约好先叫我。\n\n星期六，头一只袋子摆到桌上，拉链就掉下来一半。\n\n三个人你看看我，我看看你。男孩捏着那个拉链头，叫了我一声。我们一起问了问袋子的主人，能不能先补旁边的小口子。\n\n“拉链我们还修不了。”男孩说。\n\n关门时，两只袋子补好了，线用掉半盒。守在门口的朋友说，三小时有点长。我请隔壁修补店的师傅来坐了会儿。他拿了块旧布，示范了几针，再让孩子们试着补几种小破口。\n\n“下回只接这几种吧。”画画的朋友说，“我画出来，省得人家白排队。”\n\n第二个星期六，我带来两盒线。门口的朋友又来摆椅子了。招牌上画着三种破口，一道小缝，一个圆洞，一个磨破的角，下面写着他们新定的时间，下午两点到四点。比上回短了一小时。\n\n一个小孩把袋子上的小洞捏给男孩看。\n\n男孩退开半步，碰了碰身旁的朋友。“给他看看你的招牌。”\n\n画画的孩子从耳朵后面摸出铅笔，走到桌前。\n\n“你看，你这个小洞，像不像第二个？”",
@@ -28260,44 +31010,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "把几张时间表放在一起。",
-      "diagramTitle": "鲸鱼怎样赶上开印",
+      "diagramTitle": "三只钟怎样撞到了一起",
       "diagramSteps": [
-        "家庭",
-        "交通",
-        "小组"
+        "家里的钟",
+        "车站的钟",
+        "图书馆的钟",
+        "找能挪动的环节",
+        "重新接上时间"
       ],
       "diagramStepNotes": [
-        "放学接弟弟，等妈妈回来。姨妈的班次也影响谁能帮忙。",
-        "撤掉原来的车后，下一班到图书馆已是五点零五。",
-        "先裁纸，五点十分再上墨。她提前发草图和尺寸，伙伴调整裁纸次序。"
+        "接了弟弟，要等妈妈回家才能出门。",
+        "原来那班车撤了，下一班到馆已经五点零五。",
+        "小组只开印一轮，错过就赶不上。",
+        "先发草图和尺寸，伙伴可以先裁纸。",
+        "上墨改到五点十分，原来的出门时间也来得及。"
       ],
       "mapping": [
-        "家庭 → 放学接弟弟，等妈妈回来。姨妈的班次也影响谁能帮忙。",
-        "小组 → 先裁纸，五点十分再上墨。她提前发草图和尺寸，伙伴调整裁纸次序。"
+        "家庭和工作的联系 → 姨妈的班次影响谁能帮忙",
+        "交通条件 → 记得日子也坐不上撤掉的车",
+        "小组协调 → 调整裁纸顺序，鲸鱼有机会印上去"
       ],
       "boundary": "这里只看到一次配合成功。班次、家里安排和其他成员的需要还会改变。",
       "reflection": "如果裁纸机下周要借给别的组，还有哪些安排可以一起商量？"
     },
     "module": {
       "intro": "Lay the timetables side by side.",
-      "diagramTitle": "Getting the whale to print",
+      "diagramTitle": "When three clocks disagree",
       "diagramSteps": [
-        "Family",
-        "Transport",
-        "Club"
+        "At home",
+        "At the bus stop",
+        "At the library",
+        "Find some flexibility",
+        "Reconnect the schedules"
       ],
       "diagramStepNotes": [
-        "Collecting a brother means waiting for Mum. An aunt’s shifts affect when she can help.",
-        "The next bus after the cancelled service arrives at 5.05.",
-        "Cut first and ink at 5.10. A sketch and dimensions sent ahead let other members adjust their turns."
+        "She collects her brother and waits until Mum comes home.",
+        "After a service is cut, the next bus reaches the library at 5.05.",
+        "There is only one print run. Missing the start matters.",
+        "Sending the sketch and dimensions ahead lets others cut first.",
+        "Inking at 5.10 works with her usual departure time."
       ],
       "mapping": [
-        "Family → Collecting a brother means waiting for Mum. An aunt’s shifts affect when she can help.",
-        "Club → Cut first and ink at 5.10. A sketch and dimensions sent ahead let other members adjust their turns."
+        "Home and work → Her aunt’s shifts affect who can help.",
+        "Transport → Remembering the date cannot bring back a cancelled bus.",
+        "Coordination → A new cutting order gives the whale a chance to print."
       ],
       "boundary": "One successful meeting illustrates a possibility. Routes, family schedules and other members’ needs can change.",
       "reflection": "If another group needs the cutter next week, what arrangements could everyone revisit?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L121-1",
+        "citation": "The Social-Ecological Model",
+        "url": "https://www.cdc.gov/violence-prevention/about/index.html",
+        "use": "个人、关系和社区环境如何相互影响。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L121-1",
+        "citation": "The Social-Ecological Model",
+        "url": "https://www.cdc.gov/violence-prevention/about/index.html",
+        "use": "Interactions between individual, relationship and community factors."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Jo moved two pegs along the drying line to make room for me. Fish, prawns, crabs, all freshly printed. The ink was still wet. My whale was still in pencil.\n\nJo held up a roller she’d already washed. “We only do one run per session. Remember, we start printing at a quarter to five.”\n\n“I remembered.” I showed her my phone. Two reminders, one last week and one yesterday. Below them a photo of the new bus timetable.\n\nOn Tuesdays after school I collect my little brother and stay with him till Mum gets home. I used to be able to catch the four o’clock bus as soon as she came in. That line on the new timetable was empty.\n\n“What time does the next one get here?”\n\n“Five past five at the library.”\n\nWe both looked up at the clock. Six minutes past. One minute to take my coat off.\n\n“I could ask my aunt to pick him up?”\n\nI sent a message. The reply came straight back. Late shift next Tuesday. The week after, yes.\n\nJo went out for a minute too. “What if we swap things round?” she asked when she got back.\n\nNormally we inked the blocks first and trimmed the edges of the paper afterwards. If they cut paper first and started inking at ten past five I could be there. The two people sharing the cutter would take turns going first. How big a sheet did I need?\n\n“I’ll send the sketch and the size before I get on the bus. If it’s running late I’ll let you know.”\n\nNext Tuesday I picked up my brother as usual and caught the same bus. Five past five, I pushed the library door open.\n\nJo was setting out the clean rollers. My paper was cut to size. The two pegs were still waiting.\n\nAt ten past five I reached for the blue and chose the widest roller.\n\nSomeone at the table edged away. “Just mind where that whale swings its tail.”",
     "storyBodyZh": "阿乔挪开晾画绳上的两只夹子，给我腾出个位置。旁边的鱼、虾、螃蟹都印好了，墨还没干。我那张鲸鱼还是铅笔画。\n\n阿乔给我看了眼已经洗干净的滚筒。“咱们每回只印这一轮，下次四点四十五开印，别忘啦。”\n\n“我没忘。”我把手机给她看。两条提醒，一条上周，一条昨天。底下还有一张新公交时刻表。\n\n星期二，放学以后我得接弟弟，陪他等到妈妈回家。妈妈一到家，我原来就能赶上四点那班车。新时刻表上，那一行空了。\n\n“下一班到图书馆是几点？”\n\n“五点零五，到图书馆门口。”\n\n我俩同时抬头看钟，五点零六。脱件外套，正好一分钟。\n\n“要不我问问姨妈能不能帮忙接？”\n\n我刚发过去，她就回了消息。下周二她上晚班。再下一周，倒是可以。\n\n阿乔也出去了一趟，回来问我：“那咱们换个顺序呢？”\n\n平时大家来了就上墨，印完再裁纸边。如果进门先裁纸，五点十分再开墨，我就赶得上。共用裁纸机的两个人愿意轮流先裁，可我的纸要裁多大？\n\n“上车前我就把草图和尺寸发给你。要是车晚了，我也提前跟你们说。”\n\n下个星期二，还是我接弟弟，还是那班车。五点零五，我推开图书馆的门。\n\n阿乔把洗净的滚筒摆到桌上，纸已经按我画的大小裁好，绳子上那两个夹子还空着。\n\n五点十分，我伸手去拿蓝墨，挑了把最宽的滚筒。\n\n桌边有人往回一缩：“先说好啊，你那条鲸鱼，尾巴可别甩到我这儿来。”",
@@ -28371,44 +31147,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "前后两次点头，谈清了哪些事？",
-      "diagramTitle": "一起确定怎么改裤脚",
+      "diagramTitle": "合作要先谈妥哪几件事",
       "diagramSteps": [
-        "目标",
-        "任务",
-        "联结"
+        "发现目标差异",
+        "商量共同目标",
+        "约好怎么练",
+        "建立说话的余地",
+        "根据反馈再调"
       ],
       "diagramStepNotes": [
-        "演出前弄清裤脚要折到哪里。",
-        "在零头布上折一次，再一起看一只裤脚。",
-        "可以说停，对方也愿意等，才能说出还想多留一点。"
+        "听懂一条直线怎么缝，未必知道裤脚折在哪里。",
+        "两人把注意力放回演出前要定下的裤脚长度。",
+        "先拿零头布折一次，再一起看一条裤腿。",
+        "学员说想停一下，老师真的停下了手。",
+        "他想再多留一点，接下来就按这个要求试。"
       ],
       "mapping": [
-        "目标 → 演出前弄清裤脚要折到哪里。",
-        "联结 → 可以说停，对方也愿意等，才能说出还想多留一点。"
+        "目标 → 演出时裤子要多长",
+        "任务 → 用零头布练折边",
+        "信任与尊重 → 开口叫停以后，老师愿意等"
       ],
       "boundary": "专业照护还需要相应能力、证据、知情同意和边界。合作本身无法保证结果。",
       "reflection": "两个人都同意要学会一件事，却总在练不同的步骤，可以怎样重新谈？"
     },
     "module": {
       "intro": "What has been agreed by the second nod?",
-      "diagramTitle": "Deciding on a hem together",
+      "diagramTitle": "What needs to be agreed for people to work together?",
       "diagramSteps": [
-        "Goal",
-        "Task",
-        "Bond"
+        "Spot different aims",
+        "Agree on the goal",
+        "Agree on the task",
+        "Make room to speak",
+        "Respond to feedback"
       ],
       "diagramStepNotes": [
-        "Learn where to fold the hems before the performance.",
-        "Practise one fold on a scrap and check one trouser leg together.",
-        "Being able to ask for a pause and finding a willing listener lets him ask for a little more length."
+        "Knowing how to sew straight leaves the length of the hem undecided.",
+        "They return to the length needed for the performance.",
+        "Practise a fold on scrap fabric and inspect one trouser leg together.",
+        "The learner asks to pause and the teacher stops.",
+        "He wants a little extra length. They can try that next."
       ],
       "mapping": [
-        "Goal → Learn where to fold the hems before the performance.",
-        "Bond → Being able to ask for a pause and finding a willing listener lets him ask for a little more length."
+        "Goal → The right length for the performance.",
+        "Task → A practice fold on a scrap.",
+        "Trust and respect → The teacher waits when asked to stop."
       ],
       "boundary": "Professional care also requires competence, evidence, informed consent and boundaries. Cooperation alone cannot guarantee an outcome.",
       "reflection": "Two people agree on a skill to learn but keep practising different steps. What might they revisit?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L122-1",
+        "citation": "The generalizability of the psychoanalytic concept of the working alliance",
+        "url": "https://doi.org/10.1037/h0085885",
+        "use": "合作中共同目标、约定的任务和关系联结。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L122-1",
+        "citation": "The generalizability of the psychoanalytic concept of the working alliance",
+        "url": "https://doi.org/10.1037/h0085885",
+        "use": "Agreement on goals and tasks and the bond in a working alliance."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "My third sewing session was well under way and I was still at home. My niece rang to ask me to sit in the front row on Saturday.\n\n“Don’t wear those trousers, Uncle. You’ll stand up to clap and step on the hems again.”\n\nI hung up and hurried to the community centre. Twenty minutes left. Sue was packing my trousers into their bag. The pins in both hems were still exactly where they’d been on the first day.\n\n“Where’ve you been? I cut some strips so you could try stitching a longer line.”\n\nI put a hand on the bag.\n\n“I’ve just come for my trousers.” I paused. “How many of those strips do I have to do before it’s my trousers’ turn?”\n\nSue put the bag down. The last two times she’d asked if I understood and I’d nodded. Maybe she thought I liked doing straight lines.\n\n“Which bit do you most want to learn today?” she asked. “I should have asked that the first time.”\n\nI only wanted to know where to fold up the hems. I could do the sewing myself.\n\nSue picked up a scrap. “Try a fold on this, then we’ll look at one trouser leg together. Twenty minutes should do it. How does that sound?”\n\nThis time I nodded and said, “Yes. Just one leg will do.”\n\n“If I go off on a tangent, stop me.”\n\nAfter we’d folded the scrap I tried the trousers on in the changing room. She reached to move a pin.\n\n“Could you stop a minute? I think I’d like them longer. I need to see how they look standing up.”\n\nShe really did take her hand away. I stood in front of the mirror and checked the length I wanted. After changing back I moved the pin myself. At home I sewed both hems along the folds.\n\nOn Saturday my niece came out for her curtain call and saw me at once.\n\nFront row, standing up, clapping.",
     "storyBodyZh": "第三回缝补课开了半天，我还在家。侄女打电话来，叫我星期六坐前排。\n\n“别穿那条裤子，舅舅。你站起来鼓掌又要踩裤脚。”\n\n我挂了电话，赶到社区中心。缝补课只剩二十分钟，苏老师正把我的裤子往袋子里装。两只裤脚上那几根别针，还停在头一天的位置。\n\n“今天怎么没来？我给你裁了几根布条，直线可以练长一点。”\n\n我把手按在袋口上。\n\n“我就是来拿裤子的。”我停了一会儿，又问，“您那几根布条，我得练多久才能轮到这条裤子？”\n\n苏老师把袋子放下来。前两次她问我听懂了没有，我都点了头。她大概以为我挺爱练那个的。\n\n“你今天最想先学会哪一步？”她说，“这个我头一回就该问。”\n\n我只想知道裤脚该往上折到哪儿。折好以后，我自己会缝。\n\n苏老师捡起一块零头布。“那咱们先在这上头折一次，再一起看一只裤脚。二十分钟，来得及。你看行吗？”\n\n这次我点了点头。“对，先看一只就够了。”\n\n“要是我又讲远了，你叫我停一停。”\n\n折好零头布，我去试衣间换上那条裤子。她伸手要换一根别针的位置。\n\n“您能先停一下吗？我想多留一点，站起来看才知道。”\n\n她当真把手收了回去。我站到镜子前，比了比想留的长度。换下裤子，我自己把那一根针挪了过去。回到家，照着那条线把两个裤脚都缝好了。\n\n星期六，侄女谢幕出来，一眼就看见了我。\n\n我在第一排，站着鼓掌。",
@@ -28480,44 +31282,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "谁想出了买完面包再来？",
-      "diagramTitle": "菜园门口的对话",
+      "diagramTitle": "一句“想去”怎样变成自己选的一步",
       "diagramSteps": [
-        "问意愿",
-        "听两面",
-        "由本人提出"
+        "征求同意",
+        "听出两头牵挂",
+        "把矛盾说完整",
+        "回想一次做得到的事",
+        "把决定留给本人"
       ],
       "diagramStepNotes": [
-        "愿不愿意聊聊想怎么用那块地？",
-        "他珍惜周六的早餐，也想陪女儿看豆子发芽。",
-        "想起短短一次绕路，他决定再试。玛拉在被问时提供开放时间。"
+        "玛拉先问他想不想聊那块地。",
+        "他舍不得慢慢吃早餐，也想陪女儿看豆子发芽。",
+        "两种愿望都能说出来，才好想哪些地方肯变。",
+        "他记起从前绕过去一趟，用的时间很短。",
+        "他愿意再试，问起时间，玛拉才补充开放安排。"
       ],
       "mapping": [
-        "问意愿 → 愿不愿意聊聊想怎么用那块地？",
-        "由本人提出 → 想起短短一次绕路，他决定再试。玛拉在被问时提供开放时间。"
+        "谈话许可 → 先问能不能聊",
+        "改变的理由 → 他自己提到要陪女儿",
+        "自主选择 → 绕路再去一次是他想到的办法"
       ],
       "boundary": "日常谈话只呈现部分特点。选择也受时间、资源和开放安排影响。走过一次不能保证今后坚持。",
       "reflection": "如果他这次仍不想去，怎样回应能让他保留继续考虑的空间？"
     },
     "module": {
       "intro": "Whose idea is the walk after buying bread?",
-      "diagramTitle": "Talking at the garden gate",
+      "diagramTitle": "How a wish becomes a step he chooses",
       "diagramSteps": [
-        "Ask",
-        "Hear both sides",
-        "Elicit a step"
+        "Ask permission",
+        "Listen for both wishes",
+        "Give both sides space",
+        "Recall what worked",
+        "Leave the choice with him"
       ],
       "diagramStepNotes": [
-        "Would he like to talk about the plot?",
-        "He values slow breakfasts and wants to see beans sprout with his daughter.",
-        "Recalling a short detour, he wants to try it again. Mara provides opening times when asked."
+        "Mara asks whether he wants to talk about the plot.",
+        "He loves a slow breakfast and wants to watch beans sprout with his daughter.",
+        "Naming both wishes lets him consider where he might be flexible.",
+        "He remembers a detour that took very little time.",
+        "He decides to try again. Mara supplies the hours when he asks."
       ],
       "mapping": [
-        "Ask → Would he like to talk about the plot?",
-        "Elicit a step → Recalling a short detour, he wants to try it again. Mara provides opening times when asked."
+        "Permission → The conversation starts with an invitation.",
+        "Reason for change → He brings up spending time with his daughter.",
+        "Autonomy → The idea of trying the detour again comes from him."
       ],
       "boundary": "The scene illustrates only part of the approach. Time, resources and access shape choices. One visit cannot predict a lasting habit.",
       "reflection": "If he still didn’t want to visit, how might a response leave the choice open?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-014-L123-1",
+        "citation": "TIP 35: Enhancing Motivation for Change",
+        "url": "https://library.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003",
+        "use": "理解犹豫和改变理由的对话方式。"
+      },
+      {
+        "id": "batch-014-L123-2",
+        "citation": "Understanding Motivational Interviewing",
+        "url": "https://motivationalinterviewing.org/understanding-motivational-interviewing",
+        "use": "伙伴关系、倾听和支持自主选择的原则。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-014-L123-1",
+        "citation": "TIP 35: Enhancing Motivation for Change",
+        "url": "https://library.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003",
+        "use": "Exploring ambivalence and a person’s own reasons for change."
+      },
+      {
+        "id": "batch-014-L123-2",
+        "citation": "Understanding Motivational Interviewing",
+        "url": "https://motivationalinterviewing.org/understanding-motivational-interviewing",
+        "use": "Partnership, listening and respect for autonomy."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“One short for seven on Saturday morning. Can you do it, Ren?”\n\nMy neighbour was at the door with the volunteer rota for the community garden. I’d just taken the pen when my daughter shouted from the kitchen. “Dad! The toast!”\n\n“Let me think about it.” I handed the pen back and went to rescue two slices of bread.\n\nLater, when I went for my garden key, Mara was there. She was a volunteer and had heard I’d had a little plot for three weeks without touching it.\n\n“Feel like talking about what you’d like to do with that patch?”\n\n“I don’t want another early start on Saturday,” I said. “My daughter has school, I’ve got work. Saturday’s the one day we can take all the time we want over breakfast.”\n\nMara waited.\n\n“But she’s got seven sticks already. Dragged the longest one all the way home from the park. She wants to plant beans with me. I’d like to be there when the first one comes up.”\n\n“You’d miss that long breakfast. And you want to use those sticks with her.”\n\nI turned the key over in my hand.\n\nOne morning we’d bought bread on the corner and come back by way of the garden. Less than ten minutes there. My daughter found a worm under an empty flowerpot and crouched down to watch it disappear into the soil. All the way home she wanted to know if it would be there next Saturday.\n\n“I’d like to do that walk again. If we came after buying the bread, would the gate still be open?”\n\nMara showed me the opening times. Open till five.\n\nThe rota was right beside them. I left seven o’clock blank.\n\nIt was nearly nine on Saturday when we walked into the garden, my daughter with the bread, me with the seeds. I could feel the warmth of our breakfast through the bag. I put the seeds on the bench and asked my daughter what she wanted to see first.\n\n“Dad, where’s that flowerpot?”",
     "storyBodyZh": "“星期六早上七点还缺个人，老任，你来？”\n\n邻居拿着菜地的自愿值班表，站在我家门口。我正接过笔，女儿从厨房里喊：“爸，面包烤糊了！”\n\n“我再想想。”我把笔推了回去，赶去给女儿救那两片面包。\n\n后来我去菜地拿钥匙，玛拉也在。她是那儿的志愿者，听说我领了一小块地，三星期没动过。\n\n“想聊聊你打算怎么用那块地吗？”\n\n“我不想连星期六也得早起。”我说，“平常女儿上学，我上班，能一起慢慢吃顿早饭，就那一天。”\n\n玛拉等着我往下说。\n\n“可是她已经捡了七根棍子了。最长那根是从公园一路拖回来的。她想跟我种豆子。我也想陪她看第一颗豆子冒出芽来。”\n\n“你舍不得那顿早饭。也想陪她把那些棍子用起来。”\n\n我把钥匙在手心里翻了个面。\n\n有一回，我们去街角买面包，回来绕到菜地，统共也没待上十分钟。女儿在空花盆底下找到一条蚯蚓，蹲着看它钻进土里。路上她还问我，下星期六那条蚯蚓在不在。\n\n“我倒想再走一回。买完面包再来，你们还开着门吗？”\n\n玛拉把开放时间指给我看，一直开到下午五点。\n\n那张值班表就在旁边。七点那一格，我没填。\n\n星期六快九点，女儿拎着面包，我揣着豆种，一起进了菜地。隔着纸袋，面包还是热的。我把豆种和早餐搁在长凳上，问她先去看什么。\n\n“爸，咱们上回那个花盆呢？”",
@@ -28585,44 +31425,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "工时单原来漏掉了什么？",
-      "diagramTitle": "门能准时打开以前",
+      "diagramTitle": "一件没有撞车的事，花了谁的时间",
       "diagramSteps": [
-        "留意",
-        "协调",
-        "分担"
+        "提前发现",
+        "找冲突",
+        "比较办法",
+        "等到确认",
+        "明确接手范围"
       ],
       "diagramStepNotes": [
-        "学校是否早放学，家里几点没人？",
-        "把上门时间往后挪，等回复，再通知家人。",
-        "把协调计入工时，家人接手校车日程、钥匙和后续提醒。"
+        "要有人留意学校那天可能提前放学。",
+        "接校车的时候，谁能在家给水管工开门？",
+        "换人还是改时间，要逐一对照家人的日程。",
+        "提出改约，等回复，再通知有关的人。",
+        "协调算进工时，家人接管日期、钥匙和后续提醒。"
       ],
       "mapping": [
-        "留意 → 学校是否早放学，家里几点没人？",
-        "分担 → 把协调计入工时，家人接手校车日程、钥匙和后续提醒。"
+        "容易看见的成果 → 衬衫和碗碟做完能打勾",
+        "难看见的投入 → 几通电话让两个约定错开",
+        "责任转移 → 接手校车日程也得接手提醒"
       ],
       "boundary": "这是一个家庭和一位家政工作者的安排。一次混乱不能量出所有人的劳动，也不能推断家家相同。",
       "reflection": "下次有人说会负责一次聚餐，除了做饭，还要一起说清哪些准备和确认由谁接手？"
     },
     "module": {
       "intro": "What was missing from the timesheet?",
-      "diagramTitle": "Before anyone opens the door",
+      "diagramTitle": "Whose time kept two plans from colliding?",
       "diagramSteps": [
-        "Notice",
-        "Coordinate",
-        "Share"
+        "Anticipate a need",
+        "Find the clash",
+        "Compare options",
+        "Follow through",
+        "Assign responsibility"
       ],
       "diagramStepNotes": [
-        "Does school finish early? When will the house be empty?",
-        "Move the appointment, wait for a reply and notify the family.",
-        "Pay for planning time. The family takes on school dates, keys and reminders."
+        "Someone has to notice that school might finish early.",
+        "Who can open the door for the plumber at pickup time?",
+        "Check family schedules before changing the time or the person.",
+        "Request a new time, wait for a reply and tell everyone involved.",
+        "Count coordination as work. The family takes over dates, keys and reminders."
       ],
       "mapping": [
-        "Notice → Does school finish early? When will the house be empty?",
-        "Share → Pay for planning time. The family takes on school dates, keys and reminders."
+        "Visible output → Shirts and dishes earn ticks.",
+        "Unseen effort → Several calls keep two appointments apart.",
+        "Ownership → Taking over the bus schedule includes remembering to follow up."
       ],
       "boundary": "One household’s disrupted week can’t quantify everyone’s work or describe other households.",
       "reflection": "When someone takes charge of a family meal, what planning and follow-up might need an owner besides the cooking?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L108-1",
+        "citation": "Care work and care jobs for the future of decent work",
+        "url": "https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work",
+        "use": "有偿与无偿照护工作及其分配，供理解家庭中的分工。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L108-1",
+        "citation": "Care work and care jobs for the future of decent work",
+        "url": "https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work",
+        "use": "Paid and unpaid care work and its distribution across households."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“I went to meet the school bus and that’s just when both plumbers turned up,” Mrs Zhou said on the phone. “Locked door. Neither of them got in.”\n\nI was on the bus to my sister’s with the shopping at my feet. Another message came in from the chemist. A prescription was waiting for collection.\n\nIt was my first full week off. My sister needed me.\n\nNormally I did six hours a week at the house. Four o’clock, shirts pressed, dishes put away, tick the timesheet, off I went.\n\nFive minutes to the stop. On the way I’d ring the plumber. At the stop I’d check what time the children’s bus was due that week. Early finish at school? Move the plumber back a bit.\n\nShe had to meet the children. Nobody home to open the door. Those two times could never clash.\n\nHalfway home the plumber rang back. I’d send her the new time. Then there was the chemist. And the washing machine filter. When did that last get cleaned?\n\nIt all went into a little notebook.\n\nThat evening during my week off Mrs Zhou rang again. The washing machine had spilled water all over the floor.\n\n“Funny,” she said. “Normally nothing goes wrong.”\n\nWhen I went back to work I opened the notebook on the table. She read it from end to end and added a line to the timesheet. “Bookings and phone calls.” Paid by the hour from now on.\n\nShe took over the school dates and made sure her husband had a spare key. After washing the filter she put a ring round next Tuesday, just as I used to.\n\nThat day I wrote the appointment in my notebook and logged the time I’d spent on the call. On the bus my phone stayed quiet in my bag.\n\nI found a window seat. Three stops along, I remembered you can see the river from here.",
     "storyBodyZh": "“我去接校车，偏偏两个水管工都在那时候来了。”周太太在电话里说，“门锁着，谁都没进去。”\n\n我在去妹妹家的公交车上。脚边放着买好的菜。手机里又跳出药房的消息，有一份续配的药还等着人取。\n\n这是我头一回请整星期的假。妹妹那边需要我。\n\n平时我在这家做家务，一星期六小时。下午四点，衣服熨好，碗碟收进柜子，工时单上勾一勾，走人。\n\n从周家到车站五分钟。路上给水管工打个电话，到了车站，看看孩子的校车这星期几点到。要是学校临时提早放学，就把上门时间往后挪。\n\n她要去接孩子，家里没人开门。这两个钟点可不能撞一块儿。\n\n车到半路，水管工回了话，我再把新时间发给她。还有药房。还有洗衣机的滤网，上次是哪天洗的来着？\n\n我都写在一本小本子上。\n\n我请假的那天晚上，周太太又给我来电话。洗衣机的水淌了一地。\n\n“奇怪了，”她说，“平常什么事也没有啊。”\n\n我回来上工，把小本子摊到了桌上。她从头翻到尾，在工时单上加了一行，“约时间、回电话”。这些事以后也按钟点给钱。\n\n校车的日子她自己记，备用钥匙交了一把给她先生。她洗完滤网，照我的样子，在下周二画了个圈。\n\n那天我把约好的钟点写进本子，记好这通电话的工时，才上了车。手机在袋子里一动没动。\n\n我给自己找了个靠窗的座位。坐过三站，才想起来，原来这一段能看见河。",
@@ -28694,44 +31560,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "哪里照单做，哪里听本人？",
-      "diagramTitle": "两户厨房的杯子",
+      "diagramTitle": "同样收杯子，哪些要求该跟着人走",
       "diagramSteps": [
-        "共用检查单",
-        "一起试",
-        "单独交班"
+        "定共同要求",
+        "看实际使用",
+        "找到可调部分",
+        "请使用者试",
+        "把记录分开"
       ],
       "diagramStepNotes": [
-        "洗净、晾干、归柜，两家都要做。",
-        "把少用的高杯移开，矮杯留出手能伸进去的距离。",
-        "只在江姨这户的预约里记下层高、间距和杯柄方向。"
+        "两户的杯子都要洗净、晾干再归柜。",
+        "请江姨按平时的方式伸手取杯。",
+        "高杯放哪层、矮杯隔多远、杯柄朝哪边都能改。",
+        "挪开少用的高杯，看看手能否伸进空隙。",
+        "共同要求照常执行，特殊摆法只记在江姨这一户。"
       ],
       "mapping": [
-        "共用检查单 → 洗净、晾干、归柜，两家都要做。",
-        "单独交班 → 只在江姨这户的预约里记下层高、间距和杯柄方向。"
+        "稳定标准 → 两家都要等杯子干了再收",
+        "个人需要 → 江姨的手要伸得进去",
+        "交接 → 换人来时能查到这户的杯柄朝向"
       ],
       "boundary": "一户的偏好不能直接套给另一户。使用者的习惯和情况变了，也需要重新询问和试用。",
       "reflection": "如果隔壁搬了新柜子，哪些要求还在，哪些位置要再商量？"
     },
     "module": {
       "intro": "Where does the checklist end and personal choice begin?",
-      "diagramTitle": "Cups in two kitchens",
+      "diagramTitle": "Which parts of putting cups away should vary?",
       "diagramSteps": [
-        "Common checklist",
-        "Try together",
-        "Individual handover"
+        "Set a common standard",
+        "Observe real use",
+        "Find what can vary",
+        "Try it together",
+        "Separate the records"
       ],
       "diagramStepNotes": [
-        "Wash, dry and put away in both homes.",
-        "Move seldom-used tall cups and leave room for a hand between the shorter ones.",
-        "Note the shelf, spacing and handle direction on Mrs Jiang’s booking."
+        "In both homes wash the cups, let them dry and put them away.",
+        "Ask Mrs Jiang to reach for a cup as usual.",
+        "Shelf height, space between cups and handle direction can change.",
+        "Move rarely used tall cups aside and see whether her hand fits.",
+        "Keep the common routine and record this arrangement only for Mrs Jiang."
       ],
       "mapping": [
-        "Common checklist → Wash, dry and put away in both homes.",
-        "Individual handover → Note the shelf, spacing and handle direction on Mrs Jiang’s booking."
+        "Consistency → Cups must dry in both homes.",
+        "Individual need → Her hand needs space between cups.",
+        "Continuity → A new worker can look up her preferred handle direction."
       ],
       "boundary": "Another household may prefer a different arrangement. Revisit preferences when habits or circumstances change.",
       "reflection": "If the neighbours install new cupboards, what stays on the checklist and what might need another conversation?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L109-1",
+        "citation": "A re-examination of service standardization versus customization",
+        "url": "https://research.monash.edu/en/publications/a-re-examination-of-service-standardization-versus-customization-/",
+        "use": "标准化、个性化和使用者控制感之间的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L109-1",
+        "citation": "A re-examination of service standardization versus customization",
+        "url": "https://research.monash.edu/en/publications/a-re-examination-of-service-standardization-versus-customization-/",
+        "use": "Standardisation, customisation and users’ sense of control."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Mrs Jiang stood in the kitchen with a tea caddy in one hand and reached into the cupboard with the other.\n\nClink.\n\nShe drew her hand back. “Hear that? When I wake up for my tea, the whole family wakes up with me.”\n\nTall cups beside short ones. The little cup with the handle she wanted was at the back. She didn’t have much strength in her hand first thing. By the time her fingers passed between the tall cups the rims were already knocking together.\n\n“Shall I put the short ones in front?”\n\n“Let’s see.”\n\nI moved the short cups to the front and turned all three handles outwards. When she took the first cup the back of her hand tipped a tall one behind it. I caught it.\n\n“Last time I used that one was New Year,” she said. “Let it sleep another six months.”\n\nWe moved the tall ones to a different shelf and set three small cups on the shelf she chose. Handles out, half a hand’s width between them. She tried twice and nodded.\n\nI looked after two kitchens with the same checklist. Cups washed, dried and back in the cupboard. I nearly drew a handle underneath. Then I remembered that next door the tall cups for guests always went in front.\n\n“Shall I leave Tess a drawing for tomorrow morning?”\n\nMrs Jiang held the tea caddy up to the second shelf. “Yes. And leave a space for this.”\n\nOn Mrs Jiang’s booking I wrote “Second shelf, half a hand apart” and drew three handles facing out.\n\nTess came in next morning. She used my drawing to put the cups away. Tea caddy in hand, Mrs Jiang asked her to stay a minute too.\n\nThat evening I asked Tess, “Well? Any clink?”\n\n“Nothing,” she said. “She called her son in specially so he could hear her do it again.”",
     "storyBodyZh": "江姨站在厨房里，一手拿着茶叶罐，一手朝柜子里伸。\n\n当啷。\n\n她把手收了回来。“听见了吧？我每天早上喝茶，家里人都得跟我一起醒。”\n\n高杯挨着矮杯。她要拿的那只带把儿的矮杯在里头。早上她手上没什么劲，手指穿过两个高杯，还没够着把儿，杯口已经碰上了。\n\n“要不我把矮的都放外头？”\n\n“试试。”\n\n我把三个杯柄一齐转朝外。我把矮杯往前排了排。江姨伸手去拿第一只，手背把后面的高杯碰得一歪。我赶紧接住。\n\n“这只高的，上回用还是过年。”江姨说，“叫它再睡半年吧。”\n\n我们把高杯移到另一层，三只矮杯放在她挑的那层上，杯柄朝外，彼此空出半掌宽。她试过两回，点点头。\n\n我给两户人家收拾厨房，用的都是同一张检查单。杯子洗净、晾干、放回柜里。我刚要在下面画个杯柄，想起隔壁那家总要把给客人用的高杯放在最外头。\n\n“给明早的小陶也留张图，行吗？”\n\n江姨拿茶叶罐在第二层比了一下。“好。记得给它留块地方。”\n\n我在江姨这户的预约栏里写下“第二层，隔半掌宽”，画上三个朝外的杯柄。\n\n第二天早上换小陶来。她看着我那幅画把杯子收好。江姨拿着茶叶罐，又叫她等会儿再走。\n\n那天晚上，我问小陶：“后来呢？响了吗？”\n\n“没响。”她说，“她还特地把儿子叫进来，拿给他听了一遍。”",
@@ -28803,44 +31695,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "只追那一点蓝色。",
-      "diagramTitle": "盘边的颜色到过哪儿",
+      "diagramTitle": "蓝色怎样绕过两张桌子",
       "diagramSteps": [
-        "印花桌",
-        "陈列盘",
-        "分开使用"
+        "找起点",
+        "找中间物",
+        "追下一次接触",
+        "用样盘对照",
+        "改变这条路径"
       ],
       "diagramStepNotes": [
-        "花纸留下湿颜色，白抹布擦过桌角。",
-        "旧布擦过的盘沿有蓝弧，新布擦过的没有看见蓝色。",
-        "两张工作台各用自己的布，减少这条路径上的转移。"
+        "花纸在印花桌角留下了湿颜色。",
+        "白抹布擦过这处桌角，可能沾上颜色。",
+        "同一块布又碰到陈列盘的边沿。",
+        "旧布擦出蓝弧，新布那边没看见蓝色。",
+        "两张工作台各用各的布，减少来回带色的机会。"
       ],
       "mapping": [
-        "印花桌 → 花纸留下湿颜色，白抹布擦过桌角。",
-        "分开使用 → 两张工作台各用自己的布，减少这条路径上的转移。"
+        "来源 → 花纸底下的湿桌角",
+        "间接接触 → 盘子没碰桌子，却碰过同一块布",
+        "可见证据 → 两只样盘的边沿颜色不同"
       ],
       "boundary": "这里仅用颜料示意接触路径。看不见颜色不能证明没有污染。实际卫生管理要按具体对象和环境另作判断。",
       "reflection": "如果还共用一把尺子，想判断颜色会不会跟着它走，你先观察哪几处接触？"
     },
     "module": {
       "intro": "Follow the blue colour.",
-      "diagramTitle": "The journey to the rim",
+      "diagramTitle": "How the blue crossed between tables",
       "diagramSteps": [
-        "Printing table",
-        "Display plates",
-        "Separate use"
+        "Locate the source",
+        "Identify a carrier",
+        "Trace the next contact",
+        "Compare sample plates",
+        "Change the route"
       ],
       "diagramStepNotes": [
-        "Wet colour is left on the corner. A white cloth wipes it.",
-        "A blue arc appears with the used cloth. No blue is visible with the fresh one.",
-        "Keeping a cloth at each table reduces transfer along that route."
+        "Patterned paper leaves wet colour on a corner.",
+        "A white cloth wipes that spot and can pick up colour.",
+        "The same cloth touches a display plate’s rim.",
+        "The used cloth leaves a blue arc. No blue is visible with a fresh cloth.",
+        "Keeping a separate cloth at each table reduces opportunities for transfer."
       ],
       "mapping": [
-        "Printing table → Wet colour is left on the corner. A white cloth wipes it.",
-        "Separate use → Keeping a cloth at each table reduces transfer along that route."
+        "Source → The wet corner under the paper.",
+        "Indirect contact → The plate and table touch the same cloth, never each other.",
+        "Visible evidence → The sample rims differ in colour."
       ],
       "boundary": "Paint illustrates contact only. A lack of visible colour cannot establish absence of contamination. Actual hygiene decisions depend on the material and setting.",
       "reflection": "If the tables share a ruler, which contacts would you look at to see whether colour might travel with it?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L110-1",
+        "citation": "Five keys to safer food",
+        "url": "https://www.who.int/activities/promoting-safe-food-handling/five-key-to-safer-food/",
+        "use": "分开处理不同物品、避免相互污染的原理。"
+      },
+      {
+        "id": "batch-015-L110-2",
+        "citation": "Cleaning Supplies and Equipment",
+        "url": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html",
+        "use": "用具和抹布在不同表面之间传递物质的可能性。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L110-1",
+        "citation": "Five keys to safer food",
+        "url": "https://www.who.int/activities/promoting-safe-food-handling/five-key-to-safer-food/",
+        "use": "Separation of items to limit cross-contamination."
+      },
+      {
+        "id": "batch-015-L110-2",
+        "citation": "Cleaning Supplies and Equipment",
+        "url": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html",
+        "use": "How cloths and tools can transfer material between surfaces."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“That one’s lovely. How did you paint such a fine line?”\n\nI looked at the camera screen. Against the black cloth on the display table a fine curve of blue showed along the rim of a white plate.\n\nI knew I’d picked a stack of plain white ones. Props for the home economics open day. We didn’t put food on them and we certainly weren’t allowed to paint them.\n\nI picked up my white dusting cloth to give it another wipe.\n\nJo stopped my hand. “Hang on. Were you at the other table a minute ago?”\n\n“Borrowed a cloth. Used it to dust the plates.”\n\n“Do anything else?”\n\nThen I remembered. The printing group had just lifted a sheet of blue patterned paper. A little wet colour had rubbed off on the corner of the table. I’d given it a quick wipe for them.\n\nThe cloth in my hand still looked white.\n\nJo set two more plates from the stack on the black backdrop. She got a fresh cloth from the cupboard for one and handed me the other plate to wipe with the cloth I’d used before.\n\nWe each wiped once round a rim and set the plates side by side. Hers was bright white. Mine had another little arc of blue.\n\n“Neither of these plates went anywhere near the printing table.”\n\nJo pointed at the cloth in my hand.\n\nAlmost opening time. I returned the borrowed cloth to the printing table and kept a fresh one just for our table. I set out the white plates again and stood the blue-rimmed one at the front with everyone’s favourite picture behind it.\n\nThe first visitor bent down, took a closer look at the photograph and asked, “What kind of pen makes a blue line that thin?”\n\nI took him over to the printing table and pointed at the old dusting cloth. It still looked white.",
     "storyBodyZh": "“这只好看。蓝线怎么画得这么细？”\n\n我把相机凑到眼前。展台上铺了黑布，白盘子沿口，果然绕着一道弯弯的蓝线。\n\n可我明明挑的是一摞白盘。给家政课开放日用的陈列模型，不盛菜，也不许我们在上面画画。\n\n我拿起刚才那块白抹布，打算再擦一下。\n\n周琪一把按住我的手。“等会儿。你刚才是不是去过隔壁桌？”\n\n“借了块布，回来给盘子擦灰。”\n\n“还干吗了？”\n\n我想起来了。印花组刚把一张蓝色花纸拿走，桌角蹭了点湿颜色。我顺手帮他们擦了一把。\n\n可我手里这块布，看着还是白的。\n\n周琪从那摞白盘里抽出两只，搁在黑布上。她新拿了块白布负责擦一只，另一只交给我，叫我用刚才那块布擦。\n\n我俩各沿着盘口抹了一圈。两只盘子并排摆着。她那一只白得晃眼，我这只沿口，又多了小半圈蓝。\n\n“这两只盘子谁也没去过印花桌啊。”我说。\n\n周琪指了指我手里那块布。\n\n开放日快开始了。我把借来的布还回印花桌，给黑布这张桌子单留了一块新的。重新排好白盘，我把那只蓝边的立在最前面，背后夹了张大家都喜欢的照片。\n\n第一个进门的同学弯下腰看，又把照片凑近了点。他问：“这么细的蓝线，你用什么笔画的？”\n\n我领他走到印花桌，指了指那块看着还挺白的旧抹布。",
@@ -28916,44 +31846,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "看看穿过扣眼的线。",
-      "diagramTitle": "新长出来的是哪一端",
+      "diagramTitle": "新长出来的一截在哪里",
       "diagramSteps": [
-        "扣眼旁",
-        "远处的线头",
-        "夹住的发梢"
+        "找到生长处",
+        "认清毛干",
+        "跟踪原来的末端",
+        "比较经历",
+        "区分靠拢和愈合"
       ],
       "diagramStepNotes": [
-        "线从这里露出来，像头发从靠近头皮的一端长出。",
-        "新的一截出来，原先的末端被推得更远。",
-        "发夹改变了摆放方式。松开后，分叉仍然看得见。"
+        "毛发在皮肤里的毛囊中形成。",
+        "露出来的部分由角化的细胞构成。",
+        "新的一段从靠近头皮处长出，旧的发梢离头皮更远。",
+        "发梢形成较早，通常经受了更久的接触和摩擦。",
+        "夹住能让两端靠近，松开后分叉依旧。"
       ],
       "mapping": [
-        "扣眼旁 → 线从这里露出来，像头发从靠近头皮的一端长出。",
-        "夹住的发梢 → 发夹改变了摆放方式。松开后，分叉仍然看得见。"
+        "位置类比 → 线从固定的一端穿出来",
+        "先后顺序 → 最早露出的那截走得最远",
+        "外观改变 → 夹上后不挂手，松开仍有两个尖"
       ],
       "boundary": "穿线只演示位置变化。无法从一个分叉判断头皮是否有病，有皮肤症状时应请合适的专业人士评估。",
       "reflection": "两个月前剪齐的发梢如今离头皮远了，新增的长度在哪里形成？"
     },
     "module": {
       "intro": "Watch the thread pass through the buttonhole.",
-      "diagramTitle": "Where is the new length?",
+      "diagramTitle": "Where does the new length form?",
       "diagramSteps": [
-        "Beside the buttonhole",
-        "At the far tip",
-        "Under the clip"
+        "Locate growth",
+        "Identify the shaft",
+        "Track the original tip",
+        "Compare exposure",
+        "Distinguish position from repair"
       ],
       "diagramStepNotes": [
-        "Thread appears here, like hair emerging at the scalp end.",
-        "More length emerges and the original end moves further out.",
-        "The clip changes how the strand sits. Release it and the split remains."
+        "Hair forms in a follicle in the skin.",
+        "The visible part consists of keratinised cells.",
+        "New length emerges near the scalp, taking the old tip farther away.",
+        "The older tip has generally experienced more time in contact with other surfaces.",
+        "A clip brings the ends together. The split remains when released."
       ],
       "mapping": [
-        "Beside the buttonhole → Thread appears here, like hair emerging at the scalp end.",
-        "Under the clip → The clip changes how the strand sits. Release it and the split remains."
+        "Analogy for position → The thread comes out at a fixed point.",
+        "Order of growth → The first length out travels farthest.",
+        "Appearance → The hair feels smooth under the clip. Both tips remain when it comes off."
       ],
       "boundary": "The thread only illustrates movement. A split end alone cannot diagnose scalp disease. Skin symptoms call for appropriate professional assessment.",
       "reflection": "If a trimmed end now sits further from the scalp, where did the extra length form?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L111-1",
+        "citation": "Mechanisms of impairment in hair and scalp induced by hair dyeing and perming",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232955/",
+        "use": "毛发结构及损伤的背景，穿线只演示位置变化。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L111-1",
+        "citation": "Mechanisms of impairment in hair and scalp induced by hair dyeing and perming",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232955/",
+        "use": "Hair structure and damage. Thread models changes of position only."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Look, Auntie Fran, they’re still joined up. What if I wait a month?”\n\nI laid the hair across her black apron. Near the end one fine hair split into two even finer ones.\n\nShe put down her sewing and pushed up her reading glasses. “Wait for what?”\n\n“For them to grow back together.”\n\nI’d come to borrow a clip before our group picture. On the last turn round my ponytail the elastic had caught on this split end. I could barely get it off. I’d had my fringe trimmed just last month and here it was almost in my eyes again. Surely all that growth in a month could fill a gap this small?\n\n“How short did we cut it?”\n\nI held a finger against my forehead.\n\nShe slipped a length of white thread through a buttonhole in her black apron. Pinching it from behind, she slowly fed it through. The end slid past the button and went all the way down to her pocket.\n\n“Where’s the bit that’s just come through?”\n\nI pinched the thread right at the buttonhole.\n\nHair grows from the end near the scalp too, she said. The follicle in the skin produces the hair. The part you can see is a fibre already formed. A small scratch on your hand can heal. A split in that fibre can’t grow back together on its own. As this hair grows the split just travels further out.\n\nI laid the tip on her black apron again. A little frayed, like her thread.\n\n“Trim it?”\n\n“I’ll decide after the photo. Could I borrow that wide clip?”\n\nClip it up, run my finger over it. No snag. Open it again and it still felt rough. Both little tails were there.\n\nA friend came looking for me. Last one missing from the picture. I snapped the clip shut and joined the back row.\n\nMy friend took her place beside me and leaned over. “You’ve got a hair sticking out at the back.”\n\n“I know,” I said. “Look closely. Two little points.”",
     "storyBodyZh": "“冯姨，你看，它俩还连着呢。要不我再等一个月？”\n\n我把那根头发搭在冯姨的黑围裙上。靠近发梢的地方，一根细细的头发，分成了两根更细的。\n\n冯姨停下手里的针线，把老花镜往上推了推。“等什么？”\n\n“等它俩长回去呀。”\n\n合照前我来找她借发夹。刚才扎马尾，最后绕一圈，橡皮筋挂住这根分叉的头发，怎么也摘不下来。我额前的头发上个月刚理过，这会儿又要遮眼睛了。一个月能长那么多，补这么条小缝，还不够吗？\n\n“上个月理到哪儿？”\n\n我拿手指在额头上比了比。\n\n她把一截白线穿过黑围裙的扣眼，捏住背面，慢慢往外送。线头越过那颗扣子，一路往下，碰到了她的口袋。\n\n“你看，新出来的那点儿，在哪一头？”\n\n我捏住了扣眼边上的线。\n\n她说，头发也是从靠头皮的那一头长出来的。皮肤里的毛囊能长出头发，露在外面的那一截已经是长好的纤维。手上的小刮痕会慢慢愈合。发梢这两条叉自己长不回一起。这根再长一截，分叉也只会跟着往外走。\n\n我把发梢放回黑围裙上。还真像她那根线头，有点毛。\n\n“剪吗？”\n\n“今天先不剪，照完相再说。借我那个宽发夹吧。”\n\n夹上，摸一摸，不挂手了。松开一摸，还是有点毛。两根小尾巴都在。\n\n朋友来催我，说合照就差我一个。我把夹子扣好，走出去站进最后一排。\n\n朋友挨着我站好，侧过头来，小声说：“你脑袋后面有根头发翘出来了。”\n\n“我知道。”我说，“仔细看，是两个尖儿。”",
@@ -29025,44 +31981,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "两束都贴着银灰的标签。",
-      "diagramTitle": "看清它们还有哪些不同",
+      "diagramTitle": "同叫银灰，差别从哪里来",
       "diagramSteps": [
-        "底色",
-        "纸片",
-        "发束"
+        "记原来的颜色",
+        "看底色的影响",
+        "分清实际变化",
+        "控制观察条件",
+        "解释差异"
       ],
       "diagramStepNotes": [
-        "冷灰的样发起初较浅，偏暖那束有染红的经历。",
-        "同一张薄纸换了衬底，看到的颜色也变。这个示范只讲底色。",
-        "发色还会经历实际化学变化。比较时要记下起点、已知处理和光线。"
+        "两束样发的起点和过去染过的颜色不同。",
+        "换一块衬底，眼前同一张薄纸也会显得不同。",
+        "氧化能让天然黑色素变浅，某些染发成分还会形成新的有色分子。",
+        "把样发放在相同光线下再比。",
+        "结合起点、处理经历和纤维状况，保留还分不清的因素。"
       ],
       "mapping": [
-        "底色 → 冷灰的样发起初较浅，偏暖那束有染红的经历。",
-        "发束 → 发色还会经历实际化学变化。比较时要记下起点、已知处理和光线。"
+        "起点差异 → 偏冷的那束起初就较浅",
+        "处理经历 → 偏暖的样发有一部分染过红色",
+        "类比限度 → 薄纸能示范底色，不能演示染发的化学反应"
       ],
       "boundary": "照片与标签不足以确定每种因素的作用或保证结果。纸片演示也不能当作染发方法。",
       "reflection": "同一束样发在窗边和台上看起来不同，怎样分开考察光线与过去处理的影响？"
     },
     "module": {
       "intro": "Both labels say silver grey.",
-      "diagramTitle": "What else differs?",
+      "diagramTitle": "Why two silver greys can look different",
       "diagramSteps": [
-        "Starting point",
-        "Paper",
-        "Hair"
+        "Record the starting shades",
+        "Notice the background",
+        "Account for chemical change",
+        "Match the viewing conditions",
+        "Interpret cautiously"
       ],
       "diagramStepNotes": [
-        "One lock was light. Part of the warmer lock had been dyed red.",
-        "Moving tissue to another background changes its appearance. This illustrates the background alone.",
-        "Chemical changes also matter. Record starting shades, known treatments and lighting."
+        "The locks differ in original colour and treatment history.",
+        "The same tissue looks different against another backing.",
+        "Oxidation can lighten melanin. Some dye ingredients also form new coloured molecules.",
+        "Compare the locks under the same light.",
+        "Consider starting colour, past treatment and fibre condition. Some causes remain hard to separate."
       ],
       "mapping": [
-        "Starting point → One lock was light. Part of the warmer lock had been dyed red.",
-        "Hair → Chemical changes also matter. Record starting shades, known treatments and lighting."
+        "Starting point → The cooler lock began lighter.",
+        "History → Part of the warmer lock was once dyed red.",
+        "Limit of the analogy → Tissue illustrates a background, not dye chemistry."
       ],
       "boundary": "Photos and labels cannot separate each factor’s effect or guarantee a result. The tissue example offers no colouring procedure.",
       "reflection": "If one lock looks different by the window and on stage, how could you separate lighting from its treatment history?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L112-1",
+        "citation": "On Hair Care Physicochemistry",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921463/",
+        "use": "毛发纤维的结构、性质与处理经历。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L112-1",
+        "citation": "On Hair Care Physicochemistry",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921463/",
+        "use": "Physical and chemical properties of hair fibres and their treatment."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“The silver-grey one, quick! The lights are up.”\n\nI reached into the paper bag marked SILVER GREY and pulled out two locks of hair. Each had a number matching one of the two human-hair wigs on the stand.\n\nOur theatre group was shooting an old-style film poster. The title was printed in silver grey. The director wanted the wig that went with it.\n\nI held the two samples side by side under the same studio light. A little orange in the one on my left. The other looked cool, like a window on a grey day.\n\n“Hannah, has somebody put these in the wrong bag?”\n\nHannah from wardrobe recognised the numbers and found photos taken before the last colour treatment. The cool one had started out light. The warmer one had once been dyed red through the middle.\n\nShe handed me two identical pieces of thin grey tissue. “Lay them on these posters.”\n\nBlue sky on one, an orange rooftop on the other. The sky and the roof showed faintly through the tissue. I swapped the pieces over and the cool one turned warm.\n\n“So with the wigs we’re just seeing the colour underneath?”\n\n“If only it were that simple.” Hannah laid the old photos beside the samples.\n\nNatural pigment in hair can lighten through oxidation. In some permanent dyes, oxidation also turns ingredients into new coloured molecules. Earlier treatments can affect the result. From the photos alone neither of us could tell which step accounted for that orange tint.\n\nBefore the shoot we held the two samples against the title. The director picked the cooler wig.\n\nBack in the wardrobe room I found two paper bags and put a sample in each. Beside each number I wrote the starting shade, previous colour and what I’d seen under the light.\n\nHannah came over. I was still writing.\n\n“What else is there?”\n\n“Which light.”",
     "storyBodyZh": "“银灰那顶，快！灯都架好了。”\n\n我伸手去拿写着“银灰”的纸袋。里面摸出两束样发，一束一个号，分别配着架上两顶真人发做的假发。\n\n戏社今天拍老电影海报，标题印成了银灰色。导演叫我挑一顶跟标题配得上的。\n\n我把两束并排放到同一盏拍照灯下。左手这束有点橙，右手那束凉飕飕的，像阴天的窗玻璃。\n\n“韩姐，这袋子是不是有人装错了？”\n\n管服装的韩姐认出编号，翻出了上次处理前的照片。凉飕飕那束，本来就浅。偏橙的那束，中间一截以前染过红色。\n\n她把两张一模一样的浅灰薄纸递给我。“铺在这两张海报上看看。”\n\n一张海报上印着蓝天，另一张印着橙色的屋顶。我把灰纸盖上去，底下的颜色透出来。换个位置，凉飕飕的那张纸也变暖了。\n\n“那头发就是把底下的颜色透出来了？”\n\n“光是这样，倒省事了。”韩姐说。\n\n她把旧照片和样发排在一起。头发里原有的色素，经过氧化可能变浅。有些永久染发剂里的成分经过氧化，还会生成新的有色分子。发丝以前受过怎样的处理也有影响。眼下只看这两张照片，谁也说不准哪一步让它偏了橙。\n\n开拍前，我们把两束都贴到标题牌旁，导演挑了偏冷那顶。\n\n我回到服装间，找出两个纸袋，把两束样发分开装好。起初的底色，以前染过什么，灯下看着什么样，我一一写在编号旁边。\n\n韩姐走过来，看我还在低头写。\n\n“又写什么？”\n\n“哪一盏灯。”",
@@ -29120,10 +32102,10 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     "conceptName": "Ethical consultation and body image",
     "conceptNameZh": "伦理咨询与身体意象",
     "explanationParagraphs": [
-      "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. Clearing the mirror gives the visitor room to say what she wants."
+      "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. With the sample photos set aside, the visitor describes her original aim and crosses out the extras herself."
     ],
     "explanationParagraphsZh": [
-      "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。把纸上多出来的圈拿开，也给了她重新说出自己想法的机会。"
+      "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。茜茜收起示范照，问她最初想做什么。她自己划掉了多出来的项目。"
     ],
     "mode": "concept-fable",
     "status": "approved",
@@ -29135,49 +32117,87 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "她起初想要什么？",
-      "diagramTitle": "镜子边上的三次选择",
+      "diagramTitle": "纸上的圈，哪些是她自己想改的",
       "diagramSteps": [
-        "说明愿望",
-        "听清选项",
-        "自主决定"
+        "先听原话",
+        "辨认外来建议",
+        "交代限制",
+        "留出选择",
+        "确认同意范围"
       ],
       "diagramStepNotes": [
-        "喜欢原来的眉形，想理顺一小撮。",
-        "可以借眉梳，也可以暂时不做，先了解收费和限制。",
-        "划掉额外项目，只做自己愿意的小调整。"
+        "她喜欢自己的眉形，只想理顺一小撮。",
+        "纸上多出来的圈来自别人，先问她是否在意。",
+        "修过的照片不能保证实际效果，费用也要提前说清。",
+        "可以借眉梳试试，可以再想，也可以今天什么都不做。",
+        "额外项目划掉，留下她自己愿意做的调整。"
       ],
       "mapping": [
-        "说明愿望 → 喜欢原来的眉形，想理顺一小撮。",
-        "自主决定 → 划掉额外项目，只做自己愿意的小调整。"
+        "本人目标 → 保留原来的眉形",
+        "预期管理 → 示范照片经过修改",
+        "自主决定 → 看过选择，她亲手把多出来的项目划掉了"
       ],
       "boundary": "日常美容咨询不能诊断身体意象方面的问题。应避免销售压力、完美承诺和未经同意的操作。",
       "reflection": "如果她仍然犹豫，怎样给她时间和空间，避免把犹豫当成同意？"
     },
     "module": {
       "intro": "What did she come for?",
-      "diagramTitle": "Three choices by the mirror",
+      "diagramTitle": "Which changes on the page does she actually want?",
       "diagramSteps": [
-        "Express a wish",
-        "Understand the options",
-        "Choose freely"
+        "Hear the request",
+        "Identify suggestions",
+        "Explain limits",
+        "Keep options open",
+        "Confirm the scope"
       ],
       "diagramStepNotes": [
-        "She likes her brow shape and wants to smooth a tuft.",
-        "Borrow a brush, do nothing today or take time to weigh the prices and limitations.",
-        "She crosses out extras and makes only the small change she wants."
+        "She likes her brows and wants to smooth one tuft.",
+        "Someone else added the circles. Ask whether those areas concern her.",
+        "An edited photo cannot guarantee an outcome. Discuss costs up front.",
+        "She can borrow a brush, think it over or do nothing today.",
+        "Cross out extras and keep only the change she wants."
       ],
       "mapping": [
-        "Express a wish → She likes her brow shape and wants to smooth a tuft.",
-        "Choose freely → She crosses out extras and makes only the small change she wants."
+        "Personal goal → Keep the original brow shape.",
+        "Expectations → The example photo has been edited.",
+        "Autonomy → She crosses the unwanted items off the list herself."
       ],
       "boundary": "An everyday beauty consultation cannot diagnose body image concerns. Avoid sales pressure, promises of perfection and actions without consent.",
       "reflection": "If she is unsure, how could the consultant allow time without treating hesitation as agreement?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L113-1",
+        "citation": "Communication, partnership and teamwork in cosmetic interventions",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/cosmetic-interventions/communication-partnership-and-teamwork",
+        "use": "美容咨询中的沟通、预期管理与同意。"
+      },
+      {
+        "id": "batch-015-L113-2",
+        "citation": "Body Dysmorphic Disorder in Aesthetic and Reconstructive Plastic Surgery",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241264/",
+        "use": "有关身体意象困扰的专业研究，故事不据此作诊断。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L113-1",
+        "citation": "Communication, partnership and teamwork in cosmetic interventions",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/cosmetic-interventions/communication-partnership-and-teamwork",
+        "use": "Communication, expectations and consent in cosmetic consultations."
+      },
+      {
+        "id": "batch-015-L113-2",
+        "citation": "Body Dysmorphic Disorder in Aesthetic and Reconstructive Plastic Surgery",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241264/",
+        "use": "Research on body image concerns. The story does not diagnose a condition."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "When our wedding photographs arrived, my favourite was the one by the window. Half my face in the light, half in shadow. Beside me my husband was laughing so hard his eyes were nearly shut.\n\nJust a little tuft sticking up at the end of my right eyebrow. We had a family dinner on Saturday. I went to the salon downstairs to ask if someone could smooth it down.\n\nA row of sample photos hung by the mirror. A strip of light ran across the glass. The woman at the desk pointed to a spot on my face and drew a circle on the paper diagram.\n\n“We could do this too. And here.”\n\nFacing the mirror, I counted the circles around the eyes on the sheet and matched each one to a spot on my face.\n\nThat night the screen of my phone shone white. I turned my face left and right, scrolled through a dozen pictures and suddenly didn’t want to show anybody a single one.\n\nNext time I went in, a woman called Cece was there. She slid the paper across to me. Which of these things did I want?\n\n“I don’t know any more.”\n\nShe moved the sample photos aside. “What did you want before you first came in?”\n\nI touched the tail of my right eyebrow.\n\n“There’s a bit that sticks up. I like the shape I’ve got.”\n\nShe said the sample photos had been edited. She couldn’t promise those results. She showed me the price of each item.\n\n“Everything on the list is optional. No charge to borrow a brow brush. You can leave things as they are too. Take the sheet home if you want time to think.”\n\nI crossed off the extras, borrowed the brush and smoothed down the one little tuft myself.\n\nI’d brought the wedding photo in my bag so she could point out anything else that needed changing.\n\nI propped it by the mirror and turned my face. Half in the light, half in shadow. There I was, just as I’d been by the window.\n\n“Cece, look. I’m laughing at him. He’s got tears running down his face.”",
     "storyBodyZh": "结婚照送到家那天，我最喜欢的是窗边那张。光只照亮了我半边脸，另外半边留在影子里。我先生站在我旁边，笑得只剩两道眼缝。\n\n就是右边眉尾翘了一点。周六还有一场家宴，我去楼下问了问，能不能帮我梳顺。\n\n镜子边上挂着一排示范照，灯光在镜子上划出一道白。接待我的人拿了支笔，指一处，在纸上的脸旁画个圈。\n\n“这里也能修。还有这儿。”\n\n我对着镜子，把纸上眼睛周围那几个圈，往自己脸上一一对过去。\n\n那天晚上，手机屏幕亮得发白。我把脸转向左边，又转向右边，翻了十几张照片，忽然一张也不想给人看了。\n\n再去的时候，换了个叫茜茜的姑娘。她把纸推到我面前，问哪些是我自己想做的。\n\n“我也不知道了。”\n\n她把示范照收到一边。“第一次来以前，您本来想做什么？”\n\n我摸了摸右边的眉尾。\n\n“有个地方翘着。眉毛的样子我挺喜欢的。”\n\n她说，示范照修过，不能照着它许诺效果。她把每项的价钱指给我看。“这些项目都随您自己选。借眉梳免费。什么都不做也行。这张纸您可以带回去慢慢想。”\n\n我拿过笔，把多出来的几项一一划掉。只借了把梳子，自己梳了一下。\n\n包里那张结婚照，我本来想拿来给她挑挑还有哪儿要改。\n\n我把照片靠在镜子旁边，侧过脸。光一半，影子一半，还是那天窗边的我。\n\n“茜茜，你看，我在笑他呢。他都笑出眼泪来了。”",
-    "explanation": "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. Clearing the mirror gives the visitor room to say what she wants.",
-    "explanationZh": "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。把纸上多出来的圈拿开，也给了她重新说出自己想法的机会。"
+    "explanation": "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. With the sample photos set aside, the visitor describes her original aim and crosses out the extras herself.",
+    "explanationZh": "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。茜茜收起示范照，问她最初想做什么。她自己划掉了多出来的项目。"
   },
   {
     "id": "1013-service-dominant-logic",
@@ -29244,45 +32264,71 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "同一场雨，客人想先做什么？",
-      "diagramTitle": "先听听客人的安排",
+      "intro": "两个雨天，两对客人各自想先做什么？",
+      "diagramTitle": "一顿饭的价值，坐下来才知道",
       "diagramSteps": [
-        "第一桌",
-        "再问一回",
-        "一起安排"
+        "列出能提供的东西",
+        "问客人的打算",
+        "找到错位",
+        "一起换个安排",
+        "回到实际体验"
       ],
       "diagramStepNotes": [
-        "留给两个人的时间快用完了。冷盘和琴声没帮上忙，汤来得太晚。",
-        "另一对想找个暖和的地方把话说完，自己选了座位。",
-        "餐厅挪出空间、错开琴声，客人决定什么时候点汤。"
+        "有汤、有暖座，还有人拉琴。",
+        "有人剩下的时间很少，有人要把话说完。",
+        "琴声响了，最需要的热汤却来得太晚。",
+        "客人选位置和点汤的时机，餐厅调整空间和演奏时间。",
+        "看两个人是否暖和、能不能谈完，才知道安排帮上了什么。"
       ],
       "mapping": [
-        "第一桌 → 留给两个人的时间快用完了。冷盘和琴声没帮上忙，汤来得太晚。",
-        "一起安排 → 餐厅挪出空间、错开琴声，客人决定什么时候点汤。"
+        "服务资源 → 餐厅能提供热汤，也能安排小提琴演奏",
+        "使用情境 → 留给两个人的时间快用完了",
+        "共同决定 → 客人选座，餐厅让第一支曲子等等"
       ],
       "boundary": "不同客人未必看重同样的事。调整要顾及其他预约，以及时间、人手和场地的限制。",
       "reflection": "如果客人最期待那首曲子，却只剩十分钟，餐厅还要问清哪些情况？"
     },
     "module": {
-      "intro": "After the rain, what should come first?",
-      "diagramTitle": "Listen before arranging the evening",
+      "intro": "What did the two couples want first on two different rainy evenings?",
+      "diagramTitle": "What makes a meal valuable to these guests?",
       "diagramSteps": [
-        "First table",
-        "Ask again",
-        "Arrange together"
+        "List what is available",
+        "Ask about plans",
+        "Identify a mismatch",
+        "Adjust together",
+        "Look at the experience"
       ],
       "diagramStepNotes": [
-        "Time together is running out. The cold plate and music miss the need. Soup comes too late.",
-        "The next couple want warmth and time to finish talking. They choose their table.",
-        "Staff make space and delay the music. The couple decide when to order soup."
+        "Soup, warm seats and a musician are all on hand.",
+        "One couple has little time. Another wants to finish a conversation.",
+        "The music starts while the soup they need comes too late.",
+        "Guests choose seats and when to order. Staff make space and shift the music.",
+        "Did the arrangement keep them warm and let them finish talking?"
       ],
       "mapping": [
-        "First table → Time together is running out. The cold plate and music miss the need. Soup comes too late.",
-        "Arrange together → Staff make space and delay the music. The couple decide when to order soup."
+        "Service resources → The restaurant can offer music and hot soup.",
+        "Context → The couple’s time together is running out.",
+        "Joint choice → The guests pick a table and the first tune waits."
       ],
       "boundary": "Guests value different things. Changes also have to respect other bookings, time, staffing and space.",
       "reflection": "If guests have ten minutes left and came especially for a song, what else might the staff ask?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L114-1",
+        "citation": "Evolving to a New Dominant Logic for Marketing",
+        "url": "https://doi.org/10.1509/jmkg.68.1.1.24036",
+        "use": "服务中的资源整合与使用者参与。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L114-1",
+        "citation": "Evolving to a New Dominant Logic for Marketing",
+        "url": "https://doi.org/10.1509/jmkg.68.1.1.24036",
+        "use": "Combining resources and involving the user in creating value."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "That rainy evening water ran off the hems of their coats onto the floor. I’d barely hung them up when the violinist started his first tune beside their table.\n\nOur dinner for two began with a cold plate. The chef had carved two fine slices of pear into little boats and nestled them together.\n\nWhen I took the plate back to the kitchen the boats were still side by side.\n\n“They didn’t want it?”\n\nI was puzzled too. The woman said her hands were frozen. She’d been warming them between her knees since she sat down. Her husband kept checking his watch. Finally he asked for the bill.\n\n“The sitter could only stay with the kids for two hours. We’ve spent most of that getting here.”\n\nThey were waiting for their car by the door. When the chef heard her hands were still cold he asked if they’d like something hot while they waited. They nodded and he brought two bowls of soup.\n\nThe woman put both hands round her bowl. “If only we’d had this as we came in.”\n\nTwo spoonfuls and their car was there.\n\nIn autumn the rain came back. A different couple arrived soaked. I brought dry towels and almost signalled to the kitchen. I lowered my hand.\n\n“What would you like first?”\n\n“Just somewhere warm to sit for a bit. We’ve still got so much to talk about.”\n\nThey chose a little table by the radiator at the window. Would they like the violinist to come over now? Both shook their heads.\n\nI moved the cutlery aside to make room for a pair of elbows. He drew his chair closer. She leaned in.\n\n“Where had we got to when we ran under the bridge?”\n\nThey ordered soup. Steam misted the window. Across the room the violinist caught my eye. I shook my head too.\n\nHe went to another table first. For these two, the first song could wait till the end of the story.",
     "storyBodyZh": "下雨那晚，客人一进门，衣角上的水就顺着衣架往下淌。我刚给他们挂好外套，小提琴手已经在他们桌旁拉起了第一支曲子。\n\n餐厅的双人晚餐，第一道是冷盘。厨师特地把两片薄薄的梨削成了小船，靠在一起。\n\n端回厨房的时候，两只小船还挨得好好的。\n\n“客人不要了？”\n\n我也纳闷。那位女士说手冻僵了。坐下以后，两只手就一直夹在膝盖里。她先生看了好几次表，最后叫我拿账单来。\n\n“保姆只能替我们看两个钟头孩子。这么点时间，路上就耗了大半。”\n\n两人在门口等车。厨师听说她手还冷，问他们要不要趁等车喝口热的。两人点头，他就端了两碗热汤到门口。女士用两只手捧住碗，说：“刚到的时候要是有这个就好了。”\n\n她喝了两口，车已经到了。\n\n入秋，又一场雨。门边又来了一对浑身湿透的客人。我先递上干毛巾，伸手刚想给厨房打个手势，又把手收了回来。\n\n“二位想先来点什么？”\n\n“暖和的地方，能坐一会儿就好。我们还有一肚子话没说完。”\n\n他们自己挑了窗边一张靠暖气的小桌。我问要不要现在请琴手过去，他们一起摇头。\n\n我把餐具挪开些，给两只胳膊肘腾地方。先生把椅子往前挪了挪。女士挨近了，接着说：“刚才跑到桥下，讲到哪儿了？”\n\n他们点了热汤。热气在窗玻璃上蒙起一层薄雾。\n\n琴手隔着半个屋子看我。我也摇了摇头。\n\n他先去了另一桌。这一桌的第一支曲子，得等他们把这段话说完。",
@@ -29354,44 +32400,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "看同一位客人的同一项评分。",
-      "diagramTitle": "五分钟的约定",
+      "diagramTitle": "拿错围巾，评分怎么反而高了",
       "diagramSteps": [
-        "上一次",
-        "这一次",
-        "再次评分"
+        "找比较起点",
+        "看这次的损失",
+        "观察怎样回应",
+        "核实承诺兑现",
+        "比较同一项评分"
       ],
       "diagramStepNotes": [
-        "取件顺利，五分里给了四分。",
-        "拿错围巾，补救及时，顾客赶上了车。",
-        "同一取件满意栏，这次五分。前台还得改进核号。"
+        "这位客人前一次顺利取件，满意度给了四分。",
+        "拿错围巾，客人还得赶车。",
+        "经理认错、给出选择，约好五分钟后说明进展。",
+        "经理准时回话，围巾也及时找回。",
+        "客人这次给取件五分，高于上次顺利时的四分。"
       ],
       "mapping": [
-        "上一次 → 取件顺利，五分里给了四分。",
-        "再次评分 → 同一取件满意栏，这次五分。前台还得改进核号。"
+        "可比记录 → 前后都看这位客人的取件满意栏",
+        "补救过程 → 最让客人记住的是准时回来说明进度",
+        "补救结果 → 拿回自己的围巾，没耽误上车"
       ],
       "boundary": "两次虚构记录无法排除其他影响。严重或不可挽回的失误可能无法补救。高分也不证明一定会再来或推荐。",
       "reflection": "若围巾找到时车已开走，同样的五分钟回话还能说明什么，不能说明什么？"
     },
     "module": {
       "intro": "Compare one guest’s ratings of the same service.",
-      "diagramTitle": "A five-minute promise",
+      "diagramTitle": "Why was the rating higher after the mix-up?",
       "diagramSteps": [
-        "Earlier stay",
-        "This stay",
-        "New rating"
+        "Find the baseline",
+        "Identify the loss",
+        "Observe the response",
+        "Check delivery",
+        "Compare like with like"
       ],
       "diagramStepNotes": [
-        "Routine collection earns four out of five.",
-        "The wrong scarf is handed over. Timely recovery lets the guest catch the bus.",
-        "Five for collection this time. The desk still needs better number checks."
+        "This guest gave a smooth collection four out of five.",
+        "The guest has the wrong scarf and a bus to catch.",
+        "The manager admits the mistake, offers options and promises news in five minutes.",
+        "The manager returns on time and the scarf is found in time.",
+        "The same guest gives collection five, up from four on the smooth visit."
       ],
       "mapping": [
-        "Earlier stay → Routine collection earns four out of five.",
-        "New rating → Five for collection this time. The desk still needs better number checks."
+        "Comparable measure → The same satisfaction item appears on both visits.",
+        "Recovery process → The punctual update stands out in memory.",
+        "Outcome → The guest gets the right scarf and catches the bus."
       ],
       "boundary": "Two fictional ratings cannot rule out other influences. Severe or irreversible losses may resist recovery. High satisfaction cannot establish repeat business or recommendations.",
       "reflection": "If the bus had left, what would the timely update still tell us, and what would remain unknown?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L115-1",
+        "citation": "The service recovery paradox: justifiable theory or smoldering myth?",
+        "url": "https://digitalcommons.longwood.edu/business_facpubs/210/",
+        "use": "补救后满意度变化及其适用条件。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L115-1",
+        "citation": "The service recovery paradox: justifiable theory or smoldering myth?",
+        "url": "https://digitalcommons.longwood.edu/business_facpubs/210/",
+        "use": "Conditions affecting satisfaction after a service failure is addressed."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Mine’s blue.”\n\nI laid the bag back on the hotel counter. My phone lit up with a reminder from the tour manager. The orchestra bus was leaving in ten minutes.\n\nWe’d stayed here several times. Tonight was our first performance of the season. I’d knitted myself a blue scarf and counted the stitches three times before casting off. I barely dared handle the yellow one in case I marked somebody else’s scarf.\n\nThe manager took the bag. “I’m sorry. We gave you the wrong one. When do you need it by?”\n\nHe offered to have mine delivered to the theatre when they found it. I couldn’t come out in the middle of rehearsal. I’d wait here ten minutes.\n\n“Five minutes. I’ll be back to tell you how we’re doing.”\n\nHe copied down my ticket number and sent a colleague to check the shelves.\n\nFirst minute, I looked at my phone four times. Third minute, the tour manager waved from behind the bus window. Fifth minute, the hotel manager was back. Empty-handed.\n\n“Two bags in each other’s slots. The tags had folded over at the last digit. That’s the only digit that’s different. We’ve put the yellow scarf back. My colleague’s bringing yours.”\n\nI put my phone away and signalled to the bus. Almost there.\n\nWhen my scarf arrived we checked the whole number together. I wound it twice round my neck in front of the mirror, felt for the extra little knot at the edge and made the bus with a minute to spare.\n\nBack at the hotel that night I scanned the card to rate the collection service. Out of five. Last time I’d walked in, picked up my things and left. Four.\n\nThis time I tapped five and added a line. “Five minutes on the dot. My scarf wasn’t back yet. The person who’d promised to come back was.”\n\nNext day the woman at the desk recognised me. “The manager wants to show new staff your rating,” she said.\n\nShe turned a bag round so I could see the whole tag.\n\n“And he wants every one of us to read to the end and double-check that last digit.”",
     "storyBodyZh": "“我那条是蓝的。”\n\n我把衣袋搁回前台。手机跳出一条发车提醒，乐团的车还有十分钟就走了。\n\n乐团在这家旅馆住过好几次了。今晚是这一季的首演。我给自己织了条蓝围巾，收针的时候还数了三遍。这条土黄色的，别说戴，拿在手里我都怕把人家的弄脏了。\n\n经理把袋子接过去。“对不起，我们拿错了。您最晚几点要？”\n\n他提议找到就给我送到剧场。我说排练中间出不来，想在这里等十分钟。\n\n“好。五分钟，我回来告诉您找得怎么样。”\n\n他抄走我手里的领取号，叫了一位同事去看保管架。\n\n头一分钟，我把手机看了四回。第三分钟，领队在车里隔着玻璃朝我招手。第五分钟，经理回来了，手上空空的。\n\n“两个袋子放串了格子。号牌最后一位折进去了，两个号偏偏只差这一位。黄围巾已经放回去了，我同事正拿您的过来。”\n\n我把手机收回口袋，隔着玻璃冲领队比了个“马上就来”。\n\n围巾拿来，我们把号码从头到尾对了一遍。我对着穿衣镜把围巾绕了两圈，摸到边上那颗多出来的小线结，跑上车。还剩一分钟。\n\n晚上回到旅馆，我扫了取件满意度那张小卡。满分五分。上次我拿了就走，顺顺当当，给了四分。\n\n这回我点了五。在下面写了句，“五分钟一到，东西还没拿回来，答应我的人先回来了。”\n\n第二天，前台那位同事认出我，笑着说：“经理让我们把您那张评分留给新同事看。”\n\n她把一只衣袋转了个面，号码条全露出来了。\n\n“还让我们从头对到尾，多看一眼最后那个数。”",
@@ -29461,44 +32533,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "把空桌的零也算进去。",
-      "diagramTitle": "四把椅子，两类周六",
+      "diagramTitle": "五点最后一桌，接早订还是等散场",
       "diagramSteps": [
-        "有演出",
-        "没演出",
-        "实际结果"
+        "看可用容量",
+        "确定眼前收入",
+        "分开看两种日子",
+        "把空桌算进去",
+        "比较再回看"
       ],
       "diagramStepNotes": [
-        "三次一百八十、一次空桌，四次平均一百三十五。",
-        "一次一百八十、三次空桌，四次平均四十五。",
-        "这次演出日下雨，留桌实收零。普通周六接了早订。"
+        "只剩一桌，五点过去就没法补卖这个时段。",
+        "现在接受早订，能收到一百二十元。",
+        "过去四个演出日卖出三回，四个普通周六只卖出一回。",
+        "一桌一百八十元，没卖出算零，两组平均各为一百三十五元和四十五元。",
+        "估计值一高一低，这次演出日遇到下雨，实际一分也没收。"
       ],
       "mapping": [
-        "有演出 → 三次一百八十、一次空桌，四次平均一百三十五。",
-        "实际结果 → 这次演出日下雨，留桌实收零。普通周六接了早订。"
+        "机会成本 → 接了早订就不能再卖给临时上门的客人",
+        "需求线索 → 码头是否搭戏台",
+        "不确定性 → 留下的四把椅子也可能一直空着"
       ],
       "boundary": "样本很少，估计收入不保证成交。还要考虑天气、取消、成本、容量和顾客能理解的价格规则。",
       "reflection": "若四个相似周六只卖出两回当天价，平均收入是多少？和早订比呢？"
     },
     "module": {
       "intro": "Count empty tables as zero.",
-      "diagramTitle": "Four chairs, two kinds of Saturday",
+      "diagramTitle": "Take the booking or wait for the show to end?",
       "diagramSteps": [
-        "Show days",
-        "Ordinary days",
-        "Actual outcomes"
+        "Check capacity",
+        "Price the offer",
+        "Separate the days",
+        "Include empty tables",
+        "Compare with reality"
       ],
       "diagramStepNotes": [
-        "Three sales at 180 and one empty table average 135.",
-        "One sale at 180 and three empty tables average 45.",
-        "The rainy show day brings zero. The ordinary Saturday gets an advance booking."
+        "One table remains. The five o’clock slot cannot be sold later.",
+        "The advance booking brings in 120.",
+        "The table sold on three of four show days and one of four ordinary Saturdays.",
+        "At 180 for a sale and zero otherwise, those averages are 135 and 45 per slot.",
+        "Those estimates fall on opposite sides of 120. This rainy show day brought in zero."
       ],
       "mapping": [
-        "Show days → Three sales at 180 and one empty table average 135.",
-        "Actual outcomes → The rainy show day brings zero. The ordinary Saturday gets an advance booking."
+        "Opportunity cost → Taking the booking rules out a walk-in sale.",
+        "Demand clue → A stage goes up on the pier.",
+        "Uncertainty → All four chairs may stay empty."
       ],
       "boundary": "These tiny samples cannot guarantee a sale. Weather, cancellations, costs, capacity and clear pricing rules also matter.",
       "reflection": "If walk-ins paid the same-day price twice in four similar cases, what would the average be? How would it compare with booking ahead?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L116-1",
+        "citation": "Price and Inventory Controls",
+        "url": "https://ecornell.cornell.edu/courses/hospitality-and-foodservice-management/price-and-inventory-controls/",
+        "use": "容量有限时怎样把价格和留位决定放在一起考虑。"
+      },
+      {
+        "id": "batch-015-L116-2",
+        "citation": "Hotel Revenue Management",
+        "url": "https://ecornell.cornell.edu/certificates/hospitality-and-foodservice-management/hotel-revenue-management/",
+        "use": "时段过后无法补卖，需求又不确定时的收益管理。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L116-1",
+        "citation": "Price and Inventory Controls",
+        "url": "https://ecornell.cornell.edu/courses/hospitality-and-foodservice-management/price-and-inventory-controls/",
+        "use": "Pricing and inventory decisions under limited capacity."
+      },
+      {
+        "id": "batch-015-L116-2",
+        "citation": "Hotel Revenue Management",
+        "url": "https://ecornell.cornell.edu/certificates/hospitality-and-foodservice-management/hotel-revenue-management/",
+        "use": "Revenue management when capacity expires and demand is uncertain."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Could you let me know before lunch? If I can book it I’ll pay now.”\n\nTea for four this Saturday at five. We had one table left by the window. The sign by the till said 120 yuan in advance, 180 at the door. Same pot of tea, same four sets of cakes.\n\nI put the phone down. Through the window I could see the crew putting up a stage on the quay. Sometimes as the show let out people would stop at our door. Any tables at five?\n\nI checked the last four Saturdays with a show. Each time we’d held that table for walk-ins. Three times we’d sold it at 180. Once it had stood empty.\n\nThree lots of 180 and a zero. An average of 135 over the four Saturdays.\n\nFifteen more than the 120 on the phone. I rested the point of my pen on the zero. Had it rained that day? We hadn’t kept a record.\n\nAfter a long think I called her back. No advance booking left at five. She said that was all right. She’d try the place up the street.\n\nSaturday, just as the show let out, rain rattled against the glass.\n\nThe quay emptied in a hurry. I changed the water in the flowers by the window and waited till five. No calls. I waited a little longer. Same flowers. Not one of the four chairs had moved.\n\nBeside my estimate of 135 I wrote what the table actually made. Zero.\n\nNo show next Saturday. Another call, another four people wanting tea at five.\n\nI turned to four Saturdays without a show when we’d held the table for walk-ins too. One sale at 180 and three empty tables. Forty-five on average.\n\n“I can book you in,” I said.\n\nAt five that Saturday four coats hung by the door.\n\nI kept both pages in the book.",
     "storyBodyZh": "“能在午饭前给我个准话吗？要是能订，我现在就付钱。”\n\n她要订这个星期六下午五点，四个人吃茶点。窗边还有最后一桌。收银机旁的价牌写着，提前订一百二十元，当天到店一百八十元。同一壶茶，同样四份点心。\n\n我把电话搁回去。从窗边望下去，工人正在码头上搭戏台。赶上散场，有时会有人走到店门口问，五点还有位子吗？\n\n我翻到前四个有演出的星期六。五点那桌都留给了临时上门的客人。其中三次，五点这最后一桌都卖到了一百八十。剩下一次，空着。\n\n三回一百八十，加一个零，四个周六平均下来，一回一百三十五。\n\n比电话里的一百二十多十五。我把笔尖点在那个零上。那一天下没下雨，订位本上没记。\n\n我想了半天，回电话告诉她，五点那桌不接早订了。她说没关系，往街上另一家问问。\n\n星期六，戏刚散，雨点噼里啪啦敲在玻璃上。\n\n码头上的人一下跑空了。我给窗边的花换了水，等到五点。电话没响。又等了会儿，花还是那瓶花，四把椅子一把也没动过。\n\n我在估出来的一百三十五旁边，写下今天实收的数。零。\n\n下周六没有戏。又有人打来电话，还是四个人，还是要五点。\n\n我翻到前四个没有演出、也留桌等散客的星期六。四回里，只卖出一回一百八十，另外三回都空着。摊到每一回，四十五。\n\n“能订。”我说。\n\n那天下午五点，门边的衣架上，多了四件外套。\n\n我把这两页都夹回订位本里。",
@@ -29577,44 +32687,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "名字还挂在中间，胶带为什么动了？",
-      "diagramTitle": "三个星期六的沙包记录",
+      "diagramTitle": "什么时候该把线往后挪",
       "diagramSteps": [
-        "从远线退回",
-        "再投两回",
-        "挪半只鞋"
+        "找出起点",
+        "选能练的距离",
+        "让条件可比",
+        "等表现稳定",
+        "试个小变化"
       ],
       "diagramStepNotes": [
-        "远线五个只进一个。换到中线，五个进了两个。",
-        "还是同一个筐，同一条线。后来两个周六都是五个进四个。",
-        "两次表现相近，可以试一个小变化，看看动作还稳不稳。"
+        "最近的线几乎次次能中，最远的线却只中一个。",
+        "退回中线，先记下五投两中。",
+        "筐、线和投掷次数都保持一样。",
+        "接下来的两个周六都是五投四中。",
+        "后挪半只鞋，再看动作和落点有没有变。"
       ],
       "mapping": [
-        "从远线退回 → 远线五个只进一个。换到中线，五个进了两个。",
-        "挪半只鞋 → 两次表现相近，可以试一个小变化，看看动作还稳不稳。"
+        "跨度太大 → 红沙包落在筐前的草地上",
+        "重复观察 → 两个周六的结果相近",
+        "增加要求 → 这回移动的是脚下的线，筐没变"
       ],
       "boundary": "小游戏里的命中数不能决定体能训练的分量。具体安排要考虑目标、动作、个人状况与恢复。",
       "reflection": "如果换了个大筐，连着两次投得准还能说明原来那条线容易了吗？"
     },
     "module": {
       "intro": "Why move the tape while the name stays in the middle?",
-      "diagramTitle": "Three Saturdays of throws",
+      "diagramTitle": "When is it time to move the line back?",
       "diagramSteps": [
-        "Back from the far line",
-        "Two more turns",
-        "Half a shoe back"
+        "Find the starting range",
+        "Choose a workable distance",
+        "Keep conditions comparable",
+        "Look for stability",
+        "Try a small change"
       ],
       "diagramStepNotes": [
-        "One out of five from the far line. Two out of five from the middle.",
-        "Same basket, same line. Four out of five on each of the next two Saturdays.",
-        "With two similar results, try a small change and see if the throw stays steady."
+        "Almost every throw lands from the nearest line but only one from the farthest.",
+        "At the middle line the first count is two out of five.",
+        "Use the same basket, line and number of throws.",
+        "The next two Saturdays each bring four hits out of five.",
+        "Move back half a shoe length and watch the throw and landing."
       ],
       "mapping": [
-        "Back from the far line → One out of five from the far line. Two out of five from the middle.",
-        "Half a shoe back → With two similar results, try a small change and see if the throw stays steady."
+        "Too big a jump → The red bag drops short on the grass.",
+        "Repeated observation → Two Saturdays yield similar scores.",
+        "Extra demand → The distance changes while the basket stays put."
       ],
       "boundary": "Scores in a game cannot set a training load. Goals, movement, individual circumstances and recovery all matter.",
       "reflection": "Would two good scores with a bigger basket show that the original throw had become easy?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L117-1",
+        "citation": "Progression Models in Resistance Training for Healthy Adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+        "use": "调整训练要求与个人进展之间的关系。"
+      },
+      {
+        "id": "batch-015-L118-1",
+        "citation": "Load in sport and risk of injury",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27535989/",
+        "use": "运动负荷、恢复和个体反应之间的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L117-1",
+        "citation": "Progression Models in Resistance Training for Healthy Adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+        "use": "Adjusting the demands of practice to individual progress."
+      },
+      {
+        "id": "batch-015-L118-1",
+        "citation": "Load in sport and risk of injury",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27535989/",
+        "use": "Training load, recovery and individual responses."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Every Saturday at the park, before I even touch a beanbag, I look for my name on the board.\n\nThree lines on the board, three strips of tape on the ground. Hang your name by the line you throw from. My little sister looks after the names. She also fetches my beanbags.\n\nI could get them in from the nearest line with my eyes shut. Almost. I told her I’d move back every week.\n\nOne space at a time seemed slow. I talked her into moving my name straight to the furthest line.\n\nOf my first four throws, just one went in. The fifth, a red one, came down on its corner and flopped onto the grass just short of the basket. My sister fished one out and picked up four off the grass.\n\n“This is no fun,” I said.\n\n“Keeps me busy,” she said.\n\nWes, who ran the game, took the red bag from her arms and handed it back. “Try the middle line?”\n\nI stepped up to the middle line. The red one clipped the rim and fell out. Two of the next four went in. I asked my sister to move my name back to the middle. I’d start there next week.\n\nNext Saturday I went to move my name again. My sister called me back. “Weren’t you going to try the middle one again?”\n\nOh, right.\n\nFive throws, same basket. Time for the red one. At the side my sister crouched down and held the sack wide open.\n\n“Don’t pick it up yet!”\n\nShe was still pointing at the patch of grass in front of the basket when the red bag dropped neatly in. Four out of five.\n\nA week later, same middle line. Four again.\n\nBefore Wes packed up, I had a word with him. Together we peeled up the middle strip and moved it back half the length of my shoe.\n\nMy sister reached for my name. “Where to this time?”\n\n“Hang on.”\n\nI took the red beanbag and stood on my new line.\n\n“Let me try one.”",
     "storyBodyZh": "每个星期六，我一到公园，沙包都没摸着，就先去看板上自己的名字。\n\n板上三道线，地上也贴着三道胶带。你在哪条线投，就把名字挂到哪一格。妹妹管挂名字，顺便替我捡沙包。\n\n我从最近那条线投，几乎闭着眼都能进筐。我跟她说好，以后每星期都往后挪。\n\n我嫌只挪一格太慢，央她一口气把我的名字挂到了最远那格。\n\n头四个沙包，进了一个。第五只红的，尖儿先着地，啪，趴在筐前头。妹妹从筐里捞一个，又在草地上捡了四个，抱了回来。\n\n“这有什么意思嘛。”我说。\n\n“我倒挺忙的。”她说。\n\n管摊的老魏从她怀里拿出红的，递给我。“试试中间那条？”\n\n我往前走到中线。红的擦着筐沿掉下来了，后面四个倒有两个进了筐。我请妹妹把名字挪回中间那格，约好下回再从这儿投。\n\n下星期，我又想去挪名字。妹妹把我叫住。“你不是要再试试中间那条吗？”\n\n也是。\n\n还是五个，还是那只筐。轮到红的了。妹妹在场边蹲下来，把装沙包的袋子张得老大。\n\n“别急着捡！”\n\n妹妹还指着上回落地的那块草皮呢。红沙包稳稳落在筐里。五个，我进了四个。\n\n又过一个星期，还是中线，还是四个。\n\n赶在老魏收筐前，我跟他商量了一下。我们把中间那条胶带往后挪了半只鞋那么远。\n\n妹妹伸手去摘我的名字。“这回去哪儿？”\n\n“你等等。”\n\n我把那个红沙包拿回来，在新线上站好。“让我先试一个。”",
@@ -29691,44 +32839,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "从画星星的那天往回看。",
-      "diagramTitle": "哪一场能换，哪一场得留",
+      "diagramTitle": "从开放日往前排四个周六",
       "diagramSteps": [
-        "开头",
-        "中间",
-        "临近上场"
+        "先定目标",
+        "打好单项基础",
+        "合起来练",
+        "为意外调日程",
+        "留出恢复时间"
       ],
       "diagramStepNotes": [
-        "先练控制回球，免得球老是飞到窗台上。",
-        "四个人练回球后让位。少了一次，就把四人都有空的单打赛改成双打练习。",
-        "留一小会儿核对发球和站位，早点收拍休息。"
+        "双打要轮流回球，得知道下一板归谁。",
+        "头一周先把球回稳，少往窗台上飞。",
+        "四个人到场，把回球、让位和搭档上前连起来。",
+        "第三周场地落空，把四人都有空的单打赛改成双打练习。",
+        "赛前短练只核对发球和站位，早点收拍。"
       ],
       "mapping": [
-        "开头 → 先练控制回球，免得球老是飞到窗台上。",
-        "临近上场 → 留一小会儿核对发球和站位，早点收拍休息。"
+        "目标和练法相配 → 单打比分记得再细也练不到让位",
+        "资源限制 → 有张球台却只凑齐两个人",
+        "比赛中的检验 → 阿里回完球侧身，搭档上前"
       ],
       "boundary": "日历只是一个例子。实际训练还要看负荷、恢复、能力和反应，无法从一场球认定哪种计划最好。",
       "reflection": "如果只有两个人能来，哪些内容照样能练，哪些还需要另约时间？"
     },
     "module": {
       "intro": "Work backwards from the star.",
-      "diagramTitle": "What can move and what needs to stay?",
+      "diagramTitle": "Plan four Saturdays back from the open day",
       "diagramSteps": [
-        "Early on",
-        "In the middle",
-        "Close to the event"
+        "Define the goal",
+        "Build control",
+        "Combine the skills",
+        "Adapt to a disruption",
+        "Allow recovery"
       ],
       "diagramStepNotes": [
-        "Control the return so the ball stays off the windowsill.",
-        "Practise stepping aside in a group of four. Replace the cancelled session by using the singles slot when everyone can come.",
-        "Keep a short check of serves and positions. Put the bats away early and rest."
+        "Partners must alternate returns and know whose turn comes next.",
+        "The first session works on keeping the ball off the windowsill.",
+        "Four players practise returning, stepping aside and moving in.",
+        "After losing the third session, use the singles slot when all four can come.",
+        "Keep the final check of serves and positions brief and finish early."
       ],
       "mapping": [
-        "Early on → Control the return so the ball stays off the windowsill.",
-        "Close to the event → Keep a short check of serves and positions. Put the bats away early and rest."
+        "Specificity → Singles scores cannot measure making room for a partner.",
+        "Resource constraint → A table is available but only two can come.",
+        "Test in play → Ali moves aside after his return and his partner steps in."
       ],
       "boundary": "This calendar is one example. Load, recovery, ability and actual responses matter. One game cannot establish the best schedule.",
       "reflection": "With only two players present, what could they still rehearse and what would need another date?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L119-1",
+        "citation": "A Systematic Review of Meta-Analyses Comparing Periodized and Non-periodized Exercise Programs",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692867/",
+        "use": "周期化训练的定义及研究设计的局限。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L119-1",
+        "citation": "A Systematic Review of Meta-Analyses Comparing Periodized and Non-periodized Exercise Programs",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692867/",
+        "use": "Definitions of periodisation and limitations of study designs."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The ball came over. Ali lunged for it. So did I.\n\nClack.\n\nOur bats hit each other. Between us the ball took a leisurely second bounce.\n\nWe were practising for the table tennis doubles at our community centre’s open day. The rules card was perfectly clear. Partners take turns hitting the ball.\n\n“Whose turn was that, then?”\n\nAli thought for a while. “Which of us hit the one before?”\n\nNeither of us could remember.\n\nFour Saturdays left to practise. I’d drawn the usual box for each one to keep track of our singles scores. Ali laid his bat across the fourth box.\n\n“After four more matches like that, will you know whose ball comes next?”\n\nI drew a star on the fifth Saturday. OPEN DAY. DOUBLES. Together we went back over the first four boxes.\n\nFirst Saturday, keep the ball on the table. Ali’s returns often landed on the windowsill. On the second and third Saturdays we’d get our opponents in too. Play a shot and move aside so your partner has a place to go.\n\nWe kept the fourth Saturday free for our monthly tradition, a friendly singles contest between the four of us. The day before open day a quick check would do. Who serves first? Where does the partner wait? Put the bats away early.\n\nOn the third Saturday we lost the room for our last four-person practice. A friend could lend us a table that afternoon. Only Ali and I could make it.\n\nI put my pencil on the star and worked backwards. All four of us could make next week’s singles contest. I asked around. Everyone was happy to switch.\n\nI rubbed out SINGLES and wrote DOUBLES. I left the short session after it untouched.\n\nOn open day Ali returned the ball, stepped aside and left me a space. Back came the ball.\n\nI stepped forward.\n\nBeside the table my pencil lay across the calendar. Still no scores.\n\nI knew whose turn it was.",
     "storyBodyZh": "球过来了。阿里扑上去，我也扑上去。\n\n啪。\n\n两块球拍碰到一块儿。球在我俩中间，轻轻松松地弹了第二下。\n\n我俩正为社区中心开放日的乒乓球双打赛做准备。比赛卡上写得明明白白，同一边的搭档轮流回球。\n\n“那，刚才该谁接？”\n\n阿里想了半天，问我：“上一板是谁打的？”\n\n谁也不记得。\n\n开放日前还能练四个周六。我照例给这四天各画了个空格，预备记我跟阿里的单打比分。阿里把球拍压在了第四格上：“打完这四场，你能记得下一球归谁吗？”\n\n我在第五个周六画了颗星，写上“开放日，双打”。前面那四格，我俩重新排。\n\n头一个周六专练回球。阿里的球常常飞到窗台上去。第二、第三个周六约上对手，四个人一起练。打完一板，自己先让开，给搭档腾个位置。\n\n第四个周六，照旧留给我们四个每月一次的单打友谊赛。开放日前一天，只留一小会儿。谁先发球，搭档站哪儿，对一遍，早点收拍。\n\n到了第三个周六，原定最后一次四人练习，场地却没借到。朋友说下午能借给我们一张台。那天下午却只有我和阿里能去。\n\n我拿铅笔从星星那格往回找。下周那场单打赛，四个人都能来。我挨个问过一遍，大家都答应改。\n\n我把单打两个字擦掉，改成了“双打”。后头那次短练习没动。\n\n开放日，阿里把球回了过去，侧身让出一块空地方。对面的球又来了。\n\n我往前迈了一步。\n\n球台旁边，我那支铅笔还横在没记过一场比分的日历上。\n\n下一个球，我知道归谁。",
@@ -29806,44 +32980,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "地上没有箭头了，球往哪儿滚？",
-      "diagramTitle": "挡板两边的路",
+      "diagramTitle": "换个挡板，孩子怎样找到新路线",
       "diagramSteps": [
-        "看原来的方向",
-        "找另一条路",
-        "试着换位置"
+        "保留目标",
+        "改变条件",
+        "看旧办法的结果",
+        "找能用的线索",
+        "换位置再判断"
       ],
       "diagramStepNotes": [
-        "挡板横在老路上，照旧往右滚，球就撞回来。",
-        "从板子左边能看见通往左门的地板，球可以从那里穿过去。",
-        "右门露出一半时，沿线走几步，能看见一条比球宽的路。"
+        "进左门或右门都是一分，脚不能越过发球线。",
+        "挡板挡住了原来朝右的路线。",
+        "照箭头滚，泡沫球撞回来，说明这条路走不通了。",
+        "从挡板旁看过去，哪条空隙比球宽？",
+        "沿线挪几步，原先只露一半的门也可能有路。"
       ],
       "mapping": [
-        "看原来的方向 → 挡板横在老路上，照旧往右滚，球就撞回来。",
-        "试着换位置 → 右门露出一半时，沿线走几步，能看见一条比球宽的路。"
+        "不变的规则 → 两扇门同分",
+        "环境给的反馈 → 球滚回自己的鞋尖",
+        "动作调整 → 孩子不再只照地上的箭头出手"
       ],
       "boundary": "变化得和要玩的游戏有关。还要让难度合适，给学习者尝试和听取反馈的机会。",
       "reflection": "如果只换地上箭头的颜色，孩子会需要重新判断球能从哪儿过去吗？"
     },
     "module": {
       "intro": "With the arrow gone, where should the ball go?",
-      "diagramTitle": "Routes around the board",
+      "diagramTitle": "How a moving board teaches a new route",
       "diagramSteps": [
-        "Check the old line",
-        "Find another path",
-        "Change position"
+        "Keep the goal",
+        "Change one condition",
+        "Read the outcome",
+        "Find a useful cue",
+        "Move and reassess"
       ],
       "diagramStepNotes": [
-        "The board blocks the usual route. A roll to the right comes straight back.",
-        "A strip of floor leads past the left edge to the left gate. The ball can roll through.",
-        "When only half the right gate shows, a few steps along the line reveal a route wider than the ball."
+        "Either gate earns one point. Feet stay behind the line.",
+        "The board cuts across the familiar path to the right.",
+        "Rolling along the arrow brings the foam ball straight back.",
+        "Which gap past the board is wider than the ball?",
+        "A few steps along the line can reveal a route to a partly hidden gate."
       ],
       "mapping": [
-        "Check the old line → The board blocks the usual route. A roll to the right comes straight back.",
-        "Change position → When only half the right gate shows, a few steps along the line reveal a route wider than the ball."
+        "Stable rule → Both gates score equally.",
+        "Feedback from the setting → The ball rolls back to the player’s shoes.",
+        "Adjustment → The player stops relying on the taped arrow alone."
       ],
       "boundary": "The change should preserve cues that matter in the game. Learners also need suitable difficulty, opportunities to try and feedback.",
       "reflection": "Would changing just the colour of the arrow make the player look again for a clear route?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L120-1",
+        "citation": "Training or Synergizing? Complex Systems Principles Change the Understanding of Sport Processes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7359207/",
+        "use": "设计练习时怎样利用任务条件，让参与者探索动作选择。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L120-1",
+        "citation": "Training or Synergizing? Complex Systems Principles Change the Understanding of Sport Processes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7359207/",
+        "use": "Practice constraints and the exploration of movement options."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“I wasn’t trying to pass it to myself.”\n\nThe foam ball hit the board with a soft thud and rolled slowly back. I looked down. Right against the toe of my shoe.\n\nTwo little gates on the floor. One left, one right. It was open day. Mae, our coach, wanted me to show people how to play in a few minutes. One point for either gate. Stand anywhere behind the line.\n\nAll week I’d practised the right gate. I’d made an arrow out of tape by my feet. Follow the arrow and I almost always scored.\n\nBut this time the helper set a long board between me and the gates, right across my usual route.\n\n“Should I make another arrow for the left?”\n\nMae crouched down, peeled up the tape and curled it in her palm.\n\n“You pick where the board goes each round,” she told the helper.\n\nOnce the board was down I sent the ball to the right as usual. Thud. Back it came.\n\nThe helper reached to move the board. I asked her to leave it a moment.\n\nFrom where I stood I could see daylight past the left edge of the board. There was the left gate, with a strip of floor leading to it. I rolled the ball that way. Right through the left gate.\n\nNext round the board went a little to the left. I could see half the right gate. I took a few steps along the line and peered round the board.\n\n“Mae, can I roll from this end?”\n\n“Try it.”\n\nI brought the ball over. It rolled past the edge of the board and through the right gate.\n\n“What did you see that made you move?”\n\nI pointed past the board. “Over there I could only see half the gate. From here I could see a path right to it, wider than the ball.”\n\nOur first visitor arrived. She set the board in front of the right gate. “Your turn.”\n\nI held the ball, waited till she’d moved her hand and rolled it to the left.\n\nMae opened her hand. The tape had curled up into a tiny snail.",
     "storyBodyZh": "“我又没打算把球传给自己。”\n\n泡沫球撞上挡板，扑一声，慢悠悠地滚了回来。我低头一看。好家伙，还正好贴着我的鞋尖。\n\n地上两扇小门，一左一右。今天是开放日，梅教练要我一会儿给大家演示怎么玩。进哪一扇都算一分。站哪儿都行，脚别过发球线。这星期我专练右边那扇，拿胶带在脚边贴了支箭头，顺着箭头滚，十有八九能进。\n\n可刚才，帮忙的姐姐把一块长挡板横在了我跟小门之间，正好挡住了我的老路线。\n\n“那我再贴一支，指左边？”\n\n梅教练蹲下来，把那条胶带揭了，卷在手心里。\n\n她跟帮忙的姐姐说：“每一轮都由你来选，挡板摆在哪儿。”\n\n挡板放好，我抱起球，照旧朝右边送。扑。它又回来了。\n\n姐姐伸手要把挡板搬走。我叫她先别动。\n\n从我这儿看过去，挡板左边露着一条亮缝，能看见左门，还有一截地板。球往那边一滚，骨碌碌，从左门穿了过去。\n\n换一轮，挡板往左搬了搬。右门露出一半。我沿着发球线挪了几步，探头看了看。“梅教练，我能从这头滚吗？”\n\n“试试。”\n\n我把球也拿过来。它贴着板边滚进了右门。\n\n“你看见什么才挪的？”\n\n我指指挡板右边。“刚才那儿只能看见半个门。站到这头，通到门口的那条道就比球还宽了。”\n\n这时第一个来玩的小姑娘到了。她把挡板往右门前一摆。“现在你滚呀。”\n\n我把球抱在怀里，等她把手拿开，才往左边送。\n\n梅教练摊开手。胶带已经卷成了一只小蜗牛。",
@@ -29919,44 +33119,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "买了票，为什么还要等？",
-      "diagramTitle": "小路上的三种线索",
+      "diagramTitle": "有余票，小路为什么还要等",
       "diagramSteps": [
-        "路面",
-        "过路人",
-        "观鸟人"
+        "划定时空",
+        "看流量往哪儿去",
+        "观察承受的压力",
+        "错开时间",
+        "再看路面和行人"
       ],
       "diagramStepNotes": [
-        "大路封闭。人群挤到小路上，鞋印一直伸进湿草地。",
-        "队伍拦住了回家的居民。等候时间也值得记下来。",
-        "按卡片上的时间分小组回来，人能站在路上，也能给别人让路。"
+        "问题是雨后这一刻有多少人能一起去看鸟。",
+        "大路封闭，把原先分散的人集中到一条小路。",
+        "鞋印踩进湿草，居民回家也过不去。",
+        "请游客按卡片上的时间分小组回来。",
+        "人能站在路上并给别人让行，才说明这里的压力有所缓和。"
       ],
       "mapping": [
-        "路面 → 大路封闭。人群挤到小路上，鞋印一直伸进湿草地。",
-        "观鸟人 → 按卡片上的时间分小组回来，人能站在路上，也能给别人让路。"
+        "全园容量 → 售票处还剩六十张票",
+        "局部瓶颈 → 买菜回家的人被队伍挡住",
+        "改变人群分布 → 一张时段卡让看鸟的人不必同时挤在这里"
       ],
       "boundary": "路况、活动和人群分布变了，要按新情况再判断。六十张是公园的余票，不能当作小路的限额。",
       "reflection": "大路重开后，你会再到哪儿看一看，才考虑改变分组办法？"
     },
     "module": {
       "intro": "Why wait with a ticket in hand?",
-      "diagramTitle": "Three clues on the path",
+      "diagramTitle": "Tickets left, so why wait for the path?",
       "diagramSteps": [
-        "Ground",
-        "Neighbours",
-        "Birdwatchers"
+        "Define the place and time",
+        "Trace the flow",
+        "Observe the pressure",
+        "Stagger visits",
+        "Look again"
       ],
       "diagramStepNotes": [
-        "The wide route is closed. People spill off the narrow path, leaving footprints in the wet grass.",
-        "The queue blocks someone going home. Her wait is worth recording too.",
-        "Returning in timed groups gives visitors room to stay on the path and let others pass."
+        "How many people can watch birds together here after the rain?",
+        "Closing the main route concentrates visitors on one path.",
+        "Shoes mark wet grass and the queue blocks residents.",
+        "Visitors return in small groups at the times on their cards.",
+        "Staying on the path while others pass suggests that local pressure has eased."
       ],
       "mapping": [
-        "Ground → The wide route is closed. People spill off the narrow path, leaving footprints in the wet grass.",
-        "Birdwatchers → Returning in timed groups gives visitors room to stay on the path and let others pass."
+        "Whole park → Sixty tickets remain at the entrance.",
+        "Local bottleneck → A shopper cannot get home through the queue.",
+        "Distribution → A time card spreads birdwatchers over time."
       ],
       "boundary": "Reassess as routes, activities and the distribution of visitors change. Sixty is the number of tickets left for the park. The path needs its own assessment.",
       "reflection": "When the wide route reopens, what would you check before changing the groups again?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L121-1",
+        "citation": "Definition of tourism carrying capacity",
+        "url": "https://www.fao.org/4/X5626E/x5626e05.htm",
+        "use": "旅游承载力涉及环境、居民生活和游客体验等多方面。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L121-1",
+        "citation": "Definition of tourism carrying capacity",
+        "url": "https://www.fao.org/4/X5626E/x5626e05.htm",
+        "use": "Environmental and social dimensions of tourism carrying capacity and the visitor experience."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "I could see it whenever I closed my eyes.\n\nA flash of blue across the glass. A pointed beak shooting into the water like an arrow.\n\n“Come on,” said Mum.\n\nI opened my eyes. A ranger had just put up a rope at the head of the queue for the bird window by the river.\n\n“But we’ve got tickets!” I pointed to the two in Mum’s hand. The board at the park gate said there were still sixty left today.\n\nThe ranger beckoned. “Step back a little. Look over there.”\n\nIt had poured last night. The wide path to the river was closed and everyone going to see the birds had squeezed onto this narrow one. People at the back had to step onto wet grass. I followed the muddy footprints with my eyes. At the far end a woman stood perfectly still with her shopping.\n\n“Is she in the queue too?”\n\n“She’s trying to get home.” The ranger asked the people in line to move aside and the woman squeezed through.\n\nThe ranger marked where the queue ended, how far the footprints went into the grass and how long the woman had waited. She handed out cards. A few people for each time slot. We were to come back at the time on ours.\n\n“Where can we go now?”\n\nShe pointed to the old pump house.\n\nThere was a bird there too, in a picture behind glass. I leaned in for a long look. Blue back, pointed beak. The little fish underneath hadn’t had time to get away.\n\nAt the time on our card we went back to the rope with a few other people. This time we all fitted on the path. Nobody had to stand on the grass. The woman had taken her shopping home and was coming back with an empty basket.\n\nShe passed. The rope came up.\n\nI got to the window and was about to ask Mum how long we’d have to wait when a bit of blue flashed across the glass.\n\nOne glimpse of that beak and it was gone.\n\n“Mum! Could it be the one in the pump house picture? The very same point on the beak!”",
     "storyBodyZh": "我把眼睛闭上，就能看见它。\n\n蓝光从玻璃前头一闪，一张尖尖的嘴，箭头一样往水里扎。\n\n“走吧。”妈妈说。\n\n我睁开眼睛。去河边观鸟窗的队伍前面，工作人员刚拉起一根绳。\n\n“可是我们有票！”我指着妈妈手里的两张。公园大门口明明还写着，今天还有六十张票。\n\n工作人员朝我招手。“先往后退一点，你看那边。”\n\n昨晚下了一场大雨。通河边的大路封了，来看鸟的人全挤在这条小路上。排到最后的人只好踩到湿草里。沿着鞋印望过去，一位拎着菜的阿姨站在对面，一动也不动。\n\n“她也在排队吗？”\n\n“她想回家。”工作人员侧身招呼排队的人让了让，那位阿姨才挤过来。\n\n工作人员记下队伍排到哪儿，脚印伸进草地多远，阿姨等了多久。她给大家发了小卡片，每几个人一个时间，到点再来。\n\n“现在上哪儿去呢？”我问。\n\n她指给我看旧泵房。\n\n泵房里也有一只鸟，在玻璃框里的照片上。我趴过去看了半天。蓝背，尖嘴，底下那条小鱼还没来得及逃。\n\n到了卡片上的时间，我们跟另外几个人回到绳子边。这回，大家都站得下，谁也没踩到草地。那个阿姨已经把菜送回家，正拎着空篮子往外走。\n\n她一过，绳子就解开了。\n\n我扑到窗台上，刚想问妈妈要站多久，玻璃外面闪过一道蓝。\n\n那张嘴，只来得及看一眼。\n\n“妈！会不会就是泵房里拍的那一只？连嘴尖儿都一样！”",
@@ -30030,44 +33256,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "为什么两只杯子里，只有一只盛过茶？",
-      "diagramTitle": "歪到左边的把手",
+      "diagramTitle": "为什么照着做的歪杯子少了点什么",
       "diagramSteps": [
-        "女儿自己试",
-        "下一场照着做",
-        "留出时间"
+        "看怎么参与",
+        "留下选择",
+        "看回忆落在哪里",
+        "拿另一批对照",
+        "为不同做法留地方"
       ],
       "diagramStepNotes": [
-        "把手安得低，她的拇指搁在上面刚好。",
-        "大家按示范往左歪，杯子看起来很像，做选择的机会却少了。",
-        "有人看，有人捏，有人回来领。各人可以挑自己喜欢的参与方式。"
+        "有人想看手艺，有人想亲手捏泥。",
+        "把手装多高，可以照自己的手来试。",
+        "女儿握杯时，拇指还能搭在当年选的位置。",
+        "都照示范往左歪，外形相似却少了一次决定。",
+        "备好时间和晾架，愿意做的人还可以改天来领。"
       ],
       "mapping": [
-        "女儿自己试 → 把手安得低，她的拇指搁在上面刚好。",
-        "留出时间 → 有人看，有人捏，有人回来领。各人可以挑自己喜欢的参与方式。"
+        "参与中的选择 → 女儿自己安了一个低把手",
+        "只复制外形 → 一桌子的把手全朝左歪",
+        "记忆的线索 → 多年后喝茶还要那只歪杯"
       ],
       "boundary": "提供材料和指导不能保证每个人都留下同样的记忆。坐着看也可能有特别的收获。",
       "reflection": "如果你只想在旁边看，窑场可以给你什么选择？"
     },
     "module": {
       "intro": "Why has only one cup held tea?",
-      "diagramTitle": "The handle that leans left",
+      "diagramTitle": "What gets lost when everyone copies the tilt?",
       "diagramSteps": [
-        "Her own try",
-        "The next group",
-        "More time"
+        "Consider participation",
+        "Leave room for choice",
+        "Follow the memory",
+        "Compare another group",
+        "Make alternatives practical"
       ],
       "diagramStepNotes": [
-        "The low handle suits her thumb.",
-        "Everyone copies the same tilt. The cups look alike and visitors have little say in the shape.",
-        "People can watch, work the clay or return for a piece. They choose how to take part."
+        "Some visitors want to watch. Others want to shape clay.",
+        "Handle height can be tried against the maker’s own hand.",
+        "Her thumb still rests where she put the handle years ago.",
+        "Copying the same leftward tilt gives a similar shape but takes away a decision.",
+        "Time and a drying shelf let visitors work now and collect later."
       ],
       "mapping": [
-        "Her own try → The low handle suits her thumb.",
-        "More time → People can watch, work the clay or return for a piece. They choose how to take part."
+        "Personal choice → The daughter attaches a low handle.",
+        "Surface imitation → Every handle on the table leans left.",
+        "Memory cue → Years later she still asks for the crooked cup at tea."
       ],
       "boundary": "Materials and guidance cannot guarantee the same memory for everyone. Watching can be special too.",
       "reflection": "If you wanted to watch, what choices could the pottery offer you?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L122-1",
+        "citation": "Welcome to the Experience Economy",
+        "url": "https://hbr.org/1998/07/welcome-to-the-experience-economy",
+        "use": "服务怎样给个人参与和记忆留出空间。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L122-1",
+        "citation": "Welcome to the Experience Economy",
+        "url": "https://hbr.org/1998/07/welcome-to-the-experience-economy",
+        "use": "How a service can make room for participation and memorable experiences."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Forty people watched a lump of wet clay grow into a cup on my wheel. By the exit forty souvenir cups stood in a row, each stamped in gold.\n\nI had a little clay left in my hand. I was about to finish when a small hand went up.\n\n“Dad, could I try that clay you’re holding?”\n\nMy daughter. She’d come with her mother to watch me give a demonstration at the old pottery.\n\nI put the last lump on the wheel and held it steady. She cupped her hands round the clay. Once it looked roughly like a cup she wanted to give it a handle. It hung a little low, off to one side. Her mother marked the base so we’d know it after firing.\n\nWhen I looked up the next group was crowding the door.\n\n“Let’s give them a go too,” said my colleague.\n\nHe gave everyone a lump of clay and a seat at the table to pinch a cup by hand. To save time I held up my daughter’s cup. “Tilt the handle a little to the left. Like this.”\n\nWhen the last row stood up I looked down at the table. A whole table of handles, all leaning to the left at exactly the same angle.\n\nLater the pottery dropped one demonstration a day to make time for visitors to try things their own way. Some wanted a turn. Some preferred to sit and watch. We put up a drying shelf in the corner. The first cup on it had two handles like a pair of ears.\n\nSome people left with just the clay under their nails. Some put their names down and came back for fired cups.\n\nThat first day my daughter took home her souvenir cup stamped in gold. When the crooked cup came out of the kiln, she put the two side by side in the cupboard. Two years went by.\n\nAt breakfast one morning I took out the one with gold lettering.\n\n“Pass me the crooked one,” she said.\n\n“Even the outside of the handle’s got a little chip now.”\n\n“Right here.” She rested her thumb on the low handle. “That’s where I like it.”\n\nThe gold cup still hasn’t held a drop.\n\nI filled the crooked one to the brim with tea.",
     "storyBodyZh": "四十个人围着我，看一团湿泥在转盘上慢慢长成一只杯子。出口那边，四十只印着金字的纪念杯，已经排好了队。\n\n我手里还剩一小团泥。正准备收工，人堆里伸出一只手。\n\n“爸爸，我能试试你手里那团泥吗？”\n\n我女儿。她跟妈妈来看我给老窑场做演示。\n\n我把剩下的泥放上去，扶着转盘。她两手往泥里一合。等杯子有了个大概的样子，她又要给它安把手。把手低了一截，歪到了一边。妈妈在杯底做了个记号，等烧好再来认。等我抬头，下一场的人已经挤到门口了。\n\n“下一场，也让大家试试吧。”同事说。\n\n他给每人分了团泥，请大家在桌边捏小杯子。为赶时间，我举起女儿的杯子。“把手往左歪一点，像这样。”\n\n最后一排人一站起来，我就看见满桌子的杯把手，齐刷刷地往左歪。\n\n后来窑场把每天的演示减了一场，专门留了段时间让人自己想怎么做。有人愿意试，有人只想坐着看。角落里添了个晾泥坯的架子，头一个摆上去的杯子长了两只耳朵。有人走的时候，只带走指甲缝里一点泥。有人写上名字，过些日子再来领烧好的杯子。\n\n女儿当天只领到了那只印金字的纪念杯。等歪杯子也烧好了，她把两只杯子并排摆进橱柜。两年过去了。\n\n有天吃早饭，我从柜子里拿出那只印金字的杯子。\n\n“给我那只歪的。”她说。\n\n“把手外边都磕了一小点了。”\n\n“就这儿。”她把拇指往那个偏低的把手上一搭。“我最喜欢搁这儿。”\n\n金字杯到现在还没盛过一滴水。\n\n歪的那只，我给她倒了满满一杯茶。",
@@ -30135,44 +33387,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "跟着一百枚硬币走一遍。",
-      "diagramTitle": "木碗里有多少",
+      "diagramTitle": "一百块里，有多少留在岛上",
       "diagramSteps": [
-        "先分七十枚",
-        "再看鱼钱",
-        "合起来"
+        "划清范围",
+        "先分大账",
+        "再追鱼款",
+        "别把冰钱算两遍",
+        "核对总额"
       ],
       "diagramStepNotes": [
-        "网站十枚、设备二十枚去岛外。岛上的厨师得四十枚。",
-        "岛上渔民应收三十枚，其中五枚要付给岛外的供冰人，留下二十五枚。",
-        "木碗里四十加二十五，岛上留六十五。玻璃碗里三十加五，岛外得三十五。"
+        "以岛为界，只追一张套票中的一百块。",
+        "外地网站十块，设备二十块，本地厨师四十块，买鱼三十块。",
+        "本地渔民应收三十，其中五块要付给岛外的供冰人。",
+        "从三十中扣五，鱼款留在岛上的部分是二十五。",
+        "岛上四十加二十五，岛外三十加五，两边合起来仍是一百。"
       ],
       "mapping": [
-        "先分七十枚 → 网站十枚、设备二十枚去岛外。岛上的厨师得四十枚。",
-        "合起来 → 木碗里四十加二十五，岛上留六十五。玻璃碗里三十加五，岛外得三十五。"
+        "直接外流 → 网站和设备的三十枚进玻璃碗",
+        "后续外流 → 冰钱从鱼款里分出去",
+        "预计留存 → 木碗里六十五枚，供鱼单还没结清"
       ],
       "boundary": "鱼钱仍待结算。数字只估算查到的这一轮款项，不能当作净利润、每户所得或整季旅游收入。",
       "reflection": "如果厨师还要从这四十块里付给岛外菜商六块，两只碗里各有多少？"
     },
     "module": {
       "intro": "Follow the hundred coins.",
-      "diagramTitle": "How many in the wooden bowl?",
+      "diagramTitle": "How much of a hundred stays on the island?",
       "diagramSteps": [
-        "First seventy",
-        "Fish money",
-        "Totals"
+        "Set a boundary",
+        "Split the bill",
+        "Follow the fish payment",
+        "Count the ice once",
+        "Reconcile the total"
       ],
       "diagramStepNotes": [
-        "Ten for the website and twenty for the equipment leave the island. Forty go to the local cook.",
-        "The island fisher is due thirty. Five go to the ice supplier on the mainland, leaving twenty-five.",
-        "Forty plus twenty-five leaves sixty-five in the wooden bowl. Thirty plus five sends thirty-five to the glass bowl."
+        "Follow just one hundred from one package and use the island as the boundary.",
+        "Ten for the outside website, twenty for equipment, forty for the local cook and thirty for fish.",
+        "Of the thirty due to the fisher, five will go off the island for ice.",
+        "Subtract five from thirty to leave twenty-five locally.",
+        "Forty plus twenty-five stays. Thirty plus five leaves. Together they still make a hundred."
       ],
       "mapping": [
-        "First seventy → Ten for the website and twenty for the equipment leave the island. Forty go to the local cook.",
-        "Totals → Forty plus twenty-five leaves sixty-five in the wooden bowl. Thirty plus five sends thirty-five to the glass bowl."
+        "Direct outflow → Website and equipment payments go into the glass bowl.",
+        "Later outflow → The ice bill comes out of the fish payment.",
+        "Expected retention → The wooden bowl holds sixty-five while the invoice is still unpaid."
       ],
       "boundary": "The fish bill is outstanding. This estimate covers only the payments traced so far. It cannot tell us net profit, each household’s share or the season’s total income.",
       "reflection": "If the cook owes six of the forty to an off-island greengrocer, how many coins would each bowl hold?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-015-L123-1",
+        "citation": "Fostering the Development Impact of Tourism",
+        "url": "https://digitallibrary.un.org/record/618963/files/iteiia20075_en.pdf",
+        "use": "旅游消费如何通过采购和价值链流向不同地区。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-015-L123-1",
+        "citation": "Fostering the Development Impact of Tourism",
+        "url": "https://digitallibrary.un.org/record/618963/files/iteiia20075_en.pdf",
+        "use": "How tourism spending moves through supply chains and local purchases."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Nalo took off his wet cap and hung it by the door to dry. He watched me count money into a glass bowl. At a hundred coins he asked, “Isa, which one’s mine?”\n\nI looked out at the quay. His fish were still on ice. He hadn’t sold a single one.\n\nThat summer I was putting on a tourism exhibition for the island. The hotel sold a package that included a ferry ticket, a room and a fish dinner. I picked out a hundred from one guest’s bill as an example. I wanted people to hear what a hundred coins landing on the island sounded like.\n\n“You’ve got me there. I’ll check the bill tomorrow.”\n\nNext day I took Nalo to see the cook. The hotel showed us where that hundred went. Ten to an off-island booking site. Twenty towards the rent on equipment from the mainland. Forty for a local cook who lived in the harbour square. Thirty set aside for fish.\n\n“Have you ever bought my fish?” Nalo asked.\n\nThe cook shook his head. He’d always bought from the mainland. Next time he’d try Nalo’s catch.\n\nWhen my summer job ended they took my name off the office door. I carried two bowls to the town hall. One marked STAYS HERE. One marked LEAVES THE ISLAND.\n\nNalo came too. He slid his first bill for fish under the wooden bowl marked STAYS HERE. Thirty, still to be paid. I found the new hotel bill that went with it. The other three amounts were unchanged.\n\nThirty into the glass bowl for the website and the equipment. Forty into the wooden bowl for the cook. I was about to tip in all the fish money too when Nalo stopped me.\n\n“The ice for these fish costs me five. That goes to the mainland.”\n\nFive into the glass bowl. The remaining twenty-five went into the wooden one, coin by coin. That made thirty-five going out and sixty-five staying here.\n\nThe last coin landed in the wooden bowl with a soft knock.\n\nNalo smiled. “Heard that one.”",
     "storyBodyZh": "纳洛摘下湿帽子，挂在门边晾。他看我往玻璃碗里数钱，等我数完一百枚，问：“伊莎，哪一枚是我的？”\n\n我朝码头上看了一眼。他的鱼还搁在冰上，一条也没卖出去。\n\n那年夏天，我替小岛办旅游展。旅店卖的套票包船票、住宿和一顿鱼饭。我从一张套票的费用里挑出一百块，拿一百枚硬币作数，想让大家听听钱落到岛上的声音。\n\n“你问倒我了。明天我就去查账单。”\n\n第二天，我带纳洛去旅店问厨师。旅店把这一百块的去向列给我们看。外地订票网站拿十块，分摊岛外设备租金二十块。住在港口广场的本地厨师拿四十。还有三十，是旅店留给买鱼的钱。\n\n“你们买过我的鱼吗？”纳洛问。\n\n厨师摇头，说从前都是跟岛外的人买。新一批，他想试试纳洛的。\n\n等我那份暑期差事做完，办公室的人把门口写着我名字的小牌子摘了。我抱着两只碗去了镇上的会场。一只写“留在岛上”，另一只写“去了岛外”。\n\n纳洛也来了。他把头一张供鱼的账单压在“留在岛上”那只木碗底下。三十块，还等着结。我翻出和这单鱼配套的新账单，其余三笔跟上回一样。\n\n网站和设备那三十枚进了玻璃碗。厨师那四十枚进了木碗。我刚要把鱼钱也全拨进木碗，纳洛拦住我。\n\n“这批鱼用的冰，得付岛外五块。”\n\n我把五枚拨到玻璃碗里，剩下的二十五枚一枚一枚往木碗里放。算上这笔，岛外三十五，岛上六十五。\n\n木碗里最后一枚，叩的一声。\n\n纳洛笑了。“这回我可听见了。”",
@@ -30246,44 +33524,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "照片里少了哪段路？",
-      "diagramTitle": "从瓷砖到河湾外",
+      "diagramTitle": "从剪彩照片到最后一张记录",
       "diagramSteps": [
-        "公厕",
-        "清运",
-        "处理与去向"
+        "看使用处",
+        "看暂存处",
+        "看清运安排",
+        "核对交接",
+        "继续追踪去向"
       ],
       "diagramStepNotes": [
-        "入口干净，后院的储罐仍会满。",
-        "有人能到得了现场，负责运走，也要有地方能接收。",
-        "接收单只记到交接。其余环节另有责任和记录。"
+        "入口拍得再干净，也只记录了眼前的设施。",
+        "后院的储罐有容量，使用以后还会逐渐装满。",
+        "清运车要能到现场，也得有单位能接收。",
+        "司机的接收单能说明这一趟送到了哪里。",
+        "处理和最终去向要接着查收方的后续记录。"
       ],
       "mapping": [
-        "公厕 → 入口干净，后院的储罐仍会满。",
-        "处理与去向 → 接收单只记到交接。其余环节另有责任和记录。"
+        "设施和服务 → 镜头外还有一辆得进来的车",
+        "责任交接 → 司机拿到接收单",
+        "尚待核实 → 摄影师要到厂里接着问"
       ],
       "boundary": "故事说明服务和责任的衔接。各地设施和安排不同，不能凭照片或单张收据认定全程完成。",
       "reflection": "如果记者只能再采访一个人，你想让他问谁、查什么？"
     },
     "module": {
       "intro": "Which journey is missing from the photograph?",
-      "diagramTitle": "Beyond the river bend",
+      "diagramTitle": "From a ribbon-cutting photo to the last record",
       "diagramSteps": [
-        "Public toilets",
-        "Transport",
-        "Treatment and destination"
+        "Look at the point of use",
+        "Consider storage",
+        "Check transport",
+        "Verify the handover",
+        "Follow the later stages"
       ],
       "diagramStepNotes": [
-        "A clean entrance can still have a filling tank behind it.",
-        "A crew needs access and a destination able to accept the load.",
-        "A receipt records a handover. Later stages have their own responsibilities and records."
+        "A spotless entrance shows just one part of the service.",
+        "The tank out back has limited room and fills with use.",
+        "A truck needs access and a destination able to take the load.",
+        "The receipt documents where this delivery went.",
+        "Treatment and final destination require records from the receiving organisation."
       ],
       "mapping": [
-        "Public toilets → A clean entrance can still have a filling tank behind it.",
-        "Treatment and destination → A receipt records a handover. Later stages have their own responsibilities and records."
+        "Facility and service → The truck outside the picture still needs to get in.",
+        "Transfer of responsibility → The driver receives a receipt.",
+        "Open question → The photographer needs to ask at the plant."
       ],
       "boundary": "This story follows service responsibilities. Arrangements vary and no single photograph or receipt establishes completion.",
       "reflection": "If the photographer could interview one more person, whom would you choose and what evidence would you ask for?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L108-1",
+        "citation": "Sanitation safety planning",
+        "url": "https://iris.who.int/bitstream/handle/10665/364586/9789240062887-eng.pdf",
+        "use": "收集、清运、处理和最终去向之间的联系。"
+      },
+      {
+        "id": "batch-016-L109-1",
+        "citation": "Citywide Inclusive Sanitation",
+        "url": "https://www.worldbank.org/en/topic/water-for-people/brief/citywide-inclusive-sanitation",
+        "use": "全城环境卫生服务的覆盖、分工与责任。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L108-1",
+        "citation": "Sanitation safety planning",
+        "url": "https://iris.who.int/bitstream/handle/10665/364586/9789240062887-eng.pdf",
+        "use": "Links between containment, transport, treatment and final destinations."
+      },
+      {
+        "id": "batch-016-L109-1",
+        "citation": "Citywide Inclusive Sanitation",
+        "url": "https://www.worldbank.org/en/topic/water-for-people/brief/citywide-inclusive-sanitation",
+        "use": "Service coverage and responsibilities across an urban sanitation system."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The minute the mayor cut the ribbon the photographer asked me to move my truck a little further away.\n\n“It spoils the picture.”\n\nYou could see your face in the floor of those new public toilets. I drove the truck that emptied the tanks.\n\nAt ten that night my phone rang. The tank out back was nearly full. Hardly anyone left where they’d taken the photographs. I drove round to the yard, signed the handover with the attendant and set off through the rain for the river bend.\n\nThe nearest ditch was five minutes away. The treatment plant that could take my load was on the far side of the bend.\n\nLast month a tanker had overturned up ahead. The spill ran along that ditch all the way to the village well. That picture got plenty of space in the paper.\n\nRound the bend, the barrier was still down. I rang the plant office.\n\n“Room for me tonight?”\n\nI dreaded hearing “Come back in the morning.” I had another trip to make.\n\nA light came on. The guard raised the barrier and waved through the rain. “Room for you! Come in.” I was still asking about my second trip when our dispatcher rang back. A place had agreed to take that load too.\n\nBy daybreak I was back with an empty truck. Yesterday’s photographer was crouching at the entrance waiting for the light.\n\nI showed him the receipt from the plant.\n\n“Job done?” he asked.\n\n“My trip’s done. For what happens after treatment you’ll need the rest of the records from the plant.”\n\nHe picked up his camera. “Where is it?”\n\nI helped him put the bag in his car. “One more picture, please. From out there.”\n\nI started the engine. “Follow me. It’s a fair way past the river bend.”",
     "storyBodyZh": "市长一剪断红绸，记者就让我把车挪远点。\n\n“拍进去不好看。”\n\n这排新公厕，地砖亮得能照见人影。我呢，开的是清运车。\n\n晚上十点，电话响了。公厕后头的储罐快满了。白天拍照的地方没什么人了，我把车开到后院，跟值班的人办完交接，顶着雨往河湾那头赶。\n\n离这儿最近的沟，开车五分钟。能接我这车的处理厂，还在河湾那头。\n\n上个月有辆清运车在前头翻了。洒出来的污水顺沟流下去，一直流到村里那口井边。那天的照片，报上倒是登得挺大。\n\n过了弯，厂门口的栏杆还没抬。我给值班室打电话。\n\n“今晚还有地方接吗？”\n\n我最怕的是，他们只给我一句“明早再来”。我得回去再跑一趟呢。\n\n灯亮了。门卫升起栏杆，隔着雨冲我招手。“有地方，进来吧！”我还在问第二趟的事，调度就回了电话，说也给那趟约好了接收的地方。\n\n天快亮了，我开着空车回到公厕。昨天那个记者正蹲在门口，等一束好看的晨光。\n\n我给他看了看厂里的接收单。\n\n“这样就算完了？”他问。\n\n“我这趟是完了。处理完了送到哪儿，您还得找厂里要后面的记录。”\n\n他拎着相机站起来。“那厂在哪儿？”\n\n我替他把相机包搁到他的小车里。“请您再拍一张，拍那边的。”\n\n我发动了车。“跟着我。过了河湾，还得再走一段呢。”",
@@ -30357,44 +33673,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "墙上画的肥皂和柜子里的，有什么共同之处？",
-      "diagramTitle": "一块肥皂走过的路",
+      "diagramTitle": "会说答案，为什么还用不上肥皂",
       "diagramSteps": [
-        "在柜子里",
-        "到门边",
-        "再来时"
+        "先问知道什么",
+        "顺着日常路线走",
+        "改变取用条件",
+        "让条件持续",
+        "回来看行为"
       ],
       "diagramStepNotes": [
-        "龙头远，肥皂还锁着。",
-        "进厨房就经过，肥皂盒在孩子伸手够得着的高度。",
-        "看见小禾搓出泡沫，肥皂角也磨圆了。"
+        "小禾一听吃饭前做什么，马上能答出来。",
+        "龙头离得远，肥皂还锁着，知道也难做到。",
+        "让孩子经过厨房门边时够得着水和肥皂。",
+        "邻居轮流检查，缺了就补。",
+        "没有人提问的时候，小禾在门边搓出了泡泡。"
       ],
       "mapping": [
-        "在柜子里 → 龙头远，肥皂还锁着。",
-        "再来时 → 看见小禾搓出泡沫，肥皂角也磨圆了。"
+        "已有知识 → 小禾答得最响",
+        "取用障碍 → 锁住的肥皂需要别人来开门",
+        "使用迹象 → 盒里的肥皂四个角都磨圆了"
       ],
       "boundary": "几样条件一起改变，分不清每一项的影响。肥皂磨圆和一次观察都不足以证明每个人的习惯或健康结果。",
       "reflection": "要知道最后一拨来吃饭的人能否用上水和肥皂，什么时候去看合适？"
     },
     "module": {
       "intro": "What did the soap on the poster and the soap in the cupboard have in common?",
-      "diagramTitle": "One bar of soap",
+      "diagramTitle": "What stands between an answer and the soap?",
       "diagramSteps": [
-        "In the cupboard",
-        "By the kitchen",
-        "A later visit"
+        "Check knowledge",
+        "Walk the usual route",
+        "Change access",
+        "Keep supplies available",
+        "Watch what happens"
       ],
       "diagramStepNotes": [
-        "A distant tap and a locked door.",
-        "On the usual route, at a height children can reach.",
-        "May has both hands in a lather. The corners of the soap are round."
+        "May already knows what to do before eating.",
+        "A distant tap and locked soap make the answer hard to put into practice.",
+        "Put water and soap within reach on the way into the kitchen.",
+        "Neighbours take turns checking and replacing what runs out.",
+        "Without a question to prompt her, May works up a lather at the door."
       ],
       "mapping": [
-        "In the cupboard → A distant tap and a locked door.",
-        "A later visit → May has both hands in a lather. The corners of the soap are round."
+        "Prior knowledge → May answers loudest.",
+        "Access barrier → Someone else needs to unlock the soap.",
+        "Sign of use → All four corners of the soap are round."
       ],
       "boundary": "Several conditions changed together. Neither worn soap nor a single observation establishes everyone’s habits or health outcomes.",
       "reflection": "When would you check whether the last group at supper also has water and soap?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L110-1",
+        "citation": "The Integrated Behavioural Model for Water, Sanitation, and Hygiene",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231350/",
+        "use": "日常环境和个人习惯怎样共同影响卫生行为。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L110-1",
+        "citation": "The Integrated Behavioural Model for Water, Sanitation, and Hygiene",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231350/",
+        "use": "How everyday surroundings and habits interact in hygiene behaviour."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“What do we do before we eat?”\n\n“Wash our hands!”\n\n“With what?”\n\n“Soap!”\n\nMay was furthest away and loudest of all. She ran back to the kitchen door and pointed to the bar of soap on the poster.\n\nSquare corners on the poster. Square corners in the cupboard too. The bar weighed exactly what it had weighed last week. I couldn’t believe it. I weighed it again.\n\nI helped at the community kitchen. That evening May and I walked home together after supper. Carrying a bowl of rice for her grandmother, she pointed to a dripping tap at the end of the lane.\n\n“You want us to run all the way here before we eat?”\n\nI looked back. I couldn’t even see the poster from there.\n\n“Where’s the soap?”\n\n“You put it somewhere really safe.” She hugged the bowl closer. “Locked up.”\n\nNext week we moved the tap to the door everyone used to enter the kitchen. Someone put up a soap dish at waist height. May stood on tiptoe. We lowered it until she could reach with both feet flat on the ground.\n\nNeighbours took turns checking for water and soap before meals and again when the last group came in. They topped up what was running low.\n\nOne morning I arrived early with the vegetables. There was May at the door, both hands in a lather. She blew a bubble my way.\n\nI put down the vegetables and reached for the cupboard key to get my little scale. Then I put the key away.\n\nFour rounded corners on the soap. Two wet footprints on the floor.\n\nNobody had asked her what to do before a meal.",
     "storyBodyZh": "“吃饭前要干什么？”\n\n“洗手！”\n\n“用什么洗？”\n\n“肥皂！”\n\n最后那个“皂”字，站得最远的小禾喊得最响。她还跑回厨房门边，指给我看墙上画的那块肥皂。\n\n墙上那块是方的。柜子里的那块也是方的。上星期我拿来时多重，今天还多重。我不信，又称了一遍。\n\n我在社区厨房帮忙。那天晚饭后，我跟小禾顺路回家。她怀里抱着给奶奶的饭，走到巷子那头，指指一只滴水的龙头。\n\n“吃饭前，你让我们跑这儿来？”\n\n我从这里往回望，厨房门口那张画已经小得看不见了。\n\n“肥皂呢？”\n\n“您替我们收得可好了。”她把饭碗往怀里拢了拢，“锁上啦。”\n\n第二个星期，大伙儿把水龙头挪到进厨房必经的门边。有人把肥皂盒装在自己腰那么高。小禾站到跟前，踮踮脚。我们把盒子又往下挪了一截，直到她站稳了也能拿到。\n\n邻居们轮着看，开饭前查一回，最后一拨人进门时再瞧一眼，缺了就补。\n\n有天早上，我提早来送菜。小禾在门边搓得两手都是泡泡，吹了一只给我。\n\n我放下菜，想去柜子里取那把小秤。刚掏出钥匙，又收了回去。\n\n肥皂还在盒子里，四个角都圆了。地上有两个小小的湿脚印。\n\n谁也没问她吃饭前要干什么。",
@@ -30464,44 +33806,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "空着的是人数，旗上写的是什么？",
-      "diagramTitle": "两条消息的先后",
+      "diagramTitle": "一条曲线能告诉社区什么",
       "diagramSteps": [
-        "北区",
-        "曲线",
-        "诊所"
+        "先认范围",
+        "沿时间读",
+        "标明缺口",
+        "听另一种观察",
+        "标记能确认的事"
       ],
       "diagramStepNotes": [
-        "约一千户的汇总结果。覆盖范围和人群要分开看。",
-        "同一指标在几周里的变化值得再了解。",
-        "一周后有诊所说就诊增加，提供了另一个角度的观察。"
+        "图里汇总了约一千户，实际在场的人可能变化。",
+        "同一指标连续几周的走势比孤立的一个点多给一条线索。",
+        "把缺记录的日子和大雨标出来，留意哪些地方难以比较。",
+        "一周后有诊所报告就诊增加，两种记录照见的事情不同。",
+        "图上可以标出联系诊所的日期，患病人数那格还得空着。"
       ],
       "mapping": [
-        "北区 → 约一千户的汇总结果。覆盖范围和人群要分开看。",
-        "诊所 → 一周后有诊所说就诊增加，提供了另一个角度的观察。"
+        "汇总尺度 → 北区一片住户共用一条曲线",
+        "解释条件 → 连日降雨也留在图上",
+        "证据边界 → 小旗子写的是电话日期，没填人数"
       ],
       "boundary": "图和情节为虚构。汇总信号不能识别个人，诊所就诊数也不能直接代表全区患病人数，更不能据此认定原因。",
       "reflection": "如果隔壁街区只有一天的图，和北区的几周记录能回答同一个问题吗？"
     },
     "module": {
       "intro": "What belongs on the flag when the number stays blank?",
-      "diagramTitle": "Two observations in time",
+      "diagramTitle": "What can one curve tell a community?",
       "diagramSteps": [
-        "North District",
-        "The line",
-        "The clinic"
+        "Check coverage",
+        "Read across time",
+        "Mark the gaps",
+        "Hear another observation",
+        "Label what is known"
       ],
       "diagramStepNotes": [
-        "The figure covers about a thousand homes. The people present may vary.",
-        "Change over several weeks in the same indicator warrants attention.",
-        "A week later one clinic reports more visits, another view of events."
+        "The chart combines about a thousand homes. The people present may vary.",
+        "Several weeks of one indicator tell more about direction than a single point.",
+        "Missing dates and heavy rain flag comparisons that need care.",
+        "A clinic later reports more visits. The two records measure different things.",
+        "The date of the call can go on the graph. The number of people ill remains unknown."
       ],
       "mapping": [
-        "North District → The figure covers about a thousand homes. The people present may vary.",
-        "The clinic → A week later one clinic reports more visits, another view of events."
+        "Aggregate scale → Many North District households share one curve.",
+        "Context → Days of rain are marked too.",
+        "Evidence limit → The flag records a phone call, not a head count."
       ],
       "boundary": "The chart and events are fictional. Aggregate figures cannot identify individuals. Clinic visits cannot establish illness counts across the district or what caused a change.",
       "reflection": "Would a single day’s figure for a neighbouring area answer the same question as several weeks in the north?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L111-1",
+        "citation": "Guidance on wastewater and environmental surveillance for one or more pathogens",
+        "url": "https://www.who.int/publications/i/item/9789240080638",
+        "use": "如何理解汇总数据的覆盖范围、用途与局限。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L111-1",
+        "citation": "Guidance on wastewater and environmental surveillance for one or more pathogens",
+        "url": "https://www.who.int/publications/i/item/9789240080638",
+        "use": "Coverage, interpretation and limitations of aggregate community information."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "It had rained for days in North District. A line was climbing the white wall at town hall. This morning the end of it had finally climbed out of reach.\n\nThe mayor held out a big card. “Imani, give us a number.”\n\nI left the pen where it was.\n\nThe chart showed the weekly public wastewater figures for North District. Wastewater from about a thousand homes came together there. In small type up the side it said “Relative level of a viral signal in wastewater.” I laid the previous weeks side by side, checked that they covered the same streets in the north, noted missing days and marked the heaviest rain.\n\n“The line is going up,” I said. “I’ve marked the wet days. This graph alone can’t tell us how much the rain mattered.”\n\n“So how many people are sick?”\n\n“The scale doesn’t count people. And we can’t split the line back into households.” I picked up the pen and pointed. “Which bit of this is my house?”\n\nThe mayor leaned in for a look, then took two steps back.\n\n“No use for my card, then?”\n\nI thought of the clinic down the road. Last time things got busy the woman on the phone had missed lunch. I called the local clinics about the change over the past few weeks and asked what they were seeing.\n\nA week later the clinic rang back. More people had come in. They’d already had a few days to sort out cover for the phone.\n\nWhen I got back to town hall the card was still blank. The mayor was pinning a little flag to the chart.\n\n“Give me the pin,” I said. “I’ll do it.”\n\n“Done.” He stepped aside.\n\nThe flag was beside that week’s point. On it he’d written the date of my first call.",
     "storyBodyZh": "北区连着下了几天雨。市政厅的白墙上，有一条往上爬的线。今天早上，它终于爬过了我站着能碰到的地方。\n\n市长把一张大卡片递给我。“伊玛妮，给大家写个数吧。”\n\n我没接笔。\n\n这条线画的是北区每周公布的污水监测结果。大约一千户人家的污水汇到了一起。图旁印着一行小字，“污水中某种病毒信号的相对水平”。我把前几周的图挨着铺开，看清每周覆盖的都是北区那片街道，缺了哪几天，再给雨特别大的日子做上记号。\n\n“这一头是往上走了。雨天我也标了，光看这张图，还说不准雨有多大影响。”我说。\n\n“所以有多少人生病？”\n\n“这条线记的不是人数。也拆不回一户一户。”我拿起笔在墙上指了一下。“这里头，哪一小截是我家的？”\n\n市长往前凑了凑，又往后退了两步。\n\n“那我这张卡没用了？”\n\n我想起街尾那家诊所。上次忙起来，接电话的姑娘连中午饭都没来得及吃。我给附近几家诊所打了电话，说起北区这几周的变化，请他们也留意各自那边的情况。\n\n一个星期后，街尾打来电话。来看病的人多了。他们听过电话，早几天便把接电话的班排好了。\n\n我回到市政厅，那张卡还白着。市长正往曲线上别一面小旗子。\n\n“别针给我吧。”我说，“我来。”\n\n“不用。”他往旁边一站。\n\n小旗子别在那一周的线旁。旗面上，是我第一次打电话的日期。",
@@ -30573,44 +33941,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "有人抱着一摞书走进来，哪张图还需要他低头？",
-      "diagramTitle": "两张图和五类选择",
+      "diagramTitle": "一条横过通道的线，有几层办法",
       "diagramSteps": [
-        "消除或替代",
-        "工程措施",
-        "管理措施和个人防护"
+        "消除",
+        "替代",
+        "工程控制",
+        "管理措施",
+        "个人防护"
       ],
       "diagramStepNotes": [
-        "能否取消这一处危险，或换成危害较小的选择？",
-        "能否通过空间或设施把人与危险隔开？",
-        "提醒、流程和培训靠人落实。个人防护用品由人穿戴。"
+        "能不能改掉让人必须跨过电线的布置？",
+        "如果仍需这套布置，有没有危险较小的替代方案？",
+        "设备或空间能否把通行的人和危险隔开？",
+        "提醒和绕行安排需要人看得见，也要有路可走。",
+        "适用的防护用品由个人穿戴，通道里的问题仍要处理。"
       ],
       "mapping": [
-        "消除或替代 → 能否取消这一处危险，或换成危害较小的选择？",
-        "管理措施和个人防护 → 提醒、流程和培训靠人落实。个人防护用品由人穿戴。"
+        "接触机会 → 抱书走到长桌前就会碰上横线",
+        "提醒的局限 → 想腾手低头看，图上的妈妈得有三只手",
+        "从源头改变 → 投影仪移到另一面墙边，路线不再交叉"
       ],
       "boundary": "这是纸面比较。实际场所要让使用者参与评估，核查改动后的新问题，必要时结合多种措施。",
       "reflection": "假如咖啡队排到了门口，两张图都还要检查什么？"
     },
     "module": {
       "intro": "Which drawing still needs the person carrying books to look down?",
-      "diagramTitle": "Two plans and five choices",
+      "diagramTitle": "Ways to deal with a cable across a walkway",
       "diagramSteps": [
-        "Elimination or substitution",
+        "Elimination",
+        "Substitution",
         "Engineering controls",
-        "Administrative controls and personal protection"
+        "Administrative controls",
+        "Personal protection"
       ],
       "diagramStepNotes": [
-        "Could the hazard be removed or replaced with a less hazardous alternative?",
-        "Could the space or equipment separate people from the hazard?",
-        "Signs, procedures and training rely on people acting. Personal protective equipment is worn."
+        "Can the layout remove the need to cross the cable?",
+        "If the layout has to stay, is a less hazardous alternative available?",
+        "Can equipment or the space separate people from the hazard?",
+        "A sign needs to be seen. A detour needs a usable route.",
+        "Suitable protective equipment is worn by individuals. The layout still matters."
       ],
       "mapping": [
-        "Elimination or substitution → Could the hazard be removed or replaced with a less hazardous alternative?",
-        "Administrative controls and personal protection → Signs, procedures and training rely on people acting. Personal protective equipment is worn."
+        "Exposure → The book collection route crosses the cable.",
+        "Limits of a warning → Looking down seems to require a third hand.",
+        "Change at source → Moving the projector to the other wall removes the crossing."
       ],
       "boundary": "This is a paper exercise. Actual changes need assessment with users, checks for new problems and sometimes several measures together.",
       "reflection": "If the coffee queue reached the door, what would you check on both plans?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L112-1",
+        "citation": "Hierarchy of Controls",
+        "url": "https://www.cdc.gov/niosh/hierarchy-of-controls/index.html",
+        "use": "控制层级如何比较源头改变和依靠个人落实的办法。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L112-1",
+        "citation": "Hierarchy of Controls",
+        "url": "https://www.cdc.gov/niosh/hierarchy-of-controls/index.html",
+        "use": "Comparing changes at the source with measures that depend on individual action."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Our school was holding a second-hand book sale. Mum offered to help on one condition. “Keep me off the coffee stand. I can barely carry my own cup without spilling it.”\n\nI drew her on the plan. Books under her left arm, cup in her right hand, walking from the door to the long table by the window where we’d collect the books.\n\n“What’s that?” She pointed at her feet.\n\n“The projector needs power. That’s where the cable runs.”\n\nIn my brightest orange I drew a sign beside the cable. Mind your step.\n\nMum laughed. “Can you look down there for me?”\n\nI quickly sketched a hand holding the books out to one side to give her a better view. As I finished the fifth finger something struck me as odd.\n\nMy brother leaned over and counted for me. “One, two, three.”\n\n“Fine. We’ll tell people carrying books to go round.”\n\n“Which way?”\n\nMy pencil set off from the door, went round a table and crashed into a row of chairs. Round the other end, straight into the coffee queue.\n\nEraser crumbs everywhere.\n\nMum pulled a second plan out of the scrap pile. “Did anybody say the projector had to go on this side?”\n\nI drew the little projector table against the opposite wall. From the door to the book table you wouldn’t have to step over a single cable.\n\nMy brother pointed to the first plan. “Keeping this?”\n\n“I am.” Mum took it. “First time in my life I’ve seen myself with three hands. Tomorrow before we open, let’s take some books and try that walk.”",
     "storyBodyZh": "学校要办旧书市集。我妈答应来帮忙。她只提了一个要求：“别把我排在卖咖啡那儿。我连端自己的杯子都怕洒。”\n\n我把她画在平面图上。左手抱书，右手端杯，从门口走到窗边那张收旧书的长桌。\n\n“这是什么？”她点点脚下。\n\n“放幻灯片的机器要用电。线从这儿过。”\n\n我用最亮的橙色在线旁画了一块牌子。小心脚下。\n\n妈妈笑了。“你倒替我往下看看。”\n\n我赶紧给她画了只手，从旁边托一下那摞书，好让她低头看看。刚描完第五根手指，才发现有哪儿不对。\n\n弟弟趴过来，掰着手指替我数。“一，二，三。”\n\n“那就写，抱书的人得绕道。”我说。\n\n“要绕去哪儿？”\n\n我拿笔从门口划出去，绕过桌子，撞在一排椅子上。再绕那头，正好挤进领咖啡的队伍。\n\n橡皮屑落了一桌子。\n\n妈妈从废纸堆里抽出第二张图。“那台放照片的机器，有人规定它非得在这边吗？”\n\n我把放投影仪的那张小桌画到了另一面墙边。门口到旧书桌之间，连一条线都不用跨。\n\n弟弟指着头一张图问：“这张还要吗？”\n\n“留着。”我妈伸手把它拿走了。“长这么大，头一回见自己有三只手。明天开门前，咱俩抱着书去走一趟。”",
@@ -30684,44 +34078,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "红圈里只有一个名字，图上为什么有五根红线？",
-      "diagramTitle": "那个夜班",
+      "diagramTitle": "把一个人的名字换成一张关系图",
       "diagramSteps": [
-        "工作环境",
-        "显示和核对",
-        "共同条件"
+        "回到当晚",
+        "分开看各层",
+        "找相互接上的缺口",
+        "看共同压力",
+        "逐项复核"
       ],
       "diagramStepNotes": [
-        "门边的灯和门都没有发挥原有作用。",
-        "现场和记录不一致，签名单也没能反映核对的实际情况。",
-        "奖金时间的压力影响了大家能留多少时间核对。"
+        "先把包装线旁发生的事按经过放回图里。",
+        "灯、门、状态记录和人工核对本来各管一件事。",
+        "现场和记录有出入，签名单又没能反映漏掉的核对。",
+        "奖金截止时间让几个人都舍不得停下那几分钟。",
+        "改过安排以后，每一处都要有人重新确认，才摘掉红线。"
       ],
       "mapping": [
-        "工作环境 → 门边的灯和门都没有发挥原有作用。",
-        "共同条件 → 奖金时间的压力影响了大家能留多少时间核对。"
+        "最初的归因 → 白板只圈出了受伤工友的名字",
+        "记录和事实的差距 → 签了名，底下几格却没核过",
+        "组织条件 → 第五根红线系在催人赶时间的奖金钟上"
       ],
       "boundary": "这是虚构的复盘。各层可能相互影响。每一处的实际作用和事故原因都要另据现场证据调查。",
       "reflection": "如果只让最后签字的人重签一次，哪些问题仍然没有答案？"
     },
     "module": {
       "intro": "One name in a circle. Why five strings?",
-      "diagramTitle": "That night shift",
+      "diagramTitle": "From a name on the board to a map of causes",
       "diagramSteps": [
-        "Workplace",
-        "Indications and checks",
-        "Shared conditions"
+        "Reconstruct the shift",
+        "Distinguish the layers",
+        "Connect the gaps",
+        "Examine shared pressure",
+        "Verify the changes"
       ],
       "diagramStepNotes": [
-        "The light and the gate both fell short of their intended roles.",
-        "The record and the scene disagreed. The signature didn’t reflect the checks actually completed.",
-        "The bonus deadline affected the time available for checking."
+        "Put the events on the packing line back in sequence.",
+        "The light, gate, status record and human checks each had a job.",
+        "The record disagreed with the scene and a signature concealed unfinished checks.",
+        "The bonus deadline made several people reluctant to spend those minutes.",
+        "Someone checks each item again before its thread comes down."
       ],
       "mapping": [
-        "Workplace → The light and the gate both fell short of their intended roles.",
-        "Shared conditions → The bonus deadline affected the time available for checking."
+        "Initial attribution → Only the injured worker’s name is circled.",
+        "Record versus action → The bottom boxes were signed before being checked.",
+        "Organisational influence → The fifth thread leads to the bonus clock."
       ],
       "boundary": "This review is fictional. Layers can influence one another. Determining the role of each condition and the cause of an incident requires evidence from the scene.",
       "reflection": "If the last person to sign simply signed again, which questions would remain open?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L113-1",
+        "citation": "Patient safety incident reporting and learning systems",
+        "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf",
+        "use": "如何从事件复盘中发现组织条件和改进机会。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L113-1",
+        "citation": "Patient safety incident reporting and learning systems",
+        "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf",
+        "use": "Learning from incident reviews and underlying organisational conditions."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "At two in the morning the packing line stopped. Our workmate went to get his hand seen to. The shift leader wrote his name on the whiteboard and circled it in red.\n\n“I was on with him,” I said. “Can I walk you through the night?”\n\nThe light beside the gate had been out for a while. The gate itself should have kept people back. That night it hadn’t. For each thing we mentioned the manager cut a length of red string and tied it to the matching place on the plan.\n\nNext day the gate was repaired. A colleague reviewing the records pointed at a line. “It says closed all the way through. How come?”\n\nThrough the window we could see the gate open. The display still read Closed.\n\nUp went the third string.\n\n“Yesterday’s checklist?”\n\nI went looking. My signature was there. I’d signed off the bottom few boxes with the ones above, before anyone had checked them.\n\nI cut the fourth string myself.\n\nI started to hand the scissors back and hesitated. “Have you asked why I was in such a rush to sign?”\n\nAbove the checklist was the clock that told us when we’d miss the bonus. Nobody wanted to lose those last few minutes. The manager had put up that clock himself.\n\nHe took the scissors from my hand and tied the fifth string.\n\nAfter that, a few minutes either way made no difference to our bonus. We had time set aside for checks. One by one the strings came down as each item was checked again. The day the new light passed its check, I put the last string in the drawer.\n\nOur workmate came back for his mug and looked up at the board.\n\n“Why’s my name still there?”\n\n“Look closer.”\n\nThe circle was gone. The board read “Joe, we washed your mug.” Underneath were the signatures of the entire night shift.",
     "storyBodyZh": "凌晨两点，包装线停了。受伤的工友去看手，领班在白板上写下他的名字，画了个红圈。\n\n“那天跟他一班的是我。”我说，“我能从头讲一遍吗？”\n\n门旁边的灯早就不亮了。该挡住人的门，那一晚也没能挡住。我们每说到一处，厂长就剪一截红线，系在图上相应的位置。\n\n第二天，门修好了。来复核的同事指着记录问：“这里一直写着关好，怎么回事？”\n\n我们隔着窗子看。门明明开着，屏上却还写着“已关”。\n\n第三根红线挂了上去。\n\n“昨天那张检查单呢？”\n\n我低头去翻。签名在，字还是我的。最底下几格，明明没等核过，我就跟着上头那几格一起签了。\n\n我给自己剪了第四根。\n\n剪刀递回去一半，我又缩了手。“您问过我为什么赶着签吗？”\n\n墙上那只报奖金截止时间的钟，就在检查单正上方。我们谁都不肯耽误最后那几分钟。那只钟也是厂长亲手挂的。\n\n他从我手里接过剪刀，自己挂上了第五根。\n\n后来，发不发奖金，不再看那几分钟，核对的人也有了专门的时间。图上的红线陆续摘掉了。每一处都有人重新核过。新灯也通过复核那天，我把最后一根收回抽屉。\n\n工友回来拿杯子，抬头看看白板。\n\n“这上面怎么还有我的名字？”\n\n“你仔细看。”\n\n红圈早擦了。白板上写着“老周，杯子洗好了”。下面是我们整个夜班的签名。",
@@ -30793,44 +34213,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "哪件事在变，哪条船一直没动？",
-      "diagramTitle": "登记簿上的三个早晨",
+      "diagramTitle": "一次破例怎样变成每天的做法",
       "diagramSteps": [
-        "一次例外",
-        "成了习惯",
-        "重新分开"
+        "第一次破例",
+        "把顺利当依据",
+        "奖励原来的结果",
+        "做法成了惯例",
+        "重新分开两件事"
       ],
       "diagramStepNotes": [
-        "说回来再补，那天没人再提。",
-        "准点获表扬，签字挪到了天刚亮。",
-        "把实际完成的记录和出发时间分开写。"
+        "为赶八点出发，约好回来补试。",
+        "往返没遇到麻烦，谁也没提漏掉的事。",
+        "第二次没再提补试，准点反而受到表扬。",
+        "到了秋天，天刚亮就能先签“已试”。",
+        "实际试过才签名，出发时间另记，迟到九分钟也照写。"
       ],
       "mapping": [
-        "一次例外 → 说回来再补，那天没人再提。",
-        "重新分开 → 把实际完成的记录和出发时间分开写。"
+        "过度推断 → 昨天顺利往返，却没有用过那条艇",
+        "习惯的证据 → 多次省略后，提前签字变得平常",
+        "新证据 → 新人的纸条留下了与旧记录不同的观察"
       ],
       "boundary": "一次例外不足以说明整个群体已经习惯。正式评估后修改规则也不同于未经核查就反复偏离。",
       "reflection": "要判断学校里临时改过一次的安排是不是成了惯例，你会找谁核对哪些日期？"
     },
     "module": {
       "intro": "What changed while one boat hung still?",
-      "diagramTitle": "Three mornings in a log",
+      "diagramTitle": "How an exception becomes routine",
       "diagramSteps": [
-        "An exception",
-        "A habit",
-        "Separate records"
+        "Make one exception",
+        "Take a smooth trip as evidence",
+        "Reward the outcome",
+        "Settle into a habit",
+        "Separate the records"
       ],
       "diagramStepNotes": [
-        "A promise to catch up goes unmentioned after the trip.",
-        "Punctuality wins praise and signatures move to dawn.",
-        "Record actual completion and departure as distinct events."
+        "To leave at eight, the crew promises a test on return.",
+        "The trip goes well and nobody mentions the missing test.",
+        "The promise to catch up disappears. Punctuality wins praise.",
+        "By autumn a signature can appear at dawn before the test.",
+        "Sign after the test and record departure separately, even nine minutes late."
       ],
       "mapping": [
-        "An exception → A promise to catch up goes unmentioned after the trip.",
-        "Separate records → Record actual completion and departure as distinct events."
+        "Unsupported inference → Yesterday’s trip never called for the boat.",
+        "Evidence of a pattern → Repeated omissions make early signing ordinary.",
+        "New evidence → The newcomer’s note challenges the old record."
       ],
       "boundary": "A single exception doesn’t establish a group habit. Formally reviewing and changing a rule differs from repeated departures without review.",
       "reflection": "To find out whether a temporary change at school became routine, which dates would you check and with whom?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L114-1",
+        "citation": "The Challenger Launch Decision",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html",
+        "use": "组织压力之下，一次次例外如何逐渐成了惯例。"
+      },
+      {
+        "id": "batch-016-L115-1",
+        "citation": "The normalization of deviance in healthcare delivery",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33624985/",
+        "use": "没有立即出现损害时，偏离惯例的做法怎样逐渐被接受。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L114-1",
+        "citation": "The Challenger Launch Decision",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html",
+        "use": "How organisational pressure can turn exceptions into routine practice."
+      },
+      {
+        "id": "batch-016-L115-1",
+        "citation": "The normalization of deviance in healthcare delivery",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33624985/",
+        "use": "Acceptance of deviations when adverse results are not immediately apparent."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The first time we skipped those ten minutes it was to leave at eight on the dot.\n\nThe quay was packed with people on their way to the early shift. By the time the lifeboat test was due we had one minute left. “Go now,” I said. “We’ll do it when we get back.”\n\nThe sea was glass. We made it across the strait without a hitch and home again. Nobody mentioned the ten minutes.\n\nThe second time I left off the bit about doing it later.\n\nThe office sent a thank-you letter for our punctual mornings. I pinned it above the log. By autumn we were signing the Tested box at dawn. The lifeboat hung above the deck, bright with paint and perfectly still.\n\nOne day a new deckhand brought me a note. A latch would barely move.\n\nI folded the note and tucked it into the logbook. “There and back yesterday, no trouble.”\n\n“Did we use it yesterday?” He looked up at the boat. I was busy filling in today’s departure time and let his question go.\n\nOn a rainy day after we’d docked, the test finally went ahead. The latch stuck.\n\nThe deckhand held out his hand. I found the note in my log and passed it to him. He smoothed it out on the windowsill, a little at a time.\n\nThe next trip had to wait.\n\nOne morning later on, the crew had the test back on the timetable. I watched the empty boat come back and checked the record before I signed the Tested box.\n\nAs we pulled away the office rang. “What time today?”\n\n“Nine past eight.”\n\n“Late?”\n\nI entered our departure time in my neatest hand. Then I finally took down the thank-you letter.",
     "storyBodyZh": "头一回省掉那十分钟，是为了赶八点整。\n\n码头上挤满了赶早班的人。轮到试那条救生艇，离八点只剩一分钟。我说：“今天先走，回来补。”\n\n海面像铺了层玻璃。我们顺顺当当开到对岸，又顺顺当当回了家。那十分钟，谁也没提。\n\n第二回我连“回来补”都没说。\n\n办公室送来一封感谢信，夸早班准点。我把它贴在登记簿上方。到了秋天，天刚亮，旁边那格“已试”就能签好名字。甲板上头，救生艇漆得锃亮，一动没动。\n\n有一天，新来的小伙子递给我一张纸条，说有个扣子几乎动不了。\n\n我把纸折了折，夹进登记簿。“昨天来回都好好的。”\n\n“昨天用着它了吗？”他抬头看那条艇。我忙着填今天的出发时间，没搭腔。\n\n下雨那天，靠了岸，船上总算安排了一次试验。那只扣子果然卡住了。\n\n小伙子走到我跟前，摊开手。我从登记簿里翻出纸条，交给他。他在窗台上一点一点把纸抹平。\n\n下一班没走。\n\n后来一个早上，船员把试验重新排进了班表。我等着看空艇回来，核过记录，才在“已试”那一格签了字。\n\n船一离岸，办公室就打来了电话：“今天几点？”\n\n“八点零九。”\n\n“晚了？”\n\n我把开船时间一笔一画填进格子。头顶那封感谢信，终于让我给摘下来了。",
@@ -30904,44 +34362,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "第一封信让她停下来，第二封又帮了什么忙？",
-      "diagramTitle": "桥上的两封信",
+      "diagramTitle": "两封信各改变了哪一个打算",
       "diagramSteps": [
-        "想往前走",
-        "放下缰绳",
-        "肯退回去"
+        "问原来的打算",
+        "听见后果",
+        "重新算得失",
+        "确认另一条路",
+        "看承诺是否可信"
       ],
       "diagramStepNotes": [
-        "怕让出桥心就丢掉去年的摊位。",
-        "两镇都要收市，往前赶也卖不成桃子。",
-        "两枚印和对岸的回应，让她更相信明天还能来。"
+        "婶婶怕一退就让出摊位，原本想把桃车赶过去。",
+        "第一封信说硬挤会让两镇的集市都关门。",
+        "就算赶过桥也卖不成桃子，婶婶放下缰绳。",
+        "第二封信说退回去，明天仍能回来摆摊。",
+        "两枚印和对岸的回应让她愿意掉转车头。"
       ],
       "mapping": [
-        "想往前走 → 怕让出桥心就丢掉去年的摊位。",
-        "肯退回去 → 两枚印和对岸的回应，让她更相信明天还能来。"
+        "原先的动机 → 想保住去年的摊位",
+        "放弃前进 → 听完第一封信，手里的缰绳松了",
+        "愿意退回 → 第二封信解决了明天还能不能卖桃子的问题"
       ],
       "boundary": "只看到车停着，不能直接断定是什么原因。她原先怎么打算、听信后说了什么，提供了更多线索。",
       "reflection": "如果两岸的车早已打算回家，能说第一封信让它们改变了主意吗？"
     },
     "module": {
       "intro": "If the first letter stopped her, what did the second do?",
-      "diagramTitle": "Two letters on a bridge",
+      "diagramTitle": "What decision did each letter change?",
       "diagramSteps": [
-        "Ready to move",
-        "Lower the reins",
-        "Turn back"
+        "Ask what she intended",
+        "Hear the consequence",
+        "Reconsider the benefit",
+        "Check the alternative",
+        "Assess the promise"
       ],
       "diagramStepNotes": [
-        "She fears that giving way will cost her last year’s stall.",
-        "If both markets close, pressing on won’t sell her peaches.",
-        "Two seals and a response from the other bank lend credibility to tomorrow’s promise."
+        "Auntie wanted to cross because she feared losing her stall.",
+        "The first letter says pushing on will close both markets.",
+        "Crossing would bring no peach sales. She lowers the reins.",
+        "The other letter promises a stall tomorrow if she goes back.",
+        "Two seals and a reply from across the bridge convince her to turn round."
       ],
       "mapping": [
-        "Ready to move → She fears that giving way will cost her last year’s stall.",
-        "Turn back → Two seals and a response from the other bank lend credibility to tomorrow’s promise."
+        "Original motive → She wants last year’s stall.",
+        "Giving up a move → The first letter makes her loosen the reins.",
+        "Accepting an alternative → The second settles whether she can sell tomorrow."
       ],
       "boundary": "A stationary cart alone cannot reveal why it stopped. Her earlier intention and what she said afterwards offer more evidence.",
       "reflection": "If the wagons already planned to go home, could we credit the first letter with changing their minds?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L116-1",
+        "citation": "Deterrence",
+        "url": "https://www.act.nato.int/activities/deterrence/",
+        "use": "预期后果和承诺的可信度如何影响选择。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L116-1",
+        "citation": "Deterrence",
+        "url": "https://www.act.nato.int/activities/deterrence/",
+        "use": "The role of anticipated consequences and credibility in decisions."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The wagons had blocked the bridge.\n\nThe first cart from each bank had stopped in the middle. Last year the towns had divided up the stalls on the bridge. Now each side feared that if it gave way the other would claim the whole middle row.\n\nI squeezed through. A peach twig caught my trousers. The woman with the peaches knew me.\n\n“Good timing! Unless you’ve got something to tell me I’m driving straight through.”\n\nI untied the blue ribbon and drew out the first letter. Both councils had agreed. If either side pushed through, both would close the fair for the day.\n\nShe lowered the reins she’d just lifted.\n\n“A wasted trip and I lose my peaches too?”\n\n“Who said anything about taking your peaches?”\n\n“If I turn back now and the best stalls are gone by tomorrow, shall I sell the lot from your house?”\n\nThat’s when I remembered the other letter.\n\nShe ran a finger over each of the two red seals. Turn the wagons back today and the market opens tomorrow. Everyone keeps their stall.\n\nShe handed it back. “Quick, show him too.”\n\nThe man opposite read it, held it high and nodded to us.\n\nShe led the line back to her bank. I ran back to mine and asked our drivers to clear the bridge too.\n\nNext morning the market bell rang early. Her old wooden nameplate peeped out from under a basket. With one hand ringing the bell she held out a peach to me with the other.\n\n“Still want to sell them from my house?”\n\n“Eat it right here. This spot’s mine today. Mind the juice.”",
     "storyBodyZh": "赶集的车把桥堵死了。\n\n两边的第一辆车都停在桥心。集市摆在桥面上，摊位去年就分好了。可谁也怕一让，最当中的那排好摊位就全归了对岸。\n\n我挤到车头，裤脚让筐里露出来的桃枝勾住了。桃子摊的婶婶认得我。\n\n“来得好！没别的说法，我可就赶着车过去了。”\n\n我解开蓝带，抽出第一封信。两镇议会一起定的。哪一边硬挤过去，今天两头都收市。\n\n婶婶听完，刚刚抬起来的缰绳又搁下了。\n\n“白跑一天，还得赔上这车桃子？”\n\n“谁说要收您的桃子？”\n\n“那我倒回去，明早再来，好地方都让别人占了，这一车我搁你家卖？”\n\n我这才想起手里还有一封。\n\n婶婶把信拿过去，挨个摸了摸底下两枚红印。这一封说，今天各自退回去，明天照旧开市。谁家的摊位，还是谁家的。\n\n她把信递给我。“快，也给对面那个看看。”\n\n那人看完，把信举得高高的，冲我们点点头。\n\n婶婶带着后面的车退回她那一岸。我跑回自己那头，也请大伙儿把桥让了出来。\n\n第二天，集市那口钟响得比平时早。桃筐下面，露出半块写着她姓氏的旧木牌。婶婶一手扯着钟绳，一手把个桃子递给我。\n\n“还上我家卖去？”我问。\n\n“就这儿吃。今天这块儿归我。小心，汁儿多。”",
@@ -31011,44 +34495,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "为什么铅笔还不能收起来？",
-      "diagramTitle": "先看广场，再走回桥头",
+      "diagramTitle": "空椅子怎样带来下一轮观察",
       "diagramSteps": [
-        "看到空位",
-        "看见另一岸",
-        "跟着观众走"
+        "观察",
+        "判断",
+        "决策",
+        "行动",
+        "重新观察"
       ],
       "diagramStepNotes": [
-        "猜大家不爱听了，把开场往后挪。",
-        "观众在等，桥却封了。标出绕路的方向。",
-        "箭头指错位置，转向平路，再看能否通行。"
+        "广场上椅子空着，桥那头却有人在等。",
+        "听众可能想来，只是原来的路走不通。",
+        "给绕行的人指一条能到广场的路。",
+        "把指路牌立到人们需要选路的地方。",
+        "从轮椅使用者的位置看见台阶，转向平路后还要试试撑伞能否看清。"
       ],
       "mapping": [
-        "看到空位 → 猜大家不爱听了，把开场往后挪。",
-        "跟着观众走 → 箭头指错位置，转向平路，再看能否通行。"
+        "最初的解释 → 以为大家不爱听了，只把开场推迟",
+        "改变判断的消息 → 桥封了，观众仍在桥边",
+        "行动后的新问题 → 箭头指的路有一道坎"
       ],
       "boundary": "一次结果只能提供新的线索。人来了和每个人都能顺利到达，还隔着一些要查的事。",
       "reflection": "假如桥头的牌子也转好了，还有人没找到广场，你会先去哪里看？"
     },
     "module": {
       "intro": "Why keep the pencil out?",
-      "diagramTitle": "From the square to the bridge and back",
+      "diagramTitle": "How empty seats start another round of observation",
       "diagramSteps": [
-        "Empty chairs",
-        "Another bank",
-        "Walk with a visitor"
+        "Observe",
+        "Orient",
+        "Decide",
+        "Act",
+        "Observe again"
       ],
       "diagramStepNotes": [
-        "Guess tastes have changed. Delay the concert.",
-        "People are waiting at a closed bridge. Mark the detour.",
-        "An arrow points to a step. Turn it towards the level path and watch again."
+        "The seats are empty but people are waiting at the bridge.",
+        "The audience may want to come and be unable to use the usual route.",
+        "Give people a way to find the detour to the square.",
+        "Place a sign where people need to choose a route.",
+        "A step matters from a wheelchair. After turning the arrow, check the view under an umbrella too."
       ],
       "mapping": [
-        "Empty chairs → Guess tastes have changed. Delay the concert.",
-        "Walk with a visitor → An arrow points to a step. Turn it towards the level path and watch again."
+        "Initial interpretation → Suspecting lost interest, organisers delay the start.",
+        "New information → The bridge is closed with an audience waiting.",
+        "Fresh problem → The first arrow leads to a step."
       ],
       "boundary": "Each outcome supplies further evidence. Some people arriving doesn’t establish that everyone can get through.",
       "reflection": "If people still miss the square after the sign is turned, where would you look first?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L117-1",
+        "citation": "Skill Development Using the OODA Loop",
+        "url": "https://www.airuniversity.af.edu/AFCLC/News/Article-Display/Article/1777083/cultural-ksas-skill-development-using-the-ooda-loop/",
+        "use": "观察、判断、决策、行动之间的循环关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L117-1",
+        "citation": "Skill Development Using the OODA Loop",
+        "url": "https://www.airuniversity.af.edu/AFCLC/News/Article-Display/Article/1777083/cultural-ksas-skill-development-using-the-ooda-loop/",
+        "use": "How observation, orientation, decision and action form a cycle."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "I booked the town band’s concerts. Last June we couldn’t have squeezed another folding chair into the square. This June at three o’clock there were twenty-six people in the band and three in the audience. One asleep, two looking for the toilets.\n\n“Gone off brass, I suppose.” After a word with the conductor I scratched out three on the programme and wrote four. An extra hour might bring in a few more people.\n\nMy sister ran in out of the rain, umbrella still up.\n\n“Why are you fiddling with the programme? The other end of the bridge is packed!”\n\nWater had come over the footbridge. It had closed that morning. Visitors stood under umbrellas across the river looking at our empty chairs.\n\nWe put signs at both ends of the road bridge and drew arrows along the way to the square. People began arriving in twos and threes.\n\nBack at the square I’d barely started taking my coat off when a woman in a wheelchair stopped short at the kerb, looking at my arrow.\n\n“Did you draw that?”\n\nI nodded.\n\n“Come with me.”\n\nI walked back with her. From beside the sign my fat arrow pointed straight at a high step. The level crossing point was further to the right.\n\nShe held the board while I turned the arrow. I watched her roll round on the level path and straight into the front row.\n\nAt four the first trumpet sounded.\n\nMy sister patted the seat beside her. I took my pencil out of my pocket and stayed on my feet.\n\n“Lend me your umbrella. I want to see if I can spot the sign at the bridge from under it.”",
     "storyBodyZh": "我负责给镇上的铜管乐队排演出。去年六月，广场上连张折叠椅都挤不进去。今年到了三点，乐队有二十六个人，台下有三个。一个在打瞌睡，两个在找厕所。\n\n“大家不爱听了吧。”我跟指挥商量了一下，在节目表上把三点划掉，改成四点。晚一小时，总能多等几个人。\n\n我妹妹从雨里跑来，连伞都没收。\n\n“你怎么还有心思在这儿改表？桥那头站满了人！”\n\n河水漫上了木桥。早上桥一封，外地来的观众都堵在那边，举着伞，隔着河看我们这边的空椅子。\n\n我和妹妹到公路桥两头立了路牌，沿路画上通往广场的箭头。没多久，观众三三两两地来了。\n\n走回广场，我刚想把大衣脱下来，一位坐轮椅的女士停在路沿前，正朝我的箭头看。\n\n“是你画的？”\n\n我点点头。\n\n“那你跟我来。”\n\n我跟着她往回走。站在路牌前往前看，那个粗箭头，正正好好指向一截高台阶。平缓的过街处还要往右去一段。\n\n她替我扶着纸板，我把箭头转过去。我看着她沿平路绕过来，顺顺当当地到了第一排。\n\n四点，头一把小号响了。\n\n妹妹坐在我借来的椅子上，拍拍身边的空位。我从口袋里掏出铅笔，没坐下。\n\n“伞借我。我去桥头看看，打着伞能不能看见那块牌子。”",
@@ -31122,44 +34632,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "为什么同一枚小印，盖在一张纸上不行，盖在另一张却正合适？",
-      "diagramTitle": "镇里的两枚印",
+      "diagramTitle": "两枚印章分别能决定什么",
       "diagramSteps": [
-        "洪水退后",
-        "议会听取意见",
-        "小印落下"
+        "先查授权",
+        "把情况讲清",
+        "由议会决定",
+        "在授权内安排",
+        "回报进度"
       ],
       "diagramStepNotes": [
-        "将军能按镇规暂时关闭受灾的仓库，没有自行征税的权力。",
-        "确定公共任务和经费，还请主管回报受损情况。",
-        "将军签出勤名单，按决定做事，次日回报。"
+        "镇规允许暂时关闭受灾仓库，征税另有权限。",
+        "将军报告判断和顾虑，议会请仓库主管说明受损情况。",
+        "议会确定公共任务和经费，留下能核对的决定。",
+        "将军按议会决定安排人员，签出勤名单。",
+        "次日还要报告做了什么，让议会能够继续监督。"
       ],
       "mapping": [
-        "洪水退后 → 将军能按镇规暂时关闭受灾的仓库，没有自行征税的权力。",
-        "小印落下 → 将军签出勤名单，按决定做事，次日回报。"
+        "权限边界 → 能暂时关仓，不能自行加税",
+        "公共决策 → 清理码头的任务和经费由议会定",
+        "执行责任 → 小一圈的印盖在人员名单上"
       ],
       "boundary": "这是虚构城镇的职责安排。现实中谁有哪项权限、怎样监督，要看当地制度和法律。",
       "reflection": "如果清理所需的钱超出批准的数目，谁能提出变动，谁该决定？"
     },
     "module": {
       "intro": "Why does the small stamp belong on one sheet but not the other?",
-      "diagramTitle": "Two seals in a town",
+      "diagramTitle": "What can each stamp authorise?",
       "diagramSteps": [
-        "After the flood",
-        "Council meeting",
-        "Small stamp"
+        "Check the authority",
+        "Report the facts",
+        "Make a public decision",
+        "Work within the mandate",
+        "Report back"
       ],
       "diagramStepNotes": [
-        "The general may temporarily close a damaged storehouse under local rules but has no authority to impose a tax.",
-        "The council sets a task and budget and asks the storekeeper for a damage report.",
-        "The general signs the roster, carries out the decision and must report back."
+        "Local rules allow temporary closure of a damaged storehouse. Taxation is a separate power.",
+        "The general offers a judgement and concerns. The council seeks the storekeeper’s damage report.",
+        "The council sets the task and budget in a recorded decision.",
+        "The general assigns people and signs the roster.",
+        "A progress report the next day allows council oversight to continue."
       ],
       "mapping": [
-        "After the flood → The general may temporarily close a damaged storehouse under local rules but has no authority to impose a tax.",
-        "Small stamp → The general signs the roster, carries out the decision and must report back."
+        "Limit of authority → Closing a storehouse does not confer power to tax.",
+        "Public decision → The council approves work on the quay and its funding.",
+        "Execution → The smaller stamp goes on the roster."
       ],
       "boundary": "This town is fictional. Actual powers and oversight depend on the applicable laws and institutions.",
       "reflection": "If the work costs more than the authorised amount, who could request a change and who should decide?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L118-1",
+        "citation": "Code of Conduct on Politico-Military Aspects of Security",
+        "url": "https://www.osce.org/node/660127",
+        "use": "民主制度下的文职领导、法律权限和监督。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L118-1",
+        "citation": "Code of Conduct on Politico-Military Aspects of Security",
+        "url": "https://www.osce.org/node/660127",
+        "use": "Civilian oversight and legal authority in democratic institutions."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The clerk turned over the order I’d signed and slid it back across the desk. “General, where’s your stamp?”\n\nI took a brass stamp out of my coat pocket.\n\n“That’s the small one,” she said.\n\n“I know. The big one is right by your hand.”\n\nSnap. She closed the case.\n\nThe river had just fallen. Mud covered the docks. Several sacks of grain in the storehouse were soaked. Town rules let me close a damaged storehouse temporarily. I’d done that. Then, before the council even met, I’d signed a temporary tax order to pay for clearing the docks in a hurry.\n\nI thought I’d saved half a day. By the time I came for the town seal, wet grain was still shut inside and I hadn’t raised a penny.\n\n“When did the town council give you the power to tax us?” she asked.\n\nI took back the order. It had no effect.\n\nThat afternoon I brought a map to the council chamber. Where the river had risen, where the grain carts were stuck, what I feared would happen next. I spoke for a long time. The chair heard me out before passing the map along.\n\nThe council decided to reopen the docks first. The chair signed a decision setting out the task and how much public money we could spend. No new tax.\n\nI still had a question. Even with the docks clear, what about the wet grain? The clerk recorded my concern. The council asked the storekeeper to report on the damage that day. I was due back in the morning to report on the docks.\n\nI laid my list beside the decision. Everyone coming down to the docks with me, one name per line.\n\n“May I borrow your desk?”\n\nI took out my little stamp and pressed it onto the crew roster. The clerk put the town seal back in its case.\n\nSnap.\n\nThis time I was already at the door with my crew.",
     "storyBodyZh": "书记员把我签的命令翻了个面，推回桌子这边。“将军，您的印呢？”\n\n我从大衣口袋里掏出一枚铜印。\n\n“这枚小。”她说。\n\n“我知道。大的就在您手边。”\n\n她啪的一声扣上了盒盖。\n\n河水刚退。码头上全是淤泥，粮仓里有几袋米已经湿透。按镇里的规定，我能暂时关闭受灾的仓库。我下令先关了仓门。没等议会开会，又签了一道临时征税的命令，打算用这笔钱请人赶快清理码头。\n\n我以为自己抢回了半天。可等我拿着那张纸去盖镇印，湿粮还闷在仓里，钱也一分收不上来。\n\n“镇议会什么时候同意您收税了？”她问。\n\n我把那张没能生效的税令收了回去。\n\n午后我带着一张图去了议事厅。水涨到哪儿，粮车堵在哪儿，照这样下去我最怕发生什么。我说了很久，主席听到最后，才把图转给旁边的人。\n\n议会决定先让码头恢复通行。主席在纸上签了字，写明了任务和能动用的公款数目。没有那笔新税。\n\n我还有顾虑。码头清出来，仓里的湿粮怎么办？书记员把这句话也记了下来。议会另请粮仓主管当天回报受损情况，约好明早听我报告码头的进展。\n\n我接过那份决定，把自己的名单铺在旁边。谁跟我到码头去，一人一行。\n\n“借您桌子用一下。”\n\n我掏出那枚小印，端端正正盖在出勤名单下头。书记员把大印收回盒子。\n\n啪。\n\n这一回，我已经带着人走到门口了。",
@@ -31231,44 +34767,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "一张看着不错的报表，为什么还要再夹一张？",
-      "diagramTitle": "窗边的雨",
+      "diagramTitle": "换一排车架，怎样判断有没有用",
       "diagramSteps": [
-        "问使用者",
-        "看看过道",
-        "保留两站记录"
+        "明确要改善的事",
+        "先做小范围试用",
+        "看使用中的变化",
+        "处理新的不便",
+        "扩大比较范围"
       ],
       "diagramStepNotes": [
-        "听听平时把车停在哪里，试用报亭旁的场地。",
-        "停满车再看，三轮车过不去。于是留出更宽的通道。",
-        "一边报失少，一边多，接着比较相近时段和停车量。"
+        "从车主的报失经历开始，问清平时怎样使用停车处。",
+        "根据骑车人的意见，在报亭旁试摆车架。",
+        "本站报失少了，停满时三轮车却过不去。",
+        "少摆几个车架，留出更宽的通道。",
+        "把两站的报失数、停车量和相近时段放在一起看。"
       ],
       "mapping": [
-        "问使用者 → 听听平时把车停在哪里，试用报亭旁的场地。",
-        "保留两站记录 → 一边报失少，一边多，接着比较相近时段和停车量。"
+        "使用者经验 → 骑车的人一起指出报亭旁的位置",
+        "意外影响 → 大伯骑着三轮车倒退出来",
+        "待验证的解释 → 隔壁站报失多了，原因还不清楚"
       ],
       "boundary": "报失未必都是盗窃，也未必涵盖所有事件。两站的变化不能单独证明改动有效或问题转移。",
       "reflection": "第二个月恰好一站客流下降，你还会补看哪些记录？"
     },
     "module": {
       "intro": "Why keep a second sheet beside the encouraging one?",
-      "diagramTitle": "Rain by the kiosk",
+      "diagramTitle": "How could the station judge a new rack location?",
       "diagramSteps": [
-        "Ask riders",
-        "Check the aisle",
-        "Keep both stations"
+        "Define the aim",
+        "Try a small change",
+        "Observe use",
+        "Address the new problem",
+        "Widen the comparison"
       ],
       "diagramStepNotes": [
-        "Learn where people park and try the space by the kiosk.",
-        "With racks full a tricycle cannot pass. More room is needed.",
-        "Reports fall at one and rise at the other. Compare similar periods and numbers of parked bikes."
+        "Start with a report of a missing bike and ask how people use the parking area.",
+        "Riders suggest a spot by the kiosk. The station tries a row of racks there.",
+        "Reports fall here, but a full rack blocks a tricycle.",
+        "Remove a few racks to make more room for passing.",
+        "Look at reports and parking volumes at both stations over similar periods."
       ],
       "mapping": [
-        "Ask riders → Learn where people park and try the space by the kiosk.",
-        "Keep both stations → Reports fall at one and rise at the other. Compare similar periods and numbers of parked bikes."
+        "User experience → Several riders suggest the same location.",
+        "Unexpected effect → A tricycle has to reverse out.",
+        "Open explanation → Reports rose next door for reasons still unknown."
       ],
       "boundary": "Reports of missing bikes may include losses other than theft and omit some incidents. These changes alone cannot prove success or displacement.",
       "reflection": "If one station also had fewer visitors that month, what other records would you want?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L119-1",
+        "citation": "Situational Crime Prevention",
+        "url": "https://popcenter.asu.edu/sites/g/files/litvpz3631/files/about/indexd977.html?p=situational",
+        "use": "场所条件、行为机会和不同地点之间的变化。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L119-1",
+        "citation": "Situational Crime Prevention",
+        "url": "https://popcenter.asu.edu/sites/g/files/litvpz3631/files/about/indexd977.html?p=situational",
+        "use": "Settings, opportunities and changes across locations."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The last train had left and she was still standing in the hall.\n\n“I know I parked it here.” Another turn of the helmet strap round her finger.\n\nAfter we filed the report I went back to the office and took down the station plan. My signature was in the bottom corner. I’d chosen the site for last year’s new racks.\n\nNext morning I took a stool to the entrance and asked riders where they usually left their bikes.\n\nBy the kiosk, several said, pointing to its big window. The woman inside leaned out. “People come past here day and night.”\n\nWe tried a row of racks there. On a rainy evening I sat in the kiosk and watched water running off the saddles.\n\nThe next month we got fewer reports of missing bikes. I took the figures to the station manager. I wanted another stretch of space by the window.\n\n“Come and have a look first.”\n\nA man on a tricycle was backing up. With every rack full the back wheels stuck out into the aisle. He couldn’t get past.\n\nWe took out a few racks to make a wider path.\n\nI went back to the drawing. The manager handed me another sheet. Over the same month reports of missing bikes had gone up at the next stop.\n\n“Have we just moved the problem?”\n\n“Too early to tell. Keep both stations on the sheet. Keep counting.”\n\nThe woman with the helmet strap called. Her bike was still missing. She’d be taking the bus for a while.\n\nThat night I left my old bike by the window and took the last train home.\n\nAt dawn it was still there. So was last night’s rain on the seat.",
     "storyBodyZh": "末班车走了，她还站在大厅里。\n\n“我记得就停在这儿。”她把头盔的带子往手指上绕了一圈，又绕一圈。\n\n陪她登记完丢车的事，我回办公室摘下那张车站平面图。右下角签着我的名字。去年添的那排车架，位置就是我挑的。\n\n第二天，我搬了把凳子去车站门口，逢骑车来的就问，平时把车搁哪儿。\n\n报亭旁边，几个人都指了指那面大玻璃窗。报亭阿姨也探出头来。“这儿白天晚上都有人经过。”\n\n我们在那儿试摆了一排车架。下雨的晚上，我坐在报亭里，能看见一条条雨水顺着车座往下淌。\n\n第二个月，站里收到的失车报告少了。我拿着报表去找站长，想把窗边再空出来一截。\n\n“你先出来看看。”\n\n一个骑三轮车的大伯正倒着往外退。自行车一停满，后轮就伸到过道里，他过不去。\n\n新车架少摆了几个，把过道让宽了一截。\n\n我回去改图。站长又递来一张表。同一个月，隔壁站的报失倒多了。\n\n“咱们把麻烦挪过去了？”\n\n“还不知道。两边都留着，接着数。”\n\n头一晚绕着头盔带子的姑娘打来电话。车还没找到，她说她先搭一阵公交。\n\n那晚我把自己的旧车停在窗边，坐末班车回家。\n\n第二天清早，它还在。车座上也还有昨晚那场雨。",
@@ -31342,44 +34904,70 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "桌子空着，勾倒是一个不少。",
-      "diagramTitle": "顺着样船走",
+      "diagramTitle": "三道勾，为什么还差最后一段路",
       "diagramSteps": [
-        "盒子",
-        "托盘",
-        "交接"
+        "分清要保住什么",
+        "照顾装箱",
+        "照顾搬运",
+        "找出交接空白",
+        "带着新记录重走"
       ],
       "diagramStepNotes": [
-        "给帆留够高度。",
-        "有边，转弯时盒子没滑。",
-        "到楼上和展桌接到分开记，接收的人核对名字。"
+        "纸船既要完好，也要送到指定展桌。",
+        "盒子高度够，盖子才不会碰到船帆。",
+        "托盘有边，转弯时盒子没有滑走。",
+        "门口算进了二楼，展桌却还没人接到。",
+        "把两次接收分开记，交到展桌再核对名字。"
       ],
       "mapping": [
-        "盒子 → 给帆留够高度。",
-        "交接 → 到楼上和展桌接到分开记，接收的人核对名字。"
+        "内容不同的确认 → 装好和送到各有一个勾",
+        "重复用错地方 → 多套一只盒子也不会把船送到展柜",
+        "完整交付 → 接展人拿到托盘，核过展签才补上最后一勾"
       ],
       "boundary": "样船只走过这条路线。换场地或换展品还得再试，尤其要看几层措施在哪里互相依赖。",
       "reflection": "假如换成两件外形一样的展品，怎样知道每一件到了该去的展桌？"
     },
     "module": {
       "intro": "An empty table. Every box ticked.",
-      "diagramTitle": "Follow the trial boat",
+      "diagramTitle": "Three ticks and one journey still unfinished",
       "diagramSteps": [
-        "Box",
-        "Tray",
-        "Handover"
+        "Define the goal",
+        "Protect the packing",
+        "Support the journey",
+        "Find the handover gap",
+        "Repeat the trip"
       ],
       "diagramStepNotes": [
-        "Space above the sail.",
-        "The rim keeps the box in place on the turn.",
-        "Arrival upstairs and receipt at the display table are recorded separately. The recipient checks the name."
+        "The paper boat must arrive intact at the right display table.",
+        "A tall enough box leaves space above the sail.",
+        "A rim keeps the box on its tray through the turn.",
+        "Upstairs at the door counts as arrival to one person. The display table is still empty.",
+        "Record both arrivals separately and check the name at the table."
       ],
       "mapping": [
-        "Box → Space above the sail.",
-        "Handover → Arrival upstairs and receipt at the display table are recorded separately. The recipient checks the name."
+        "Different assurances → Packing and delivery each have their own tick.",
+        "Misplaced effort → Another box cannot carry the boat to its stand.",
+        "Complete handover → The recipient checks the label before the final tick."
       ],
-      "boundary": "The trial covered one journey. Other venues and objects need their own checks, especially where measures depend on one another.",
+      "boundary": "The test boat travelled the same route twice. Other venues and objects need their own checks, especially where measures depend on one another.",
       "reflection": "With two similar exhibits, what would tell you each reached the right table?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L120-1",
+        "citation": "Security Convergence: Achieving Integrated Security",
+        "url": "https://www.cisa.gov/sites/default/files/publications/Security%2520Convergence%2520-%2520Achieving%2520Integrated%2520Security%25202022%2520Edition.final_.pdf",
+        "use": "多项措施怎样配合，尤其是流程与人员衔接的地方。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L120-1",
+        "citation": "Security Convergence: Achieving Integrated Security",
+        "url": "https://www.cisa.gov/sites/default/files/publications/Security%2520Convergence%2520-%2520Achieving%2520Integrated%2520Security%25202022%2520Edition.final_.pdf",
+        "use": "Coordinating different measures across roles and processes."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "Grandma’s paper boat was going into a display case. First we folded a trial boat from scrap paper to see what would need extra care on the trip upstairs.\n\nI was taking delivery at the exhibition table. Unpacking at three. Five past and there wasn’t a corner of paper in sight.\n\n“Packed it.” Kim showed me her tick. She’d measured the bow and found a box with a lid that cleared the sail.\n\n“Delivered it.” Ben had a tick too. He’d used a tray with a rim. The box hadn’t slid an inch going round the corner.\n\n“Received it.” Stan had the biggest tick of all.\n\n“Where’s the boat?”\n\nThree heads turned towards the door.\n\nI ran out. Boat in box. Box on tray. Tray on the long table beside the upstairs entrance. Sail standing proud.\n\n“Another box round the outside?” Kim offered.\n\nI started back towards the case with the box. Halfway there I stopped. “Stan, where did you put your tick?”\n\n“At the door. When something comes through the door I tick it off.”\n\nI’d been waiting beside the case for somebody to hand it to me.\n\nOn the form we split Received into two boxes. Upstairs entrance and Exhibition table. We ran the trial boat through again. Stan brought it all the way to me before I ticked the second box.\n\nAt four Grandma came upstairs behind her boat.\n\n“I’m only ticking half!” Stan called from the door, pen in the air.\n\nHe brought me the tray. I checked the name on the exhibit label and ticked the other half.\n\nI gave Grandma the little boat that had made the trip twice. She said she’d never seen such a welcoming committee for one little boat.",
     "storyBodyZh": "奶奶折的那只纸船要进展柜。为这事，我们先拿一张废纸折了只样船，打算从楼下送到二楼，看看哪儿得格外当心。\n\n我在二楼展桌前接货。约好三点开箱。三点零五，桌上连个纸角都没有。\n\n“我装了。”小琴把表上的勾指给我看。她量着船头找的盒子，盖好也压不着帆。\n\n“我送了。”大黄也有一个勾。他特地拿了个有边的托盘，拐弯的时候，盒子一点儿没滑。\n\n“我收了。”石头的勾最大。\n\n“那船呢？”\n\n三个人一齐转向门口。\n\n我跑出去一看。船在盒子里，盒子在托盘上，托盘在二楼门边的长桌上。船帆挺得好好的。\n\n“要不，外头再套个盒子？”小琴问。\n\n我抱着盒子往展柜那头走。走到一半，想起来问：“石头，你在哪儿打的勾？”\n\n“门口呀。东西进门，我就打。”\n\n可我在展柜旁边等的是有人把它交到我手上。\n\n我们在表上把“收到”两个字展开，写成“进了二楼”和“展桌接到”，后头各留一格。样船重跑一趟，石头一直把它送到展桌，我才勾上第二格。\n\n四点，奶奶自己跟着她那只船上楼来了。\n\n石头站在门口，举着笔喊：“我只勾一半啊！”\n\n他把托盘端到我面前。我接过来，对过展签上的名字，勾完剩下那一半。\n\n我把走过两趟的样船搁到奶奶手里。奶奶说她头一回见这么多人给一只船接风。",
@@ -31462,45 +35050,71 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
       "openMajor": 0
     },
     "moduleZh": {
-      "intro": "哪一句话过后，大厅里的声音才低了下来？",
-      "diagramTitle": "从听错到听清",
+      "intro": "接待员问起探视时间前，先做了什么？",
+      "diagramTitle": "从反复争名字到听清楼层",
       "diagramSteps": [
-        "越喊越急",
-        "听顾虑",
-        "核对信息"
+        "认出压力",
+        "留出说话的空间",
+        "问出真正的担心",
+        "换一种核对方式",
+        "让问题有着落"
       ],
       "diagramStepNotes": [
-        "同音字和背后的催促让误会越积越多。",
-        "接待员先确认对方担心的探视时间。",
-        "到一旁核实预约和姓名，听清楼层与剩余时间。"
+        "姓名几次听错，身后又有人催，探视时间还在过去。",
+        "接待员移开立牌，退半步，放低声音。",
+        "来人最怕的是赶不上今天的探视。",
+        "到一旁摊开预约卡，对着字逐个确认。",
+        "病区确认地点和剩余时间，来人请对方慢些再讲一遍。"
       ],
       "mapping": [
-        "越喊越急 → 同音字和背后的催促让误会越积越多。",
-        "核对信息 → 到一旁核实预约和姓名，听清楼层与剩余时间。"
+        "误解累积 → 两个同音字越说越急",
+        "共同依据 → 折起来的预约卡上写着姓名",
+        "对话变化 → 来人接过笔，把楼层记在卡片背面"
       ],
       "boundary": "这是一次普通的探视误会。相同说法未必适用所有争执，身份和隐私仍要按各处规定处理。",
       "reflection": "如果大厅很安静，两个人却拿着不同时间的预约单，什么问题值得先问？"
     },
     "module": {
-      "intro": "After which question did the conversation get quieter?",
-      "diagramTitle": "From a misheard name to a clear reply",
+      "intro": "What did the receptionist do before asking about visiting time?",
+      "diagramTitle": "From repeating a name to hearing the floor number",
       "diagramSteps": [
-        "Rising voices",
-        "Hear the concern",
-        "Check the facts"
+        "Recognise pressure",
+        "Make room to talk",
+        "Name the worry",
+        "Change how they check",
+        "Resolve the question"
       ],
       "diagramStepNotes": [
-        "Similar sounds and people pressing from behind add to the confusion.",
-        "The receptionist asks about the fear of missing visiting time.",
-        "They verify the booking and name to one side and clarify the floor and time remaining."
+        "Repeated errors, a queue and a shrinking visiting window add up.",
+        "The receptionist moves the sign, steps back and lowers her voice.",
+        "The visitor fears missing the chance to see Dad today.",
+        "They move aside and read the name together from the appointment card.",
+        "The ward confirms the location and time left. The visitor asks to hear the floor again slowly."
       ],
       "mapping": [
-        "Rising voices → Similar sounds and people pressing from behind add to the confusion.",
-        "Check the facts → They verify the booking and name to one side and clarify the floor and time remaining."
+        "Growing misunderstanding → Similar sounds cause repeated confusion.",
+        "Shared evidence → The folded card has the name in writing.",
+        "Change in conversation → The visitor takes a pen and notes the floor."
       ],
       "boundary": "This is an ordinary misunderstanding about a visit. One approach won’t fit every disagreement. Local requirements for identity and privacy still apply.",
       "reflection": "If a quiet reception desk had two different appointment times in writing, what would you ask first?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L121-1",
+        "citation": "Policy on Use of Force and De-escalation",
+        "url": "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force",
+        "use": "有关缓和紧张局面的背景，探视故事只讨论普通沟通误会。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L121-1",
+        "citation": "Policy on Use of Force and De-escalation",
+        "url": "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force",
+        "use": "Context for de-escalation. The visiting-hours example covers an everyday misunderstanding only."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“Zhou Cheng,” I said.\n\nShe wrote his name in Chinese and turned the paper round for me to see.\n\n“Wrong last character!”\n\n“Which one do you mean?”\n\n“The one in the word for success!”\n\nSomeone behind me wanted me to move along. I’d driven straight in from out of town and still had streetlights swimming in front of my eyes. My brother said my visit was booked. Dad had changed wards. All I had to do was ask at the hospital.\n\nI’d asked three times. With all the noise she’d even heard Zou instead of Zhou at first.\n\n“Wait by the wall, please.”\n\n“I’ve been waiting there twenty minutes!”\n\nMy own voice startled me.\n\nThe receptionist moved a sign out from between us and stepped back a little. Her voice went quiet. I stopped to listen.\n\n“You’re worried you’ll miss visiting time. Is that right?”\n\nI nodded. One hand still gripped the rail.\n\n“I’ll call the ward again. Do you have a visitor card with his name on it?”\n\nI freed my other hand and searched my coat. There it was, folded in quarters between two parking slips.\n\nShe took me to the side of the desk, checked my booking and ID and smoothed out the card. Her finger followed the name as she quietly read each character back to me.\n\n“Zhou. Cheng. Right?”\n\nThe call went through. A nurse confirmed where Dad was. With my agreement the receptionist transferred the call to the phone next to me.\n\n“You’ve got time. Twenty minutes of visiting left,” the nurse said.\n\n“Could you say the floor again, slowly?” I asked.\n\nI took the receiver and tucked it under my chin. She passed me a pen and I wrote the floor on the back of the card. As I finished, I realised I’d let go of the rail.\n\nA cold stripe still ran across my palm.",
     "storyBodyZh": "“周成。”我说。\n\n她在纸上写下“周诚”，转过来给我看。\n\n“不是那个诚！”\n\n“哪个？”\n\n“成功的成！”\n\n身后有人催我让一让。我刚从城外开车赶过来，路灯照得眼睛发花。弟弟说探视约好了，爸爸已经换了病区，我到医院一问就知道了。\n\n我问了三遍。大厅里那么吵，刚才她还把我爸的姓听成了邹。\n\n“您先到墙边等。”\n\n“我就在这儿等了二十分钟了！”\n\n我的声音大得自己都吓了一跳。\n\n接待员把挡在我俩中间的立牌挪开，往后退了半步。她的声音低了下去，我只好也停下来听。\n\n“您怕赶不上今天的探视，对吗？”\n\n我点点头。一只手还死死攥着栏杆。\n\n“我再给病区打一次电话。您有写着名字的预约卡吗？”\n\n我腾出另一只手去翻大衣口袋。卡片夹在两张停车票里，折成了四折。\n\n她带我挪到柜台侧面，核过预约和我的证件，把卡摊平。手指从姓划到名，一个字一个字轻轻念给我听。\n\n“周，成。对吗？”\n\n电话接通了。护士确认了爸爸现在在哪儿。接待员问过我，把电话转到旁边的接听位。\n\n“还来得及，探视还有二十分钟。”护士说。\n\n“那楼层，您再说慢一点。”我说。\n\n我接住话筒，用肩夹住，接过她递来的笔，在卡片背面一笔一画记下楼层。写到最后一笔，我才发现左手已经松开了。\n\n掌心里还留着一道冰凉的印子。",
@@ -31570,44 +35184,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "四条车道都在排队，哪一趟是从前没有的？",
-      "diagramTitle": "四十分钟变二十分钟以后",
+      "diagramTitle": "桥上多一辆车，就多一次出门吗",
       "diagramSteps": [
-        "多出一趟",
-        "换了走法",
-        "两年间"
+        "看出行成本",
+        "找新增出行",
+        "找时间和路线变化",
+        "找方式变化",
+        "把范围放大"
       ],
       "diagramStepNotes": [
-        "星期三原本不过桥，现在去姐姐家吃饭。",
-        "舞蹈课提前，邻居从公交换开车，同事从北桥绕回来。",
-        "远处也有新房子。要看更大范围的出行变化。"
+        "第四条车道刚开，从公司过桥的时间从四十分钟缩到二十分钟。",
+        "原来在家办公的周三，如今又多跑一趟去吃排骨。",
+        "舞蹈课提前、同事改道，都可能把车带到这座桥的高峰时段。",
+        "邻居以前也过桥，只是从坐公交换成自己开车。",
+        "再看别的路、别的时段和新住户，才能估计总出行量的变化。"
       ],
       "mapping": [
-        "多出一趟 → 星期三原本不过桥，现在去姐姐家吃饭。",
-        "两年间 → 远处也有新房子。要看更大范围的出行变化。"
+        "节约时间 → 生日那天人到了，排骨还没炖好",
+        "同一趟换路径 → 从前绕北桥的同事回来了",
+        "统计的限度 → 桥边的牌子只报车多了，没说每辆车从哪儿来"
       ],
       "boundary": "一座桥的车流量不足以说明整个城市新增多少趟出行，也无法单独算出扩建造成的影响。",
       "reflection": "如果北桥的车少了，还要核对什么才能判断两个桥合起来的变化？"
     },
     "module": {
       "intro": "Four queues. Which trip used to be missing?",
-      "diagramTitle": "After forty minutes became twenty",
+      "diagramTitle": "Does an extra car mean an extra trip?",
       "diagramSteps": [
-        "Extra journey",
-        "Different choices",
-        "Over time"
+        "Notice the cost of travel",
+        "Identify a new trip",
+        "Separate time and route changes",
+        "Check the mode",
+        "Widen the view"
       ],
       "diagramStepNotes": [
-        "No crossing on Wednesdays before. Now a trip for ribs.",
-        "Dance class moves earlier, a neighbour switches from bus to car and colleagues return from the northern bridge.",
-        "New homes open further out. A larger area matters when comparing travel."
+        "When the fourth lane opens, the crossing from work takes twenty minutes instead of forty.",
+        "Wednesday at home now includes an extra trip for ribs.",
+        "An earlier dance class and a change of bridge can add to peak traffic here.",
+        "The neighbour already crossed the bay, but now drives instead of taking the bus.",
+        "Other roads, times and new residents matter to the total number of journeys."
       ],
       "mapping": [
-        "Extra journey → No crossing on Wednesdays before. Now a trip for ribs.",
-        "Over time → New homes open further out. A larger area matters when comparing travel."
+        "Time saved → The birthday guest beats the ribs to the table.",
+        "Rerouting → Colleagues return from the northern bridge.",
+        "Counting limit → The sign reports more cars without saying where they came from."
       ],
       "boundary": "Traffic on one bridge cannot establish the change in trips across a city or isolate the effect of the expansion.",
       "reflection": "If traffic on the northern bridge fell, what else would help compare the two bridges together?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L122-1",
+        "citation": "How additional road capacity affects travel demand",
+        "url": "https://www.gov.uk/government/publications/how-additional-road-capacity-affects-travel-demand",
+        "use": "道路容量增加以后，怎样评估短期和长期的出行变化。"
+      },
+      {
+        "id": "batch-016-L123-1",
+        "citation": "The Fundamental Law of Road Congestion",
+        "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.6.2616",
+        "use": "道路里程和交通量长期变化的实证研究。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L122-1",
+        "citation": "How additional road capacity affects travel demand",
+        "url": "https://www.gov.uk/government/publications/how-additional-road-capacity-affects-travel-demand",
+        "use": "Assessing short- and long-term travel responses to additional road capacity."
+      },
+      {
+        "id": "batch-016-L123-1",
+        "citation": "The Fundamental Law of Road Congestion",
+        "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.6.2616",
+        "use": "Empirical work on road capacity and long-term traffic volumes."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "The bridge across the bay opened a fourth lane. The first drive over from work took me twenty minutes. It used to take forty.\n\nFriday. My sister’s birthday. I was at her kitchen table before the ribs were even done.\n\n“Come for dinner every Wednesday,” she said, sliding the ribs my way.\n\nI really did start driving across for dinner every Wednesday. Before that I never even crossed on Wednesdays. I worked from home.\n\nWith the bridge so quick I switched my dance class from seven to five thirty. My neighbour used to take the bus over. Now he drove too. Several colleagues who’d gone round by the northern bridge were coming back.\n\nFurther out across the bay whole rows of new houses lit up at night.\n\nBy autumn of the second year a board at the bridge said more cars crossed each day than before. It didn’t say how many drivers had switched bridges and how many, like me, were making an extra trip for ribs. Queues in all four lanes.\n\nWednesday again. I’d hitched a ride with my neighbour for dinner. A bus shuddered to a stop on our right. The woman at the window even yawned like my sister.\n\nI rang her.\n\n“Sis, look left.”\n\nShe pressed her face to the glass and laughed. I held up two fingers like scissors.\n\nShe made a fist.\n\n“The ribs are mine,” she said.\n\nSeven minutes later we hadn’t moved. She raised her fist again.\n\nI spread my hand flat against the glass.",
     "storyBodyZh": "过海湾那座桥开了第四条车道。头一天，我从公司过去，只开了二十分钟。往常得四十分钟。\n\n那天是星期五，我姐过生日。排骨还没炖好，我已经坐在她家饭桌边上了。\n\n“以后每个星期三都来吃吧。”她把排骨往我这边推。\n\n我真就每个星期三都开车过桥吃饭。以前星期三，我压根不过桥。那天我在家办公。\n\n桥上快了，我还把原来拖到七点才去上的舞蹈课，换到了五点半。邻居原来坐公交过桥，现在也改成自己开车了。从前绕北桥的几个同事也回来了。\n\n后来，海湾那头的新房子一排排亮起灯来。\n\n第二年秋天，桥边的牌子说每天过桥的车比从前多了。那上头没写，有几辆车算是改了道，又有几辆像我，忽然多吃了一顿排骨。四条车道，哪条都在排队。\n\n又是星期三。我搭邻居的车去吃排骨。公交车晃晃悠悠停在右边。靠窗那个人，怎么连打哈欠都像我姐？\n\n我拨了个电话。\n\n“姐，你往左看。”\n\n她贴到玻璃上，笑得张大了嘴。我隔着车窗，冲她伸出两根手指。\n\n她出了个石头。\n\n“今天的排骨归我。”她说。\n\n七分钟过去，我们都没有挪过地方。她又举起拳头。\n\n我把手掌摊开，贴在玻璃上。",
@@ -31687,44 +35339,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "两边的车都在开，怎么会过不去？",
-      "diagramTitle": "从家到西岸",
+      "diagramTitle": "多一条线，怎样才算多一条出路",
       "diagramSteps": [
-        "蓝线和黄线",
-        "临时大巴",
-        "沿湾绿线"
+        "找共同节点",
+        "拿掉这个点",
+        "看临时连接",
+        "找独立路径",
+        "带着限制再试"
       ],
       "diagramStepNotes": [
-        "两条都要经过中央站。",
-        "人在湾北还要排队另买票，接上了路，时间也用掉了。",
-        "从北站换乘绕行，票也能接着用。"
+        "沿蓝线、黄线分别走，两条路都要在中央站换乘。",
+        "中央站进水停用，两头的车还在开，中间却断了。",
+        "大巴到了湾北，重新排队买票还要花时间。",
+        "绿线从北站接到西岸，不必再经中央站。",
+        "第二次大雨时绿线可用，换车还能沿用原票。"
       ],
       "mapping": [
-        "蓝线和黄线 → 两条都要经过中央站。",
-        "沿湾绿线 → 从北站换乘绕行，票也能接着用。"
+        "共享依赖 → 闸机图上同一个灰点挡住两种走法",
+        "通行成本 → 第一次绕行赶到时饭已凉了",
+        "实际可达 → 下一次一张票带着热饭到了西岸"
       ],
       "boundary": "图上连得通，还要看班次、运行时间、余量和票务安排。这个例子只看了中央站这一处中断。",
       "reflection": "如果绿线也得进中央站换车，那天它还能帮上同样的忙吗？"
     },
     "module": {
       "intro": "How could both sides have trains running yet no through journey?",
-      "diagramTitle": "Across the bay",
+      "diagramTitle": "When does another line give another way through?",
       "diagramSteps": [
-        "Blue and yellow",
-        "Relief buses",
-        "Green line"
+        "Find the shared node",
+        "Remove that node",
+        "Check the temporary link",
+        "Trace an independent path",
+        "Test under disruption"
       ],
       "diagramStepNotes": [
-        "Both require a change at Central.",
-        "Another queue for another ticket at the north end costs time even when a route exists.",
-        "A change at North bypasses Central and the same ticket works throughout."
+        "Follow blue and yellow separately. Both need a change at Central.",
+        "Flooding closes Central. Trains still run at both ends but the link is broken.",
+        "A coach reaches the north side. Another ticket queue takes time.",
+        "The green line links North to the west bank without Central.",
+        "In the next storm green still runs and the same ticket works after the change."
       ],
       "mapping": [
-        "Blue and yellow → Both require a change at Central.",
-        "Green line → A change at North bypasses Central and the same ticket works throughout."
+        "Shared dependence → One grey dot blocks two routes.",
+        "Cost of a connection → The first detour ends with cold food.",
+        "Usable path → One ticket gets a hot dinner across the bay next time."
       ],
       "boundary": "A line on a map cannot establish frequency, journey time, spare capacity or ticket arrangements. This example considers a disruption at one station.",
       "reflection": "If the green route also required a change at Central, would it have helped in the same way?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L124-1",
+        "citation": "A quadratic integer program for the location of interacting hub facilities",
+        "url": "https://www.sciencedirect.com/science/article/pii/0966692394900329",
+        "use": "枢纽和连接怎样影响运输路径。"
+      },
+      {
+        "id": "batch-016-L125-1",
+        "citation": "Vulnerability and resilience of transport systems",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0966692315000794",
+        "use": "关键节点中断时，替代路径和运输韧性的关系。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L124-1",
+        "citation": "A quadratic integer program for the location of interacting hub facilities",
+        "url": "https://www.sciencedirect.com/science/article/pii/0966692394900329",
+        "use": "How hubs and connections shape routes through a network."
+      },
+      {
+        "id": "batch-016-L125-1",
+        "citation": "Vulnerability and resilience of transport systems",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0966692315000794",
+        "use": "Alternative paths and transport resilience when a key node is lost."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "After work I always looked up at the map over the gate. As long as that big dot in the middle was lit I could change trains, get to the ward on the west side and have supper with Dad before his night shift.\n\nThat day rain got into Central. The dot went grey.\n\n“The blue line?” I asked.\n\nA station worker traced the blue line with a finger. All the way to Central. Yellow? Central again.\n\n“The trains are still running in the west.” I pointed to the far side of the map.\n\n“Yes. Over here too.”\n\nWe stood there looking at that grey dot. Trains on both sides. No way across.\n\nA relief bus took me to the north end of the bay. I got off and joined another long queue. The next driver shook his head at my ticket.\n\n“That one ends here.”\n\nBy the time I reached the ward Dad was grabbing a bite during the shift change. Cold supper and an apple.\n\n“Did you have to go through customs today?”\n\nLater the city joined up some routes round the bay. I could take a train to North and change to a bus along the shore straight into the west side. A green line appeared above the gate. One ticket all the way.\n\nAnother storm. Central went grey again. Green stayed green.\n\nWe went the long way round. I sat there with two hot dinners on my knees, watching the time. My phone buzzed.\n\n“Still queuing for a ticket?”\n\nThe doors opened on the west side. I sent him a photo of my ticket.\n\n“Just one?”\n\n“Yep.”\n\n“Keep a hand free, then. I’ve washed you two apples.”\n\nThis time Dad’s glasses steamed up as soon as I opened the food.",
     "storyBodyZh": "下班时，我习惯抬头看看闸机上那幅图。只要中间的大圆点还亮着，我就能换一趟车，赶到西岸病房，陪在那儿值夜班的爸爸吃晚饭。\n\n那天，雨水灌进中央站。那个圆点灰了。\n\n“走蓝线呢？”我问。\n\n工作人员拿手指顺着蓝线走，一直走到中央。再沿黄线走，还是中央。\n\n“西岸的车还在开呀。”我指着图的另一头。\n\n“是。咱们这头也开。”\n\n我们俩隔着一个灰点站了半天。两头都有车，我过不去。\n\n临时大巴把我送到湾北。一下车，前面又是一支长队。我掏出车票，司机摇摇头。\n\n“这张只到这儿。”\n\n我赶到病房时，爸爸正趁换班的空当，就着凉了的饭啃一只苹果。\n\n“你们那儿到我这儿，今天算出国吗？”\n\n后来城里把湾边几段路接了起来。从我这边坐火车到北站，换一班沿海湾开的公交车，能直接进西岸。闸机上方多了一条绿线。上车下车，一张票。\n\n再有一回大雨，中央站又灰了。绿线还亮着。\n\n车子兜了好大一个弯。我把两盒热饭搁在膝上，生怕赶不上。手机在兜里震了两下。\n\n“还在排队买票？”\n\n到了西岸，车门开了。我把那张票拍给他看。\n\n“一张？”他很快回过来。\n\n“是啊。”\n\n“那就腾出一只手来。给你洗了俩苹果。”\n\n这回饭盒一打开，爸爸的眼镜上就起了一层白雾。",
@@ -31796,44 +35486,82 @@ globalThis.MAPKAI_FIELD_CONCEPT_FABLES = [
     },
     "moduleZh": {
       "intro": "团长为什么问的是两个地方？",
-      "diagramTitle": "从站台到谱架过门",
+      "diagramTitle": "从站台到排练室，早晚差的十四分钟从哪儿来",
       "diagramSteps": [
-        "头一周",
-        "下一周",
-        "排练时间"
+        "定同一个起点",
+        "算第一趟全程",
+        "算第二趟全程",
+        "分开算两种变化",
+        "用到门时刻核对"
       ],
       "diagramStepNotes": [
-        "走错出口，错过车。六点四十二到门口，比六点半晚十二分钟。",
-        "西门赶上车，下车走斜坡。六点三十八到门口。",
-        "往后挪十分钟变成六点四十，到门口还剩两分钟。"
+        "两次火车都在六点十二分到站，怀里都有两副谱架。",
+        "出东门、错过接驳、走台阶，到门口用了三十分钟。",
+        "西门上车，下车走斜坡，用了二十六分钟。",
+        "路上少花四分钟，开练时间又从六点半推到六点四十。",
+        "第一次六点四十二迟到十二分钟，第二次六点三十八还有两分钟。"
       ],
       "mapping": [
-        "头一周 → 走错出口，错过车。六点四十二到门口，比六点半晚十二分钟。",
-        "排练时间 → 往后挪十分钟变成六点四十，到门口还剩两分钟。"
+        "换乘成本 → 从东门绕到西门，车尾灯已经远了",
+        "最后一段 → 抱着两副谱架，台阶和重门都要算时间",
+        "真正的终点 → 团长转动钥匙时，人和谱架一起到了门槛前"
       ],
       "boundary": "这两次既换了路线又改了排练时间。不能保证带别的乐器、换个班次或错过接驳还能赶上。",
       "reflection": "想知道再错过一班车会怎样，你还要找哪两个时刻？"
     },
     "module": {
       "intro": "Why did the conductor ask about two places?",
-      "diagramTitle": "From the platform to the threshold",
+      "diagramTitle": "Where did the fourteen-minute swing come from?",
       "diagramSteps": [
-        "First week",
-        "Next week",
-        "Rehearsal time"
+        "Fix the starting point",
+        "Time the first journey",
+        "Time the second",
+        "Separate the changes",
+        "Check against the start"
       ],
       "diagramStepNotes": [
-        "Wrong exit, missed shuttle. Arrival at 6.42, twelve minutes after the 6.30 start.",
-        "West exit, shuttle and slope. Arrival at the door at 6.38.",
-        "Ten minutes later means a 6.40 start. Two minutes to spare at the door."
+        "Both trains arrive at 6.12. The player carries the same two stands.",
+        "The east exit, missed shuttle and steps make thirty minutes to the door.",
+        "The west exit, shuttle and slope take twenty-six minutes.",
+        "Travel saves four minutes. Rehearsal also moves from 6.30 to 6.40.",
+        "At 6.42 the player was twelve minutes late. At 6.38 there are two minutes to spare."
       ],
       "mapping": [
-        "First week → Wrong exit, missed shuttle. Arrival at 6.42, twelve minutes after the 6.30 start.",
-        "Rehearsal time → Ten minutes later means a 6.40 start. Two minutes to spare at the door."
+        "Transfer cost → By the time the player reaches the west exit the shuttle is leaving.",
+        "Final stretch → Steps and a heavy door take time with two stands.",
+        "Destination → Player and stands reach the threshold as the conductor turns the key."
       ],
       "boundary": "The route and the rehearsal time both changed. Another instrument, a different service or a missed shuttle could change the result.",
       "reflection": "Which times would you look up to see what happens if the next shuttle is missed?"
     },
+    "referencesZh": [
+      {
+        "id": "batch-016-L126-1",
+        "citation": "The Rail Freight Challenge for Emerging Economies",
+        "url": "https://documents1.worldbank.org/curated/en/590151546248249963/pdf/133233-PUB-PUBLIC.pdf",
+        "use": "铁路货运中的衔接问题，供对照不同运输环节。"
+      },
+      {
+        "id": "batch-016-L127-1",
+        "citation": "Logistics and multimodal transport",
+        "url": "https://transport.ec.europa.eu/transport-themes/logistics-and-multimodal-transport_en",
+        "use": "跨运输方式衔接的背景，文中客运行程和时刻均为虚构。"
+      }
+    ],
+    "references": [
+      {
+        "id": "batch-016-L126-1",
+        "citation": "The Rail Freight Challenge for Emerging Economies",
+        "url": "https://documents1.worldbank.org/curated/en/590151546248249963/pdf/133233-PUB-PUBLIC.pdf",
+        "use": "Rail freight interfaces as background for comparing transport segments."
+      },
+      {
+        "id": "batch-016-L127-1",
+        "citation": "Logistics and multimodal transport",
+        "url": "https://transport.ec.europa.eu/transport-themes/logistics-and-multimodal-transport_en",
+        "use": "Background on multimodal connections. The passenger route and times are fictional."
+      }
+    ],
     "collection": "field-core-fables",
     "storyBody": "“6.12. I’ll be there when you unlock the door.”\n\nI had two borrowed music stands wedged between my knees on the train. I freed one hand to send the time to our conductor.\n\n“The platform or the room?” she wrote back.\n\nI laughed. Picky.\n\nAt 6.12 the train pulled in, right on time. I hugged the stands to my chest and followed the crowd out of the east exit. Across the river a little window above the rehearsal room was already lit.\n\nOutside the station I couldn’t find so much as a bus stop.\n\nBy the time I got round to the west exit the shuttle was showing me two red tail lights.\n\nI walked. The riverside steps shone with rain. At the top a heavy door opened outwards. I was holding it with my elbow when one of the stands sprang open.\n\nA hand reached out and caught it. The conductor still had her keys in the other hand. The clock inside said 6.42. Rehearsal had started twelve minutes ago.\n\n“The platform,” I panted. “That’s where I was at 6.12.”\n\nNext week her map had a circle round the west exit. From the shuttle stop it showed a slope round the steps. She moved rehearsal back ten minutes.\n\nOff the train at 6.12 again. Outside the west exit I caught the bus.\n\nI walked up the slope and there she was at the door. 6.38. Half a turn of the key. I passed the stands across the sill.\n\nI scrolled back to her question from last week.\n\nTwo words this time.\n\n“The room.”",
     "storyBodyZh": "“六点十二。你一开门，我准到。”\n\n火车上，两副借来的谱架夹在我膝盖中间。我腾出一只手，把时间发给了团长。\n\n她回了句：“站台，还是排练室？”\n\n我还笑她抠字眼儿。\n\n六点十二分，火车一分不差地进了站。我抱着谱架，跟着前面的人一路走到东门。河对岸，排练室楼上的小窗已经亮了。\n\n站外头，连公交站牌都没有。\n\n等我绕到西门，接驳车刚好把两盏红尾灯留给我。\n\n我决定走过去。河边的台阶叫雨淋得亮晶晶的。上完台阶还有一扇往外拉的重门。我拿胳膊肘撑着门，手里一副谱架散了开来。\n\n门里伸出一只手，替我接住了。团长还握着那串钥匙。门里的钟指着六点四十二，排练已经开始了十二分钟。\n\n“六点十二，我到的是站台。”我喘着气说。\n\n第二个星期，团长发来的小地图上，西门被圈了起来。从接驳车下车的地方，还多了一条绕开台阶的斜坡。她把排练往后挪了十分钟。\n\n还是六点十二分下火车。这回，我赶上了西门外的接驳车。\n\n下了车，顺着斜坡走上去，她正等在门口。六点三十八。钥匙转了半圈。门开了，我把两副谱架从门槛上递过去。\n\n翻到上个星期，团长那句问话还在。\n\n这次，我回了三个字。\n\n“排练室。”",

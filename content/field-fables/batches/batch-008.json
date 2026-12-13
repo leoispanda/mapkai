@@ -33,22 +33,27 @@
       ],
       "moduleZh": {
         "intro": "屏幕上的两条线走平，什么还在变？",
-        "diagramTitle": "慢放一格看两边",
+        "diagramTitle": "两条线走平时，框里发生了什么",
         "diagramSteps": [
-          "开始",
-          "变色",
-          "结束"
+          "划定体系",
+          "看净变化",
+          "分开数两个方向",
+          "分清速率与数量",
+          "认识动态平衡"
         ],
         "diagramStepNotes": [
-          "八个蓝点，十六个黄点。",
-          "同一格内两个蓝点变黄，两个黄点变蓝。",
-          "两边各有进出，各自数量没变。下一格白圈换了位置。"
+          "二十四个点留在框内，每个点可以在蓝黄两色之间转换。",
+          "开头蓝变黄比黄变蓝多，蓝线下降，黄线上升。",
+          "慢放一步，两个蓝点转黄，两个黄点转蓝。每种颜色失去的和得到的一样多。",
+          "相同时间内两向转换一样快，蓝点可以只有八个，黄点却有十六个。",
+          "封闭体系条件不变时，持续的双向反应可以使宏观组成保持稳定。"
         ],
         "mapping": [
-          "开始 → 八个蓝点，十六个黄点。",
-          "结束 → 两边各有进出，各自数量没变。下一格白圈换了位置。"
+          "交换受限 → 白框角上的规则不许点进出",
+          "微观活动 → 慢放下一步，白圈又在新的位置闪亮",
+          "宏观稳定 → 每步结束，计数仍是八和十六"
         ],
-        "boundary": "固定步数是演示的简化。真实微观事件有涨落，需看平均速率和体系条件。总量不变不能单独证明平衡。",
+        "boundary": "每一步结束，点数都恰好相同，这是演示的简化。真实微观事件有涨落，需看平均速率和体系条件。总量不变不能单独证明平衡。",
         "reflection": "若每秒有三个蓝点变黄，一个黄点变蓝，哪条线会升高？"
       },
       "referencesZh": [
@@ -104,22 +109,27 @@
       ],
       "module": {
         "intro": "What changes beneath two flat lines?",
-        "diagramTitle": "One slow step",
+        "diagramTitle": "What happens beneath two flat lines?",
         "diagramSteps": [
-          "Start",
-          "Change",
-          "Finish"
+          "Define the system",
+          "Follow the net change",
+          "Count both directions",
+          "Distinguish rates from amounts",
+          "Recognize dynamic equilibrium"
         ],
         "diagramStepNotes": [
-          "Eight blue dots and sixteen yellow.",
-          "Two blue dots turn yellow and two yellow dots turn blue in the same step.",
-          "Each color gains as many as it loses. The next step highlights different dots."
+          "All twenty-four dots stay in the box. Each can change between blue and yellow.",
+          "More dots turn yellow than turn blue at first, so blue falls and yellow rises.",
+          "In one slow step two blues turn yellow and two yellows turn blue. Each color gains as many as it loses.",
+          "Equal rates of change in opposite directions are compatible with eight blue dots and sixteen yellow ones.",
+          "In a closed system under constant conditions, continuing reactions in both directions can maintain a steady overall composition."
         ],
         "mapping": [
-          "Start → Eight blue dots and sixteen yellow.",
-          "Finish → Each color gains as many as it loses. The next step highlights different dots."
+          "A closed boundary → The rule in the corner bars dots from entering or leaving",
+          "Activity beneath the count → White rings flash in new places on the next step",
+          "Stable composition → The counts at the end of each step remain eight and sixteen"
         ],
-        "boundary": "Fixed counts per step simplify the display. Real events fluctuate. Check average rates and conditions. Unchanging totals alone cannot prove equilibrium.",
+        "boundary": "In the display the counts match exactly at the end of each step. Real events fluctuate. Check average rates and conditions. Unchanging totals alone cannot prove equilibrium.",
         "reflection": "If three blue dots turned yellow and one yellow turned blue each second, which line would climb?"
       },
       "references": [
@@ -170,20 +180,25 @@
       ],
       "moduleZh": {
         "intro": "两头都没挪，为什么更多红点能过去？",
-        "diagramTitle": "两道山口",
+        "diagramTitle": "终点更低，途中为什么仍有门槛",
         "diagramSteps": [
-          "起点",
-          "中间",
-          "终点"
+          "比较起点和终点",
+          "找途中最高处",
+          "同一路线也有差别",
+          "换一条较低的路",
+          "区分速率和焓变"
         ],
         "diagramStepNotes": [
-          "同一批红点，每个点两次出发的速度相同。",
-          "低山口让一些原先会滑回来的红点也能通过。",
-          "谷底的位置没变，这次第五个点较早到达。"
+          "谷底低于出发处，只说明最终位置更低。",
+          "从起点到必须越过的山脊还要上升一段，这段差距比喻活化能。",
+          "起步能量不足的点会在山脊前退回，较快的点能越过。",
+          "催化剂能提供能量门槛较低的反应路径，使更多粒子有机会反应。",
+          "门槛降低可以加快反应。反应起点和终点相同，焓变也就相同。"
         ],
         "mapping": [
-          "起点 → 同一批红点，每个点两次出发的速度相同。",
-          "终点 → 谷底的位置没变，这次第五个点较早到达。"
+          "门槛的影响 → 十个红点走高路有五个越过山脊，走低路有八个",
+          "可比的测试 → 十个点重跑，每个点沿用自己头一次的出发速度",
+          "结果分两面 → 新路上第五个点更早进谷，两张图的两端却完全重合"
         ],
         "boundary": "轨道只比喻门槛。真实反应还涉及粒子能量分布和相遇方向等，不能靠轨道计时求反应速率。",
         "reflection": "若两条反应路径只在中间的最高处不同，能说终点能量也随之改变吗？"
@@ -239,20 +254,25 @@
       ],
       "module": {
         "intro": "Why did more dots get through with both ends fixed?",
-        "diagramTitle": "Two passes",
+        "diagramTitle": "Why a downhill destination can still have a barrier",
         "diagramSteps": [
-          "Start",
-          "Middle",
-          "End"
+          "Compare the endpoints",
+          "Find the peak",
+          "Compare the travelers",
+          "Find a lower pass",
+          "Separate speed from enthalpy"
         ],
         "diagramStepNotes": [
-          "Each dot starts both runs at the same speed.",
-          "The lower pass lets some dots through that would have rolled back.",
-          "The valley stays put. In this test the fifth dot arrives sooner."
+          "A valley below the start tells us only that the final position is lower.",
+          "The rise from the starting point to the ridge that must be crossed represents the activation barrier.",
+          "Dots with too little starting energy turn back before the crest while faster dots can cross.",
+          "A catalyst can offer a pathway with a lower energy barrier, giving more particles the chance to react.",
+          "A lower barrier can speed the reaction. The enthalpy change between the same initial and final states stays the same."
         ],
         "mapping": [
-          "Start → Each dot starts both runs at the same speed.",
-          "End → The valley stays put. In this test the fifth dot arrives sooner."
+          "Effect of the barrier → Five of ten dots clear the high ridge and eight clear the lower pass",
+          "A fair comparison → Each of the ten dots starts its second run at its original speed",
+          "Two outcomes → The fifth dot arrives sooner on the new route while the endpoints coincide on the drawings"
         ],
         "boundary": "The track illustrates a barrier. Real reactions involve distributions of energy and factors such as encounter orientation. The timer cannot measure a chemical rate.",
         "reflection": "If only the highest points of two routes differ, must the energy at the finish change too?"
@@ -305,20 +325,25 @@
       ],
       "moduleZh": {
         "intro": "为什么较重的一盘反而先空？",
-        "diagramTitle": "六个纸袋里的配比",
+        "diagramTitle": "先把克数换成能配出的套数",
         "diagramSteps": [
-          "翅膀",
-          "底扣",
-          "配套"
+          "读清配比",
+          "把质量换成数量",
+          "分别计算能配几套",
+          "找出限制项",
+          "核对剩余"
         ],
         "diagramStepNotes": [
-          "二十四克，每片两克，左右各六片。",
-          "四十克，每枚八克，只有五枚。",
-          "一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
+          "每只蝴蝶需要一枚底扣和左右翅膀各一片。反应所需的量比看配平方程的系数。",
+          "总质量除以单件质量得到件数。化学中质量除以摩尔质量得到物质的量。",
+          "四十克除以八克得五枚底扣。二十四克除以两克得十二片翅膀，左右配出六对。",
+          "按各自所需的比例比较，可配套数少的一方先用尽。这里最多做五只。",
+          "五只用掉五枚底扣和十片翅膀，还剩一对翅膀，补一枚底扣才够第六只。"
         ],
         "mapping": [
-          "翅膀 → 二十四克，每片两克，左右各六片。",
-          "配套 → 一枚底扣配两片翅膀。原来最多做五只，还剩一对翅膀。"
+          "配比依据 → 样品背后有左右两个插槽",
+          "质量容易误导 → 较重的底扣盘先空，起初却催着楼上送翅膀",
+          "短缺得到验证 → 姐姐往小苗的袋子里只补了一枚底扣"
         ],
         "boundary": "固定配比给出理论上限。真实化学反应可能没进行完全，也可能有副反应或收集损失。",
         "reflection": "如果原来有七枚底扣和十二片左右各半的翅膀，先用完哪一种？"
@@ -361,20 +386,25 @@
       ],
       "module": {
         "intro": "Why did the heavier tray run out first?",
-        "diagramTitle": "Six bags and a ratio",
+        "diagramTitle": "From grams of parts to complete butterflies",
         "diagramSteps": [
-          "Wings",
-          "Backs",
-          "Match"
+          "Read the ratio",
+          "Convert mass to amount",
+          "Count possible sets",
+          "Find the limiting part",
+          "Account for leftovers"
         ],
         "diagramStepNotes": [
-          "Twenty-four grams at two grams each. Six lefts and six rights.",
-          "Forty grams at eight grams each. Just five.",
-          "One back per pair of wings. At most five butterflies, with two wings left over."
+          "Each butterfly needs one back, one left wing and one right wing. In chemistry the coefficients of a balanced equation give the mole ratios.",
+          "Divide mass by the mass of one part to count pieces. In chemistry, dividing mass by molar mass gives moles.",
+          "Forty grams divided by eight gives five backs. Twenty-four grams divided by two gives twelve wings, enough for six matched pairs.",
+          "The smaller number of possible sets determines the upper limit. Five backs make at most five badges.",
+          "Five badges use five backs and ten wings. One pair of wings remains and needs a back for the sixth badge."
         ],
         "mapping": [
-          "Wings → Twenty-four grams at two grams each. Six lefts and six rights.",
-          "Match → One back per pair of wings. At most five butterflies, with two wings left over."
+          "Required ratio → The sample has one slot for each wing",
+          "Misleading weight → The heavier tray of backs empties first despite the early call for wings",
+          "A check on the shortage → The older sister adds just one back to Mia’s bag"
         ],
         "boundary": "Fixed ratios give a theoretical limit. Incomplete reaction, side reactions or collection losses can reduce actual yield.",
         "reflection": "With seven backs and six matched pairs of wings, which part would run out first?"
@@ -440,20 +470,25 @@
       ],
       "moduleZh": {
         "intro": "两声铃里箭头相同，为什么影子变了？",
-        "diagramTitle": "把地图翻过来",
+        "diagramTitle": "相向运动的板块，地下有哪两种情形",
         "diagramSteps": [
-          "海底板片",
-          "纸烟",
-          "棕纸山脉"
+          "先读箭头",
+          "海洋板片俯冲",
+          "俯冲与火山",
+          "大陆相撞",
+          "碰撞与山脉"
         ],
         "diagramStepNotes": [
-          "在第一张图里，它斜着沉到大陆下方。",
-          "板片释放的水能促使上方地幔局部熔化，岩浆可能上升并供给火山。",
-          "第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
+          "两幅图都表示板块相互靠近，还要看相接的是什么板块。",
+          "第一幅里，海洋板片向下弯，沉到大陆之下。",
+          "下沉板片释放的水使上方地幔岩石更易部分熔融，岩浆上升可能在内陆形成火山带。",
+          "第二幅里，两侧大陆相互挤压，地壳在水平方向缩短、厚度增加。",
+          "增厚的地壳可以隆起形成高山。只凭相向的箭头，难以预判会出现哪种景象。"
         ],
         "mapping": [
-          "海底板片 → 在第一张图里，它斜着沉到大陆下方。",
-          "棕纸山脉 → 第二张图里两块大陆碰撞，地壳缩短、增厚，山脉抬升。"
+          "同样的表面信息 → 两幕的地图都是两支箭头迎面靠近",
+          "熔融区的位置 → 弟弟把纸烟从海岸线往内陆挪了一点",
+          "另一种结果 → 第二声铃响时两手托起山峰，纸烟留在椅上"
         ],
         "boundary": "两幅图是简化剖面。真实碰撞区可能留有较早俯冲的痕迹，也可能因其他过程出现岩浆活动。",
         "reflection": "如果只给你一对朝向彼此的箭头，画山之前还想知道地下有什么？"
@@ -496,20 +531,25 @@
       ],
       "module": {
         "intro": "Why did the shadows change while the arrows stayed the same?",
-        "diagramTitle": "Turn the maps over",
+        "diagramTitle": "Two ways plates can meet beneath the surface",
         "diagramSteps": [
-          "Oceanic plate",
-          "Paper smoke",
-          "Brown peaks"
+          "Read the arrows",
+          "Oceanic subduction",
+          "Subduction and volcanoes",
+          "Continental collision",
+          "Collision and mountains"
         ],
         "diagramStepNotes": [
-          "In the first view it sinks beneath a continent.",
-          "Water released by the slab can promote partial melting in the overlying mantle. Rising magma may supply volcanoes.",
-          "Two continents collide in the second view. The crust shortens and thickens as mountains rise."
+          "Both pictures show plates moving together. Their composition and the cross section matter too.",
+          "In the first picture an oceanic slab bends down and sinks beneath a continent.",
+          "Water released by the slab helps mantle rock above it melt in part. Rising magma may feed volcanoes inland.",
+          "In the second picture two continents press together, shortening the crust horizontally and making it thicker.",
+          "Thickened crust can rise into high mountains. The converging arrows alone cannot predict the scene."
         ],
         "mapping": [
-          "Oceanic plate → In the first view it sinks beneath a continent.",
-          "Brown peaks → Two continents collide in the second view. The crust shortens and thickens as mountains rise."
+          "Same surface clue → Arrows point toward each other on both maps",
+          "Position of melting → The boy shifts the paper smoke a little inland from the coast",
+          "A different outcome → At the second bell both hands hold up the peaks while the smoke stays on the chair"
         ],
         "boundary": "These are simplified cross sections. Real collision zones may preserve traces of older subduction or show magmatism from other processes.",
         "reflection": "Given only two arrows pointing toward each other, what underground details would help you draw the mountains?"
@@ -576,20 +616,25 @@
       ],
       "moduleZh": {
         "intro": "贝壳层沉积的时间，能缩到多窄？",
-        "diagramTitle": "两声敲击之间",
+        "diagramTitle": "两层火山灰怎样给贝壳层划出时间范围",
         "diagramSteps": [
-          "第一声",
-          "第二声",
-          "留白"
+          "分清深度与年代",
+          "确认先后",
+          "给上下两层定年",
+          "估算间隔",
+          "保留时间范围"
         ],
         "diagramStepNotes": [
-          "下方的灰约在一千二百四十万年前落下。",
-          "上方的灰约在一千一百八十万年前落下。两估计相差约六十万年。",
-          "贝壳层在其间沉积，不能据此推算它本身花了多久。"
+          "三十七点六米说明取样位置，沉积速度未知，不能直接换成年数。",
+          "地层保存原序，贝壳层晚于下面的火山灰，早于上面的一层。",
+          "测定喷发时形成的矿物，得出下层约一千二百四十万年前、上层约一千一百八十万年前。",
+          "两次喷发年代的估计值相差约六十万年，每个估计各有约十万年不确定度。",
+          "贝壳层沉积于两次落灰之间，现有证据无法指定具体时刻。"
         ],
         "mapping": [
-          "第一声 → 下方的灰约在一千二百四十万年前落下。",
-          "留白 → 贝壳层在其间沉积，不能据此推算它本身花了多久。"
+          "取样线索 → 岩芯标签上的数字后面跟着米",
+          "时间参照 → 一排贝壳上下各有一条薄灰带",
+          "尺度转换 → 十万年压成一秒，两声敲击相隔六秒"
         ],
         "boundary": "示例中两次估计各有约十万年不确定度。要先确认灰层没有搬移，所测矿物能代表喷发时间。",
         "reflection": "另一处贝壳埋得更深，还需要哪些证据才能比较沉积年代？"
@@ -633,20 +678,25 @@
       ],
       "module": {
         "intro": "How closely can we place the shell bed in time?",
-        "diagramTitle": "Between two taps",
+        "diagramTitle": "How two ash layers bracket a shell bed in time",
         "diagramSteps": [
-          "First",
-          "Second",
-          "Pause"
+          "Separate depth from age",
+          "Establish the order",
+          "Date the surrounding layers",
+          "Estimate the interval",
+          "Keep the time window"
         ],
         "diagramStepNotes": [
-          "The lower ash fell about 12.4 million years ago.",
-          "The upper ash fell about 11.8 million years ago. The estimates differ by about 600,000 years.",
-          "The shell bed accumulated in between. The dates do not give its duration."
+          "The depth of 37.6 meters locates the sample. Without a deposition history it cannot give an age.",
+          "In this undisturbed sequence the shell bed formed after the lower ash and before the upper ash.",
+          "Minerals formed during the eruptions place the lower ash at about 12.4 million years ago and the upper at about 11.8 million.",
+          "The dates differ by about 600,000 years. Each has an uncertainty of roughly 100,000 years.",
+          "The shells were deposited between the ash falls. The dates do not pinpoint the moment."
         ],
         "mapping": [
-          "First → The lower ash fell about 12.4 million years ago.",
-          "Pause → The shell bed accumulated in between. The dates do not give its duration."
+          "A location clue → The number on the core label carries a unit of meters",
+          "Time markers → Thin bands of ash lie above and below the shells",
+          "A change of scale → At one second per 100,000 years the taps fall six seconds apart"
         ],
         "boundary": "Each fictional estimate has about 100,000 years of uncertainty. Check that the ash stayed in place and the dated minerals represent the eruptions.",
         "reflection": "Another shell bed lies deeper elsewhere. What evidence would you need to compare their ages?"
@@ -713,20 +763,25 @@
       ],
       "moduleZh": {
         "intro": "散开的砂，怎样才能跟着一块石头走？",
-        "diagramTitle": "给箭头加上过程",
+        "diagramTitle": "从散砂到砂岩，箭头中间还缺什么",
         "diagramSteps": [
           "沉积",
+          "埋藏",
           "压实",
-          "胶结"
+          "胶结",
+          "继续循环"
         ],
         "diagramStepNotes": [
-          "水流把砂留在河边。",
-          "后来的沉积层压在上面，砂粒靠得更近。",
-          "矿物在颗粒间生长，把相邻的砂粒接合。"
+          "水流搬来的砂粒在溪边沉下来，若留在原处，就有机会被下一层覆盖。",
+          "上方的沉积物逐层增多，下层砂粒承受的压力可能随之增大。",
+          "砂粒重新排列，靠得更近，颗粒之间的空隙逐渐缩小。",
+          "孔隙水中的溶解物质可以析出矿物，像小桥一样把砂粒连接起来。",
+          "砂粒固结成砂岩后，若又露出地表并风化，可能再次成为松散颗粒。"
         ],
         "mapping": [
-          "沉积 → 水流把砂留在河边。",
-          "胶结 → 矿物在颗粒间生长，把相邻的砂粒接合。"
+          "松散与固结 → 托盘一斜，砂散开滑走，砂岩却整块滑下",
+          "短暂挤压的局限 → 手指松开，只在砂堆里留下一个小坑",
+          "连接的图示 → 学生用最细的笔在小点之间一座座画桥"
         ],
         "boundary": "砂也可能被水流再次搬走。手指按出的小坑不能说明砂岩已经形成。",
         "reflection": "如果砂岩后来又风化成砂粒，它们接下来可能有哪些去处？"
@@ -768,20 +823,25 @@
       ],
       "module": {
         "intro": "How could loose grains come to move as one rock?",
-        "diagramTitle": "Put processes beside the arrow",
+        "diagramTitle": "What belongs between loose sand and sandstone?",
         "diagramSteps": [
           "Deposition",
+          "Burial",
           "Compaction",
-          "Cementation"
+          "Cementation",
+          "Further change"
         ],
         "diagramStepNotes": [
-          "The stream leaves sand behind.",
-          "Later layers press down and grains move closer together.",
-          "Minerals grow between grains and join them."
+          "A stream drops grains of sand. If they stay in place, later sediment may cover them.",
+          "Layers accumulate above the sand and can increase pressure on the lower grains.",
+          "Grains rearrange and pack closer together, reducing the spaces between them.",
+          "Dissolved material in water between the grains can form minerals that bridge the gaps and bind grains together.",
+          "After sand becomes sandstone, exposure and weathering may turn the rock into loose grains again."
         ],
         "mapping": [
-          "Deposition → The stream leaves sand behind.",
-          "Cementation → Minerals grow between grains and join them."
+          "Loose and solid → On the tilted tray sand spreads out and sandstone slides in one piece",
+          "Brief pressure → The thumb leaves a small hollow in the sand",
+          "A drawing of cementation → The student uses a fine pen to build bridges between the dots"
         ],
         "boundary": "Water might carry sand away again. A thumbprint cannot show that sandstone has formed.",
         "reflection": "If sandstone weathers back into grains, where might those grains go next?"
@@ -849,20 +909,25 @@
       ],
       "moduleZh": {
         "intro": "两次都停在红线，多使的劲儿去了哪儿？",
-        "diagramTitle": "木箱到红线",
+        "diagramTitle": "纸月亮升得一样高，多做的功去了哪儿",
         "diagramSteps": [
-          "同样的提升",
-          "额外的摩擦",
-          "少了摩擦"
+          "选好比较对象",
+          "固定提升高度",
+          "比较输入的功",
+          "追踪摩擦生热",
+          "核对总能量"
         ],
         "diagramStepNotes": [
-          "同一个月亮，起点和终点相同。",
-          "绳子挤着毡子，摇起来更费劲，接触处发温。",
-          "手柄转同样多圈，更轻松就到了红线。"
+          "把操作者、装置、地球和周围一起考虑，追踪能量如何转移和转化。",
+          "同一轮月亮从同一箱顶升到红线，两次重力势能的增加量相同。",
+          "手柄转过同样多圈，若一路要用更大的力转动，操作者做的功就更多。",
+          "绳子和毡子相互摩擦，部分机械能转成它们的内能，接触处发温。",
+          "把操作者消耗的能量与重力势能、装置内能和周围能量的变化一起核对，总能量守恒。"
         ],
         "mapping": [
-          "同样的提升 → 同一个月亮，起点和终点相同。",
-          "少了摩擦 → 手柄转同样多圈，更轻松就到了红线。"
+          "排查载荷变化 → 月亮背后的口袋里没有饼干",
+          "摩擦线索 → 绳子滑过时有细响，摩擦处比毡子另一头暖",
+          "条件对照 → 挪开一点毡子，同样速度和圈数，一只手就能摇到红线"
         ],
         "boundary": "局部发温只能提示一条能量去路。要算清各部分，还要量输入的功和传给外界的能量等。",
         "reflection": "若只看纸月亮升了多高，能比较两次摇手柄的人各做了多少功吗？"
@@ -907,20 +972,25 @@
       ],
       "module": {
         "intro": "Both lifts end at the red mark. Where does extra work go?",
-        "diagramTitle": "Crate to red mark",
+        "diagramTitle": "Where does the extra work of lifting the moon go?",
         "diagramSteps": [
-          "Same lift",
-          "Extra friction",
-          "Less friction"
+          "Set the scope",
+          "Match the height",
+          "Compare work input",
+          "Follow friction",
+          "Balance the account"
         ],
         "diagramStepNotes": [
-          "Same moon, same endpoints.",
-          "The cord presses against the felt. Cranking takes more effort and the contact area warms.",
-          "The same number of turns gets the moon there more easily."
+          "Include the operator, mechanism, Earth and surroundings to trace how energy moves and changes form.",
+          "The same moon goes from the same crate to the red mark. Its gain in gravitational potential energy is the same on both lifts.",
+          "With the same number of turns, a greater turning effort throughout means more work done at the handle.",
+          "Rubbing transfers some mechanical energy into internal energy of the cord and felt. The contact region warms.",
+          "Count the energy used by the operator alongside changes in gravitational potential energy, internal energy and the surroundings. The total stays constant."
         ],
         "mapping": [
-          "Same lift → Same moon, same endpoints.",
-          "Less friction → The same number of turns gets the moon there more easily."
+          "Checking the load → The moon’s pocket contains no cookies",
+          "Evidence of rubbing → The cord hisses and the contact patch feels warmer than the far end of the felt",
+          "A controlled change → After a slight shift of the felt one hand suffices at the same pace and turn count"
         ],
         "boundary": "A warm spot hints at one transfer. A complete accounting requires measurements of work input, energy passed to the surroundings and more.",
         "reflection": "Could you compare the work done on the two lifts from the height alone?"
@@ -989,22 +1059,27 @@
       ],
       "moduleZh": {
         "intro": "为什么冰箱能把热送到较暖的房间？",
-        "diagramTitle": "两次降温",
+        "diagramTitle": "温茶、凉水和冰箱里的热往哪儿走",
         "diagramSteps": [
-          "水盆",
-          "再等一会儿",
-          "冰箱"
+          "找出温差",
+          "估计两侧的熵变",
+          "合计熵变",
+          "解释自发方向",
+          "加入外界做功"
         ],
         "diagramStepNotes": [
-          "茶比水热，茶降温，水升温。",
-          "只要水仍较凉，热就不会自发地从水净流回茶里。",
-          "机器需要外界做功。看整体变化还得计入机器、供电和房间。"
+          "茶比水热，隔着钢壶传热，净热流自然从茶流向水。",
+          "在短短一瞬间，把各自的温度近似看作不变。用同一小份热量分别除以两侧的绝对温度，估计两侧熵变的大小。",
+          "较凉一侧增加的熵大于较热一侧减少的熵。忽略与外界的交换时，整体的熵增加。",
+          "若同样的热量单独反向传回，孤立整体的熵就会减少，这样的过程不会自行发生。",
+          "冰箱靠电能把热从冷处送向暖处，判断总变化要把冰箱和周围也算进去。"
         ],
         "mapping": [
-          "水盆 → 茶比水热，茶降温，水升温。",
-          "冰箱 → 机器需要外界做功。看整体变化还得计入机器、供电和房间。"
+          "温度次序 → 水已经暖了些，温度计仍显示它比茶凉",
+          "变化方向 → 又唱一遍副歌，水温再升，茶温再降",
+          "额外能量 → 小冰箱发出嗡声，后面吹来暖风"
         ],
-        "boundary": "温度近似恒定时可用 ΔS ≈ Q/T 估计一侧熵变，T 用开尔文温度。几次读数不足以算清所有熵变，容器还和空气交换能量。",
+        "boundary": "短时间内一侧温度近似不变时，可用 ΔS ≈ Q/T 估计它的熵变。T 用开尔文温度，吸热时 Q 为正，放热时为负。壶还会和空气交换热量，只凭几次读数算不清整个过程。",
         "reflection": "若房间里的小冰箱一直开着门，判断房间的变化还得把哪些能量算进去？"
       },
       "referencesZh": [
@@ -1046,22 +1121,27 @@
       ],
       "module": {
         "intro": "How can the fridge move heat into a warmer room?",
-        "diagramTitle": "Two ways to cool",
+        "diagramTitle": "Which way does heat flow in the bowl and the fridge?",
         "diagramSteps": [
-          "Bowl",
-          "Wait",
-          "Fridge"
+          "Locate the temperature gap",
+          "Estimate each entropy change",
+          "Add the entropy changes",
+          "Explain the direction",
+          "Include external work"
         ],
         "diagramStepNotes": [
-          "The tea starts warmer. The tea cools and the water warms.",
-          "While the water stays cooler, there is no spontaneous net heat flow back from water to tea.",
-          "The machine needs external work. Include the machine, power supply and room when considering the whole process."
+          "Tea is hotter than the water. Heat flows spontaneously through the steel jug from tea to water overall.",
+          "Over a brief interval treat each temperature as nearly constant. Divide a small amount of heat by each side’s absolute temperature to estimate the size of its entropy change.",
+          "The cooler side gains more entropy than the warmer side loses. With outside exchanges neglected, total entropy rises.",
+          "Reversing only that heat transfer would reduce the entropy of an isolated whole, so it cannot happen spontaneously.",
+          "The fridge uses electricity to move heat from cold to warm. The full account includes the machine and its surroundings."
         ],
         "mapping": [
-          "Bowl → The tea starts warmer. The tea cools and the water warms.",
-          "Fridge → The machine needs external work. Include the machine, power supply and room when considering the whole process."
+          "Temperature order → The water feels warmer yet the thermometer still puts it below the tea",
+          "Direction of change → Over another chorus the water warms further and the tea cools",
+          "An external input → The little fridge hums and warm air comes from behind it"
         ],
-        "boundary": "At nearly constant temperature, ΔS ≈ Q/T estimates the entropy change on one side, with T in kelvins. A few readings miss transfers such as those to the air.",
+        "boundary": "At nearly constant temperature, ΔS ≈ Q/T estimates the entropy change on one side. Use kelvins for T and count heat Q as positive when absorbed and negative when released. The jug also exchanges heat with the air, so a few readings cannot account for the whole process.",
         "reflection": "If a fridge door stays open, which energy transfers matter when considering the room as a whole?"
       },
       "references": [
@@ -1130,23 +1210,28 @@
       ],
       "moduleZh": {
         "intro": "两支箭头指向相反，哪一支应该改？",
-        "diagramTitle": "一号白圈里的三次读数",
+        "diagramTitle": "电场箭头和受力箭头各指什么",
         "diagramSteps": [
-          "正一",
-          "正二",
-          "负一"
+          "固定位置和场源",
+          "用正电荷定方向",
+          "改变电荷量",
+          "改变正负号",
+          "换位置再测"
         ],
         "diagramStepNotes": [
-          "一微库仑正电荷，受力向右两格。",
-          "正电荷加倍，力也加倍，向右四格。",
-          "力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
+          "产生电场的电荷保持不动，先在同一白圈比较几个测试球。",
+          "电场方向取正电荷在这里受电力的方向。正一微库仑向右受力两格，电场就向右。",
+          "在同一外电场里，电力大小与电荷量的绝对值成正比。正二微库仑受力四格。",
+          "负电荷受力与电场反向。负一微库仑的力向左两格，场仍向右。",
+          "电场随位置可能变化，另一白圈的方向要从当地的受力重新判断。"
         ],
         "mapping": [
-          "正一 → 一微库仑正电荷，受力向右两格。",
-          "负一 → 力向左两格。用带符号的力除以带符号的电荷，得出的场仍向右。"
+          "场源不变 → 移走蓝球后，产生场的电荷仍在原处",
+          "同一处两种箭头 → 白贴纸向右，蓝球的受力箭头向左",
+          "空间差异 → 黄球换到远处白圈后，受力两格，斜向右上方"
         ],
         "boundary": "用 E = F/q 推断外电场时，测试电荷非零，且对场源的影响可忽略。力表格数是示意，箭头不代表运动轨迹。",
-        "reflection": "二号白圈里正一受力斜向右上方，若只换成负一，力会指向哪里？"
+        "reflection": "二号白圈里，带正一微库仑电荷的小球受力斜向右上方。换成负一微库仑的小球，力会指向哪里？"
       },
       "referencesZh": [
         {
@@ -1189,23 +1274,28 @@
       ],
       "module": {
         "intro": "Which arrow needs changing when they point opposite ways?",
-        "diagramTitle": "Three readings in circle one",
+        "diagramTitle": "What do the field arrow and force arrow show?",
         "diagramSteps": [
-          "Plus one",
-          "Plus two",
-          "Minus one"
+          "Fix the point and the sources",
+          "Use a positive charge",
+          "Change the magnitude",
+          "Change the sign",
+          "Probe another point"
         ],
         "diagramStepNotes": [
-          "A positive microcoulomb feels two marks of force to the right.",
-          "Doubling the positive charge doubles the force. Four marks right.",
-          "Two marks left. Dividing signed force by signed charge still gives a field to the right."
+          "Keep the source charges still and compare test balls in the same circle.",
+          "The field points along the electric force on a positive charge. A charge of +1 microcoulomb feels two marks to the right, so the field points right.",
+          "In the same external field, force magnitude scales with the absolute charge. At +2 microcoulombs the force measures four marks.",
+          "A negative charge feels a force opposite to the field. At −1 microcoulomb the force points two marks left while the field still points right.",
+          "The field may vary with position. Use the local force to infer the direction in a new circle."
         ],
         "mapping": [
-          "Plus one → A positive microcoulomb feels two marks of force to the right.",
-          "Minus one → Two marks left. Dividing signed force by signed charge still gives a field to the right."
+          "Unchanged sources → The charges producing the field stay put when the blue ball leaves",
+          "Two arrows at one point → The white sticker points right and the blue ball’s force points left",
+          "Variation across space → In the distant circle the yellow ball feels two marks diagonally up and right"
         ],
         "boundary": "Using E = F/q for an external field requires a nonzero test charge with negligible effect on the sources. The gauge uses relative units. Arrows do not trace motion.",
-        "reflection": "In circle two the positive unit charge feels a force diagonally up and right. Where would the force point on a negative unit charge?"
+        "reflection": "At the second circle a +1 μC ball feels a force up and to the right. Which way would the force point on a −1 μC ball?"
       },
       "references": [
         {
@@ -1269,20 +1359,25 @@
       ],
       "moduleZh": {
         "intro": "为什么能有两颗，却不能只留一颗？",
-        "diagramTitle": "六颗星的翻面机关",
+        "diagramTitle": "三根绳怎样限制红星的数目和位置",
         "diagramSteps": [
-          "起初全白",
-          "每次动一对",
-          "再看位置"
+          "写下起点",
+          "看一次操作",
+          "找出不变的性质",
+          "排除不可能的目标",
+          "再查位置限制"
         ],
         "diagramStepNotes": [
-          "零也是偶数。",
-          "每颗星只跟固定的搭档一起翻面，红星数每次加二或减二。",
-          "绳子都没连着邻居。最外一根连的是两端。"
+          "六颗星最初都露白面，红星数是零，属于偶数。",
+          "一根绳只翻自己那一对星星，其他两对保持原样。",
+          "同一对从全白出发，始终同色。每次拉绳使红星总数增加或减少两颗，奇偶性不变。",
+          "无论拉多少次，偶数一直是偶数，所以留不下一颗红星。",
+          "恰好两颗红星时，它们一定由同一根绳控制。要挨在一起，还得有绳连着相邻两颗。"
         ],
         "mapping": [
-          "起初全白 → 零也是偶数。",
-          "再看位置 → 绳子都没连着邻居。最外一根连的是两端。"
+          "规则的关键 → 三根绳各管一对，没有星星归两根绳管",
+          "改变规则的办法 → 木工提出解开一颗，让它单独翻面",
+          "偶数仍有局限 → 逐根查看才发现，没有一根绳连着邻居"
         ],
         "boundary": "偶数是必要条件，不能保证具体位置能实现。解开一颗单独翻，规则就变了。",
         "reflection": "如果开始时已经有一对是红白各一颗，再拉绳会怎样？"
@@ -1325,20 +1420,25 @@
       ],
       "module": {
         "intro": "Why can the crew give him two red stars but never one?",
-        "diagramTitle": "How the six stars turn",
+        "diagramTitle": "How three cords restrict the number and position of red stars",
         "diagramSteps": [
-          "Start with white",
-          "Flip a pair",
-          "Check the positions"
+          "Set the starting state",
+          "Inspect one move",
+          "Find what stays fixed",
+          "Rule out the target",
+          "Check position too"
         ],
         "diagramStepNotes": [
-          "Zero is even.",
-          "Each star has a fixed partner. A pull adds or removes two reds.",
-          "No cord links neighbors. The outside cord links the ends."
+          "All six stars show white, so the red count starts at zero, an even number.",
+          "Each cord flips only its own pair and leaves the other two pairs alone.",
+          "Starting white together, both stars in a pair always match. Each pull adds or removes two reds, preserving parity.",
+          "Any sequence of pulls leaves an even number of reds, so a single red star is impossible.",
+          "Exactly two reds must share one cord. Getting them side by side would require a cord joining neighbors."
         ],
         "mapping": [
-          "Start with white → Zero is even.",
-          "Check the positions → No cord links neighbors. The outside cord links the ends."
+          "The crucial rule → Each cord controls its own pair with no overlap",
+          "A change of rules → The carpenter offers to untie one star so it can turn alone",
+          "The limit of evenness → Tracing all three cords reveals that none joins adjacent stars"
         ],
         "boundary": "An even count is necessary but does not guarantee a particular arrangement. Untying a star changes the rules.",
         "reflection": "What would happen if one pair started with a red star and a white one?"
@@ -1403,20 +1503,25 @@
       ],
       "moduleZh": {
         "intro": "换一卷纸能找到最小的正分数吗？",
-        "diagramTitle": "一直能用的那张纸",
+        "diagramTitle": "假设找到了最小的正分数，会怎样",
         "diagramSteps": [
-          "先承认有冠军",
-          "取一半",
-          "回头看假设"
+          "明确讨论范围",
+          "暂时承认相反说法",
+          "造出另一个候选数",
+          "检查矛盾",
+          "否定原假设"
         ],
         "diagramStepNotes": [
-          "假设有个正分数比别的正分数都小。",
-          "分子不变，分母乘二。新数比零大，比原数小。",
-          "所谓的冠军自己就能给出一个更小的对手。"
+          "要在所有正分数中找最小的一个，候选数可以落在两道刻度之间。",
+          "假设真有一个最小的正分数，把它写成分子、分母都为正整数的分数。",
+          "保留分子，把分母乘二，就得到原数的一半。",
+          "这一半仍大于零，是正分数，又严格小于假定的最小者。",
+          "最小者不能同时还有更小的同类，因此所有正分数中没有最小的一个。"
         ],
         "mapping": [
-          "先承认有冠军 → 假设有个正分数比别的正分数都小。",
-          "回头看假设 → 所谓的冠军自己就能给出一个更小的对手。"
+          "有限刻度的局限 → 百分之一和零之间还能放下二百分之一",
+          "适用于任意候选数 → 妈妈背过身写，女儿连数都没看就写下“你的一半”",
+          "修正结论范围 → 标签改成这把尺上第一个正刻度"
         ],
         "boundary": "如果只比较这把尺上印出的正刻度，百分之一的确最小。它的一半没有印在尺上。",
         "reflection": "在所有正整数中也能用同样的办法吗？"
@@ -1459,20 +1564,25 @@
       ],
       "module": {
         "intro": "Would a longer roll of paper settle the contest?",
-        "diagramTitle": "An answer that always works",
+        "diagramTitle": "What if a smallest positive fraction existed?",
         "diagramSteps": [
-          "Allow a champion",
-          "Take half",
-          "Check the claim"
+          "Define the set",
+          "Assume the opposite",
+          "Construct a candidate",
+          "Check the contradiction",
+          "Reject the assumption"
         ],
         "diagramStepNotes": [
-          "Suppose one positive fraction is smaller than every other one.",
-          "Double the denominator and keep the numerator. The result lies between zero and the original fraction.",
-          "The supposed champion produces a smaller challenger."
+          "Consider all positive fractions, including those between the printed marks.",
+          "Suppose there is a smallest positive fraction. Write it with a positive whole number above and below the bar.",
+          "Keep the numerator and double the denominator to obtain half the original fraction.",
+          "The new fraction is still positive, yet it is strictly smaller than the supposed minimum.",
+          "A minimum cannot have a smaller member in the same set. There is no smallest positive fraction."
         ],
         "mapping": [
-          "Allow a champion → Suppose one positive fraction is smaller than every other one.",
-          "Check the claim → The supposed champion produces a smaller challenger."
+          "Limits of a scale → One two-hundredth fits between zero and one hundredth",
+          "A general construction → Mom hides the number and her daughter can still write “Half of yours”",
+          "A narrower claim → The new label says it is the first positive mark on this ruler"
         ],
         "boundary": "Among the printed positive marks on this ruler, one hundredth really is the smallest. Its half is not printed.",
         "reflection": "Would the same argument work for positive whole numbers?"
@@ -1536,21 +1646,26 @@
         "数学归纳法要有一个站得住的起点，还要能从任意一步推到下一步。一只篮子比零只扣子多一。只要这一排篮子比扣子多一，再添一篮一扣，下一排也保留这个差。"
       ],
       "moduleZh": {
-        "intro": "四十个篮子，库房要拿出多少只扣子？",
-        "diagramTitle": "从第一只接到第四十只",
+        "intro": "四十个篮子一共要几只扣子，手上有五只还差几只？",
+        "diagramTitle": "一排篮子为什么总比扣子多一个",
         "diagramSteps": [
-          "一只篮子",
-          "任意一排再加一只",
-          "算到四十只"
+          "固定连接办法",
+          "验证起点",
+          "假设某一步成立",
+          "推出下一步",
+          "推广到任意长度"
         ],
         "diagramStepNotes": [
-          "没有邻居，零只扣子。",
-          "只在队尾添一处连接。原来的差是一，添完仍是一。",
-          "总共三十九只扣子。已经用掉五只，还要三十四只。"
+          "只排一条直线，相邻两篮之间扣一次，首尾不接。",
+          "只有一个篮子时没有相邻处，零只扣子正好少一个。",
+          "任取一个正整数 n，假设 n 个篮子排好用了 n−1 只扣子。",
+          "末尾再接一个篮子，只多一处连接。原来的 n−1 只加一只，正好是 n 只。",
+          "起点成立，每一步都能推出下一步，所以四十个篮子也只需三十九只扣子。"
         ],
         "mapping": [
-          "一只篮子 → 没有邻居，零只扣子。",
-          "算到四十只 → 总共三十九只扣子。已经用掉五只，还要三十四只。"
+          "起点的证据 → 第一个篮子搬来时，还得等第二个才有地方扣",
+          "归纳步骤的示范 → 第六篮接上第五篮，前面四只扣子原封不动",
+          "扣除已有数量 → 算上备用扣已有五只，还要三十四只"
         ],
         "boundary": "只算一条直排，相邻处各扣一次。仅仅验过前几只，还没有证明往后都成立。",
         "reflection": "四十只篮子如果分成两条不相连的直排，需要多少只扣子？"
@@ -1591,21 +1706,26 @@
         "Mathematical induction needs a starting case and a step that works at any stage. One basket outnumbers zero clips by one. If a row has one more basket than clips, adding one of each keeps the difference at one."
       ],
       "module": {
-        "intro": "How many clips does the storeroom need to supply?",
-        "diagramTitle": "From the first basket to the fortieth",
+        "intro": "How many clips do forty baskets need in all, and how many more after the five already on hand?",
+        "diagramTitle": "Why a row always needs one fewer clip than baskets",
         "diagramSteps": [
-          "One basket",
-          "Extend any row",
-          "Reach forty"
+          "Fix the arrangement",
+          "Check the base case",
+          "Assume a case",
+          "Prove the next case",
+          "Extend the rule"
         ],
         "diagramStepNotes": [
-          "It has no neighbor, so it needs no clip.",
-          "There is one new join at the end. A lead of one stays a lead of one.",
-          "Thirty-nine clips in total. With five in place, thirty-four more are needed."
+          "Make one straight row with a clip between each pair of neighbors and no join across the ends.",
+          "One basket has no neighbor, so zero clips is exactly one fewer.",
+          "For any positive whole number n, suppose a row of n baskets takes n−1 clips.",
+          "Adding a basket at the end creates one new join. The n−1 clips plus one give n clips for n+1 baskets.",
+          "The first case holds and every case leads to the next. Forty baskets therefore need thirty-nine clips."
         ],
         "mapping": [
-          "One basket → It has no neighbor, so it needs no clip.",
-          "Reach forty → Thirty-nine clips in total. With five in place, thirty-four more are needed."
+          "Starting point → The first basket has to wait for the second before anything can be clipped",
+          "An example of the step → The sixth basket joins the fifth without disturbing the first four clips",
+          "Subtract what is on hand → Five clips including the spare leave thirty-four to fetch"
         ],
         "boundary": "This covers one straight row with one clip per join. Checking a few lengths alone cannot establish the rule.",
         "reflection": "How many clips would forty baskets need in two separate straight rows?"
@@ -1669,20 +1789,25 @@
       ],
       "moduleZh": {
         "intro": "那行红字里的八成，究竟是谁的八成？",
-        "diagramTitle": "两次投票，一份出车名单",
+        "diagramTitle": "八成赞成，为什么还差一票",
         "diagramSteps": [
-          "六点收票",
-          "把票箱留到七点",
-          "合起来再数"
+          "明确要问谁",
+          "检查谁能参加",
+          "限定原比例",
+          "对照漏掉的一组",
+          "按规则重新判断"
         ],
         "diagramStepNotes": [
-          "早组二十人，十六票同意，占八成。",
-          "晚组二十人，四票同意，占两成。",
-          "全员回答相同问题。四十人里二十票同意，占一半。"
+          "发车时间关系到全团四十人，早晚两组都应该有机会投票。",
+          "六点收票，刚散场的早组容易投，七点排练的人可能还没下班。",
+          "先收到的二十票中十六票赞成，八成只描述这批投票人。",
+          "晚组回答同一个问题，二十人只有四人同意。到场的时间和能否提前出发可能有关。",
+          "两组合计四十票，二十票赞成，刚好一半。要过半还差一票。"
         ],
         "mapping": [
-          "六点收票 → 早组二十人，十六票同意，占八成。",
-          "合起来再数 → 全员回答相同问题。四十人里二十票同意，占一半。"
+          "选择的痕迹 → 领票簿上二十个签名全来自早组",
+          "时间与意愿相关 → 背大提琴的团员六点半还要在药店交班",
+          "结果影响决定 → 陈澜揭下通知，重新订了七点的车"
         ],
         "boundary": "漏问不等于反对。即便人人都收到票，仍要留意哪些人没答。",
         "reflection": "改成在乐团群里投票，你会先核对哪两份名单？"
@@ -1723,20 +1848,25 @@
       ],
       "module": {
         "intro": "Who exactly made up that eighty percent?",
-        "diagramTitle": "Two rounds and one passenger list",
+        "diagramTitle": "Why 80% in favor still leaves the vote one short",
         "diagramSteps": [
-          "At six",
-          "At seven",
-          "Count everyone"
+          "Define the group",
+          "Check who can take part",
+          "Limit the first percentage",
+          "Compare the missed group",
+          "Apply the rule again"
         ],
         "diagramStepNotes": [
-          "Sixteen out of twenty early players said yes, or 80%.",
-          "Four out of twenty late players said yes, or 20%.",
-          "Everyone answered the same question. Twenty out of forty agreed, or 50%."
+          "Departure affects all forty musicians. Both rehearsal groups need a chance to vote.",
+          "Collecting votes at six catches the early group just as it leaves. Some seven o’clock players may still be at work.",
+          "Sixteen of twenty voted yes. Eighty percent describes those first voters.",
+          "Only four of the twenty late players agree to the same change. Rehearsal time may be linked to being free for an earlier bus.",
+          "Twenty of forty votes are in favor, exactly half and one short of a majority."
         ],
         "mapping": [
-          "At six → Sixteen out of twenty early players said yes, or 80%.",
-          "Count everyone → Everyone answered the same question. Twenty out of forty agreed, or 50%."
+          "Selection in the records → All twenty ballot signatures belong to the early group",
+          "Timing and preference → The cellist is still handing over at the pharmacy at six thirty",
+          "A changed decision → Claire takes down the notice and books the seven o’clock bus"
         ],
         "boundary": "A missing vote is not a no. Even when everyone gets a ballot, check who did not respond.",
         "reflection": "If voting moved to a group chat, which two lists would you compare first?"
@@ -1822,20 +1952,25 @@
       "overallZh": "三个孩子首轮都只投进一个。阿青还没拿出改过的沙包，第二轮的成绩已经上来了。",
       "moduleZh": {
         "intro": "师傅还没动手，平均读数怎么就变了？",
-        "diagramTitle": "三张红签是怎么挑出来的",
+        "diagramTitle": "没修过的三台秤，平均数为何回升",
         "diagramSteps": [
-          "先挑最低的",
-          "原样重称",
-          "看单台"
+          "分清读数的来源",
+          "按首次数值筛选",
+          "复测同一组",
+          "比较组平均",
+          "判断变化的含义"
         ],
         "diagramStepNotes": [
-          "二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
-          "三台平均998克，更接近原来二十台的平均数。",
-          "第三台从996克降到995克，方向正好相反。"
+          "一次读数既会受秤本身偏差的影响，也可能碰上临时波动。",
+          "专挑最低的三台，更容易挑到第一次恰好往下波动的秤。",
+          "下一次还称同一件东西，读数未必又恰好往下跳。",
+          "二十台初次平均一千克，选出的三台平均九百九十五克，复测平均九百九十八克，更接近整体平均。",
+          "只挑首次读数最低的几台，即使没有维修，组平均也可能回升。要判断维修效果还需可比的对照。"
         ],
         "mapping": [
-          "先挑最低的 → 二十台首读平均1000克。最低三台平均995克，里面可能夹着偶然的低读数。",
-          "看单台 → 第三台从996克降到995克，方向正好相反。"
+          "波动的线索 → 同一台秤早上连称两次，差了两克",
+          "没有维修介入 → 维修车还没到，三台秤原地复测，没有调过",
+          "个体可以反向变化 → 最后一台从九百九十六克降到九百九十五克"
         ],
         "boundary": "这是平均趋势。一次复测不能排除环境变化、设备偏差等原因，也不能认定秤合格。",
         "reflection": "只把首轮最低的秤送修，回来读数升了。还需要什么对照？"
@@ -1857,20 +1992,25 @@
       "overall": "Three children hit the bucket just once in their first round. Their scores rise on a second go while the new beanbags stay in the drawer.",
       "module": {
         "intro": "How did the average change before the repairman got to work?",
-        "diagramTitle": "Who got a red tag?",
+        "diagramTitle": "Why the average reading rises before any repairs",
         "diagramSteps": [
-          "Pick the lowest",
-          "Repeat unchanged",
-          "Check one scale"
+          "Separate sources of variation",
+          "Select by the first result",
+          "Retest the same group",
+          "Compare averages",
+          "Interpret the change"
         ],
         "diagramStepNotes": [
-          "Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
-          "The three now averaged 998 g, nearer the original overall mean.",
-          "The third reading fell from 996 g to 995 g."
+          "A reading may reflect a lasting bias in a scale as well as a temporary fluctuation.",
+          "Picking the three lowest readings makes it especially likely that some were caught on a downward swing.",
+          "Even with the same weight, that downward fluctuation need not repeat.",
+          "All twenty scales initially averaged 1,000 g. The selected three went from 995 g to 998 g on average, closer to the overall mean.",
+          "When the lowest readings determine which scales to retest, the group average can rise without repairs. Assessing a repair would need a comparable group."
         ],
         "mapping": [
-          "Pick the lowest → Twenty first readings averaged 1,000 g. The lowest three averaged 995 g and may have included chance dips.",
-          "Check one scale → The third reading fell from 996 g to 995 g."
+          "Evidence of variation → Two morning readings on one scale differed by two grams",
+          "No intervention → The three scales stayed in place untouched for a retest before the truck arrived",
+          "An individual exception → The last scale dropped from 996 g to 995 g"
         ],
         "boundary": "This is an average tendency. A single retest cannot rule out changes in conditions or persistent faults, or certify accuracy.",
         "reflection": "If only the lowest scales get repairs and later read higher, what comparison would help?"
@@ -1934,21 +2074,26 @@
         "贝叶斯更新是根据新线索调整原来的概率。随手抽到一把，来自楼上的机会是四分之一。看到蓝胶带后，十把符合线索的椅子里有五把来自楼上，机会就升到二分之一。"
       ],
       "moduleZh": {
-        "intro": "楼上更常见蓝胶带，这把椅子就更可能来自楼上吗？",
-        "diagramTitle": "看见蓝胶带前后",
+        "intro": "看到了蓝胶带，这把椅子来自楼上的可能性就比楼下大了吗？",
+        "diagramTitle": "一圈蓝胶带怎样把三比一变成平手",
         "diagramSteps": [
-          "抽签时",
-          "看见蓝带",
-          "重新比较"
+          "算原来的机会",
+          "比较线索出现的比例",
+          "结合两批的大小",
+          "缩小比较范围",
+          "更新判断"
         ],
         "diagramStepNotes": [
-          "四十把里楼上十把，楼下三十把。",
-          "楼上有一半缠蓝带，楼下只有六分之一。换成把数，各是五把。",
-          "只看十把缠蓝带的椅子，两个来源各占一半。"
+          "四十把椅子等可能地抽到一把，楼下三十把，楼上十把，原先楼下占四分之三。",
+          "楼上十把有五把缠蓝带，楼下三十把也有五把。蓝带在楼上那批更常见。",
+          "楼上十把乘二分之一，楼下三十把乘六分之一，各有五把符合线索。",
+          "已看见蓝带，候选只剩这十把。楼上和楼下各占五把。",
+          "来自楼上的概率由四分之一升到二分之一，仍然无法单凭蓝带断定归属。"
         ],
         "mapping": [
-          "抽签时 → 四十把里楼上十把，楼下三十把。",
-          "重新比较 → 只看十把缠蓝带的椅子，两个来源各占一半。"
+          "起点公平 → 四十把椅子打乱后，志愿者抽签分座位",
+          "证据可查 → 弟弟一早就在借条上分两处记下缠蓝带的数量",
+          "条件改变 → 椅脚胶带翘起来，姐姐遮住借条上的十和三十，重新数有蓝带的椅子"
         ],
         "boundary": "每把椅子被抽中的机会相同，胶带也没换过。反复看同一条胶带不会增加独立证据。",
         "reflection": "如果发现椅子没缠蓝胶带，来自楼上的机会是多少？"
@@ -1988,21 +2133,26 @@
         "Bayesian updating revises an initial probability in light of evidence. A randomly drawn chair has a one-in-four chance of coming from upstairs. Once we see blue tape, five of the ten matching chairs are from upstairs, raising the chance to one in two."
       ],
       "module": {
-        "intro": "Blue tape is more common upstairs. Is this taped chair more likely to come from upstairs?",
-        "diagramTitle": "Before and after the blue tape",
+        "intro": "With blue tape in view, is upstairs now more likely than downstairs?",
+        "diagramTitle": "How blue tape turns three-to-one odds into a tie",
         "diagramSteps": [
-          "Draw a seat",
-          "Check the tape",
-          "Compare again"
+          "Start with the original chances",
+          "Compare clue frequencies",
+          "Account for group size",
+          "Narrow the comparison",
+          "Update the estimate"
         ],
         "diagramStepNotes": [
-          "Ten of forty chairs came from upstairs, thirty from downstairs.",
-          "Half upstairs and one sixth downstairs have tape. That makes five from each room.",
-          "Each room supplied half the ten matching chairs."
+          "All forty chairs have an equal chance of selection. Thirty are from downstairs and ten from upstairs, giving downstairs a three-in-four chance.",
+          "Five of ten upstairs chairs have blue tape and five of thirty downstairs chairs do. The tape is more common upstairs.",
+          "Ten times one half upstairs and thirty times one sixth downstairs both give five matching chairs.",
+          "Seeing blue tape leaves ten possible chairs. Five come from each room.",
+          "The chance of upstairs rises from one quarter to one half. The tape alone leaves the two rooms equally likely."
         ],
         "mapping": [
-          "Draw a seat → Ten of forty chairs came from upstairs, thirty from downstairs.",
-          "Compare again → Each room supplied half the ten matching chairs."
+          "Equal selection → The volunteers draw lots after all forty chairs are mixed up",
+          "Documented evidence → The brother records the taped counts for each room on the loan sheet",
+          "A new condition → When a loose end reveals tape on the leg, the sister covers the original totals and counts only taped chairs"
         ],
         "boundary": "This assumes equal chances of selection and unchanged tape. Looking again at the same tape adds no independent evidence.",
         "reflection": "If the chair had no blue tape, what would be the chance it came from upstairs?"

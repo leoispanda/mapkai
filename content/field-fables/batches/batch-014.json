@@ -72,44 +72,70 @@
       },
       "moduleZh": {
         "intro": "为什么亮一点有用，再亮一点又坏了事？",
-        "diagramTitle": "后排的两个发现",
+        "diagramTitle": "找到同时满足两个条件的亮度",
         "diagramSteps": [
-          "红点",
-          "白点",
-          "两点之间"
+          "先分清两个结果",
+          "找够亮的一端",
+          "找过亮的一端",
+          "找重叠的范围",
+          "交代观察条件"
         ],
         "diagramStepNotes": [
-          "狐狸的尖耳朵看得清了。",
-          "本来要藏住的兔耳朵也能看见了。",
-          "这次排练中，后排看得见狐狸，又没提早发现兔子。"
+          "狐狸该被看见，兔子还要藏着。",
+          "后排观众认得出狐狸，预期效果才出现。",
+          "兔耳朵提前露出来，另一种结果也出现了。",
+          "留下能认出狐狸又没发现兔子的那些亮度。",
+          "这段范围来自这次舞台布置和后排的视角。"
         ],
         "mapping": [
-          "红点 → 狐狸的尖耳朵看得清了。",
-          "两点之间 → 这次排练中，后排看得见狐狸，又没提早发现兔子。"
+          "希望得到的效果 → 观众认出狐狸的尖耳朵",
+          "想避免的结果 → 白兔在出场前被发现",
+          "限定条件 → 坐在后排的人报告看到了什么"
         ],
         "boundary": "灯光只是类比。实际获益和风险受药物、所看作用和个体等因素影响，变化也未必有清楚分界。用药判断需要专业评估。",
         "reflection": "若改坐到台侧，你认为该请观众分别报告哪两件事？"
       },
       "module": {
         "intro": "Why did a little more light help at first and then spoil the scene?",
-        "diagramTitle": "Two discoveries from the back row",
+        "diagramTitle": "Which light levels meet both conditions?",
         "diagramSteps": [
-          "Red dot",
-          "White dot",
-          "Between the dots"
+          "Separate two outcomes",
+          "Find enough light",
+          "Find too much light",
+          "Locate the overlap",
+          "State the conditions"
         ],
         "diagramStepNotes": [
-          "The fox’s ears become clear.",
-          "The hidden rabbit’s ear becomes visible too.",
-          "In this rehearsal the fox is visible and the rabbit stays hidden."
+          "The fox should appear while the rabbit stays hidden.",
+          "The desired effect begins when the back row can recognise the fox.",
+          "A rabbit ear appears early, revealing the second outcome.",
+          "Keep levels where the fox is recognisable and the rabbit still unseen.",
+          "That range belongs to this stage arrangement and viewing position."
         ],
         "mapping": [
-          "Red dot → The fox’s ears become clear.",
-          "Between the dots → In this rehearsal the fox is visible and the rabbit stays hidden."
+          "Desired effect → Viewers recognise the pointed fox ears.",
+          "Unwanted effect → The rabbit is spotted before its entrance.",
+          "Observation conditions → The report comes from the back row."
         ],
         "boundary": "Lighting is an analogy. Benefits and risks depend on the drug, outcome and individual, and may have no sharp dividing lines. Medication decisions require professional assessment.",
         "reflection": "From a side seat, which two things would you ask a viewer to report separately?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L109-1",
+          "citation": "Setting and Implementing Standards for Narrow Therapeutic Index Drugs",
+          "url": "https://www.fda.gov/drugs/cder-conversations/setting-and-implementing-standards-narrow-therapeutic-index-drugs",
+          "use": "治疗范围与获益、风险之间的关系，舞台亮度只作类比。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L109-1",
+          "citation": "Setting and Implementing Standards for Narrow Therapeutic Index Drugs",
+          "url": "https://www.fda.gov/drugs/cder-conversations/setting-and-implementing-standards-narrow-therapeutic-index-drugs",
+          "use": "Therapeutic range, benefit and risk. Stage lighting is an analogy only."
+        }
+      ]
     },
     {
       "id": "0916-pharmacokinetics",
@@ -178,44 +204,70 @@
       },
       "moduleZh": {
         "intro": "一封信可以是刚到的第一封，也可以是还没走的最后一封。",
-        "diagramTitle": "桌子之外",
+        "diagramTitle": "桌上的信少了，可能去了哪里",
         "diagramSteps": [
-          "进入",
-          "分开和变化",
-          "离开"
+          "对准时刻",
+          "看进入",
+          "看去向",
+          "看状态",
+          "看是否离开"
         ],
         "diagramStepNotes": [
-          "快道第一声铃时已到四封，慢道才到一封。",
-          "侧架上的信换了位置，盖蓝戳的信换了状态。",
-          "出了门才算离开邮局。门口邮袋里还有一封在等。"
+          "在同一声铃响时比较两条通道。",
+          "快道到了四封，慢道只到一封。",
+          "一封转到侧架，离开了桌面，却还在邮局。",
+          "蓝戳改变了信的标记，数没盖戳的信时就会少一封。",
+          "邮袋还在门内，过了门才算离开整个邮局。"
         ],
         "mapping": [
-          "进入 → 快道第一声铃时已到四封，慢道才到一封。",
-          "离开 → 出了门才算离开邮局。门口邮袋里还有一封在等。"
+          "吸收的类比 → 沿通道来到桌面",
+          "分布和代谢的区别 → 信从桌面移到侧架，改变的是位置，盖戳改变状态",
+          "排泄的类比 → 跨出邮局大门"
         ],
         "boundary": "这些过程可能同时发生。信封数量和药物浓度不同，转化后的物质也可能有作用，不能据此判断用药。",
         "reflection": "如果只能多拍一处，你会挑哪儿，想弄清哪件事？"
       },
       "module": {
         "intro": "One letter could be the first to arrive or the last to go.",
-        "diagramTitle": "Beyond the desk",
+        "diagramTitle": "Where might the missing letters be?",
         "diagramSteps": [
-          "Arrivals",
-          "Movement and change",
-          "Departure"
+          "Match the time",
+          "Track arrival",
+          "Track location",
+          "Track change",
+          "Check the exit"
         ],
         "diagramStepNotes": [
-          "By the first bell four have arrived down the fast chute and one down the slow one.",
-          "A letter on a shelf has moved. A stamped letter has changed state.",
-          "Only the letter through the door has left the building. A stamped letter in the mailbag is still waiting."
+          "Compare the two chutes at the same bell.",
+          "Four letters arrive by the fast chute and one by the slow one.",
+          "A letter on the side shelf has left the desk but remains inside.",
+          "A blue stamp takes a letter out of the unstamped count.",
+          "A bag indoors still counts. Only crossing the doorway takes a letter outside."
         ],
         "mapping": [
-          "Arrivals → By the first bell four have arrived down the fast chute and one down the slow one.",
-          "Departure → Only the letter through the door has left the building. A stamped letter in the mailbag is still waiting."
+          "Absorption analogy → Arrival on the desk.",
+          "Distribution versus metabolism → Moving a letter to the side shelf changes its location. Stamping changes state.",
+          "Excretion analogy → Leaving through the post office door."
         ],
         "boundary": "These processes can overlap. Letter counts differ from drug concentrations, and transformed substances may still have effects. The analogy cannot guide medication use.",
         "reflection": "If you could photograph one other place, which would you pick and what would you hope to learn?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L110-1",
+          "citation": "Pharmacokinetics",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
+          "use": "吸收、分布、代谢、排泄和浓度随时间的变化。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L110-1",
+          "citation": "Pharmacokinetics",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557744/",
+          "use": "Absorption, distribution, metabolism, excretion and concentration over time."
+        }
+      ]
     },
     {
       "id": "0916-drug-interactions",
@@ -282,44 +334,82 @@
       },
       "moduleZh": {
         "intro": "为什么分别看，每片都透光，放到一起却黑了？",
-        "diagramTitle": "尾巴的缺口",
+        "diagramTitle": "两片都透光，叠起来为什么变暗",
         "diagramSteps": [
-          "一片",
-          "两片交叉",
-          "转动一片"
+          "分开观察",
+          "看第一片的作用",
+          "再看第二片",
+          "转到垂直",
+          "重新对齐"
         ],
         "diagramStepNotes": [
-          "两片各自单用，都看得见小鱼。",
-          "一横一竖，透过的光少，鱼和背景难以分开。",
-          "两片的透光方向越来越接近，小鱼又能看清了。"
+          "单独透过任何一片都能看见鱼。",
+          "透过它的光有了特定的偏振方向。",
+          "这一片接到的是第一片已经筛过的光。",
+          "两个透光方向成直角时，剩下的光很少。",
+          "方向逐渐接近，鱼和背景又容易分清了。"
         ],
         "mapping": [
-          "一片 → 两片各自单用，都看得见小鱼。",
-          "转动一片 → 两片的透光方向越来越接近，小鱼又能看清了。"
+          "单用结果 → 分别举起两片，小鱼都在",
+          "组合条件 → 两片上的线一横一竖",
+          "改变条件再看 → 只转动一片，鱼尾巴又出现了"
         ],
         "boundary": "偏光片只用来说明组合后的结果可能改变。实际药物是否相互影响、影响方式和程度均需依据完整记录和专业证据评估。",
         "reflection": "要把这个小戏法教给朋友，除了两片的颜色，你还得告诉他什么？"
       },
       "module": {
         "intro": "How can each filter pass light when the pair looks dark?",
-        "diagramTitle": "The nick in the tail",
+        "diagramTitle": "Why do two transparent filters darken the fish?",
         "diagramSteps": [
-          "One at a time",
-          "Crossed",
-          "Turn one"
+          "Test separately",
+          "Consider the first filter",
+          "Follow the light",
+          "Cross the axes",
+          "Bring them into line"
         ],
         "diagramStepNotes": [
           "The fish is visible through either filter alone.",
-          "With the lines at right angles, so little light gets through that the fish blends into the background.",
-          "As the axes line up, the fish becomes easier to see."
+          "Light emerging from it has a particular direction of polarisation.",
+          "The second filter receives light already selected by the first.",
+          "At right angles very little light passes through both.",
+          "As their axes align, the fish stands out from its background again."
         ],
         "mapping": [
-          "One at a time → The fish is visible through either filter alone.",
-          "Turn one → As the axes line up, the fish becomes easier to see."
+          "Individual effect → Each filter leaves the fish visible.",
+          "Combined condition → One line runs across, the other up and down.",
+          "Change one condition → Turning one filter brings the tail back."
         ],
         "boundary": "The filters illustrate how combinations can change an outcome. Real drug interactions, their mechanisms and their extent require professional assessment with full information and evidence.",
         "reflection": "Besides the colour of the filters, what would a friend need to know to perform the trick?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L111-1",
+          "citation": "Drug Interactions & Labeling",
+          "url": "https://www.fda.gov/drugs/development-resources/drug-interactions-labeling",
+          "use": "药物相互作用的类型与评估，偏光片只说明组合会改变结果。"
+        },
+        {
+          "id": "batch-014-L111-2",
+          "citation": "Examples of Drugs that Interact with CYP Enzymes and Transporter Systems",
+          "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+          "use": "涉及酶和转运体的相互作用实例。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L111-1",
+          "citation": "Drug Interactions & Labeling",
+          "url": "https://www.fda.gov/drugs/development-resources/drug-interactions-labeling",
+          "use": "Types and assessment of drug interactions. The filters illustrate only a change in a combined effect."
+        },
+        {
+          "id": "batch-014-L111-2",
+          "citation": "Examples of Drugs that Interact with CYP Enzymes and Transporter Systems",
+          "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+          "use": "Examples of interactions involving enzymes and transporters."
+        }
+      ]
     },
     {
       "id": "0917-contextual-effects",
@@ -387,44 +477,70 @@
       },
       "moduleZh": {
         "intro": "第一张歪线和第二张直线中间发生了什么？",
-        "diagramTitle": "值不值得订十支",
+        "diagramTitle": "怎样看出金笔额外帮了多少忙",
         "diagramSteps": [
-          "第一次",
-          "第二次",
-          "抽签比较"
+          "先记前后差别",
+          "列出一起变的事",
+          "问一个更窄的问题",
+          "比较两组的进步",
+          "限制结论"
         ],
         "diagramStepNotes": [
-          "普通笔，椅子还在换。",
-          "换了金笔，也坐稳了，看过示范，练过一次。",
-          "两组在相同安排下进步相近，没看出金笔明显占优。"
+          "第二次写得更好，同时换了笔。",
+          "椅子稳了，看过示范，也有了第一次的经验。",
+          "其他安排相近时，用不同的笔还会差多少？",
+          "各组都跟自己的起点比，再把进步幅度放在一起。",
+          "两组进步相近，这里看不出金笔有明显的额外优势。"
         ],
         "mapping": [
-          "第一次 → 普通笔，椅子还在换。",
-          "抽签比较 → 两组在相同安排下进步相近，没看出金笔明显占优。"
+          "情境 → 普通笔那一轮还在换椅子",
+          "既往经验 → 拿金笔时已经写过一回",
+          "比较依据 → 第二次试写有了用另一种笔的同伴作对照"
         ],
         "boundary": "小组试写不能说明两种笔永远一样好，也分不出示范、椅子和练习各帮了多少忙，更不能证明任何医疗效果。",
         "reflection": "如果你最想知道示范有没有用，会让两组分别做什么？"
       },
       "module": {
         "intro": "What happened between a crooked line and a straight one?",
-        "diagramTitle": "Ten pencils on order",
+        "diagramTitle": "How much did the gold pencil add?",
         "diagramSteps": [
-          "First try",
-          "Second try",
-          "Draw lots"
+          "Notice the change",
+          "List what else changed",
+          "Narrow the question",
+          "Compare improvements",
+          "Stay within the evidence"
         ],
         "diagramStepNotes": [
-          "An ordinary pencil while a chair is being changed.",
-          "A gold pencil, steady seat, demonstration and previous attempt.",
-          "Under similar conditions both groups improved by about the same amount. The gold pencil showed no clear advantage here."
+          "The writing improved after a change of pencil.",
+          "A steady chair, a demonstration and one attempt all came with it.",
+          "With other conditions similar, would the pencil still make a difference?",
+          "Measure each group from its own starting point, then compare the gains.",
+          "Similar gains show no clear extra advantage for gold here."
         ],
         "mapping": [
-          "First try → An ordinary pencil while a chair is being changed.",
-          "Draw lots → Under similar conditions both groups improved by about the same amount. The gold pencil showed no clear advantage here."
+          "Context → The chair was being changed during the first attempt.",
+          "Experience → The writer had practised before using gold.",
+          "Comparison → Another group writes with a different pencil under similar conditions."
         ],
         "boundary": "This small exercise cannot establish permanent equivalence, isolate each contribution or demonstrate a medical effect.",
         "reflection": "If you wanted to test the demonstration itself, what would each group do?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L112-1",
+          "citation": "Placebo Effect",
+          "url": "https://www.nccih.nih.gov/health/placebo-effect",
+          "use": "期待、经验和所处情境怎样影响观察到的反应。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L112-1",
+          "citation": "Placebo Effect",
+          "url": "https://www.nccih.nih.gov/health/placebo-effect",
+          "use": "Expectations, past experience and context in observed responses."
+        }
+      ]
     },
     {
       "id": "0917-evidence-hierarchy",
@@ -497,44 +613,70 @@
       },
       "moduleZh": {
         "intro": "换个问题，桌上哪张纸该挪到最上头？",
-        "diagramTitle": "印刷厂在等",
+        "diagramTitle": "先看要回答什么，再挑证据",
         "diagramSteps": [
-          "转错几次",
-          "为什么没找电梯",
-          "傍晚门开不开"
+          "比较效果",
+          "检查方法",
+          "追问原因",
+          "判断能否借用",
+          "核实当前安排"
         ],
         "diagramStepNotes": [
-          "看本馆试走怎么分组、怎么计数。",
-          "访谈里有人提到楼梯符号。可以从那里查起。",
-          "便签提醒一次未能开门，下一次能推开。还需核实下周安排。"
+          "哪版图少走错路，要看可比的人怎样试走。",
+          "抽签分组，再用相同标准计数，比较才有依据。",
+          "访谈能指出哪个符号值得重看。",
+          "综述里的场地和读者跟本馆有多像？",
+          "问下周开不开门，得看值班表并向现场确认。"
         ],
         "mapping": [
-          "转错几次 → 看本馆试走怎么分组、怎么计数。",
-          "傍晚门开不开 → 便签提醒一次未能开门，下一次能推开。还需核实下周安排。"
+          "比较证据 → 本馆记录了两组走错的次数",
+          "解释线索 → 有人特意提到楼梯符号",
+          "时效 → 便签记的是上一次没推开的门"
         ],
         "boundary": "同类研究也要看有没有偏差、估计有多精确、结果是否一致、能否用于眼前的情况。一位读者的经历不能说明有多少人都这样。",
         "reflection": "要知道多少读者错过了电梯，需要再收集哪种记录？"
       },
       "module": {
         "intro": "Which paper belongs on top for each question?",
-        "diagramTitle": "The printer is waiting",
+        "diagramTitle": "Let the question guide the evidence",
         "diagramSteps": [
-          "Wrong turns",
-          "Why miss the lift?",
-          "Evening access"
+          "Compare effects",
+          "Check the method",
+          "Ask why",
+          "Check relevance",
+          "Verify current plans"
         ],
         "diagramStepNotes": [
-          "Check how the local test assigned visitors and counted mistakes.",
-          "A reader mentioned a stairs symbol. That offers a lead.",
-          "A note records a failed attempt. The next check succeeded. Next week’s schedule still needs checking."
+          "Which map causes fewer wrong turns? Look at comparable walks.",
+          "Drawing lots and counting mistakes the same way support a fair comparison.",
+          "An interview can point to a symbol worth examining.",
+          "How closely do the sites and visitors in the review resemble this library?",
+          "For next week’s opening, check the rota and confirm locally."
         ],
         "mapping": [
-          "Wrong turns → Check how the local test assigned visitors and counted mistakes.",
-          "Evening access → A note records a failed attempt. The next check succeeded. Next week’s schedule still needs checking."
+          "Comparative evidence → The library counted wrong turns in both groups.",
+          "Clue to an explanation → A reader mentioned the stairs symbol.",
+          "Timeliness → The note describes a door that failed to open on an earlier visit."
         ],
         "boundary": "Even within a study type consider bias, precision, consistency and relevance. One interview cannot estimate the proportion who had the same problem.",
         "reflection": "What record could help you estimate how often readers missed the lift?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L113-1",
+          "citation": "The GRADE approach, Part 1",
+          "url": "https://www.bmj.com/content/389/bmj-2024-081903",
+          "use": "研究设计和偏差等因素怎样影响证据的可信程度。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L113-1",
+          "citation": "The GRADE approach, Part 1",
+          "url": "https://www.bmj.com/content/389/bmj-2024-081903",
+          "use": "Study design, bias and other considerations in judging certainty of evidence."
+        }
+      ]
     },
     {
       "id": "0917-herb-drug-interactions",
@@ -605,44 +747,70 @@
       },
       "moduleZh": {
         "intro": "表上三样都没换，还少记了什么？",
-        "diagramTitle": "同一只蓝戳",
+        "diagramTitle": "同一只戳，换张垫纸会怎样",
         "diagramSteps": [
-          "看大字",
-          "补做比较",
-          "回到旧票"
+          "界定结果",
+          "补上遗漏",
+          "分清材料",
+          "单独换一项",
+          "区分可能和实情"
         ],
         "diagramStepNotes": [
-          "两包都写着包装用，纸的软硬却不同。",
-          "同摞票、同一只戳，垫软纸那张有半个圈发淡。",
-          "试出一种可能影响，仍不知道最早那张底下垫的是什么。"
+          "先看印圈哪一部分显得淡。",
+          "除了票和戳，下面还垫了一层纸。",
+          "正面大字相同，侧面的说明才分得清两包纸。",
+          "同摞票用同一只戳，试过软纸、裸托盘和硬纸。",
+          "重现了淡印，还得查最早那张票当时垫的是什么。"
         ],
         "mapping": [
-          "看大字 → 两包都写着包装用，纸的软硬却不同。",
-          "回到旧票 → 试出一种可能影响，仍不知道最早那张底下垫的是什么。"
+          "记录缺口 → 原先漏了垫纸",
+          "共同出现的条件 → 软垫纸配上原来的戳",
+          "证据限度 → 试盖的半个淡圈不能替旧票补出记录"
         ],
         "boundary": "玩具邮局只演示可能遗漏的一项。真实相互作用需要专业人员结合具体产品、完整记录和证据评估，不能从先后顺序推断。",
         "reflection": "除了拍下包装，你想让新登记表多留哪一栏？"
       },
       "module": {
         "intro": "Three entries match. What’s missing?",
-        "diagramTitle": "The same blue stamp",
+        "diagramTitle": "Same stamp, different backing",
         "diagramSteps": [
-          "Big print",
-          "Comparison",
-          "Earlier ticket"
+          "Describe the result",
+          "Find the missing item",
+          "Identify it precisely",
+          "Vary one thing",
+          "Separate possibility from history"
         ],
         "diagramStepNotes": [
-          "Both packs say packing paper, but one sheet is softer.",
-          "With tickets from one pile and the same stamp, the print on the soft backing came out partly faint.",
-          "One possible influence has emerged. The original backing is still unknown."
+          "Identify the faint part of the ring.",
+          "A sheet of paper lay beneath the ticket.",
+          "The fronts match. The side labels distinguish the two packs.",
+          "Keep the stamp and tickets the same. Try soft paper, a bare tray and stiff paper.",
+          "The faint mark can recur. The original backing remains unknown."
         ],
         "mapping": [
-          "Big print → Both packs say packing paper, but one sheet is softer.",
-          "Earlier ticket → One possible influence has emerged. The original backing is still unknown."
+          "Missing record → The backing sheet went unrecorded.",
+          "Combination → The old stamp meets the softer paper.",
+          "Limit of the test → A faint half circle cannot supply the missing detail from that morning."
         ],
         "boundary": "The play post office illustrates an omission. Actual interactions need professional assessment based on specific products, complete records and evidence. Timing alone cannot establish cause.",
         "reflection": "Besides photographing the packs, which field would you add to the log?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L114-1",
+          "citation": "Herb-Drug Interactions",
+          "url": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions?nav=tw",
+          "use": "草药产品与药物相互影响的可能性和证据局限。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L114-1",
+          "citation": "Herb-Drug Interactions",
+          "url": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions?nav=tw",
+          "use": "Possible interactions involving herbal products and limits of the evidence."
+        }
+      ]
     },
     {
       "id": "0921-person-centred-care",
@@ -713,44 +881,70 @@
       },
       "moduleZh": {
         "intro": "卡片上留白，留给谁来决定？",
-        "diagramTitle": "一起寄出这封信",
+        "diagramTitle": "一张卡片，哪些地方该帮忙",
         "diagramSteps": [
-          "先问",
-          "分着做",
-          "再商量"
+          "问意义",
+          "拆开任务",
+          "逐项商量",
+          "安排支持",
+          "下次再问"
         ],
         "diagramStepNotes": [
-          "让宋姨说出妹妹最想看见的称呼。",
-          "宋姨用熟悉的笔写小名，小林到能保留隐私的地方帮她写地址。",
-          "同事接手其他人的卡片。下次需要多少帮助，还得重新问。"
+          "宋姨盼妹妹认出自己的笔迹。",
+          "写小名和抄地址，需要的帮助不同。",
+          "让她挑想自己写的字，也说清哪部分愿意交给别人。",
+          "小林找个能保密的地方帮她，其他卡片有人接手。",
+          "时间和想法都可能变，今天的分工只管今天。"
         ],
         "mapping": [
-          "先问 → 让宋姨说出妹妹最想看见的称呼。",
-          "再商量 → 同事接手其他人的卡片。下次需要多少帮助，还得重新问。"
+          "本人目标 → 小名里那个熟悉的弯",
+          "选择权 → 宋姨拿惯用的笔，地址请人代写",
+          "隐私 → 把写地址的地方挪开"
         ],
         "boundary": "安排还要考虑资源和别人的需要。说明可选办法、征得同意并保护隐私，随本人目标和处境调整。",
         "reflection": "如果宋姨下次想自己写更多，收信时间又快到了，可以一起商量哪些选择？"
       },
       "module": {
         "intro": "Who decides what goes in that space?",
-        "diagramTitle": "Sending the card together",
+        "diagramTitle": "Where is help welcome on this card?",
         "diagramSteps": [
-          "Ask",
-          "Share the work",
-          "Ask again"
+          "Ask what matters",
+          "Separate tasks",
+          "Agree each part",
+          "Arrange support",
+          "Ask again next time"
         ],
         "diagramStepNotes": [
-          "Find out which greeting Mrs Song wants her sister to see.",
-          "She writes the nickname with a familiar pen. Lin helps with the address away from other listeners.",
-          "A colleague helps the others. Next time the amount of help may change."
+          "Mrs Song wants her sister to recognise her handwriting.",
+          "A nickname and an address call for different kinds of help.",
+          "Ask which words she wants to write and which she wants to hand over.",
+          "Lin finds a private spot while a colleague helps with other cards.",
+          "Time and preferences may change. Today’s arrangement is for today."
         ],
         "mapping": [
-          "Ask → Find out which greeting Mrs Song wants her sister to see.",
-          "Ask again → A colleague helps the others. Next time the amount of help may change."
+          "Personal aim → The familiar curve in a nickname.",
+          "Choice → She keeps her own pen and asks for help with the address.",
+          "Privacy → The address is written away from other listeners."
         ],
         "boundary": "Resources and other people’s needs matter too. Explain the options, seek consent, respect privacy and revisit arrangements as goals or circumstances change.",
         "reflection": "If Mrs Song wants to write more next time and collection is near, what options could they discuss?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L115-1",
+          "citation": "Integrated Care for Older People guidance",
+          "url": "https://www.who.int/publications/i/item/integrated-care-for-older-people-%28-icope%29-guidance-for-person-centred-assessment-and-pathways-in-primary-care",
+          "use": "以本人重视的事情为起点进行评估和协调。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L115-1",
+          "citation": "Integrated Care for Older People guidance",
+          "url": "https://www.who.int/publications/i/item/integrated-care-for-older-people-%28-icope%29-guidance-for-person-centred-assessment-and-pathways-in-primary-care",
+          "use": "Assessment and coordination around the person’s priorities."
+        }
+      ]
     },
     {
       "id": "0921-dignity-of-risk",
@@ -817,44 +1011,70 @@
       },
       "moduleZh": {
         "intro": "那两次一起坐车帮了什么忙？",
-        "diagramTitle": "一杯茶的约定",
+        "diagramTitle": "怎样让一次出行由自己决定",
         "diagramSteps": [
-          "本人的打算",
-          "一起试",
-          "重新选择"
+          "先听愿望",
+          "听具体顾虑",
+          "一起试乘",
+          "谈备用办法",
+          "留住选择"
         ],
         "diagramStepNotes": [
-          "想自己去，又担心错站和雨天出行。",
-          "选人少的班次，看报站屏，商量下雨或延误时怎么办。",
-          "这次自己去，晚点就联系姐姐。别的时候仍能改期或请人同行。"
+          "想去姐姐家，坐下就能喝杯茶。",
+          "错过站和赶上下雨，是两件不同的担心。",
+          "在人少的时候看看报站屏能帮上多少忙。",
+          "下雨可以换天，晚点可以联系姐姐，也能请人同行。",
+          "试过路线、了解可能的麻烦后，由本人决定这一次怎么走。"
         ],
         "mapping": [
-          "本人的打算 → 想自己去，又担心错站和雨天出行。",
-          "重新选择 → 这次自己去，晚点就联系姐姐。别的时候仍能改期或请人同行。"
+          "日常价值 → 想去时就能探望姐姐",
+          "需要的支持 → 有人陪着试坐了两趟",
+          "决定可以改变 → 这次独自出门，下一次仍然能另约"
         ],
         "boundary": "支持应与具体人、情境和可能后果相称，也要顾及他人。一次出行不能决定今后每一次该怎么做。",
         "reflection": "如果下一次想去不熟悉的地方，先听听本人有哪些顾虑、想要哪些支持？"
       },
       "module": {
         "intro": "What do the rides together make possible?",
-        "diagramTitle": "A cup of tea with a sister",
+        "diagramTitle": "Who gets to decide about the trip?",
         "diagramSteps": [
-          "Personal aim",
-          "Try together",
-          "Choose again"
+          "Start with the wish",
+          "Name the worries",
+          "Try the route together",
+          "Discuss alternatives",
+          "Keep the choice open"
         ],
         "diagramStepNotes": [
-          "Make the trip independently despite worries about missing a stop or travelling in rain.",
-          "Choose quiet trips, read the display and discuss rain or delays.",
-          "Travel alone this time and call when late. Changing days or asking for company remain options."
+          "A visit to a sister means being able to drop in for tea.",
+          "Missing the stop and travelling in rain are different concerns.",
+          "On the second trip the traveller tries using the display.",
+          "Change days in rain, call if delayed or ask for company.",
+          "After trying the route and discussing consequences, the traveller decides for this trip."
         ],
         "mapping": [
-          "Personal aim → Make the trip independently despite worries about missing a stop or travelling in rain.",
-          "Choose again → Travel alone this time and call when late. Changing days or asking for company remain options."
+          "Everyday value → Being able to visit when the mood strikes.",
+          "Chosen support → Someone comes along for two trial runs.",
+          "A decision can change → Going alone today leaves other options open next time."
         ],
         "boundary": "Support should reflect the person, the situation, possible consequences and others’ needs. A single journey can’t settle every future decision.",
         "reflection": "For an unfamiliar destination, what concerns and preferences for support might you ask about first?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L116-1",
+          "citation": "Dignity of risk",
+          "url": "https://www.agedcarequality.gov.au/quality-standards/dignity-risk",
+          "use": "知情选择与提供适当支持之间的关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L116-1",
+          "citation": "Dignity of risk",
+          "url": "https://www.agedcarequality.gov.au/quality-standards/dignity-risk",
+          "use": "Informed choice, everyday risks and proportionate support."
+        }
+      ]
     },
     {
       "id": "0921-universal-design",
@@ -920,44 +1140,70 @@
       },
       "moduleZh": {
         "intro": "修好门铃后，还剩下什么问题？",
-        "diagramTitle": "从后门绕回前门",
+        "diagramTitle": "一条正门路线怎样照顾更多人",
         "diagramSteps": [
-          "看见障碍",
-          "一起走",
-          "改常用入口"
+          "从目的地往回看",
+          "找共用的障碍",
+          "走一趟替代路线",
+          "重接入口",
+          "让不同的人试"
         ],
         "diagramStepNotes": [
-          "台阶挡住几种轮子，绕行还会遇到转身空间不足。",
-          "从使用者的角度比较后门和前门两条路线。",
-          "一条无台阶的路直达正门，书车和轮椅能并排进入。"
+          "来图书馆的人都要进大厅，有些人还得按时到场。",
+          "台阶同时拦住轮椅、书车和婴儿车。",
+          "绕到后门还要转弯，能到门口也可能转不开。",
+          "把无台阶路线接到大家都走的正门。",
+          "看各自能否通过，也看相遇时能否并行。"
         ],
         "mapping": [
-          "看见障碍 → 台阶挡住几种轮子，绕行还会遇到转身空间不足。",
-          "改常用入口 → 一条无台阶的路直达正门，书车和轮椅能并排进入。"
+          "共同用途 → 讲故事和搬书都得从门外进到馆里",
+          "完整路径 → 后门附近转身的空间也要算",
+          "多种用法 → 书车和轮椅并排走进正门"
         ],
         "boundary": "一种安排难以满足所有人的需要。还要继续听取反馈，保留必要的辅助设备和个别帮助。",
         "reflection": "如果有人能顺利到门口，却看不清大厅指示牌，还能邀请谁来试怎样的改变？"
       },
       "module": {
         "intro": "What would a working doorbell leave unresolved?",
-        "diagramTitle": "From the back to the front",
+        "diagramTitle": "One front entrance for more people",
         "diagramSteps": [
-          "Notice obstacles",
-          "Trace the routes",
-          "Change everyday access"
+          "Start at the destination",
+          "Find a shared barrier",
+          "Try the alternative",
+          "Reconnect the route",
+          "Test with different users"
         ],
         "diagramStepNotes": [
-          "Steps block different wheels. The detour offers little turning room.",
-          "Compare both entrances with people using them.",
-          "A step-free path reaches the main doors. The cart and chair can enter side by side."
+          "Everyone needs the hall. Some people need to be there on time.",
+          "Steps stop wheelchairs, book carts and pushchairs alike.",
+          "The back entrance involves a turn. Reaching the door may still leave too little room.",
+          "Take the step-free path directly to the shared main entrance.",
+          "Can each person get through? Can two pass side by side?"
         ],
         "mapping": [
-          "Notice obstacles → Steps block different wheels. The detour offers little turning room.",
-          "Change everyday access → A step-free path reaches the main doors. The cart and chair can enter side by side."
+          "Common purpose → Both the storyteller and the books need to get inside.",
+          "Whole journey → Turning space near the rear door matters too.",
+          "Multiple uses → A book cart and wheelchair enter together."
         ],
         "boundary": "No single design meets every need. Keep gathering feedback and providing assistive equipment and individual help where needed.",
         "reflection": "Someone reaches the hall easily but can’t read the signs. Who could help test changes?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L117-1",
+          "citation": "Article 2: Definitions",
+          "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html",
+          "use": "通用设计的定义及个别辅助设备的作用。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L117-1",
+          "citation": "Article 2: Definitions",
+          "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html",
+          "use": "The definition of universal design and the continuing role of assistive devices."
+        }
+      ]
     },
     {
       "id": "0922-attachment",
@@ -1020,44 +1266,70 @@
       },
       "moduleZh": {
         "intro": "同一句“我就在这儿”，两次有什么不同？",
-        "diagramTitle": "从椅子到第四块地砖",
+        "diagramTitle": "孩子走远之前，先看见了谁",
         "diagramSteps": [
-          "先前",
-          "慢慢熟悉",
-          "这一天"
+          "多看几次交接",
+          "增加熟悉的机会",
+          "看他向谁靠近",
+          "看对方怎样回应",
+          "再看怎样探索"
         ],
         "diagramStepNotes": [
-          "交班时熟悉的面孔很快离开。少哭还说不清孩子安不安心。",
-          "相对稳定的早班和交接时的陪伴，让孩子有机会反复遇见熟悉的人。",
-          "乐乐伸手，有人接住。推船走远，回头还看得见那个人。"
+          "哭得少了，熟悉的大人却很快离开，单看哭声还不够。",
+          "早班相对固定，交接有一段共同陪伴的时间。",
+          "乐乐从玩具架边转回来，向熟悉的大人伸手。",
+          "有人接住这只手，孩子能得到回应。",
+          "他推着船走远，回头还看得见那个人。"
         ],
         "mapping": [
-          "先前 → 交班时熟悉的面孔很快离开。少哭还说不清孩子安不安心。",
-          "这一天 → 乐乐伸手，有人接住。推船走远，回头还看得见那个人。"
+          "可预期的陪伴 → 早上能反复见到熟面孔",
+          "主动靠近 → 乐乐主动伸手",
+          "探索中的联结 → 小船向前走，他还会往回看"
         ],
         "boundary": "场所、熟悉程度和当天的情况都会影响互动。一次哭、安静、靠近或离开都不能判定依恋类型。",
         "reflection": "如果换到一间陌生的活动室，你还想在接下来的几次见面里观察什么？"
       },
       "module": {
         "intro": "What changes between two promises to be there?",
-        "diagramTitle": "From the chair to the fourth tile",
+        "diagramTitle": "Who is there when Leo looks back?",
         "diagramSteps": [
-          "Earlier",
-          "Growing familiarity",
-          "One morning"
+          "Watch several handovers",
+          "Allow time together",
+          "Notice whom he seeks",
+          "Notice the response",
+          "Watch exploration"
         ],
         "diagramStepNotes": [
-          "A familiar face leaves quickly at handover. Less crying can’t tell us how settled Leo feels.",
-          "More consistent mornings and overlap at handover give him repeated time with familiar adults.",
-          "Leo holds out his hand and finds a response. He moves off with his boat and looks back."
+          "Less crying tells only part of the story when a familiar adult leaves quickly.",
+          "Consistent mornings and overlap give repeated contact.",
+          "Leo turns back from the toy shelf and reaches for a familiar adult.",
+          "Someone takes his outstretched hand.",
+          "He pushes the boat away and can still see that person when he turns."
         ],
         "mapping": [
-          "Earlier → A familiar face leaves quickly at handover. Less crying can’t tell us how settled Leo feels.",
-          "One morning → Leo holds out his hand and finds a response. He moves off with his boat and looks back."
+          "Predictable contact → Familiar faces recur in the morning.",
+          "Seeking contact → Leo reaches out first.",
+          "Connection during play → He looks back as the boat moves ahead."
         ],
         "boundary": "Setting, familiarity and circumstances shape interactions. No single cry, quiet spell, approach or departure identifies an attachment pattern.",
         "reflection": "In an unfamiliar playroom, what interactions might you observe across several visits?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L118-1",
+          "citation": "Infant Attachment: What We Know Now",
+          "url": "https://aspe.hhs.gov/reports/infant-attachment-what-we-know-now-0",
+          "use": "熟悉的照护者怎样回应孩子，为探索提供支持。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L118-1",
+          "citation": "Infant Attachment: What We Know Now",
+          "url": "https://aspe.hhs.gov/reports/infant-attachment-what-we-know-now-0",
+          "use": "Responsive care and a secure base for exploration."
+        }
+      ]
     },
     {
       "id": "0922-safeguarding",
@@ -1127,44 +1399,82 @@
       },
       "moduleZh": {
         "intro": "哪些话需要有人听见，哪些话不该公开？",
-        "diagramTitle": "白板旁的一次谈话",
+        "diagramTitle": "说出担心以后，怎样让孩子知道下一步",
         "diagramSteps": [
-          "倾听",
-          "说明",
-          "交接"
+          "给孩子选择",
+          "说明分享范围",
+          "听取意愿",
+          "交给负责人",
+          "回到孩子身边"
         ],
         "diagramStepNotes": [
-          "给孩子选择说话地点的机会，等孩子用自己的话表达。",
-          "解释必要的信息分享和接下来的安排，听听孩子希望怎样得到支持。",
-          "按中心程序联系指定人员，只传递需要知道的情况，回来回应孩子。"
+          "先问愿意在哪里谈，让孩子按自己的话说。",
+          "解释哪些情况需要告诉谁，避免许下做不到的保密承诺。",
+          "问孩子希望得到什么支持，还有什么担心。",
+          "梅姐按中心程序联系指定人员，只说明必要情况。",
+          "按约回来，回应孩子关心的安排和后续联系。"
         ],
         "mapping": [
-          "倾听 → 给孩子选择说话地点的机会，等孩子用自己的话表达。",
-          "交接 → 按中心程序联系指定人员，只传递需要知道的情况，回来回应孩子。"
+          "表达空间 → 孩子可以挑说话的地点",
+          "知情 → 梅姐预先解释接下来会找谁",
+          "持续支持 → 交给负责人后，梅姐仍回来回应"
         ],
         "boundary": "这是一段虚构对话。事实核查交给有职责的人，保护程序和紧急响应应遵循当地及机构适用要求。",
         "reflection": "如果当事人最担心以后找不到人问，回应时还需要说明什么？"
       },
       "module": {
         "intro": "Who needs to hear, and what should stay private?",
-        "diagramTitle": "A conversation by the board",
+        "diagramTitle": "What happens after a child speaks up?",
         "diagramSteps": [
-          "Listen",
-          "Explain",
-          "Follow through"
+          "Offer a choice",
+          "Explain sharing",
+          "Ask about wishes",
+          "Involve the right person",
+          "Come back"
         ],
         "diagramStepNotes": [
-          "Offer a choice of where to sit and allow the young person to speak in their own words.",
-          "Discuss necessary sharing, what happens next and the support the young person wants.",
-          "Use the centre’s procedure, share on a need-to-know basis and come back as agreed."
+          "Ask where to talk and let the child use their own words.",
+          "Say what needs to be shared and with whom. Avoid promises of absolute secrecy.",
+          "Listen for the support the child wants and any remaining worries.",
+          "The adult follows the centre’s procedure and shares only necessary details.",
+          "Return as promised to discuss the arrangements and future contact."
         ],
         "mapping": [
-          "Listen → Offer a choice of where to sit and allow the young person to speak in their own words.",
-          "Follow through → Use the centre’s procedure, share on a need-to-know basis and come back as agreed."
+          "Room to speak → The child can choose where to sit.",
+          "Understanding → The listener explains who will be contacted.",
+          "Ongoing support → Passing on the concern is followed by a return visit."
         ],
         "boundary": "This scene is fictional. Those responsible handle fact-finding. Local and organisational requirements govern safeguarding procedures and emergency responses.",
         "reflection": "If the young person worries about finding someone to ask later, what else could the adult explain?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L119-1",
+          "citation": "Safeguarding",
+          "url": "https://www.unicef.org/safeguarding",
+          "use": "孩子表达担忧和获得支持的途径。"
+        },
+        {
+          "id": "batch-014-L119-2",
+          "citation": "Policy on Safeguarding",
+          "url": "https://www.unicef.org/documents/safeguarding-policy",
+          "use": "组织中的责任分工和必要的信息分享。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L119-1",
+          "citation": "Safeguarding",
+          "url": "https://www.unicef.org/safeguarding",
+          "use": "Ways children can raise concerns and receive support."
+        },
+        {
+          "id": "batch-014-L119-2",
+          "citation": "Policy on Safeguarding",
+          "url": "https://www.unicef.org/documents/safeguarding-policy",
+          "use": "Organisational responsibilities and limits on sharing information."
+        }
+      ]
     },
     {
       "id": "0922-positive-youth-development",
@@ -1233,44 +1543,82 @@
       },
       "moduleZh": {
         "intro": "谁在做决定，谁在提供支持？",
-        "diagramTitle": "借线以后",
+        "diagramTitle": "让每种本事都能改变摊位的做法",
         "diagramSteps": [
-          "从长处开始",
-          "试着做",
-          "自己调整"
+          "找出长处",
+          "分配决定权",
+          "遇见真问题",
+          "用长处改办法",
+          "重新安排角色"
         ],
         "diagramStepNotes": [
-          "有人会缝，有人爱画，有人喜欢迎接客人。",
-          "学生商量时间和分工，成人在场管理材料和预算，遇到难题一起求助。",
-          "画出能补的小破口，缩短时段，由画画的伙伴把招牌介绍给来客。"
+          "有人会缝补，有人爱画画，还有人喜欢接待来客。",
+          "学生商量时间和分工，成人照看材料和预算。",
+          "有人送来的活超出本事，大家得说明能接什么。",
+          "画出三种能补的破口，招牌也能用来解释。",
+          "伙伴介绍图案，团队缩短开张时间，难题另找人请教。"
         ],
         "mapping": [
-          "从长处开始 → 有人会缝，有人爱画，有人喜欢迎接客人。",
-          "自己调整 → 画出能补的小破口，缩短时段，由画画的伙伴把招牌介绍给来客。"
+          "真实贡献 → 画画能帮顾客判断要不要排队",
+          "成人支持 → 学生能作决定，材料和预算有人照管",
+          "根据经验调整 → 碰到接不了的活，摊位重新定了范围"
         ],
         "boundary": "参与者可以换任务、退出或选择不领头。成人仍负责安全和资源，需要专门支持时另作安排。",
         "reflection": "如果下周画画的孩子不想站到桌前，他们可以怎样商量新的分工？"
       },
       "module": {
         "intro": "Who decides and who provides support?",
-        "diagramTitle": "Beyond borrowing thread",
+        "diagramTitle": "How different strengths change the stall",
         "diagramSteps": [
-          "Start with strengths",
-          "Try it",
-          "Adjust"
+          "Spot strengths",
+          "Share decisions",
+          "Meet a real problem",
+          "Use a strength",
+          "Revisit roles"
         ],
         "diagramStepNotes": [
-          "One can sew, another draws and a third enjoys welcoming people.",
-          "Young people plan hours and roles. An adult supervises resources and helps them find skilled advice.",
-          "They draw the tears they can mend, shorten their hours and let the artist explain the sign."
+          "One student sews, another draws and a third enjoys greeting people.",
+          "Students plan shifts and roles. An adult oversees materials and money.",
+          "A repair beyond their skills makes the group define what it can offer.",
+          "Drawing the three kinds of tear turns the sign into an explanation.",
+          "The artist explains the pictures, the team shortens its hours and tricky jobs prompt a request for advice."
         ],
         "mapping": [
-          "Start with strengths → One can sew, another draws and a third enjoys welcoming people.",
-          "Adjust → They draw the tears they can mend, shorten their hours and let the artist explain the sign."
+          "Contribution → Drawing helps visitors decide whether to queue.",
+          "Adult support → Students make choices with help managing resources.",
+          "Learning from experience → An unfamiliar repair changes what the stall offers."
         ],
         "boundary": "Young people can change roles, leave or decline to lead. Adults remain responsible for safety, resources and additional support when needed.",
         "reflection": "If the artist would rather stay behind the scenes next week, how might the group rearrange the work?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L120-1",
+          "citation": "Positive Youth Development",
+          "url": "https://youth.gov/youth-topics/positive-youth-development",
+          "use": "让年轻人用自己的长处参与有意义的活动。"
+        },
+        {
+          "id": "batch-014-L120-2",
+          "citation": "Key Principles",
+          "url": "https://youth.gov/youth-topics/positive-youth-development/key-principles",
+          "use": "年轻人参与决定与成人提供支持的关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L120-1",
+          "citation": "Positive Youth Development",
+          "url": "https://youth.gov/youth-topics/positive-youth-development",
+          "use": "Building on strengths through meaningful youth participation."
+        },
+        {
+          "id": "batch-014-L120-2",
+          "citation": "Key Principles",
+          "url": "https://youth.gov/youth-topics/positive-youth-development/key-principles",
+          "use": "Youth involvement in decisions and supportive adult partnerships."
+        }
+      ]
     },
     {
       "id": "0923-ecological-systems-perspective",
@@ -1337,44 +1685,70 @@
       },
       "moduleZh": {
         "intro": "把几张时间表放在一起。",
-        "diagramTitle": "鲸鱼怎样赶上开印",
+        "diagramTitle": "三只钟怎样撞到了一起",
         "diagramSteps": [
-          "家庭",
-          "交通",
-          "小组"
+          "家里的钟",
+          "车站的钟",
+          "图书馆的钟",
+          "找能挪动的环节",
+          "重新接上时间"
         ],
         "diagramStepNotes": [
-          "放学接弟弟，等妈妈回来。姨妈的班次也影响谁能帮忙。",
-          "撤掉原来的车后，下一班到图书馆已是五点零五。",
-          "先裁纸，五点十分再上墨。她提前发草图和尺寸，伙伴调整裁纸次序。"
+          "接了弟弟，要等妈妈回家才能出门。",
+          "原来那班车撤了，下一班到馆已经五点零五。",
+          "小组只开印一轮，错过就赶不上。",
+          "先发草图和尺寸，伙伴可以先裁纸。",
+          "上墨改到五点十分，原来的出门时间也来得及。"
         ],
         "mapping": [
-          "家庭 → 放学接弟弟，等妈妈回来。姨妈的班次也影响谁能帮忙。",
-          "小组 → 先裁纸，五点十分再上墨。她提前发草图和尺寸，伙伴调整裁纸次序。"
+          "家庭和工作的联系 → 姨妈的班次影响谁能帮忙",
+          "交通条件 → 记得日子也坐不上撤掉的车",
+          "小组协调 → 调整裁纸顺序，鲸鱼有机会印上去"
         ],
         "boundary": "这里只看到一次配合成功。班次、家里安排和其他成员的需要还会改变。",
         "reflection": "如果裁纸机下周要借给别的组，还有哪些安排可以一起商量？"
       },
       "module": {
         "intro": "Lay the timetables side by side.",
-        "diagramTitle": "Getting the whale to print",
+        "diagramTitle": "When three clocks disagree",
         "diagramSteps": [
-          "Family",
-          "Transport",
-          "Club"
+          "At home",
+          "At the bus stop",
+          "At the library",
+          "Find some flexibility",
+          "Reconnect the schedules"
         ],
         "diagramStepNotes": [
-          "Collecting a brother means waiting for Mum. An aunt’s shifts affect when she can help.",
-          "The next bus after the cancelled service arrives at 5.05.",
-          "Cut first and ink at 5.10. A sketch and dimensions sent ahead let other members adjust their turns."
+          "She collects her brother and waits until Mum comes home.",
+          "After a service is cut, the next bus reaches the library at 5.05.",
+          "There is only one print run. Missing the start matters.",
+          "Sending the sketch and dimensions ahead lets others cut first.",
+          "Inking at 5.10 works with her usual departure time."
         ],
         "mapping": [
-          "Family → Collecting a brother means waiting for Mum. An aunt’s shifts affect when she can help.",
-          "Club → Cut first and ink at 5.10. A sketch and dimensions sent ahead let other members adjust their turns."
+          "Home and work → Her aunt’s shifts affect who can help.",
+          "Transport → Remembering the date cannot bring back a cancelled bus.",
+          "Coordination → A new cutting order gives the whale a chance to print."
         ],
         "boundary": "One successful meeting illustrates a possibility. Routes, family schedules and other members’ needs can change.",
         "reflection": "If another group needs the cutter next week, what arrangements could everyone revisit?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L121-1",
+          "citation": "The Social-Ecological Model",
+          "url": "https://www.cdc.gov/violence-prevention/about/index.html",
+          "use": "个人、关系和社区环境如何相互影响。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L121-1",
+          "citation": "The Social-Ecological Model",
+          "url": "https://www.cdc.gov/violence-prevention/about/index.html",
+          "use": "Interactions between individual, relationship and community factors."
+        }
+      ]
     },
     {
       "id": "0923-therapeutic-alliance",
@@ -1443,44 +1817,70 @@
       },
       "moduleZh": {
         "intro": "前后两次点头，谈清了哪些事？",
-        "diagramTitle": "一起确定怎么改裤脚",
+        "diagramTitle": "合作要先谈妥哪几件事",
         "diagramSteps": [
-          "目标",
-          "任务",
-          "联结"
+          "发现目标差异",
+          "商量共同目标",
+          "约好怎么练",
+          "建立说话的余地",
+          "根据反馈再调"
         ],
         "diagramStepNotes": [
-          "演出前弄清裤脚要折到哪里。",
-          "在零头布上折一次，再一起看一只裤脚。",
-          "可以说停，对方也愿意等，才能说出还想多留一点。"
+          "听懂一条直线怎么缝，未必知道裤脚折在哪里。",
+          "两人把注意力放回演出前要定下的裤脚长度。",
+          "先拿零头布折一次，再一起看一条裤腿。",
+          "学员说想停一下，老师真的停下了手。",
+          "他想再多留一点，接下来就按这个要求试。"
         ],
         "mapping": [
-          "目标 → 演出前弄清裤脚要折到哪里。",
-          "联结 → 可以说停，对方也愿意等，才能说出还想多留一点。"
+          "目标 → 演出时裤子要多长",
+          "任务 → 用零头布练折边",
+          "信任与尊重 → 开口叫停以后，老师愿意等"
         ],
         "boundary": "专业照护还需要相应能力、证据、知情同意和边界。合作本身无法保证结果。",
         "reflection": "两个人都同意要学会一件事，却总在练不同的步骤，可以怎样重新谈？"
       },
       "module": {
         "intro": "What has been agreed by the second nod?",
-        "diagramTitle": "Deciding on a hem together",
+        "diagramTitle": "What needs to be agreed for people to work together?",
         "diagramSteps": [
-          "Goal",
-          "Task",
-          "Bond"
+          "Spot different aims",
+          "Agree on the goal",
+          "Agree on the task",
+          "Make room to speak",
+          "Respond to feedback"
         ],
         "diagramStepNotes": [
-          "Learn where to fold the hems before the performance.",
-          "Practise one fold on a scrap and check one trouser leg together.",
-          "Being able to ask for a pause and finding a willing listener lets him ask for a little more length."
+          "Knowing how to sew straight leaves the length of the hem undecided.",
+          "They return to the length needed for the performance.",
+          "Practise a fold on scrap fabric and inspect one trouser leg together.",
+          "The learner asks to pause and the teacher stops.",
+          "He wants a little extra length. They can try that next."
         ],
         "mapping": [
-          "Goal → Learn where to fold the hems before the performance.",
-          "Bond → Being able to ask for a pause and finding a willing listener lets him ask for a little more length."
+          "Goal → The right length for the performance.",
+          "Task → A practice fold on a scrap.",
+          "Trust and respect → The teacher waits when asked to stop."
         ],
         "boundary": "Professional care also requires competence, evidence, informed consent and boundaries. Cooperation alone cannot guarantee an outcome.",
         "reflection": "Two people agree on a skill to learn but keep practising different steps. What might they revisit?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L122-1",
+          "citation": "The generalizability of the psychoanalytic concept of the working alliance",
+          "url": "https://doi.org/10.1037/h0085885",
+          "use": "合作中共同目标、约定的任务和关系联结。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L122-1",
+          "citation": "The generalizability of the psychoanalytic concept of the working alliance",
+          "url": "https://doi.org/10.1037/h0085885",
+          "use": "Agreement on goals and tasks and the bond in a working alliance."
+        }
+      ]
     },
     {
       "id": "0923-motivational-interviewing",
@@ -1547,44 +1947,82 @@
       },
       "moduleZh": {
         "intro": "谁想出了买完面包再来？",
-        "diagramTitle": "菜园门口的对话",
+        "diagramTitle": "一句“想去”怎样变成自己选的一步",
         "diagramSteps": [
-          "问意愿",
-          "听两面",
-          "由本人提出"
+          "征求同意",
+          "听出两头牵挂",
+          "把矛盾说完整",
+          "回想一次做得到的事",
+          "把决定留给本人"
         ],
         "diagramStepNotes": [
-          "愿不愿意聊聊想怎么用那块地？",
-          "他珍惜周六的早餐，也想陪女儿看豆子发芽。",
-          "想起短短一次绕路，他决定再试。玛拉在被问时提供开放时间。"
+          "玛拉先问他想不想聊那块地。",
+          "他舍不得慢慢吃早餐，也想陪女儿看豆子发芽。",
+          "两种愿望都能说出来，才好想哪些地方肯变。",
+          "他记起从前绕过去一趟，用的时间很短。",
+          "他愿意再试，问起时间，玛拉才补充开放安排。"
         ],
         "mapping": [
-          "问意愿 → 愿不愿意聊聊想怎么用那块地？",
-          "由本人提出 → 想起短短一次绕路，他决定再试。玛拉在被问时提供开放时间。"
+          "谈话许可 → 先问能不能聊",
+          "改变的理由 → 他自己提到要陪女儿",
+          "自主选择 → 绕路再去一次是他想到的办法"
         ],
         "boundary": "日常谈话只呈现部分特点。选择也受时间、资源和开放安排影响。走过一次不能保证今后坚持。",
         "reflection": "如果他这次仍不想去，怎样回应能让他保留继续考虑的空间？"
       },
       "module": {
         "intro": "Whose idea is the walk after buying bread?",
-        "diagramTitle": "Talking at the garden gate",
+        "diagramTitle": "How a wish becomes a step he chooses",
         "diagramSteps": [
-          "Ask",
-          "Hear both sides",
-          "Elicit a step"
+          "Ask permission",
+          "Listen for both wishes",
+          "Give both sides space",
+          "Recall what worked",
+          "Leave the choice with him"
         ],
         "diagramStepNotes": [
-          "Would he like to talk about the plot?",
-          "He values slow breakfasts and wants to see beans sprout with his daughter.",
-          "Recalling a short detour, he wants to try it again. Mara provides opening times when asked."
+          "Mara asks whether he wants to talk about the plot.",
+          "He loves a slow breakfast and wants to watch beans sprout with his daughter.",
+          "Naming both wishes lets him consider where he might be flexible.",
+          "He remembers a detour that took very little time.",
+          "He decides to try again. Mara supplies the hours when he asks."
         ],
         "mapping": [
-          "Ask → Would he like to talk about the plot?",
-          "Elicit a step → Recalling a short detour, he wants to try it again. Mara provides opening times when asked."
+          "Permission → The conversation starts with an invitation.",
+          "Reason for change → He brings up spending time with his daughter.",
+          "Autonomy → The idea of trying the detour again comes from him."
         ],
         "boundary": "The scene illustrates only part of the approach. Time, resources and access shape choices. One visit cannot predict a lasting habit.",
         "reflection": "If he still didn’t want to visit, how might a response leave the choice open?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-014-L123-1",
+          "citation": "TIP 35: Enhancing Motivation for Change",
+          "url": "https://library.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003",
+          "use": "理解犹豫和改变理由的对话方式。"
+        },
+        {
+          "id": "batch-014-L123-2",
+          "citation": "Understanding Motivational Interviewing",
+          "url": "https://motivationalinterviewing.org/understanding-motivational-interviewing",
+          "use": "伙伴关系、倾听和支持自主选择的原则。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-014-L123-1",
+          "citation": "TIP 35: Enhancing Motivation for Change",
+          "url": "https://library.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003",
+          "use": "Exploring ambivalence and a person’s own reasons for change."
+        },
+        {
+          "id": "batch-014-L123-2",
+          "citation": "Understanding Motivational Interviewing",
+          "url": "https://motivationalinterviewing.org/understanding-motivational-interviewing",
+          "use": "Partnership, listening and respect for autonomy."
+        }
+      ]
     }
   ]
 }

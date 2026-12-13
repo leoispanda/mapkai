@@ -38,20 +38,25 @@
       ],
       "module": {
         "intro": "Both tried the book. Why did it still catch?",
-        "diagramTitle": "Who pays for the test?",
+        "diagramTitle": "Why a washing test gets skipped",
         "diagramSteps": [
-          "Owner",
-          "Buyer",
-          "Reorder"
+          "Define the job",
+          "Locate the information gap",
+          "Compare incentives",
+          "Identify the missing test",
+          "Change the arrangement"
         ],
         "diagramStepNotes": [
-          "Joe needs a fit after washing but checks a new bag on delivery.",
-          "Waiting for another sample loses the print slot and delays pay without increasing it.",
-          "Joe pays separately for washing and tries the dried sample before committing."
+          "The owner wants a bag that will still fit the art book after washing.",
+          "The person placing the order knows how the sample was tested. At delivery the owner can only see how a new bag fits.",
+          "Waiting for another sample gives the owner more assurance but delays the agent’s pay by a week.",
+          "A machine-washable label says little about whether the washed bag will be wide enough.",
+          "Pay separately for the wash and let the owner try the dry sample before ordering."
         ],
         "mapping": [
-          "Owner → Joe needs a fit after washing but checks a new bag on delivery.",
-          "Reorder → Joe pays separately for washing and tries the dried sample before committing."
+          "Delegation → Joe asks Lin to order five hundred bags",
+          "Conflicting interests → The Friday printing slot comes before the next sample is available on Saturday",
+          "A hidden choice revealed → When June’s washed bag catches the book, Lin admits skipping the wash"
         ],
         "boundary": "Verification costs time and money. One successful sample can’t guarantee a whole batch under every washing method.",
         "reflection": "If payment still waited for delivery, how could Joe see which tests had been done before placing the order?"
@@ -99,20 +104,25 @@
       ],
       "moduleZh": {
         "intro": "两个人都试过装书，为什么还会卡住？",
-        "diagramTitle": "谁承担试洗的成本",
+        "diagramTitle": "代订人为什么会跳过试洗",
         "diagramSteps": [
-          "店主",
-          "代订人",
-          "补订"
+          "说清委托目标",
+          "看谁掌握过程",
+          "比较两人的得失",
+          "辨认省掉的检查",
+          "重新安排验收"
         ],
         "diagramStepNotes": [
-          "要求洗过还能装书，交货时只能当场试新袋子。",
-          "等第二只样袋会错过印刷，推迟收款，报酬却不增加。",
-          "店主另付试洗费，亲手试晾干的样袋，再决定是否下单。"
+          "店主要的是洗过还装得下大画册的袋子。",
+          "代订人知道样袋怎样试过，店主收货时只能看见新袋的表现。",
+          "等新样品能让店主多一分把握，却让按交货领钱的人多等一周。",
+          "能机洗和洗后尺寸合适是两项要求，标签只能回答其中一项。",
+          "另付试洗费，把干样袋交给店主亲自验证，再决定是否下单。"
         ],
         "mapping": [
-          "店主 → 要求洗过还能装书，交货时只能当场试新袋子。",
-          "补订 → 店主另付试洗费，亲手试晾干的样袋，再决定是否下单。"
+          "授权范围 → 乔老板把五百只袋子的订购交给小林",
+          "利益差异 → 周五印刷和周六拿新样品只能选一个",
+          "隐情显现 → 江姐洗过的袋子卡住书角，小林才说没洗过样袋"
         ],
         "boundary": "核查需要时间和费用。一个样品装得下，不能保证整批袋子或每一种洗法都合格。",
         "reflection": "如果还是到货才付款，怎样让店主下单前就知道哪些测试做过了？"
@@ -181,20 +191,25 @@
       ],
       "module": {
         "intro": "What do yellow and white mean?",
-        "diagramTitle": "A place to raise a doubt",
+        "diagramTitle": "How one rebuke affects the next warning",
         "diagramSteps": [
-          "Private wait",
-          "Public yellow",
-          "White after checking"
+          "Remember the response",
+          "Keep doubts private",
+          "Delay a shared decision",
+          "Make uncertainty visible",
+          "Build expectations through action"
         ],
         "diagramStepNotes": [
-          "Fear of being wrong leaves two heights in circulation for three days.",
-          "The manager acknowledges the earlier instruction and assigns checks with deadlines.",
-          "The goods match the change order. Drawing and loading plans change, with a source kept on file."
+          "Public criticism can make a mistaken report feel personally costly.",
+          "While evidence is incomplete, silence may seem the safer choice.",
+          "Colleagues who cannot see the discrepancy keep planning around a questionable number.",
+          "Flag a conflict before expecting the person reporting it to know the answer.",
+          "Agree on who checks what and by when, then make room for the next person with a concern."
         ],
         "mapping": [
-          "Private wait → Fear of being wrong leaves two heights in circulation for three days.",
-          "White after checking → The goods match the change order. Drawing and loading plans change, with a source kept on file."
+          "A social cost → After criticism for mixing up length and width, the worker keeps a new file private for three days",
+          "Joint verification → The warehouse measurement and purchase order both say 70 cm",
+          "Another voice → The manager makes room for a colleague who has a question about a label"
         ],
         "boundary": "Questions still need checking. One person speaking up cannot establish team-wide safety. Watch how different people are treated when they bring bad news over time.",
         "reflection": "If the next concern turns out to be a false alarm, how might the manager’s response affect future reports?"
@@ -240,20 +255,25 @@
       ],
       "moduleZh": {
         "intro": "黄色和白色各表示什么？",
-        "diagramTitle": "让疑问有地方放",
+        "diagramTitle": "一句责备怎样影响下一次提醒",
         "diagramSteps": [
-          "私下等",
-          "公开标黄",
-          "查清再转白"
+          "记住上次的回应",
+          "把疑问留给自己",
+          "耽误共同判断",
+          "给疑问留位置",
+          "用回应建立预期"
         ],
         "diagramStepNotes": [
-          "怕再说错，两个高度跟着不同文件走了三天。",
-          "主管承认原来的要求让人不敢开口，写明谁在什么时候核查。",
-          "实物和改单一致，改图和装车计划，保留出处。"
+          "当众受责备，会让人预料报错有代价。",
+          "证据还不齐时，保持沉默可能显得更稳妥。",
+          "其他人看不到冲突，继续用可能有误的数字安排工作。",
+          "先把分歧标出来，允许提出问题的人暂时没有答案。",
+          "约定谁来核查、何时回复，并认真听下一位同事的提醒。"
         ],
         "mapping": [
-          "私下等 → 怕再说错，两个高度跟着不同文件走了三天。",
-          "查清再转白 → 实物和改单一致，改图和装车计划，保留出处。"
+          "人际顾虑 → 上次弄混长宽被批评，这次新文件藏了三天",
+          "共同核查 → 仓库实测与采购变更单都指向七十厘米",
+          "下一次开口 → 印标签的同事说还拿不准，主管挪椅子让她坐近"
         ],
         "boundary": "鼓励提出疑问仍需核查。一次开口不能说明全队都放心，还要看以后不同的人说出坏消息时得到怎样的回应。",
         "reflection": "如果下一条提醒查完发现没有错，主管怎么回应可能影响大家以后是否还愿意说？"
@@ -321,20 +341,25 @@
       ],
       "moduleZh": {
         "intro": "同一支剧团，怎样接住新的演出邀请？",
-        "diagramTitle": "从小门到院子",
+        "diagramTitle": "剧团怎样学会接小场地的戏",
         "diagramSteps": [
-          "发现",
-          "投入",
-          "调整"
+          "识别反复出现的需求",
+          "选择投入",
+          "调整人手和工具",
+          "检验能否按时开演",
+          "持续收集反馈"
         ],
         "diagramStepNotes": [
-          "来信里不止一次出现小场地。大台过不了门，也来不及重装。",
-          "拿出一次排练和两块薄板，试出半小时能装好的轻台。",
-          "保留礼堂大台，定期评估新请求。试过院子，再决定暂缓买架子。"
+          "把被拒的邀请放在一起看，能发现旧舞台挡住了哪些机会。",
+          "让出一次排练的时间，先验证轻舞台能否解决共同难题。",
+          "拆成可携带的部件，加侧帘、编号码，让其他人也能搭。",
+          "同时核对门宽、装台时间和孩子坐下后看到的画面。",
+          "定期对照新邀请和演出困难，决定何时再改、何时等更多信息。"
         ],
         "mapping": [
-          "发现 → 来信里不止一次出现小场地。大台过不了门，也来不及重装。",
-          "调整 → 保留礼堂大台，定期评估新请求。试过院子，再决定暂缓买架子。"
+          "需求线索 → 活动室、阅读角甚至客厅都曾来问",
+          "试验的价值 → 从孩子的高度看，汤姆的鞋跟着狐狸一起鞠躬",
+          "克制投入 → 院里一阵风掀起侧帘，只有两封询问，剧团暂缓做新架子"
         ],
         "boundary": "一次试演或例会不能证明长期有这种能力。还要看往后能否持续识别变化并调整。",
         "reflection": "如果很多学校想在走廊看戏，剧团可以请谁带来哪些信息，再决定试什么？"
@@ -378,20 +403,25 @@
       ],
       "module": {
         "intro": "How can the same company take new kinds of bookings?",
-        "diagramTitle": "From a small doorway to the yard",
+        "diagramTitle": "How a company learns to play smaller rooms",
         "diagramSteps": [
-          "Notice",
-          "Commit",
-          "Adapt"
+          "Spot recurring demand",
+          "Choose a commitment",
+          "Rework tools and roles",
+          "Test the setup",
+          "Keep learning"
         ],
         "diagramStepNotes": [
-          "Small venues keep asking. The big stage won’t fit or go up in time.",
-          "One rehearsal and two boards yield a stage the crew can put up in half an hour.",
-          "Keep the hall stage. Review new enquiries regularly. Test outdoors and hold off on buying a frame."
+          "Review declined invitations together to see which opportunities the old stage rules out.",
+          "Trade a rehearsal for a trial of a lightweight stage that might fit several venues.",
+          "Portable parts, side curtains and numbers let more crew members put the stage together.",
+          "Check doorway width, setup time and the view from a child’s seat.",
+          "Review new requests alongside practical difficulties each month to decide what to change and when to wait."
         ],
         "mapping": [
-          "Notice → Small venues keep asking. The big stage won’t fit or go up in time.",
-          "Adapt → Keep the hall stage. Review new enquiries regularly. Test outdoors and hold off on buying a frame."
+          "A pattern in requests → Activity rooms, reading corners and even a living room have asked for shows",
+          "What a trial reveals → At child height Tom’s trainers bow with the fox",
+          "A reason to wait → Wind lifts the curtain in the yard. With only two enquiries, a new frame can wait"
         ],
         "boundary": "One experiment or meeting is insufficient evidence. Look for an ongoing ability to sense change and act on it.",
         "reflection": "If schools keep requesting corridor shows, who might bring useful information and what could the crew test?"
@@ -463,20 +493,25 @@
       ],
       "moduleZh": {
         "intro": "一套灯，周二早上用在哪儿？",
-        "diagramTitle": "十八张照片怎么拍",
+        "diagramTitle": "只有一套灯，周二早上优先为谁拍照",
         "diagramSteps": [
-          "细分",
-          "目标选择",
-          "定位"
+          "按需要分组",
+          "找出稀缺资源",
+          "选择优先对象",
+          "说清选择理由",
+          "用实际选择检验"
         ],
         "diagramStepNotes": [
-          "求职照赶时间，舞蹈老师想换造型，办公室怕耽误上班。",
-          "把周二上午留给办公室，也可能失去舞蹈老师的订单。",
-          "一次上门，同一背景。比起便宜的影棚，省去十八趟出门。"
+          "有人赶截止日期，有人想慢慢试装，也有人最怕员工排队。",
+          "一个助手和一套灯，同一早晨只能服务一个地点。",
+          "把周二留给办公室，就要承受失去另一笔预约的可能。",
+          "把摄影棚搬到会议室，员工只短暂离岗，还能交付风格统一的头像。",
+          "看顾客愿不愿为节省的时间放弃更低的报价。"
         ],
         "mapping": [
-          "细分 → 求职照赶时间，舞蹈老师想换造型，办公室怕耽误上班。",
-          "定位 → 一次上门，同一背景。比起便宜的影棚，省去十八趟出门。"
+          "细分线索 → 求职者中午要照片，舞蹈老师想换三套衣服",
+          "取舍的代价 → 舞蹈老师周六有课，只好另找摄影师",
+          "服务兑现 → 经理拍完就能接回电话，周五网页上的背景一致"
         ],
         "boundary": "只知道这一次服务合适。类似顾客多不多、上门是否合算，还需继续看。",
         "reflection": "若优先为舞蹈老师服务，摄影师会怎样安排和介绍这半天？"
@@ -522,20 +557,25 @@
       ],
       "module": {
         "intro": "One set of lights, one Tuesday morning.",
-        "diagramTitle": "Eighteen portraits",
+        "diagramTitle": "One set of lights, two competing bookings",
         "diagramSteps": [
-          "Segment",
-          "Target",
-          "Position"
+          "Group by need",
+          "Identify the limit",
+          "Pick a priority",
+          "Offer a clear reason",
+          "Look for a real choice"
         ],
         "diagramStepNotes": [
-          "A job seeker needs speed. A dancer wants changes of clothes. An office wants little disruption.",
-          "Reserve Tuesday morning for the office and risk losing the dancer.",
-          "One visit, one backdrop. The cheaper studio means eighteen trips out."
+          "Some people need speed, some want time to try outfits and others want staff to avoid queues.",
+          "One assistant and one set of lights can cover one location that morning.",
+          "Giving Tuesday to the office means risking another booking.",
+          "A meeting room becomes a studio so staff can get matching portraits with short breaks from work.",
+          "See whether the customer will give up a lower price for the time saved."
         ],
         "mapping": [
-          "Segment → A job seeker needs speed. A dancer wants changes of clothes. An office wants little disruption.",
-          "Position → One visit, one backdrop. The cheaper studio means eighteen trips out."
+          "Different priorities → The job applicant needs a picture by noon. The dance teacher wants to try three outfits",
+          "A trade-off → The dancer teaches on Saturdays and looks elsewhere",
+          "Delivery → The manager returns to her call and Friday’s staff page shows a consistent backdrop"
         ],
         "boundary": "One good match can’t establish the size of the market or whether travel pays for itself.",
         "reflection": "If the photographer chose dancers first, how could she organise and describe that morning?"
@@ -611,20 +651,25 @@
       ],
       "module": {
         "intro": "Suppose each return takes a slot otherwise worth €18.",
-        "diagramTitle": "Offering cards on ten wheels",
+        "diagramTitle": "What a free adjustment can tell a buyer",
         "diagramSteps": [
-          "Premium",
-          "One return",
-          "Four returns"
+          "Find the hidden difference",
+          "Check the promise",
+          "Count the premium",
+          "Compare the cost of honoring it",
+          "Assess the signal"
         ],
         "diagramStepNotes": [
-          "Six euros extra per wheel brings in sixty.",
-          "One half-hour appointment is worth eighteen.",
-          "Four half-hour appointments are worth seventy-two, more than the extra sixty."
+          "Two freshly rebuilt wheels run true. How soon each needs attention is hard to see.",
+          "One free adjustment within sixty days of ordinary commuting has value if riders can book it.",
+          "Charging €78 instead of €72 adds €6 per wheel, or €60 on ten rebuilds.",
+          "If every slot could sell for €18, one return takes €18 of appointment time and four take €72.",
+          "If frequent returns eat up the premium, shops with more returns have a harder time offering the same promise. That can give buyers a clue."
         ],
         "mapping": [
-          "Premium → Six euros extra per wheel brings in sixty.",
-          "Four returns → Four half-hour appointments are worth seventy-two, more than the extra sixty."
+          "A difficult comparison → Both display wheels spin smoothly",
+          "Credibility → The fitter saves 4.30 for the cardholder and asks the paying customer about five",
+          "Evidence of different costs → Of ten recent rebuilds at each shop, one came back to the shop offering free adjustments and four to the shop taking rush jobs"
         ],
         "boundary": "Ten wheels are a small sample. Slots may go unsold. Unenforceable promises or similar costs weaken the signal. Neither the card nor the price guarantees quality.",
         "reflection": "If there are always spare appointments, how much might the promise tell you?"
@@ -667,20 +712,25 @@
       ],
       "moduleZh": {
         "intro": "假定每个回调时段都能另收十八欧元。",
-        "diagramTitle": "给十只轮子都配卡",
+        "diagramTitle": "免费回调为什么可能透露质量",
         "diagramSteps": [
-          "加价",
-          "回调一次",
-          "回调四次"
+          "找出看不见的差别",
+          "衡量承诺价值",
+          "估算多收的金额",
+          "比较兑现成本",
+          "判断信号强弱"
         ],
         "diagramStepNotes": [
-          "每只多收六欧元，十只多收六十。",
-          "占用一个三十分钟的预约，按一次十八欧元估算。",
-          "四个三十分钟的预约合计七十二，超过多收的六十。"
+          "新轮子都转得稳，过些日子要不要调还看不出来。",
+          "正常通勤六十天内免费调一次，能约到时间才用得上。",
+          "若从七十二欧元改收七十八欧元，每只多收六欧元，十只一共多收六十欧元。",
+          "假如每个时段都能另卖十八欧元，一次回调占去十八，四次就占去七十二。",
+          "回调多的店若难靠加价补回成本，兑现同样承诺就更难，买家能据此多作一层判断。"
         ],
         "mapping": [
-          "加价 → 每只多收六欧元，十只多收六十。",
-          "回调四次 → 四个三十分钟的预约合计七十二，超过多收的六十。"
+          "眼下难分辨 → 两家店门口刚编好的轮子转起来一样稳",
+          "承诺可信度 → 师傅把四点半留给持卡人，请付费顾客改约五点",
+          "成本差异的线索 → 最近各十只轮子中，提供免费回调的店回来一只，接急单的店回来四只"
         ],
         "boundary": "十只样本很小，空档未必卖得掉。若承诺难兑现或两家成本差不多，信号就弱。卡片和高价都不能保证质量。",
         "reflection": "如果店里随时都有空档，赠一次回调还能传达多少信息？"
@@ -777,40 +827,50 @@
       "overallZh": "榆树咖啡馆去年的采购单很厚。它正在试别家的豆，车上还要不要带那盒十八欧元的服务？",
       "module": {
         "intro": "Consider ten similar cafés.",
-        "diagramTitle": "How many extra renewals?",
+        "diagramTitle": "What is one extra renewal worth?",
         "diagramSteps": [
-          "Usual service",
-          "Two extra",
-          "One extra"
+          "Value a renewal",
+          "Estimate the baseline",
+          "Count only the gain",
+          "Deduct all extra costs",
+          "Test the estimates"
         ],
         "diagramStepNotes": [
-          "Five of ten might stay. Expected contribution averages €50 per café.",
-          "Seven of ten would mean €70 on average. Less €18 leaves €52, up €2.",
-          "Six of ten would mean €60. Less €18 leaves €42, down €8."
+          "Subtract roasting and delivery costs from the coming year’s orders and convert the contribution to today’s money. Each renewal is worth about €100.",
+          "With usual service, about five of ten similar cafés might stay.",
+          "Keeping seven adds two renewals worth €200. Keeping six adds only €100.",
+          "Ten visits at €18 cost €180. The first estimate leaves a €20 gain and the second an €80 loss.",
+          "Compare later renewals among similar cafés receiving the two kinds of service."
         ],
         "mapping": [
-          "Usual service → Five of ten might stay. Expected contribution averages €50 per café.",
-          "One extra → Six of ten would mean €60. Less €18 leaves €42, down €8."
+          "Past and future → Despite a stack of old orders, Elm is trying a rival’s beans",
+          "Extra cost → The sample and machine adjustment cost €18 together",
+          "An open outcome → Thursday’s tasting is booked but Elm’s weekly space in the van is empty"
         ],
         "boundary": "This is a one-year estimate based on assumptions. Past orders, one tasting or a single renewal cannot measure the service’s effect.",
         "reflection": "If two groups have very different histories of changing suppliers, what might go wrong in a direct comparison?"
       },
       "moduleZh": {
         "intro": "先按十家情况相近的店来算。",
-        "diagramTitle": "多留几家才够",
+        "diagramTitle": "多留一家咖啡馆值多少钱",
         "diagramSteps": [
-          "照常服务",
-          "多留两家",
-          "只多留一家"
+          "估算续约贡献",
+          "估计原有续约",
+          "只算新增部分",
+          "扣除全部投入",
+          "用比较修正估计"
         ],
         "diagramStepNotes": [
-          "估计十家留五家，平均每家预期贡献五十欧元。",
-          "十家留七家，平均七十。扣掉每家十八，还剩五十二，比原来多二。",
-          "十家留六家，平均六十。扣掉十八，剩四十二，比原来少八。"
+          "从未来一年的订单扣掉烘焙和配送成本，折到今天，每家续约约值一百欧元。",
+          "十家相似的店照常服务，估计已有五家会留下。",
+          "若加强服务留住七家，新增两家值两百欧元。留住六家就只多一百。",
+          "十家各花十八欧元，总共一百八十。前一种估计净多二十，后一种净少八十。",
+          "让情况相近的店分别接受两种服务，比较之后各有多少家续约。"
         ],
         "mapping": [
-          "照常服务 → 估计十家留五家，平均每家预期贡献五十欧元。",
-          "只多留一家 → 十家留六家，平均六十。扣掉十八，剩四十二，比原来少八。"
+          "过去与未来 → 旧订单厚厚一摞，榆树今年却在试别家的豆子",
+          "额外投入 → 试烘豆和上门调机合计十八欧元",
+          "尚待观察 → 约好周四试喝，车里每周放订单的格子还空着"
         ],
         "boundary": "这是基于假设的一年估算。旧订单、一次试喝或一家续约都不能证明这项服务提高了多少续约机会。",
         "reflection": "两组店以前选供货商的习惯差很远，直接比较续约率会有什么问题？"
@@ -877,20 +937,25 @@
       ],
       "module": {
         "intro": "Which tasks can run together?",
-        "diagramTitle": "Twenty minutes before singing",
+        "diagramTitle": "Which message needs action before the first note?",
         "diagramSteps": [
-          "Send help",
-          "Verify in parallel",
-          "Delegate or defer"
+          "Identify immediate harm",
+          "Check the possible scale",
+          "Match people to tasks",
+          "Make time for other work",
+          "Revise the plan"
         ],
         "diagramStepNotes": [
-          "Jo opens the side door and stays for other arrivals.",
-          "Sam checks live bookings. The desk prepares a paper backup and resumes online check-in once the fresh link works.",
-          "The host edits the slide. A receipt needed next week is promised by noon."
+          "A visitor cannot get in. Each minute of delay raises the chance of missing the start.",
+          "A blank page calls for a check of how many bookings remain in the system.",
+          "One person goes to the door, the booking specialist checks the list and the desk stays on the call.",
+          "Hand off what someone else can do and give a deadline for work that can wait.",
+          "Once both the booking desk and the caller confirm the records, use the checked live list."
         ],
         "mapping": [
-          "Send help → Jo opens the side door and stays for other arrivals.",
-          "Delegate or defer → The host edits the slide. A receipt needed next week is promised by noon."
+          "A known barrier → Mrs Green sends a photo from the ramp after several tries at the door button",
+          "A gap in the backup → Yesterday’s printout misses Helen’s morning booking",
+          "Two checks → Sam finds the name and Helen sees it through the new link"
         ],
         "boundary": "Another blank page might have a different cause. Confirmed missing records would call for new priorities based on scale and time remaining.",
         "reflection": "If the printout misses today’s bookings, who could investigate while someone else checks people in?"
@@ -938,20 +1003,25 @@
       ],
       "moduleZh": {
         "intro": "哪些事能分头做？",
-        "diagramTitle": "开唱前二十分钟",
+        "diagramTitle": "开场前的消息该先处理哪一条",
         "diagramSteps": [
-          "先派人",
-          "同时核对",
-          "分出去或稍后做"
+          "识别已经发生的影响",
+          "核查可能扩大的影响",
+          "按能力分工",
+          "安排可以等的事",
+          "根据新消息调整"
         ],
         "diagramStepNotes": [
-          "乔去侧门接格林太太，留在门口等后来的人。",
-          "山姆查实时记录，前台备好纸名单。新链接可用后，继续在线签到。",
-          "主持人自己改字。下周才用的收据约好中午前开。"
+          "门外有人进不来，等待每多一分钟，错过开场的可能就更大。",
+          "链接一片空白，先查后台还有多少报名记录。",
+          "能到门边的人先接人，管理报名的人查名单，前台继续照应来电。",
+          "能交给别人做的当场交接，可以晚办的说好完成时间。",
+          "后台和报名者都确认后，用核过的现行名单签到。"
         ],
         "mapping": [
-          "先派人 → 乔去侧门接格林太太，留在门口等后来的人。",
-          "分出去或稍后做 → 主持人自己改字。下周才用的收据约好中午前开。"
+          "明确受阻 → 格林太太发来坡道旁的照片，按钮按了几次门都没开",
+          "备用资料有缺口 → 昨天的打印名单没有今天早上报名的海伦",
+          "双向核实 → 山姆找到了名字，海伦打开新链接也看到了自己"
         ],
         "boundary": "类似消息未必每次都是链接问题。若多人的记录确实缺失，就要按影响和剩余时间重排工作。",
         "reflection": "如果纸名单漏了今天新报名的几个人，谁适合接着查，谁能先帮大家签到？"
@@ -1021,20 +1091,25 @@
       ],
       "module": {
         "intro": "Read the version number alongside the effective time.",
-        "diagramTitle": "Which sheet belongs on the clipboard?",
+        "diagramTitle": "Which form applies today?",
         "diagramSteps": [
-          "Four",
-          "Two",
-          "Three"
+          "Find the official copy",
+          "Read the status",
+          "Check the start time",
+          "Keep the source of each entry",
+          "Switch together"
         ],
         "diagramStepNotes": [
-          "A working draft. The instructions are still changing.",
-          "Paper remains current on Sunday. Staff transfer entries and record their sources.",
-          "Approved for Monday at nine, when the scan page and both desks switch together."
+          "Check the page maintained for reception. Search results can include drafts.",
+          "The number tracks revisions. Approval tells you whether a version is cleared for use as planned.",
+          "Compare the date and hour of use with the scheduled switch.",
+          "When a wrong form has been used, carry the valid details into the register and note where they came from.",
+          "At the agreed time check that the supporting page works and change forms at both desks."
         ],
         "mapping": [
-          "Four → A working draft. The instructions are still changing.",
-          "Three → Approved for Monday at nine, when the scan page and both desks switch together."
+          "Draft status → The back of Version Four reveals it is still a draft",
+          "Effective date → Paper Version Two applies on Sunday. Version Three starts at nine on Monday",
+          "Traceable entries → Names, visitor numbers and times from three forms each have a source note"
         ],
         "boundary": "Activation may depend on other processes. Retention and access should follow organisational rules and the sensitivity of the records.",
         "reflection": "If nine arrives before the scan page is ready, who could confirm the fallback procedure?"
@@ -1081,20 +1156,25 @@
       ],
       "moduleZh": {
         "intro": "把版本号和生效时间放到一起看。",
-        "diagramTitle": "夹板上该放哪一张",
+        "diagramTitle": "今天到底该用第几版表格",
         "diagramSteps": [
-          "第四版",
-          "第二版",
-          "第三版"
+          "认准发布处",
+          "区分所处阶段",
+          "核对生效时刻",
+          "注明原始记录",
+          "同步切换"
         ],
         "diagramStepNotes": [
-          "协作草稿，说明仍在修改。",
-          "周日仍用纸表，误填的记录转入登记簿并注明出处。",
-          "已经批准，周一九点扫码页开放时，两处前台一起启用。"
+          "从负责更新的入口查当前要求，搜索结果可能夹着草稿。",
+          "版本号标示修改次序，批准状态说明能否按计划启用。",
+          "把使用当天的时间与规定的切换时间相对照。",
+          "遇到误填的表，把有效信息转入当天登记簿并注明出处。",
+          "到了约定时间，还要确认配套页面可用，各处再一起换表。"
         ],
         "mapping": [
-          "第四版 → 协作草稿，说明仍在修改。",
-          "第三版 → 已经批准，周一九点扫码页开放时，两处前台一起启用。"
+          "草稿标志 → 翻到背面才看见第四版还在起草",
+          "日期的作用 → 星期日仍用纸质第二版，第三版周一九点才启用",
+          "记录可追溯 → 三份误填表上的姓名、编号和时间转录后都注明了来源"
         ],
         "boundary": "启用还会依赖其他流程就绪。原始记录由谁保管、保留多久和谁能看，要按机构规定和资料敏感程度处理。",
         "reflection": "如果时间到了，扫码页还没开，前台应向谁核实备用办法？"
@@ -1163,20 +1243,25 @@
       ],
       "module": {
         "intro": "Who needs to check which change?",
-        "diagramTitle": "Trace the effects",
+        "diagramTitle": "How six signatures cost a delivery slot",
         "diagramSteps": [
-          "Earlier process",
-          "Cost",
-          "Revised process"
+          "Trace the change",
+          "Keep useful checks",
+          "Count waiting time",
+          "Work back from the deadline",
+          "Fit checks to the change"
         ],
         "diagramStepNotes": [
-          "Even when sound and pricing are unchanged, all six sign in sequence.",
-          "At 3.53 seven minutes remain. The upload needs at least eight, so pickup replaces delivery.",
-          "The office routes checks by impact. For a corrected name the editor checks the badge and reception checks the sign-in list."
+          "Find where the edited detail appears and whose work depends on it.",
+          "People with related duties can catch changes a single editor might overlook.",
+          "With signatures in sequence, one unavailable person can hold up every step that follows.",
+          "An upload that can take ten minutes needs that time reserved before the four o’clock cutoff.",
+          "Ask what else changes and have the people responsible verify the affected materials."
         ],
         "mapping": [
-          "Earlier process → Even when sound and pricing are unchanged, all six sign in sequence.",
-          "Revised process → The office routes checks by impact. For a corrected name the editor checks the badge and reception checks the sign-in list."
+          "Useful coordination → A room change once prompted someone to check the signs at the school gate",
+          "An unnecessary wait → The department never appears on the sound sheet, yet everyone waits for the technician",
+          "Cost of delay → Signing ends at 3.53. The eight-to-ten-minute upload misses the van and two boxes travel by tram"
         ],
         "boundary": "Required approvals and safety checks still apply. When effects are unclear, ask the relevant people. The number of letters changed is a poor guide.",
         "reflection": "If one digit changes in a room number, whose work might change with it?"
@@ -1222,20 +1307,25 @@
       ],
       "moduleZh": {
         "intro": "同一张绿单，哪些人真的要核对？",
-        "diagramTitle": "把改动追到具体材料",
+        "diagramTitle": "六个签名怎样挤掉送货时间",
         "diagramSteps": [
-          "先前",
-          "代价",
-          "后来"
+          "追踪改动范围",
+          "保留必要核对",
+          "算上等待",
+          "倒推最迟时间",
+          "让核对随任务改变"
         ],
         "diagramStepNotes": [
-          "即使技术表和报价不变，也按顺序等所有人签。",
-          "三点五十三分还剩七分钟，上传至少八分钟，没赶上配送。",
-          "办公室按影响安排核对。改学员姓名，编辑看胸牌，前台看签到页。"
+          "看改掉的内容还出现在哪些文件里，谁的工作会跟着变。",
+          "相互依赖的岗位一起查，能防止改了一处漏了另一处。",
+          "每个人都得按顺序签字，暂时联系不上的人也会拖住后续工作。",
+          "上传可能花十分钟，四点要传完，就得为上传留出这十分钟。",
+          "先问还会影响什么，再安排经手人核对受影响的材料。"
         ],
         "mapping": [
-          "先前 → 即使技术表和报价不变，也按顺序等所有人签。",
-          "后来 → 办公室按影响安排核对。改学员姓名，编辑看胸牌，前台看签到页。"
+          "有用的协调 → 上次换教室，有人想起校门口的指示牌",
+          "多余的等待 → 部门名不在音响单上，大家却在等调音师",
+          "等待的后果 → 三点五十三才签完，上传需八到十分钟，次日得自己搬两箱手册"
         ],
         "boundary": "机构要求的审批和必要的安全核对仍要执行。影响不明时要找相关人查清，不能只看改了几个字。",
         "reflection": "如果教室号码只改了一位数字，哪些人的工作可能要跟着变？"
@@ -1325,40 +1415,50 @@
       "overallZh": "手边还有不少盒子，维修师傅要的那一盒却没有。米拉得重新想想怎样让库存少占一点钱。",
       "module": {
         "intro": "Check who asked for the missing sizes.",
-        "diagramTitle": "A blue four and three calls",
+        "diagramTitle": "How to calculate a quarter’s inventory turnover",
         "diagramSteps": [
-          "Last quarter",
-          "Two-week trial",
-          "New order"
+          "Match the period",
+          "Use the same valuation",
+          "Calculate the ratio",
+          "Notice what is missing",
+          "Check each size"
         ],
         "diagramStepNotes": [
-          "48,000 divided by 12,000 gives about four turns.",
-          "Two sizes ran out for two days. Three shops called. One bought elsewhere.",
-          "Keep fortnightly deliveries, carry more of those sizes and keep checking shortages."
+          "Use the cost of goods sold and average inventory for the same quarter.",
+          "Measure both at cost so the selling markup does not inflate turnover.",
+          "€48,000 divided by €12,000 gives four. The cost of sales equals four times average stock.",
+          "Less inventory can raise the ratio, but a sale lost to a stockout never enters the sales figures.",
+          "Read turnover alongside days out of stock and unfilled requests before changing an order."
         ],
         "mapping": [
-          "Last quarter → 48,000 divided by 12,000 gives about four turns.",
-          "New order → Keep fortnightly deliveries, carry more of those sizes and keep checking shortages."
+          "Money tied up in stock → Smaller deliveries free an entire row of Mira’s shelves",
+          "Limited substitutes → The next bin is full but the discs are one size too large",
+          "Unrecorded demand → Three shops called. Mira wrote ‘Bought elsewhere’ beside Hugh’s entry."
         ],
         "boundary": "Average inventory is an estimate. Two weeks and a quarter aren’t directly comparable. Faster turnover alone proves neither higher profit nor more reliable supply.",
         "reflection": "Some sizes sit untouched while others run out. What could one turnover figure for the entire range hide?"
       },
       "moduleZh": {
         "intro": "架子空出来以后，再看看谁来问过。",
-        "diagramTitle": "蓝色的四和三通电话",
+        "diagramTitle": "一个季度的库存周转率怎样算",
         "diagramSteps": [
-          "上一季",
-          "试行两周",
-          "新订单"
+          "选同一期间",
+          "统一计价",
+          "求出倍数",
+          "看数字会漏掉什么",
+          "按品种补查"
         ],
         "diagramStepNotes": [
-          "四万八千除以一万二千，周转约四次。",
-          "两种规格缺了两天，三家来问，一家已去别处买。",
-          "维持两周一送，常用的两种多留几盒，继续核对缺货。"
+          "用上季度卖出货物的成本，配上那个季度的平均库存。",
+          "两边都按进货成本算，避免把售价中的加价也当作周转。",
+          "四万八千除以一万二千，销售成本相当于平均库存的四倍。",
+          "减少库存可能提高比率，但缺货时没做成的生意不会进销售记录。",
+          "把缺货天数、未满足的询问和周转率放在一起，决定哪些尺寸需要多订。"
         ],
         "mapping": [
-          "上一季 → 四万八千除以一万二千，周转约四次。",
-          "新订单 → 维持两周一送，常用的两种多留几盒，继续核对缺货。"
+          "存货占用 → 改小批量送货后，米拉腾出一排架子",
+          "品种不能互换 → 隔壁格子明明有货，尺寸却大了一号",
+          "遗漏的需求 → 三家来电问货，米拉在老何那行记下“别家买了”"
         ],
         "boundary": "平均库存是估算。两周和一季不能直接比，周转加快也不能单独证明赚钱更多或交货更可靠。",
         "reflection": "同一排货里，有的尺寸落灰，有的常缺，光看整排的周转率会漏掉什么？"
@@ -1425,20 +1525,25 @@
       ],
       "module": {
         "intro": "Compare sales with orders.",
-        "diagramTitle": "Eight extra on the truck",
+        "diagramTitle": "Why selling four extra boxes adds eight to the next order",
         "diagramSteps": [
-          "Sales",
-          "Stock target",
-          "Order"
+          "Set the baseline",
+          "Update the forecast",
+          "Raise the target",
+          "Subtract stock on hand",
+          "Compare the swings"
         ],
         "diagramStepNotes": [
-          "A rise from 20 to 24 brings the two-week average to 22.",
-          "Two weeks of sales now means 44 instead of 40.",
-          "With 16 left, order 28. Replace 24 sales and add four to stock."
+          "At twenty sales a week, two weeks of stock means forty boxes after delivery.",
+          "Sales of twenty and twenty-four average twenty-two boxes a week.",
+          "Two weeks at that rate raises desired stock from forty to forty-four.",
+          "Selling twenty-four leaves sixteen. Reaching forty-four now takes an order of twenty-eight.",
+          "Four extra sales plus four extra boxes of desired stock add eight to the warehouse order."
         ],
         "mapping": [
-          "Sales → A rise from 20 to 24 brings the two-week average to 22.",
-          "Order → With 16 left, order 28. Replace 24 sales and add four to stock."
+          "Customer demand → Two counts of the receipts confirm twenty-four sales",
+          "The stock increase → Forty fit on the regular shelf and four sit on the spare rack",
+          "What the warehouse sees → Sales fall from twenty-four to twenty as orders fall from twenty-eight to twenty"
         ],
         "boundary": "This assumes no backlog and full delivery on Monday. Different forecasts or delivery schedules may change the effect. Sharing sales helps explain the order.",
         "reflection": "If 24 sold but the shop still wanted only 40 after delivery, how many should it order?"
@@ -1487,20 +1592,25 @@
       ],
       "moduleZh": {
         "intro": "把实卖和订货分成两列。",
-        "diagramTitle": "货车上的八盒从哪来",
+        "diagramTitle": "多卖四盒，为什么要多订八盒",
         "diagramSteps": [
-          "实卖",
-          "备货",
-          "下单"
+          "确定平日基准",
+          "更新销量预测",
+          "提高备货目标",
+          "扣除剩余库存",
+          "比较两种波动"
         ],
         "diagramStepNotes": [
-          "每周二十变成二十四。最近两周平均每周二十二。",
-          "要留两周用量，目标从四十变成四十四。",
-          "剩十六，补二十八。二十四补实卖，四盒垫高库存。"
+          "每周卖二十盒，留两周用量，收货后就该有四十盒。",
+          "近两周卖二十和二十四盒，平均每周二十二盒。",
+          "按新的周均数备两周，从四十提高到四十四盒。",
+          "这周卖出二十四，剩十六。要补到四十四，得订二十八盒。",
+          "销量比平时多四盒，备货目标又多四盒，上游订单合计多八盒。"
         ],
         "mapping": [
-          "实卖 → 每周二十变成二十四。最近两周平均每周二十二。",
-          "下单 → 剩十六，补二十八。二十四补实卖，四盒垫高库存。"
+          "实卖的凭据 → 小票数了两次，实卖二十四盒",
+          "库存的增量 → 原架装满四十盒，备用架还放四盒",
+          "上游看到的变化 → 实卖从二十四回到二十，订货从二十八回到二十"
         ],
         "boundary": "这里假定没有欠货、周一一次到齐。换预测办法和交期，放大的幅度也会变。分享销量能帮仓库看懂订单。",
         "reflection": "如果卖了二十四盒，店里仍只想备到四十，应该订几盒？"
@@ -1592,41 +1702,51 @@
       "overall": "Two friends bring broken lamps to the same row of workbenches. One ticket costs seven euros, and the other will cost twelve.",
       "overallZh": "两个人带着坏台灯来到同一排工位。一个人的票是七欧元，另一个得付十二欧元。",
       "module": {
-        "intro": "Two empty stools and only one taker for the pair.",
-        "diagramTitle": "Two prices for a day pass",
+        "intro": "Why can’t both friends buy the same ticket at the same price?",
+        "diagramTitle": "Why one day pass costs five euros more than the other",
         "diagramSteps": [
-          "Compare access",
-          "Group prices",
-          "Attendance"
+          "Compare the service",
+          "Check the costs",
+          "Consider alternatives",
+          "Set prices by group",
+          "Keep the groups separate"
         ],
         "diagramStepNotes": [
-          "Same hours, benches, tools and cost to serve.",
-          "Students pay seven euros, other visitors twelve. The desk checks eligibility.",
-          "New students come. One would-be visitor takes a lamp home."
+          "Check the hours, seats and tools each ticket covers.",
+          "The two visitors cost the same to host, so the €5 difference needs another explanation.",
+          "Students can queue at school. Some regulars would still come at a higher price.",
+          "The workshop sets its own prices and tests €7 for students and €12 for others.",
+          "Name and student card checks limit the use of discounted passes by other people."
         ],
         "mapping": [
-          "Compare access → Same hours, benches, tools and cost to serve.",
-          "Attendance → New students come. One would-be visitor takes a lamp home."
+          "Equal access → Ellen offers both visitors a whole day with the same tools",
+          "A limit on sharing → A graduate who returned the student card cannot use a friend’s discount",
+          "Demand response → Three classmates visit for the first time while the other stool by the door stays empty"
         ],
         "boundary": "Status doesn’t reveal each person’s willingness to pay. Profit also depends on volumes, costs, verification time and lost customers.",
         "reflection": "If the cheaper ticket only lasted two hours, would a price gap alone lead to the same conclusion?"
       },
       "moduleZh": {
-        "intro": "同样一天，两把凳子只坐满一把。",
-        "diagramTitle": "一张通行证的两个价钱",
+        "intro": "同样能待上一整天，为什么两个人买不到同价的票？",
+        "diagramTitle": "两张全天票为什么差五欧元",
         "diagramSteps": [
-          "比较服务",
-          "分组定价",
-          "看看谁来"
+          "核对买到的服务",
+          "排查成本差异",
+          "识别不同需求",
+          "按身份定价",
+          "维持分组"
         ],
         "diagramStepNotes": [
-          "都能用一天，桌子和工具相同，接待成本也一样。",
-          "学生七欧元，其他人十二，进门核对身份。",
-          "有学生愿意试，原想一起来的人把灯拎回了家。"
+          "先比较使用时长、可选座位和工具，看看两张票给的权利是否相同。",
+          "接待两人的成本相同，五欧元价差另有来源。",
+          "学生有机会回学校排队，有些常客愿意出更高的价钱。",
+          "能自己定价的工坊用学生身份分组，试行七欧元和十二欧元两档。",
+          "入场查名字和证件，限制别人借学生身份使用低价票。"
         ],
         "mapping": [
-          "比较服务 → 都能用一天，桌子和工具相同，接待成本也一样。",
-          "看看谁来 → 有学生愿意试，原想一起来的人把灯拎回了家。"
+          "同等服务 → 艾琳说两张票都能待一整天，工具随便用",
+          "低价票的限制 → 毕业交回学生证后，朋友代买也过不了查验",
+          "需求反应 → 三名同学初次到场，门边另一把凳子却空着"
         ],
         "boundary": "身份不能说明每个人愿付多少。判断利润还要查票量、成本、查验用时和流失的顾客。",
         "reflection": "如果便宜的票只能用两小时，还能光凭票价不同作同样判断吗？"
@@ -1690,20 +1810,25 @@
       ],
       "module": {
         "intro": "Follow the card around the bench.",
-        "diagramTitle": "Learning at the long bench",
+        "diagramTitle": "How one leak becomes shared workshop knowledge",
         "diagramSteps": [
-          "Try together",
-          "Record together",
-          "Keep improving"
+          "Gather around a problem",
+          "Ask a better question",
+          "Observe together",
+          "Capture the discovery",
+          "Let others improve it"
         ],
         "diagramStepNotes": [
-          "Use an old log entry to reproduce the fingering and watch both sides.",
-          "Sketch the leak and make room for notes about the change of fingering and when to call for help.",
-          "Someone adds a follow-up box. The former beginner helps the next trainee."
+          "Regular meetings let a repairer bring a difficult instrument to colleagues who have seen similar faults.",
+          "A drawing of two notes suggests playing the transition to reproduce a fault a single key check misses.",
+          "One person repeats the fingering as another watches for light from a different angle. Together they can explain the puff of air.",
+          "Draw the fault in the log and leave space on a repair card for students to name both notes.",
+          "Colleagues add follow-up checks. A learner becomes a partner for the next trainee."
         ],
         "mapping": [
-          "Try together → Use an old log entry to reproduce the fingering and watch both sides.",
-          "Keep improving → Someone adds a follow-up box. The former beginner helps the next trainee."
+          "Shared practice → Woodwind repairers gather at the long bench on Tuesdays",
+          "A newcomer contributes → One week into the job, the repairer designs a card",
+          "Knowledge in use → When a trainee gets a good note first time, someone offers to watch the other side"
         ],
         "boundary": "One favour or a notebook alone is weak evidence. Look for repeated use, discussion and revision.",
         "reflection": "A new baker learns how to judge a rise. What would show that colleagues later learned from her too?"
@@ -1748,20 +1873,25 @@
       ],
       "moduleZh": {
         "intro": "看看卡片先后经过谁的手。",
-        "diagramTitle": "长桌边学会的事",
+        "diagramTitle": "一次漏光，怎样让大家都学到一招",
         "diagramSteps": [
-          "一起试",
-          "一起记",
-          "接着改"
+          "围绕共同难题",
+          "借旧例提问",
+          "一起观察",
+          "把经验存下来",
+          "让使用者接着改"
         ],
         "diagramStepNotes": [
-          "从维修簿里找到线索，照学生的指法操作，两边一起看。",
-          "画下漏光时刻，卡上留位置记录换音和需要帮忙的时机。",
-          "同事添回访栏，原来的新手也能陪下一位试。"
+          "几位维修师定期聚在一起，能拿眼前的疑难请教做过类似活的人。",
+          "把前人画下的两个音带回这次试吹，试着重现单独按键查不到的毛病。",
+          "一人重做换音动作，另一人换角度看漏光，两种视角合在一起解释气声。",
+          "在维修簿里添图，报修卡上给学生留出写两个音的位置。",
+          "同事补上回访，学过这招的人又陪下一名新手试。"
         ],
         "mapping": [
-          "一起试 → 从维修簿里找到线索，照学生的指法操作，两边一起看。",
-          "接着改 → 同事添回访栏，原来的新手也能陪下一位试。"
+          "共同实践 → 周二修木管的人都聚到长桌边",
+          "新手贡献 → 刚来一周的维修员画出了报修卡",
+          "经验在流动 → 实习生第一次试吹正常，身旁已有人愿意帮看另一侧"
         ],
         "boundary": "一次援手或一本簿子不足以说明有这样的共同体。办法要持续使用、交流和修订。",
         "reflection": "新来的面包师学到一个判断发酵的办法。怎样看出以后同事也从她身上学到了东西？"
@@ -1832,20 +1962,25 @@
       ],
       "module": {
         "intro": "Follow the tray along two routes.",
-        "diagramTitle": "Who takes over?",
+        "diagramTitle": "Who acts first on a return?",
         "diagramSteps": [
-          "Routine return",
-          "Today’s run",
-          "Exception"
+          "Identify who can decide",
+          "Spot exceptions",
+          "Set the sequence",
+          "Check the cutoff",
+          "Report the stage reached"
         ],
         "diagramStepNotes": [
-          "For sealed goods up to €50 with complete proof, the counter checks and approves first.",
-          "If Bea logs it by 2.30, accounts can include it at three.",
-          "Damaged goods or returns over €50 go on the review shelf for a manager."
+          "The counter can approve ordinary returns up to €50 with a seal intact and complete paperwork.",
+          "Damaged goods or items above the limit go to the review shelf for a manager’s decision.",
+          "For ordinary returns the counter approves first. The stockroom can then log the item.",
+          "Only items logged by 2.30 make the three o’clock run. An eligible return can still miss it.",
+          "Tell the customer whether the item is approved, logged or queued for a refund."
         ],
         "mapping": [
-          "Routine return → For sealed goods up to €50 with complete proof, the counter checks and approves first.",
-          "Exception → Damaged goods or returns over €50 go on the review shelf for a manager."
+          "Authority left unused → The €49 sheets qualify but the green button sits untouched for nearly half an hour",
+          "The missing handoff → The photo of the seal comes back on the tray while Bea waits for approval",
+          "An exception → Bea takes the chipped €65 vase to the review shelf"
         ],
         "boundary": "These are shop rules. Clear roles still require information, access and help with exceptions. Queued refunds may not have reached customers yet.",
         "reflection": "A handover says only “Follow up refund.” What else does the next person need to know?"
@@ -1893,20 +2028,25 @@
       ],
       "moduleZh": {
         "intro": "同一只托盘，两条不同的路。",
-        "diagramTitle": "谁先接手",
+        "diagramTitle": "退款流程里谁先接手",
         "diagramSteps": [
-          "普通件",
-          "当天批次",
-          "例外件"
+          "认清决定权",
+          "判断是否例外",
+          "排好交接顺序",
+          "对准批次截止时间",
+          "确认进到哪一步"
         ],
         "diagramStepNotes": [
-          "五十欧元以内，未拆封、凭证齐全，柜台先核准。",
-          "贝娅两点半前登记，财务可排进三点的退款批次。",
-          "破损或超过五十欧元，先放待判架，由主管决定。"
+          "五十欧元以内、未拆封、凭证齐全的普通退货可以由柜台批准。",
+          "破损或超额的货物要放到待判架，由主管决定。",
+          "普通退货由柜台先批，仓库看到批准才能接着登记。",
+          "两点半前登记好的才能进三点那批。满足退货条件也可能赶不上。",
+          "向顾客说明已批准、已登记还是已排进退款队列。"
         ],
         "mapping": [
-          "普通件 → 五十欧元以内，未拆封、凭证齐全，柜台先核准。",
-          "例外件 → 破损或超过五十欧元，先放待判架，由主管决定。"
+          "权限和操作脱节 → 四十九欧元的床单符合条件，绿键却亮了近半小时",
+          "等错了信号 → 封条照片跟着托盘回来，贝娅还在等批准",
+          "例外路径 → 六十五欧元的花瓶缺了口，贝娅把它送到待判架"
         ],
         "boundary": "这些是店内约定。分工明确还需要信息、系统权限和能处理例外的人。入列也不保证已到账。",
         "reflection": "换班时只留一句“跟进退款”，接班的人还要知道哪些事？"
@@ -1975,20 +2115,25 @@
       ],
       "module": {
         "intro": "The thickness feels familiar. Why has the fold changed?",
-        "diagramTitle": "Turning the layout",
+        "diagramTitle": "How to find a clean fold on unfamiliar card",
         "diagramSteps": [
-          "Routine",
-          "Small test",
-          "Full sample"
+          "Notice a mismatch",
+          "Suggest a test",
+          "Compare one sheet",
+          "Revise the layout",
+          "Test the finished job"
         ],
         "diagramStepNotes": [
-          "The old layout leaves a white line on new stock. More pressure doesn’t solve it.",
-          "Two pieces of one sheet are folded lengthwise and across. The crosswise fold works better.",
-          "The card stands. Each sheet fits one fewer name and pickup moves back fifteen minutes."
+          "Paper of similar thickness cracks and springs back when folded on the old layout.",
+          "The fold may now run across the fibers. A fold along the grain might behave differently.",
+          "Fold pieces lengthwise and across the same sheet. Compare whitening and springback.",
+          "Turn the layout ninety degrees to follow the grain. At four names per sheet instead of five, forty cards take two extra sheets.",
+          "Print one whole card and check that it stands unsupported and reads clearly from a distance."
         ],
         "mapping": [
-          "Routine → The old layout leaves a white line on new stock. More pressure doesn’t solve it.",
-          "Full sample → The card stands. Each sheet fits one fewer name and pickup moves back fifteen minutes."
+          "Limits of routine → Pressing harder on a scrap makes the white line worse",
+          "A clue to the principle → Under the light, fibers on the old stock follow its fold",
+          "A practical check → The customer can still read her mother’s upright card from the doorway"
         ],
         "boundary": "This test covers one batch and design. Other stock needs checking. The old layout may still suit the original stock.",
         "reflection": "For a larger place card, what would you check before choosing a layout?"
@@ -2033,20 +2178,25 @@
       ],
       "moduleZh": {
         "intro": "纸厚差不多，折痕为什么变了？",
-        "diagramTitle": "把桌牌转过来",
+        "diagramTitle": "换了卡纸，怎样找回平整的折痕",
         "diagramSteps": [
-          "旧办法",
-          "小试验",
-          "验整张"
+          "发现旧办法失灵",
+          "提出可检验的解释",
+          "同纸比较",
+          "调整整版",
+          "回到实际用途"
         ],
         "diagramStepNotes": [
-          "换纸后原版面折口发白，更用力压也没解决。",
-          "同一张纸取两块，一块沿长边折，一块横折。横折更顺。",
-          "转版后桌牌站稳，每张纸少排一个名字，取货推迟一刻钟。"
+          "纸厚相近，按老版面压折却会发白、回弹。",
+          "折线与纸张纤维的相对方向可能变了，值得试试顺纹折。",
+          "取同一张纸，分别沿长边和横向折，比较白痕与回弹。",
+          "版面转九十度使折线顺纹，每张纸从五个名字减到四个，四十人就要多用两张纸。",
+          "印一张完整桌牌，松手后检查能否站稳、从远处看清。"
         ],
         "mapping": [
-          "旧办法 → 换纸后原版面折口发白，更用力压也没解决。",
-          "验整张 → 转版后桌牌站稳，每张纸少排一个名字，取货推迟一刻钟。"
+          "熟练动作的局限 → 在废边上加力，白线反而更显眼",
+          "原理的线索 → 灯下旧纸的细纹顺着原折线走",
+          "实际检验 → 来客一直退到门口，母亲的名字还立得端正"
         ],
         "boundary": "只验证了这批纸和这个版面。换材料要复查，旧纸仍可沿用原办法。",
         "reflection": "做了一批更大的桌牌，要检查哪些条件才能决定用哪一版？"

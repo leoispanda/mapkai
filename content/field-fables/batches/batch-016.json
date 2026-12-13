@@ -68,44 +68,82 @@
       },
       "moduleZh": {
         "intro": "照片里少了哪段路？",
-        "diagramTitle": "从瓷砖到河湾外",
+        "diagramTitle": "从剪彩照片到最后一张记录",
         "diagramSteps": [
-          "公厕",
-          "清运",
-          "处理与去向"
+          "看使用处",
+          "看暂存处",
+          "看清运安排",
+          "核对交接",
+          "继续追踪去向"
         ],
         "diagramStepNotes": [
-          "入口干净，后院的储罐仍会满。",
-          "有人能到得了现场，负责运走，也要有地方能接收。",
-          "接收单只记到交接。其余环节另有责任和记录。"
+          "入口拍得再干净，也只记录了眼前的设施。",
+          "后院的储罐有容量，使用以后还会逐渐装满。",
+          "清运车要能到现场，也得有单位能接收。",
+          "司机的接收单能说明这一趟送到了哪里。",
+          "处理和最终去向要接着查收方的后续记录。"
         ],
         "mapping": [
-          "公厕 → 入口干净，后院的储罐仍会满。",
-          "处理与去向 → 接收单只记到交接。其余环节另有责任和记录。"
+          "设施和服务 → 镜头外还有一辆得进来的车",
+          "责任交接 → 司机拿到接收单",
+          "尚待核实 → 摄影师要到厂里接着问"
         ],
         "boundary": "故事说明服务和责任的衔接。各地设施和安排不同，不能凭照片或单张收据认定全程完成。",
         "reflection": "如果记者只能再采访一个人，你想让他问谁、查什么？"
       },
       "module": {
         "intro": "Which journey is missing from the photograph?",
-        "diagramTitle": "Beyond the river bend",
+        "diagramTitle": "From a ribbon-cutting photo to the last record",
         "diagramSteps": [
-          "Public toilets",
-          "Transport",
-          "Treatment and destination"
+          "Look at the point of use",
+          "Consider storage",
+          "Check transport",
+          "Verify the handover",
+          "Follow the later stages"
         ],
         "diagramStepNotes": [
-          "A clean entrance can still have a filling tank behind it.",
-          "A crew needs access and a destination able to accept the load.",
-          "A receipt records a handover. Later stages have their own responsibilities and records."
+          "A spotless entrance shows just one part of the service.",
+          "The tank out back has limited room and fills with use.",
+          "A truck needs access and a destination able to take the load.",
+          "The receipt documents where this delivery went.",
+          "Treatment and final destination require records from the receiving organisation."
         ],
         "mapping": [
-          "Public toilets → A clean entrance can still have a filling tank behind it.",
-          "Treatment and destination → A receipt records a handover. Later stages have their own responsibilities and records."
+          "Facility and service → The truck outside the picture still needs to get in.",
+          "Transfer of responsibility → The driver receives a receipt.",
+          "Open question → The photographer needs to ask at the plant."
         ],
         "boundary": "This story follows service responsibilities. Arrangements vary and no single photograph or receipt establishes completion.",
         "reflection": "If the photographer could interview one more person, whom would you choose and what evidence would you ask for?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L108-1",
+          "citation": "Sanitation safety planning",
+          "url": "https://iris.who.int/bitstream/handle/10665/364586/9789240062887-eng.pdf",
+          "use": "收集、清运、处理和最终去向之间的联系。"
+        },
+        {
+          "id": "batch-016-L109-1",
+          "citation": "Citywide Inclusive Sanitation",
+          "url": "https://www.worldbank.org/en/topic/water-for-people/brief/citywide-inclusive-sanitation",
+          "use": "全城环境卫生服务的覆盖、分工与责任。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L108-1",
+          "citation": "Sanitation safety planning",
+          "url": "https://iris.who.int/bitstream/handle/10665/364586/9789240062887-eng.pdf",
+          "use": "Links between containment, transport, treatment and final destinations."
+        },
+        {
+          "id": "batch-016-L109-1",
+          "citation": "Citywide Inclusive Sanitation",
+          "url": "https://www.worldbank.org/en/topic/water-for-people/brief/citywide-inclusive-sanitation",
+          "use": "Service coverage and responsibilities across an urban sanitation system."
+        }
+      ]
     },
     {
       "id": "1021-wash-behaviour-change",
@@ -174,44 +212,70 @@
       },
       "moduleZh": {
         "intro": "墙上画的肥皂和柜子里的，有什么共同之处？",
-        "diagramTitle": "一块肥皂走过的路",
+        "diagramTitle": "会说答案，为什么还用不上肥皂",
         "diagramSteps": [
-          "在柜子里",
-          "到门边",
-          "再来时"
+          "先问知道什么",
+          "顺着日常路线走",
+          "改变取用条件",
+          "让条件持续",
+          "回来看行为"
         ],
         "diagramStepNotes": [
-          "龙头远，肥皂还锁着。",
-          "进厨房就经过，肥皂盒在孩子伸手够得着的高度。",
-          "看见小禾搓出泡沫，肥皂角也磨圆了。"
+          "小禾一听吃饭前做什么，马上能答出来。",
+          "龙头离得远，肥皂还锁着，知道也难做到。",
+          "让孩子经过厨房门边时够得着水和肥皂。",
+          "邻居轮流检查，缺了就补。",
+          "没有人提问的时候，小禾在门边搓出了泡泡。"
         ],
         "mapping": [
-          "在柜子里 → 龙头远，肥皂还锁着。",
-          "再来时 → 看见小禾搓出泡沫，肥皂角也磨圆了。"
+          "已有知识 → 小禾答得最响",
+          "取用障碍 → 锁住的肥皂需要别人来开门",
+          "使用迹象 → 盒里的肥皂四个角都磨圆了"
         ],
         "boundary": "几样条件一起改变，分不清每一项的影响。肥皂磨圆和一次观察都不足以证明每个人的习惯或健康结果。",
         "reflection": "要知道最后一拨来吃饭的人能否用上水和肥皂，什么时候去看合适？"
       },
       "module": {
         "intro": "What did the soap on the poster and the soap in the cupboard have in common?",
-        "diagramTitle": "One bar of soap",
+        "diagramTitle": "What stands between an answer and the soap?",
         "diagramSteps": [
-          "In the cupboard",
-          "By the kitchen",
-          "A later visit"
+          "Check knowledge",
+          "Walk the usual route",
+          "Change access",
+          "Keep supplies available",
+          "Watch what happens"
         ],
         "diagramStepNotes": [
-          "A distant tap and a locked door.",
-          "On the usual route, at a height children can reach.",
-          "May has both hands in a lather. The corners of the soap are round."
+          "May already knows what to do before eating.",
+          "A distant tap and locked soap make the answer hard to put into practice.",
+          "Put water and soap within reach on the way into the kitchen.",
+          "Neighbours take turns checking and replacing what runs out.",
+          "Without a question to prompt her, May works up a lather at the door."
         ],
         "mapping": [
-          "In the cupboard → A distant tap and a locked door.",
-          "A later visit → May has both hands in a lather. The corners of the soap are round."
+          "Prior knowledge → May answers loudest.",
+          "Access barrier → Someone else needs to unlock the soap.",
+          "Sign of use → All four corners of the soap are round."
         ],
         "boundary": "Several conditions changed together. Neither worn soap nor a single observation establishes everyone’s habits or health outcomes.",
         "reflection": "When would you check whether the last group at supper also has water and soap?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L110-1",
+          "citation": "The Integrated Behavioural Model for Water, Sanitation, and Hygiene",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231350/",
+          "use": "日常环境和个人习惯怎样共同影响卫生行为。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L110-1",
+          "citation": "The Integrated Behavioural Model for Water, Sanitation, and Hygiene",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231350/",
+          "use": "How everyday surroundings and habits interact in hygiene behaviour."
+        }
+      ]
     },
     {
       "id": "1021-wastewater-surveillance",
@@ -276,44 +340,70 @@
       },
       "moduleZh": {
         "intro": "空着的是人数，旗上写的是什么？",
-        "diagramTitle": "两条消息的先后",
+        "diagramTitle": "一条曲线能告诉社区什么",
         "diagramSteps": [
-          "北区",
-          "曲线",
-          "诊所"
+          "先认范围",
+          "沿时间读",
+          "标明缺口",
+          "听另一种观察",
+          "标记能确认的事"
         ],
         "diagramStepNotes": [
-          "约一千户的汇总结果。覆盖范围和人群要分开看。",
-          "同一指标在几周里的变化值得再了解。",
-          "一周后有诊所说就诊增加，提供了另一个角度的观察。"
+          "图里汇总了约一千户，实际在场的人可能变化。",
+          "同一指标连续几周的走势比孤立的一个点多给一条线索。",
+          "把缺记录的日子和大雨标出来，留意哪些地方难以比较。",
+          "一周后有诊所报告就诊增加，两种记录照见的事情不同。",
+          "图上可以标出联系诊所的日期，患病人数那格还得空着。"
         ],
         "mapping": [
-          "北区 → 约一千户的汇总结果。覆盖范围和人群要分开看。",
-          "诊所 → 一周后有诊所说就诊增加，提供了另一个角度的观察。"
+          "汇总尺度 → 北区一片住户共用一条曲线",
+          "解释条件 → 连日降雨也留在图上",
+          "证据边界 → 小旗子写的是电话日期，没填人数"
         ],
         "boundary": "图和情节为虚构。汇总信号不能识别个人，诊所就诊数也不能直接代表全区患病人数，更不能据此认定原因。",
         "reflection": "如果隔壁街区只有一天的图，和北区的几周记录能回答同一个问题吗？"
       },
       "module": {
         "intro": "What belongs on the flag when the number stays blank?",
-        "diagramTitle": "Two observations in time",
+        "diagramTitle": "What can one curve tell a community?",
         "diagramSteps": [
-          "North District",
-          "The line",
-          "The clinic"
+          "Check coverage",
+          "Read across time",
+          "Mark the gaps",
+          "Hear another observation",
+          "Label what is known"
         ],
         "diagramStepNotes": [
-          "The figure covers about a thousand homes. The people present may vary.",
-          "Change over several weeks in the same indicator warrants attention.",
-          "A week later one clinic reports more visits, another view of events."
+          "The chart combines about a thousand homes. The people present may vary.",
+          "Several weeks of one indicator tell more about direction than a single point.",
+          "Missing dates and heavy rain flag comparisons that need care.",
+          "A clinic later reports more visits. The two records measure different things.",
+          "The date of the call can go on the graph. The number of people ill remains unknown."
         ],
         "mapping": [
-          "North District → The figure covers about a thousand homes. The people present may vary.",
-          "The clinic → A week later one clinic reports more visits, another view of events."
+          "Aggregate scale → Many North District households share one curve.",
+          "Context → Days of rain are marked too.",
+          "Evidence limit → The flag records a phone call, not a head count."
         ],
         "boundary": "The chart and events are fictional. Aggregate figures cannot identify individuals. Clinic visits cannot establish illness counts across the district or what caused a change.",
         "reflection": "Would a single day’s figure for a neighbouring area answer the same question as several weeks in the north?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L111-1",
+          "citation": "Guidance on wastewater and environmental surveillance for one or more pathogens",
+          "url": "https://www.who.int/publications/i/item/9789240080638",
+          "use": "如何理解汇总数据的覆盖范围、用途与局限。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L111-1",
+          "citation": "Guidance on wastewater and environmental surveillance for one or more pathogens",
+          "url": "https://www.who.int/publications/i/item/9789240080638",
+          "use": "Coverage, interpretation and limitations of aggregate community information."
+        }
+      ]
     },
     {
       "id": "1022-hierarchy-of-controls",
@@ -380,44 +470,70 @@
       },
       "moduleZh": {
         "intro": "有人抱着一摞书走进来，哪张图还需要他低头？",
-        "diagramTitle": "两张图和五类选择",
+        "diagramTitle": "一条横过通道的线，有几层办法",
         "diagramSteps": [
-          "消除或替代",
-          "工程措施",
-          "管理措施和个人防护"
+          "消除",
+          "替代",
+          "工程控制",
+          "管理措施",
+          "个人防护"
         ],
         "diagramStepNotes": [
-          "能否取消这一处危险，或换成危害较小的选择？",
-          "能否通过空间或设施把人与危险隔开？",
-          "提醒、流程和培训靠人落实。个人防护用品由人穿戴。"
+          "能不能改掉让人必须跨过电线的布置？",
+          "如果仍需这套布置，有没有危险较小的替代方案？",
+          "设备或空间能否把通行的人和危险隔开？",
+          "提醒和绕行安排需要人看得见，也要有路可走。",
+          "适用的防护用品由个人穿戴，通道里的问题仍要处理。"
         ],
         "mapping": [
-          "消除或替代 → 能否取消这一处危险，或换成危害较小的选择？",
-          "管理措施和个人防护 → 提醒、流程和培训靠人落实。个人防护用品由人穿戴。"
+          "接触机会 → 抱书走到长桌前就会碰上横线",
+          "提醒的局限 → 想腾手低头看，图上的妈妈得有三只手",
+          "从源头改变 → 投影仪移到另一面墙边，路线不再交叉"
         ],
         "boundary": "这是纸面比较。实际场所要让使用者参与评估，核查改动后的新问题，必要时结合多种措施。",
         "reflection": "假如咖啡队排到了门口，两张图都还要检查什么？"
       },
       "module": {
         "intro": "Which drawing still needs the person carrying books to look down?",
-        "diagramTitle": "Two plans and five choices",
+        "diagramTitle": "Ways to deal with a cable across a walkway",
         "diagramSteps": [
-          "Elimination or substitution",
+          "Elimination",
+          "Substitution",
           "Engineering controls",
-          "Administrative controls and personal protection"
+          "Administrative controls",
+          "Personal protection"
         ],
         "diagramStepNotes": [
-          "Could the hazard be removed or replaced with a less hazardous alternative?",
-          "Could the space or equipment separate people from the hazard?",
-          "Signs, procedures and training rely on people acting. Personal protective equipment is worn."
+          "Can the layout remove the need to cross the cable?",
+          "If the layout has to stay, is a less hazardous alternative available?",
+          "Can equipment or the space separate people from the hazard?",
+          "A sign needs to be seen. A detour needs a usable route.",
+          "Suitable protective equipment is worn by individuals. The layout still matters."
         ],
         "mapping": [
-          "Elimination or substitution → Could the hazard be removed or replaced with a less hazardous alternative?",
-          "Administrative controls and personal protection → Signs, procedures and training rely on people acting. Personal protective equipment is worn."
+          "Exposure → The book collection route crosses the cable.",
+          "Limits of a warning → Looking down seems to require a third hand.",
+          "Change at source → Moving the projector to the other wall removes the crossing."
         ],
         "boundary": "This is a paper exercise. Actual changes need assessment with users, checks for new problems and sometimes several measures together.",
         "reflection": "If the coffee queue reached the door, what would you check on both plans?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L112-1",
+          "citation": "Hierarchy of Controls",
+          "url": "https://www.cdc.gov/niosh/hierarchy-of-controls/index.html",
+          "use": "控制层级如何比较源头改变和依靠个人落实的办法。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L112-1",
+          "citation": "Hierarchy of Controls",
+          "url": "https://www.cdc.gov/niosh/hierarchy-of-controls/index.html",
+          "use": "Comparing changes at the source with measures that depend on individual action."
+        }
+      ]
     },
     {
       "id": "1022-swiss-cheese-model",
@@ -486,44 +602,70 @@
       },
       "moduleZh": {
         "intro": "红圈里只有一个名字，图上为什么有五根红线？",
-        "diagramTitle": "那个夜班",
+        "diagramTitle": "把一个人的名字换成一张关系图",
         "diagramSteps": [
-          "工作环境",
-          "显示和核对",
-          "共同条件"
+          "回到当晚",
+          "分开看各层",
+          "找相互接上的缺口",
+          "看共同压力",
+          "逐项复核"
         ],
         "diagramStepNotes": [
-          "门边的灯和门都没有发挥原有作用。",
-          "现场和记录不一致，签名单也没能反映核对的实际情况。",
-          "奖金时间的压力影响了大家能留多少时间核对。"
+          "先把包装线旁发生的事按经过放回图里。",
+          "灯、门、状态记录和人工核对本来各管一件事。",
+          "现场和记录有出入，签名单又没能反映漏掉的核对。",
+          "奖金截止时间让几个人都舍不得停下那几分钟。",
+          "改过安排以后，每一处都要有人重新确认，才摘掉红线。"
         ],
         "mapping": [
-          "工作环境 → 门边的灯和门都没有发挥原有作用。",
-          "共同条件 → 奖金时间的压力影响了大家能留多少时间核对。"
+          "最初的归因 → 白板只圈出了受伤工友的名字",
+          "记录和事实的差距 → 签了名，底下几格却没核过",
+          "组织条件 → 第五根红线系在催人赶时间的奖金钟上"
         ],
         "boundary": "这是虚构的复盘。各层可能相互影响。每一处的实际作用和事故原因都要另据现场证据调查。",
         "reflection": "如果只让最后签字的人重签一次，哪些问题仍然没有答案？"
       },
       "module": {
         "intro": "One name in a circle. Why five strings?",
-        "diagramTitle": "That night shift",
+        "diagramTitle": "From a name on the board to a map of causes",
         "diagramSteps": [
-          "Workplace",
-          "Indications and checks",
-          "Shared conditions"
+          "Reconstruct the shift",
+          "Distinguish the layers",
+          "Connect the gaps",
+          "Examine shared pressure",
+          "Verify the changes"
         ],
         "diagramStepNotes": [
-          "The light and the gate both fell short of their intended roles.",
-          "The record and the scene disagreed. The signature didn’t reflect the checks actually completed.",
-          "The bonus deadline affected the time available for checking."
+          "Put the events on the packing line back in sequence.",
+          "The light, gate, status record and human checks each had a job.",
+          "The record disagreed with the scene and a signature concealed unfinished checks.",
+          "The bonus deadline made several people reluctant to spend those minutes.",
+          "Someone checks each item again before its thread comes down."
         ],
         "mapping": [
-          "Workplace → The light and the gate both fell short of their intended roles.",
-          "Shared conditions → The bonus deadline affected the time available for checking."
+          "Initial attribution → Only the injured worker’s name is circled.",
+          "Record versus action → The bottom boxes were signed before being checked.",
+          "Organisational influence → The fifth thread leads to the bonus clock."
         ],
         "boundary": "This review is fictional. Layers can influence one another. Determining the role of each condition and the cause of an incident requires evidence from the scene.",
         "reflection": "If the last person to sign simply signed again, which questions would remain open?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L113-1",
+          "citation": "Patient safety incident reporting and learning systems",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf",
+          "use": "如何从事件复盘中发现组织条件和改进机会。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L113-1",
+          "citation": "Patient safety incident reporting and learning systems",
+          "url": "https://iris.who.int/bitstream/handle/10665/334323/9789240010338-eng.pdf",
+          "use": "Learning from incident reviews and underlying organisational conditions."
+        }
+      ]
     },
     {
       "id": "1022-normalisation-of-deviance",
@@ -590,44 +732,82 @@
       },
       "moduleZh": {
         "intro": "哪件事在变，哪条船一直没动？",
-        "diagramTitle": "登记簿上的三个早晨",
+        "diagramTitle": "一次破例怎样变成每天的做法",
         "diagramSteps": [
-          "一次例外",
-          "成了习惯",
-          "重新分开"
+          "第一次破例",
+          "把顺利当依据",
+          "奖励原来的结果",
+          "做法成了惯例",
+          "重新分开两件事"
         ],
         "diagramStepNotes": [
-          "说回来再补，那天没人再提。",
-          "准点获表扬，签字挪到了天刚亮。",
-          "把实际完成的记录和出发时间分开写。"
+          "为赶八点出发，约好回来补试。",
+          "往返没遇到麻烦，谁也没提漏掉的事。",
+          "第二次没再提补试，准点反而受到表扬。",
+          "到了秋天，天刚亮就能先签“已试”。",
+          "实际试过才签名，出发时间另记，迟到九分钟也照写。"
         ],
         "mapping": [
-          "一次例外 → 说回来再补，那天没人再提。",
-          "重新分开 → 把实际完成的记录和出发时间分开写。"
+          "过度推断 → 昨天顺利往返，却没有用过那条艇",
+          "习惯的证据 → 多次省略后，提前签字变得平常",
+          "新证据 → 新人的纸条留下了与旧记录不同的观察"
         ],
         "boundary": "一次例外不足以说明整个群体已经习惯。正式评估后修改规则也不同于未经核查就反复偏离。",
         "reflection": "要判断学校里临时改过一次的安排是不是成了惯例，你会找谁核对哪些日期？"
       },
       "module": {
         "intro": "What changed while one boat hung still?",
-        "diagramTitle": "Three mornings in a log",
+        "diagramTitle": "How an exception becomes routine",
         "diagramSteps": [
-          "An exception",
-          "A habit",
-          "Separate records"
+          "Make one exception",
+          "Take a smooth trip as evidence",
+          "Reward the outcome",
+          "Settle into a habit",
+          "Separate the records"
         ],
         "diagramStepNotes": [
-          "A promise to catch up goes unmentioned after the trip.",
-          "Punctuality wins praise and signatures move to dawn.",
-          "Record actual completion and departure as distinct events."
+          "To leave at eight, the crew promises a test on return.",
+          "The trip goes well and nobody mentions the missing test.",
+          "The promise to catch up disappears. Punctuality wins praise.",
+          "By autumn a signature can appear at dawn before the test.",
+          "Sign after the test and record departure separately, even nine minutes late."
         ],
         "mapping": [
-          "An exception → A promise to catch up goes unmentioned after the trip.",
-          "Separate records → Record actual completion and departure as distinct events."
+          "Unsupported inference → Yesterday’s trip never called for the boat.",
+          "Evidence of a pattern → Repeated omissions make early signing ordinary.",
+          "New evidence → The newcomer’s note challenges the old record."
         ],
         "boundary": "A single exception doesn’t establish a group habit. Formally reviewing and changing a rule differs from repeated departures without review.",
         "reflection": "To find out whether a temporary change at school became routine, which dates would you check and with whom?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L114-1",
+          "citation": "The Challenger Launch Decision",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html",
+          "use": "组织压力之下，一次次例外如何逐渐成了惯例。"
+        },
+        {
+          "id": "batch-016-L115-1",
+          "citation": "The normalization of deviance in healthcare delivery",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33624985/",
+          "use": "没有立即出现损害时，偏离惯例的做法怎样逐渐被接受。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L114-1",
+          "citation": "The Challenger Launch Decision",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo22781921.html",
+          "use": "How organisational pressure can turn exceptions into routine practice."
+        },
+        {
+          "id": "batch-016-L115-1",
+          "citation": "The normalization of deviance in healthcare delivery",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33624985/",
+          "use": "Acceptance of deviations when adverse results are not immediately apparent."
+        }
+      ]
     },
     {
       "id": "1031-deterrence",
@@ -696,44 +876,70 @@
       },
       "moduleZh": {
         "intro": "第一封信让她停下来，第二封又帮了什么忙？",
-        "diagramTitle": "桥上的两封信",
+        "diagramTitle": "两封信各改变了哪一个打算",
         "diagramSteps": [
-          "想往前走",
-          "放下缰绳",
-          "肯退回去"
+          "问原来的打算",
+          "听见后果",
+          "重新算得失",
+          "确认另一条路",
+          "看承诺是否可信"
         ],
         "diagramStepNotes": [
-          "怕让出桥心就丢掉去年的摊位。",
-          "两镇都要收市，往前赶也卖不成桃子。",
-          "两枚印和对岸的回应，让她更相信明天还能来。"
+          "婶婶怕一退就让出摊位，原本想把桃车赶过去。",
+          "第一封信说硬挤会让两镇的集市都关门。",
+          "就算赶过桥也卖不成桃子，婶婶放下缰绳。",
+          "第二封信说退回去，明天仍能回来摆摊。",
+          "两枚印和对岸的回应让她愿意掉转车头。"
         ],
         "mapping": [
-          "想往前走 → 怕让出桥心就丢掉去年的摊位。",
-          "肯退回去 → 两枚印和对岸的回应，让她更相信明天还能来。"
+          "原先的动机 → 想保住去年的摊位",
+          "放弃前进 → 听完第一封信，手里的缰绳松了",
+          "愿意退回 → 第二封信解决了明天还能不能卖桃子的问题"
         ],
         "boundary": "只看到车停着，不能直接断定是什么原因。她原先怎么打算、听信后说了什么，提供了更多线索。",
         "reflection": "如果两岸的车早已打算回家，能说第一封信让它们改变了主意吗？"
       },
       "module": {
         "intro": "If the first letter stopped her, what did the second do?",
-        "diagramTitle": "Two letters on a bridge",
+        "diagramTitle": "What decision did each letter change?",
         "diagramSteps": [
-          "Ready to move",
-          "Lower the reins",
-          "Turn back"
+          "Ask what she intended",
+          "Hear the consequence",
+          "Reconsider the benefit",
+          "Check the alternative",
+          "Assess the promise"
         ],
         "diagramStepNotes": [
-          "She fears that giving way will cost her last year’s stall.",
-          "If both markets close, pressing on won’t sell her peaches.",
-          "Two seals and a response from the other bank lend credibility to tomorrow’s promise."
+          "Auntie wanted to cross because she feared losing her stall.",
+          "The first letter says pushing on will close both markets.",
+          "Crossing would bring no peach sales. She lowers the reins.",
+          "The other letter promises a stall tomorrow if she goes back.",
+          "Two seals and a reply from across the bridge convince her to turn round."
         ],
         "mapping": [
-          "Ready to move → She fears that giving way will cost her last year’s stall.",
-          "Turn back → Two seals and a response from the other bank lend credibility to tomorrow’s promise."
+          "Original motive → She wants last year’s stall.",
+          "Giving up a move → The first letter makes her loosen the reins.",
+          "Accepting an alternative → The second settles whether she can sell tomorrow."
         ],
         "boundary": "A stationary cart alone cannot reveal why it stopped. Her earlier intention and what she said afterwards offer more evidence.",
         "reflection": "If the wagons already planned to go home, could we credit the first letter with changing their minds?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L116-1",
+          "citation": "Deterrence",
+          "url": "https://www.act.nato.int/activities/deterrence/",
+          "use": "预期后果和承诺的可信度如何影响选择。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L116-1",
+          "citation": "Deterrence",
+          "url": "https://www.act.nato.int/activities/deterrence/",
+          "use": "The role of anticipated consequences and credibility in decisions."
+        }
+      ]
     },
     {
       "id": "1031-ooda-loop",
@@ -798,44 +1004,70 @@
       },
       "moduleZh": {
         "intro": "为什么铅笔还不能收起来？",
-        "diagramTitle": "先看广场，再走回桥头",
+        "diagramTitle": "空椅子怎样带来下一轮观察",
         "diagramSteps": [
-          "看到空位",
-          "看见另一岸",
-          "跟着观众走"
+          "观察",
+          "判断",
+          "决策",
+          "行动",
+          "重新观察"
         ],
         "diagramStepNotes": [
-          "猜大家不爱听了，把开场往后挪。",
-          "观众在等，桥却封了。标出绕路的方向。",
-          "箭头指错位置，转向平路，再看能否通行。"
+          "广场上椅子空着，桥那头却有人在等。",
+          "听众可能想来，只是原来的路走不通。",
+          "给绕行的人指一条能到广场的路。",
+          "把指路牌立到人们需要选路的地方。",
+          "从轮椅使用者的位置看见台阶，转向平路后还要试试撑伞能否看清。"
         ],
         "mapping": [
-          "看到空位 → 猜大家不爱听了，把开场往后挪。",
-          "跟着观众走 → 箭头指错位置，转向平路，再看能否通行。"
+          "最初的解释 → 以为大家不爱听了，只把开场推迟",
+          "改变判断的消息 → 桥封了，观众仍在桥边",
+          "行动后的新问题 → 箭头指的路有一道坎"
         ],
         "boundary": "一次结果只能提供新的线索。人来了和每个人都能顺利到达，还隔着一些要查的事。",
         "reflection": "假如桥头的牌子也转好了，还有人没找到广场，你会先去哪里看？"
       },
       "module": {
         "intro": "Why keep the pencil out?",
-        "diagramTitle": "From the square to the bridge and back",
+        "diagramTitle": "How empty seats start another round of observation",
         "diagramSteps": [
-          "Empty chairs",
-          "Another bank",
-          "Walk with a visitor"
+          "Observe",
+          "Orient",
+          "Decide",
+          "Act",
+          "Observe again"
         ],
         "diagramStepNotes": [
-          "Guess tastes have changed. Delay the concert.",
-          "People are waiting at a closed bridge. Mark the detour.",
-          "An arrow points to a step. Turn it towards the level path and watch again."
+          "The seats are empty but people are waiting at the bridge.",
+          "The audience may want to come and be unable to use the usual route.",
+          "Give people a way to find the detour to the square.",
+          "Place a sign where people need to choose a route.",
+          "A step matters from a wheelchair. After turning the arrow, check the view under an umbrella too."
         ],
         "mapping": [
-          "Empty chairs → Guess tastes have changed. Delay the concert.",
-          "Walk with a visitor → An arrow points to a step. Turn it towards the level path and watch again."
+          "Initial interpretation → Suspecting lost interest, organisers delay the start.",
+          "New information → The bridge is closed with an audience waiting.",
+          "Fresh problem → The first arrow leads to a step."
         ],
         "boundary": "Each outcome supplies further evidence. Some people arriving doesn’t establish that everyone can get through.",
         "reflection": "If people still miss the square after the sign is turned, where would you look first?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L117-1",
+          "citation": "Skill Development Using the OODA Loop",
+          "url": "https://www.airuniversity.af.edu/AFCLC/News/Article-Display/Article/1777083/cultural-ksas-skill-development-using-the-ooda-loop/",
+          "use": "观察、判断、决策、行动之间的循环关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L117-1",
+          "citation": "Skill Development Using the OODA Loop",
+          "url": "https://www.airuniversity.af.edu/AFCLC/News/Article-Display/Article/1777083/cultural-ksas-skill-development-using-the-ooda-loop/",
+          "use": "How observation, orientation, decision and action form a cycle."
+        }
+      ]
     },
     {
       "id": "1031-civilian-control",
@@ -904,44 +1136,70 @@
       },
       "moduleZh": {
         "intro": "为什么同一枚小印，盖在一张纸上不行，盖在另一张却正合适？",
-        "diagramTitle": "镇里的两枚印",
+        "diagramTitle": "两枚印章分别能决定什么",
         "diagramSteps": [
-          "洪水退后",
-          "议会听取意见",
-          "小印落下"
+          "先查授权",
+          "把情况讲清",
+          "由议会决定",
+          "在授权内安排",
+          "回报进度"
         ],
         "diagramStepNotes": [
-          "将军能按镇规暂时关闭受灾的仓库，没有自行征税的权力。",
-          "确定公共任务和经费，还请主管回报受损情况。",
-          "将军签出勤名单，按决定做事，次日回报。"
+          "镇规允许暂时关闭受灾仓库，征税另有权限。",
+          "将军报告判断和顾虑，议会请仓库主管说明受损情况。",
+          "议会确定公共任务和经费，留下能核对的决定。",
+          "将军按议会决定安排人员，签出勤名单。",
+          "次日还要报告做了什么，让议会能够继续监督。"
         ],
         "mapping": [
-          "洪水退后 → 将军能按镇规暂时关闭受灾的仓库，没有自行征税的权力。",
-          "小印落下 → 将军签出勤名单，按决定做事，次日回报。"
+          "权限边界 → 能暂时关仓，不能自行加税",
+          "公共决策 → 清理码头的任务和经费由议会定",
+          "执行责任 → 小一圈的印盖在人员名单上"
         ],
         "boundary": "这是虚构城镇的职责安排。现实中谁有哪项权限、怎样监督，要看当地制度和法律。",
         "reflection": "如果清理所需的钱超出批准的数目，谁能提出变动，谁该决定？"
       },
       "module": {
         "intro": "Why does the small stamp belong on one sheet but not the other?",
-        "diagramTitle": "Two seals in a town",
+        "diagramTitle": "What can each stamp authorise?",
         "diagramSteps": [
-          "After the flood",
-          "Council meeting",
-          "Small stamp"
+          "Check the authority",
+          "Report the facts",
+          "Make a public decision",
+          "Work within the mandate",
+          "Report back"
         ],
         "diagramStepNotes": [
-          "The general may temporarily close a damaged storehouse under local rules but has no authority to impose a tax.",
-          "The council sets a task and budget and asks the storekeeper for a damage report.",
-          "The general signs the roster, carries out the decision and must report back."
+          "Local rules allow temporary closure of a damaged storehouse. Taxation is a separate power.",
+          "The general offers a judgement and concerns. The council seeks the storekeeper’s damage report.",
+          "The council sets the task and budget in a recorded decision.",
+          "The general assigns people and signs the roster.",
+          "A progress report the next day allows council oversight to continue."
         ],
         "mapping": [
-          "After the flood → The general may temporarily close a damaged storehouse under local rules but has no authority to impose a tax.",
-          "Small stamp → The general signs the roster, carries out the decision and must report back."
+          "Limit of authority → Closing a storehouse does not confer power to tax.",
+          "Public decision → The council approves work on the quay and its funding.",
+          "Execution → The smaller stamp goes on the roster."
         ],
         "boundary": "This town is fictional. Actual powers and oversight depend on the applicable laws and institutions.",
         "reflection": "If the work costs more than the authorised amount, who could request a change and who should decide?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L118-1",
+          "citation": "Code of Conduct on Politico-Military Aspects of Security",
+          "url": "https://www.osce.org/node/660127",
+          "use": "民主制度下的文职领导、法律权限和监督。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L118-1",
+          "citation": "Code of Conduct on Politico-Military Aspects of Security",
+          "url": "https://www.osce.org/node/660127",
+          "use": "Civilian oversight and legal authority in democratic institutions."
+        }
+      ]
     },
     {
       "id": "1032-situational-crime-prevention",
@@ -1008,44 +1266,70 @@
       },
       "moduleZh": {
         "intro": "一张看着不错的报表，为什么还要再夹一张？",
-        "diagramTitle": "窗边的雨",
+        "diagramTitle": "换一排车架，怎样判断有没有用",
         "diagramSteps": [
-          "问使用者",
-          "看看过道",
-          "保留两站记录"
+          "明确要改善的事",
+          "先做小范围试用",
+          "看使用中的变化",
+          "处理新的不便",
+          "扩大比较范围"
         ],
         "diagramStepNotes": [
-          "听听平时把车停在哪里，试用报亭旁的场地。",
-          "停满车再看，三轮车过不去。于是留出更宽的通道。",
-          "一边报失少，一边多，接着比较相近时段和停车量。"
+          "从车主的报失经历开始，问清平时怎样使用停车处。",
+          "根据骑车人的意见，在报亭旁试摆车架。",
+          "本站报失少了，停满时三轮车却过不去。",
+          "少摆几个车架，留出更宽的通道。",
+          "把两站的报失数、停车量和相近时段放在一起看。"
         ],
         "mapping": [
-          "问使用者 → 听听平时把车停在哪里，试用报亭旁的场地。",
-          "保留两站记录 → 一边报失少，一边多，接着比较相近时段和停车量。"
+          "使用者经验 → 骑车的人一起指出报亭旁的位置",
+          "意外影响 → 大伯骑着三轮车倒退出来",
+          "待验证的解释 → 隔壁站报失多了，原因还不清楚"
         ],
         "boundary": "报失未必都是盗窃，也未必涵盖所有事件。两站的变化不能单独证明改动有效或问题转移。",
         "reflection": "第二个月恰好一站客流下降，你还会补看哪些记录？"
       },
       "module": {
         "intro": "Why keep a second sheet beside the encouraging one?",
-        "diagramTitle": "Rain by the kiosk",
+        "diagramTitle": "How could the station judge a new rack location?",
         "diagramSteps": [
-          "Ask riders",
-          "Check the aisle",
-          "Keep both stations"
+          "Define the aim",
+          "Try a small change",
+          "Observe use",
+          "Address the new problem",
+          "Widen the comparison"
         ],
         "diagramStepNotes": [
-          "Learn where people park and try the space by the kiosk.",
-          "With racks full a tricycle cannot pass. More room is needed.",
-          "Reports fall at one and rise at the other. Compare similar periods and numbers of parked bikes."
+          "Start with a report of a missing bike and ask how people use the parking area.",
+          "Riders suggest a spot by the kiosk. The station tries a row of racks there.",
+          "Reports fall here, but a full rack blocks a tricycle.",
+          "Remove a few racks to make more room for passing.",
+          "Look at reports and parking volumes at both stations over similar periods."
         ],
         "mapping": [
-          "Ask riders → Learn where people park and try the space by the kiosk.",
-          "Keep both stations → Reports fall at one and rise at the other. Compare similar periods and numbers of parked bikes."
+          "User experience → Several riders suggest the same location.",
+          "Unexpected effect → A tricycle has to reverse out.",
+          "Open explanation → Reports rose next door for reasons still unknown."
         ],
         "boundary": "Reports of missing bikes may include losses other than theft and omit some incidents. These changes alone cannot prove success or displacement.",
         "reflection": "If one station also had fewer visitors that month, what other records would you want?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L119-1",
+          "citation": "Situational Crime Prevention",
+          "url": "https://popcenter.asu.edu/sites/g/files/litvpz3631/files/about/indexd977.html?p=situational",
+          "use": "场所条件、行为机会和不同地点之间的变化。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L119-1",
+          "citation": "Situational Crime Prevention",
+          "url": "https://popcenter.asu.edu/sites/g/files/litvpz3631/files/about/indexd977.html?p=situational",
+          "use": "Settings, opportunities and changes across locations."
+        }
+      ]
     },
     {
       "id": "1032-layered-security",
@@ -1114,44 +1398,70 @@
       },
       "moduleZh": {
         "intro": "桌子空着，勾倒是一个不少。",
-        "diagramTitle": "顺着样船走",
+        "diagramTitle": "三道勾，为什么还差最后一段路",
         "diagramSteps": [
-          "盒子",
-          "托盘",
-          "交接"
+          "分清要保住什么",
+          "照顾装箱",
+          "照顾搬运",
+          "找出交接空白",
+          "带着新记录重走"
         ],
         "diagramStepNotes": [
-          "给帆留够高度。",
-          "有边，转弯时盒子没滑。",
-          "到楼上和展桌接到分开记，接收的人核对名字。"
+          "纸船既要完好，也要送到指定展桌。",
+          "盒子高度够，盖子才不会碰到船帆。",
+          "托盘有边，转弯时盒子没有滑走。",
+          "门口算进了二楼，展桌却还没人接到。",
+          "把两次接收分开记，交到展桌再核对名字。"
         ],
         "mapping": [
-          "盒子 → 给帆留够高度。",
-          "交接 → 到楼上和展桌接到分开记，接收的人核对名字。"
+          "内容不同的确认 → 装好和送到各有一个勾",
+          "重复用错地方 → 多套一只盒子也不会把船送到展柜",
+          "完整交付 → 接展人拿到托盘，核过展签才补上最后一勾"
         ],
         "boundary": "样船只走过这条路线。换场地或换展品还得再试，尤其要看几层措施在哪里互相依赖。",
         "reflection": "假如换成两件外形一样的展品，怎样知道每一件到了该去的展桌？"
       },
       "module": {
         "intro": "An empty table. Every box ticked.",
-        "diagramTitle": "Follow the trial boat",
+        "diagramTitle": "Three ticks and one journey still unfinished",
         "diagramSteps": [
-          "Box",
-          "Tray",
-          "Handover"
+          "Define the goal",
+          "Protect the packing",
+          "Support the journey",
+          "Find the handover gap",
+          "Repeat the trip"
         ],
         "diagramStepNotes": [
-          "Space above the sail.",
-          "The rim keeps the box in place on the turn.",
-          "Arrival upstairs and receipt at the display table are recorded separately. The recipient checks the name."
+          "The paper boat must arrive intact at the right display table.",
+          "A tall enough box leaves space above the sail.",
+          "A rim keeps the box on its tray through the turn.",
+          "Upstairs at the door counts as arrival to one person. The display table is still empty.",
+          "Record both arrivals separately and check the name at the table."
         ],
         "mapping": [
-          "Box → Space above the sail.",
-          "Handover → Arrival upstairs and receipt at the display table are recorded separately. The recipient checks the name."
+          "Different assurances → Packing and delivery each have their own tick.",
+          "Misplaced effort → Another box cannot carry the boat to its stand.",
+          "Complete handover → The recipient checks the label before the final tick."
         ],
-        "boundary": "The trial covered one journey. Other venues and objects need their own checks, especially where measures depend on one another.",
+        "boundary": "The test boat travelled the same route twice. Other venues and objects need their own checks, especially where measures depend on one another.",
         "reflection": "With two similar exhibits, what would tell you each reached the right table?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L120-1",
+          "citation": "Security Convergence: Achieving Integrated Security",
+          "url": "https://www.cisa.gov/sites/default/files/publications/Security%2520Convergence%2520-%2520Achieving%2520Integrated%2520Security%25202022%2520Edition.final_.pdf",
+          "use": "多项措施怎样配合，尤其是流程与人员衔接的地方。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L120-1",
+          "citation": "Security Convergence: Achieving Integrated Security",
+          "url": "https://www.cisa.gov/sites/default/files/publications/Security%2520Convergence%2520-%2520Achieving%2520Integrated%2520Security%25202022%2520Edition.final_.pdf",
+          "use": "Coordinating different measures across roles and processes."
+        }
+      ]
     },
     {
       "id": "1032-de-escalation",
@@ -1229,45 +1539,71 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "哪一句话过后，大厅里的声音才低了下来？",
-        "diagramTitle": "从听错到听清",
+        "intro": "接待员问起探视时间前，先做了什么？",
+        "diagramTitle": "从反复争名字到听清楼层",
         "diagramSteps": [
-          "越喊越急",
-          "听顾虑",
-          "核对信息"
+          "认出压力",
+          "留出说话的空间",
+          "问出真正的担心",
+          "换一种核对方式",
+          "让问题有着落"
         ],
         "diagramStepNotes": [
-          "同音字和背后的催促让误会越积越多。",
-          "接待员先确认对方担心的探视时间。",
-          "到一旁核实预约和姓名，听清楼层与剩余时间。"
+          "姓名几次听错，身后又有人催，探视时间还在过去。",
+          "接待员移开立牌，退半步，放低声音。",
+          "来人最怕的是赶不上今天的探视。",
+          "到一旁摊开预约卡，对着字逐个确认。",
+          "病区确认地点和剩余时间，来人请对方慢些再讲一遍。"
         ],
         "mapping": [
-          "越喊越急 → 同音字和背后的催促让误会越积越多。",
-          "核对信息 → 到一旁核实预约和姓名，听清楼层与剩余时间。"
+          "误解累积 → 两个同音字越说越急",
+          "共同依据 → 折起来的预约卡上写着姓名",
+          "对话变化 → 来人接过笔，把楼层记在卡片背面"
         ],
         "boundary": "这是一次普通的探视误会。相同说法未必适用所有争执，身份和隐私仍要按各处规定处理。",
         "reflection": "如果大厅很安静，两个人却拿着不同时间的预约单，什么问题值得先问？"
       },
       "module": {
-        "intro": "After which question did the conversation get quieter?",
-        "diagramTitle": "From a misheard name to a clear reply",
+        "intro": "What did the receptionist do before asking about visiting time?",
+        "diagramTitle": "From repeating a name to hearing the floor number",
         "diagramSteps": [
-          "Rising voices",
-          "Hear the concern",
-          "Check the facts"
+          "Recognise pressure",
+          "Make room to talk",
+          "Name the worry",
+          "Change how they check",
+          "Resolve the question"
         ],
         "diagramStepNotes": [
-          "Similar sounds and people pressing from behind add to the confusion.",
-          "The receptionist asks about the fear of missing visiting time.",
-          "They verify the booking and name to one side and clarify the floor and time remaining."
+          "Repeated errors, a queue and a shrinking visiting window add up.",
+          "The receptionist moves the sign, steps back and lowers her voice.",
+          "The visitor fears missing the chance to see Dad today.",
+          "They move aside and read the name together from the appointment card.",
+          "The ward confirms the location and time left. The visitor asks to hear the floor again slowly."
         ],
         "mapping": [
-          "Rising voices → Similar sounds and people pressing from behind add to the confusion.",
-          "Check the facts → They verify the booking and name to one side and clarify the floor and time remaining."
+          "Growing misunderstanding → Similar sounds cause repeated confusion.",
+          "Shared evidence → The folded card has the name in writing.",
+          "Change in conversation → The visitor takes a pen and notes the floor."
         ],
         "boundary": "This is an ordinary misunderstanding about a visit. One approach won’t fit every disagreement. Local requirements for identity and privacy still apply.",
         "reflection": "If a quiet reception desk had two different appointment times in writing, what would you ask first?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L121-1",
+          "citation": "Policy on Use of Force and De-escalation",
+          "url": "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force",
+          "use": "有关缓和紧张局面的背景，探视故事只讨论普通沟通误会。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L121-1",
+          "citation": "Policy on Use of Force and De-escalation",
+          "url": "https://www.justice.gov/jm/1-16000-department-justice-policy-use-force",
+          "use": "Context for de-escalation. The visiting-hours example covers an everyday misunderstanding only."
+        }
+      ]
     },
     {
       "id": "1041-induced-demand",
@@ -1332,44 +1668,82 @@
       },
       "moduleZh": {
         "intro": "四条车道都在排队，哪一趟是从前没有的？",
-        "diagramTitle": "四十分钟变二十分钟以后",
+        "diagramTitle": "桥上多一辆车，就多一次出门吗",
         "diagramSteps": [
-          "多出一趟",
-          "换了走法",
-          "两年间"
+          "看出行成本",
+          "找新增出行",
+          "找时间和路线变化",
+          "找方式变化",
+          "把范围放大"
         ],
         "diagramStepNotes": [
-          "星期三原本不过桥，现在去姐姐家吃饭。",
-          "舞蹈课提前，邻居从公交换开车，同事从北桥绕回来。",
-          "远处也有新房子。要看更大范围的出行变化。"
+          "第四条车道刚开，从公司过桥的时间从四十分钟缩到二十分钟。",
+          "原来在家办公的周三，如今又多跑一趟去吃排骨。",
+          "舞蹈课提前、同事改道，都可能把车带到这座桥的高峰时段。",
+          "邻居以前也过桥，只是从坐公交换成自己开车。",
+          "再看别的路、别的时段和新住户，才能估计总出行量的变化。"
         ],
         "mapping": [
-          "多出一趟 → 星期三原本不过桥，现在去姐姐家吃饭。",
-          "两年间 → 远处也有新房子。要看更大范围的出行变化。"
+          "节约时间 → 生日那天人到了，排骨还没炖好",
+          "同一趟换路径 → 从前绕北桥的同事回来了",
+          "统计的限度 → 桥边的牌子只报车多了，没说每辆车从哪儿来"
         ],
         "boundary": "一座桥的车流量不足以说明整个城市新增多少趟出行，也无法单独算出扩建造成的影响。",
         "reflection": "如果北桥的车少了，还要核对什么才能判断两个桥合起来的变化？"
       },
       "module": {
         "intro": "Four queues. Which trip used to be missing?",
-        "diagramTitle": "After forty minutes became twenty",
+        "diagramTitle": "Does an extra car mean an extra trip?",
         "diagramSteps": [
-          "Extra journey",
-          "Different choices",
-          "Over time"
+          "Notice the cost of travel",
+          "Identify a new trip",
+          "Separate time and route changes",
+          "Check the mode",
+          "Widen the view"
         ],
         "diagramStepNotes": [
-          "No crossing on Wednesdays before. Now a trip for ribs.",
-          "Dance class moves earlier, a neighbour switches from bus to car and colleagues return from the northern bridge.",
-          "New homes open further out. A larger area matters when comparing travel."
+          "When the fourth lane opens, the crossing from work takes twenty minutes instead of forty.",
+          "Wednesday at home now includes an extra trip for ribs.",
+          "An earlier dance class and a change of bridge can add to peak traffic here.",
+          "The neighbour already crossed the bay, but now drives instead of taking the bus.",
+          "Other roads, times and new residents matter to the total number of journeys."
         ],
         "mapping": [
-          "Extra journey → No crossing on Wednesdays before. Now a trip for ribs.",
-          "Over time → New homes open further out. A larger area matters when comparing travel."
+          "Time saved → The birthday guest beats the ribs to the table.",
+          "Rerouting → Colleagues return from the northern bridge.",
+          "Counting limit → The sign reports more cars without saying where they came from."
         ],
         "boundary": "Traffic on one bridge cannot establish the change in trips across a city or isolate the effect of the expansion.",
         "reflection": "If traffic on the northern bridge fell, what else would help compare the two bridges together?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L122-1",
+          "citation": "How additional road capacity affects travel demand",
+          "url": "https://www.gov.uk/government/publications/how-additional-road-capacity-affects-travel-demand",
+          "use": "道路容量增加以后，怎样评估短期和长期的出行变化。"
+        },
+        {
+          "id": "batch-016-L123-1",
+          "citation": "The Fundamental Law of Road Congestion",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.6.2616",
+          "use": "道路里程和交通量长期变化的实证研究。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L122-1",
+          "citation": "How additional road capacity affects travel demand",
+          "url": "https://www.gov.uk/government/publications/how-additional-road-capacity-affects-travel-demand",
+          "use": "Assessing short- and long-term travel responses to additional road capacity."
+        },
+        {
+          "id": "batch-016-L123-1",
+          "citation": "The Fundamental Law of Road Congestion",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.6.2616",
+          "use": "Empirical work on road capacity and long-term traffic volumes."
+        }
+      ]
     },
     {
       "id": "1041-network-topology",
@@ -1444,44 +1818,82 @@
       },
       "moduleZh": {
         "intro": "两边的车都在开，怎么会过不去？",
-        "diagramTitle": "从家到西岸",
+        "diagramTitle": "多一条线，怎样才算多一条出路",
         "diagramSteps": [
-          "蓝线和黄线",
-          "临时大巴",
-          "沿湾绿线"
+          "找共同节点",
+          "拿掉这个点",
+          "看临时连接",
+          "找独立路径",
+          "带着限制再试"
         ],
         "diagramStepNotes": [
-          "两条都要经过中央站。",
-          "人在湾北还要排队另买票，接上了路，时间也用掉了。",
-          "从北站换乘绕行，票也能接着用。"
+          "沿蓝线、黄线分别走，两条路都要在中央站换乘。",
+          "中央站进水停用，两头的车还在开，中间却断了。",
+          "大巴到了湾北，重新排队买票还要花时间。",
+          "绿线从北站接到西岸，不必再经中央站。",
+          "第二次大雨时绿线可用，换车还能沿用原票。"
         ],
         "mapping": [
-          "蓝线和黄线 → 两条都要经过中央站。",
-          "沿湾绿线 → 从北站换乘绕行，票也能接着用。"
+          "共享依赖 → 闸机图上同一个灰点挡住两种走法",
+          "通行成本 → 第一次绕行赶到时饭已凉了",
+          "实际可达 → 下一次一张票带着热饭到了西岸"
         ],
         "boundary": "图上连得通，还要看班次、运行时间、余量和票务安排。这个例子只看了中央站这一处中断。",
         "reflection": "如果绿线也得进中央站换车，那天它还能帮上同样的忙吗？"
       },
       "module": {
         "intro": "How could both sides have trains running yet no through journey?",
-        "diagramTitle": "Across the bay",
+        "diagramTitle": "When does another line give another way through?",
         "diagramSteps": [
-          "Blue and yellow",
-          "Relief buses",
-          "Green line"
+          "Find the shared node",
+          "Remove that node",
+          "Check the temporary link",
+          "Trace an independent path",
+          "Test under disruption"
         ],
         "diagramStepNotes": [
-          "Both require a change at Central.",
-          "Another queue for another ticket at the north end costs time even when a route exists.",
-          "A change at North bypasses Central and the same ticket works throughout."
+          "Follow blue and yellow separately. Both need a change at Central.",
+          "Flooding closes Central. Trains still run at both ends but the link is broken.",
+          "A coach reaches the north side. Another ticket queue takes time.",
+          "The green line links North to the west bank without Central.",
+          "In the next storm green still runs and the same ticket works after the change."
         ],
         "mapping": [
-          "Blue and yellow → Both require a change at Central.",
-          "Green line → A change at North bypasses Central and the same ticket works throughout."
+          "Shared dependence → One grey dot blocks two routes.",
+          "Cost of a connection → The first detour ends with cold food.",
+          "Usable path → One ticket gets a hot dinner across the bay next time."
         ],
         "boundary": "A line on a map cannot establish frequency, journey time, spare capacity or ticket arrangements. This example considers a disruption at one station.",
         "reflection": "If the green route also required a change at Central, would it have helped in the same way?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L124-1",
+          "citation": "A quadratic integer program for the location of interacting hub facilities",
+          "url": "https://www.sciencedirect.com/science/article/pii/0966692394900329",
+          "use": "枢纽和连接怎样影响运输路径。"
+        },
+        {
+          "id": "batch-016-L125-1",
+          "citation": "Vulnerability and resilience of transport systems",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0966692315000794",
+          "use": "关键节点中断时，替代路径和运输韧性的关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L124-1",
+          "citation": "A quadratic integer program for the location of interacting hub facilities",
+          "url": "https://www.sciencedirect.com/science/article/pii/0966692394900329",
+          "use": "How hubs and connections shape routes through a network."
+        },
+        {
+          "id": "batch-016-L125-1",
+          "citation": "Vulnerability and resilience of transport systems",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0966692315000794",
+          "use": "Alternative paths and transport resilience when a key node is lost."
+        }
+      ]
     },
     {
       "id": "1041-last-mile-integration",
@@ -1548,44 +1960,82 @@
       },
       "moduleZh": {
         "intro": "团长为什么问的是两个地方？",
-        "diagramTitle": "从站台到谱架过门",
+        "diagramTitle": "从站台到排练室，早晚差的十四分钟从哪儿来",
         "diagramSteps": [
-          "头一周",
-          "下一周",
-          "排练时间"
+          "定同一个起点",
+          "算第一趟全程",
+          "算第二趟全程",
+          "分开算两种变化",
+          "用到门时刻核对"
         ],
         "diagramStepNotes": [
-          "走错出口，错过车。六点四十二到门口，比六点半晚十二分钟。",
-          "西门赶上车，下车走斜坡。六点三十八到门口。",
-          "往后挪十分钟变成六点四十，到门口还剩两分钟。"
+          "两次火车都在六点十二分到站，怀里都有两副谱架。",
+          "出东门、错过接驳、走台阶，到门口用了三十分钟。",
+          "西门上车，下车走斜坡，用了二十六分钟。",
+          "路上少花四分钟，开练时间又从六点半推到六点四十。",
+          "第一次六点四十二迟到十二分钟，第二次六点三十八还有两分钟。"
         ],
         "mapping": [
-          "头一周 → 走错出口，错过车。六点四十二到门口，比六点半晚十二分钟。",
-          "排练时间 → 往后挪十分钟变成六点四十，到门口还剩两分钟。"
+          "换乘成本 → 从东门绕到西门，车尾灯已经远了",
+          "最后一段 → 抱着两副谱架，台阶和重门都要算时间",
+          "真正的终点 → 团长转动钥匙时，人和谱架一起到了门槛前"
         ],
         "boundary": "这两次既换了路线又改了排练时间。不能保证带别的乐器、换个班次或错过接驳还能赶上。",
         "reflection": "想知道再错过一班车会怎样，你还要找哪两个时刻？"
       },
       "module": {
         "intro": "Why did the conductor ask about two places?",
-        "diagramTitle": "From the platform to the threshold",
+        "diagramTitle": "Where did the fourteen-minute swing come from?",
         "diagramSteps": [
-          "First week",
-          "Next week",
-          "Rehearsal time"
+          "Fix the starting point",
+          "Time the first journey",
+          "Time the second",
+          "Separate the changes",
+          "Check against the start"
         ],
         "diagramStepNotes": [
-          "Wrong exit, missed shuttle. Arrival at 6.42, twelve minutes after the 6.30 start.",
-          "West exit, shuttle and slope. Arrival at the door at 6.38.",
-          "Ten minutes later means a 6.40 start. Two minutes to spare at the door."
+          "Both trains arrive at 6.12. The player carries the same two stands.",
+          "The east exit, missed shuttle and steps make thirty minutes to the door.",
+          "The west exit, shuttle and slope take twenty-six minutes.",
+          "Travel saves four minutes. Rehearsal also moves from 6.30 to 6.40.",
+          "At 6.42 the player was twelve minutes late. At 6.38 there are two minutes to spare."
         ],
         "mapping": [
-          "First week → Wrong exit, missed shuttle. Arrival at 6.42, twelve minutes after the 6.30 start.",
-          "Rehearsal time → Ten minutes later means a 6.40 start. Two minutes to spare at the door."
+          "Transfer cost → By the time the player reaches the west exit the shuttle is leaving.",
+          "Final stretch → Steps and a heavy door take time with two stands.",
+          "Destination → Player and stands reach the threshold as the conductor turns the key."
         ],
         "boundary": "The route and the rehearsal time both changed. Another instrument, a different service or a missed shuttle could change the result.",
         "reflection": "Which times would you look up to see what happens if the next shuttle is missed?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-016-L126-1",
+          "citation": "The Rail Freight Challenge for Emerging Economies",
+          "url": "https://documents1.worldbank.org/curated/en/590151546248249963/pdf/133233-PUB-PUBLIC.pdf",
+          "use": "铁路货运中的衔接问题，供对照不同运输环节。"
+        },
+        {
+          "id": "batch-016-L127-1",
+          "citation": "Logistics and multimodal transport",
+          "url": "https://transport.ec.europa.eu/transport-themes/logistics-and-multimodal-transport_en",
+          "use": "跨运输方式衔接的背景，文中客运行程和时刻均为虚构。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-016-L126-1",
+          "citation": "The Rail Freight Challenge for Emerging Economies",
+          "url": "https://documents1.worldbank.org/curated/en/590151546248249963/pdf/133233-PUB-PUBLIC.pdf",
+          "use": "Rail freight interfaces as background for comparing transport segments."
+        },
+        {
+          "id": "batch-016-L127-1",
+          "citation": "Logistics and multimodal transport",
+          "url": "https://transport.ec.europa.eu/transport-themes/logistics-and-multimodal-transport_en",
+          "use": "Background on multimodal connections. The passenger route and times are fictional."
+        }
+      ]
     }
   ]
 }

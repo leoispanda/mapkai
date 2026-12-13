@@ -70,44 +70,70 @@
       },
       "moduleZh": {
         "intro": "卡片的两面为什么都值得看？",
-        "diagramTitle": "牙面下面",
+        "diagramTitle": "牙面没破，里面怎么先变了",
         "diagramSteps": [
-          "从外面看",
-          "看模型剖面",
-          "再往后看"
+          "看牙面",
+          "遇到糖",
+          "矿物质流失",
+          "也能补回",
+          "看长期的差额"
         ],
         "diagramStepNotes": [
-          "表面还完整。",
-          "浅色那一处失去的矿物质比补回的多。",
-          "早期变化有可能稳定下来。持续流失也可能使牙面破损。"
+          "薄薄的生物膜里住着许多微生物。",
+          "膜里有些细菌能利用糖产酸。",
+          "酸会让部分矿物质离开牙齿。",
+          "唾液能帮助矿物质回到牙齿里。",
+          "如果长期丢得多、补得少，表面下就可能先出现变化。"
         ],
         "mapping": [
-          "从外面看 → 表面还完整。",
-          "再往后看 → 早期变化有可能稳定下来。持续流失也可能使牙面破损。"
+          "肉眼所见 → 卡片正面找不到洞",
+          "净流失 → 图册里跑出去的小点比回来的多",
+          "可能有不同走向 → 卡片挂在两个口袋之间，没把将来定死"
         ],
         "boundary": "图册演示一种可能的过程。颜色变化有不同原因，不能按图片给人诊断。",
         "reflection": "如果要给卡片画两种不同的后续，你会怎么画？"
       },
       "module": {
         "intro": "Why let people see both sides?",
-        "diagramTitle": "Below the surface",
+        "diagramTitle": "What can change beneath an intact tooth surface?",
         "diagramSteps": [
-          "From outside",
-          "In the cutaway",
-          "Over time"
+          "On the surface",
+          "Sugar arrives",
+          "Minerals leave",
+          "Minerals return",
+          "The balance over time"
         ],
         "diagramStepNotes": [
-          "The surface is intact.",
-          "The pale area has lost more minerals than it regained.",
-          "Early changes may stabilise. Continued loss can lead to a break in the surface."
+          "Many microbes live together in a thin film.",
+          "Some bacteria in the film turn sugar into acids.",
+          "Acid can draw minerals out of the tooth.",
+          "Saliva helps put some of those minerals back.",
+          "When losses keep exceeding gains, a change may first appear beneath the surface."
         ],
         "mapping": [
-          "From outside → The surface is intact.",
-          "Over time → Early changes may stabilise. Continued loss can lead to a break in the surface."
+          "Visible surface → The front of the card shows no hole.",
+          "Net loss → More dots leave the tooth than come back.",
+          "Different possible outcomes → Hanging the card between the pockets leaves its future open."
         ],
         "boundary": "These drawings show one possible process. Colour changes have different causes. A picture alone cannot diagnose a person.",
         "reflection": "How would you draw two possible next pictures for this card?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L109-1",
+          "citation": "The Tooth Decay Process",
+          "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+          "use": "牙菌斑中的产酸过程、矿物质流失和补回。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L109-1",
+          "citation": "The Tooth Decay Process",
+          "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+          "use": "How plaque acids, mineral loss and mineral replacement relate to tooth decay."
+        }
+      ]
     },
     {
       "id": "0911-occlusion",
@@ -174,44 +200,82 @@
       },
       "moduleZh": {
         "intro": "两次都听见“嗒”，为什么旗子会掉？",
-        "diagramTitle": "爷爷的镜头",
+        "diagramTitle": "下排牙的位置怎样改变接触点",
         "diagramSteps": [
-          "对齐",
-          "错开",
+          "定起点",
+          "合上模型",
+          "只改位置",
+          "比较两侧",
           "跟着移动"
         ],
         "diagramStepNotes": [
-          "这副模型合上时，两侧都能夹住纸旗。",
-          "左边先碰上，右边还留着缝。",
-          "镜头拍到同一对模型牙换了接触面。"
+          "先用底座的两根短线标出相对位置。",
+          "两线对齐时，两侧能同时夹住纸旗。",
+          "让下排沿槽偏一点，再合一次。",
+          "左边已经碰到，右边却还留着缝。",
+          "滑动时，同一对牙的接触处也会从尖端移到斜面。"
         ],
         "mapping": [
-          "对齐 → 这副模型合上时，两侧都能夹住纸旗。",
-          "跟着移动 → 镜头拍到同一对模型牙换了接触面。"
+          "位置参照 → 昨天的照片里两根线对齐",
+          "接触先后 → 今天右边的小红旗掉了",
+          "运动中的接触 → 爷爷把镜头移到左边，拍到了两处斜面"
         ],
         "boundary": "纸旗只用于展示模型，不能测出真实牙齿的受力，也不能用来判断疼痛原因或自行调整牙齿。",
         "reflection": "要让两个班重拍同一个镜头，除了模型编号，还要记下什么？"
       },
       "module": {
         "intro": "Why did a flag drop even though we heard a click?",
-        "diagramTitle": "Through Grandad’s lens",
+        "diagramTitle": "How a shift in the lower row changes contact",
         "diagramSteps": [
-          "Lines together",
-          "Lines offset",
-          "In motion"
+          "Set a starting point",
+          "Close the model",
+          "Change one position",
+          "Compare sides",
+          "Follow the movement"
         ],
         "diagramStepNotes": [
-          "The model holds both flags when closed.",
-          "The left side meets while a gap remains on the right.",
-          "The same pair of model teeth make contact on different surfaces."
+          "Two marks show how the rows line up.",
+          "With the marks aligned, both sides can hold a flag.",
+          "Slide the lower row a little along its track and close again.",
+          "The left touches while a gap remains on the right.",
+          "As the row slides, the same teeth go from touching at their tips to meeting on their slopes."
         ],
         "mapping": [
-          "Lines together → The model holds both flags when closed.",
-          "In motion → The same pair of model teeth make contact on different surfaces."
+          "Reference position → Yesterday’s photo shows the marks aligned.",
+          "Order of contact → Today the red flag on the right falls.",
+          "Contact in motion → Grandad follows the two sloping surfaces with his camera."
         ],
         "boundary": "Paper flags illustrate a model. They cannot measure forces on real teeth, diagnose pain or guide adjustments to teeth.",
         "reflection": "Besides the model number, what should two classes record to repeat the same shot?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L111-1",
+          "citation": "Temporomandibular Disorders",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557995/?report=printable",
+          "use": "颞下颌关节问题有多方面因素，模型不能解释个人症状。"
+        },
+        {
+          "id": "batch-013-L111-2",
+          "citation": "Occlusal adjustment for TMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12535488/",
+          "use": "有关咬合调整的证据局限，纸旗演示不用于推断疗效。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L111-1",
+          "citation": "Temporomandibular Disorders",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK557995/?report=printable",
+          "use": "Background on jaw disorders and the limits of inferring symptoms from a model."
+        },
+        {
+          "id": "batch-013-L111-2",
+          "citation": "Occlusal adjustment for TMD",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12535488/",
+          "use": "Limits of the evidence on occlusal adjustment. Paper flags cannot demonstrate treatment effects."
+        }
+      ]
     },
     {
       "id": "0911-minimal-intervention-dentistry",
@@ -282,44 +346,82 @@
       },
       "moduleZh": {
         "intro": "为什么先抽卡，再碰夹子？",
-        "diagramTitle": "同一台游戏机里的两道题",
+        "diagramTitle": "先看这颗牙需要做什么",
         "diagramSteps": [
-          "只看接缝",
-          "第一张卡",
-          "第二张卡"
+          "辨认线索",
+          "看变化经过",
+          "判断是否需要修复",
+          "按需要选择",
+          "核对保留量"
         ],
         "diagramStepNotes": [
-          "灰点周围的一整块都能夹起来。接缝是玩具制作者定的。",
-          "医生评估后选择继续预防和复查。",
-          "需要修复，卡上圈出的范围比大积木小。"
+          "灰点提示有一处变化，积木的接缝只说明玩具怎么装。",
+          "检查记录补上了这处变化是否还在扩大。",
+          "两张卡都有医生的评估，各自交代了不同的任务。",
+          "一张卡安排预防和复查，另一张标出了修复范围。",
+          "在完成相应任务的前提下，再看保住了多少健康组织。"
         ],
         "mapping": [
-          "只看接缝 → 灰点周围的一整块都能夹起来。接缝是玩具制作者定的。",
-          "第二张卡 → 需要修复，卡上圈出的范围比大积木小。"
+          "工具的限制 → 大夹子一下带走半颗模型牙",
+          "随访证据 → 第一张卡记着相隔半年的两次检查",
+          "保存健康部分 → 第二张卡圈出的地方比整块积木小"
         ],
         "boundary": "游戏中的决定是虚构情境。真实的牙齿需要牙科专业检查、判断和随访，不能照灰点大小决定处理范围。",
         "reflection": "如果分数只看最后剩多少块，哪张卡的任务可能被耽误？"
       },
       "module": {
         "intro": "Why draw a card before moving the claw?",
-        "diagramTitle": "Two tasks, one machine",
+        "diagramTitle": "What does this tooth need?",
         "diagramSteps": [
-          "Follow the seams",
-          "First card",
-          "Second card"
+          "Read the clues",
+          "Look over time",
+          "Assess the need",
+          "Match the response",
+          "Check what remains"
         ],
         "diagramStepNotes": [
-          "The whole block comes away. The toy maker chose those seams.",
-          "After assessment the dentist continues preventive care and review.",
-          "Repair is needed. The marked area is smaller than the block."
+          "A spot marks a change. The seams just show how the toy fits together.",
+          "Examination records show whether the area has grown.",
+          "A dentist has assessed each case and set a different task.",
+          "One card calls for prevention and review. The other marks an area for repair.",
+          "Only after meeting that need can players compare how much healthy tissue they kept."
         ],
         "mapping": [
-          "Follow the seams → The whole block comes away. The toy maker chose those seams.",
-          "Second card → Repair is needed. The marked area is smaller than the block."
+          "Limits of the tool → The big claw lifts half the model tooth.",
+          "Follow-up evidence → The first card records two visits six months apart.",
+          "Conservation → The repair marked on the second card is smaller than the block."
         ],
         "boundary": "The cards describe fictional decisions. Real teeth require professional assessment and follow-up. Spot size alone cannot determine care.",
         "reflection": "If players scored only for pieces left behind, which card’s task might go undone?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L110-1",
+          "citation": "Minimal Intervention Dentistry",
+          "url": "https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries",
+          "use": "微创牙科学的预防和组织保存原则。"
+        },
+        {
+          "id": "batch-013-L110-2",
+          "citation": "Carious Lesions and First Restorative Treatment",
+          "url": "https://www.fdiworlddental.org/carious-lesions-and-first-restorative-treatment",
+          "use": "初次修复前需要考虑哪些病变情况。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L110-1",
+          "citation": "Minimal Intervention Dentistry",
+          "url": "https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries",
+          "use": "Prevention and preservation of tooth tissue in minimal intervention dentistry."
+        },
+        {
+          "id": "batch-013-L110-2",
+          "citation": "Carious Lesions and First Restorative Treatment",
+          "url": "https://www.fdiworlddental.org/carious-lesions-and-first-restorative-treatment",
+          "use": "Assessment of lesions in decisions about first restorations."
+        }
+      ]
     },
     {
       "id": "0912-differential-diagnosis",
@@ -396,44 +498,70 @@
       },
       "moduleZh": {
         "intro": "第二张便签为什么能往上挪？",
-        "diagramTitle": "弟弟口袋里的两句话",
+        "diagramTitle": "新线索怎样改变两种解释的分量",
         "diagramSteps": [
-          "坐在后面听不清",
-          "同排三只手",
-          "挪到前排"
+          "先记现象",
+          "列出可能",
+          "找共同点",
+          "换个条件",
+          "排出下一问"
         ],
         "diagramStepNotes": [
-          "个人听力是一个可能。课堂环境也可能有影响。",
-          "同一个位置上，别人也遇到了困难。",
-          "这次能听清些，接着可以去了解别的场合。"
+          "听不清发生在教室后排，原因还不知道。",
+          "个人听力、离老师的距离和教室的声音都可能有关。",
+          "同排还有人没听清，值得先看看这个位置。",
+          "同一位老师上课，换到前面后听得清了些。",
+          "环境解释往前排，个人情况还要结合别的场合再问。"
         ],
         "mapping": [
-          "坐在后面听不清 → 个人听力是一个可能。课堂环境也可能有影响。",
-          "挪到前排 → 这次能听清些，接着可以去了解别的场合。"
+          "最初的猜想 → 第一张黄便签写着听力变化",
+          "共同线索 → 照片上三只手都举在最后一排",
+          "保留其他可能 → 第二张便签上移，第一张还在"
         ],
         "boundary": "这是模拟练习。真实诊断还需临床评估，也要考虑漏掉重要情况的后果。",
         "reflection": "要是教室外的谈话也常听不清，你会把哪个问题提到前面？"
       },
       "module": {
         "intro": "Why move the second note up?",
-        "diagramTitle": "Two lines from a pocket",
+        "diagramTitle": "How a new clue changes the weight of an explanation",
         "diagramSteps": [
-          "Trouble at the back",
-          "Three hands",
-          "Move forward"
+          "Describe the difficulty",
+          "List possibilities",
+          "Find a pattern",
+          "Change one condition",
+          "Choose the next question"
         ],
         "diagramStepNotes": [
-          "Personal hearing and the classroom setting could both matter.",
-          "Other people in the same row had trouble too.",
-          "Hearing was easier here. Asking about other settings could help."
+          "It happens at the back of a classroom. The cause is still open.",
+          "Hearing, distance and classroom noise could all matter.",
+          "Others in the same row also struggle, making location worth exploring.",
+          "With the same teacher, the boy hears better nearer the front.",
+          "The room moves up the list. Hearing in other settings is still worth asking about."
         ],
         "mapping": [
-          "Trouble at the back → Personal hearing and the classroom setting could both matter.",
-          "Move forward → Hearing was easier here. Asking about other settings could help."
+          "First hypothesis → The first yellow note mentions a change in hearing.",
+          "Shared clue → All three raised hands are in the back row.",
+          "Alternatives remain → The second note moves up and the first stays in place."
         ],
         "boundary": "This is a simulation. Real diagnosis requires clinical assessment, including the consequences of missing something important.",
         "reflection": "If conversations outside class were often hard to hear too, what would you move up the list?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L112-1",
+          "citation": "The Diagnostic Process",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+          "use": "诊断过程中如何比较多种假设，随着新信息修正判断。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L112-1",
+          "citation": "The Diagnostic Process",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+          "use": "Comparing working hypotheses and revising judgements as information arrives."
+        }
+      ]
     },
     {
       "id": "0912-base-rate-reasoning",
@@ -506,44 +634,82 @@
       },
       "moduleZh": {
         "intro": "弟弟最后递回的白牌，应该算进哪道题？",
-        "diagramTitle": "两种数法",
+        "diagramTitle": "同样九张牌，为什么有两个答案",
         "diagramSteps": [
-          "先找星",
-          "再看红",
-          "从红猜星"
+          "看整盒",
+          "从星星出发",
+          "再看无星牌",
+          "从红色出发",
+          "换分母"
         ],
         "diagramStepNotes": [
-          "十张有星牌，九张红。九除以十是九成。",
-          "九张有星，十张无星。一共十九张红牌。",
-          "十九张里九张有星，约占百分之四十七。"
+          "一千张里只有十张带星。",
+          "十张星牌里九张红，检出比例是九成。",
+          "九百九十张无星牌里也有十张红牌。",
+          "两层的红牌合起来，一共十九张。",
+          "现在问红牌里多少带星，答案是十九分之九，约百分之四十七。"
         ],
         "mapping": [
-          "先找星 → 十张有星牌，九张红。九除以十是九成。",
-          "从红猜星 → 十九张里九张有星，约占百分之四十七。"
+          "基础率 → 翻背面才知道星星只占整盒的百分之一",
+          "误报 → 弟弟从下层添进十张牌",
+          "漏掉的那一张 → 白色星牌算进星牌总数，没算进红牌总数"
         ],
         "boundary": "游戏用的是虚构数字。即使筛选规则的检出率和误报率相同，换一批基础率不同的牌，红牌中带星的比例也会变。不能用这里的数判断个人检查结果。",
         "reflection": "假如其他牌都不变，又放进十张带星的牌，其中九张涂红，红牌里有星的比例会怎样变？"
       },
       "module": {
         "intro": "Which question needs the white card?",
-        "diagramTitle": "Two ways to count",
+        "diagramTitle": "Nine cards, two different answers",
         "diagramSteps": [
+          "Count the whole box",
           "Start with stars",
-          "Find all the reds",
-          "Start with red"
+          "Check the rest",
+          "Start with red",
+          "Change the denominator"
         ],
         "diagramStepNotes": [
-          "Nine of the ten starred cards are red. That’s 90%.",
-          "Nine with stars plus ten without makes nineteen.",
-          "Nine of the nineteen red cards have stars, about 47%."
+          "Only ten of a thousand cards have stars.",
+          "Nine of ten starred cards are red. That gives a detection rate of 90%.",
+          "Ten of the 990 cards without stars are also red.",
+          "Across both trays there are nineteen red cards.",
+          "Of those nineteen, nine have stars. That is about 47%."
         ],
         "mapping": [
-          "Start with stars → Nine of the ten starred cards are red. That’s 90%.",
-          "Start with red → Nine of the nineteen red cards have stars, about 47%."
+          "Base rate → The backs reveal that just 1% of the box has stars.",
+          "False positives → Her brother adds ten cards from the lower tray.",
+          "Missed case → The white star card belongs in the star count but not the red count."
         ],
         "boundary": "These numbers are fictional. Even with the same true-positive and false-positive rates, a different base rate changes the share of red cards with stars. The game cannot interpret an individual medical result.",
         "reflection": "Add ten more starred cards, nine of them red, keeping everything else unchanged. How does the share of red cards with stars change?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L112-1",
+          "citation": "The Diagnostic Process",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+          "use": "新线索如何影响对一种可能性的判断。"
+        },
+        {
+          "id": "batch-013-L113-1",
+          "citation": "Statistical Guidance on Diagnostic Tests",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+          "use": "如何按参照结果分组，理解筛查指标各自的分母。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L112-1",
+          "citation": "The Diagnostic Process",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK338593/",
+          "use": "How new evidence can change a diagnostic judgement."
+        },
+        {
+          "id": "batch-013-L113-1",
+          "citation": "Statistical Guidance on Diagnostic Tests",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+          "use": "Reference groups and denominators in measures of test performance."
+        }
+      ]
     },
     {
       "id": "0912-evidence-based-medicine",
@@ -612,44 +778,82 @@
       },
       "moduleZh": {
         "intro": "有了报告，为什么还要摊开时刻表？",
-        "diagramTitle": "外公的第三幅画",
+        "diagramTitle": "报告里的好处，外公用得上吗",
         "diagramSteps": [
-          "研究看了谁",
-          "这次能怎样安排",
-          "外公想要什么"
+          "说清目标",
+          "查研究结果",
+          "核对条件",
+          "结合专业判断",
+          "一起比较方案"
         ],
         "diagramStepNotes": [
-          "有稳定的视频连接和私下交谈的地方。",
-          "医生看过记录，确认仍可以来诊室。",
-          "赶上换乘的车，在孩子一出门时就见到他。"
+          "外公希望校门一开，孩子就能见到他。",
+          "报告记录了视频复诊能省下的门诊往返。",
+          "参加研究的人能私下交谈，外公住的房间却有人共用。",
+          "医生查过记录，确认下次也可以到诊室复诊。",
+          "两人把预约和班车对上，找到能赶上放学的时间。"
         ],
         "mapping": [
-          "研究看了谁 → 有稳定的视频连接和私下交谈的地方。",
-          "外公想要什么 → 赶上换乘的车，在孩子一出门时就见到他。"
+          "结果指标 → 报告数了出门几趟，没数等车几分钟",
+          "适用性 → 平板借得到，单独说话的地方难找",
+          "个人目标 → 外公终于赶上了画里的第一幅"
         ],
         "boundary": "这是虚构的例行预约。研究没有测量接孩子的时间，也不能据此为别人决定复诊方式。",
         "reflection": "如果外公有了单独的房间，决定之前还要问哪些事？"
       },
       "module": {
         "intro": "Why open a timetable as well as a report?",
-        "diagramTitle": "Grandad’s third picture",
+        "diagramTitle": "Does the benefit in the report fit Grandad’s day?",
         "diagramSteps": [
-          "Who was studied?",
-          "What would work here?",
-          "What mattered to Grandad?"
+          "Name the goal",
+          "Read the finding",
+          "Check the conditions",
+          "Add clinical judgement",
+          "Decide together"
         ],
         "diagramStepNotes": [
-          "Participants had a reliable connection and a private place to talk.",
-          "After reviewing the notes the doctor confirmed that an in-person visit remained an option.",
-          "Making the connection and being there when the gate opened."
+          "He wants to be there when the school gate opens.",
+          "The report counted clinic trips saved by video visits.",
+          "Participants could talk in private. Grandad shares his room.",
+          "The doctor checks his notes and confirms a clinic visit is still an option.",
+          "They line up the appointment with the bus connection and school pickup."
         ],
         "mapping": [
-          "Who was studied? → Participants had a reliable connection and a private place to talk.",
-          "What mattered to Grandad? → Making the connection and being there when the gate opened."
+          "Outcome measured → The report counts trips, not minutes between buses.",
+          "Applicability → He can borrow a tablet but has nowhere suitable to talk alone.",
+          "Personal goal → Grandad makes it into the first picture."
         ],
         "boundary": "This routine appointment and study are fictional. The report didn’t measure pickup times or decide how anyone else should receive care.",
         "reflection": "If Grandad had a private room, what else might you ask before making a decision?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L114-1",
+          "citation": "Evidence-based medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9190027/",
+          "use": "研究证据和专业判断怎样进入同一次决定。"
+        },
+        {
+          "id": "batch-013-L114-2",
+          "citation": "What it is and what it isn't",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2349778/",
+          "use": "证据的适用性和当事人的处境、意愿。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L114-1",
+          "citation": "Evidence-based medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9190027/",
+          "use": "Combining research evidence and clinical expertise."
+        },
+        {
+          "id": "batch-013-L114-2",
+          "citation": "What it is and what it isn't",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2349778/",
+          "use": "Applying evidence in light of individual circumstances and preferences."
+        }
+      ]
     },
     {
       "id": "0913-early-warning-observation",
@@ -726,44 +930,82 @@
       },
       "moduleZh": {
         "intro": "拿掉第一只碗，还能看见什么？",
-        "diagramTitle": "三个班次的汤",
+        "diagramTitle": "把三个班次放在同一条时间线上",
         "diagramSteps": [
-          "早班记录",
-          "午班记录",
-          "晚班所见"
+          "找原先的样子",
+          "追踪变化",
+          "核实眼前所见",
+          "把两条线放一起",
+          "把疑问交给人"
         ],
         "diagramStepNotes": [
-          "空碗。病人先问明天有没有。",
-          "剩一半。有人问，他才说好喝。",
-          "汤面看着没变。问了三个问题，都听到同一句话。"
+          "早班记录里，病人喝完了汤，还主动问明天有没有。",
+          "到午班，碗里剩了一半，等人来问才开口。",
+          "再看送餐照片，晚班的汤面似乎还在原处。",
+          "碗里的汤越剩越多，回答也越来越单一。",
+          "说明记录和亲眼所见的区别，请带教护士一起复核。"
         ],
         "mapping": [
-          "早班记录 → 空碗。病人先问明天有没有。",
-          "晚班所见 → 汤面看着没变。问了三个问题，都听到同一句话。"
+          "比较起点 → 早班卡上的空碗",
+          "不确定之处 → 看着一样满，还不知道晚饭有没有换汤",
+          "交接内容 → 妹妹放下绿贴纸，说出了三个相同的回答"
         ],
         "boundary": "这是模拟情境，单凭这些细节说不出原因。真实情况需要专业评估，故事不提供评分或处置建议。",
         "reflection": "把三张卡打乱，哪一条时间信息最值得补回去？"
       },
       "module": {
         "intro": "What would be lost without the first bowl?",
-        "diagramTitle": "Soup across three shifts",
+        "diagramTitle": "What changes across three shifts?",
         "diagramSteps": [
-          "Morning note",
-          "Lunch note",
-          "Evening observation"
+          "Find a starting point",
+          "Follow the change",
+          "Check the present",
+          "Compare both patterns",
+          "Pass on the question"
         ],
         "diagramStepNotes": [
-          "An empty bowl. The patient asks about tomorrow.",
-          "Half left. He says he likes it when asked.",
-          "The level looks unchanged. Three different questions get the same reply."
+          "In the morning record the patient finishes his soup and asks for more tomorrow.",
+          "By midday half remains and he speaks only when asked.",
+          "The evening soup appears level with the delivery photo.",
+          "More soup seems to remain and the replies become less varied.",
+          "Separate earlier reports from direct observations and ask the teaching nurse to review them."
         ],
         "mapping": [
-          "Morning note → An empty bowl. The patient asks about tomorrow.",
-          "Evening observation → The level looks unchanged. Three different questions get the same reply."
+          "Baseline → The empty bowl on the morning card.",
+          "Uncertainty → Was the evening soup even the same kind?",
+          "Handover → Instead of a green sticker, the girl reports three identical replies."
         ],
         "boundary": "These simulated observations cannot establish a cause. Real situations require professional assessment. The story gives no scoring or treatment advice.",
         "reflection": "If you shuffled the cards, which detail about timing would you want restored first?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L115-1",
+          "citation": "NEWS2",
+          "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+          "use": "标准化观察和识别病情变化的背景。汤碗是虚构的课堂道具。"
+        },
+        {
+          "id": "batch-013-L115-2",
+          "citation": "National Early Warning Score",
+          "url": "https://www.england.nhs.uk/ourwork/clinical-policy/sepsis/nationalearlywarningscore/",
+          "use": "专业评估中的记录、沟通与复核。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L115-1",
+          "citation": "NEWS2",
+          "url": "https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/",
+          "use": "Background on standardised observations and deterioration. The bowl is a fictional teaching prop."
+        },
+        {
+          "id": "batch-013-L115-2",
+          "citation": "National Early Warning Score",
+          "url": "https://www.england.nhs.uk/ourwork/clinical-policy/sepsis/nationalearlywarningscore/",
+          "use": "Recording and communicating changes for clinical review."
+        }
+      ]
     },
     {
       "id": "0913-continuity-of-care",
@@ -832,44 +1074,82 @@
       },
       "moduleZh": {
         "intro": "红夹子里那一页还没到，今天能先做什么？",
-        "diagramTitle": "电梯口停下来的几分钟",
+        "diagramTitle": "离开病房后，谁接着办",
         "diagramSteps": [
-          "旧清单",
-          "待回结果",
-          "两段楼梯"
+          "问本人",
+          "查信息",
+          "分清责任",
+          "验证能否做到",
+          "确认接上了"
         ],
         "diagramStepNotes": [
-          "核对并换成适用的那份。",
-          "说清谁负责查看，谁来联系，妈妈有问题能打给谁。",
-          "出发前由接手的人确认知道这件事。"
+          "妈妈想回自己的床上睡，还惦记没出的结果。",
+          "把夹子里的旧清单换成核对过的那份。",
+          "结果出来谁看、谁打电话，分别落实到人。",
+          "回家要上两段楼梯，来接的人也得知道。",
+          "来人主动提到楼梯，约好的电话也打来了。"
         ],
         "mapping": [
-          "旧清单 → 核对并换成适用的那份。",
-          "两段楼梯 → 出发前由接手的人确认知道这件事。"
+          "信息连续 → 红夹子里的清单还停在上星期",
+          "责任空缺 → “结果出来后联系”后面只画了条横线",
+          "本人参与 → 妈妈自己念过电话，圈出联系人的名字"
         ],
         "boundary": "这是虚构的交接情境。信息共享范围、出院安排和责任分配须依实际需要和服务规定确认，签名本身不能代替落实。",
         "reflection": "如果原来的联系人换班了，接下来要和谁核实哪件事？"
       },
       "module": {
         "intro": "What could be settled before the missing page arrived?",
-        "diagramTitle": "A pause at the lift",
+        "diagramTitle": "Who takes over after the ward?",
         "diagramSteps": [
-          "Old list",
-          "Pending result",
-          "Two flights"
+          "Ask Mum",
+          "Check the information",
+          "Assign the work",
+          "Test the plan",
+          "Confirm the handover"
         ],
         "diagramStepNotes": [
-          "Check which list applies and replace the old copy.",
-          "Establish who will review it, who will call and whom Mum can reach.",
-          "Before departure, the person taking over acknowledges the stairs."
+          "She wants her own bed and an answer about the pending result.",
+          "Replace the old list with the verified one.",
+          "Identify who will read the result and who will call.",
+          "Getting home involves two flights of stairs. Does the person meeting her know?",
+          "The person collecting her mentions the stairs. The promised call comes through."
         ],
         "mapping": [
-          "Old list → Check which list applies and replace the old copy.",
-          "Two flights → Before departure, the person taking over acknowledges the stairs."
+          "Continuity of information → The red folder still holds last week’s list.",
+          "Gap in responsibility → A dash stands where a name should be.",
+          "Participation → Mum reads the number and circles the name herself."
         ],
         "boundary": "This handover is fictional. Sharing information, planning discharge and assigning responsibility depend on individual needs and service rules. Signatures alone cannot ensure follow-through.",
         "reflection": "If the contact person went off shift, what would you confirm and with whom?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L116-1",
+          "citation": "Communication during patient handovers",
+          "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf?sfvrsn=7a54c664_8",
+          "use": "交接时的信息传递、核实和责任衔接。"
+        },
+        {
+          "id": "batch-013-L116-2",
+          "citation": "Integrated people-centred care",
+          "url": "https://www.who.int/health-topics/integrated-people-centered-care",
+          "use": "围绕当事人的需要协调不同环节。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L116-1",
+          "citation": "Communication during patient handovers",
+          "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf?sfvrsn=7a54c664_8",
+          "use": "Sharing information, checking understanding and transferring responsibility during handovers."
+        },
+        {
+          "id": "batch-013-L116-2",
+          "citation": "Integrated people-centred care",
+          "url": "https://www.who.int/health-topics/integrated-people-centered-care",
+          "use": "Coordinating services around the person receiving care."
+        }
+      ]
     },
     {
       "id": "0913-informed-consent",
@@ -944,44 +1224,82 @@
       },
       "moduleZh": {
         "intro": "两次点头，妈妈分别听懂了什么？",
-        "diagramTitle": "还空着的方框",
+        "diagramTitle": "点了头，双方说的是同一件事吗",
         "diagramSteps": [
-          "原来的意思",
-          "核实选择",
-          "她的顾虑"
+          "听听本人的理解",
+          "找出分歧",
+          "摆出可选办法",
+          "让顾虑说出来",
+          "留给本人决定"
         ],
         "diagramStepNotes": [
-          "电话通知日期，之后仍去诊所。",
-          "这次可以在电话中谈完，也可以约到现场。",
-          "听漏时如何求助，来一趟是否方便，都要问清楚。"
+          "妈妈以为电话只用来通知到诊所的日期。",
+          "对方说的是在电话里完成这次会面。",
+          "这次也可以约好时间当面谈。",
+          "漏听一句怎么办，跑一趟方不方便，会影响选择。",
+          "先回答她的问题，再听她愿意怎么安排。"
         ],
         "mapping": [
-          "原来的意思 → 电话通知日期，之后仍去诊所。",
-          "她的顾虑 → 听漏时如何求助，来一趟是否方便，都要问清楚。"
+          "模糊信号 → 同样点头，心里想的可能不同",
+          "检验理解 → 让妈妈用自己的话讲一遍电话会面",
+          "个人取舍 → 妈妈关心听漏时怎么求助"
         ],
         "boundary": "这里只讨论一次可选择形式的例行预约。真实的医疗同意涉及哪些选择、风险和考虑时间，要结合实际情况。",
         "reflection": "如果妈妈决定当面谈，你会怎么确认她最在意的事得到了回应？"
       },
       "module": {
         "intro": "What did Mum understand each time she nodded?",
-        "diagramTitle": "An empty box",
+        "diagramTitle": "What exactly did the nod mean?",
         "diagramSteps": [
-          "Initial expectation",
-          "Actual choice",
-          "Her priorities"
+          "Hear her account",
+          "Find the gap",
+          "Lay out the options",
+          "Invite concerns",
+          "Return the decision"
         ],
         "diagramStepNotes": [
-          "The call gives a date for a later trip.",
-          "This appointment could take place by phone or in person.",
-          "She wants to know about help if she misses a word and the practicalities of travel."
+          "Mum expects a call giving her a clinic date.",
+          "The woman at the desk means the visit itself could happen by phone.",
+          "She could also book a meeting in person.",
+          "Missing a word and making a trip matter to her choice.",
+          "Answer her questions and ask which arrangement she wants."
         ],
         "mapping": [
-          "Initial expectation → The call gives a date for a later trip.",
-          "Her priorities → She wants to know about help if she misses a word and the practicalities of travel."
+          "Ambiguous signal → Two nods can mean different things.",
+          "Check understanding → Mum describes the phone visit in her own words.",
+          "Personal priority → She asks how to get help if she misses a word."
         ],
         "boundary": "This is a choice of format for one routine visit. Options, risks and time to consider actual medical decisions depend on the circumstances.",
         "reflection": "If Mum chose to come in, how could you check that her main concern had been heard?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L117-1",
+          "citation": "Informed Consent and Shared Decision Making in Obstetrics and Gynecology",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/informed-consent-and-shared-decision-making-in-obstetrics-and-gynecology",
+          "use": "理解选项和自愿选择在共同决策中的作用。"
+        },
+        {
+          "id": "batch-013-L117-2",
+          "citation": "The seven principles of decision making and consent",
+          "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent",
+          "use": "为什么同意需要持续沟通并容许当事人提出问题。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L117-1",
+          "citation": "Informed Consent and Shared Decision Making in Obstetrics and Gynecology",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2021/02/informed-consent-and-shared-decision-making-in-obstetrics-and-gynecology",
+          "use": "Understanding the options and choosing voluntarily in shared decisions."
+        },
+        {
+          "id": "batch-013-L117-2",
+          "citation": "The seven principles of decision making and consent",
+          "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent",
+          "use": "Consent as an ongoing conversation with room for questions."
+        }
+      ]
     },
     {
       "id": "0914-sensitivity-specificity",
@@ -1050,44 +1368,70 @@
       },
       "moduleZh": {
         "intro": "十三张变八张，省掉了什么？",
-        "diagramTitle": "同样二十张明信片",
+        "diagramTitle": "筛选线升高后，哪两笔数变了",
         "diagramSteps": [
-          "线在低处",
-          "线在高处",
-          "看人手"
+          "先核底数",
+          "低线复看十三张",
+          "高线复看八张",
+          "分两组计算",
+          "比较代价"
         ],
         "diagramStepNotes": [
-          "有折痕找对九张，敏感度90%。没折痕放过六张，特异度60%。",
-          "有折痕找对七张，敏感度70%。没折痕放过九张，特异度90%。",
-          "人手多了，小林愿意多看几张，少漏掉折痕。"
+          "清单确认十张有折痕，十张没有。",
+          "九张有折痕，四张光滑。",
+          "七张有折痕，一张光滑。",
+          "敏感度从90%降到70%，特异度从60%升到90%。",
+          "少看五张的同时，多漏了两张有折痕的。"
         ],
         "mapping": [
-          "线在低处 → 有折痕找对九张，敏感度90%。没折痕放过六张，特异度60%。",
-          "看人手 → 人手多了，小林愿意多看几张，少漏掉折痕。"
+          "参照标准 → 事先和邮局老师核过的清单",
+          "漏检的后果 → 折痕横过日期，十六号和十八号难分",
+          "可用人手 → 两位志愿者来了，小林把线调回去"
         ],
         "boundary": "这里已知每张的实际情况。问被挑出来的卡里多少真有折痕，分母又要换成所有挑出来的卡。",
         "reflection": "如果只让小林看八张，他要多漏掉几张带折痕的卡？"
       },
       "module": {
         "intro": "What did we lose by going from thirteen to eight?",
-        "diagramTitle": "Same twenty postcards",
+        "diagramTitle": "What changes when the cutoff rises?",
         "diagramSteps": [
-          "Lower line",
-          "Higher line",
-          "Extra hands"
+          "Establish the truth",
+          "Low cutoff, thirteen checks",
+          "High cutoff, eight checks",
+          "Calculate by group",
+          "Weigh the cost"
         ],
         "diagramStepNotes": [
-          "Nine of ten creased cards found, 90% sensitivity. Six of ten smooth cards left alone, 60% specificity.",
-          "Seven of ten creased cards found, 70% sensitivity. Nine of ten smooth cards left alone, 90% specificity.",
-          "Tom can check more cards and miss fewer creases."
+          "The list confirms ten creased and ten smooth cards.",
+          "Nine are creased and four smooth.",
+          "Seven are creased and one smooth.",
+          "Sensitivity drops from 90% to 70%. Specificity rises from 60% to 90%.",
+          "Five fewer checks come with two extra missed creases."
         ],
         "mapping": [
-          "Lower line → Nine of ten creased cards found, 90% sensitivity. Six of ten smooth cards left alone, 60% specificity.",
-          "Extra hands → Tom can check more cards and miss fewer creases."
+          "Reference standard → The list was checked with the post office beforehand.",
+          "Cost of a miss → A crease makes the 18th look like the 16th.",
+          "Available help → Two volunteers arrive and Tom lowers the cutoff again."
         ],
         "boundary": "The true condition of each card is known here. Asking how many flagged cards really have creases would use all flagged cards as the denominator.",
         "reflection": "If Tom can check just eight, how many additional creased cards will he miss?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L113-1",
+          "citation": "Statistical Guidance on Diagnostic Tests",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+          "use": "按参照结果计算敏感度和特异度。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L113-1",
+          "citation": "Statistical Guidance on Diagnostic Tests",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+          "use": "Calculating sensitivity and specificity against a reference standard."
+        }
+      ]
     },
     {
       "id": "0914-signal-detection",
@@ -1154,44 +1498,82 @@
       },
       "moduleZh": {
         "intro": "同样找出五只鸟，误报一样多吗？",
-        "diagramTitle": "一盏灯和两张纸",
+        "diagramTitle": "改了报法，还是看得更清楚了",
         "diagramSteps": [
-          "第一轮，只算看清的",
-          "同一轮，加上好像有的",
-          "移灯后，只算看清的"
+          "保留原始回答",
+          "先定严格标准",
+          "只改计分",
+          "固定标准再比",
+          "检查其他原因"
         ],
         "diagramStepNotes": [
-          "找对三张，误报两张。",
-          "找对五张，误报四张。",
-          "找对五张，误报一张。"
+          "每张卡都记下看清、好像有或没看见。",
+          "有灯影时，只算看清，找对三张、误报两张。",
+          "同一张记录把“好像有”也算上，找对五张、误报四张。",
+          "移灯后仍只算看清，找对五张、误报一张。",
+          "换没见过的卡再试，减少记住旧卡的影响。"
         ],
         "mapping": [
-          "第一轮，只算看清的 → 找对三张，误报两张。",
-          "移灯后，只算看清的 → 找对五张，误报一张。"
+          "干扰 → 练习卡抽走了，玻璃上还留着半边翅膀",
+          "判定门槛 → 犹豫的答案算不算数",
+          "辨认线索 → 七号卡的三根羽毛尖原来藏在灯影下"
         ],
         "boundary": "这次结果符合反光会妨碍辨认的猜想。用过的卡再看一遍，也可能认得更熟。",
         "reflection": "如果还能请一组新同学来，你会怎样安排两种灯光的先后？"
       },
       "module": {
         "intro": "Five birds twice. Were the false alarms the same?",
-        "diagramTitle": "One lamp, two sheets",
+        "diagramTitle": "A different decision or a clearer view?",
         "diagramSteps": [
-          "First round, clear only",
-          "Same round, include maybes",
-          "Lamp moved, clear only"
+          "Keep the raw responses",
+          "Start strictly",
+          "Rescore the same sheet",
+          "Hold the rule fixed",
+          "Check other explanations"
         ],
         "diagramStepNotes": [
-          "Three hits and two false alarms.",
-          "Five hits and four false alarms.",
-          "Five hits and one false alarm."
+          "Record clear, maybe or absent for each card.",
+          "With glare, counting only clear sightings gives three hits and two false alarms.",
+          "Including maybes gives five hits and four false alarms.",
+          "After moving the lamp, clear sightings give five hits and one false alarm.",
+          "Fresh cards could reduce the effect of familiarity."
         ],
         "mapping": [
-          "First round, clear only → Three hits and two false alarms.",
-          "Lamp moved, clear only → Five hits and one false alarm."
+          "Interference → Half a wing remains after the practice card is removed.",
+          "Decision threshold → Does a maybe count?",
+          "Visual evidence → Three feather tips on card seven were under the reflection."
         ],
         "boundary": "The result fits the idea that glare made birds harder to distinguish. Familiarity with the cards could also have helped.",
         "reflection": "With a fresh group of visitors, how could you vary the order of the lighting conditions?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L118-1",
+          "citation": "Clinical Performance Assessment for Radiology Devices",
+          "url": "https://www.fda.gov/media/77642/download",
+          "use": "读图者、病例和计分条件如何影响表现评估。"
+        },
+        {
+          "id": "batch-013-L118-2",
+          "citation": "ROC analysis in medical imaging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20821157/",
+          "use": "判定阈值与命中和误报的关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L118-1",
+          "citation": "Clinical Performance Assessment for Radiology Devices",
+          "url": "https://www.fda.gov/media/77642/download",
+          "use": "The role of readers, cases and scoring conditions in performance studies."
+        },
+        {
+          "id": "batch-013-L118-2",
+          "citation": "ROC analysis in medical imaging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20821157/",
+          "use": "How hit and false alarm rates vary with a decision threshold."
+        }
+      ]
     },
     {
       "id": "0914-calibration",
@@ -1262,44 +1644,82 @@
       },
       "moduleZh": {
         "intro": "十二台秤都同意，为什么还要请砝码出场？",
-        "diagramTitle": "猫肚子底下的编号",
+        "diagramTitle": "十二台秤一起点头，还要跟谁比",
         "diagramSteps": [
-          "共同来历",
-          "独立参照",
-          "多点再查"
+          "追问来历",
+          "引入参照",
+          "记录示值",
+          "说明把握",
+          "调后再查"
         ],
         "diagramStepNotes": [
-          "十二台都照老秤调过，有可能一起偏。",
-          "用可溯源的参考砝码比，几台秤在约一百克处多读了约两克。",
-          "反复比对，两台不稳的留下。其余十台调过后又在所用范围内复查。"
+          "全照同一台老秤调过，一致也可能一起偏。",
+          "在给定条件下，用可溯源的参考砝码比对。",
+          "约一百克处，有几台多读了约两克。",
+          "重复比对，看示值有多稳定，报告关系时交代不确定度。",
+          "调节改变了仪器，使用范围内各处还要重新比过。"
         ],
         "mapping": [
-          "共同来历 → 十二台都照老秤调过，有可能一起偏。",
-          "多点再查 → 反复比对，两台不稳的留下。其余十台调过后又在所用范围内复查。"
+          "共同偏差的可能 → 十二台秤共用一个老标准",
+          "局部结果 → 约两克的差是在这个量值附近看到的",
+          "重复性 → 两台读数不稳的秤被留下"
         ],
         "boundary": "一个点的差不能拿去改整张表。换范围、时间或环境，原来的结果是否适用要重新考虑。",
         "reflection": "要是十二台只拿同一个玩具互相比，仍然答不出哪一个问题？"
       },
       "module": {
         "intro": "If all twelve agree, why bring in a reference weight?",
-        "diagramTitle": "The number under the cat",
+        "diagramTitle": "What can twelve agreeing scales miss?",
         "diagramSteps": [
-          "Common history",
-          "Independent comparison",
-          "Repeat at several points"
+          "Trace their history",
+          "Bring in a reference",
+          "Record the readings",
+          "Describe uncertainty",
+          "Check after adjustment"
         ],
         "diagramStepNotes": [
-          "All twelve were adjusted to the same old scale and could share a bias.",
-          "With a traceable reference near 100 grams, several scales read about two grams high at that point.",
-          "Two unstable scales stay behind. The other ten are adjusted and checked across the range of use."
+          "All were set against one old scale and could share its bias.",
+          "Compare readings with traceable weights under stated conditions.",
+          "Near 100 grams, several scales read about two grams high.",
+          "Repeated comparisons help show stability. Report the relationship with its uncertainty.",
+          "Adjustment changes a scale, so compare again across the range in use."
         ],
         "mapping": [
-          "Common history → All twelve were adjusted to the same old scale and could share a bias.",
-          "Repeat at several points → Two unstable scales stay behind. The other ten are adjusted and checked across the range of use."
+          "Possible shared bias → All twelve relied on one old scale.",
+          "Local finding → The difference of about two grams was observed near one value.",
+          "Repeatability → Two scales with unstable readings stay behind."
         ],
         "boundary": "A difference at one point cannot correct a whole table. A change of range, time or environment calls for a fresh look at whether the comparison applies.",
         "reflection": "What question stays open if twelve scales are compared only with one another using the same toy?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L119-1",
+          "citation": "Metrological Traceability",
+          "url": "https://www.nist.gov/metrology/metrological-traceability",
+          "use": "测量结果如何通过有记录的校准链联系到参照。"
+        },
+        {
+          "id": "batch-013-L119-2",
+          "citation": "Measurements and Standards",
+          "url": "https://www.nist.gov/standards-measurements",
+          "use": "测量标准及不确定度的作用。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L119-1",
+          "citation": "Metrological Traceability",
+          "url": "https://www.nist.gov/metrology/metrological-traceability",
+          "use": "Relating a measurement result to a reference through documented calibrations."
+        },
+        {
+          "id": "batch-013-L119-2",
+          "citation": "Measurements and Standards",
+          "url": "https://www.nist.gov/standards-measurements",
+          "use": "The roles of measurement standards and uncertainty."
+        }
+      ]
     },
     {
       "id": "0915-neuroplasticity",
@@ -1368,44 +1788,82 @@
       },
       "moduleZh": {
         "intro": "蓝点没了，还能听见哪一声铃？",
-        "diagramTitle": "一段上坡路",
+        "diagramTitle": "蓝点拿掉，手指还记得什么",
         "diagramSteps": [
-          "头几次",
-          "过些天",
-          "换一首"
+          "记下起点",
+          "得到反馈",
+          "反复修正",
+          "撤掉提示",
+          "换个任务"
         ],
         "diagramStepNotes": [
-          "看着蓝点，手指也会弹偏。",
-          "反复对照录音，不看蓝点也弹得出那一小段。",
-          "有人点唱生日歌，手在琴键上停了下来。"
+          "琴键贴着蓝点，手指仍会落错地方。",
+          "把自己弹的和录音对照，听出差别。",
+          "再弹同样两小节，试着改掉刚才的偏差。",
+          "没有蓝点还能弹出原段，说明这次学习留下了痕迹。",
+          "弹生日歌要用另一串动作，能否迁移还要看表现。"
         ],
         "mapping": [
-          "头几次 → 看着蓝点，手指也会弹偏。",
-          "换一首 → 有人点唱生日歌，手在琴键上停了下来。"
+          "外部提示 → 琴键上的蓝点",
+          "练习后的变化 → 那两小节可以不靠贴纸弹下来",
+          "迁移的限度 → 有人点歌，手停在琴键上"
         ],
         "boundary": "日常表现不能显示脑内哪里具体发生了什么变化，也不能据此推断临床恢复情况。",
-        "reflection": "隔一周请她再弹，和请她换一台琴弹，分别能多知道什么？"
+        "reflection": "隔一周再弹同一段，和换一台琴弹同一段，分别能多知道什么？"
       },
       "module": {
         "intro": "Which bell still rings when the blue dots go?",
-        "diagramTitle": "A ride uphill",
+        "diagramTitle": "What stays when the blue dots go?",
         "diagramSteps": [
-          "First attempts",
-          "Later",
-          "Another tune"
+          "Establish a baseline",
+          "Get feedback",
+          "Revise with practice",
+          "Remove the cue",
+          "Switch tasks"
         ],
         "diagramStepNotes": [
-          "Even with the dots a finger lands on the wrong key.",
-          "Repeated comparisons with a recording help the player manage a short passage without the dots.",
-          "When someone asks for a birthday song the hand stops."
+          "A finger misses its key even with the dots.",
+          "The player listens for differences from a recording.",
+          "Another attempt at the same two bars gives a chance to correct an error.",
+          "Playing the passage without dots shows a change in performance.",
+          "A birthday song needs a new sequence. Transfer is still an open question."
         ],
         "mapping": [
-          "First attempts → Even with the dots a finger lands on the wrong key.",
-          "Another tune → When someone asks for a birthday song the hand stops."
+          "External cue → Blue dots on the keys.",
+          "Learning retained → The familiar bars can be played without stickers.",
+          "Limit of transfer → A request for a different tune stops the hand."
         ],
         "boundary": "Everyday performance cannot tell us exactly what changed in a brain or predict a clinical recovery.",
         "reflection": "What could you learn by hearing the tune a week later? What about hearing it on another keyboard?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L120-1",
+          "citation": "Post-Stroke Rehabilitation",
+          "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/post-stroke-rehabilitation.pdf",
+          "use": "康复研究中练习与功能变化的背景，故事不推断康复结果。"
+        },
+        {
+          "id": "batch-013-L120-2",
+          "citation": "Principles of Neurorehabilitation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6928101/",
+          "use": "任务、重复和反馈在学习中的作用。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L120-1",
+          "citation": "Post-Stroke Rehabilitation",
+          "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/post-stroke-rehabilitation.pdf",
+          "use": "Background on practice and function in rehabilitation. The story makes no prediction of recovery."
+        },
+        {
+          "id": "batch-013-L120-2",
+          "citation": "Principles of Neurorehabilitation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6928101/",
+          "use": "Task specificity, repetition and feedback in learning."
+        }
+      ]
     },
     {
       "id": "0915-graded-exposure",
@@ -1466,7 +1924,7 @@
         "Graded exposure distinguishes situations of different difficulty and pays attention to what actually happens compared with what someone predicts. The speaker expected to lose two words on hearing the first. Saying the same short name to different audiences supplied new evidence."
       ],
       "explanationParagraphsZh": [
-        "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。小邹怕听见自己的声音，后两个字就跑掉了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
+        "分级暴露把有难度的情境分开来看，也关注预料的事实际上有没有发生。报幕的人担心一听见自己念出第一个字，就接不上后两个了。独自听、请两个人听、播出同一个地名，这几次经历给了他新的依据。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -1478,44 +1936,82 @@
       },
       "moduleZh": {
         "intro": "手还在抖，那个勾记下了什么？",
-        "diagramTitle": "他选的三个字",
+        "diagramTitle": "把担心的事和实际发生的事放在一起",
         "diagramSteps": [
-          "耳机里",
-          "两位同学",
-          "播出"
+          "说出预期",
+          "先独自听",
+          "改变听众",
+          "分开看结果",
+          "自己选下一步"
         ],
         "diagramStepNotes": [
-          "听见自己念“北”，隔一会儿还能接上“操场”。",
-          "听众多了，手也在抖。三个字还是念完了。",
-          "按自己选的分工念一个地名，另两处仍由阿岚报。"
+          "报幕的人怕听见自己念出第一个字，就接不上后两个了。",
+          "停了一会儿，后面两个字还是接上了。",
+          "让两个人听，同一个地名多了一层难度。",
+          "手在抖和把地名念完可以同时发生。",
+          "这回播出一个地名，另两处仍由同伴报。"
         ],
         "mapping": [
-          "耳机里 → 听见自己念“北”，隔一会儿还能接上“操场”。",
-          "播出 → 按自己选的分工念一个地名，另两处仍由阿岚报。"
+          "具体预期 → 担心说完“北”就卡住",
+          "与预期不同的经历 → 停顿之后还有“操场”",
+          "本人选择 → 和阿岚事先分好要报的地名"
         ],
         "boundary": "只知道他在这些场合做到了什么。广播社的经历不能代替临床评估或作为治疗安排。",
         "reflection": "如果改成读陌生人名，之前哪一条经验仍有用，哪一条还得问他？"
       },
       "module": {
         "intro": "What did the tick record while his hand was still shaking?",
-        "diagramTitle": "Three words he chose",
+        "diagramTitle": "Compare the fear with what happened",
         "diagramSteps": [
-          "Headphones",
-          "Two friends",
-          "On air"
+          "Make the prediction clear",
+          "Listen alone",
+          "Change the audience",
+          "Separate the outcomes",
+          "Choose the next step"
         ],
         "diagramStepNotes": [
-          "He hears “North,” pauses and still says “Playing Field.”",
-          "More listeners and a shaky hand. All three words come out.",
-          "He sticks to one name by choice. Anna reads the other two."
+          "The speaker fears that hearing the first word will wipe out the next two.",
+          "After a pause, the rest comes back.",
+          "Two listeners add a challenge to saying the same name.",
+          "His hand can shake while he finishes all three words.",
+          "The speaker reads one name on air. Anna reads the other two."
         ],
         "mapping": [
-          "Headphones → He hears “North,” pauses and still says “Playing Field.”",
-          "On air → He sticks to one name by choice. Anna reads the other two."
+          "Specific expectation → The fear is getting stuck after “North”.",
+          "Unexpected evidence → “Playing Field” follows the pause.",
+          "Personal choice → The two speakers agree on the division of names."
         ],
         "boundary": "We know only what happened in these settings. A radio club story cannot substitute for clinical assessment or a treatment plan.",
         "reflection": "If the task changed to reading unfamiliar names, which experience might help and what would you ask him?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L121-1",
+          "citation": "Social Anxiety Disorder full guideline",
+          "url": "https://www.nice.org.uk/guidance/cg159/evidence/full-guideline-189895069",
+          "use": "专业情境中逐步面对担心的事情，故事仅作日常类比。"
+        },
+        {
+          "id": "batch-013-L121-2",
+          "citation": "Psychologically informed physical therapy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808677/",
+          "use": "协作和个人目标在分级活动中的作用。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L121-1",
+          "citation": "Social Anxiety Disorder full guideline",
+          "url": "https://www.nice.org.uk/guidance/cg159/evidence/full-guideline-189895069",
+          "use": "Graded exposure in a clinical setting. The radio club is an everyday analogy."
+        },
+        {
+          "id": "batch-013-L121-2",
+          "citation": "Psychologically informed physical therapy",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808677/",
+          "use": "Collaboration and individual goals in graded activity."
+        }
+      ]
     },
     {
       "id": "0915-biopsychosocial-model",
@@ -1580,44 +2076,82 @@
       },
       "moduleZh": {
         "intro": "只替安姨找个独唱替补，还少想了什么？",
-        "diagramTitle": "第三把椅子",
+        "diagramTitle": "想回去唱歌，还要凑齐哪些条件",
         "diagramSteps": [
-          "唱多久",
-          "和谁唱",
-          "怎么回家"
+          "从身体感受问起",
+          "听她担心什么",
+          "找能搭手的人",
+          "把时间算进去",
+          "把条件接起来"
         ],
         "diagramStepNotes": [
-          "唱了几句，她仍要停下来歇气。",
-          "有人接着唱，她愿意回来唱会儿开头。",
-          "开场合唱提前练，就赶得上末班车。"
+          "唱过几句，安姨便要停下来歇气。",
+          "停顿时，她怕别人听见自己喘气。",
+          "有人接唱，她愿意先唱开头。",
+          "练得太晚，再想来唱也会错过回家的车。",
+          "搭档回来接唱，开场合唱也提前练了，安姨能赶上车。"
         ],
         "mapping": [
-          "唱多久 → 唱了几句，她仍要停下来歇气。",
-          "怎么回家 → 开场合唱提前练，就赶得上末班车。"
+          "身体状况 → 回来唱仍要歇气",
+          "心里顾虑 → 她在意旁人能不能听见",
+          "身边支持 → 搭档接下一句，排练顺序配合车次"
         ],
         "boundary": "回来一次不能说明疲劳原因或身体状况已经改变。每个人受这些因素影响的程度也不同。",
         "reflection": "如果下个月末班车再提前十分钟，你会先问安姨哪件事？"
       },
       "module": {
         "intro": "What did finding a substitute for Ann’s solo leave out?",
-        "diagramTitle": "The third chair",
+        "diagramTitle": "What makes a return to singing possible?",
         "diagramSteps": [
-          "How long?",
-          "With whom?",
-          "Getting home"
+          "Start with the effort",
+          "Hear the worry",
+          "Find support",
+          "Check the timetable",
+          "Bring the pieces together"
         ],
         "diagramStepNotes": [
-          "She still pauses for breath after a few lines.",
-          "With a partner to carry on she is willing to sing the opening.",
-          "Practising that part early lets her catch the last bus."
+          "She needs a breath after a few lines.",
+          "She fears people will hear her breathing in the pauses.",
+          "With a partner to take over, she wants to sing the opening.",
+          "A late rehearsal would leave her without a ride home.",
+          "Her partner returns and an earlier rehearsal slot lets her catch the bus."
         ],
         "mapping": [
-          "How long? → She still pauses for breath after a few lines.",
-          "Getting home → Practising that part early lets her catch the last bus."
+          "Physical experience → She still pauses for breath on her return.",
+          "Personal concern → She cares what others can hear.",
+          "Social support → A partner covers the next line and the choir changes the order."
         ],
         "boundary": "One return cannot explain the fatigue or establish a change in her physical condition. These influences vary from person to person.",
         "reflection": "If the last bus moved ten minutes earlier, what would you ask Ann first?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-013-L122-1",
+          "citation": "The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "use": "把身体、心理和社会因素放在一起理解的理论来源。"
+        },
+        {
+          "id": "batch-013-L122-2",
+          "citation": "ICF Beginner's Guide",
+          "url": "https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf",
+          "use": "功能、活动和生活环境之间的相互影响。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-013-L122-1",
+          "citation": "The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "use": "Origins of the biopsychosocial model."
+        },
+        {
+          "id": "batch-013-L122-2",
+          "citation": "ICF Beginner's Guide",
+          "url": "https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf",
+          "use": "Interactions between functioning, participation and environment."
+        }
+      ]
     }
   ]
 }

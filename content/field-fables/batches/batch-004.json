@@ -57,44 +57,54 @@
       "overallZh": "一张湿海报，让米娅听懂了“还得晾”",
       "overall": "A wet poster helps Mia make sense of the words for “still needs to dry”",
       "moduleZh": {
-        "intro": "从黑墨听到蓝漆",
-        "diagramTitle": "哪一段听懂了？",
+        "intro": "从黑墨换到蓝漆，哪几个词又听见了？",
+        "diagramTitle": "听懂“还不行”以后，怎样猜出 drogen",
         "diagramSteps": [
-          "熟悉的开头",
-          "看老师的手",
-          "换件东西"
+          "从熟词起步",
+          "用行动筛选猜测",
+          "从新场景找共同点",
+          "留意表达变化",
+          "在类似情境试用"
         ],
         "diagramStepNotes": [
-          "Nog niet 是“还不行”。",
-          "湿墨不能叠，纸放进晾架。",
-          "新漆和布袋也得晾，原来的句尾又有了用处。"
+          "Nog niet 提示现在还不能做某件事，到底哪件事还不清楚。",
+          "老师让下一张继续印，却把湿海报放上架，暂停的可能是叠放。",
+          "黑墨和蓝漆还湿，两句话末尾都出现 drogen，晾干这个猜测更可信。",
+          "说墨和漆时都听见了 moet。用 ze 指两张海报时，后面听见的是 moeten。",
+          "面对两只刚印好的布袋，借用说两张海报时听到的那一句。"
         ],
         "mapping": [
-          "熟悉的开头 → Nog niet 是“还不行”。",
-          "换件东西 → 新漆和布袋也得晾，原来的句尾又有了用处。"
+          "可懂的起点 → 学员能用荷兰语说出七张黑色海报。",
+          "情境给出的线索 → 试印纸背面蹭上了半个黑字。",
+          "对方的回应 → 学员还没来得及指墨，同桌就转身去找晾架了。"
         ],
         "boundary": "一次互动里，话语、动作和环境都在帮忙。说得出这一句还不能证明已经掌握整套语法。",
-        "reflection": "在国外乘车时，你听懂过哪些从站名和开门动作猜出来的提醒？"
+        "reflection": "在陌生城市坐车时，站名和开门动作能帮你猜出广播里的哪种提醒？"
       },
       "module": {
-        "intro": "From black ink to blue paint",
-        "diagramTitle": "Finding a meaning",
+        "intro": "From black ink to blue paint, which words came up again?",
+        "diagramTitle": "From understanding Nog niet to guessing drogen",
         "diagramSteps": [
-          "A familiar beginning",
-          "A gesture",
-          "A new object"
+          "Start with familiar words",
+          "Test guesses against actions",
+          "Compare situations",
+          "Notice a change in form",
+          "Try a similar situation"
         ],
         "diagramStepNotes": [
-          "Nog niet means not yet.",
-          "Wet sheets go onto the rack before stacking.",
-          "Paint and printed bags need time to dry as well."
+          "Nog niet means not yet. Which action has to wait is still unclear.",
+          "The teacher invites more printing but racks the wet poster. Stacking may be what has to wait.",
+          "Black ink and blue paint are both wet. Hearing drogen at the end of both sentences strengthens the guess that it means to dry.",
+          "The teacher uses moet with ink or paint and moeten after ze referring to two posters.",
+          "Two newly printed bags invite the phrase used for two posters."
         ],
         "mapping": [
-          "A familiar beginning → Nog niet means not yet.",
-          "A new object → Paint and printed bags need time to dry as well."
+          "A foothold in Dutch → The learner could already report seven black posters.",
+          "A clue in the setting → Half a black letter had rubbed onto the back of a spoiled print.",
+          "Response to the message → Before the learner could point to the ink, the classmate was already heading for the rack."
         ],
         "boundary": "Words, actions and surroundings all help. Using one expression successfully does not establish command of the grammar.",
-        "reflection": "On a journey abroad, how might stops and doors opening help you interpret announcements?"
+        "reflection": "Riding through an unfamiliar city, what announcements could you interpret from stop names and the doors opening?"
       },
       "referencesZh": [
         {
@@ -187,41 +197,51 @@
       "overallZh": "周然写过 go、goed 和 went。为什么有了正确的那一个，电话里还是会跑出旧说法？",
       "overall": "Rose has written go, goed and went. Why does the old form still come out on the phone after she gets it right on paper?",
       "moduleZh": {
-        "intro": "交班本后面的草稿",
-        "diagramTitle": "同一件事的几种写法",
+        "intro": "交班本已经誊清，为什么还要留下写错的那张？",
+        "diagramTitle": "从几张草稿看学习者怎样试用过去时",
         "diagramSteps": [
-          "先记下来",
-          "试着套规则",
-          "换到电话里"
+          "收集较早的说法",
+          "比较规则动词",
+          "由错误推测规则",
+          "跟踪例外的学习",
+          "比较任务和时间"
         ],
         "diagramStepNotes": [
-          "早期的草稿用 go 讲过去的事。",
-          "照着 called 写出了非标准的 goed。",
-          "写过正确的 went，仓促回答时又用了 go。"
+          "在讲过去的事情时观察 go 和 call 原来怎样出现。",
+          "从 call 到 called，能看出学习者开始用词尾表示过去。",
+          "非标准写法 goed 提示同一条规则可能被扩大到例外。",
+          "看到 went 的示范后，再找独立写出 went 的例子。",
+          "安静写字和仓促开口时的用法可能并存，留下原话继续看。"
         ],
         "mapping": [
-          "先记下来 → 早期的草稿用 go 讲过去的事。",
-          "换到电话里 → 写过正确的 went，仓促回答时又用了 go。"
+          "推测的依据 → 早期 Guest call 后来写成了 Guest called twice。",
+          "规则的限度 → 艾玛在正式交班本上写的是 He went upstairs。",
+          "情境差异 → 前台安静时写对了 went，早上六点四十二被叫醒却说了 go。"
         ],
         "boundary": "一次口误不代表退步。不同时间、不同任务中的材料能让人看得更清楚。",
         "reflection": "一个同学写作文和即兴回答时，用过去时有什么不同？还需要看什么例子？"
       },
       "module": {
-        "intro": "The draft behind the log",
-        "diagramTitle": "One event, different forms",
+        "intro": "The official log is correct. Why keep the draft with the mistake?",
+        "diagramTitle": "What successive drafts reveal about learning the past tense",
         "diagramSteps": [
-          "An early attempt",
-          "Trying a pattern",
-          "A phone call"
+          "Collect early forms",
+          "Compare a regular verb",
+          "Infer a possible rule from an error",
+          "Follow the exception",
+          "Compare tasks and dates"
         ],
         "diagramStepNotes": [
-          "Go describes a past event.",
-          "Called suggests the nonstandard form goed.",
-          "Even after writing went the speaker uses go in a quick reply."
+          "Look at how go and call first appeared in accounts of past events.",
+          "The move from call to called suggests the learner is marking past time with an ending.",
+          "The nonstandard goed suggests extending that pattern to an exception.",
+          "After a model of went, look for a later independent use of went.",
+          "Prepared writing and hurried speech may show different forms at the same stage. Keep the original words."
         ],
         "mapping": [
-          "An early attempt → Go describes a past event.",
-          "A phone call → Even after writing went the speaker uses go in a quick reply."
+          "Evidence for a hypothesis → An early “Guest call” became “Guest called twice.”",
+          "A limit to the rule → Emma wrote “He went upstairs” in the official log.",
+          "Variation by context → The learner wrote went at a quiet desk but said go when woken at 6:42."
         ],
         "boundary": "A single slip cannot establish regression. Samples across tasks and dates help reveal patterns.",
         "reflection": "How could you compare past-tense use in prepared writing and spontaneous answers?"
@@ -315,41 +335,51 @@
         "注意假说提出，有意识地注意到语言输入中的某个形式，可能是学习它的重要一步。第一次听到的是黄油没买，重听才发现别人说 didn’t buy，自己却写 didn’t bought。发现差异后，还可能在别的动词上用错。"
       ],
       "module": {
-        "intro": "After getting the message",
-        "diagramTitle": "The word before butter",
+        "intro": "After understanding the message on the first play, what was the listener waiting to hear?",
+        "diagramTitle": "Listening for “buy” after “didn’t”",
         "diagramSteps": [
-          "Meaning",
-          "Form",
-          "Another encounter"
+          "Get the message",
+          "Question your own wording",
+          "Focus on form",
+          "Compare more examples",
+          "Watch later use"
         ],
         "diagramStepNotes": [
-          "Butter is still needed.",
-          "The recording has buy after didn’t where the draft has bought.",
-          "The learner catches took and later drove and revises each."
+          "The first listen establishes that butter is missing. The verb form may pass unnoticed.",
+          "The draft with didn’t bought gives the listener a reason to check the recording.",
+          "Listen for the word before butter and hear how didn’t buy differs from the draft.",
+          "With didn’t bring and didn’t find, the learner notices the same use of the base form.",
+          "After saying took or typing drove, can the learner catch the mismatch and restore the base form?"
         ],
         "mapping": [
-          "Meaning → Butter is still needed.",
-          "Another encounter → The learner catches took and later drove and revises each."
+          "Meaning already understood → The listener knew the butter was missing on the first play and replayed the message to check the verb.",
+          "A noticed difference → The learner deleted bought and typed buy.",
+          "Independent repair → A month later the writer corrected the message to didn’t drive without replaying the recording."
         ],
         "boundary": "This episode illustrates noticing and self-correction. It cannot establish that conscious awareness is required for every kind of learning.",
         "reflection": "What small part of a familiar phrase in another language might you compare with your own wording?"
       },
       "moduleZh": {
-        "intro": "听懂消息以后",
-        "diagramTitle": "黄油前面的那个词",
+        "intro": "头一遍就听懂了，后面几遍在听什么？",
+        "diagramTitle": "听懂黄油没买，怎样又听见了 buy",
         "diagramSteps": [
-          "意思",
-          "形式",
-          "再遇见"
+          "先接收意思",
+          "用自己的句子发问",
+          "把注意力移到形式",
+          "找别的例子检验",
+          "留心自己再用时的反应"
         ],
         "diagramStepNotes": [
-          "黄油还缺。",
-          "didn’t 后面听见的是 buy，和草稿里的 bought 不同。",
-          "说到 took、写到 drove 时，能回头改正。"
+          "头一遍就知道黄油还缺，动词的具体形式可能没留下来。",
+          "草稿里出现 didn’t bought，值得回头核对录音。",
+          "重听时专等 butter 前那个词，听出 didn’t buy 和草稿的差别。",
+          "对照 didn’t bring 和 didn’t find，留意这几个动词都用了原形。",
+          "说出 took、写下 drove 之后能否觉察并改回原形？"
         ],
         "mapping": [
-          "意思 → 黄油还缺。",
-          "再遇见 → 说到 took、写到 drove 时，能回头改正。"
+          "意思已经懂了 → 第一次就听懂黄油没买，重放才是为了听清动词。",
+          "差异被注意到 → 备忘里删掉了 bought，换上 buy。",
+          "后来独自修正 → 一个月后改成 didn’t drive，没再去翻那条语音。"
         ],
         "boundary": "一次经历可以展示注意和自我修正，无法证明所有学习都离不开明确的意识。",
         "reflection": "重听一句已经懂的外语时，你会挑哪一小段和自己说的比一比？"
@@ -458,41 +488,51 @@
       "overall": "Lucy can see her red umbrella behind the glass. When she calls it by another name, the teacher reaches for it.",
       "overallZh": "同一把红伞就在玻璃后面。宁宁换了个叫法，老师这才伸手。",
       "module": {
-        "intro": "One red umbrella, two names",
-        "diagramTitle": "At the window",
+        "intro": "The boy handed in a blue umbrella. How did the same word help recover the red one?",
+        "diagramTitle": "How one umbrella can have different names",
         "diagramSteps": [
-          "At home",
-          "At school",
-          "Another color"
+          "Hold the object fixed",
+          "Compare familiar conventions",
+          "Learn from shared use",
+          "Test the word’s range",
+          "Separate category from individual"
         ],
         "diagramStepNotes": [
-          "Grandma hears sǎn and knows where to look.",
-          "The teacher hears umbrella and reaches for one.",
-          "Blue, red and black can all go by that name."
+          "The red umbrella stays behind the glass while the words and listeners change.",
+          "At home sǎn sends Grandma to the cupboard. At school the same sound may draw a blank.",
+          "A boy says umbrella while handing in a blue one and the teacher accepts it.",
+          "Try the new word for the red one and ask whether it also applies to a black one.",
+          "The shared word identifies a kind of thing. Colour and pointing help choose a particular one."
         ],
         "mapping": [
-          "At home → Grandma hears sǎn and knows where to look.",
-          "Another color → Blue, red and black can all go by that name."
+          "Sound and meaning → Hearing sǎn more loudly, the teacher still reached for the schoolbag.",
+          "Another convention → On hearing umbrella the teacher reached towards both and asked which one.",
+          "Beyond the first example → Dad’s black umbrella could take the same name."
         ],
         "boundary": "Words in different languages may overlap only partly. Some words also imitate sounds.",
         "reflection": "If you invent a nickname for a household object, how might a visitor come to understand it?"
       },
       "moduleZh": {
-        "intro": "一把红伞，两种说法",
-        "diagramTitle": "窗前换了个词",
+        "intro": "男孩交的是蓝伞，怎么学来的词也能拿回红伞？",
+        "diagramTitle": "同一把伞为什么能有不同的名字",
         "diagramSteps": [
-          "在家",
-          "在学校",
-          "换颜色"
+          "固定指的东西",
+          "比较熟悉的约定",
+          "从共同使用中找词",
+          "检验词的范围",
+          "区分类别和个体"
         ],
         "diagramStepNotes": [
-          "说“伞”，奶奶知道去哪儿找。",
-          "说 umbrella，老师转身去拿伞。",
-          "蓝的、红的、黑的都能这样叫。"
+          "红伞一直在玻璃后面，变的是说法和听话的人。",
+          "家里一说“伞”就能让奶奶想到柜子，学校里这声音未必管用。",
+          "男孩交蓝伞时说了 umbrella，老师随即接过来。",
+          "把听来的词用在红伞上，再问黑伞能否也这样叫。",
+          "共享的词先指向一类东西，加上颜色或指点才找准眼前这一把。"
         ],
         "mapping": [
-          "在家 → 说“伞”，奶奶知道去哪儿找。",
-          "换颜色 → 蓝的、红的、黑的都能这样叫。"
+          "声音和意思的联系 → “伞”喊得更响，老师仍伸手来接书包。",
+          "另一种约定 → 听到 umbrella，老师把手伸向两把伞，问要哪一把。",
+          "超出最初样本 → 爸爸的黑伞也可以叫 umbrella。"
         ],
         "boundary": "不同语言的词义范围可能只部分重合。有些词还模仿声音，给人额外提示。",
         "reflection": "给家里常用的东西起个昵称，新来的客人怎样才知道你指什么？"
@@ -592,41 +632,51 @@
       "overall": "The seat in the front row stays empty. The same concert sounds rather different from out in the corridor.",
       "overallZh": "第一排的座位一直空着。从走廊听这段演出，却是另一回事。",
       "module": {
-        "intro": "Two answers in a hallway",
-        "diagramTitle": "Who hears what?",
+        "intro": "Why didn’t Lily hear either of Sam’s replies?",
+        "diagramTitle": "How a reply first reaches the reader as silence",
         "diagramSteps": [
-          "Lily",
-          "Sam",
-          "A connection"
+          "Choose a starting perspective",
+          "Limit the available information",
+          "Revisit the same moment",
+          "Compare what each knows",
+          "Bring the accounts together"
         ],
         "diagramStepNotes": [
-          "She calls twice and hears nothing back.",
-          "He finds the bow and hears a reply over the headset.",
-          "Seeing Lily’s bare ears, he calls down the hall."
+          "Follow Lily looking for the bow. Readers hear what reaches her position.",
+          "No answer comes from the wings. Both the bow’s location and the response remain hidden.",
+          "Go back thirty seconds and see the hallway through Sam’s eyes and hear his headset.",
+          "Readers now know someone answered on the headset and Lily heard nothing. His mistaken assumption comes into view.",
+          "A shout down the hall and the bow held to the light let the two compare experiences."
         ],
         "mapping": [
-          "Lily → She calls twice and hears nothing back.",
-          "A connection → Seeing Lily’s bare ears, he calls down the hall."
+          "Lily’s earshot → She called twice while the previous piece was nearly over.",
+          "What Sam heard → He pressed the button, gave his location and heard an acknowledgement.",
+          "A change in understanding → Remembering her bare ears, he released the button and called directly to her."
         ],
         "boundary": "The narrator and the character whose perceptions guide us may differ. Other stories tell readers more than any character knows.",
         "reflection": "If you knew where the bow was from the first line, who would you worry about?"
       },
       "moduleZh": {
-        "intro": "走廊里的两次回答",
-        "diagramTitle": "谁听到了什么？",
+        "intro": "小严说回了两遍，为什么林静没听见他的回答？",
+        "diagramTitle": "同一声回答，为什么先读成沉默",
         "diagramSteps": [
-          "林静",
-          "小严",
-          "信息接上"
+          "选定感受的起点",
+          "限制可知信息",
+          "回到同一时刻",
+          "比较两份所知",
+          "让信息重新相遇"
         ],
         "diagramStepNotes": [
-          "喊过两次，没有听到回应。",
-          "琴弓找到了，耳机里也有人回答。",
-          "看见林静没戴耳机，小严改用嗓子喊。"
+          "先跟着林静找琴弓，读者只能听到她所在位置的声音。",
+          "侧台没有传来回答，琴弓的下落和对方做了什么都暂时未知。",
+          "把时间拨回半分钟前，让读者跟着小严看走廊、听耳机。",
+          "读者知道耳机里有人答复，也知道林静没听见，能察觉小严的误会。",
+          "走廊里的呼喊和灯下的琴弓，让两个人终于对上了彼此的经历。"
         ],
         "mapping": [
-          "林静 → 喊过两次，没有听到回应。",
-          "信息接上 → 看见林静没戴耳机，小严改用嗓子喊。"
+          "林静的听觉范围 → 她喊过两次，前一首曲子已经快结束。",
+          "小严的听觉范围 → 按下按钮报了位置，耳机里有人说“收到”。",
+          "误会的转折 → 小严想起她两只耳朵都空着，松开按钮直接喊她。"
         ],
         "boundary": "讲述者和故事中当下提供感受的人可以不同。也有叙述会直接告诉读者更多信息。",
         "reflection": "如果一开头就让你知道琴弓在哪儿，你会替谁着急？"
@@ -722,41 +772,51 @@
       "overall": "Aunt Helen says the same thing twice. Sophie puts away the mop, and Ellie ends up with a wet paper bag.",
       "overallZh": "姨妈两次说了同一句话。表姐收起拖把，小芮的纸袋却湿了。",
       "module": {
-        "intro": "The same words in the hall",
-        "diagramTitle": "Words and tasks",
+        "intro": "The same remark put the mop away and brought the paper bag down. What did each listener understand?",
+        "diagramTitle": "How the same remark about mopping can mean two things",
         "diagramSteps": [
-          "A mop",
-          "A bag",
-          "Glue"
+          "Identify the statement",
+          "Use the preceding question",
+          "Consider the action in progress",
+          "Compare concerns",
+          "Check the intended request"
         ],
         "diagramStepNotes": [
-          "The cousin asks whether more cleaning is needed.",
-          "The aunt wants the paper kept off the wet tiles.",
-          "When the doorbell rings, a question checks what she wants."
+          "Both remarks report that the hall floor has just been mopped.",
+          "In answer to a question about more mopping, the remark suggests the job is done.",
+          "As a paper bag approaches the tiles, the same words could warn of dampness.",
+          "One person worries about damp paper, the other about mud. A freshly mopped floor can be both clean and wet.",
+          "When a later remark might be asking for help, offer the interpretation for confirmation."
         ],
         "mapping": [
-          "A mop → The cousin asks whether more cleaning is needed.",
-          "Glue → When the doorbell rings, a question checks what she wants."
+          "Question as context → The cousin returned the mop to the balcony after asking.",
+          "A missed warning → The listener let go confidently and a wet ring appeared around the bag.",
+          "Clarification → When the aunt mentioned glue on her hands, the child asked if she wanted the door answered."
         ],
         "boundary": "Words and actions can suggest more than one reasonable interpretation. A direct question helps when a wrong guess would matter.",
         "reflection": "If someone mentions the draft by a window, when might you ask before closing it?"
       },
       "moduleZh": {
-        "intro": "门厅里同一句话",
-        "diagramTitle": "听见话，也看身边的事",
+        "intro": "听见同一句话，表姐收了拖把，孩子放下纸袋。两人各听出了什么？",
+        "diagramTitle": "一句“地刚拖过”怎样传出两种意思",
         "diagramSteps": [
-          "拖把",
-          "纸袋",
-          "胶水"
+          "辨认说出的事",
+          "联系前一句话",
+          "换到眼前的动作",
+          "比较双方想到的后果",
+          "用追问核对意图"
         ],
         "diagramStepNotes": [
-          "表姐问还要不要拖。",
-          "姨妈想劝人换个地方搁。",
-          "门铃响了，这回先问清是不是要去开门。"
+          "两次谈到的都是门厅的地面刚刚拖过。",
+          "有人问是否还要拖，听到已经拖过，就能推想这项活做完了。",
+          "看到纸袋正要落地，说话人可能借同一句话提醒地还湿。",
+          "一个担心湿纸，一个担心泥点，干净和潮湿都能从刚拖过想到。",
+          "接下来的话也可能在请人帮忙，先把猜测说出来让对方确认。"
         ],
         "mapping": [
-          "拖把 → 表姐问还要不要拖。",
-          "胶水 → 门铃响了，这回先问清是不是要去开门。"
+          "由问题定含义 → 表姐问完就把拖把送回阳台。",
+          "提醒落空 → 听者放心地松手，袋底却湿了一圈。",
+          "主动澄清 → 姨妈说手上都是胶水，孩子问是不是要去开门。"
         ],
         "boundary": "话语和动作能给人线索，仍可能有多种合理解释。误会代价高时，最好说清楚或问一句。",
         "reflection": "有人说“窗边风好大”，什么情况下你会先问是否要关窗？"
@@ -852,40 +912,50 @@
       "overallZh": "周五切割机只剩九十分钟。陈未能做周六要装的路牌，也能做周一客户要试的接头。",
       "module": {
         "intro": "Ninety free minutes",
-        "diagramTitle": "Without the signs",
+        "diagramTitle": "What does free machine time cost in lost opportunities?",
         "diagramSteps": [
-          "Time",
-          "Choice",
-          "Value lost"
+          "Set the time limit",
+          "List feasible combinations",
+          "Identify the choice made",
+          "Find the best alternative",
+          "Value the missed benefit"
         ],
         "diagramStepNotes": [
-          "Any one job fits in ninety minutes. No pair does.",
-          "The joint would come next, in time for Monday’s test.",
-          "The books are here but the real joint must wait until Wednesday."
+          "Maintenance starts in ninety minutes. With the workshop closed at the weekend, this is the last chance before Monday.",
+          "Each job fits on its own. Every pair exceeds the time available.",
+          "With volunteers ready to install the signs, the designer chooses them first.",
+          "Without the signs the designer would cut the joint. The lamp adds nothing further to the comparison.",
+          "The real joint would allow a Monday trial with sample books. The value of that lost opportunity matters."
         ],
         "mapping": [
-          "Time → Any one job fits in ninety minutes. No pair does.",
-          "Value lost → The books are here but the real joint must wait until Wednesday."
+          "Scarce time → The signs needed 65 minutes, the joint 72 and the lamp 80.",
+          "Benefit chosen → On Saturday the older reader used the new signs to find the restroom unaided.",
+          "Opportunity cost → The client packed the books away. A decision possible on Monday now had to wait two days."
         ],
         "boundary": "The value depends on the person and the timing. A delay that loses none of the benefit would change the comparison.",
         "reflection": "With one evening and several invitations, which declined invitation would you use for comparison?"
       },
       "moduleZh": {
         "intro": "免费的九十分钟",
-        "diagramTitle": "如果不做牌子",
+        "diagramTitle": "免费用机器，放弃的机会值在哪里",
         "diagramSteps": [
-          "先看时间",
-          "再看选择",
-          "看放弃的好处"
+          "划定可用时间",
+          "列出可行组合",
+          "确定实际选择",
+          "找最好的替代",
+          "辨认放弃的好处"
         ],
         "diagramStepNotes": [
-          "九十分钟，一次只能完成三件中的一件。",
-          "不做牌子，设计者会做接头，赶在周一试架。",
-          "样书带来了，接头却得等到周三才能试。"
+          "九十分钟后停机，周末不开，赶在周一前只有这次机会。",
+          "三份图单做都够时间，任何两件相加都超时。",
+          "眼下能赶上志愿者一起安装，设计者选择先做指路牌。",
+          "假如不做牌子，设计者会选接头，所以不用再把灯的价值加上。",
+          "有了真接头，周一就能拿样书试架。失去这次测试的价值才要计入比较。"
         ],
         "mapping": [
-          "先看时间 → 九十分钟，一次只能完成三件中的一件。",
-          "看放弃的好处 → 样书带来了，接头却得等到周三才能试。"
+          "资源稀缺 → 指路牌六十五分钟，接头七十二分钟，床头灯八十分钟。",
+          "选择的收益 → 周六老读者摸着新牌自己找到了洗手间。",
+          "机会成本 → 客户收回样书，原本能在周一敲定的接头要再等两天。"
         ],
         "boundary": "机会成本因人和时机而异。如果推迟测试没损失任何好处，这部分价值也会不同。",
         "reflection": "一晚只能去一个地方。你推掉的几项安排中，哪一项值得拿来比较？"
@@ -959,21 +1029,26 @@
         "Marginal analysis compares what changes with one extra step. For the first €100 order, subtract €55 for supplies, €20 for labor and €20 in forgone net brownie earnings. That's €5 ahead. The second order displaces nothing but adds €30 for rush delivery, leaving the restaurant €5 behind."
       ],
       "module": {
-        "intro": "Ten more lunches",
-        "diagramTitle": "Two offers of €100",
+        "intro": "Another ten lunches. Why does the first calculation no longer fit?",
+        "diagramTitle": "How the same €100 can mean €5 more or €5 less",
         "diagramSteps": [
-          "Before noon",
-          "After noon",
-          "Compare"
+          "Reset the comparison",
+          "Count the common changes",
+          "What would the first replace?",
+          "What does the second add?",
+          "Exclude unchanged costs"
         ],
         "diagramStepNotes": [
-          "Lunches leave €25 against €20 for brownies in the same oven slot.",
-          "The oven would be empty. Delivery adds €30.",
-          "The second batch costs €105 against €100 in revenue."
+          "For each new order, ask what would happen now if the restaurant declined it.",
+          "From €100 subtract €55 for food and boxes and €20 for extra labour. That leaves €25 so far.",
+          "Brownies in that slot would net €20. Choosing lunches adds only €5.",
+          "The oven would be idle, but express delivery adds €30. Take that from €25 and the change is minus €5.",
+          "The same rent is due either way, so it leaves the comparison unchanged."
         ],
         "mapping": [
-          "Before noon → Lunches leave €25 against €20 for brownies in the same oven slot.",
-          "Compare → The second batch costs €105 against €100 in revenue."
+          "Limited capacity → Only one more tray fits before noon.",
+          "Changed baseline → The brownie order was already declined when the second caller rang. Its €20 cannot be deducted twice.",
+          "Changing the terms → The worker suggested tomorrow, when a produce delivery was due anyway."
         ],
         "boundary": "Today’s rent is unchanged. Any extra space costs caused by a new order would count.",
         "reflection": "If the second caller could wait for normal delivery and nothing else changed, how would the comparison turn out?"
@@ -1018,21 +1093,26 @@
         "边际分析只比较再做这一步会改变什么。第一单收入一百欧，减去食材和餐盒五十五、人工二十、放弃的布朗尼净收益二十，比不接多五欧。第二单多了三十欧快送费，不挤掉别的单，接了反而少五欧。"
       ],
       "moduleZh": {
-        "intro": "再来十份",
-        "diagramTitle": "两次一百欧的差别",
+        "intro": "又来十份午饭，为什么不能照着第一单算？",
+        "diagramTitle": "同样一百欧，为什么多五欧会变成少五欧",
         "diagramSteps": [
-          "午前",
-          "午后",
-          "比较"
+          "重新划定比较对象",
+          "先算共同变化",
+          "查第一单挤掉什么",
+          "查第二单新增什么",
+          "排除不变的项目"
         ],
         "diagramStepNotes": [
-          "烤箱只能二选一，午饭净留二十五，布朗尼净留二十。",
-          "烤箱空着，补货却得额外付三十。",
-          "第二单共花一百零五，比收入多五欧。"
+          "每接一单，都要同此刻不接单会发生的事相比。",
+          "收入一百欧，食材和餐盒五十五欧，额外人工二十欧，先剩二十五欧。",
+          "同一时段还能烤净留二十欧的布朗尼，改做午饭只多留五欧。",
+          "烤箱本会空着，却要额外花三十欧快送，二十五减三十是负五。",
+          "接不接第二单都要付相同房租，它不会改变这次比较。"
         ],
         "mapping": [
-          "午前 → 烤箱只能二选一，午饭净留二十五，布朗尼净留二十。",
-          "比较 → 第二单共花一百零五，比收入多五欧。"
+          "时段有限 → 中午前烤箱只够再烤一盘东西。",
+          "基准改变 → 第二通电话打来，隔壁那单已经回绝，不能再扣一回二十欧。",
+          "改变条件 → 店员改问能否明天取，明早送菜车本来就来。"
         ],
         "boundary": "今天的房租不会因接单改变。若新订单会带来额外场地费，也该计入。",
         "reflection": "假如第二单可以等到正常送货，其他条件不变，结果会怎样？"
@@ -1121,42 +1201,52 @@
       "overallZh": "唐静把舞蹈课搬到院子，学费减半。月底却收到一张像是六堂课学费的收据。",
       "module": {
         "intro": "The yard is free. What about upstairs?",
-        "diagramTitle": "Two sets of accounts",
+        "diagramTitle": "Where did the cost of the rent-free yard go?",
         "diagramSteps": [
-          "Classes",
-          "Upstairs",
-          "Fridays"
+          "Start with the transaction",
+          "Identify an affected outsider",
+          "Trace the effect",
+          "Ask who pays",
+          "Observe a change of venue"
         ],
         "diagramStepNotes": [
-          "Free space allows lower fees and full classes.",
-          "Headphones remove the music but leave the stamping. Three booth rentals cost €36.",
-          "Indoor classes cost rent and the interpreter can work at home."
+          "The teacher saves rent, students pay lower fees and classes fill quickly.",
+          "An interpreter upstairs needs to hear calls clearly and takes no part in the lessons.",
+          "Headphones remove the music while vibrations from stamping can still disturb calls.",
+          "The resident rents a quiet booth at personal expense. That cost is missing from the dance class accounts.",
+          "Friday moves indoors, rent and fees change and the interpreter can work at home."
         ],
         "mapping": [
-          "Classes → Free space allows lower fees and full classes.",
-          "Fridays → Indoor classes cost rent and the interpreter can work at home."
+          "Benefits to both parties → Fees fell from €12 to €6 and the teacher added a Friday class.",
+          "Third-party expense → The shared office charged €12 on three occasions, a total of €36.",
+          "Effects of adjustment → At €9 two students asked about switching days. Upstairs the calls were completed at home."
         ],
-        "boundary": "The receipts don't measure all harms. The price change may affect enrollment and other days still bring footfalls.",
+        "boundary": "The receipt doesn’t measure all harms. Two people want to change classes after the price rises. Footsteps continue on other days.",
         "reflection": "When a shop stays open later, who besides the owner and customers might pay a cost?"
       },
       "moduleZh": {
         "intro": "院子免租，楼上的人呢？",
-        "diagramTitle": "两份账",
+        "diagramTitle": "院子免租，哪笔成本落到了课外",
         "diagramSteps": [
-          "开课",
-          "楼上",
-          "周五"
+          "先看交易双方",
+          "找到受影响的旁人",
+          "辨认影响途径",
+          "查找谁在承担",
+          "换地点再观察"
         ],
         "diagramStepNotes": [
-          "院子免租，收费降低，报名的人多了。",
-          "音乐停了，脚步声还在。住户三次租工位，付了三十六欧。",
-          "课搬进室内，老师付房租，住户能在家接电话。"
+          "老师少付房租，学员少交学费，课程很快报满。",
+          "楼上的口译员没参加课程，工作却需要听清电话。",
+          "耳机隔开了音乐，跺脚传来的震动仍会干扰通话。",
+          "住户自费租隔音间，这部分成本没进舞蹈课双方的账。",
+          "周五课改到室内，老师重新付租，学员付费改变，住户能在家工作。"
         ],
         "mapping": [
-          "开课 → 院子免租，收费降低，报名的人多了。",
-          "周五 → 课搬进室内，老师付房租，住户能在家接电话。"
+          "受益的双方 → 学费从十二欧降到六欧，老师又加开周五班。",
+          "第三方的支出 → 收据来自共享办公室，三次各十二欧，合计三十六欧。",
+          "调整的影响 → 周五涨到九欧，有两人想换班，楼上的电话在家接完了。"
         ],
-        "boundary": "收据不能衡量所有人的损失。涨价会影响报名，其他日期仍有脚步声。",
+        "boundary": "这一张收据不能衡量所有人的损失。涨价后有两人想换班，其他日子仍有脚步声。",
         "reflection": "一家店延长营业，除店主和顾客以外，还有谁可能付出代价？"
       },
       "references": [
@@ -1249,40 +1339,50 @@
       "overallZh": "校门口来了五个穿黄背心的家长，路还是封不了。两个说“差一个再叫我”的人，究竟该等谁先答应？",
       "module": {
         "intro": "Six names and six ticks",
-        "diagramTitle": "Twenty minutes outside school",
+        "diagramTitle": "Why two offers to be sixth can still leave a gap",
         "diagramSteps": [
-          "Shared benefit",
-          "Hesitation",
-          "Commitment"
+          "Find the threshold and shared benefit",
+          "Distinguish motives for waiting",
+          "Trace the interaction",
+          "Show firm commitments early",
+          "See which concern eases"
         ],
         "diagramStepNotes": [
-          "Even families off duty can use the closed street.",
-          "Two people would each be the sixth. The fifth confirms too late.",
-          "Seeing five firm names helps the sixth arrange a shift swap in time."
+          "Six volunteers are needed for a closure. Families who do not volunteer can use the street too.",
+          "One person would rather save time. Another fears swapping shifts for a turnout that falls short.",
+          "If both wait until only one spot remains, others see too few commitments.",
+          "Separate names from firm confirmations and set a deadline that allows a shift swap.",
+          "Five firm names reassure the parent worried about a wasted swap. The incentive to leave work to others may remain."
         ],
         "mapping": [
-          "Shared benefit → Even families off duty can use the closed street.",
-          "Commitment → Seeing five firm names helps the sixth arrange a shift swap in time."
+          "Below threshold → Five adults were present and the barriers stayed against the wall.",
+          "Conditional cooperation → At 7:30 the fifth tick went up. The mother called to say she’d swapped shifts.",
+          "Shared benefit → The father who hadn’t volunteered walked through the closed stretch with his daughter."
         ],
         "boundary": "A board cannot create available volunteers or remove every incentive to let others do the work.",
         "reflection": "When organizing a building cleanup, how could you distinguish a shortage of time from hesitation to be first?"
       },
       "moduleZh": {
         "intro": "六个名字，六个钩",
-        "diagramTitle": "校门口的二十分钟",
+        "diagramTitle": "为什么两个人都愿当第六名，还会缺人",
         "diagramSteps": [
-          "共同好处",
-          "迟疑",
-          "确认"
+          "看共同收益和门槛",
+          "辨认两种等待",
+          "看等待怎样相互影响",
+          "让承诺及时可见",
+          "观察哪种顾虑缓解了"
         ],
         "diagramStepNotes": [
-          "没值班的家庭也可以走无车路段。",
-          "两个人都只肯当第六名，第五名确定时已太迟。",
-          "知道已有五人答应，最后一人赶在前一天换好班。"
+          "六人到岗才能封路，没站岗的家庭也可以通行。",
+          "有人想省下自己的时间，也有人怕提前换班仍凑不够人。",
+          "两个人都等到只差一人，其他人就看不到足够的承诺。",
+          "区分报名和确定出席，把截止时间定在还来得及换班的时候。",
+          "已有五人确定，担心白换班的人就能决定。等别人出力的动机仍可能存在。"
         ],
         "mapping": [
-          "共同好处 → 没值班的家庭也可以走无车路段。",
-          "确认 → 知道已有五人答应，最后一人赶在前一天换好班。"
+          "门槛未达 → 五个大人到了，路障却仍靠在墙边。",
+          "有条件的合作 → 七点半，第五个钩出现，妈妈来电说已换好班。",
+          "共享收益 → 没站岗的爸爸也牵着女儿走过了封闭路段。"
         ],
         "boundary": "公开确认无法增加有空的人数，也不会消除所有等别人出力的动机。",
         "reflection": "组织一次楼道大扫除，怎样分辨没人有空和大家都在等别人先报名？"
@@ -1377,41 +1477,51 @@
       "overall": "It is still well before five, but the festival programmes are stuck outside the square. Nora has a permit, and the manager has a reason to keep the barrier down.",
       "overallZh": "还不到下午五点，节目单却被拦在广场外。林素手里有证，管广场的人也有不抬栏杆的理由。",
       "module": {
-        "intro": "Two questions on one pass",
-        "diagramTitle": "Who can change what?",
+        "intro": "If the pass is good for forty more minutes, must the east gate let the van through?",
+        "diagramTitle": "Who sets the deadline, picks the gate and settles a dispute?",
         "diagramSteps": [
-          "Council",
-          "Square management",
-          "Independent review"
+          "Identify the rule maker",
+          "Locate discretion in practice",
+          "Separate the decisions",
+          "Check the limits independently",
+          "Preserve the division of roles"
         ],
         "diagramStepNotes": [
-          "Sets the cutoff at five.",
-          "Chooses a safe entrance based on crowding.",
-          "Hears both sides and reverses the early ban under the rules."
+          "In this town the council sets delivery hours and authorises changes of entrance when queues form.",
+          "The square’s managers assess the crowd to decide which entrance can take a vehicle.",
+          "Closing the east gate for now differs from ending all deliveries early.",
+          "The independent appeals desk hears both sides and reverses the order that exceeds the manager’s authority.",
+          "Once the early ban is lifted, the managers still choose the gate."
         ],
         "mapping": [
-          "Council → Sets the cutoff at five.",
-          "Independent review → Hears both sides and reverses the early ban under the rules."
+          "Basis in the rule → The pass said five. At the east gate the phone showed 4:20.",
+          "Scope of review → The reviewer cancelled the early cutoff without granting entry through the east gate.",
+          "Discretion in practice → The manager contacted the west gate and a lane opened once the crowd passed."
         ],
         "boundary": "This is a simplified fictional example. Real institutions differ in how they distribute powers and handle emergencies.",
         "reflection": "In this town, who should consider a permanent change to the cutoff for every festival?"
       },
       "moduleZh": {
-        "intro": "同一张通行证上的两件事",
-        "diagramTitle": "谁能改变什么？",
+        "intro": "通行证还能用四十分钟，就一定能从东门进吗？",
+        "diagramTitle": "谁定截止时间，谁选入口，谁裁决争议",
         "diagramSteps": [
-          "市议会",
-          "广场管理处",
-          "独立复核处"
+          "找制定规则的机构",
+          "看执行者的裁量",
+          "把争议拆开",
+          "独立审查权限",
+          "保留原来的分工"
         ],
         "diagramStepNotes": [
-          "规定送货到五点。",
-          "按现场情况选择能安全进车的门。",
-          "听取双方意见，依权限划分撤销提前停送的决定。"
+          "在这个小镇，市议会规定送货时限，也写明排队时可以改入口。",
+          "广场管理处根据现场人流判断哪个入口适合进车。",
+          "东门此刻不能进，与全场提前停送是两项不同的决定。",
+          "复核处听取双方意见，对照授权撤销超出权限的禁令。",
+          "提前停送的禁令撤了，现场仍由管理处选择入口。"
         ],
         "mapping": [
-          "市议会 → 规定送货到五点。",
-          "独立复核处 → 听取双方意见，依权限划分撤销提前停送的决定。"
+          "规则的依据 → 通行证印着五点，在东口出示时才四点二十。",
+          "复核的范围 → 值班员撤销提前停送，却没有答应货车从东门进。",
+          "执行仍有选择 → 老顾联系西门，等人群过去后才隔出车道。"
         ],
         "boundary": "这是简化的虚构情境。实际制度中的分权、复核和应急权限因地而异。",
         "reflection": "假如想把所有音乐节的送货时限永久提前，按故事里的分工该找谁？"
@@ -1501,41 +1611,51 @@
       "overall": "Every Wednesday, June pushes Mrs. Ward two extra streets to get to the car. The street is clean, and everyone has moved their car. The town still has her five-minute question to answer.",
       "overallZh": "每逢周三，小梅得推周姨多走两条街去坐车。街扫得干净，车也都挪了。镇上为什么还得回答她那句“能不能停五分钟”？",
       "module": {
-        "intro": "The street is already clean",
-        "diagramTitle": "A sign and five minutes",
+        "intro": "The street is already clean. Why does the neighbor still question the town’s right to make him move his car?",
+        "diagramTitle": "Does compliance mean people accept the authority?",
         "diagramSteps": [
-          "Compliance",
-          "Challenge",
-          "Trial"
+          "Observe compliance",
+          "Identify results",
+          "Compare burdens",
+          "Examine reasons and procedures",
+          "Keep two questions open"
         ],
         "diagramStepNotes": [
-          "The neighbor moves his car while questioning the rule.",
-          "Nora explains the pickup problem. The town explains traffic at the corner.",
-          "The notice gives reasons, an application route and an appeal. The early hour remains unpopular."
+          "Ask why the neighbour moved his car to distinguish fear of a penalty from acceptance of authority.",
+          "A clean street shows part of the job was done. Who still bears the inconvenience?",
+          "The same parking restriction can weigh more heavily on someone in a wheelchair with a fixed appointment.",
+          "Can officials explain the timing? Can residents object, apply for exceptions and request review?",
+          "Ask both whether people recognise the authority and what could justify its exercise."
         ],
         "mapping": [
-          "Compliance → The neighbor moves his car while questioning the rule.",
-          "Trial → The notice gives reasons, an application route and an appeal. The early hour remains unpopular."
+          "Motive for compliance → The neighbour moved his car for fear of towing.",
+          "Reasons put to the test → Nora proposed a later sweep outside her home. An official used the map to explain traffic at the corner.",
+          "A lingering objection → The neighbour said he knew the corner but still thought six was too early."
         ],
         "boundary": "An explanation and one exception cannot establish legitimacy by themselves. Authority, rights and the distribution of burdens still matter.",
         "reflection": "Could you disagree with a particular decision and still accept the decision maker’s right to make it?"
       },
       "moduleZh": {
-        "intro": "街扫完了，为什么还不能停？",
-        "diagramTitle": "一块牌子和五分钟",
+        "intro": "街已经扫干净了，邻居为什么还在问镇上凭什么让他挪车？",
+        "diagramTitle": "人们照做了，权力就得到认可了吗",
         "diagramSteps": [
-          "服从",
-          "质询",
-          "试行"
+          "观察服从",
+          "辨别成效",
+          "听取不同负担",
+          "检查理由和程序",
+          "保留两层追问"
         ],
         "diagramStepNotes": [
-          "邻居挪了车，也对规定有意见。",
-          "周姨说明照护接送的困难，负责人说明转角的车流。",
-          "通知写明理由、申请和复核办法，仍有人嫌太早。"
+          "先看邻居是否挪车，再听他为何照做，分清害怕处罚与认可权力。",
+          "街道已经扫干净，可以说明部分工作做成了，还有谁承担不便？",
+          "相同的停车限制，对必须定时出门、坐轮椅的人影响可能更大。",
+          "看负责人能否说明时段安排，居民能否提出异议、申请和复核。",
+          "人们是否承认这项权力，与它有哪些正当理由，都还值得单独判断。"
         ],
         "mapping": [
-          "服从 → 邻居挪了车，也对规定有意见。",
-          "试行 → 通知写明理由、申请和复核办法，仍有人嫌太早。"
+          "服从的动机 → 邻居说挪车是怕车被拖走。",
+          "对理由的检验 → 周姨提出晚扫家门口，负责人用路线图说明转角车流。",
+          "仍有异议 → 邻居说他知道那个弯，仍觉得六点太早。"
         ],
         "boundary": "说明理由与允许一次例外，不能独自证明规则正当。还要看权力来源、权利和负担的分配。",
         "reflection": "有人不同意某项决定的内容，还可能承认作决定的人有权这样做吗？"
@@ -1644,40 +1764,50 @@
       "overallZh": "梅若答应大家按同一张表选人。听出熟人的声音后，她发现自己多了一条只对他有利的标准。",
       "module": {
         "intro": "Why did a four-point gap feel smaller as soon as she wrote something down?",
-        "diagramTitle": "When did the sixth criterion appear?",
+        "diagramTitle": "Why did a four-point gap prompt a sixth criterion?",
         "diagramSteps": [
-          "The promise",
-          "The uncomfortable gap",
-          "Reverse the scores"
+          "Identify the commitment",
+          "Locate the conflict",
+          "Notice a comforting explanation",
+          "Reverse the scores in thought",
+          "Change the process and reflect"
         ],
         "diagramStepNotes": [
-          "Use the same five criteria even if you recognize a singer.",
-          "Only after her student fell four points short did she add familiarity with her cues. She even hoped the other singer would slip up.",
-          "Would she still want an extra criterion if her student had the higher score?"
+          "The conductor values fairness and promised the same five criteria even for a familiar voice.",
+          "Her pupil scored lower, yet she wants him to get the only second audition.",
+          "Adding the advantage of knowing her cues makes the preferred choice feel easier to defend.",
+          "Would she still want the extra criterion if her pupil had the higher score?",
+          "Remove the extra criterion, arrange the same passage with another judge and reconsider the fairness of adding a slot."
         ],
         "mapping": [
-          "The promise → Use the same five criteria even if you recognize a singer.",
-          "Reverse the scores → Would she still want an extra criterion if her student had the higher score?"
+          "Conflict between promise and action → The bold line promised the same five criteria for everyone. The score sheet gained another.",
+          "Seeking support → She hoped the other singer would miss just one note to vindicate her choice.",
+          "A change in conduct → She gave up twenty minutes of practice and handed the scoring to another conductor."
         ],
         "boundary": "Knowing a conductor’s cues might well save time. Here we can hear her thoughts. A single explanation rarely tells us someone else’s motives.",
         "reflection": "Was making room for the second audition itself a favour? Would she have given up twenty minutes for a stranger?"
       },
       "moduleZh": {
         "intro": "那四分的差距，为什么写下一句话就顺眼多了？",
-        "diagramTitle": "第六项是什么时候冒出来的",
+        "diagramTitle": "面对四分的差距，指挥为什么想添第六项",
         "diagramSteps": [
-          "事先的承诺",
-          "心里的疙瘩",
-          "换个位置想"
+          "找出在意的承诺",
+          "看冲突怎么出现",
+          "留意减轻不适的解释",
+          "反过来检验理由",
+          "改变做法再判断"
         ],
         "diagramStepNotes": [
-          "认出谁都按同样五项来选。",
-          "学生落后四分，她才补上“熟悉我的手势”，还盼着另一位唱错。",
-          "假如学生拿了高分，她还会想加这一项吗？"
+          "指挥想公正选人，答应认出演唱者也按同样五项评分。",
+          "熟悉的学生分数较低，她却已经想把唯一的复试机会给他。",
+          "补上熟悉手势的好处，偏爱的选择似乎更说得过去。",
+          "假设学生分数领先，再问自己是否仍会坚持添这一项。",
+          "撤掉临时标准，安排同段复试和另一个评委，同时检视多给的机会是否公平。"
         ],
         "mapping": [
-          "事先的承诺 → 认出谁都按同样五项来选。",
-          "换个位置想 → 假如学生拿了高分，她还会想加这一项吗？"
+          "想法与行动冲突 → 招募邮件承诺人人都按相同的五项评分，评分表上却多了一项。",
+          "寻找支持 → 指挥盼着二十三号哪怕唱错一个音，好证明自己没选错。",
+          "调整行为 → 她腾出自己的二十分钟，复试打分的笔交给隔壁团的指挥。"
         ],
         "boundary": "熟悉指挥手势也许真能节省时间。这里能听见她的心里话，平常很难只凭一句解释判断别人的动机。",
         "reflection": "临时多给学生一次复试，算不算偏心？如果十七号是一位陌生人，你觉得她会腾出那二十分钟吗？"
@@ -1748,21 +1878,26 @@
         "Operant conditioning concerns how the consequences of an action affect how often it happens later. Putting the gear away and plugging in batteries on time earned access to the studio light. More on-time shifts are consistent with positive reinforcement."
       ],
       "module": {
-        "intro": "Remembering the batteries",
-        "diagramTitle": "A moon and a closing sheet",
+        "intro": "The reminder stayed the same. Why were the batteries plugged in on time more often?",
+        "diagramTitle": "Did ten minutes with the blue light change the closing routine?",
         "diagramSteps": [
-          "Before",
-          "New arrangement",
-          "After"
+          "Choose an observable action",
+          "Establish a baseline",
+          "Specify the consequence",
+          "Compare later frequency",
+          "Interpret reinforcement cautiously"
         ],
         "diagramStepNotes": [
-          "The batteries were plugged in on time on three of eight shifts.",
-          "Finishing everything by 9:50 earns ten minutes with the light.",
-          "Seven of the next eight shifts show batteries in on time."
+          "On each shift check whether every used battery is plugged in by 9:50.",
+          "Use eight evening shifts before the new arrangement for comparison.",
+          "Plugging in the batteries and putting everything away on time earns ten minutes with the blue light.",
+          "Across another eight shifts, on-time charging rose from three occasions to seven.",
+          "If adding the lighting session made the behaviour more frequent, it functioned as positive reinforcement."
         ],
         "mapping": [
-          "Before → The batteries were plugged in on time on three of eight shifts.",
-          "After → Seven of the next eight shifts show batteries in on time."
+          "An existing reminder → The writer of the reminder had once left two used batteries at the bottom of the cart.",
+          "A contingent outcome → A jammed stand delayed the last battery by two minutes. The light stayed off.",
+          "A change in the routine → Later, as the camera came off the cart, a hand reached for the first battery."
         ],
         "boundary": "A reward counts as reinforcement if it increases the behavior. These numbers alone cannot rule out practice or a lighter workload.",
         "reflection": "How could you tell whether praise changed what somebody did the next time?"
@@ -1803,21 +1938,26 @@
         "操作性条件作用关注一个行为之后的结果怎样改变这个行为往后出现的频率。按时收好器材、插上电池，随后得到试灯机会。后来按时插电池的次数多了，符合正强化可能起作用的情形。"
       ],
       "moduleZh": {
-        "intro": "为什么这回记得了？",
-        "diagramTitle": "月亮和收工单",
+        "intro": "提醒纸没换，按时插好电池的次数怎么多了？",
+        "diagramTitle": "蓝灯的十分钟有没有改变收工习惯",
         "diagramSteps": [
-          "以前",
-          "新约定",
-          "以后"
+          "选一个能记录的行为",
+          "先看原来的频率",
+          "明确行为之后的结果",
+          "比较后来的频率",
+          "谨慎解释强化"
         ],
         "diagramStepNotes": [
-          "八班有三次按时插好用过的电池。",
-          "九点五十前收好器材、插上电池，就能用十分钟蓝灯。",
-          "接下来八班有七次按时插好。"
+          "每班看用过的电池是否都在九点五十前插好。",
+          "用规则改变前八个晚班的记录作比较。",
+          "按时插好电池并收齐器材，就能多得到十分钟试蓝灯的机会。",
+          "接下来同样八个晚班，按时插好电池从三回增加到七回。",
+          "如果新增的试灯机会使该行为以后更常出现，就起了正强化作用。"
         ],
         "mapping": [
-          "以前 → 八班有三次按时插好用过的电池。",
-          "以后 → 接下来八班有七次按时插好。"
+          "提醒原本就有 → 写提醒纸的人自己也曾把两块用过的电池留在车底。",
+          "后果有条件 → 那晚背景架卡住了，电池晚插了两分钟，蓝灯没亮。",
+          "行为改变的细节 → 后来卸下相机，手就摸到了第一块电池。"
         ],
         "boundary": "奖励是否起到强化作用要看后来行为的变化。两组数字不能排除熟练程度、当晚工作量等其他因素。",
         "reflection": "一个人得了夸奖，怎样才知道夸奖有没有改变他下回的做法？"
@@ -1878,20 +2018,25 @@
       ],
       "module": {
         "intro": "Who is slow?",
-        "diagramTitle": "Change the person or the books",
+        "diagramTitle": "Can the same long queue tell us who is slow?",
         "diagramSteps": [
-          "First impression",
-          "Other books",
-          "Other clerk"
+          "Identify the first attribution",
+          "Change the task for one person",
+          "Give the old task to another person",
+          "Examine work allocation",
+          "Narrow the judgement"
         ],
         "diagramStepNotes": [
-          "The line keeps forming at Nina's counter.",
-          "Nina flies through six newer copies.",
-          "Max has to enter a worn code by hand."
+          "A queue at the same counter day after day makes it tempting to blame the clerk’s speed.",
+          "Check whether the same clerk stays slow with newer editions before generalising across situations.",
+          "Ask a fast clerk to process worn codes and see whether the difficulty recurs.",
+          "The sign funnels old editions and missing barcodes to one desk. Typing numbers and waiting for labels take time.",
+          "Separate scanning conditions from experience with refunds and target help where there is evidence of a need."
         ],
         "mapping": [
-          "First impression → The line keeps forming at Nina's counter.",
-          "Other clerk → Max has to enter a worn code by hand."
+          "A leap from observation to trait → The queue reached the engineering shelves and the supervisor wrote “slow” beside Nina’s name.",
+          "Contrasting evidence → Nina scanned six newer books in moments. Max had to type an old book’s number digit by digit.",
+          "Changing the situation → The new sign sent students to either free counter. Badly worn codes still needed manual entry at both."
         ],
         "boundary": "Switching counters reveals a difference in tasks. It can't establish identical skills. Refund experience needs its own evidence.",
         "reflection": "What assignments would you compare before deciding a colleague was slow at organizing records?"
@@ -1933,20 +2078,25 @@
       ],
       "moduleZh": {
         "intro": "慢的是谁？",
-        "diagramTitle": "换个人，换批书",
+        "diagramTitle": "排队总在同一边，能说明谁手慢吗",
         "diagramSteps": [
-          "第一眼",
-          "换书",
-          "换人"
+          "辨认最初归因",
+          "让同一个人换任务",
+          "让另一人接原任务",
+          "找出任务分配的影响",
+          "修正判断的范围"
         ],
         "diagramStepNotes": [
-          "长队总在同一个人面前。",
-          "佳宁接手新版书，很快就扫完六本。",
-          "磨损的条码让阿莫也得手动输入。"
+          "看到同一柜台反复排长队，容易把速度归到那位店员身上。",
+          "看她处理新版教材时是否仍然慢，检查个人判断能否跨场景成立。",
+          "请快手处理磨损条码，观察同样的困难会不会重现。",
+          "指示牌把旧版和无条码的书集中到一处，手敲号码、等标签都要时间。",
+          "把扫码处境和旧版退款经验分开，只针对有依据的难处安排帮助。"
         ],
         "mapping": [
-          "第一眼 → 长队总在同一个人面前。",
-          "换人 → 磨损的条码让阿莫也得手动输入。"
+          "从现象跳到特点 → 看到队伍一直排到工程学书架，主管在佳宁名字旁写了“慢”。",
+          "对照证据 → 佳宁很快扫完六本新版书，阿莫却得对着旧书逐位敲号。",
+          "改变处境 → 新牌子让学生哪边空去哪边，磨损严重的书两边都要手输。"
         ],
         "boundary": "换岗提供了任务差异的线索，无法证明个人技能完全一样。退款经验要另外看。",
         "reflection": "同事每次整理资料都慢些，判断她的能力前你想看看哪两份工作？"

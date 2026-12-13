@@ -48,41 +48,51 @@
         "Material properties depend on internal structure as well as composition. The heavier dry pad has more plastic and less empty space in the same volume. How the struts around the pores are arranged affects deformation under load."
       ],
       "moduleZh": {
-        "intro": "同一种塑料做的垫子，为什么小马站相不同？",
-        "diagramTitle": "给两只前蹄找块垫子",
+        "intro": "同一种塑料做的两块垫子，为什么只有一块让小马低了头？",
+        "diagramTitle": "同样大小的泡棉，内部差在哪儿",
         "diagramSteps": [
-          "起点相同",
-          "放上同一铁块",
-          "再请小马试"
+          "固定材料和体积",
+          "比较密度",
+          "观察孔隙",
+          "联系受力结构",
+          "测量变形"
         ],
         "diagramStepNotes": [
-          "长宽相同，厚度都是20毫米。两块干重各为12克和24克。",
-          "位置与等候时间相同。轻的剩12毫米，重的剩17毫米。",
-          "这次较重的一块受压较少，马蹄也没陷进去多少。"
+          "选配方、外形尺寸相同的干试样。",
+          "同体积下质量越大，平均密度越高。",
+          "同种塑料占的体积多，留给气孔的空间就少。",
+          "孔周的塑料筋承担载荷，分布和弯曲方式影响压缩量。",
+          "用相同载荷压在相同位置，等同样久再量厚度变化。"
         ],
         "mapping": [
-          "起点相同 → 长宽相同，厚度都是20毫米。两块干重各为12克和24克。",
-          "再请小马试 → 这次较重的一块受压较少，马蹄也没陷进去多少。"
+          "密度线索 → 两块都厚20毫米，同样大小，分别重12克和24克。",
+          "压缩量 → 放上同一铁块后，轻的压下8毫米，重的只压下3毫米。",
+          "实物检验 → 换上重垫，马鼻尖离名牌还有一指宽。"
         ],
         "boundary": "这次只比较了给定压力下的表现。孔的形状、加载方向等也有影响，抗冲击要另测。",
         "reflection": "用同一种塑料做护垫，比较运输颠簸时的缓冲效果还缺什么测试？"
       },
       "module": {
-        "intro": "Why does the same horse stand differently on pads made of the same plastic?",
-        "diagramTitle": "A pad for two front hooves",
+        "intro": "How can pads made of the same plastic leave the little horse bowing on just one of them?",
+        "diagramTitle": "What differs inside two equal-sized foam pads?",
         "diagramSteps": [
-          "Start alike",
-          "Use one block",
-          "Try the horse"
+          "Match samples",
+          "Compare density",
+          "Inspect the pores",
+          "Follow the load",
+          "Measure deformation"
         ],
         "diagramStepNotes": [
-          "Both pads are 20 mm thick and have the same dimensions. Their dry masses are 12 g and 24 g.",
-          "Same position and waiting time. The light pad measures 12 mm under load, the heavy one 17 mm.",
-          "The heavier pad compresses less in this test. The hooves sink very little."
+          "Start with dry pieces of the same dimensions and plastic formulation.",
+          "For a given volume, greater mass means higher bulk density.",
+          "More of the same plastic in that volume leaves less room for air.",
+          "The struts around pores support the load. Their arrangement and bending affect compression.",
+          "Apply the same load in the same position for equal time and compare thickness changes."
         ],
         "mapping": [
-          "Start alike → Both pads are 20 mm thick and have the same dimensions. Their dry masses are 12 g and 24 g.",
-          "Try the horse → The heavier pad compresses less in this test. The hooves sink very little."
+          "Density clue → Two equal-sized pads, both 20 mm thick, weigh 12 g and 24 g.",
+          "Compression → The same iron block compresses the lighter pad by 8 mm and the heavier one by 3 mm.",
+          "Practical check → On the heavier pad, the horse’s nose clears the name card by a finger’s width."
         ],
         "boundary": "This compares a particular load. Cell geometry and loading direction can also matter. Impact cushioning needs a different test.",
         "reflection": "What else would you test before choosing padding for a bumpy trip?"
@@ -173,40 +183,50 @@
       ],
       "moduleZh": {
         "intro": "换个方向折，食谱会自己摊开吗？",
-        "diagramTitle": "同一张纸的两个方向",
+        "diagramTitle": "纸纹方向怎样影响书脊折叠",
         "diagramSteps": [
-          "剪成方片",
-          "比较折痕",
-          "改变封面方向"
+          "辨认方向",
+          "保留参照",
+          "改变折线",
+          "比较回弹",
+          "调整排版"
         ],
         "diagramStepNotes": [
-          "同一张纸裁两片，标清原来的长边。",
-          "同一本书压同样久，沿纸纹的折痕更平整。",
-          "纸样转过九十度。同样的书页能摊开，每张纸却少排一个封面。"
+          "造纸时许多纤维沿一个方向排列，形成纸纹。",
+          "从同一张纸取相同试片，标清原来的方向。",
+          "分别顺纹和横纹折叠，保持压重和时间相同。",
+          "卸去压重，看折痕是否平整、纸面是否弹起。",
+          "让书脊沿表现更好的方向，再核算每张纸能排几份。"
         ],
         "mapping": [
-          "剪成方片 → 同一张纸裁两片，标清原来的长边。",
-          "改变封面方向 → 纸样转过九十度。同样的书页能摊开，每张纸却少排一个封面。"
+          "方向标记 → 这包纸的黑箭头沿着长边。",
+          "相同压重 → 拿开同一本旧字典，顺长边的折痕平，另一道发毛回弹。",
+          "设计取舍 → 封面转九十度后书能摊开，一张纸却从排三个变成两个。"
         ],
         "boundary": "纸纹也可能沿短边。纸张厚度、湿度和表面处理都会影响折叠结果。",
         "reflection": "换一批没标箭头的封面纸，怎样先试后裁？"
       },
       "module": {
         "intro": "Can the direction of a fold help a cookbook stay open?",
-        "diagramTitle": "Two directions on one sheet",
+        "diagramTitle": "How paper grain affects a spine fold",
         "diagramSteps": [
-          "Cut two squares",
-          "Compare creases",
-          "Turn the cover"
+          "Identify grain",
+          "Keep a reference",
+          "Vary the crease",
+          "Compare springback",
+          "Adjust the layout"
         ],
         "diagramStepNotes": [
-          "Mark which way the original long edge ran.",
-          "Equal time under the same book. The fold along the grain lies flatter.",
-          "A quarter turn lets the same pages stay open but costs one cover per sheet."
+          "Many fibers align in a preferred direction as paper is made.",
+          "Cut equal samples from one sheet and mark their original orientation.",
+          "Fold along and across the grain under equal weight for equal time.",
+          "Remove the weight and inspect crease quality and how far the paper lifts.",
+          "Align the spine with the better fold and check how many covers still fit."
         ],
         "mapping": [
-          "Cut two squares → Mark which way the original long edge ran.",
-          "Turn the cover → A quarter turn lets the same pages stay open but costs one cover per sheet."
+          "Direction mark → The black arrow on this pack follows the long edge.",
+          "Equal weight and time → After the same dictionary is lifted, the long-edge crease lies flat. The other frays and springs back.",
+          "Design trade-off → A quarter turn keeps the book open but cuts the yield from three covers to two."
         ],
         "boundary": "Grain can also run along the short edge. Thickness, moisture and surface finish matter.",
         "reflection": "How would you test new cover stock with no grain arrow before cutting?"
@@ -272,20 +292,25 @@
       ],
       "moduleZh": {
         "intro": "展览撤下，木架子还有下一站吗？",
-        "diagramTitle": "让旧架子换一批画",
+        "diagramTitle": "让展架接得上下一个展览",
         "diagramSteps": [
-          "问下一家",
-          "挪动横档",
-          "安排借还"
+          "寻找下次用途",
+          "识别变化",
+          "保留可拆结构",
+          "检验复用",
+          "安排回程"
         ],
         "diagramStepNotes": [
-          "墙面大小合适，画板却小一号。",
-          "可拆的连接和备用孔位让架子能够调整。",
-          "试挂、拆装、运送、检查，再约好回程。"
+          "把现有物品的尺寸和下一处的需求对起来。",
+          "分清能沿用的部分和必须调整的连接。",
+          "用可拆接头和多组孔位适应不同画板。",
+          "先试装，再拆解运输、清理、检查并重新组装。",
+          "为撤展后的零件和运输提前找好去处。"
         ],
         "mapping": [
-          "问下一家 → 墙面大小合适，画板却小一号。",
-          "安排借还 → 试挂、拆装、运送、检查，再约好回程。"
+          "适配需求 → 分馆的墙正合适，星空画板却小一号。",
+          "可调结构 → 松开螺栓，把横档移近就能挂牢小画板。",
+          "再次使用 → 送书车约了往返，星空画下面露出老划痕的鲸鱼尾巴。"
         ],
         "boundary": "能复用还有赖于实际需求和维护。要判断总体节省多少，还需比较运输、清理和制作新架子的投入。",
         "reflection": "下一家分馆愿意借，但没地方存放拆下的零件，应该提前商量什么？"
@@ -325,20 +350,25 @@
       ],
       "module": {
         "intro": "Where could a display go after the show?",
-        "diagramTitle": "Old frame, new pictures",
+        "diagramTitle": "Giving a display frame another exhibition",
         "diagramSteps": [
-          "Ask the next branch",
-          "Shift the crossbars",
-          "Arrange the loan"
+          "Find the next use",
+          "Identify changes",
+          "Allow disassembly",
+          "Test reuse",
+          "Plan the return"
         ],
         "diagramStepNotes": [
-          "The wall fits, but the boards are smaller.",
-          "Removable joints and spare holes allow adjustment.",
-          "Try a board, pack, transport, inspect and plan the return."
+          "Compare an existing item with what another venue needs.",
+          "Separate reusable parts from connections that need adjustment.",
+          "Removable joints and extra holes accommodate different boards.",
+          "Try the fit before packing. Clean, inspect and reassemble on arrival.",
+          "Arrange a destination for the parts and a ride after the show."
         ],
         "mapping": [
-          "Ask the next branch → The wall fits, but the boards are smaller.",
-          "Arrange the loan → Try a board, pack, transport, inspect and plan the return."
+          "Fit requirement → The branch wall fits the frame but its night-sky panels are smaller.",
+          "Adjustability → Moving the bolted rails closer holds a smaller board securely.",
+          "Second life → The book van is booked both ways. The old whale-tail scratch peeks out under a sky full of stars."
         ],
         "boundary": "Reuse still needs demand and upkeep. Net savings require comparing transport and cleaning with making a new frame.",
         "reflection": "What would you arrange if the next branch had no space for loose parts?"
@@ -425,40 +455,50 @@
       ],
       "moduleZh": {
         "intro": "蓝纱没变，袖口怎么能过去了？",
-        "diagramTitle": "书包来拉两条蓝布",
+        "diagramTitle": "线圈怎样给袖口让出长度",
         "diagramSteps": [
-          "先对齐",
-          "挂同一书包",
-          "把布举到灯下"
+          "固定纱线",
+          "按用途取样",
+          "统一拉力",
+          "看线圈变形",
+          "卸载复查"
         ],
         "diagramStepNotes": [
-          "按袖口使用方向取同宽试片，各标出10厘米。",
-          "等同样久，第一条标记间11厘米，第二条13厘米。",
-          "第二条的线圈受力张开，取下书包又往回收。"
+          "同卷纱织出不同结构，便于比较织法。",
+          "沿袖口撑开的方向裁同宽布条，标出相同初始长度。",
+          "轮流挂上同一重物，等相同时间再量。",
+          "弯曲的线圈张开，许多小变化合成布条的伸长。",
+          "移去重物看回缩，再试袖口能否通过手掌并贴住手腕。"
         ],
         "mapping": [
-          "先对齐 → 按袖口使用方向取同宽试片，各标出10厘米。",
-          "把布举到灯下 → 第二条的线圈受力张开，取下书包又往回收。"
+          "控制载荷 → 妈妈连书包里的厚字典都不让拿出来。",
+          "结构差异 → 同样10厘米的标距，一条拉到11厘米，另一条到13厘米。",
+          "实际功能 → 换了袖口，大拇指能穿过，布又贴回手腕。"
         ],
         "boundary": "这里只比较这两种织法在给定方向和载荷下的表现。反复穿洗后的回弹要另看。",
         "reflection": "同一块布横着和竖着做袖口，怎样比较哪边更合适？"
       },
       "module": {
         "intro": "Same yarn. Why does the new cuff fit?",
-        "diagramTitle": "One bag, two blue strips",
+        "diagramTitle": "How loops give a cuff room to stretch",
         "diagramSteps": [
-          "Match the strips",
-          "Hang the same bag",
-          "Look at the loops"
+          "Hold yarn constant",
+          "Sample for use",
+          "Match the pull",
+          "Watch the loops",
+          "Check recovery"
         ],
         "diagramStepNotes": [
-          "Equal width, tested in the direction of use. Marks start 10 cm apart.",
-          "After equal time, the marks are 11 cm apart on one and 13 cm on the other.",
-          "The second strip’s loops open under load and draw in as the bag lifts."
+          "Different knits made from one roll help isolate the effect of structure.",
+          "Cut equally wide strips along the direction the cuff opens and mark equal starting lengths.",
+          "Hang the same weight for the same time from each strip.",
+          "Curved loops open under tension. Small changes across many loops extend the strip.",
+          "Lift the weight and watch the fabric draw back. Try it over the hand and around the wrist."
         ],
         "mapping": [
-          "Match the strips → Equal width, tested in the direction of use. Marks start 10 cm apart.",
-          "Look at the loops → The second strip’s loops open under load and draw in as the bag lifts."
+          "Controlled load → Mom keeps even the heavy dictionary in the schoolbag.",
+          "Structural difference → The same 10 cm gauge length reaches 11 cm in one strip and 13 cm in the other.",
+          "Working fit → Both thumbs get through and the new cuffs settle around the wrists."
         ],
         "boundary": "This comparison covers two knits under this load in this direction. Repeated wear and washing need separate checks.",
         "reflection": "How would you compare two orientations of the same fabric for a cuff?"
@@ -524,20 +564,25 @@
       ],
       "moduleZh": {
         "intro": "剪口对上的叶子，缝好后还连着吗？",
-        "diagramTitle": "让绿叶绕过裙子侧面",
+        "diagramTitle": "布纹和图案各对哪条线",
         "diagramSteps": [
-          "核对朝向",
-          "折起缝份",
-          "平移再比较"
+          "找准方向线",
+          "核查平行",
+          "找到可见接缝",
+          "平移对花",
+          "裁前复核"
         ],
         "diagramStepNotes": [
-          "箭头两端到原布边的垂直距离相同。",
-          "沿缝线把纸样靠在一起，看穿起来会露出的叶柄。",
-          "挪动后片，箭头不歪，叶柄在缝线上相遇。"
+          "用原布边作基准，读取纸样的布纹箭头。",
+          "比较箭头两端到布边的垂直距离。",
+          "缝边折到里侧，穿起来相接的是两条缝线。",
+          "沿布边滑动纸样来改变图案位置，保持布纹方向。",
+          "重新描图并沿缝线折合，同时复查箭头。"
         ],
         "mapping": [
-          "核对朝向 → 箭头两端到原布边的垂直距离相同。",
-          "平移再比较 → 挪动后片，箭头不歪，叶柄在缝线上相遇。"
+          "方向偏差 → 箭头两头距布边分别为10厘米和7厘米。",
+          "裁边误导 → 裁剪边上的叶柄相连，折起缝边却一高一低。",
+          "两项兼顾 → 后片直直下移，毕业照里同一片叶子从身前绕到了身后。"
         ],
         "boundary": "这是该裙版的要求。其他设计可能有意斜裁，或允许图案错开。",
         "reflection": "格子衬衣缝上口袋之前，你会在哪条线上看格子能否接上？"
@@ -577,20 +622,25 @@
       ],
       "module": {
         "intro": "Will leaves aligned at cut edges still meet after sewing?",
-        "diagramTitle": "Carry the leaf around the skirt",
+        "diagramTitle": "Which lines guide grain and print matching?",
         "diagramSteps": [
-          "Check the arrow",
-          "Fold the allowances",
-          "Slide and compare"
+          "Find the reference",
+          "Check alignment",
+          "Locate the visible join",
+          "Slide the pattern",
+          "Check before cutting"
         ],
         "diagramStepNotes": [
-          "Both ends have the same perpendicular distance to the original woven edge.",
-          "Bring the seam lines together to check what will show.",
-          "Keep the arrow straight and match the stems at the stitches."
+          "Read the pattern’s grain arrow against the original woven edge.",
+          "Compare perpendicular distances from each end of the arrow to that edge.",
+          "Seam allowances turn inside. The stitching lines determine where the visible pieces meet.",
+          "Move parallel to the edge to match the print while keeping grain direction.",
+          "Trace the design again, fold on the seam lines and recheck the arrow."
         ],
         "mapping": [
-          "Check the arrow → Both ends have the same perpendicular distance to the original woven edge.",
-          "Slide and compare → Keep the arrow straight and match the stems at the stitches."
+          "Off grain → The arrow ends are 10 cm and 7 cm from the edge.",
+          "Misleading edges → The stems meet at the cut edges but sit at different heights after folding.",
+          "Both constraints → Sliding the back piece straight down lets one leaf wrap around the skirt in the graduation photo."
         ],
         "boundary": "These are the requirements for this pattern. Other designs may call for bias cuts or unmatched prints.",
         "reflection": "Where would you check the plaid before attaching a pocket to a shirt?"
@@ -660,20 +710,25 @@
       ],
       "moduleZh": {
         "intro": "一箱正好十二条，能直接贴卡吗？",
-        "diagramTitle": "从幕布到洗标",
+        "diagramTitle": "从一条围裙查回原来的幕布",
         "diagramSteps": [
-          "收到旧幕布",
-          "分卷与裁剪",
-          "对到每一件"
+          "标明来源",
+          "记录拆分",
+          "跟踪加工",
+          "逐件核对",
+          "限定声明"
         ],
         "diagramStepNotes": [
-          "收条和分卷单用M7指向同一块布。",
-          "H2那卷送去裁了十二条围裙。",
-          "缝制清单写着17到28。30号先留待核对。"
+          "收料时用批号把实物和捐赠凭据接起来。",
+          "分卷时保留新卷号与原批号的联系。",
+          "裁剪单确认用途和数量，缝制清单列出成品号。",
+          "读取实物编号，沿记录回查用的是哪卷布。",
+          "只给证据接得上的成品标明来源。"
         ],
         "mapping": [
-          "收到旧幕布 → 收条和分卷单用M7指向同一块布。",
-          "对到每一件 → 缝制清单写着17到28。30号先留待核对。"
+          "批次关系 → 剧院收条写M7，分卷单把围裙用布记为H2。",
+          "数量的盲点 → 左箱正好十二条，却混进了30号，28号在右箱。",
+          "证据范围 → 核对齐17到28号才贴卡，30号还缺领料单。"
         ],
         "boundary": "单据支持记录中的用料关系。没有足够证据时，不能额外承诺环保或认证属性。",
         "reflection": "两箱同样颜色的围巾混在一起，怎样判断每条用的哪一批纱？"
@@ -719,20 +774,25 @@
       ],
       "module": {
         "intro": "Does a box of exactly twelve justify the label?",
-        "diagramTitle": "From curtain to care label",
+        "diagramTitle": "Tracing one apron back to a theater curtain",
         "diagramSteps": [
-          "Receive the curtain",
-          "Cut the fabric",
-          "Check each garment"
+          "Identify the source",
+          "Record the split",
+          "Follow processing",
+          "Check individual pieces",
+          "Limit the claim"
         ],
         "diagramStepNotes": [
-          "M7 links receipt and split record.",
-          "Roll H2 supplies twelve aprons.",
-          "The sewing list covers numbers 17 through 28. Number 30 remains unverified."
+          "A batch code links incoming cloth to its donation receipt.",
+          "Connect each new roll number with its parent batch.",
+          "The cutting record gives use and quantity. The sewing list gives finished item numbers.",
+          "Read the number on each apron and trace it back to a roll.",
+          "Label only the pieces whose records connect all the way back."
         ],
         "mapping": [
-          "Receive the curtain → M7 links receipt and split record.",
-          "Check each garment → The sewing list covers numbers 17 through 28. Number 30 remains unverified."
+          "Batch link → The theater receipt says M7. The split record identifies H2 as the apron roll.",
+          "Counting trap → The left box holds twelve but includes 30. Number 28 is in the right box.",
+          "Evidence limit → Numbers 17 through 28 earn the label. The cloth record for number 30 is still missing."
         ],
         "boundary": "The records support a stated material history. Environmental claims or certification need their own evidence.",
         "reflection": "Two boxes of identical scarves get mixed. What would let you identify the yarn batch for each one?"
@@ -800,23 +860,28 @@
       ],
       "moduleZh": {
         "intro": "卡片背面的数字怎样改变门槛？",
-        "diagramTitle": "同样的灰卡",
+        "diagramTitle": "从处理费倒推铜的边界品位",
         "diagramSteps": [
-          "够本",
-          "八成",
-          "一半"
+          "选定单位",
+          "求回本量",
+          "倒推原含量",
+          "换算品位",
+          "比较实际品位"
         ],
         "diagramStepNotes": [
-          "处理费50枚，每公斤换10枚，要拿回5公斤。",
-          "每吨含铜6.25公斤，品位0.625%就够。姐姐的0.8%超过了它。",
-          "门槛升到1%。弟弟的石头每吨只含8公斤，少了2公斤。"
+          "只算再处理一吨已到厂石料的新增成本和收入。",
+          "处理费除以每公斤铜的收入，得到需要回收的铜量。",
+          "回本量除以回收率，得到原石至少要含的铜量。",
+          "把最低含铜量除以同单位的石料质量，写成百分数。",
+          "高于门槛有结余，低于门槛则收入不足。"
         ],
         "mapping": [
-          "够本 → 处理费50枚，每公斤换10枚，要拿回5公斤。",
-          "一半 → 门槛升到1%。弟弟的石头每吨只含8公斤，少了2公斤。"
+          "回本点 → 50枚处理费，每公斤换10枚，至少拿回5公斤。",
+          "八成回收 → 每吨含铜6.25公斤就够，门槛0.625%，姐姐的卡净赚14枚。",
+          "五成回收 → 原石得含10公斤才够，0.8%的卡只能拿回4公斤。"
         ],
         "boundary": "货已运到，厂里还有空位。这一次只算新增收支，不能拿来估算整个矿的盈亏。",
-        "reflection": "如果每公斤只能换5枚代币，姐姐的卡还能赚吗？"
+        "reflection": "每公斤只能换5枚代币时，处理费仍是50枚，回本要取出几公斤铜？姐姐那张卡还够吗？"
       },
       "referencesZh": [
         {
@@ -852,23 +917,28 @@
       ],
       "module": {
         "intro": "How does the back of a card change the cut-off?",
-        "diagramTitle": "Two gray cards",
+        "diagramTitle": "Working back to the copper cut-off grade",
         "diagramSteps": [
-          "Break even",
-          "Eighty percent",
-          "Half"
+          "Choose a unit",
+          "Find break-even output",
+          "Work back to content",
+          "Convert to grade",
+          "Compare grades"
         ],
         "diagramStepNotes": [
-          "A fee of 50 tokens and 10 tokens per kilo means recovering 5 kg.",
-          "6.25 kg per metric ton is a grade of 0.625%. His sister’s 0.8% clears it.",
-          "Now it takes 1%. His rock contains only 8 kg per metric ton, 2 kg short."
+          "Count the extra cost and revenue from processing one metric ton already at the plant.",
+          "Divide the fee by revenue per kilogram of recovered copper.",
+          "Divide the required output by the recovery fraction to find the minimum copper in the rock.",
+          "Divide minimum copper mass by rock mass in the same units and express as a percentage.",
+          "Above the threshold revenue exceeds cost. Below it the fee is not covered."
         ],
         "mapping": [
-          "Break even → A fee of 50 tokens and 10 tokens per kilo means recovering 5 kg.",
-          "Half → Now it takes 1%. His rock contains only 8 kg per metric ton, 2 kg short."
+          "Break-even output → A 50-token fee at 10 tokens per kilogram requires 5 kg recovered.",
+          "80% recovery → 6.25 kg in the rock suffices. The cut-off is 0.625% and the sister earns 14 tokens net.",
+          "50% recovery → 10 kg is needed in the rock. The 0.8% card yields just 4 kg."
         ],
         "boundary": "The rock is already there and the plant has space. The calculation covers the extra costs and returns of this decision only.",
-        "reflection": "If a kilo earned just 5 tokens, would his sister still make a profit?"
+        "reflection": "If each kilogram earns only 5 tokens and processing still costs 50, how much copper must come out? Would the sister’s card cover the fee?"
       },
       "references": [
         {
@@ -922,21 +992,26 @@
         "开采活动让交易以外的人承担了一笔没有得到补偿的费用，就产生了负外部性。菜园收到了清理单，这笔钱没出现在黏土的买卖中。"
       ],
       "moduleZh": {
-        "intro": "哪张单能告诉老师，菜园花了多少钱？",
-        "diagramTitle": "从陶艺教室到菜园",
+        "intro": "陶艺课的报价和菜园的清理单，为什么要摆在一起看？",
+        "diagramTitle": "谁承担了黏土报价之外的费用",
         "diagramSteps": [
-          "看报价",
-          "查来路",
-          "找付款人"
+          "划出交易范围",
+          "追踪影响",
+          "识别成本",
+          "查清补偿",
+          "比较决策依据"
         ],
         "diagramStepNotes": [
-          "报价列出买黏土要付的钱。",
-          "核查确认了堵住出水口的泥沙从哪里来。",
-          "菜园支付了四十元，没得到补偿。"
+          "先找出谁供货、谁买货、报价包含哪些支出。",
+          "用现场证据核实开采活动怎样影响交易之外的人。",
+          "核对受影响的一方为此多付了什么。",
+          "看这笔费用由谁最终承担，有没有得到补偿。",
+          "把确认的外部损失和买卖双方看到的成本分开列出。"
         ],
         "mapping": [
-          "看报价 → 报价列出买黏土要付的钱。",
-          "找付款人 → 菜园支付了四十元，没得到补偿。"
+          "买卖双方 → 陶艺教室谈好报价，采土场送来样品。",
+          "因果依据 → 核查人员沿相通的排水沟确认了堵住桶口的泥沙来源。",
+          "外部负担 → 菜园自付四十元，报价里没有这笔清理费，也没人补给菜园。"
         ],
         "boundary": "要确认成因和负担归属。这回清理费不等于下一批黏土的额外费用。",
         "reflection": "如果采土场全额付清这笔费用，哪部分负担换了人？"
@@ -975,21 +1050,26 @@
         "A negative externality arises when extraction imposes a cost on someone outside the transaction without compensation. The garden’s cleanup bill was missing from the deal over the clay."
       ],
       "module": {
-        "intro": "Which piece of paper shows what the garden paid?",
-        "diagramTitle": "From pottery class to garden",
+        "intro": "Why compare a pottery class’s clay quote with a garden’s cleanup bill?",
+        "diagramTitle": "Who pays a cost outside the clay price?",
         "diagramSteps": [
-          "Read the quote",
-          "Trace the silt",
-          "Find the payer"
+          "Identify the transaction",
+          "Trace the effect",
+          "Identify the cost",
+          "Check compensation",
+          "Compare the accounts"
         ],
         "diagramStepNotes": [
-          "It shows what the class would pay for clay.",
-          "Investigators established where the material clogging the tap came from.",
-          "The garden spent forty yuan and received no reimbursement."
+          "List the buyer, seller and what the price covers.",
+          "Use site evidence to establish how extraction affects someone outside the sale.",
+          "Check what extra expense that party incurred.",
+          "Find who ultimately paid and whether anyone reimbursed them.",
+          "Show documented external losses alongside the costs the trading parties see."
         ],
         "mapping": [
-          "Read the quote → It shows what the class would pay for clay.",
-          "Find the payer → The garden spent forty yuan and received no reimbursement."
+          "Trading parties → The pottery class gets a quote and samples from the clay pit.",
+          "Causal evidence → Investigators trace the sediment blocking the outlet through connected drains to the pit.",
+          "External burden → The garden pays forty yuan. The quote omits the cleanup and nobody reimburses the garden."
         ],
         "boundary": "Establish cause and who bears the burden. This bill cannot tell us the extra cost of the next batch.",
         "reflection": "If the pit repaid the full bill, which burden would change hands?"
@@ -1056,20 +1136,25 @@
       ],
       "moduleZh": {
         "intro": "印出一条红线，谁会出现在看台旁？",
-        "diagramTitle": "地图上的三处标记",
+        "diagramTitle": "一条游览路线怎样改变落石风险",
         "diagramSteps": [
-          "灰色",
-          "红线",
-          "空白"
+          "识别危险",
+          "标出不确定处",
+          "叠加路线",
+          "估计暴露",
+          "评估后果"
         ],
         "diagramStepNotes": [
-          "调查提示有落石的可能，边界还有疑问。",
-          "导览册可能改变走进这片地方的人数和停留时间。",
-          "这片地方还没调查，不能据此比较哪边风险小。"
+          "查阅勘查资料，了解哪里可能发生落石。",
+          "分清边界未定和根本没查过的区域。",
+          "对照路线和可能受影响的范围，找出需要复核的路段。",
+          "考虑导览会带来多少人，哪些地方有人停留。",
+          "结合发生可能性和人员暴露，由专业人员评估再决定开放安排。"
         ],
         "mapping": [
-          "灰色 → 调查提示有落石的可能，边界还有疑问。",
-          "空白 → 这片地方还没调查，不能据此比较哪边风险小。"
+          "边界疑问 → 去老看台的红线擦着灰区拿不准的那一截。",
+          "停留变化 → 爸爸想带外孙在旧照的位置再拍一次，别人也可能停下。",
+          "资料缺口 → 另一边留白是因为没查，导览册先撤了这段路。"
         ],
         "boundary": "一张示意图无法确定落石概率或证明路线安全。具体场地需要专业评估。",
         "reflection": "若展览改成看台上的集体合影，评估时多了哪些信息要问？"
@@ -1112,20 +1197,25 @@
       ],
       "module": {
         "intro": "Who might stand by the lookout once the line appears in print?",
-        "diagramTitle": "Three parts of the map",
+        "diagramTitle": "How a visitor route can change rockfall risk",
         "diagramSteps": [
-          "Gray",
-          "Red",
-          "White"
+          "Identify the hazard",
+          "Mark uncertainty",
+          "Overlay the route",
+          "Estimate exposure",
+          "Assess consequences"
         ],
         "diagramStepNotes": [
-          "A survey indicates possible rockfall. Part of the boundary remains uncertain.",
-          "The guide could affect how many people visit and how long they stay.",
-          "No survey yet. There is too little information to compare the routes."
+          "Consult survey findings about where rockfall could occur.",
+          "Distinguish uncertain boundaries from areas still awaiting survey.",
+          "Compare the path with potentially affected ground to flag sections for review.",
+          "Consider how many visitors the guide may draw and where they might linger.",
+          "Specialists weigh likelihood, exposure and potential harm before access decisions."
         ],
         "mapping": [
-          "Gray → A survey indicates possible rockfall. Part of the boundary remains uncertain.",
-          "White → No survey yet. There is too little information to compare the routes."
+          "Boundary uncertainty → The red path skirts an uncertain stretch of the gray area near the lookout.",
+          "Changing exposure → Dad wants to recreate a photo with his grandson. Other families might stop too.",
+          "Missing evidence → The blank area is unsurveyed, so the route is left out of the guide for now."
         ],
         "boundary": "A sketch cannot establish rockfall probability or certify a route. The site needs professional assessment.",
         "reflection": "If a group photo were planned there, what else would an assessor want to know?"
@@ -1190,20 +1280,25 @@
       ],
       "moduleZh": {
         "intro": "坐下来以后还能看见谁？",
-        "diagramTitle": "图书馆门口的两把椅子",
+        "diagramTitle": "把人的动作和视线放进平面图",
         "diagramSteps": [
-          "相遇",
-          "落座",
-          "再试"
+          "确定活动",
+          "量动态空间",
+          "换到使用高度",
+          "移开遮挡",
+          "重试并行活动"
         ],
         "diagramStepNotes": [
-          "童车和书车同时到，桌子占了两车错开的地方。",
-          "眼睛低了，介绍牌挡住了来人。",
-          "挪开障碍，坐着的人看得见，书车也能经过。"
+          "入口要同时容得下等人、通行和送书。",
+          "考虑两辆车相遇、错开时实际占用的宽度。",
+          "从坐姿和孩子的眼睛高度查看来人的方向。",
+          "分别调整挡住通道的物件和挡住视线的物件。",
+          "让人坐着等，同时观察推车能否从旁边通过。"
         ],
         "mapping": [
-          "相遇 → 童车和书车同时到，桌子占了两车错开的地方。",
-          "再试 → 挪开障碍，坐着的人看得见，书车也能经过。"
+          "会车受阻 → 双人婴儿车遇上书车，还得请大爷起身挪桌。",
+          "视线受阻 → 大爷听得出笑声，坐下却只看得见介绍牌上的书封。",
+          "现场复查 → 男孩坐着朝车站挥手，送书的人也不用再请人站起来。"
         ],
         "boundary": "这几位使用者只试了部分情况。真实设计还要听不同人群的意见，核对适用的通行和使用要求。",
         "reflection": "如果加一台还书机，谁来试、怎样试才能知道投书口是否好用？"
@@ -1244,20 +1339,25 @@
       ],
       "module": {
         "intro": "Who can you see from a chair?",
-        "diagramTitle": "Two seats outside the library",
+        "diagramTitle": "Putting movement and sightlines on the plan",
         "diagramSteps": [
-          "Meet",
-          "Sit",
-          "Try again"
+          "Name the activities",
+          "Allow for movement",
+          "Change eye level",
+          "Remove obstructions",
+          "Retest shared use"
         ],
         "diagramStepNotes": [
-          "The table takes up space the stroller and book cart need to pass each other.",
-          "At a lower eye level, a sign blocks the view of arrivals.",
-          "With the obstructions moved, people can see from a seat and the cart can pass."
+          "The entrance serves people waiting, passing through and delivering books.",
+          "Consider the width two carts actually need to pass each other.",
+          "Check views toward arriving visitors from a seat and from a child’s height.",
+          "Move objects blocking travel and those blocking sightlines as separate problems.",
+          "Watch whether a cart can pass while someone stays seated."
         ],
         "mapping": [
-          "Meet → The table takes up space the stroller and book cart need to pass each other.",
-          "Try again → With the obstructions moved, people can see from a seat and the cart can pass."
+          "Passing space → A double stroller meets the book cart. The seated man has to get up so the table can move.",
+          "Blocked view → He recognizes a laugh but sees only a book cover on the sign from his seat.",
+          "Follow-up → A seated boy waves toward the bus stop and the delivery worker can pass without asking anyone to stand."
         ],
         "boundary": "These visitors tested a few situations. A real design needs input from more users and checks against applicable access requirements.",
         "reflection": "Who could test the slot on a new book return, and what would you ask them to try?"
@@ -1324,20 +1424,25 @@
       ],
       "moduleZh": {
         "intro": "洗衣店开在哪一头，谁的日子会变？",
-        "diagramTitle": "被罩出门一趟",
+        "diagramTitle": "把日常服务放进居住街区",
         "diagramSteps": [
-          "原先",
-          "选铺",
-          "开张"
+          "追踪出行",
+          "核实需求",
+          "匹配铺面",
+          "协调相邻用途",
+          "重看实际路线"
         ],
         "diagramStepNotes": [
-          "洗大件要坐公交车，回来再买菜。",
-          "街边可进货，院里能进人，店主还要考虑排水、振动和晚上的声音。",
-          "沿着同一段小路，洗衣、取件和买菜都办好了。"
+          "从住户常走的路线找出需要另跑一趟的事。",
+          "对照多户的频率和时间，看什么服务值得引入。",
+          "同时检查步行入口、设备运输和基础设施。",
+          "安排减振和营业时间，减少对住宅的干扰。",
+          "开店后看哪些事真能顺路办完。"
         ],
         "mapping": [
-          "原先 → 洗大件要坐公交车，回来再买菜。",
-          "开张 → 沿着同一段小路，洗衣、取件和买菜都办好了。"
+          "需求差别 → 快递下班能顺路拿，大被罩却得每月两次坐车进城洗。",
+          "选址权衡 → 临街铺面能从街边送货，院里也有门，排水和减振另要花钱。",
+          "行程合并 → 等被罩洗好时，妈妈已取完快递、买好青菜。"
         ],
         "boundary": "要看不同住户的需要、价格、营业时间和店铺能否经营下去。一个家庭的经历不能代表整个街区的交通变化。",
         "reflection": "若洗衣店在大家下班前关门，谁还需要另跑一趟？"
@@ -1374,20 +1479,25 @@
       ],
       "module": {
         "intro": "Who cares which end of the courtyard gets the laundry?",
-        "diagramTitle": "A trip with a duvet cover",
+        "diagramTitle": "Fitting everyday services into a residential block",
         "diagramSteps": [
-          "Before",
-          "Choose a shop",
-          "Opening day"
+          "Trace trips",
+          "Check demand",
+          "Match the premises",
+          "Coordinate neighbors",
+          "Revisit actual trips"
         ],
         "diagramStepNotes": [
-          "A bus ride for bulky washing, then a stop for vegetables.",
-          "Street deliveries and courtyard access help. Drains, vibration and evening noise also matter.",
-          "One path serves laundry, parcels and groceries."
+          "Follow residents’ usual routes to see what requires an extra journey.",
+          "Compare how often and when different households need the service.",
+          "Consider pedestrian access, equipment deliveries and utilities together.",
+          "Plan vibration control and opening hours around the homes nearby.",
+          "See which errands people can now combine."
         ],
         "mapping": [
-          "Before → A bus ride for bulky washing, then a stop for vegetables.",
-          "Opening day → One path serves laundry, parcels and groceries."
+          "Different needs → Parcel pickup fits the trip home. Washing a bulky duvet cover takes two bus trips into town each month.",
+          "Location trade-off → The street shop has delivery access and a courtyard door. Drainage and vibration control cost extra.",
+          "Combined errands → Mom collects a parcel and buys greens while the cover washes."
         ],
         "boundary": "Different households have different needs. Prices, opening hours and a viable business all matter. One family cannot tell us how traffic changed across the neighborhood.",
         "reflection": "If the laundry closed before work let out, who might need another trip?"
@@ -1445,20 +1555,25 @@
       ],
       "moduleZh": {
         "intro": "老印刷厂能留下多少熟悉的东西？",
-        "diagramTitle": "桌子和面盆",
+        "diagramTitle": "旧厂房怎样适应新课堂",
         "diagramSteps": [
-          "留用",
-          "另配",
-          "试走"
+          "盘点现有条件",
+          "逐项匹配用途",
+          "模拟使用",
+          "核实改动范围",
+          "按新用途复核"
         ],
         "diagramStepNotes": [
-          "高窗带来光线，修好的旧桌能用来剪纸。",
-          "烘焙课有新的操作台，还需要水槽和储藏空间。",
-          "取面粉和洗面盆的人相碰，调整隔墙和水槽位置后各有路走。"
+          "记录采光、空间和可修复的物件。",
+          "对照不同课程需要的桌面、用水和储物条件。",
+          "按图走一遍上课时的路线，找出互相阻碍的动作。",
+          "由专业人员检查哪些构件能动，再调整布局。",
+          "检查改造结果，重新试走原来相撞的两条路。"
         ],
         "mapping": [
-          "留用 → 高窗带来光线，修好的旧桌能用来剪纸。",
-          "试走 → 取面粉和洗面盆的人相碰，调整隔墙和水槽位置后各有路走。"
+          "可保留的部分 → 高窗照亮房间，修过的旧长桌留给剪纸课。",
+          "新的要求 → 带墨印的桌子留在前面，揉面另用后面的新台子。",
+          "动线冲突 → 端盆撞上取面粉的人，挪过水槽才让两条路分开。"
         ],
         "boundary": "哪些构件可用、哪里能改，需要专业核查。一次走得通不能证明改造总会更省钱或环境影响更低。",
         "reflection": "若要把空教室改成排练厅，哪些条件可以沿用，哪些要重新检查？"
@@ -1498,20 +1613,25 @@
       ],
       "module": {
         "intro": "How much of the old print shop can stay?",
-        "diagramTitle": "Tables and mixing bowls",
+        "diagramTitle": "Adapting a print shop for classes",
         "diagramSteps": [
-          "Keep",
-          "Add",
-          "Rehearse"
+          "Inventory the building",
+          "Match each use",
+          "Rehearse the work",
+          "Check alterations",
+          "Review the new use"
         ],
         "diagramStepNotes": [
-          "High windows bring in light. Repaired tables serve the paper-cutting class.",
-          "Baking needs new worktops, a sink and storage.",
-          "The paths to flour and sink cross. Moving a partition and relocating the sink separate them."
+          "Note daylight, space and items that could be repaired.",
+          "Compare work surfaces, water and storage needs for different classes.",
+          "Walk through a lesson on the marked plan to find conflicting movements.",
+          "Ask specialists what can move before adjusting the layout.",
+          "Check the finished changes and repeat the routes that previously crossed."
         ],
         "mapping": [
-          "Keep → High windows bring in light. Repaired tables serve the paper-cutting class.",
-          "Rehearse → The paths to flour and sink cross. Moving a partition and relocating the sink separate them."
+          "Existing assets → High windows light the room. Restored tables serve the paper-cutting class.",
+          "New requirements → The ink-stained table stays in front. Dough gets a new worktop in back.",
+          "Crossing paths → A bowl carrier meets someone fetching flour. Moving the sink separates their routes."
         ],
         "boundary": "A professional team must check what can stay or move. A successful rehearsal cannot establish total cost or environmental savings.",
         "reflection": "If an empty classroom became a rehearsal room, what could stay and what would need checking?"
@@ -1576,21 +1696,26 @@
         "荷载路径是力借着部件之间的接触或连接传下去的路线。黄点下方的梁原先碰不到粗柱，托片接上后，粗柱也能帮忙承重。"
       ],
       "moduleZh": {
-        "intro": "弟弟的手指经过了哪些地方？",
-        "diagramTitle": "三枚硬币的一条传力路线",
+        "intro": "同一根粗柱子，为什么加了托片才帮得上忙？",
+        "diagramTitle": "从桥面到桌面的荷载路径",
         "diagramSteps": [
-          "桥面到梁",
-          "梁到托片",
-          "托片到粗柱"
+          "找到受力点",
+          "追到梁上",
+          "查找断点",
+          "接通支承",
+          "反复对照"
         ],
         "diagramStepNotes": [
-          "三枚硬币压在黄点上，下面有根梁。",
-          "原先隔着缝，薄纸能穿过去。托片填上这段空隙。",
-          "一部分力能经过粗柱传到桥座和桌面。"
+          "以硬币压住的桥面位置为起点。",
+          "桥面把压力传给下方相连的梁。",
+          "柱顶若仍有间隙，这里就接不到梁传下的压力。",
+          "托片填上空隙，一部分力能沿柱子传到桥座和桌面。",
+          "固定载荷和位置，比较放回和抽掉托片时的表现。"
         ],
         "mapping": [
-          "桥面到梁 → 三枚硬币压在黄点上，下面有根梁。",
-          "托片到粗柱 → 一部分力能经过粗柱传到桥座和桌面。"
+          "受力现象 → 黄点放到第三枚硬币，桥角就往下低。",
+          "缺少接触 → 薄纸从粗柱顶穿过，弟弟在另一头抽了出来。",
+          "路径变化 → 加托片硬币停稳，抽掉又滚下，装回再次停稳。"
         ],
         "boundary": "模型里还有别的支承。单看硬币能否停住，算不出每根柱子承担多少力。",
         "reflection": "若另一根柱子也和梁接触，怎么知道各自承担了多少力？"
@@ -1626,21 +1751,26 @@
         "A load path is a route along which force travels through contacts or connections. The beam missed the big post until the bracket bridged the gap. Then that post could share the load."
       ],
       "module": {
-        "intro": "What did the boy trace with his finger?",
-        "diagramTitle": "One route for the weight of three coins",
+        "intro": "Why does the same thick post need a bracket before it can share the load?",
+        "diagramTitle": "Tracing a load from deck to tabletop",
         "diagramSteps": [
-          "Deck to beam",
-          "Beam to bracket",
-          "Bracket to post"
+          "Locate the load",
+          "Follow the beam",
+          "Look for a gap",
+          "Complete the support",
+          "Repeat the comparison"
         ],
         "diagramStepNotes": [
-          "The coins press on the dot over a beam.",
-          "Paper once slid through the gap. The bracket fills it.",
-          "Some force can now reach the base and table through the big post."
+          "Start where the coins press on the deck.",
+          "The deck transfers force into the connected beam beneath it.",
+          "While a gap remains, the post cannot receive compression from the beam there.",
+          "A bracket fills the gap so some force can pass down the post to the base and table.",
+          "Keep the coins and position fixed while removing and replacing the bracket."
         ],
         "mapping": [
-          "Deck to beam → The coins press on the dot over a beam.",
-          "Bracket to post → Some force can now reach the base and table through the big post."
+          "Visible response → The bridge corner dips when the third coin lands on the yellow dot.",
+          "Missing contact → A sheet of paper slides above the thick post into the brother’s hand.",
+          "Changed path → The coins stay with the bracket, roll off without it and stay again when it returns."
         ],
         "boundary": "Other supports also carry weight. Whether the coins stay put cannot tell us each post’s share.",
         "reflection": "If a second post touches the beam, how could you find out how much each carries?"
@@ -1699,20 +1829,25 @@
       ],
       "moduleZh": {
         "intro": "两个月亮才压出褶，一个月亮怎么挂不上？",
-        "diagramTitle": "同一个挂点，两次试验",
+        "diagramTitle": "同一个月亮，两种失效比值",
         "diagramSteps": [
-          "月亮",
-          "折痕",
-          "滑动"
+          "确定工作荷载",
+          "区分失效方式",
+          "记录首次迹象",
+          "计算各自比值",
+          "回到实际组合"
         ],
         "diagramStepNotes": [
-          "相当于六枚垫圈重。",
-          "备用支臂固定在试验架上，十二枚时出现折痕，比值约为2。",
-          "舞台夹子处第五枚就滑，比值约为0.83，没到一个月亮的重量。"
+          "用同一挂点的等重垫圈代表纸月亮。",
+          "支臂出现折痕与夹子发生滑动是两种不同的限制。",
+          "逐枚加重，分别观察折痕和相对位移。",
+          "用首次观察到失效时的重量除以工作重量。",
+          "核对试验支承和实际夹法，检查哪种失效先限制使用。"
         ],
         "mapping": [
-          "月亮 → 相当于六枚垫圈重。",
-          "滑动 → 舞台夹子处第五枚就滑，比值约为0.83，没到一个月亮的重量。"
+          "比较基准 → 纸月亮相当于六枚垫圈。",
+          "支臂折痕 → 试验架上的备用支臂到十二枚才起褶，比值约2。",
+          "夹子滑动 → 舞台上第五枚就让红点离开夹口，比值约0.83，月亮留在地板上。"
         ],
         "boundary": "逐枚添加只能给出近似比值。实际工程需要对各种失效和使用条件作专业核查。",
         "reflection": "把支臂改得更难折，能否据此断定夹子不会滑？"
@@ -1754,20 +1889,25 @@
       ],
       "module": {
         "intro": "Why couldn’t the arm hold one moon if it took two to crease it?",
-        "diagramTitle": "One mark, two tests",
+        "diagramTitle": "One moon, two failure ratios",
         "diagramSteps": [
-          "Moon",
-          "Crease",
-          "Slip"
+          "Set the working load",
+          "Distinguish failures",
+          "Record first signs",
+          "Calculate each ratio",
+          "Return to the assembly"
         ],
         "diagramStepNotes": [
-          "The weight of six washers.",
-          "The spare arm in a rigid stand first creased at twelve. The ratio is about 2.",
-          "The stage clip slipped at five. The ratio is about 0.83, below the load of one moon."
+          "Represent the paper moon by an equal weight of washers at the same point.",
+          "A crease in the arm and slippage at the clip impose different limits.",
+          "Add one washer at a time and watch for creasing or relative movement.",
+          "Divide the load at first observed failure by the working load.",
+          "Compare the test support with the actual mounting and identify which limit comes first."
         ],
         "mapping": [
-          "Moon → The weight of six washers.",
-          "Slip → The stage clip slipped at five. The ratio is about 0.83, below the load of one moon."
+          "Reference load → The moon weighs as much as six washers.",
+          "Arm creasing → The spare arm on the stand first creases at twelve washers, a ratio of about 2.",
+          "Clip slippage → At five washers the red dot moves away from the stage clip. The ratio is about 0.83 and the moon stays on the floor."
         ],
         "boundary": "Adding whole washers gives approximate ratios. Actual engineering requires qualified assessment of conditions and possible failures.",
         "reflection": "Would a stiffer arm tell us whether the clip would slip?"
@@ -1833,20 +1973,25 @@
       ],
       "moduleZh": {
         "intro": "门灯今年能不能挂，和步道六年花多少，为什么要分开问？",
-        "diagramTitle": "把卡翻过来",
+        "diagramTitle": "六年步道的两本账",
         "diagramSteps": [
-          "先付三十",
-          "先付四十二",
-          "再看灯"
+          "统一比较期限",
+          "看初期预算",
+          "累计后续费用",
+          "合计全期成本",
+          "分开衡量取舍"
         ],
         "diagramStepNotes": [
-          "再付六个五，步道共用六十枚。开局还剩十二枚。",
-          "再付六个二，共五十四枚。开局的筹码全部用完。",
-          "早挂灯有自己的好处，不能只靠步道的总数来决定。"
+          "两条步道都要提供六年相同服务。",
+          "先查建造费能否付清，今天还能留下多少。",
+          "把每年维持开放所需的养护费累加。",
+          "合并建设和养护，期末按游戏设定不留残值。",
+          "比较六年总支出，再考虑现在放弃的其他用途。"
         ],
         "mapping": [
-          "先付三十 → 再付六个五，步道共用六十枚。开局还剩十二枚。",
-          "再看灯 → 早挂灯有自己的好处，不能只靠步道的总数来决定。"
+          "眼下选择 → 起手42枚，选30枚的路，余下12枚正好够挂灯。",
+          "养护差距 → 每年付5枚或2枚，六年养护费相差18枚。",
+          "全期差距 → 合计60枚和54枚，妹妹选后者，门顶的钩先留下。"
         ],
         "boundary": "游戏让各年筹码等值，六年末两条路都无剩余价值。实际比较还要考虑费用时间、未来变化和服务差异。",
         "reflection": "若只比较前三年的步道支出，两张卡谁花得少？"
@@ -1888,20 +2033,25 @@
       ],
       "module": {
         "intro": "Why ask about this year’s lamp and six years of path costs separately?",
-        "diagramTitle": "Turn the cards over",
+        "diagramTitle": "Two views of a six-year path budget",
         "diagramSteps": [
-          "Thirty now",
-          "Forty-two now",
-          "Check the lamp"
+          "Match the horizon",
+          "Check today’s budget",
+          "Add future costs",
+          "Total the costs",
+          "Weigh the choice"
         ],
         "diagramStepNotes": [
-          "Six payments of five bring the path to sixty. Twelve remain at the start.",
-          "Six payments of two bring it to fifty-four. Nothing remains at the start.",
-          "The value of earlier lighting is separate from the path totals."
+          "Both paths must deliver the same service for six years.",
+          "See whether construction is affordable and how much remains.",
+          "Total the yearly maintenance needed to keep each path open.",
+          "Combine construction and upkeep. The game assigns no residual value at the end.",
+          "Consider total spending alongside other uses of the money today."
         ],
         "mapping": [
-          "Thirty now → Six payments of five bring the path to sixty. Twelve remain at the start.",
-          "Check the lamp → The value of earlier lighting is separate from the path totals."
+          "Immediate choice → Of 42 tokens, a 30-token path leaves exactly 12 for a lamp.",
+          "Upkeep gap → Five versus two each year means an 18-token difference in six years of upkeep.",
+          "Full-period gap → The totals are 60 and 54. The younger sister chooses the latter and keeps the hook for later."
         ],
         "boundary": "Tokens keep their value in this game. Neither path retains value after year six. Real comparisons consider timing, uncertainty and service differences.",
         "reflection": "Which path costs less through the end of year three?"

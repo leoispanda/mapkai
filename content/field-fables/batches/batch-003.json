@@ -49,41 +49,51 @@
       "overallZh": "知道推子从哪儿起步，和听懂这一次该什么时候动，是两种相互补充的本领。",
       "overall": "Knowing where to start the fader and hearing when to move it are two skills that work together.",
       "moduleZh": {
-        "intro": "刻度记下来了，什么时候推？",
-        "diagramTitle": "同一句话再听一遍",
+        "intro": "推子平时停在哪儿可以记下来，什么时候该动呢？",
+        "diagramTitle": "为什么记住推子刻度还会漏字",
         "diagramSteps": [
-          "照着表",
-          "换位置听",
-          "回到台前"
+          "写下固定部分",
+          "观察熟手示范",
+          "对照自己的尝试",
+          "跟着现场变化试",
+          "换条件再听"
         ],
         "diagramStepNotes": [
-          "开对了话筒，还是漏了字。",
-          "比较两遍录音，能听出人声何时被盖住。",
-          "转头幅度不一样，推子的动作也跟着变。"
+          "话筒编号和常用刻度可以记成表，演员每次怎么转身却会变。",
+          "到观众席听一句话如何穿过琴声，留意响度有没有突变。",
+          "并排听两遍录音，找出哪一个字开始被盖住。",
+          "听话音相对弦乐的变化，随转头幅度调整时机和分量。",
+          "联排的琴声更响，得再判断熟悉的动作是否合用。"
         ],
         "mapping": [
-          "照着表 → 开对了话筒，还是漏了字。",
-          "回到台前 → 转头幅度不一样，推子的动作也跟着变。"
+          "规则的空白 → 刻度描过红，突然推大音量还是把第三排吓了一跳。",
+          "听出来的分寸 → 肩膀动了，人声仍在琴声上头，这次手先等了等。",
+          "继续学习 → 下一句漏了个“你”，笔记改成约老师去第三排听。"
         ],
         "boundary": "练好一句还可能漏掉下一句。表格、示范和练习都派得上用场。",
         "reflection": "有人很会在合唱里跟上邻座的换气。除了看谱，你还想跟他一起做什么？"
       },
       "module": {
-        "intro": "When does the hand move?",
-        "diagramTitle": "Listening again",
+        "intro": "You can write down where the fader rests. How do you know when to move it?",
+        "diagramTitle": "Why a fader setting can still cost a word",
         "diagramSteps": [
-          "The cue sheet",
-          "A different seat",
-          "Back at the board"
+          "Record the stable parts",
+          "Observe skilled work",
+          "Compare attempts",
+          "Respond to the room",
+          "Listen under changed conditions"
         ],
         "diagramStepNotes": [
-          "The right mic comes on and some words still get lost.",
-          "Comparing recordings reveals where the voice slips away.",
-          "A smaller turn calls for a different response."
+          "A list can capture mic numbers and usual settings. An actor’s turn varies.",
+          "Listen from the seats for words carrying over the violin without a sudden jump.",
+          "Play the recordings side by side to locate the first syllable lost under the music.",
+          "Use the balance of voice and strings to judge when and how far to move the fader as the actor turns.",
+          "Louder strings at rehearsal call for another judgement about the same line."
         ],
         "mapping": [
-          "The cue sheet → The right mic comes on and some words still get lost.",
-          "Back at the board → A smaller turn calls for a different response."
+          "What the notes missed → Red marks on the scale didn’t prevent a sudden burst that startled the third row.",
+          "Judgement by ear → A shoulder moved, but the voice still carried. The hand waited.",
+          "Further learning → After missing another word, the learner made a note to listen from the third row with the teacher."
         ],
         "boundary": "Getting one line right leaves more to learn. Notes, demonstrations and practice can all help.",
         "reflection": "A singer is good at matching a neighbor’s breathing in a choir. What could you do together beyond reading the score?"
@@ -187,41 +197,51 @@
       "overallZh": "尖角让片材弹开、发白。宽一点的弧面和可以解开的接缝，却适合从侧面围上那盏灯。",
       "overall": "Sharp corners spring open and whiten. A broad curve and a seam that opens suit a shade fitted from the side.",
       "moduleZh": {
-        "intro": "折一下，弯一下",
-        "diagramTitle": "从六角到圆弧",
+        "intro": "同一张片材，折出尖角和围成一圈有什么不同？",
+        "diagramTitle": "一张片材能围成什么样的灯罩",
         "diagramSteps": [
-          "尖折",
-          "缓弯",
-          "合拢"
+          "先看安装条件",
+          "试局部折叠",
+          "换一种变形",
+          "把回弹算进去",
+          "用实物检验"
         ],
         "diagramStepNotes": [
-          "角会弹开，用力压又留下白痕。",
-          "弧面透光均匀，松手会摊平。",
-          "调整插槽后，接缝能在侧面开合。"
+          "灯和吊线留在原处，灯罩得能从侧面围上去。",
+          "轻折会回弹，压出尖角又在透光时显出白痕。",
+          "让片材缓缓弯成弧面，观察光是否均匀。",
+          "松手后会摊平，接缝就要能扣住两边，还能解开。",
+          "调整插口后，在原支架上检查能否保持形状、重新开合。"
         ],
         "mapping": [
-          "尖折 → 角会弹开，用力压又留下白痕。",
-          "合拢 → 调整插槽后，接缝能在侧面开合。"
+          "模型的盲点 → 封成圈的模型能套在桌上的纸筒外，却没法从侧面装到灯上。",
+          "材料反馈 → 六处折痕像粉笔线，同批边料弯成筒却透光均匀。",
+          "使用条件 → 老周松开手，灯罩仍立着，手还能绕到背后解开接缝。"
         ],
         "boundary": "这是场馆核准的特定片材和灯具。更换材料或使用条件，需要重新确认适用性。",
         "reflection": "用同一种纸做一只可收起的笔筒，你会先试哪些动作？"
       },
       "module": {
-        "intro": "Folding and curving",
-        "diagramTitle": "From corners to a curve",
+        "intro": "What changes when the same sheet is sharply folded or gently curved?",
+        "diagramTitle": "What kind of shade can this sheet form?",
         "diagramSteps": [
-          "Fold",
-          "Curve",
-          "Close"
+          "Start with the fitting",
+          "Try a sharp fold",
+          "Try a gradual bend",
+          "Allow for springback",
+          "Test the actual fit"
         ],
         "diagramStepNotes": [
-          "The corner springs back or takes a white crease.",
-          "The bend lights evenly but opens out when released.",
-          "Moving a slot lets the seam close and reopen from the side."
+          "The lamp and cable stay in place, so the shade must wrap around from the side.",
+          "A light fold springs back. A firm crease leaves a white mark in the light.",
+          "Curve the sheet gently and check how evenly light passes through.",
+          "Since the sheet flattens on release, the seam needs to hold the edges and still reopen.",
+          "After shifting a slot, check the shape and the opening on the existing support."
         ],
         "mapping": [
-          "Fold → The corner springs back or takes a white crease.",
-          "Close → Moving a slot lets the seam close and reopen from the side."
+          "A model’s blind spot → A closed ring slipped over a cardboard tube on the table but could not wrap around the hanging lamp.",
+          "Material feedback → Six creases looked like chalk. A curved offcut lit evenly.",
+          "Conditions of use → Tom let go. The shade stayed on the ring and he could reach behind it to open the seam."
         ],
         "boundary": "The venue had approved this sheet for these lamps. Different materials or conditions need their own checks.",
         "reflection": "If you wanted a collapsible pencil cup made of paper, what would you try with the paper first?"
@@ -325,41 +345,51 @@
       "overallZh": "膝上的拇指灰让叶欣改了样书，翘起的页角和课后松掉的一针又给了她新的检验。",
       "overall": "A thumb smudge tells Eva what to change first. Curling corners and a loose stitch give her the next things to check.",
       "moduleZh": {
-        "intro": "一本写生簿的几次回访",
-        "diagramTitle": "下次改哪里？",
+        "intro": "朋友的拇指为什么非得压在鞋店门口？",
+        "diagramTitle": "让每次试用决定下一版改哪里",
         "diagramSteps": [
-          "试画",
-          "再翻",
-          "带回课堂"
+          "重现使用情境",
+          "针对问题修改",
+          "复试并观察新问题",
+          "让下一版接受同样的试用",
+          "延长观察时间"
         ],
         "diagramStepNotes": [
-          "膝上合拢，先给封面多留活动的余地。",
-          "纸角挂手，挪缝线，加护纸。",
-          "一根线变松，约好三次课后再看。"
+          "从工作台换到膝上，观察拇指一直按着书页的原因。",
+          "先改书背的布宽，让硬封面多一点转动余地。",
+          "拿开手检查能否摊平，再翻页发现纸角会勾手。",
+          "挪缝线、加护纸后，在膝上翻页作画，两个问题都查。",
+          "把久用才出现的变化标出来，约好下次回看。"
         ],
         "mapping": [
-          "试画 → 膝上合拢，先给封面多留活动的余地。",
-          "带回课堂 → 一根线变松，约好三次课后再看。"
+          "使用痕迹 → 鞋店门口的大指印来自一直按住书页的拇指。",
+          "批量前的验证 → 第一本灰皮书不合拢也没挂手，才接着装另十七本。",
+          "新一轮问题 → 旧书里一根线变松，纸条约定再上三次课来查。"
         ],
         "boundary": "缝线和护纸一起变过，不能分清各自的贡献。一册书也不能代表整批寿命。",
         "reflection": "一只手缝背包第一天很好背，一周后肩带起皱。你会带着什么问题再试？"
       },
       "module": {
-        "intro": "Several visits from one sketchbook",
-        "diagramTitle": "What to change next",
+        "intro": "Why did a thumb have to stay on the drawing of the shoe shop?",
+        "diagramTitle": "Let each trial guide the next version",
         "diagramSteps": [
-          "Draw",
-          "Turn pages",
-          "Use in class"
+          "Recreate the setting",
+          "Target the fault",
+          "Retest and look further",
+          "Give the revision the same trial",
+          "Observe longer"
         ],
         "diagramStepNotes": [
-          "A book closes on a lap. Give the covers room to move.",
-          "Corners catch. Move stitches and add a guard.",
-          "A thread loosens. Check again in three classes."
+          "Move from bench to lap to see why a thumb stays on the page.",
+          "Narrow the spine cloth to give the stiff covers more room to turn.",
+          "Lift the hand to check that the book stays open. Turning pages reveals corners that catch.",
+          "After moving stitches and adding a guard, turn pages and sketch on a lap to check both faults.",
+          "Mark changes that emerge with wear and agree when to look again."
         ],
         "mapping": [
-          "Draw → A book closes on a lap. Give the covers room to move.",
-          "Use in class → A thread loosens. Check again in three classes."
+          "A trace of use → The thumbprint outside the shoe shop came from holding the pages down.",
+          "A check before production → The first grey copy stayed open without catching before the other seventeen were bound.",
+          "A new question → One thread loosened in a used book. A slip marked it for review after three more classes."
         ],
         "boundary": "Stitches and guards changed together. Their individual effects are uncertain. One copy can't establish durability across the batch.",
         "reflection": "A handmade backpack is comfortable on day one. A week later a strap puckers. What would you test next?"
@@ -459,41 +489,51 @@
         "节律同步指两套反复的节律在相互影响下，逐渐维持一定的时间关系。右脚两拍一下，低鼓四拍一下，对齐时每隔一次右脚落地就能碰上低鼓。转身后还能边走边调整回来，比偶然撞在一起更有说服力。"
       ],
       "module": {
-        "intro": "Listen for the gap",
-        "diagramTitle": "Which taps meet the drum?",
+        "intro": "Two heel taps in four beats. Which one should meet the low drum?",
+        "diagramTitle": "How every other right heel tap can meet the low drum",
         "diagramSteps": [
-          "Count",
-          "Adjust",
-          "Recover"
+          "Count the rhythms separately",
+          "Identify shared beats",
+          "Listen for drift",
+          "Adjust timing",
+          "Check recovery"
         ],
         "diagramStepNotes": [
-          "The drum accents one and five. The heel taps on one, three and five.",
-          "The heel comes a little sooner. The drummer allows a little time.",
-          "The drum holds steady after the turn. Over successive rounds the heel meets every low beat again."
+          "In four beats the right heel lands on one and three. The low drum sounds on one.",
+          "Count to eight. A heel tap should meet each low accent on one and five.",
+          "The drum sounds before the heel. A widening gap means the timing relationship is changing.",
+          "The dancer steps a little earlier and the drummer waits a little. Listen for the gap to narrow.",
+          "After a turn pulls the sounds apart, listen for a lasting match over several rounds."
         ],
         "mapping": [
-          "Count → The drum accents one and five. The heel taps on one, three and five.",
-          "Recover → The drum holds steady after the turn. Over successive rounds the heel meets every low beat again."
+          "Solo versus ensemble → Separate metronome checks left the pair arguing over who rushed.",
+          "Mutual adjustment → Each watched the other’s movement until the two sounds merged on the downbeat.",
+          "One-way following → After the turn the brother held a steady beat while the dancer caught up and stayed with him to the end."
         ],
         "boundary": "One rhythm can follow the other or both can adjust. Matching beats tell us little about the performers’ relationship.",
         "reflection": "Two people turn a long skipping rope. How could you tell whether they are settling into a shared rhythm?"
       },
       "moduleZh": {
-        "intro": "听听那声咚嗒",
-        "diagramTitle": "一、三、五，哪下碰上鼓？",
+        "intro": "四拍里有两声鞋跟响，哪一声要对上低鼓？",
+        "diagramTitle": "右脚两拍一下，怎样跟四拍一下的低鼓合上",
         "diagramSteps": [
-          "各有节奏",
-          "听着调整",
-          "转身打乱"
+          "分开数两种节律",
+          "确定相遇点",
+          "听出偏差",
+          "调整时间",
+          "看受扰后能否恢复"
         ],
         "diagramStepNotes": [
-          "低鼓在第一、五拍响，右脚在第一、三、五拍响。",
-          "鞋跟略早些，鼓稍等一等，两声越来越近。",
-          "鼓稳住，舞步接着调整，后面几轮的低鼓都对上了鞋跟。"
+          "四拍里右脚在第一、三拍落地，低鼓只在第一拍响。",
+          "连数八拍，低鼓在一、五拍，各碰上一次右脚就合拍。",
+          "先听见鼓再听见鞋跟，两声越离越远，说明相对落点在变。",
+          "舞步提早一点，鼓也稍等一点，听两声能否靠拢。",
+          "转身拉开间隔，再看接下来几轮能否持续对齐。"
         ],
         "mapping": [
-          "各有节奏 → 低鼓在第一、五拍响，右脚在第一、三、五拍响。",
-          "转身打乱 → 鼓稳住，舞步接着调整，后面几轮的低鼓都对上了鞋跟。"
+          "个人与合奏 → 各自跟过节拍器，两个人仍为谁抢拍争论。",
+          "双方调节 → 一个看敲鼓的手，一个看落地的脚，几轮后只听见一声。",
+          "单向跟随 → 转身后哥哥稳住鼓，舞者用几步追上，直到最后一轮。"
         ],
         "boundary": "同步可以是单向跟随，也可以是双方调节。光听落点不能判断两个人感情好不好。",
         "reflection": "两个人一快一慢地摇绳，怎样看出他们逐渐合拍了？"
@@ -593,40 +633,50 @@
       "overall": "The first three strikes teach you when to expect the fourth. Move that same sound to the catch, and the phrase comes to rest in a new place.",
       "moduleZh": {
         "intro": "等的到底是哪一下？",
-        "diagramTitle": "木块第四声",
+        "diagramTitle": "同样一声敲击怎样让悬念落地",
         "diagramSteps": [
-          "先有规律",
-          "试着拿掉",
-          "跟着动作"
+          "建立规律",
+          "形成预期",
+          "听见冲突",
+          "推迟落点",
+          "找到解决"
         ],
         "diagramStepNotes": [
-          "三次脚落地都伴着同样的声音。",
-          "第八拍过去，两人已经落下，敲击者还在等。",
-          "接腕时敲，听到的落点和眼前的动作重新合上。"
+          "三次第八拍都把木块声和脚落地连在一起。",
+          "再看到舞者走入光里，听者可能提前等着熟悉的那一下。",
+          "第四次若照旧敲，声音像是到了终点，接人的手却还没到。",
+          "让第八拍过去，预期的声音暂时缺席，等待感就有机会延续。",
+          "手腕被接住时再敲，让声音的收束和眼前的转折重合。"
         ],
         "mapping": [
-          "先有规律 → 三次脚落地都伴着同样的声音。",
-          "跟着动作 → 接腕时敲，听到的落点和眼前的动作重新合上。"
+          "提前解决 → 导演听见木块声就松了口气，台上还隔着一段距离。",
+          "期待持续 → 试着省去末一下，连演奏者自己都在等。",
+          "跟动作找时机 → 改到第十拍仍能看见手间的光，最后改看手腕。"
         ],
         "boundary": "不同听众熟悉的节奏和线索各异，未必期待同一拍。",
         "reflection": "如果前三次就各不相同，第四下延迟还会有一样的效果吗？"
       },
       "module": {
         "intro": "What are we waiting for?",
-        "diagramTitle": "The fourth knock",
+        "diagramTitle": "How a familiar knock can bring release",
         "diagramSteps": [
-          "Establish",
-          "Omit",
-          "Watch"
+          "Establish a pattern",
+          "Build expectation",
+          "Hear a conflict",
+          "Delay the arrival",
+          "Find a resolution"
         ],
         "diagramStepNotes": [
-          "The same sound accompanies three landings.",
-          "The dancers are down and the player is still waiting for the sound.",
-          "A knock on the catch brings the musical arrival and the movement together."
+          "Three times a woodblock knock coincides with feet landing on beat eight.",
+          "As the dancer enters the light again, listeners may anticipate the familiar knock.",
+          "On the fourth pass a knock on eight suggests arrival while the hands are still apart.",
+          "Let beat eight pass. The missing sound can prolong the sense of waiting.",
+          "A knock as the wrist is caught lets the musical arrival coincide with the turning point on stage."
         ],
         "mapping": [
-          "Establish → The same sound accompanies three landings.",
-          "Watch → A knock on the catch brings the musical arrival and the movement together."
+          "Early release → The director relaxed at the knock while a gap still separated the dancers.",
+          "Expectation persists → When the last knock was omitted, even the player waited for it.",
+          "A cue in the movement → Light still showed between the hands on ten. The player chose to watch the wrist."
         ],
         "boundary": "Listeners with different musical experience may expect different cues.",
         "reflection": "What happens to the delayed fourth knock if the first three are all different?"
@@ -730,41 +780,51 @@
       "overallZh": "录音里，小提琴拖着长音，大提琴却先断了。三个人试过把手势做大，后来得听见对方怎样收。",
       "overall": "The violin is still playing when the cello drops out of the recording. A bigger signal does not help the trio hear how each part is ending.",
       "moduleZh": {
-        "intro": "该看肩膀，还是听同伴？",
-        "diagramTitle": "三把弓的收尾",
+        "intro": "肩膀一抬就收弓，为什么长音反而孤零零的？",
+        "diagramTitle": "三把弓先后停下，怎样托住同一句旋律",
         "diagramSteps": [
-          "手势有歧义",
-          "互相听",
-          "重录"
+          "先听共同目标",
+          "辨别动作含义",
+          "听低音作预判",
+          "让同伴接着回应",
+          "从整句检验"
         ],
         "diagramStepNotes": [
-          "换弓或预告收尾，都被读成了立刻收弓。",
-          "中提琴听低音，大提琴听中提琴的变化。",
-          "低音多留一点，另外两人跟着调整。"
+          "小提琴的长音需要下面的声部托住，三个人得知道要托到哪儿。",
+          "抬肩可能是换弓或预告，单看动作容易把收尾时间猜早。",
+          "大提琴低音还稳，中提琴就多拉一截，再渐渐放轻。",
+          "中提琴开始变轻，大提琴才收住低音。中提琴继续托着小提琴。",
+          "低音延长时，另外两人也稍作调整，回放听三个声部怎样先后收束。"
         ],
         "mapping": [
-          "手势有歧义 → 换弓或预告收尾，都被读成了立刻收弓。",
-          "重录 → 低音多留一点，另外两人跟着调整。"
+          "信号误读 → 小提琴想用大动作提醒准备，两人看见就松了弓。",
+          "彼此倾听 → 莫林留意低音还在，阿慎听见中提琴转轻才收。",
+          "共同结果 → 最后十秒先退低音，再退中提琴，长音最后落下。"
         ],
         "boundary": "有的乐句本来就该齐停。目标、编排和能否听清同伴都会影响做法。",
         "reflection": "两个人合读一首诗，如果一个人多换了口气，另一个该留意什么？"
       },
       "module": {
-        "intro": "A shoulder and three bows",
-        "diagramTitle": "Bringing a phrase home",
+        "intro": "Why did releasing at the lift of a shoulder leave the long note so exposed?",
+        "diagramTitle": "How three separate endings can sustain one phrase",
         "diagramSteps": [
-          "Ambiguous cue",
-          "Listen",
-          "Record again"
+          "Hear the shared aim",
+          "Interpret a movement",
+          "Anticipate from the bass",
+          "Respond in turn",
+          "Check the whole phrase"
         ],
         "diagramStepNotes": [
-          "A bow change and a warning both look like instructions to stop.",
-          "Viola follows bass. Cello listens for the viola to soften.",
-          "A longer bass note changes what both other players do."
+          "The long violin note needs support from below. The players need a sense of how long to sustain it.",
+          "A raised shoulder might mean a bow change or advance warning. Either can look like an early cutoff.",
+          "While the cello holds steady, the viola plays on a little and then begins to soften.",
+          "The cello releases on hearing the viola soften. The viola keeps supporting the violin.",
+          "When the bass lasts longer, both other players adjust. Playback reveals the order of release."
         ],
         "mapping": [
-          "Ambiguous cue → A bow change and a warning both look like instructions to stop.",
-          "Record again → A longer bass note changes what both other players do."
+          "Misread signal → The violinist made a bigger gesture to give warning. Both partners released immediately.",
+          "Mutual listening → Ruth listened for the bass to hold and Ben waited for the viola to soften.",
+          "Shared outcome → In the final ten seconds the bass ended first, then the viola, then the long violin note."
         ],
         "boundary": "Other phrases need everyone to stop together. The goal, arrangement and ability to hear one another matter.",
         "reflection": "If two people are reading a poem together and one takes an extra breath, what could the other listen for?"
@@ -869,41 +929,51 @@
       "overallZh": "艾米端着盘子进大厅。长桌的一头明明还空着，外公却把她叫住了。",
       "overall": "Emma brings a stack of plates into the hall. There’s plenty of room at one end of the long table, but Grandpa calls her back.",
       "moduleZh": {
-        "intro": "谁也没坐的那一头",
-        "diagramTitle": "同一张桌子",
+        "intro": "桌子那头明明空着，为什么不能先放盘子？",
+        "diagramTitle": "一张长桌什么时候有了特别的用法",
         "diagramSteps": [
-          "下午",
-          "追思礼",
-          "晚餐"
+          "看日常用途",
+          "标出仪式范围",
+          "从限制看界线",
+          "看大家如何回应",
+          "识别转换时刻"
         ],
         "diagramStepNotes": [
-          "掉漆的桌角可以用来写作业。",
-          "大家把整张桌子留给仪式，餐具在门口等。",
-          "照片收起，白布折好，盘子上桌。"
+          "先看人们平时能把什么放上桌，怎样使用空处。",
+          "铺白布、摆照片，把整张桌子暂时划出来供追思礼使用。",
+          "即使有空位，餐具也得等一等，才能看出哪些用途被暂时排除。",
+          "有人提醒，有人接着示意，送汤的人也按同一约定行事。",
+          "祈祷结束、照片和白布收起，餐具又能上桌。"
         ],
         "mapping": [
-          "下午 → 掉漆的桌角可以用来写作业。",
-          "晚餐 → 照片收起，白布折好，盘子上桌。"
+          "日常生活 → 掉漆的桌角上还写过算术。",
+          "特别划出的范围 → 照片离桌角很远，外公仍请艾米把盘子放门口。",
+          "共同维护 → 艾米指向小推车，送汤的人放好汤也低头祈祷。"
         ],
         "boundary": "这里的世俗是日常用途，并无贬义。故事里的仪式是虚构的，其他共同体会有不同的界线。",
         "reflection": "怎样从参与者的说法和行动，看出一块布何时受到特殊对待？"
       },
       "module": {
-        "intro": "The empty end",
-        "diagramTitle": "One table",
+        "intro": "Why did the plates have to wait when one end of the table was empty?",
+        "diagramTitle": "When does an ordinary table have a special use?",
         "diagramSteps": [
-          "Afternoon",
-          "Memorial",
-          "Supper"
+          "Observe everyday use",
+          "Mark the ritual space",
+          "Look for restrictions",
+          "Watch the shared response",
+          "Identify the transition"
         ],
         "diagramStepNotes": [
-          "The chipped end is a place for homework.",
-          "People keep the entire table for the service and leave dinner by the door.",
-          "The pictures and cloth come off. The plates go on."
+          "Notice what people normally put on the table and how they use an empty place.",
+          "The cloth and photographs help set the whole table apart for remembrance.",
+          "Even unused space is kept clear of dinnerware, revealing which uses are temporarily excluded.",
+          "One person reminds another, who passes the cue along. The person with the soup follows it too.",
+          "After prayer the pictures and cloth come off and dinnerware returns."
         ],
         "mapping": [
-          "Afternoon → The chipped end is a place for homework.",
-          "Supper → The pictures and cloth come off. The plates go on."
+          "Everyday life → The chipped corner had served as a desk for arithmetic.",
+          "Extent of the sacred space → The photographs were far from the corner, yet Granddad asked Amy to leave the plates by the door.",
+          "A shared practice → Amy pointed to the cart. The volunteer set down the soup and joined the prayer."
         ],
         "boundary": "Profane here means everyday, without a moral judgment. This fictional service illustrates one community’s practice. Others may draw different boundaries.",
         "reflection": "Whose words and actions might help you tell when a piece of cloth is set apart?"
@@ -1021,43 +1091,53 @@
       "overallZh": "堂区的卡片上写着「彼此等候」。三个人赶不上开饭，玛尔塔和托马斯各有一个办法。",
       "overall": "A card in the parish hall says “Wait for one another.” Three people will miss the start of dinner, and Marta and Thomas have different ideas about what to do.",
       "moduleZh": {
-        "intro": "留了汤，还缺什么？",
-        "diagramTitle": "从卡片读回整段话",
+        "intro": "三份汤都留好了，为什么还要有人晚点吃？",
+        "diagramTitle": "从“彼此等候”到长桌旁的三个座位",
         "diagramSteps": [
-          "眼前",
-          "原文",
-          "应用"
+          "说清眼前的难题",
+          "把短句放回经文",
+          "理解当时的关切",
+          "比较两种处境",
+          "选择具体回应"
         ],
         "diagramStepNotes": [
-          "孩子在等，志愿者收摊晚。",
-          "保罗批评当时聚会中的分裂和羞辱。",
-          "堂区便饭时留座，也有人等着同吃。"
+          "孩子已经饿了，晚归的志愿者也需要有人一起吃饭。",
+          "读《哥林多前书》十一章里保罗谈主的晚餐的段落。",
+          "有人抢先吃喝，有人挨饿受辱，聚会中的分裂值得留心。",
+          "堂区便饭与经文中的主的晚餐场合不同，仍可追问谁被留在共同用餐之外。",
+          "让孩子先吃，同时给志愿者留座，安排人等他们同桌吃。"
         ],
         "mapping": [
-          "眼前 → 孩子在等，志愿者收摊晚。",
-          "应用 → 堂区便饭时留座，也有人等着同吃。"
+          "生活里的疑问 → 上周汤留好了，三人却站在水池边吃。",
+          "阅读方向改变 → 托马斯原想找孩子先吃的依据，却读到了保罗对羞辱他人的责问。",
+          "一种当下的诠释 → 三碗汤从锅边回到大厅，旁边还有一碗没动过的。"
         ],
-        "boundary": "故事中的普通便饭和保罗所谈的主的晚餐有不同的礼仪意义。留座是人物在此处的一种理解和做法。",
+        "boundary": "故事里的堂区便饭是日常聚餐，保罗讨论的是主的晚餐。留座是人物在此处的一种理解和做法。",
         "reflection": "面对同一句经文，另一个堂区会先问清哪些情况？"
       },
       "module": {
-        "intro": "What else could they save?",
-        "diagramTitle": "Reading around the line",
+        "intro": "Three portions of soup are waiting. Why would someone wait to eat too?",
+        "diagramTitle": "From waiting for one another to three seats at the table",
         "diagramSteps": [
-          "Today",
-          "The passage",
-          "Application"
+          "Name the present question",
+          "Read the line in context",
+          "Identify the original concern",
+          "Compare the settings",
+          "Choose a local response"
         ],
         "diagramStepNotes": [
-          "Children are waiting and volunteers are late.",
-          "Paul confronts division and humiliation at a gathering.",
-          "At supper, seats and company are waiting for the volunteers."
+          "Children are hungry and volunteers returning late need company at supper too.",
+          "Read the words alongside Paul’s account of the Lord’s Supper in 1 Corinthians 11.",
+          "Some eat ahead of others who go hungry and face humiliation. Division in the gathering matters.",
+          "The parish meal is a different occasion from the Lord’s Supper. Who still risks being left out of eating together?",
+          "Feed the children, keep places for the volunteers and have someone wait to eat with them."
         ],
         "mapping": [
-          "Today → Children are waiting and volunteers are late.",
-          "Application → At supper, seats and company are waiting for the volunteers."
+          "A question from experience → Last week three portions waited, but the volunteers ate standing by the sink.",
+          "Reading changes direction → Thomas sought permission for children to start and encountered Paul’s challenge about humiliation.",
+          "One interpretation in practice → Three bowls moved from beside the pots to the hall. An untouched fourth waited nearby."
         ],
-        "boundary": "The fictional parish supper has a different liturgical significance from the Lord’s Supper in the passage. Saving seats is one interpretation in these circumstances.",
+        "boundary": "The fictional gathering is an ordinary meal. Paul is discussing the Lord’s Supper. Saving seats is one interpretation in these circumstances.",
         "reflection": "What might another parish ask about its own circumstances before applying this passage?"
       },
       "referencesZh": [
@@ -1173,41 +1253,51 @@
       "overallZh": "洪水退了，邻居送来一袋热早饭。小真和姨妈都很感激，可她们还有一个问题没想通。",
       "overall": "The water has gone down and a neighbor brings a bag of hot breakfast. Jane and her aunt are grateful, and there’s a question they still can’t answer.",
       "moduleZh": {
-        "intro": "墙上的水线",
-        "diagramTitle": "一般的理由与具体的遭遇",
+        "intro": "邻居送来了早饭，这份善意能回答墙上水线留下的问题吗？",
+        "diagramTitle": "自然规律的价值能解释这一次洪水吗",
         "diagramSteps": [
-          "提问",
-          "尝试回答",
-          "继续追问"
+          "提出难题",
+          "考察一种理由",
+          "提出另一种解释",
+          "用个别情形追问",
+          "辨明尚缺的论证"
         ],
         "diagramStepNotes": [
-          "既然知道、能够阻止又关爱人，为何容许洪水？",
-          "有规律的世界有其价值，规律运行也可能带来伤害。",
-          "如果只在这一次干预，那些规律的价值还在吗？"
+          "若神全善、全知、全能，为何容许本可预见和阻止的苦难？",
+          "灾后互助值得珍惜，但还得问没有这场水能否一样互助。",
+          "自然规律稳定使人能预见后果、采取行动，规律运行也可能带来伤害。",
+          "假如只拦住这一次洪水，规律带来的好处是否仍能保留？",
+          "说明一般的好处之后，还需解释它为何足以容许这一次伤害。"
         ],
         "mapping": [
-          "提问 → 既然知道、能够阻止又关爱人，为何容许洪水？",
-          "继续追问 → 如果只在这一次干预，那些规律的价值还在吗？"
+          "检验必要性 → 前年没发水，街坊也帮过姨妈。",
+          "规律的价值 → 知道水往低处流，才知道在哪里挡水。",
+          "问题仍在 → 面对高过肩膀的水印，姨妈说不知道为何这次没拦。"
         ],
         "boundary": "提出神实际的理由，比说明神与恶在逻辑上可能共存要求更多。灾后的善意本身无法证实这些理由。",
         "reflection": "从一段苦难中找到意义，与知道它为何发生，分别需要什么依据？"
       },
       "module": {
-        "intro": "The line on the wall",
-        "diagramTitle": "A general reason and a particular loss",
+        "intro": "Neighbours brought breakfast. Can that kindness explain the high water mark on the wall?",
+        "diagramTitle": "Can the value of natural regularity explain this flood?",
         "diagramSteps": [
-          "Ask",
-          "Propose",
-          "Question"
+          "State the puzzle",
+          "Examine one reason",
+          "Consider another explanation",
+          "Test the particular case",
+          "Identify the missing argument"
         ],
         "diagramStepNotes": [
-          "Why allow a flood that a loving God could foresee and stop?",
-          "Regularity in nature has value even when its workings cause harm.",
-          "Could one intervention leave the value of those regularities intact?"
+          "Why would a wholly good, all-knowing and all-powerful God allow suffering that could be foreseen and prevented?",
+          "Care after a disaster matters. Could neighbours have shown the same care without the flood?",
+          "Stable natural patterns let people anticipate events and act, even when those patterns can also bring harm.",
+          "Could the benefits of regularity survive an intervention on this one occasion?",
+          "A general benefit still needs a case for why it would justify allowing this particular harm."
         ],
         "mapping": [
-          "Ask → Why allow a flood that a loving God could foresee and stop?",
-          "Question → Could one intervention leave the value of those regularities intact?"
+          "Testing necessity → The neighbours helped two years earlier without a flood.",
+          "Value of regularity → Knowing water runs downhill helps people decide where to block it.",
+          "An open question → Beside a mark higher than the child’s shoulder, the aunt admitted she didn’t know why this flood went unchecked."
         ],
         "boundary": "Identifying God’s actual reasons requires more than showing that God and evil could logically coexist. Kindness after a disaster does not establish those reasons.",
         "reflection": "How might the evidence for finding meaning in suffering differ from evidence for why it happened?"
@@ -1303,41 +1393,51 @@
         "史料批判会追问每个说法最初从哪里来、当事人能看到什么。网站和纪念册都得追到同一份采访。发放单另有来历，能帮忙核对送货地点，却没有记录仓库里是否有人看诊。"
       ],
       "module": {
-        "intro": "How far does the evidence reach?",
-        "diagramTitle": "A label traced back",
+        "intro": "If people collected bandages at the door, does that establish that patients were treated inside?",
+        "diagramTitle": "How many independent witnesses lie behind several records?",
         "diagramSteps": [
-          "Follow the citation",
-          "Hear the account",
-          "Check another source"
+          "Define the claim",
+          "Trace the source",
+          "Limit the testimony",
+          "Seek an independent check",
+          "Report each finding separately"
         ],
         "diagramStepNotes": [
-          "The website cites the booklet, which cites the interview.",
-          "A man describes collecting supplies at the door.",
-          "The warehouse was the listed address for gauze."
+          "Receiving supplies, handing them out at a door and treating patients inside are distinct claims.",
+          "Trace the website and booklet back to their sources and group claims that depend on the same account.",
+          "Check when the interview took place and how far the witness actually went.",
+          "Use the contemporary supply record for the destination and note which activities it never describes.",
+          "Attribute records and memories precisely and seek more witnesses for what happened inside."
         ],
         "mapping": [
-          "Follow the citation → The website cites the booklet, which cites the interview.",
-          "Check another source → The warehouse was the listed address for gauze."
+          "Dependent accounts → The site copied the booklet. The booklet cited just one interview recorded over a decade after the flood.",
+          "Limits of a witness → The interviewee collected bandages and hot water at the door and went home.",
+          "Another kind of evidence → The list gave the warehouse as the destination for gauze. The photograph still shows only darkness inside."
         ],
         "boundary": "The fictional museum's material can neither establish nor rule out a clinic. Any patient register would need its own checks of origin and date.",
         "reflection": "Which details about an opening ceremony could a group photograph help establish? What would need another source?"
       },
       "moduleZh": {
-        "intro": "写在门外，问到门里",
-        "diagramTitle": "一句说明的来历",
+        "intro": "仓库门口领过绷带，能说明里面给人看过病吗？",
+        "diagramTitle": "几份材料背后有几个独立的见证",
         "diagramSteps": [
-          "追到原话",
-          "听清范围",
-          "另找材料"
+          "明确待证的说法",
+          "追到最早出处",
+          "限定见证范围",
+          "找独立记录核查",
+          "分别写出把握"
         ],
         "diagramStepNotes": [
-          "网站引纪念册，纪念册引采访。",
-          "排队的人讲了自己在门口领到的东西。",
-          "纱布的收货地址也指向仓库。"
+          "仓库收到物资、门口发过东西、里面有人看诊，是三件不同的事。",
+          "沿网页、纪念册和脚注往回查，合并依赖同一来源的说法。",
+          "核对采访时间，听当事人说到过哪里、亲眼见过什么。",
+          "用当年发放单查收货地点，也留意单上没有记录哪些活动。",
+          "把记录和回忆各自支持的内容写清，门里发生的事继续找证人。"
         ],
         "mapping": [
-          "追到原话 → 网站引纪念册，纪念册引采访。",
-          "另找材料 → 纱布的收货地址也指向仓库。"
+          "来源依赖 → 网页抄自纪念册，脚注只通向一次事后十多年的采访。",
+          "见证的终点 → 受访者在门口领了绷带和热水就回家了。",
+          "另一种证据 → 发放单列出纱布的去向是仓库，照片却看不清门内。"
         ],
         "boundary": "这个虚构展馆的材料还不能证实或排除仓库曾有诊所。若找到接诊记录，也要核实它的出处和适用时间。",
         "reflection": "一张开幕合影能帮助你核实哪些事，哪些事得另找材料？"
@@ -1430,41 +1530,51 @@
         "地层学利用土层之间的关系判断先后。这根柱子的坑截断了白石子路，坑里的黑土又是后来填回去的。碗可能早就有了，碎片却在铺路以后才埋到这里。"
       ],
       "module": {
-        "intro": "Where the gravel stops",
-        "diagramTitle": "Events in the garden",
+        "intro": "Could a piece of a bowl older than the path have been buried there later?",
+        "diagramTitle": "Reading the order of burial from a break in a path",
         "diagramSteps": [
-          "Path",
-          "Hole",
-          "Fill"
+          "Trace a layer",
+          "Recognise the later cut",
+          "Place the fill",
+          "Locate the find in its deposit",
+          "Separate the dates"
         ],
         "diagramStepNotes": [
-          "White gravel lines up on either side of the dark soil.",
-          "A posthole cuts through the path.",
-          "Dark soil containing the piece fills the hole."
+          "Compare the height and material on both sides to identify a once continuous gravel path.",
+          "The path must have existed before a posthole could cut through it.",
+          "Dark soil went into the gap after the hole was dug and the post stood in it.",
+          "A piece in the fill can lie lower than the path yet arrive there later.",
+          "Making, breaking and burying the bowl by the post may belong to different times."
         ],
         "mapping": [
-          "Path → White gravel lines up on either side of the dark soil.",
-          "Fill → Dark soil containing the piece fills the hole."
+          "Misleading depth → The child first planned to search beneath the gravel for the fish’s tail.",
+          "Stratigraphic relationship → The gravel stopped at the post. Dark soil extended from that break down to the fish’s head.",
+          "History of the object → The bowl was already years old when the path was laid. Gran couldn’t date its breakage."
         ],
         "boundary": "Depth can help in undisturbed deposits. Later cuts and fills have boundaries of their own. These relationships alone give no calendar year.",
         "reflection": "A water pipe was put beneath an existing paved yard. How could you compare the age of the pavement with that of the soil around the pipe?"
       },
       "moduleZh": {
-        "intro": "一条石子路在柱子旁断开",
-        "diagramTitle": "排出院子里的先后",
+        "intro": "碗比石子路老，碎片会不会比路更晚才埋进来？",
+        "diagramTitle": "怎样从路面的缺口读出埋藏先后",
         "diagramSteps": [
-          "铺路",
-          "挖坑",
-          "填土"
+          "找连续的一层",
+          "认出后来的切口",
+          "再排回填",
+          "把发现放回土层",
+          "分开几种年代"
         ],
         "diagramStepNotes": [
-          "黑土两侧都有同一高度的白石子。",
-          "柱坑截断了这段路。",
-          "带着瓷片的黑土填进坑里。"
+          "对照两边的高度和材料，辨认原来相连的白石子路。",
+          "要挖成截断路面的柱坑，得先有这段路。",
+          "坑挖好、柱子立起后，黑土才填进缺口。",
+          "瓷片在回填的黑土里，埋得比路低也能比铺路更晚才到这里。",
+          "做碗、打碎和埋到柱边可以发生在不同时间。"
         ],
         "mapping": [
-          "铺路 → 黑土两侧都有同一高度的白石子。",
-          "填土 → 带着瓷片的黑土填进坑里。"
+          "深度的误导 → 孩子一开始要沿着石子下面那层土找鱼尾巴。",
+          "地层关系 → 白石子排到柱子旁就断了，黑土从缺口伸到鱼头。",
+          "器物的历史 → 铺路时面碗已用了几年，外婆却记不清打碎的年份。"
         ],
         "boundary": "完整沉积的深浅可以帮助排序。遇到挖坑和回填，要辨认它们的边界。这里排不出确切年份。",
         "reflection": "铺过地砖的院子里后来埋过水管。你怎样判断管旁的土和地砖谁先到？"
@@ -1561,41 +1671,51 @@
       "overallZh": "老林喜欢朝大街开门。三十多年后，来店里打气的人都知道该往侧巷找那扇绿门。",
       "overall": "Frank had his heart set on a door onto the main street. More than thirty years later, anyone stopping in for air knows to look for the green door in the alley.",
       "moduleZh": {
-        "intro": "铁盒里的第二张图",
-        "diagramTitle": "门为什么开在巷子里？",
+        "intro": "为什么铁盒里有两张房东签过字的图纸？",
+        "diagramTitle": "侧门怎样从临时选择变成了老习惯",
         "diagramSteps": [
-          "两张图",
-          "六个星期",
-          "三十年后"
+          "还原当时的选项",
+          "看事件的时机",
+          "追踪最初选择",
+          "识别后续投入",
+          "区分两次决定"
         ],
         "diagramStepNotes": [
-          "房东同意了两个方案，店主原先更喜欢临街的门。",
-          "路封了，货和租金都等不得。",
-          "挂架和过道让临街开门更费事。"
+          "用获批图纸确认侧巷和临街两种入口当年都可行。",
+          "封路恰逢开张，货要到、租金开始算，等路通的代价很高。",
+          "先走巷子解决卸货难题，也让客人熟悉了这条路。",
+          "临街墙面装上挂架后，再改门就得拆架、腾过道。",
+          "当年的时机影响起步，今天的改造成本又影响要不要换路。"
         ],
         "mapping": [
-          "两张图 → 房东同意了两个方案，店主原先更喜欢临街的门。",
-          "三十年后 → 挂架和过道让临街开门更费事。"
+          "确有别的可能 → 父亲曾和木匠在临街墙上标出开门位置。",
+          "偶然的先后 → 开张前两天才挖路，图纸上留下“先走巷子”。",
+          "路径依赖 → 三十年后两个报价里，给绿门添缓坡便宜得多。"
         ],
         "boundary": "故事中的两张图支持另一种开头的可能性，无法保证假如没修路，三十年后店面就会怎样。",
         "reflection": "查一所学校为什么有两个校区，哪些当年的方案能帮助你判断别的做法是否可行？"
       },
       "module": {
-        "intro": "Two plans in a tin",
-        "diagramTitle": "Why the alley?",
+        "intro": "Why were there two plans signed by the landlord in the tin?",
+        "diagramTitle": "How a temporary side entrance became a lasting habit",
         "diagramSteps": [
-          "Alternatives",
-          "Six weeks",
-          "Thirty years later"
+          "Reconstruct the options",
+          "Examine the timing",
+          "Trace the first choice",
+          "Identify later investments",
+          "Distinguish two decisions"
         ],
         "diagramStepNotes": [
-          "The landlord signed both plans. Dad preferred the street.",
-          "The sidewalk closed just as deliveries and rent came due.",
-          "Racks and the need for an aisle make a new entrance costly."
+          "Signed plans show that both alley and street entrances were feasible then.",
+          "The street closed just before opening. With stock and rent due, waiting was costly.",
+          "Using the alley solved the delivery problem and let customers learn the route.",
+          "Racks along the street wall would have to come down to make a door and aisle.",
+          "Timing shaped the initial choice. Later conversion costs influenced the choice to keep it."
         ],
         "mapping": [
-          "Alternatives → The landlord signed both plans. Dad preferred the street.",
-          "Thirty years later → Racks and the need for an aisle make a new entrance costly."
+          "A genuine alternative → Dad and the carpenter had marked out a street entrance on the wall.",
+          "Contingent timing → Roadworks began two days before opening. The plan acquired a note to use the alley for now.",
+          "Path dependence → Thirty years later a ramp at the green door was the cheaper quote by far."
         ],
         "boundary": "The plans in this fictional story support a different possible start. They cannot establish how the shop would look decades later without the roadworks.",
         "reflection": "What records might help you decide whether a school with two campuses could once have stayed on one site?"
@@ -1698,40 +1818,50 @@
       "overall": "The outdoor film is about to start. Mia reaches for a jacket draped over a chair, and the boy beside it asks what will happen to his seat if he gets up.",
       "moduleZh": {
         "intro": "三件外套，两次改主意",
-        "diagramTitle": "哪种离开还算有座？",
+        "diagramTitle": "在留座的规矩和具体判断之间往返",
         "diagramSteps": [
-          "先定规则",
-          "个案改规则",
-          "规则再看个案"
+          "从个案提炼原则",
+          "用新例子检验",
+          "调整原则",
+          "反过来审视自己的判断",
+          "取得暂时一致"
         ],
         "diagramStepNotes": [
-          "椅子上要坐着人，免得留给没来的人。",
-          "去洗手间的人和接她的人，回来还应有座。",
-          "妹妹和邻居的朋友都还没到。"
+          "替没来的人占着空椅子会挡住别人，于是先定人坐着才算有主。",
+          "已到场的人暂时离开也丢座，与放映员认为公平的做法有冲突。",
+          "把已经入座又短暂离开，和从未到场区分开。",
+          "同样还没到，给妹妹的例外能否也给邻居的朋友？",
+          "按同一理由处理这两张椅子，将来遇到新情况仍能重议。"
         ],
         "mapping": [
-          "先定规则 → 椅子上要坐着人，免得留给没来的人。",
-          "规则再看个案 → 妹妹和邻居的朋友都还没到。"
+          "原则的由来 → 上月留出的半排座位快散场还空着。",
+          "改变规矩的反例 → 外婆去洗手间，接她的男孩也得暂时离座。",
+          "规矩改变判断 → 放映员看见邻居腿上的外套，收回了替妹妹占座的那件。"
         ],
         "boundary": "考虑更多例子、事实和理论，结论仍可能调整。这里展示了其中一次往返。",
         "reflection": "如果第一排专为看不清幕布的人留出，你会怎样重新考虑这些座位？"
       },
       "module": {
         "intro": "Three jackets and two changes of mind",
-        "diagramTitle": "Who keeps a seat?",
+        "diagramTitle": "Testing a seating rule against individual judgments",
         "diagramSteps": [
-          "A rule",
-          "A case revises the rule",
-          "The rule revises a case"
+          "Draw a principle from a case",
+          "Test a new case",
+          "Revise the principle",
+          "Reconsider a personal judgement",
+          "Reach provisional agreement"
         ],
         "diagramStepNotes": [
-          "Require someone in the chair to avoid holding empty seats.",
-          "Gran and her grandson should be able to step out briefly.",
-          "Neither the sister nor the neighbor's friend has arrived."
+          "Reserving empty chairs for absent friends blocks others. Start by counting only occupied chairs.",
+          "Losing a seat during a brief absence conflicts with the projectionist’s sense of fairness.",
+          "Distinguish stepping away after taking a seat from having yet to arrive.",
+          "Could the exception for a sister also apply to the neighbour’s friend who hasn’t arrived?",
+          "Use the same reason for both chairs while staying open to new circumstances."
         ],
         "mapping": [
-          "A rule → Require someone in the chair to avoid holding empty seats.",
-          "The rule revises a case → Neither the sister nor the neighbor's friend has arrived."
+          "Origin of the rule → Half a row reserved last month was still empty near the credits.",
+          "A case that changed the rule → Gran needed the bathroom and the boy going to meet her would have to leave his chair too.",
+          "A rule that changed a judgement → Seeing the neighbour’s jacket in his lap, the projectionist removed the one saving a seat for her sister."
         ],
         "boundary": "Further cases, facts and theories may change the result. This story illustrates one exchange between a rule and particular judgments.",
         "reflection": "How might reserving the front row for people who have trouble seeing the screen change your judgment?"
@@ -1833,41 +1963,51 @@
       "overallZh": "两个人都把茶杯搁在桌边。猫从窗帘后面蹿出来以后，妈妈只叫其中一个人以后别再收借来的东西。",
       "overall": "Both players leave their tea at the edge of the table. After the cat shoots out from behind the curtain, Mum trusts only one of them to look after borrowed things.",
       "moduleZh": {
-        "intro": "同一扇门前的两辆车",
-        "diagramTitle": "夸奖落在谁身上？",
+        "intro": "主任说一个人更细心，门前的合照能告诉他什么？",
+        "diagramTitle": "如果把过门的顺序换一换，谁会挨夸",
         "diagramSteps": [
-          "事前",
-          "经过",
-          "事后"
+          "还原事前信息",
+          "比较可控做法",
+          "找出结果的分岔",
+          "把位置交换来问",
+          "区分两种判断"
         ],
         "diagramStepNotes": [
-          "两人都检查过绑带，门口看着也平整。",
-          "一辆车通过，另一辆车歪斜，撞坏了箱子。",
-          "一个人得了夸奖，另一个被调了岗。"
+          "两辆车先前都经过看似平整的门口，事后才找到松动的螺丝。",
+          "看装载、绑带和检查动作有哪些相似，哪些还无法核实。",
+          "硬币定了先后，压条在后车经过时翘起，损失只落在一边。",
+          "设想两个人操作相近却换了结果，称赞和责备会跟着换吗？",
+          "箱子受损需要处理，当时的选择是否更粗心得另外论证。"
         ],
         "mapping": [
-          "事前 → 两人都检查过绑带，门口看着也平整。",
-          "事后 → 一个人得了夸奖，另一个被调了岗。"
+          "相近的预防 → 两人都扎好两根带子，拽过又晃过。",
+          "结果性运气 → 后车倾斜时绑带还好好的，展板一角却撞上了箱子。",
+          "评价的变化 → 主任承认若换个顺序，大概就轮到阿杰挨夸。"
         ],
         "boundary": "照片不能排除所有操作差别。假如有人早就知道危险，判断会不同。后果应占多大分量仍有争论。",
         "reflection": "遇到一次侥幸没造成损失的疏忽，你会怎样评估当时的选择？"
       },
       "module": {
-        "intro": "Two carts at one door",
-        "diagramTitle": "Who gets the praise?",
+        "intro": "One worker was praised for greater care. What could the photo at the doorway tell the supervisor?",
+        "diagramTitle": "Who would get the praise if the carts changed order?",
         "diagramSteps": [
-          "Beforehand",
-          "Passage",
-          "Afterward"
+          "Recover prior knowledge",
+          "Compare controllable actions",
+          "Locate the split in outcomes",
+          "Swap the positions in thought",
+          "Separate two judgements"
         ],
         "diagramStepNotes": [
-          "Both check the straps. The threshold looks flat.",
-          "One cart clears it. The other tips and damages the case.",
-          "One worker earns praise. The other changes duties."
+          "Both carts had crossed a flat-looking threshold. The loose screw emerged afterwards.",
+          "Check similarities in loading, straps and tests and ask what remains unverified.",
+          "A coin set the order. The strip lifted under the second cart and only one crossing caused damage.",
+          "Would praise and blame follow the outcome if the workers acted similarly but traded places?",
+          "A damaged case needs attention. Calling one earlier choice less careful takes further argument."
         ],
         "mapping": [
-          "Beforehand → Both check the straps. The threshold looks flat.",
-          "Afterward → One worker earns praise. The other changes duties."
+          "Similar precautions → Both workers fastened two straps, tugged and shook the load.",
+          "Resultant luck → The second cart tipped with its straps intact and a panel corner hit the case.",
+          "A shifting verdict → The manager admitted that reversing the order might have earned Jay the praise."
         ],
         "boundary": "A photo cannot rule out every difference in handling. Prior knowledge of the danger would matter. Philosophers disagree about how far consequences should affect blame.",
         "reflection": "How would you judge a careless choice that happened to cause no damage?"
@@ -1974,40 +2114,50 @@
       ],
       "module": {
         "intro": "Two routes to one label",
-        "diagramTitle": "Does kiln two follow?",
+        "diagramTitle": "Writing “Kiln Two” twice. Which argument holds?",
         "diagramSteps": [
-          "Mark",
-          "Counterexample",
-          "Batch"
+          "State the direction",
+          "Test the converse",
+          "Find a premise about membership",
+          "Check the form",
+          "Check the premises"
         ],
         "diagramStepNotes": [
-          "Every piece from kiln two has a square.",
-          "A cup from kiln one has a square too.",
-          "The code puts the bowl in a batch fired entirely in kiln two."
+          "Every piece from kiln two in this display bears a white square. The kiln predicts the mark.",
+          "One marked piece from another kiln defeats the claim that a square guarantees kiln two.",
+          "Compare the bowl’s code with the register to check whether it belongs to Tuesday’s batch.",
+          "If the whole batch went into kiln two and this bowl belongs to it, both premises cannot be true with a false conclusion.",
+          "Verify the code and the firing record. Validity with true premises gives a sound argument."
         ],
         "mapping": [
-          "Mark → Every piece from kiln two has a square.",
-          "Batch → The code puts the bowl in a batch fired entirely in kiln two."
+          "Counterexample → A cup from kiln one carried a square for photography.",
+          "Evidence of membership → The tiny code near the base matched Tuesday’s entry.",
+          "Conclusion and grounds → The boy guessed two from his lucky number. The teacher still invited him to open the register."
         ],
         "boundary": "The code and record still need checking. A true conclusion by itself cannot guarantee sound reasoning.",
         "reflection": "Every club member has a library card. Does every library card holder have to be a club member?"
       },
       "moduleZh": {
         "intro": "同一张标签的两个理由",
-        "diagramTitle": "能从这里推到二号窑吗？",
+        "diagramTitle": "两次都写二号窑，哪一次理由站得住",
         "diagramSteps": [
-          "看印记",
-          "找反例",
-          "查批次"
+          "写清条件方向",
+          "检验倒过来的说法",
+          "改找能归类的前提",
+          "检查推理形式",
+          "再查前提真假"
         ],
         "diagramStepNotes": [
-          "二号窑的作品都有方块。",
-          "一号窑的杯子也有方块。",
-          "这只碗归入了整批都进二号窑的那一批。"
+          "这次二号窑的作品都有白方块。这条规则从窑号推出记号。",
+          "找一件有方块却出自别处的作品，就能推翻反向保证。",
+          "把碗底批号和登记册比对，确定这只碗是否属于周二那批。",
+          "若整批都进二号窑，碗也属于这批，两个前提都真时结论不可能错。",
+          "核准批号和整批窑号，推理有效且前提都真，论证才健全。"
         ],
         "mapping": [
-          "看印记 → 二号窑的作品都有方块。",
-          "查批次 → 这只碗归入了整批都进二号窑的那一批。"
+          "反例 → 一号窑的杯子也有白方块，因为要拍照。",
+          "归类依据 → 靠近碗底的小字与星期二那页的批号一致。",
+          "结论和理由 → 男孩靠幸运数字也猜中了二号，老师却还要请他翻登记册。"
         ],
         "boundary": "批号和记录本身仍要查准。结论碰巧为真，无法保证当初的理由成立。",
         "reflection": "所有社员都有借书证，有借书证的人就一定是社员吗？"

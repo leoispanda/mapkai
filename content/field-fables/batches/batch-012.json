@@ -31,20 +31,25 @@
       ],
       "moduleZh": {
         "intro": "菜筐回来了，筐里带走的东西呢？",
-        "diagramTitle": "园门内外的三条线",
+        "diagramTitle": "菜园养分的去路与来路",
         "diagramSteps": [
-          "往外",
-          "园内",
-          "往里"
+          "画出范围",
+          "追踪吸收",
+          "标出外流",
+          "追踪园内归还",
+          "另记外来补充"
         ],
         "diagramStepNotes": [
-          "豆子和豆藤运走，也带走其中的养分。",
-          "老根和落叶留在园里慢慢分解。",
-          "堆肥从外面送来，是另一路补充。"
+          "把菜园边界和观察的那段时间标在图上。",
+          "根吸收的养分进入豆苗各部分。",
+          "收走的豆子和运走的豆藤把部分养分带出菜园。",
+          "留下的老根和落叶分解，一些养分又能供根吸收。",
+          "从外面运进的有机物给园里增加另一条来源。"
         ],
         "mapping": [
-          "往外 → 豆子和豆藤运走，也带走其中的养分。",
-          "往里 → 堆肥从外面送来，是另一路补充。"
+          "空筐证据 → 厨房送回筐时，豆子已经不在里面。",
+          "分解迹象 → 去年的叶子只剩细筋，旧豆根一碰就碎。",
+          "跨界输入 → 弟弟还记得冬天从园外送来的那一车堆肥。"
         ],
         "boundary": "箭头只表示可能的去向，无法说明具体有多少养分、怎样变化、多久能被吸收。",
         "reflection": "树叶若全部扫走，原来哪一段路会少一部分养分？"
@@ -85,20 +90,25 @@
       ],
       "module": {
         "intro": "The basket came back. What about its contents?",
-        "diagramTitle": "Three lines at the gate",
+        "diagramTitle": "Where garden nutrients go and how they return",
         "diagramSteps": [
-          "Out",
-          "Within",
-          "In"
+          "Draw the boundary",
+          "Follow uptake",
+          "Mark exports",
+          "Follow local returns",
+          "Record outside inputs"
         ],
         "diagramStepNotes": [
-          "Harvested beans and removed vines carry nutrients away.",
-          "Old roots and leaves break down in the garden.",
-          "Compost brought through the gate is a separate input."
+          "Mark the garden limits and the period being tracked.",
+          "Nutrients absorbed by roots become part of the bean plants.",
+          "Harvested beans and vines carried away take some nutrients out of the garden.",
+          "Old roots and leaves decompose, making some nutrients available for uptake again.",
+          "Organic material brought in provides another source of nutrients."
         ],
         "mapping": [
-          "Out → Harvested beans and removed vines carry nutrients away.",
-          "In → Compost brought through the gate is a separate input."
+          "Empty basket → The kitchen sends the basket back without the beans.",
+          "Signs of decay → Veins remain in last year’s leaf. Old bean roots crumble at a touch.",
+          "External input → The younger brother remembers a winter load of compost arriving from outside."
         ],
         "boundary": "Arrows alone cannot tell us quantities, changes of form or how soon roots can use the nutrients.",
         "reflection": "If all the leaves were swept away, which route would lose some nutrients?"
@@ -164,20 +174,25 @@
       ],
       "moduleZh": {
         "intro": "为什么大洞留下，小缺口倒让人蹲了半天？",
-        "diagramTitle": "三排豆子，两天照片",
+        "diagramTitle": "从新叶缺口到下一次复查",
         "diagramSteps": [
-          "对照",
-          "局部处理",
-          "复看"
+          "记录基线",
+          "辨别新损伤",
+          "判断范围",
+          "选择相称措施",
+          "复查调整"
         ],
         "diagramStepNotes": [
-          "大洞昨天就有，木箱旁两片嫩叶新添了缺口。",
-          "新缺口附近发现毛毛虫，义工移走看见的几条，孩子绕开几株。",
-          "隔天没看到新损伤，仍要继续留意。"
+          "留下能认出同一片叶子的照片，注明时间和位置。",
+          "对照旧照查看新增的缺口和可能的原因。",
+          "检查邻近植株，约定哪些新变化值得扩大行动。",
+          "先针对有变化的局部安排处理，保留其余活动。",
+          "重复观察，按是否出现新损伤决定下一步。"
         ],
         "mapping": [
-          "对照 → 大洞昨天就有，木箱旁两片嫩叶新添了缺口。",
-          "复看 → 隔天没看到新损伤，仍要继续留意。"
+          "时间证据 → 手指能穿过的大洞，昨天就已经那么大。",
+          "局部线索 → 木箱边两片嫩叶新添缺口，翻过来都看见青虫。",
+          "行动条件 → 若隔排也添新缺口就腾出那排，次日比照未见新增。"
         ],
         "boundary": "叶洞可能有多种成因。短期没变化不能证明哪项措施单独起了作用。不同场所的行动条件也不同。",
         "reflection": "若明天另一排多出新缺口，还没发现虫，你会先比较哪些记录？"
@@ -212,20 +227,25 @@
       ],
       "module": {
         "intro": "Why leave a big hole alone and look closely at two small bites?",
-        "diagramTitle": "Three rows, two days of photos",
+        "diagramTitle": "From new leaf damage to follow-up",
         "diagramSteps": [
-          "Compare",
-          "Act locally",
-          "Check again"
+          "Set a baseline",
+          "Find new damage",
+          "Assess the extent",
+          "Match the response",
+          "Recheck and adjust"
         ],
         "diagramStepNotes": [
-          "The big hole was old. Two leaves by the box had new damage.",
-          "Caterpillars were nearby. A volunteer moved those she found. The children walked around a few plants.",
-          "No spread was visible the next day. Continue watching."
+          "Photograph recognizable leaves and record when and where they were seen.",
+          "Compare with earlier images and look for possible causes.",
+          "Inspect neighboring plants and agree on changes that would justify wider action.",
+          "Focus attention on the affected patch while keeping other activities going.",
+          "Look again for fresh damage before deciding what to do next."
         ],
         "mapping": [
-          "Compare → The big hole was old. Two leaves by the box had new damage.",
-          "Check again → No spread was visible the next day. Continue watching."
+          "Timing evidence → The hole big enough for a finger was already that large yesterday.",
+          "Local clues → Two young leaves by the box have fresh bites and caterpillars underneath.",
+          "Decision rule → Fresh damage in the next row would mean clearing it for inspection. The next day shows none."
         ],
         "boundary": "Holes have several possible causes. A brief pause in damage cannot isolate which action helped. Criteria differ across settings.",
         "reflection": "If another row had new bites tomorrow but no visible insects, what records would you compare first?"
@@ -285,22 +305,27 @@
       ],
       "moduleZh": {
         "intro": "少一篮的品种，怎么赢得了下一排地？",
-        "diagramTitle": "从篮子到小碟",
+        "diagramTitle": "产量和口味怎样一起选",
         "diagramSteps": [
-          "数收成",
-          "尝味道",
-          "再试"
+          "说清用途",
+          "用同一把尺量产量",
+          "单独比较口味",
+          "按用途取舍",
+          "留下复试机会"
         ],
         "diagramStepNotes": [
-          "同一周，两排分别有四篮和五篮能进厨房。",
-          "藏起品种名，十一人里有八人选了收成四篮的那种。",
-          "冷盘优先选它。两个品种都留盆试种，再比收成和风味。"
+          "先定要做什么、需要多少。",
+          "比较相同长度的种植行在同一周收下的可用果实。",
+          "用成熟度相近的果实，遮住品种名再尝。",
+          "先看哪些品种能满足用量，再比较其他重视的性状。",
+          "保留两种材料，下一季再比表现。"
         ],
         "mapping": [
-          "数收成 → 同一周，两排分别有四篮和五篮能进厨房。",
-          "再试 → 冷盘优先选它。两个品种都留盆试种，再比收成和风味。"
+          "数量门槛 → 凉拌只需三篮，四篮和五篮都够。",
+          "盲尝偏好 → 十一票中八票给了二号，揭晓后才知道它来自四篮那排。",
+          "复种比较 → 围栏边四个花盆，每种各分两个，明年再尝再数。"
         ],
-        "boundary": "只尝过两个果子，收成也只来自两排。环境会影响两项表现，不能据此认定好吃的总是结得少。",
+        "boundary": "这回只试了两排苗，每排只尝一个果子。环境也会影响收成和味道。要判断性状能否传给后代，还得看后代的表现。",
         "reflection": "如果冷盘必须有五篮，你会怎样重看这次选择？"
       },
       "referencesZh": [
@@ -340,22 +365,27 @@
       ],
       "module": {
         "intro": "How did the smaller harvest win a whole row?",
-        "diagramTitle": "From baskets to plates",
+        "diagramTitle": "Choosing for both yield and flavor",
         "diagramSteps": [
-          "Count",
-          "Taste",
-          "Retest"
+          "Define the use",
+          "Match yield measures",
+          "Test taste separately",
+          "Weight the traits",
+          "Keep a follow-up trial"
         ],
         "diagramStepNotes": [
-          "Four baskets and five fit for the kitchen in the same week.",
-          "With variety names hidden, eight of eleven tasters chose the four-basket variety.",
-          "It gets the salad row. Both varieties also get pots for another comparison of yield and flavor."
+          "Specify the dish and how much it needs.",
+          "Compare usable fruit from equal row lengths over the same harvest week.",
+          "Choose similarly ripe fruit and hide variety names during tasting.",
+          "First check which varieties meet the quantity requirement, then weigh other valued traits.",
+          "Retain both varieties to compare performance another season."
         ],
         "mapping": [
-          "Count → Four baskets and five fit for the kitchen in the same week.",
-          "Retest → It gets the salad row. Both varieties also get pots for another comparison of yield and flavor."
+          "Quantity threshold → The salad needs three baskets. Both four and five are enough.",
+          "Blind preference → Eight of eleven choose number two before learning it comes from the four-basket row.",
+          "Follow-up planting → Four pots along the fence give each variety two places for another harvest and tasting."
         ],
-        "boundary": "Two fruits and two rows offer limited evidence. Growing conditions affect both traits. Better taste needn’t mean a smaller crop.",
+        "boundary": "This trial covers two rows and one tasted fruit from each. Growing conditions affect both yield and flavor. Inheritance would require evidence from later generations.",
         "reflection": "If the salad required five baskets, how would you reconsider the choice?"
       },
       "references": [
@@ -419,20 +449,25 @@
       ],
       "moduleZh": {
         "intro": "最高的叶子和小绿点，哪一个长在红玉枝上？",
-        "diagramTitle": "一盆树，两处新绿",
+        "diagramTitle": "一根新梢从嫁接口哪边长出",
         "diagramSteps": [
-          "认接口",
-          "跟着叶子",
-          "再看枝梢"
+          "找到接口",
+          "区分两段",
+          "沿新梢追踪",
+          "核对起点",
+          "记录后续"
         ],
         "diagramStepNotes": [
-          "树干上的接缝标着两段相接的位置。",
-          "长梢从接口下方长出，属于砧木。",
-          "小芽在接口上方那段红玉接穗上。"
+          "在树干上辨认两段组织相接的位置。",
+          "下方带根的是砧木，上方接入的枝段是接穗。",
+          "从叶柄沿着枝条往回找到真正冒出的地方。",
+          "根据着生位置判断是哪一段发了芽。",
+          "把接口和新梢拍进同一张照片，留作以后比较。"
         ],
         "mapping": [
-          "认接口 → 树干上的接缝标着两段相接的位置。",
-          "再看枝梢 → 小芽在接口上方那段红玉接穗上。"
+          "高度错觉 → 最高的绿叶已过窗框横线，枝条却还要向下追。",
+          "砧木萌发 → 青条贴着树干跨过接缝，起点在缝下。",
+          "接穗萌芽 → 第十八张照片里爷爷圈出的，是红玉枝梢头一点绿。"
         ],
         "boundary": "接穗萌芽只是观察到的一步。单看一张照片无法确认嫁接能否长期成活，枝条高矮也不足以辨别品种。",
         "reflection": "如果长梢弯过接口上方才长出叶片，应该看叶子多高还是看哪里？"
@@ -475,20 +510,25 @@
       ],
       "module": {
         "intro": "Which bit of green belongs to the Jonathan twig?",
-        "diagramTitle": "Two spots of green in one pot",
+        "diagramTitle": "Where did the shoot begin on a grafted tree?",
         "diagramSteps": [
-          "Locate the join",
-          "Follow the leaf",
-          "Check the tip"
+          "Find the union",
+          "Identify the parts",
+          "Trace the shoot",
+          "Check the origin",
+          "Record changes"
         ],
         "diagramStepNotes": [
-          "The mark on the trunk shows where the parts meet.",
-          "The long shoot starts below the join, on the rootstock.",
-          "The tiny bud is on the Jonathan scion above the join."
+          "Locate the join between the two pieces of the tree.",
+          "The rooted part below is the rootstock. The attached twig above is the scion.",
+          "Follow the leaf stalk and shoot back to the point where it emerged.",
+          "Use that point to identify which part produced the growth.",
+          "Photograph the shoot and union together for comparison over time."
         ],
         "mapping": [
-          "Locate the join → The mark on the trunk shows where the parts meet.",
-          "Check the tip → The tiny bud is on the Jonathan scion above the join."
+          "Misleading height → The highest leaf clears the window bar, but its shoot runs much farther down.",
+          "Rootstock shoot → The shoot crosses the join and starts below it.",
+          "Scion growth → On photo eighteen Grandpa circles a speck of green at the tip of the Jonathan twig."
         ],
         "boundary": "One photograph of a bud cannot establish long-term graft success. Height alone cannot identify the variety.",
         "reflection": "If a long shoot arches over the join before putting out leaves, where would you look to identify it?"
@@ -554,20 +594,25 @@
       ],
       "moduleZh": {
         "intro": "三步之内，哪些变化看得见？",
-        "diagramTitle": "两条红丝带",
+        "diagramTitle": "三步之内的两种微气候",
         "diagramSteps": [
-          "门口",
-          "玻璃窗前",
-          "对调小盆"
+          "选定小地点",
+          "同步观察",
+          "统一起点",
+          "交换位置",
+          "区分结论"
         ],
         "diagramStepNotes": [
-          "丝带动得多，台阶上的影子先到这里。",
-          "下午阳光停留得久，丝带动得少。",
-          "相似的花盆和土，同量浇水，先干的土面仍在窗边。"
+          "在同一片地方选出两个可能受风、受光不同的位置。",
+          "在相近时刻比较丝带、日照和阴影的变化。",
+          "用相似的花盆、土和植株，给同样多的水。",
+          "把两盆互换，再看哪边的土表先干。",
+          "若差别跟着位置走，就再追问哪些局部条件在起作用。"
         ],
         "mapping": [
-          "门口 → 丝带动得多，台阶上的影子先到这里。",
-          "对调小盆 → 相似的花盆和土，同量浇水，先干的土面仍在窗边。"
+          "风的线索 → 门口刘海挠鼻子，红丝带也动得多。",
+          "日照差异 → 门口台阶先落进影子，窗前到四点仍有阳光。",
+          "换位结果 → 调换花盆后各浇一杯，先干的土表又在玻璃窗边。"
         ],
         "boundary": "记录限于这几个下午。日照和风等同时有差别，还分不清每个因素的影响。",
         "reflection": "若冬天太阳照进门里，哪些观察值得重做？"
@@ -608,20 +653,25 @@
       ],
       "module": {
         "intro": "What changes in three steps?",
-        "diagramTitle": "Two red ribbons",
+        "diagramTitle": "Two microclimates three steps apart",
         "diagramSteps": [
-          "Door",
-          "Window",
-          "Swap pots"
+          "Pick nearby sites",
+          "Observe together",
+          "Match the pots",
+          "Swap locations",
+          "Separate conclusions"
         ],
         "diagramStepNotes": [
-          "The ribbon moves more. Shade reaches the steps here first.",
-          "Sunlight stays longer in the afternoon and the ribbon moves less.",
-          "With similar pots and soil and equal watering, the surface still dries first by the window."
+          "Choose spots that may differ in wind or exposure to sunlight.",
+          "Compare ribbon movement, sunlight and shade at matching times.",
+          "Use similar pots, soil and plants with equal amounts of water.",
+          "Exchange the pots and compare where the surface dries first.",
+          "If the effect follows the site, investigate which local conditions contribute."
         ],
         "mapping": [
-          "Door → The ribbon moves more. Shade reaches the steps here first.",
-          "Swap pots → With similar pots and soil and equal watering, the surface still dries first by the window."
+          "Air movement → Hair tickles a nose by the door, where the ribbon also moves more.",
+          "Sun exposure → The steps fall into shade first. Sunlight still reaches the window at four.",
+          "Swap result → After a swap and a cup of water each, the surface by the glass dries first again."
         ],
         "boundary": "The observations cover a few afternoons. Several conditions vary at once, so their individual effects remain uncertain.",
         "reflection": "If winter sun reaches inside the door, which observations would you repeat?"
@@ -713,44 +763,82 @@
       },
       "moduleZh": {
         "intro": "第一朵梨花，能记在星期几？",
-        "diagramTitle": "梨园本子上的三格",
+        "diagramTitle": "用观察记录给开花时间画一个范围",
         "diagramSteps": [
-          "星期二",
-          "星期三",
-          "星期四"
+          "固定观察对象",
+          "定好观察标准",
+          "连续记录",
+          "夹出时间范围",
+          "据实调整安排"
         ],
         "diagramStepNotes": [
-          "看过，只有花苞。",
-          "没有观察，不能填写没开花。",
-          "第一次见到张开并能看见花心的花，记下观察时间。"
+          "给不同品种的树挂牌，分别记下每棵树的变化。",
+          "区分花苞、花心已经露出的花和满树盛开。",
+          "写明哪天看了、看见什么，把缺看的日子留空。",
+          "比较上次只见花苞和首次见花的时间，给开花划出范围。",
+          "按各排当年的开花进度协调蜂箱到园时间。"
         ],
         "mapping": [
-          "星期二 → 看过，只有花苞。",
-          "星期四 → 第一次见到张开并能看见花心的花，记下观察时间。"
+          "年份差异 → 挂历上写四月十二，那年三月半个园子已白了。",
+          "记录空缺 → 星期二还都是花苞，星期三排练没去，星期四第一次见花。",
+          "实际应用 → 爷爷和养蜂人商量按早晚分两趟运蜂箱。"
         ],
         "boundary": "只能把开花时间缩到两次观察之间。一年的记录无法确定开花、霜冻和收成之间各有什么影响。",
-        "reflection": "若早开的树和晚开的树混在一栏，明年回头看时会少了什么？"
+        "reflection": "早开和晚开的梨树若都写成同一天，明年约蜂箱时会少哪条线索？"
       },
       "module": {
         "intro": "Which day belongs in the notebook?",
-        "diagramTitle": "Three entries in a pear orchard",
+        "diagramTitle": "Bracketing the date a flower opened",
         "diagramSteps": [
-          "Tuesday",
-          "Wednesday",
-          "Thursday"
+          "Follow the same trees",
+          "Define the stages",
+          "Record each visit",
+          "Bound the event",
+          "Adjust the schedule"
         ],
         "diagramStepNotes": [
-          "Checked. Buds only.",
-          "No visit. That cannot count as no flowers.",
-          "First sighting of an open flower with the center visible. Record the observation."
+          "Tag trees of different varieties and keep a record for each.",
+          "Distinguish swollen buds, an open flower with its center visible and full bloom.",
+          "Note what was seen and leave unobserved days blank.",
+          "Use the last buds-only visit and the first sighting of a flower to bracket opening.",
+          "Coordinate hive deliveries with bloom across the rows this season."
         ],
         "mapping": [
-          "Tuesday → Checked. Buds only.",
-          "Thursday → First sighting of an open flower with the center visible. Record the observation."
+          "Yearly variation → The calendar says April 12. That year half the orchard is white in March.",
+          "Gap in observation → Only buds on Tuesday, rehearsal on Wednesday and a first sighting on Thursday.",
+          "Practical use → Granddad and the beekeeper arrange two deliveries for earlier and later bloom."
         ],
         "boundary": "The flower opened sometime between visits. A single season cannot establish the separate effects of bloom timing and frost on harvest.",
-        "reflection": "What would be lost if the early and late trees shared a single record?"
-      }
+        "reflection": "If early and late pear trees shared one bloom date in the notebook, what clue would be lost when scheduling next year’s hives?"
+      },
+      "referencesZh": [
+        {
+          "id": "batch-012-L113-1",
+          "citation": "Why phenology?",
+          "url": "https://www.usanpn.org/about/phenology",
+          "use": "物候研究怎样描述生物随季节发生的变化。"
+        },
+        {
+          "id": "batch-012-L113-2",
+          "citation": "Nature's Notebook documentation",
+          "url": "https://www.usanpn.org/node/223",
+          "use": "如何用约定的标准记录观察日期和物候阶段。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-012-L113-1",
+          "citation": "Why phenology?",
+          "url": "https://www.usanpn.org/about/phenology",
+          "use": "The seasonal events studied in phenology."
+        },
+        {
+          "id": "batch-012-L113-2",
+          "citation": "Nature's Notebook documentation",
+          "url": "https://www.usanpn.org/node/223",
+          "use": "Consistent definitions and dated observations of seasonal stages."
+        }
+      ]
     },
     {
       "id": "0821-sustainable-yield",
@@ -783,20 +871,25 @@
       ],
       "moduleZh": {
         "intro": "九张长凳卡，为什么先收起一张？",
-        "diagramTitle": "活树里的木材体积",
+        "diagramTitle": "活木材存量怎样随采伐改变",
         "diagramSteps": [
-          "开局",
-          "今年",
-          "取用"
+          "定下核算对象",
+          "估计生长量",
+          "扣除自然损失",
+          "试算采伐量",
+          "复查下一期"
         ],
         "diagramStepNotes": [
-          "活树的木材相当于一百块。",
-          "预计生长十二块，扣掉自然死亡的四块，净增八块。",
-          "取九块剩九十九，取八块才回到一百。"
+          "用相同体积单位记录期初活树中的木材。",
+          "估算这段时间活树能增加多少木材。",
+          "从生长量中减去因树木死亡退出活木存量的部分。",
+          "期初存量加净增量，再减去本期取走的部分。",
+          "重新调查幼树补充和老树生长，再估计未来供给。"
         ],
         "mapping": [
-          "开局 → 活树的木材相当于一百块。",
-          "取用 → 取九块剩九十九，取八块才回到一百。"
+          "净增长 → 预计长12块，自然死亡扣掉4块，净增8块。",
+          "存量变化 → 原有100块，做九张凳子剩99块，做八张能留100块。",
+          "未来不确定 → 下一页树苗底下全是问号，红帽子那张卡先装进袋里。"
         ],
         "boundary": "一期持平还不能保证长期供给和生态状况。以后生长量、年龄结构和幼树能否接替都要再看。",
         "reflection": "若下一期只新长十块，仍因自然死亡少四块，再取八块会怎样？"
@@ -832,20 +925,25 @@
       ],
       "module": {
         "intro": "Why put one of nine bench cards away?",
-        "diagramTitle": "Volume in living trees",
+        "diagramTitle": "How harvest changes the stock of living wood",
         "diagramSteps": [
-          "Start",
-          "This year",
-          "Take"
+          "Define the stock",
+          "Estimate growth",
+          "Subtract natural loss",
+          "Try a harvest level",
+          "Review the next period"
         ],
         "diagramStepNotes": [
-          "The living trees contain a hundred blocks’ worth of wood.",
-          "Twelve blocks of expected growth less four lost to natural mortality gives eight net.",
-          "Taking nine leaves ninety-nine. Taking eight returns the total to a hundred."
+          "Use one volume unit for the wood in living trees at the start.",
+          "Estimate the wood added by growth during the period.",
+          "Deduct wood leaving the live stock when trees die.",
+          "Add net growth to opening stock and subtract the harvest.",
+          "Survey how young trees establish and older trees grow before forecasting supply again."
         ],
         "mapping": [
-          "Start → The living trees contain a hundred blocks’ worth of wood.",
-          "Take → Taking nine leaves ninety-nine. Taking eight returns the total to a hundred."
+          "Net growth → Twelve blocks of growth less four lost to mortality gives eight.",
+          "Stock change → Starting at 100, nine benches leave 99 blocks. Eight leave 100.",
+          "Future uncertainty → Question marks sit under the seedlings. The card with the red hat waits in a sleeve."
         ],
         "boundary": "A steady volume for one period guarantees neither future supply nor ecological condition. Future growth, age structure and the next generation of trees matter.",
         "reflection": "If next period brings ten blocks of growth and four of natural loss, what happens if the park takes eight?"
@@ -904,20 +1002,25 @@
       ],
       "moduleZh": {
         "intro": "同一根木桩旁，十年间多了哪些邻居？",
-        "diagramTitle": "春末的照片",
+        "diagramTitle": "固定视角怎样看见群落变化",
         "diagramSteps": [
-          "早期",
-          "后来",
-          "现在"
+          "建立参照",
+          "辨认早期群落",
+          "追踪新成员",
+          "观察环境变化",
+          "重画分布"
         ],
         "diagramStepNotes": [
-          "木桩旁有一大片矮草。",
-          "记录里出现灌木和小树，有的能年年认出来，有的后来难找。",
-          "枝叶遮住更多地面，明亮的地方还能看到小片草地。"
+          "选同一地点、视角和季节，减少照片之间无关的差异。",
+          "记录原有植物和地面覆盖情况。",
+          "逐年对照照片与记录，看哪些植物出现、留下或难以再辨认。",
+          "树冠扩大会改变地面能得到阳光的位置。",
+          "比较草、灌木和树木如今各占哪里，留下下一次观察点。"
         ],
         "mapping": [
-          "早期 → 木桩旁有一大片矮草。",
-          "现在 → 枝叶遮住更多地面，明亮的地方还能看到小片草地。"
+          "时间参照 → 停割后每到春末，都从刻着“草”的木桩旁朝同一方向拍。",
+          "生长轨迹 → 草地边先见灌木，后来小树中有几棵年年能认出来。",
+          "空间变化 → 孩子最后用两只手框住枝叶间漏光处的一小片草。"
         ],
         "boundary": "照片只支持这里的变化。将来会不会成林还受扰动、水分、种子来源和管理影响。",
         "reflection": "如果下一年又开始割草，再过几年你会在同一角度比较什么？"
@@ -958,20 +1061,25 @@
       ],
       "module": {
         "intro": "Which neighbors arrived beside the stake?",
-        "diagramTitle": "Late spring photographs",
+        "diagramTitle": "Watching a plant community change from one spot",
         "diagramSteps": [
-          "Early",
-          "Later",
-          "Now"
+          "Set a reference",
+          "Record the baseline",
+          "Track arrivals",
+          "Watch conditions change",
+          "Map the new pattern"
         ],
         "diagramStepNotes": [
-          "Low grass covers much of the ground.",
-          "Records show shrubs and young trees. Some can be followed year after year, others become hard to find.",
-          "Wider shade covers the ground. Patches of grass remain in the light."
+          "Use the same place, camera direction and season to reduce unrelated differences.",
+          "Note the plants present and how they cover the ground.",
+          "Use annual photos and notes to see which plants appear, persist or become hard to identify.",
+          "Spreading crowns shift where sunlight reaches the ground.",
+          "Compare the present locations of grasses, shrubs and trees and keep the observation point."
         ],
         "mapping": [
-          "Early → Low grass covers much of the ground.",
-          "Now → Wider shade covers the ground. Patches of grass remain in the light."
+          "Time reference → After mowing stops, each late-spring photo faces the same way beside the marked stake.",
+          "Growth history → Shrubs appear at the edge. Several young trees can later be followed year by year.",
+          "Spatial change → A child frames a tiny patch of grass in the light between branches."
         ],
         "boundary": "The photos describe one site. Future disturbance, water, seed sources and management can all influence whether it becomes woodland.",
         "reflection": "If mowing resumed next year, what would you compare from this same angle in a few years?"
@@ -1038,20 +1146,25 @@
       ],
       "moduleZh": {
         "intro": "照片的背面和调查记录各补上什么？",
-        "diagramTitle": "一张黑，两张绿",
+        "diagramTitle": "同一场林火留下的不同地面",
         "diagramSteps": [
-          "看地图",
-          "查记录",
-          "比旧照"
+          "定位照片",
+          "区分范围和影响",
+          "查证绿色来源",
+          "分层比较变化",
+          "保留地点差异"
         ],
         "diagramStepNotes": [
-          "三个拍照地点都在同一次林火的测绘范围里。",
-          "贴地的绿叶里，有一小片原来的植物没烧到。",
-          "另一处树冠仍绿，下方落叶和部分小草却变少了。"
+          "先用日期和地图判断各张照片代表哪一处。",
+          "同在火场边界内，局部受火情况仍可能不同。",
+          "对照现场记录，分清原有植物留存和后来长出的绿色。",
+          "在同一点比较火前火后的树冠、地表植物和落叶。",
+          "逐处描述变化，另找证据判断燃烧时的强度。"
         ],
         "mapping": [
-          "看地图 → 三个拍照地点都在同一次林火的测绘范围里。",
-          "比旧照 → 另一处树冠仍绿，下方落叶和部分小草却变少了。"
+          "空间范围 → 黑色短梗和贴地绿叶的照片同日拍摄，两个圆点都在图内。",
+          "未烧到的斑块 → 调查记录认出那一小片老植物还在。",
+          "层次差异 → 另一处树梢依然绿，旧照里地上的落叶和几种草却多得多。"
         ],
         "boundary": "单张照片无法分别确认幸存与新长，也不能推算燃烧强度或代表整片地方的恢复情况。",
         "reflection": "若明年同一处又多了些绿叶，要比较哪些资料才能知道发生了什么变化？"
@@ -1094,20 +1207,25 @@
       ],
       "module": {
         "intro": "What do the map and field notes add?",
-        "diagramTitle": "One black picture, two green ones",
+        "diagramTitle": "Different ground conditions after one fire",
         "diagramSteps": [
-          "Map",
-          "Notes",
-          "Earlier photo"
+          "Locate the images",
+          "Separate area and impact",
+          "Check the source of green",
+          "Compare layers",
+          "Preserve local differences"
         ],
         "diagramStepNotes": [
-          "All three photo points sit inside one mapped fire perimeter.",
-          "A small patch of the original low plants escaped burning.",
-          "Elsewhere the crowns stayed green but leaf litter and some low plants declined."
+          "Use dates and maps to establish which site each photograph represents.",
+          "Local effects can vary within one mapped fire perimeter.",
+          "Consult field notes to distinguish surviving plants from subsequent growth.",
+          "At the same spot, compare crowns, ground plants and litter before and after the fire.",
+          "Describe each site separately. Fire intensity needs its own evidence."
         ],
         "mapping": [
-          "Map → All three photo points sit inside one mapped fire perimeter.",
-          "Earlier photo → Elsewhere the crowns stayed green but leaf litter and some low plants declined."
+          "Spatial extent → Black stalks and low green leaves appear in photos taken the same day. Both dots lie inside the perimeter.",
+          "Unburned patch → Field notes identify original plants that escaped burning.",
+          "Different layers → Elsewhere treetops stay green, but older photos show much more litter and several kinds of grass."
         ],
         "boundary": "One photograph cannot distinguish survival from new growth, measure fire intensity or describe recovery across the whole site.",
         "reflection": "If more green leaves appear here next year, what records would help explain the change?"
@@ -1176,23 +1294,28 @@
       ],
       "moduleZh": {
         "intro": "换个起点，还能每轮回到原位吗？",
-        "diagramTitle": "先让湖里发生变化，再取二十五格",
+        "diagramTitle": "从净增长曲线找能重复的最大收获",
         "diagramSteps": [
-          "二十格",
-          "五十格",
-          "八十格"
+          "选定起点",
+          "计算自然净增",
+          "比较不同存量",
+          "找出曲线最高点",
+          "检验能否重复"
         ],
         "diagramStepNotes": [
-          "增加十六到三十六，取完剩十一。",
-          "增加二十五到七十五，取完剩五十。",
-          "增加十六到九十六，取完剩七十一。"
+          "每轮先记鱼的总重量，用格数表示。",
+          "把生长、新增和自然死亡合起来，得到取鱼前的变化量。",
+          "鱼少时繁殖来源少，太挤时资源受限，净增量随起点改变。",
+          "在游戏的固定条件下，五十格起步带来最大的单轮净增量。",
+          "取走等于净增的量，核对下一轮能否从相同存量开始。"
         ],
         "mapping": [
-          "二十格 → 增加十六到三十六，取完剩十一。",
-          "八十格 → 增加十六到九十六，取完剩七十一。"
+          "低存量 → 20格只添16格，若取25格就剩11格。",
+          "增长峰值 → 50格长到75格，取25格又回到50格。",
+          "拥挤限制 → 80格也只添16格，同样取25格剩71格。"
         ],
         "boundary": "模型把环境和顺序固定。真实决策还要评估当前种群、环境、不确定性和其他生态影响，不能照搬游戏数字定配额。",
-        "reflection": "若从二十格开始只取十六格，这一轮结束时有多少？"
+        "reflection": "从20格开始，这轮取16格还剩多少？想把每轮的收获提高到25格，为什么得先让湖里的鱼多起来？"
       },
       "referencesZh": [
         {
@@ -1234,23 +1357,28 @@
       ],
       "module": {
         "intro": "Do other starting levels return to their marks?",
-        "diagramTitle": "Natural change first, then take twenty-five bars",
+        "diagramTitle": "Finding the largest repeatable yield on a growth curve",
         "diagramSteps": [
-          "Twenty",
-          "Fifty",
-          "Eighty"
+          "Choose a starting stock",
+          "Calculate net growth",
+          "Compare stock levels",
+          "Find the peak",
+          "Test repeatability"
         ],
         "diagramStepNotes": [
-          "Gain sixteen to reach thirty-six. Eleven remain.",
-          "Gain twenty-five to reach seventy-five. Fifty remain.",
-          "Gain sixteen to reach ninety-six. Seventy-one remain."
+          "Count the fish biomass in blocks at the start of a round.",
+          "Combine growth, additions and natural deaths before removing any fish.",
+          "Few fish limit reproduction. Crowding limits resources. Net growth varies with starting stock.",
+          "Under the game’s fixed conditions, a start at fifty gives the largest net gain per round.",
+          "Remove the net gain and check whether the next round starts at the same stock."
         ],
         "mapping": [
-          "Twenty → Gain sixteen to reach thirty-six. Eleven remain.",
-          "Eighty → Gain sixteen to reach ninety-six. Seventy-one remain."
+          "Low stock → 20 gains 16. Removing 25 leaves 11.",
+          "Peak growth → 50 grows to 75. Taking 25 restores 50.",
+          "Crowding → 80 also gains only 16. Taking 25 leaves 71."
         ],
         "boundary": "The game fixes conditions and event order. Real decisions consider population status, environment, uncertainty and ecological impacts. Game numbers cannot set a quota.",
-        "reflection": "What remains after one round starting at twenty and taking only sixteen?"
+        "reflection": "Starting at 20 blocks, how many remain after taking 16 this round? Why would the stock have to build up before a steady harvest of 25 could begin?"
       },
       "references": [
         {
@@ -1313,20 +1441,25 @@
       ],
       "moduleZh": {
         "intro": "上岸的重量一样，还有什么值得问？",
-        "diagramTitle": "餐馆里的三份材料",
+        "diagramTitle": "从上岸的鱼追到海上的兼捕",
         "diagramSteps": [
-          "报价",
-          "随船记录",
-          "海鸟照片"
+          "分清捕捞对象",
+          "补上海上记录",
+          "跟踪放回结果",
+          "检查可比性",
+          "联系食物关系"
         ],
         "diagramStepNotes": [
-          "能比较购买同种鱼的费用。",
-          "一条船有意外捕获和放回的记录，另一条船缺少这部分资料。",
-          "同种小鱼也是海鸟的食物。"
+          "先确定打算捕捞的种类，再查还有哪些生物意外上了船。",
+          "查阅船上观察资料，补足码头称重单看不到的部分。",
+          "分开记录放回那一刻的情况与之后是否存活。",
+          "核对两边的作业条件、记录覆盖和观察时长。",
+          "考虑这些生物在其他动物的食物中占什么位置。"
         ],
         "mapping": [
-          "报价 → 能比较购买同种鱼的费用。",
-          "海鸟照片 → 同种小鱼也是海鸟的食物。"
+          "上岸量的局限 → 同种鱼重量差不多，老船却只有过秤单。",
+          "去向未知 → 新船照片里的小银鱼放回时还会游，纸背没有后续记录。",
+          "生态联系 → 海鸟照片下的鱼名，和船上记录里那条小鱼一样。"
         ],
         "boundary": "一次观察估不出兼捕频率，空白不能记成零。比较影响要看观察覆盖、对象和条件是否相近。",
         "reflection": "如果两船都有记录，一条船只记过一趟，另一条记了一整年，能直接比总数吗？"
@@ -1374,20 +1507,25 @@
       ],
       "module": {
         "intro": "What can equal landed weights leave out?",
-        "diagramTitle": "Three clues in a restaurant",
+        "diagramTitle": "Following a catch beyond the landing slip",
         "diagramSteps": [
-          "Quote",
-          "Observer notes",
-          "Bird photograph"
+          "Identify the target",
+          "Add at-sea records",
+          "Track release outcomes",
+          "Check comparability",
+          "Trace food relationships"
         ],
         "diagramStepNotes": [
-          "Compare prices for the fish on the menu.",
-          "One boat has records of accidental catch and release. Equivalent records are missing for the other.",
-          "That kind of fish also feeds seabirds."
+          "Determine what the crew meant to catch and what else came aboard incidentally.",
+          "Consult observers’ notes for what the dock scales miss.",
+          "Separate the condition at release from evidence of later survival.",
+          "Compare operating conditions, observation coverage and duration.",
+          "Consider the role those organisms play in other animals’ diets."
         ],
         "mapping": [
-          "Quote → Compare prices for the fish on the menu.",
-          "Bird photograph → That kind of fish also feeds seabirds."
+          "Landing limits → Similar weights of the target fish arrive, but only weighing slips are available for the regular boat.",
+          "Unknown outcome → The silver fish swims at release. The back of the new boat’s record is blank.",
+          "Food link → The caption beneath the seabird names the same fish as the observer’s record."
         ],
         "boundary": "One sighting cannot establish a rate. Missing data cannot count as zero. Comparisons need similar coverage, subjects and conditions.",
         "reflection": "If one boat had records for a single trip and the other for a whole year, could you compare raw totals?"
@@ -1461,20 +1599,25 @@
       ],
       "moduleZh": {
         "intro": "谁能在晚班表上签字，月底谁来改？",
-        "diagramTitle": "回港单的三个时刻",
+        "diagramTitle": "从共同排班到共同复核",
         "diagramSteps": [
-          "商量",
-          "执行",
-          "复核"
+          "识别缺口",
+          "确定决定权",
+          "协商时段",
+          "分担执行",
+          "约定复核"
         ],
         "diagramStepNotes": [
-          "渔业站、早班组和晚班组代表一起看回港时段，同意后签字。",
-          "船员分组轮值，站里发布安排、值班、整理登记。",
-          "月底三方把回港名单和登记单对起来，再决定是否调整。"
+          "将回港时间和收单时段对照，区分没交单和没有渔获。",
+          "明确站里和两组使用者可以共同决定哪些事。",
+          "比较早晚回港的需要，在共同认可的地点和时段收单。",
+          "船员轮值协助，站里负责通知、值班和整理记录。",
+          "月底对照回港名单和收单情况，再共同决定是否调整。"
         ],
         "mapping": [
-          "商量 → 渔业站、早班组和晚班组代表一起看回港时段，同意后签字。",
-          "复核 → 月底三方把回港名单和登记单对起来，再决定是否调整。"
+          "漏报线索 → 弟弟单子还在口袋里，登记簿上的空格不能填零。",
+          "共享决定权 → 早班、晚班代表和站长三方都在新表上签字。",
+          "首次检验 → 晚班头一天弟弟终于交了单，还得等月底看其他船的情况。"
         ],
         "boundary": "只收到一张单，无法断定缺报问题已经解决。共同决定的范围和具体职责因地而异。",
         "reflection": "若晚班只由一组船员帮着收单，能证明他们有权决定时段吗？"
@@ -1518,20 +1661,25 @@
       ],
       "module": {
         "intro": "Who signs the schedule and who can change it?",
-        "diagramTitle": "Three moments in the life of a form",
+        "diagramTitle": "Sharing decisions from scheduling to review",
         "diagramSteps": [
-          "Agree",
-          "Carry out",
-          "Review"
+          "Identify missing reports",
+          "Define authority",
+          "Negotiate hours",
+          "Share the work",
+          "Agree on review"
         ],
         "diagramStepNotes": [
-          "The office and both crew groups compare arrivals. All three representatives sign.",
-          "Crews share shifts. The office posts the schedule, staffs the window and files forms.",
-          "At month’s end all three compare arrivals with submissions and reconsider the schedule."
+          "Compare arrivals with collection hours and distinguish a missing form from zero catch.",
+          "Specify what the office and the two user groups may decide together.",
+          "Balance early and late arrivals at a jointly agreed place and time.",
+          "Crews help in shifts. The office posts the schedule, staffs the window and organizes records.",
+          "At month’s end compare arrivals with submissions and reconsider the schedule together."
         ],
         "mapping": [
-          "Agree → The office and both crew groups compare arrivals. All three representatives sign.",
-          "Review → At month’s end all three compare arrivals with submissions and reconsider the schedule."
+          "Reporting gap → The form is still in the brother’s pocket. His blank entry cannot be called zero.",
+          "Shared authority → The early and late crew representatives and the station head all sign.",
+          "First check → The brother submits on the first evening. The full comparison still awaits month’s end."
         ],
         "boundary": "One accepted form cannot prove missing reports are resolved. Powers and duties differ across arrangements.",
         "reflection": "If a crew group helps collect forms, does that alone give it authority to set the hours?"
@@ -1595,20 +1743,25 @@
       ],
       "moduleZh": {
         "intro": "把几个人的地图和观察放在一起，能多看见什么？",
-        "diagramTitle": "三个长椅位置",
+        "diagramTitle": "一条游园路线牵动的三种需要",
         "diagramSteps": [
-          "羊栏边",
-          "池塘边",
-          "前院"
+          "看人的活动",
+          "看动物的选择",
+          "看环境恢复",
+          "合并现场信息",
+          "共同调整"
         ],
         "diagramStepNotes": [
-          "外婆能歇脚，排队的人却会靠近山羊退回小院的转角。",
-          "雨水拦路，绕行可能压到嫩苗。",
-          "干路避开塘岸和羊栏，外婆多走几步，每组少进几个人。"
+          "沿实际路线找出游客要休息、排队和推车的地方。",
+          "观察山羊怎样从人群附近退回安静处。",
+          "雨后重走路线，查看绕行会踩到哪些新苗。",
+          "把人的路、动物通道和恢复中的岸边放进同一张图。",
+          "改动座位、路线和每组人数，再观察各方能否使用。"
         ],
         "mapping": [
-          "羊栏边 → 外婆能歇脚，排队的人却会靠近山羊退回小院的转角。",
-          "前院 → 干路避开塘岸和羊栏，外婆多走几步，每组少进几个人。"
+          "动物空间 → 篱笆转角正通往小院，长椅旁的队伍会堵住这里。",
+          "环境联系 → 池塘边小路积水，车轮前的干地刚长出两片叶。",
+          "共同取舍 → 外婆愿意多走到前院，又提醒门窄，于是每组少进几个人。"
         ],
         "boundary": "一次试走只说明当时的情况。天气、人流或场地变化后，各方还得一起复核。",
         "reflection": "如果开门那天前院也积了水，应该请谁一起重看路线？"
@@ -1648,20 +1801,25 @@
       ],
       "module": {
         "intro": "What do the different maps and observations reveal together?",
-        "diagramTitle": "Three places to sit",
+        "diagramTitle": "Three needs along one farm route",
         "diagramSteps": [
-          "Goat pen",
-          "Pond",
-          "Front yard"
+          "Observe visitors",
+          "Observe animal choice",
+          "Check habitat recovery",
+          "Combine observations",
+          "Adjust together"
         ],
         "diagramStepNotes": [
-          "Grandma could rest. The line would gather by the goats’ retreat.",
-          "Visitors avoiding a puddle could crush new plants.",
-          "A dry path avoids both spots. Grandma walks farther and groups shrink."
+          "Follow the actual route to see where people rest, line up and push a stroller.",
+          "Watch how goats leave the crowd for a quiet retreat.",
+          "Walk after rain to see where a detour might crush seedlings.",
+          "Map visitor paths, animal passages and recovering banks together.",
+          "Change seating, routes and group size, then watch how each works in use."
         ],
         "mapping": [
-          "Goat pen → Grandma could rest. The line would gather by the goats’ retreat.",
-          "Front yard → A dry path avoids both spots. Grandma walks farther and groups shrink."
+          "Animal space → The fence corner leads to the goats’ yard. A line by the bench would block it.",
+          "Environmental link → A puddle diverts wheels toward a two-leaf seedling on dry ground.",
+          "Shared trade-off → Grandma accepts the longer walk to the front yard but points out the narrow gate. Groups get smaller."
         ],
         "boundary": "One trial walk covers particular conditions. Weather, crowds or site changes call for another look together.",
         "reflection": "If the front yard flooded on opening day, who could help reconsider the route?"
@@ -1726,22 +1884,27 @@
       ],
       "moduleZh": {
         "intro": "蓝卡一样多，两只白兔的遭遇为什么不同？",
-        "diagramTitle": "两块游戏板",
+        "diagramTitle": "相同的免疫比例，不同的间接保护",
         "diagramSteps": [
-          "起点",
-          "第一块",
-          "第二块"
+          "区分自身状态",
+          "确定接触关系",
+          "找出起点",
+          "比较能否到达",
+          "解释间接保护"
         ],
         "diagramStepNotes": [
-          "每块板都有十张卡。红点标在一张白卡上。",
-          "两张白卡直接相连，红片到达白兔。",
-          "每条可走的路上都有蓝卡，红片被挡住。"
+          "模型中蓝卡有免疫力，白卡仍然易感。",
+          "只沿卡片间已有的连线考虑接触。",
+          "从带红点的白卡开始，沿连线观察红片能走到哪里。",
+          "直接相连时红片可达，遇到蓝卡时它在这条路上停下。",
+          "若所有路径都被挡住，白兔这轮不会遇到红片，自身状态仍相同。"
         ],
         "mapping": [
-          "起点 → 每块板都有十张卡。红点标在一张白卡上。",
-          "第二块 → 每条可走的路上都有蓝卡，红片被挡住。"
+          "比例相同 → 两块板各有十张卡，其中八张蓝、两张白。",
+          "接触差异 → 姐姐板上的两张白卡之间有一条直通的线。",
+          "保护来源 → 另一块板连角落的绕路也被蓝卡挡住，兔子爪尖依然是白的。"
         ],
-        "boundary": "游戏规定蓝卡完全阻断传播。现实中免疫作用和接触方式各异，八成只是图里的例子。",
+        "boundary": "游戏里的蓝卡能完全挡住红片。现实中的免疫保护程度和接触方式各异，图中的八成不能用作通用门槛。",
         "reflection": "白兔这轮没碰到红片，能说明它自己获得了免疫力吗？"
       },
       "referencesZh": [
@@ -1774,22 +1937,27 @@
       ],
       "module": {
         "intro": "Same blue count, different outcomes for the rabbits. Why?",
-        "diagramTitle": "Two game boards",
+        "diagramTitle": "Same immune share, different indirect protection",
         "diagramSteps": [
-          "Start",
-          "First board",
-          "Second board"
+          "Read the colors",
+          "Read the contacts",
+          "Locate the start",
+          "Compare reachability",
+          "Explain indirect protection"
         ],
         "diagramStepNotes": [
-          "Each board has ten cards. A red dot marks one white card.",
-          "The two white cards connect directly. Red reaches the rabbit.",
-          "Every possible path meets a blue card, so red stops."
+          "In the game blue cards are immune and white cards remain susceptible.",
+          "Only a line between two cards represents contact.",
+          "Follow the red piece from the white card bearing the red dot.",
+          "A direct link lets red reach the rabbit. A blue card stops it on that route.",
+          "When every route is blocked, the white rabbit avoids red this round while its own status stays the same."
         ],
         "mapping": [
-          "Start → Each board has ten cards. A red dot marks one white card.",
-          "Second board → Every possible path meets a blue card, so red stops."
+          "Equal shares → Each board has eight blue cards and two white ones.",
+          "Different contacts → On the sister’s board one line directly connects the two white cards.",
+          "Source of protection → Even the winding corner route meets blue on the other board. The rabbit’s paws are still white."
         ],
-        "boundary": "The game makes blue cards completely block transmission. Actual immunity and contacts vary. Eight out of ten is an example, not a threshold.",
+        "boundary": "Blue cards stop the piece completely in this game. Real protection and contact patterns vary, so the eight-in-ten example gives no universal threshold.",
         "reflection": "If the white rabbit never meets red this round, does it have immunity of its own?"
       },
       "references": [
@@ -1847,20 +2015,25 @@
       ],
       "moduleZh": {
         "intro": "走廊里有人和没人时，灰耳朵都做过什么？",
-        "diagramTitle": "兔舍里的观察",
+        "diagramTitle": "从四类观察推想兔子的感受",
         "diagramSteps": [
-          "日常条件",
+          "营养",
+          "物理环境",
+          "健康",
           "行为互动",
-          "可能的体验"
+          "精神状态"
         ],
         "diagramStepNotes": [
-          "进食饮水照常，有木屋可躲，上次检查未发现异常。",
-          "灰耳朵有时静坐，有时躲起来，另一只兔子反应又不同。",
-          "给兔子留出能自行选择活动的时间，观察它们各自怎样利用。"
+          "跟平时比较进食和饮水情况。",
+          "看休息、活动和躲避的空间是否可用。",
+          "结合身体检查和之后的变化，留意可能的不适。",
+          "分别记录有人、无人和人群散去时每只兔子的选择。",
+          "综合前四方面，谨慎推想感受，调整安排后继续观察。"
         ],
         "mapping": [
-          "日常条件 → 进食饮水照常，有木屋可躲，上次检查未发现异常。",
-          "可能的体验 → 给兔子留出能自行选择活动的时间，观察它们各自怎样利用。"
+          "单一动作的局限 → 走廊有人经过或空无一人，灰耳朵都曾一动不动。",
+          "个体差异 → 一大群人试走时它钻进小屋，另一只仍趴在老地方。",
+          "复查机会 → 探访表空出一格，第一组走后能看见灰耳朵自己回到水碟边。"
         ],
         "boundary": "同一姿势可能有不同含义。精神状态不能直接从姿势读出，长期变化和健康疑问需要进一步评估。",
         "reflection": "若灰耳朵下次一直留在小屋里，还想了解哪些条件和记录？"
@@ -1902,20 +2075,25 @@
       ],
       "module": {
         "intro": "What did Gray Ears do with and without visitors?",
-        "diagramTitle": "Observations at the shelter",
+        "diagramTitle": "Four kinds of evidence about a rabbit’s experience",
         "diagramSteps": [
-          "Conditions",
-          "Interactions",
-          "Possible experience"
+          "Nutrition",
+          "Physical environment",
+          "Health",
+          "Behavioral interactions",
+          "Mental state"
         ],
         "diagramStepNotes": [
-          "Usual food and water intake, a wooden shelter and no issues noted at the last checkup.",
-          "Gray Ears sometimes sits still and sometimes hides. The other rabbit responds differently.",
-          "Quiet gaps give the rabbits choices. Observe how each uses the time."
+          "Compare eating and drinking with the animal’s usual pattern.",
+          "Check access to places to rest, move around and hide.",
+          "Consider examination findings and any later signs of discomfort.",
+          "Record each rabbit’s choices with people present, absent and just after they leave.",
+          "Draw cautious inferences from the first four domains and observe again after changes."
         ],
         "mapping": [
-          "Conditions → Usual food and water intake, a wooden shelter and no issues noted at the last checkup.",
-          "Possible experience → Quiet gaps give the rabbits choices. Observe how each uses the time."
+          "Ambiguous behavior → Gray Ears sits still both when people pass and when the hall is empty.",
+          "Individual differences → With a crowd present, Gray Ears retreats to the shelter. The other rabbit stays put.",
+          "Follow-up opportunity → An empty visiting slot gives time to see Gray Ears return to the water dish after the first group leaves."
         ],
         "boundary": "One posture can mean different things. Mental state requires cautious inference. Long-term changes and health questions need further assessment.",
         "reflection": "If Gray Ears stayed inside the shelter next time, what else would you want to know?"

@@ -50,40 +50,50 @@
       "overall": "Grace is about to put up a sign saying the roof powers the open-day show. On the display in the hall, the arrow has turned around.",
       "moduleZh": {
         "intro": "箭头什么时候会掉头？",
-        "diagramTitle": "彩排时，校园要70千瓦",
+        "diagramTitle": "校园用电怎样在这一刻配平",
         "diagramSteps": [
-          "屋顶",
-          "电池",
-          "公共电网"
+          "选定时刻",
+          "查看发电",
+          "计入电池",
+          "平衡缺口",
+          "调整时段"
         ],
         "diagramStepNotes": [
-          "云过去时，太阳能板只供40千瓦。",
-          "存电还有，输出已经到10千瓦上限。",
-          "补足余下20千瓦。冷库晚些启动，避开这次同时用电。"
+          "把同一时刻各设备需要的功率加起来。",
+          "太阳能板的实时出力会随光照变化。",
+          "可放出的功率受设备上限和剩余电量限制。",
+          "需求减去本地供电，正的差额由外部电网补上。",
+          "能等的负荷稍后启动，避免再抬高当前需求。"
         ],
         "mapping": [
-          "屋顶 → 云过去时，太阳能板只供40千瓦。",
-          "公共电网 → 补足余下20千瓦。冷库晚些启动，避开这次同时用电。"
+          "即时供需 → 场灯亮起时全校需70千瓦，云下屋顶出力40千瓦。",
+          "放电上限 → 电池还有电，已经在送最高的10千瓦。",
+          "电网补给 → 差的20千瓦从校外来，门灯没闪，箭头却转向校内。"
         ],
         "boundary": "千瓦是功率，千瓦时是电量。推迟一次用电未必减少全天用电量，电网补足差额也要有余力。",
         "reflection": "中午发电有富余，想留给晚场，除了电池容量还得看什么？"
       },
       "module": {
         "intro": "When does the arrow turn?",
-        "diagramTitle": "Campus demand at rehearsal is 70 kW",
+        "diagramTitle": "Balancing campus power at one instant",
         "diagramSteps": [
-          "Solar roof",
-          "Battery",
-          "Grid"
+          "Pick a moment",
+          "Read generation",
+          "Include storage",
+          "Cover the gap",
+          "Shift flexible demand"
         ],
         "diagramStepNotes": [
-          "Cloud cover cuts output to 40 kW.",
-          "Charge remains, but output is already at its 10 kW limit.",
-          "The grid supplies 20 kW. Cooling starts later, avoiding an extra simultaneous load."
+          "Add up the power all devices need at the same time.",
+          "Solar output changes with available light.",
+          "The battery’s power rating and remaining charge constrain delivery.",
+          "Subtract local supply from demand. The grid supplies any shortfall here.",
+          "Delaying a load that can wait avoids a further rise in current demand."
         ],
         "mapping": [
-          "Solar roof → Cloud cover cuts output to 40 kW.",
-          "Grid → The grid supplies 20 kW. Cooling starts later, avoiding an extra simultaneous load."
+          "Instant demand and supply → Campus needs 70 kW as the lights come on. Under the cloud the roof supplies 40 kW.",
+          "Discharge limit → The battery has charge left but is already delivering its maximum 10 kW.",
+          "Grid import → The missing 20 kW comes from outside. The light stays steady as the arrow turns inward."
         ],
         "boundary": "Kilowatts measure power, kilowatt-hours measure energy. Delaying use may leave daily energy unchanged. Grid support also needs available capacity.",
         "reflection": "To use midday solar energy at an evening event, what matters besides storage capacity?"
@@ -179,20 +189,25 @@
       "overallZh": "新烘干机只用了 4.8 度电。毛巾上楼前，阿乔请苏芮再摸一摸边。",
       "moduleZh": {
         "intro": "电表停了，毛巾能送上楼了吗？",
-        "diagramTitle": "比较同样一筐活儿",
+        "diagramTitle": "每烘好一批毛巾用多少电",
         "diagramSteps": [
-          "起点相近",
-          "终点相同",
-          "再看代价"
+          "约定终点",
+          "配对装量",
+          "记录全程",
+          "核对成品",
+          "比较代价"
         ],
         "diagramStepNotes": [
-          "同款毛巾各十二公斤干重，洗后湿重也接近。",
-          "都按客房部的标准摸过厚边，整批收下。",
-          "新机少用约三度电，却多等十五分钟。"
+          "整批达到客房部的干燥标准才算完成。",
+          "选同款、同干重的毛巾，尽量让起始含水量相近。",
+          "按各自的毛巾程序运行，分别计量耗电和时间。",
+          "用同一标准验收厚边，返工也要计入。",
+          "在完成相同任务后比较节电量和周转时间。"
         ],
         "mapping": [
-          "起点相近 → 同款毛巾各十二公斤干重，洗后湿重也接近。",
-          "再看代价 → 新机少用约三度电，却多等十五分钟。"
+          "未完成的任务 → 快档只用4.8度电，潮湿的厚边却得回炉。",
+          "公平比较 → 两批干重各12公斤，同样脱水后湿重接近。",
+          "效率与用时 → 两批都验收通过，新机约用6度，旧机9度，新机慢15分钟。"
         ],
         "boundary": "结果限于试过的装量和程序。床单和满房周末还要分别看耗电和周转。",
         "reflection": "换一种床单再试，要让哪些条件尽量相同？"
@@ -208,20 +223,25 @@
       "overall": "The new dryer has used only 4.8 kilowatt-hours. Before the towels go upstairs, Jo asks Ruth to feel the hem.",
       "module": {
         "intro": "The dryer stopped. Can the towels go upstairs?",
-        "diagramTitle": "Compare equivalent loads",
+        "diagramTitle": "Energy per finished load of towels",
         "diagramSteps": [
-          "Similar starts",
-          "Same finish",
-          "Different costs"
+          "Define completion",
+          "Match loads",
+          "Measure the run",
+          "Inspect the result",
+          "Compare costs"
         ],
         "diagramStepNotes": [
-          "Identical towels, twelve kilos dry per load and similar wet weights.",
-          "Housekeeping checks the hems and accepts both full loads.",
-          "The new machine saves about three kilowatt-hours but takes fifteen minutes longer."
+          "The entire batch must meet housekeeping’s dryness standard.",
+          "Choose identical towels with equal dry mass and similar starting moisture.",
+          "Use each dryer’s towel program and record both energy and time.",
+          "Check the hems to the same standard and include any extra drying.",
+          "Compare energy savings and turnaround for equal completed work."
         ],
         "mapping": [
-          "Similar starts → Identical towels, twelve kilos dry per load and similar wet weights.",
-          "Different costs → The new machine saves about three kilowatt-hours but takes fifteen minutes longer."
+          "Unfinished work → The quick cycle uses 4.8 kWh but damp hems need another run.",
+          "Fair comparison → Each load weighs 12 kg dry and nearly the same after spinning.",
+          "Energy and time → Both pass. The new dryer uses about 6 kWh against 9 and takes 15 minutes longer."
         ],
         "boundary": "These results cover the tested loads and settings. Sheets and a fully booked weekend raise further questions about energy and throughput.",
         "reflection": "What would you keep comparable in a trial with sheets?"
@@ -279,20 +299,25 @@
       ],
       "moduleZh": {
         "intro": "清洁机等到散场，够用了吗？",
-        "diagramTitle": "电池要过两道关",
+        "diagramTitle": "储能供电要过的两道关",
         "diagramSteps": [
-          "可用多少电",
-          "同时开",
-          "先后开"
+          "扣除损耗",
+          "列出负荷",
+          "检查同时输出",
+          "核算整晚用量",
+          "重排时间"
         ],
         "diagramStepNotes": [
-          "输入4度，按八成算，能供出3.2度。",
-          "两项合计2.5千瓦，超过持续输出上限2千瓦。",
-          "夜读用3度，只剩0.2度，打扫要0.5度。"
+          "充入电量乘以往返效率，估计实际能供出的电量。",
+          "分别记下每台设备的功率和使用时长。",
+          "同一时刻的功率总和不能超过电池持续输出上限。",
+          "每项功率乘时间，再将各项电量相加。",
+          "错开能降低峰值，电量不足仍需缩短使用或另找电源。"
         ],
         "mapping": [
-          "可用多少电 → 输入4度，按八成算，能供出3.2度。",
-          "先后开 → 夜读用3度，只剩0.2度，打扫要0.5度。"
+          "可用电量 → 白天充进4度，按八成算能用3.2度。",
+          "功率不足 → 灯和屏幕加上清洁机共2.5千瓦，电池只能持续供2千瓦。",
+          "电量不足 → 夜读后余0.2度，打扫要0.5度，只好等早上恢复供电。"
         ],
         "boundary": "计算假定功率稳定、当晚没有补充电源。设备实际耗电和电池可用电量要按使用条件核对。",
         "reflection": "如果灯和屏幕少开半小时，先后使用够不够？同时使用呢？"
@@ -339,20 +364,25 @@
       ],
       "module": {
         "intro": "Will waiting until the reading ends help?",
-        "diagramTitle": "Two limits on the battery",
+        "diagramTitle": "Two checks for a battery-powered evening",
         "diagramSteps": [
-          "Usable energy",
-          "Together",
-          "In sequence"
+          "Allow for losses",
+          "List loads",
+          "Check simultaneous power",
+          "Total the energy",
+          "Revisit timing"
         ],
         "diagramStepNotes": [
-          "Four kilowatt-hours in at 80% round-trip efficiency gives 3.2 out.",
-          "The combined 2.5 kW exceeds the continuous limit of 2 kW.",
-          "Reading uses 3 kWh, leaving 0.2. Cleaning needs 0.5."
+          "Multiply energy in by round-trip efficiency to estimate energy out.",
+          "Record each device’s power and running time.",
+          "Add overlapping loads and compare with the battery’s continuous power limit.",
+          "Multiply each load by its duration and add the results.",
+          "Staggering cuts peak power. An energy shortfall still calls for less use or another supply."
         ],
         "mapping": [
-          "Usable energy → Four kilowatt-hours in at 80% round-trip efficiency gives 3.2 out.",
-          "In sequence → Reading uses 3 kWh, leaving 0.2. Cleaning needs 0.5."
+          "Usable energy → At 80% efficiency, 4 kWh in yields 3.2 kWh out.",
+          "Power shortfall → Lighting, screen and cleaner need 2.5 kW together. The limit is 2 kW.",
+          "Energy shortfall → Reading leaves 0.2 kWh. Cleaning needs 0.5, so it waits for morning power."
         ],
         "boundary": "This assumes steady loads and no further charging that evening. Actual loads and usable energy depend on conditions.",
         "reflection": "If the reading ended half an hour earlier, could both jobs run in sequence? What about together?"
@@ -446,20 +476,25 @@
       "overallZh": "陈妍只顾着扳舵，等再看那棵柳树时，船头已经转过了。第二次她盯着位置和方向的变化，小幅修正，才靠上浮台。",
       "moduleZh": {
         "intro": "同一棵柳树，怎么一会儿在左一会儿在右？",
-        "diagramTitle": "船头和柳树之间",
+        "diagramTitle": "看着船头修正方向",
         "diagramSteps": [
-          "看偏差",
-          "观察变化",
-          "及时修正"
+          "选定目标",
+          "判断偏差",
+          "施加修正",
+          "留意趋势",
+          "持续反馈"
         ],
         "diagramStepNotes": [
-          "柳树在右，船头需要向右转。",
-          "把舵留在原处，船头会继续转。再抬头，柳树已经到了左边。",
-          "根据剩下的偏差和转动趋势回舵，再看看风带来的变化。"
+          "用岸上固定的参照物标出要朝的方向。",
+          "参照物在船头哪一侧，说明还要往哪边转。",
+          "动舵改变转向，同时观察船头的反应。",
+          "临近目标时逐渐回舵，给尚未停下的转动留余地。",
+          "风会带来新的偏差，需要再看再调。"
         ],
         "mapping": [
-          "看偏差 → 柳树在右，船头需要向右转。",
-          "及时修正 → 根据剩下的偏差和转动趋势回舵，再看看风带来的变化。"
+          "参照方向 → 第五棵柳树下是还船的浮台。",
+          "修正过头 → 教爷爷回放时一直扳着舵，柳树从右边跑到左边。",
+          "提前回舵 → 树快到中间就松一点，船头接着转一小段刚好对准。"
         ],
         "boundary": "树只能帮忙看方向，接近浮台时还要看位置和距离。不同船的响应速度也不同。",
         "reflection": "你调整摄像头追拍移动的人，画面慢半拍会怎样？"
@@ -475,20 +510,25 @@
       "overall": "Lucy holds the rudder right for too long and loses sight of the willow. On the next approach she watches the bow turn, eases the lever back and reaches the dock.",
       "module": {
         "intro": "Why does the same tree keep switching sides?",
-        "diagramTitle": "Between bow and willow",
+        "diagramTitle": "Steering with feedback from the bow",
         "diagramSteps": [
-          "Notice the gap",
-          "Watch the change",
-          "Adjust in time"
+          "Pick a target",
+          "Read the error",
+          "Correct course",
+          "Watch the trend",
+          "Keep checking"
         ],
         "diagramStepNotes": [
-          "The tree is to the right of the bow.",
-          "Holding the turn takes the bow past the tree. Now the tree is on the left.",
-          "Ease off as the gap closes. Check again after a gust."
+          "Use a fixed landmark to mark the intended heading.",
+          "The side of the bow the landmark appears on tells you which way to turn.",
+          "Steer and observe how the bow responds.",
+          "Ease off near the target to allow for continued turning.",
+          "Wind can introduce a fresh error that needs another adjustment."
         ],
         "mapping": [
-          "Notice the gap → The tree is to the right of the bow.",
-          "Adjust in time → Ease off as the gap closes. Check again after a gust."
+          "Reference → The return dock lies below the fifth willow.",
+          "Overshoot → Holding the turn during Grandpa’s video lesson takes the tree from right to left.",
+          "Early correction → Easing off just before alignment lets the last bit of rotation center the tree."
         ],
         "boundary": "The tree helps with direction. Near the landing, position and distance matter too. Boats respond differently.",
         "reflection": "How might a delayed preview affect your attempts to keep a moving subject in the frame?"
@@ -566,20 +606,25 @@
       "overallZh": "叶禾听见了三声鸟叫，录音里只有两声。把那段录音调大还是听不清，她改到离鸟更近的位置再录。",
       "moduleZh": {
         "intro": "听不清后半句，该把什么调大？",
-        "diagramTitle": "声音从哪里来",
+        "diagramTitle": "录音里人声和风扇声的比值",
         "diagramSteps": [
-          "分清目标",
-          "调大输入",
-          "换个位置"
+          "确定信号",
+          "比较功率",
+          "看放大的作用",
+          "改变拾音位置",
+          "复听比较"
         ],
         "diagramStepNotes": [
-          "想录的是师傅的声音，干扰来自窑边的风扇。",
-          "在正常放大范围内，两者一起变响。",
-          "靠近人声，远离风扇，再听相同的话检查效果。"
+          "选定要听清的人声，把同时录下的风扇声当作噪声。",
+          "用同一时段的信号功率除以噪声功率。",
+          "在线性范围内一同放大，两者功率按相同倍数增长，比值不变。",
+          "让人声比风扇声更占优势，再调整录音电平。",
+          "保持语气和句子相近，检查句尾是否清楚、声音是否失真。"
         ],
         "mapping": [
-          "分清目标 → 想录的是师傅的声音，干扰来自窑边的风扇。",
-          "换个位置 → 靠近人声，远离风扇，再听相同的话检查效果。"
+          "被掩盖的信号 → 歪把手杯子做起来究竟怎样，第一遍只听到前半句。",
+          "共同放大 → 输入调高后，连指甲碰桌都刺耳，后半句仍听不清。",
+          "相对强弱改变 → 话筒移近师傅，风扇没关也听见了“久多了”。"
         ],
         "boundary": "试听可以判断话是否听清，不能给出精确的信噪比。录音过载还会失真。",
         "reflection": "在车站采访，什么情况下只调高话筒输入没有帮助？"
@@ -595,20 +640,25 @@
       "overall": "Ellie heard the bird call three times. Her recording caught only two clearly, so she tries recording closer to the bird.",
       "module": {
         "intro": "What needs to be louder for the sentence to come through?",
-        "diagramTitle": "Where the sounds come from",
+        "diagramTitle": "Speech and fan noise in one recording",
         "diagramSteps": [
-          "Choose the signal",
-          "Raise the gain",
-          "Move the microphone"
+          "Identify the signal",
+          "Compare powers",
+          "Consider amplification",
+          "Change the pickup",
+          "Listen again"
         ],
         "diagramStepNotes": [
-          "Speech is wanted. The fan interferes.",
-          "Within the linear range, both get louder together.",
-          "Closer to speech and farther from the fan, try the same line again."
+          "Treat the voice as the desired signal and the fan as noise.",
+          "Divide signal power by noise power over the same interval.",
+          "With linear amplification both powers grow by the same factor. Their ratio stays constant.",
+          "Position the mic to favor speech over the fan, then set the recording level.",
+          "Use the same words and tone to check clarity and distortion."
         ],
         "mapping": [
-          "Choose the signal → Speech is wanted. The fan interferes.",
-          "Move the microphone → Closer to speech and farther from the fan, try the same line again."
+          "Masked speech → The first recording loses the ending about the crooked handle.",
+          "Shared gain → Even a fingernail on the table sounds loud, yet the last words are still lost.",
+          "Better balance → With the mic closer, the potter’s words “a lot longer than I thought” come through over the fan."
         ],
         "boundary": "Listening tests intelligibility but gives no precise ratio. Overloading the recording can introduce distortion.",
         "reflection": "During a station interview, when might more recording gain be of little help?"
@@ -667,20 +717,25 @@
       ],
       "moduleZh": {
         "intro": "绿灯灭掉的那一刻，水在哪里？",
-        "diagramTitle": "观察水面",
+        "diagramTitle": "断电以后，怎样让水停下来",
         "diagramSteps": [
-          "原来的阀门",
-          "换阀再看",
-          "重新供电"
+          "选定故障",
+          "追踪后果",
+          "安排默认状态",
+          "观察余效",
+          "单独控制重启"
         ],
         "diagramStepNotes": [
-          "断电时没有关阀指令，水仍往下流。",
-          "失电时阀门关闭，管内余水落下后水面不再上升。",
-          "装置等待工作人员查看杯子并按下启动。"
+          "考虑控制盒正在倒水时突然失电。",
+          "电信号消失，高处水箱的水仍能靠重力流下来。",
+          "阀门得靠电维持开启，失电便自行关闭。",
+          "关阀后管中可能还有水，要看杯中水位是否稳定。",
+          "来电后保持等待，确认条件合适再启动。"
         ],
         "mapping": [
-          "原来的阀门 → 断电时没有关阀指令，水仍往下流。",
-          "重新供电 → 装置等待工作人员查看杯子并按下启动。"
+          "失效情境 → 绿灯已经熄灭，水却溅出了托盘。",
+          "安全状态 → 女儿数了三滴，再比水面就没往上涨。",
+          "复电后重启 → 绿灯重新亮起，爸爸换好空杯按键才继续倒水。"
         ],
         "boundary": "关闭对应的是这里的失电和溢水情境。其他故障或需要持续工作的装置，合适状态可能不同。",
         "reflection": "停电时走廊指示灯也全灭，能照搬小熊的做法吗？"
@@ -722,20 +777,25 @@
       ],
       "module": {
         "intro": "Where is the water when the light goes out?",
-        "diagramTitle": "Watch the waterline",
+        "diagramTitle": "Stopping the flow when power fails",
         "diagramSteps": [
-          "Original valve",
-          "Replacement",
-          "Power returns"
+          "Choose a failure",
+          "Trace the consequence",
+          "Set a default",
+          "Watch residual effects",
+          "Control the restart"
         ],
         "diagramStepNotes": [
-          "Power fails before any close command. Water keeps flowing.",
-          "The valve closes on power loss. Residual drops fall, then the level steadies.",
-          "The bear waits for a cup check and a fresh start."
+          "Consider a loss of power while the controller is dispensing water.",
+          "The electrical signal disappears while gravity still draws water from the elevated tank.",
+          "A valve that needs power to stay open closes when power fails.",
+          "Water left in the tube may still drip. Check whether the level settles.",
+          "Wait for a fresh start after power returns and conditions have been checked."
         ],
         "mapping": [
-          "Original valve → Power fails before any close command. Water keeps flowing.",
-          "Power returns → The bear waits for a cup check and a fresh start."
+          "Failure scenario → The light goes out while water splashes off the tray.",
+          "Safe state → The daughter counts three drops, then sees the level hold steady.",
+          "Deliberate restart → The green light returns. Pouring waits for Dad to replace the cup and press Start."
         ],
         "boundary": "Closing addresses this loss of power and risk of overflow. A different failure or a service that must continue may need a different state.",
         "reflection": "Would turning off be a good response to a blackout for every corridor sign?"
@@ -800,20 +860,25 @@
       ],
       "moduleZh": {
         "intro": "多长了一厘米，能判定更容易拉长吗？",
-        "diagramTitle": "比较两条松紧带",
+        "diagramTitle": "拉力和伸长量怎么放在一起比",
         "diagramSteps": [
-          "看截面",
-          "看拉力",
-          "看变化比例"
+          "量初始尺寸",
+          "记录拉伸",
+          "换算工程应力",
+          "换算工程应变",
+          "对准同一条件"
         ],
         "diagramStepNotes": [
-          "同厚，宽两倍，原始截面积就是两倍。",
-          "两倍的力分到两倍的面积，每平方毫米分得一样多。",
-          "旧带1除以10，新带2除以20，都是十分之一。"
+          "记下未拉伸的截面积和两标记间的原长。",
+          "沿带子施力，配对记录拉力和标距增量。",
+          "拉力除以原始截面积，得到单位原面积承担的力。",
+          "伸长量除以标记间原长，得到伸长的比例。",
+          "在相同应力下比较应变，判断该点的拉伸表现。"
         ],
         "mapping": [
-          "看截面 → 同厚，宽两倍，原始截面积就是两倍。",
-          "看变化比例 → 旧带1除以10，新带2除以20，都是十分之一。"
+          "面积修正 → 新带同厚、宽一倍，横截面能排下两条旧带。",
+          "同一应力 → 同学给新带的拉力恰好也是两倍。",
+          "同一应变 → 旧带10厘米多1厘米，新带20厘米多2厘米，都是10%。"
         ],
         "boundary": "只比较了同一应力下的一个点。卸力后能否复原、反复戴着舒不舒服还得另看。",
         "reflection": "两根等粗的带子，标记间原长不同，怎样比较一次拉伸？"
@@ -848,20 +913,25 @@
       ],
       "module": {
         "intro": "Does one extra centimeter mean the new strip stretches more easily?",
-        "diagramTitle": "Two strips under tension",
+        "diagramTitle": "Putting pull and stretch on comparable scales",
         "diagramSteps": [
-          "Compare areas",
-          "Compare forces",
-          "Compare proportions"
+          "Measure first",
+          "Apply tension",
+          "Engineering stress",
+          "Engineering strain",
+          "Match conditions"
         ],
         "diagramStepNotes": [
-          "Same thickness and twice the width gives twice the original area.",
-          "Twice the pull over twice the area gives the same force per unit area.",
-          "One over ten and two over twenty both give a tenth."
+          "Record original cross-sectional area and length between marks.",
+          "Pair each axial force reading with the increase in marked length.",
+          "Divide force by original cross-sectional area.",
+          "Divide the extension by the original distance between marks.",
+          "Compare strains at equal stress to describe behavior at that point."
         ],
         "mapping": [
-          "Compare areas → Same thickness and twice the width gives twice the original area.",
-          "Compare proportions → One over ten and two over twenty both give a tenth."
+          "Area correction → The new strip has the same thickness and twice the width, doubling its area.",
+          "Equal stress → The new strip also takes twice the pull in the test.",
+          "Equal strain → One extra centimeter over ten and two over twenty both give 10%."
         ],
         "boundary": "This compares one stress level. Recovery after unloading and comfort in repeated use still need checking.",
         "reflection": "How would you compare two equally thick and equally wide strips with different distances between marks?"
@@ -923,21 +993,26 @@
         "材料疲劳指反复受力时损伤可能逐步累积，裂纹会出现或长大。一次受力后看不出裂纹，不能据此判断它能一直重复同样的动作。"
       ],
       "moduleZh": {
-        "intro": "还能弹回来，为什么先不交货？",
-        "diagramTitle": "在同一束灯光下看弹簧",
+        "intro": "试验台上的弹簧还会回弹，为什么木人先不交货？",
+        "diagramTitle": "反复受力怎样留下损伤",
         "diagramSteps": [
-          "一次受力",
-          "一次次重复",
-          "前后观察"
+          "确定起点",
+          "限定载荷",
+          "累积循环",
+          "间隔复查",
+          "分开判断"
         ],
         "diagramStepNotes": [
-          "第一根压到规定读数后放开，没有看到裂纹。",
-          "第二根每次到相同读数再放开，隔一阵就检查。",
-          "细线出现后又变长，弹簧却还能弹回来。"
+          "记录零件来源和起初看得见的缺陷。",
+          "让每次受力达到同一读数，再卸力。",
+          "重复受力时，微小损伤可能逐步发展成裂纹。",
+          "在相近观察条件下，追踪裂纹出现和扩展。",
+          "能恢复外形和能否继续承受许多次载荷，需要不同证据。"
         ],
         "mapping": [
-          "一次受力 → 第一根压到规定读数后放开，没有看到裂纹。",
-          "前后观察 → 细线出现后又变长，弹簧却还能弹回来。"
+          "单次表现 → 第一根压到红线再松开，灯下没看见裂纹。",
+          "观察限度 → 上次没看见，这次转个角度才发现细线，具体哪一下裂的未知。",
+          "疲劳迹象 → 第二根的裂纹延长了一截，试验台上它却依然能回弹。"
         ],
         "boundary": "两根弹簧不足以推算一批零件的寿命。原有缺陷和受力条件都可能影响结果。",
         "reflection": "换一批材料，想比较反复使用时的表现，哪些条件需要相同？"
@@ -980,21 +1055,26 @@
         "Material fatigue involves damage that can accumulate under repeated loading. Cracks may appear or grow. A single pull or push with no visible crack tells little about how long an item can keep repeating that motion."
       ],
       "module": {
-        "intro": "Why hold back a spring that still works?",
-        "diagramTitle": "Two springs under the lamp",
+        "intro": "If the test spring still rebounds, why keep the wooden figure back?",
+        "diagramTitle": "How repeated loads leave damage",
         "diagramSteps": [
-          "Load once",
-          "Repeat",
-          "Compare inspections"
+          "Establish a baseline",
+          "Control loading",
+          "Accumulate cycles",
+          "Inspect at intervals",
+          "Separate questions"
         ],
         "diagramStepNotes": [
-          "After one trip to the chosen force and back, the first has no visible crack.",
-          "The second reaches the same force each cycle, with inspections at intervals.",
-          "A hairline appears and grows while the spring can still return."
+          "Record the source of the parts and any visible initial flaws.",
+          "Reach the same force reading each time and release the load.",
+          "Small amounts of damage can develop into cracks under repeated loading.",
+          "Look for cracks and track their growth under comparable viewing conditions.",
+          "Recovery of shape and endurance over many future cycles require different evidence."
         ],
         "mapping": [
-          "Load once → After one trip to the chosen force and back, the first has no visible crack.",
-          "Compare inspections → A hairline appears and grows while the spring can still return."
+          "Single load → No crack is visible after the first spring reaches the red line once.",
+          "Observation limit → A fine line is visible at one angle on a later check. The exact cycle when it formed is unknown.",
+          "Fatigue sign → The second spring still rebounds as its crack grows longer."
         ],
         "boundary": "Two specimens cannot predict the life of a batch. Initial flaws and loading conditions may affect the outcome.",
         "reflection": "When comparing another batch under repeated loads, what should stay the same?"
@@ -1061,20 +1141,25 @@
       ],
       "moduleZh": {
         "intro": "两个字单看都合要求，怎么放不进同一只木座？",
-        "diagramTitle": "最宽的一对",
+        "diagramTitle": "并排装配时尺寸怎样相加",
         "diagramSteps": [
-          "先看单块",
-          "再看合宽",
-          "换一块"
+          "读出单件范围",
+          "确定配合方向",
+          "考察上限组合",
+          "核算间隙",
+          "选择匹配方式"
         ],
         "diagramStepNotes": [
-          "规定范围是39.5到40.5毫米。",
-          "两块各40.5，加起来81，比这个槽宽0.2毫米。",
-          "40.5加40，合宽80.5毫米，留下0.3毫米余量。"
+          "标称宽度加减允许偏差，给出每块牌的宽度范围。",
+          "两块并排占同一段槽，宽度必须相加。",
+          "每块都可能偏宽，最大的合宽取两个上限之和。",
+          "可用槽宽减去合宽，负数表示有干涉。",
+          "可给现有槽另配牌，批量互换则要考虑最窄的槽。"
         ],
         "mapping": [
-          "先看单块 → 规定范围是39.5到40.5毫米。",
-          "换一块 → 40.5加40，合宽80.5毫米，留下0.3毫米余量。"
+          "单件合格 → 两块都是40.5毫米，刚好在40±0.5毫米范围内。",
+          "偏差叠加 → 81毫米的合宽比80.8毫米的槽多了0.2毫米。",
+          "换件配合 → 替换一块为40毫米，两块合起来还留0.3毫米。"
         ],
         "boundary": "要保证互换，还得比较最大合宽与最小可用槽宽，并考虑松动、测量误差和所需间隙。",
         "reflection": "若每块最多宽41毫米，槽最窄82毫米，能保证滑得进去吗？"
@@ -1111,20 +1196,25 @@
       ],
       "module": {
         "intro": "Why can two acceptable tiles fail to fit together?",
-        "diagramTitle": "The widest pair",
+        "diagramTitle": "Adding widths in a side-by-side fit",
         "diagramSteps": [
-          "Each tile",
-          "Combined width",
-          "Swap one"
+          "Read each tolerance",
+          "Identify shared width",
+          "Check the upper limits",
+          "Calculate clearance",
+          "Choose a fit"
         ],
         "diagramStepNotes": [
-          "The stated range is 39.5 to 40.5 mm.",
-          "Two at 40.5 total 81, exceeding this slot by 0.2 mm.",
-          "40.5 plus 40 leaves 0.3 mm of clearance."
+          "Apply the allowed variation to the nominal tile width.",
+          "Side-by-side tiles occupy the same slot, so their widths add.",
+          "Both tiles could be wide. Add their upper limits for the maximum total.",
+          "Subtract combined width from usable slot width. A negative result means interference.",
+          "Match tiles to this slot or check the narrowest slot for interchangeability across a batch."
         ],
         "mapping": [
-          "Each tile → The stated range is 39.5 to 40.5 mm.",
-          "Swap one → 40.5 plus 40 leaves 0.3 mm of clearance."
+          "Individual limits → Both tiles measure 40.5 mm, within 40 ± 0.5 mm.",
+          "Stacked variation → At 81 mm the pair exceeds the 80.8 mm slot by 0.2 mm.",
+          "Matched pair → Replacing one tile with a 40 mm tile leaves 0.3 mm clearance."
         ],
         "boundary": "Interchangeability requires checking the maximum combined width against the narrowest usable slot, plus looseness, measurement uncertainty and required clearance.",
         "reflection": "If tiles can each reach 41 mm and a slot can be as narrow as 82 mm, is sliding fit guaranteed?"
@@ -1185,20 +1275,25 @@
       ],
       "moduleZh": {
         "intro": "回正了一次，邮差就能下船吗？",
-        "diagramTitle": "先松手，再拉线",
+        "diagramTitle": "船能自己停稳，也能按意图倾斜吗",
         "diagramSteps": [
-          "同一斜线",
-          "多等一会儿",
-          "主动试一次"
+          "统一扰动",
+          "看初始趋势",
+          "跟踪摆动",
+          "另加操纵输入",
+          "检验响应"
         ],
         "diagramStepNotes": [
-          "两只船受小幅倾斜后松开，起初都朝中间转。",
-          "第一只到点还在摇。第二只摆幅逐次减小，终于停稳。",
-          "第二只船静止后，移动小配重，船朝岸边低下去。"
+          "载荷相同，在静水中倾到同一角度再松手。",
+          "开始往中间转，说明此时有回正趋势。",
+          "连续看摆幅是否缩小，多久能停稳。",
+          "船静止后主动移动配重，改变重心位置。",
+          "看船身是否朝指定一侧倾斜到合适程度。"
         ],
         "mapping": [
-          "同一斜线 → 两只船受小幅倾斜后松开，起初都朝中间转。",
-          "主动试一次 → 第二只船静止后，移动小配重，船朝岸边低下去。"
+          "初始回正 → 两只船松手后都曾朝中间摆。",
+          "动态表现 → 到下船时第一只还在晃，第二只越摆越轻。",
+          "受控倾斜 → 拉线让铁片移向岸边，纸鞋够到了第一级台阶。"
         ],
         "boundary": "这只是模型船在这次载荷和静水中的观察。换了载荷或水况，还得再看。",
         "reflection": "遥控小车被推偏后自己回正，能说明它听得懂转弯的指令吗？"
@@ -1235,20 +1330,25 @@
       ],
       "module": {
         "intro": "Can the postman step off after one swing back?",
-        "diagramTitle": "Let go, then pull",
+        "diagramTitle": "Will the boat settle and tilt on cue?",
         "diagramSteps": [
-          "Same mark",
-          "Wait",
-          "Give an input"
+          "Match the disturbance",
+          "Watch the first motion",
+          "Track the swings",
+          "Apply a separate input",
+          "Check the response"
         ],
         "diagramStepNotes": [
-          "Both boats begin to return after a small tilt.",
-          "The first still rocks at the cue. The second’s swings shrink until it settles.",
-          "Moving a weight on the second boat at rest makes it lean toward shore."
+          "Use the same load, still water and starting tilt, then release.",
+          "Turning back toward level shows an initial tendency to right itself.",
+          "Watch whether their size decreases and how long settling takes.",
+          "Once the boat rests, shift a weight to move its center of mass.",
+          "See whether the boat leans in the intended direction by enough for the task."
         ],
         "mapping": [
-          "Same mark → Both boats begin to return after a small tilt.",
-          "Give an input → Moving a weight on the second boat at rest makes it lean toward shore."
+          "Initial return → Both boats first swing toward level.",
+          "Dynamic response → The first is still rocking at the cue. The second’s swings fade.",
+          "Controlled tilt → A pull moves the iron piece shoreward and the paper shoe reaches the first step."
         ],
         "boundary": "These observations concern models in still water under the tested loads. Other conditions may give different behavior.",
         "reflection": "If a model car straightens after a nudge, does that tell you how it responds to a steering command?"
@@ -1330,40 +1430,50 @@
       ],
       "moduleZh": {
         "intro": "车没往前开，风也能推得动它吗？",
-        "diagramTitle": "风速和读数",
+        "diagramTitle": "风速翻倍，阻力怎样变",
         "diagramSteps": [
-          "低档",
-          "高档",
-          "调回再试"
+          "确定相对速度",
+          "保持条件",
+          "记录基准",
+          "比较倍数",
+          "重复核对"
         ],
         "diagramStepNotes": [
-          "约每秒3米，测力表约0.1牛。",
-          "约每秒6米，读数约0.4牛。",
-          "相同朝向下，指针先回到低档读数，再到高档读数。"
+          "用空气相对车身的速度，即使车停着也可能有风。",
+          "尽量保持空气密度、迎风面积和阻力系数不变。",
+          "在较低风速下等表针稳定，记下力的读数。",
+          "上述条件下，阻力比约等于相对速度比的平方。",
+          "调回低档再升档，检查读数是否重现。"
         ],
         "mapping": [
-          "低档 → 约每秒3米，测力表约0.1牛。",
-          "调回再试 → 相同朝向下，指针先回到低档读数，再到高档读数。"
+          "相对运动 → 纸车抵住小杆，车顶红旗仍被吹直。",
+          "基准读数 → 风速约每秒3米，第一个黄点贴在0.1牛附近。",
+          "平方关系 → 每秒6米时指针越过0.2牛，两次都停在约0.4牛。"
         ],
         "boundary": "车的形状和姿态可能改变阻力系数。实际行程的能耗还受坡度、滚动等因素影响。",
         "reflection": "同一辆车遇到迎面风，路上的速度还等于它相对空气的速度吗？"
       },
       "module": {
         "intro": "Can a stationary cart feel drag?",
-        "diagramTitle": "Wind speed and readings",
+        "diagramTitle": "How drag changes when airspeed doubles",
         "diagramSteps": [
-          "Low",
-          "High",
-          "Repeat"
+          "Find relative speed",
+          "Hold conditions steady",
+          "Measure a baseline",
+          "Compare ratios",
+          "Repeat the check"
         ],
         "diagramStepNotes": [
-          "About 3 m/s gives roughly 0.1 N.",
-          "About 6 m/s gives roughly 0.4 N.",
-          "The cart faces the same way. The needle returns to low and then to high."
+          "Use the speed of air relative to the cart. Even a stationary cart can feel wind.",
+          "Keep air density, frontal area and drag coefficient roughly constant.",
+          "Wait for the force reading to settle at the lower speed.",
+          "Under these conditions the drag ratio is roughly the square of the speed ratio.",
+          "Return to low speed and then high to see whether the readings recur."
         ],
         "mapping": [
-          "Low → About 3 m/s gives roughly 0.1 N.",
-          "Repeat → The cart faces the same way. The needle returns to low and then to high."
+          "Relative motion → The cart rests against the rod while the red flag streams out.",
+          "Baseline → The first yellow dot marks about 0.1 N at 3 m/s.",
+          "Square relationship → At 6 m/s the needle passes 0.2 N and settles near 0.4 N both times."
         ],
         "boundary": "Shape and orientation can change the drag coefficient. Energy use on a trip also depends on rolling resistance, slopes and other factors.",
         "reflection": "In a headwind, is road speed the same as speed relative to the air?"
@@ -1436,21 +1546,26 @@
         "给同一个任务多留一条能接手的路，是安全冗余的思路。小屏放到孩子看得见的地方，才能接替大屏。要是发站名的盒子坏了，就得另找消息来源，比如让爸爸亲眼看看。"
       ],
       "moduleZh": {
-        "intro": "报站员最关心的是，火车一到站，自己能不能知道。",
-        "diagramTitle": "从孩子站的地方看",
+        "intro": "平板早就收到了站名，小报站员怎么还开不了口？",
+        "diagramTitle": "备用显示怎样把消息送到人眼前",
         "diagramSteps": [
-          "桌下的平板",
-          "栏杆边的平板",
-          "山背后的爸爸"
+          "定义任务",
+          "找出中断点",
+          "验证接替",
+          "追查共同依赖",
+          "补上独立来源"
         ],
         "diagramStepNotes": [
-          "站名到了，孩子却看不见。",
-          "关掉大屏，站在孩子身边仍能读到橙站和绿站。",
-          "两块屏幕都要等同一个盒子发消息。爸爸能直接看到火车。"
+          "报站的人要能及时知道火车停在哪儿。",
+          "区分消息没到屏幕和人看不到屏幕。",
+          "停用主屏，在实际使用位置试读备用屏。",
+          "多个显示端可能仍靠同一个消息源。",
+          "另找能直接观察到站情形并传递消息的人。"
         ],
         "mapping": [
-          "桌下的平板 → 站名到了，孩子却看不见。",
-          "山背后的爸爸 → 两块屏幕都要等同一个盒子发消息。爸爸能直接看到火车。"
+          "位置限制 → 平板早已写着橙站，却放在桌底。",
+          "备用路径 → 关掉大屏，站在栏杆旁还能从平板读到橙站和绿站。",
+          "独立观察 → 两块屏都听小灰盒子，爸爸却能在山后直接看车举手。"
         ],
         "boundary": "这次只验证了主屏关闭时小屏还能用。爸爸的手势也得有人看得见才有用。",
         "reflection": "两个提醒都设在同一部手机上。要是没电了，还有什么能叫醒你？"
@@ -1497,21 +1612,26 @@
         "Redundancy means having another way to do the same job if one way fails. The small screen could take over once the children could see it. If the box sending the names failed, they’d need another source, like Dad watching the train."
       ],
       "module": {
-        "intro": "What matters to the announcer is knowing when the train arrives.",
-        "diagramTitle": "From a child’s eye level",
+        "intro": "The tablet already has the station name. Why is the young announcer still silent?",
+        "diagramTitle": "Getting the station name to the announcer",
         "diagramSteps": [
-          "Under the table",
-          "By the rail",
-          "Behind the mountain"
+          "Define the task",
+          "Locate the gap",
+          "Test the backup",
+          "Check dependencies",
+          "Find another source"
         ],
         "diagramStepNotes": [
-          "The name reached the tablet but never reached the boy.",
-          "With the main screen off, both readers could see Orange and Green.",
-          "The two screens shared a source. Dad could watch the train directly."
+          "The announcer needs to know where the train stops in time to speak.",
+          "A message can fail to reach the screen or the screen can be out of sight.",
+          "Turn off the main display and read the other one from the point of use.",
+          "Several displays may still rely on a single source.",
+          "Someone who sees the arrival directly can relay it."
         ],
         "mapping": [
-          "Under the table → The name reached the tablet but never reached the boy.",
-          "Behind the mountain → The two screens shared a source. Dad could watch the train directly."
+          "Placement limit → The tablet already says Orange, but it is under the table.",
+          "Backup path → With the main screen off, Orange and Green are readable at the railing.",
+          "Independent observation → Both screens rely on the gray box. Dad sees the train behind the hill and raises a hand."
         ],
         "boundary": "They tested the tablet with the main screen off. Even a hand signal only works if someone can see it.",
         "reflection": "You set two alarms on one phone. What could wake you if the battery ran out?"
@@ -1597,40 +1717,50 @@
       ],
       "moduleZh": {
         "intro": "为什么壶已经热了，勺子上的酱还不肯下来？",
-        "diagramTitle": "从水浴到壶里",
+        "diagramTitle": "从水浴温度到果酱流动状态",
         "diagramSteps": [
-          "看外面",
-          "看里面",
-          "试状态"
+          "明确目标",
+          "控制起点",
+          "追踪传热",
+          "固定测点",
+          "验证效果"
         ],
         "diagramStepNotes": [
-          "水浴稳定在40摄氏度。",
-          "一壶半深处的读数只有28摄氏度，后来继续升高。",
-          "从另一壶试倒，观察到拍摄要的细线。"
+          "选定拍摄需要的流动状态作为判断依据。",
+          "用相同容器、同批冷酱和相同装量做比较。",
+          "温水通过壶壁向较冷的酱传热，内部升温需要时间。",
+          "保持探头位置不变，分清外部水温和内部读数。",
+          "用另一壶同条件的酱试倒，直接看是否形成细线。"
         ],
         "mapping": [
-          "看外面 → 水浴稳定在40摄氏度。",
-          "试状态 → 从另一壶试倒，观察到拍摄要的细线。"
+          "表里差异 → 壶壁摸着热，舀到深处的酱仍稠。",
+          "升温滞后 → 水浴稳定在40℃，半深处才28℃，随后还在升。",
+          "成品观察 → 备用盘上先落下一缕红线，欧文才赶回来拍摄。"
         ],
         "boundary": "一个测点只代表当地温度。这里的温度与试倒只服务于拍摄，不能用来判断食品安全。",
         "reflection": "换个容量更大的壶，你会重新观察什么？"
       },
       "module": {
         "intro": "What does the warm outside of the jug tell us?",
-        "diagramTitle": "From bath to sauce",
+        "diagramTitle": "From bath temperature to a ribbon of sauce",
         "diagramSteps": [
-          "Outside",
-          "Inside",
-          "Check flow"
+          "Define the goal",
+          "Match the samples",
+          "Trace heat transfer",
+          "Keep a fixed probe",
+          "Check performance"
         ],
         "diagramStepNotes": [
-          "The bath holds at 40°C.",
-          "One point halfway down one jug reads only 28°C, then continues to warm.",
-          "A trial spoonful from the other jug makes the desired ribbon."
+          "Choose the flow needed for the photograph.",
+          "Use identical jugs and equal amounts from one chilled batch.",
+          "Heat passes from warm water through the jug wall. The cooler interior takes time to warm.",
+          "Follow one point inside and distinguish its reading from the bath temperature.",
+          "Try pouring from a matching jug and look directly for a thin ribbon."
         ],
         "mapping": [
-          "Outside → The bath holds at 40°C.",
-          "Check flow → A trial spoonful from the other jug makes the desired ribbon."
+          "Surface and interior → The jug feels warm while the sauce deeper down is still thick.",
+          "Thermal lag → With the bath steady at 40°C, the probe halfway down reads 28°C and keeps rising.",
+          "Practical endpoint → A ribbon lands on the spare plate before Owen returns with the lights."
         ],
         "boundary": "One point represents only its location. These readings and the pour concern photography and cannot establish food safety.",
         "reflection": "What would you observe again if the jug held more sauce?"
@@ -1729,40 +1859,50 @@
       ],
       "moduleZh": {
         "intro": "两份酱水分一样多，饼干为什么表现不同？",
-        "diagramTitle": "从标签到小盖子",
+        "diagramTitle": "水怎样从蘸酱移到薄脆",
         "diagramSteps": [
-          "看总量",
-          "看平衡湿度",
-          "只改杯盖"
+          "比较含水量",
+          "测平衡湿度",
+          "换算活度",
+          "判断迁移方向",
+          "改变通路"
         ],
         "diagramStepNotes": [
-          "两份酱的总含水量都是22%。",
-          "同温下两份酱上方空气的湿度不同，薄脆的更低。",
-          "换成同一种酱，敞口旁的薄脆弯了，盖紧旁的还能掰响。"
+          "总含水量相同，水分活度仍可能不同。",
+          "在同一温度下分别密闭样品，等上方空气湿度稳定。",
+          "平衡相对湿度的百分数除以100，得到水分活度。",
+          "共用空气时，水分有从高活度一侧向低活度一侧迁移的趋势。",
+          "保持蘸酱和薄脆相同，用盖子隔开水汽再比口感。"
         ],
         "mapping": [
-          "看总量 → 两份酱的总含水量都是22%。",
-          "只改杯盖 → 换成同一种酱，敞口旁的薄脆弯了，盖紧旁的还能掰响。"
+          "含水量相同 → 两份酱都标22%，同袋薄脆却一片脆一片软。",
+          "活度差 → 两份酱分别为0.70和0.55，刚拆袋的薄脆更低。",
+          "水汽通路 → 隔板顶有缝，一小时后敞口杯旁的薄脆弯了，盖紧那边还能掰响。"
         ],
         "boundary": "变化速度还受包装、时间和材料影响。这里观察的是薄脆的口感。",
         "reflection": "若把酱和薄脆分别密封，原来的湿度差还能直接预测多久变软吗？"
       },
       "module": {
         "intro": "Why might two dips with equal moisture affect crackers differently?",
-        "diagramTitle": "From label to lid",
+        "diagramTitle": "How moisture moves from dip to cracker",
         "diagramSteps": [
-          "Total water",
-          "Equilibrium humidity",
-          "Change the lid"
+          "Compare moisture content",
+          "Measure at equilibrium",
+          "Find water activity",
+          "Predict direction",
+          "Change the pathway"
         ],
         "diagramStepNotes": [
-          "Each dip has 22% moisture.",
-          "The dips give different readings at the same temperature. The cracker gives a lower one.",
-          "With the same dip, a cracker bends by the open cup and snaps by the closed one."
+          "Equal total moisture can coexist with different water activities.",
+          "Seal each sample separately at the same temperature and wait for stable humidity above it.",
+          "Divide equilibrium relative humidity expressed as a percentage by 100.",
+          "With a shared air space, moisture tends to move from higher water activity toward lower activity.",
+          "Keep the dip and crackers alike and compare textures with and without a lid on the dip."
         ],
         "mapping": [
-          "Total water → Each dip has 22% moisture.",
-          "Change the lid → With the same dip, a cracker bends by the open cup and snaps by the closed one."
+          "Equal moisture → Both dips read 22% moisture, yet crackers from one bag behave differently.",
+          "Activity gap → The dips measure 0.70 and 0.55. The fresh cracker is lower still.",
+          "Vapor pathway → A gap remains over the divider. After an hour the cracker by the open cup bends. The other snaps."
         ],
         "boundary": "Packaging, time and materials influence the rate. This trial concerns texture.",
         "reflection": "If the dip and crackers were separately sealed, could the original difference alone tell you when the crackers would soften?"
@@ -1832,20 +1972,25 @@
       ],
       "moduleZh": {
         "intro": "一下午没听见报警，记录就够了吗？",
-        "diagramTitle": "同一个门口，两辆车",
+        "diagramTitle": "监测记录、设备验证与批次放行",
         "diagramSteps": [
-          "测试包漏过",
-          "划出暂扣范围",
-          "单独核对新批次"
+          "确定危害",
+          "选择控制点",
+          "验证监测能力",
+          "界定待查批次",
+          "分别作出决定"
         ],
         "diagramStepNotes": [
-          "设备此刻的表现有问题，何时开始失效仍未知。",
-          "依本厂计划，从上一次确认正常后经过的批次先扣下，交质量人员处理。",
-          "设备复核通过后复工。新批次有自己的检查和放行记录。"
+          "按本厂分析，金属碎屑属于需要控制的显著危害。",
+          "这条线在封袋后逐包检测，记录监测结果。",
+          "按计划用已知测试包核对报警和分离是否都发生。",
+          "验证失败时，依据上次成功记录和本厂计划划定待查范围。",
+          "复核设备能否重启，再看各批次自身的处置和放行依据。"
         ],
         "mapping": [
-          "测试包漏过 → 设备此刻的表现有问题，何时开始失效仍未知。",
-          "单独核对新批次 → 设备复核通过后复工。新批次有自己的检查和放行记录。"
+          "监测疑点 → 整下午没有警报，带金属的测试包也进了普通托盘。",
+          "不确定时段 → 上次成功的记录有签名，漏报开始时间却说不准。",
+          "放行范围 → 装车前逐字核对批号，下午的货仍靠墙待查。"
         ],
         "boundary": "这里按虚构工厂的既定计划叙述。实际控制点、限值及批次处置取决于具体流程、现场计划和证据。",
         "reflection": "修好设备后，哪类证据还需要单独为旧批次寻找？"
@@ -1895,20 +2040,25 @@
       ],
       "module": {
         "intro": "What can an afternoon without alarms establish?",
-        "diagramTitle": "Two carts at one door",
+        "diagramTitle": "Monitoring, equipment checks and lot release",
         "diagramSteps": [
-          "Missed test",
-          "Identify lots to hold",
-          "Check the new lot separately"
+          "Identify the hazard",
+          "Choose a control point",
+          "Verify performance",
+          "Identify affected lots",
+          "Make separate decisions"
         ],
         "diagramStepNotes": [
-          "The equipment has just failed a check. When that began is unknown.",
-          "The plant’s plan puts lots since the last successful check on hold for the quality team.",
-          "After verification and restart the new lot has its own checks and release."
+          "This plant’s analysis identifies metal fragments as a significant hazard.",
+          "The line monitors individual packets after sealing and records the results.",
+          "A scheduled test packet checks both the alarm and diversion functions.",
+          "A failed check prompts a review of the last successful record and the plant’s hold procedure.",
+          "Verify readiness to restart and assess the disposition and release evidence for each lot."
         ],
         "mapping": [
-          "Missed test → The equipment has just failed a check. When that began is unknown.",
-          "Check the new lot separately → After verification and restart the new lot has its own checks and release."
+          "Monitoring concern → There are no alarms all afternoon. Even the marked test packet enters the ordinary tray.",
+          "Uncertain interval → The last successful check is signed, but the onset of the fault is unknown.",
+          "Scope of release → The lot number is checked before shipping. The afternoon lots still wait by the wall."
         ],
         "boundary": "This fictional plant follows its own plan. Actual control points, limits and lot decisions depend on the process, site plan and evidence.",
         "reflection": "After a repair, what evidence would still need to be gathered for earlier lots?"

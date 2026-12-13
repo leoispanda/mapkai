@@ -62,44 +62,70 @@
       },
       "moduleZh": {
         "intro": "工时单原来漏掉了什么？",
-        "diagramTitle": "门能准时打开以前",
+        "diagramTitle": "一件没有撞车的事，花了谁的时间",
         "diagramSteps": [
-          "留意",
-          "协调",
-          "分担"
+          "提前发现",
+          "找冲突",
+          "比较办法",
+          "等到确认",
+          "明确接手范围"
         ],
         "diagramStepNotes": [
-          "学校是否早放学，家里几点没人？",
-          "把上门时间往后挪，等回复，再通知家人。",
-          "把协调计入工时，家人接手校车日程、钥匙和后续提醒。"
+          "要有人留意学校那天可能提前放学。",
+          "接校车的时候，谁能在家给水管工开门？",
+          "换人还是改时间，要逐一对照家人的日程。",
+          "提出改约，等回复，再通知有关的人。",
+          "协调算进工时，家人接管日期、钥匙和后续提醒。"
         ],
         "mapping": [
-          "留意 → 学校是否早放学，家里几点没人？",
-          "分担 → 把协调计入工时，家人接手校车日程、钥匙和后续提醒。"
+          "容易看见的成果 → 衬衫和碗碟做完能打勾",
+          "难看见的投入 → 几通电话让两个约定错开",
+          "责任转移 → 接手校车日程也得接手提醒"
         ],
         "boundary": "这是一个家庭和一位家政工作者的安排。一次混乱不能量出所有人的劳动，也不能推断家家相同。",
         "reflection": "下次有人说会负责一次聚餐，除了做饭，还要一起说清哪些准备和确认由谁接手？"
       },
       "module": {
         "intro": "What was missing from the timesheet?",
-        "diagramTitle": "Before anyone opens the door",
+        "diagramTitle": "Whose time kept two plans from colliding?",
         "diagramSteps": [
-          "Notice",
-          "Coordinate",
-          "Share"
+          "Anticipate a need",
+          "Find the clash",
+          "Compare options",
+          "Follow through",
+          "Assign responsibility"
         ],
         "diagramStepNotes": [
-          "Does school finish early? When will the house be empty?",
-          "Move the appointment, wait for a reply and notify the family.",
-          "Pay for planning time. The family takes on school dates, keys and reminders."
+          "Someone has to notice that school might finish early.",
+          "Who can open the door for the plumber at pickup time?",
+          "Check family schedules before changing the time or the person.",
+          "Request a new time, wait for a reply and tell everyone involved.",
+          "Count coordination as work. The family takes over dates, keys and reminders."
         ],
         "mapping": [
-          "Notice → Does school finish early? When will the house be empty?",
-          "Share → Pay for planning time. The family takes on school dates, keys and reminders."
+          "Visible output → Shirts and dishes earn ticks.",
+          "Unseen effort → Several calls keep two appointments apart.",
+          "Ownership → Taking over the bus schedule includes remembering to follow up."
         ],
         "boundary": "One household’s disrupted week can’t quantify everyone’s work or describe other households.",
         "reflection": "When someone takes charge of a family meal, what planning and follow-up might need an owner besides the cooking?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L108-1",
+          "citation": "Care work and care jobs for the future of decent work",
+          "url": "https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work",
+          "use": "有偿与无偿照护工作及其分配，供理解家庭中的分工。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L108-1",
+          "citation": "Care work and care jobs for the future of decent work",
+          "url": "https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work",
+          "use": "Paid and unpaid care work and its distribution across households."
+        }
+      ]
     },
     {
       "id": "1011-standardisation-personalisation",
@@ -166,44 +192,70 @@
       },
       "moduleZh": {
         "intro": "哪里照单做，哪里听本人？",
-        "diagramTitle": "两户厨房的杯子",
+        "diagramTitle": "同样收杯子，哪些要求该跟着人走",
         "diagramSteps": [
-          "共用检查单",
-          "一起试",
-          "单独交班"
+          "定共同要求",
+          "看实际使用",
+          "找到可调部分",
+          "请使用者试",
+          "把记录分开"
         ],
         "diagramStepNotes": [
-          "洗净、晾干、归柜，两家都要做。",
-          "把少用的高杯移开，矮杯留出手能伸进去的距离。",
-          "只在江姨这户的预约里记下层高、间距和杯柄方向。"
+          "两户的杯子都要洗净、晾干再归柜。",
+          "请江姨按平时的方式伸手取杯。",
+          "高杯放哪层、矮杯隔多远、杯柄朝哪边都能改。",
+          "挪开少用的高杯，看看手能否伸进空隙。",
+          "共同要求照常执行，特殊摆法只记在江姨这一户。"
         ],
         "mapping": [
-          "共用检查单 → 洗净、晾干、归柜，两家都要做。",
-          "单独交班 → 只在江姨这户的预约里记下层高、间距和杯柄方向。"
+          "稳定标准 → 两家都要等杯子干了再收",
+          "个人需要 → 江姨的手要伸得进去",
+          "交接 → 换人来时能查到这户的杯柄朝向"
         ],
         "boundary": "一户的偏好不能直接套给另一户。使用者的习惯和情况变了，也需要重新询问和试用。",
         "reflection": "如果隔壁搬了新柜子，哪些要求还在，哪些位置要再商量？"
       },
       "module": {
         "intro": "Where does the checklist end and personal choice begin?",
-        "diagramTitle": "Cups in two kitchens",
+        "diagramTitle": "Which parts of putting cups away should vary?",
         "diagramSteps": [
-          "Common checklist",
-          "Try together",
-          "Individual handover"
+          "Set a common standard",
+          "Observe real use",
+          "Find what can vary",
+          "Try it together",
+          "Separate the records"
         ],
         "diagramStepNotes": [
-          "Wash, dry and put away in both homes.",
-          "Move seldom-used tall cups and leave room for a hand between the shorter ones.",
-          "Note the shelf, spacing and handle direction on Mrs Jiang’s booking."
+          "In both homes wash the cups, let them dry and put them away.",
+          "Ask Mrs Jiang to reach for a cup as usual.",
+          "Shelf height, space between cups and handle direction can change.",
+          "Move rarely used tall cups aside and see whether her hand fits.",
+          "Keep the common routine and record this arrangement only for Mrs Jiang."
         ],
         "mapping": [
-          "Common checklist → Wash, dry and put away in both homes.",
-          "Individual handover → Note the shelf, spacing and handle direction on Mrs Jiang’s booking."
+          "Consistency → Cups must dry in both homes.",
+          "Individual need → Her hand needs space between cups.",
+          "Continuity → A new worker can look up her preferred handle direction."
         ],
         "boundary": "Another household may prefer a different arrangement. Revisit preferences when habits or circumstances change.",
         "reflection": "If the neighbours install new cupboards, what stays on the checklist and what might need another conversation?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L109-1",
+          "citation": "A re-examination of service standardization versus customization",
+          "url": "https://research.monash.edu/en/publications/a-re-examination-of-service-standardization-versus-customization-/",
+          "use": "标准化、个性化和使用者控制感之间的关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L109-1",
+          "citation": "A re-examination of service standardization versus customization",
+          "url": "https://research.monash.edu/en/publications/a-re-examination-of-service-standardization-versus-customization-/",
+          "use": "Standardisation, customisation and users’ sense of control."
+        }
+      ]
     },
     {
       "id": "1011-cross-contamination",
@@ -270,44 +322,82 @@
       },
       "moduleZh": {
         "intro": "只追那一点蓝色。",
-        "diagramTitle": "盘边的颜色到过哪儿",
+        "diagramTitle": "蓝色怎样绕过两张桌子",
         "diagramSteps": [
-          "印花桌",
-          "陈列盘",
-          "分开使用"
+          "找起点",
+          "找中间物",
+          "追下一次接触",
+          "用样盘对照",
+          "改变这条路径"
         ],
         "diagramStepNotes": [
-          "花纸留下湿颜色，白抹布擦过桌角。",
-          "旧布擦过的盘沿有蓝弧，新布擦过的没有看见蓝色。",
-          "两张工作台各用自己的布，减少这条路径上的转移。"
+          "花纸在印花桌角留下了湿颜色。",
+          "白抹布擦过这处桌角，可能沾上颜色。",
+          "同一块布又碰到陈列盘的边沿。",
+          "旧布擦出蓝弧，新布那边没看见蓝色。",
+          "两张工作台各用各的布，减少来回带色的机会。"
         ],
         "mapping": [
-          "印花桌 → 花纸留下湿颜色，白抹布擦过桌角。",
-          "分开使用 → 两张工作台各用自己的布，减少这条路径上的转移。"
+          "来源 → 花纸底下的湿桌角",
+          "间接接触 → 盘子没碰桌子，却碰过同一块布",
+          "可见证据 → 两只样盘的边沿颜色不同"
         ],
         "boundary": "这里仅用颜料示意接触路径。看不见颜色不能证明没有污染。实际卫生管理要按具体对象和环境另作判断。",
         "reflection": "如果还共用一把尺子，想判断颜色会不会跟着它走，你先观察哪几处接触？"
       },
       "module": {
         "intro": "Follow the blue colour.",
-        "diagramTitle": "The journey to the rim",
+        "diagramTitle": "How the blue crossed between tables",
         "diagramSteps": [
-          "Printing table",
-          "Display plates",
-          "Separate use"
+          "Locate the source",
+          "Identify a carrier",
+          "Trace the next contact",
+          "Compare sample plates",
+          "Change the route"
         ],
         "diagramStepNotes": [
-          "Wet colour is left on the corner. A white cloth wipes it.",
-          "A blue arc appears with the used cloth. No blue is visible with the fresh one.",
-          "Keeping a cloth at each table reduces transfer along that route."
+          "Patterned paper leaves wet colour on a corner.",
+          "A white cloth wipes that spot and can pick up colour.",
+          "The same cloth touches a display plate’s rim.",
+          "The used cloth leaves a blue arc. No blue is visible with a fresh cloth.",
+          "Keeping a separate cloth at each table reduces opportunities for transfer."
         ],
         "mapping": [
-          "Printing table → Wet colour is left on the corner. A white cloth wipes it.",
-          "Separate use → Keeping a cloth at each table reduces transfer along that route."
+          "Source → The wet corner under the paper.",
+          "Indirect contact → The plate and table touch the same cloth, never each other.",
+          "Visible evidence → The sample rims differ in colour."
         ],
         "boundary": "Paint illustrates contact only. A lack of visible colour cannot establish absence of contamination. Actual hygiene decisions depend on the material and setting.",
         "reflection": "If the tables share a ruler, which contacts would you look at to see whether colour might travel with it?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L110-1",
+          "citation": "Five keys to safer food",
+          "url": "https://www.who.int/activities/promoting-safe-food-handling/five-key-to-safer-food/",
+          "use": "分开处理不同物品、避免相互污染的原理。"
+        },
+        {
+          "id": "batch-015-L110-2",
+          "citation": "Cleaning Supplies and Equipment",
+          "url": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html",
+          "use": "用具和抹布在不同表面之间传递物质的可能性。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L110-1",
+          "citation": "Five keys to safer food",
+          "url": "https://www.who.int/activities/promoting-safe-food-handling/five-key-to-safer-food/",
+          "use": "Separation of items to limit cross-contamination."
+        },
+        {
+          "id": "batch-015-L110-2",
+          "citation": "Cleaning Supplies and Equipment",
+          "url": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/supplies-and-equipment.html",
+          "use": "How cloths and tools can transfer material between surfaces."
+        }
+      ]
     },
     {
       "id": "1012-hair-and-skin-structure",
@@ -378,44 +468,70 @@
       },
       "moduleZh": {
         "intro": "看看穿过扣眼的线。",
-        "diagramTitle": "新长出来的是哪一端",
+        "diagramTitle": "新长出来的一截在哪里",
         "diagramSteps": [
-          "扣眼旁",
-          "远处的线头",
-          "夹住的发梢"
+          "找到生长处",
+          "认清毛干",
+          "跟踪原来的末端",
+          "比较经历",
+          "区分靠拢和愈合"
         ],
         "diagramStepNotes": [
-          "线从这里露出来，像头发从靠近头皮的一端长出。",
-          "新的一截出来，原先的末端被推得更远。",
-          "发夹改变了摆放方式。松开后，分叉仍然看得见。"
+          "毛发在皮肤里的毛囊中形成。",
+          "露出来的部分由角化的细胞构成。",
+          "新的一段从靠近头皮处长出，旧的发梢离头皮更远。",
+          "发梢形成较早，通常经受了更久的接触和摩擦。",
+          "夹住能让两端靠近，松开后分叉依旧。"
         ],
         "mapping": [
-          "扣眼旁 → 线从这里露出来，像头发从靠近头皮的一端长出。",
-          "夹住的发梢 → 发夹改变了摆放方式。松开后，分叉仍然看得见。"
+          "位置类比 → 线从固定的一端穿出来",
+          "先后顺序 → 最早露出的那截走得最远",
+          "外观改变 → 夹上后不挂手，松开仍有两个尖"
         ],
         "boundary": "穿线只演示位置变化。无法从一个分叉判断头皮是否有病，有皮肤症状时应请合适的专业人士评估。",
         "reflection": "两个月前剪齐的发梢如今离头皮远了，新增的长度在哪里形成？"
       },
       "module": {
         "intro": "Watch the thread pass through the buttonhole.",
-        "diagramTitle": "Where is the new length?",
+        "diagramTitle": "Where does the new length form?",
         "diagramSteps": [
-          "Beside the buttonhole",
-          "At the far tip",
-          "Under the clip"
+          "Locate growth",
+          "Identify the shaft",
+          "Track the original tip",
+          "Compare exposure",
+          "Distinguish position from repair"
         ],
         "diagramStepNotes": [
-          "Thread appears here, like hair emerging at the scalp end.",
-          "More length emerges and the original end moves further out.",
-          "The clip changes how the strand sits. Release it and the split remains."
+          "Hair forms in a follicle in the skin.",
+          "The visible part consists of keratinised cells.",
+          "New length emerges near the scalp, taking the old tip farther away.",
+          "The older tip has generally experienced more time in contact with other surfaces.",
+          "A clip brings the ends together. The split remains when released."
         ],
         "mapping": [
-          "Beside the buttonhole → Thread appears here, like hair emerging at the scalp end.",
-          "Under the clip → The clip changes how the strand sits. Release it and the split remains."
+          "Analogy for position → The thread comes out at a fixed point.",
+          "Order of growth → The first length out travels farthest.",
+          "Appearance → The hair feels smooth under the clip. Both tips remain when it comes off."
         ],
         "boundary": "The thread only illustrates movement. A split end alone cannot diagnose scalp disease. Skin symptoms call for appropriate professional assessment.",
         "reflection": "If a trimmed end now sits further from the scalp, where did the extra length form?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L111-1",
+          "citation": "Mechanisms of impairment in hair and scalp induced by hair dyeing and perming",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232955/",
+          "use": "毛发结构及损伤的背景，穿线只演示位置变化。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L111-1",
+          "citation": "Mechanisms of impairment in hair and scalp induced by hair dyeing and perming",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232955/",
+          "use": "Hair structure and damage. Thread models changes of position only."
+        }
+      ]
     },
     {
       "id": "1012-colour-chemistry",
@@ -482,44 +598,70 @@
       },
       "moduleZh": {
         "intro": "两束都贴着银灰的标签。",
-        "diagramTitle": "看清它们还有哪些不同",
+        "diagramTitle": "同叫银灰，差别从哪里来",
         "diagramSteps": [
-          "底色",
-          "纸片",
-          "发束"
+          "记原来的颜色",
+          "看底色的影响",
+          "分清实际变化",
+          "控制观察条件",
+          "解释差异"
         ],
         "diagramStepNotes": [
-          "冷灰的样发起初较浅，偏暖那束有染红的经历。",
-          "同一张薄纸换了衬底，看到的颜色也变。这个示范只讲底色。",
-          "发色还会经历实际化学变化。比较时要记下起点、已知处理和光线。"
+          "两束样发的起点和过去染过的颜色不同。",
+          "换一块衬底，眼前同一张薄纸也会显得不同。",
+          "氧化能让天然黑色素变浅，某些染发成分还会形成新的有色分子。",
+          "把样发放在相同光线下再比。",
+          "结合起点、处理经历和纤维状况，保留还分不清的因素。"
         ],
         "mapping": [
-          "底色 → 冷灰的样发起初较浅，偏暖那束有染红的经历。",
-          "发束 → 发色还会经历实际化学变化。比较时要记下起点、已知处理和光线。"
+          "起点差异 → 偏冷的那束起初就较浅",
+          "处理经历 → 偏暖的样发有一部分染过红色",
+          "类比限度 → 薄纸能示范底色，不能演示染发的化学反应"
         ],
         "boundary": "照片与标签不足以确定每种因素的作用或保证结果。纸片演示也不能当作染发方法。",
         "reflection": "同一束样发在窗边和台上看起来不同，怎样分开考察光线与过去处理的影响？"
       },
       "module": {
         "intro": "Both labels say silver grey.",
-        "diagramTitle": "What else differs?",
+        "diagramTitle": "Why two silver greys can look different",
         "diagramSteps": [
-          "Starting point",
-          "Paper",
-          "Hair"
+          "Record the starting shades",
+          "Notice the background",
+          "Account for chemical change",
+          "Match the viewing conditions",
+          "Interpret cautiously"
         ],
         "diagramStepNotes": [
-          "One lock was light. Part of the warmer lock had been dyed red.",
-          "Moving tissue to another background changes its appearance. This illustrates the background alone.",
-          "Chemical changes also matter. Record starting shades, known treatments and lighting."
+          "The locks differ in original colour and treatment history.",
+          "The same tissue looks different against another backing.",
+          "Oxidation can lighten melanin. Some dye ingredients also form new coloured molecules.",
+          "Compare the locks under the same light.",
+          "Consider starting colour, past treatment and fibre condition. Some causes remain hard to separate."
         ],
         "mapping": [
-          "Starting point → One lock was light. Part of the warmer lock had been dyed red.",
-          "Hair → Chemical changes also matter. Record starting shades, known treatments and lighting."
+          "Starting point → The cooler lock began lighter.",
+          "History → Part of the warmer lock was once dyed red.",
+          "Limit of the analogy → Tissue illustrates a background, not dye chemistry."
         ],
         "boundary": "Photos and labels cannot separate each factor’s effect or guarantee a result. The tissue example offers no colouring procedure.",
         "reflection": "If one lock looks different by the window and on stage, how could you separate lighting from its treatment history?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L112-1",
+          "citation": "On Hair Care Physicochemistry",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921463/",
+          "use": "毛发纤维的结构、性质与处理经历。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L112-1",
+          "citation": "On Hair Care Physicochemistry",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921463/",
+          "use": "Physical and chemical properties of hair fibres and their treatment."
+        }
+      ]
     },
     {
       "id": "1012-ethical-consultation",
@@ -572,10 +714,10 @@
       "conceptName": "Ethical consultation and body image",
       "conceptNameZh": "伦理咨询与身体意象",
       "explanationParagraphs": [
-        "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. Clearing the mirror gives the visitor room to say what she wants."
+        "Ethical consultation begins with the person’s aims and explains choices, costs, expectations and limits. Retouched samples cannot guarantee a matching result. With the sample photos set aside, the visitor describes her original aim and crosses out the extras herself."
       ],
       "explanationParagraphsZh": [
-        "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。把纸上多出来的圈拿开，也给了她重新说出自己想法的机会。"
+        "伦理咨询先问当事人希望怎样，再讲清选择、费用、预期和局限。示范照修过，不能据此许诺同样的效果。茜茜收起示范照，问她最初想做什么。她自己划掉了多出来的项目。"
       ],
       "mode": "concept-fable",
       "status": "approved",
@@ -587,44 +729,82 @@
       },
       "moduleZh": {
         "intro": "她起初想要什么？",
-        "diagramTitle": "镜子边上的三次选择",
+        "diagramTitle": "纸上的圈，哪些是她自己想改的",
         "diagramSteps": [
-          "说明愿望",
-          "听清选项",
-          "自主决定"
+          "先听原话",
+          "辨认外来建议",
+          "交代限制",
+          "留出选择",
+          "确认同意范围"
         ],
         "diagramStepNotes": [
-          "喜欢原来的眉形，想理顺一小撮。",
-          "可以借眉梳，也可以暂时不做，先了解收费和限制。",
-          "划掉额外项目，只做自己愿意的小调整。"
+          "她喜欢自己的眉形，只想理顺一小撮。",
+          "纸上多出来的圈来自别人，先问她是否在意。",
+          "修过的照片不能保证实际效果，费用也要提前说清。",
+          "可以借眉梳试试，可以再想，也可以今天什么都不做。",
+          "额外项目划掉，留下她自己愿意做的调整。"
         ],
         "mapping": [
-          "说明愿望 → 喜欢原来的眉形，想理顺一小撮。",
-          "自主决定 → 划掉额外项目，只做自己愿意的小调整。"
+          "本人目标 → 保留原来的眉形",
+          "预期管理 → 示范照片经过修改",
+          "自主决定 → 看过选择，她亲手把多出来的项目划掉了"
         ],
         "boundary": "日常美容咨询不能诊断身体意象方面的问题。应避免销售压力、完美承诺和未经同意的操作。",
         "reflection": "如果她仍然犹豫，怎样给她时间和空间，避免把犹豫当成同意？"
       },
       "module": {
         "intro": "What did she come for?",
-        "diagramTitle": "Three choices by the mirror",
+        "diagramTitle": "Which changes on the page does she actually want?",
         "diagramSteps": [
-          "Express a wish",
-          "Understand the options",
-          "Choose freely"
+          "Hear the request",
+          "Identify suggestions",
+          "Explain limits",
+          "Keep options open",
+          "Confirm the scope"
         ],
         "diagramStepNotes": [
-          "She likes her brow shape and wants to smooth a tuft.",
-          "Borrow a brush, do nothing today or take time to weigh the prices and limitations.",
-          "She crosses out extras and makes only the small change she wants."
+          "She likes her brows and wants to smooth one tuft.",
+          "Someone else added the circles. Ask whether those areas concern her.",
+          "An edited photo cannot guarantee an outcome. Discuss costs up front.",
+          "She can borrow a brush, think it over or do nothing today.",
+          "Cross out extras and keep only the change she wants."
         ],
         "mapping": [
-          "Express a wish → She likes her brow shape and wants to smooth a tuft.",
-          "Choose freely → She crosses out extras and makes only the small change she wants."
+          "Personal goal → Keep the original brow shape.",
+          "Expectations → The example photo has been edited.",
+          "Autonomy → She crosses the unwanted items off the list herself."
         ],
         "boundary": "An everyday beauty consultation cannot diagnose body image concerns. Avoid sales pressure, promises of perfection and actions without consent.",
         "reflection": "If she is unsure, how could the consultant allow time without treating hesitation as agreement?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L113-1",
+          "citation": "Communication, partnership and teamwork in cosmetic interventions",
+          "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/cosmetic-interventions/communication-partnership-and-teamwork",
+          "use": "美容咨询中的沟通、预期管理与同意。"
+        },
+        {
+          "id": "batch-015-L113-2",
+          "citation": "Body Dysmorphic Disorder in Aesthetic and Reconstructive Plastic Surgery",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241264/",
+          "use": "有关身体意象困扰的专业研究，故事不据此作诊断。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L113-1",
+          "citation": "Communication, partnership and teamwork in cosmetic interventions",
+          "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/cosmetic-interventions/communication-partnership-and-teamwork",
+          "use": "Communication, expectations and consent in cosmetic consultations."
+        },
+        {
+          "id": "batch-015-L113-2",
+          "citation": "Body Dysmorphic Disorder in Aesthetic and Reconstructive Plastic Surgery",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241264/",
+          "use": "Research on body image concerns. The story does not diagnose a condition."
+        }
+      ]
     },
     {
       "id": "1013-service-dominant-logic",
@@ -691,45 +871,71 @@
         "openMajor": 0
       },
       "moduleZh": {
-        "intro": "同一场雨，客人想先做什么？",
-        "diagramTitle": "先听听客人的安排",
+        "intro": "两个雨天，两对客人各自想先做什么？",
+        "diagramTitle": "一顿饭的价值，坐下来才知道",
         "diagramSteps": [
-          "第一桌",
-          "再问一回",
-          "一起安排"
+          "列出能提供的东西",
+          "问客人的打算",
+          "找到错位",
+          "一起换个安排",
+          "回到实际体验"
         ],
         "diagramStepNotes": [
-          "留给两个人的时间快用完了。冷盘和琴声没帮上忙，汤来得太晚。",
-          "另一对想找个暖和的地方把话说完，自己选了座位。",
-          "餐厅挪出空间、错开琴声，客人决定什么时候点汤。"
+          "有汤、有暖座，还有人拉琴。",
+          "有人剩下的时间很少，有人要把话说完。",
+          "琴声响了，最需要的热汤却来得太晚。",
+          "客人选位置和点汤的时机，餐厅调整空间和演奏时间。",
+          "看两个人是否暖和、能不能谈完，才知道安排帮上了什么。"
         ],
         "mapping": [
-          "第一桌 → 留给两个人的时间快用完了。冷盘和琴声没帮上忙，汤来得太晚。",
-          "一起安排 → 餐厅挪出空间、错开琴声，客人决定什么时候点汤。"
+          "服务资源 → 餐厅能提供热汤，也能安排小提琴演奏",
+          "使用情境 → 留给两个人的时间快用完了",
+          "共同决定 → 客人选座，餐厅让第一支曲子等等"
         ],
         "boundary": "不同客人未必看重同样的事。调整要顾及其他预约，以及时间、人手和场地的限制。",
         "reflection": "如果客人最期待那首曲子，却只剩十分钟，餐厅还要问清哪些情况？"
       },
       "module": {
-        "intro": "After the rain, what should come first?",
-        "diagramTitle": "Listen before arranging the evening",
+        "intro": "What did the two couples want first on two different rainy evenings?",
+        "diagramTitle": "What makes a meal valuable to these guests?",
         "diagramSteps": [
-          "First table",
-          "Ask again",
-          "Arrange together"
+          "List what is available",
+          "Ask about plans",
+          "Identify a mismatch",
+          "Adjust together",
+          "Look at the experience"
         ],
         "diagramStepNotes": [
-          "Time together is running out. The cold plate and music miss the need. Soup comes too late.",
-          "The next couple want warmth and time to finish talking. They choose their table.",
-          "Staff make space and delay the music. The couple decide when to order soup."
+          "Soup, warm seats and a musician are all on hand.",
+          "One couple has little time. Another wants to finish a conversation.",
+          "The music starts while the soup they need comes too late.",
+          "Guests choose seats and when to order. Staff make space and shift the music.",
+          "Did the arrangement keep them warm and let them finish talking?"
         ],
         "mapping": [
-          "First table → Time together is running out. The cold plate and music miss the need. Soup comes too late.",
-          "Arrange together → Staff make space and delay the music. The couple decide when to order soup."
+          "Service resources → The restaurant can offer music and hot soup.",
+          "Context → The couple’s time together is running out.",
+          "Joint choice → The guests pick a table and the first tune waits."
         ],
         "boundary": "Guests value different things. Changes also have to respect other bookings, time, staffing and space.",
         "reflection": "If guests have ten minutes left and came especially for a song, what else might the staff ask?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L114-1",
+          "citation": "Evolving to a New Dominant Logic for Marketing",
+          "url": "https://doi.org/10.1509/jmkg.68.1.1.24036",
+          "use": "服务中的资源整合与使用者参与。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L114-1",
+          "citation": "Evolving to a New Dominant Logic for Marketing",
+          "url": "https://doi.org/10.1509/jmkg.68.1.1.24036",
+          "use": "Combining resources and involving the user in creating value."
+        }
+      ]
     },
     {
       "id": "1013-service-recovery-paradox",
@@ -796,44 +1002,70 @@
       },
       "moduleZh": {
         "intro": "看同一位客人的同一项评分。",
-        "diagramTitle": "五分钟的约定",
+        "diagramTitle": "拿错围巾，评分怎么反而高了",
         "diagramSteps": [
-          "上一次",
-          "这一次",
-          "再次评分"
+          "找比较起点",
+          "看这次的损失",
+          "观察怎样回应",
+          "核实承诺兑现",
+          "比较同一项评分"
         ],
         "diagramStepNotes": [
-          "取件顺利，五分里给了四分。",
-          "拿错围巾，补救及时，顾客赶上了车。",
-          "同一取件满意栏，这次五分。前台还得改进核号。"
+          "这位客人前一次顺利取件，满意度给了四分。",
+          "拿错围巾，客人还得赶车。",
+          "经理认错、给出选择，约好五分钟后说明进展。",
+          "经理准时回话，围巾也及时找回。",
+          "客人这次给取件五分，高于上次顺利时的四分。"
         ],
         "mapping": [
-          "上一次 → 取件顺利，五分里给了四分。",
-          "再次评分 → 同一取件满意栏，这次五分。前台还得改进核号。"
+          "可比记录 → 前后都看这位客人的取件满意栏",
+          "补救过程 → 最让客人记住的是准时回来说明进度",
+          "补救结果 → 拿回自己的围巾，没耽误上车"
         ],
         "boundary": "两次虚构记录无法排除其他影响。严重或不可挽回的失误可能无法补救。高分也不证明一定会再来或推荐。",
         "reflection": "若围巾找到时车已开走，同样的五分钟回话还能说明什么，不能说明什么？"
       },
       "module": {
         "intro": "Compare one guest’s ratings of the same service.",
-        "diagramTitle": "A five-minute promise",
+        "diagramTitle": "Why was the rating higher after the mix-up?",
         "diagramSteps": [
-          "Earlier stay",
-          "This stay",
-          "New rating"
+          "Find the baseline",
+          "Identify the loss",
+          "Observe the response",
+          "Check delivery",
+          "Compare like with like"
         ],
         "diagramStepNotes": [
-          "Routine collection earns four out of five.",
-          "The wrong scarf is handed over. Timely recovery lets the guest catch the bus.",
-          "Five for collection this time. The desk still needs better number checks."
+          "This guest gave a smooth collection four out of five.",
+          "The guest has the wrong scarf and a bus to catch.",
+          "The manager admits the mistake, offers options and promises news in five minutes.",
+          "The manager returns on time and the scarf is found in time.",
+          "The same guest gives collection five, up from four on the smooth visit."
         ],
         "mapping": [
-          "Earlier stay → Routine collection earns four out of five.",
-          "New rating → Five for collection this time. The desk still needs better number checks."
+          "Comparable measure → The same satisfaction item appears on both visits.",
+          "Recovery process → The punctual update stands out in memory.",
+          "Outcome → The guest gets the right scarf and catches the bus."
         ],
         "boundary": "Two fictional ratings cannot rule out other influences. Severe or irreversible losses may resist recovery. High satisfaction cannot establish repeat business or recommendations.",
         "reflection": "If the bus had left, what would the timely update still tell us, and what would remain unknown?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L115-1",
+          "citation": "The service recovery paradox: justifiable theory or smoldering myth?",
+          "url": "https://digitalcommons.longwood.edu/business_facpubs/210/",
+          "use": "补救后满意度变化及其适用条件。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L115-1",
+          "citation": "The service recovery paradox: justifiable theory or smoldering myth?",
+          "url": "https://digitalcommons.longwood.edu/business_facpubs/210/",
+          "use": "Conditions affecting satisfaction after a service failure is addressed."
+        }
+      ]
     },
     {
       "id": "1013-revenue-management",
@@ -898,44 +1130,82 @@
       },
       "moduleZh": {
         "intro": "把空桌的零也算进去。",
-        "diagramTitle": "四把椅子，两类周六",
+        "diagramTitle": "五点最后一桌，接早订还是等散场",
         "diagramSteps": [
-          "有演出",
-          "没演出",
-          "实际结果"
+          "看可用容量",
+          "确定眼前收入",
+          "分开看两种日子",
+          "把空桌算进去",
+          "比较再回看"
         ],
         "diagramStepNotes": [
-          "三次一百八十、一次空桌，四次平均一百三十五。",
-          "一次一百八十、三次空桌，四次平均四十五。",
-          "这次演出日下雨，留桌实收零。普通周六接了早订。"
+          "只剩一桌，五点过去就没法补卖这个时段。",
+          "现在接受早订，能收到一百二十元。",
+          "过去四个演出日卖出三回，四个普通周六只卖出一回。",
+          "一桌一百八十元，没卖出算零，两组平均各为一百三十五元和四十五元。",
+          "估计值一高一低，这次演出日遇到下雨，实际一分也没收。"
         ],
         "mapping": [
-          "有演出 → 三次一百八十、一次空桌，四次平均一百三十五。",
-          "实际结果 → 这次演出日下雨，留桌实收零。普通周六接了早订。"
+          "机会成本 → 接了早订就不能再卖给临时上门的客人",
+          "需求线索 → 码头是否搭戏台",
+          "不确定性 → 留下的四把椅子也可能一直空着"
         ],
         "boundary": "样本很少，估计收入不保证成交。还要考虑天气、取消、成本、容量和顾客能理解的价格规则。",
         "reflection": "若四个相似周六只卖出两回当天价，平均收入是多少？和早订比呢？"
       },
       "module": {
         "intro": "Count empty tables as zero.",
-        "diagramTitle": "Four chairs, two kinds of Saturday",
+        "diagramTitle": "Take the booking or wait for the show to end?",
         "diagramSteps": [
-          "Show days",
-          "Ordinary days",
-          "Actual outcomes"
+          "Check capacity",
+          "Price the offer",
+          "Separate the days",
+          "Include empty tables",
+          "Compare with reality"
         ],
         "diagramStepNotes": [
-          "Three sales at 180 and one empty table average 135.",
-          "One sale at 180 and three empty tables average 45.",
-          "The rainy show day brings zero. The ordinary Saturday gets an advance booking."
+          "One table remains. The five o’clock slot cannot be sold later.",
+          "The advance booking brings in 120.",
+          "The table sold on three of four show days and one of four ordinary Saturdays.",
+          "At 180 for a sale and zero otherwise, those averages are 135 and 45 per slot.",
+          "Those estimates fall on opposite sides of 120. This rainy show day brought in zero."
         ],
         "mapping": [
-          "Show days → Three sales at 180 and one empty table average 135.",
-          "Actual outcomes → The rainy show day brings zero. The ordinary Saturday gets an advance booking."
+          "Opportunity cost → Taking the booking rules out a walk-in sale.",
+          "Demand clue → A stage goes up on the pier.",
+          "Uncertainty → All four chairs may stay empty."
         ],
         "boundary": "These tiny samples cannot guarantee a sale. Weather, cancellations, costs, capacity and clear pricing rules also matter.",
         "reflection": "If walk-ins paid the same-day price twice in four similar cases, what would the average be? How would it compare with booking ahead?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L116-1",
+          "citation": "Price and Inventory Controls",
+          "url": "https://ecornell.cornell.edu/courses/hospitality-and-foodservice-management/price-and-inventory-controls/",
+          "use": "容量有限时怎样把价格和留位决定放在一起考虑。"
+        },
+        {
+          "id": "batch-015-L116-2",
+          "citation": "Hotel Revenue Management",
+          "url": "https://ecornell.cornell.edu/certificates/hospitality-and-foodservice-management/hotel-revenue-management/",
+          "use": "时段过后无法补卖，需求又不确定时的收益管理。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L116-1",
+          "citation": "Price and Inventory Controls",
+          "url": "https://ecornell.cornell.edu/courses/hospitality-and-foodservice-management/price-and-inventory-controls/",
+          "use": "Pricing and inventory decisions under limited capacity."
+        },
+        {
+          "id": "batch-015-L116-2",
+          "citation": "Hotel Revenue Management",
+          "url": "https://ecornell.cornell.edu/certificates/hospitality-and-foodservice-management/hotel-revenue-management/",
+          "use": "Revenue management when capacity expires and demand is uncertain."
+        }
+      ]
     },
     {
       "id": "1014-progressive-overload",
@@ -1009,44 +1279,82 @@
       },
       "moduleZh": {
         "intro": "名字还挂在中间，胶带为什么动了？",
-        "diagramTitle": "三个星期六的沙包记录",
+        "diagramTitle": "什么时候该把线往后挪",
         "diagramSteps": [
-          "从远线退回",
-          "再投两回",
-          "挪半只鞋"
+          "找出起点",
+          "选能练的距离",
+          "让条件可比",
+          "等表现稳定",
+          "试个小变化"
         ],
         "diagramStepNotes": [
-          "远线五个只进一个。换到中线，五个进了两个。",
-          "还是同一个筐，同一条线。后来两个周六都是五个进四个。",
-          "两次表现相近，可以试一个小变化，看看动作还稳不稳。"
+          "最近的线几乎次次能中，最远的线却只中一个。",
+          "退回中线，先记下五投两中。",
+          "筐、线和投掷次数都保持一样。",
+          "接下来的两个周六都是五投四中。",
+          "后挪半只鞋，再看动作和落点有没有变。"
         ],
         "mapping": [
-          "从远线退回 → 远线五个只进一个。换到中线，五个进了两个。",
-          "挪半只鞋 → 两次表现相近，可以试一个小变化，看看动作还稳不稳。"
+          "跨度太大 → 红沙包落在筐前的草地上",
+          "重复观察 → 两个周六的结果相近",
+          "增加要求 → 这回移动的是脚下的线，筐没变"
         ],
         "boundary": "小游戏里的命中数不能决定体能训练的分量。具体安排要考虑目标、动作、个人状况与恢复。",
         "reflection": "如果换了个大筐，连着两次投得准还能说明原来那条线容易了吗？"
       },
       "module": {
         "intro": "Why move the tape while the name stays in the middle?",
-        "diagramTitle": "Three Saturdays of throws",
+        "diagramTitle": "When is it time to move the line back?",
         "diagramSteps": [
-          "Back from the far line",
-          "Two more turns",
-          "Half a shoe back"
+          "Find the starting range",
+          "Choose a workable distance",
+          "Keep conditions comparable",
+          "Look for stability",
+          "Try a small change"
         ],
         "diagramStepNotes": [
-          "One out of five from the far line. Two out of five from the middle.",
-          "Same basket, same line. Four out of five on each of the next two Saturdays.",
-          "With two similar results, try a small change and see if the throw stays steady."
+          "Almost every throw lands from the nearest line but only one from the farthest.",
+          "At the middle line the first count is two out of five.",
+          "Use the same basket, line and number of throws.",
+          "The next two Saturdays each bring four hits out of five.",
+          "Move back half a shoe length and watch the throw and landing."
         ],
         "mapping": [
-          "Back from the far line → One out of five from the far line. Two out of five from the middle.",
-          "Half a shoe back → With two similar results, try a small change and see if the throw stays steady."
+          "Too big a jump → The red bag drops short on the grass.",
+          "Repeated observation → Two Saturdays yield similar scores.",
+          "Extra demand → The distance changes while the basket stays put."
         ],
         "boundary": "Scores in a game cannot set a training load. Goals, movement, individual circumstances and recovery all matter.",
         "reflection": "Would two good scores with a bigger basket show that the original throw had become easy?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L117-1",
+          "citation": "Progression Models in Resistance Training for Healthy Adults",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+          "use": "调整训练要求与个人进展之间的关系。"
+        },
+        {
+          "id": "batch-015-L118-1",
+          "citation": "Load in sport and risk of injury",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27535989/",
+          "use": "运动负荷、恢复和个体反应之间的关系。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L117-1",
+          "citation": "Progression Models in Resistance Training for Healthy Adults",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+          "use": "Adjusting the demands of practice to individual progress."
+        },
+        {
+          "id": "batch-015-L118-1",
+          "citation": "Load in sport and risk of injury",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27535989/",
+          "use": "Training load, recovery and individual responses."
+        }
+      ]
     },
     {
       "id": "1014-periodisation",
@@ -1118,44 +1426,70 @@
       },
       "moduleZh": {
         "intro": "从画星星的那天往回看。",
-        "diagramTitle": "哪一场能换，哪一场得留",
+        "diagramTitle": "从开放日往前排四个周六",
         "diagramSteps": [
-          "开头",
-          "中间",
-          "临近上场"
+          "先定目标",
+          "打好单项基础",
+          "合起来练",
+          "为意外调日程",
+          "留出恢复时间"
         ],
         "diagramStepNotes": [
-          "先练控制回球，免得球老是飞到窗台上。",
-          "四个人练回球后让位。少了一次，就把四人都有空的单打赛改成双打练习。",
-          "留一小会儿核对发球和站位，早点收拍休息。"
+          "双打要轮流回球，得知道下一板归谁。",
+          "头一周先把球回稳，少往窗台上飞。",
+          "四个人到场，把回球、让位和搭档上前连起来。",
+          "第三周场地落空，把四人都有空的单打赛改成双打练习。",
+          "赛前短练只核对发球和站位，早点收拍。"
         ],
         "mapping": [
-          "开头 → 先练控制回球，免得球老是飞到窗台上。",
-          "临近上场 → 留一小会儿核对发球和站位，早点收拍休息。"
+          "目标和练法相配 → 单打比分记得再细也练不到让位",
+          "资源限制 → 有张球台却只凑齐两个人",
+          "比赛中的检验 → 阿里回完球侧身，搭档上前"
         ],
         "boundary": "日历只是一个例子。实际训练还要看负荷、恢复、能力和反应，无法从一场球认定哪种计划最好。",
         "reflection": "如果只有两个人能来，哪些内容照样能练，哪些还需要另约时间？"
       },
       "module": {
         "intro": "Work backwards from the star.",
-        "diagramTitle": "What can move and what needs to stay?",
+        "diagramTitle": "Plan four Saturdays back from the open day",
         "diagramSteps": [
-          "Early on",
-          "In the middle",
-          "Close to the event"
+          "Define the goal",
+          "Build control",
+          "Combine the skills",
+          "Adapt to a disruption",
+          "Allow recovery"
         ],
         "diagramStepNotes": [
-          "Control the return so the ball stays off the windowsill.",
-          "Practise stepping aside in a group of four. Replace the cancelled session by using the singles slot when everyone can come.",
-          "Keep a short check of serves and positions. Put the bats away early and rest."
+          "Partners must alternate returns and know whose turn comes next.",
+          "The first session works on keeping the ball off the windowsill.",
+          "Four players practise returning, stepping aside and moving in.",
+          "After losing the third session, use the singles slot when all four can come.",
+          "Keep the final check of serves and positions brief and finish early."
         ],
         "mapping": [
-          "Early on → Control the return so the ball stays off the windowsill.",
-          "Close to the event → Keep a short check of serves and positions. Put the bats away early and rest."
+          "Specificity → Singles scores cannot measure making room for a partner.",
+          "Resource constraint → A table is available but only two can come.",
+          "Test in play → Ali moves aside after his return and his partner steps in."
         ],
         "boundary": "This calendar is one example. Load, recovery, ability and actual responses matter. One game cannot establish the best schedule.",
         "reflection": "With only two players present, what could they still rehearse and what would need another date?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L119-1",
+          "citation": "A Systematic Review of Meta-Analyses Comparing Periodized and Non-periodized Exercise Programs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692867/",
+          "use": "周期化训练的定义及研究设计的局限。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L119-1",
+          "citation": "A Systematic Review of Meta-Analyses Comparing Periodized and Non-periodized Exercise Programs",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692867/",
+          "use": "Definitions of periodisation and limitations of study designs."
+        }
+      ]
     },
     {
       "id": "1014-constraints-led-approach",
@@ -1228,44 +1562,70 @@
       },
       "moduleZh": {
         "intro": "地上没有箭头了，球往哪儿滚？",
-        "diagramTitle": "挡板两边的路",
+        "diagramTitle": "换个挡板，孩子怎样找到新路线",
         "diagramSteps": [
-          "看原来的方向",
-          "找另一条路",
-          "试着换位置"
+          "保留目标",
+          "改变条件",
+          "看旧办法的结果",
+          "找能用的线索",
+          "换位置再判断"
         ],
         "diagramStepNotes": [
-          "挡板横在老路上，照旧往右滚，球就撞回来。",
-          "从板子左边能看见通往左门的地板，球可以从那里穿过去。",
-          "右门露出一半时，沿线走几步，能看见一条比球宽的路。"
+          "进左门或右门都是一分，脚不能越过发球线。",
+          "挡板挡住了原来朝右的路线。",
+          "照箭头滚，泡沫球撞回来，说明这条路走不通了。",
+          "从挡板旁看过去，哪条空隙比球宽？",
+          "沿线挪几步，原先只露一半的门也可能有路。"
         ],
         "mapping": [
-          "看原来的方向 → 挡板横在老路上，照旧往右滚，球就撞回来。",
-          "试着换位置 → 右门露出一半时，沿线走几步，能看见一条比球宽的路。"
+          "不变的规则 → 两扇门同分",
+          "环境给的反馈 → 球滚回自己的鞋尖",
+          "动作调整 → 孩子不再只照地上的箭头出手"
         ],
         "boundary": "变化得和要玩的游戏有关。还要让难度合适，给学习者尝试和听取反馈的机会。",
         "reflection": "如果只换地上箭头的颜色，孩子会需要重新判断球能从哪儿过去吗？"
       },
       "module": {
         "intro": "With the arrow gone, where should the ball go?",
-        "diagramTitle": "Routes around the board",
+        "diagramTitle": "How a moving board teaches a new route",
         "diagramSteps": [
-          "Check the old line",
-          "Find another path",
-          "Change position"
+          "Keep the goal",
+          "Change one condition",
+          "Read the outcome",
+          "Find a useful cue",
+          "Move and reassess"
         ],
         "diagramStepNotes": [
-          "The board blocks the usual route. A roll to the right comes straight back.",
-          "A strip of floor leads past the left edge to the left gate. The ball can roll through.",
-          "When only half the right gate shows, a few steps along the line reveal a route wider than the ball."
+          "Either gate earns one point. Feet stay behind the line.",
+          "The board cuts across the familiar path to the right.",
+          "Rolling along the arrow brings the foam ball straight back.",
+          "Which gap past the board is wider than the ball?",
+          "A few steps along the line can reveal a route to a partly hidden gate."
         ],
         "mapping": [
-          "Check the old line → The board blocks the usual route. A roll to the right comes straight back.",
-          "Change position → When only half the right gate shows, a few steps along the line reveal a route wider than the ball."
+          "Stable rule → Both gates score equally.",
+          "Feedback from the setting → The ball rolls back to the player’s shoes.",
+          "Adjustment → The player stops relying on the taped arrow alone."
         ],
         "boundary": "The change should preserve cues that matter in the game. Learners also need suitable difficulty, opportunities to try and feedback.",
         "reflection": "Would changing just the colour of the arrow make the player look again for a clear route?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L120-1",
+          "citation": "Training or Synergizing? Complex Systems Principles Change the Understanding of Sport Processes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7359207/",
+          "use": "设计练习时怎样利用任务条件，让参与者探索动作选择。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L120-1",
+          "citation": "Training or Synergizing? Complex Systems Principles Change the Understanding of Sport Processes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7359207/",
+          "use": "Practice constraints and the exploration of movement options."
+        }
+      ]
     },
     {
       "id": "1015-tourism-carrying-capacity",
@@ -1336,44 +1696,70 @@
       },
       "moduleZh": {
         "intro": "买了票，为什么还要等？",
-        "diagramTitle": "小路上的三种线索",
+        "diagramTitle": "有余票，小路为什么还要等",
         "diagramSteps": [
-          "路面",
-          "过路人",
-          "观鸟人"
+          "划定时空",
+          "看流量往哪儿去",
+          "观察承受的压力",
+          "错开时间",
+          "再看路面和行人"
         ],
         "diagramStepNotes": [
-          "大路封闭。人群挤到小路上，鞋印一直伸进湿草地。",
-          "队伍拦住了回家的居民。等候时间也值得记下来。",
-          "按卡片上的时间分小组回来，人能站在路上，也能给别人让路。"
+          "问题是雨后这一刻有多少人能一起去看鸟。",
+          "大路封闭，把原先分散的人集中到一条小路。",
+          "鞋印踩进湿草，居民回家也过不去。",
+          "请游客按卡片上的时间分小组回来。",
+          "人能站在路上并给别人让行，才说明这里的压力有所缓和。"
         ],
         "mapping": [
-          "路面 → 大路封闭。人群挤到小路上，鞋印一直伸进湿草地。",
-          "观鸟人 → 按卡片上的时间分小组回来，人能站在路上，也能给别人让路。"
+          "全园容量 → 售票处还剩六十张票",
+          "局部瓶颈 → 买菜回家的人被队伍挡住",
+          "改变人群分布 → 一张时段卡让看鸟的人不必同时挤在这里"
         ],
         "boundary": "路况、活动和人群分布变了，要按新情况再判断。六十张是公园的余票，不能当作小路的限额。",
         "reflection": "大路重开后，你会再到哪儿看一看，才考虑改变分组办法？"
       },
       "module": {
         "intro": "Why wait with a ticket in hand?",
-        "diagramTitle": "Three clues on the path",
+        "diagramTitle": "Tickets left, so why wait for the path?",
         "diagramSteps": [
-          "Ground",
-          "Neighbours",
-          "Birdwatchers"
+          "Define the place and time",
+          "Trace the flow",
+          "Observe the pressure",
+          "Stagger visits",
+          "Look again"
         ],
         "diagramStepNotes": [
-          "The wide route is closed. People spill off the narrow path, leaving footprints in the wet grass.",
-          "The queue blocks someone going home. Her wait is worth recording too.",
-          "Returning in timed groups gives visitors room to stay on the path and let others pass."
+          "How many people can watch birds together here after the rain?",
+          "Closing the main route concentrates visitors on one path.",
+          "Shoes mark wet grass and the queue blocks residents.",
+          "Visitors return in small groups at the times on their cards.",
+          "Staying on the path while others pass suggests that local pressure has eased."
         ],
         "mapping": [
-          "Ground → The wide route is closed. People spill off the narrow path, leaving footprints in the wet grass.",
-          "Birdwatchers → Returning in timed groups gives visitors room to stay on the path and let others pass."
+          "Whole park → Sixty tickets remain at the entrance.",
+          "Local bottleneck → A shopper cannot get home through the queue.",
+          "Distribution → A time card spreads birdwatchers over time."
         ],
         "boundary": "Reassess as routes, activities and the distribution of visitors change. Sixty is the number of tickets left for the park. The path needs its own assessment.",
         "reflection": "When the wide route reopens, what would you check before changing the groups again?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L121-1",
+          "citation": "Definition of tourism carrying capacity",
+          "url": "https://www.fao.org/4/X5626E/x5626e05.htm",
+          "use": "旅游承载力涉及环境、居民生活和游客体验等多方面。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L121-1",
+          "citation": "Definition of tourism carrying capacity",
+          "url": "https://www.fao.org/4/X5626E/x5626e05.htm",
+          "use": "Environmental and social dimensions of tourism carrying capacity and the visitor experience."
+        }
+      ]
     },
     {
       "id": "1015-experience-economy",
@@ -1442,44 +1828,70 @@
       },
       "moduleZh": {
         "intro": "为什么两只杯子里，只有一只盛过茶？",
-        "diagramTitle": "歪到左边的把手",
+        "diagramTitle": "为什么照着做的歪杯子少了点什么",
         "diagramSteps": [
-          "女儿自己试",
-          "下一场照着做",
-          "留出时间"
+          "看怎么参与",
+          "留下选择",
+          "看回忆落在哪里",
+          "拿另一批对照",
+          "为不同做法留地方"
         ],
         "diagramStepNotes": [
-          "把手安得低，她的拇指搁在上面刚好。",
-          "大家按示范往左歪，杯子看起来很像，做选择的机会却少了。",
-          "有人看，有人捏，有人回来领。各人可以挑自己喜欢的参与方式。"
+          "有人想看手艺，有人想亲手捏泥。",
+          "把手装多高，可以照自己的手来试。",
+          "女儿握杯时，拇指还能搭在当年选的位置。",
+          "都照示范往左歪，外形相似却少了一次决定。",
+          "备好时间和晾架，愿意做的人还可以改天来领。"
         ],
         "mapping": [
-          "女儿自己试 → 把手安得低，她的拇指搁在上面刚好。",
-          "留出时间 → 有人看，有人捏，有人回来领。各人可以挑自己喜欢的参与方式。"
+          "参与中的选择 → 女儿自己安了一个低把手",
+          "只复制外形 → 一桌子的把手全朝左歪",
+          "记忆的线索 → 多年后喝茶还要那只歪杯"
         ],
         "boundary": "提供材料和指导不能保证每个人都留下同样的记忆。坐着看也可能有特别的收获。",
         "reflection": "如果你只想在旁边看，窑场可以给你什么选择？"
       },
       "module": {
         "intro": "Why has only one cup held tea?",
-        "diagramTitle": "The handle that leans left",
+        "diagramTitle": "What gets lost when everyone copies the tilt?",
         "diagramSteps": [
-          "Her own try",
-          "The next group",
-          "More time"
+          "Consider participation",
+          "Leave room for choice",
+          "Follow the memory",
+          "Compare another group",
+          "Make alternatives practical"
         ],
         "diagramStepNotes": [
-          "The low handle suits her thumb.",
-          "Everyone copies the same tilt. The cups look alike and visitors have little say in the shape.",
-          "People can watch, work the clay or return for a piece. They choose how to take part."
+          "Some visitors want to watch. Others want to shape clay.",
+          "Handle height can be tried against the maker’s own hand.",
+          "Her thumb still rests where she put the handle years ago.",
+          "Copying the same leftward tilt gives a similar shape but takes away a decision.",
+          "Time and a drying shelf let visitors work now and collect later."
         ],
         "mapping": [
-          "Her own try → The low handle suits her thumb.",
-          "More time → People can watch, work the clay or return for a piece. They choose how to take part."
+          "Personal choice → The daughter attaches a low handle.",
+          "Surface imitation → Every handle on the table leans left.",
+          "Memory cue → Years later she still asks for the crooked cup at tea."
         ],
         "boundary": "Materials and guidance cannot guarantee the same memory for everyone. Watching can be special too.",
         "reflection": "If you wanted to watch, what choices could the pottery offer you?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L122-1",
+          "citation": "Welcome to the Experience Economy",
+          "url": "https://hbr.org/1998/07/welcome-to-the-experience-economy",
+          "use": "服务怎样给个人参与和记忆留出空间。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L122-1",
+          "citation": "Welcome to the Experience Economy",
+          "url": "https://hbr.org/1998/07/welcome-to-the-experience-economy",
+          "use": "How a service can make room for participation and memorable experiences."
+        }
+      ]
     },
     {
       "id": "1015-tourism-leakage",
@@ -1542,44 +1954,70 @@
       },
       "moduleZh": {
         "intro": "跟着一百枚硬币走一遍。",
-        "diagramTitle": "木碗里有多少",
+        "diagramTitle": "一百块里，有多少留在岛上",
         "diagramSteps": [
-          "先分七十枚",
-          "再看鱼钱",
-          "合起来"
+          "划清范围",
+          "先分大账",
+          "再追鱼款",
+          "别把冰钱算两遍",
+          "核对总额"
         ],
         "diagramStepNotes": [
-          "网站十枚、设备二十枚去岛外。岛上的厨师得四十枚。",
-          "岛上渔民应收三十枚，其中五枚要付给岛外的供冰人，留下二十五枚。",
-          "木碗里四十加二十五，岛上留六十五。玻璃碗里三十加五，岛外得三十五。"
+          "以岛为界，只追一张套票中的一百块。",
+          "外地网站十块，设备二十块，本地厨师四十块，买鱼三十块。",
+          "本地渔民应收三十，其中五块要付给岛外的供冰人。",
+          "从三十中扣五，鱼款留在岛上的部分是二十五。",
+          "岛上四十加二十五，岛外三十加五，两边合起来仍是一百。"
         ],
         "mapping": [
-          "先分七十枚 → 网站十枚、设备二十枚去岛外。岛上的厨师得四十枚。",
-          "合起来 → 木碗里四十加二十五，岛上留六十五。玻璃碗里三十加五，岛外得三十五。"
+          "直接外流 → 网站和设备的三十枚进玻璃碗",
+          "后续外流 → 冰钱从鱼款里分出去",
+          "预计留存 → 木碗里六十五枚，供鱼单还没结清"
         ],
         "boundary": "鱼钱仍待结算。数字只估算查到的这一轮款项，不能当作净利润、每户所得或整季旅游收入。",
         "reflection": "如果厨师还要从这四十块里付给岛外菜商六块，两只碗里各有多少？"
       },
       "module": {
         "intro": "Follow the hundred coins.",
-        "diagramTitle": "How many in the wooden bowl?",
+        "diagramTitle": "How much of a hundred stays on the island?",
         "diagramSteps": [
-          "First seventy",
-          "Fish money",
-          "Totals"
+          "Set a boundary",
+          "Split the bill",
+          "Follow the fish payment",
+          "Count the ice once",
+          "Reconcile the total"
         ],
         "diagramStepNotes": [
-          "Ten for the website and twenty for the equipment leave the island. Forty go to the local cook.",
-          "The island fisher is due thirty. Five go to the ice supplier on the mainland, leaving twenty-five.",
-          "Forty plus twenty-five leaves sixty-five in the wooden bowl. Thirty plus five sends thirty-five to the glass bowl."
+          "Follow just one hundred from one package and use the island as the boundary.",
+          "Ten for the outside website, twenty for equipment, forty for the local cook and thirty for fish.",
+          "Of the thirty due to the fisher, five will go off the island for ice.",
+          "Subtract five from thirty to leave twenty-five locally.",
+          "Forty plus twenty-five stays. Thirty plus five leaves. Together they still make a hundred."
         ],
         "mapping": [
-          "First seventy → Ten for the website and twenty for the equipment leave the island. Forty go to the local cook.",
-          "Totals → Forty plus twenty-five leaves sixty-five in the wooden bowl. Thirty plus five sends thirty-five to the glass bowl."
+          "Direct outflow → Website and equipment payments go into the glass bowl.",
+          "Later outflow → The ice bill comes out of the fish payment.",
+          "Expected retention → The wooden bowl holds sixty-five while the invoice is still unpaid."
         ],
         "boundary": "The fish bill is outstanding. This estimate covers only the payments traced so far. It cannot tell us net profit, each household’s share or the season’s total income.",
         "reflection": "If the cook owes six of the forty to an off-island greengrocer, how many coins would each bowl hold?"
-      }
+      },
+      "referencesZh": [
+        {
+          "id": "batch-015-L123-1",
+          "citation": "Fostering the Development Impact of Tourism",
+          "url": "https://digitallibrary.un.org/record/618963/files/iteiia20075_en.pdf",
+          "use": "旅游消费如何通过采购和价值链流向不同地区。"
+        }
+      ],
+      "references": [
+        {
+          "id": "batch-015-L123-1",
+          "citation": "Fostering the Development Impact of Tourism",
+          "url": "https://digitallibrary.un.org/record/618963/files/iteiia20075_en.pdf",
+          "use": "How tourism spending moves through supply chains and local purchases."
+        }
+      ]
     }
   ]
 }

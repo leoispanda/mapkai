@@ -55,20 +55,25 @@
       "overallZh": "屏幕早就写着六点半，客厅的暖气片却是凉的。何岚点开一个小箭头，看到两个时间。",
       "moduleZh": {
         "intro": "屏幕上已经是六点半，暖气里呢？",
-        "diagramTitle": "两个时间从哪里来",
+        "diagramTitle": "从手势到设备执行",
         "diagramSteps": [
-          "沿用改闹钟的经验",
-          "看两个框",
-          "再查设备"
+          "带入经验",
+          "看见变化",
+          "分清两份计划",
+          "传给设备",
+          "核实执行"
         ],
         "diagramStepNotes": [
-          "一松手，手机上已经显示新时间。",
-          "草稿是六点半，设备的计划仍是七点。",
-          "这次发送后，设备确认收到，第二个框跟着变了。"
+          "熟悉的操作会让人预想接下来的结果。",
+          "时间跟着手指移动，屏幕立即给出反馈。",
+          "草稿显示想做的改动，设备仍按已收到的计划运行。",
+          "点发送后，等待设备回报接受了哪个时间。",
+          "到点再观察暖气，检验自己的新理解。"
         ],
         "mapping": [
-          "沿用改闹钟的经验 → 一松手，手机上已经显示新时间。",
-          "再查设备 → 这次发送后，设备确认收到，第二个框跟着变了。"
+          "经验迁移 → 平时改手机闹钟，松手就管用。",
+          "预期落空 → 六点四十暖气片冰凉，七点管子才响。",
+          "心智模型修正 → 周日那次，等第二个框也变成六点半才去睡。"
         ],
         "boundary": "有些应用会自动保存。设备接受计划与实际升温也要分开看。",
         "reflection": "改了共享日历里的时间，同伴怎么知道自己看见的是新安排？"
@@ -90,20 +95,25 @@
       "overall": "The phone already says six thirty, but the radiator is cold. Nina taps a little arrow and finds two different times.",
       "module": {
         "intro": "The phone says six thirty. What about the heater?",
-        "diagramTitle": "Where the two times come from",
+        "diagramTitle": "From a gesture to a working schedule",
         "diagramSteps": [
-          "Expect an instant save",
-          "Read both boxes",
-          "Check the device"
+          "Past experience",
+          "Visible feedback",
+          "Two schedules",
+          "Send the change",
+          "Check the outcome"
         ],
         "diagramStepNotes": [
-          "The display changes as soon as the finger lifts.",
-          "The draft says six thirty. The heater still says seven.",
-          "After the change is sent, the heater acknowledges it and the second box updates."
+          "Familiar controls suggest what will happen next.",
+          "The displayed time moves with the finger.",
+          "The draft shows the proposed change. The heater follows its last accepted schedule.",
+          "Wait for the heater to report which time it accepted.",
+          "Watch what the heater does at the new time to test that expectation."
         ],
         "mapping": [
-          "Expect an instant save → The display changes as soon as the finger lifts.",
-          "Check the device → After the change is sent, the heater acknowledges it and the second box updates."
+          "Borrowed expectation → Releasing a finger sets the phone alarm.",
+          "Surprise → The radiator was cold at 6:40. The pipes stirred at seven.",
+          "Revised mental model → For Sunday, the narrator waits for 6:30 to appear in the second box before going to bed."
         ],
         "boundary": "Some apps save automatically. Receiving a schedule and actually warming a room are separate events.",
         "reflection": "After a shared calendar changes, how could a friend check that their copy is current?"
@@ -205,20 +215,25 @@
       "overallZh": "印刷店等着印一百张。李言只搜了文件名，手里的海报写着周日，活动却在周六。",
       "moduleZh": {
         "intro": "两份海报同名，怎样找对要印的那一张？",
-        "diagramTitle": "到达海报的两条路",
+        "diagramTitle": "文件路径怎样指向一份海报",
         "diagramSteps": [
-          "只看文件名",
-          "展开位置",
-          "项目归档"
+          "从根目录出发",
+          "选上层目录",
+          "沿项目分支走",
+          "核对文件",
+          "更新路径"
         ],
         "diagramStepNotes": [
-          "两个项目各有一份海报.pdf。",
-          "进行中的夜市和河畔节各有印刷文件夹，后者才有星期六的船。",
-          "从归档进入河畔节，再进印刷。原来的文件名没动。"
+          "共享盘是两条路径的共同起点。",
+          "先分清项目还在进行还是已经归档。",
+          "同名的印刷文件夹由各自的上层项目区分。",
+          "完整路径指到文件，再看内容是否合用。",
+          "移动一个文件夹，里面所有文件都换了路径前段。"
         ],
         "mapping": [
-          "只看文件名 → 两个项目各有一份海报.pdf。",
-          "项目归档 → 从归档进入河畔节，再进印刷。原来的文件名没动。"
+          "同名文件 → 搜索海报.pdf，一下跳出两个结果。",
+          "分支差异 → 夜市那张写星期天，河畔节有三只船和星期六。",
+          "路径失效 → 河畔节移进归档后，旧收藏找不到原文件。"
         ],
         "boundary": "这里的收藏按路径定位。按文件标识定位的链接可能在移动后仍然有效。",
         "reflection": "两门课的讲义都叫第一课.pdf，把整个年级挪到去年资料里，原路径要改哪一段？"
@@ -240,20 +255,25 @@
       "overall": "The printer is waiting to run a hundred copies. Alex searched by filename, and the poster he opened says Sunday. The festival is on Saturday.",
       "module": {
         "intro": "How do you pick the right poster when both have the same name?",
-        "diagramTitle": "Two routes to a poster",
+        "diagramTitle": "How a path locates one poster",
         "diagramSteps": [
-          "Read the name",
-          "Expand the path",
-          "Move the project"
+          "Start at the root",
+          "Pick a top folder",
+          "Follow the branch",
+          "Check the file",
+          "Revise the path"
         ],
         "diagramStepNotes": [
-          "Both projects have a Poster.pdf.",
-          "Night Market and River Festival each have a Print folder under Active. The latter holds Saturday’s boats.",
-          "Start in Archive, then River Festival, then Print. The file keeps its name."
+          "Both paths begin on the shared drive.",
+          "A project may be active or archived.",
+          "Each Print folder belongs to a different project.",
+          "Follow the full path and check that the contents suit the job.",
+          "Moving a folder changes the beginning of every path inside it."
         ],
         "mapping": [
-          "Read the name → Both projects have a Poster.pdf.",
-          "Move the project → Start in Archive, then River Festival, then Print. The file keeps its name."
+          "Duplicate names → Searching for Poster.pdf returns two hits.",
+          "Distinct branches → The Night Market poster says Sunday. River Festival shows three boats and Saturday.",
+          "Broken path → Moving River Festival to Archive breaks the saved bookmark."
         ],
         "boundary": "This bookmark stores a path. A link using a persistent file identifier might survive a move.",
         "reflection": "Two courses have a Lesson One.pdf. Which part of the paths changes when the whole grade moves to last year’s archive?"
@@ -327,20 +347,25 @@
       "overallZh": "程野只想换掉一张合照。许晴看见网站编辑能动的页面，给他开的却是一个到六点就关的投递入口。",
       "moduleZh": {
         "intro": "换一张合影要给摄影师多大的权限？",
-        "diagramTitle": "一张照片经过三双手",
+        "diagramTitle": "为一次换图划定权限",
         "diagramSteps": [
-          "摄影师替换",
-          "编辑审核",
-          "爷爷看成片"
+          "看任务",
+          "认准使用者",
+          "限定对象",
+          "限定操作",
+          "到期收回"
         ],
         "diagramStepNotes": [
-          "只开放本人在这次活动中提交的照片。",
-          "六点后替换入口关闭，新照片还留在待审列表。",
-          "活动页发布后，分享给爷爷的是页面地址。"
+          "列出完成这次工作必须做的事。",
+          "只向这张照片的提交者开放入口。",
+          "把范围收在本次活动的这一张合影上。",
+          "允许查看和替换，另由编辑审核发布。",
+          "时间一到关闭入口，已提交的文件继续保留。"
         ],
         "mapping": [
-          "摄影师替换 → 只开放本人在这次活动中提交的照片。",
-          "爷爷看成片 → 活动页发布后，分享给爷爷的是页面地址。"
+          "权限过宽 → 网站编辑连明天的节目单都能改。",
+          "职责分开 → 爷爷已经睁眼了，缩略图下却还写着等候审核。",
+          "授权到期 → 六点零一链接关了，编辑仍能核对大图。"
         ],
         "boundary": "只缩短时限，仍可能让人接触不相干的内容。还要分清对象和允许的操作。",
         "reflection": "同伴要帮你校对一份讲义，需要哪些权限，哪些可以留给你？"
@@ -362,20 +387,25 @@
       "overall": "Ben needs to swap one group picture. Claire opens the list of things a site editor can change, then sets up a photo drop that closes at six.",
       "module": {
         "intro": "How much access does a photographer need to swap a picture?",
-        "diagramTitle": "One picture, three people",
+        "diagramTitle": "How much access does one edit take?",
         "diagramSteps": [
-          "Photographer",
-          "Editor",
-          "Grandpa"
+          "Define the job",
+          "Identify the user",
+          "Limit the scope",
+          "Choose the actions",
+          "End access"
         ],
         "diagramStepNotes": [
-          "The link covers his own submission to this event.",
-          "The link expires at six. The replacement stays in the review queue.",
-          "Once the editor publishes, he gets a link to the public page."
+          "List what the task actually requires.",
+          "Give access only to the person who submitted the image.",
+          "Select one group photo from this event.",
+          "Allow viewing and replacement. Leave review and publication to the editor.",
+          "Close the link at the deadline and retain the submitted file."
         ],
         "mapping": [
-          "Photographer → The link covers his own submission to this event.",
-          "Grandpa → Once the editor publishes, he gets a link to the public page."
+          "Excess privileges → Site Editor would let Max change tomorrow’s program.",
+          "Separate roles → Grandpa’s eyes are open while the picture still awaits review.",
+          "Time limit → At 6:01 the link is closed. The editor can still inspect the full image."
         ],
         "boundary": "A short deadline can still leave unrelated material exposed. Check which items and which actions are available.",
         "reflection": "If a classmate will proofread one handout, what access do they need and what can stay with you?"
@@ -483,20 +513,25 @@
       "overallZh": "两支灯架已经上车，出车单还写着周遥搬走的旧地址。顾宁选中了四格，差点连上个月的签收地址也改了。",
       "moduleZh": {
         "intro": "搬家以后，哪些地址该改？",
-        "diagramTitle": "同一个人，四次订单",
+        "diagramTitle": "地址应该跟着哪个编号走",
         "diagramSteps": [
-          "分清两件事",
-          "按顾客编号找人",
-          "按订单保留地点"
+          "拆开含义",
+          "确定归属",
+          "关联记录",
+          "保留历史",
+          "核实缺项"
         ],
         "diagramStepNotes": [
-          "现在住哪和上次送到哪可以有不同答案。",
-          "四张订单通过C208找到同一份当前联系方式。",
-          "松街有签收单，河路有本次确认，另两趟待核。"
+          "当前联系方式和每次实际送达地点是两件事。",
+          "用顾客编号找联系方式，用订单编号找这次的去向。",
+          "订单只引用顾客编号就能查到最新电话。",
+          "搬家只改顾客卡，过去的送达地点保持原样。",
+          "每趟按凭据填写，缺少证据的留待核实。"
         ],
         "mapping": [
-          "分清两件事 → 现在住哪和上次送到哪可以有不同答案。",
-          "按订单保留地点 → 松街有签收单，河路有本次确认，另两趟待核。"
+          "重复抄写 → 四行全写松街，连临时改送的也看不出来。",
+          "共享资料 → 从上月那张订单点进C208，能查到现在的电话。",
+          "逐单核对 → 雨印签收单证明上月送松街，电话确认这次送河路。"
         ],
         "boundary": "这里假定一位顾客有一个当前联系地址，一单只送一地。重新组织表格补不出丢失的事实。",
         "reflection": "书店改了书的现价，上个月卖出时的价格该放在哪里？"
@@ -518,20 +553,25 @@
       "overall": "The stands are already in the van, and the delivery slip still points to the address Maya just left. Helen selects four cells and nearly changes the address on last month’s signed delivery too.",
       "module": {
         "intro": "Which addresses change after a move?",
-        "diagramTitle": "One customer, four orders",
+        "diagramTitle": "Which key does an address belong to?",
         "diagramSteps": [
-          "Separate the facts",
-          "Look up the customer",
-          "Keep the destinations"
+          "Separate meanings",
+          "Choose the key",
+          "Link the records",
+          "Keep history",
+          "Check gaps"
         ],
         "diagramStepNotes": [
-          "Where she lives now can differ from where the stands went.",
-          "Four orders refer to C208 for current contact details.",
-          "A receipt supports Pine Street, a call confirms River Road, and two trips remain unverified."
+          "Current contact details and a delivery destination answer different questions.",
+          "The customer ID identifies contact details. The order ID identifies one destination.",
+          "An order can use the customer ID to retrieve the latest phone number.",
+          "A move changes the customer card while past destinations stay put.",
+          "Record each trip from evidence and flag unknowns for review."
         ],
         "mapping": [
-          "Separate the facts → Where she lives now can differ from where the stands went.",
-          "Keep the destinations → A receipt supports Pine Street, a call confirms River Road, and two trips remain unverified."
+          "Duplicated data → Four copies of Pine Street hide any last-minute changes.",
+          "Shared details → Last month’s order opens C208 and shows today’s phone number.",
+          "Order evidence → A rain-marked receipt supports Pine Street. A call confirms River Road today."
         ],
         "boundary": "This example assumes one current contact address per customer and one destination per order. A better table cannot recover missing facts.",
         "reflection": "If a bookstore changes today’s price, where should it keep what a customer paid last month?"
@@ -622,22 +662,27 @@
       "overallZh": "爸爸说四点见，预约页面却一直转。周宁要等一个确认号，才知道那一档到底归谁。",
       "moduleZh": {
         "intro": "看得见申请，为什么还不能出门？",
-        "diagramTitle": "四点这个时段归谁",
+        "diagramTitle": "三本预约簿怎样排出一个顺序",
         "diagramSteps": [
-          "一处收到申请",
-          "两处定下顺序",
-          "重新连通"
+          "收到请求",
+          "确定排单方",
+          "确认次序",
+          "依次处理",
+          "补齐记录"
         ],
         "diagramStepNotes": [
-          "有申请号，页面没收到结果，是否约成还未知。",
-          "排单方和另一处按规则存下利亚姆的申请，轮到他时四点还空着。",
-          "落单处跟上已定记录，原申请接着处理。四点已满，四点二十另约成功。"
+          "申请号让人能追查这次请求，结果可能还没定。",
+          "一处断线后，连通的两处按规则决定由谁排单。",
+          "排单方写入一行，另一处按规则记下相同记录，顺序才定。",
+          "轮到一笔时再查余位，空着才能确认预约。",
+          "断线处先补上已定顺序，再转交仍待处理的申请。"
         ],
         "mapping": [
-          "一处收到申请 → 有申请号，页面没收到结果，是否约成还未知。",
-          "重新连通 → 落单处跟上已定记录，原申请接着处理。四点已满，四点二十另约成功。"
+          "局部记录 → 一号看得见早到的申请，却不能独自留下四点。",
+          "顺序与余位 → 利亚姆先排定，轮到他时四点还有空。",
+          "结果查询 → 用原号查到四点已满，另约四点二十才拿到确认号。"
         ],
-        "boundary": "这里简化了类似 Raft 的三副本系统。除了多数，还需要选举和记录规则，以及能查到当前结果的方式。",
+        "boundary": "这是三份预约簿的简化情形。两处要按规则选出排单方、确认同一条记录，查询还要能读到最新结果。",
         "reflection": "买票页面突然没回音，订单号和出票凭证各能告诉你什么？"
       },
       "referencesZh": [
@@ -657,22 +702,27 @@
       "overall": "Dad says he’ll see Nora at four, but the booking page is still spinning. Her request number can help her check who actually got the slot.",
       "module": {
         "intro": "Why wait if the desk can see a request?",
-        "diagramTitle": "Who gets four o’clock?",
+        "diagramTitle": "How three desks agree on one order",
         "diagramSteps": [
-          "One receives a request",
-          "Two agree on order",
-          "Reconnect"
+          "Receive a request",
+          "Choose a leader",
+          "Agree on order",
+          "Apply the request",
+          "Catch up"
         ],
         "diagramStepNotes": [
-          "A request number and a missing reply leave the outcome unknown.",
-          "The leader and a second computer record Liam’s request under the rules. Four is free at his turn.",
-          "The isolated desk catches up and passes the first request on. Four is taken. A new request secures four twenty."
+          "A request number makes an attempt traceable while the outcome may still be open.",
+          "After a disconnection, the two connected desks follow the rules to choose who orders requests.",
+          "The leader writes an entry and a second desk records it in the same position under the protocol.",
+          "Check availability at that turn. Only a free slot can be booked.",
+          "The returning desk copies the agreed entries before passing on its pending request."
         ],
         "mapping": [
-          "One receives a request → A request number and a missing reply leave the outcome unknown.",
-          "Reconnect → The isolated desk catches up and passes the first request on. Four is taken. A new request secures four twenty."
+          "Local knowledge → Desk One sees the earlier request but cannot reserve four alone.",
+          "Order and availability → Liam goes first and four is still free at his turn.",
+          "Checking outcomes → The original number shows four is full. A new request secures 4:20."
         ],
-        "boundary": "This simplifies a three-replica system like Raft. A majority also needs election and log rules, plus a reliable way to read a current result.",
+        "boundary": "This example simplifies agreement among three copies. Two desks must follow the rules for choosing a leader and committing an entry. A status check also needs a current result.",
         "reflection": "If a ticket page stops responding, what do an order number and an issued ticket each tell you?"
       },
       "references": [
@@ -741,21 +791,26 @@
       "status": "approved",
       "overallZh": "爷爷才到，取件表却说琴已经领走。林真找到了三行写错的记录，还得留下刚刚记对的那一行。",
       "moduleZh": {
-        "intro": "有早上的名单，为什么不整张换回去？",
-        "diagramTitle": "三件事分别由谁来管",
+        "intro": "为什么只改回三行，反倒保住了两厅的记录？",
+        "diagramTitle": "三行误记如何逐层纠正",
         "diagramSteps": [
-          "限制范围",
-          "找出哪几笔",
-          "恢复需要的部分"
+          "控制范围",
+          "发现矛盾",
+          "追查影响",
+          "独立核实",
+          "局部恢复"
         ],
         "diagramStepNotes": [
-          "北厅登记员可以记错本厅的领取情况，改不了南厅。",
-          "用改动记录对上预约票，再查琴袋和签收。",
-          "用另一个账户保管的副本核对原状态，只改回三行。"
+          "按厅分配权限，把一次误操作限制在本厅。",
+          "把屏幕上的状态和柜台实物对照。",
+          "用账号记录和票号找出需要复核的条目。",
+          "比对分开保管的副本，再查此后的签收情况。",
+          "只修正核实过的错误，留下其他有效改动。"
         ],
         "mapping": [
-          "限制范围 → 北厅登记员可以记错本厅的领取情况，改不了南厅。",
-          "恢复需要的部分 → 用另一个账户保管的副本核对原状态，只改回三行。"
+          "权限边界 → 小杜能误记北厅，动不了南厅的表。",
+          "相互印证 → 三只琴袋还在架上，三张预约票都没人签。",
+          "恢复代价 → 整表退回早晨会抹掉邻居代领两把琴的备注。"
         ],
         "boundary": "副本可能早于其他正确变动。多道措施若一起失效，层数本身并不保证能恢复。",
         "reflection": "社团误删三张照片，怎样找回它们又保住下午新传的照片？"
@@ -776,21 +831,26 @@
       ],
       "overall": "Granddad has only just arrived, but the list says his violin is gone. Alice finds three wrong entries and has to leave a newer, correct one in place.",
       "module": {
-        "intro": "Why leave most of this morning’s backup alone?",
-        "diagramTitle": "Three distinct jobs",
+        "intro": "How does fixing just three entries protect the records in both halls?",
+        "diagramTitle": "Layers that help correct three entries",
         "diagramSteps": [
           "Limit the scope",
-          "Find the entries",
+          "Spot a conflict",
+          "Trace the impact",
+          "Verify independently",
           "Restore selectively"
         ],
         "diagramStepNotes": [
-          "The North clerk can make a mistake in North but cannot edit South.",
-          "Match the log with slips. Check the cases and signatures.",
-          "A copy under another account helps confirm the earlier status of the three entries."
+          "Separate hall permissions confine an editing mistake to one hall.",
+          "Compare the displayed status with the items on hand.",
+          "Match account history to ticket numbers to identify affected entries.",
+          "Check a separately held copy and look for later signatures.",
+          "Repair confirmed errors and preserve other valid changes."
         ],
         "mapping": [
-          "Limit the scope → The North clerk can make a mistake in North but cannot edit South.",
-          "Restore selectively → A copy under another account helps confirm the earlier status of the three entries."
+          "Permission boundary → Dan can make mistakes in North but cannot edit South.",
+          "Corroboration → Three cases are on the shelf and all three slips lack signatures.",
+          "Cost of rollback → A full reset to morning would erase permission for a neighbor to collect two instruments."
         ],
         "boundary": "A backup can predate valid changes. Multiple protections can also fail together, so their number alone cannot guarantee recovery.",
         "reflection": "A club lost three photos. How might it recover them while keeping this afternoon’s additions?"
@@ -873,20 +933,25 @@
       "overallZh": "奶奶的笑声录下来了，可展厅里三处都播不出来。三点之前，录音还要再搬一次。",
       "moduleZh": {
         "intro": "同一头蓝鲸，为什么得找三回？",
-        "diagramTitle": "谁来管理封面的地址",
+        "diagramTitle": "把变化留在找图程序里",
         "diagramSteps": [
-          "旧办法",
-          "第一次改造",
-          "再次搬家"
+          "发现重复",
+          "标明对象",
+          "约定接口",
+          "集中改动",
+          "查验调用处"
         ],
         "diagramStepNotes": [
-          "三处各自拼地址，规则一变，三处都要修。",
-          "每处都得改成报编号，另有一个程序负责查找。",
-          "改查找程序，检查售书页、聊天和新简报。"
+          "多个入口各写一遍规则，同一次变动就要修多处。",
+          "给图片一个不随地址变化的编号。",
+          "入口传入编号，查找程序负责给出可用地址。",
+          "存放规则再变，只调整编号到地址的对应办法。",
+          "从每个入口重新取图，另查早已生成的文件。"
         ],
         "mapping": [
-          "旧办法 → 三处各自拼地址，规则一变，三处都要修。",
-          "再次搬家 → 改查找程序，检查售书页、聊天和新简报。"
+          "重复依赖 → 售书页、聊天和简报同时冒出问号。",
+          "稳定编号 → 搬到另一个地区的机房后，三处照样报B17。",
+          "旧输出 → 同事点开最早那份简报，还得补发一份新的。"
         ],
         "boundary": "编号和使用方式要继续相容。旧文件里已经写死的地址可能照样失效。",
         "reflection": "如果三个页面都要算运费，哪些规则值得放在同一处？"
@@ -908,20 +973,25 @@
       "overall": "Grandma’s laugh is on tape, but none of the three players can find it. The recordings have to move again before three.",
       "module": {
         "intro": "Why hunt for one whale three times?",
-        "diagramTitle": "Who manages the cover address?",
+        "diagramTitle": "One place to change image lookup",
         "diagramSteps": [
-          "Three copies",
-          "First redesign",
-          "Next move"
+          "Spot duplication",
+          "Name the image",
+          "Define the interface",
+          "Localize change",
+          "Test each caller"
         ],
         "diagramStepNotes": [
-          "Each caller builds addresses. A rule change means three fixes.",
-          "Each caller switches to an ID. One program handles lookup.",
-          "Change lookup and test the sales page, chat and a fresh report."
+          "A rule copied into several features needs several repairs each time it changes.",
+          "Give it an ID that stays put when the address changes.",
+          "Features pass the ID. The lookup program supplies a usable address.",
+          "A storage move now changes only how IDs resolve to addresses.",
+          "Retrieve the image afresh in each feature and check previously generated files separately."
         ],
         "mapping": [
-          "Three copies → Each caller builds addresses. A rule change means three fixes.",
-          "Next move → Change lookup and test the sales page, chat and a fresh report."
+          "Shared dependency → Question marks appear in sales, chat and the report.",
+          "Stable ID → All three still ask for B17 after the move to another region.",
+          "Old output → A colleague opens the original report and needs a fresh copy."
         ],
         "boundary": "The ID and calling convention must still work. An address already embedded in an old file can expire.",
         "reflection": "If three pages calculate shipping, what rules might belong in one place?"
@@ -1010,20 +1080,25 @@
       "overallZh": "三份汤一共 18 欧。许宁输完九折码，看到的数字却是 17.40 欧。",
       "moduleZh": {
         "intro": "一杯价钱对了，三杯呢？",
-        "diagramTitle": "把门口的承诺算一遍",
+        "diagramTitle": "让一次差价成为反复可用的测试",
         "diagramSteps": [
-          "照规则算",
-          "重复与对照",
-          "修后再跑"
+          "算出预期",
+          "重现差异",
+          "改变一项",
+          "核查原因",
+          "保留测试"
         ],
         "diagramStepNotes": [
-          "三杯原价18欧，打九折该收16.20欧。",
-          "三杯收17.40欧，一杯收5.40欧。查程序才确定只折第一杯。",
-          "逐杯查看，三杯合计16.20欧。去掉优惠码恢复18欧。"
+          "按促销规则独立算出每杯和整单应收的钱。",
+          "从空车开始记录选择，让别人按原步骤重做。",
+          "只改杯数，看错误何时出现。",
+          "对照程序检查，确认折扣实际用在哪几杯。",
+          "改后核对明细和总价，以后更新再自动重跑。"
         ],
         "mapping": [
-          "照规则算 → 三杯原价18欧，打九折该收16.20欧。",
-          "修后再跑 → 逐杯查看，三杯合计16.20欧。去掉优惠码恢复18欧。"
+          "预期差距 → 三杯该收16.20欧，页面却收17.40欧。",
+          "定位线索 → 一杯恰好5.40欧，三杯也只减了0.60欧。",
+          "回归检查 → 修好后每杯都打折，删掉优惠码又回到18欧。"
         ],
         "boundary": "这几笔只能检验对应条件。换商品或叠加优惠还得另试。",
         "reflection": "买两件免运费，最值得拿哪几种数量来试？"
@@ -1045,20 +1120,25 @@
       "overall": "Three soups come to €18. Nina puts in the ten-percent code and gets a total of €17.40.",
       "module": {
         "intro": "One cup costs the right amount. What about three?",
-        "diagramTitle": "Check the promise on the sign",
+        "diagramTitle": "Turn a price discrepancy into a repeatable test",
         "diagramSteps": [
-          "Work out the price",
-          "Repeat and compare",
-          "Retest"
+          "Set expectations",
+          "Reproduce the gap",
+          "Vary one input",
+          "Confirm the cause",
+          "Keep the tests"
         ],
         "diagramStepNotes": [
-          "Ten percent off €18 gives €16.20.",
-          "€17.40 for three, €5.40 for one. Inspection confirms that only the first cup got the discount.",
-          "Each cup is discounted and three cost €16.20. Removing the code restores €18."
+          "Use the offer to calculate each price and the total independently.",
+          "Start with an empty cart and record enough detail for a second person to repeat the order.",
+          "Change only the quantity to see when the mismatch appears.",
+          "Inspect which cups actually receive the discount in the code.",
+          "Check details and totals after the fix and rerun the cases on later changes."
         ],
         "mapping": [
-          "Work out the price → Ten percent off €18 gives €16.20.",
-          "Retest → Each cup is discounted and three cost €16.20. Removing the code restores €18."
+          "Mismatch → Three cups should cost €16.20. The page shows €17.40.",
+          "Diagnostic clue → One costs €5.40. Three together still save just €0.60.",
+          "Regression check → Each cup gets the discount and removing the code restores €18."
         ],
         "boundary": "These checks cover the cases tried. Other items or combined offers need separate tests.",
         "reflection": "For free shipping on two or more items, which quantities would you try?"
@@ -1162,20 +1242,25 @@
       "overallZh": "雨越下越大，两个人都拿着 24 号来领伞。要找出剩下的重号，得把八十条记录全查一遍。",
       "moduleZh": {
         "intro": "十行变八十行，工作量也跟着变八倍吗？",
-        "diagramTitle": "找重号的两种算法",
+        "diagramTitle": "重号检查的工作量怎样增长",
         "diagramSteps": [
+          "确定规模",
           "逐对比较",
-          "预留位置",
-          "逐行查格"
+          "按号设格",
+          "记住首行",
+          "对比增长"
         ],
         "diagramStepNotes": [
-          "十行比较45次，八十行比较3160次。",
-          "号码限于1到100。每个格子存第一次出现的行号。",
-          "八十行查八十次。格子非空时，找到了要核对的记录。"
+          "用清单行数衡量输入大小。",
+          "每行只比后面的行，n行共比较n(n−1)/2次。",
+          "号码范围固定时，可以先给每个号码留一格。",
+          "空格记行号，遇到已有记录的格子就找到了重号。",
+          "表格备好后每行查一次，行数翻倍，查询数也翻倍。"
         ],
         "mapping": [
-          "逐对比较 → 十行比较45次，八十行比较3160次。",
-          "逐行查格 → 八十行查八十次。格子非空时，找到了要核对的记录。"
+          "成对比较 → 十行比45次，八十行要比3160次。",
+          "空间换查询 → 纸上先写好1到100，八十行只查八十次。",
+          "重号与身份 → 格里的七指回第七行，白胶布才帮人认出绿伞。"
         ],
         "boundary": "比较一次和查格一次未必同样快。格子还占空间，号码范围大时尤其要算准备成本。",
         "reflection": "只有二十件包裹，编号却有十位，还会给每个可能的编号留格吗？"
@@ -1197,20 +1282,25 @@
       "overall": "Two people hold up slip number 24, and the rain is getting heavier. Emma has eighty entries to check for more repeats.",
       "module": {
         "intro": "Does eight times the input mean eight times the work?",
-        "diagramTitle": "Two ways to find repeats",
+        "diagramTitle": "How duplicate checks scale",
         "diagramSteps": [
+          "Measure the input",
           "Compare pairs",
-          "Reserve space",
-          "Look up each line"
+          "Index by number",
+          "Store the first row",
+          "Compare growth"
         ],
         "diagramStepNotes": [
-          "Ten lines take 45 comparisons. Eighty take 3,160.",
-          "Numbers run from 1 to 100. Each square stores the first line carrying its number.",
-          "Eighty lines need eighty lookups. A filled square flags a repeat to check."
+          "Count the rows on the list.",
+          "Compare each row with later rows only. For n rows that takes n(n−1)/2 comparisons.",
+          "A fixed range lets you prepare one square per possible number.",
+          "Fill an empty square with the row number. A filled square signals a repeat.",
+          "After setup there is one lookup per row. Twice the rows mean twice the lookups."
         ],
         "mapping": [
-          "Compare pairs → Ten lines take 45 comparisons. Eighty take 3,160.",
-          "Look up each line → Eighty lines need eighty lookups. A filled square flags a repeat to check."
+          "Pair count → Ten rows need 45 comparisons. Eighty need 3,160.",
+          "Table setup → Preparing squares 1 through 100 cuts the search to 80 lookups for 80 rows.",
+          "Checking identity → The seven points to row seven. White tape identifies the green umbrella."
         ],
         "boundary": "A comparison and a lookup may take different amounts of time. Table setup and space matter, especially for large number ranges.",
         "reflection": "Would you reserve a square for every possible ten-digit code to check twenty parcels?"
@@ -1295,20 +1385,25 @@
       "overallZh": "柠檬水送了五桌，五张回单都在。李青这才想到要看一眼龙头下的小桶。",
       "moduleZh": {
         "intro": "回单上的二十一公斤，离二十六公斤差在哪儿？",
-        "diagramTitle": "只盯大桶算一天",
+        "diagramTitle": "一桶柠檬水的质量收支",
         "diagramSteps": [
-          "原有加补进",
-          "进入桌面或小桶",
-          "桶底剩下"
+          "划定范围",
+          "合计可用量",
+          "清点流出",
+          "称量余量",
+          "核对平衡"
         ],
         "diagramStepNotes": [
-          "6加20，共26公斤。",
-          "送到五桌21公斤，龙头漏出1公斤。",
-          "另有4公斤还在大桶内。21加1再加4，合计26公斤。"
+          "从开摊到收摊，只追踪大桶里的饮料。",
+          "期初存量加上中途补入量。",
+          "送出的和漏出的都离开了大桶，算作流出量。",
+          "扣除容器质量，查清桶里还剩多少。",
+          "期初加流入应等于流出加期末存量。"
         ],
         "mapping": [
-          "原有加补进 → 6加20，共26公斤。",
-          "桶底剩下 → 另有4公斤还在大桶内。21加1再加4，合计26公斤。"
+          "期初与补入 → 早上6公斤，加上补的20公斤，共26公斤。",
+          "漏记的去向 → 签单合计21公斤，龙头下的小桶另接住1公斤。",
+          "期末存量 → 龙头不滴了，大桶底下却还有4公斤。"
         ],
         "boundary": "若连小桶一起算，滴漏变成内部转移，两个桶里合计还剩5公斤。",
         "reflection": "如果把五张桌上的壶也算进来，哪些量要重新分类？"
@@ -1330,20 +1425,25 @@
       "overall": "Five tables, five signed slips. Then Clara thinks to look in the little bucket under the lemonade tap.",
       "module": {
         "intro": "Where is the gap between twenty-one and twenty-six kilos?",
-        "diagramTitle": "One dispenser, one day",
+        "diagramTitle": "A mass balance for one tank of lemonade",
         "diagramSteps": [
-          "Initial amount and input",
-          "Outflows",
-          "Final amount"
+          "Set the boundary",
+          "Total the supply",
+          "Count outflows",
+          "Measure the remainder",
+          "Balance the account"
         ],
         "diagramStepNotes": [
-          "6 plus 20 makes 26 kg.",
-          "21 kg to the tables and 1 kg through the leak.",
-          "4 kg remains. The three amounts add to 26 kg."
+          "Track only the drink in the large tank from opening to closing.",
+          "Add refills to the opening stock.",
+          "Both servings and leaks cross the tank boundary.",
+          "Subtract the container’s mass to find the drink left inside.",
+          "Opening stock plus inflows should equal outflows plus closing stock."
         ],
         "mapping": [
-          "Initial amount and input → 6 plus 20 makes 26 kg.",
-          "Final amount → 4 kg remains. The three amounts add to 26 kg."
+          "Initial stock and inflow → The first 6 kg and another 20 kg make 26 kg.",
+          "Missing outflow → Receipts cover 21 kg. The pail catches another kilogram.",
+          "Closing stock → The tap stops dripping with 4 kg still in the tank."
         ],
         "boundary": "Include the pail and the leak becomes an internal transfer. The two containers hold 5 kg at the end.",
         "reflection": "Which quantities would change categories if the boundary included the serving jugs too?"
@@ -1428,22 +1528,27 @@
       "overallZh": "周文打算在第六分钟开门。他的秒表刚走过一分多钟，透明水道就泛起了蓝色。",
       "moduleZh": {
         "intro": "六分钟够流出一箱水，蓝色什么时候出来？",
-        "diagramTitle": "秒表和两只白杯",
+        "diagramTitle": "一箱水的流量与一滴水的旅程",
         "diagramSteps": [
-          "流量稳定",
-          "刚过一分钟",
-          "到六分钟"
+          "量存量",
+          "估算时间",
+          "短时加色",
+          "分时取样",
+          "看时间分布"
         ],
         "diagramStepNotes": [
-          "箱内六升，每分钟进出各一升。",
-          "第一只杯里已经看得见淡蓝。",
-          "第二只杯子也泛蓝。那一小杯颜色分散着出来。"
+          "水箱里保持六升，进出流量相同。",
+          "容积除以流量，得到流过一箱水所需的时间。",
+          "短暂换成蓝水，标记同一段时间进入的水。",
+          "从出口接水，比较早晚样品的颜色。",
+          "混合让同批颜色分散离开，单一时间概括不了每一份。"
         ],
         "mapping": [
-          "流量稳定 → 箱内六升，每分钟进出各一升。",
-          "到六分钟 → 第二只杯子也泛蓝。那一小杯颜色分散着出来。"
+          "名义停留时间 → 每分钟一升，六分钟流出六升。",
+          "较早流出 → 才一分多钟，弟弟已看见出口泛蓝。",
+          "持续流出 → 六分钟接的第二杯仍带颜色。"
         ],
-        "boundary": "两杯不能告诉我们每段时间出来多少，更不能证明最后一点颜色何时离开。还需分时测量浓度和流量。",
+        "boundary": "两杯只说明两个时刻都有蓝色。沿时间连续测浓度和流量，才能估计各时段流出多少。最后一丝蓝色还能否测到，也取决于仪器灵敏度。",
         "reflection": "若要比较两个水箱各自出蓝色的早晚，怎样安排接水和测量？"
       },
       "referencesZh": [
@@ -1463,22 +1568,27 @@
       "overall": "Eli plans to open the door at six minutes. A minute and a bit in, he sees blue in the clear channel.",
       "module": {
         "intro": "Six minutes for a tankful. When will the blue arrive?",
-        "diagramTitle": "One watch and two cups",
+        "diagramTitle": "A tankful of flow and a drop’s journey",
         "diagramSteps": [
-          "Steady flow",
-          "Just past a minute",
-          "At six minutes"
+          "Measure the volume",
+          "Calculate a timescale",
+          "Add a tracer",
+          "Sample over time",
+          "Look for a spread"
         ],
         "diagramStepNotes": [
-          "Six liters inside, one liter in and out each minute.",
-          "The first white cup already shows blue.",
-          "The second cup is blue too. The color came through over time."
+          "Equal inflow and outflow keep six liters in the tank.",
+          "Divide volume by flow rate to find how long a tankful takes to pass.",
+          "A brief switch to blue water marks material entering over a short interval.",
+          "Compare the color of outlet samples taken at different times.",
+          "Mixing spreads the tracer’s departure over time. One value cannot describe every portion."
         ],
         "mapping": [
-          "Steady flow → Six liters inside, one liter in and out each minute.",
-          "At six minutes → The second cup is blue too. The color came through over time."
+          "Nominal residence time → At one liter a minute, six liters pass in six minutes.",
+          "Early arrival → A little over a minute in, the younger brother spots blue at the outlet.",
+          "Continued release → The second cup still shows blue at six minutes."
         ],
-        "boundary": "Two samples cannot reveal how much left during each interval or when the last trace left. That calls for concentration and flow measurements over time.",
+        "boundary": "Two cups show color at two times. Repeated measurements of concentration and flow help estimate how much leaves in each interval. Detecting the last traces depends on the instrument’s sensitivity.",
         "reflection": "How would you sample two tanks to compare when the color appears?"
       },
       "references": [
@@ -1545,40 +1655,50 @@
       "overall": "The choir arrives with its music, but the coats stay on. The heater setting that worked yesterday only gets the room to 18 degrees today.",
       "moduleZh": {
         "intro": "老吴又举起三根手指，这回该加热吗？",
-        "diagramTitle": "暖气的反应慢了半拍",
+        "diagramTitle": "让室温跟上目标的反馈过程",
         "diagramSteps": [
-          "比较",
-          "调整再看",
-          "环境改变"
+          "设定目标",
+          "测量偏差",
+          "调整热量",
+          "留出响应时间",
+          "再次比较"
         ],
         "diagramStepNotes": [
-          "目标21度，温度计显示18度。",
-          "调大一点，先没变化，稍后升到19度。",
-          "后门关了。21度时收小暖气，短时到22度，后来回到目标附近。"
+          "用约好的温度作比较基准。",
+          "用当前读数判断还差几度。",
+          "根据差距改变暖气输出。",
+          "房间升温有延迟，门口冷风也会改变散热。",
+          "看温度和上升趋势，必要时调小并继续观察。"
         ],
         "mapping": [
-          "比较 → 目标21度，温度计显示18度。",
-          "环境改变 → 后门关了。21度时收小暖气，短时到22度，后来回到目标附近。"
+          "目标偏差 → 老吴伸三根手指，18℃离21℃还差三度。",
+          "响应延迟 → 前奏结束还是18℃，等一会儿才到19℃。",
+          "短时超调 → 后门关严，暖气已调小，温度仍一度升到22℃。"
         ],
         "boundary": "一支温度计只能直接测到它所在的地方。暖气能力有限，也可能达不到目标。",
         "reflection": "午餐排队超过五分钟，换了取餐顺序之后，你会再量什么？"
       },
       "module": {
         "intro": "Three fingers again. More heat?",
-        "diagramTitle": "A slow response",
+        "diagramTitle": "A feedback loop for room temperature",
         "diagramSteps": [
-          "Compare",
-          "Adjust and watch",
-          "Conditions change"
+          "Set a target",
+          "Measure the gap",
+          "Adjust the heat",
+          "Allow time",
+          "Compare again"
         ],
         "diagramStepNotes": [
-          "The target is 21°C. The thermometer reads 18°C.",
-          "A small increase shows no immediate effect, then the reading reaches 19°C.",
-          "The door closes. Heat is reduced at 21°C, the reading reaches 22°C briefly, then settles near target."
+          "Choose a temperature to aim for.",
+          "Compare the current reading with the target.",
+          "Change heater output in response to the gap.",
+          "The room warms gradually. A draft also changes how much heat escapes.",
+          "Watch the reading and its trend, reducing heat when needed and checking again."
         ],
         "mapping": [
-          "Compare → The target is 21°C. The thermometer reads 18°C.",
-          "Conditions change → The door closes. Heat is reduced at 21°C, the reading reaches 22°C briefly, then settles near target."
+          "Temperature error → Frank holds up three fingers for the gap between 18°C and 21°C.",
+          "Delayed response → The room stays at 18°C through the introduction and reaches 19°C later.",
+          "Overshoot → With the door closed, the reading briefly reaches 22°C even after the heat is turned down."
         ],
         "boundary": "One thermometer measures its own location. Limited heating capacity can put the target out of reach.",
         "reflection": "A lunch line takes longer than five minutes. After changing pickup arrangements, what would you measure again?"
@@ -1667,40 +1787,50 @@
       "overall": "Grandad’s mill rang twice. Nora got the water flowing again with a kitchen screen, then saw sand slide all the way to the wheel.",
       "moduleZh": {
         "intro": "一块布和一只筛子，谁放在前面？",
-        "diagramTitle": "跟着一壶水往下走",
+        "diagramTitle": "两道工序怎样分担过滤任务",
         "diagramSteps": [
-          "只用布",
-          "只用筛子",
-          "让筛子走在前面"
+          "分辨来料",
+          "检查单道处理",
+          "先拦大件",
+          "再截细粒",
+          "核查全程"
         ],
         "diagramStepNotes": [
-          "纸叶贴住滤布，水流变细。",
-          "叶子被拦住，砂子能穿过去。",
-          "上游留住叶子，下游的布拦住砂，水继续推着轮子。"
+          "大片湿叶容易铺在布上，细砂能穿过粗孔。",
+          "单用滤布可能堵水，单用筛子会漏砂。",
+          "粗筛留住叶子，减少落在滤布上的覆盖物。",
+          "下游滤布接手含砂的水，截下细砂。",
+          "进料相同时，同时看固体留在哪儿和下游水流。"
         ],
         "mapping": [
-          "只用布 → 纸叶贴住滤布，水流变细。",
-          "让筛子走在前面 → 上游留住叶子，下游的布拦住砂，水继续推着轮子。"
+          "堵塞 → 布上贴满纸叶，上头快漫了，底下只剩一小股水。",
+          "筛孔限制 → 撤布换筛，细砂滑到轮子底下。",
+          "组合效果 → 同样多的水，加了前置筛子，铃响过第六下又响了一下。"
         ],
         "boundary": "这里只比较模型里两种固体的去向，无法据此判断水是否适合饮用。",
         "reflection": "如果纸叶的数量翻倍，先观察哪道工序？"
       },
       "module": {
         "intro": "What changes if the strainer goes first?",
-        "diagramTitle": "Follow a jug of water",
+        "diagramTitle": "How two stages share a filtering job",
         "diagramSteps": [
-          "Cloth alone",
-          "Strainer alone",
-          "Strainer before cloth"
+          "Identify the load",
+          "Test each stage",
+          "Catch large pieces",
+          "Catch fine particles",
+          "Check the whole chain"
         ],
         "diagramStepNotes": [
-          "Wet leaves block the flow.",
-          "Leaves stop, but sand gets through.",
-          "Leaves stay upstream, the cloth catches sand and the water turns the wheel."
+          "Wet leaves can cover cloth. Fine sand fits through coarse mesh.",
+          "Cloth alone can clog. A strainer alone lets sand through.",
+          "An upstream strainer keeps leaves from blanketing the cloth.",
+          "The cloth receives sandy water and retains the grains.",
+          "With equal inputs, inspect both the trapped solids and the downstream flow."
         ],
         "mapping": [
-          "Cloth alone → Wet leaves block the flow.",
-          "Strainer before cloth → Leaves stay upstream, the cloth catches sand and the water turns the wheel."
+          "Blockage → Water nearly spills above the leaf-covered cloth while only a trickle gets through.",
+          "Mesh limit → With the strainer alone, sand reaches the wheel.",
+          "Combined effect → Of two equal pours, the one with a strainer ahead of the cloth gets the bell to seven rings."
         ],
         "boundary": "This model tracks two solids. It cannot establish whether the water is safe to drink.",
         "reflection": "If the number of leaves doubled, which stage would you watch first?"
@@ -1778,20 +1908,25 @@
       ],
       "moduleZh": {
         "intro": "第十三面旗是从哪里省出来的？",
-        "diagramTitle": "下剪子之前",
+        "diagramTitle": "在落剪前减少边角料",
         "diagramSteps": [
-          "原排法",
-          "倒转一半",
-          "同样十二面"
+          "固定产出",
+          "找出空隙",
+          "检查方向",
+          "交错排样",
+          "比较用量"
         ],
         "diagramStepNotes": [
-          "十二张纸样尖头同向，用布三米。",
-          "素布可以掉头，三角形交错，缝边仍保留。",
-          "只用两米四，多留的整布又能做旗。"
+          "保持布宽、旗数、成品尺寸和缝边相同。",
+          "尖角同向会留下重复的三角形空地。",
+          "先确认布面能否掉头使用。",
+          "尖角错开，填入相邻空隙，纸样互不重叠。",
+          "量最后一剪的位置，看省下多少可再用的整布。"
         ],
         "mapping": [
-          "原排法 → 十二张纸样尖头同向，用布三米。",
-          "同样十二面 → 只用两米四，多留的整布又能做旗。"
+          "原排法 → 十二面旗的粉笔记号落在三米处。",
+          "材料条件 → 蓝布没有方向性花纹，顺摸倒摸也一样。",
+          "源头减量 → 两米四就裁完，多出的六十厘米做了门口那面旗。"
         ],
         "boundary": "遇到有方向的花纹或绒面，倒转后可能不合要求。还要考虑重新排布花的时间。",
         "reflection": "裁带字的旗子，怎样判断这个排法还能不能用？"
@@ -1832,20 +1967,25 @@
       ],
       "module": {
         "intro": "Where did the thirteenth flag come from?",
-        "diagramTitle": "Before the first cut",
+        "diagramTitle": "Preventing scraps before the first cut",
         "diagramSteps": [
-          "All points alike",
-          "Alternate the points",
-          "Keep all twelve"
+          "Hold output constant",
+          "Find gaps",
+          "Check direction",
+          "Nest the patterns",
+          "Compare usage"
         ],
         "diagramStepNotes": [
-          "The original layout takes three meters.",
-          "The plain cloth works both ways. Seam allowances remain intact.",
-          "They fit in 2.4 meters, leaving a whole strip for another flag."
+          "Keep cloth width, flag count, dimensions and seam allowances fixed.",
+          "Points facing the same way leave repeated triangular gaps.",
+          "Make sure the cloth can be turned around.",
+          "Turn alternate pieces so their points fill gaps without overlap.",
+          "Measure the final cut to see how much intact cloth remains."
         ],
         "mapping": [
-          "All points alike → The original layout takes three meters.",
-          "Keep all twelve → They fit in 2.4 meters, leaving a whole strip for another flag."
+          "Original layout → The chalk mark for twelve flags lands at three meters.",
+          "Material constraint → The blue cloth is plain and feels the same both ways.",
+          "Waste prevention → Cutting ends at 2.4 meters. The spare 60 centimeters become the flag on the door."
         ],
         "boundary": "Directional prints or nap may rule out turning the pieces. Rearrangement also takes time.",
         "reflection": "How would you check whether this works on cloth printed with words?"
@@ -1909,21 +2049,26 @@
         "生命周期评价把同样的服务放在一起比较，追踪从生产到最终处置的影响。四场相同的雪景，按这里的气候影响估算，布景用专车时高于纸景，搭道具车时却低于纸景。"
       ],
       "moduleZh": {
-        "intro": "给雪景换辆车，结论会变吗？",
-        "diagramTitle": "四场戏的温室气体排放估计",
+        "intro": "同样四场雪景，布卷搭不搭道具车，为什么会改变选择？",
+        "diagramTitle": "同样四场雪景的气候影响",
         "diagramSteps": [
-          "纸景",
-          "布景用专车",
-          "布景搭道具车"
+          "统一用途",
+          "划清范围",
+          "计入使用次数",
+          "分清运输增量",
+          "比较总量"
         ],
         "diagramStepNotes": [
-          "每场3公斤二氧化碳当量，四场共12公斤。",
-          "制作和处置共6公斤，运输再加8公斤，共14公斤。",
-          "原本就走同一路线，多载布景增加2公斤，共8公斤。"
+          "两种布景都要覆盖四场、同样大的墙面。",
+          "从原料算到处置，用二氧化碳当量合计排放。",
+          "纸景每场一张，布景制作一次供四场使用。",
+          "专车计入全程，原有班次只计多载布景的增量。",
+          "把各阶段相加，检查运输安排会不会改变选择。"
         ],
         "mapping": [
-          "纸景 → 每场3公斤二氧化碳当量，四场共12公斤。",
-          "布景搭道具车 → 原本就走同一路线，多载布景增加2公斤，共8公斤。"
+          "纸景基准 → 每张约3公斤二氧化碳当量，四张共12公斤。",
+          "专车方案 → 布景制作和处置6公斤，另跑四趟增加8公斤。",
+          "搭车方案 → 假钢琴本就要送，多载布卷只增2公斤，合计8公斤。"
         ],
         "boundary": "这是简化的气候影响估算。路线、寿命和处置方式会改变结果，用水等其他影响要另算。",
         "reflection": "若加演两场，哪些数字能沿用，哪些需要再估？"
@@ -1970,21 +2115,26 @@
         "Life cycle assessment compares equivalent services and traces impacts from production through final disposal. For four identical stage settings, the climate estimate puts cloth above paper with a dedicated van and below paper in the props van."
       ],
       "module": {
-        "intro": "Can a different ride change the verdict?",
-        "diagramTitle": "Estimated emissions for four shows",
+        "intro": "Why does sharing the prop van change which backdrop has the smaller climate impact?",
+        "diagramTitle": "Climate impact of four identical snow scenes",
         "diagramSteps": [
-          "Paper",
-          "Cloth with its own van",
-          "Cloth with the props"
+          "Match the service",
+          "Set the scope",
+          "Count uses",
+          "Attribute transport",
+          "Compare totals"
         ],
         "diagramStepNotes": [
-          "Three kilograms of carbon dioxide equivalent per show makes twelve.",
-          "Six for making and disposal plus eight for transport makes fourteen.",
-          "Two extra on existing routes plus six makes eight."
+          "Both options cover the same wall area for four performances.",
+          "Count emissions from materials through disposal in carbon dioxide equivalents.",
+          "Each show needs fresh paper. One cloth backdrop serves all four.",
+          "Count the whole dedicated journey or the added load on a trip already planned.",
+          "Sum the stages and see whether the travel plan changes the choice."
         ],
         "mapping": [
-          "Paper → Three kilograms of carbon dioxide equivalent per show makes twelve.",
-          "Cloth with the props → Two extra on existing routes plus six makes eight."
+          "Paper baseline → Four sheets at about 3 kg CO₂e each total 12 kg CO₂e.",
+          "Dedicated trips → Making and disposing of the cloth costs 6 kg CO₂e. Four trips add 8.",
+          "Shared trips → The prop piano travels anyway. The roll adds 2 kg CO₂e, bringing the total to 8."
         ],
         "boundary": "These are simplified climate estimates. Routes, useful life and disposal matter. Other impacts such as water use need separate assessment.",
         "reflection": "If the tour adds two shows, what needs a new estimate?"

@@ -70,40 +70,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "哪一道更让老师拿不准？",
-        "diagramTitle": "把尺子铺到地上",
+        "diagramTitle": "老师怎样从一架梯子看出两种量法",
         "diagramSteps": [
-          "五根横档",
-          "三厘米",
-          "四小步"
+          "留意过程痕迹",
+          "听孩子解释",
+          "追问答对的题",
+          "设计有针对性的体验",
+          "改变起点再观察"
         ],
         "diagramStepNotes": [
-          "从零数到四，一共能数出五道线。",
-          "从零起量，读末端这个办法刚好管用。",
-          "走过一段才算一步，五道线之间有四段。"
+          "作业边上的涂画可能记着孩子的算法。",
+          "请他边指边数，弄清他把什么当成一厘米。",
+          "同一个孩子也可能换一种办法，起点在零时，直接读末端刻度刚好答对。",
+          "从一道线走到下一道才算一步，分清刻线和间隔。",
+          "让丝带从二开始，看孩子会不会数间隔，再听他怎么解释。"
         ],
         "mapping": [
-          "五根横档 → 从零数到四，一共能数出五道线。",
-          "四小步 → 走过一段才算一步，五道线之间有四段。"
+          "察觉线索 → 五根梯档和尺上五道刻线一一对上。",
+          "修正推断 → 瑞安解释“三”只看右端，老师的笔停在对勾上。",
+          "新证据 → 从二到六画了四个小弧，画法的理由还得问他。"
         ],
         "boundary": "从二到六也画出四段，是新线索。还得听听孩子怎样解释，才知道他为什么这样画。",
         "reflection": "如果他说二到六是四厘米，你还想听他讲哪一步？"
       },
       "module": {
         "intro": "Which answer gave the teacher pause?",
-        "diagramTitle": "A ruler underfoot",
+        "diagramTitle": "How a ladder revealed two ways to measure",
         "diagramSteps": [
-          "Five rungs",
-          "Three centimetres",
-          "Four steps"
+          "Notice traces of thinking",
+          "Listen to the explanation",
+          "Probe a correct answer",
+          "Design a revealing experience",
+          "Vary the starting point"
         ],
         "diagramStepNotes": [
-          "From zero through four there are five marks.",
-          "Reading the end works here because the ribbon starts at zero.",
-          "Each step spans a gap. Five marks enclose four gaps."
+          "Marks in a margin may record a child’s method.",
+          "Ask the child to point and count to show what counts as a centimetre.",
+          "The same child may switch methods. Reading the end works when the start is zero.",
+          "Walking from one mark to the next distinguishes a step from a line.",
+          "Begin at two, watch for counting gaps and ask for an explanation."
         ],
         "mapping": [
-          "Five rungs → From zero through four there are five marks.",
-          "Four steps → Each step spans a gap. Five marks enclose four gaps."
+          "A clue worth noticing → Five ladder rungs matched five ruler marks.",
+          "Revising an inference → Ryan read three straight off the end. The teacher’s pen paused over the tick.",
+          "Fresh evidence → Four arcs ran from two to six. His reason for drawing them was still worth asking."
         ],
         "boundary": "Four arcs from two to six are another clue. Ryan’s explanation would tell us why he drew them.",
         "reflection": "If Ryan says the ribbon from two to six is four centimetres long, what would you ask him to show you?"
@@ -208,40 +218,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "箭头能指路，怎么还会挡路？",
-        "diagramTitle": "一起挑一条路",
+        "diagramTitle": "如何让两个人都能提议和核对路线",
         "diagramSteps": [
-          "高处的图",
-          "放到桌上",
-          "让开一指宽"
+          "定共同目标",
+          "找到参与障碍",
+          "调整共用材料",
+          "边用边修",
+          "检验参与机会"
         ],
         "diagramStepNotes": [
-          "小禾指的地方，另一只手够不着。",
-          "沿同一根细绳，两人都能核对台阶。",
-          "箭头放在路旁，下面的坡道露了出来。下一组也用得上。"
+          "两个人一起找出没有台阶的路，都要能提出改法。",
+          "各有一张图，也可能没法指认同一个拐角。",
+          "把大图放到两人都够得着的地方，让眼睛和手指沿同一条路查。",
+          "标记若盖住坡道，就把箭头移到路旁，保留触摸的通道。",
+          "看两人能否一起修订路线，下一组也能否接着用。"
         ],
         "mapping": [
-          "高处的图 → 小禾指的地方，另一只手够不着。",
-          "让开一指宽 → 箭头放在路旁，下面的坡道露了出来。下一组也用得上。"
+          "够得着吗 → 轮椅挪近了，手指还是碰不到墙上箭头的尾巴。",
+          "同一处证据 → 一人沿细绳摸到短杠，小禾俯身也看到了台阶。",
+          "共同完成 → 一人摸到拐弯处，另一人落笔，两人又去试走了坡道。"
         ],
         "boundary": "共用材料可以和个人辅助一起用。图上找到路，还要到现场试走，确认开门时间。",
         "reflection": "如果下一组有人分不清红蓝箭头，你想请他们一起试试什么？"
       },
       "module": {
         "intro": "How could a direction arrow get in the way?",
-        "diagramTitle": "Choosing a route together",
+        "diagramTitle": "How can both pupils propose and check a route?",
         "diagramSteps": [
-          "On the wall",
-          "On a low table",
-          "A finger’s width to one side"
+          "Share the goal",
+          "Identify a barrier",
+          "Adjust shared materials",
+          "Revise during use",
+          "Check participation"
         ],
         "diagramStepNotes": [
-          "The corner Sophie indicated was out of reach.",
-          "Both pupils could follow the same cord and check the steps.",
-          "Moving the arrows exposed the ramp. The next pair could do it too."
+          "Find a step-free route together, with both pupils able to suggest changes.",
+          "Separate maps can leave two people unsure they mean the same corner.",
+          "Place the big map within reach so eyes and fingers can follow the same path.",
+          "When an arrow covers the ramp, move it beside the route to keep the tactile path clear.",
+          "See whether both pupils can revise the route and another pair can use the arrangement."
         ],
         "mapping": [
-          "On the wall → The corner Sophie indicated was out of reach.",
-          "A finger’s width to one side → Moving the arrows exposed the ramp. The next pair could do it too."
+          "Within reach? → Even with the wheelchair closer, the tail of the arrow was out of reach.",
+          "Shared evidence → One pupil felt the short bars along the cord. Sophie leaned down and saw the steps too.",
+          "Joint work → One traced the turns, the other marked them, and both tried the ramp in person."
         ],
         "boundary": "Shared materials can work alongside personal aids. A route on paper still calls for a visit and a check of opening hours.",
         "reflection": "If someone in the next pair can’t tell red arrows from blue, what could you try together?"
@@ -340,41 +360,51 @@
       "mode": "concept-fable",
       "status": "approved",
       "moduleZh": {
-        "intro": "新来的女孩凭什么能帮小诚？",
-        "diagramTitle": "从铃声到换好课",
+        "intro": "门上那几张图，怎么让新同学帮上了小诚？",
+        "diagramTitle": "让换课的三路人各有地方走",
         "diagramSteps": [
-          "看走法",
-          "改地方",
-          "练先后"
+          "一起走一遍",
+          "减少交叉",
+          "定出发信号",
+          "让提示留在现场",
+          "排练并修正"
         ],
         "diagramStepNotes": [
-          "画、杯子和小板都得过门口。",
-          "画架靠了墙，小板分到桌边。",
-          "本桌送画的回来，前桌也用完水池，才端杯子走。门上还有图可看。"
+          "看三种任务在哪里撞到一起，找出只靠跑得快解决不了的拥堵。",
+          "挪画架、把小板放在桌边，减少必须经过门口的趟数。",
+          "本桌送画的已返回，前桌也用完水池，才轮到端杯子的走。",
+          "把路线和顺序画在门上，忘了或刚来的人也能查。",
+          "用空杯试走，让同伴指出漏看的信号，再看换课时能否照做。"
         ],
         "mapping": [
-          "看走法 → 画、杯子和小板都得过门口。",
-          "练先后 → 本桌送画的回来，前桌也用完水池，才端杯子走。门上还有图可看。"
+          "追求速度的局限 → 挑了两个最快的孩子，后面还是排满了端水杯的人。",
+          "学生参与设计 → 老师退到空墙边，小悠想到把画架放在那里。",
+          "常规可传递 → 新同学展平纸角，帮昨天请假的小诚找到画架。"
         ],
         "boundary": "换一间教室，原来的安排可能又会挡路。要看大家实际怎么走，再试再改。",
         "reflection": "如果今天只能用后门，哪几个人需要重新走一遍？"
       },
       "module": {
-        "intro": "How could a newcomer help Ben?",
-        "diagramTitle": "From the bell to maths",
+        "intro": "How did the pictures on the door help a newcomer guide Ben?",
+        "diagramTitle": "Giving three groups room to change lessons",
         "diagramSteps": [
-          "Watch the traffic",
-          "Move materials",
-          "Rehearse the order"
+          "Walk the routes together",
+          "Reduce crossings",
+          "Define a signal to go",
+          "Leave visible reminders",
+          "Rehearse and refine"
         ],
         "diagramStepNotes": [
-          "Paintings, cups and boards all came through one doorway.",
-          "The rack went against the wall and the boards went to the tables.",
-          "Wait for your painters to return and for the previous table to finish at the sink. Pictures on the door offer a reminder."
+          "See where three jobs collide and why choosing faster runners leaves the bottleneck in place.",
+          "Move the rack and keep boards by each table to cut trips through the doorway.",
+          "Carry cups once this table’s artwork carriers are back and the previous table has finished at the sink.",
+          "Pictures on the door show the route and order to newcomers and anyone who forgets.",
+          "Walk with empty cups, invite corrections and check the routine during a real changeover."
         ],
         "mapping": [
-          "Watch the traffic → Paintings, cups and boards all came through one doorway.",
-          "Rehearse the order → Wait for your painters to return and for the previous table to finish at the sink. Pictures on the door offer a reminder."
+          "Limits of speed → Even the two fastest pupils had a queue of cups behind them.",
+          "Pupil involvement → When the teacher backed up to a blank wall, a pupil saw room for the rack.",
+          "A routine others can use → The newcomer flattened a curled corner and helped Ben find the rack after his absence."
         ],
         "boundary": "In a different room the same plan could get in the way. Watch what people actually do and adjust.",
         "reflection": "If only the back door were available today, who would need to walk their routes again?"
@@ -485,40 +515,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "直接挪太阳，和递过去一张小纸条，差在哪儿？",
-        "diagramTitle": "开灯前的几秒钟",
+        "diagramTitle": "把光被挡住这件事教给猜反方向的学生",
         "diagramSteps": [
-          "先说理由",
-          "留住猜测",
-          "换边再试"
+          "听清原来的解释",
+          "选择合适的演示",
+          "让预测留在原处",
+          "解释看到的差异",
+          "换个方向检验"
         ],
         "diagramStepNotes": [
-          "小舟觉得影子会伸向光源。",
-          "纸条放在灯这一边，开灯后还亮着。木杆另一边有了影子。",
-          "这次灯在右边，小舟把纸条推向左边。"
+          "学生说影子要去找太阳，难处在光源和影子的相对位置。",
+          "用灯当太阳、木杆当遮挡物，在白纸上看清明暗。",
+          "开灯前放纸条标记猜想，开灯后比较哪里亮、哪里暗。",
+          "沿光的方向找到木杆，再看木杆挡掉直射光的那一侧。",
+          "把灯移到另一侧再猜，最后回到日晷图上找太阳。"
         ],
         "mapping": [
-          "先说理由 → 小舟觉得影子会伸向光源。",
-          "换边再试 → 这次灯在右边，小舟把纸条推向左边。"
+          "背熟仍会想岔 → 讲解词背了一星期，黄太阳却反复被贴到影子那边。",
+          "让理解显出来 → 纸条从头亮到尾，学生比画光路的手指停在木杆上。",
+          "换图也会用 → 日晷图上的影子往右，学生把太阳按在左边。"
         ],
         "boundary": "这个演示检查的是影子方向。用日晷读时间还要核对摆放、方位和刻度。",
         "reflection": "想知道小舟能不能自己判断，下一回你会把灯放在哪儿？"
       },
       "module": {
         "intro": "What could a scrap of paper do that moving the sun couldn’t?",
-        "diagramTitle": "A moment before the light comes on",
+        "diagramTitle": "Teaching shadow direction through a pupil’s prediction",
         "diagramSteps": [
-          "Listen",
-          "Mark a prediction",
-          "Change sides"
+          "Hear the original idea",
+          "Choose a demonstration",
+          "Preserve a prediction",
+          "Explain the difference",
+          "Vary the direction"
         ],
         "diagramStepNotes": [
-          "The shadow seems to reach for the light.",
-          "The paper stays bright on the lamp side. A shadow appears beyond the peg.",
-          "With the lamp on the right, the pupil puts the slip on the left."
+          "A shadow that reaches for the sun suggests confusion about their relative positions.",
+          "Use a lamp for the sun, a peg to block light and white paper to reveal the contrast.",
+          "Place a slip before switching on the lamp, then compare the predicted spot with the dark area.",
+          "Trace the light to the peg and locate the area beyond it where direct light is blocked.",
+          "Move the lamp to the other side, predict again and return to the sundial picture."
         ],
         "mapping": [
-          "Listen → The shadow seems to reach for the light.",
-          "Change sides → With the lamp on the right, the pupil puts the slip on the left."
+          "Recall alongside confusion → After a week rehearsing the talk, the pupil still put the paper sun on the shadow side.",
+          "Thinking made visible → The slip stayed bright. A finger tracing the light stopped at the peg.",
+          "Applying it to a picture → With the drawn shadow pointing right, the pupil pressed the sun on the left."
         ],
         "boundary": "This tests shadow direction. Telling time with a sundial also depends on placement, orientation and markings.",
         "reflection": "Where would you put the lamp next to see if the pupil can work it out independently?"
@@ -632,40 +672,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "苹果旁边那句话，有哪半句可以留下？",
-        "diagramTitle": "一张纸的两种落法",
+        "diagramTitle": "从“拉得更用力”能推出“一定先到”吗",
         "diagramSteps": [
-          "听一声",
-          "换形状",
-          "回到两只球"
+          "拆开预测和理由",
+          "检查证据够不够",
+          "用反例缩小问题",
+          "补上遗漏的质量",
+          "说明怎样复查"
         ],
         "diagramStepNotes": [
-          "一声闷响不足以判定两个球谁先落地。",
-          "同一张纸，揉成团以后落得快，重量没变。空气的影响值得查。",
-          "如果要拍，得同时看清放手和着地。还要考虑画面能分辨多小的时间差。"
+          "先分清对重力大小的判断，和对落地先后的推断。",
+          "只听见一声，无法分辨两个球是否同时着地。",
+          "同一张纸换个形状，下落就有变化，得把空气的影响算进去。",
+          "在同一地点，质量加倍，重力也加倍。忽略空气阻力时，下落加速度相同。",
+          "比较同高静止释放的球，要查放手和着地的时刻，还得看录像能分多细。"
         ],
         "mapping": [
-          "听一声 → 一声闷响不足以判定两个球谁先落地。",
-          "回到两只球 → 如果要拍，得同时看清放手和着地。还要考虑画面能分辨多小的时间差。"
+          "留下合理部分 → 老师同意保留“地球拉重球更用力”。",
+          "发现遗漏条件 → 纸团拆开连一个角都没少，下落却比平纸快。",
+          "判断变得谨慎 → 孩子划掉“一定”，要求慢动作从手一直拍到垫子。"
         ],
         "boundary": "纸的演示没测出球的先后。空气阻力可以忽略是模型条件，要另行判断是否适用。",
         "reflection": "如果同桌只背出了那句话，你还想换个什么问题听她讲理由？"
       },
       "module": {
         "intro": "Which half of the prediction can stay?",
-        "diagramTitle": "One sheet, two falls",
+        "diagramTitle": "Does a stronger pull guarantee an earlier landing?",
         "diagramSteps": [
-          "A thump",
-          "Change the shape",
-          "Back to the balls"
+          "Separate prediction from reason",
+          "Check the evidence",
+          "Narrow the question",
+          "Account for mass",
+          "Plan a better check"
         ],
         "diagramStepNotes": [
-          "One sound doesn’t settle the order of arrival.",
-          "The crumpled sheet falls faster at the same weight. The effect of air deserves attention.",
-          "A video would need to show both release and landing. How small a time difference could it resolve?"
+          "Distinguish a claim about the size of gravity’s pull from a claim about arrival order.",
+          "One thud cannot resolve whether the two balls landed together.",
+          "Changing the shape of one sheet changes its fall, bringing the effect of air into view.",
+          "At the same place twice the mass means twice the gravitational force. With negligible air resistance the acceleration is the same.",
+          "For balls released from rest at the same height, check both release and impact times and the timing detail a video can resolve."
         ],
         "mapping": [
-          "A thump → One sound doesn’t settle the order of arrival.",
-          "Back to the balls → A video would need to show both release and landing. How small a time difference could it resolve?"
+          "A sound part of the idea → The teacher accepted that Earth pulls harder on the heavier ball.",
+          "A missing condition → The sheet had every corner intact but fell faster crumpled than flat.",
+          "A more cautious judgement → The pupil crossed out the certainty and wanted slow motion from hand to mat."
         ],
         "boundary": "The paper test didn’t time the balls. Whether air resistance can be ignored in a particular case is a separate question.",
         "reflection": "If a classmate can repeat the rule, what else could you ask to hear the reasoning behind it?"
@@ -783,41 +833,51 @@
       "mode": "concept-fable",
       "status": "approved",
       "moduleZh": {
-        "intro": "删掉一个“把”，还得一起删掉什么？",
-        "diagramTitle": "三份纸各自说到了哪儿",
+        "intro": "“工厂把河染红了”，哪份材料能证明这句话？",
+        "diagramTitle": "三份史料能撑起怎样的标题",
         "diagramSteps": [
-          "旧信",
-          "表格",
-          "罚单"
+          "找出标题的主张",
+          "辨别信中语气",
+          "核查检测范围",
+          "读准处罚事由",
+          "按证据改写"
         ],
         "diagramStepNotes": [
-          "有人说看见红水，对起因只说怀疑。",
-          "同一河湾的色度比早前高，表里没有颜色名称和来源。",
-          "列明申报迟了。污染并非这张单子所列的处罚事由。"
+          "说工厂把河染红，得有材料能把这家工厂和变色原因连起来。",
+          "把写信人声称看见的景象，与他对来由的怀疑分开。",
+          "对齐地点和时间，查清色度这个指标能回答什么。",
+          "厂名说明受罚对象，下一行才说明为什么受罚。",
+          "把所见归给来信者，原因留作下次采访要查的问题。"
         ],
         "mapping": [
-          "旧信 → 有人说看见红水，对起因只说怀疑。",
-          "罚单 → 列明申报迟了。污染并非这张单子所列的处罚事由。"
+          "出处与可信度 → 信上有日期，却没署名，也没交代怀疑的根据。",
+          "测量的限度 → 雨后表里只列出一个河湾，色度较高，却没写颜色名称。",
+          "证据与措辞 → 罚单写的是逾期申报，标题改成《雨后的河》。"
         ],
         "boundary": "证据还不够，不能把猜测写成事实。这也无法替工厂排除嫌疑。",
         "reflection": "想让下一期多写一句，你会找哪份新材料，希望它能说明什么？"
       },
       "module": {
-        "intro": "What else disappears when the verb changes?",
-        "diagramTitle": "Three different records",
+        "intro": "Which record could establish that the factory turned the river red?",
+        "diagramTitle": "What headline can three records support?",
         "diagramSteps": [
-          "Letter",
-          "Test table",
-          "Notice"
+          "Identify the claim",
+          "Read the writer’s language",
+          "Check the measurements",
+          "Read the grounds for the fine",
+          "Write within the evidence"
         ],
         "diagramStepNotes": [
-          "Someone reports seeing red water and suspects a cause.",
-          "A higher colour reading at the bend specifies neither the hue nor the source.",
-          "The fine concerns late filing. It records no finding of pollution."
+          "A headline blaming the factory needs evidence linking this factory to the change in colour.",
+          "Separate a report of what the writer saw from a suspicion about its cause.",
+          "Match place and time and ask what the colour reading can establish.",
+          "The name identifies the recipient. The next line gives the reason.",
+          "Attribute the observation to the letter and keep the cause open for further reporting."
         ],
         "mapping": [
-          "Letter → Someone reports seeing red water and suspects a cause.",
-          "Notice → The fine concerns late filing. It records no finding of pollution."
+          "Source and credibility → The dated letter had no signature and gave no basis for its suspicion.",
+          "Limits of measurement → The only site listed after the storm had a higher reading with no hue specified.",
+          "Evidence and wording → The fine cited late filing. The new headline read “After the Storm.”"
         ],
         "boundary": "The available evidence cannot establish responsibility. It cannot clear the factory either.",
         "reflection": "What new document would you seek for the next issue, and what could it tell you?"
@@ -924,43 +984,53 @@
       "status": "approved",
       "moduleZh": {
         "intro": "同一眼神，接在什么后面？",
-        "diagramTitle": "面包店门口的四十秒",
+        "diagramTitle": "怎样让观众从两镜之间认出一笔订单",
         "diagramSteps": [
-          "先锁门",
-          "对号码",
-          "再开锁"
+          "找出已有联想",
+          "选择相连的细节",
+          "安排先后",
+          "分配辨认时间",
+          "请新观众试读"
         ],
         "diagramStepNotes": [
-          "只见骑手站在门外，观众猜他来晚了。",
-          "柜台的袋子和门外的手机先后亮出同一个号码。",
-          "看得清两个号码，才有取餐的线索。"
+          "打烊、等待、门外来人连起来，容易让人想到迟来的顾客。",
+          "找出纸袋和手机上可以相互印证的号码。",
+          "先给袋子，再看手机，让观众在抬眼开锁之前有机会对号。",
+          "在总片长不变时，缩短别处，给手机多留一点时间。",
+          "听他们怎样解释开门，再分清哪些理解仍有分歧。"
         ],
         "mapping": [
-          "先锁门 → 只见骑手站在门外，观众猜他来晚了。",
-          "再开锁 → 看得清两个号码，才有取餐的线索。"
+          "剪掉的关系 → 骑手举过十几次手机，初版里一次都没有。",
+          "画面可读性 → 新观众问举的是什么，剪辑者就让秒针少走了几格。",
+          "推断的范围 → 两人都认出取餐二十七号，一个猜累了，一个猜在核对。"
         ],
         "boundary": "观众可以同意开门是为了交餐，仍然对姐姐的心情各有猜测。",
-        "reflection": "你拍到两个人隔窗挥手，怎样剪才不会让观众误会他们在互相告别？"
+        "reflection": "你拍到两个人隔着不同的窗户挥手，怎样剪可能让观众以为他们在互相告别？"
       },
       "module": {
         "intro": "What comes just before that glance?",
-        "diagramTitle": "Forty seconds at the bakery",
+        "diagramTitle": "How two shots can identify an order",
         "diagramSteps": [
-          "Closing time",
-          "The match",
-          "The key turns"
+          "Identify the first inference",
+          "Choose connecting details",
+          "Order the shots",
+          "Allow reading time",
+          "Try a fresh audience"
         ],
         "diagramStepNotes": [
-          "A rider outside a locked door looks like a late customer.",
-          "Two shots show the same number on opposite sides of the glass.",
-          "A readable second number gives viewers a reason for a pickup."
+          "Closing time, a wait and a visitor outside can suggest a late customer.",
+          "Find a number on the bag that can be matched to the phone.",
+          "Show the bag before the screen so viewers can make the link before the glance and the unlock.",
+          "With the running time fixed, shorten another shot to hold the screen longer.",
+          "Ask why the door opened and listen for details viewers still interpret differently."
         ],
         "mapping": [
-          "Closing time → A rider outside a locked door looks like a late customer.",
-          "The key turns → A readable second number gives viewers a reason for a pickup."
+          "A missing connection → The rider raised the phone over ten times, yet the first cut never showed it.",
+          "Readability → A viewer asked what the rider held up. The editor borrowed time from the clock shot.",
+          "Limits of inference → Both viewers identified pickup 27. One saw exhaustion, the other a check of the number."
         ],
         "boundary": "Viewers can agree on the pickup and still disagree about the baker’s mood.",
-        "reflection": "Two people wave through different windows. How might an edit accidentally make them look like they're saying goodbye to each other?"
+        "reflection": "Two people wave through different windows. How might an edit make them look as though they are saying goodbye to each other?"
       },
       "referencesZh": [
         {
@@ -1046,42 +1116,52 @@
       "status": "approved",
       "moduleZh": {
         "intro": "四个音，谁听得见？",
-        "diagramTitle": "琴房到街口",
+        "diagramTitle": "同一段钢琴录音怎样换了身份",
         "diagramSteps": [
-          "门缝旁",
-          "剧场外",
-          "画面拉远"
+          "找故事里的声源",
+          "判断人物能听见什么",
+          "听空间变化",
+          "辨认新的用途",
+          "结合多条线索判断"
         ],
         "diagramStepNotes": [
-          "镜头移到女孩，琴声隔着门变闷。",
-          "脚步和街声接过来，演奏听不见了。",
-          "琴声重新响起，女孩消失，旋律还在。"
+          "先看琴键上的手，确认有人正在剧场里演奏。",
+          "镜头离开钢琴，隔门的音色和女孩的停留仍把声音连回琴房。",
+          "女孩走远，琴声变轻，脚步和街声接替它。",
+          "旋律在街角清楚地重现，画面没有再给出街上的演奏者。",
+          "琴声跟到字幕，更适合听成给观众的配乐。"
         ],
         "mapping": [
-          "门缝旁 → 镜头移到女孩，琴声隔着门变闷。",
-          "画面拉远 → 琴声重新响起，女孩消失，旋律还在。"
+          "叙事内声 → 女孩凑近门缝听了一会儿，抬手又没敲门。",
+          "声源混淆 → 初版四个音始终清楚，爸爸猜钢琴也上街了。",
+          "叙事外声 → 女孩已经走出画面，爸爸这次问的是片尾曲谁写的。"
         ],
-        "boundary": "这些是这部短片提供的线索。听不见声源或看不见演奏者，都不能单独定性。",
+        "boundary": "这部短片让人从距离、人物反应和剪辑里判断。只凭演奏者没入画，还分不清声音属于哪一类。",
         "reflection": "画面只拍着厨房，隔壁有人听球赛。解说声算哪一种？"
       },
       "module": {
         "intro": "Who gets to hear the four notes?",
-        "diagramTitle": "From rehearsal room to street",
+        "diagramTitle": "How the same piano recording changes roles",
         "diagramSteps": [
-          "At the door",
-          "Outside",
-          "A wider shot"
+          "Locate a source in the story",
+          "Ask what the character can hear",
+          "Follow the acoustics",
+          "Notice a different use",
+          "Weigh several clues"
         ],
         "diagramStepNotes": [
-          "The girl comes into view and the piano sounds muffled.",
-          "Footsteps and street noise take over.",
-          "The notes return and outlast the girl on screen."
+          "Hands at the keys establish a performance inside the theatre.",
+          "Even off screen, the piano is linked to the room by its muffled tone and the girl’s pause.",
+          "The music fades with distance and gives way to footsteps and street noise.",
+          "The tune returns clearly at the corner with no new performer established in the street.",
+          "As the music continues into the credits, it makes sense as a score for the audience."
         ],
         "mapping": [
-          "At the door → The girl comes into view and the piano sounds muffled.",
-          "A wider shot → The notes return and outlast the girl on screen."
+          "Diegetic sound → The girl listened at the crack in the door and raised a hand without knocking.",
+          "An ambiguous source → Four equally clear notes all the way outside made Dad wonder if the piano went too.",
+          "Non-diegetic sound → After the girl left the frame, Dad asked who wrote the closing music."
         ],
-        "boundary": "Other films may deliberately leave the source ambiguous. The pianist being off screen settles nothing on its own.",
+        "boundary": "Distance, reactions and editing help us judge this film. An off-screen pianist alone leaves the question open.",
         "reflection": "We see a kitchen and hear a sports broadcast from the next room. How would you classify it?"
       },
       "referencesZh": [
@@ -1176,40 +1256,50 @@
       ],
       "module": {
         "intro": "Where does each hand end up?",
-        "diagramTitle": "Two hands in the same second",
+        "diagramTitle": "How framing changes where a hand seems to be going",
         "diagramSteps": [
-          "Close-up",
-          "Wide view",
-          "Side view"
+          "Identify the puzzle",
+          "Check the edge",
+          "Compare coverage and scale",
+          "Cross-check an angle",
+          "Review at viewing size"
         ],
         "diagramStepNotes": [
-          "The second hand leaves the frame before it stops.",
-          "The screwdrivers are present but nearly invisible at normal size.",
-          "The lid and table edge are visible together. We can follow both tools all the way to the hand."
+          "Seeing only the start of a reach, viewers may assume its target is the prominent box.",
+          "Find where the hand leaves the picture and ask which part of the movement is missing.",
+          "A wide view includes the table but can make small tools hard to distinguish.",
+          "Match recordings by the same sound and use the side view to follow the sliding tools.",
+          "Seeing where the tools stop gives viewers evidence to reconsider how the two hands worked together."
         ],
         "mapping": [
-          "Close-up → The second hand leaves the frame before it stops.",
-          "Side view → The lid and table edge are visible together. We can follow both tools all the way to the hand."
+          "Outside the frame → The apprentice’s hand left the close-up beside the box.",
+          "Cost of scale → At normal size the screwdrivers in the corner shot looked like strands of hair.",
+          "End of the movement → The side view reveals two screwdrivers meeting the hand at the edge as the lid is held down."
         ],
         "boundary": "Seeing the action more clearly can correct a misunderstanding without settling everything about a person's motives.",
         "reflection": "A photo shows someone pushing out of a line. What might be just outside the frame?"
       },
       "moduleZh": {
         "intro": "手伸向哪里，最后又停在哪里？",
-        "diagramTitle": "同一秒里的两只手",
+        "diagramTitle": "画框怎样改变一只手的去向",
         "diagramSteps": [
-          "近景",
-          "全桌",
-          "侧面"
+          "找出观众的疑问",
+          "检查画框边缘",
+          "比较范围与大小",
+          "换角度核对",
+          "按播放大小复看"
         ],
         "diagramStepNotes": [
-          "第二只手还没停住，就越过了画框。",
-          "相机拍到了螺丝刀，正常播放时却很难辨认。",
-          "箱盖和桌沿都看得见，观众能跟着两把螺丝刀一路看到手背。"
+          "只见伸手的开头，观众会从框内最显眼的箱子猜动作的目的。",
+          "找出手从哪儿出画，想想还缺哪段动作才能判断。",
+          "全景收进整张桌子，却可能把关键的小工具缩得难以辨认。",
+          "按同一声响对齐两段录像，用侧面画面追踪滑动的工具。",
+          "观众能跟到工具停下的位置，才有依据重新解释两只手的配合。"
         ],
         "mapping": [
-          "近景 → 第二只手还没停住，就越过了画框。",
-          "侧面 → 箱盖和桌沿都看得见，观众能跟着两把螺丝刀一路看到手背。"
+          "画框外的信息 → 徒弟的手刚到箱子旁边就出了特写。",
+          "尺度的代价 → 墙角那段一缩回原大，螺丝刀细得像头发。",
+          "动作落点 → 侧面看得见两把螺丝刀在桌沿撞上手背，另一只手正按盖子。"
         ],
         "boundary": "看清动作经过可以修正误解，几秒画面仍不足以确认一个人的全部动机。",
         "reflection": "如果一张照片只拍到有人挤出队伍，画面边缘以外还可能有什么？"
@@ -1306,41 +1396,51 @@
       "mode": "concept-fable",
       "status": "approved",
       "moduleZh": {
-        "intro": "同一个扁扣，两双手",
-        "diagramTitle": "怎么拉开展板？",
+        "intro": "同一个扁扣，怎么一人能拉开，另一人总打滑？",
+        "diagramTitle": "从看懂箭头到真正拉开扁扣",
         "diagramSteps": [
-          "指方向",
-          "捏薄片",
-          "勾住环"
+          "分开提示和动作",
+          "观察人与物的配合",
+          "寻找可用动作",
+          "改变可抓的部分",
+          "在相同松紧下比较"
         ],
         "diagramStepNotes": [
-          "小然看懂了箭头。",
-          "同伴能捏住，小然的手指却总打滑。",
-          "调过松紧后再试，薄片仍滑，拉环却能用。"
+          "箭头能告诉人往哪边拉，手还得能抓住扣柄。",
+          "同样的薄片，有人能捏紧，有人一捏就滑。",
+          "从已经能做成的事里，找出手指能稳定施力的方式。",
+          "加个织带环，让手指可以勾进去拉。",
+          "把带子拨开试薄片，再用拉环，观察谁能独立开合。"
         ],
         "mapping": [
-          "指方向 → 小然看懂了箭头。",
-          "勾住环 → 调过松紧后再试，薄片仍滑，拉环却能用。"
+          "方向提示 → 小然说知道往哪儿拉，指尖还是滑了下来。",
+          "已有能力 → 三根手指勾住布袋提手，她一下提起六张画。",
+          "新的动作可能 → 扣子调松后捏薄片仍滑，勾住织带却能连开两次。"
         ],
         "boundary": "换一位使用者或戴上手套，结果可能不同。加拉环后还要检查运输时会不会勾到别处。",
         "reflection": "瓶盖标出拧开的方向，家里人还是打不开，你想先看哪一下？"
       },
       "module": {
-        "intro": "One latch, two pairs of hands",
-        "diagramTitle": "Opening the board",
+        "intro": "Why can one person open a latch that slips through another’s fingers?",
+        "diagramTitle": "From reading an arrow to opening a latch",
         "diagramSteps": [
-          "Direction",
-          "Pinch",
-          "Hook"
+          "Separate cue and action",
+          "Observe the fit",
+          "Look for an available movement",
+          "Change the grip surface",
+          "Compare at one tension"
         ],
         "diagramStepNotes": [
-          "Anna understands the arrow.",
-          "A tab her friend can pinch slips through her fingers.",
-          "Even after the adjustment the tab slips. The loop gives her a grip."
+          "An arrow shows which way to pull. The hand still needs a grip on the latch.",
+          "One person pinches the thin tab firmly. It slips from another’s fingers.",
+          "An action that already works can reveal how the fingers can exert a steady pull.",
+          "A fabric loop makes it possible to hook fingers through and pull.",
+          "Move the loop aside to test the tab, then try the loop and observe independent use."
         ],
         "mapping": [
-          "Direction → Anna understands the arrow.",
-          "Hook → Even after the adjustment the tab slips. The loop gives her a grip."
+          "Direction cue → Anna knew which way to pull even as her fingertips slipped.",
+          "Existing ability → Three fingers hooked through a bag handle lifted six prints at once.",
+          "A new affordance → After the adjustment the tab still slipped. With the loop she opened the latch twice."
         ],
         "boundary": "Results may differ for someone else or for a person wearing gloves. A new loop might also snag in transit.",
         "reflection": "Someone knows which way to turn a jar lid but still can't open it. What would you watch for?"
@@ -1443,43 +1543,53 @@
       "overallZh": "一件夹克做得顺手，二十四件连着做却会改变用力、扶布和定位之间的关系。",
       "overall": "A tool that feels right for one jacket can change how someone grips, steadies and aligns the cloth over twenty-four.",
       "moduleZh": {
-        "intro": "单修一颗和连装一百九十二颗",
-        "diagramTitle": "左手去了哪里？",
+        "intro": "修一颗按扣挺顺手，连装一百九十二颗会怎样？",
+        "diagramTitle": "一把手钳怎样改变两只手的分工",
         "diagramSteps": [
-          "起初",
-          "重复用力",
-          "换工具"
+          "看整批任务",
+          "观察分工变化",
+          "比较前后表现",
+          "尝试另一种用力",
+          "把代价和结果一起看"
         ],
         "diagramStepNotes": [
-          "左手扶布，右手捏钳柄。",
-          "歇过一阵，左手又跑去帮忙捏钳子。",
-          "花时间换模试布，长柄让左手能留在布边。"
+          "每件八颗，二十四件要重复一百九十二次，单次好用还得经得住反复。",
+          "右手捏钳、左手扶布，一旦左手去帮忙，布就少了一处支撑。",
+          "休息后暂时对准，过一阵又打滑，值得重新考虑工具。",
+          "长柄让右手改用下压，左手能一直扶着布边。",
+          "换模耗时，还需试布、检查成品，再决定批量与零修各用哪件工具。"
         ],
         "mapping": [
-          "起初 → 左手扶布，右手捏钳柄。",
-          "换工具 → 花时间换模试布，长柄让左手能留在布边。"
+          "工作量 → 考虑要不要换工具时，九件夹克还差七十二颗按扣。",
+          "工具与动作 → 虎口发热时两手都去捏钳子，司机只好帮忙按下摆。",
+          "任务有别 → 最后一件用压机做完，手钳仍进了随车补衣箱。"
         ],
-        "boundary": "休息、速度和检查都会影响成品，半天的试用无法预言长期效果。",
+        "boundary": "休息、速度和检查都会影响成品，这一次试用无法预言长期效果。",
         "reflection": "在家削一个苹果和在食堂削一筐，挑工具时你会看哪里？"
       },
       "module": {
-        "intro": "One repair or 192 snaps?",
-        "diagramTitle": "Where did the left hand go?",
+        "intro": "One snap is easy to fix. How will the same tool handle 192?",
+        "diagramTitle": "How one tool changes the work of two hands",
         "diagramSteps": [
-          "At first",
-          "After repeated squeezes",
-          "A different tool"
+          "Consider the full job",
+          "Watch the division of labour",
+          "Compare over time",
+          "Change how force is applied",
+          "Weigh costs and results"
         ],
         "diagramStepNotes": [
-          "One hand steadies the cloth while the other squeezes.",
-          "Even after a break the left hand goes back to helping with the pliers.",
-          "Setup takes time. The lever lets the left hand stay with the fabric."
+          "Eight snaps on each of twenty-four jackets means 192 repetitions. A single easy squeeze tells only part of the story.",
+          "When the left hand helps squeeze, the fabric loses its support.",
+          "A break restores accuracy briefly. Repeated slipping suggests trying a different tool.",
+          "Pressing down on a long lever leaves the other hand free to steady the cloth.",
+          "Allow for fitting, samples and final checks when choosing tools for batches and repairs."
         ],
         "mapping": [
-          "At first → One hand steadies the cloth while the other squeezes.",
-          "A different tool → Setup takes time. The lever lets the left hand stay with the fabric."
+          "Workload → At the decision point, nine jackets still needed seventy-two snaps.",
+          "Fit between tool and movement → With both hands on the pliers, the worker borrowed the driver’s hand for the hem.",
+          "Different demands → The press finished the batch. The pliers still travelled in the repair kit."
         ],
-        "boundary": "Breaks, pace and inspection also affect results. Half a day tells us little about long-term effects.",
+        "boundary": "Breaks, pace and inspection also affect results. One short trial tells us little about long-term effects.",
         "reflection": "What would you look for in a peeler for a single apple at home and a crate of apples in a cafeteria?"
       },
       "referencesZh": [
@@ -1579,41 +1689,51 @@
       "overallZh": "一整块板是岑宁原来选的做法。能装车、搭得快、从台下看连贯，才是方案得经得住的检验。",
       "overall": "A one-piece top was Nina’s first design. The set still had to fit the van, go up in time and read as one arch from the audience.",
       "moduleZh": {
-        "intro": "兔耳、车门，还有十五分钟",
-        "diagramTitle": "拱门要通过哪些考验？",
+        "intro": "兔耳朵不能撞，拱门要装进车，还有哪一条不能漏？",
+        "diagramTitle": "怎样把必须做到的事和可换的做法分开",
         "diagramSteps": [
-          "排练",
-          "装车",
-          "换场"
+          "列出硬条件",
+          "查清条件来源",
+          "改变结构",
+          "实测遗漏的限制",
+          "改过再逐项检查"
         ],
         "diagramStepNotes": [
-          "缩窄后两只兔子没法一起探头。",
-          "分段能进车，整幅布能遮缝。",
-          "标号后，两名演员这次用了十三分钟，导演又从第一排检查外观。"
+          "容得下两只兔子，装得进车，十五分钟内搭好，第一排看不见缝。",
+          "问导演要什么效果，确认整块板只是实现效果的一种想法。",
+          "梁分段运输，外面覆整幅花布，分别照顾通行和外观。",
+          "从卸车开始计时，找出认接头花掉的时间。",
+          "标号后重测时间，换座看接缝，再让两只兔子同时探头。"
         ],
         "mapping": [
-          "排练 → 缩窄后两只兔子没法一起探头。",
-          "换场 → 标号后，两名演员这次用了十三分钟，导演又从第一排检查外观。"
+          "约束冲突 → 缩窄门洞，两对兔耳朵就撞到一起。",
+          "自加的限制 → 图纸上的“整块”是设计者自己的笔迹。",
+          "一次验证 → 同两名演员先用十九分钟，标号后这次用十三分钟。"
         ],
         "boundary": "换场地、换车或换搭台人，都可能需要重新测试。",
         "reflection": "想给出租屋做书桌，哪些条件非满足不可？喜欢的造型可以怎么改？"
       },
       "module": {
-        "intro": "Rabbit ears, a van door and fifteen minutes",
-        "diagramTitle": "Putting the arch to the test",
+        "intro": "Keep the ears apart and get the arch into the van. What else has to work?",
+        "diagramTitle": "Which requirements are fixed and which ideas can change?",
         "diagramSteps": [
-          "Rehearsal",
-          "Loading",
-          "Scene change"
+          "List the conditions",
+          "Check their source",
+          "Change the structure",
+          "Test the overlooked limit",
+          "Recheck each condition"
         ],
         "diagramStepNotes": [
-          "A narrower opening leaves too little room for both rabbits.",
-          "Sections fit through the van door. One fabric cover hides the joins.",
-          "With numbers the pair finish in thirteen minutes on this attempt. The director checks the view from the front row."
+          "Fit both rabbits, fit the van, assemble within fifteen minutes and hide joins from the front row.",
+          "Ask about the intended effect. A single board is one possible way to achieve it.",
+          "Separate beams fit through the door. One patterned cover keeps the surface continuous.",
+          "Time the work from unloading and notice how long matching the ends takes.",
+          "Number the sections, time another build, inspect from several seats and try both rabbits."
         ],
         "mapping": [
-          "Rehearsal → A narrower opening leaves too little room for both rabbits.",
-          "Scene change → With numbers the pair finish in thirteen minutes on this attempt. The director checks the view from the front row."
+          "Competing requirements → Narrowing the opening made two pairs of ears collide.",
+          "A self-imposed limit → The designer recognised the handwriting on the one-piece requirement.",
+          "One timed trial → The same actors took nineteen minutes at first and thirteen on the numbered attempt."
         ],
         "boundary": "A different venue, vehicle or crew might call for another trial.",
         "reflection": "Which conditions must a desk in a rented room meet? Which parts of your favorite design could change?"
@@ -1716,40 +1836,50 @@
       "overall": "Spotting seven-thirty is only the first step. Finding the floor on that same row completes the search.",
       "moduleZh": {
         "intro": "目光从七点半移到哪儿？",
-        "diagramTitle": "入口板上的两种读法",
+        "diagramTitle": "怎样让目光从时间走到正确的楼层",
         "diagramSteps": [
-          "先看时间",
-          "接着读串",
-          "顺着一行读"
+          "先问读者要找什么",
+          "突出起点",
+          "靠近相关信息",
+          "拉开无关信息",
+          "从使用位置复看"
         ],
         "diagramStepNotes": [
-          "粗体让七点半先被看见。",
-          "两格的楼层靠得近，容易选错。",
-          "时间、讲座名和楼层放在一起，换楼层时也留在同一行。"
+          "从开场时间找到讲座地点，眼睛需要一条连续的阅读路线。",
+          "加粗数字能让时间先跳出来，接着看哪儿还靠排列。",
+          "把同场的时间、名称和楼层放在同一行，方便顺着读。",
+          "场次之间多留空，降低远处看不清细线时读串的机会。",
+          "站回验票台读几行，再换一张楼层卡试试。"
         ],
         "mapping": [
-          "先看时间 → 粗体让七点半先被看见。",
-          "顺着一行读 → 时间、讲座名和楼层放在一起，换楼层时也留在同一行。"
+          "突出却未分组 → 七点半很显眼，旁边两场的楼层却挨在一起。",
+          "观看距离 → 从验票台看，二楼和三楼之间的格线几乎消失。",
+          "更新后的检验 → 换厅后，黄帽子看了板子，把两根手指改成三根。"
         ],
         "boundary": "找开场时间和找艺术家照片是不同的任务，合用的排列取决于来看的人想做什么。",
         "reflection": "看一张比赛日程，你怎样确认开赛时间和场地没有读串？"
       },
       "module": {
         "intro": "Where does your eye go after 7:30?",
-        "diagramTitle": "Reading the board",
+        "diagramTitle": "Leading the eye from time to the right floor",
         "diagramSteps": [
-          "A starting point",
-          "A wrong turn",
-          "A path across"
+          "Identify the reader’s task",
+          "Emphasise the entry point",
+          "Group related details",
+          "Separate other entries",
+          "Return to the viewing point"
         ],
         "diagramStepNotes": [
-          "The bold time stands out.",
-          "Nearby numbers belong to different talks.",
-          "Time, title and floor share a row even after the room changes."
+          "Finding a talk by time requires a clear path from the start time to the location.",
+          "Bold numbers make the time easy to spot. Arrangement guides the next glance.",
+          "Keep the time, title and floor of one talk close on a single row.",
+          "Extra space between talks helps when fine rules disappear at a distance.",
+          "Read several rows from the ticket desk and try changing a floor card."
         ],
         "mapping": [
-          "A starting point → The bold time stands out.",
-          "A path across → Time, title and floor share a row even after the room changes."
+          "Emphasis without grouping → 7:30 stood out beside two neighbouring floor numbers.",
+          "Viewing distance → From the desk the line between floors two and three almost disappeared.",
+          "A test after an update → After the room change the visitor in the yellow hat checked the board and raised a third finger."
         ],
         "boundary": "Looking for a time and looking for an artist’s portrait are different tasks. An effective layout depends on who needs what.",
         "reflection": "How would you check whether the start time on a sports schedule belongs to the right court?"
@@ -1866,41 +1996,51 @@
       "overallZh": "看清腿和椅子，有时只需要看清它们之间那一小块纸是什么形。",
       "overall": "Seeing where the leg ends and the chair begins can depend on the shape of one small patch of paper.",
       "moduleZh": {
-        "intro": "同一弯月牙勾出两道边",
-        "diagramTitle": "门口看见的舞者",
+        "intro": "鞋带刻得更清楚了，脚为什么还像粘在椅子上？",
+        "diagramTitle": "一道空隙怎样画出两条轮廓",
         "diagramSteps": [
-          "走远一点",
-          "试一弯白",
-          "控制形状"
+          "从远处看整体",
+          "找共用的边",
+          "试空隙的大小",
+          "把选择做进木版",
+          "退回观看距离"
         ],
         "diagramStepNotes": [
-          "鞋带很细，鞋跟与椅腿却连成一条。",
-          "空隙的一边属于鞋跟，另一边属于椅子。",
-          "胳膊下白块太大，外套也跟着缺了一角。"
+          "大块黑形粘在一起，细小鞋带仍难说明哪一截是脚。",
+          "把鞋跟与椅腿之间的空隙当作一个形状，沿两边分别看。",
+          "细月牙能分出两道轮廓，另一处太大的白块却会削掉外套。",
+          "让选定的小块低于上墨的表面，印出来就露出纸色。",
+          "挂起印样，从门口再看鞋跟与椅腿、衣角与椅背是否分得开。"
         ],
         "mapping": [
-          "走远一点 → 鞋带很细，鞋跟与椅腿却连成一条。",
-          "控制形状 → 胳膊下白块太大，外套也跟着缺了一角。"
+          "正形混在一起 → 妹妹把鞋带的蝴蝶结认成了椅子上的装饰。",
+          "负形改变邻边 → 手臂下的大块白让腰缺了角，换成小三角才保住衣形。",
+          "空隙的颜色 → 脚跟下面那道弯透出的是纸本来的米白。"
         ],
         "boundary": "负空间不一定是白色。还要在实际观看的距离和大小下检查。",
         "reflection": "设计一只叼着树枝的鸟的剪影，哪几处空隙能让人看清树枝？"
       },
       "module": {
-        "intro": "Two edges from one crescent",
-        "diagramTitle": "A dancer seen from the doorway",
+        "intro": "The laces look clearer. Why does the foot still seem stuck to the chair?",
+        "diagramTitle": "How one gap can draw two outlines",
         "diagramSteps": [
           "Step back",
-          "Try a crescent",
-          "Watch the shape"
+          "Find the shared edges",
+          "Vary the size",
+          "Transfer the choice to the block",
+          "Step back again"
         ],
         "diagramStepNotes": [
-          "The laces are there but the heel meets the chair leg.",
-          "One side outlines the heel, the other the chair.",
-          "Too much space under the arm takes a bite out of the coat."
+          "When large dark shapes merge, even a detailed lace may fail to identify the foot.",
+          "Treat the gap between heel and chair leg as a shape and trace its two sides.",
+          "A narrow crescent separates two outlines. A large patch elsewhere cuts into the coat.",
+          "Lower the chosen areas beneath the inked surface so the paper colour shows through.",
+          "From the doorway, check the heel against the chair leg and the hem against the chair back."
         ],
         "mapping": [
-          "Step back → The laces are there but the heel meets the chair leg.",
-          "Watch the shape → Too much space under the arm takes a bite out of the coat."
+          "Positive shapes merging → The dancer mistook the bow on her shoe for decoration on the chair.",
+          "Negative space reshaping an edge → A large patch took a bite out of the waist. A small triangle preserved the coat.",
+          "Colour of the gap → The curve under the heel showed the original cream of the paper."
         ],
         "boundary": "Negative space can be any color. Check the image at the size and distance people will actually see.",
         "reflection": "In a silhouette of a bird carrying a twig, which gaps could make the twig easier to see?"
@@ -2004,41 +2144,51 @@
       "overallZh": "书让读者挑选翻页的时间，站台屏让观众随时加入。一条蓝线在两处要承担不同的任务。",
       "overall": "A book lets you decide when to turn the page. A platform screen lets you join at any point. The blue line has a different job in each.",
       "moduleZh": {
-        "intro": "翻书的人和等车的人",
-        "diagramTitle": "同一根蓝线",
+        "intro": "在家看得见的三朵花，到站台上怎么找不着了？",
+        "diagramTitle": "折页书上好用的线索，搬到站台怎样变",
         "diagramSteps": [
-          "在手里",
-          "隔着铁轨",
-          "从中间看"
+          "分析原来的观看方式",
+          "找出新限制",
+          "调整细节大小",
+          "重排时间和顺序",
+          "换入口再试"
         ],
         "diagramStepNotes": [
-          "读者可以停下、凑近，再翻页。",
-          "小花看不清，画面会自己翻过去。",
-          "放大的壶和首尾相接的蓝线让人容易接着看。"
+          "读者能自己翻页、靠近细节、在喜欢的地方停下。",
+          "站台隔着铁轨，画面会自己换，路人随时可能抬头。",
+          "把水壶放大，保留远看能辨认的轮廓，把小花留给书。",
+          "让蓝线连着走、首尾相接，从中间看也能继续追。",
+          "两个人从不同画面看起，检查都能否跟着线找到海。"
         ],
         "mapping": [
-          "在手里 → 读者可以停下、凑近，再翻页。",
-          "从中间看 → 放大的壶和首尾相接的蓝线让人容易接着看。"
+          "读者控制节奏 → 爸爸在书里凑近水壶，一朵朵数花。",
+          "媒介与现场 → 站台上三朵花糊成一个灰点，楼梯已经换上来。",
+          "多个观看起点 → 二十四秒的一圈，爸爸从屋顶看，画家从水壶看。"
         ],
         "boundary": "可暂停的近距离屏幕又有不同的条件。循环也未必适合需要严格顺序的作品。",
         "reflection": "把报纸里的连环画搬到商场外墙，你会先站在哪儿看？"
       },
       "module": {
-        "intro": "Reading a book and waiting for a train",
-        "diagramTitle": "One blue line",
+        "intro": "What happened to the three flowers Dad could see so clearly at home?",
+        "diagramTitle": "What changes when a foldout book moves to a station screen?",
         "diagramSteps": [
-          "In your hands",
-          "Across the tracks",
-          "Halfway through"
+          "Study the original encounter",
+          "Find the new constraints",
+          "Adjust the scale",
+          "Rework the sequence",
+          "Try different entry points"
         ],
         "diagramStepNotes": [
-          "Stop, lean closer and turn the page at will.",
-          "The flowers blur and the page changes on its own.",
-          "A large kettle and a continuous line help a newcomer follow along."
+          "Readers can turn pages, lean closer and linger over favourite details.",
+          "Across two tracks the pictures advance by themselves. A passer-by may look up at any moment.",
+          "Enlarge the kettle for recognition at a distance and leave the tiny flowers in the book.",
+          "A continuous blue line looping back to its start gives late arrivals a path to follow.",
+          "Start at different pictures and check whether both viewers can follow the line to the sea."
         ],
         "mapping": [
-          "In your hands → Stop, lean closer and turn the page at will.",
-          "Halfway through → A large kettle and a continuous line help a newcomer follow along."
+          "Reader control → Dad leaned into the book to count the flowers one by one.",
+          "Medium and setting → On the platform three flowers blurred into one grey dot as the stairs appeared.",
+          "Multiple starting points → In the twenty-four-second loop Dad began at the roof and the artist at the kettle."
         ],
         "boundary": "A nearby screen with playback controls offers different possibilities. Some works need a fixed sequence.",
         "reflection": "Where would you stand to test a comic strip adapted for a shopping center wall?"

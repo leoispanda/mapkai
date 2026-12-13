@@ -59,40 +59,50 @@
       },
       "module": {
         "intro": "Two people could bring the boat home. What did Ji Heng need to do on his own?",
-        "diagramTitle": "Three ticks earned in a classroom",
+        "diagramTitle": "What has to be in place to sail alone?",
         "diagramSteps": [
-          "Sailing together",
-          "Back on the boat",
-          "Out alone again"
+          "Set the goal",
+          "Separate the skills",
+          "Check the setting",
+          "Locate the gap",
+          "Put skills together"
         ],
         "diagramStepNotes": [
-          "Ji Heng read the chart. His partner handled the ropes.",
-          "The instructor’s knot held. Both of Ji Heng’s attempts with the same rope slipped.",
-          "He’d practised under different conditions and shortened sail earlier on the second trip."
+          "Round the lighthouse and return without a partner to take over.",
+          "A chart locates the shallows. Handling sails and ropes helps keep the boat on course.",
+          "Three ticks record only the classroom test with a dry rope.",
+          "Trying the same wet rope aboard reveals a skill that still needs work.",
+          "After practice under varied conditions, try the whole passage again."
         ],
         "mapping": [
-          "Sailing together → Ji Heng read the chart. His partner handled the ropes.",
-          "Out alone again → He’d practised under different conditions and shortened sail earlier on the second trip."
+          "A gap hidden by teamwork → While Ji Heng studied the chart, his partner handled the ropes.",
+          "An isolated check → The instructor’s knot held. The end crept out on both of Ji Heng’s attempts.",
+          "Combined performance → On the second trip the knot held and he took in sail well before the red buoy."
         ],
         "boundary": "Wind and sail handling also mattered. Tying the knot was one part of the task.",
         "reflection": "A partner always sets up your exhibition stand. What would you try before going solo?"
       },
       "moduleZh": {
         "intro": "以前两个人能把船开回来。季衡一个人要补上哪一手？",
-        "diagramTitle": "三个钩都打在了教室里",
+        "diagramTitle": "从独自出航倒推先要会什么",
         "diagramSteps": [
-          "一起出航",
-          "换到船上",
-          "独自再试"
+          "明确目标",
+          "拆开本领",
+          "查练习条件",
+          "找薄弱处",
+          "合起来再试"
         ],
         "diagramStepNotes": [
-          "季衡看图，搭档照管绳子。",
-          "同一根湿绳，教练系得住，季衡连着两次没系住。",
-          "几周里他变着条件练，复试时还提早收小了帆。"
+          "一个人绕过灯塔再回港，全程都要自己应付。",
+          "看图能找到浅滩，管好帆和绳才能照路线走。",
+          "三个对勾只记录了在教室里用干绳打结的表现。",
+          "换到船上用同一根湿绳试，才能看出哪一手还欠火候。",
+          "变换条件练熟后，在出航时连同其他本领一起用。"
         ],
         "mapping": [
-          "一起出航 → 季衡看图，搭档照管绳子。",
-          "独自再试 → 几周里他变着条件练，复试时还提早收小了帆。"
+          "分工遮住的缺口 → 以往季衡一低头看图，绳子就归搭档了。",
+          "单项检验 → 教练一拉绳结没动，季衡两次都让绳头滑了出来。",
+          "综合运用 → 复试绳结稳了，他还没到红浮标就收小了帆。"
         ],
         "boundary": "这一趟的成功还跟风况和操帆有关。会系湿绳只是其中一项本领。",
         "reflection": "一直由同伴布置展台，换你独自参展，最想提前试哪一步？"
@@ -199,40 +209,50 @@
       },
       "module": {
         "intro": "The bell told them when to swap. What would earn A-Lan a lesson in swans?",
-        "diagramTitle": "Why Mei wanted two more shots",
+        "diagramTitle": "What counts as a reliable espresso pour?",
         "diagramSteps": [
-          "Set a target",
-          "Find the snag",
-          "Come back to it"
+          "Set a clear standard",
+          "Observe the gap",
+          "Choose a focus",
+          "Adapt the practice",
+          "Repeat the test"
         ],
         "diagramStepNotes": [
-          "Two even shots within the time range, then two more after doing something else.",
-          "The first drops kept coming from the right. The tape reminded A-Lan to check her wrist and elbow as she pressed.",
-          "She returned to the machine on her own. Both shots met the original standard."
+          "Even flow in 26 to 30 seconds, with two good shots in a row on each of two turns.",
+          "The timer shows speed. The first drops suggest where to look next.",
+          "Compare pours on the same machine and inspect the pressed coffee for a dip.",
+          "Use tape as a cue to level the wrist and allow time to adjust the stance.",
+          "After another task, meet the original standard independently before moving on."
         ],
         "mapping": [
-          "Set a target → Two even shots within the time range, then two more after doing something else.",
-          "Come back to it → She returned to the machine on her own. Both shots met the original standard."
+          "Turns and mastery → The bell rang after one good shot. On A-Lan’s next turn the timing varied wildly.",
+          "Targeted feedback → Mei drew attention to the first drops on the right, where the coffee bed dipped.",
+          "Later use → Saturday’s first order took 28.4 seconds, with two fine streams side by side."
         ],
         "boundary": "The café devised this test for one espresso. Handling several orders in a rush takes other skills too.",
         "reflection": "When is a piano accompaniment ready? If the left hand keeps falling behind, how would you practise and test it again?"
       },
       "moduleZh": {
         "intro": "铃响了该换人，什么时候才轮得到学天鹅？",
-        "diagramTitle": "梅姐为什么还要两杯",
+        "diagramTitle": "怎样知道这杯浓缩做稳了",
         "diagramSteps": [
-          "先约好",
-          "找到偏差",
-          "隔一会儿再做"
+          "先定过关条件",
+          "观察差距",
+          "找出练习重点",
+          "按需要调整",
+          "照原标准重试"
         ],
         "diagramStepNotes": [
-          "连续两杯出得匀、时间合格，做过别的事回来还得再做两杯。",
-          "右边总先滴。白胶带提醒阿岚留心压粉时手腕和胳膊肘的位置。",
-          "她自己回到机器前，后两杯也达到了原先的标准。"
+          "两边流得匀，用时二十六到三十秒，前后两轮各连做对两杯。",
+          "秒表能看出快慢，先从哪边滴还能提示该往哪儿查。",
+          "比较同机出液和粉面高低，先查压粉的动作。",
+          "用白胶带提醒手腕放平，再给自己时间调整站姿。",
+          "中间做点别的事，回来独自做成第二轮再学下一项。"
         ],
         "mapping": [
-          "先约好 → 连续两杯出得匀、时间合格，做过别的事回来还得再做两杯。",
-          "隔一会儿再做 → 她自己回到机器前，后两杯也达到了原先的标准。"
+          "轮班与掌握 → 第一杯合格时铃响了，再轮到阿岚却忽快忽慢。",
+          "针对性反馈 → 梅姐让她看底下，右边连着两次先滴，低头一看，压过的粉面右边也低。",
+          "换时再现 → 星期六第一张单，两条咖啡线一起落下，用了二十八点四秒。"
         ],
         "boundary": "这是店里给这一款咖啡定的考法。过了这一关，忙时同时照顾好几张单子还得另练。",
         "reflection": "学一段钢琴伴奏，怎样才算练熟了？要是左手总慢半拍，你会怎么练、怎么再试？"
@@ -255,6 +275,26 @@
           "citation": "Kulik, C.-L. C., Kulik, J. A., & Bangert-Drowns, R. L. (1990). Effectiveness of Mastery Learning Programs: A Meta-Analysis. Review of Educational Research, 60(2), 265–299.",
           "url": "https://doi.org/10.3102/00346543060002265",
           "use": "Meta-analysis of 108 controlled evaluations; reports generally positive but variable effects, increased time on task, and possible completion-rate costs in self-paced college programs."
+        }
+      ],
+      "referencesZh": [
+        {
+          "id": "bloom-1968",
+          "citation": "Bloom, B. S. (1968). Learning for Mastery. Evaluation Comment, 1(2), 1–12.",
+          "url": "https://eric.ed.gov/?id=ED053419",
+          "use": "掌握学习如何把学习所需的时间和教学条件纳入考虑。"
+        },
+        {
+          "id": "bloom-1984",
+          "citation": "Bloom, B. S. (1984). The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring. Educational Researcher, 13(6), 4–16.",
+          "url": "https://doi.org/10.3102/0013189X013006004",
+          "use": "辅导、纠正性反馈和练习时间怎样影响学习。"
+        },
+        {
+          "id": "kulik-kulik-bangert-drowns-1990",
+          "citation": "Kulik, C.-L. C., Kulik, J. A., & Bangert-Drowns, R. L. (1990). Effectiveness of Mastery Learning Programs: A Meta-Analysis. Review of Educational Research, 60(2), 265–299.",
+          "url": "https://doi.org/10.3102/00346543060002265",
+          "use": "对多项掌握学习研究的分析，说明效果及所需时间会有差异。"
         }
       ]
     },
@@ -316,41 +356,51 @@
         "openMajor": 0
       },
       "module": {
-        "intro": "One sister reached for her phone. The other guided her hand under the dough.",
-        "diagramTitle": "Same hands, different kitchens",
+        "intro": "My sister wanted to write down a time. I guided her hand under the dough.",
+        "diagramTitle": "What travels from one kitchen to another?",
         "diagramSteps": [
-          "At the hotel",
-          "In the small bakery",
-          "Another morning"
+          "Recall the routine",
+          "Notice new conditions",
+          "Find a useful cue",
+          "Adapt the routine",
+          "Check the result"
         ],
         "diagramStepNotes": [
-          "In the cool prep room, the timer and the feel of the dough usually agreed.",
-          "When the timer rang, the dough felt firm but the butter bulged at the edge.",
-          "It took seven more minutes that day before the two bent together."
+          "In the old prep room, dough and butter usually bent together when the timer rang.",
+          "An oven nearby and a fridge opened often can change what the same wait delivers.",
+          "Lift a corner to see how the dough and butter bend together.",
+          "Wait for a similar bend, then roll a small portion first.",
+          "Look inside for layers and judge readiness afresh the next day."
         ],
         "mapping": [
-          "At the hotel → In the cool prep room, the timer and the feel of the dough usually agreed.",
-          "Another morning → It took seven more minutes that day before the two bent together."
+          "A routine falls short → Thirty-six croissants timed by phone sat in a puddle of butter.",
+          "A revealing contrast → The dough was firm while butter bulged at the edge.",
+          "A skill worth passing on → Instead of memorising twenty-seven minutes, the next baker learns how to check the dough by touch."
         ],
         "boundary": "Several things could have made the first batch leak. Seven extra minutes was a choice for one morning.",
         "reflection": "You move a plant you used to water weekly to a sunnier balcony. How would you decide when to water it?"
       },
       "moduleZh": {
-        "intro": "姐姐想记下一个时间。妹妹却把她的手放到了面团底下。",
-        "diagramTitle": "同一双手，两间厨房",
+        "intro": "姐姐想记下一个时间，我却把她的手放到了面团底下。",
+        "diagramTitle": "换个厨房，哪些经验还管用",
         "diagramSteps": [
-          "在酒店",
-          "换到小店",
-          "再试一回"
+          "回看老办法",
+          "辨别新条件",
+          "提取判断依据",
+          "调整做法",
+          "核查结果"
         ],
         "diagramStepNotes": [
-          "凉快的准备间里，二十分钟和合适的手感经常同时出现。",
-          "闹铃响了，面皮还结实，黄油却一挤就鼓出来。",
-          "第二天又多等了七分钟。决定动手的是两样东西弯起来的样子。"
+          "在原来的准备间，闹铃响时面皮和黄油通常能一起弯。",
+          "烤炉近，柜门常开，等得一样久也可能得到不同手感。",
+          "掀起面团一角，直接看面皮和黄油弯起来是否协调。",
+          "先等到两样能一起弯，再小批取出试擀。",
+          "掰开看层次，隔天再按实际状态决定何时动手。"
         ],
         "mapping": [
-          "在酒店 → 凉快的准备间里，二十分钟和合适的手感经常同时出现。",
-          "再试一回 → 第二天又多等了七分钟。决定动手的是两样东西弯起来的样子。"
+          "旧经验失灵 → 照手机倒计时做的三十六只羊角包，底下汪着油。",
+          "关键线索 → 面皮还很结实，黄油却从边上鼓出来。",
+          "迁移的本领 → 姐姐要记二十七分钟，我拉她的手托住面团。"
         ],
         "boundary": "头一盘漏油可能有好几个原因。多等七分钟也只是那天的选择。",
         "reflection": "换了个日照更长的阳台，原来每周浇一次水的花，你会怎么判断该不该浇？"
@@ -373,6 +423,26 @@
           "citation": "Perkins, D. N., & Salomon, G. (1992). Transfer of Learning. International Encyclopedia of Education, 2nd ed. Pergamon Press.",
           "url": "https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf",
           "use": "Explains positive/negative, near/far transfer and teaching strategies that connect contexts."
+        }
+      ],
+      "referencesZh": [
+        {
+          "id": "barnett-ceci-2002",
+          "citation": "Barnett, S. M., & Ceci, S. J. (2002). When and Where Do We Apply What We Learn? A Taxonomy for Far Transfer. Psychological Bulletin, 128(4), 612–637.",
+          "url": "https://doi.org/10.1037/0033-2909.128.4.612",
+          "use": "从学习内容和应用情境的变化理解迁移距离。"
+        },
+        {
+          "id": "bransford-schwartz-1999",
+          "citation": "Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, 24, 61–100.",
+          "url": "https://doi.org/10.3102/0091732X024001061",
+          "use": "迁移还包括为以后学习新知识做准备。"
+        },
+        {
+          "id": "perkins-salomon-1992",
+          "citation": "Perkins, D. N., & Salomon, G. (1992). Transfer of Learning. International Encyclopedia of Education, 2nd ed. Pergamon Press.",
+          "url": "https://openlab.citytech.cuny.edu/fywpd/files/2020/01/transferoflearning.pdf",
+          "use": "正负迁移、远近迁移和帮助学生联系不同情境的教学策略。"
         }
       ]
     },
@@ -433,40 +503,50 @@
       },
       "module": {
         "intro": "How did a word she knew so well become a different one in the bakery window?",
-        "diagramTitle": "From knowing the sound to recognizing the word",
+        "diagramTitle": "Linking the sound of cash to its spelling",
         "diagramSteps": [
-          "Guessing",
-          "Following the sounds",
-          "Meeting it again"
+          "Recall the meaning",
+          "Hear the parts",
+          "Match the spelling",
+          "Blend and connect",
+          "Recognise it again"
         ],
         "diagramStepNotes": [
-          "Cash and card both start with ca. Guessing the rest cost her a trip to the cash machine.",
-          "Three sounds match c, a and sh. The last two letters represent a single sound.",
-          "After several encounters, she read cash before she could lift her hand."
+          "Start with what the familiar spoken word cash means.",
+          "Say the word slowly and listen for three sounds in sequence.",
+          "Line them up with c, a and sh. The last two letters represent one sound.",
+          "Put the sounds together and recognise the word the shop assistant used for money.",
+          "Repeated encounters help the spelling bring its sound and meaning to mind more quickly."
         ],
         "mapping": [
-          "Guessing → Cash and card both start with ca. Guessing the rest cost her a trip to the cash machine.",
-          "Meeting it again → After several encounters, she read cash before she could lift her hand."
+          "A guess from partial cues → The reader supplied rd after ca and waited with a card in hand.",
+          "A sound and a letter group → The teacher circled sh as the reader made the little shushing sound.",
+          "Rapid recall → At the market the assistant’s voice came to mind before the reader could trace a letter."
         ],
         "boundary": "This was one familiar word. Unfamiliar words and difficult handwriting might still slow her down.",
         "reflection": "How could you find out which letters go together in a word you can say but can’t read yet?"
       },
       "moduleZh": {
         "intro": "听得懂的词，为什么写在店门口却读成了另一个？",
-        "diagramTitle": "从听懂到一眼认出",
+        "diagramTitle": "把听得懂的 cash 和眼前的字连起来",
         "diagramSteps": [
-          "只看开头",
-          "边指边读",
-          "又见到它"
+          "唤起词义",
+          "听出各个音",
+          "对准拼写",
+          "连起来认读",
+          "遇见就再认"
         ],
         "diagramStepNotes": [
-          "cash 和 card 都以 ca 开头，猜后半截让她白跑了一趟。",
-          "熟悉的三个音分别对上 c、a 和 sh，最后两个字母合起来表示一个音。",
-          "一路上反复认读，到周五不必抬手就读出了 cash。"
+          "先想起听到 cash 时就明白的意思。",
+          "慢慢说这个词，分清开头、中间和末尾的三个音。",
+          "依次找到 c、a、sh，最后两个字母合起来写一个音。",
+          "把音连成一个词，再和店员说的“现金”联系起来。",
+          "多次从字形想起读音和意思，认这个词渐渐快起来。"
         ],
         "mapping": [
-          "只看开头 → cash 和 card 都以 ca 开头，猜后半截让她白跑了一趟。",
-          "又见到它 → 一路上反复认读，到周五不必抬手就读出了 cash。"
+          "只看开头的风险 → 扫到 ca 就补上 rd，拿着卡一直等刷卡机。",
+          "音和字母组的对应 → 读到像叫人安静的气声，老师把 sh 圈在一起。",
+          "快速提取 → 夜市那块牌子前，手还没抬，耳边已响起店员的声音。"
         ],
         "boundary": "这里只说她练过的这个词。新词或潦草的手写字可能还得仔细辨认。",
         "reflection": "遇到一个会说却不认得的英文词，你会怎样找出哪几个字母一起表示一个音？"
@@ -574,41 +654,51 @@
         "openMajor": 0
       },
       "module": {
-        "intro": "From a few rows away, the pile looked just about right.",
-        "diagramTitle": "Four marks on the wall",
+        "intro": "The pile looks just about right. What needs checking before signing for it?",
+        "diagramTitle": "Counting in ones, fives and rows of ten",
         "diagramSteps": [
           "Find the gap",
-          "Make rows",
-          "Check again"
+          "Think in rows",
+          "Check in smaller groups",
+          "Spot the shortfall",
+          "Rebuild the total"
         ],
         "diagramStepNotes": [
-          "The order called for 120 sacks. Eighty were ready, leaving forty to find.",
-          "Two groups of five made a row of ten. Only a complete row earned a mark.",
-          "The four marks accounted for forty sacks. Len checked the whole load one sack at a time on the hill."
+          "Subtract the eighty ready sacks from 120 to get forty still needed.",
+          "At ten per row, forty sacks make four rows.",
+          "Split each row into two fives, counting sacks filled with rice.",
+          "Five plus four makes nine. One more sack earns the last mark.",
+          "Add four rows to eight. Twelve tens make 120."
         ],
         "mapping": [
-          "Find the gap → The order called for 120 sacks. Eighty were ready, leaving forty to find.",
-          "Check again → The four marks accounted for forty sacks. Len checked the whole load one sack at a time on the hill."
+          "Limits of an estimate → The pile looked right until Dad offered the pen for a signature.",
+          "What counts as one → The plump sack went flat in a hug. It held no rice.",
+          "Two ways to check → The four marks tracked forty extra sacks. Len checked the entire load one sack at a time."
         ],
         "boundary": "An empty sack can fool a quick count. Knowing how many sacks contain rice still tells us little about their weight.",
         "reflection": "You want sixty dumplings and have four trays that usually hold twelve each. What would you check before making more?"
       },
       "moduleZh": {
-        "intro": "隔着几排看，鼓鼓囊囊的袋子可真不少。",
-        "diagramTitle": "墙上的四道记号",
+        "intro": "墙边这堆看着刚够，为什么还不能签字？",
+        "diagramTitle": "一袋、五袋和一排之间怎么换算",
         "diagramSteps": [
-          "看还差多少",
-          "用小组凑整排",
-          "再数一遍"
+          "找差额",
+          "换成整排",
+          "拆小核对",
+          "认出还差几袋",
+          "合回总数"
         ],
         "diagramStepNotes": [
-          "一百二十减八十，还得找四十袋。",
-          "每两个五袋凑成十袋，凑齐了才画一道。",
-          "四道记号对应四十袋米。到了山上，老许又逐袋点了一次。"
+          "一百二十袋减去已备好的八十袋，还缺四十袋。",
+          "十袋一排，四十袋可以看成四排。",
+          "每排分成两个五袋的小堆，核实装了米才算。",
+          "最后两堆五加四只有九，离画一道还差一袋。",
+          "四排添到八排上，十二个十就是一百二十。"
         ],
         "mapping": [
-          "看还差多少 → 一百二十减八十，还得找四十袋。",
-          "再数一遍 → 四道记号对应四十袋米。到了山上，老许又逐袋点了一次。"
+          "估数的限度 → 墙边那堆看着刚够，爸爸递笔时孩子却缩了手。",
+          "计数单位 → 鼓囊囊的袋子一抱就瘪，不能算进米袋里。",
+          "两种点法互查 → 墙上四道记号记新增的四十袋，老许逐袋数全船的米。"
         ],
         "boundary": "袋数只表示件数。空袋不能算成米，米有多重也得另称。",
         "reflection": "一家人要包六十只饺子，已有四盘，每盘通常十二只。你会先看哪儿，再决定还要包几只？"
@@ -729,40 +819,50 @@
       },
       "module": {
         "intro": "He had a photo of the time and place. How did he end up in the wrong room?",
-        "diagramTitle": "Two lines, two arrangements",
+        "diagramTitle": "Which line applies to today’s book club?",
         "diagramSteps": [
-          "Most Thursdays",
-          "Thursday the third",
-          "At Hall B"
+          "Define the task",
+          "Find the usual entry",
+          "Read the condition",
+          "Select the whole entry",
+          "Verify on arrival"
         ],
         "diagramStepNotes": [
-          "Six in Hall A was the usual plan.",
-          "The first Thursday of the month had its own entry. Seven in Hall B.",
-          "The sign on the door and the group checking names confirmed the meeting."
+          "Getting to the meeting means matching a particular date with its time and room.",
+          "The first line gives six on Thursdays in Hall A.",
+          "Another line gives a different arrangement for the first Thursday of each month.",
+          "Thursday the third qualifies, so both details change to seven in Hall B.",
+          "Check the event name and what the group is doing against the invitation."
         ],
         "mapping": [
-          "Most Thursdays → Six in Hall A was the usual plan.",
-          "At Hall B → The sign on the door and the group checking names confirmed the meeting."
+          "Missing information → Dad’s photo stopped at the words Hall A.",
+          "A clue on the spot → After an hour of dancing, nobody had taken out a book.",
+          "Using the rule again → For next week Dad chose Hall A again and arranged to meet his friend half an hour early."
         ],
         "boundary": "A poster gives the planned schedule. Last-minute changes still need checking.",
         "reflection": "Your ticket lists separate times for the last bus on weekdays and holidays. What else do you need to know?"
       },
       "moduleZh": {
         "intro": "爸爸仔细拍下了时间和地点，怎么还会走错？",
-        "diagramTitle": "两行字，两种安排",
+        "diagramTitle": "哪一行才管今天的读书会",
         "diagramSteps": [
-          "一般的周四",
-          "三号是周四",
-          "到了乙厅"
+          "确定要办的事",
+          "找通常安排",
+          "读全条件",
+          "按日期选整行",
+          "到场核实"
         ],
         "diagramStepNotes": [
-          "通常是晚六点，甲厅。",
-          "这是当月第一个周四，要连着读下面那行的晚七点、乙厅。",
-          "门上的活动名称和里面的点名声对上了。"
+          "要赴约，得把这一次的日期、时间和地点对起来。",
+          "周四晚六点在甲厅，是海报上先看到的那一行。",
+          "下面还写着每月第一个周四另有安排。",
+          "三号恰好是头一个周四，时间和厅号一起换成晚七点、乙厅。",
+          "查看活动名称和正在做的事，确认找到了约好的那一场。"
         ],
         "mapping": [
-          "一般的周四 → 通常是晚六点，甲厅。",
-          "到了乙厅 → 门上的活动名称和里面的点名声对上了。"
+          "信息缺失 → 爸爸的照片到“甲厅”就截住了。",
+          "现实提醒 → 大家跳了一小时舞，始终没人掏书。",
+          "重新应用 → 给老张约下周见面时，爸爸又选回甲厅，特意早到半小时。"
         ],
         "boundary": "海报告诉人预定的安排。临时改动还得看当天的消息。",
         "reflection": "票上同时写着平日和假日的末班车时间，你还要查哪件事？"
@@ -874,42 +974,52 @@
       },
       "module": {
         "intro": "Did a frown mean it was time to explain the bowl again?",
-        "diagramTitle": "Two ways of judging a tour",
+        "diagramTitle": "How can a guide tell when to move on?",
         "diagramSteps": [
-          "Reading faces",
-          "Testing an idea",
-          "Acting on the answers"
+          "Set two goals",
+          "Question the assumption",
+          "Ask for evidence",
+          "Check other causes",
+          "Adjust the plan"
         ],
         "diagramStepNotes": [
-          "Extra explanations ate up the time for the workshop.",
-          "She set a stopping time and asked for choices. One visitor had been struggling with glare.",
-          "Visitors could pick neighbouring pieces, so she skipped another example."
+          "Help visitors identify neighbouring pieces and leave time for them to try the workshop.",
+          "Treating every frown as confusion can eat up the tour with extra explanations.",
+          "Have visitors point to the piece they would try next and say why.",
+          "Look from the visitor’s position to distinguish poor visibility from a gap in understanding.",
+          "When everyone can pick neighbours, skip the second example and leave on time."
         ],
         "mapping": [
-          "Reading faces → Extra explanations ate up the time for the workshop.",
-          "Acting on the answers → Visitors could pick neighbouring pieces, so she skipped another example."
+          "Cost of the old habit → Two bowls took forty minutes and six pairs of gloves went back in the drawer.",
+          "A prompt to self → The badge reminded the guide to ask first and stop at 10:40.",
+          "Evidence of understanding → The girl said Three and Five had lain side by side, then fitted them together in her gloves."
         ],
-        "boundary": "One good choice tells her little about whether she has explained the other steps well.",
+        "boundary": "Pointing out neighbours suggests this step made sense. Other parts of the explanation still need their own checks.",
         "reflection": "When showing someone how to use a camera, how would you decide when to hand it over?"
       },
       "moduleZh": {
         "intro": "有人皱眉，她该把刚才的话再讲一遍吗？",
-        "diagramTitle": "两次带团，两个判断",
+        "diagramTitle": "讲解员怎样判断该继续还是停下来",
         "diagramSteps": [
-          "凭表情猜",
-          "先试一问",
-          "根据回答调整"
+          "设好双重目标",
+          "检查自己的判断",
+          "换个检查办法",
+          "排查其他原因",
+          "按结果调整"
         ],
         "diagramStepNotes": [
-          "游客一皱眉就加讲，留给体验的时间没了。",
-          "限时之前先听游客怎样选。有人皱眉是因为玻璃反光。",
-          "大家能找出相邻的碎片，她就略过第二个例子。"
+          "让游客能挑相邻的碎片，也给动手体验留下时间。",
+          "把皱眉当成没听懂，可能会把时间全花在重讲上。",
+          "请游客自己指出下一块要试的碎片，说说理由。",
+          "走到游客的位置看看，区分看不清和听不明白。",
+          "大家都能找对相邻的两块，就省去第二个例子，按时出发。"
         ],
         "mapping": [
-          "凭表情猜 → 游客一皱眉就加讲，留给体验的时间没了。",
-          "根据回答调整 → 大家能找出相邻的碎片，她就略过第二个例子。"
+          "上回的代价 → 四十分钟只看了两只碗，六双手套全进了抽屉。",
+          "给自己的提醒 → 胸牌背面写着先问人家，十点四十停讲。",
+          "学会的线索 → 小姑娘说三号和五号原来挨着，戴上手套又把它们拼拢了。"
         ],
-        "boundary": "选对这两块，只能看出这一点讲清了。别的步骤还要另外检查。",
+        "boundary": "指出相邻碎片是听懂这一步的线索。别的步骤掌握到哪儿，还要分别检查。",
         "reflection": "帮朋友学用新相机时，你怎么知道可以把相机交给他了？"
       },
       "referencesZh": [
@@ -1018,40 +1128,50 @@
       },
       "module": {
         "intro": "Why reach for the microphone when her palms were still sweating?",
-        "diagramTitle": "I’ll do this one",
+        "diagramTitle": "How she came to believe she could finish",
         "diagramSteps": [
-          "Interrupted",
-          "Two experiences",
-          "Another noise"
+          "Name the doubt",
+          "Find evidence of success",
+          "Try the difficult part",
+          "Revise the expectation",
+          "Act while nervous"
         ],
         "diagramStepNotes": [
-          "Reading alone went smoothly, but she doubted she could finish after an interruption in public.",
-          "She completed a live announcement, then tried starting over in practice.",
-          "In a full station on Friday she paused and started again."
+          "She trusted her reading but doubted she could recover from an interruption in public.",
+          "Even with one traveller listening, finishing a live announcement alone gave her new evidence.",
+          "Arrange an interruption to find out what she can do after losing her place.",
+          "Having started over successfully gives her reason to expect she can handle a similar noise.",
+          "Volunteer in a crowded station and use the rehearsed response when interrupted."
         ],
         "mapping": [
-          "Interrupted → Reading alone went smoothly, but she doubted she could finish after an interruption in public.",
-          "Another noise → In a full station on Friday she paused and started again."
+          "Confidence depends on context → She never missed a word in practice but polished the timetable to avoid the microphone.",
+          "Success through her own action → After the desk thump she lost her place, began again and reached the platform number.",
+          "Pressure remains → After announcing the platform change she had to wipe sweat off the handle."
         ],
         "boundary": "Feeling able to finish tells her little about the accuracy of the message. She still checked the train and platform.",
         "reflection": "What interruption would worry you most during a presentation? What experience would make you feel able to continue?"
       },
       "moduleZh": {
         "intro": "紧张得手心出汗，她为什么还敢去抢话筒？",
-        "diagramTitle": "这条我来",
+        "diagramTitle": "从怕接话筒到觉得自己能播完",
         "diagramSteps": [
-          "被打断",
-          "有过两次经验",
-          "再有响声"
+          "说清担心的事",
+          "找到成功经验",
+          "试最怕的情形",
+          "更新判断",
+          "带着紧张行动"
         ],
         "diagramStepNotes": [
-          "在练习室里很顺，一到现场却怕自己又接不上。",
-          "深夜独自播完，又在练习时试过从头再来。",
-          "周五的车站挤满了人。她停了一停，重新开口。"
+          "对顺着稿子读有把握，对当众被打断后能否接着读却没底。",
+          "哪怕只有一位旅客，独自播完一次也给了她新的依据。",
+          "请人故意打断，试试丢了行还能怎样念完。",
+          "练过从头再来，她有理由相信自己能应付类似的响声。",
+          "面对人群主动接下话筒，遇到干扰再用试过的办法从头播。"
         ],
         "mapping": [
-          "被打断 → 在练习室里很顺，一到现场却怕自己又接不上。",
-          "再有响声 → 周五的车站挤满了人。她停了一停，重新开口。"
+          "信心有情境 → 练习室里从没丢过字，组长一递话筒她却去擦时刻表。",
+          "亲手办到 → 桌子一响她又丢了行，这回从头念到了站台号。",
+          "仍有压力 → 播完换站台的消息，话筒柄上全是汗。"
         ],
         "boundary": "敢播完和消息准确是两件事。每回她仍要核对车次和站台。",
         "reflection": "独自讲解时你最担心哪次意外？哪种经历会让你觉得自己能接着讲？"
@@ -1162,40 +1282,50 @@
       },
       "module": {
         "intro": "Where were the seven seconds that mattered most in a nineteen-minute job?",
-        "diagramTitle": "An eight-centimetre line",
+        "diagramTitle": "Focusing practice on the last eight centimetres",
         "diagramSteps": [
-          "Find the difficulty",
-          "Make feedback immediate",
-          "Return to the garment"
+          "Locate the difficulty",
+          "Shrink the practice unit",
+          "Seek precise feedback",
+          "Compare attempts",
+          "Return to the whole task"
         ],
         "diagramStepNotes": [
-          "She spent about seven seconds on the troublesome section of each skirt.",
-          "Frank pointed out her left hand. She adjusted her grip and speed and compared each seam with the ripple.",
-          "Four flat samples later, the zip lay flat on the skirt too. The hem still needed work."
+          "Check how flat the end of the zip lies. A skirt sewn faster may still have the same fault.",
+          "Use scraps of the same fabric to repeat a section of the same length.",
+          "Watch the left hand before the needle finishes to identify a movement worth changing.",
+          "Adjust grip and speed and compare each new seam with the old ripple.",
+          "After several flat samples, make a complete skirt and inspect both the practised section and the rest."
         ],
         "mapping": [
-          "Find the difficulty → She spent about seven seconds on the troublesome section of each skirt.",
-          "Return to the garment → Four flat samples later, the zip lay flat on the skirt too. The hem still needed work."
+          "Practice opportunities → Nearly forty minutes on two skirts allowed just fourteen seconds on the difficult part.",
+          "Feedback kept for later → The ripple came back one speed higher. That scrap stayed under her needle box.",
+          "Scope of improvement → The zip lay flat at the test, while one corner of the hem still curled up."
         ],
         "boundary": "Success on a section doesn’t guarantee a perfect garment. One ranking tells us little about long-term gains.",
         "reflection": "If you always stumble over the same part of a talk, which few seconds would you ask a friend to listen to closely?"
       },
       "moduleZh": {
         "intro": "十九分钟的活儿里，最需要练的是哪七秒？",
-        "diagramTitle": "八厘米的红线",
+        "diagramTitle": "把练习时间用到拉链末尾那八厘米",
         "diagramSteps": [
-          "找出难处",
-          "让反馈跟上动作",
-          "放回整件"
+          "定位难处",
+          "缩小练习单位",
+          "听取具体反馈",
+          "比较每次结果",
+          "回到完整任务"
         ],
         "diagramStepNotes": [
-          "每条裙子末尾只练到七秒左右。",
-          "师傅提醒她看左手。放松、调速之后，缝一块就同原来的波纹比一比。",
-          "四块碎布缝平后再做整条，拉链平了，裙摆还有问题。"
+          "用平不平来检查拉链末尾，整条裙子做得快也可能在这儿出错。",
+          "把同样的布裁成小块，反复缝同样长的一段。",
+          "观察针还没走完时左手在做什么，找出可以试改的动作。",
+          "变换扶布的力度和速度，把新缝线同原来的波纹比较。",
+          "连续几块缝平后再做整条，分别检查练过的部位和其他地方。"
         ],
         "mapping": [
-          "找出难处 → 每条裙子末尾只练到七秒左右。",
-          "放回整件 → 四块碎布缝平后再做整条，拉链平了，裙摆还有问题。"
+          "练习机会 → 做两条裙子将近四十分钟，难处只轮到十四秒。",
+          "留下反馈 → 调快一档就冒出小波浪，那块碎布被留在针线盒底下。",
+          "效果的范围 → 考试时拉链底下平了，裙摆还有个角翘着。"
         ],
         "boundary": "一段缝得好不保证整件没问题。一次名次也难说明练法的长期效果。",
         "reflection": "练演讲总在同一处卡住，下一轮你想让同伴专门听哪几秒？"
@@ -1296,43 +1426,53 @@
       "status": "approved",
       "moduleZh": {
         "intro": "明明窄了两厘米，书架怎么还得停下来？",
-        "diagramTitle": "铅笔尖走了一回",
+        "diagramTitle": "两厘米的余量为什么解释不了转弯",
         "diagramSteps": [
-          "量好尺寸",
-          "照原来的走",
-          "换个时机"
+          "说出原来的想法",
+          "碰到反例",
+          "让路径看得见",
+          "重建判断",
+          "用新判断试验"
         ],
         "diagramStepNotes": [
-          "门宽八十厘米，书架窄端七十八厘米。",
-          "在同一比例的图上试，后角经过的点穿进了墙里。",
-          "先多送进去一截再慢慢转，后角能绕开墙。现场也留了缝。"
+          "只比较门宽和书架窄端，就会预期窄两厘米足够通过。",
+          "前端进得去，后角却逼近对墙。单看门宽漏掉了什么？",
+          "按同一比例做模型，逐点记下后角转动时经过的地方。",
+          "既要容得下前端，也要给后角转弯留出空间，转向时机也会影响路线。",
+          "在图上把转弯推迟一点，按比例换回现场再检查间隙。"
         ],
         "mapping": [
-          "量好尺寸 → 门宽八十厘米，书架窄端七十八厘米。",
-          "换个时机 → 先多送进去一截再慢慢转，后角能绕开墙。现场也留了缝。"
+          "原有依据 → 卷尺量出门宽八十厘米，书架窄端七十八厘米。",
+          "引导观察 → 老师让她每挪一次就点一下，第三个点已经穿墙。",
+          "从图到实物 → 前端到蓝胶带才拐，后角和墙之间一直有道细缝。"
         ],
         "boundary": "模型只帮助找到一种可能的路线。实际走法还要看现场余量和搬运者的空间。",
-        "reflection": "同桌认为阴影一定跟物体一样大。你打算怎样让他试一试？"
+        "reflection": "同桌认为阴影一定跟物体一样大。怎样让他先试一试，再说说原来的想法变了没有？"
       },
       "module": {
         "intro": "How could two spare centimetres disappear?",
-        "diagramTitle": "The trip the pencil made",
+        "diagramTitle": "Why two spare centimetres cannot explain a turn",
         "diagramSteps": [
-          "Measure",
-          "Repeat the first move",
-          "Turn a little later"
+          "State the initial idea",
+          "Meet a counterexample",
+          "Make the path visible",
+          "Revise the idea",
+          "Test the revision"
         ],
         "diagramStepNotes": [
-          "An eighty-centimetre doorway and a seventy-eight-centimetre end.",
-          "On a scale drawing, the dots tracing the back corner went through the wall.",
-          "Moving further in before turning cleared the wall on paper. There was room on site too."
+          "Comparing the doorway with the narrow end suggests that two spare centimetres will suffice.",
+          "The front fits but the back corner approaches the opposite wall. What did that comparison miss?",
+          "Use a model drawn to one scale and mark successive positions of the back corner.",
+          "The front needs room to enter and the back needs room to swing. When the turn begins affects that path.",
+          "Try a later turn on paper, scale the distance back up and check the gap on site."
         ],
         "mapping": [
-          "Measure → An eighty-centimetre doorway and a seventy-eight-centimetre end.",
-          "Turn a little later → Moving further in before turning cleared the wall on paper. There was room on site too."
+          "Initial evidence → The tape showed an eighty-centimetre doorway and a seventy-eight-centimetre end.",
+          "Guided observation → The teacher asked for a dot after each move. Dot three went through the wall.",
+          "From model to object → They turned at the blue tape and a thin gap remained beside the back corner."
         ],
         "boundary": "A model suggests a possible route. Real clearances and space for the people moving the bookcase still matter.",
-        "reflection": "Your classmate thinks a shadow is always the size of the object. What could you let them try?"
+        "reflection": "A classmate thinks a shadow is always the size of the object. What could they try and then explain about their original idea?"
       },
       "referencesZh": [
         {
@@ -1428,40 +1568,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "红签上的字一直没变，切开两块泥能多知道什么？",
-        "diagramTitle": "四点以前的两次试验",
+        "diagramTitle": "从看见裂口到决定下一次怎么接",
         "diagramSteps": [
-          "照旧做",
-          "看着做",
-          "改变下一步"
+          "明确要查的地方",
+          "取得过程证据",
+          "给出可试的改法",
+          "再取证据",
+          "用结果做决定"
         ],
         "diagramStepNotes": [
-          "外面已经抹平，切开却有缝。",
-          "老师示范一面，小禾接着做另一面，再切开，缝短了。",
-          "她愿意迟一窑，给重接的地方留出时间慢慢干。"
+          "红签指出杯把根部，反复抹平外面却看不到接头里面。",
+          "用剩泥照旧接一次，切开试样看看两面有没有贴实。",
+          "根据里面的缝，老师示范划纹和刷泥浆，把另一面交给学生。",
+          "把新试样切开，对比缝隙还剩多长。",
+          "缝变短值得再试，小禾选择重接并留足晾干时间。"
         ],
         "mapping": [
-          "照旧做 → 外面已经抹平，切开却有缝。",
-          "改变下一步 → 她愿意迟一窑，给重接的地方留出时间慢慢干。"
+          "只有结果的局限 → 加厚杯把、多按一会儿，换来的红签还是那几个字。",
+          "反馈进入练习 → 老师刷了一面，把刷子递到小禾手里。",
+          "学习者的选择 → 三点五十五还赶得上交杯，她却取下了杯把。"
         ],
         "boundary": "试样只能帮助决定下一步。旧杯为何开裂和新杯烧得怎样都要另外查。",
         "reflection": "学生算对了一道分数题，你听到怎样的解释会决定换一道题再看看？"
       },
       "module": {
         "intro": "The tags all said the same thing. What else could a cut through two scraps tell them?",
-        "diagramTitle": "Two tests before four",
+        "diagramTitle": "From a visible crack to a decision about the next join",
         "diagramSteps": [
-          "The usual way",
-          "Another attempt",
-          "A new decision"
+          "Focus the question",
+          "Gather evidence in progress",
+          "Offer a change to try",
+          "Check again",
+          "Use the result"
         ],
         "diagramStepNotes": [
-          "The surface looked smooth. Inside, a gap remained.",
-          "The teacher demonstrated on one surface. Hannah prepared the other. The gap was shorter this time.",
-          "She let the mug miss a firing so the new join could dry slowly."
+          "The tag locates the crack at the handle. Smoothing the surface hides what happens inside.",
+          "Repeat the join with spare clay and cut through it to check contact.",
+          "The gap prompts a demonstration of scoring and applying slip. The learner takes the other side.",
+          "Cut the second sample and compare the length of the gap.",
+          "A shorter gap makes another try worthwhile. Hannah chooses to redo the join and allow drying time."
         ],
         "mapping": [
-          "The usual way → The surface looked smooth. Inside, a gap remained.",
-          "A new decision → She let the mug miss a firing so the new join could dry slowly."
+          "Limits of a verdict → A thicker handle and longer pressing still earned the same message on the tag.",
+          "Feedback put to work → The teacher coated one side and handed Hannah the brush.",
+          "A learner’s decision → At 3:55 she could still submit the mug. She took off the handle."
         ],
         "boundary": "The sample suggested what to try next. It couldn’t settle what cracked the old mugs or predict the result of the next firing.",
         "reflection": "A pupil gets a fraction problem right. What explanation might prompt you to offer another problem?"
@@ -1582,40 +1732,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "七件事倒着都能背，为什么还漏了一件？",
-        "diagramTitle": "电话打来，手指留下",
+        "diagramTitle": "七件事都会背，进度放在哪里",
         "diagramSteps": [
-          "第一天",
-          "第二天",
-          "再次被打断"
+          "分清两件事",
+          "遇到打断",
+          "把进度留在纸上",
+          "标出暂停点",
+          "回来接着做"
         ],
         "diagramStepNotes": [
-          "换茶签，抱胸牌，接线这件事断在半道上。",
-          "做完一件划掉一件，没划的那行还在。",
-          "手指留在接线那行。电话结束就能接下去。"
+          "记得任务清单，还要知道此刻哪些已完、哪些待办。",
+          "回答问题、换标签和摆胸牌都要用到有限的注意和记忆。",
+          "完成一项就划掉一行，待办项目继续看得见。",
+          "电话占住注意时，用手指在卡片上留个位置。",
+          "从没划掉的那行继续，看到结果再划掉。"
         ],
         "mapping": [
-          "第一天 → 换茶签，抱胸牌，接线这件事断在半道上。",
-          "再次被打断 → 手指留在接线那行。电话结束就能接下去。"
+          "熟记的限度 → 八点一刻就能倒背，客人坐下时线还盘在桌底。",
+          "外部记录 → 开门、转好箭头后，卡片上少了两行待办。",
+          "恢复线索 → 司机问完停车地点，食指还按着“接投影”。"
         ],
         "boundary": "第二天他也熟悉了工作。不能只凭这两个早晨算出卡片帮了多大忙。",
         "reflection": "做饭时接到电话，你会怎样记住自己到底放没放过盐？"
       },
       "module": {
         "intro": "He could recite the list backwards. How did he still miss a job?",
-        "diagramTitle": "A call comes in, a finger stays put",
+        "diagramTitle": "Where can you keep track of seven jobs?",
         "diagramSteps": [
-          "Day one",
-          "Day two",
-          "Interrupted again"
+          "Separate two demands",
+          "Meet an interruption",
+          "Put progress on paper",
+          "Mark the pause",
+          "Resume and verify"
         ],
         "diagramStepNotes": [
-          "Changing a label and collecting badges displaced the job of connecting the projector.",
-          "He crossed off jobs as he finished. The open line stayed visible.",
-          "His finger marked the cable job until the call ended."
+          "Recalling the jobs is one task. Keeping track of what remains is another.",
+          "Answers, labels and badges compete for limited attention and working memory.",
+          "Cross off each finished job so the unfinished ones remain visible.",
+          "While the call takes attention, a finger can hold the place on the card.",
+          "Return to the open line and check the result before crossing it off."
         ],
         "mapping": [
-          "Day one → Changing a label and collecting badges displaced the job of connecting the projector.",
-          "Interrupted again → His finger marked the cable job until the call ended."
+          "Limits of recall → He could recite the list backwards by 8:15. The cable was still coiled when visitors sat down.",
+          "An external record → Opening the door and turning the arrow cleared two lines on the card.",
+          "A cue to resume → When the driver had his parking directions, a finger still marked the projector job."
         ],
         "boundary": "He also knew the work better on day two. The two mornings alone can’t measure the effect of the card.",
         "reflection": "If the phone rang while you were cooking, how would you keep track of whether you’d put the salt in?"
@@ -1716,40 +1876,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "昨天那么准点的一班车，为什么没送到蛋糕？",
-        "diagramTitle": "小熊在等车",
+        "diagramTitle": "孩子怎样在开公交的游戏里发明车票标记",
         "diagramSteps": [
-          "老师开车",
-          "孩子开车",
-          "再坐一次"
+          "让孩子定目标",
+          "遇上真实的游戏难题",
+          "从角色里发问",
+          "创造共同标记",
+          "在下一趟检验"
         ],
         "diagramStepNotes": [
-          "站点、上下车都照本子来，沐沐没来得及下来。",
-          "有了两条线，乘客却分不清车。",
-          "凭票上的树找车头的树。蛋糕到了小熊身边。"
+          "送蛋糕到公园，孩子要自己安排车和乘客。",
+          "两条路线共用空白票，有座的车未必去想去的地方。",
+          "老师当乘客，请小司机想想怎样凭票认车。",
+          "孩子给车头画不同图案，再把对应图案画到票上。",
+          "乘客能凭图案选对车，司机也给蛋糕下车的时间。"
         ],
         "mapping": [
-          "老师开车 → 站点、上下车都照本子来，沐沐没来得及下来。",
-          "再坐一次 → 凭票上的树找车头的树。蛋糕到了小熊身边。"
+          "成人包办时遗漏的事 → 头一趟准点跑完，沐沐还抱着蛋糕没下车。",
+          "游戏给出的反馈 → 送生日蛋糕的乘客碰上了拿听诊器的小医生。",
+          "孩子接续同伴的办法 → 司机给车头挂树，小医生想到票上也得画树。"
         ],
         "boundary": "成人可以准备材料、发问和提供帮助。能用图案认车，和能认站名里的字仍是两回事。",
         "reflection": "如果一车开到公园后还要开到海边，两位小司机会想怎么告诉乘客？"
       },
       "module": {
         "intro": "Why did a perfectly punctual bus fail to deliver a cake?",
-        "diagramTitle": "Bear is waiting",
+        "diagramTitle": "How a pretend bus service gained picture tickets",
         "diagramSteps": [
-          "The teacher drives",
-          "Children drive",
-          "Try again"
+          "Leave room for a goal",
+          "Let a problem arise",
+          "Ask from inside the game",
+          "Make a shared sign",
+          "Test the next journey"
         ],
         "diagramStepNotes": [
-          "Every stop is planned. Mia can’t get off in time.",
-          "There are two routes and a passenger can’t tell them apart.",
-          "Match the tree on the ticket to the tree on the bus. The cake reaches Bear."
+          "The children need to organise a ride to get a birthday cake to the park.",
+          "With two routes and blank tickets, the bus with a free seat may go the wrong way.",
+          "As a passenger, the teacher asks how a ticket could help someone choose.",
+          "The children draw different pictures for the buses and copy the matching picture onto a ticket.",
+          "The passenger can choose by picture and the driver leaves time for the cake to get off."
         ],
         "mapping": [
-          "The teacher drives → Every stop is planned. Mia can’t get off in time.",
-          "Try again → Match the tree on the ticket to the tree on the bus. The cake reaches Bear."
+          "What the adult script missed → The first bus kept time but Mia was still holding the cake at the terminus.",
+          "Feedback from play → The birthday cake met a little doctor with a stethoscope.",
+          "Building on a peer’s idea → A driver hung up a tree. The doctor thought the ticket needed a tree too."
         ],
         "boundary": "Adults can supply materials, ask questions and offer help. Reading a picture sign doesn’t establish that a child can read the words on it.",
         "reflection": "If one bus continued to the beach after the park, how might the drivers tell passengers?"
@@ -1864,40 +2034,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "窗外那么大，怎么看出两个人留意的是同一小截红线？",
-        "diagramTitle": "这回谁拉了谁",
+        "diagramTitle": "怎样确认我们都留意到同一样东西",
         "diagramSteps": [
-          "转椅子",
-          "走到窗前",
-          "星期五"
+          "发出邀请",
+          "跟随指向",
+          "给出回应",
+          "交换发起人",
+          "相互确认"
         ],
         "diagramStepNotes": [
-          "老师想让小默看图，错过了他指的东西。",
-          "小默拉老师去看麻雀，拿图和真鸟相配。",
-          "老师先拉袖子，小默挪动图卡，又回应老师的手势。"
+          "拉袖子或指向窗外，可以请另一个人留心某个东西。",
+          "靠近、蹲下，沿对方手指的方向找，弄清他想分享什么。",
+          "把图卡放到实物旁，让同伴看见自己找到了什么。",
+          "下一次由老师先招呼，孩子也能顺着老师的指向找。",
+          "在图上和窗外来回指，等对方点头或回应，缩小误会的可能。"
         ],
         "mapping": [
-          "转椅子 → 老师想让小默看图，错过了他指的东西。",
-          "星期五 → 老师先拉袖子，小默挪动图卡，又回应老师的手势。"
+          "错过邀请 → 小默一直指窗外，老师却把小椅子转了半圈。",
+          "共享对象 → 老师喊出“鸟”，小默把鸟的图卡贴到玻璃上。",
+          "精确对齐 → 线团卡又挪了半寸，正好挨到红线头旁边。"
         ],
         "boundary": "共同注意可以用动作建立。一次说出三个词，不能说明以后都能独立使用。",
         "reflection": "隔着玻璃看到一缸小鱼，你怎么知道孩子想让你看的是哪一条？"
       },
       "module": {
         "intro": "How could two people tell they meant the same tiny length of red thread?",
-        "diagramTitle": "Whose turn to tug?",
+        "diagramTitle": "How do we know we mean the same thing?",
         "diagramSteps": [
-          "Turn the chair",
-          "Move closer",
-          "On Friday"
+          "Invite attention",
+          "Follow the gesture",
+          "Show a response",
+          "Trade roles",
+          "Confirm together"
         ],
         "diagramStepNotes": [
-          "The teacher wanted Sam to look at the card and missed his gesture.",
-          "Sam showed the teacher the sparrow and matched it to the picture.",
-          "The teacher tugged first. Sam moved the card and responded to the teacher’s gesture."
+          "A tug on a sleeve or a point out of the window can invite someone to notice something.",
+          "Come closer, crouch and look along the pointing finger to find the intended object.",
+          "Placing a picture beside the real object shows the partner what was found.",
+          "Next time the teacher can initiate and the child can follow the gesture.",
+          "Point between picture and object and look for a nod or another response to reduce ambiguity."
         ],
         "mapping": [
-          "Turn the chair → The teacher wanted Sam to look at the card and missed his gesture.",
-          "On Friday → The teacher tugged first. Sam moved the card and responded to the teacher’s gesture."
+          "A missed invitation → Sam kept pointing outside as the teacher turned his chair away.",
+          "A shared focus → The teacher called out “A bird!” and Sam put the bird picture on the glass.",
+          "A precise match → He moved the thread card half an inch to sit beside the red end."
         ],
         "boundary": "Gestures can establish joint attention. Saying three words once doesn’t establish lasting independent use.",
         "reflection": "At an aquarium, how could you tell which fish a child wants you to see?"
@@ -1994,40 +2174,50 @@
       "status": "approved",
       "moduleZh": {
         "intro": "三角形收回去了，老师还做了哪些准备？",
-        "diagramTitle": "从一片叶子到两个孔",
+        "diagramTitle": "孩子的追问怎么变成下一堂课",
         "diagramSteps": [
-          "问题留下了",
-          "做个小排水口",
-          "明天接着试"
+          "留意持续的兴趣",
+          "设计可行的活动",
+          "让孩子作比较",
+          "按新问题重排",
+          "留下下一次试验"
         ],
         "diagramStepNotes": [
-          "雨停后，小满还想知道叶子底下能不能流水。",
-          "同样多的水，同样长的时间，看看留缝和敞开的差别。",
-          "换成两个孔的盘，在同一个盘里先开一孔，再开两孔。"
+          "雨停后仍在追问叶子底下能否流水，值得腾出时间来查。",
+          "老师把排水口和叶子换成浅盘上的孔和圆片，让水量看得见。",
+          "水量和时间相同，比较留缝与敞开时杯里接到了多少。",
+          "孩子问起第二个洞，老师准备双孔盘，比较开一个孔和两个孔。",
+          "孩子提出一个孔留缝、一个孔敞开，新的摆法还要实际试过。"
         ],
         "mapping": [
-          "问题留下了 → 雨停后，小满还想知道叶子底下能不能流水。",
-          "明天接着试 → 换成两个孔的盘，在同一个盘里先开一孔，再开两孔。"
+          "兴趣延续 → 第二天粉笔河画好了，昨天的叶子变成手里的塑料片。",
+          "教师的准备 → 午睡时老师给盘子开孔，架在透明杯上。",
+          "孩子继续设计 → 周五他斜搭圆片，把空杯推到老师面前。"
         ],
         "boundary": "老师仍需选择可行的办法。杯中水量只说明当时这个模型的情况。",
         "reflection": "要接着试最后那个摆法，你会留下哪一次的结果跟它比？"
       },
       "module": {
         "intro": "What planning went on after the triangles went away?",
-        "diagramTitle": "From a leaf to two holes",
+        "diagramTitle": "How a child’s question shapes the next lesson",
         "diagramSteps": [
-          "An idea persists",
-          "Make a tiny drain",
-          "Continue tomorrow"
+          "Notice lasting curiosity",
+          "Design a workable activity",
+          "Invite comparison",
+          "Replan around the next question",
+          "Keep the inquiry open"
         ],
         "diagramStepNotes": [
-          "Could water still get under a leaf once it covered the drain?",
-          "Compare a gap with an open hole using the same amount of water and time.",
-          "Use one new tray for both trials, with one hole open and then two."
+          "A question about water under a leaf persists after the rain and earns time on the plan.",
+          "A tray with a hole, a disc and a clear cup stand in for the drain and leaf and make the water visible.",
+          "Use equal amounts of water and equal times to compare a gap with a fully open hole.",
+          "A second hole prompts a new tray for comparing one opening with two.",
+          "The child proposes one partly covered hole and one open hole. The result still needs testing."
         ],
         "mapping": [
-          "An idea persists → Could water still get under a leaf once it covered the drain?",
-          "Continue tomorrow → Use one new tray for both trials, with one hole open and then two."
+          "Sustained interest → Next day a plastic disc became yesterday’s leaf at the end of a chalk river.",
+          "Teacher preparation → During the nap the teacher made a hole and set the tray over a clear cup.",
+          "The child takes the lead → On Friday the child tilted the disc over one hole and offered the teacher an empty cup."
         ],
         "boundary": "The teacher still has to design a workable activity. The cups only show what happened in this model under these conditions.",
         "reflection": "Which earlier result would you keep for comparison with the child’s last arrangement?"

@@ -11,6 +11,37 @@ if (!assignment) throw new Error('Unexpected field fable bundle format');
 const articles = JSON.parse(assignment[1]);
 if (!articles.length) throw new Error('Empty field fable bundle');
 
+// A shorter story still needs the bilingual material that follows it.
+// Let each concept determine the length of the diagram.
+function validateLearningModule(article) {
+  const text = value => typeof value === 'string' && value.trim().length > 0;
+  const list = values => Array.isArray(values) && values.length > 0 && values.every(text);
+  for (const suffix of ['', 'Zh']) {
+    const m = article['module' + suffix];
+    const refs = article['references' + suffix];
+    const label = article.id + ' (' + (suffix || 'En') + ')';
+    if (!m || ![m.intro, m.diagramTitle, m.boundary, m.reflection].every(text) ||
+        !list(m.diagramSteps) || !list(m.diagramStepNotes) ||
+        m.diagramSteps.length !== m.diagramStepNotes.length || !list(m.mapping)) {
+      throw new Error('Incomplete knowledge module: ' + label);
+    }
+    const copies = new Set(m.diagramSteps.map((step, i) => step + ' → ' + m.diagramStepNotes[i]));
+    if (m.mapping.every(row => copies.has(row))) {
+      throw new Error('Story mapping only repeats diagram captions: ' + label);
+    }
+    if (!Array.isArray(refs) || !refs.length ||
+        !refs.every(ref => ref && [ref.id, ref.citation, ref.url, ref.use].every(text))) {
+      throw new Error('Incomplete reading references: ' + label);
+    }
+  }
+  if (article.module.diagramSteps.length !== article.moduleZh.diagramSteps.length ||
+      article.module.mapping.length !== article.moduleZh.mapping.length ||
+      article.references.length !== article.referencesZh.length ||
+      article.references.some((ref, i) => ref.id !== article.referencesZh[i].id)) {
+    throw new Error('Bilingual module mismatch: ' + article.id);
+  }
+}
+
 const metadata = [
   'id', 'categoryCode', 'fieldCode', 'collection', 'status', 'title', 'titleZh',
   'summary', 'summaryZh', 'conceptName', 'conceptNameZh', 'tags', 'tagsZh',
@@ -25,6 +56,7 @@ const index = articles.map(article => {
         .every(key => Array.isArray(article[key]) && article[key].length)) {
     throw new Error('Invalid or duplicate field fable: ' + id);
   }
+  validateLearningModule(article);
   const bodyRevision = createHash('sha256').update(JSON.stringify(article)).digest('hex').slice(0, 16);
   bodies.set(id + '.json', JSON.stringify({ bodyRevision, article }) + '\n');
   return { ...Object.fromEntries(metadata.map(key => [key, article[key]])), bodyRevision };
