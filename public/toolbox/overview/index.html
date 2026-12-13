@@ -7,47 +7,78 @@
   <meta name="description" content="See MapKAI subjects, stories, videos and music, and find what to learn next.">
   <title>Content Overview · MapKAI</title>
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/toolbox/styles.css?v=0.1.471">
-  <link rel="stylesheet" href="/site-shell.css?v=0.1.471">
-  <link rel="stylesheet" href="/toolbox/overview/styles.css?v=93722db74cad">
-  <script src="/site-shell.js?v=0.1.471" defer></script>
+  <link rel="stylesheet" href="/toolbox/styles.css?v=0.1.472">
+  <link rel="stylesheet" href="/site-shell.css?v=0.1.472">
+  <link rel="stylesheet" href="/toolbox/overview/styles.css?v=cec9160c5b8e">
+  <script src="/site-shell.js?v=0.1.472" defer></script>
   <script src="/toolbox/overview/vendor/d3.v7.9.0.min.js" defer></script>
-  <script type="module" src="/toolbox/overview/app.js?v=93722db74cad"></script>
+  <script type="module" src="/toolbox/overview/app.js?v=cec9160c5b8e"></script>
 </head>
 <body class="overview-page" data-mapkai-page="toolbox">
-  <header class="topbar"><a class="brand" href="/" aria-label="MapKAI home"><img src="/mapkai-logo-transparent.png" alt="MapKAI"></a><nav aria-label="Main navigation"><a href="/toolbox/en/">MapKAI Toolbox</a><a href="/map">Knowledge Map</a><a href="/categories">Knowledge Fields</a></nav><div class="language-switch" aria-label="Language"><a href="/toolbox/overview/" lang="en" aria-current="true">EN</a><span>/</span><a href="/toolbox/overview/zh/" lang="zh">中文</a></div></header>
-  <main class="overview-main" data-catalog-revision="93722db74cad">
-    <header class="overview-hero"><div class="overview-heading"><a class="overview-back" href="/toolbox/en/">← Back to Toolbox</a><h1>Content Overview</h1></div><div id="content-counts" class="overview-counts overview-progress-group" role="group" aria-label="Story, music and video progress"></div></header>
-    <section class="overview-directory" aria-labelledby="directory-title">
-      <div class="atlas-toolbar">
-        <div class="directory-heading"><div class="map-breadcrumb"><button id="map-home" type="button" aria-label="Back to all subjects">MapKAI</button><span aria-hidden="true">／</span><h2 id="directory-title">All fields</h2></div><div class="directory-controls"><label><span class="sr-only">Search content</span><input id="overview-search" type="search" placeholder="Search subjects, stories or songs…" maxlength="150" autocomplete="off"></label><label><span class="sr-only">Jump to a subject</span><select id="overview-subject"><option value="">Jump to a subject…</option></select></label><button id="map-expand" type="button" aria-pressed="true">Subjects only</button></div></div>
-        <nav id="overview-filters" class="overview-filters" aria-label="Filter resource availability"></nav>
-        <div class="map-caption"><p id="directory-results" role="status" aria-live="polite"></p><p id="readiness" aria-live="polite"></p></div>
+  <header class="topbar"><a class="brand" href="/" aria-label="MapKAI home"><img src="/mapkai-logo-transparent.png" alt="MapKAI"></a><nav aria-label="Main navigation"><a href="/toolbox/en/">MapKAI Toolbox</a><a href="/map?lang=en">Knowledge Map</a><a href="/categories?lang=en">Knowledge Fields</a></nav><div class="language-switch" aria-label="Language"><a href="/toolbox/overview/" lang="en" aria-current="true">EN</a><span>/</span><a href="/toolbox/overview/zh/" lang="zh">中文</a></div></header>
+  <main class="overview-main" data-catalog-revision="cec9160c5b8e">
+    <header class="overview-hero">
+      <div class="overview-heading">
+        <h1>Content Overview</h1>
+        <div><a class="overview-back" href="/toolbox/en/">← Toolbox</a><span id="scope"></span></div>
       </div>
+      <div id="content-counts" role="group" aria-label="Content totals and coverage"></div>
+    </header>
+    <section class="overview-directory" aria-labelledby="directory-title">
+      <h2 class="sr-only" id="directory-title">All subjects</h2>
+      <div class="atlas-toolbar">
+        <div class="directory-controls">
+          <label class="atlas-search">
+            <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M16 16l5 5"/></svg>
+            <input id="overview-search" aria-label="Search content" type="search" placeholder="Search fields, stories, songs or IDs" maxlength="150" autocomplete="off">
+          </label>
+          <select id="overview-subject" aria-label="Jump to a subject"><option value="">Find a subject…</option></select>
+          <button id="map-expand" type="button" aria-pressed="false">Subjects only</button>
+        </div>
+        <nav id="overview-filters" class="overview-filters" aria-label="Filter resource availability"></nav>
+      </div>
+      <p class="sr-only" id="directory-results" role="status"></p>
+      <div id="overview-error" role="alert" hidden><span></span> <button type="button" id="reload-catalog">Reload</button></div>
       <div id="map-frame" class="map-frame">
         <div class="map-view-bar">
-          <div class="map-read-key"><p id="map-guidance" class="sr-only">All 80 fields · Select a subject to zoom</p><div class="map-lamp-key"><span class="map-key-wide"><i class="resource-dot on" aria-hidden="true"></i>Music / Video / Stories</span><span class="map-key-compact"><i class="resource-dot on" aria-hidden="true"></i>M / V / S</span><span><i class="resource-dot small on" aria-hidden="true"></i>Converted <i class="resource-dot small on earlier" aria-hidden="true"></i>To convert</span></div></div>
+          <div class="map-read-key">
+            <span class="key-order"><i class="lamp-sample" aria-hidden="true"></i>Field songs · Video · Stories</span>
+            <span class="key-order"><i class="lamp-sample small" aria-hidden="true"></i>Select a small dot to read</span>
+            <span class="key-status"><i class="resource-dot missing" aria-hidden="true"></i>Missing</span>
+          </div>
+          <div class="result-context" hidden>
+            <button type="button" id="show-results" aria-controls="map-selection"></button>
+            <button type="button" id="map-home">Clear filters</button>
+          </div>
           <div class="map-tools" role="group" aria-label="Map controls"><button id="map-zoom-out" type="button" aria-label="Zoom out">−</button><output id="map-zoom" aria-label="Zoom level">100%</output><button id="map-zoom-in" type="button" aria-label="Zoom in">＋</button><button id="map-fit" type="button" aria-pressed="true">Show all</button><button id="map-nav-toggle" type="button" aria-expanded="false" aria-controls="map-navigation">Minimap</button><button id="map-fullscreen" type="button">Full screen</button></div>
         </div>
         <div id="map-canvas" class="map-canvas">
-          <svg id="content-map" class="content-map" role="group" aria-labelledby="map-title map-description" tabindex="0"><title id="map-title">MapKAI content mind map</title><desc id="map-description">Centred on MapKAI, 11 major subjects form distinct groups with clear boundaries. All 80 fields are arranged within their own subject. Major-subject headings use larger type. Music, video and story resources use larger circles; each field has three closely grouped smaller story circles. Solid green story dots are converted; hollow green story circles are earlier versions awaiting conversion. Green resources are available, red resources are needed, and grey dashed circles are unverified. The toolbar and navigation minimap sit outside the drawing area. See details for story versions and reading availability. Select a subject to zoom in; Show all restores the complete map. Drag to pan and scroll or pinch to zoom.</desc></svg>
+          <svg id="content-map" class="content-map" role="group" aria-labelledby="map-title map-description" tabindex="0"><title id="map-title">MapKAI content mind map</title><desc id="map-description">Choose a field to explore its three stories and resources. The large dots show field songs, video and stories, in that order. The small dots open individual stories. Drag to pan and scroll or pinch to zoom.</desc></svg>
           <div id="overview-empty" class="overview-empty" hidden><p>No matching content. Try another keyword.</p><button id="overview-reset" class="button secondary" type="button">View all content</button></div>
           <aside id="map-selection" class="map-selection" role="dialog" aria-label="Branch details" tabindex="-1" hidden></aside>
         </div>
         <details id="map-navigation" class="map-navigation"><summary>Navigation minimap</summary><div class="map-minimap"><svg id="map-minimap" role="img" aria-label="Overview navigation minimap"></svg><span>Select the minimap to navigate</span></div></details>
       </div>
-      <details class="overview-notes"><summary>Legend and resource notes</summary>
-      <nav id="collection-counts" class="overview-counts collection-counts" aria-label="Content collections"></nav>
-      <div class="atlas-explanation"><p id="coverage" aria-live="polite">Loading the content directory…</p><p>The three larger circles represent music, video and story resources. The three smaller circles form a compact group for the individual stories: solid means converted; hollow means an earlier version awaiting conversion.</p><span><i class="resource-dot on" aria-hidden="true"></i>Ready <i class="resource-dot missing" aria-hidden="true"></i>Needed </span></div>
-      <div class="overview-legend"><span><i class="resource-dot on" aria-hidden="true"></i>Large circles: music, video and stories</span><span><i class="resource-dot small on" aria-hidden="true"></i>Solid small dot: converted story</span><span><i class="resource-dot small on earlier" aria-hidden="true"></i>Hollow small circle: story awaiting conversion</span><span><i class="resource-dot on" aria-hidden="true"></i>Green: available resource</span><span><i class="resource-dot missing" aria-hidden="true"></i>Red: resource needed</span><span><i class="resource-dot unknown" aria-hidden="true"></i>Grey dashed: not yet verified</span><span>Music lights count songs on field pages. Group songs are counted separately.</span><span>See details for story versions and reading availability</span></div>
-      <p class="overview-availability">Status markers include prepared story drafts. Stories not open for reading are labelled; available content opens directly.</p>
-      <p id="video-status" class="overview-status" role="status" aria-live="polite"></p>
+      <details class="overview-notes">
+        <summary>Legend and resource notes</summary>
+        <div class="overview-legend">
+          <span><i class="resource-dot on"></i>Available</span><span><i class="resource-dot missing"></i>Missing</span>
+          <span><i class="resource-dot unknown"></i>Unverified</span><span><i class="resource-dot small on earlier"></i>Earlier story</span>
+        </div>
+        <p id="coverage">Loading the content directory…</p>
+        <p id="music-status"></p>
+        <p id="video-status" role="status"></p>
       </details>
     </section>
-    <details id="music-library" class="overview-library"><summary><h2>All songs</h2><span id="song-count"></span></summary><div id="song-list" class="overview-song-list"></div></details>
+    <details id="story-library" class="overview-library">
+      <summary><h2>Stories and songs</h2><span id="story-count"></span></summary>
+      <div id="story-filters" class="library-options" role="group" aria-label="Filter stories by music"></div>
+      <div id="story-list"></div>
+    </details>
+    <details id="music-library" class="overview-library"><summary><h2>All songs</h2><span id="song-count"></span></summary><div class="library-options"><button type="button" id="song-order" aria-pressed="true">Newest first</button></div><div id="song-list" class="overview-song-list"></div></details>
     <details id="film-library" class="overview-library"><summary><h2>Music videos</h2><span id="film-count"></span></summary><div id="film-list" class="overview-films"></div></details>
     <noscript><p>Enable JavaScript to view the content directory.</p></noscript>
-    <footer class="overview-footer"><span>MapKAI Toolbox · Content Overview</span><a href="/categories">Explore subjects ↗</a></footer>
+    <footer class="overview-footer"><span>MapKAI Toolbox · Content Overview</span><a href="/categories?lang=en">Explore subjects ↗</a></footer>
   </main>
 </body>
 </html>

@@ -15,39 +15,70 @@
   <script type="module" src="/toolbox/overview/app.js?v=__CATALOG_REVISION__"></script>
 </head>
 <body class="overview-page" data-mapkai-page="toolbox">
-  <header class="topbar"><a class="brand" href="/" aria-label="MapKAI 首页"><img src="/mapkai-logo-transparent.png" alt="MapKAI"></a><nav aria-label="主导航"><a href="/toolbox/">MapKAI Toolbox</a><a href="/map">知识地图</a><a href="/categories">知识领域</a></nav><div class="language-switch" aria-label="Language"><a href="/toolbox/overview/" lang="en">EN</a><span>/</span><a href="/toolbox/overview/zh/" lang="zh" aria-current="true">中文</a></div></header>
+  <header class="topbar"><a class="brand" href="/" aria-label="MapKAI 首页"><img src="/mapkai-logo-transparent.png" alt="MapKAI"></a><nav aria-label="主导航"><a href="/toolbox/">MapKAI Toolbox</a><a href="/map?lang=zh">知识地图</a><a href="/categories?lang=zh">知识领域</a></nav><div class="language-switch" aria-label="Language"><a href="/toolbox/overview/" lang="en">EN</a><span>/</span><a href="/toolbox/overview/zh/" lang="zh" aria-current="true">中文</a></div></header>
   <main class="overview-main" data-catalog-revision="__CATALOG_REVISION__">
-    <header class="overview-hero"><div class="overview-heading"><a class="overview-back" href="/toolbox/">← 返回 Toolbox</a><h1>内容总览</h1></div><div id="content-counts" class="overview-counts overview-progress-group" role="group" aria-label="故事、音乐与视频进度"></div></header>
-    <section class="overview-directory" aria-labelledby="directory-title">
-      <div class="atlas-toolbar">
-        <div class="directory-heading"><div class="map-breadcrumb"><button id="map-home" type="button" aria-label="返回学科全景">MapKAI</button><span aria-hidden="true">／</span><h2 id="directory-title">全部小学科</h2></div><div class="directory-controls"><label><span class="sr-only">搜索内容</span><input id="overview-search" type="search" placeholder="搜索学科、故事或歌名…" maxlength="150" autocomplete="off"></label><label><span class="sr-only">定位学科</span><select id="overview-subject"><option value="">定位学科…</option></select></label><button id="map-expand" type="button" aria-pressed="true">只看大类</button></div></div>
-        <nav id="overview-filters" class="overview-filters" aria-label="筛选资源状态"></nav>
-        <div class="map-caption"><p id="directory-results" role="status" aria-live="polite"></p><p id="readiness" aria-live="polite"></p></div>
+    <header class="overview-hero">
+      <div class="overview-heading">
+        <h1>内容总览</h1>
+        <div><a class="overview-back" href="/toolbox/">← Toolbox</a><span id="scope"></span></div>
       </div>
+      <div id="content-counts" role="group" aria-label="故事、音乐与视频进度"></div>
+    </header>
+    <section class="overview-directory" aria-labelledby="directory-title">
+      <h2 class="sr-only" id="directory-title">学科全景</h2>
+      <div class="atlas-toolbar">
+        <div class="directory-controls">
+          <label class="atlas-search">
+            <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M16 16l5 5"/></svg>
+            <input id="overview-search" aria-label="搜索内容" type="search" placeholder="搜索学科、故事、歌名或编号" maxlength="150" autocomplete="off">
+          </label>
+          <select id="overview-subject" aria-label="定位学科"><option value="">定位学科…</option></select>
+          <button id="map-expand" type="button" aria-pressed="false">只看大类</button>
+        </div>
+        <nav id="overview-filters" class="overview-filters" aria-label="筛选资源状态"></nav>
+      </div>
+      <p class="sr-only" id="directory-results" role="status"></p>
+      <div id="overview-error" role="alert" hidden><span></span> <button type="button" id="reload-catalog">重新加载</button></div>
       <div id="map-frame" class="map-frame">
         <div class="map-view-bar">
-          <div class="map-read-key"><p id="map-guidance" class="sr-only">80科完整全景 · 点击学科放大</p><div class="map-lamp-key"><span class="map-key-wide"><i class="resource-dot on" aria-hidden="true"></i>音乐 / 视频 / 故事</span><span class="map-key-compact"><i class="resource-dot on" aria-hidden="true"></i>音 / 视 / 故</span><span><i class="resource-dot small on" aria-hidden="true"></i>已转换 <i class="resource-dot small on earlier" aria-hidden="true"></i>待转换</span></div></div>
+          <div class="map-read-key">
+            <span class="key-order"><i class="lamp-sample" aria-hidden="true"></i>学科页歌曲 · 视频 · 故事</span>
+            <span class="key-order"><i class="lamp-sample small" aria-hidden="true"></i>点小圆点读故事</span>
+            <span class="key-status"><i class="resource-dot missing" aria-hidden="true"></i>待补</span>
+          </div>
+          <div class="result-context" hidden>
+            <button type="button" id="show-results" aria-controls="map-selection"></button>
+            <button type="button" id="map-home">清除筛选</button>
+          </div>
           <div class="map-tools" role="group" aria-label="地图操作"><button id="map-zoom-out" type="button" aria-label="缩小地图">−</button><output id="map-zoom" aria-label="缩放比例">100%</output><button id="map-zoom-in" type="button" aria-label="放大地图">＋</button><button id="map-fit" type="button" aria-pressed="true">回到全图</button><button id="map-nav-toggle" type="button" aria-expanded="false" aria-controls="map-navigation">缩略图</button><button id="map-fullscreen" type="button">全屏</button></div>
         </div>
         <div id="map-canvas" class="map-canvas">
-          <svg id="content-map" class="content-map" role="group" aria-labelledby="map-title map-description" tabindex="0"><title id="map-title">MapKAI 内容思维导图</title><desc id="map-description">以MapKAI为中心，11个大学科各自成组并显示清晰边界，80个小学科按所属大学科排列。大学科标题字号更大，音乐、视频和故事资源使用大圆圈，每科三篇故事使用紧凑排列的小圆圈。绿色实心小圆点表示已转换故事，绿色空心小圆圈表示待转换的较早故事；已有资源为绿色，待补为红色，灰色虚线表示尚未核实。工具栏和导航缩略图位于绘图区外。故事版本与开放状态见详情；点击学科放大，回到全图恢复完整脉络，支持拖动、滚轮和双指缩放。</desc></svg>
+          <svg id="content-map" class="content-map" role="group" aria-labelledby="map-title map-description" tabindex="0"><title id="map-title">MapKAI 内容思维导图</title><desc id="map-description">以 MapKAI 为中心，点击学科查看三篇故事和配套资源。大圆点依次代表学科页歌曲、视频和故事，小圆点可打开故事。支持拖动、滚轮和双指缩放。</desc></svg>
           <div id="overview-empty" class="overview-empty" hidden><p>没有找到相关内容，试试另一个关键词。</p><button id="overview-reset" class="button secondary" type="button">查看全部内容</button></div>
           <aside id="map-selection" class="map-selection" role="dialog" aria-label="分支详情" tabindex="-1" hidden></aside>
         </div>
         <details id="map-navigation" class="map-navigation"><summary>导航缩略图</summary><div class="map-minimap"><svg id="map-minimap" role="img" aria-label="全景定位缩略图"></svg><span>点缩略图定位</span></div></details>
       </div>
-      <details class="overview-notes"><summary>图例与资源说明</summary>
-      <nav id="collection-counts" class="overview-counts collection-counts" aria-label="内容分类"></nav>
-      <div class="atlas-explanation"><p id="coverage" aria-live="polite">正在整理内容目录…</p><p>前三个大圆圈依次表示音乐、视频和故事资源，后面三个小圆圈紧凑表示三篇故事。实心为已转换故事，空心为待转换的较早故事。</p><span><i class="resource-dot on" aria-hidden="true"></i>已有 <i class="resource-dot missing" aria-hidden="true"></i>待补 </span></div>
-      <div class="overview-legend"><span><i class="resource-dot on" aria-hidden="true"></i>大圆圈：音乐、视频和故事</span><span><i class="resource-dot small on" aria-hidden="true"></i>实心小圆点：已转换故事</span><span><i class="resource-dot small on earlier" aria-hidden="true"></i>空心小圆圈：待转换故事</span><span><i class="resource-dot on" aria-hidden="true"></i>绿色：已有资源</span><span><i class="resource-dot missing" aria-hidden="true"></i>红色：待补</span><span><i class="resource-dot unknown" aria-hidden="true"></i>灰色虚线：待核实</span><span>音乐灯按学科页实际歌曲入口统计，分组共享曲单独计数</span><span>故事版本与开放状态见详情</span></div>
-      <p class="overview-availability">状态标记包含已备故事稿。尚未开放的正文会单独标明，能打开的内容可直接进入。</p>
-      <p id="video-status" class="overview-status" role="status" aria-live="polite"></p>
+      <details class="overview-notes">
+        <summary>图例与资源说明</summary>
+        <div class="overview-legend">
+          <span><i class="resource-dot on"></i>已有</span><span><i class="resource-dot missing"></i>待补</span>
+          <span><i class="resource-dot unknown"></i>待核实</span><span><i class="resource-dot small on earlier"></i>早期故事</span>
+        </div>
+        <p id="coverage">正在整理内容目录…</p>
+        <p id="music-status"></p>
+        <p id="video-status" role="status"></p>
       </details>
     </section>
-    <details id="music-library" class="overview-library"><summary><h2>全部歌曲</h2><span id="song-count"></span></summary><div id="song-list" class="overview-song-list"></div></details>
+    <details id="story-library" class="overview-library">
+      <summary><h2>故事与歌曲</h2><span id="story-count"></span></summary>
+      <div id="story-filters" class="library-options" role="group" aria-label="按故事配歌情况筛选"></div>
+      <div id="story-list"></div>
+    </details>
+    <details id="music-library" class="overview-library"><summary><h2>全部歌曲</h2><span id="song-count"></span></summary><div class="library-options"><button type="button" id="song-order" aria-pressed="true">最新在前</button></div><div id="song-list" class="overview-song-list"></div></details>
     <details id="film-library" class="overview-library"><summary><h2>音乐影像</h2><span id="film-count"></span></summary><div id="film-list" class="overview-films"></div></details>
     <noscript><p>请启用 JavaScript 查看内容目录。</p></noscript>
-    <footer class="overview-footer"><span>MapKAI Toolbox · 内容总览</span><a href="/categories">继续探索学科 ↗</a></footer>
+    <footer class="overview-footer"><span>MapKAI Toolbox · 内容总览</span><a href="/categories?lang=zh">继续探索学科 ↗</a></footer>
   </main>
 </body>
 </html>

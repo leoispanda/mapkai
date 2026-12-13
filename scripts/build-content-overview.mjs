@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir, cp } from 'node:fs/promises';
 import vm from 'node:vm';
 import { createHash } from 'node:crypto';
+import { publicVideos } from '../functions/api/music/_videos.js';
 
 const root = new URL('../', import.meta.url);
 const source = await readFile(new URL('script.js', root), 'utf8');
@@ -16,16 +17,18 @@ const origins = literal('subjectIntroStoriesZh20260628', 'array');
 const fieldLabels = literal('publicFieldLabels');
 const categorySongs = literal('categorySongTracks');
 const groupSongs = literal('categoryGroupSongTracks');
+const editions = literal('categoryGroupSongEditions');
+const editionFields = literal('categorySongEditionFieldCodes');
 // Evaluate the reader's actual placement function with only its catalog inputs.
 // Group assignments alone do not describe the buttons on each field page.
 const readerPlacement = source.match(/^function getFieldSongs\(field\) \{[\s\S]*?^\}/m);
 if (!readerPlacement) throw new Error('Missing reader song placement rule');
 const getFieldSongs = vm.runInNewContext(`(${readerPlacement[0]})`, {
   categorySongTracks: categorySongs, categoryGroupSongTracks: groupSongs,
-  categoryGroupSongEditions: literal('categoryGroupSongEditions'),
+  categoryGroupSongEditions: editions,
   categorySongFieldCodes: literal('categorySongFieldCodes'),
   categoryGroupSongFieldCodes: literal('categoryGroupSongFieldCodes'),
-  categorySongEditionFieldCodes: literal('categorySongEditionFieldCodes'),
+  categorySongEditionFieldCodes: editionFields,
 }, { timeout: 3000 });
 const topicLabels = literal('categorySongTopicLabelsZh');
 const visibility = literal('publicContentVisibility');
@@ -41,15 +44,54 @@ const slug = title => title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').to
 const songs = songCatalog.songs.map(s => ({ id: s.id, number: s.numberLabel, title: s.songName, subject: s.subjectName, concept: { en: s.conceptName, zh: topicLabels[s.conceptName] || s.conceptName }, language: s.language }));
 const songIds = new Set(songs.map(s => s.id));
 if (songIds.size !== songs.length) throw new Error('Duplicate recording in song catalog');
+// The story reader links themes, related songs and music videos independently
+// of the field player. A related recording may legitimately span two stories.
+const themes = literal('storyThemeSongIds');
+const films = literal('storyMusicVideos');
+const editionIds = new Set(Object.values(editions).flat().map(song => song.id));
+const filmIds = new Set(publicVideos().map(film => film.id));
+const storyIds = new Set(fables.map(story => story.id));
+const related = new Map();
+for (const id of [...Object.keys(themes), ...Object.keys(films)]) {
+  if (!storyIds.has(id)) throw new Error(`Media references unknown story ${id}`);
+}
+for (const [id, film] of Object.entries(films)) {
+  if (!filmIds.has(film?.id)) throw new Error(`Missing public music video for ${id}`);
+}
+for (const song of literal('storyRelatedSongs', 'array')) {
+  if (!songIds.has(song.id) || !Array.isArray(song.storyIds) || !song.storyIds.length) {
+    throw new Error(`Invalid related recording ${song.id}`);
+  }
+  for (const id of song.storyIds) {
+    if (!storyIds.has(id)) throw new Error(`Related recording references unknown story ${id}`);
+    if (!related.has(id)) related.set(id, new Set());
+    const ids = related.get(id);
+    if (ids.has(song.id)) throw new Error(`Duplicate related recording ${song.id} for ${id}`);
+    ids.add(song.id);
+  }
+}
 const isFieldCoreFable = story => story?.collection === 'field-core-fables' && story?.status === 'approved';
+function storyEntry(story) {
+  const { id, fieldCode } = story;
+  const ready = story.status === 'approved';
+  const readable = ready && (visibility.articles || isFieldCoreFable(story));
+  const theme = themes[id];
+  if (Object.hasOwn(themes, id) && (!songIds.has(theme) || !editionIds.has(theme) || !editionFields[theme]?.includes(fieldCode))) {
+    throw new Error(`Missing story theme in field ${fieldCode} for ${id}`);
+  }
+  return {
+    id, title: { zh: story.titleZh, en: story.title }, concept: { zh: story.conceptNameZh, en: story.conceptName },
+    ready, public: readable, newer: Boolean(story.module && story.moduleZh),
+    themeSongId: readable ? theme ?? null : null,
+    relatedSongIds: readable ? [...(related.get(id) ?? [])].filter(songId => songId !== theme) : [],
+    filmId: readable ? films[id]?.id ?? null : null,
+  };
+}
 const built = categories.map(category => {
   const origin = origins.find(item => item.code === category.code);
   const publicOrigin = Boolean(origin && (visibility.articles || rebuiltCodes.has(category.code)));
   const fields = category.groups.flatMap(group => group.fields.filter(([, title]) => !administrative.test(title)).map(([code, title, titleZh]) => {
-    const stories = fables.filter(item => item.fieldCode === code).map(story => ({
-      id: story.id, title: { zh: story.titleZh, en: story.title }, concept: { zh: story.conceptNameZh, en: story.conceptName },
-      ready: story.status === 'approved', public: Boolean((visibility.articles || isFieldCoreFable(story)) && story.status === 'approved'), newer: Boolean(story.module && story.moduleZh),
-    }));
+    const stories = fables.filter(item => item.fieldCode === code).map(storyEntry);
     if (stories.length !== 3) throw new Error(`Expected three stories for ${code}`);
     const groupSongId = groupSongs[group.code]?.id || null;
     if (groupSongId && !songIds.has(groupSongId)) throw new Error(`Missing shared song for ${code}`);

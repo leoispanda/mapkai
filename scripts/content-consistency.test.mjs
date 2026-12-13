@@ -6,6 +6,8 @@ import vm from 'node:vm';
 import shares from '../functions/_shared/article-share-data.js';
 import { articleShareMeta } from '../functions/_shared/article-share.js';
 import { onRequest } from '../functions/_middleware.js';
+import { publicVideos } from '../functions/api/music/_videos.js';
+import { readStories } from '../tools/field-fables/story-music.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const directory = JSON.parse(read('public/toolbox/overview/catalog.json'));
@@ -96,6 +98,34 @@ function checkDirectory(data) {
 test('overview titles, visibility, field and story links match the live reader', () => {
   checkDirectory(directory);
   assert.ok([...fables.values()].every(f => f.module && f.moduleZh), 'Incomplete bilingual story modules');
+});
+
+test('overview story media match the reader and expose only public identifiers', () => {
+  const reader = readStories(path => read('public/' + path));
+  const films = indexBy(publicVideos(), 'id');
+  const recordings = indexBy(directory.songs, 'id');
+  const fields = directory.categories.flatMap(category => category.fields);
+  const stories = indexBy(fields.flatMap(field => field.stories), 'id');
+  assert.equal(stories.size, reader.size);
+  for (const field of fields) {
+    for (const story of field.stories) {
+      const { id, themeSongId, relatedSongIds, filmId } = story;
+      const music = reader.get(id).music;
+      const theme = story.public ? music.theme?.id ?? null : null;
+      const related = story.public ? music.related.map(song => song.id).filter(songId => songId !== theme) : [];
+      assert.equal(themeSongId, theme, 'Theme ' + id);
+      assert.deepEqual(relatedSongIds, related, 'Related songs ' + id);
+      assert.equal(filmId, story.public ? music.video?.id ?? null : null, 'Music video ' + id);
+      if (filmId !== null) assert.ok(films.has(filmId), 'Unavailable music video ' + id);
+      if (themeSongId !== null) assert.ok(field.fieldSongIds.includes(themeSongId), 'Missing field theme ' + id);
+      const songIds = themeSongId === null ? relatedSongIds : [themeSongId, ...relatedSongIds];
+      assert.equal(new Set(songIds).size, songIds.length, 'Duplicate recording ' + id);
+      for (const songId of songIds) assert.ok(recordings.has(songId), 'Unavailable recording ' + id);
+      assert.deepEqual(Object.keys(story).sort(), [
+        'concept', 'filmId', 'id', 'newer', 'public', 'ready', 'relatedSongIds', 'themeSongId', 'title',
+      ], 'Unexpected story metadata ' + id);
+    }
+  }
 });
 
 test('share routes, titles and descriptions match published articles in both languages', () => {

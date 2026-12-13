@@ -182,7 +182,7 @@ export function createMindMap({svg,frame,language,onActivate,onDismiss}) {
     const key=`${width}|${height}|${Math.round(area().h)}|${language}`;
     if(layoutKey!==key){
       let result;
-      for(const scale of [1,.97,.94,.91,.88,.85,.82,.79,.76,.73,.7,.67,.64,.61,.58,.55,.52,.49,.46,.43,.4]){const c=settings(scale);result=pack(canonical,c);if(result){config=c;break;}}
+      for(const scale of [1,.97,.94,.91,.88,.85,.82,.79,.76,.73,.7,.67,.64,.61,.58,.55,.52,.49,.46,.43,.4,.36,.32,.28,.24,.2]){const c=settings(scale);result=pack(canonical,c);if(result){config=c;break;}}
       if(!result)throw new Error('Unable to fit the complete atlas');
       positions=result.placed;orbitRadii=result.orbits;layoutKey=key;
       svg.dataset.labelSize=config.name.toFixed(2);
@@ -191,7 +191,7 @@ export function createMindMap({svg,frame,language,onActivate,onDismiss}) {
     return all.map(n=>({...n,...positions.get(n.id)}));
   }
   function light(group,x,y,signal,size='main'){
-    const g=group.append('g').attr('role','img').attr('aria-label',signal.label),r=config.light*1.55*(size==='story'?.95:1);
+    const g=group.append('g').attr('role','img').attr('aria-label',signal.label),r=config.light*1.55*(size==='story'?2/3:1);
     g.append('title').text(signal.label);
     g.append('circle').attr('class',`map-light ${size}${signal.ready===undefined?' unknown':signal.ready?` on${size==='story'&&signal.newer===false?' earlier':''}`:' missing'}`).attr('cx',x).attr('cy',y).attr('r',r);
     if(size!=='story'){
@@ -226,13 +226,13 @@ export function createMindMap({svg,frame,language,onActivate,onDismiss}) {
     const radius=c.light*1.55,mainStep=c.name*1.6,mainWidth=radius*2+mainStep*2,y=top+c.pad+m.resourceY;
     const resources=g.append('g').attr('class','map-resource-lights');
     node.signals.forEach((signal,i)=>light(resources,left+radius+i*mainStep,y,signal));
-    const storyRadius=radius*.95,step=mainStep*.95,divider=left+mainWidth+c.small*.55,storyLeft=divider+c.small*.55+storyRadius;
+    const storyRadius=radius*2/3,step=mainStep*.73,divider=left+mainWidth+c.small*.55,storyLeft=divider+c.small*.55+storyRadius;
     g.append('line').attr('class','map-lamp-divider').attr('x1',divider).attr('x2',divider).attr('y1',y-radius).attr('y2',y+radius);
     const stories=g.append('g').attr('class','map-story-lights');
     node.storySignals.forEach((signal,i)=>{
       const x=storyLeft+i*step,y=top+c.pad+m.versionY;
       const storyTip=`${i+1}. ${signal.label}`;
-      const tag=stories.append('g').attr('class',`map-story-tag ${signal.newer?'newer':'older'}${model.selected===signal.node.id?' is-selected':''}`).attr('data-story-id',signal.id).attr('role','button').attr('tabindex',0).attr('aria-label',storyTip).attr('aria-pressed',String(model.selected===signal.node.id))
+      const tag=stories.append('g').attr('class',`map-story-tag ${signal.newer?'newer':'older'}${signal.hit?' is-match':''}${model.selected===signal.node.id?' is-selected':''}`).attr('data-story-id',signal.id).attr('role','button').attr('tabindex',node.matched===false?-1:0).attr('aria-label',storyTip).attr('aria-pressed',String(model.selected===signal.node.id))
         .on('click',event=>{event.stopPropagation();onActivate(signal.node,event);}).on('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();onActivate(signal.node,event);}}).on('focus',function(){if(this.matches(':focus-visible'))ensureVisible(node);})
         .on('pointerenter',event=>showTooltip(storyTip,event))
         .on('pointermove',event=>showTooltip(storyTip,event))
@@ -269,16 +269,26 @@ export function createMindMap({svg,frame,language,onActivate,onDismiss}) {
     const joined=marks.selectAll('g.map-node').data(nodes,n=>n.id).join('g')
       .attr('class',n=>`map-node map-${n.kind}${n.id===data.selected||n.id===selectedCategory?' is-selected':''}${n.score===3?' is-complete':''}${n.kind!=='root'&&n.matched===false?' is-dimmed':''}`)
       .attr('data-node',n=>n.id).attr('data-kind',n=>n.kind).attr('data-parent',n=>n.parent?.id||null).attr('transform',n=>`translate(${n.x},${n.y})`)
-      .attr('role','button').attr('tabindex',0).attr('aria-label',n=>n.description||n.label).attr('aria-controls',n=>n.kind!=='root'?'map-selection':null).attr('aria-expanded',n=>n.kind==='field'?String(n.id===data.selected||n.storySignals.some(s=>s.node.id===data.selected)):null).attr('aria-pressed',n=>String(n.id===data.selected))
+      .attr('role','button').attr('tabindex',n=>n.matched===false?-1:0).attr('aria-label',n=>n.description||n.label).attr('aria-controls',n=>n.kind!=='root'?'map-selection':null).attr('aria-expanded',n=>n.kind==='field'?String(n.id===data.selected||n.storySignals.some(s=>s.node.id===data.selected)):null).attr('aria-pressed',n=>String(n.id===data.selected))
       .on('click',(event,n)=>{event.stopPropagation();onActivate(n,event);}).on('keydown',(event,n)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();onActivate(n,event);}}).on('focus',function(_,n){if(this.matches(':focus-visible'))ensureVisible(n);});
-    joined.each(function(n){drawNode(this,n);});drawMini();
+    // The camera and filters move existing marks. Rebuild only when the label,
+    // status, hit targets, or measured geometry has changed.
+    joined.each(function(n) {
+      const signature = JSON.stringify([n.description,n.matched,n.storySignals?.map(s => [s.hit,s.node.id === data.selected])]);
+      if (this.layout !== n.m || this.signature !== signature) {
+        this.layout = n.m;
+        this.signature = signature;
+        drawNode(this,n);
+      }
+    });
+    drawMini();
     if(activeStory)marks.selectAll('[data-story-id]').filter(function(){return this.dataset.storyId===activeStory;}).node()?.focus({preventScroll:true});else if(activeNode)joined.filter(n=>n.id===activeNode).node()?.focus({preventScroll:true});
     const nextKey=data.viewKey||'';
     if(viewKey!==nextKey){viewKey=nextKey;const matches=nodes.filter(n=>n.kind==='field'&&n.matched!==false);if(data.searching&&matches.length&&matches.length<=8){focusMode={kind:'results'};setViewMode('custom');focusBounds(matches,false);}else fit(false);}
     else surface.call(zoom.transform,d3.zoomTransform(svg));
   }
   function setViewMode(mode){viewMode=mode;frame.dataset.view=mode;document.getElementById('map-fit').setAttribute('aria-pressed',String(mode==='all'));}
-  function moveCamera(transform,animate=true){const target=animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches?surface.transition().duration(300):surface;target.call(zoom.transform,transform);}
+  function moveCamera(transform,animate=true){surface.interrupt();const target=animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches?surface.transition().duration(300):surface;target.call(zoom.transform,transform);}
   function fit(animate=true){
     if(!nodes.length)return;focusMode=null;setViewMode('all');
     const a=area(),bx=Math.max(...nodes.map(n=>Math.abs(n.x)+n.m.w/2))+10,by=Math.max(...nodes.map(n=>Math.abs(n.y)+n.m.h/2))+10;
@@ -310,6 +320,6 @@ export function createMindMap({svg,frame,language,onActivate,onDismiss}) {
   fullscreen.addEventListener('click',async()=>{try{if(document.fullscreenElement===frame)await document.exitFullscreen();else await frame.requestFullscreen();}catch{frame.classList.toggle('is-expanded');fullscreen.textContent=frame.classList.contains('is-expanded')?(zh?'退出全屏':'Exit full screen'):(zh?'全屏':'Full screen');resize();}});
   document.addEventListener('fullscreenchange',()=>{fullscreen.textContent=document.fullscreenElement===frame?(zh?'退出全屏':'Exit full screen'):(zh?'全屏':'Full screen');resize();});document.addEventListener('keydown',e=>{if(e.key==='Escape')exitExpanded();});
   surface.on('keydown.map',e=>{if(e.key==='Escape'){e.stopPropagation();exitExpanded();onDismiss?.();}else if(e.key==='+'||e.key==='='){e.preventDefault();scaleBy(1.4);}else if(e.key==='-'){e.preventDefault();scaleBy(1/1.4);}else if(e.key==='Home'){e.preventDefault();fit();}else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();focusMode=null;setViewMode('custom');const k=d3.zoomTransform(svg).k;surface.call(zoom.translateBy,(e.key==='ArrowLeft'?70:e.key==='ArrowRight'?-70:0)/k,(e.key==='ArrowUp'?70:e.key==='ArrowDown'?-70:0)/k);}});
-  function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;if(!model||(w===width&&h===height))return;const mode=focusMode,view=viewMode,t=d3.zoomTransform(svg),centre=t.invert([width/2,height/2]);render(model);if(mode?.kind==='category')focusCategory(mode.code,false);else if(mode?.kind==='node')focusNode(mode.id,false);else if(mode?.kind==='results')focusBounds(nodes.filter(n=>n.kind==='field'&&n.matched!==false),false);else if(view==='all')fit(false);else moveCamera(d3.zoomIdentity.translate(w/2-t.k*centre[0],h/2-t.k*centre[1]).scale(t.k),false);}
+  function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;if(!model||(w===width&&h===height))return;const mode=focusMode,view=viewMode,t=d3.zoomTransform(svg),centre=t.invert([width/2,height/2]);render(model);if(mode?.kind==='category')focusCategory(mode.code,false);else if(mode?.kind==='node')focusNode(mode.id,false);else if(mode?.kind==='results' && nodes.some(n=>n.kind==='field'&&n.matched!==false))focusBounds(nodes.filter(n=>n.kind==='field'&&n.matched!==false),false);else if(view==='all')fit(false);else moveCamera(d3.zoomIdentity.translate(w/2-t.k*centre[0],h/2-t.k*centre[1]).scale(t.k),false);}
   new ResizeObserver(resize).observe(canvas);return{render,fit,focusCategory,focusNode};
 }
