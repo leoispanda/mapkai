@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.470";
+const appVersion = "0.1.471";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16319,7 +16319,17 @@ const storyThemeSongIds = {
   "1013-revenue-management": "9c9e94d2-26bf-48e3-81cb-6ad340b777b6",
   "1014-constraints-led-approach": "620e618e-397f-4c7b-a19c-04f1dd59c808",
   "0922-positive-youth-development": "ae679477-f697-420b-b5e5-c8c568aa674f",
-  "1015-tourism-carrying-capacity": "c4ffba07-462e-4765-875f-ffd60c95cb6b"
+  "1015-tourism-carrying-capacity": "c4ffba07-462e-4765-875f-ffd60c95cb6b",
+  "0811-integrated-pest-management": "9d9d5009-47fc-4d5d-978d-1b6d967c1f0a",
+  "0811-nutrient-cycling": "d47c1739-4e1b-4a7f-a35a-afbe38cee75f",
+  "0811-selective-breeding-tradeoffs": "068ad79b-d3e2-461c-a0e0-fb10149afab5",
+  "0821-fire-ecology": "de9d32b7-a6dd-475e-8650-ad7da8979b8e",
+  "0821-sustainable-yield": "ecf23d71-6101-427b-a3b6-0949a3a57c7d",
+  "0831-fisheries-co-management": "efa9cd16-f2db-450c-9c93-88abb9d96368",
+  "0831-maximum-sustainable-yield": "08a33569-436a-4d50-b1af-e1bc01a2e8aa",
+  "0841-five-domains-welfare": "0ed78c08-5d12-46e2-b718-c29e9f3090d5",
+  "0841-herd-immunity": "f00e4dad-2249-46b7-a087-4a12b9c8a058",
+  "0911-caries-biofilm": "39c0a365-1cd2-43ee-b9d2-4bd5484a9188"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -20935,6 +20945,69 @@ const categoryGroupSongEditions = {
         "zh": "园艺",
         "en": "Horticulture"
       }
+    },
+    {
+      "id": "9d9d5009-47fc-4d5d-978d-1b6d967c1f0a",
+      "title": "293 Leave Me a Row to Wander - MapKAI - Crop and livestock production - Integrated pest management",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《带队的第一天》的故事主题曲。",
+        "en": "A story-theme song for My First Day in Charge."
+      },
+      "style": {
+        "zh": "独立民谣 · 原始歌词",
+        "en": "Indie Folk · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "作物与畜牧生产",
+        "en": "Crop and livestock production"
+      }
+    },
+    {
+      "id": "d47c1739-4e1b-4a7f-a35a-afbe38cee75f",
+      "title": "294 The Basket Came Back Empty - MapKAI - Crop and livestock production - Nutrient cycling",
+      "durationSeconds": 115.121625,
+      "meta": {
+        "zh": "英文 · 原版 · 1:55 · 待听审",
+        "en": "English · Original · 1:55 · Listening review pending"
+      },
+      "core": {
+        "zh": "《弟弟不肯还那筐豆子》的故事主题曲。",
+        "en": "A story-theme song for My Brother Wouldn’t Give the Beans Back."
+      },
+      "style": {
+        "zh": "灵魂抒情 · 原始歌词",
+        "en": "Soul Ballad · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "作物与畜牧生产",
+        "en": "Crop and livestock production"
+      }
+    },
+    {
+      "id": "068ad79b-d3e2-461c-a0e0-fb10149afab5",
+      "title": "295 Set That Plate by Mine - MapKAI - Crop and livestock production - Selective breeding trade-offs",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《你能把那碟推近一点吗》的故事主题曲。",
+        "en": "A story-theme song for Could You Slide That Plate My Way?."
+      },
+      "style": {
+        "zh": "波萨诺瓦 · 原始歌词",
+        "en": "Bossa Nova · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "作物与畜牧生产",
+        "en": "Crop and livestock production"
+      }
     }
   ],
   "031": [
@@ -21698,6 +21771,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "护理与助产",
         "en": "Nursing and midwifery"
+      }
+    },
+    {
+      "id": "39c0a365-1cd2-43ee-b9d2-4bd5484a9188",
+      "title": "302 Where Does the Middle Picture Go? - MapKAI - Dental studies - Dental caries as a biofilm-mediated process",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《我把那颗牙藏到了身后》的故事主题曲。",
+        "en": "A story-theme song for The Tooth Behind My Back."
+      },
+      "style": {
+        "zh": "国风流行 · 原始歌词",
+        "en": "GuoFeng Pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "牙科研究",
+        "en": "Dental studies"
       }
     }
   ],
@@ -22874,6 +22968,48 @@ const categoryGroupSongEditions = {
         "zh": "林业",
         "en": "Forestry"
       }
+    },
+    {
+      "id": "de9d32b7-a6dd-475e-8650-ad7da8979b8e",
+      "title": "296 Turn the Green One Over - MapKAI - Forestry - Fire ecology",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《松鼠让了个位》的故事主题曲。",
+        "en": "A story-theme song for The Squirrel Makes Room."
+      },
+      "style": {
+        "zh": "当代古典 · 原始歌词",
+        "en": "Contemporary Classical · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "林业",
+        "en": "Forestry"
+      }
+    },
+    {
+      "id": "ecf23d71-6101-427b-a3b6-0949a3a57c7d",
+      "title": "297 I've Drawn a Tree for You - MapKAI - Forestry - Sustainable yield",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《奶奶的长凳去哪儿了》的故事主题曲。",
+        "en": "A story-theme song for Where Did Grandma’s Bench Go?."
+      },
+      "style": {
+        "zh": "清响吉他流行 · 原始歌词",
+        "en": "Jangle Pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "林业",
+        "en": "Forestry"
+      }
     }
   ],
   "042": [
@@ -23027,6 +23163,48 @@ const categoryGroupSongEditions = {
         "zh": "渔业",
         "en": "Fisheries"
       }
+    },
+    {
+      "id": "efa9cd16-f2db-450c-9c93-88abb9d96368",
+      "title": "298 Will You Be Here When We Land? - MapKAI - Fisheries - Fisheries co-management",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《你到家没有》的故事主题曲。",
+        "en": "A story-theme song for Home Yet?."
+      },
+      "style": {
+        "zh": "古巴颂乐 · 原始歌词",
+        "en": "Son Cubano · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "渔业",
+        "en": "Fisheries"
+      }
+    },
+    {
+      "id": "08a33569-436a-4d50-b1af-e1bc01a2e8aa",
+      "title": "299 Only If You Start Right Here - MapKAI - Fisheries - Maximum sustainable yield",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《这下轮到我说了吗》的故事主题曲。",
+        "en": "A story-theme song for Can I Talk Now?."
+      },
+      "style": {
+        "zh": "缓拍电子 · 原始歌词",
+        "en": "Downtempo · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "渔业",
+        "en": "Fisheries"
+      }
     }
   ],
   "051": [
@@ -23154,6 +23332,50 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "生物化学",
         "en": "Biochemistry"
+      }
+    }
+  ],
+  "084": [
+    {
+      "id": "0ed78c08-5d12-46e2-b718-c29e9f3090d5",
+      "title": "300 Room Between the Visits - MapKAI - Veterinary - Five Domains model of animal welfare",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《谁的名字也没写》的故事主题曲。",
+        "en": "A story-theme song for Nobody’s Name."
+      },
+      "style": {
+        "zh": "爵士华尔兹 · 原始歌词",
+        "en": "Jazz Waltz · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "兽医学",
+        "en": "Veterinary"
+      }
+    },
+    {
+      "id": "f00e4dad-2249-46b7-a087-4a12b9c8a058",
+      "title": "301 Red Can't Find a Way Around - MapKAI - Veterinary - Herd immunity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "《那张白的归我》的故事主题曲。",
+        "en": "A story-theme song for I’ll Take That White One."
+      },
+      "style": {
+        "zh": "神游舞曲 · 原始歌词",
+        "en": "Trip Hop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "兽医学",
+        "en": "Veterinary"
       }
     }
   ]
@@ -23689,7 +23911,17 @@ const categorySongTopicLabelsZh = {
   "Revenue management": "收益管理",
   "Constraints-led approach": "限制导向训练",
   "Positive youth development": "积极青少年发展",
-  "Tourism carrying capacity": "旅游承载力"
+  "Tourism carrying capacity": "旅游承载力",
+  "Integrated pest management": "综合虫害管理",
+  "Nutrient cycling": "养分循环",
+  "Selective breeding trade-offs": "选择育种的权衡",
+  "Fire ecology": "火生态学",
+  "Sustainable yield": "可持续采伐量",
+  "Fisheries co-management": "渔业共同管理",
+  "Maximum sustainable yield": "最大可持续产量",
+  "Five Domains model of animal welfare": "动物福利五域模型",
+  "Herd immunity": "群体免疫",
+  "Dental caries as a biofilm-mediated process": "龋病的生物膜过程"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -24283,6 +24515,36 @@ const categorySongEditionFieldCodes = {
   ],
   "c4ffba07-462e-4765-875f-ffd60c95cb6b": [
     "1015"
+  ],
+  "9d9d5009-47fc-4d5d-978d-1b6d967c1f0a": [
+    "0811"
+  ],
+  "d47c1739-4e1b-4a7f-a35a-afbe38cee75f": [
+    "0811"
+  ],
+  "068ad79b-d3e2-461c-a0e0-fb10149afab5": [
+    "0811"
+  ],
+  "de9d32b7-a6dd-475e-8650-ad7da8979b8e": [
+    "0821"
+  ],
+  "ecf23d71-6101-427b-a3b6-0949a3a57c7d": [
+    "0821"
+  ],
+  "efa9cd16-f2db-450c-9c93-88abb9d96368": [
+    "0831"
+  ],
+  "08a33569-436a-4d50-b1af-e1bc01a2e8aa": [
+    "0831"
+  ],
+  "0ed78c08-5d12-46e2-b718-c29e9f3090d5": [
+    "0841"
+  ],
+  "f00e4dad-2249-46b7-a087-4a12b9c8a058": [
+    "0841"
+  ],
+  "39c0a365-1cd2-43ee-b9d2-4bd5484a9188": [
+    "0911"
   ]
 };
 
@@ -27536,7 +27798,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.470").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.471").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
