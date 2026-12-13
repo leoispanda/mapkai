@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.465";
+const appVersion = "0.1.466";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16314,7 +16314,12 @@ const storyThemeSongIds = {
   "0724-geotechnical-risk": "ca6cc6e4-1735-4e36-8b18-e061d8982d43",
   "0731-mixed-use-development": "b8873bbd-616e-4f49-8075-def3e75bc2d2",
   "0732-factor-of-safety": "691e5c78-87cf-43cf-a632-bd8b03ee7329",
-  "0732-infrastructure-life-cycle": "65c2ba7a-98a9-44e2-b262-67343b5b67bc"
+  "0732-infrastructure-life-cycle": "65c2ba7a-98a9-44e2-b262-67343b5b67bc",
+  "1041-last-mile-integration": "c5d0e8c3-6ad8-4ec9-a296-67959ea44ce5",
+  "1013-revenue-management": "9c9e94d2-26bf-48e3-81cb-6ad340b777b6",
+  "1014-constraints-led-approach": "620e618e-397f-4c7b-a19c-04f1dd59c808",
+  "0922-positive-youth-development": "ae679477-f697-420b-b5e5-c8c568aa674f",
+  "1015-tourism-carrying-capacity": "c4ffba07-462e-4765-875f-ffd60c95cb6b"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -21887,6 +21892,69 @@ const categoryGroupSongEditions = {
         "zh": "美发与美容服务",
         "en": "Hair and beauty services"
       }
+    },
+    {
+      "id": "9c9e94d2-26bf-48e3-81cb-6ad340b777b6",
+      "title": "289 Four Chairs at Five O'Clock - MapKAI - Hotel restaurants and catering - Revenue management",
+      "durationSeconds": 100.048958,
+      "meta": {
+        "zh": "英文 · 原版 · 1:40 · 待听审",
+        "en": "English · Original · 1:40 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《五点那桌留不留》创作。",
+        "en": "A story-theme song for Hold the Five O’Clock Table?."
+      },
+      "style": {
+        "zh": "原声蓝调 · 原始歌词",
+        "en": "Acoustic Blues · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "酒店、餐厅与餐饮服务",
+        "en": "Hotel restaurants and catering"
+      }
+    },
+    {
+      "id": "620e618e-397f-4c7b-a19c-04f1dd59c808",
+      "title": "290 Which Way Did the Little Ball Go? - MapKAI - Sports - Constraints-led approach",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《空当换了一边》创作。",
+        "en": "A story-theme song for The Gap Was On the Other Side."
+      },
+      "style": {
+        "zh": "西非原声 · 原始歌词",
+        "en": "West African Acoustic · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "体育",
+        "en": "Sports"
+      }
+    },
+    {
+      "id": "c4ffba07-462e-4765-875f-ffd60c95cb6b",
+      "title": "292 A Flash of Blue Across the Glass - MapKAI - Travel tourism and leisure - Tourism carrying capacity",
+      "durationSeconds": 120.111,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《今天明明还有票》创作。",
+        "en": "A story-theme song for There Were Still Tickets Today."
+      },
+      "style": {
+        "zh": "微醺复古电子 · 原始歌词",
+        "en": "Chillwave · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "旅行、旅游与休闲",
+        "en": "Travel tourism and leisure"
+      }
     }
   ],
   "102": [
@@ -22443,6 +22511,27 @@ const categoryGroupSongEditions = {
         "zh": "运输服务",
         "en": "Transport services"
       }
+    },
+    {
+      "id": "c5d0e8c3-6ad8-4ec9-a296-67959ea44ce5",
+      "title": "288 The Key Turns When I Get There - MapKAI - Transport services - Last-mile and intermodal integration",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《下车以后还有多久》创作。",
+        "en": "A story-theme song for How Long After the Train?."
+      },
+      "style": {
+        "zh": "合成器流行 · 原始歌词",
+        "en": "Synth Pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "运输服务",
+        "en": "Transport services"
+      }
     }
   ],
   "072": [
@@ -22893,6 +22982,27 @@ const categoryGroupSongEditions = {
       "subjectLabel": {
         "zh": "老年人与残障成人照护",
         "en": "Care of the elderly and of disabled adults"
+      }
+    },
+    {
+      "id": "ae679477-f697-420b-b5e5-c8c568aa674f",
+      "title": "291 The Pencil's in Your Hand - MapKAI - Child care and youth services - Positive youth development",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《窗边新贴了张纸》创作。",
+        "en": "A story-theme song for A New Sign by the Window."
+      },
+      "style": {
+        "zh": "室内乐配乐 · 原始歌词",
+        "en": "Chamber Soundtrack · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "儿童照护与青少年服务",
+        "en": "Child care and youth services"
       }
     }
   ],
@@ -23574,7 +23684,12 @@ const categorySongTopicLabelsZh = {
   "Geotechnical risk": "岩土工程风险",
   "Mixed-use development": "混合功能开发",
   "Factor of safety": "安全系数",
-  "Infrastructure life-cycle management": "基础设施全生命周期管理"
+  "Infrastructure life-cycle management": "基础设施全生命周期管理",
+  "Last-mile and intermodal integration": "最后一公里与多式联运",
+  "Revenue management": "收益管理",
+  "Constraints-led approach": "限制导向训练",
+  "Positive youth development": "积极青少年发展",
+  "Tourism carrying capacity": "旅游承载力"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -24153,6 +24268,21 @@ const categorySongEditionFieldCodes = {
   ],
   "65c2ba7a-98a9-44e2-b262-67343b5b67bc": [
     "0732"
+  ],
+  "c5d0e8c3-6ad8-4ec9-a296-67959ea44ce5": [
+    "1041"
+  ],
+  "9c9e94d2-26bf-48e3-81cb-6ad340b777b6": [
+    "1013"
+  ],
+  "620e618e-397f-4c7b-a19c-04f1dd59c808": [
+    "1014"
+  ],
+  "ae679477-f697-420b-b5e5-c8c568aa674f": [
+    "0922"
+  ],
+  "c4ffba07-462e-4765-875f-ffd60c95cb6b": [
+    "1015"
   ]
 };
 
@@ -27406,7 +27536,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.465").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.466").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

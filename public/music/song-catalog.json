@@ -2,7 +2,7 @@
   "schemaVersion": "mapkai-song-catalog.v1",
   "numberingPolicy": "Persistent number; initial createdAt ascending then ID ascending; future append only",
   "titleFormat": "NNN Song Name - MapKAI - Subject - Concept",
-  "nextNumber": 288,
+  "nextNumber": 293,
   "songs": [
     {
       "id": "5acde69b-c30b-4b39-8b76-b544737135f5",
@@ -3683,6 +3683,71 @@
       "language": "en",
       "brandName": "MapKAI",
       "title": "287 Count the Years on the Back - MapKAI - Building and civil engineering - Infrastructure life-cycle management"
+    },
+    {
+      "id": "c5d0e8c3-6ad8-4ec9-a296-67959ea44ce5",
+      "number": 288,
+      "numberLabel": "288",
+      "songName": "The Key Turns When I Get There",
+      "subjectName": "Transport services",
+      "canonicalSubjectName": "Transport services",
+      "conceptName": "Last-mile and intermodal integration",
+      "createdAt": "2026-12-13T13:20:04.327Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "288 The Key Turns When I Get There - MapKAI - Transport services - Last-mile and intermodal integration"
+    },
+    {
+      "id": "9c9e94d2-26bf-48e3-81cb-6ad340b777b6",
+      "number": 289,
+      "numberLabel": "289",
+      "songName": "Four Chairs at Five O'Clock",
+      "subjectName": "Hotel restaurants and catering",
+      "canonicalSubjectName": "Hotel restaurants and catering",
+      "conceptName": "Revenue management",
+      "createdAt": "2026-12-13T13:20:04.328Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "289 Four Chairs at Five O'Clock - MapKAI - Hotel restaurants and catering - Revenue management"
+    },
+    {
+      "id": "620e618e-397f-4c7b-a19c-04f1dd59c808",
+      "number": 290,
+      "numberLabel": "290",
+      "songName": "Which Way Did the Little Ball Go?",
+      "subjectName": "Sports",
+      "canonicalSubjectName": "Sports",
+      "conceptName": "Constraints-led approach",
+      "createdAt": "2026-12-13T13:20:04.329Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "290 Which Way Did the Little Ball Go? - MapKAI - Sports - Constraints-led approach"
+    },
+    {
+      "id": "ae679477-f697-420b-b5e5-c8c568aa674f",
+      "number": 291,
+      "numberLabel": "291",
+      "songName": "The Pencil's in Your Hand",
+      "subjectName": "Child care and youth services",
+      "canonicalSubjectName": "Child care and youth services",
+      "conceptName": "Positive youth development",
+      "createdAt": "2026-12-13T13:20:04.330Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "291 The Pencil's in Your Hand - MapKAI - Child care and youth services - Positive youth development"
+    },
+    {
+      "id": "c4ffba07-462e-4765-875f-ffd60c95cb6b",
+      "number": 292,
+      "numberLabel": "292",
+      "songName": "A Flash of Blue Across the Glass",
+      "subjectName": "Travel tourism and leisure",
+      "canonicalSubjectName": "Travel tourism and leisure",
+      "conceptName": "Tourism carrying capacity",
+      "createdAt": "2026-12-13T13:20:04.331Z",
+      "language": "en",
+      "brandName": "MapKAI",
+      "title": "292 A Flash of Blue Across the Glass - MapKAI - Travel tourism and leisure - Tourism carrying capacity"
     }
   ]
 }
