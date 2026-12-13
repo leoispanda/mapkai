@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.462";
+const appVersion = "0.1.463";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -16304,7 +16304,17 @@ const storyThemeSongIds = {
   "0716-drag": "31a9ed5b-0073-4937-a12b-4ace5def6921",
   "0716-redundancy": "94616444-3abd-465a-881b-a65752516fb7",
   "0716-stability-and-control": "38e59e8b-2641-4e26-ad7e-009555f9915a",
-  "0721-haccp": "8e596442-d784-4552-946c-c60df2d1bc08"
+  "0721-haccp": "8e596442-d784-4552-946c-c60df2d1bc08",
+  "0721-thermal-processing": "cd9b5d1a-14de-4571-afc3-d1b52d27f6a5",
+  "0721-water-activity": "b2e17de1-b055-4041-a244-76680eec0f91",
+  "0722-anisotropy": "b55fb87e-5443-4af0-a7a1-4dc4ab7802e8",
+  "0722-structure-property-relationship": "5b751a1b-c787-4488-88e9-d26565e0b89c",
+  "0723-fibre-structure-property": "67aac25b-5ed7-4521-bfa6-2ad55d996ee5",
+  "0724-cut-off-grade": "25fb5c07-100c-42fd-9dad-c7250d88b8d0",
+  "0724-geotechnical-risk": "ca6cc6e4-1735-4e36-8b18-e061d8982d43",
+  "0731-mixed-use-development": "b8873bbd-616e-4f49-8075-def3e75bc2d2",
+  "0732-factor-of-safety": "691e5c78-87cf-43cf-a632-bd8b03ee7329",
+  "0732-infrastructure-life-cycle": "65c2ba7a-98a9-44e2-b262-67343b5b67bc"
 };
 
 // Reviewed concept matches for individual stories. Titles follow the public recording catalog.
@@ -20792,6 +20802,69 @@ const categoryGroupSongEditions = {
         "zh": "建筑学与城市规划",
         "en": "Architecture and town planning"
       }
+    },
+    {
+      "id": "b8873bbd-616e-4f49-8075-def3e75bc2d2",
+      "title": "285 Leave the Bus Card at Home - MapKAI - Architecture and town planning - Mixed-use development",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《星期天还得坐几站》创作。",
+        "en": "A story-theme song for How Many Stops This Sunday?."
+      },
+      "style": {
+        "zh": "清响吉他流行 · 原始歌词",
+        "en": "Jangle Pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "建筑学与城市规划",
+        "en": "Architecture and town planning"
+      }
+    },
+    {
+      "id": "691e5c78-87cf-43cf-a632-bd8b03ee7329",
+      "title": "286 Lay the Moon Down Low - MapKAI - Building and civil engineering - Factor of safety",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《纸做的月亮》创作。",
+        "en": "A story-theme song for The Paper Moon."
+      },
+      "style": {
+        "zh": "原声蓝调 · 原始歌词",
+        "en": "Acoustic Blues · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "建筑与土木工程",
+        "en": "Building and civil engineering"
+      }
+    },
+    {
+      "id": "65c2ba7a-98a9-44e2-b262-67343b5b67bc",
+      "title": "287 Count the Years on the Back - MapKAI - Building and civil engineering - Infrastructure life-cycle management",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《多出来的六栏》创作。",
+        "en": "A story-theme song for Six More Columns."
+      },
+      "style": {
+        "zh": "嘟哇 · 原始歌词",
+        "en": "Doo Wop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "建筑与土木工程",
+        "en": "Building and civil engineering"
+      }
     }
   ],
   "081": [
@@ -22435,6 +22508,153 @@ const categoryGroupSongEditions = {
         "zh": "食品加工",
         "en": "Food processing"
       }
+    },
+    {
+      "id": "cd9b5d1a-14de-4571-afc3-d1b52d27f6a5",
+      "title": "278 Hang, Red Ribbon - MapKAI - Food processing - Thermal processing",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《不肯落下去的那一勺》创作。",
+        "en": "A story-theme song for The Spoonful That Wouldn't Fall."
+      },
+      "style": {
+        "zh": "新灵魂乐 · 原始歌词",
+        "en": "Neo Soul · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "食品加工",
+        "en": "Food processing"
+      }
+    },
+    {
+      "id": "b2e17de1-b055-4041-a244-76680eec0f91",
+      "title": "279 Did It Snap? - MapKAI - Food processing - Water activity",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《掰不断的那片饼干》创作。",
+        "en": "A story-theme song for The Cracker That Wouldn't Snap."
+      },
+      "style": {
+        "zh": "卡利普索 · 原始歌词",
+        "en": "Calypso · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "食品加工",
+        "en": "Food processing"
+      }
+    },
+    {
+      "id": "b55fb87e-5443-4af0-a7a1-4dc4ab7802e8",
+      "title": "280 Let Go, May - MapKAI - Materials glass paper plastic and wood - Anisotropy",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《把食谱放开看看》创作。",
+        "en": "A story-theme song for Go On, Let Go of the Recipe."
+      },
+      "style": {
+        "zh": "爵士华尔兹 · 原始歌词",
+        "en": "Jazz Waltz · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "材料：玻璃、纸、塑料与木材",
+        "en": "Materials glass paper plastic and wood"
+      }
+    },
+    {
+      "id": "5b751a1b-c787-4488-88e9-d26565e0b89c",
+      "title": "281 Stand Up, Little Horse - MapKAI - Materials glass paper plastic and wood - Structure-property relationship",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《小陶马在鞠躬》创作。",
+        "en": "A story-theme song for Why Is the Little Horse Bowing?."
+      },
+      "style": {
+        "zh": "室内乐配乐 · 原始歌词",
+        "en": "Chamber Soundtrack · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "材料：玻璃、纸、塑料与木材",
+        "en": "Materials glass paper plastic and wood"
+      }
+    },
+    {
+      "id": "67aac25b-5ed7-4521-bfa6-2ad55d996ee5",
+      "title": "282 One Gong to Go - MapKAI - Textiles clothes footwear and leather - Fibre structure and textile properties",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《那只伸不进袖口的手》创作。",
+        "en": "A story-theme song for The Hand That Wouldn't Go Through."
+      },
+      "style": {
+        "zh": "国风流行 · 原始歌词",
+        "en": "GuoFeng Pop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "纺织：服装、鞋类与皮革",
+        "en": "Textiles clothes footwear and leather"
+      }
+    },
+    {
+      "id": "25fb5c07-100c-42fd-9dad-c7250d88b8d0",
+      "title": "283 Flip That Card - MapKAI - Mining and extraction - Cut-off grade",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《两张卡都写着 0.8%》创作。",
+        "en": "A story-theme song for Both Cards Say 0.8%."
+      },
+      "style": {
+        "zh": "神游舞曲 · 原始歌词",
+        "en": "Trip Hop · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "采矿与开采",
+        "en": "Mining and extraction"
+      }
+    },
+    {
+      "id": "ca6cc6e4-1735-4e36-8b18-e061d8982d43",
+      "title": "284 Rub Out the Red Line - MapKAI - Mining and extraction - Geotechnical risk",
+      "durationSeconds": 120.032625,
+      "meta": {
+        "zh": "英文 · 原版 · 2:00 · 待听审",
+        "en": "English · Original · 2:00 · Listening review pending"
+      },
+      "core": {
+        "zh": "根据《把那根红线先擦掉》创作。",
+        "en": "A story-theme song for Rub Out the Red Line."
+      },
+      "style": {
+        "zh": "当代古典 · 原始歌词",
+        "en": "Contemporary Classical · Original lyrics"
+      },
+      "subjectLabel": {
+        "zh": "采矿与开采",
+        "en": "Mining and extraction"
+      }
     }
   ],
   "023": [
@@ -23344,7 +23564,17 @@ const categorySongTopicLabelsZh = {
   "Drag and transport efficiency": "阻力与运输效率",
   "Safety redundancy": "安全冗余",
   "Stability and control": "稳定性与操纵性",
-  "Hazard Analysis and Critical Control Points": "危害分析与关键控制点"
+  "Hazard Analysis and Critical Control Points": "危害分析与关键控制点",
+  "Thermal processing": "热加工",
+  "Water activity": "水分活度",
+  "Anisotropy": "各向异性",
+  "Structure-property relationship": "结构与性能关系",
+  "Fibre structure and textile properties": "纤维结构与织物性能",
+  "Cut-off grade": "边界品位",
+  "Geotechnical risk": "岩土工程风险",
+  "Mixed-use development": "混合功能开发",
+  "Factor of safety": "安全系数",
+  "Infrastructure life-cycle management": "基础设施全生命周期管理"
 };
 
 // Topic placements are explicit: sharing a broad category does not make a song
@@ -23893,6 +24123,36 @@ const categorySongEditionFieldCodes = {
   ],
   "8e596442-d784-4552-946c-c60df2d1bc08": [
     "0721"
+  ],
+  "cd9b5d1a-14de-4571-afc3-d1b52d27f6a5": [
+    "0721"
+  ],
+  "b2e17de1-b055-4041-a244-76680eec0f91": [
+    "0721"
+  ],
+  "b55fb87e-5443-4af0-a7a1-4dc4ab7802e8": [
+    "0722"
+  ],
+  "5b751a1b-c787-4488-88e9-d26565e0b89c": [
+    "0722"
+  ],
+  "67aac25b-5ed7-4521-bfa6-2ad55d996ee5": [
+    "0723"
+  ],
+  "25fb5c07-100c-42fd-9dad-c7250d88b8d0": [
+    "0724"
+  ],
+  "ca6cc6e4-1735-4e36-8b18-e061d8982d43": [
+    "0724"
+  ],
+  "b8873bbd-616e-4f49-8075-def3e75bc2d2": [
+    "0731"
+  ],
+  "691e5c78-87cf-43cf-a632-bd8b03ee7329": [
+    "0732"
+  ],
+  "65c2ba7a-98a9-44e2-b262-67343b5b67bc": [
+    "0732"
   ]
 };
 
@@ -27146,7 +27406,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.462").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.463").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
