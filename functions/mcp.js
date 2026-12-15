@@ -83,8 +83,9 @@ export async function onRequest({ request, env }) {
   }
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers });
   const accept = request.headers.get('Accept') || '*/*';
-  if (['GET', 'HEAD'].includes(request.method) && accept.includes('text/html') && !accept.includes('text/event-stream')) {
-    return connectionPage(request);
+  if (request.method === 'GET' || request.method === 'HEAD') {
+    const guide = connectionPage(request, accept, headers);
+    if (guide) return guide;
   }
   if (request.method !== 'POST') {
     headers.set('Allow', allow);

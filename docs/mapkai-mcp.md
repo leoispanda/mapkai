@@ -1,6 +1,8 @@
 # MapKAI MCP
 
-Use `https://www.mapkai.com/mcp` as a remote Streamable HTTP server with no sign-in. A browser requesting HTML at this URL sees the connection guide. Use `?lang=zh` or `?lang=en` for the guide. The demo runs a real MCP client on the same origin. It sends fixed topic and story identifiers, with credentials omitted.
+Use `https://www.mapkai.com/mcp` as a remote Streamable HTTP server with no sign-in. The [English guide](https://www.mapkai.com/mcp) and [Chinese guide](https://www.mapkai.com/mcp?lang=zh) include the connection details and list of tools in the initial HTML. The interactive demo runs a real MCP client on the same origin. It sends fixed topic and story identifiers, with credentials omitted.
+
+Ordinary GET and HEAD requests with a missing or wildcard Accept header return the HTML guide. Request `text/markdown` or `text/plain` for a text version. An explicit `text/event-stream` GET still returns 405 because there is no SSE subscription. Send MCP requests by POST.
 
 ## Try a lesson
 

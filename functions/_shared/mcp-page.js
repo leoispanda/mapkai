@@ -1,15 +1,79 @@
-// Browser view of /mcp. The example uses the same public endpoint as an AI client.
-export function connectionPage(request) {
+const endpoint = 'https://www.mapkai.com/mcp';
+
+// Keep an explicit event-stream GET on the MCP transport (no SSE subscription).
+// Link checkers and crawlers often send only */* or omit Accept altogether.
+function guideType(accept) {
+  const weights = new Map();
+  for (const item of accept.toLowerCase().split(',')) {
+    const [type, ...params] = item.split(';').map(s => s.trim());
+    const q = params.find(p => /^q\s*=/.test(p));
+    const weight = q ? Number(q.split('=')[1]) : 1;
+    weights.set(type, weight > 0 && weight <= 1 ? weight : 0);
+  }
+  if (weights.get('text/event-stream')) return null;
+  const fallback = weights.get('text/*') ?? weights.get('*/*') ?? 0;
+  const html = weights.get('text/html') ?? fallback;
+  const markdown = weights.get('text/markdown') ?? 0;
+  const plain = weights.get('text/plain') ?? 0;
+  const best = Math.max(html, markdown, plain);
+  if (!best) return null;
+  if (html === best && weights.has('text/html')) return 'text/html';
+  if (markdown === best) return 'text/markdown';
+  return plain === best ? 'text/plain' : 'text/html';
+}
+
+export function connectionPage(request, accept, headers) {
+  const type = guideType(accept);
+  if (!type) return null;
   const choice = new URL(request.url).searchParams.get('lang');
   const zh = choice === 'zh' || (choice !== 'en' && /^zh\b/i.test(request.headers.get('Accept-Language') || ''));
   const lang = zh ? 'zh' : 'en';
+  const canonical = zh ? endpoint + '?lang=zh' : endpoint;
+  const title = zh ? 'MapKAI MCP 接入指南' : 'MapKAI MCP connection guide';
+  const description = zh
+    ? '把 MapKAI 接入 AI 助手，搜索 80 个学科的中英文故事，查阅概念、练习题和配套歌曲。无需登录或 API 密钥。'
+    : 'Connect an AI assistant to MapKAI to search stories in English and Chinese across 80 subjects, explore concepts and find questions and songs. No sign-in or API key required.';
+  const setup = zh
+    ? '名称填 MapKAI，粘贴上方网址。连接方式选 Streamable HTTP，认证选「无需登录」。'
+    : 'Name the server MapKAI and paste the URL above. Choose Streamable HTTP and no authentication.';
+  const example = zh ? '用 MapKAI 讲一个关于风险分散的故事，让我先猜结局。'
+    : 'Use MapKAI to tell me a story about diversification. Let me guess the ending.';
+  const heading = zh ? '六个只读工具' : 'Six read-only tools';
+  const tools = [
+    ['explore_subjects', zh ? '浏览学科和分类' : 'Browse subjects and fields'],
+    ['search_knowledge', zh ? '按主题查找故事和故事 ID' : 'Search by topic to find stories and their IDs'],
+    ['get_story', zh ? '按 ID 读取开头、结局或全文' : 'Read the opening, ending or full story by ID'],
+    ['get_concept', zh ? '查看原理、适用边界和参考资料' : 'Explore the concept, its limits and references'],
+    ['get_music', zh ? '查找配套歌曲的收听链接' : 'Find listening links for companion songs'],
+    ['get_question', zh ? '获取故事思考题或学科练习题' : 'Get a reflection prompt or a practice question'],
+  ];
+  headers.append('Vary', 'Accept-Language');
+  headers.set('Content-Language', lang);
+  headers.set('Content-Type', type + '; charset=utf-8');
+  if (type !== 'text/html') {
+    const guide = [
+      title, description, endpoint, setup, example, heading,
+      tools.map(([name, label]) => '- ' + name + ' — ' + label).join('\n'),
+    ].join('\n\n');
+    return new Response(request.method === 'HEAD' ? null : guide, { headers });
+  }
   const nonce = crypto.randomUUID().replaceAll('-', '');
   const html = `<!doctype html>
 <html lang="${zh ? 'zh-CN' : 'en'}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${zh ? '把 MapKAI 接入你的 AI 助手' : 'Connect MapKAI to your AI assistant'} · MCP</title>
+<title>${title}</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${canonical}">
+<link rel="alternate" hreflang="en" href="${endpoint}">
+<link rel="alternate" hreflang="zh" href="${endpoint}?lang=zh">
+<link rel="alternate" hreflang="x-default" href="${endpoint}">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.mapkai.com/assets/mapkai-og-image.png">
 <link rel="icon" href="/favicon.ico">
 <style nonce="${nonce}">
 *{box-sizing:border-box}
@@ -37,6 +101,8 @@ button:disabled{opacity:.7;cursor:progress}
 ol{padding-left:22px;margin:22px 0 0;color:#334155}
 li{padding-left:5px;margin:7px 0}
 li::marker{font-weight:650;color:#1d4ed8}
+.tools{padding-left:22px;color:#334155}
+.tools code{font-size:.95em;color:#0f172a}
 section{border-top:1px solid #d6dce5;margin-top:36px;padding-top:30px}
 section button{background:#fff;color:#1d4ed8;border-color:#acc3f7;margin-top:6px}
 section button:hover{background:#eff6ff}
@@ -63,14 +129,14 @@ footer a{color:inherit}
 <h1>${zh ? '把 MapKAI 接入你的 AI 助手' : 'Connect MapKAI to your AI assistant'}</h1>
 <p class="lead">${zh ? '让 AI 从 80 个学科中找到一个故事，陪你猜结局、听一首歌，再用一道生活题试试自己。' : 'Ask for a story from 80 subjects. Predict the ending, listen to a song and try the idea in a new situation.'}</p>
 <div class="address">
-<input id="url" aria-label="${zh ? 'MCP 服务器地址' : 'MCP server URL'}" readonly value="https://www.mapkai.com/mcp">
+<input id="url" aria-label="${zh ? 'MCP 服务器地址' : 'MCP server URL'}" readonly value="${endpoint}">
 <button id="copy" aria-live="polite">${zh ? '复制网址' : 'Copy URL'}</button>
 </div>
 <div id="copyNote" role="status"></div>
 <ol>
 <li>${zh ? '在 Claude 的「连接器」中添加自定义网页连接器。其他助手需支持远程 MCP。' : 'In Claude, open Connectors and add a custom web connector. In other assistants, check for remote MCP support.'}</li>
-<li>${zh ? '名称填 MapKAI，粘贴上方网址，选择「无需登录」并连接。' : 'Name it MapKAI, paste the URL above, select “No sign-in” and connect.'}</li>
-<li>${zh ? '试着问「用 MapKAI 讲一个关于风险分散的故事，让我先猜结局。」' : 'Try asking “Use MapKAI to tell me a story about diversification. Let me guess the ending.”'}</li>
+<li>${setup}</li>
+<li>${zh ? '试着问「' + example + '」' : 'Try asking “' + example + '”'}</li>
 </ol>
 <section aria-labelledby="title">
 <h2 id="title" tabindex="-1">${zh ? '两份工作，能保住一天的收入吗？' : 'Can two jobs guarantee a day’s pay?'}</h2>
@@ -80,18 +146,19 @@ footer a{color:inherit}
 <button id="read" aria-controls="story">${zh ? '读故事开头' : 'Read the opening'}</button>
 <noscript>${zh ? '请启用 JavaScript 试读。' : 'Enable JavaScript to try the story.'}</noscript>
 </section>
+<section aria-labelledby="tools">
+<h2 id="tools">${heading}</h2>
+<p>${zh ? '连接到 ' : 'Connect to '}<code>${endpoint}</code>${zh ? '，无需 API 密钥。' : ' without an API key.'}</p>
+<ul class="tools">${tools.map(([name, label]) => '<li><code>' + name + '</code> — ' + label + '</li>').join('')}</ul>
+</section>
 </main>
 <footer><span>${zh ? '仅访问公开内容 · 不保存学习进度' : 'Read-only access to public content · Progress is not saved'}</span><a href="/privacy?lang=${lang}">${zh ? '隐私' : 'Privacy'}</a></footer>
 <script nonce="${nonce}">${client}</script>
 </body>
 </html>`;
-  return new Response(request.method === 'HEAD' ? null : html, { headers: {
-    'Content-Type': 'text/html; charset=utf-8',
-    'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; connect-src 'self'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'`,
-    'Cache-Control': 'no-store',
-    'Referrer-Policy': 'no-referrer',
-    'X-Content-Type-Options': 'nosniff',
-  } });
+  headers.set('Content-Security-Policy', `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; connect-src 'self'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'`);
+  headers.set('Referrer-Policy', 'no-referrer');
+  return new Response(request.method === 'HEAD' ? null : html, { headers });
 }
 
 const client = String.raw`

@@ -31,9 +31,9 @@ function database() {
   };
 }
 
-function fixture(env = { MAPKAI_DB: database(), ASSETS }) {
+function fixture(env = { MAPKAI_DB: database(), ASSETS }, url = endpoint) {
   function send(body, headers = {}, method = 'POST') {
-    const request = new Request(endpoint, { method, headers: {
+    const request = new Request(url, { method, headers: {
       'Content-Type': 'application/json', Accept: 'application/json, text/event-stream',
       'CF-Connecting-IP': '192.0.2.4', ...headers,
     }, body: typeof body === 'string' ? body : JSON.stringify(body) });
@@ -56,6 +56,59 @@ function fixture(env = { MAPKAI_DB: database(), ASSETS }) {
   }
   return { send, rpc, call };
 }
+
+test('Ordinary GET and HEAD expose the bilingual guide without client scripts or a database', async () => {
+  const { send, rpc } = fixture({});
+  const { tools } = (await rpc('tools/list')).result;
+  for (const [url, lang] of [[endpoint, 'en'], [endpoint + '?lang=zh', 'zh']]) {
+    const guide = fixture({}, url);
+    for (const Accept of ['*/*', 'text/*', 'text/html, */*;q=0.8', 'TEXT/HTML', 'text/markdown;q=0.5,text/html']) {
+      const page = await guide.send(undefined, { Accept }, 'GET');
+      assert.equal(page.status, 200);
+      assert.equal(page.headers.get('Content-Language'), lang);
+      assert.match(page.headers.get('Vary'), /Accept-Language/i);
+      assert.match(page.headers.get('Content-Type'), /^text\/html/);
+      const html = await page.text();
+      assert.ok(html.includes('<link rel="canonical" href="' + url + '">'));
+      assert.match(html, /<meta name="description"/);
+      const body = html.split('<main>')[1].split('</main>')[0].replace(/<[^>]+>/g, ' ');
+      assert.ok(body.includes(endpoint) && body.includes('Streamable HTTP'));
+      assert.ok(body.includes(lang === 'zh' ? '无需登录' : 'no authentication'));
+      for (const t of tools) assert.ok(body.includes(t.name));
+    }
+    const head = await guide.send(undefined, { Accept: '*/*' }, 'HEAD');
+    assert.equal(head.status, 200);
+    assert.match(head.headers.get('Content-Type'), /^text\/html/);
+    assert.equal(await head.text(), '');
+    assert.ok(asset('/sitemap.xml').includes('<loc>' + url + '</loc>'));
+  }
+  assert.equal(asset('/sitemap.xml'), readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8'));
+  const request = new Request(endpoint);
+  assert.ok(!request.headers.has('Accept'));
+  const page = bundle ? await bundle.fetch(request, {}, { waitUntil() {} }) : await onRequest({ request, env: {} });
+  assert.equal(page.status, 200);
+  assert.match(page.headers.get('Content-Type'), /^text\/html/);
+  for (const Accept of ['text/event-stream, */*', 'text/html, TEXT/EVENT-STREAM', 'application/json', 'text/html;q=0, */*', '*/*;q=0']) {
+    assert.equal((await send(undefined, { Accept }, 'GET')).status, 405);
+  }
+  assert.equal((await send(undefined, { Accept: '*/*', Origin: 'https://example.org' }, 'GET')).status, 403);
+});
+
+test('Text readers receive a guide in the requested language and format', async () => {
+  const { send } = fixture({});
+  for (const type of ['text/markdown', 'text/plain']) {
+    const headers = { Accept: type + ', */*;q=0.8', 'Accept-Language': 'zh-CN' };
+    const response = await send(undefined, headers, 'GET');
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get('Content-Type'), type + '; charset=utf-8');
+    const guide = await response.text();
+    for (const term of [endpoint, 'Streamable HTTP', '无需登录', 'search_knowledge', 'get_story']) assert.ok(guide.includes(term));
+    assert.doesNotMatch(guide, /<script|<html/);
+    const head = await send(undefined, headers, 'HEAD');
+    assert.equal(head.status, 200);
+    assert.equal(await head.text(), '');
+  }
+});
 
 test('Browser connection page, strict origin, HTTP and JSON-RPC handling', async () => {
   const { send, rpc } = fixture({});
