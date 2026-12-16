@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.472";
+const appVersion = "0.1.473";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -139,8 +139,8 @@ const masteryLabels = {
 
 const routeMeta = {
   "/": {
-    title: "MapKAI — AI-Native Knowledge Mapping and Decision Systems",
-    description: "MapKAI helps people and teams turn scattered ideas into structured knowledge maps, reflective thinking systems, and clearer AI-assisted decisions.",
+    title: "MapKAI — Map Your Knowledge with AI",
+    description: "Answer three everyday questions to see which ideas you draw on. Explore your knowledge map through stories and songs across 80 subjects.",
   },
   "/stories": {
     title: "MapKAI Stories — Knowledge Mapping Through Real Scenarios",
@@ -153,8 +153,8 @@ const routeMeta = {
     robots: "noindex, nofollow",
   },
   "/explore": {
-    title: "MapKAI Explore — Start an AI-Native Knowledge Map",
-    description: "Answer a few everyday questions and reveal early active, quiet, and unexplored areas in your personal knowledge map.",
+    title: "Explore Your Knowledge in Three Questions · MapKAI",
+    description: "Start with three everyday situations. See the perspectives you use most and choose what to explore next on your knowledge map.",
   },
   "/toolbox/pdc": {
     title: "MapKAI PDC — AI Decision Council for Structured Reflection",
@@ -166,8 +166,8 @@ const routeMeta = {
     robots: "noindex, nofollow",
   },
   "/map": {
-    title: "MapKAI Knowledge Map — Explore 11 Knowledge Lenses",
-    description: "Explore MapKAI's knowledge lenses and see which fields are unknown, emerging, familiar, or active in a learning map.",
+    title: "Interactive Knowledge Map · MapKAI",
+    description: "Explore 11 fields of knowledge on an interactive map. Answer questions to see how familiar you are with each field.",
   },
   "/map-challenge": {
     title: "MapKAI Map Challenge — Open the Knowledge Map",
@@ -188,7 +188,7 @@ const routeMeta = {
   },
   "/about": {
     title: "About MapKAI — Knowledge Mapping for the AI Era",
-    description: "Learn how MapKAI helps people and teams navigate knowledge, reflection, learning, and decisions in the AI era.",
+    description: "Learn how MapKAI connects everyday questions, stories and songs, and how it uses AI to help you explore unfamiliar subjects.",
   },
   "/privacy": {
     title: "MapKAI Privacy — Low-Data Knowledge Exploration",
@@ -15896,20 +15896,18 @@ function updateRouteMeta(route) {
   const ogTitle = document.querySelector('meta[property="og:title"]');
   const ogDescription = document.querySelector('meta[property="og:description"]');
   const ogUrl = document.querySelector('meta[property="og:url"]');
-  const ogImage = document.querySelector('meta[property="og:image"]');
+  const ogType = document.querySelector('meta[property="og:type"]');
   const twitterTitle = document.querySelector('meta[name="twitter:title"]');
   const twitterDescription = document.querySelector('meta[name="twitter:description"]');
-  const twitterImage = document.querySelector('meta[name="twitter:image"]');
   if (description) description.setAttribute("content", meta.description);
-  if (robots) robots.setAttribute("content", meta.robots || "index, follow");
+  if (robots) robots.setAttribute("content", meta.robots || "index, follow, max-image-preview:large");
   if (canonical) canonical.setAttribute("href", canonicalUrl);
   if (ogTitle) ogTitle.setAttribute("content", meta.title);
   if (ogDescription) ogDescription.setAttribute("content", meta.description);
   if (ogUrl) ogUrl.setAttribute("content", canonicalUrl);
-  if (ogImage) ogImage.setAttribute("content", "https://www.mapkai.com/assets/mapkai-og-image.png");
+  if (ogType) ogType.setAttribute("content", article ? "article" : "website");
   if (twitterTitle) twitterTitle.setAttribute("content", meta.title);
   if (twitterDescription) twitterDescription.setAttribute("content", meta.description);
-  if (twitterImage) twitterImage.setAttribute("content", "https://www.mapkai.com/assets/mapkai-og-image.png");
 }
 
 function makeStatus(status, ready) {
@@ -27798,7 +27796,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.472").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.473").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },

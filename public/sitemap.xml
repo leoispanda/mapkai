@@ -1,63 +1,2525 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.mapkai.com/</loc></url>
+  <url><loc>https://www.mapkai.com/explore</loc></url>
+  <url><loc>https://www.mapkai.com/map</loc></url>
+  <url><loc>https://www.mapkai.com/map-challenge</loc></url>
+  <url><loc>https://www.mapkai.com/about</loc></url>
+  <url><loc>https://www.mapkai.com/privacy</loc></url>
+  <url><loc>https://www.mapkai.com/responsible-use</loc></url>
+  <url><loc>https://www.mapkai.com/cookies</loc></url>
+  <url><loc>https://www.mapkai.com/terms</loc></url>
+  <url><loc>https://www.mapkai.com/ai-transparency</loc></url>
+  <url><loc>https://www.mapkai.com/mcp</loc></url>
+  <url><loc>https://www.mapkai.com/mcp?lang=zh</loc></url>
   <url>
-    <loc>https://www.mapkai.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.mapkai.com/concept-fables/0011-mastery-learning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0011-mastery-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0011-mastery-learning?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/explore</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.mapkai.com/concept-fables/0011-mastery-learning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0011-mastery-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0011-mastery-learning?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/map</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.mapkai.com/concept-fables/0011-prerequisite-structure?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0011-prerequisite-structure?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0011-prerequisite-structure?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/pdc</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.mapkai.com/concept-fables/0011-prerequisite-structure?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0011-prerequisite-structure?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0011-prerequisite-structure?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/mcp</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.mapkai.com/concept-fables/0011-transfer-of-learning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0011-transfer-of-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0011-transfer-of-learning?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/mcp?lang=zh</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.mapkai.com/concept-fables/0011-transfer-of-learning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0011-transfer-of-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0011-transfer-of-learning?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.mapkai.com/concept-fables/0021-functional-literacy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0021-functional-literacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0021-functional-literacy?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://www.mapkai.com/concept-fables/0021-functional-literacy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0021-functional-literacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0021-functional-literacy?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/responsible-use</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://www.mapkai.com/concept-fables/0021-number-sense?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0021-number-sense?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0021-number-sense?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/cookies</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://www.mapkai.com/concept-fables/0021-number-sense?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0021-number-sense?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0021-number-sense?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://www.mapkai.com/concept-fables/0021-orthographic-mapping?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0021-orthographic-mapping?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0021-orthographic-mapping?lang=zh"/>
   </url>
   <url>
-    <loc>https://www.mapkai.com/ai-transparency</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://www.mapkai.com/concept-fables/0021-orthographic-mapping?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0021-orthographic-mapping?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0021-orthographic-mapping?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0031-deliberate-practice?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0031-deliberate-practice?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0031-deliberate-practice?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0031-deliberate-practice?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0031-deliberate-practice?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0031-deliberate-practice?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0031-metacognitive-regulation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0031-metacognitive-regulation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0031-metacognitive-regulation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0031-metacognitive-regulation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0031-metacognitive-regulation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0031-metacognitive-regulation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0031-self-efficacy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0031-self-efficacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0031-self-efficacy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0031-self-efficacy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0031-self-efficacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0031-self-efficacy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0111-cognitive-load?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0111-cognitive-load?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0111-cognitive-load?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0111-cognitive-load?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0111-cognitive-load?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0111-cognitive-load?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0111-constructivist-learning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0111-constructivist-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0111-constructivist-learning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0111-constructivist-learning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0111-constructivist-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0111-constructivist-learning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0111-formative-assessment?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0111-formative-assessment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0111-formative-assessment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0111-formative-assessment?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0111-formative-assessment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0111-formative-assessment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0112-emergent-curriculum?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0112-emergent-curriculum?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0112-emergent-curriculum?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0112-emergent-curriculum?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0112-emergent-curriculum?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0112-emergent-curriculum?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0112-joint-attention?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0112-joint-attention?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0112-joint-attention?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0112-joint-attention?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0112-joint-attention?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0112-joint-attention?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0112-play-based-learning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0112-play-based-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0112-play-based-learning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0112-play-based-learning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0112-play-based-learning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0112-play-based-learning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0113-classroom-routines?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0113-classroom-routines?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0113-classroom-routines?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0113-classroom-routines?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0113-classroom-routines?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0113-classroom-routines?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0113-inclusive-pedagogy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0113-inclusive-pedagogy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0113-inclusive-pedagogy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0113-inclusive-pedagogy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0113-inclusive-pedagogy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0113-inclusive-pedagogy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0113-teacher-noticing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0113-teacher-noticing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0113-teacher-noticing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0113-teacher-noticing?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0113-teacher-noticing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0113-teacher-noticing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0114-disciplinary-literacy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0114-disciplinary-literacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0114-disciplinary-literacy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0114-disciplinary-literacy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0114-disciplinary-literacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0114-disciplinary-literacy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0114-misconception-diagnosis?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0114-misconception-diagnosis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0114-misconception-diagnosis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0114-misconception-diagnosis?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0114-misconception-diagnosis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0114-misconception-diagnosis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0114-pedagogical-content-knowledge?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0114-pedagogical-content-knowledge?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0114-pedagogical-content-knowledge?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0114-pedagogical-content-knowledge?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0114-pedagogical-content-knowledge?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0114-pedagogical-content-knowledge?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0211-diegetic-sound?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0211-diegetic-sound?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0211-diegetic-sound?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0211-diegetic-sound?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0211-diegetic-sound?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0211-diegetic-sound?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0211-framing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0211-framing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0211-framing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0211-framing?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0211-framing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0211-framing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0211-montage?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0211-montage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0211-montage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0211-montage?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0211-montage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0211-montage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0212-affordance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0212-affordance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0212-affordance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0212-affordance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0212-affordance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0212-affordance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0212-design-constraints?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0212-design-constraints?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0212-design-constraints?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0212-design-constraints?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0212-design-constraints?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0212-design-constraints?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0212-ergonomics?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0212-ergonomics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0212-ergonomics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0212-ergonomics?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0212-ergonomics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0212-ergonomics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0213-medium-specificity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0213-medium-specificity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0213-medium-specificity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0213-medium-specificity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0213-medium-specificity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0213-medium-specificity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0213-negative-space?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0213-negative-space?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0213-negative-space?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0213-negative-space?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0213-negative-space?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0213-negative-space?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0213-visual-hierarchy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0213-visual-hierarchy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0213-visual-hierarchy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0213-visual-hierarchy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0213-visual-hierarchy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0213-visual-hierarchy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0214-iterative-craftsmanship?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0214-iterative-craftsmanship?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0214-iterative-craftsmanship?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0214-iterative-craftsmanship?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0214-iterative-craftsmanship?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0214-iterative-craftsmanship?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0214-material-affordance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0214-material-affordance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0214-material-affordance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0214-material-affordance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0214-material-affordance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0214-material-affordance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0214-tacit-knowledge?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0214-tacit-knowledge?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0214-tacit-knowledge?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0214-tacit-knowledge?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0214-tacit-knowledge?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0214-tacit-knowledge?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0215-ensemble-coordination?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0215-ensemble-coordination?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0215-ensemble-coordination?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0215-ensemble-coordination?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0215-ensemble-coordination?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0215-ensemble-coordination?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0215-entrainment?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0215-entrainment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0215-entrainment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0215-entrainment?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0215-entrainment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0215-entrainment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0215-tension-and-resolution?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0215-tension-and-resolution?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0215-tension-and-resolution?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0215-tension-and-resolution?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0215-tension-and-resolution?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0215-tension-and-resolution?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0221-sacred-and-profane?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0221-sacred-and-profane?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0221-sacred-and-profane?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0221-sacred-and-profane?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0221-sacred-and-profane?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0221-sacred-and-profane?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0221-theodicy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0221-theodicy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0221-theodicy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0221-theodicy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0221-theodicy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0221-theodicy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0221-theological-hermeneutics?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0221-theological-hermeneutics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0221-theological-hermeneutics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0221-theological-hermeneutics?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0221-theological-hermeneutics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0221-theological-hermeneutics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0222-historical-contingency?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0222-historical-contingency?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0222-historical-contingency?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0222-historical-contingency?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0222-historical-contingency?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0222-historical-contingency?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0222-source-criticism?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0222-source-criticism?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0222-source-criticism?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0222-source-criticism?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0222-source-criticism?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0222-source-criticism?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0222-stratigraphy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0222-stratigraphy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0222-stratigraphy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0222-stratigraphy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0222-stratigraphy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0222-stratigraphy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0223-moral-luck?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0223-moral-luck?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0223-moral-luck?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0223-moral-luck?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0223-moral-luck?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0223-moral-luck?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0223-reflective-equilibrium?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0223-reflective-equilibrium?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0223-reflective-equilibrium?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0223-reflective-equilibrium?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0223-reflective-equilibrium?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0223-reflective-equilibrium?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0223-validity-and-soundness?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0223-validity-and-soundness?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0223-validity-and-soundness?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0223-validity-and-soundness?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0223-validity-and-soundness?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0223-validity-and-soundness?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0231-comprehensible-input?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0231-comprehensible-input?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0231-comprehensible-input?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0231-comprehensible-input?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0231-comprehensible-input?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0231-comprehensible-input?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0231-interlanguage?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0231-interlanguage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0231-interlanguage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0231-interlanguage?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0231-interlanguage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0231-interlanguage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0231-noticing-hypothesis?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0231-noticing-hypothesis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0231-noticing-hypothesis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0231-noticing-hypothesis?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0231-noticing-hypothesis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0231-noticing-hypothesis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0232-arbitrariness-of-the-sign?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0232-arbitrariness-of-the-sign?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0232-arbitrariness-of-the-sign?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0232-arbitrariness-of-the-sign?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0232-arbitrariness-of-the-sign?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0232-arbitrariness-of-the-sign?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0232-focalization?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0232-focalization?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0232-focalization?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0232-focalization?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0232-focalization?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0232-focalization?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0232-pragmatics?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0232-pragmatics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0232-pragmatics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0232-pragmatics?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0232-pragmatics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0232-pragmatics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0311-marginal-analysis?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0311-marginal-analysis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0311-marginal-analysis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0311-marginal-analysis?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0311-marginal-analysis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0311-marginal-analysis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0311-negative-externality?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0311-negative-externality?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0311-negative-externality?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0311-negative-externality?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0311-negative-externality?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0311-negative-externality?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0311-opportunity-cost?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0311-opportunity-cost?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0311-opportunity-cost?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0311-opportunity-cost?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0311-opportunity-cost?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0311-opportunity-cost?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0312-collective-action-problem?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0312-collective-action-problem?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0312-collective-action-problem?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0312-collective-action-problem?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0312-collective-action-problem?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0312-collective-action-problem?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0312-political-legitimacy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0312-political-legitimacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0312-political-legitimacy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0312-political-legitimacy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0312-political-legitimacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0312-political-legitimacy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0312-separation-of-powers?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0312-separation-of-powers?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0312-separation-of-powers?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0312-separation-of-powers?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0312-separation-of-powers?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0312-separation-of-powers?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0313-cognitive-dissonance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0313-cognitive-dissonance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0313-cognitive-dissonance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0313-cognitive-dissonance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0313-cognitive-dissonance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0313-cognitive-dissonance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0313-fundamental-attribution-error?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0313-fundamental-attribution-error?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0313-fundamental-attribution-error?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0313-fundamental-attribution-error?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0313-fundamental-attribution-error?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0313-fundamental-attribution-error?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0313-operant-conditioning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0313-operant-conditioning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0313-operant-conditioning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0313-operant-conditioning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0313-operant-conditioning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0313-operant-conditioning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0314-habitus?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0314-habitus?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0314-habitus?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0314-habitus?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0314-habitus?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0314-habitus?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0314-norm-enforcement?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0314-norm-enforcement?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0314-norm-enforcement?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0314-norm-enforcement?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0314-norm-enforcement?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0314-norm-enforcement?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0314-social-construction?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0314-social-construction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0314-social-construction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0314-social-construction?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0314-social-construction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0314-social-construction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0321-agenda-setting?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0321-agenda-setting?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0321-agenda-setting?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0321-agenda-setting?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0321-agenda-setting?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0321-agenda-setting?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0321-source-triangulation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0321-source-triangulation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0321-source-triangulation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0321-source-triangulation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0321-source-triangulation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0321-source-triangulation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0321-verification?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0321-verification?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0321-verification?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0321-verification?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0321-verification?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0321-verification?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0322-archival-silence?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0322-archival-silence?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0322-archival-silence?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0322-archival-silence?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0322-archival-silence?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0322-archival-silence?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0322-metadata?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0322-metadata?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0322-metadata?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0322-metadata?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0322-metadata?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0322-metadata?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0322-provenance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0322-provenance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0322-provenance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0322-provenance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0322-provenance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0322-provenance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0411-accrual-accounting?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0411-accrual-accounting?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0411-accrual-accounting?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0411-accrual-accounting?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0411-accrual-accounting?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0411-accrual-accounting?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0411-double-entry-bookkeeping?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0411-double-entry-bookkeeping?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0411-double-entry-bookkeeping?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0411-double-entry-bookkeeping?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0411-double-entry-bookkeeping?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0411-double-entry-bookkeeping?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0411-tax-incidence?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0411-tax-incidence?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0411-tax-incidence?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0411-tax-incidence?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0411-tax-incidence?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0411-tax-incidence?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0412-diversification?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0412-diversification?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0412-diversification?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0412-diversification?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0412-diversification?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0412-diversification?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0412-moral-hazard?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0412-moral-hazard?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0412-moral-hazard?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0412-moral-hazard?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0412-moral-hazard?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0412-moral-hazard?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0412-time-value-of-money?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0412-time-value-of-money?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0412-time-value-of-money?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0412-time-value-of-money?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0412-time-value-of-money?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0412-time-value-of-money?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0413-dynamic-capabilities?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0413-dynamic-capabilities?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0413-dynamic-capabilities?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0413-dynamic-capabilities?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0413-dynamic-capabilities?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0413-dynamic-capabilities?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0413-principal-agent-problem?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0413-principal-agent-problem?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0413-principal-agent-problem?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0413-principal-agent-problem?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0413-principal-agent-problem?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0413-principal-agent-problem?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0413-psychological-safety?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0413-psychological-safety?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0413-psychological-safety?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0413-psychological-safety?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0413-psychological-safety?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0413-psychological-safety?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0414-customer-lifetime-value?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0414-customer-lifetime-value?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0414-customer-lifetime-value?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0414-customer-lifetime-value?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0414-customer-lifetime-value?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0414-customer-lifetime-value?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0414-segmentation-targeting-positioning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0414-segmentation-targeting-positioning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0414-segmentation-targeting-positioning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0414-segmentation-targeting-positioning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0414-segmentation-targeting-positioning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0414-segmentation-targeting-positioning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0414-signaling?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0414-signaling?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0414-signaling?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0414-signaling?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0414-signaling?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0414-signaling?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0415-coordination-cost?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0415-coordination-cost?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0415-coordination-cost?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0415-coordination-cost?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0415-coordination-cost?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0415-coordination-cost?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0415-information-triage?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0415-information-triage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0415-information-triage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0415-information-triage?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0415-information-triage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0415-information-triage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0415-record-version-control?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0415-record-version-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0415-record-version-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0415-record-version-control?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0415-record-version-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0415-record-version-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0416-bullwhip-effect?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0416-bullwhip-effect?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0416-bullwhip-effect?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0416-bullwhip-effect?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0416-bullwhip-effect?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0416-bullwhip-effect?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0416-inventory-turnover?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0416-inventory-turnover?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0416-inventory-turnover?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0416-inventory-turnover?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0416-inventory-turnover?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0416-inventory-turnover?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0416-price-discrimination?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0416-price-discrimination?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0416-price-discrimination?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0416-price-discrimination?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0416-price-discrimination?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0416-price-discrimination?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0417-adaptive-expertise?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0417-adaptive-expertise?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0417-adaptive-expertise?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0417-adaptive-expertise?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0417-adaptive-expertise?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0417-adaptive-expertise?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0417-community-of-practice?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0417-community-of-practice?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0417-community-of-practice?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0417-community-of-practice?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0417-community-of-practice?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0417-community-of-practice?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0417-role-clarity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0417-role-clarity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0417-role-clarity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0417-role-clarity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0417-role-clarity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0417-role-clarity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0421-burden-of-proof?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0421-burden-of-proof?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0421-burden-of-proof?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0421-burden-of-proof?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0421-burden-of-proof?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0421-burden-of-proof?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0421-precedent?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0421-precedent?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0421-precedent?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0421-precedent?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0421-precedent?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0421-precedent?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0421-rule-of-law?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0421-rule-of-law?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0421-rule-of-law?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0421-rule-of-law?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0421-rule-of-law?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0421-rule-of-law?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0511-gene-environment-interaction?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0511-gene-environment-interaction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0511-gene-environment-interaction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0511-gene-environment-interaction?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0511-gene-environment-interaction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0511-gene-environment-interaction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0511-homeostasis?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0511-homeostasis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0511-homeostasis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0511-homeostasis?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0511-homeostasis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0511-homeostasis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0511-natural-selection?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0511-natural-selection?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0511-natural-selection?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0511-natural-selection?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0511-natural-selection?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0511-natural-selection?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0512-enzyme-catalysis?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0512-enzyme-catalysis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0512-enzyme-catalysis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0512-enzyme-catalysis?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0512-enzyme-catalysis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0512-enzyme-catalysis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0512-feedback-inhibition?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0512-feedback-inhibition?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0512-feedback-inhibition?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0512-feedback-inhibition?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0512-feedback-inhibition?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0512-feedback-inhibition?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0512-protein-structure-function?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0512-protein-structure-function?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0512-protein-structure-function?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0512-protein-structure-function?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0512-protein-structure-function?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0512-protein-structure-function?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0521-ecological-resilience?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0521-ecological-resilience?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0521-ecological-resilience?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0521-ecological-resilience?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0521-ecological-resilience?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0521-ecological-resilience?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0521-ecosystem-services?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0521-ecosystem-services?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0521-ecosystem-services?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0521-ecosystem-services?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0521-ecosystem-services?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0521-ecosystem-services?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0521-tragedy-of-the-commons?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0521-tragedy-of-the-commons?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0521-tragedy-of-the-commons?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0521-tragedy-of-the-commons?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0521-tragedy-of-the-commons?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0521-tragedy-of-the-commons?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0522-carrying-capacity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0522-carrying-capacity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0522-carrying-capacity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0522-carrying-capacity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0522-carrying-capacity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0522-carrying-capacity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0522-habitat-fragmentation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0522-habitat-fragmentation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0522-habitat-fragmentation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0522-habitat-fragmentation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0522-habitat-fragmentation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0522-habitat-fragmentation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0522-trophic-cascade?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0522-trophic-cascade?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0522-trophic-cascade?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0522-trophic-cascade?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0522-trophic-cascade?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0522-trophic-cascade?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0531-activation-energy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0531-activation-energy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0531-activation-energy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0531-activation-energy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0531-activation-energy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0531-activation-energy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0531-chemical-equilibrium?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0531-chemical-equilibrium?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0531-chemical-equilibrium?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0531-chemical-equilibrium?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0531-chemical-equilibrium?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0531-chemical-equilibrium?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0531-stoichiometry?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0531-stoichiometry?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0531-stoichiometry?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0531-stoichiometry?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0531-stoichiometry?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0531-stoichiometry?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0532-deep-time?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0532-deep-time?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0532-deep-time?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0532-deep-time?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0532-deep-time?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0532-deep-time?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0532-plate-tectonics?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0532-plate-tectonics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0532-plate-tectonics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0532-plate-tectonics?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0532-plate-tectonics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0532-plate-tectonics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0532-rock-cycle?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0532-rock-cycle?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0532-rock-cycle?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0532-rock-cycle?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0532-rock-cycle?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0532-rock-cycle?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0533-conservation-of-energy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0533-conservation-of-energy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0533-conservation-of-energy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0533-conservation-of-energy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0533-conservation-of-energy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0533-conservation-of-energy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0533-entropy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0533-entropy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0533-entropy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0533-entropy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0533-entropy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0533-entropy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0533-field-concept?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0533-field-concept?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0533-field-concept?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0533-field-concept?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0533-field-concept?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0533-field-concept?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0541-invariance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0541-invariance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0541-invariance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0541-invariance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0541-invariance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0541-invariance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0541-mathematical-induction?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0541-mathematical-induction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0541-mathematical-induction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0541-mathematical-induction?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0541-mathematical-induction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0541-mathematical-induction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0541-proof-by-contradiction?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0541-proof-by-contradiction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0541-proof-by-contradiction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0541-proof-by-contradiction?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0541-proof-by-contradiction?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0541-proof-by-contradiction?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0542-bayesian-updating?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0542-bayesian-updating?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0542-bayesian-updating?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0542-bayesian-updating?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0542-bayesian-updating?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0542-bayesian-updating?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0542-regression-to-the-mean?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0542-regression-to-the-mean?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0542-regression-to-the-mean?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0542-regression-to-the-mean?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0542-regression-to-the-mean?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0542-regression-to-the-mean?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0542-sampling-bias?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0542-sampling-bias?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0542-sampling-bias?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0542-sampling-bias?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0542-sampling-bias?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0542-sampling-bias?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0611-file-hierarchy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0611-file-hierarchy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0611-file-hierarchy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0611-file-hierarchy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0611-file-hierarchy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0611-file-hierarchy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0611-least-privilege?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0611-least-privilege?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0611-least-privilege?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0611-least-privilege?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0611-least-privilege?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0611-least-privilege?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0611-mental-models?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0611-mental-models?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0611-mental-models?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0611-mental-models?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0611-mental-models?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0611-mental-models?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0612-database-normalization?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0612-database-normalization?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0612-database-normalization?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0612-database-normalization?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0612-database-normalization?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0612-database-normalization?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0612-defense-in-depth?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0612-defense-in-depth?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0612-defense-in-depth?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0612-defense-in-depth?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0612-defense-in-depth?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0612-defense-in-depth?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0612-distributed-consensus?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0612-distributed-consensus?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0612-distributed-consensus?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0612-distributed-consensus?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0612-distributed-consensus?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0612-distributed-consensus?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0613-computational-complexity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0613-computational-complexity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0613-computational-complexity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0613-computational-complexity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0613-computational-complexity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0613-computational-complexity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0613-modularity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0613-modularity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0613-modularity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0613-modularity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0613-modularity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0613-modularity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0613-software-testing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0613-software-testing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0613-software-testing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0613-software-testing?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0613-software-testing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0613-software-testing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0711-mass-balance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0711-mass-balance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0711-mass-balance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0711-mass-balance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0711-mass-balance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0711-mass-balance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0711-process-control?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0711-process-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0711-process-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0711-process-control?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0711-process-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0711-process-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0711-residence-time?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0711-residence-time?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0711-residence-time?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0711-residence-time?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0711-residence-time?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0711-residence-time?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0712-life-cycle-assessment?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0712-life-cycle-assessment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0712-life-cycle-assessment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0712-life-cycle-assessment?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0712-life-cycle-assessment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0712-life-cycle-assessment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0712-source-control?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0712-source-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0712-source-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0712-source-control?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0712-source-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0712-source-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0712-treatment-train?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0712-treatment-train?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0712-treatment-train?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0712-treatment-train?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0712-treatment-train?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0712-treatment-train?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0713-energy-efficiency?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0713-energy-efficiency?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0713-energy-efficiency?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0713-energy-efficiency?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0713-energy-efficiency?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0713-energy-efficiency?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0713-energy-storage?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0713-energy-storage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0713-energy-storage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0713-energy-storage?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0713-energy-storage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0713-energy-storage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0713-grid-balancing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0713-grid-balancing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0713-grid-balancing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0713-grid-balancing?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0713-grid-balancing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0713-grid-balancing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0714-fail-safe-design?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0714-fail-safe-design?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0714-fail-safe-design?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0714-fail-safe-design?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0714-fail-safe-design?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0714-fail-safe-design?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0714-feedback-control?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0714-feedback-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0714-feedback-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0714-feedback-control?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0714-feedback-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0714-feedback-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0714-signal-to-noise-ratio?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0714-signal-to-noise-ratio?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0714-signal-to-noise-ratio?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0714-signal-to-noise-ratio?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0714-signal-to-noise-ratio?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0714-signal-to-noise-ratio?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0715-engineering-tolerance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0715-engineering-tolerance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0715-engineering-tolerance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0715-engineering-tolerance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0715-engineering-tolerance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0715-engineering-tolerance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0715-fatigue?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0715-fatigue?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0715-fatigue?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0715-fatigue?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0715-fatigue?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0715-fatigue?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0715-stress-strain?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0715-stress-strain?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0715-stress-strain?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0715-stress-strain?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0715-stress-strain?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0715-stress-strain?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0716-drag?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0716-drag?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0716-drag?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0716-drag?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0716-drag?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0716-drag?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0716-redundancy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0716-redundancy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0716-redundancy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0716-redundancy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0716-redundancy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0716-redundancy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0716-stability-and-control?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0716-stability-and-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0716-stability-and-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0716-stability-and-control?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0716-stability-and-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0716-stability-and-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0721-haccp?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0721-haccp?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0721-haccp?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0721-haccp?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0721-haccp?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0721-haccp?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0721-thermal-processing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0721-thermal-processing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0721-thermal-processing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0721-thermal-processing?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0721-thermal-processing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0721-thermal-processing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0721-water-activity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0721-water-activity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0721-water-activity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0721-water-activity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0721-water-activity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0721-water-activity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0722-anisotropy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0722-anisotropy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0722-anisotropy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0722-anisotropy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0722-anisotropy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0722-anisotropy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0722-design-for-circularity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0722-design-for-circularity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0722-design-for-circularity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0722-design-for-circularity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0722-design-for-circularity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0722-design-for-circularity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0722-structure-property-relationship?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0722-structure-property-relationship?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0722-structure-property-relationship?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0722-structure-property-relationship?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0722-structure-property-relationship?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0722-structure-property-relationship?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0723-fibre-structure-property?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0723-fibre-structure-property?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0723-fibre-structure-property?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0723-fibre-structure-property?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0723-fibre-structure-property?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0723-fibre-structure-property?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0723-grain-and-pattern-alignment?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0723-grain-and-pattern-alignment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0723-grain-and-pattern-alignment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0723-grain-and-pattern-alignment?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0723-grain-and-pattern-alignment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0723-grain-and-pattern-alignment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0723-supply-chain-traceability?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0723-supply-chain-traceability?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0723-supply-chain-traceability?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0723-supply-chain-traceability?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0723-supply-chain-traceability?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0723-supply-chain-traceability?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0724-cut-off-grade?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0724-cut-off-grade?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0724-cut-off-grade?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0724-cut-off-grade?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0724-cut-off-grade?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0724-cut-off-grade?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0724-extraction-externalities?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0724-extraction-externalities?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0724-extraction-externalities?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0724-extraction-externalities?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0724-extraction-externalities?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0724-extraction-externalities?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0724-geotechnical-risk?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0724-geotechnical-risk?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0724-geotechnical-risk?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0724-geotechnical-risk?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0724-geotechnical-risk?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0724-geotechnical-risk?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0731-adaptive-reuse?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0731-adaptive-reuse?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0731-adaptive-reuse?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0731-adaptive-reuse?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0731-adaptive-reuse?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0731-adaptive-reuse?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0731-human-scale?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0731-human-scale?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0731-human-scale?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0731-human-scale?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0731-human-scale?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0731-human-scale?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0731-mixed-use-development?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0731-mixed-use-development?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0731-mixed-use-development?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0731-mixed-use-development?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0731-mixed-use-development?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0731-mixed-use-development?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0732-factor-of-safety?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0732-factor-of-safety?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0732-factor-of-safety?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0732-factor-of-safety?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0732-factor-of-safety?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0732-factor-of-safety?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0732-infrastructure-life-cycle?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0732-infrastructure-life-cycle?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0732-infrastructure-life-cycle?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0732-infrastructure-life-cycle?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0732-infrastructure-life-cycle?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0732-infrastructure-life-cycle?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0732-load-path?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0732-load-path?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0732-load-path?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0732-load-path?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0732-load-path?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0732-load-path?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0811-integrated-pest-management?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0811-integrated-pest-management?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0811-integrated-pest-management?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0811-integrated-pest-management?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0811-integrated-pest-management?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0811-integrated-pest-management?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0811-nutrient-cycling?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0811-nutrient-cycling?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0811-nutrient-cycling?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0811-nutrient-cycling?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0811-nutrient-cycling?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0811-nutrient-cycling?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0811-selective-breeding-tradeoffs?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0811-selective-breeding-tradeoffs?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0811-selective-breeding-tradeoffs?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0811-selective-breeding-tradeoffs?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0811-selective-breeding-tradeoffs?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0811-selective-breeding-tradeoffs?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0812-grafting?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0812-grafting?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0812-grafting?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0812-grafting?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0812-grafting?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0812-grafting?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0812-microclimate?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0812-microclimate?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0812-microclimate?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0812-microclimate?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0812-microclimate?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0812-microclimate?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0812-phenology?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0812-phenology?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0812-phenology?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0812-phenology?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0812-phenology?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0812-phenology?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0821-ecological-succession?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0821-ecological-succession?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0821-ecological-succession?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0821-ecological-succession?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0821-ecological-succession?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0821-ecological-succession?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0821-fire-ecology?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0821-fire-ecology?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0821-fire-ecology?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0821-fire-ecology?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0821-fire-ecology?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0821-fire-ecology?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0821-sustainable-yield?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0821-sustainable-yield?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0821-sustainable-yield?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0821-sustainable-yield?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0821-sustainable-yield?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0821-sustainable-yield?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0831-bycatch?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0831-bycatch?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0831-bycatch?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0831-bycatch?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0831-bycatch?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0831-bycatch?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0831-fisheries-co-management?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0831-fisheries-co-management?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0831-fisheries-co-management?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0831-fisheries-co-management?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0831-fisheries-co-management?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0831-fisheries-co-management?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0831-maximum-sustainable-yield?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0831-maximum-sustainable-yield?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0831-maximum-sustainable-yield?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0831-maximum-sustainable-yield?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0831-maximum-sustainable-yield?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0831-maximum-sustainable-yield?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0841-five-domains-welfare?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0841-five-domains-welfare?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0841-five-domains-welfare?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0841-five-domains-welfare?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0841-five-domains-welfare?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0841-five-domains-welfare?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0841-herd-immunity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0841-herd-immunity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0841-herd-immunity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0841-herd-immunity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0841-herd-immunity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0841-herd-immunity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0841-one-health?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0841-one-health?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0841-one-health?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0841-one-health?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0841-one-health?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0841-one-health?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0911-caries-biofilm?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0911-caries-biofilm?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0911-caries-biofilm?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0911-caries-biofilm?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0911-caries-biofilm?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0911-caries-biofilm?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0911-minimal-intervention-dentistry?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0911-minimal-intervention-dentistry?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0911-minimal-intervention-dentistry?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0911-minimal-intervention-dentistry?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0911-minimal-intervention-dentistry?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0911-minimal-intervention-dentistry?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0911-occlusion?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0911-occlusion?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0911-occlusion?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0911-occlusion?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0911-occlusion?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0911-occlusion?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0912-base-rate-reasoning?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0912-base-rate-reasoning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0912-base-rate-reasoning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0912-base-rate-reasoning?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0912-base-rate-reasoning?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0912-base-rate-reasoning?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0912-differential-diagnosis?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0912-differential-diagnosis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0912-differential-diagnosis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0912-differential-diagnosis?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0912-differential-diagnosis?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0912-differential-diagnosis?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0912-evidence-based-medicine?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0912-evidence-based-medicine?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0912-evidence-based-medicine?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0912-evidence-based-medicine?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0912-evidence-based-medicine?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0912-evidence-based-medicine?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0913-continuity-of-care?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0913-continuity-of-care?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0913-continuity-of-care?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0913-continuity-of-care?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0913-continuity-of-care?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0913-continuity-of-care?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0913-early-warning-observation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0913-early-warning-observation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0913-early-warning-observation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0913-early-warning-observation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0913-early-warning-observation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0913-early-warning-observation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0913-informed-consent?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0913-informed-consent?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0913-informed-consent?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0913-informed-consent?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0913-informed-consent?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0913-informed-consent?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0914-calibration?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0914-calibration?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0914-calibration?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0914-calibration?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0914-calibration?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0914-calibration?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0914-sensitivity-specificity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0914-sensitivity-specificity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0914-sensitivity-specificity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0914-sensitivity-specificity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0914-sensitivity-specificity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0914-sensitivity-specificity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0914-signal-detection?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0914-signal-detection?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0914-signal-detection?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0914-signal-detection?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0914-signal-detection?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0914-signal-detection?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0915-biopsychosocial-model?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0915-biopsychosocial-model?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0915-biopsychosocial-model?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0915-biopsychosocial-model?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0915-biopsychosocial-model?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0915-biopsychosocial-model?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0915-graded-exposure?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0915-graded-exposure?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0915-graded-exposure?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0915-graded-exposure?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0915-graded-exposure?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0915-graded-exposure?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0915-neuroplasticity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0915-neuroplasticity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0915-neuroplasticity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0915-neuroplasticity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0915-neuroplasticity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0915-neuroplasticity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0916-drug-interactions?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0916-drug-interactions?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0916-drug-interactions?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0916-drug-interactions?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0916-drug-interactions?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0916-drug-interactions?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0916-pharmacokinetics?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0916-pharmacokinetics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0916-pharmacokinetics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0916-pharmacokinetics?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0916-pharmacokinetics?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0916-pharmacokinetics?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0916-therapeutic-window?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0916-therapeutic-window?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0916-therapeutic-window?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0916-therapeutic-window?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0916-therapeutic-window?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0916-therapeutic-window?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0917-contextual-effects?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0917-contextual-effects?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0917-contextual-effects?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0917-contextual-effects?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0917-contextual-effects?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0917-contextual-effects?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0917-evidence-hierarchy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0917-evidence-hierarchy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0917-evidence-hierarchy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0917-evidence-hierarchy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0917-evidence-hierarchy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0917-evidence-hierarchy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0917-herb-drug-interactions?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0917-herb-drug-interactions?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0917-herb-drug-interactions?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0917-herb-drug-interactions?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0917-herb-drug-interactions?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0917-herb-drug-interactions?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0921-dignity-of-risk?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0921-dignity-of-risk?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0921-dignity-of-risk?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0921-dignity-of-risk?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0921-dignity-of-risk?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0921-dignity-of-risk?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0921-person-centred-care?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0921-person-centred-care?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0921-person-centred-care?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0921-person-centred-care?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0921-person-centred-care?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0921-person-centred-care?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0921-universal-design?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0921-universal-design?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0921-universal-design?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0921-universal-design?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0921-universal-design?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0921-universal-design?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0922-attachment?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0922-attachment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0922-attachment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0922-attachment?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0922-attachment?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0922-attachment?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0922-positive-youth-development?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0922-positive-youth-development?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0922-positive-youth-development?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0922-positive-youth-development?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0922-positive-youth-development?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0922-positive-youth-development?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0922-safeguarding?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0922-safeguarding?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0922-safeguarding?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0922-safeguarding?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0922-safeguarding?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0922-safeguarding?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0923-ecological-systems-perspective?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0923-ecological-systems-perspective?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0923-ecological-systems-perspective?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0923-ecological-systems-perspective?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0923-ecological-systems-perspective?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0923-ecological-systems-perspective?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0923-motivational-interviewing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0923-motivational-interviewing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0923-motivational-interviewing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0923-motivational-interviewing?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0923-motivational-interviewing?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0923-motivational-interviewing?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0923-therapeutic-alliance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0923-therapeutic-alliance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0923-therapeutic-alliance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/0923-therapeutic-alliance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/0923-therapeutic-alliance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/0923-therapeutic-alliance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1011-cross-contamination?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1011-cross-contamination?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1011-cross-contamination?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1011-cross-contamination?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1011-cross-contamination?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1011-cross-contamination?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1011-invisible-labour?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1011-invisible-labour?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1011-invisible-labour?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1011-invisible-labour?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1011-invisible-labour?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1011-invisible-labour?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1011-standardisation-personalisation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1011-standardisation-personalisation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1011-standardisation-personalisation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1011-standardisation-personalisation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1011-standardisation-personalisation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1011-standardisation-personalisation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1012-colour-chemistry?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1012-colour-chemistry?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1012-colour-chemistry?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1012-colour-chemistry?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1012-colour-chemistry?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1012-colour-chemistry?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1012-ethical-consultation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1012-ethical-consultation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1012-ethical-consultation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1012-ethical-consultation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1012-ethical-consultation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1012-ethical-consultation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1012-hair-and-skin-structure?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1012-hair-and-skin-structure?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1012-hair-and-skin-structure?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1012-hair-and-skin-structure?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1012-hair-and-skin-structure?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1012-hair-and-skin-structure?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1013-revenue-management?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1013-revenue-management?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1013-revenue-management?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1013-revenue-management?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1013-revenue-management?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1013-revenue-management?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1013-service-dominant-logic?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1013-service-dominant-logic?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1013-service-dominant-logic?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1013-service-dominant-logic?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1013-service-dominant-logic?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1013-service-dominant-logic?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1013-service-recovery-paradox?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1013-service-recovery-paradox?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1013-service-recovery-paradox?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1013-service-recovery-paradox?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1013-service-recovery-paradox?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1013-service-recovery-paradox?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1014-constraints-led-approach?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1014-constraints-led-approach?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1014-constraints-led-approach?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1014-constraints-led-approach?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1014-constraints-led-approach?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1014-constraints-led-approach?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1014-periodisation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1014-periodisation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1014-periodisation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1014-periodisation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1014-periodisation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1014-periodisation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1014-progressive-overload?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1014-progressive-overload?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1014-progressive-overload?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1014-progressive-overload?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1014-progressive-overload?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1014-progressive-overload?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1015-experience-economy?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1015-experience-economy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1015-experience-economy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1015-experience-economy?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1015-experience-economy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1015-experience-economy?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1015-tourism-carrying-capacity?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1015-tourism-carrying-capacity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1015-tourism-carrying-capacity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1015-tourism-carrying-capacity?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1015-tourism-carrying-capacity?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1015-tourism-carrying-capacity?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1015-tourism-leakage?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1015-tourism-leakage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1015-tourism-leakage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1015-tourism-leakage?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1015-tourism-leakage?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1015-tourism-leakage?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1021-sanitation-service-chain?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1021-sanitation-service-chain?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1021-sanitation-service-chain?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1021-sanitation-service-chain?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1021-sanitation-service-chain?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1021-sanitation-service-chain?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1021-wash-behaviour-change?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1021-wash-behaviour-change?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1021-wash-behaviour-change?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1021-wash-behaviour-change?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1021-wash-behaviour-change?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1021-wash-behaviour-change?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1021-wastewater-surveillance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1021-wastewater-surveillance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1021-wastewater-surveillance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1021-wastewater-surveillance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1021-wastewater-surveillance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1021-wastewater-surveillance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1022-hierarchy-of-controls?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1022-hierarchy-of-controls?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1022-hierarchy-of-controls?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1022-hierarchy-of-controls?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1022-hierarchy-of-controls?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1022-hierarchy-of-controls?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1022-normalisation-of-deviance?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1022-normalisation-of-deviance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1022-normalisation-of-deviance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1022-normalisation-of-deviance?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1022-normalisation-of-deviance?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1022-normalisation-of-deviance?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1022-swiss-cheese-model?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1022-swiss-cheese-model?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1022-swiss-cheese-model?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1022-swiss-cheese-model?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1022-swiss-cheese-model?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1022-swiss-cheese-model?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1031-civilian-control?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1031-civilian-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1031-civilian-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1031-civilian-control?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1031-civilian-control?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1031-civilian-control?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1031-deterrence?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1031-deterrence?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1031-deterrence?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1031-deterrence?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1031-deterrence?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1031-deterrence?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1031-ooda-loop?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1031-ooda-loop?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1031-ooda-loop?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1031-ooda-loop?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1031-ooda-loop?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1031-ooda-loop?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1032-de-escalation?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1032-de-escalation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1032-de-escalation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1032-de-escalation?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1032-de-escalation?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1032-de-escalation?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1032-layered-security?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1032-layered-security?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1032-layered-security?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1032-layered-security?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1032-layered-security?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1032-layered-security?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1032-situational-crime-prevention?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1032-situational-crime-prevention?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1032-situational-crime-prevention?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1032-situational-crime-prevention?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1032-situational-crime-prevention?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1032-situational-crime-prevention?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1041-induced-demand?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1041-induced-demand?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1041-induced-demand?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1041-induced-demand?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1041-induced-demand?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1041-induced-demand?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1041-last-mile-integration?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1041-last-mile-integration?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1041-last-mile-integration?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1041-last-mile-integration?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1041-last-mile-integration?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1041-last-mile-integration?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1041-network-topology?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1041-network-topology?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1041-network-topology?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/concept-fables/1041-network-topology?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/concept-fables/1041-network-topology?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/concept-fables/1041-network-topology?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/00-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/00-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/00-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/00-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/00-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/00-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/01-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/01-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/01-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/01-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/01-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/01-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/02-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/02-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/02-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/02-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/02-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/02-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/03-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/03-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/03-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/03-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/03-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/03-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/04-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/04-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/04-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/04-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/04-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/04-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/05-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/05-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/05-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/05-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/05-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/05-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/06-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/06-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/06-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/06-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/06-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/06-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/07-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/07-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/07-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/07-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/07-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/07-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/08-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/08-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/08-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/08-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/08-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/08-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/09-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/09-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/09-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/09-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/09-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/09-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/10-subject-intro?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/10-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/10-subject-intro?lang=zh"/>
+  </url>
+  <url>
+    <loc>https://www.mapkai.com/lens-stories/10-subject-intro?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mapkai.com/lens-stories/10-subject-intro?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.mapkai.com/lens-stories/10-subject-intro?lang=zh"/>
   </url>
 </urlset>

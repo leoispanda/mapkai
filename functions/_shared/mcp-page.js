@@ -73,7 +73,7 @@ export function connectionPage(request, accept, headers) {
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://www.mapkai.com/assets/mapkai-og-image.png">
+<meta property="og:image" content="https://www.mapkai.com/assets/mapkai-compass-summit.jpg">
 <link rel="icon" href="/favicon.ico">
 <style nonce="${nonce}">
 *{box-sizing:border-box}

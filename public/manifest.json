@@ -1,7 +1,7 @@
 {
   "name": "MapKAI",
   "short_name": "MapKAI",
-  "description": "AI-native knowledge mapping, reflection, and decision systems for people and teams.",
+  "description": "MapKAI helps people explore ideas across 80 subjects through a personal knowledge map, stories and songs.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
