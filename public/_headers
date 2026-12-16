@@ -1,6 +1,6 @@
 /*
   Cache-Control: public, max-age=60
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-vKcB0t3Ijqtx8GyxBXaHxmkS5jiK8aTkoWy0cmTI/gI=' 'sha256-W7taG6Fge6tdSBe/vvbSP49HM17uyQOjc7y2KlyVdC4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; media-src 'self' https://media.turnpo.com https://media.mapkai.com; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-vKcB0t3Ijqtx8GyxBXaHxmkS5jiK8aTkoWy0cmTI/gI=' 'sha256-Fu3JCz/XC9iiYUbR5/ECd4a1ftwx+8kYV41yW34ur/s='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; media-src 'self' https://media.turnpo.com https://media.mapkai.com; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin

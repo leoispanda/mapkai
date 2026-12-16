@@ -24,6 +24,10 @@ test('the homepage declares the approved square and wide images and permits its 
   const item = type => graph.find(node => node['@type'] === type);
   assert.equal(item('WebSite').name, 'MapKAI');
   assert.equal(item('Organization').logo.url, site + '/assets/icons/icon-512.png');
+  const linkedIn = 'https://www.linkedin.com/company/mapkai/';
+  assert.ok(item('Organization').sameAs.includes(linkedIn));
+  const about = html.split('data-page="/about"')[1].split('data-page=')[0];
+  assert.ok(about.includes('href="' + linkedIn + '"'));
   assert.equal(item('WebPage').primaryImageOfPage.url, site + '/assets/mapkai-compass-summit-square.jpg');
   assert.equal(meta('og:image'), site + '/assets/mapkai-compass-summit.jpg');
   assert.equal(meta('twitter:image'), meta('og:image'));
