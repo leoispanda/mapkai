@@ -19,7 +19,7 @@ const flush = async () => { for (let index = 0; index < 30; index++) await Promi
 
 // Execute the production app with a small DOM/media model. Tests drive user and
 // native media events, not extracted copies of the queue implementation.
-function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage = null, requestPage = null, url = 'https://www.mapkai.com/music/', failPlay = false, songs = catalog, audioSession = null, savedSort = 'rank', votesReady = null, initialScores = [], listeningTotals = null } = {}) {
+function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage = null, requestPage = null, url = 'https://www.mapkai.com/music/', failPlay = false, songs = catalog, audioSession = null, cadence = null, savedSort = 'rank', votesReady = null, initialScores = [], listeningTotals = null } = {}) {
   const trace = [], snapshots = [], requestUrls = [];
   const ids = new Map(), all = [], values = new Map(), scores = new Map(initialScores);
   if (savedContinuous) values.set('mapkaiMusicContinuous.v1', savedContinuous);
@@ -106,6 +106,7 @@ function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage 
     location, history,
     navigator: audioSession ? { audioSession } : {},
     localStorage: { getItem: key => values.get(key) ?? null, setItem: (key, value) => values.set(key, value) },
+    MapKAIMusicCadence: cadence,
     MapKAIMusicPreferences: preferences,
     MapKAIMusicListening: listeningTotals && {
       createTracker: () => ({ select() {} }), status: () => ({ loaded: true }),
@@ -333,6 +334,114 @@ test('removing a different library song never clears the shared playing audio', 
   const audio = h.page.snapshot().audio; audio.metadata(); audio.currentTime = 28;
   h.setSongs(catalog.slice(1)); await h.page.load(); await flush();
   assert.equal(h.page.snapshot().audio, audio); assert.equal(audio.paused, false); assert.equal(audio.currentTime, 28);
+});
+
+function cadenceHarness(options = {}) {
+  const renders = [];
+  const cadence = {
+    render: (url, { signal }) => new Promise((resolve, reject) => {
+      renders.push({ url, signal, finish: () => resolve(new Blob(['audio'], { type: 'audio/wav' })), reject });
+    }),
+  };
+  const h = harness({ ...options, cadence });
+  const button = h.element('cadence-toggle');
+  return { ...h, renders, toggleCadence: () => h.click(button), button };
+}
+
+test('live cadence switches preserve the latest seek, volume, track and single native player', async () => {
+  const h = cadenceHarness({ savedContinuous: 'off' }); await flush();
+  await h.page.play(catalog[0].id); await flush();
+  const audio = h.page.snapshot().audio; audio.metadata(); audio.currentTime = 27; h.page.volume(0.7);
+  const original = audio.src;
+  assert.equal(h.renders.length, 0);
+  h.toggleCadence();
+  assert.equal(audio.src, original); assert.equal(audio.paused, false);
+  assert.match(h.element('cadence-status').textContent, /正在加入/);
+  h.page.seek(500); h.renders[0].finish(); await flush();
+  assert.match(audio.src, /^blob:/); assert.equal(h.page.snapshot().pendingPosition, 60);
+  audio.metadata(); assert.equal(audio.currentTime, 60); assert.equal(audio.volume, 0.7);
+  const mixed = audio.src;
+  h.visibility('hidden'); h.rank(catalog[2].id, 100); await h.page.load(); await flush();
+  assert.equal(h.page.snapshot().audio, audio); assert.equal(audio.paused, false); assert.equal(audio.src, mixed);
+  assert.equal(h.renders.length, 1); assert.equal(h.button.getAttribute('aria-pressed'), 'true');
+  h.chooseLanguage('en'); assert.match(h.element('cadence-status').textContent, /lock your screen/);
+  audio.currentTime = 68; h.toggleCadence(); await flush(); audio.metadata();
+  assert.equal(audio.src, original); assert.equal(audio.currentTime, 68); assert.equal(audio.paused, false);
+  assert.equal(h.element('cadence-status').hidden, true); assert.equal(h.renders[0].signal.aborted, true);
+});
+
+test('cadence prepared during a pause never resumes playback or starts an adjacent song', async () => {
+  const h = cadenceHarness(); await flush(); h.toggleCadence();
+  assert.equal(h.renders.length, 0);
+  await h.page.play(catalog[0].id); await flush();
+  const audio = h.page.snapshot().audio; audio.metadata(); audio.currentTime = 35;
+  h.page.pause(); await flush(); h.renders[0].finish(); await flush();
+  assert.match(audio.src, /^blob:/); audio.metadata();
+  assert.equal(audio.currentTime, 35); assert.equal(audio.paused, true);
+  assert.equal(audio.playCalls, 1); assert.equal(h.renders.length, 1);
+  h.toggleCadence(); audio.metadata();
+  assert.equal(audio.paused, true); assert.equal(audio.currentTime, 35); assert.equal(audio.playCalls, 1);
+});
+
+test('hidden continuous playback hands a prepared mix to the same player synchronously', async () => {
+  const h = cadenceHarness(); await flush(); h.toggleCadence();
+  await h.page.play(catalog[0].id); await flush();
+  const audio = h.page.snapshot().audio; audio.metadata(); h.renders[0].finish(); await flush(); audio.metadata();
+  const first = audio.src; assert.match(first, /^blob:/);
+  assert.ok(h.renders[1].url.endsWith(catalog[1].url));
+  h.renders[1].finish(); await flush();
+  assert.equal(h.renders.length, 2); assert.equal(audio.src, first);
+  h.visibility('hidden'); h.trace.length = 0; audio.finish();
+  assert.match(audio.src, /^blob:/); assert.notEqual(audio.src, first);
+  assert.deepEqual(h.trace.slice(0, 3), [['event', 'ended'], ['src', audio.src], ['play', audio.src]]);
+  assert.equal(h.page.snapshot().track.id, catalog[1].id);
+  await flush(); assert.equal(h.renders[0].signal.aborted, true);
+  assert.equal(h.renders.length, 3); assert.ok(h.renders[2].url.endsWith(catalog[2].url));
+  h.pagehide(); assert.ok(h.renders.every(r => r.signal.aborted));
+});
+
+test('rapidly changing songs or disabling cadence rejects stale results, even after re-enabling', async () => {
+  const h = cadenceHarness({ savedContinuous: 'off' }); await flush();
+  await h.page.play(catalog[0].id); h.toggleCadence();
+  await h.page.play(catalog[1].id); await flush();
+  const audio = h.page.snapshot().audio;
+  h.toggleCadence(); h.toggleCadence();
+  assert.equal(h.renders.length, 3);
+  assert.ok(h.renders[0].signal.aborted && h.renders[1].signal.aborted);
+  h.renders[0].finish(); h.renders[1].reject(new Error('Cancelled')); await flush();
+  assert.ok(audio.src.endsWith(catalog[1].url)); assert.equal(audio.paused, false);
+  h.renders[2].finish(); await flush();
+  assert.match(audio.src, /^blob:/); assert.equal(h.page.snapshot().track.id, catalog[1].id);
+  h.pagehide();
+});
+
+test('render failure and native decode failure fall back to the original song without a loop', async () => {
+  const h = cadenceHarness({ savedContinuous: 'off' }); await flush();
+  await h.page.play(catalog[1].id); await flush();
+  const audio = h.page.snapshot().audio; audio.metadata(); audio.currentTime = 12;
+  const original = audio.src;
+  h.toggleCadence(); h.renders[0].reject(new Error('Offline')); await flush();
+  assert.equal(audio.src, original); assert.equal(audio.playCalls, 1); assert.equal(audio.paused, false);
+  assert.equal(h.button.getAttribute('aria-pressed'), 'false'); assert.match(h.element('cadence-status').textContent, /失败/);
+  h.toggleCadence(); h.renders[1].finish(); await flush(); audio.metadata();
+  audio.error = { code: 4 }; audio.event('error'); await flush(); audio.metadata();
+  assert.equal(audio.src, original); assert.equal(audio.currentTime, 12); assert.equal(audio.paused, false);
+  assert.equal(h.button.getAttribute('aria-pressed'), 'false'); assert.equal(h.renders.length, 2);
+});
+
+test('a rejected WAV play with no media error resumes the original instead of hanging', async () => {
+  const h = cadenceHarness({ savedContinuous: 'off' }); await flush();
+  await h.page.play(catalog[0].id); await flush();
+  const audio = h.page.snapshot().audio; audio.metadata(); audio.currentTime = 17;
+  const original = audio.src;
+  h.toggleCadence();
+  const gate = h.delayNext();
+  h.renders[0].finish(); await flush();
+  audio.paused = true;
+  gate.reject(Object.assign(new Error('Unsupported WAV'), { name: 'NotSupportedError' }));
+  await flush(); audio.metadata();
+  assert.equal(audio.src, original); assert.equal(audio.currentTime, 17); assert.equal(audio.paused, false);
+  assert.equal(h.page.snapshot().pending, false); assert.equal(h.button.getAttribute('aria-pressed'), 'false');
 });
 
 test('bridge restore is paused until toggle and applies the saved position when metadata arrives', async () => {

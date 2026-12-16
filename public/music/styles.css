@@ -68,3 +68,18 @@ body[data-theme=dark] .form-status[data-kind=error]{background:#422d14;color:#f5
 
 /* Expanded lyric settings need the player’s full width, including on phones. */
 .playlist-options[open]{flex-basis:100%}
+
+/* Keep the cadence switch visible next to the playback controls. */
+.cadence-toggle{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0;border:0;border-radius:6px;background:none;color:var(--ink);font-size:12px;font-weight:600;line-height:1.4;text-align:left;justify-self:start}
+.cadence-toggle::before{content:"";flex:none;width:34px;height:20px;border-radius:10px;background:var(--muted)}
+.cadence-toggle::after{content:"";position:absolute;left:3px;top:calc(50% - 7px);width:14px;height:14px;border-radius:50%;background:var(--surface)}
+.cadence-toggle:hover,.cadence-toggle[aria-pressed=true]{color:var(--blue)}
+.cadence-toggle[aria-pressed=true]::before{background:var(--blue)}
+.cadence-toggle[aria-pressed=true]::after{transform:translateX(14px)}
+@media(prefers-reduced-motion:no-preference){.cadence-toggle::after{transition:transform .15s ease}}
+.cadence-status{padding:3px 0 8px;color:var(--muted);font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:600px){
+  .playlist-options-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+  .playlist-options>summary{justify-content:flex-start}
+  .playlist-options[open]{grid-column:1/-1}
+}

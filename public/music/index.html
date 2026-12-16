@@ -8,14 +8,15 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self' blob:; base-uri 'self'; form-action 'self'; object-src 'none'">
   <title>MapKAI Music</title>
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/site-shell.css?v=0.1.475">
-  <link rel="stylesheet" href="/music/styles.css?v=0.1.475">
-  <script src="/site-shell.js?v=0.1.475" defer></script>
+  <link rel="stylesheet" href="/site-shell.css?v=0.1.476">
+  <link rel="stylesheet" href="/music/styles.css?v=0.1.476">
+  <script src="/site-shell.js?v=0.1.476" defer></script>
   <script src="/music/lyrics-sync.js?v=car-lyrics-20261024" defer></script>
   <script src="/music/preferences.js?v=music-votes-20261014" defer></script>
   <script src="/music/tempo.js?v=direct-track-20261212" defer></script>
   <script src="/music/listening.js?v=completion-fix-20261026" defer></script>
-  <script src="/music/app.js?v=0.1.475" defer></script>
+  <script src="/music/cadence.js?v=0.1.476" defer></script>
+  <script src="/music/app.js?v=0.1.476" defer></script>
   <link rel="stylesheet" href="/content-share.css?v=quiet-actions-20261024">
   <script src="/content-share.js?v=quiet-actions-20261024" defer></script>
 </head>
@@ -55,11 +56,16 @@
         </div>
 
       </div>
-      <div class="playlist-options-row"><label class="continuous-control"><input id="continuous-play" type="checkbox" checked><span data-i18n="continuousPlay">Continuous play</span></label><label class="continuous-control car-lyrics-control"><input id="car-lyrics" type="checkbox" disabled aria-describedby="car-lyrics-status"><span data-i18n="carLyrics">Car lyrics (trial)</span></label><details id="playlist-options" class="playlist-options"><summary data-i18n="playlistOptions">Lyrics &amp; settings</summary><div class="playlist-options-body"><div id="playlist-reactions" class="playlist-reactions"></div><label class="playback-volume"><span data-i18n="volumeLabel">Volume</span><input id="playlist-volume" type="range" min="0" max="100" step="1" value="100" aria-label="Volume" data-aria="volumeLabel"></label>
+      <div class="playlist-options-row">
+        <button id="cadence-toggle" class="cadence-toggle" data-i18n="cadence" type="button" aria-pressed="false" aria-describedby="cadence-status">180 步频</button>
+        <label class="continuous-control"><input id="continuous-play" type="checkbox" checked><span data-i18n="continuousPlay">Continuous play</span></label>
+        <label class="continuous-control car-lyrics-control"><input id="car-lyrics" type="checkbox" disabled aria-describedby="car-lyrics-status"><span data-i18n="carLyrics">Car lyrics (trial)</span></label>
+        <details id="playlist-options" class="playlist-options"><summary data-i18n="playlistOptions">Lyrics &amp; settings</summary><div class="playlist-options-body"><div id="playlist-reactions" class="playlist-reactions"></div><label class="playback-volume"><span data-i18n="volumeLabel">Volume</span><input id="playlist-volume" type="range" min="0" max="100" step="1" value="100" aria-label="Volume" data-aria="volumeLabel"></label>
       <p id="playlist-lyrics" class="lyrics-text" role="region" tabindex="0" aria-labelledby="playlist-title"><span id="playlist-lyric-span" class="lyrics-current"></span></p>
       <p id="playlist-caption-note" class="lyrics-unavailable" hidden></p>
       <p id="playlist-lyrics-unavailable" class="lyrics-unavailable" hidden></p>
       </div></details></div>
+      <p id="cadence-status" class="cadence-status" role="status" hidden></p>
       <p id="car-lyrics-status" class="lyrics-unavailable" hidden></p>
       <p id="playlist-error" class="track-error" role="status" hidden></p>
     </section>

@@ -99,7 +99,7 @@ for (const file of ['toolbox/frameworks/app.js', 'public/toolbox/frameworks/app.
 for (const file of ['music/index.html', 'public/music/index.html']) {
   const path = resolve(repoRoot, file);
   prepareUpdate(path, updateAssetReferences(readFileSync(path, 'utf8'), version)
-    .replace(/(\/music\/(?:app\.js|styles\.css))(?:\?v=[^"']*)?/g, `$1?v=${version}`));
+    .replace(/(\/music\/(?:app\.js|cadence\.js|styles\.css))(?:\?v=[^"']*)?/g, `$1?v=${version}`));
 }
 
 prepareUpdate(versionPath, `${JSON.stringify({ version, updatedAt: new Date().toISOString() }, null, 2)}\n`);

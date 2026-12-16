@@ -3,6 +3,8 @@
 
   const copy = {
     zh: {
+      cadence: '180 步频', cadenceArmed: '播放歌曲时加入每分钟 180 声的节拍。', cadencePreparing: '正在加入节拍，请等节拍响起后再锁屏。',
+      cadenceReady: '节拍已加入，可以锁屏。', cadencePaused: '继续播放即可听到音乐和节拍。', cadenceFailed: '节拍加载失败，已切回原曲。请重新打开开关再试。',
       carLyrics: '车载歌词（试用）', carNoTiming: '这首歌没有同步时间轴，车屏继续显示歌名。', carHint: '尝试在车屏歌名位置逐句显示歌词；手机锁屏后的效果需实测。', captionLyrics: '同步字幕（与 MV 相同）', captionHint: '字幕时间为近似值；省略号表示未确认的字句。完整原稿另行保留。',
       back: '← 返回 Toolbox', intro: '选一首，接着听。按编号、歌名或学科找歌。', aiNotice: '所有 AI 创作的歌曲均保留标识；完整歌词与介绍可按需展开。', aiGenerated: 'AI 生成', running180: '180 BPM · 跑步', library: '歌曲列表', searchLabel: '搜索歌曲', search: '编号、歌名、学科或概念…', manage: '管理歌曲',
       like: '点赞', dislike: '不喜欢', likeLabel: '点赞 {title}；累计 {count} 票', dislikeLabel: '不喜欢 {title}；累计 {count} 票', reactionLabel: '{title} 的共享投票', voteScore: '总分 {score}', retryVote: '重试{reaction}', votePending: '正在提交这一票…', voteUnknown: '这票结果未确认，请重试同一操作；不会重复计票。', voteRateLimited: '操作太频繁，这次未计票，请稍后再试。', voteRejected: '这次未计票，请稍后再试。', voteUnavailable: '暂时无法提交，这次未计票。', voteRetryLabel: '重试{reaction}：{title}；累计 {count} 票', preferencesNotice: '默认按受欢迎程度排序：赞 − 不喜欢，得分越高越靠前。每次点击记一票，跨浏览器共享。', preferencesLoading: '正在载入共享票数。', preferencesUnavailable: '共享票数暂不可用；已显示的票数可能不是最新。', preferencesRecovery: '浏览器暂不支持保存待确认投票；结果未确认时，请留在本页重试。',
@@ -16,6 +18,8 @@
       loading: '正在载入歌曲…', count: '{count} 首歌曲', filteredCount: '{shown} / {count} 首歌曲', playing: '正在播放：{title}', buffering: '正在缓冲：{title}', playSong: '播放', pauseSong: '暂停', loadingSong: '正在缓冲…', retrySong: '点击重试', audioLabel: '播放 {title}', pauseLabel: '暂停 {title}', cancelLabel: '停止载入 {title}', retryLabel: '重新播放 {title}', controlsLabel: '{title} 的播放控制', audioError: '暂时无法播放这首歌，点击卡片重试。', previewAudio: '试听所选歌曲', authenticating: '正在打开工作室…', wrongCode: '管理密码不正确，请再试一次。', loginFailed: '暂时无法打开工作室，请稍后再试。', chooseFirst: '请先选择一首歌曲。', invalidFile: '请选择 MP3、M4A 或 WAV 格式的歌曲。', fileTooLarge: '这首歌超过 25 MB，请选择更小的文件。', emptyFile: '这个文件是空的，请重新选择。', addTitle: '请给这首歌填写一个名字。', uploading: '正在上传歌曲，请保持页面打开…', publishing: '文件已发送，正在加入歌曲列表…', uploaded: '上传成功，已加入公开歌曲列表。你可以继续上传下一首。', uploadedRefresh: '歌曲已上传。暂时无法刷新歌曲列表，请稍后重新载入。', uploadFailed: '上传未完成，请再试一次。', sessionExpired: '请重新输入管理密码，再上传这首歌。', tooMany: '操作太频繁，请稍后再试。', titleLimit: '歌名最多 120 个字。', descriptionLimit: '介绍最多 500 个字。', storageFull: '暂时无法保存这首歌，请稍后再试。', unknownOutcome: '连接中断，无法确认上传结果。请先重新载入歌曲列表，确认歌曲是否已经出现。',
     },
     en: {
+      cadence: '180 steps/min', cadenceArmed: 'Start a song to hear 180 clicks per minute.', cadencePreparing: 'Adding clicks. Wait until you hear them before locking your screen.',
+      cadenceReady: 'Clicks are on. You can lock your screen.', cadencePaused: 'Resume to hear music and clicks together.', cadenceFailed: 'Could not add clicks. The original track is selected. Toggle again to retry.',
       carLyrics: 'Car lyrics (trial)', carNoTiming: 'No synchronized timing for this song; the car keeps the song title.', carHint: 'Try showing each lyric in the car’s title field. Updates with the phone locked need testing.', captionLyrics: 'Synchronized MV subtitles', captionHint: 'Approximate subtitle timing; ellipses mark uncertain words. Original written lyrics remain separate.',
       back: '← Back to Toolbox', intro: 'Pick a song and keep listening. Find it by number, title, or subject.', aiNotice: 'AI-created songs remain labelled. Open a song’s details for its full lyrics and introduction.', aiGenerated: 'AI-generated', running180: '180 BPM · Running', library: 'Song list', searchLabel: 'Search songs', search: 'Number, title, subject, or concept…', manage: 'Manage songs',
       like: 'Like', dislike: 'Dislike', likeLabel: 'Like {title}; {count} total votes', dislikeLabel: 'Dislike {title}; {count} total votes', reactionLabel: 'Shared votes for {title}', voteScore: 'Score {score}', retryVote: 'Retry {reaction}', votePending: 'Submitting this vote…', voteUnknown: 'This vote is unconfirmed. Retry the same action without counting it twice.', voteRateLimited: 'Too many requests. This vote was not counted; try again later.', voteRejected: 'This vote was not counted. Please try again later.', voteUnavailable: 'Unable to submit. This vote was not counted.', voteRetryLabel: 'Retry {reaction}: {title}; {count} total votes', preferencesNotice: 'Most popular first by default: likes − dislikes, highest score first. Each click adds one vote; totals are shared across browsers.', preferencesLoading: 'Loading shared vote totals.', preferencesUnavailable: 'Shared totals are unavailable; displayed counts may be out of date.', preferencesRecovery: 'This browser cannot save unconfirmed votes. Stay on this page to retry an unconfirmed result.',
@@ -76,6 +80,8 @@
   let advancing = false;
   let playbackRequest = 0;
   let audioSessionLease = null;
+  let cadenceEnabled = false, cadenceFailed = false;
+  const mixes = new Map();
   const playlistLyrics = {
     lyricsText: $('playlist-lyrics'), lyricsSpan: $('playlist-lyric-span'),
     lyricsUnavailable: $('playlist-lyrics-unavailable'), currentLyricLine: null, trackId: null,
@@ -361,15 +367,101 @@
     return startPlayback(card);
   }
 
-  async function startPlayback(card, { restart = false, automatic = false } = {}) {
+  // Both the song and clicks play through the one native player, even while
+  // the browser suspends page timers and Web Audio on the lock screen.
+  function songSource(track) {
+    return (cadenceEnabled && mixes.get(track.url)?.src) || track.url;
+  }
+
+  function switchCadenceSource() {
+    const card = selectedCard;
+    if (!card || playbackAudio.ended || playbackAudio.src === songSource(card.track)) return;
+    // Sample at handoff, not when the render began. The listener may have
+    // advanced, sought or paused while the song was being decoded.
+    card.restoreSeconds ??= playbackAudio.currentTime;
+    // A rejected play() may already have set paused without setting error.
+    // An explicit pause always clears playbackIntent, including during fallback.
+    if (playbackIntent && (!playbackAudio.paused || cadenceFailed)) {
+      void startPlayback(card, { remix: true });
+    } else {
+      playbackAudio.src = songSource(card.track);
+      playbackAudio.load();
+    }
+  }
+
+  function setCadence(enabled, failed = false) {
+    cadenceEnabled = enabled;
+    cadenceFailed = failed;
+    $('cadence-toggle').setAttribute('aria-pressed', String(enabled));
+    if (!enabled) switchCadenceSource();
+    updatePlaylist();
+  }
+
+  function discardMix(url, mix) {
+    mixes.delete(url);
+    clearTimeout(mix.timeout);
+    mix.controller.abort();
+    if (mix.src) URL.revokeObjectURL(mix.src);
+  }
+
+  async function prepareMix(card) {
+    const url = card.track.url;
+    const mix = { controller: new AbortController() };
+    mixes.set(url, mix);
+    mix.timeout = setTimeout(() => mix.controller.abort(), 45000);
+    try {
+      const duration = card === selectedCard ? playbackAudio.duration : card.mediaDuration;
+      const blob = await globalThis.MapKAIMusicCadence.render(url, { signal: mix.controller.signal, duration });
+      if (mixes.get(url) !== mix) return;
+      mix.src = URL.createObjectURL(blob);
+    } catch {
+      if (mixes.get(url) !== mix) return;
+      // Speculative failure must not stop the current song. Retry on selection.
+      mix.failed = true;
+      if (selectedCard?.track.url === url) setCadence(false, true);
+      return;
+    } finally {
+      clearTimeout(mix.timeout);
+    }
+    if (selectedCard?.track.url === url) {
+      switchCadenceSource();
+      updatePlaylist();
+    }
+  }
+
+  function updateCadence(card, queue, index) {
+    const current = cadenceEnabled && card ? card.track.url : null;
+    const next = current && continuousPlay && index >= 0 && queue.length > 1
+      ? cards.get(queue[(index + 1) % queue.length]) : null;
+    // Keep at most this song and its successor. A prepared successor lets
+    // ended -> src -> play stay synchronous even with the screen locked.
+    for (const [url, mix] of mixes) {
+      if (url !== current && url !== next?.track.url) discardMix(url, mix);
+    }
+    const mix = mixes.get(current);
+    if (current && (!mix || mix.failed)) void prepareMix(card);
+    if (mix?.src && playbackIntent && next && !mixes.has(next.track.url)) void prepareMix(next);
+    const key = cadenceFailed ? 'cadenceFailed' : !cadenceEnabled ? null : !current ? 'cadenceArmed'
+      : !mix?.src || card.pending || card.waiting ? 'cadencePreparing'
+      : playbackAudio.paused ? 'cadencePaused' : 'cadenceReady';
+    const message = $('cadence-status');
+    const label = key ? t(key) : '';
+    if (message.textContent !== label) {
+      message.textContent = label;
+      message.hidden = !key;
+    }
+  }
+
+  async function startPlayback(card, { restart = false, automatic = false, remix = false } = {}) {
     if (!card || (automatic && (!playbackIntent || !continuousPlay))) return;
-    listeningTracker?.select(card.track.id, { restart: restart || card.audio.ended });
+    if (!remix) listeningTracker?.select(card.track.id, { restart: restart || card.audio.ended });
     selectedCard = card;
     playbackIntent = true;
     advancing = automatic;
     stopOtherPlayers(card.audio, { render: false });
-    const changedSource = card.audio.src !== card.track.url;
-    if (changedSource) card.audio.src = card.track.url;
+    const source = songSource(card.track);
+    const changedSource = card.audio.src !== source;
+    if (changedSource) card.audio.src = source;
     if (restart) card.restoreSeconds = null;
     // Assigning src and play() already start loading the next resource. An
     // additional load()/pause() breaks the background handoff on some phones.
@@ -399,7 +491,8 @@
     } catch (error) {
       // Explicit pause/switch invalidates this request before its promise settles.
       if (request !== playbackRequest || cardRequest !== card.playRequest || card !== selectedCard) return;
-      if (error.name === 'AbortError' && card.audio.paused) pausePlayback();
+      if (source !== card.track.url && error.name === 'NotSupportedError') setCadence(false, true);
+      else if (error.name === 'AbortError' && card.audio.paused) pausePlayback();
       else playbackError(card);
     }
   }
@@ -468,6 +561,7 @@
     $('playlist-intro').textContent = t(continuousPlay ? 'playlistIntro' : 'continuousOff');
     $('continuous-play').checked = continuousPlay;
     $('continuous-play').title = t('continuousHint');
+    updateCadence(card, queue, index);
     renderCarLyrics();
     $('playlist-caption-note').hidden = !card?.track.captionFallback;
     $('playlist-caption-note').textContent = t('captionHint');
@@ -910,7 +1004,7 @@
         card.title.textContent = track.title;
         card.description.textContent = track.description;
         card.description.hidden = !track.description;
-        if (card === selectedCard && card.audio.src !== track.url) { pausePlayback({ render: false }); card.restoreSeconds = null; card.audio.src = track.url; card.error.hidden = true; }
+        if (card === selectedCard && card.audio.src !== songSource(track)) { pausePlayback({ render: false }); card.restoreSeconds = null; card.audio.src = songSource(track); card.error.hidden = true; }
         trackMetadata(card);
       }
       if (!card.element.parentNode) $('tracks').append(card.element);
@@ -1182,6 +1276,7 @@
   $('subject-filter').addEventListener('change', updateLibrary);
   $('tempo-filter').addEventListener('change', updateLibrary);
   $('song-sort').addEventListener('change', applyPreferences);
+  $('cadence-toggle').addEventListener('click', () => setCadence(!cadenceEnabled));
   $('continuous-play').addEventListener('change', () => {
     continuousPlay = $('continuous-play').checked;
     try { localStorage.setItem('mapkaiMusicContinuous.v1', continuousPlay ? 'on' : 'off'); } catch {}
@@ -1321,15 +1416,23 @@
   playbackAudio.addEventListener('seeking', () => syncPlayback(true));
   playbackAudio.addEventListener('seeked', () => syncPlayback(true));
   playbackAudio.addEventListener('durationchange', () => syncPlayback(true));
-  playbackAudio.addEventListener('error', () => { if (selectedCard) playbackError(selectedCard); });
+  playbackAudio.addEventListener('error', () => {
+    if (!selectedCard || !playbackAudio.error) return;
+    if (cadenceEnabled && playbackAudio.src === mixes.get(selectedCard.track.url)?.src) setCadence(false, true);
+    else playbackError(selectedCard);
+  });
 
   document.addEventListener('play', event => {
     if (event.target !== playbackAudio && ['AUDIO', 'VIDEO'].includes(event.target?.tagName) && !event.target.paused) {
       pausePlayback();
     }
   }, true);
-  window.addEventListener('pagehide', () => {
+  window.addEventListener('pagehide', event => {
     pausePlayback({ pause: false, render: false });
+    if (!event.persisted) {
+      cadenceEnabled = false;
+      for (const [url, mix] of mixes) discardMix(url, mix);
+    }
     revokePreview();
   });
   // The site-wide dock controls this page's existing audio and queue.
@@ -1363,7 +1466,8 @@
       playlistIds = tracks.map(track => track.id); playlistMode = true; playlistComplete = false;
       listeningTracker?.select(card.track.id, { restore: true });
       selectedCard = card; stopOtherPlayers(card.audio);
-      if (card.audio.src !== card.track.url) { card.audio.src = card.track.url; card.audio.load(); }
+      const source = songSource(card.track);
+      if (card.audio.src !== source) { card.audio.src = source; card.audio.load(); }
       card.restoreSeconds = seconds;
       if (card.audio.readyState > 0 && Number.isFinite(card.audio.duration) && card.audio.duration > 0) {
         card.restoreSeconds = null; card.audio.currentTime = Math.min(seconds, card.audio.duration);
