@@ -34,14 +34,14 @@
   "节拍数为播放计数，不是实际步数。": "Clicks played are not measured footsteps.",
   "请启用 JavaScript 后使用节拍器。": "Please enable JavaScript to use the metronome.",
   "找到节奏，专注脚下。": "Find your rhythm. Focus on the next step.",
-  "开始播放后再锁屏；用 iPhone 音量键调节声音。": "Start playback, then lock your iPhone. Use its volume buttons.",
+  "点底部播放器就能一起听歌。请保持页面亮屏。": "Play music from the bar below. Keep this page on screen to hear both.",
   "锁屏模式请用手机音量键调节声音。": "Use your phone’s volume buttons in lock-screen mode.",
   "播放方式": "Playback mode",
   "选择播放方式": "Choose playback mode",
   "锁屏跑步": "Run with screen locked",
-  "开始播放后，可以关闭屏幕": "Start playback, then turn off the screen",
+  "只播放节拍，会暂停 MapKAI 音乐": "Clicks only. MapKAI Music will pause.",
   "配合音乐": "Alongside music",
-  "保留其他音乐，需保持页面亮屏": "Keep other music playing; keep this page on screen",
+  "音乐和节拍可以分别播放、暂停": "Play and pause music and clicks independently",
   "锁屏模式可能暂停其他音乐 App。请在 Safari 中打开，先播放再锁屏；锁屏后可用播放／暂停按钮控制。": "Lock-screen mode may pause other music apps. Open in Safari, start playback, then lock your screen. Use the lock-screen play/pause controls.",
   "配合音乐时，锁屏或切换应用可能使节拍暂停。": "When playing alongside music, locking the screen or switching apps may pause the clicks."
 }

@@ -9,8 +9,8 @@ const copy = en ? {
   audioFailed: 'Audio could not start. Tap Start to try again.',
   cadence: bpm => `${(bpm / 60).toFixed(2).replace(/\.?0+$/, '')} steps / second · one click every ${(60 / bpm).toFixed(3)} s`,
   cadenceLabel: bpm => `${bpm} steps per minute`,
-  lockHint: 'Start playback, then lock your iPhone. Use its volume buttons.',
-  mixHint: 'Keep this page open to play alongside your music.',
+  lockHint: 'Clicks only. Choose Alongside music to hear both.',
+  mixHint: 'Play music from the bar below. Keep this page on screen to hear both.',
   mediaFailed: 'The audio could not load. Check your connection and tap Start again.',
   buffering: 'Loading audio…',
 } : {
@@ -22,8 +22,8 @@ const copy = en ? {
   audioFailed: '声音未能启动，请点击开始重试。',
   cadence: bpm => `每秒 ${(bpm / 60).toFixed(2).replace(/\.?0+$/, '')} 步 · 每 ${(60 / bpm).toFixed(3)} 秒一声`,
   cadenceLabel: bpm => `每分钟 ${bpm} 步`,
-  lockHint: '开始播放后再锁屏；用 iPhone 音量键调节声音。',
-  mixHint: '配合其他音乐播放时，请保持此页面打开。',
+  lockHint: '锁屏模式只播放节拍。一起听歌请选「配合音乐」。',
+  mixHint: '点底部播放器就能一起听歌。请保持页面亮屏。',
   mediaFailed: '音轨未能加载，请检查网络后点击开始重试。',
   buffering: '正在加载音轨…',
 };
@@ -37,19 +37,32 @@ const buffers = new Map();
 const dots = [...document.querySelectorAll('.beat-dot')];
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const media = $('background-audio');
-let mode = 'lock';
+let mode = document.querySelector('[name=play-mode]:checked').value;
+let ownsMediaSession = false;
 let mediaLastTime = 0, mediaRate = 1, mediaCountedFirst = false;
 
 function configureAudioSession(type) {
-  // Optional on Safari. Other browsers still use the native media element.
-  try { if (navigator.audioSession) navigator.audioSession.type = type; } catch {}
+  // Safari shares this setting between Web Audio and the music player.
+  try {
+    const session = navigator.audioSession;
+    if (!session || session.type === 'play-and-record') return;
+    const music = window.MapKAIMusicDock?.snapshot();
+    if (type === 'ambient' && (music?.playing || music?.pending)) return;
+    if (session.type !== type) session.type = type;
+  } catch {}
 }
 
 function updateMediaSession() {
-  if (!navigator.mediaSession) return;
+  // Only an actual lock-screen track may claim the system transport controls.
+  if (mode !== 'lock' || !navigator.mediaSession) return;
+  if (!ownsMediaSession) {
+    if (!playing || media.paused) return;
+    ownsMediaSession = true;
+    setLockControls(true);
+    configureAudioSession('playback');
+  }
   try {
     navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
-    if (mode !== 'lock') { navigator.mediaSession.metadata = null; return; }
     if (window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({
       title: en ? `${cadence} steps/min · Running Metronome` : `${cadence} 步/分钟 · 跑步节拍器`,
       artist: 'MapKAI Toolbox',
@@ -96,7 +109,6 @@ function renderMode() {
   $('wake-controls').hidden = lock;
   $('lock-note').hidden = !lock;
   $('mix-note').hidden = lock;
-  updateMediaSession();
 }
 
 async function startMedia() {
@@ -257,9 +269,9 @@ function stop(status = 'paused') {
 async function start() {
   if (playing || pending) return;
   if (mode === 'lock') return startMedia();
-  configureAudioSession('ambient');
   const AudioContext = window.AudioContext || window.webkitAudioContext;
   if (!AudioContext) { $('error').textContent = copy.unsupported; $('error').hidden = false; return; }
+  configureAudioSession('ambient');
   const attempt = ++startAttempt;
   pending = true;
   $('error').hidden = true;
@@ -380,7 +392,18 @@ document.querySelectorAll('[name=play-mode]').forEach(input => input.addEventLis
     // A previously used foreground AudioContext must not hold the audio session.
     if (context?.state === 'running') context.suspend().catch(() => {});
     prepareMedia();
-  } else configureAudioSession('ambient');
+  } else {
+    if (ownsMediaSession) {
+      ownsMediaSession = false;
+      setLockControls(false);
+      try {
+        navigator.mediaSession.metadata = null;
+        navigator.mediaSession.playbackState = 'none';
+      } catch {}
+    }
+    media.removeAttribute('src');
+    media.load();
+  }
   renderMode();
   renderPlayback(totalBeats ? 'paused' : 'ready');
 }));
@@ -407,12 +430,17 @@ media.addEventListener('error', () => {
   $('error').textContent = copy.mediaFailed;
   $('error').hidden = false;
 });
-if (navigator.mediaSession) {
+// A late pause event from the native track must not overwrite the next song.
+document.addEventListener('play', event => {
+  if (event.target !== media && ['AUDIO', 'VIDEO'].includes(event.target.tagName)) ownsMediaSession = false;
+}, true);
+function setLockControls(enabled) {
   for (const [action, handler] of Object.entries({
     play: () => { if (mode === 'lock') void start(); },
     pause: () => { if (mode === 'lock') stop(); },
     stop: () => { if (mode === 'lock') stop(); },
-  })) { try { navigator.mediaSession.setActionHandler(action, handler); } catch {} }
+  })) { try { navigator.mediaSession.setActionHandler(action, enabled ? handler : null); } catch {} }
+  if (!enabled) return;
   // Running cadence tracks should not expose chapter/seek controls.
   for (const action of ['seekbackward', 'seekforward', 'seekto', 'previoustrack', 'nexttrack']) {
     try { navigator.mediaSession.setActionHandler(action, null); } catch {}
@@ -425,6 +453,6 @@ if (!('wakeLock' in navigator)) {
   wakeStatus(copy.wakeUnavailable);
 }
 setCadence(180);
-prepareMedia();
+if (mode === 'lock') prepareMedia();
 renderMode();
 renderPlayback('ready');
