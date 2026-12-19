@@ -2,8 +2,8 @@ import { runRetention } from '../../functions/_shared/retention.js';
 import { collectUsage } from './usage.mjs';
 
 const labels = new Map(Object.entries({
-  ai_total: 'Gemini calls across the site',
-  ai_pdc: 'Gemini PDC calls',
+  ai_total: 'AI calls across the site',
+  ai_pdc: 'Astra PDC calls',
   ai_speaking_token: 'Speaking tokens',
   ai_speaking_summary: 'Speaking reviews',
   r2_class_a: 'Shared R2 Class A operations',
@@ -76,7 +76,7 @@ async function dispatch(db, alerts, now, notify) {
   const body = [
     'MapKAI operations alert', '', ...rows.map(noticeLine), '',
     'Usage shows reservations, not the amount billed. R2 allowances are shared.',
-    'Review Cloudflare billing and Worker logs, or check Gemini usage for AI alerts.',
+    'Review Cloudflare billing and Worker logs. For AI alerts, check OpenAI usage for PDC and Gemini usage for Speaking Studio.',
     'This monitor does not change any quota.',
   ].join('\r\n');
   await notify(body);

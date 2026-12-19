@@ -6,17 +6,17 @@ Cloudflare serves the checked-in `public/` snapshot and compiles `functions/`. I
 
 The UI build copies the 3D map sources to `public/` and verifies them after the version update. Run `node scripts/check-map-mirrors.mjs`, `node scripts/build-field-fable-assets.mjs --check` and `node scripts/build-question-banks.mjs --check` to check the map, story and question assets without rebuilding them.
 
-The public Gemini endpoints require the production `MAPKAI_DB` binding. The first valid call initializes the usage table. PDC JSON repair uses a second reservation. The daily limits reset at UTC midnight.
+PDC and Speaking Studio require the production `MAPKAI_DB` binding. Both use the existing `gemini_usage` table to limit calls across providers. PDC JSON repair uses a second reservation. The daily limits reset at UTC midnight.
 
-| Gemini operation | Per network address in 10 minutes | Per network address concurrent | Site concurrent | Daily calls |
+| AI operation | Per network address in 10 minutes | Per network address concurrent | Site concurrent | Daily calls |
 |---|---:|---:|---:|---:|
-| PDC generation | 40 | 2 | 8 | 300 |
+| PDC generation (Astra) | 40 | 2 | 8 | 300 |
 | Speaking token issuance | 10 | 4 | 24 | 120 |
 | Speaking summary | 10 | 2 | 8 | 180 |
 
-The three operations share a daily site limit of 500 calls. The Speaking token occupies its slot for 31 minutes on successful issuance because the browser talks directly to Gemini. The site meters API calls and token issuance. Monitor Gemini usage separately for billing.
+The three operations share a daily site limit of 500 calls. The Speaking token occupies its slot for 31 minutes on successful issuance because the browser talks directly to Gemini. The site meters API calls and token issuance. Check OpenAI usage for PDC and Gemini usage for Speaking Studio.
 
-The public Astra route shares the PDC call limits and adds a site-wide $10 daily allowance in `MAPKAI_DB`. D1 assigns each reservation to the UTC day when it starts. Keep its ledger across deployments. Verify that an anonymous GET to `/api/pdc/astra` returns the day's totals with no meeting details and that cross-origin requests are refused. The Founder login still protects the private library.
+All live PDC meetings use the Astra route. Verify that `/api/pdc/start` returns HTTP 410 without calling a model. The Astra route adds a site-wide $10 daily allowance in `MAPKAI_DB`. D1 assigns each reservation to the UTC day when it starts. Keep its ledger across deployments. Verify that an anonymous GET to `/api/pdc/astra` returns the day's totals with no meeting details and that cross-origin requests are refused. The Founder login still protects the private library.
 
 The two Founder sign-in routes share five attempts per network address in 15 minutes. Limits use a digest of the Cloudflare client address. Missing address headers share a fallback bucket, and unavailable storage prevents new sign-ins and new paid AI work.
 

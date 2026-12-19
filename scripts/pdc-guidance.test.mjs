@@ -2,28 +2,32 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
-import { onRequest } from '../functions/api/pdc/start.js';
+import { onRequest } from '../functions/api/pdc/astra.js';
 import { sqliteBinding } from './fixtures/d1-sqlite.mjs';
 
 const source = readFileSync(new URL('../script.js', import.meta.url), 'utf8');
 const question = 'Should I take the pilot project?';
 const condition = n => '🚲\n' + '中'.repeat(n - 7) + '禁止夜班';
 const endpoint = (body, database) => onRequest({
-  request: new Request('https://example.invalid/api/pdc/start', {
-    method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://example.invalid' },
+  request: new Request('https://www.mapkai.com/api/pdc/astra', {
+    method: 'POST', headers: {
+      'Content-Type': 'application/json', Origin: 'https://www.mapkai.com',
+      'X-PDC-Meeting-ID': crypto.randomUUID(), 'X-PDC-Request-ID': crypto.randomUUID(),
+      'X-PDC-Receipt-ID': crypto.randomUUID(),
+    },
     body: JSON.stringify({ user_question: question, ...body }),
   }),
-  env: { GEMINI_API_KEY: 'synthetic-only', MAPKAI_DB: database },
+  env: { openai_free_credit_key: 'sk-synthetic-' + crypto.randomUUID(), MAPKAI_DB: database },
 });
 
-test('Gemini receives whole active conditions for discussion and recap, including legacy requests', async t => {
+test('Astra receives whole active conditions for discussion and recap, including legacy formats', async t => {
   const database = sqliteBinding();
   t.after(() => database.sqlite.close());
   const request = body => endpoint(body, database);
   const calls = [];
   t.mock.method(globalThis, 'fetch', async (_url, options) => {
-    calls.push(JSON.parse(options.body).contents[0].parts[0].text);
-    return new Response(null, { status: 429 });
+    calls.push(JSON.parse(options.body).input);
+    return Response.json({ error: { code: 'rate_limit_exceeded' } }, { status: 429 });
   });
   t.mock.method(console, 'warn', () => {});
   for (const action of [{ continue_phase: true }, { final_recap: true }]) {
@@ -53,6 +57,7 @@ test('Gemini receives whole active conditions for discussion and recap, includin
 });
 
 const uiNames = [
+  'pdcAstraReceiptHeaders', 'acceptPdcAstraBill',
   'createPdcBaseState', 'preparePdcGuidance', 'acceptPdcGuidance', 'renderPdcPhaseGuidance',
   'updatePdcGuidance', 'removePdcCondition', 'serializePdcContext', 'getPdcPhases',
   'continuePdcPhase', 'requestNextPdcPhase', 'requestPdcFinalRecap', 'stopAndSummarizePdc',
@@ -65,14 +70,15 @@ const uiSource = uiNames.map(name => {
   return fn;
 }).join('\n');
 const live = () => Response.json({
-  ok: true, provider: 'gemini', phase: { roundNumber: 2, phaseType: 'A', dialogue: [{ text: 'Example' }] },
+  ok: true, provider: 'openai', phase: { roundNumber: 2, phaseType: 'A', dialogue: [{ text: 'Example' }] },
   recap: { decisionFrame: 'Pilot' },
 });
 function client() {
-  const draft = { value: '' };
+  const draft = { value: '', scrollIntoView() {} };
   const requests = [];
   const ctx = vm.createContext({
-    AbortController, TextEncoder, pdcGenerationRequest: null, pdcGenerationTimeoutMs: 100,
+    AbortController, TextEncoder, crypto, isPdcAstraRoute: () => true,
+    pdcGenerationRequest: null, pdcGenerationTimeoutMs: 100,
     setTimeout(callback) { ctx.timeOut = callback; }, clearTimeout() {},
     document: { querySelector: () => draft }, t: key => key, escapeHtml: String,
     renderPdcPilot() { draft.value = ctx.pdcState.pendingPhaseGuidance; },
@@ -84,6 +90,7 @@ function client() {
   });
   vm.runInContext(uiSource, ctx);
   ctx.pdcState = ctx.createPdcBaseState({
+    astra: { meetingId: crypto.randomUUID(), receiptId: crypto.randomUUID(), billing: {} },
     question, pdcSessionId: 'session', recap: { councilRoom: {} },
     pdcPhases: [{ roundNumber: 1, phaseType: 'A', dialogue: [{ text: 'Start' }] }],
   });

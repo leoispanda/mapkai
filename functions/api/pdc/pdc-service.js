@@ -1,4 +1,4 @@
-import { callGeminiJsonWithRetry, defaultGeminiPdcModel, pdcProviderError, safePdcProviderError, withPdcProviderBudget } from './gemini-provider.js';
+import { pdcProviderError, safePdcProviderError } from './provider-response.js';
 
 export const pdcPersonaLibrary = [
   {
@@ -377,7 +377,7 @@ export const pdcRhythmFoundation = {
   recapOnly: ["decision_frame", "core_tension", "council_highlights", "debate_snapshot", "condensed_review", "final_recommendation", "next_actions", "what_not_to_do", "reflection_note"],
 };
 
-const allowedDialogueProviders = new Set(["placeholder", "cloudflare", "openai", "gemini"]);
+const allowedDialogueProviders = new Set(["placeholder", "cloudflare", "openai"]);
 const defaultCloudflareModel = "@cf/meta/llama-3.1-8b-instruct";
 const defaultOpenAiModel = "gpt-5-mini";
 const openAiResponsesEndpoint = "https://api.openai.com/v1/responses";
@@ -646,14 +646,6 @@ export function resolveCouncilTier() {
 
 export function resolvePdcModels(_effectiveTier = standardCouncilTier, env = {}) {
   const provider = resolveDialogueProvider(env);
-  if (provider === "gemini") {
-    const model = String(env.PDC_GEMINI_MODEL || defaultGeminiPdcModel).trim() || defaultGeminiPdcModel;
-    return {
-      councilTier: standardCouncilTier,
-      phaseModel: String(env.PDC_GEMINI_PHASE_MODEL || model).trim() || model,
-      finalModel: String(env.PDC_GEMINI_FINAL_MODEL || model).trim() || model,
-    };
-  }
   if (provider === "cloudflare") {
     const model = String(env.PDC_CLOUDFLARE_MODEL || defaultCloudflareModel).trim() || defaultCloudflareModel;
     return { councilTier: standardCouncilTier, phaseModel: model, finalModel: model };
@@ -758,14 +750,13 @@ async function createPdcCouncilRecap({ mode, roster, facilitator, userQuestion, 
 }
 
 export function resolveDialogueProvider(env = {}) {
-  const requested = String(env.PDC_DIALOGUE_PROVIDER || "gemini").trim().toLowerCase();
+  const requested = String(env.PDC_DIALOGUE_PROVIDER || "").trim().toLowerCase();
   return allowedDialogueProviders.has(requested) ? requested : "unconfigured";
 }
 
 export function hasPdcProvider(env = {}) {
   const provider = resolveDialogueProvider(env);
-  return provider === "gemini" ? Boolean(String(env.GEMINI_API_KEY || "").trim())
-    : provider === "openai" ? typeof env.astraGenerate === "function" || Boolean(String(env.OPENAI_API_KEY || "").trim())
+  return provider === "openai" ? typeof env.astraGenerate === "function" || Boolean(String(env.OPENAI_API_KEY || "").trim())
     : provider === "cloudflare" ? Boolean(env.AI) : false;
 }
 
@@ -777,8 +768,8 @@ export async function generatePdcDialogue(params) {
   }
   if (!hasPdcProvider({ ...params.env, PDC_DIALOGUE_PROVIDER: provider })) throw pdcProviderError("MODEL_NOT_CONFIGURED", 503);
   try {
-    if (provider === "gemini" || provider === "openai") {
-      const result = await generateOpenAiDialogue({ ...params, provider, env: withPdcProviderBudget(params.env) });
+    if (provider === "openai") {
+      const result = await generateOpenAiDialogue({ ...params, provider });
       return normalizeCouncilMemberReferences(result, params.sessionRoster, params.modeId, params.userQuestion);
     }
     return normalizeCouncilMemberReferences(await generateCloudflareDialogue(params), params.sessionRoster, params.modeId, params.userQuestion);
@@ -861,8 +852,8 @@ export async function generatePdcFinalRecap({ modeId, modeLabel, userQuestion, a
   if (provider === "placeholder") return { ...createPlaceholderFinalRecap(params), requestedProvider: "placeholder", actualProvider: "placeholder", modelName: "" };
   if (!hasPdcProvider({ ...params.env, PDC_DIALOGUE_PROVIDER: provider })) throw pdcProviderError("MODEL_NOT_CONFIGURED", 503);
   try {
-    const result = provider === "gemini" || provider === "openai"
-      ? await generateOpenAiFinalRecap({ ...params, provider, env: withPdcProviderBudget(params.env) })
+    const result = provider === "openai"
+      ? await generateOpenAiFinalRecap({ ...params, provider })
       : await generateCloudflareFinalRecap(params);
     return normalizeCouncilMemberReferences(result, [...activeRoster, ...observerRoster], modeId, userQuestion);
   } catch (error) {
@@ -1535,7 +1526,7 @@ async function generateOpenAiDialogue({ modeId, modeLabel, sessionRoster, observ
   let structuredOutputValidationDiagnostics = null;
   let repairDiagnosticsMerged = false;
   const startedAt = Date.now();
-  let response = await requestOpenAiDialogueJson({ env, model, provider, modeLabel, sessionRoster, observerRoster, userQuestion, roundNumber, phaseType, phaseLabel, previousSummary, meetingMemory, userIntervention });
+  let response = await requestOpenAiDialogueJson({ env, model, modeLabel, sessionRoster, observerRoster, userQuestion, roundNumber, phaseType, phaseLabel, previousSummary, meetingMemory, userIntervention });
   let parsed = response.parsed;
   let normalized;
   try {
@@ -1547,7 +1538,6 @@ async function generateOpenAiDialogue({ modeId, modeLabel, sessionRoster, observ
     retryUsed = true;
     const repairStartedAt = Date.now();
     response = await requestOpenAiDialogueJson({
-      provider,
       env,
       model,
       modeLabel,
@@ -1613,7 +1603,6 @@ async function generateOpenAiDialogue({ modeId, modeLabel, sessionRoster, observ
     retryUsed = true;
     const retryStartedAt = Date.now();
     response = await requestOpenAiDialogueJson({
-      provider,
       env,
       model,
       modeLabel,
@@ -1734,11 +1723,11 @@ function applyOpenAiStructuredRepairDiagnostics(diagnostics, { structuredOutputV
   return diagnostics;
 }
 
-async function requestOpenAiDialogueJson({ env, model, modeLabel, sessionRoster, observerRoster = [], userQuestion, roundNumber, phaseType, phaseLabel, previousSummary, meetingMemory, userIntervention, retryReason = "", provider = "openai" }) {
+async function requestOpenAiDialogueJson({ env, model, modeLabel, sessionRoster, observerRoster = [], userQuestion, roundNumber, phaseType, phaseLabel, previousSummary, meetingMemory, userIntervention, retryReason = "" }) {
   const prompt = buildOpenAiDialoguePrompt({ modeLabel, sessionRoster, observerRoster, userQuestion, roundNumber, phaseType, phaseLabel, previousSummary, meetingMemory, userIntervention, retryReason });
   const maxOutputTokens = resolveOpenAiPhaseMaxOutputTokens(env, phaseType);
   const contentDiagnostics = createOpenAiPhasePromptDiagnostics({ prompt, sessionRoster, observerRoster, meetingMemory, maxOutputTokens });
-  const parsed = await (provider === "gemini" ? callGeminiJsonWithRetry : callOpenAiJsonWithRetry)({
+  const parsed = await callOpenAiJsonWithRetry({
     env,
     model,
     instructions: "You write concise structured PDC decision reflection dialogue for the user's exact decision question. Return JSON only. Do not include markdown, hidden reasoning, generic templates, role descriptions, or professional advice claims.",
@@ -3092,7 +3081,7 @@ async function generateOpenAiFinalRecap({ modeId, modeLabel, userQuestion, activ
     finalRecapTotalDurationMs: 0,
   };
   const startedAt = Date.now();
-  const parsed = await (provider === "gemini" ? callGeminiJsonWithRetry : callOpenAiJsonWithRetry)({
+  const parsed = await callOpenAiJsonWithRetry({
     env,
     model,
     instructions: "You are Blue Whale, the PDC facilitator. Generate a concise final Council Recap from the actual phase memory, votes, and observer status. Return JSON only. Do not include markdown, hidden reasoning, generic templates, role descriptions, or professional advice claims.",
@@ -3105,7 +3094,6 @@ async function generateOpenAiFinalRecap({ modeId, modeLabel, userQuestion, activ
     diagnostics: contentDiagnostics,
   });
   validateLiveFinalRecap(parsed);
-  contentDiagnostics.finalRecapGeminiDurationMs = contentDiagnostics.geminiDurationMs || 0;
   contentDiagnostics.finalRecapOpenAiDurationMs = contentDiagnostics.openAiDurationMs || contentDiagnostics.jsonRepairRetryDurationMs || 0;
   contentDiagnostics.finalRecapTotalDurationMs = Date.now() - startedAt;
   contentDiagnostics.finalRecapOutputCharLength = contentDiagnostics.outputCharLength || 0;
@@ -3280,8 +3268,8 @@ function normalizeFinalRecapResult(parsed, context) {
     fallbackUsed: false,
     fallbackReason: "",
     modelName: context.modelName,
-    schemaName: ["openai", "gemini"].includes(actualProvider) ? "pdc_final_recap" : "",
-    strict: ["openai", "gemini"].includes(actualProvider),
+    schemaName: actualProvider === "openai" ? "pdc_final_recap" : "",
+    strict: actualProvider === "openai",
     jsonParseFailed: false,
     contentDiagnostics: context.contentDiagnostics || null,
     finalReintroducedPerspective: normalizeReintroduced(parsed?.finalReintroducedPerspective, context.observerRoster),

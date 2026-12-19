@@ -1,19 +1,19 @@
 import { cleanText, json } from "./_shared.js";
-import { admitAiRequest } from "../_shared/ai-usage.js";
+import { astraModel } from "./astra-billing.js";
 import { isSameOrigin } from "../_shared/rate-limit.js";
 import { readBoundedBody } from "../_shared/bounded-body.js";
-import { generatePdcCouncilRecap, generatePdcDialogue, generatePdcFinalRecap, hasPdcProvider, pdcModes, resolveCouncilTier, resolveDialogueProvider, resolvePdcModels, resolveSessionRoster, toCouncilRoomPersona } from "./pdc-service.js";
+import { generatePdcCouncilRecap, generatePdcDialogue, generatePdcFinalRecap, pdcModes, resolveCouncilTier, resolveDialogueProvider, resolvePdcModels, resolveSessionRoster, toCouncilRoomPersona } from "./pdc-service.js";
 
 const MAX_REQUEST_BYTES = 64 * 1024;
 
-export async function onRequest({ request, env = {} }) {
-  // Public callers cannot choose a model, even with a Founder cookie.
-  return runCouncilRequest(request, {
-    ...env, PDC_DIALOGUE_PROVIDER: "gemini", reserveGeminiCall: () => admitAiRequest(env, "pdc", request),
-  });
+export async function onRequest() {
+  return json({
+    ok: false, code: "PDC_RETIRED", error: "PDC_RETIRED",
+    message: "请刷新页面，使用 GPT-6.3 Astra 开始新讨论。 Refresh this page to start a new discussion with GPT-6.3 Astra.",
+  }, 410);
 }
 
-export async function runCouncilRequest(request, providerEnv) {
+export async function runCouncilRequest(request, { astraGenerate } = {}) {
   if (request.method !== "POST") return json({ ok: false, error: "METHOD_NOT_ALLOWED", message: "Use POST for PDC requests." }, 405, { Allow: "POST" });
   if (!isSameOrigin(request)) return json({ ok: false, error: "INVALID_ORIGIN", message: "Start the discussion from MapKAI." }, 403);
   let body;
@@ -41,8 +41,18 @@ export async function runCouncilRequest(request, providerEnv) {
   if (guidance.error) return json({ ok: false, code: guidance.error, ...guidance }, 400);
 
   const phase = body.final_recap === true ? "final" : body.continue_phase === true ? "continue" : "start";
+  // Accept only the budgeted generator from astra.js. Never forward diagnostic
+  // credentials or caller-selected models to a live council, even on retries.
+  const providerEnv = {
+    astraGenerate,
+    PDC_DIALOGUE_PROVIDER: "openai",
+    PDC_OPENAI_PHASE_MODEL: astraModel,
+    PDC_OPENAI_FINAL_MODEL: astraModel,
+  };
   try {
-    requirePdcProvider(providerEnv);
+    if (typeof astraGenerate !== "function") {
+      throw Object.assign(new Error("PDC provider is not configured."), { code: "MODEL_NOT_CONFIGURED", status: 503 });
+    }
     const tierInfo = resolveCouncilTier("standard");
     const modelInfo = resolvePdcModels("standard", providerEnv);
     const provider = resolveDialogueProvider(providerEnv);
@@ -85,7 +95,7 @@ export async function runCouncilRequest(request, providerEnv) {
       modelName: result.modelName || modelInfo.phaseModel, schemaName: result.schemaName || "", strict: result.strict === true,
     });
   } catch (error) {
-    if (providerEnv.astraGenerate && typeof error?.code === "string" && error.code.startsWith("ASTRA_")) throw error;
+    if (typeof error?.code === "string" && error.code.startsWith("ASTRA_")) throw error;
     return generationErrorResponse(error, phase);
   }
 }
@@ -133,11 +143,6 @@ async function readRequestJson(request) {
 }
 
 function inputError(code, message, status) { return Object.assign(new Error(message), { code, status }); }
-
-function requirePdcProvider(env) {
-  if (hasPdcProvider(env)) return;
-  throw Object.assign(new Error("PDC provider is not configured."), { code: "MODEL_NOT_CONFIGURED", status: 503 });
-}
 
 function requireGeneratedResult(result, expectedProvider) {
   const actualProvider = result?.actualProvider || result?.dialogueProvider || result?.provider;

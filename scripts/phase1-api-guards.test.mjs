@@ -2,20 +2,31 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sqliteBinding } from './fixtures/d1-sqlite.mjs';
 import { acquireAiCall } from '../functions/api/_shared/ai-usage.js';
-import { onRequest as pdc } from '../functions/api/pdc/start.js';
+import { onRequest as pdc } from '../functions/api/pdc/astra.js';
 import { onRequest as pass } from '../functions/api/pdc/validate-pass.js';
 import { onRequest as music } from '../functions/api/music/auth.js';
 import { onRequest as session } from '../functions/api/speaking/session.js';
 import { onRequest as summary } from '../functions/api/speaking/summary.js';
 
 const origin = 'https://example.invalid';
-const fixture = { GEMINI_API_KEY: 'synthetic-only', MAPKAI_FOUNDER_ACCESS_CODE: 'test-founder-code' };
+const fixture = {
+  GEMINI_API_KEY: 'synthetic-only', MAPKAI_FOUNDER_ACCESS_CODE: 'test-founder-code',
+  openai_free_credit_key: 'sk-synthetic-' + crypto.randomUUID(),
+};
 const post = (path, body = {}, headers = {}) => new Request(origin + path, {
   method: 'POST',
   headers: { Origin: origin, 'Content-Type': 'application/json', 'CF-Connecting-IP': '192.0.2.1', ...headers },
   body: JSON.stringify(body),
 });
 const pdcBody = { user_question: 'Should I take the pilot project?' };
+const pdcRequest = (origin = 'https://www.mapkai.com') => new Request('https://www.mapkai.com/api/pdc/astra', {
+  method: 'POST', body: JSON.stringify(pdcBody),
+  headers: {
+    Origin: origin, 'Content-Type': 'application/json', 'CF-Connecting-IP': '192.0.2.1',
+    'X-PDC-Meeting-ID': crypto.randomUUID(), 'X-PDC-Receipt-ID': crypto.randomUUID(),
+    'X-PDC-Request-ID': crypto.randomUUID(),
+  },
+});
 const summaryBody = { language: 'en', turns: [{ source: 'user', text: 'I would like to compare two approaches carefully.' }] };
 
 function useDatabase(t) {
@@ -53,14 +64,14 @@ test('paid endpoints stop before the provider when client origin or database val
   const upstream = t.mock.method(globalThis, 'fetch', () => { throw new Error('must not fetch'); });
   t.mock.method(console, 'warn', () => {});
   const broken = { async batch() { throw new Error('DB unavailable'); }, prepare() { return { bind() { return {}; } }; } };
-  for (const [handler, path, body] of [
-    [pdc, '/api/pdc/start', pdcBody],
-    [session, '/api/speaking/session', {}],
-    [summary, '/api/speaking/summary', summaryBody],
+  for (const [handler, request] of [
+    [pdc, pdcRequest],
+    [session, (Origin = origin) => post('/api/speaking/session', {}, { Origin })],
+    [summary, (Origin = origin) => post('/api/speaking/summary', summaryBody, { Origin })],
   ]) {
-    assert.equal((await handler({ request: post(path, body, { Origin: 'https://other.invalid' }), env: fixture })).status, 403);
-    assert.equal((await handler({ request: post(path, body), env: fixture })).status, 503);
-    assert.equal((await handler({ request: post(path, body), env: { ...fixture, MAPKAI_DB: broken } })).status, 503);
+    assert.equal((await handler({ request: request('https://other.invalid'), env: fixture })).status, 403);
+    assert.equal((await handler({ request: request(), env: fixture })).status, 503);
+    assert.equal((await handler({ request: request(), env: { ...fixture, MAPKAI_DB: broken } })).status, 503);
   }
   assert.equal(upstream.mock.callCount(), 0);
 });
@@ -81,12 +92,13 @@ test('admission limits concurrency and counts every call across operations', asy
 test('PDC records the repair request separately and releases both slots', async t => {
   const db = useDatabase(t);
   const upstream = t.mock.method(globalThis, 'fetch', async () => Response.json({
-    candidates: [{ finishReason: 'STOP', content: { parts: [{ text: 'malformed-json' }] } }],
+    status: 'completed', output_text: 'malformed-json', usage: { input_tokens: 1250, output_tokens: 500 },
   }));
   t.mock.method(console, 'warn', () => {});
-  const resp = await pdc({ request: post('/api/pdc/start', pdcBody), env: { ...fixture, MAPKAI_DB: db } });
+  const resp = await pdc({ request: pdcRequest(), env: { ...fixture, MAPKAI_DB: db } });
   assert.equal(resp.status, 502);
   assert.equal(upstream.mock.callCount(), 2);
+  assert.equal((await resp.json()).billing.calls, 2);
   assert.deepEqual(db.sqlite.prepare("SELECT COUNT(*) AS used FROM gemini_usage WHERE operation = 'pdc' AND lease_until = 0").get().used, 2);
 });
 

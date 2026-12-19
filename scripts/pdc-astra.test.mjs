@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { sqliteBinding } from './fixtures/d1-sqlite.mjs';
 import { onRequest as astra } from '../functions/api/pdc/astra.js';
 import { astraLedger } from '../functions/api/pdc/astra-billing.js';
-import { onRequest as geminiPdc } from '../functions/api/pdc/start.js';
+import { onRequest as retiredPdc, runCouncilRequest } from '../functions/api/pdc/start.js';
 import { resolveSessionRoster } from '../functions/api/pdc/pdc-service.js';
 
 const origin = 'https://www.mapkai.com';
@@ -187,18 +187,33 @@ test('Astra requires paired IDs and cannot use a legacy key when the dedicated k
   assert.equal(calls.length, 0);
 });
 
-test('the separate Gemini endpoint ignores Astra headers and model overrides', async t => {
-  const gemini = Response.json({ candidates: [{ finishReason: 'STOP', content: { parts: [{ text: JSON.stringify(phase) }] } }] });
-  const { calls, env, send, balance } = await fixture(t, gemini);
-  const { status, data } = await send({ handler: geminiPdc, body: { provider: 'openai', model, founder_preview: true } });
-  assert.equal(status, 200);
-  assert.equal(data.recap.actualProvider, 'gemini');
-  assert.equal(data.billing, undefined);
-  assert.equal(calls.length, 1);
-  assert.equal(new URL(calls[0].url).hostname, 'generativelanguage.googleapis.com');
-  assert.equal(calls[0].headers.get('x-goog-api-key'), env.GEMINI_API_KEY);
-  assert.equal(calls[0].headers.get('authorization'), null);
+test('old PDC clients cannot start, continue or summarize a meeting outside the Astra budget', async t => {
+  const { calls, send, balance } = await fixture(t);
+  const legacy = { 'X-PDC-Meeting-ID': null, 'X-PDC-Request-ID': null, 'X-PDC-Receipt-ID': null };
+  for (const body of [{}, { continue_phase: true }, { final_recap: true }, { provider: 'gemini' }]) {
+    const { status, data } = await send({ handler: retiredPdc, headers: legacy, body });
+    assert.equal(status, 410);
+    assert.equal(data.code, 'PDC_RETIRED');
+    assert.equal(data.billing, undefined);
+  }
+  const override = await send({ handler: retiredPdc, body: { provider: 'openai', model, founder_preview: true } });
+  assert.equal(override.status, 410);
+  assert.equal(calls.length, 0);
   assert.equal((await balance()).remainingUsd, 10);
+});
+
+test('diagnostic credentials alone cannot generate a live meeting without the budgeted Astra callback', async t => {
+  const { calls, env } = await fixture(t);
+  for (const body of [{}, { continue_phase: true }, { final_recap: true }]) {
+    const request = new Request(origin + '/api/pdc/astra', {
+      method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ user_question: question, ...body }),
+    });
+    const result = await runCouncilRequest(request, env);
+    assert.equal(result.status, 503);
+    assert.equal((await result.json()).code, 'MODEL_NOT_CONFIGURED');
+  }
+  assert.equal(calls.length, 0);
 });
 
 test('Astra bills the opening, vote and recap once each, with separate meeting and daily totals', async t => {
@@ -230,6 +245,7 @@ test('Astra bills the opening, vote and recap once each, with separate meeting a
     assert.equal(url, 'https://api.openai.com/v1/responses');
     assert.equal(redirect, 'manual');
     assert.equal(headers.get('Authorization'), 'Bearer ' + env.openai_free_credit_key);
+    assert.equal(headers.has('x-goog-api-key'), false);
     assert.equal(body.model, model);
     assert.equal(body.store, false);
     assert.ok(body.max_output_tokens > 0);

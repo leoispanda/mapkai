@@ -7,7 +7,7 @@ const source = readFileSync(new URL('../script.js', import.meta.url), 'utf8');
 const functions = [
   't', 'escapeHtml', 'createPdcBaseState', 'createPdcSessionId', 'hasPdcSessionStateToClear', 'resetPdcSessionState',
   'replacePdcPilotUrl', 'clearPdcProviderState', 'createBrowserStorage', 'createPdcAstraState', 'pdcAstraReceiptHeaders', 'isPdcAstraRoute', 'acceptPdcAstraBill', 'refreshPdcAstraBill',
-  'renderPdcAstraStatus', 'renderPdcProviderLink', 'renderPdcAstraBill', 'initPdcPilotPage', 'renderPdcPilot', 'pdcShellTemplate', 'openPdcQuestionForm',
+  'renderPdcAstraStatus', 'startPdcDemoMode', 'renderPdcDemoNotice', 'renderPdcAstraBill', 'initPdcPilotPage', 'renderPdcPilot', 'pdcShellTemplate', 'openPdcQuestionForm',
   'isCurrentPdcGeneration', 'cancelPdcGenerationRequest', 'fetchPdcGeneration', 'getPdcRequestErrorMessage',
   'isPdcPreparedResponse', 'startPdcExperience', 'continuePdcPhase', 'requestNextPdcPhase',
   'preparePdcGuidance', 'acceptPdcGuidance', 'serializePdcContext', 'getPdcPhases', 'isPdcPlaybackActive',
@@ -28,13 +28,19 @@ const opening = call => reply({
   } },
 });
 
-function client(search = '?astra=1&lang=zh', sessionStorage) {
+function client(search = '?lang=zh', sessionStorage) {
   const calls = [];
   const root = { innerHTML: '', replaceChildren() { this.innerHTML = ''; } };
   const ctx = vm.createContext({
     sessionStorage, crypto, AbortController, AbortSignal, TextEncoder, URLSearchParams, currentLanguage: 'zh',
     pdcGenerationRequest: null, pdcGenerationTimeoutMs: 75000, setTimeout(fn) { ctx.timeOut = fn; }, clearTimeout() {},
-    requestAnimationFrame() {}, window: { location: { pathname: '/toolbox/pdc/session', search } }, normalizeRoute: x => x,
+    requestAnimationFrame() {}, window: {
+      location: { pathname: '/toolbox/pdc/session', search },
+      history: { replaceState(_state, _title, url) { ctx.cleaned = url; } },
+    }, normalizeRoute: x => x,
+    goToRoute(path) { ctx.window.location.pathname = path; ctx.navigation = ctx.initPdcPilotPage(); },
+    loadPdcDemoScript() {}, activePdcDemoScript: { topic: { en: 'Prepared example' } },
+    createPdcDemoRecap: () => ({ councilRoom: { rounds: [], personas: [] } }), ensurePdcRosterState() {},
     document: { querySelector: key => key === '[data-pdc-root]' ? root : key === '[data-pdc-question]' ? { value: question } : null },
     clearPdcWarmupTimer() {}, clearPdcPlaybackTimer() {}, beginPdcWarmup() {}, cancelPdcWarmup() {}, finishPdcWarmup() {},
     beginPdcPhasePlayback() { ctx.renderPdcPilot(); }, renderPdcCouncilRoom: () => 'Council',
@@ -64,7 +70,7 @@ test('anonymous page load only checks budget, handles errors and never starts a 
     assert.equal(calls[0].body, undefined);
     assert.equal(calls[0].credentials, 'omit');
     assert.equal(calls[0].cache, 'no-store');
-    assert.doesNotMatch(root.innerHTML, /data-pdc-question|data-pdc-start|data-pdc-watch-demo|\$/);
+    assert.doesNotMatch(root.innerHTML, /data-pdc-question|data-pdc-start|\$/);
     assert.doesNotMatch(root.innerHTML, /factory-review|登录|站主/);
     assert.deepEqual(Object.keys(calls[0].headers), []);
     ctx.respond = () => reply({ billing: receipt(crypto.randomUUID()) });
@@ -74,7 +80,7 @@ test('anonymous page load only checks budget, handles errors and never starts a 
     await ctx.refreshPdcAstraBill();
     assert.match(root.innerHTML, /全站今日剩余/);
     assert.match(root.innerHTML, /发送给 OpenAI/);
-    assert.doesNotMatch(root.innerHTML, /免费向所有人开放|data-pdc-watch-demo/);
+    assert.match(root.innerHTML, /data-pdc-watch-demo/);
   }
 });
 
@@ -112,7 +118,9 @@ test('all Astra stages use stable receipt and meeting IDs, separate request IDs 
   ctx.currentLanguage = 'en';
   ctx.renderPdcPilot();
   assert.match(root.innerHTML, /Left today · sitewide/);
-  ctx.openPdcQuestionForm();
+  ctx.respond = call => reply({ billing: receipt(id(call)) });
+  await ctx.openPdcQuestionForm();
+  assert.match(root.innerHTML, /Your last meeting/);
   ctx.respond = opening;
   await ctx.startPdcExperience();
   assert.notEqual(id(calls.at(-1)), id(posts[0]));
@@ -147,54 +155,85 @@ test('charged errors, holds, cancellation, refresh, retries and exhausted budget
   assert.ok(calls.every(call => call.url === '/api/pdc/astra'));
 });
 
-test('Gemini remains available and switching clears meeting state', async () => {
+test('ordinary, legacy and subject links enter Astra without switching providers or autosending a question', async () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.equal(html.match(/data-pdc-open-council/g)?.length, 1);
+  assert.doesNotMatch(html + source, /data-pdc-astra-entry|\/api\/pdc\/start|renderPdcProviderLink|astraGemini/);
+  for (const search of ['', '?lang=zh', '?astra=1&lang=zh', '?astra=0', '?pass=abc&founderPreview=1&lang=zh']) {
+    const { ctx, root, calls } = client(search);
+    ctx.window.location.hash = '#subject';
+    ctx.MapKAISubjectPractice = { fromHash: hash => hash === '#subject' ? question : '' };
+    await ctx.initPdcPilotPage();
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].body, undefined);
+    assert.ok(root.innerHTML.includes(question));
+    assert.match(root.innerHTML, /GPT-6.3 Astra/);
+    assert.doesNotMatch(root.innerHTML, /Gemini|站主登录/);
+    if (search.includes('pass')) assert.equal(ctx.cleaned, '/toolbox/pdc/session?lang=zh#subject');
+    ctx.respond = opening;
+    await ctx.startPdcExperience();
+    assert.deepEqual(calls.map(call => call.url), ['/api/pdc/astra', '/api/pdc/astra']);
+    assert.equal(JSON.parse(calls.at(-1).body).mode_id, 'personal');
+  }
+});
+
+test('the single live entry opens the question form with budget, while a demo remains fully prepared', async () => {
   const { ctx, root, calls } = client();
-  await ctx.initPdcPilotPage();
-  ctx.respond = opening;
-  await ctx.startPdcExperience();
-  ctx.window.location.search = '?lang=zh';
-  await ctx.initPdcPilotPage();
+  ctx.window.location.pathname = '/toolbox/pdc';
+  await ctx.startPdcDemoMode();
+  await ctx.navigation;
+  assert.equal(ctx.pdcState.demoMode, true);
   assert.equal(ctx.pdcState.astra, null);
+  assert.match(root.innerHTML, /准备好的案例/);
+  await ctx.startPdcExperience();
+  await ctx.continuePdcPhase();
+  await ctx.stopAndSummarizePdc();
+  assert.equal(calls.length, 0);
+  await ctx.openPdcQuestionForm();
+  assert.equal(ctx.pdcState.demoMode, false);
   assert.equal(ctx.pdcState.question, '');
-  assert.match(root.innerHTML, /免费向所有人开放/);
-  ctx.respond = () => reply({}, 503);
-  await ctx.startPdcExperience();
-  const last = calls.at(-1);
-  assert.equal(last.url, '/api/pdc/start');
-  assert.equal(last.credentials, 'omit');
-  assert.deepEqual(Object.keys(last.headers), ['Content-Type']);
-  assert.doesNotMatch(root.innerHTML, /站主登录|本场费用/);
-  assert.match(root.innerHTML, /session\?astra=1&amp;lang=zh/);
-  ctx.currentLanguage = 'en';
-  ctx.renderPdcPilot();
-  assert.match(root.innerHTML, /session\?astra=1&amp;lang=en/);
+  assert.match(root.innerHTML, /全站今日剩余/);
+  assert.equal(calls.length, 1);
+  ctx.clearPdcProviderState();
+  ctx.window.location.pathname = '/toolbox/pdc';
+  ctx.openPdcQuestionForm();
+  await ctx.navigation;
+  assert.match(root.innerHTML, /data-pdc-start/);
+  assert.equal(calls.length, 2);
+  assert.ok(calls.every(call => call.url === '/api/pdc/astra' && !call.body));
 });
 
-test('a late Astra response cannot expose a bill after switching routes', async () => {
-  const { ctx, root } = client();
-  let finish;
-  ctx.respond = () => new Promise(resolve => { finish = resolve; });
-  const checking = ctx.initPdcPilotPage();
-  ctx.window.location.search = '';
-  await ctx.initPdcPilotPage();
-  finish(reply({ billing: receipt() }));
-  await checking;
-  assert.doesNotMatch(root.innerHTML, /本场费用|\$/);
-  assert.equal(ctx.pdcState.astra, null);
+test('a late budget response cannot overwrite a prepared demo or another route', async () => {
+  for (const demo of [true, false]) {
+    const { ctx, root } = client();
+    let finish;
+    ctx.respond = () => new Promise(resolve => { finish = resolve; });
+    const checking = ctx.initPdcPilotPage();
+    if (demo) await ctx.startPdcDemoMode();
+    else {
+      ctx.window.location.pathname = '/';
+      ctx.clearPdcProviderState();
+    }
+    finish(reply({ billing: receipt() }));
+    await checking;
+    assert.doesNotMatch(root.innerHTML, /本场费用|\$/);
+    assert.equal(ctx.pdcState.astra, null);
+    assert.equal(ctx.pdcState.demoMode, demo);
+  }
 });
 
-test('switching from a pending Gemini opening to Astra mode never reuses the public council', async () => {
-  const { ctx, root, calls } = client('');
+test('a cancelled opening cannot restore meeting details after leaving and returning', async () => {
+  const { ctx, root, calls } = client();
   await ctx.initPdcPilotPage();
   let finish;
   ctx.respond = () => new Promise(resolve => { finish = resolve; });
   const starting = ctx.startPdcExperience();
-  ctx.window.location.search = '?astra=1';
-  ctx.respond = () => reply({ billing: receipt() });
+  ctx.clearPdcProviderState();
+  ctx.respond = call => reply({ billing: receipt(id(call)) });
   await ctx.initPdcPilotPage();
-  assert.equal(calls[0].signal.aborted, true);
-  assert.equal(calls[1].url, '/api/pdc/astra');
-  finish(reply({ recap: { actualProvider: 'gemini', councilRoom: {} } }));
+  assert.equal(calls[1].signal.aborted, true);
+  assert.equal(calls[2].url, '/api/pdc/astra');
+  finish(opening(calls[1]));
   await starting;
   assert.equal(ctx.pdcState.recap, null);
   assert.equal(ctx.pdcState.question, '');

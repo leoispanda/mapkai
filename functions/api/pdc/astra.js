@@ -4,7 +4,7 @@ import { json } from './_shared.js';
 import { isSameOrigin } from '../_shared/rate-limit.js';
 import { runCouncilRequest } from './start.js';
 import { astraError, astraLedger, astraModel, finalOutputFloor } from './astra-billing.js';
-import { matchesSchema, pdcProviderError, readProviderJson } from './gemini-provider.js';
+import { matchesSchema, pdcProviderError, readProviderJson } from './provider-response.js';
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const failures = {
@@ -92,12 +92,7 @@ export async function onRequest({ request, env = {}, waitUntil }) {
     if (!key) throw astraError('ASTRA_UNAVAILABLE');
     if (/\s/.test(key) || !key.startsWith('sk-')) throw astraError('ASTRA_AUTH');
     const deadline = Date.now() + 60000;
-    // The Gemini route never receives this capability. No fallback or automatic
-    // switch to another credential when accounting or a response fails.
     const response = await runCouncilRequest(request, {
-      PDC_DIALOGUE_PROVIDER: 'openai',
-      PDC_OPENAI_PHASE_MODEL: astraModel,
-      PDC_OPENAI_FINAL_MODEL: astraModel,
       astraGenerate(options) {
         const job = generate(options, { env, request, key, ledger, deadline });
         // Let an in-flight call finish recording usage if the browser disconnects.
