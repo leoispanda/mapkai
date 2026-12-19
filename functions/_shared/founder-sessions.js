@@ -1,9 +1,14 @@
 const sessionSeconds = 8 * 60 * 60;
 const pendingSeconds = 5 * 60;
 const encoder = new TextEncoder();
+const writeFailures = new Set([
+  'music_publish_failed', 'review_failed', 'message_update_failed', 'passes_failed', 'passes_partial',
+]);
 const eventNames = new Set([
   'login_failed', 'login_limited', 'login_pending', 'login_success', 'access_denied',
   'logout', 'logout_all', 'upload', 'review', 'messages', 'passes',
+  'music_published', 'review_accepted', 'review_regenerate', 'message_updated', 'message_archived', 'passes_issued',
+  ...writeFailures,
 ]);
 
 const schema = `CREATE TABLE IF NOT EXISTS founder_sessions (
@@ -161,10 +166,17 @@ export async function recordFounderEvent(env, event) {
   try {
     const db = env.MAPKAI_DB;
     const now = nowSeconds();
+    // Collapse retries of the same administrative storage failure. The check
+    // and insert are atomic, including when two requests fail concurrently.
+    const insert = writeFailures.has(event)
+      ? db.prepare(`INSERT INTO founder_events (event, occurred_at)
+          SELECT ?, ? WHERE NOT EXISTS (SELECT 1 FROM founder_events WHERE event = ? AND occurred_at > ?)`)
+        .bind(event, now, event, now - 60)
+      : db.prepare('INSERT INTO founder_events (event, occurred_at) VALUES (?, ?)').bind(event, now);
     // Bound the audit trail to the most recent 1,000 events within 30 days.
     const results = await db.batch([
       db.prepare('CREATE TABLE IF NOT EXISTS founder_events (event TEXT NOT NULL, occurred_at INTEGER NOT NULL)'),
-      db.prepare('INSERT INTO founder_events (event, occurred_at) VALUES (?, ?)').bind(event, now),
+      insert,
       db.prepare(`DELETE FROM founder_events WHERE occurred_at <= ?
         OR rowid <= (SELECT rowid FROM founder_events ORDER BY rowid DESC LIMIT 1 OFFSET 1000)`)
         .bind(now - 30 * 86400),

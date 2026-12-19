@@ -61,3 +61,5 @@ export async function acquireAiCall(database, operation, requester) {
 export async function admitAiRequest(env, operation, request) {
   return acquireAiCall(env.MAPKAI_DB, operation, await requesterKey(request));
 }
+
+export { policies, dailyTotal };

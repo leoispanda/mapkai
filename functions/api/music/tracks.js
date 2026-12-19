@@ -73,20 +73,26 @@ async function uploadTrack(request, env) {
   const description = clean(suppliedDescription || '');
   if (!title || title.length > 120 || description.length > 1000) throw inputError('Use a song title up to 120 characters and a description up to 1,000 characters.');
   const id = crypto.randomUUID();
-  const bucket = musicBucket(env);
-  const objectKey = audioKey(id, extension);
-  const audio = await bucket.put(objectKey, file, { onlyIf: { etagDoesNotMatch: '*' }, httpMetadata: { contentType: audioType } });
-  if (!audio || audio.size !== file.size) throw new Error('Audio upload did not complete.');
-  const track = { schemaVersion: TRACK_SCHEMA, visibility: 'PUBLIC', language, aiGenerated: true, generationProvider: GENERATION_PROVIDER,
-    id, title, description, filename, lyrics,
-    createdAt: new Date().toISOString(), extension, contentType: audioType, fileSize: file.size, objectKey, audioEtag: audio.etag };
-  // Publish only after the durable audio write succeeds. Each track has its own
-  // immutable index object, so simultaneous uploads never overwrite a catalog.
-  const published = await bucket.put(metadataKey(id), JSON.stringify(track), {
-    onlyIf: { etagDoesNotMatch: '*' }, httpMetadata: { contentType: 'application/json; charset=utf-8' },
-  });
-  if (!published) throw new Error('Track publication did not complete.');
-  await recordFounderEvent(env, 'upload');
+  let track;
+  try {
+    const bucket = musicBucket(env);
+    const objectKey = audioKey(id, extension);
+    const audio = await bucket.put(objectKey, file, { onlyIf: { etagDoesNotMatch: '*' }, httpMetadata: { contentType: audioType } });
+    if (!audio || audio.size !== file.size) throw new Error('Audio upload did not complete.');
+    track = { schemaVersion: TRACK_SCHEMA, visibility: 'PUBLIC', language, aiGenerated: true, generationProvider: GENERATION_PROVIDER,
+      id, title, description, filename, lyrics,
+      createdAt: new Date().toISOString(), extension, contentType: audioType, fileSize: file.size, objectKey, audioEtag: audio.etag };
+    // Publish only after the durable audio write succeeds. Each track has its own
+    // immutable index object, so simultaneous uploads never overwrite a catalog.
+    const published = await bucket.put(metadataKey(id), JSON.stringify(track), {
+      onlyIf: { etagDoesNotMatch: '*' }, httpMetadata: { contentType: 'application/json; charset=utf-8' },
+    });
+    if (!published) throw new Error('Track publication did not complete.');
+  } catch (error) {
+    await recordFounderEvent(env, 'music_publish_failed');
+    throw error;
+  }
+  await recordFounderEvent(env, 'music_published');
   return json({ track: publicTrack(track) }, 201);
 }
 

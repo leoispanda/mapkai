@@ -6,7 +6,12 @@ export async function onRequest({ request, env }) {
   if (!(await hasFounderApiAccess(request, env))) return json({ ok: false, error: "Founder mode required." }, 403);
   if (!env.MAPKAI_DB) return json({ ok: false, error: "PDC database is not configured." }, 500);
 
-  await ensurePdcTables(env.MAPKAI_DB);
+  try {
+    await ensurePdcTables(env.MAPKAI_DB);
+  } catch (error) {
+    await recordFounderEvent(env, 'passes_failed');
+    throw error;
+  }
   const body = await request.json().catch(() => ({}));
   const count = Math.min(Math.max(Number(body.count) || 20, 1), 20);
   const batchId = String(body.batch_id || getWeeklyBatchId()).trim().slice(0, 32);
@@ -31,6 +36,7 @@ export async function onRequest({ request, env }) {
     if (inserted) passes.push({ pass_code: passCode, batch_id: batchId, status: "unused", pdc_type: "both", created_at: now });
   }
 
-  await recordFounderEvent(env, 'passes');
+  const event = passes.length === 0 ? 'passes_failed' : passes.length < count ? 'passes_partial' : 'passes_issued';
+  await recordFounderEvent(env, event);
   return json({ ok: true, batch_id: batchId, passes });
 }

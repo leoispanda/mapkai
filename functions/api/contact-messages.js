@@ -63,27 +63,36 @@ export async function onRequest({ request, env }) {
     return json({ ok: true, messages: [], warning: "Message database is not configured." });
   }
 
-  await ensureContactMessagesTable(env.MAPKAI_DB);
   if (request.method === "PATCH") {
     const body = await request.json().catch(() => ({}));
     const id = Number(body.id || 0);
     if (!id) return json({ ok: false, error: "Message id is required." }, 400);
-    await env.MAPKAI_DB.prepare(
-      `UPDATE contact_messages
-       SET status = ?, is_read = ?, is_important = ?, founder_note = ?, updated_at = ?
-       WHERE id = ?`,
-    ).bind(
-      cleanStatus(body.status),
-      1,
-      body.is_important ? 1 : 0,
-      cleanText(body.founder_note, 2000),
-      new Date().toISOString(),
-      id,
-    ).run();
-    await recordFounderEvent(env, 'messages');
+    const status = cleanStatus(body.status);
+    try {
+      await ensureContactMessagesTable(env.MAPKAI_DB);
+      const updated = await env.MAPKAI_DB.prepare(
+        `UPDATE contact_messages
+         SET status = ?, is_read = ?, is_important = ?, founder_note = ?, updated_at = ?
+         WHERE id = ? RETURNING 1 AS saved`,
+      ).bind(
+        status,
+        1,
+        body.is_important ? 1 : 0,
+        cleanText(body.founder_note, 2000),
+        new Date().toISOString(),
+        id,
+      ).first();
+      if (updated?.saved === 1) {
+        await recordFounderEvent(env, status === 'archived' ? 'message_archived' : 'message_updated');
+      }
+    } catch (error) {
+      await recordFounderEvent(env, 'message_update_failed');
+      throw error;
+    }
     return json({ ok: true });
   }
 
+  await ensureContactMessagesTable(env.MAPKAI_DB);
   const result = await env.MAPKAI_DB.prepare(
     `SELECT id, name, email, message, page_path, language, created_at, status, is_read, is_important, founder_note, updated_at
      FROM contact_messages

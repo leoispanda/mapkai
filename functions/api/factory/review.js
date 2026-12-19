@@ -52,7 +52,10 @@ export async function onRequest({ request, env }) {
     // Decision and queue transition are one conditional write, so they cannot diverge.
     const saved = await bucket.put(reviewKey(item), JSON.stringify(record), { onlyIf: etag ? { etagMatches: etag } : { etagDoesNotMatch: '*' }, httpMetadata: { contentType: 'application/json', cacheControl: 'private, no-store' } });
     if (!saved) return responseJson({ error: 'A concurrent review was saved first. Reload before saving.' }, 409);
-    await recordFounderEvent(env, 'review');
+    await recordFounderEvent(env, review.decision === 'Accept' ? 'review_accepted' : 'review_regenerate');
     return responseJson({ record, revision: record.revision });
-  } catch (error) { return costResponse(error) || responseJson({ error: 'Review storage temporarily unavailable. Your local draft is retained.' }, 503); }
+  } catch (error) {
+    if (request.method === 'POST') await recordFounderEvent(env, 'review_failed');
+    return costResponse(error) || responseJson({ error: 'Review storage temporarily unavailable. Your local draft is retained.' }, 503);
+  }
 }
